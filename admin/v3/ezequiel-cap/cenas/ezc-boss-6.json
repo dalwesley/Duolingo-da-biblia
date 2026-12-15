@@ -196,7 +196,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma o cedro."
       },
-      "hint": "Veja a comparação.",
+      "hint": "Veja a árvore com que a Assíria é descrita no Líbano.",
       "learningObjective": "Identificar o cedro.",
       "evidence": [
         "Ezequiel 31:3"
@@ -217,24 +217,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rede"
-        },
-        {
-          "id": "b",
           "text": "povos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Senhor Deus"
+        },
+        {
+          "id": "c",
+          "text": "rede"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Estenderei sobre ti a minha rede",
       "feedbackCorrect": "A rede captura Faraó.",
       "feedbackWrong": {
-        "b": "São o meio.",
-        "c": "É quem fala."
+        "a": "São o meio.",
+        "b": "É quem fala."
       },
       "hint": "Procure o instrumento.",
       "learningObjective": "Identificar a rede.",
@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Tocar a trombeta para alertar"
-        },
-        {
-          "id": "b",
-          "text": "Calar e esconder a espada"
-        },
-        {
-          "id": "c",
           "text": "Fugir do povo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Exaltar Faraó"
+        },
+        {
+          "id": "c",
+          "text": "Calar e esconder a espada"
+        },
+        {
+          "id": "d",
+          "text": "Tocar a trombeta para alertar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "deve tocar a trombeta para alertar o povo",
       "feedbackCorrect": "A trombeta alerta o povo.",
       "feedbackWrong": {
-        "b": "Deve alertar.",
-        "c": "Não foge.",
-        "d": "Não há exaltação."
+        "a": "Não foge.",
+        "b": "Não há exaltação.",
+        "c": "Deve alertar."
       },
       "hint": "Leia o dever.",
       "learningObjective": "Reconhecer o dever.",
@@ -338,35 +338,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 36:26, E lhes darei um ___ novo.",
-      "prompt": "Em Ezequiel 36:26, E lhes darei um ___ novo.",
-      "cue": "Em Ezequiel 36:26, E lhes darei um ___ novo.",
+      "question": "Em Ezequiel 36:26, tirarei deles o coração de ___.",
+      "prompt": "Em Ezequiel 36:26, tirarei deles o coração de ___.",
+      "cue": "Em Ezequiel 36:26, tirarei deles o coração de ___.",
       "verseRef": "Ezequiel 36:26",
       "passageText": "E lhes darei um coração novo e colocarei dentro deles um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne.",
-      "template": "E lhes darei um ___ novo e colocarei dentro deles um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne.",
+      "template": "E lhes darei um coração novo e colocarei dentro deles um espírito novo; tirarei deles o coração de ___ e lhes darei um coração de carne.",
       "options": [
         {
           "id": "a",
-          "text": "coração"
+          "text": "bronze"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "pedra"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "ferro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E lhes darei um coração novo",
-      "feedbackCorrect": "A palavra é coração.",
+      "feedbackCorrect": "A palavra é pedra.",
       "feedbackWrong": {
-        "b": "Não é templo.",
-        "c": "Não é trono."
+        "a": "Não é \"bronze\". O versículo diz \"pedra\": E lhes darei um coração novo.",
+        "c": "Não é \"ferro\". O versículo diz \"pedra\": E lhes darei um coração novo."
       },
-      "hint": "Veja o substantivo do dom.",
+      "hint": "Note a matéria do coração que será tirado.",
       "learningObjective": "Lembrar o dom.",
       "evidence": [
         "Ezequiel 36:26"
@@ -399,11 +399,11 @@
         },
         {
           "id": "b",
-          "text": "Cedro plantado no Éden"
+          "text": "Festa no Egito"
         },
         {
           "id": "c",
-          "text": "Festa no Egito"
+          "text": "Cedro plantado no Éden"
         }
       ],
       "correctOptionId": "a",
@@ -411,8 +411,8 @@
       "evidenceSpan": "Eis que estou contra ti, ó monte Seir",
       "feedbackCorrect": "Seir fecha o arco do juízo na etapa.",
       "feedbackWrong": {
-        "b": "O cedro é a Assíria no Líbano.",
-        "c": "Há lamento, não festa."
+        "b": "Há lamento, não festa.",
+        "c": "O cedro é a Assíria no Líbano."
       },
       "hint": "Compare o alvo.",
       "learningObjective": "Ligar ao contexto.",
@@ -558,11 +558,11 @@
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "nações"
         },
         {
           "id": "c",
-          "text": "nações"
+          "text": "casa"
         }
       ],
       "correctOptionId": "a",
@@ -570,8 +570,8 @@
       "evidenceSpan": "mas pelo meu santo nome",
       "feedbackCorrect": "\"Mas\" vira para o santo nome.",
       "feedbackWrong": {
-        "b": "É o vocativo.",
-        "c": "É o cenário."
+        "b": "É o cenário.",
+        "c": "É o vocativo."
       },
       "hint": "Procure a virada.",
       "learningObjective": "Tocar o marcador.",
@@ -602,11 +602,11 @@
         },
         {
           "id": "c",
-          "text": "O Senhor elogia os pastores egoístas"
+          "text": "As ovelhas governam os pastores"
         },
         {
           "id": "d",
-          "text": "As ovelhas governam os pastores"
+          "text": "O Senhor elogia os pastores egoístas"
         }
       ],
       "correctOptionId": "a",
@@ -615,8 +615,8 @@
       "feedbackCorrect": "Egoísmo → dispersão.",
       "feedbackWrong": {
         "b": "Há ai e dispersão.",
-        "c": "Há juízo.",
-        "d": "Os pastores dominam."
+        "c": "Os pastores dominam.",
+        "d": "Há juízo."
       },
       "hint": "Una ai e dispersão.",
       "learningObjective": "Relacionar pastores e ovelhas.",
@@ -686,7 +686,7 @@
       "options": [
         {
           "id": "a",
-          "text": "inimizade"
+          "text": "colheita"
         },
         {
           "id": "b",
@@ -694,16 +694,16 @@
         },
         {
           "id": "c",
-          "text": "colheita"
+          "text": "inimizade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porquanto manténs inimizade perpétua",
       "feedbackCorrect": "A palavra é inimizade.",
       "feedbackWrong": {
-        "b": "Não é aliança.",
-        "c": "Não é colheita."
+        "a": "Não é colheita.",
+        "b": "Não é aliança."
       },
       "hint": "Veja a causa.",
       "learningObjective": "Lembrar a causa.",
@@ -738,11 +738,11 @@
         },
         {
           "id": "b",
-          "text": "Cedro no jardim"
+          "text": "Rede sobre Faraó"
         },
         {
           "id": "c",
-          "text": "Rede sobre Faraó"
+          "text": "Cedro no jardim"
         }
       ],
       "correctOptionId": "a",
@@ -750,8 +750,8 @@
       "evidenceSpan": "deve tocar a trombeta para alertar o povo",
       "feedbackCorrect": "Nos dois, o atalaia deve alertar.",
       "feedbackWrong": {
-        "b": "O cedro está em Ezequiel 31.",
-        "c": "A rede está em Ezequiel 32."
+        "b": "A rede está em Ezequiel 32.",
+        "c": "O cedro está em Ezequiel 31."
       },
       "hint": "Compare o ofício.",
       "learningObjective": "Relacionar a Ezequiel 3.",
@@ -774,26 +774,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porquanto"
+          "text": "espada"
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "Porquanto"
         },
         {
           "id": "c",
           "text": "calamidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porquanto manténs inimizade perpétua",
       "feedbackCorrect": "\"Porquanto\" introduz a causa.",
       "feedbackWrong": {
-        "b": "É o instrumento.",
+        "a": "É o instrumento.",
         "c": "É o tempo."
       },
-      "hint": "Procure a abertura.",
+      "hint": "Note a palavra que abre a inimizade perpétua.",
       "learningObjective": "Tocar a causa.",
       "evidence": [
         "Ezequiel 35:5"
@@ -899,11 +899,11 @@
         },
         {
           "id": "b",
-          "text": "espírito novo"
+          "text": "coração de pedra"
         },
         {
           "id": "c",
-          "text": "coração de pedra"
+          "text": "espírito novo"
         }
       ],
       "correctOptionId": "a",
@@ -911,8 +911,8 @@
       "evidenceSpan": "lhes darei um coração de carne",
       "feedbackCorrect": "Dá coração de carne no lugar da pedra.",
       "feedbackWrong": {
-        "b": "Também dá, mas não substitui a pedra.",
-        "c": "É o que tira."
+        "b": "É o que tira.",
+        "c": "Também dá, mas não substitui a pedra."
       },
       "hint": "Procure o substituto da pedra.",
       "learningObjective": "Tocar a troca.",
@@ -1027,24 +1027,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
+          "text": "exército"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "nome"
         },
         {
           "id": "c",
-          "text": "exército"
+          "text": "templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas pelo meu santo nome",
       "feedbackCorrect": "A palavra é nome.",
       "feedbackWrong": {
-        "b": "Não é templo.",
-        "c": "Não é exército."
+        "a": "Não é exército.",
+        "c": "Não é templo."
       },
       "hint": "Veja o motivo.",
       "learningObjective": "Lembrar o motivo.",
@@ -1115,24 +1115,24 @@
       "options": [
         {
           "id": "a",
-          "text": "exigirei conta"
-        },
-        {
-          "id": "b",
           "text": "sua iniquidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "uma vida"
+        },
+        {
+          "id": "c",
+          "text": "exigirei conta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "do sangue dele exigirei conta do atalaia",
       "feedbackCorrect": "O Senhor exige conta do atalaia.",
       "feedbackWrong": {
-        "b": "É do que morre.",
-        "c": "É a vítima."
+        "a": "É do que morre.",
+        "b": "É a vítima."
       },
       "hint": "Procure a exigência.",
       "learningObjective": "Tocar a responsabilidade.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 8:12: será bem com os que temem a Deus."
       },
-      "hint": "Veja com quem será bem.",
+      "hint": "Note o pecador que faz o mal cem vezes.",
       "learningObjective": "Observar o bem prometido a quem teme.",
       "evidence": [
         "Eclesiastes 8:12"
@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "entender"
-        },
-        {
-          "id": "b",
           "text": "debaixo do sol"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "o sábio"
+        },
+        {
+          "id": "c",
+          "text": "entender"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o homem não pode entender a obra",
       "feedbackCorrect": "O homem não pode entender a obra realizada debaixo do sol.",
       "feedbackWrong": {
-        "b": "Isso localiza a obra; o limite é entender.",
-        "c": "O sábio também não alcança; o verbo é entender."
+        "a": "Isso localiza a obra; o limite é entender.",
+        "b": "O sábio também não alcança; o verbo é entender."
       },
-      "hint": "Veja o verbo depois de \"não pode\".",
+      "hint": "Note o limite humano diante da obra de Deus.",
       "learningObjective": "Identificar o limite de entender a obra.",
       "evidence": [
         "Eclesiastes 8:17"
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O coração se inclina a praticar o mal"
-        },
-        {
-          "id": "b",
           "text": "O mal desaparece sozinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Todos passam a temer a Deus"
+        },
+        {
+          "id": "c",
+          "text": "O coração se inclina a praticar o mal"
         },
         {
           "id": "d",
           "text": "A alegria simples some da terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o coração dos filhos dos homens está totalmente predisposto a praticar o mal",
       "feedbackCorrect": "A demora da sentença predispôe o coração ao mal.",
       "feedbackWrong": {
-        "b": "O texto mostra o coração inclinado ao mal.",
-        "c": "A demora não produz temor automático.",
+        "a": "O texto mostra o coração inclinado ao mal.",
+        "b": "A demora não produz temor automático.",
         "d": "A alegria aparece depois, em 8:15."
       },
       "hint": "Leia o efeito sobre o coração.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Embora\"; o bem de quem teme fecha."
       },
-      "hint": "Siga concessão → dias → bem.",
+      "hint": "Note a concessão que não cancela o favor.",
       "learningObjective": "Seguir a ordem literal de 8:12.",
       "evidence": [
         "Eclesiastes 8:12"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "teme"
+          "text": "serve"
         },
         {
           "id": "b",
@@ -343,18 +343,18 @@
         },
         {
           "id": "c",
-          "text": "serve"
+          "text": "teme"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois não teme a Deus",
       "feedbackCorrect": "Ele não teme a Deus.",
       "feedbackWrong": {
-        "b": "O verbo do versículo é temer.",
-        "c": "O texto diz \"teme\", não \"serve\"."
+        "a": "O texto diz \"teme\", não \"serve\".",
+        "b": "O verbo do versículo é temer."
       },
-      "hint": "Veja o verbo depois de \"pois não\".",
+      "hint": "Repare na causa de os dias não se prolongarem.",
       "learningObjective": "Lembrar a palavra do temor ausente.",
       "evidence": [
         "Eclesiastes 8:13"
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Demora que inclina ao mal"
+          "text": "Juízo sempre imediato"
         },
         {
           "id": "b",
-          "text": "Juízo sempre imediato"
+          "text": "Demora que inclina ao mal"
         },
         {
           "id": "c",
           "text": "Coração já pleno de temor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não é imediatamente executada",
       "feedbackCorrect": "O contexto da demora aparece na sentença que não é imediata.",
       "feedbackWrong": {
-        "b": "O texto fala de demora, não de imediatismo.",
+        "a": "O texto fala de demora, não de imediatismo.",
         "c": "O coração se inclina ao mal."
       },
       "hint": "Veja o que falta à execução da sentença.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Embora"
+          "text": "certeza"
         },
         {
           "id": "b",
-          "text": "certeza"
+          "text": "Embora"
         },
         {
           "id": "c",
           "text": "reverenciam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Embora o pecador faça o mal cem vezes",
       "feedbackCorrect": "\"Embora\" concede o cenário do pecador antes da certeza.",
       "feedbackWrong": {
-        "b": "Certeza marca a convicção; a concessão é outra palavra.",
+        "a": "Certeza marca a convicção; a concessão é outra palavra.",
         "c": "Reverenciam descreve quem teme; o marcador abre o versículo."
       },
       "hint": "Comece pela primeira palavra.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque a sentença demora, o coração se inclina ao mal"
-        },
-        {
-          "id": "b",
-          "text": "Porque a sentença demora, o mal some"
-        },
-        {
-          "id": "c",
           "text": "Porque a sentença é imediata, todos temem"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Porque não há sentença, o coração fica neutro"
+        },
+        {
+          "id": "c",
+          "text": "Porque a sentença demora, o coração se inclina ao mal"
+        },
+        {
+          "id": "d",
+          "text": "Porque a sentença demora, o mal some"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque a sentença acerca de uma má ação não é imediatamente executada",
       "feedbackCorrect": "A causa (demora) produz a predisposição ao mal.",
       "feedbackWrong": {
-        "b": "O efeito é o oposto: inclinação ao mal.",
-        "c": "O texto fala de demora, não de imediatismo.",
-        "d": "Há sentença; o problema é a demora."
+        "a": "O texto fala de demora, não de imediatismo.",
+        "b": "Há sentença; o problema é a demora.",
+        "d": "O efeito é o oposto: inclinação ao mal."
       },
       "hint": "Ligue o \"Porque\" ao efeito no coração.",
       "learningObjective": "Relacionar demora do juízo e inclinação ao mal.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela demora; o mistério fecha."
       },
-      "hint": "Siga demora → temor → mistério.",
+      "hint": "Note a causa do mal junto ao contraste e ao limite.",
       "learningObjective": "Ordenar a estrutura do juízo ao mistério.",
       "evidence": [
         "Eclesiastes 8:11–17"
@@ -607,7 +607,7 @@
         "b": "\"Embora\" abre 8:12, não esta causa.",
         "c": "\"Contudo\" aparece em 8:13."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "Note o elo entre a demora e o coração.",
       "learningObjective": "Lembrar o marcador de causa.",
       "evidence": [
         "Eclesiastes 8:11"
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "Juízo que nunca virá"
+          "text": "Mal sem qualquer consequência"
         },
         {
           "id": "c",
-          "text": "Mal sem qualquer consequência"
+          "text": "Juízo que nunca virá"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "não é imediatamente executada",
       "feedbackCorrect": "A demora pode embriagar o coração; em Romanos a paciência visa o arrependimento.",
       "feedbackWrong": {
-        "b": "Há sentença; o tema é a demora.",
-        "c": "8:13 aponta o fim do ímpio."
+        "b": "8:13 aponta o fim do ímpio.",
+        "c": "Há sentença; o tema é a demora."
       },
       "hint": "Compare a demora do juízo com a paciência de Deus.",
       "learningObjective": "Ligar a demora da sentença à paciência divina.",
@@ -760,11 +760,11 @@
         },
         {
           "id": "c",
-          "text": "A demora prova que o juízo nunca virá"
+          "text": "Temer a Deus não muda o destino do ímpio"
         },
         {
           "id": "d",
-          "text": "Temer a Deus não muda o destino do ímpio"
+          "text": "A demora prova que o juízo nunca virá"
         }
       ],
       "correctOptionId": "a",
@@ -773,8 +773,8 @@
       "feedbackCorrect": "A certeza do temor permanece onde a mente não alcança.",
       "feedbackWrong": {
         "b": "8:17 nega que o sábio alcance a obra.",
-        "c": "8:13 aponta o fim do ímpio.",
-        "d": "8:12–13 contrastam quem teme e quem não teme."
+        "c": "8:12–13 contrastam quem teme e quem não teme.",
+        "d": "8:13 aponta o fim do ímpio."
       },
       "hint": "Una 8:12 com o limite de 8:17.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pela demora; o mistério fecha."
       },
-      "hint": "Siga demora → temor → mistério.",
+      "hint": "Note a causa que convive com o contraste e com o limite.",
       "learningObjective": "Ver o encadeamento até o mistério.",
       "evidence": [
         "Eclesiastes 8:11–17"
@@ -833,35 +833,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Eclesiastes 8:17, que termo nomeia o que o homem não pode entender?",
-      "prompt": "Em Eclesiastes 8:17, que termo nomeia o que o homem não pode entender?",
-      "cue": "Em Eclesiastes 8:17, que termo nomeia o que o homem não pode entender?",
+      "question": "Em Eclesiastes 8:17, que verbo marca o limite do sábio diante da obra?",
+      "prompt": "Em Eclesiastes 8:17, que verbo marca o limite do sábio diante da obra?",
+      "cue": "Em Eclesiastes 8:17, que verbo marca o limite do sábio diante da obra?",
       "verseRef": "Eclesiastes 8:17",
       "passageText": "Então, observei toda a obra de Deus e percebi que o homem não pode entender a obra que é realizada debaixo do sol; por mais que o homem se empenhe em buscá-la, não a encontrará; e, ainda que o sábio afirme que a conhecerá, mesmo assim não a poderá alcançar.",
-      "template": "Então, observei toda a ___ de Deus e percebi que o homem não pode entender a obra que é realizada debaixo do sol; por mais que o homem se empenhe em buscá-la, não a encontrará; e, ainda que o sábio afirme que a conhecerá, mesmo assim não a poderá alcançar.",
+      "template": "Então, observei toda a obra de Deus e percebi que o homem não pode entender a obra que é realizada debaixo do sol; por mais que o homem se empenhe em buscá-la, não a encontrará; e, ainda que o sábio afirme que a conhecerá, mesmo assim não a poderá ___.",
       "options": [
         {
           "id": "a",
-          "text": "obra"
+          "text": "alcançar"
         },
         {
           "id": "b",
-          "text": "sombra"
+          "text": "medir"
         },
         {
           "id": "c",
-          "text": "banquete"
+          "text": "guardar"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "não pode entender a obra que é realizada debaixo do sol",
-      "feedbackCorrect": "Obra é o termo do que Deus realiza e o homem não alcança.",
+      "feedbackCorrect": "Alcançar é o limite que nem o sábio vence.",
       "feedbackWrong": {
-        "b": "Sombra descreve o ímpio em 8:13.",
-        "c": "Banquete não aparece neste versículo."
+        "b": "Não é medir: o limite é outro verbo.",
+        "c": "O texto não fala em guardar a obra."
       },
-      "hint": "Veja o objeto de \"entender\".",
+      "hint": "Note o limite que permanece ao sábio.",
       "learningObjective": "Lembrar o termo do mistério divino.",
       "evidence": [
         "Eclesiastes 8:17"
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O oculto pertence ao Senhor"
+          "text": "O homem alcança toda a obra"
         },
         {
           "id": "b",
@@ -898,16 +898,16 @@
         },
         {
           "id": "c",
-          "text": "O homem alcança toda a obra"
+          "text": "O oculto pertence ao Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mesmo assim não a poderá alcançar",
       "feedbackCorrect": "Os dois textos afirmam o limite humano diante do que é de Deus.",
       "feedbackWrong": {
-        "b": "Eclesiastes nega que o sábio alcance.",
-        "c": "O texto diz que não poderá alcançar."
+        "a": "O texto diz que não poderá alcançar.",
+        "b": "Eclesiastes nega que o sábio alcance."
       },
       "hint": "Compare o limite de entender com as coisas ocultas.",
       "learningObjective": "Ligar o mistério de Eclesiastes ao oculto do Senhor.",

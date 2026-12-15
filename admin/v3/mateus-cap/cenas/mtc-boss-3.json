@@ -229,23 +229,23 @@
       "options": [
         {
           "id": "a",
-          "text": "um homem"
+          "text": "um tesouro"
         },
         {
           "id": "b",
-          "text": "um tesouro"
+          "text": "um homem"
         },
         {
           "id": "c",
           "text": "aquele campo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um tesouro oculto no campo",
       "feedbackCorrect": "O que estava oculto no campo, e o homem achou, é um tesouro.",
       "feedbackWrong": {
-        "a": "O homem é quem acha. O que estava oculto no campo vem antes.",
+        "b": "O homem é quem acha. O que estava oculto no campo vem antes.",
         "c": "O campo é o lugar. O que ele achou oculto ali é outra coisa."
       },
       "hint": "Veja o que estava escondido no campo.",
@@ -273,7 +273,7 @@
         },
         {
           "id": "b",
-          "text": "Orou sozinho no monte"
+          "text": "Entrou no barco com os discípulos"
         },
         {
           "id": "c",
@@ -281,17 +281,17 @@
         },
         {
           "id": "d",
-          "text": "Entrou no barco com os discípulos"
+          "text": "Orou sozinho no monte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "subiu ao monte para orar sozinho",
       "feedbackCorrect": "Depois de despedir as multidões, Jesus sobe ao monte e ora sozinho.",
       "feedbackWrong": {
         "a": "Caminhar sobre o mar vem mais tarde, na madrugada, não nesse versículo.",
-        "c": "Vender tudo é a resposta de quem acha o tesouro, em outro capítulo.",
-        "d": "Quem embarca, nesse momento, são os discípulos. Jesus fica e sobe ao monte."
+        "b": "Quem embarca, nesse momento, são os discípulos. Jesus fica e sobe ao monte.",
+        "c": "Vender tudo é a resposta de quem acha o tesouro, em outro capítulo."
       },
       "hint": "Veja para onde Jesus sobe depois de despedir o povo.",
       "learningObjective": "Observar o que Jesus faz ao despedir as multidões.",
@@ -359,24 +359,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pesado"
+          "text": "amargo"
         },
         {
           "id": "b",
-          "text": "suave"
+          "text": "pesado"
         },
         {
           "id": "c",
-          "text": "amargo"
+          "text": "suave"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o meu jugo é suave",
       "feedbackCorrect": "Jesus descreve o próprio jugo como suave, e o fardo como leve.",
       "feedbackWrong": {
-        "a": "O versículo não chama o jugo de pesado. O adjetivo é outro.",
-        "c": "Não há amargura no versículo. O jugo recebe outro adjetivo."
+        "a": "Não há amargura no versículo. O jugo recebe outro adjetivo.",
+        "b": "O versículo não chama o jugo de pesado. O adjetivo é outro."
       },
       "hint": "Leia o adjetivo do jugo, antes do fardo.",
       "learningObjective": "Lembrar como Jesus descreve o jugo que oferece.",
@@ -407,24 +407,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Repouso em lugar árido"
-        },
-        {
-          "id": "b",
           "text": "Família pela vontade do Pai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Parentesco apenas de sangue"
+        },
+        {
+          "id": "c",
+          "text": "Repouso em lugar árido"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "faz a vontade de meu Pai celeste",
       "feedbackCorrect": "O versículo liga a família de Jesus a quem faz a vontade do Pai.",
       "feedbackWrong": {
-        "a": "O lugar árido aparece na fala anterior, sobre o espírito imundo.",
-        "c": "O critério do versículo é a vontade do Pai, não o nascimento."
+        "b": "O critério do versículo é a vontade do Pai, não o nascimento.",
+        "c": "O lugar árido aparece na fala anterior, sobre o espírito imundo."
       },
       "hint": "Veja o critério que fecha o versículo.",
       "learningObjective": "Ligar Mateus 12:50 ao critério da família de Jesus.",
@@ -447,23 +447,23 @@
       "options": [
         {
           "id": "a",
-          "text": "deles"
+          "text": "o mar"
         },
         {
           "id": "b",
-          "text": "o mar"
+          "text": "deles"
         },
         {
           "id": "c",
           "text": "primeiras horas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "caminhando sobre o mar",
       "feedbackCorrect": "Jesus se aproxima dos discípulos caminhando sobre o mar.",
       "feedbackWrong": {
-        "a": "Deles indica a quem ele se aproximou, não por onde andou.",
+        "b": "Deles indica a quem ele se aproximou, não por onde andou.",
         "c": "As primeiras horas dizem quando, não o lugar da caminhada."
       },
       "hint": "Veja o lugar no fim da frase.",
@@ -566,24 +566,24 @@
       "options": [
         {
           "id": "a",
-          "text": "minha mãe"
-        },
-        {
-          "id": "b",
           "text": "Porém"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "respondeu"
+        },
+        {
+          "id": "c",
+          "text": "minha mãe"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porém, ele respondeu",
       "feedbackCorrect": "Porém marca o contraste: em vez de sair, Jesus pergunta quem é sua família.",
       "feedbackWrong": {
-        "a": "Minha mãe é o tema da pergunta, não o contraste com o aviso.",
-        "c": "Respondeu é o verbo da fala, não a palavra que vira o rumo."
+        "b": "Respondeu é o verbo da fala, não a palavra que vira o rumo.",
+        "c": "Minha mãe é o tema da pergunta, não o contraste com o aviso."
       },
       "hint": "Procure o termo que abre o versículo e muda o rumo.",
       "learningObjective": "Reconhecer o marcador de contraste na resposta de Jesus.",
@@ -698,23 +698,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nadou"
+          "text": "andou"
         },
         {
           "id": "b",
-          "text": "andou"
+          "text": "nadou"
         },
         {
           "id": "c",
           "text": "afundou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "andou sobre as águas",
       "feedbackCorrect": "Ao ouvir o chamado, Pedro desce do barco e anda sobre as águas.",
       "feedbackWrong": {
-        "a": "O versículo não diz que ele nadou. O verbo é outro.",
+        "b": "O versículo não diz que ele nadou. O verbo é outro.",
         "c": "Nesse versículo ele não afunda: anda e vai ter com Jesus."
       },
       "hint": "Veja o verbo da ação de Pedro nas águas.",
@@ -952,24 +952,24 @@
         },
         {
           "id": "b",
-          "text": "Eles não reconhecem Jesus e gritam de medo"
+          "text": "Eles reconhecem Jesus no instante em que o veem"
         },
         {
           "id": "c",
-          "text": "Eles reconhecem Jesus no instante em que o veem"
+          "text": "Eles não reconhecem Jesus e gritam de medo"
         },
         {
           "id": "d",
           "text": "O fantasma de que falam é Pedro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ficaram aterrados e disseram",
       "feedbackCorrect": "Eles ficam aterrados, chamam o que veem de fantasma e gritam de medo.",
       "feedbackWrong": {
         "a": "O texto fala em terror e medo, não em alegria.",
-        "c": "Se reconhecessem Jesus, não diriam que era um fantasma.",
+        "b": "Se reconhecessem Jesus, não diriam que era um fantasma.",
         "d": "Pedro ainda está no barco. Quem caminha sobre as águas é Jesus."
       },
       "hint": "Leia o que eles dizem ao ver alguém sobre as águas.",
@@ -1088,7 +1088,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Família só de sangue"
+          "text": "Valor acima dos pardais"
         },
         {
           "id": "b",
@@ -1096,7 +1096,7 @@
         },
         {
           "id": "c",
-          "text": "Valor acima dos pardais"
+          "text": "Família só de sangue"
         }
       ],
       "correctOptionId": "b",
@@ -1104,8 +1104,8 @@
       "evidenceSpan": "descanso para a alma de vocês",
       "feedbackCorrect": "Jeremias já falava de descanso para a alma. Jesus oferece esse descanso.",
       "feedbackWrong": {
-        "a": "A família de sangue não é o tema destes dois textos.",
-        "c": "O valor acima dos pardais é Mateus 10, não o elo com Jeremias."
+        "a": "O valor acima dos pardais é Mateus 10, não o elo com Jeremias.",
+        "c": "A família de sangue não é o tema destes dois textos."
       },
       "hint": "Compare o convite de Jesus com a promessa do profeta.",
       "learningObjective": "Ligar o descanso prometido por Jesus à palavra de Jeremias.",
@@ -1129,7 +1129,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sou eu"
+          "text": "bom ânimo"
         },
         {
           "id": "b",
@@ -1137,16 +1137,16 @@
         },
         {
           "id": "c",
-          "text": "bom ânimo"
+          "text": "Sou eu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sou eu",
       "feedbackCorrect": "Diante do medo, Jesus não fica no escuro: ele se apresenta, Sou eu.",
       "feedbackWrong": {
-        "b": "Não tenham abre o aviso contra o temor, não a apresentação.",
-        "c": "Bom ânimo é o encorajamento, não o modo como ele se nomeia."
+        "a": "Bom ânimo é o encorajamento, não o modo como ele se nomeia.",
+        "b": "Não tenham abre o aviso contra o temor, não a apresentação."
       },
       "hint": "Procure as duas palavras da apresentação.",
       "learningObjective": "Localizar a frase com que Jesus se dá a conhecer.",

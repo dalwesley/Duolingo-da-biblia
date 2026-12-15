@@ -258,31 +258,31 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em Apocalipse 13:3, o que foi curado depois de parecer ferida de morte?",
+      "question": "Em Apocalipse 13:3, que palavra diz o que ocorreu com a ferida mortal?",
       "verseRef": "Apocalipse 13:3",
       "options": [
         {
           "id": "a",
-          "text": "ferida"
+          "text": "curada"
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "mantida"
         },
         {
           "id": "c",
-          "text": "cabeça"
+          "text": "aberta"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "essa ferida mortal foi curada",
-      "feedbackCorrect": "O texto diz que essa ferida mortal foi curada.",
+      "feedbackCorrect": "A ferida mortal foi curada, e a terra se maravilhou.",
       "feedbackWrong": {
-        "b": "A terra se maravilha depois; o que foi curado é a ferida.",
-        "c": "A cabeça aparece ferida; o que o texto diz que foi curado é a ferida."
+        "b": "\"Mantida\" não cabe: o texto diz que a ferida foi curada.",
+        "c": "\"Aberta\" não é o que ocorreu: a ferida mortal foi curada."
       },
-      "hint": "Veja o que o texto diz que foi curado.",
-      "learningObjective": "Lembrar o que foi curado na visão da besta.",
+      "hint": "Uma cabeça parecia golpe fatal; o mundo se espanta e vai atrás.",
+      "learningObjective": "Reconhecer o que ocorreu com a ferida mortal.",
       "evidence": [
         "Apocalipse 13:3"
       ]
@@ -297,7 +297,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Adoram a besta os cujos nomes não estão no Livro da Vida do Cordeiro."
+        "text": "Adoram a besta aqueles cujos nomes não foram inscritos desde a fundação do mundo."
       },
       "options": [
         {
@@ -473,7 +473,7 @@
         "b": "Areia é o lugar de João; o que o dragão deu é autoridade.",
         "c": "Nuvem não aparece aqui; o texto fala em autoridade."
       },
-      "hint": "Veja o que o dragão deu à besta.",
+      "hint": "A terra também se curva à fera e pergunta quem luta com ela.",
       "learningObjective": "Lembrar o que o dragão concedeu e motiva a adoração.",
       "evidence": [
         "Apocalipse 13:4"
@@ -633,7 +633,7 @@
       "feedbackWrong": {
         "default": "Comece pela concessão do dragão; a adoração vem depois."
       },
-      "hint": "A origem do poder vem antes da admiração da terra.",
+      "hint": "O dragão dá poder à besta; a terra adora, e o Livro da Vida não a segue.",
       "learningObjective": "Encadear poder, adoração e a linha do Livro da Vida.",
       "evidence": [
         "Apocalipse 13:2–4"
@@ -651,11 +651,11 @@
         },
         {
           "id": "b",
-          "text": "dragão"
+          "text": "Dragão"
         },
         {
           "id": "c",
-          "text": "leopardo"
+          "text": "Leopardo"
         }
       ],
       "correctOptionId": "a",
@@ -665,7 +665,7 @@
         "b": "O dragão concede poder à besta; o Livro é do Cordeiro.",
         "c": "Leopardo descreve a besta; o Livro é do Cordeiro."
       },
-      "hint": "Veja de quem é o Livro da Vida.",
+      "hint": "Faltam nomes na lista de quem foi morto na origem do mundo.",
       "learningObjective": "Lembrar o termo teológico que marca o Livro da Vida.",
       "evidence": [
         "Apocalipse 13:8"

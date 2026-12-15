@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "um centurião"
+          "text": "Cafarnaum"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "Cafarnaum"
+          "text": "um centurião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um centurião se apresentou a ele, implorando por ajuda",
       "feedbackCorrect": "Quem se apresenta e implora por ajuda é o centurião.",
       "feedbackWrong": {
-        "b": "Por ajuda diz o pedido, não quem se apresentou a Jesus.",
-        "c": "Cafarnaum é o lugar da entrada, não quem se apresentou."
+        "a": "Cafarnaum é o lugar da entrada, não quem se apresentou.",
+        "b": "Por ajuda diz o pedido, não quem se apresentou a Jesus."
       },
       "hint": "Procure a pessoa que chega até Jesus.",
       "learningObjective": "Identificar quem se apresenta a Jesus em Cafarnaum.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Na mesma hora da palavra de Jesus"
+          "text": "Antes de o centurião pedir ajuda"
         },
         {
           "id": "b",
-          "text": "Somente no dia seguinte à fala"
+          "text": "Na mesma hora da palavra de Jesus"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Antes de o centurião pedir ajuda"
+          "text": "Somente no dia seguinte à fala"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "naquela mesma hora, o seu servo foi curado",
       "feedbackCorrect": "Jesus fala, e naquela mesma hora o servo fica curado.",
       "feedbackWrong": {
-        "b": "O texto não adia a cura para o dia seguinte.",
+        "a": "A cura vem depois do pedido, no fim do encontro.",
         "c": "Jesus não entra na casa; a cura é naquela mesma hora.",
-        "d": "A cura vem depois do pedido, no fim do encontro."
+        "d": "O texto não adia a cura para o dia seguinte."
       },
       "hint": "Olhe o momento que o versículo marca depois da fala.",
       "learningObjective": "Reconhecer em que momento o servo foi curado.",
@@ -335,11 +335,11 @@
       "options": [
         {
           "id": "a",
-          "text": "cansado"
+          "text": "febril"
         },
         {
           "id": "b",
-          "text": "febril"
+          "text": "cansado"
         },
         {
           "id": "c",
@@ -351,8 +351,8 @@
       "evidenceSpan": "deitado, paralítico, sofrendo horrivelmente",
       "feedbackCorrect": "O criado estava paralítico, deitado em casa e sofrendo horrivelmente.",
       "feedbackWrong": {
-        "a": "Cansado não está no versículo. A condição citada é outra.",
-        "b": "O texto não fala em febre. Ele nomeia outra condição."
+        "a": "O texto não fala em febre. Ele nomeia outra condição.",
+        "b": "Cansado não está no versículo. A condição citada é outra."
       },
       "hint": "Observe a condição citada entre deitado e sofrendo.",
       "learningObjective": "Lembrar a condição em que o criado se encontrava.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pois"
+          "text": "minhas ordens"
         },
         {
           "id": "b",
-          "text": "minhas ordens"
+          "text": "Pois"
         },
         {
           "id": "c",
           "text": "soldados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pois também eu sou um homem sujeito à autoridade",
       "feedbackCorrect": "Essa palavra abre a razão: a vida sob comando explica o pedido.",
       "feedbackWrong": {
-        "b": "As ordens mostram o comando. O termo que introduz a razão vem antes.",
+        "a": "As ordens mostram o comando. O termo que introduz a razão vem antes.",
         "c": "Soldados são quem obedece. A razão é introduzida por outra palavra."
       },
       "hint": "Veja como ele liga o pedido à vida de comando.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Passa a cura para os soldados que o servem"
-        },
-        {
-          "id": "b",
           "text": "Admite que suas ordens quase nunca se cumprem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Justifica a confiança com a vida de comando que ele tem"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Desfaz o pedido e põe fim ao encontro"
+        },
+        {
+          "id": "d",
+          "text": "Passa a cura para os soldados que o servem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou um homem sujeito à autoridade",
       "feedbackCorrect": "A comparação com as ordens que ele dá explica a confiança do pedido.",
       "feedbackWrong": {
-        "a": "Os soldados ilustram a obediência. Não são enviados para curar.",
-        "b": "O texto mostra o contrário: ele manda, e eles fazem.",
-        "d": "A fala não cancela o pedido. Ela diz por que ele confia."
+        "a": "O texto mostra o contrário: ele manda, e eles fazem.",
+        "c": "A fala não cancela o pedido. Ela diz por que ele confia.",
+        "d": "Os soldados ilustram a obediência. Não são enviados para curar."
       },
       "hint": "Pense no que a comparação acrescenta ao pedido anterior.",
       "learningObjective": "Relacionar a comparação com soldados ao pedido que ele fez.",
@@ -590,23 +590,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "autoridade"
         },
         {
           "id": "b",
-          "text": "autoridade"
+          "text": "lei"
         },
         {
           "id": "c",
           "text": "ordem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sujeito à autoridade",
       "feedbackCorrect": "Ele está sujeito à autoridade, e é isso que explica a confiança numa ordem.",
       "feedbackWrong": {
-        "a": "O texto não fala em lei. Ele nomeia outra coisa a que está sujeito.",
+        "b": "O texto não fala em lei. Ele nomeia outra coisa a que está sujeito.",
         "c": "Ordens aparecem em seguida. A palavra do versículo é outra."
       },
       "hint": "Veja o termo que vem depois de sujeito à.",
@@ -642,11 +642,11 @@
         },
         {
           "id": "b",
-          "text": "O criado vai a Jesus"
+          "text": "Jesus entra na casa"
         },
         {
           "id": "c",
-          "text": "Jesus entra na casa"
+          "text": "O criado vai a Jesus"
         }
       ],
       "correctOptionId": "a",
@@ -654,8 +654,8 @@
       "evidenceSpan": "apenas manda uma palavra",
       "feedbackCorrect": "Nos dois relatos, o centurião pede que Jesus apenas diga uma palavra.",
       "feedbackWrong": {
-        "b": "O criado permanece em casa. Quem fala com Jesus é o centurião.",
-        "c": "Os dois textos recusam a entrada. O pedido é uma palavra."
+        "b": "Os dois textos recusam a entrada. O pedido é uma palavra.",
+        "c": "O criado permanece em casa. Quem fala com Jesus é o centurião."
       },
       "hint": "Compare o pedido que os dois textos fazem a Jesus.",
       "learningObjective": "Relacionar o pedido de Mateus ao mesmo pedido em Lucas.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Em verdade"
+          "text": "ficou admirado"
         },
         {
           "id": "b",
-          "text": "em Israel"
+          "text": "Em verdade"
         },
         {
           "id": "c",
-          "text": "ficou admirado"
+          "text": "em Israel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Jesus ficou admirado ao ouvir isto",
       "feedbackCorrect": "Ao ouvir o centurião, Jesus ficou admirado, e então falou aos que o seguiam.",
       "feedbackWrong": {
-        "a": "Em verdade introduz o que ele vai dizer, não o que ele sentiu.",
-        "b": "Israel é o termo da comparação, não a reação de Jesus."
+        "b": "Em verdade introduz o que ele vai dizer, não o que ele sentiu.",
+        "c": "Israel é o termo da comparação, não a reação de Jesus."
       },
       "hint": "Procure o que Jesus sentiu antes de falar aos que o seguiam.",
       "learningObjective": "Localizar a reação de Jesus que o relato destaca.",
@@ -758,7 +758,7 @@
         },
         {
           "id": "b",
-          "text": "Os patriarcas ficam de fora do Reino dos Céus"
+          "text": "Gente de longe se assenta com os patriarcas"
         },
         {
           "id": "c",
@@ -766,17 +766,17 @@
         },
         {
           "id": "d",
-          "text": "Gente de longe se assenta com os patriarcas"
+          "text": "Os patriarcas ficam de fora do Reino dos Céus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "muitos virão do Oriente e do Ocidente",
       "feedbackCorrect": "Jesus aponta muitos que virão de longe se assentar com os patriarcas.",
       "feedbackWrong": {
         "a": "A admiração não é recusa. Em seguida ele fala de gente à mesa.",
-        "b": "Abraão, Isaque e Jacó estão à mesa, não fora dela.",
-        "c": "O texto abre a mesa a muitos que vêm de longe, não só a Israel."
+        "c": "O texto abre a mesa a muitos que vêm de longe, não só a Israel.",
+        "d": "Abraão, Isaque e Jacó estão à mesa, não fora dela."
       },
       "hint": "Leia quem Jesus diz que virá se sentar à mesa.",
       "learningObjective": "Escolher a leitura que Mateus 8:10–11 sustenta sobre o Reino.",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus recusa o pedido"
+          "text": "A palavra cura à distância"
         },
         {
           "id": "b",
-          "text": "A palavra cura à distância"
+          "text": "Jesus recusa o pedido"
         },
         {
           "id": "c",
           "text": "A cura exige o toque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "naquela mesma hora, o seu servo foi curado",
       "feedbackCorrect": "Nos dois, a palavra de Jesus alcança o doente sem ele estar ao lado.",
       "feedbackWrong": {
-        "a": "Jesus não recusa. Nos dois relatos a cura acontece.",
+        "b": "Jesus não recusa. Nos dois relatos a cura acontece.",
         "c": "Nenhum dos dois textos exige toque. A palavra alcança o doente."
       },
       "hint": "Veja onde está o doente quando a palavra é dita.",

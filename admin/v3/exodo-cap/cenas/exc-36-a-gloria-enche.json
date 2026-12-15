@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "Releia Êxodo 40:34."
       },
-      "hint": "O que a glória fez?",
+      "hint": "Observe a nuvem sobre a tenda e a glória no interior.",
       "learningObjective": "Observar a glória que enche.",
       "evidence": [
         "Êxodo 40:34"
@@ -196,26 +196,26 @@
       "options": [
         {
           "id": "a",
-          "text": "glória"
-        },
-        {
-          "id": "b",
           "text": "tabernáculo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nuvem"
+        },
+        {
+          "id": "c",
+          "text": "glória"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a nuvem cobriu a tenda",
       "feedbackCorrect": "A nuvem cobriu a tenda.",
       "feedbackWrong": {
-        "a": "A glória encheu; quem cobriu foi a nuvem.",
-        "b": "Tabernáculo é o que foi enchido."
+        "a": "Tabernáculo é o que foi enchido.",
+        "c": "A glória encheu; quem cobriu foi a nuvem."
       },
-      "hint": "O que cobriu a tenda?",
+      "hint": "Note o que se põe sobre a tenda da congregação.",
       "learningObjective": "Identificar a nuvem.",
       "evidence": [
         "Êxodo 40:34"
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo o impediu"
+          "text": "A nuvem permanecia e a glória enchia"
         },
         {
           "id": "b",
-          "text": "Faltava o propiciatório"
+          "text": "O povo o impediu"
         },
         {
           "id": "c",
@@ -248,19 +248,19 @@
         },
         {
           "id": "d",
-          "text": "A nuvem permanecia e a glória enchia"
+          "text": "Faltava o propiciatório"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois a nuvem permanecia sobre ela, e a glória do SENHOR enchia",
       "feedbackCorrect": "Nuvem e glória impediam a entrada.",
       "feedbackWrong": {
-        "a": "Não é o povo.",
-        "b": "O texto aponta nuvem e glória.",
-        "c": "O motivo é a presença."
+        "b": "Não é o povo.",
+        "c": "O motivo é a presença.",
+        "d": "O texto aponta nuvem e glória."
       },
-      "hint": "Leia o \"pois\".",
+      "hint": "Note o motivo de Moisés não conseguir entrar.",
       "learningObjective": "Observar o motivo da exclusão.",
       "evidence": [
         "Êxodo 40:35"
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "encheu"
+          "text": "vendeu"
         },
         {
           "id": "b",
@@ -334,18 +334,18 @@
         },
         {
           "id": "c",
-          "text": "vendeu"
+          "text": "encheu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "A glória encheu o tabernáculo.",
       "feedbackWrong": {
-        "b": "Não evitou.",
-        "c": "O verbo é encheu."
+        "a": "O verbo é encheu.",
+        "b": "Não evitou."
       },
-      "hint": "O que a glória fez ao tabernáculo?",
+      "hint": "Repare na ação da glória em relação ao tabernáculo.",
       "learningObjective": "Lembrar que a glória encheu.",
       "evidence": [
         "Êxodo 40:34"
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tenda"
+          "text": "Moisés"
         },
         {
           "id": "b",
@@ -457,7 +457,7 @@
         },
         {
           "id": "c",
-          "text": "Moisés"
+          "text": "tenda"
         }
       ],
       "correctOptionId": "b",
@@ -465,10 +465,10 @@
       "evidenceSpan": "pois a nuvem permanecia sobre ela",
       "feedbackCorrect": "\"Pois\" introduz nuvem e glória como motivo.",
       "feedbackWrong": {
-        "a": "Tenda é o lugar.",
-        "c": "Moisés é quem não entra."
+        "a": "Moisés é quem não entra.",
+        "c": "Tenda é o lugar."
       },
-      "hint": "Qual palavra precede \"a nuvem permanecia\"?",
+      "hint": "Note o motivo de a entrada estar fechada para Moisés.",
       "learningObjective": "Tocar o marcador de causa.",
       "evidence": [
         "Êxodo 40:35"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Eleva-se: seguem; não se eleva: ficam"
-        },
-        {
-          "id": "b",
-          "text": "A nuvem nunca se move"
-        },
-        {
-          "id": "c",
           "text": "Israel ignora a nuvem"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Só à noite a nuvem importa"
+        },
+        {
+          "id": "c",
+          "text": "Sobe: andam; parada: ficam"
+        },
+        {
+          "id": "d",
+          "text": "A nuvem nunca se move"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não se moviam até o dia em que ela se elevava",
       "feedbackCorrect": "A nuvem governa o partir e o ficar.",
       "feedbackWrong": {
-        "b": "Ela se eleva.",
-        "c": "Eles seguem a nuvem.",
-        "d": "Há nuvem de dia e fogo à noite."
+        "a": "Eles seguem a nuvem.",
+        "b": "Há nuvem de dia e fogo à noite.",
+        "d": "Ela se eleva."
       },
       "hint": "Compare elevar e não levantar.",
       "learningObjective": "Relacionar nuvem e jornada.",
@@ -580,26 +580,26 @@
       "options": [
         {
           "id": "a",
-          "text": "ouro"
-        },
-        {
-          "id": "b",
           "text": "gelo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fogo"
+        },
+        {
+          "id": "c",
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "à noite havia fogo nele",
       "feedbackCorrect": "À noite havia fogo nele.",
       "feedbackWrong": {
-        "a": "O texto diz fogo.",
-        "b": "Não é gelo."
+        "a": "Não é gelo.",
+        "c": "O texto diz fogo."
       },
-      "hint": "À noite havia ___.",
+      "hint": "De dia a nuvem repousa, à vista de Israel nas jornadas.",
       "learningObjective": "Lembrar o fogo noturno.",
       "evidence": [
         "Êxodo 40:38"
@@ -628,7 +628,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória que enche a casa"
+          "text": "Altar vazio"
         },
         {
           "id": "b",
@@ -636,16 +636,16 @@
         },
         {
           "id": "c",
-          "text": "Altar vazio"
+          "text": "Glória que enche a casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "Nos dois textos a glória enche a casa de Deus.",
       "feedbackWrong": {
-        "b": "O elo é a glória que enche.",
-        "c": "Há enchimento, não vazio."
+        "a": "Há enchimento, não vazio.",
+        "b": "O elo é a glória que enche."
       },
       "hint": "O que a glória faz à casa?",
       "learningObjective": "Relacionar glória em Êxodo e Reis.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "nuvem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dia"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se, porém, a nuvem não se levantava",
       "feedbackCorrect": "\"Porém\" introduz o contraste de não se mover.",
       "feedbackWrong": {
-        "b": "Nuvem é o sujeito.",
-        "c": "Dia é o tempo da elevação."
+        "a": "Nuvem é o sujeito.",
+        "b": "Dia é o tempo da elevação."
       },
       "hint": "Qual palavra vem após \"Se,\"?",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -745,11 +745,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel marcha sem olhar a nuvem"
+          "text": "É só um depósito de utensílios"
         },
         {
           "id": "b",
-          "text": "É só um depósito de utensílios"
+          "text": "Israel marcha sem olhar a nuvem"
         },
         {
           "id": "c",
@@ -765,8 +765,8 @@
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "Glória que enche e nuvem que guia mostram habitação real.",
       "feedbackWrong": {
-        "a": "Eles seguem a nuvem.",
-        "b": "Há glória e guia.",
+        "a": "Há glória e guia.",
+        "b": "Eles seguem a nuvem.",
         "c": "A glória encheu o tabernáculo."
       },
       "hint": "Una glória e jornadas.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece pela glória; Reis vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "A glória que enche o tabernáculo guia as jornadas; Reis vê a Casa cheia.",
       "learningObjective": "Ver o fio da glória na Escritura.",
       "evidence": [
         "Êxodo 40:34",
@@ -842,22 +842,22 @@
         },
         {
           "id": "b",
-          "text": "glória"
+          "text": "sombra"
         },
         {
           "id": "c",
-          "text": "sombra"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória do SENHOR encheu",
       "feedbackCorrect": "A glória do SENHOR encheu o tabernáculo.",
       "feedbackWrong": {
         "a": "Não é ira.",
-        "c": "O termo é glória."
+        "b": "O termo é glória."
       },
-      "hint": "A ___ do SENHOR encheu.",
+      "hint": "A nuvem já cobria a tenda da reunião.",
       "learningObjective": "Lembrar o termo glória.",
       "evidence": [
         "Êxodo 40:34"
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória só no passado"
+          "text": "Deus habita com o povo"
         },
         {
           "id": "b",
-          "text": "Tenda abandonada"
+          "text": "Glória só no passado"
         },
         {
           "id": "c",
-          "text": "Deus habita com o povo"
+          "text": "Tenda abandonada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "A habitação de Deus com o povo une os textos.",
       "feedbackWrong": {
-        "a": "Apocalipse aponta habitação futura.",
-        "b": "Há enchimento, não abandono."
+        "b": "Apocalipse aponta habitação futura.",
+        "c": "Há enchimento, não abandono."
       },
       "hint": "O que Deus faz com o seu povo?",
       "learningObjective": "Ligar habitação em Êxodo e Apocalipse.",

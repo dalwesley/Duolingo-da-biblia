@@ -201,26 +201,26 @@
       "options": [
         {
           "id": "a",
-          "text": "três dobras"
-        },
-        {
-          "id": "b",
           "text": "alguém prevalecer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "os dois"
+        },
+        {
+          "id": "c",
+          "text": "três dobras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o cordão de três dobras não se rompe facilmente",
       "feedbackCorrect": "É o cordão de três dobras que não se rompe facilmente.",
       "feedbackWrong": {
-        "b": "Isso descreve o ataque; o que resiste é o cordão.",
-        "c": "Os dois resistem juntos; a imagem final é o cordão."
+        "a": "Isso descreve o ataque; o que resiste é o cordão.",
+        "b": "Os dois resistem juntos; a imagem final é o cordão."
       },
-      "hint": "Leia a última frase do versículo.",
+      "hint": "Repare na imagem do cordão que resiste.",
       "learningObjective": "Identificar o cordão de três dobras.",
       "evidence": [
         "Eclesiastes 4:12"
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O outro o levanta"
+          "text": "O solitário fica mais rico"
         },
         {
           "id": "b",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "O solitário fica mais rico"
+          "text": "O outro o levanta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "se um cair, o outro o levanta",
       "feedbackCorrect": "Se um cair, o outro o levanta.",
       "feedbackWrong": {
+        "a": "O versículo fala de queda e ajuda, não de riqueza.",
         "b": "O texto mostra o contrário: um levanta o outro.",
-        "c": "Há quem ajude quando há companhia.",
-        "d": "O versículo fala de queda e ajuda, não de riqueza."
+        "c": "Há quem ajude quando há companhia."
       },
       "hint": "Veja o que o outro faz quando um cai.",
       "learningObjective": "Reconhecer a ajuda mútua na queda.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Melhor é serem dois\"; o trabalho fecha a frase."
       },
-      "hint": "Siga comparação → pois → trabalho.",
+      "hint": "Note o pois que justifica a comparação dos dois.",
       "learningObjective": "Seguir a ordem literal de 4:9.",
       "evidence": [
         "Eclesiastes 4:9"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Solidão sem fim no trabalho"
-        },
-        {
-          "id": "b",
           "text": "Companhia abundante e leve"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pergunta clara sobre o bem"
+        },
+        {
+          "id": "c",
+          "text": "Solidão sem fim no trabalho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de todo o seu trabalho não há fim",
       "feedbackCorrect": "O contexto da solidão aparece no trabalho sem fim e sem ninguém.",
       "feedbackWrong": {
-        "b": "O versículo descreve quem não tem ninguém.",
-        "c": "Ele justamente não faz a pergunta sobre o bem."
+        "a": "O versículo descreve quem não tem ninguém.",
+        "b": "Ele justamente não faz a pergunta sobre o bem."
       },
       "hint": "Veja o que falta a esse homem.",
       "learningObjective": "Ligar o contexto à solidão no trabalho.",
@@ -494,31 +494,31 @@
       "options": [
         {
           "id": "a",
-          "text": "São melhores dois porque a recompensa do trabalho melhora"
-        },
-        {
-          "id": "b",
           "text": "São melhores dois porque o trabalho desaparece"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "São melhores dois porque a solidão enriquece"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "São melhores dois porque ninguém nunca cai"
+        },
+        {
+          "id": "d",
+          "text": "São melhores dois porque a recompensa do trabalho melhora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
       "feedbackCorrect": "O \"pois\" dá a causa: melhor recompensa pelo trabalho.",
       "feedbackWrong": {
-        "b": "O trabalho continua; a recompensa é que melhora.",
-        "c": "A solidão é o problema da cena, não a solução.",
-        "d": "4:10 admite a queda; a ajuda é o ponto."
+        "a": "O trabalho continua; a recompensa é que melhora.",
+        "b": "A solidão é o problema da cena, não a solução.",
+        "c": "4:10 admite a queda; a ajuda é o ponto."
       },
-      "hint": "Leia o que vem depois de \"pois\".",
+      "hint": "Note a causa ligada à recompensa do trabalho.",
       "learningObjective": "Ligar a vantagem dos dois à recompensa.",
       "evidence": [
         "Eclesiastes 4:9"
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo solitário; o cordão fecha a cena."
       },
-      "hint": "Siga solidão → dois → cordão.",
+      "hint": "Note a companhia que responde à solidão sem pergunta.",
       "learningObjective": "Ordenar a estrutura do argumento sobre companhia.",
       "evidence": [
         "Eclesiastes 4:7–12"
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não se rompe"
-        },
-        {
-          "id": "b",
           "text": "alguém prevalecer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "contra um"
+        },
+        {
+          "id": "c",
+          "text": "não se rompe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não se rompe facilmente",
       "feedbackCorrect": "A força aparece assim: o cordão não se rompe facilmente.",
       "feedbackWrong": {
-        "b": "Isso descreve o ataque, não a resistência.",
-        "c": "Isso nomeia o alvo; a resistência está no cordão."
+        "a": "Isso descreve o ataque, não a resistência.",
+        "b": "Isso nomeia o alvo; a resistência está no cordão."
       },
       "hint": "Veja o que o cordão não faz facilmente.",
       "learningObjective": "Sustentar com o texto a força da união.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Companhia é graça que sustenta e não se quebra fácil"
-        },
-        {
-          "id": "b",
-          "text": "O forte deve evitar qualquer ajuda"
-        },
-        {
-          "id": "c",
           "text": "O solitário do texto já pergunta para quem trabalha"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Dois juntos sempre enfraquecem o trabalho"
+        },
+        {
+          "id": "c",
+          "text": "Companhia é graça que sustenta e não se quebra fácil"
+        },
+        {
+          "id": "d",
+          "text": "O forte deve evitar qualquer ajuda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o cordão de três dobras não se rompe facilmente",
       "feedbackCorrect": "Melhor recompensa, levantamento mútuo e cordão resistente sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "O texto elogia a ajuda e lamenta a solidão.",
-        "c": "4:8 diz que ele não faz essa pergunta.",
-        "d": "4:9 fala de melhor recompensa a dois."
+        "a": "4:8 diz que ele não faz essa pergunta.",
+        "b": "4:9 fala de melhor recompensa a dois.",
+        "d": "O texto elogia a ajuda e lamenta a solidão."
       },
       "hint": "Una 4:9 com a imagem do cordão.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo solitário; o cordão fecha o arco."
       },
-      "hint": "Siga solidão → ajuda → cordão.",
+      "hint": "Observe a união que responde a quem trabalha sem ninguém.",
       "learningObjective": "Ver o encadeamento da solidão à união forte.",
       "evidence": [
         "Eclesiastes 4:8–12"
@@ -886,23 +886,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Estimular-se na comunhão"
+          "text": "Abandonar toda reunião"
         },
         {
           "id": "b",
-          "text": "Abandonar toda reunião"
+          "text": "Estimular-se na comunhão"
         },
         {
           "id": "c",
           "text": "Preferir cair sozinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se um cair, o outro o levanta",
       "feedbackCorrect": "Os dois textos valorizam a comunhão que sustenta o outro.",
       "feedbackWrong": {
-        "b": "Hebreus e Eclesiastes apontam para a ajuda mútua.",
+        "a": "Hebreus e Eclesiastes apontam para a ajuda mútua.",
         "c": "O texto lamenta quem cai sem ajuda."
       },
       "hint": "Compare o levantar mútuo com o estimular-se.",

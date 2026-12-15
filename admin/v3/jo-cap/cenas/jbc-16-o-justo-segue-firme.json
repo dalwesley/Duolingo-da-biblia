@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "justo"
+          "text": "caminho"
         },
         {
           "id": "b",
-          "text": "caminho"
+          "text": "justo"
         },
         {
           "id": "c",
           "text": "força"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O justo prossegue no seu caminho",
       "feedbackCorrect": "O justo prossegue.",
       "feedbackWrong": {
-        "b": "Caminho é onde ele prossegue.",
+        "a": "Caminho é onde ele prossegue.",
         "c": "Força é o que cresce no puro."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Note quem não para de andar.",
       "learningObjective": "Identificar o justo.",
       "evidence": [
         "Jó 17:9"
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A sepultura"
+          "text": "O túmulo"
         },
         {
           "id": "b",
@@ -269,7 +269,7 @@
         "c": "Não há templo.",
         "d": "Não há festa."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare no que resta à frente dos dias.",
       "learningObjective": "Observar o horizonte de Jó.",
       "evidence": [
         "Jó 17:1"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fiador"
+          "text": "provérbio"
         },
         {
           "id": "b",
-          "text": "zombador"
+          "text": "fiador"
         },
         {
           "id": "c",
-          "text": "provérbio"
+          "text": "zombador"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sê o meu fiador para contigo",
       "feedbackCorrect": "A palavra é fiador.",
       "feedbackWrong": {
-        "b": "Zombadores estão em 17:2.",
-        "c": "Provérbio está em 17:6."
+        "a": "Provérbio está em 17:6.",
+        "c": "Zombadores estão em 17:2."
       },
       "hint": "Veja o pedido.",
       "learningObjective": "Lembrar o pedido de Jó.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Vitória dos zombadores"
+          "text": "Fim sem esperança"
         },
         {
           "id": "c",
-          "text": "Fim sem esperança"
+          "text": "Vitória dos zombadores"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "O justo prossegue no seu caminho",
       "feedbackCorrect": "O justo ainda segue.",
       "feedbackWrong": {
-        "b": "17:4 nega exaltação deles.",
-        "c": "17:9 afirma prosseguir."
+        "b": "17:9 afirma prosseguir.",
+        "c": "17:4 nega exaltação deles."
       },
       "hint": "Pense no verbo do justo.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "por isso"
+          "text": "entendimento"
         },
         {
           "id": "b",
@@ -466,18 +466,18 @@
         },
         {
           "id": "c",
-          "text": "entendimento"
+          "text": "por isso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por isso não os exaltarás",
       "feedbackCorrect": "Por isso marca o resultado.",
       "feedbackWrong": {
-        "b": "Coração é onde o entendimento foi oculto.",
-        "c": "Entendimento é o que foi oculto."
+        "a": "Entendimento é o que foi oculto.",
+        "b": "Coração é onde o entendimento foi oculto."
       },
-      "hint": "Procure a expressão do resultado.",
+      "hint": "Eles não serão exaltados.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Jó 17:4"
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Responde à sepultura e aos zombadores com perseverança do justo"
+          "text": "O justo segue apesar dos zombadores"
         },
         {
           "id": "b",
@@ -506,11 +506,11 @@
         },
         {
           "id": "c",
-          "text": "Afirma que os zombadores são justos"
+          "text": "Diz que o justo para no caminho"
         },
         {
           "id": "d",
-          "text": "Diz que o justo para no caminho"
+          "text": "Afirma que os zombadores são justos"
         }
       ],
       "correctOptionId": "a",
@@ -519,8 +519,8 @@
       "feedbackCorrect": "Da humilhação à perseverança.",
       "feedbackWrong": {
         "b": "17:1 fala da sepultura.",
-        "c": "17:2 fala de zombadores.",
-        "d": "17:9 diz prossegue."
+        "c": "17:9 diz prossegue.",
+        "d": "17:2 fala de zombadores."
       },
       "hint": "Una o começo e o fim.",
       "learningObjective": "Relacionar dor e caminho.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela sepultura."
       },
-      "hint": "Pense: sepultura → fiador → caminho.",
+      "hint": "Siga o aperto e a firmeza que ainda resta nele.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 17:1–9"
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "provérbio"
+          "text": "sacerdote"
         },
         {
           "id": "b",
@@ -596,18 +596,18 @@
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "provérbio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fui colocado como um provérbio",
       "feedbackCorrect": "A palavra é provérbio.",
       "feedbackWrong": {
-        "b": "Não há rei.",
-        "c": "Não há sacerdote."
+        "a": "Não há sacerdote.",
+        "b": "Não há rei."
       },
-      "hint": "Veja a comparação.",
+      "hint": "Repare na figura em que ele foi posto.",
       "learningObjective": "Lembrar a humilhação pública.",
       "evidence": [
         "Jó 17:6"
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor conhece o caminho"
+          "text": "Templo sem luz"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Templo sem luz"
+          "text": "Senhor conhece o caminho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O justo prossegue no seu caminho",
       "feedbackCorrect": "Nos dois textos, o caminho do justo permanece.",
       "feedbackWrong": {
-        "b": "Não há lista de inimigos.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "b": "Não há lista de inimigos."
       },
       "hint": "Compare o caminho do justo.",
       "learningObjective": "Relacionar Jó ao Salmo.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cresce cada vez"
+          "text": "coração puro"
         },
         {
           "id": "b",
@@ -720,18 +720,18 @@
         },
         {
           "id": "c",
-          "text": "coração puro"
+          "text": "cresce cada vez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cresce cada vez mais em força",
       "feedbackCorrect": "O crescimento sustenta a força.",
       "feedbackWrong": {
-        "b": "Caminho é do justo.",
-        "c": "Coração puro nomeia quem cresce."
+        "a": "Coração puro nomeia quem cresce.",
+        "b": "Caminho é do justo."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no que aumenta em quem é limpo por dentro.",
       "learningObjective": "Sustentar a leitura da força.",
       "evidence": [
         "Jó 17:9"
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A dor não apaga a distinção: o reto ainda segura o caminho"
+          "text": "O justo abandona o caminho"
         },
         {
           "id": "b",
@@ -760,20 +760,20 @@
         },
         {
           "id": "c",
-          "text": "O justo abandona o caminho"
+          "text": "O reto ainda segura o caminho"
         },
         {
           "id": "d",
           "text": "Jó não pede fiador a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O justo prossegue no seu caminho",
       "feedbackCorrect": "Sepultura e perseverança sustentam a leitura.",
       "feedbackWrong": {
+        "a": "17:9 diz prossegue.",
         "b": "17:4 nega exaltação.",
-        "c": "17:9 diz prossegue.",
         "d": "17:3 pede fiador."
       },
       "hint": "Una 17:1 e 17:9.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó."
       },
-      "hint": "Siga: Jó → Salmo → Provérbios.",
+      "hint": "Siga a afirmação de um homem e o eco que outros livros dão.",
       "learningObjective": "Ver o fio do caminho.",
       "evidence": [
         "Jó 17:9",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "prossegue"
+          "text": "zomba"
         },
         {
           "id": "b",
@@ -852,16 +852,16 @@
         },
         {
           "id": "c",
-          "text": "zomba"
+          "text": "prossegue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O justo prossegue no seu caminho",
       "feedbackCorrect": "O termo é prossegue.",
       "feedbackWrong": {
-        "b": "O texto não diz desiste.",
-        "c": "Zombadores estão em 17:2."
+        "a": "Zombadores estão em 17:2.",
+        "b": "O texto não diz desiste."
       },
       "hint": "Veja o verbo do justo.",
       "learningObjective": "Lembrar o termo teológico.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Correr com perseverança"
+          "text": "Templo sem véu"
         },
         {
           "id": "b",
-          "text": "Lista de anjos"
+          "text": "Correr com perseverança"
         },
         {
           "id": "c",
-          "text": "Templo sem véu"
+          "text": "Lista de anjos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O justo prossegue no seu caminho",
       "feedbackCorrect": "Nos dois textos, há perseverança no caminho.",
       "feedbackWrong": {
-        "b": "Não há lista de anjos.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "c": "Não há lista de anjos."
       },
       "hint": "Compare perseverança e caminho.",
       "learningObjective": "Ligar Jó a Hebreus.",

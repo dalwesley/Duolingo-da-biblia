@@ -217,11 +217,11 @@
         },
         {
           "id": "b",
-          "text": "fiel testemunha"
+          "text": "meu nome"
         },
         {
           "id": "c",
-          "text": "meu nome"
+          "text": "fiel testemunha"
         }
       ],
       "correctOptionId": "a",
@@ -229,8 +229,8 @@
       "evidenceSpan": "onde se encontra o trono de Satanás",
       "feedbackCorrect": "Pérgamo mora onde está o trono de Satanás, e mesmo assim mantém o nome de Cristo.",
       "feedbackWrong": {
-        "b": "Antipas é a fiel testemunha; o lugar tem o trono de Satanás.",
-        "c": "O nome é o que eles mantêm; o lugar tem o trono de Satanás."
+        "b": "O nome é o que eles mantêm; o lugar tem o trono de Satanás.",
+        "c": "Antipas é a fiel testemunha; o lugar tem o trono de Satanás."
       },
       "hint": "Leia o que o texto diz sobre o lugar onde você mora.",
       "learningObjective": "Identificar a pressão do lugar de Pérgamo.",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque ela é morna, nem quente nem fria"
-        },
-        {
-          "id": "b",
           "text": "Porque ela é pobre demais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porque ela não tem porta"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Porque ela já é quente demais"
+        },
+        {
+          "id": "d",
+          "text": "Porque ela é morna"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "porque você é morno e nem quente nem frio",
       "feedbackCorrect": "A causa é a mornidão: nem quente nem frio.",
       "feedbackWrong": {
-        "b": "Ela se diz rica; o problema é ser morna.",
-        "c": "A porta aparece depois; aqui o problema é a mornidão.",
-        "d": "Cristo deseja que fosse fria ou quente, não morna."
+        "a": "Ela se diz rica; o problema é ser morna.",
+        "b": "A porta aparece depois; aqui o problema é a mornidão.",
+        "c": "Cristo deseja que fosse fria ou quente, não morna."
       },
       "hint": "Procure a palavra \"porque\" no versículo.",
       "learningObjective": "Observar a causa do juízo a Laodiceia.",
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "Comece pelo arrebatamento; quem está no trono fecha o versículo."
       },
-      "hint": "O versículo começa com \"Imediatamente\".",
+      "hint": "Note o arrebatamento ligado a quem ocupa o trono.",
       "learningObjective": "Reconhecer a sequência de Apocalipse 4:2.",
       "evidence": [
         "Apocalipse 4:2"
@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "maná"
+          "text": "trono"
         },
         {
           "id": "b",
@@ -351,16 +351,16 @@
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "maná"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ao vencedor, darei do maná escondido",
       "feedbackCorrect": "Ao vencedor, Cristo dá do maná escondido e uma pedrinha branca.",
       "feedbackWrong": {
-        "b": "Não é ouro neste versículo; é maná escondido.",
-        "c": "O trono aparece em outras cartas; aqui é o maná."
+        "a": "O trono aparece em outras cartas; aqui é o maná.",
+        "b": "Não é ouro neste versículo; é maná escondido."
       },
       "hint": "Veja o primeiro presente ao vencedor.",
       "learningObjective": "Lembrar a promessa do maná a Pérgamo.",
@@ -391,7 +391,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Adoração contínua a Deus"
+          "text": "Trono vazio sem Senhor"
         },
         {
           "id": "b",
@@ -399,16 +399,16 @@
         },
         {
           "id": "c",
-          "text": "Trono vazio sem Senhor"
+          "text": "Adoração contínua a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não descansavam nem de dia nem de noite, proclamando: Santo, Santo, Santo",
       "feedbackCorrect": "Dia e noite o céu proclama: Santo, Santo, Santo é o Senhor Deus.",
       "feedbackWrong": {
-        "b": "Eles não descansam: proclamam sem parar.",
-        "c": "O Senhor Deus, o Todo-Poderoso, é o centro do cântico."
+        "a": "O Senhor Deus, o Todo-Poderoso, é o centro do cântico.",
+        "b": "Eles não descansam: proclamam sem parar."
       },
       "hint": "Veja o que eles fazem de dia e de noite.",
       "learningObjective": "Ligar o trono à adoração contínua.",
@@ -431,23 +431,23 @@
       "options": [
         {
           "id": "a",
-          "text": "bato"
+          "text": "cearei"
         },
         {
           "id": "b",
-          "text": "cearei"
+          "text": "bato"
         },
         {
           "id": "c",
           "text": "casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que estou à porta e bato",
       "feedbackCorrect": "Cristo não arromba: ele está à porta e bate.",
       "feedbackWrong": {
-        "b": "\"Cearei\" é a promessa a quem abrir; o gesto à porta é bater.",
+        "a": "\"Cearei\" é a promessa a quem abrir; o gesto à porta é bater.",
         "c": "\"Casa\" é o lugar da ceia; o gesto é \"bato\"."
       },
       "hint": "Leia o verbo logo depois de \"à porta\".",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece pela vinda com as nuvens; o lamento fecha o movimento."
       },
-      "hint": "O versículo começa com \"Eis que vem\".",
+      "hint": "Note a vinda pública ligada ao lamento das tribos.",
       "learningObjective": "Reconhecer a sequência da vinda em 1:7.",
       "evidence": [
         "Apocalipse 1:7"
@@ -550,23 +550,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "Assim"
         },
         {
           "id": "b",
-          "text": "Assim"
+          "text": "porque"
         },
         {
           "id": "c",
           "text": "boca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque você é morno e nem quente nem frio",
       "feedbackCorrect": "\"Porque\" liga a mornidão à decisão de vomitar.",
       "feedbackWrong": {
-        "b": "\"Assim\" introduz a conclusão; a causa é \"porque\".",
+        "a": "\"Assim\" introduz a conclusão; a causa é \"porque\".",
         "c": "\"Boca\" é o lugar da imagem; a causa é \"porque\"."
       },
       "hint": "Procure a palavra que explica o motivo.",
@@ -594,15 +594,15 @@
         },
         {
           "id": "b",
-          "text": "Cristo abandona a igreja sem nenhum convite"
+          "text": "Só anjos podem abrir a porta a Cristo"
         },
         {
           "id": "c",
-          "text": "A riqueza dela torna a porta desnecessária"
+          "text": "Cristo abandona a igreja sem nenhum convite"
         },
         {
           "id": "d",
-          "text": "Só anjos podem abrir a porta a Cristo"
+          "text": "A riqueza dela torna a porta desnecessária"
         }
       ],
       "correctOptionId": "a",
@@ -610,9 +610,9 @@
       "evidenceSpan": "Eis que estou à porta e bato",
       "feedbackCorrect": "Depois da repreensão, Cristo ainda está à porta: amor e disciplina juntos.",
       "feedbackWrong": {
-        "b": "Ele bate e promete ceiar com quem abrir.",
-        "c": "A riqueza falsa não cancela o convite.",
-        "d": "O texto diz: se alguém ouvir e abrir."
+        "b": "O texto diz: se alguém ouvir e abrir.",
+        "c": "Ele bate e promete ceiar com quem abrir.",
+        "d": "A riqueza falsa não cancela o convite."
       },
       "hint": "Veja o que Cristo faz depois de repreender.",
       "learningObjective": "Relacionar repreensão e convite em Laodiceia.",
@@ -680,24 +680,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "sempre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nunca"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Tenho, porém, contra você algumas coisas",
       "feedbackCorrect": "\"Porém\" vira a página: fidelidade reconhecida, e ainda assim há correção.",
       "feedbackWrong": {
-        "b": "Não é \"sempre\": o contraste vem com \"porém\".",
-        "c": "Não é \"nunca\": o marcador é \"porém\"."
+        "a": "Não é \"sempre\": o contraste vem com \"porém\".",
+        "b": "Não é \"nunca\": o marcador é \"porém\"."
       },
       "hint": "A palavra curta entre vírgulas no começo.",
       "learningObjective": "Lembrar o marcador de contraste em Pérgamo.",
@@ -732,11 +732,11 @@
         },
         {
           "id": "b",
-          "text": "Queda de Babilônia"
+          "text": "Lista das sete igrejas"
         },
         {
           "id": "c",
-          "text": "Lista das sete igrejas"
+          "text": "Queda de Babilônia"
         }
       ],
       "correctOptionId": "a",
@@ -744,8 +744,8 @@
       "evidenceSpan": "Santo, Santo, Santo é o Senhor Deus, o Todo-Poderoso",
       "feedbackCorrect": "O cântico do trono ecoa Isaías: a santidade de Deus é proclamada sem descanso.",
       "feedbackWrong": {
-        "b": "A ponte é o cântico triplo \"santo\", não Babilônia.",
-        "c": "As igrejas estão nos caps. 1–3; aqui é a adoração."
+        "b": "As igrejas estão nos caps. 1–3; aqui é a adoração.",
+        "c": "A ponte é o cântico triplo \"santo\", não Babilônia."
       },
       "hint": "Compare as três palavras repetidas nos dois textos.",
       "learningObjective": "Relacionar a adoração de Apocalipse 4 a Isaías 6.",
@@ -769,24 +769,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pelo"
-        },
-        {
-          "id": "b",
           "text": "ama"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "terra"
+        },
+        {
+          "id": "c",
+          "text": "pelo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pelo seu sangue, nos libertou dos nossos pecados",
       "feedbackCorrect": "\"Pelo\" aponta a causa: o sangue de Jesus.",
       "feedbackWrong": {
-        "b": "\"Ama\" diz o amor; o meio da libertação é \"pelo\".",
-        "c": "\"Terra\" faz parte do título de soberano; o meio é \"pelo\"."
+        "a": "\"Ama\" diz o amor; o meio da libertação é \"pelo\".",
+        "b": "\"Terra\" faz parte do título de soberano; o meio é \"pelo\"."
       },
       "hint": "Procure a palavra curta antes de \"seu sangue\".",
       "learningObjective": "Reconhecer o marcador de causa da libertação.",
@@ -832,7 +832,7 @@
       "feedbackWrong": {
         "default": "Comece pela disciplina por amor; a porta fecha o movimento."
       },
-      "hint": "A porta vem depois do chamado ao arrependimento.",
+      "hint": "Cristo disciplina quem ama, chama ao zelo e bate à porta para cear.",
       "learningObjective": "Compreender disciplina e convite em Laodiceia.",
       "evidence": [
         "Apocalipse 3:19–20"
@@ -889,23 +889,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Estou rico"
+          "text": "miserável"
         },
         {
           "id": "b",
-          "text": "miserável"
+          "text": "Estou rico"
         },
         {
           "id": "c",
           "text": "coisa alguma"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não sabe que é infeliz, sim, miserável, pobre, cego e nu",
       "feedbackCorrect": "Ela se diz rica; Cristo a chama miserável, pobre, cega e nua.",
       "feedbackWrong": {
-        "a": "\"Estou rico\" é a fala dela; a leitura de Cristo vem depois.",
+        "b": "\"Estou rico\" é a fala dela; a leitura de Cristo vem depois.",
         "c": "\"Coisa alguma\" completa a jactância; o veredito é \"miserável\"."
       },
       "hint": "Procure o julgamento de Cristo, não a fala da igreja.",
@@ -929,29 +929,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele disciplina por amor e ainda convida à ceia"
+          "text": "Só quem nunca errou ouve a voz à porta"
         },
         {
           "id": "b",
-          "text": "Disciplina significa abandono sem convite"
-        },
-        {
-          "id": "c",
           "text": "Riqueza material prova comunhão com Deus"
         },
         {
+          "id": "c",
+          "text": "Ele disciplina por amor e ainda convida à ceia"
+        },
+        {
           "id": "d",
-          "text": "Só quem nunca errou ouve a voz à porta"
+          "text": "Disciplina significa abandono sem convite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu repreendo e disciplino a quantos amo",
       "feedbackCorrect": "Amor disciplina e, em seguida, bate à porta: correção e convite juntos.",
       "feedbackWrong": {
-        "b": "Depois da disciplina, ele está à porta e bate.",
-        "c": "Laodiceia se diz rica e é chamada nua.",
-        "d": "O texto diz: se alguém ouvir e abrir."
+        "a": "O texto diz: se alguém ouvir e abrir.",
+        "b": "Laodiceia se diz rica e é chamada nua.",
+        "d": "Depois da disciplina, ele está à porta e bate."
       },
       "hint": "Una a disciplina de 3:19 com a porta em 3:20.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre disciplina.",
@@ -1021,24 +1021,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo-Poderoso"
-        },
-        {
-          "id": "b",
           "text": "Desconhecido"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ausente"
+        },
+        {
+          "id": "c",
+          "text": "Todo-Poderoso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Santo, Santo, Santo é o Senhor Deus, o Todo-Poderoso",
       "feedbackCorrect": "O cântico nomeia o Senhor Deus como o Todo-Poderoso.",
       "feedbackWrong": {
-        "b": "Ele não é desconhecido: é proclamado santo e Todo-Poderoso.",
-        "c": "Ele não está ausente: o trono está ocupado."
+        "a": "Ele não é desconhecido: é proclamado santo e Todo-Poderoso.",
+        "b": "Ele não está ausente: o trono está ocupado."
       },
       "hint": "É o título depois de \"Senhor Deus\".",
       "learningObjective": "Lembrar o termo que carrega a soberania no trono.",
@@ -1069,24 +1069,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo habita com quem o recebe"
-        },
-        {
-          "id": "b",
           "text": "Porta fechada para sempre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Riqueza como prova de fé"
+        },
+        {
+          "id": "c",
+          "text": "Cristo habita com quem o recebe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "entrarei em sua casa e cearei com ele, e ele, comigo",
       "feedbackCorrect": "Nos dois textos, Cristo promete comunhão real a quem o recebe.",
       "feedbackWrong": {
-        "b": "Ele bate e promete entrar, não fechar para sempre.",
-        "c": "Laodiceia rica é chamada nua; a ponte é a comunhão."
+        "a": "Ele bate e promete entrar, não fechar para sempre.",
+        "b": "Laodiceia rica é chamada nua; a ponte é a comunhão."
       },
       "hint": "Compare a promessa de morar/ceiar com o discípulo.",
       "learningObjective": "Ligar o convite de Apocalipse 3 à promessa de João 14.",
@@ -1110,24 +1110,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seis asas"
+          "text": "cheias de olhos"
         },
         {
           "id": "b",
-          "text": "não descansavam"
+          "text": "seis asas"
         },
         {
           "id": "c",
-          "text": "cheias de olhos"
+          "text": "não descansavam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não descansavam nem de dia nem de noite",
       "feedbackCorrect": "Eles não descansam: a santidade de Deus é proclamada sem pausa.",
       "feedbackWrong": {
-        "a": "\"Seis asas\" descreve a forma; a continuidade está em \"não descansavam\".",
-        "c": "\"Cheias de olhos\" descreve a visão; a continuidade é \"não descansavam\"."
+        "a": "\"Cheias de olhos\" descreve a visão; a continuidade é \"não descansavam\".",
+        "b": "\"Seis asas\" descreve a forma; a continuidade está em \"não descansavam\"."
       },
       "hint": "Procure a negativa ligada ao dia e à noite.",
       "learningObjective": "Sustentar com o texto a adoração contínua.",
@@ -1173,7 +1173,7 @@
       "feedbackWrong": {
         "default": "Comece pelo reconhecimento; a promessa ao vencedor fecha."
       },
-      "hint": "Siga a carta: louvor, correção, promessa.",
+      "hint": "Note o cuidado de Cristo com a igreja fiel e com o vencedor.",
       "learningObjective": "Ver o cuidado pastoral de Cristo na carta a Pérgamo.",
       "evidence": [
         "Apocalipse 2:13",

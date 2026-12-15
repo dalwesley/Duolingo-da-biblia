@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pôr do sol"
+          "text": "manhã"
         },
         {
           "id": "b",
-          "text": "cordeiro"
+          "text": "pôr do sol"
         },
         {
           "id": "c",
-          "text": "manhã"
+          "text": "cordeiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ao pôr do sol",
       "feedbackCorrect": "O outro cordeiro se oferece ao pôr do sol.",
       "feedbackWrong": {
-        "b": "Cordeiro é a oferta; o tempo é o pôr do sol.",
-        "c": "A manhã é do primeiro; o segundo é ao pôr do sol."
+        "a": "A manhã é do primeiro; o segundo é ao pôr do sol.",
+        "c": "Cordeiro é a oferta; o tempo é o pôr do sol."
       },
       "hint": "O fim do versículo marca o horário.",
       "learningObjective": "Identificar o horário da tarde.",
@@ -240,7 +240,7 @@
         },
         {
           "id": "b",
-          "text": "Abandonar o acampamento à noite"
+          "text": "Ficar só no monte Sinai"
         },
         {
           "id": "c",
@@ -248,7 +248,7 @@
         },
         {
           "id": "d",
-          "text": "Ficar só no monte Sinai"
+          "text": "Abandonar o acampamento à noite"
         }
       ],
       "correctOptionId": "c",
@@ -257,8 +257,8 @@
       "feedbackCorrect": "Ele habitará no meio deles e será o seu Deus.",
       "feedbackWrong": {
         "a": "Ele será o Deus de Israel.",
-        "b": "A promessa é habitar, não abandonar.",
-        "d": "A promessa é no meio de Israel."
+        "b": "A promessa é no meio de Israel.",
+        "d": "A promessa é habitar, não abandonar."
       },
       "hint": "Leia as duas promessas do versículo.",
       "learningObjective": "Observar a promessa de habitação.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece pelo holocausto; o encontro vem no fim."
       },
-      "hint": "O versículo começa com \"Este será\".",
+      "hint": "O holocausto contínuo fica à porta, onde o Senhor encontra e fala.",
       "learningObjective": "Reconhecer a sequência de Êxodo 29:42.",
       "evidence": [
         "Êxodo 29:42"
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "continuamente"
+          "text": "anualmente"
         },
         {
           "id": "b",
@@ -334,16 +334,16 @@
         },
         {
           "id": "c",
-          "text": "anualmente"
+          "text": "continuamente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todos os dias, continuamente",
       "feedbackCorrect": "A oferta é todos os dias, continuamente.",
       "feedbackWrong": {
-        "b": "O texto diz continuamente.",
-        "c": "Não é só anual."
+        "a": "Não é só anual.",
+        "b": "O texto diz continuamente."
       },
       "hint": "A última palavra do versículo.",
       "learningObjective": "Lembrar o ritmo contínuo.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus longe do acampamento"
-        },
-        {
-          "id": "b",
           "text": "Deus no meio do povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Culto sem presença"
+        },
+        {
+          "id": "c",
+          "text": "Deus longe do acampamento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "habitarei no meio dos filhos de Israel",
       "feedbackCorrect": "A promessa une culto e habitação no meio do povo.",
       "feedbackWrong": {
-        "a": "Ele promete habitar no meio.",
-        "c": "A presença é o centro da promessa."
+        "b": "A presença é o centro da promessa.",
+        "c": "Ele promete habitar no meio."
       },
       "hint": "Compare a oferta diária com a promessa de morar.",
       "learningObjective": "Ligar culto e habitação.",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "para"
         },
         {
           "id": "b",
@@ -457,16 +457,16 @@
         },
         {
           "id": "c",
-          "text": "para"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para habitar no meio deles",
       "feedbackCorrect": "\"Para\" introduz o propósito: habitar no meio deles.",
       "feedbackWrong": {
-        "a": "Senhor é quem age; o marcador é \"para\".",
-        "b": "Egito é a origem; o propósito é habitar."
+        "b": "Egito é a origem; o propósito é habitar.",
+        "c": "Senhor é quem age; o marcador é \"para\"."
       },
       "hint": "Qual palavra introduz \"habitar\"?",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -493,7 +493,7 @@
         },
         {
           "id": "b",
-          "text": "Ali Ele se encontra e fala, à porta da tenda"
+          "text": "O altar substitui qualquer presença de Deus"
         },
         {
           "id": "c",
@@ -501,17 +501,17 @@
         },
         {
           "id": "d",
-          "text": "O altar substitui qualquer presença de Deus"
+          "text": "Ali Ele se encontra e fala, à porta da tenda"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "onde Eu me encontrarei contigo, para falar contigo ali",
       "feedbackCorrect": "À porta da tenda Deus se encontra e fala.",
       "feedbackWrong": {
         "a": "Ele fala ali.",
-        "c": "O lugar é a porta da tenda.",
-        "d": "Há encontro, não substituição."
+        "b": "Há encontro, não substituição.",
+        "c": "O lugar é a porta da tenda."
       },
       "hint": "Leia o que acontece \"onde\" está o holocausto.",
       "learningObjective": "Relacionar oferta e encontro.",
@@ -579,24 +579,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
-        },
-        {
-          "id": "b",
           "text": "ali"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "longe"
+        },
+        {
+          "id": "c",
+          "text": "nunca"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para falar contigo ali",
       "feedbackCorrect": "O encontro e a fala acontecem ali, à porta da tenda.",
       "feedbackWrong": {
-        "a": "Ele promete falar ali.",
-        "c": "O texto diz ali."
+        "b": "O texto diz ali.",
+        "c": "Ele promete falar ali."
       },
       "hint": "A última palavra do versículo.",
       "learningObjective": "Lembrar o lugar do encontro.",
@@ -627,24 +627,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus habita com o povo"
+          "text": "Templo vazio para sempre"
         },
         {
           "id": "b",
-          "text": "Fuga do Egito só"
+          "text": "Deus habita com o povo"
         },
         {
           "id": "c",
-          "text": "Templo vazio para sempre"
+          "text": "Fuga do Egito só"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "habitarei no meio dos filhos de Israel",
       "feedbackCorrect": "Nos dois textos, Deus habita com o seu povo.",
       "feedbackWrong": {
-        "b": "O elo é habitar, não só a saída.",
-        "c": "A promessa é habitação, não vazio."
+        "a": "A promessa é habitação, não vazio.",
+        "c": "O elo é habitar, não só a saída."
       },
       "hint": "O que Deus faz \"no meio\" / \"com\" os homens?",
       "learningObjective": "Relacionar habitação em Êxodo e Apocalipse.",
@@ -704,26 +704,26 @@
       "options": [
         {
           "id": "a",
-          "text": "habitarei"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "Deus"
+          "text": "habitarei"
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "habitarei no meio dos filhos de Israel",
       "feedbackCorrect": "\"Habitarei\" carrega a promessa de morar no meio.",
       "feedbackWrong": {
-        "b": "Deus é quem fala; o verbo é habitarei.",
-        "c": "Filhos recebe a promessa; o verbo é habitarei."
+        "a": "Filhos recebe a promessa; o verbo é habitarei.",
+        "c": "Deus é quem fala; o verbo é habitarei."
       },
-      "hint": "Qual verbo abre a promessa?",
+      "hint": "Olhe a frase em que ele se compromete com Israel.",
       "learningObjective": "Sustentar a leitura com o verbo da presença.",
       "evidence": [
         "Êxodo 29:45"
@@ -744,7 +744,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aponta para o Deus que quer morar com o povo"
+          "text": "Substitui qualquer necessidade de santidade"
         },
         {
           "id": "b",
@@ -752,20 +752,20 @@
         },
         {
           "id": "c",
-          "text": "Substitui qualquer necessidade de santidade"
+          "text": "Aponta para o Deus que quer morar com o povo"
         },
         {
           "id": "d",
           "text": "Prova que Deus permanece no Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "habitarei no meio dos filhos de Israel",
       "feedbackCorrect": "O culto contínuo caminha com a promessa de habitação.",
       "feedbackWrong": {
+        "a": "Deus santifica Arão e o povo.",
         "b": "Há encontro e habitação, não só rotina.",
-        "c": "Deus santifica Arão e o povo.",
         "d": "Ele tirou do Egito para habitar no meio."
       },
       "hint": "Una holocausto contínuo e \"habitarei\".",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pelo holocausto; Apocalipse vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Pense no culto da tenda e na presença que ele aponta.",
       "learningObjective": "Ver o fio da habitação na Escritura.",
       "evidence": [
         "Êxodo 29:42",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dízimo"
+          "text": "holocausto"
         },
         {
           "id": "b",
-          "text": "voto"
+          "text": "dízimo"
         },
         {
           "id": "c",
-          "text": "holocausto"
+          "text": "voto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Este será o holocausto contínuo",
       "feedbackCorrect": "A oferta diária se chama holocausto contínuo.",
       "feedbackWrong": {
-        "a": "A oferta diária é o holocausto, não o dízimo.",
-        "b": "O termo é holocausto."
+        "b": "A oferta diária é o holocausto, não o dízimo.",
+        "c": "O termo é holocausto."
       },
       "hint": "A primeira palavra-chave após \"será o\".",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -885,24 +885,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só lei sem presença"
-        },
-        {
-          "id": "b",
           "text": "Deus habita entre nós"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Retorno ao Egito"
+        },
+        {
+          "id": "c",
+          "text": "Só lei sem presença"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "habitarei no meio dos filhos de Israel",
       "feedbackCorrect": "João ecoa a habitação: o Verbo habitou entre nós.",
       "feedbackWrong": {
-        "a": "O elo é habitação, não ausência.",
-        "c": "Não há retorno ao Egito nestes textos."
+        "b": "Não há retorno ao Egito nestes textos.",
+        "c": "O elo é habitação, não ausência."
       },
       "hint": "Que verbo une Êxodo e João?",
       "learningObjective": "Ligar habitação em Êxodo e João.",

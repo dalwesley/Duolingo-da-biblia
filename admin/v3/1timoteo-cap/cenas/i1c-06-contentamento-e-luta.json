@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amor ao dinheiro"
-        },
-        {
-          "id": "b",
           "text": "justiça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fé"
+        },
+        {
+          "id": "c",
+          "text": "amor ao dinheiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o amor ao dinheiro é a raiz de todos os males",
       "feedbackCorrect": "Amor ao dinheiro.",
       "feedbackWrong": {
-        "b": "Perseguir.",
-        "c": "Desviam dela."
+        "a": "Perseguir.",
+        "b": "Desviam dela."
       },
       "hint": "A raiz.",
       "learningObjective": "Identificar.",
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Lutar o bom combate da fé"
+          "text": "Abandonar a vida eterna"
         },
         {
           "id": "b",
-          "text": "Fugir da justiça"
+          "text": "Lutar o bom combate da fé"
         },
         {
           "id": "c",
-          "text": "Abandonar a vida eterna"
+          "text": "Fugir da justiça"
         },
         {
           "id": "d",
           "text": "Amar o dinheiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Luta o bom combate da fé",
       "feedbackCorrect": "Boa luta.",
       "feedbackWrong": {
-        "b": "Perseguir.",
-        "c": "Aproveitar.",
+        "a": "Aproveitar.",
+        "c": "Perseguir.",
         "d": "Fugir."
       },
       "hint": "Leia.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pelo ganho."
       },
-      "hint": "Comece.",
+      "hint": "Note o ganho da piedade diante do que se leva.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 6:6–7"
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "ganância"
         },
         {
           "id": "b",
-          "text": "ganância"
+          "text": "justiça"
         },
         {
           "id": "c",
           "text": "ruína"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "persegue a justiça",
       "feedbackCorrect": "Justiça.",
       "feedbackWrong": {
-        "b": "Fugir.",
+        "a": "Fugir.",
         "c": "Do desejo."
       },
       "hint": "O que perseguir.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só enriquecer"
+          "text": "Piedade com contentamento"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Piedade com contentamento"
+          "text": "Só enriquecer"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "piedade unida ao contentamento",
       "feedbackCorrect": "Ganho.",
       "feedbackWrong": {
-        "a": "É o contraste.",
-        "b": "Há ganho."
+        "b": "Há ganho.",
+        "c": "É o contraste."
       },
       "hint": "A definição.",
       "learningObjective": "Ligar.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tu"
+          "text": "antes"
         },
         {
           "id": "b",
-          "text": "antes"
+          "text": "tu"
         },
         {
           "id": "c",
           "text": "foge"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "antes, persegue a justiça",
       "feedbackCorrect": "Antes.",
       "feedbackWrong": {
-        "a": "Vocativo.",
+        "b": "Vocativo.",
         "c": "Ação."
       },
       "hint": "O contraste.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Da fé à ruína desejada"
+          "text": "Fuja do perigo à justiça"
         },
         {
           "id": "b",
-          "text": "Do perigo de enriquecer à fuga e à justiça"
+          "text": "Da fé à ruína desejada"
         },
         {
           "id": "c",
@@ -513,16 +513,16 @@
           "text": "Da luta ao amor ao dinheiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foge dessas coisas; antes, persegue a justiça",
       "feedbackCorrect": "Fuga e perseguição.",
       "feedbackWrong": {
-        "a": "Há luta.",
+        "b": "Há luta.",
         "c": "Há fuga.",
         "d": "Há fuga do dinheiro."
       },
-      "hint": "Una.",
+      "hint": "Note o perigo e a fuga para a justiça.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 6:9–11"
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo ganho."
       },
-      "hint": "Siga.",
+      "hint": "Pense no contentamento e na luta contra o enriquecer.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 6:6",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "persegue"
+          "text": "foge"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "foge"
+          "text": "persegue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "antes, persegue a justiça",
       "feedbackCorrect": "Depois de fugir, o homem de Deus persegue a justiça.",
       "feedbackWrong": {
-        "b": "O texto manda perseguir, não esquecer.",
-        "c": "Foge é o primeiro verbo; o complemento é outro."
+        "a": "Foge é o primeiro verbo; o complemento é outro.",
+        "b": "O texto manda perseguir, não esquecer."
       },
       "hint": "Toque o verbo positivo após o contraste.",
       "learningObjective": "Lembrar.",
@@ -657,7 +657,7 @@
         "b": "É o oposto.",
         "c": "Há piedade."
       },
-      "hint": "Compare.",
+      "hint": "Compare o que basta nos dois textos.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 6:6",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "chamado"
-        },
-        {
-          "id": "b",
           "text": "vida eterna"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "combate"
+        },
+        {
+          "id": "c",
+          "text": "chamado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Aproveita a vida eterna",
       "feedbackCorrect": "Vida eterna.",
       "feedbackWrong": {
-        "a": "Chamado marca o propósito da vida eterna.",
-        "c": "Combate é a luta da fé, não o que se aproveita."
+        "b": "Combate é a luta da fé, não o que se aproveita.",
+        "c": "Chamado marca o propósito da vida eterna."
       },
       "hint": "O objeto.",
       "learningObjective": "Sustentar.",
@@ -754,15 +754,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar enriquecer como ganho máximo"
+          "text": "Sem confissão"
         },
         {
           "id": "b",
-          "text": "Abandonar a justiça"
+          "text": "Buscar enriquecer como ganho máximo"
         },
         {
           "id": "c",
-          "text": "Sem confissão"
+          "text": "Abandonar a justiça"
         },
         {
           "id": "d",
@@ -774,11 +774,11 @@
       "evidenceSpan": "foge dessas coisas; antes, persegue a justiça",
       "feedbackCorrect": "Fuga e luta.",
       "feedbackWrong": {
-        "a": "É o perigo.",
-        "b": "Há perseguir.",
-        "c": "Há confissão."
+        "a": "Há confissão.",
+        "b": "É o perigo.",
+        "c": "Há perseguir."
       },
-      "hint": "Una.",
+      "hint": "Note a fuga e a boa luta do homem de Deus.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 6:11"
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece pelo ganho."
       },
-      "hint": "Siga.",
+      "hint": "Pense no ganho da piedade e na luta contra o dinheiro.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 6:6",
@@ -846,23 +846,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ódio"
-        },
-        {
-          "id": "b",
           "text": "contentamento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "orgulho"
+        },
+        {
+          "id": "c",
+          "text": "ódio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "piedade unida ao contentamento",
       "feedbackCorrect": "Contentamento.",
       "feedbackWrong": {
-        "a": "Não.",
+        "b": "Não.",
         "c": "Não."
       },
       "hint": "O parceiro.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "Sem fé"
+          "text": "Luta abandonada"
         },
         {
           "id": "c",
-          "text": "Luta abandonada"
+          "text": "Sem fé"
         }
       ],
       "correctOptionId": "a",
@@ -910,10 +910,10 @@
       "evidenceSpan": "Luta o bom combate da fé",
       "feedbackCorrect": "Boa luta.",
       "feedbackWrong": {
-        "b": "Há fé.",
-        "c": "Há luta."
+        "b": "Há luta.",
+        "c": "Há fé."
       },
-      "hint": "Compare.",
+      "hint": "Compare o combate nos dois textos.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 6:12",

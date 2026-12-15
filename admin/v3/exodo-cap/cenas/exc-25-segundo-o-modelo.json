@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "modelo"
+          "text": "monte"
         },
         {
           "id": "b",
-          "text": "tabernáculo"
+          "text": "modelo"
         },
         {
           "id": "c",
-          "text": "monte"
+          "text": "tabernáculo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de acordo com o modelo",
       "feedbackCorrect": "O padrão a seguir é o modelo mostrado no monte.",
       "feedbackWrong": {
-        "b": "Tabernáculo é o que se levanta; o padrão é o modelo.",
-        "c": "O monte é o lugar; o padrão é o modelo."
+        "a": "O monte é o lugar; o padrão é o modelo.",
+        "c": "Tabernáculo é o que se levanta; o padrão é o modelo."
       },
       "hint": "O que foi mostrado no monte?",
       "learningObjective": "Identificar a palavra modelo.",
@@ -240,25 +240,25 @@
         },
         {
           "id": "b",
-          "text": "Cobre o altar de bronze"
+          "text": "Separa os lugares santos"
         },
         {
           "id": "c",
-          "text": "Substitui as tábuas da lei"
+          "text": "Cobre o altar de bronze"
         },
         {
           "id": "d",
-          "text": "Faz separação entre o Santo Lugar e o Santo dos Santos"
+          "text": "Substitui as tábuas da lei"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esse véu fará separação entre o Santo Lugar e o Santo dos Santos",
       "feedbackCorrect": "O véu separa o Santo Lugar do Santo dos Santos.",
       "feedbackWrong": {
         "a": "O texto fala da separação dos lugares santos.",
-        "b": "Não é o altar de bronze.",
-        "c": "Não substitui as tábuas."
+        "c": "Não é o altar de bronze.",
+        "d": "Não substitui as tábuas."
       },
       "hint": "Leia o que o véu fará.",
       "learningObjective": "Observar a função do véu.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mesa"
+          "text": "candelabro"
         },
         {
           "id": "b",
@@ -334,7 +334,7 @@
         },
         {
           "id": "c",
-          "text": "candelabro"
+          "text": "mesa"
         }
       ],
       "correctOptionId": "b",
@@ -342,8 +342,8 @@
       "evidenceSpan": "trarás a arca do Testemunho para dentro do véu",
       "feedbackCorrect": "A arca do Testemunho vai para dentro do véu.",
       "feedbackWrong": {
-        "a": "A mesa fica do lado de fora do véu.",
-        "c": "O candelabro fica fora, em frente à mesa."
+        "a": "O candelabro fica fora, em frente à mesa.",
+        "c": "A mesa fica do lado de fora do véu."
       },
       "hint": "O que entra para o Santo dos Santos?",
       "learningObjective": "Lembrar o que vai dentro do véu.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Construir como Deus mostrou"
+          "text": "Inventar o próprio desenho"
         },
         {
           "id": "b",
@@ -382,16 +382,16 @@
         },
         {
           "id": "c",
-          "text": "Inventar o próprio desenho"
+          "text": "Construir como Deus mostrou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "de acordo com o modelo",
       "feedbackCorrect": "Levantar conforme o modelo é obedecer ao que Deus mostrou.",
       "feedbackWrong": {
-        "b": "O modelo foi mostrado no monte.",
-        "c": "O texto manda seguir o modelo, não inventar."
+        "a": "O texto manda seguir o modelo, não inventar.",
+        "b": "O modelo foi mostrado no monte."
       },
       "hint": "Compare o contexto com a ordem de levantar.",
       "learningObjective": "Ligar o modelo à obediência na construção.",
@@ -449,11 +449,11 @@
       "options": [
         {
           "id": "a",
-          "text": "colchetes"
+          "text": "Testemunho"
         },
         {
           "id": "b",
-          "text": "Testemunho"
+          "text": "colchetes"
         },
         {
           "id": "c",
@@ -465,8 +465,8 @@
       "evidenceSpan": "esse véu fará separação",
       "feedbackCorrect": "\"Separação\" nomeia o que o véu faz entre os lugares.",
       "feedbackWrong": {
-        "a": "Colchetes sustentam o véu; a função é separação.",
-        "b": "Testemunho está na arca; a função do véu é separação."
+        "a": "Testemunho está na arca; a função do véu é separação.",
+        "b": "Colchetes sustentam o véu; a função é separação."
       },
       "hint": "O que o véu fará entre os lugares?",
       "learningObjective": "Tocar o marcador da função do véu.",
@@ -489,11 +489,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele levanta conforme o modelo do monte"
+          "text": "Ele guarda o modelo sem construir nada"
         },
         {
           "id": "b",
-          "text": "Ele guarda o modelo sem construir nada"
+          "text": "Ele copia templos do Egito"
         },
         {
           "id": "c",
@@ -501,19 +501,19 @@
         },
         {
           "id": "d",
-          "text": "Ele copia templos do Egito"
+          "text": "Ele levanta conforme o modelo do monte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "de acordo com o modelo que te foi mostrado no monte",
       "feedbackCorrect": "A relação é de conformidade: modelo mostrado, obra levantada.",
       "feedbackWrong": {
-        "b": "A ordem é levantar o tabernáculo.",
-        "c": "Não há autorização para alterar.",
-        "d": "O modelo é o do monte, não do Egito."
+        "a": "A ordem é levantar o tabernáculo.",
+        "b": "O modelo é o do monte, não do Egito.",
+        "c": "Não há autorização para alterar."
       },
-      "hint": "Veja a expressão \"de acordo com\".",
+      "hint": "Note de onde Moisés tira a forma da tenda.",
       "learningObjective": "Relacionar modelo e construção.",
       "evidence": [
         "Êxodo 26:30"
@@ -579,26 +579,26 @@
       "options": [
         {
           "id": "a",
-          "text": "longe"
+          "text": "fora"
         },
         {
           "id": "b",
-          "text": "dentro"
+          "text": "longe"
         },
         {
           "id": "c",
-          "text": "fora"
+          "text": "dentro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "trarás a arca do Testemunho para dentro do véu",
       "feedbackCorrect": "A arca vai para dentro do véu.",
       "feedbackWrong": {
-        "a": "O texto diz para dentro do véu.",
-        "c": "Fora fica a mesa; a arca vai para dentro."
+        "a": "Fora fica a mesa; a arca vai para dentro.",
+        "b": "O texto diz para dentro do véu."
       },
-      "hint": "A frase é \"para ___ do véu\".",
+      "hint": "Lembre o trajeto da arca do Testemunho em relação ao véu.",
       "learningObjective": "Lembrar para onde vai a arca.",
       "evidence": [
         "Êxodo 26:33"
@@ -627,24 +627,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Quebrar as tábuas"
-        },
-        {
-          "id": "b",
           "text": "Recusar o monte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fazer conforme o modelo"
+        },
+        {
+          "id": "c",
+          "text": "Quebrar as tábuas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de acordo com o modelo",
       "feedbackCorrect": "Hebreus cita a ordem de fazer conforme o modelo do monte.",
       "feedbackWrong": {
-        "a": "O elo é o modelo, não as tábuas quebradas.",
-        "b": "O modelo foi mostrado no monte."
+        "a": "O modelo foi mostrado no monte.",
+        "c": "O elo é o modelo, não as tábuas quebradas."
       },
       "hint": "Que ordem Hebreus lembra a Moisés?",
       "learningObjective": "Relacionar Êxodo e Hebreus no modelo.",
@@ -703,24 +703,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Santo dos Santos"
+          "text": "Santo Lugar"
         },
         {
           "id": "b",
-          "text": "arca do Testemunho"
+          "text": "Santo dos Santos"
         },
         {
           "id": "c",
-          "text": "Santo Lugar"
+          "text": "arca do Testemunho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Santo Lugar e o Santo dos Santos",
       "feedbackCorrect": "Além do véu está o Santo dos Santos.",
       "feedbackWrong": {
-        "b": "A arca fica lá; o nome do espaço é Santo dos Santos.",
-        "c": "O Santo Lugar fica antes do véu."
+        "a": "O Santo Lugar fica antes do véu.",
+        "c": "A arca fica lá; o nome do espaço é Santo dos Santos."
       },
       "hint": "Qual nome vem depois de \"e o\"?",
       "learningObjective": "Sustentar a leitura do espaço sagrado.",
@@ -747,7 +747,7 @@
         },
         {
           "id": "b",
-          "text": "Pode ser redesenhado a cada geração"
+          "text": "Deve seguir o modelo que Deus mostrou"
         },
         {
           "id": "c",
@@ -755,17 +755,17 @@
         },
         {
           "id": "d",
-          "text": "Deve seguir o modelo que Deus mostrou"
+          "text": "Pode ser redesenhado a cada geração"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de acordo com o modelo que te foi mostrado no monte",
       "feedbackCorrect": "A obra obedece ao modelo revelado no monte.",
       "feedbackWrong": {
         "a": "A arca vai para dentro do véu.",
-        "b": "O texto aponta um modelo dado, não redesenho livre.",
-        "c": "O véu faz separação."
+        "c": "O véu faz separação.",
+        "d": "O texto aponta um modelo dado, não redesenho livre."
       },
       "hint": "Una modelo e separação do véu.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "monte"
-        },
-        {
-          "id": "b",
           "text": "vale"
         },
         {
+          "id": "b",
+          "text": "deserto"
+        },
+        {
           "id": "c",
-          "text": "Egito"
+          "text": "monte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mostrado no monte",
       "feedbackCorrect": "O padrão foi mostrado no monte.",
       "feedbackWrong": {
-        "b": "O texto diz no monte.",
-        "c": "Não foi no Egito."
+        "a": "O texto diz no monte.",
+        "b": "Não é \"deserto\". O versículo diz \"monte\": mostrado no monte."
       },
       "hint": "No fim do versículo: mostrado no ___",
       "learningObjective": "Lembrar onde o padrão foi revelado.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Véu e Santo dos Santos"
-        },
-        {
-          "id": "b",
           "text": "Altar no átrio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Maná no deserto"
+        },
+        {
+          "id": "c",
+          "text": "Véu e Santo dos Santos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Santo dos Santos",
       "feedbackCorrect": "Hebreus retoma o segundo véu e o Santo dos Santos.",
       "feedbackWrong": {
-        "b": "O elo é o véu e o Santo dos Santos.",
-        "c": "Maná não é o tema destes textos."
+        "a": "O elo é o véu e o Santo dos Santos.",
+        "b": "Maná não é o tema destes textos."
       },
       "hint": "Que espaço Hebreus menciona após o véu?",
       "learningObjective": "Ligar o véu de Êxodo a Hebreus.",

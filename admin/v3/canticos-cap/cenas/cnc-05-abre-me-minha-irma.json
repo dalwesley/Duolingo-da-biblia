@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abre-me"
+          "text": "noite"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "noite"
+          "text": "Abre-me"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Abre-me, minha irmã, querida minha",
       "feedbackCorrect": "O pedido é claro: abre-me.",
       "feedbackWrong": {
-        "b": "Orvalho descreve a cabeça dele.",
-        "c": "Noite fecha a descrição do orvalho."
+        "a": "Noite fecha a descrição do orvalho.",
+        "b": "Orvalho descreve a cabeça dele."
       },
       "hint": "Ouça o que a voz pede.",
       "learningObjective": "Identificar o pedido de abertura.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Que dorme sem cuidado"
+          "text": "Que os guardas a louvaram"
         },
         {
           "id": "b",
-          "text": "Que está consumida de amor"
+          "text": "Que dorme sem cuidado"
         },
         {
           "id": "c",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Que os guardas a louvaram"
+          "text": "Que está consumida de amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "digam-lhe que estou consumido de amor",
       "feedbackCorrect": "O recado é a consumição de amor.",
       "feedbackWrong": {
-        "a": "O coração estava vigilante.",
-        "c": "Ela sai à procura.",
-        "d": "Os guardas a feriram."
+        "a": "Os guardas a feriram.",
+        "b": "O coração estava vigilante.",
+        "c": "Ela sai à procura."
       },
       "hint": "Leia o fim do conjuro.",
       "learningObjective": "Reconhecer o recado às filhas.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece por Abri; a ida fecha."
       },
-      "hint": "Siga abrir → retirar → embora.",
+      "hint": "Note a porta e a ausência do amado juntas.",
       "learningObjective": "Seguir a ordem da ausência.",
       "evidence": [
         "Cantares 5:6"
@@ -322,36 +322,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Cantares 5:5, o que as mãos dela destilavam?",
-      "prompt": "Em Cantares 5:5, o que as mãos dela destilavam?",
-      "cue": "Em Cantares 5:5, o que as mãos dela destilavam?",
+      "question": "Em Cantares 5:5, o que gotejava mirra sobre a maçaneta?",
+      "prompt": "Em Cantares 5:5, o que gotejava mirra sobre a maçaneta?",
+      "cue": "Em Cantares 5:5, o que gotejava mirra sobre a maçaneta?",
       "verseRef": "Cantares 5:5",
       "passageText": "Levantei-me para abrir ao meu amado; as minhas mãos destilavam mirra, e meus dedos gotejavam mirra preciosa sobre a maçaneta do ferrolho.",
-      "template": "Levantei-me para abrir ao meu amado; as minhas mãos destilavam ___, e meus dedos gotejavam mirra preciosa sobre a maçaneta do ferrolho.",
+      "template": "Levantei-me para abrir ao meu amado; as minhas mãos destilavam mirra, e meus ___ gotejavam mirra preciosa sobre a maçaneta do ferrolho.",
       "options": [
         {
           "id": "a",
-          "text": "óleo"
+          "text": "braços"
         },
         {
           "id": "b",
-          "text": "mirra"
+          "text": "dedos"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "pulsos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "as minhas mãos destilavam mirra",
-      "feedbackCorrect": "As mãos destilavam mirra.",
+      "feedbackCorrect": "Os dedos gotejavam mirra sobre a maçaneta.",
       "feedbackWrong": {
-        "a": "O texto diz mirra.",
-        "c": "O texto diz mirra."
+        "a": "O que goteja são os dedos, não isso.",
+        "c": "O que goteja são os dedos, não isso."
       },
-      "hint": "Veja o que destilavam as mãos.",
-      "learningObjective": "Lembrar a mirra ao abrir.",
+      "hint": "Note a parte do corpo que goteja na maçaneta.",
+      "learningObjective": "Lembrar o que gotejava mirra na maçaneta.",
       "evidence": [
         "Cantares 5:5"
       ]
@@ -458,20 +458,20 @@
         },
         {
           "id": "b",
-          "text": "falou"
+          "text": "Busquei-o"
         },
         {
           "id": "c",
-          "text": "Busquei-o"
+          "text": "falou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Busquei-o, mas não o encontrei",
       "feedbackCorrect": "A procura está em Busquei-o.",
       "feedbackWrong": {
         "a": "Abrir vem antes; a procura vem depois.",
-        "b": "Ele falou; ela buscou."
+        "c": "Ele falou; ela buscou."
       },
       "hint": "Ache o verbo da busca.",
       "learningObjective": "Tocar o verbo da procura.",
@@ -498,25 +498,25 @@
         },
         {
           "id": "b",
-          "text": "A hesitação atrasa; ao abrir, ele já se retirou"
+          "text": "Ela abre na hora e ele permanece"
         },
         {
           "id": "c",
-          "text": "Não há nenhuma hesitação no texto"
+          "text": "A hesitação atrasa; ao abrir, ele já se retirou"
         },
         {
           "id": "d",
-          "text": "Ela abre na hora e ele permanece"
+          "text": "Não há nenhuma hesitação no texto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Abri ao meu amado, mas ele já se retirara",
       "feedbackCorrect": "A demora de 5:3 leva à ausência de 5:6.",
       "feedbackWrong": {
         "a": "Ele já se retirara.",
-        "c": "5:3 mostra a hesitação.",
-        "d": "Ele já tinha ido embora."
+        "b": "Ele já tinha ido embora.",
+        "d": "5:3 mostra a hesitação."
       },
       "hint": "Ligue a desculpa de 5:3 ao resultado de 5:6.",
       "learningObjective": "Relacionar hesitação e ausência.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pedido; o conjuro fecha."
       },
-      "hint": "Siga bater → abrir → procurar.",
+      "hint": "Note a voz à porta ligada à procura das filhas.",
       "learningObjective": "Ordenar a estrutura da cena.",
       "evidence": [
         "Cantares 5:2–8"
@@ -584,24 +584,24 @@
       "options": [
         {
           "id": "a",
-          "text": "orvalho"
-        },
-        {
-          "id": "b",
           "text": "cabelos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vigilante"
+        },
+        {
+          "id": "c",
+          "text": "orvalho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "meu coração está vigilante",
       "feedbackCorrect": "O coração está vigilante apesar do sono.",
       "feedbackWrong": {
-        "a": "Orvalho descreve a cabeça dele.",
-        "b": "Cabelos estão na descrição dele."
+        "a": "Cabelos estão na descrição dele.",
+        "c": "Orvalho descreve a cabeça dele."
       },
       "hint": "Veja o estado do coração.",
       "learningObjective": "Lembrar o coração vigilante.",
@@ -632,23 +632,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugir da voz"
+          "text": "Eis que estou à porta"
         },
         {
           "id": "b",
-          "text": "Eis que estou à porta"
+          "text": "Fugir da voz"
         },
         {
           "id": "c",
           "text": "Ignorar o chamado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eis a voz do meu amado batendo",
       "feedbackCorrect": "Nos dois textos alguém bate e pede abertura.",
       "feedbackWrong": {
-        "a": "Há pedido de abertura.",
+        "b": "Há pedido de abertura.",
         "c": "A voz chama."
       },
       "hint": "Compare a porta e o pedido.",
@@ -712,20 +712,20 @@
         },
         {
           "id": "b",
-          "text": "filhas de Jerusalém"
+          "text": "consumido de amor"
         },
         {
           "id": "c",
-          "text": "consumido de amor"
+          "text": "filhas de Jerusalém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estou consumido de amor",
       "feedbackCorrect": "O estado dela é \"consumido de amor\".",
       "feedbackWrong": {
         "a": "É a condição; o estado é a consumição.",
-        "b": "São as destinatárias do conjuro."
+        "c": "São as destinatárias do conjuro."
       },
       "hint": "Leia o que devem dizer.",
       "learningObjective": "Sustentar a saudade com o texto.",
@@ -748,19 +748,19 @@
       "options": [
         {
           "id": "a",
-          "text": "O amado nunca bate à porta"
+          "text": "A ausência encerra qualquer procura"
         },
         {
           "id": "b",
-          "text": "O amor também conhece atraso e saudade: quem ama sai à procura"
+          "text": "Quem ama conhece atraso e sai à procura"
         },
         {
           "id": "c",
-          "text": "Hesitar prova que o amor nunca existiu"
+          "text": "O amado nunca bate à porta"
         },
         {
           "id": "d",
-          "text": "A ausência encerra qualquer procura"
+          "text": "Hesitar prova que o amor nunca existiu"
         }
       ],
       "correctOptionId": "b",
@@ -768,9 +768,9 @@
       "evidenceSpan": "Busquei-o, mas não o encontrei",
       "feedbackCorrect": "Hesitação, ausência e busca sustentam essa leitura.",
       "feedbackWrong": {
-        "a": "5:2 mostra a voz batendo.",
-        "c": "Há comoção e procura.",
-        "d": "Ela sai e conjura."
+        "a": "Ela sai e conjura.",
+        "c": "5:2 mostra a voz batendo.",
+        "d": "Há comoção e procura."
       },
       "hint": "Una atraso, ausência e busca.",
       "learningObjective": "Escolher a interpretação da procura.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pela hesitação; a procura fecha."
       },
-      "hint": "Siga hesitar → comover → buscar.",
+      "hint": "Note a hesitação e o coração na procura do amado.",
       "learningObjective": "Ver o encadeamento da cena.",
       "evidence": [
         "Cantares 5:3–6"
@@ -829,36 +829,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Cantares 5:7, quem a encontrou na cidade?",
-      "prompt": "Em Cantares 5:7, quem a encontrou na cidade?",
-      "cue": "Em Cantares 5:7, quem a encontrou na cidade?",
+      "question": "Em Cantares 5:7, o que tiraram dela na cidade?",
+      "prompt": "Em Cantares 5:7, o que tiraram dela na cidade?",
+      "cue": "Em Cantares 5:7, o que tiraram dela na cidade?",
       "verseRef": "Cantares 5:7",
       "passageText": "Encontraram-me os guardas que rondavam pela cidade; espancaram-me e feriram-me; tiraram-me o meu manto os guardas das muralhas.",
-      "template": "Encontraram-me os ___ que rondavam pela cidade; espancaram-me e feriram-me; tiraram-me o meu manto os guardas das muralhas.",
+      "template": "Encontraram-me os guardas que rondavam pela cidade; espancaram-me e feriram-me; tiraram-me o meu ___ os guardas das muralhas.",
       "options": [
         {
           "id": "a",
-          "text": "pastores"
+          "text": "véu"
         },
         {
           "id": "b",
-          "text": "guardas"
+          "text": "cinto"
         },
         {
           "id": "c",
-          "text": "rainhas"
+          "text": "manto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Encontraram-me os guardas",
-      "feedbackCorrect": "Os guardas a encontraram e feriram.",
+      "feedbackCorrect": "Tiraram-lhe o manto os guardas das muralhas.",
       "feedbackWrong": {
-        "a": "O texto fala dos guardas.",
-        "c": "Rainhas não aparecem aqui."
+        "a": "Véu não é a peça tirada neste verso.",
+        "b": "A peça tirada é o manto, não o cinto."
       },
-      "hint": "Veja quem a encontrou.",
-      "learningObjective": "Lembrar os guardas da cidade.",
+      "hint": "Note a peça de roupa tirada pelos que rondam.",
+      "learningObjective": "Lembrar a peça tirada na cidade.",
       "evidence": [
         "Cantares 5:7"
       ]
@@ -886,23 +886,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sai à procura do perdido"
+          "text": "Desiste na primeira porta"
         },
         {
           "id": "b",
-          "text": "Desiste na primeira porta"
+          "text": "Sai à procura do perdido"
         },
         {
           "id": "c",
           "text": "Fica parado sem buscar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Busquei-o, mas não o encontrei",
       "feedbackCorrect": "Nos dois textos há saída à procura.",
       "feedbackWrong": {
-        "b": "Ela chama e busca.",
+        "a": "Ela chama e busca.",
         "c": "Há busca explícita."
       },
       "hint": "Compare a procura nos dois textos.",

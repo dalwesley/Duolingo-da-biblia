@@ -236,31 +236,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Sobre a arca"
+          "text": "À porta do acampamento"
         },
         {
           "id": "b",
-          "text": "Sob a mesa"
+          "text": "Sobre a arca"
         },
         {
           "id": "c",
-          "text": "À porta do acampamento"
+          "text": "Sob a mesa"
         },
         {
           "id": "d",
           "text": "Sobre o altar de bronze"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "colocarás o propiciatório sobre a arca",
       "feedbackCorrect": "O propiciatório vai sobre a arca.",
       "feedbackWrong": {
-        "b": "O texto diz sobre a arca.",
-        "c": "Não é à porta do acampamento.",
+        "a": "Não é à porta do acampamento.",
+        "c": "O texto diz sobre a arca.",
         "d": "Não é o altar de bronze."
       },
-      "hint": "Leia onde colocar o propiciatório.",
+      "hint": "Dentro dela entra o Testemunho prometido.",
       "learningObjective": "Observar a posição do propiciatório.",
       "evidence": [
         "Êxodo 25:21"
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece pelo encontro; a fala a Israel vem no fim."
       },
-      "hint": "O versículo começa com \"E ali\".",
+      "hint": "Siga quem fala e o recado que ele entrega a Israel.",
       "learningObjective": "Reconhecer a sequência de Êxodo 25:22.",
       "evidence": [
         "Êxodo 25:22"
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "maná"
+          "text": "Testemunho"
         },
         {
           "id": "b",
-          "text": "incenso"
+          "text": "Maná"
         },
         {
           "id": "c",
-          "text": "Testemunho"
+          "text": "Incenso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "colocarás o Testemunho que eu te darei",
       "feedbackCorrect": "Dentro da arca fica o Testemunho que Deus dará.",
       "feedbackWrong": {
-        "a": "Neste versículo é o Testemunho, não o maná.",
-        "b": "O texto fala do Testemunho."
+        "b": "Neste versículo é o Testemunho, não o Maná.",
+        "c": "O texto fala do Testemunho."
       },
       "hint": "O que Deus diz que dará para dentro da arca?",
       "learningObjective": "Lembrar o conteúdo da arca neste trecho.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "Releia: faces voltadas uma para a outra, para o propiciatório."
       },
-      "hint": "Para onde as faces olham?",
+      "hint": "Repare no rumo das faces sobre o propiciatório.",
       "learningObjective": "Compreender a orientação dos querubins.",
       "evidence": [
         "Êxodo 25:20"
@@ -453,22 +453,22 @@
         },
         {
           "id": "b",
-          "text": "estenderão"
+          "text": "cobrindo"
         },
         {
           "id": "c",
-          "text": "cobrindo"
+          "text": "estenderão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cobrindo com elas o propiciatório",
       "feedbackCorrect": "\"Cobrindo\" marca o propósito das asas sobre o propiciatório.",
       "feedbackWrong": {
         "a": "Olhando fala das faces; as asas cobrem.",
-        "b": "Estenderão descreve o gesto; o propósito é cobrindo."
+        "c": "Estenderão descreve o gesto; o propósito é cobrindo."
       },
-      "hint": "O que as asas fazem por cima?",
+      "hint": "Repare na relação das asas com a tampa.",
       "learningObjective": "Tocar o marcador de propósito das asas.",
       "evidence": [
         "Êxodo 25:20"
@@ -489,15 +489,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ali o povo escolhe seus próprios deuses"
+          "text": "Ali os querubins substituem a voz de Deus"
         },
         {
           "id": "b",
-          "text": "Ali Moisés guarda ouro em silêncio"
+          "text": "Ali o povo escolhe seus próprios deuses"
         },
         {
           "id": "c",
-          "text": "Ali os querubins substituem a voz de Deus"
+          "text": "Ali Moisés guarda ouro em silêncio"
         },
         {
           "id": "d",
@@ -509,9 +509,9 @@
       "evidenceSpan": "ali me encontrarei com você",
       "feedbackCorrect": "O lugar do encontro é também o lugar da fala ordenadora.",
       "feedbackWrong": {
-        "a": "Não há escolha de deuses neste versículo.",
-        "b": "Deus fala; não é silêncio de Moisés.",
-        "c": "Deus fala; os querubins não substituem Sua voz."
+        "a": "Deus fala; os querubins não substituem Sua voz.",
+        "b": "Não há escolha de deuses neste versículo.",
+        "c": "Deus fala; não é silêncio de Moisés."
       },
       "hint": "Veja o que Deus faz \"ali\".",
       "learningObjective": "Relacionar encontro e fala divina.",
@@ -579,11 +579,11 @@
       "options": [
         {
           "id": "a",
-          "text": "deserto"
+          "text": "vale"
         },
         {
           "id": "b",
-          "text": "vale"
+          "text": "deserto"
         },
         {
           "id": "c",
@@ -595,10 +595,10 @@
       "evidenceSpan": "do alto do propiciatório",
       "feedbackCorrect": "A fala vem do alto do propiciatório, entre os querubins.",
       "feedbackWrong": {
-        "a": "O lugar marcado é o alto do propiciatório.",
-        "b": "Não é do vale."
+        "a": "Não é do vale.",
+        "b": "O lugar marcado é o alto do propiciatório."
       },
-      "hint": "A frase é \"do ___ do propiciatório\".",
+      "hint": "Note o lugar entre os querubins de onde sai a voz.",
       "learningObjective": "Lembrar de onde vem a fala.",
       "evidence": [
         "Êxodo 25:22"
@@ -627,7 +627,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacrifício no altar externo"
+          "text": "Silêncio na tenda"
         },
         {
           "id": "b",
@@ -635,7 +635,7 @@
         },
         {
           "id": "c",
-          "text": "Silêncio na tenda"
+          "text": "Sacrifício no altar externo"
         }
       ],
       "correctOptionId": "b",
@@ -643,8 +643,8 @@
       "evidenceSpan": "do alto do propiciatório",
       "feedbackCorrect": "Nos dois textos, Deus fala de cima do propiciatório.",
       "feedbackWrong": {
-        "a": "O elo é a voz sobre o propiciatório.",
-        "c": "Há fala, não silêncio."
+        "a": "Há fala, não silêncio.",
+        "c": "O elo é a voz sobre o propiciatório."
       },
       "hint": "De onde Moisés ouve a voz?",
       "learningObjective": "Relacionar a promessa à voz ouvida.",
@@ -703,26 +703,26 @@
       "options": [
         {
           "id": "a",
-          "text": "me encontrarei"
+          "text": "testemunho"
         },
         {
           "id": "b",
-          "text": "filhos de Israel"
+          "text": "me encontrarei"
         },
         {
           "id": "c",
-          "text": "testemunho"
+          "text": "filhos de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ali me encontrarei com você",
       "feedbackCorrect": "\"Me encontrarei\" sustenta a promessa do encontro.",
       "feedbackWrong": {
-        "b": "Israel recebe a ordem; o encontro é \"me encontrarei\".",
-        "c": "Testemunho está na arca; o encontro é outra frase."
+        "a": "Testemunho está na arca; o encontro é outra frase.",
+        "c": "Israel recebe a ordem; o encontro é \"me encontrarei\"."
       },
-      "hint": "Qual verbo promete o encontro?",
+      "hint": "Lembre a promessa pessoal feita a Moisés ali.",
       "learningObjective": "Sustentar a leitura com o verbo do encontro.",
       "evidence": [
         "Êxodo 25:22"
@@ -743,7 +743,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Serve para o povo ver a face de Deus sem risco"
+          "text": "É o lugar onde Deus se encontra e fala ao povo"
         },
         {
           "id": "b",
@@ -751,21 +751,21 @@
         },
         {
           "id": "c",
-          "text": "É o lugar onde Deus se encontra e fala ao povo"
+          "text": "É só enfeite sem relação com a presença de Deus"
         },
         {
           "id": "d",
-          "text": "É só enfeite sem relação com a presença de Deus"
+          "text": "Serve para o povo ver a face de Deus sem risco"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ali me encontrarei com você",
       "feedbackCorrect": "O texto une objeto sagrado e encontro falado de Deus.",
       "feedbackWrong": {
-        "a": "O texto não promete ver a face de Deus.",
         "b": "Deus fala o que ordenar; não há substituição.",
-        "d": "O encontro e a fala desmentem o \"só enfeite\"."
+        "c": "O encontro e a fala desmentem o \"só enfeite\".",
+        "d": "O texto não promete ver a face de Deus."
       },
       "hint": "Una a tampa de ouro à promessa \"ali\".",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -811,7 +811,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa em Êxodo; Hebreus vem por último."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Pense no que a voz entre os querubins gera adiante.",
       "learningObjective": "Ver o fio do propiciatório na Escritura.",
       "evidence": [
         "Êxodo 25:22",
@@ -835,24 +835,24 @@
       "options": [
         {
           "id": "a",
-          "text": "candeeiro"
+          "text": "propiciatório"
         },
         {
           "id": "b",
-          "text": "reposteiro"
+          "text": "candeeiro"
         },
         {
           "id": "c",
-          "text": "propiciatório"
+          "text": "reposteiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um propiciatório de ouro puro",
       "feedbackCorrect": "A palavra-chave da cena é propiciatório.",
       "feedbackWrong": {
-        "a": "Não é o candeeiro neste versículo.",
-        "b": "O texto fala do propiciatório."
+        "b": "Não é o candeeiro neste versículo.",
+        "c": "O texto fala do propiciatório."
       },
       "hint": "É o objeto que se fará de ouro puro.",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -883,7 +883,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Altar de bronze no átrio"
+          "text": "Querubins e propiciatório"
         },
         {
           "id": "b",
@@ -891,16 +891,16 @@
         },
         {
           "id": "c",
-          "text": "Querubins e propiciatório"
+          "text": "Altar de bronze no átrio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "entre os dois querubins",
       "feedbackCorrect": "Hebreus ecoa os querubins sobre o propiciatório.",
       "feedbackWrong": {
-        "a": "O elo é querubins e propiciatório.",
-        "b": "Maná não é o tema destes textos."
+        "b": "Maná não é o tema destes textos.",
+        "c": "O elo é querubins e propiciatório."
       },
       "hint": "Quais figuras Hebreus menciona sobre a arca?",
       "learningObjective": "Ligar Êxodo a Hebreus no propiciatório.",

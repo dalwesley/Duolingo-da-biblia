@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "homem vestido"
-        },
-        {
-          "id": "b",
           "text": "armas de destruição"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "altar de bronze"
+        },
+        {
+          "id": "c",
+          "text": "homem vestido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um homem vestido de linho, com um tinteiro de escrivão à cintura",
       "feedbackCorrect": "O homem vestido de linho traz o tinteiro.",
       "feedbackWrong": {
-        "b": "As armas são dos seis; o tinteiro é do homem de linho.",
-        "c": "É o lugar onde se posicionaram, não quem tinha o tinteiro."
+        "a": "As armas são dos seis; o tinteiro é do homem de linho.",
+        "b": "É o lugar onde se posicionaram, não quem tinha o tinteiro."
       },
       "hint": "Procure quem carrega o tinteiro.",
       "learningObjective": "Identificar o homem de linho.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelo santuário"
+          "text": "Pelo rio Quebar"
         },
         {
           "id": "b",
-          "text": "Pelas portas da cidade"
+          "text": "Pelo santuário"
         },
         {
           "id": "c",
-          "text": "Pelos campos ao redor"
+          "text": "Pelas portas da cidade"
         },
         {
           "id": "d",
-          "text": "Pelo rio Quebar"
+          "text": "Pelos campos ao redor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "começai pelo meu santuário",
       "feedbackCorrect": "A ordem é clara: começai pelo meu santuário.",
       "feedbackWrong": {
-        "b": "Não começa pelas portas; começa pelo santuário.",
-        "c": "O texto aponta o santuário, não os campos.",
-        "d": "O rio Quebar não aparece nesta ordem."
+        "a": "O rio Quebar não aparece nesta ordem.",
+        "c": "Não começa pelas portas; começa pelo santuário.",
+        "d": "O texto aponta o santuário, não os campos."
       },
       "hint": "Veja a frase depois de não se aproximar do sinal.",
       "learningObjective": "Reconhecer onde o juízo começa.",
@@ -330,11 +330,11 @@
         },
         {
           "id": "b",
-          "text": "selo"
+          "text": "nome"
         },
         {
           "id": "c",
-          "text": "nome"
+          "text": "selo"
         }
       ],
       "correctOptionId": "a",
@@ -342,10 +342,10 @@
       "evidenceSpan": "marca com um sinal na testa",
       "feedbackCorrect": "A palavra do texto é \"sinal\".",
       "feedbackWrong": {
-        "b": "O texto diz sinal, não selo.",
-        "c": "Não é um nome: é um sinal."
+        "b": "Não é um nome: é um sinal.",
+        "c": "O texto diz sinal, não selo."
       },
-      "hint": "Veja o substantivo depois de \"marca com um\".",
+      "hint": "Note o que é posto na testa de quem geme.",
       "learningObjective": "Lembrar a palavra da marca.",
       "evidence": [
         "Ezequiel 9:4"
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Marca quem geme"
+          "text": "Clamor do profeta"
         },
         {
           "id": "b",
-          "text": "Armas dos seis"
+          "text": "Marca quem geme"
         },
         {
           "id": "c",
-          "text": "Clamor do profeta"
+          "text": "Armas dos seis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "marca com um sinal na testa dos homens que suspiram e gemem",
       "feedbackCorrect": "O versículo é a marca de quem geme, núcleo do contexto.",
       "feedbackWrong": {
-        "b": "As armas entram depois; aqui o foco é a marca.",
-        "c": "O clamor está em 9:8, não neste elo."
+        "a": "O clamor está em 9:8, não neste elo.",
+        "c": "As armas entram depois; aqui o foco é a marca."
       },
       "hint": "Compare a ordem de marcar com o tema da cena.",
       "learningObjective": "Ligar a marca ao contexto do juízo.",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "santuário"
         },
         {
           "id": "b",
@@ -457,16 +457,16 @@
         },
         {
           "id": "c",
-          "text": "santuário"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas a todos que tiverem o sinal não vos aproximeis",
       "feedbackCorrect": "\"Mas\" introduz a exceção dos marcados.",
       "feedbackWrong": {
-        "b": "É a ordem de matar, não a exceção.",
-        "c": "É onde começa o juízo, não o marcador da exceção."
+        "a": "É onde começa o juízo, não o marcador da exceção.",
+        "b": "É a ordem de matar, não a exceção."
       },
       "hint": "Procure a conjunção antes de falar do sinal.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A marca define quem o juízo deve poupar"
-        },
-        {
-          "id": "b",
-          "text": "A marca é só decorativa e não muda o juízo"
-        },
-        {
-          "id": "c",
           "text": "Todos são marcados e depois todos morrem"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O sinal é apagado antes da ordem de matar"
+        },
+        {
+          "id": "c",
+          "text": "A marca define quem o juízo deve poupar"
+        },
+        {
+          "id": "d",
+          "text": "A marca é só decorativa e não muda o juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "marca com um sinal na testa dos homens que suspiram e gemem",
       "feedbackCorrect": "Quem geme é marcado; quem tem o sinal não é aproximado.",
       "feedbackWrong": {
-        "b": "O sinal muda a ordem: não se aproximem deles.",
-        "c": "Só os que gemem são marcados; os marcados são poupados.",
-        "d": "O texto não fala em apagar o sinal."
+        "a": "Só os que gemem são marcados; os marcados são poupados.",
+        "b": "O texto não fala em apagar o sinal.",
+        "d": "O sinal muda a ordem: não se aproximem deles."
       },
       "hint": "Una a ordem de marcar à exceção no juízo.",
       "learningObjective": "Relacionar marca e proteção.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece pela chegada, passe pela marca e feche no juízo."
       },
-      "hint": "Pense em chegada, marca e execução.",
+      "hint": "Os executores chegam com o linho; a marca separa quem o juízo poupa.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": [
         "Ezequiel 9:1",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "aproximeis"
+          "text": "escondais"
         },
         {
           "id": "b",
-          "text": "alegreis"
+          "text": "aproximeis"
         },
         {
           "id": "c",
-          "text": "escondais"
+          "text": "alegreis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não vos aproximeis",
       "feedbackCorrect": "A ação proibida em relação aos marcados é aproximar-se.",
       "feedbackWrong": {
-        "b": "Não é alegria: a ordem é não se aproximar.",
-        "c": "Não é esconder: é não se aproximar."
+        "a": "Não é esconder: é não se aproximar.",
+        "c": "Não é alegria: a ordem é não se aproximar."
       },
       "hint": "Veja o verbo no fim da exceção.",
       "learningObjective": "Lembrar a ação ligada à exceção.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Marcados antes do juízo"
-        },
-        {
-          "id": "b",
           "text": "Armas de destruição"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Clamor pelo restante"
+        },
+        {
+          "id": "c",
+          "text": "Marcados antes do juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "marca com um sinal na testa",
       "feedbackCorrect": "Nos dois textos, há uma marca/selo antes da destruição.",
       "feedbackWrong": {
-        "b": "As armas não são o elo com Apocalipse 7.",
-        "c": "O clamor é de Ezequiel; o elo é a marca."
+        "a": "As armas não são o elo com Apocalipse 7.",
+        "b": "O clamor é de Ezequiel; o elo é a marca."
       },
       "hint": "Compare a proteção marcada nos dois trechos.",
       "learningObjective": "Relacionar o sinal de Ezequiel ao selo de Apocalipse.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "meu santuário"
-        },
-        {
-          "id": "b",
           "text": "jovens"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mulheres"
+        },
+        {
+          "id": "c",
+          "text": "meu santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "começai pelo meu santuário",
       "feedbackCorrect": "\"Meu santuário\" localiza o início do juízo.",
       "feedbackWrong": {
-        "b": "Os jovens estão na lista dos feridos, não no ponto de partida.",
-        "c": "As mulheres também são listadas; o início é o santuário."
+        "a": "Os jovens estão na lista dos feridos, não no ponto de partida.",
+        "b": "As mulheres também são listadas; o início é o santuário."
       },
       "hint": "Procure o lugar nomeado depois de \"começai\".",
       "learningObjective": "Tocar o trecho do início do juízo.",
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus distingue quem geme e começa o juízo pela casa"
-        },
-        {
-          "id": "b",
-          "text": "Todo israelita é marcado por nascimento"
-        },
-        {
-          "id": "c",
           "text": "O templo fica intacto enquanto a cidade cai"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O homem de linho executa com a espada"
+        },
+        {
+          "id": "c",
+          "text": "Todo israelita é marcado por nascimento"
+        },
+        {
+          "id": "d",
+          "text": "Deus distingue quem geme e começa o juízo pela casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "marca com um sinal na testa dos homens que suspiram e gemem",
       "feedbackCorrect": "A marca distingue quem geme; o juízo começa pelo santuário.",
       "feedbackWrong": {
-        "b": "Só quem geme é marcado.",
-        "c": "O juízo começa pelo santuário.",
-        "d": "Ele marca; outros matam."
+        "a": "O juízo começa pelo santuário.",
+        "b": "Ele marca; outros matam.",
+        "c": "Só quem geme é marcado."
       },
       "hint": "Una marca, exceção e início no santuário.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Juízo começa pela casa"
+          "text": "Armas de seis homens"
         },
         {
           "id": "b",
-          "text": "Marca de todos os povos"
+          "text": "Juízo começa pela casa"
         },
         {
           "id": "c",
-          "text": "Armas de seis homens"
+          "text": "Marca de todos os povos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "começai pelo meu santuário",
       "feedbackCorrect": "Nos dois, o juízo começa pela casa de Deus.",
       "feedbackWrong": {
-        "b": "Não há marca universal aqui.",
-        "c": "As armas não são o elo com 1 Pedro."
+        "a": "As armas não são o elo com 1 Pedro.",
+        "c": "Não há marca universal aqui."
       },
       "hint": "Compare o ponto de partida do juízo.",
       "learningObjective": "Ligar o início no santuário a 1 Pedro.",

@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ao rei da Babilônia"
+          "text": "Às províncias vizinhas"
         },
         {
           "id": "b",
@@ -244,21 +244,21 @@
         },
         {
           "id": "c",
-          "text": "Aos montes de Israel"
+          "text": "Ao rei da Babilônia"
         },
         {
           "id": "d",
-          "text": "Às províncias vizinhas"
+          "text": "Aos montes de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o levaram ao rei da Babilônia",
       "feedbackCorrect": "O destino do segundo é o rei da Babilônia.",
       "feedbackWrong": {
+        "a": "As províncias se ajuntaram; o destino é a Babilônia.",
         "b": "O Egito foi o destino do primeiro filhote.",
-        "c": "A voz some nos montes; o destino é a Babilônia.",
-        "d": "As províncias se ajuntaram; o destino é a Babilônia."
+        "d": "A voz some nos montes; o destino é a Babilônia."
       },
       "hint": "Leia para quem o levaram com ganchos.",
       "learningObjective": "Distinguir o destino do segundo filhote.",
@@ -326,26 +326,26 @@
       "options": [
         {
           "id": "a",
-          "text": "lamentação"
+          "text": "aliança"
         },
         {
           "id": "b",
-          "text": "festa"
+          "text": "lamentação"
         },
         {
           "id": "c",
-          "text": "aliança"
+          "text": "festa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Levanta uma lamentação em favor dos príncipes de Israel",
       "feedbackCorrect": "A palavra do texto é lamentação.",
       "feedbackWrong": {
-        "b": "Não é festa: é lamentação.",
-        "c": "Não é aliança: é lamentação."
+        "a": "Não é aliança: é lamentação.",
+        "c": "Não é festa: é lamentação."
       },
-      "hint": "Veja o substantivo depois de \"Levanta uma\".",
+      "hint": "Repare no tipo de canto pedido em favor dos príncipes.",
       "learningObjective": "Lembrar o gênero do canto ordenado.",
       "evidence": [
         "Ezequiel 19:1"
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lamento pelos príncipes"
-        },
-        {
-          "id": "b",
           "text": "Rede das províncias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Rugido nas cidades"
+        },
+        {
+          "id": "c",
+          "text": "Lamento pelos príncipes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Levanta uma lamentação em favor dos príncipes de Israel",
       "feedbackCorrect": "O versículo abre o lamento que o contexto descreve.",
       "feedbackWrong": {
-        "b": "A rede aparece depois, no segundo filhote.",
-        "c": "O rugido é do leãozinho, não o elo do contexto."
+        "a": "A rede aparece depois, no segundo filhote.",
+        "b": "O rugido é do leãozinho, não o elo do contexto."
       },
       "hint": "Compare a ordem inicial com o tema da cena.",
       "learningObjective": "Ligar a ordem de lamento ao contexto.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "rede"
         },
         {
           "id": "b",
-          "text": "províncias"
+          "text": "Então"
         },
         {
           "id": "c",
-          "text": "rede"
+          "text": "províncias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, as nações das províncias se ajuntaram contra ele",
       "feedbackCorrect": "\"Então\" introduz o resultado: as nações se ajuntam.",
       "feedbackWrong": {
-        "b": "As províncias localizam as nações; o marcador abre a frase.",
-        "c": "A rede é o instrumento, não o marcador."
+        "a": "A rede é o instrumento, não o marcador.",
+        "c": "As províncias localizam as nações; o marcador abre a frase."
       },
-      "hint": "Procure a palavra que abre o versículo.",
+      "hint": "Repare no termo que abre o ajuntamento das nações contra ele.",
       "learningObjective": "Tocar o marcador de resultado.",
       "evidence": [
         "Ezequiel 19:8"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A leoa ergue outro filhote que também acaba cativo"
-        },
-        {
-          "id": "b",
-          "text": "A leoa abandona o lamento e celebra a vitória"
-        },
-        {
-          "id": "c",
           "text": "O segundo filhote liberta o primeiro do Egito"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A Babilônia devolve o filhote aos montes"
+        },
+        {
+          "id": "c",
+          "text": "A leoa abandona o lamento e celebra a vitória"
+        },
+        {
+          "id": "d",
+          "text": "A leoa ergue outro filhote que também acaba cativo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "tomou um de seus filhotes e fez dele um leãozinho",
       "feedbackCorrect": "Após a esperança frustrada, ergue outro que também é levado cativo.",
       "feedbackWrong": {
-        "b": "O texto continua como lamentação, não celebração.",
-        "c": "Não há libertação do primeiro; o segundo também cai.",
-        "d": "Ele é levado à Babilônia; a voz some nos montes."
+        "a": "Não há libertação do primeiro; o segundo também cai.",
+        "b": "Ele é levado à Babilônia; a voz some nos montes.",
+        "c": "O texto continua como lamentação, não celebração."
       },
       "hint": "Una a nova criação do leãozinho ao destino final.",
       "learningObjective": "Relacionar o segundo filhote ao cativeiro.",
@@ -585,11 +585,11 @@
         },
         {
           "id": "b",
-          "text": "coroa"
+          "text": "tenda"
         },
         {
           "id": "c",
-          "text": "tenda"
+          "text": "coroa"
         }
       ],
       "correctOptionId": "a",
@@ -597,8 +597,8 @@
       "evidenceSpan": "estenderam uma rede sobre ele",
       "feedbackCorrect": "O instrumento das nações é a rede.",
       "feedbackWrong": {
-        "b": "Não é coroa: é rede.",
-        "c": "Não é tenda: é rede."
+        "b": "Não é tenda: é rede.",
+        "c": "Não é coroa: é rede."
       },
       "hint": "Veja o que estenderam sobre o leãozinho.",
       "learningObjective": "Lembrar o instrumento da captura.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Príncipe levado ao Egito"
-        },
-        {
-          "id": "b",
           "text": "Rede nas províncias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Rugido nos palácios"
+        },
+        {
+          "id": "c",
+          "text": "Príncipe levado ao Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o levaram com ganchos para a terra do Egito",
       "feedbackCorrect": "Nos dois textos, um príncipe de Judá é levado ao Egito.",
       "feedbackWrong": {
-        "b": "A rede é do segundo filhote, não o elo com 2 Reis.",
-        "c": "O rugido não é o elo histórico com 2 Reis."
+        "a": "A rede é do segundo filhote, não o elo com 2 Reis.",
+        "b": "O rugido não é o elo histórico com 2 Reis."
       },
       "hint": "Compare o destino no Egito.",
       "learningObjective": "Relacionar o lamento ao cativeiro no Egito.",
@@ -708,11 +708,11 @@
         },
         {
           "id": "b",
-          "text": "lugares fortes"
+          "text": "montes de Israel"
         },
         {
           "id": "c",
-          "text": "montes de Israel"
+          "text": "lugares fortes"
         }
       ],
       "correctOptionId": "a",
@@ -720,8 +720,8 @@
       "evidenceSpan": "o levaram ao rei da Babilônia",
       "feedbackCorrect": "O destino nomeado é o rei da Babilônia.",
       "feedbackWrong": {
-        "b": "É o tipo de lugar onde o põem, não o destinatário.",
-        "c": "É onde a voz some, não para onde o levam."
+        "b": "É onde a voz some, não para onde o levam.",
+        "c": "É o tipo de lugar onde o põem, não o destinatário."
       },
       "hint": "Procure para quem o levaram.",
       "learningObjective": "Tocar o destino do segundo cativeiro.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os príncipes crescem em violência e caem cativos"
-        },
-        {
-          "id": "b",
           "text": "Os príncipes são elogiados por nunca caírem"
         },
         {
+          "id": "b",
+          "text": "O Egito e a Babilônia libertam os filhotes"
+        },
+        {
           "id": "c",
-          "text": "Só animais são descritos, sem líderes humanos"
+          "text": "Os príncipes crescem em violência e caem cativos"
         },
         {
           "id": "d",
-          "text": "O Egito e a Babilônia libertam os filhotes"
+          "text": "Só animais são descritos, sem líderes humanos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Levanta uma lamentação em favor dos príncipes de Israel",
       "feedbackCorrect": "É lamento: violência dos leõezinhos e cativeiro nas nações.",
       "feedbackWrong": {
-        "b": "O texto é lamentação, não elogio.",
-        "c": "Abre falando dos príncipes de Israel.",
-        "d": "As nações prendem; não libertam."
+        "a": "O texto é lamentação, não elogio.",
+        "b": "As nações prendem; não libertam.",
+        "d": "Abre falando dos príncipes de Israel."
       },
       "hint": "Una lamento, violência e cativeiro.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -812,7 +812,7 @@
       "feedbackWrong": {
         "default": "Comece na criação; feche no silêncio."
       },
-      "hint": "Pense em crescimento, captura e silêncio.",
+      "hint": "A leoa cria a ferocidade; as nações lançam na cova e a voz some.",
       "learningObjective": "Encadear a lógica do lamento.",
       "evidence": [
         "Ezequiel 19:3",
@@ -840,11 +840,11 @@
         },
         {
           "id": "b",
-          "text": "cordeiro"
+          "text": "pastor"
         },
         {
           "id": "c",
-          "text": "pastor"
+          "text": "cordeiro"
         }
       ],
       "correctOptionId": "a",
@@ -852,10 +852,10 @@
       "evidenceSpan": "que se tornou um leãozinho",
       "feedbackCorrect": "O termo da figura é leãozinho.",
       "feedbackWrong": {
-        "b": "Não é cordeiro: é leãozinho.",
-        "c": "Não é pastor: é leãozinho."
+        "b": "Não é pastor: é leãozinho.",
+        "c": "Não é cordeiro: é leãozinho."
       },
-      "hint": "Veja o que o filhote se tornou.",
+      "hint": "Ele aprende a caçar e devora gente.",
       "learningObjective": "Lembrar a figura do príncipe.",
       "evidence": [
         "Ezequiel 19:3"
@@ -888,11 +888,11 @@
         },
         {
           "id": "b",
-          "text": "Rede sobre o leãozinho"
+          "text": "Lamento pela leoa"
         },
         {
           "id": "c",
-          "text": "Lamento pela leoa"
+          "text": "Rede sobre o leãozinho"
         }
       ],
       "correctOptionId": "a",
@@ -900,8 +900,8 @@
       "evidenceSpan": "o levaram ao rei da Babilônia",
       "feedbackCorrect": "Nos dois, o líder de Judá é levado à Babilônia.",
       "feedbackWrong": {
-        "b": "A rede é imagem do lamento, não o elo com 2 Reis.",
-        "c": "O lamento não é o elo histórico com 2 Reis."
+        "b": "O lamento não é o elo histórico com 2 Reis.",
+        "c": "A rede é imagem do lamento, não o elo com 2 Reis."
       },
       "hint": "Compare o destino na Babilônia.",
       "learningObjective": "Ligar o segundo filhote ao exílio babilônico.",

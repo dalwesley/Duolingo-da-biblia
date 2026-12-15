@@ -229,20 +229,20 @@
         },
         {
           "id": "b",
-          "text": "Pérsia"
+          "text": "primeiro dia"
         },
         {
           "id": "c",
-          "text": "primeiro dia"
+          "text": "Pérsia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde o primeiro dia",
       "feedbackCorrect": "Desde o primeiro dia.",
       "feedbackWrong": {
         "a": "É o ajudador.",
-        "b": "É a oposição."
+        "c": "É a oposição."
       },
       "hint": "Procure o marco temporal.",
       "learningObjective": "Revisar a escuta.",
@@ -265,7 +265,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Serve às lisonjas"
+          "text": "Se torna forte"
         },
         {
           "id": "b",
@@ -277,17 +277,17 @@
         },
         {
           "id": "d",
-          "text": "Se torna forte"
+          "text": "Serve às lisonjas"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o povo que conhece ao seu Deus se tornará forte e realizará grandes feitos",
       "feedbackCorrect": "Se torna forte e realiza feitos.",
       "feedbackWrong": {
-        "a": "Lisonjas pervertem outros.",
         "b": "É o contraste.",
-        "c": "Há força e feitos."
+        "c": "Há força e feitos.",
+        "d": "Lisonjas pervertem outros."
       },
       "hint": "Veja o resultado.",
       "learningObjective": "Revisar o povo que conhece.",
@@ -355,23 +355,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ungido"
+          "text": "Gabriel"
         },
         {
           "id": "b",
-          "text": "Gabriel"
+          "text": "Ungido"
         },
         {
           "id": "c",
           "text": "Miguel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Ungido será morto e não estará mais presente",
       "feedbackCorrect": "O Ungido.",
       "feedbackWrong": {
-        "b": "Gabriel anuncia.",
+        "a": "Gabriel anuncia.",
         "c": "Miguel defende."
       },
       "hint": "É o título de quem é morto.",
@@ -443,24 +443,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Quitim"
+          "text": "navios"
         },
         {
           "id": "b",
-          "text": "santuário"
+          "text": "Quitim"
         },
         {
           "id": "c",
-          "text": "navios"
+          "text": "santuário"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "profanarão o santuário",
       "feedbackCorrect": "O santuário.",
       "feedbackWrong": {
         "a": "Em 11:30.",
-        "c": "Em 11:30."
+        "b": "Em 11:30."
       },
       "hint": "Procure o objeto.",
       "learningObjective": "Revisar a profanação.",
@@ -562,24 +562,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lisonjas"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "pacto"
+          "text": "lisonjas"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "pacto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas o povo que conhece ao seu Deus",
       "feedbackCorrect": "\"Mas\" marca o povo que conhece.",
       "feedbackWrong": {
-        "a": "Ferramenta de perversão.",
-        "b": "O que se viola."
+        "b": "Ferramenta de perversão.",
+        "c": "O que se viola."
       },
       "hint": "Procure o contraste.",
       "learningObjective": "Reconhecer o marcador.",
@@ -602,29 +602,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nunca ouvido"
-        },
-        {
-          "id": "b",
-          "text": "Ouvido desde o início; demora por oposição"
-        },
-        {
-          "id": "c",
           "text": "Sem oposição"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Miguel se opôs a Daniel"
+        },
+        {
+          "id": "c",
+          "text": "Ouvido cedo; demora é luta"
+        },
+        {
+          "id": "d",
+          "text": "Nunca ouvido"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suas palavras foram ouvidas",
       "feedbackCorrect": "Ouvidas desde o início; demora por oposição.",
       "feedbackWrong": {
-        "a": "10:12 afirma escuta.",
-        "c": "Houve 21 dias.",
-        "d": "Miguel ajuda."
+        "a": "Houve 21 dias.",
+        "b": "Miguel ajuda.",
+        "d": "10:12 afirma escuta."
       },
       "hint": "Compare escuta e oposição.",
       "learningObjective": "Relacionar oração e demora.",
@@ -713,7 +713,7 @@
         "b": "Não é embora.",
         "c": "Não é nunca."
       },
-      "hint": "Procure o marcador da razão.",
+      "hint": "Desde o dia em que ele se humilhou, foi ouvido.",
       "learningObjective": "Lembrar o marcador.",
       "evidence": [
         "Daniel 10:12"
@@ -783,7 +783,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nação"
+          "text": "porém"
         },
         {
           "id": "b",
@@ -791,16 +791,16 @@
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "nação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porém, naquele tempo, o teu povo será salvo",
       "feedbackCorrect": "\"Porém\" marca a salvação.",
       "feedbackWrong": {
-        "a": "Comparação.",
-        "b": "Antecede o contraste."
+        "b": "Antecede o contraste.",
+        "c": "Comparação."
       },
       "hint": "Procure o contraste.",
       "learningObjective": "Reconhecer o marcador.",
@@ -904,7 +904,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ímpios agirão"
+          "text": "tempo do fim"
         },
         {
           "id": "b",
@@ -912,7 +912,7 @@
         },
         {
           "id": "c",
-          "text": "tempo do fim"
+          "text": "ímpios agirão"
         }
       ],
       "correctOptionId": "b",
@@ -920,8 +920,8 @@
       "evidenceSpan": "mas os sábios compreenderão",
       "feedbackCorrect": "Os sábios compreenderão.",
       "feedbackWrong": {
-        "a": "Ímpios não compreendem.",
-        "c": "É o horizonte."
+        "a": "É o horizonte.",
+        "c": "Ímpios não compreendem."
       },
       "hint": "Procure quem compreende.",
       "learningObjective": "Sustentar a compreensão.",
@@ -948,15 +948,15 @@
         },
         {
           "id": "b",
-          "text": "A oração nunca é ouvida"
-        },
-        {
-          "id": "c",
           "text": "Não há ressurreição"
         },
         {
+          "id": "c",
+          "text": "A oração nunca é ouvida"
+        },
+        {
           "id": "d",
-          "text": "Sábios resplandecem e compreendem no fim"
+          "text": "Sábios brilham e compreendem"
         }
       ],
       "correctOptionId": "d",
@@ -965,8 +965,8 @@
       "feedbackCorrect": "Há plano, ânimo, força e sábios que brilham no fim.",
       "feedbackWrong": {
         "a": "11:32: força.",
-        "b": "10:12: ouvidas.",
-        "c": "12:2 afirma."
+        "b": "12:2 afirma.",
+        "c": "10:12: ouvidas."
       },
       "hint": "Compare as cenas.",
       "learningObjective": "Interpretar o arco.",
@@ -1037,23 +1037,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tesouros"
-        },
-        {
-          "id": "b",
           "text": "misericórdias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "exércitos"
+        },
+        {
+          "id": "c",
+          "text": "tesouros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas em tuas muitas misericórdias",
       "feedbackCorrect": "Misericórdias.",
       "feedbackWrong": {
-        "a": "Não.",
+        "b": "Não.",
         "c": "Não."
       },
       "hint": "É o termo depois de \"mas\".",
@@ -1085,24 +1085,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sono sem despertar"
-        },
-        {
-          "id": "b",
           "text": "Só juízo sem vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ressurreição para vida ou juízo"
+        },
+        {
+          "id": "c",
+          "text": "Sono sem despertar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uns para a vida eterna, e outros para vergonha e horror eterno",
       "feedbackCorrect": "Nos dois textos, há ressurreição para vida ou juízo.",
       "feedbackWrong": {
-        "a": "Há ressurreição.",
-        "b": "Há também vida."
+        "a": "Há também vida.",
+        "c": "Há ressurreição."
       },
       "hint": "Compare os destinos.",
       "learningObjective": "Ligar a ressurreição.",

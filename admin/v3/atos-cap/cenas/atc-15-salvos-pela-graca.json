@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pela fé"
-        },
-        {
-          "id": "b",
-          "text": "Pelo jugo da lei"
-        },
-        {
-          "id": "c",
           "text": "Pela circuncisão"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Pelo ouro do templo"
+        },
+        {
+          "id": "c",
+          "text": "Pelo jugo da lei"
+        },
+        {
+          "id": "d",
+          "text": "Pela fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "purificando-lhes os corações pela fé",
       "feedbackCorrect": "Deus purificou os corações pela fé, sem distinção.",
       "feedbackWrong": {
-        "b": "Pedro rejeita o jugo; a purificação é pela fé.",
-        "c": "A questão da circuncisão é o debate; a purificação veio pela fé.",
-        "d": "O texto não fala de ouro; fala de fé."
+        "a": "A questão da circuncisão é o debate; a purificação veio pela fé.",
+        "b": "O texto não fala de ouro; fala de fé.",
+        "c": "Pedro rejeita o jugo; a purificação é pela fé."
       },
       "hint": "Leia o fim de Atos 15:9.",
       "learningObjective": "Observar o meio da purificação no texto.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Antes cremos\"; feche com \"assim como também eles\"."
       },
-      "hint": "O versículo começa com \"Antes\".",
+      "hint": "Note a mesma graça que salva também a eles.",
       "learningObjective": "Reconhecer a ordem de Atos 15:11.",
       "evidence": [
         "Atos 15:11"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
-        },
-        {
-          "id": "b",
           "text": "prêmio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "jugo"
+        },
+        {
+          "id": "c",
+          "text": "trono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "colocando sobre a cerviz dos discípulos um jugo",
       "feedbackCorrect": "Pedro fala de um jugo que nem os pais suportaram.",
       "feedbackWrong": {
-        "a": "Não é trono: é um jugo sobre a cerviz.",
-        "b": "Não é prêmio: o texto fala de um jugo pesado."
+        "a": "Não é prêmio: o texto fala de um jugo pesado.",
+        "c": "Não é trono: é um jugo sobre a cerviz."
       },
       "hint": "É o peso que Pedro diz que ninguém suportou.",
       "learningObjective": "Lembrar a palavra concreta do aviso de Pedro.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesma graça para todos"
-        },
-        {
-          "id": "b",
           "text": "Graça só para judeus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lei salva os gentios"
+        },
+        {
+          "id": "c",
+          "text": "Mesma graça para todos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo, assim como também eles",
       "feedbackCorrect": "Pedro une os dois povos na mesma graça do Senhor Jesus.",
       "feedbackWrong": {
-        "b": "O texto diz \"assim como também eles\": a graça alcança os gentios.",
-        "c": "Pedro aponta para a graça, não para a lei como caminho de salvação."
+        "a": "O texto diz \"assim como também eles\": a graça alcança os gentios.",
+        "b": "Pedro aponta para a graça, não para a lei como caminho de salvação."
       },
       "hint": "Compare \"nós\" e \"eles\" no fim do versículo.",
       "learningObjective": "Ligar o versículo ao fato central da cena.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cremos"
+          "text": "eles"
         },
         {
           "id": "b",
@@ -462,7 +462,7 @@
         },
         {
           "id": "c",
-          "text": "eles"
+          "text": "cremos"
         }
       ],
       "correctOptionId": "b",
@@ -470,10 +470,10 @@
       "evidenceSpan": "Antes cremos que somos salvos pela graça",
       "feedbackCorrect": "\"Antes\" vira a página: não o jugo, mas a graça.",
       "feedbackWrong": {
-        "a": "\"Cremos\" afirma a fé; o marcador da virada é \"Antes\".",
-        "c": "\"Eles\" são os gentios; a virada está no começo do versículo."
+        "a": "\"Eles\" são os gentios; a virada está no começo do versículo.",
+        "c": "\"Cremos\" afirma a fé; o marcador da virada é \"Antes\"."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note a virada que recusa o jugo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Atos 15:11"
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito veio sem nenhum testemunho de Deus"
+          "text": "Deus deu aos gentios um Espírito diferente"
         },
         {
           "id": "b",
@@ -506,7 +506,7 @@
         },
         {
           "id": "d",
-          "text": "Deus deu aos gentios um Espírito diferente"
+          "text": "O Espírito veio sem nenhum testemunho de Deus"
         }
       ],
       "correctOptionId": "c",
@@ -514,9 +514,9 @@
       "evidenceSpan": "outorgando-lhes o Espírito Santo, assim como também a nós nos concedeu",
       "feedbackCorrect": "O \"assim como\" liga o dom aos gentios ao que Deus já dera aos judeus.",
       "feedbackWrong": {
-        "a": "Deus \"lhes deu testemunho\" ao outorgar o Espírito.",
+        "a": "O texto diz \"assim como\", não \"de outro modo\".",
         "b": "Pedro afirma que Deus outorgou o Espírito também aos gentios.",
-        "d": "O texto diz \"assim como\", não \"de outro modo\"."
+        "d": "Deus \"lhes deu testemunho\" ao outorgar o Espírito."
       },
       "hint": "Procure a expressão \"assim como\".",
       "learningObjective": "Relacionar o dom do Espírito aos dois povos.",
@@ -584,24 +584,24 @@
       "options": [
         {
           "id": "a",
-          "text": "distinção"
+          "text": "promessa"
         },
         {
           "id": "b",
-          "text": "aliança"
+          "text": "distinção"
         },
         {
           "id": "c",
-          "text": "promessa"
+          "text": "aliança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não fez distinção alguma entre nós e eles",
       "feedbackCorrect": "Deus não fez distinção: a fé purifica os corações dos dois.",
       "feedbackWrong": {
-        "b": "O texto não fala de aliança aqui; fala de distinção.",
-        "c": "Não é promessa: a palavra é distinção."
+        "a": "Não é promessa: a palavra é distinção.",
+        "c": "O texto não fala de aliança aqui; fala de distinção."
       },
       "hint": "É o que Deus \"não fez\" entre nós e eles.",
       "learningObjective": "Lembrar a palavra que carrega a igualdade.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Porta da fé aos gentios"
-        },
-        {
-          "id": "b",
           "text": "Salvar só pela circuncisão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fechar a porta aos gregos"
+        },
+        {
+          "id": "c",
+          "text": "Porta da fé aos gentios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo, assim como também eles",
       "feedbackCorrect": "Em 14:27 Deus abre a porta da fé; em 15:11 a graça confirma o mesmo caminho.",
       "feedbackWrong": {
-        "b": "A salvação é pela graça e pela fé, não pela circuncisão.",
-        "c": "Os dois textos abrem caminho aos gentios, não o fecham."
+        "a": "A salvação é pela graça e pela fé, não pela circuncisão.",
+        "b": "Os dois textos abrem caminho aos gentios, não o fecham."
       },
       "hint": "Pense no que Deus abriu aos gentios.",
       "learningObjective": "Relacionar a graça de 15:11 à porta da fé em 14:27.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "corações"
+          "text": "Espírito Santo"
         },
         {
           "id": "b",
-          "text": "Espírito Santo"
+          "text": "corações"
         },
         {
           "id": "c",
           "text": "testemunho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "outorgando-lhes o Espírito Santo",
       "feedbackCorrect": "O dom do Espírito Santo é o testemunho de Deus aos gentios.",
       "feedbackWrong": {
-        "a": "Os corações são purificados em 15:9; aqui o dom é o Espírito Santo.",
+        "b": "Os corações são purificados em 15:9; aqui o dom é o Espírito Santo.",
         "c": "\"Testemunho\" é o que Deus deu; o conteúdo do dom é o Espírito Santo."
       },
       "hint": "Procure o nome do dom outorgado.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O jugo da lei era leve e fácil de carregar"
-        },
-        {
-          "id": "b",
           "text": "Deus deu o Espírito apenas aos judeus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só os gentios precisam da graça do Senhor"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Deus salva os dois pela graça, sem distinção"
+        },
+        {
+          "id": "d",
+          "text": "O jugo da lei era leve e fácil de carregar"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não fez distinção alguma entre nós e eles",
       "feedbackCorrect": "Sem distinção e pela graça: o texto une os dois povos.",
       "feedbackWrong": {
-        "a": "Pedro diz que nem os pais suportaram esse jugo.",
-        "b": "Atos 15:8 diz que Deus outorgou o Espírito também aos gentios.",
-        "c": "Pedro inclui a si mesmo: \"somos salvos pela graça\"."
+        "a": "Atos 15:8 diz que Deus outorgou o Espírito também aos gentios.",
+        "b": "Pedro inclui a si mesmo: \"somos salvos pela graça\".",
+        "d": "Pedro diz que nem os pais suportaram esse jugo."
       },
       "hint": "Junte \"não fez distinção\" com \"pela graça\".",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -888,23 +888,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Salvos sem crer em Cristo"
+          "text": "Salvos pela fé em Jesus"
         },
         {
           "id": "b",
-          "text": "Salvos pela fé em Jesus"
+          "text": "Salvos sem crer em Cristo"
         },
         {
           "id": "c",
           "text": "Salvos pelo jugo de Moisés"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo",
       "feedbackCorrect": "Em Jerusalém, graça; em Filipos, crer no Senhor Jesus: o mesmo Salvador.",
       "feedbackWrong": {
-        "a": "Em 16:31 a salvação vem de crer no Senhor Jesus.",
+        "b": "Em 16:31 a salvação vem de crer no Senhor Jesus.",
         "c": "Os dois textos apontam para Jesus, não para o jugo de Moisés."
       },
       "hint": "Nos dois, o Senhor Jesus está no centro da salvação.",

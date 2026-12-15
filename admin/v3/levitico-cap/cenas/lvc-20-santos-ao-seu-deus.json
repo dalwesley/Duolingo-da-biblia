@@ -172,24 +172,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
-        },
-        {
-          "id": "b",
           "text": "santos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pão"
+        },
+        {
+          "id": "c",
+          "text": "nome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o pão do seu Deus",
       "feedbackCorrect": "As ofertas são chamadas de pão do seu Deus.",
       "feedbackWrong": {
-        "a": "O nome é o que não profanam.",
-        "b": "\"Ofertas\" é o termo geral."
+        "a": "\"Ofertas\" é o termo geral.",
+        "c": "O nome é o que não profanam."
       },
       "hint": "Veja o alimento citado no verso.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (21:6).",
@@ -212,29 +212,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Do altar do holocausto"
+          "text": "De cadáver, nem dos pais"
         },
         {
           "id": "b",
-          "text": "Dos irmãos levitas"
+          "text": "Do altar do holocausto"
         },
         {
           "id": "c",
-          "text": "Do povo nas festas"
+          "text": "Dos irmãos levitas"
         },
         {
           "id": "d",
-          "text": "De cadáver, nem dos pais"
+          "text": "Do povo nas festas"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se aproximará de nenhum cadáver",
       "feedbackCorrect": "Nem pelos pais ele se contaminava.",
       "feedbackWrong": {
-        "a": "Ele serve no altar.",
-        "b": "Os irmãos não são o problema.",
-        "c": "O povo não é citado aqui."
+        "b": "Ele serve no altar.",
+        "c": "Os irmãos não são o problema.",
+        "d": "O povo não é citado aqui."
       },
       "hint": "Veja até onde vai a regra sobre a família.",
       "learningObjective": "Escolher a leitura que o texto sustenta (21:11).",
@@ -302,24 +302,24 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
-        },
-        {
-          "id": "b",
           "text": "terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "honra"
+        },
+        {
+          "id": "c",
+          "text": "casa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ela profana a honra de seu pai",
       "feedbackCorrect": "O pecado da filha atinge o pai sacerdote.",
       "feedbackWrong": {
-        "a": "O verso não fala de casa.",
-        "b": "A terra não é citada."
+        "a": "A terra não é citada.",
+        "c": "O verso não fala de casa."
       },
       "hint": "Veja a quem a vergonha da filha atinge.",
       "learningObjective": "Lembrar a palavra exata do versículo (21:9).",
@@ -350,11 +350,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os sacerdotes ficam livres da santidade"
+          "text": "Só o povo precisa ser santo"
         },
         {
           "id": "b",
-          "text": "Só o povo precisa ser santo"
+          "text": "Os sacerdotes ficam livres da santidade"
         },
         {
           "id": "c",
@@ -366,8 +366,8 @@
       "evidenceSpan": "Serão santos ao seu Deus",
       "feedbackCorrect": "Quem serve no altar carrega mais responsabilidade.",
       "feedbackWrong": {
-        "a": "O verso pede santidade a eles.",
-        "b": "Os sacerdotes também são chamados."
+        "a": "Os sacerdotes também são chamados.",
+        "b": "O verso pede santidade a eles."
       },
       "hint": "Veja o que os sacerdotes oferecem.",
       "learningObjective": "Ligar o versículo ao seu contexto (21:6).",
@@ -404,7 +404,7 @@
       "feedbackWrong": {
         "false": "O verso diz: o Senhor que o santifico."
       },
-      "hint": "Veja quem santifica o sacerdote.",
+      "hint": "Lembre o pão que esse homem leva a Deus.",
       "learningObjective": "Julgar uma afirmação pelo texto (21:8).",
       "evidence": [
         "Levítico 21:8"
@@ -465,7 +465,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque devia ficar solteiro"
+          "text": "Porque Moisés decidia isso sozinho"
         },
         {
           "id": "b",
@@ -477,7 +477,7 @@
         },
         {
           "id": "d",
-          "text": "Porque Moisés decidia isso sozinho"
+          "text": "Porque devia ficar solteiro"
         }
       ],
       "correctOptionId": "c",
@@ -485,9 +485,9 @@
       "evidenceSpan": "pois são santos diante de seu Deus",
       "feedbackCorrect": "O casamento também refletia a santidade.",
       "feedbackWrong": {
-        "a": "Ele podia casar.",
+        "a": "A lei é do Senhor.",
         "b": "O povo não escolhe.",
-        "d": "A lei é do Senhor."
+        "d": "Ele podia casar."
       },
       "hint": "Veja a razão que fecha o verso.",
       "learningObjective": "Escolher a leitura que o texto sustenta (21:7).",
@@ -555,11 +555,11 @@
       "options": [
         {
           "id": "a",
-          "text": "festa"
+          "text": "tenda"
         },
         {
           "id": "b",
-          "text": "tenda"
+          "text": "festa"
         },
         {
           "id": "c",
@@ -571,8 +571,8 @@
       "evidenceSpan": "do azeite da unção",
       "feedbackCorrect": "O azeite o separava para Deus.",
       "feedbackWrong": {
-        "a": "Festa não é citada aqui.",
-        "b": "A tenda não aparece no verso."
+        "a": "A tenda não aparece no verso.",
+        "b": "Festa não é citada aqui."
       },
       "hint": "Pense no óleo derramado na cabeça dele.",
       "learningObjective": "Lembrar a palavra exata do versículo (21:12).",
@@ -603,23 +603,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sumo sacerdote santo e sem mancha"
+          "text": "Sumo sacerdote com defeitos"
         },
         {
           "id": "b",
-          "text": "Sumo sacerdote com defeitos"
+          "text": "Sumo sacerdote santo e sem mancha"
         },
         {
           "id": "c",
           "text": "Sumo sacerdote sem unção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "foi derramado o óleo da unção",
       "feedbackCorrect": "Hebreus apresenta Jesus como sumo sacerdote santo e separado dos pecadores.",
       "feedbackWrong": {
-        "b": "Hebreus diz sem mácula.",
+        "a": "Hebreus diz sem mácula.",
         "c": "Hebreus diz que nos convinha esse sacerdote."
       },
       "hint": "Veja como Hebreus descreve Jesus.",
@@ -683,20 +683,20 @@
         },
         {
           "id": "b",
-          "text": "filha"
+          "text": "fogo"
         },
         {
           "id": "c",
-          "text": "fogo"
+          "text": "filha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se a filha de um sacerdote",
       "feedbackCorrect": "A família do sacerdote também representa a casa.",
       "feedbackWrong": {
         "a": "O pai é quem é desonrado.",
-        "c": "O fogo é o castigo."
+        "b": "O fogo é o castigo."
       },
       "hint": "Veja quem se prostitui no verso.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (21:9).",
@@ -719,7 +719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela vem do cargo, sem relação com Deus"
+          "text": "Ela some quando o sacerdote envelhece"
         },
         {
           "id": "b",
@@ -727,7 +727,7 @@
         },
         {
           "id": "c",
-          "text": "Ela some quando o sacerdote envelhece"
+          "text": "Ela vem do cargo, sem relação com Deus"
         },
         {
           "id": "d",
@@ -739,9 +739,9 @@
       "evidenceSpan": "eu, o SENHOR que o santifico, sou santo",
       "feedbackCorrect": "A fonte da santidade é Deus.",
       "feedbackWrong": {
-        "a": "O verso põe Deus como fonte.",
+        "a": "O texto não fala de idade.",
         "b": "O povo não decide.",
-        "c": "O texto não fala de idade."
+        "c": "O verso põe Deus como fonte."
       },
       "hint": "Veja quem santifica.",
       "learningObjective": "Escolher a leitura que o texto sustenta (21:8).",
@@ -809,7 +809,7 @@
       "options": [
         {
           "id": "a",
-          "text": "marido"
+          "text": "rei"
         },
         {
           "id": "b",
@@ -817,16 +817,16 @@
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "marido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mulher repudiada de seu marido",
       "feedbackCorrect": "Repudiada é mandada embora pelo marido.",
       "feedbackWrong": {
-        "b": "O pai não aparece.",
-        "c": "Rei não é citado."
+        "a": "Rei não é citado.",
+        "b": "O pai não aparece."
       },
       "hint": "Veja quem manda a mulher embora.",
       "learningObjective": "Lembrar a palavra exata do versículo (21:7).",
@@ -857,11 +857,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só sacerdotes antigos servem"
+          "text": "Sacrifícios de animais hoje"
         },
         {
           "id": "b",
-          "text": "Sacrifícios de animais hoje"
+          "text": "Só sacerdotes antigos servem"
         },
         {
           "id": "c",
@@ -873,8 +873,8 @@
       "evidenceSpan": "oferecem as ofertas queimadas",
       "feedbackCorrect": "Pedro chama os cristãos de sacerdócio santo que oferece sacrifícios espirituais.",
       "feedbackWrong": {
-        "a": "Pedro inclui os cristãos.",
-        "b": "Pedro fala de sacrifícios espirituais."
+        "a": "Pedro fala de sacrifícios espirituais.",
+        "b": "Pedro inclui os cristãos."
       },
       "hint": "Veja como Pedro chama a igreja.",
       "learningObjective": "Ligar o versículo ao seu contexto (21:6).",

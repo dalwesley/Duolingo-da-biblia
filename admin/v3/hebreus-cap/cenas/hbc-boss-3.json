@@ -221,11 +221,11 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
+          "text": "chamado"
         },
         {
           "id": "b",
-          "text": "chamado"
+          "text": "herança"
         },
         {
           "id": "c",
@@ -237,8 +237,8 @@
       "evidenceSpan": "quando foi chamado, obedeceu e partiu",
       "feedbackCorrect": "Quando chamado, obedeceu e partiu.",
       "feedbackWrong": {
-        "a": "Herança é o destino, não a resposta imediata.",
-        "b": "Chamado é a ocasião, não a ação."
+        "a": "Chamado é a ocasião, não a ação.",
+        "b": "Herança é o destino, não a resposta imediata."
       },
       "hint": "Veja o primeiro verbo depois de foi chamado.",
       "learningObjective": "Identificar a resposta de Abraão.",
@@ -351,7 +351,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pressa"
+          "text": "orgulho"
         },
         {
           "id": "b",
@@ -359,7 +359,7 @@
         },
         {
           "id": "c",
-          "text": "orgulho"
+          "text": "pressa"
         }
       ],
       "correctOptionId": "b",
@@ -367,8 +367,8 @@
       "evidenceSpan": "corramos com perseverança a corrida",
       "feedbackCorrect": "Corremos com perseverança a corrida proposta.",
       "feedbackWrong": {
-        "a": "Pressa não é a palavra do texto.",
-        "c": "Orgulho não aparece."
+        "a": "Orgulho não aparece.",
+        "c": "Pressa não é a palavra do texto."
       },
       "hint": "É a palavra depois de corramos com.",
       "learningObjective": "Lembrar o modo da corrida.",
@@ -399,24 +399,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cidade já permanente aqui"
-        },
-        {
-          "id": "b",
           "text": "Pátria celestial no horizonte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Volta definitiva à origem"
+        },
+        {
+          "id": "c",
+          "text": "Cidade já permanente aqui"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "anseiam por uma pátria melhor, isto é, celestial",
       "feedbackCorrect": "A pátria celestial sustenta a perseverança da etapa.",
       "feedbackWrong": {
-        "a": "Não temos cidade permanente aqui.",
-        "c": "Podiam voltar, mas anseiam o melhor."
+        "b": "Podiam voltar, mas anseiam o melhor.",
+        "c": "Não temos cidade permanente aqui."
       },
       "hint": "Pense no destino que a fé busca.",
       "learningObjective": "Ligar 11:16 ao eixo da Travessia.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "promessa"
-        },
-        {
-          "id": "b",
           "text": "confissão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vacilar"
+        },
+        {
+          "id": "c",
+          "text": "promessa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mantenhamos firme a nossa confissão de esperança",
       "feedbackCorrect": "Mantemos firme a confissão de esperança.",
       "feedbackWrong": {
-        "a": "A promessa é de quem é fiel, não o que mantemos.",
-        "c": "Vacilar é o que evitamos."
+        "b": "Vacilar é o que evitamos.",
+        "c": "A promessa é de quem é fiel, não o que mantemos."
       },
       "hint": "Veja o substantivo depois de Mantenhamos firme a nossa.",
       "learningObjective": "Identificar o que se mantém firme.",
@@ -562,20 +562,20 @@
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "longe"
         },
         {
           "id": "c",
-          "text": "longe"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém, viram-nas de longe",
       "feedbackCorrect": "Porém vira: não receberam, mas viram e saudaram.",
       "feedbackWrong": {
         "a": "Terra fecha a confissão.",
-        "c": "Longe descreve a visão."
+        "b": "Longe descreve a visão."
       },
       "hint": "É a palavra antes de viram-nas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -598,11 +598,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O estímulo mútuo dispensa qualquer reunião"
+          "text": "Abandonar a reunião é o ideal da fé"
         },
         {
           "id": "b",
-          "text": "Abandonar a reunião é o ideal da fé"
+          "text": "Estimular ao amor inclui não deixar de reunir-se"
         },
         {
           "id": "c",
@@ -610,17 +610,17 @@
         },
         {
           "id": "d",
-          "text": "Estimular ao amor inclui não deixar de reunir-se"
+          "text": "O estímulo mútuo dispensa qualquer reunião"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não deixemos de nos reunir",
       "feedbackCorrect": "O estímulo ao amor anda com a reunião e a exortação.",
       "feedbackWrong": {
-        "a": "O texto manda não deixar de reunir-se.",
-        "b": "O costume de alguns é corrigido.",
-        "c": "Quanto mais o Dia se aproxima, mais se exortar."
+        "a": "O costume de alguns é corrigido.",
+        "c": "Quanto mais o Dia se aproxima, mais se exortar.",
+        "d": "O texto manda não deixar de reunir-se."
       },
       "hint": "Leia 10:24 junto com 10:25.",
       "learningObjective": "Relacionar estímulo e reunião.",
@@ -694,20 +694,20 @@
         },
         {
           "id": "b",
-          "text": "vitupério"
+          "text": "coroa"
         },
         {
           "id": "c",
-          "text": "coroa"
+          "text": "vitupério"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levando o seu vitupério",
       "feedbackCorrect": "Levamos o seu vitupério ao sair.",
       "feedbackWrong": {
         "a": "Palácio não aparece.",
-        "c": "Coroa não é a palavra deste verso."
+        "b": "Coroa não é a palavra deste verso."
       },
       "hint": "É o substantivo no fim do versículo.",
       "learningObjective": "Lembrar o custo do sair.",
@@ -738,24 +738,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Chamado para sair pela fé"
+          "text": "Ordem para nunca partir"
         },
         {
           "id": "b",
-          "text": "Mapa completo antes de ir"
+          "text": "Chamado para sair pela fé"
         },
         {
           "id": "c",
-          "text": "Ordem para nunca partir"
+          "text": "Mapa completo antes de ir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quando foi chamado, obedeceu e partiu",
       "feedbackCorrect": "Os dois mostram o chamado para sair e a obediência.",
       "feedbackWrong": {
-        "b": "Hebreus destaca o sem saber.",
-        "c": "Os textos mandam sair."
+        "a": "Os textos mandam sair.",
+        "c": "Hebreus destaca o sem saber."
       },
       "hint": "Compare chamado e partida.",
       "learningObjective": "Relacionar Hebreus e Gênesis no chamado.",
@@ -779,24 +779,24 @@
       "options": [
         {
           "id": "a",
-          "text": "atentamente"
-        },
-        {
-          "id": "b",
           "text": "não se cansem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pecadores"
+        },
+        {
+          "id": "c",
+          "text": "atentamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que não se cansem, desfalecendo em suas almas",
       "feedbackCorrect": "O propósito é que não se cansem, desfalecendo.",
       "feedbackWrong": {
-        "a": "Atentamente é o modo de considerar.",
-        "c": "Pecadores são quem se opôs."
+        "b": "Pecadores são quem se opôs.",
+        "c": "Atentamente é o modo de considerar."
       },
       "hint": "Veja o que vem depois de para que.",
       "learningObjective": "Reconhecer o propósito de considerar.",
@@ -900,26 +900,26 @@
       "options": [
         {
           "id": "a",
-          "text": "há de vir"
+          "text": "permanente"
         },
         {
           "id": "b",
-          "text": "permanente"
+          "text": "há de vir"
         },
         {
           "id": "c",
           "text": "temos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "buscamos aquela que há de vir",
       "feedbackCorrect": "Buscamos a cidade que há de vir.",
       "feedbackWrong": {
-        "b": "Permanente é o que não temos aqui.",
+        "a": "Permanente é o que não temos aqui.",
         "c": "Temos aparece na negação."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "A cidade presente não dura.",
       "learningObjective": "Sustentar o alvo da busca.",
       "evidence": [
         "Hebreus 13:14"
@@ -940,19 +940,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Aproximar-se, crer, correr e sair olhando para Jesus"
+          "text": "Aproximar-se, crer, correr e sair com ele"
         },
         {
           "id": "b",
-          "text": "Ficar no arraial evitando o vitupério"
+          "text": "Correr sem olhar para Jesus"
         },
         {
           "id": "c",
-          "text": "Isolar-se e abandonar a reunião"
+          "text": "Ficar no arraial evitando o vitupério"
         },
         {
           "id": "d",
-          "text": "Correr sem olhar para Jesus"
+          "text": "Isolar-se e abandonar a reunião"
         }
       ],
       "correctOptionId": "a",
@@ -960,9 +960,9 @@
       "evidenceSpan": "Olhando firmemente para Jesus",
       "feedbackCorrect": "A etapa une aproximação, fé, corrida e saída a Jesus.",
       "feedbackWrong": {
-        "b": "13:13 manda sair levando o vitupério.",
-        "c": "10:25 manda reunir-se.",
-        "d": "12:2 manda olhar para Jesus."
+        "b": "12:2 manda olhar para Jesus.",
+        "c": "13:13 manda sair levando o vitupério.",
+        "d": "10:25 manda reunir-se."
       },
       "hint": "Una as quatro cenas da etapa.",
       "learningObjective": "Escolher a leitura da Travessia.",
@@ -1033,24 +1033,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dúvida"
+          "text": "pavor"
         },
         {
           "id": "b",
-          "text": "ousadia"
+          "text": "dúvida"
         },
         {
           "id": "c",
-          "text": "pavor"
+          "text": "ousadia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "temos a ousadia de entrar",
       "feedbackCorrect": "O termo que carrega a confiança é ousadia.",
       "feedbackWrong": {
-        "a": "Dúvida não é a palavra do texto.",
-        "c": "Medo não aparece."
+        "a": "Medo não aparece.",
+        "b": "Dúvida não é a palavra do texto."
       },
       "hint": "É o substantivo depois de temos a.",
       "learningObjective": "Lembrar o termo da confiança de entrar.",
@@ -1085,20 +1085,20 @@
         },
         {
           "id": "b",
-          "text": "Desistir quando pesa"
+          "text": "Não cansar na corrida do bem"
         },
         {
           "id": "c",
-          "text": "Não cansar na corrida do bem"
+          "text": "Desistir quando pesa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "corramos com perseverança",
       "feedbackCorrect": "Os dois pedem perseverança sem cansar.",
       "feedbackWrong": {
         "a": "Há corrida proposta e colheita a seu tempo.",
-        "b": "Os textos apontam para não desfalecer."
+        "c": "Os textos apontam para não desfalecer."
       },
       "hint": "Compare perseverança e não cansar.",
       "learningObjective": "Ligar a corrida ao não cansar.",
@@ -1126,11 +1126,11 @@
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "alegria"
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "trono"
         }
       ],
       "correctOptionId": "a",
@@ -1138,8 +1138,8 @@
       "evidenceSpan": "suportou a cruz, não fazendo caso da ignomínia",
       "feedbackCorrect": "Ele suportou a cruz sem fazer caso da ignomínia.",
       "feedbackWrong": {
-        "b": "Trono é onde está agora.",
-        "c": "Alegria é o que lhe estava proposta."
+        "b": "Alegria é o que lhe estava proposta.",
+        "c": "Trono é onde está agora."
       },
       "hint": "Procure o verbo ligado à cruz.",
       "learningObjective": "Sustentar o sofrimento de Jesus.",

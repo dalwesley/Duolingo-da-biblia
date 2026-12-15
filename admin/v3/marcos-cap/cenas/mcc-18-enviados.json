@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "true": "O versículo informa que os onze estavam à mesa quando Jesus apareceu."
       },
-      "hint": "Observe onde os discípulos estavam quando Jesus apareceu.",
+      "hint": "Eles estão à mesa, e a censura é por incredulidade.",
       "learningObjective": "Identificar a situação em que Jesus aparece aos onze.",
       "evidence": [
         "Marcos 16:14"
@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "todo o mundo"
-        },
-        {
-          "id": "b",
           "text": "toda criatura"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "o evangelho"
+        },
+        {
+          "id": "c",
+          "text": "todo o mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ide por todo o mundo",
       "feedbackCorrect": "O envio não fica restrito a um lugar: Jesus aponta para todo o mundo.",
       "feedbackWrong": {
-        "b": "Essa expressão identifica quem deve receber a mensagem, não o destino do envio.",
-        "c": "Essa expressão identifica a mensagem anunciada, não o alcance geográfico do envio."
+        "a": "Essa expressão identifica quem deve receber a mensagem, não o destino do envio.",
+        "b": "Essa expressão identifica a mensagem anunciada, não o alcance geográfico do envio."
       },
       "hint": "Procure a expressão que indica até onde os discípulos devem ir.",
       "learningObjective": "Observar o alcance geográfico da missão confiada por Jesus.",
@@ -249,24 +249,24 @@
         },
         {
           "id": "b",
-          "text": "Pregar em toda parte"
+          "text": "Crer e ser batizado"
         },
         {
           "id": "c",
-          "text": "Crer e ser batizado"
+          "text": "Pregar em toda parte"
         },
         {
           "id": "d",
           "text": "Estar presente quando Jesus apareceu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Aquele que crer e for batizado será salvo",
       "feedbackCorrect": "Jesus relaciona explicitamente a salvação à fé e ao batismo.",
       "feedbackWrong": {
         "a": "Os sinais são mencionados no versículo seguinte, não como resposta associada à salvação.",
-        "b": "A pregação é a missão dos discípulos, não a resposta descrita neste versículo.",
+        "c": "A pregação é a missão dos discípulos, não a resposta descrita neste versículo.",
         "d": "A aparição de Jesus aos onze não é apresentada como condição para a salvação."
       },
       "hint": "Leia a primeira parte do versículo e observe a resposta descrita.",
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "condenado"
+          "text": "batizado"
         },
         {
           "id": "c",
-          "text": "batizado"
+          "text": "condenado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "crer e for batizado será salvo",
       "feedbackCorrect": "O texto associa a fé e o batismo à promessa de salvação.",
       "feedbackWrong": {
         "a": "A cura aparece entre os sinais mencionados no versículo 18.",
-        "b": "A condenação aparece na segunda parte do versículo, associada à falta de fé."
+        "c": "A condenação aparece na segunda parte do versículo, associada à falta de fé."
       },
       "hint": "Observe a ação que aparece junto com crer na primeira parte.",
       "learningObjective": "Lembrar a palavra que completa a descrição da resposta à mensagem.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A incredulidade dos discípulos"
+          "text": "A pregação por toda parte"
         },
         {
           "id": "b",
-          "text": "Os sinais entre os que creem"
+          "text": "A incredulidade dos discípulos"
         },
         {
           "id": "c",
-          "text": "A pregação por toda parte"
+          "text": "Os sinais entre os que creem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pela sua incredulidade e dureza de coração",
       "feedbackCorrect": "O encontro começa com Jesus confrontando a incredulidade dos onze.",
       "feedbackWrong": {
-        "b": "Os sinais são apresentados depois, nos versículos 17 e 18.",
-        "c": "A pregação por toda parte aparece no relato da missão cumprida, no versículo 20."
+        "a": "A pregação por toda parte aparece no relato da missão cumprida, no versículo 20.",
+        "c": "Os sinais são apresentados depois, nos versículos 17 e 18."
       },
       "hint": "Observe o motivo da censura de Jesus aos discípulos.",
       "learningObjective": "Ligar a descrição do encontro à condição espiritual dos discípulos.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus sobe ao céu, e os discípulos pregam com a cooperação do Senhor."
+          "text": "Os discípulos aguardam o retorno de Jesus antes de começar a pregar."
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Jesus sobe ao céu, e a missão dos discípulos termina naquele momento."
+          "text": "Jesus sobe ao céu, e os discípulos pregam com a cooperação do Senhor."
         },
         {
           "id": "d",
-          "text": "Os discípulos aguardam o retorno de Jesus antes de começar a pregar."
+          "text": "Jesus sobe ao céu, e a missão dos discípulos termina naquele momento."
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cooperando com eles o Senhor e confirmando a palavra",
       "feedbackCorrect": "A ascensão não encerra a missão: os discípulos pregam, e o Senhor coopera com eles.",
       "feedbackWrong": {
+        "a": "O texto não apresenta uma espera antes da pregação; relata que eles partiram.",
         "b": "O Senhor é apresentado como aquele que coopera e confirma a palavra.",
-        "c": "O versículo seguinte relata que os discípulos partiram e pregaram em toda parte.",
-        "d": "O texto não apresenta uma espera antes da pregação; relata que eles partiram."
+        "d": "O versículo seguinte relata que os discípulos partiram e pregaram em toda parte."
       },
       "hint": "Compare o que acontece no céu com o que os discípulos fazem em seguida.",
       "learningObjective": "Relacionar a ascensão de Jesus à continuidade da missão dos discípulos.",
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "acompanhar"
+          "text": "substituir"
         },
         {
           "id": "b",
-          "text": "substituir"
+          "text": "acompanhar"
         },
         {
           "id": "c",
           "text": "condenar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sinais hão de acompanhar aqueles que crerem",
       "feedbackCorrect": "O texto apresenta os sinais como algo que acompanha aqueles que creem.",
       "feedbackWrong": {
-        "b": "Os sinais não substituem a fé; o texto diz que acompanham os que creem.",
+        "a": "Os sinais não substituem a fé; o texto diz que acompanham os que creem.",
         "c": "A condenação é mencionada no versículo 16 em relação a quem não crer."
       },
       "hint": "Observe o verbo que relaciona os sinais aos que creem.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A cura dos enfermos"
+          "text": "A missão entre todas as nações"
         },
         {
           "id": "b",
-          "text": "A incredulidade dos discípulos"
+          "text": "A cura dos enfermos"
         },
         {
           "id": "c",
-          "text": "A missão entre todas as nações"
+          "text": "A incredulidade dos discípulos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ide por todo o mundo e proclamai o evangelho a toda criatura",
       "feedbackCorrect": "Os dois textos apresentam o envio dos discípulos para levar a mensagem além de seu próprio povo.",
       "feedbackWrong": {
-        "a": "A cura aparece entre os sinais de Marcos, mas não é o foco do envio em Mateus.",
-        "b": "A incredulidade aparece no relato de Marcos, mas não é a ponte entre os dois envios."
+        "b": "A cura aparece entre os sinais de Marcos, mas não é o foco do envio em Mateus.",
+        "c": "A incredulidade aparece no relato de Marcos, mas não é a ponte entre os dois envios."
       },
       "hint": "Compare a quem os discípulos são enviados nos dois relatos.",
       "learningObjective": "Relacionar o envio de Jesus em Marcos ao mandato missionário em Mateus.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "novas línguas"
+          "text": "aqueles que crerem"
         },
         {
           "id": "b",
@@ -720,7 +720,7 @@
         },
         {
           "id": "c",
-          "text": "aqueles que crerem"
+          "text": "novas línguas"
         }
       ],
       "correctOptionId": "b",
@@ -728,8 +728,8 @@
       "evidenceSpan": "em meu nome",
       "feedbackCorrect": "A expressão aponta para a autoridade de Jesus associada aos sinais anunciados.",
       "feedbackWrong": {
-        "a": "Essa expressão nomeia um dos sinais, mas não indica a autoridade em que ele acontece.",
-        "c": "Essa expressão identifica quem é acompanhado pelos sinais, não a autoridade de Jesus."
+        "a": "Essa expressão identifica quem é acompanhado pelos sinais, não a autoridade de Jesus.",
+        "c": "Essa expressão nomeia um dos sinais, mas não indica a autoridade em que ele acontece."
       },
       "hint": "Procure a expressão que indica em nome de quem os sinais acontecem.",
       "learningObjective": "Identificar no texto a autoridade de Jesus associada aos sinais.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A missão se limita aos discípulos que estavam à mesa com Jesus."
-        },
-        {
-          "id": "b",
-          "text": "A mensagem de Jesus deve ser anunciada sem ficar restrita a um povo ou lugar."
-        },
-        {
-          "id": "c",
           "text": "A proclamação deve alcançar somente quem já demonstra fé."
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O anúncio do evangelho é secundário diante da manifestação dos sinais."
+        },
+        {
+          "id": "c",
+          "text": "A missão se limita aos discípulos que estavam à mesa com Jesus."
+        },
+        {
+          "id": "d",
+          "text": "A mensagem de Jesus deve ser anunciada sem ficar restrita a um povo ou lugar."
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Ide por todo o mundo e proclamai o evangelho a toda criatura",
       "feedbackCorrect": "O alcance universal do envio impede restringir a proclamação a um grupo ou lugar.",
       "feedbackWrong": {
-        "a": "Os onze recebem a ordem, mas o destino da proclamação é todo o mundo.",
-        "c": "O texto manda proclamar a toda criatura, não apenas a quem já crê.",
-        "d": "Jesus coloca a proclamação no centro do envio; os sinais acompanham os que creem."
+        "a": "O texto manda proclamar a toda criatura, não apenas a quem já crê.",
+        "b": "Jesus coloca a proclamação no centro do envio; os sinais acompanham os que creem.",
+        "c": "Os onze recebem a ordem, mas o destino da proclamação é todo o mundo."
       },
       "hint": "Compare o alcance indicado por Jesus com os limites sugeridos nas opções.",
       "learningObjective": "Interpretar o alcance universal da missão confiada pelo Ressuscitado.",
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "condenado"
-        },
-        {
-          "id": "b",
           "text": "evangelho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sinais"
+        },
+        {
+          "id": "c",
+          "text": "condenado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "proclamai o evangelho a toda criatura",
       "feedbackCorrect": "O centro da proclamação confiada por Jesus é o evangelho.",
       "feedbackWrong": {
-        "a": "A condenação aparece no versículo seguinte como consequência da falta de fé.",
-        "c": "Os sinais acompanham os que creem, mas não são a mensagem que Jesus manda proclamar."
+        "b": "Os sinais acompanham os que creem, mas não são a mensagem que Jesus manda proclamar.",
+        "c": "A condenação aparece no versículo seguinte como consequência da falta de fé."
       },
       "hint": "Observe o objeto direto do verbo proclamai.",
       "learningObjective": "Reconhecer o conteúdo central da mensagem confiada aos discípulos.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O testemunho até os confins"
-        },
-        {
-          "id": "b",
           "text": "A incredulidade dos onze"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A condenação de quem não crê"
+        },
+        {
+          "id": "c",
+          "text": "O testemunho até os confins"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ide por todo o mundo e proclamai o evangelho a toda criatura",
       "feedbackCorrect": "Os dois textos apontam para uma missão que ultrapassa fronteiras e alcança o mundo.",
       "feedbackWrong": {
-        "b": "A incredulidade dos onze pertence ao encontro narrado em Marcos 16:14.",
-        "c": "A condenação é mencionada em Marcos 16:16, mas não é a ponte com Atos 1:8."
+        "a": "A incredulidade dos onze pertence ao encontro narrado em Marcos 16:14.",
+        "b": "A condenação é mencionada em Marcos 16:16, mas não é a ponte com Atos 1:8."
       },
       "hint": "Compare a extensão geográfica do testemunho nos dois textos.",
       "learningObjective": "Relacionar o envio universal de Marcos ao testemunho anunciado em Atos.",

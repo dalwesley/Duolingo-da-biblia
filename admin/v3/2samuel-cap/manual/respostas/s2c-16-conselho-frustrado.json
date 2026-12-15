@@ -1,0 +1,714 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 17:5–10",
+    "passages": [
+      {
+        "ref": "2 Samuel 17:5–10"
+      },
+      {
+        "ref": "2 Samuel 17:11–14"
+      }
+    ],
+    "context": "Absalão já ouviu o plano de Aitofel para alcançar Davi. Ele chama Husai, o arquitita, e pergunta se aquele parecer deve ser seguido.",
+    "keyword": "conselho",
+    "keywordGloss": "É o parecer dado a Absalão. O de Aitofel era bom, mas o Senhor o desfaz.",
+    "focusQuestion": "Onde você procura segurança quando um plano humano parece o mais certo?",
+    "reflectionPrompts": [
+      "O parecer de Husai",
+      "Israel como a areia",
+      "O conselho desfeito"
+    ],
+    "facts": [
+      {
+        "text": "Absalão manda chamar Husai para ouvir também o parecer dele.",
+        "evidenceRef": "2 Samuel 17:5",
+        "evidenceSpan": "Chamem agora a Husai"
+      },
+      {
+        "text": "Husai diz que o conselho de Aitofel desta vez não é bom.",
+        "evidenceRef": "2 Samuel 17:7",
+        "evidenceSpan": "não é bom"
+      },
+      {
+        "text": "Husai aconselha reunir todo o Israel, desde Dã até Berseba.",
+        "evidenceRef": "2 Samuel 17:11",
+        "evidenceSpan": "desde Dã até Berseba"
+      },
+      {
+        "text": "Absalão e Israel dizem que o conselho de Husai é melhor.",
+        "evidenceRef": "2 Samuel 17:14",
+        "evidenceSpan": "é melhor do que o de Aitofel"
+      },
+      {
+        "text": "O Senhor tinha ordenado que o conselho de Aitofel fosse dissipado.",
+        "evidenceRef": "2 Samuel 17:14",
+        "evidenceSpan": "fosse dissipado"
+      },
+      {
+        "text": "O fim era que o mal viesse sobre Absalão.",
+        "evidenceRef": "2 Samuel 17:14",
+        "evidenceSpan": "o mal sobreviesse sobre Absalão"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "conselho",
+        "gloss": "O parecer ouvido por Absalão. O de Aitofel era bom e ainda assim foi desfeito."
+      },
+      {
+        "term": "dissipado",
+        "gloss": "O que o Senhor ordena que aconteça ao bom conselho de Aitofel."
+      },
+      {
+        "term": "ursa",
+        "gloss": "A imagem com que Husai pinta a fúria de Davi e dos valentes."
+      }
+    ],
+    "structure": [
+      {
+        "label": "Absalão chama Husai",
+        "evidenceRef": "2 Samuel 17:5–6"
+      },
+      {
+        "label": "Husai rejeita o ataque rápido",
+        "evidenceRef": "2 Samuel 17:7–10"
+      },
+      {
+        "label": "Husai pede que Israel se reúna",
+        "evidenceRef": "2 Samuel 17:11–13"
+      },
+      {
+        "label": "O Senhor dissipa o outro parecer",
+        "evidenceRef": "2 Samuel 17:14"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "contraste",
+        "text": "Depois de pintar o perigo de um ataque rápido, Husai aconselha reunir todo o Israel.",
+        "marker": "porém",
+        "evidenceRef": "2 Samuel 17:11"
+      },
+      {
+        "kind": "propósito",
+        "text": "O Senhor ordenou dissipar o conselho de Aitofel a fim de que o mal viesse sobre Absalão.",
+        "marker": "fim",
+        "evidenceRef": "2 Samuel 17:14"
+      },
+      {
+        "kind": "resultado",
+        "text": "Absalão e os homens de Israel escolhem o conselho de Husai.",
+        "marker": "Então",
+        "evidenceRef": "2 Samuel 17:14"
+      }
+    ],
+    "crossRefs": [
+      {
+        "ref": "Salmos 33:10",
+        "bridge": "Deus anula planos humanos"
+      },
+      {
+        "ref": "Provérbios 21:30",
+        "bridge": "Nenhum conselho vence o Senhor"
+      },
+      {
+        "ref": "Provérbios 19:21",
+        "bridge": "O desígnio do Senhor fica"
+      }
+    ],
+    "misreadings": [
+      {
+        "text": "Husai vence só porque é mais sábio, e o texto não atribui a escolha ao Senhor.",
+        "why": "O narrador diz que o Senhor ordenara dissipar o bom conselho de Aitofel."
+      },
+      {
+        "text": "Aitofel errou o plano, por isso o conselho dele não era bom.",
+        "why": "O narrador chama de bom conselho aquilo que o Senhor dissipou. Husai diz que não era bom desta vez."
+      },
+      {
+        "text": "Absalão desconfia de Husai e segue Aitofel.",
+        "why": "Absalão e todos os homens de Israel dizem que o conselho de Husai é melhor."
+      }
+    ],
+    "centralInsight": "O Senhor frustra o bom conselho de Aitofel para trazer o mal sobre Absalão.",
+    "anchorQuestion": "Quem o texto diz que dissipou o conselho de Aitofel, e com que fim?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "Husai disse que o conselho de Aitofel era bom e devia ser seguido na hora.",
+      "verseRef": "2 Samuel 17:7",
+      "correctOptionId": "false",
+      "evidenceSpan": "não é bom",
+      "feedbackCorrect": "Husai diz o contrário. Desta vez o conselho de Aitofel não é bom.",
+      "feedbackWrong": {
+        "true": "A frase de Husai é que o conselho apresentado desta vez não é bom."
+      },
+      "hint": "Leia o juízo de Husai sobre o parecer que acabou de ouvir.",
+      "learningObjective": "Observar o que Husai diz do conselho de Aitofel.",
+      "evidence": [
+        "2 Samuel 17:7"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 17:8, toque o animal da comparação com os valentes enfurecidos.",
+      "verseRef": "2 Samuel 17:8",
+      "options": [
+        {
+          "id": "a",
+          "text": "filhotes"
+        },
+        {
+          "id": "b",
+          "text": "campo"
+        },
+        {
+          "id": "c",
+          "text": "ursa"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "como uma ursa no campo",
+      "feedbackCorrect": "Husai compara a fúria dos valentes a uma ursa roubada das crias.",
+      "feedbackWrong": {
+        "a": "Os filhotes são o que foi roubado, não o animal da comparação.",
+        "b": "O campo é o lugar da imagem, não o animal."
+      },
+      "hint": "Olhe a comparação que vem depois de enfurecidos.",
+      "learningObjective": "Identificar o animal com que Husai compara os valentes.",
+      "evidence": [
+        "2 Samuel 17:8"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "O que Husai diz do conselho de Aitofel nesta hora?",
+      "verseRef": "2 Samuel 17:7",
+      "options": [
+        {
+          "id": "a",
+          "text": "O parecer deve ser seguido já"
+        },
+        {
+          "id": "b",
+          "text": "Nesta hora o parecer falha"
+        },
+        {
+          "id": "c",
+          "text": "O plano já se cumpriu ontem"
+        },
+        {
+          "id": "d",
+          "text": "O parecer veio de um profeta"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "desta vez não é bom",
+      "feedbackCorrect": "Husai diz que o conselho de Aitofel, desta vez, não é bom.",
+      "feedbackWrong": {
+        "a": "Ele não manda seguir. Diz que desta vez o parecer não é bom.",
+        "c": "O plano ainda está em debate. Não é algo já cumprido.",
+        "d": "Aitofel é conselheiro, e Husai julga o parecer, não a origem profética."
+      },
+      "hint": "Note o juízo curto de Husai sobre esta ocasião.",
+      "learningObjective": "Observar o juízo de Husai sobre o conselho de Aitofel.",
+      "evidence": [
+        "2 Samuel 17:7"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte o veredito de 2 Samuel 17:14 na ordem do texto.",
+      "verseRef": "2 Samuel 17:14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absalão e todos os homens de Israel disseram"
+        },
+        {
+          "id": "b",
+          "text": "O conselho de Husai, o arquita, é melhor do que o de Aitofel"
+        },
+        {
+          "id": "c",
+          "text": "o bom conselho de Aitofel fosse dissipado"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "o bom conselho de Aitofel fosse dissipado",
+      "feedbackCorrect": "Primeiro a fala de Israel, depois a escolha de Husai, e então o conselho dissipado.",
+      "feedbackWrong": {
+        "default": "A escolha de Husai fica no meio, entre a fala de Israel e o conselho dissipado."
+      },
+      "hint": "Israel prefere Husai, e assim o conselho de Aitofel se desfaz.",
+      "learningObjective": "Reconhecer a ordem do veredito em 2 Samuel 17:14.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 17:5, Absalão manda chamar Husai com que título?",
+      "verseRef": "2 Samuel 17:5",
+      "options": [
+        {
+          "id": "a",
+          "text": "sacerdote"
+        },
+        {
+          "id": "b",
+          "text": "arquitita"
+        },
+        {
+          "id": "c",
+          "text": "benjamita"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "Husai, o arquitita",
+      "feedbackCorrect": "Absalão manda chamar Husai, o arquitita, para ouvir também o parecer.",
+      "feedbackWrong": {
+        "a": "O texto não o chama de sacerdote neste convite.",
+        "c": "Benjamita não é o título de Husai aqui."
+      },
+      "hint": "Note como o texto apresenta Husai ao chamá-lo.",
+      "learningObjective": "Lembrar o título com que Husai é chamado.",
+      "evidence": [
+        "2 Samuel 17:5"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "Diante disso, o que 2 Samuel 17:14 mostra?",
+      "verseRef": "2 Samuel 17:14",
+      "passageA": {
+        "ref": "2 Samuel 17:14"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Dois conselheiros dão planos opostos sobre como alcançar Davi, e Absalão precisa escolher."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O Senhor desfaz o bom conselho"
+        },
+        {
+          "id": "b",
+          "text": "Aitofel convence o rei moço"
+        },
+        {
+          "id": "c",
+          "text": "Husai recusa falar na sala"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "o bom conselho de Aitofel fosse dissipado",
+      "feedbackCorrect": "A escolha de Husai acontece porque o Senhor dissipa o bom conselho.",
+      "feedbackWrong": {
+        "b": "O versículo diz que o conselho de Husai é o escolhido, não o de Aitofel.",
+        "c": "Husai já falou. O versículo registra a escolha e a ordem do Senhor."
+      },
+      "hint": "Leia quem o versículo põe por trás da escolha.",
+      "learningObjective": "Ligar a escolha de Absalão à ação do Senhor sobre o conselho.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "O Senhor fez dissipar o conselho de Aitofel para que o mal viesse sobre Absalão.",
+      "verseRef": "2 Samuel 17:13–14",
+      "correctOptionId": "true",
+      "evidenceSpan": "a fim de que o mal sobreviesse sobre Absalão",
+      "feedbackCorrect": "O texto dá o fim. O conselho bom é dissipado para o mal chegar a Absalão.",
+      "feedbackWrong": {
+        "false": "O fim está escrito. O Senhor ordenara dissipar o conselho para o mal vir sobre Absalão."
+      },
+      "hint": "Note a finalidade escrita depois da escolha.",
+      "learningObjective": "Compreender o propósito de dissipar o conselho de Aitofel.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 17:14, toque a palavra que liga a escolha de Husai ao propósito do Senhor.",
+      "verseRef": "2 Samuel 17:13–14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Israel"
+        },
+        {
+          "id": "b",
+          "text": "porque"
+        },
+        {
+          "id": "c",
+          "text": "melhor"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "porque o SENHOR ordenara",
+      "feedbackCorrect": "O porque liga a preferência por Husai à ordem do Senhor.",
+      "feedbackWrong": {
+        "a": "Israel é quem fala, não a palavra que explica a escolha.",
+        "c": "Melhor compara os pareceres. O elo com o Senhor vem depois."
+      },
+      "hint": "Repare no elo entre a escolha feita e a ordem que a explica.",
+      "learningObjective": "Reconhecer a palavra que marca o propósito divino na escolha.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "Por que o parecer de Husai prevaleceu sobre o de Aitofel?",
+      "verseRef": "2 Samuel 17:13–14",
+      "options": [
+        {
+          "id": "a",
+          "text": "O Senhor mandou dissipar o outro"
+        },
+        {
+          "id": "b",
+          "text": "Aitofel retirou o plano em público"
+        },
+        {
+          "id": "c",
+          "text": "Husai chegou com tropas já prontas"
+        },
+        {
+          "id": "d",
+          "text": "Absalão descobriu a trama de Husai"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "o SENHOR ordenara que o bom conselho de Aitofel fosse dissipado",
+      "feedbackCorrect": "O parecer de Husai prevalece porque o Senhor dissipa o de Aitofel.",
+      "feedbackWrong": {
+        "b": "Aitofel não retira o plano. O texto diz que o Senhor o dissipa.",
+        "c": "Husai propõe reunir Israel. Não chega com tropas já prontas.",
+        "d": "Absalão não descobre uma trama. Ele escolhe o parecer de Husai."
+      },
+      "hint": "Observe a causa que o narrador dá depois da preferência.",
+      "learningObjective": "Relacionar a escolha de Husai com a ordem do Senhor.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como o parecer de Husai se desenvolve em 2 Samuel 17:11–12?",
+      "verseRef": "2 Samuel 17:11–12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Husai pede a reunião de Israel"
+        },
+        {
+          "id": "b",
+          "text": "Absalão deve ir no meio do povo"
+        },
+        {
+          "id": "c",
+          "text": "O golpe vem como o orvalho"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "Eu, porém, aconselho",
+      "feedbackCorrect": "Husai pede a reunião, Absalão vai no meio, e o golpe vem como orvalho.",
+      "feedbackWrong": {
+        "default": "O lugar de Absalão fica entre a reunião do povo e o modo de alcançar Davi."
+      },
+      "hint": "Pense em como a condição muda o alcance do plano.",
+      "learningObjective": "Compreender o movimento do parecer de Husai até o desfecho.",
+      "evidence": [
+        "2 Samuel 17:11–12"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 17:12, Husai diz que pegarão Davi de que modo?",
+      "verseRef": "2 Samuel 17:12",
+      "options": [
+        {
+          "id": "a",
+          "text": "surpresa"
+        },
+        {
+          "id": "b",
+          "text": "pressa"
+        },
+        {
+          "id": "c",
+          "text": "medo"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "o pegaremos de surpresa",
+      "feedbackCorrect": "Husai diz que pegarão Davi de surpresa, como o orvalho sobre a terra.",
+      "feedbackWrong": {
+        "b": "O modo escrito não é pressa. É surpresa, na imagem do orvalho.",
+        "c": "Medo não é o modo de pegar. O texto fala de surpresa."
+      },
+      "hint": "Leia o modo de pegar, junto da imagem do orvalho.",
+      "learningObjective": "Lembrar o modo com que Husai promete alcançar Davi.",
+      "evidence": [
+        "2 Samuel 17:12"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 17:14 a Salmos 33:10?",
+      "verseRef": "2 Samuel 17:14",
+      "passageA": {
+        "ref": "2 Samuel 17:14"
+      },
+      "passageB": {
+        "ref": "Salmos 33:10"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Husai vence pelo exército"
+        },
+        {
+          "id": "b",
+          "text": "O Senhor anula o desígnio"
+        },
+        {
+          "id": "c",
+          "text": "Aitofel muda de parecer"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "o SENHOR ordenara que o bom conselho de Aitofel fosse dissipado",
+      "feedbackCorrect": "Nos dois textos, o Senhor desfaz o plano que os homens tinham por firme.",
+      "feedbackWrong": {
+        "a": "O salmo não atribui a vitória a um exército de Husai.",
+        "c": "Aitofel não muda de ideia. O Senhor é quem dissipa o conselho."
+      },
+      "hint": "Compare o verbo que age sobre os planos.",
+      "learningObjective": "Relacionar o conselho dissipado com o Senhor que anula planos.",
+      "evidence": [
+        "2 Samuel 17:14",
+        "Salmos 33:10"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "O narrador trata o conselho de Aitofel como mau, e por isso Absalão o deixa de lado.",
+      "verseRef": "2 Samuel 17:13–14",
+      "correctOptionId": "false",
+      "evidenceSpan": "o bom conselho de Aitofel fosse dissipado",
+      "feedbackCorrect": "O narrador chama o parecer de bom. Quem o dissipa é o Senhor.",
+      "feedbackWrong": {
+        "true": "O texto não chama o conselho de mau. Diz que o bom conselho foi dissipado."
+      },
+      "hint": "Procure como o narrador qualifica o parecer que foi desfeito.",
+      "learningObjective": "Rejeitar a leitura de que Aitofel deu um conselho mau.",
+      "evidence": [
+        "2 Samuel 17:13–14"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 17:14, toque quem ordenou que o conselho de Aitofel fosse dissipado.",
+      "verseRef": "2 Samuel 17:14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absalão"
+        },
+        {
+          "id": "b",
+          "text": "Husai"
+        },
+        {
+          "id": "c",
+          "text": "SENHOR"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "o SENHOR ordenara",
+      "feedbackCorrect": "Quem ordena dissipar o bom conselho é o Senhor, não os dois conselheiros.",
+      "feedbackWrong": {
+        "a": "Absalão escolhe o parecer. Quem ordena dissipar é outro.",
+        "b": "Husai dá o parecer aceito. A ordem de dissipar não é dele."
+      },
+      "hint": "Veja o sujeito do verbo que ordena o desfecho.",
+      "learningObjective": "Sustentar com o texto quem frustra o conselho de Aitofel.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "O que 2 Samuel 17:14 mostra sobre o conselho de Aitofel?",
+      "verseRef": "2 Samuel 17:13–14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Husai era mais sábio que Aitofel"
+        },
+        {
+          "id": "b",
+          "text": "O Senhor o desfez de propósito"
+        },
+        {
+          "id": "c",
+          "text": "Absalão viu a tempo a traição"
+        },
+        {
+          "id": "d",
+          "text": "Aitofel errou o lugar do ataque"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "a fim de que o mal sobreviesse sobre Absalão",
+      "feedbackCorrect": "O conselho era bom, e o Senhor o desfez para o mal chegar a Absalão.",
+      "feedbackWrong": {
+        "a": "O texto não mede a sabedoria dos dois. Mede a ordem do Senhor.",
+        "c": "Não há descoberta de traição. Há uma escolha e uma ordem divina.",
+        "d": "O narrador não diz que Aitofel errou o lugar. Chama o conselho de bom."
+      },
+      "hint": "Pense no fim que o narrador dá para desfazer o parecer.",
+      "learningObjective": "Interpretar a derrota do conselho de Aitofel como ato do Senhor.",
+      "evidence": [
+        "2 Samuel 17:13–14"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Qual lógica explica o fracasso do plano contra Davi?",
+      "verseRef": "2 Samuel 17:13–14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aitofel oferece um plano eficaz"
+        },
+        {
+          "id": "b",
+          "text": "O Senhor determina que ele se desfaça"
+        },
+        {
+          "id": "c",
+          "text": "O mal alcança o projeto de Absalão"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "a fim de que o mal sobreviesse sobre Absalão",
+      "feedbackCorrect": "O plano era bom, o Senhor o desfaz, e o mal alcança Absalão.",
+      "feedbackWrong": {
+        "default": "O desfazer divino fica entre o plano eficaz e o mal que alcança Absalão."
+      },
+      "hint": "Pense na causa que está acima da escolha feita na sala.",
+      "learningObjective": "Interpretar o fracasso do plano como governo do Senhor.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 17:14, que palavra diz o que ocorreu ao bom conselho de Aitofel?",
+      "verseRef": "2 Samuel 17:14",
+      "options": [
+        {
+          "id": "a",
+          "text": "aceito"
+        },
+        {
+          "id": "b",
+          "text": "dissipado"
+        },
+        {
+          "id": "c",
+          "text": "escrito"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "fosse dissipado",
+      "feedbackCorrect": "O bom conselho de Aitofel foi dissipado por ordem do Senhor.",
+      "feedbackWrong": {
+        "a": "Aceito seria o contrário. O texto diz que o conselho foi desfeito.",
+        "c": "Não se trata de registro. O verbo diz que o parecer se desfez."
+      },
+      "hint": "Procure a palavra depois de fosse, sobre o parecer de Aitofel.",
+      "learningObjective": "Lembrar o termo que carrega o desfecho do conselho de Aitofel.",
+      "evidence": [
+        "2 Samuel 17:14"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 17:14 a Provérbios 21:30?",
+      "verseRef": "2 Samuel 17:14",
+      "passageA": {
+        "ref": "2 Samuel 17:14"
+      },
+      "passageB": {
+        "ref": "Provérbios 21:30"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O plano humano sempre vence"
+        },
+        {
+          "id": "b",
+          "text": "Absalão dispensa os dois"
+        },
+        {
+          "id": "c",
+          "text": "Conselho nenhum vence o Senhor"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "o SENHOR ordenara que o bom conselho de Aitofel fosse dissipado",
+      "feedbackCorrect": "Até o bom conselho cai quando o Senhor decide o contrário.",
+      "feedbackWrong": {
+        "a": "Os dois textos negam que o plano humano fique acima do Senhor.",
+        "b": "Absalão não dispensa os dois. Escolhe um, e o Senhor já tinha ordenado o fim."
+      },
+      "hint": "Compare o limite de todo parecer diante de Deus.",
+      "learningObjective": "Ligar o conselho dissipado à frase de que não há conselho contra o Senhor.",
+      "evidence": [
+        "2 Samuel 17:14",
+        "Provérbios 21:30"
+      ]
+    }
+  ]
+}

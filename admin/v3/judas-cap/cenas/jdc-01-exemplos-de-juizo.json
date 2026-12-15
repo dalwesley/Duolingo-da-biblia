@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ventos"
+          "text": "estação"
         },
         {
           "id": "b",
-          "text": "estação"
+          "text": "ventos"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "Estes são manchas em suas festas de fraternidade",
       "feedbackCorrect": "São manchas nas festas.",
       "feedbackWrong": {
-        "a": "Ventos impelam as nuvens.",
-        "b": "Estação descreve as árvores."
+        "a": "Estação descreve as árvores.",
+        "b": "Ventos impelam as nuvens."
       },
       "hint": "Veja o início da descrição.",
       "learningObjective": "Identificar a imagem das festas.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o caminho dos justos"
+          "text": "Apenas o exemplo de Sodoma"
         },
         {
           "id": "b",
-          "text": "Miguel, Moisés e Noé"
+          "text": "Só o caminho dos justos"
         },
         {
           "id": "c",
-          "text": "Caim, Balaão e Corá"
+          "text": "Miguel, Moisés e Noé"
         },
         {
           "id": "d",
-          "text": "Apenas o exemplo de Sodoma"
+          "text": "Caim, Balaão e Corá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "caminho de Caim, e, movidos de ganância, se precipitaram no erro de Balaão, e pereceram na revolta de Corá",
       "feedbackCorrect": "Três caminhos: Caim, Balaão e Corá.",
       "feedbackWrong": {
-        "a": "O texto denuncia esses caminhos.",
-        "b": "Miguel é o contraste positivo.",
-        "d": "Sodoma é o exemplo do v.7; aqui são três nomes."
+        "a": "Sodoma é o exemplo do v.7; aqui são três nomes.",
+        "b": "O texto denuncia esses caminhos.",
+        "c": "Miguel é o contraste positivo."
       },
       "hint": "Leia os três nomes.",
       "learningObjective": "Reconhecer os três caminhos.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece com não se atreveu."
       },
-      "hint": "O contraste pelo contrário fecha.",
+      "hint": "Siga a moderação do arcanjo na frase que ele escolhe.",
       "learningObjective": "Seguir a ordem do v.9.",
       "evidence": [
         "Judas 1:9"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estrelas"
-        },
-        {
-          "id": "b",
           "text": "exemplo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "manchas"
+        },
+        {
+          "id": "c",
+          "text": "estrelas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "são postas como exemplo",
       "feedbackCorrect": "O papel é de exemplo.",
       "feedbackWrong": {
-        "a": "Estrelas no v.13.",
-        "c": "Manchas aparece no v.12."
+        "b": "Manchas aparece no v.12.",
+        "c": "Estrelas no v.13."
       },
       "hint": "É o substantivo depois de como.",
       "learningObjective": "Lembrar o termo do juízo.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "instinto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "brutos"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Estes, porém, falam mal do que não entendem",
       "feedbackCorrect": "Porém marca o contraste.",
       "feedbackWrong": {
-        "b": "Instinto descreve como se corrompem.",
-        "c": "Brutos é a comparação."
+        "a": "Instinto descreve como se corrompem.",
+        "b": "Brutos é a comparação."
       },
       "hint": "É a partícula depois de Estes.",
       "learningObjective": "Tocar o marcador.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há juízo para o caminho deles"
-        },
-        {
-          "id": "b",
-          "text": "Exemplos de juízo apontam trevas reservadas"
-        },
-        {
-          "id": "c",
           "text": "Sodoma prova que não há fogo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Estrelas errantes são modelo a seguir"
+        },
+        {
+          "id": "c",
+          "text": "Não há juízo para o caminho deles"
+        },
+        {
+          "id": "d",
+          "text": "Exemplos de juízo apontam trevas reservadas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a negridão das trevas está eternamente reservada",
       "feedbackCorrect": "Exemplo passado e destino futuro se ligam.",
       "feedbackWrong": {
-        "a": "Há juízo reservado.",
-        "c": "Sofrem punição do fogo.",
-        "d": "A imagem é de juízo."
+        "a": "Sofrem punição do fogo.",
+        "b": "A imagem é de juízo.",
+        "c": "Há juízo reservado."
       },
       "hint": "Una o exemplo às trevas.",
       "learningObjective": "Compreender juízo e destino.",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Miguel"
+          "text": "Caim"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "Caim"
+          "text": "Miguel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "caminho de Caim",
       "feedbackCorrect": "O primeiro nome é Caim.",
       "feedbackWrong": {
-        "a": "Miguel é o contraste.",
-        "b": "Moisés aparece no v.9."
+        "b": "Moisés aparece no v.9.",
+        "c": "Miguel é o contraste."
       },
       "hint": "É o primeiro nome da lista.",
       "learningObjective": "Lembrar o primeiro caminho.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Miguel e Moisés"
-        },
-        {
-          "id": "b",
           "text": "Sodoma como exemplo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Árvores frutíferas"
+        },
+        {
+          "id": "c",
+          "text": "Miguel e Moisés"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "postas como exemplo",
       "feedbackCorrect": "Judas e Pedro usam Sodoma como exemplo de juízo.",
       "feedbackWrong": {
-        "a": "Miguel não é a ponte.",
-        "c": "As árvores estão sem fruto."
+        "b": "As árvores estão sem fruto.",
+        "c": "Miguel não é a ponte."
       },
       "hint": "Compare Sodoma.",
       "learningObjective": "Ligar o exemplo.",
@@ -692,7 +692,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma que as trevas estão eternamente reservadas."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o destino das estrelas sem rumo.",
       "learningObjective": "Confirmar o destino reservado.",
       "evidence": [
         "Judas 1:13"
@@ -713,26 +713,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Ondas"
+          "text": "negridão das trevas"
         },
         {
           "id": "b",
-          "text": "mar"
+          "text": "Ondas"
         },
         {
           "id": "c",
-          "text": "negridão das trevas"
+          "text": "mar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a negridão das trevas está eternamente reservada",
       "feedbackCorrect": "Trevas eternas estão reservadas.",
       "feedbackWrong": {
-        "a": "Ondas descrevem a imagem anterior.",
-        "b": "Mar é o cenário das ondas."
+        "b": "Ondas descrevem a imagem anterior.",
+        "c": "Mar é o cenário das ondas."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note a escuridão guardada às estrelas.",
       "learningObjective": "Sustentar o destino.",
       "evidence": [
         "Judas 1:13"
@@ -753,29 +753,29 @@
       "options": [
         {
           "id": "a",
-          "text": "São modelos seguros de comunhão"
-        },
-        {
-          "id": "b",
-          "text": "Infiltrados vazios enfrentam juízo como os exemplos antigos"
-        },
-        {
-          "id": "c",
           "text": "Miguel autoriza difamar dignidades"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Não há trevas reservadas"
+        },
+        {
+          "id": "c",
+          "text": "São modelos seguros de comunhão"
+        },
+        {
+          "id": "d",
+          "text": "Vazios sob o juízo dos antigos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "nuvens sem água",
       "feedbackCorrect": "Exemplos, caminhos e imagens apontam juízo.",
       "feedbackWrong": {
-        "a": "São manchas e sem fruto.",
-        "c": "Miguel não difamou.",
-        "d": "Trevas estão reservadas."
+        "a": "Miguel não difamou.",
+        "b": "Trevas estão reservadas.",
+        "c": "São manchas e sem fruto."
       },
       "hint": "Una o exemplo às imagens.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -849,11 +849,11 @@
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "festa"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "vento"
         }
       ],
       "correctOptionId": "a",
@@ -861,8 +861,8 @@
       "evidenceSpan": "nuvens sem água",
       "feedbackCorrect": "A imagem é de nuvens sem água.",
       "feedbackWrong": {
-        "b": "Ventos as impelam.",
-        "c": "Festas são onde são manchas."
+        "b": "Festas são onde são manchas.",
+        "c": "Ventos as impelam."
       },
       "hint": "É o substantivo depois de sem.",
       "learningObjective": "Lembrar a imagem da esterilidade.",

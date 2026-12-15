@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quatro rostos e também quatro asas"
+          "text": "Três rostos e três asas"
         },
         {
           "id": "b",
@@ -249,21 +249,21 @@
         },
         {
           "id": "c",
-          "text": "Um rosto e duas asas"
+          "text": "Quatro rostos e asas"
         },
         {
           "id": "d",
-          "text": "Três rostos e três asas"
+          "text": "Um rosto e duas asas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quatro rostos e também quatro asas",
       "feedbackCorrect": "O versículo afirma que cada um tinha quatro rostos e quatro asas.",
       "feedbackWrong": {
+        "a": "O número do texto é quatro, não três.",
         "b": "O texto fala em quatro rostos e quatro asas, não dois e seis.",
-        "c": "Não é um rosto só: cada um tinha quatro rostos e quatro asas.",
-        "d": "O número do texto é quatro, não três."
+        "d": "Não é um rosto só: cada um tinha quatro rostos e quatro asas."
       },
       "hint": "Conte o que o versículo atribui a cada ser.",
       "learningObjective": "Reconhecer a descrição básica dos seres viventes.",
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "asas"
-        },
-        {
-          "id": "b",
           "text": "coroas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "rodas"
+        },
+        {
+          "id": "c",
+          "text": "asas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quatro rostos e também quatro asas",
       "feedbackCorrect": "O texto une rostos e asas: cada ser tinha quatro de cada.",
       "feedbackWrong": {
-        "b": "O versículo não fala de coroas; fala de asas.",
-        "c": "As rodas aparecem depois na visão; aqui o texto fala de asas."
+        "a": "O versículo não fala de coroas; fala de asas.",
+        "b": "As rodas aparecem depois na visão; aqui o texto fala de asas."
       },
-      "hint": "Veja o que vem depois de \"quatro rostos e também quatro\".",
+      "hint": "Note o que se soma aos rostos de cada ser.",
       "learningObjective": "Lembrar o segundo detalhe paralelo aos quatro rostos.",
       "evidence": [
         "Ezequiel 1:6"
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Movimento sob o espírito"
+          "text": "Vento vindo do norte"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Vento vindo do norte"
+          "text": "Movimento sob o espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para onde o espírito os conduzia, iam",
       "feedbackCorrect": "O versículo mostra que eles vão só para onde o espírito os conduz.",
       "feedbackWrong": {
-        "b": "Os rostos estão em 1:10; aqui o ponto é a condução do espírito.",
-        "c": "O vento do norte está em 1:4, não neste versículo."
+        "a": "O vento do norte está em 1:4, não neste versículo.",
+        "b": "Os rostos estão em 1:10; aqui o ponto é a condução do espírito."
       },
       "hint": "Veja o que decide a direção do caminhar deles.",
       "learningObjective": "Ligar o movimento dos seres à condução do espírito.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles iam para onde o espírito os conduzia"
+          "text": "Eles se viravam até o espírito mudar de ideia"
         },
         {
           "id": "b",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Eles se viravam até o espírito mudar de ideia"
+          "text": "Eles iam para onde o espírito os conduzia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para onde o espírito os conduzia, iam",
       "feedbackCorrect": "A direção vem do espírito; o movimento dos seres é o resultado.",
       "feedbackWrong": {
+        "a": "Eles não se viravam ao caminhar.",
         "b": "Não são eles que escolhem: o espírito conduz.",
-        "c": "O texto não fala de espera; eles vão enquanto são conduzidos.",
-        "d": "Eles não se viravam ao caminhar."
+        "c": "O texto não fala de espera; eles vão enquanto são conduzidos."
       },
       "hint": "Veja a frase que une \"conduzia\" e \"iam\".",
       "learningObjective": "Compreender a relação de condução entre espírito e seres.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela tempestade, passe pelos seres e termine na condução do espírito."
       },
-      "hint": "Pense no começo, no meio e no fechamento da passagem.",
+      "hint": "Pense em como a visão se aproxima do centro.",
       "learningObjective": "Ordenar os movimentos principais da visão.",
       "evidence": [
         "Ezequiel 1:4",
@@ -590,11 +590,11 @@
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "fogo"
         },
         {
           "id": "c",
-          "text": "fogo"
+          "text": "vento"
         }
       ],
       "correctOptionId": "a",
@@ -602,8 +602,8 @@
       "evidenceSpan": "para onde o espírito os conduzia, iam",
       "feedbackCorrect": "A palavra que carrega a relação de condução é \"espírito\".",
       "feedbackWrong": {
-        "b": "O vento aparece no início da visão; aqui quem conduz é o espírito.",
-        "c": "O fogo descreve o aspecto; a condução é do espírito."
+        "b": "O fogo descreve o aspecto; a condução é do espírito.",
+        "c": "O vento aparece no início da visão; aqui quem conduz é o espírito."
       },
       "hint": "Veja quem os conduzia na frase central.",
       "learningObjective": "Lembrar a palavra que marca a condução do movimento.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não se viravam"
+          "text": "cada um"
         },
         {
           "id": "b",
-          "text": "seu rosto"
+          "text": "não se viravam"
         },
         {
           "id": "c",
-          "text": "cada um"
+          "text": "seu rosto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não se viravam ao caminhar",
       "feedbackCorrect": "\"Não se viravam\" sustenta que o movimento não é giro próprio, e sim condução.",
       "feedbackWrong": {
-        "b": "\"Seu rosto\" aponta a frente, mas não prova a ausência de virada.",
-        "c": "\"Cada um\" só distribui a ação; não sustenta a leitura."
+        "a": "\"Cada um\" só distribui a ação; não sustenta a leitura.",
+        "c": "\"Seu rosto\" aponta a frente, mas não prova a ausência de virada."
       },
       "hint": "Procure a negação ligada ao caminhar.",
       "learningObjective": "Tocar o trecho que sustenta a leitura da condução.",
@@ -750,28 +750,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória se move sob condução do espírito, com seres que não se desviam"
+          "text": "Os seres vagam livres, sem direção nenhuma"
         },
         {
           "id": "b",
-          "text": "Quatro deuses rivais lutam dentro da tempestade"
+          "text": "A glória segue o espírito sem desvio"
         },
         {
           "id": "c",
-          "text": "Os seres vagam livres, sem direção nenhuma"
+          "text": "Quatro deuses rivais lutam dentro da tempestade"
         },
         {
           "id": "d",
           "text": "É só um temporal comum, sem seres na nuvem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para onde o espírito os conduzia, iam; não se viravam ao caminhar",
       "feedbackCorrect": "O texto une condução do espírito, ausência de virada e fogo resplandecente.",
       "feedbackWrong": {
-        "b": "Não há disputa entre deuses: há seres sob um só espírito.",
-        "c": "Eles não vagam: vão para onde o espírito os conduz.",
+        "a": "Eles não vagam: vão para onde o espírito os conduz.",
+        "c": "Não há disputa entre deuses: há seres sob um só espírito.",
         "d": "Do meio da nuvem saem seres viventes descritos em detalhe."
       },
       "hint": "Evite leituras que ignorem o espírito e os seres.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece na tempestade, passe pelos seres e feche na condução."
       },
-      "hint": "Pense em chegada, descrição e direção.",
+      "hint": "O olhar se aproxima até achar o que guia os seres.",
       "learningObjective": "Encadear o sentido da visão do começo ao fim.",
       "evidence": [
         "Ezequiel 1:4",
@@ -842,7 +842,7 @@
       "options": [
         {
           "id": "a",
-          "text": "relâmpagos"
+          "text": "montanhas"
         },
         {
           "id": "b",
@@ -850,16 +850,16 @@
         },
         {
           "id": "c",
-          "text": "montanhas"
+          "text": "relâmpagos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à semelhança de relâmpagos",
       "feedbackCorrect": "\"Relâmpagos\" carrega a imagem de velocidade e brilho do movimento.",
       "feedbackWrong": {
-        "b": "Nuvens abrem a visão; aqui a comparação é com relâmpagos.",
-        "c": "O texto não compara o movimento a montanhas."
+        "a": "O texto não compara o movimento a montanhas.",
+        "b": "Nuvens abrem a visão; aqui a comparação é com relâmpagos."
       },
       "hint": "Veja a comparação no fim do versículo.",
       "learningObjective": "Lembrar a imagem teológica da velocidade dos seres.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Seres alados junto à glória"
+          "text": "Rolo de lamentações"
         },
         {
           "id": "b",
-          "text": "Vento tempestuoso do norte"
+          "text": "Seres alados junto à glória"
         },
         {
           "id": "c",
-          "text": "Rolo de lamentações"
+          "text": "Vento tempestuoso do norte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "seu aspecto era como o de carvão ardente, semelhante a tochas",
       "feedbackCorrect": "Nos dois textos, seres alados aparecem junto à presença gloriosa de Deus.",
       "feedbackWrong": {
-        "b": "O vento do norte é próprio de Ezequiel 1, não de Isaías 6.",
-        "c": "O rolo pertence a outra cena de Ezequiel."
+        "a": "O rolo pertence a outra cena de Ezequiel.",
+        "c": "O vento do norte é próprio de Ezequiel 1, não de Isaías 6."
       },
       "hint": "Pense no que cerca a glória nos dois relatos.",
       "learningObjective": "Ligar a visão de Ezequiel à de Isaías pelo tema da glória.",

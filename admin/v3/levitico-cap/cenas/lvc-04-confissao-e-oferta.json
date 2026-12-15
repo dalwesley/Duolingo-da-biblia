@@ -172,24 +172,24 @@
       "options": [
         {
           "id": "a",
-          "text": "animal"
+          "text": "réptil"
         },
         {
           "id": "b",
-          "text": "pessoa"
+          "text": "animal"
         },
         {
           "id": "c",
-          "text": "réptil"
+          "text": "pessoa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "seja o corpo de um réptil imundo",
       "feedbackCorrect": "O réptil morto também contamina.",
       "feedbackWrong": {
-        "a": "\"Animal impuro\" é o outro caso, sem falar em rastejar.",
-        "b": "A pessoa é quem toca, não o que é tocado."
+        "b": "\"Animal impuro\" é o outro caso, sem falar em rastejar.",
+        "c": "A pessoa é quem toca, não o que é tocado."
       },
       "hint": "Pense no bicho que anda com o corpo no chão.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (5:2).",
@@ -212,7 +212,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando viu ou soube e não revelou"
+          "text": "Quando jura em favor de um amigo"
         },
         {
           "id": "b",
@@ -224,17 +224,17 @@
         },
         {
           "id": "d",
-          "text": "Quando jura em favor de um amigo"
+          "text": "Quando viu ou soube e não revelou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "por ter visto ou sabido e, no entanto, não o revelar",
       "feedbackCorrect": "O silêncio de quem sabe também é culpa.",
       "feedbackWrong": {
+        "a": "O juramento é outro caso (5:4).",
         "b": "Revelar é o que ela deveria fazer.",
-        "c": "Ouvir não basta; o erro é calar.",
-        "d": "O juramento é outro caso (5:4)."
+        "c": "Ouvir não basta; o erro é calar."
       },
       "hint": "Veja o que a testemunha deixa de fazer.",
       "learningObjective": "Escolher a leitura que o texto sustenta (5:1).",
@@ -306,20 +306,20 @@
         },
         {
           "id": "b",
-          "text": "cabra"
+          "text": "novilha"
         },
         {
           "id": "c",
-          "text": "novilha"
+          "text": "cabra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma cordeira ou uma cabra",
       "feedbackCorrect": "Os dois animais vêm do gado miúdo.",
       "feedbackWrong": {
         "a": "Pombas não são citadas neste verso.",
-        "c": "A novilha não é gado miúdo."
+        "b": "A novilha não é gado miúdo."
       },
       "hint": "Veja que o animal vem do mesmo rebanho da cordeira.",
       "learningObjective": "Lembrar a palavra exata do versículo (5:6).",
@@ -425,7 +425,7 @@
       "options": [
         {
           "id": "a",
-          "text": "juramento"
+          "text": "coisas"
         },
         {
           "id": "b",
@@ -433,7 +433,7 @@
         },
         {
           "id": "c",
-          "text": "coisas"
+          "text": "juramento"
         }
       ],
       "correctOptionId": "b",
@@ -441,8 +441,8 @@
       "evidenceSpan": "usando os lábios para fazer mal ou para fazer o bem",
       "feedbackCorrect": "O juramento sai dos lábios.",
       "feedbackWrong": {
-        "a": "Juramento é o ato; a pergunta é com o quê.",
-        "c": "\"Coisas\" é o resumo dos casos."
+        "a": "\"Coisas\" é o resumo dos casos.",
+        "c": "Juramento é o ato; a pergunta é com o quê."
       },
       "hint": "Veja o que a pessoa usou para fazer mal ou bem.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (5:4).",
@@ -465,7 +465,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A pessoa só fica impura se tocar de propósito"
+          "text": "A impureza passa sozinha, sem nenhuma oferta"
         },
         {
           "id": "b",
@@ -473,7 +473,7 @@
         },
         {
           "id": "c",
-          "text": "A impureza passa sozinha, sem nenhuma oferta"
+          "text": "A pessoa só fica impura se tocar de propósito"
         },
         {
           "id": "d",
@@ -485,9 +485,9 @@
       "evidenceSpan": "ainda que não saiba",
       "feedbackCorrect": "A culpa não depende de saber na hora.",
       "feedbackWrong": {
-        "a": "O texto diz \"ainda que não saiba\".",
+        "a": "O trecho termina pedindo oferta (5:6).",
         "b": "A imundícia de um homem também conta (5:3).",
-        "c": "O trecho termina pedindo oferta (5:6)."
+        "c": "O texto diz \"ainda que não saiba\"."
       },
       "hint": "Veja o que o texto diz sobre saber ou não saber.",
       "learningObjective": "Escolher a leitura que o texto sustenta (5:2–3).",
@@ -555,23 +555,23 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecer"
+          "text": "revelar"
         },
         {
           "id": "b",
-          "text": "revelar"
+          "text": "esquecer"
         },
         {
           "id": "c",
           "text": "jurar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "no entanto, não o revelar",
       "feedbackCorrect": "Calar o que se sabe pesa sobre quem cala.",
       "feedbackWrong": {
-        "a": "O problema não é esquecer, é calar.",
+        "b": "O problema não é esquecer, é calar.",
         "c": "Jurar é outro caso (5:4)."
       },
       "hint": "Veja o que ela tinha visto ou sabido.",
@@ -603,11 +603,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Perdão sem nenhuma confissão"
+          "text": "Culpa que nunca se apaga"
         },
         {
           "id": "b",
-          "text": "Culpa que nunca se apaga"
+          "text": "Perdão sem nenhuma confissão"
         },
         {
           "id": "c",
@@ -619,8 +619,8 @@
       "evidenceSpan": "confessará o que cometeu",
       "feedbackCorrect": "João promete perdão a quem confessa.",
       "feedbackWrong": {
-        "a": "João liga o perdão a confessar.",
-        "b": "João diz que Deus é fiel para perdoar."
+        "a": "João diz que Deus é fiel para perdoar.",
+        "b": "João liga o perdão a confessar."
       },
       "hint": "Veja o que João promete a quem confessa.",
       "learningObjective": "Ligar o versículo ao seu contexto (5:5).",
@@ -679,24 +679,24 @@
       "options": [
         {
           "id": "a",
-          "text": "SENHOR"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "cordeira"
+          "text": "SENHOR"
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "cordeira"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o sacerdote fará expiação por ele",
       "feedbackCorrect": "O sacerdote age em favor do culpado.",
       "feedbackWrong": {
-        "a": "O SENHOR recebe a oferta; quem faz a expiação é outro.",
-        "b": "A cordeira é a oferta."
+        "b": "O SENHOR recebe a oferta; quem faz a expiação é outro.",
+        "c": "A cordeira é a oferta."
       },
       "hint": "Veja quem age em favor do culpado no altar.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (5:6).",
@@ -719,7 +719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A oferta funciona mesmo sem arrependimento"
+          "text": "A culpa some se ninguém descobrir o erro"
         },
         {
           "id": "b",
@@ -727,11 +727,11 @@
         },
         {
           "id": "c",
-          "text": "A culpa some se ninguém descobrir o erro"
+          "text": "Confessar é só para quem pecou de propósito"
         },
         {
           "id": "d",
-          "text": "Confessar é só para quem pecou de propósito"
+          "text": "A oferta funciona mesmo sem arrependimento"
         }
       ],
       "correctOptionId": "b",
@@ -739,9 +739,9 @@
       "evidenceSpan": "confessará o que cometeu",
       "feedbackCorrect": "Antes da oferta, vem a verdade sobre o que se fez.",
       "feedbackWrong": {
-        "a": "O verso exige confissão.",
-        "c": "O texto trata justamente do que estava oculto.",
-        "d": "Os casos incluem o que se fez sem saber."
+        "a": "O texto trata justamente do que estava oculto.",
+        "c": "Os casos incluem o que se fez sem saber.",
+        "d": "O verso exige confissão."
       },
       "hint": "Veja o que vem antes da oferta no verso.",
       "learningObjective": "Escolher a leitura que o texto sustenta (5:5).",
@@ -857,24 +857,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem esconde prospera sempre"
+          "text": "Quem confessa alcança misericórdia"
         },
         {
           "id": "b",
-          "text": "Confessar aumenta a culpa"
+          "text": "Quem esconde prospera sempre"
         },
         {
           "id": "c",
-          "text": "Quem confessa alcança misericórdia"
+          "text": "Confessar aumenta a culpa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "confessará o que cometeu",
       "feedbackCorrect": "Provérbios promete misericórdia a quem confessa e deixa o pecado.",
       "feedbackWrong": {
-        "a": "Provérbios diz que quem encobre não prospera.",
-        "b": "Provérbios promete misericórdia a quem confessa."
+        "b": "Provérbios diz que quem encobre não prospera.",
+        "c": "Provérbios promete misericórdia a quem confessa."
       },
       "hint": "Compare quem encobre e quem confessa em Provérbios.",
       "learningObjective": "Ligar o versículo ao seu contexto (5:5).",

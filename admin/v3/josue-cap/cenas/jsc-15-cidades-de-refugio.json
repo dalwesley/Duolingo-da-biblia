@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fugir"
-        },
-        {
-          "id": "b",
           "text": "engano"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pessoa"
+        },
+        {
+          "id": "c",
+          "text": "fugir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "possa fugir para ali",
       "feedbackCorrect": "Pode fugir para ali.",
       "feedbackWrong": {
-        "b": "Engano descreve o modo.",
-        "c": "Pessoa é a vítima."
+        "a": "Engano descreve o modo.",
+        "b": "Pessoa é a vítima."
       },
       "hint": "Veja o verbo do propósito.",
       "learningObjective": "Identificar a fuga.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Entregar o homicida ao vingador"
+          "text": "Julgar nunca"
         },
         {
           "id": "b",
-          "text": "Ouvir o fugitivo"
-        },
-        {
-          "id": "c",
           "text": "Abrir a porta"
         },
         {
+          "id": "c",
+          "text": "Ouvir o fugitivo"
+        },
+        {
           "id": "d",
-          "text": "Julgar nunca"
+          "text": "Dar ao vingador"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não entregarão nas mãos dele o homicida",
       "feedbackCorrect": "Não entregam ao vingador.",
       "feedbackWrong": {
-        "b": "Há exposição aos anciãos.",
-        "c": "A porta recebe.",
-        "d": "Há juízo da congregação."
+        "a": "Há juízo da congregação.",
+        "b": "A porta recebe.",
+        "c": "Há exposição aos anciãos."
       },
       "hint": "Leia a proibição.",
       "learningObjective": "Reconhecer a proteção.",
@@ -335,11 +335,11 @@
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "ouro"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "guerra"
         }
       ],
       "correctOptionId": "a",
@@ -347,10 +347,10 @@
       "evidenceSpan": "cidades de refúgio",
       "feedbackCorrect": "Cidades de refúgio.",
       "feedbackWrong": {
-        "b": "Não é guerra.",
-        "c": "A palavra é refúgio."
+        "b": "A palavra é refúgio.",
+        "c": "Não é guerra."
       },
-      "hint": "Veja o complemento de cidades.",
+      "hint": "Moisés já tinha falado a respeito.",
       "learningObjective": "Lembrar refúgio.",
       "evidence": [
         "Josué 20:2"
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fuga para preservar a vida"
+          "text": "Exílio forçado ao Egito"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Exílio forçado ao Egito"
+          "text": "Fuga para preservar a vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "possa fugir para ali",
       "feedbackCorrect": "O refúgio guarda a vida.",
       "feedbackWrong": {
-        "b": "Não é vingança imediata.",
-        "c": "Não é exílio ao Egito."
+        "a": "Não é exílio ao Egito.",
+        "b": "Não é vingança imediata."
       },
       "hint": "Veja o propósito.",
       "learningObjective": "Ligar a ordem ao refúgio.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que"
+          "text": "refúgio"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "refúgio"
+          "text": "Para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Para que o homicida",
       "feedbackCorrect": "Para que introduz o propósito.",
       "feedbackWrong": {
-        "b": "Engano descreve o ato.",
-        "c": "Refúgio é o resultado."
+        "a": "Refúgio é o resultado.",
+        "b": "Engano descreve o ato."
       },
       "hint": "Olhe o início do versículo.",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Protege agora; julga depois a congregação"
+          "text": "Entrega já ao vingador"
         },
         {
           "id": "b",
-          "text": "Entrega já ao vingador"
+          "text": "Expulsa o estrangeiro"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Expulsa o estrangeiro"
+          "text": "Protege até ser julgado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "até que seja julgado pela congregação",
       "feedbackCorrect": "Proteção temporária até o juízo.",
       "feedbackWrong": {
-        "b": "Não entregam ao vingador.",
-        "c": "Há juízo.",
-        "d": "O estrangeiro também entra."
+        "a": "Não entregam ao vingador.",
+        "b": "O estrangeiro também entra.",
+        "c": "Há juízo."
       },
       "hint": "Leia até que.",
       "learningObjective": "Compreender proteção e juízo.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem."
       },
-      "hint": "O que o Senhor manda primeiro?",
+      "hint": "As cidades existem para o homicida sem intenção alcançar refúgio.",
       "learningObjective": "Ordenar a sequência da cena",
       "evidence": [
         "Josué 20:1",
@@ -585,23 +585,23 @@
       "options": [
         {
           "id": "a",
-          "text": "homicida"
+          "text": "vingador"
         },
         {
           "id": "b",
-          "text": "vingador"
+          "text": "homicida"
         },
         {
           "id": "c",
           "text": "ancião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não entregarão nas mãos dele o homicida",
       "feedbackCorrect": "O homicida.",
       "feedbackWrong": {
-        "b": "Vingador é quem alcança.",
+        "a": "Vingador é quem alcança.",
         "c": "A palavra é homicida."
       },
       "hint": "Veja o objeto de entregarão.",
@@ -633,7 +633,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cidades de refúgio ordenadas"
+          "text": "Altar em vez de cidade"
         },
         {
           "id": "b",
@@ -641,16 +641,16 @@
         },
         {
           "id": "c",
-          "text": "Altar em vez de cidade"
+          "text": "Cidades de refúgio ordenadas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "possa fugir para ali",
       "feedbackCorrect": "Nos dois textos há fuga para refúgio.",
       "feedbackWrong": {
-        "b": "O elo é o refúgio.",
-        "c": "Há proteção."
+        "a": "Há proteção.",
+        "b": "O elo é o refúgio."
       },
       "hint": "Compare a ordem do refúgio.",
       "learningObjective": "Ligar a Josué a Números.",
@@ -709,23 +709,23 @@
       "options": [
         {
           "id": "a",
-          "text": "julgado"
+          "text": "cidade"
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "julgado"
         },
         {
           "id": "c",
           "text": "habitará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "até que seja julgado pela congregação",
       "feedbackCorrect": "O juízo limita a estadia.",
       "feedbackWrong": {
-        "b": "Cidade é o lugar.",
+        "a": "Cidade é o lugar.",
         "c": "Habitará é a ação."
       },
       "hint": "Veja o até que.",
@@ -749,11 +749,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O refúgio guarda a vida até o juízo"
+          "text": "O refúgio cancela qualquer juízo"
         },
         {
           "id": "b",
-          "text": "O refúgio cancela qualquer juízo"
+          "text": "Estrangeiros ficam de fora"
         },
         {
           "id": "c",
@@ -761,17 +761,17 @@
         },
         {
           "id": "d",
-          "text": "Estrangeiros ficam de fora"
+          "text": "O refúgio guarda a vida até o juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "até que seja julgado pela congregação",
       "feedbackCorrect": "Misericórdia com juízo.",
       "feedbackWrong": {
-        "b": "Há juízo.",
-        "c": "A cidade não entrega ao vingador.",
-        "d": "O estrangeiro entra."
+        "a": "Há juízo.",
+        "b": "O estrangeiro entra.",
+        "c": "A cidade não entrega ao vingador."
       },
       "hint": "Una fuga e juízo.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela fuga."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Note quem foge sem intenção e o acolhimento que os anciãos dão.",
       "learningObjective": "Encadear misericórdia e juízo",
       "evidence": [
         "Josué 20:3",
@@ -840,23 +840,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vingador"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "sacerdote"
+          "text": "vingador"
         },
         {
           "id": "c",
           "text": "rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se o vingador do sangue o alcançar",
       "feedbackCorrect": "Vingador.",
       "feedbackWrong": {
-        "b": "Não é sacerdote.",
+        "a": "Não é sacerdote.",
         "c": "A palavra é vingador."
       },
       "hint": "Veja quem alcança.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Refúgio e esperança"
-        },
-        {
-          "id": "b",
           "text": "Vingança sem abrigo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Juízo sem misericórdia"
+        },
+        {
+          "id": "c",
+          "text": "Refúgio e esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para todos os filhos de Israel e para o estrangeiro",
       "feedbackCorrect": "O tema do refúgio ecoa na esperança.",
       "feedbackWrong": {
-        "b": "O elo é refúgio.",
-        "c": "Há abrigo."
+        "a": "O elo é refúgio.",
+        "b": "Há abrigo."
       },
       "hint": "Pense em buscar refúgio.",
       "learningObjective": "Ligar as cidades a Hebreus.",

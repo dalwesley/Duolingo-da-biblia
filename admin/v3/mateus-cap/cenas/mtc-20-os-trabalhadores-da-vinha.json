@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "um denário"
-        },
-        {
-          "id": "b",
           "text": "cada um"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "undécima hora"
+        },
+        {
+          "id": "c",
+          "text": "um denário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "recebeu cada um deles um denário",
       "feedbackCorrect": "Cada um dos contratados na undécima hora recebeu um denário.",
       "feedbackWrong": {
-        "b": "Cada um indica quem recebe, não a quantia.",
-        "c": "A undécima hora diz quando foram contratados, não o que receberam."
+        "a": "Cada um indica quem recebe, não a quantia.",
+        "b": "A undécima hora diz quando foram contratados, não o que receberam."
       },
       "hint": "Olhe o fim do versículo, depois da chegada deles.",
       "learningObjective": "Identificar o que cada contratado da undécima hora recebeu.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma hora só, como diz a queixa"
-        },
-        {
-          "id": "b",
-          "text": "O mesmo tempo dos primeiros"
-        },
-        {
-          "id": "c",
           "text": "Tempo nenhum, só a espera"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O dia todo, sob fadiga e calor"
+        },
+        {
+          "id": "c",
+          "text": "Uma hora só, como diz a queixa"
+        },
+        {
+          "id": "d",
+          "text": "O mesmo tempo dos primeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "trabalharam apenas uma hora",
       "feedbackCorrect": "A queixa diz que os últimos trabalharam apenas uma hora.",
       "feedbackWrong": {
-        "b": "O texto não iguala o tempo. Os últimos trabalharam uma hora.",
-        "c": "Eles trabalharam. A queixa fala de uma hora, não de tempo nenhum.",
-        "d": "O dia inteiro, com fadiga e calor, é o que os primeiros dizem de si."
+        "a": "Eles trabalharam. A queixa fala de uma hora, não de tempo nenhum.",
+        "b": "O dia inteiro, com fadiga e calor, é o que os primeiros dizem de si.",
+        "d": "O texto não iguala o tempo. Os últimos trabalharam uma hora."
       },
       "hint": "Leia o tempo que a queixa atribui aos últimos.",
       "learningObjective": "Observar por quanto tempo os últimos trabalharam, segundo a queixa.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "calar"
+          "text": "murmurar"
         },
         {
           "id": "b",
-          "text": "murmurar"
+          "text": "calar"
         },
         {
           "id": "c",
           "text": "agradecer"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "começaram a murmurar contra o dono da casa",
       "feedbackCorrect": "Ao receber o denário, eles começaram a murmurar contra o dono.",
       "feedbackWrong": {
-        "a": "Eles não se calaram. O texto diz que começaram a murmurar.",
+        "b": "Eles não se calaram. O texto diz que começaram a murmurar.",
         "c": "Não há gratidão no versículo. Eles começaram a murmurar."
       },
       "hint": "É o verbo da reação logo depois de receber o salário.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Horas definem o salário"
-        },
-        {
-          "id": "b",
           "text": "Bondade acima das horas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os últimos ficam sem paga"
+        },
+        {
+          "id": "c",
+          "text": "Horas definem o salário"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque eu sou bom",
       "feedbackCorrect": "Com horas desiguais, o dono ainda se apresenta como bom.",
       "feedbackWrong": {
-        "a": "O acordo foi um denário. As horas não são a medida que ele usa.",
-        "c": "Os da undécima hora receberam. O versículo fala da bondade dele."
+        "b": "Os da undécima hora receberam. O versículo fala da bondade dele.",
+        "c": "O acordo foi um denário. As horas não são a medida que ele usa."
       },
       "hint": "Veja como o dono fala de si no fim do versículo.",
       "learningObjective": "Ligar a palavra do dono sobre si ao cenário de horas diferentes.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "contudo"
+          "text": "uma hora"
         },
         {
           "id": "b",
-          "text": "calor do dia"
+          "text": "contudo"
         },
         {
           "id": "c",
-          "text": "uma hora"
+          "text": "calor do dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "contudo, você os igualou a nós",
       "feedbackCorrect": "Contudo marca o contraste: uma hora de trabalho, e mesmo assim igualados.",
       "feedbackWrong": {
-        "b": "O calor do dia é o que os primeiros suportaram, não o contraste.",
-        "c": "Uma hora é o tempo citado na queixa, não a palavra do contraste."
+        "a": "Uma hora é o tempo citado na queixa, não a palavra do contraste.",
+        "c": "O calor do dia é o que os primeiros suportaram, não o contraste."
       },
       "hint": "Procure a palavra curta que muda o rumo da queixa.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na queixa.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles receberam o dobro do combinado"
+          "text": "Só os últimos receberam o salário"
         },
         {
           "id": "b",
-          "text": "A espera de receber mais não se cumpriu"
+          "text": "Eles receberam o dobro do combinado"
         },
         {
           "id": "c",
-          "text": "O pagamento ficou para outro dia"
+          "text": "A espera de receber mais não se cumpriu"
         },
         {
           "id": "d",
-          "text": "Só os últimos receberam o salário"
+          "text": "O pagamento ficou para outro dia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pensaram que receberiam mais; porém, também cada um deles recebeu um denário",
       "feedbackCorrect": "Eles pensaram em receber mais, porém cada um recebeu um denário.",
       "feedbackWrong": {
-        "a": "Ninguém recebeu o dobro. Cada um dos primeiros recebeu um denário.",
-        "c": "O pagamento acontece ao anoitecer, não fica para outro dia.",
-        "d": "Os primeiros também receberam. O texto diz cada um deles."
+        "a": "Os primeiros também receberam. O texto diz cada um deles.",
+        "b": "Ninguém recebeu o dobro. Cada um dos primeiros recebeu um denário.",
+        "d": "O pagamento acontece ao anoitecer, não fica para outro dia."
       },
       "hint": "Compare o que eles pensaram com o que de fato receberam.",
       "learningObjective": "Relacionar a expectativa dos primeiros com o denário que receberam.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Siga a história: pagamento, queixa dos primeiros e resposta do dono."
       },
-      "hint": "O pagamento abre a cena. A defesa do dono vem depois.",
+      "hint": "Os olhos maus da murmuração esbarram na bondade do dono.",
       "learningObjective": "Compreender os três movimentos da cena, do pagamento à resposta.",
       "evidence": [
         "Mateus 20:8",
@@ -590,20 +590,20 @@
         },
         {
           "id": "b",
-          "text": "igualou"
+          "text": "juntou"
         },
         {
           "id": "c",
-          "text": "juntou"
+          "text": "igualou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "você os igualou a nós",
       "feedbackCorrect": "A queixa é esta: o dono igualou quem trabalhou uma hora aos primeiros.",
       "feedbackWrong": {
         "a": "O verbo da queixa não é comparar. Eles dizem que ele os igualou.",
-        "c": "O texto não diz que ele os juntou. Diz que os igualou."
+        "b": "O texto não diz que ele os juntou. Diz que os igualou."
       },
       "hint": "Observe o verbo entre os últimos e o grupo dos primeiros.",
       "learningObjective": "Identificar o verbo que carrega a queixa de igualdade.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "um denário"
-        },
-        {
-          "id": "b",
           "text": "faço injustiça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Amigo"
+        },
+        {
+          "id": "c",
+          "text": "um denário"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não te faço injustiça",
       "feedbackCorrect": "Ele nega a injustiça. O que recusa praticar está nessa frase.",
       "feedbackWrong": {
-        "a": "O denário é o acordo cumprido, não a falta que ele nega.",
-        "c": "Amigo é o tratamento, não o que ele diz que não pratica."
+        "b": "Amigo é o tratamento, não o que ele diz que não pratica.",
+        "c": "O denário é o acordo cumprido, não a falta que ele nega."
       },
       "hint": "Leia a frase logo depois do tratamento inicial.",
       "learningObjective": "Localizar no texto o que o dono diz que não pratica.",
@@ -750,28 +750,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Igualar o salário foi injustiça"
-        },
-        {
-          "id": "b",
           "text": "Ele quer dar o mesmo porque é bom"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O último ficou sem pagamento algum"
+        },
+        {
+          "id": "c",
+          "text": "Igualar o salário foi injustiça"
         },
         {
           "id": "d",
           "text": "Ele pagou menos do que o combinado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois eu quero dar a este último tanto quanto a ti",
       "feedbackCorrect": "Ele quer dar ao último o mesmo, e se apresenta como bom.",
       "feedbackWrong": {
-        "a": "A queixa chama isso de injustiça. O dono se diz bom.",
-        "c": "O último recebe. O dono quer dar a ele tanto quanto ao primeiro.",
+        "b": "O último recebe. O dono quer dar a ele tanto quanto ao primeiro.",
+        "c": "A queixa chama isso de injustiça. O dono se diz bom.",
         "d": "O dono não reduz o acordo. Ele dá ao último tanto quanto ao primeiro."
       },
       "hint": "Leia o que ele quer fazer e como se descreve.",
@@ -846,20 +846,20 @@
         },
         {
           "id": "b",
-          "text": "bom"
+          "text": "justo"
         },
         {
           "id": "c",
-          "text": "justo"
+          "text": "bom"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque eu sou bom",
       "feedbackCorrect": "A última palavra dele é bom: a queixa, diz ele, revela olhos maus.",
       "feedbackWrong": {
         "a": "Ele não se diz duro. Afirma que é bom.",
-        "c": "O versículo não o chama de justo. A palavra é bom."
+        "b": "O versículo não o chama de justo. A palavra é bom."
       },
       "hint": "Fique na última palavra da segunda pergunta do dono.",
       "learningObjective": "Lembrar o termo com que o dono define a si mesmo.",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Queixa contra a bondade"
+          "text": "Acordo rompido no fim"
         },
         {
           "id": "b",
@@ -898,16 +898,16 @@
         },
         {
           "id": "c",
-          "text": "Acordo rompido no fim"
+          "text": "Queixa contra a bondade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque eu sou bom",
       "feedbackCorrect": "Nos dois relatos, a queixa esbarra na bondade de quem pode dar.",
       "feedbackWrong": {
-        "b": "Nenhum dos dois mede o dom pelas horas de trabalho.",
-        "c": "O acordo não se rompe. Quem dá afirma o que é seu e a sua bondade."
+        "a": "O acordo não se rompe. Quem dá afirma o que é seu e a sua bondade.",
+        "b": "Nenhum dos dois mede o dom pelas horas de trabalho."
       },
       "hint": "Veja como quem é generoso responde a quem reclama.",
       "learningObjective": "Ligar a resposta do dono à bondade diante da queixa em Lucas 15.",

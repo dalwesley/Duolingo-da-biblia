@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "uma pedra"
+          "text": "ombro"
         },
         {
           "id": "b",
-          "text": "arca"
+          "text": "uma pedra"
         },
         {
           "id": "c",
-          "text": "ombro"
+          "text": "arca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levante sobre o ombro uma pedra",
       "feedbackCorrect": "Cada um levanta uma pedra sobre o ombro.",
       "feedbackWrong": {
-        "b": "A arca está no meio; cada um leva uma pedra.",
-        "c": "Ombro é onde leva; o objeto é uma pedra."
+        "a": "Ombro é onde leva; o objeto é uma pedra.",
+        "c": "A arca está no meio; cada um leva uma pedra."
       },
       "hint": "Veja o objeto do verbo levante.",
       "learningObjective": "Identificar o que cada um carrega.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "De muro contra os cananeus"
+          "text": "De trono para Josué"
         },
         {
           "id": "b",
@@ -249,11 +249,11 @@
         },
         {
           "id": "c",
-          "text": "De trono para Josué"
+          "text": "De altar para sacrifício imediato"
         },
         {
           "id": "d",
-          "text": "De altar para sacrifício imediato"
+          "text": "De muro contra os cananeus"
         }
       ],
       "correctOptionId": "b",
@@ -261,9 +261,9 @@
       "evidenceSpan": "Para que isso sirva de sinal entre vocês",
       "feedbackCorrect": "Quando os filhos perguntarem, haverá o que contar.",
       "feedbackWrong": {
-        "a": "O texto fala de sinal e pergunta dos filhos.",
-        "c": "Não há trono; há memorial.",
-        "d": "Aqui o foco é sinal e memória."
+        "a": "Não há trono; há memorial.",
+        "c": "Aqui o foco é sinal e memória.",
+        "d": "O texto fala de sinal e pergunta dos filhos."
       },
       "hint": "Leia o Para que no início.",
       "learningObjective": "Reconhecer o propósito do sinal.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "castigo"
+          "text": "memorial"
         },
         {
           "id": "b",
-          "text": "segredo"
+          "text": "castigo"
         },
         {
           "id": "c",
-          "text": "memorial"
+          "text": "segredo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "memorial perpétuo para os filhos de Israel",
       "feedbackCorrect": "As pedras são memorial perpétuo.",
       "feedbackWrong": {
-        "a": "O texto diz memorial, não castigo.",
-        "b": "É memorial perpétuo, não segredo."
+        "b": "O texto diz memorial, não castigo.",
+        "c": "É memorial perpétuo, não segredo."
       },
       "hint": "Veja o substantivo antes de perpétuo.",
       "learningObjective": "Lembrar a palavra memorial.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedras como sinal da travessia"
+          "text": "Pedras sem qualquer pergunta futura"
         },
         {
           "id": "b",
-          "text": "Pedras sem qualquer pergunta futura"
+          "text": "Pedras como sinal da travessia"
         },
         {
           "id": "c",
           "text": "Pedras só para marcar fronteira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sirva de sinal entre vocês",
       "feedbackCorrect": "Depois da travessia, as pedras guardam a memória.",
       "feedbackWrong": {
-        "b": "O sinal provoca a pergunta dos filhos.",
+        "a": "O sinal provoca a pergunta dos filhos.",
         "c": "O foco é memória do milagre."
       },
       "hint": "Veja o propósito do sinal.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "futuro"
+          "text": "filhos"
         },
         {
           "id": "b",
@@ -462,7 +462,7 @@
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "futuro"
         }
       ],
       "correctOptionId": "b",
@@ -470,8 +470,8 @@
       "evidenceSpan": "Para que isso sirva de sinal entre vocês",
       "feedbackCorrect": "Para que introduz o fim do memorial.",
       "feedbackWrong": {
-        "a": "Futuro é o tempo da pergunta; o propósito é Para que.",
-        "c": "Filhos perguntam; a marca do propósito é Para que."
+        "a": "Filhos perguntam; a marca do propósito é Para que.",
+        "c": "Futuro é o tempo da pergunta; o propósito é Para que."
       },
       "hint": "Olhe o início do versículo.",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "As pedras impediram as águas de se dividir"
+          "text": "As águas voltaram antes de qualquer pedra"
         },
         {
           "id": "b",
-          "text": "As águas se dividiram; as pedras viram memorial"
+          "text": "As pedras impediram as águas de se dividir"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "As águas voltaram antes de qualquer pedra"
+          "text": "As águas se dividiram; as pedras viram memorial"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "as águas do Jordão se dividiram",
       "feedbackCorrect": "O memorial aponta para a divisão das águas.",
       "feedbackWrong": {
-        "a": "As águas se dividiram diante da arca; as pedras lembram isso.",
-        "c": "As pedras são memorial do que a arca fez.",
-        "d": "O memorial conta a divisão das águas."
+        "a": "O memorial conta a divisão das águas.",
+        "b": "As águas se dividiram diante da arca; as pedras lembram isso.",
+        "c": "As pedras são memorial do que a arca fez."
       },
       "hint": "Leia o que dirão aos filhos.",
       "learningObjective": "Compreender o elo águas–memorial.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos nunca devem perguntar"
+          "text": "Memória só para estrangeiros"
         },
         {
           "id": "b",
-          "text": "Filhos perguntam; pais contam"
+          "text": "Filhos nunca devem perguntar"
         },
         {
           "id": "c",
-          "text": "Memória só para estrangeiros"
+          "text": "Filhos perguntam; pais contam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando os seus filhos, no futuro, perguntarem",
       "feedbackCorrect": "A pergunta dos filhos abre a contação do feito de Deus.",
       "feedbackWrong": {
-        "a": "Nos dois textos a pergunta dos filhos é esperada.",
-        "c": "A memória é para os filhos do povo."
+        "a": "A memória é para os filhos do povo.",
+        "b": "Nos dois textos a pergunta dos filhos é esperada."
       },
       "hint": "Pense na catequese familiar.",
       "learningObjective": "Ligar o memorial à Páscoa.",
@@ -690,7 +690,7 @@
       "feedbackWrong": {
         "false": "O texto chama as pedras de memorial perpétuo."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note para quem as pedras ficam como memorial.",
       "learningObjective": "Avaliar a leitura do memorial.",
       "evidence": [
         "Josué 4:7"
@@ -711,11 +711,11 @@
       "options": [
         {
           "id": "a",
-          "text": "águas do Jordão"
+          "text": "arca da aliança"
         },
         {
           "id": "b",
-          "text": "arca da aliança"
+          "text": "águas do Jordão"
         },
         {
           "id": "c",
@@ -727,8 +727,8 @@
       "evidenceSpan": "memorial perpétuo para os filhos de Israel",
       "feedbackCorrect": "Memorial perpétuo marca a duração da memória.",
       "feedbackWrong": {
-        "a": "As águas são o milagre; o alcance geracional é memorial perpétuo.",
-        "b": "A arca está no relato; o termo do alcance é memorial perpétuo."
+        "a": "A arca está no relato; o termo do alcance é memorial perpétuo.",
+        "b": "As águas são o milagre; o alcance geracional é memorial perpétuo."
       },
       "hint": "Veja como as pedras servirão.",
       "learningObjective": "Tocar o que sustenta a memória geracional.",
@@ -751,19 +751,19 @@
       "options": [
         {
           "id": "a",
-          "text": "A memória basta ficar só com os líderes"
-        },
-        {
-          "id": "b",
-          "text": "A memória do Senhor se transmite quando os filhos perguntam"
-        },
-        {
-          "id": "c",
           "text": "As pedras substituem a necessidade de contar"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A memória passa quando os filhos perguntam"
+        },
+        {
+          "id": "c",
           "text": "Só importa marcar o acampamento daquela noite"
+        },
+        {
+          "id": "d",
+          "text": "A memória basta ficar só com os líderes"
         }
       ],
       "correctOptionId": "b",
@@ -771,9 +771,9 @@
       "evidenceSpan": "memorial perpétuo para os filhos de Israel",
       "feedbackCorrect": "Pergunta, resposta e memorial formam a transmissão.",
       "feedbackWrong": {
-        "a": "O texto mira os filhos e o memorial perpétuo.",
-        "c": "As pedras provocam a pergunta para que contem.",
-        "d": "Há sinal e memorial perpétuo além daquela noite."
+        "a": "As pedras provocam a pergunta para que contem.",
+        "c": "Há sinal e memorial perpétuo além daquela noite.",
+        "d": "O texto mira os filhos e o memorial perpétuo."
       },
       "hint": "Una sinal, pergunta e memorial.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sinal e a pergunta."
       },
-      "hint": "Encadear sinal, relato e obediência.",
+      "hint": "Note a pergunta que as pedras provocam e o relato que os pais devem dar.",
       "learningObjective": [
         "Josué 4:6",
         "Josué 4:8"
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "breve"
+          "text": "oculto"
         },
         {
           "id": "b",
-          "text": "perpétuo"
+          "text": "breve"
         },
         {
           "id": "c",
-          "text": "oculto"
+          "text": "perpétuo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "memorial perpétuo para os filhos de Israel",
       "feedbackCorrect": "Perpétuo carrega o alcance da memória.",
       "feedbackWrong": {
-        "a": "O texto diz perpétuo, não breve.",
-        "c": "É memorial perpétuo."
+        "a": "É memorial perpétuo.",
+        "b": "O texto diz perpétuo, não breve."
       },
       "hint": "Veja o adjetivo de memorial.",
       "learningObjective": "Lembrar o termo perpétuo.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Esconder as obras de Deus"
+          "text": "Contar as obras às gerações"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Contar as obras às gerações"
+          "text": "Esconder as obras de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "memorial perpétuo para os filhos de Israel",
       "feedbackCorrect": "Ambos insistam em contar as obras do Senhor.",
       "feedbackWrong": {
-        "a": "Os dois textos pedem contar, não esconder.",
-        "b": "Há transmissão às gerações."
+        "b": "Há transmissão às gerações.",
+        "c": "Os dois textos pedem contar, não esconder."
       },
       "hint": "Pense no que não se esconde dos filhos.",
       "learningObjective": "Ligar o memorial ao ensino das gerações.",

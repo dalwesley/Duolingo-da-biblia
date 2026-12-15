@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "Mas"
+          "text": "ele"
         },
         {
           "id": "c",
-          "text": "ele"
+          "text": "Mas"
         }
       ],
       "correctOptionId": "a",
@@ -221,10 +221,10 @@
       "evidenceSpan": "sairei como o ouro",
       "feedbackCorrect": "Jó sairá como ouro.",
       "feedbackWrong": {
-        "b": "Caminho é o que Deus sabe.",
-        "c": "Provar é a condição."
+        "b": "Provar é a condição.",
+        "c": "Caminho é o que Deus sabe."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Veja a imagem de quem sai da prova.",
       "learningObjective": "Identificar a imagem da prova.",
       "evidence": [
         "Jó 23:10"
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus ali não está"
+          "text": "Jó para de buscar"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Jó para de buscar"
+          "text": "Deus ali não está"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "se vou adiante, ali não está",
       "feedbackCorrect": "Jó não acha a Deus adiante.",
       "feedbackWrong": {
+        "a": "Jó continua buscando.",
         "b": "O texto diz que não está.",
-        "c": "Não há amigos neste versículo.",
-        "d": "Jó continua buscando."
+        "c": "Não há amigos neste versículo."
       },
       "hint": "Leia a primeira hipótese.",
       "learningObjective": "Observar a busca sem achado.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pisadas"
+          "text": "ouro"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "pisadas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se firmaram em suas pisadas",
       "feedbackCorrect": "A palavra é pisadas.",
       "feedbackWrong": {
-        "b": "Trevas está em 23:17.",
-        "c": "Ouro está em 23:10."
+        "a": "Ouro está em 23:10.",
+        "b": "Trevas está em 23:17."
       },
       "hint": "Veja o objeto de firmaram.",
       "learningObjective": "Lembrar onde os pés se firmaram.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Prova que vira ouro"
+          "text": "Busca sempre bem-sucedida"
         },
         {
           "id": "b",
-          "text": "Busca sempre bem-sucedida"
+          "text": "Prova que vira ouro"
         },
         {
           "id": "c",
           "text": "Abandono das pisadas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sairei como o ouro",
       "feedbackCorrect": "A prova tem propósito.",
       "feedbackWrong": {
-        "b": "23:8–9 mostra busca sem achado.",
+        "a": "23:8–9 mostra busca sem achado.",
         "c": "23:11 firma as pisadas."
       },
       "hint": "Pense no resultado da prova.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
-        },
-        {
-          "id": "b",
           "text": "caminho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ouro"
+        },
+        {
+          "id": "c",
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas ele sabe",
       "feedbackCorrect": "Mas introduz o contraste.",
       "feedbackWrong": {
-        "b": "Caminho é o que Deus sabe.",
-        "c": "Ouro é o resultado."
+        "a": "Caminho é o que Deus sabe.",
+        "b": "Ouro é o resultado."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Note o termo que vira a busca frustrada.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Jó 23:10"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Responde à busca sem achado com a confiança no saber de Deus"
+          "text": "Diz que a prova é inútil"
         },
         {
           "id": "b",
-          "text": "Nega que Deus saiba o caminho"
+          "text": "Responde à busca sem achado"
         },
         {
           "id": "c",
-          "text": "Afirma que Jó já achou Deus"
+          "text": "Nega que Deus saiba o caminho"
         },
         {
           "id": "d",
-          "text": "Diz que a prova é inútil"
+          "text": "Afirma que Jó já achou Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele sabe qual é o meu caminho",
       "feedbackCorrect": "O Mas vira a página da busca.",
       "feedbackWrong": {
-        "b": "23:10 afirma que sabe.",
-        "c": "23:8–9 diz que não acha.",
-        "d": "23:10 fala de sair como ouro."
+        "a": "23:10 fala de sair como ouro.",
+        "c": "23:10 afirma que sabe.",
+        "d": "23:8–9 diz que não acha."
       },
       "hint": "Leia o Mas.",
       "learningObjective": "Relacionar busca e confiança.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela busca."
       },
-      "hint": "Pense: busca → ouro → temor.",
+      "hint": "Siga o que a falta de encontro produz.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 23:8–17"
@@ -592,11 +592,11 @@
         },
         {
           "id": "b",
-          "text": "trevas"
+          "text": "pisadas"
         },
         {
           "id": "c",
-          "text": "pisadas"
+          "text": "trevas"
         }
       ],
       "correctOptionId": "a",
@@ -604,8 +604,8 @@
       "evidenceSpan": "O que ele deseja, isso fará",
       "feedbackCorrect": "A palavra é deseja — o que guia a ação.",
       "feedbackWrong": {
-        "b": "Trevas está em 23:17.",
-        "c": "Pisadas está em 23:11."
+        "b": "Pisadas está em 23:11.",
+        "c": "Trevas está em 23:17."
       },
       "hint": "Veja o que ele fará.",
       "learningObjective": "Lembrar o propósito de Deus.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé provada mais que ouro"
+          "text": "Templo sem luz"
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Fé provada mais que ouro"
         },
         {
           "id": "c",
-          "text": "Templo sem luz"
+          "text": "Lista de reis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sairei como o ouro",
       "feedbackCorrect": "Nos dois textos, a prova é comparada ao ouro.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "c": "Não há lista de reis."
       },
       "hint": "Compare a imagem do ouro.",
       "learningObjective": "Relacionar Jó a 1 Pedro.",
@@ -731,7 +731,7 @@
         "b": "Caminho é o que Deus sabe.",
         "c": "Ele sabe introduz a confiança."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare na imagem que descreve o resultado da prova.",
       "learningObjective": "Sustentar a leitura do ouro.",
       "evidence": [
         "Jó 23:10"
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesmo sem achar, Jó confia no propósito que o prova"
+          "text": "Jó abandonou as pisadas de Deus"
         },
         {
           "id": "b",
@@ -764,17 +764,17 @@
         },
         {
           "id": "d",
-          "text": "Jó abandonou as pisadas de Deus"
+          "text": "Jó confia no propósito da prova"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "sairei como o ouro",
       "feedbackCorrect": "Busca, ouro e propósito sustentam a leitura.",
       "feedbackWrong": {
+        "a": "23:11 firma as pisadas.",
         "b": "23:8–9 diz que não acha.",
-        "c": "23:10 fala de ouro.",
-        "d": "23:11 firma as pisadas."
+        "c": "23:10 fala de ouro."
       },
       "hint": "Una 23:8 e 23:10.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó."
       },
-      "hint": "Siga: ouro → Pedro → Romanos.",
+      "hint": "Note a confiança que a prova confirma adiante.",
       "learningObjective": "Ver o fio da prova.",
       "evidence": [
         "Jó 23:10",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "caminho"
+          "text": "trevas"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "caminho"
         },
         {
           "id": "c",
-          "text": "trevas"
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele sabe qual é o meu caminho",
       "feedbackCorrect": "O termo é caminho.",
       "feedbackWrong": {
-        "b": "Ouro é o resultado.",
-        "c": "Trevas está em 23:17."
+        "a": "Trevas está em 23:17.",
+        "c": "Ouro é o resultado."
       },
       "hint": "Veja o que ele sabe.",
       "learningObjective": "Lembrar o termo teológico.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus esquadrinha o caminho"
+          "text": "Cântico sem palavras"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Cântico sem palavras"
+          "text": "Deus esquadrinha o caminho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele sabe qual é o meu caminho",
       "feedbackCorrect": "Nos dois textos, Deus conhece o caminho.",
       "feedbackWrong": {
-        "b": "Não há lista de inimigos.",
-        "c": "Não se fala de cântico."
+        "a": "Não se fala de cântico.",
+        "b": "Não há lista de inimigos."
       },
       "hint": "Compare o saber de Deus.",
       "learningObjective": "Ligar Jó ao Salmo.",

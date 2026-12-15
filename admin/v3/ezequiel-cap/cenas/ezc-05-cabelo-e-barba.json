@@ -200,23 +200,23 @@
       "options": [
         {
           "id": "a",
-          "text": "espada afiada"
+          "text": "balança de peso"
         },
         {
           "id": "b",
-          "text": "balança de peso"
+          "text": "espada afiada"
         },
         {
           "id": "c",
           "text": "filho do homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toma uma espada afiada; como uma navalha de barbeiro a tomarás",
       "feedbackCorrect": "A espada afiada é usada como navalha de barbeiro.",
       "feedbackWrong": {
-        "b": "A balança vem depois, para repartir os cabelos.",
+        "a": "A balança vem depois, para repartir os cabelos.",
         "c": "É o vocativo, não o instrumento."
       },
       "hint": "Procure o objeto que ele deve tomar no início.",
@@ -244,11 +244,11 @@
         },
         {
           "id": "b",
-          "text": "Todas se guardam intactas no templo"
+          "text": "Só se enterram juntas fora da cidade"
         },
         {
           "id": "c",
-          "text": "Só se enterram juntas fora da cidade"
+          "text": "Todas se guardam intactas no templo"
         },
         {
           "id": "d",
@@ -260,8 +260,8 @@
       "evidenceSpan": "Queimarás um terço no fogo, no meio da cidade",
       "feedbackCorrect": "As três partes apontam fogo, espada e vento.",
       "feedbackWrong": {
-        "b": "O texto não manda guardar tudo intacto.",
-        "c": "Não há enterro conjunto neste versículo.",
+        "b": "Não há enterro conjunto neste versículo.",
+        "c": "O texto não manda guardar tudo intacto.",
         "d": "Não há oferta de perfume aqui."
       },
       "hint": "Siga as três ações do versículo.",
@@ -330,7 +330,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "Samaria"
         },
         {
           "id": "b",
@@ -338,16 +338,16 @@
         },
         {
           "id": "c",
-          "text": "Samaria"
+          "text": "Jerusalém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Esta é Jerusalém, que coloquei no centro das nações",
       "feedbackCorrect": "O nome da cidade no centro é Jerusalém.",
       "feedbackWrong": {
-        "b": "O texto nomeia Jerusalém, não Babilônia.",
-        "c": "A cidade nomeada aqui é Jerusalém."
+        "a": "A cidade nomeada aqui é Jerusalém.",
+        "b": "O texto nomeia Jerusalém, não Babilônia."
       },
       "hint": "Veja o nome depois de \"Esta é\".",
       "learningObjective": "Lembrar o nome da cidade no centro.",
@@ -382,11 +382,11 @@
         },
         {
           "id": "b",
-          "text": "Rolo de suspiros"
+          "text": "Tijolo com aríetes"
         },
         {
           "id": "c",
-          "text": "Tijolo com aríetes"
+          "text": "Rolo de suspiros"
         }
       ],
       "correctOptionId": "a",
@@ -394,8 +394,8 @@
       "evidenceSpan": "coloquei no centro das nações",
       "feedbackCorrect": "O versículo liga o contexto ao lugar central dado a Jerusalém.",
       "feedbackWrong": {
-        "b": "O rolo pertence a outra cena.",
-        "c": "O tijolo está em Ezequiel 4."
+        "b": "O tijolo está em Ezequiel 4.",
+        "c": "O rolo pertence a outra cena."
       },
       "hint": "Veja onde o Senhor a colocou.",
       "learningObjective": "Ligar o centro das nações ao contexto da cena.",
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "estatutos"
         },
         {
           "id": "b",
@@ -461,16 +461,16 @@
         },
         {
           "id": "c",
-          "text": "estatutos"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ela, porém, se tornou mais ímpia",
       "feedbackCorrect": "\"Porém\" introduz o contraste entre o centro e a impiedade maior.",
       "feedbackWrong": {
-        "b": "\"Nações\" entra na comparação, não marca o contraste.",
-        "c": "\"Estatutos\" aponta o que foi rejeitado."
+        "a": "\"Estatutos\" aponta o que foi rejeitado.",
+        "b": "\"Nações\" entra na comparação, não marca o contraste."
       },
       "hint": "Procure a palavra curta depois de \"Ela\".",
       "learningObjective": "Tocar o marcador de contraste no versículo.",
@@ -493,28 +493,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Rejeitaram os juízos e não andaram nos estatutos"
-        },
-        {
-          "id": "b",
           "text": "Nunca receberam lugar entre as nações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Foram forçadas a imitar só os vizinhos"
+        },
+        {
+          "id": "c",
+          "text": "Rejeitaram os juízos e não andaram nos estatutos"
         },
         {
           "id": "d",
           "text": "O Senhor nunca lhes deu estatutos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque rejeitaram os meus juízos e não andaram nos meus estatutos",
       "feedbackCorrect": "A causa é a rejeição dos juízos e a recusa de andar nos estatutos.",
       "feedbackWrong": {
-        "b": "Ela foi colocada no centro das nações.",
-        "c": "O texto fala de transgressão, não de imitação forçada.",
+        "a": "Ela foi colocada no centro das nações.",
+        "b": "O texto fala de transgressão, não de imitação forçada.",
         "d": "Havia estatutos; eles não andaram neles."
       },
       "hint": "Leia a frase introduzida por \"porque\".",
@@ -561,7 +561,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cabelo; o \"eu mesmo estou contra ti\" fecha."
       },
-      "hint": "Pense em sinal, acusação e juízo.",
+      "hint": "O cabelo repartido aponta Jerusalém; o Senhor se volta contra ela.",
       "learningObjective": "Ordenar os movimentos principais da cena.",
       "evidence": [
         "Ezequiel 5:1–2",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ímpia"
-        },
-        {
-          "id": "b",
           "text": "fiel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "neutra"
+        },
+        {
+          "id": "c",
+          "text": "ímpia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se tornou mais ímpia do que as nações",
       "feedbackCorrect": "\"Ímpia\" carrega a relação de contraste com as nações.",
       "feedbackWrong": {
-        "b": "O texto não diz fiel; diz mais ímpia.",
-        "c": "Não há neutralidade nesta comparação."
+        "a": "O texto não diz fiel; diz mais ímpia.",
+        "b": "Não há neutralidade nesta comparação."
       },
       "hint": "Veja o adjetivo depois de \"mais\".",
       "learningObjective": "Lembrar a palavra da comparação.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo no meio das nações"
-        },
-        {
-          "id": "b",
           "text": "Cabelo ao vento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Assadeira de ferro"
+        },
+        {
+          "id": "c",
+          "text": "Povo no meio das nações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "coloquei no centro das nações",
       "feedbackCorrect": "Os dois textos situam Israel/Jerusalém diante das nações com responsabilidade.",
       "feedbackWrong": {
-        "b": "O cabelo ao vento é do sinal em 5:2.",
-        "c": "A assadeira está em Ezequiel 4."
+        "a": "O cabelo ao vento é do sinal em 5:2.",
+        "b": "A assadeira está em Ezequiel 4."
       },
       "hint": "Compare o lugar do povo em relação às nações.",
       "learningObjective": "Relacionar o centro das nações a Deuteronômio.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "eu mesmo"
-        },
-        {
-          "id": "b",
           "text": "à vista"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "das nações"
+        },
+        {
+          "id": "c",
+          "text": "eu mesmo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu, eu mesmo, estou contra ti",
       "feedbackCorrect": "\"Eu mesmo\" sustenta que o Senhor não terceiriza o juízo.",
       "feedbackWrong": {
-        "b": "\"À vista\" indica publicidade, não o agente.",
-        "c": "As nações são testemunhas, não o sujeito do juízo."
+        "a": "\"À vista\" indica publicidade, não o agente.",
+        "b": "As nações são testemunhas, não o sujeito do juízo."
       },
       "hint": "Procure a ênfase sobre quem age contra ela.",
       "learningObjective": "Sustentar com o texto o envolvimento pessoal do Senhor.",
@@ -748,19 +748,19 @@
       "options": [
         {
           "id": "a",
-          "text": "O privilégio no centro aumenta a culpa da rebeldia maior"
+          "text": "O centro agrava a culpa da maior rebeldia"
         },
         {
           "id": "b",
-          "text": "Jerusalém nunca teve lugar entre as nações"
-        },
-        {
-          "id": "c",
           "text": "O cabelo dividido é só higiene sem juízo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O Senhor fica neutro diante da cidade"
+        },
+        {
+          "id": "d",
+          "text": "Jerusalém nunca teve lugar entre as nações"
         }
       ],
       "correctOptionId": "a",
@@ -768,9 +768,9 @@
       "evidenceSpan": "Ela, porém, se tornou mais ímpia do que as nações",
       "feedbackCorrect": "O lugar central e a impiedade maior formam a lógica da acusação.",
       "feedbackWrong": {
-        "b": "Ela foi colocada no centro.",
-        "c": "As três partes apontam juízo concreto.",
-        "d": "O Senhor diz que está contra ela."
+        "b": "As três partes apontam juízo concreto.",
+        "c": "O Senhor diz que está contra ela.",
+        "d": "Ela foi colocada no centro."
       },
       "hint": "Una o centro de 5:5 com o \"mais ímpia\" de 5:6.",
       "learningObjective": "Escolher a interpretação sustentada pelo contraste.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo centro; o \"eu mesmo\" fecha."
       },
-      "hint": "Pense em privilégio, rebeldia e juízo.",
+      "hint": "O centro das nações não basta; a impiedade traz o Senhor contra ela.",
       "learningObjective": "Encadear o sentido do juízo sobre Jerusalém.",
       "evidence": [
         "Ezequiel 5:5",
@@ -840,7 +840,7 @@
       "options": [
         {
           "id": "a",
-          "text": "abominações"
+          "text": "oferendas"
         },
         {
           "id": "b",
@@ -848,16 +848,16 @@
         },
         {
           "id": "c",
-          "text": "oferendas"
+          "text": "abominações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa de todas as tuas abominações",
       "feedbackCorrect": "\"Abominações\" carrega o motivo teológico do juízo sem paralelo.",
       "feedbackWrong": {
-        "b": "O texto não fala de vitórias como causa.",
-        "c": "A causa nomeada são as abominações."
+        "a": "A causa nomeada são as abominações.",
+        "b": "O texto não fala de vitórias como causa."
       },
       "hint": "Veja o fim do versículo sobre a causa.",
       "learningObjective": "Lembrar o termo teológico da causa do juízo.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Nome profanado entre nações"
-        },
-        {
-          "id": "b",
           "text": "Cabelo atado no manto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vento tempestuoso do norte"
+        },
+        {
+          "id": "c",
+          "text": "Nome profanado entre nações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "executarei juízos no meio de ti, à vista das nações",
       "feedbackCorrect": "Nos dois textos, a falha do povo tem impacto à vista das nações.",
       "feedbackWrong": {
-        "b": "O cabelo no manto é detalhe do sinal em 5:3.",
-        "c": "O vento do norte está em Ezequiel 1."
+        "a": "O cabelo no manto é detalhe do sinal em 5:3.",
+        "b": "O vento do norte está em Ezequiel 1."
       },
       "hint": "Compare o efeito público diante das nações.",
       "learningObjective": "Ligar o juízo à vista das nações a Romanos.",

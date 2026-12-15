@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o dragão"
+          "text": "um urso"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "um urso"
+          "text": "o dragão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o dragão lhe concedeu seu poder",
       "feedbackCorrect": "O dragão é quem concede poder, trono e grande autoridade.",
       "feedbackWrong": {
-        "b": "A boca como de leão descreve a besta; quem concede o poder é outro.",
-        "c": "Os pés como de urso descrevem a besta; quem concede o poder é outro."
+        "a": "Os pés como de urso descrevem a besta; quem concede o poder é outro.",
+        "b": "A boca como de leão descreve a besta; quem concede o poder é outro."
       },
       "hint": "Procure o sujeito que concede poder no meio do versículo.",
       "learningObjective": "Identificar quem dá poder à besta.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Durante quarenta e dois meses"
+          "text": "Durante mil anos no trono"
         },
         {
           "id": "b",
-          "text": "Durante sete anos sem pausa"
+          "text": "Durante quarenta e dois meses"
         },
         {
           "id": "c",
-          "text": "Durante três dias apenas"
+          "text": "Durante sete anos sem pausa"
         },
         {
           "id": "d",
-          "text": "Durante mil anos no trono"
+          "text": "Durante três dias apenas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "autoridade para agir durante quarenta e dois meses",
       "feedbackCorrect": "O texto limita a autoridade a quarenta e dois meses.",
       "feedbackWrong": {
-        "b": "O versículo não fala em sete anos; fala em quarenta e dois meses.",
-        "c": "Três dias não aparece aqui; o prazo dado é quarenta e dois meses.",
-        "d": "Mil anos não está neste versículo; o prazo é quarenta e dois meses."
+        "a": "Mil anos não está neste versículo; o prazo é quarenta e dois meses.",
+        "c": "O versículo não fala em sete anos; fala em quarenta e dois meses.",
+        "d": "Três dias não aparece aqui; o prazo dado é quarenta e dois meses."
       },
       "hint": "Olhe o prazo no fim do versículo.",
       "learningObjective": "Observar o prazo da autoridade da besta.",
@@ -326,36 +326,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Apocalipse 13:3, o que foi curado depois de parecer ferida de morte?",
-      "prompt": "Em Apocalipse 13:3, o que foi curado depois de parecer ferida de morte?",
-      "cue": "Em Apocalipse 13:3, o que foi curado depois de parecer ferida de morte?",
+      "question": "Em Apocalipse 13:3, que palavra diz o que ocorreu com a ferida mortal?",
+      "prompt": "Em Apocalipse 13:3, que palavra diz o que ocorreu com a ferida mortal?",
+      "cue": "Em Apocalipse 13:3, que palavra diz o que ocorreu com a ferida mortal?",
       "verseRef": "Apocalipse 13:3",
       "passageText": "E vi uma de suas cabeças como ferida de morte, mas essa ferida mortal foi curada; e toda a terra se maravilhou seguindo a besta.",
-      "template": "E vi uma de suas cabeças como ___ de morte, mas essa ferida mortal foi curada; e toda a terra se maravilhou seguindo a besta.",
+      "template": "E vi uma de suas cabeças como ferida de morte, mas essa ferida mortal foi ___; e toda a terra se maravilhou seguindo a besta.",
       "options": [
         {
           "id": "a",
-          "text": "ferida"
+          "text": "aberta"
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "curada"
         },
         {
           "id": "c",
-          "text": "cabeça"
+          "text": "mantida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "essa ferida mortal foi curada",
-      "feedbackCorrect": "O texto diz que essa ferida mortal foi curada.",
+      "feedbackCorrect": "A ferida mortal foi curada, e a terra se maravilhou.",
       "feedbackWrong": {
-        "b": "A terra se maravilha depois; o que foi curado é a ferida.",
-        "c": "A cabeça aparece ferida; o que o texto diz que foi curado é a ferida."
+        "a": "\"Aberta\" não é o que ocorreu: a ferida mortal foi curada.",
+        "c": "\"Mantida\" não cabe: o texto diz que a ferida foi curada."
       },
-      "hint": "Veja o que o texto diz que foi curado.",
-      "learningObjective": "Lembrar o que foi curado na visão da besta.",
+      "hint": "Uma cabeça parecia golpe fatal; o mundo se espanta e vai atrás.",
+      "learningObjective": "Reconhecer o que ocorreu com a ferida mortal.",
       "evidence": [
         "Apocalipse 13:3"
       ]
@@ -378,7 +378,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Adoram a besta os cujos nomes não estão no Livro da Vida do Cordeiro."
+        "text": "Adoram a besta aqueles cujos nomes não foram inscritos desde a fundação do mundo."
       },
       "options": [
         {
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Livro da Vida do Cordeiro"
+          "text": "A besta escreve os nomes"
         },
         {
           "id": "c",
-          "text": "A besta escreve os nomes"
+          "text": "Livro da Vida do Cordeiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Livro da Vida do Cordeiro",
       "feedbackCorrect": "O versículo liga a adoração aos nomes ausentes do Livro da Vida do Cordeiro.",
       "feedbackWrong": {
         "a": "O texto restringe: adoram-na os cujos nomes não estão no Livro.",
-        "c": "O Livro é do Cordeiro; a besta não escreve esses nomes."
+        "b": "O Livro é do Cordeiro; a besta não escreve esses nomes."
       },
       "hint": "Veja o livro citado no fim do versículo.",
       "learningObjective": "Ligar a adoração da terra ao Livro da Vida do Cordeiro.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "cabeças"
         },
         {
           "id": "b",
-          "text": "cabeças"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas essa ferida mortal foi curada",
       "feedbackCorrect": "Mas vira a cena: a ferida mortal foi curada.",
       "feedbackWrong": {
-        "b": "Cabeças descreve a besta; a virada está na palavra curta.",
+        "a": "Cabeças descreve a besta; a virada está na palavra curta.",
         "c": "Terra recebe o efeito; a virada está antes da cura."
       },
       "hint": "Procure a palavra curta entre a ferida e a cura.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Atacar o nome de Deus e o tabernáculo"
-        },
-        {
-          "id": "b",
           "text": "Pedir perdão e restituir o culto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ensinar os santos a orar melhor"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Fechar a boca contra o dragão"
+        },
+        {
+          "id": "d",
+          "text": "Atacar o nome de Deus e o tabernáculo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para difamar o nome e caluniar o tabernáculo",
       "feedbackCorrect": "O para aponta o alvo: difamar o nome e caluniar o tabernáculo.",
       "feedbackWrong": {
-        "b": "Não há pedido de perdão; o alvo é difamar e caluniar.",
-        "c": "O texto não fala em ensinar oração; fala em blasfêmias contra Deus.",
-        "d": "A boca se abre contra Deus, não para calar o dragão."
+        "a": "Não há pedido de perdão; o alvo é difamar e caluniar.",
+        "b": "O texto não fala em ensinar oração; fala em blasfêmias contra Deus.",
+        "c": "A boca se abre contra Deus, não para calar o dragão."
       },
       "hint": "Olhe o que vem depois de para.",
       "learningObjective": "Relacionar blasfêmias e propósito em 13:6.",
@@ -607,7 +607,7 @@
         "b": "Areia é o lugar de João; o que o dragão deu é autoridade.",
         "c": "Nuvem não aparece aqui; o texto fala em autoridade."
       },
-      "hint": "Veja o que o dragão deu à besta.",
+      "hint": "A terra também se curva à fera e pergunta quem luta com ela.",
       "learningObjective": "Lembrar o que o dragão concedeu e motiva a adoração.",
       "evidence": [
         "Apocalipse 13:4"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O dragão que concede poder"
+          "text": "Os quarenta e dois meses"
         },
         {
           "id": "b",
-          "text": "A cura da ferida mortal"
+          "text": "O dragão que concede poder"
         },
         {
           "id": "c",
-          "text": "Os quarenta e dois meses"
+          "text": "A cura da ferida mortal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o dragão lhe concedeu seu poder",
       "feedbackCorrect": "Em 12:9 o dragão é identificado; em 13:2 ele concede poder à besta.",
       "feedbackWrong": {
-        "b": "A cura da ferida está em 13:3, não é a ponte com 12:9.",
-        "c": "O prazo está em 13:5; a ponte com 12:9 é o dragão."
+        "a": "O prazo está em 13:5; a ponte com 12:9 é o dragão.",
+        "c": "A cura da ferida está em 13:3, não é a ponte com 12:9."
       },
       "hint": "Veja quem concede poder à besta.",
       "learningObjective": "Ligar o dragão de 12:9 ao poder dado em 13:2.",
@@ -711,7 +711,7 @@
       "options": [
         {
           "id": "a",
-          "text": "não estão escritos"
+          "text": "fundação do mundo"
         },
         {
           "id": "b",
@@ -719,16 +719,16 @@
         },
         {
           "id": "c",
-          "text": "fundação do mundo"
+          "text": "não estão escritos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cujos nomes não estão escritos no Livro da Vida do Cordeiro",
       "feedbackCorrect": "A restrição está em não estão escritos no Livro da Vida do Cordeiro.",
       "feedbackWrong": {
-        "b": "Sobre a terra localiza os habitantes; a restrição está nos nomes.",
-        "c": "Fundação do mundo fala do Cordeiro morto; a restrição está nos nomes."
+        "a": "Fundação do mundo fala do Cordeiro morto; a restrição está nos nomes.",
+        "b": "Sobre a terra localiza os habitantes; a restrição está nos nomes."
       },
       "hint": "Procure a negação ligada aos nomes.",
       "learningObjective": "Tocar o trecho que limita quem adora a besta.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A besta recebe poder emprestado do dragão"
+          "text": "O dragão tira o trono da besta no ato"
         },
         {
           "id": "b",
@@ -759,20 +759,20 @@
         },
         {
           "id": "c",
-          "text": "O dragão tira o trono da besta no ato"
+          "text": "A besta recebe poder emprestado do dragão"
         },
         {
           "id": "d",
           "text": "A terra concede o trono antes do dragão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o dragão lhe concedeu seu poder, seu trono e uma grande autoridade",
       "feedbackCorrect": "O verbo concedeu mostra poder, trono e autoridade recebidos do dragão.",
       "feedbackWrong": {
+        "a": "O dragão concede o trono; não o tira neste versículo.",
         "b": "O texto afirma concessão; não há governo sem poder emprestado.",
-        "c": "O dragão concede o trono; não o tira neste versículo.",
         "d": "Quem concede é o dragão, não a terra."
       },
       "hint": "Veja o verbo que descreve o que o dragão faz.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pela concessão do dragão; a adoração vem depois."
       },
-      "hint": "A origem do poder vem antes da admiração da terra.",
+      "hint": "O dragão dá poder à besta; a terra adora, e o Livro da Vida não a segue.",
       "learningObjective": "Encadear poder, adoração e a linha do Livro da Vida.",
       "evidence": [
         "Apocalipse 13:2–4"
@@ -841,26 +841,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Cordeiro"
+          "text": "Dragão"
         },
         {
           "id": "b",
-          "text": "dragão"
+          "text": "Leopardo"
         },
         {
           "id": "c",
-          "text": "leopardo"
+          "text": "Cordeiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Livro da Vida do Cordeiro",
       "feedbackCorrect": "O Livro da Vida é do Cordeiro que foi morto.",
       "feedbackWrong": {
-        "b": "O dragão concede poder à besta; o Livro é do Cordeiro.",
-        "c": "Leopardo descreve a besta; o Livro é do Cordeiro."
+        "a": "O dragão concede poder à besta; o Livro é do Cordeiro.",
+        "b": "Leopardo descreve a besta; o Livro é do Cordeiro."
       },
-      "hint": "Veja de quem é o Livro da Vida.",
+      "hint": "Faltam nomes na lista de quem foi morto na origem do mundo.",
       "learningObjective": "Lembrar o termo teológico que marca o Livro da Vida.",
       "evidence": [
         "Apocalipse 13:8"
@@ -893,11 +893,11 @@
         },
         {
           "id": "b",
-          "text": "Os quarenta e dois meses"
+          "text": "A ferida que foi curada"
         },
         {
           "id": "c",
-          "text": "A ferida que foi curada"
+          "text": "Os quarenta e dois meses"
         }
       ],
       "correctOptionId": "a",
@@ -905,8 +905,8 @@
       "evidenceSpan": "Livro da Vida do Cordeiro",
       "feedbackCorrect": "Em 5:12 o Cordeiro é digno de receber; em 13:8 o Livro dele marca quem não adora a besta.",
       "feedbackWrong": {
-        "b": "O prazo está em 13:5; a ponte com 5:12 é o Cordeiro.",
-        "c": "A ferida está em 13:3; a ponte com 5:12 é o Cordeiro."
+        "b": "A ferida está em 13:3; a ponte com 5:12 é o Cordeiro.",
+        "c": "O prazo está em 13:5; a ponte com 5:12 é o Cordeiro."
       },
       "hint": "Veja de quem é o Livro citado em 13:8.",
       "learningObjective": "Ligar o Cordeiro do Livro à adoração devida em 5:12.",

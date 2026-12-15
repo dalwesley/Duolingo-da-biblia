@@ -212,11 +212,11 @@
         },
         {
           "id": "b",
-          "text": "arcanjo"
+          "text": "trombeta"
         },
         {
           "id": "c",
-          "text": "trombeta"
+          "text": "arcanjo"
         }
       ],
       "correctOptionId": "a",
@@ -224,8 +224,8 @@
       "evidenceSpan": "os mortos em Cristo ressuscitarão primeiro",
       "feedbackCorrect": "Mortos em Cristo.",
       "feedbackWrong": {
-        "b": "Voz.",
-        "c": "Sinal."
+        "b": "Sinal.",
+        "c": "Voz."
       },
       "hint": "Quem ressuscita.",
       "learningObjective": "Identificar.",
@@ -248,7 +248,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dar graças em tudo"
+          "text": "Retribuir mal"
         },
         {
           "id": "b",
@@ -260,17 +260,17 @@
         },
         {
           "id": "d",
-          "text": "Retribuir mal"
+          "text": "Dar graças em tudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Em tudo, dai graças, pois esta é a vontade de Deus",
       "feedbackCorrect": "Graças em tudo.",
       "feedbackWrong": {
+        "a": "Proibido.",
         "b": "Há apreço.",
-        "c": "Proibido.",
-        "d": "Proibido."
+        "c": "Proibido."
       },
       "hint": "Leia o pois.",
       "learningObjective": "Observar a vontade.",
@@ -329,36 +329,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Tessalonicenses 4:17, permaneceremos para sempre com o ___.",
-      "prompt": "Em 1 Tessalonicenses 4:17, permaneceremos para sempre com o ___.",
-      "cue": "Em 1 Tessalonicenses 4:17, permaneceremos para sempre com o ___.",
+      "question": "Em 1 Tessalonicenses 4:17, complete: com eles, entre ___.",
+      "prompt": "Em 1 Tessalonicenses 4:17, complete: com eles, entre ___.",
+      "cue": "Em 1 Tessalonicenses 4:17, complete: com eles, entre ___.",
       "verseRef": "1 Tessalonicenses 4:17",
       "passageText": "Depois, nós, os que estivermos vivos, seremos arrebatados juntamente com eles, entre nuvens, para o encontro com o Senhor nos ares, e assim, permaneceremos para sempre com o Senhor.",
-      "template": "Depois, nós, os que estivermos vivos, seremos arrebatados juntamente com eles, entre nuvens, para o encontro com o ___ nos ares, e assim, permaneceremos para sempre com o Senhor.",
+      "template": "Depois, nós, os que estivermos vivos, seremos arrebatados juntamente com eles, entre ___, para o encontro com o Senhor nos ares, e assim, permaneceremos para sempre com o Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "vales"
         },
         {
           "id": "b",
-          "text": "arcanjo"
+          "text": "nuvens"
         },
         {
           "id": "c",
-          "text": "mundo"
+          "text": "rochas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "permaneceremos para sempre com o Senhor",
-      "feedbackCorrect": "Com o Senhor.",
+      "feedbackCorrect": "Nuvens marcam o encontro no alto.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não."
+        "a": "O encontro não é num vale.",
+        "c": "O encontro não é em rocha."
       },
-      "hint": "Com quem.",
-      "learningObjective": "Lembrar.",
+      "hint": "O encontro acontece no alto.",
+      "learningObjective": "Lembrar o cenário do encontro.",
       "evidence": [
         "1 Tessalonicenses 4:17"
       ]
@@ -386,23 +386,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem esperança"
+          "text": "Luto com esperança"
         },
         {
           "id": "b",
-          "text": "Luto com esperança"
+          "text": "Sem esperança"
         },
         {
           "id": "c",
           "text": "Proibir choro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que não têm esperança",
       "feedbackCorrect": "Contraste da esperança.",
       "feedbackWrong": {
-        "a": "É o dos demais.",
+        "b": "É o dos demais.",
         "c": "Regula o modo."
       },
       "hint": "Compare.",
@@ -585,7 +585,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem trombeta"
+          "text": "Sem ressurreição"
         },
         {
           "id": "b",
@@ -593,11 +593,11 @@
         },
         {
           "id": "c",
-          "text": "Vivos não precedem; mortos ressuscitam primeiro"
+          "text": "Vivos não passam à frente"
         },
         {
           "id": "d",
-          "text": "Sem ressurreição"
+          "text": "Sem trombeta"
         }
       ],
       "correctOptionId": "c",
@@ -676,23 +676,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
-        },
-        {
-          "id": "b",
           "text": "pois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "talvez"
+        },
+        {
+          "id": "c",
+          "text": "nunca"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois esta é a vontade de Deus",
       "feedbackCorrect": "Pois.",
       "feedbackWrong": {
-        "a": "Não.",
+        "b": "Não.",
         "c": "Não."
       },
       "hint": "A ligação.",
@@ -724,24 +724,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem mudança"
-        },
-        {
-          "id": "b",
           "text": "Trombeta e ressurreição"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Silêncio"
+        },
+        {
+          "id": "c",
+          "text": "Sem mudança"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "com a trombeta de Deus",
       "feedbackCorrect": "Trombeta.",
       "feedbackWrong": {
-        "a": "Há ressurreição.",
-        "c": "Há trombeta."
+        "b": "Há trombeta.",
+        "c": "Há ressurreição."
       },
       "hint": "Compare.",
       "learningObjective": "Relacionar.",
@@ -765,23 +765,23 @@
       "options": [
         {
           "id": "a",
-          "text": "assim"
+          "text": "Porque"
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "assim"
         },
         {
           "id": "c",
           "text": "dormem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque, se cremos",
       "feedbackCorrect": "Porque.",
       "feedbackWrong": {
-        "a": "Resultado.",
+        "b": "Resultado.",
         "c": "Falecido."
       },
       "hint": "Abertura.",
@@ -884,7 +884,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ares"
+          "text": "nuvens"
         },
         {
           "id": "b",
@@ -892,7 +892,7 @@
         },
         {
           "id": "c",
-          "text": "nuvens"
+          "text": "ares"
         }
       ],
       "correctOptionId": "b",
@@ -900,8 +900,8 @@
       "evidenceSpan": "permaneceremos para sempre com o Senhor",
       "feedbackCorrect": "Para sempre.",
       "feedbackWrong": {
-        "a": "Lugar.",
-        "c": "Cenário."
+        "a": "Cenário.",
+        "c": "Lugar."
       },
       "hint": "Duração.",
       "learningObjective": "Sustentar.",
@@ -924,29 +924,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperança da vinda e igreja vigilante e grata"
-        },
-        {
-          "id": "b",
-          "text": "Sem gratidão"
-        },
-        {
-          "id": "c",
           "text": "Luto sem esperança"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Sem cuidado mútuo"
+        },
+        {
+          "id": "c",
+          "text": "Esperança e vigilância"
+        },
+        {
+          "id": "d",
+          "text": "Sem gratidão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Em tudo, dai graças, pois esta é a vontade de Deus",
       "feedbackCorrect": "Esperança e vigilância.",
       "feedbackWrong": {
-        "b": "Há graças.",
-        "c": "Há esperança.",
-        "d": "Há cuidado."
+        "a": "Há esperança.",
+        "b": "Há cuidado.",
+        "d": "Há graças."
       },
       "hint": "Una.",
       "learningObjective": "Escolher.",
@@ -1063,24 +1063,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria e oração"
-        },
-        {
-          "id": "b",
           "text": "Silêncio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ansiedade"
+        },
+        {
+          "id": "c",
+          "text": "Alegria e oração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Regozijem-se sempre. Orem sem parar",
       "feedbackCorrect": "Alegria e oração.",
       "feedbackWrong": {
-        "b": "Há orar.",
-        "c": "Há alegria."
+        "a": "Há orar.",
+        "b": "Há alegria."
       },
       "hint": "Compare.",
       "learningObjective": "Ligar.",

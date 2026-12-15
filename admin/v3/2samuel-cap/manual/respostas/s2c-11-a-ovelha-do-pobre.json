@@ -1,0 +1,714 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 12:1–6",
+    "passages": [
+      {
+        "ref": "2 Samuel 12:1–6"
+      },
+      {
+        "ref": "2 Samuel 12:7–10"
+      }
+    ],
+    "context": "Natã entra onde Davi está e conta a história de um rico e de um pobre. O rei responde à história antes de Natã dizer a quem ela se refere.",
+    "keyword": "Parábola",
+    "keywordGloss": "Natã conta o caso do rico e do pobre para que o rei julgue antes de se reconhecer.",
+    "focusQuestion": "Quando uma história o acusa, você se reconhece ou aponta o outro?",
+    "reflectionPrompts": [
+      "A ovelha do pobre",
+      "A sentença do rei",
+      "Tu és o homem"
+    ],
+    "facts": [
+      {
+        "text": "O Senhor enviou Natã a Davi com a história de dois homens.",
+        "evidenceRef": "2 Samuel 12:1",
+        "evidenceSpan": "o SENHOR enviou Natã a Davi"
+      },
+      {
+        "text": "O rico tinha muitas ovelhas e gado em grande quantidade.",
+        "evidenceRef": "2 Samuel 12:2",
+        "evidenceSpan": "muitas ovelhas e gado em grande quantidade"
+      },
+      {
+        "text": "O pobre só tinha uma cordeirinha, criada como filha.",
+        "evidenceRef": "2 Samuel 12:3",
+        "evidenceSpan": "uma pequena cordeirinha que havia comprado e criado"
+      },
+      {
+        "text": "O rico tomou a cordeirinha do pobre para o viajante.",
+        "evidenceRef": "2 Samuel 12:4",
+        "evidenceSpan": "tomou a cordeirinha do homem pobre"
+      },
+      {
+        "text": "Davi disse que aquele homem era digno de morte.",
+        "evidenceRef": "2 Samuel 12:5",
+        "evidenceSpan": "o homem é digno de morte"
+      },
+      {
+        "text": "Natã disse a Davi que ele era o homem da história.",
+        "evidenceRef": "2 Samuel 12:7",
+        "evidenceSpan": "Tu és o homem"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "cordeirinha",
+        "gloss": "O único bem do pobre, criado em casa e tomado pelo rico."
+      },
+      {
+        "term": "desprezaste",
+        "gloss": "O que o Senhor acusa: Davi tratou a palavra dele como nada."
+      },
+      {
+        "term": "compadeceu",
+        "gloss": "O que faltou no rico, segundo a sentença do próprio Davi."
+      }
+    ],
+    "structure": [
+      {
+        "label": "Natã conta o rico e o pobre",
+        "evidenceRef": "2 Samuel 12:1–3"
+      },
+      {
+        "label": "O rico toma a ovelha alheia",
+        "evidenceRef": "2 Samuel 12:4"
+      },
+      {
+        "label": "Davi condena aquele homem",
+        "evidenceRef": "2 Samuel 12:5–6"
+      },
+      {
+        "label": "Natã aplica a história ao rei",
+        "evidenceRef": "2 Samuel 12:7–10"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "contraste",
+        "text": "O rico tem rebanhos; o pobre só tem uma cordeirinha.",
+        "marker": "Mas",
+        "evidenceRef": "2 Samuel 12:3"
+      },
+      {
+        "kind": "causa",
+        "text": "A espada não sai da casa de Davi porque ele desprezou o Senhor e tomou a mulher de Urias.",
+        "marker": "porque",
+        "evidenceRef": "2 Samuel 12:10"
+      },
+      {
+        "kind": "resultado",
+        "text": "Depois da sentença de Davi, Natã diz que o homem da história é ele.",
+        "marker": "Então",
+        "evidenceRef": "2 Samuel 12:7"
+      }
+    ],
+    "crossRefs": [
+      {
+        "ref": "Êxodo 22:1",
+        "bridge": "Quatro ovelhas por uma"
+      },
+      {
+        "ref": "Salmos 51:4",
+        "bridge": "Mal diante de Deus"
+      },
+      {
+        "ref": "Hebreus 4:13",
+        "bridge": "Nada fica oculto"
+      }
+    ],
+    "misreadings": [
+      {
+        "text": "A parábola é um caso qualquer, sem apontar para Davi.",
+        "why": "Natã interrompe o julgamento e diz: tu és o homem."
+      },
+      {
+        "text": "O Senhor cobra de Davi só a morte de Urias.",
+        "why": "O texto também acusa tomar a mulher e desprezar a palavra do Senhor."
+      },
+      {
+        "text": "Davi se reconhece sozinho, antes da frase de Natã.",
+        "why": "Ele condena aquele homem; só depois ouve que a história é sobre ele."
+      }
+    ],
+    "centralInsight": "Tu és o homem: o Senhor vê o que se esconde e confronta o pecado do rei.",
+    "anchorQuestion": "Quem Natã diz que é o homem da parábola?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "O rico preparou o banquete com a ovelha do pobre, e não com as dele.",
+      "verseRef": "2 Samuel 12:4",
+      "correctOptionId": "true",
+      "evidenceSpan": "tomou a cordeirinha do homem pobre",
+      "feedbackCorrect": "Ele não quis usar das suas ovelhas; tomou a cordeirinha do pobre.",
+      "feedbackWrong": {
+        "false": "O versículo diz as duas coisas: poupou as suas e tomou a do pobre."
+      },
+      "hint": "Compare o rebanho que ele poupa com o animal que ele toma.",
+      "learningObjective": "Observar que o rico usou a ovelha do pobre, não as suas.",
+      "evidence": [
+        "2 Samuel 12:4"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 12:1, toque quem o Senhor enviou até o rei.",
+      "verseRef": "2 Samuel 12:1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Natã"
+        },
+        {
+          "id": "b",
+          "text": "Davi"
+        },
+        {
+          "id": "c",
+          "text": "rico"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "o SENHOR enviou Natã a Davi",
+      "feedbackCorrect": "O Senhor envia Natã; Davi é quem recebe, e o rico está na história.",
+      "feedbackWrong": {
+        "b": "Davi é o destino da visita, não quem foi enviado.",
+        "c": "O rico é personagem da história, não o mensageiro do Senhor."
+      },
+      "hint": "Procure quem chega onde o rei já estava.",
+      "learningObjective": "Identificar Natã como o enviado do Senhor a Davi.",
+      "evidence": [
+        "2 Samuel 12:1"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "O que o pobre possuía, segundo 2 Samuel 12:3?",
+      "verseRef": "2 Samuel 12:3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Só a cria que dormia com ele"
+        },
+        {
+          "id": "b",
+          "text": "Muitas ovelhas e gado numeroso"
+        },
+        {
+          "id": "c",
+          "text": "Um viajante à espera de banquete"
+        },
+        {
+          "id": "d",
+          "text": "Quatro reses pagas pelo dano"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "uma pequena cordeirinha que havia comprado e criado",
+      "feedbackCorrect": "O pobre não tinha nada, exceto a cordeirinha que dormia em seus braços.",
+      "feedbackWrong": {
+        "b": "Muitas ovelhas e gado são do rico, no versículo anterior.",
+        "c": "O viajante chega à casa do rico, não é bem do pobre.",
+        "d": "As quatro vezes são a sentença de Davi, não o que o pobre tinha."
+      },
+      "hint": "Olhe o único bem que o texto dá ao pobre.",
+      "learningObjective": "Observar que o pobre só tinha uma cordeirinha.",
+      "evidence": [
+        "2 Samuel 12:3"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte o anúncio de Natã em 2 Samuel 12:7 na ordem do texto.",
+      "verseRef": "2 Samuel 12:7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Natã disse a Davi"
+        },
+        {
+          "id": "b",
+          "text": "Tu és o homem"
+        },
+        {
+          "id": "c",
+          "text": "Eu te ungi como rei sobre Israel"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "Tu és o homem",
+      "feedbackCorrect": "Natã fala a Davi, diz que ele é o homem e lembra a unção.",
+      "feedbackWrong": {
+        "default": "A fala começa no nome de quem ouve; a unção vem depois da frase direta."
+      },
+      "hint": "Natã aponta o homem e lembra a unção de rei.",
+      "learningObjective": "Reconhecer a ordem do anúncio de Natã a Davi.",
+      "evidence": [
+        "2 Samuel 12:7"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 12:3, o que o pobre havia comprado e criado?",
+      "verseRef": "2 Samuel 12:3",
+      "options": [
+        {
+          "id": "a",
+          "text": "fortuna"
+        },
+        {
+          "id": "b",
+          "text": "cordeirinha"
+        },
+        {
+          "id": "c",
+          "text": "horta"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "uma pequena cordeirinha que havia comprado e criado",
+      "feedbackCorrect": "O único bem comprado e criado era a pequena cordeirinha.",
+      "feedbackWrong": {
+        "a": "O texto diz que ele não possuía nada, exceto o animal pequeno.",
+        "c": "Não há horta; o que ele criou dormia em seus braços."
+      },
+      "hint": "Olhe o único bem nomeado na casa do pobre.",
+      "learningObjective": "Lembrar o que o pobre tinha comprado e criado.",
+      "evidence": [
+        "2 Samuel 12:3"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "Diante disso, o que 2 Samuel 12:5 mostra?",
+      "verseRef": "2 Samuel 12:5",
+      "passageA": {
+        "ref": "2 Samuel 12:5"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Natã acaba de contar a história de um rico que toma o que é do pobre."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Davi se reconhece na história ouvida"
+        },
+        {
+          "id": "b",
+          "text": "Davi se ira e condena aquele homem"
+        },
+        {
+          "id": "c",
+          "text": "Davi perdoa o rico da história"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "o furor de Davi se acendeu intensamente",
+      "feedbackCorrect": "O furor se acende, e Davi diz que aquele homem é digno de morte.",
+      "feedbackWrong": {
+        "a": "Ele ainda fala de aquele homem; o reconhecimento vem na frase de Natã.",
+        "c": "Não há perdão: a sentença é de morte."
+      },
+      "hint": "Olhe a reação do rei ao homem da história.",
+      "learningObjective": "Ligar a história ouvida à ira de Davi, ainda sem se reconhecer.",
+      "evidence": [
+        "2 Samuel 12:5"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "Natã liga a espada que fica na casa ao desprezo de Davi.",
+      "verseRef": "2 Samuel 12:10",
+      "correctOptionId": "true",
+      "evidenceSpan": "porque me desprezaste",
+      "feedbackCorrect": "A espada não se afasta porque Davi desprezou o Senhor e tomou a mulher de Urias.",
+      "feedbackWrong": {
+        "false": "O porque do versículo prende a espada ao desprezo e à mulher de Urias."
+      },
+      "hint": "Repare na palavra que liga a pena ao que Davi fez.",
+      "learningObjective": "Compreender a causa da espada que não sai da casa de Davi.",
+      "evidence": [
+        "2 Samuel 12:10"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 12:10, toque a palavra que introduz o motivo da espada na casa.",
+      "verseRef": "2 Samuel 12:10",
+      "options": [
+        {
+          "id": "a",
+          "text": "espada"
+        },
+        {
+          "id": "b",
+          "text": "casa"
+        },
+        {
+          "id": "c",
+          "text": "porque"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "porque me desprezaste",
+      "feedbackCorrect": "Porque introduz o motivo: o desprezo e a mulher de Urias.",
+      "feedbackWrong": {
+        "a": "Espada é a pena, não a palavra que diz o motivo.",
+        "b": "Casa é onde a pena permanece, não o elo com a causa."
+      },
+      "hint": "Repare no termo que liga a pena ao que o rei fez.",
+      "learningObjective": "Reconhecer o marcador da causa em 2 Samuel 12:10.",
+      "evidence": [
+        "2 Samuel 12:10"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "O que a frase de Natã faz com a sentença de Davi?",
+      "verseRef": "2 Samuel 12:6–7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Devolve a pena ao próprio rei"
+        },
+        {
+          "id": "b",
+          "text": "Anula a pena e solta o rico"
+        },
+        {
+          "id": "c",
+          "text": "Transfere a pena ao viajante"
+        },
+        {
+          "id": "d",
+          "text": "Confirma que o rico era Saul"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "Tu és o homem",
+      "feedbackCorrect": "Davi condena a falta de compaixão, e Natã diz que o homem é ele.",
+      "feedbackWrong": {
+        "b": "A sentença não é anulada; ela passa a valer para o próprio rei.",
+        "c": "O viajante só comeu o que o rico preparou; Natã aponta Davi.",
+        "d": "Saul aparece como aquele de quem o Senhor livrou Davi, não como o rico."
+      },
+      "hint": "Note a quem Natã entrega a história que Davi acabou de julgar.",
+      "learningObjective": "Relacionar a sentença de Davi com a frase que a devolve a ele.",
+      "evidence": [
+        "2 Samuel 12:6–7"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como avança a fala de Natã em 2 Samuel 12:7–8?",
+      "verseRef": "2 Samuel 12:7–8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Natã aponta o rei como culpado"
+        },
+        {
+          "id": "b",
+          "text": "O Senhor lembra unção e livramento"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor lista o que já dera"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "Tu és o homem",
+      "feedbackCorrect": "Primeiro a identidade, depois a unção e o livramento, e então os dons.",
+      "feedbackWrong": {
+        "default": "A frase direta abre; a lista do que foi dado vem no versículo seguinte."
+      },
+      "hint": "Siga o confronto e o que o sustenta.",
+      "learningObjective": "Compreender o movimento da acusação para os dons já recebidos.",
+      "evidence": [
+        "2 Samuel 12:7–8"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 12:9, o que o rei fez à palavra do Senhor?",
+      "verseRef": "2 Samuel 12:9",
+      "options": [
+        {
+          "id": "a",
+          "text": "guardaste"
+        },
+        {
+          "id": "b",
+          "text": "esqueceste"
+        },
+        {
+          "id": "c",
+          "text": "desprezaste"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "desprezaste a palavra do SENHOR",
+      "feedbackCorrect": "A pergunta do Senhor é por que Davi desprezou a palavra dele.",
+      "feedbackWrong": {
+        "a": "Guardar a palavra seria o contrário do que a pergunta acusa.",
+        "b": "O verbo não é esquecer; é tratar a palavra como nada."
+      },
+      "hint": "Olhe o verbo que abre a pergunta do Senhor.",
+      "learningObjective": "Compreender o verbo que liga o mal de Davi à palavra do Senhor.",
+      "evidence": [
+        "2 Samuel 12:9"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 12:6 a Êxodo 22:1?",
+      "verseRef": "2 Samuel 12:6",
+      "passageA": {
+        "ref": "2 Samuel 12:6"
+      },
+      "passageB": {
+        "ref": "Êxodo 22:1"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Pena de morte do rico"
+        },
+        {
+          "id": "b",
+          "text": "Unção do rei de Israel"
+        },
+        {
+          "id": "c",
+          "text": "Quatro por uma ovelha"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "restituirá quatro vezes",
+      "feedbackCorrect": "Davi manda restituir quatro vezes, e a lei pede quatro ovelhas por uma.",
+      "feedbackWrong": {
+        "a": "A morte está no versículo anterior; a lei citada fala de restituir ovelhas.",
+        "b": "A unção aparece na fala seguinte de Natã, não neste elo com a lei."
+      },
+      "hint": "Compare a sentença de Davi com a lei citada ao lado.",
+      "learningObjective": "Relacionar as quatro vezes de Davi à lei da ovelha furtada.",
+      "evidence": [
+        "2 Samuel 12:6",
+        "Êxodo 22:1"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "O Senhor acusa Davi somente da morte de Urias.",
+      "verseRef": "2 Samuel 12:9",
+      "correctOptionId": "false",
+      "evidenceSpan": "tomaste a esposa dele como mulher",
+      "feedbackCorrect": "Além da morte, o Senhor cobra a mulher tomada e a palavra desprezada.",
+      "feedbackWrong": {
+        "true": "O versículo junta a espada, a esposa de Urias e o desprezo à palavra."
+      },
+      "hint": "Leia o que vem depois da espada, na mesma acusação.",
+      "learningObjective": "Rejeitar a leitura que reduz a acusação só à morte de Urias.",
+      "evidence": [
+        "2 Samuel 12:9"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 12:7, toque a frase que aplica a história a Davi.",
+      "verseRef": "2 Samuel 12:7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deus de Israel"
+        },
+        {
+          "id": "b",
+          "text": "és o homem"
+        },
+        {
+          "id": "c",
+          "text": "mãos de Saul"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "Tu és o homem",
+      "feedbackCorrect": "És o homem aplica a parábola a Davi, antes do recado do Senhor.",
+      "feedbackWrong": {
+        "a": "Deus de Israel nomeia quem fala, não a quem a história aponta.",
+        "c": "As mãos de Saul lembram o livramento, não identificam o rico."
+      },
+      "hint": "Procure o que Natã diz ao rei antes do recado divino.",
+      "learningObjective": "Sustentar com o texto que a parábola aponta para Davi.",
+      "evidence": [
+        "2 Samuel 12:7"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "Que leitura 2 Samuel 12:7–8 sustenta?",
+      "verseRef": "2 Samuel 12:7–8",
+      "options": [
+        {
+          "id": "a",
+          "text": "O Senhor cobra o rei agraciado"
+        },
+        {
+          "id": "b",
+          "text": "A história não aponta para Davi"
+        },
+        {
+          "id": "c",
+          "text": "A unção livra o rei da culpa"
+        },
+        {
+          "id": "d",
+          "text": "Saul seria o rico da história"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "Tu és o homem",
+      "feedbackCorrect": "Natã diz que Davi é o homem e lembra o muito que o Senhor já lhe deu.",
+      "feedbackWrong": {
+        "b": "A primeira frase de Natã aplica a história diretamente a Davi.",
+        "c": "A unção é lembrada como dom, não como desculpa.",
+        "d": "Saul é de quem Davi foi livrado, não o rico que tomou a ovelha."
+      },
+      "hint": "Compare a primeira frase de Natã com a lista de dons.",
+      "learningObjective": "Escolher a leitura em que o Senhor confronta o rei a quem muito deu.",
+      "evidence": [
+        "2 Samuel 12:7–8"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Qual lógica a acusação segue em 2 Samuel 12:9–10?",
+      "verseRef": "2 Samuel 12:9–10",
+      "options": [
+        {
+          "id": "a",
+          "text": "O rei despreza a palavra recebida"
+        },
+        {
+          "id": "b",
+          "text": "Ele fere o soldado e toma a mulher"
+        },
+        {
+          "id": "c",
+          "text": "A espada permanece na casa real"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "porque me desprezaste",
+      "feedbackCorrect": "O desprezo à palavra, os atos contra Urias e a espada na casa vêm nessa ordem.",
+      "feedbackWrong": {
+        "default": "A pergunta pelo desprezo abre; a espada na casa é o desfecho."
+      },
+      "hint": "Natã liga o pecado escondido à pena pública.",
+      "learningObjective": "Acompanhar o encadeamento do desprezo aos atos e à espada na casa.",
+      "evidence": [
+        "2 Samuel 12:9–10"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 12:6, o que o rico não fez, segundo Davi?",
+      "verseRef": "2 Samuel 12:6",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrependeu"
+        },
+        {
+          "id": "b",
+          "text": "compadeceu"
+        },
+        {
+          "id": "c",
+          "text": "entristeceu"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "não se compadeceu",
+      "feedbackCorrect": "Davi condena o rico porque agiu assim e não se compadeceu.",
+      "feedbackWrong": {
+        "a": "O texto não fala em arrependimento; fala na falta de compaixão.",
+        "c": "Não é tristeza: a acusação é não ter se compadecido."
+      },
+      "hint": "Leia o que Davi diz que faltou na atitude do rico.",
+      "learningObjective": "Lembrar o termo com que Davi explica a culpa do rico.",
+      "evidence": [
+        "2 Samuel 12:6"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 12:9 a Salmos 51:4?",
+      "verseRef": "2 Samuel 12:9",
+      "passageA": {
+        "ref": "2 Samuel 12:9"
+      },
+      "passageB": {
+        "ref": "Salmos 51:4"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O mal é diante de Deus"
+        },
+        {
+          "id": "b",
+          "text": "A pena é pagar quatro"
+        },
+        {
+          "id": "c",
+          "text": "Saul é o homem rico"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "praticando o mal diante dos Seus olhos",
+      "feedbackCorrect": "Natã fala do mal diante dos olhos do Senhor, e o salmo confessa o mesmo.",
+      "feedbackWrong": {
+        "b": "As quatro vezes são a sentença de Davi sobre a ovelha, não este elo.",
+        "c": "Saul é lembrado como livramento, não como o rico da parábola."
+      },
+      "hint": "Compare a acusação de Natã com a confissão do salmo.",
+      "learningObjective": "Ligar a acusação de Natã à confissão de Davi diante de Deus.",
+      "evidence": [
+        "2 Samuel 12:9",
+        "Salmos 51:4"
+      ]
+    }
+  ]
+}

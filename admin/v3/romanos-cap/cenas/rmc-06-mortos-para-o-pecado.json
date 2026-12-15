@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "acaso"
-        },
-        {
-          "id": "b",
           "text": "todos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "morte"
+        },
+        {
+          "id": "c",
+          "text": "acaso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fomos batizados em sua morte",
       "feedbackCorrect": "Batizados em Cristo é ser batizado em sua morte.",
       "feedbackWrong": {
-        "a": "\"Acaso\" introduz a pergunta; o conteúdo é a morte.",
-        "b": "\"Todos\" fala de quem; o em quê é a morte."
+        "a": "\"Todos\" fala de quem; o em quê é a morte.",
+        "c": "\"Acaso\" introduz a pergunta; o conteúdo é a morte."
       },
       "hint": "Procure o fim: batizados em sua…",
       "learningObjective": "Identificar a união na morte.",
@@ -249,11 +249,11 @@
         },
         {
           "id": "b",
-          "text": "Para continuarmos no pecado"
+          "text": "Para sermos escravos do velho homem"
         },
         {
           "id": "c",
-          "text": "Para sermos escravos do velho homem"
+          "text": "Para continuarmos no pecado"
         },
         {
           "id": "d",
@@ -266,8 +266,8 @@
       "feedbackCorrect": "O propósito do sepultamento é andar em novidade de vida.",
       "feedbackWrong": {
         "a": "A ressurreição de Cristo é o modelo do andar novo.",
-        "b": "O capítulo rejeita permanecer no pecado.",
-        "c": "O velho homem foi crucificado."
+        "b": "O velho homem foi crucificado.",
+        "c": "O capítulo rejeita permanecer no pecado."
       },
       "hint": "Leia o \"a fim de que\" no versículo.",
       "learningObjective": "Observar o propósito do batismo.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por considerar-se morto; Cristo fecha o versículo."
       },
-      "hint": "O versículo começa com \"Assim também\".",
+      "hint": "Note o contraste entre mortos para o pecado e vivos para Deus em Cristo.",
       "learningObjective": "Reconhecer a sequência de 6:11.",
       "evidence": [
         "Romanos 6:11"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vida"
-        },
-        {
-          "id": "b",
           "text": "morte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lei"
+        },
+        {
+          "id": "c",
+          "text": "vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "andemos nós em novidade de vida",
       "feedbackCorrect": "O alvo é novidade de vida, como Cristo ressuscitou.",
       "feedbackWrong": {
-        "b": "A morte é o sepultamento; o andar é em vida.",
-        "c": "Não é lei; é vida."
+        "a": "A morte é o sepultamento; o andar é em vida.",
+        "b": "Não é lei; é vida."
       },
       "hint": "Veja o fim do propósito do batismo.",
       "learningObjective": "Lembrar a palavra-chave do andar novo.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Graça manda pecar mais"
+          "text": "Batismo une à morte e vida"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Batismo une à morte e vida"
+          "text": "Graça manda pecar mais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sepultados com ele na morte pelo batismo",
       "feedbackCorrect": "Sepultados na morte para andar em novidade de vida.",
       "feedbackWrong": {
-        "a": "Paulo rejeita permanecer no pecado.",
-        "b": "O texto liga batismo à morte e à vida de Cristo."
+        "b": "O texto liga batismo à morte e à vida de Cristo.",
+        "c": "Paulo rejeita permanecer no pecado."
       },
       "hint": "Veja o propósito do sepultamento.",
       "learningObjective": "Ligar o batismo à vida nova.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Portanto"
+          "text": "também"
         },
         {
           "id": "b",
-          "text": "também"
+          "text": "Portanto"
         },
         {
           "id": "c",
           "text": "glória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Portanto, fomos sepultados com ele",
       "feedbackCorrect": "\"Portanto\" introduz a conclusão do batismo na morte.",
       "feedbackWrong": {
-        "b": "\"Também\" liga o nosso andar; a conclusão é \"Portanto\".",
+        "a": "\"Também\" liga o nosso andar; a conclusão é \"Portanto\".",
         "c": "\"Glória\" fala do Pai; o marcador abre o versículo."
       },
       "hint": "Procure a palavra que abre o versículo.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "A ressurreição não tem ligação com o batismo"
+          "text": "Só a morte importa; a vida nova é opcional"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "Só a morte importa; a vida nova é opcional"
+          "text": "A ressurreição não tem ligação com o batismo"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "certamente também o seremos na semelhança de sua ressurreição",
       "feedbackCorrect": "A união na morte garante a união na ressurreição.",
       "feedbackWrong": {
-        "b": "O batismo une à morte e aponta à ressurreição.",
+        "b": "Novidade de vida é o alvo explícito.",
         "c": "O texto diz certamente também na ressurreição.",
-        "d": "Novidade de vida é o alvo explícito."
+        "d": "O batismo une à morte e aponta à ressurreição."
       },
       "hint": "Veja o \"certamente também\" no versículo.",
       "learningObjective": "Relacionar morte e ressurreição.",
@@ -538,8 +538,8 @@
       "question": "Como avança a cena em Romanos 6:1–11?",
       "prompt": "Como avança a cena em Romanos 6:1–11?",
       "cue": "Como avança a cena em Romanos 6:1–11?",
-      "verseRef": "Romanos 6:4",
-      "passageText": "Portanto, fomos sepultados com ele na morte pelo batismo, a fim de que, assim como Cristo foi ressuscitado dentre os mortos pela glória do Pai, também andemos nós em novidade de vida.",
+      "verseRef": "Romanos 6:3–4",
+      "passageText": "Ou, por acaso, vocês não sabem que todos nós que fomos batizados em Cristo Jesus fomos batizados em sua morte? Portanto, fomos sepultados com ele na morte pelo batismo, a fim de que, assim como Cristo foi ressuscitado dentre os mortos pela glória do Pai, também andemos nós em novidade de vida.",
       "options": [
         {
           "id": "a",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela rejeição; a consideração fecha."
       },
-      "hint": "Siga a ordem: rejeição, batismo, consideração.",
+      "hint": "Note como recusar o pecado se liga ao batismo na morte e à vida para Deus.",
       "learningObjective": "Compreender o movimento do capítulo.",
       "evidence": [
         "Romanos 6:2",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Batismo sem ressurreição"
+          "text": "Sepultados e ressuscitados no batismo"
         },
         {
           "id": "b",
@@ -646,16 +646,16 @@
         },
         {
           "id": "c",
-          "text": "Sepultados e ressuscitados no batismo"
+          "text": "Batismo sem ressurreição"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fomos sepultados com ele na morte pelo batismo",
       "feedbackCorrect": "Os dois textos unem sepultamento e ressurreição no batismo.",
       "feedbackWrong": {
-        "a": "Colossenses também fala de ressuscitados com ele.",
-        "b": "É sepultamento com ele, em Cristo."
+        "b": "É sepultamento com ele, em Cristo.",
+        "c": "Colossenses também fala de ressuscitados com ele."
       },
       "hint": "Compare sepultados e ressuscitados.",
       "learningObjective": "Relacionar o batismo em Paulo.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pecado"
-        },
-        {
-          "id": "b",
           "text": "considerem-se"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vivos para Deus"
+        },
+        {
+          "id": "c",
+          "text": "pecado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas vivos para Deus em Cristo Jesus",
       "feedbackCorrect": "\"Vivos para Deus\" sustenta a identidade nova em Cristo.",
       "feedbackWrong": {
-        "a": "Pecado é aquilo para o qual estamos mortos.",
-        "b": "É o verbo do chamado; o conteúdo da vida nova está em \"vivos para Deus\"."
+        "a": "É o verbo do chamado; o conteúdo da vida nova está em \"vivos para Deus\".",
+        "c": "Pecado é aquilo para o qual estamos mortos."
       },
       "hint": "Procure o contraste com mortos para o pecado.",
       "learningObjective": "Sustentar a vida para Deus.",
@@ -762,21 +762,21 @@
         },
         {
           "id": "c",
-          "text": "Substitui a necessidade da ressurreição"
+          "text": "Une à morte de Cristo para andar em vida nova"
         },
         {
           "id": "d",
-          "text": "Une à morte de Cristo para andar em vida nova"
+          "text": "Substitui a necessidade da ressurreição"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "andemos nós em novidade de vida",
       "feedbackCorrect": "Batismo une à morte e aponta à novidade de vida.",
       "feedbackWrong": {
         "a": "Paulo rejeita permanecer no pecado.",
         "b": "O texto fala de sepultados com ele.",
-        "c": "A ressurreição de Cristo é o modelo do andar."
+        "d": "A ressurreição de Cristo é o modelo do andar."
       },
       "hint": "Una batismo, morte e novidade de vida.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece pelo batismo; a promessa de viver com ele fecha."
       },
-      "hint": "Siga a ordem: batismo, cruz, vida.",
+      "hint": "Note como sepultados no batismo permanecem unidos a Cristo também na cruz e na vida.",
       "learningObjective": "Ver a união com Cristo na Escritura.",
       "evidence": [
         "Romanos 6:4",
@@ -837,35 +837,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Romanos 6:3, que termo nomeia o ato que une à morte de Cristo?",
-      "prompt": "Em Romanos 6:3, que termo nomeia o ato que une à morte de Cristo?",
-      "cue": "Em Romanos 6:3, que termo nomeia o ato que une à morte de Cristo?",
+      "question": "Em Romanos 6:3, que verbo Paulo usa na pergunta sobre o batismo?",
+      "prompt": "Em Romanos 6:3, que verbo Paulo usa na pergunta sobre o batismo?",
+      "cue": "Em Romanos 6:3, que verbo Paulo usa na pergunta sobre o batismo?",
       "verseRef": "Romanos 6:3",
       "passageText": "Ou, por acaso, vocês não sabem que todos nós que fomos batizados em Cristo Jesus fomos batizados em sua morte?",
-      "template": "Ou, por acaso, vocês não sabem que todos nós que fomos ___ em Cristo Jesus fomos batizados em sua morte?",
+      "template": "Ou, por acaso, vocês não ___ que todos nós que fomos batizados em Cristo Jesus fomos batizados em sua morte?",
       "options": [
         {
           "id": "a",
-          "text": "julgados"
+          "text": "sabem"
         },
         {
           "id": "b",
-          "text": "esquecidos"
+          "text": "veem"
         },
         {
           "id": "c",
-          "text": "batizados"
+          "text": "creem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fomos batizados em sua morte",
-      "feedbackCorrect": "O termo é batizados: união com a morte de Cristo.",
+      "feedbackCorrect": "A pergunta é se vocês não sabem.",
       "feedbackWrong": {
-        "a": "Não é juízo; é batismo.",
-        "b": "Não é esquecimento; é batismo."
+        "b": "Não é ver; o verbo é de conhecimento.",
+        "c": "Não é crer; o verbo é de conhecimento."
       },
-      "hint": "É o verbo que descreve a união.",
+      "hint": "Repare na pergunta que cita a morte de Jesus.",
       "learningObjective": "Lembrar o termo teológico da união.",
       "evidence": [
         "Romanos 6:3"

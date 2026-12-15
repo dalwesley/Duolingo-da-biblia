@@ -329,21 +329,21 @@
     {
       "difficulty": "caminhada",
       "type": "complete",
-      "question": "Em 1 Coríntios 6:12, todas as coisas me são lícitas, ___ nem todas me convêm.",
+      "question": "Em 1 Coríntios 6:12, complete o que nenhuma delas deve fazer com Paulo.",
       "verseRef": "1 Coríntios 6:12",
       "options": [
-        { "id": "a", "text": "mas" },
-        { "id": "b", "text": "logo" },
-        { "id": "c", "text": "pois" }
+        { "id": "a", "text": "domine" },
+        { "id": "b", "text": "salve" },
+        { "id": "c", "text": "julgue" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Todas as coisas me são lícitas, mas nem todas me convêm",
-      "feedbackCorrect": "O mas limita a liberdade: lícito não é o mesmo que conveniente.",
+      "feedbackCorrect": "Paulo não deixa que coisa alguma o domine.",
       "feedbackWrong": {
-        "b": "Não é logo; o contraste é mas.",
-        "c": "Pois não está aqui; a palavra é mas."
+        "b": "Salve não está neste versículo.",
+        "c": "Julgue não está neste versículo."
       },
-      "hint": "Procure a conjunção entre lícitas e convêm.",
+      "hint": "Note o que Paulo recusa no fim do versículo.",
       "learningObjective": "Notar o marcador que limita o lícito.",
       "evidence": ["1 Coríntios 6:12"]
     },
@@ -412,7 +412,7 @@
       "question": "Que leitura 1 Coríntios 6:12–20 sustenta sobre liberdade e corpo?",
       "verseRef": "1 Coríntios 6:18–20",
       "options": [
-        { "id": "a", "text": "Comprados e templo: fujam da impureza e glorifiquem a Deus" },
+        { "id": "a", "text": "Templo comprado: fujam e glorifiquem a Deus" },
         { "id": "b", "text": "Lícito autoriza qualquer uso do corpo" },
         { "id": "c", "text": "O pecado sexual é só externo, sem peso" },
         { "id": "d", "text": "O corpo não importa para a fé" }
@@ -445,7 +445,7 @@
       "feedbackWrong": {
         "default": "Siga: 1 Pe 1:18–19 → 1 Co 6:19 → Rm 12:1."
       },
-      "hint": "Comece pela compra; o culto do corpo fecha.",
+      "hint": "Note como a compra e o templo se encontram no culto do corpo.",
       "learningObjective": "Ver a compra como base do culto do corpo.",
       "evidence": ["1 Coríntios 6:20", "1 Pedro 1:18–19", "Romanos 12:1"]
     },

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o fim de 18:6."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare na lâmpada dentro da tenda.",
       "learningObjective": "Observar a imagem da lâmpada.",
       "evidence": [
         "Jó 18:6"
@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lâmpada"
+          "text": "tendas"
         },
         {
           "id": "b",
-          "text": "luz"
+          "text": "lâmpada"
         },
         {
           "id": "c",
-          "text": "tendas"
+          "text": "luz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a lâmpada dele se apagará",
       "feedbackCorrect": "A lâmpada se apaga.",
       "feedbackWrong": {
-        "b": "A luz se escurece; o que se apaga é a lâmpada.",
-        "c": "Tendas são o lugar, não o que se apaga."
+        "a": "Tendas são o lugar, não o que se apaga.",
+        "c": "A luz se escurece; o que se apaga é a lâmpada."
       },
       "hint": "Veja o sujeito do fim.",
       "learningObjective": "Identificar a lâmpada.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Se apagará"
+          "text": "Brilhará para sempre"
         },
         {
           "id": "b",
-          "text": "Brilhará para sempre"
+          "text": "Se apagará"
         },
         {
           "id": "c",
@@ -260,12 +260,12 @@
           "text": "Subirá aos céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a luz dos ímpios se apagará",
       "feedbackCorrect": "A luz dos ímpios se apaga.",
       "feedbackWrong": {
-        "b": "O texto diz que se apagará.",
+        "a": "O texto diz que se apagará.",
         "c": "Não há ouro neste versículo.",
         "d": "Não há subida aos céus."
       },
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "faísca"
-        },
-        {
-          "id": "b",
           "text": "lâmpada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "laço"
+        },
+        {
+          "id": "c",
+          "text": "faísca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a faísca do seu fogo",
       "feedbackCorrect": "A palavra é faísca.",
       "feedbackWrong": {
-        "b": "Lâmpada está em 18:6.",
-        "c": "Laço está em 18:9."
+        "a": "Lâmpada está em 18:6.",
+        "b": "Laço está em 18:9."
       },
       "hint": "Veja o sujeito do fim.",
       "learningObjective": "Lembrar o detalhe do fogo.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Retrato do ímpio"
+          "text": "Promessa de ouro"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Promessa de ouro"
+          "text": "Retrato do ímpio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a lâmpada dele se apagará",
       "feedbackCorrect": "A lâmpada apagada é o retrato.",
       "feedbackWrong": {
-        "b": "Não há louvor ao justo.",
-        "c": "Não há ouro."
+        "a": "Não há ouro.",
+        "b": "Não há louvor ao justo."
       },
       "hint": "Pense no alvo de Bildade.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "Compare 18:8 e 18:11."
       },
-      "hint": "Veja rede e terrores.",
+      "hint": "O laço pega o calcanhar e a corda está na terra.",
       "learningObjective": "Compreender o cerco.",
       "evidence": [
         "Jó 18:8–9"
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "rede"
         },
         {
           "id": "b",
-          "text": "pés"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "rede"
+          "text": "pés"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque é capturado",
       "feedbackCorrect": "Porque introduz a causa.",
       "feedbackWrong": {
-        "b": "Pés são o instrumento.",
-        "c": "Rede é a trama."
+        "a": "Rede é a trama.",
+        "c": "Pés são o instrumento."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Lembre o motivo da queda na armadilha.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Jó 18:8"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Fecha o retrato: da lâmpada apagada ao rei dos terrores"
+          "text": "Diz que o justo é o alvo certo"
         },
         {
           "id": "b",
-          "text": "Nega que a luz dos ímpios se apague"
+          "text": "Da lâmpada apagada ao rei dos terrores"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Diz que o justo é o alvo certo"
+          "text": "Nega que a luz dos ímpios se apague"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ao rei dos terrores",
       "feedbackCorrect": "Do apagar da luz ao rei dos terrores.",
       "feedbackWrong": {
-        "b": "18:5 afirma o apagar.",
+        "a": "O alvo é o ímpio, mal aplicado a Jó.",
         "c": "18:14 retira a confiança.",
-        "d": "O alvo é o ímpio, mal aplicado a Jó."
+        "d": "18:5 afirma o apagar."
       },
       "hint": "Una início e fim.",
       "learningObjective": "Relacionar lâmpada e terrores.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela luz."
       },
-      "hint": "Pense: luz → rede → terrores.",
+      "hint": "Siga a ruína e o pavor que essa ruína anuncia.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 18:5–6"
@@ -592,11 +592,11 @@
         },
         {
           "id": "b",
-          "text": "faísca"
+          "text": "lâmpada"
         },
         {
           "id": "c",
-          "text": "lâmpada"
+          "text": "faísca"
         }
       ],
       "correctOptionId": "a",
@@ -604,10 +604,10 @@
       "evidenceSpan": "Os terrores o assombrarão",
       "feedbackCorrect": "A palavra é terrores.",
       "feedbackWrong": {
-        "b": "Faísca está em 18:5.",
-        "c": "Lâmpada está em 18:6."
+        "b": "Lâmpada está em 18:6.",
+        "c": "Faísca está em 18:5."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Repare no que o persegue por todo lado.",
       "learningObjective": "Lembrar o assombro.",
       "evidence": [
         "Jó 18:11"
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lâmpada dos ímpios se apaga"
+          "text": "Templo sem altar"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Templo sem altar"
+          "text": "Lâmpada dos ímpios se apaga"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a luz dos ímpios se apagará",
       "feedbackCorrect": "Nos dois textos, a luz dos ímpios se apaga.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "b": "Não há lista de reis."
       },
       "hint": "Compare a lâmpada.",
       "learningObjective": "Relacionar Jó a Provérbios.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "rei dos terrores"
+          "text": "tenda"
         },
         {
           "id": "b",
@@ -720,18 +720,18 @@
         },
         {
           "id": "c",
-          "text": "tenda"
+          "text": "rei dos terrores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ao rei dos terrores",
       "feedbackCorrect": "O destino é o rei dos terrores.",
       "feedbackWrong": {
-        "b": "Confiança é o que se retira.",
-        "c": "Tenda é de onde se retira."
+        "a": "Tenda é de onde se retira.",
+        "b": "Confiança é o que se retira."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note quem recebe o ímpio nesse retrato.",
       "learningObjective": "Sustentar a leitura do fim.",
       "evidence": [
         "Jó 18:14"
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Bildade pinta o fim dos ímpios e erra o alvo em Jó"
-        },
-        {
-          "id": "b",
-          "text": "A lâmpada dos ímpios nunca se apaga"
-        },
-        {
-          "id": "c",
           "text": "Não há terror no fim do ímpio"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Jó é o modelo do ímpio fiel"
+        },
+        {
+          "id": "c",
+          "text": "Pinta o fim dos ímpios e erra Jó"
+        },
+        {
+          "id": "d",
+          "text": "A lâmpada dos ímpios nunca se apaga"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a luz dos ímpios se apagará",
       "feedbackCorrect": "O retrato existe; o alvo em Jó erra.",
       "feedbackWrong": {
-        "b": "18:5–6 diz que se apaga.",
-        "c": "18:11 e 18:14 falam de terrores.",
-        "d": "O texto descreve ímpios, não justifica o alvo."
+        "a": "18:11 e 18:14 falam de terrores.",
+        "b": "O texto descreve ímpios, não justifica o alvo.",
+        "d": "18:5–6 diz que se apaga."
       },
       "hint": "Una o retrato e o alvo.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Bildade."
       },
-      "hint": "Siga: Bildade → Provérbios → Mateus.",
+      "hint": "Siga o quadro severo e o aviso contra aplicá-lo às pressas.",
       "learningObjective": "Ver o fio do juízo.",
       "evidence": [
         "Jó 18:6",
@@ -844,26 +844,26 @@
       "options": [
         {
           "id": "a",
-          "text": "primogênito"
+          "text": "faísca"
         },
         {
           "id": "b",
-          "text": "lâmpada"
+          "text": "primogênito"
         },
         {
           "id": "c",
-          "text": "faísca"
+          "text": "lâmpada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O primogênito da morte",
       "feedbackCorrect": "O termo é primogênito.",
       "feedbackWrong": {
-        "b": "Lâmpada está em 18:6.",
-        "c": "Faísca está em 18:5."
+        "a": "Faísca está em 18:5.",
+        "c": "Lâmpada está em 18:6."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Note quem consome o corpo por partes.",
       "learningObjective": "Lembrar o termo teológico.",
       "evidence": [
         "Jó 18:13"
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não julgueis"
+          "text": "Conquista de terras"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Conquista de terras"
+          "text": "Não julgueis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a lâmpada dele se apagará",
       "feedbackCorrect": "O retrato precipitado pede cautela no juízo.",
       "feedbackWrong": {
-        "b": "Não há lista de leis.",
-        "c": "Não se fala de conquista."
+        "a": "Não se fala de conquista.",
+        "b": "Não há lista de leis."
       },
       "hint": "Compare juízo precipitado.",
       "learningObjective": "Ligar o retrato a Mateus.",

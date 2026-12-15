@@ -176,7 +176,7 @@
       "feedbackWrong": {
         "false": "O texto afirma o levantar."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o socorro que surge contra quem tomava os bens.",
       "learningObjective": "Observar os juízes.",
       "evidence": [
         "Juízes 2:16"
@@ -197,26 +197,26 @@
       "options": [
         {
           "id": "a",
-          "text": "baalins"
+          "text": "SENHOR"
         },
         {
           "id": "b",
-          "text": "SENHOR"
+          "text": "baalins"
         },
         {
           "id": "c",
           "text": "filhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "serviram aos baalins",
       "feedbackCorrect": "Baalins.",
       "feedbackWrong": {
-        "b": "SENHOR é quem vê.",
+        "a": "SENHOR é quem vê.",
         "c": "Filhos são o sujeito."
       },
-      "hint": "Veja o fim.",
+      "hint": "Note a quem o povo presta culto depois do mal.",
       "learningObjective": "Identificar baalins.",
       "evidence": [
         "Juízes 2:11"
@@ -237,29 +237,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não conhecia o Senhor"
-        },
-        {
-          "id": "b",
           "text": "Conhecia todas as obras"
         },
         {
+          "id": "b",
+          "text": "Não conhecia o Senhor"
+        },
+        {
           "id": "c",
-          "text": "Sepultou Josué em Siló"
+          "text": "Serviu só a Moisés"
         },
         {
           "id": "d",
-          "text": "Serviu só a Moisés"
+          "text": "Sepultou Josué em Siló"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não conhecia o Senhor",
       "feedbackCorrect": "Não conhecia.",
       "feedbackWrong": {
-        "b": "Não conhecia.",
-        "c": "Sepultura é outra.",
-        "d": "Não é Moisés."
+        "a": "Não conhecia.",
+        "c": "Não é Moisés.",
+        "d": "Sepultura é outra."
       },
       "hint": "Leia o não.",
       "learningObjective": "Reconhecer o esquecimento.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pelo povo."
       },
-      "hint": "A quem serviram?",
+      "hint": "Siga o mal praticado à vista de quem julga, rumo ao culto dos ídolos.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 2:11"
@@ -318,35 +318,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Juízes 2:16, complete: o Senhor levantou ___.",
-      "prompt": "Em Juízes 2:16, complete: o Senhor levantou ___.",
-      "cue": "Em Juízes 2:16, complete: o Senhor levantou ___.",
+      "question": "Em Juízes 2:16, complete: das mãos dos que os ___.",
+      "prompt": "Em Juízes 2:16, complete: das mãos dos que os ___.",
+      "cue": "Em Juízes 2:16, complete: das mãos dos que os ___.",
       "verseRef": "Juízes 2:16",
       "passageText": "Então o Senhor levantou juízes que os libertaram das mãos dos que os saqueavam.",
-      "template": "Então o Senhor levantou ___ que os libertaram das mãos dos que os saqueavam.",
+      "template": "Então o Senhor levantou juízes que os libertaram das mãos dos que os ___.",
       "options": [
         {
           "id": "a",
-          "text": "juízes"
+          "text": "governavam"
         },
         {
           "id": "b",
-          "text": "reis"
+          "text": "ensinavam"
         },
         {
           "id": "c",
-          "text": "baalins"
+          "text": "saqueavam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor levantou juízes que os libertaram",
-      "feedbackCorrect": "Juízes.",
+      "feedbackCorrect": "Saqueavam.",
       "feedbackWrong": {
-        "b": "Não são reis.",
-        "c": "Não são baalins."
+        "a": "O verso fala de quem roubava o povo.",
+        "b": "Não era ensino: eram inimigos que roubavam."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note a ação de quem tomava os bens do povo.",
       "learningObjective": "Lembrar juízes.",
       "evidence": [
         "Juízes 2:16"
@@ -379,11 +379,11 @@
         },
         {
           "id": "b",
-          "text": "Senhor ausente"
+          "text": "Povo sem aflição"
         },
         {
           "id": "c",
-          "text": "Povo sem aflição"
+          "text": "Senhor ausente"
         }
       ],
       "correctOptionId": "a",
@@ -391,10 +391,10 @@
       "evidenceSpan": "o Senhor estava com o juiz",
       "feedbackCorrect": "Presença no livramento.",
       "feedbackWrong": {
-        "b": "Há presença.",
-        "c": "Há aflição."
+        "b": "Há aflição.",
+        "c": "Há presença."
       },
-      "hint": "Quem estava com o juiz?",
+      "hint": "Note a companhia de quem é levantado para livrar.",
       "learningObjective": "Ligar presença e juízes.",
       "evidence": [
         "Juízes 2:18"
@@ -469,7 +469,7 @@
         "b": "Juízes são os enviados.",
         "c": "Deuses são o laço."
       },
-      "hint": "Olhe o início.",
+      "hint": "Repare na virada em que o povo deixa de ouvir.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Juízes 2:17"
@@ -490,29 +490,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonaram; por isso a ira os entregou"
-        },
-        {
-          "id": "b",
-          "text": "Serviram e foram abençoados"
-        },
-        {
-          "id": "c",
           "text": "Josué os entregou"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Sem causa sofreram"
+        },
+        {
+          "id": "c",
+          "text": "Serviram e foram abençoados"
+        },
+        {
+          "id": "d",
+          "text": "Ira acesa, povo entregue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Por isso, a ira do Senhor se acendeu",
       "feedbackCorrect": "Causa e ira.",
       "feedbackWrong": {
-        "b": "Há causa.",
-        "c": "Não é bênção.",
-        "d": "Não é Josué."
+        "a": "Não é bênção.",
+        "b": "Não é Josué.",
+        "c": "Há causa."
       },
       "hint": "Leia o Por isso.",
       "learningObjective": "Compreender a causa.",
@@ -581,24 +581,24 @@
       "options": [
         {
           "id": "a",
-          "text": "compadecia"
-        },
-        {
-          "id": "b",
           "text": "esquecia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "alegrava"
+        },
+        {
+          "id": "c",
+          "text": "compadecia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o Senhor se compadecia de seus gemidos",
       "feedbackCorrect": "Compadecia.",
       "feedbackWrong": {
-        "b": "Não é esquecia.",
-        "c": "Não é alegrava."
+        "a": "Não é esquecia.",
+        "b": "Não é alegrava."
       },
       "hint": "Veja o pois.",
       "learningObjective": "Lembrar o compadecimento.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus dá libertadores"
-        },
-        {
-          "id": "b",
           "text": "Povo sem juízes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ira sem fim"
+        },
+        {
+          "id": "c",
+          "text": "Deus dá libertadores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor levantou juízes que os libertaram",
       "feedbackCorrect": "Libertadores.",
       "feedbackWrong": {
-        "b": "Há juízes.",
-        "c": "Há livramento."
+        "a": "Há juízes.",
+        "b": "Há livramento."
       },
       "hint": "Compare o levantar.",
       "learningObjective": "Ligar a Neemias.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele se compadece e está com o juiz"
+          "text": "A memória da geração basta"
         },
         {
           "id": "b",
-          "text": "Os juízes substituem o Senhor"
-        },
-        {
-          "id": "c",
           "text": "Sem gemidos não há pecado"
         },
         {
+          "id": "c",
+          "text": "Ele se compadece e está com o juiz"
+        },
+        {
           "id": "d",
-          "text": "A memória da geração basta"
+          "text": "Os juízes substituem o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o Senhor se compadecia de seus gemidos",
       "feedbackCorrect": "Compadecimento.",
       "feedbackWrong": {
-        "b": "Há presença.",
-        "c": "Há pecado.",
-        "d": "Há esquecimento."
+        "a": "Há esquecimento.",
+        "b": "Há pecado.",
+        "d": "Há presença."
       },
       "hint": "Una gemidos e juízes.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,26 +836,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Baal"
         },
         {
           "id": "b",
-          "text": "baal"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "juiz"
+          "text": "Juiz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não conhecia o Senhor",
       "feedbackCorrect": "Senhor.",
       "feedbackWrong": {
-        "b": "Não é baal.",
-        "c": "Não é juiz."
+        "a": "Não é Baal.",
+        "c": "Não é Juiz."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note quem a geração nova deixou de conhecer.",
       "learningObjective": "Lembrar o Senhor.",
       "evidence": [
         "Juízes 2:10"
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não esquecer o Senhor"
+          "text": "Ignorar o Egito"
         },
         {
           "id": "b",
-          "text": "Servir aos baalins"
+          "text": "Não esquecer o Senhor"
         },
         {
           "id": "c",
-          "text": "Ignorar o Egito"
+          "text": "Servir aos baalins"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deixaram o Senhor, o Deus de seus pais",
       "feedbackCorrect": "Deixar o Senhor.",
       "feedbackWrong": {
-        "b": "Não é servir baalins como meta.",
-        "c": "Há memória do Egito."
+        "a": "Há memória do Egito.",
+        "c": "Não é servir baalins como meta."
       },
       "hint": "Compare o deixar.",
       "learningObjective": "Ligar a Deuteronômio.",

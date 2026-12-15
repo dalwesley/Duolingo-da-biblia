@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "tesouro oculto"
+          "text": "um homem"
         },
         {
           "id": "c",
-          "text": "um homem"
+          "text": "tesouro oculto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um tesouro oculto no campo",
       "feedbackCorrect": "O bem escondido no campo é o tesouro que o homem achou.",
       "feedbackWrong": {
         "a": "O campo é o lugar que ele compra depois.",
-        "c": "O homem é quem acha. O bem escondido é outro."
+        "b": "O homem é quem acha. O bem escondido é outro."
       },
       "hint": "Procure o bem que o texto diz estar escondido.",
       "learningObjective": "Identificar o que estava oculto no campo.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Vendem a rede cheia e compram um campo"
+          "text": "Guardam os ruins e devolvem os bons ao mar"
         },
         {
           "id": "b",
-          "text": "Separam os bons nos cestos e descartam os ruins"
-        },
-        {
-          "id": "c",
           "text": "Entregam todos os peixes aos anjos ali"
         },
         {
+          "id": "c",
+          "text": "Vendem a rede cheia e compram um campo"
+        },
+        {
           "id": "d",
-          "text": "Guardam os ruins e devolvem os bons ao mar"
+          "text": "Separam os bons nos cestos e descartam os ruins"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "escolhem os bons para os cestos e descartam os ruins",
       "feedbackCorrect": "Na praia, os bons vão para os cestos e os ruins são descartados.",
       "feedbackWrong": {
-        "a": "A venda do campo está na parábola do tesouro, não nesta cena da rede.",
-        "c": "Os anjos aparecem na explicação seguinte, não nesta escolha da praia.",
-        "d": "O texto guarda os bons nos cestos e descarta os ruins."
+        "a": "O texto guarda os bons nos cestos e descarta os ruins.",
+        "b": "Os anjos aparecem na explicação seguinte, não nesta escolha da praia.",
+        "c": "A venda do campo está na parábola do tesouro, não nesta cena da rede."
       },
       "hint": "Veja o destino dos bons e o dos ruins.",
       "learningObjective": "Observar a escolha dos peixes na praia.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "alegria"
-        },
-        {
-          "id": "b",
           "text": "tristeza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "medo"
+        },
+        {
+          "id": "c",
+          "text": "alegria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "transbordante de alegria",
       "feedbackCorrect": "Ele vai transbordante de alegria vender tudo e comprar o campo.",
       "feedbackWrong": {
-        "b": "O texto nomeia alegria, não tristeza, nesse momento.",
-        "c": "O sentimento escrito ali é outro. Ele vai vender com alegria."
+        "a": "O texto nomeia alegria, não tristeza, nesse momento.",
+        "b": "O sentimento escrito ali é outro. Ele vai vender com alegria."
       },
       "hint": "Veja o sentimento nomeado antes de ele ir.",
       "learningObjective": "Lembrar o ânimo de quem vende tudo pelo campo.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Imagem da rede"
+          "text": "Compra do campo"
         },
         {
           "id": "c",
-          "text": "Compra do campo"
+          "text": "Imagem da rede"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma rede lançada ao mar",
       "feedbackCorrect": "O versículo compara o reino a uma rede lançada ao mar.",
       "feedbackWrong": {
         "a": "A busca da pérola é a comparação anterior.",
-        "c": "A compra do campo está na parábola do tesouro."
+        "b": "A compra do campo está na parábola do tesouro."
       },
       "hint": "Veja com o que o reino é comparado aqui.",
       "learningObjective": "Ligar Mateus 13:47 à imagem da rede no mar.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "justos"
+          "text": "Assim"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "Assim"
+          "text": "justos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Assim será",
       "feedbackCorrect": "Assim abre a explicação e liga a rede ao que virá depois.",
       "feedbackWrong": {
-        "a": "Justos nomeiam um dos grupos, não o elo com a rede.",
-        "b": "Anjos são quem age no desfecho. A palavra que o anuncia vem antes."
+        "b": "Anjos são quem age no desfecho. A palavra que o anuncia vem antes.",
+        "c": "Justos nomeiam um dos grupos, não o elo com a rede."
       },
       "hint": "Procure o termo que abre o versículo e aplica a rede.",
       "learningObjective": "Reconhecer a palavra que aplica a parábola da rede.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Achar a pérola termina na venda de tudo"
+          "text": "Ele guarda a pérola e segue com todos os bens"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "Ele guarda a pérola e segue com todos os bens"
+          "text": "Achar a pérola termina na venda de tudo"
         },
         {
           "id": "d",
           "text": "Os anjos compram a pérola no lugar dele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vendeu tudo o que possuía e a comprou",
       "feedbackCorrect": "Depois do achado, ele vende tudo o que possui e compra a pérola.",
       "feedbackWrong": {
+        "a": "Ele não fica com os bens. Vende tudo o que possui.",
         "b": "A rede é outra parábola. Aqui ele compra a pérola.",
-        "c": "Ele não fica com os bens. Vende tudo o que possui.",
         "d": "Quem vende e compra é o negociante, não os anjos."
       },
       "hint": "Siga o que ele faz com os bens depois do achado.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece no campo, passe pela pérola e termine na escolha da rede."
       },
-      "hint": "A primeira imagem é o tesouro. A rede vem por último.",
+      "hint": "Vender tudo com alegria no campo se repete na pérola.",
       "learningObjective": "Compreender os três movimentos do tesouro à rede.",
       "evidence": [
         "Mateus 13:44",
@@ -594,20 +594,20 @@
         },
         {
           "id": "b",
-          "text": "vendeu"
+          "text": "guardou"
         },
         {
           "id": "c",
-          "text": "guardou"
+          "text": "vendeu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vendeu tudo o que possuía",
       "feedbackCorrect": "Ao achar a pérola, ele vendeu tudo o que possuía e a comprou.",
       "feedbackWrong": {
         "a": "Esconder o achado está na parábola do tesouro. Aqui ele vende.",
-        "c": "Ele não guarda os bens. O verbo é o da venda."
+        "b": "Ele não guarda os bens. O verbo é o da venda."
       },
       "hint": "O verbo vem logo depois do valor da pérola.",
       "learningObjective": "Identificar a ação que segue o achado da pérola.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "grande valor"
+          "text": "o que possuía"
         },
         {
           "id": "c",
-          "text": "o que possuía"
+          "text": "grande valor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma pérola de grande valor",
       "feedbackCorrect": "Grande valor é o que mede a pérola e explica a venda de tudo.",
       "feedbackWrong": {
         "a": "Comprar é a resposta dele. O peso da pérola está nas palavras anteriores.",
-        "c": "Isso nomeia os bens que ele tinha, não o peso da pérola."
+        "b": "Isso nomeia os bens que ele tinha, não o peso da pérola."
       },
       "hint": "Procure o que mede a pérola, não o que ele fez depois.",
       "learningObjective": "Localizar o trecho que sustenta o valor da pérola.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A alegria mostra que o reino vale mais que os bens"
-        },
-        {
-          "id": "b",
-          "text": "O texto ensina um golpe contra o dono do campo"
-        },
-        {
-          "id": "c",
           "text": "O reino se compra com um pagamento em moedas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Vender tudo é perda triste, sem alegria"
+        },
+        {
+          "id": "c",
+          "text": "A alegria mostra que o reino vale mais que os bens"
+        },
+        {
+          "id": "d",
+          "text": "O texto ensina um golpe contra o dono do campo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "transbordante de alegria, vai, vende tudo o que tem",
       "feedbackCorrect": "A alegria e a venda de tudo mostram um bem que vale mais que o resto.",
       "feedbackWrong": {
-        "b": "O foco é a alegria e o valor, não uma aula de fraude.",
-        "c": "A cena é imagem de valor. Não descreve um pagamento em moedas a Deus.",
-        "d": "O homem vai transbordante de alegria. A venda não é perda sem ânimo."
+        "a": "A cena é imagem de valor. Não descreve um pagamento em moedas a Deus.",
+        "b": "O homem vai transbordante de alegria. A venda não é perda sem ânimo.",
+        "d": "O foco é a alegria e o valor, não uma aula de fraude."
       },
       "hint": "Compare cada leitura com o ânimo e a venda no versículo.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o valor do reino.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Parta do valor, siga pela entrega alegre e termine na separação."
       },
-      "hint": "O achado vem primeiro. A separação é o desfecho.",
+      "hint": "O reino que vale mais que os bens motiva deixar tudo com alegria.",
       "learningObjective": "Encadear o valor do reino, a entrega alegre e a separação final.",
       "evidence": [
         "Mateus 13:44",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Choro e ranger de dentes"
+          "text": "Compra alegre do campo"
         },
         {
           "id": "b",
-          "text": "Negociante e a pérola"
+          "text": "Choro e ranger de dentes"
         },
         {
           "id": "c",
-          "text": "Compra alegre do campo"
+          "text": "Negociante e a pérola"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "choro e ranger de dentes",
       "feedbackCorrect": "Os dois textos fecham com choro e ranger de dentes.",
       "feedbackWrong": {
-        "b": "O negociante não aparece em Mateus 8:12.",
-        "c": "A compra do campo é outra parábola, não o elo com Mateus 8:12."
+        "a": "A compra do campo é outra parábola, não o elo com Mateus 8:12.",
+        "c": "O negociante não aparece em Mateus 8:12."
       },
       "hint": "Compare o desfecho que os dois textos anunciam.",
       "learningObjective": "Ligar o desfecho de Mateus 13:50 à mesma imagem em Mateus 8:12.",

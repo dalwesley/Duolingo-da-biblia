@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mando"
+          "text": "amigos"
         },
         {
           "id": "b",
-          "text": "Vocês"
+          "text": "mando"
         },
         {
           "id": "c",
-          "text": "amigos"
+          "text": "Vocês"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vocês são meus amigos",
       "feedbackCorrect": "Amigos é o nome que Jesus dá a quem faz o que ele manda.",
       "feedbackWrong": {
-        "a": "Mando é o verbo da condição, não o nome que ele lhes dá.",
-        "b": "Vocês é quem ouve; o nome da relação vem em seguida."
+        "b": "Mando é o verbo da condição, não o nome que ele lhes dá.",
+        "c": "Vocês é quem ouve; o nome da relação vem em seguida."
       },
       "hint": "Procure o nome da relação, não o verbo.",
       "learningObjective": "Identificar o nome que Jesus dá aos discípulos.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Falar de amor sem abrir mão de nada"
+          "text": "Receber de volta tudo o que se deu"
         },
         {
           "id": "b",
-          "text": "Receber de volta tudo o que se deu"
+          "text": "Dar a vida em favor dos amigos"
         },
         {
           "id": "c",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Dar a vida em favor dos amigos"
+          "text": "Falar de amor sem abrir mão de nada"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dar a própria vida pelos seus amigos",
       "feedbackCorrect": "O maior amor, no texto, é dar a vida em favor dos amigos.",
       "feedbackWrong": {
-        "a": "O texto não fala de discurso; fala de entregar a própria vida.",
-        "b": "Não há retorno aqui; o amor maior é dar a vida.",
-        "c": "A frase não passa a vez; ela define o amor como entrega."
+        "a": "Não há retorno aqui; o amor maior é dar a vida.",
+        "c": "A frase não passa a vez; ela define o amor como entrega.",
+        "d": "O texto não fala de discurso; fala de entregar a própria vida."
       },
       "hint": "Leia o que vem depois dos dois-pontos.",
       "learningObjective": "Observar como o texto define o maior amor.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pedido"
+          "text": "conselho"
         },
         {
           "id": "b",
-          "text": "mandamento"
+          "text": "pedido"
         },
         {
           "id": "c",
-          "text": "conselho"
+          "text": "mandamento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O meu mandamento é este",
       "feedbackCorrect": "Mandamento é o nome da ordem: que se amem como ele os amou.",
       "feedbackWrong": {
-        "a": "Pedido caberia na frase, mas Jesus chama isso de mandamento.",
-        "c": "Conselho caberia na frase, mas o texto diz mandamento."
+        "a": "Conselho caberia na frase, mas o texto diz mandamento.",
+        "b": "Pedido caberia na frase, mas Jesus chama isso de mandamento."
       },
       "hint": "Olhe a palavra logo depois de O meu.",
       "learningObjective": "Lembrar o nome que Jesus dá à sua ordem.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "senhor"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "senhor"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas eu os chamei de amigos",
       "feedbackCorrect": "\"Mas\" marca a troca: deixa o servo e chama de amigo.",
       "feedbackWrong": {
-        "a": "A palavra senhor aqui é o dono do servo, não a troca de título.",
-        "b": "Porque explica uma razão; a troca de título é a palavra mas."
+        "b": "A palavra senhor aqui é o dono do servo, não a troca de título.",
+        "c": "Porque explica uma razão; a troca de título é a palavra mas."
       },
       "hint": "Procure a palavra curta depois do ponto e vírgula.",
       "learningObjective": "Reconhecer a palavra que marca o contraste no versículo.",
@@ -494,15 +494,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Tomarem eles a iniciativa da escolha"
+          "text": "Continuarem servos, longe do Pai"
         },
         {
           "id": "b",
-          "text": "Calarem o que foi revelado do Pai"
+          "text": "Tomarem eles a iniciativa da escolha"
         },
         {
           "id": "c",
-          "text": "Continuarem servos, longe do Pai"
+          "text": "Calarem o que foi revelado do Pai"
         },
         {
           "id": "d",
@@ -514,9 +514,9 @@
       "evidenceSpan": "designei-vos para que vades e deis fruto",
       "feedbackCorrect": "Ele os designou para irem e darem fruto, e esse resultado fica.",
       "feedbackWrong": {
-        "a": "A iniciativa não é deles: foi Jesus quem escolheu e designou.",
-        "b": "Ele tornou conhecido o que ouviu; o fim não é esconder.",
-        "c": "O título de servo ficou para trás; o fim não é voltar a ele."
+        "a": "O título de servo ficou para trás; o fim não é voltar a ele.",
+        "b": "A iniciativa não é deles: foi Jesus quem escolheu e designou.",
+        "c": "Ele tornou conhecido o que ouviu; o fim não é esconder."
       },
       "hint": "Olhe o que vem depois de designou, nas frases de finalidade.",
       "learningObjective": "Relacionar a escolha de Jesus com o fim que ele declara.",
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar como Jesus amou"
+          "text": "Servir sem conhecer nada"
         },
         {
           "id": "b",
@@ -640,16 +640,16 @@
         },
         {
           "id": "c",
-          "text": "Servir sem conhecer nada"
+          "text": "Amar como Jesus amou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim como eu os amei",
       "feedbackCorrect": "Nos dois textos, Jesus manda amar do jeito que ele amou.",
       "feedbackWrong": {
-        "b": "Pedir ao Pai está em outro versículo; aqui a ponte é o amor.",
-        "c": "Esse par não fala de servo sem conhecimento; fala da ordem de amar."
+        "a": "Esse par não fala de servo sem conhecimento; fala da ordem de amar.",
+        "b": "Pedir ao Pai está em outro versículo; aqui a ponte é o amor."
       },
       "hint": "Compare a ordem que os dois textos deixam.",
       "learningObjective": "Relacionar o mandamento de João 15 ao de João 13.",
@@ -830,35 +830,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em João 15:16, o que os escolhidos devem dar ao ir?",
-      "prompt": "Em João 15:16, o que os escolhidos devem dar ao ir?",
-      "cue": "Em João 15:16, o que os escolhidos devem dar ao ir?",
+      "question": "Em João 15:16, que verbo marca o que ele fez ao escolhê-los?",
+      "prompt": "Em João 15:16, que verbo marca o que ele fez ao escolhê-los?",
+      "cue": "Em João 15:16, que verbo marca o que ele fez ao escolhê-los?",
       "verseRef": "João 15:16",
       "passageText": "Não fostes vós que me escolhestes, mas eu vos escolhi e designei-vos para que vades e deis fruto, e que o vosso fruto permaneça; para que tudo o que pedirdes ao Pai em meu nome, ele vo-lo conceda.",
-      "template": "Não fostes vós que me escolhestes, mas eu vos escolhi e designei-vos para que vades e deis ___, e que o vosso fruto permaneça; para que tudo o que pedirdes ao Pai em meu nome, ele vo-lo conceda.",
+      "template": "Não fostes vós que me escolhestes, mas eu vos escolhi e ___-vos para que vades e deis fruto, e que o vosso fruto permaneça; para que tudo o que pedirdes ao Pai em meu nome, ele vo-lo conceda.",
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "testei"
         },
         {
           "id": "b",
-          "text": "fruto"
+          "text": "designei"
         },
         {
           "id": "c",
-          "text": "testemunho"
+          "text": "repreendi"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "vades e deis fruto",
-      "feedbackCorrect": "Fruto é o que ele manda dar: a escolha dele produz resultado.",
+      "feedbackCorrect": "O verbo é designei: ele os escolheu e os pôs nessa missão.",
       "feedbackWrong": {
-        "a": "Glória caberia na frase, mas o que eles devem dar é fruto.",
-        "c": "Testemunho caberia depois de deis, mas o texto diz fruto."
+        "a": "Não é \"testei\". O versículo diz \"designei\": vades e deis fruto.",
+        "c": "Repreendi caberia na gramática, mas o texto usa outro verbo."
       },
-      "hint": "Está logo depois de deis.",
+      "hint": "Esse verbo fica na frase em que ele afirma a escolha.",
       "learningObjective": "Lembrar o termo que nomeia o resultado da escolha.",
       "evidence": [
         "João 15:16"
@@ -891,11 +891,11 @@
         },
         {
           "id": "b",
-          "text": "Fruto que não permanece"
+          "text": "Um rito sem entrega"
         },
         {
           "id": "c",
-          "text": "Um rito sem entrega"
+          "text": "Fruto que não permanece"
         }
       ],
       "correctOptionId": "a",
@@ -903,8 +903,8 @@
       "evidenceSpan": "dar a própria vida pelos seus amigos",
       "feedbackCorrect": "Os dois textos medem o amor por entregar a vida pelos outros.",
       "feedbackWrong": {
-        "b": "O fruto é outra frase; a ponte aqui é a vida dada por amor.",
-        "c": "Nenhum dos dois reduz o amor a rito; os dois falam de vida entregue."
+        "b": "Nenhum dos dois reduz o amor a rito; os dois falam de vida entregue.",
+        "c": "O fruto é outra frase; a ponte aqui é a vida dada por amor."
       },
       "hint": "Compare o verbo central de cada trecho.",
       "learningObjective": "Ligar o maior amor de João 15 à vida entregue em 1 João.",

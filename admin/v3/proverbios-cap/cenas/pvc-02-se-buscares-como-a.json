@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o Senhor"
-        },
-        {
-          "id": "b",
           "text": "da Sua boca"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "entendimento"
+        },
+        {
+          "id": "c",
+          "text": "o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor é quem concede a sabedoria",
       "feedbackCorrect": "Quem concede é o Senhor; da sua boca vêm conhecimento e entendimento.",
       "feedbackWrong": {
-        "b": "\"Da Sua boca\" diz de onde vem o conhecimento, não quem concede.",
-        "c": "O entendimento é o que provém; quem concede é o Senhor."
+        "a": "\"Da Sua boca\" diz de onde vem o conhecimento, não quem concede.",
+        "b": "O entendimento é o que provém; quem concede é o Senhor."
       },
       "hint": "Procure o sujeito no começo da frase.",
       "learningObjective": "Identificar o doador da sabedoria.",
@@ -249,15 +249,15 @@
         },
         {
           "id": "b",
-          "text": "Como quem lê só por curiosidade"
+          "text": "Como quem evita o entendimento"
         },
         {
           "id": "c",
-          "text": "Como quem espera sem procurar"
+          "text": "Como quem lê só por curiosidade"
         },
         {
           "id": "d",
-          "text": "Como quem evita o entendimento"
+          "text": "Como quem espera sem procurar"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "buscares como a prata",
       "feedbackCorrect": "A busca é comparada à prata e a tesouros ocultos.",
       "feedbackWrong": {
-        "b": "O texto exige busca intensa, não curiosidade leve.",
-        "c": "Há clamor e procura, não espera passiva.",
-        "d": "O alvo é a sabedoria, não evitá-la."
+        "b": "O alvo é a sabedoria, não evitá-la.",
+        "c": "O texto exige busca intensa, não curiosidade leve.",
+        "d": "Há clamor e procura, não espera passiva."
       },
       "hint": "Compare a busca a metais e tesouros.",
       "learningObjective": "Observar a intensidade da busca.",
@@ -340,11 +340,11 @@
         },
         {
           "id": "b",
-          "text": "areia"
+          "text": "palha"
         },
         {
           "id": "c",
-          "text": "palha"
+          "text": "areia"
         }
       ],
       "correctOptionId": "a",
@@ -352,8 +352,8 @@
       "evidenceSpan": "buscares como a prata",
       "feedbackCorrect": "A comparação é com a prata: busca valiosa e diligente.",
       "feedbackWrong": {
-        "b": "Não é areia; o texto fala de prata.",
-        "c": "Não é palha; é prata e tesouros."
+        "b": "Não é palha; é prata e tesouros.",
+        "c": "Não é areia; o texto fala de prata."
       },
       "hint": "Metal precioso no meio do versículo.",
       "learningObjective": "Lembrar a imagem da busca.",
@@ -384,24 +384,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria só humana"
-        },
-        {
-          "id": "b",
           "text": "Dom que o Senhor dá"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Tesouro sem doador"
+        },
+        {
+          "id": "c",
+          "text": "Sabedoria só humana"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor é quem concede a sabedoria",
       "feedbackCorrect": "O versículo liga a busca ao Dom: o Senhor concede.",
       "feedbackWrong": {
-        "a": "O texto aponta o Senhor, não só o esforço humano.",
-        "c": "Há doador explícito: o Senhor."
+        "b": "Há doador explícito: o Senhor.",
+        "c": "O texto aponta o Senhor, não só o esforço humano."
       },
       "hint": "Veja quem concede.",
       "learningObjective": "Ligar o versículo ao Dom da sabedoria.",
@@ -460,26 +460,26 @@
       "options": [
         {
           "id": "a",
-          "text": "temor"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "temor"
         },
         {
           "id": "c",
           "text": "Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, você compreenderá o temor do Senhor",
       "feedbackCorrect": "\"Então\" marca o resultado: depois da busca vem o entendimento.",
       "feedbackWrong": {
-        "a": "\"Temor\" é o que se compreende, não o marcador do resultado.",
+        "b": "\"Temor\" é o que se compreende, não o marcador do resultado.",
         "c": "\"Deus\" fecha o conhecimento; o marcador está no início."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Note o que anuncia o temor do Senhor.",
       "learningObjective": "Reconhecer o marcador de resultado.",
       "evidence": [
         "Provérbios 2:5"
@@ -500,29 +500,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Explica por que a busca encontra resposta: o Senhor concede"
-        },
-        {
-          "id": "b",
           "text": "Diz que a busca é inútil porque ninguém concede"
         },
         {
+          "id": "b",
+          "text": "Afirma que só o esforço humano basta"
+        },
+        {
           "id": "c",
-          "text": "Troca a prata por descanso sem procurar"
+          "text": "Explica por que a busca encontra resposta: o Senhor concede"
         },
         {
           "id": "d",
-          "text": "Afirma que só o esforço humano basta"
+          "text": "Troca a prata por descanso sem procurar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque o Senhor é quem concede a sabedoria",
       "feedbackCorrect": "\"Porque\" liga a concessão do Senhor ao fruto da busca.",
       "feedbackWrong": {
-        "b": "O texto afirma que o Senhor concede.",
-        "c": "A busca como prata continua exigida.",
-        "d": "O Senhor é a fonte; o esforço não basta sozinho."
+        "a": "O texto afirma que o Senhor concede.",
+        "b": "O Senhor é a fonte; o esforço não basta sozinho.",
+        "d": "A busca como prata continua exigida."
       },
       "hint": "Leia a palavra que abre 2:6.",
       "learningObjective": "Relacionar busca e concessão divina.",
@@ -569,7 +569,7 @@
       "feedbackWrong": {
         "default": "Comece pela busca; a guarda do mal vem por último."
       },
-      "hint": "A proteção fecha o trecho.",
+      "hint": "Note a busca como prata puxando o temor do Senhor.",
       "learningObjective": "Compreender o movimento busca–dom–guarda.",
       "evidence": [
         "Provérbios 2:4",
@@ -641,23 +641,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedir sabedoria a Deus"
+          "text": "Comprar sabedoria humana"
         },
         {
           "id": "b",
-          "text": "Comprar sabedoria humana"
+          "text": "Pedir sabedoria a Deus"
         },
         {
           "id": "c",
           "text": "Evitar todo entendimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor é quem concede a sabedoria",
       "feedbackCorrect": "Nos dois textos, a sabedoria vem de Deus a quem busca.",
       "feedbackWrong": {
-        "b": "Não há compra; há pedido e concessão.",
+        "a": "Não há compra; há pedido e concessão.",
         "c": "O alvo é receber sabedoria, não evitá-la."
       },
       "hint": "Compare a fonte da sabedoria.",
@@ -758,7 +758,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A busca diligente encontra a sabedoria que o Senhor concede"
+          "text": "Basta ouvir uma vez, sem buscar como tesouro"
         },
         {
           "id": "b",
@@ -766,20 +766,20 @@
         },
         {
           "id": "c",
-          "text": "Basta ouvir uma vez, sem buscar como tesouro"
+          "text": "A busca acha a sabedoria que o Senhor dá"
         },
         {
           "id": "d",
           "text": "A sabedoria informa, mas nunca protege"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque o Senhor é quem concede a sabedoria",
       "feedbackCorrect": "Busca como prata e concessão do Senhor andam juntos no texto.",
       "feedbackWrong": {
+        "a": "2:3–4 exige busca intensa.",
         "b": "2:6 aponta o Senhor como fonte.",
-        "c": "2:3–4 exige busca intensa.",
         "d": "2:11 fala de guarda."
       },
       "hint": "Una a imagem da prata à frase com \"Porque\".",
@@ -851,24 +851,24 @@
       "options": [
         {
           "id": "a",
-          "text": "espada"
+          "text": "muro"
         },
         {
           "id": "b",
-          "text": "escudo"
+          "text": "espada"
         },
         {
           "id": "c",
-          "text": "muro"
+          "text": "escudo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é um escudo para os que seguem com sinceridade",
       "feedbackCorrect": "\"Escudo\" carrega o sentido de proteção para quem segue com sinceridade.",
       "feedbackWrong": {
-        "a": "Não é espada; a imagem é escudo.",
-        "c": "Não é muro; o texto diz escudo."
+        "a": "Não é muro; o texto diz escudo.",
+        "b": "Não é espada; a imagem é escudo."
       },
       "hint": "Objeto de defesa no versículo.",
       "learningObjective": "Lembrar o termo da proteção.",
@@ -899,23 +899,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor e sabedoria"
+          "text": "Riqueza sem temor"
         },
         {
           "id": "b",
-          "text": "Riqueza sem temor"
+          "text": "Temor e sabedoria"
         },
         {
           "id": "c",
           "text": "Busca sem resultado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "temor do Senhor",
       "feedbackCorrect": "Nos dois textos, o temor do Senhor se liga à sabedoria.",
       "feedbackWrong": {
-        "b": "O eixo é temor e sabedoria, não riqueza.",
+        "a": "O eixo é temor e sabedoria, não riqueza.",
         "c": "Há resultado: compreender o temor."
       },
       "hint": "Compare o papel do temor do Senhor.",

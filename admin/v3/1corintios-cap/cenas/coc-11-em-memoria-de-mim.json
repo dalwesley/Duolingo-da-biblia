@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dado graças"
+          "text": "meu corpo"
         },
         {
           "id": "b",
-          "text": "em memória"
+          "text": "dado graças"
         },
         {
           "id": "c",
-          "text": "meu corpo"
+          "text": "em memória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "façam isto em memória de mim",
       "feedbackCorrect": "O gesto é em memória dele: lembrar a entrega do corpo.",
       "feedbackWrong": {
-        "a": "\"Dado graças\" é o que Jesus fez; o pedido é \"em memória\".",
-        "c": "\"Meu corpo\" explica o pão; o pedido é fazê-lo em memória."
+        "a": "\"Meu corpo\" explica o pão; o pedido é fazê-lo em memória.",
+        "b": "\"Dado graças\" é o que Jesus fez; o pedido é \"em memória\"."
       },
       "hint": "Procure o fim da fala de Jesus.",
       "learningObjective": "Identificar o pedido de memória.",
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A vitória política de Israel"
-        },
-        {
-          "id": "b",
           "text": "A morte do Senhor, até que Ele venha"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O fim imediato de toda tentação"
+        },
+        {
+          "id": "c",
+          "text": "A vitória política de Israel"
         },
         {
           "id": "d",
           "text": "A riqueza da igreja em Corinto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "anunciam a morte do Senhor, até que Ele venha",
       "feedbackCorrect": "A ceia anuncia a morte do Senhor e aponta para a vinda dele.",
       "feedbackWrong": {
-        "a": "Não há vitória política no versículo.",
-        "c": "O horizonte é \"até que Ele venha\", não o fim imediato da tentação.",
+        "b": "O horizonte é \"até que Ele venha\", não o fim imediato da tentação.",
+        "c": "Não há vitória política no versículo.",
         "d": "O anúncio é a morte do Senhor, não a riqueza local."
       },
       "hint": "Leia o verbo \"anunciam\" e o objeto.",
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Examine-se"
+          "text": "Esconda-se"
         },
         {
           "id": "b",
-          "text": "esconda"
+          "text": "Examine-se"
         },
         {
           "id": "c",
-          "text": "desculpe"
+          "text": "Desculpe-se"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Examine-se, pois, o homem a si mesmo",
       "feedbackCorrect": "Antes do pão e do cálice, examine-se a si mesmo.",
       "feedbackWrong": {
-        "b": "Não é esconder; é examinar-se.",
-        "c": "O verbo do texto é examinar-se, não só pedir desculpas."
+        "a": "Não é \"Esconda-se\". O versículo diz \"Examine-se\": Examine-se, pois, o homem a si mesmo.",
+        "c": "Não é \"Desculpe-se\". O versículo diz \"Examine-se\": Examine-se, pois, o homem a si mesmo."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "Pão e cálice aparecem no resto da frase.",
       "learningObjective": "Lembrar o exame de si antes da ceia.",
       "evidence": [
         "1 Coríntios 11:28"
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Nova aliança no sangue"
+          "text": "Só memória humana"
         },
         {
           "id": "c",
-          "text": "Só memória humana"
+          "text": "Nova aliança no sangue"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
       "feedbackCorrect": "Jesus liga o cálice à nova aliança no seu sangue.",
       "feedbackWrong": {
         "a": "O texto define o cálice como nova aliança.",
-        "c": "Há memória, mas selada na aliança do sangue."
+        "b": "Há memória, mas selada na aliança do sangue."
       },
       "hint": "Veja como Jesus nomeia o cálice.",
       "learningObjective": "Ligar o cálice à nova aliança.",
@@ -462,22 +462,22 @@
         },
         {
           "id": "b",
-          "text": "Portanto"
+          "text": "sangue"
         },
         {
           "id": "c",
-          "text": "sangue"
+          "text": "Portanto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Portanto, todo aquele que comer o pão",
       "feedbackCorrect": "\"Portanto\" amarra o anúncio da morte à responsabilidade na mesa.",
       "feedbackWrong": {
         "a": "\"Indigna\" descreve o modo; a ligação é \"Portanto\".",
-        "c": "\"Sangue\" é parte da responsabilidade, não o conector."
+        "b": "\"Sangue\" é parte da responsabilidade, não o conector."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note o elo entre o aviso e o anúncio da morte.",
       "learningObjective": "Reconhecer o marcador de resultado.",
       "evidence": [
         "1 Coríntios 11:27"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só líderes precisam discernir o corpo"
+          "text": "O anúncio dispensa qualquer exame pessoal"
         },
         {
           "id": "b",
-          "text": "O anúncio dispensa qualquer exame pessoal"
+          "text": "Anunciar a morte pede exame e discernir"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Quem anuncia a morte deve examinar-se e discernir o corpo"
+          "text": "Só líderes precisam discernir o corpo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Examine-se, pois, o homem a si mesmo",
       "feedbackCorrect": "Anunciar a morte do Senhor pede exame de si e discernimento do corpo.",
       "feedbackWrong": {
-        "a": "O aviso é a \"todo aquele\" e \"o homem\".",
-        "b": "11:28 manda examinar-se antes de comer.",
-        "c": "Quem come indignamente come juízo para si."
+        "a": "11:28 manda examinar-se antes de comer.",
+        "c": "Quem come indignamente come juízo para si.",
+        "d": "O aviso é a \"todo aquele\" e \"o homem\"."
       },
       "hint": "Ligue anúncio, exame e juízo.",
       "learningObjective": "Relacionar anúncio e exame de si.",
@@ -609,7 +609,7 @@
         "a": "O marcador causal no texto é \"Pois\".",
         "c": "Não há \"Depois\" abrindo a explicação."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "A indignidade e o corpo do Senhor estão na frase.",
       "learningObjective": "Notar o marcador de causa do juízo.",
       "evidence": [
         "1 Coríntios 11:29"
@@ -715,24 +715,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não discernindo"
+          "text": "para si"
         },
         {
           "id": "b",
-          "text": "maneira indigna"
+          "text": "não discernindo"
         },
         {
           "id": "c",
-          "text": "para si"
+          "text": "maneira indigna"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não discernindo o corpo do Senhor",
       "feedbackCorrect": "O juízo vem de não discernir o corpo do Senhor.",
       "feedbackWrong": {
-        "b": "\"Maneira indigna\" descreve o modo; a falha nomeada é não discernir.",
-        "c": "\"Para si\" diz a quem cai o juízo, não a falha."
+        "a": "\"Para si\" diz a quem cai o juízo, não a falha.",
+        "c": "\"Maneira indigna\" descreve o modo; a falha nomeada é não discernir."
       },
       "hint": "Procure o gerúndio no fim do versículo.",
       "learningObjective": "Sustentar que o juízo liga-se a não discernir.",
@@ -755,29 +755,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Anuncia a morte do Senhor e pede exame de si"
-        },
-        {
-          "id": "b",
-          "text": "Paulo inventou a ceia sem o Senhor"
-        },
-        {
-          "id": "c",
           "text": "Participação automática é sempre segura"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "É só refeição social sem anúncio"
+        },
+        {
+          "id": "c",
+          "text": "Paulo inventou a ceia sem o Senhor"
+        },
+        {
+          "id": "d",
+          "text": "Anuncia a morte do Senhor e pede exame de si"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "anunciam a morte do Senhor, até que Ele venha",
       "feedbackCorrect": "Recebida do Senhor, a ceia anuncia a cruz e exige examinar-se.",
       "feedbackWrong": {
-        "b": "11:23: recebi do Senhor o que também lhes entreguei.",
-        "c": "11:27–29 avisam sobre responsabilidade e juízo.",
-        "d": "11:26 fala em anunciar a morte do Senhor."
+        "a": "11:27–29 avisam sobre responsabilidade e juízo.",
+        "b": "11:26 fala em anunciar a morte do Senhor.",
+        "c": "11:23: recebi do Senhor o que também lhes entreguei."
       },
       "hint": "Compare cada opção com 11:23, 26 e 28.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -847,24 +847,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fraca"
+          "text": "nova"
         },
         {
           "id": "b",
-          "text": "antiga"
+          "text": "fraca"
         },
         {
           "id": "c",
-          "text": "nova"
+          "text": "antiga"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a nova aliança no meu sangue",
       "feedbackCorrect": "O cálice é a nova aliança no sangue de Cristo.",
       "feedbackWrong": {
-        "a": "Não há \"fraca\"; há \"nova\".",
-        "b": "O texto diz nova aliança, não antiga."
+        "b": "Não há \"fraca\"; há \"nova\".",
+        "c": "O texto diz nova aliança, não antiga."
       },
       "hint": "É o adjetivo diante de \"aliança\".",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -895,24 +895,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Nova aliança em Cristo"
+          "text": "Sangue sem promessa"
         },
         {
           "id": "b",
-          "text": "Aliança sem mediador"
+          "text": "Nova aliança em Cristo"
         },
         {
           "id": "c",
-          "text": "Sangue sem promessa"
+          "text": "Aliança sem mediador"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a nova aliança no meu sangue",
       "feedbackCorrect": "O cálice anuncia o que Hebreus explica: Cristo mediador da nova aliança.",
       "feedbackWrong": {
-        "b": "Hebreus fala de mediador; o cálice aponta para o sangue dele.",
-        "c": "Há aliança e sangue nos dois textos."
+        "a": "Há aliança e sangue nos dois textos.",
+        "c": "Hebreus fala de mediador; o cálice aponta para o sangue dele."
       },
       "hint": "Compare \"nova aliança\" nos dois trechos.",
       "learningObjective": "Ligar o cálice ao mediador da nova aliança.",

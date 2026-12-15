@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus Cristo"
+          "text": "nada"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "nada"
+          "text": "Jesus Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "senão de Jesus Cristo, e este crucificado",
       "feedbackCorrect": "Ele decidiu não saber senão de Jesus Cristo, e este crucificado.",
       "feedbackWrong": {
-        "b": "Vocês é o público; o conteúdo da decisão é Jesus Cristo.",
-        "c": "Nada é o que ele evita saber além de Cristo."
+        "a": "Nada é o que ele evita saber além de Cristo.",
+        "b": "Vocês é o público; o conteúdo da decisão é Jesus Cristo."
       },
       "hint": "Veja o nome depois de senão de.",
       "learningObjective": "Identificar de quem Paulo decidiu saber entre eles.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Dos poderosos deste século"
+          "text": "De retórica e sabedoria humana"
         },
         {
           "id": "b",
-          "text": "De Jesus Cristo, e este crucificado"
-        },
-        {
-          "id": "c",
           "text": "De sinais pedidos pelos judeus"
         },
         {
+          "id": "c",
+          "text": "De Jesus Cristo, e este crucificado"
+        },
+        {
           "id": "d",
-          "text": "De retórica e sabedoria humana"
+          "text": "Dos poderosos deste século"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "senão de Jesus Cristo, e este crucificado",
       "feedbackCorrect": "A decisão dele é saber só de Jesus Cristo crucificado.",
       "feedbackWrong": {
-        "a": "Os poderosos aparecem depois, como quem não conheceu a sabedoria.",
-        "c": "Sinais não estão neste versículo.",
-        "d": "Isso é o que ele evita, não o conteúdo escolhido."
+        "a": "Isso é o que ele evita, não o conteúdo escolhido.",
+        "b": "Sinais não estão neste versículo.",
+        "d": "Os poderosos aparecem depois, como quem não conheceu a sabedoria."
       },
       "hint": "Leia o que vem depois de senão.",
       "learningObjective": "Reconhecer o conteúdo deliberado da mensagem de Paulo.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Só Cristo crucificado"
+          "text": "Sabedoria deste século"
         },
         {
           "id": "c",
-          "text": "Sabedoria deste século"
+          "text": "Só Cristo crucificado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "senão de Jesus Cristo, e este crucificado",
       "feedbackCorrect": "No meio da fraqueza, o conteúdo da mensagem é só Cristo crucificado.",
       "feedbackWrong": {
         "a": "Ostentação é o que ele evita no versículo 1.",
-        "c": "A sabedoria deste século é rejeitada depois no texto."
+        "b": "A sabedoria deste século é rejeitada depois no texto."
       },
       "hint": "Veja o único conteúdo que ele decidiu saber.",
       "learningObjective": "Ligar o contexto da chegada frágil ao foco em Cristo crucificado.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "A fé depende de ostentação de linguagem"
+          "text": "O Espírito só confirma a sabedoria deste século"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "O Espírito só confirma a sabedoria deste século"
+          "text": "A fé depende de ostentação de linguagem"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Para que a sua fé não se sustentasse na sabedoria humana, mas no poder de Deus",
       "feedbackCorrect": "A forma da pregação existe para que a fé se apoie no poder de Deus.",
       "feedbackWrong": {
-        "b": "Ostentação é negada desde o versículo 1.",
+        "b": "A demonstração é do Espírito e de poder, não da sabedoria do século.",
         "c": "O texto evita palavras persuasivas de sabedoria humana.",
-        "d": "A demonstração é do Espírito e de poder, não da sabedoria do século."
+        "d": "Ostentação é negada desde o versículo 1."
       },
       "hint": "Una o v.4 ao Para que do v.5.",
       "learningObjective": "Relacionar o modo de pregar ao fundamento da fé.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Para"
-        },
-        {
-          "id": "b",
           "text": "Quando"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Como"
+        },
+        {
+          "id": "c",
+          "text": "Para"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Para que a sua fé não se sustentasse na sabedoria humana",
       "feedbackCorrect": "Para que introduz o propósito da pregação sem persuasão humana.",
       "feedbackWrong": {
-        "b": "Quando não está no texto; o propósito começa com Para.",
-        "c": "Como não abre o versículo; a marca é Para."
+        "a": "Quando não está no texto; o propósito começa com Para.",
+        "b": "Como não abre o versículo; a marca é Para."
       },
       "hint": "Veja as duas primeiras palavras do versículo.",
       "learningObjective": "Lembrar a palavra que carrega o propósito da fé no poder.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Poder de Deus, não nosso"
+          "text": "Sabedoria deste século"
         },
         {
           "id": "b",
-          "text": "Ostentação de linguagem"
+          "text": "Poder de Deus, não nosso"
         },
         {
           "id": "c",
-          "text": "Sabedoria deste século"
+          "text": "Ostentação de linguagem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas no poder de Deus",
       "feedbackCorrect": "Nos dois textos, a excelência do poder fica com Deus, não com o pregador.",
       "feedbackWrong": {
-        "b": "Ostentação é o que Paulo evita.",
-        "c": "A sabedoria deste século é rejeitada, não a ponte."
+        "a": "A sabedoria deste século é rejeitada, não a ponte.",
+        "c": "Ostentação é o que Paulo evita."
       },
       "hint": "Compare a quem pertence o poder.",
       "learningObjective": "Ligar a fé no poder de Deus ao tesouro em vasos de barro.",
@@ -751,11 +751,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A persuasão humana é o verdadeiro fundamento da fé"
+          "text": "A fé cristã se firmou no poder de Deus, não na retórica"
         },
         {
           "id": "b",
-          "text": "Ostentação de linguagem prova o chamado"
+          "text": "A persuasão humana é o verdadeiro fundamento da fé"
         },
         {
           "id": "c",
@@ -763,17 +763,17 @@
         },
         {
           "id": "d",
-          "text": "A fé cristã se firmou no poder de Deus, não na retórica"
+          "text": "Ostentação de linguagem prova o chamado"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas no poder de Deus",
       "feedbackCorrect": "A demonstração do Espírito e de poder existe para firmar a fé em Deus.",
       "feedbackWrong": {
-        "a": "O texto rejeita a sabedoria humana como base da fé.",
-        "b": "Ostentação é negada no começo do trecho.",
-        "c": "Ele aponta a demonstração do Espírito, não a esconde."
+        "b": "O texto rejeita a sabedoria humana como base da fé.",
+        "c": "Ele aponta a demonstração do Espírito, não a esconde.",
+        "d": "Ostentação é negada no começo do trecho."
       },
       "hint": "Veja onde a fé deve se sustentar.",
       "learningObjective": "Escolher a interpretação alinhada ao fundamento da fé.",
@@ -889,23 +889,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fraqueza sem qualquer poder"
+          "text": "Evangelho como poder de Deus"
         },
         {
           "id": "b",
-          "text": "Evangelho como poder de Deus"
+          "text": "Fraqueza sem qualquer poder"
         },
         {
           "id": "c",
           "text": "Persuasão da sabedoria humana"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas no poder de Deus",
       "feedbackCorrect": "Nos dois textos, a fé e a salvação se ligam ao poder de Deus no evangelho.",
       "feedbackWrong": {
-        "a": "Há poder, mas de Deus, não ausência de poder.",
+        "b": "Há poder, mas de Deus, não ausência de poder.",
         "c": "A persuasão humana é exatamente o que se evita."
       },
       "hint": "Compare a palavra poder nos dois textos.",

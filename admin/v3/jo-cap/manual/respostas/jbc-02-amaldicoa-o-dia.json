@@ -270,7 +270,7 @@
    "question": "Qual relação Jó 3:4 mostra no desejo de Jó?",
    "verseRef": "Jó 3:4",
    "options": [
-    { "id": "a", "text": "Quer trevas para que Deus não se lembre do dia" },
+    { "id": "a", "text": "Trevas para Deus não lembrar o dia" },
     { "id": "b", "text": "Quer luz para celebrar o nascimento" },
     { "id": "c", "text": "Pede que os amigos falem primeiro" },
     { "id": "d", "text": "Afirma que o dia já foi esquecido" }
@@ -393,7 +393,7 @@
    "question": "Qual leitura o trecho sustenta melhor?",
    "verseRef": "Jó 3:3–12",
    "options": [
-    { "id": "a", "text": "A fé pode gemer com palavras duras sem esconder a dor" },
+    { "id": "a", "text": "A fé pode gemer sem esconder a dor" },
     { "id": "b", "text": "Jó prova que abandonou Deus de vez" },
     { "id": "c", "text": "O lamento é só teatro para os amigos" },
     { "id": "d", "text": "Perguntar \"por que\" é sempre pecado" }
@@ -433,21 +433,21 @@
   {
    "difficulty": "profundezas",
    "type": "complete",
-   "question": "Em Jó 3:8, que palavra nomeia o grito que se levanta no lamento?",
+   "question": "Em Jó 3:8, que palavra nomeia o que esses homens amaldiçoam?",
    "verseRef": "Jó 3:8",
    "options": [
-    { "id": "a", "text": "lamento" },
-    { "id": "b", "text": "júbilo" },
-    { "id": "c", "text": "colheita" }
+    { "id": "a", "text": "dia" },
+    { "id": "b", "text": "mar" },
+    { "id": "c", "text": "rei" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "prontos para levantar o seu lamento",
-   "feedbackCorrect": "O termo que carrega o sentido é lamento.",
+   "feedbackCorrect": "O alvo da maldição nesse verso é o dia.",
    "feedbackWrong": {
-    "b": "Júbilo é o que ele quer banir da noite.",
-    "c": "Não há colheita neste versículo."
+    "b": "O verso fala dos que amaldiçoam o tempo.",
+    "c": "Ninguém amaldiçoa o rei aqui."
    },
-   "hint": "Última palavra do versículo.",
+   "hint": "Repare no alvo, antes do grito final.",
    "learningObjective": "Lembrar o termo do grito.",
    "evidence": ["Jó 3:8"]
   },

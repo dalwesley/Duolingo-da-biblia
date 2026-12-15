@@ -199,11 +199,11 @@
         },
         {
           "id": "b",
-          "text": "quinto mês"
+          "text": "diante de mim"
         },
         {
           "id": "c",
-          "text": "diante de mim"
+          "text": "quinto mês"
         }
       ],
       "correctOptionId": "a",
@@ -211,8 +211,8 @@
       "evidenceSpan": "alguns dos anciãos de Israel vieram consultar o Senhor",
       "feedbackCorrect": "Quem vem consultar são os anciãos de Israel.",
       "feedbackWrong": {
-        "b": "Indica a data, não quem consulta.",
-        "c": "Indica onde se assentaram, não quem veio."
+        "b": "Indica onde se assentaram, não quem veio.",
+        "c": "Indica a data, não quem consulta."
       },
       "hint": "Procure o sujeito que veio consultar.",
       "learningObjective": "Identificar quem busca a consulta.",
@@ -239,15 +239,15 @@
         },
         {
           "id": "b",
-          "text": "Para substituir os estatutos e juízos"
+          "text": "Para marcar só o calendário das nações"
         },
         {
           "id": "c",
-          "text": "Para que consultassem os ídolos do Egito"
+          "text": "Para substituir os estatutos e juízos"
         },
         {
           "id": "d",
-          "text": "Para marcar só o calendário das nações"
+          "text": "Para que consultassem os ídolos do Egito"
         }
       ],
       "correctOptionId": "a",
@@ -255,9 +255,9 @@
       "evidenceSpan": "para que fossem um sinal entre mim e eles",
       "feedbackCorrect": "Os sábados são sinal entre o Senhor e o povo.",
       "feedbackWrong": {
-        "b": "Os estatutos também foram dados; o sábado não os substitui.",
-        "c": "O texto liga o sábado ao Senhor que santifica, não aos ídolos.",
-        "d": "O sinal é entre o Senhor e eles, não só calendário."
+        "b": "O sinal é entre o Senhor e eles, não só calendário.",
+        "c": "Os estatutos também foram dados; o sábado não os substitui.",
+        "d": "O texto liga o sábado ao Senhor que santifica, não aos ídolos."
       },
       "hint": "Leia a finalidade depois de \"lhes dei os meus sábados\".",
       "learningObjective": "Reconhecer o propósito dos sábados.",
@@ -303,7 +303,7 @@
       "feedbackWrong": {
         "default": "Comece pela saída do Egito; os estatutos vêm depois."
       },
-      "hint": "Siga o caminho: Egito, deserto, lei.",
+      "hint": "Pense no caminho do Êxodo até o Sinai.",
       "learningObjective": "Reconhecer a sequência após o êxodo.",
       "evidence": [
         "Ezequiel 20:10",
@@ -326,26 +326,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sinal"
+          "text": "castigo"
         },
         {
           "id": "b",
-          "text": "castigo"
+          "text": "sinal"
         },
         {
           "id": "c",
           "text": "mercado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que fossem um sinal entre mim e eles",
       "feedbackCorrect": "A palavra do texto é sinal.",
       "feedbackWrong": {
-        "b": "Não é castigo: é sinal.",
+        "a": "Não é castigo: é sinal.",
         "c": "Não é mercado: é sinal."
       },
-      "hint": "Veja o substantivo depois de \"fossem um\".",
+      "hint": "Repare no que os sábados são entre o Senhor e o povo.",
       "learningObjective": "Lembrar a palavra-chave do sábado.",
       "evidence": [
         "Ezequiel 20:12"
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Sábados no deserto"
+          "text": "Leite e mel"
         },
         {
           "id": "c",
-          "text": "Leite e mel"
+          "text": "Sábados no deserto"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "não me consultareis",
       "feedbackCorrect": "O versículo é a recusa que o contexto destaca.",
       "feedbackWrong": {
-        "b": "Os sábados vêm no fim do trecho.",
-        "c": "A terra de leite e mel está na promessa, não neste elo."
+        "b": "A terra de leite e mel está na promessa, não neste elo.",
+        "c": "Os sábados vêm no fim do trecho."
       },
       "hint": "Compare a resposta do Senhor com o tema da cena.",
       "learningObjective": "Ligar a recusa ao contexto da consulta.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O nome e o sinal mostram quem é o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "O nome foi abandonado e o sábado apagado"
-        },
-        {
-          "id": "c",
           "text": "Os ídolos do Egito substituem o sinal"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O nome e o sinal mostram quem é o Senhor"
+        },
+        {
+          "id": "c",
           "text": "A consulta dos anciãos cancela o êxodo"
+        },
+        {
+          "id": "d",
+          "text": "O nome foi abandonado e o sábado apagado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Agi por amor do meu nome para que não fosse profanado",
       "feedbackCorrect": "Age pelo nome e dá o sábado para saberem que ele santifica.",
       "feedbackWrong": {
-        "b": "O texto afirma ação pelo nome e dá o sábado.",
-        "c": "Os ídolos são o problema; o sinal aponta ao Senhor.",
-        "d": "A consulta é recusada; o êxodo é lembrado."
+        "a": "Os ídolos são o problema; o sinal aponta ao Senhor.",
+        "c": "A consulta é recusada; o êxodo é lembrado.",
+        "d": "O texto afirma ação pelo nome e dá o sábado."
       },
       "hint": "Una a defesa do nome ao propósito do sábado.",
       "learningObjective": "Relacionar nome do Senhor e sinal do sábado.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece pela consulta; feche nos sábados."
       },
-      "hint": "Pense em chegada, memória e sinal.",
+      "hint": "Note a visita que é barrada e o que a lembrança antiga deixa como marca.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": [
         "Ezequiel 20:1",
@@ -581,23 +581,23 @@
       "options": [
         {
           "id": "a",
-          "text": "estatutos"
+          "text": "ídolos"
         },
         {
           "id": "b",
-          "text": "ídolos"
+          "text": "estatutos"
         },
         {
           "id": "c",
           "text": "exércitos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E eu lhes dei os meus estatutos",
       "feedbackCorrect": "O dom no deserto inclui os estatutos.",
       "feedbackWrong": {
-        "b": "Os ídolos são o que não deveriam guardar.",
+        "a": "Os ídolos são o que não deveriam guardar.",
         "c": "O texto fala de estatutos, não de exércitos."
       },
       "hint": "Veja o que ele deu antes dos juízos.",
@@ -628,24 +628,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sábado como sinal"
-        },
-        {
-          "id": "b",
           "text": "Consulta dos anciãos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ídolos do Egito"
+        },
+        {
+          "id": "c",
+          "text": "Sábado como sinal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Também lhes dei os meus sábados, para que fossem um sinal",
       "feedbackCorrect": "Nos dois, o sábado marca a relação com o Senhor.",
       "feedbackWrong": {
-        "b": "A consulta é própria de Ezequiel 20.",
-        "c": "Os ídolos não são o elo com o mandamento do sábado."
+        "a": "A consulta é própria de Ezequiel 20.",
+        "b": "Os ídolos não são o elo com o mandamento do sábado."
       },
       "hint": "Compare o papel do sábado.",
       "learningObjective": "Relacionar o sábado de Ezequiel ao de Êxodo.",
@@ -703,24 +703,24 @@
       "options": [
         {
           "id": "a",
-          "text": "que os santifica"
-        },
-        {
-          "id": "b",
           "text": "meus sábados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "entre mim"
+        },
+        {
+          "id": "c",
+          "text": "que os santifica"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu sou o SENHOR que os santifica",
       "feedbackCorrect": "O saber apontado é que o Senhor os santifica.",
       "feedbackWrong": {
-        "b": "Nomeia o dom, não o conteúdo do saber.",
-        "c": "Localiza a relação, não o que devem saber."
+        "a": "Nomeia o dom, não o conteúdo do saber.",
+        "b": "Localiza a relação, não o que devem saber."
       },
       "hint": "Procure o que vem depois de \"soubessem que eu sou\".",
       "learningObjective": "Tocar o conteúdo do sinal.",
@@ -743,7 +743,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus recusa consulta vazia e lembra êxodo e sinal"
+          "text": "Os ídolos do Egito são o sinal do Senhor"
         },
         {
           "id": "b",
@@ -751,20 +751,20 @@
         },
         {
           "id": "c",
-          "text": "Os ídolos do Egito são o sinal do Senhor"
+          "text": "Deus recusa consulta vazia e lembra êxodo e sinal"
         },
         {
           "id": "d",
           "text": "O sábado cancela a escolha de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não me consultareis",
       "feedbackCorrect": "Recusa a consulta e abre a memória até o sábado.",
       "feedbackWrong": {
+        "a": "Os ídolos são abominação; o sinal é o sábado.",
         "b": "A consulta é recusada e o passado é lembrado.",
-        "c": "Os ídolos são abominação; o sinal é o sábado.",
         "d": "O sábado confirma quem santifica, não cancela a escolha."
       },
       "hint": "Una recusa, memória e sinal.",
@@ -811,7 +811,7 @@
       "feedbackWrong": {
         "default": "Comece na recusa; feche no sinal."
       },
-      "hint": "Pense em recusa, memória e sinal.",
+      "hint": "Observe a negativa à consulta e o que a lembrança da desobediência deixa marcado.",
       "learningObjective": "Encadear a lógica da cena.",
       "evidence": [
         "Ezequiel 20:3",
@@ -835,7 +835,7 @@
       "options": [
         {
           "id": "a",
-          "text": "rebelaram"
+          "text": "calaram"
         },
         {
           "id": "b",
@@ -843,18 +843,18 @@
         },
         {
           "id": "c",
-          "text": "calaram"
+          "text": "rebelaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém se rebelaram contra mim",
       "feedbackCorrect": "O verbo do contraste é rebelaram.",
       "feedbackWrong": {
-        "b": "Não é alegria: é rebelião.",
-        "c": "Não é silêncio: é rebelião."
+        "a": "Não é silêncio: é rebelião.",
+        "b": "Não é alegria: é rebelião."
       },
-      "hint": "Veja o verbo depois de \"Porém se\".",
+      "hint": "Note a reação do povo à ordem ainda na terra do Egito.",
       "learningObjective": "Lembrar a resposta do povo no Egito.",
       "evidence": [
         "Ezequiel 20:8"
@@ -887,11 +887,11 @@
         },
         {
           "id": "b",
-          "text": "Consulta dos anciãos"
+          "text": "Ídolos abandonados"
         },
         {
           "id": "c",
-          "text": "Ídolos abandonados"
+          "text": "Consulta dos anciãos"
         }
       ],
       "correctOptionId": "a",
@@ -899,8 +899,8 @@
       "evidenceSpan": "se o homem os cumprir viverá por eles",
       "feedbackCorrect": "Nos dois, cumprir os juízos é caminho de vida.",
       "feedbackWrong": {
-        "b": "A consulta não é o elo com Levítico.",
-        "c": "O texto fala de cumprir estatutos, não de ídolos aqui."
+        "b": "O texto fala de cumprir estatutos, não de ídolos aqui.",
+        "c": "A consulta não é o elo com Levítico."
       },
       "hint": "Compare o tema compartilhado pelos dois trechos.",
       "learningObjective": "Ligar os estatutos à fórmula de Levítico.",

@@ -200,20 +200,20 @@
         },
         {
           "id": "b",
-          "text": "comprar"
+          "text": "livre"
         },
         {
           "id": "c",
-          "text": "livre"
+          "text": "comprar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele sairá livre sem custo algum",
       "feedbackCorrect": "No sétimo ele sai livre.",
       "feedbackWrong": {
         "a": "\"hebreu\" identifica; a palavra é livre.",
-        "b": "\"comprar\" abre a lei; a saída é livre."
+        "c": "\"comprar\" abre a lei; a saída é livre."
       },
       "hint": "Veja o adjetivo da saída.",
       "learningObjective": "Identificar a liberdade.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Fura com uma sovela"
-        },
-        {
-          "id": "b",
-          "text": "Corta o cabelo"
-        },
-        {
-          "id": "c",
           "text": "Cola um anel de ouro"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Lava com óleo"
+        },
+        {
+          "id": "c",
+          "text": "Fura com uma sovela"
+        },
+        {
+          "id": "d",
+          "text": "Corta o cabelo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lhe furará a orelha com uma sovela",
       "feedbackCorrect": "Fura a orelha com uma sovela.",
       "feedbackWrong": {
-        "b": "A ação é furar a orelha.",
-        "c": "Não há anel no texto.",
-        "d": "O instrumento é a sovela."
+        "a": "Não há anel no texto.",
+        "b": "O instrumento é a sovela.",
+        "d": "A ação é furar a orelha."
       },
       "hint": "Leia o gesto na porta.",
       "learningObjective": "Observar o sinal do servo permanente.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "martelo"
+          "text": "sovela"
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "martelo"
         },
         {
           "id": "c",
-          "text": "sovela"
+          "text": "espada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "furará a orelha com uma sovela",
       "feedbackCorrect": "O instrumento é uma sovela.",
       "feedbackWrong": {
-        "a": "O texto diz sovela.",
-        "b": "Não é espada."
+        "b": "O texto diz sovela.",
+        "c": "Não é espada."
       },
       "hint": "Veja o instrumento nomeado.",
       "learningObjective": "Lembrar a sovela.",
@@ -489,28 +489,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Se declara, paga o dobro e foge"
-        },
-        {
-          "id": "b",
           "text": "Se ama, sai no terceiro ano"
         },
         {
+          "id": "b",
+          "text": "Amor leva a servir sempre"
+        },
+        {
           "id": "c",
-          "text": "Se ama e não quer livre, fura a orelha e serve sempre"
+          "text": "Se declara, paga o dobro e foge"
         },
         {
           "id": "d",
           "text": "Se ama, vira juiz do povo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele o servirá para sempre",
       "feedbackCorrect": "Amor declarado leva ao sinal e ao serviço para sempre.",
       "feedbackWrong": {
-        "a": "Não há fuga paga aqui.",
-        "b": "Não há saída no terceiro ano neste caso.",
+        "a": "Não há saída no terceiro ano neste caso.",
+        "c": "Não há fuga paga aqui.",
         "d": "O resultado é servir para sempre."
       },
       "hint": "Una a fala e o gesto na porta.",
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Comece pela liberdade no sétimo."
       },
-      "hint": "Siga hebreu, escolha e escrava.",
+      "hint": "O hebreu sai no sétimo ano; o amor pode ficar, e a escrava tem saída.",
       "learningObjective": "Compreender o movimento da lei.",
       "evidence": [
         "Êxodo 21:2",
@@ -582,26 +582,26 @@
       "options": [
         {
           "id": "a",
-          "text": "hoje"
+          "text": "nunca"
         },
         {
           "id": "b",
-          "text": "sempre"
+          "text": "hoje"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "sempre"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele o servirá para sempre",
       "feedbackCorrect": "Serve para sempre após o sinal.",
       "feedbackWrong": {
-        "a": "Não é só hoje.",
-        "c": "O texto diz para sempre."
+        "a": "O texto diz para sempre.",
+        "b": "Não é só hoje."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Olhe o que segue o furo da orelha com a sovela.",
       "learningObjective": "Lembrar a duração do serviço.",
       "evidence": [
         "Êxodo 21:6"
@@ -630,7 +630,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pragas no Egito"
+          "text": "Bezerro de ouro"
         },
         {
           "id": "b",
@@ -638,7 +638,7 @@
         },
         {
           "id": "c",
-          "text": "Bezerro de ouro"
+          "text": "Pragas no Egito"
         }
       ],
       "correctOptionId": "b",
@@ -646,8 +646,8 @@
       "evidenceSpan": "no sétimo ano, ele sairá livre",
       "feedbackCorrect": "Os dois textos mandam soltar no sétimo ano.",
       "feedbackWrong": {
-        "a": "As pragas não são o tema.",
-        "c": "O elo é a liberdade."
+        "a": "O elo é a liberdade.",
+        "c": "As pragas não são o tema."
       },
       "hint": "Compare o sétimo ano.",
       "learningObjective": "Relacionar Êxodo e Deuteronômio.",
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "três"
+          "text": "dinheiro"
         },
         {
           "id": "b",
@@ -715,7 +715,7 @@
         },
         {
           "id": "c",
-          "text": "dinheiro"
+          "text": "três"
         }
       ],
       "correctOptionId": "b",
@@ -723,8 +723,8 @@
       "evidenceSpan": "sem receber retribuição nem pagamento em dinheiro",
       "feedbackCorrect": "Sai livre sem receber retribuição.",
       "feedbackWrong": {
-        "a": "\"três\" são as coisas; o trecho é retribuição.",
-        "c": "\"dinheiro\" acompanha; o termo pedido é retribuição."
+        "a": "\"dinheiro\" acompanha; o termo pedido é retribuição.",
+        "c": "\"três\" são as coisas; o trecho é retribuição."
       },
       "hint": "Veja o que ela não recebe.",
       "learningObjective": "Sustentar a saída sem pagamento.",
@@ -747,15 +747,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém jamais sai livre"
-        },
-        {
-          "id": "b",
           "text": "O sinal na orelha é sem escolha"
         },
         {
+          "id": "b",
+          "text": "Ninguém jamais sai livre"
+        },
+        {
           "id": "c",
-          "text": "Servidão tem limite e a pessoa tem dignidade"
+          "text": "Há limite e há dignidade"
         },
         {
           "id": "d",
@@ -767,8 +767,8 @@
       "evidenceSpan": "sairá livre sem custo algum",
       "feedbackCorrect": "Anos limitados e proteções mostram dignidade.",
       "feedbackWrong": {
-        "a": "O sétimo ano traz liberdade.",
-        "b": "O sinal segue a declaração voluntária.",
+        "a": "O sinal segue a declaração voluntária.",
+        "b": "O sétimo ano traz liberdade.",
         "d": "Há regras claras de proteção."
       },
       "hint": "Una liberdade e proteção.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo; depois Deuteronômio e Jeremias."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Pense no servo que outros textos mandam soltar.",
       "learningObjective": "Ver a liberdade ecoar na Escritura.",
       "evidence": [
         "Êxodo 21:2",
@@ -839,7 +839,7 @@
       "options": [
         {
           "id": "a",
-          "text": "canções"
+          "text": "estatutos"
         },
         {
           "id": "b",
@@ -847,16 +847,16 @@
         },
         {
           "id": "c",
-          "text": "estatutos"
+          "text": "canções"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Estes são os estatutos que você lhes proporá",
       "feedbackCorrect": "O termo é estatutos.",
       "feedbackWrong": {
-        "a": "Não são canções.",
-        "b": "O texto fala de estatutos."
+        "b": "O texto fala de estatutos.",
+        "c": "Não são canções."
       },
       "hint": "Veja o sujeito da frase de abertura.",
       "learningObjective": "Lembrar o termo da lei civil.",

@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 3:26–34",
     "passages": [
       {
-        "ref": "2 Samuel 3:26–34"
+        "ref": "2 Samuel 3:26–34",
+        "text": "E Joabe, afastando-se de Davi, enviou mensageiros após Abner e o fez retornar do poço de Sira, sem que Davi soubesse. E, ao retornar Abner a Hebrom, Joabe o levou à parte, no interior da porta, para falar-lhe em segredo; e ali o feriu no abdômen, e ele morreu, por conta da vingança do sangue de Asael, seu irmão. Depois que Davi soube disso, disse: Sou inocente, eu e meu reino, diante do SENHOR, para sempre, em relação ao sangue de Abner, filho de Ner. Caia sobre a cabeça de Joabe e sobre toda a sua família e que nunca falte na casa de Joabe quem tenha fluxo, quem seja leproso, quem se apoie em muleta, quem caia à espada, ou quem necessite de pão. Joabe e seu irmão Abisai mataram Abner, pois ele havia assassinado Asael, seu irmão, na batalha em Gibeão. Disse, então, Davi a Joabe e a todo o povo que com ele estava: Rasguem as suas vestes, cingam-se de panos de saco e vão prantear diante de Abner. E o rei Davi seguia o féretro. Sepultaram Abner em Hebrom; o rei levantou a voz e chorou junto à sepultura de Abner; e todo o povo também chorou. E o rei, pranteando por Abner, disse: Será que Abner teve que morrer como um vilão? \"As suas mãos não estavam atadas, nem os seus pés carregados de grilhões; mas você caiu como aqueles que caem diante dos filhos da maldade! Então todo o povo chorou ainda mais por ele.\""
       }
     ],
     "context": "Abner volta em paz, mas Joabe o chama de volta e o mata. Davi se declara inocente e chora Abner em público.",
@@ -102,15 +103,18 @@
     "crossRefs": [
       {
         "ref": "2 Samuel 2:22–23",
-        "bridge": "Asael morto por Abner"
+        "bridge": "Asael morto por Abner",
+        "text": "Então, Abner disse novamente a Asael: \"Afaste-se de mim; por que eu feriria você e o faria cair ao chão? E como poderia eu olhar para Joabe, seu irmão?\" Porém, não querendo ele desviar-se, Abner o feriu com a extremidade da lança na quinta costela, e a lança lhe saiu por detrás; e ele caiu ali e morreu no mesmo lugar; e todos os que chegavam ao local onde Asael caiu e morreu paravam."
       },
       {
         "ref": "Deuteronômio 19:11–12",
-        "bridge": "Homicídio com ódio"
+        "bridge": "Homicídio com ódio",
+        "text": "Mas, se alguém odeia seu próximo, trama-lhe armadilhas, levanta-se contra ele e o fere com um golpe mortal, e se refugia em uma dessas cidades, Então os anciãos da sua cidade o enviarão e o levarão dali, entregando-o nas mãos do vingador do sangue, para que seja morto."
       },
       {
         "ref": "Salmos 26:6",
-        "bridge": "Mãos inocentes"
+        "bridge": "Mãos inocentes",
+        "text": "Lavo as minhas mãos em inocência e, assim, andarei, Senhor, ao redor do Teu altar."
       }
     ],
     "misreadings": [
@@ -151,7 +155,7 @@
     {
       "difficulty": "semente",
       "type": "find_in_text",
-      "question": "Em 2 Samuel 3:27, toque onde Joabe fere Abner.",
+      "question": "Em 2 Samuel 3:27, toque em que parte do corpo Joabe fere Abner.",
       "verseRef": "2 Samuel 3:27",
       "options": [
         {
@@ -160,7 +164,7 @@
         },
         {
           "id": "b",
-          "text": "retornar"
+          "text": "abdômen"
         },
         {
           "id": "c",
@@ -168,13 +172,13 @@
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "retornar",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "abdômen",
+      "feedbackCorrect": "Isso: \"abdômen\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que vem logo depois de feriu.",
       "learningObjective": "Identificar o golpe.",
       "evidence": [
         "2 Samuel 3:27"
@@ -188,7 +192,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Que é inocente quanto ao sangue de Abner"
+          "text": "Inocente do sangue de Abner"
         },
         {
           "id": "b",
@@ -290,7 +294,8 @@
       "question": "O que 2 Samuel 3:32 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 3:32",
       "passageA": {
-        "ref": "2 Samuel 3:32"
+        "ref": "2 Samuel 3:32",
+        "text": "Sepultaram Abner em Hebrom; o rei levantou a voz e chorou junto à sepultura de Abner; e todo o povo também chorou."
       },
       "passageB": {
         "ref": "Contexto",
@@ -317,7 +322,7 @@
         "b": "Há choro.",
         "c": "O rei chora."
       },
-      "hint": "O que o rei faz?",
+      "hint": "Veja a reação do rei no enterro.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 3:32"
@@ -352,7 +357,7 @@
         },
         {
           "id": "b",
-          "text": "Joabe"
+          "text": "pois"
         },
         {
           "id": "c",
@@ -360,13 +365,13 @@
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "Joabe",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "pois",
+      "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que traz o motivo: Asael.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 3:30"
@@ -380,7 +385,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Crime oculto de Joabe contra a inocência pública de Davi"
+          "text": "Crime oculto de Joabe contra Davi"
         },
         {
           "id": "b",
@@ -438,7 +443,7 @@
       "feedbackWrong": {
         "default": "Comece pelo crime."
       },
-      "hint": "O que vem depois da declaração?",
+      "hint": "Davi separa o próprio nome do sangue na porta.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 3:26",
@@ -483,31 +488,33 @@
       "question": "O que liga 2 Samuel 3:30 a 2 Samuel 2:22–23?",
       "verseRef": "2 Samuel 3:30",
       "passageA": {
-        "ref": "2 Samuel 3:30"
+        "ref": "2 Samuel 3:30",
+        "text": "Joabe e seu irmão Abisai mataram Abner, pois ele havia assassinado Asael, seu irmão, na batalha em Gibeão."
       },
       "passageB": {
-        "ref": "2 Samuel 2:22–23"
+        "ref": "2 Samuel 2:22–23",
+        "text": "Então, Abner disse novamente a Asael: \"Afaste-se de mim; por que eu feriria você e o faria cair ao chão? E como poderia eu olhar para Joabe, seu irmão?\" Porém, não querendo ele desviar-se, Abner o feriu com a extremidade da lança na quinta costela, e a lança lhe saiu por detrás; e ele caiu ali e morreu no mesmo lugar; e todos os que chegavam ao local onde Asael caiu e morreu paravam."
       },
       "options": [
         {
           "id": "a",
-          "text": "Asael morto por Abner"
+          "text": "Paz entre os irmãos"
         },
         {
           "id": "b",
-          "text": "Abner morto por Asael"
+          "text": "Asael morto por Abner"
         },
         {
           "id": "c",
-          "text": "Paz entre os irmãos"
+          "text": "Abner morto por Asael"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "pois ele havia assassinado Asael, seu irmão",
       "feedbackCorrect": "A vingança liga às cenas.",
       "feedbackWrong": {
-        "b": "Asael morreu antes.",
-        "c": "Há vingança."
+        "a": "Há vingança.",
+        "c": "Asael morreu antes."
       },
       "hint": "Compare Asael.",
       "learningObjective": "Ligar à morte de Asael.",
@@ -559,7 +566,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Olhe o que estava livre quando Abner caiu.",
       "learningObjective": "Tocar grilhões.",
       "evidence": [
         "2 Samuel 3:34"
@@ -573,7 +580,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei não compactua com a vingança e chora em público"
+          "text": "O rei não compactua com a vingança"
         },
         {
           "id": "b",
@@ -631,7 +638,7 @@
       "feedbackWrong": {
         "default": "Comece pelo crime."
       },
-      "hint": "O que fecha a cena?",
+      "hint": "Veja o que a descoberta provoca na fala e no choro.",
       "learningObjective": "Encadear a dignidade.",
       "evidence": [
         "2 Samuel 3:28"
@@ -675,31 +682,33 @@
       "question": "O que liga 2 Samuel 3:28 a Salmos 26:6?",
       "verseRef": "2 Samuel 3:28",
       "passageA": {
-        "ref": "2 Samuel 3:28"
+        "ref": "2 Samuel 3:28",
+        "text": "Depois que Davi soube disso, disse: Sou inocente, eu e meu reino, diante do SENHOR, para sempre, em relação ao sangue de Abner, filho de Ner."
       },
       "passageB": {
-        "ref": "Salmos 26:6"
+        "ref": "Salmos 26:6",
+        "text": "Lavo as minhas mãos em inocência e, assim, andarei, Senhor, ao redor do Teu altar."
       },
       "options": [
         {
           "id": "a",
-          "text": "Mãos inocentes"
+          "text": "Vingança celebrada"
         },
         {
           "id": "b",
-          "text": "Culpa compartilhada"
+          "text": "Mãos inocentes"
         },
         {
           "id": "c",
-          "text": "Vingança celebrada"
+          "text": "Culpa compartilhada"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "Sou inocente, eu e meu reino",
       "feedbackCorrect": "Inocência diante de Deus.",
       "feedbackWrong": {
-        "b": "Ele se declara limpo.",
-        "c": "Há luto, não festa."
+        "a": "Há luto, não festa.",
+        "c": "Ele se declara limpo."
       },
       "hint": "Compare a inocência.",
       "learningObjective": "Ligar à inocência.",

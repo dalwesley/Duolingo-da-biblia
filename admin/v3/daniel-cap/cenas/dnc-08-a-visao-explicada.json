@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "Gabriel"
+          "text": "visão"
         },
         {
           "id": "c",
-          "text": "visão"
+          "text": "Gabriel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Gabriel, dá a entender esta visão",
       "feedbackCorrect": "Gabriel deve dar a entender a visão.",
       "feedbackWrong": {
         "a": "\"Ulai\" é o lugar da voz.",
-        "c": "\"Visão\" é o objeto, não quem interpreta."
+        "b": "\"Visão\" é o objeto, não quem interpreta."
       },
       "hint": "Procure o nome chamado pela voz.",
       "learningObjective": "Identificar o intérprete.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Príncipe dos príncipes"
+          "text": "O povo santo"
         },
         {
           "id": "b",
-          "text": "O rei da Grécia"
+          "text": "O Príncipe dos príncipes"
         },
         {
           "id": "c",
-          "text": "Os reis da Média e da Pérsia"
+          "text": "O rei da Grécia"
         },
         {
           "id": "d",
-          "text": "O povo santo"
+          "text": "Os reis da Média e da Pérsia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "representa os reis da Média e da Pérsia",
       "feedbackCorrect": "O carneiro representa os reis da Média e da Pérsia.",
       "feedbackWrong": {
-        "a": "O Príncipe aparece em 8:25.",
-        "b": "A Grécia é o bode (8:21).",
-        "d": "O povo santo aparece depois."
+        "a": "O povo santo aparece depois.",
+        "b": "O Príncipe aparece em 8:25.",
+        "c": "A Grécia é o bode (8:21)."
       },
       "hint": "Veja a interpretação do carneiro.",
       "learningObjective": "Observar o sentido do carneiro.",
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "bode"
+          "text": "leão"
         },
         {
           "id": "b",
-          "text": "leão"
+          "text": "bode"
         },
         {
           "id": "c",
           "text": "carneiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o bode peludo é o rei da Grécia",
       "feedbackCorrect": "O bode peludo é o rei da Grécia.",
       "feedbackWrong": {
-        "b": "\"Leão\" não aparece em 8:21.",
+        "a": "\"Leão\" não aparece em 8:21.",
         "c": "O carneiro é Média e Pérsia."
       },
       "hint": "É o animal interpretado no versículo.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "Releia o fim de 8:17."
       },
-      "hint": "Veja a que tempo a visão se refere.",
+      "hint": "Ele se prostra; o anjo aponta dias derradeiros.",
       "learningObjective": "Compreender o horizonte da visão.",
       "evidence": [
         "Daniel 8:17"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Daniel explica sozinho sem ajuda"
+          "text": "Gabriel se cala diante do medo"
         },
         {
           "id": "b",
-          "text": "Gabriel se cala diante do medo"
+          "text": "A visão é cancelada por causa do medo"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "A visão é cancelada por causa do medo"
+          "text": "Daniel explica sozinho sem ajuda"
         }
       ],
       "correctOptionId": "c",
@@ -518,9 +518,9 @@
       "evidenceSpan": "ele, porém, me tocou e me fez levantar",
       "feedbackCorrect": "Daniel cai amedrontado; Gabriel o toca, levanta e explica o fim.",
       "feedbackWrong": {
-        "a": "Gabriel é mandado a dar a entender.",
-        "b": "Ele fala e toca.",
-        "d": "A visão continua sendo explicada."
+        "a": "Ele fala e toca.",
+        "b": "A visão continua sendo explicada.",
+        "d": "Gabriel é mandado a dar a entender."
       },
       "hint": "Compare a queda e o toque.",
       "learningObjective": "Relacionar medo e revelação.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
+          "text": "embora"
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "nunca"
         },
         {
           "id": "c",
-          "text": "embora"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque esta visão se refere ao tempo determinado do fim",
       "feedbackCorrect": "\"Porque\" introduz a razão: a visão é do fim.",
       "feedbackWrong": {
-        "a": "Não é \"nunca\" em 8:19.",
-        "c": "Não é \"embora\" em 8:19."
+        "a": "Não é \"embora\" em 8:19.",
+        "b": "Não é \"nunca\" em 8:19."
       },
       "hint": "É a palavra que introduz a razão.",
       "learningObjective": "Lembrar o marcador de causa.",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Gabriel anunciando de Deus"
+          "text": "Visão sem mensageiro"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Visão sem mensageiro"
+          "text": "Gabriel anunciando de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Gabriel, dá a entender esta visão",
       "feedbackCorrect": "Nos dois textos, Gabriel traz mensagem de Deus a entender.",
       "feedbackWrong": {
-        "b": "Gabriel fala e anuncia.",
-        "c": "Há mensageiro explícito."
+        "a": "Há mensageiro explícito.",
+        "b": "Gabriel fala e anuncia."
       },
       "hint": "Compare o papel de Gabriel.",
       "learningObjective": "Relacionar Gabriel em Daniel e em Lucas.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só magos podem interpretar a visão"
-        },
-        {
-          "id": "b",
           "text": "Daniel não precisa de intérprete"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A visão é falsa e deve ser descartada"
         },
         {
+          "id": "c",
+          "text": "Deus explica visão verdadeira e distante"
+        },
+        {
           "id": "d",
-          "text": "Deus explica visão verdadeira para dias distantes"
+          "text": "Só magos podem interpretar a visão"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é verdadeira; mas tu, encerra a visão, pois se refere a dias ainda muito distantes",
       "feedbackCorrect": "Deus explica uma visão verdadeira, mesmo quando o cumprimento é distante.",
       "feedbackWrong": {
-        "a": "Gabriel interpreta.",
-        "b": "Ele busca e recebe explicação.",
-        "c": "8:26 diz que é verdadeira."
+        "a": "Ele busca e recebe explicação.",
+        "b": "8:26 diz que é verdadeira.",
+        "d": "Gabriel interpreta."
       },
       "hint": "Compare cada opção com 8:16 e 8:26.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "guerra"
+          "text": "coroa"
         },
         {
           "id": "b",
-          "text": "visão"
+          "text": "guerra"
         },
         {
           "id": "c",
-          "text": "coroa"
+          "text": "visão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ao ter visto a visão, busquei entendê-la",
       "feedbackCorrect": "Ele busca entender a visão.",
       "feedbackWrong": {
-        "a": "Não é guerra em 8:15.",
-        "c": "Não é coroa em 8:15."
+        "a": "Não é coroa em 8:15.",
+        "b": "Não é guerra em 8:15."
       },
       "hint": "É o objeto da busca.",
       "learningObjective": "Lembrar o termo-chave da cena.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem sentido"
-        },
-        {
-          "id": "b",
           "text": "Visão descartável"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Palavra revelada firme"
+        },
+        {
+          "id": "c",
+          "text": "Silêncio sem sentido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é verdadeira",
       "feedbackCorrect": "Nos dois textos, a palavra revelada é firme e verdadeira.",
       "feedbackWrong": {
-        "a": "Há palavra anunciada.",
-        "b": "Os textos afirmam verdade e firmeza."
+        "a": "Os textos afirmam verdade e firmeza.",
+        "c": "Há palavra anunciada."
       },
       "hint": "Compare a qualidade da revelação.",
       "learningObjective": "Ligar a visão verdadeira à palavra profética firme.",

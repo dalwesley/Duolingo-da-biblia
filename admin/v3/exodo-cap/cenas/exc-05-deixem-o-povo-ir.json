@@ -236,19 +236,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Vestuário novo"
+          "text": "Ouro e prata"
         },
         {
           "id": "b",
-          "text": "Água do rio"
+          "text": "Vestuário novo"
         },
         {
           "id": "c",
-          "text": "Palha para os tijolos"
+          "text": "Palha ao povo"
         },
         {
           "id": "d",
-          "text": "Ouro e prata"
+          "text": "Água do rio"
         }
       ],
       "correctOptionId": "c",
@@ -256,9 +256,9 @@
       "evidenceSpan": "não devem mais fornecer palha ao povo",
       "feedbackCorrect": "A ordem é: não forneçam mais palha; o povo ajunte.",
       "feedbackWrong": {
-        "a": "Não há ordem sobre vestuário.",
-        "b": "O texto fala de palha, não de água.",
-        "d": "Ouro e prata não aparecem aqui."
+        "a": "Ouro e prata não aparecem aqui.",
+        "b": "Não há ordem sobre vestuário.",
+        "d": "O texto fala de palha, não de água."
       },
       "hint": "O que faltará para fazer tijolos?",
       "learningObjective": "Observar o agravamento da carga.",
@@ -326,11 +326,11 @@
       "options": [
         {
           "id": "a",
-          "text": "descanso"
+          "text": "salário"
         },
         {
           "id": "b",
-          "text": "salário"
+          "text": "descanso"
         },
         {
           "id": "c",
@@ -342,8 +342,8 @@
       "evidenceSpan": "Agravem o trabalho desses homens",
       "feedbackCorrect": "A ordem é agravar o trabalho para silenciar o pedido.",
       "feedbackWrong": {
-        "a": "Ele agrava o trabalho, não o descanso.",
-        "b": "O texto não fala de salário."
+        "a": "O texto não fala de salário.",
+        "b": "Ele agrava o trabalho, não o descanso."
       },
       "hint": "O que deve ser agravado no versículo?",
       "learningObjective": "Lembrar a ordem final de Faraó.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Faraó rejeita o Senhor"
+          "text": "Faraó já conhece Deus"
         },
         {
           "id": "b",
-          "text": "Israel parte na hora"
+          "text": "Faraó rejeita o Senhor"
         },
         {
           "id": "c",
-          "text": "Faraó já conhece Deus"
+          "text": "Israel parte na hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não conheço o Senhor",
       "feedbackCorrect": "A resposta é rejeição: não conheço e não deixarei ir.",
       "feedbackWrong": {
-        "b": "Ele recusa a partida.",
-        "c": "Ele declara o contrário."
+        "a": "Ele declara o contrário.",
+        "c": "Ele recusa a partida."
       },
       "hint": "Compare o pedido com a resposta.",
       "learningObjective": "Ligar o pedido à rejeição de Faraó.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "Releia: a mesma quantidade; não diminuirão nada."
       },
-      "hint": "O que acontece com a quantidade?",
+      "hint": "Note se a cota de tijolos cai ou permanece.",
       "learningObjective": "Compreender a lógica da opressão.",
       "evidence": [
         "Êxodo 5:8"
@@ -453,20 +453,20 @@
         },
         {
           "id": "b",
-          "text": "tijolos"
+          "text": "Por isso"
         },
         {
           "id": "c",
-          "text": "Por isso"
+          "text": "tijolos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por isso, clamam",
       "feedbackCorrect": "\"Por isso\" liga a acusação de ociosidade ao clamor.",
       "feedbackWrong": {
         "a": "Quantidade é o que se exige; o motivo vem em \"Por isso\".",
-        "b": "Tijolos são o objeto; o marcador é \"Por isso\"."
+        "c": "Tijolos são o objeto; o marcador é \"Por isso\"."
       },
       "hint": "Procure o marcador de causa perto do clamor.",
       "learningObjective": "Reconhecer o marcador de resultado.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aumentar o descanso para ouvir melhor"
-        },
-        {
-          "id": "b",
-          "text": "Agravar o trabalho para não ouvir palavras mentirosas"
-        },
-        {
-          "id": "c",
           "text": "Pagar mais para aceitar a festa"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Libertar Israel no mesmo dia"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar o descanso para ouvir melhor"
+        },
+        {
+          "id": "d",
+          "text": "Agravar o serviço para calar a fala"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não ouçam palavras mentirosas",
       "feedbackCorrect": "O propósito é silenciar o que Faraó chama de mentira.",
       "feedbackWrong": {
-        "a": "Ele agrava o trabalho, não o descanso.",
-        "c": "Não há oferta de pagamento.",
-        "d": "Ele recusa a libertação."
+        "a": "Não há oferta de pagamento.",
+        "b": "Ele recusa a libertação.",
+        "c": "Ele agrava o trabalho, não o descanso."
       },
       "hint": "Leia o \"para que\" no fim.",
       "learningObjective": "Relacionar carga e silêncio.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pedido; a carga vem depois."
       },
-      "hint": "A rejeição vem antes da ordem aos capatazes.",
+      "hint": "Quem não conhece o Senhor agrava os tijolos.",
       "learningObjective": "Compreender o movimento da cena.",
       "evidence": [
         "Êxodo 5:1",
@@ -571,35 +571,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Êxodo 5:7, o que o povo deve ajuntar?",
-      "prompt": "Em Êxodo 5:7, o que o povo deve ajuntar?",
-      "cue": "Em Êxodo 5:7, o que o povo deve ajuntar?",
+      "question": "Em Êxodo 5:7, o que se fabricava com a palha?",
+      "prompt": "Em Êxodo 5:7, o que se fabricava com a palha?",
+      "cue": "Em Êxodo 5:7, o que se fabricava com a palha?",
       "verseRef": "Êxodo 5:7",
       "passageText": "A partir de agora, não devem mais fornecer palha ao povo para fazer tijolos, como faziam antes; eles mesmos devem ir e ajuntar a palha.",
-      "template": "A partir de agora, não devem mais fornecer ___ ao povo para fazer tijolos, como faziam antes; eles mesmos devem ir e ajuntar a palha.",
+      "template": "A partir de agora, não devem mais fornecer palha ao povo para fazer ___, como faziam antes; eles mesmos devem ir e ajuntar a palha.",
       "options": [
         {
           "id": "a",
-          "text": "palha"
+          "text": "tijolos"
         },
         {
           "id": "b",
-          "text": "trigo"
+          "text": "cestos"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "pães"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "ajuntar a palha",
-      "feedbackCorrect": "Sem fornecimento, eles mesmos ajuntam a palha.",
+      "feedbackCorrect": "A palha servia para fazer tijolos.",
       "feedbackWrong": {
-        "b": "O texto fala de palha para tijolos.",
-        "c": "Não é ouro neste versículo."
+        "b": "Não eram cestos: a palha era para os tijolos.",
+        "c": "O povo não fazia pão com essa palha."
       },
-      "hint": "Material dos tijolos.",
+      "hint": "Note o produto que a palha ajudava a formar.",
       "learningObjective": "Lembrar o detalhe da nova ordem.",
       "evidence": [
         "Êxodo 5:7"
@@ -628,11 +628,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Coroação de Faraó"
+          "text": "Construção de pirâmides"
         },
         {
           "id": "b",
-          "text": "Construção de pirâmides"
+          "text": "Coroação de Faraó"
         },
         {
           "id": "c",
@@ -644,8 +644,8 @@
       "evidenceSpan": "caminho de três dias no deserto",
       "feedbackCorrect": "Nos dois textos, o pedido é caminho de três dias.",
       "feedbackWrong": {
-        "a": "Não há coroação nesses versos.",
-        "b": "Não é o tema deste elo."
+        "a": "Não é o tema deste elo.",
+        "b": "Não há coroação nesses versos."
       },
       "hint": "Compare o prazo do caminho.",
       "learningObjective": "Relacionar o pedido anunciado e cumprido.",
@@ -705,7 +705,7 @@
       "options": [
         {
           "id": "a",
-          "text": "palavras mentirosas"
+          "text": "homens"
         },
         {
           "id": "b",
@@ -713,16 +713,16 @@
         },
         {
           "id": "c",
-          "text": "homens"
+          "text": "palavras mentirosas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não ouçam palavras mentirosas",
       "feedbackCorrect": "Ele trata a palavra do Senhor como mentira.",
       "feedbackWrong": {
-        "b": "Agravem é a ordem; o rótulo é palavras mentirosas.",
-        "c": "Homens são os trabalhadores, não o rótulo."
+        "a": "Homens são os trabalhadores, não o rótulo.",
+        "b": "Agravem é a ordem; o rótulo é palavras mentirosas."
       },
       "hint": "O que ele não quer que ouçam?",
       "learningObjective": "Sustentar a leitura da rejeição.",
@@ -749,25 +749,25 @@
         },
         {
           "id": "b",
-          "text": "Faraó só discute logística de tijolos"
+          "text": "Ignorar o Senhor e oprimir quem pede"
         },
         {
           "id": "c",
-          "text": "Ignorar o Senhor e oprimir mais quem pede liberdade"
+          "text": "Moisés fala sem ordem divina"
         },
         {
           "id": "d",
-          "text": "Moisés fala sem ordem divina"
+          "text": "Faraó só discute logística de tijolos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não conheço o Senhor",
       "feedbackCorrect": "Rejeição teológica e opressão prática andam juntas.",
       "feedbackWrong": {
         "a": "O povo ainda está sob carga.",
-        "b": "O centro é \"Quem é o Senhor\".",
-        "d": "Eles dizem: Assim diz o Senhor."
+        "c": "Eles dizem: Assim diz o Senhor.",
+        "d": "O centro é \"Quem é o Senhor\"."
       },
       "hint": "Ligue 5:2 e 5:9.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo; depois Salmo e Atos."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Note a recusa inicial e as memórias que a retomam depois.",
       "learningObjective": "Ver a opressão ecoar na Escritura.",
       "evidence": [
         "Êxodo 5:2",
@@ -829,35 +829,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Êxodo 5:2, quem Faraó diz não conhecer?",
-      "prompt": "Em Êxodo 5:2, quem Faraó diz não conhecer?",
-      "cue": "Em Êxodo 5:2, quem Faraó diz não conhecer?",
+      "question": "Em Êxodo 5:2, o que Faraó se recusa a ouvir?",
+      "prompt": "Em Êxodo 5:2, o que Faraó se recusa a ouvir?",
+      "cue": "Em Êxodo 5:2, o que Faraó se recusa a ouvir?",
       "verseRef": "Êxodo 5:2",
       "passageText": "Mas Faraó respondeu: Quem é o Senhor para que eu ouça a sua voz e deixe Israel partir? Não conheço o Senhor e não deixarei Israel ir.",
-      "template": "Mas Faraó respondeu: Quem é o ___ para que eu ouça a sua voz e deixe Israel partir? Não conheço o Senhor e não deixarei Israel ir.",
+      "template": "Mas Faraó respondeu: Quem é o Senhor para que eu ouça a sua ___ e deixe Israel partir? Não conheço o Senhor e não deixarei Israel ir.",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "lei"
         },
         {
           "id": "b",
-          "text": "Moisés"
+          "text": "promessa"
         },
         {
           "id": "c",
-          "text": "Arão"
+          "text": "voz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não conheço o Senhor",
-      "feedbackCorrect": "A crise é teológica: Não conheço o Senhor.",
+      "feedbackCorrect": "Faraó recusa ouvir a voz do pedido.",
       "feedbackWrong": {
-        "b": "Ele responde sobre o Senhor, não só sobre Moisés.",
-        "c": "Arão não é o objeto da frase."
+        "a": "Faraó não fala de lei: ele recusa ouvir o Senhor.",
+        "b": "Faraó não fala de promessa: ele recusa ouvir o Senhor."
       },
-      "hint": "Nome no centro da recusa.",
+      "hint": "Note o que ele se recusa a escutar.",
       "learningObjective": "Lembrar o termo teológico da cena.",
       "evidence": [
         "Êxodo 5:2"
@@ -886,23 +886,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Construção do tabernáculo"
+          "text": "Opressão que Deus ouve"
         },
         {
           "id": "b",
-          "text": "Opressão que Deus ouve"
+          "text": "Construção do tabernáculo"
         },
         {
           "id": "c",
           "text": "Queda de Jericó"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não deixarei Israel ir",
       "feedbackCorrect": "A rejeição de Faraó é a opressão que Deus ouve.",
       "feedbackWrong": {
-        "a": "Não é o tema deste elo.",
+        "b": "Não é o tema deste elo.",
         "c": "Outra história."
       },
       "hint": "O que Deus faz diante da opressão?",

@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "lugar"
+          "text": "de novo"
         },
         {
           "id": "c",
-          "text": "de novo"
+          "text": "lugar"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "O sol se levanta, e se põe",
       "feedbackCorrect": "É o sol que se levanta, se põe e retorna.",
       "feedbackWrong": {
-        "b": "O lugar é para onde o sol retorna, e não o que se move.",
-        "c": "\"De novo\" marca a repetição, e não o sujeito do ciclo."
+        "b": "\"De novo\" marca a repetição, e não o sujeito do ciclo.",
+        "c": "O lugar é para onde o sol retorna, e não o que se move."
       },
       "hint": "Comece pelo sujeito no início do versículo.",
       "learningObjective": "Identificar o sol como o que gira no ciclo.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nada de novo"
+          "text": "Só o que os reis inventam"
         },
         {
           "id": "b",
@@ -253,20 +253,20 @@
         },
         {
           "id": "c",
-          "text": "Só o que os reis inventam"
+          "text": "Nada de novo"
         },
         {
           "id": "d",
           "text": "Apenas o que os rios trazem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
       "feedbackCorrect": "O texto conclui: nada há de novo debaixo do sol.",
       "feedbackWrong": {
+        "a": "O texto não restringe a novidade a reis.",
         "b": "O versículo nega a novidade, e não a afirma.",
-        "c": "O texto não restringe a novidade a reis.",
         "d": "Os rios ilustram o ciclo; a conclusão é mais ampla."
       },
       "hint": "Leia a conclusão depois de \"portanto\".",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "circuitos"
+          "text": "templos"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "templos"
+          "text": "circuitos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "retornando aos seus circuitos",
       "feedbackCorrect": "O vento gira e retorna aos seus circuitos.",
       "feedbackWrong": {
-        "b": "O texto não fala de portos: fala do giro do vento.",
-        "c": "Não são templos: o versículo fala dos circuitos do vento."
+        "a": "Não são templos: o versículo fala dos circuitos do vento.",
+        "b": "O texto não fala de portos: fala do giro do vento."
       },
       "hint": "Veja a última palavra do movimento do vento.",
       "learningObjective": "Lembrar a palavra que fecha o giro do vento.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "O mar finalmente se enche"
+          "text": "Tudo nasce completamente novo"
         },
         {
           "id": "c",
-          "text": "Tudo nasce completamente novo"
+          "text": "O mar finalmente se enche"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "os olhos nunca se fartam de ver, nem os ouvidos se satisfazem de ouvir",
       "feedbackCorrect": "O cansaço aparece assim: olhos e ouvidos nunca se fartam.",
       "feedbackWrong": {
-        "b": "Em 1:7 o mar não se enche; 1:8 fala de olhos e ouvidos.",
-        "c": "O texto aponta cansaço e repetição, não novidade."
+        "b": "O texto aponta cansaço e repetição, não novidade.",
+        "c": "Em 1:7 o mar não se enche; 1:8 fala de olhos e ouvidos."
       },
       "hint": "Veja o que nunca se farta no versículo.",
       "learningObjective": "Ligar o contexto do ciclo ao cansaço de olhos e ouvidos.",
@@ -502,15 +502,15 @@
         },
         {
           "id": "b",
-          "text": "Como tudo se repete, tudo é sempre inédito"
-        },
-        {
-          "id": "c",
           "text": "O ciclo prova que o mar logo se enche"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O ciclo garante memória eterna nas gerações"
+        },
+        {
+          "id": "d",
+          "text": "Como tudo se repete, tudo é sempre inédito"
         }
       ],
       "correctOptionId": "a",
@@ -518,11 +518,11 @@
       "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
       "feedbackCorrect": "O \"portanto\" fecha o argumento: a repetição leva a \"nada de novo\".",
       "feedbackWrong": {
-        "b": "O texto conclui o oposto: nada de novo.",
-        "c": "O mar que não se enche está em 1:7; aqui a conclusão é outra.",
-        "d": "1:11 fala de falta de lembrança, não de memória eterna."
+        "b": "O mar que não se enche está em 1:7; aqui a conclusão é outra.",
+        "c": "1:11 fala de falta de lembrança, não de memória eterna.",
+        "d": "O texto conclui o oposto: nada de novo."
       },
-      "hint": "Leia o que vem depois de \"portanto\".",
+      "hint": "Observe o que a repetição faz com a novidade.",
       "learningObjective": "Ligar a repetição à conclusão de que nada é novo.",
       "evidence": [
         "Eclesiastes 1:9"
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "portanto"
+          "text": "embora"
         },
         {
           "id": "b",
-          "text": "embora"
+          "text": "portanto"
         },
         {
           "id": "c",
           "text": "jamais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
       "feedbackCorrect": "\"Portanto\" carrega o resultado: da repetição segue a falta de novidade.",
       "feedbackWrong": {
-        "b": "O texto não usa \"embora\" neste ponto.",
+        "a": "O texto não usa \"embora\" neste ponto.",
         "c": "\"Jamais\" não é a palavra que marca a conclusão."
       },
       "hint": "Ache a palavra entre vírgulas antes de \"de novo\".",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Criação sujeita à vaidade"
+          "text": "Criação já plenamente nova"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Criação já plenamente nova"
+          "text": "Criação sujeita à vaidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
       "feedbackCorrect": "Os dois textos falam da criação marcada pela vaidade e pela repetição.",
       "feedbackWrong": {
-        "b": "Os textos apontam limite e sujeição, não liberdade sem freio.",
-        "c": "Eclesiastes nega a novidade; Romanos ainda fala de gemido."
+        "a": "Eclesiastes nega a novidade; Romanos ainda fala de gemido.",
+        "b": "Os textos apontam limite e sujeição, não liberdade sem freio."
       },
       "hint": "Compare o cansaço debaixo do sol com a sujeição da criação.",
       "learningObjective": "Ligar o horizonte debaixo do sol à vaidade da criação.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os ciclos cansam e as gerações esquecem"
-        },
-        {
-          "id": "b",
           "text": "A vida sob o sol já está plena de sentido final"
         },
         {
+          "id": "b",
+          "text": "Os ciclos cansam e as gerações esquecem"
+        },
+        {
           "id": "c",
-          "text": "O Pregador garante novidade a cada geração"
+          "text": "A memória humana conserva tudo para sempre"
         },
         {
           "id": "d",
-          "text": "A memória humana conserva tudo para sempre"
+          "text": "O Pregador garante novidade a cada geração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não há lembrança das coisas que ocorreram no passado",
       "feedbackCorrect": "O texto une cansaço do ciclo e memória curta das gerações.",
       "feedbackWrong": {
-        "b": "A cena descreve cansaço e esquecimento, não plenitude final.",
-        "c": "1:9 nega a novidade debaixo do sol.",
-        "d": "1:11 nega a lembrança firme do passado."
+        "a": "A cena descreve cansaço e esquecimento, não plenitude final.",
+        "c": "1:11 nega a lembrança firme do passado.",
+        "d": "1:9 nega a novidade debaixo do sol."
       },
       "hint": "Una o cansaço de 1:8–9 com o esquecimento de 1:11.",
       "learningObjective": "Escolher a interpretação que o trecho sustenta.",
@@ -847,11 +847,11 @@
         },
         {
           "id": "b",
-          "text": "profeta"
+          "text": "Profeta"
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "Sacerdote"
         }
       ],
       "correctOptionId": "a",
@@ -891,24 +891,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus permanece além dos ciclos"
-        },
-        {
-          "id": "b",
           "text": "As gerações nunca esquecem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O tempo humano é eterno"
+        },
+        {
+          "id": "c",
+          "text": "Deus permanece além dos ciclos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não há lembrança das coisas que ocorreram no passado",
       "feedbackCorrect": "As gerações esquecem; o Senhor permanece de eternidade a eternidade.",
       "feedbackWrong": {
-        "b": "Eclesiastes 1:11 diz que não há lembrança.",
-        "c": "O contraste é o oposto: o tempo humano passa."
+        "a": "Eclesiastes 1:11 diz que não há lembrança.",
+        "b": "O contraste é o oposto: o tempo humano passa."
       },
       "hint": "Compare a memória curta humana com a permanência de Deus.",
       "learningObjective": "Ligar o esquecimento das gerações ao Deus que permanece.",

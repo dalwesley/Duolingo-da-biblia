@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "a palavra"
+          "text": "Satanás"
         },
         {
           "id": "b",
-          "text": "Satanás"
+          "text": "a palavra"
         },
         {
           "id": "c",
           "text": "caminho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "logo vem Satanás e remove a palavra semeada neles.",
       "feedbackCorrect": "O texto identifica Satanás como aquele que remove a palavra semeada.",
       "feedbackWrong": {
-        "a": "A palavra é removida; não é quem realiza a ação.",
+        "b": "A palavra é removida; não é quem realiza a ação.",
         "c": "Essa expressão identifica o terreno, não quem remove a palavra."
       },
       "hint": "Procure o agente que aparece antes do verbo remover.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A semente e a boa terra"
+          "text": "Preocupações, riquezas e ambições"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "As preocupações, a ilusão das riquezas e as ambições"
+          "text": "A alegria e a falta de raízes"
         },
         {
           "id": "d",
-          "text": "A alegria e a falta de raízes"
+          "text": "A semente e a boa terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "as preocupações deste mundo, a ilusão das riquezas e as ambições por outras coisas, entrando, sufocam a palavra",
       "feedbackCorrect": "Jesus aponta três elementos que sufocam a Palavra: preocupações, riquezas e ambições.",
       "feedbackWrong": {
-        "a": "A boa terra recebe a semente e frutifica, não sufoca a Palavra.",
         "b": "Esses elementos aparecem no exemplo do solo pedregoso, não entre os espinhos.",
-        "d": "A alegria aparece no solo pedregoso; a falta de raiz explica sua pouca duração."
+        "c": "A alegria aparece no solo pedregoso; a falta de raiz explica sua pouca duração.",
+        "d": "A boa terra recebe a semente e frutifica, não sufoca a Palavra."
       },
       "hint": "Leia a lista de elementos apresentada no versículo.",
       "learningObjective": "Reconhecer os três elementos que sufocam a Palavra entre os espinhos.",
@@ -326,9 +326,9 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Marcos 4:14, complete a palavra que o semeador semeia.",
-      "prompt": "Em Marcos 4:14, complete a palavra que o semeador semeia.",
-      "cue": "Em Marcos 4:14, complete a palavra que o semeador semeia.",
+      "question": "Em Marcos 4:14, o que o semeador semeia?",
+      "prompt": "Em Marcos 4:14, o que o semeador semeia?",
+      "cue": "Em Marcos 4:14, o que o semeador semeia?",
       "verseRef": "Marcos 4:14",
       "passageText": "O semeador semeia a palavra.",
       "template": "O semeador semeia a ___.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A Palavra é a semente"
+          "text": "A Palavra é o terreno"
         },
         {
           "id": "b",
-          "text": "A Palavra é o terreno"
+          "text": "A Palavra é a semente"
         },
         {
           "id": "c",
           "text": "A Palavra é a colheita"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O semeador semeia a palavra.",
       "feedbackCorrect": "A explicação de Jesus identifica a palavra como aquilo que o semeador semeia.",
       "feedbackWrong": {
-        "b": "O terreno representa a condição daqueles que ouvem, não a Palavra.",
+        "a": "O terreno representa a condição daqueles que ouvem, não a Palavra.",
         "c": "A colheita representa o resultado da recepção da Palavra."
       },
       "hint": "Observe o que é semeado na explicação de Jesus.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "entrando"
+          "text": "tornando-a"
         },
         {
           "id": "c",
-          "text": "tornando-a"
+          "text": "entrando"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "Mas as preocupações deste mundo",
       "feedbackCorrect": "\"Mas\" vira a cena: eles recebem a palavra, porém os espinhos a sufocam.",
       "feedbackWrong": {
-        "b": "\"Entrando\" mostra como os espinhos chegam, não o contraste.",
-        "c": "\"Tornando-a\" mostra o resultado, não o contraste."
+        "b": "\"Tornando-a\" mostra o resultado, não o contraste.",
+        "c": "\"Entrando\" mostra como os espinhos chegam, não o contraste."
       },
       "hint": "Procure a palavra curta que abre o versículo.",
       "learningObjective": "Identificar a ação que expressa o resultado dos espinhos sobre a Palavra.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sufocam"
+          "text": "semeiam"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "semeiam"
+          "text": "sufocam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sufocam a palavra, tornando-a infrutífera.",
       "feedbackCorrect": "O verbo descreve como os espinhos impedem a Palavra de produzir fruto.",
       "feedbackWrong": {
-        "b": "Receber é a reação dos ouvintes, não o efeito das preocupações e ambições.",
-        "c": "Semeiam descreve a ação do semeador, não a ação dos espinhos."
+        "a": "Semeiam descreve a ação do semeador, não a ação dos espinhos.",
+        "b": "Receber é a reação dos ouvintes, não o efeito das preocupações e ambições."
       },
       "hint": "Observe o verbo que vem antes de tornar a palavra infrutífera.",
       "learningObjective": "Lembrar a ação que expressa a relação entre os espinhos e a falta de fruto.",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar riquezas materiais"
+          "text": "Afastar-se da comunidade"
         },
         {
           "id": "b",
@@ -644,7 +644,7 @@
         },
         {
           "id": "c",
-          "text": "Afastar-se da comunidade"
+          "text": "Buscar riquezas materiais"
         }
       ],
       "correctOptionId": "b",
@@ -652,8 +652,8 @@
       "evidenceSpan": "Quando surge a angústia ou a perseguição por causa da palavra, logo se escandalizam.",
       "feedbackCorrect": "Os textos alertam que ouvir a Palavra não basta sem uma resposta que permaneça e pratique.",
       "feedbackWrong": {
-        "a": "As riquezas aparecem no exemplo dos espinhos, não nessa ligação.",
-        "c": "O foco dos dois textos não é o afastamento da comunidade."
+        "a": "O foco dos dois textos não é o afastamento da comunidade.",
+        "c": "As riquezas aparecem no exemplo dos espinhos, não nessa ligação."
       },
       "hint": "Pense na diferença entre escutar uma mensagem e responder a ela.",
       "learningObjective": "Relacionar a recepção superficial da Palavra ao chamado bíblico para praticá-la.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pouca duração"
+          "text": "solo pedregoso"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "solo pedregoso"
+          "text": "pouca duração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "são, antes, de pouca duração.",
       "feedbackCorrect": "A expressão mostra que a recepção inicial não significa necessariamente permanência.",
       "feedbackWrong": {
-        "b": "A alegria descreve a recepção inicial, não sua permanência.",
-        "c": "O solo identifica o tipo de terreno, mas não afirma por si só a duração."
+        "a": "O solo identifica o tipo de terreno, mas não afirma por si só a duração.",
+        "b": "A alegria descreve a recepção inicial, não sua permanência."
       },
       "hint": "Procure a expressão que descreve quanto tempo essa resposta dura.",
       "learningObjective": "Identificar a evidência textual de que a recepção inicial pode ser passageira.",
@@ -752,28 +752,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A Palavra frutifica quando é recebida de modo que permaneça e produza resultado."
-        },
-        {
-          "id": "b",
           "text": "A recepção verdadeira se reconhece apenas pela emoção do primeiro momento."
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A alegria inicial já é o fruto completo da Palavra."
+        },
+        {
+          "id": "c",
+          "text": "A Palavra frutifica quando é recebida de modo que permaneça e produza resultado."
         },
         {
           "id": "d",
           "text": "A boa terra representa quem nunca enfrenta dificuldades."
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E os que recebem a semente em boa terra são aqueles que ouvem a palavra, a recebem e frutificam",
       "feedbackCorrect": "A boa terra é descrita por ouvir, receber e frutificar, não apenas por uma reação inicial.",
       "feedbackWrong": {
-        "b": "Jesus distingue a alegria inicial da permanência e do fruto.",
-        "c": "O solo pedregoso recebe com alegria, mas não possui raiz e não permanece.",
+        "a": "Jesus distingue a alegria inicial da permanência e do fruto.",
+        "b": "O solo pedregoso recebe com alegria, mas não possui raiz e não permanece.",
         "d": "O texto não afirma que a boa terra nunca enfrenta dificuldades."
       },
       "hint": "Compare o exemplo do solo pedregoso com a descrição da boa terra.",
@@ -842,23 +842,23 @@
       "options": [
         {
           "id": "a",
-          "text": "semente"
+          "text": "raiz"
         },
         {
           "id": "b",
-          "text": "raiz"
+          "text": "semente"
         },
         {
           "id": "c",
           "text": "alegria"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas não possuem raiz em si mesmos",
       "feedbackCorrect": "A raiz representa a firmeza interior que falta aos que não permanecem diante das dificuldades.",
       "feedbackWrong": {
-        "a": "A semente é a Palavra, mas o texto não diz que eles não a possuem.",
+        "b": "A semente é a Palavra, mas o texto não diz que eles não a possuem.",
         "c": "O texto diz que eles recebem a palavra com alegria; o que falta é outra coisa."
       },
       "hint": "Observe o que o texto diz que eles não possuem em si mesmos.",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Permanecer e dar fruto"
+          "text": "Acumular riquezas"
         },
         {
           "id": "b",
@@ -898,16 +898,16 @@
         },
         {
           "id": "c",
-          "text": "Acumular riquezas"
+          "text": "Permanecer e dar fruto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sufocam a palavra, tornando-a infrutífera.",
       "feedbackCorrect": "Marcos mostra o que impede o fruto; João destaca a necessidade de permanecer em Cristo para frutificar.",
       "feedbackWrong": {
-        "b": "Nenhum dos textos ensina que frutificar significa nunca enfrentar perseguição.",
-        "c": "Marcos apresenta a ilusão das riquezas como algo que sufoca a Palavra."
+        "a": "Marcos apresenta a ilusão das riquezas como algo que sufoca a Palavra.",
+        "b": "Nenhum dos textos ensina que frutificar significa nunca enfrentar perseguição."
       },
       "hint": "Compare o que impede o fruto com aquilo que permite produzi-lo.",
       "learningObjective": "Relacionar os obstáculos à frutificação com a necessidade de permanecer em Cristo.",

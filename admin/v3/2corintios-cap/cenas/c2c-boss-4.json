@@ -200,7 +200,7 @@
       "feedbackWrong": {
         "false": "Releia 11:30: gloriar-me-ei na minha fraqueza."
       },
-      "hint": "Veja o objeto de \"gloriar-me-ei\".",
+      "hint": "Note em que Paulo escolhe se gloriar, se for preciso.",
       "learningObjective": "Observar a glória na fraqueza.",
       "evidence": [
         "2 Coríntios 11:30"
@@ -240,7 +240,7 @@
         "a": "Filhos entram na imagem; o que ele não busca são os bens.",
         "c": "Pais entram na imagem; o que ele não busca são os bens."
       },
-      "hint": "Veja o objeto de \"não busco\".",
+      "hint": "Note o contraste entre o que ele recusa e as pessoas.",
       "learningObjective": "Identificar o que Paulo não busca.",
       "evidence": [
         "2 Coríntios 12:14"
@@ -355,20 +355,20 @@
         },
         {
           "id": "b",
-          "text": "pai"
+          "text": "fardo"
         },
         {
           "id": "c",
-          "text": "fardo"
+          "text": "pai"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não serei um fardo",
       "feedbackCorrect": "Ele não será um fardo na terceira visita.",
       "feedbackWrong": {
         "a": "O texto diz fardo.",
-        "b": "A imagem do pai vem depois; aqui nega ser fardo."
+        "c": "A imagem do pai vem depois; aqui nega ser fardo."
       },
       "hint": "Veja o que ele nega ser ao chegar.",
       "learningObjective": "Lembrar que Paulo não será fardo.",
@@ -403,20 +403,20 @@
         },
         {
           "id": "b",
-          "text": "Silêncio sem qualquer consolo"
+          "text": "Alegria e aperfeiçoamento mútuo"
         },
         {
           "id": "c",
-          "text": "Alegria e aperfeiçoamento mútuo"
+          "text": "Silêncio sem qualquer consolo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "alegrem-se, busquem o aperfeiçoamento",
       "feedbackCorrect": "O fechamento pede alegria, aperfeiçoamento e consolo.",
       "feedbackWrong": {
         "a": "O texto pede paz.",
-        "b": "Ele manda consolarem-se mutuamente."
+        "c": "Ele manda consolarem-se mutuamente."
       },
       "hint": "Veja a lista de imperativos finais.",
       "learningObjective": "Ligar o fechamento ao pedido de paz.",
@@ -443,22 +443,22 @@
         },
         {
           "id": "b",
-          "text": "preocupação"
+          "text": "externas"
         },
         {
           "id": "c",
-          "text": "externas"
+          "text": "preocupação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a preocupação com todas as igrejas",
       "feedbackCorrect": "O peso diário é a preocupação com as igrejas.",
       "feedbackWrong": {
         "a": "Circunstâncias externas são o outro lado.",
-        "c": "\"Externas\" descreve as circunstâncias."
+        "b": "\"Externas\" descreve as circunstâncias."
       },
-      "hint": "Veja o que vem depois de \"há o que pesa\".",
+      "hint": "Repare no fardo diário ligado a todas as igrejas.",
       "learningObjective": "Identificar o peso das igrejas.",
       "evidence": [
         "2 Coríntios 11:28"
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Examinem\"; Cristo em vocês vem depois."
       },
-      "hint": "O versículo abre com \"Examinem\".",
+      "hint": "Note o exame da fé e o reconhecimento de Cristo em vocês.",
       "learningObjective": "Reconhecer a sequência do exame.",
       "evidence": [
         "2 Coríntios 13:5"
@@ -558,24 +558,24 @@
       "options": [
         {
           "id": "a",
-          "text": "crucificado"
-        },
-        {
-          "id": "b",
           "text": "fraqueza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "no entanto"
+        },
+        {
+          "id": "c",
+          "text": "crucificado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vive no entanto, pelo poder de Deus",
       "feedbackCorrect": "\"No entanto\" vira a página da fraqueza para o poder.",
       "feedbackWrong": {
-        "a": "Crucificado descreve o fato; o contraste vem depois.",
-        "b": "Fraqueza é o lado da cruz; o marcador é \"no entanto\"."
+        "a": "Fraqueza é o lado da cruz; o marcador é \"no entanto\".",
+        "c": "Crucificado descreve o fato; o contraste vem depois."
       },
       "hint": "Procure a expressão entre a cruz e o viver.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -598,7 +598,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória na fraqueza encontra o poder de Deus em Cristo"
+          "text": "Fraqueza significa ausência total de poder"
         },
         {
           "id": "b",
@@ -606,21 +606,21 @@
         },
         {
           "id": "c",
-          "text": "Fraqueza significa ausência total de poder"
+          "text": "A cruz anula qualquer poder de Deus"
         },
         {
           "id": "d",
-          "text": "A cruz anula qualquer poder de Deus"
+          "text": "A glória na fraqueza acha o poder de Deus em Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "vive no entanto, pelo poder de Deus",
       "feedbackCorrect": "Fraqueza e poder de Deus caminham juntos em Cristo.",
       "feedbackWrong": {
+        "a": "13:4 fala de viver pelo poder de Deus.",
         "b": "11:30 aponta a fraqueza.",
-        "c": "13:4 fala de viver pelo poder de Deus.",
-        "d": "O texto afirma o poder de Deus."
+        "c": "O texto afirma o poder de Deus."
       },
       "hint": "Una glória na fraqueza e poder de Deus.",
       "learningObjective": "Relacionar fraqueza e poder.",
@@ -738,24 +738,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dar também a própria vida"
-        },
-        {
-          "id": "b",
           "text": "Guardar a vida para si"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Amar só quando amado"
+        },
+        {
+          "id": "c",
+          "text": "Dar também a própria vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "me gastarei e ainda me deixarei gastar",
       "feedbackCorrect": "Nos dois textos, Paulo oferece mais que palavras.",
       "feedbackWrong": {
-        "b": "Ele se gasta e se deixa gastar.",
-        "c": "12:15 prevê ser menos amado."
+        "a": "Ele se gasta e se deixa gastar.",
+        "b": "12:15 prevê ser menos amado."
       },
       "hint": "Compare gastar-se e oferecer a vida.",
       "learningObjective": "Relacionar o gasto pelas almas.",
@@ -779,24 +779,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "tesouros"
         },
         {
           "id": "b",
-          "text": "terceira"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "tesouros"
+          "text": "terceira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não busco os bens de vocês, mas a vocês mesmos",
       "feedbackCorrect": "\"Mas\" marca o contraste: bens versus pessoas.",
       "feedbackWrong": {
-        "b": "\"Terceira\" fala da visita.",
-        "c": "\"Tesouros\" entra na imagem dos pais."
+        "a": "\"Tesouros\" entra na imagem dos pais.",
+        "c": "\"Terceira\" fala da visita."
       },
       "hint": "Procure a conjunção entre bens e pessoas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -842,7 +842,7 @@
       "feedbackWrong": {
         "default": "Comece por 11:28; o exame fecha em 13:5."
       },
-      "hint": "Siga preocupação → gasto → exame.",
+      "hint": "Siga o peso das igrejas e o exame que o gasto pelas almas pede.",
       "learningObjective": "Compreender a lógica da etapa.",
       "evidence": [
         "2 Coríntios 11:28",
@@ -940,29 +940,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Gloria-se na fraqueza, busca pessoas e examina a fé"
+          "text": "Busca bens e evita qualquer exame"
         },
         {
           "id": "b",
-          "text": "Só se gasta se for mais amado"
-        },
-        {
-          "id": "c",
           "text": "Usa autoridade só para destruir"
         },
         {
+          "id": "c",
+          "text": "Na fraqueza busca almas e examina a fé"
+        },
+        {
           "id": "d",
-          "text": "Busca bens e evita qualquer exame"
+          "text": "Só se gasta se for mais amado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "gloriar-me-ei no que diz respeito à minha fraqueza",
       "feedbackCorrect": "Fraqueza, cuidado e exame formam o arco.",
       "feedbackWrong": {
-        "b": "12:15 prevê ser menos amado.",
-        "c": "13:10 exclui a destruição.",
-        "d": "12:14 e 13:5 apontam o contrário."
+        "a": "12:14 e 13:5 apontam o contrário.",
+        "b": "13:10 exclui a destruição.",
+        "d": "12:15 prevê ser menos amado."
       },
       "hint": "Una caps. 11, 12 e 13.",
       "learningObjective": "Escolher a leitura sustentável da etapa.",
@@ -1032,26 +1032,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fraqueza"
+          "text": "fama"
         },
         {
           "id": "b",
-          "text": "fama"
+          "text": "fraqueza"
         },
         {
           "id": "c",
           "text": "riqueza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "à minha fraqueza",
       "feedbackCorrect": "O objeto da glória é a fraqueza.",
       "feedbackWrong": {
-        "b": "O texto aponta fraqueza.",
+        "a": "O texto aponta fraqueza.",
         "c": "O texto aponta fraqueza."
       },
-      "hint": "É a última palavra do versículo.",
+      "hint": "Repare no assunto que Paulo escolhe para se gloriar.",
       "learningObjective": "Lembrar o termo da glória de Paulo.",
       "evidence": [
         "2 Coríntios 11:30"
@@ -1084,20 +1084,20 @@
         },
         {
           "id": "b",
-          "text": "Nunca se examine"
+          "text": "Examine-se a si mesmo"
         },
         {
           "id": "c",
-          "text": "Examine-se a si mesmo"
+          "text": "Nunca se examine"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Examinem a si mesmos se realmente estão na fé",
       "feedbackCorrect": "Nos dois textos, o exame começa em si mesmo.",
       "feedbackWrong": {
         "a": "O objeto é a si mesmos.",
-        "b": "Os dois mandam examinar-se."
+        "c": "Os dois mandam examinar-se."
       },
       "hint": "Compare o verbo examinar.",
       "learningObjective": "Ligar o exame em Coríntios.",
@@ -1121,23 +1121,23 @@
       "options": [
         {
           "id": "a",
-          "text": "meu Deus"
+          "text": "não se arrependeram"
         },
         {
           "id": "b",
-          "text": "não se arrependeram"
+          "text": "meu Deus"
         },
         {
           "id": "c",
           "text": "novamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se arrependeram da impureza",
       "feedbackCorrect": "O choro vem de pecados sem arrependimento.",
       "feedbackWrong": {
-        "a": "\"Meu Deus\" introduz o temor.",
+        "b": "\"Meu Deus\" introduz o temor.",
         "c": "\"Novamente\" fala da visita."
       },
       "hint": "Procure o que falta após \"pecaram e\".",

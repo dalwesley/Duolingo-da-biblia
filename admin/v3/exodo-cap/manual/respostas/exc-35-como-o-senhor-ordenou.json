@@ -167,7 +167,7 @@
         "b": "Obra é o que foi visto.",
         "c": "O Senhor ordenou; quem viu é Moisés."
       },
-      "hint": "Quem é o sujeito de \"Viu\"?",
+      "hint": "Note quem vê a obra e depois abençoa.",
       "learningObjective": "Identificar quem inspeciona.",
       "evidence": [
         "Êxodo 39:43"
@@ -181,7 +181,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O tabernáculo, a tenda e os utensílios"
+          "text": "Tabernáculo e tenda"
         },
         {
           "id": "b",
@@ -204,7 +204,7 @@
         "c": "Não são armas.",
         "d": "Trouxeram a obra."
       },
-      "hint": "O que foi trazido a Moisés?",
+      "hint": "Repare nos objetos da habitação levados a Moisés.",
       "learningObjective": "Observar a entrega da obra.",
       "evidence": [
         "Êxodo 39:33"
@@ -248,28 +248,28 @@
       "type": "order"
     },
     {
-      "question": "Em Êxodo 39:32, o que foi concluída?",
+      "question": "Em Êxodo 39:32, o que foi concluído?",
       "verseRef": "Êxodo 39:32",
       "options": [
         {
           "id": "a",
-          "text": "obra"
+          "text": "festa"
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "obra"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "guerra"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "foi concluída toda a obra",
       "feedbackCorrect": "Foi concluída toda a obra do tabernáculo.",
       "feedbackWrong": {
-        "b": "Não é guerra.",
-        "c": "O termo é obra."
+        "a": "O termo é obra.",
+        "c": "Não é guerra."
       },
       "hint": "Concluída toda a ___.",
       "learningObjective": "Lembrar a obra concluída.",
@@ -327,7 +327,7 @@
       "feedbackWrong": {
         "true": "Releia: assim como o SENHOR havia ordenado."
       },
-      "hint": "Veja a expressão \"assim como\".",
+      "hint": "Note se a obra seguiu a ordem recebida.",
       "learningObjective": "Compreender a conformidade.",
       "evidence": [
         "Êxodo 39:42"
@@ -565,7 +565,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Concluir como o Senhor ordenou traz bênção"
+          "text": "Obedecer a ordem traz a bênção"
         },
         {
           "id": "b",
@@ -624,7 +624,7 @@
       "feedbackWrong": {
         "default": "Comece pela obra; Hebreus vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "A obra feita como foi ordenada recebe bênção; Hebreus lembra o modelo.",
       "learningObjective": "Ver o fio da obediência.",
       "evidence": [
         "Êxodo 39:32",
@@ -696,7 +696,7 @@
         "b": "A obra foi concluída.",
         "c": "Houve obediência."
       },
-      "hint": "O que foi concluído?",
+      "hint": "Compare o desfecho da tarefa nos dois textos.",
       "learningObjective": "Ligar obra concluída nos textos.",
       "evidence": [
         "Êxodo 39:32",

@@ -176,7 +176,7 @@
       "feedbackWrong": {
         "false": "O texto atribui o domínio ao Senhor."
       },
-      "hint": "Veja o fim.",
+      "hint": "Note quem Gideão aponta para governar depois das duas recusas.",
       "learningObjective": "Observar o reinado.",
       "evidence": [
         "Juízes 8:23"
@@ -197,24 +197,24 @@
       "options": [
         {
           "id": "a",
-          "text": "éfode"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "Ofra"
+          "text": "éfode"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "Ofra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fez com isso um éfode",
       "feedbackCorrect": "Éfode.",
       "feedbackWrong": {
-        "b": "Ofra é a cidade.",
-        "c": "Israel se prostituiu."
+        "a": "Israel se prostituiu.",
+        "c": "Ofra é a cidade."
       },
       "hint": "Veja o objeto feito.",
       "learningObjective": "Identificar o éfode.",
@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quarenta anos"
+          "text": "Sete semanas"
         },
         {
           "id": "b",
@@ -245,21 +245,21 @@
         },
         {
           "id": "c",
-          "text": "Sete semanas"
+          "text": "Um mês"
         },
         {
           "id": "d",
-          "text": "Um mês"
+          "text": "Quarenta anos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "paz por quarenta anos",
       "feedbackCorrect": "Quarenta anos.",
       "feedbackWrong": {
+        "a": "Não são sete.",
         "b": "Não são três.",
-        "c": "Não são sete.",
-        "d": "Não é um mês."
+        "c": "Não é um mês."
       },
       "hint": "Leia a duração.",
       "learningObjective": "Reconhecer a paz.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pela recusa."
       },
-      "hint": "Quem domina?",
+      "hint": "Compare a recusa pessoal com a do filho; quem governa é o SENHOR.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 8:23"
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "laço"
-        },
-        {
-          "id": "b",
           "text": "trono"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "templo"
+        },
+        {
+          "id": "c",
+          "text": "laço"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "isso se tornou um laço para Gideão e sua casa",
       "feedbackCorrect": "Laço.",
       "feedbackWrong": {
-        "b": "Não é trono.",
-        "c": "Não é templo."
+        "a": "Não é trono.",
+        "b": "Não é templo."
       },
       "hint": "Veja o resultado.",
       "learningObjective": "Lembrar laço.",
@@ -379,11 +379,11 @@
         },
         {
           "id": "b",
-          "text": "Recusa do ouro"
+          "text": "Sem midianitas"
         },
         {
           "id": "c",
-          "text": "Sem midianitas"
+          "text": "Recusa do ouro"
         }
       ],
       "correctOptionId": "a",
@@ -391,10 +391,10 @@
       "evidenceSpan": "Domina sobre nós",
       "feedbackCorrect": "Pedido de reinado.",
       "feedbackWrong": {
-        "b": "Há pedido.",
-        "c": "Há midianitas no passado."
+        "b": "Há midianitas no passado.",
+        "c": "Há pedido."
       },
-      "hint": "O que pedem?",
+      "hint": "Note o convite do povo para Gideão e para a linhagem dele.",
       "learningObjective": "Ligar pedido e recusa.",
       "evidence": [
         "Juízes 8:22"
@@ -450,26 +450,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
-        },
-        {
-          "id": "b",
           "text": "filho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "SENHOR"
+        },
+        {
+          "id": "c",
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém Gideão lhes disse",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Filho é recusado.",
-        "c": "SENHOR é quem domina."
+        "a": "Filho é recusado.",
+        "b": "SENHOR é quem domina."
       },
-      "hint": "Olhe o início.",
+      "hint": "Repare na virada da fala de Gideão diante do pedido.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Juízes 8:23"
@@ -490,28 +490,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Fez o éfode; e Israel se prostituiu"
-        },
-        {
-          "id": "b",
           "text": "Fez o éfode; e ninguém tocou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Recusou o ouro; e Ofra fechou"
+        },
+        {
+          "id": "c",
+          "text": "Fez o éfode; e Israel se prostituiu"
         },
         {
           "id": "d",
           "text": "Aceitou o trono; e houve idolatria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todo Israel se prostituiu ali após ele",
       "feedbackCorrect": "Éfode e prostituição.",
       "feedbackWrong": {
-        "b": "Há prostituição.",
-        "c": "Há ouro.",
+        "a": "Há prostituição.",
+        "b": "Há ouro.",
         "d": "Há recusa do trono."
       },
       "hint": "Leia o após.",
@@ -572,35 +572,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Juízes 8:23, complete: nem meu filho ___ sobre vocês.",
-      "prompt": "Em Juízes 8:23, complete: nem meu filho ___ sobre vocês.",
-      "cue": "Em Juízes 8:23, complete: nem meu filho ___ sobre vocês.",
+      "question": "Em Juízes 8:23, complete: nem meu ___ dominará sobre vocês.",
+      "prompt": "Em Juízes 8:23, complete: nem meu ___ dominará sobre vocês.",
+      "cue": "Em Juízes 8:23, complete: nem meu ___ dominará sobre vocês.",
       "verseRef": "Juízes 8:23",
       "passageText": "Porém Gideão lhes disse: \"Não dominarei sobre vocês, nem meu filho dominará sobre vocês; o SENHOR dominará sobre vocês.\"",
-      "template": "Porém Gideão lhes disse: \"Não dominarei sobre vocês, nem meu filho ___ sobre vocês; o SENHOR dominará sobre vocês.\"",
+      "template": "Porém Gideão lhes disse: \"Não dominarei sobre vocês, nem meu ___ dominará sobre vocês; o SENHOR dominará sobre vocês.\"",
       "options": [
         {
           "id": "a",
-          "text": "dominará"
+          "text": "servo"
         },
         {
           "id": "b",
-          "text": "desaparecerá"
+          "text": "filho"
         },
         {
           "id": "c",
-          "text": "calará"
+          "text": "irmão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o SENHOR dominará sobre vocês",
-      "feedbackCorrect": "Dominará.",
+      "feedbackCorrect": "Filho.",
       "feedbackWrong": {
-        "b": "Não é desaparecerá.",
-        "c": "Não é calará."
+        "a": "Gideão fala de quem herdaria o reino.",
+        "c": "Gideão não fala do irmão."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note quem Gideão recusa logo depois de recusar a si.",
       "learningObjective": "Lembrar dominará.",
       "evidence": [
         "Juízes 8:23"
@@ -629,23 +629,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ídolos viram laço"
+          "text": "Éfode sem risco"
         },
         {
           "id": "b",
-          "text": "Éfode sem risco"
+          "text": "Ídolos viram laço"
         },
         {
           "id": "c",
           "text": "Paz sem Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isso se tornou um laço",
       "feedbackCorrect": "Laço idólatra.",
       "feedbackWrong": {
-        "b": "Há risco.",
+        "a": "Há risco.",
         "c": "Há Deus."
       },
       "hint": "Compare o laço.",
@@ -709,11 +709,11 @@
         },
         {
           "id": "b",
-          "text": "colocou"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "colocou"
         }
       ],
       "correctOptionId": "a",
@@ -721,8 +721,8 @@
       "evidenceSpan": "todo Israel se prostituiu ali após ele",
       "feedbackCorrect": "Prostituiu.",
       "feedbackWrong": {
-        "b": "Colocou é o éfode.",
-        "c": "Casa sofre o laço."
+        "b": "Casa sofre o laço.",
+        "c": "Colocou é o éfode."
       },
       "hint": "Veja o que Israel fez.",
       "learningObjective": "Tocar prostituiu.",
@@ -745,11 +745,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Confessa o Senhor; porém o éfode vira laço"
+          "text": "A confissão cancela todo risco"
         },
         {
           "id": "b",
-          "text": "A confissão cancela todo risco"
+          "text": "Sem paz não há laço"
         },
         {
           "id": "c",
@@ -757,17 +757,17 @@
         },
         {
           "id": "d",
-          "text": "Sem paz não há laço"
+          "text": "Confissão certa, éfode laço"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o SENHOR dominará sobre vocês",
       "feedbackCorrect": "Confissão e laço juntos.",
       "feedbackWrong": {
-        "b": "Há risco.",
-        "c": "Há laço.",
-        "d": "Há paz."
+        "a": "Há risco.",
+        "b": "Há paz.",
+        "c": "Há laço."
       },
       "hint": "Una 8:23 e 8:27.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Domina"
-        },
-        {
-          "id": "b",
           "text": "Foge"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cala"
+        },
+        {
+          "id": "c",
+          "text": "Domina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Domina sobre nós",
       "feedbackCorrect": "Domina.",
       "feedbackWrong": {
-        "b": "Não é Foge.",
-        "c": "Não é Cala."
+        "a": "Não é Foge.",
+        "b": "Não é Cala."
       },
       "hint": "Veja o imperativo.",
       "learningObjective": "Lembrar Domina.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A mim me rejeitaram"
+          "text": "Esqueça o Senhor"
         },
         {
           "id": "b",
-          "text": "Aceite o rei humano"
+          "text": "A mim me rejeitaram"
         },
         {
           "id": "c",
-          "text": "Esqueça o Senhor"
+          "text": "Aceite o rei humano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o SENHOR dominará sobre vocês",
       "feedbackCorrect": "Reinado do Senhor.",
       "feedbackWrong": {
-        "b": "Não aceitar.",
-        "c": "Não esquecer."
+        "a": "Não esquecer.",
+        "c": "Não aceitar."
       },
       "hint": "Compare o reinado.",
       "learningObjective": "Ligar a Samuel.",

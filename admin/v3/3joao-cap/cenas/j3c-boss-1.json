@@ -179,7 +179,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma isso."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a avaliação ligada ao amor testemunhado.",
       "learningObjective": "Observar a avaliação do receber.",
       "evidence": [
         "3 João 1:6"
@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "verdade"
-        },
-        {
-          "id": "b",
           "text": "irmãos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cooperadores"
+        },
+        {
+          "id": "c",
+          "text": "verdade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cooperadores da verdade",
       "feedbackCorrect": "Tornamo-nos cooperadores da verdade.",
       "feedbackWrong": {
-        "a": "Cooperamos com a verdade; ela não é o que nos tornamos.",
-        "b": "Irmãos são os acolhidos, não o que nos tornamos."
+        "a": "Gentios não sustentam os missionários.",
+        "c": "Primazia é o desejo de Diótrefes."
       },
       "hint": "Veja o fim do propósito.",
       "learningObjective": "Identificar o resultado do acolher.",
@@ -240,31 +240,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Impede os que desejam acolher e os expulsa"
+          "text": "Acolhe com alegria os irmãos"
         },
         {
           "id": "b",
-          "text": "Envia ajuda aos gentios"
-        },
-        {
-          "id": "c",
           "text": "Imita o bem de Gaio"
         },
         {
+          "id": "c",
+          "text": "Envia ajuda aos gentios"
+        },
+        {
           "id": "d",
-          "text": "Acolhe com alegria os irmãos"
+          "text": "Impede e expulsa quem quer acolher"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "impedir os que desejam acolhê-los, expulsando-os da igreja",
       "feedbackCorrect": "Ele impede e expulsa.",
       "feedbackWrong": {
-        "b": "Os missionários não recebem dos gentios.",
-        "c": "Ele é o contraste do bem.",
-        "d": "Ele não recebe."
+        "a": "Ele não recebe.",
+        "b": "Ele é o contraste do bem.",
+        "c": "Os missionários não recebem dos gentios."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note quem ele tira da igreja.",
       "learningObjective": "Reconhecer as obras de Diótrefes.",
       "evidence": [
         "3 João 1:10"
@@ -308,7 +308,7 @@
       "feedbackWrong": {
         "default": "Comece com não imite."
       },
-      "hint": "O contraste mau/bom abre o versículo.",
+      "hint": "Siga o contraste rumo a quem é a fonte.",
       "learningObjective": "Seguir a ordem do v.11.",
       "evidence": [
         "3 João 1:11"
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "gentios"
+          "text": "irmãos"
         },
         {
           "id": "b",
-          "text": "estrangeiros"
+          "text": "gentios"
         },
         {
           "id": "c",
-          "text": "irmãos"
+          "text": "estrangeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sem receber nada dos gentios",
       "feedbackCorrect": "Saíram sem receber dos gentios.",
       "feedbackWrong": {
-        "b": "Estrangeiros são acolhidos por Gaio.",
-        "c": "Irmãos são quem acolhe."
+        "a": "Irmãos são quem acolhe.",
+        "c": "Estrangeiros são acolhidos por Gaio."
       },
       "hint": "É o complemento depois de dos.",
       "learningObjective": "Lembrar de quem não recebem.",
@@ -418,7 +418,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Amado"
+          "text": "estrangeiros"
         },
         {
           "id": "b",
@@ -426,18 +426,18 @@
         },
         {
           "id": "c",
-          "text": "estrangeiros"
+          "text": "Amado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mesmo quando em relação aos estrangeiros",
       "feedbackCorrect": "Também serve aos estrangeiros.",
       "feedbackWrong": {
-        "a": "Amado é como João chama Gaio.",
-        "b": "O \"também\" aponta para além dos irmãos: os estrangeiros."
+        "b": "Gentios aparecem no v.7.",
+        "c": "Diótrefes é o contraste."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note a quem a fidelidade também alcança.",
       "learningObjective": "Identificar o alcance do serviço.",
       "evidence": [
         "3 João 1:5"
@@ -481,7 +481,7 @@
       "feedbackWrong": {
         "default": "Comece com Portanto."
       },
-      "hint": "O propósito fecha.",
+      "hint": "Siga a ação rumo ao motivo que a justifica.",
       "learningObjective": "Seguir a ordem do v.8.",
       "evidence": [
         "3 João 1:8"
@@ -537,24 +537,24 @@
       "options": [
         {
           "id": "a",
-          "text": "primazia"
-        },
-        {
-          "id": "b",
           "text": "igreja"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "porém"
+        },
+        {
+          "id": "c",
+          "text": "primazia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém Diótrefes",
       "feedbackCorrect": "Porém introduz Diótrefes.",
       "feedbackWrong": {
-        "a": "Primazia é o desejo dele.",
-        "b": "Igreja é o destinatário."
+        "a": "Igreja é o destinatário.",
+        "c": "Primazia é o desejo dele."
       },
       "hint": "Procure a partícula de contraste.",
       "learningObjective": "Tocar o marcador.",
@@ -577,7 +577,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Impedir o acolher é imitar o bem"
+          "text": "Acolher e imitar o bem vêm de Deus"
         },
         {
           "id": "b",
@@ -585,20 +585,20 @@
         },
         {
           "id": "c",
-          "text": "Cooperar acolhendo e imitar o bem procedem de Deus"
+          "text": "Impedir o acolher é imitar o bem"
         },
         {
           "id": "d",
           "text": "Praticar o mal ainda vê a Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Aquele que pratica o bem é procedente de Deus",
       "feedbackCorrect": "Acolher/cooperar e imitar o bem formam o padrão.",
       "feedbackWrong": {
-        "a": "Impedir é o mal.",
         "b": "Primazia descreve Diótrefes.",
+        "c": "Impedir é o mal.",
         "d": "O mal nunca viu a Deus."
       },
       "hint": "Una cooperação e bem.",
@@ -673,11 +673,11 @@
         },
         {
           "id": "b",
-          "text": "acolhendo"
+          "text": "enviando"
         },
         {
           "id": "c",
-          "text": "enviando"
+          "text": "acolhendo"
         }
       ],
       "correctOptionId": "a",
@@ -685,8 +685,8 @@
       "evidenceSpan": "expulsando-os da igreja",
       "feedbackCorrect": "Ele expulsa da igreja.",
       "feedbackWrong": {
-        "b": "Ele não acolhe.",
-        "c": "Enviando não está no texto."
+        "b": "Enviando não está no texto.",
+        "c": "Ele não acolhe."
       },
       "hint": "É o gerúndio no fim.",
       "learningObjective": "Lembrar a ação final de Diótrefes.",
@@ -721,20 +721,20 @@
         },
         {
           "id": "b",
-          "text": "Primazia na igreja"
+          "text": "Hospitalidade a estrangeiros"
         },
         {
           "id": "c",
-          "text": "Hospitalidade a estrangeiros"
+          "text": "Primazia na igreja"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mesmo quando em relação aos estrangeiros",
       "feedbackCorrect": "Ambos valorizam acolher estrangeiros.",
       "feedbackWrong": {
         "a": "Expulsar é o mal.",
-        "b": "Primazia não é a ponte."
+        "c": "Primazia não é a ponte."
       },
       "hint": "Compare o acolher de estrangeiros.",
       "learningObjective": "Ligar a hospitalidade.",
@@ -757,23 +757,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "Amado"
         },
         {
           "id": "b",
-          "text": "Amado"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "mal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas sim o que é bom",
       "feedbackCorrect": "Mas vira para o bem.",
       "feedbackWrong": {
-        "b": "Amado é o vocativo.",
+        "a": "Amado é o vocativo.",
         "c": "Mal é o que se rejeita."
       },
       "hint": "Procure a partícula antes de sim.",
@@ -857,7 +857,7 @@
       "feedbackWrong": {
         "true": "O veredito desmente a procedência divina."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note quem nunca viu a Deus.",
       "learningObjective": "Rejeitar a leitura do mal como de Deus.",
       "evidence": [
         "3 João 1:11"
@@ -878,11 +878,11 @@
       "options": [
         {
           "id": "a",
-          "text": "palavras"
+          "text": "igreja"
         },
         {
           "id": "b",
-          "text": "igreja"
+          "text": "palavras"
         },
         {
           "id": "c",
@@ -894,8 +894,8 @@
       "evidenceSpan": "impedir os que desejam acolhê-los",
       "feedbackCorrect": "Ele impede quem deseja acolher.",
       "feedbackWrong": {
-        "a": "Palavras maliciosas são outra obra.",
-        "b": "Igreja é de onde expulsa."
+        "a": "Igreja é de onde expulsa.",
+        "b": "Palavras maliciosas são outra obra."
       },
       "hint": "Veja o verbo sobre os que desejam acolher.",
       "learningObjective": "Sustentar a ação.",
@@ -918,29 +918,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Acolher e praticar o bem; recusar primazia que impede"
-        },
-        {
-          "id": "b",
-          "text": "O mal ainda vê a Deus"
-        },
-        {
-          "id": "c",
           "text": "Primazia e expulsão são boas ações"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Acolher e o bem; recusar a primazia"
+        },
+        {
+          "id": "c",
           "text": "Cooperar dispensa acolher"
+        },
+        {
+          "id": "d",
+          "text": "O mal ainda vê a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não imite o que é mau, mas sim o que é bom",
       "feedbackCorrect": "Acolher, cooperar e imitar o bem formam o padrão.",
       "feedbackWrong": {
-        "b": "O mal nunca viu a Deus.",
-        "c": "Diótrefes é o contraste.",
-        "d": "Acolher faz cooperadores."
+        "a": "Diótrefes é o contraste.",
+        "c": "Acolher faz cooperadores.",
+        "d": "O mal nunca viu a Deus."
       },
       "hint": "Una Gaio e o v.11.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1014,11 +1014,11 @@
         },
         {
           "id": "b",
-          "text": "impedidor"
+          "text": "primaz"
         },
         {
           "id": "c",
-          "text": "primaz"
+          "text": "impedidor"
         }
       ],
       "correctOptionId": "a",
@@ -1026,8 +1026,8 @@
       "evidenceSpan": "é procedente de Deus",
       "feedbackCorrect": "O bem marca a procedência de Deus.",
       "feedbackWrong": {
-        "b": "Impedir é obra de Diótrefes.",
-        "c": "Primazia é o desejo dele."
+        "b": "Primazia é o desejo dele.",
+        "c": "Impedir é obra de Diótrefes."
       },
       "hint": "É o adjetivo depois de é.",
       "learningObjective": "Lembrar o termo da origem.",
@@ -1098,26 +1098,26 @@
       "options": [
         {
           "id": "a",
-          "text": "igreja"
+          "text": "boa ação"
         },
         {
           "id": "b",
-          "text": "amor"
+          "text": "igreja"
         },
         {
           "id": "c",
-          "text": "boa ação"
+          "text": "amor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estarás fazendo uma boa ação",
       "feedbackCorrect": "Receber dignamente é boa ação.",
       "feedbackWrong": {
-        "a": "Igreja é onde testemunharam.",
-        "b": "Amor é o que testemunharam."
+        "b": "Igreja é onde testemunharam.",
+        "c": "Amor é o que testemunharam."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o nome do gesto digno de Deus.",
       "learningObjective": "Sustentar a avaliação.",
       "evidence": [
         "3 João 1:6"

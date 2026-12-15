@@ -159,7 +159,7 @@
       "feedbackWrong": {
         "false": "O verso marca o oitavo dia."
       },
-      "hint": "Veja o dia da circuncisão.",
+      "hint": "Note o corte marcado para esse dia.",
       "learningObjective": "Julgar uma afirmação pelo texto (12:3).",
       "evidence": [
         "Levítico 12:3"
@@ -180,24 +180,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pombinha"
+          "text": "cordeiro"
         },
         {
           "id": "b",
-          "text": "rolinha"
+          "text": "pombinha"
         },
         {
           "id": "c",
-          "text": "cordeiro"
+          "text": "rolinha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um cordeiro de um ano como holocausto",
       "feedbackCorrect": "O cordeiro era o holocausto; a ave, a oferta pelo pecado.",
       "feedbackWrong": {
-        "a": "A pombinha era para o pecado.",
-        "b": "A rolinha também era para o pecado."
+        "b": "A pombinha era para o pecado.",
+        "c": "A rolinha também era para o pecado."
       },
       "hint": "Veja o animal de um ano.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (12:6).",
@@ -224,7 +224,7 @@
         },
         {
           "id": "b",
-          "text": "Trazia um boi emprestado do vizinho"
+          "text": "Trazia duas rolas ou dois pombinhos"
         },
         {
           "id": "c",
@@ -232,17 +232,17 @@
         },
         {
           "id": "d",
-          "text": "Trazia duas rolas ou dois pombinhos"
+          "text": "Trazia um boi emprestado do vizinho"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tomará duas rolas ou dois pombinhos",
       "feedbackCorrect": "A lei cabe no bolso do pobre.",
       "feedbackWrong": {
         "a": "O verso diz que ela será purificada.",
-        "b": "O boi não é citado.",
-        "c": "Não há pagamento em prata."
+        "c": "Não há pagamento em prata.",
+        "d": "O boi não é citado."
       },
       "hint": "Veja as aves do verso.",
       "learningObjective": "Escolher a leitura que o texto sustenta (12:8).",
@@ -358,23 +358,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem é pobre também pode ser purificada"
+          "text": "Só os ricos podiam ser purificados"
         },
         {
           "id": "b",
-          "text": "Só os ricos podiam ser purificados"
+          "text": "Quem é pobre também pode ser purificada"
         },
         {
           "id": "c",
           "text": "O pobre fica fora do santuário para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se a sua condição não permitir trazer um cordeiro",
       "feedbackCorrect": "Deus prevê a pobreza e abre caminho.",
       "feedbackWrong": {
-        "b": "O verso dá outra saída ao pobre.",
+        "a": "O verso dá outra saída ao pobre.",
         "c": "Ela será purificada."
       },
       "hint": "Veja o que acontece se ela não tiver cordeiro.",
@@ -433,23 +433,23 @@
       "options": [
         {
           "id": "a",
-          "text": "purificação"
+          "text": "santuário"
         },
         {
           "id": "b",
-          "text": "santuário"
+          "text": "purificação"
         },
         {
           "id": "c",
           "text": "dias"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem entrará no santuário",
       "feedbackCorrect": "O tempo de purificação a afastava do santuário.",
       "feedbackWrong": {
-        "a": "Purificação é o período.",
+        "b": "Purificação é o período.",
         "c": "Dias é a contagem."
       },
       "hint": "Veja o lugar santo do verso.",
@@ -473,29 +473,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O sacerdote faz expiação e ela fica purificada"
-        },
-        {
-          "id": "b",
-          "text": "Ela paga pelo pecado de ter um filho"
-        },
-        {
-          "id": "c",
           "text": "Ela ganha um lugar entre os sacerdotes"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ela recebe o filho de volta do altar"
+        },
+        {
+          "id": "c",
+          "text": "Ela paga pelo pecado de ter um filho"
+        },
+        {
+          "id": "d",
+          "text": "O sacerdote faz expiação e ela fica purificada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "por ela fará expiação; e ela será purificada",
       "feedbackCorrect": "A oferta a devolve ao culto.",
       "feedbackWrong": {
-        "b": "Ter filho não é chamado de pecado.",
-        "c": "Não há cargo para ela.",
-        "d": "O menino não vai ao altar."
+        "a": "Não há cargo para ela.",
+        "b": "O menino não vai ao altar.",
+        "c": "Ter filho não é chamado de pecado."
       },
       "hint": "Veja os dois verbos do verso 7.",
       "learningObjective": "Escolher a leitura que o texto sustenta (12:6–7).",
@@ -687,23 +687,23 @@
       "options": [
         {
           "id": "a",
-          "text": "filho"
+          "text": "fluxo"
         },
         {
           "id": "b",
-          "text": "fluxo"
+          "text": "filho"
         },
         {
           "id": "c",
           "text": "lei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ela será purificada do fluxo de seu sangue",
       "feedbackCorrect": "A impureza vinha do sangue do parto.",
       "feedbackWrong": {
-        "a": "O filho não é impureza.",
+        "b": "O filho não é impureza.",
         "c": "A lei é a regra."
       },
       "hint": "Veja o que sai do corpo no parto.",
@@ -727,29 +727,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele aceita só quem pode pagar caro"
-        },
-        {
-          "id": "b",
           "text": "Ele faz o caminho caber em quem tem pouco"
         },
         {
+          "id": "b",
+          "text": "Ele prefere aves a cordeiros"
+        },
+        {
           "id": "c",
-          "text": "Ele dispensa o pobre de qualquer oferta"
+          "text": "Ele aceita só quem pode pagar caro"
         },
         {
           "id": "d",
-          "text": "Ele prefere aves a cordeiros"
+          "text": "Ele dispensa o pobre de qualquer oferta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se a sua condição não permitir trazer um cordeiro",
       "feedbackCorrect": "Deus ajusta a oferta à condição da mãe.",
       "feedbackWrong": {
-        "a": "O pobre também é aceito.",
-        "c": "O pobre ainda traz duas aves.",
-        "d": "O cordeiro é a regra; as aves, a saída."
+        "b": "O cordeiro é a regra; as aves, a saída.",
+        "c": "O pobre também é aceito.",
+        "d": "O pobre ainda traz duas aves."
       },
       "hint": "Veja para quem é a regra das aves.",
       "learningObjective": "Escolher a leitura que o texto sustenta (12:8).",
@@ -795,7 +795,7 @@
       "feedbackWrong": {
         "default": "A circuncisão vem depois dos sete dias."
       },
-      "hint": "Pense no dia que vem depois dos sete.",
+      "hint": "Olhe: a mãe fica impura porque o menino nasceu.",
       "learningObjective": "Reconhecer a sequência do texto (12:2–3).",
       "evidence": [
         "Levítico 12:2–3"
@@ -817,24 +817,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ano"
-        },
-        {
-          "id": "b",
           "text": "mês"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "semana"
+        },
+        {
+          "id": "c",
+          "text": "ano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um cordeiro de um ano",
       "feedbackCorrect": "O cordeiro era jovem, de um ano.",
       "feedbackWrong": {
-        "b": "O verso não fala de mês.",
-        "c": "Uma semana não é a idade citada."
+        "a": "O verso não fala de mês.",
+        "b": "Uma semana não é a idade citada."
       },
       "hint": "Veja a idade do animal para o holocausto.",
       "learningObjective": "Lembrar a palavra exata do versículo (12:6).",
@@ -869,20 +869,20 @@
         },
         {
           "id": "b",
-          "text": "Jesus nasce sob a lei"
+          "text": "A lei termina antes de Jesus"
         },
         {
           "id": "c",
-          "text": "A lei termina antes de Jesus"
+          "text": "Jesus nasce sob a lei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se uma mulher conceber e tiver um menino",
       "feedbackCorrect": "Paulo diz que o Filho nasceu de mulher, sob a lei.",
       "feedbackWrong": {
         "a": "Paulo diz sob a lei.",
-        "c": "Jesus nasce sob ela."
+        "b": "Jesus nasce sob ela."
       },
       "hint": "Veja como Paulo descreve o nascimento do Filho.",
       "learningObjective": "Ligar o versículo ao seu contexto (12:2).",

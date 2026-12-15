@@ -261,25 +261,25 @@
         },
         {
           "id": "b",
-          "text": "Dois anjos e o mendigo Lázaro"
-        },
-        {
-          "id": "c",
           "text": "Dez leprosos vindos da aldeia"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Um fariseu e um publicano"
+        },
+        {
+          "id": "d",
+          "text": "Dois anjos e o mendigo Lázaro"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um fariseu e o outro, um publicano",
       "feedbackCorrect": "Os dois que sobem ao templo para orar são um fariseu e um publicano.",
       "feedbackWrong": {
         "a": "Zaqueu está em Jericó; aqui dois homens sobem ao templo para orar.",
-        "b": "Anjos levam Lázaro ao seio de Abraão; no templo estão fariseu e publicano.",
-        "c": "Os dez leprosos aparecem no caminho, não nesta subida ao templo."
+        "b": "Os dez leprosos aparecem no caminho, não nesta subida ao templo.",
+        "d": "Anjos levam Lázaro ao seio de Abraão; no templo estão fariseu e publicano."
       },
       "hint": "Leia quem são os dois homens no fim do versículo.",
       "learningObjective": "Observar quem sobe ao templo com o propósito de orar.",
@@ -347,23 +347,23 @@
       "options": [
         {
           "id": "a",
-          "text": "moedas"
+          "text": "migalhas"
         },
         {
           "id": "b",
-          "text": "migalhas"
+          "text": "moedas"
         },
         {
           "id": "c",
           "text": "frutas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "das migalhas que caíam",
       "feedbackCorrect": "Lázaro desejava as migalhas que caíam da mesa do rico.",
       "feedbackWrong": {
-        "a": "O texto não fala em moedas; o que caía da mesa eram migalhas.",
+        "b": "O texto não fala em moedas; o que caía da mesa eram migalhas.",
         "c": "O texto não fala em frutas; o que caía da mesa eram migalhas."
       },
       "hint": "Veja o que caía da mesa do rico.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jejum prova a justiça"
-        },
-        {
-          "id": "b",
           "text": "Bens repartidos aos pobres"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Multidão escolhe o hóspede"
+        },
+        {
+          "id": "c",
+          "text": "Jejum prova a justiça"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "resolvo dar aos pobres a metade dos meus bens",
       "feedbackCorrect": "Zaqueu reparte a metade dos bens com os pobres ao receber Jesus.",
       "feedbackWrong": {
-        "a": "Jejum e dízimo são a fala do fariseu, não a decisão de Zaqueu.",
-        "c": "A multidão murmura contra a hospedagem; não escolhe a casa."
+        "b": "A multidão murmura contra a hospedagem; não escolhe a casa.",
+        "c": "Jejum e dízimo são a fala do fariseu, não a decisão de Zaqueu."
       },
       "hint": "Veja o que ele resolve fazer com a metade dos bens.",
       "learningObjective": "Ligar a decisão de Zaqueu sobre os bens ao que muda em sua casa.",
@@ -439,11 +439,11 @@
         },
         {
           "id": "b",
-          "text": "homem"
+          "text": "rico"
         },
         {
           "id": "c",
-          "text": "rico"
+          "text": "homem"
         }
       ],
       "correctOptionId": "a",
@@ -451,8 +451,8 @@
       "evidenceSpan": "homem chamado Zaqueu",
       "feedbackCorrect": "O maioral dos publicanos tem nome: Zaqueu, e o texto o diz rico.",
       "feedbackWrong": {
-        "b": "Homem abre a frase; o nome próprio vem depois de chamado.",
-        "c": "Rico é uma condição dele, não o nome pedido."
+        "b": "Rico é uma condição dele, não o nome pedido.",
+        "c": "Homem abre a frase; o nome próprio vem depois de chamado."
       },
       "hint": "Veja quem é apresentado logo no início do versículo.",
       "learningObjective": "Identificar o nome do maioral dos publicanos em Jericó.",
@@ -533,7 +533,7 @@
       "feedbackWrong": {
         "true": "O desejo de atravessar aparece, e a frase diz que a passagem não ocorre."
       },
-      "hint": "Leia o resultado para quem deseja ir de um lado ao outro.",
+      "hint": "O abismo está fixo, e a travessia é negada nos dois sentidos.",
       "learningObjective": "Compreender que o abismo impede a passagem nos dois sentidos.",
       "evidence": [
         "Lucas 16:26"
@@ -554,7 +554,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "publicano"
         },
         {
           "id": "b",
@@ -562,16 +562,16 @@
         },
         {
           "id": "c",
-          "text": "publicano"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O publicano, porém",
       "feedbackCorrect": "Porém abre o contraste e distingue a postura que vem em seguida.",
       "feedbackWrong": {
-        "b": "Distância diz onde ele ficou, não a palavra que marca o contraste.",
-        "c": "Publicano é quem ora; a palavra de contraste vem logo depois."
+        "a": "Publicano é quem ora; a palavra de contraste vem logo depois.",
+        "b": "Distância diz onde ele ficou, não a palavra que marca o contraste."
       },
       "hint": "Ela vem logo depois do sujeito, antes da postura.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na oração do publicano.",
@@ -598,7 +598,7 @@
         },
         {
           "id": "b",
-          "text": "Bens e males da vida agora se invertem"
+          "text": "Lembrar os bens apaga a separação"
         },
         {
           "id": "c",
@@ -606,17 +606,17 @@
         },
         {
           "id": "d",
-          "text": "Lembrar os bens apaga a separação"
+          "text": "Bens e males da vida agora se invertem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "ele está consolado; tu, em tormentos",
       "feedbackCorrect": "O rico teve bens e agora sofre; Lázaro teve males e agora é consolado.",
       "feedbackWrong": {
         "a": "O consolo fica com Lázaro; o tormento fica com o rico.",
-        "c": "Quem pede água é o rico; quem está consolado é Lázaro.",
-        "d": "A lembrança não apaga a diferença; ela torna o contraste visível."
+        "b": "A lembrança não apaga a diferença; ela torna o contraste visível.",
+        "c": "Quem pede água é o rico; quem está consolado é Lázaro."
       },
       "hint": "Compare o que cada um teve na vida com o que tem agora.",
       "learningObjective": "Relacionar os bens e os males da vida com o consolo e o tormento.",
@@ -733,11 +733,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O templo encerra a oração"
+          "text": "O jejum garante o prêmio"
         },
         {
           "id": "b",
-          "text": "O jejum garante o prêmio"
+          "text": "O templo encerra a oração"
         },
         {
           "id": "c",
@@ -749,8 +749,8 @@
       "evidenceSpan": "quem a si mesmo se humilha será exaltado",
       "feedbackCorrect": "Lucas e Mateus afirmam que quem se humilha será exaltado.",
       "feedbackWrong": {
-        "a": "O templo é o lugar da parábola; a ponte é o destino de quem se humilha.",
-        "b": "O jejum é a lista do fariseu; os dois textos falam de humildade."
+        "a": "O jejum é a lista do fariseu; os dois textos falam de humildade.",
+        "b": "O templo é o lugar da parábola; a ponte é o destino de quem se humilha."
       },
       "hint": "Compare o destino de quem se abaixa nos dois textos.",
       "learningObjective": "Relacionar a sentença de Lucas 18:14 com a mesma sentença em Mateus.",
@@ -774,24 +774,24 @@
       "options": [
         {
           "id": "a",
-          "text": "curado"
-        },
-        {
-          "id": "b",
           "text": "retornou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "glória"
+        },
+        {
+          "id": "c",
+          "text": "curado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "retornou, dando glória a Deus",
       "feedbackCorrect": "Retornou mostra a volta: ele percebe a cura e volta dando glória a Deus.",
       "feedbackWrong": {
-        "a": "Curado é o que ele percebeu; a volta está no verbo seguinte.",
-        "c": "Glória é o que ele dá a Deus; a volta está no verbo anterior."
+        "b": "Glória é o que ele dá a Deus; a volta está no verbo anterior.",
+        "c": "Curado é o que ele percebeu; a volta está no verbo seguinte."
       },
       "hint": "Procure o verbo entre a cura e o louvor a Deus.",
       "learningObjective": "Reconhecer a ação que muda a cena depois da purificação.",
@@ -895,11 +895,11 @@
       "options": [
         {
           "id": "a",
-          "text": "peito"
+          "text": "céu"
         },
         {
           "id": "b",
-          "text": "céu"
+          "text": "peito"
         },
         {
           "id": "c",
@@ -911,8 +911,8 @@
       "evidenceSpan": "a mim, pecador",
       "feedbackCorrect": "Ele se nomeia pecador: a oração pede misericórdia, sem lista de obras.",
       "feedbackWrong": {
-        "a": "O peito é o gesto de dor; o nome que ele se dá vem no fim da fala.",
-        "b": "Céu é para onde ele não levanta os olhos, não o nome que se dá."
+        "a": "Céu é para onde ele não levanta os olhos, não o nome que se dá.",
+        "b": "O peito é o gesto de dor; o nome que ele se dá vem no fim da fala."
       },
       "hint": "Olhe como a oração dele termina.",
       "learningObjective": "Localizar a palavra que sustenta a leitura de quem se reconhece pecador.",
@@ -935,7 +935,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A multidão aprova a hospedagem com pecador"
+          "text": "A murmuração não impede a restituição de Zaqueu"
         },
         {
           "id": "b",
@@ -943,20 +943,20 @@
         },
         {
           "id": "c",
-          "text": "A murmuração não impede a restituição de Zaqueu"
+          "text": "A multidão aprova a hospedagem com pecador"
         },
         {
           "id": "d",
           "text": "Zaqueu pede que a cidade pague a dívida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "restituo quatro vezes mais",
       "feedbackCorrect": "Depois da murmuração, Zaqueu reparte bens e restitui quatro vezes.",
       "feedbackWrong": {
-        "a": "A multidão murmura; não aprova a hospedagem com um pecador.",
         "b": "A murmuração não o faz desistir: em seguida ele fala dos pobres.",
+        "c": "A multidão murmura; não aprova a hospedagem com um pecador.",
         "d": "Quem resolve restituir é Zaqueu, não a cidade."
       },
       "hint": "Veja o que Zaqueu diz logo depois da murmuração.",
@@ -1032,11 +1032,11 @@
         },
         {
           "id": "b",
-          "text": "triste"
+          "text": "cansado"
         },
         {
           "id": "c",
-          "text": "cansado"
+          "text": "triste"
         }
       ],
       "correctOptionId": "a",
@@ -1044,8 +1044,8 @@
       "evidenceSpan": "desceu justificado para sua casa",
       "feedbackCorrect": "O publicano desce justificado; o outro, que se exaltou, não.",
       "feedbackWrong": {
-        "b": "O texto não fala em tristeza; diz em que condição ele desceu.",
-        "c": "O texto não fala em cansaço; diz em que condição ele desceu."
+        "b": "O texto não fala em cansaço; diz em que condição ele desceu.",
+        "c": "O texto não fala em tristeza; diz em que condição ele desceu."
       },
       "hint": "Veja em que condição ele deixa o templo, diferente do outro.",
       "learningObjective": "Lembrar o termo que diz como o publicano desce do templo.",
@@ -1076,24 +1076,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Restituir quatro vezes"
-        },
-        {
-          "id": "b",
           "text": "Esconder o que foi tirado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Subir para ver a cidade"
+        },
+        {
+          "id": "c",
+          "text": "Restituir quatro vezes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "restituo quatro vezes mais",
       "feedbackCorrect": "Zaqueu assume devolver quatro vezes, medida que Davi também nomeia.",
       "feedbackWrong": {
-        "b": "Os dois textos falam em devolver, não em esconder o que foi tomado.",
-        "c": "A árvore serve para ver Jesus; a ponte é a medida da devolução."
+        "a": "Os dois textos falam em devolver, não em esconder o que foi tomado.",
+        "b": "A árvore serve para ver Jesus; a ponte é a medida da devolução."
       },
       "hint": "Compare a medida da devolução nos dois textos.",
       "learningObjective": "Ligar a restituição de Zaqueu à medida de devolver quatro vezes.",

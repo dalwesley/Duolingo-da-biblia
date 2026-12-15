@@ -172,7 +172,7 @@
       "question": "Segundo Mateus 25:38–39, o que os justos perguntam?",
       "verseRef": "Mateus 25:38–39",
       "options": [
-        { "id": "a", "text": "Quando viram o forasteiro, o nu, o enfermo ou o preso" },
+        { "id": "a", "text": "Quando viram forasteiro, nu, enfermo ou preso" },
         { "id": "b", "text": "Quando o reino foi preparado para eles" },
         { "id": "c", "text": "Quando o Rei os pôs à sua direita" },
         { "id": "d", "text": "Quando deixaram de alimentar o faminto" }
@@ -331,28 +331,28 @@
       "feedbackWrong": {
         "default": "Parta do convite aos da direita e deixe o pequenino para o fim."
       },
-      "hint": "O convite abre. O pequenino fecha a cena.",
+      "hint": "O convite se explica pelo cuidado concreto, e esse cuidado alcança quem convida.",
       "learningObjective": "Compreender o movimento do convite ao gesto que alcança o Rei.",
       "evidence": ["Mateus 25:34", "Mateus 25:35–36", "Mateus 25:40"]
     },
     {
       "difficulty": "caminhada",
       "type": "complete",
-      "question": "Em Mateus 25:40, que verbo nomeia o gesto feito ao pequenino irmão?",
+      "question": "Em Mateus 25:40, que substantivo o Rei usa para quem recebe o gesto?",
       "verseRef": "Mateus 25:40",
       "options": [
-        { "id": "a", "text": "negastes" },
-        { "id": "b", "text": "recusastes" },
-        { "id": "c", "text": "fizestes" }
+        { "id": "a", "text": "servos" },
+        { "id": "b", "text": "inimigos" },
+        { "id": "c", "text": "irmãos" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "o fizestes a um destes meus pequeninos irmãos",
-      "feedbackCorrect": "Fizestes nomeia o gesto feito ao pequenino irmão, e o Rei o recebe.",
+      "feedbackCorrect": "O substantivo é irmãos: o gesto chega a esses pequeninos.",
       "feedbackWrong": {
-        "a": "O texto não diz que negaram. O verbo é o do gesto realizado.",
-        "b": "Não houve recusa. O Rei fala do gesto que eles fizeram."
+        "a": "Servos caberiam na frase, mas o texto nomeia outro grupo.",
+        "b": "Inimigos caberiam na frase, mas o laço do texto é outro."
       },
-      "hint": "Observe o verbo da ação feita ao irmão.",
+      "hint": "O nome cola no adjetivo de tamanho, na fala de quem responde.",
       "learningObjective": "Lembrar o verbo que carrega o gesto feito ao pequenino irmão.",
       "evidence": ["Mateus 25:40"]
     },
@@ -390,7 +390,7 @@
       "feedbackWrong": {
         "true": "A frase desde a fundação do mundo situa a preparação antes das ações."
       },
-      "hint": "Olhe desde quando o texto diz que o reino foi preparado.",
+      "hint": "A preparação é datada na fundação do mundo, não nas ações.",
       "learningObjective": "Interpretar a preparação do reino como anterior às ações de cuidado.",
       "evidence": ["Mateus 25:34"]
     },
@@ -454,7 +454,7 @@
       "feedbackWrong": {
         "default": "Comece pela preparação do reino e deixe o pequenino para o fim."
       },
-      "hint": "A preparação do reino vem antes do gesto ao pequenino.",
+      "hint": "Quem deu de comer sem saber achava o Rei no pequenino.",
       "learningObjective": "Ordenar a lógica que vai do reino preparado ao cuidado que alcança o Rei.",
       "evidence": ["Mateus 25:34", "Mateus 25:37", "Mateus 25:40"]
     },

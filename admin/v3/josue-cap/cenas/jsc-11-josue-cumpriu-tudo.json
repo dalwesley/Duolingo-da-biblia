@@ -179,7 +179,7 @@
       "feedbackWrong": {
         "false": "O texto diz que cumpriu tudo."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note se Josué deixou alguma ordem de Moisés sem cumprir.",
       "learningObjective": "Observar a obediência completa.",
       "evidence": [
         "Josué 11:15"
@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "repousou"
+          "text": "tribos"
         },
         {
           "id": "b",
-          "text": "herança"
+          "text": "repousou"
         },
         {
           "id": "c",
-          "text": "tribos"
+          "text": "herança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a terra repousou da guerra",
       "feedbackCorrect": "A terra repousou da guerra.",
       "feedbackWrong": {
-        "b": "Herança é a doação.",
-        "c": "Tribos recebem; a terra repousou."
+        "a": "Tribos recebem; a terra repousou.",
+        "c": "Herança é a doação."
       },
       "hint": "Veja o verbo final.",
       "learningObjective": "Identificar o repouso da terra.",
@@ -240,28 +240,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os heveus de Gibeão"
-        },
-        {
-          "id": "b",
           "text": "Todas as cidades"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ninguém"
+        },
+        {
+          "id": "c",
+          "text": "Heveus de Gibeão"
         },
         {
           "id": "d",
           "text": "Só os anaquins"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "exceto os heveus, moradores de Gibeão",
       "feedbackCorrect": "Só Gibeão fez aliança.",
       "feedbackWrong": {
-        "b": "As demais foram à guerra.",
-        "c": "Houve uma exceção.",
+        "a": "As demais foram à guerra.",
+        "b": "Houve uma exceção.",
         "d": "Anaquins foram exterminados."
       },
       "hint": "Leia a exceção.",
@@ -308,7 +308,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Senhor."
       },
-      "hint": "Quem ordena primeiro?",
+      "hint": "A ordem do Senhor passa por Moisés e Josué a cumpre por inteiro.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 11:15"
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cumpriu"
+          "text": "esqueceu"
         },
         {
           "id": "b",
-          "text": "adiou"
+          "text": "cumpriu"
         },
         {
           "id": "c",
-          "text": "esqueceu"
+          "text": "adiou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Josué cumpriu tudo",
       "feedbackCorrect": "Ele cumpriu.",
       "feedbackWrong": {
-        "b": "Não adiou.",
-        "c": "O verbo é cumpriu."
+        "a": "O verbo é cumpriu.",
+        "c": "Não adiou."
       },
       "hint": "Veja o verbo de Josué.",
       "learningObjective": "Lembrar que ele cumpriu.",
@@ -397,7 +397,7 @@
         "b": "Há repouso.",
         "c": "Há herança."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Observe o destino da terra quando a guerra cessa.",
       "learningObjective": "Ligar a conquista ao repouso.",
       "evidence": [
         "Josué 11:23"
@@ -432,7 +432,7 @@
       "feedbackWrong": {
         "true": "Releia 11:20: vinha do Senhor o endurecimento."
       },
-      "hint": "Veja de quem vinha o endurecimento.",
+      "hint": "O alvo era a guerra, ordem dada a Moisés.",
       "learningObjective": "Ver a causa do endurecimento.",
       "evidence": [
         "Josué 11:20"
@@ -453,24 +453,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pois"
-        },
-        {
-          "id": "b",
           "text": "guerra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Moisés"
+        },
+        {
+          "id": "c",
+          "text": "Pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pois vinha do Senhor o endurecimento",
       "feedbackCorrect": "Pois introduz a explicação.",
       "feedbackWrong": {
-        "b": "Guerra é o encontro.",
-        "c": "Moisés recebe a ordem; a marca é Pois."
+        "a": "Guerra é o encontro.",
+        "b": "Moisés recebe a ordem; a marca é Pois."
       },
       "hint": "Olhe a primeira palavra.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -493,11 +493,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor a Moisés; Moisés a Josué; Josué cumpre"
+          "text": "Cadeia fiel até Josué"
         },
         {
           "id": "b",
-          "text": "Josué ordena a Moisés"
+          "text": "Josué altera a ordem"
         },
         {
           "id": "c",
@@ -505,7 +505,7 @@
         },
         {
           "id": "d",
-          "text": "Josué altera a ordem"
+          "text": "Josué ordena a Moisés"
         }
       ],
       "correctOptionId": "a",
@@ -513,9 +513,9 @@
       "evidenceSpan": "assim Moisés ordenou a Josué; e Josué cumpriu",
       "feedbackCorrect": "A transmissão é fiel.",
       "feedbackWrong": {
-        "b": "A ordem desce do Senhor.",
+        "b": "Josué cumpre tudo.",
         "c": "Moisés transmite.",
-        "d": "Josué cumpre tudo."
+        "d": "A ordem desce do Senhor."
       },
       "hint": "Siga o Como e o assim.",
       "learningObjective": "Compreender a cadeia de obediência.",
@@ -561,7 +561,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cumprimento."
       },
-      "hint": "O que abre o trecho?",
+      "hint": "Observe Josué cumprindo a ordem recebida e a terra saindo da guerra.",
       "learningObjective": "Ordenar a sequência da cena",
       "evidence": [
         "Josué 11:15",
@@ -584,26 +584,26 @@
       "options": [
         {
           "id": "a",
-          "text": "guerra"
+          "text": "chuva"
         },
         {
           "id": "b",
-          "text": "chuva"
+          "text": "guerra"
         },
         {
           "id": "c",
           "text": "festa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a terra repousou da guerra",
       "feedbackCorrect": "Repousou da guerra.",
       "feedbackWrong": {
-        "b": "Não é chuva: o texto diz guerra.",
+        "a": "Não é chuva: o texto diz guerra.",
         "c": "A palavra é guerra."
       },
-      "hint": "Veja o complemento de repousou.",
+      "hint": "A herança vai para as tribos.",
       "learningObjective": "Lembrar de que a terra repousou.",
       "evidence": [
         "Josué 11:23"
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Nenhuma palavra falhou"
-        },
-        {
-          "id": "b",
           "text": "Muitas ordens ignoradas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Repouso sem herança"
+        },
+        {
+          "id": "c",
+          "text": "Nenhuma palavra falhou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sem deixar de lado nenhuma palavra",
       "feedbackCorrect": "Nos dois textos nenhuma palavra falha.",
       "feedbackWrong": {
-        "b": "O elo é a palavra cumprida.",
-        "c": "Há cumprimento total."
+        "a": "O elo é a palavra cumprida.",
+        "b": "Há cumprimento total."
       },
       "hint": "Compare nenhuma palavra.",
       "learningObjective": "Ligar o cumprimento à fidelidade.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nenhuma palavra"
-        },
-        {
-          "id": "b",
           "text": "Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "servo"
+        },
+        {
+          "id": "c",
+          "text": "nenhuma palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sem deixar de lado nenhuma palavra",
       "feedbackCorrect": "Nenhuma palavra marca a totalidade.",
       "feedbackWrong": {
-        "b": "Moisés transmite.",
-        "c": "Servo descreve Moisés."
+        "a": "Moisés transmite.",
+        "b": "Servo descreve Moisés."
       },
       "hint": "Veja o que não ficou de lado.",
       "learningObjective": "Tocar o que sustenta a obediência total.",
@@ -748,7 +748,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Josué não deixa de lado nenhuma palavra; a terra repousa"
+          "text": "Josué cumpre tudo; a terra repousa"
         },
         {
           "id": "b",
@@ -756,11 +756,11 @@
         },
         {
           "id": "c",
-          "text": "Só Gibeão importa; o resto é falha"
+          "text": "O repouso nega qualquer guerra prévia"
         },
         {
           "id": "d",
-          "text": "O repouso nega qualquer guerra prévia"
+          "text": "Só Gibeão importa; o resto é falha"
         }
       ],
       "correctOptionId": "a",
@@ -769,8 +769,8 @@
       "feedbackCorrect": "Cumprimento gera herança e repouso.",
       "feedbackWrong": {
         "b": "Ele cumpriu tudo.",
-        "c": "Gibeão é exceção, não o todo.",
-        "d": "Houve guerra longa antes do repouso."
+        "c": "Houve guerra longa antes do repouso.",
+        "d": "Gibeão é exceção, não o todo."
       },
       "hint": "Una cumprir e repousar.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pela palavra cumprida."
       },
-      "hint": "O que vem antes da herança?",
+      "hint": "A palavra cumprida entrega a terra em herança e traz repouso da guerra.",
       "learningObjective": "Encadear fidelidade e repouso",
       "evidence": [
         "Josué 11:15",
@@ -887,23 +887,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Repouso além de Josué"
+          "text": "Guerra eterna sem pausa"
         },
         {
           "id": "b",
-          "text": "Guerra eterna sem pausa"
+          "text": "Repouso além de Josué"
         },
         {
           "id": "c",
           "text": "Herança só militar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a terra repousou da guerra",
       "feedbackCorrect": "Hebreus aponta um repouso maior.",
       "feedbackWrong": {
-        "b": "O elo é o repouso.",
+        "a": "O elo é o repouso.",
         "c": "Há mais que guerra."
       },
       "hint": "Pense no descanso anunciado.",

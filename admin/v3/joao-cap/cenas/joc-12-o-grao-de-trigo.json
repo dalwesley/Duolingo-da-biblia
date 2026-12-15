@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "Chegou"
+          "text": "a hora"
         },
         {
           "id": "c",
-          "text": "a hora"
+          "text": "Chegou"
         }
       ],
       "correctOptionId": "a",
@@ -217,8 +217,8 @@
       "evidenceSpan": "o Filho do Homem será glorificado",
       "feedbackCorrect": "O glorificado na frase é o Filho do Homem. Jesus é quem anuncia.",
       "feedbackWrong": {
-        "b": "\"Chegou\" marca a hora, não quem será glorificado.",
-        "c": "A hora é o momento que chegou, não quem será glorificado."
+        "b": "A hora é o momento que chegou, não quem será glorificado.",
+        "c": "\"Chegou\" marca a hora, não quem será glorificado."
       },
       "hint": "Procure o título de quem recebe a glória.",
       "learningObjective": "Identificar quem Jesus diz que será glorificado nesta hora.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Essa vida acaba sendo perdida"
+          "text": "Ela fica guardada para sempre"
         },
         {
           "id": "b",
-          "text": "Ela fica guardada para sempre"
+          "text": "Essa vida acaba sendo perdida"
         },
         {
           "id": "c",
@@ -256,12 +256,12 @@
           "text": "O Pai lhe dá honra na hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quem ama a sua vida a perderá",
       "feedbackCorrect": "A primeira frase diz que quem ama a sua vida a perderá.",
       "feedbackWrong": {
-        "b": "Guardar para sempre é o outro lado da frase, não este.",
+        "a": "Guardar para sempre é o outro lado da frase, não este.",
         "c": "A voz do céu só aparece em João 12:28.",
         "d": "A honra do Pai está no versículo seguinte, para quem serve."
       },
@@ -335,11 +335,11 @@
         },
         {
           "id": "b",
-          "text": "cevada"
+          "text": "mostarda"
         },
         {
           "id": "c",
-          "text": "mostarda"
+          "text": "cevada"
         }
       ],
       "correctOptionId": "a",
@@ -347,8 +347,8 @@
       "evidenceSpan": "o grão de trigo",
       "feedbackCorrect": "O grão nomeado é o de trigo, a semente que cai na terra.",
       "feedbackWrong": {
-        "b": "Cevada não aparece. O grão da frase tem outro nome.",
-        "c": "Mostarda é outra imagem. Aqui o nome do grão é outro."
+        "b": "Mostarda é outra imagem. Aqui o nome do grão é outro.",
+        "c": "Cevada não aparece. O grão da frase tem outro nome."
       },
       "hint": "Leia a palavra que vem logo depois de grão de.",
       "learningObjective": "Lembrar o grão concreto com que Jesus fala da hora.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Resposta sobre a hora"
+          "text": "Silêncio aos visitantes"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Silêncio aos visitantes"
+          "text": "Resposta sobre a hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Chegou a hora em que o Filho do Homem será glorificado",
       "feedbackCorrect": "Quem quer vê-lo ouve, em resposta, que a hora chegou.",
       "feedbackWrong": {
-        "b": "Ele não marca encontro. A frase anuncia a hora.",
-        "c": "Jesus não fica em silêncio. Ele responde falando da hora."
+        "a": "Jesus não fica em silêncio. Ele responde falando da hora.",
+        "b": "Ele não marca encontro. A frase anuncia a hora."
       },
       "hint": "Veja de que tema é a frase da resposta.",
       "learningObjective": "Ligar o anúncio da hora à resposta de Jesus a quem quer vê-lo.",
@@ -458,20 +458,20 @@
         },
         {
           "id": "b",
-          "text": "nome"
+          "text": "Então"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "nome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, veio uma voz do céu",
       "feedbackCorrect": "Essa palavra vira a cena do pedido de Jesus para a voz do céu.",
       "feedbackWrong": {
         "a": "Céu diz de onde a voz vem. A virada é a palavra anterior.",
-        "b": "Nome é o que se pede que seja glorificado, não a virada."
+        "c": "Nome é o que se pede que seja glorificado, não a virada."
       },
       "hint": "Olhe a palavra entre o pedido e a chegada da voz.",
       "learningObjective": "Reconhecer a palavra que marca a passagem do pedido à voz.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aborrecer a vida aqui cancela o futuro"
-        },
-        {
-          "id": "b",
-          "text": "Apegar-se perde a vida e soltá-la a guarda"
-        },
-        {
-          "id": "c",
           "text": "Amar a vida já garante o que vem depois"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "As duas atitudes terminam no mesmo lugar"
+        },
+        {
+          "id": "c",
+          "text": "Apegar-se perde a vida e soltá-la a guarda"
+        },
+        {
+          "id": "d",
+          "text": "Aborrecer a vida aqui cancela o futuro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas aquele que aborrece a sua vida neste mundo a preservará",
       "feedbackCorrect": "O mas separa dois fins: apegar-se e perder, ou soltar e guardar.",
       "feedbackWrong": {
-        "a": "Aborrecer a vida neste mundo não apaga o futuro. Há vida eterna.",
-        "c": "Amar a vida não a garante. O texto diz que essa pessoa a perde.",
-        "d": "As frases não têm o mesmo fim. Uma perde e a outra guarda."
+        "a": "Amar a vida não a garante. O texto diz que essa pessoa a perde.",
+        "b": "As frases não têm o mesmo fim. Uma perde e a outra guarda.",
+        "d": "Aborrecer a vida neste mundo não apaga o futuro. Há vida eterna."
       },
       "hint": "Compare o fim que cada frase anuncia para a vida.",
       "learningObjective": "Relacionar as duas atitudes de João 12:25 e o fim de cada uma.",
@@ -637,20 +637,20 @@
         },
         {
           "id": "b",
-          "text": "Perder para salvar a vida"
+          "text": "Honra imediata do Pai"
         },
         {
           "id": "c",
-          "text": "Honra imediata do Pai"
+          "text": "Perder para salvar a vida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem ama a sua vida a perderá",
       "feedbackCorrect": "Nos dois, reter a vida a perde e entregá-la a guarda.",
       "feedbackWrong": {
         "a": "Nenhum dos dois fala em fugir. Os dois falam do destino da vida.",
-        "c": "A honra do Pai é outro versículo. Marcos fala da vida."
+        "b": "A honra do Pai é outro versículo. Marcos fala da vida."
       },
       "hint": "Compare o destino de quem segura a própria vida.",
       "learningObjective": "Relacionar João 12:25 ao dizer de Jesus sobre perder e salvar a vida.",
@@ -753,11 +753,11 @@
         },
         {
           "id": "b",
-          "text": "O fruto vem mesmo sem o grão morrer"
+          "text": "Ficar só já é o fruto da hora"
         },
         {
           "id": "c",
-          "text": "Ficar só já é o fruto da hora"
+          "text": "O fruto vem mesmo sem o grão morrer"
         },
         {
           "id": "d",
@@ -769,8 +769,8 @@
       "evidenceSpan": "se morrer, produzirá abundantes frutos",
       "feedbackCorrect": "O fruto depende da morte do grão. Sem ela, ele permanece só.",
       "feedbackWrong": {
-        "b": "Sem morte não há fruto. O grão que não morre permanece só.",
-        "c": "Ficar só é o que acontece sem morte, não o fruto.",
+        "b": "Ficar só é o que acontece sem morte, não o fruto.",
+        "c": "Sem morte não há fruto. O grão que não morre permanece só.",
         "d": "Morrer não deixa o grão estéril. É morrendo que ele produz fruto."
       },
       "hint": "Compare cada leitura com a condição de morrer.",
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecido"
-        },
-        {
-          "id": "b",
           "text": "julgado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "glorificado"
+        },
+        {
+          "id": "c",
+          "text": "esquecido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será glorificado",
       "feedbackCorrect": "A hora anuncia isto: o Filho do Homem será glorificado.",
       "feedbackWrong": {
-        "a": "Esquecido não está na frase. O desfecho da hora é outro.",
-        "b": "Julgado não é a palavra. A hora aponta para outro verbo."
+        "a": "Julgado não é a palavra. A hora aponta para outro verbo.",
+        "c": "Esquecido não está na frase. O desfecho da hora é outro."
       },
       "hint": "Leia a última palavra da resposta de Jesus.",
       "learningObjective": "Lembrar o termo que diz o que a hora faz com o Filho do Homem.",
@@ -893,20 +893,20 @@
         },
         {
           "id": "b",
-          "text": "O grão que fica só"
+          "text": "A hora de ser glorificado"
         },
         {
           "id": "c",
-          "text": "A hora de ser glorificado"
+          "text": "O grão que fica só"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Chegou a hora em que o Filho do Homem será glorificado",
       "feedbackCorrect": "Nos dois textos a hora chegou, e o Filho há de ser glorificado.",
       "feedbackWrong": {
         "a": "João 17:1 não pede fuga. O pedido é que o Pai glorifique o Filho.",
-        "b": "O grão que fica só é outra frase. João 17:1 fala da hora."
+        "c": "O grão que fica só é outra frase. João 17:1 fala da hora."
       },
       "hint": "Veja o que Jesus diz que chegou nos dois textos.",
       "learningObjective": "Ligar o anúncio da hora em João 12 à oração em que Jesus a retoma.",

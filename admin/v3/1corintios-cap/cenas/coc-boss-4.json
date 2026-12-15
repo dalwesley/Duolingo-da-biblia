@@ -217,22 +217,22 @@
         },
         {
           "id": "b",
-          "text": "a igreja"
+          "text": "a si mesmo"
         },
         {
           "id": "c",
-          "text": "a si mesmo"
+          "text": "a igreja"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o que profetiza edifica a igreja",
       "feedbackCorrect": "O contraste é claro: línguas edificam a si; profecia edifica a igreja.",
       "feedbackWrong": {
         "a": "\"Línguas estranhas\" é o sujeito da primeira frase, não o alvo da profecia.",
-        "c": "\"A si mesmo\" é o alvo de quem fala em línguas."
+        "b": "\"A si mesmo\" é o alvo de quem fala em línguas."
       },
-      "hint": "Compare as duas metades do versículo.",
+      "hint": "Note quem a profecia edifica, em contraste com as línguas.",
       "learningObjective": "Identificar que a profecia edifica a igreja.",
       "evidence": [
         "1 Coríntios 14:4"
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um anjo entre os mortos"
-        },
-        {
-          "id": "b",
-          "text": "Apenas um exemplo moral"
-        },
-        {
-          "id": "c",
           "text": "As primícias dos que dormem"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Uma memória da igreja antiga"
+        },
+        {
+          "id": "c",
+          "text": "Apenas um exemplo moral"
+        },
+        {
+          "id": "d",
+          "text": "Um anjo entre os mortos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tornando-se as primícias dos que dormem",
       "feedbackCorrect": "Cristo ressuscitou como as primícias: o primeiro fruto dos que dormem.",
       "feedbackWrong": {
-        "a": "O texto não o chama de anjo.",
-        "b": "O texto fala de primícias, não só de exemplo moral.",
-        "d": "Não é memória; é fato: Cristo ressuscitou."
+        "b": "Não é memória; é fato: Cristo ressuscitou.",
+        "c": "O texto fala de primícias, não só de exemplo moral.",
+        "d": "O texto não o chama de anjo."
       },
       "hint": "Leia o fim do versículo depois de \"tornando-se\".",
       "learningObjective": "Observar Cristo como primícias dos que dormem.",
@@ -334,35 +334,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Coríntios 15:14, sem a ressurreição, como fica a fé?",
-      "prompt": "Em 1 Coríntios 15:14, sem a ressurreição, como fica a fé?",
-      "cue": "Em 1 Coríntios 15:14, sem a ressurreição, como fica a fé?",
+      "question": "Em 1 Coríntios 15:14, complete o que o texto chama de vão, ao lado da fé.",
+      "prompt": "Em 1 Coríntios 15:14, complete o que o texto chama de vão, ao lado da fé.",
+      "cue": "Em 1 Coríntios 15:14, complete o que o texto chama de vão, ao lado da fé.",
       "verseRef": "1 Coríntios 15:14",
       "passageText": "E, se Cristo não ressuscitou, é vã a nossa pregação, e vã também a vossa fé.",
-      "template": "E, se Cristo não ressuscitou, é ___ a nossa pregação, e vã também a vossa fé.",
+      "template": "E, se Cristo não ressuscitou, é vã a nossa ___, e vã também a vossa fé.",
       "options": [
         {
           "id": "a",
-          "text": "nova"
+          "text": "pregação"
         },
         {
           "id": "b",
-          "text": "vã"
+          "text": "promessa"
         },
         {
           "id": "c",
-          "text": "firme"
+          "text": "aliança"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e vã também a vossa fé",
-      "feedbackCorrect": "Pregação e fé ficam vãs se Cristo não ressuscitou.",
+      "feedbackCorrect": "A hipótese chama a pregação de vã, junto com a fé.",
       "feedbackWrong": {
-        "a": "Não há \"fé nova\" aqui; a palavra é \"vã\".",
-        "c": "O texto não chama a fé de firme neste versículo; chama de vã."
+        "b": "Promessa não está neste versículo.",
+        "c": "Aliança não está neste versículo."
       },
-      "hint": "A mesma palavra descreve a pregação e a fé.",
+      "hint": "Note o substantivo que acompanha a fé na hipótese.",
       "learningObjective": "Lembrar o adjetivo da fé sem ressurreição.",
       "evidence": [
         "1 Coríntios 15:14"
@@ -391,23 +391,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé firme sem Cristo"
+          "text": "Fé e pregação vãs"
         },
         {
           "id": "b",
-          "text": "Fé e pregação vãs"
+          "text": "Fé firme sem Cristo"
         },
         {
           "id": "c",
           "text": "Pregação sem consequências"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "é vã a nossa pregação, e vã também a vossa fé",
       "feedbackCorrect": "Paulo amarra pregação e fé: ambas ficam vãs sem a ressurreição.",
       "feedbackWrong": {
-        "a": "O texto chama essa fé de vã, não de firme.",
+        "b": "O texto chama essa fé de vã, não de firme.",
         "c": "Há consequência clara: a pregação é vã."
       },
       "hint": "Veja o adjetivo repetido para pregação e fé.",
@@ -431,23 +431,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vigilantes"
+          "text": "na fé"
         },
         {
           "id": "b",
-          "text": "na fé"
+          "text": "vigilantes"
         },
         {
           "id": "c",
           "text": "bravura"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "permaneçam firmes na fé",
       "feedbackCorrect": "A firmeza pedida é na fé, junto com vigilância e bravura.",
       "feedbackWrong": {
-        "a": "\"Vigilantes\" é a primeira ordem, não o objeto da firmeza.",
+        "b": "\"Vigilantes\" é a primeira ordem, não o objeto da firmeza.",
         "c": "\"Bravura\" é o comportamento; o objeto da firmeza é a fé."
       },
       "hint": "Leia a frase depois de \"permaneçam firmes\".",
@@ -550,7 +550,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
+          "text": "ciência"
         },
         {
           "id": "b",
@@ -558,7 +558,7 @@
         },
         {
           "id": "c",
-          "text": "ciência"
+          "text": "nunca"
         }
       ],
       "correctOptionId": "b",
@@ -566,8 +566,8 @@
       "evidenceSpan": "as profecias, porém, serão eliminadas",
       "feedbackCorrect": "\"Porém\" vira a página: o amor permanece; as profecias serão eliminadas.",
       "feedbackWrong": {
-        "a": "\"Nunca\" descreve o amor; o contraste vem depois.",
-        "c": "\"Ciência\" é um dos dons que passam, não o marcador."
+        "a": "\"Ciência\" é um dos dons que passam, não o marcador.",
+        "c": "\"Nunca\" descreve o amor; o contraste vem depois."
       },
       "hint": "Procure a palavra entre vírgulas depois de \"profecias\".",
       "learningObjective": "Reconhecer o marcador de contraste em 13:8.",
@@ -590,11 +590,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Iguala línguas e profecia sem diferença"
+          "text": "Prioriza só o benefício individual do dom"
         },
         {
           "id": "b",
-          "text": "Prioriza só o benefício individual do dom"
+          "text": "Iguala línguas e profecia sem diferença"
         },
         {
           "id": "c",
@@ -610,8 +610,8 @@
       "evidenceSpan": "principalmente o de profetizar",
       "feedbackCorrect": "Seguir o amor e buscar profecia aponta para o dom que edifica a igreja.",
       "feedbackWrong": {
-        "a": "O texto diferencia: quem profetiza edifica a igreja.",
-        "b": "14:4 contrapõe edificar a si e edificar a igreja.",
+        "a": "14:4 contrapõe edificar a si e edificar a igreja.",
+        "b": "O texto diferencia: quem profetiza edifica a igreja.",
         "d": "14:1 manda buscar os dons depois do amor."
       },
       "hint": "Una o \"principalmente\" de 14:1 com o contraste de 14:4.",
@@ -683,26 +683,26 @@
       "options": [
         {
           "id": "a",
-          "text": "vivos"
+          "text": "mortos"
         },
         {
           "id": "b",
-          "text": "anjos"
+          "text": "vivos"
         },
         {
           "id": "c",
-          "text": "mortos"
+          "text": "anjos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cristo ressuscitou dentre os mortos",
       "feedbackCorrect": "A virada do argumento: Cristo ressuscitou dentre os mortos.",
       "feedbackWrong": {
-        "a": "O texto diz dentre os mortos, não dentre os vivos.",
-        "b": "Não há anjos neste versículo; a palavra é mortos."
+        "b": "O texto diz dentre os mortos, não dentre os vivos.",
+        "c": "Não há anjos neste versículo; a palavra é mortos."
       },
-      "hint": "Olhe de onde Cristo ressuscitou.",
+      "hint": "As primícias apontam para quem dorme.",
       "learningObjective": "Lembrar a afirmação central da ressurreição.",
       "evidence": [
         "1 Coríntios 15:20"
@@ -731,7 +731,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dons para edificar o corpo"
+          "text": "Igreja sem necessidade de dons"
         },
         {
           "id": "b",
@@ -739,16 +739,16 @@
         },
         {
           "id": "c",
-          "text": "Igreja sem necessidade de dons"
+          "text": "Dons para edificar o corpo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o que profetiza edifica a igreja",
       "feedbackCorrect": "Nos dois textos, o dom aponta para a construção do corpo.",
       "feedbackWrong": {
-        "b": "14:4 contrapõe edificar a si e edificar a igreja.",
-        "c": "Ambos tratam dons a serviço da igreja."
+        "a": "Ambos tratam dons a serviço da igreja.",
+        "b": "14:4 contrapõe edificar a si e edificar a igreja."
       },
       "hint": "Compare o fim de cada trecho: para quem o dom serve.",
       "learningObjective": "Relacionar a edificação da igreja em Paulo.",
@@ -772,24 +772,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
           "text": "edifica"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Aquele"
+        },
+        {
+          "id": "c",
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas o que profetiza edifica a igreja",
       "feedbackCorrect": "\"Mas\" liga o benefício individual à edificação da igreja.",
       "feedbackWrong": {
-        "b": "\"Edifica\" aparece nas duas metades; o contraste está em \"mas\".",
-        "c": "\"Aquele\" só aponta o sujeito."
+        "a": "\"Edifica\" aparece nas duas metades; o contraste está em \"mas\".",
+        "b": "\"Aquele\" só aponta o sujeito."
       },
       "hint": "Procure a conjunção curta no meio do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em 14:4.",
@@ -835,7 +835,7 @@
       "feedbackWrong": {
         "default": "Comece pelas consequências; o \"Mas\" de 15:20 vem por último."
       },
-      "hint": "A virada positiva fecha a sequência.",
+      "hint": "Note a fé vã e o pecado ligados à ressurreição de Cristo.",
       "learningObjective": "Compreender o movimento do argumento da ressurreição.",
       "evidence": [
         "1 Coríntios 15:14",
@@ -895,24 +895,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o amor"
-        },
-        {
-          "id": "b",
           "text": "a esperança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "a fé"
+        },
+        {
+          "id": "c",
+          "text": "o amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o maior entre eles é o amor",
       "feedbackCorrect": "As três permanecem, mas o texto declara o maior: o amor.",
       "feedbackWrong": {
-        "b": "A esperança permanece, mas o maior é o amor.",
-        "c": "A fé permanece, mas o maior é o amor."
+        "a": "A esperança permanece, mas o maior é o amor.",
+        "b": "A fé permanece, mas o maior é o amor."
       },
       "hint": "Olhe o fim do versículo depois de \"entretanto\".",
       "learningObjective": "Sustentar com o texto que o maior é o amor.",
@@ -935,28 +935,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Firme no amor, nos dons que edificam e na ressurreição"
-        },
-        {
-          "id": "b",
           "text": "Os dons importam mais que o amor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Firmeza dispensa reconhecer quem serve"
+        },
+        {
+          "id": "c",
+          "text": "Firme no amor, nos dons e na ressurreição"
         },
         {
           "id": "d",
           "text": "A fé vale mesmo sem Cristo ressuscitado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O amor nunca acaba",
       "feedbackCorrect": "Amor que permanece, dons que edificam, Cristo ressuscitado e firmeza com amor.",
       "feedbackWrong": {
-        "b": "13:13 diz que o maior é o amor; 14:1 manda seguir o amor.",
-        "c": "16:18 ordena reconhecer homens como estes.",
+        "a": "13:13 diz que o maior é o amor; 14:1 manda seguir o amor.",
+        "b": "16:18 ordena reconhecer homens como estes.",
         "d": "15:14 chama essa fé de vã."
       },
       "hint": "Una o fio do amor, da edificação e da ressurreição.",
@@ -1006,7 +1006,7 @@
       "feedbackWrong": {
         "default": "Siga: 1 Co 13:13, Ef 4:12 e Cl 3:14."
       },
-      "hint": "Siga a ordem: Corinto, Efésios, Colossenses.",
+      "hint": "Note o amor que permanece ligado à edificação e à harmonia.",
       "learningObjective": "Ver o amor como fio que atravessa as cartas.",
       "evidence": [
         "1 Coríntios 13:13",
@@ -1078,24 +1078,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé acima do amor"
-        },
-        {
-          "id": "b",
           "text": "O amor que acaba cedo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O amor que une tudo"
+        },
+        {
+          "id": "c",
+          "text": "A fé acima do amor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o maior entre eles é o amor",
       "feedbackCorrect": "Nos dois textos, o amor ocupa o lugar maior e une a vida da igreja.",
       "feedbackWrong": {
-        "a": "13:13 declara o amor como o maior.",
-        "b": "13:8 diz que o amor nunca acaba."
+        "a": "13:8 diz que o amor nunca acaba.",
+        "c": "13:13 declara o amor como o maior."
       },
       "hint": "Compare o lugar do amor em cada carta.",
       "learningObjective": "Ligar o maior que é o amor em Corinto e Colossenses.",

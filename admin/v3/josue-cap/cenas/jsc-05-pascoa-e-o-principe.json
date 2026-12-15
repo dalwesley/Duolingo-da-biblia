@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "Gilgal"
+          "text": "tarde"
         },
         {
           "id": "c",
-          "text": "tarde"
+          "text": "Gilgal"
         }
       ],
       "correctOptionId": "a",
@@ -217,8 +217,8 @@
       "evidenceSpan": "celebraram a Páscoa",
       "feedbackCorrect": "Celebraram a Páscoa em Gilgal.",
       "feedbackWrong": {
-        "b": "Gilgal é o lugar; a festa é a Páscoa.",
-        "c": "Tarde é o horário; a festa é a Páscoa."
+        "b": "Tarde é o horário; a festa é a Páscoa.",
+        "c": "Gilgal é o lugar; a festa é a Páscoa."
       },
       "hint": "Veja o objeto de celebraram.",
       "learningObjective": "Identificar a festa celebrada.",
@@ -245,15 +245,15 @@
         },
         {
           "id": "b",
-          "text": "Empunhar a espada"
-        },
-        {
-          "id": "c",
           "text": "Voltar a Sitim"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Guardar o maná"
+        },
+        {
+          "id": "d",
+          "text": "Empunhar a espada"
         }
       ],
       "correctOptionId": "a",
@@ -261,9 +261,9 @@
       "evidenceSpan": "Descalça as sandálias dos pés",
       "feedbackCorrect": "A ordem é descalçar porque o lugar é santo.",
       "feedbackWrong": {
-        "b": "A ordem não é empunhar espada.",
-        "c": "Não há volta a Sitim neste versículo.",
-        "d": "O maná já cessou; a ordem é descalçar."
+        "b": "Não há volta a Sitim neste versículo.",
+        "c": "O maná já cessou; a ordem é descalçar.",
+        "d": "A ordem não é empunhar espada."
       },
       "hint": "Leia a ordem direta a Josué.",
       "learningObjective": "Reconhecer a ordem de descalçar.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem de descalçar."
       },
-      "hint": "Veja o que vem primeiro na fala.",
+      "hint": "As sandálias saem porque o lugar é santo, e Josué obedece.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 5:15"
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santo"
+          "text": "longe"
         },
         {
           "id": "b",
-          "text": "longe"
+          "text": "santo"
         },
         {
           "id": "c",
           "text": "fraco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o lugar em que estás é santo",
       "feedbackCorrect": "O lugar é santo.",
       "feedbackWrong": {
-        "b": "Não é longe: o texto diz santo.",
+        "a": "Não é longe: o texto diz santo.",
         "c": "O adjetivo é santo."
       },
       "hint": "Veja o predicativo de lugar.",
@@ -383,11 +383,11 @@
         },
         {
           "id": "b",
-          "text": "Maná deve ser guardado"
+          "text": "Espada deve ser escondida"
         },
         {
           "id": "c",
-          "text": "Espada deve ser escondida"
+          "text": "Maná deve ser guardado"
         }
       ],
       "correctOptionId": "a",
@@ -395,8 +395,8 @@
       "evidenceSpan": "o lugar em que estás é santo",
       "feedbackCorrect": "O encontro exige sandálias fora: o lugar é santo.",
       "feedbackWrong": {
-        "b": "O foco não é guardar maná.",
-        "c": "A ordem é reverência, não esconder a espada."
+        "b": "A ordem é reverência, não esconder a espada.",
+        "c": "O foco não é guardar maná."
       },
       "hint": "Veja o motivo da ordem.",
       "learningObjective": "Ligar o encontro ao lugar santo.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "ano"
         },
         {
           "id": "b",
-          "text": "maná"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "ano"
+          "text": "maná"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém, naquele ano, comeram das novidades",
       "feedbackCorrect": "Porém introduz a comida da terra.",
       "feedbackWrong": {
-        "b": "Maná é o que cessou; a marca é porém.",
-        "c": "Ano situa o tempo; a marca é porém."
+        "a": "Ano situa o tempo; a marca é porém.",
+        "c": "Maná é o que cessou; a marca é porém."
       },
       "hint": "Procure a conjunção depois de maná.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não é dos dois lados: é príncipe do Senhor"
-        },
-        {
-          "id": "b",
-          "text": "É só soldado de Israel"
-        },
-        {
-          "id": "c",
           "text": "É inimigo declarado de Josué"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Não: é príncipe do Senhor"
+        },
+        {
+          "id": "c",
           "text": "É mensageiro sem autoridade"
+        },
+        {
+          "id": "d",
+          "text": "É só soldado de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não; sou príncipe do exército do Senhor",
       "feedbackCorrect": "O Não rejeita a alternativa e revela a identidade.",
       "feedbackWrong": {
-        "b": "Ele não se declara soldado de Israel.",
-        "c": "Ele não diz ser inimigo.",
-        "d": "Ele se apresenta com autoridade do Senhor."
+        "a": "Ele não diz ser inimigo.",
+        "c": "Ele se apresenta com autoridade do Senhor.",
+        "d": "Ele não se declara soldado de Israel."
       },
       "hint": "Leia o Não e o título que segue.",
       "learningObjective": "Compreender a identidade do príncipe.",
@@ -576,35 +576,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Josué 5:12, complete: o ___ cessou no dia seguinte.",
-      "prompt": "Em Josué 5:12, complete: o ___ cessou no dia seguinte.",
-      "cue": "Em Josué 5:12, complete: o ___ cessou no dia seguinte.",
+      "question": "Em Josué 5:12, complete: o maná ___ no dia seguinte.",
+      "prompt": "Em Josué 5:12, complete: o maná ___ no dia seguinte.",
+      "cue": "Em Josué 5:12, complete: o maná ___ no dia seguinte.",
       "verseRef": "Josué 5:12",
       "passageText": "E o maná cessou no dia seguinte, depois que comeram do produto da terra; e os filhos de Israel não tiveram mais maná; porém, naquele ano, comeram das novidades da terra de Canaã.",
-      "template": "E o ___ cessou no dia seguinte, depois que comeram do produto da terra; e os filhos de Israel não tiveram mais maná; porém, naquele ano, comeram das novidades da terra de Canaã.",
+      "template": "E o maná ___ no dia seguinte, depois que comeram do produto da terra; e os filhos de Israel não tiveram mais maná; porém, naquele ano, comeram das novidades da terra de Canaã.",
       "options": [
         {
           "id": "a",
-          "text": "maná"
+          "text": "cessou"
         },
         {
           "id": "b",
-          "text": "temor"
+          "text": "brotou"
         },
         {
           "id": "c",
-          "text": "altar"
+          "text": "voltou"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "o maná cessou no dia seguinte",
-      "feedbackCorrect": "O maná cessou.",
+      "feedbackCorrect": "O maná cessou no dia seguinte.",
       "feedbackWrong": {
-        "b": "Não é temor: o sujeito é maná.",
-        "c": "O sujeito é maná."
+        "b": "O maná não brotou.",
+        "c": "O maná não voltou."
       },
-      "hint": "Veja o que cessou.",
+      "hint": "Note o verbo do maná nesse dia.",
       "learningObjective": "Lembrar o que cessou na terra.",
       "evidence": [
         "Josué 5:12"
@@ -633,23 +633,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sandálias e chão santo"
+          "text": "Maná no deserto"
         },
         {
           "id": "b",
-          "text": "Maná no deserto"
+          "text": "Sandálias e chão santo"
         },
         {
           "id": "c",
           "text": "Espada em Jericó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Descalça as sandálias dos pés",
       "feedbackCorrect": "Nos dois textos, sandálias fora porque o lugar é santo.",
       "feedbackWrong": {
-        "b": "O elo não é o maná.",
+        "a": "O elo não é o maná.",
         "c": "O elo é a reverência no lugar santo."
       },
       "hint": "Compare a ordem das sandálias.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lugar"
-        },
-        {
-          "id": "b",
           "text": "sandálias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "príncipe"
+        },
+        {
+          "id": "c",
+          "text": "lugar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o lugar em que estás é santo",
       "feedbackCorrect": "O lugar santo fundamenta a ordem.",
       "feedbackWrong": {
-        "b": "Sandálias são o objeto da ordem; o motivo é o lugar.",
-        "c": "Príncipe fala; o motivo é o lugar santo."
+        "a": "Sandálias são o objeto da ordem; o motivo é o lugar.",
+        "b": "Príncipe fala; o motivo é o lugar santo."
       },
       "hint": "Veja o motivo depois de pois.",
       "learningObjective": "Tocar o que sustenta a reverência.",
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Da Páscoa ao encontro, o Senhor governa a entrada"
-        },
-        {
-          "id": "b",
           "text": "O maná prova que Deus abandonou Israel"
         },
         {
+          "id": "b",
+          "text": "Da Páscoa ao encontro, o Senhor governa a entrada"
+        },
+        {
           "id": "c",
-          "text": "Josué deve temer o homem como inimigo"
+          "text": "A Páscoa substitui qualquer obediência"
         },
         {
           "id": "d",
-          "text": "A Páscoa substitui qualquer obediência"
+          "text": "Josué deve temer o homem como inimigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou príncipe do exército do Senhor",
       "feedbackCorrect": "Páscoa, provisão e presença santa marcam a entrada.",
       "feedbackWrong": {
-        "b": "O maná cessa na terra dada, não por abandono.",
-        "c": "O homem não é inimigo: é príncipe do Senhor.",
-        "d": "A Páscoa não cancela a obediência."
+        "a": "O maná cessa na terra dada, não por abandono.",
+        "c": "A Páscoa não cancela a obediência.",
+        "d": "O homem não é inimigo: é príncipe do Senhor."
       },
       "hint": "Una Páscoa, maná e príncipe.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -840,23 +840,23 @@
       "options": [
         {
           "id": "a",
-          "text": "príncipe"
+          "text": "servo"
         },
         {
           "id": "b",
-          "text": "servo"
+          "text": "príncipe"
         },
         {
           "id": "c",
           "text": "espião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou príncipe do exército do Senhor",
       "feedbackCorrect": "O título é príncipe do exército do Senhor.",
       "feedbackWrong": {
-        "b": "Não é servo neste título.",
+        "a": "Não é servo neste título.",
         "c": "O título é príncipe."
       },
       "hint": "Veja o título depois de sou.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Maná até a terra"
-        },
-        {
-          "id": "b",
           "text": "Sandálias no Sinai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Espada em Jericó"
+        },
+        {
+          "id": "c",
+          "text": "Maná até a terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o maná cessou no dia seguinte",
       "feedbackCorrect": "O maná dura até a terra; aqui ele cessa.",
       "feedbackWrong": {
-        "b": "O elo é o maná, não as sandálias.",
-        "c": "O elo é o fim do maná."
+        "a": "O elo é o maná, não as sandálias.",
+        "b": "O elo é o fim do maná."
       },
       "hint": "Pense no limite do maná.",
       "learningObjective": "Ligar o fim do maná à promessa do Êxodo.",

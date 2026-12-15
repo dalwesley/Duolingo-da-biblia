@@ -188,7 +188,7 @@
       "feedbackWrong": {
         "true": "O verbo da frase é buscar. O versículo não registra que eles o acharam ali."
       },
-      "hint": "Observe o que os pais fizeram entre os parentes e conhecidos.",
+      "hint": "A suposição é o grupo da viagem; a busca vem um dia inteiro mais tarde.",
       "learningObjective": "Observar que a busca entre parentes ainda não é o encontro.",
       "evidence": [
         "Lucas 2:44"
@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "no templo"
-        },
-        {
-          "id": "b",
           "text": "três dias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ouvindo-os"
+        },
+        {
+          "id": "c",
+          "text": "no templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "encontraram-no no templo",
       "feedbackCorrect": "Após três dias, o encontro acontece no templo, não na estrada.",
       "feedbackWrong": {
-        "b": "Isso marca o tempo da procura, não o lugar do encontro.",
-        "c": "O verbo diz o que Jesus fazia, não o edifício onde estava."
+        "a": "Isso marca o tempo da procura, não o lugar do encontro.",
+        "b": "O verbo diz o que Jesus fazia, não o edifício onde estava."
       },
       "hint": "Procure o nome do lugar no meio do versículo.",
       "learningObjective": "Identificar o lugar onde os pais encontraram Jesus.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os pais o acharam entre os companheiros"
-        },
-        {
-          "id": "b",
           "text": "Jesus voltou no mesmo dia com os pais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jesus permaneceu em Belém com os doutores"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O menino ficou em Jerusalém sem os pais saberem"
+        },
+        {
+          "id": "d",
+          "text": "Os pais o acharam entre os companheiros"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o menino Jesus permaneceu em Jerusalém, sem que seus pais tivessem conhecimento",
       "feedbackCorrect": "A festa acaba e o menino permanece em Jerusalém, sem os pais saberem.",
       "feedbackWrong": {
-        "a": "Essa busca é no caminho. Em 2:43 eles ainda não sabiam.",
-        "b": "O texto diz que ele ficou. A volta com os pais só vem depois.",
-        "c": "A cidade é Jerusalém. Os doutores aparecem só no encontro."
+        "a": "O texto diz que ele ficou. A volta com os pais só vem depois.",
+        "b": "A cidade é Jerusalém. Os doutores aparecem só no encontro.",
+        "d": "Essa busca é no caminho. Em 2:43 eles ainda não sabiam."
       },
       "hint": "Leia o que o menino fez quando os outros partiram.",
       "learningObjective": "Observar que Jesus permaneceu em Jerusalém sem os pais saberem.",
@@ -317,7 +317,7 @@
       "feedbackWrong": {
         "default": "Comece por após três dias. O assento entre os doutores vem por último."
       },
-      "hint": "A primeira peça marca o tempo. O assento fecha a sequência.",
+      "hint": "O tempo da procura conduz ao lugar santo e à postura de aluno.",
       "learningObjective": "Reconhecer a sequência do encontro no templo.",
       "evidence": [
         "Lucas 2:46"
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vinte"
-        },
-        {
-          "id": "b",
           "text": "quinze"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "doze"
+        },
+        {
+          "id": "c",
+          "text": "vinte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quando ele fez doze anos",
       "feedbackCorrect": "Aos doze anos ele sobe com a família, segundo o costume da festa.",
       "feedbackWrong": {
-        "a": "A idade registrada é doze, não vinte.",
-        "b": "O versículo cita doze anos, não quinze."
+        "a": "O versículo cita doze anos, não quinze.",
+        "c": "A idade registrada é doze, não vinte."
       },
       "hint": "Veja o número no início do versículo.",
       "learningObjective": "Lembrar a idade de Jesus nessa subida a Jerusalém.",
@@ -462,24 +462,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "palavras"
         },
         {
           "id": "b",
-          "text": "eles"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "palavras"
+          "text": "eles"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém, não compreenderam",
       "feedbackCorrect": "Porém vira a cena: a resposta clara não produz compreensão.",
       "feedbackWrong": {
-        "b": "Eles são quem ouviu. A virada do sentido está na outra palavra.",
-        "c": "Palavras é o que ficou sem compreensão, não o contraste."
+        "a": "Palavras é o que ficou sem compreensão, não o contraste.",
+        "c": "Eles são quem ouviu. A virada do sentido está na outra palavra."
       },
       "hint": "Procure a palavra curta entre vírgulas.",
       "learningObjective": "Reconhecer a palavra que marca o contraste em Lucas 2:50.",
@@ -502,29 +502,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus desce com eles e continua obediente"
+          "text": "Os doutores acompanham a família até Nazaré"
         },
         {
           "id": "b",
-          "text": "Jesus recusa Nazaré e permanece no templo"
+          "text": "Jesus desce com eles e continua obediente"
         },
         {
           "id": "c",
-          "text": "A mãe deixa de guardar o que viveu"
+          "text": "Jesus recusa Nazaré e permanece no templo"
         },
         {
           "id": "d",
-          "text": "Os doutores acompanham a família até Nazaré"
+          "text": "A mãe deixa de guardar o que viveu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desceu com eles para Nazaré, e era-lhes submisso",
       "feedbackCorrect": "A conversa termina em descida. Ele vai com os pais e lhes obedece.",
       "feedbackWrong": {
-        "b": "O texto diz que ele desceu com eles, não que recusou Nazaré.",
-        "c": "A mãe guarda todas estas coisas. Ela não esquece o que viveu.",
-        "d": "Os doutores ficam no templo. Quem desce é Jesus com os pais."
+        "a": "Os doutores ficam no templo. Quem desce é Jesus com os pais.",
+        "c": "O texto diz que ele desceu com eles, não que recusou Nazaré.",
+        "d": "A mãe guarda todas estas coisas. Ela não esquece o que viveu."
       },
       "hint": "Veja o que Jesus faz com os pais ao sair de Jerusalém.",
       "learningObjective": "Compreender o resultado da cena: a volta submissa a Nazaré.",
@@ -642,24 +642,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Festa anual diante do Senhor"
-        },
-        {
-          "id": "b",
           "text": "Respostas aos doutores"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Busca entre os parentes"
+        },
+        {
+          "id": "c",
+          "text": "Festa anual diante do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "festa da Páscoa",
       "feedbackCorrect": "A família sobe todo ano à Páscoa, uma das festas diante do Senhor.",
       "feedbackWrong": {
-        "b": "Os doutores aparecem no templo. Aqui a ponte é a festa.",
-        "c": "A busca dos pais é outra cena. O vínculo é a festa anual."
+        "a": "Os doutores aparecem no templo. Aqui a ponte é a festa.",
+        "b": "A busca dos pais é outra cena. O vínculo é a festa anual."
       },
       "hint": "Compare o que os dois textos dizem sobre a festa.",
       "learningObjective": "Relacionar a subida anual da família à festa diante do Senhor.",
@@ -718,7 +718,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vocês"
+          "text": "ele"
         },
         {
           "id": "b",
@@ -726,7 +726,7 @@
         },
         {
           "id": "c",
-          "text": "ele"
+          "text": "vocês"
         }
       ],
       "correctOptionId": "b",
@@ -734,8 +734,8 @@
       "evidenceSpan": "casa de meu Pai",
       "feedbackCorrect": "A casa é de meu Pai. Jesus nomeia Deus, não os pais que o buscavam.",
       "feedbackWrong": {
-        "a": "Vocês são os pais a quem ele fala, não o dono da casa.",
-        "c": "Ele é quem responde. O dono da casa vem no fim da frase."
+        "a": "Ele é quem responde. O dono da casa vem no fim da frase.",
+        "c": "Vocês são os pais a quem ele fala, não o dono da casa."
       },
       "hint": "Procure no fim da frase de quem Jesus diz ser a casa.",
       "learningObjective": "Sustentar com o texto de quem é a casa nomeada por Jesus.",
@@ -758,7 +758,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A casa citada é a de José, em Nazaré"
+          "text": "Ele se perdeu e não sabia explicar por que ficou"
         },
         {
           "id": "b",
@@ -766,7 +766,7 @@
         },
         {
           "id": "c",
-          "text": "Ele se perdeu e não sabia explicar por que ficou"
+          "text": "A casa citada é a de José, em Nazaré"
         },
         {
           "id": "d",
@@ -778,9 +778,9 @@
       "evidenceSpan": "me é necessário estar na casa de meu Pai",
       "feedbackCorrect": "A própria fala sustenta isso: ele sabe que lhe cabe a casa do Pai.",
       "feedbackWrong": {
-        "a": "O encontro é no templo, e a casa nomeada não é a de Nazaré.",
+        "a": "Ele não se descreve perdido. Explica que aquele lugar lhe cabe.",
         "b": "A fala não rompe com José e Maria. A submissão vem em seguida.",
-        "c": "Ele não se descreve perdido. Explica que aquele lugar lhe cabe."
+        "c": "O encontro é no templo, e a casa nomeada não é a de Nazaré."
       },
       "hint": "Compare cada leitura com a frase que Jesus diz aos pais.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a estada no templo.",
@@ -869,7 +869,7 @@
         "b": "Ele não fica distante. Volta com eles e permanece submisso.",
         "c": "O texto não fala em rebeldia. Ele desce e era-lhes submisso."
       },
-      "hint": "Veja a atitude de Jesus na volta para Nazaré.",
+      "hint": "Ele desce com eles, e a mãe guarda o fato no coração.",
       "learningObjective": "Lembrar o termo que mostra a obediência de Jesus em Nazaré.",
       "evidence": [
         "Lucas 2:51"
@@ -902,20 +902,20 @@
         },
         {
           "id": "b",
-          "text": "Casa de meu Pai"
+          "text": "Casa de negócio"
         },
         {
           "id": "c",
-          "text": "Casa de negócio"
+          "text": "Casa de meu Pai"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "casa de meu Pai",
       "feedbackCorrect": "Nos dois relatos Jesus chama o templo de casa de meu Pai.",
       "feedbackWrong": {
         "a": "A aflição é de Maria. O vínculo entre os textos é a casa.",
-        "c": "O negócio é o que ele manda tirar. A ponte é o nome da casa."
+        "b": "O negócio é o que ele manda tirar. A ponte é o nome da casa."
       },
       "hint": "Veja o nome que Jesus dá ao templo nos dois relatos.",
       "learningObjective": "Ligar a casa nomeada no templo à mesma fala de Jesus em João.",

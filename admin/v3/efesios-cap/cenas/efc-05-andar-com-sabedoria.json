@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Uns aos outros no temor de Cristo"
-        },
-        {
-          "id": "b",
           "text": "Só a si mesmos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem temor"
+        },
+        {
+          "id": "c",
+          "text": "Mútuos no temor"
         },
         {
           "id": "d",
           "text": "Fora do louvor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sujeitem-se uns aos outros no temor de Cristo",
       "feedbackCorrect": "Sujeição mútua no temor de Cristo.",
       "feedbackWrong": {
-        "b": "É uns aos outros.",
-        "c": "Há temor.",
+        "a": "É uns aos outros.",
+        "b": "Há temor.",
         "d": "Vem após o louvor."
       },
       "hint": "Leia o mando.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela proibição."
       },
-      "hint": "Siga 5:18–19.",
+      "hint": "Note a embriaguez que contrasta com o cântico.",
       "learningObjective": "Seguir a ordem até o louvor.",
       "evidence": [
         "Efésios 5:18–19"
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "vinho"
+          "text": "Espírito"
         },
         {
           "id": "b",
-          "text": "tempo"
+          "text": "Tempo"
         },
         {
           "id": "c",
-          "text": "Espírito"
+          "text": "Vinho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "encham-se do Espírito",
       "feedbackCorrect": "Espírito é de quem se enchem.",
       "feedbackWrong": {
-        "a": "Vinho é o oposto.",
-        "b": "Tempo é o que remir."
+        "b": "Tempo é o que se resgata.",
+        "c": "Vinho é o lado recusado."
       },
-      "hint": "Veja o complemento de encham-se do.",
+      "hint": "Olhe o vinho: ele traz dissolução.",
       "learningObjective": "Lembrar a palavra Espírito.",
       "evidence": [
         "Efésios 5:18"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Embriaguez como meta"
-        },
-        {
-          "id": "b",
           "text": "Dias bons sem remir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Encher-se do Espírito"
+        },
+        {
+          "id": "c",
+          "text": "Embriaguez como meta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas encham-se do Espírito",
       "feedbackCorrect": "O Espírito responde ao andar sábio.",
       "feedbackWrong": {
-        "a": "Vinho causa dissolução.",
-        "b": "Os dias são maus."
+        "a": "Os dias são maus.",
+        "c": "Vinho causa dissolução."
       },
       "hint": "Ligue sabedoria e Espírito.",
       "learningObjective": "Ligar o contexto ao Espírito.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vinho"
-        },
-        {
-          "id": "b",
           "text": "mas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dissolução"
+        },
+        {
+          "id": "c",
+          "text": "vinho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas encham-se do Espírito",
       "feedbackCorrect": "O mas introduz o Espírito.",
       "feedbackWrong": {
-        "a": "Vinho é o lado rejeitado.",
-        "c": "Dissolução é o efeito."
+        "b": "Dissolução é o efeito.",
+        "c": "Vinho é o lado rejeitado."
       },
       "hint": "Procure a conjunção do segundo lado.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os dias maus anulam a sabedoria"
+          "text": "A vontade do Senhor é opcional"
         },
         {
           "id": "b",
-          "text": "Remir o tempo e buscar a vontade do Senhor"
+          "text": "Os dias maus anulam a sabedoria"
         },
         {
           "id": "c",
-          "text": "Insensatos remem melhor"
+          "text": "Remir o tempo e buscar a vontade"
         },
         {
           "id": "d",
-          "text": "A vontade do Senhor é opcional"
+          "text": "Insensatos remem melhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Remindo o tempo, pois os dias são maus",
       "feedbackCorrect": "Dias maus pedem remir e compreender.",
       "feedbackWrong": {
-        "a": "Sabedoria é o mando.",
-        "c": "Insensatos são rejeitados.",
-        "d": "Há procura da vontade."
+        "a": "Há procura da vontade.",
+        "b": "Sabedoria é o mando.",
+        "d": "Insensatos são rejeitados."
       },
       "hint": "Una 5:16 e 5:17.",
       "learningObjective": "Relacionar dias maus e sabedoria.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tempo"
+          "text": "vinho"
         },
         {
           "id": "b",
@@ -592,16 +592,16 @@
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "tempo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Remindo o tempo",
       "feedbackCorrect": "Tempo é o que remir.",
       "feedbackWrong": {
-        "b": "Louvor vem depois.",
-        "c": "Vinho é de 5:18."
+        "a": "Vinho é de 5:18.",
+        "b": "Louvor vem depois."
       },
       "hint": "Veja o objeto de Remindo.",
       "learningObjective": "Lembrar a palavra tempo.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dias maus"
-        },
-        {
-          "id": "b",
           "text": "Embriaguez"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Salmos e cânticos"
+        },
+        {
+          "id": "c",
+          "text": "Dias maus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "salmos, hinos e cânticos espirituais",
       "feedbackCorrect": "Ambos ligam a palavra e o canto na igreja.",
       "feedbackWrong": {
-        "a": "Dias maus motivam a sabedoria.",
-        "b": "Embriaguez é rejeitada."
+        "a": "Embriaguez é rejeitada.",
+        "c": "Dias maus motivam a sabedoria."
       },
       "hint": "Compare o louvor.",
       "learningObjective": "Ligar salmos e cânticos.",
@@ -707,24 +707,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sujeitem-se"
+          "text": "temor de Cristo"
         },
         {
           "id": "b",
-          "text": "uns aos"
+          "text": "Sujeitem-se"
         },
         {
           "id": "c",
-          "text": "temor de Cristo"
+          "text": "uns aos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "no temor de Cristo",
       "feedbackCorrect": "Temor de Cristo sustenta o modo.",
       "feedbackWrong": {
-        "a": "Sujeitem-se é o mando.",
-        "b": "Uns aos outros é o alcance."
+        "b": "Sujeitem-se é o mando.",
+        "c": "Uns aos outros é o alcance."
       },
       "hint": "Veja o complemento de sujeição.",
       "learningObjective": "Tocar o trecho do temor.",
@@ -747,19 +747,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Andar sábio enche-se do Espírito, louva e se sujeita"
+          "text": "Sábio, no Espírito e sujeito"
         },
         {
           "id": "b",
-          "text": "Dias maus anulam o remir"
+          "text": "Vinho substitui o Espírito"
         },
         {
           "id": "c",
-          "text": "Sujeição dispensa Cristo"
+          "text": "Dias maus anulam o remir"
         },
         {
           "id": "d",
-          "text": "Vinho substitui o Espírito"
+          "text": "Sujeição dispensa Cristo"
         }
       ],
       "correctOptionId": "a",
@@ -767,9 +767,9 @@
       "evidenceSpan": "mas encham-se do Espírito",
       "feedbackCorrect": "Sabedoria, Espírito, louvor e sujeição.",
       "feedbackWrong": {
-        "b": "Há remir o tempo.",
-        "c": "Temor de Cristo.",
-        "d": "Vinho é oposto."
+        "b": "Vinho é oposto.",
+        "c": "Há remir o tempo.",
+        "d": "Temor de Cristo."
       },
       "hint": "Una o fio do trecho.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -841,20 +841,20 @@
         },
         {
           "id": "b",
-          "text": "sábios"
+          "text": "embriagados"
         },
         {
           "id": "c",
-          "text": "embriagados"
+          "text": "sábios"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas como sábios",
       "feedbackCorrect": "Sábios é o modo certo.",
       "feedbackWrong": {
         "a": "Insensatos é o oposto.",
-        "c": "Embriagados é de 5:18."
+        "b": "Embriagados é de 5:18."
       },
       "hint": "Veja o contraste com insensatos.",
       "learningObjective": "Lembrar o termo sábios.",
@@ -889,20 +889,20 @@
         },
         {
           "id": "b",
-          "text": "Compreender a vontade do Senhor"
+          "text": "Salmos vazios"
         },
         {
           "id": "c",
-          "text": "Salmos vazios"
+          "text": "Compreender a vontade do Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "procurai compreender qual é a vontade do Senhor",
       "feedbackCorrect": "Ambos apontam discernir a vontade de Deus.",
       "feedbackWrong": {
         "a": "Embriaguez é rejeitada.",
-        "c": "Há cânticos reais."
+        "b": "Há cânticos reais."
       },
       "hint": "Compare a vontade do Senhor.",
       "learningObjective": "Ligar o discernir a vontade.",

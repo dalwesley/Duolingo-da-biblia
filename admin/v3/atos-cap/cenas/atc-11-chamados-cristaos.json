@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Antioquia"
+          "text": "Jerusalém"
         },
         {
           "id": "b",
@@ -213,7 +213,7 @@
         },
         {
           "id": "c",
-          "text": "Jerusalém"
+          "text": "Antioquia"
         }
       ],
       "correctOptionId": "b",
@@ -221,8 +221,8 @@
       "evidenceSpan": "enviaram Barnabé até Antioquia",
       "feedbackCorrect": "Barnabé é o enviado da igreja em Jerusalém.",
       "feedbackWrong": {
-        "a": "Antioquia é o destino, não o enviado.",
-        "c": "Jerusalém é a igreja que envia, não o enviado."
+        "a": "Estêvão aparece na tribulação anterior, não como enviado aqui.",
+        "c": "Chipre é origem de alguns pregadores, não o enviado."
       },
       "hint": "Procure o nome no fim do versículo.",
       "learningObjective": "Identificar Barnabé como enviado.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristãos"
+          "text": "Zelotes"
         },
         {
           "id": "b",
@@ -253,23 +253,23 @@
         },
         {
           "id": "c",
-          "text": "Zelotes"
+          "text": "Saduceus"
         },
         {
           "id": "d",
-          "text": "Saduceus"
+          "text": "Cristãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "foram chamados pela primeira vez de cristãos",
       "feedbackCorrect": "Pela primeira vez, o nome é cristãos.",
       "feedbackWrong": {
+        "a": "O texto diz cristãos, não zelotes.",
         "b": "O texto diz cristãos, não fariseus.",
-        "c": "O texto diz cristãos, não zelotes.",
-        "d": "O texto diz cristãos, não saduceus."
+        "c": "O texto diz cristãos, não saduceus."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Pense no nome novo dado em Antioquia.",
       "learningObjective": "Observar o novo nome dos discípulos.",
       "evidence": [
         "Atos 11:26"
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Atos 11:21, a mão de quem estava com eles?",
-      "prompt": "Em Atos 11:21, a mão de quem estava com eles?",
-      "cue": "Em Atos 11:21, a mão de quem estava com eles?",
+      "question": "Em Atos 11:21, o que do Senhor estava com eles?",
+      "prompt": "Em Atos 11:21, o que do Senhor estava com eles?",
+      "cue": "Em Atos 11:21, o que do Senhor estava com eles?",
       "verseRef": "Atos 11:21",
       "passageText": "E a mão do Senhor estava com eles; e um grande número de pessoas creu e se converteu ao Senhor.",
-      "template": "E a mão do ___ estava com eles; e um grande número de pessoas creu e se converteu ao Senhor.",
+      "template": "E a ___ do Senhor estava com eles; e um grande número de pessoas creu e se converteu ao Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "Herodes"
+          "text": "mão"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "espada"
         },
         {
           "id": "c",
-          "text": "Candace"
+          "text": "ira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a mão do Senhor estava com eles",
       "feedbackCorrect": "É a mão do Senhor que acompanha o anúncio.",
       "feedbackWrong": {
-        "a": "O texto fala do Senhor, não de Herodes.",
-        "c": "O texto fala do Senhor, não de Candace."
+        "b": "O texto fala da mão, não da espada.",
+        "c": "O texto fala da mão, não da ira."
       },
-      "hint": "Complete: \"a mão do ___\".",
+      "hint": "Note o que do Senhor os acompanhava.",
       "learningObjective": "Lembrar quem sustentava o anúncio.",
       "evidence": [
         "Atos 11:21"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles recusaram qualquer nome"
+          "text": "O nome cristãos nasce ali"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "O nome cristãos nasce ali"
+          "text": "Eles recusaram qualquer nome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foram chamados pela primeira vez de cristãos",
       "feedbackCorrect": "\"Pela primeira vez\" marca Antioquia como origem do nome.",
       "feedbackWrong": {
-        "a": "Eles foram chamados cristãos; o nome existe.",
-        "b": "O texto diz primeira vez em Antioquia."
+        "b": "O texto diz primeira vez em Antioquia.",
+        "c": "Eles foram chamados cristãos; o nome existe."
       },
       "hint": "Repare na expressão \"pela primeira vez\".",
       "learningObjective": "Ligar Atos 11:26 ao nascimento do nome.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "false": "Releia 11:24: homem bom, repleto do Espírito e de fé."
       },
-      "hint": "Leia a descrição de Barnabé.",
+      "hint": "Muitos se unem ao Senhor na frase ao lado.",
       "learningObjective": "Compreender a causa do fruto em Antioquia.",
       "evidence": [
         "Atos 11:24"
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "muitos"
+          "text": "uniram"
         },
         {
           "id": "c",
-          "text": "uniram"
+          "text": "muitos"
         }
       ],
       "correctOptionId": "a",
@@ -474,10 +474,10 @@
       "evidenceSpan": "Porque era um homem bom",
       "feedbackCorrect": "\"Porque\" liga o caráter de Barnabé ao que acontece em seguida.",
       "feedbackWrong": {
-        "b": "\"Muitos\" é o resultado; a razão começa antes.",
-        "c": "\"Uniram\" é o fruto; o marcador da causa é outra palavra."
+        "b": "\"Uniram\" é o fruto; o marcador da causa é outra palavra.",
+        "c": "\"Muitos\" é o resultado; a razão começa antes."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note a causa do caráter bom de Barnabé.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "Atos 11:24"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Todos param de anunciar a palavra"
-        },
-        {
-          "id": "b",
-          "text": "O anúncio volta só para Jerusalém"
-        },
-        {
-          "id": "c",
           "text": "Barnabé proíbe falar aos gregos"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Alguns ampliam o anúncio também aos gregos"
+        },
+        {
+          "id": "c",
+          "text": "O anúncio volta só para Jerusalém"
+        },
+        {
+          "id": "d",
+          "text": "Todos param de anunciar a palavra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "também falavam aos gregos",
       "feedbackCorrect": "Depois do anúncio só aos judeus, alguns atravessam a fronteira.",
       "feedbackWrong": {
-        "a": "O anúncio continua e se amplia.",
-        "b": "A cena está em Antioquia, expandindo o alcance.",
-        "c": "Barnabé ainda não chegou; quem fala são homens de Chipre e Cirene."
+        "a": "Barnabé ainda não chegou; quem fala são homens de Chipre e Cirene.",
+        "c": "A cena está em Antioquia, expandindo o alcance.",
+        "d": "O anúncio continua e se amplia."
       },
       "hint": "Compare \"somente aos judeus\" com \"também aos gregos\".",
       "learningObjective": "Relacionar a ampliação do anúncio.",
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "graça"
+          "text": "ruína"
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "graça"
         },
         {
           "id": "c",
-          "text": "ruína"
+          "text": "guerra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ao ver a graça de Deus",
       "feedbackCorrect": "Ele reconhece a graça de Deus naquela igreja.",
       "feedbackWrong": {
-        "b": "O texto fala de graça, não de guerra.",
-        "c": "O texto fala de graça, não de ruína."
+        "a": "O texto fala de graça, não de ruína.",
+        "c": "O texto fala de graça, não de guerra."
       },
-      "hint": "Complete: \"ao ver a ___ de Deus\".",
+      "hint": "Ele chega, exorta e pede firmeza de coração.",
       "learningObjective": "Lembrar o que Barnabé reconheceu.",
       "evidence": [
         "Atos 11:23"
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "multidão"
+          "text": "primeira vez"
         },
         {
           "id": "b",
-          "text": "primeira vez"
+          "text": "multidão"
         },
         {
           "id": "c",
           "text": "um ano"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pela primeira vez de cristãos",
       "feedbackCorrect": "\"Primeira vez\" marca o começo do nome cristãos.",
       "feedbackWrong": {
-        "a": "\"Multidão\" é quem foi ensinada; a novidade está no nome.",
+        "b": "\"Multidão\" é quem foi ensinada; a novidade está no nome.",
         "c": "\"Um ano\" marca o tempo de ensino, não a novidade do nome."
       },
       "hint": "Procure a expressão ligada a \"cristãos\".",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O evangelho ficou só para judeus"
-        },
-        {
-          "id": "b",
           "text": "Barnabé rejeitou o que viu em Antioquia"
         },
         {
+          "id": "b",
+          "text": "O evangelho ficou só para judeus"
+        },
+        {
           "id": "c",
-          "text": "O nome cristãos já vinha de Jerusalém"
+          "text": "A graça vista gera igreja e o nome cristãos"
         },
         {
           "id": "d",
-          "text": "A graça vista gera igreja e o nome cristãos"
+          "text": "O nome cristãos já vinha de Jerusalém"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os discípulos foram chamados pela primeira vez de cristãos",
       "feedbackCorrect": "Graça vista, ensino e um nome novo: igreja reconhecida como de Cristo.",
       "feedbackWrong": {
-        "a": "Também anunciavam aos gregos.",
-        "b": "Ele ficou alegre e exortou a permanecer.",
-        "c": "O texto diz primeira vez em Antioquia."
+        "a": "Ele ficou alegre e exortou a permanecer.",
+        "b": "Também anunciavam aos gregos.",
+        "d": "O texto diz primeira vez em Antioquia."
       },
       "hint": "Una a alegria de Barnabé ao fim de 11:26.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cristãos"
+          "text": "fariseus"
         },
         {
           "id": "b",
@@ -852,18 +852,18 @@
         },
         {
           "id": "c",
-          "text": "fariseus"
+          "text": "cristãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "chamados pela primeira vez de cristãos",
       "feedbackCorrect": "O nome carrega a ligação a Cristo.",
       "feedbackWrong": {
-        "b": "O texto diz cristãos, não zelotes.",
-        "c": "O texto diz cristãos, não fariseus."
+        "a": "O texto diz cristãos, não fariseus.",
+        "b": "O texto diz cristãos, não zelotes."
       },
-      "hint": "É a última palavra do versículo.",
+      "hint": "Um ano de ensino à multidão, em Antioquia.",
       "learningObjective": "Lembrar o termo teológico da cena.",
       "evidence": [
         "Atos 11:26"
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Identidade cristã sob sofrimento"
+          "text": "Abandono do nome cristão"
         },
         {
           "id": "b",
-          "text": "Vergonha de seguir Cristo"
+          "text": "Identidade cristã sob sofrimento"
         },
         {
           "id": "c",
-          "text": "Abandono do nome cristão"
+          "text": "Vergonha de seguir Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "chamados pela primeira vez de cristãos",
       "feedbackCorrect": "O nome nascido em Antioquia vira identidade mesmo sob sofrimento.",
       "feedbackWrong": {
-        "b": "1 Pedro fala de não se envergonhar.",
-        "c": "Os dois textos afirmam o nome, não o abandono."
+        "a": "Os dois textos afirmam o nome, não o abandono.",
+        "c": "1 Pedro fala de não se envergonhar."
       },
       "hint": "Veja o que 1 Pedro diz sobre sofrer como cristão.",
       "learningObjective": "Ligar o nome novo à fidelidade sob prova.",

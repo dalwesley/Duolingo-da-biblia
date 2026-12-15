@@ -183,7 +183,7 @@
       "feedbackWrong": {
         "false": "Releia Romanos 14:2: é o débil na fé que come apenas legumes."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Repare em quem crê poder comer qualquer coisa.",
       "learningObjective": "Observar o que Paulo diz sobre o costume de quem é débil na fé.",
       "evidence": [
         "Romanos 14:2"
@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Manter distância até que ele mude"
-        },
-        {
-          "id": "b",
-          "text": "Acolhê-lo, sem transformar o encontro em briga"
-        },
-        {
-          "id": "c",
           "text": "Corrigir cada opinião dele em público"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Manter distância até que ele mude"
+        },
+        {
+          "id": "c",
           "text": "Deixar que ele resolva tudo sozinho"
+        },
+        {
+          "id": "d",
+          "text": "Acolhê-lo, sem transformar o encontro em briga"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Recebam aquele que é fraco na fé, mas não para suscitar disputas e opiniões",
       "feedbackCorrect": "Paulo manda receber o fraco na fé, sem fazer do encontro um campo de briga.",
       "feedbackWrong": {
-        "a": "Paulo manda receber essa pessoa, não se afastar dela.",
-        "c": "O texto diz o contrário: receber não é para suscitar disputas e opiniões.",
-        "d": "Receber é abrir espaço ao outro, não deixá-lo sozinho."
+        "a": "O texto diz o contrário: receber não é para suscitar disputas e opiniões.",
+        "b": "Paulo manda receber essa pessoa, não se afastar dela.",
+        "c": "Receber é abrir espaço ao outro, não deixá-lo sozinho."
       },
       "hint": "Veja o verbo que abre o versículo.",
       "learningObjective": "Observar como Paulo manda tratar quem é fraco na fé.",
@@ -334,7 +334,7 @@
       "options": [
         {
           "id": "a",
-          "text": "dúvidas"
+          "text": "disputas"
         },
         {
           "id": "b",
@@ -342,16 +342,16 @@
         },
         {
           "id": "c",
-          "text": "disputas"
+          "text": "dúvidas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para suscitar disputas e opiniões",
       "feedbackCorrect": "Paulo pede acolhimento sem disputas: receber o outro não é ocasião para brigar.",
       "feedbackWrong": {
-        "a": "O texto fala de disputas e opiniões, não de dúvidas.",
-        "b": "Paulo não fala de queixas, e sim de disputas e opiniões."
+        "b": "Paulo não fala de queixas, e sim de disputas e opiniões.",
+        "c": "O texto fala de disputas e opiniões, não de dúvidas."
       },
       "hint": "Pense no que Paulo não quer que o encontro vire.",
       "learningObjective": "Lembrar a palavra que descreve o que o acolhimento evita.",
@@ -382,11 +382,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem julga decide quem é aceito"
+          "text": "Só quem se abstém é acolhido"
         },
         {
           "id": "b",
-          "text": "Só quem se abstém é acolhido"
+          "text": "Quem julga decide quem é aceito"
         },
         {
           "id": "c",
@@ -398,8 +398,8 @@
       "evidenceSpan": "porque Deus o acolheu",
       "feedbackCorrect": "Quem Deus acolheu não pode ser rejeitado por nós; é por isso que não devemos julgar.",
       "feedbackWrong": {
-        "a": "Quem aceita a pessoa é Deus, não quem a julga.",
-        "b": "O texto não faz da abstinência a condição para ser acolhido."
+        "a": "O texto não faz da abstinência a condição para ser acolhido.",
+        "b": "Quem aceita a pessoa é Deus, não quem a julga."
       },
       "hint": "Veja quem tomou a iniciativa de acolher.",
       "learningObjective": "Ligar Romanos 14:3 à ideia de que Deus já acolheu a pessoa julgada.",
@@ -457,23 +457,23 @@
       "options": [
         {
           "id": "a",
-          "text": "menospreze"
+          "text": "porque"
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "menospreze"
         },
         {
           "id": "c",
           "text": "julgue"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque Deus o acolheu",
       "feedbackCorrect": "\"Porque\" abre a razão: não julgue, pois Deus já acolheu essa pessoa.",
       "feedbackWrong": {
-        "a": "\"Menospreze\" é a atitude que Paulo proíbe, não o motivo.",
+        "b": "\"Menospreze\" é a atitude que Paulo proíbe, não o motivo.",
         "c": "\"Julgue\" também é a atitude proibida; o motivo vem depois."
       },
       "hint": "Procure a palavra que introduz a razão.",
@@ -497,15 +497,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor aceita só quem pensa igual ao grupo"
-        },
-        {
-          "id": "b",
           "text": "Dias e alimentos não têm relação alguma com Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só quem guarda o costume mais rigoroso honra o Senhor"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor aceita só quem pensa igual ao grupo"
         },
         {
           "id": "d",
@@ -517,9 +517,9 @@
       "evidenceSpan": "Aquele que come, para o Senhor come, pois dá graças a Deus",
       "feedbackCorrect": "Quem distingue e quem não distingue agem para o Senhor, e os dois dão graças a Deus.",
       "feedbackWrong": {
-        "a": "Paulo pede que cada um tenha opinião bem definida, não que todos pensem igual.",
-        "b": "Paulo liga justamente essas escolhas ao Senhor: \"para o Senhor o faz\".",
-        "c": "O texto põe os dois lados diante do Senhor, sem eleger o mais rigoroso."
+        "a": "Paulo liga justamente essas escolhas ao Senhor: \"para o Senhor o faz\".",
+        "b": "O texto põe os dois lados diante do Senhor, sem eleger o mais rigoroso.",
+        "c": "Paulo pede que cada um tenha opinião bem definida, não que todos pensem igual."
       },
       "hint": "Veja para quem cada pessoa age, nos dois lados.",
       "learningObjective": "Compreender a relação entre escolhas diferentes e o Senhor.",
@@ -591,11 +591,11 @@
         },
         {
           "id": "b",
-          "text": "quando"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "quando"
         }
       ],
       "correctOptionId": "a",
@@ -603,8 +603,8 @@
       "evidenceSpan": "pois dá graças a Deus",
       "feedbackCorrect": "\"Pois\" liga o gesto ao motivo: quem come age para o Senhor porque dá graças a Deus.",
       "feedbackWrong": {
-        "b": "\"Quando\" marca tempo; o texto dá o motivo, não o momento.",
-        "c": "\"Mas\" marcaria oposição, e aqui há uma razão."
+        "b": "\"Mas\" marcaria oposição, e aqui há uma razão.",
+        "c": "\"Quando\" marca tempo; o texto dá o motivo, não o momento."
       },
       "hint": "A frase mostra a razão de agir para o Senhor.",
       "learningObjective": "Lembrar a palavra que carrega a relação de causa.",
@@ -635,7 +635,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Julgar vale só entre líderes"
+          "text": "Julgar o outro não nos cabe"
         },
         {
           "id": "b",
@@ -643,16 +643,16 @@
         },
         {
           "id": "c",
-          "text": "Julgar o outro não nos cabe"
+          "text": "Julgar vale só entre líderes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Quem é você para julgar o servo alheio",
       "feedbackCorrect": "Nos dois textos, julgar o outro é tomar um lugar que não é nosso.",
       "feedbackWrong": {
-        "a": "Nenhum dos textos limita o aviso a líderes; ele vale para todos.",
-        "b": "Ser firme na fé não dá o direito de julgar o servo de outro."
+        "b": "Ser firme na fé não dá o direito de julgar o servo de outro.",
+        "c": "Nenhum dos textos limita o aviso a líderes; ele vale para todos."
       },
       "hint": "Compare o que os dois textos dizem sobre julgar.",
       "learningObjective": "Relacionar o aviso de Paulo ao aviso de Jesus sobre julgar.",
@@ -711,7 +711,7 @@
       "options": [
         {
           "id": "a",
-          "text": "somos do Senhor"
+          "text": "se morremos"
         },
         {
           "id": "b",
@@ -719,16 +719,16 @@
         },
         {
           "id": "c",
-          "text": "se morremos"
+          "text": "somos do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Assim, tanto na vida como na morte, somos do Senhor",
       "feedbackCorrect": "O versículo conclui que, na vida e na morte, somos do Senhor.",
       "feedbackWrong": {
-        "b": "\"Se vivemos\" só abre uma das condições; a conclusão vem no fim.",
-        "c": "\"Se morremos\" é a outra condição; quem somos aparece na conclusão."
+        "a": "\"Se morremos\" é a outra condição; quem somos aparece na conclusão.",
+        "b": "\"Se vivemos\" só abre uma das condições; a conclusão vem no fim."
       },
       "hint": "Procure a conclusão que começa com \"Assim\".",
       "learningObjective": "Sustentar com o texto que pertencemos ao Senhor.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem segue o costume mais rigoroso pertence mais ao Senhor"
-        },
-        {
-          "id": "b",
           "text": "Acolher o fraco é convencê-lo em debates a pensar como nós"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Na vida e na morte, pertencemos a Cristo, Senhor dos vivos e dos mortos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Cada cristão é dono de si e responde só à própria consciência"
+        },
+        {
+          "id": "d",
+          "text": "Quem segue o costume mais rigoroso pertence mais ao Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Assim, tanto na vida como na morte, somos do Senhor",
       "feedbackCorrect": "Cristo morreu e ressuscitou para ser Senhor: por isso somos dele na vida e na morte.",
       "feedbackWrong": {
-        "a": "O texto não compara costumes: na vida e na morte, todos são do Senhor.",
-        "b": "Acolher é receber sem disputas; Romanos 14:1 recusa o debate para vencer o outro.",
-        "d": "Nenhum de nós vive para si mesmo (14:7): vivemos e morremos para o Senhor."
+        "a": "Acolher é receber sem disputas; Romanos 14:1 recusa o debate para vencer o outro.",
+        "c": "Nenhum de nós vive para si mesmo (14:7): vivemos e morremos para o Senhor.",
+        "d": "O texto não compara costumes: na vida e na morte, todos são do Senhor."
       },
       "hint": "Compare cada opção com o que Paulo diz sobre vida e morte.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre pertencer ao Senhor.",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ressuscitou"
+          "text": "voltou"
         },
         {
           "id": "b",
-          "text": "voltou"
+          "text": "ressuscitou"
         },
         {
           "id": "c",
           "text": "reinou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cristo morreu e ressuscitou para ser Senhor",
       "feedbackCorrect": "Cristo morreu e ressuscitou: por isso é Senhor tanto dos mortos quanto dos vivos.",
       "feedbackWrong": {
-        "b": "O verbo do texto é mais forte: Cristo venceu a morte, ele ressuscitou.",
+        "a": "O verbo do texto é mais forte: Cristo venceu a morte, ele ressuscitou.",
         "c": "O texto diz que ele ressuscitou para ser Senhor, não que apenas reinou."
       },
       "hint": "É o verbo que vem logo depois de \"morreu\".",
@@ -891,23 +891,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cuidar de quem é frágil"
+          "text": "Mostrar quem tem mais conhecimento"
         },
         {
           "id": "b",
-          "text": "Mostrar quem tem mais conhecimento"
+          "text": "Cuidar de quem é frágil"
         },
         {
           "id": "c",
           "text": "Impor o costume do mais forte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Recebam aquele que é fraco na fé",
       "feedbackCorrect": "Nos dois textos, quem é firme na fé cuida de quem é frágil, em vez de impor o seu jeito.",
       "feedbackWrong": {
-        "b": "Nenhum dos textos faz do conhecimento motivo de orgulho; pedem cuidado.",
+        "a": "Nenhum dos textos faz do conhecimento motivo de orgulho; pedem cuidado.",
         "c": "Os dois textos pedem o contrário: acolher e cuidar do mais frágil."
       },
       "hint": "Veja como os dois textos tratam quem é mais frágil.",

@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pilatos"
+          "text": "Jesus"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "Jesus"
+          "text": "Pilatos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pilatos o entregou",
       "feedbackCorrect": "Pilatos é quem entrega Jesus para que fosse crucificado.",
       "feedbackWrong": {
-        "b": "Crucificar diz o destino. Quem entrega está no início.",
-        "c": "Jesus é quem foi entregue, não quem fez a entrega."
+        "a": "Jesus é quem foi entregue, não quem fez a entrega.",
+        "b": "Crucificar diz o destino. Quem entrega está no início."
       },
       "hint": "Procure o nome de quem faz a entrega.",
       "learningObjective": "Identificar Pilatos como quem entregou Jesus para a cruz.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus escreve o título e parte"
+          "text": "Jesus é crucificado sem ninguém ao lado"
         },
         {
           "id": "b",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Jesus é crucificado sem ninguém ao lado"
+          "text": "Jesus escreve o título e parte"
         }
       ],
       "correctOptionId": "c",
@@ -265,9 +265,9 @@
       "evidenceSpan": "e Jesus no meio",
       "feedbackCorrect": "O texto põe Jesus no meio, com um crucificado de cada lado.",
       "feedbackWrong": {
-        "a": "Quem escreve o título é Pilatos, em outro versículo.",
+        "a": "Havia outros dois, um de cada lado. Jesus não estava só.",
         "b": "Os dois foram crucificados com ele, e Jesus ficou no meio.",
-        "d": "Havia outros dois, um de cada lado. Jesus não estava só."
+        "d": "Quem escreve o título é Pilatos, em outro versículo."
       },
       "hint": "Leia o fim do versículo, depois dos outros dois.",
       "learningObjective": "Observar que Jesus foi crucificado no meio de outros dois.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião"
+          "text": "Moriá"
         },
         {
           "id": "b",
-          "text": "Gólgota"
+          "text": "Sião"
         },
         {
           "id": "c",
-          "text": "Moriá"
+          "text": "Gólgota"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é chamado de Gólgota",
       "feedbackCorrect": "Gólgota é o nome hebraico do lugar chamado Caveira.",
       "feedbackWrong": {
-        "a": "Sião é outro nome. Aqui o hebraico do lugar é Gólgota.",
-        "c": "Moriá é outro monte; o lugar é Gólgota."
+        "a": "Moriá é outro monte; o lugar é Gólgota.",
+        "b": "Sião é outro nome. Aqui o hebraico do lugar é Gólgota."
       },
       "hint": "O nome hebraico está no fim do versículo.",
       "learningObjective": "Lembrar o nome hebraico do lugar chamado Caveira.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedido para mudar a frase"
-        },
-        {
-          "id": "b",
           "text": "Jesus chamado de rei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jesus escondido na placa"
+        },
+        {
+          "id": "c",
+          "text": "Pedido para mudar a frase"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "JESUS NAZARENO, O REI DOS JUDEUS",
       "feedbackCorrect": "O escrito no alto da cruz chama Jesus de rei dos judeus.",
       "feedbackWrong": {
-        "a": "O pedido para mudar a frase vem depois. Aqui o título é escrito.",
-        "c": "O título não esconde Jesus. Ele traz o nome e o título de rei."
+        "b": "O título não esconde Jesus. Ele traz o nome e o título de rei.",
+        "c": "O pedido para mudar a frase vem depois. Aqui o título é escrito."
       },
       "hint": "Leia o que a placa diz depois do nome de Jesus.",
       "learningObjective": "Ligar o título da cruz ao fato de que ele chama Jesus de rei.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "cidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "muitos"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o lugar",
       "feedbackCorrect": "Pois introduz o motivo: o lugar era próximo da cidade.",
       "feedbackWrong": {
-        "b": "Cidade é o lugar. A palavra que dá o motivo vem antes.",
-        "c": "Muitos diz quem leu, não por que leram."
+        "a": "Cidade é o lugar. A palavra que dá o motivo vem antes.",
+        "b": "Muitos diz quem leu, não por que leram."
       },
       "hint": "Procure a palavra curta que introduz o motivo.",
       "learningObjective": "Reconhecer a palavra que marca o motivo da leitura.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Que o título seja elogiado pelos sacerdotes"
+          "text": "Que a frase diga só que ele afirmou ser rei"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Que a placa seja retirada da cruz"
+          "text": "Que o título seja elogiado pelos sacerdotes"
         },
         {
           "id": "d",
-          "text": "Que a frase diga só que ele afirmou ser rei"
+          "text": "Que a placa seja retirada da cruz"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas sim que ele afirmou",
       "feedbackCorrect": "Eles não querem rei dos judeus, e sim que ele afirmou ser rei.",
       "feedbackWrong": {
-        "a": "Eles não elogiam o título. Pedem para não escrever rei dos judeus.",
         "b": "O pedido é sobre o que está escrito, não sobre soltar Jesus.",
-        "c": "Eles não pedem para tirar a placa. Pedem outra frase."
+        "c": "Eles não elogiam o título. Pedem para não escrever rei dos judeus.",
+        "d": "Eles não pedem para tirar a placa. Pedem outra frase."
       },
       "hint": "Compare o que eles não querem com o que pedem no lugar.",
       "learningObjective": "Relacionar o pedido dos sacerdotes com o título já escrito.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "escreveu"
+          "text": "apagou"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "apagou"
+          "text": "escreveu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "escreveu um título",
       "feedbackCorrect": "Pilatos escreveu o título e depois o colocou no cimo da cruz.",
       "feedbackWrong": {
-        "b": "Ler não é o verbo. O texto diz que Pilatos escreveu o título.",
-        "c": "Nada é apagado aqui. Pilatos escreveu o título e o deixou na cruz."
+        "a": "Nada é apagado aqui. Pilatos escreveu o título e o deixou na cruz.",
+        "b": "Ler não é o verbo. O texto diz que Pilatos escreveu o título."
       },
       "hint": "É o verbo que vem logo depois de também.",
       "learningObjective": "Lembrar a ação de Pilatos ao produzir o título.",
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "Pilatos nega esse reinado"
+          "text": "César escreve o reinado"
         },
         {
           "id": "c",
-          "text": "César escreve o reinado"
+          "text": "Pilatos nega esse reinado"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "O REI DOS JUDEUS",
       "feedbackCorrect": "Jesus já disse a Pilatos que é rei, e o título afirma o mesmo.",
       "feedbackWrong": {
-        "b": "Pilatos não nega. Ele escreve rei dos judeus e depois mantém a frase.",
-        "c": "Quem escreve o título é Pilatos, não César."
+        "b": "Quem escreve o título é Pilatos, não César.",
+        "c": "Pilatos não nega. Ele escreve rei dos judeus e depois mantém a frase."
       },
       "hint": "Compare a frase da placa com o que Jesus responde a Pilatos.",
       "learningObjective": "Relacionar o título da cruz com a palavra de Jesus a Pilatos.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escrevi"
-        },
-        {
-          "id": "b",
           "text": "escrito"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "permanece"
+        },
+        {
+          "id": "c",
+          "text": "escrevi"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "permanece escrito",
       "feedbackCorrect": "Permanece mostra que o escrito fica, sem ser mudado.",
       "feedbackWrong": {
-        "a": "Escrevi diz o que ele fez. A palavra de ficar é a seguinte.",
-        "b": "Escrito nomeia o que foi feito. Quem mostra que fica é permanece."
+        "a": "Escrito nomeia o que foi feito. Quem mostra que fica é permanece.",
+        "c": "Escrevi diz o que ele fez. A palavra de ficar é a seguinte."
       },
       "hint": "Olhe a palavra logo depois da vírgula.",
       "learningObjective": "Sustentar com o texto que o escrito permanece.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O título é só zombaria que nega o rei"
+          "text": "O título fica e apresenta Jesus como rei"
         },
         {
           "id": "b",
@@ -760,20 +760,20 @@
         },
         {
           "id": "c",
-          "text": "O título fica e apresenta Jesus como rei"
+          "text": "O título é só zombaria que nega o rei"
         },
         {
           "id": "d",
           "text": "Pilatos altera o título depois do pedido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O que escrevi, permanece escrito",
       "feedbackCorrect": "Eles pedem mudança, e Pilatos responde que o escrito permanece.",
       "feedbackWrong": {
-        "a": "A frase não nega o reinado. Ela chama Jesus de rei, e fica.",
         "b": "Eles não concordam. Pedem para não escrever rei dos judeus.",
+        "c": "A frase não nega o reinado. Ela chama Jesus de rei, e fica.",
         "d": "Pilatos não altera. Diz que o que escreveu permanece escrito."
       },
       "hint": "Compare o pedido dos sacerdotes com a resposta de Pilatos.",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
+          "text": "título"
         },
         {
           "id": "b",
-          "text": "título"
+          "text": "nome"
         },
         {
           "id": "c",
           "text": "aviso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "escreveu um título",
       "feedbackCorrect": "Título é o nome do escrito que Pilatos põe no cimo da cruz.",
       "feedbackWrong": {
-        "a": "O texto não chama o escrito de nome. A palavra usada é título.",
+        "b": "O texto não chama o escrito de nome. A palavra usada é título.",
         "c": "Não é um aviso solto. Pilatos escreveu um título."
       },
       "hint": "É o substantivo que vem depois de escreveu um.",
@@ -892,11 +892,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Rei imposto pelas armas"
+          "text": "Rei que Pilatos apagou"
         },
         {
           "id": "b",
-          "text": "Rei que Pilatos apagou"
+          "text": "Rei imposto pelas armas"
         },
         {
           "id": "c",
@@ -908,8 +908,8 @@
       "evidenceSpan": "O REI DOS JUDEUS",
       "feedbackCorrect": "Jesus disse que o reino não é daqui, e a cruz ainda o chama rei.",
       "feedbackWrong": {
-        "a": "Se o reino fosse daqui, haveria luta. Jesus disse que não é deste mundo.",
-        "b": "Pilatos não apagou o título. O que ele escreveu permanece."
+        "a": "Pilatos não apagou o título. O que ele escreveu permanece.",
+        "b": "Se o reino fosse daqui, haveria luta. Jesus disse que não é deste mundo."
       },
       "hint": "Lembre o que Jesus disse sobre a origem do reino.",
       "learningObjective": "Ligar o rei da cruz ao reino que Jesus disse não ser daqui.",

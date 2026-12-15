@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "corpo"
-        },
-        {
-          "id": "b",
           "text": "pecado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fujam"
+        },
+        {
+          "id": "c",
+          "text": "corpo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Fujam da impureza",
       "feedbackCorrect": "A ordem é direta: fujam da impureza.",
       "feedbackWrong": {
-        "a": "Corpo é o alvo do pecado sexual; a ordem é Fujam.",
-        "b": "Pecado descreve o ato; a ordem é Fujam."
+        "a": "Pecado descreve o ato; a ordem é Fujam.",
+        "c": "Corpo é o alvo do pecado sexual; a ordem é Fujam."
       },
       "hint": "Procure o imperativo no início do versículo.",
       "learningObjective": "Identificar a ordem de fugir da impureza.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Negar a ressurreição do corpo"
+          "text": "Usar o corpo sem qualquer limite"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Usar o corpo sem qualquer limite"
+          "text": "Negar a ressurreição do corpo"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "glorificai a Deus no vosso corpo e no vosso espírito",
       "feedbackCorrect": "Comprados por preço: glorificai a Deus no corpo e no espírito.",
       "feedbackWrong": {
-        "b": "6:14 afirma a ressurreição pelo poder de Deus.",
+        "b": "A liberdade tem limite: o corpo é para o Senhor.",
         "c": "6:19: não sois de vós mesmos.",
-        "d": "A liberdade tem limite: o corpo é para o Senhor."
+        "d": "6:14 afirma a ressurreição pelo poder de Deus."
       },
       "hint": "Leia o portanto depois do preço.",
       "learningObjective": "Reconhecer a glória a Deus como resposta à compra.",
@@ -335,11 +335,11 @@
       "options": [
         {
           "id": "a",
-          "text": "mérito"
+          "text": "sorte"
         },
         {
           "id": "b",
-          "text": "sorte"
+          "text": "mérito"
         },
         {
           "id": "c",
@@ -351,8 +351,8 @@
       "evidenceSpan": "fostes comprados por preço",
       "feedbackCorrect": "A compra por preço fundamenta a glória a Deus no corpo.",
       "feedbackWrong": {
-        "a": "Não é mérito; a palavra é preço.",
-        "b": "Não é sorte; o texto diz preço."
+        "a": "Não é sorte; o texto diz preço.",
+        "b": "Não é mérito; a palavra é preço."
       },
       "hint": "Veja o complemento de comprados por.",
       "learningObjective": "Lembrar a compra por preço.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
-        },
-        {
-          "id": "b",
           "text": "alimentos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "estômago"
+        },
+        {
+          "id": "c",
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém, o corpo não é para a impureza",
       "feedbackCorrect": "Porém vira do tema dos alimentos para a tese do corpo.",
       "feedbackWrong": {
-        "b": "Alimentos abrem a analogia; a virada é Porém.",
-        "c": "Estômago faz parte da analogia; o marcador é Porém."
+        "a": "Alimentos abrem a analogia; a virada é Porém.",
+        "b": "Estômago faz parte da analogia; o marcador é Porém."
       },
       "hint": "Procure a conjunção antes de o corpo.",
       "learningObjective": "Reconhecer o marcador de contraste sobre o corpo.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugir da impureza só vale para líderes"
+          "text": "A união ao Senhor anula o cuidado com o corpo"
         },
         {
           "id": "b",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "A união ao Senhor anula o cuidado com o corpo"
+          "text": "Fugir da impureza só vale para líderes"
         }
       ],
       "correctOptionId": "c",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Fujam da impureza",
       "feedbackCorrect": "Corpos são membros de Cristo; por isso fujam da impureza.",
       "feedbackWrong": {
-        "a": "A ordem é geral: Fujam.",
+        "a": "A união ao Senhor reforça o cuidado com o corpo.",
         "b": "Paulo rejeita fazer membros de Cristo membros de meretriz.",
-        "d": "A união ao Senhor reforça o cuidado com o corpo."
+        "d": "A ordem é geral: Fujam."
       },
       "hint": "Ligue membros de Cristo à ordem Fujam.",
       "learningObjective": "Relacionar união a Cristo e fuga da impureza.",
@@ -582,35 +582,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 Coríntios 6:12, todas as coisas me são lícitas, ___ nem todas me convêm.",
-      "prompt": "Em 1 Coríntios 6:12, todas as coisas me são lícitas, ___ nem todas me convêm.",
-      "cue": "Em 1 Coríntios 6:12, todas as coisas me são lícitas, ___ nem todas me convêm.",
+      "question": "Em 1 Coríntios 6:12, complete o que nenhuma delas deve fazer com Paulo.",
+      "prompt": "Em 1 Coríntios 6:12, complete o que nenhuma delas deve fazer com Paulo.",
+      "cue": "Em 1 Coríntios 6:12, complete o que nenhuma delas deve fazer com Paulo.",
       "verseRef": "1 Coríntios 6:12",
       "passageText": "Todas as coisas me são lícitas, mas nem todas me convêm; todas as coisas me são lícitas, mas não permitirei que nenhuma delas me domine.",
-      "template": "Todas as coisas me são lícitas, ___ nem todas me convêm; todas as coisas me são lícitas, mas não permitirei que nenhuma delas me domine.",
+      "template": "Todas as coisas me são lícitas, mas nem todas me convêm; todas as coisas me são lícitas, mas não permitirei que nenhuma delas me ___.",
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "salve"
         },
         {
           "id": "b",
-          "text": "logo"
+          "text": "domine"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "julgue"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Todas as coisas me são lícitas, mas nem todas me convêm",
-      "feedbackCorrect": "O mas limita a liberdade: lícito não é o mesmo que conveniente.",
+      "feedbackCorrect": "Paulo não deixa que coisa alguma o domine.",
       "feedbackWrong": {
-        "a": "Pois não está aqui; a palavra é mas.",
-        "b": "Não é logo; o contraste é mas."
+        "a": "Salve não está neste versículo.",
+        "c": "Julgue não está neste versículo."
       },
-      "hint": "Procure a conjunção entre lícitas e convêm.",
+      "hint": "Note o que Paulo recusa no fim do versículo.",
       "learningObjective": "Notar o marcador que limita o lícito.",
       "evidence": [
         "1 Coríntios 6:12"
@@ -643,11 +643,11 @@
         },
         {
           "id": "b",
-          "text": "Impureza como culto"
+          "text": "Liberdade sem qualquer limite"
         },
         {
           "id": "c",
-          "text": "Liberdade sem qualquer limite"
+          "text": "Impureza como culto"
         }
       ],
       "correctOptionId": "a",
@@ -655,8 +655,8 @@
       "evidenceSpan": "glorificai a Deus no vosso corpo e no vosso espírito",
       "feedbackCorrect": "Nos dois textos, o corpo entra no culto a Deus.",
       "feedbackWrong": {
-        "b": "A impureza é o que se rejeita, não o culto.",
-        "c": "A liberdade é limitada pelo Senhor do corpo."
+        "b": "A liberdade é limitada pelo Senhor do corpo.",
+        "c": "A impureza é o que se rejeita, não o culto."
       },
       "hint": "Compare o que se faz com o corpo.",
       "learningObjective": "Relacionar glória no corpo e culto racional.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "habita"
+          "text": "não sois"
         },
         {
           "id": "c",
-          "text": "não sois"
+          "text": "habita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não sois de vós mesmos",
       "feedbackCorrect": "Não sois de vós mesmos: o corpo tem dono.",
       "feedbackWrong": {
         "a": "Recebestes fala do Espírito; a tese de propriedade é não sois.",
-        "b": "Habita descreve o Espírito; a negação de posse é não sois."
+        "c": "Habita descreve o Espírito; a negação de posse é não sois."
       },
       "hint": "Olhe a negação no fim do versículo.",
       "learningObjective": "Tocar o trecho que nega a posse absoluta do corpo.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Lícito autoriza qualquer uso do corpo"
+          "text": "Templo comprado: fujam e glorifiquem a Deus"
         },
         {
           "id": "b",
-          "text": "Comprados e templo: fujam da impureza e glorifiquem a Deus"
+          "text": "O corpo não importa para a fé"
         },
         {
           "id": "c",
-          "text": "O pecado sexual é só externo, sem peso"
+          "text": "Lícito autoriza qualquer uso do corpo"
         },
         {
           "id": "d",
-          "text": "O corpo não importa para a fé"
+          "text": "O pecado sexual é só externo, sem peso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fostes comprados por preço; agora, portanto, glorificai a Deus",
       "feedbackCorrect": "Templo e preço pedem fuga da impureza e glória a Deus no corpo.",
       "feedbackWrong": {
-        "a": "Nem tudo convém; nada deve dominar.",
-        "c": "A imoralidade peca contra o próprio corpo.",
-        "d": "O corpo é templo e será ressuscitado."
+        "b": "O corpo é templo e será ressuscitado.",
+        "c": "Nem tudo convém; nada deve dominar.",
+        "d": "A imoralidade peca contra o próprio corpo."
       },
       "hint": "Una templo, preço e a ordem Fujam.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Siga: 1 Pe 1:18–19 → 1 Co 6:19 → Rm 12:1."
       },
-      "hint": "Comece pela compra; o culto do corpo fecha.",
+      "hint": "Note como a compra e o templo se encontram no culto do corpo.",
       "learningObjective": "Ver a compra como base do culto do corpo.",
       "evidence": [
         "1 Coríntios 6:20",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
-        },
-        {
-          "id": "b",
           "text": "campo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mercado"
+        },
+        {
+          "id": "c",
+          "text": "templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o vosso corpo é o templo do Espírito Santo",
       "feedbackCorrect": "Templo nomeia a morada do Espírito no corpo do crente.",
       "feedbackWrong": {
-        "b": "Campo não está aqui; o termo é templo.",
-        "c": "Não é mercado; a palavra é templo."
+        "a": "Campo não está aqui; o termo é templo.",
+        "b": "Não é mercado; a palavra é templo."
       },
       "hint": "Veja o substantivo ligado ao Espírito Santo.",
       "learningObjective": "Lembrar o termo teológico templo do Espírito.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Comprados por preço"
+          "text": "Corpo para a impureza"
         },
         {
           "id": "b",
-          "text": "Liberdade sem dono"
+          "text": "Comprados por preço"
         },
         {
           "id": "c",
-          "text": "Corpo para a impureza"
+          "text": "Liberdade sem dono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fostes comprados por preço",
       "feedbackCorrect": "Paulo e Pedro falam da compra que muda a vida do crente.",
       "feedbackWrong": {
-        "b": "A compra implica dono, não liberdade sem dono.",
-        "c": "A impureza é o que se rejeita."
+        "a": "A impureza é o que se rejeita.",
+        "c": "A compra implica dono, não liberdade sem dono."
       },
       "hint": "Compare a linguagem de compra.",
       "learningObjective": "Ligar a compra em Paulo e Pedro.",

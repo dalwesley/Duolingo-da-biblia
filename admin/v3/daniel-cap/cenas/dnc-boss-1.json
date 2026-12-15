@@ -217,24 +217,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus nos céus"
-        },
-        {
-          "id": "b",
           "text": "adivinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mago"
+        },
+        {
+          "id": "c",
+          "text": "Deus nos céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "há um Deus nos céus que revela os mistérios",
       "feedbackCorrect": "Há um Deus nos céus que revela.",
       "feedbackWrong": {
-        "b": "Adivinhos não podem revelar.",
-        "c": "Magos não podem revelar."
+        "a": "Adivinhos não podem revelar.",
+        "b": "Magos não podem revelar."
       },
       "hint": "Procure quem revela.",
       "learningObjective": "Revisar a revelação em Daniel 2.",
@@ -257,28 +257,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Cinco"
-        },
-        {
-          "id": "b",
           "text": "Quatro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Três"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Dois"
+        },
+        {
+          "id": "d",
+          "text": "Cinco"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vejo quatro homens soltos andando no meio do fogo",
       "feedbackCorrect": "Ele vê quatro homens soltos.",
       "feedbackWrong": {
-        "a": "São quatro.",
-        "c": "Lançaram três; vê quatro.",
+        "b": "Lançaram três; vê quatro.",
+        "c": "São quatro.",
         "d": "São quatro."
       },
       "hint": "Conte quantos o rei vê.",
@@ -347,24 +347,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ouro"
+          "text": "legumes"
         },
         {
           "id": "b",
-          "text": "púrpura"
+          "text": "ouro"
         },
         {
           "id": "c",
-          "text": "legumes"
+          "text": "púrpura"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dando-lhes em troca legumes",
       "feedbackCorrect": "Deram-lhes legumes.",
       "feedbackWrong": {
-        "a": "Não é ouro.",
-        "b": "Não é púrpura."
+        "b": "Não é ouro.",
+        "c": "Não é púrpura."
       },
       "hint": "É o alimento da troca.",
       "learningObjective": "Revisar a troca da comida.",
@@ -395,7 +395,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiança e livramento"
+          "text": "Adoração à imagem"
         },
         {
           "id": "b",
@@ -403,16 +403,16 @@
         },
         {
           "id": "c",
-          "text": "Adoração à imagem"
+          "text": "Confiança e livramento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "livrou seus servos, que confiaram nele",
       "feedbackCorrect": "Na etapa, Deus livra quem confia e humilha a soberba.",
       "feedbackWrong": {
-        "b": "A soberba é humilhada.",
-        "c": "Eles recusaram a imagem."
+        "a": "Eles recusaram a imagem.",
+        "b": "A soberba é humilhada."
       },
       "hint": "Compare o tema da etapa com o versículo.",
       "learningObjective": "Revisar o livramento.",
@@ -439,20 +439,20 @@
         },
         {
           "id": "b",
-          "text": "obras"
+          "text": "soberba"
         },
         {
           "id": "c",
-          "text": "soberba"
+          "text": "obras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os que se conduzem com soberba",
       "feedbackCorrect": "Deus humilha os soberbos.",
       "feedbackWrong": {
         "a": "Caminhos são justos.",
-        "b": "Obras são verdadeiras."
+        "c": "Obras são verdadeiras."
       },
       "hint": "Procure a postura no fim.",
       "learningObjective": "Revisar a humilhação.",
@@ -554,24 +554,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "servir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "falou"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém, entre todos",
       "feedbackCorrect": "\"Porém\" marca: ninguém se iguala.",
       "feedbackWrong": {
-        "b": "É o resultado.",
-        "c": "É a ação do rei."
+        "a": "É o resultado.",
+        "b": "É a ação do rei."
       },
       "hint": "Procure o contraste.",
       "learningObjective": "Revisar o contraste na corte.",
@@ -594,28 +594,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O céu elogia a força do rei"
+          "text": "A jactância é cortada pela voz"
         },
         {
           "id": "b",
-          "text": "A jactância é interrompida pela voz do céu"
+          "text": "O rei cala e é exaltado"
         },
         {
           "id": "c",
-          "text": "O rei cala e é exaltado"
+          "text": "O céu elogia a força do rei"
         },
         {
           "id": "d",
           "text": "Nada acontece na hora"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Estava ainda a palavra na boca do rei, quando uma voz desceu do céu",
       "feedbackCorrect": "Ainda na boca a jactância, a voz anuncia a perda do reino.",
       "feedbackWrong": {
-        "a": "A voz tira o reino.",
-        "c": "Há juízo, não exaltação.",
+        "b": "Há juízo, não exaltação.",
+        "c": "A voz tira o reino.",
         "d": "A sentença é imediata."
       },
       "hint": "Veja o momento da voz.",
@@ -686,24 +686,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
-        },
-        {
-          "id": "b",
           "text": "Assim"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Logo"
+        },
+        {
+          "id": "c",
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas há um Deus nos céus",
       "feedbackCorrect": "\"Mas\" abre o contraste.",
       "feedbackWrong": {
-        "b": "Não é Assim.",
-        "c": "Não é Logo."
+        "a": "Não é Assim.",
+        "b": "Não é Logo."
       },
       "hint": "É a primeira palavra.",
       "learningObjective": "Revisar o marcador.",
@@ -734,7 +734,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Templo em ruínas"
+          "text": "Exílio sem esperança"
         },
         {
           "id": "b",
@@ -742,7 +742,7 @@
         },
         {
           "id": "c",
-          "text": "Exílio sem esperança"
+          "text": "Templo em ruínas"
         }
       ],
       "correctOptionId": "b",
@@ -750,8 +750,8 @@
       "evidenceSpan": "o fogo não teve poder algum sobre os corpos deles",
       "feedbackCorrect": "Nos dois textos, o fogo não consome quem Deus guarda.",
       "feedbackWrong": {
-        "a": "Não é o elo aqui.",
-        "c": "Há livramento."
+        "a": "Há livramento.",
+        "c": "Não é o elo aqui."
       },
       "hint": "Compare a impotência do fogo.",
       "learningObjective": "Revisar o livramento no fogo.",
@@ -775,7 +775,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ervas"
+          "text": "bois"
         },
         {
           "id": "b",
@@ -783,7 +783,7 @@
         },
         {
           "id": "c",
-          "text": "bois"
+          "text": "ervas"
         }
       ],
       "correctOptionId": "b",
@@ -791,10 +791,10 @@
       "evidenceSpan": "até que aprendas que o Altíssimo tem domínio",
       "feedbackCorrect": "\"Até que\" marca o aprendizado.",
       "feedbackWrong": {
-        "a": "É o alimento.",
-        "c": "É a comparação."
+        "a": "É a comparação.",
+        "c": "É o alimento."
       },
-      "hint": "Procure o limite da sentença.",
+      "hint": "Sete tempos no pasto, comendo como o gado.",
       "learningObjective": "Revisar o propósito da humilhação.",
       "evidence": [
         "Daniel 4:32"
@@ -896,24 +896,24 @@
       "options": [
         {
           "id": "a",
-          "text": "confiaram"
+          "text": "vestes"
         },
         {
           "id": "b",
-          "text": "sátrapas"
+          "text": "confiaram"
         },
         {
           "id": "c",
-          "text": "vestes"
+          "text": "sátrapas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que confiaram nele",
       "feedbackCorrect": "Eles confiaram nele.",
       "feedbackWrong": {
-        "b": "Observadores em 3:27.",
-        "c": "Resultado, não postura."
+        "a": "Resultado, não postura.",
+        "c": "Observadores em 3:27."
       },
       "hint": "Procure o verbo da confiança.",
       "learningObjective": "Sustentar a confiança.",
@@ -1029,24 +1029,24 @@
       "options": [
         {
           "id": "a",
-          "text": "coroa"
-        },
-        {
-          "id": "b",
           "text": "mistério"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "exército"
+        },
+        {
+          "id": "c",
+          "text": "coroa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o mistério foi revelado a Daniel",
       "feedbackCorrect": "O mistério foi revelado.",
       "feedbackWrong": {
-        "a": "Não é coroa.",
-        "c": "Não é exército."
+        "b": "Não é exército.",
+        "c": "Não é coroa."
       },
       "hint": "É o sujeito do que foi revelado.",
       "learningObjective": "Lembrar o termo da revelação.",

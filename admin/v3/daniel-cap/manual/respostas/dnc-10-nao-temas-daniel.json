@@ -190,7 +190,7 @@
       "verseRef": "Daniel 10:13",
       "evidenceSpan": "Miguel, um dos principais príncipes, veio para me ajudar",
       "feedbackCorrect": "Miguel veio para ajudar.",
-      "hint": "Veja quem veio ajudar.",
+      "hint": "Um dos principais príncipes, após vinte e um dias.",
       "learningObjective": "Observar o auxílio de Miguel.",
       "evidence": [
         "Daniel 10:13"
@@ -350,7 +350,7 @@
       "verseRef": "Daniel 10:12",
       "evidenceSpan": "porque desde o primeiro dia",
       "feedbackCorrect": "\"Porque\" introduz a razão da escuta.",
-      "hint": "Procure o marcador da razão.",
+      "hint": "Desde o dia em que ele se humilhou, foi ouvido.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "Daniel 10:12"
@@ -390,7 +390,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvido desde o início; demora por oposição"
+          "text": "Cedo ouvido; demora é oposição"
         },
         {
           "id": "b",
@@ -416,7 +416,7 @@
       "difficulty": "caminhada",
       "type": "order",
       "question": "Como se move a cena em Daniel 10:10–19?",
-      "verseRef": "Daniel 10:10–19",
+      "verseRef": "Daniel 10:19",
       "evidenceSpan": "Não tema, homem muito amado",
       "feedbackCorrect": "Toque e chamado, escuta e oposição, visão distante, fortalecimento.",
       "hint": "Comece pelo toque.",
@@ -438,7 +438,11 @@
           "text": "Toque que fortalece e paz"
         }
       ],
-      "correctOrder": "a",
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "feedbackWrong": {
         "default": "Comece pelo toque; o fortalecimento fecha."
       }
@@ -578,7 +582,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvida desde o início; Deus fortalece na demora"
+          "text": "Ouvida cedo; Deus fortalece na demora"
         },
         {
           "id": "b",
@@ -628,7 +632,11 @@
           "text": "Paulo: espírito de força"
         }
       ],
-      "correctOrder": "a",
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "feedbackWrong": {
         "default": "Siga: Isaías 41, Daniel 10 e 2 Timóteo 1."
       }

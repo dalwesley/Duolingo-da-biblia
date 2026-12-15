@@ -213,26 +213,26 @@
       "options": [
         {
           "id": "a",
-          "text": "coroa da justiça"
+          "text": "sua vinda"
         },
         {
           "id": "b",
-          "text": "justo juiz"
+          "text": "coroa da justiça"
         },
         {
           "id": "c",
-          "text": "sua vinda"
+          "text": "justo juiz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a coroa da justiça está guardada para mim",
       "feedbackCorrect": "O que está guardado é a coroa.",
       "feedbackWrong": {
-        "b": "O juiz concede.",
-        "c": "A vinda é o amor dos que também recebem."
+        "a": "A vinda é o amor dos que também recebem.",
+        "c": "O juiz concede."
       },
-      "hint": "Procure o que está guardado.",
+      "hint": "Não é só para o apóstolo preso.",
       "learningObjective": "Identificar a coroa.",
       "evidence": [
         "2 Timóteo 4:8"
@@ -253,11 +253,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pregar a palavra a tempo e fora de tempo"
+          "text": "Pregar a tempo e fora de tempo"
         },
         {
           "id": "b",
-          "text": "Calar na oposição"
+          "text": "Trocar doutrina por fábulas"
         },
         {
           "id": "c",
@@ -265,7 +265,7 @@
         },
         {
           "id": "d",
-          "text": "Trocar doutrina por fábulas"
+          "text": "Calar na oposição"
         }
       ],
       "correctOptionId": "a",
@@ -273,9 +273,9 @@
       "evidenceSpan": "Prega a palavra, insta a tempo e fora de tempo",
       "feedbackCorrect": "A ordem é pregar sem esperar só a hora conveniente.",
       "feedbackWrong": {
-        "b": "O texto manda pregar.",
+        "b": "Isso é o desvio de outros.",
         "c": "É a tempo e fora de tempo.",
-        "d": "Isso é o desvio de outros."
+        "d": "O texto manda pregar."
       },
       "hint": "Olhe o primeiro verbo.",
       "learningObjective": "Registrar a ordem de pregar.",
@@ -343,23 +343,23 @@
       "options": [
         {
           "id": "a",
-          "text": "inventada"
+          "text": "inspirada"
         },
         {
           "id": "b",
-          "text": "inspirada"
+          "text": "inventada"
         },
         {
           "id": "c",
           "text": "ignorada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "O verbo-chave é inspirada.",
       "feedbackWrong": {
-        "a": "Não é inventada.",
+        "b": "Não é inventada.",
         "c": "Não é ignorada."
       },
       "hint": "Qual palavra vem depois de é?",
@@ -391,7 +391,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Homem sem preparo"
+          "text": "Preparo para boa obra"
         },
         {
           "id": "b",
@@ -399,16 +399,16 @@
         },
         {
           "id": "c",
-          "text": "Preparo para boa obra"
+          "text": "Homem sem preparo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "preparado para toda boa obra",
       "feedbackCorrect": "O fim da inspiração é o preparo.",
       "feedbackWrong": {
-        "a": "O texto fala de preparado.",
-        "b": "A Escritura é o meio."
+        "b": "A Escritura é o meio.",
+        "c": "O texto fala de preparado."
       },
       "hint": "Veja para que fica pronto.",
       "learningObjective": "Ligar ao preparo prático.",
@@ -431,24 +431,24 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
-        },
-        {
-          "id": "b",
           "text": "infância"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sábio"
+        },
+        {
+          "id": "c",
+          "text": "salvação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "desde a infância, tu conheces as sagradas letras",
       "feedbackCorrect": "O conhecimento começa na infância.",
       "feedbackWrong": {
-        "a": "Salvação é o fim.",
-        "c": "Sábio é o efeito."
+        "b": "Sábio é o efeito.",
+        "c": "Salvação é o fim."
       },
       "hint": "Procure o tempo.",
       "learningObjective": "Identificar a infância.",
@@ -550,24 +550,24 @@
       "options": [
         {
           "id": "a",
-          "text": "aprendeste"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "ciente"
+          "text": "aprendeste"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "ciente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Tu, porém, permanece firme",
       "feedbackCorrect": "Porém separa Timóteo dos impostores.",
       "feedbackWrong": {
-        "a": "Aprendeste é o conteúdo.",
-        "b": "Ciente fala do conhecimento."
+        "b": "Aprendeste é o conteúdo.",
+        "c": "Ciente fala do conhecimento."
       },
       "hint": "Procure o conector após Tu.",
       "learningObjective": "Reconhecer o contraste.",
@@ -590,28 +590,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Manda esperar mestres segundo cobiças"
+          "text": "Explica por que pregar agora: virá rejeição"
         },
         {
           "id": "b",
-          "text": "Nega qualquer risco futuro"
+          "text": "Manda esperar mestres segundo cobiças"
         },
         {
           "id": "c",
-          "text": "Explica por que pregar agora: virá rejeição"
+          "text": "Nega qualquer risco futuro"
         },
         {
           "id": "d",
           "text": "Afirma que todos amarão a doutrina"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque haverá um tempo em que não suportarão a sã doutrina",
       "feedbackCorrect": "O Porque liga o conjuro ao tempo difícil.",
       "feedbackWrong": {
-        "a": "Isso é o problema.",
-        "b": "O texto anuncia o tempo.",
+        "b": "Isso é o problema.",
+        "c": "O texto anuncia o tempo.",
         "d": "O texto diz o contrário."
       },
       "hint": "Repare no Porque.",
@@ -680,7 +680,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cadeia"
+          "text": "coroa"
         },
         {
           "id": "b",
@@ -688,18 +688,18 @@
         },
         {
           "id": "c",
-          "text": "coroa"
+          "text": "cadeia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a coroa da justiça está guardada para mim",
       "feedbackCorrect": "O prêmio é a coroa.",
       "feedbackWrong": {
-        "a": "Aqui é a coroa.",
-        "b": "Não é cruz aqui."
+        "b": "Não é cruz aqui.",
+        "c": "Aqui é a coroa."
       },
-      "hint": "O que está guardado?",
+      "hint": "O juiz justo a entrega naquele dia.",
       "learningObjective": "Lembrar coroa.",
       "evidence": [
         "2 Timóteo 4:8"
@@ -728,11 +728,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só história antiga"
+          "text": "Escritura inútil"
         },
         {
           "id": "b",
-          "text": "Escritura inútil"
+          "text": "Só história antiga"
         },
         {
           "id": "c",
@@ -744,8 +744,8 @@
       "evidenceSpan": "útil para o ensino, para a repreensão, para a correção",
       "feedbackCorrect": "Nos dois textos, a Escritura forma o povo.",
       "feedbackWrong": {
-        "a": "O elo é a formação.",
-        "b": "Ambos afirmam utilidade."
+        "a": "Ambos afirmam utilidade.",
+        "b": "O elo é a formação."
       },
       "hint": "Compare o uso formativo.",
       "learningObjective": "Relacionar utilidade da Escritura.",
@@ -769,24 +769,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas tu"
-        },
-        {
-          "id": "b",
           "text": "evangelista"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "aflições"
+        },
+        {
+          "id": "c",
+          "text": "Mas tu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas tu, sê sóbrio em todas as coisas",
       "feedbackCorrect": "Mas tu separa Timóteo das fábulas.",
       "feedbackWrong": {
-        "b": "Evangelista nomeia o trabalho.",
-        "c": "Aflições é o que suportar."
+        "a": "Evangelista nomeia o trabalho.",
+        "b": "Aflições é o que suportar."
       },
       "hint": "Procure a abertura.",
       "learningObjective": "Reconhecer o contraste.",
@@ -832,7 +832,7 @@
       "feedbackWrong": {
         "default": "Siga: ordem → motivo → contraste."
       },
-      "hint": "O Mas tu fecha.",
+      "hint": "A doutrina rejeitada pede quem cumpra o anúncio.",
       "learningObjective": "Ver o movimento da ordem.",
       "evidence": [
         "2 Timóteo 4:2–5"
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para o ensino"
+          "text": "inspirada por Deus"
         },
         {
           "id": "b",
-          "text": "na justiça"
+          "text": "para o ensino"
         },
         {
           "id": "c",
-          "text": "inspirada por Deus"
+          "text": "na justiça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "inspirada por Deus",
       "feedbackCorrect": "Inspirada por Deus afirma a origem.",
       "feedbackWrong": {
-        "a": "Fala da utilidade.",
-        "b": "É um dos usos."
+        "b": "Fala da utilidade.",
+        "c": "É um dos usos."
       },
       "hint": "Procure quem inspira.",
       "learningObjective": "Sustentar a inspiração.",
@@ -928,15 +928,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há preparo para a obra"
+          "text": "A Escritura dispensa a fidelidade"
         },
         {
           "id": "b",
-          "text": "A Escritura prepara; a coroa espera os fiéis"
+          "text": "Escritura prepara; a coroa espera fiéis"
         },
         {
           "id": "c",
-          "text": "A Escritura dispensa a fidelidade"
+          "text": "Não há preparo para a obra"
         },
         {
           "id": "d",
@@ -948,8 +948,8 @@
       "evidenceSpan": "preparado para toda boa obra",
       "feedbackCorrect": "Preparo e coroa formam o horizonte do fiel.",
       "feedbackWrong": {
-        "a": "Há preparo explícito.",
-        "c": "Há combate e fé.",
+        "a": "Há combate e fé.",
+        "c": "Há preparo explícito.",
         "d": "A coroa se abre a todos."
       },
       "hint": "Una preparo e coroa.",
@@ -1021,24 +1021,24 @@
       "options": [
         {
           "id": "a",
-          "text": "silêncio"
+          "text": "negócio"
         },
         {
           "id": "b",
-          "text": "combate"
+          "text": "silêncio"
         },
         {
           "id": "c",
-          "text": "negócio"
+          "text": "combate"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Combati o bom combate",
       "feedbackCorrect": "O termo carrega a luta fiel.",
       "feedbackWrong": {
-        "a": "Há luta.",
-        "c": "Não é negócio."
+        "a": "Não é negócio.",
+        "b": "Há luta."
       },
       "hint": "Qual substantivo acompanha bom?",
       "learningObjective": "Lembrar combate.",
@@ -1069,24 +1069,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonar o ministério"
-        },
-        {
-          "id": "b",
           "text": "Corrida sem fé"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Completar a carreira"
+        },
+        {
+          "id": "c",
+          "text": "Abandonar o ministério"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "completei a corrida, guardei a fé",
       "feedbackCorrect": "Nos dois textos, Paulo fala de completar a carreira.",
       "feedbackWrong": {
-        "a": "Ambos apontam cumprir.",
-        "b": "Guardar a fé faz parte."
+        "a": "Guardar a fé faz parte.",
+        "c": "Ambos apontam cumprir."
       },
       "hint": "Compare carreira e conclusão.",
       "learningObjective": "Relacionar completar a carreira.",
@@ -1110,23 +1110,23 @@
       "options": [
         {
           "id": "a",
-          "text": "naquele dia"
+          "text": "não apenas"
         },
         {
           "id": "b",
-          "text": "não apenas"
+          "text": "naquele dia"
         },
         {
           "id": "c",
           "text": "justo juiz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não apenas a mim, mas a todos os que amam a sua vinda",
       "feedbackCorrect": "Não apenas a mim abre a promessa.",
       "feedbackWrong": {
-        "a": "Fala do tempo.",
+        "b": "Fala do tempo.",
         "c": "Nomeia quem concede."
       },
       "hint": "Procure a negação do exclusivismo.",

@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "te guardará"
+          "text": "ama-a"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "ama-a"
+          "text": "te guardará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ela te guardará",
       "feedbackCorrect": "Se não a abandonar, ela o guardará.",
       "feedbackWrong": {
-        "b": "\"Abandones\" é o que se evita, não o que ela faz.",
-        "c": "\"Ama-a\" é o pedido; a ação dela é guardar."
+        "a": "\"Ama-a\" é o pedido; a ação dela é guardar.",
+        "b": "\"Abandones\" é o que se evita, não o que ela faz."
       },
       "hint": "Resultado logo após \"Não a abandones\".",
       "learningObjective": "Identificar a ação protetora da sabedoria.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque ela é a vida"
+          "text": "Porque ela substitui a sabedoria"
         },
         {
           "id": "b",
-          "text": "Porque ela é só enfeite"
+          "text": "Porque ela é a vida"
         },
         {
           "id": "c",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Porque ela substitui a sabedoria"
+          "text": "Porque ela é só enfeite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque ela é a tua vida",
       "feedbackCorrect": "O texto diz para guardar a correção porque ela é a vida.",
       "feedbackWrong": {
-        "b": "Não é enfeite; é vida.",
+        "a": "A correção pertence ao caminho da sabedoria.",
         "c": "4:12 fala de não tropeçar, não de atrapalhar.",
-        "d": "A correção pertence ao caminho da sabedoria."
+        "d": "Não é enfeite; é vida."
       },
       "hint": "Cláusula com \"porque\" no fim.",
       "learningObjective": "Observar o valor da correção.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "principal"
-        },
-        {
-          "id": "b",
           "text": "opcional"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "distante"
+        },
+        {
+          "id": "c",
+          "text": "principal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A sabedoria é a principal coisa",
       "feedbackCorrect": "Ela é a principal coisa; por isso se deve obtê-la.",
       "feedbackWrong": {
-        "b": "Não é opcional; é principal.",
-        "c": "Não é distante; é para ser adquirida."
+        "a": "Não é opcional; é principal.",
+        "b": "Não é distante; é para ser adquirida."
       },
       "hint": "Adjetivo logo após \"é a\".",
       "learningObjective": "Lembrar a prioridade nomeada no texto.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "Prioridade a adquirir"
+          "text": "Coisa sem valor"
         },
         {
           "id": "c",
-          "text": "Coisa sem valor"
+          "text": "Prioridade a adquirir"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A sabedoria é a principal coisa",
       "feedbackCorrect": "Chamar de principal liga o versículo à prioridade da cena.",
       "feedbackWrong": {
         "a": "Principal não é enfeite.",
-        "c": "O texto afirma valor máximo, não ausência."
+        "b": "O texto afirma valor máximo, não ausência."
       },
       "hint": "Pense no que \"principal\" exige.",
       "learningObjective": "Ligar 4:7 à prioridade da cena.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "filho"
         },
         {
           "id": "b",
-          "text": "filho"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "anos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois elas multiplicarão teus anos de vida",
       "feedbackCorrect": "\"Pois\" introduz a razão: as palavras multiplicam anos.",
       "feedbackWrong": {
-        "b": "\"Filho\" é o vocativo, não a razão.",
+        "a": "\"Filho\" é o vocativo, não a razão.",
         "c": "\"Anos\" é o fruto; a marca da causa é pois."
       },
       "hint": "Palavra curta antes de \"elas multiplicarão\".",
@@ -502,11 +502,11 @@
         },
         {
           "id": "c",
-          "text": "A guarda independe de amá-la"
+          "text": "Proteger-se dispensa adquirir entendimento"
         },
         {
           "id": "d",
-          "text": "Proteger-se dispensa adquirir entendimento"
+          "text": "A guarda independe de amá-la"
         }
       ],
       "correctOptionId": "a",
@@ -515,8 +515,8 @@
       "feedbackCorrect": "A proteção é o resultado de não abandonar e de amar.",
       "feedbackWrong": {
         "b": "O texto liga guarda a não abandonar.",
-        "c": "\"Ama-a e ela te protegerá\" une amor e proteção.",
-        "d": "4:5 ainda manda adquirir entendimento."
+        "c": "4:5 ainda manda adquirir entendimento.",
+        "d": "\"Ama-a e ela te protegerá\" une amor e proteção."
       },
       "hint": "Leia as duas metades do versículo.",
       "learningObjective": "Relacionar permanência e guarda.",
@@ -590,11 +590,11 @@
         },
         {
           "id": "b",
-          "text": "pressa"
+          "text": "coroa"
         },
         {
           "id": "c",
-          "text": "coroa"
+          "text": "pressa"
         }
       ],
       "correctOptionId": "a",
@@ -602,8 +602,8 @@
       "evidenceSpan": "porque ela é a tua vida",
       "feedbackCorrect": "A correção é a vida: por isso não se deve largá-la.",
       "feedbackWrong": {
-        "b": "Pressa não aparece; o sujeito é a correção.",
-        "c": "A coroa está em 4:9; aqui é a correção."
+        "b": "A coroa está em 4:9; aqui é a correção.",
+        "c": "Pressa não aparece; o sujeito é a correção."
       },
       "hint": "Sujeito de \"Retém\" no início.",
       "learningObjective": "Lembrar o que carrega a vida no versículo.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria como vida"
-        },
-        {
-          "id": "b",
           "text": "Sabedoria como peso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Correção sem valor"
+        },
+        {
+          "id": "c",
+          "text": "Sabedoria como vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ela é a tua vida",
       "feedbackCorrect": "Nos dois textos, a sabedoria/instrução se liga à vida.",
       "feedbackWrong": {
-        "b": "O elo é vida, não peso.",
-        "c": "O texto chama a correção de vida."
+        "a": "O elo é vida, não peso.",
+        "b": "O texto chama a correção de vida."
       },
       "hint": "Compare a ideia de vida.",
       "learningObjective": "Cruzar a sabedoria como vida em Provérbios.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "com tudo"
-        },
-        {
-          "id": "b",
           "text": "portanto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "entendimento"
+        },
+        {
+          "id": "c",
+          "text": "com tudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com tudo o que tens, adquire entendimento",
       "feedbackCorrect": "\"Com tudo\" mostra que a aquisição vale o custo total.",
       "feedbackWrong": {
-        "b": "\"Portanto\" liga a conclusão; o custo está em com tudo.",
-        "c": "\"Entendimento\" é o alvo; o custo é com tudo."
+        "a": "\"Portanto\" liga a conclusão; o custo está em com tudo.",
+        "b": "\"Entendimento\" é o alvo; o custo é com tudo."
       },
       "hint": "Trecho que fala do preço da aquisição.",
       "learningObjective": "Sustentar no texto o custo da sabedoria.",
@@ -754,15 +754,15 @@
         },
         {
           "id": "b",
-          "text": "A sabedoria é enfeite que se pode largar"
-        },
-        {
-          "id": "c",
           "text": "A correção pode ser abandonada sem perda"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Adquirir uma vez basta para sempre"
+        },
+        {
+          "id": "d",
+          "text": "A sabedoria é enfeite que se pode largar"
         }
       ],
       "correctOptionId": "a",
@@ -770,9 +770,9 @@
       "evidenceSpan": "A sabedoria é a principal coisa",
       "feedbackCorrect": "Prioridade, guarda e vida aparecem juntos no trecho.",
       "feedbackWrong": {
-        "b": "4:6–7 negam o enfeite descartável.",
-        "c": "4:13 manda reter a correção.",
-        "d": "4:6 insiste em não abandonar."
+        "b": "4:13 manda reter a correção.",
+        "c": "4:6 insiste em não abandonar.",
+        "d": "4:6–7 negam o enfeite descartável."
       },
       "hint": "Una principal, guardar e vida.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "guardará"
-        },
-        {
-          "id": "b",
           "text": "esquecerá"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "venderá"
+        },
+        {
+          "id": "c",
+          "text": "guardará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ela te guardará",
       "feedbackCorrect": "\"Guardará\" carrega a promessa de proteção da sabedoria.",
       "feedbackWrong": {
-        "b": "Ela não esquece; guarda.",
-        "c": "Não há venda; há guarda."
+        "a": "Ela não esquece; guarda.",
+        "b": "Não há venda; há guarda."
       },
       "hint": "Verbo logo após \"e ela te\".",
       "learningObjective": "Lembrar o verbo da proteção.",
@@ -891,24 +891,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar a sabedoria"
+          "text": "Largar a correção"
         },
         {
           "id": "b",
-          "text": "Evitar o entendimento"
+          "text": "Buscar a sabedoria"
         },
         {
           "id": "c",
-          "text": "Largar a correção"
+          "text": "Evitar o entendimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "obtém a sabedoria",
       "feedbackCorrect": "Provérbios manda obter; Tiago manda pedir a Deus.",
       "feedbackWrong": {
-        "b": "O alvo é obter entendimento, não evitá-lo.",
-        "c": "Os textos exaltam a sabedoria, não o abandono."
+        "a": "Os textos exaltam a sabedoria, não o abandono.",
+        "c": "O alvo é obter entendimento, não evitá-lo."
       },
       "hint": "Compare o que se deve obter ou pedir.",
       "learningObjective": "Ligar a prioridade de Provérbios ao pedido de Tiago.",

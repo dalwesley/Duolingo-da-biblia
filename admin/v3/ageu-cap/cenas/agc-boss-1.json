@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "apaineladas"
+          "text": "habitar"
         },
         {
           "id": "b",
-          "text": "em ruínas"
+          "text": "apaineladas"
         },
         {
           "id": "c",
-          "text": "habitar"
+          "text": "em ruínas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "permanece em ruínas",
       "feedbackCorrect": "A Casa permanece em ruínas.",
       "feedbackWrong": {
-        "a": "\"Apaineladas\" descreve as casas do povo, não a Casa do Senhor.",
-        "c": "\"Habitar\" é a ação do povo, não o estado da Casa."
+        "a": "\"Habitar\" é a ação do povo, não o estado da Casa.",
+        "b": "\"Apaineladas\" descreve as casas do povo, não a Casa do Senhor."
       },
       "hint": "Procure o fim da pergunta do Senhor.",
       "learningObjective": "Identificar o estado da Casa em 1:4.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Abençoar o povo"
+          "text": "Derrubar o alicerce"
         },
         {
           "id": "b",
-          "text": "Fechar os céus outra vez"
+          "text": "Abençoar o povo"
         },
         {
           "id": "c",
-          "text": "Derrubar o alicerce"
+          "text": "Fechar os céus outra vez"
         },
         {
           "id": "d",
           "text": "Calar o profeta Ageu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu vos abençoarei",
       "feedbackCorrect": "Desde este dia, o Senhor abençoará o povo.",
       "feedbackWrong": {
-        "b": "O versículo anuncia bênção, não novo fechamento.",
-        "c": "O texto celebra o alicerce, não o derruba.",
+        "a": "O texto celebra o alicerce, não o derruba.",
+        "c": "O versículo anuncia bênção, não novo fechamento.",
         "d": "O texto não fala de calar Ageu."
       },
-      "hint": "Leia a última frase do versículo.",
+      "hint": "Celeiro sem semente e árvores sem fruto mudam de tom.",
       "learningObjective": "Observar a promessa de 2:19.",
       "evidence": [
         "Ageu 2:19"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cofre"
+          "text": "templo"
         },
         {
           "id": "b",
-          "text": "saquitel"
+          "text": "cofre"
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "saquitel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "recebe-o em um saquitel furado",
       "feedbackCorrect": "O salário entra num saquitel furado.",
       "feedbackWrong": {
-        "a": "\"Cofre\" não aparece em 1:6.",
-        "c": "\"Templo\" não é o recipiente do salário em 1:6."
+        "a": "\"Templo\" não é o recipiente do salário em 1:6.",
+        "b": "\"Cofre\" não aparece em 1:6."
       },
       "hint": "É o nome do recipiente no fim do versículo.",
       "learningObjective": "Lembrar a imagem do salário que não segura.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Chuva sem nenhuma razão"
+          "text": "Vitória militar imediata"
         },
         {
           "id": "c",
-          "text": "Vitória militar imediata"
+          "text": "Chuva sem nenhuma razão"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
       "feedbackCorrect": "A escassez denuncia o abandono da Casa do Senhor.",
       "feedbackWrong": {
-        "b": "O texto dá razão clara: a Casa em ruínas.",
-        "c": "O versículo não fala de vitória militar."
+        "b": "O versículo não fala de vitória militar.",
+        "c": "O texto dá razão clara: a Casa em ruínas."
       },
       "hint": "Veja a razão dada pelo Senhor.",
       "learningObjective": "Ligar 1:9 à razão da escassez.",
@@ -423,24 +423,24 @@
       "options": [
         {
           "id": "a",
-          "text": "celeiro"
-        },
-        {
-          "id": "b",
           "text": "abençoarei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sementes"
+        },
+        {
+          "id": "c",
+          "text": "celeiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu vos abençoarei",
       "feedbackCorrect": "O verbo da promessa é abençoarei.",
       "feedbackWrong": {
-        "a": "\"Celeiro\" é o lugar sem sementes, não o verbo da promessa.",
-        "c": "\"Sementes\" descreve a falta, não a promessa."
+        "b": "\"Sementes\" descreve a falta, não a promessa.",
+        "c": "\"Celeiro\" é o lugar sem sementes, não o verbo da promessa."
       },
       "hint": "Procure o verbo no fim do versículo.",
       "learningObjective": "Identificar o verbo da promessa em 2:19.",
@@ -521,7 +521,7 @@
       "feedbackWrong": {
         "true": "Releia 1:9: a Casa permanece em ruínas, e por isso vem a escassez."
       },
-      "hint": "Veja a resposta à pergunta \"Por que isso?\".",
+      "hint": "O sopro sobre o pouco aponta uma morada ainda caída.",
       "learningObjective": "Compreender a causa real da escassez em 1:9.",
       "evidence": [
         "Ageu 1:9"
@@ -542,26 +542,26 @@
       "options": [
         {
           "id": "a",
-          "text": "por causa"
+          "text": "Olhastes"
         },
         {
           "id": "b",
-          "text": "Olhastes"
+          "text": "por causa"
         },
         {
           "id": "c",
           "text": "alcançastes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por causa da minha casa",
       "feedbackCorrect": "\"Por causa\" introduz a razão: a casa do Senhor.",
       "feedbackWrong": {
-        "b": "\"Olhastes\" descreve a expectativa, não a razão.",
+        "a": "\"Olhastes\" descreve a expectativa, não a razão.",
         "c": "\"Alcançastes\" descreve o resultado pouco, não a razão."
       },
-      "hint": "Vem após a pergunta \"Por que isso?\".",
+      "hint": "O sopro sobre o pouco explica a morada caída.",
       "learningObjective": "Reconhecer o marcador de causa em 1:9.",
       "evidence": [
         "Ageu 1:9"
@@ -582,11 +582,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ofertas imundas e coração que não volta"
+          "text": "Só os sacerdotes precisavam mudar"
         },
         {
           "id": "b",
-          "text": "O povo já estava puro e fiel"
+          "text": "Ofertas imundas e coração que não volta"
         },
         {
           "id": "c",
@@ -594,17 +594,17 @@
         },
         {
           "id": "d",
-          "text": "Só os sacerdotes precisavam mudar"
+          "text": "O povo já estava puro e fiel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tudo o que ali oferecem é imundo",
       "feedbackCorrect": "Ofertas imundas e pragas sem volta mostram distância do Senhor.",
       "feedbackWrong": {
-        "b": "O texto declara o povo e as ofertas imundos.",
+        "a": "O Senhor fala deste povo e desta nação.",
         "c": "Em 2:17 ninguém se voltou após as pragas.",
-        "d": "O Senhor fala deste povo e desta nação."
+        "d": "O texto declara o povo e as ofertas imundos."
       },
       "hint": "Ligue 2:14 ao \"não houve quem se voltasse\" de 2:17.",
       "learningObjective": "Relacionar impureza e falta de volta ao Senhor.",
@@ -672,24 +672,24 @@
       "options": [
         {
           "id": "a",
-          "text": "logo"
+          "text": "nunca"
         },
         {
           "id": "b",
-          "text": "contudo"
+          "text": "logo"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "contudo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "contudo, entre vocês não houve quem se voltasse para mim",
       "feedbackCorrect": "\"Contudo\" marca o contraste: praga sem arrependimento.",
       "feedbackWrong": {
-        "a": "\"Logo\" sugeriria sequência imediata; o texto marca contraste.",
-        "c": "\"Nunca\" não é o marcador usado em 2:17."
+        "a": "\"Nunca\" não é o marcador usado em 2:17.",
+        "b": "\"Logo\" sugeriria sequência imediata; o texto marca contraste."
       },
       "hint": "É a palavra antes de \"não houve\".",
       "learningObjective": "Lembrar o marcador de contraste em 2:17.",
@@ -761,23 +761,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nação"
+          "text": "imundo"
         },
         {
           "id": "b",
-          "text": "imundo"
+          "text": "nação"
         },
         {
           "id": "c",
           "text": "mãos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tudo o que ali oferecem é imundo",
       "feedbackCorrect": "As ofertas são imundas perante o Senhor.",
       "feedbackWrong": {
-        "a": "\"Nação\" é o sujeito, não o diagnóstico das ofertas.",
+        "b": "\"Nação\" é o sujeito, não o diagnóstico das ofertas.",
         "c": "\"Mãos\" fala da obra, não do adjetivo final."
       },
       "hint": "Procure o adjetivo no fim da frase.",
@@ -824,7 +824,7 @@
       "feedbackWrong": {
         "default": "Praga primeiro; a bênção fecha."
       },
-      "hint": "Comece pela falta de volta.",
+      "hint": "O ferimento sem volta cabe no dia em que se põe o alicerce.",
       "learningObjective": "Compreender a virada de 2:17–19.",
       "evidence": [
         "Ageu 2:17–19"
@@ -880,24 +880,24 @@
       "options": [
         {
           "id": "a",
-          "text": "própria casa"
-        },
-        {
-          "id": "b",
           "text": "minha casa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "soprei"
+        },
+        {
+          "id": "c",
+          "text": "própria casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "corre para a sua própria casa",
       "feedbackCorrect": "Correr para a própria casa é a imagem da prioridade invertida.",
       "feedbackWrong": {
-        "b": "\"Minha casa\" é a do Senhor, não o destino da corrida.",
-        "c": "\"Soprei\" é a ação do Senhor sobre o pouco."
+        "a": "\"Minha casa\" é a do Senhor, não o destino da corrida.",
+        "b": "\"Soprei\" é a ação do Senhor sobre o pouco."
       },
       "hint": "Procure o verbo de correr.",
       "learningObjective": "Sustentar com o texto a prioridade centrada em si.",
@@ -924,15 +924,15 @@
         },
         {
           "id": "b",
-          "text": "A Casa pode esperar sem consequência"
+          "text": "Só o conforto próprio importa ao Senhor"
         },
         {
           "id": "c",
-          "text": "A bênção vem sem relação com o alicerce"
+          "text": "A Casa pode esperar sem consequência"
         },
         {
           "id": "d",
-          "text": "Só o conforto próprio importa ao Senhor"
+          "text": "A bênção vem sem relação com o alicerce"
         }
       ],
       "correctOptionId": "a",
@@ -940,9 +940,9 @@
       "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
       "feedbackCorrect": "Abandonar a Casa traz falta; fundar o templo abre a promessa de bênção.",
       "feedbackWrong": {
-        "b": "1:9 liga a escassez ao abandono da Casa.",
-        "c": "2:18–19 liga a bênção ao dia da fundação.",
-        "d": "O Senhor confronta a corrida para a própria casa."
+        "b": "O Senhor confronta a corrida para a própria casa.",
+        "c": "1:9 liga a escassez ao abandono da Casa.",
+        "d": "2:18–19 liga a bênção ao dia da fundação."
       },
       "hint": "Ligue 1:9 a 2:19.",
       "learningObjective": "Escolher a interpretação do arco da etapa.",
@@ -1016,20 +1016,20 @@
         },
         {
           "id": "b",
-          "text": "fundou"
+          "text": "vendeu"
         },
         {
           "id": "c",
-          "text": "vendeu"
+          "text": "fundou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desde o dia em que se fundou o templo do SENHOR",
       "feedbackCorrect": "O templo se fundou: esse é o marco da consideração e da bênção.",
       "feedbackWrong": {
         "a": "\"Fechou\" não é o verbo do alicerce em 2:18.",
-        "c": "\"Vendeu\" não aparece no marco do templo."
+        "b": "\"Vendeu\" não aparece no marco do templo."
       },
       "hint": "É o verbo ligado ao templo no versículo.",
       "learningObjective": "Lembrar o termo do alicerce.",
@@ -1060,24 +1060,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Primeiro o de Deus"
+          "text": "Confiar só no salário"
         },
         {
           "id": "b",
-          "text": "Adiar toda a Casa"
+          "text": "Primeiro o de Deus"
         },
         {
           "id": "c",
-          "text": "Confiar só no salário"
+          "text": "Adiar toda a Casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde este dia, Eu vos abençoarei",
       "feedbackCorrect": "Nos dois textos, pôr primeiro o que é de Deus vem com provisão e bênção.",
       "feedbackWrong": {
-        "b": "Os textos chamam a priorizar, não a adiar a Casa.",
-        "c": "Ageu mostra o saquitel furado; Mateus aponta outra prioridade."
+        "a": "Ageu mostra o saquitel furado; Mateus aponta outra prioridade.",
+        "c": "Os textos chamam a priorizar, não a adiar a Casa."
       },
       "hint": "Compare prioridade e cuidado de Deus.",
       "learningObjective": "Ligar a bênção de Ageu ao buscar primeiro o Reino.",
@@ -1105,11 +1105,11 @@
         },
         {
           "id": "b",
-          "text": "Exércitos"
+          "text": "Assim fala"
         },
         {
           "id": "c",
-          "text": "Assim fala"
+          "text": "Exércitos"
         }
       ],
       "correctOptionId": "a",
@@ -1117,8 +1117,8 @@
       "evidenceSpan": "Não veio ainda o tempo",
       "feedbackCorrect": "O povo diz que o tempo ainda não veio.",
       "feedbackWrong": {
-        "b": "\"Exércitos\" faz parte do título do Senhor, não da desculpa.",
-        "c": "\"Assim fala\" introduz a fala, não a desculpa."
+        "b": "\"Assim fala\" introduz a fala, não a desculpa.",
+        "c": "\"Exércitos\" faz parte do título do Senhor, não da desculpa."
       },
       "hint": "Procure a frase sobre o tempo.",
       "learningObjective": "Sustentar com o texto a desculpa do povo.",

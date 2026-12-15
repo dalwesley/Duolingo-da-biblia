@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "entrem"
+          "text": "boas-novas"
         },
         {
           "id": "b",
-          "text": "boas-novas"
+          "text": "entrem"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "por causa da desobediência",
       "feedbackCorrect": "Os primeiros ouviram as boas-novas, mas não entraram por desobediência.",
       "feedbackWrong": {
-        "a": "Entrem fala de quem ainda pode entrar, não do que impediu.",
-        "b": "As boas-novas foram anunciadas a eles, mas não impediram a entrada."
+        "a": "As boas-novas foram anunciadas a eles, mas não impediram a entrada.",
+        "b": "Entrem fala de quem ainda pode entrar, não do que impediu."
       },
       "hint": "Veja o que vem depois de por causa da.",
       "learningObjective": "Identificar o que impediu a entrada dos primeiros.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Os que nasceram em Israel"
+          "text": "Os que viram os milagres"
         },
         {
           "id": "b",
-          "text": "Os que cumprem toda a lei"
-        },
-        {
-          "id": "c",
           "text": "Os que creem"
         },
         {
+          "id": "c",
+          "text": "Os que cumprem toda a lei"
+        },
+        {
           "id": "d",
-          "text": "Os que viram os milagres"
+          "text": "Os que nasceram em Israel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nós, os que cremos, entramos no descanso",
       "feedbackCorrect": "O texto diz que entram no descanso os que creem.",
       "feedbackWrong": {
-        "a": "Não é o nascimento que abre a porta, e sim a fé.",
-        "b": "O texto não fala de cumprir toda a lei, mas de crer.",
-        "d": "Ver milagres não bastou à geração do deserto; crer é que conta."
+        "a": "Ver milagres não bastou à geração do deserto; crer é que conta.",
+        "c": "O texto não fala de cumprir toda a lei, mas de crer.",
+        "d": "Não é o nascimento que abre a porta, e sim a fé."
       },
-      "hint": "Leia o começo do versículo.",
+      "hint": "O juramento na ira não é para estes.",
       "learningObjective": "Observar quem entra no descanso.",
       "evidence": [
         "Hebreus 4:3"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sexto"
+          "text": "primeiro"
         },
         {
           "id": "b",
-          "text": "sétimo"
+          "text": "sexto"
         },
         {
           "id": "c",
-          "text": "primeiro"
+          "text": "sétimo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a respeito do sétimo dia",
       "feedbackCorrect": "O texto cita o sétimo dia: Deus descansou de todas as suas obras.",
       "feedbackWrong": {
-        "a": "O descanso não é do sexto dia; o texto fala do sétimo.",
-        "c": "O primeiro dia não é o do descanso; o texto cita o sétimo."
+        "a": "O primeiro dia não é o do descanso; o texto cita o sétimo.",
+        "b": "O descanso não é do sexto dia; o texto fala do sétimo."
       },
       "hint": "Pense no último dia da semana da criação.",
       "learningObjective": "Lembrar o dia do descanso de Deus.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O descanso foi perdido"
+          "text": "O descanso ainda está reservado"
         },
         {
           "id": "b",
-          "text": "O descanso é só para Josué"
+          "text": "O descanso foi perdido"
         },
         {
           "id": "c",
-          "text": "O descanso ainda está reservado"
+          "text": "O descanso é só para Josué"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda há um descanso reservado para o povo de Deus",
       "feedbackCorrect": "A promessa permanece: ainda há um descanso reservado ao povo de Deus.",
       "feedbackWrong": {
-        "a": "O texto diz que ainda há descanso, não que foi perdido.",
-        "b": "O descanso é para o povo de Deus, não só para Josué."
+        "b": "O texto diz que ainda há descanso, não que foi perdido.",
+        "c": "O descanso é para o povo de Deus, não só para Josué."
       },
       "hint": "Veja o que o texto diz sobre o descanso agora.",
       "learningObjective": "Ligar o versículo à promessa que permanece.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O descanso foi retirado e não será oferecido outra vez"
-        },
-        {
-          "id": "b",
           "text": "Deus marca novamente um dia, muito depois dos primeiros"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só quem desobedeceu pode receber o descanso depois"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Os primeiros entraram e ninguém mais precisa entrar"
+        },
+        {
+          "id": "d",
+          "text": "O descanso foi retirado e não será oferecido outra vez"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Determina novamente um certo dia, Hoje",
       "feedbackCorrect": "Mesmo depois dos que falharam, Deus fixa de novo um dia: Hoje.",
       "feedbackWrong": {
-        "a": "Deus determina novamente um dia, o que mantém o descanso aberto.",
-        "c": "A desobediência impediu a entrada, não a garante depois.",
-        "d": "O texto diz que os primeiros não conseguiram entrar."
+        "b": "A desobediência impediu a entrada, não a garante depois.",
+        "c": "O texto diz que os primeiros não conseguiram entrar.",
+        "d": "Deus determina novamente um dia, o que mantém o descanso aberto."
       },
       "hint": "Veja o que Deus faz de novo, muito tempo depois.",
       "learningObjective": "Compreender como o descanso continua oferecido.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A criação de novos céus"
-        },
-        {
-          "id": "b",
           "text": "O castigo no deserto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O descanso de Deus na criação"
+        },
+        {
+          "id": "c",
+          "text": "A criação de novos céus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E Deus descansou de todas as suas obras que fizera",
       "feedbackCorrect": "Hebreus recorda o descanso de Deus ao fim da criação, em Gênesis.",
       "feedbackWrong": {
-        "a": "Nenhum dos textos trata de novos céus, mas de descanso.",
-        "b": "O deserto é outro tema; a ponte é o descanso de Deus."
+        "a": "O deserto é outro tema; a ponte é o descanso de Deus.",
+        "c": "Nenhum dos textos trata de novos céus, mas de descanso."
       },
       "hint": "Compare o que Deus faz no fim da criação.",
       "learningObjective": "Ligar o descanso do sétimo dia ao argumento de Hebreus.",
@@ -712,26 +712,26 @@
       "options": [
         {
           "id": "a",
-          "text": "aquele que entrou"
-        },
-        {
-          "id": "b",
           "text": "das Suas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "de suas obras"
+        },
+        {
+          "id": "c",
+          "text": "aquele que entrou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "descansou de suas obras",
       "feedbackCorrect": "Quem entra no descanso descansa de suas obras, como Deus das dele.",
       "feedbackWrong": {
-        "a": "Aquele que entrou diz quem descansa, não do que descansa.",
-        "b": "Das Suas são as obras de Deus; o trecho sobre quem entra é outro."
+        "a": "Das Suas são as obras de Deus; o trecho sobre quem entra é outro.",
+        "c": "Aquele que entrou diz quem descansa, não do que descansa."
       },
-      "hint": "Procure do que quem entra descansa.",
+      "hint": "Ele imita o que Deus fez com as dele.",
       "learningObjective": "Sustentar com o texto o sentido do descanso.",
       "evidence": [
         "Hebreus 4:10"
@@ -752,31 +752,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Algo já cumprido por inteiro com Josué"
-        },
-        {
-          "id": "b",
           "text": "Descansar das próprias obras, como Deus descansou das dele"
         },
         {
+          "id": "b",
+          "text": "Uma folga que dispensa a fé e a obediência"
+        },
+        {
           "id": "c",
-          "text": "Um prêmio por completar todas as obras da lei"
+          "text": "Algo já cumprido por inteiro com Josué"
         },
         {
           "id": "d",
-          "text": "Uma folga que dispensa a fé e a obediência"
+          "text": "Um prêmio por completar todas as obras da lei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "descansou de suas obras, como Deus descansou das Suas",
       "feedbackCorrect": "O descanso é parar de se sustentar pelas próprias obras, seguindo o descanso de Deus.",
       "feedbackWrong": {
-        "a": "O versículo 9 diz que ainda há descanso reservado ao povo de Deus.",
-        "c": "O texto fala de descansar das obras, não de ganhá-lo completando-as.",
-        "d": "O caminho do descanso é a fé e a obediência, não a dispensa delas."
+        "b": "O caminho do descanso é a fé e a obediência, não a dispensa delas.",
+        "c": "O versículo 9 diz que ainda há descanso reservado ao povo de Deus.",
+        "d": "O texto fala de descansar das obras, não de ganhá-lo completando-as."
       },
-      "hint": "Compare o descanso do povo com o de Deus.",
+      "hint": "As obras ficam de lado, no modelo divino.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
       "evidence": [
         "Hebreus 4:9–10"
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Siga o fio: criação, deserto e o convite de hoje."
       },
-      "hint": "Siga o fio: criação, falha, convite presente.",
+      "hint": "A desobediência não cancelou a oferta.",
       "learningObjective": "Encadear o argumento do descanso.",
       "evidence": [
         "Hebreus 4:4",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "livramento"
+          "text": "reino"
         },
         {
           "id": "b",
-          "text": "descanso"
+          "text": "livramento"
         },
         {
           "id": "c",
-          "text": "reino"
+          "text": "descanso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda há um descanso reservado",
       "feedbackCorrect": "A palavra descanso resume a promessa que continua aberta.",
       "feedbackWrong": {
-        "a": "Livramento não aparece aqui; o termo é descanso.",
-        "c": "Reino não é o termo do texto; ele fala de descanso."
+        "a": "Reino não é o termo do texto; ele fala de descanso.",
+        "b": "Livramento não aparece aqui; o termo é descanso."
       },
       "hint": "Pense na palavra que dá nome a toda a cena.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -891,7 +891,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Descanso só depois da morte"
+          "text": "Descanso ganho por quem trabalha mais"
         },
         {
           "id": "b",
@@ -899,7 +899,7 @@
         },
         {
           "id": "c",
-          "text": "Descanso ganho por quem trabalha mais"
+          "text": "Descanso só depois da morte"
         }
       ],
       "correctOptionId": "b",
@@ -907,8 +907,8 @@
       "evidenceSpan": "ainda há um descanso reservado para o povo de Deus",
       "feedbackCorrect": "Nos dois textos, o descanso é oferecido por Deus aos que vêm a ele.",
       "feedbackWrong": {
-        "a": "Os textos falam de descanso oferecido já, não só depois da morte.",
-        "c": "O descanso é oferecido, não ganho por mais trabalho."
+        "a": "O descanso é oferecido, não ganho por mais trabalho.",
+        "c": "Os textos falam de descanso oferecido já, não só depois da morte."
       },
       "hint": "Compare quem oferece o descanso nos dois textos.",
       "learningObjective": "Ligar o descanso de Hebreus ao convite de Jesus.",

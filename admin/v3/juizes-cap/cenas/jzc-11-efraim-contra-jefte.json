@@ -197,7 +197,7 @@
       "options": [
         {
           "id": "a",
-          "text": "chibolete"
+          "text": "Efraim"
         },
         {
           "id": "b",
@@ -205,16 +205,16 @@
         },
         {
           "id": "c",
-          "text": "Efraim"
+          "text": "chibolete"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Diga, pois, chibolete",
       "feedbackCorrect": "Chibolete.",
       "feedbackWrong": {
-        "b": "Jordão é o lugar.",
-        "c": "Efraim é o povo."
+        "a": "Efraim é o povo.",
+        "b": "Jordão é o lugar."
       },
       "hint": "Veja o que pediam.",
       "learningObjective": "Identificar chibolete.",
@@ -237,29 +237,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Queimar a casa de Jefté"
-        },
-        {
-          "id": "b",
           "text": "Ajudar Amom"
         },
         {
+          "id": "b",
+          "text": "Sepultar Jefté"
+        },
+        {
           "id": "c",
-          "text": "Fugir do Jordão"
+          "text": "Queimar a casa"
         },
         {
           "id": "d",
-          "text": "Sepultar Jefté"
+          "text": "Fugir do Jordão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vamos queimar a sua casa",
       "feedbackCorrect": "Queimar a casa.",
       "feedbackWrong": {
-        "b": "Não ajuda.",
-        "c": "Não foge.",
-        "d": "Sepultura é depois."
+        "a": "Não ajuda.",
+        "b": "Sepultura é depois.",
+        "d": "Não foge."
       },
       "hint": "Leia a ameaça.",
       "learningObjective": "Reconhecer a ameaça.",
@@ -327,7 +327,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sibolete"
+          "text": "shalom"
         },
         {
           "id": "b",
@@ -335,16 +335,16 @@
         },
         {
           "id": "c",
-          "text": "shalom"
+          "text": "sibolete"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas ele dizia sibolete",
       "feedbackCorrect": "Sibolete.",
       "feedbackWrong": {
-        "b": "Não é amém.",
-        "c": "Não é shalom."
+        "a": "Não é shalom.",
+        "b": "Não é amém."
       },
       "hint": "Veja a pronúncia.",
       "learningObjective": "Lembrar sibolete.",
@@ -370,7 +370,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Jefté lembra que o Senhor entregou Amom, mas Efraim sobe para combater."
+        "text": "Jefté lembra o livramento contra Amom, e Efraim sobe para o combate."
       },
       "options": [
         {
@@ -379,11 +379,11 @@
         },
         {
           "id": "b",
-          "text": "Efraim ajudou"
+          "text": "Sem combate"
         },
         {
           "id": "c",
-          "text": "Sem combate"
+          "text": "Efraim ajudou"
         }
       ],
       "correctOptionId": "a",
@@ -391,10 +391,10 @@
       "evidenceSpan": "o Senhor os entregou em minhas mãos",
       "feedbackCorrect": "Entrega divina.",
       "feedbackWrong": {
-        "b": "Efraim não ajudou.",
-        "c": "Há combate."
+        "b": "Há combate.",
+        "c": "Efraim não ajudou."
       },
-      "hint": "Quem entregou?",
+      "hint": "Note quem pôs Amom nas mãos de Jefté.",
       "learningObjective": "Ligar vitória e briga.",
       "evidence": [
         "Juízes 12:3"
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "false": "O mas marca a falha."
       },
-      "hint": "Leia o mas.",
+      "hint": "Note o chamado a Efraim e a falta de livramento.",
       "learningObjective": "Ver o contraste.",
       "evidence": [
         "Juízes 12:2"
@@ -454,11 +454,11 @@
         },
         {
           "id": "b",
-          "text": "Amom"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "Amom"
         }
       ],
       "correctOptionId": "a",
@@ -466,8 +466,8 @@
       "evidenceSpan": "mas vocês não me livraram das suas mãos",
       "feedbackCorrect": "Mas.",
       "feedbackWrong": {
-        "b": "Amom é o inimigo.",
-        "c": "Povo é de Jefté."
+        "b": "Povo é de Jefté.",
+        "c": "Amom é o inimigo."
       },
       "hint": "Procure após chamei.",
       "learningObjective": "Tocar o contraste.",
@@ -490,11 +490,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Feriram porque Efraim insultou"
+          "text": "Feriram pelo insulto"
         },
         {
           "id": "b",
-          "text": "Feriram sem motivo"
+          "text": "Sem palavras na briga"
         },
         {
           "id": "c",
@@ -502,7 +502,7 @@
         },
         {
           "id": "d",
-          "text": "Sem palavras na briga"
+          "text": "Feriram sem motivo"
         }
       ],
       "correctOptionId": "a",
@@ -510,9 +510,9 @@
       "evidenceSpan": "porque estes disseram",
       "feedbackCorrect": "Causa do combate.",
       "feedbackWrong": {
-        "b": "Há motivo.",
+        "b": "Há insulto.",
         "c": "Gileade fere.",
-        "d": "Há insulto."
+        "d": "Há motivo."
       },
       "hint": "Leia o porque.",
       "learningObjective": "Compreender a causa.",
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Comece pela acusação."
       },
-      "hint": "O que fecha?",
+      "hint": "Pense em como uma queixa de orgulho vira sangue no rio.",
       "learningObjective": "Ordenar o conflito",
       "evidence": [
         "Juízes 12:1",
@@ -581,26 +581,26 @@
       "options": [
         {
           "id": "a",
-          "text": "queimar"
-        },
-        {
-          "id": "b",
           "text": "guardar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "comprar"
+        },
+        {
+          "id": "c",
+          "text": "queimar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vamos queimar a sua casa",
       "feedbackCorrect": "Queimar.",
       "feedbackWrong": {
-        "b": "Não é guardar.",
-        "c": "Não é comprar."
+        "a": "Não é guardar.",
+        "b": "Não é comprar."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que Efraim ameaça fazer com a casa.",
       "learningObjective": "Lembrar queimar.",
       "evidence": [
         "Juízes 12:1"
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Orgulho gera contenda"
+          "text": "Sem mortes"
         },
         {
           "id": "b",
-          "text": "Paz tribal"
+          "text": "Orgulho gera contenda"
         },
         {
           "id": "c",
-          "text": "Sem mortes"
+          "text": "Paz tribal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "caíram de Efraim quarenta e dois mil",
       "feedbackCorrect": "Contenda mortal.",
       "feedbackWrong": {
-        "b": "Não há paz.",
-        "c": "Há mortes."
+        "a": "Há mortes.",
+        "c": "Não há paz."
       },
       "hint": "Compare o orgulho.",
       "learningObjective": "Ligar a Provérbios.",
@@ -705,7 +705,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Efraim"
+          "text": "Jordão"
         },
         {
           "id": "b",
@@ -713,16 +713,16 @@
         },
         {
           "id": "c",
-          "text": "Jordão"
+          "text": "Efraim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "caíram de Efraim quarenta e dois mil",
       "feedbackCorrect": "Efraim caiu.",
       "feedbackWrong": {
-        "b": "Chibolete é o teste.",
-        "c": "Jordão é o lugar."
+        "a": "Jordão é o lugar.",
+        "b": "Chibolete é o teste."
       },
       "hint": "Veja quem cai.",
       "learningObjective": "Tocar as baixas.",
@@ -745,11 +745,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O livramento vira briga interna mortal"
+          "text": "Jefté inventa a ameaça"
         },
         {
           "id": "b",
-          "text": "Efraim só celebra"
+          "text": "O livramento gera morte"
         },
         {
           "id": "c",
@@ -757,17 +757,17 @@
         },
         {
           "id": "d",
-          "text": "Jefté inventa a ameaça"
+          "text": "Efraim só celebra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vamos queimar a sua casa",
       "feedbackCorrect": "Orgulho mata.",
       "feedbackWrong": {
-        "b": "Há briga.",
+        "a": "Há ameaça.",
         "c": "Há mortes.",
-        "d": "Há ameaça."
+        "d": "Há briga."
       },
       "hint": "Una vitória e chibolete.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,7 +836,7 @@
       "options": [
         {
           "id": "a",
-          "text": "seis"
+          "text": "dois"
         },
         {
           "id": "b",
@@ -844,16 +844,16 @@
         },
         {
           "id": "c",
-          "text": "dois"
+          "text": "seis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "julgou a Israel seis anos",
       "feedbackCorrect": "Seis.",
       "feedbackWrong": {
-        "b": "Não são quarenta.",
-        "c": "Não são dois."
+        "a": "Não são dois.",
+        "b": "Não são quarenta."
       },
       "hint": "Veja a duração.",
       "learningObjective": "Lembrar seis.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Guerras entre vós"
-        },
-        {
-          "id": "b",
           "text": "Paz entre tribos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem peleja"
+        },
+        {
+          "id": "c",
+          "text": "Guerras entre vós"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pelejou contra os efraimitas",
       "feedbackCorrect": "Guerra interna.",
       "feedbackWrong": {
-        "b": "Não há paz.",
-        "c": "Há peleja."
+        "a": "Não há paz.",
+        "b": "Há peleja."
       },
       "hint": "Compare a briga.",
       "learningObjective": "Ligar a Tiago.",

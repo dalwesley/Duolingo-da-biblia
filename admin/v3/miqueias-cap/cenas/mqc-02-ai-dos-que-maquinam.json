@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
+          "text": "campos"
         },
         {
           "id": "b",
-          "text": "campos"
+          "text": "herança"
         },
         {
           "id": "c",
           "text": "homem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cobiçam campos e os tomam",
       "feedbackCorrect": "Cobiçam campos e os tomam.",
       "feedbackWrong": {
-        "a": "A herança aparece no fim; o primeiro alvo é campos.",
+        "b": "A herança aparece no fim; o primeiro alvo é campos.",
         "c": "O homem é a vítima; o que tomam primeiro são campos."
       },
       "hint": "É o primeiro objeto após Cobiçam.",
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Um mal contra esta família"
-        },
-        {
-          "id": "b",
           "text": "Uma festa sem juízo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Um prêmio aos opressores"
+        },
+        {
+          "id": "c",
+          "text": "Um mal contra esta família"
         },
         {
           "id": "d",
           "text": "Um silêncio total em Sião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estou tramando um mal contra esta família",
       "feedbackCorrect": "O Senhor trama um mal contra essa família.",
       "feedbackWrong": {
-        "b": "O tempo será difícil, não uma festa.",
-        "c": "O texto fala de mal tramado, não de prêmio.",
+        "a": "O tempo será difícil, não uma festa.",
+        "b": "O texto fala de mal tramado, não de prêmio.",
         "d": "O texto não anuncia silêncio total."
       },
       "hint": "Veja o que segue \"Eis que estou\".",
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
+          "text": "música"
         },
         {
           "id": "b",
-          "text": "música"
+          "text": "herança"
         },
         {
           "id": "c",
           "text": "festa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "contra uma pessoa e sua herança",
       "feedbackCorrect": "Praticam violência contra a pessoa e sua herança.",
       "feedbackWrong": {
-        "b": "\"Música\" não aparece em 2:2.",
+        "a": "\"Música\" não aparece em 2:2.",
         "c": "\"Festa\" não aparece em 2:2."
       },
       "hint": "É a última palavra do versículo.",
@@ -458,11 +458,11 @@
       "options": [
         {
           "id": "a",
-          "text": "camas"
+          "text": "amanhecer"
         },
         {
           "id": "b",
-          "text": "amanhecer"
+          "text": "camas"
         },
         {
           "id": "c",
@@ -474,8 +474,8 @@
       "evidenceSpan": "pois o poder está em suas mãos",
       "feedbackCorrect": "\"Pois\" introduz a razão: o poder está em suas mãos.",
       "feedbackWrong": {
-        "a": "\"Camas\" é o lugar do plano, não o marcador da razão.",
-        "b": "\"Amanhecer\" é o tempo da execução."
+        "a": "\"Amanhecer\" é o tempo da execução.",
+        "b": "\"Camas\" é o lugar do plano, não o marcador da razão."
       },
       "hint": "Procure a palavra curta antes de \"o poder\".",
       "learningObjective": "Reconhecer o marcador de causa em 2:1.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O poder usado para o mal provoca o juízo tramado"
+          "text": "O poder dos opressores cancela qualquer juízo"
         },
         {
           "id": "b",
-          "text": "O poder dos opressores cancela qualquer juízo"
+          "text": "Só a noite importa; o amanhecer não conta"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Só a noite importa; o amanhecer não conta"
+          "text": "O poder usado para o mal provoca o juízo tramado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Portanto, assim diz o Senhor: Eis que estou tramando um mal",
       "feedbackCorrect": "Porque usam o poder para o mal, o Senhor trama juízo contra eles.",
       "feedbackWrong": {
-        "b": "O juízo é anunciado justamente contra essa família.",
-        "c": "2:3 mostra o Senhor respondendo com juízo.",
-        "d": "2:1 une a noite do plano ao amanhecer da execução."
+        "a": "O juízo é anunciado justamente contra essa família.",
+        "b": "2:1 une a noite do plano ao amanhecer da execução.",
+        "c": "2:3 mostra o Senhor respondendo com juízo."
       },
       "hint": "Una o \"pois\" de 2:1 ao \"Portanto\" de 2:3.",
       "learningObjective": "Relacionar opressão pelo poder e juízo divino.",
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Portanto"
+          "text": "Nunca"
         },
         {
           "id": "b",
-          "text": "Talvez"
+          "text": "Portanto"
         },
         {
           "id": "c",
-          "text": "Nunca"
+          "text": "Talvez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Portanto, assim diz o Senhor",
       "feedbackCorrect": "\"Portanto\" abre o juízo tramado pelo Senhor.",
       "feedbackWrong": {
-        "b": "\"Talvez\" não abre 2:3.",
-        "c": "\"Nunca\" não aparece em 2:3."
+        "a": "\"Nunca\" não aparece em 2:3.",
+        "c": "\"Talvez\" não abre 2:3."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Ela introduz o mal tramado contra a família.",
       "learningObjective": "Lembrar o marcador de resultado em 2:3.",
       "evidence": [
         "Miqueias 2:3"
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ai aos que juntam casas"
+          "text": "Partilha justa das terras"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Partilha justa das terras"
+          "text": "Ai aos que juntam casas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cobiçam campos e os tomam, casas e se apossam delas",
       "feedbackCorrect": "Nos dois textos, há ai contra quem junta casas e campos pela força.",
       "feedbackWrong": {
-        "b": "Os textos denunciam, não abençoam a cobiça.",
-        "c": "Os textos mostram tomada, não partilha justa."
+        "a": "Os textos mostram tomada, não partilha justa.",
+        "b": "Os textos denunciam, não abençoam a cobiça."
       },
       "hint": "Compare cobiça de casas e campos.",
       "learningObjective": "Relacionar a opressão de Miquéias à de Isaías.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulho"
+          "text": "tramando"
         },
         {
           "id": "b",
-          "text": "família"
+          "text": "orgulho"
         },
         {
           "id": "c",
-          "text": "tramando"
+          "text": "família"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estou tramando um mal",
       "feedbackCorrect": "O verbo é tramando: o Senhor prepara o juízo.",
       "feedbackWrong": {
-        "a": "\"Orgulho\" descreve o que não andarão, não o verbo divino.",
-        "b": "\"Família\" é o alvo, não a ação do Senhor."
+        "b": "\"Orgulho\" descreve o que não andarão, não o verbo divino.",
+        "c": "\"Família\" é o alvo, não a ação do Senhor."
       },
       "hint": "Procure o verbo após \"estou\".",
       "learningObjective": "Sustentar com o texto a ação do Senhor.",
@@ -760,11 +760,11 @@
         },
         {
           "id": "c",
-          "text": "Os falsos profetas pedem o anúncio certo do juízo"
+          "text": "O poder nas mãos isenta de qualquer juízo"
         },
         {
           "id": "d",
-          "text": "O poder nas mãos isenta de qualquer juízo"
+          "text": "Os falsos profetas pedem o anúncio certo do juízo"
         }
       ],
       "correctOptionId": "a",
@@ -773,8 +773,8 @@
       "feedbackCorrect": "Quem toma herança pela força enfrenta o juízo que o Senhor trama.",
       "feedbackWrong": {
         "b": "2:1 começa condenando o plano na cama.",
-        "c": "2:6 mostra quem quer silenciar o aviso.",
-        "d": "2:3 trama juízo justamente contra essa família."
+        "c": "2:3 trama juízo justamente contra essa família.",
+        "d": "2:6 mostra quem quer silenciar o aviso."
       },
       "hint": "Compare cada opção com 2:1–3 e 2:6.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "maquinam"
+          "text": "ignoram"
         },
         {
           "id": "b",
-          "text": "esquecem"
+          "text": "maquinam"
         },
         {
           "id": "c",
-          "text": "ignoram"
+          "text": "esquecem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "maquinam o mal",
       "feedbackCorrect": "O verbo que carrega o plano é maquinam.",
       "feedbackWrong": {
-        "b": "\"Esquecem\" não descreve o plano em 2:1.",
-        "c": "\"Ignoram\" não é o verbo do ai."
+        "a": "\"Ignoram\" não é o verbo do ai.",
+        "c": "\"Esquecem\" não descreve o plano em 2:1."
       },
       "hint": "É o verbo ligado a \"o mal\" no ai.",
       "learningObjective": "Lembrar o termo do plano deliberado.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Poder sem nenhuma culpa"
-        },
-        {
-          "id": "b",
           "text": "Plano inocente e neutro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Coração que trama o mal"
+        },
+        {
+          "id": "c",
+          "text": "Poder sem nenhuma culpa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "maquinam o mal",
       "feedbackCorrect": "Nos dois textos, o coração que trama o mal é condenado.",
       "feedbackWrong": {
-        "a": "O poder não cancela a culpa no texto.",
-        "b": "Os textos condenam o plano do mal."
+        "a": "Os textos condenam o plano do mal.",
+        "c": "O poder não cancela a culpa no texto."
       },
       "hint": "Compare o planejamento do mal.",
       "learningObjective": "Ligar o maquinar de Miquéias ao de Provérbios.",

@@ -217,11 +217,11 @@
         },
         {
           "id": "b",
-          "text": "do sol"
+          "text": "da lua"
         },
         {
           "id": "c",
-          "text": "da lua"
+          "text": "do sol"
         }
       ],
       "correctOptionId": "a",
@@ -229,8 +229,8 @@
       "evidenceSpan": "o Cordeiro é a sua lâmpada",
       "feedbackCorrect": "A lâmpada é o Cordeiro.",
       "feedbackWrong": {
-        "b": "A cidade não necessita do sol.",
-        "c": "A cidade não necessita da lua."
+        "b": "A cidade não necessita da lua.",
+        "c": "A cidade não necessita do sol."
       },
       "hint": "Procure quem é a lâmpada.",
       "learningObjective": "Identificar a lâmpada.",
@@ -253,7 +253,7 @@
       "options": [
         {
           "id": "a",
-          "text": "É lançado no lago de fogo"
+          "text": "Vira lâmpada da cidade"
         },
         {
           "id": "b",
@@ -265,17 +265,17 @@
         },
         {
           "id": "d",
-          "text": "Vira lâmpada da cidade"
+          "text": "É lançado no lago de fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "lançado no lago de fogo",
       "feedbackCorrect": "A consequência é o lago de fogo.",
       "feedbackWrong": {
+        "a": "A lâmpada é o Cordeiro.",
         "b": "A entrada é para os do Livro.",
-        "c": "O trono é de quem julga.",
-        "d": "A lâmpada é o Cordeiro."
+        "c": "O trono é de quem julga."
       },
       "hint": "Leia o resultado da condição.",
       "learningObjective": "Observar a consequência do Livro.",
@@ -343,24 +343,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "Verdade"
         },
         {
           "id": "b",
-          "text": "Roma"
+          "text": "Deus"
         },
         {
           "id": "c",
-          "text": "marte"
+          "text": "Vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Palavra de Deus",
       "feedbackCorrect": "O nome é a Palavra de Deus.",
       "feedbackWrong": {
-        "b": "Roma não aparece.",
-        "c": "Marte não aparece."
+        "a": "Não é \"Verdade\". O versículo diz \"Deus\": Palavra de Deus.",
+        "c": "Não é \"Vida\". O versículo diz \"Deus\": Palavra de Deus."
       },
       "hint": "Veja de quem é a Palavra.",
       "learningObjective": "Lembrar o nome do cavaleiro.",
@@ -391,7 +391,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Templo: Senhor e Cordeiro"
+          "text": "Ausência total de Deus"
         },
         {
           "id": "b",
@@ -399,16 +399,16 @@
         },
         {
           "id": "c",
-          "text": "Ausência total de Deus"
+          "text": "Templo: Senhor e Cordeiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seu templo é o Senhor, o Deus Todo-Poderoso, e o Cordeiro",
       "feedbackCorrect": "O templo é o Senhor e o Cordeiro.",
       "feedbackWrong": {
-        "b": "João não viu templo separado.",
-        "c": "Eles são o templo."
+        "a": "Eles são o templo.",
+        "b": "João não viu templo separado."
       },
       "hint": "Leia a razão de não ver templo.",
       "learningObjective": "Ligar 21:22 ao templo vivo.",
@@ -431,23 +431,23 @@
       "options": [
         {
           "id": "a",
-          "text": "trono de Deus"
+          "text": "cristal"
         },
         {
           "id": "b",
-          "text": "cristal"
+          "text": "trono de Deus"
         },
         {
           "id": "c",
           "text": "água"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "brotava do trono de Deus e do Cordeiro",
       "feedbackCorrect": "O rio brota do trono de Deus e do Cordeiro.",
       "feedbackWrong": {
-        "b": "Cristal descreve a água.",
+        "a": "Cristal descreve a água.",
         "c": "Água é o rio; a origem é o trono."
       },
       "hint": "Procure de onde brotava.",
@@ -550,7 +550,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para"
+          "text": "lagar"
         },
         {
           "id": "b",
@@ -558,16 +558,16 @@
         },
         {
           "id": "c",
-          "text": "lagar"
+          "text": "para"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para ferir as nações",
       "feedbackCorrect": "Para marca o propósito.",
       "feedbackWrong": {
-        "b": "Cetro descreve o governo.",
-        "c": "Lagar descreve outra ação."
+        "a": "Lagar descreve outra ação.",
+        "b": "Cetro descreve o governo."
       },
       "hint": "Procure a palavra antes de ferir.",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -590,28 +590,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Obras nos livros e registro no Livro da Vida"
-        },
-        {
-          "id": "b",
           "text": "Só a cor do cavalo decide"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os livros permanecem fechados"
+        },
+        {
+          "id": "c",
+          "text": "Obras nos livros e no Livro da Vida"
         },
         {
           "id": "d",
           "text": "O Livro da Vida não aparece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "julgados segundo as suas obras",
       "feedbackCorrect": "Obras e Livro da Vida entram juntos no juízo.",
       "feedbackWrong": {
-        "b": "O critério são obras e o Livro.",
-        "c": "Os livros se abriram.",
+        "a": "O critério são obras e o Livro.",
+        "b": "Os livros se abriram.",
         "d": "O Livro decide em 20:15."
       },
       "hint": "Una obras e Livro da Vida.",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Rei."
       },
-      "hint": "O Rei vem antes da cidade.",
+      "hint": "O Rei dos Reis, o trono branco e a cidade sem templo são um só juízo.",
       "learningObjective": "Ordenar os movimentos finais.",
       "evidence": [
         "Apocalipse 19:16"
@@ -684,11 +684,11 @@
         },
         {
           "id": "b",
-          "text": "dormirá"
+          "text": "fugirá"
         },
         {
           "id": "c",
-          "text": "fugirá"
+          "text": "dormirá"
         }
       ],
       "correctOptionId": "a",
@@ -696,8 +696,8 @@
       "evidenceSpan": "o Senhor Deus brilhará sobre eles",
       "feedbackCorrect": "A razão é que o Senhor brilhará.",
       "feedbackWrong": {
-        "b": "Dormirá não aparece.",
-        "c": "Fugirá não aparece."
+        "b": "Fugirá não aparece.",
+        "c": "Dormirá não aparece."
       },
       "hint": "Veja o verbo depois de pois.",
       "learningObjective": "Lembrar a palavra da iluminação.",
@@ -728,23 +728,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A Palavra era Deus"
+          "text": "O lago de fogo"
         },
         {
           "id": "b",
-          "text": "O lago de fogo"
+          "text": "A Palavra era Deus"
         },
         {
           "id": "c",
           "text": "As portas da cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Palavra de Deus",
       "feedbackCorrect": "Os dois textos ligam Jesus à Palavra.",
       "feedbackWrong": {
-        "b": "O lago está em 20.",
+        "a": "O lago está em 20.",
         "c": "As portas estão em 21."
       },
       "hint": "Compare o nome Palavra.",
@@ -831,7 +831,7 @@
       "feedbackWrong": {
         "default": "Comece pelo trono branco."
       },
-      "hint": "O juízo vem antes do rio.",
+      "hint": "O trono branco e a cidade sem templo desembocam no rio da vida.",
       "learningObjective": "Ordenar juízo, cidade e promessa.",
       "evidence": [
         "Apocalipse 22:1"
@@ -887,23 +887,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lançado no lago"
+          "text": "alguém"
         },
         {
           "id": "b",
-          "text": "alguém"
+          "text": "lançado no lago"
         },
         {
           "id": "c",
           "text": "encontrado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lançado no lago de fogo",
       "feedbackCorrect": "A consequência é lançado no lago de fogo.",
       "feedbackWrong": {
-        "b": "Alguém introduz a condição.",
+        "a": "Alguém introduz a condição.",
         "c": "Encontrado faz parte da condição."
       },
       "hint": "Procure o resultado.",
@@ -927,7 +927,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus e o Cordeiro substituem templo e astros"
+          "text": "Deus e o Cordeiro são templo e luz"
         },
         {
           "id": "b",
@@ -995,7 +995,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Rei."
       },
-      "hint": "O Rei vem antes da cidade iluminada.",
+      "hint": "O Rei julga, o Livro da Vida decide e a cidade vive na luz do Cordeiro.",
       "learningObjective": "Encadear Rei, Livro e cidade.",
       "evidence": [
         "Apocalipse 19:16"
@@ -1065,24 +1065,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Árvore da vida no jardim"
+          "text": "Os diademas do Rei"
         },
         {
           "id": "b",
-          "text": "O lago de fogo"
+          "text": "Árvore da vida no jardim"
         },
         {
           "id": "c",
-          "text": "Os diademas do Rei"
+          "text": "O lago de fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a árvore da vida",
       "feedbackCorrect": "Os dois textos ligam a árvore da vida.",
       "feedbackWrong": {
-        "b": "O lago está em 20.",
-        "c": "Os diademas estão em 19."
+        "a": "Os diademas estão em 19.",
+        "c": "O lago está em 20."
       },
       "hint": "Compare a árvore da vida.",
       "learningObjective": "Ligar 22:2 a Gênesis 2:9.",
@@ -1105,23 +1105,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sem demora"
+          "text": "Bem-aventurado"
         },
         {
           "id": "b",
-          "text": "Bem-aventurado"
+          "text": "sem demora"
         },
         {
           "id": "c",
           "text": "deste livro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "venho sem demora",
       "feedbackCorrect": "A urgência está em sem demora.",
       "feedbackWrong": {
-        "b": "Bem-aventurado introduz a bênção.",
+        "a": "Bem-aventurado introduz a bênção.",
         "c": "Deste livro localiza a profecia."
       },
       "hint": "Procure o complemento de venho.",
@@ -1168,7 +1168,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Livro da Vida."
       },
-      "hint": "O juízo precede a promessa final.",
+      "hint": "O Livro da Vida, a luz do Cordeiro e o chamado a guardar são um só fim.",
       "learningObjective": "Encadear Livro, cidade e promessa.",
       "evidence": [
         "Apocalipse 22:7"

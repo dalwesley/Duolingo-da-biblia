@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Redentor"
-        },
-        {
-          "id": "b",
           "text": "terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fim"
+        },
+        {
+          "id": "c",
+          "text": "Redentor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "O Redentor vive.",
       "feedbackWrong": {
-        "b": "Terra é onde ele se levantará.",
-        "c": "Fim marca o tempo."
+        "a": "Terra é onde ele se levantará.",
+        "b": "Fim marca o tempo."
       },
       "hint": "Veja o sujeito de vive.",
       "learningObjective": "Identificar o Redentor.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Verá a Deus"
+          "text": "Negará o juízo"
         },
         {
           "id": "b",
-          "text": "Esquecerá a Deus"
+          "text": "Verá a Deus"
         },
         {
           "id": "c",
-          "text": "Acusará os amigos sem fé"
+          "text": "Esquecerá a Deus"
         },
         {
           "id": "d",
-          "text": "Negará o juízo"
+          "text": "Acusará os amigos sem fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "verei a Deus com minha própria carne",
       "feedbackCorrect": "Jó verá a Deus.",
       "feedbackWrong": {
-        "b": "O texto afirma ver.",
-        "c": "Não é o ponto de 19:26.",
-        "d": "19:29 afirma juízo."
+        "a": "19:29 afirma juízo.",
+        "c": "O texto afirma ver.",
+        "d": "Não é o ponto de 19:26."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare no encontro que a carne desgastada ainda permite.",
       "learningObjective": "Observar a esperança de Jó.",
       "evidence": [
         "Jó 19:26"
@@ -354,7 +354,7 @@
         "b": "Não há areia.",
         "c": "Não há nuvem."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no lugar duro onde a pena grava.",
       "learningObjective": "Lembrar o lugar da gravação.",
       "evidence": [
         "Jó 19:24"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé além da pele"
+          "text": "Vitória dos amigos"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Vitória dos amigos"
+          "text": "Fé além da pele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "A confissão sustenta a fé além da pele.",
       "feedbackWrong": {
-        "b": "Não há desistência.",
-        "c": "Não há vitória dos amigos."
+        "a": "Não há vitória dos amigos.",
+        "b": "Não há desistência."
       },
       "hint": "Pense no centro da confissão.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "Redentor"
         },
         {
           "id": "b",
-          "text": "Redentor"
+          "text": "Porque"
         },
         {
           "id": "c",
           "text": "terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque eu sei",
       "feedbackCorrect": "Porque introduz a causa.",
       "feedbackWrong": {
-        "b": "Redentor é quem vive.",
+        "a": "Redentor é quem vive.",
         "c": "Terra é onde se levantará."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Observe o gancho da frase sobre quem vive.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Jó 19:25"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o resultado: ver a Deus além do desgaste do corpo"
+          "text": "Nega que o Redentor viva"
         },
         {
           "id": "b",
-          "text": "Nega que o Redentor viva"
+          "text": "Diz que a carne impede qualquer visão"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Diz que a carne impede qualquer visão"
+          "text": "Ver a Deus além do corpo gasto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "verei a Deus com minha própria carne",
       "feedbackCorrect": "Do Redentor vivo à visão de Deus.",
       "feedbackWrong": {
-        "b": "19:25 afirma que vive.",
-        "c": "19:26 afirma a visão.",
-        "d": "A carne ainda vê."
+        "a": "19:25 afirma que vive.",
+        "b": "A carne ainda vê.",
+        "c": "19:26 afirma a visão."
       },
       "hint": "Leia o ainda assim.",
       "learningObjective": "Relacionar Redentor e visão.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela gravação."
       },
-      "hint": "Pense: rocha → Redentor → juízo.",
+      "hint": "A esperança de Jó vira alerta para os amigos.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 19:23–29"
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "Luz"
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "Deus"
         },
         {
           "id": "c",
-          "text": "livro"
+          "text": "Livro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "verei a Deus com minha própria carne",
       "feedbackCorrect": "A palavra é Deus.",
       "feedbackWrong": {
-        "b": "Espada está em 19:29.",
+        "a": "Não é \"Luz\". O versículo diz \"Deus\": verei a Deus com minha própria carne.",
         "c": "Livro está em 19:23."
       },
       "hint": "Veja o objeto de verei.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor, Redentor de Israel"
-        },
-        {
-          "id": "b",
           "text": "Lista de reis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Templo sem véu"
+        },
+        {
+          "id": "c",
+          "text": "Senhor, Redentor de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Nos dois textos, Deus é Redentor.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não há lista de reis.",
+        "b": "Não se fala de templo."
       },
       "hint": "Compare o título Redentor.",
       "learningObjective": "Relacionar Jó a Isaías.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ainda assim"
+          "text": "desgastado"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "desgastado"
+          "text": "ainda assim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda assim verei a Deus",
       "feedbackCorrect": "Ainda assim marca a perseverança da visão.",
       "feedbackWrong": {
-        "b": "Corpo é o que se desgasta.",
-        "c": "Desgastado descreve o corpo."
+        "a": "Desgastado descreve o corpo.",
+        "b": "Corpo é o que se desgasta."
       },
       "hint": "Veja a expressão de contraste.",
       "learningObjective": "Sustentar a leitura da visão.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "No fundo do poço, a fé vê além da pele: verá a Deus"
+          "text": "Não há juízo para os perseguidores"
         },
         {
           "id": "b",
@@ -760,21 +760,21 @@
         },
         {
           "id": "c",
-          "text": "Não há juízo para os perseguidores"
+          "text": "Jó nunca desejou gravar suas palavras"
         },
         {
           "id": "d",
-          "text": "Jó nunca desejou gravar suas palavras"
+          "text": "No poço, a fé vê além da pele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "verei a Deus com minha própria carne",
       "feedbackCorrect": "Redentor vivo e visão sustentam a leitura.",
       "feedbackWrong": {
+        "a": "19:29 fala de juízo.",
         "b": "19:25 diz que vive.",
-        "c": "19:29 fala de juízo.",
-        "d": "19:23–24 deseja gravação."
+        "c": "19:23–24 deseja gravação."
       },
       "hint": "Una 19:25 e 19:26.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó."
       },
-      "hint": "Siga: Jó → Paulo → Apocalipse.",
+      "hint": "Siga a confissão de vida e o eco que ela ganha depois.",
       "learningObjective": "Ver o fio do Redentor.",
       "evidence": [
         "Jó 19:25",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vive"
+          "text": "dorme"
         },
         {
           "id": "b",
-          "text": "dorme"
+          "text": "vive"
         },
         {
           "id": "c",
           "text": "foge"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Jó sabe: o Redentor vive.",
       "feedbackWrong": {
-        "b": "O texto não diz dorme.",
+        "a": "O texto não diz dorme.",
         "c": "O texto não diz foge."
       },
       "hint": "Veja o verbo da confissão.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vivo pelos séculos"
+          "text": "Templo sem altar"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Templo sem altar"
+          "text": "Vivo pelos séculos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Nos dois textos, há quem vive para sempre.",
       "feedbackWrong": {
-        "b": "Não há lista de anjos.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "b": "Não há lista de anjos."
       },
       "hint": "Compare a vida do Redentor.",
       "learningObjective": "Ligar Jó ao Apocalipse.",

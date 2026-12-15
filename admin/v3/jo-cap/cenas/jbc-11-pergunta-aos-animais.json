@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "aves do céu"
+          "text": "peixes"
         },
         {
           "id": "b",
@@ -209,7 +209,7 @@
         },
         {
           "id": "c",
-          "text": "peixes"
+          "text": "aves do céu"
         }
       ],
       "correctOptionId": "b",
@@ -217,8 +217,8 @@
       "evidenceSpan": "pergunte agora aos animais",
       "feedbackCorrect": "Primeiro os animais; depois as aves do céu.",
       "feedbackWrong": {
-        "a": "As aves vêm na segunda pergunta do versículo.",
-        "c": "Os peixes aparecem em 12:8."
+        "a": "Os peixes aparecem em 12:8.",
+        "c": "As aves vêm na segunda pergunta do versículo."
       },
       "hint": "Leia a primeira ordem do versículo.",
       "learningObjective": "Identificar o primeiro mestre da criação.",
@@ -241,19 +241,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a alma dos reis"
+          "text": "Somente as águas do mar"
         },
         {
           "id": "b",
-          "text": "A alma de todos os seres viventes"
+          "text": "A alma de todos os seres"
         },
         {
           "id": "c",
-          "text": "Apenas o destino das aves"
+          "text": "Só a alma dos reis"
         },
         {
           "id": "d",
-          "text": "Somente as águas do mar"
+          "text": "Apenas o destino das aves"
         }
       ],
       "correctOptionId": "b",
@@ -261,11 +261,11 @@
       "evidenceSpan": "a alma de todos os seres viventes",
       "feedbackCorrect": "Na mão de Deus estão a alma dos seres e o espírito da humanidade.",
       "feedbackWrong": {
-        "a": "O texto não limita aos reis.",
-        "c": "O alcance é de todos os seres.",
-        "d": "As águas entram em 12:15; aqui é a vida."
+        "a": "As águas entram em 12:15; aqui é a vida.",
+        "c": "O texto não limita aos reis.",
+        "d": "O alcance é de todos os seres."
       },
-      "hint": "Leia o que está em sua mão.",
+      "hint": "Viventes e humanidade ocupam o mesmo espaço.",
       "learningObjective": "Observar o alcance da mão de Deus.",
       "evidence": [
         "Jó 12:10"
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelos animais; as aves fecham o versículo."
       },
-      "hint": "O versículo começa com \"Mas pergunte\".",
+      "hint": "Os animais ensinam; as aves do céu completam o saber.",
       "learningObjective": "Seguir a sequência de Jó 12:7.",
       "evidence": [
         "Jó 12:7"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "Homem"
         },
         {
           "id": "b",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "amigo"
+          "text": "Amigo"
         }
       ],
       "correctOptionId": "b",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida fora de Deus"
-        },
-        {
-          "id": "b",
           "text": "Governo sobre toda vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só humanos importam"
+        },
+        {
+          "id": "c",
+          "text": "Vida fora de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Em sua mão estão a alma de todos os seres viventes",
       "feedbackCorrect": "A mão de Deus segura a vida de todos os seres.",
       "feedbackWrong": {
-        "a": "O texto põe a vida na mão de Deus.",
-        "c": "O alcance inclui todos os seres viventes."
+        "b": "O alcance inclui todos os seres viventes.",
+        "c": "O texto põe a vida na mão de Deus."
       },
       "hint": "Veja o alcance do que está na mão.",
       "learningObjective": "Ligar o versículo ao governo de Deus.",
@@ -458,11 +458,11 @@
         },
         {
           "id": "b",
-          "text": "libera"
+          "text": "devastam"
         },
         {
           "id": "c",
-          "text": "devastam"
+          "text": "libera"
         }
       ],
       "correctOptionId": "a",
@@ -470,8 +470,8 @@
       "evidenceSpan": "Ele retém as águas, e elas secam",
       "feedbackCorrect": "Quando Deus retém as águas, elas secam.",
       "feedbackWrong": {
-        "b": "\"Libera\" produz o devastar, não o secar.",
-        "c": "\"Devastam\" é o efeito de liberar."
+        "b": "\"Devastam\" é o efeito de liberar.",
+        "c": "\"Libera\" produz o devastar, não o secar."
       },
       "hint": "Procure o verbo ligado a \"secam\".",
       "learningObjective": "Reconhecer a ação que seca as águas.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A sabedoria dos idosos basta sem Deus"
+          "text": "Deus vai além do saber dos idosos"
         },
         {
           "id": "b",
-          "text": "Com Deus estão sabedoria e força, além do saber humano"
+          "text": "Os idosos substituem o conselho de Deus"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Os idosos substituem o conselho de Deus"
+          "text": "A sabedoria dos idosos basta sem Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Com Ele estão a sabedoria e a força",
       "feedbackCorrect": "Jó reconhece o saber dos idosos e, em seguida, aponta para Deus.",
       "feedbackWrong": {
-        "a": "O versículo seguinte aponta para Deus.",
+        "b": "Os idosos não substituem a Deus.",
         "c": "O texto afirma o contrário.",
-        "d": "Os idosos não substituem a Deus."
+        "d": "O versículo seguinte aponta para Deus."
       },
       "hint": "Compare 12:12 com 12:13.",
       "learningObjective": "Relacionar sabedoria humana e divina.",
@@ -591,20 +591,20 @@
         },
         {
           "id": "b",
-          "text": "secam"
+          "text": "cantam"
         },
         {
           "id": "c",
-          "text": "cantam"
+          "text": "secam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele retém as águas, e elas secam",
       "feedbackCorrect": "Reter produz secar: o governo de Deus tem efeito concreto.",
       "feedbackWrong": {
         "a": "Não crescem; secam.",
-        "c": "Não há canto neste versículo."
+        "b": "Não há canto neste versículo."
       },
       "hint": "Resultado logo depois de \"retém\".",
       "learningObjective": "Lembrar o efeito de reter as águas.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seres"
+          "text": "reconhece"
         },
         {
           "id": "b",
-          "text": "mão do Senhor"
+          "text": "seres"
         },
         {
           "id": "c",
-          "text": "reconhece"
+          "text": "mão do Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a mão do Senhor que fez isso",
       "feedbackCorrect": "A mão do Senhor é o que todos reconhecem.",
       "feedbackWrong": {
-        "a": "\"Seres\" são quem reconhece, não o que apontam.",
-        "c": "\"Reconhece\" é o verbo; o objeto é a mão do Senhor."
+        "a": "\"Reconhece\" é o verbo; o objeto é a mão do Senhor.",
+        "b": "\"Seres\" são quem reconhece, não o que apontam."
       },
       "hint": "Procure de quem é a mão.",
       "learningObjective": "Sustentar com o texto o apontar da criação.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus governa com sabedoria e força mesmo no que os sábios não explicam"
-        },
-        {
-          "id": "b",
           "text": "Só os idosos entendem tudo sem Deus"
         },
         {
+          "id": "b",
+          "text": "Jó nega qualquer governo divino"
+        },
+        {
           "id": "c",
-          "text": "A criação prova que Deus está ausente"
+          "text": "Deus governa com sabedoria e força"
         },
         {
           "id": "d",
-          "text": "Jó nega qualquer governo divino"
+          "text": "A criação prova que Deus está ausente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Com Ele estão a sabedoria e a força",
       "feedbackCorrect": "Jó vê sabedoria e força em Deus, inclusive ao derrubar e liberar águas.",
       "feedbackWrong": {
-        "b": "Depois dos idosos, ele aponta para Deus.",
-        "c": "A criação reconhece a mão do Senhor.",
-        "d": "Ele afirma o governo divino."
+        "a": "Depois dos idosos, ele aponta para Deus.",
+        "b": "Ele afirma o governo divino.",
+        "d": "A criação reconhece a mão do Senhor."
       },
       "hint": "Leia 12:13 junto com 12:14–15.",
       "learningObjective": "Escolher a leitura do governo sábio de Deus.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dúvida"
+          "text": "medo"
         },
         {
           "id": "b",
-          "text": "força"
+          "text": "dúvida"
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "força"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Com Ele estão a sabedoria e a força",
       "feedbackCorrect": "Sabedoria e força: o governo de Deus não é só saber, é poder.",
       "feedbackWrong": {
-        "a": "\"Dúvida\" não está no texto.",
-        "c": "\"Medo\" não aparece aqui."
+        "a": "\"Medo\" não aparece aqui.",
+        "b": "\"Dúvida\" não está no texto."
       },
       "hint": "O segundo dom listado com Ele.",
       "learningObjective": "Lembrar o par sabedoria e força.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria na criação"
+          "text": "Criação sem propósito"
         },
         {
           "id": "b",
-          "text": "Criação sem propósito"
+          "text": "Sabedoria na criação"
         },
         {
           "id": "c",
           "text": "Natureza sem Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a mão do Senhor que fez isso",
       "feedbackCorrect": "Os dois textos veem a criação como obra da sabedoria de Deus.",
       "feedbackWrong": {
-        "b": "Os dois afirmam propósito e obra divina.",
+        "a": "Os dois afirmam propósito e obra divina.",
         "c": "Ambos apontam para Deus."
       },
       "hint": "Compare o que ambos dizem das obras de Deus.",

@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Livrar e reservar"
+          "text": "Infamar a verdade por bem"
         },
         {
           "id": "b",
-          "text": "Poupar os anjos"
+          "text": "Livrar e reservar"
         },
         {
           "id": "c",
-          "text": "Infamar a verdade por bem"
+          "text": "Poupar os anjos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "livrar os piedosos da provação e reservar os injustos",
       "feedbackCorrect": "No meio do alerta, a conclusão é: o Senhor sabe livrar e reservar.",
       "feedbackWrong": {
-        "b": "Deus não poupou os anjos.",
-        "c": "Infamar a verdade é o dano dos falsos."
+        "a": "Infamar a verdade é o dano dos falsos.",
+        "c": "Deus não poupou os anjos."
       },
       "hint": "Veja o que o Senhor sabe fazer.",
       "learningObjective": "Ligar o contexto à conclusão.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "assim como"
-        },
-        {
-          "id": "b",
           "text": "dissimuladamente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "destrutivas"
+        },
+        {
+          "id": "c",
+          "text": "assim como"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim como entre vós haverá falsos mestres",
       "feedbackCorrect": "Assim como liga o passado dos falsos profetas ao futuro dos mestres.",
       "feedbackWrong": {
-        "b": "Dissimuladamente descreve o modo.",
-        "c": "Destrutivas descreve as heresias."
+        "a": "Dissimuladamente descreve o modo.",
+        "b": "Destrutivas descreve as heresias."
       },
       "hint": "Procure a expressão de comparação.",
       "learningObjective": "Tocar o marcador da comparação.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Juízos passados sustentam que Deus livra e reserva"
+          "text": "Noé e Ló foram destruídos com os ímpios"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "Noé e Ló foram destruídos com os ímpios"
+          "text": "Juízos passados sustentam que Deus livra e reserva"
         },
         {
           "id": "d",
           "text": "Falsos mestres nunca enfrentam condenação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor sabe livrar os piedosos da provação e reservar os injustos",
       "feedbackCorrect": "Os exemplos culminam nessa certeza dupla.",
       "feedbackWrong": {
+        "a": "Noé e Ló foram livrados.",
         "b": "Não poupou anjos nem Sodoma.",
-        "c": "Noé e Ló foram livrados.",
         "d": "A condenação não tarda no v.3."
       },
       "hint": "Una os exemplos ao v.9.",
@@ -642,11 +642,11 @@
         },
         {
           "id": "b",
-          "text": "Noé no dilúvio"
+          "text": "Anjos poupados"
         },
         {
           "id": "c",
-          "text": "Anjos poupados"
+          "text": "Noé no dilúvio"
         }
       ],
       "correctOptionId": "a",
@@ -654,8 +654,8 @@
       "evidenceSpan": "tornando-as exemplo para aqueles que venham a viver impiamente",
       "feedbackCorrect": "Pedro e Judas usam Sodoma como exemplo de juízo.",
       "feedbackWrong": {
-        "b": "Noé não é o tema de Judas 1:7.",
-        "c": "Anjos não foram poupados."
+        "b": "Anjos não foram poupados.",
+        "c": "Noé não é o tema de Judas 1:7."
       },
       "hint": "Compare Sodoma nos dois textos.",
       "learningObjective": "Ligar o exemplo de Sodoma.",
@@ -692,7 +692,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma exatamente isso."
       },
-      "hint": "Leia o que o Senhor sabe.",
+      "hint": "Note o dia em que os injustos são castigados.",
       "learningObjective": "Confirmar a leitura sustentável.",
       "evidence": [
         "2 Pedro 2:9"
@@ -713,7 +713,7 @@
       "options": [
         {
           "id": "a",
-          "text": "exemplo"
+          "text": "cidades"
         },
         {
           "id": "b",
@@ -721,16 +721,16 @@
         },
         {
           "id": "c",
-          "text": "cidades"
+          "text": "exemplo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tornando-as exemplo para aqueles que venham a viver impiamente",
       "feedbackCorrect": "Foram tornadas exemplo para quem vive impiamente.",
       "feedbackWrong": {
-        "b": "Cinzas descreve a ruína, não o papel pedagógico.",
-        "c": "Cidades é o sujeito, não o papel."
+        "a": "Cidades é o sujeito, não o papel.",
+        "b": "Cinzas descreve a ruína, não o papel pedagógico."
       },
       "hint": "Veja o que se tornaram para os ímpios.",
       "learningObjective": "Sustentar o papel de exemplo.",
@@ -753,29 +753,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Falsos virão; Deus julga ímpios e livra piedosos"
+          "text": "Não há diferença entre piedosos e injustos"
         },
         {
           "id": "b",
-          "text": "Falsos mestres são inofensivos ao caminho"
-        },
-        {
-          "id": "c",
           "text": "Deus poupa anjos e cidades ímpias"
         },
         {
+          "id": "c",
+          "text": "Falsos mestres são inofensivos ao caminho"
+        },
+        {
           "id": "d",
-          "text": "Não há diferença entre piedosos e injustos"
+          "text": "Falsos virão; Deus julga ímpios e livra piedosos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O Senhor sabe livrar os piedosos da provação e reservar os injustos",
       "feedbackCorrect": "Alerta, juízo e livramento formam a leitura do trecho.",
       "feedbackWrong": {
-        "b": "O caminho é infamado.",
-        "c": "Não poupou.",
-        "d": "O v.9 distingue."
+        "a": "O v.9 distingue.",
+        "b": "Não poupou.",
+        "c": "O caminho é infamado."
       },
       "hint": "Una o alerta ao v.9.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -845,24 +845,24 @@
       "options": [
         {
           "id": "a",
-          "text": "injustos"
-        },
-        {
-          "id": "b",
           "text": "piedosos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pregadores"
+        },
+        {
+          "id": "c",
+          "text": "injustos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "reservar os injustos para o Dia do Juízo",
       "feedbackCorrect": "Os injustos são reservados para o juízo.",
       "feedbackWrong": {
-        "b": "Piedosos são livrados.",
-        "c": "Pregador descreve Noé."
+        "a": "Piedosos são livrados.",
+        "b": "Pregador descreve Noé."
       },
       "hint": "É o oposto de quem é livrado.",
       "learningObjective": "Lembrar quem é reservado.",
@@ -893,7 +893,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus livra o justo"
+          "text": "Infamar a verdade"
         },
         {
           "id": "b",
@@ -901,16 +901,16 @@
         },
         {
           "id": "c",
-          "text": "Infamar a verdade"
+          "text": "Deus livra o justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "livrou o justo Ló",
       "feedbackCorrect": "Pedro e Gênesis mostram Deus livrando Ló.",
       "feedbackWrong": {
-        "b": "Heresias não são a ponte com Gênesis 19.",
-        "c": "Infamar a verdade é dano dos falsos."
+        "a": "Infamar a verdade é dano dos falsos.",
+        "b": "Heresias não são a ponte com Gênesis 19."
       },
       "hint": "Compare o livramento de Ló.",
       "learningObjective": "Ligar o livramento de Ló.",

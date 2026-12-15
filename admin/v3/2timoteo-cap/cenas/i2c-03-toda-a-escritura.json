@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sábio"
-        },
-        {
-          "id": "b",
           "text": "salvação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "infância"
+        },
+        {
+          "id": "c",
+          "text": "sábio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde a infância, tu conheces as sagradas letras",
       "feedbackCorrect": "O conhecimento das letras começa na infância.",
       "feedbackWrong": {
-        "a": "Sábio descreve o efeito, não o tempo.",
-        "b": "Salvação é o fim das letras, não o quando."
+        "a": "Salvação é o fim das letras, não o quando.",
+        "c": "Sábio descreve o efeito, não o tempo."
       },
       "hint": "Procure o tempo mencionado.",
       "learningObjective": "Identificar a infância como início do contato com a Escritura.",
@@ -265,7 +265,7 @@
         "c": "Isso não está no versículo.",
         "d": "O texto fala de perseguições."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "O desejo de piedade não compra isenção.",
       "learningObjective": "Registrar a expectativa de perseguição.",
       "evidence": [
         "2 Timóteo 3:12"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inventada"
-        },
-        {
-          "id": "b",
           "text": "ignorada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "inspirada"
+        },
+        {
+          "id": "c",
+          "text": "inventada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "O verbo-chave é inspirada: origem divina.",
       "feedbackWrong": {
-        "a": "O texto diz inspirada, não inventada.",
-        "b": "A Escritura é afirmada, não ignorada."
+        "a": "A Escritura é afirmada, não ignorada.",
+        "c": "O texto diz inspirada, não inventada."
       },
       "hint": "Qual palavra vem depois de \"é\"?",
       "learningObjective": "Lembrar a palavra inspirada.",
@@ -379,11 +379,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Homem sem preparo"
+          "text": "Obra sem Escritura"
         },
         {
           "id": "b",
-          "text": "Obra sem Escritura"
+          "text": "Homem sem preparo"
         },
         {
           "id": "c",
@@ -395,8 +395,8 @@
       "evidenceSpan": "completamente preparado para toda boa obra",
       "feedbackCorrect": "O fim da inspiração é o preparo para a boa obra.",
       "feedbackWrong": {
-        "a": "O texto fala de preparado.",
-        "b": "A Escritura é o meio do preparo."
+        "a": "A Escritura é o meio do preparo.",
+        "b": "O texto fala de preparado."
       },
       "hint": "Veja para que o homem fica pronto.",
       "learningObjective": "Ligar o versículo ao preparo prático.",
@@ -498,15 +498,15 @@
         },
         {
           "id": "b",
-          "text": "Serve só para debate teórico"
-        },
-        {
-          "id": "c",
           "text": "Não tem efeito na conduta"
         },
         {
+          "id": "c",
+          "text": "Serve só para debate teórico"
+        },
+        {
           "id": "d",
-          "text": "Inspirada e útil, prepara para toda boa obra"
+          "text": "Inspirada e útil para toda boa obra"
         }
       ],
       "correctOptionId": "d",
@@ -515,8 +515,8 @@
       "feedbackCorrect": "A cadeia de usos termina no preparo para a boa obra.",
       "feedbackWrong": {
         "a": "As letras levam à salvação pela fé (3:15).",
-        "b": "Há usos práticos claros.",
-        "c": "O texto aponta correção e justiça."
+        "b": "O texto aponta correção e justiça.",
+        "c": "Há usos práticos claros."
       },
       "hint": "Una inspiração, utilidade e o Para que.",
       "learningObjective": "Relacionar inspiração e preparo.",
@@ -708,7 +708,7 @@
       "options": [
         {
           "id": "a",
-          "text": "inspirada por Deus"
+          "text": "para o ensino"
         },
         {
           "id": "b",
@@ -716,16 +716,16 @@
         },
         {
           "id": "c",
-          "text": "para o ensino"
+          "text": "inspirada por Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "inspirada por Deus",
       "feedbackCorrect": "\"Inspirada por Deus\" afirma a origem divina.",
       "feedbackWrong": {
-        "b": "Isso é um dos usos, não a origem.",
-        "c": "Isso fala da utilidade, não da origem."
+        "a": "Isso fala da utilidade, não da origem.",
+        "b": "Isso é um dos usos, não a origem."
       },
       "hint": "Procure quem inspira.",
       "learningObjective": "Sustentar a leitura da inspiração com o texto.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Piedade elimina perseguição e dispensa a Escritura"
-        },
-        {
-          "id": "b",
-          "text": "A Escritura serve só em tempos fáceis"
-        },
-        {
-          "id": "c",
           "text": "Perseguição prova que a Escritura falhou"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Piedade sofre; a Escritura prepara para a boa obra"
+        },
+        {
+          "id": "c",
+          "text": "A Escritura serve só em tempos fáceis"
+        },
+        {
+          "id": "d",
+          "text": "Piedade elimina perseguição e dispensa a Escritura"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enfrentarão perseguições",
       "feedbackCorrect": "Há custo na piedade e recurso na Escritura que prepara.",
       "feedbackWrong": {
-        "a": "O texto afirma perseguição e utilidade da Escritura.",
-        "b": "A Escritura prepara para toda boa obra.",
-        "c": "O Senhor livrou Paulo; a Escritura continua útil."
+        "a": "O Senhor livrou Paulo; a Escritura continua útil.",
+        "c": "A Escritura prepara para toda boa obra.",
+        "d": "O texto afirma perseguição e utilidade da Escritura."
       },
       "hint": "Una perseguição e preparo.",
       "learningObjective": "Escolher a interpretação que o bloco sustenta.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pelas letras; depois a salvação; por fim a obra."
       },
-      "hint": "Pense: meio, fim espiritual, fruto prático.",
+      "hint": "As letras sagradas tornam alguém apto à boa obra.",
       "learningObjective": "Ver o encadeamento letras–fé–obra.",
       "evidence": [
         "2 Timóteo 3:15–17"
@@ -839,24 +839,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Escritura"
+          "text": "Tradição"
         },
         {
           "id": "b",
-          "text": "opinião"
+          "text": "Escritura"
         },
         {
           "id": "c",
-          "text": "tradição"
+          "text": "Opinião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toda a Escritura é inspirada por Deus",
       "feedbackCorrect": "O termo-chave da cena é Escritura.",
       "feedbackWrong": {
-        "b": "Não é opinião; é Escritura.",
-        "c": "O texto fala da Escritura."
+        "a": "O texto fala da Escritura.",
+        "c": "Não é Opinião; é Escritura."
       },
       "hint": "Qual substantivo Paulo usa?",
       "learningObjective": "Lembrar o termo Escritura.",

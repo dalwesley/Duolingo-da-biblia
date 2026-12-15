@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O amor"
+          "text": "O silêncio"
         },
         {
           "id": "b",
@@ -257,19 +257,19 @@
         },
         {
           "id": "d",
-          "text": "O silêncio"
+          "text": "O amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o seu estandarte sobre mim é o amor",
       "feedbackCorrect": "O estandarte sobre ela é o amor.",
       "feedbackWrong": {
+        "a": "Há estandarte nomeado: o amor.",
         "b": "O texto não fala de medo como estandarte.",
-        "c": "Não é guerra: é amor.",
-        "d": "Há estandarte nomeado: o amor."
+        "c": "Não é guerra: é amor."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o que o estandarte dele declara sobre ela.",
       "learningObjective": "Reconhecer o estandarte como amor.",
       "evidence": [
         "Cantares 2:4"
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela fala do amado; o \"vem\" fecha o convite."
       },
-      "hint": "Siga a ordem: fala, chamado, convite.",
+      "hint": "Note a fala do amado no chamado para vir.",
       "learningObjective": "Seguir a ordem literal do convite.",
       "evidence": [
         "Cantares 2:10"
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "amor"
+          "text": "medo"
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seu estandarte sobre mim é o amor",
       "feedbackCorrect": "O estandarte é o amor.",
       "feedbackWrong": {
         "a": "Não é ouro: é amor.",
-        "c": "O texto não coloca medo no estandarte."
+        "b": "O texto não coloca medo no estandarte."
       },
       "hint": "Veja a última palavra do versículo.",
       "learningObjective": "Lembrar a palavra-chave do estandarte.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "A chuva apenas começa"
+          "text": "O inverno nunca acaba"
         },
         {
           "id": "c",
-          "text": "O inverno nunca acaba"
+          "text": "A chuva apenas começa"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "o inverno já se foi",
       "feedbackCorrect": "O contexto do tempo certo aparece assim: o inverno já se foi.",
       "feedbackWrong": {
-        "b": "A chuva cessou e desapareceu.",
-        "c": "O texto diz que o inverno já se foi."
+        "b": "O texto diz que o inverno já se foi.",
+        "c": "A chuva cessou e desapareceu."
       },
       "hint": "Veja o que já se foi no versículo.",
       "learningObjective": "Ligar o contexto do chamado ao fim do inverno.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "até que"
+          "text": "do campo"
         },
         {
           "id": "b",
-          "text": "filhas de"
+          "text": "até que"
         },
         {
           "id": "c",
-          "text": "do campo"
+          "text": "filhas de"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "até que este queira",
       "feedbackCorrect": "\"Até que\" marca o limite: só quando o amor quiser.",
       "feedbackWrong": {
-        "b": "Isso nomeia as ouvintes, e não o limite do tempo.",
-        "c": "Isso fecha a imagem das gazelas, e não o limite."
+        "a": "Isso fecha a imagem das gazelas, e não o limite.",
+        "c": "Isso nomeia as ouvintes, e não o limite do tempo."
       },
       "hint": "Procure a expressão perto do fim do versículo.",
       "learningObjective": "Tocar o marcador de propósito/tempo.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele chama porque o inverno já passou"
+          "text": "Ele chama para trazer de volta a chuva"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "Ele chama para trazer de volta a chuva"
+          "text": "Ele chama porque o inverno já passou"
         },
         {
           "id": "d",
           "text": "Ele chama sem qualquer motivo no texto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pois eis que o inverno já se foi",
       "feedbackCorrect": "O \"Pois\" liga o convite ao fim do inverno.",
       "feedbackWrong": {
+        "a": "A chuva cessou; não volta pelo chamado.",
         "b": "O texto diz que o inverno já se foi.",
-        "c": "A chuva cessou; não volta pelo chamado.",
         "d": "Há motivo explícito: a mudança de estação."
       },
       "hint": "Leia o \"Pois\" que abre o versículo 11.",
@@ -592,22 +592,22 @@
         },
         {
           "id": "b",
-          "text": "Se"
+          "text": "Pois"
         },
         {
           "id": "c",
-          "text": "Pois"
+          "text": "Se"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pois eis que o inverno já se foi",
       "feedbackCorrect": "\"Pois\" liga o convite à razão: o inverno passou.",
       "feedbackWrong": {
         "a": "O versículo não abre com contraste \"Mas\".",
-        "b": "Não é condição \"Se\": é razão \"Pois\"."
+        "c": "Não é condição \"Se\": é razão \"Pois\"."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "Note a palavra que explica o inverno passado.",
       "learningObjective": "Lembrar o marcador de causa do chamado.",
       "evidence": [
         "Cantares 2:11"
@@ -636,11 +636,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo tempo é igual sempre"
+          "text": "O tempo não importa ao amor"
         },
         {
           "id": "b",
-          "text": "O tempo não importa ao amor"
+          "text": "Todo tempo é igual sempre"
         },
         {
           "id": "c",
@@ -652,8 +652,8 @@
       "evidenceSpan": "o inverno já se foi",
       "feedbackCorrect": "Os dois textos afirmam estações e tempo próprio.",
       "feedbackWrong": {
-        "a": "Ambos mostram diferença de tempos e estações.",
-        "b": "O Cântico liga o chamado à mudança de estação."
+        "a": "O Cântico liga o chamado à mudança de estação.",
+        "b": "Ambos mostram diferença de tempos e estações."
       },
       "hint": "Compare a mudança de estação com o tempo designado.",
       "learningObjective": "Ligar o fim do inverno ao tempo para cada propósito.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O amor deve ser acordado à força em qualquer estação"
+          "text": "O amado chama sem palavras e sem convite"
         },
         {
           "id": "b",
-          "text": "O amado chama sem palavras e sem convite"
+          "text": "O amor deve ser acordado à força em qualquer estação"
         },
         {
           "id": "c",
@@ -772,8 +772,8 @@
       "evidenceSpan": "o inverno já se foi",
       "feedbackCorrect": "A conjura protege o tempo; o chamado vem quando o inverno passa.",
       "feedbackWrong": {
-        "a": "2:7 proíbe despertar antes da hora.",
-        "b": "2:10 traz palavras claras de convite.",
+        "a": "2:10 traz palavras claras de convite.",
+        "b": "2:7 proíbe despertar antes da hora.",
         "c": "2:11–12 mostram o inverno passado e a terra em flor."
       },
       "hint": "Una a conjura de 2:7 com o \"Pois\" de 2:11.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pela conjura; o convite vem depois da mudança de estação."
       },
-      "hint": "Siga proteção do tempo → estação → convite.",
+      "hint": "Note o inverno e a voz dentro do mesmo chamado.",
       "learningObjective": "Ver o encadeamento do tempo certo ao chamado.",
       "evidence": [
         "Cantares 2:7",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inverno"
-        },
-        {
-          "id": "b",
           "text": "verão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "outono"
+        },
+        {
+          "id": "c",
+          "text": "inverno"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o inverno já se foi",
       "feedbackCorrect": "O termo é \"inverno\": a estação que já se foi.",
       "feedbackWrong": {
-        "b": "O texto não nomeia o verão aqui.",
-        "c": "O texto nomeia o inverno."
+        "a": "O texto não nomeia o verão aqui.",
+        "b": "O texto nomeia o inverno."
       },
       "hint": "Veja o sujeito de \"já se foi\".",
       "learningObjective": "Lembrar o termo que carrega a mudança de tempo.",
@@ -891,23 +891,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O silêncio que fecha a porta"
+          "text": "A voz que chama para fora"
         },
         {
           "id": "b",
-          "text": "A voz que chama para fora"
+          "text": "O silêncio que fecha a porta"
         },
         {
           "id": "c",
           "text": "A ordem de nunca se levantar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Levanta-te, querida minha, formosa minha, e vem",
       "feedbackCorrect": "Nos dois textos há uma voz que chama ao encontro.",
       "feedbackWrong": {
-        "a": "Os textos apontam chamado, não silêncio final.",
+        "b": "Os textos apontam chamado, não silêncio final.",
         "c": "O Cântico manda levantar-se e vir."
       },
       "hint": "Compare o convite falado nos dois textos.",

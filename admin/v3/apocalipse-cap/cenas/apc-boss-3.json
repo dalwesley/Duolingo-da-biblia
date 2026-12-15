@@ -217,23 +217,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nosso Senhor"
+          "text": "sétimo anjo"
         },
         {
           "id": "b",
-          "text": "sétimo anjo"
+          "text": "nosso Senhor"
         },
         {
           "id": "c",
           "text": "grandes vozes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de nosso Senhor e de seu Cristo",
       "feedbackCorrect": "O reino passou a ser de nosso Senhor e do seu Cristo.",
       "feedbackWrong": {
-        "b": "O sétimo anjo toca a trombeta; o reino é do Senhor.",
+        "a": "O sétimo anjo toca a trombeta; o reino é do Senhor.",
         "c": "As vozes anunciam; o reino é do Senhor."
       },
       "hint": "Procure de quem é o reino.",
@@ -257,19 +257,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelo sangue do Cordeiro e pela palavra do testemunho"
+          "text": "Pelo sangue e pelo testemunho"
         },
         {
           "id": "b",
-          "text": "Pela marca da besta na mão"
-        },
-        {
-          "id": "c",
           "text": "Pelo poder do dragão"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Pelo silêncio sem testemunho"
+        },
+        {
+          "id": "d",
+          "text": "Pela marca da besta na mão"
         }
       ],
       "correctOptionId": "a",
@@ -277,9 +277,9 @@
       "evidenceSpan": "pelo sangue do Cordeiro e pela palavra do testemunho que deram",
       "feedbackCorrect": "A vitória vem pelo sangue e pelo testemunho.",
       "feedbackWrong": {
-        "b": "A marca pertence à besta.",
-        "c": "O dragão é o vencido.",
-        "d": "Há palavra do testemunho."
+        "b": "O dragão é o vencido.",
+        "c": "Há palavra do testemunho.",
+        "d": "A marca pertence à besta."
       },
       "hint": "Leia o meio da vitória.",
       "learningObjective": "Observar como venceram.",
@@ -399,11 +399,11 @@
         },
         {
           "id": "b",
-          "text": "Vitória pela marca da besta"
+          "text": "Vitória sem testemunho"
         },
         {
           "id": "c",
-          "text": "Vitória sem testemunho"
+          "text": "Vitória pela marca da besta"
         }
       ],
       "correctOptionId": "a",
@@ -411,8 +411,8 @@
       "evidenceSpan": "sangue do Cordeiro",
       "feedbackCorrect": "A vitória está ligada ao sangue do Cordeiro.",
       "feedbackWrong": {
-        "b": "A marca é da besta.",
-        "c": "Há palavra do testemunho."
+        "b": "Há palavra do testemunho.",
+        "c": "A marca é da besta."
       },
       "hint": "Leia o meio da vitória.",
       "learningObjective": "Ligar 12:11 à vitória do Cordeiro.",
@@ -439,11 +439,11 @@
         },
         {
           "id": "b",
-          "text": "sete cabeças"
+          "text": "dez chifres"
         },
         {
           "id": "c",
-          "text": "dez chifres"
+          "text": "sete cabeças"
         }
       ],
       "correctOptionId": "a",
@@ -451,8 +451,8 @@
       "evidenceSpan": "emergir do mar uma besta",
       "feedbackCorrect": "A besta emerge do mar.",
       "feedbackWrong": {
-        "b": "Cabeças descrevem a besta; a origem é o mar.",
-        "c": "Chifres descrevem a besta; a origem é o mar."
+        "b": "Chifres descrevem a besta; a origem é o mar.",
+        "c": "Cabeças descrevem a besta; a origem é o mar."
       },
       "hint": "Procure de onde ela emerge.",
       "learningObjective": "Identificar a origem da besta.",
@@ -594,29 +594,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelo Cordeiro e pelo testemunho deles"
+          "text": "A marca da besta na testa"
         },
         {
           "id": "b",
-          "text": "Só o silêncio sem sangue"
+          "text": "Pelo Cordeiro e pelo testemunho"
         },
         {
           "id": "c",
-          "text": "Só o poder do dragão"
+          "text": "Só o silêncio sem sangue"
         },
         {
           "id": "d",
-          "text": "A marca da besta na testa"
+          "text": "Só o poder do dragão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pelo sangue do Cordeiro e pela palavra do testemunho que deram",
       "feedbackCorrect": "Os dois meios aparecem juntos: sangue e testemunho.",
       "feedbackWrong": {
-        "b": "Há sangue e testemunho.",
-        "c": "O dragão é vencido.",
-        "d": "A marca é da besta."
+        "a": "A marca é da besta.",
+        "c": "Há sangue e testemunho.",
+        "d": "O dragão é vencido."
       },
       "hint": "Una os dois meios no versículo.",
       "learningObjective": "Relacionar os meios da vitória.",
@@ -662,7 +662,7 @@
       "feedbackWrong": {
         "default": "Comece pelo livrinho."
       },
-      "hint": "O livrinho vem antes da guerra no céu.",
+      "hint": "O livrinho anuncia o reino do Senhor e a vitória do Cordeiro no céu.",
       "learningObjective": "Ordenar os movimentos do bloco.",
       "evidence": [
         "Apocalipse 10:2"
@@ -684,26 +684,26 @@
       "options": [
         {
           "id": "a",
-          "text": "autoridade"
+          "text": "folha"
         },
         {
           "id": "b",
-          "text": "harpa"
+          "text": "autoridade"
         },
         {
           "id": "c",
-          "text": "folha"
+          "text": "harpa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sua autoridade",
       "feedbackCorrect": "Ele deu a sua autoridade.",
       "feedbackWrong": {
-        "b": "Harpa não aparece aqui.",
-        "c": "Folha não aparece aqui."
+        "a": "Folha não aparece aqui.",
+        "c": "Harpa não aparece aqui."
       },
-      "hint": "Veja o que o dragão deu.",
+      "hint": "A fera ouve a pergunta de quem consegue lutar com ela.",
       "learningObjective": "Lembrar a palavra da concessão.",
       "evidence": [
         "Apocalipse 13:4"
@@ -732,24 +732,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cordeiro digno pelo sangue"
+          "text": "O livrinho fechado"
         },
         {
           "id": "b",
-          "text": "A besta do mar"
+          "text": "Cordeiro digno pelo sangue"
         },
         {
           "id": "c",
-          "text": "O livrinho fechado"
+          "text": "A besta do mar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sangue do Cordeiro",
       "feedbackCorrect": "Os dois textos ligam o Cordeiro ao sangue.",
       "feedbackWrong": {
-        "b": "A besta está em 13; a ponte é o sangue.",
-        "c": "O livrinho está aberto em 10."
+        "a": "O livrinho está aberto em 10.",
+        "c": "A besta está em 13; a ponte é o sangue."
       },
       "hint": "Compare o sangue do Cordeiro.",
       "learningObjective": "Ligar 12:11 a 5:9.",
@@ -772,24 +772,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pelo"
-        },
-        {
-          "id": "b",
           "text": "amaram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "morte"
+        },
+        {
+          "id": "c",
+          "text": "pelo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pelo sangue do Cordeiro",
       "feedbackCorrect": "Pelo introduz o meio da vitória.",
       "feedbackWrong": {
-        "b": "Amaram aparece depois.",
-        "c": "Morte aparece no fim."
+        "a": "Amaram aparece depois.",
+        "b": "Morte aparece no fim."
       },
       "hint": "Procure a preposição antes de sangue.",
       "learningObjective": "Reconhecer o marcador do meio.",
@@ -891,24 +891,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fé em Jesus"
-        },
-        {
-          "id": "b",
           "text": "Aqui está"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dos santos"
+        },
+        {
+          "id": "c",
+          "text": "fé em Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mantêm a fé em Jesus",
       "feedbackCorrect": "A perseverança inclui a fé em Jesus.",
       "feedbackWrong": {
-        "b": "Aqui está introduz.",
-        "c": "Dos santos nomeia o grupo."
+        "a": "Aqui está introduz.",
+        "b": "Dos santos nomeia o grupo."
       },
       "hint": "Procure o fim da definição.",
       "learningObjective": "Tocar o trecho da fé.",
@@ -931,7 +931,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A besta recebe poder emprestado do dragão"
+          "text": "A besta recebe o poder do dragão"
         },
         {
           "id": "b",
@@ -939,11 +939,11 @@
         },
         {
           "id": "c",
-          "text": "O dragão tira o trono na hora"
+          "text": "O livrinho concede o trono"
         },
         {
           "id": "d",
-          "text": "O livrinho concede o trono"
+          "text": "O dragão tira o trono na hora"
         }
       ],
       "correctOptionId": "a",
@@ -952,8 +952,8 @@
       "feedbackCorrect": "Concedeu mostra poder emprestado.",
       "feedbackWrong": {
         "b": "Há concessão do dragão.",
-        "c": "Ele concede, não tira aqui.",
-        "d": "O livrinho está em outra cena."
+        "c": "O livrinho está em outra cena.",
+        "d": "Ele concede, não tira aqui."
       },
       "hint": "Veja o verbo concedeu.",
       "learningObjective": "Escolher a leitura sustentável do poder.",
@@ -999,7 +999,7 @@
       "feedbackWrong": {
         "default": "Comece pela vitória do Cordeiro."
       },
-      "hint": "A vitória no céu vem antes da perseverança de 14.",
+      "hint": "O Cordeiro vence, a besta recebe poder limitado e os santos perseveram.",
       "learningObjective": "Encadear vitória, besta e fé.",
       "evidence": [
         "Apocalipse 12:11"
@@ -1021,23 +1021,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cordeiro"
+          "text": "Dragão"
         },
         {
           "id": "b",
-          "text": "dragão"
+          "text": "Cordeiro"
         },
         {
           "id": "c",
-          "text": "leopardo"
+          "text": "Leopardo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sangue do Cordeiro",
       "feedbackCorrect": "O sangue é do Cordeiro.",
       "feedbackWrong": {
-        "b": "O dragão é vencido.",
+        "a": "O dragão é vencido.",
         "c": "Leopardo descreve a besta."
       },
       "hint": "Veja de quem é o sangue.",
@@ -1109,23 +1109,23 @@
       "options": [
         {
           "id": "a",
-          "text": "não estão escritos"
+          "text": "sobre a terra"
         },
         {
           "id": "b",
-          "text": "sobre a terra"
+          "text": "não estão escritos"
         },
         {
           "id": "c",
           "text": "fundação do mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cujos nomes não estão escritos no Livro da Vida do Cordeiro",
       "feedbackCorrect": "A restrição está em não estão escritos.",
       "feedbackWrong": {
-        "b": "Sobre a terra localiza.",
+        "a": "Sobre a terra localiza.",
         "c": "Fundação fala do Cordeiro."
       },
       "hint": "Procure a negação dos nomes.",
@@ -1172,7 +1172,7 @@
       "feedbackWrong": {
         "default": "Comece pela vitória do Cordeiro."
       },
-      "hint": "A vitória precede a perseverança anunciada.",
+      "hint": "A besta tem poder limitado; os santos perseveram e o Cordeiro vence.",
       "learningObjective": "Encadear de novo o arco do bloco.",
       "evidence": [
         "Apocalipse 14:6"

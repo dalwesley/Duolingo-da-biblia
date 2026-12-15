@@ -1,0 +1,713 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 20:1–10",
+    "passages": [
+      {
+        "ref": "2 Samuel 20:1–10"
+      }
+    ],
+    "context": "Depois da revolta de Absalão, Israel segue dividido. Davi tinha dado a Amasa o comando do exército. Um benjamita convoca o povo a deixar o rei.",
+    "keyword": "espada",
+    "keywordGloss": "No texto, a espada sai da bainha de Joabe e fere Amasa debaixo de uma saudação.",
+    "focusQuestion": "Quando alguém usa um gesto de paz para ferir, como você cuida da unidade que lhe foi confiada?",
+    "reflectionPrompts": [
+      "Trombeta de Seba",
+      "Prazo de Amasa",
+      "Beijo e espada"
+    ],
+    "facts": [
+      {
+        "text": "Seba, filho de Bicri, tocou a trombeta e proclamou ruptura com Davi.",
+        "evidenceRef": "2 Samuel 20:1",
+        "evidenceSpan": "que tocou a trombeta"
+      },
+      {
+        "text": "Os homens de Israel seguiram Seba, porém os de Judá ficaram com o rei.",
+        "evidenceRef": "2 Samuel 20:2",
+        "evidenceSpan": "porém os homens de Judá se apegaram ao seu rei"
+      },
+      {
+        "text": "Davi pôs as dez concubinas em custódia e não coabitou com elas.",
+        "evidenceRef": "2 Samuel 20:3",
+        "evidenceSpan": "não coabitou com elas"
+      },
+      {
+        "text": "Davi mandou Amasa convocar os homens de Judá dentro de três dias.",
+        "evidenceRef": "2 Samuel 20:4",
+        "evidenceSpan": "dentro de três dias"
+      },
+      {
+        "text": "Amasa se demorou além do tempo que lhe fora determinado.",
+        "evidenceRef": "2 Samuel 20:5",
+        "evidenceSpan": "se demorou mais do que o tempo"
+      },
+      {
+        "text": "Joabe feriu Amasa no abdômen, e Amasa morreu.",
+        "evidenceRef": "2 Samuel 20:10",
+        "evidenceSpan": "o feriu com ela no abdômen"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Belial",
+        "gloss": "Homem que rompe com o rei e chama Israel para as tendas."
+      },
+      {
+        "term": "espada",
+        "gloss": "Arma que sai da bainha e fere Amasa enquanto Joabe o saúda."
+      },
+      {
+        "term": "apegaram",
+        "gloss": "O que os homens de Judá fazem com Davi, em contraste com Israel."
+      }
+    ],
+    "structure": [
+      {
+        "label": "Seba rompe Israel contra o rei",
+        "evidenceRef": "2 Samuel 20:1–2"
+      },
+      {
+        "label": "Amasa passa do prazo marcado",
+        "evidenceRef": "2 Samuel 20:4–5"
+      },
+      {
+        "label": "Davi manda sair atrás de Seba",
+        "evidenceRef": "2 Samuel 20:6–7"
+      },
+      {
+        "label": "A saudação vira golpe mortal",
+        "evidenceRef": "2 Samuel 20:9–10"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "contraste",
+        "text": "Israel se desvia de Davi, porém Judá se apega ao rei.",
+        "marker": "porém",
+        "evidenceRef": "2 Samuel 20:2"
+      },
+      {
+        "kind": "causa",
+        "text": "Davi manda perseguir Seba porque ele faria mais mal do que Absalão.",
+        "marker": "Por isso",
+        "evidenceRef": "2 Samuel 20:6"
+      },
+      {
+        "kind": "resultado",
+        "text": "Joabe fere Amasa no abdômen, e Amasa morre.",
+        "marker": "morreu",
+        "evidenceRef": "2 Samuel 20:10"
+      }
+    ],
+    "crossRefs": [
+      {
+        "ref": "2 Samuel 3:27",
+        "bridge": "Outro golpe no abdômen"
+      },
+      {
+        "ref": "2 Samuel 19:13",
+        "bridge": "Amasa no lugar de Joabe"
+      },
+      {
+        "ref": "Provérbios 26:24",
+        "bridge": "Lábios que encobrem engano"
+      }
+    ],
+    "misreadings": [
+      {
+        "text": "O beijo de Joabe é paz, e Amasa sai vivo.",
+        "why": "A espada fere o abdômen, e o texto diz que ele morreu."
+      },
+      {
+        "text": "Israel ouviu Seba, mas não chegou a segui-lo.",
+        "why": "Todos os homens de Israel se desviaram de Davi e seguiram Seba."
+      },
+      {
+        "text": "Amasa cumpriu o prazo de três dias.",
+        "why": "Ele se demorou mais do que o tempo determinado."
+      }
+    ],
+    "centralInsight": "Nova divisão nasce depressa: a espada de Joabe outra vez decide à força.",
+    "anchorQuestion": "Quem feriu Amasa no abdômen junto à pedra de Gibeão?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "Em 2 Samuel 20:2, os homens de Judá deixaram Davi e seguiram Seba.",
+      "verseRef": "2 Samuel 20:2",
+      "correctOptionId": "false",
+      "evidenceSpan": "porém os homens de Judá se apegaram ao seu rei",
+      "feedbackCorrect": "Judá ficou com o rei. Quem seguiu Seba foram os homens de Israel.",
+      "feedbackWrong": {
+        "true": "O texto separa os grupos: Israel segue Seba, e Judá se apega a Davi."
+      },
+      "hint": "Compare quem se desvia do rei e quem permanece ao lado dele.",
+      "learningObjective": "Observar que Israel segue Seba e Judá fica com Davi.",
+      "evidence": [
+        "2 Samuel 20:2"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 20:1, toque quem tocou a trombeta contra Davi.",
+      "verseRef": "2 Samuel 20:1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jessé"
+        },
+        {
+          "id": "b",
+          "text": "Seba"
+        },
+        {
+          "id": "c",
+          "text": "Benjamim"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "chamado Seba",
+      "feedbackCorrect": "Seba é o homem de Belial que toca a trombeta e convoca Israel.",
+      "feedbackWrong": {
+        "a": "Jessé é o pai de Davi, citado no grito, não quem toca a trombeta.",
+        "c": "Benjamim é a tribo dele. O nome de quem toca é outro."
+      },
+      "hint": "Procure quem é chamado de homem de Belial no começo.",
+      "learningObjective": "Identificar Seba como quem convoca a ruptura.",
+      "evidence": [
+        "2 Samuel 20:1"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "Segundo 2 Samuel 20:4, que prazo Davi deu a Amasa para convocar Judá?",
+      "verseRef": "2 Samuel 20:4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prazo de sete anos"
+        },
+        {
+          "id": "b",
+          "text": "Prazo de três dias"
+        },
+        {
+          "id": "c",
+          "text": "Prazo de um mês"
+        },
+        {
+          "id": "d",
+          "text": "Prazo de quarenta dias"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "dentro de três dias",
+      "feedbackCorrect": "O rei marca três dias para Amasa reunir os homens de Judá.",
+      "feedbackWrong": {
+        "a": "O prazo não é de anos. O rei fala em dias.",
+        "c": "O texto não fala em mês. O limite é contado em dias.",
+        "d": "Quarenta dias não aparece. O rei pede três dias."
+      },
+      "hint": "Leia o número de dias que o rei marca para a reunião.",
+      "learningObjective": "Observar o prazo de três dias dado a Amasa.",
+      "evidence": [
+        "2 Samuel 20:4"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte 2 Samuel 20:10 na ordem do texto.",
+      "verseRef": "2 Samuel 20:10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amasa não se desviou da espada"
+        },
+        {
+          "id": "b",
+          "text": "este o feriu com ela no abdômen"
+        },
+        {
+          "id": "c",
+          "text": "não o feriu uma segunda vez, e ele morreu"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "Amasa não se desviou da espada",
+      "feedbackCorrect": "O versículo vai do descuido ao golpe e, em seguida, à morte.",
+      "feedbackWrong": {
+        "default": "Releia do descuido para o que a mão faz e para o fim do homem."
+      },
+      "hint": "Siga o descuido que produz um ato e um fim na mesma cadeia.",
+      "learningObjective": "Reconhecer a sequência do golpe em 2 Samuel 20:10.",
+      "evidence": [
+        "2 Samuel 20:10"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 20:1, o que Seba tocou para chamar Israel?",
+      "verseRef": "2 Samuel 20:1",
+      "options": [
+        {
+          "id": "a",
+          "text": "harpa"
+        },
+        {
+          "id": "b",
+          "text": "trombeta"
+        },
+        {
+          "id": "c",
+          "text": "sino"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "que tocou a trombeta",
+      "feedbackCorrect": "Seba toca a trombeta e, com ela, proclama a ruptura.",
+      "feedbackWrong": {
+        "a": "O texto não fala de harpa. O som que convoca é outro.",
+        "c": "Não é um sino. O instrumento do chamado é outro."
+      },
+      "hint": "Leia o instrumento que soa antes da proclamação.",
+      "learningObjective": "Lembrar o instrumento com que Seba convoca Israel.",
+      "evidence": [
+        "2 Samuel 20:1"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "Diante disso, o que 2 Samuel 20:10 mostra?",
+      "verseRef": "2 Samuel 20:10",
+      "passageA": {
+        "ref": "2 Samuel 20:10"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Amasa havia recebido o comando do exército que antes era de outro homem."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Amasa assume o comando sem luta"
+        },
+        {
+          "id": "b",
+          "text": "O beijo esconde um golpe mortal"
+        },
+        {
+          "id": "c",
+          "text": "Os dois generais selam a paz"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "e ele morreu",
+      "feedbackCorrect": "A saudação não entrega o comando. A espada fere, e Amasa morre.",
+      "feedbackWrong": {
+        "a": "O comando já tinha sido dado antes. Aqui Amasa é ferido e morre.",
+        "c": "Não há acordo. O encontro termina com a morte de Amasa."
+      },
+      "hint": "Compare a saudação com o que a mão segura.",
+      "learningObjective": "Ligar o encontro de Joabe e Amasa ao golpe que mata.",
+      "evidence": [
+        "2 Samuel 20:10"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "Em 2 Samuel 20:6, Davi manda perseguir Seba porque espera dele mais mal do que de Absalão.",
+      "verseRef": "2 Samuel 20:6",
+      "correctOptionId": "true",
+      "evidenceSpan": "nos fará mais mal agora do que Absalão",
+      "feedbackCorrect": "Davi compara Seba a Absalão e, por isso, manda persegui-lo já.",
+      "feedbackWrong": {
+        "false": "A frase compara o mal de Seba ao de Absalão e daí sai a ordem."
+      },
+      "hint": "Note a frase que compara Seba a Absalão e o que ela provoca.",
+      "learningObjective": "Compreender por que Davi manda perseguir Seba.",
+      "evidence": [
+        "2 Samuel 20:6"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 20:2, toque a palavra que marca o contraste entre Israel e Judá.",
+      "verseRef": "2 Samuel 20:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Então"
+        },
+        {
+          "id": "b",
+          "text": "porém"
+        },
+        {
+          "id": "c",
+          "text": "até"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "porém os homens de Judá",
+      "feedbackCorrect": "Porém vira o relato: Israel segue Seba, e Judá fica com o rei.",
+      "feedbackWrong": {
+        "a": "Então só abre a cena. O contraste entre os grupos vem depois.",
+        "c": "Até indica o caminho até Jerusalém, não a diferença dos grupos."
+      },
+      "hint": "Compare o que Israel faz com o que Judá faz no meio do versículo.",
+      "learningObjective": "Reconhecer o marcador de contraste entre Israel e Judá.",
+      "evidence": [
+        "2 Samuel 20:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "Como 2 Samuel 20:2 relaciona Israel e Judá diante de Seba?",
+      "verseRef": "2 Samuel 20:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Israel e Judá deixam o rei juntos"
+        },
+        {
+          "id": "b",
+          "text": "Israel com Seba e Judá com o rei"
+        },
+        {
+          "id": "c",
+          "text": "Judá com Seba e Israel com o rei"
+        },
+        {
+          "id": "d",
+          "text": "Os dois grupos ignoram a trombeta"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "seguiram Seba, filho de Bicri; porém os homens de Judá se apegaram ao seu rei",
+      "feedbackCorrect": "Israel segue Seba. Judá permanece com Davi e o conduz a Jerusalém.",
+      "feedbackWrong": {
+        "a": "Os grupos não andam juntos. O texto os separa.",
+        "c": "É o inverso: Israel vai com Seba, e Judá fica com Davi.",
+        "d": "A trombeta é ouvida. Israel a segue, e Judá não."
+      },
+      "hint": "Compare o caminho de Israel com o caminho de Judá.",
+      "learningObjective": "Relacionar a resposta de Israel e a de Judá ao chamado de Seba.",
+      "evidence": [
+        "2 Samuel 20:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como avança a cena de Seba em 2 Samuel 20?",
+      "verseRef": "2 Samuel 20:10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seba rompe Israel contra o rei"
+        },
+        {
+          "id": "b",
+          "text": "Amasa passa do prazo marcado"
+        },
+        {
+          "id": "c",
+          "text": "A saudação vira golpe mortal"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "e ele morreu",
+      "feedbackCorrect": "Primeiro a ruptura, depois o prazo perdido, e então a força decide.",
+      "feedbackWrong": {
+        "default": "A ruptura pede a reunião. Quando ela falha, a violência ocupa o lugar."
+      },
+      "hint": "Repare que a pressa de um lado encontra uma falha e a força ocupa o vão.",
+      "learningObjective": "Compreender o movimento da ruptura ao golpe de Joabe.",
+      "evidence": [
+        "2 Samuel 20:10"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 20:5, o que Amasa fez em relação ao tempo que lhe fora marcado?",
+      "verseRef": "2 Samuel 20:5",
+      "options": [
+        {
+          "id": "a",
+          "text": "adiantou"
+        },
+        {
+          "id": "b",
+          "text": "demorou"
+        },
+        {
+          "id": "c",
+          "text": "apressou"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "se demorou mais do que o tempo",
+      "feedbackCorrect": "Amasa não chega no prazo. Ele se demora além do tempo marcado.",
+      "feedbackWrong": {
+        "a": "Não houve adiantamento. O texto mostra atraso em relação ao prazo.",
+        "c": "A pressa seria o contrário. O verbo do versículo é de atraso."
+      },
+      "hint": "Olhe o verbo que fica antes de mais.",
+      "learningObjective": "Compreender que o atraso de Amasa muda o rumo da perseguição.",
+      "evidence": [
+        "2 Samuel 20:5"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 20:10 a 2 Samuel 3:27?",
+      "verseRef": "2 Samuel 20:10",
+      "passageA": {
+        "ref": "2 Samuel 20:10"
+      },
+      "passageB": {
+        "ref": "2 Samuel 3:27"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Fala secreta sem morte"
+        },
+        {
+          "id": "b",
+          "text": "Golpe no abdômen repetido"
+        },
+        {
+          "id": "c",
+          "text": "Abner perdoado em Hebrom"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "o feriu com ela no abdômen",
+      "feedbackCorrect": "Nos dois relatos, Joabe fere no abdômen alguém que se aproxima dele.",
+      "feedbackWrong": {
+        "a": "A conversa não fica sem morte. Os dois homens morrem feridos.",
+        "c": "Abner não é perdoado em Hebrom. Ele morre ali, ferido por Joabe."
+      },
+      "hint": "Compare a forma da morte de Amasa com a de Abner.",
+      "learningObjective": "Relacionar a morte de Amasa à de Abner, ambas por Joabe.",
+      "evidence": [
+        "2 Samuel 20:10",
+        "2 Samuel 3:27"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "Em 2 Samuel 20:9–10, o beijo de Joabe mostra que ele poupou Amasa.",
+      "verseRef": "2 Samuel 20:9–10",
+      "correctOptionId": "false",
+      "evidenceSpan": "e ele morreu",
+      "feedbackCorrect": "O beijo aproxima Amasa da espada. Ele é ferido e morre.",
+      "feedbackWrong": {
+        "true": "A saudação não poupa. A espada fere o abdômen, e Amasa morre."
+      },
+      "hint": "Veja se o gesto de saudação termina em vida.",
+      "learningObjective": "Recusar a leitura de que o beijo de Joabe foi perdão.",
+      "evidence": [
+        "2 Samuel 20:9–10"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 20:10, toque o lugar do corpo em que Joabe feriu Amasa.",
+      "verseRef": "2 Samuel 20:10",
+      "options": [
+        {
+          "id": "a",
+          "text": "chão"
+        },
+        {
+          "id": "b",
+          "text": "abdômen"
+        },
+        {
+          "id": "c",
+          "text": "mão"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "o feriu com ela no abdômen",
+      "feedbackCorrect": "O golpe entra no abdômen. O chão recebe o que cai, e a mão segura a arma.",
+      "feedbackWrong": {
+        "a": "O chão é onde caem as entranhas, não o ponto do golpe.",
+        "c": "A mão segura a espada. O lugar ferido é outro."
+      },
+      "hint": "Olhe o verbo ferir e o ponto do corpo que vem junto dele.",
+      "learningObjective": "Sustentar no texto onde o golpe de Joabe atingiu Amasa.",
+      "evidence": [
+        "2 Samuel 20:10"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "Que leitura 2 Samuel 20:9–10 sustenta sobre o beijo de Joabe?",
+      "verseRef": "2 Samuel 20:9–10",
+      "options": [
+        {
+          "id": "a",
+          "text": "O beijo sela paz entre os dois"
+        },
+        {
+          "id": "b",
+          "text": "O beijo encobre a morte"
+        },
+        {
+          "id": "c",
+          "text": "Amasa foge e Joabe o perdoa"
+        },
+        {
+          "id": "d",
+          "text": "O beijo cumpre o prazo de Judá"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "e ele morreu",
+      "feedbackCorrect": "A mão saúda e fere. Amasa não se desvia da espada e morre.",
+      "feedbackWrong": {
+        "a": "Não há paz. O encontro acaba com a morte de Amasa.",
+        "c": "Amasa não foge. Ele morre no lugar, ferido uma vez.",
+        "d": "O prazo de Judá já tinha falhado. O beijo não o cumpre."
+      },
+      "hint": "Compare o gesto de saudação com o que acontece ao corpo.",
+      "learningObjective": "Interpretar o beijo de Joabe como gesto que esconde a espada.",
+      "evidence": [
+        "2 Samuel 20:9–10"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Coloque estes fatos na ordem em que aconteceram.",
+      "verseRef": "2 Samuel 20:10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Joabe fere Abner no abdômen"
+        },
+        {
+          "id": "b",
+          "text": "Davi entrega o exército a Amasa"
+        },
+        {
+          "id": "c",
+          "text": "Joabe mata Amasa sob um beijo"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "e ele morreu",
+      "feedbackCorrect": "O golpe em Abner vem antes. Depois Amasa recebe o comando e morre.",
+      "feedbackWrong": {
+        "default": "O padrão antigo de Joabe vem primeiro. A morte de Amasa é o último elo."
+      },
+      "hint": "Siga o que se repete quando alguém perde o comando e age de perto.",
+      "learningObjective": "Ver o golpe em Amasa como repetição do modo de Joabe agir.",
+      "evidence": [
+        "2 Samuel 20:10",
+        "2 Samuel 3:27",
+        "2 Samuel 19:13"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 20:10, o que Amasa não desviou na mão de Joabe?",
+      "verseRef": "2 Samuel 20:10",
+      "options": [
+        {
+          "id": "a",
+          "text": "carta"
+        },
+        {
+          "id": "b",
+          "text": "espada"
+        },
+        {
+          "id": "c",
+          "text": "taça"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "da espada que estava na mão",
+      "feedbackCorrect": "Amasa não se desvia da espada que está na mão de Joabe.",
+      "feedbackWrong": {
+        "a": "Não há carta na mão. O que Amasa não desvia é a arma.",
+        "c": "Não é uma taça. O objeto na mão é a arma do golpe."
+      },
+      "hint": "Lembre o objeto nomeado na mão que fere.",
+      "learningObjective": "Lembrar a arma que o beijo de Joabe esconde.",
+      "evidence": [
+        "2 Samuel 20:10"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 20:9 a Provérbios 26:24?",
+      "verseRef": "2 Samuel 20:9",
+      "passageA": {
+        "ref": "2 Samuel 20:9"
+      },
+      "passageB": {
+        "ref": "Provérbios 26:24"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Ódio que se declara logo"
+        },
+        {
+          "id": "b",
+          "text": "Lábios que escondem engano"
+        },
+        {
+          "id": "c",
+          "text": "Beijo que restaura a paz"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "para beijá-lo",
+      "feedbackCorrect": "A fala mansa de Joabe encobre o golpe, como o ódio que dissimula.",
+      "feedbackWrong": {
+        "a": "O ódio de Joabe não se declara. Ele pergunta se Amasa está bem.",
+        "c": "O beijo não restaura. O provérbio fala de engano escondido nos lábios."
+      },
+      "hint": "Compare o tom da saudação com o que o provérbio descreve por dentro.",
+      "learningObjective": "Ler a saudação de Joabe à luz do engano que os lábios escondem.",
+      "evidence": [
+        "2 Samuel 20:9",
+        "Provérbios 26:24"
+      ]
+    }
+  ]
+}

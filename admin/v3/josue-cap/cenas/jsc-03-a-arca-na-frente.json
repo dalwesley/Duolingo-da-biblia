@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "true": "Releia 3:5: o Senhor fará grandes maravilhas."
       },
-      "hint": "Veja quem fará as maravilhas.",
+      "hint": "As obras grandes cabem ao Senhor, não ao porta-voz.",
       "learningObjective": "Observar a ordem de santificação.",
       "evidence": [
         "Josué 3:5"
@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "a seguireis"
+          "text": "acampamento"
         },
         {
           "id": "b",
-          "text": "levitas"
+          "text": "a seguireis"
         },
         {
           "id": "c",
-          "text": "acampamento"
+          "text": "levitas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "deixareis o vosso lugar e a seguireis",
       "feedbackCorrect": "Devem deixar o lugar e seguir a arca.",
       "feedbackWrong": {
-        "b": "Levitas carregam; o povo segue a arca.",
-        "c": "Eles deixam o lugar; seguem a arca."
+        "a": "Eles deixam o lugar; seguem a arca.",
+        "c": "Levitas carregam; o povo segue a arca."
       },
       "hint": "Veja o verbo depois de deixareis.",
       "learningObjective": "Identificar o que o povo segue.",
@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Para esconder a arca dos inimigos"
-        },
-        {
-          "id": "b",
           "text": "Para conhecer o caminho novo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Para que ninguém veja os sacerdotes"
+        },
+        {
+          "id": "c",
+          "text": "Para esconder a arca dos inimigos"
         },
         {
           "id": "d",
           "text": "Para apressar a travessia sem guia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que conheçam o caminho pelo qual devem ir",
       "feedbackCorrect": "Nunca passaram por aquele caminho antes.",
       "feedbackWrong": {
-        "a": "O motivo é conhecer o caminho.",
-        "c": "O texto fala do caminho pelo qual devem ir.",
+        "b": "O texto fala do caminho pelo qual devem ir.",
+        "c": "O motivo é conhecer o caminho.",
         "d": "A distância serve para ver o caminho, não para ir sem guia."
       },
       "hint": "Leia o para que no versículo.",
@@ -331,11 +331,11 @@
       "options": [
         {
           "id": "a",
-          "text": "cidade"
+          "text": "nação"
         },
         {
           "id": "b",
-          "text": "nação"
+          "text": "cidade"
         },
         {
           "id": "c",
@@ -347,8 +347,8 @@
       "evidenceSpan": "Senhor de toda a terra",
       "feedbackCorrect": "O Senhor é senhor de toda a terra.",
       "feedbackWrong": {
-        "a": "O texto diz terra, não cidade.",
-        "b": "O título é Senhor de toda a terra."
+        "a": "O título é Senhor de toda a terra.",
+        "b": "O texto diz terra, não cidade."
       },
       "hint": "Veja o fim do título do Senhor.",
       "learningObjective": "Lembrar o título ligado à arca.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "amanhã"
+          "text": "povo"
         },
         {
           "id": "b",
@@ -462,7 +462,7 @@
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "amanhã"
         }
       ],
       "correctOptionId": "b",
@@ -470,8 +470,8 @@
       "evidenceSpan": "Santifiquem-se porque amanhã",
       "feedbackCorrect": "Porque liga a santificação às maravilhas.",
       "feedbackWrong": {
-        "a": "Amanhã é o tempo; a causa é porque.",
-        "c": "Povo recebe a ordem; a marca da causa é porque."
+        "a": "Povo recebe a ordem; a marca da causa é porque.",
+        "c": "Amanhã é o tempo; a causa é porque."
       },
       "hint": "Procure a conjunção depois de Santifiquem-se.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -494,28 +494,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Que os cananeus são mais fortes que Deus"
+          "text": "Que a arca deve ficar atrás do povo"
         },
         {
           "id": "b",
-          "text": "Que o Deus vivo está no meio deles"
+          "text": "Que os cananeus são mais fortes que Deus"
         },
         {
           "id": "c",
-          "text": "Que a arca deve ficar atrás do povo"
+          "text": "Que o Deus vivo está no meio deles"
         },
         {
           "id": "d",
           "text": "Que não haverá expulsão alguma"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Deus vivo está no meio de vocês",
       "feedbackCorrect": "A presença do Deus vivo é o sinal anunciado.",
       "feedbackWrong": {
-        "a": "O texto fala de expulsar os povos, não de derrota.",
-        "c": "A arca vai à frente; o Deus vivo está no meio.",
+        "a": "A arca vai à frente; o Deus vivo está no meio.",
+        "b": "O texto fala de expulsar os povos, não de derrota.",
         "d": "Josué diz que expulsará os povos."
       },
       "hint": "Leia o início de Nisto conhecerão.",
@@ -587,7 +587,7 @@
       "options": [
         {
           "id": "a",
-          "text": "maravilhas"
+          "text": "alianças"
         },
         {
           "id": "b",
@@ -595,16 +595,16 @@
         },
         {
           "id": "c",
-          "text": "alianças"
+          "text": "maravilhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor fará grandes maravilhas entre vocês",
       "feedbackCorrect": "O Senhor fará grandes maravilhas.",
       "feedbackWrong": {
-        "b": "Não é batalhas: o texto diz maravilhas.",
-        "c": "O substantivo do texto é maravilhas."
+        "a": "O substantivo do texto é maravilhas.",
+        "b": "Não é batalhas: o texto diz maravilhas."
       },
       "hint": "Veja o que o Senhor fará amanhã.",
       "learningObjective": "Lembrar o que o Senhor fará entre o povo.",
@@ -635,7 +635,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Arca fica sempre atrás"
+          "text": "Povo guia a arca"
         },
         {
           "id": "b",
@@ -643,7 +643,7 @@
         },
         {
           "id": "c",
-          "text": "Povo guia a arca"
+          "text": "Arca fica sempre atrás"
         }
       ],
       "correctOptionId": "b",
@@ -651,8 +651,8 @@
       "evidenceSpan": "deixareis o vosso lugar e a seguireis",
       "feedbackCorrect": "Em ambos, a arca vai à frente no caminho.",
       "feedbackWrong": {
-        "a": "Nos dois textos a arca vai adiante.",
-        "c": "A arca é que guia o povo."
+        "a": "A arca é que guia o povo.",
+        "c": "Nos dois textos a arca vai adiante."
       },
       "hint": "Pense em quem vai à frente.",
       "learningObjective": "Ligar o seguir a arca à marcha no deserto.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus vivo"
-        },
-        {
-          "id": "b",
           "text": "cananeus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "heteus"
+        },
+        {
+          "id": "c",
+          "text": "Deus vivo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Deus vivo está no meio de vocês",
       "feedbackCorrect": "Deus vivo nomeia quem está no meio deles.",
       "feedbackWrong": {
-        "b": "Cananeus são expulsos; o centro é o Deus vivo.",
-        "c": "Heteus estão na lista; o anúncio é o Deus vivo."
+        "a": "Cananeus são expulsos; o centro é o Deus vivo.",
+        "b": "Heteus estão na lista; o anúncio é o Deus vivo."
       },
       "hint": "Veja quem está no meio de vocês.",
       "learningObjective": "Tocar o que sustenta a presença divina.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo conquista só com estratégia militar"
-        },
-        {
-          "id": "b",
           "text": "O Senhor vai à frente; o povo se prepara e o segue"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A santificação é opcional se houver pressa"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A arca só importa depois da travessia"
+        },
+        {
+          "id": "d",
+          "text": "O povo conquista só com estratégia militar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a arca da aliança do Senhor de toda a terra está passando",
       "feedbackCorrect": "Preparar-se e seguir a arca é o centro do trecho.",
       "feedbackWrong": {
-        "a": "A ênfase é a arca e o Deus vivo, não só a estratégia.",
-        "c": "Josué ordena santificar-se antes das maravilhas.",
-        "d": "Ela passa o Jordão à frente do povo."
+        "b": "Josué ordena santificar-se antes das maravilhas.",
+        "c": "Ela passa o Jordão à frente do povo.",
+        "d": "A ênfase é a arca e o Deus vivo, não só a estratégia."
       },
       "hint": "Una santificação, arca e Deus vivo.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -848,20 +848,20 @@
         },
         {
           "id": "b",
-          "text": "vivo"
+          "text": "ausente"
         },
         {
           "id": "c",
-          "text": "ausente"
+          "text": "vivo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Deus vivo está no meio de vocês",
       "feedbackCorrect": "O termo teológico é Deus vivo.",
       "feedbackWrong": {
         "a": "O texto diz vivo, não distante.",
-        "c": "É o Deus vivo no meio deles."
+        "b": "É o Deus vivo no meio deles."
       },
       "hint": "Veja o adjetivo de Deus.",
       "learningObjective": "Lembrar o título Deus vivo.",
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "Povo fala da arca"
+          "text": "Presença sobre a arca"
         },
         {
           "id": "c",
-          "text": "Presença sobre a arca"
+          "text": "Povo fala da arca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a arca da aliança do Senhor de toda a terra",
       "feedbackCorrect": "A arca continua sinal da presença do Senhor.",
       "feedbackWrong": {
         "a": "Nos dois textos a arca marca encontro com o Senhor.",
-        "b": "O Senhor é quem se faz presente."
+        "c": "O Senhor é quem se faz presente."
       },
       "hint": "Pense no que a arca significa.",
       "learningObjective": "Ligar a arca na frente ao encontro no Êxodo.",

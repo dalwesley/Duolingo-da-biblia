@@ -225,11 +225,11 @@
         },
         {
           "id": "b",
-          "text": "meu caminho"
+          "text": "provar"
         },
         {
           "id": "c",
-          "text": "provar"
+          "text": "meu caminho"
         }
       ],
       "correctOptionId": "a",
@@ -237,8 +237,8 @@
       "evidenceSpan": "sairei como o ouro",
       "feedbackCorrect": "A prova o faz sair como o ouro.",
       "feedbackWrong": {
-        "b": "\"Caminho\" é o que Deus conhece.",
-        "c": "\"Provar\" é a ação, não o resultado."
+        "b": "\"Provar\" é a ação, não o resultado.",
+        "c": "\"Caminho\" é o que Deus conhece."
       },
       "hint": "Veja a comparação no fim.",
       "learningObjective": "Identificar a imagem do ouro.",
@@ -265,11 +265,11 @@
         },
         {
           "id": "b",
-          "text": "Até os amigos cessarem"
+          "text": "Só até a noite"
         },
         {
           "id": "c",
-          "text": "Só até a noite"
+          "text": "Até os amigos cessarem"
         },
         {
           "id": "d",
@@ -281,8 +281,8 @@
       "evidenceSpan": "Até que eu morra jamais renunciarei à minha integridade",
       "feedbackCorrect": "Até a morte, ele não renuncia à integridade.",
       "feedbackWrong": {
-        "b": "O limite é a morte, não o silêncio dos amigos.",
-        "c": "Não há prazo de uma noite.",
+        "b": "Não há prazo de uma noite.",
+        "c": "O limite é a morte, não o silêncio dos amigos.",
         "d": "O ouro é imagem de 23:10, não o limite aqui."
       },
       "hint": "Veja o \"Até que\" no versículo.",
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sheol"
+          "text": "Trono"
         },
         {
           "id": "b",
-          "text": "norte"
+          "text": "Sheol"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "Norte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Sheol está nu diante dele",
       "feedbackCorrect": "Até o Sheol está nu diante dele.",
       "feedbackWrong": {
-        "b": "\"Norte\" aparece em 26:7.",
-        "c": "\"Trono\" aparece em 26:9."
+        "a": "\"Trono\" aparece em 26:9.",
+        "c": "\"Norte\" aparece em 26:7."
       },
       "hint": "É o sujeito no início do versículo.",
       "learningObjective": "Lembrar o alcance do olhar de Deus.",
@@ -399,7 +399,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria conhecida por Deus"
+          "text": "Fim da integridade de Jó"
         },
         {
           "id": "b",
@@ -407,16 +407,16 @@
         },
         {
           "id": "c",
-          "text": "Fim da integridade de Jó"
+          "text": "Sabedoria conhecida por Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus compreende o seu caminho",
       "feedbackCorrect": "Deus compreende o caminho da sabedoria.",
       "feedbackWrong": {
-        "b": "28:21 diz que está oculta aos olhos.",
-        "c": "27:5 afirma a integridade."
+        "a": "27:5 afirma a integridade.",
+        "b": "28:21 diz que está oculta aos olhos."
       },
       "hint": "Veja quem compreende o caminho.",
       "learningObjective": "Ligar 28:23 ao tema da etapa.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "do órfão"
+          "text": "em penhor"
         },
         {
           "id": "b",
-          "text": "da viúva"
+          "text": "do órfão"
         },
         {
           "id": "c",
-          "text": "em penhor"
+          "text": "da viúva"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tomam o jumento do órfão",
       "feedbackCorrect": "Tomam o jumento do órfão; da viúva, o boi.",
       "feedbackWrong": {
-        "b": "Da viúva tomam o boi, não o jumento.",
-        "c": "\"Em penhor\" descreve o boi da viúva."
+        "a": "\"Em penhor\" descreve o boi da viúva.",
+        "c": "Da viúva tomam o boi, não o jumento."
       },
       "hint": "Veja o dono do jumento.",
       "learningObjective": "Identificar a opressão descrita.",
@@ -558,24 +558,24 @@
       "options": [
         {
           "id": "a",
-          "text": "se"
+          "text": "caminho"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "se"
         },
         {
           "id": "c",
-          "text": "caminho"
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se ele me provar sairei como o ouro",
       "feedbackCorrect": "\"Se\" introduz a condição: a prova e o ouro.",
       "feedbackWrong": {
-        "b": "\"Ouro\" é o resultado.",
-        "c": "\"Caminho\" é o que Deus conhece."
+        "a": "\"Caminho\" é o que Deus conhece.",
+        "c": "\"Ouro\" é o resultado."
       },
       "hint": "É a palavra curta antes de ele me provar.",
       "learningObjective": "Reconhecer o marcador condicional.",
@@ -598,29 +598,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A fórmula de Elifaz não esgota a busca da sabedoria em Deus"
+          "text": "Não há ligação entre reconciliação e sabedoria"
         },
         {
           "id": "b",
-          "text": "Elifaz já revelou toda a sabedoria em 22:21"
-        },
-        {
-          "id": "c",
           "text": "Jó abandona a busca e aceita só a acusação"
         },
         {
+          "id": "c",
+          "text": "Elifaz já revelou toda a sabedoria em 22:21"
+        },
+        {
           "id": "d",
-          "text": "Não há ligação entre reconciliação e sabedoria"
+          "text": "A fórmula de Elifaz não esgota a busca da sabedoria em Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "De onde, pois, vem a sabedoria",
       "feedbackCorrect": "A etapa vai da fórmula de Elifaz à pergunta pela sabedoria em Deus.",
       "feedbackWrong": {
-        "b": "28:20 ainda pergunta de onde vem a sabedoria.",
-        "c": "27:5 e 28 mostram persistência.",
-        "d": "Os dois polos estruturam a etapa."
+        "a": "Os dois polos estruturam a etapa.",
+        "b": "27:5 e 28 mostram persistência.",
+        "c": "28:20 ainda pergunta de onde vem a sabedoria."
       },
       "hint": "Una o conselho de 22 ao mistério de 28.",
       "learningObjective": "Relacionar Elifaz e a sabedoria.",
@@ -695,11 +695,11 @@
         },
         {
           "id": "b",
-          "text": "aves"
+          "text": "Homem"
         },
         {
           "id": "c",
-          "text": "abismo"
+          "text": "Abismo"
         }
       ],
       "correctOptionId": "a",
@@ -707,7 +707,7 @@
       "evidenceSpan": "Deus compreende o seu caminho",
       "feedbackCorrect": "Deus compreende o caminho e conhece o lugar.",
       "feedbackWrong": {
-        "b": "As aves não a veem (28:21).",
+        "b": "Não é \"Homem\". O versículo diz \"Deus\": Deus compreende o seu caminho.",
         "c": "O abismo só ouviu a fama (28:22)."
       },
       "hint": "É o sujeito no início do versículo.",
@@ -739,24 +739,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor início da sabedoria"
-        },
-        {
-          "id": "b",
           "text": "Sabedoria sem Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Acusação como sabedoria"
+        },
+        {
+          "id": "c",
+          "text": "Temor início da sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "De onde, pois, vem a sabedoria",
       "feedbackCorrect": "A pergunta de Jó encontra resposta no temor do Senhor.",
       "feedbackWrong": {
-        "b": "Os dois textos ligam sabedoria a Deus.",
-        "c": "A etapa rejeita reduzir sabedoria à acusação."
+        "a": "Os dois textos ligam sabedoria a Deus.",
+        "b": "A etapa rejeita reduzir sabedoria à acusação."
       },
       "hint": "Compare a origem da sabedoria.",
       "learningObjective": "Relacionar Jó e Provérbios sobre sabedoria.",
@@ -780,24 +780,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não"
+          "text": "Eis"
         },
         {
           "id": "b",
-          "text": "adiante"
+          "text": "não"
         },
         {
           "id": "c",
-          "text": "Eis"
+          "text": "adiante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ali não está",
       "feedbackCorrect": "\"Não\" marca que ele busca e não encontra.",
       "feedbackWrong": {
-        "b": "\"Adiante\" é a direção da busca.",
-        "c": "\"Eis\" abre a cena."
+        "a": "\"Eis\" abre a cena.",
+        "c": "\"Adiante\" é a direção da busca."
       },
       "hint": "Procure a negação após ali.",
       "learningObjective": "Reconhecer o contraste da busca.",
@@ -902,23 +902,23 @@
       "options": [
         {
           "id": "a",
-          "text": "minha integridade"
+          "text": "Longe de mim"
         },
         {
           "id": "b",
-          "text": "Longe de mim"
+          "text": "minha integridade"
         },
         {
           "id": "c",
           "text": "justificar-vos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "jamais renunciarei à minha integridade",
       "feedbackCorrect": "Ele não renuncia à integridade até a morte.",
       "feedbackWrong": {
-        "b": "\"Longe de mim\" abre a recusa de justificar os amigos.",
+        "a": "\"Longe de mim\" abre a recusa de justificar os amigos.",
         "c": "\"Justificar-vos\" é o que ele recusa."
       },
       "hint": "Procure o objeto de renunciarei.",
@@ -942,11 +942,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A sabedoria começa no temor — não só na acusação dos amigos"
+          "text": "Jó abandona a integridade sob a prova"
         },
         {
           "id": "b",
-          "text": "Elifaz já esgotou toda a sabedoria em 22:21"
+          "text": "Começa no temor, não só na acusação"
         },
         {
           "id": "c",
@@ -954,17 +954,17 @@
         },
         {
           "id": "d",
-          "text": "Jó abandona a integridade sob a prova"
+          "text": "Elifaz já esgotou toda a sabedoria em 22:21"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus compreende o seu caminho",
       "feedbackCorrect": "Deus conhece a sabedoria; a etapa aponta além da fórmula dos amigos.",
       "feedbackWrong": {
-        "b": "28 ainda pergunta de onde vem.",
+        "a": "27:5 afirma a integridade.",
         "c": "28:21 diz que está oculta.",
-        "d": "27:5 afirma a integridade."
+        "d": "28 ainda pergunta de onde vem."
       },
       "hint": "Una 27:5 e 28:20–23.",
       "learningObjective": "Escolher a leitura da etapa.",
@@ -1010,7 +1010,7 @@
       "feedbackWrong": {
         "default": "Siga: Jó 28:20, Provérbios 9:10 e Tiago 1:5."
       },
-      "hint": "Parta de Jó 28:20.",
+      "hint": "Note a pergunta de origem e a resposta que outras vozes dão.",
       "learningObjective": "Ver a sabedoria no fio bíblico.",
       "evidence": [
         "Jó 28:20",
@@ -1034,24 +1034,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sabedoria"
+          "text": "sepultura"
         },
         {
           "id": "b",
-          "text": "opressão"
+          "text": "sabedoria"
         },
         {
           "id": "c",
-          "text": "sepultura"
+          "text": "opressão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vem a sabedoria",
       "feedbackCorrect": "A pergunta central é pela sabedoria.",
       "feedbackWrong": {
-        "b": "A opressão aparece no cap. 24.",
-        "c": "Não é o tema de 28:20."
+        "a": "Não é o tema de 28:20.",
+        "c": "A opressão aparece no cap. 24."
       },
       "hint": "É o objeto após vem.",
       "learningObjective": "Lembrar o termo teológico da etapa.",
@@ -1082,24 +1082,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé provada como ouro"
-        },
-        {
-          "id": "b",
           "text": "Prova sem nenhum fruto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ouro sem qualquer prova"
+        },
+        {
+          "id": "c",
+          "text": "Fé provada como ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sairei como o ouro",
       "feedbackCorrect": "Nos dois textos, a prova é comparada ao ouro.",
       "feedbackWrong": {
-        "b": "Ambos veem fruto na prova.",
-        "c": "O ouro vem depois da prova."
+        "a": "Ambos veem fruto na prova.",
+        "b": "O ouro vem depois da prova."
       },
       "hint": "Compare a imagem do ouro.",
       "learningObjective": "Ligar a prova como ouro em Jó e Pedro.",
@@ -1123,23 +1123,23 @@
       "options": [
         {
           "id": "a",
-          "text": "está oculta"
+          "text": "todo vivente"
         },
         {
           "id": "b",
-          "text": "todo vivente"
+          "text": "está oculta"
         },
         {
           "id": "c",
           "text": "aves do céu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "está oculta aos olhos de todo vivente",
       "feedbackCorrect": "O ocultamento está no verbo: está oculta.",
       "feedbackWrong": {
-        "b": "\"Todo vivente\" é o alcance, não o ocultamento.",
+        "a": "\"Todo vivente\" é o alcance, não o ocultamento.",
         "c": "As aves também não a veem."
       },
       "hint": "Procure o verbo no início.",

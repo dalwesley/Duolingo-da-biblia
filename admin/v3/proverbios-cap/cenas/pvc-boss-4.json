@@ -217,7 +217,7 @@
       "options": [
         {
           "id": "a",
-          "text": "a palavra"
+          "text": "prata"
         },
         {
           "id": "b",
@@ -225,16 +225,16 @@
         },
         {
           "id": "c",
-          "text": "prata"
+          "text": "a palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim é a palavra dita a seu tempo",
       "feedbackCorrect": "O comparado é a palavra a seu tempo.",
       "feedbackWrong": {
-        "b": "Salvas são o suporte.",
-        "c": "Prata descreve as salvas."
+        "a": "Prata descreve as salvas.",
+        "b": "Salvas são o suporte."
       },
       "hint": "Após assim é.",
       "learningObjective": "Identificar a palavra a tempo.",
@@ -257,11 +257,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Força pequena"
+          "text": "Riqueza garantida"
         },
         {
           "id": "b",
-          "text": "Riqueza garantida"
+          "text": "Beijos fiéis"
         },
         {
           "id": "c",
@@ -269,17 +269,17 @@
         },
         {
           "id": "d",
-          "text": "Beijos fiéis"
+          "text": "Força pequena"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "sua força é pequena",
       "feedbackCorrect": "A fraqueza revela força pequena.",
       "feedbackWrong": {
-        "b": "Não fala de riqueza.",
-        "c": "Honra ao insensato é 26:8.",
-        "d": "Beijos fiéis não; feridas fiéis em 27:6."
+        "a": "Não fala de riqueza.",
+        "b": "Beijos fiéis não; feridas fiéis em 27:6.",
+        "c": "Honra ao insensato é 26:8."
       },
       "hint": "Predicado final.",
       "learningObjective": "Observar a prova da força.",
@@ -347,24 +347,24 @@
       "options": [
         {
           "id": "a",
-          "text": "feridas"
+          "text": "pedras"
         },
         {
           "id": "b",
-          "text": "beijos"
+          "text": "feridas"
         },
         {
           "id": "c",
-          "text": "pedras"
+          "text": "beijos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Fiéis são as feridas",
       "feedbackCorrect": "Feridas de quem ama são fiéis.",
       "feedbackWrong": {
-        "b": "Beijos de quem odeia enganam.",
-        "c": "Pedra é peso em 27:3."
+        "a": "Pedra é peso em 27:3.",
+        "c": "Beijos de quem odeia enganam."
       },
       "hint": "Sujeito após Fiéis.",
       "learningObjective": "Lembrar as feridas.",
@@ -399,20 +399,20 @@
         },
         {
           "id": "b",
-          "text": "Companhia molda o fim"
+          "text": "Vinho obrigatório"
         },
         {
           "id": "c",
-          "text": "Vinho obrigatório"
+          "text": "Companhia molda o fim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não esteja entre os bebedores de vinho",
       "feedbackCorrect": "Evitar a mesa liga o verso à escolha de companhia.",
       "feedbackWrong": {
         "a": "Há risco.",
-        "c": "O texto manda evitar."
+        "b": "O texto manda evitar."
       },
       "hint": "Pense na mesa.",
       "learningObjective": "Ligar 23:20 à companhia.",
@@ -439,11 +439,11 @@
         },
         {
           "id": "b",
-          "text": "estultícia"
+          "text": "semelhante"
         },
         {
           "id": "c",
-          "text": "semelhante"
+          "text": "estultícia"
         }
       ],
       "correctOptionId": "a",
@@ -451,8 +451,8 @@
       "evidenceSpan": "Não responda ao insensato",
       "feedbackCorrect": "O alvo é o insensato.",
       "feedbackWrong": {
-        "b": "Estultícia é o modo.",
-        "c": "Semelhante é o risco."
+        "b": "Semelhante é o risco.",
+        "c": "Estultícia é o modo."
       },
       "hint": "Objeto de responda.",
       "learningObjective": "Identificar o interlocutor.",
@@ -554,26 +554,26 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "insensato"
         },
         {
           "id": "b",
-          "text": "estultícia"
+          "text": "para que"
         },
         {
           "id": "c",
-          "text": "insensato"
+          "text": "estultícia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que você não se torne semelhante a ele",
       "feedbackCorrect": "\"Para que\" marca o propósito.",
       "feedbackWrong": {
-        "b": "Estultícia é o modo.",
-        "c": "Insensato é o alvo."
+        "a": "Insensato é o alvo.",
+        "c": "Estultícia é o modo."
       },
-      "hint": "Marcador do propósito.",
+      "hint": "O perigo citado é a semelhança com ele.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Provérbios 26:4"
@@ -594,31 +594,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Contraste entre feridas fiéis e beijos enganosos"
-        },
-        {
-          "id": "b",
           "text": "Beijos de quem odeia são fiéis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Feridas de quem ama enganam"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Não há contraste"
+        },
+        {
+          "id": "d",
+          "text": "Feridas fiéis, beijos falsos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Fiéis são as feridas causadas por quem ama",
       "feedbackCorrect": "O mas opõe feridas a beijos.",
       "feedbackWrong": {
-        "b": "Beijos enganam.",
-        "c": "Feridas são fiéis.",
-        "d": "Há mas claro."
+        "a": "Beijos enganam.",
+        "b": "Feridas são fiéis.",
+        "c": "Há mas claro."
       },
-      "hint": "Leia o mas.",
+      "hint": "Note quem fere por amor e quem beija.",
       "learningObjective": "Relacionar amigo e inimigo.",
       "evidence": [
         "Provérbios 27:6"
@@ -685,7 +685,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "Talvez"
         },
         {
           "id": "b",
@@ -693,16 +693,16 @@
         },
         {
           "id": "c",
-          "text": "Talvez"
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque o beberrão e o comilão",
       "feedbackCorrect": "\"Porque\" carrega a causa.",
       "feedbackWrong": {
-        "b": "Não é Quando.",
-        "c": "Não é Talvez."
+        "a": "Não é Talvez.",
+        "b": "Não é Quando."
       },
       "hint": "Abertura do verso.",
       "learningObjective": "Lembrar o marcador de causa.",
@@ -733,24 +733,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pão e água ao inimigo"
+          "text": "Silêncio absoluto"
         },
         {
           "id": "b",
-          "text": "Vingança própria"
+          "text": "Pão e água ao inimigo"
         },
         {
           "id": "c",
-          "text": "Silêncio absoluto"
+          "text": "Vingança própria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dá-lhe pão para comer",
       "feedbackCorrect": "Os dois textos mandam alimentar o inimigo.",
       "feedbackWrong": {
-        "b": "O bem, não a vingança.",
-        "c": "Há ação clara."
+        "a": "Há ação clara.",
+        "c": "O bem, não a vingança."
       },
       "hint": "Compare o gesto.",
       "learningObjective": "Cruzar o bem ao inimigo.",
@@ -774,24 +774,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "beijos"
         },
         {
           "id": "b",
-          "text": "feridas"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "beijos"
+          "text": "feridas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas os beijos de quem odeia",
       "feedbackCorrect": "\"Mas\" marca o contraste.",
       "feedbackWrong": {
-        "b": "Feridas são fiéis.",
-        "c": "Beijos enganam."
+        "a": "Beijos enganam.",
+        "c": "Feridas são fiéis."
       },
       "hint": "Marcador no meio.",
       "learningObjective": "Reconhecer o contraste.",
@@ -936,7 +936,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Escolher companhia, palavra e amigos fiéis"
+          "text": "Gloriar-se do amanhã"
         },
         {
           "id": "b",
@@ -944,20 +944,20 @@
         },
         {
           "id": "c",
-          "text": "Gloriar-se do amanhã"
+          "text": "Mesa, fala e amigo fiel"
         },
         {
           "id": "d",
           "text": "Ignorar o inimigo faminto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não esteja entre os bebedores de vinho",
       "feedbackCorrect": "Mesa, palavra, resposta e amigo formam a sabedoria do bloco.",
       "feedbackWrong": {
+        "a": "27:1 proíbe a glória.",
         "b": "26:8 condena a honra.",
-        "c": "27:1 proíbe a glória.",
         "d": "25:21 manda dar pão."
       },
       "hint": "Una mesa, palavra e amigo.",

@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "um tijolo"
-        },
-        {
-          "id": "b",
           "text": "Filho do homem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "a cidade"
+        },
+        {
+          "id": "c",
+          "text": "um tijolo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pega um tijolo e coloca-o diante de ti",
       "feedbackCorrect": "O objeto inicial do sinal é um tijolo.",
       "feedbackWrong": {
-        "b": "É o vocativo do Senhor, não o objeto.",
-        "c": "A cidade é o que se grava no tijolo."
+        "a": "É o vocativo do Senhor, não o objeto.",
+        "b": "A cidade é o que se grava no tijolo."
       },
       "hint": "Procure o objeto depois de \"pega\".",
       "learningObjective": "Identificar o objeto do sinal.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Trezentos e noventa"
+          "text": "7 dias"
         },
         {
           "id": "b",
-          "text": "Quarenta"
+          "text": "40 dias"
         },
         {
           "id": "c",
-          "text": "Sete"
+          "text": "12 dias"
         },
         {
           "id": "d",
-          "text": "Doze"
+          "text": "390 dias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "totalizam trezentos e noventa",
       "feedbackCorrect": "O número dos dias da iniquidade de Israel é trezentos e noventa.",
       "feedbackWrong": {
+        "a": "O texto não fala em sete dias aqui.",
         "b": "Quarenta dias são de Judá, em 4:6.",
-        "c": "O texto não fala em sete dias aqui.",
-        "d": "O número dado é trezentos e noventa."
+        "c": "O número dado é trezentos e noventa."
       },
       "hint": "Leia o total dos dias no versículo.",
       "learningObjective": "Reconhecer o número de dias de Israel.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sinal"
+          "text": "segredo"
         },
         {
           "id": "b",
-          "text": "jogo"
+          "text": "sinal"
         },
         {
           "id": "c",
-          "text": "segredo"
+          "text": "jogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isso servirá de sinal para a casa de Israel",
       "feedbackCorrect": "O cerco representado é um sinal para a casa de Israel.",
       "feedbackWrong": {
-        "b": "O texto não chama o gesto de jogo.",
-        "c": "Não é segredo: serve de sinal."
+        "a": "Não é segredo: serve de sinal.",
+        "c": "O texto não chama o gesto de jogo."
       },
       "hint": "Veja a palavra depois de \"servirá de\".",
       "learningObjective": "Lembrar a função do gesto perante Israel.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Leva a iniquidade"
+          "text": "Come o rolo doce"
         },
         {
           "id": "b",
-          "text": "Come o rolo doce"
+          "text": "Leva a iniquidade"
         },
         {
           "id": "c",
           "text": "Vê quatro rostos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "põe a iniquidade da casa de Israel sobre ele",
       "feedbackCorrect": "O versículo liga o contexto ao gesto de carregar a iniquidade.",
       "feedbackWrong": {
-        "b": "O rolo pertence a outra cena.",
+        "a": "O rolo pertence a outra cena.",
         "c": "Os quatro rostos estão em Ezequiel 1."
       },
       "hint": "Veja o que ele põe sobre o lado esquerdo.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando"
+          "text": "ano"
         },
         {
           "id": "b",
@@ -462,18 +462,18 @@
         },
         {
           "id": "c",
-          "text": "ano"
+          "text": "Quando"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quando tiveres cumprido estes dias",
       "feedbackCorrect": "\"Quando\" marca o momento em que a ação muda para o lado direito.",
       "feedbackWrong": {
-        "b": "\"Quarenta\" é o número de dias de Judá, não o marcador.",
-        "c": "\"Ano\" explica a equivalência; a sequência está em \"Quando\"."
+        "a": "\"Ano\" explica a equivalência; a sequência está em \"Quando\".",
+        "b": "\"Quarenta\" é o número de dias de Judá, não o marcador."
       },
-      "hint": "Procure a palavra que abre o versículo.",
+      "hint": "Repare no marco que transfere o peso ao outro lado.",
       "learningObjective": "Tocar o marcador de sequência entre os dois lados.",
       "evidence": [
         "Ezequiel 4:6"
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O cerco representado serve de sinal para a casa"
+          "text": "Israel deve imitar o tijolo como arte"
         },
         {
           "id": "b",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Israel deve imitar o tijolo como arte"
+          "text": "O cerco representado serve de sinal para a casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "isso servirá de sinal para a casa de Israel",
       "feedbackCorrect": "O propósito declarado é ser sinal para a casa de Israel.",
       "feedbackWrong": {
+        "a": "Não há ordem de imitar como arte.",
         "b": "O texto afirma o contrário: é sinal para a casa.",
-        "c": "A assadeira reforça o cerco, não o cancela.",
-        "d": "Não há ordem de imitar como arte."
+        "c": "A assadeira reforça o cerco, não o cancela."
       },
       "hint": "Leia o fim do versículo sobre a finalidade.",
       "learningObjective": "Compreender o propósito do sinal.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ano"
+          "text": "século"
         },
         {
           "id": "b",
-          "text": "mês"
+          "text": "ano"
         },
         {
           "id": "c",
-          "text": "século"
+          "text": "mês"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cada dia representará um ano",
       "feedbackCorrect": "A equivalência do sinal é dia por ano.",
       "feedbackWrong": {
-        "b": "O texto não fala de mês; fala de ano.",
-        "c": "A unidade dada é ano, não século."
+        "a": "A unidade dada é ano, não século.",
+        "c": "O texto não fala de mês; fala de ano."
       },
       "hint": "Veja o fim do versículo sobre a equivalência.",
       "learningObjective": "Lembrar a equivalência dia–ano do sinal.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Profeta como sinal"
-        },
-        {
-          "id": "b",
           "text": "Rolo de lamentações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Espírito nos seres"
+        },
+        {
+          "id": "c",
+          "text": "Profeta como sinal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "isso servirá de sinal para a casa de Israel",
       "feedbackCorrect": "Nos dois textos, o corpo e os gestos do profeta servem de sinal ao povo.",
       "feedbackWrong": {
-        "b": "O rolo pertence a outra cena.",
-        "c": "Os seres viventes estão em Ezequiel 1."
+        "a": "O rolo pertence a outra cena.",
+        "b": "Os seres viventes estão em Ezequiel 1."
       },
       "hint": "Compare o sinal do tijolo com o tema da cena.",
       "learningObjective": "Relacionar o sinal de Ezequiel ao de Isaías.",
@@ -750,29 +750,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O cerco e os dias carregam o peso do pecado como sinal"
+          "text": "Ele pode interromper o sinal quando quiser"
         },
         {
           "id": "b",
-          "text": "O tijolo é arte sem mensagem para Israel"
-        },
-        {
-          "id": "c",
           "text": "Os dias deitados são só descanso do profeta"
         },
         {
+          "id": "c",
+          "text": "O cerco e os dias carregam o peso do pecado como sinal"
+        },
+        {
           "id": "d",
-          "text": "Ele pode interromper o sinal quando quiser"
+          "text": "O tijolo é arte sem mensagem para Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "até que cumpras os dias do teu cerco",
       "feedbackCorrect": "Sinal e iniquidade andam juntos: o corpo do profeta comunica o juízo.",
       "feedbackWrong": {
-        "b": "O texto chama o gesto de sinal.",
-        "c": "Ele leva a iniquidade sobre si.",
-        "d": "As cordas impedem que se volte até cumprir os dias."
+        "a": "As cordas impedem que se volte até cumprir os dias.",
+        "b": "Ele leva a iniquidade sobre si.",
+        "d": "O texto chama o gesto de sinal."
       },
       "hint": "Una o fim de 4:3 com o gesto de 4:4.",
       "learningObjective": "Escolher a interpretação sustentada pelo sinal.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece pelo tijolo-sinal; as cordas fecham o cumprimento."
       },
-      "hint": "Pense em imagem, peso e restrição.",
+      "hint": "O tijolo cerca a cidade; os dias de iniquidade acabam em cordas.",
       "learningObjective": "Encadear o sentido do sinal do começo ao fim.",
       "evidence": [
         "Ezequiel 4:1–3",
@@ -846,11 +846,11 @@
         },
         {
           "id": "b",
-          "text": "coroa"
+          "text": "oferta"
         },
         {
           "id": "c",
-          "text": "oferta"
+          "text": "coroa"
         }
       ],
       "correctOptionId": "a",
@@ -858,10 +858,10 @@
       "evidenceSpan": "põe a iniquidade da casa de Israel sobre ele",
       "feedbackCorrect": "\"Iniquidade\" é o termo que carrega o sentido teológico do gesto.",
       "feedbackWrong": {
-        "b": "O texto não fala de coroa neste gesto.",
-        "c": "O que ele põe sobre si é a iniquidade."
+        "b": "O que ele põe sobre si é a iniquidade.",
+        "c": "O texto não fala de coroa neste gesto."
       },
-      "hint": "Veja o que ele põe sobre o lado esquerdo.",
+      "hint": "Deitado, ele carrega o peso por dias.",
       "learningObjective": "Lembrar o termo teológico do peso carregado.",
       "evidence": [
         "Ezequiel 4:4"
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dia por ano"
-        },
-        {
-          "id": "b",
           "text": "Assadeira de ferro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vento do norte"
+        },
+        {
+          "id": "c",
+          "text": "Dia por ano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cada dia representará um ano",
       "feedbackCorrect": "Nos dois textos, o dia simboliza um ano no juízo anunciado.",
       "feedbackWrong": {
-        "b": "A assadeira é própria de Ezequiel 4:3.",
-        "c": "O vento do norte está em Ezequiel 1."
+        "a": "A assadeira é própria de Ezequiel 4:3.",
+        "b": "O vento do norte está em Ezequiel 1."
       },
       "hint": "Compare a equivalência temporal nos dois textos.",
       "learningObjective": "Ligar a equivalência dia–ano a Números.",

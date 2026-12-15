@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "false": "Releia 12:1: lembre-se do Criador na juventude."
       },
-      "hint": "Veja de quem se deve lembrar.",
+      "hint": "Repare nos anos sem prazer.",
       "learningObjective": "Observar a ordem de lembrar o Criador.",
       "evidence": [
         "Eclesiastes 12:1"
@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o espírito"
+          "text": "terra"
         },
         {
           "id": "b",
@@ -209,18 +209,18 @@
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "o espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o espírito retornará a Deus",
       "feedbackCorrect": "É o espírito que retorna a Deus, que o deu.",
       "feedbackWrong": {
-        "b": "O pó retorna à terra.",
-        "c": "A terra recebe o pó; a Deus volta o espírito."
+        "a": "A terra recebe o pó; a Deus volta o espírito.",
+        "b": "O pó retorna à terra."
       },
-      "hint": "Veja o que retorna a Deus.",
+      "hint": "Alguém o deu; o verso diz quem.",
       "learningObjective": "Identificar o espírito que volta a Deus.",
       "evidence": [
         "Eclesiastes 12:7"
@@ -245,15 +245,15 @@
         },
         {
           "id": "b",
-          "text": "Tudo é eterno debaixo do sol"
+          "text": "O pó nunca volta à terra"
         },
         {
           "id": "c",
-          "text": "A juventude nunca acaba"
+          "text": "Tudo é eterno debaixo do sol"
         },
         {
           "id": "d",
-          "text": "O pó nunca volta à terra"
+          "text": "A juventude nunca acaba"
         }
       ],
       "correctOptionId": "a",
@@ -261,9 +261,9 @@
       "evidenceSpan": "Vaidade das vaidades, diz o Pregador, tudo é vaidade",
       "feedbackCorrect": "O Pregador fecha: tudo é vaidade.",
       "feedbackWrong": {
-        "b": "O veredito é vaidade, não eternidade sob o sol.",
-        "c": "O texto fala dos dias ruins.",
-        "d": "12:7 diz que o pó retorna à terra."
+        "b": "12:7 diz que o pó retorna à terra.",
+        "c": "O veredito é vaidade, não eternidade sob o sol.",
+        "d": "O texto fala dos dias ruins."
       },
       "hint": "Leia a frase completa do Pregador.",
       "learningObjective": "Reconhecer o veredito final de vaidade.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pó; \"que o deu\" fecha."
       },
-      "hint": "Siga pó → espírito → Deus.",
+      "hint": "Note o retorno do corpo e o de quem o soprou.",
       "learningObjective": "Seguir a ordem literal do retorno.",
       "evidence": [
         "Eclesiastes 12:7"
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Criador"
-        },
-        {
-          "id": "b",
           "text": "Pregador"
         },
         {
+          "id": "b",
+          "text": "Criador"
+        },
+        {
           "id": "c",
-          "text": "pranteadores"
+          "text": "Mestre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Lembre-se do seu Criador",
       "feedbackCorrect": "Deve-se lembrar do Criador.",
       "feedbackWrong": {
-        "b": "O Pregador fala; o lembrado é o Criador.",
-        "c": "Os pranteadores aparecem no fim da vida."
+        "a": "O Pregador fala; o lembrado é o Criador.",
+        "c": "Não é \"Mestre\". O versículo diz \"Criador\": Lembre-se do seu Criador."
       },
-      "hint": "Veja o objeto de \"Lembre-se\".",
+      "hint": "Note quem os dias da juventude devem honrar.",
       "learningObjective": "Lembrar a palavra-chave Criador.",
       "evidence": [
         "Eclesiastes 12:1"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lembrar o Criador cedo"
+          "text": "Só lembrar nos dias ruins"
         },
         {
           "id": "b",
-          "text": "Esquecer Deus na juventude"
+          "text": "Lembrar o Criador cedo"
         },
         {
           "id": "c",
-          "text": "Só lembrar nos dias ruins"
+          "text": "Esquecer Deus na juventude"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
       "feedbackCorrect": "O contexto da juventude aparece no lembrar o Criador cedo.",
       "feedbackWrong": {
-        "b": "O texto manda lembrar, não esquecer.",
-        "c": "A ordem é lembrar antes dos dias ruins."
+        "a": "A ordem é lembrar antes dos dias ruins.",
+        "c": "O texto manda lembrar, não esquecer."
       },
       "hint": "Veja quando se deve lembrar.",
       "learningObjective": "Ligar o contexto ao lembrar cedo.",
@@ -458,11 +458,11 @@
         },
         {
           "id": "b",
-          "text": "juventude"
+          "text": "prazer"
         },
         {
           "id": "c",
-          "text": "prazer"
+          "text": "juventude"
         }
       ],
       "correctOptionId": "a",
@@ -470,8 +470,8 @@
       "evidenceSpan": "antes que cheguem os dias ruins",
       "feedbackCorrect": "\"Antes que\" marca o limite: lembrar enquanto ainda é juventude.",
       "feedbackWrong": {
-        "b": "Juventude é o tempo; o marcador temporal é outra expressão.",
-        "c": "Prazer aparece no lamento dos dias ruins."
+        "b": "Prazer aparece no lamento dos dias ruins.",
+        "c": "Juventude é o tempo; o marcador temporal é outra expressão."
       },
       "hint": "Ache a expressão antes dos dias ruins.",
       "learningObjective": "Tocar o marcador de sequência temporal.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lembre o Criador na juventude, antes dos dias sem prazer"
+          "text": "Os dias ruins nunca chegam"
         },
         {
           "id": "b",
@@ -502,21 +502,21 @@
         },
         {
           "id": "c",
-          "text": "Os dias ruins nunca chegam"
+          "text": "A juventude dispensa qualquer memória de Deus"
         },
         {
           "id": "d",
-          "text": "A juventude dispensa qualquer memória de Deus"
+          "text": "Lembre o Criador na juventude, antes dos dias sem prazer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "antes que cheguem os dias ruins",
       "feedbackCorrect": "A juventude é o tempo de lembrar, antes dos dias ruins.",
       "feedbackWrong": {
+        "a": "O texto prevê a chegada desses dias.",
         "b": "O texto manda o oposto.",
-        "c": "O texto prevê a chegada desses dias.",
-        "d": "A ordem é lembrar o Criador."
+        "c": "A ordem é lembrar o Criador."
       },
       "hint": "Ligue a juventude ao \"antes que\".",
       "learningObjective": "Relacionar juventude e dias ruins.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo lembrar; a vaidade fecha."
       },
-      "hint": "Siga lembrar → fim → vaidade.",
+      "hint": "Note o chamado que encara a ruptura e o veredito.",
       "learningObjective": "Ordenar a estrutura do fim.",
       "evidence": [
         "Eclesiastes 12:1–8"
@@ -575,33 +575,33 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-      "prompt": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-      "cue": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
+      "question": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+      "prompt": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+      "cue": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
       "verseRef": "Eclesiastes 12:1",
       "passageText": "Lembre-se do seu Criador nos dias da sua juventude, antes que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
       "template": "Lembre-se do seu Criador nos dias da sua juventude, ___ que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
       "options": [
         {
           "id": "a",
-          "text": "antes"
+          "text": "nunca"
         },
         {
           "id": "b",
-          "text": "depois"
+          "text": "antes"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "depois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "antes que cheguem os dias ruins",
       "feedbackCorrect": "\"Antes\" marca o tempo do lembrar.",
       "feedbackWrong": {
-        "b": "O texto não diz depois.",
-        "c": "Há um tempo claro: antes."
+        "a": "Há um tempo claro: antes.",
+        "c": "O texto não diz depois."
       },
       "hint": "Complete a expressão \"___ que cheguem\".",
       "learningObjective": "Lembrar o marcador temporal.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "que o deu"
-        },
-        {
-          "id": "b",
           "text": "como era antes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "à terra"
+        },
+        {
+          "id": "c",
+          "text": "que o deu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a Deus, que o deu",
       "feedbackCorrect": "A origem está em \"que o deu\": Deus deu o espírito.",
       "feedbackWrong": {
-        "b": "Isso descreve o pó; a origem do espírito é outra.",
-        "c": "A terra recebe o pó."
+        "a": "Isso descreve o pó; a origem do espírito é outra.",
+        "b": "A terra recebe o pó."
       },
       "hint": "Leia o fim do versículo sobre Deus.",
       "learningObjective": "Sustentar com o texto que Deus deu o espírito.",
@@ -748,28 +748,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A juventude não é para esquecer Deus; o fim lembra a vaidade"
+          "text": "Os dias ruins nunca chegam de verdade"
         },
         {
           "id": "b",
-          "text": "O espírito se dissolve no pó sem voltar a Deus"
+          "text": "Na juventude, lembre Deus; o fim é vaidade"
         },
         {
           "id": "c",
-          "text": "Os dias ruins nunca chegam de verdade"
+          "text": "O espírito se dissolve no pó sem voltar a Deus"
         },
         {
           "id": "d",
           "text": "O Pregador nega qualquer vaidade final"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
       "feedbackCorrect": "Lembrar cedo e o veredito de vaidade sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "12:7 diz que o espírito retorna a Deus.",
-        "c": "O texto descreve a chegada desses dias.",
+        "a": "O texto descreve a chegada desses dias.",
+        "c": "12:7 diz que o espírito retorna a Deus.",
         "d": "12:8 afirma: tudo é vaidade."
       },
       "hint": "Una 12:1 com 12:7–8.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo lembrar; o espírito fecha."
       },
-      "hint": "Siga juventude → enfraquecer → Deus.",
+      "hint": "Note o chamado diante do corpo que se apaga e de quem o deu.",
       "learningObjective": "Ver o encadeamento até o retorno a Deus.",
       "evidence": [
         "Eclesiastes 12:1–7"
@@ -829,35 +829,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Eclesiastes 12:8, que termo resume o veredito do Pregador?",
-      "prompt": "Em Eclesiastes 12:8, que termo resume o veredito do Pregador?",
-      "cue": "Em Eclesiastes 12:8, que termo resume o veredito do Pregador?",
+      "question": "Em Eclesiastes 12:8, quem anuncia o veredito?",
+      "prompt": "Em Eclesiastes 12:8, quem anuncia o veredito?",
+      "cue": "Em Eclesiastes 12:8, quem anuncia o veredito?",
       "verseRef": "Eclesiastes 12:8",
       "passageText": "Vaidade das vaidades, diz o Pregador, tudo é vaidade.",
-      "template": "Vaidade das vaidades, diz o Pregador, tudo é ___.",
+      "template": "Vaidade das vaidades, diz o ___, tudo é vaidade.",
       "options": [
         {
           "id": "a",
-          "text": "vaidade"
+          "text": "Pregador"
         },
         {
           "id": "b",
-          "text": "juventude"
+          "text": "Rei"
         },
         {
           "id": "c",
-          "text": "prazer"
+          "text": "Sábio"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "tudo é vaidade",
-      "feedbackCorrect": "Vaidade é o termo do veredito final.",
+      "feedbackCorrect": "O Pregador anuncia o veredito.",
       "feedbackWrong": {
-        "b": "Juventude é o tempo do lembrar.",
-        "c": "Prazer aparece no lamento dos dias ruins."
+        "b": "Ele foi rei, mas aqui o título é outro.",
+        "c": "O livro não se apresenta assim neste verso; quem fala é o Pregador."
       },
-      "hint": "Veja a última palavra do versículo.",
+      "hint": "Note quem diz que tudo é vaidade.",
       "learningObjective": "Lembrar o termo do veredito final.",
       "evidence": [
         "Eclesiastes 12:8"
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus deu o fôlego de vida"
-        },
-        {
-          "id": "b",
           "text": "O espírito nasce do pó sozinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus nunca deu o espírito"
+        },
+        {
+          "id": "c",
+          "text": "Deus deu o fôlego de vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a Deus, que o deu",
       "feedbackCorrect": "Os dois textos afirmam que a vida vem de Deus, que a deu.",
       "feedbackWrong": {
-        "b": "O espírito retorna a quem o deu.",
-        "c": "O texto diz que Deus o deu."
+        "a": "O espírito retorna a quem o deu.",
+        "b": "O texto diz que Deus o deu."
       },
       "hint": "Compare \"que o deu\" com o fôlego de vida.",
       "learningObjective": "Ligar o retorno do espírito ao dom da criação.",

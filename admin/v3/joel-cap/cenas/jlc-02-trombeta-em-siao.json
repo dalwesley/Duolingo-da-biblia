@@ -204,24 +204,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trombeta"
+          "text": "terra"
         },
         {
           "id": "b",
-          "text": "habitantes"
+          "text": "trombeta"
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "habitantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toca a trombeta em Sião",
       "feedbackCorrect": "A trombeta deve soar em Sião como alerta.",
       "feedbackWrong": {
-        "b": "Os habitantes devem tremer; não são o que se toca.",
-        "c": "A terra é o cenário do tremor, não o sinal."
+        "a": "A terra é o cenário do tremor, não o sinal.",
+        "c": "Os habitantes devem tremer; não são o que se toca."
       },
       "hint": "É o objeto do primeiro verbo do versículo.",
       "learningObjective": "Identificar o sinal de alerta em Sião.",
@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Como o jardim do Éden"
-        },
-        {
-          "id": "b",
           "text": "Um deserto assolado"
         },
         {
+          "id": "b",
+          "text": "Como o jardim do Éden"
+        },
+        {
           "id": "c",
-          "text": "Cheia de águas e mosto"
+          "text": "Coberta de cereais novos"
         },
         {
           "id": "d",
-          "text": "Coberta de cereais novos"
+          "text": "Cheia de águas e mosto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "atrás dele, um deserto assolado",
       "feedbackCorrect": "Atrás fica um deserto assolado; nada lhe escapa.",
       "feedbackWrong": {
-        "a": "O jardim do Éden descreve o que está diante, não atrás.",
-        "c": "O trecho não fala de águas e mosto atrás do avanço.",
-        "d": "Atrás fica desolação, não colheita nova."
+        "b": "O jardim do Éden descreve o que está diante, não atrás.",
+        "c": "Atrás fica desolação, não colheita nova.",
+        "d": "O trecho não fala de águas e mosto atrás do avanço."
       },
       "hint": "Compare o que há diante e o que há atrás.",
       "learningObjective": "Observar o contraste Éden/deserto.",
@@ -334,7 +334,7 @@
       "options": [
         {
           "id": "a",
-          "text": "trevas"
+          "text": "vinhos"
         },
         {
           "id": "b",
@@ -342,16 +342,16 @@
         },
         {
           "id": "c",
-          "text": "vinhos"
+          "text": "trevas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Dia de escuridão e densas trevas",
       "feedbackCorrect": "É dia de escuridão e densas trevas.",
       "feedbackWrong": {
-        "b": "\"Flores\" não descreve o dia em 2:2.",
-        "c": "\"Vinhos\" não aparece em 2:2."
+        "a": "\"Vinhos\" não aparece em 2:2.",
+        "b": "\"Flores\" não descreve o dia em 2:2."
       },
       "hint": "É a palavra depois de \"densas\".",
       "learningObjective": "Lembrar a imagem das trevas no Dia.",
@@ -382,23 +382,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Alerta do Dia próximo"
+          "text": "Festa sem temor algum"
         },
         {
           "id": "b",
-          "text": "Festa sem temor algum"
+          "text": "Alerta do Dia próximo"
         },
         {
           "id": "c",
           "text": "Silêncio no monte santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toca a trombeta em Sião",
       "feedbackCorrect": "A trombeta em Sião alerta: o Dia do Senhor vem e já está próximo.",
       "feedbackWrong": {
-        "b": "O texto manda tremer, não festejar sem temor.",
+        "a": "O texto manda tremer, não festejar sem temor.",
         "c": "Há trombeta e clamor em alta voz, não silêncio."
       },
       "hint": "Ligue o sinal ao anúncio do Dia.",
@@ -436,7 +436,7 @@
       "feedbackWrong": {
         "false": "Releia 2:3: o contraste Éden/deserto está explícito."
       },
-      "hint": "Compare o que há diante e o que há atrás.",
+      "hint": "O fogo devora na frente e a chama abrasa no rastro.",
       "learningObjective": "Compreender o contraste do avanço em 2:3.",
       "evidence": [
         "Joel 2:3"
@@ -461,11 +461,11 @@
         },
         {
           "id": "b",
-          "text": "fogo"
+          "text": "chama"
         },
         {
           "id": "c",
-          "text": "chama"
+          "text": "fogo"
         }
       ],
       "correctOptionId": "a",
@@ -473,8 +473,8 @@
       "evidenceSpan": "jardim do Éden, mas atrás dele",
       "feedbackCorrect": "\"Mas\" vira a página: Éden diante, deserto atrás.",
       "feedbackWrong": {
-        "b": "\"Fogo\" descreve o avanço, não o contraste gramatical.",
-        "c": "\"Chama\" descreve o que abrasa atrás, não o marcador."
+        "b": "\"Chama\" descreve o que abrasa atrás, não o marcador.",
+        "c": "\"Fogo\" descreve o avanço, não o contraste gramatical."
       },
       "hint": "É a palavra curta entre as duas imagens da terra.",
       "learningObjective": "Reconhecer o marcador de contraste em 2:3.",
@@ -497,29 +497,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A trombeta alerta porque o avanço nada deixa escapar"
-        },
-        {
-          "id": "b",
           "text": "A trombeta celebra a terra mais fértil depois"
         },
         {
+          "id": "b",
+          "text": "Só as nuvens mudam; a terra fica igual"
+        },
+        {
           "id": "c",
-          "text": "O avanço é fraco e fácil de ignorar"
+          "text": "A trombeta alerta porque o avanço nada deixa escapar"
         },
         {
           "id": "d",
-          "text": "Só as nuvens mudam; a terra fica igual"
+          "text": "O avanço é fraco e fácil de ignorar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nada lhe escapa",
       "feedbackCorrect": "A trombeta alerta porque um povo poderoso avança e nada lhe escapa.",
       "feedbackWrong": {
-        "b": "Atrás fica deserto, não fertilidade.",
-        "c": "É um povo grande e poderoso; os povos tremem.",
-        "d": "A terra muda de Éden a deserto."
+        "a": "Atrás fica deserto, não fertilidade.",
+        "b": "A terra muda de Éden a deserto.",
+        "d": "É um povo grande e poderoso; os povos tremem."
       },
       "hint": "Ligue o Dia próximo ao que o povo deixa atrás de si.",
       "learningObjective": "Relacionar o alerta ao avanço devastador.",
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pela trombeta; o assalto vem por último."
       },
-      "hint": "Comece pela trombeta; o assalto fecha.",
+      "hint": "O alerta no monte santo solta um povo que não quebra a fila.",
       "learningObjective": "Seguir o movimento do alerta ao assalto.",
       "evidence": [
         "Joel 2:1–9"
@@ -587,23 +587,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "nunca"
         },
         {
           "id": "b",
-          "text": "nunca"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "quase"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois o Dia do Senhor vem, já está próximo",
       "feedbackCorrect": "\"Pois\" liga o tremor ao Dia que vem e já está próximo.",
       "feedbackWrong": {
-        "b": "\"Nunca\" não é o marcador em 2:1.",
+        "a": "\"Nunca\" não é o marcador em 2:1.",
         "c": "\"Quase\" não aparece em 2:1."
       },
       "hint": "É a palavra curta antes de \"o Dia do Senhor\".",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dia do Senhor e trevas"
+          "text": "Dia sem juízo algum"
         },
         {
           "id": "b",
-          "text": "Dia só de luz plena"
+          "text": "Dia do Senhor e trevas"
         },
         {
           "id": "c",
-          "text": "Dia sem juízo algum"
+          "text": "Dia só de luz plena"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Dia de escuridão e densas trevas",
       "feedbackCorrect": "Nos dois textos, o Dia do Senhor aparece ligado a trevas, não a alívio fácil.",
       "feedbackWrong": {
-        "b": "Os textos falam de escuridão e trevas.",
-        "c": "O Dia traz juízo, não ausência dele."
+        "a": "O Dia traz juízo, não ausência dele.",
+        "c": "Os textos falam de escuridão e trevas."
       },
       "hint": "Compare a imagem do Dia nos dois profetas.",
       "learningObjective": "Relacionar as trevas do Dia em Joel e Amós.",
@@ -750,7 +750,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Dia próximo exige tremor e não pode ser ignorado"
+          "text": "A trombeta é só festa sem juízo"
         },
         {
           "id": "b",
@@ -758,20 +758,20 @@
         },
         {
           "id": "c",
-          "text": "A trombeta é só festa sem juízo"
+          "text": "O Dia próximo exige tremor e não pode ser ignorado"
         },
         {
           "id": "d",
           "text": "O avanço melhora a terra atrás de si"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Dia do Senhor vem, já está próximo",
       "feedbackCorrect": "O Dia é grande e terrível: alerta, trevas e avanço que nada deixa escapar.",
       "feedbackWrong": {
+        "a": "Há tremor e trevas, não só festa.",
         "b": "O texto diz que o Dia já está próximo.",
-        "c": "Há tremor e trevas, não só festa.",
         "d": "Atrás fica deserto assolado."
       },
       "hint": "Compare cada opção com trombeta, trevas e deserto.",

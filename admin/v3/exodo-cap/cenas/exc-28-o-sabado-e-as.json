@@ -196,26 +196,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sinal"
+          "text": "gerações"
         },
         {
           "id": "b",
-          "text": "sábados"
+          "text": "sinal"
         },
         {
           "id": "c",
-          "text": "gerações"
+          "text": "sábados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é um sinal entre mim e vós",
       "feedbackCorrect": "O sábado é chamado de sinal.",
       "feedbackWrong": {
-        "b": "Sábados é o que se guarda; o nome da relação é sinal.",
-        "c": "Gerações é o alcance; o nome é sinal."
+        "a": "Gerações é o alcance; o nome é sinal.",
+        "c": "Sábados é o que se guarda; o nome da relação é sinal."
       },
-      "hint": "A frase é \"é um ___ entre mim e vós\".",
+      "hint": "Veja o que existe entre o Senhor e o povo nas gerações.",
       "learningObjective": "Identificar a palavra sinal.",
       "evidence": [
         "Êxodo 31:13"
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os artífices do Egito"
+          "text": "Arão no acampamento"
         },
         {
           "id": "b",
@@ -244,23 +244,23 @@
         },
         {
           "id": "c",
-          "text": "O dedo de Deus"
+          "text": "Os artífices do Egito"
         },
         {
           "id": "d",
-          "text": "Arão no acampamento"
+          "text": "O dedo de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "escritas pelo dedo de Deus",
       "feedbackCorrect": "As tábuas foram escritas pelo dedo de Deus.",
       "feedbackWrong": {
-        "a": "Não foram artífices do Egito.",
+        "a": "Arão não escreveu as tábuas.",
         "b": "Não foram os anciãos.",
-        "d": "Arão não escreveu as tábuas."
+        "c": "Não foram artífices do Egito."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note quem escreve nas pedras ao fim da fala no monte.",
       "learningObjective": "Observar a origem das tábuas.",
       "evidence": [
         "Êxodo 31:18"
@@ -326,26 +326,26 @@
       "options": [
         {
           "id": "a",
-          "text": "dedo"
+          "text": "vento"
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "dedo"
         },
         {
           "id": "c",
           "text": "cetro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "escritas pelo dedo de Deus",
       "feedbackCorrect": "Foram escritas pelo dedo de Deus.",
       "feedbackWrong": {
-        "b": "Não é vento.",
+        "a": "Não é vento.",
         "c": "O texto diz dedo."
       },
-      "hint": "A frase é \"pelo ___ de Deus\".",
+      "hint": "Lembre quem age na escrita das tábuas de pedra.",
       "learningObjective": "Lembrar quem escreveu as tábuas.",
       "evidence": [
         "Êxodo 31:18"
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sinal da aliança santa"
+          "text": "Tábuas sem Deus"
         },
         {
           "id": "b",
-          "text": "Tábuas sem Deus"
+          "text": "Sinal da aliança santa"
         },
         {
           "id": "c",
           "text": "Descanso sem aliança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é um sinal entre mim e vós",
       "feedbackCorrect": "O sábado como sinal une aliança e santificação.",
       "feedbackWrong": {
-        "b": "As tábuas vêm do dedo de Deus.",
+        "a": "As tábuas vêm do dedo de Deus.",
         "c": "O texto liga sinal e santificação."
       },
       "hint": "Compare sinal e entrega das tábuas.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sempre"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois em seis dias o Senhor fez",
       "feedbackCorrect": "\"Pois\" introduz a causa na criação.",
       "feedbackWrong": {
-        "b": "Terra é parte da criação; o marcador é pois.",
-        "c": "Sempre é a duração; o motivo começa em pois."
+        "a": "Terra é parte da criação; o marcador é pois.",
+        "b": "Sempre é a duração; o motivo começa em pois."
       },
-      "hint": "Qual palavra precede \"em seis dias\"?",
+      "hint": "Repare no motivo do descanso no sétimo dia.",
       "learningObjective": "Tocar o marcador de causa.",
       "evidence": [
         "Êxodo 31:17"
@@ -493,7 +493,7 @@
         },
         {
           "id": "b",
-          "text": "Para que saibam que o Senhor os santifica"
+          "text": "Para que esqueçam a libertação do Egito"
         },
         {
           "id": "c",
@@ -501,17 +501,17 @@
         },
         {
           "id": "d",
-          "text": "Para que esqueçam a libertação do Egito"
+          "text": "Para que saibam que o Senhor os santifica"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que saibam que eu sou o Senhor, que vos santifica",
       "feedbackCorrect": "O propósito do sinal é saberem que o Senhor santifica.",
       "feedbackWrong": {
         "a": "Há um dia de repouso.",
-        "c": "O sinal aponta ao Senhor.",
-        "d": "Não é para esquecer."
+        "b": "Não é para esquecer.",
+        "c": "O sinal aponta ao Senhor."
       },
       "hint": "Leia a frase iniciada por \"para que\".",
       "learningObjective": "Relacionar sinal e santificação.",
@@ -579,26 +579,26 @@
       "options": [
         {
           "id": "a",
-          "text": "festa"
-        },
-        {
-          "id": "b",
           "text": "aliança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "guerra"
+        },
+        {
+          "id": "c",
+          "text": "festa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como uma aliança perpétua",
       "feedbackCorrect": "Celebram o sábado como aliança perpétua.",
       "feedbackWrong": {
-        "a": "A palavra do texto é aliança.",
-        "c": "Não é guerra."
+        "b": "Não é guerra.",
+        "c": "A palavra do texto é aliança."
       },
-      "hint": "A frase é \"como uma ___ perpétua\".",
+      "hint": "Lembre o que permanece nas gerações de Israel.",
       "learningObjective": "Lembrar o sábado como aliança.",
       "evidence": [
         "Êxodo 31:16"
@@ -627,7 +627,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Construção da torre"
+          "text": "Descanso no sétimo dia"
         },
         {
           "id": "b",
@@ -635,16 +635,16 @@
         },
         {
           "id": "c",
-          "text": "Descanso no sétimo dia"
+          "text": "Construção da torre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "no sétimo dia descansou",
       "feedbackCorrect": "Os dois textos ligam o sétimo dia ao descanso de Deus.",
       "feedbackWrong": {
-        "a": "Não é a torre.",
-        "b": "O elo é o descanso do sétimo dia."
+        "b": "O elo é o descanso do sétimo dia.",
+        "c": "Não é a torre."
       },
       "hint": "O que Deus fez no sétimo dia?",
       "learningObjective": "Relacionar sábado e criação.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "É feriado inventado só por Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Serve para esquecer o Senhor"
-        },
-        {
-          "id": "c",
           "text": "É opcional e sem ligação com a criação"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "É sinal da aliança com o Deus que santifica"
+        },
+        {
+          "id": "c",
+          "text": "Serve para esquecer o Senhor"
+        },
+        {
+          "id": "d",
+          "text": "É feriado inventado só por Moisés"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que saibam que eu sou o Senhor, que vos santifica",
       "feedbackCorrect": "Sinal, santificação e criação sustentam a leitura.",
       "feedbackWrong": {
-        "a": "Vem do Senhor, não só de Moisés.",
-        "b": "O sinal é para conhecer o Senhor.",
-        "c": "O texto liga ao descanso da criação."
+        "a": "O texto liga ao descanso da criação.",
+        "c": "O sinal é para conhecer o Senhor.",
+        "d": "Vem do Senhor, não só de Moisés."
       },
       "hint": "Una sinal, santifica e criação.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "santifica"
+          "text": "esquece"
         },
         {
           "id": "b",
-          "text": "vende"
+          "text": "santifica"
         },
         {
           "id": "c",
-          "text": "esquece"
+          "text": "vende"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que vos santifica",
       "feedbackCorrect": "O Senhor é quem santifica o povo.",
       "feedbackWrong": {
-        "b": "O verbo é santifica.",
-        "c": "Não esquece; santifica."
+        "a": "Não esquece; santifica.",
+        "c": "O verbo é santifica."
       },
       "hint": "O fim do versículo: que vos ___.",
       "learningObjective": "Lembrar o termo da santificação.",
@@ -885,24 +885,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Quebrar as tábuas"
+          "text": "Guardar o sábado santo"
         },
         {
           "id": "b",
-          "text": "Adorar o bezerro"
+          "text": "Quebrar as tábuas"
         },
         {
           "id": "c",
-          "text": "Guardar o sábado santo"
+          "text": "Adorar o bezerro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "guardareis os meus sábados",
       "feedbackCorrect": "Os dois textos mandam guardar o sábado santificado.",
       "feedbackWrong": {
-        "a": "O elo é guardar o sábado.",
-        "b": "Não é o bezerro nestes textos."
+        "b": "O elo é guardar o sábado.",
+        "c": "Não é o bezerro nestes textos."
       },
       "hint": "Que ordem os dois textos repetem?",
       "learningObjective": "Ligar o sábado em Êxodo e Deuteronômio.",

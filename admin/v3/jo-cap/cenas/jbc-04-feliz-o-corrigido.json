@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "a correção"
+          "text": "o homem"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "o homem"
+          "text": "a correção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não desprezes a correção do Todo-Poderoso",
       "feedbackCorrect": "O aviso é não desprezar a correção.",
       "feedbackWrong": {
-        "b": "É o adjetivo inicial, não o objeto do aviso.",
-        "c": "É quem recebe; o objeto é a correção."
+        "a": "É quem recebe; o objeto é a correção.",
+        "b": "É o adjetivo inicial, não o objeto do aviso."
       },
       "hint": "Olhe depois de \"não desprezes\".",
       "learningObjective": "Tocar o objeto do aviso.",
@@ -240,11 +240,11 @@
         },
         {
           "id": "b",
-          "text": "Somente destroem"
+          "text": "Abandonam a ferida"
         },
         {
           "id": "c",
-          "text": "Abandonam a ferida"
+          "text": "Somente destroem"
         },
         {
           "id": "d",
@@ -256,11 +256,11 @@
       "evidenceSpan": "as Suas mãos curam",
       "feedbackCorrect": "O contraste fecha com cura.",
       "feedbackWrong": {
-        "b": "Há cura, não só destruição.",
-        "c": "Ele enfaixa e cura.",
+        "b": "Ele enfaixa e cura.",
+        "c": "Há cura, não só destruição.",
         "d": "O texto afirma cuidado, não esquecimento."
       },
-      "hint": "Fim do versículo.",
+      "hint": "Repare no que as mãos fazem depois de ferir.",
       "learningObjective": "Registrar o cuidado após a ferida.",
       "evidence": [
         "Jó 5:18"
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "disciplina"
+          "text": "abandono"
         },
         {
           "id": "b",
-          "text": "abandono"
+          "text": "disciplina"
         },
         {
           "id": "c",
           "text": "esquecimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a quem Deus disciplina",
       "feedbackCorrect": "A palavra-chave é disciplina.",
       "feedbackWrong": {
-        "b": "Não há abandono neste versículo.",
+        "a": "Não há abandono neste versículo.",
         "c": "O texto fala de disciplina, não de esquecimento."
       },
       "hint": "Fim da primeira cláusula.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Só castigo sem fim"
+          "text": "Cura sem qualquer dor"
         },
         {
           "id": "c",
-          "text": "Cura sem qualquer dor"
+          "text": "Só castigo sem fim"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "Ele fere, mas as Suas mãos curam",
       "feedbackCorrect": "O contraste une ferida e cura.",
       "feedbackWrong": {
-        "b": "Há cura no texto.",
-        "c": "Há ferida antes da cura."
+        "b": "Há ferida antes da cura.",
+        "c": "Há cura no texto."
       },
       "hint": "Leia o contraste com \"mas\".",
       "learningObjective": "Ligar o versículo ao insight da cena.",
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "mãos"
         },
         {
           "id": "b",
-          "text": "ferida"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "mãos"
+          "text": "ferida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele fere, mas as Suas mãos curam",
       "feedbackCorrect": "\"Mas\" é o marcador do contraste.",
       "feedbackWrong": {
-        "b": "É o objeto da ação, não o marcador.",
-        "c": "Faz parte da cura; o marcador é \"mas\"."
+        "a": "Faz parte da cura; o marcador é \"mas\".",
+        "c": "É o objeto da ação, não o marcador."
       },
       "hint": "Entre \"fere\" e \"as Suas mãos\".",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -489,28 +489,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque há bem-aventurança, não se deve desprezar a correção"
+          "text": "Correção e bem-aventurança nunca se encontram"
         },
         {
           "id": "b",
-          "text": "A disciplina prova que Deus se foi"
+          "text": "Há bênção, logo não despreze a correção"
         },
         {
           "id": "c",
-          "text": "Correção e bem-aventurança nunca se encontram"
+          "text": "A disciplina prova que Deus se foi"
         },
         {
           "id": "d",
           "text": "Só os ímpios recebem disciplina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "portanto, não desprezes a correção do Todo-Poderoso",
       "feedbackCorrect": "O \"portanto\" liga bem-aventurança e o aviso.",
       "feedbackWrong": {
-        "b": "O tom é de presença disciplinadora, não de ausência.",
-        "c": "Elifaz une as duas.",
+        "a": "Elifaz une as duas.",
+        "c": "O tom é de presença disciplinadora, não de ausência.",
         "d": "Ele fala do homem disciplinado em geral."
       },
       "hint": "Veja o \"portanto\".",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Disciplina do Pai"
-        },
-        {
-          "id": "b",
           "text": "Festa da colheita"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Trono dos anjos"
+        },
+        {
+          "id": "c",
+          "text": "Disciplina do Pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não desprezes a correção do Todo-Poderoso",
       "feedbackCorrect": "Ambos tratam da correção de Deus como cuidado paternal.",
       "feedbackWrong": {
-        "b": "Não há colheita neste paralelo.",
-        "c": "Não há trono neste cruzamento."
+        "a": "Não há colheita neste paralelo.",
+        "b": "Não há trono neste cruzamento."
       },
       "hint": "Pense no tom de Hebreus sobre filhos e disciplina.",
       "learningObjective": "Cruzar a disciplina divina.",
@@ -723,7 +723,7 @@
         "b": "É a ferida; a sustentação do cuidado está na cura.",
         "c": "Abre a frase; o cuidado está no fim."
       },
-      "hint": "Fim do versículo.",
+      "hint": "Olhe o cuidado que vem depois da ferida.",
       "learningObjective": "Tocar a evidência do cuidado.",
       "evidence": [
         "Jó 5:18"
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus pode ferir e também curar; correção não é abandono"
-        },
-        {
-          "id": "b",
           "text": "Deus só fere e nunca cuida"
         },
         {
+          "id": "b",
+          "text": "Aceitar correção é desprezar o Todo-Poderoso"
+        },
+        {
           "id": "c",
-          "text": "Disciplina prova que Jó é ímpio sem dúvida"
+          "text": "Deus pode ferir e também curar; correção não é abandono"
         },
         {
           "id": "d",
-          "text": "Aceitar correção é desprezar o Todo-Poderoso"
+          "text": "Disciplina prova que Jó é ímpio sem dúvida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele fere, mas as Suas mãos curam",
       "feedbackCorrect": "O contraste e o aviso sustentam correção com cuidado.",
       "feedbackWrong": {
-        "b": "O texto afirma cura.",
-        "c": "Não há veredito absoluto sobre Jó aqui.",
-        "d": "O aviso é o oposto: não desprezar."
+        "a": "O texto afirma cura.",
+        "b": "O aviso é o oposto: não desprezar.",
+        "d": "Não há veredito absoluto sobre Jó aqui."
       },
       "hint": "Una 5:17 e 5:18.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "enfaixa"
+          "text": "esquece"
         },
         {
           "id": "b",
-          "text": "abandona"
+          "text": "enfaixa"
         },
         {
           "id": "c",
-          "text": "esquece"
+          "text": "abandona"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele mesmo a enfaixa",
       "feedbackCorrect": "\"Enfaixa\" carrega o cuidado após ferir.",
       "feedbackWrong": {
-        "b": "Não há abandono neste versículo.",
-        "c": "O texto fala de enfaixar e curar."
+        "a": "O texto fala de enfaixar e curar.",
+        "c": "Não há abandono neste versículo."
       },
       "hint": "Depois de \"faz a ferida\".",
       "learningObjective": "Lembrar o termo do cuidado.",

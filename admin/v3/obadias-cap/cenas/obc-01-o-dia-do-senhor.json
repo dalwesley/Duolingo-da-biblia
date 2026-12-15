@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o fim de 1:10: serás exterminado para sempre."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "A violência contra Jacó cobre de vergonha.",
       "learningObjective": "Observar o destino anunciado a Edom.",
       "evidence": [
         "Obadias 1:10"
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Construirão cidades"
-        },
-        {
-          "id": "b",
-          "text": "Beberão continuamente"
-        },
-        {
-          "id": "c",
           "text": "Oferecerão sacrifícios"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Construirão cidades"
+        },
+        {
+          "id": "c",
           "text": "Fugirão para as montanhas"
+        },
+        {
+          "id": "d",
+          "text": "Beberão continuamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "todas as nações beberão continuamente",
       "feedbackCorrect": "O versículo diz que todas as nações beberão continuamente.",
       "feedbackWrong": {
-        "a": "O versículo não fala de construir cidades.",
-        "c": "O versículo não fala de sacrifícios.",
-        "d": "O versículo não fala de fuga para as montanhas."
+        "a": "O versículo não fala de sacrifícios.",
+        "b": "O versículo não fala de construir cidades.",
+        "c": "O versículo não fala de fuga para as montanhas."
       },
       "hint": "Leia o verbo que se repete no versículo.",
       "learningObjective": "Observar o que as nações farão.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "reis"
+          "text": "filhos"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "reis"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "farei perecer os sábios de Edom",
       "feedbackCorrect": "O Senhor fará perecer os sábios de Edom.",
       "feedbackWrong": {
-        "a": "\"Reis\" não aparece em 1:8; o texto fala de outro grupo de Edom.",
-        "c": "\"Filhos\" não aparece em 1:8; o texto fala de outro grupo de Edom."
+        "a": "\"Filhos\" não aparece em 1:8; o texto fala de outro grupo de Edom.",
+        "c": "\"Reis\" não aparece em 1:8; o texto fala de outro grupo de Edom."
       },
       "hint": "Pense em quem tinha fama de inteligência.",
       "learningObjective": "Lembrar quem o Senhor fará perecer em Edom.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Um dia de festa para Edom"
-        },
-        {
-          "id": "b",
           "text": "Deus julga as nações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Um dia só para o templo"
+        },
+        {
+          "id": "c",
+          "text": "Um dia de festa para Edom"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Dia do Senhor está prestes a vir sobre todas as nações",
       "feedbackCorrect": "O Dia do Senhor é o dia do juízo, e vem sobre todas as nações.",
       "feedbackWrong": {
-        "a": "Para Edom, o Dia do Senhor é juízo, não festa.",
-        "c": "O texto diz que o Dia vem sobre todas as nações, não só sobre o templo."
+        "b": "O texto diz que o Dia vem sobre todas as nações, não só sobre o templo.",
+        "c": "Para Edom, o Dia do Senhor é juízo, não festa."
       },
       "hint": "Veja sobre quem o dia vem.",
       "learningObjective": "Ligar Obadias 1:15 ao sentido do Dia do Senhor.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "monte"
+          "text": "Porque"
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "monte"
         },
         {
           "id": "c",
           "text": "continuamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque, assim como vocês beberam",
       "feedbackCorrect": "\"Porque\" abre a razão: o que foi bebido no monte santo volta às nações.",
       "feedbackWrong": {
-        "a": "\"Monte\" é o lugar onde beberam, não a palavra que dá a razão.",
+        "b": "\"Monte\" é o lugar onde beberam, não a palavra que dá a razão.",
         "c": "\"Continuamente\" diz como as nações beberão, não a razão."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Beber no monte santo se repete para todas as nações.",
       "learningObjective": "Reconhecer o marcador que introduz a razão do juízo.",
       "evidence": [
         "Obadias 1:16"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O juízo devolve a Edom o mesmo que ele fez"
-        },
-        {
-          "id": "b",
           "text": "O juízo não tem relação com os atos de Edom"
         },
         {
+          "id": "b",
+          "text": "O juízo vale só para Jacó, não para Edom"
+        },
+        {
           "id": "c",
-          "text": "O juízo é adiado até Edom se arrepender"
+          "text": "O juízo devolve a Edom o mesmo que ele fez"
         },
         {
           "id": "d",
-          "text": "O juízo vale só para Jacó, não para Edom"
+          "text": "O juízo é adiado até Edom se arrepender"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como tu fizeste, assim também será feito a ti",
       "feedbackCorrect": "O juízo é proporcional: o que Edom fez volta sobre ele.",
       "feedbackWrong": {
-        "b": "O texto liga o juízo aos atos: \"como tu fizeste\".",
-        "c": "O versículo não fala de adiamento nem de arrependimento.",
-        "d": "O juízo é anunciado contra Edom e as nações, não contra Jacó."
+        "a": "O texto liga o juízo aos atos: \"como tu fizeste\".",
+        "b": "O juízo é anunciado contra Edom e as nações, não contra Jacó.",
+        "d": "O versículo não fala de adiamento nem de arrependimento."
       },
       "hint": "Compare o que Edom fez com o que será feito.",
       "learningObjective": "Relacionar a ação de Edom com o juízo anunciado.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "então"
+          "text": "assim"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "então"
         },
         {
           "id": "c",
-          "text": "assim"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como tu fizeste, assim também será feito a ti",
       "feedbackCorrect": "A palavra liga as duas partes da comparação: ato e resposta.",
       "feedbackWrong": {
-        "a": "\"Então\" marcaria só o tempo; o texto compara duas coisas.",
-        "b": "\"Porém\" marcaria contraste; o texto faz uma comparação."
+        "b": "\"Então\" marcaria só o tempo; o texto compara duas coisas.",
+        "c": "\"Porém\" marcaria contraste; o texto faz uma comparação."
       },
       "hint": "Ela vem entre as duas partes da comparação.",
       "learningObjective": "Lembrar a palavra que liga o ato de Edom à resposta.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A sorte decide o castigo"
+          "text": "Colhe-se o que se semeia"
         },
         {
           "id": "b",
-          "text": "Deus esquece o que fazemos"
+          "text": "A sorte decide o castigo"
         },
         {
           "id": "c",
-          "text": "Colhe-se o que se semeia"
+          "text": "Deus esquece o que fazemos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como tu fizeste, assim também será feito a ti",
       "feedbackCorrect": "Nos dois textos, o resultado acompanha o que se fez.",
       "feedbackWrong": {
-        "a": "Nos dois textos, o resultado vem do que foi feito, e não da sorte.",
-        "b": "Nos dois textos, Deus não esquece o que foi feito."
+        "b": "Nos dois textos, o resultado vem do que foi feito, e não da sorte.",
+        "c": "Nos dois textos, Deus não esquece o que foi feito."
       },
       "hint": "Compare o que volta sobre quem age.",
       "learningObjective": "Relacionar o juízo de Obadias com a colheita de Gálatas.",
@@ -716,20 +716,20 @@
         },
         {
           "id": "b",
-          "text": "tua cabeça"
+          "text": "Dia do Senhor"
         },
         {
           "id": "c",
-          "text": "Dia do Senhor"
+          "text": "tua cabeça"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a tua maldade retornará sobre a tua cabeça",
       "feedbackCorrect": "A maldade \"retornará sobre a tua cabeça\": volta ao próprio autor.",
       "feedbackWrong": {
         "a": "\"Todas as nações\" mostra o alcance do Dia, não o mal voltando.",
-        "c": "\"Dia do Senhor\" é o momento do juízo, não onde o mal recai."
+        "b": "\"Dia do Senhor\" é o momento do juízo, não onde o mal recai."
       },
       "hint": "Procure para onde a maldade volta.",
       "learningObjective": "Sustentar com o texto que o mal recai sobre quem o faz.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada povo colhe o que fez, sob o Dia do Senhor"
+          "text": "A sabedoria humana livra do juízo do Senhor"
         },
         {
           "id": "b",
-          "text": "O juízo é só contra Edom, e as outras nações escapam"
-        },
-        {
-          "id": "c",
           "text": "O castigo de Edom não tem relação com o que ele fez"
         },
         {
+          "id": "c",
+          "text": "Cada povo colhe o que fez, sob o Dia do Senhor"
+        },
+        {
           "id": "d",
-          "text": "A sabedoria humana livra do juízo do Senhor"
+          "text": "O juízo é só contra Edom, e as outras nações escapam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como tu fizeste, assim também será feito a ti",
       "feedbackCorrect": "O texto liga o juízo ao que cada povo fez, e ele vem sobre todas as nações.",
       "feedbackWrong": {
-        "b": "O Dia do Senhor vem sobre todas as nações, não só sobre Edom.",
-        "c": "O texto diz: como tu fizeste, assim será feito a ti.",
-        "d": "Em 1:8 o Senhor faz perecer até a sabedoria de Edom."
+        "a": "Em 1:8 o Senhor faz perecer até a sabedoria de Edom.",
+        "b": "O texto diz: como tu fizeste, assim será feito a ti.",
+        "d": "O Dia do Senhor vem sobre todas as nações, não só sobre Edom."
       },
       "hint": "Compare cada opção com o começo e o fim do trecho.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o juízo.",
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "Cálice do juízo para as nações"
+          "text": "Bênção para os fiéis de Edom"
         },
         {
           "id": "c",
-          "text": "Bênção para os fiéis de Edom"
+          "text": "Cálice do juízo para as nações"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todas as nações beberão continuamente",
       "feedbackCorrect": "Nos dois textos, as nações bebem o cálice do juízo do Senhor.",
       "feedbackWrong": {
         "a": "Beber, nos dois textos, é sofrer o juízo, e não festejar.",
-        "c": "Nenhum dos textos fala de bênção para Edom: falam de juízo."
+        "b": "Nenhum dos textos fala de bênção para Edom: falam de juízo."
       },
       "hint": "Veja o que as nações recebem para beber.",
       "learningObjective": "Ligar o beber das nações ao cálice do juízo.",

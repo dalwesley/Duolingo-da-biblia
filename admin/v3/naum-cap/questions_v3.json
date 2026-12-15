@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Para se irar"
+        "text": "Para ouvir o mar"
       },
       {
         "id": "b",
@@ -97,20 +97,20 @@
       },
       {
         "id": "c",
-        "text": "Para ouvir o mar"
+        "text": "Para se irar"
       },
       {
         "id": "d",
         "text": "Para esquecer o culpado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é lento para se irar",
     "feedbackCorrect": "Ele é lento para se irar, mas grande em poder.",
     "feedbackWrong": {
+      "a": "Ele repreende o mar; não é lentidão para ouvi-lo.",
       "b": "O texto não fala de salvar Nínive.",
-      "c": "Ele repreende o mar; não é lentidão para ouvi-lo.",
       "d": "Ele jamais considera inocente o culpado."
     },
     "hint": "Veja o começo do versículo.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "amigo"
+        "text": "servo"
       },
       {
         "id": "b",
@@ -187,7 +187,7 @@
       },
       {
         "id": "c",
-        "text": "servo"
+        "text": "amigo"
       }
     ],
     "correctOptionId": "b",
@@ -195,8 +195,8 @@
     "evidenceSpan": "jamais considera inocente o culpado",
     "feedbackCorrect": "Ele não considera inocente o culpado.",
     "feedbackWrong": {
-      "a": "\"Amigo\" não aparece nessa frase.",
-      "c": "\"Servo\" não aparece nessa frase."
+      "a": "\"Servo\" não aparece nessa frase.",
+      "c": "\"Amigo\" não aparece nessa frase."
     },
     "hint": "É o substantivo no fim dessa frase.",
     "learningObjective": "Lembrar quem não é inocentado.",
@@ -231,11 +231,11 @@
       },
       {
         "id": "b",
-        "text": "Inocência automática de Nínive"
+        "text": "Fim de toda angústia humana"
       },
       {
         "id": "c",
-        "text": "Fim de toda angústia humana"
+        "text": "Inocência automática de Nínive"
       }
     ],
     "correctOptionId": "a",
@@ -243,8 +243,8 @@
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "No juízo sobre Nínive, há abrigo para quem se refugia nele.",
     "feedbackWrong": {
-      "b": "O culpado não é considerado inocente.",
-      "c": "Há dia da angústia; o Senhor é fortaleza nele."
+      "b": "Há dia da angústia; o Senhor é fortaleza nele.",
+      "c": "O culpado não é considerado inocente."
     },
     "hint": "Veja quem o Senhor conhece.",
     "learningObjective": "Ligar juízo e refúgio.",
@@ -302,23 +302,23 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "lento"
       },
       {
         "id": "b",
-        "text": "lento"
+        "text": "mas"
       },
       {
         "id": "c",
         "text": "nuvens"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "lento para se irar, mas grande em poder",
     "feedbackCorrect": "\"Mas\" marca o contraste: lento, mas grande em poder.",
     "feedbackWrong": {
-      "b": "\"Lento\" é o primeiro polo, não o marcador.",
+      "a": "\"Lento\" é o primeiro polo, não o marcador.",
       "c": "\"Nuvens\" aparece depois, na imagem da marcha."
     },
     "hint": "É a palavra entre lentidão e poder.",
@@ -342,29 +342,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Furor contra o culpado; fortaleza para quem se refugia"
+        "text": "O furor e a bondade se anulam"
       },
       {
         "id": "b",
-        "text": "Só bondade, sem nenhum juízo"
-      },
-      {
-        "id": "c",
         "text": "Só furor, sem nenhum abrigo"
       },
       {
+        "id": "c",
+        "text": "Só bondade, sem nenhum juízo"
+      },
+      {
         "id": "d",
-        "text": "O furor e a bondade se anulam"
+        "text": "Ira ao culpado e força ao refugiado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "O Senhor é bom, é fortaleza no dia da angústia",
     "feedbackCorrect": "O furor é irresistível contra o adversário; a bondade abriga quem se refugia.",
     "feedbackWrong": {
-      "b": "Há furor e vingança no trecho.",
-      "c": "1:7 afirma bondade e fortaleza.",
-      "d": "O texto apresenta os dois lados, não anulação."
+      "a": "O texto apresenta os dois lados, não anulação.",
+      "b": "1:7 afirma bondade e fortaleza.",
+      "c": "Há furor e vingança no trecho."
     },
     "hint": "Ligue 1:6 a 1:7.",
     "learningObjective": "Relacionar furor e fortaleza.",
@@ -410,7 +410,7 @@
     "feedbackWrong": {
       "default": "Zelo primeiro; a fortaleza fecha."
     },
-    "hint": "Comece pelo Deus zeloso.",
+    "hint": "O zelo que não inocenta o culpado ainda é abrigo.",
     "learningObjective": "Seguir o movimento do caráter do Senhor.",
     "evidence": [
       "Naum 1:2–7"
@@ -436,20 +436,20 @@
       },
       {
         "id": "b",
-        "text": "grande"
+        "text": "curto"
       },
       {
         "id": "c",
-        "text": "curto"
+        "text": "grande"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas grande em poder",
     "feedbackCorrect": "Ele é grande em poder.",
     "feedbackWrong": {
       "a": "\"Fraco\" é o oposto do texto.",
-      "c": "\"Curto\" não descreve o poder."
+      "b": "\"Curto\" não descreve o poder."
     },
     "hint": "É o adjetivo ligado a poder.",
     "learningObjective": "Lembrar o adjetivo do poder.",
@@ -556,26 +556,26 @@
     "options": [
       {
         "id": "a",
-        "text": "nele se refugiam"
+        "text": "é bom"
       },
       {
         "id": "b",
-        "text": "dia da angústia"
+        "text": "nele se refugiam"
       },
       {
         "id": "c",
-        "text": "é bom"
+        "text": "dia da angústia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "Ele conhece os que nele se refugiam.",
     "feedbackWrong": {
-      "b": "O dia da angústia é o tempo, não o grupo.",
-      "c": "\"É bom\" abre o versículo; o fim fala de quem se refugia."
+      "a": "\"É bom\" abre o versículo; o fim fala de quem se refugia.",
+      "c": "O dia da angústia é o tempo, não o grupo."
     },
-    "hint": "Procure o fim do versículo.",
+    "hint": "A fortaleza vale no dia da angústia.",
     "learningObjective": "Sustentar com o texto quem é conhecido.",
     "evidence": [
       "Naum 1:7"
@@ -596,7 +596,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Julga o culpado e abriga quem nele se refugia"
+        "text": "Trata Nínive e os fiéis do mesmo modo"
       },
       {
         "id": "b",
@@ -604,21 +604,21 @@
       },
       {
         "id": "c",
-        "text": "Só se ira e não conhece ninguém"
+        "text": "Julga o culpado e abriga quem nele se refugia"
       },
       {
         "id": "d",
-        "text": "Trata Nínive e os fiéis do mesmo modo"
+        "text": "Só se ira e não conhece ninguém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O Senhor é bom, é fortaleza no dia da angústia",
     "feedbackCorrect": "Ele julga o culpado e abriga quem nele se refugia.",
     "feedbackWrong": {
+      "a": "Há sentença sobre Nínive e abrigo aos que se refugiam.",
       "b": "Há furor e vingança no texto.",
-      "c": "Ele conhece os que nele se refugiam.",
-      "d": "Há sentença sobre Nínive e abrigo aos que se refugiam."
+      "d": "Ele conhece os que nele se refugiam."
     },
     "hint": "Ligue 1:3 e 1:7.",
     "learningObjective": "Escolher a leitura de juízo com refúgio.",
@@ -688,23 +688,23 @@
     "options": [
       {
         "id": "a",
-        "text": "fogem"
+        "text": "refugiam"
       },
       {
         "id": "b",
-        "text": "refugiam"
+        "text": "fogem"
       },
       {
         "id": "c",
         "text": "esquecem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "Eles se refugiam nele.",
     "feedbackWrong": {
-      "a": "\"Fogem\" não é o verbo do fim de 1:7.",
+      "b": "\"Fogem\" não é o verbo do fim de 1:7.",
       "c": "\"Esquecem\" é o oposto da confiança."
     },
     "hint": "É o verbo no fim do versículo.",
@@ -736,24 +736,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor abriga seu povo"
-      },
-      {
-        "id": "b",
         "text": "Senhor abandona Sião"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Senhor inocenta Nínive"
+      },
+      {
+        "id": "c",
+        "text": "Senhor abriga seu povo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é fortaleza no dia da angústia",
     "feedbackCorrect": "Nos dois textos, o Senhor é abrigo do seu povo no dia terrível.",
     "feedbackWrong": {
-      "b": "Os textos afirmam abrigo, não abandono.",
-      "c": "Nínive é julgada; o abrigo é para quem se refugia."
+      "a": "Os textos afirmam abrigo, não abandono.",
+      "b": "Nínive é julgada; o abrigo é para quem se refugia."
     },
     "hint": "Compare fortaleza e refúgio.",
     "learningObjective": "Ligar Naum ao refúgio em Joel.",
@@ -812,7 +812,7 @@
     "options": [
       {
         "id": "a",
-        "text": "palácio"
+        "text": "comportas"
       },
       {
         "id": "b",
@@ -820,16 +820,16 @@
       },
       {
         "id": "c",
-        "text": "comportas"
+        "text": "palácio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o palácio será arrasado",
     "feedbackCorrect": "O que cai é o palácio, símbolo do poder da cidade.",
     "feedbackWrong": {
-      "b": "O rio abre as comportas; o que é arrasado vem depois.",
-      "c": "As comportas se abrem; o alvo do arrasar é outro."
+      "a": "As comportas se abrem; o alvo do arrasar é outro.",
+      "b": "O rio abre as comportas; o que é arrasado vem depois."
     },
     "hint": "Procure o substantivo no fim do versículo.",
     "learningObjective": "Identificar o que o juízo arrasa.",
@@ -852,28 +852,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A prata e o ouro"
+        "text": "Apenas os carros das praças"
       },
       {
         "id": "b",
-        "text": "Só as videiras de Jacó"
+        "text": "A prata e o ouro"
       },
       {
         "id": "c",
-        "text": "Apenas os carros das praças"
+        "text": "Só as videiras de Jacó"
       },
       {
         "id": "d",
         "text": "Somente as muralhas do rio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Saqueiem a prata, saqueiem o ouro",
     "feedbackCorrect": "O texto manda saquear prata e ouro: os tesouros não se acabam.",
     "feedbackWrong": {
-      "b": "As videiras aparecem em 2:2 como o que os saqueadores destruíram.",
-      "c": "Os carros descrevem o ataque; o saque é de prata e ouro.",
+      "a": "Os carros descrevem o ataque; o saque é de prata e ouro.",
+      "c": "As videiras aparecem em 2:2 como o que os saqueadores destruíram.",
       "d": "O rio abre comportas; o saque é dos tesouros."
     },
     "hint": "Leia os dois objetos do verbo saquear.",
@@ -942,26 +942,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Cheia"
+        "text": "Segura"
       },
       {
         "id": "b",
-        "text": "Vazia"
+        "text": "Cheia"
       },
       {
         "id": "c",
-        "text": "Segura"
+        "text": "Vazia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vazia desolada e exaurida ficará",
     "feedbackCorrect": "A cidade temida fica vazia, desolada e exaurida.",
     "feedbackWrong": {
-      "a": "O texto não diz cheia; começa com vazia.",
-      "c": "Segura é o oposto do pânico descrito no versículo."
+      "a": "Segura é o oposto do pânico descrito no versículo.",
+      "b": "O texto não diz cheia; começa com vazia."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "O coração derretido e os joelhos em tremor pintam a cidade.",
     "learningObjective": "Lembrar o estado final de Nínive.",
     "evidence": [
       "Naum 2:10"
@@ -1065,23 +1065,23 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "valentes"
       },
       {
         "id": "b",
-        "text": "valentes"
+        "text": "mas"
       },
       {
         "id": "c",
         "text": "muro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas eles tropeçarão em seu caminho",
     "feedbackCorrect": "\"Mas\" vira a cena: lembrar os valentes não evita o tropeço.",
     "feedbackWrong": {
-      "b": "\"Valentes\" é o sujeito; o contraste vem na palavra curta.",
+      "a": "\"Valentes\" é o sujeito; o contraste vem na palavra curta.",
       "c": "\"Muro\" é o destino; o contraste já veio antes."
     },
     "hint": "Procure a palavra curta depois da vírgula.",
@@ -1105,11 +1105,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Era como tanque de águas; agora fogem e ninguém volta"
+        "text": "Sempre foi vazia e agora se enche de forças"
       },
       {
         "id": "b",
-        "text": "Sempre foi vazia e agora se enche de forças"
+        "text": "Continua cheia e ninguém consegue sair"
       },
       {
         "id": "c",
@@ -1117,17 +1117,17 @@
       },
       {
         "id": "d",
-        "text": "Continua cheia e ninguém consegue sair"
+        "text": "Era como tanque de águas; agora fogem e ninguém volta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "tem sido como um tanque de águas; mas, agora, fogem",
     "feedbackCorrect": "O contraste é claro: abundância antiga, fuga presente.",
     "feedbackWrong": {
-      "b": "O texto diz o contrário: era cheia e agora fogem.",
-      "c": "O texto compara a cidade a um tanque de águas.",
-      "d": "Agora fogem; ninguém se volta ao chamado."
+      "a": "O texto diz o contrário: era cheia e agora fogem.",
+      "b": "Agora fogem; ninguém se volta ao chamado.",
+      "c": "O texto compara a cidade a um tanque de águas."
     },
     "hint": "Compare \"tem sido\" com \"agora\".",
     "learningObjective": "Relacionar o passado abundante com a fuga atual.",
@@ -1173,7 +1173,7 @@
     "feedbackWrong": {
       "default": "Comece pelo rio e o palácio; o vazio fecha."
     },
-    "hint": "A abertura do rio vem antes do saque.",
+    "hint": "As comportas derrubam o palácio enquanto a rainha sai presa.",
     "learningObjective": "Compreender o avanço da queda de Nínive.",
     "evidence": [
       "Naum 2:6–7"
@@ -1195,24 +1195,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vencerão"
-      },
-      {
-        "id": "b",
         "text": "tropeçarão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "descansarão"
+      },
+      {
+        "id": "c",
+        "text": "vencerão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas eles tropeçarão em seu caminho",
     "feedbackCorrect": "Eles tropeçarão: a força lembrada não impede a queda.",
     "feedbackWrong": {
-      "a": "O texto não fala de vitória dos valentes aqui.",
-      "c": "Não há descanso; há tropeço e inimigo preparado."
+      "b": "Não há descanso; há tropeço e inimigo preparado.",
+      "c": "O texto não fala de vitória dos valentes aqui."
     },
     "hint": "É o verbo depois do \"mas\".",
     "learningObjective": "Lembrar a ação que marca o fracasso dos valentes.",
@@ -1243,23 +1243,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Nínive feita desolação"
+        "text": "Nínive eternamente segura"
       },
       {
         "id": "b",
-        "text": "Nínive eternamente segura"
+        "text": "Nínive feita desolação"
       },
       {
         "id": "c",
         "text": "Nínive sem qualquer juízo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Vazia desolada e exaurida ficará",
     "feedbackCorrect": "Os dois textos apontam Nínive desolada pelo juízo do Senhor.",
     "feedbackWrong": {
-      "b": "Ambos anunciam ruína, não segurança eterna.",
+      "a": "Ambos anunciam ruína, não segurança eterna.",
       "c": "Sofonias e Naum anunciam juízo sobre a cidade."
     },
     "hint": "Compare o destino de Nínive nos dois textos.",
@@ -1319,26 +1319,26 @@
     "options": [
       {
         "id": "a",
-        "text": "exaurida ficará"
+        "text": "rostos de todos"
       },
       {
         "id": "b",
-        "text": "joelhos tremem"
+        "text": "exaurida ficará"
       },
       {
         "id": "c",
-        "text": "rostos de todos"
+        "text": "joelhos tremem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Vazia desolada e exaurida ficará",
     "feedbackCorrect": "O veredito da cidade é: vazia, desolada e exaurida.",
     "feedbackWrong": {
-      "b": "Os joelhos descrevem o pânico das pessoas, não o estado da cidade.",
-      "c": "Os rostos mostram o medo; o estado da cidade está no começo."
+      "a": "Os rostos mostram o medo; o estado da cidade está no começo.",
+      "c": "Os joelhos descrevem o pânico das pessoas, não o estado da cidade."
     },
-    "hint": "Olhe o começo do versículo.",
+    "hint": "Os rostos pálidos e a angústia nos quadris mostram a cidade.",
     "learningObjective": "Sustentar com o texto o esvaziamento de Nínive.",
     "evidence": [
       "Naum 2:10"
@@ -1359,29 +1359,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A cidade temida é esvaziada; o juízo do Senhor não falha"
+        "text": "O saque é só imagem; a cidade continua cheia"
       },
       {
         "id": "b",
-        "text": "Os valentes garantem que Nínive nunca cai"
-      },
-      {
-        "id": "c",
         "text": "O Senhor restaura Nínive em vez de Jacó"
       },
       {
+        "id": "c",
+        "text": "Os valentes garantem que Nínive nunca cai"
+      },
+      {
         "id": "d",
-        "text": "O saque é só imagem; a cidade continua cheia"
+        "text": "A cidade temida é esvaziada; o juízo do Senhor não falha"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Vazia desolada e exaurida ficará",
     "feedbackCorrect": "Do alerta à ruína, o texto mostra Nínive esvaziada de fato.",
     "feedbackWrong": {
-      "b": "Os valentes tropeçam e acham o inimigo preparado.",
-      "c": "2:2 fala da restauração de Jacó, não de Nínive.",
-      "d": "2:9–10 descreve saque real e cidade vazia."
+      "a": "2:9–10 descreve saque real e cidade vazia.",
+      "b": "2:2 fala da restauração de Jacó, não de Nínive.",
+      "c": "Os valentes tropeçam e acham o inimigo preparado."
     },
     "hint": "Ligue o começo do ataque ao fim vazio.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o juízo.",
@@ -1427,7 +1427,7 @@
     "feedbackWrong": {
       "default": "Siga: Naum 2:10, Sofonias 2:13 e Apocalipse 18:2."
     },
-    "hint": "Parta de Naum e avance na Escritura.",
+    "hint": "O vazio da cidade violenta ecoa longe dali.",
     "learningObjective": "Ver a queda de Nínive no fio bíblico do juízo.",
     "evidence": [
       "Naum 2:10",
@@ -1442,35 +1442,35 @@
     "difficulty": "profundezas",
     "type": "complete",
     "skill": "interpret",
-    "question": "Em Naum 2:9, que verbo no imperativo abre a ordem sobre os tesouros?",
-    "prompt": "Em Naum 2:9, que verbo no imperativo abre a ordem sobre os tesouros?",
-    "cue": "Em Naum 2:9, que verbo no imperativo abre a ordem sobre os tesouros?",
+    "question": "Em Naum 2:9, o saque nomeia qual metal claro?",
+    "prompt": "Em Naum 2:9, o saque nomeia qual metal claro?",
+    "cue": "Em Naum 2:9, o saque nomeia qual metal claro?",
     "verseRef": "Naum 2:9",
     "passageText": "Saqueiem a prata, saqueiem o ouro, pois os tesouros não se acabam; há uma profusão de todo tipo de objetos desejáveis.",
-    "template": "Saqueiem a prata, ___ o ouro, pois os tesouros não se acabam; há uma profusão de todo tipo de objetos desejáveis.",
+    "template": "Saqueiem a ___, saqueiem o ouro, pois os tesouros não se acabam; há uma profusão de todo tipo de objetos desejáveis.",
     "options": [
       {
         "id": "a",
-        "text": "guardem"
+        "text": "ferro"
       },
       {
         "id": "b",
-        "text": "saqueiem"
+        "text": "bronze"
       },
       {
         "id": "c",
-        "text": "escondam"
+        "text": "prata"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Saqueiem a prata, saqueiem o ouro",
-    "feedbackCorrect": "\"Saqueiem\" inverte o papel: a saqueadora é saqueada.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "Saqueiem a prata",
+    "feedbackCorrect": "A ordem manda tomar a prata e também o ouro.",
     "feedbackWrong": {
-      "a": "Não há ordem de guardar; o verbo é de saque.",
-      "c": "O texto manda saquear, não esconder."
+      "a": "Ferro não é o metal citado; é a prata.",
+      "b": "Bronze não está na frase; a prata está."
     },
-    "hint": "É o verbo repetido no começo do versículo.",
+    "hint": "A frase dos tesouros cita dois metais.",
     "learningObjective": "Lembrar o termo que carrega a inversão do juízo.",
     "evidence": [
       "Naum 2:9"
@@ -1499,24 +1499,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Queda da cidade opressora"
-      },
-      {
-        "id": "b",
         "text": "Vitória eterna da cidade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ausência de qualquer juízo"
+      },
+      {
+        "id": "c",
+        "text": "Queda da cidade opressora"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vazia desolada e exaurida ficará",
     "feedbackCorrect": "Nos dois textos, a cidade que oprimia cai sob o juízo de Deus.",
     "feedbackWrong": {
-      "b": "Ambos anunciam queda, não vitória eterna.",
-      "c": "O juízo é o tema comum dos dois trechos."
+      "a": "Ambos anunciam queda, não vitória eterna.",
+      "b": "O juízo é o tema comum dos dois trechos."
     },
     "hint": "Compare o destino da cidade em cada texto.",
     "learningObjective": "Ligar a queda de Nínive à queda da cidade no Apocalipse.",
@@ -1615,28 +1615,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Que Nínive está destruída"
+        "text": "Que todos terão compaixão dela"
       },
       {
         "id": "b",
-        "text": "Que Nínive ainda reina em paz"
+        "text": "Que Nínive está destruída"
       },
       {
         "id": "c",
-        "text": "Que todos terão compaixão dela"
+        "text": "Que Nínive ainda reina em paz"
       },
       {
         "id": "d",
         "text": "Que suas muralhas nunca caem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Nínive está destruída! Quem terá compaixão dela?",
     "feedbackCorrect": "Quem a vir fugirá e dirá: Nínive está destruída.",
     "feedbackWrong": {
-      "b": "O texto anuncia destruição, não reinado em paz.",
-      "c": "A pergunta é: quem terá compaixão dela?",
+      "a": "A pergunta é: quem terá compaixão dela?",
+      "c": "O texto anuncia destruição, não reinado em paz.",
       "d": "O trecho fala de destruição, não de muralhas intactas."
     },
     "hint": "Veja a frase que os observadores pronunciam.",
@@ -1705,24 +1705,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vitória"
-      },
-      {
-        "id": "b",
         "text": "exílio"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "trono"
+      },
+      {
+        "id": "c",
+        "text": "vitória"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "No entanto, foi levada ao exílio",
     "feedbackCorrect": "Apesar da força, foi levada ao exílio.",
     "feedbackWrong": {
-      "a": "O texto não fala de vitória; fala de exílio.",
-      "c": "Não há trono no fim; há exílio e grilhões."
+      "b": "Não há trono no fim; há exílio e grilhões.",
+      "c": "O texto não fala de vitória; fala de exílio."
     },
     "hint": "É o destino depois de \"foi levada ao\".",
     "learningObjective": "Lembrar o destino de No-Amon.",
@@ -1753,23 +1753,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Exposição pública da opressora"
+        "text": "Proteção secreta de Nínive"
       },
       {
         "id": "b",
-        "text": "Proteção secreta de Nínive"
+        "text": "Exposição pública da opressora"
       },
       {
         "id": "c",
         "text": "Louvor das nações a Nínive"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mostrarei às nações a sua nudez e aos reinos a sua humilhação",
     "feedbackCorrect": "O juízo não é privado: nudez e humilhação diante das nações.",
     "feedbackWrong": {
-      "b": "O texto mostra exposição, não proteção secreta.",
+      "a": "O texto mostra exposição, não proteção secreta.",
       "c": "As nações veem a humilhação, não louvam a cidade."
     },
     "hint": "Veja o que será mostrado às nações.",
@@ -1832,11 +1832,11 @@
       },
       {
         "id": "b",
-        "text": "filhos"
+        "text": "grilhões"
       },
       {
         "id": "c",
-        "text": "grilhões"
+        "text": "filhos"
       }
     ],
     "correctOptionId": "a",
@@ -1844,8 +1844,8 @@
     "evidenceSpan": "No entanto, foi levada ao exílio",
     "feedbackCorrect": "\"No entanto\" vira a página: força não impediu o exílio.",
     "feedbackWrong": {
-      "b": "\"Filhos\" descreve a violência; o contraste está no início.",
-      "c": "\"Grilhões\" é o resultado; o marcador vem antes."
+      "b": "\"Grilhões\" é o resultado; o marcador vem antes.",
+      "c": "\"Filhos\" descreve a violência; o contraste está no início."
     },
     "hint": "Procure a expressão no começo do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste em 3:10.",
@@ -1872,15 +1872,15 @@
       },
       {
         "id": "b",
-        "text": "Nínive é isenta porque é melhor que No-Amon"
-      },
-      {
-        "id": "c",
         "text": "No-Amon caiu, mas Nínive nunca cairá"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "As duas cidades são salvas pelas águas"
+      },
+      {
+        "id": "d",
+        "text": "Nínive é isenta porque é melhor que No-Amon"
       }
     ],
     "correctOptionId": "a",
@@ -1888,9 +1888,9 @@
     "evidenceSpan": "Você também ficará embriagada e se esconderá",
     "feedbackCorrect": "O \"também\" aplica a Nínive o destino que já alcançou No-Amon.",
     "feedbackWrong": {
-      "b": "A pergunta de 3:8 desafia a ideia de ser melhor.",
-      "c": "3:11 aplica o mesmo destino a Nínive.",
-      "d": "As águas não salvaram No-Amon do exílio."
+      "b": "3:11 aplica o mesmo destino a Nínive.",
+      "c": "As águas não salvaram No-Amon do exílio.",
+      "d": "A pergunta de 3:8 desafia a ideia de ser melhor."
     },
     "hint": "Veja a palavra \"também\" em 3:11.",
     "learningObjective": "Relacionar a queda de No-Amon ao destino de Nínive.",
@@ -1936,7 +1936,7 @@
     "feedbackWrong": {
       "default": "Comece pelo \"contra você\"; os figos fecham."
     },
-    "hint": "A declaração contra Nínive vem primeiro.",
+    "hint": "O confronto lembra No-Amon e figos que caem na boca.",
     "learningObjective": "Compreender o avanço do argumento do juízo.",
     "evidence": [
       "Naum 3:5–6"
@@ -1949,35 +1949,35 @@
     "difficulty": "caminhada",
     "type": "complete",
     "skill": "understand",
-    "question": "Em Naum 3:11, que palavra aplica a Nínive o destino já visto em No-Amon?",
-    "prompt": "Em Naum 3:11, que palavra aplica a Nínive o destino já visto em No-Amon?",
-    "cue": "Em Naum 3:11, que palavra aplica a Nínive o destino já visto em No-Amon?",
+    "question": "Em Naum 3:11, o que Nínive buscará contra o inimigo?",
+    "prompt": "Em Naum 3:11, o que Nínive buscará contra o inimigo?",
+    "cue": "Em Naum 3:11, o que Nínive buscará contra o inimigo?",
     "verseRef": "Naum 3:11",
     "passageText": "Você também ficará embriagada e se esconderá; também buscará refúgio contra o inimigo.",
-    "template": "Você ___ ficará embriagada e se esconderá; também buscará refúgio contra o inimigo.",
+    "template": "Você também ficará embriagada e se esconderá; também buscará ___ contra o inimigo.",
     "options": [
       {
         "id": "a",
-        "text": "nunca"
+        "text": "vitória"
       },
       {
         "id": "b",
-        "text": "também"
+        "text": "aliança"
       },
       {
         "id": "c",
-        "text": "apenas"
+        "text": "refúgio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Você também ficará embriagada e se esconderá",
-    "feedbackCorrect": "\"Também\" liga o destino de No-Amon ao de Nínive.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "buscará refúgio contra o inimigo",
+    "feedbackCorrect": "Nínive buscará refúgio contra o inimigo.",
     "feedbackWrong": {
-      "a": "O texto não isenta Nínive; aplica o mesmo destino.",
-      "c": "Não há restrição; o \"também\" amplia o juízo."
+      "a": "Não é vitória o que ela busca; é refúgio.",
+      "b": "O texto não fala em aliança; fala em refúgio."
     },
-    "hint": "É a palavra logo após \"Você\".",
+    "hint": "A segunda ação fala do que se procura na fuga.",
     "learningObjective": "Lembrar a palavra que aplica o juízo a Nínive.",
     "evidence": [
       "Naum 3:11"
@@ -2082,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "figos precoces"
+        "text": "boca do"
       },
       {
         "id": "b",
-        "text": "fortalezas"
+        "text": "figos precoces"
       },
       {
         "id": "c",
-        "text": "boca do"
+        "text": "fortalezas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "serão como figueiras com figos precoces",
     "feedbackCorrect": "As fortalezas caem como figos precoces ao serem sacudidos.",
     "feedbackWrong": {
-      "b": "\"Fortalezas\" é o que se compara; a imagem da fragilidade vem depois.",
-      "c": "\"Boca\" é o destino dos figos; a fragilidade está na imagem."
+      "a": "\"Boca\" é o destino dos figos; a fragilidade está na imagem.",
+      "c": "\"Fortalezas\" é o que se compara; a imagem da fragilidade vem depois."
     },
     "hint": "Procure a comparação depois de \"como\".",
     "learningObjective": "Sustentar com o texto a fragilidade das defesas.",
@@ -2122,11 +2122,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Encontra vergonha pública diante do Senhor"
+        "text": "É isenta se for maior que No-Amon"
       },
       {
         "id": "b",
-        "text": "Fica protegida para sempre por suas águas"
+        "text": "Encontra vergonha pública diante do Senhor"
       },
       {
         "id": "c",
@@ -2134,17 +2134,17 @@
       },
       {
         "id": "d",
-        "text": "É isenta se for maior que No-Amon"
+        "text": "Fica protegida para sempre por suas águas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mostrarei às nações a sua nudez e aos reinos a sua humilhação",
     "feedbackCorrect": "O Senhor expõe a opressora: nudez e humilhação diante das nações.",
     "feedbackWrong": {
-      "b": "Nem No-Amon foi salva pelas águas.",
+      "a": "O texto aplica a Nínive o mesmo destino de No-Amon.",
       "c": "As nações veem a destruição, não louvam.",
-      "d": "O texto aplica a Nínive o mesmo destino de No-Amon."
+      "d": "Nem No-Amon foi salva pelas águas."
     },
     "hint": "Ligue a declaração \"contra você\" ao que é mostrado.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a opressão.",
@@ -2262,23 +2262,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem despoja será despojado"
+        "text": "A violência fica sem resposta"
       },
       {
         "id": "b",
-        "text": "A violência fica sem resposta"
+        "text": "Quem despoja será despojado"
       },
       {
         "id": "c",
         "text": "A opressora é exaltada para sempre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Eis que estou contra você, diz o SENHOR dos Exércitos",
     "feedbackCorrect": "A cidade que oprimiu encontra o Senhor contra si: o despojo volta.",
     "feedbackWrong": {
-      "b": "Os dois textos mostram juízo, não silêncio.",
+      "a": "Os dois textos mostram juízo, não silêncio.",
       "c": "O destino é humilhação, não exaltação eterna."
     },
     "hint": "Compare o destino de quem pratica violência.",
@@ -2357,7 +2357,7 @@
       "b": "Os joelhos tremem depois; não abrem o versículo.",
       "c": "Os rostos pálidos fecham a descrição."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Os joelhos tremem e os rostos ficam pálidos.",
     "learningObjective": "Identificar o esvaziamento.",
     "evidence": [
       "Naum 2:10"
@@ -2378,28 +2378,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Nínive está destruída"
-      },
-      {
-        "id": "b",
         "text": "Nínive reinará para sempre"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Nínive achou muitos consoladores"
+      },
+      {
+        "id": "c",
+        "text": "Nínive está destruída"
       },
       {
         "id": "d",
         "text": "Nínive ficou cheia de ouro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Nínive está destruída",
     "feedbackCorrect": "Dirão: Nínive está destruída.",
     "feedbackWrong": {
-      "b": "O texto anuncia destruição, não reinado eterno.",
-      "c": "O versículo pergunta de onde buscar consoladores.",
+      "a": "O texto anuncia destruição, não reinado eterno.",
+      "b": "O versículo pergunta de onde buscar consoladores.",
       "d": "O saque esvazia a cidade."
     },
     "hint": "Veja a frase que os que fogem dizem.",
@@ -2468,24 +2468,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tesouro"
-      },
-      {
-        "id": "b",
         "text": "espetáculo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "jardim"
+      },
+      {
+        "id": "c",
+        "text": "tesouro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "te porei como um espetáculo",
     "feedbackCorrect": "Ele a porá como um espetáculo.",
     "feedbackWrong": {
-      "a": "\"Tesouro\" não é o fim de 3:6.",
-      "c": "\"Jardim\" não aparece em 3:6."
+      "b": "\"Jardim\" não aparece em 3:6.",
+      "c": "\"Tesouro\" não é o fim de 3:6."
     },
     "hint": "É a palavra final da exposição pública.",
     "learningObjective": "Lembrar a palavra da vergonha pública.",
@@ -2520,11 +2520,11 @@
       },
       {
         "id": "b",
-        "text": "Inocência de Nínive"
+        "text": "Fim de todo refúgio"
       },
       {
         "id": "c",
-        "text": "Fim de todo refúgio"
+        "text": "Inocência de Nínive"
       }
     ],
     "correctOptionId": "a",
@@ -2532,8 +2532,8 @@
     "evidenceSpan": "conhece os que nele se refugiam",
     "feedbackCorrect": "No juízo de Nínive, há abrigo para quem se refugia no Senhor.",
     "feedbackWrong": {
-      "b": "Nínive é julgada, não inocentada.",
-      "c": "Há fortaleza para quem se refugia."
+      "b": "Há fortaleza para quem se refugia.",
+      "c": "Nínive é julgada, não inocentada."
     },
     "hint": "Veja quem o Senhor conhece.",
     "learningObjective": "Ligar juízo e refúgio.",
@@ -2556,7 +2556,7 @@
     "options": [
       {
         "id": "a",
-        "text": "contra você"
+        "text": "nações"
       },
       {
         "id": "b",
@@ -2564,16 +2564,16 @@
       },
       {
         "id": "c",
-        "text": "nações"
+        "text": "contra você"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Eis que estou contra você",
     "feedbackCorrect": "Ele está contra ela.",
     "feedbackWrong": {
-      "b": "\"Exércitos\" faz parte do título do Senhor.",
-      "c": "As nações verão a nudez; não são a declaração."
+      "a": "As nações verão a nudez; não são a declaração.",
+      "b": "\"Exércitos\" faz parte do título do Senhor."
     },
     "hint": "Procure a postura do Senhor no início.",
     "learningObjective": "Identificar a declaração contra Nínive.",
@@ -2675,24 +2675,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
-      },
-      {
-        "id": "b",
         "text": "lento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "culpado"
+      },
+      {
+        "id": "c",
+        "text": "mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "lento para se irar, mas grande em poder",
     "feedbackCorrect": "\"Mas\" marca o contraste com o grande poder.",
     "feedbackWrong": {
-      "b": "\"Lento\" é o primeiro polo.",
-      "c": "\"Culpado\" aparece depois na frase."
+      "a": "\"Lento\" é o primeiro polo.",
+      "b": "\"Culpado\" aparece depois na frase."
     },
     "hint": "É a palavra entre irar e poder.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -2715,29 +2715,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Abrigo aos fiéis e esvaziamento de Nínive"
+        "text": "Só há juízo, sem nenhum abrigo"
       },
       {
         "id": "b",
-        "text": "Nínive e os fiéis recebem o mesmo fim"
+        "text": "Abrigo aos fiéis e esvaziamento de Nínive"
       },
       {
         "id": "c",
-        "text": "Só há abrigo, sem nenhum juízo"
+        "text": "Nínive e os fiéis recebem o mesmo fim"
       },
       {
         "id": "d",
-        "text": "Só há juízo, sem nenhum abrigo"
+        "text": "Só há abrigo, sem nenhum juízo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é fortaleza no dia da angústia",
     "feedbackCorrect": "O Senhor abriga os seus e esvazia a cidade opressora.",
     "feedbackWrong": {
-      "b": "Há contraste entre refúgio e cidade vazia.",
-      "c": "Nínive é julgada e esvaziada.",
-      "d": "1:7 afirma fortaleza para quem se refugia."
+      "a": "1:7 afirma fortaleza para quem se refugia.",
+      "c": "Há contraste entre refúgio e cidade vazia.",
+      "d": "Nínive é julgada e esvaziada."
     },
     "hint": "Ligue fortaleza e cidade vazia.",
     "learningObjective": "Relacionar refúgio e juízo.",
@@ -2805,23 +2805,23 @@
     "options": [
       {
         "id": "a",
-        "text": "fraco"
+        "text": "grande"
       },
       {
         "id": "b",
-        "text": "grande"
+        "text": "fraco"
       },
       {
         "id": "c",
         "text": "curto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas grande em poder",
     "feedbackCorrect": "Ele é grande em poder.",
     "feedbackWrong": {
-      "a": "\"Fraco\" é o oposto.",
+      "b": "\"Fraco\" é o oposto.",
       "c": "\"Curto\" não descreve o poder."
     },
     "hint": "É o adjetivo ligado a poder.",
@@ -2853,24 +2853,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus é fortaleza na angústia"
+        "text": "Deus protege só Nínive"
       },
       {
         "id": "b",
-        "text": "Deus abandona quem confia"
+        "text": "Deus é fortaleza na angústia"
       },
       {
         "id": "c",
-        "text": "Deus protege só Nínive"
+        "text": "Deus abandona quem confia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é fortaleza no dia da angústia",
     "feedbackCorrect": "Nos dois textos, Deus é fortaleza no aperto.",
     "feedbackWrong": {
-      "b": "Os textos afirmam abrigo.",
-      "c": "Nínive é julgada."
+      "a": "Nínive é julgada.",
+      "c": "Os textos afirmam abrigo."
     },
     "hint": "Compare fortaleza e angústia.",
     "learningObjective": "Relacionar Naum ao Salmo.",
@@ -2894,7 +2894,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ninguém se volta"
+        "text": "Parem"
       },
       {
         "id": "b",
@@ -2902,18 +2902,18 @@
       },
       {
         "id": "c",
-        "text": "Parem"
+        "text": "ninguém se volta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas ninguém se volta",
     "feedbackCorrect": "Ninguém se volta apesar do clamor.",
     "feedbackWrong": {
-      "b": "O tanque descreve o passado.",
-      "c": "\"Parem\" é o clamor inútil."
+      "a": "\"Parem\" é o clamor inútil.",
+      "b": "O tanque descreve o passado."
     },
-    "hint": "Procure o fim do versículo.",
+    "hint": "O tanque de águas esvazia e o clamor não segura a fuga.",
     "learningObjective": "Reconhecer a fuga irreversível.",
     "evidence": [
       "Naum 2:8"
@@ -2957,7 +2957,7 @@
     "feedbackWrong": {
       "default": "Declaração primeiro; a fuga fecha."
     },
-    "hint": "Comece pela declaração contra.",
+    "hint": "O confronto vira espetáculo e esvazia quem consolaria.",
     "learningObjective": "Compreender o juízo público.",
     "evidence": [
       "Naum 3:5–7"
@@ -3013,26 +3013,26 @@
     "options": [
       {
         "id": "a",
-        "text": "nele se refugiam"
+        "text": "é bom"
       },
       {
         "id": "b",
-        "text": "dia da angústia"
+        "text": "nele se refugiam"
       },
       {
         "id": "c",
-        "text": "é bom"
+        "text": "dia da angústia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os que nele se refugiam",
     "feedbackCorrect": "Ele conhece os que nele se refugiam.",
     "feedbackWrong": {
-      "b": "O dia é o tempo, não o grupo.",
-      "c": "\"É bom\" abre; o fim fala de quem se refugia."
+      "a": "\"É bom\" abre; o fim fala de quem se refugia.",
+      "c": "O dia é o tempo, não o grupo."
     },
-    "hint": "Procure o fim do versículo.",
+    "hint": "A fortaleza vale no dia da angústia.",
     "learningObjective": "Sustentar com o texto o grupo conhecido.",
     "evidence": [
       "Naum 1:7"
@@ -3090,9 +3090,9 @@
     "difficulty": "profundezas",
     "type": "order",
     "skill": "interpret",
-    "question": "Qual sequência mostra o Senhor como refúgio e juiz na Escritura?",
-    "prompt": "Qual sequência mostra o Senhor como refúgio e juiz na Escritura?",
-    "cue": "Qual sequência mostra o Senhor como refúgio e juiz na Escritura?",
+    "question": "Qual sequência mostra o Senhor como refúgio e juíza na Escritura?",
+    "prompt": "Qual sequência mostra o Senhor como refúgio e juíza na Escritura?",
+    "cue": "Qual sequência mostra o Senhor como refúgio e juíza na Escritura?",
     "verseRef": "Naum 1:7",
     "passageText": "O Senhor é bom, é fortaleza no dia da angústia e conhece os que nele se refugiam.",
     "options": [
@@ -3193,7 +3193,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor desola a Assíria"
+        "text": "Juízo só contra Judá"
       },
       {
         "id": "b",
@@ -3201,16 +3201,16 @@
       },
       {
         "id": "c",
-        "text": "Juízo só contra Judá"
+        "text": "Senhor desola a Assíria"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Vazia desolada e exaurida ficará",
     "feedbackCorrect": "Nos dois textos, o Senhor desola a Assíria.",
     "feedbackWrong": {
-      "b": "Os textos anunciam desolação.",
-      "c": "O alvo é a Assíria/Nínive."
+      "a": "O alvo é a Assíria/Nínive.",
+      "b": "Os textos anunciam desolação."
     },
     "hint": "Compare o fim da Assíria.",
     "learningObjective": "Ligar Naum a Sofonias.",
@@ -3234,24 +3234,24 @@
     "options": [
       {
         "id": "a",
-        "text": "figos precoces"
-      },
-      {
-        "id": "b",
         "text": "fortalezas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "boca"
+      },
+      {
+        "id": "c",
+        "text": "figos precoces"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "como figueiras com figos precoces",
     "feedbackCorrect": "As fortalezas são como figueiras com figos precoces.",
     "feedbackWrong": {
-      "b": "Fortalezas são o sujeito, não a imagem.",
-      "c": "A boca é de quem as come."
+      "a": "Fortalezas são o sujeito, não a imagem.",
+      "b": "A boca é de quem as come."
     },
     "hint": "Procure a comparação.",
     "learningObjective": "Sustentar a fragilidade das fortalezas.",

@@ -448,21 +448,21 @@
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em João 15:16, o que os escolhidos devem dar ao ir?",
+      "question": "Em João 15:16, que verbo marca o que ele fez ao escolhê-los?",
       "verseRef": "João 15:16",
       "options": [
-        { "id": "a", "text": "testemunho" },
-        { "id": "b", "text": "glória" },
-        { "id": "c", "text": "fruto" }
+        { "id": "a", "text": "repreendi" },
+        { "id": "b", "text": "testei" },
+        { "id": "c", "text": "designei" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "vades e deis fruto",
-      "feedbackCorrect": "Fruto é o que ele manda dar: a escolha dele produz resultado.",
+      "feedbackCorrect": "O verbo é designei: ele os escolheu e os pôs nessa missão.",
       "feedbackWrong": {
-        "a": "Testemunho caberia depois de deis, mas o texto diz fruto.",
-        "b": "Glória caberia na frase, mas o que eles devem dar é fruto."
+        "a": "Repreendi caberia na gramática, mas o texto usa outro verbo.",
+        "b": "Não é \"testei\". O versículo diz \"designei\": vades e deis fruto."
       },
-      "hint": "Está logo depois de deis.",
+      "hint": "Esse verbo fica na frase em que ele afirma a escolha.",
       "learningObjective": "Lembrar o termo que nomeia o resultado da escolha.",
       "evidence": ["João 15:16"]
     },

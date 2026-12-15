@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ferro"
-        },
-        {
-          "id": "b",
           "text": "Gileade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Damasco"
+        },
+        {
+          "id": "c",
+          "text": "ferro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "transgressões de Damasco",
       "feedbackCorrect": "Damasco é a primeira nação nomeada no oráculo.",
       "feedbackWrong": {
-        "a": "Ferro descreve os trilhos, não a cidade.",
-        "b": "Gileade é a vítima, não a cidade julgada no início."
+        "a": "Gileade é a vítima, não a cidade julgada no início.",
+        "c": "Ferro descreve os trilhos, não a cidade."
       },
       "hint": "Procure o nome depois de \"transgressões de\".",
       "learningObjective": "Identificar Damasco no oráculo.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Assinaram paz com Damasco"
-        },
-        {
-          "id": "b",
           "text": "Levaram o povo em cativeiro para Edom"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Plantaram figueiras em Gileade"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Edificaram o templo em Jerusalém"
+        },
+        {
+          "id": "d",
+          "text": "Assinaram paz com Damasco"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "levaram em cativeiro todo o povo, para os entregarem a Edom",
       "feedbackCorrect": "Levaram todo o povo em cativeiro para entregar a Edom.",
       "feedbackWrong": {
-        "a": "O trecho não fala de paz com Damasco.",
-        "c": "Não há plantio de figueiras neste oráculo.",
-        "d": "O texto fala de cativeiro, não de edificar templo."
+        "b": "Não há plantio de figueiras neste oráculo.",
+        "c": "O texto fala de cativeiro, não de edificar templo.",
+        "d": "O trecho não fala de paz com Damasco."
       },
       "hint": "Veja a razão do castigo depois de \"porque\".",
       "learningObjective": "Observar o crime de Gaza.",
@@ -349,7 +349,7 @@
         "a": "\"Hino\" não aparece em 1:3.",
         "c": "\"Banquete\" não aparece em 1:3."
       },
-      "hint": "É a palavra depois de \"sustarei o\".",
+      "hint": "Note o que o Senhor recusa sustar contra Damasco.",
       "learningObjective": "Lembrar que o castigo não será sustado.",
       "evidence": [
         "Amós 1:3"
@@ -378,23 +378,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Violência sem consequência"
+          "text": "Crueldade chama juízo"
         },
         {
           "id": "b",
-          "text": "Crueldade chama juízo"
+          "text": "Violência sem consequência"
         },
         {
           "id": "c",
           "text": "Castigo sempre sustado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "trilharam Gileade com trilhos de ferro",
       "feedbackCorrect": "A crueldade contra indefesos chama o juízo que não se susta.",
       "feedbackWrong": {
-        "a": "O texto anuncia castigo, não impunidade.",
+        "b": "O texto anuncia castigo, não impunidade.",
         "c": "O Senhor diz que não sustará o castigo."
       },
       "hint": "Ligue a violência à recusa de sustar o castigo.",
@@ -457,20 +457,20 @@
         },
         {
           "id": "b",
-          "text": "Hazael"
+          "text": "Por isso"
         },
         {
           "id": "c",
-          "text": "Por isso"
+          "text": "Hazael"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por isso, farei arder fogo",
       "feedbackCorrect": "\"Por isso\" introduz o fogo como resultado do crime.",
       "feedbackWrong": {
         "a": "\"Castelos\" são o que o fogo consome, não o marcador.",
-        "b": "\"Hazael\" é o alvo do fogo, não o marcador."
+        "c": "\"Hazael\" é o alvo do fogo, não o marcador."
       },
       "hint": "São as duas primeiras palavras do versículo.",
       "learningObjective": "Reconhecer o marcador de resultado em 1:4.",
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O fogo é só metáfora sem juízo real"
-        },
-        {
-          "id": "b",
           "text": "Só Israel é julgado nestes versículos"
         },
         {
+          "id": "b",
+          "text": "Os crimes ficam sem qualquer resposta"
+        },
+        {
           "id": "c",
-          "text": "A crueldade gera o fogo do juízo anunciado"
+          "text": "O fogo é só metáfora sem juízo real"
         },
         {
           "id": "d",
-          "text": "Os crimes ficam sem qualquer resposta"
+          "text": "A crueldade gera o fogo do juízo anunciado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Por isso, farei arder fogo",
       "feedbackCorrect": "Cada crime (crueldade, cativeiro, aliança quebrada) traz fogo e castigo.",
       "feedbackWrong": {
-        "a": "O texto anuncia fogo que consome castelos.",
-        "b": "Damasco, Gaza e Tiro são julgados aqui.",
-        "d": "O Senhor diz que não sustará o castigo."
+        "a": "Damasco, Gaza e Tiro são julgados aqui.",
+        "b": "O Senhor diz que não sustará o castigo.",
+        "c": "O texto anuncia fogo que consome castelos."
       },
       "hint": "Ligue o \"porque/pois\" ao \"Por isso\".",
       "learningObjective": "Relacionar crime e castigo nos oráculos.",
@@ -583,7 +583,7 @@
       "options": [
         {
           "id": "a",
-          "text": "colheita"
+          "text": "muralha"
         },
         {
           "id": "b",
@@ -591,7 +591,7 @@
         },
         {
           "id": "c",
-          "text": "muralha"
+          "text": "colheita"
         }
       ],
       "correctOptionId": "b",
@@ -599,10 +599,10 @@
       "evidenceSpan": "não se lembraram da aliança entre irmãos",
       "feedbackCorrect": "Não se lembraram da aliança entre irmãos.",
       "feedbackWrong": {
-        "a": "\"Colheita\" não aparece em 1:9.",
-        "c": "\"Muralha\" não é o que esqueceram."
+        "a": "\"Muralha\" não é o que esqueceram.",
+        "c": "\"Colheita\" não aparece em 1:9."
       },
-      "hint": "É a palavra depois de \"lembraram da\".",
+      "hint": "Note o que Tiro esqueceu no trato entre irmãos.",
       "learningObjective": "Lembrar o termo da aliança quebrada.",
       "evidence": [
         "Amós 1:9"
@@ -631,23 +631,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz eterna sem juízo"
+          "text": "Violência contra o irmão"
         },
         {
           "id": "b",
-          "text": "Violência contra o irmão"
+          "text": "Paz eterna sem juízo"
         },
         {
           "id": "c",
           "text": "Aliança sempre honrada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se lembraram da aliança entre irmãos",
       "feedbackCorrect": "Nos dois textos, violência contra o irmão/aliança chama juízo.",
       "feedbackWrong": {
-        "a": "Os textos anunciam juízo, não paz sem conta.",
+        "b": "Os textos anunciam juízo, não paz sem conta.",
         "c": "O problema é precisamente a aliança esquecida."
       },
       "hint": "Compare a traição contra o irmão.",
@@ -707,23 +707,23 @@
       "options": [
         {
           "id": "a",
-          "text": "trilhos de ferro"
+          "text": "Assim diz"
         },
         {
           "id": "b",
-          "text": "Assim diz"
+          "text": "trilhos de ferro"
         },
         {
           "id": "c",
           "text": "não sustarei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "trilharam Gileade com trilhos de ferro",
       "feedbackCorrect": "Trilhos de ferro sobre Gileade nomeiam a crueldade.",
       "feedbackWrong": {
-        "b": "\"Assim diz\" abre a fórmula, não descreve a crueldade.",
+        "a": "\"Assim diz\" abre a fórmula, não descreve a crueldade.",
         "c": "\"Não sustarei\" anuncia o juízo, não o crime."
       },
       "hint": "Procure a imagem depois de \"porque\".",
@@ -747,7 +747,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Crueldade contra indefesos não importa a Deus"
+          "text": "Só Israel é julgado nestes oráculos"
         },
         {
           "id": "b",
@@ -755,11 +755,11 @@
         },
         {
           "id": "c",
-          "text": "Só Israel é julgado nestes oráculos"
+          "text": "Quebrar aliança entre irmãos não tem peso"
         },
         {
           "id": "d",
-          "text": "Quebrar aliança entre irmãos não tem peso"
+          "text": "Crueldade contra indefesos não importa a Deus"
         }
       ],
       "correctOptionId": "b",
@@ -767,9 +767,9 @@
       "evidenceSpan": "não sustarei o castigo",
       "feedbackCorrect": "O Senhor não esquece a crueldade contra povos indefesos.",
       "feedbackWrong": {
-        "a": "O castigo vem exatamente por essa crueldade.",
-        "c": "Damasco, Gaza e Tiro são julgados.",
-        "d": "1:9 cita a aliança esquecida como razão."
+        "a": "Damasco, Gaza e Tiro são julgados.",
+        "c": "1:9 cita a aliança esquecida como razão.",
+        "d": "O castigo vem exatamente por essa crueldade."
       },
       "hint": "Una Gileade, cativos e aliança esquecida.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -839,26 +839,26 @@
       "options": [
         {
           "id": "a",
-          "text": "transgressões"
+          "text": "festas"
         },
         {
           "id": "b",
-          "text": "colheitas"
+          "text": "transgressões"
         },
         {
           "id": "c",
-          "text": "festas"
+          "text": "colheitas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por três transgressões de Damasco",
       "feedbackCorrect": "Transgressões é o termo que carrega a conta do Senhor.",
       "feedbackWrong": {
-        "b": "\"Colheitas\" não aparece em 1:3.",
-        "c": "\"Festas\" não é o que o Senhor conta aqui."
+        "a": "\"Festas\" não é o que o Senhor conta aqui.",
+        "c": "\"Colheitas\" não aparece em 1:3."
       },
-      "hint": "É a palavra depois de \"três\".",
+      "hint": "Note o que se conta por três e por quatro em Damasco.",
       "learningObjective": "Lembrar o termo central do oráculo.",
       "evidence": [
         "Amós 1:3"

@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Emudecer a ignorância dos insensatos"
+          "text": "Honrar só o rei"
         },
         {
           "id": "b",
@@ -253,20 +253,20 @@
         },
         {
           "id": "c",
-          "text": "Honrar só o rei"
+          "text": "Emudecer a ignorância dos insensatos"
         },
         {
           "id": "d",
           "text": "Usar a liberdade como pretexto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "façam emudecer a ignorância dos insensatos",
       "feedbackCorrect": "Praticar o bem deve emudecer a ignorância dos insensatos.",
       "feedbackWrong": {
+        "a": "Honrar o rei aparece no v.17, junto com outros deveres.",
         "b": "Punir o mal é papel dos governantes no v.14.",
-        "c": "Honrar o rei aparece no v.17, junto com outros deveres.",
         "d": "Isso é o que o v.16 proíbe."
       },
       "hint": "Leia o fim do versículo 15.",
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "grato"
+          "text": "livre"
         },
         {
           "id": "b",
-          "text": "livre"
+          "text": "grato"
         },
         {
           "id": "c",
           "text": "difícil"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isto é grato a Deus",
       "feedbackCorrect": "Sofrer ao praticar o bem com paciência é grato a Deus.",
       "feedbackWrong": {
-        "b": "Livre descreve as pessoas no v.16, não a avaliação de Deus.",
+        "a": "Livre descreve as pessoas no v.16, não a avaliação de Deus.",
         "c": "Difícil aparece nos senhores do v.18, não aqui."
       },
       "hint": "É a palavra final da avaliação divina.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Liberdade como pretexto"
+          "text": "Sofrer por pecar"
         },
         {
           "id": "c",
-          "text": "Sofrer por pecar"
+          "text": "Liberdade como pretexto"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "por amor ao Senhor",
       "feedbackCorrect": "No meio das autoridades, o motivo da sujeição é o Senhor.",
       "feedbackWrong": {
-        "b": "Isso é o que o texto proíbe.",
-        "c": "Sofrer por pecar não traz louvor no v.20."
+        "b": "Sofrer por pecar não traz louvor no v.20.",
+        "c": "Isso é o que o texto proíbe."
       },
       "hint": "Veja a frase por amor ao…",
       "learningObjective": "Ligar o contexto à sujeição por amor ao Senhor.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "livres"
         },
         {
           "id": "b",
-          "text": "livres"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "maldade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas vivendo como servos de Deus",
       "feedbackCorrect": "Mas vira a liberdade para o serviço a Deus.",
       "feedbackWrong": {
-        "b": "Livres descreve o ponto de partida, não o contraste.",
+        "a": "Livres descreve o ponto de partida, não o contraste.",
         "c": "Maldade é o que se rejeita; o marcador é mas."
       },
       "hint": "Procure a partícula antes de vivendo como servos.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só sofrer ao fazer o bem com paciência é grato a Deus"
-        },
-        {
-          "id": "b",
-          "text": "Sofrer por pecar e pelo bem têm o mesmo louvor"
-        },
-        {
-          "id": "c",
           "text": "Sofrer por pecar é o que Deus mais agradece"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Nenhum sofrimento importa se houver paciência"
+        },
+        {
+          "id": "c",
+          "text": "Sofrer por pecar e pelo bem têm o mesmo louvor"
+        },
+        {
+          "id": "d",
+          "text": "Só sofrer ao fazer o bem com paciência é grato a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "quando praticais o bem, sois igualmente afligidos e o suportais com paciência, isto é grato a Deus",
       "feedbackCorrect": "O contraste mostra que o louvor cabe ao sofrer fazendo o bem.",
       "feedbackWrong": {
-        "b": "O texto pergunta que louvor há no sofrer por pecar.",
-        "c": "Sofrer por pecar não recebe louvor.",
-        "d": "A paciência importa no contexto de praticar o bem."
+        "a": "Sofrer por pecar não recebe louvor.",
+        "b": "A paciência importa no contexto de praticar o bem.",
+        "c": "O texto pergunta que louvor há no sofrer por pecar."
       },
       "hint": "Compare as duas perguntas do versículo.",
       "learningObjective": "Compreender o contraste entre sofrer por pecar e pelo bem.",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Liberdade sem pretexto"
+          "text": "Sofrer por pecar"
         },
         {
           "id": "b",
@@ -646,16 +646,16 @@
         },
         {
           "id": "c",
-          "text": "Sofrer por pecar"
+          "text": "Liberdade sem pretexto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não usando todavia a liberdade por pretexto da maldade",
       "feedbackCorrect": "Nos dois textos, a liberdade não vira ocasião para a carne/maldade.",
       "feedbackWrong": {
-        "b": "Honrar o rei é um dever local; a ponte é a liberdade.",
-        "c": "Sofrer por pecar não é o tema de Gálatas 5:13."
+        "a": "Sofrer por pecar não é o tema de Gálatas 5:13.",
+        "b": "Honrar o rei é um dever local; a ponte é a liberdade."
       },
       "hint": "Compare o uso da liberdade nos dois textos.",
       "learningObjective": "Ligar a liberdade responsável em Pedro e Paulo.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "consciência diante"
-        },
-        {
-          "id": "b",
           "text": "tristezas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "alguém"
+        },
+        {
+          "id": "c",
+          "text": "consciência diante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa da consciência diante de Deus",
       "feedbackCorrect": "O reconhecimento vem da consciência diante de Deus.",
       "feedbackWrong": {
-        "b": "Tristezas descrevem o sofrimento, não o motivo do reconhecimento.",
-        "c": "Alguém é genérico; o motivo é a consciência diante de Deus."
+        "a": "Tristezas descrevem o sofrimento, não o motivo do reconhecimento.",
+        "b": "Alguém é genérico; o motivo é a consciência diante de Deus."
       },
       "hint": "Procure a frase por causa da…",
       "learningObjective": "Sustentar o motivo do sofrer injustamente.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Liberdade serve a Deus; sofrer o bem com paciência lhe é grato"
-        },
-        {
-          "id": "b",
-          "text": "Liberdade autoriza o mal se houver paciência depois"
-        },
-        {
-          "id": "c",
           "text": "Só senhores bons merecem sujeição e honra"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Sofrer por pecar é tão grato quanto sofrer pelo bem"
+        },
+        {
+          "id": "c",
+          "text": "Liberdade autoriza o mal se houver paciência depois"
+        },
+        {
+          "id": "d",
+          "text": "Liberdade serve a Deus; sofrer o bem com paciência lhe é grato"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "vivendo como servos de Deus",
       "feedbackCorrect": "Liberdade como servos e sofrer o bem formam o padrão do trecho.",
       "feedbackWrong": {
-        "b": "O pretexto da maldade é proibido.",
-        "c": "O texto inclui senhores difíceis.",
-        "d": "O v.20 distingue claramente os dois casos."
+        "a": "O texto inclui senhores difíceis.",
+        "b": "O v.20 distingue claramente os dois casos.",
+        "c": "O pretexto da maldade é proibido."
       },
       "hint": "Una o mas do v.16 ao isto é grato do v.20.",
       "learningObjective": "Escolher a leitura que une liberdade e sofrimento.",
@@ -847,7 +847,7 @@
       "options": [
         {
           "id": "a",
-          "text": "consciência"
+          "text": "ignorância"
         },
         {
           "id": "b",
@@ -855,16 +855,16 @@
         },
         {
           "id": "c",
-          "text": "ignorância"
+          "text": "consciência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa da consciência diante de Deus",
       "feedbackCorrect": "A consciência diante de Deus sustenta o sofrer injusto.",
       "feedbackWrong": {
-        "b": "Liberdade é o tema do v.16, não o motivo aqui.",
-        "c": "Ignorância é dos insensatos no v.15."
+        "a": "Ignorância é dos insensatos no v.15.",
+        "b": "Liberdade é o tema do v.16, não o motivo aqui."
       },
       "hint": "É o que fica diante de Deus no versículo.",
       "learningObjective": "Lembrar o termo que sustenta o sofrer injusto.",
@@ -899,11 +899,11 @@
         },
         {
           "id": "b",
-          "text": "Pretexto da maldade"
+          "text": "Sofrer por pecar"
         },
         {
           "id": "c",
-          "text": "Sofrer por pecar"
+          "text": "Pretexto da maldade"
         }
       ],
       "correctOptionId": "a",
@@ -911,8 +911,8 @@
       "evidenceSpan": "Sujeitem-se, portanto, a toda a autoridade humana",
       "feedbackCorrect": "Pedro e Paulo pedem sujeição às autoridades humanas.",
       "feedbackWrong": {
-        "b": "Pretexto da maldade é o que Pedro rejeita.",
-        "c": "Sofrer por pecar não é a ponte com Romanos 13."
+        "b": "Sofrer por pecar não é a ponte com Romanos 13.",
+        "c": "Pretexto da maldade é o que Pedro rejeita."
       },
       "hint": "Compare o verbo de sujeição nos dois textos.",
       "learningObjective": "Ligar a sujeição civil em Pedro e Romanos.",

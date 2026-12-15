@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "arquiteto"
+          "text": "fundamentos"
         },
         {
           "id": "b",
-          "text": "fundamentos"
+          "text": "arquiteto"
         },
         {
           "id": "c",
           "text": "cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus é o arquiteto e edificador",
       "feedbackCorrect": "Deus é o arquiteto e edificador da cidade.",
       "feedbackWrong": {
-        "b": "Abraão aguarda a cidade; não a projeta.",
+        "a": "Abraão aguarda a cidade; não a projeta.",
         "c": "Cidade é o objeto, não o ofício."
       },
       "hint": "Veja o primeiro título depois de Deus é o.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Como dono definitivo de palácios"
+          "text": "Sem nenhuma promessa herdada"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Sem nenhuma promessa herdada"
+          "text": "Como em terra estranha, em tendas"
         },
         {
           "id": "d",
-          "text": "Como em terra estranha, habitando em tendas"
+          "text": "Como dono definitivo de palácios"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "peregrinou na terra da promessa como em terra estranha, habitando em tendas",
       "feedbackCorrect": "Ele peregrinou como em terra estranha, em tendas.",
       "feedbackWrong": {
-        "a": "O texto fala de tendas, não de palácios.",
+        "a": "Eles são co-herdeiros da mesma promessa.",
         "b": "Habitou com Isaque e Jacó.",
-        "c": "Eles são co-herdeiros da mesma promessa."
+        "d": "O texto fala de tendas, não de palácios."
       },
       "hint": "Leia a comparação depois de como.",
       "learningObjective": "Observar o modo da peregrinação.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tendas"
+          "text": "muros"
         },
         {
           "id": "b",
-          "text": "torres"
+          "text": "tendas"
         },
         {
           "id": "c",
-          "text": "muros"
+          "text": "torres"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "habitando em tendas com Isaque e Jacó",
       "feedbackCorrect": "Habitou em tendas com Isaque e Jacó.",
       "feedbackWrong": {
-        "b": "Torres não está no versículo.",
-        "c": "Muros não aparece; o texto fala de outra morada."
+        "a": "Muros não aparece; o texto fala de outra morada.",
+        "c": "Torres não está no versículo."
       },
       "hint": "É a palavra depois de habitando em.",
       "learningObjective": "Lembrar a morada dos patriarcas.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Pátria celestial preparada por Deus"
+          "text": "Cidade já recebida em vida"
         },
         {
           "id": "c",
-          "text": "Cidade já recebida em vida"
+          "text": "Pátria celestial preparada por Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "anseiam por uma pátria melhor, isto é, celestial",
       "feedbackCorrect": "O anseio pela pátria celestial fecha o sentido da peregrinação.",
       "feedbackWrong": {
         "a": "O texto contrapõe o retorno à pátria melhor.",
-        "c": "Deus preparou a cidade; eles ainda anseiam."
+        "b": "Deus preparou a cidade; eles ainda anseiam."
       },
       "hint": "Pense no destino que a fé busca.",
       "learningObjective": "Ligar 11:16 ao anseio dos patriarcas.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "longe"
+          "text": "terra"
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "longe"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "porém, viram-nas de longe",
       "feedbackCorrect": "Porém vira: não receberam, mas viram e saudaram.",
       "feedbackWrong": {
-        "b": "Longe descreve a visão, não o contraste.",
-        "c": "Terra fecha a confissão, não a virada."
+        "b": "Terra fecha a confissão, não a virada.",
+        "c": "Longe descreve a visão, não o contraste."
       },
       "hint": "É a pequena palavra antes de viram-nas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A pátria melhor é a mesma de onde saíram"
-        },
-        {
-          "id": "b",
-          "text": "Devem voltar à terra de origem"
-        },
-        {
-          "id": "c",
           "text": "Deus se envergonha de quem busca o céu"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Podiam voltar, mas anseiam o celestial"
+        },
+        {
+          "id": "c",
+          "text": "Devem voltar à terra de origem"
+        },
+        {
+          "id": "d",
+          "text": "A pátria melhor é a mesma de onde saíram"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "anseiam por uma pátria melhor, isto é, celestial",
       "feedbackCorrect": "Havia oportunidade de retornar, mas anseiam a pátria celestial.",
       "feedbackWrong": {
-        "a": "A pátria melhor é celestial, não a de origem.",
-        "b": "O texto não manda voltar.",
-        "c": "Deus não se envergonha deles."
+        "a": "Deus não se envergonha deles.",
+        "c": "O texto não manda voltar.",
+        "d": "A pátria melhor é celestial, não a de origem."
       },
       "hint": "Compare 11:15 com o Mas agora de 11:16.",
       "learningObjective": "Relacionar retorno possível e anseio celestial.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "conquistou"
-        },
-        {
-          "id": "b",
           "text": "reinou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "peregrinou"
+        },
+        {
+          "id": "c",
+          "text": "conquistou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "peregrinou na terra da promessa",
       "feedbackCorrect": "O verbo que carrega a relação é peregrinou.",
       "feedbackWrong": {
-        "a": "Conquistou não é o verbo do texto.",
-        "b": "Reinou não aparece neste versículo."
+        "a": "Reinou não aparece neste versículo.",
+        "c": "Conquistou não é o verbo do texto."
       },
       "hint": "É o primeiro verbo depois de Pela fé.",
       "learningObjective": "Lembrar o verbo da peregrinação.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "melhor"
-        },
-        {
-          "id": "b",
           "text": "anseiam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cidade"
+        },
+        {
+          "id": "c",
+          "text": "melhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois já lhes preparou uma cidade",
       "feedbackCorrect": "Deus já lhes preparou uma cidade.",
       "feedbackWrong": {
-        "a": "Melhor descreve a pátria, não o que foi preparado.",
-        "b": "Anseiam é o verbo deles, não o que Deus preparou."
+        "a": "Anseiam é o verbo deles, não o que Deus preparou.",
+        "c": "Melhor descreve a pátria, não o que foi preparado."
       },
       "hint": "Veja o substantivo no fim do versículo.",
       "learningObjective": "Sustentar o que Deus preparou.",
@@ -754,7 +754,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus se envergonha de quem peregrina"
+          "text": "A fé madura é voltar ao ponto de partida"
         },
         {
           "id": "b",
@@ -766,7 +766,7 @@
         },
         {
           "id": "d",
-          "text": "A fé madura é voltar ao ponto de partida"
+          "text": "Deus se envergonha de quem peregrina"
         }
       ],
       "correctOptionId": "c",
@@ -774,9 +774,9 @@
       "evidenceSpan": "anseiam por uma pátria melhor, isto é, celestial",
       "feedbackCorrect": "Morreram na fé, viram de longe e anseiam a pátria celestial.",
       "feedbackWrong": {
-        "a": "Deus não se envergonha deles.",
+        "a": "Podiam voltar, mas anseiam o melhor.",
         "b": "Não receberam as promessas; saudaram-nas de longe.",
-        "d": "Podiam voltar, mas anseiam o melhor."
+        "d": "Deus não se envergonha deles."
       },
       "hint": "Una morte na fé e anseio celestial.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -847,23 +847,23 @@
       "options": [
         {
           "id": "a",
-          "text": "celestial"
+          "text": "terrena"
         },
         {
           "id": "b",
-          "text": "terrena"
+          "text": "celestial"
         },
         {
           "id": "c",
           "text": "antiga"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pátria melhor, isto é, celestial",
       "feedbackCorrect": "O termo que carrega o sentido é celestial.",
       "feedbackWrong": {
-        "b": "Terrena é o oposto do que o texto afirma.",
+        "a": "Terrena é o oposto do que o texto afirma.",
         "c": "Antiga não define a pátria melhor."
       },
       "hint": "É a palavra depois de isto é.",
@@ -895,24 +895,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Promessas já todas cumpridas"
+          "text": "Cidadãos só desta terra"
         },
         {
           "id": "b",
-          "text": "Peregrinos com pátria nos céus"
+          "text": "Promessas já todas cumpridas"
         },
         {
           "id": "c",
-          "text": "Cidadãos só desta terra"
+          "text": "Peregrinos com pátria nos céus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "confessando que eram estrangeiros e peregrinos na terra",
       "feedbackCorrect": "Os dois veem o povo de Deus como peregrino com pátria celestial.",
       "feedbackWrong": {
-        "a": "Hebreus diz que não receberam as promessas.",
-        "c": "Filipenses aponta a pátria nos céus."
+        "a": "Filipenses aponta a pátria nos céus.",
+        "b": "Hebreus diz que não receberam as promessas."
       },
       "hint": "Compare estrangeiros e pátria nos céus.",
       "learningObjective": "Ligar a confissão de peregrinos à pátria celestial.",

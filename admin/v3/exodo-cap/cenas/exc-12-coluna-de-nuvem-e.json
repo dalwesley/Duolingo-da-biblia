@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "caminho"
+          "text": "coluna de fogo"
         },
         {
           "id": "b",
-          "text": "coluna de nuvem"
+          "text": "caminho"
         },
         {
           "id": "c",
-          "text": "coluna de fogo"
+          "text": "coluna de nuvem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em uma coluna de nuvem, para guiá-los",
       "feedbackCorrect": "De dia, coluna de nuvem para guiar.",
       "feedbackWrong": {
-        "a": "Caminho é o que se guia; a forma é nuvem.",
-        "c": "Fogo é à noite; de dia é nuvem."
+        "a": "Fogo é à noite; de dia é nuvem.",
+        "b": "Caminho é o que se guia; a forma é nuvem."
       },
       "hint": "Forma da presença de dia.",
       "learningObjective": "Identificar a coluna diurna.",
@@ -236,31 +236,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque faltava comida"
-        },
-        {
-          "id": "b",
-          "text": "Porque o mar estava fechado"
-        },
-        {
-          "id": "c",
           "text": "Porque Moisés pediu"
         },
         {
+          "id": "b",
+          "text": "Para o povo não desanimar"
+        },
+        {
+          "id": "c",
+          "text": "Porque o mar estava fechado"
+        },
+        {
           "id": "d",
-          "text": "Para que o povo não desanime ao ver a guerra"
+          "text": "Porque faltava comida"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que o povo não desanime ao ver a guerra",
       "feedbackCorrect": "O motivo é evitar o desânimo diante da guerra.",
       "feedbackWrong": {
-        "a": "Não é sobre comida aqui.",
-        "b": "Não é o motivo dado.",
-        "c": "A decisão é de Deus."
+        "a": "A decisão é de Deus.",
+        "c": "Não é o motivo dado.",
+        "d": "Não é sobre comida aqui."
       },
-      "hint": "Leia o \"Para que\".",
+      "hint": "Note o risco que faria o povo recuar.",
       "learningObjective": "Observar o motivo da rota.",
       "evidence": [
         "Êxodo 13:17"
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Revise a ordem do texto."
       },
-      "hint": "A noite vem depois do dia.",
+      "hint": "A coluna de nuvem existe para marcar o caminho.",
       "learningObjective": "Reconhecer a sequência.",
       "evidence": [
         "Êxodo 13:21"
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
+          "text": "templo"
         },
         {
           "id": "b",
@@ -334,7 +334,7 @@
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "exército"
         }
       ],
       "correctOptionId": "b",
@@ -342,10 +342,10 @@
       "evidenceSpan": "Nunca se afastou do povo a nuvem durante o dia",
       "feedbackCorrect": "A nuvem permanece de dia; o fogo, de noite.",
       "feedbackWrong": {
-        "a": "Não é exército.",
-        "c": "Não é templo."
+        "a": "Não é templo.",
+        "c": "Não é exército."
       },
-      "hint": "O que fica de dia?",
+      "hint": "Olhe o que permanece enquanto é dia.",
       "learningObjective": "Lembrar a constância da presença.",
       "evidence": [
         "Êxodo 13:22"
@@ -378,20 +378,20 @@
         },
         {
           "id": "b",
-          "text": "Coluna some à noite"
+          "text": "Senhor guia na frente"
         },
         {
           "id": "c",
-          "text": "Senhor guia na frente"
+          "text": "Coluna some à noite"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor ia à frente deles",
       "feedbackCorrect": "Na rota longa, o Senhor mesmo guia.",
       "feedbackWrong": {
         "a": "Ele vai à frente.",
-        "b": "Há coluna de fogo à noite."
+        "c": "Há coluna de fogo à noite."
       },
       "hint": "Quem vai à frente?",
       "learningObjective": "Ligar rota e presença.",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "filisteus"
+          "text": "Egito"
         },
         {
           "id": "b",
@@ -457,7 +457,7 @@
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "filisteus"
         }
       ],
       "correctOptionId": "b",
@@ -465,8 +465,8 @@
       "evidenceSpan": "Para que o povo não desanime",
       "feedbackCorrect": "\"Para que\" introduz o motivo.",
       "feedbackWrong": {
-        "a": "Filisteus nomeiam o caminho.",
-        "c": "Egito é a origem."
+        "a": "Egito é a origem.",
+        "c": "Filisteus nomeiam o caminho."
       },
       "hint": "Começo da fala de Deus.",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os filisteus guiam Israel"
+          "text": "Deus desiste de guiar o povo"
         },
         {
           "id": "b",
@@ -497,21 +497,21 @@
         },
         {
           "id": "c",
-          "text": "Deus desiste de guiar o povo"
+          "text": "Deus leva o povo pelo deserto"
         },
         {
           "id": "d",
-          "text": "Em vez do caminho próximo, Deus leva pelo deserto"
+          "text": "Os filisteus guiam Israel"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas Deus fez com que o povo rodeasse o caminho pelo deserto",
       "feedbackCorrect": "O \"Mas\" introduz a rota alternativa.",
       "feedbackWrong": {
-        "a": "Deus guia, não os filisteus.",
+        "a": "Ele continua guiando.",
         "b": "Ainda não.",
-        "c": "Ele continua guiando."
+        "d": "Deus guia, não os filisteus."
       },
       "hint": "Leia o \"Mas\" de 13:18.",
       "learningObjective": "Relacionar recusa e nova rota.",
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Revise a ordem do texto."
       },
-      "hint": "A presença fecha a cena.",
+      "hint": "Siga a decisão divina e o cuidado que ela produz.",
       "learningObjective": "Compreender o movimento.",
       "evidence": [
         "Êxodo 13:17",
@@ -581,7 +581,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tochas"
+          "text": "fogo"
         },
         {
           "id": "b",
@@ -589,16 +589,16 @@
         },
         {
           "id": "c",
-          "text": "fogo"
+          "text": "tochas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "coluna de fogo, para iluminá-los",
       "feedbackCorrect": "À noite, coluna de fogo.",
       "feedbackWrong": {
-        "a": "Não são tochas humanas.",
-        "b": "O texto diz fogo."
+        "b": "O texto diz fogo.",
+        "c": "Não são tochas humanas."
       },
       "hint": "Coluna de ___.",
       "learningObjective": "Lembrar a luz noturna.",
@@ -629,23 +629,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Construção do muro"
+          "text": "Coluna guia o caminho"
         },
         {
           "id": "b",
-          "text": "Coluna guia o caminho"
+          "text": "Construção do muro"
         },
         {
           "id": "c",
           "text": "Lista de inimigos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para guiá-los pelo caminho",
       "feedbackCorrect": "Neemias lembra a mesma guia.",
       "feedbackWrong": {
-        "a": "Não é o tema deste elo.",
+        "b": "Não é o tema deste elo.",
         "c": "Não."
       },
       "hint": "Como Deus guiava?",
@@ -684,7 +684,7 @@
       "feedbackWrong": {
         "true": "Releia: nunca se afastou do povo."
       },
-      "hint": "Leia 13:22.",
+      "hint": "Note se a nuvem e o fogo deixam o povo.",
       "learningObjective": "Interpretar guia e presença.",
       "evidence": [
         "Êxodo 13:22"
@@ -709,20 +709,20 @@
         },
         {
           "id": "b",
-          "text": "coluna de fogo"
+          "text": "Nunca se afastou"
         },
         {
           "id": "c",
-          "text": "Nunca se afastou"
+          "text": "coluna de fogo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Nunca se afastou do povo",
       "feedbackCorrect": "A frase-chave é: nunca se afastou.",
       "feedbackWrong": {
         "a": "Indica o tempo; a constância é nunca se afastou.",
-        "b": "Nomeia a forma; a constância é a frase."
+        "c": "Nomeia a forma; a constância é a frase."
       },
       "hint": "Começo do versículo.",
       "learningObjective": "Sustentar a presença contínua.",
@@ -749,11 +749,11 @@
         },
         {
           "id": "b",
-          "text": "O povo escolhe sozinho a rota"
+          "text": "A coluna só aparece em dias de festa"
         },
         {
           "id": "c",
-          "text": "A coluna só aparece em dias de festa"
+          "text": "O povo escolhe sozinho a rota"
         },
         {
           "id": "d",
@@ -766,8 +766,8 @@
       "feedbackCorrect": "Evita a guerra, guia e permanece.",
       "feedbackWrong": {
         "a": "Ele evita o caminho próximo.",
-        "b": "Deus conduz.",
-        "c": "É contínua dia e noite."
+        "b": "É contínua dia e noite.",
+        "c": "Deus conduz."
       },
       "hint": "Una 13:17 e 13:22.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Revise a ordem do texto."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "Siga o fato e as vozes posteriores que o retomam.",
       "learningObjective": "Ver a coluna na Escritura.",
       "evidence": [
         "Êxodo 13:21",
@@ -829,35 +829,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Êxodo 13:21, em que o Senhor ia à frente de dia?",
-      "prompt": "Em Êxodo 13:21, em que o Senhor ia à frente de dia?",
-      "cue": "Em Êxodo 13:21, em que o Senhor ia à frente de dia?",
+      "question": "Em Êxodo 13:21, a nuvem de dia guia o povo por onde?",
+      "prompt": "Em Êxodo 13:21, a nuvem de dia guia o povo por onde?",
+      "cue": "Em Êxodo 13:21, a nuvem de dia guia o povo por onde?",
       "verseRef": "Êxodo 13:21",
       "passageText": "E o Senhor ia à frente deles, durante o dia, em uma coluna de nuvem, para guiá-los pelo caminho; e à noite, em uma coluna de fogo, para iluminá-los a fim de que caminhassem de dia e de noite.",
-      "template": "E o Senhor ia à frente deles, durante o dia, em uma ___ de nuvem, para guiá-los pelo caminho; e à noite, em uma coluna de fogo, para iluminá-los a fim de que caminhassem de dia e de noite.",
+      "template": "E o Senhor ia à frente deles, durante o dia, em uma coluna de nuvem, para guiá-los pelo ___; e à noite, em uma coluna de fogo, para iluminá-los a fim de que caminhassem de dia e de noite.",
       "options": [
         {
           "id": "a",
-          "text": "carro"
+          "text": "caminho"
         },
         {
           "id": "b",
-          "text": "coluna"
+          "text": "monte"
         },
         {
           "id": "c",
-          "text": "barco"
+          "text": "mar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em uma coluna de nuvem",
-      "feedbackCorrect": "O termo da presença é coluna.",
+      "feedbackCorrect": "A nuvem de dia guia pelo caminho.",
       "feedbackWrong": {
-        "a": "Não é carro.",
-        "c": "Não é barco."
+        "b": "O verso não fala de monte aqui.",
+        "c": "A nuvem guia pelo caminho, não pelo mar."
       },
-      "hint": "Forma da presença.",
+      "hint": "Repare no rumo da guia enquanto é dia.",
       "learningObjective": "Lembrar o termo teológico.",
       "evidence": [
         "Êxodo 13:21"
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sob a nuvem"
-        },
-        {
-          "id": "b",
           "text": "Construção do altar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lista de reis"
+        },
+        {
+          "id": "c",
+          "text": "Sob a nuvem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "coluna de nuvem",
       "feedbackCorrect": "Paulo lembra os pais sob a nuvem.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não."
+        "a": "Não.",
+        "b": "Não."
       },
       "hint": "Imagem comum.",
       "learningObjective": "Ligar Êxodo e Paulo.",

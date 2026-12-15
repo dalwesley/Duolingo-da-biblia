@@ -249,11 +249,11 @@
         },
         {
           "id": "b",
-          "text": "Perdem logo a força"
+          "text": "Somem sem descendência"
         },
         {
           "id": "c",
-          "text": "Somem sem descendência"
+          "text": "Perdem logo a força"
         },
         {
           "id": "d",
@@ -265,11 +265,11 @@
       "evidenceSpan": "ainda se tornam mais poderosos",
       "feedbackCorrect": "Eles ainda se tornam mais poderosos.",
       "feedbackWrong": {
-        "b": "O texto fala de poder.",
-        "c": "21:8 fala de descendência.",
+        "b": "21:8 fala de descendência.",
+        "c": "O texto fala de poder.",
         "d": "O texto fala de envelhecer."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare no que eles ainda ganham com a idade.",
       "learningObjective": "Observar o poder dos ímpios.",
       "evidence": [
         "Jó 21:7"
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "temor"
+          "text": "vara"
         },
         {
           "id": "c",
-          "text": "vara"
+          "text": "temor"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "Na prosperidade, eles desfrutam",
       "feedbackCorrect": "A palavra é prosperidade.",
       "feedbackWrong": {
-        "b": "Temor está em 21:9.",
-        "c": "Vara está em 21:9."
+        "b": "Vara está em 21:9.",
+        "c": "Temor está em 21:9."
       },
       "hint": "Veja o início do versículo.",
       "learningObjective": "Lembrar a prosperidade.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esquema que não fecha"
-        },
-        {
-          "id": "b",
           "text": "Culpa sempre punida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Paz só dos justos"
+        },
+        {
+          "id": "c",
+          "text": "Esquema que não fecha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por que os ímpios vivem e envelhecem",
       "feedbackCorrect": "A pergunta quebra o esquema fácil.",
       "feedbackWrong": {
-        "b": "Jó mostra exceções.",
-        "c": "21:9 mostra paz dos ímpios."
+        "a": "Jó mostra exceções.",
+        "b": "21:9 mostra paz dos ímpios."
       },
       "hint": "Pense no que a pergunta quebra.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Admite a prosperidade, mas nega que prove inocência"
+          "text": "Diz que Jó segue o conselho dos ímpios"
         },
         {
           "id": "b",
-          "text": "Nega que os ímpios vivam em paz"
+          "text": "Admite a prosperidade, mas nega que prove inocência"
         },
         {
           "id": "c",
-          "text": "Afirma que a vara de Deus está sobre eles"
+          "text": "Nega que os ímpios vivam em paz"
         },
         {
           "id": "d",
-          "text": "Diz que Jó segue o conselho dos ímpios"
+          "text": "Afirma que a vara de Deus está sobre eles"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a prosperidade deles não vem de suas próprias mãos",
       "feedbackCorrect": "Há prosperidade; ela não fecha o esquema.",
       "feedbackWrong": {
-        "b": "21:7–9 afirma paz e vida.",
-        "c": "21:9 diz que a vara não está.",
-        "d": "21:16 pede distância."
+        "a": "21:16 pede distância.",
+        "c": "21:7–9 afirma paz e vida.",
+        "d": "21:9 diz que a vara não está."
       },
       "hint": "Una a pergunta e o porém.",
       "learningObjective": "Relacionar prosperidade e juízo.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta."
       },
-      "hint": "Pense: pergunta → paz → rejeição.",
+      "hint": "Siga a dúvida e a distância que ela acaba pedindo.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 21:7–8"
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "conselho"
+          "text": "harpa"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "conselho"
         },
         {
           "id": "c",
-          "text": "harpa"
+          "text": "paz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esteja longe de mim o conselho",
       "feedbackCorrect": "A palavra é conselho.",
       "feedbackWrong": {
-        "b": "Paz está em 21:9.",
-        "c": "Harpa está em 21:12."
+        "a": "Harpa está em 21:12.",
+        "c": "Paz está em 21:9."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no que vem dos ímpios e ele recusa.",
       "learningObjective": "Lembrar a rejeição.",
       "evidence": [
         "Jó 21:16"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Inveja dos arrogantes"
-        },
-        {
-          "id": "b",
           "text": "Lista de leis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Templo sem luz"
+        },
+        {
+          "id": "c",
+          "text": "Inveja dos arrogantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por que os ímpios vivem e envelhecem",
       "feedbackCorrect": "Nos dois textos, a prosperidade dos ímpios inquieta.",
       "feedbackWrong": {
-        "b": "Não há lista de leis.",
-        "c": "Não se fala de templo."
+        "a": "Não há lista de leis.",
+        "b": "Não se fala de templo."
       },
       "hint": "Compare a inquietação.",
       "learningObjective": "Relacionar Jó ao Salmo.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "próprias mãos"
+          "text": "Veja, porém"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "Veja, porém"
+          "text": "próprias mãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não vem de suas próprias mãos",
       "feedbackCorrect": "Não vem das próprias mãos.",
       "feedbackWrong": {
-        "b": "Conselho é o que Jó rejeita.",
-        "c": "Veja, porém introduz o contraste."
+        "a": "Veja, porém introduz o contraste.",
+        "b": "Conselho é o que Jó rejeita."
       },
       "hint": "Veja a origem negada.",
       "learningObjective": "Sustentar a leitura da prosperidade.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Prosperidade não prova inocência, nem dor prova culpa"
+          "text": "Todo ímpio perde a paz cedo"
         },
         {
           "id": "b",
-          "text": "Todo ímpio perde a paz cedo"
+          "text": "Prosperidade não prova inocência, nem dor prova culpa"
         },
         {
           "id": "c",
@@ -767,12 +767,12 @@
           "text": "Jó segue o conselho dos ímpios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que os ímpios vivem e envelhecem",
       "feedbackCorrect": "A pergunta e o porém sustentam a leitura.",
       "feedbackWrong": {
-        "b": "21:7–9 mostra o contrário.",
+        "a": "21:7–9 mostra o contrário.",
         "c": "21:9 diz que a vara não está.",
         "d": "21:16 rejeita o conselho."
       },
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó."
       },
-      "hint": "Siga: Jó → Salmo → Jeremias.",
+      "hint": "Siga a inquietação de um homem e o eco em outros livros.",
       "learningObjective": "Ver o fio da pergunta.",
       "evidence": [
         "Jó 21:7",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "envelhecem"
-        },
-        {
-          "id": "b",
           "text": "conselho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "prosperidade"
+        },
+        {
+          "id": "c",
+          "text": "envelhecem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vivem e envelhecem",
       "feedbackCorrect": "O termo é envelhecem.",
       "feedbackWrong": {
-        "b": "Conselho está em 21:16.",
-        "c": "Prosperidade está em 21:13."
+        "a": "Conselho está em 21:16.",
+        "b": "Prosperidade está em 21:13."
       },
       "hint": "Veja o segundo verbo.",
       "learningObjective": "Lembrar o termo teológico.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Por que prosperam os ímpios"
+          "text": "Lista de reis"
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Por que prosperam os ímpios"
         },
         {
           "id": "c",
           "text": "Conquista de terras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que os ímpios vivem e envelhecem",
       "feedbackCorrect": "Nos dois textos, a pergunta inquieta o justo.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
+        "a": "Não há lista de reis.",
         "c": "Não se fala de conquista."
       },
       "hint": "Compare a pergunta.",

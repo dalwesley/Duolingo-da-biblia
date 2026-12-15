@@ -217,20 +217,20 @@
         },
         {
           "id": "b",
-          "text": "Faraó"
+          "text": "dedo de Deus"
         },
         {
           "id": "c",
-          "text": "dedo de Deus"
+          "text": "Faraó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Isto é o dedo de Deus",
       "feedbackCorrect": "A confissão é: Isto é o dedo de Deus.",
       "feedbackWrong": {
         "a": "Coração é o de Faraó.",
-        "b": "Faraó ouve; a confissão é sobre Deus."
+        "c": "Faraó ouve; a confissão é sobre Deus."
       },
       "hint": "Depois de \"Isto é\".",
       "learningObjective": "Identificar a confissão.",
@@ -253,11 +253,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Três dias"
+          "text": "Um ano"
         },
         {
           "id": "b",
-          "text": "Um ano"
+          "text": "Três dias"
         },
         {
           "id": "c",
@@ -268,12 +268,12 @@
           "text": "Uma hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por três dias",
       "feedbackCorrect": "Trevas espessas por três dias.",
       "feedbackWrong": {
-        "b": "Não.",
+        "a": "Não.",
         "c": "Não.",
         "d": "São três dias."
       },
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "Comece pela fala dos magos."
       },
-      "hint": "O Porém vem depois.",
+      "hint": "Reconhecer o dedo divino não dobra o rei.",
       "learningObjective": "Rever 8:19.",
       "evidence": [
         "Êxodo 8:19"
@@ -334,35 +334,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Êxodo 11:5, quem morrerá na terra do Egito?",
-      "prompt": "Em Êxodo 11:5, quem morrerá na terra do Egito?",
-      "cue": "Em Êxodo 11:5, quem morrerá na terra do Egito?",
+      "question": "Em Êxodo 11:5, o Faraó se assenta em seu ___.",
+      "prompt": "Em Êxodo 11:5, o Faraó se assenta em seu ___.",
+      "cue": "Em Êxodo 11:5, o Faraó se assenta em seu ___.",
       "verseRef": "Êxodo 11:5",
       "passageText": "E todo primogênito na terra do Egito morrerá, desde o primogênito do Faraó que se assenta em seu trono, até o primogênito da serva que está junto à mó, e todo primogênito dos animais.",
-      "template": "E todo ___ na terra do Egito morrerá, desde o primogênito do Faraó que se assenta em seu trono, até o primogênito da serva que está junto à mó, e todo primogênito dos animais.",
+      "template": "E todo primogênito na terra do Egito morrerá, desde o primogênito do Faraó que se assenta em seu ___, até o primogênito da serva que está junto à mó, e todo primogênito dos animais.",
       "options": [
         {
           "id": "a",
-          "text": "estrangeiro"
+          "text": "trono"
         },
         {
           "id": "b",
-          "text": "profeta"
+          "text": "palácio"
         },
         {
           "id": "c",
-          "text": "primogênito"
+          "text": "carro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo primogênito na terra do Egito morrerá",
-      "feedbackCorrect": "Todo primogênito é o alvo.",
+      "feedbackCorrect": "O Faraó se assenta em seu trono.",
       "feedbackWrong": {
-        "a": "Não.",
-        "b": "Não."
+        "b": "O verso fala do lugar onde Faraó se assenta como rei.",
+        "c": "Faraó não se assenta no carro aqui."
       },
-      "hint": "Todo ___ no Egito.",
+      "hint": "Repare no que vem depois de em seu.",
       "learningObjective": "Lembrar a última praga.",
       "evidence": [
         "Êxodo 11:5"
@@ -431,11 +431,11 @@
       "options": [
         {
           "id": "a",
-          "text": "casas"
+          "text": "oficiais"
         },
         {
           "id": "b",
-          "text": "oficiais"
+          "text": "casas"
         },
         {
           "id": "c",
@@ -447,8 +447,8 @@
       "evidenceSpan": "temia a palavra do Senhor",
       "feedbackCorrect": "Quem temia a palavra recolheu servos e gado.",
       "feedbackWrong": {
-        "a": "Casas são o refúgio.",
-        "b": "Oficiais são quem teme."
+        "a": "Oficiais são quem teme.",
+        "b": "Casas são o refúgio."
       },
       "hint": "Objeto de \"temia\".",
       "learningObjective": "Identificar o temor da palavra.",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece pelo anúncio."
       },
-      "hint": "A saída vem depois.",
+      "hint": "O golpe anunciado explica a soltura do povo.",
       "learningObjective": "Rever o anúncio final.",
       "evidence": [
         "Êxodo 11:1"
@@ -570,7 +570,7 @@
         "a": "Magos confessam.",
         "c": "Dito fecha a frase."
       },
-      "hint": "Após a confissão.",
+      "hint": "Os magos confessam um dedo divino; Faraó endurece o coração.",
       "learningObjective": "Reconhecer o contraste.",
       "evidence": [
         "Êxodo 8:19"
@@ -591,29 +591,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Egito sem movimento; Israel com luz em casa"
-        },
-        {
-          "id": "b",
-          "text": "Só Faraó tinha luz"
-        },
-        {
-          "id": "c",
           "text": "Israel pediu trevas"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Luz só em Israel"
+        },
+        {
+          "id": "c",
           "text": "Ambos sem luz nenhuma"
+        },
+        {
+          "id": "d",
+          "text": "Só Faraó tinha luz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tinham luz em suas habitações",
       "feedbackCorrect": "Trevas no Egito; luz nas casas de Israel.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não.",
-        "d": "Israel tinha luz."
+        "a": "Não.",
+        "c": "Israel tinha luz.",
+        "d": "Não."
       },
       "hint": "O fim do versículo.",
       "learningObjective": "Relacionar trevas e luz.",
@@ -659,7 +659,7 @@
       "feedbackWrong": {
         "default": "Comece pelos magos."
       },
-      "hint": "A última praga fecha.",
+      "hint": "Os magos veem o dedo de Deus; a saraiva separa e a última praga avisa.",
       "learningObjective": "Compreender o arco das pragas.",
       "evidence": [
         "Êxodo 8:19",
@@ -682,23 +682,23 @@
       "options": [
         {
           "id": "a",
-          "text": "distinção"
+          "text": "guerra"
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "distinção"
         },
         {
           "id": "c",
           "text": "aliança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor fez distinção",
       "feedbackCorrect": "A palavra-chave é distinção.",
       "feedbackWrong": {
-        "b": "Não diz guerra.",
+        "a": "Não diz guerra.",
         "c": "Aqui é distinção."
       },
       "hint": "Fez ___.",
@@ -730,11 +730,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Lei cerimonial"
+          "text": "Lista de reis"
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Lei cerimonial"
         },
         {
           "id": "c",
@@ -775,11 +775,11 @@
         },
         {
           "id": "b",
-          "text": "habitações"
+          "text": "lugar"
         },
         {
           "id": "c",
-          "text": "lugar"
+          "text": "habitações"
         }
       ],
       "correctOptionId": "a",
@@ -787,8 +787,8 @@
       "evidenceSpan": "tinham luz em suas habitações",
       "feedbackCorrect": "Eles tinham luz em suas habitações.",
       "feedbackWrong": {
-        "b": "Habitações são onde a luz está.",
-        "c": "Lugar é genérico."
+        "b": "Lugar é genérico.",
+        "c": "Habitações são onde a luz está."
       },
       "hint": "O que havia nas casas?",
       "learningObjective": "Identificar a luz de Israel.",
@@ -931,7 +931,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Magos e Deus têm o mesmo poder"
+          "text": "Israel sofre as trevas como o Egito"
         },
         {
           "id": "b",
@@ -939,11 +939,11 @@
         },
         {
           "id": "c",
-          "text": "Temer a palavra não muda nada"
+          "text": "Magos e Deus têm o mesmo poder"
         },
         {
           "id": "d",
-          "text": "Israel sofre as trevas como o Egito"
+          "text": "Temer a palavra não muda nada"
         }
       ],
       "correctOptionId": "b",
@@ -951,9 +951,9 @@
       "evidenceSpan": "o Senhor fez distinção",
       "feedbackCorrect": "Confissão, temor, luz e distinção apontam para isso.",
       "feedbackWrong": {
-        "a": "Os magos falharam.",
-        "c": "Quem temeu agiu.",
-        "d": "Israel tinha luz."
+        "a": "Israel tinha luz.",
+        "c": "Os magos falharam.",
+        "d": "Quem temeu agiu."
       },
       "hint": "Una 8:19, 9:20, 10:23 e 11:7.",
       "learningObjective": "Escolher a leitura do bloco.",
@@ -1000,7 +1000,7 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo 11."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "A morte dos primogênitos se cumpre na Páscoa e volta no Salmo.",
       "learningObjective": "Ver o fio da última praga.",
       "evidence": [
         "Êxodo 11:5",
@@ -1028,20 +1028,20 @@
         },
         {
           "id": "b",
-          "text": "dedo"
+          "text": "vento"
         },
         {
           "id": "c",
-          "text": "vento"
+          "text": "dedo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Isto é o dedo de Deus",
       "feedbackCorrect": "O termo da confissão é dedo.",
       "feedbackWrong": {
         "a": "Não.",
-        "c": "Não."
+        "b": "Não."
       },
       "hint": "Isto é o ___ de Deus.",
       "learningObjective": "Lembrar o termo teológico.",
@@ -1113,24 +1113,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não prestou atenção"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "campo"
+          "text": "não prestou atenção"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "campo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não prestou atenção à palavra do Senhor",
       "feedbackCorrect": "Não prestar atenção deixa tudo no campo.",
       "feedbackWrong": {
-        "b": "Campo é onde deixam.",
-        "c": "Senhor é quem fala."
+        "a": "Senhor é quem fala.",
+        "c": "Campo é onde deixam."
       },
       "hint": "Começo da frase.",
       "learningObjective": "Sustentar o contraste do temor.",
@@ -1176,7 +1176,7 @@
       "feedbackWrong": {
         "default": "Comece pelos magos."
       },
-      "hint": "A distinção fecha o bloco.",
+      "hint": "Os magos confessam o poder; o temor salva o gado e Israel fica de fora.",
       "learningObjective": "Unir os eixos das pragas.",
       "evidence": [
         "Êxodo 8:19",

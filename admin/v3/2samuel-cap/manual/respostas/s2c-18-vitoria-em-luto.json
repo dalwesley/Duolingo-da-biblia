@@ -1,0 +1,714 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 19:1–6",
+    "passages": [
+      {
+        "ref": "2 Samuel 19:1–6"
+      },
+      {
+        "ref": "2 Samuel 19:7–8"
+      }
+    ],
+    "context": "A luta contra Absalão terminou. A notícia chega a Davi, e o rei se fecha no choro pelo filho.",
+    "keyword": "luto",
+    "keywordGloss": "É o choro do rei pelo filho, que transforma a vitória do povo em vergonha.",
+    "focusQuestion": "Como você honra quem ficou ao seu lado quando a dor pede que você se feche?",
+    "reflectionPrompts": [
+      "Vitória virada em luto",
+      "O rosto dos servos",
+      "O rei à porta"
+    ],
+    "facts": [
+      {
+        "text": "Disseram a Joabe que o rei chorava e se lamentava por Absalão.",
+        "evidenceRef": "2 Samuel 19:1",
+        "evidenceSpan": "O rei está chorando"
+      },
+      {
+        "text": "A vitória daquele dia se transformou em luto para todo o povo.",
+        "evidenceRef": "2 Samuel 19:2",
+        "evidenceSpan": "se transformou em luto"
+      },
+      {
+        "text": "O povo entrou às furtadelas na cidade, como quem foge envergonhado.",
+        "evidenceRef": "2 Samuel 19:3",
+        "evidenceSpan": "entrou às furtadelas na cidade"
+      },
+      {
+        "text": "O rei clamava em alta voz, com o rosto coberto.",
+        "evidenceRef": "2 Samuel 19:4",
+        "evidenceSpan": "rosto coberto"
+      },
+      {
+        "text": "Joabe diz que os servos salvaram a vida do rei.",
+        "evidenceRef": "2 Samuel 19:5",
+        "evidenceSpan": "salvaram a tua vida"
+      },
+      {
+        "text": "O rei se levantou e se assentou à porta.",
+        "evidenceRef": "2 Samuel 19:8",
+        "evidenceSpan": "se levantou e se assentou à porta"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "luto",
+        "gloss": "O choro do rei pelo filho, que toma o lugar da vitória naquele dia."
+      },
+      {
+        "term": "furtadelas",
+        "gloss": "O modo escondido com que o povo entra na cidade, como quem foge da batalha."
+      },
+      {
+        "term": "porta",
+        "gloss": "O lugar onde o rei se assenta e o povo volta a se apresentar diante dele."
+      }
+    ],
+    "structure": [
+      {
+        "label": "A vitória vira luto",
+        "evidenceRef": "2 Samuel 19:1–2"
+      },
+      {
+        "label": "O povo entra envergonhado",
+        "evidenceRef": "2 Samuel 19:3–4"
+      },
+      {
+        "label": "Joabe confronta o rei",
+        "evidenceRef": "2 Samuel 19:5–7"
+      },
+      {
+        "label": "O rei senta à porta",
+        "evidenceRef": "2 Samuel 19:8"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "causa",
+        "text": "A vitória vira luto porque o povo soube que o rei chorava o filho.",
+        "marker": "pois",
+        "evidenceRef": "2 Samuel 19:2"
+      },
+      {
+        "kind": "contraste",
+        "text": "Joabe diz que o rei ama quem o odeia e odeia quem o ama.",
+        "marker": null,
+        "evidenceRef": "2 Samuel 19:6"
+      },
+      {
+        "kind": "resultado",
+        "text": "Depois do aviso, o rei se levanta e se assenta à porta, e o povo vem.",
+        "marker": "Então",
+        "evidenceRef": "2 Samuel 19:8"
+      }
+    ],
+    "crossRefs": [
+      {
+        "ref": "2 Samuel 12:20",
+        "bridge": "Davi se levanta do choro"
+      },
+      {
+        "ref": "Provérbios 14:28",
+        "bridge": "Glória do rei no povo"
+      },
+      {
+        "ref": "Eclesiastes 3:4",
+        "bridge": "Tempo de chorar e de rir"
+      }
+    ],
+    "misreadings": [
+      {
+        "text": "O povo entra na cidade em festa porque a batalha foi vencida.",
+        "why": "A vitória virou luto, e o povo entra às furtadelas, como quem foge envergonhado."
+      },
+      {
+        "text": "Davi recusa o aviso e permanece fechado no quarto.",
+        "why": "Ele se levanta, se assenta à porta, e todo o povo vem se apresentar diante dele."
+      },
+      {
+        "text": "Joabe chora com o rei e pede mais tempo de luto.",
+        "why": "Ele confronta Davi e avisa que, se o rei não sair, ninguém ficará com ele naquela noite."
+      }
+    ],
+    "centralInsight": "O rei precisa se levantar: o luto privado não pode abandonar quem o salvou.",
+    "anchorQuestion": "Por que a vitória virou luto, e o que o rei fez depois do aviso de Joabe?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "A notícia do choro do rei fez a vitória daquele dia virar luto no povo.",
+      "verseRef": "2 Samuel 19:2",
+      "correctOptionId": "true",
+      "evidenceSpan": "se transformou em luto para todo o povo",
+      "feedbackCorrect": "A vitória virou luto porque o povo soube do choro do rei pelo filho.",
+      "feedbackWrong": {
+        "false": "O pois liga as duas coisas. A vitória virou luto quando o povo soube do rei."
+      },
+      "hint": "Note o efeito da notícia do rei sobre o resultado do dia.",
+      "learningObjective": "Observar que a vitória daquele dia se transformou em luto.",
+      "evidence": [
+        "2 Samuel 19:2"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 19:4, toque como o rei clamava por Absalão.",
+      "verseRef": "2 Samuel 19:4",
+      "options": [
+        {
+          "id": "a",
+          "text": "rosto coberto"
+        },
+        {
+          "id": "b",
+          "text": "alta voz"
+        },
+        {
+          "id": "c",
+          "text": "Meu filho"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "clamava em alta voz",
+      "feedbackCorrect": "O rei clamava em alta voz, com o rosto coberto.",
+      "feedbackWrong": {
+        "a": "O rosto coberto diz como ele estava, não o volume do clamor.",
+        "c": "Meu filho é o que ele repete, não o modo do clamor."
+      },
+      "hint": "Repare na expressão que vem logo depois de clamava.",
+      "learningObjective": "Identificar como o rei clamava por Absalão.",
+      "evidence": [
+        "2 Samuel 19:4"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "Como o povo entrou na cidade naquele dia?",
+      "verseRef": "2 Samuel 19:3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Em festa e com canto de vitória"
+        },
+        {
+          "id": "b",
+          "text": "Às escondidas, como quem foge"
+        },
+        {
+          "id": "c",
+          "text": "Em armas, atrás do resto de Israel"
+        },
+        {
+          "id": "d",
+          "text": "Em silêncio, levando o filho vivo"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "entrou às furtadelas na cidade",
+      "feedbackCorrect": "O povo entrou às furtadelas, como gente envergonhada que foge da batalha.",
+      "feedbackWrong": {
+        "a": "Não há festa. A entrada é de quem se envergonha.",
+        "c": "O versículo não descreve uma perseguição. Descreve uma entrada envergonhada.",
+        "d": "Ninguém leva o filho vivo. O povo entra como quem foge da batalha."
+      },
+      "hint": "Olhe o modo da entrada e a comparação que vem depois.",
+      "learningObjective": "Observar como o povo entrou na cidade.",
+      "evidence": [
+        "2 Samuel 19:3"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte 2 Samuel 19:4 na ordem do texto.",
+      "verseRef": "2 Samuel 19:4",
+      "options": [
+        {
+          "id": "a",
+          "text": "O rei estava com o rosto coberto e clamava em alta voz"
+        },
+        {
+          "id": "b",
+          "text": "Meu filho Absalão"
+        },
+        {
+          "id": "c",
+          "text": "Absalão, meu filho, meu filho"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "clamava em alta voz",
+      "feedbackCorrect": "Primeiro o rosto e o clamor, depois o nome do filho, e então a repetição.",
+      "feedbackWrong": {
+        "default": "O clamor com o rosto coberto vem antes das duas falas do rei."
+      },
+      "hint": "O rosto coberto chama Absalão, e o nome do filho se repete.",
+      "learningObjective": "Reconhecer a ordem do lamento em 2 Samuel 19:4.",
+      "evidence": [
+        "2 Samuel 19:4"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 19:3, o povo entrou às o quê na cidade?",
+      "verseRef": "2 Samuel 19:3",
+      "options": [
+        {
+          "id": "a",
+          "text": "pressas"
+        },
+        {
+          "id": "b",
+          "text": "furtadelas"
+        },
+        {
+          "id": "c",
+          "text": "claras"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "entrou às furtadelas na cidade",
+      "feedbackCorrect": "O povo entrou às furtadelas, como quem se envergonha da batalha.",
+      "feedbackWrong": {
+        "a": "Não é pressa: o texto fala de um povo envergonhado, que entra sem ser visto.",
+        "c": "Ao contrário: ninguém entra às claras depois daquela vitória."
+      },
+      "hint": "Olhe o modo da entrada, antes da comparação com a vergonha.",
+      "learningObjective": "Lembrar o modo como o povo entrou na cidade.",
+      "evidence": [
+        "2 Samuel 19:3"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "Diante disso, o que 2 Samuel 19:2 mostra?",
+      "verseRef": "2 Samuel 19:2",
+      "passageA": {
+        "ref": "2 Samuel 19:2"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "A luta acabou, e levam a Joabe a notícia do que o rei está fazendo."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O povo entra na cidade em festa"
+        },
+        {
+          "id": "b",
+          "text": "Joabe manda calar o choro do rei"
+        },
+        {
+          "id": "c",
+          "text": "A vitória daquele dia vira luto"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "a vitória, naquele dia, se transformou em luto",
+      "feedbackCorrect": "A vitória daquele dia se transforma em luto para todo o povo.",
+      "feedbackWrong": {
+        "a": "O versículo não fala de festa. A vitória vira luto.",
+        "b": "Joabe ainda não fala neste versículo. O que muda é o dia do povo."
+      },
+      "hint": "Repare no que a notícia faz com o resultado do dia.",
+      "learningObjective": "Ligar a notícia do rei à vitória que se torna luto.",
+      "evidence": [
+        "2 Samuel 19:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "Joabe diz que o luto do rei honra os servos que lhe salvaram a vida.",
+      "verseRef": "2 Samuel 19:5",
+      "correctOptionId": "false",
+      "evidenceSpan": "tu envergonhaste o rosto de todos os teus servos",
+      "feedbackCorrect": "Joabe diz o contrário. O rei envergonhou o rosto dos servos que o salvaram.",
+      "feedbackWrong": {
+        "true": "Não é honra. Joabe diz que o rei envergonhou quem salvou a vida dele."
+      },
+      "hint": "Leia o que Joabe diz que o rei fez ao rosto dos servos.",
+      "learningObjective": "Compreender o contraste entre o luto do rei e a vergonha dos servos.",
+      "evidence": [
+        "2 Samuel 19:5"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 19:2, toque a palavra que introduz o motivo da virada em luto.",
+      "verseRef": "2 Samuel 19:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "naquele"
+        },
+        {
+          "id": "b",
+          "text": "todo"
+        },
+        {
+          "id": "c",
+          "text": "pois"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "pois, naquele mesmo dia, o povo soube",
+      "feedbackCorrect": "O pois introduz a causa. O povo soube que o rei estava em luto.",
+      "feedbackWrong": {
+        "a": "Naquele marca o dia, não o elo com a notícia.",
+        "b": "Todo fala da extensão do povo, não do motivo da virada."
+      },
+      "hint": "Repare no elo entre a notícia do rei e a mudança do dia.",
+      "learningObjective": "Reconhecer a palavra que marca a causa do luto.",
+      "evidence": [
+        "2 Samuel 19:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "O que o choro do rei produz no povo que venceu?",
+      "verseRef": "2 Samuel 19:2–3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leva o povo a festejar na cidade"
+        },
+        {
+          "id": "b",
+          "text": "Faz Israel voltar à perseguição"
+        },
+        {
+          "id": "c",
+          "text": "Troca a vitória por vergonha"
+        },
+        {
+          "id": "d",
+          "text": "Anula a morte do filho do rei"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "se transformou em luto para todo o povo",
+      "feedbackCorrect": "O choro do rei troca a vitória por luto, e o povo entra envergonhado.",
+      "feedbackWrong": {
+        "a": "Não há festa. A vitória se transforma em luto.",
+        "b": "Ninguém volta à perseguição. O povo entra como quem foge.",
+        "d": "O choro não desfaz a morte. Muda o ânimo de quem venceu."
+      },
+      "hint": "Observe o que acontece com a vitória quando o povo sabe do rei.",
+      "learningObjective": "Relacionar o luto do rei com a vergonha do povo vencedor.",
+      "evidence": [
+        "2 Samuel 19:2–3"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como se encadeia o aviso de Joabe em 2 Samuel 19:7–8?",
+      "verseRef": "2 Samuel 19:7–8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Joabe exige que o rei saia"
+        },
+        {
+          "id": "b",
+          "text": "O juramento ameaça a solidão"
+        },
+        {
+          "id": "c",
+          "text": "O rei senta e o povo vem"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "o rei se levantou e se assentou à porta",
+      "feedbackCorrect": "Joabe manda sair, jura que ninguém ficará, e o rei senta à porta.",
+      "feedbackWrong": {
+        "default": "O juramento fica entre a ordem de sair e a vinda do povo à porta."
+      },
+      "hint": "Note a relação entre a ameaça e a saída que a responde.",
+      "learningObjective": "Compreender o movimento do luto até o rei se mostrar ao povo.",
+      "evidence": [
+        "2 Samuel 19:7–8"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 19:8, para onde Israel havia fugido, cada um?",
+      "verseRef": "2 Samuel 19:8",
+      "options": [
+        {
+          "id": "a",
+          "text": "casas"
+        },
+        {
+          "id": "b",
+          "text": "tendas"
+        },
+        {
+          "id": "c",
+          "text": "terras"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "cada um para suas tendas",
+      "feedbackCorrect": "Israel havia fugido, cada um para as suas tendas.",
+      "feedbackWrong": {
+        "a": "O destino escrito não é casa. É tenda.",
+        "c": "Terras não é o paradeiro. O texto fala das tendas."
+      },
+      "hint": "Leia o paradeiro de Israel no fim, depois que o povo vem ao rei.",
+      "learningObjective": "Lembrar para onde Israel tinha fugido.",
+      "evidence": [
+        "2 Samuel 19:8"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 19:8 a 2 Samuel 12:20?",
+      "verseRef": "2 Samuel 19:8",
+      "passageA": {
+        "ref": "2 Samuel 19:8"
+      },
+      "passageB": {
+        "ref": "2 Samuel 12:20"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O luto dura a vida inteira"
+        },
+        {
+          "id": "b",
+          "text": "O povo fica fora da cidade"
+        },
+        {
+          "id": "c",
+          "text": "O rei se levanta do choro"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "o rei se levantou e se assentou à porta",
+      "feedbackCorrect": "Nos dois textos, Davi deixa o chão do pranto e se levanta.",
+      "feedbackWrong": {
+        "a": "Nenhum dos dois textos deixa o luto sem fim. Davi se levanta.",
+        "b": "Em 19:8 o povo vem à porta. Não fica do lado de fora."
+      },
+      "hint": "Veja o gesto do corpo de Davi depois do pranto.",
+      "learningObjective": "Relacionar o rei que se levanta à porta com Davi que se levantou do chão.",
+      "evidence": [
+        "2 Samuel 19:8",
+        "2 Samuel 12:20"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "O rei permanece fechado, e o povo não volta a se apresentar diante dele.",
+      "verseRef": "2 Samuel 19:8",
+      "correctOptionId": "false",
+      "evidenceSpan": "todo o povo veio se apresentar diante do rei",
+      "feedbackCorrect": "O rei se levanta, senta à porta, e todo o povo vem diante dele.",
+      "feedbackWrong": {
+        "true": "Ele não fica fechado. Senta à porta, e o povo se apresenta."
+      },
+      "hint": "Olhe onde o rei está quando o povo volta à presença dele.",
+      "learningObjective": "Rejeitar a leitura de que Davi permanece fechado no luto.",
+      "evidence": [
+        "2 Samuel 19:8"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 19:7, toque o que Joabe pede que o rei faça agora.",
+      "verseRef": "2 Samuel 19:7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Levanta-te"
+        },
+        {
+          "id": "b",
+          "text": "coração"
+        },
+        {
+          "id": "c",
+          "text": "noite"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "Levanta-te agora",
+      "feedbackCorrect": "Joabe pede que o rei se levante, saia e fale ao coração dos servos.",
+      "feedbackWrong": {
+        "b": "O coração é de quem ele deve falar, não o gesto pedido.",
+        "c": "A noite é o prazo do juramento, não o que Joabe manda fazer."
+      },
+      "hint": "Olhe o pedido que vem antes do juramento.",
+      "learningObjective": "Identificar o gesto que Joabe exige do rei.",
+      "evidence": [
+        "2 Samuel 19:7"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "Que leitura 2 Samuel 19:6 sustenta sobre o choro do rei?",
+      "verseRef": "2 Samuel 19:6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Honra quem salvou a vida dele"
+        },
+        {
+          "id": "b",
+          "text": "Prova que o filho ainda vive"
+        },
+        {
+          "id": "c",
+          "text": "Valoriza o filho acima dos servos"
+        },
+        {
+          "id": "d",
+          "text": "Pede que Israel volte à luta"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "se Absalão estivesse vivo e todos nós mortos, isso te agradaria",
+      "feedbackCorrect": "Joabe lê o choro assim. O rei preferiria o filho vivo e os servos mortos.",
+      "feedbackWrong": {
+        "a": "Joabe diz o contrário. O choro envergonha quem salvou o rei.",
+        "b": "Absalão não está vivo. O choro trata a morte dele como perda maior.",
+        "d": "Não há pedido de nova luta. Há uma acusação sobre quem o rei ama."
+      },
+      "hint": "Leia o caso em que Joabe diz o que agradaria ao rei.",
+      "learningObjective": "Interpretar o choro do rei como preferência pelo filho acima dos servos.",
+      "evidence": [
+        "2 Samuel 19:6"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Qual lógica faz o rei sair do quarto para a porta?",
+      "verseRef": "2 Samuel 19:7–8",
+      "options": [
+        {
+          "id": "a",
+          "text": "O choro envergonha quem salvou o rei"
+        },
+        {
+          "id": "b",
+          "text": "O aviso ameaça a solidão da noite"
+        },
+        {
+          "id": "c",
+          "text": "A presença na porta recolhe o povo"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "todo o povo veio se apresentar diante do rei",
+      "feedbackCorrect": "A vergonha dos servos, o risco da noite e, então, o rei à porta.",
+      "feedbackWrong": {
+        "default": "A ameaça da noite fica entre a vergonha dos servos e a volta do povo."
+      },
+      "hint": "Compare o risco de ficar só com o gesto que devolve o povo.",
+      "learningObjective": "Interpretar a saída do rei como cuidado com quem o salvou.",
+      "evidence": [
+        "2 Samuel 19:7–8"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 19:7, que palavra do fim do aviso marca o começo da conta de Joabe?",
+      "verseRef": "2 Samuel 19:7",
+      "options": [
+        {
+          "id": "a",
+          "text": "vitória"
+        },
+        {
+          "id": "b",
+          "text": "coroa"
+        },
+        {
+          "id": "c",
+          "text": "juventude"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "desde a tua juventude até agora",
+      "feedbackCorrect": "Joabe mede o mal desde a juventude do rei até agora.",
+      "feedbackWrong": {
+        "a": "Vitória não é o ponto de partida da conta. O texto nomeia outra fase.",
+        "b": "Coroa não aparece nessa comparação. A medida começa noutro ponto da vida."
+      },
+      "hint": "Procure a palavra que fecha a comparação, antes de até agora.",
+      "learningObjective": "Lembrar desde quando Joabe mede o mal que ameaça o rei.",
+      "evidence": [
+        "2 Samuel 19:7"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 19:7 a Provérbios 14:28?",
+      "verseRef": "2 Samuel 19:7",
+      "passageA": {
+        "ref": "2 Samuel 19:7"
+      },
+      "passageB": {
+        "ref": "Provérbios 14:28"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Sem povo o príncipe se arruína"
+        },
+        {
+          "id": "b",
+          "text": "O luto aumenta a glória real"
+        },
+        {
+          "id": "c",
+          "text": "Os servos devem ir embora"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "nem um só homem ficará contigo esta noite",
+      "feedbackCorrect": "Se o povo vai embora, o rei fica sem a glória e perto da ruína.",
+      "feedbackWrong": {
+        "b": "O provérbio não diz que o luto aumenta a glória. A glória está no povo.",
+        "c": "Joabe não manda os servos irem. Ameaça o que acontece se o rei não sair."
+      },
+      "hint": "Compare o que falta quando o povo se afasta do rei.",
+      "learningObjective": "Ligar o aviso de Joabe à glória do rei que está na multidão do povo.",
+      "evidence": [
+        "2 Samuel 19:7",
+        "Provérbios 14:28"
+      ]
+    }
+  ]
+}

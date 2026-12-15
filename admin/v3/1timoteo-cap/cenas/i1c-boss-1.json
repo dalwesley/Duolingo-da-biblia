@@ -221,20 +221,20 @@
         },
         {
           "id": "b",
-          "text": "Cristo Jesus"
+          "text": "homens"
         },
         {
           "id": "c",
-          "text": "homens"
+          "text": "Cristo Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mediador entre Deus e os homens, Cristo Jesus",
       "feedbackCorrect": "Cristo.",
       "feedbackWrong": {
         "a": "Uma parte.",
-        "c": "Lado humano."
+        "b": "Lado humano."
       },
       "hint": "O nome.",
       "learningObjective": "Identificar.",
@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem Deus vivo"
-        },
-        {
-          "id": "b",
-          "text": "Coluna e sustentáculo da verdade"
-        },
-        {
-          "id": "c",
           "text": "Sem casa"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Sem Deus vivo"
+        },
+        {
+          "id": "c",
           "text": "Prédio sem verdade"
+        },
+        {
+          "id": "d",
+          "text": "Coluna da verdade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "coluna e sustentáculo da verdade",
       "feedbackCorrect": "Coluna.",
       "feedbackWrong": {
-        "a": "Há Deus vivo.",
-        "c": "Há casa.",
-        "d": "Há verdade."
+        "a": "Há casa.",
+        "b": "Há Deus vivo.",
+        "c": "Há verdade."
       },
       "hint": "Leia.",
       "learningObjective": "Observar.",
@@ -325,7 +325,7 @@
       "feedbackWrong": {
         "default": "Comece pela palavra."
       },
-      "hint": "Comece.",
+      "hint": "Repare na palavra fiel e no principal pecador.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 1:15"
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "acusador"
+          "text": "juiz"
         },
         {
           "id": "b",
@@ -355,7 +355,7 @@
         },
         {
           "id": "c",
-          "text": "juiz"
+          "text": "acusador"
         }
       ],
       "correctOptionId": "b",
@@ -439,20 +439,20 @@
         },
         {
           "id": "b",
-          "text": "mistério da piedade"
+          "text": "dúvida"
         },
         {
           "id": "c",
-          "text": "dúvida"
+          "text": "mistério da piedade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "grande é o mistério da piedade",
       "feedbackCorrect": "Mistério.",
       "feedbackWrong": {
         "a": "Carne é o modo da manifestação, não o que é grande.",
-        "c": "A dúvida é negada; o grande é outro."
+        "b": "A dúvida é negada; o grande é outro."
       },
       "hint": "O que é grande.",
       "learningObjective": "Identificar.",
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece por Porquanto."
       },
-      "hint": "Comece.",
+      "hint": "Note o único Deus e o homem Mediador.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 2:5"
@@ -558,20 +558,20 @@
         },
         {
           "id": "b",
-          "text": "ignorância"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "ignorância"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém obtive misericórdia",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
         "a": "Passado.",
-        "b": "Motivo."
+        "c": "Motivo."
       },
       "hint": "O contraste.",
       "learningObjective": "Reconhecer.",
@@ -594,11 +594,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem mediador"
+          "text": "Tudo unido"
         },
         {
           "id": "b",
-          "text": "Salvos pela graça, oram por todos e guardam a verdade"
+          "text": "Sem mediador"
         },
         {
           "id": "c",
@@ -609,16 +609,16 @@
           "text": "Sem oração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "súplicas, orações, intercessões e ações de graças por todos os homens",
       "feedbackCorrect": "Graça e missão.",
       "feedbackWrong": {
-        "a": "Há mediador.",
+        "b": "Há mediador.",
         "c": "Há igreja.",
         "d": "Há oração."
       },
-      "hint": "Una.",
+      "hint": "Note o laço que une graça e oração à verdade.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 2:1"
@@ -662,7 +662,7 @@
       "feedbackWrong": {
         "default": "Comece pela graça."
       },
-      "hint": "Siga.",
+      "hint": "Note a graça ao pecador dentro da casa da verdade.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 1:15",
@@ -686,24 +686,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sem"
-        },
-        {
-          "id": "b",
           "text": "contra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "para"
+        },
+        {
+          "id": "c",
+          "text": "sem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que tenhamos uma vida tranquila e serena",
       "feedbackCorrect": "Para.",
       "feedbackWrong": {
         "a": "Não.",
-        "b": "Não."
+        "c": "Não."
       },
       "hint": "Finalidade.",
       "learningObjective": "Lembrar.",
@@ -734,26 +734,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo mediador"
+          "text": "Muitos mediadores"
         },
         {
           "id": "b",
-          "text": "Muitos mediadores"
+          "text": "Cristo mediador"
         },
         {
           "id": "c",
           "text": "Sem Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um só Mediador entre Deus e os homens, Cristo Jesus",
       "feedbackCorrect": "Mediador.",
       "feedbackWrong": {
-        "b": "É um só.",
+        "a": "É um só.",
         "c": "Há Cristo."
       },
-      "hint": "Compare.",
+      "hint": "Compare quem se põe entre Deus e a humanidade.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 2:5",
@@ -775,24 +775,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "vivo"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "para que"
         },
         {
           "id": "c",
-          "text": "vivo"
+          "text": "casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que entendas como deves agir",
       "feedbackCorrect": "Para que.",
       "feedbackWrong": {
-        "b": "Objeto.",
-        "c": "Qualidade."
+        "a": "Qualidade.",
+        "c": "Objeto."
       },
       "hint": "Finalidade.",
       "learningObjective": "Reconhecer.",
@@ -838,7 +838,7 @@
       "feedbackWrong": {
         "default": "Comece pelos diáconos."
       },
-      "hint": "Siga.",
+      "hint": "Olhe o caráter a serviço da coluna e do mistério.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 3:8",
@@ -896,23 +896,23 @@
       "options": [
         {
           "id": "a",
-          "text": "manifestado"
+          "text": "grande"
         },
         {
           "id": "b",
-          "text": "grande"
+          "text": "manifestado"
         },
         {
           "id": "c",
           "text": "piedade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "manifestado na carne",
       "feedbackCorrect": "Manifestado.",
       "feedbackWrong": {
-        "b": "Adjetivo.",
+        "a": "Adjetivo.",
         "c": "Tema."
       },
       "hint": "O primeiro.",
@@ -936,7 +936,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem coluna"
+          "text": "A graça ora e guarda"
         },
         {
           "id": "b",
@@ -944,23 +944,23 @@
         },
         {
           "id": "c",
-          "text": "Sem pecadores salvos"
+          "text": "Sem coluna"
         },
         {
           "id": "d",
-          "text": "Igreja da graça que ora e guarda a verdade em Cristo"
+          "text": "Sem pecadores salvos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para salvar os pecadores",
       "feedbackCorrect": "Graça e verdade.",
       "feedbackWrong": {
-        "a": "Há coluna.",
         "b": "Um só.",
-        "c": "Há salvação."
+        "c": "Há coluna.",
+        "d": "Há salvação."
       },
-      "hint": "Una.",
+      "hint": "Repare na graça que sustenta a oração da igreja.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 1:15"
@@ -1004,7 +1004,7 @@
       "feedbackWrong": {
         "default": "Comece por Cristo."
       },
-      "hint": "Siga.",
+      "hint": "Note a salvação dos pecadores e o mistério da piedade.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 1:15",
@@ -1028,23 +1028,23 @@
       "options": [
         {
           "id": "a",
-          "text": "principal"
+          "text": "anjo"
         },
         {
           "id": "b",
-          "text": "justo"
+          "text": "principal"
         },
         {
           "id": "c",
-          "text": "anjo"
+          "text": "justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu sou o principal",
       "feedbackCorrect": "Principal.",
       "feedbackWrong": {
-        "b": "Não.",
+        "a": "Não.",
         "c": "Não."
       },
       "hint": "A posição.",
@@ -1076,26 +1076,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem encarnação"
+          "text": "Manifestado na carne"
         },
         {
           "id": "b",
-          "text": "Glória negada"
+          "text": "Sem encarnação"
         },
         {
           "id": "c",
-          "text": "Manifestado na carne"
+          "text": "Glória negada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "manifestado na carne",
       "feedbackCorrect": "Carne.",
       "feedbackWrong": {
-        "a": "Há manifesto.",
-        "b": "Há glória."
+        "b": "Há manifesto.",
+        "c": "Há glória."
       },
-      "hint": "Compare.",
+      "hint": "Compare a carne em que o Verbo aparece.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 3:16",
@@ -1121,11 +1121,11 @@
         },
         {
           "id": "b",
-          "text": "lugares"
+          "text": "ira"
         },
         {
           "id": "c",
-          "text": "ira"
+          "text": "lugares"
         }
       ],
       "correctOptionId": "a",
@@ -1133,8 +1133,8 @@
       "evidenceSpan": "levantando mãos santas",
       "feedbackCorrect": "Mãos santas.",
       "feedbackWrong": {
-        "b": "Onde.",
-        "c": "Sem ira."
+        "b": "Sem ira.",
+        "c": "Onde."
       },
       "hint": "O que.",
       "learningObjective": "Sustentar.",
@@ -1180,7 +1180,7 @@
       "feedbackWrong": {
         "default": "Comece pela graça."
       },
-      "hint": "Siga.",
+      "hint": "Pense no elo da graça abundante com a coluna.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 1:14",

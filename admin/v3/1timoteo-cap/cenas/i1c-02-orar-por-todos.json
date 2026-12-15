@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "homens"
+          "text": "Cristo Jesus"
         },
         {
           "id": "b",
-          "text": "Cristo Jesus"
+          "text": "homens"
         },
         {
           "id": "c",
           "text": "Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mediador entre Deus e os homens, Cristo Jesus",
       "feedbackCorrect": "Cristo Jesus.",
       "feedbackWrong": {
-        "a": "São o lado humano.",
+        "b": "São o lado humano.",
         "c": "É uma das partes."
       },
       "hint": "O nome.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que a oração cesse"
-        },
-        {
-          "id": "b",
           "text": "Que ninguém seja salvo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Que só autoridades creiam"
         },
         {
+          "id": "c",
+          "text": "Salvos e à verdade"
+        },
+        {
           "id": "d",
-          "text": "Que todos sejam salvos e conheçam a verdade"
+          "text": "Que a oração cesse"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que todos os homens sejam salvos e cheguem ao pleno conhecimento da verdade",
       "feedbackCorrect": "Todos salvos.",
       "feedbackWrong": {
-        "a": "Há oração.",
-        "b": "Há anseio.",
-        "c": "É todos."
+        "a": "Há anseio.",
+        "b": "É todos.",
+        "d": "Há oração."
       },
       "hint": "Leia o anseio.",
       "learningObjective": "Observar.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por Porquanto."
       },
-      "hint": "Comece.",
+      "hint": "Repare no único Deus ligado ao Mediador.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 2:5"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar por todos"
+          "text": "Orar por ninguém"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Orar por ninguém"
+          "text": "Orar por todos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por todos os homens",
       "feedbackCorrect": "Por todos.",
       "feedbackWrong": {
-        "b": "Há súplicas.",
-        "c": "É por todos."
+        "a": "É por todos.",
+        "b": "Há súplicas."
       },
       "hint": "O alcance.",
       "learningObjective": "Ligar.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "destaque"
+          "text": "para que tenhamos"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "para que tenhamos"
+          "text": "destaque"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que tenhamos uma vida tranquila e serena",
       "feedbackCorrect": "Para que.",
       "feedbackWrong": {
-        "a": "Posição.",
-        "b": "Alvo."
+        "b": "Alvo.",
+        "c": "Posição."
       },
       "hint": "A finalidade.",
       "learningObjective": "Reconhecer.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar por todos porque Deus quer salvá-los"
-        },
-        {
-          "id": "b",
           "text": "Deus não quer salvação"
         },
         {
+          "id": "b",
+          "text": "Orar só por si"
+        },
+        {
           "id": "c",
-          "text": "Sem mediador"
+          "text": "Ore porque Deus salva"
         },
         {
           "id": "d",
-          "text": "Orar só por si"
+          "text": "Sem mediador"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele anseia que todos os homens sejam salvos",
       "feedbackCorrect": "Oração e desejo divino.",
       "feedbackWrong": {
-        "b": "Há anseio.",
-        "c": "Há mediador.",
-        "d": "É por todos."
+        "a": "Há anseio.",
+        "b": "É por todos.",
+        "d": "Há mediador."
       },
       "hint": "Una oração e anseio.",
       "learningObjective": "Relacionar.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela oração."
       },
-      "hint": "Siga.",
+      "hint": "Pense no resgate que pede oração pelas autoridades.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 2:1",
@@ -656,7 +656,7 @@
         "b": "Há resgate.",
         "c": "É um só."
       },
-      "hint": "Compare.",
+      "hint": "Compare quem fica entre Deus e os homens.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 2:5",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "mãos santas"
         },
         {
           "id": "b",
-          "text": "lugares"
+          "text": "ira"
         },
         {
           "id": "c",
-          "text": "mãos santas"
+          "text": "lugares"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "levantando mãos santas",
       "feedbackCorrect": "Mãos santas.",
       "feedbackWrong": {
-        "a": "Sem ira.",
-        "b": "Onde."
+        "b": "Sem ira.",
+        "c": "Onde."
       },
       "hint": "O que levantam.",
       "learningObjective": "Sustentar.",
@@ -753,11 +753,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Orações com ira"
+          "text": "Oração, mediador e resgate"
         },
         {
           "id": "b",
-          "text": "Orar por todos porque há um mediador e resgate"
+          "text": "Salvação só de poucos sem oração"
         },
         {
           "id": "c",
@@ -765,19 +765,19 @@
         },
         {
           "id": "d",
-          "text": "Salvação só de poucos sem oração"
+          "text": "Orações com ira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um só Mediador entre Deus e os homens, Cristo Jesus",
       "feedbackCorrect": "Oração e mediação.",
       "feedbackWrong": {
-        "a": "Sem ira.",
+        "b": "Há anseio e oração.",
         "c": "É um só.",
-        "d": "Há anseio e oração."
+        "d": "Sem ira."
       },
-      "hint": "Una.",
+      "hint": "Note o mediador que motiva a oração.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 2:5"
@@ -821,7 +821,7 @@
       "feedbackWrong": {
         "default": "Comece pelo desejo."
       },
-      "hint": "Siga.",
+      "hint": "Note o anseio de Deus e as mãos levantadas.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 2:4",
@@ -845,24 +845,24 @@
       "options": [
         {
           "id": "a",
-          "text": "império"
+          "text": "Mediador"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "Sacerdote"
         },
         {
           "id": "c",
-          "text": "Mediador"
+          "text": "Profeta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um só Mediador",
       "feedbackCorrect": "Mediador.",
       "feedbackWrong": {
-        "a": "Não.",
-        "b": "Não."
+        "b": "Não é \"Sacerdote\". O versículo diz \"Mediador\": um só Mediador.",
+        "c": "Não é \"Profeta\". O versículo diz \"Mediador\": um só Mediador."
       },
       "hint": "O termo.",
       "learningObjective": "Lembrar.",
@@ -897,22 +897,22 @@
         },
         {
           "id": "b",
-          "text": "Resgate por muitos"
+          "text": "Resgate cancelado"
         },
         {
           "id": "c",
-          "text": "Resgate cancelado"
+          "text": "Resgate por muitos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele se entregou como resgate por todos",
       "feedbackCorrect": "Resgate.",
       "feedbackWrong": {
         "a": "Há entrega.",
-        "c": "Há resgate."
+        "b": "Há resgate."
       },
-      "hint": "Compare.",
+      "hint": "Compare a entrega da vida nos dois textos.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 2:6",

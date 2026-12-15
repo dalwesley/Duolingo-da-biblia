@@ -233,23 +233,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lâmpada"
+          "text": "luz"
         },
         {
           "id": "b",
-          "text": "luz"
+          "text": "lâmpada"
         },
         {
           "id": "c",
           "text": "cabeça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fazia brilhar a sua lâmpada",
       "feedbackCorrect": "A lâmpada de Deus brilhava sobre a cabeça de Jó.",
       "feedbackWrong": {
-        "b": "A luz guia o caminho; o que brilha é a lâmpada.",
+        "a": "A luz guia o caminho; o que brilha é a lâmpada.",
         "c": "A cabeça é onde a lâmpada brilha."
       },
       "hint": "Veja o objeto de brilhar.",
@@ -273,29 +273,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Na lama"
-        },
-        {
-          "id": "b",
           "text": "No trono"
         },
         {
+          "id": "b",
+          "text": "No campo de batalha"
+        },
+        {
           "id": "c",
-          "text": "No templo"
+          "text": "Na lama"
         },
         {
           "id": "d",
-          "text": "No campo de batalha"
+          "text": "No templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele me lançou na lama",
       "feedbackCorrect": "Jó foi lançado na lama.",
       "feedbackWrong": {
-        "b": "Não há trono neste versículo.",
-        "c": "Não há templo neste versículo.",
-        "d": "Não há batalha neste versículo."
+        "a": "Não há trono neste versículo.",
+        "b": "Não há batalha neste versículo.",
+        "d": "Não há templo neste versículo."
       },
       "hint": "Leia a primeira frase.",
       "learningObjective": "Observar a humilhação de Jó.",
@@ -367,11 +367,11 @@
         },
         {
           "id": "b",
-          "text": "desprezava"
+          "text": "silenciava"
         },
         {
           "id": "c",
-          "text": "silenciava"
+          "text": "desprezava"
         }
       ],
       "correctOptionId": "a",
@@ -379,8 +379,8 @@
       "evidenceSpan": "Deus me guardava",
       "feedbackCorrect": "A palavra da saudade é guardava.",
       "feedbackWrong": {
-        "b": "O texto não diz desprezava.",
-        "c": "O texto não diz silenciava."
+        "b": "O texto não diz silenciava.",
+        "c": "O texto não diz desprezava."
       },
       "hint": "Veja o verbo no fim.",
       "learningObjective": "Lembrar o verbo da proteção.",
@@ -451,24 +451,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lama"
+          "text": "cinza"
         },
         {
           "id": "b",
-          "text": "pó"
+          "text": "lama"
         },
         {
           "id": "c",
-          "text": "cinza"
+          "text": "pó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele me lançou na lama",
       "feedbackCorrect": "Jó foi lançado na lama.",
       "feedbackWrong": {
-        "b": "Pó é com o que ele se parece.",
-        "c": "Cinza é com o que ele se parece."
+        "a": "Cinza é com o que ele se parece.",
+        "c": "Pó é com o que ele se parece."
       },
       "hint": "Veja o fim da primeira frase.",
       "learningObjective": "Identificar o lugar da humilhação.",
@@ -570,23 +570,23 @@
       "options": [
         {
           "id": "a",
-          "text": "entretanto"
+          "text": "modos"
         },
         {
           "id": "b",
-          "text": "modos"
+          "text": "entretanto"
         },
         {
           "id": "c",
           "text": "Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "entretanto, ninguém dá atenção",
       "feedbackCorrect": "Entretanto introduz o contraste.",
       "feedbackWrong": {
-        "b": "Modos é o conteúdo da fala.",
+        "a": "Modos é o conteúdo da fala.",
         "c": "Deus é o sujeito."
       },
       "hint": "Procure a palavra entre vírgulas.",
@@ -610,28 +610,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Corrige a ideia de que a idade basta para ensinar"
-        },
-        {
-          "id": "b",
           "text": "Confirma que só idosos são sábios"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nega o sopro do Todo-Poderoso"
+        },
+        {
+          "id": "c",
+          "text": "A idade não basta para ensinar"
         },
         {
           "id": "d",
           "text": "Afirma que Eliú nunca deveria falar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os mais velhos não são necessariamente sábios",
       "feedbackCorrect": "O sopro de Deus corrige a confiança só nos anos.",
       "feedbackWrong": {
-        "b": "32:9 nega essa garantia.",
-        "c": "32:8 afirma o sopro.",
+        "a": "32:9 nega essa garantia.",
+        "b": "32:8 afirma o sopro.",
         "d": "Eliú decide falar."
       },
       "hint": "Compare 32:7 e 32:9.",
@@ -678,7 +678,7 @@
       "feedbackWrong": {
         "default": "Comece pela saudade; o silêncio fecha."
       },
-      "hint": "Pense: saudade → sopro → silêncio.",
+      "hint": "Siga a queda da memória e o chamado que a corrige.",
       "learningObjective": "Compreender o arco do bloco.",
       "evidence": [
         "Jó 29:2",
@@ -706,11 +706,11 @@
         },
         {
           "id": "b",
-          "text": "jovens"
+          "text": "pobres"
         },
         {
           "id": "c",
-          "text": "pobres"
+          "text": "jovens"
         }
       ],
       "correctOptionId": "a",
@@ -718,8 +718,8 @@
       "evidenceSpan": "não são necessariamente sábios",
       "feedbackCorrect": "A idade não garante sabedoria.",
       "feedbackWrong": {
-        "b": "O texto fala de idosos.",
-        "c": "Não se fala de pobreza."
+        "b": "Não se fala de pobreza.",
+        "c": "O texto fala de idosos."
       },
       "hint": "Veja o adjetivo negado.",
       "learningObjective": "Lembrar o que a idade não garante.",
@@ -750,7 +750,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria pedida a Deus"
+          "text": "Templo sem luz"
         },
         {
           "id": "b",
@@ -758,16 +758,16 @@
         },
         {
           "id": "c",
-          "text": "Templo sem luz"
+          "text": "Sabedoria pedida a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o sopro do Todo-Poderoso o torna sábio",
       "feedbackCorrect": "Nos dois textos, a sabedoria vem de Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "b": "Não há lista de reis."
       },
       "hint": "Compare a origem da sabedoria.",
       "learningObjective": "Relacionar Eliú a Tiago.",
@@ -791,24 +791,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pacto"
+          "text": "donzela"
         },
         {
           "id": "b",
-          "text": "olhos"
+          "text": "pacto"
         },
         {
           "id": "c",
-          "text": "donzela"
+          "text": "olhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Fiz um pacto com os meus olhos",
       "feedbackCorrect": "O compromisso é o pacto.",
       "feedbackWrong": {
-        "b": "Olhos são o objeto do pacto.",
-        "c": "Donzela aparece na pergunta."
+        "a": "Donzela aparece na pergunta.",
+        "c": "Olhos são o objeto do pacto."
       },
       "hint": "Veja o objeto de Fiz.",
       "learningObjective": "Identificar o pacto.",
@@ -910,7 +910,7 @@
       "options": [
         {
           "id": "a",
-          "text": "instrução"
+          "text": "homens"
         },
         {
           "id": "b",
@@ -918,18 +918,18 @@
         },
         {
           "id": "c",
-          "text": "homens"
+          "text": "instrução"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sela a Sua instrução",
       "feedbackCorrect": "Deus sela a instrução.",
       "feedbackWrong": {
-        "b": "Ouvidos são o que Ele abre.",
-        "c": "Homens recebem a instrução."
+        "a": "Homens recebem a instrução.",
+        "b": "Ouvidos são o que Ele abre."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Olhe o que é selado nessa abertura.",
       "learningObjective": "Sustentar a leitura da instrução.",
       "evidence": [
         "Jó 33:16"
@@ -950,7 +950,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Antes de Deus falar, a criação já convida ao silêncio"
+          "text": "Deus distorce o juízo nos mistérios"
         },
         {
           "id": "b",
@@ -958,20 +958,20 @@
         },
         {
           "id": "c",
-          "text": "Deus distorce o juízo nos mistérios"
+          "text": "A criação já convida ao silêncio"
         },
         {
           "id": "d",
           "text": "Não há espaço para considerar maravilhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para e considera as maravilhas de Deus",
       "feedbackCorrect": "O convite final resume o arco do bloco.",
       "feedbackWrong": {
+        "a": "34:12 nega distorção.",
         "b": "Eliú aponta o fracasso da idade só.",
-        "c": "34:12 nega distorção.",
         "d": "37:14 convida a considerar."
       },
       "hint": "Una o começo e o fim do bloco.",
@@ -1018,7 +1018,7 @@
       "feedbackWrong": {
         "default": "Comece por Eliú; Tiago fecha."
       },
-      "hint": "Siga: considerar → aquietar → pedir.",
+      "hint": "Siga a mesma postura de escuta em vozes distintas.",
       "learningObjective": "Ver o fio do silêncio.",
       "evidence": [
         "Jó 37:14",
@@ -1042,7 +1042,7 @@
       "options": [
         {
           "id": "a",
-          "text": "céus"
+          "text": "grilhões"
         },
         {
           "id": "b",
@@ -1050,16 +1050,16 @@
         },
         {
           "id": "c",
-          "text": "grilhões"
+          "text": "céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Olhe para os céus e veja",
       "feedbackCorrect": "O alvo do olhar são os céus.",
       "feedbackWrong": {
-        "b": "Lama está em 30:19.",
-        "c": "Grilhões estão em 36:8."
+        "a": "Grilhões estão em 36:8.",
+        "b": "Lama está em 30:19."
       },
       "hint": "Veja o objeto de Olhe.",
       "learningObjective": "Lembrar o alvo do olhar.",
@@ -1131,7 +1131,7 @@
       "options": [
         {
           "id": "a",
-          "text": "maravilhas"
+          "text": "ó Jó"
         },
         {
           "id": "b",
@@ -1139,16 +1139,16 @@
         },
         {
           "id": "c",
-          "text": "ó Jó"
+          "text": "maravilhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "considera as maravilhas de Deus",
       "feedbackCorrect": "O objeto são as maravilhas.",
       "feedbackWrong": {
-        "b": "Ouvidos se inclinam.",
-        "c": "Ó Jó é o vocativo."
+        "a": "Ó Jó é o vocativo.",
+        "b": "Ouvidos se inclinam."
       },
       "hint": "Veja o objeto de considera.",
       "learningObjective": "Sustentar a contemplação.",
@@ -1194,7 +1194,7 @@
       "feedbackWrong": {
         "default": "Comece pelo juízo; Tiago fecha."
       },
-      "hint": "Siga: juízo → disciplina → sabedoria.",
+      "hint": "Siga a integridade e o pedido que ela torna possível.",
       "learningObjective": "Ver o fio do caráter de Deus.",
       "evidence": [
         "Jó 34:12",

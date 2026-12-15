@@ -200,23 +200,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pobres"
+          "text": "maridos"
         },
         {
           "id": "b",
-          "text": "maridos"
+          "text": "pobres"
         },
         {
           "id": "c",
           "text": "monte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "oprimem os pobres",
       "feedbackCorrect": "Oprimem os pobres e esmagam os necessitados.",
       "feedbackWrong": {
-        "b": "Os maridos ouvem a ordem \"Dá cá\"; não são os oprimidos nomeados.",
+        "a": "Os maridos ouvem a ordem \"Dá cá\"; não são os oprimidos nomeados.",
         "c": "O monte é o lugar de Samaria, não a vítima."
       },
       "hint": "Procure o objeto de \"oprimem\".",
@@ -264,7 +264,7 @@
         "c": "O trecho fala de falta de pão, não de ouro.",
         "d": "Não há anúncio de paz aqui."
       },
-      "hint": "Veja o que Deus deixou em todas as cidades.",
+      "hint": "Repare na falta de pão e na recusa de voltar.",
       "learningObjective": "Observar a escassez enviada.",
       "evidence": [
         "Amós 4:6"
@@ -334,22 +334,22 @@
         },
         {
           "id": "b",
-          "text": "escassez"
+          "text": "festa"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "escassez"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vos deixei com escassez de alimento",
       "feedbackCorrect": "Escassez de alimento em todas as cidades.",
       "feedbackWrong": {
         "a": "\"Abundância\" contradiz o texto.",
-        "c": "\"Festa\" não aparece em 4:6."
+        "b": "\"Festa\" não aparece em 4:6."
       },
-      "hint": "É a palavra depois de \"com\".",
+      "hint": "Repare que a fome não os faz voltar.",
       "learningObjective": "Lembrar a palavra da falta enviada.",
       "evidence": [
         "Amós 4:6"
@@ -453,23 +453,23 @@
       "options": [
         {
           "id": "a",
-          "text": "no entanto"
+          "text": "alimento"
         },
         {
           "id": "b",
-          "text": "alimento"
+          "text": "no entanto"
         },
         {
           "id": "c",
           "text": "cidades"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "no entanto, não vos convertestes a mim",
       "feedbackCorrect": "\"No entanto\" introduz a recusa de conversão.",
       "feedbackWrong": {
-        "b": "\"Alimento\" descreve a falta, não o contraste.",
+        "a": "\"Alimento\" descreve a falta, não o contraste.",
         "c": "\"Cidades\" situam a escassez, não o contraste."
       },
       "hint": "São as duas palavras antes de \"não vos convertestes\".",
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Betel mostra arrependimento verdadeiro"
-        },
-        {
-          "id": "b",
           "text": "Oprimir pobres fica fora do oráculo"
         },
         {
+          "id": "b",
+          "text": "Betel mostra arrependimento verdadeiro"
+        },
+        {
           "id": "c",
-          "text": "A escassez prova conversão sincera"
+          "text": "Opressão e culto vazio resistem à disciplina"
         },
         {
           "id": "d",
-          "text": "Opressão e culto vazio resistem à disciplina"
+          "text": "A escassez prova conversão sincera"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não vos convertestes a mim",
       "feedbackCorrect": "Oprimem pobres, ritualizam em Betel, e mesmo assim não se convertem.",
       "feedbackWrong": {
-        "a": "4:4 ironiza o culto que aumenta transgressão.",
-        "b": "4:1 abre com a opressão.",
-        "c": "O texto diz que não se converteram."
+        "a": "4:1 abre com a opressão.",
+        "b": "4:4 ironiza o culto que aumenta transgressão.",
+        "d": "O texto diz que não se converteram."
       },
       "hint": "Una 4:1, 4:4 e o refrão de 4:6–8.",
       "learningObjective": "Relacionar opressão, culto e coração duro.",
@@ -631,7 +631,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo que não busca o Senhor"
+          "text": "Arrependimento imediato total"
         },
         {
           "id": "b",
@@ -639,16 +639,16 @@
         },
         {
           "id": "c",
-          "text": "Arrependimento imediato total"
+          "text": "Povo que não busca o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não vos convertestes a mim",
       "feedbackCorrect": "Nos dois textos, o povo sofre e ainda assim não busca o Senhor.",
       "feedbackWrong": {
-        "b": "A escassez vem como disciplina com chamado.",
-        "c": "Os textos afirmam a recusa de buscar."
+        "a": "Os textos afirmam a recusa de buscar.",
+        "b": "A escassez vem como disciplina com chamado."
       },
       "hint": "Compare a recusa de voltar-se a Deus.",
       "learningObjective": "Relacionar a não conversão em Amós e Isaías.",
@@ -747,7 +747,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A escassez veio por acaso sem Deus"
+          "text": "Oprimir pobres não entra no oráculo"
         },
         {
           "id": "b",
@@ -759,7 +759,7 @@
         },
         {
           "id": "d",
-          "text": "Oprimir pobres não entra no oráculo"
+          "text": "A escassez veio por acaso sem Deus"
         }
       ],
       "correctOptionId": "b",
@@ -767,9 +767,9 @@
       "evidenceSpan": "não se converteram a mim",
       "feedbackCorrect": "Mesmo com fome e sede enviadas, o povo não voltou a ele.",
       "feedbackWrong": {
-        "a": "O Senhor diz \"vos deixei\" e \"retenho\".",
+        "a": "4:1 acusa a opressão.",
         "c": "4:4 ironiza o culto transgressor.",
-        "d": "4:1 acusa a opressão."
+        "d": "O Senhor diz \"vos deixei\" e \"retenho\"."
       },
       "hint": "Una opressão, culto irônico e o refrão.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Siga: Amós 4, Isaías 9 e Apocalipse 9."
       },
-      "hint": "Parta de Amós e avance.",
+      "hint": "Note a fome e as pragas que não geram busca nem conversão.",
       "learningObjective": "Ver o endurecimento sob disciplina no fio bíblico.",
       "evidence": [
         "Amós 4:6",
@@ -839,24 +839,24 @@
       "options": [
         {
           "id": "a",
-          "text": "converteram"
+          "text": "viajaram"
         },
         {
           "id": "b",
-          "text": "beberam"
+          "text": "converteram"
         },
         {
           "id": "c",
-          "text": "viajaram"
+          "text": "beberam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não se converteram a mim",
       "feedbackCorrect": "Não se converteram a ele, apesar da sede.",
       "feedbackWrong": {
-        "b": "Buscaram beber e não se saciaram; a falha é a conversão.",
-        "c": "Eles vagaram; o problema é não se converterem."
+        "a": "Eles vagaram; o problema é não se converterem.",
+        "c": "Buscaram beber e não se saciaram; a falha é a conversão."
       },
       "hint": "É o verbo do refrão final.",
       "learningObjective": "Lembrar o termo da recusa central.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o fim de Romanos 8:34: Cristo intercede por nós."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "A pergunta do verso é se alguém pode condenar.",
       "learningObjective": "Observar que Cristo intercede pelos crentes.",
       "evidence": [
         "Romanos 8:34"
@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
           "text": "nós"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "quem"
+        },
+        {
+          "id": "c",
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se Deus está por nós",
       "feedbackCorrect": "A pergunta de Paulo começa com Deus: se ele está por nós, quem será contra.",
       "feedbackWrong": {
-        "b": "\"Nós\" somos os beneficiados; quem está por nós é Deus.",
-        "c": "\"Quem\" é a pergunta sobre o adversário, não quem está por nós."
+        "a": "\"Nós\" somos os beneficiados; quem está por nós é Deus.",
+        "b": "\"Quem\" é a pergunta sobre o adversário, não quem está por nós."
       },
       "hint": "Procure o sujeito da frase \"está por nós\".",
       "learningObjective": "Identificar Deus como quem está a favor dos crentes.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os próprios escolhidos"
+          "text": "Os principados e poderes"
         },
         {
           "id": "b",
-          "text": "Os anjos do céu"
+          "text": "Os próprios escolhidos"
         },
         {
           "id": "c",
-          "text": "É Deus quem os justifica"
+          "text": "Os anjos do céu"
         },
         {
           "id": "d",
-          "text": "Os principados e poderes"
+          "text": "É Deus quem os justifica"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "É Deus quem os justifica",
       "feedbackCorrect": "A acusação cai porque Deus mesmo declara justos os escolhidos.",
       "feedbackWrong": {
-        "a": "Não somos nós quem nos justificamos; é Deus.",
-        "b": "O texto não aponta anjos; aponta Deus como quem justifica.",
-        "d": "Principados aparecem depois; aqui quem justifica é Deus."
+        "a": "Principados aparecem depois; aqui quem justifica é Deus.",
+        "b": "Não somos nós quem nos justificamos; é Deus.",
+        "c": "O texto não aponta anjos; aponta Deus como quem justifica."
       },
       "hint": "Leia a resposta que Paulo dá à acusação.",
       "learningObjective": "Observar quem justifica os escolhidos.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Em todas essas coisas\"; o amor vem no fim."
       },
-      "hint": "O versículo começa com as coisas listadas antes.",
+      "hint": "Em todas essas coisas somos mais que vencedores por aquele que nos amou.",
       "learningObjective": "Reconhecer a sequência de Romanos 8:37.",
       "evidence": [
         "Romanos 8:37"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "aproximar"
+          "text": "lembrar"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "lembrar"
+          "text": "aproximar"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "poderá nos separar do amor de Deus",
       "feedbackCorrect": "A palavra-chave da cena: nada separa do amor de Deus em Cristo.",
       "feedbackWrong": {
-        "a": "O texto não fala de aproximar; fala de separar.",
-        "c": "Não é lembrar: nenhuma criatura poderá separar."
+        "a": "Não é lembrar: nenhuma criatura poderá separar.",
+        "c": "O texto não fala de aproximar; fala de separar."
       },
       "hint": "Veja o verbo ligado ao amor de Deus.",
       "learningObjective": "Lembrar o verbo central da promessa.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus poupou o Filho"
+          "text": "Deus dá conosco tudo"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Deus dá conosco tudo"
+          "text": "Deus poupou o Filho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não nos dará também, graciosamente, com ele, todas as coisas?",
       "feedbackCorrect": "Quem deu o Filho maior também dá conosco o restante.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: ele não poupou o Filho.",
-        "b": "A pergunta retórica aponta para a generosidade, não para a falta."
+        "b": "A pergunta retórica aponta para a generosidade, não para a falta.",
+        "c": "O texto diz o contrário: ele não poupou o Filho."
       },
       "hint": "Veja o que Deus dá junto com o Filho.",
       "learningObjective": "Ligar a entrega do Filho à provisão de Deus.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "através"
+          "text": "todas"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "através"
         },
         {
           "id": "c",
-          "text": "todas"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Em todas essas coisas, porém",
       "feedbackCorrect": "\"Porém\" muda o rumo: as aflições existem, mas não vencem.",
       "feedbackWrong": {
-        "a": "\"Através\" aponta o meio da vitória, não o contraste.",
-        "c": "\"Todas\" só resume as coisas; o contraste vem depois."
+        "a": "\"Todas\" só resume as coisas; o contraste vem depois.",
+        "b": "\"Através\" aponta o meio da vitória, não o contraste."
       },
       "hint": "Procure a conjunção depois de \"essas coisas\".",
       "learningObjective": "Reconhecer o marcador de contraste em 8:37.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra que Deus ainda hesita em nos ajudar"
+          "text": "Explica que o Filho foi poupado no último momento"
         },
         {
           "id": "b",
-          "text": "Diz que faltam coisas que Deus não quer dar"
-        },
-        {
-          "id": "c",
           "text": "Mostra que Deus já deu o Filho, prova máxima do seu favor"
         },
         {
+          "id": "c",
+          "text": "Diz que faltam coisas que Deus não quer dar"
+        },
+        {
           "id": "d",
-          "text": "Explica que o Filho foi poupado no último momento"
+          "text": "Mostra que Deus ainda hesita em nos ajudar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nem mesmo a seu próprio Filho poupou, mas o entregou por todos nós",
       "feedbackCorrect": "Se Deus deu o Filho, a pergunta \"quem será contra nós\" já tem resposta.",
       "feedbackWrong": {
-        "a": "O texto aponta generosidade, não hesitação.",
-        "b": "A pergunta retórica aponta para dar todas as coisas, não para negar.",
-        "d": "Ele não poupou o Filho; o entregou."
+        "a": "Ele não poupou o Filho; o entregou.",
+        "c": "A pergunta retórica aponta para dar todas as coisas, não para negar.",
+        "d": "O texto aponta generosidade, não hesitação."
       },
       "hint": "Pense no que o Dom maior prova sobre Deus.",
       "learningObjective": "Relacionar a entrega do Filho com Deus estar por nós.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela acusação; a intercessão de Cristo vem por último."
       },
-      "hint": "Primeiro a pergunta, depois quem justifica.",
+      "hint": "A pergunta sobre a acusação encontra em Deus quem justifica e em Cristo quem intercede.",
       "learningObjective": "Compreender o movimento do tribunal em 8:33–34.",
       "evidence": [
         "Romanos 8:33–34"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vencedores"
-        },
-        {
-          "id": "b",
           "text": "sobreviventes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "espectadores"
+        },
+        {
+          "id": "c",
+          "text": "vencedores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "somos mais que vencedores",
       "feedbackCorrect": "A vitória não é fuga: em Cristo somos mais que vencedores.",
       "feedbackWrong": {
-        "b": "O texto não diz sobreviventes; diz vencedores.",
-        "c": "Não somos espectadores; somos mais que vencedores."
+        "a": "O texto não diz sobreviventes; diz vencedores.",
+        "b": "Não somos espectadores; somos mais que vencedores."
       },
       "hint": "Veja a palavra depois de \"mais que\".",
       "learningObjective": "Lembrar o termo que carrega a vitória em Cristo.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Proteção só contra a morte"
+          "text": "Perda possível da salvação"
         },
         {
           "id": "b",
-          "text": "Segurança no amor de Cristo"
+          "text": "Proteção só contra a morte"
         },
         {
           "id": "c",
-          "text": "Perda possível da salvação"
+          "text": "Segurança no amor de Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "poderá nos separar do amor de Deus",
       "feedbackCorrect": "Nos dois textos, ninguém arrebata quem está nas mãos de Cristo.",
       "feedbackWrong": {
-        "a": "Paulo inclui muito mais que a morte; João fala de vida eterna.",
-        "c": "Os dois textos apontam segurança, não perda."
+        "a": "Os dois textos apontam segurança, não perda.",
+        "b": "Paulo inclui muito mais que a morte; João fala de vida eterna."
       },
       "hint": "Compare o que ninguém consegue fazer ao crente.",
       "learningObjective": "Relacionar a segurança em Romanos e em João.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nenhuma criatura pode cortar o amor de Deus em Cristo"
-        },
-        {
-          "id": "b",
           "text": "O amor de Deus evita toda tribulação"
         },
         {
+          "id": "b",
+          "text": "Só a morte consegue separar do amor de Deus"
+        },
+        {
           "id": "c",
-          "text": "Cristo morreu e agora permanece distante"
+          "text": "Nenhuma criatura pode cortar o amor de Deus em Cristo"
         },
         {
           "id": "d",
-          "text": "Só a morte consegue separar do amor de Deus"
+          "text": "Cristo morreu e agora permanece distante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem qualquer outra criatura poderá nos separar do amor de Deus",
       "feedbackCorrect": "Paulo esgota as possibilidades: nada criado corta o amor em Cristo.",
       "feedbackWrong": {
-        "b": "A lista de 8:35 mostra tribulações reais.",
-        "c": "8:34 mostra Cristo intercedendo, não distante.",
-        "d": "A morte está na lista do que não separa."
+        "a": "A lista de 8:35 mostra tribulações reais.",
+        "b": "A morte está na lista do que não separa.",
+        "d": "8:34 mostra Cristo intercedendo, não distante."
       },
       "hint": "Veja o alcance da lista em 8:38–39.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o amor de Deus.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pela entrega do Filho; a inseparabilidade fecha o bloco."
       },
-      "hint": "Siga o fio: Dom, tribunal, inseparabilidade.",
+      "hint": "Note como o Filho entregue se liga a quem intercede e ao amor que nos segura.",
       "learningObjective": "Ver o encadeamento do argumento de Paulo.",
       "evidence": [
         "Romanos 8:32",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "acusa"
-        },
-        {
-          "id": "b",
           "text": "intercede"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esconde"
+        },
+        {
+          "id": "c",
+          "text": "acusa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "também intercede por nós",
       "feedbackCorrect": "O termo carrega a ação presente de Cristo a nosso favor.",
       "feedbackWrong": {
-        "a": "Quem acusa não é Cristo; ele intercede.",
-        "c": "Cristo não se esconde; ele intercede."
+        "b": "Cristo não se esconde; ele intercede.",
+        "c": "Quem acusa não é Cristo; ele intercede."
       },
       "hint": "Veja o verbo final do versículo.",
       "learningObjective": "Lembrar o termo teológico da ação de Cristo.",

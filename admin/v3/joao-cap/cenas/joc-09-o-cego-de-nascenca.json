@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mestre"
+          "text": "seus discípulos"
         },
         {
           "id": "b",
-          "text": "seus pais"
+          "text": "Mestre"
         },
         {
           "id": "c",
-          "text": "seus discípulos"
+          "text": "seus pais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os seus discípulos lhe perguntaram",
       "feedbackCorrect": "Quem pergunta são os discípulos; os pais só entram na pergunta.",
       "feedbackWrong": {
-        "a": "Mestre é como eles chamam Jesus, não quem faz a pergunta.",
-        "b": "Os pais são o assunto da pergunta, não quem pergunta."
+        "b": "Mestre é como eles chamam Jesus, não quem faz a pergunta.",
+        "c": "Os pais são o assunto da pergunta, não quem pergunta."
       },
       "hint": "Olhe o sujeito do verbo perguntaram.",
       "learningObjective": "Identificar quem fez a pergunta a Jesus.",
@@ -249,15 +249,15 @@
         },
         {
           "id": "b",
-          "text": "Pediu que Jesus lavasse os olhos dele"
+          "text": "Esperou a noite para descer ao tanque"
         },
         {
           "id": "c",
-          "text": "Ficou onde estava e continuou cego"
+          "text": "Pediu que Jesus lavasse os olhos dele"
         },
         {
           "id": "d",
-          "text": "Esperou a noite para descer ao tanque"
+          "text": "Ficou onde estava e continuou cego"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "Ele foi, lavou-se e voltou a ver",
       "feedbackCorrect": "Ele obedeceu: foi, lavou-se no tanque e voltou a ver.",
       "feedbackWrong": {
-        "b": "Quem se lava é o próprio homem, no tanque, não Jesus nele.",
-        "c": "O texto diz o contrário: ele foi, lavou-se e voltou a ver.",
-        "d": "A ordem é para ir logo. A noite está em outro versículo."
+        "b": "A ordem é para ir logo. A noite está em outro versículo.",
+        "c": "Quem se lava é o próprio homem, no tanque, não Jesus nele.",
+        "d": "O texto diz o contrário: ele foi, lavou-se e voltou a ver."
       },
       "hint": "Leia o que ele fez depois da ordem.",
       "learningObjective": "Observar a obediência do homem e o que aconteceu em seguida.",
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "óleo"
+          "text": "lodo"
         },
         {
           "id": "c",
-          "text": "lodo"
+          "text": "óleo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fez lodo com a saliva",
       "feedbackCorrect": "Ele fez lodo com a saliva e aplicou aos olhos do cego.",
       "feedbackWrong": {
         "a": "Vinho não; Jesus faz lodo com a saliva.",
-        "b": "Óleo não; Jesus faz lodo com a saliva."
+        "c": "Óleo não; Jesus faz lodo com a saliva."
       },
       "hint": "Está no meio da frase, entre a terra e os olhos.",
       "learningObjective": "Lembrar a palavra concreta do que Jesus fez com a saliva.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Castigo pelo pecado dos pais"
+          "text": "Culpa só do homem cego"
         },
         {
           "id": "b",
@@ -391,7 +391,7 @@
         },
         {
           "id": "c",
-          "text": "Culpa só do homem cego"
+          "text": "Castigo pelo pecado dos pais"
         }
       ],
       "correctOptionId": "b",
@@ -399,8 +399,8 @@
       "evidenceSpan": "para que se manifestem nele as obras de Deus",
       "feedbackCorrect": "Jesus nega a culpa e diz que a cegueira manifesta a obra de Deus.",
       "feedbackWrong": {
-        "a": "Ele diz que os pais não pecaram; o fim é a obra de Deus.",
-        "c": "Nem o homem pecou. O propósito não é a culpa dele."
+        "a": "Nem o homem pecou. O propósito não é a culpa dele.",
+        "c": "Ele diz que os pais não pecaram; o fim é a obra de Deus."
       },
       "hint": "Veja com que fim Jesus diz que isso ocorreu.",
       "learningObjective": "Ligar João 9:3 ao fato de que a cegueira manifesta a obra de Deus.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ocorreu"
-        },
-        {
-          "id": "b",
           "text": "pecou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mas"
+        },
+        {
+          "id": "c",
+          "text": "ocorreu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas isso ocorreu",
       "feedbackCorrect": "A palavra mas vira a frase: não foi o pecado, e sim a obra de Deus.",
       "feedbackWrong": {
-        "a": "Ocorreu só registra o fato; a virada está na palavra anterior.",
-        "b": "Pecou é o tema da pergunta; o contraste vem na palavra seguinte."
+        "a": "Pecou é o tema da pergunta; o contraste vem na palavra seguinte.",
+        "c": "Ocorreu só registra o fato; a virada está na palavra anterior."
       },
       "hint": "É a palavra curta depois do ponto e vírgula.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na resposta de Jesus.",
@@ -502,11 +502,11 @@
         },
         {
           "id": "b",
-          "text": "Confirma que os pais causaram a cegueira do filho"
+          "text": "Deixa a causa em aberto até o homem se lavar"
         },
         {
           "id": "c",
-          "text": "Deixa a causa em aberto até o homem se lavar"
+          "text": "Confirma que os pais causaram a cegueira do filho"
         },
         {
           "id": "d",
@@ -518,8 +518,8 @@
       "evidenceSpan": "Nem ele pecou, nem seus pais",
       "feedbackCorrect": "Ele nega as duas culpas e aponta as obras de Deus.",
       "feedbackWrong": {
-        "b": "Ele diz que os pais também não pecaram.",
-        "c": "A causa não fica em aberto: o propósito já vem na resposta.",
+        "b": "A causa não fica em aberto: o propósito já vem na resposta.",
+        "c": "Ele diz que os pais também não pecaram.",
         "d": "A resposta livra os dois, o homem e os pais."
       },
       "hint": "Veja o que Jesus nega antes de dizer o fim disso.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escondam"
-        },
-        {
-          "id": "b",
           "text": "revelem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "manifestem"
+        },
+        {
+          "id": "c",
+          "text": "escondam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que se manifestem nele as obras de Deus",
       "feedbackCorrect": "Elas se manifestem nele: esse é o propósito que Jesus declara.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: as obras devem aparecer, não se esconder.",
-        "b": "Revelar é próximo, mas a palavra do texto é outra."
+        "a": "Revelar é próximo, mas a palavra do texto é outra.",
+        "c": "O texto diz o contrário: as obras devem aparecer, não se esconder."
       },
       "hint": "É o verbo que está entre se e nele.",
       "learningObjective": "Compreender o verbo que carrega o propósito da cegueira.",
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "O tanque age sem Jesus"
+          "text": "A noite fecha a vista"
         },
         {
           "id": "c",
-          "text": "A noite fecha a vista"
+          "text": "O tanque age sem Jesus"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "voltou a ver",
       "feedbackCorrect": "Nos dois textos, olhos que não viam passam a ver.",
       "feedbackWrong": {
-        "b": "O homem obedece a Jesus; o tanque não age sozinho.",
-        "c": "A noite não fecha a vista aqui. Ele volta a ver."
+        "b": "A noite não fecha a vista aqui. Ele volta a ver.",
+        "c": "O homem obedece a Jesus; o tanque não age sozinho."
       },
       "hint": "Compare o que acontece com a vista nos dois textos.",
       "learningObjective": "Relacionar o homem que voltou a ver com a promessa de olhos abertos.",
@@ -712,11 +712,11 @@
       "options": [
         {
           "id": "a",
-          "text": "na terra"
+          "text": "com a saliva"
         },
         {
           "id": "b",
-          "text": "com a saliva"
+          "text": "na terra"
         },
         {
           "id": "c",
@@ -728,8 +728,8 @@
       "evidenceSpan": "aplicou-o aos olhos do cego",
       "feedbackCorrect": "Ele aplicou o lodo aos olhos do cego, não na terra.",
       "feedbackWrong": {
-        "a": "Na terra ele cuspiu; o lodo foi parar nos olhos.",
-        "b": "A saliva entra no lodo; o lugar em que ele o põe são os olhos."
+        "a": "A saliva entra no lodo; o lugar em que ele o põe são os olhos.",
+        "b": "Na terra ele cuspiu; o lodo foi parar nos olhos."
       },
       "hint": "Veja em que parte do corpo o lodo foi posto.",
       "learningObjective": "Sustentar com o texto que Jesus age nos olhos do cego.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela é o lugar em que a obra de Deus aparece"
-        },
-        {
-          "id": "b",
-          "text": "Ela prova o pecado do homem ou dos pais"
-        },
-        {
-          "id": "c",
           "text": "O que aparece nela é a culpa dos pais"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Jesus fala da obra, mas ela não se dá nele"
+        },
+        {
+          "id": "c",
+          "text": "Ela prova o pecado do homem ou dos pais"
+        },
+        {
+          "id": "d",
+          "text": "Ela é o lugar em que a obra de Deus aparece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que se manifestem nele as obras de Deus",
       "feedbackCorrect": "O fim que ele declara é este: as obras de Deus se manifestem nele.",
       "feedbackWrong": {
-        "b": "Ele nega esse pecado: nem o homem nem os pais pecaram.",
-        "c": "O que se manifesta nele são as obras de Deus, não a culpa.",
-        "d": "O texto diz que as obras se manifestam nele, não que falham."
+        "a": "O que se manifesta nele são as obras de Deus, não a culpa.",
+        "b": "O texto diz que as obras se manifestam nele, não que falham.",
+        "c": "Ele nega esse pecado: nem o homem nem os pais pecaram."
       },
       "hint": "Leia o fim que Jesus dá para o que ocorreu.",
       "learningObjective": "Escolher a leitura da cegueira que João 9:3 sustenta.",
@@ -891,23 +891,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A noite sem nenhuma obra"
+          "text": "Jesus se diz a luz"
         },
         {
           "id": "b",
-          "text": "Jesus se diz a luz"
+          "text": "A noite sem nenhuma obra"
         },
         {
           "id": "c",
           "text": "Dois tanques de cura"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sou a luz do mundo",
       "feedbackCorrect": "Nos dois textos Jesus afirma que ele é a luz do mundo.",
       "feedbackWrong": {
-        "a": "A noite não é o elo. Os dois falam de quem é a luz.",
+        "b": "A noite não é o elo. Os dois falam de quem é a luz.",
         "c": "Nenhum dos dois versículos fala de tanque."
       },
       "hint": "Compare o que Jesus afirma sobre si nos dois textos.",

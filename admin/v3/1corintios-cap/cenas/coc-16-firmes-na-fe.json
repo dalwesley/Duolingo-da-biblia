@@ -241,15 +241,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Inimigos do serviço aos santos"
-        },
-        {
-          "id": "b",
           "text": "Os únicos líderes da cidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Visitantes de passagem em Corinto"
+        },
+        {
+          "id": "c",
+          "text": "Inimigos do serviço aos santos"
         },
         {
           "id": "d",
@@ -261,9 +261,9 @@
       "evidenceSpan": "a família de Estéfanas são as primícias da Acaia",
       "feedbackCorrect": "São as primícias da Acaia e se consagraram ao serviço dos santos.",
       "feedbackWrong": {
-        "a": "Eles se consagraram ao serviço dos santos, não contra ele.",
-        "b": "O texto não os chama de únicos líderes; chama de primícias.",
-        "c": "São apresentados como família conhecida em Corinto, não só de passagem."
+        "a": "O texto não os chama de únicos líderes; chama de primícias.",
+        "b": "São apresentados como família conhecida em Corinto, não só de passagem.",
+        "c": "Eles se consagraram ao serviço dos santos, não contra ele."
       },
       "hint": "Veja o título que Paulo dá à família de Estéfanas.",
       "learningObjective": "Observar quem são as primícias da Acaia neste trecho.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Descanso sem compromisso"
+          "text": "Vigilância e firmeza na fé"
         },
         {
           "id": "b",
-          "text": "Firmeza sem vigilância"
+          "text": "Descanso sem compromisso"
         },
         {
           "id": "c",
-          "text": "Vigilância e firmeza na fé"
+          "text": "Firmeza sem vigilância"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Estejam vigilantes, permaneçam firmes na fé",
       "feedbackCorrect": "Paulo une vigilância e firmeza no mesmo chamado final.",
       "feedbackWrong": {
-        "a": "O texto manda vigiar e fortalecer-se, não descansar sem compromisso.",
-        "b": "As duas ordens vêm juntas: vigilantes e firmes."
+        "b": "O texto manda vigiar e fortalecer-se, não descansar sem compromisso.",
+        "c": "As duas ordens vêm juntas: vigilantes e firmes."
       },
       "hint": "Veja as duas primeiras ordens do versículo.",
       "learningObjective": "Ligar 16:13 ao chamado final à firmeza.",
@@ -495,7 +495,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem se consagra ao serviço merece sujeição e cooperação"
+          "text": "Sujeição é pedida apenas a líderes famosos de fora"
         },
         {
           "id": "b",
@@ -507,17 +507,17 @@
         },
         {
           "id": "d",
-          "text": "Sujeição é pedida apenas a líderes famosos de fora"
+          "text": "Quem se consagra ao serviço merece sujeição e cooperação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "vos sujeiteis a esses tais, como também a todos os que cooperam",
       "feedbackCorrect": "Depois de apresentar o serviço da família, Paulo pede sujeição a eles e aos que cooperam.",
       "feedbackWrong": {
+        "a": "Os nomes são da própria rede de Corinto e Acaia.",
         "b": "O texto pede sujeição e, em 16:18, reconhecimento.",
-        "c": "16:16 amplia: também a todos os que cooperam.",
-        "d": "Os nomes são da própria rede de Corinto e Acaia."
+        "c": "16:16 amplia: também a todos os que cooperam."
       },
       "hint": "Veja a quem Paulo pede sujeição depois de citar Estéfanas.",
       "learningObjective": "Relacionar serviço consagrado e sujeição aos cooperadores.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Reconheçam"
-        },
-        {
-          "id": "b",
           "text": "Ignorem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Evitem"
+        },
+        {
+          "id": "c",
+          "text": "Reconheçam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Reconheçam, portanto, homens como estes",
       "feedbackCorrect": "O verbo fecha o trecho: reconhecer quem trouxe alívio.",
       "feedbackWrong": {
-        "b": "Ignorar é o oposto da ordem de Paulo.",
-        "c": "O texto manda reconhecer, não evitar."
+        "a": "Ignorar é o oposto da ordem de Paulo.",
+        "b": "O texto manda reconhecer, não evitar."
       },
       "hint": "É o verbo no imperativo perto de \"portanto\".",
       "learningObjective": "Lembrar a ação pedida em relação aos cooperadores.",
@@ -714,7 +714,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vocês sabem"
+          "text": "primícias da Acaia"
         },
         {
           "id": "b",
@@ -722,7 +722,7 @@
         },
         {
           "id": "c",
-          "text": "primícias da Acaia"
+          "text": "Vocês sabem"
         }
       ],
       "correctOptionId": "b",
@@ -730,8 +730,8 @@
       "evidenceSpan": "se consagraram ao serviço dos santos",
       "feedbackCorrect": "O título de primícias vem junto com a consagração ao serviço dos santos.",
       "feedbackWrong": {
-        "a": "\"Vocês sabem\" só introduz; o conteúdo vem depois.",
-        "c": "\"Primícias da Acaia\" é o título; a consagração está no fim."
+        "a": "\"Primícias da Acaia\" é o título; a consagração está no fim.",
+        "c": "\"Vocês sabem\" só introduz; o conteúdo vem depois."
       },
       "hint": "Olhe o fim do versículo, depois de \"consagraram\".",
       "learningObjective": "Sustentar com o texto o serviço consagrado da família.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Reconhecer servos é opcional na igreja"
-        },
-        {
-          "id": "b",
-          "text": "Firmeza na fé dispensa o amor nos atos"
-        },
-        {
-          "id": "c",
           "text": "Só líderes famosos merecem reconhecimento"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Firmeza com amor e honra a quem coopera"
+        },
+        {
+          "id": "c",
+          "text": "Firmeza na fé dispensa o amor nos atos"
+        },
+        {
+          "id": "d",
+          "text": "Reconhecer servos é opcional na igreja"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Que todos os seus atos sejam realizados com amor",
       "feedbackCorrect": "Vigilância, amor e reconhecimento dos cooperadores formam o fechamento da carta.",
       "feedbackWrong": {
-        "a": "16:18 ordena: reconheçam homens como estes.",
-        "b": "16:14 manda que todos os atos sejam com amor.",
-        "c": "16:16 inclui todos os que cooperam e trabalham."
+        "a": "16:16 inclui todos os que cooperam e trabalham.",
+        "c": "16:14 manda que todos os atos sejam com amor.",
+        "d": "16:18 ordena: reconheçam homens como estes."
       },
       "hint": "Una 16:13–14 com 16:16–18.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a igreja.",
@@ -824,7 +824,7 @@
       "feedbackWrong": {
         "default": "Siga: Corinto (1 Co 16:13), Efésios 6:10 e Filipenses 2:29."
       },
-      "hint": "Siga a ordem: firmeza, fortalecimento, honra.",
+      "hint": "Note a firmeza da igreja ligada ao poder do Senhor e à honra.",
       "learningObjective": "Ver firmeza e honra como fio nas cartas.",
       "evidence": [
         "1 Coríntios 16:13",
@@ -848,7 +848,7 @@
       "options": [
         {
           "id": "a",
-          "text": "distraídos"
+          "text": "orgulhosos"
         },
         {
           "id": "b",
@@ -856,7 +856,7 @@
         },
         {
           "id": "c",
-          "text": "orgulhosos"
+          "text": "distraídos"
         }
       ],
       "correctOptionId": "b",
@@ -864,8 +864,8 @@
       "evidenceSpan": "Estejam vigilantes",
       "feedbackCorrect": "O termo abre o chamado: firmeza começa por vigilância.",
       "feedbackWrong": {
-        "a": "O oposto do texto: Paulo manda estar vigilantes.",
-        "c": "Não há ordem de orgulho; a palavra é vigilantes."
+        "a": "Não há ordem de orgulho; a palavra é vigilantes.",
+        "c": "O oposto do texto: Paulo manda estar vigilantes."
       },
       "hint": "É a primeira palavra de ordem do versículo.",
       "learningObjective": "Lembrar o termo que abre o chamado à firmeza.",
@@ -896,23 +896,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonar a vigilância"
+          "text": "Fortalecer-se no Senhor"
         },
         {
           "id": "b",
-          "text": "Fortalecer-se no Senhor"
+          "text": "Abandonar a vigilância"
         },
         {
           "id": "c",
           "text": "Confiar só na própria força"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "comportem-se com bravura e fortaleçam-se",
       "feedbackCorrect": "Os dois textos chamam a fortalecer-se: em Corinto e no Senhor.",
       "feedbackWrong": {
-        "a": "16:13 começa pedindo vigilância, não abandono.",
+        "b": "16:13 começa pedindo vigilância, não abandono.",
         "c": "Efésios aponta o Senhor; Corinto manda fortalecer-se na vigília."
       },
       "hint": "Compare o verbo de fortalecimento nos dois trechos.",

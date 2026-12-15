@@ -221,26 +221,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tranquilidade"
-        },
-        {
-          "id": "b",
           "text": "contendas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "iguarias"
+        },
+        {
+          "id": "c",
+          "text": "tranquilidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bocado seco e tranquilidade",
       "feedbackCorrect": "Tranquilidade acompanha o bocado seco.",
       "feedbackWrong": {
-        "b": "Contendas são o contraste.",
-        "c": "Iguarias estão na casa com briga."
+        "a": "Contendas são o contraste.",
+        "b": "Iguarias estão na casa com briga."
       },
-      "hint": "Palavra após \"e\".",
+      "hint": "O provérbio prefere isso a uma casa cheia.",
       "learningObjective": "Relembrar a paz na mesa.",
       "evidence": [
         "Provérbios 17:1"
@@ -261,7 +261,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um bom nome"
+          "text": "A embriaguez"
         },
         {
           "id": "b",
@@ -269,20 +269,20 @@
         },
         {
           "id": "c",
-          "text": "A embriaguez"
+          "text": "Um bom nome"
         },
         {
           "id": "d",
           "text": "A pressa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Melhor é ter um bom nome do que muitas riquezas",
       "feedbackCorrect": "Melhor é ter um bom nome.",
       "feedbackWrong": {
+        "a": "Vinho zomba em 20:1.",
         "b": "Ouro vale menos que a estima.",
-        "c": "Vinho zomba em 20:1.",
         "d": "Pressa empobrece em 21:5."
       },
       "hint": "Sujeito do melhor.",
@@ -355,11 +355,11 @@
         },
         {
           "id": "b",
-          "text": "vinho"
+          "text": "Sábio"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "Povo"
         }
       ],
       "correctOptionId": "a",
@@ -367,10 +367,10 @@
       "evidenceSpan": "na mão do Senhor",
       "feedbackCorrect": "Está na mão do Senhor.",
       "feedbackWrong": {
-        "b": "Vinho é de 20:1.",
-        "c": "Ouro aparece em 22:1."
+        "b": "Não é \"Sábio\". O versículo diz \"Senhor\": na mão do Senhor.",
+        "c": "Não é \"Povo\". O versículo diz \"Senhor\": na mão do Senhor."
       },
-      "hint": "Palavra após \"mão do\".",
+      "hint": "Olhe quem inclina o coração do rei.",
       "learningObjective": "Relembrar o governo divino.",
       "evidence": [
         "Provérbios 21:1"
@@ -399,7 +399,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor conduz à vida"
+          "text": "Vida sem Senhor"
         },
         {
           "id": "b",
@@ -407,16 +407,16 @@
         },
         {
           "id": "c",
-          "text": "Vida sem Senhor"
+          "text": "Temor conduz à vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O temor do SENHOR conduz à vida",
       "feedbackCorrect": "O temor que conduz à vida liga o versículo ao bloco.",
       "feedbackWrong": {
-        "b": "Há vida e satisfação.",
-        "c": "O temor é do SENHOR."
+        "a": "O temor é do SENHOR.",
+        "b": "Há vida e satisfação."
       },
       "hint": "Veja a que o temor conduz.",
       "learningObjective": "Ligar temor e vida no bloco.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "da língua"
-        },
-        {
-          "id": "b",
           "text": "seu fruto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "quem a ama"
+        },
+        {
+          "id": "c",
+          "text": "da língua"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estão no poder da língua",
       "feedbackCorrect": "Morte e vida estão no poder da língua.",
       "feedbackWrong": {
-        "b": "O fruto vem de quem ama a língua; o poder está nela.",
-        "c": "Quem ama a língua come o fruto; o poder está nela."
+        "a": "O fruto vem de quem ama a língua; o poder está nela.",
+        "b": "Quem ama a língua come o fruto; o poder está nela."
       },
       "hint": "Feche o primeiro período.",
       "learningObjective": "Relembrar o poder da língua.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece pelo rico e o pobre."
       },
-      "hint": "Abre com O rico e o pobre.",
+      "hint": "Siga quem se encontra e quem faz os dois.",
       "learningObjective": "Seguir rico e pobre sob Deus.",
       "evidence": [
         "Provérbios 22:2"
@@ -537,7 +537,7 @@
       "feedbackWrong": {
         "false": "Releia 21:3: justiça é mais aceitável."
       },
-      "hint": "Compare justiça e sacrifícios.",
+      "hint": "Praticar pesa mais do que ofertar.",
       "learningObjective": "Relacionar justiça e ritual.",
       "evidence": [
         "Provérbios 21:3"
@@ -562,11 +562,11 @@
         },
         {
           "id": "b",
-          "text": "ruína"
+          "text": "honra"
         },
         {
           "id": "c",
-          "text": "honra"
+          "text": "ruína"
         }
       ],
       "correctOptionId": "a",
@@ -574,10 +574,10 @@
       "evidenceSpan": "mas antes da honra, vem a humildade",
       "feedbackCorrect": "\"Mas\" introduz a humildade antes da honra.",
       "feedbackWrong": {
-        "b": "Ruína segue a exaltação.",
-        "c": "Honra segue a humildade."
+        "b": "Honra segue a humildade.",
+        "c": "Ruína segue a exaltação."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Note a virada entre ruína e honra.",
       "learningObjective": "Reconhecer o contraste da humildade.",
       "evidence": [
         "Provérbios 18:12"
@@ -602,15 +602,15 @@
         },
         {
           "id": "b",
-          "text": "Contendas tornam o banquete melhor"
-        },
-        {
-          "id": "c",
           "text": "Iguarias importam mais que tranquilidade"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Não há diferença entre as mesas"
+        },
+        {
+          "id": "d",
+          "text": "Contendas tornam o banquete melhor"
         }
       ],
       "correctOptionId": "a",
@@ -618,9 +618,9 @@
       "evidenceSpan": "Melhor é um bocado seco e tranquilidade",
       "feedbackCorrect": "Paz no pouco supera banquete com contendas.",
       "feedbackWrong": {
-        "b": "Contendas são o contraste negativo.",
-        "c": "O texto prefere tranquilidade.",
-        "d": "Há contraste claro."
+        "b": "O texto prefere tranquilidade.",
+        "c": "Há contraste claro.",
+        "d": "Contendas são o contraste negativo."
       },
       "hint": "Veja o que é melhor.",
       "learningObjective": "Relacionar paz e mesa.",
@@ -690,24 +690,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vida"
-        },
-        {
-          "id": "b",
           "text": "contendas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vinho"
+        },
+        {
+          "id": "c",
+          "text": "vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "riquezas, e honra, e vida",
       "feedbackCorrect": "O galardão fecha com vida.",
       "feedbackWrong": {
-        "b": "Contendas são de 17:1.",
-        "c": "Vinho é de 20:1."
+        "a": "Contendas são de 17:1.",
+        "b": "Vinho é de 20:1."
       },
       "hint": "Última palavra da lista.",
       "learningObjective": "Lembrar o galardão do temor.",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor como fortaleza"
+          "text": "Nome sem refúgio"
         },
         {
           "id": "b",
@@ -746,16 +746,16 @@
         },
         {
           "id": "c",
-          "text": "Nome sem refúgio"
+          "text": "Senhor como fortaleza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A torre forte é o nome do Senhor",
       "feedbackCorrect": "Torre e fortaleza apontam ao mesmo refúgio.",
       "feedbackWrong": {
-        "b": "A muralha do rico é só visão.",
-        "c": "Há segurança para o justo."
+        "a": "Há segurança para o justo.",
+        "b": "A muralha do rico é só visão."
       },
       "hint": "Compare torre e fortaleza.",
       "learningObjective": "Cruzar o refúgio no Senhor.",
@@ -779,24 +779,24 @@
       "options": [
         {
           "id": "a",
-          "text": "desígnio do SENHOR"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "planos"
+          "text": "desígnio do SENHOR"
         },
         {
           "id": "c",
-          "text": "coração"
+          "text": "planos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o desígnio do SENHOR permanecerá",
       "feedbackCorrect": "O desígnio do SENHOR permanecerá.",
       "feedbackWrong": {
-        "b": "Planos são muitos no coração.",
-        "c": "Coração guarda os planos."
+        "a": "Coração guarda os planos.",
+        "c": "Planos são muitos no coração."
       },
       "hint": "Sujeito da segunda metade.",
       "learningObjective": "Reconhecer o desígnio que permanece.",
@@ -900,23 +900,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mão do Senhor"
+          "text": "ribeiros"
         },
         {
           "id": "b",
-          "text": "ribeiros"
+          "text": "mão do Senhor"
         },
         {
           "id": "c",
           "text": "águas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "na mão do Senhor",
       "feedbackCorrect": "O coração do rei está na mão do Senhor.",
       "feedbackWrong": {
-        "b": "Ribeiros é a imagem.",
+        "a": "Ribeiros é a imagem.",
         "c": "Águas completa a imagem."
       },
       "hint": "Onde está o coração.",
@@ -940,19 +940,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida, rico e pobre ficam sob o temor e o nome do Senhor"
+          "text": "Paz, temor e nome do Senhor"
         },
         {
           "id": "b",
-          "text": "Banquete com briga vale mais que paz"
+          "text": "A língua não afeta a vida"
         },
         {
           "id": "c",
-          "text": "O rei governa sem Deus"
+          "text": "Banquete com briga vale mais que paz"
         },
         {
           "id": "d",
-          "text": "A língua não afeta a vida"
+          "text": "O rei governa sem Deus"
         }
       ],
       "correctOptionId": "a",
@@ -960,9 +960,9 @@
       "evidenceSpan": "Melhor é ter um bom nome do que muitas riquezas",
       "feedbackCorrect": "Paz, torre, temor, justiça e nome percorrem o bloco.",
       "feedbackWrong": {
-        "b": "17:1 prefere tranquilidade.",
-        "c": "21:1 põe o coração na mão de Deus.",
-        "d": "18:21 afirma o poder da língua."
+        "b": "18:21 afirma o poder da língua.",
+        "c": "17:1 prefere tranquilidade.",
+        "d": "21:1 põe o coração na mão de Deus."
       },
       "hint": "Una paz, temor e nome.",
       "learningObjective": "Escolher a leitura do bloco.",
@@ -1032,7 +1032,7 @@
       "options": [
         {
           "id": "a",
-          "text": "língua"
+          "text": "iguarias"
         },
         {
           "id": "b",
@@ -1040,16 +1040,16 @@
         },
         {
           "id": "c",
-          "text": "iguarias"
+          "text": "língua"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "no poder da língua",
       "feedbackCorrect": "Estão no poder da língua.",
       "feedbackWrong": {
-        "b": "Muralha é do rico.",
-        "c": "Iguarias são de 17:1."
+        "a": "Iguarias são de 17:1.",
+        "b": "Muralha é do rico."
       },
       "hint": "Palavra final da primeira frase.",
       "learningObjective": "Lembrar o poder da língua.",
@@ -1121,23 +1121,23 @@
       "options": [
         {
           "id": "a",
-          "text": "riquezas"
+          "text": "humildade"
         },
         {
           "id": "b",
-          "text": "humildade"
+          "text": "riquezas"
         },
         {
           "id": "c",
           "text": "temor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "são riquezas, e honra, e vida",
       "feedbackCorrect": "O galardão inclui riquezas, honra e vida.",
       "feedbackWrong": {
-        "b": "Humildade e temor são o caminho; o galardão começa em riquezas.",
+        "a": "Humildade e temor são o caminho; o galardão começa em riquezas.",
         "c": "O temor pertence ao caminho; toque o primeiro bem do galardão."
       },
       "hint": "Lista após “são”.",

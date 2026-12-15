@@ -217,7 +217,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O céu"
+          "text": "a terra"
         },
         {
           "id": "b",
@@ -225,18 +225,18 @@
         },
         {
           "id": "c",
-          "text": "a terra"
+          "text": "O céu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O céu é o meu trono",
       "feedbackCorrect": "O trono é o céu; a terra é só o estrado dos pés.",
       "feedbackWrong": {
-        "b": "\"Descanso\" aparece na pergunta final, não como trono.",
-        "c": "A terra é o estrado dos pés, não o trono."
+        "a": "A terra é o estrado dos pés, não o trono.",
+        "b": "\"Descanso\" aparece na pergunta final, não como trono."
       },
-      "hint": "Leia a primeira frase do versículo.",
+      "hint": "Há um estrado para os pés e uma casa a edificar.",
       "learningObjective": "Identificar o trono do Senhor.",
       "evidence": [
         "Atos 7:49"
@@ -257,7 +257,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O sumo sacerdote de Damasco"
+          "text": "Um dos sete escolhidos em Jerusalém"
         },
         {
           "id": "b",
@@ -265,7 +265,7 @@
         },
         {
           "id": "c",
-          "text": "Um dos sete escolhidos em Jerusalém"
+          "text": "O sumo sacerdote de Damasco"
         },
         {
           "id": "d",
@@ -277,8 +277,8 @@
       "evidenceSpan": "alto oficial de Candace, rainha dos etíopes",
       "feedbackCorrect": "Ele era alto oficial e superintendente do tesouro de Candace.",
       "feedbackWrong": {
-        "a": "Ele vinha de Jerusalém; não é sumo sacerdote de Damasco.",
-        "c": "Os sete estão em Atos 6; aqui é o eunuco.",
+        "a": "Os sete estão em Atos 6; aqui é o eunuco.",
+        "c": "Ele vinha de Jerusalém; não é sumo sacerdote de Damasco.",
         "d": "O texto o apresenta como oficial etíope, não pescador."
       },
       "hint": "Veja o cargo ligado a Candace.",
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "escondeu"
+          "text": "condenou"
         },
         {
           "id": "b",
@@ -355,7 +355,7 @@
         },
         {
           "id": "c",
-          "text": "condenou"
+          "text": "escondeu"
         }
       ],
       "correctOptionId": "b",
@@ -363,10 +363,10 @@
       "evidenceSpan": "o que Deus purificou",
       "feedbackCorrect": "Deus purificou; por isso não se chama impuro.",
       "feedbackWrong": {
-        "a": "O texto fala de purificar, não de esconder.",
-        "c": "O texto fala de purificar, não de condenar."
+        "a": "O texto fala de purificar, não de condenar.",
+        "c": "O texto fala de purificar, não de esconder."
       },
-      "hint": "Complete: \"o que Deus ___\".",
+      "hint": "A voz lhe fala outra vez, com um aviso curto.",
       "learningObjective": "Lembrar a ação de Deus na visão.",
       "evidence": [
         "Atos 10:15"
@@ -395,23 +395,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os apóstolos serviam mesas"
+          "text": "A palavra de Deus crescia"
         },
         {
           "id": "b",
-          "text": "A palavra de Deus crescia"
+          "text": "Só os apóstolos serviam mesas"
         },
         {
           "id": "c",
           "text": "A palavra parou de crescer"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a palavra de Deus crescia",
       "feedbackCorrect": "Depois da escolha dos sete, a palavra cresce.",
       "feedbackWrong": {
-        "a": "Os doze se consagram à palavra; os sete cuidam do serviço.",
+        "b": "Os doze se consagram à palavra; os sete cuidam do serviço.",
         "c": "O texto diz que a palavra crescia."
       },
       "hint": "Leia o começo de Atos 6:7.",
@@ -435,26 +435,26 @@
       "options": [
         {
           "id": "a",
-          "text": "carruagem"
+          "text": "profeta Isaías"
         },
         {
           "id": "b",
-          "text": "profeta Isaías"
+          "text": "carruagem"
         },
         {
           "id": "c",
           "text": "de volta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "lia o profeta Isaías",
       "feedbackCorrect": "Ele lia o profeta Isaías na carruagem.",
       "feedbackWrong": {
-        "a": "A carruagem é o lugar; o que ele lia é Isaías.",
+        "b": "A carruagem é o lugar; o que ele lia é Isaías.",
         "c": "\"Voltar\" descreve a viagem, não a leitura."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Olhe o livro que ele lia na carruagem.",
       "learningObjective": "Observar a leitura do eunuco.",
       "evidence": [
         "Atos 8:28"
@@ -554,24 +554,24 @@
       "options": [
         {
           "id": "a",
-          "text": "comi"
+          "text": "contudo"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "comi"
         },
         {
           "id": "c",
-          "text": "contudo"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pedro, contudo, respondeu",
       "feedbackCorrect": "\"Contudo\" marca a resistência de Pedro à ordem.",
       "feedbackWrong": {
-        "a": "\"Comi\" faz parte da justificativa, não do marcador.",
-        "b": "\"Senhor\" é o tratamento; o contraste está em outra palavra."
+        "b": "\"Comi\" faz parte da justificativa, não do marcador.",
+        "c": "\"Senhor\" é o tratamento; o contraste está em outra palavra."
       },
       "hint": "Procure a palavra entre vírgulas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -598,24 +598,24 @@
         },
         {
           "id": "b",
-          "text": "Jesus afirma ser o sumo sacerdote"
+          "text": "Jesus se identifica como aquele a quem Saulo persegue"
         },
         {
           "id": "c",
-          "text": "Jesus se identifica como aquele a quem Saulo persegue"
+          "text": "Jesus afirma ser o sumo sacerdote"
         },
         {
           "id": "d",
           "text": "Jesus diz que Saulo persegue só ideias abstratas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu sou Jesus, a quem você persegue",
       "feedbackCorrect": "A pergunta \"por que me persegues?\" recebe nome: Jesus.",
       "feedbackWrong": {
         "a": "A ordem seguinte é entrar na cidade, não prender.",
-        "b": "A voz diz \"Eu sou Jesus\".",
+        "c": "A voz diz \"Eu sou Jesus\".",
         "d": "Jesus se une aos discípulos, não a ideias abstratas."
       },
       "hint": "Compare a pergunta da voz com a resposta.",
@@ -684,24 +684,24 @@
       "options": [
         {
           "id": "a",
-          "text": "palavra"
+          "text": "templo"
         },
         {
           "id": "b",
-          "text": "murmuração"
+          "text": "palavra"
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "murmuração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a palavra de Deus crescia",
       "feedbackCorrect": "A palavra crescia; o cuidado dos sete não a sufocou.",
       "feedbackWrong": {
-        "b": "A murmuração estava no início; o resultado é a palavra crescendo.",
-        "c": "O texto fala da palavra, não do templo."
+        "a": "O texto fala da palavra, não do templo.",
+        "c": "A murmuração estava no início; o resultado é a palavra crescendo."
       },
       "hint": "Leia o começo de 6:7.",
       "learningObjective": "Lembrar o que cresce após o serviço repartido.",
@@ -732,24 +732,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Arrependimento também aos gentios"
-        },
-        {
-          "id": "b",
           "text": "A visão era só sobre comida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Gentios excluídos para sempre"
+        },
+        {
+          "id": "c",
+          "text": "Arrependimento também aos gentios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o que Deus purificou",
       "feedbackCorrect": "A visão aponta para a abertura: Deus concede vida também aos gentios.",
       "feedbackWrong": {
-        "b": "A aplicação chega a pessoas e nações.",
-        "c": "11:18 celebra o arrependimento dado aos gentios."
+        "a": "A aplicação chega a pessoas e nações.",
+        "b": "11:18 celebra o arrependimento dado aos gentios."
       },
       "hint": "Veja o que a igreja reconhece em 11:18.",
       "learningObjective": "Relacionar a visão à inclusão dos gentios.",
@@ -777,11 +777,11 @@
         },
         {
           "id": "b",
-          "text": "convidou"
+          "text": "lado"
         },
         {
           "id": "c",
-          "text": "lado"
+          "text": "convidou"
         }
       ],
       "correctOptionId": "a",
@@ -789,10 +789,10 @@
       "evidenceSpan": "se ninguém me explicar",
       "feedbackCorrect": "\"Se\" liga o entendimento à necessidade de explicação.",
       "feedbackWrong": {
-        "b": "\"Convidou\" é o gesto seguinte, não a condição.",
-        "c": "\"Lado\" descreve onde Filipe se assenta."
+        "b": "\"Lado\" descreve onde Filipe se assenta.",
+        "c": "\"Convidou\" é o gesto seguinte, não a condição."
       },
-      "hint": "Procure a palavra curta antes de \"ninguém\".",
+      "hint": "Note a partícula que pede alguém para explicar.",
       "learningObjective": "Reconhecer o marcador da condição.",
       "evidence": [
         "Atos 8:31"
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "profeta"
+          "text": "Entretanto"
         },
         {
           "id": "b",
@@ -900,7 +900,7 @@
         },
         {
           "id": "c",
-          "text": "Entretanto"
+          "text": "profeta"
         }
       ],
       "correctOptionId": "b",
@@ -908,8 +908,8 @@
       "evidenceSpan": "o Altíssimo não habita em templos",
       "feedbackCorrect": "\"Não habita\" é a negação central de Estêvão.",
       "feedbackWrong": {
-        "a": "\"Profeta\" introduz a citação; a tese está em \"não habita\".",
-        "c": "\"Entretanto\" marca o contraste; a tese é a habitação."
+        "a": "\"Entretanto\" marca o contraste; a tese é a habitação.",
+        "c": "\"Profeta\" introduz a citação; a tese está em \"não habita\"."
       },
       "hint": "Procure o verbo negado.",
       "learningObjective": "Sustentar com o texto a transcendência de Deus.",
@@ -932,11 +932,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus não se importa com a igreja perseguida"
+          "text": "O evangelho atravessa povos, perseguidor e pureza"
         },
         {
           "id": "b",
-          "text": "O evangelho atravessa povos, perseguidor e pureza"
+          "text": "O evangelho fica preso só em Jerusalém"
         },
         {
           "id": "c",
@@ -944,17 +944,17 @@
         },
         {
           "id": "d",
-          "text": "O evangelho fica preso só em Jerusalém"
+          "text": "Jesus não se importa com a igreja perseguida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não considere como impuro o que Deus purificou",
       "feedbackCorrect": "Dos sete a Pedro, as fronteiras caem diante do evangelho.",
       "feedbackWrong": {
-        "a": "Jesus pergunta a Saulo: por que me persegues?",
+        "b": "Eunuco, Saulo e visão de Pedro mostram expansão.",
         "c": "Estêvão diz que o Altíssimo não habita em templos feitos por mãos.",
-        "d": "Eunuco, Saulo e visão de Pedro mostram expansão."
+        "d": "Jesus pergunta a Saulo: por que me persegues?"
       },
       "hint": "Una Estêvão, o eunuco, Saulo e Pedro.",
       "learningObjective": "Escolher a interpretação da etapa.",
@@ -1028,20 +1028,20 @@
         },
         {
           "id": "b",
-          "text": "Servo"
+          "text": "Altíssimo"
         },
         {
           "id": "c",
-          "text": "Altíssimo"
+          "text": "Servo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Altíssimo não habita",
       "feedbackCorrect": "\"Altíssimo\" sublinha: Deus está acima do templo feito por mãos.",
       "feedbackWrong": {
         "a": "O texto usa Altíssimo, não Vizinho.",
-        "b": "O texto usa Altíssimo, não Servo."
+        "c": "O texto usa Altíssimo, não Servo."
       },
       "hint": "É o título no começo da frase.",
       "learningObjective": "Lembrar o termo teológico de Estêvão.",
@@ -1072,7 +1072,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Escritura e luz aos povos"
+          "text": "Negação dos profetas"
         },
         {
           "id": "b",
@@ -1080,16 +1080,16 @@
         },
         {
           "id": "c",
-          "text": "Negação dos profetas"
+          "text": "Escritura e luz aos povos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Foi levado como uma ovelha ao matadouro",
       "feedbackCorrect": "A Escritura que o eunuco lê se liga à luz para os gentios.",
       "feedbackWrong": {
-        "b": "Isaías 49:6 aponta salvação até os confins da terra.",
-        "c": "Os dois textos afirmam a Escritura, não a negam."
+        "a": "Os dois textos afirmam a Escritura, não a negam.",
+        "b": "Isaías 49:6 aponta salvação até os confins da terra."
       },
       "hint": "Pense no alcance da salvação além de Israel.",
       "learningObjective": "Ligar a Escritura lida à missão aos povos.",
@@ -1113,24 +1113,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem és"
-        },
-        {
-          "id": "b",
           "text": "Eu sou Jesus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "aguilhões"
+        },
+        {
+          "id": "c",
+          "text": "Quem és"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu sou Jesus, a quem você persegue",
       "feedbackCorrect": "A voz se nomeia: Jesus.",
       "feedbackWrong": {
-        "a": "\"Quem és\" é a pergunta de Saulo.",
-        "c": "\"Aguilhões\" ilustra a resistência; a identidade vem antes."
+        "b": "\"Aguilhões\" ilustra a resistência; a identidade vem antes.",
+        "c": "\"Quem és\" é a pergunta de Saulo."
       },
       "hint": "Procure a resposta à pergunta de Saulo.",
       "learningObjective": "Sustentar a identidade de Jesus no encontro.",

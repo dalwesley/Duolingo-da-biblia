@@ -472,7 +472,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvido desde o início; demora por oposição"
+          "text": "Ouvido cedo; demora é luta"
         },
         {
           "id": "b",
@@ -538,7 +538,7 @@
       "verseRef": "Daniel 10:12",
       "evidenceSpan": "porque desde o primeiro dia",
       "feedbackCorrect": "\"Porque\" liga o não temer à escuta.",
-      "hint": "Procure o marcador da razão.",
+      "hint": "Desde o dia em que ele se humilhou, foi ouvido.",
       "learningObjective": "Lembrar o marcador.",
       "evidence": [
         "Daniel 10:12"
@@ -736,7 +736,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sábios resplandecem e compreendem no fim"
+          "text": "Sábios brilham e compreendem"
         },
         {
           "id": "b",
@@ -926,7 +926,11 @@
           "text": "Muitos ressuscitarão"
         }
       ],
-      "correctOrder": "a",
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "feedbackWrong": {
         "default": "Comece pela súplica; a ressurreição fecha."
       }

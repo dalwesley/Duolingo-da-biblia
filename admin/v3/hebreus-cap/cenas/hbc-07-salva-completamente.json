@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "céus"
+          "text": "santo"
         },
         {
           "id": "b",
-          "text": "separado"
+          "text": "céus"
         },
         {
           "id": "c",
-          "text": "santo"
+          "text": "separado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "separado dos pecadores",
       "feedbackCorrect": "O sumo sacerdote é separado dos pecadores.",
       "feedbackWrong": {
-        "a": "Os céus indicam sua altura, não a relação com os pecadores.",
-        "c": "Santo descreve o caráter dele, não a relação com os pecadores."
+        "a": "Santo descreve o caráter dele, não a relação com os pecadores.",
+        "b": "Os céus indicam sua altura, não a relação com os pecadores."
       },
       "hint": "Veja a palavra antes de dos pecadores.",
       "learningObjective": "Identificar a posição do sumo sacerdote diante dos pecadores.",
@@ -241,31 +241,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Ensinando a lei de Moisés"
+          "text": "Oferecendo sacrifícios diários"
         },
         {
           "id": "b",
-          "text": "Intercedendo pelos que se aproximam"
+          "text": "Ensinando a lei de Moisés"
         },
         {
           "id": "c",
-          "text": "Oferecendo sacrifícios diários"
+          "text": "Intercedendo pelos que se aproximam"
         },
         {
           "id": "d",
           "text": "Julgando os pecadores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vivendo sempre para interceder por eles",
       "feedbackCorrect": "Jesus vive sempre para interceder pelos que se aproximam de Deus.",
       "feedbackWrong": {
-        "a": "O versículo fala de interceder, não de ensinar a lei.",
-        "c": "Sacrifícios diários eram dos antigos; ele se ofereceu uma vez.",
+        "a": "Sacrifícios diários eram dos antigos; ele se ofereceu uma vez.",
+        "b": "O versículo fala de interceder, não de ensinar a lei.",
         "d": "O texto diz que ele intercede, não que julga os pecadores."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "O alvo são os que se chegam a Deus.",
       "learningObjective": "Observar o que Jesus faz sempre.",
       "evidence": [
         "Hebreus 7:25"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
-        },
-        {
-          "id": "b",
           "text": "sacerdócio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "reino"
+        },
+        {
+          "id": "c",
+          "text": "nome"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "possui um sacerdócio que não muda",
       "feedbackCorrect": "Como permanece para sempre, Jesus possui um sacerdócio que não muda.",
       "feedbackWrong": {
-        "a": "Nome não aparece aqui; o que não muda é o sacerdócio.",
-        "c": "Reino não é a palavra do texto; ele fala de sacerdócio."
+        "b": "Reino não é a palavra do texto; ele fala de sacerdócio.",
+        "c": "Nome não aparece aqui; o que não muda é o sacerdócio."
       },
       "hint": "Pense no ofício que a cena inteira compara.",
       "learningObjective": "Lembrar o que não muda em Jesus.",
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "este"
+          "text": "porque"
         },
         {
           "id": "b",
-          "text": "Mas"
+          "text": "este"
         },
         {
           "id": "c",
-          "text": "porque"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas este, porque permanece para sempre",
       "feedbackCorrect": "Mas vira a frase: depois dos que morriam, vem aquele que permanece.",
       "feedbackWrong": {
-        "a": "Este aponta para Jesus, mas não marca o contraste.",
-        "c": "Porque dá a razão, não o contraste."
+        "a": "Porque dá a razão, não o contraste.",
+        "b": "Este aponta para Jesus, mas não marca o contraste."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Ele permanece e o ofício não muda.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Hebreus 7:24"
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles eram poucos e ele é apenas mais um"
-        },
-        {
-          "id": "b",
-          "text": "Eles passavam com a morte; ele permanece e seu sacerdócio não muda"
-        },
-        {
-          "id": "c",
           "text": "Ele também depende de sucessores para continuar"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Eles permaneciam para sempre, mas ele não"
+        },
+        {
+          "id": "c",
+          "text": "Eles eram poucos e ele é apenas mais um"
+        },
+        {
+          "id": "d",
+          "text": "A morte os impedia; ele permanece sem mudança"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Mas este, porque permanece para sempre",
       "feedbackCorrect": "A morte interrompia os antigos; Jesus permanece e seu sacerdócio não muda.",
       "feedbackWrong": {
-        "a": "O texto diz que eles eram em maior número, não poucos.",
-        "c": "Ele permanece para sempre; não precisa de sucessores.",
-        "d": "É o inverso: os antigos eram impedidos pela morte, e ele permanece."
+        "a": "Ele permanece para sempre; não precisa de sucessores.",
+        "b": "É o inverso: os antigos eram impedidos pela morte, e ele permanece.",
+        "c": "O texto diz que eles eram em maior número, não poucos."
       },
       "hint": "Una a morte dos antigos à permanência dele.",
       "learningObjective": "Compreender a diferença entre os sacerdócios.",
@@ -584,23 +584,23 @@
       "options": [
         {
           "id": "a",
-          "text": "diariamente"
+          "text": "raramente"
         },
         {
           "id": "b",
-          "text": "raramente"
+          "text": "diariamente"
         },
         {
           "id": "c",
           "text": "anualmente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de oferecer diariamente sacrifícios",
       "feedbackCorrect": "Os antigos precisavam oferecer diariamente; Jesus se ofereceu uma vez por todas.",
       "feedbackWrong": {
-        "b": "Raramente não é a palavra do texto; eles ofereciam diariamente.",
+        "a": "Raramente não é a palavra do texto; eles ofereciam diariamente.",
         "c": "Anualmente não aparece aqui; o texto fala de oferecer diariamente."
       },
       "hint": "Veja o advérbio antes de sacrifícios.",
@@ -632,23 +632,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo intercede por nós"
+          "text": "Cristo só acusa os pecadores"
         },
         {
           "id": "b",
-          "text": "Cristo só acusa os pecadores"
+          "text": "Cristo intercede por nós"
         },
         {
           "id": "c",
           "text": "Cristo deixou de interceder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vivendo sempre para interceder por eles",
       "feedbackCorrect": "Nos dois textos, Cristo intercede por quem é dele.",
       "feedbackWrong": {
-        "b": "Nos textos, Cristo intercede, e não acusa.",
+        "a": "Nos textos, Cristo intercede, e não acusa.",
         "c": "Os dois textos afirmam que ele continua intercedendo."
       },
       "hint": "Compare o que Cristo faz por quem é dele.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "por meio dele"
+          "text": "salvar completamente"
         },
         {
           "id": "b",
-          "text": "sempre"
+          "text": "por meio dele"
         },
         {
           "id": "c",
-          "text": "salvar completamente"
+          "text": "sempre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pode salvar completamente",
       "feedbackCorrect": "O texto diz que ele pode salvar completamente os que se aproximam.",
       "feedbackWrong": {
-        "a": "Por meio dele mostra o caminho de acesso, não a extensão da salvação.",
-        "b": "Sempre fala da intercessão contínua, não da extensão da salvação."
+        "b": "Por meio dele mostra o caminho de acesso, não a extensão da salvação.",
+        "c": "Sempre fala da intercessão contínua, não da extensão da salvação."
       },
       "hint": "Procure a expressão que diz até onde vai a salvação.",
       "learningObjective": "Sustentar com o texto a salvação completa.",
@@ -752,24 +752,24 @@
         },
         {
           "id": "b",
-          "text": "É completa e sustentada pela intercessão contínua dele"
+          "text": "Depende de sacrifícios diários repetidos"
         },
         {
           "id": "c",
-          "text": "Depende de sacrifícios diários repetidos"
+          "text": "É completa e sustentada pela intercessão contínua dele"
         },
         {
           "id": "d",
           "text": "Precisa ser completada por outros sacerdotes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pode salvar completamente aqueles que se aproximam de Deus por meio dele",
       "feedbackCorrect": "Ele salva completamente e vive sempre para interceder, sem precisar de substitutos.",
       "feedbackWrong": {
         "a": "Ele vive sempre; sua intercessão não termina com a vida de um sacerdote.",
-        "c": "Ele se ofereceu uma vez por todas, sem repetir sacrifícios.",
+        "b": "Ele se ofereceu uma vez por todas, sem repetir sacrifícios.",
         "d": "O texto diz que ele salva completamente, sem precisar de outros."
       },
       "hint": "Una o alcance da salvação à intercessão que não para.",
@@ -840,23 +840,23 @@
       "options": [
         {
           "id": "a",
-          "text": "juramento"
+          "text": "profeta"
         },
         {
           "id": "b",
-          "text": "profeta"
+          "text": "juramento"
         },
         {
           "id": "c",
           "text": "sacerdote"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a palavra do juramento",
       "feedbackCorrect": "A palavra do juramento, posterior à lei, constitui o Filho perfeito para sempre.",
       "feedbackWrong": {
-        "b": "Profeta não é o termo do texto; a palavra é a do juramento.",
+        "a": "Profeta não é o termo do texto; a palavra é a do juramento.",
         "c": "Sacerdote não aparece aqui; a palavra é a do juramento."
       },
       "hint": "Pense no que veio depois da lei.",
@@ -892,11 +892,11 @@
         },
         {
           "id": "b",
-          "text": "Sacrifícios repetidos a cada ano"
+          "text": "Sacrifício dos antigos sacerdotes"
         },
         {
           "id": "c",
-          "text": "Sacrifício dos antigos sacerdotes"
+          "text": "Sacrifícios repetidos a cada ano"
         }
       ],
       "correctOptionId": "a",
@@ -904,8 +904,8 @@
       "evidenceSpan": "Ele fez isso uma vez por todas",
       "feedbackCorrect": "Os dois textos afirmam que o sacrifício de Cristo foi feito uma só vez.",
       "feedbackWrong": {
-        "b": "Os dois textos mostram que não há repetição anual.",
-        "c": "Os antigos sacerdotes repetiam; os textos falam de Cristo."
+        "b": "Os antigos sacerdotes repetiam; os textos falam de Cristo.",
+        "c": "Os dois textos mostram que não há repetição anual."
       },
       "hint": "Compare quantas vezes a oferta é feita nos dois textos.",
       "learningObjective": "Ligar a oferta única de Cristo em dois trechos de Hebreus.",

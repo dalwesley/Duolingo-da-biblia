@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "céus"
+          "text": "veja"
         },
         {
           "id": "b",
-          "text": "veja"
+          "text": "céus"
         },
         {
           "id": "c",
           "text": "você"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Olhe para os céus e veja",
       "feedbackCorrect": "O primeiro alvo do olhar são os céus.",
       "feedbackWrong": {
-        "b": "\"Veja\" é o que Jó deve fazer, não para onde.",
+        "a": "\"Veja\" é o que Jó deve fazer, não para onde.",
         "c": "\"Você\" é o ouvinte, não o alvo."
       },
       "hint": "Veja o objeto do verbo \"Olhe\".",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A ti mesmo"
-        },
-        {
-          "id": "b",
-          "text": "Somente a Deus"
-        },
-        {
-          "id": "c",
           "text": "Aos anjos"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A ti mesmo"
+        },
+        {
+          "id": "c",
           "text": "Aos reis distantes"
+        },
+        {
+          "id": "d",
+          "text": "Somente a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A tua impiedade apenas prejudica a ti mesmo",
       "feedbackCorrect": "A impiedade prejudica o próprio homem.",
       "feedbackWrong": {
-        "b": "O texto diz \"a ti mesmo\".",
-        "c": "Não há anjos no versículo.",
-        "d": "Não se fala de reis distantes."
+        "a": "Não há anjos no versículo.",
+        "c": "Não se fala de reis distantes.",
+        "d": "O texto diz \"a ti mesmo\"."
       },
       "hint": "Leia a primeira metade do versículo.",
       "learningObjective": "Observar o alcance da impiedade.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "causa"
-        },
-        {
-          "id": "b",
           "text": "nuvem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "altar"
+        },
+        {
+          "id": "c",
+          "text": "causa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a sua causa está diante dele",
       "feedbackCorrect": "A causa de Jó permanece diante de Deus.",
       "feedbackWrong": {
-        "b": "\"Nuvem\" não está neste versículo.",
-        "c": "Não há \"altar\" no versículo."
+        "a": "\"Nuvem\" não está neste versículo.",
+        "b": "Não há \"altar\" no versículo."
       },
       "hint": "Veja o que está diante dele.",
       "learningObjective": "Lembrar o que permanece diante de Deus.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Vitória militar imediata"
+          "text": "Lista de reis de Edom"
         },
         {
           "id": "c",
-          "text": "Lista de reis de Edom"
+          "text": "Vitória militar imediata"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Olhe para os céus e veja",
       "feedbackCorrect": "Olhar para cima coloca o homem no tamanho certo.",
       "feedbackWrong": {
-        "b": "Não há vitória militar.",
-        "c": "Não há lista de reis."
+        "b": "Não há lista de reis.",
+        "c": "Não há vitória militar."
       },
       "hint": "Pense no que o olhar para cima faz.",
       "learningObjective": "Ligar o convite ao contexto.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "35:10 diz que ninguém pergunta: Onde está Deus."
       },
-      "hint": "Veja o que vem depois de \"Porém\".",
+      "hint": "Note quem de fato faz a pergunta no contraste.",
       "learningObjective": "Compreender o contraste do clamor.",
       "evidence": [
         "Jó 35:10"
@@ -477,7 +477,7 @@
         "b": "\"Deus\" é quem falta na pergunta.",
         "c": "\"Noite\" fecha a frase sobre hinos."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note o contraste que abre a frase do clamor.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Jó 35:10"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra que bem e mal humanos não tornam Deus refém"
-        },
-        {
-          "id": "b",
-          "text": "Afirma que o pecado enfraquece Deus"
-        },
-        {
-          "id": "c",
           "text": "Diz que a justiça humana enriquece Deus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Nega qualquer valor à contemplação"
+        },
+        {
+          "id": "c",
+          "text": "Afirma que o pecado enfraquece Deus"
+        },
+        {
+          "id": "d",
+          "text": "Mostra que bem e mal humanos não tornam Deus refém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Se pecares, que mal causarás a Ele?",
       "feedbackCorrect": "As perguntas de 35:6–7 explicam a altura vista em 35:5.",
       "feedbackWrong": {
-        "b": "35:6 pergunta que mal o pecado causaria a Ele.",
-        "c": "35:7 pergunta o que o justo pode dar.",
-        "d": "O olhar aos céus abre o argumento."
+        "a": "35:7 pergunta o que o justo pode dar.",
+        "b": "O olhar aos céus abre o argumento.",
+        "c": "35:6 pergunta que mal o pecado causaria a Ele."
       },
       "hint": "Leia as perguntas sobre pecar e ser justo.",
       "learningObjective": "Relacionar altura e independência de Deus.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo olhar; a espera fecha."
       },
-      "hint": "Pense: olhar → independência → espera.",
+      "hint": "Siga quem chama a atenção e a postura que esse chamado exige.",
       "learningObjective": "Compreender a estrutura do trecho.",
       "evidence": [
         "Jó 35:5–14"
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ti"
+          "text": "nuvens"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "nuvens"
+          "text": "ti"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "prejudica a ti mesmo",
       "feedbackCorrect": "A palavra aponta para o próprio homem.",
       "feedbackWrong": {
-        "b": "\"Céus\" está em 35:5.",
-        "c": "\"Nuvens\" está em 35:5."
+        "a": "\"Nuvens\" está em 35:5.",
+        "b": "\"Céus\" está em 35:5."
       },
       "hint": "Veja o pronome depois de \"prejudica\".",
       "learningObjective": "Lembrar o alvo da impiedade.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Olhar aos montes e ao Senhor"
-        },
-        {
-          "id": "b",
           "text": "Lista de sacrifícios"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Conquista de cidades"
+        },
+        {
+          "id": "c",
+          "text": "Olhar aos montes e ao Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Olhe para os céus e veja",
       "feedbackCorrect": "Nos dois textos, o olhar para cima leva a Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de sacrifícios.",
-        "c": "Não se fala de conquista."
+        "a": "Não há lista de sacrifícios.",
+        "b": "Não se fala de conquista."
       },
       "hint": "Compare o movimento do olhar.",
       "learningObjective": "Relacionar o convite ao Salmo.",
@@ -712,26 +712,26 @@
       "options": [
         {
           "id": "a",
-          "text": "espere nele"
+          "text": "não o vê"
         },
         {
           "id": "b",
-          "text": "não o vê"
+          "text": "espere nele"
         },
         {
           "id": "c",
           "text": "gritos vazios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por isso, espere nele",
       "feedbackCorrect": "A ordem final é esperar nele.",
       "feedbackWrong": {
-        "b": "Isso descreve a queixa, não a ordem.",
+        "a": "Isso descreve a queixa, não a ordem.",
         "c": "Isso está em 35:13."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no que se pede quando a causa já está posta.",
       "learningObjective": "Sustentar a leitura da espera.",
       "evidence": [
         "Jó 35:14"
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus não é refém do nosso bem ou mal, e ainda ouve o aflito"
+          "text": "Olhar para os céus prova que Deus está ausente"
         },
         {
           "id": "b",
-          "text": "Deus depende da nossa justiça para existir"
-        },
-        {
-          "id": "c",
           "text": "O clamor do oprimido nunca chega diante de Deus"
         },
         {
+          "id": "c",
+          "text": "Deus depende da nossa justiça para existir"
+        },
+        {
           "id": "d",
-          "text": "Olhar para os céus prova que Deus está ausente"
+          "text": "Deus não é refém do nosso bem ou mal, e ainda ouve o aflito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a sua causa está diante dele",
       "feedbackCorrect": "Altura de Deus e causa diante dele sustentam a leitura.",
       "feedbackWrong": {
-        "b": "35:7 nega que demos algo a Ele.",
-        "c": "35:14 diz que a causa está diante dele.",
-        "d": "O olhar é convite, não ausência."
+        "a": "O olhar é convite, não ausência.",
+        "b": "35:14 diz que a causa está diante dele.",
+        "c": "35:7 nega que demos algo a Ele."
       },
       "hint": "Una 35:5 e 35:14.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pelo olhar; a espera quieta fecha."
       },
-      "hint": "Siga: olhar → montes → espera.",
+      "hint": "Siga o mesmo gesto de atenção em vozes de épocas distintas.",
       "learningObjective": "Ver o fio do olhar e da espera.",
       "evidence": [
         "Jó 35:5",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus não é servido por mãos"
+          "text": "Lista de filósofos"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Lista de filósofos"
+          "text": "Deus não é servido por mãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o que pode lhe dar?",
       "feedbackCorrect": "Nos dois textos, Deus não precisa do que o homem oferece.",
       "feedbackWrong": {
-        "b": "Não se fala de altar aqui.",
-        "c": "Não há lista de filósofos."
+        "a": "Não há lista de filósofos.",
+        "b": "Não se fala de altar aqui."
       },
       "hint": "Compare o que o homem pode dar a Deus.",
       "learningObjective": "Ligar Eliú a Atos.",

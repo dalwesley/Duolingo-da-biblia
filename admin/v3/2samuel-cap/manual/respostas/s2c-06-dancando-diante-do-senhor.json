@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 6:12–19",
     "passages": [
       {
-        "ref": "2 Samuel 6:12–19"
+        "ref": "2 Samuel 6:12–19",
+        "text": "Então, avisaram a Davi, dizendo: O SENHOR abençoou a casa de Obede-Edom e tudo quanto lhe pertence por amor da arca de Deus; então, Davi foi e fez subir a arca de Deus da casa de Obede-Edom para a Cidade de Davi, com alegria. E aconteceu que, quando os que transportavam a arca do Senhor tinham dado seis passos, ele sacrificou bois e carneiros cevados. E Davi dançava com todas as suas forças diante do Senhor; e estava cingido de um éfode de linho. Assim, Davi e todo o Israel subiram a arca do Senhor com júbilo, acompanhados pelo som das trombetas. E aconteceu que, ao entrar a arca do Senhor na cidade de Davi, Mical, filha de Saul, estava olhando pela janela e, vendo o rei Davi dançando e saltando diante do Senhor, o desprezou em seu coração. E, ao levar a arca do Senhor, colocaram-na em seu local, na tenda que Davi havia preparado; e Davi ofereceu holocaustos e ofertas pacíficas diante do Senhor. E, ao concluir Davi a oferta dos holocaustos e das ofertas pacíficas, abençoou o povo em nome do SENHOR dos Exércitos. E repartiu ao povo, a toda a multidão de Israel, tanto homens como mulheres, a cada um um bolo de pão, um bom pedaço de carne e passas; e então todo o povo se retirou para suas casas."
       }
     ],
     "context": "A arca sobe de Obede-Edom para a Cidade de Davi. Davi dança; Mical despreza; o culto e a bênção seguem.",
@@ -102,15 +103,18 @@
     "crossRefs": [
       {
         "ref": "Salmos 150:4",
-        "bridge": "Louvor com dança"
+        "bridge": "Louvor com dança",
+        "text": "Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas."
       },
       {
         "ref": "1 Crônicas 15:29",
-        "bridge": "Mical vê Davi dançar"
+        "bridge": "Mical vê Davi dançar",
+        "text": "E aconteceu que, quando a arca da Aliança do Senhor entrou na Cidade de Davi, Mical filha de Saul, estava olhando pela janela e, ao ver o rei Davi dançando e se alegrando, o desprezou em seu coração."
       },
       {
         "ref": "Êxodo 15:20",
-        "bridge": "Dança depois da salvação"
+        "bridge": "Dança depois da salvação",
+        "text": "Então Miriã, a profetisa, irmã de Arão, tomou um tamborim e, com isso em mãos, todas as mulheres saíram atrás dela com tamborins e danças."
       }
     ],
     "misreadings": [
@@ -156,25 +160,25 @@
       "options": [
         {
           "id": "a",
-          "text": "dançava"
+          "text": "Davi"
         },
         {
           "id": "b",
-          "text": "Davi"
+          "text": "dançava"
         },
         {
           "id": "c",
           "text": "forças"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Davi",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "evidenceSpan": "forças",
+      "feedbackCorrect": "Isso: \"forças\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Davi\" está no versículo, mas não responde à pergunta.",
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja quanto de si Davi põe na dança.",
       "learningObjective": "Identificar forças.",
       "evidence": [
         "2 Samuel 6:14"
@@ -290,7 +294,8 @@
       "question": "O que 2 Samuel 6:12 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 6:12",
       "passageA": {
-        "ref": "2 Samuel 6:12"
+        "ref": "2 Samuel 6:12",
+        "text": "Então, avisaram a Davi, dizendo: O SENHOR abençoou a casa de Obede-Edom e tudo quanto lhe pertence por amor da arca de Deus; então, Davi foi e fez subir a arca de Deus da casa de Obede-Edom para a Cidade de Davi, com alegria."
       },
       "passageB": {
         "ref": "Contexto",
@@ -303,21 +308,21 @@
         },
         {
           "id": "b",
-          "text": "Abandono da arca"
+          "text": "Silêncio em Obede-Edom"
         },
         {
           "id": "c",
-          "text": "Silêncio em Obede-Edom"
+          "text": "Abandono da arca"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "com alegria",
       "feedbackCorrect": "Há alegria.",
       "feedbackWrong": {
-        "b": "Há subida.",
-        "c": "Há bênção prévia."
+        "b": "Há bênção prévia.",
+        "c": "Há subida."
       },
-      "hint": "Como sobe?",
+      "hint": "Veja o ânimo com que a arca sobe.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 6:12"
@@ -352,21 +357,21 @@
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "arca"
         },
         {
           "id": "c",
-          "text": "arca"
+          "text": "Assim"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Israel",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "evidenceSpan": "Assim",
+      "feedbackCorrect": "Isso: \"Assim\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que fecha o episódio e abre a subida.",
       "learningObjective": "Tocar o Assim.",
       "evidence": [
         "2 Samuel 6:15"
@@ -375,36 +380,36 @@
     {
       "difficulty": "caminhada",
       "type": "choice",
-      "question": "Que relação 2 Samuel 6:14–16 destaca?",
-      "verseRef": "2 Samuel 6:14–16",
+      "question": "Em 2 Samuel 6:16, como Mical reage ao ver Davi dançar?",
+      "verseRef": "2 Samuel 6:16",
       "options": [
         {
           "id": "a",
-          "text": "Alegria de Davi contrastada com o desprezo de Mical"
+          "text": "Despreza Davi no coração"
         },
         {
           "id": "b",
-          "text": "Mical lidera a dança"
+          "text": "Desce para dançar com ele"
         },
         {
           "id": "c",
-          "text": "Davi abandona a arca"
+          "text": "Chora de alegria pela arca"
         },
         {
           "id": "d",
-          "text": "O povo despreza o rei"
+          "text": "Chama o povo para ver o rei"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o desprezou em seu coração",
-      "feedbackCorrect": "Contraste do olhar.",
+      "feedbackCorrect": "Davi dança com todas as forças; Mical, da janela, o despreza por dentro.",
       "feedbackWrong": {
-        "b": "Davi dança.",
-        "c": "A arca sobe.",
-        "d": "Mical despreza."
+        "b": "Mical fica na janela, não entra na festa.",
+        "c": "O texto não fala de alegria em Mical.",
+        "d": "Mical só olha; ninguém é chamado."
       },
-      "hint": "Compare dança e olhar.",
-      "learningObjective": "Compreender o contraste.",
+      "hint": "Olhe o que acontece dentro dela, não fora.",
+      "learningObjective": "Ver o contraste entre a alegria de Davi e o desprezo de Mical.",
       "evidence": [
         "2 Samuel 6:14–16"
       ]
@@ -483,30 +488,32 @@
       "question": "O que liga 2 Samuel 6:14 a Salmos 150:4?",
       "verseRef": "2 Samuel 6:14",
       "passageA": {
-        "ref": "2 Samuel 6:14"
+        "ref": "2 Samuel 6:14",
+        "text": "E Davi dançava com todas as suas forças diante do Senhor; e estava cingido de um éfode de linho."
       },
       "passageB": {
-        "ref": "Salmos 150:4"
+        "ref": "Salmos 150:4",
+        "text": "Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Louvor com dança"
+          "text": "Silêncio no culto"
         },
         {
           "id": "b",
-          "text": "Silêncio no culto"
+          "text": "Louvor com dança"
         },
         {
           "id": "c",
           "text": "Desprezo como regra"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "Davi dançava com todas as suas forças",
       "feedbackCorrect": "Dança no louvor.",
       "feedbackWrong": {
-        "b": "Há dança.",
+        "a": "Há dança.",
         "c": "Há força."
       },
       "hint": "Compare a dança.",
@@ -545,7 +552,7 @@
         },
         {
           "id": "b",
-          "text": "aconteceu"
+          "text": "janela"
         },
         {
           "id": "c",
@@ -553,13 +560,13 @@
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "aconteceu",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "janela",
+      "feedbackCorrect": "Isso: \"janela\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja de que lugar da casa Mical vê.",
       "learningObjective": "Tocar janela.",
       "evidence": [
         "2 Samuel 6:16"
@@ -573,7 +580,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O culto ao Senhor segue apesar do olhar que despreza"
+          "text": "O culto segue apesar de quem despreza"
         },
         {
           "id": "b",
@@ -631,7 +638,7 @@
       "feedbackWrong": {
         "default": "Comece pela dança."
       },
-      "hint": "O que fecha o culto?",
+      "hint": "Note o que a alegria do rei provoca em quem observa.",
       "learningObjective": "Encadear o culto.",
       "evidence": [
         "2 Samuel 6:14"
@@ -663,7 +670,7 @@
         "b": "Não é janela.",
         "c": "Não é porta."
       },
-      "hint": "Onde colocam a arca?",
+      "hint": "Veja o abrigo onde a arca é colocada.",
       "learningObjective": "Lembrar tenda.",
       "evidence": [
         "2 Samuel 6:17"
@@ -675,15 +682,17 @@
       "question": "O que liga 2 Samuel 6:16 a 1 Crônicas 15:29?",
       "verseRef": "2 Samuel 6:16",
       "passageA": {
-        "ref": "2 Samuel 6:16"
+        "ref": "2 Samuel 6:16",
+        "text": "E aconteceu que, ao entrar a arca do Senhor na cidade de Davi, Mical, filha de Saul, estava olhando pela janela e, vendo o rei Davi dançando e saltando diante do Senhor, o desprezou em seu coração."
       },
       "passageB": {
-        "ref": "1 Crônicas 15:29"
+        "ref": "1 Crônicas 15:29",
+        "text": "E aconteceu que, quando a arca da Aliança do Senhor entrou na Cidade de Davi, Mical filha de Saul, estava olhando pela janela e, ao ver o rei Davi dançando e se alegrando, o desprezou em seu coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "Mical vê Davi dançar"
+          "text": "Mical abençoa o povo"
         },
         {
           "id": "b",
@@ -691,15 +700,15 @@
         },
         {
           "id": "c",
-          "text": "Mical abençoa o povo"
+          "text": "Mical vê Davi dançar"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "vendo o rei Davi dançando e saltando",
       "feedbackCorrect": "O olhar de Mical.",
       "feedbackWrong": {
-        "b": "Ela despreza.",
-        "c": "Davi abençoa."
+        "a": "Davi abençoa.",
+        "b": "Ela despreza."
       },
       "hint": "Compare o olhar.",
       "learningObjective": "Ligar ao paralelo.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma que Deus jurou por si mesmo."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Não havia ninguém maior para o juramento.",
       "learningObjective": "Observar por quem Deus jurou.",
       "evidence": [
         "Hebreus 6:13"
@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "a promessa"
+          "text": "Abraão"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "Abraão"
+          "text": "a promessa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "obteve Abraão a promessa",
       "feedbackCorrect": "Depois de esperar com paciência, Abraão obteve a promessa.",
       "feedbackWrong": {
-        "b": "A paciência é como ele esperou, não o que obteve.",
-        "c": "Abraão é quem obteve, não o que foi obtido."
+        "a": "Abraão é quem obteve, não o que foi obtido.",
+        "b": "A paciência é como ele esperou, não o que obteve."
       },
       "hint": "Veja o objeto do verbo obteve.",
       "learningObjective": "Identificar o que Abraão obteve.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Bênção e multiplicação"
+          "text": "Riqueza e fama"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Riqueza e fama"
+          "text": "Bênção e multiplicação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "te abençoarei e te multiplicarei",
       "feedbackCorrect": "Deus promete abençoar e multiplicar Abraão.",
       "feedbackWrong": {
+        "a": "O texto não fala de riqueza ou fama.",
         "b": "Vitória sobre inimigos não aparece neste versículo.",
-        "c": "O versículo fala de bênção e multiplicação, não de reino imediato.",
-        "d": "O texto não fala de riqueza ou fama."
+        "c": "O versículo fala de bênção e multiplicação, não de reino imediato."
       },
       "hint": "Leia as duas promessas do versículo.",
       "learningObjective": "Observar o conteúdo da promessa a Abraão.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Deus muda de propósito"
+          "text": "Deus promete sem garantia"
         },
         {
           "id": "c",
-          "text": "Deus promete sem garantia"
+          "text": "Deus muda de propósito"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "garantiu isso com um juramento",
       "feedbackCorrect": "Deus garantiu a promessa com um juramento aos herdeiros.",
       "feedbackWrong": {
-        "b": "O texto fala da imutabilidade do propósito de Deus.",
-        "c": "O texto diz que ele garantiu com um juramento."
+        "b": "O texto diz que ele garantiu com um juramento.",
+        "c": "O texto fala da imutabilidade do propósito de Deus."
       },
       "hint": "Veja com o que Deus garantiu a promessa.",
       "learningObjective": "Ligar o versículo à firmeza da promessa.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que"
+          "text": "refúgio"
         },
         {
           "id": "b",
-          "text": "refúgio"
+          "text": "Para que"
         },
         {
           "id": "c",
           "text": "imutáveis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que, mediante duas coisas imutáveis",
       "feedbackCorrect": "Para que abre o propósito: dar forte alento aos que correm para o refúgio.",
       "feedbackWrong": {
-        "b": "Refúgio diz aonde corremos, não introduz o propósito.",
+        "a": "Refúgio diz aonde corremos, não introduz o propósito.",
         "c": "Imutáveis descreve as duas coisas, não introduz o propósito."
       },
       "hint": "É a expressão que abre o versículo.",
@@ -498,15 +498,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O juramento mostra que Deus pode mudar de ideia"
-        },
-        {
-          "id": "b",
           "text": "Jurar é um costume que Deus adotou para ser aceito"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus jurou porque alguém maior o obrigou"
+        },
+        {
+          "id": "c",
+          "text": "O juramento mostra que Deus pode mudar de ideia"
         },
         {
           "id": "d",
@@ -518,9 +518,9 @@
       "evidenceSpan": "ao querer mostrar de forma mais clara a imutabilidade de seu propósito",
       "feedbackCorrect": "O juramento serve para mostrar com mais clareza que o propósito de Deus não muda.",
       "feedbackWrong": {
-        "a": "O juramento garante a imutabilidade do propósito, não uma mudança.",
-        "b": "O texto liga o juramento à firmeza do propósito aos herdeiros.",
-        "c": "Não havia ninguém maior que Deus; os homens juram por alguém superior."
+        "a": "O texto liga o juramento à firmeza do propósito aos herdeiros.",
+        "b": "Não havia ninguém maior que Deus; os homens juram por alguém superior.",
+        "c": "O juramento garante a imutabilidade do propósito, não uma mudança."
       },
       "hint": "Procure por que Deus quis garantir com um juramento.",
       "learningObjective": "Compreender a razão do juramento de Deus.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "paciência"
-        },
-        {
-          "id": "b",
           "text": "ansiedade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tristeza"
+        },
+        {
+          "id": "c",
+          "text": "paciência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "após esperar com paciência",
       "feedbackCorrect": "Abraão esperou com paciência e só depois obteve a promessa.",
       "feedbackWrong": {
-        "b": "Ansiedade não é a palavra do texto; ele esperou com paciência.",
-        "c": "Tristeza não aparece; a espera foi com paciência."
+        "a": "Ansiedade não é a palavra do texto; ele esperou com paciência.",
+        "b": "Tristeza não aparece; a espera foi com paciência."
       },
       "hint": "Pense na atitude de quem espera sem pressa.",
       "learningObjective": "Lembrar a atitude de Abraão na espera.",
@@ -636,23 +636,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Abraão jura por Deus"
+          "text": "Deus jura por si mesmo"
         },
         {
           "id": "b",
-          "text": "Deus jura por si mesmo"
+          "text": "Abraão jura por Deus"
         },
         {
           "id": "c",
           "text": "Anjos juram a Abraão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "jurou por si mesmo",
       "feedbackCorrect": "Hebreus lembra o juramento de Deus a Abraão em Gênesis.",
       "feedbackWrong": {
-        "a": "Quem jura nos textos é Deus, não Abraão.",
+        "b": "Quem jura nos textos é Deus, não Abraão.",
         "c": "Nenhum dos textos fala de anjos jurando."
       },
       "hint": "Compare quem jura nos dois textos.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "impossível"
+          "text": "refúgio"
         },
         {
           "id": "b",
-          "text": "alento"
+          "text": "impossível"
         },
         {
           "id": "c",
-          "text": "refúgio"
+          "text": "alento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é impossível que Deus minta",
       "feedbackCorrect": "O texto diz que é impossível que Deus minta; por isso a promessa é firme.",
       "feedbackWrong": {
-        "b": "Alento é o que recebemos, não o que sustenta a promessa.",
-        "c": "Refúgio é aonde corremos, não o que garante a promessa."
+        "a": "Refúgio é aonde corremos, não o que garante a promessa.",
+        "c": "Alento é o que recebemos, não o que sustenta a promessa."
       },
       "hint": "Procure o que o texto diz sobre Deus e a mentira.",
       "learningObjective": "Sustentar com o texto a firmeza da promessa.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "É um desejo vago sobre o futuro"
-        },
-        {
-          "id": "b",
-          "text": "Depende da força de quem a segura"
-        },
-        {
-          "id": "c",
           "text": "Está fixada onde Jesus já entrou por nós"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "É um desejo vago sobre o futuro"
+        },
+        {
+          "id": "c",
           "text": "Fica na terra, longe do santuário"
+        },
+        {
+          "id": "d",
+          "text": "Depende da força de quem a segura"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Onde Jesus, nosso precursor, entrou por nós",
       "feedbackCorrect": "A esperança é firme porque está presa onde Jesus, nosso precursor, já entrou.",
       "feedbackWrong": {
-        "a": "O texto a chama âncora segura e firme, não desejo vago.",
-        "b": "A âncora é segura e firme por causa de Jesus, não da nossa força.",
-        "d": "Ela penetra além do véu, onde Jesus entrou."
+        "b": "O texto a chama âncora segura e firme, não desejo vago.",
+        "c": "Ela penetra além do véu, onde Jesus entrou.",
+        "d": "A âncora é segura e firme por causa de Jesus, não da nossa força."
       },
       "hint": "Ligue a esperança ao lugar onde Jesus entrou.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus muda o que prometeu"
-        },
-        {
-          "id": "b",
           "text": "Deus não mente nem muda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus mente se o povo falha"
+        },
+        {
+          "id": "c",
+          "text": "Deus muda o que prometeu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "é impossível que Deus minta",
       "feedbackCorrect": "Nos dois textos, Deus não mente e a sua palavra se cumpre.",
       "feedbackWrong": {
-        "a": "Os dois textos afirmam que a palavra de Deus não muda.",
-        "c": "Nenhum dos textos diz que Deus mente por falha do povo."
+        "b": "Nenhum dos textos diz que Deus mente por falha do povo.",
+        "c": "Os dois textos afirmam que a palavra de Deus não muda."
       },
       "hint": "Compare o que os dois dizem sobre a palavra de Deus.",
       "learningObjective": "Ligar a fidelidade de Deus em Hebreus e em Números.",

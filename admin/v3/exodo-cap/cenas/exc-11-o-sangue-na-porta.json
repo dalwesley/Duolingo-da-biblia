@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "Releia Êxodo 12:23: Ele passa e impede o Destruidor."
       },
-      "hint": "O que o Senhor faz ao ver o sangue?",
+      "hint": "Observe a porta marcada e o que ela impede.",
       "learningObjective": "Observar a proteção pelo sangue.",
       "evidence": [
         "Êxodo 12:23"
@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "hissopo"
         },
         {
           "id": "b",
-          "text": "manhã"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "hissopo"
+          "text": "manhã"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ramo de hissopo",
       "feedbackCorrect": "Um ramo de hissopo molha-se no sangue.",
       "feedbackWrong": {
-        "a": "Casa é o lugar; o instrumento é hissopo.",
-        "b": "Manhã é o limite de sair."
+        "b": "Casa é o lugar; o instrumento é hissopo.",
+        "c": "Manhã é o limite de sair."
       },
       "hint": "O ramo nomeado no versículo.",
       "learningObjective": "Identificar o instrumento do sinal.",
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os carros de Faraó"
+          "text": "Um bezerro de ouro"
         },
         {
           "id": "b",
@@ -244,21 +244,21 @@
         },
         {
           "id": "c",
-          "text": "A Páscoa"
+          "text": "Os carros de Faraó"
         },
         {
           "id": "d",
-          "text": "Um bezerro de ouro"
+          "text": "A Páscoa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "imolem a Páscoa",
       "feedbackCorrect": "Tomem cordeiros e imolem a Páscoa.",
       "feedbackWrong": {
-        "a": "Não.",
+        "a": "Não há bezerro aqui.",
         "b": "Não.",
-        "d": "Não há bezerro aqui."
+        "c": "Não."
       },
       "hint": "Fim da ordem de Moisés.",
       "learningObjective": "Observar a ordem da Páscoa.",
@@ -317,35 +317,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Êxodo 12:22, o que marca a verga e as ombreiras?",
-      "prompt": "Em Êxodo 12:22, o que marca a verga e as ombreiras?",
-      "cue": "Em Êxodo 12:22, o que marca a verga e as ombreiras?",
+      "question": "Em Êxodo 12:22, o que se toma para molhar na bacia?",
+      "prompt": "Em Êxodo 12:22, o que se toma para molhar na bacia?",
+      "cue": "Em Êxodo 12:22, o que se toma para molhar na bacia?",
       "verseRef": "Êxodo 12:22",
       "passageText": "Então, tome um ramo de hissopo, molhe-o no sangue que está na bacia e marque a verga da porta e suas ombreiras com o sangue que está na bacia; nenhum de vocês saia da porta de sua casa até pela manhã.",
-      "template": "Então, tome um ramo de hissopo, molhe-o no ___ que está na bacia e marque a verga da porta e suas ombreiras com o sangue que está na bacia; nenhum de vocês saia da porta de sua casa até pela manhã.",
+      "template": "Então, tome um ___ de hissopo, molhe-o no sangue que está na bacia e marque a verga da porta e suas ombreiras com o sangue que está na bacia; nenhum de vocês saia da porta de sua casa até pela manhã.",
       "options": [
         {
           "id": "a",
-          "text": "vinho"
+          "text": "cesto"
         },
         {
           "id": "b",
-          "text": "sangue"
+          "text": "cálice"
         },
         {
           "id": "c",
-          "text": "óleo"
+          "text": "ramo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "marque a verga da porta e suas ombreiras com o sangue",
-      "feedbackCorrect": "O sangue da bacia marca a porta.",
+      "feedbackCorrect": "O que se toma é um ramo de hissopo.",
       "feedbackWrong": {
-        "a": "Não é vinho.",
-        "c": "Não é óleo."
+        "a": "Não é um cesto: é algo que se molha no sangue.",
+        "b": "Não é um cálice: é algo de hissopo."
       },
-      "hint": "O que está na bacia?",
+      "hint": "Note o que se toma junto do hissopo.",
       "learningObjective": "Lembrar o sinal na porta.",
       "evidence": [
         "Êxodo 12:22"
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Todos saem à noite"
+          "text": "Sangue protege a casa"
         },
         {
           "id": "b",
-          "text": "Sangue protege a casa"
+          "text": "Todos saem à noite"
         },
         {
           "id": "c",
           "text": "Sangue é só símbolo vazio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não permitirá que o Destruidor entre",
       "feedbackCorrect": "Ao ver o sangue, o Senhor protege a casa.",
       "feedbackWrong": {
-        "a": "Ninguém deve sair até de manhã.",
+        "b": "Ninguém deve sair até de manhã.",
         "c": "O sinal tem efeito concreto."
       },
       "hint": "O que o sangue impede?",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "Releia: não permitirá que o Destruidor entre."
       },
-      "hint": "O que Ele não permite?",
+      "hint": "Note o limite posto ao que feriria as casas.",
       "learningObjective": "Compreender o contraste juízo–proteção.",
       "evidence": [
         "Êxodo 12:23"
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "casas"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "egípcios"
+          "text": "casas"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "egípcios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porém, quando vir o sangue",
       "feedbackCorrect": "\"Porém\" vira a cena do juízo à proteção.",
       "feedbackWrong": {
-        "a": "Casas são protegidas; o marcador é porém.",
-        "b": "Egípcios são o alvo do juízo."
+        "b": "Casas são protegidas; o marcador é porém.",
+        "c": "Egípcios são o alvo do juízo."
       },
       "hint": "Palavra curta após ferir.",
       "learningObjective": "Reconhecer o marcador.",
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Esqueceu Israel no Egito"
+          "text": "Pediu ouro em troca"
         },
         {
           "id": "b",
@@ -497,11 +497,11 @@
         },
         {
           "id": "c",
-          "text": "Passou por cima das casas e livrou as nossas casas"
+          "text": "Passou e livrou as casas"
         },
         {
           "id": "d",
-          "text": "Pediu ouro em troca"
+          "text": "Esqueceu Israel no Egito"
         }
       ],
       "correctOptionId": "c",
@@ -509,9 +509,9 @@
       "evidenceSpan": "passou por cima das casas dos filhos de Israel",
       "feedbackCorrect": "A Páscoa lembra o passar por cima e o livramento.",
       "feedbackWrong": {
-        "a": "Ele livrou as casas.",
+        "a": "Não é troca de ouro aqui.",
         "b": "Ele protegeu as marcadas.",
-        "d": "Não é troca de ouro aqui."
+        "d": "Ele livrou as casas."
       },
       "hint": "A resposta aos filhos.",
       "learningObjective": "Relacionar rito e livramento.",
@@ -580,7 +580,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cordeiro"
+          "text": "Cordeiro"
         },
         {
           "id": "b",
@@ -588,7 +588,7 @@
         },
         {
           "id": "c",
-          "text": "ancião"
+          "text": "Ancião"
         }
       ],
       "correctOptionId": "b",
@@ -597,7 +597,7 @@
       "feedbackCorrect": "O Destruidor é barrado nas casas marcadas.",
       "feedbackWrong": {
         "a": "Cordeiro é o sacrifício.",
-        "c": "Não é ancião."
+        "c": "Não é Ancião."
       },
       "hint": "Quem é impedido de entrar?",
       "learningObjective": "Lembrar o nome da ameaça.",
@@ -632,20 +632,20 @@
         },
         {
           "id": "b",
-          "text": "Queda de Jericó"
+          "text": "Páscoa pela fé"
         },
         {
           "id": "c",
-          "text": "Páscoa pela fé"
+          "text": "Queda de Jericó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quando vir o sangue",
       "feedbackCorrect": "Hebreus lê a Páscoa como ato de fé.",
       "feedbackWrong": {
         "a": "Não é o tema.",
-        "b": "Outra história."
+        "c": "Outra história."
       },
       "hint": "Como Hebreus lembra este rito?",
       "learningObjective": "Relacionar Páscoa e fé.",
@@ -683,7 +683,7 @@
       "feedbackWrong": {
         "false": "O texto une sangue visto e proteção."
       },
-      "hint": "O que o Senhor vê na porta?",
+      "hint": "Repare no sinal visto na verga antes de passar.",
       "learningObjective": "Interpretar o sinal do sangue.",
       "evidence": [
         "Êxodo 12:23"
@@ -744,28 +744,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo ignorou a ordem de Moisés"
-        },
-        {
-          "id": "b",
           "text": "O Destruidor entrou em toda casa"
         },
         {
+          "id": "b",
+          "text": "O sangue na porta protege no juízo"
+        },
+        {
           "id": "c",
-          "text": "Obedecer ao sinal do sangue traz proteção no juízo"
+          "text": "O povo ignorou a ordem de Moisés"
         },
         {
           "id": "d",
           "text": "Bastava intenção sem marcar a porta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não permitirá que o Destruidor entre",
       "feedbackCorrect": "Marca, proteção e obediência andam juntas.",
       "feedbackWrong": {
-        "a": "Eles procederam conforme a ordem.",
-        "b": "Ele não entra nas marcadas.",
+        "a": "Ele não entra nas marcadas.",
+        "c": "Eles procederam conforme a ordem.",
         "d": "A marca é exigida."
       },
       "hint": "Una 12:23 e 12:28.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Êxodo."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "Siga o episódio e as memórias que o prolongam.",
       "learningObjective": "Ver o fio da Páscoa.",
       "evidence": [
         "Êxodo 12:23",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dízimo"
+          "text": "Páscoa"
         },
         {
           "id": "b",
-          "text": "jejum"
+          "text": "Dízimo"
         },
         {
           "id": "c",
-          "text": "Páscoa"
+          "text": "Jejum"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Este é o sacrifício da Páscoa",
       "feedbackCorrect": "O rito se chama sacrifício da Páscoa ao SENHOR.",
       "feedbackWrong": {
-        "a": "Não é dízimo.",
-        "b": "Não é jejum."
+        "b": "Não é Dízimo.",
+        "c": "Não é Jejum."
       },
       "hint": "Nome do sacrifício.",
       "learningObjective": "Lembrar o termo da cena.",
@@ -885,11 +885,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Construção do templo"
+          "text": "Lista de pragas"
         },
         {
           "id": "b",
-          "text": "Lista de pragas"
+          "text": "Construção do templo"
         },
         {
           "id": "c",
@@ -901,8 +901,8 @@
       "evidenceSpan": "quando vir o sangue",
       "feedbackCorrect": "Pedro ecoa o valor do sangue que livra.",
       "feedbackWrong": {
-        "a": "Não é o tema.",
-        "b": "Não é lista."
+        "a": "Não é lista.",
+        "b": "Não é o tema."
       },
       "hint": "O que une os dois textos?",
       "learningObjective": "Ligar sangue no Êxodo e em Pedro.",

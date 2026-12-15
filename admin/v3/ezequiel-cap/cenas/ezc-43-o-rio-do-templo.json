@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma."
       },
-      "hint": "Veja 47:1.",
+      "hint": "Veja de onde as águas saem e para que lado correm.",
       "learningObjective": "Identificar as águas.",
       "evidence": [
         "Ezequiel 47:1"
@@ -200,11 +200,11 @@
         },
         {
           "id": "b",
-          "text": "umbral"
+          "text": "altar"
         },
         {
           "id": "c",
-          "text": "altar"
+          "text": "umbral"
         }
       ],
       "correctOptionId": "a",
@@ -212,8 +212,8 @@
       "evidenceSpan": "saíam águas de debaixo do umbral da casa",
       "feedbackCorrect": "Saíam águas.",
       "feedbackWrong": {
-        "b": "É o lugar.",
-        "c": "É referência de posição."
+        "b": "É referência de posição.",
+        "c": "É o lugar."
       },
       "hint": "Procure o que flui.",
       "learningObjective": "Tocar as águas.",
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um rio que não se podia atravessar"
+          "text": "Rio só de nado"
         },
         {
           "id": "b",
@@ -318,35 +318,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 47:5, era um ___ que eu não podia atravessar.",
-      "prompt": "Em Ezequiel 47:5, era um ___ que eu não podia atravessar.",
-      "cue": "Em Ezequiel 47:5, era um ___ que eu não podia atravessar.",
+      "question": "Em Ezequiel 47:5, águas que se deviam passar a ___.",
+      "prompt": "Em Ezequiel 47:5, águas que se deviam passar a ___.",
+      "cue": "Em Ezequiel 47:5, águas que se deviam passar a ___.",
       "verseRef": "Ezequiel 47:5",
       "passageText": "E mediu mais mil, e era um rio que eu não podia atravessar, pois as águas tinham crescido, águas que se deviam passar a nado; um rio pelo qual não se podia atravessar.",
-      "template": "E mediu mais mil, e era um ___ que eu não podia atravessar, pois as águas tinham crescido, águas que se deviam passar a nado; um rio pelo qual não se podia atravessar.",
+      "template": "E mediu mais mil, e era um rio que eu não podia atravessar, pois as águas tinham crescido, águas que se deviam passar a ___; um rio pelo qual não se podia atravessar.",
       "options": [
         {
           "id": "a",
-          "text": "rio"
+          "text": "nado"
         },
         {
           "id": "b",
-          "text": "muro"
+          "text": "pé"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "cavalo"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "era um rio que eu não podia atravessar",
-      "feedbackCorrect": "A palavra é rio.",
+      "feedbackCorrect": "A palavra é nado.",
       "feedbackWrong": {
-        "b": "Não é muro.",
-        "c": "Não é trono."
+        "b": "Não é \"pé\". O versículo diz \"nado\": era um rio que eu não podia atravessar.",
+        "c": "Não é \"cavalo\". O versículo diz \"nado\": era um rio que eu não podia atravessar."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note como se passa a água que já tinha crescido.",
       "learningObjective": "Lembrar o rio.",
       "evidence": [
         "Ezequiel 47:5"
@@ -375,7 +375,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Tudo viverá"
+          "text": "Gogue cai"
         },
         {
           "id": "b",
@@ -383,16 +383,16 @@
         },
         {
           "id": "c",
-          "text": "Gogue cai"
+          "text": "Tudo viverá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tudo viverá por onde quer que esse ribeiro passe",
       "feedbackCorrect": "A vida resume a cena.",
       "feedbackWrong": {
-        "b": "Porta está em 44.",
-        "c": "Gogue está em 39."
+        "a": "Gogue está em 39.",
+        "b": "Porta está em 44."
       },
       "hint": "Compare a vida.",
       "learningObjective": "Ligar ao contexto.",
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "true": "Há contraste."
       },
-      "hint": "Veja 47:11.",
+      "hint": "Veja o destino dos pântanos e dos lodaçais.",
       "learningObjective": "Ver o contraste.",
       "evidence": [
         "Ezequiel 47:11"
@@ -469,7 +469,7 @@
         "b": "São o que não sara.",
         "c": "É o destino deles."
       },
-      "hint": "Procure o contraste.",
+      "hint": "Note a palavra que abre e separa os pântanos da cura.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 47:11"
@@ -490,29 +490,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Águas do templo tornam-se vida por onde passam"
-        },
-        {
-          "id": "b",
-          "text": "As águas somem no umbral"
-        },
-        {
-          "id": "c",
           "text": "A vida impede o rio"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O santuário seca o mar"
+        },
+        {
+          "id": "c",
+          "text": "As águas somem no umbral"
+        },
+        {
+          "id": "d",
+          "text": "Águas do templo dão vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "saíam águas de debaixo do umbral da casa para o leste",
       "feedbackCorrect": "Origem e efeito se ligam.",
       "feedbackWrong": {
-        "b": "Crescem.",
-        "c": "O rio dá vida.",
-        "d": "O mar fica saudável."
+        "a": "O rio dá vida.",
+        "b": "O mar fica saudável.",
+        "c": "Crescem."
       },
       "hint": "Una origem e vida.",
       "learningObjective": "Relacionar fonte e efeito.",
@@ -582,24 +582,24 @@
       "options": [
         {
           "id": "a",
-          "text": "saudáveis"
-        },
-        {
-          "id": "b",
           "text": "secas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "amargas"
+        },
+        {
+          "id": "c",
+          "text": "saudáveis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suas águas ficam saudáveis",
       "feedbackCorrect": "A palavra é saudáveis.",
       "feedbackWrong": {
-        "b": "Não é secas.",
-        "c": "Não é amargas."
+        "a": "Não é secas.",
+        "b": "Não é amargas."
       },
       "hint": "Veja o resultado.",
       "learningObjective": "Lembrar o efeito.",
@@ -630,23 +630,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Águas vivas de Jerusalém"
+          "text": "Cedro"
         },
         {
           "id": "b",
-          "text": "Cedro"
+          "text": "Águas vivas de Jerusalém"
         },
         {
           "id": "c",
           "text": "Gogue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tudo viverá por onde quer que esse ribeiro passe",
       "feedbackCorrect": "Nos dois, águas saem com vida.",
       "feedbackWrong": {
-        "b": "Cedro está em 31.",
+        "a": "Cedro está em 31.",
         "c": "Gogue está em 38."
       },
       "hint": "Compare as águas.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "santuário"
+          "text": "frutos"
         },
         {
           "id": "b",
-          "text": "folhas"
+          "text": "santuário"
         },
         {
           "id": "c",
-          "text": "frutos"
+          "text": "folhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque as águas saem do santuário",
       "feedbackCorrect": "Saem do santuário.",
       "feedbackWrong": {
-        "b": "São para remédio.",
-        "c": "São alimento."
+        "a": "São alimento.",
+        "c": "São para remédio."
       },
       "hint": "Procure a origem.",
       "learningObjective": "Tocar a origem.",
@@ -745,11 +745,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Águas do santuário crescem e dão vida; pântanos ficam de fora"
+          "text": "As águas diminuem"
         },
         {
           "id": "b",
-          "text": "As águas diminuem"
+          "text": "Pântanos também sararão todos"
         },
         {
           "id": "c",
@@ -757,17 +757,17 @@
         },
         {
           "id": "d",
-          "text": "Pântanos também sararão todos"
+          "text": "Rio dá vida; pântanos não"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "tudo viverá por onde quer que esse ribeiro passe",
       "feedbackCorrect": "Vida do rio e exceção dos pântanos.",
       "feedbackWrong": {
-        "b": "Crescem.",
-        "c": "Tudo viverá.",
-        "d": "Não serão curados."
+        "a": "Crescem.",
+        "b": "Não serão curados.",
+        "c": "Tudo viverá."
       },
       "hint": "Una rio e pântanos.",
       "learningObjective": "Escolher a interpretação.",
@@ -838,23 +838,23 @@
       "options": [
         {
           "id": "a",
-          "text": "remédio"
+          "text": "veneno"
         },
         {
           "id": "b",
-          "text": "veneno"
+          "text": "remédio"
         },
         {
           "id": "c",
           "text": "sal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "suas folhas, de remédio",
       "feedbackCorrect": "A palavra é remédio.",
       "feedbackWrong": {
-        "b": "Não é veneno.",
+        "a": "Não é veneno.",
         "c": "Não é sal."
       },
       "hint": "Veja o uso das folhas.",
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Rio da vida e folhas"
+          "text": "Monte Seir"
         },
         {
           "id": "b",
-          "text": "Porta fechada"
+          "text": "Rio da vida e folhas"
         },
         {
           "id": "c",
-          "text": "Monte Seir"
+          "text": "Porta fechada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "suas folhas não murcharão, nem faltarão os seus frutos",
       "feedbackCorrect": "Nos dois, rio e folhas curam.",
       "feedbackWrong": {
-        "b": "Porta está em 44.",
-        "c": "Seir está em 35."
+        "a": "Seir está em 35.",
+        "c": "Porta está em 44."
       },
       "hint": "Compare rio e folhas.",
       "learningObjective": "Ligar a Apocalipse.",

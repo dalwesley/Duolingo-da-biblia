@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi"
+          "text": "forças"
         },
         {
           "id": "b",
@@ -209,18 +209,18 @@
         },
         {
           "id": "c",
-          "text": "forças"
+          "text": "Davi"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "forças",
       "feedbackCorrect": "Isso: \"forças\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "\"Davi\" está no versículo, mas não responde à pergunta.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "\"Davi\" está no versículo, mas não responde à pergunta."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja quanto de si Davi põe na dança.",
       "learningObjective": "Identificar forças.",
       "evidence": [
         "2 Samuel 6:14"
@@ -398,7 +398,7 @@
         "b": "Há bênção prévia.",
         "c": "Há subida."
       },
-      "hint": "Como sobe?",
+      "hint": "Veja o ânimo com que a arca sobe.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 6:12"
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "subiram"
+          "text": "Assim"
         },
         {
           "id": "b",
@@ -462,18 +462,18 @@
         },
         {
           "id": "c",
-          "text": "Assim"
+          "text": "subiram"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Assim",
       "feedbackCorrect": "Isso: \"Assim\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que fecha o episódio e abre a subida.",
       "learningObjective": "Tocar o Assim.",
       "evidence": [
         "2 Samuel 6:15"
@@ -486,40 +486,40 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Que relação 2 Samuel 6:14–16 destaca?",
-      "prompt": "Que relação 2 Samuel 6:14–16 destaca?",
-      "cue": "Que relação 2 Samuel 6:14–16 destaca?",
+      "question": "Em 2 Samuel 6:16, como Mical reage ao ver Davi dançar?",
+      "prompt": "Em 2 Samuel 6:16, como Mical reage ao ver Davi dançar?",
+      "cue": "Em 2 Samuel 6:16, como Mical reage ao ver Davi dançar?",
       "verseRef": "2 Samuel 6:16",
       "passageText": "E aconteceu que, ao entrar a arca do Senhor na cidade de Davi, Mical, filha de Saul, estava olhando pela janela e, vendo o rei Davi dançando e saltando diante do Senhor, o desprezou em seu coração.",
       "options": [
         {
           "id": "a",
-          "text": "Alegria de Davi contrastada com o desprezo de Mical"
+          "text": "Chama o povo para ver o rei"
         },
         {
           "id": "b",
-          "text": "Mical lidera a dança"
+          "text": "Chora de alegria pela arca"
         },
         {
           "id": "c",
-          "text": "O povo despreza o rei"
+          "text": "Despreza Davi no coração"
         },
         {
           "id": "d",
-          "text": "Davi abandona a arca"
+          "text": "Desce para dançar com ele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o desprezou em seu coração",
-      "feedbackCorrect": "Contraste do olhar.",
+      "feedbackCorrect": "Davi dança com todas as forças; Mical, da janela, o despreza por dentro.",
       "feedbackWrong": {
-        "b": "Davi dança.",
-        "c": "Mical despreza.",
-        "d": "A arca sobe."
+        "a": "Mical só olha; ninguém é chamado.",
+        "b": "O texto não fala de alegria em Mical.",
+        "d": "Mical fica na janela, não entra na festa."
       },
-      "hint": "Compare dança e olhar.",
-      "learningObjective": "Compreender o contraste.",
+      "hint": "Olhe o que acontece dentro dela, não fora.",
+      "learningObjective": "Ver o contraste entre a alegria de Davi e o desprezo de Mical.",
       "evidence": [
         "2 Samuel 6:14–16"
       ]
@@ -709,26 +709,26 @@
       "options": [
         {
           "id": "a",
-          "text": "entrar"
-        },
-        {
-          "id": "b",
           "text": "janela"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "arca"
+        },
+        {
+          "id": "c",
+          "text": "entrar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "janela",
       "feedbackCorrect": "Isso: \"janela\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja de que lugar da casa Mical vê.",
       "learningObjective": "Tocar janela.",
       "evidence": [
         "2 Samuel 6:16"
@@ -749,15 +749,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O culto ao Senhor segue apesar do olhar que despreza"
+          "text": "O culto segue apesar de quem despreza"
         },
         {
           "id": "b",
-          "text": "Mical interrompe a bênção ao povo"
+          "text": "Davi dança para impressionar Mical"
         },
         {
           "id": "c",
-          "text": "Davi dança para impressionar Mical"
+          "text": "Mical interrompe a bênção ao povo"
         },
         {
           "id": "d",
@@ -769,8 +769,8 @@
       "evidenceSpan": "abençoou o povo em nome do SENHOR dos Exércitos",
       "feedbackCorrect": "Culto que não se cala.",
       "feedbackWrong": {
-        "b": "Há bênção.",
-        "c": "Dança é diante do Senhor.",
+        "b": "Dança é diante do Senhor.",
+        "c": "Há bênção.",
         "d": "Há alegria."
       },
       "hint": "Una dança e bênção.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela dança."
       },
-      "hint": "O que fecha o culto?",
+      "hint": "Note o que a alegria do rei provoca em quem observa.",
       "learningObjective": "Encadear o culto.",
       "evidence": [
         "2 Samuel 6:14"
@@ -858,7 +858,7 @@
         "b": "Não é porta.",
         "c": "Não é janela."
       },
-      "hint": "Onde colocam a arca?",
+      "hint": "Veja o abrigo onde a arca é colocada.",
       "learningObjective": "Lembrar tenda.",
       "evidence": [
         "2 Samuel 6:17"

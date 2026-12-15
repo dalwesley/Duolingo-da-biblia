@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vitupério"
+          "text": "Saiamos"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "Saiamos"
+          "text": "vitupério"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levando o seu vitupério",
       "feedbackCorrect": "Ao sair, levamos o seu vitupério.",
       "feedbackWrong": {
-        "b": "Arraial é de onde se sai, não o que se leva.",
-        "c": "Saiamos é o convite, não o que se leva."
+        "a": "Saiamos é o convite, não o que se leva.",
+        "b": "Arraial é de onde se sai, não o que se leva."
       },
       "hint": "Veja o substantivo no fim do versículo.",
       "learningObjective": "Identificar o que se leva ao sair.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem confessar o nome"
-        },
-        {
-          "id": "b",
           "text": "Sacrifício de louvor"
         },
         {
+          "id": "b",
+          "text": "Sacrifício de animais no templo"
+        },
+        {
           "id": "c",
-          "text": "Louvor sem passar por Jesus"
+          "text": "Silêncio sem confessar o nome"
         },
         {
           "id": "d",
-          "text": "Sacrifício de animais no templo"
+          "text": "Louvor sem passar por Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ofereçamos a Deus, sempre, sacrifício de louvor",
       "feedbackCorrect": "Por meio de Jesus, ofereçamos sempre sacrifício de louvor.",
       "feedbackWrong": {
-        "a": "É o fruto dos lábios que confessam.",
-        "c": "É por meio de Jesus.",
-        "d": "O texto fala de louvor dos lábios, não de animais."
+        "b": "O texto fala de louvor dos lábios, não de animais.",
+        "c": "É o fruto dos lábios que confessam.",
+        "d": "É por meio de Jesus."
       },
       "hint": "Leia o objeto depois de ofereçamos.",
       "learningObjective": "Observar o sacrifício contínuo.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "porta"
         },
         {
           "id": "b",
-          "text": "porta"
+          "text": "templo"
         },
         {
           "id": "c",
           "text": "trono"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "padeceu fora da porta",
       "feedbackCorrect": "Ele padeceu fora da porta.",
       "feedbackWrong": {
-        "a": "Templo não aparece neste versículo.",
+        "b": "Templo não aparece neste versículo.",
         "c": "Trono não é o lugar do padecimento aqui."
       },
       "hint": "É a palavra final do versículo.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficar seguro dentro do arraial"
+          "text": "Evitar qualquer vitupério"
         },
         {
           "id": "b",
@@ -387,7 +387,7 @@
         },
         {
           "id": "c",
-          "text": "Evitar qualquer vitupério"
+          "text": "Ficar seguro dentro do arraial"
         }
       ],
       "correctOptionId": "b",
@@ -395,8 +395,8 @@
       "evidenceSpan": "Saiamos, portanto, a Ele, fora do arraial",
       "feedbackCorrect": "Sair a Ele fora do arraial ecoa o padecer fora da porta.",
       "feedbackWrong": {
-        "a": "O texto manda sair, não ficar.",
-        "c": "Levar o vitupério faz parte do sair."
+        "a": "Levar o vitupério faz parte do sair.",
+        "c": "O texto manda sair, não ficar."
       },
       "hint": "Ligue o fora da porta ao fora do arraial.",
       "learningObjective": "Ligar 13:13 ao padecimento fora da porta.",
@@ -458,22 +458,22 @@
         },
         {
           "id": "b",
-          "text": "permanente"
+          "text": "há de vir"
         },
         {
           "id": "c",
-          "text": "há de vir"
+          "text": "permanente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "buscamos aquela que há de vir",
       "feedbackCorrect": "Buscamos a cidade que há de vir.",
       "feedbackWrong": {
         "a": "Temos aparece na negação, não no que se busca.",
-        "b": "Permanente é o que não temos aqui."
+        "c": "Permanente é o que não temos aqui."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "A cidade daqui não permanece.",
       "learningObjective": "Reconhecer o alvo da busca.",
       "evidence": [
         "Hebreus 13:14"
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A santificação dispensa o sangue"
-        },
-        {
-          "id": "b",
-          "text": "Como ele padeceu fora, devemos ficar dentro"
-        },
-        {
-          "id": "c",
           "text": "Porque ele padeceu fora, saiamos a ele fora"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A santificação dispensa o sangue"
+        },
+        {
+          "id": "c",
           "text": "O vitupério é só dele, nunca nosso"
+        },
+        {
+          "id": "d",
+          "text": "Como ele padeceu fora, devemos ficar dentro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Saiamos, portanto, a Ele, fora do arraial",
       "feedbackCorrect": "O portanto liga o padecer fora à nossa saída a Ele.",
       "feedbackWrong": {
-        "a": "Ele santifica pelo próprio sangue.",
-        "b": "O texto manda sair, não ficar.",
-        "d": "Levamos o seu vitupério."
+        "b": "Ele santifica pelo próprio sangue.",
+        "c": "Levamos o seu vitupério.",
+        "d": "O texto manda sair, não ficar."
       },
       "hint": "Repare no portanto depois do padecer fora.",
       "learningObjective": "Relacionar padecimento e saída.",
@@ -586,11 +586,11 @@
       "options": [
         {
           "id": "a",
-          "text": "palácio"
+          "text": "louvor"
         },
         {
           "id": "b",
-          "text": "louvor"
+          "text": "palácio"
         },
         {
           "id": "c",
@@ -602,8 +602,8 @@
       "evidenceSpan": "fora do arraial",
       "feedbackCorrect": "Saiamos fora do arraial, a Ele.",
       "feedbackWrong": {
-        "a": "Céus não é de onde se sai neste verso.",
-        "b": "Louvor é o que se oferece depois."
+        "a": "Louvor é o que se oferece depois.",
+        "b": "Céus não é de onde se sai neste verso."
       },
       "hint": "É a palavra depois de fora do.",
       "learningObjective": "Lembrar de onde se sai.",
@@ -638,20 +638,20 @@
         },
         {
           "id": "b",
-          "text": "Louvor sem entrega nenhuma"
+          "text": "Oferecer a Deus o culto"
         },
         {
           "id": "c",
-          "text": "Oferecer a Deus o culto"
+          "text": "Louvor sem entrega nenhuma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ofereçamos a Deus, sempre, sacrifício de louvor",
       "feedbackCorrect": "Os dois falam de oferecer a Deus um culto/sacrifício.",
       "feedbackWrong": {
         "a": "Romanos pede apresentar o corpo.",
-        "b": "Os textos pedem oferta real a Deus."
+        "c": "Os textos pedem oferta real a Deus."
       },
       "hint": "Compare o ato de oferecer a Deus.",
       "learningObjective": "Relacionar louvor e culto racional.",
@@ -710,7 +710,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus"
+          "text": "sempre"
         },
         {
           "id": "b",
@@ -718,7 +718,7 @@
         },
         {
           "id": "c",
-          "text": "sempre"
+          "text": "Jesus"
         }
       ],
       "correctOptionId": "b",
@@ -726,8 +726,8 @@
       "evidenceSpan": "que é o fruto dos lábios que confessam o seu nome",
       "feedbackCorrect": "O louvor é o fruto dos lábios que confessam o nome.",
       "feedbackWrong": {
-        "a": "Jesus é o meio, não a definição do fruto.",
-        "c": "Sempre é a frequência, não a definição."
+        "a": "Sempre é a frequência, não a definição.",
+        "c": "Jesus é o meio, não a definição do fruto."
       },
       "hint": "Veja o que vem depois de que é.",
       "learningObjective": "Sustentar a definição do louvor.",
@@ -750,7 +750,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sair a ele, louvar, servir e obedecer com custo"
+          "text": "A cidade permanente já basta aqui"
         },
         {
           "id": "b",
@@ -758,21 +758,21 @@
         },
         {
           "id": "c",
-          "text": "Ficar no arraial e evitar o vitupério"
+          "text": "Sair a ele, louvar, servir e obedecer com custo"
         },
         {
           "id": "d",
-          "text": "A cidade permanente já basta aqui"
+          "text": "Ficar no arraial e evitar o vitupério"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Saiamos, portanto, a Ele, fora do arraial",
       "feedbackCorrect": "O texto une saída, louvor, generosidade e obediência.",
       "feedbackWrong": {
+        "a": "Não temos cidade permanente aqui.",
         "b": "13:16–17 pedem generosidade e obediência.",
-        "c": "O chamado é sair levando o vitupério.",
-        "d": "Não temos cidade permanente aqui."
+        "d": "O chamado é sair levando o vitupério."
       },
       "hint": "Una saída, louvor e vida em comunidade.",
       "learningObjective": "Escolher a leitura que o trecho sustenta.",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "guias"
-        },
-        {
-          "id": "b",
           "text": "rivais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "turistas"
+        },
+        {
+          "id": "c",
+          "text": "guias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Obedeçam aos seus guias",
       "feedbackCorrect": "O termo que nomeia quem cuida é guias.",
       "feedbackWrong": {
-        "b": "Rivais não aparece no versículo.",
-        "c": "Turistas não é a palavra do texto."
+        "a": "Rivais não aparece no versículo.",
+        "b": "Turistas não é a palavra do texto."
       },
       "hint": "É o substantivo depois de Obedeçam aos seus.",
       "learningObjective": "Lembrar o termo dos cuidadores.",
@@ -895,20 +895,20 @@
         },
         {
           "id": "b",
-          "text": "Pátria só no arraial"
+          "text": "Sem cidade fixa aqui"
         },
         {
           "id": "c",
-          "text": "Sem cidade fixa aqui"
+          "text": "Pátria só no arraial"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não temos aqui uma cidade permanente",
       "feedbackCorrect": "Os dois veem o povo de Deus como peregrino sem cidade fixa aqui.",
       "feedbackWrong": {
         "a": "Hebreus nega cidade permanente aqui.",
-        "b": "O arraial é de onde se sai."
+        "c": "O arraial é de onde se sai."
       },
       "hint": "Compare cidade permanente e peregrinos.",
       "learningObjective": "Ligar a ausência de cidade fixa à vida de peregrinos.",

@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vínculo da perfeição"
+          "text": "revesti-vos"
         },
         {
           "id": "b",
-          "text": "revesti-vos"
+          "text": "vínculo da perfeição"
         },
         {
           "id": "c",
           "text": "Acima de tudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "amor que é o vínculo da perfeição",
       "feedbackCorrect": "O amor é o vínculo da perfeição.",
       "feedbackWrong": {
-        "b": "\"Revesti-vos\" é o verbo; a definição vem depois.",
+        "a": "\"Revesti-vos\" é o verbo; a definição vem depois.",
         "c": "\"Acima de tudo\" marca a prioridade, não o que o amor é."
       },
       "hint": "Procure a explicação depois de \"amor\".",
@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Assim como a paz romana ordena"
+          "text": "Assim como a lei de Moisés exige"
         },
         {
           "id": "b",
-          "text": "Assim como o Senhor vos perdoou"
+          "text": "Assim como a paz romana ordena"
         },
         {
           "id": "c",
-          "text": "Assim como a lei de Moisés exige"
+          "text": "Assim como o Senhor vos perdoou"
         },
         {
           "id": "d",
           "text": "Assim como o ofensor pedir primeiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim como o Senhor vos perdoou, assim também perdoai-vos",
       "feedbackCorrect": "O perdão mútuo espelha o perdão do Senhor.",
       "feedbackWrong": {
-        "a": "Não há menção à paz romana.",
-        "c": "O modelo é o Senhor, não a lei.",
+        "a": "O modelo é o Senhor, não a lei.",
+        "b": "Não há menção à paz romana.",
         "d": "O texto não condiciona ao pedido do ofensor."
       },
       "hint": "Leia a comparação no fim do versículo.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "paz"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "paz"
+          "text": "ira"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que a paz de Cristo reine em seus corações",
       "feedbackCorrect": "É a paz de Cristo que deve reinar nos corações.",
       "feedbackWrong": {
-        "a": "O texto fala de paz, não de ira.",
-        "b": "A palavra é paz, não lei."
+        "b": "A palavra é paz, não lei.",
+        "c": "O texto fala de paz, não de ira."
       },
       "hint": "Veja o que deve reinar nos corações.",
       "learningObjective": "Lembrar a paz de Cristo no corpo.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "assim como"
+          "text": "uns aos outros"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "uns aos outros"
+          "text": "assim como"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim como o Senhor vos perdoou",
       "feedbackCorrect": "\"Assim como\" liga o perdão deles ao do Senhor.",
       "feedbackWrong": {
-        "b": "\"Queixa\" é o conflito; o modelo é \"assim como\".",
-        "c": "Descreve o alvo mútuo, não o modelo."
+        "a": "Descreve o alvo mútuo, não o modelo.",
+        "b": "\"Queixa\" é o conflito; o modelo é \"assim como\"."
       },
       "hint": "Procure a comparação no fim.",
       "learningObjective": "Reconhecer o marcador de relação.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "As virtudes servem para merecer a eleição"
+          "text": "A eleição cancela humildade e mansidão"
         },
         {
           "id": "b",
@@ -502,7 +502,7 @@
         },
         {
           "id": "c",
-          "text": "A eleição cancela humildade e mansidão"
+          "text": "As virtudes servem para merecer a eleição"
         },
         {
           "id": "d",
@@ -514,8 +514,8 @@
       "evidenceSpan": "Revesti-vos, portanto, como eleitos de Deus",
       "feedbackCorrect": "O \"portanto\" e o \"como eleitos\" pedem vestes coerentes com o chamado.",
       "feedbackWrong": {
-        "a": "A eleição é o ponto de partida, não o prêmio das virtudes.",
-        "c": "Humildade e mansidão estão na lista.",
+        "a": "Humildade e mansidão estão na lista.",
+        "c": "A eleição é o ponto de partida, não o prêmio das virtudes.",
         "d": "O texto manda revestir-se, não dispensar."
       },
       "hint": "Una \"portanto\" e \"como eleitos\".",
@@ -584,24 +584,24 @@
       "options": [
         {
           "id": "a",
-          "text": "portanto"
-        },
-        {
-          "id": "b",
           "text": "jamais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "apenas"
+        },
+        {
+          "id": "c",
+          "text": "portanto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Revesti-vos, portanto, como eleitos de Deus",
       "feedbackCorrect": "\"Portanto\" liga a identidade eleita à conduta.",
       "feedbackWrong": {
-        "b": "Não é \"jamais\"; a palavra é portanto.",
-        "c": "Não é \"apenas\"; a palavra é portanto."
+        "a": "Não é \"jamais\"; a palavra é portanto.",
+        "b": "Não é \"apenas\"; a palavra é portanto."
       },
       "hint": "Procure a palavra entre vírgulas.",
       "learningObjective": "Lembrar o marcador que liga eleição e vestes.",
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Guardar a queixa"
+          "text": "Perdoar só uma vez"
         },
         {
           "id": "b",
@@ -640,7 +640,7 @@
         },
         {
           "id": "c",
-          "text": "Perdoar só uma vez"
+          "text": "Guardar a queixa"
         }
       ],
       "correctOptionId": "b",
@@ -648,8 +648,8 @@
       "evidenceSpan": "assim como o Senhor vos perdoou",
       "feedbackCorrect": "Nos dois textos, o perdão mútuo espelha o de Cristo.",
       "feedbackWrong": {
-        "a": "O texto manda perdoar a queixa, não guardá-la.",
-        "c": "O modelo é o perdão do Senhor, sem esse limite."
+        "a": "O modelo é o perdão do Senhor, sem esse limite.",
+        "c": "O texto manda perdoar a queixa, não guardá-la."
       },
       "hint": "Compare o modelo do perdão nos dois trechos.",
       "learningObjective": "Relacionar o perdão em Colossenses e Efésios.",
@@ -712,20 +712,20 @@
         },
         {
           "id": "b",
-          "text": "salmos"
+          "text": "palavra de Cristo"
         },
         {
           "id": "c",
-          "text": "palavra de Cristo"
+          "text": "salmos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Que a palavra de Cristo habite ricamente em vós",
       "feedbackCorrect": "É a palavra de Cristo que deve habitar ricamente.",
       "feedbackWrong": {
         "a": "Gratidão acompanha o cântico; o sujeito é a palavra.",
-        "b": "Salmos são forma de louvor; o que habita é a palavra."
+        "c": "Salmos são forma de louvor; o que habita é a palavra."
       },
       "hint": "Procure o sujeito de \"habite\".",
       "learningObjective": "Sustentar a centralidade da palavra de Cristo.",
@@ -748,7 +748,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O nome de Jesus vale só para cultos, não para ações"
+          "text": "Eleitos não precisam revestir-se de nada"
         },
         {
           "id": "b",
@@ -756,11 +756,11 @@
         },
         {
           "id": "c",
-          "text": "Eleitos não precisam revestir-se de nada"
+          "text": "Virtudes dispensam perdão e gratidão"
         },
         {
           "id": "d",
-          "text": "Virtudes dispensam perdão e gratidão"
+          "text": "O nome de Jesus vale só para cultos, não para ações"
         }
       ],
       "correctOptionId": "b",
@@ -768,9 +768,9 @@
       "evidenceSpan": "revesti-vos de amor que é o vínculo da perfeição",
       "feedbackCorrect": "O parágrafo une vestes, amor, paz, palavra e nome de Jesus.",
       "feedbackWrong": {
-        "a": "Tudo em palavras ou ações é em nome de Jesus.",
-        "c": "O texto manda revestir-se justamente como eleitos.",
-        "d": "Perdão e gratidão estão explícitos."
+        "a": "O texto manda revestir-se justamente como eleitos.",
+        "c": "Perdão e gratidão estão explícitos.",
+        "d": "Tudo em palavras ou ações é em nome de Jesus."
       },
       "hint": "Una amor, paz e o \"tudo\" do versículo 17.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Senhor; o amor fecha por cima."
       },
-      "hint": "Siga: Senhor → mútuo → amor.",
+      "hint": "O perdão de cima se reparte e vira vínculo.",
       "learningObjective": "Ver o encadeamento do perdão ao amor.",
       "evidence": [
         "Colossenses 3:13–14"

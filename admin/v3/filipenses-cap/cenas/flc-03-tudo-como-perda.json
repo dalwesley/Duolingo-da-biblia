@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "alvo"
+          "text": "prêmio"
         },
         {
           "id": "c",
-          "text": "prêmio"
+          "text": "alvo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "prossigo para o alvo",
       "feedbackCorrect": "Para o alvo.",
       "feedbackWrong": {
         "a": "Vocação nomeia o prêmio.",
-        "c": "Prêmio qualifica o alvo."
+        "b": "Prêmio qualifica o alvo."
       },
       "hint": "Veja o complemento de prossigo para.",
       "learningObjective": "Identificar o alvo.",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "A que vem de Deus, baseada na fé"
+          "text": "A que vem de Deus"
         }
       ],
       "correctOptionId": "d",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pelo lucro virado perda."
       },
-      "hint": "Siga 3:7–8.",
+      "hint": "Cristo pesa mais que o antigo ganho.",
       "learningObjective": "Seguir até ganhar Cristo.",
       "evidence": [
         "Filipenses 3:7–8"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "perda"
         },
         {
           "id": "b",
-          "text": "lucro"
+          "text": "lei"
         },
         {
           "id": "c",
-          "text": "perda"
+          "text": "lucro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "considerei perda por amor a Cristo",
       "feedbackCorrect": "Perda é o novo cálculo.",
       "feedbackWrong": {
-        "a": "Lei aparece em 3:9.",
-        "b": "Lucro era o passado."
+        "b": "Lei aparece em 3:9.",
+        "c": "Lucro era o passado."
       },
       "hint": "Veja o objeto de considerei.",
       "learningObjective": "Lembrar perda.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tudo perda para ganhar Cristo"
-        },
-        {
-          "id": "b",
           "text": "Perfeição já alcançada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lucro como meta final"
+        },
+        {
+          "id": "c",
+          "text": "Tudo perda para ganhar Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para ganhar a Cristo",
       "feedbackCorrect": "Ganhar Cristo é o alvo do cálculo.",
       "feedbackWrong": {
-        "b": "Ainda não é perfeito.",
-        "c": "Lucro virou perda."
+        "a": "Ainda não é perfeito.",
+        "b": "Lucro virou perda."
       },
       "hint": "Ligue perda e ganho.",
       "learningObjective": "Ligar o contexto a ganhar Cristo.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lucro"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "amor"
+          "text": "lucro"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "amor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas o que para mim era lucro",
       "feedbackCorrect": "O Mas marca a virada.",
       "feedbackWrong": {
-        "a": "Lucro é o passado.",
-        "b": "Amor a Cristo motiva."
+        "b": "Lucro é o passado.",
+        "c": "Amor a Cristo motiva."
       },
       "hint": "Procure a conjunção inicial.",
       "learningObjective": "Tocar o contraste.",
@@ -502,25 +502,25 @@
         },
         {
           "id": "b",
-          "text": "Perfeição dispensa o alvo"
+          "text": "Esquecer o futuro"
         },
         {
           "id": "c",
-          "text": "Ainda não perfeito; por isso prossigo ao alvo"
+          "text": "Perfeição dispensa o alvo"
         },
         {
           "id": "d",
-          "text": "Esquecer o futuro"
+          "text": "Ainda imperfeito, prossigo ao alvo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "prossigo para o alvo",
       "feedbackCorrect": "Não perfeito; prossigo.",
       "feedbackWrong": {
         "a": "Ainda não alcançou.",
-        "b": "Há prosseguir.",
-        "d": "Avança para o que está diante."
+        "b": "Avança para o que está diante.",
+        "c": "Há prosseguir."
       },
       "hint": "Una 3:12 e 3:14.",
       "learningObjective": "Relacionar perfeição e alvo.",
@@ -592,11 +592,11 @@
         },
         {
           "id": "b",
-          "text": "lei"
+          "text": "lucro"
         },
         {
           "id": "c",
-          "text": "lucro"
+          "text": "lei"
         }
       ],
       "correctOptionId": "a",
@@ -604,8 +604,8 @@
       "evidenceSpan": "para ganhar a Cristo",
       "feedbackCorrect": "Ganhar Cristo é o fim da perda.",
       "feedbackWrong": {
-        "b": "Lei aparece em 3:9.",
-        "c": "Lucro era o passado."
+        "b": "Lucro era o passado.",
+        "c": "Lei aparece em 3:9."
       },
       "hint": "Veja o verbo do propósito final.",
       "learningObjective": "Lembrar o verbo ganhar.",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lucro da lei"
+          "text": "Perfeição já plena"
         },
         {
           "id": "b",
@@ -644,7 +644,7 @@
         },
         {
           "id": "c",
-          "text": "Perfeição já plena"
+          "text": "Lucro da lei"
         }
       ],
       "correctOptionId": "b",
@@ -652,8 +652,8 @@
       "evidenceSpan": "a justiça que vem de Deus, baseada na fé",
       "feedbackCorrect": "Ambos apontam justiça pela fé.",
       "feedbackWrong": {
-        "a": "Lei não justifica.",
-        "c": "Ainda prossigue."
+        "a": "Ainda prossigue.",
+        "c": "Lei não justifica."
       },
       "hint": "Compare a justiça.",
       "learningObjective": "Ligar a justiça pela fé.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "recebido"
+          "text": "prossigo"
         },
         {
           "id": "b",
-          "text": "perfeição"
+          "text": "recebido"
         },
         {
           "id": "c",
-          "text": "prossigo"
+          "text": "perfeição"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas prossigo para conquistar",
       "feedbackCorrect": "Prossigo sustenta a continuidade.",
       "feedbackWrong": {
-        "a": "Recebido é o que nega.",
-        "b": "Perfeição é o que não atingiu."
+        "b": "Recebido é o que nega.",
+        "c": "Perfeição é o que não atingiu."
       },
       "hint": "Veja o verbo depois de mas.",
       "learningObjective": "Tocar o prosseguir.",
@@ -751,11 +751,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo vale mais; prossigo ao prêmio pela fé"
+          "text": "Perfeição já plena"
         },
         {
           "id": "b",
-          "text": "Lucro humano é o alvo"
+          "text": "Cristo vale mais que lucro"
         },
         {
           "id": "c",
@@ -763,17 +763,17 @@
         },
         {
           "id": "d",
-          "text": "Perfeição já plena"
+          "text": "Lucro humano é o alvo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para ganhar a Cristo",
       "feedbackCorrect": "Perda, fé e alvo.",
       "feedbackWrong": {
-        "b": "Lucro virou perda.",
+        "a": "Ainda não perfeito.",
         "c": "Justiça pela fé.",
-        "d": "Ainda não perfeito."
+        "d": "Lucro virou perda."
       },
       "hint": "Una perda e alvo.",
       "learningObjective": "Escolher a interpretação.",
@@ -845,11 +845,11 @@
         },
         {
           "id": "b",
-          "text": "alvo"
+          "text": "prêmio"
         },
         {
           "id": "c",
-          "text": "prêmio"
+          "text": "alvo"
         }
       ],
       "correctOptionId": "a",
@@ -857,8 +857,8 @@
       "evidenceSpan": "as considero como refugo",
       "feedbackCorrect": "Refugo nomeia o valor do antigo lucro.",
       "feedbackWrong": {
-        "b": "Alvo é a meta.",
-        "c": "Prêmio é o que busca."
+        "b": "Prêmio é o que busca.",
+        "c": "Alvo é a meta."
       },
       "hint": "Veja como ele nomeia o que perdeu.",
       "learningObjective": "Lembrar o termo refugo.",
@@ -889,7 +889,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Correr para o prêmio"
+          "text": "Lucro da lei"
         },
         {
           "id": "b",
@@ -897,16 +897,16 @@
         },
         {
           "id": "c",
-          "text": "Lucro da lei"
+          "text": "Correr para o prêmio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "prossigo para o alvo, para o prêmio",
       "feedbackCorrect": "Ambos apontam correr ao prêmio.",
       "feedbackWrong": {
-        "b": "Ainda prossigue.",
-        "c": "Lei não é o prêmio."
+        "a": "Lei não é o prêmio.",
+        "b": "Ainda prossigue."
       },
       "hint": "Compare o prêmio.",
       "learningObjective": "Ligar o correr ao prêmio.",

@@ -2,8 +2,12 @@
   "study": {
     "passageRef": "João 9:2–7",
     "passages": [
-      { "ref": "João 9:2–7" },
-      { "ref": "João 9:1" }
+      {
+        "ref": "João 9:2–7"
+      },
+      {
+        "ref": "João 9:1"
+      }
     ],
     "context": "No caminho, Jesus vê um homem cego desde o nascimento. Os discípulos perguntam se a culpa é dele ou dos pais. O que ele responde, e o que faz em seguida, muda o rumo da conversa.",
     "keyword": "Luz do mundo",
@@ -99,9 +103,18 @@
       }
     ],
     "crossRefs": [
-      { "ref": "Isaías 35:5", "bridge": "Olhos dos cegos abertos" },
-      { "ref": "João 8:12", "bridge": "Jesus é a luz" },
-      { "ref": "João 12:35", "bridge": "Andar enquanto há luz" }
+      {
+        "ref": "Isaías 35:5",
+        "bridge": "Olhos dos cegos abertos"
+      },
+      {
+        "ref": "João 8:12",
+        "bridge": "Jesus é a luz"
+      },
+      {
+        "ref": "João 12:35",
+        "bridge": "Andar enquanto há luz"
+      }
     ],
     "misreadings": [
       {
@@ -134,7 +147,9 @@
       },
       "hint": "Olhe quem Jesus encontra ao passar.",
       "learningObjective": "Observar que Jesus avistou um homem cego de nascença.",
-      "evidence": ["João 9:1"]
+      "evidence": [
+        "João 9:1"
+      ]
     },
     {
       "difficulty": "semente",
@@ -142,9 +157,18 @@
       "question": "Em João 9:2, toque quem fez a pergunta a Jesus.",
       "verseRef": "João 9:2",
       "options": [
-        { "id": "a", "text": "Mestre" },
-        { "id": "b", "text": "seus discípulos" },
-        { "id": "c", "text": "seus pais" }
+        {
+          "id": "a",
+          "text": "Mestre"
+        },
+        {
+          "id": "b",
+          "text": "seus discípulos"
+        },
+        {
+          "id": "c",
+          "text": "seus pais"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "os seus discípulos lhe perguntaram",
@@ -155,7 +179,9 @@
       },
       "hint": "Olhe o sujeito do verbo perguntaram.",
       "learningObjective": "Identificar quem fez a pergunta a Jesus.",
-      "evidence": ["João 9:2"]
+      "evidence": [
+        "João 9:2"
+      ]
     },
     {
       "difficulty": "semente",
@@ -163,10 +189,22 @@
       "question": "Segundo João 9:7, o que o homem fez ao receber a ordem?",
       "verseRef": "João 9:7",
       "options": [
-        { "id": "a", "text": "Ficou onde estava e continuou cego" },
-        { "id": "b", "text": "Pediu que Jesus lavasse os olhos dele" },
-        { "id": "c", "text": "Foi, lavou-se e passou a enxergar" },
-        { "id": "d", "text": "Esperou a noite para descer ao tanque" }
+        {
+          "id": "a",
+          "text": "Ficou onde estava e continuou cego"
+        },
+        {
+          "id": "b",
+          "text": "Pediu que Jesus lavasse os olhos dele"
+        },
+        {
+          "id": "c",
+          "text": "Foi, lavou-se e passou a enxergar"
+        },
+        {
+          "id": "d",
+          "text": "Esperou a noite para descer ao tanque"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "Ele foi, lavou-se e voltou a ver",
@@ -178,7 +216,9 @@
       },
       "hint": "Leia o que ele fez depois da ordem.",
       "learningObjective": "Observar a obediência do homem e o que aconteceu em seguida.",
-      "evidence": ["João 9:7"]
+      "evidence": [
+        "João 9:7"
+      ]
     },
     {
       "difficulty": "semente",
@@ -186,11 +226,24 @@
       "question": "Monte João 9:6 na ordem do texto.",
       "verseRef": "João 9:6",
       "options": [
-        { "id": "a", "text": "cuspiu na terra" },
-        { "id": "b", "text": "fez lodo com a saliva" },
-        { "id": "c", "text": "aplicou-o aos olhos do cego" }
+        {
+          "id": "a",
+          "text": "cuspiu na terra"
+        },
+        {
+          "id": "b",
+          "text": "fez lodo com a saliva"
+        },
+        {
+          "id": "c",
+          "text": "aplicou-o aos olhos do cego"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "cuspiu na terra, fez lodo com a saliva",
       "feedbackCorrect": "É a ordem do versículo: cuspir, fazer o lodo e pôr nos olhos.",
       "feedbackWrong": {
@@ -198,7 +251,9 @@
       },
       "hint": "A frase anda da terra para os olhos.",
       "learningObjective": "Reconhecer a sequência dos gestos de Jesus em João 9:6.",
-      "evidence": ["João 9:6"]
+      "evidence": [
+        "João 9:6"
+      ]
     },
     {
       "difficulty": "semente",
@@ -206,35 +261,57 @@
       "question": "Em João 9:6, o que Jesus fez com a saliva?",
       "verseRef": "João 9:6",
       "options": [
-        { "id": "a", "text": "lama" },
-        { "id": "b", "text": "lodo" },
-        { "id": "c", "text": "barro" }
+        {
+          "id": "a",
+          "text": "vinho"
+        },
+        {
+          "id": "b",
+          "text": "óleo"
+        },
+        {
+          "id": "c",
+          "text": "lodo"
+        }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "fez lodo com a saliva",
       "feedbackCorrect": "Ele fez lodo com a saliva e aplicou aos olhos do cego.",
       "feedbackWrong": {
-        "a": "Lama é parecido, mas a palavra do versículo é lodo.",
-        "c": "Barro é a ideia, mas a palavra do versículo é lodo."
+        "a": "Vinho não; Jesus faz lodo com a saliva.",
+        "b": "Óleo não; Jesus faz lodo com a saliva."
       },
       "hint": "Está no meio da frase, entre a terra e os olhos.",
       "learningObjective": "Lembrar a palavra concreta do que Jesus fez com a saliva.",
-      "evidence": ["João 9:6"]
+      "evidence": [
+        "João 9:6"
+      ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
       "question": "O que João 9:3 comunica que se liga a este contexto?",
       "verseRef": "João 9:3",
-      "passageA": { "ref": "João 9:3" },
+      "passageA": {
+        "ref": "João 9:3"
+      },
       "passageB": {
         "ref": "Contexto",
         "text": "A cegueira daquele homem é o lugar em que as obras de Deus se manifestam."
       },
       "options": [
-        { "id": "a", "text": "Castigo pelo pecado dos pais" },
-        { "id": "b", "text": "Obra de Deus na cegueira" },
-        { "id": "c", "text": "Culpa só do homem cego" }
+        {
+          "id": "a",
+          "text": "Castigo pelo pecado dos pais"
+        },
+        {
+          "id": "b",
+          "text": "Obra de Deus na cegueira"
+        },
+        {
+          "id": "c",
+          "text": "Culpa só do homem cego"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "para que se manifestem nele as obras de Deus",
@@ -245,7 +322,9 @@
       },
       "hint": "Veja com que fim Jesus diz que isso ocorreu.",
       "learningObjective": "Ligar João 9:3 ao fato de que a cegueira manifesta a obra de Deus.",
-      "evidence": ["João 9:3"]
+      "evidence": [
+        "João 9:3"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -260,7 +339,9 @@
       },
       "hint": "Compare o agora do dia com o momento em que ninguém trabalha.",
       "learningObjective": "Compreender que a noite ainda vem e a obra cabe enquanto é dia.",
-      "evidence": ["João 9:4"]
+      "evidence": [
+        "João 9:4"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -268,9 +349,18 @@
       "question": "Em João 9:3, toque a palavra que marca o contraste na resposta de Jesus.",
       "verseRef": "João 9:3",
       "options": [
-        { "id": "a", "text": "pecou" },
-        { "id": "b", "text": "mas" },
-        { "id": "c", "text": "ocorreu" }
+        {
+          "id": "a",
+          "text": "pecou"
+        },
+        {
+          "id": "b",
+          "text": "mas"
+        },
+        {
+          "id": "c",
+          "text": "ocorreu"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "mas isso ocorreu",
@@ -281,7 +371,9 @@
       },
       "hint": "É a palavra curta depois do ponto e vírgula.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na resposta de Jesus.",
-      "evidence": ["João 9:3"]
+      "evidence": [
+        "João 9:3"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -289,10 +381,22 @@
       "question": "Como a resposta de João 9:3 se relaciona com a pergunta dos discípulos?",
       "verseRef": "João 9:2–3",
       "options": [
-        { "id": "a", "text": "Nega o pecado dos dois e aponta a obra de Deus" },
-        { "id": "b", "text": "Confirma que os pais causaram a cegueira do filho" },
-        { "id": "c", "text": "Deixa a causa em aberto até o homem se lavar" },
-        { "id": "d", "text": "Diz que só o homem pecou, e os pais não" }
+        {
+          "id": "a",
+          "text": "Nega o pecado dos dois e aponta a obra de Deus"
+        },
+        {
+          "id": "b",
+          "text": "Confirma que os pais causaram a cegueira do filho"
+        },
+        {
+          "id": "c",
+          "text": "Deixa a causa em aberto até o homem se lavar"
+        },
+        {
+          "id": "d",
+          "text": "Diz que só o homem pecou, e os pais não"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Nem ele pecou, nem seus pais",
@@ -304,7 +408,9 @@
       },
       "hint": "Veja o que Jesus nega antes de dizer o fim disso.",
       "learningObjective": "Relacionar a pergunta dos discípulos com a resposta de Jesus.",
-      "evidence": ["João 9:2–3"]
+      "evidence": [
+        "João 9:2–3"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -312,11 +418,24 @@
       "question": "Como avança o diálogo em João 9:2–3?",
       "verseRef": "João 9:2–3",
       "options": [
-        { "id": "a", "text": "Os discípulos perguntam quem pecou" },
-        { "id": "b", "text": "Jesus nega a culpa do homem e dos pais" },
-        { "id": "c", "text": "A cegueira fica a serviço da obra de Deus" }
+        {
+          "id": "a",
+          "text": "Os discípulos perguntam quem pecou"
+        },
+        {
+          "id": "b",
+          "text": "Jesus nega a culpa do homem e dos pais"
+        },
+        {
+          "id": "c",
+          "text": "A cegueira fica a serviço da obra de Deus"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "para que se manifestem nele as obras de Deus",
       "feedbackCorrect": "Primeiro a pergunta, depois a negação, e então o propósito.",
       "feedbackWrong": {
@@ -324,7 +443,9 @@
       },
       "hint": "Quem fala primeiro são os discípulos.",
       "learningObjective": "Compreender o movimento da pergunta ao propósito da cegueira.",
-      "evidence": ["João 9:2–3"]
+      "evidence": [
+        "João 9:2–3"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -332,9 +453,18 @@
       "question": "Em João 9:3, o que deve ocorrer com as obras de Deus naquele homem?",
       "verseRef": "João 9:3",
       "options": [
-        { "id": "a", "text": "revelem" },
-        { "id": "b", "text": "escondam" },
-        { "id": "c", "text": "manifestem" }
+        {
+          "id": "a",
+          "text": "revelem"
+        },
+        {
+          "id": "b",
+          "text": "escondam"
+        },
+        {
+          "id": "c",
+          "text": "manifestem"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "para que se manifestem nele as obras de Deus",
@@ -345,19 +475,34 @@
       },
       "hint": "É o verbo que está entre se e nele.",
       "learningObjective": "Compreender o verbo que carrega o propósito da cegueira.",
-      "evidence": ["João 9:3"]
+      "evidence": [
+        "João 9:3"
+      ]
     },
     {
       "difficulty": "caminhada",
       "type": "connect",
       "question": "O que liga João 9:7 a Isaías 35:5?",
       "verseRef": "João 9:7",
-      "passageA": { "ref": "João 9:7" },
-      "passageB": { "ref": "Isaías 35:5" },
+      "passageA": {
+        "ref": "João 9:7"
+      },
+      "passageB": {
+        "ref": "Isaías 35:5"
+      },
       "options": [
-        { "id": "a", "text": "Olhos de cego se abrem" },
-        { "id": "b", "text": "O tanque age sem Jesus" },
-        { "id": "c", "text": "A noite fecha a vista" }
+        {
+          "id": "a",
+          "text": "Olhos de cego se abrem"
+        },
+        {
+          "id": "b",
+          "text": "O tanque age sem Jesus"
+        },
+        {
+          "id": "c",
+          "text": "A noite fecha a vista"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "voltou a ver",
@@ -368,7 +513,10 @@
       },
       "hint": "Compare o que acontece com a vista nos dois textos.",
       "learningObjective": "Relacionar o homem que voltou a ver com a promessa de olhos abertos.",
-      "evidence": ["João 9:7", "Isaías 35:5"]
+      "evidence": [
+        "João 9:7",
+        "Isaías 35:5"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -383,7 +531,9 @@
       },
       "hint": "Veja quem fala na primeira pessoa.",
       "learningObjective": "Rejeitar a leitura que troca Jesus pelo tanque como luz do mundo.",
-      "evidence": ["João 9:5"]
+      "evidence": [
+        "João 9:5"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -391,9 +541,18 @@
       "question": "Em João 9:6, toque onde Jesus aplicou o lodo.",
       "verseRef": "João 9:6",
       "options": [
-        { "id": "a", "text": "na terra" },
-        { "id": "b", "text": "com a saliva" },
-        { "id": "c", "text": "aos olhos" }
+        {
+          "id": "a",
+          "text": "na terra"
+        },
+        {
+          "id": "b",
+          "text": "com a saliva"
+        },
+        {
+          "id": "c",
+          "text": "aos olhos"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "aplicou-o aos olhos do cego",
@@ -404,7 +563,9 @@
       },
       "hint": "Veja em que parte do corpo o lodo foi posto.",
       "learningObjective": "Sustentar com o texto que Jesus age nos olhos do cego.",
-      "evidence": ["João 9:6"]
+      "evidence": [
+        "João 9:6"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -412,10 +573,22 @@
       "question": "Que leitura João 9:3 sustenta sobre a cegueira desse homem?",
       "verseRef": "João 9:3",
       "options": [
-        { "id": "a", "text": "Ela é o lugar em que a obra de Deus aparece" },
-        { "id": "b", "text": "Ela prova o pecado do homem ou dos pais" },
-        { "id": "c", "text": "O que aparece nela é a culpa dos pais" },
-        { "id": "d", "text": "Jesus fala da obra, mas ela não se dá nele" }
+        {
+          "id": "a",
+          "text": "Ela é o lugar em que a obra de Deus aparece"
+        },
+        {
+          "id": "b",
+          "text": "Ela prova o pecado do homem ou dos pais"
+        },
+        {
+          "id": "c",
+          "text": "O que aparece nela é a culpa dos pais"
+        },
+        {
+          "id": "d",
+          "text": "Jesus fala da obra, mas ela não se dá nele"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "para que se manifestem nele as obras de Deus",
@@ -427,7 +600,9 @@
       },
       "hint": "Leia o fim que Jesus dá para o que ocorreu.",
       "learningObjective": "Escolher a leitura da cegueira que João 9:3 sustenta.",
-      "evidence": ["João 9:3"]
+      "evidence": [
+        "João 9:3"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -435,11 +610,24 @@
       "question": "Qual lógica a fala de Jesus segue em João 9:4–5?",
       "verseRef": "João 9:4–5",
       "options": [
-        { "id": "a", "text": "Há obras a fazer enquanto ainda é dia" },
-        { "id": "b", "text": "A noite chega e o trabalho acaba" },
-        { "id": "c", "text": "Jesus é a luz enquanto está no mundo" }
+        {
+          "id": "a",
+          "text": "Há obras a fazer enquanto ainda é dia"
+        },
+        {
+          "id": "b",
+          "text": "A noite chega e o trabalho acaba"
+        },
+        {
+          "id": "c",
+          "text": "Jesus é a luz enquanto está no mundo"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "sou a luz do mundo",
       "feedbackCorrect": "Enquanto é dia, a obra cabe; Jesus é a luz nesse tempo.",
       "feedbackWrong": {
@@ -447,7 +635,10 @@
       },
       "hint": "Siga a ordem das duas frases de Jesus.",
       "learningObjective": "Ordenar a lógica que une o dia, a noite e a luz.",
-      "evidence": ["João 9:4", "João 9:5"]
+      "evidence": [
+        "João 9:4",
+        "João 9:5"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -455,9 +646,18 @@
       "question": "Em João 9:5, o que Jesus diz que é enquanto permanece no mundo?",
       "verseRef": "João 9:5",
       "options": [
-        { "id": "a", "text": "paz" },
-        { "id": "b", "text": "luz" },
-        { "id": "c", "text": "vida" }
+        {
+          "id": "a",
+          "text": "paz"
+        },
+        {
+          "id": "b",
+          "text": "luz"
+        },
+        {
+          "id": "c",
+          "text": "vida"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "sou a luz do mundo",
@@ -468,19 +668,34 @@
       },
       "hint": "É o substantivo no centro da frase de Jesus.",
       "learningObjective": "Lembrar o termo com que Jesus se nomeia enquanto está no mundo.",
-      "evidence": ["João 9:5"]
+      "evidence": [
+        "João 9:5"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
       "question": "O que liga João 9:5 a João 8:12?",
       "verseRef": "João 9:5",
-      "passageA": { "ref": "João 9:5" },
-      "passageB": { "ref": "João 8:12" },
+      "passageA": {
+        "ref": "João 9:5"
+      },
+      "passageB": {
+        "ref": "João 8:12"
+      },
       "options": [
-        { "id": "a", "text": "Dois tanques de cura" },
-        { "id": "b", "text": "A noite sem nenhuma obra" },
-        { "id": "c", "text": "Jesus se diz a luz" }
+        {
+          "id": "a",
+          "text": "Dois tanques de cura"
+        },
+        {
+          "id": "b",
+          "text": "A noite sem nenhuma obra"
+        },
+        {
+          "id": "c",
+          "text": "Jesus se diz a luz"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "sou a luz do mundo",
@@ -491,7 +706,10 @@
       },
       "hint": "Compare o que Jesus afirma sobre si nos dois textos.",
       "learningObjective": "Ligar a palavra de João 9:5 à mesma declaração em João 8:12.",
-      "evidence": ["João 9:5", "João 8:12"]
+      "evidence": [
+        "João 9:5",
+        "João 8:12"
+      ]
     }
   ]
 }

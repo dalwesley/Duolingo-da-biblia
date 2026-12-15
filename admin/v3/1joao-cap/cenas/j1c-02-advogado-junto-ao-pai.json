@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus Cristo"
-        },
-        {
-          "id": "b",
           "text": "filhinhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mundo"
+        },
+        {
+          "id": "c",
+          "text": "Jesus Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus Cristo, o Justo",
       "feedbackCorrect": "O Advogado é Jesus Cristo, o Justo.",
       "feedbackWrong": {
-        "b": "Filhinhos é o vocativo.",
-        "c": "Mundo aparece no v.2."
+        "a": "Filhinhos é o vocativo.",
+        "b": "Mundo aparece no v.2."
       },
       "hint": "Veja o nome depois de Advogado.",
       "learningObjective": "Identificar o Advogado.",
@@ -240,11 +240,11 @@
         },
         {
           "id": "b",
-          "text": "Se só dizemos conhecê-lo"
+          "text": "Se ignoramos a palavra"
         },
         {
           "id": "c",
-          "text": "Se ignoramos a palavra"
+          "text": "Se só dizemos conhecê-lo"
         },
         {
           "id": "d",
@@ -256,8 +256,8 @@
       "evidenceSpan": "se guardamos os Seus mandamentos",
       "feedbackCorrect": "Guardar os mandamentos prova o conhecimento.",
       "feedbackWrong": {
-        "b": "Só dizer sem observar é mentira.",
-        "c": "Guardar a palavra aperfeiçoa o amor.",
+        "b": "Guardar a palavra aperfeiçoa o amor.",
+        "c": "Só dizer sem observar é mentira.",
         "d": "Devem andar como ele andou."
       },
       "hint": "Leia a frase se guardamos.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "propiciação"
+          "text": "filhinhos"
         },
         {
           "id": "b",
-          "text": "mentiroso"
+          "text": "propiciação"
         },
         {
           "id": "c",
-          "text": "filhinhos"
+          "text": "mentiroso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele é a propiciação pelos nossos pecados",
       "feedbackCorrect": "Ele é a propiciação pelos pecados.",
       "feedbackWrong": {
-        "b": "Mentiroso descreve quem não observa.",
-        "c": "Filhinhos é o vocativo."
+        "a": "Filhinhos é o vocativo.",
+        "c": "Mentiroso descreve quem não observa."
       },
       "hint": "É o substantivo depois de ele é a.",
       "learningObjective": "Lembrar o termo da obra de Cristo.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Mentir sobre mandamentos"
+          "text": "Negar o Advogado"
         },
         {
           "id": "c",
-          "text": "Negar o Advogado"
+          "text": "Mentir sobre mandamentos"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "também deve andar assim como ele andou",
       "feedbackCorrect": "No contexto do Advogado, permanecer exige andar como ele.",
       "feedbackWrong": {
-        "b": "Mentir é denunciado.",
-        "c": "O Advogado é afirmado."
+        "b": "O Advogado é afirmado.",
+        "c": "Mentir é denunciado."
       },
       "hint": "Veja o dever depois de permanece nele.",
       "learningObjective": "Ligar o contexto ao andar.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "amor"
         },
         {
           "id": "b",
-          "text": "amor"
+          "text": "Mas"
         },
         {
           "id": "c",
           "text": "palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas qualquer que guarda a sua palavra",
       "feedbackCorrect": "Mas vira do mentiroso para quem guarda.",
       "feedbackWrong": {
-        "b": "Amor é o que se aperfeiçoa.",
+        "a": "Amor é o que se aperfeiçoa.",
         "c": "Palavra é o que se guarda."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "O amor se aperfeiçoa em quem guarda.",
       "learningObjective": "Tocar o marcador do contraste.",
       "evidence": [
         "1 João 2:5"
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não pequem; se pecarem, há Advogado e propiciação"
+          "text": "Guardar mandamentos cancela o Advogado"
         },
         {
           "id": "b",
@@ -497,21 +497,21 @@
         },
         {
           "id": "c",
-          "text": "A propiciação exclui todo o mundo"
+          "text": "Não pequem; se pecarem, há Advogado e propiciação"
         },
         {
           "id": "d",
-          "text": "Guardar mandamentos cancela o Advogado"
+          "text": "A propiciação exclui todo o mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "escrevo estas coisas para que não pequeis; e, se alguém pecar, temos um Advogado",
       "feedbackCorrect": "O alvo é não pecar; o recurso é o Advogado e a propiciação.",
       "feedbackWrong": {
+        "a": "Obediência e Advogado convivem.",
         "b": "Há Advogado.",
-        "c": "Inclui todo o mundo.",
-        "d": "Obediência e Advogado convivem."
+        "d": "Inclui todo o mundo."
       },
       "hint": "Una o para que não pequeis ao se alguém pecar.",
       "learningObjective": "Compreender pecado e Advogado.",
@@ -581,23 +581,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pequeis"
+          "text": "guardeis"
         },
         {
           "id": "b",
-          "text": "guardeis"
+          "text": "pequeis"
         },
         {
           "id": "c",
           "text": "andais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que não pequeis",
       "feedbackCorrect": "O propósito da escrita é que não pequem.",
       "feedbackWrong": {
-        "b": "Guardar é a prova do conhecimento.",
+        "a": "Guardar é a prova do conhecimento.",
         "c": "Andar como ele é o dever do v.6."
       },
       "hint": "É o verbo depois de para que não.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Propiciação pelos pecados"
+          "text": "Negar o Justo"
         },
         {
           "id": "b",
-          "text": "Mentira dos mandamentos"
+          "text": "Propiciação pelos pecados"
         },
         {
           "id": "c",
-          "text": "Negar o Justo"
+          "text": "Mentira dos mandamentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele é a propiciação pelos nossos pecados",
       "feedbackCorrect": "Ambos falam de propiciação em Cristo.",
       "feedbackWrong": {
-        "b": "Mentira não é a ponte.",
-        "c": "O Justo é o Advogado."
+        "a": "O Justo é o Advogado.",
+        "c": "Mentira não é a ponte."
       },
       "hint": "Compare a propiciação.",
       "learningObjective": "Ligar a propiciação.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Há Advogado; conhecer e permanecer exigem obediência e andar"
-        },
-        {
-          "id": "b",
-          "text": "Dizer conhecer basta sem mandamentos"
-        },
-        {
-          "id": "c",
           "text": "Permanecer nele libera de andar como ele"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A propiciação torna a obediência irrelevante"
+        },
+        {
+          "id": "c",
+          "text": "Conhecer exige obediência e andar"
+        },
+        {
+          "id": "d",
+          "text": "Dizer conhecer basta sem mandamentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "também deve andar assim como ele andou",
       "feedbackCorrect": "Advogado, obediência e andar como ele formam o padrão.",
       "feedbackWrong": {
-        "b": "Só dizer é mentira.",
-        "c": "O dever de andar permanece.",
-        "d": "Guardar mandamentos prova o conhecimento."
+        "a": "O dever de andar permanece.",
+        "b": "Guardar mandamentos prova o conhecimento.",
+        "d": "Só dizer é mentira."
       },
       "hint": "Una o Advogado ao v.6.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar é guardar mandamentos"
+          "text": "Andar nas trevas"
         },
         {
           "id": "b",
-          "text": "Negar o Advogado"
+          "text": "Amar é guardar mandamentos"
         },
         {
           "id": "c",
-          "text": "Andar nas trevas"
+          "text": "Negar o Advogado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se guardamos os Seus mandamentos",
       "feedbackCorrect": "Nos dois textos, guardar mandamentos marca o relacionamento.",
       "feedbackWrong": {
-        "b": "O Advogado é afirmado.",
-        "c": "Trevas não são a ponte."
+        "a": "Trevas não são a ponte.",
+        "c": "O Advogado é afirmado."
       },
       "hint": "Compare guardar mandamentos.",
       "learningObjective": "Ligar a obediência.",

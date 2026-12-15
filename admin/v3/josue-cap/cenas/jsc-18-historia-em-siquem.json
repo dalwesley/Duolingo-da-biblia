@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vespões"
+          "text": "espada"
         },
         {
           "id": "b",
-          "text": "amorreus"
+          "text": "vespões"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "amorreus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Enviei vespões diante de vocês",
       "feedbackCorrect": "Enviou vespões.",
       "feedbackWrong": {
-        "b": "Amorreus são expulsos.",
-        "c": "Espada é negada no fim."
+        "a": "Espada é negada no fim.",
+        "c": "Amorreus são expulsos."
       },
       "hint": "Veja o objeto de Enviei.",
       "learningObjective": "Identificar os vespões.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Terra, cidades e vinhas que não fizeram"
-        },
-        {
-          "id": "b",
-          "text": "Só o deserto para morar"
-        },
-        {
-          "id": "c",
           "text": "Armas para comprar terra"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Templo em vez de cidades"
+        },
+        {
+          "id": "c",
+          "text": "Dom de terra e cidades"
+        },
+        {
+          "id": "d",
+          "text": "Só o deserto para morar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu lhes dei a terra na qual não trabalharam",
       "feedbackCorrect": "Dom sem trabalho próprio.",
       "feedbackWrong": {
-        "b": "Não é só deserto.",
-        "c": "Não compram.",
-        "d": "Há cidades dadas."
+        "a": "Não compram.",
+        "b": "Há cidades dadas.",
+        "d": "Não é só deserto."
       },
       "hint": "Leia o que foi dado.",
       "learningObjective": "Reconhecer o dom.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo dei."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Observe o dom da terra e das cidades sem o trabalho deles.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 24:13"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dei"
+          "text": "pedi"
         },
         {
           "id": "b",
-          "text": "vendi"
+          "text": "dei"
         },
         {
           "id": "c",
-          "text": "pedi"
+          "text": "vendi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu lhes dei a terra",
       "feedbackCorrect": "O Senhor deu a terra.",
       "feedbackWrong": {
-        "b": "Não é vendi.",
-        "c": "O verbo é dei."
+        "a": "O verbo é dei.",
+        "c": "Não é vendi."
       },
       "hint": "Veja o verbo do Senhor.",
       "learningObjective": "Lembrar o verbo dei.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dom sem conquista própria"
-        },
-        {
-          "id": "b",
           "text": "Vitória só humana"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Trabalho sem dom"
+        },
+        {
+          "id": "c",
+          "text": "Dom sem conquista própria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu lhes dei a terra na qual não trabalharam",
       "feedbackCorrect": "A história fecha no dom.",
       "feedbackWrong": {
-        "b": "Não é só humana.",
-        "c": "Há dom."
+        "a": "Não é só humana.",
+        "b": "Há dom."
       },
       "hint": "Veja o dei.",
       "learningObjective": "Ligar a história ao dom.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "rio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Canaã"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu, porém, tomei Abraão",
       "feedbackCorrect": "Porém introduz a ação.",
       "feedbackWrong": {
-        "b": "Rio é a origem.",
-        "c": "Canaã é o percurso."
+        "a": "Rio é a origem.",
+        "b": "Canaã é o percurso."
       },
       "hint": "Procure a conjunção após Eu.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vespões expulsaram; não foi espada nem arco"
+          "text": "Só a espada expulsou"
         },
         {
           "id": "b",
-          "text": "Só a espada expulsou"
+          "text": "Vespões, sem espada ou arco"
         },
         {
           "id": "c",
@@ -509,16 +509,16 @@
           "text": "Israel expulsou sem o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isso não com a sua espada, nem com o seu arco",
       "feedbackCorrect": "O Senhor atribui a expulsão a si.",
       "feedbackWrong": {
-        "b": "Nega a espada.",
+        "a": "Nega a espada.",
         "c": "Nega o arco.",
         "d": "Há envio divino."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Compare os vespões com as armas de Israel.",
       "learningObjective": "Compreender quem expulsou.",
       "evidence": [
         "Josué 24:12"
@@ -585,23 +585,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tomei"
+          "text": "deixei"
         },
         {
           "id": "b",
-          "text": "deixei"
+          "text": "tomei"
         },
         {
           "id": "c",
           "text": "vendi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu, porém, tomei Abraão",
       "feedbackCorrect": "O Senhor tomou Abraão.",
       "feedbackWrong": {
-        "b": "Não é deixei.",
+        "a": "Não é deixei.",
         "c": "O verbo é tomei."
       },
       "hint": "Veja o verbo após porém.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cidades que não edificastes"
+          "text": "Espada como único meio"
         },
         {
           "id": "b",
-          "text": "Trabalho sem descanso"
+          "text": "Cidades que não edificastes"
         },
         {
           "id": "c",
-          "text": "Espada como único meio"
+          "text": "Trabalho sem descanso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cidades que não edificaram",
       "feedbackCorrect": "Nos dois textos o dom precede o trabalho.",
       "feedbackWrong": {
-        "b": "O elo é o dom.",
-        "c": "Não é só espada."
+        "a": "Não é só espada.",
+        "c": "O elo é o dom."
       },
       "hint": "Compare cidades não edificadas.",
       "learningObjective": "Ligar a Deuteronômio.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "espada"
+          "text": "amorreus"
         },
         {
           "id": "b",
-          "text": "vespões"
+          "text": "espada"
         },
         {
           "id": "c",
-          "text": "amorreus"
+          "text": "vespões"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isso não com a sua espada",
       "feedbackCorrect": "A espada é negada.",
       "feedbackWrong": {
-        "b": "Vespões são o instrumento.",
-        "c": "Amorreus são expulsos."
+        "a": "Amorreus são expulsos.",
+        "c": "Vespões são o instrumento."
       },
       "hint": "Veja o que não foi.",
       "learningObjective": "Tocar a negação da espada.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece por Abraão."
       },
-      "hint": "O que vem primeiro na história?",
+      "hint": "O Senhor toma Abraão e tira do Egito, dando cidades sem o trabalho de Israel.",
       "learningObjective": "Encadear a história do dom",
       "evidence": [
         "Josué 24:3",
@@ -840,24 +840,24 @@
       "options": [
         {
           "id": "a",
-          "text": "edificaram"
+          "text": "venderam"
         },
         {
           "id": "b",
-          "text": "compraram"
+          "text": "edificaram"
         },
         {
           "id": "c",
-          "text": "venderam"
+          "text": "compraram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cidades que não edificaram",
       "feedbackCorrect": "Cidades que não edificaram.",
       "feedbackWrong": {
-        "b": "Não é compraram.",
-        "c": "O verbo é edificaram."
+        "a": "O verbo é edificaram.",
+        "c": "Não é compraram."
       },
       "hint": "Veja o verbo das cidades.",
       "learningObjective": "Lembrar edificaram.",
@@ -892,11 +892,11 @@
         },
         {
           "id": "b",
-          "text": "Vitória só humana"
+          "text": "Arco como salvador"
         },
         {
           "id": "c",
-          "text": "Arco como salvador"
+          "text": "Vitória só humana"
         }
       ],
       "correctOptionId": "a",
@@ -904,8 +904,8 @@
       "evidenceSpan": "isso não com a sua espada, nem com o seu arco",
       "feedbackCorrect": "Nos dois textos a conquista não é da espada.",
       "feedbackWrong": {
-        "b": "O elo é a espada negada.",
-        "c": "Há ação divina."
+        "b": "Há ação divina.",
+        "c": "O elo é a espada negada."
       },
       "hint": "Compare a espada.",
       "learningObjective": "Ligar a Salmos 44.",

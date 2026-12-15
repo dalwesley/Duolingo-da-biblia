@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 31:10: muito maior."
       },
-      "hint": "Veja a comparação.",
+      "hint": "A raridade está em quem a encontrará.",
       "learningObjective": "Observar o valor da virtuosa.",
       "evidence": [
         "Provérbios 31:10"
@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mulher virtuosa"
+          "text": "valor"
         },
         {
           "id": "b",
-          "text": "joias"
+          "text": "Mulher virtuosa"
         },
         {
           "id": "c",
-          "text": "valor"
+          "text": "joias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mulher virtuosa, quem a encontrará?",
       "feedbackCorrect": "A buscada é a mulher virtuosa.",
       "feedbackWrong": {
-        "b": "Joias são a comparação.",
-        "c": "Valor descreve o quão rara ela é."
+        "a": "Valor descreve o quão rara ela é.",
+        "c": "Joias são a comparação."
       },
       "hint": "Abertura do versículo.",
       "learningObjective": "Identificar a mulher virtuosa.",
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ao aflito e ao necessitado"
+          "text": "Apenas às servas"
         },
         {
           "id": "b",
-          "text": "Só aos mercadores"
+          "text": "Ao aflito e pobre"
         },
         {
           "id": "c",
-          "text": "Apenas às servas"
+          "text": "Só aos mercadores"
         },
         {
           "id": "d",
           "text": "Somente a si mesma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "abre a mão para o aflito",
       "feedbackCorrect": "Ela abre a mão ao aflito e a estende ao necessitado.",
       "feedbackWrong": {
-        "b": "Mercadores aparecem depois no louvor.",
-        "c": "Servas recebem tarefas em 31:15.",
+        "a": "Servas recebem tarefas em 31:15.",
+        "c": "Mercadores aparecem depois no louvor.",
         "d": "Há generosidade para fora da casa."
       },
       "hint": "Objeto de abre a mão.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "força"
+          "text": "preguiça"
         },
         {
           "id": "b",
-          "text": "medo"
+          "text": "força"
         },
         {
           "id": "c",
-          "text": "preguiça"
+          "text": "medo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cinge os lombos com força",
       "feedbackCorrect": "Cinge com força.",
       "feedbackWrong": {
-        "b": "Não é medo; é força.",
-        "c": "Não é preguiça; é força."
+        "a": "Não é preguiça; é força.",
+        "c": "Não é medo; é força."
       },
       "hint": "Complemento de cinge.",
       "learningObjective": "Lembrar a força.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Generosidade ao necessitado"
+          "text": "Valor só em joias"
         },
         {
           "id": "c",
-          "text": "Valor só em joias"
+          "text": "Generosidade ao necessitado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "abre a mão para o aflito",
       "feedbackCorrect": "A mão aberta liga o verso à generosidade da cena.",
       "feedbackWrong": {
         "a": "Ela abre a mão.",
-        "c": "O valor se mostra em obras."
+        "b": "O valor se mostra em obras."
       },
       "hint": "Pense na mão estendida.",
       "learningObjective": "Ligar 31:20 à generosidade.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "neve"
+          "text": "pois"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "neve"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois todos na sua casa estão vestidos",
       "feedbackCorrect": "\"Pois\" introduz a razão.",
       "feedbackWrong": {
-        "b": "Neve é o que ela não teme.",
-        "c": "Casa é o âmbito do cuidado."
+        "a": "Casa é o âmbito do cuidado.",
+        "c": "Neve é o que ela não teme."
       },
       "hint": "Marcador no meio do verso.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Contraste: faz o bem e não o mal"
-        },
-        {
-          "id": "b",
-          "text": "Só faz o mal às vezes"
-        },
-        {
-          "id": "c",
           "text": "Bem e mal se equivalem"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O bem dura só um dia"
+        },
+        {
+          "id": "c",
+          "text": "Só o bem, nunca o mal"
+        },
+        {
+          "id": "d",
+          "text": "Só faz o mal às vezes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ela lhe faz o bem e não o mal",
       "feedbackCorrect": "Bem contínuo, não o mal, todos os dias.",
       "feedbackWrong": {
-        "b": "O texto nega o mal.",
-        "c": "Há contraste bem/mal.",
-        "d": "Todos os dias de sua vida."
+        "a": "Há contraste bem/mal.",
+        "b": "Todos os dias de sua vida.",
+        "d": "O texto nega o mal."
       },
       "hint": "Leia bem e não o mal.",
       "learningObjective": "Relacionar bem e mal.",
@@ -589,7 +589,7 @@
       "options": [
         {
           "id": "a",
-          "text": "neve"
+          "text": "mão"
         },
         {
           "id": "b",
@@ -597,16 +597,16 @@
         },
         {
           "id": "c",
-          "text": "mão"
+          "text": "neve"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não teme a neve",
       "feedbackCorrect": "Ela não teme a neve.",
       "feedbackWrong": {
-        "b": "A casa está vestida.",
-        "c": "Mão é de 31:20."
+        "a": "Mão é de 31:20.",
+        "b": "A casa está vestida."
       },
       "hint": "Objeto do não teme.",
       "learningObjective": "Lembrar a neve sem temor.",
@@ -637,23 +637,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Mulher virtuosa conhecida"
+          "text": "Valor só em joias"
         },
         {
           "id": "b",
-          "text": "Valor só em joias"
+          "text": "Mulher virtuosa conhecida"
         },
         {
           "id": "c",
           "text": "Mão fechada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mulher virtuosa, quem a encontrará?",
       "feedbackCorrect": "Os dois textos celebram a mulher virtuosa conhecida.",
       "feedbackWrong": {
-        "b": "O valor se mostra em obras.",
+        "a": "O valor se mostra em obras.",
         "c": "Há mão aberta ao pobre."
       },
       "hint": "Compare o título virtuosa.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "abre a mão"
-        },
-        {
-          "id": "b",
           "text": "aflito"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "necessitado"
+        },
+        {
+          "id": "c",
+          "text": "abre a mão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "abre a mão para o aflito",
       "feedbackCorrect": "Ela abre a mão ao aflito.",
       "feedbackWrong": {
-        "b": "Aflito é o destinatário.",
-        "c": "Necessitado também recebe a mão."
+        "a": "Aflito é o destinatário.",
+        "b": "Necessitado também recebe a mão."
       },
       "hint": "Gesto para o aflito.",
       "learningObjective": "Sustentar a leitura generosa.",
@@ -753,28 +753,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Diligência e generosidade vestem a sabedoria"
-        },
-        {
-          "id": "b",
           "text": "Valor é só joia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Confiança do marido é cega"
+        },
+        {
+          "id": "c",
+          "text": "Diligência e mão aberta"
         },
         {
           "id": "d",
           "text": "Mão fechada ao necessitado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "abre a mão para o aflito",
       "feedbackCorrect": "Valor, trabalho e mão aberta formam o retrato.",
       "feedbackWrong": {
-        "b": "Joias são comparação, não o conteúdo.",
-        "c": "A confiança vem do bem contínuo.",
+        "a": "Joias são comparação, não o conteúdo.",
+        "b": "A confiança vem do bem contínuo.",
         "d": "Ela estende a mão."
       },
       "hint": "Una valor, obra e mão.",
@@ -849,11 +849,11 @@
         },
         {
           "id": "b",
-          "text": "preguiçosa"
+          "text": "oculta"
         },
         {
           "id": "c",
-          "text": "oculta"
+          "text": "preguiçosa"
         }
       ],
       "correctOptionId": "a",
@@ -861,8 +861,8 @@
       "evidenceSpan": "Mulher virtuosa",
       "feedbackCorrect": "O termo é virtuosa.",
       "feedbackWrong": {
-        "b": "Não é preguiçosa.",
-        "c": "Não é oculta; é buscada."
+        "b": "Não é oculta; é buscada.",
+        "c": "Não é preguiçosa."
       },
       "hint": "Adjetivo do título.",
       "learningObjective": "Lembrar o termo virtuosa.",
@@ -893,23 +893,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Boas obras ao necessitado"
+          "text": "Mão fechada"
         },
         {
           "id": "b",
-          "text": "Mão fechada"
+          "text": "Boas obras ao necessitado"
         },
         {
           "id": "c",
           "text": "Só aparência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "abre a mão para o aflito",
       "feedbackCorrect": "Os dois textos mostram mãos generosas em obras.",
       "feedbackWrong": {
-        "b": "Há mão aberta.",
+        "a": "Há mão aberta.",
         "c": "O valor está nas obras."
       },
       "hint": "Compare a generosidade.",

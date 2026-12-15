@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 22:1: melhor é o bom nome."
       },
-      "hint": "Compare nome e riquezas.",
+      "hint": "A segunda comparação põe a estima acima da prata.",
       "learningObjective": "Observar o valor do bom nome.",
       "evidence": [
         "Provérbios 22:1"
@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "rico"
+          "text": "pobre"
         },
         {
           "id": "c",
-          "text": "pobre"
+          "text": "rico"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "a um e ao outro faz o Senhor",
       "feedbackCorrect": "O Senhor faz a um e ao outro.",
       "feedbackWrong": {
-        "b": "O rico também é feito pelo Senhor.",
-        "c": "O pobre também é feito pelo Senhor."
+        "b": "O pobre também é feito pelo Senhor.",
+        "c": "O rico também é feito pelo Senhor."
       },
       "hint": "Veja o sujeito no fim.",
       "learningObjective": "Identificar o Senhor sobre ambos.",
@@ -249,15 +249,15 @@
         },
         {
           "id": "b",
-          "text": "Deixá-la sem qualquer direção"
-        },
-        {
-          "id": "c",
           "text": "Enriquecê-la só com ouro"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Escondê-la do mal sem palavras"
+        },
+        {
+          "id": "d",
+          "text": "Deixá-la sem qualquer direção"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "Ensina a criança no caminho em que deve andar",
       "feedbackCorrect": "O ensino no caminho marca a vida.",
       "feedbackWrong": {
-        "b": "O texto manda ensinar.",
-        "c": "O foco é o caminho, não só ouro.",
-        "d": "Há ensino explícito do caminho."
+        "b": "O foco é o caminho, não só ouro.",
+        "c": "Há ensino explícito do caminho.",
+        "d": "O texto manda ensinar."
       },
       "hint": "Veja o verbo no início.",
       "learningObjective": "Observar o ensino da criança.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "temor"
+          "text": "pressa"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "pressa"
+          "text": "temor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "humildade e do temor do Senhor",
       "feedbackCorrect": "Humildade e temor do Senhor.",
       "feedbackWrong": {
-        "b": "\"Orgulho\" não entra no galardão.",
-        "c": "\"Pressa\" não aparece em 22:4."
+        "a": "\"Pressa\" não aparece em 22:4.",
+        "b": "\"Orgulho\" não entra no galardão."
       },
       "hint": "É a palavra ligada ao Senhor.",
       "learningObjective": "Lembrar temor com humildade.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Nome acima do ouro"
+          "text": "Ouro acima do nome"
         },
         {
           "id": "b",
-          "text": "Ouro acima do nome"
+          "text": "Nome acima do ouro"
         },
         {
           "id": "c",
           "text": "Fim de todo temor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Melhor é ter um bom nome do que muitas riquezas",
       "feedbackCorrect": "O bom nome resume o valor da etapa.",
       "feedbackWrong": {
-        "b": "O texto inverte essa lógica.",
+        "a": "O texto inverte essa lógica.",
         "c": "O temor aparece em 22:4."
       },
       "hint": "Compare nome e riquezas.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "Releia 22:2: faz o Senhor."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note quem faz o rico e o pobre.",
       "learningObjective": "Compreender o Senhor sobre ambos.",
       "evidence": [
         "Provérbios 22:2"
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "prudente"
         },
         {
           "id": "b",
-          "text": "prudente"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "mal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas os simples passam e sofrem a pena",
       "feedbackCorrect": "\"Mas\" introduz os simples que sofrem.",
       "feedbackWrong": {
-        "b": "\"Prudente\" é o primeiro polo.",
+        "a": "\"Prudente\" é o primeiro polo.",
         "c": "\"Mal\" é o que o prudente vê."
       },
       "hint": "É a conjunção no meio.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Valor verdadeiro liga-se a nome, humildade e temor, não só a ouro"
-        },
-        {
-          "id": "b",
           "text": "Só o ouro mede a bênção do Senhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Humildade e temor não trazem galardão"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Nome bom contradiz o temor do Senhor"
+        },
+        {
+          "id": "d",
+          "text": "Nome, humildade e temor valem mais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O galardão da humildade e do temor do Senhor",
       "feedbackCorrect": "Nome, humildade e temor descrevem o valor diante de Deus.",
       "feedbackWrong": {
-        "b": "22:1 relativiza o ouro.",
-        "c": "22:4 lista o galardão.",
-        "d": "Os dois se reforçam."
+        "a": "22:1 relativiza o ouro.",
+        "b": "22:4 lista o galardão.",
+        "c": "Os dois se reforçam."
       },
       "hint": "Una 22:1 e 22:4.",
       "learningObjective": "Relacionar nome e temor.",
@@ -591,23 +591,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "embora"
         },
         {
           "id": "b",
-          "text": "embora"
+          "text": "porque"
         },
         {
           "id": "c",
           "text": "nunca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque do seu pão deu ao pobre",
       "feedbackCorrect": "A bênção se liga ao pão dado ao pobre.",
       "feedbackWrong": {
-        "b": "\"Embora\" não abre a razão.",
+        "a": "\"Embora\" não abre a razão.",
         "c": "\"Nunca\" contradiz o texto."
       },
       "hint": "Veja a palavra que introduz a razão.",
@@ -720,11 +720,11 @@
         },
         {
           "id": "b",
-          "text": "humildade"
+          "text": "temor"
         },
         {
           "id": "c",
-          "text": "temor"
+          "text": "humildade"
         }
       ],
       "correctOptionId": "a",
@@ -732,8 +732,8 @@
       "evidenceSpan": "são riquezas, e honra, e vida",
       "feedbackCorrect": "O galardão inclui riquezas, honra e vida.",
       "feedbackWrong": {
-        "b": "Humildade e temor são o caminho; o galardão começa em riquezas.",
-        "c": "O temor pertence ao caminho; toque o primeiro bem do galardão."
+        "b": "O temor pertence ao caminho; toque o primeiro bem do galardão.",
+        "c": "Humildade e temor são o caminho; o galardão começa em riquezas."
       },
       "hint": "Lista após “são”.",
       "learningObjective": "Sustentar o temor no galardão.",
@@ -756,29 +756,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nome e temor valem mais que ouro; Deus é Senhor de rico e pobre"
+          "text": "Generosidade nunca traz bênção"
         },
         {
           "id": "b",
-          "text": "Só o rico importa diante do Senhor"
+          "text": "Nome e temor vencem; Deus fez ambos"
         },
         {
           "id": "c",
-          "text": "Ensinar a criança não altera o caminho"
+          "text": "Só o rico importa diante do Senhor"
         },
         {
           "id": "d",
-          "text": "Generosidade nunca traz bênção"
+          "text": "Ensinar a criança não altera o caminho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Melhor é ter um bom nome do que muitas riquezas",
       "feedbackCorrect": "A cena une nome, temor e o Senhor sobre ambos.",
       "feedbackWrong": {
-        "b": "22:2 iguala rico e pobre sob Deus.",
-        "c": "22:6 afirma o ensino.",
-        "d": "22:9 abençoa o generoso."
+        "a": "22:9 abençoa o generoso.",
+        "c": "22:2 iguala rico e pobre sob Deus.",
+        "d": "22:6 afirma o ensino."
       },
       "hint": "Una 22:1, 22:2 e 22:4.",
       "learningObjective": "Escolher a leitura da cena.",
@@ -848,23 +848,23 @@
       "options": [
         {
           "id": "a",
-          "text": "bom"
+          "text": "falso"
         },
         {
           "id": "b",
-          "text": "falso"
+          "text": "bom"
         },
         {
           "id": "c",
           "text": "oculto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um bom nome",
       "feedbackCorrect": "O adjetivo é bom: o nome estimado.",
       "feedbackWrong": {
-        "b": "\"Falso\" não aparece.",
+        "a": "\"Falso\" não aparece.",
         "c": "\"Oculto\" não é o termo."
       },
       "hint": "É o adjetivo antes de nome.",
@@ -896,24 +896,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor início da sabedoria"
+          "text": "Sabedoria sem temor"
         },
         {
           "id": "b",
-          "text": "Temor sem qualquer fruto"
+          "text": "Temor início da sabedoria"
         },
         {
           "id": "c",
-          "text": "Sabedoria sem temor"
+          "text": "Temor sem qualquer fruto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "temor do Senhor",
       "feedbackCorrect": "Os dois ligam o temor do Senhor à vida sábia.",
       "feedbackWrong": {
-        "b": "22:4 lista galardão.",
-        "c": "Ambos exaltam o temor."
+        "a": "Ambos exaltam o temor.",
+        "c": "22:4 lista galardão."
       },
       "hint": "Compare o temor do Senhor.",
       "learningObjective": "Ligar temor em Provérbios.",

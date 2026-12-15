@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vocês não sabem"
-        },
-        {
-          "id": "b",
           "text": "Cristo Jesus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sua morte"
+        },
+        {
+          "id": "c",
+          "text": "vocês não sabem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fomos batizados em sua morte",
       "feedbackCorrect": "O batismo une à morte de Cristo, não só a um rito.",
       "feedbackWrong": {
-        "a": "Isso introduz a pergunta; não diz o conteúdo do batismo.",
-        "b": "Cristo Jesus é em quem fomos batizados; a pergunta pede em que."
+        "a": "Cristo Jesus é em quem fomos batizados; a pergunta pede em que.",
+        "c": "Isso introduz a pergunta; não diz o conteúdo do batismo."
       },
       "hint": "Leia o fim da pergunta de Paulo.",
       "learningObjective": "Identificar a união à morte de Cristo no batismo.",
@@ -253,7 +253,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem me afastará de Cristo para sempre?"
+          "text": "Quem me dará mais leis para cumprir?"
         },
         {
           "id": "b",
@@ -261,7 +261,7 @@
         },
         {
           "id": "c",
-          "text": "Quem me dará mais leis para cumprir?"
+          "text": "Quem me afastará de Cristo para sempre?"
         },
         {
           "id": "d",
@@ -273,9 +273,9 @@
       "evidenceSpan": "Quem me livrará do corpo desta morte?",
       "feedbackCorrect": "O clamor é por livramento, não por mais esforço sozinho.",
       "feedbackWrong": {
-        "a": "O texto não fala de afastamento de Cristo.",
+        "a": "Ele não pede mais leis; pede quem o livra.",
         "b": "A pergunta é sobre livramento da morte, não esquecimento.",
-        "c": "Ele não pede mais leis; pede quem o livra."
+        "c": "O texto não fala de afastamento de Cristo."
       },
       "hint": "Leia o clamor no fim do versículo.",
       "learningObjective": "Observar o pedido de livramento em Romanos 7.",
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "Comece pela demonstração do amor; o estado de pecadores fecha."
       },
-      "hint": "O versículo começa com \"Mas Deus\".",
+      "hint": "Note o amor de Deus ligado à morte de Cristo por pecadores.",
       "learningObjective": "Reconhecer a sequência de Romanos 5:8.",
       "evidence": [
         "Romanos 5:8"
@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mérito"
+          "text": "temor"
         },
         {
           "id": "b",
@@ -351,7 +351,7 @@
         },
         {
           "id": "c",
-          "text": "temor"
+          "text": "mérito"
         }
       ],
       "correctOptionId": "b",
@@ -359,10 +359,10 @@
       "evidenceSpan": "fomos sepultados com ele na morte pelo batismo",
       "feedbackCorrect": "O batismo marca a união à morte de Cristo.",
       "feedbackWrong": {
-        "a": "Não é mérito; é pelo batismo.",
-        "c": "Não é temor; o texto fala de batismo."
+        "a": "Não é temor; o texto fala de batismo.",
+        "c": "Não é mérito; é pelo batismo."
       },
-      "hint": "Veja o meio pelo qual fomos sepultados com ele.",
+      "hint": "Veja o alvo de andar em novidade de vida.",
       "learningObjective": "Lembrar o meio da união à morte de Cristo.",
       "evidence": [
         "Romanos 6:4"
@@ -395,20 +395,20 @@
         },
         {
           "id": "b",
-          "text": "O amor de Deus é frágil"
+          "text": "Nada separa do amor"
         },
         {
           "id": "c",
-          "text": "Nada separa do amor"
+          "text": "O amor de Deus é frágil"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "poderá nos separar do amor de Deus",
       "feedbackCorrect": "A lista termina: nenhuma criatura separa do amor em Cristo.",
       "feedbackWrong": {
         "a": "Anjos estão na lista do que não separa.",
-        "b": "O texto afirma segurança, não fragilidade."
+        "c": "O texto afirma segurança, não fragilidade."
       },
       "hint": "Veja o verbo ligado ao amor de Deus.",
       "learningObjective": "Ligar Romanos 8:39 à segurança no amor.",
@@ -431,23 +431,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "nós"
         },
         {
           "id": "b",
-          "text": "nós"
+          "text": "Deus"
         },
         {
           "id": "c",
           "text": "quem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Se Deus está por nós",
       "feedbackCorrect": "A segurança começa com Deus a nosso favor.",
       "feedbackWrong": {
-        "b": "\"Nós\" somos os beneficiados.",
+        "a": "\"Nós\" somos os beneficiados.",
         "c": "\"Quem\" pergunta pelo adversário."
       },
       "hint": "Procure o sujeito de \"está por nós\".",
@@ -550,26 +550,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
-        },
-        {
-          "id": "b",
           "text": "amor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pecadores"
+        },
+        {
+          "id": "c",
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas Deus demonstra o seu próprio amor por nós",
       "feedbackCorrect": "\"Mas\" abre o contraste: Deus faz o que raramente alguém faz.",
       "feedbackWrong": {
-        "b": "\"Amor\" é o conteúdo; o contraste começa antes.",
-        "c": "\"Pecadores\" descreve nosso estado, não o contraste."
+        "a": "\"Amor\" é o conteúdo; o contraste começa antes.",
+        "b": "\"Pecadores\" descreve nosso estado, não o contraste."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note a palavra que contrasta com o raramente do verso anterior.",
       "learningObjective": "Reconhecer o marcador de contraste em 5:8.",
       "evidence": [
         "Romanos 5:8"
@@ -590,29 +590,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A morte de Cristo dispensa qualquer mudança"
-        },
-        {
-          "id": "b",
-          "text": "A novidade de vida vem sem união a Cristo"
-        },
-        {
-          "id": "c",
           "text": "Fomos sepultados para andar em novidade de vida"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Só o sepultamento importa, não a ressurreição"
+        },
+        {
+          "id": "c",
+          "text": "A novidade de vida vem sem união a Cristo"
+        },
+        {
+          "id": "d",
+          "text": "A morte de Cristo dispensa qualquer mudança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "também andemos nós em novidade de vida",
       "feedbackCorrect": "O propósito do batismo na morte é o andar novo com o Cristo ressuscitado.",
       "feedbackWrong": {
-        "a": "O texto aponta novidade de vida, não permanência igual.",
-        "b": "A novidade vem unidos a ele.",
-        "d": "A comparação inclui a ressurreição de Cristo."
+        "b": "A comparação inclui a ressurreição de Cristo.",
+        "c": "A novidade vem unidos a ele.",
+        "d": "O texto aponta novidade de vida, não permanência igual."
       },
       "hint": "Veja a finalidade depois de \"a fim de que\".",
       "learningObjective": "Relacionar sepultamento e novidade de vida.",
@@ -682,11 +682,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ausência"
+          "text": "repetição"
         },
         {
           "id": "b",
-          "text": "repetição"
+          "text": "ausência"
         },
         {
           "id": "c",
@@ -698,8 +698,8 @@
       "evidenceSpan": "também andemos nós em novidade de vida",
       "feedbackCorrect": "A ressurreição aponta para um andar novo.",
       "feedbackWrong": {
-        "a": "Não é ausência de vida; é novidade de vida.",
-        "b": "Não é repetição do velho; é novidade."
+        "a": "Não é repetição do velho; é novidade.",
+        "b": "Não é ausência de vida; é novidade de vida."
       },
       "hint": "Veja a palavra antes de \"de vida\".",
       "learningObjective": "Lembrar o termo do andar novo.",
@@ -775,20 +775,20 @@
         },
         {
           "id": "b",
-          "text": "através"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "através"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Em todas essas coisas, porém",
       "feedbackCorrect": "\"Porém\" vira a página: nas aflições há vitória.",
       "feedbackWrong": {
         "a": "\"Todas\" só resume as coisas.",
-        "b": "\"Através\" indica o meio, não o contraste."
+        "c": "\"Através\" indica o meio, não o contraste."
       },
       "hint": "Procure a conjunção depois de \"essas coisas\".",
       "learningObjective": "Reconhecer o contraste em 8:37.",
@@ -834,7 +834,7 @@
       "feedbackWrong": {
         "default": "Comece pelo querer; o mal realizado fecha."
       },
-      "hint": "Primeiro o desejo do bem.",
+      "hint": "O querer o bem mora em mim e ainda assim o mal é o que se realiza.",
       "learningObjective": "Compreender a sequência da luta interior.",
       "evidence": [
         "Romanos 7:18–19"
@@ -890,23 +890,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pela morte"
+          "text": "sua vida"
         },
         {
           "id": "b",
-          "text": "sua vida"
+          "text": "pela morte"
         },
         {
           "id": "c",
           "text": "inimigos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fomos reconciliados com Deus pela morte de seu Filho",
       "feedbackCorrect": "A reconciliação veio pela morte do Filho, não por nosso esforço.",
       "feedbackWrong": {
-        "b": "\"Sua vida\" aponta a salvação futura; o meio da reconciliação é a morte.",
+        "a": "\"Sua vida\" aponta a salvação futura; o meio da reconciliação é a morte.",
         "c": "\"Inimigos\" descreve nosso estado anterior."
       },
       "hint": "Procure a frase depois de \"pela\".",
@@ -930,29 +930,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Há luta, mas o livramento e a vitória vêm por Cristo"
-        },
-        {
-          "id": "b",
-          "text": "O livramento depende só da nossa força"
-        },
-        {
-          "id": "c",
           "text": "A vitória elimina qualquer sofrimento"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A luta prova que Cristo não livra"
+        },
+        {
+          "id": "c",
+          "text": "O livramento depende só da nossa força"
+        },
+        {
+          "id": "d",
+          "text": "Luta, mas Cristo livra e dá vitória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Quem me livrará do corpo desta morte?",
       "feedbackCorrect": "O clamor por livramento encontra resposta em Cristo e na vitória do amor.",
       "feedbackWrong": {
-        "b": "O livramento é por Cristo, não só por nós.",
-        "c": "8:37 fala de vitória nas aflições, não sem elas.",
-        "d": "7:25 aponta Jesus Cristo como Senhor do livramento."
+        "a": "8:37 fala de vitória nas aflições, não sem elas.",
+        "b": "7:25 aponta Jesus Cristo como Senhor do livramento.",
+        "c": "O livramento é por Cristo, não só por nós."
       },
       "hint": "Una o clamor de 7:24 à vitória de 8:37.",
       "learningObjective": "Escolher a leitura que une luta e graça.",
@@ -999,7 +999,7 @@
       "feedbackWrong": {
         "default": "Comece pela cruz; a inseparabilidade é o ponto de chegada."
       },
-      "hint": "Siga 5 → 6 → 8.",
+      "hint": "Note como o amor na morte de Cristo se liga à vida nova e ao amor que nos segura.",
       "learningObjective": "Ver o encadeamento bíblico da etapa.",
       "evidence": [
         "Romanos 5:8",
@@ -1014,35 +1014,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Romanos 5:10, pela morte do Filho fomos ___.",
-      "prompt": "Em Romanos 5:10, pela morte do Filho fomos ___.",
-      "cue": "Em Romanos 5:10, pela morte do Filho fomos ___.",
+      "question": "Em Romanos 5:10, como o texto chama quem a morte do Filho alcançou?",
+      "prompt": "Em Romanos 5:10, como o texto chama quem a morte do Filho alcançou?",
+      "cue": "Em Romanos 5:10, como o texto chama quem a morte do Filho alcançou?",
       "verseRef": "Romanos 5:10",
       "passageText": "Pois, se quando éramos inimigos, fomos reconciliados com Deus pela morte de seu Filho, quanto mais, agora que já fomos reconciliados, seremos salvos por sua vida;",
-      "template": "Pois, se quando éramos inimigos, fomos ___ com Deus pela morte de seu Filho, quanto mais, agora que já fomos reconciliados, seremos salvos por sua vida;",
+      "template": "Pois, se quando éramos ___, fomos reconciliados com Deus pela morte de seu Filho, quanto mais, agora que já fomos reconciliados, seremos salvos por sua vida;",
       "options": [
         {
           "id": "a",
-          "text": "abandonados"
+          "text": "inimigos"
         },
         {
           "id": "b",
-          "text": "esquecidos"
+          "text": "amigos"
         },
         {
           "id": "c",
-          "text": "reconciliados"
+          "text": "estranhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fomos reconciliados com Deus pela morte de seu Filho",
-      "feedbackCorrect": "O termo carrega a restauração da paz com Deus.",
+      "feedbackCorrect": "O texto chama de inimigos quem a morte alcançou.",
       "feedbackWrong": {
-        "a": "O oposto do texto: há reconciliação.",
-        "b": "Não fomos esquecidos; fomos reconciliados."
+        "b": "Amigos não é a palavra do verso.",
+        "c": "Estranhos não é a palavra do verso."
       },
-      "hint": "Veja o verbo ligado à morte do Filho.",
+      "hint": "Note como o texto chama quem ainda estava contra Deus.",
       "learningObjective": "Lembrar o termo da paz restaurada.",
       "evidence": [
         "Romanos 5:10"
@@ -1071,24 +1071,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Crucificado com Cristo"
+          "text": "Pecado ainda como senhor"
         },
         {
           "id": "b",
-          "text": "Vida sem Cristo"
+          "text": "Crucificado com Cristo"
         },
         {
           "id": "c",
-          "text": "Pecado ainda como senhor"
+          "text": "Vida sem Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o nosso velho homem foi crucificado com ele",
       "feedbackCorrect": "Nos dois textos, a união à cruz muda quem governa a vida.",
       "feedbackWrong": {
-        "b": "Os dois falam de viver com Cristo, não sem ele.",
-        "c": "O propósito é não servir o pecado como escravos."
+        "a": "O propósito é não servir o pecado como escravos.",
+        "c": "Os dois falam de viver com Cristo, não sem ele."
       },
       "hint": "Compare a crucificação do velho homem.",
       "learningObjective": "Ligar a morte do velho homem em Romanos e Gálatas.",
@@ -1112,7 +1112,7 @@
       "options": [
         {
           "id": "a",
-          "text": "quem morreu"
+          "text": "dentre os mortos"
         },
         {
           "id": "b",
@@ -1120,7 +1120,7 @@
         },
         {
           "id": "c",
-          "text": "dentre os mortos"
+          "text": "quem morreu"
         }
       ],
       "correctOptionId": "b",
@@ -1128,8 +1128,8 @@
       "evidenceSpan": "também intercede por nós",
       "feedbackCorrect": "Além de morrer e ressuscitar, Cristo intercede agora.",
       "feedbackWrong": {
-        "a": "A morte é o passado da obra.",
-        "c": "A ressurreição é decisiva; a intercessão é a ação atual."
+        "a": "A ressurreição é decisiva; a intercessão é a ação atual.",
+        "c": "A morte é o passado da obra."
       },
       "hint": "Procure o verbo no fim do versículo.",
       "learningObjective": "Sustentar a intercessão atual de Cristo.",
@@ -1175,7 +1175,7 @@
       "feedbackWrong": {
         "default": "Comece pelo clamor; a inseparabilidade fecha."
       },
-      "hint": "Siga 7:24 → 8:37 → 8:39.",
+      "hint": "Note como o clamor por livramento se liga à vitória em Cristo e ao amor inseparável.",
       "learningObjective": "Ver o fio do livramento até a segurança.",
       "evidence": [
         "Romanos 7:24",

@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "infiel"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "infiel"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "negou a fé",
       "feedbackCorrect": "A fé.",
       "feedbackWrong": {
-        "a": "Comparação.",
-        "b": "Quem cuidar."
+        "a": "Quem cuidar.",
+        "b": "Comparação."
       },
       "hint": "O objeto.",
       "learningObjective": "Identificar.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignorá-las"
-        },
-        {
-          "id": "b",
-          "text": "Negar-lhes oração"
-        },
-        {
-          "id": "c",
           "text": "Honrá-las"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Repreendê-las com severidade"
+        },
+        {
+          "id": "c",
+          "text": "Ignorá-las"
+        },
+        {
+          "id": "d",
+          "text": "Negar-lhes oração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Honre as viúvas que de fato são viúvas",
       "feedbackCorrect": "Honrar.",
       "feedbackWrong": {
-        "a": "Há honra.",
-        "b": "Há oração.",
-        "d": "É com idosos."
+        "b": "É com idosos.",
+        "c": "Há honra.",
+        "d": "Há oração."
       },
       "hint": "Leia.",
       "learningObjective": "Observar.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela proibição."
       },
-      "hint": "Comece.",
+      "hint": "Note a severidade trocada por exortação familiar.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 5:1"
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "piedade"
+          "text": "ódio"
         },
         {
           "id": "c",
-          "text": "ódio"
+          "text": "piedade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "exercer piedade para com a própria casa",
       "feedbackCorrect": "Piedade.",
       "feedbackWrong": {
         "a": "Não.",
-        "c": "Não."
+        "b": "Não."
       },
       "hint": "O exercício.",
       "learningObjective": "Lembrar.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "primeiro"
+          "text": "netos"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "primeiro"
         },
         {
           "id": "c",
-          "text": "netos"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois isto é aceitável diante de Deus",
       "feedbackCorrect": "Pois.",
       "feedbackWrong": {
-        "a": "Ordem.",
-        "c": "Quem."
+        "a": "Quem.",
+        "b": "Ordem."
       },
       "hint": "A ligação.",
       "learningObjective": "Reconhecer.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Piedade doméstica; falhar nela é negar a fé"
+          "text": "Severidade com idosos"
         },
         {
           "id": "b",
@@ -506,23 +506,23 @@
         },
         {
           "id": "c",
-          "text": "Severidade com idosos"
+          "text": "Só cuidar de estranhos"
         },
         {
           "id": "d",
-          "text": "Só cuidar de estranhos"
+          "text": "Falhar em casa nega fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "negou a fé e é pior do que um infiel",
       "feedbackCorrect": "Casa e fé.",
       "feedbackWrong": {
+        "a": "Há exortação.",
         "b": "Há ligação.",
-        "c": "Há exortação.",
-        "d": "Há própria casa."
+        "c": "Há própria casa."
       },
-      "hint": "Una.",
+      "hint": "Note quem nega a fé ao largar a casa.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 5:4–8"
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo trato."
       },
-      "hint": "Siga.",
+      "hint": "Repare no respeito que inclui viúvas e a casa.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 5:1",
@@ -642,22 +642,22 @@
         },
         {
           "id": "b",
-          "text": "Cuidar de viúvas"
+          "text": "Sem religião"
         },
         {
           "id": "c",
-          "text": "Sem religião"
+          "text": "Cuidar de viúvas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Honre as viúvas que de fato são viúvas",
       "feedbackCorrect": "Viúvas.",
       "feedbackWrong": {
         "a": "Há honra.",
-        "c": "Há piedade."
+        "b": "Há piedade."
       },
-      "hint": "Compare.",
+      "hint": "Compare o trato com viúvas nos dois textos.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 5:3",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "especialmente"
+          "text": "infiel"
         },
         {
           "id": "c",
-          "text": "infiel"
+          "text": "especialmente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é pior do que um infiel",
       "feedbackCorrect": "Quem não cuida dos seus é pior do que um infiel.",
       "feedbackWrong": {
         "a": "Cuida é o verbo omitido, não o veredito.",
-        "b": "Especialmente marca a prioridade da casa."
+        "c": "Especialmente marca a prioridade da casa."
       },
       "hint": "Toque a comparação final.",
       "learningObjective": "Sustentar.",
@@ -754,15 +754,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé dispensa a família"
-        },
-        {
-          "id": "b",
           "text": "Ignorar viúvas"
         },
         {
+          "id": "b",
+          "text": "Fé dispensa a família"
+        },
+        {
           "id": "c",
-          "text": "Fé se prova no cuidado respeitoso da casa e das viúvas"
+          "text": "A fé se prova em casa"
         },
         {
           "id": "d",
@@ -774,11 +774,11 @@
       "evidenceSpan": "negou a fé e é pior do que um infiel",
       "feedbackCorrect": "Cuidado e fé.",
       "feedbackWrong": {
-        "a": "Nega.",
-        "b": "Há honra.",
+        "a": "Há honra.",
+        "b": "Nega.",
         "d": "Há exortação."
       },
-      "hint": "Una.",
+      "hint": "Note a fé de quem cuida da própria casa.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 5:8"
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece pelo trato."
       },
-      "hint": "Siga.",
+      "hint": "Pense no respeito doméstico e no risco de negar a fé.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 5:1",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "fé"
         },
         {
           "id": "b",
@@ -854,16 +854,16 @@
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "lei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "negou a fé",
       "feedbackCorrect": "Fé.",
       "feedbackWrong": {
-        "a": "Não.",
-        "b": "Quem cuidar."
+        "b": "Quem cuidar.",
+        "c": "Não."
       },
       "hint": "O termo.",
       "learningObjective": "Lembrar.",
@@ -894,26 +894,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Honrar a família"
-        },
-        {
-          "id": "b",
           "text": "Abandonar pais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem cuidado"
+        },
+        {
+          "id": "c",
+          "text": "Honrar a família"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "especialmente dos que pertencem à sua própria casa",
       "feedbackCorrect": "Casa.",
       "feedbackWrong": {
-        "b": "Há cuidar.",
-        "c": "Há cuidado."
+        "a": "Há cuidar.",
+        "b": "Há cuidado."
       },
-      "hint": "Compare.",
+      "hint": "Compare o dever para com os da casa.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 5:8",

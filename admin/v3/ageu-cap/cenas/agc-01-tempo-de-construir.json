@@ -213,11 +213,11 @@
         },
         {
           "id": "b",
-          "text": "esta casa"
+          "text": "em ruínas"
         },
         {
           "id": "c",
-          "text": "em ruínas"
+          "text": "esta casa"
         }
       ],
       "correctOptionId": "a",
@@ -225,8 +225,8 @@
       "evidenceSpan": "casas apaineladas",
       "feedbackCorrect": "O povo habita em casas apaineladas, enquanto a Casa fica em ruínas.",
       "feedbackWrong": {
-        "b": "\"Esta casa\" é a do Senhor, não o tipo das casas do povo.",
-        "c": "\"Em ruínas\" descreve a Casa do Senhor, não as do povo."
+        "b": "\"Em ruínas\" descreve a Casa do Senhor, não as do povo.",
+        "c": "\"Esta casa\" é a do Senhor, não o tipo das casas do povo."
       },
       "hint": "Procure o adjetivo das casas do povo.",
       "learningObjective": "Identificar como o texto descreve as casas do povo.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Guarda o salário em casa segura"
-        },
-        {
-          "id": "b",
           "text": "Recebe o salário em saquitel furado"
         },
         {
+          "id": "b",
+          "text": "Guarda o salário em casa segura"
+        },
+        {
           "id": "c",
-          "text": "Devolve o salário ao templo"
+          "text": "Multiplica o salário com juros"
         },
         {
           "id": "d",
-          "text": "Multiplica o salário com juros"
+          "text": "Devolve o salário ao templo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "recebe-o em um saquitel furado",
       "feedbackCorrect": "O salário entra num saquitel furado: o ganho não segura.",
       "feedbackWrong": {
-        "a": "O texto não fala de casa segura para o salário.",
-        "c": "O versículo não fala de devolver o salário ao templo.",
-        "d": "O texto descreve perda, não multiplicação."
+        "b": "O texto não fala de casa segura para o salário.",
+        "c": "O texto descreve perda, não multiplicação.",
+        "d": "O versículo não fala de devolver o salário ao templo."
       },
       "hint": "Veja a imagem do saquitel no fim do versículo.",
       "learningObjective": "Observar a imagem do salário que não permanece.",
@@ -387,7 +387,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Prioridade só no próprio lar"
+          "text": "Viagem de volta ao exílio"
         },
         {
           "id": "b",
@@ -395,16 +395,16 @@
         },
         {
           "id": "c",
-          "text": "Viagem de volta ao exílio"
+          "text": "Prioridade só no próprio lar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "enquanto cada um de vós corre para a sua própria casa",
       "feedbackCorrect": "Cada um corre para si enquanto a Casa do Senhor fica em ruínas.",
       "feedbackWrong": {
-        "b": "O texto fala de ruínas, não de festa no templo.",
-        "c": "O texto não fala de volta ao exílio."
+        "a": "O texto não fala de volta ao exílio.",
+        "b": "O texto fala de ruínas, não de festa no templo."
       },
       "hint": "Compare a casa do povo com a casa do Senhor.",
       "learningObjective": "Ligar Ageu 1:9 à prioridade invertida.",
@@ -441,7 +441,7 @@
       "feedbackWrong": {
         "false": "Releia a pergunta \"Por que isso?\" e a resposta em 1:9."
       },
-      "hint": "Veja a resposta do Senhor à pergunta \"Por que isso?\".",
+      "hint": "O sopro sobre o pouco aponta a morada abandonada.",
       "learningObjective": "Compreender a causa da escassez no texto.",
       "evidence": [
         "Ageu 1:9"
@@ -462,24 +462,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tempo"
-        },
-        {
-          "id": "b",
           "text": "enquanto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "habitar"
+        },
+        {
+          "id": "c",
+          "text": "tempo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "enquanto esta casa permanece em ruínas",
       "feedbackCorrect": "\"Enquanto\" marca o contraste: casas boas e Casa em ruínas.",
       "feedbackWrong": {
-        "a": "\"Tempo\" abre a pergunta, não marca o contraste.",
-        "c": "\"Habitar\" é a ação do povo, não o marcador."
+        "b": "\"Habitar\" é a ação do povo, não o marcador.",
+        "c": "\"Tempo\" abre a pergunta, não marca o contraste."
       },
       "hint": "É a palavra que liga as duas situações no versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em 1:4.",
@@ -506,7 +506,7 @@
         },
         {
           "id": "b",
-          "text": "O povo e o templo prosperam juntos"
+          "text": "O Senhor elogia o luxo das casas do povo"
         },
         {
           "id": "c",
@@ -514,7 +514,7 @@
         },
         {
           "id": "d",
-          "text": "O Senhor elogia o luxo das casas do povo"
+          "text": "O povo e o templo prosperam juntos"
         }
       ],
       "correctOptionId": "a",
@@ -522,9 +522,9 @@
       "evidenceSpan": "casas apaineladas, enquanto esta casa permanece em ruínas",
       "feedbackCorrect": "O conforto próprio avança enquanto a Casa do Senhor fica abandonada.",
       "feedbackWrong": {
-        "b": "O texto mostra contraste, não prosperidade conjunta.",
+        "b": "O Senhor confronta, não elogia o luxo.",
         "c": "O Senhor manda trazer madeira para a Casa, não para as casas.",
-        "d": "O Senhor confronta, não elogia o luxo."
+        "d": "O texto mostra contraste, não prosperidade conjunta."
       },
       "hint": "Compare as casas do povo com a casa mencionada depois.",
       "learningObjective": "Relacionar o conforto do povo ao abandono da Casa.",
@@ -570,7 +570,7 @@
       "feedbackWrong": {
         "default": "Confronto primeiro; a razão da escassez vem por último."
       },
-      "hint": "Comece pelo confronto das casas.",
+      "hint": "Casas boas e a Casa caída explicam o pouco na mão.",
       "learningObjective": "Seguir o movimento do argumento no trecho.",
       "evidence": [
         "Ageu 1:4–9"
@@ -592,7 +592,7 @@
       "options": [
         {
           "id": "a",
-          "text": "guardei"
+          "text": "multipliquei"
         },
         {
           "id": "b",
@@ -600,7 +600,7 @@
         },
         {
           "id": "c",
-          "text": "multipliquei"
+          "text": "guardei"
         }
       ],
       "correctOptionId": "b",
@@ -608,10 +608,10 @@
       "evidenceSpan": "eu soprei sobre ele",
       "feedbackCorrect": "O Senhor diz: \"eu soprei sobre ele\" — o pouco não ficou.",
       "feedbackWrong": {
-        "a": "\"Guardei\" sugeriria preservação; o texto fala de soprar sobre o pouco.",
-        "c": "\"Multipliquei\" sugeriria aumento; o texto fala de soprar sobre o pouco."
+        "a": "\"Multipliquei\" sugeriria aumento; o texto fala de soprar sobre o pouco.",
+        "c": "\"Guardei\" sugeriria preservação; o texto fala de soprar sobre o pouco."
       },
-      "hint": "É o verbo da ação do Senhor sobre o que trouxeram.",
+      "hint": "O que foi trazido para casa não fica nas mãos.",
       "learningObjective": "Lembrar o verbo que marca a ação do Senhor na escassez.",
       "evidence": [
         "Ageu 1:9"
@@ -640,7 +640,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar primeiro o de Deus"
+          "text": "Adiar toda decisão de fé"
         },
         {
           "id": "b",
@@ -648,16 +648,16 @@
         },
         {
           "id": "c",
-          "text": "Adiar toda decisão de fé"
+          "text": "Buscar primeiro o de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
       "feedbackCorrect": "Nos dois textos, buscar primeiro o que é de Deus muda o resto.",
       "feedbackWrong": {
-        "b": "Nenhum dos textos ensina acumular madeira e ouro como prioridade.",
-        "c": "Os textos chamam a agir com a prioridade certa, não a adiar."
+        "a": "Os textos chamam a agir com a prioridade certa, não a adiar.",
+        "b": "Nenhum dos textos ensina acumular madeira e ouro como prioridade."
       },
       "hint": "Compare o que fica em primeiro lugar.",
       "learningObjective": "Relacionar a prioridade da Casa ao buscar primeiro o Reino.",
@@ -716,24 +716,24 @@
       "options": [
         {
           "id": "a",
-          "text": "própria casa"
-        },
-        {
-          "id": "b",
           "text": "minha casa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pouco alcançastes"
+        },
+        {
+          "id": "c",
+          "text": "própria casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cada um de vós corre para a sua própria casa",
       "feedbackCorrect": "Cada um corre para a própria casa: prioridade centrada em si.",
       "feedbackWrong": {
-        "b": "\"Minha casa\" é a do Senhor, não o destino da corrida do povo.",
-        "c": "\"Pouco alcançastes\" descreve o resultado, não a corrida."
+        "a": "\"Minha casa\" é a do Senhor, não o destino da corrida do povo.",
+        "b": "\"Pouco alcançastes\" descreve o resultado, não a corrida."
       },
       "hint": "Procure o verbo de correr no fim do versículo.",
       "learningObjective": "Sustentar com o texto a prioridade centrada em si.",
@@ -760,7 +760,7 @@
         },
         {
           "id": "b",
-          "text": "A escassez prova que o Senhor rejeitou Israel para sempre"
+          "text": "A escassez vem só de inimigos externos"
         },
         {
           "id": "c",
@@ -768,7 +768,7 @@
         },
         {
           "id": "d",
-          "text": "A escassez vem só de inimigos externos"
+          "text": "A escassez prova que o Senhor rejeitou Israel para sempre"
         }
       ],
       "correctOptionId": "a",
@@ -776,11 +776,11 @@
       "evidenceSpan": "por causa da minha casa, que permanece em ruínas",
       "feedbackCorrect": "A falta está ligada ao abandono da Casa do Senhor, não ao acaso.",
       "feedbackWrong": {
-        "b": "O Senhor chama a construir e se agradar da Casa, não anuncia rejeição final.",
+        "b": "O texto aponta a casa em ruínas e os céus fechados, não só inimigos.",
         "c": "O texto liga a falta às prioridades do povo.",
-        "d": "O texto aponta a casa em ruínas e os céus fechados, não só inimigos."
+        "d": "O Senhor chama a construir e se agradar da Casa, não anuncia rejeição final."
       },
-      "hint": "Compare cada opção com a resposta \"Por que isso?\".",
+      "hint": "O sopro sobre o pouco denuncia a morada deixada de lado.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a escassez.",
       "evidence": [
         "Ageu 1:9–10"
@@ -848,26 +848,26 @@
       "options": [
         {
           "id": "a",
-          "text": "festa"
+          "text": "ruínas"
         },
         {
           "id": "b",
-          "text": "ruínas"
+          "text": "festa"
         },
         {
           "id": "c",
           "text": "paz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "minha casa, que permanece em ruínas",
       "feedbackCorrect": "A Casa permanece em ruínas: esse é o estado que o Senhor denuncia.",
       "feedbackWrong": {
-        "a": "\"Festa\" não descreve a Casa em 1:9.",
+        "b": "\"Festa\" não descreve a Casa em 1:9.",
         "c": "\"Paz\" não descreve a Casa em 1:9."
       },
-      "hint": "É a palavra que descreve o estado da casa dele.",
+      "hint": "Cada um corre para a morada própria.",
       "learningObjective": "Lembrar o termo que carrega o sentido do abandono.",
       "evidence": [
         "Ageu 1:9"
@@ -896,23 +896,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Profeta anima a reconstrução"
+          "text": "Fim definitivo do templo"
         },
         {
           "id": "b",
-          "text": "Fim definitivo do templo"
+          "text": "Profeta anima a reconstrução"
         },
         {
           "id": "c",
           "text": "Exílio forçado a Babilônia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Subam ao monte, tragam madeira e construam a casa",
       "feedbackCorrect": "Em Esdras, Ageu anima a retomada da obra; em 1:8 o Senhor manda construir.",
       "feedbackWrong": {
-        "b": "Os textos apontam construção, não fim do templo.",
+        "a": "Os textos apontam construção, não fim do templo.",
         "c": "O cenário é de retorno e obra, não de novo exílio."
       },
       "hint": "Veja o papel de Ageu na reconstrução.",

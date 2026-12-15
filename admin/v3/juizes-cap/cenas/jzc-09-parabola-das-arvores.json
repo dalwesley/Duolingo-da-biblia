@@ -201,11 +201,11 @@
         },
         {
           "id": "b",
-          "text": "árvores"
+          "text": "nós"
         },
         {
           "id": "c",
-          "text": "nós"
+          "text": "árvores"
         }
       ],
       "correctOptionId": "a",
@@ -213,8 +213,8 @@
       "evidenceSpan": "disseram ao espinheiro",
       "feedbackCorrect": "Espinheiro.",
       "feedbackWrong": {
-        "b": "Árvores pedem.",
-        "c": "Nós é o pedido."
+        "b": "Nós é o pedido.",
+        "c": "Árvores pedem."
       },
       "hint": "Veja o destinatário.",
       "learningObjective": "Identificar o espinheiro.",
@@ -237,28 +237,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Oliveira"
-        },
-        {
-          "id": "b",
           "text": "Espinheiro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cedro"
+        },
+        {
+          "id": "c",
+          "text": "Oliveira"
         },
         {
           "id": "d",
           "text": "Trigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "disseram à oliveira",
       "feedbackCorrect": "Oliveira.",
       "feedbackWrong": {
-        "b": "Espinheiro é o fim.",
-        "c": "Cedro é ameaçado.",
+        "a": "Espinheiro é o fim.",
+        "b": "Cedro é ameaçado.",
         "d": "Não é trigo."
       },
       "hint": "Leia o primeiro pedido.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pelas árvores."
       },
-      "hint": "O que pedem?",
+      "hint": "Jotão conta uma fábula para acusar Siquém.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 9:8"
@@ -331,11 +331,11 @@
         },
         {
           "id": "b",
-          "text": "fogo"
+          "text": "espinho"
         },
         {
           "id": "c",
-          "text": "espinho"
+          "text": "fogo"
         }
       ],
       "correctOptionId": "a",
@@ -343,8 +343,8 @@
       "evidenceSpan": "Deixaria eu o meu óleo",
       "feedbackCorrect": "Óleo.",
       "feedbackWrong": {
-        "b": "Não é fogo.",
-        "c": "Não é espinho."
+        "b": "Não é espinho.",
+        "c": "Não é fogo."
       },
       "hint": "Veja o fruto.",
       "learningObjective": "Lembrar óleo.",
@@ -375,26 +375,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamor no Gerizim"
+          "text": "Sem Deus"
         },
         {
           "id": "b",
-          "text": "Silêncio das árvores"
+          "text": "Clamor no Gerizim"
         },
         {
           "id": "c",
-          "text": "Sem Deus"
+          "text": "Silêncio das árvores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levantou a voz e clamou",
       "feedbackCorrect": "Clamor público.",
       "feedbackWrong": {
-        "b": "Há clamor.",
-        "c": "Há Deus."
+        "a": "Há Deus.",
+        "c": "Há clamor."
       },
-      "hint": "O que Jotão faz?",
+      "hint": "Repare no monte e na voz que Jotão levanta a Siquém.",
       "learningObjective": "Ligar clamor e parábola.",
       "evidence": [
         "Juízes 9:7"
@@ -450,26 +450,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
+          "text": "Deus"
         },
         {
           "id": "b",
-          "text": "óleo"
+          "text": "Porém"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "óleo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porém a oliveira lhes respondeu",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Óleo é o fruto.",
-        "c": "Deus estima o óleo."
+        "a": "Deus estima o óleo.",
+        "c": "Óleo é o fruto."
       },
-      "hint": "Olhe o início.",
+      "hint": "Note a virada da oliveira antes de falar do óleo.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Juízes 9:9"
@@ -490,11 +490,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Se ungirem, sombra; mas se não, fogo"
+          "text": "Sempre sombra sem condição"
         },
         {
           "id": "b",
-          "text": "Sempre sombra sem condição"
+          "text": "Oliveira ameaça fogo"
         },
         {
           "id": "c",
@@ -502,19 +502,19 @@
         },
         {
           "id": "d",
-          "text": "Oliveira ameaça fogo"
+          "text": "Ungir: sombra; senão, fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "mas, caso contrário, que saia fogo do espinheiro",
       "feedbackCorrect": "Condição e ameaça.",
       "feedbackWrong": {
-        "b": "Há condição.",
-        "c": "Há fogo.",
-        "d": "Espinheiro fala."
+        "a": "Há condição.",
+        "b": "Espinheiro fala.",
+        "c": "Há fogo."
       },
-      "hint": "Leia o mas.",
+      "hint": "Note a condição do espinheiro antes do fogo.",
       "learningObjective": "Compreender a ameaça.",
       "evidence": [
         "Juízes 9:15"
@@ -581,23 +581,23 @@
       "options": [
         {
           "id": "a",
-          "text": "doçura"
+          "text": "sombra"
         },
         {
           "id": "b",
-          "text": "sombra"
+          "text": "doçura"
         },
         {
           "id": "c",
           "text": "coroa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deixaria eu a minha doçura",
       "feedbackCorrect": "Doçura.",
       "feedbackWrong": {
-        "b": "Não é sombra.",
+        "a": "Não é sombra.",
         "c": "Não é coroa."
       },
       "hint": "Veja o fruto.",
@@ -629,23 +629,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelos frutos os conhecereis"
+          "text": "Sombra basta"
         },
         {
           "id": "b",
-          "text": "Sombra basta"
+          "text": "Pelos frutos os conhecereis"
         },
         {
           "id": "c",
           "text": "Fogo é fruto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que saia fogo do espinheiro",
       "feedbackCorrect": "Sem fruto bom.",
       "feedbackWrong": {
-        "b": "Sombra não basta.",
+        "a": "Sombra não basta.",
         "c": "Fogo não é fruto."
       },
       "hint": "Compare o fruto.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sombra"
-        },
-        {
-          "id": "b",
           "text": "fogo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cedros"
+        },
+        {
+          "id": "c",
+          "text": "sombra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se refugiem debaixo da minha sombra",
       "feedbackCorrect": "Sombra.",
       "feedbackWrong": {
-        "b": "Fogo é a ameaça.",
-        "c": "Cedros são ameaçados."
+        "a": "Fogo é a ameaça.",
+        "b": "Cedros são ameaçados."
       },
       "hint": "Veja a oferta.",
       "learningObjective": "Tocar a sombra.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o sem fruto aceita reinado e traz fogo"
-        },
-        {
-          "id": "b",
           "text": "Toda árvore deve reinar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fruto impede servir"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Jotão elogia o espinheiro"
+        },
+        {
+          "id": "d",
+          "text": "Sem fruto reina e queima"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "disseram ao espinheiro: Vem tu e reina sobre nós",
       "feedbackCorrect": "Poder sem fruto.",
       "feedbackWrong": {
-        "b": "Há recusas.",
-        "c": "Há fruto.",
-        "d": "Há advertência."
+        "a": "Há recusas.",
+        "b": "Há fruto.",
+        "c": "Há advertência."
       },
       "hint": "Una recusas e espinheiro.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -840,11 +840,11 @@
         },
         {
           "id": "b",
-          "text": "fogo"
+          "text": "rei"
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "fogo"
         }
       ],
       "correctOptionId": "a",
@@ -852,8 +852,8 @@
       "evidenceSpan": "Deixaria eu o meu vinho",
       "feedbackCorrect": "Vinho.",
       "feedbackWrong": {
-        "b": "Não é fogo.",
-        "c": "Não é rei."
+        "b": "Não é rei.",
+        "c": "Não é fogo."
       },
       "hint": "Veja o fruto.",
       "learningObjective": "Lembrar vinho.",

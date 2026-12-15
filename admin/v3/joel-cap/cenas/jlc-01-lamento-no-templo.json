@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pano de saco"
-        },
-        {
-          "id": "b",
           "text": "libação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "altar"
+        },
+        {
+          "id": "c",
+          "text": "pano de saco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cingi-vos de pano de saco",
       "feedbackCorrect": "Devem cingir-se de pano de saco.",
       "feedbackWrong": {
-        "b": "A libação foi cortada; não é o que cingem.",
-        "c": "O altar é o lugar do ministério, não o que cingem."
+        "a": "A libação foi cortada; não é o que cingem.",
+        "b": "O altar é o lugar do ministério, não o que cingem."
       },
       "hint": "Procure o que cobrem no lamento.",
       "learningObjective": "Identificar o sinal externo do lamento.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Como uma calamidade do Todo-Poderoso"
+          "text": "Como silêncio total em Sião"
         },
         {
           "id": "b",
-          "text": "Como uma festa sem fim"
-        },
-        {
-          "id": "c",
           "text": "Como chuva suave sobre o campo"
         },
         {
+          "id": "c",
+          "text": "Como uma calamidade do Todo-Poderoso"
+        },
+        {
           "id": "d",
-          "text": "Como silêncio total em Sião"
+          "text": "Como uma festa sem fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "virá como uma calamidade do Todo-Poderoso",
       "feedbackCorrect": "Virá como uma calamidade do Todo-Poderoso.",
       "feedbackWrong": {
-        "b": "O texto fala de calamidade, não de festa.",
-        "c": "O texto não compara o dia a chuva suave.",
-        "d": "O texto não fala de silêncio total."
+        "a": "O texto não fala de silêncio total.",
+        "b": "O texto não compara o dia a chuva suave.",
+        "d": "O texto fala de calamidade, não de festa."
       },
       "hint": "Veja a comparação no fim do versículo.",
       "learningObjective": "Observar como o dia do Senhor é descrito.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "banho"
-        },
-        {
-          "id": "b",
           "text": "jejum"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mercado"
+        },
+        {
+          "id": "c",
+          "text": "banho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Santificai um jejum",
       "feedbackCorrect": "Devem santificar um jejum.",
       "feedbackWrong": {
-        "a": "\"Banho\" não aparece em 1:14.",
-        "c": "\"Mercado\" não aparece em 1:14."
+        "b": "\"Mercado\" não aparece em 1:14.",
+        "c": "\"Banho\" não aparece em 1:14."
       },
       "hint": "É a primeira palavra após Santificai.",
       "learningObjective": "Lembrar a prática santificada no chamado.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Fuga para o Egito"
+          "text": "Silêncio no templo"
         },
         {
           "id": "c",
-          "text": "Silêncio no templo"
+          "text": "Fuga para o Egito"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "A ti, ó Senhor, clamo",
       "feedbackCorrect": "Na ruína, a resposta certa é clamar ao Senhor.",
       "feedbackWrong": {
-        "b": "O texto aponta clamor, não fuga.",
-        "c": "O texto mostra clamor, não silêncio."
+        "b": "O texto mostra clamor, não silêncio.",
+        "c": "O texto aponta clamor, não fuga."
       },
       "hint": "Veja a quem o profeta se dirige.",
       "learningObjective": "Ligar o clamor à resposta na calamidade.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "false": "Releia o fim de 1:13: oferta e libação foram cortadas."
       },
-      "hint": "Veja o que foi cortado da casa de Deus.",
+      "hint": "Sacerdotes de saco uivam porque o altar ficou sem oferta.",
       "learningObjective": "Compreender o impacto da praga no culto.",
       "evidence": [
         "Joel 1:13"
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "Todo-Poderoso"
         },
         {
           "id": "b",
-          "text": "calamidade"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "Todo-Poderoso"
+          "text": "calamidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque o dia do Senhor está próximo",
       "feedbackCorrect": "\"Porque\" introduz a razão: o dia do Senhor está próximo.",
       "feedbackWrong": {
-        "b": "\"Calamidade\" descreve o modo, não abre a razão.",
-        "c": "\"Todo-Poderoso\" fecha a frase, não abre a razão."
+        "a": "\"Todo-Poderoso\" fecha a frase, não abre a razão.",
+        "c": "\"Calamidade\" descreve o modo, não abre a razão."
       },
       "hint": "É a palavra após \"Ah! aquele dia!\".",
       "learningObjective": "Reconhecer o marcador de causa em 1:15.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto interrompido chama a clamor diante do dia próximo"
+          "text": "O dia do Senhor só preocupa os animais"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "O dia do Senhor só preocupa os animais"
+          "text": "Culto interrompido chama a clamor diante do dia próximo"
         },
         {
           "id": "d",
           "text": "Não há ligação entre jejum e o dia do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "clamai ao Senhor",
       "feedbackCorrect": "O culto interrompido leva a jejum e clamor porque o dia está próximo.",
       "feedbackWrong": {
+        "a": "O chamado é a sacerdotes e povo.",
         "b": "O texto manda lamentar e clamar, não ignorar.",
-        "c": "O chamado é a sacerdotes e povo.",
         "d": "1:14–15 une clamor e dia próximo."
       },
       "hint": "Ligue o corte das ofertas ao chamado de 1:14–15.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Sacerdotes primeiro; o clamor pessoal fecha."
       },
-      "hint": "Comece pelos sacerdotes.",
+      "hint": "O altar sem oferta puxa o jejum e o clamor na ruína.",
       "learningObjective": "Seguir o movimento do lamento ao clamor.",
       "evidence": [
         "Joel 1:13–19"
@@ -592,20 +592,20 @@
         },
         {
           "id": "b",
-          "text": "calamidade"
+          "text": "brisa"
         },
         {
           "id": "c",
-          "text": "brisa"
+          "text": "calamidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "virá como uma calamidade do Todo-Poderoso",
       "feedbackCorrect": "Virá como uma calamidade.",
       "feedbackWrong": {
         "a": "\"Festa\" não descreve o dia em 1:15.",
-        "c": "\"Brisa\" não aparece em 1:15."
+        "b": "\"Brisa\" não aparece em 1:15."
       },
       "hint": "É o substantivo da comparação.",
       "learningObjective": "Lembrar a palavra que carrega o tom do dia.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "clamo"
+          "text": "pastos"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "pastos"
+          "text": "clamo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A ti, ó Senhor, clamo",
       "feedbackCorrect": "O verbo é clamo: resposta dirigida ao Senhor.",
       "feedbackWrong": {
-        "b": "\"Fogo\" é a causa do dano, não a resposta.",
-        "c": "\"Pastos\" é o que o fogo consumiu."
+        "a": "\"Pastos\" é o que o fogo consumiu.",
+        "b": "\"Fogo\" é a causa do dano, não a resposta."
       },
       "hint": "Procure o verbo na abertura do versículo.",
       "learningObjective": "Sustentar com o texto a resposta de clamor.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A calamidade chama a jejum e clamor ao Senhor"
+          "text": "O culto interrompido prova que Deus se foi para sempre"
         },
         {
           "id": "b",
@@ -760,20 +760,20 @@
         },
         {
           "id": "c",
-          "text": "O culto interrompido prova que Deus se foi para sempre"
+          "text": "A calamidade chama a jejum e clamor ao Senhor"
         },
         {
           "id": "d",
           "text": "Só os animais devem clamar; o povo não"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "clamai ao Senhor",
       "feedbackCorrect": "A ruína deve levar a jejum e clamor, não a resignação muda.",
       "feedbackWrong": {
+        "a": "O texto chama a buscar o Senhor, não declara abandono final.",
         "b": "O texto manda clamar ao Senhor.",
-        "c": "O texto chama a buscar o Senhor, não declara abandono final.",
         "d": "Sacerdotes e povo são convocados; os animais também bramam."
       },
       "hint": "Compare cada opção com o chamado de 1:14 e 1:19.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "calai"
-        },
-        {
-          "id": "b",
           "text": "clamai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fugi"
+        },
+        {
+          "id": "c",
+          "text": "calai"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "clamai ao Senhor",
       "feedbackCorrect": "O mandato final é: clamai ao Senhor.",
       "feedbackWrong": {
-        "a": "\"Calai\" é o oposto do mandato.",
-        "c": "\"Fugi\" não é o verbo final de 1:14."
+        "b": "\"Fugi\" não é o verbo final de 1:14.",
+        "c": "\"Calai\" é o oposto do mandato."
       },
       "hint": "É o último verbo do versículo.",
       "learningObjective": "Lembrar o verbo do clamor coletivo.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamar a Deus na angústia"
+          "text": "Confiar só em celeiros"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Confiar só em celeiros"
+          "text": "Clamar a Deus na angústia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A ti, ó Senhor, clamo",
       "feedbackCorrect": "Nos dois textos, a angústia é tempo de clamar a Deus.",
       "feedbackWrong": {
-        "b": "Os textos mandam clamar, não esconder-se.",
-        "c": "Em Joel os celeiros já foram destruídos."
+        "a": "Em Joel os celeiros já foram destruídos.",
+        "b": "Os textos mandam clamar, não esconder-se."
       },
       "hint": "Compare clamor e angústia.",
       "learningObjective": "Ligar o clamor de Joel ao do Salmo.",

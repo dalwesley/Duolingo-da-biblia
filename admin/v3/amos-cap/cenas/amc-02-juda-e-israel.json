@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sandálias"
+          "text": "castigo"
         },
         {
           "id": "b",
@@ -208,7 +208,7 @@
         },
         {
           "id": "c",
-          "text": "castigo"
+          "text": "sandálias"
         }
       ],
       "correctOptionId": "b",
@@ -216,8 +216,8 @@
       "evidenceSpan": "os justos são vendidos por dinheiro",
       "feedbackCorrect": "Os justos são vendidos por dinheiro.",
       "feedbackWrong": {
-        "a": "Sandálias são o preço do necessitado, não dos justos neste trecho.",
-        "c": "Castigo é o que não se sustará, não o preço da venda."
+        "a": "Castigo é o que não se sustará, não o preço da venda.",
+        "c": "Sandálias são o preço do necessitado, não dos justos neste trecho."
       },
       "hint": "Procure a palavra depois de \"vendidos por\".",
       "learningObjective": "Identificar o preço da injustiça.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Profetizem mais alto"
+          "text": "Não profetizem"
         },
         {
           "id": "b",
-          "text": "Não profetizem"
+          "text": "Edifiquem um altar"
         },
         {
           "id": "c",
@@ -252,19 +252,19 @@
         },
         {
           "id": "d",
-          "text": "Edifiquem um altar"
+          "text": "Profetizem mais alto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "disseram aos profetas: Não profetizem",
       "feedbackCorrect": "Mandaram: Não profetizem.",
       "feedbackWrong": {
-        "a": "O texto manda calar, não falar mais alto.",
+        "b": "O versículo não manda edificar altar.",
         "c": "Não há ordem de voltar ao Egito aqui.",
-        "d": "O versículo não manda edificar altar."
+        "d": "O texto manda calar, não falar mais alto."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a ordem com que o povo cala os profetas.",
       "learningObjective": "Observar o silenciamento dos profetas.",
       "evidence": [
         "Amós 2:12"
@@ -349,7 +349,7 @@
         "b": "\"Chuva\" não aparece em 2:4.",
         "c": "\"Muralha\" não é o que rejeitaram."
       },
-      "hint": "É a palavra depois de \"rejeitaram a\".",
+      "hint": "Olhe o que Judá largou junto dos estatutos.",
       "learningObjective": "Lembrar o que Judá rejeitou.",
       "evidence": [
         "Amós 2:4"
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel isento do juízo"
-        },
-        {
-          "id": "b",
           "text": "Aliança também responde"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só nações pagãs pagam"
+        },
+        {
+          "id": "c",
+          "text": "Israel isento do juízo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os justos são vendidos por dinheiro",
       "feedbackCorrect": "O povo da aliança também responde: vende o justo por dinheiro.",
       "feedbackWrong": {
-        "a": "O castigo de Israel não será sustado.",
-        "c": "O capítulo 2 vira contra Judá e Israel."
+        "b": "O capítulo 2 vira contra Judá e Israel.",
+        "c": "O castigo de Israel não será sustado."
       },
       "hint": "Ligue a venda do justo ao juízo sobre Israel.",
       "learningObjective": "Ligar a opressão ao juízo do povo da aliança.",
@@ -472,7 +472,7 @@
         "a": "\"Quatro\" faz parte da fórmula, não da razão.",
         "b": "\"Israel\" nomeia o povo, não a razão gramatical."
       },
-      "hint": "É a palavra curta antes de \"os justos\".",
+      "hint": "Note o elo entre o castigo e a venda por dinheiro.",
       "learningObjective": "Reconhecer o marcador de causa em 2:6.",
       "evidence": [
         "Amós 2:6"
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os profetas foram sempre bem acolhidos"
+          "text": "Os nazireus pediram vinho ao Senhor"
         },
         {
           "id": "b",
-          "text": "Deus libertou e enviou; o povo calou e corrompeu"
-        },
-        {
-          "id": "c",
           "text": "Israel nunca recebeu libertação alguma"
         },
         {
+          "id": "c",
+          "text": "Deus libertou e enviou; o povo calou e corrompeu"
+        },
+        {
           "id": "d",
-          "text": "Os nazireus pediram vinho ao Senhor"
+          "text": "Os profetas foram sempre bem acolhidos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "deram vinho aos nazireus",
       "feedbackCorrect": "Deus libertou e suscitou enviados; o povo corrompeu e calou.",
       "feedbackWrong": {
-        "a": "2:12 manda: Não profetizem.",
-        "c": "2:10 lembra o êxodo e o deserto.",
-        "d": "O povo deu vinho aos nazireus, corrompendo-os."
+        "a": "O povo deu vinho aos nazireus, corrompendo-os.",
+        "b": "2:10 lembra o êxodo e o deserto.",
+        "d": "2:12 manda: Não profetizem."
       },
       "hint": "Compare 2:10–11 com o \"Mas\" de 2:12.",
       "learningObjective": "Relacionar graça passada e rejeição presente.",
@@ -561,7 +561,7 @@
       "feedbackWrong": {
         "default": "Judá primeiro; rejeição dos enviados por último."
       },
-      "hint": "Comece por Judá; o silenciamento fecha.",
+      "hint": "Note como o juízo da lei desprezada alcança quem oprime o justo e recusa os enviados.",
       "learningObjective": "Seguir o movimento do oráculo duplo.",
       "evidence": [
         "Amós 2:4–12"
@@ -583,26 +583,26 @@
       "options": [
         {
           "id": "a",
-          "text": "nazireus"
+          "text": "reis"
         },
         {
           "id": "b",
-          "text": "anjos"
+          "text": "nazireus"
         },
         {
           "id": "c",
-          "text": "reis"
+          "text": "anjos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "deram vinho aos nazireus",
       "feedbackCorrect": "Deram vinho aos nazireus, corrompendo o consagrado.",
       "feedbackWrong": {
-        "b": "\"Anjos\" não aparece em 2:12.",
-        "c": "\"Reis\" não é o objeto dessa frase."
+        "a": "\"Reis\" não é o objeto dessa frase.",
+        "c": "\"Anjos\" não aparece em 2:12."
       },
-      "hint": "É a palavra depois de \"vinho aos\".",
+      "hint": "Note quem recebeu o vinho na fala que cala os profetas.",
       "learningObjective": "Lembrar quem foi corrompido com vinho.",
       "evidence": [
         "Amós 2:12"
@@ -631,24 +631,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não torcer o direito"
-        },
-        {
-          "id": "b",
           "text": "Vender o justo é lícito"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sandálias sem valor moral"
+        },
+        {
+          "id": "c",
+          "text": "Não torcer o direito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os justos são vendidos por dinheiro",
       "feedbackCorrect": "Nos dois textos, torcer o direito do justo é pecado grave.",
       "feedbackWrong": {
-        "b": "Os textos condenam torcer o direito.",
-        "c": "O preço baixo mostra desprezo pelo necessitado."
+        "a": "Os textos condenam torcer o direito.",
+        "b": "O preço baixo mostra desprezo pelo necessitado."
       },
       "hint": "Compare a venda do justo e o direito.",
       "learningObjective": "Relacionar a opressão de Amós à Lei.",
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pó da terra"
+          "text": "santo nome"
         },
         {
           "id": "b",
@@ -715,18 +715,18 @@
         },
         {
           "id": "c",
-          "text": "santo nome"
+          "text": "pó da terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "profanando o meu santo nome",
       "feedbackCorrect": "Profanam o santo nome do Senhor.",
       "feedbackWrong": {
-        "a": "\"Pó da terra\" descreve a opressão, não o que é profanado.",
-        "b": "\"Caminho\" dos mansos é pervertido, não o nome."
+        "b": "\"Caminho\" dos mansos é pervertido, não o nome.",
+        "c": "\"Pó da terra\" descreve a opressão, não o que é profanado."
       },
-      "hint": "Procure o fim do versículo.",
+      "hint": "Olhe o que pai e filho mancham ao tomar a mesma jovem.",
       "learningObjective": "Sustentar a profanação do nome com o texto.",
       "evidence": [
         "Amós 2:7"
@@ -755,7 +755,7 @@
         },
         {
           "id": "c",
-          "text": "O povo da aliança também responde por opressão"
+          "text": "O povo da aliança responde por opressão"
         },
         {
           "id": "d",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Siga: Amós 2, Miqueias 3 e Atos 7."
       },
-      "hint": "Parta de Amós e avance.",
+      "hint": "Compare a recusa dos enviados com a denúncia dos príncipes e o resumo da resistência.",
       "learningObjective": "Ver a rejeição dos enviados no fio bíblico.",
       "evidence": [
         "Amós 2:11–12",
@@ -839,23 +839,23 @@
       "options": [
         {
           "id": "a",
-          "text": "muros"
+          "text": "justos"
         },
         {
           "id": "b",
-          "text": "justos"
+          "text": "muros"
         },
         {
           "id": "c",
           "text": "anjos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os justos são vendidos por dinheiro",
       "feedbackCorrect": "Justos é o termo que carrega a injustiça de Israel.",
       "feedbackWrong": {
-        "a": "\"Muros\" não é quem é vendido.",
+        "b": "\"Muros\" não é quem é vendido.",
         "c": "\"Anjos\" não aparece em 2:6."
       },
       "hint": "É o sujeito de \"são vendidos\".",
@@ -887,24 +887,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Acolher toda profecia"
+          "text": "Silêncio sem culpa"
         },
         {
           "id": "b",
-          "text": "Resistir aos enviados"
+          "text": "Acolher toda profecia"
         },
         {
           "id": "c",
-          "text": "Silêncio sem culpa"
+          "text": "Resistir aos enviados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "disseram aos profetas: Não profetizem",
       "feedbackCorrect": "Nos dois textos, o povo resiste aos enviados de Deus.",
       "feedbackWrong": {
-        "a": "Os textos mostram rejeição, não acolhida plena.",
-        "c": "Calar os enviados é tratado como pecado."
+        "a": "Calar os enviados é tratado como pecado.",
+        "b": "Os textos mostram rejeição, não acolhida plena."
       },
       "hint": "Compare o tratamento dos profetas.",
       "learningObjective": "Ligar o silenciamento em Amós à resistência em Atos.",

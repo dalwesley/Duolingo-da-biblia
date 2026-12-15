@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "falta"
+          "text": "tentados"
         },
         {
           "id": "b",
-          "text": "tentados"
+          "text": "falta"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "restaurá-lo com espírito de brandura",
       "feedbackCorrect": "A restauração é com espírito de brandura.",
       "feedbackWrong": {
-        "a": "Falta é o problema do caído.",
-        "b": "Tentados é o risco de quem restaura."
+        "a": "Tentados é o risco de quem restaura.",
+        "b": "Falta é o problema do caído."
       },
       "hint": "Veja o modo da restauração.",
       "learningObjective": "Identificar o espírito de brandura.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida eterna"
+          "text": "Corrupção"
         },
         {
           "id": "b",
-          "text": "Engano"
+          "text": "Vida eterna"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Corrupção"
+          "text": "Engano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "do Espírito colherá vida eterna",
       "feedbackCorrect": "A semeadura para o Espírito colhe vida eterna.",
       "feedbackWrong": {
-        "b": "Engano é de quem se julga alguma coisa.",
+        "a": "Corrupção é da carne.",
         "c": "Zombaria é o aviso sobre Deus.",
-        "d": "Corrupção é da carne."
+        "d": "Engano é de quem se julga alguma coisa."
       },
       "hint": "Leia o fim do contraste.",
       "learningObjective": "Ver a colheita do Espírito.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cargas"
+          "text": "zombarias"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "zombarias"
+          "text": "cargas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Levem as cargas uns dos outros",
       "feedbackCorrect": "Cargas é o que se leva mutuamente.",
       "feedbackWrong": {
-        "b": "Corrupção é colheita da carne.",
-        "c": "Zombaria é sobre Deus."
+        "a": "Zombaria é sobre Deus.",
+        "b": "Corrupção é colheita da carne."
       },
       "hint": "Veja o objeto de Levem.",
       "learningObjective": "Lembrar a palavra cargas.",
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Zombar de Deus"
+          "text": "Semeadura para a carne"
         },
         {
           "id": "b",
-          "text": "Semeadura para a carne"
+          "text": "Zombar de Deus"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Levem as cargas uns dos outros",
       "feedbackCorrect": "O cuidado mútuo cumpre a lei de Cristo.",
       "feedbackWrong": {
-        "a": "Zombar é o aviso negativo.",
-        "b": "Carne colhe corrupção."
+        "a": "Carne colhe corrupção.",
+        "b": "Zombar é o aviso negativo."
       },
       "hint": "Ligue restauração e cargas.",
       "learningObjective": "Ligar o contexto ao levar cargas.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "carne"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "Pois"
+          "text": "carne"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "Pois"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas aquele que semeia para o Espírito",
       "feedbackCorrect": "O mas introduz a semeadura para o Espírito.",
       "feedbackWrong": {
-        "a": "Carne é o primeiro lado.",
-        "b": "Pois abre a explicação."
+        "b": "Carne é o primeiro lado.",
+        "c": "Pois abre a explicação."
       },
       "hint": "Procure a conjunção do segundo lado.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Restaurar com brandura e levar cargas cumprem o cuidado mútuo"
+          "text": "Cargas anulam a lei de Cristo"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Cargas anulam a lei de Cristo"
+          "text": "Brandura exclui levar cargas"
         },
         {
           "id": "d",
-          "text": "Brandura exclui levar cargas"
+          "text": "Brandura e cargas: o cuidado mútuo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Levem as cargas uns dos outros",
       "feedbackCorrect": "Brandura e cargas formam o cuidado mútuo.",
       "feedbackWrong": {
+        "a": "Levar cargas cumpre a lei de Cristo.",
         "b": "Há cuidado para não ser tentado.",
-        "c": "Levar cargas cumpre a lei de Cristo.",
-        "d": "As duas ordens caminham juntas."
+        "c": "As duas ordens caminham juntas."
       },
       "hint": "Una 6:1 e 6:2.",
       "learningObjective": "Relacionar restauração e cargas.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela restauração."
       },
-      "hint": "Pense no fluxo: restaurar, cargas, semear.",
+      "hint": "O cuidado com o outro e o campo escolhido formam um só.",
       "learningObjective": "Ordenar restauração, cargas e semeadura.",
       "evidence": [
         "Gálatas 6:1–10"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "provar"
+          "text": "semear"
         },
         {
           "id": "b",
-          "text": "zombar"
+          "text": "provar"
         },
         {
           "id": "c",
-          "text": "semear"
+          "text": "zombar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tudo o que o homem semear, isso também colherá",
       "feedbackCorrect": "Semear introduz a regra da colheita.",
       "feedbackWrong": {
-        "a": "Provar aparece em 6:4.",
-        "b": "Zombar é o que não se faz de Deus."
+        "b": "Provar aparece em 6:4.",
+        "c": "Zombar é o que não se faz de Deus."
       },
       "hint": "Veja o verbo da regra.",
       "learningObjective": "Lembrar o verbo da semeadura.",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Família da fé"
+          "text": "Quem semeia colhe"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Quem semeia colhe"
+          "text": "Família da fé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "do Espírito colherá vida eterna",
       "feedbackCorrect": "Ambos ligam semeadura e colheita.",
       "feedbackWrong": {
-        "a": "Família da fé é de 6:10.",
-        "b": "Brandura é de 6:1."
+        "b": "Brandura é de 6:1.",
+        "c": "Família da fé é de 6:10."
       },
       "hint": "Compare semear e colher.",
       "learningObjective": "Ligar a regra da semeadura.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cuidado mútuo e semeadura no Espírito colhem vida"
-        },
-        {
-          "id": "b",
-          "text": "Carne e Espírito colhem o mesmo"
-        },
-        {
-          "id": "c",
           "text": "Só o indivíduo importa; sem cargas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Fazer o bem é opcional"
+        },
+        {
+          "id": "c",
+          "text": "Carne e Espírito colhem o mesmo"
+        },
+        {
+          "id": "d",
+          "text": "Cuidado mútuo e semeadura no Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "semeia para o Espírito, do Espírito colherá vida eterna",
       "feedbackCorrect": "Cargas, brandura e semeadura no Espírito formam o cuidado.",
       "feedbackWrong": {
-        "b": "As colheitas diferem.",
-        "c": "Há cargas mútuas.",
-        "d": "Façamos o bem a todos."
+        "a": "Há cargas mútuas.",
+        "b": "Façamos o bem a todos.",
+        "c": "As colheitas diferem."
       },
       "hint": "Una cargas e semeadura.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -832,35 +832,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gálatas 6:8, complete: semeia para o ___, do Espírito colherá vida eterna.",
-      "prompt": "Em Gálatas 6:8, complete: semeia para o ___, do Espírito colherá vida eterna.",
-      "cue": "Em Gálatas 6:8, complete: semeia para o ___, do Espírito colherá vida eterna.",
+      "question": "Em Gálatas 6:8, complete: da carne colherá ___.",
+      "prompt": "Em Gálatas 6:8, complete: da carne colherá ___.",
+      "cue": "Em Gálatas 6:8, complete: da carne colherá ___.",
       "verseRef": "Gálatas 6:8",
       "passageText": "Pois aquele que semeia para a sua própria carne, da carne colherá corrupção; mas aquele que semeia para o Espírito, do Espírito colherá vida eterna.",
-      "template": "Pois aquele que semeia para a sua própria carne, da carne colherá corrupção; mas aquele que semeia para o ___, do Espírito colherá vida eterna.",
+      "template": "Pois aquele que semeia para a sua própria carne, da carne colherá ___; mas aquele que semeia para o Espírito, do Espírito colherá vida eterna.",
       "options": [
         {
           "id": "a",
-          "text": "brandura"
+          "text": "glória"
         },
         {
           "id": "b",
-          "text": "falta"
+          "text": "corrupção"
         },
         {
           "id": "c",
-          "text": "Espírito"
+          "text": "vida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "semeia para o Espírito, do Espírito colherá vida eterna",
-      "feedbackCorrect": "Espírito é o campo da semeadura que colhe vida eterna.",
+      "feedbackCorrect": "Da carne se colhe corrupção.",
       "feedbackWrong": {
-        "a": "Brandura é o modo de restaurar em 6:1.",
-        "b": "Falta é o problema do caído."
+        "a": "Glória não é a colheita da carne.",
+        "c": "Vida eterna é a colheita do outro campo."
       },
-      "hint": "Veja o campo oposto à carne.",
+      "hint": "O fruto podre do campo da carne.",
       "learningObjective": "Lembrar o termo da semeadura no Espírito.",
       "evidence": [
         "Gálatas 6:8"
@@ -889,23 +889,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Levar as fraquezas uns dos outros"
+          "text": "Colheita da carne"
         },
         {
           "id": "b",
-          "text": "Colheita da carne"
+          "text": "Levar as fraquezas uns dos outros"
         },
         {
           "id": "c",
           "text": "Zombar de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Levem as cargas uns dos outros",
       "feedbackCorrect": "Ambos mandam levar o peso do outro.",
       "feedbackWrong": {
-        "b": "Carne colhe corrupção.",
+        "a": "Carne colhe corrupção.",
         "c": "Zombar é o aviso negativo."
       },
       "hint": "Compare o levar o peso do outro.",

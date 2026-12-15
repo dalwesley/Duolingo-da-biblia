@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "true": "Releia 16:19."
       },
-      "hint": "Veja onde está a testemunha.",
+      "hint": "Quem defende a causa está nas alturas.",
       "learningObjective": "Observar a testemunha de Jó.",
       "evidence": [
         "Jó 16:19"
@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "céu"
-        },
-        {
-          "id": "b",
           "text": "alturas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "causa"
+        },
+        {
+          "id": "c",
+          "text": "céu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a minha testemunha está no céu",
       "feedbackCorrect": "A testemunha está no céu.",
       "feedbackWrong": {
-        "b": "Alturas é onde está quem defende; a testemunha está no céu.",
-        "c": "Causa é o que se defende."
+        "a": "Alturas é onde está quem defende; a testemunha está no céu.",
+        "b": "Causa é o que se defende."
       },
       "hint": "Veja o fim da primeira frase.",
       "learningObjective": "Identificar o lugar da testemunha.",
@@ -245,19 +245,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há violência"
+          "text": "Inocência"
         },
         {
           "id": "b",
-          "text": "Há sangue"
+          "text": "Há armas"
         },
         {
           "id": "c",
-          "text": "Há ouro"
+          "text": "Há sangue"
         },
         {
           "id": "d",
-          "text": "Há armas"
+          "text": "Há ouro"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "Não há violência nas minhas mãos",
       "feedbackCorrect": "Jó afirma mãos sem violência.",
       "feedbackWrong": {
-        "b": "O texto nega violência.",
-        "c": "Não há ouro.",
-        "d": "Não há armas."
+        "b": "Não há armas.",
+        "c": "O texto nega violência.",
+        "d": "Não há ouro."
       },
       "hint": "Leia a primeira frase.",
       "learningObjective": "Observar as mãos de Jó.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cilício"
+          "text": "ouro"
         },
         {
           "id": "b",
-          "text": "púrpura"
+          "text": "cilício"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "púrpura"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vesti-me com um cilício",
       "feedbackCorrect": "A veste é cilício.",
       "feedbackWrong": {
-        "b": "Não há púrpura.",
-        "c": "Não há ouro."
+        "a": "Não há ouro.",
+        "c": "Não há púrpura."
       },
       "hint": "Veja o objeto de Vesti-me.",
       "learningObjective": "Lembrar a veste de Jó.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Vitória dos zombadores"
+          "text": "Silêncio eterno no céu"
         },
         {
           "id": "c",
-          "text": "Silêncio eterno no céu"
+          "text": "Vitória dos zombadores"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "a minha testemunha está no céu",
       "feedbackCorrect": "A testemunha no céu é a defesa.",
       "feedbackWrong": {
-        "b": "Os amigos zombam.",
-        "c": "Há testemunha, não silêncio."
+        "b": "Há testemunha, não silêncio.",
+        "c": "Os amigos zombam."
       },
       "hint": "Pense no lugar da defesa.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "false": "Una 16:19 e 16:20."
       },
-      "hint": "Compare amigos e testemunha.",
+      "hint": "Os olhos se desfazem; há defesa nas alturas.",
       "learningObjective": "Compreender o contraste.",
       "evidence": [
         "Jó 16:19–20"
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "anos"
         },
         {
           "id": "b",
-          "text": "anos"
+          "text": "Porque"
         },
         {
           "id": "c",
           "text": "caminho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque em poucos anos",
       "feedbackCorrect": "Porque introduz a causa.",
       "feedbackWrong": {
-        "b": "Anos medem o tempo.",
+        "a": "Anos medem o tempo.",
         "c": "Caminho é o destino."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Lembre o motivo do prazo curto sem retorno.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Jó 16:22"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Contrasta zombaria dos amigos com defesa no céu"
+          "text": "Diz que Jó não chora"
         },
         {
           "id": "b",
-          "text": "Afirma que os amigos são a testemunha"
+          "text": "Contrasta zombaria dos amigos com defesa no céu"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Diz que Jó não chora"
+          "text": "Afirma que os amigos são a testemunha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a minha testemunha está no céu",
       "feedbackCorrect": "Céu e zombaria se contrapõem.",
       "feedbackWrong": {
-        "b": "16:20 diz que zombam.",
+        "a": "16:20 fala de lágrimas.",
         "c": "16:19 afirma a defesa.",
-        "d": "16:20 fala de lágrimas."
+        "d": "16:20 diz que zombam."
       },
       "hint": "Compare os dois versículos.",
       "learningObjective": "Relacionar zombaria e testemunha.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cilício."
       },
-      "hint": "Pense: choro → testemunha → intercessão.",
+      "hint": "Siga o abatimento e o auxílio que ele procura fora da terra.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 16:15–22"
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "interceder"
+          "text": "ocultar"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "ocultar"
+          "text": "interceder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "interceder por mim diante de Deus",
       "feedbackCorrect": "A palavra é interceder.",
       "feedbackWrong": {
-        "b": "Zombam está em 16:20.",
-        "c": "Ocultar está em 16:18."
+        "a": "Ocultar está em 16:18.",
+        "b": "Zombam está em 16:20."
       },
       "hint": "Veja o verbo do desejo.",
       "learningObjective": "Lembrar o desejo de Jó.",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Advogado junto ao Pai"
+          "text": "Templo sem luz"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Templo sem luz"
+          "text": "Advogado junto ao Pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem defende a minha causa nas alturas",
       "feedbackCorrect": "Nos dois textos, há defesa junto a Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de leis.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "b": "Não há lista de leis."
       },
       "hint": "Compare a defesa nas alturas.",
       "learningObjective": "Relacionar a testemunha a 1 João.",
@@ -712,26 +712,26 @@
       "options": [
         {
           "id": "a",
-          "text": "nas alturas"
+          "text": "minha testemunha"
         },
         {
           "id": "b",
-          "text": "agora sabeis"
+          "text": "nas alturas"
         },
         {
           "id": "c",
-          "text": "minha testemunha"
+          "text": "agora sabeis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "defende a minha causa nas alturas",
       "feedbackCorrect": "Nas alturas sustenta a defesa.",
       "feedbackWrong": {
-        "b": "Agora sabeis introduz a declaração.",
-        "c": "Testemunha nomeia quem defende."
+        "a": "Testemunha nomeia quem defende.",
+        "c": "Agora sabeis introduz a declaração."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no lugar onde a causa é defendida.",
       "learningObjective": "Sustentar a leitura da defesa.",
       "evidence": [
         "Jó 16:19"
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "No meio da acusação, Jó ergue os olhos ao céu"
+          "text": "Não há desejo de intercessão"
         },
         {
           "id": "b",
-          "text": "Os amigos são a testemunha fiel"
-        },
-        {
-          "id": "c",
           "text": "Jó confessa violência nas mãos"
         },
         {
+          "id": "c",
+          "text": "Os amigos são a testemunha fiel"
+        },
+        {
           "id": "d",
-          "text": "Não há desejo de intercessão"
+          "text": "No cerco Jó olha para o céu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a minha testemunha está no céu",
       "feedbackCorrect": "Testemunha e intercessão sustentam a leitura.",
       "feedbackWrong": {
-        "b": "16:20 diz que zombam.",
-        "c": "16:17 nega violência.",
-        "d": "16:21 deseja intercessão."
+        "a": "16:21 deseja intercessão.",
+        "b": "16:17 nega violência.",
+        "c": "16:20 diz que zombam."
       },
       "hint": "Una 16:19 e 16:21.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó."
       },
-      "hint": "Siga: testemunha → advogado → intercessão.",
+      "hint": "Siga a voz do sofredor e o ofício que outros textos reconhecem.",
       "learningObjective": "Ver o fio da defesa.",
       "evidence": [
         "Jó 16:19",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "testemunha"
+          "text": "cilício"
         },
         {
           "id": "b",
@@ -852,16 +852,16 @@
         },
         {
           "id": "c",
-          "text": "cilício"
+          "text": "testemunha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a minha testemunha está no céu",
       "feedbackCorrect": "O termo é testemunha.",
       "feedbackWrong": {
-        "b": "Zombadores estão na terra.",
-        "c": "Cilício está em 16:15."
+        "a": "Cilício está em 16:15.",
+        "b": "Zombadores estão na terra."
       },
       "hint": "Veja o sujeito da declaração.",
       "learningObjective": "Lembrar o termo teológico.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus intercede sempre"
+          "text": "Conquista de cidades"
         },
         {
           "id": "b",
-          "text": "Lista de sacerdotes"
+          "text": "Jesus intercede sempre"
         },
         {
           "id": "c",
-          "text": "Conquista de cidades"
+          "text": "Lista de sacerdotes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "interceder por mim diante de Deus",
       "feedbackCorrect": "Nos dois textos, há intercessão diante de Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de sacerdotes.",
-        "c": "Não se fala de conquista."
+        "a": "Não se fala de conquista.",
+        "c": "Não há lista de sacerdotes."
       },
       "hint": "Compare o desejo de intercessão.",
       "learningObjective": "Ligar o desejo a Hebreus.",

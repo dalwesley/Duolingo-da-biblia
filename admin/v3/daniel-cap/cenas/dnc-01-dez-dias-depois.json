@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vinho"
-        },
-        {
-          "id": "b",
           "text": "legumes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "iguarias"
+        },
+        {
+          "id": "c",
+          "text": "vinho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dando-lhes em troca legumes",
       "feedbackCorrect": "Em troca das iguarias e do vinho, receberam legumes.",
       "feedbackWrong": {
-        "a": "O vinho foi retirado, não dado em troca.",
-        "c": "As iguarias foram retiradas, não dadas em troca."
+        "b": "As iguarias foram retiradas, não dadas em troca.",
+        "c": "O vinho foi retirado, não dado em troca."
       },
       "hint": "Procure o alimento no fim do versículo.",
       "learningObjective": "Identificar o alimento da troca.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mais saudáveis e mais robustos"
+          "text": "Iguais aos magos do reino"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Iguais aos magos do reino"
+          "text": "Mais saudáveis e mais robustos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "mais saudáveis e estavam mais robustos",
       "feedbackCorrect": "Pareciam mais saudáveis e robustos do que os que comiam as iguarias.",
       "feedbackWrong": {
+        "a": "A comparação com magos vem depois, em 1:20.",
         "b": "O texto fala de saúde e robustez, não de doença.",
-        "c": "O texto diz o contrário: estavam melhores.",
-        "d": "A comparação com magos vem depois, em 1:20."
+        "c": "O texto diz o contrário: estavam melhores."
       },
       "hint": "Compare o estado deles com o dos outros jovens.",
       "learningObjective": "Observar o resultado visível da prova.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Saber concedido por Deus"
+          "text": "Recusa de servir o rei"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Recusa de servir o rei"
+          "text": "Saber concedido por Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
       "feedbackCorrect": "No exílio, o saber dos quatro vem de Deus, não só da corte.",
       "feedbackWrong": {
-        "b": "O texto aponta Deus como doador do saber.",
-        "c": "Eles passam a servir diante do rei (1:19)."
+        "a": "Eles passam a servir diante do rei (1:19).",
+        "b": "O texto aponta Deus como doador do saber."
       },
       "hint": "Veja quem concede o conhecimento.",
       "learningObjective": "Ligar 1:17 ao dom de Deus no exílio.",
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "falou"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "falou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém, entre todos",
       "feedbackCorrect": "\"Porém\" vira a cena: o rei fala, mas ninguém se iguala.",
       "feedbackWrong": {
         "a": "\"Servir\" é o resultado, não o marcador.",
-        "b": "\"Falou\" descreve a ação do rei, não o contraste."
+        "c": "\"Falou\" descreve a ação do rei, não o contraste."
       },
       "hint": "É a palavra curta depois da fala do rei.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -506,11 +506,11 @@
         },
         {
           "id": "c",
-          "text": "Só Nabucodonosor concede o discernimento"
+          "text": "Os magos ensinam os quatro em segredo"
         },
         {
           "id": "d",
-          "text": "Os magos ensinam os quatro em segredo"
+          "text": "Só Nabucodonosor concede o discernimento"
         }
       ],
       "correctOptionId": "a",
@@ -519,8 +519,8 @@
       "feedbackCorrect": "O saber que o rei mede vem do que Deus concedeu antes.",
       "feedbackWrong": {
         "b": "1:17 atribui o saber a Deus.",
-        "c": "Quem concede é Deus, não o rei.",
-        "d": "O texto não fala de ensino secreto dos magos."
+        "c": "O texto não fala de ensino secreto dos magos.",
+        "d": "Quem concede é Deus, não o rei."
       },
       "hint": "Compare quem dá o saber e o que o rei constata.",
       "learningObjective": "Relacionar o dom de Deus ao resultado na corte.",
@@ -593,11 +593,11 @@
         },
         {
           "id": "b",
-          "text": "roubou"
+          "text": "vendeu"
         },
         {
           "id": "c",
-          "text": "vendeu"
+          "text": "roubou"
         }
       ],
       "correctOptionId": "a",
@@ -605,8 +605,8 @@
       "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
       "feedbackCorrect": "Deus lhes concedeu: o verbo carrega a ação doadora.",
       "feedbackWrong": {
-        "b": "\"Roubou\" não aparece; Deus concede o saber.",
-        "c": "\"Vendeu\" não aparece; Deus concede o saber."
+        "b": "\"Vendeu\" não aparece; Deus concede o saber.",
+        "c": "\"Roubou\" não aparece; Deus concede o saber."
       },
       "hint": "É o verbo ligado a Deus no início do versículo.",
       "learningObjective": "Lembrar o verbo da concessão divina.",
@@ -637,24 +637,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria pedida a Deus"
-        },
-        {
-          "id": "b",
           "text": "Recusa de todo aprendizado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sabedoria só da corte"
+        },
+        {
+          "id": "c",
+          "text": "Sabedoria pedida a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
       "feedbackCorrect": "Nos dois textos, a sabedoria é pedida e recebida de Deus.",
       "feedbackWrong": {
-        "b": "O saber é concedido e buscado, não recusado.",
-        "c": "Os textos apontam Deus, não a corte, como fonte."
+        "a": "O saber é concedido e buscado, não recusado.",
+        "b": "Os textos apontam Deus, não a corte, como fonte."
       },
       "hint": "Compare a origem da sabedoria.",
       "learningObjective": "Relacionar o dom em Daniel ao pedido em Tiago.",
@@ -717,11 +717,11 @@
         },
         {
           "id": "b",
-          "text": "quatro jovens"
+          "text": "cultura"
         },
         {
           "id": "c",
-          "text": "cultura"
+          "text": "quatro jovens"
         }
       ],
       "correctOptionId": "a",
@@ -729,8 +729,8 @@
       "evidenceSpan": "discernimento em todas as visões e sonhos",
       "feedbackCorrect": "A Daniel foi dado discernimento em visões e sonhos.",
       "feedbackWrong": {
-        "b": "\"Quatro jovens\" são os receptores comuns do saber.",
-        "c": "\"Cultura\" faz parte do saber comum, não do dom exclusivo."
+        "b": "\"Cultura\" faz parte do saber comum, não do dom exclusivo.",
+        "c": "\"Quatro jovens\" são os receptores comuns do saber."
       },
       "hint": "Procure o que só Daniel recebe no versículo.",
       "learningObjective": "Sustentar com o texto o dom especial de Daniel.",
@@ -753,7 +753,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a dieta explica todo o desempenho na corte"
+          "text": "Deus se afastou e eles venceram sozinhos"
         },
         {
           "id": "b",
@@ -765,7 +765,7 @@
         },
         {
           "id": "d",
-          "text": "Deus se afastou e eles venceram sozinhos"
+          "text": "Só a dieta explica todo o desempenho na corte"
         }
       ],
       "correctOptionId": "b",
@@ -773,9 +773,9 @@
       "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
       "feedbackCorrect": "A fidelidade no exílio encontra resposta no dom de Deus, não só em técnica humana.",
       "feedbackWrong": {
-        "a": "1:17 atribui o saber a Deus.",
+        "a": "O texto mostra Deus ativo concedendo.",
         "c": "O rei constata; quem concede é Deus.",
-        "d": "O texto mostra Deus ativo concedendo."
+        "d": "1:17 atribui o saber a Deus."
       },
       "hint": "Compare cada opção com quem concede o saber.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -845,24 +845,24 @@
       "options": [
         {
           "id": "a",
-          "text": "coroa"
-        },
-        {
-          "id": "b",
           "text": "sabedoria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "riqueza"
+        },
+        {
+          "id": "c",
+          "text": "coroa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "conhecimento e sabedoria",
       "feedbackCorrect": "Deus concede conhecimento e sabedoria — o termo carrega o sentido da cena.",
       "feedbackWrong": {
-        "a": "\"Coroa\" não aparece em 1:17.",
-        "c": "\"Riqueza\" não é o que 1:17 destaca."
+        "b": "\"Riqueza\" não é o que 1:17 destaca.",
+        "c": "\"Coroa\" não aparece em 1:17."
       },
       "hint": "É uma das duas palavras do que Deus concede.",
       "learningObjective": "Lembrar o termo-chave do dom.",
@@ -893,23 +893,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Do Senhor vem o saber"
+          "text": "Magos ensinam a Torah"
         },
         {
           "id": "b",
-          "text": "Magos ensinam a Torah"
+          "text": "Do Senhor vem o saber"
         },
         {
           "id": "c",
           "text": "Saber nasce do acaso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
       "feedbackCorrect": "Nos dois textos, do Senhor vem o conhecimento e a sabedoria.",
       "feedbackWrong": {
-        "b": "Nenhum dos textos aponta magos como fonte.",
+        "a": "Nenhum dos textos aponta magos como fonte.",
         "c": "Os textos atribuem o saber a Deus."
       },
       "hint": "Compare a origem do saber.",

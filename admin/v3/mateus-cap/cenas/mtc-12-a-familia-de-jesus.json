@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "No meio da multidão"
+          "text": "Lá fora, com desejo de falar"
         },
         {
           "id": "b",
-          "text": "Lá fora, com desejo de falar"
+          "text": "Entre os discípulos"
         },
         {
           "id": "c",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Entre os discípulos"
+          "text": "No meio da multidão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "estão lá fora e querem falar contigo",
       "feedbackCorrect": "Alguém avisa que eles estão lá fora e querem falar com Jesus.",
       "feedbackWrong": {
-        "a": "A multidão ouvia Jesus; a mãe e os irmãos não estavam nela.",
+        "b": "Os discípulos aparecem depois; o aviso fala de quem está fora.",
         "c": "A casa varrida pertence ao aviso anterior, não a este lugar.",
-        "d": "Os discípulos aparecem depois; o aviso fala de quem está fora."
+        "d": "A multidão ouvia Jesus; a mãe e os irmãos não estavam nela."
       },
       "hint": "Ouça o recado que alguém traz a Jesus.",
       "learningObjective": "Localizar a mãe e os irmãos no momento em que avisam Jesus.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "desocupada"
+          "text": "fechada"
         },
         {
           "id": "b",
-          "text": "fechada"
+          "text": "desocupada"
         },
         {
           "id": "c",
           "text": "habitada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a encontra desocupada, varrida e ornamentada",
       "feedbackCorrect": "Ao voltar, ele acha a casa desocupada, varrida e ornamentada.",
       "feedbackWrong": {
-        "b": "Não se fala em casa fechada; fala-se em casa sem morador.",
+        "a": "Não se fala em casa fechada; fala-se em casa sem morador.",
         "c": "Não estava habitada: o texto diz que não havia morador."
       },
       "hint": "É o primeiro estado da casa depois que ele volta.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "Laço só de sangue"
+          "text": "Família pela vontade"
         },
         {
           "id": "c",
-          "text": "Família pela vontade"
+          "text": "Laço só de sangue"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faz a vontade de meu Pai celeste",
       "feedbackCorrect": "Os parentes estavam fora; a família aqui nasce da vontade do Pai.",
       "feedbackWrong": {
         "a": "A casa vazia é outra parte; este verso fala de família.",
-        "b": "O sangue ficou de fora; o versículo aponta outro critério."
+        "c": "O sangue ficou de fora; o versículo aponta outro critério."
       },
       "hint": "Relacione quem estava fora com o critério do verso.",
       "learningObjective": "Ligar Mateus 12:50 ao fato de a família de sangue estar fora.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "celeste"
+          "text": "Pois"
         },
         {
           "id": "b",
-          "text": "todo"
+          "text": "celeste"
         },
         {
           "id": "c",
-          "text": "Pois"
+          "text": "todo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pois todo aquele que faz a vontade",
       "feedbackCorrect": "Pois dá a razão do gesto: a família é quem faz a vontade do Pai.",
       "feedbackWrong": {
-        "a": "Celeste qualifica o Pai; não explica o gesto anterior.",
-        "b": "Todo alarga quem entra; a razão está na palavra que abre."
+        "b": "Celeste qualifica o Pai; não explica o gesto anterior.",
+        "c": "Todo alarga quem entra; a razão está na palavra que abre."
       },
       "hint": "A palavra que explica o gesto está no início da frase.",
       "learningObjective": "Reconhecer a palavra que marca a causa em Mateus 12:50.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Fazer a vontade do Pai celeste"
-        },
-        {
-          "id": "b",
-          "text": "Ter nascido na mesma casa"
-        },
-        {
-          "id": "c",
           "text": "Deixar a casa varrida e vazia"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Fazer a vontade do Pai celeste"
+        },
+        {
+          "id": "c",
           "text": "Ser quem ficou esperando fora"
+        },
+        {
+          "id": "d",
+          "text": "Ter nascido na mesma casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faz a vontade de meu Pai celeste",
       "feedbackCorrect": "O Pois explica: quem faz a vontade do Pai é irmão, irmã e mãe.",
       "feedbackWrong": {
-        "b": "O nascimento não é o critério; o texto fala da vontade do Pai.",
-        "c": "A casa varrida não explica este gesto de Jesus.",
-        "d": "Quem estava fora era outra gente; o critério é outro."
+        "a": "A casa varrida não explica este gesto de Jesus.",
+        "c": "Quem estava fora era outra gente; o critério é outro.",
+        "d": "O nascimento não é o critério; o texto fala da vontade do Pai."
       },
       "hint": "Leia a frase que dá a razão logo após o gesto.",
       "learningObjective": "Relacionar o gesto de Jesus com o critério da vontade do Pai.",
@@ -586,23 +586,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pior"
+          "text": "diferente"
         },
         {
           "id": "b",
-          "text": "diferente"
+          "text": "pior"
         },
         {
           "id": "c",
           "text": "melhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "torna-se pior do que o inicial",
       "feedbackCorrect": "Com os sete espíritos, o estado final fica pior do que o inicial.",
       "feedbackWrong": {
-        "b": "Não é só uma mudança: o texto compara o fim com o início.",
+        "a": "Não é só uma mudança: o texto compara o fim com o início.",
         "c": "A casa estava arrumada, mas o estado do homem não melhora."
       },
       "hint": "Veja como o fim do homem se compara com o começo.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Varrer a casa vazia"
-        },
-        {
-          "id": "b",
           "text": "Chamar sem obedecer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Praticar a vontade do Pai"
+        },
+        {
+          "id": "c",
+          "text": "Varrer a casa vazia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faz a vontade de meu Pai celeste",
       "feedbackCorrect": "Os dois textos unem a mesma exigência: fazer a vontade do Pai.",
       "feedbackWrong": {
-        "a": "Mateus 7:21 não fala da casa; fala da vontade do Pai.",
-        "b": "O elo não é o chamado vazio; é quem pratica a vontade."
+        "a": "O elo não é o chamado vazio; é quem pratica a vontade.",
+        "c": "Mateus 7:21 não fala da casa; fala da vontade do Pai."
       },
       "hint": "Compare o que os dois textos pedem diante do Pai.",
       "learningObjective": "Relacionar o critério de Mateus 12:50 com Mateus 7:21.",
@@ -754,11 +754,11 @@
         },
         {
           "id": "b",
-          "text": "Estar perto no momento do gesto"
+          "text": "Jesus recusa a mãe que o procura"
         },
         {
           "id": "c",
-          "text": "Jesus recusa a mãe que o procura"
+          "text": "Estar perto no momento do gesto"
         },
         {
           "id": "d",
@@ -771,8 +771,8 @@
       "feedbackCorrect": "O critério da família é fazer a vontade do Pai celeste.",
       "feedbackWrong": {
         "a": "O sangue não fecha a lista; o texto abre para quem faz a vontade.",
-        "b": "O gesto aponta gente, mas o critério escrito é a vontade do Pai.",
-        "c": "Não há recusa da mãe; há um critério para ser mãe e irmão."
+        "b": "Não há recusa da mãe; há um critério para ser mãe e irmão.",
+        "c": "O gesto aponta gente, mas o critério escrito é a vontade do Pai."
       },
       "hint": "Veja o critério que vem antes de irmão, irmã e mãe.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a família de Jesus.",
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vontade"
+          "text": "obra"
         },
         {
           "id": "b",
-          "text": "palavra"
+          "text": "vontade"
         },
         {
           "id": "c",
-          "text": "obra"
+          "text": "palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faz a vontade de meu Pai celeste",
       "feedbackCorrect": "Vontade é o termo que diz quem é irmão, irmã e mãe.",
       "feedbackWrong": {
-        "b": "Aqui o termo não é palavra; é o que se faz diante do Pai.",
-        "c": "O texto não fala em obra; fala no que o Pai quer."
+        "a": "O texto não fala em obra; fala no que o Pai quer.",
+        "c": "Aqui o termo não é palavra; é o que se faz diante do Pai."
       },
       "hint": "É o que a pessoa faz em relação ao Pai celeste.",
       "learningObjective": "Lembrar o termo que carrega o critério da família de Jesus.",
@@ -890,23 +890,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Família pela vontade de Deus"
+          "text": "Casa varrida sem perigo"
         },
         {
           "id": "b",
-          "text": "Casa varrida sem perigo"
+          "text": "Família pela vontade de Deus"
         },
         {
           "id": "c",
           "text": "Parentes no centro da cena"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis aqui minha mãe e meus irmãos",
       "feedbackCorrect": "Marcos mostra a mesma cena: família é quem faz a vontade de Deus.",
       "feedbackWrong": {
-        "b": "A casa varrida não é o assunto de Marcos; o assunto é a família.",
+        "a": "A casa varrida não é o assunto de Marcos; o assunto é a família.",
         "c": "Os parentes não ficam no centro; Jesus aponta quem está com ele."
       },
       "hint": "Veja a quem Jesus aponta e qual critério ele dá.",

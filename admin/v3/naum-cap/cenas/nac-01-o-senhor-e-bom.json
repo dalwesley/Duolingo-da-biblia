@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Para se irar"
+          "text": "Para ouvir o mar"
         },
         {
           "id": "b",
@@ -253,20 +253,20 @@
         },
         {
           "id": "c",
-          "text": "Para ouvir o mar"
+          "text": "Para se irar"
         },
         {
           "id": "d",
           "text": "Para esquecer o culpado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor é lento para se irar",
       "feedbackCorrect": "Ele é lento para se irar, mas grande em poder.",
       "feedbackWrong": {
+        "a": "Ele repreende o mar; não é lentidão para ouvi-lo.",
         "b": "O texto não fala de salvar Nínive.",
-        "c": "Ele repreende o mar; não é lentidão para ouvi-lo.",
         "d": "Ele jamais considera inocente o culpado."
       },
       "hint": "Veja o começo do versículo.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "amigo"
+          "text": "servo"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "servo"
+          "text": "amigo"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "jamais considera inocente o culpado",
       "feedbackCorrect": "Ele não considera inocente o culpado.",
       "feedbackWrong": {
-        "a": "\"Amigo\" não aparece nessa frase.",
-        "c": "\"Servo\" não aparece nessa frase."
+        "a": "\"Servo\" não aparece nessa frase.",
+        "c": "\"Amigo\" não aparece nessa frase."
       },
       "hint": "É o substantivo no fim dessa frase.",
       "learningObjective": "Lembrar quem não é inocentado.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Inocência automática de Nínive"
+          "text": "Fim de toda angústia humana"
         },
         {
           "id": "c",
-          "text": "Fim de toda angústia humana"
+          "text": "Inocência automática de Nínive"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "conhece os que nele se refugiam",
       "feedbackCorrect": "No juízo sobre Nínive, há abrigo para quem se refugia nele.",
       "feedbackWrong": {
-        "b": "O culpado não é considerado inocente.",
-        "c": "Há dia da angústia; o Senhor é fortaleza nele."
+        "b": "Há dia da angústia; o Senhor é fortaleza nele.",
+        "c": "O culpado não é considerado inocente."
       },
       "hint": "Veja quem o Senhor conhece.",
       "learningObjective": "Ligar juízo e refúgio.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "lento"
         },
         {
           "id": "b",
-          "text": "lento"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "nuvens"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lento para se irar, mas grande em poder",
       "feedbackCorrect": "\"Mas\" marca o contraste: lento, mas grande em poder.",
       "feedbackWrong": {
-        "b": "\"Lento\" é o primeiro polo, não o marcador.",
+        "a": "\"Lento\" é o primeiro polo, não o marcador.",
         "c": "\"Nuvens\" aparece depois, na imagem da marcha."
       },
       "hint": "É a palavra entre lentidão e poder.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Furor contra o culpado; fortaleza para quem se refugia"
+          "text": "O furor e a bondade se anulam"
         },
         {
           "id": "b",
-          "text": "Só bondade, sem nenhum juízo"
-        },
-        {
-          "id": "c",
           "text": "Só furor, sem nenhum abrigo"
         },
         {
+          "id": "c",
+          "text": "Só bondade, sem nenhum juízo"
+        },
+        {
           "id": "d",
-          "text": "O furor e a bondade se anulam"
+          "text": "Ira ao culpado e força ao refugiado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O Senhor é bom, é fortaleza no dia da angústia",
       "feedbackCorrect": "O furor é irresistível contra o adversário; a bondade abriga quem se refugia.",
       "feedbackWrong": {
-        "b": "Há furor e vingança no trecho.",
-        "c": "1:7 afirma bondade e fortaleza.",
-        "d": "O texto apresenta os dois lados, não anulação."
+        "a": "O texto apresenta os dois lados, não anulação.",
+        "b": "1:7 afirma bondade e fortaleza.",
+        "c": "Há furor e vingança no trecho."
       },
       "hint": "Ligue 1:6 a 1:7.",
       "learningObjective": "Relacionar furor e fortaleza.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Zelo primeiro; a fortaleza fecha."
       },
-      "hint": "Comece pelo Deus zeloso.",
+      "hint": "O zelo que não inocenta o culpado ainda é abrigo.",
       "learningObjective": "Seguir o movimento do caráter do Senhor.",
       "evidence": [
         "Naum 1:2–7"
@@ -592,20 +592,20 @@
         },
         {
           "id": "b",
-          "text": "grande"
+          "text": "curto"
         },
         {
           "id": "c",
-          "text": "curto"
+          "text": "grande"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas grande em poder",
       "feedbackCorrect": "Ele é grande em poder.",
       "feedbackWrong": {
         "a": "\"Fraco\" é o oposto do texto.",
-        "c": "\"Curto\" não descreve o poder."
+        "b": "\"Curto\" não descreve o poder."
       },
       "hint": "É o adjetivo ligado a poder.",
       "learningObjective": "Lembrar o adjetivo do poder.",
@@ -712,26 +712,26 @@
       "options": [
         {
           "id": "a",
-          "text": "nele se refugiam"
+          "text": "é bom"
         },
         {
           "id": "b",
-          "text": "dia da angústia"
+          "text": "nele se refugiam"
         },
         {
           "id": "c",
-          "text": "é bom"
+          "text": "dia da angústia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "conhece os que nele se refugiam",
       "feedbackCorrect": "Ele conhece os que nele se refugiam.",
       "feedbackWrong": {
-        "b": "O dia da angústia é o tempo, não o grupo.",
-        "c": "\"É bom\" abre o versículo; o fim fala de quem se refugia."
+        "a": "\"É bom\" abre o versículo; o fim fala de quem se refugia.",
+        "c": "O dia da angústia é o tempo, não o grupo."
       },
-      "hint": "Procure o fim do versículo.",
+      "hint": "A fortaleza vale no dia da angústia.",
       "learningObjective": "Sustentar com o texto quem é conhecido.",
       "evidence": [
         "Naum 1:7"
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Julga o culpado e abriga quem nele se refugia"
+          "text": "Trata Nínive e os fiéis do mesmo modo"
         },
         {
           "id": "b",
@@ -760,21 +760,21 @@
         },
         {
           "id": "c",
-          "text": "Só se ira e não conhece ninguém"
+          "text": "Julga o culpado e abriga quem nele se refugia"
         },
         {
           "id": "d",
-          "text": "Trata Nínive e os fiéis do mesmo modo"
+          "text": "Só se ira e não conhece ninguém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor é bom, é fortaleza no dia da angústia",
       "feedbackCorrect": "Ele julga o culpado e abriga quem nele se refugia.",
       "feedbackWrong": {
+        "a": "Há sentença sobre Nínive e abrigo aos que se refugiam.",
         "b": "Há furor e vingança no texto.",
-        "c": "Ele conhece os que nele se refugiam.",
-        "d": "Há sentença sobre Nínive e abrigo aos que se refugiam."
+        "d": "Ele conhece os que nele se refugiam."
       },
       "hint": "Ligue 1:3 e 1:7.",
       "learningObjective": "Escolher a leitura de juízo com refúgio.",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fogem"
+          "text": "refugiam"
         },
         {
           "id": "b",
-          "text": "refugiam"
+          "text": "fogem"
         },
         {
           "id": "c",
           "text": "esquecem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "conhece os que nele se refugiam",
       "feedbackCorrect": "Eles se refugiam nele.",
       "feedbackWrong": {
-        "a": "\"Fogem\" não é o verbo do fim de 1:7.",
+        "b": "\"Fogem\" não é o verbo do fim de 1:7.",
         "c": "\"Esquecem\" é o oposto da confiança."
       },
       "hint": "É o verbo no fim do versículo.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor abriga seu povo"
-        },
-        {
-          "id": "b",
           "text": "Senhor abandona Sião"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Senhor inocenta Nínive"
+        },
+        {
+          "id": "c",
+          "text": "Senhor abriga seu povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é fortaleza no dia da angústia",
       "feedbackCorrect": "Nos dois textos, o Senhor é abrigo do seu povo no dia terrível.",
       "feedbackWrong": {
-        "b": "Os textos afirmam abrigo, não abandono.",
-        "c": "Nínive é julgada; o abrigo é para quem se refugia."
+        "a": "Os textos afirmam abrigo, não abandono.",
+        "b": "Nínive é julgada; o abrigo é para quem se refugia."
       },
       "hint": "Compare fortaleza e refúgio.",
       "learningObjective": "Ligar Naum ao refúgio em Joel.",

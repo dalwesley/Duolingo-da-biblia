@@ -200,7 +200,7 @@
       "feedbackWrong": {
         "false": "Releia Êxodo 1:17: elas temeram a Deus."
       },
-      "hint": "A quem elas temeram?",
+      "hint": "Repare no motivo de deixarem viver os meninos.",
       "learningObjective": "Rever o temor das parteiras.",
       "evidence": [
         "Êxodo 1:17"
@@ -221,23 +221,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sifrá"
+          "text": "rei"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "Sifrá"
         },
         {
           "id": "c",
           "text": "Puá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se chamava Sifrá",
       "feedbackCorrect": "Sifrá é a primeira nomeada.",
       "feedbackWrong": {
-        "b": "O rei falou; o nome é Sifrá.",
+        "a": "O rei falou; o nome é Sifrá.",
         "c": "Puá é a segunda."
       },
       "hint": "Dois nomes próprios no versículo.",
@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Já o sirvo de coração"
-        },
-        {
-          "id": "b",
-          "text": "Israel pode partir hoje"
-        },
-        {
-          "id": "c",
           "text": "Ele é meu aliado"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Já o sirvo de coração"
+        },
+        {
+          "id": "c",
           "text": "Não conheço o Senhor"
+        },
+        {
+          "id": "d",
+          "text": "Israel pode partir hoje"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não conheço o Senhor",
       "feedbackCorrect": "A rejeição é explícita.",
       "feedbackWrong": {
-        "a": "Ele rejeita.",
-        "b": "Ele não deixa ir.",
-        "c": "Não."
+        "a": "Não.",
+        "b": "Ele rejeita.",
+        "d": "Ele não deixa ir."
       },
       "hint": "A frase de recusa.",
       "learningObjective": "Rever a resposta de Faraó.",
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem de lançar."
       },
-      "hint": "A fuga vem por último.",
+      "hint": "O animal no chão explica o recuo.",
       "learningObjective": "Rever o primeiro sinal.",
       "evidence": [
         "Êxodo 4:3"
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ouro"
-        },
-        {
-          "id": "b",
           "text": "bordão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "livro"
+        },
+        {
+          "id": "c",
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Um bordão",
       "feedbackCorrect": "Ele respondeu: um bordão.",
       "feedbackWrong": {
-        "a": "Não é ouro.",
-        "c": "Não é livro."
+        "b": "Não é livro.",
+        "c": "Não é ouro."
       },
       "hint": "Resposta de Moisés.",
       "learningObjective": "Lembrar o objeto do sinal.",
@@ -403,11 +403,11 @@
         },
         {
           "id": "b",
-          "text": "Israel vence sozinho"
+          "text": "Faraó já se rendeu"
         },
         {
           "id": "c",
-          "text": "Faraó já se rendeu"
+          "text": "Israel vence sozinho"
         }
       ],
       "correctOptionId": "a",
@@ -415,8 +415,8 @@
       "evidenceSpan": "vos libertarei das cargas do Egito",
       "feedbackCorrect": "A promessa responde à opressão.",
       "feedbackWrong": {
-        "b": "Quem liberta é o Senhor.",
-        "c": "Ainda não."
+        "b": "Ainda não.",
+        "c": "Quem liberta é o Senhor."
       },
       "hint": "Compare gemidos e promessa.",
       "learningObjective": "Ligar opressão e promessa.",
@@ -537,7 +537,7 @@
       "feedbackWrong": {
         "false": "Releia: Para que creiam."
       },
-      "hint": "Leia o \"Para que\".",
+      "hint": "Note a finalidade dos sinais para a fé do povo.",
       "learningObjective": "Compreender o propósito dos sinais.",
       "evidence": [
         "Êxodo 4:5"
@@ -558,24 +558,24 @@
       "options": [
         {
           "id": "a",
-          "text": "antes"
+          "text": "meninos"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "antes"
         },
         {
           "id": "c",
-          "text": "meninos"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "As parteiras, porém, temeram",
       "feedbackCorrect": "\"Porém\" vira a cena para o temor a Deus.",
       "feedbackWrong": {
-        "a": "Antes introduz a ação.",
-        "c": "Meninos são salvos; o marcador é porém."
+        "a": "Meninos são salvos; o marcador é porém.",
+        "b": "Antes introduz a ação."
       },
       "hint": "Palavra curta após parteiras.",
       "learningObjective": "Reconhecer o contraste.",
@@ -598,11 +598,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Tomados por povo, saberão que Ele os tira"
+          "text": "O conhecimento vem de Faraó"
         },
         {
           "id": "b",
-          "text": "O conhecimento vem de Faraó"
+          "text": "Tomados por povo, saberão que Ele os tira"
         },
         {
           "id": "c",
@@ -613,16 +613,16 @@
           "text": "Ser povo dispensa conhecer a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sabereis que eu sou o Senhor vosso Deus",
       "feedbackCorrect": "A relação povo–Deus inclui saber quem os tira.",
       "feedbackWrong": {
-        "b": "Não.",
+        "a": "Não.",
         "c": "O saber liga-se à saída.",
         "d": "O texto une povo e conhecimento."
       },
-      "hint": "Leia o \"sabereis\".",
+      "hint": "Note o saber que nasce de ser povo e de sair do Egito.",
       "learningObjective": "Relacionar aliança e conhecimento.",
       "evidence": [
         "Êxodo 6:7"
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "Comece pelas parteiras."
       },
-      "hint": "Faraó vem depois dos sinais.",
+      "hint": "O temor das parteiras contrasta com a recusa do rei.",
       "learningObjective": "Compreender o arco do bloco.",
       "evidence": [
         "Êxodo 1:17",
@@ -689,7 +689,7 @@
       "options": [
         {
           "id": "a",
-          "text": "creiam"
+          "text": "fugir"
         },
         {
           "id": "b",
@@ -697,16 +697,16 @@
         },
         {
           "id": "c",
-          "text": "fugir"
+          "text": "creiam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Para que creiam",
       "feedbackCorrect": "Para que creiam que o Senhor apareceu.",
       "feedbackWrong": {
-        "b": "Não é calar.",
-        "c": "O verbo é creiam."
+        "a": "O verbo é creiam.",
+        "b": "Não é calar."
       },
       "hint": "Verbo após \"Para que\".",
       "learningObjective": "Lembrar o verbo do propósito.",
@@ -737,7 +737,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aliança com Faraó"
+          "text": "Temor a Deus na opressão"
         },
         {
           "id": "b",
@@ -745,16 +745,16 @@
         },
         {
           "id": "c",
-          "text": "Temor a Deus na opressão"
+          "text": "Aliança com Faraó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temeram a Deus",
       "feedbackCorrect": "Parteiras e pais de Moisés: temor sob ameaça.",
       "feedbackWrong": {
-        "a": "Não há aliança com Faraó.",
-        "b": "Ainda não é a fuga."
+        "b": "Ainda não é a fuga.",
+        "c": "Não há aliança com Faraó."
       },
       "hint": "O que une os dois textos?",
       "learningObjective": "Relacionar temor sob opressão.",
@@ -782,20 +782,20 @@
         },
         {
           "id": "b",
-          "text": "Para que"
+          "text": "Abraão"
         },
         {
           "id": "c",
-          "text": "Abraão"
+          "text": "Para que"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Para que creiam",
       "feedbackCorrect": "\"Para que\" introduz o objetivo.",
       "feedbackWrong": {
         "a": "É o conteúdo da fé.",
-        "c": "Abraão nomeia o Deus."
+        "b": "Abraão nomeia o Deus."
       },
       "hint": "Começo do versículo.",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -841,7 +841,7 @@
       "feedbackWrong": {
         "default": "Ser povo vem depois do resgate."
       },
-      "hint": "A relação povo–Deus fecha.",
+      "hint": "Tirar as cargas e resgatar com braço leva Israel a ser povo.",
       "learningObjective": "Compreender a ordem das promessas.",
       "evidence": [
         "Êxodo 6:6",
@@ -877,7 +877,7 @@
       "feedbackWrong": {
         "true": "Releia Êxodo 5:2."
       },
-      "hint": "O que Faraó declara?",
+      "hint": "Note a frase de Faraó sobre conhecer o Senhor.",
       "learningObjective": "Corrigir leitura sobre Faraó.",
       "evidence": [
         "Êxodo 5:2"
@@ -898,7 +898,7 @@
       "options": [
         {
           "id": "a",
-          "text": "meu povo"
+          "text": "Egito"
         },
         {
           "id": "b",
@@ -906,16 +906,16 @@
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "meu povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu vos tomarei por meu povo",
       "feedbackCorrect": "Ele toma Israel por seu povo.",
       "feedbackWrong": {
-        "b": "Cargas são o que deixam.",
-        "c": "Egito é a origem."
+        "a": "Egito é a origem.",
+        "b": "Cargas são o que deixam."
       },
       "hint": "Por meu ___.",
       "learningObjective": "Sustentar a relação povo–Deus.",
@@ -938,29 +938,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A libertação depende só de Moisés"
+          "text": "Ouve, chama e promete libertar"
         },
         {
           "id": "b",
-          "text": "Sinais não têm propósito"
-        },
-        {
-          "id": "c",
           "text": "Faraó já era aliado do Senhor"
         },
         {
+          "id": "c",
+          "text": "Sinais não têm propósito"
+        },
+        {
           "id": "d",
-          "text": "Deus ouve, chama e promete libertar apesar da rejeição"
+          "text": "A libertação depende só de Moisés"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vos libertarei das cargas do Egito",
       "feedbackCorrect": "Do temor das parteiras à promessa: Deus age.",
       "feedbackWrong": {
-        "a": "O Senhor liberta.",
-        "b": "Sinais são para crer.",
-        "c": "Ele não conhece o Senhor."
+        "b": "Ele não conhece o Senhor.",
+        "c": "Sinais são para crer.",
+        "d": "O Senhor liberta."
       },
       "hint": "Una 1:17, 4:5 e 6:6.",
       "learningObjective": "Escolher a leitura do bloco.",
@@ -1007,7 +1007,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa em Êxodo 6."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "A promessa de libertar reaparece em Estêvão e nos sinais de João.",
       "learningObjective": "Ver o fio da libertação.",
       "evidence": [
         "Êxodo 6:6",
@@ -1031,7 +1031,7 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
+          "text": "templo"
         },
         {
           "id": "b",
@@ -1039,7 +1039,7 @@
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "trono"
         }
       ],
       "correctOptionId": "b",
@@ -1047,8 +1047,8 @@
       "evidenceSpan": "este é o meu nome eternamente",
       "feedbackCorrect": "Este é o meu nome eternamente.",
       "feedbackWrong": {
-        "a": "Não é trono.",
-        "c": "Não é templo."
+        "a": "Não é templo.",
+        "c": "Não é trono."
       },
       "hint": "Meu ___ eternamente.",
       "learningObjective": "Lembrar a revelação do nome.",
@@ -1083,20 +1083,20 @@
         },
         {
           "id": "b",
-          "text": "Queda de Jericó"
+          "text": "Sinais para crer"
         },
         {
           "id": "c",
-          "text": "Sinais para crer"
+          "text": "Queda de Jericó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que creiam",
       "feedbackCorrect": "Nos dois, sinais apontam para a fé.",
       "feedbackWrong": {
         "a": "Não é o tema.",
-        "b": "Outra história."
+        "c": "Outra história."
       },
       "hint": "Objetivo comum dos sinais?",
       "learningObjective": "Ligar sinais em Êxodo e João.",
@@ -1120,7 +1120,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não conheço"
+          "text": "Israel"
         },
         {
           "id": "b",
@@ -1128,16 +1128,16 @@
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "Não conheço"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não conheço o Senhor",
       "feedbackCorrect": "A frase-chave é: Não conheço o Senhor.",
       "feedbackWrong": {
-        "b": "Voz é o que ele não ouve.",
-        "c": "Israel é quem ele não deixa ir."
+        "a": "Israel é quem ele não deixa ir.",
+        "b": "Voz é o que ele não ouve."
       },
       "hint": "Começo da segunda frase.",
       "learningObjective": "Sustentar a rejeição no texto.",

@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "entregou"
+          "text": "Amom"
         },
         {
           "id": "b",
@@ -208,18 +208,18 @@
         },
         {
           "id": "c",
-          "text": "Amom"
+          "text": "entregou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Amom",
       "feedbackCorrect": "Isso: \"Amom\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja qual povo fica diante de Abisai.",
       "learningObjective": "Identificar Amom.",
       "evidence": [
         "2 Samuel 10:10"
@@ -432,7 +432,7 @@
       "feedbackWrong": {
         "false": "O trecho está no versículo."
       },
-      "hint": "Compare com o palco.",
+      "hint": "Veja em quem Joabe deixa o resultado da luta.",
       "learningObjective": "Ver a entrega do resultado.",
       "evidence": [
         "2 Samuel 10:12"
@@ -445,35 +445,35 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em 2 Samuel 10:12, toque o marcador de causa.",
-      "prompt": "Em 2 Samuel 10:12, toque o marcador de causa.",
-      "cue": "Em 2 Samuel 10:12, toque o marcador de causa.",
+      "question": "Em 2 Samuel 10:12, toque por quem Joabe chama a lutar.",
+      "prompt": "Em 2 Samuel 10:12, toque por quem Joabe chama a lutar.",
+      "cue": "Em 2 Samuel 10:12, toque por quem Joabe chama a lutar.",
       "verseRef": "2 Samuel 10:12",
       "passageText": "Esforça-te pois, lutemos com bravura pelo nosso povo e pelas cidades do nosso Deus; e que o Senhor faça o que lhe aprouver.",
       "options": [
         {
           "id": "a",
-          "text": "Esforça"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "lutemos"
+          "text": "nosso"
         },
         {
           "id": "c",
-          "text": "nosso"
+          "text": "lutemos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Esforça",
+      "evidenceSpan": "povo",
       "feedbackCorrect": "O texto aponta para esse trecho.",
       "feedbackWrong": {
         "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Tocar o pois.",
+      "hint": "Veja quem eles defendem, além das cidades.",
+      "learningObjective": "Tocar por quem Joabe chama a lutar.",
       "evidence": [
         "2 Samuel 10:12"
       ]
@@ -493,7 +493,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada um foge sozinho"
+          "text": "Ajuda mútua e o Senhor no fim"
         },
         {
           "id": "b",
@@ -501,21 +501,21 @@
         },
         {
           "id": "c",
-          "text": "Joabe ignora Abisai"
+          "text": "Cada um foge sozinho"
         },
         {
           "id": "d",
-          "text": "Ajuda mútua e esforço, com o desfecho no Senhor"
+          "text": "Joabe ignora Abisai"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que o Senhor faça o que lhe aprouver",
       "feedbackCorrect": "Coragem com confiança.",
       "feedbackWrong": {
-        "a": "Há pacto de ajuda.",
         "b": "Há o Senhor.",
-        "c": "Há Abisai."
+        "c": "Há pacto de ajuda.",
+        "d": "Há Abisai."
       },
       "hint": "Una ajuda e aprouver.",
       "learningObjective": "Compreender a lógica.",
@@ -708,26 +708,26 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "povo"
         },
         {
           "id": "c",
           "text": "nosso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Senhor",
       "feedbackCorrect": "Isso: \"Senhor\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja a quem Joabe deixa o resultado.",
       "learningObjective": "Tocar Senhor.",
       "evidence": [
         "2 Samuel 10:12"
@@ -748,28 +748,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Amom prova que o Senhor falhou"
-        },
-        {
-          "id": "b",
           "text": "Só estratégia basta sem Deus"
         },
         {
+          "id": "b",
+          "text": "Coragem humana, desfecho com o Senhor"
+        },
+        {
           "id": "c",
-          "text": "Coragem humana com o desfecho nas mãos do Senhor"
+          "text": "Amom prova que o Senhor falhou"
         },
         {
           "id": "d",
           "text": "Fé dispensa qualquer luta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lutemos com bravura pelo nosso povo",
       "feedbackCorrect": "Esforço e entrega.",
       "feedbackWrong": {
-        "a": "Amom foge.",
-        "b": "Há o Senhor.",
+        "a": "Há o Senhor.",
+        "c": "Amom foge.",
         "d": "Há luta."
       },
       "hint": "Una bravura e aprouver.",

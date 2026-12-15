@@ -208,24 +208,24 @@
       "options": [
         {
           "id": "a",
-          "text": "jejum"
+          "text": "terra"
         },
         {
           "id": "b",
-          "text": "anciãos"
+          "text": "jejum"
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "anciãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Santificai um jejum",
       "feedbackCorrect": "Um jejum deve ser santificado antes do clamor.",
       "feedbackWrong": {
-        "b": "Os anciãos são convocados; não são o que se santifica.",
-        "c": "A terra é o lugar dos habitantes, não o objeto santificado."
+        "a": "A terra é o lugar dos habitantes, não o objeto santificado.",
+        "c": "Os anciãos são convocados; não são o que se santifica."
       },
       "hint": "É o objeto do primeiro verbo.",
       "learningObjective": "Identificar o jejum no chamado de 1:14.",
@@ -248,11 +248,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O refúgio do seu povo"
+          "text": "Um deserto sem água"
         },
         {
           "id": "b",
-          "text": "Um inimigo de Sião"
+          "text": "O refúgio do seu povo"
         },
         {
           "id": "c",
@@ -260,17 +260,17 @@
         },
         {
           "id": "d",
-          "text": "Um deserto sem água"
+          "text": "Um inimigo de Sião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor será o refúgio do seu povo",
       "feedbackCorrect": "O Senhor será o refúgio do seu povo e a fortaleza de Israel.",
       "feedbackWrong": {
-        "b": "Ele habita em Sião e abriga o povo.",
+        "a": "O deserto é o destino de Edom, não do Senhor.",
         "c": "Ele brama e faz ouvir a voz.",
-        "d": "O deserto é o destino de Edom, não do Senhor."
+        "d": "Ele habita em Sião e abriga o povo."
       },
       "hint": "Olhe o que vem depois do tremor.",
       "learningObjective": "Observar o Senhor como refúgio.",
@@ -329,35 +329,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Joel 3:14, no vale de que nome há multidões?",
-      "prompt": "Em Joel 3:14, no vale de que nome há multidões?",
-      "cue": "Em Joel 3:14, no vale de que nome há multidões?",
+      "question": "Em Joel 3:14, o que faz o Dia do Senhor neste vale?",
+      "prompt": "Em Joel 3:14, o que faz o Dia do Senhor neste vale?",
+      "cue": "Em Joel 3:14, o que faz o Dia do Senhor neste vale?",
       "verseRef": "Joel 3:14",
       "passageText": "Multidões, multidões no vale da Decisão! Porque o Dia do Senhor se aproxima, neste vale da Decisão.",
-      "template": "Multidões, multidões no vale da ___! Porque o Dia do Senhor se aproxima, neste vale da Decisão.",
+      "template": "Multidões, multidões no vale da Decisão! Porque o Dia do Senhor se ___, neste vale da Decisão.",
       "options": [
         {
           "id": "a",
-          "text": "Decisão"
+          "text": "demora"
         },
         {
           "id": "b",
-          "text": "Cedros"
+          "text": "aproxima"
         },
         {
           "id": "c",
-          "text": "Túmulo"
+          "text": "afasta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "vale da Decisão",
-      "feedbackCorrect": "As multidões estão no vale da Decisão.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o Dia do Senhor se aproxima",
+      "feedbackCorrect": "O Dia do Senhor se aproxima neste vale.",
       "feedbackWrong": {
-        "b": "\"Cedros\" não é o nome do vale em 3:14.",
-        "c": "\"Túmulo\" não aparece em 3:14."
+        "a": "Não há demora; o Dia se aproxima.",
+        "c": "O texto não diz que o Dia se afasta."
       },
-      "hint": "É o nome próprio depois de \"vale da\".",
+      "hint": "O prazo anunciado não se estica.",
       "learningObjective": "Lembrar o nome do vale.",
       "evidence": [
         "Joel 3:14"
@@ -426,26 +426,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fonte"
+          "text": "mosto"
         },
         {
           "id": "b",
-          "text": "mosto"
+          "text": "fonte"
         },
         {
           "id": "c",
           "text": "leite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sairá uma fonte da casa do Senhor",
       "feedbackCorrect": "Uma fonte sai da casa do Senhor e rega o vale.",
       "feedbackWrong": {
-        "b": "O mosto destila dos montes; não é o que sai da casa.",
+        "a": "O mosto destila dos montes; não é o que sai da casa.",
         "c": "O leite mana dos outeiros; não sai da casa."
       },
-      "hint": "Procure o que sai da casa.",
+      "hint": "A água que rega Sitim.",
       "learningObjective": "Identificar a fonte da casa do Senhor.",
       "evidence": [
         "Joel 3:18"
@@ -653,7 +653,7 @@
       "feedbackWrong": {
         "default": "Comece pelo jejum; o refúgio vem por último."
       },
-      "hint": "Comece pelo lamento; o refúgio fecha.",
+      "hint": "O jejum e a trombeta cabem no vale onde o povo se abriga.",
       "learningObjective": "Seguir o arco da etapa.",
       "evidence": [
         "Joel 1:14",
@@ -677,7 +677,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "quase"
         },
         {
           "id": "b",
@@ -685,16 +685,16 @@
         },
         {
           "id": "c",
-          "text": "quase"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "jardim do Éden, mas atrás dele, um deserto",
       "feedbackCorrect": "\"Mas\" liga o Éden diante ao deserto atrás.",
       "feedbackWrong": {
-        "b": "\"Logo\" não marca o contraste em 2:3.",
-        "c": "\"Quase\" não aparece em 2:3."
+        "a": "\"Quase\" não aparece em 2:3.",
+        "b": "\"Logo\" não marca o contraste em 2:3."
       },
       "hint": "É a palavra curta entre as duas imagens da terra.",
       "learningObjective": "Lembrar o marcador de contraste em 2:3.",
@@ -724,23 +724,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Dia do Senhor e trevas"
+          "text": "Dia só de luz plena"
         },
         {
           "id": "b",
-          "text": "Dia só de luz plena"
+          "text": "Dia do Senhor e trevas"
         },
         {
           "id": "c",
           "text": "Dia sem juízo algum"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Dia de escuridão e densas trevas",
       "feedbackCorrect": "Nos dois textos, o Dia do Senhor se liga a trevas.",
       "feedbackWrong": {
-        "b": "Os textos falam de escuridão e trevas.",
+        "a": "Os textos falam de escuridão e trevas.",
         "c": "O Dia traz juízo, não ausência dele."
       },
       "hint": "Compare a imagem do Dia.",
@@ -765,7 +765,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "sempre"
         },
         {
           "id": "b",
@@ -773,16 +773,16 @@
         },
         {
           "id": "c",
-          "text": "sempre"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Judá, porém, será habitada para sempre",
       "feedbackCorrect": "\"Porém\" separa Judá da desolação das nações.",
       "feedbackWrong": {
-        "b": "\"Judá\" é o sujeito; o contraste está na palavra seguinte.",
-        "c": "\"Sempre\" descreve a duração, não o contraste."
+        "a": "\"Sempre\" descreve a duração, não o contraste.",
+        "b": "\"Judá\" é o sujeito; o contraste está na palavra seguinte."
       },
       "hint": "É a palavra entre vírgulas depois de Judá.",
       "learningObjective": "Reconhecer o contraste em 3:20.",
@@ -828,7 +828,7 @@
       "feedbackWrong": {
         "default": "Bramido primeiro; refúgio por último."
       },
-      "hint": "O refúgio vem depois do tremor.",
+      "hint": "O rugido em Sião faz tremer e ainda abriga o povo.",
       "learningObjective": "Seguir o contraste interno de 3:16.",
       "evidence": [
         "Joel 3:16"
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "refúgio"
+          "text": "bramará"
         },
         {
           "id": "b",
-          "text": "tremerão"
+          "text": "refúgio"
         },
         {
           "id": "c",
-          "text": "bramará"
+          "text": "tremerão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor será o refúgio do seu povo",
       "feedbackCorrect": "\"Refúgio\" sustenta que o Senhor abriga o povo no Dia.",
       "feedbackWrong": {
-        "b": "\"Tremerão\" descreve o cosmos, não o abrigo.",
-        "c": "\"Bramará\" é juízo; o abrigo vem depois."
+        "a": "\"Bramará\" é juízo; o abrigo vem depois.",
+        "c": "\"Tremerão\" descreve o cosmos, não o abrigo."
       },
       "hint": "Procure a palavra de abrigo depois de \"será o\".",
       "learningObjective": "Sustentar o Senhor como refúgio com o texto.",
@@ -924,29 +924,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Dia chama ao arrependimento e oferece refúgio"
-        },
-        {
-          "id": "b",
-          "text": "O Dia está longe e não exige resposta"
-        },
-        {
-          "id": "c",
           "text": "O Senhor só julga e nunca abriga"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O Dia chama ao arrependimento e oferece refúgio"
+        },
+        {
+          "id": "c",
           "text": "A praga é só agrícola, sem clamor"
+        },
+        {
+          "id": "d",
+          "text": "O Dia está longe e não exige resposta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "clamai ao Senhor",
       "feedbackCorrect": "O Dia chama ao arrependimento e oferece o Senhor como refúgio.",
       "feedbackWrong": {
-        "b": "O texto afirma que o Dia está próximo.",
-        "c": "Joel 3:16 afirma o refúgio.",
-        "d": "Joel 1:14 manda jejuar e clamar."
+        "a": "Joel 3:16 afirma o refúgio.",
+        "c": "Joel 1:14 manda jejuar e clamar.",
+        "d": "O texto afirma que o Dia está próximo."
       },
       "hint": "Una jejum, trombeta e refúgio.",
       "learningObjective": "Escolher a interpretação do arco da etapa.",
@@ -1016,23 +1016,23 @@
       "options": [
         {
           "id": "a",
-          "text": "trombeta"
+          "text": "colheita"
         },
         {
           "id": "b",
-          "text": "colheita"
+          "text": "trombeta"
         },
         {
           "id": "c",
           "text": "mercado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Toca a trombeta em Sião",
       "feedbackCorrect": "A trombeta é o sinal do alerta do Dia.",
       "feedbackWrong": {
-        "b": "\"Colheita\" não é o sinal em 2:1.",
+        "a": "\"Colheita\" não é o sinal em 2:1.",
         "c": "\"Mercado\" não aparece em 2:1."
       },
       "hint": "É o objeto do primeiro verbo.",
@@ -1068,11 +1068,11 @@
         },
         {
           "id": "b",
-          "text": "Deus abandona Sião"
+          "text": "Só muros humanos bastam"
         },
         {
           "id": "c",
-          "text": "Só muros humanos bastam"
+          "text": "Deus abandona Sião"
         }
       ],
       "correctOptionId": "a",
@@ -1080,8 +1080,8 @@
       "evidenceSpan": "o Senhor será o refúgio do seu povo",
       "feedbackCorrect": "Nos dois textos, Deus é refúgio e força do povo.",
       "feedbackWrong": {
-        "b": "Os textos afirmam refúgio, não abandono.",
-        "c": "O abrigo é o Senhor."
+        "b": "O abrigo é o Senhor.",
+        "c": "Os textos afirmam refúgio, não abandono."
       },
       "hint": "Compare a imagem de abrigo.",
       "learningObjective": "Ligar o refúgio de Joel ao Salmo.",
@@ -1105,23 +1105,23 @@
       "options": [
         {
           "id": "a",
-          "text": "calamidade"
+          "text": "próximo"
         },
         {
           "id": "b",
-          "text": "próximo"
+          "text": "calamidade"
         },
         {
           "id": "c",
           "text": "Todo-Poderoso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "virá como uma calamidade do Todo-Poderoso",
       "feedbackCorrect": "O dia virá como calamidade do Todo-Poderoso.",
       "feedbackWrong": {
-        "b": "\"Próximo\" diz quando o dia está, não como ele virá.",
+        "a": "\"Próximo\" diz quando o dia está, não como ele virá.",
         "c": "\"Todo-Poderoso\" nomeia de quem vem a calamidade, não a comparação."
       },
       "hint": "Procure a comparação no fim do versículo.",

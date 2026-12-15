@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "true": "Releia a segunda metade: o marido também não tem poder sobre o seu corpo."
       },
-      "hint": "Leia a segunda metade do versículo.",
+      "hint": "Note o marido sem poder sobre o próprio corpo.",
       "learningObjective": "Observar que a entrega do corpo no casamento é mútua.",
       "evidence": [
         "1 Coríntios 7:4"
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para a igreja ganhar mais líderes"
-        },
-        {
-          "id": "b",
           "text": "Porque a lei de Moisés exige casamento de todos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Para evitar a impureza"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Para aumentar a herança da família"
+        },
+        {
+          "id": "d",
+          "text": "Para a igreja ganhar mais líderes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por causa da impureza",
       "feedbackCorrect": "O versículo dá o motivo: por causa da impureza, cada um tenha o seu cônjuge.",
       "feedbackWrong": {
-        "a": "Liderança não aparece no versículo; o motivo é a impureza.",
-        "b": "Paulo não cita a lei de Moisés aqui; ele fala de impureza.",
-        "d": "O versículo não fala de herança, mas de impureza."
+        "a": "Paulo não cita a lei de Moisés aqui; ele fala de impureza.",
+        "c": "O versículo não fala de herança, mas de impureza.",
+        "d": "Liderança não aparece no versículo; o motivo é a impureza."
       },
       "hint": "Veja o motivo no começo do versículo.",
       "learningObjective": "Reconhecer o motivo que Paulo dá para o casamento.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "jovens"
-        },
-        {
-          "id": "b",
           "text": "casadas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "viúvas"
+        },
+        {
+          "id": "c",
+          "text": "jovens"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "aos solteiros e às viúvas",
       "feedbackCorrect": "Paulo se dirige aos solteiros e às viúvas.",
       "feedbackWrong": {
-        "a": "Paulo não fala de jovens; a palavra é viúvas.",
-        "b": "O texto diz viúvas; as casadas não são citadas aqui."
+        "a": "O texto diz viúvas; as casadas não são citadas aqui.",
+        "c": "Paulo não fala de jovens; a palavra é viúvas."
       },
       "hint": "Veja quem Paulo cita junto com os solteiros.",
       "learningObjective": "Lembrar a quem Paulo fala em 7:8.",
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O casamento dispensa deveres"
+          "text": "Só o marido tem deveres"
         },
         {
           "id": "b",
-          "text": "Só o marido tem deveres"
+          "text": "O casamento dispensa deveres"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "e da mesma forma a esposa ao seu marido",
       "feedbackCorrect": "O dever vale para os dois: da mesma forma a esposa ao seu marido.",
       "feedbackWrong": {
-        "a": "Paulo fala justamente do que cada um deve ao outro.",
-        "b": "O texto diz que a esposa também deve ao marido."
+        "a": "O texto diz que a esposa também deve ao marido.",
+        "b": "Paulo fala justamente do que cada um deve ao outro."
       },
       "hint": "Veja quem deve, nas duas metades do versículo.",
       "learningObjective": "Ligar 7:3 ao contexto dos deveres mútuos.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "que"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "que"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "pois é melhor casar-se do que viver em chamas",
       "feedbackCorrect": "Pois introduz a razão: é melhor casar-se do que viver em chamas.",
       "feedbackWrong": {
-        "b": "Que liga a orientação de se casar; a razão vem com outra palavra.",
-        "c": "Mas abre o versículo; o motivo vem depois, em outra palavra."
+        "b": "Mas abre o versículo; o motivo vem depois, em outra palavra.",
+        "c": "Que liga a orientação de se casar; a razão vem com outra palavra."
       },
       "hint": "Procure a palavra antes de é melhor.",
       "learningObjective": "Reconhecer o marcador de causa em 7:9.",
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele reconhece que cada pessoa recebe de Deus um dom diferente"
-        },
-        {
-          "id": "b",
           "text": "Ele exige que todos fiquem solteiros como ele"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ele declara o casamento inferior à vida de solteiro"
+        },
+        {
+          "id": "c",
+          "text": "Ele reconhece que cada pessoa recebe de Deus um dom diferente"
         },
         {
           "id": "d",
           "text": "Ele diz que o dom de Deus é só para ele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "no entanto, cada um tem de Deus o seu próprio dom",
       "feedbackCorrect": "O no entanto vira a frase: o desejo de Paulo cede ao dom que cada um recebe.",
       "feedbackWrong": {
-        "b": "Ele diz gostaria, não manda; e reconhece o dom de cada um.",
-        "c": "Paulo não rebaixa o casamento; fala de maneiras diferentes de receber o dom.",
+        "a": "Ele diz gostaria, não manda; e reconhece o dom de cada um.",
+        "b": "Paulo não rebaixa o casamento; fala de maneiras diferentes de receber o dom.",
         "d": "O texto diz que cada um tem de Deus o seu dom, não só Paulo."
       },
       "hint": "Pense na expressão que vira a frase depois do ponto e vírgula.",
@@ -590,23 +590,23 @@
       "options": [
         {
           "id": "a",
-          "text": "concessão"
+          "text": "promessa"
         },
         {
           "id": "b",
-          "text": "promessa"
+          "text": "concessão"
         },
         {
           "id": "c",
           "text": "proibição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isso como uma concessão e não como um mandamento",
       "feedbackCorrect": "Concessão marca o contraste: é orientação cuidadosa, não ordem geral.",
       "feedbackWrong": {
-        "b": "Promessa não aparece; o texto contrasta com mandamento.",
+        "a": "Promessa não aparece; o texto contrasta com mandamento.",
         "c": "Proibição seria ordem; Paulo diz que não é mandamento."
       },
       "hint": "Veja o que Paulo contrasta com mandamento.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Autoridade só do marido"
+          "text": "Independência de cada cônjuge"
         },
         {
           "id": "b",
-          "text": "Entrega mútua dos cônjuges"
+          "text": "Autoridade só do marido"
         },
         {
           "id": "c",
-          "text": "Independência de cada cônjuge"
+          "text": "Entrega mútua dos cônjuges"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "semelhantemente, o marido não tem poder sobre o seu próprio corpo",
       "feedbackCorrect": "Nos dois textos, um se entrega ao outro: a relação é mútua.",
       "feedbackWrong": {
-        "a": "O versículo dá ao marido e à esposa o mesmo tipo de entrega.",
-        "c": "Paulo diz que nenhum tem poder sobre o próprio corpo."
+        "a": "Paulo diz que nenhum tem poder sobre o próprio corpo.",
+        "b": "O versículo dá ao marido e à esposa o mesmo tipo de entrega."
       },
       "hint": "Compare quem se entrega a quem nos dois trechos.",
       "learningObjective": "Relacionar a entrega mútua de Paulo com Efésios.",
@@ -715,24 +715,24 @@
       "options": [
         {
           "id": "a",
-          "text": "como eu sou"
-        },
-        {
-          "id": "b",
           "text": "de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "todos os homens"
+        },
+        {
+          "id": "c",
+          "text": "como eu sou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cada um tem de Deus o seu próprio dom",
       "feedbackCorrect": "O dom vem de Deus: cada um o tem de Deus, não o conquista.",
       "feedbackWrong": {
-        "a": "Como eu sou descreve o estado de Paulo, não de onde vem o dom.",
-        "c": "Todos os homens é o alcance do desejo de Paulo, não a origem do dom."
+        "b": "Todos os homens é o alcance do desejo de Paulo, não a origem do dom.",
+        "c": "Como eu sou descreve o estado de Paulo, não de onde vem o dom."
       },
       "hint": "Procure quem concede, no meio do versículo.",
       "learningObjective": "Sustentar com o texto que o dom vem de Deus.",
@@ -755,29 +755,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem se casa por falta de domínio comete pecado"
+          "text": "Os solteiros são obrigados a nunca se casar"
         },
         {
           "id": "b",
-          "text": "Paulo manda todos os solteiros se casarem logo"
-        },
-        {
-          "id": "c",
           "text": "Permanecer solteiro é bom, mas casar-se é caminho legítimo"
         },
         {
+          "id": "c",
+          "text": "Quem se casa por falta de domínio comete pecado"
+        },
+        {
           "id": "d",
-          "text": "Os solteiros são obrigados a nunca se casar"
+          "text": "Paulo manda todos os solteiros se casarem logo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é melhor casar-se do que viver em chamas",
       "feedbackCorrect": "Paulo chama de bom permanecer solteiro, e diz que casar-se é melhor que viver em chamas.",
       "feedbackWrong": {
-        "a": "O texto não chama de pecado: manda casar quem não consegue se dominar.",
-        "b": "O conselho é condicional: casar-se vale para quem não consegue se dominar.",
-        "d": "Paulo diz seria bom permanecer, mas manda casar quem não se domina."
+        "a": "Paulo diz seria bom permanecer, mas manda casar quem não se domina.",
+        "c": "O texto não chama de pecado: manda casar quem não consegue se dominar.",
+        "d": "O conselho é condicional: casar-se vale para quem não consegue se dominar."
       },
       "hint": "Compare 7:8 com a condição de 7:9.",
       "learningObjective": "Escolher a leitura equilibrada sobre solteirice e casamento.",
@@ -824,7 +824,7 @@
       "feedbackWrong": {
         "default": "Siga: Gênesis 2:24, depois 1 Co 7:3 e por fim Hebreus 13:4."
       },
-      "hint": "Comece pela criação; a honra fecha o fio.",
+      "hint": "Note a união da carne ligada à honra do casamento.",
       "learningObjective": "Ver 7:3 dentro do fio bíblico sobre o casamento.",
       "evidence": [
         "Gênesis 2:24",
@@ -848,24 +848,24 @@
       "options": [
         {
           "id": "a",
-          "text": "destino"
+          "text": "mérito"
         },
         {
           "id": "b",
-          "text": "dom"
+          "text": "destino"
         },
         {
           "id": "c",
-          "text": "mérito"
+          "text": "dom"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cada um tem de Deus o seu próprio dom",
       "feedbackCorrect": "Dom é o termo da cena: algo recebido de Deus, não conquistado.",
       "feedbackWrong": {
-        "a": "Destino sugere algo fixado; o texto fala de dom que Deus dá.",
-        "c": "Mérito seria conquista; o texto diz que o dom vem de Deus."
+        "a": "Mérito seria conquista; o texto diz que o dom vem de Deus.",
+        "b": "Destino sugere algo fixado; o texto fala de dom que Deus dá."
       },
       "hint": "É a palavra-chave que dá nome à cena.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",

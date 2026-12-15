@@ -197,7 +197,7 @@
       "options": [
         {
           "id": "a",
-          "text": "trezentos"
+          "text": "joelhos"
         },
         {
           "id": "b",
@@ -205,16 +205,16 @@
         },
         {
           "id": "c",
-          "text": "joelhos"
+          "text": "trezentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi de trezentos homens",
       "feedbackCorrect": "Trezentos.",
       "feedbackWrong": {
-        "b": "Água é o teste.",
-        "c": "Joelhos descrevem os outros."
+        "a": "Joelhos descrevem os outros.",
+        "b": "Água é o teste."
       },
       "hint": "Veja o número.",
       "learningObjective": "Identificar trezentos.",
@@ -237,29 +237,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ainda há povo demais"
-        },
-        {
-          "id": "b",
           "text": "Falta povo"
         },
         {
+          "id": "b",
+          "text": "Só medrosos ficam"
+        },
+        {
           "id": "c",
-          "text": "Sem prova nas águas"
+          "text": "Ainda há povo demais"
         },
         {
           "id": "d",
-          "text": "Só medrosos ficam"
+          "text": "Sem prova nas águas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ainda há povo demais",
       "feedbackCorrect": "Povo demais.",
       "feedbackWrong": {
-        "b": "Não falta.",
-        "c": "Há prova.",
-        "d": "Medrosos já voltaram."
+        "a": "Não falta.",
+        "b": "Medrosos já voltaram.",
+        "d": "Há prova."
       },
       "hint": "Leia a avaliação.",
       "learningObjective": "Reconhecer o excesso.",
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cevada"
+          "text": "ferro"
         },
         {
           "id": "b",
-          "text": "trigo"
+          "text": "cevada"
         },
         {
           "id": "c",
-          "text": "ferro"
+          "text": "trigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um pão de cevada rolava pelo acampamento",
       "feedbackCorrect": "Cevada.",
       "feedbackWrong": {
-        "b": "Não é trigo.",
-        "c": "Não é ferro."
+        "a": "Não é ferro.",
+        "c": "Não é trigo."
       },
       "hint": "Veja o tipo de pão.",
       "learningObjective": "Lembrar cevada.",
@@ -370,31 +370,31 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O sonho confirma que Deus entrega Midiã a Gideão."
+        "text": "Um pão de cevada derruba a tenda no arraial inimigo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus entrega Midiã"
+          "text": "Gideão perde"
         },
         {
           "id": "b",
-          "text": "Gideão perde"
+          "text": "Deus entrega Midiã"
         },
         {
           "id": "c",
           "text": "Sonho sem sentido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus entregou nas suas mãos os midianitas",
       "feedbackCorrect": "Entrega divina.",
       "feedbackWrong": {
-        "b": "Não perde.",
+        "a": "Não perde.",
         "c": "Há sentido."
       },
-      "hint": "Quem entrega?",
+      "hint": "Note a leitura que o outro homem faz daquele sonho.",
       "learningObjective": "Ligar sonho e vitória.",
       "evidence": [
         "Juízes 7:14"
@@ -454,11 +454,11 @@
         },
         {
           "id": "b",
-          "text": "águas"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "águas"
         }
       ],
       "correctOptionId": "a",
@@ -466,8 +466,8 @@
       "evidenceSpan": "porém aquele de quem eu disser",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Águas são o teste.",
-        "c": "Povo é o objeto."
+        "b": "Povo é o objeto.",
+        "c": "Águas são o teste."
       },
       "hint": "Procure a alternativa.",
       "learningObjective": "Tocar o contraste.",
@@ -490,31 +490,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Desça pois o Senhor entregou o acampamento"
-        },
-        {
-          "id": "b",
-          "text": "Fuja pois nada foi dado"
-        },
-        {
-          "id": "c",
           "text": "Espere pois o sonho basta"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Calem pois Pura manda"
+        },
+        {
+          "id": "c",
+          "text": "Desça, já está entregue"
+        },
+        {
+          "id": "d",
+          "text": "Fuja pois nada foi dado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desça até o acampamento, pois eu o entreguei nas suas mãos",
       "feedbackCorrect": "Causa do descer.",
       "feedbackWrong": {
-        "b": "Há entrega.",
-        "c": "Há ação.",
-        "d": "Pura acompanha."
+        "a": "Há ação.",
+        "b": "Pura acompanha.",
+        "d": "Há entrega."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note por que a descida ao acampamento já pode acontecer.",
       "learningObjective": "Compreender a causa.",
       "evidence": [
         "Juízes 7:9"
@@ -581,26 +581,26 @@
       "options": [
         {
           "id": "a",
-          "text": "livrarei"
-        },
-        {
-          "id": "b",
           "text": "abandonarei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "contarei"
+        },
+        {
+          "id": "c",
+          "text": "livrarei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu vos livrarei e entregarei os midianitas",
       "feedbackCorrect": "Livrarei.",
       "feedbackWrong": {
-        "b": "Não é abandonarei.",
-        "c": "Não é contarei."
+        "a": "Não é abandonarei.",
+        "b": "Não é contarei."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que o Senhor fará com o grupo que ficou junto à água.",
       "learningObjective": "Lembrar livrarei.",
       "evidence": [
         "Juízes 7:7"
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "espada de Gideão"
-        },
-        {
-          "id": "b",
           "text": "midianitas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "arraial"
+        },
+        {
+          "id": "c",
+          "text": "espada de Gideão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a espada de Gideão, filho de Joás",
       "feedbackCorrect": "Espada de Gideão.",
       "feedbackWrong": {
-        "b": "Midianitas são entregues.",
-        "c": "Arraial é o alvo."
+        "a": "Midianitas são entregues.",
+        "b": "Arraial é o alvo."
       },
       "hint": "Veja a interpretação.",
       "learningObjective": "Tocar a espada.",
@@ -745,7 +745,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Com poucos, o Senhor mostra que a vitória é dele"
+          "text": "Medrosos vencem sozinhos"
         },
         {
           "id": "b",
@@ -757,17 +757,17 @@
         },
         {
           "id": "d",
-          "text": "Medrosos vencem sozinhos"
+          "text": "Poucos, e a vitória é do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "eu vos livrarei",
       "feedbackCorrect": "Vitória do Senhor.",
       "feedbackWrong": {
+        "a": "Medrosos voltam.",
         "b": "Há redução.",
-        "c": "Há sonho.",
-        "d": "Medrosos voltam."
+        "c": "Há sonho."
       },
       "hint": "Una trezentos e livrarei.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pela redução."
       },
-      "hint": "O que a interpretação confirma?",
+      "hint": "Siga o exército enxugado que abre o sonho; a leitura firma as mãos.",
       "learningObjective": "Encadear a confiança",
       "evidence": [
         "Juízes 7:7",
@@ -836,26 +836,26 @@
       "options": [
         {
           "id": "a",
-          "text": "demais"
+          "text": "ausente"
         },
         {
           "id": "b",
-          "text": "ausente"
+          "text": "demais"
         },
         {
           "id": "c",
           "text": "único"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ainda há povo demais",
       "feedbackCorrect": "Demais.",
       "feedbackWrong": {
-        "b": "Não é ausente.",
+        "a": "Não é ausente.",
         "c": "Não é único."
       },
-      "hint": "Veja o predicativo.",
+      "hint": "Note o excesso de gente que ainda será provado na água.",
       "learningObjective": "Lembrar demais.",
       "evidence": [
         "Juízes 7:4"
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não por força"
-        },
-        {
-          "id": "b",
           "text": "Só por número"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem o Espírito"
+        },
+        {
+          "id": "c",
+          "text": "Não por força"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu vos livrarei",
       "feedbackCorrect": "Livramento divino.",
       "feedbackWrong": {
-        "b": "Não só número.",
-        "c": "Há Senhor."
+        "a": "Não só número.",
+        "b": "Há Senhor."
       },
       "hint": "Compare a origem.",
       "learningObjective": "Ligar a Zacarias.",

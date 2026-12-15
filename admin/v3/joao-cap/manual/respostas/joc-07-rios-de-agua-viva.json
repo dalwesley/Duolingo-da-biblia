@@ -462,21 +462,21 @@
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em João 7:39, a quem o narrador diz que Jesus se referia?",
+      "question": "Em João 7:39, que palavra acompanha Espírito na explicação?",
       "verseRef": "João 7:39",
       "options": [
-        { "id": "a", "text": "templo" },
-        { "id": "b", "text": "Espírito" },
-        { "id": "c", "text": "povo" }
+        { "id": "a", "text": "Eterno" },
+        { "id": "b", "text": "Santo" },
+        { "id": "c", "text": "Justo" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "ele se referia ao Espírito",
-      "feedbackCorrect": "O narrador identifica a imagem: Jesus se referia ao Espírito.",
+      "feedbackCorrect": "O nome colado a Espírito é Santo, na causa do ainda não.",
       "feedbackWrong": {
-        "a": "O versículo não diz que Jesus falava do templo.",
-        "c": "O povo ouve, mas o texto não diz que Jesus se referia ao povo."
+        "a": "Eterno caberia junto de Espírito, mas o texto diz outro nome.",
+        "c": "Justo não é o nome escrito. O texto traz outro título."
       },
-      "hint": "Leia o termo que vem logo no início da explicação.",
+      "hint": "A causa do ainda não traz um segundo nome colado ao Espírito.",
       "learningObjective": "Lembrar o termo que carrega o sentido da imagem dos rios.",
       "evidence": ["João 7:39"]
     },

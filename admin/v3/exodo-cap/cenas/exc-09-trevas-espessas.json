@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "dias"
+          "text": "luz"
         },
         {
           "id": "b",
-          "text": "luz"
+          "text": "dias"
         },
         {
           "id": "c",
           "text": "lugar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tinham luz em suas habitações",
       "feedbackCorrect": "Os filhos de Israel tinham luz.",
       "feedbackWrong": {
-        "a": "Dias marca a duração; o dom é luz.",
+        "b": "Dias marca a duração; o dom é luz.",
         "c": "Lugar fala da imobilidade; o contraste é luz."
       },
       "hint": "O contraste com as trevas.",
@@ -240,15 +240,15 @@
         },
         {
           "id": "b",
-          "text": "Só Moisés"
+          "text": "Os utensílios do templo"
         },
         {
           "id": "c",
-          "text": "As crianças"
+          "text": "Só Moisés"
         },
         {
           "id": "d",
-          "text": "Os utensílios do templo"
+          "text": "As crianças"
         }
       ],
       "correctOptionId": "a",
@@ -256,9 +256,9 @@
       "evidenceSpan": "permaneçam somente os vossos rebanhos e o vosso gado",
       "feedbackCorrect": "Ele libera o povo, mas retém os animais.",
       "feedbackWrong": {
-        "b": "Não é só Moisés.",
-        "c": "As crianças iriam.",
-        "d": "Não fala de utensílios."
+        "b": "Não fala de utensílios.",
+        "c": "Não é só Moisés.",
+        "d": "As crianças iriam."
       },
       "hint": "O que \"permaneçam somente\".",
       "learningObjective": "Observar a barganha de Faraó.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porta"
+          "text": "unha"
         },
         {
           "id": "b",
@@ -334,16 +334,16 @@
         },
         {
           "id": "c",
-          "text": "unha"
+          "text": "porta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem uma unha ficará para trás",
       "feedbackCorrect": "Nem uma unha do gado fica.",
       "feedbackWrong": {
-        "a": "Não fala de porta.",
-        "b": "Não fala de rede."
+        "b": "Não fala de rede.",
+        "c": "Não fala de porta."
       },
       "hint": "Nem uma ___.",
       "learningObjective": "Lembrar a totalidade da saída.",
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lugar"
-        },
-        {
-          "id": "b",
           "text": "outros"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mas"
+        },
+        {
+          "id": "c",
+          "text": "lugar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas todos os filhos de Israel tinham luz",
       "feedbackCorrect": "\"Mas\" introduz a luz de Israel.",
       "feedbackWrong": {
-        "a": "Lugar descreve a imobilidade.",
-        "b": "Outros não é o marcador."
+        "a": "Outros não é o marcador.",
+        "c": "Lugar descreve a imobilidade."
       },
       "hint": "Conjunção antes de \"todos os filhos\".",
       "learningObjective": "Reconhecer o contraste textual.",
@@ -489,28 +489,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O gado fica para os magos"
+          "text": "Só as ovelhas vão; bois ficam"
         },
         {
           "id": "b",
-          "text": "O gado irá; nem uma unha fica"
+          "text": "O gado fica para os magos"
         },
         {
           "id": "c",
-          "text": "Só as ovelhas vão; bois ficam"
+          "text": "O gado irá; nem uma unha fica"
         },
         {
           "id": "d",
           "text": "Moisés aceita deixar metade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "também nosso gado irá conosco; nem uma unha ficará",
       "feedbackCorrect": "A saída é total: gado incluso.",
       "feedbackWrong": {
-        "a": "Não fala de magos.",
-        "c": "Nada fica para trás.",
+        "a": "Nada fica para trás.",
+        "b": "Não fala de magos.",
         "d": "Não há meio-termo."
       },
       "hint": "Leia \"nem uma unha\".",
@@ -580,7 +580,7 @@
       "options": [
         {
           "id": "a",
-          "text": "beber"
+          "text": "tocar"
         },
         {
           "id": "b",
@@ -588,16 +588,16 @@
         },
         {
           "id": "c",
-          "text": "tocar"
+          "text": "beber"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "trevas que se podem tocar",
       "feedbackCorrect": "São trevas que se podem tocar.",
       "feedbackWrong": {
-        "a": "Não diz beber.",
-        "b": "Não diz vender."
+        "b": "Não diz vender.",
+        "c": "Não diz beber."
       },
       "hint": "Última palavra da frase.",
       "learningObjective": "Lembrar a densidade das trevas.",
@@ -632,11 +632,11 @@
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Medidas do altar"
         },
         {
           "id": "c",
-          "text": "Medidas do altar"
+          "text": "Lista de reis"
         }
       ],
       "correctOptionId": "a",
@@ -644,8 +644,8 @@
       "evidenceSpan": "tinham luz em suas habitações",
       "feedbackCorrect": "Nos dois, o Senhor distingue Israel do Egito.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não fala de altar."
+        "b": "Não fala de altar.",
+        "c": "Não há lista de reis."
       },
       "hint": "O que muda entre Egito e Israel?",
       "learningObjective": "Relacionar distinção nas pragas.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "meu rosto"
-        },
-        {
-          "id": "b",
           "text": "Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dia"
+        },
+        {
+          "id": "c",
+          "text": "meu rosto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não mais ver o meu rosto",
       "feedbackCorrect": "Faraó proíbe ver o seu rosto.",
       "feedbackWrong": {
-        "b": "Moisés é quem ouve a ordem.",
-        "c": "Dia marca a ameaça; o alvo é o rosto."
+        "a": "Moisés é quem ouve a ordem.",
+        "b": "Dia marca a ameaça; o alvo é o rosto."
       },
       "hint": "O que Faraó menciona.",
       "learningObjective": "Sustentar a ameaça final.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Faraó define o que servir a Deus"
+          "text": "Basta sair e deixar o culto no Egito"
         },
         {
           "id": "b",
-          "text": "Servir ao Senhor exige saída sem retenção parcial"
+          "text": "Faraó define o que servir a Deus"
         },
         {
           "id": "c",
-          "text": "Trevas atingem Israel e Egito iguais"
+          "text": "Servir ao Senhor exige saída total"
         },
         {
           "id": "d",
-          "text": "Basta sair e deixar o culto no Egito"
+          "text": "Trevas atingem Israel e Egito iguais"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem uma unha ficará para trás, pois dele precisamos para servir",
       "feedbackCorrect": "O gado vai porque serve ao culto do Senhor.",
       "feedbackWrong": {
-        "a": "Moisés recusa a barganha.",
-        "c": "Israel tem luz.",
-        "d": "O culto exige o que Deus pede."
+        "a": "O culto exige o que Deus pede.",
+        "b": "Moisés recusa a barganha.",
+        "d": "Israel tem luz."
       },
       "hint": "Por que o gado precisa ir?",
       "learningObjective": "Escolher a interpretação do serviço.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece por Israel no Egito."
       },
-      "hint": "Ordem: Êxodo, Isaías, João.",
+      "hint": "Note a luz em meio às trevas e os textos que a retomam.",
       "learningObjective": "Ver o fio luz–trevas.",
       "evidence": [
         "Êxodo 10:23",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "curtas"
+          "text": "leves"
         },
         {
           "id": "b",
-          "text": "espessas"
+          "text": "curtas"
         },
         {
           "id": "c",
-          "text": "leves"
+          "text": "espessas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "trevas espessas",
       "feedbackCorrect": "O texto chama de trevas espessas.",
       "feedbackWrong": {
-        "a": "Duração é três dias; o adjetivo é espessas.",
-        "c": "Não são leves."
+        "a": "Não são leves.",
+        "b": "Duração é três dias; o adjetivo é espessas."
       },
       "hint": "Adjetivo junto de trevas.",
       "learningObjective": "Lembrar o termo da praga.",
@@ -885,24 +885,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Censo das tribos"
+          "text": "Altar de bronze"
         },
         {
           "id": "b",
-          "text": "Luz no meio das trevas"
+          "text": "Censo das tribos"
         },
         {
           "id": "c",
-          "text": "Altar de bronze"
+          "text": "Luz no meio das trevas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tinham luz em suas habitações",
       "feedbackCorrect": "Luz presente onde há trevas une os textos.",
       "feedbackWrong": {
-        "a": "Não é censo.",
-        "c": "Não é altar."
+        "a": "Não é altar.",
+        "b": "Não é censo."
       },
       "hint": "O contraste luz/trevas.",
       "learningObjective": "Ligar Êxodo ao evangelho.",

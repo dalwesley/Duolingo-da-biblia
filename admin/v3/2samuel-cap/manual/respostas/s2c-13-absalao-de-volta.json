@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 14:21–33",
     "passages": [
       {
-        "ref": "2 Samuel 14:21–33"
+        "ref": "2 Samuel 14:21–33",
+        "text": "Então, o rei disse a Joabe: Está bem, eu atendi ao teu pedido; vai, e traze de volta o jovem Absalão. Então Joabe se inclinou, prostrou-se com o rosto em terra e agradeceu ao rei, dizendo: \"Hoje, seu servo reconhece que encontrei mercê aos seus olhos, ó rei, meu senhor, pois o rei fez segundo a palavra do seu servo.\" Então, Joabe se levantou, foi a Gesur e trouxe Absalão a Jerusalém. E o rei disse: \"Retorna para a tua casa e não vejas a minha face.\" Assim, Absalão voltou para sua casa e não viu a face do rei. Em todo o Israel, não havia homem tão célebre por sua beleza como Absalão; da planta do pé ao alto da cabeça, não havia nele defeito algum. E, quando ele cortava o cabelo, acontecia que no fim de cada ano ele o fazia, pois lhe era pesado; o peso do cabelo de sua cabeça era de duzentos siclos, segundo o peso real. Também nasceram a Absalão três filhos e uma filha, cujo nome era Tamar; e ela era uma mulher formosa à vista. Assim, Absalão permaneceu dois anos completos em Jerusalém e não viu a presença do rei. Então, Absalão mandou chamar Joabe para que o enviasse ao rei; porém, Joabe não quis vir. Ele o chamou uma segunda vez, mas ainda assim não quis vir. Então, disse aos seus servos: Vejam ali o pedaço de campo de Joabe que está colado ao meu, e nele há cevada; vão e ponham fogo. E os servos de Absalão incendiaram aquele pedaço de campo. Então, Joabe se levantou, foi à casa de Absalão e lhe disse: Por que os teus servos tocaram fogo no pedaço de campo que é meu? E Absalão disse a Joabe: Mandei chamar você, dizendo: Venha aqui para que eu possa enviá-lo ao rei e dizer-lhe: Para que vim de Gesur? Seria melhor que eu ainda estivesse lá. Agora, quero ver a face do rei; se houver em mim alguma culpa, que ele me mate. Então, Joabe entrou na presença do rei e lhe falou. Chamou Absalão, e este se apresentou diante do rei, inclinando-se com o rosto em terra, e o rei o beijou."
       }
     ],
     "context": "Joabe traz Absalão a Jerusalém, mas o rei não o vê. Após dois anos e o fogo no campo, há um beijo sem cura plena.",
@@ -102,15 +103,18 @@
     "crossRefs": [
       {
         "ref": "Lucas 15:20",
-        "bridge": "Encontro e beijo do pai"
+        "bridge": "Encontro e beijo do pai",
+        "text": "Levantou-se e foi ao encontro de seu pai; e, enquanto estava ainda longe, seu pai o avistou, e, se encheu de compaixão, correndo, lançou-se ao seu pescoço e o beijou."
       },
       {
         "ref": "2 Samuel 13:37–38",
-        "bridge": "Fuga a Gesur"
+        "bridge": "Fuga a Gesur",
+        "text": "Assim, Absalão fugiu e se dirigiu a Talmai, filho de Amiúde, rei de Gesur. E Davi lamentou seu filho todos os dias. Assim, Absalão fugiu e foi para Gesur, onde ficou durante três anos."
       },
       {
         "ref": "Provérbios 28:13",
-        "bridge": "Encobrir o pecado"
+        "bridge": "Encobrir o pecado",
+        "text": "Quem encobre suas transgressões jamais prosperará; mas quem as confessa e abandona alcançará misericórdia."
       }
     ],
     "misreadings": [
@@ -156,7 +160,7 @@
       "options": [
         {
           "id": "a",
-          "text": "levantou"
+          "text": "Gesur"
         },
         {
           "id": "b",
@@ -164,17 +168,17 @@
         },
         {
           "id": "c",
-          "text": "Gesur"
+          "text": "levantou"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Joabe",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "evidenceSpan": "Gesur",
+      "feedbackCorrect": "Isso: \"Gesur\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "\"Joabe\" está no versículo, mas não responde à pergunta.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o lugar aonde Joabe vai buscá-lo.",
       "learningObjective": "Identificar Gesur.",
       "evidence": [
         "2 Samuel 14:23"
@@ -188,7 +192,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dois anos completos"
+          "text": "Dois anos"
         },
         {
           "id": "b",
@@ -246,7 +250,7 @@
       "feedbackWrong": {
         "default": "Comece pelo retorno."
       },
-      "hint": "O que é negado?",
+      "hint": "Siga o que é pedido e o que se cumpre.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 14:24"
@@ -278,7 +282,7 @@
         "b": "Não é velho.",
         "c": "Não é servo."
       },
-      "hint": "Como o chama?",
+      "hint": "Veja como o rei chama Absalão nesse pedido.",
       "learningObjective": "Lembrar jovem.",
       "evidence": [
         "2 Samuel 14:21"
@@ -290,7 +294,8 @@
       "question": "O que 2 Samuel 14:24 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 14:24",
       "passageA": {
-        "ref": "2 Samuel 14:24"
+        "ref": "2 Samuel 14:24",
+        "text": "E o rei disse: \"Retorna para a tua casa e não vejas a minha face.\" Assim, Absalão voltou para sua casa e não viu a face do rei."
       },
       "passageB": {
         "ref": "Contexto",
@@ -317,7 +322,7 @@
         "b": "Há distância.",
         "c": "Ele volta à cidade."
       },
-      "hint": "O que é negado?",
+      "hint": "Olhe a condição que o rei impõe à volta.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 14:24"
@@ -348,25 +353,25 @@
       "options": [
         {
           "id": "a",
-          "text": "mandou"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "Absalão"
+          "text": "mandou"
         },
         {
           "id": "c",
           "text": "chamar"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Absalão",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "evidenceSpan": "porém",
+      "feedbackCorrect": "Isso: \"porém\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que mostra a recusa de Joabe.",
       "learningObjective": "Tocar o porém.",
       "evidence": [
         "2 Samuel 14:29"
@@ -380,7 +385,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Volta à casa sem ver a face do rei"
+          "text": "Volta sem ver a face do rei"
         },
         {
           "id": "b",
@@ -438,7 +443,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem."
       },
-      "hint": "O que fecha?",
+      "hint": "Note o que a obediência ao pedido muda na relação.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 14:21",
@@ -448,30 +453,30 @@
     {
       "difficulty": "caminhada",
       "type": "complete",
-      "question": "Em 2 Samuel 14:24, complete: não vejas a minha ___.",
+      "question": "Em 2 Samuel 14:24, complete: Assim, Absalão ___ para sua casa.",
       "verseRef": "2 Samuel 14:24",
       "options": [
         {
           "id": "a",
-          "text": "face"
+          "text": "voltou"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "fugiu"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "subiu"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "não vejas a minha face",
       "feedbackCorrect": "Face.",
       "feedbackWrong": {
-        "b": "Não é casa.",
-        "c": "Não é espada."
+        "b": "O versículo não traz “fugiu” nesta lacuna.",
+        "c": "O versículo não traz “subiu” nesta lacuna."
       },
-      "hint": "O que é negado?",
+      "hint": "Veja o verbo da volta de Absalão para casa.",
       "learningObjective": "Lembrar face.",
       "evidence": [
         "2 Samuel 14:24"
@@ -483,15 +488,17 @@
       "question": "O que liga 2 Samuel 14:23 a 2 Samuel 13:37–38?",
       "verseRef": "2 Samuel 14:23",
       "passageA": {
-        "ref": "2 Samuel 14:23"
+        "ref": "2 Samuel 14:23",
+        "text": "Então, Joabe se levantou, foi a Gesur e trouxe Absalão a Jerusalém."
       },
       "passageB": {
-        "ref": "2 Samuel 13:37–38"
+        "ref": "2 Samuel 13:37–38",
+        "text": "Assim, Absalão fugiu e se dirigiu a Talmai, filho de Amiúde, rei de Gesur. E Davi lamentou seu filho todos os dias. Assim, Absalão fugiu e foi para Gesur, onde ficou durante três anos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fuga a Gesur"
+          "text": "Unção em Gesur"
         },
         {
           "id": "b",
@@ -499,15 +506,15 @@
         },
         {
           "id": "c",
-          "text": "Unção em Gesur"
+          "text": "Fuga a Gesur"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "foi a Gesur e trouxe Absalão",
       "feedbackCorrect": "Volta do exílio.",
       "feedbackWrong": {
-        "b": "Há Gesur.",
-        "c": "Há Absalão."
+        "a": "Há Absalão.",
+        "b": "Há Gesur."
       },
       "hint": "Compare Gesur.",
       "learningObjective": "Ligar ao exílio.",
@@ -545,7 +552,7 @@
         },
         {
           "id": "b",
-          "text": "disse"
+          "text": "fogo"
         },
         {
           "id": "c",
@@ -553,13 +560,13 @@
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "disse",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "fogo",
+      "feedbackCorrect": "Isso: \"fogo\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que os servos fazem com a cevada.",
       "learningObjective": "Tocar fogo.",
       "evidence": [
         "2 Samuel 14:30"
@@ -631,7 +638,7 @@
       "feedbackWrong": {
         "default": "Comece pela volta."
       },
-      "hint": "O que fecha?",
+      "hint": "Note o que a distância prolongada faz com o gesto do rei.",
       "learningObjective": "Encadear a volta.",
       "evidence": [
         "2 Samuel 14:24"
@@ -663,7 +670,7 @@
         "b": "Não é expulsou.",
         "c": "Não é matou."
       },
-      "hint": "O que o rei faz?",
+      "hint": "Veja o gesto final do rei com Absalão.",
       "learningObjective": "Lembrar beijou.",
       "evidence": [
         "2 Samuel 14:33"
@@ -675,30 +682,32 @@
       "question": "O que liga 2 Samuel 14:33 a Lucas 15:20?",
       "verseRef": "2 Samuel 14:33",
       "passageA": {
-        "ref": "2 Samuel 14:33"
+        "ref": "2 Samuel 14:33",
+        "text": "Então, Joabe entrou na presença do rei e lhe falou. Chamou Absalão, e este se apresentou diante do rei, inclinando-se com o rosto em terra, e o rei o beijou."
       },
       "passageB": {
-        "ref": "Lucas 15:20"
+        "ref": "Lucas 15:20",
+        "text": "Levantou-se e foi ao encontro de seu pai; e, enquanto estava ainda longe, seu pai o avistou, e, se encheu de compaixão, correndo, lançou-se ao seu pescoço e o beijou."
       },
       "options": [
         {
           "id": "a",
-          "text": "Encontro e beijo do pai"
+          "text": "Rejeição definitiva"
         },
         {
           "id": "b",
-          "text": "Rejeição definitiva"
+          "text": "Encontro e beijo do pai"
         },
         {
           "id": "c",
           "text": "Exílio sem volta"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "o rei o beijou",
       "feedbackCorrect": "Beijo de encontro.",
       "feedbackWrong": {
-        "b": "Há beijo.",
+        "a": "Há beijo.",
         "c": "Há encontro."
       },
       "hint": "Compare o beijo.",

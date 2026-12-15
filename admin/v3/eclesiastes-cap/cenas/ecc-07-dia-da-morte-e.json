@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aproveitar o que é bom"
+          "text": "Ignorar a adversidade para sempre"
         },
         {
           "id": "b",
-          "text": "Recusar todo prazer"
-        },
-        {
-          "id": "c",
           "text": "Fingir que controla o futuro"
         },
         {
+          "id": "c",
+          "text": "Aproveitar o que é bom"
+        },
+        {
           "id": "d",
-          "text": "Ignorar a adversidade para sempre"
+          "text": "Recusar todo prazer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "No dia da prosperidade, aproveite o que é bom",
       "feedbackCorrect": "No dia bom, aproveite o que é bom.",
       "feedbackWrong": {
-        "b": "O texto manda aproveitar o que é bom.",
-        "c": "O homem nada descobre do que virá.",
-        "d": "Há também o dia da adversidade para refletir."
+        "a": "Há também o dia da adversidade para refletir.",
+        "b": "O homem nada descobre do que virá.",
+        "d": "O texto manda aproveitar o que é bom."
       },
       "hint": "Leia a primeira ordem do versículo.",
       "learningObjective": "Reconhecer o aproveitar no dia bom.",
@@ -312,7 +312,7 @@
       "feedbackWrong": {
         "default": "Comece pela prosperidade; Deus fecha a razão."
       },
-      "hint": "Siga prosperidade → adversidade → Deus.",
+      "hint": "Note os dois dias unidos pela mesma ação de Deus.",
       "learningObjective": "Seguir a ordem literal dos dois dias.",
       "evidence": [
         "Eclesiastes 7:14"
@@ -353,7 +353,7 @@
         "b": "O texto manda refletir, não fugir.",
         "c": "Não é negar: é refletir."
       },
-      "hint": "Veja o verbo depois de \"adversidade\".",
+      "hint": "Observe a atitude pedida no dia da adversidade.",
       "learningObjective": "Lembrar a palavra do dia duro.",
       "evidence": [
         "Eclesiastes 7:14"
@@ -382,23 +382,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Luto que ensina o fim"
+          "text": "Banquete que esconde a morte"
         },
         {
           "id": "b",
-          "text": "Banquete que esconde a morte"
+          "text": "Luto que ensina o fim"
         },
         {
           "id": "c",
           "text": "Alegria sem qualquer limite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois naquela se vê o fim de todos os homens",
       "feedbackCorrect": "O contexto do aprendizado aparece no luto que mostra o fim.",
       "feedbackWrong": {
-        "b": "O banquete é o contraste, não a escola do fim.",
+        "a": "O banquete é o contraste, não a escola do fim.",
         "c": "O texto aponta o luto, não a alegria sem freio."
       },
       "hint": "Veja o que se vê na casa do luto.",
@@ -457,7 +457,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "homem"
         },
         {
           "id": "b",
@@ -465,16 +465,16 @@
         },
         {
           "id": "c",
-          "text": "homem"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas, no dia da adversidade, reflita",
       "feedbackCorrect": "O \"mas\" introduz o dia da adversidade.",
       "feedbackWrong": {
-        "b": "Bom descreve o que aproveitar; o contraste é outra palavra.",
-        "c": "Homem aparece no fim; o marcador é \"mas\"."
+        "a": "Homem aparece no fim; o marcador é \"mas\".",
+        "b": "Bom descreve o que aproveitar; o contraste é outra palavra."
       },
       "hint": "Ache a palavra entre prosperidade e adversidade.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -497,7 +497,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus fez os dois dias para o homem não descobrir o futuro"
+          "text": "Deus fez só a prosperidade, nunca a adversidade"
         },
         {
           "id": "b",
@@ -505,21 +505,21 @@
         },
         {
           "id": "c",
-          "text": "Deus fez só a prosperidade, nunca a adversidade"
+          "text": "Deus fez os dias para eliminar toda reflexão"
         },
         {
           "id": "d",
-          "text": "Deus fez os dias para eliminar toda reflexão"
+          "text": "Deus fez os dois dias para o homem não descobrir o futuro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que o homem nada descubra do que há de vir depois dele",
       "feedbackCorrect": "O propósito: o homem não descobre o que virá.",
       "feedbackWrong": {
+        "a": "Deus fez tanto um quanto o outro.",
         "b": "O texto nega o controle do futuro.",
-        "c": "Deus fez tanto um quanto o outro.",
-        "d": "No dia duro ele manda refletir."
+        "c": "No dia duro ele manda refletir."
       },
       "hint": "Leia o fim depois de \"para que\".",
       "learningObjective": "Ligar os dois dias ao limite do conhecimento.",
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pelo luto; os dois dias fecham."
       },
-      "hint": "Siga luto → sabedoria → dois dias.",
+      "hint": "Note a sabedoria que lê o luto e os dias opostos.",
       "learningObjective": "Ordenar a estrutura do ensino dos dois dias.",
       "evidence": [
         "Eclesiastes 7:1–14"
@@ -587,24 +587,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
-        },
-        {
-          "id": "b",
           "text": "ainda que"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mesmo se"
+        },
+        {
+          "id": "c",
+          "text": "para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que o homem nada descubra do que há de vir depois dele",
       "feedbackCorrect": "\"Para que\" carrega o propósito: o homem não descobre o futuro.",
       "feedbackWrong": {
-        "b": "O texto não usa \"ainda que\" aqui.",
-        "c": "O texto não usa \"mesmo se\"."
+        "a": "O texto não usa \"ainda que\" aqui.",
+        "b": "O texto não usa \"mesmo se\"."
       },
       "hint": "Veja a expressão antes de \"o homem nada descubra\".",
       "learningObjective": "Lembrar o marcador de propósito.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Contar os dias com sabedoria"
+          "text": "Controlar o dia de amanhã"
         },
         {
           "id": "b",
-          "text": "Ignorar o fim da vida"
+          "text": "Contar os dias com sabedoria"
         },
         {
           "id": "c",
-          "text": "Controlar o dia de amanhã"
+          "text": "Ignorar o fim da vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "no dia da adversidade, reflita",
       "feedbackCorrect": "Os dois textos pedem sabedoria diante dos dias limitados.",
       "feedbackWrong": {
-        "b": "Ambos apontam para considerar o fim.",
-        "c": "Eclesiastes nega descobrir o que virá."
+        "a": "Eclesiastes nega descobrir o que virá.",
+        "c": "Ambos apontam para considerar o fim."
       },
       "hint": "Compare a reflexão nos dias com contar os dias.",
       "learningObjective": "Ligar a reflexão dos dias ao Salmo 90.",
@@ -690,7 +690,7 @@
       "feedbackWrong": {
         "true": "O texto diz o contrário: nada descobre do que virá."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Observe o que o homem não alcança conhecer.",
       "learningObjective": "Rejeitar a leitura de controle do futuro.",
       "evidence": [
         "Eclesiastes 7:14"
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus fez um e outro; a sabedoria aprende nos dois sem fingir controle"
+          "text": "A alegria deve ser rejeitada em todo tempo"
         },
         {
           "id": "b",
@@ -759,20 +759,20 @@
         },
         {
           "id": "c",
-          "text": "A alegria deve ser rejeitada em todo tempo"
+          "text": "Deus fez os dois; o sábio não finge controle"
         },
         {
           "id": "d",
           "text": "O sábio descobre com certeza o que virá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus fez tanto um quanto o outro",
       "feedbackCorrect": "Aproveitar, refletir e reconhecer o limite sustentam essa leitura.",
       "feedbackWrong": {
+        "a": "No dia bom ele manda aproveitar.",
         "b": "Deus fez tanto um quanto o outro.",
-        "c": "No dia bom ele manda aproveitar.",
         "d": "O homem nada descobre do que virá."
       },
       "hint": "Una aproveitar, refletir e o limite do futuro.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pelo luto; Deus fecha o arco."
       },
-      "hint": "Siga luto → sabedoria → Deus.",
+      "hint": "Observe a vida que a sabedoria dá no luto e nos dias.",
       "learningObjective": "Ver o encadeamento até o Deus dos dois dias.",
       "evidence": [
         "Eclesiastes 7:2",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "adversidade"
+          "text": "unguento"
         },
         {
           "id": "b",
-          "text": "banquete"
+          "text": "adversidade"
         },
         {
           "id": "c",
-          "text": "unguento"
+          "text": "banquete"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "no dia da adversidade, reflita",
       "feedbackCorrect": "Adversidade é o dia da reflexão.",
       "feedbackWrong": {
-        "b": "Banquete aparece em 7:2 como contraste.",
-        "c": "Unguento está em 7:1."
+        "a": "Unguento está em 7:1.",
+        "c": "Banquete aparece em 7:2 como contraste."
       },
       "hint": "Veja o dia oposto à prosperidade.",
       "learningObjective": "Lembrar o termo do dia de reflexão.",
@@ -891,24 +891,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus age em todas as coisas"
-        },
-        {
-          "id": "b",
           "text": "Só o dia bom importa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O futuro está sob nosso controle"
+        },
+        {
+          "id": "c",
+          "text": "Deus age em todas as coisas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus fez tanto um quanto o outro",
       "feedbackCorrect": "Os dois textos afirmam a ação de Deus além do dia fácil.",
       "feedbackWrong": {
-        "b": "Deus fez também a adversidade.",
-        "c": "Eclesiastes nega descobrir o que virá."
+        "a": "Deus fez também a adversidade.",
+        "b": "Eclesiastes nega descobrir o que virá."
       },
       "hint": "Compare Deus fazendo os dois dias com Deus em todas as coisas.",
       "learningObjective": "Ligar os dois dias à ação de Deus em tudo.",

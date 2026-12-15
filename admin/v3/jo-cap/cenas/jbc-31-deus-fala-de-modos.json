@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "true": "Releia: Deus fala de um modo, sim, de dois modos."
       },
-      "hint": "Veja a expressão \"sim, de dois\".",
+      "hint": "Note o número de formas de fala que o verso admite.",
       "learningObjective": "Observar quantos modos Deus fala.",
       "evidence": [
         "Jó 33:14"
@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "instrução"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "instrução"
         },
         {
           "id": "c",
           "text": "Ele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sela a Sua instrução",
       "feedbackCorrect": "Deus sela a Sua instrução nos ouvidos.",
       "feedbackWrong": {
-        "b": "Então marca a sequência, não o que Deus sela.",
-        "c": "Ele é quem sela, não o que é selado."
+        "a": "\"Cova\" aparece em 33:18.",
+        "c": "\"Sonho\" está em 33:15."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no que é selado nessa abertura.",
       "learningObjective": "Identificar o que Deus sela.",
       "evidence": [
         "Jó 33:16"
@@ -269,7 +269,7 @@
         "c": "Não há templo no versículo.",
         "d": "Não há praça no versículo."
       },
-      "hint": "Leia o começo do versículo.",
+      "hint": "Repare no lugar onde a dor se instala.",
       "learningObjective": "Observar o lugar da dor.",
       "evidence": [
         "Jó 33:19"
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "soberba"
+          "text": "cova"
         },
         {
           "id": "b",
-          "text": "cova"
+          "text": "soberba"
         },
         {
           "id": "c",
           "text": "espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "livrá-lo da soberba",
       "feedbackCorrect": "O alvo da instrução inclui livrar da soberba.",
       "feedbackWrong": {
-        "b": "\"Cova\" está em 33:18.",
+        "a": "\"Cova\" está em 33:18.",
         "c": "\"Espada\" está em 33:18."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Olhe o que se junta aos desígnios nesse livramento.",
       "learningObjective": "Lembrar o que a instrução afasta.",
       "evidence": [
         "Jó 33:17"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Misericórdia com resgate"
+          "text": "Vitória dos três amigos"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Vitória dos três amigos"
+          "text": "Misericórdia com resgate"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "já encontrei um resgate",
       "feedbackCorrect": "O resgate mostra misericórdia, não só sentença.",
       "feedbackWrong": {
-        "b": "O texto fala de misericórdia.",
-        "c": "Não há vitória dos amigos aqui."
+        "a": "Não há vitória dos amigos aqui.",
+        "b": "O texto fala de misericórdia."
       },
       "hint": "Veja o que Deus encontra.",
       "learningObjective": "Ligar o resgate ao aviso de misericórdia.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "entretanto"
-        },
-        {
-          "id": "b",
           "text": "Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fala"
+        },
+        {
+          "id": "c",
+          "text": "entretanto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "entretanto, ninguém dá atenção",
       "feedbackCorrect": "\"Entretanto\" marca o contraste.",
       "feedbackWrong": {
-        "b": "\"Modos\" é o conteúdo da fala.",
-        "c": "\"Deus\" é o sujeito, não o marcador."
+        "a": "\"Modos\" é o conteúdo da fala.",
+        "b": "\"Deus\" é o sujeito, não o marcador."
       },
       "hint": "Procure a palavra entre vírgulas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,19 +498,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o propósito: afastar da soberba e guardar da cova"
+          "text": "Mostra o propósito: afastar e guardar"
         },
         {
           "id": "b",
-          "text": "Nega que Deus abra os ouvidos"
-        },
-        {
-          "id": "c",
           "text": "Diz que a instrução aumenta a soberba"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Afirma que a cova é o alvo desejado"
+        },
+        {
+          "id": "d",
+          "text": "Nega que Deus abra os ouvidos"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Para afastar o homem de seus desígnios",
       "feedbackCorrect": "Os \"Para\" de 33:17–18 explicam o fim da instrução.",
       "feedbackWrong": {
-        "b": "33:16 diz que Deus abre os ouvidos.",
-        "c": "O texto quer livrar da soberba.",
-        "d": "A cova é o que se quer evitar."
+        "b": "O texto quer livrar da soberba.",
+        "c": "A cova é o que se quer evitar.",
+        "d": "33:16 diz que Deus abre os ouvidos."
       },
       "hint": "Leia os infinitivos depois de \"Para\".",
       "learningObjective": "Relacionar instrução e propósito.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela fala de Deus; a alegria fecha."
       },
-      "hint": "Pense: fala → dor → resgate.",
+      "hint": "Siga quem avisa e o bem que esse aviso acaba produzindo.",
       "learningObjective": "Compreender o movimento do trecho.",
       "evidence": [
         "Jó 33:14–26"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "resgate"
-        },
-        {
-          "id": "b",
           "text": "soberba"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "espada"
+        },
+        {
+          "id": "c",
+          "text": "resgate"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "já encontrei um resgate",
       "feedbackCorrect": "A palavra que vira a cena é resgate.",
       "feedbackWrong": {
-        "b": "\"Soberba\" está em 33:17.",
-        "c": "\"Espada\" está em 33:18."
+        "a": "\"Soberba\" está em 33:17.",
+        "b": "\"Espada\" está em 33:18."
       },
       "hint": "Veja o fim da fala de Deus.",
       "learningObjective": "Lembrar o que Deus encontra.",
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "Riqueza sem fim"
+          "text": "Templo destruído"
         },
         {
           "id": "c",
-          "text": "Templo destruído"
+          "text": "Riqueza sem fim"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "atormentado com dores",
       "feedbackCorrect": "Nos dois textos, a aflição pode ensinar.",
       "feedbackWrong": {
-        "b": "Não se fala de riqueza sem fim.",
-        "c": "Não há templo destruído aqui."
+        "b": "Não há templo destruído aqui.",
+        "c": "Não se fala de riqueza sem fim."
       },
       "hint": "Compare dor e aprendizado.",
       "learningObjective": "Relacionar a cama da dor ao Salmo.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A dor pode ser aviso de misericórdia, não só sentença"
+          "text": "A dor serve só para destruir sem resgate"
         },
         {
           "id": "b",
-          "text": "A dor prova que Deus nunca fala"
+          "text": "A dor pode avisar com misericórdia"
         },
         {
           "id": "c",
@@ -764,17 +764,17 @@
         },
         {
           "id": "d",
-          "text": "A dor serve só para destruir sem resgate"
+          "text": "A dor prova que Deus nunca fala"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus terá misericórdia dele",
       "feedbackCorrect": "Instrução, resgate e alegria sustentam a leitura de misericórdia.",
       "feedbackWrong": {
-        "b": "33:14 diz que Deus fala.",
+        "a": "33:24 fala de resgate.",
         "c": "33:26 mostra oração e alegria.",
-        "d": "33:24 fala de resgate."
+        "d": "33:14 diz que Deus fala."
       },
       "hint": "Una o começo e o fim do trecho.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pela dor; Tiago fecha."
       },
-      "hint": "Siga: dor → disciplina → oração.",
+      "hint": "Siga a ação sobre a pessoa e o fruto que ela produz.",
       "learningObjective": "Ver a dor no fio bíblico.",
       "evidence": [
         "Jó 33:19",
@@ -863,7 +863,7 @@
         "b": "O texto não fala de indiferença.",
         "c": "O texto não fala de esquecimento."
       },
-      "hint": "Veja o verbo depois de \"Então\".",
+      "hint": "Repare na atitude divina que vem com o resgate.",
       "learningObjective": "Lembrar o termo teológico da cena.",
       "evidence": [
         "Jó 33:24"
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Disciplina como amor"
+          "text": "Lista de sacrifícios"
         },
         {
           "id": "b",
-          "text": "Lista de sacrifícios"
+          "text": "Disciplina como amor"
         },
         {
           "id": "c",
           "text": "Construção do templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus terá misericórdia dele",
       "feedbackCorrect": "Nos dois textos, o trato duro de Deus pode ser amor que redime.",
       "feedbackWrong": {
-        "b": "Não há lista de sacrifícios.",
+        "a": "Não há lista de sacrifícios.",
         "c": "Não se fala de construir templo."
       },
       "hint": "Compare disciplina e misericórdia.",

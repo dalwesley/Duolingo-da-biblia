@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mistério"
+          "text": "noite"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "noite"
+          "text": "mistério"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o mistério foi revelado a Daniel",
       "feedbackCorrect": "O mistério foi revelado a Daniel numa visão de noite.",
       "feedbackWrong": {
-        "b": "\"Céus\" aponta a Deus, não o conteúdo revelado.",
-        "c": "\"Noite\" é quando veio a visão, não o que foi revelado."
+        "a": "\"Noite\" é quando veio a visão, não o que foi revelado.",
+        "b": "\"Céus\" aponta a Deus, não o conteúdo revelado."
       },
       "hint": "Procure o sujeito do que foi revelado.",
       "learningObjective": "Identificar o que Deus revelou.",
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Dos magos da Babilônia"
-        },
-        {
-          "id": "b",
           "text": "De Arioque"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "De Deus"
+        },
+        {
+          "id": "c",
+          "text": "Dos magos da Babilônia"
         },
         {
           "id": "d",
           "text": "Do rei Nabucodonosor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dele são a sabedoria e o poder",
       "feedbackCorrect": "De Deus são a sabedoria e o poder.",
       "feedbackWrong": {
-        "a": "Os magos não podem revelar o mistério.",
-        "b": "Arioque só introduz Daniel ao rei.",
+        "a": "Arioque só introduz Daniel ao rei.",
+        "c": "Os magos não podem revelar o mistério.",
         "d": "O louvor é ao nome de Deus, não ao rei."
       },
       "hint": "Veja a razão do louvor no versículo.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esconde"
+          "text": "vende"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "vende"
+          "text": "esconde"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "que revela os mistérios",
       "feedbackCorrect": "Há um Deus nos céus que revela os mistérios.",
       "feedbackWrong": {
-        "a": "O texto diz que Ele revela, não esconde.",
-        "c": "\"Vende\" não aparece; Deus revela."
+        "a": "\"Vende\" não aparece; Deus revela.",
+        "c": "O texto diz que Ele revela, não esconde."
       },
       "hint": "É o verbo da ação de Deus no versículo.",
       "learningObjective": "Lembrar a ação de Deus sobre os mistérios.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "visão"
-        },
-        {
-          "id": "b",
           "text": "por isso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "noite"
+        },
+        {
+          "id": "c",
+          "text": "visão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por isso, Daniel louvou",
       "feedbackCorrect": "\"Por isso\" marca o resultado: revelado, Daniel louva.",
       "feedbackWrong": {
-        "a": "\"Visão\" é o meio, não o marcador.",
-        "c": "\"Noite\" indica quando, não a ligação lógica."
+        "b": "\"Noite\" indica quando, não a ligação lógica.",
+        "c": "\"Visão\" é o meio, não o marcador."
       },
       "hint": "É a expressão entre a visão e o louvor.",
       "learningObjective": "Reconhecer o marcador de resultado.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só Deus revela o que nenhum sábio pode"
-        },
-        {
-          "id": "b",
           "text": "Os magos corrigem o que Deus esconde"
         },
         {
+          "id": "b",
+          "text": "Sábios e Deus revelam com o mesmo poder"
+        },
+        {
           "id": "c",
-          "text": "Daniel nega que exista Deus nos céus"
+          "text": "Só Deus revela o que nenhum sábio pode"
         },
         {
           "id": "d",
-          "text": "Sábios e Deus revelam com o mesmo poder"
+          "text": "Daniel nega que exista Deus nos céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas há um Deus nos céus que revela os mistérios",
       "feedbackCorrect": "Humanos não podem; Deus nos céus revela o mistério.",
       "feedbackWrong": {
-        "b": "Não há correção dos magos sobre Deus.",
-        "c": "Daniel afirma que há um Deus nos céus.",
-        "d": "O texto nega a capacidade dos sábios."
+        "a": "Não há correção dos magos sobre Deus.",
+        "b": "O texto nega a capacidade dos sábios.",
+        "d": "Daniel afirma que há um Deus nos céus."
       },
       "hint": "Repare no contraste depois de \"Mas\".",
       "learningObjective": "Relacionar incapacidade humana e revelação divina.",
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "Assim"
         },
         {
           "id": "b",
-          "text": "Assim"
+          "text": "Mas"
         },
         {
           "id": "c",
           "text": "Logo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas há um Deus nos céus",
       "feedbackCorrect": "\"Mas\" abre o contraste: humanos não podem; Deus revela.",
       "feedbackWrong": {
-        "b": "\"Assim\" não abre 2:28.",
+        "a": "\"Assim\" não abre 2:28.",
         "c": "\"Logo\" não abre 2:28."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Repare no Deus nos céus, não nos magos do rei.",
       "learningObjective": "Lembrar o marcador de contraste em 2:28.",
       "evidence": [
         "Daniel 2:28"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Magos vencem sozinhos"
-        },
-        {
-          "id": "b",
           "text": "Reis inventam mistérios"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus dá a interpretação"
+        },
+        {
+          "id": "c",
+          "text": "Magos vencem sozinhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "há um Deus nos céus que revela os mistérios",
       "feedbackCorrect": "José e Daniel apontam: a interpretação vem de Deus.",
       "feedbackWrong": {
-        "a": "Os textos apontam Deus, não magos.",
-        "b": "Os textos não dizem que reis inventam o mistério."
+        "a": "Os textos não dizem que reis inventam o mistério.",
+        "c": "Os textos apontam Deus, não magos."
       },
       "hint": "Compare quem dá a interpretação do sonho.",
       "learningObjective": "Relacionar Daniel e José na revelação de sonhos.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O mistério permanece fechado para sempre"
+          "text": "Daniel inventou o sonho para se salvar"
         },
         {
           "id": "b",
@@ -760,7 +760,7 @@
         },
         {
           "id": "c",
-          "text": "Daniel inventou o sonho para se salvar"
+          "text": "O mistério permanece fechado para sempre"
         },
         {
           "id": "d",
@@ -772,9 +772,9 @@
       "evidenceSpan": "há um Deus nos céus que revela os mistérios",
       "feedbackCorrect": "A revelação vem de Deus nos céus, não da técnica da corte.",
       "feedbackWrong": {
-        "a": "O mistério é revelado a Daniel e anunciado ao rei.",
+        "a": "O texto fala de revelação recebida, não de invenção.",
         "b": "2:27 exclui magos; 2:28 aponta só a Deus.",
-        "c": "O texto fala de revelação recebida, não de invenção."
+        "c": "O mistério é revelado a Daniel e anunciado ao rei."
       },
       "hint": "Compare cada opção com 2:27–28.",
       "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "riqueza"
+          "text": "coroa"
         },
         {
           "id": "b",
@@ -852,7 +852,7 @@
         },
         {
           "id": "c",
-          "text": "coroa"
+          "text": "riqueza"
         }
       ],
       "correctOptionId": "b",
@@ -860,8 +860,8 @@
       "evidenceSpan": "dele são a sabedoria e o poder",
       "feedbackCorrect": "Dele são a sabedoria e o poder — termo que carrega o sentido da cena.",
       "feedbackWrong": {
-        "a": "\"Riqueza\" não é o par com poder em 2:20.",
-        "c": "\"Coroa\" não aparece em 2:20."
+        "a": "\"Coroa\" não aparece em 2:20.",
+        "c": "\"Riqueza\" não é o par com poder em 2:20."
       },
       "hint": "É o que Daniel liga ao nome de Deus.",
       "learningObjective": "Lembrar o termo-chave do louvor.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Trevas vencem a luz"
-        },
-        {
-          "id": "b",
           "text": "Deus revela o profundo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Reis escondem a verdade"
+        },
+        {
+          "id": "c",
+          "text": "Trevas vencem a luz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ele revela o profundo e o escondido",
       "feedbackCorrect": "Nos dois textos, Deus revela o profundo que estava escondido.",
       "feedbackWrong": {
-        "a": "Os textos falam de revelação, não de vitória das trevas.",
-        "c": "O foco é Deus que revela, não reis que escondem."
+        "b": "O foco é Deus que revela, não reis que escondem.",
+        "c": "Os textos falam de revelação, não de vitória das trevas."
       },
       "hint": "Compare o que é revelado do profundo.",
       "learningObjective": "Ligar a revelação do profundo em Daniel e em Paulo.",

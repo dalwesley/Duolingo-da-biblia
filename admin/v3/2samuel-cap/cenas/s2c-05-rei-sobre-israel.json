@@ -199,26 +199,26 @@
       "options": [
         {
           "id": "a",
-          "text": "capturou"
+          "text": "Entretanto"
         },
         {
           "id": "b",
-          "text": "fortaleza"
+          "text": "capturou"
         },
         {
           "id": "c",
-          "text": "Entretanto"
+          "text": "fortaleza"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fortaleza",
       "feedbackCorrect": "Isso: \"fortaleza\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "\"capturou\" está no versículo, mas não responde à pergunta.",
-        "c": "\"Entretanto\" está no versículo, mas não responde à pergunta."
+        "a": "\"Entretanto\" está no versículo, mas não responde à pergunta.",
+        "b": "\"capturou\" está no versículo, mas não responde à pergunta."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache o que Davi toma, antes do nome Sião.",
       "learningObjective": "Identificar a fortaleza.",
       "evidence": [
         "2 Samuel 5:7"
@@ -239,29 +239,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deixa Sião aos jebuseus"
+          "text": "Reina só sobre Judá"
         },
         {
           "id": "b",
-          "text": "Foge de Hebrom para sempre"
+          "text": "Apascentarás o povo de Israel"
         },
         {
           "id": "c",
-          "text": "Tu apascentarás o meu povo de Israel"
+          "text": "Deixa Sião aos jebuseus"
         },
         {
           "id": "d",
-          "text": "Reina só sobre Judá"
+          "text": "Foge de Hebrom para sempre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tu apascentarás o meu povo de Israel",
       "feedbackCorrect": "Pastorear Israel.",
       "feedbackWrong": {
-        "a": "Ele captura Sião.",
-        "b": "Há unção em Hebrom.",
-        "d": "Ungem sobre Israel."
+        "a": "Ungem sobre Israel.",
+        "c": "Ele captura Sião.",
+        "d": "Há unção em Hebrom."
       },
       "hint": "Leia a palavra do Senhor.",
       "learningObjective": "Reconhecer o chamado.",
@@ -307,7 +307,7 @@
       "feedbackWrong": {
         "default": "Comece pelos anciãos."
       },
-      "hint": "O que fecha o verso?",
+      "hint": "Israel inteiro vai até Davi, não Davi até Israel.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 5:3"
@@ -396,7 +396,7 @@
         "a": "Há presença.",
         "b": "Há causa divina."
       },
-      "hint": "Por que ele se fortalece?",
+      "hint": "Veja de onde vem a força de Davi.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 5:10"
@@ -456,11 +456,11 @@
         },
         {
           "id": "b",
-          "text": "poder"
+          "text": "cada"
         },
         {
           "id": "c",
-          "text": "cada"
+          "text": "poder"
         }
       ],
       "correctOptionId": "a",
@@ -471,7 +471,7 @@
         "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que explica por que Davi cresce.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 5:10"
@@ -492,29 +492,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Desafio dos jebuseus; entretanto Davi captura Sião"
-        },
-        {
-          "id": "b",
           "text": "Os jebuseus ungem Davi rei"
         },
         {
+          "id": "b",
+          "text": "Davi desiste diante dos cegos"
+        },
+        {
           "id": "c",
-          "text": "Sião permanece fechada para sempre"
+          "text": "Os jebuseus desafiam e Davi toma Sião"
         },
         {
           "id": "d",
-          "text": "Davi desiste diante dos cegos"
+          "text": "Sião permanece fechada para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Entretanto, Davi capturou a fortaleza de Sião",
       "feedbackCorrect": "Contraste e tomada.",
       "feedbackWrong": {
-        "b": "Ungem em Hebrom.",
-        "c": "Há Cidade de Davi.",
-        "d": "Há captura."
+        "a": "Ungem em Hebrom.",
+        "b": "Há captura.",
+        "d": "Há Cidade de Davi."
       },
       "hint": "Leia o Entretanto.",
       "learningObjective": "Compreender a tomada.",
@@ -560,7 +560,7 @@
       "feedbackWrong": {
         "default": "Comece pelas tribos."
       },
-      "hint": "O que fecha o trecho?",
+      "hint": "Veja o que a chegada do povo muda no reinado.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 5:1",
@@ -711,22 +711,22 @@
         },
         {
           "id": "b",
-          "text": "cada"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "cada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Senhor",
       "feedbackCorrect": "Isso: \"Senhor\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "\"poder\" está no versículo, mas não responde à pergunta.",
-        "b": "Essa opção não é o trecho pedido."
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja quem estava com Davi.",
       "learningObjective": "Tocar Exércitos.",
       "evidence": [
         "2 Samuel 5:10"
@@ -747,29 +747,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião prova que Deus está ausente"
+          "text": "O Senhor estabelece Davi, não só a força"
         },
         {
           "id": "b",
-          "text": "Davi reina sem a palavra do Senhor"
+          "text": "Sião prova que Deus está ausente"
         },
         {
           "id": "c",
-          "text": "As tribos forçam um rei sem aliança"
+          "text": "Davi reina sem a palavra do Senhor"
         },
         {
           "id": "d",
-          "text": "O Senhor estabelece Davi; a força não é só dele"
+          "text": "As tribos forçam um rei sem aliança"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois o Senhor, Deus dos Exércitos, era com ele",
       "feedbackCorrect": "Presença que firma.",
       "feedbackWrong": {
-        "a": "Há presença.",
-        "b": "Há palavra em 5:2.",
-        "c": "Há aliança."
+        "b": "Há presença.",
+        "c": "Há palavra em 5:2.",
+        "d": "Há aliança."
       },
       "hint": "Una palavra e presença.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -828,35 +828,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Samuel 5:7, complete: esta é a Cidade de ___.",
-      "prompt": "Em 2 Samuel 5:7, complete: esta é a Cidade de ___.",
-      "cue": "Em 2 Samuel 5:7, complete: esta é a Cidade de ___.",
+      "question": "Em 2 Samuel 5:7, complete: capturou a fortaleza de ___.",
+      "prompt": "Em 2 Samuel 5:7, complete: capturou a fortaleza de ___.",
+      "cue": "Em 2 Samuel 5:7, complete: capturou a fortaleza de ___.",
       "verseRef": "2 Samuel 5:7",
       "passageText": "Entretanto, Davi capturou a fortaleza de Sião; esta é a Cidade de Davi.",
-      "template": "Entretanto, ___ capturou a fortaleza de Sião; esta é a Cidade de Davi.",
+      "template": "Entretanto, Davi capturou a fortaleza de ___; esta é a Cidade de Davi.",
       "options": [
         {
           "id": "a",
-          "text": "Saul"
+          "text": "Sião"
         },
         {
           "id": "b",
-          "text": "Davi"
+          "text": "Hebrom"
         },
         {
           "id": "c",
-          "text": "Joabe"
+          "text": "Gate"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esta é a Cidade de Davi",
       "feedbackCorrect": "Davi.",
       "feedbackWrong": {
-        "a": "Não é Saul.",
-        "c": "Não é Joabe."
+        "b": "O versículo não traz “Hebrom” nesta lacuna.",
+        "c": "O versículo não traz “Gate” nesta lacuna."
       },
-      "hint": "Veja o novo nome.",
+      "hint": "Veja o nome da fortaleza antes de virar cidade do rei.",
       "learningObjective": "Lembrar Davi.",
       "evidence": [
         "2 Samuel 5:7"

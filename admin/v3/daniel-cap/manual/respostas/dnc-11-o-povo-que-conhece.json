@@ -255,7 +255,7 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em Daniel 11:32, que verbo descreve o povo que conhece a Deus?",
+      "question": "Em Daniel 11:32, complete: o povo que ___ ao seu Deus se tornará forte.",
       "verseRef": "Daniel 11:32",
       "evidenceSpan": "o povo que conhece ao seu Deus",
       "feedbackCorrect": "O povo que conhece ao seu Deus.",
@@ -267,7 +267,7 @@
       "options": [
         {
           "id": "a",
-          "text": "conhece"
+          "text": "odeia"
         },
         {
           "id": "b",
@@ -275,13 +275,13 @@
         },
         {
           "id": "c",
-          "text": "odeia"
+          "text": "conhece"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "feedbackWrong": {
-        "b": "Não é esquece.",
-        "c": "Não é odeia."
+        "a": "Não é odeia.",
+        "b": "Não é esquece."
       }
     },
     {

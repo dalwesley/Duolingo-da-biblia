@@ -188,7 +188,7 @@
       "feedbackWrong": {
         "true": "Releia: acima de tudo."
       },
-      "hint": "Olhe o começo do versículo.",
+      "hint": "É o vínculo da perfeição, posto por cima do restante.",
       "learningObjective": "Observar o lugar do amor.",
       "evidence": [
         "Colossenses 3:14"
@@ -213,20 +213,20 @@
         },
         {
           "id": "b",
-          "text": "vínculo da perfeição"
+          "text": "Acima de tudo"
         },
         {
           "id": "c",
-          "text": "Acima de tudo"
+          "text": "vínculo da perfeição"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "amor que é o vínculo da perfeição",
       "feedbackCorrect": "O amor é o vínculo da perfeição.",
       "feedbackWrong": {
         "a": "É o verbo.",
-        "c": "Marca prioridade."
+        "b": "Marca prioridade."
       },
       "hint": "Procure a definição.",
       "learningObjective": "Identificar o vínculo.",
@@ -249,7 +249,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Andar com sabedoria e aproveitar oportunidades"
+          "text": "Evitar qualquer contato"
         },
         {
           "id": "b",
@@ -261,17 +261,17 @@
         },
         {
           "id": "d",
-          "text": "Evitar qualquer contato"
+          "text": "Sabedoria e oportunidades"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Andem com sabedoria em relação aos que estão fora; aproveitem as oportunidades",
       "feedbackCorrect": "Sabedoria e oportunidades.",
       "feedbackWrong": {
+        "a": "Há aproveitar.",
         "b": "Erro do cap. 2.",
-        "c": "Não está no texto.",
-        "d": "Há aproveitar."
+        "c": "Não está no texto."
       },
       "hint": "Leia as duas ordens.",
       "learningObjective": "Observar a postura pública.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só regras bastam"
-        },
-        {
-          "id": "b",
           "text": "Amor une em perfeição"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Amor é opcional"
+        },
+        {
+          "id": "c",
+          "text": "Só regras bastam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "amor que é o vínculo da perfeição",
       "feedbackCorrect": "O amor une.",
       "feedbackWrong": {
-        "a": "Regras não são o vínculo.",
-        "c": "Está acima de tudo."
+        "b": "Está acima de tudo.",
+        "c": "Regras não são o vínculo."
       },
       "hint": "Veja a definição.",
       "learningObjective": "Ligar ao amor.",
@@ -427,24 +427,24 @@
       "options": [
         {
           "id": "a",
-          "text": "uma porta"
-        },
-        {
-          "id": "b",
           "text": "algemado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mistério"
+        },
+        {
+          "id": "c",
+          "text": "uma porta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que Deus nos abra uma porta para a palavra",
       "feedbackCorrect": "Porta para a palavra.",
       "feedbackWrong": {
-        "b": "Situação de Paulo.",
-        "c": "Conteúdo."
+        "a": "Situação de Paulo.",
+        "b": "Conteúdo."
       },
       "hint": "Procure o que abrir.",
       "learningObjective": "Identificar a porta.",
@@ -546,7 +546,7 @@
       "options": [
         {
           "id": "a",
-          "text": "queixa"
+          "text": "assim como"
         },
         {
           "id": "b",
@@ -554,16 +554,16 @@
         },
         {
           "id": "c",
-          "text": "assim como"
+          "text": "queixa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "assim como o Senhor vos perdoou",
       "feedbackCorrect": "Modelo do Senhor.",
       "feedbackWrong": {
-        "a": "É o conflito.",
-        "b": "É o início."
+        "b": "É o início.",
+        "c": "É o conflito."
       },
       "hint": "Procure a comparação.",
       "learningObjective": "Reconhecer o marcador.",
@@ -590,11 +590,11 @@
         },
         {
           "id": "b",
-          "text": "Oram só por conforto pessoal"
+          "text": "Oram para fechar a missão"
         },
         {
           "id": "c",
-          "text": "Oram para fechar a missão"
+          "text": "Oram só por conforto pessoal"
         },
         {
           "id": "d",
@@ -606,8 +606,8 @@
       "evidenceSpan": "para que Deus nos abra uma porta para a palavra",
       "feedbackCorrect": "Propósito: porta para a palavra.",
       "feedbackWrong": {
-        "b": "Há porta para a palavra.",
-        "c": "É para falar.",
+        "b": "É para falar.",
+        "c": "Há porta para a palavra.",
         "d": "Tíquico é enviado."
       },
       "hint": "Veja o para que.",
@@ -654,7 +654,7 @@
       "feedbackWrong": {
         "default": "Comece pelo amor."
       },
-      "hint": "Siga amor → paz → oração.",
+      "hint": "O vínculo perfeito e a paz no coração sustentam a súplica.",
       "learningObjective": "Compreender o arco.",
       "evidence": [
         "Colossenses 3:14",
@@ -677,7 +677,7 @@
       "options": [
         {
           "id": "a",
-          "text": "jamais"
+          "text": "apenas"
         },
         {
           "id": "b",
@@ -685,7 +685,7 @@
         },
         {
           "id": "c",
-          "text": "apenas"
+          "text": "jamais"
         }
       ],
       "correctOptionId": "b",
@@ -693,8 +693,8 @@
       "evidenceSpan": "Revesti-vos, portanto, como eleitos de Deus",
       "feedbackCorrect": "Portanto liga identidade e vestes.",
       "feedbackWrong": {
-        "a": "Não é jamais.",
-        "c": "Não é apenas."
+        "a": "Não é apenas.",
+        "c": "Não é jamais."
       },
       "hint": "Palavra entre vírgulas.",
       "learningObjective": "Lembrar o marcador.",
@@ -725,7 +725,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Perdoar como Cristo"
+          "text": "Guardar a queixa"
         },
         {
           "id": "b",
@@ -733,16 +733,16 @@
         },
         {
           "id": "c",
-          "text": "Guardar a queixa"
+          "text": "Perdoar como Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim como o Senhor vos perdoou",
       "feedbackCorrect": "Perdão no modelo de Cristo.",
       "feedbackWrong": {
-        "b": "Há modelo.",
-        "c": "O texto manda perdoar."
+        "a": "O texto manda perdoar.",
+        "b": "Há modelo."
       },
       "hint": "Compare o modelo.",
       "learningObjective": "Relacionar perdão.",
@@ -770,11 +770,11 @@
         },
         {
           "id": "b",
-          "text": "agradável"
+          "text": "responder"
         },
         {
           "id": "c",
-          "text": "responder"
+          "text": "agradável"
         }
       ],
       "correctOptionId": "a",
@@ -782,8 +782,8 @@
       "evidenceSpan": "temperada com sal",
       "feedbackCorrect": "Temperada com sal.",
       "feedbackWrong": {
-        "b": "É o tom geral.",
-        "c": "É o propósito."
+        "b": "É o propósito.",
+        "c": "É o tom geral."
       },
       "hint": "Procure o tempero.",
       "learningObjective": "Reconhecer o sal.",
@@ -829,7 +829,7 @@
       "feedbackWrong": {
         "default": "Comece pela oração."
       },
-      "hint": "Siga orar → porta → fora.",
+      "hint": "Quem persevera grato pede caminho e fala fora.",
       "learningObjective": "Compreender o fechamento.",
       "evidence": [
         "Colossenses 4:2–3"
@@ -885,23 +885,23 @@
       "options": [
         {
           "id": "a",
-          "text": "salmos"
+          "text": "palavra de Cristo"
         },
         {
           "id": "b",
-          "text": "palavra de Cristo"
+          "text": "salmos"
         },
         {
           "id": "c",
           "text": "gratidão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Que a palavra de Cristo habite ricamente em vós",
       "feedbackCorrect": "A palavra de Cristo habita.",
       "feedbackWrong": {
-        "a": "Forma de louvor.",
+        "b": "Forma de louvor.",
         "c": "Acompanha o cântico."
       },
       "hint": "Sujeito de habite.",
@@ -925,29 +925,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignorar os de fora"
+          "text": "Virtudes sem perdão nem oração"
         },
         {
           "id": "b",
-          "text": "Amar, orar e falar com sabedoria em nome de Jesus"
-        },
-        {
-          "id": "c",
           "text": "Só regras externas bastam"
         },
         {
+          "id": "c",
+          "text": "Ignorar os de fora"
+        },
+        {
           "id": "d",
-          "text": "Virtudes sem perdão nem oração"
+          "text": "Amar, orar e falar com sabedoria"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Acima de tudo, revesti-vos de amor",
       "feedbackCorrect": "Amor, oração e sabedoria pública.",
       "feedbackWrong": {
-        "a": "Há sabedoria com os de fora.",
-        "c": "Há palavra e nome de Jesus.",
-        "d": "Há perdão e oração."
+        "a": "Há perdão e oração.",
+        "b": "Há palavra e nome de Jesus.",
+        "c": "Há sabedoria com os de fora."
       },
       "hint": "Una amor e oração.",
       "learningObjective": "Escolher a leitura.",
@@ -993,7 +993,7 @@
       "feedbackWrong": {
         "default": "Comece pelo amor."
       },
-      "hint": "Siga amor → palavra → oração.",
+      "hint": "O vínculo perfeito faz a palavra habitar e virar súplica.",
       "learningObjective": "Ver o encadeamento.",
       "evidence": [
         "Colossenses 3:14",
@@ -1017,24 +1017,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fim"
-        },
-        {
-          "id": "b",
           "text": "vínculo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "peso"
+        },
+        {
+          "id": "c",
+          "text": "fim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "amor que é o vínculo da perfeição",
       "feedbackCorrect": "Vínculo da perfeição.",
       "feedbackWrong": {
-        "a": "É vínculo.",
-        "c": "Não é peso."
+        "b": "Não é peso.",
+        "c": "É vínculo."
       },
       "hint": "Definição do amor.",
       "learningObjective": "Lembrar o termo.",
@@ -1065,24 +1065,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugir dos de fora"
-        },
-        {
-          "id": "b",
           "text": "Remir o tempo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Perder o tempo"
+        },
+        {
+          "id": "c",
+          "text": "Fugir dos de fora"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aproveitem as oportunidades",
       "feedbackCorrect": "Sabedoria remindo o tempo.",
       "feedbackWrong": {
-        "a": "Há relação sábia.",
-        "c": "É aproveitar."
+        "b": "É aproveitar.",
+        "c": "Há relação sábia."
       },
       "hint": "Compare tempo/oportunidade.",
       "learningObjective": "Ligar remir o tempo.",
@@ -1106,24 +1106,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Orando também"
-        },
-        {
-          "id": "b",
           "text": "mistério de Cristo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "uma porta"
+        },
+        {
+          "id": "c",
+          "text": "Orando também"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "falar do mistério de Cristo",
       "feedbackCorrect": "Mistério de Cristo.",
       "feedbackWrong": {
-        "a": "É o pedido.",
-        "c": "É o meio."
+        "b": "É o meio.",
+        "c": "É o pedido."
       },
       "hint": "O que ele quer falar.",
       "learningObjective": "Sustentar o conteúdo.",
@@ -1169,7 +1169,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Senhor."
       },
-      "hint": "Siga Senhor → igreja → missão.",
+      "hint": "O perdão de cima se reparte em fala com os de fora.",
       "learningObjective": "Ver o fio completo.",
       "evidence": [
         "Colossenses 3:13",

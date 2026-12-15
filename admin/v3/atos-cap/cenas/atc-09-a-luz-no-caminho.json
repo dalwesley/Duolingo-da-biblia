@@ -209,22 +209,22 @@
         },
         {
           "id": "b",
-          "text": "do céu"
+          "text": "de repente"
         },
         {
           "id": "c",
-          "text": "de repente"
+          "text": "do céu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma luz brilhante que veio do céu",
       "feedbackCorrect": "A luz não é da cidade: veio do céu.",
       "feedbackWrong": {
         "a": "Damasco é o destino da viagem, não a origem da luz.",
-        "c": "A luz veio do céu, não da cidade."
+        "b": "A luz veio do céu, não da cidade."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a luz brilhante que rodeou o viajante.",
       "learningObjective": "Identificar a origem da luz.",
       "evidence": [
         "Atos 9:3"
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um dos discípulos do Caminho"
+          "text": "Jesus, a quem Saulo perseguia"
         },
         {
           "id": "b",
-          "text": "O sumo sacerdote de Jerusalém"
-        },
-        {
-          "id": "c",
           "text": "Um anjo enviado de Damasco"
         },
         {
+          "id": "c",
+          "text": "Um dos discípulos do Caminho"
+        },
+        {
           "id": "d",
-          "text": "Jesus, a quem Saulo perseguia"
+          "text": "O sumo sacerdote de Jerusalém"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu sou Jesus, a quem você persegue",
       "feedbackCorrect": "A voz se apresenta: Jesus, e Saulo o perseguia.",
       "feedbackWrong": {
-        "a": "A voz é de Jesus, não de um discípulo.",
-        "b": "Saulo tinha ido ao sumo sacerdote; a voz é de Jesus.",
-        "c": "A resposta é Jesus, não um anjo."
+        "b": "A resposta é Jesus, não um anjo.",
+        "c": "A voz é de Jesus, não de um discípulo.",
+        "d": "Saulo tinha ido ao sumo sacerdote; a voz é de Jesus."
       },
       "hint": "Leia a resposta à pergunta \"Quem és, Senhor?\".",
       "learningObjective": "Observar a identidade da voz.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "três"
+          "text": "sete"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "sete"
+          "text": "três"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "permaneceu três dias sem ver",
       "feedbackCorrect": "Foram três dias sem ver, sem comer e sem beber.",
       "feedbackWrong": {
-        "b": "O texto diz três dias, não dois.",
-        "c": "O texto diz três dias, não sete."
+        "a": "O texto diz três dias, não sete.",
+        "b": "O texto diz três dias, não dois."
       },
       "hint": "Olhe o número no começo do versículo.",
       "learningObjective": "Lembrar a duração da cegueira.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "A perseguição tinha acabado"
+          "text": "Saulo já era discípulo"
         },
         {
           "id": "c",
-          "text": "Saulo já era discípulo"
+          "text": "A perseguição tinha acabado"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "ainda respirando ameaças e mortes",
       "feedbackCorrect": "O \"ainda\" mostra que a hostilidade continua ativa.",
       "feedbackWrong": {
-        "b": "O texto diz \"ainda\": a perseguição não acabou.",
-        "c": "Ele ainda respira ameaças contra os discípulos."
+        "b": "Ele ainda respira ameaças contra os discípulos.",
+        "c": "O texto diz \"ainda\": a perseguição não acabou."
       },
       "hint": "Repare na palavra \"ainda\".",
       "learningObjective": "Ligar Atos 9:1 ao clima de perseguição.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "chão"
+          "text": "guiando-o"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "guiando-o"
+          "text": "chão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "guiando-o pela mão, levaram-no a Damasco",
       "feedbackCorrect": "Cego, ele precisa ser guiado pela mão até a cidade.",
       "feedbackWrong": {
-        "a": "\"Chão\" lembra a queda; o resultado agora é ser guiado.",
-        "b": "\"Olhos\" descrevem a cegueira; a ação seguinte é guiá-lo."
+        "b": "\"Olhos\" descrevem a cegueira; a ação seguinte é guiá-lo.",
+        "c": "\"Chão\" lembra a queda; o resultado agora é ser guiado."
       },
       "hint": "Veja como o levam a Damasco.",
       "learningObjective": "Reconhecer o resultado da confrontação.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus confirma as cartas do sumo sacerdote"
-        },
-        {
-          "id": "b",
-          "text": "Jesus dá ordem: entrar na cidade e receber o que fazer"
-        },
-        {
-          "id": "c",
           "text": "Jesus diz que Saulo já sabe tudo sozinho"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Jesus confirma as cartas do sumo sacerdote"
+        },
+        {
+          "id": "c",
           "text": "Jesus manda-o voltar e esquecer o encontro"
+        },
+        {
+          "id": "d",
+          "text": "Jesus dá ordem: entrar na cidade e receber o que fazer"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Levanta-te e entra na cidade, onde te dirão o que deves fazer",
       "feedbackCorrect": "À pergunta \"o que queres que eu faça?\" vem a ordem de entrar e ouvir.",
       "feedbackWrong": {
-        "a": "Jesus não valida as cartas; redireciona Saulo.",
-        "c": "Alguém na cidade lhe dirá o que fazer.",
-        "d": "A ordem é entrar na cidade, não voltar esquecendo."
+        "a": "Alguém na cidade lhe dirá o que fazer.",
+        "b": "Jesus não valida as cartas; redireciona Saulo.",
+        "c": "A ordem é entrar na cidade, não voltar esquecendo."
       },
       "hint": "Leia a resposta do Senhor à pergunta de Saulo.",
       "learningObjective": "Relacionar a pergunta de Saulo à ordem de Jesus.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela luz; a identidade de Jesus vem por último."
       },
-      "hint": "A luz vem antes da voz.",
+      "hint": "Só há pergunta porque a luz do céu o derrubou.",
       "learningObjective": "Compreender o movimento do encontro.",
       "evidence": [
         "Atos 9:4–5"
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem és"
+          "text": "Eu sou Jesus"
         },
         {
           "id": "b",
-          "text": "Eu sou Jesus"
+          "text": "Quem és"
         },
         {
           "id": "c",
           "text": "aguilhões"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu sou Jesus, a quem você persegue",
       "feedbackCorrect": "A voz não fica anônima: \"Eu sou Jesus\".",
       "feedbackWrong": {
-        "a": "\"Quem és\" é a pergunta de Saulo, não a resposta.",
+        "b": "\"Quem és\" é a pergunta de Saulo, não a resposta.",
         "c": "\"Aguilhões\" ilustra a resistência; a identidade está antes."
       },
       "hint": "Procure a resposta à pergunta de Saulo.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus aprova as cartas do sumo sacerdote"
-        },
-        {
-          "id": "b",
           "text": "Jesus muda o perseguidor e se une à igreja"
         },
         {
+          "id": "b",
+          "text": "Jesus aprova as cartas do sumo sacerdote"
+        },
+        {
           "id": "c",
-          "text": "Os companheiros explicaram tudo a Saulo"
+          "text": "Saulo só teve um acidente de viagem"
         },
         {
           "id": "d",
-          "text": "Saulo só teve um acidente de viagem"
+          "text": "Os companheiros explicaram tudo a Saulo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu sou Jesus, a quem você persegue",
       "feedbackCorrect": "O perseguidor é confrontado, recebe ordem e é mudado.",
       "feedbackWrong": {
-        "a": "Jesus redireciona Saulo; não confirma a missão de prender.",
-        "c": "Eles ouviram a voz, mas não viram ninguém.",
-        "d": "Há voz, identidade e ordem, não só luz."
+        "b": "Jesus redireciona Saulo; não confirma a missão de prender.",
+        "c": "Há voz, identidade e ordem, não só luz.",
+        "d": "Eles ouviram a voz, mas não viram ninguém."
       },
       "hint": "Una a identidade de Jesus com a ordem que ele dá.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "partido"
+          "text": "Exército"
         },
         {
           "id": "b",
-          "text": "Caminho"
+          "text": "Partido"
         },
         {
           "id": "c",
-          "text": "exército"
+          "text": "Caminho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pertenciam ao Caminho",
       "feedbackCorrect": "\"Caminho\" é o nome dos discípulos neste trecho.",
       "feedbackWrong": {
-        "a": "O texto usa Caminho, não partido.",
-        "c": "O texto usa Caminho, não exército."
+        "a": "O texto usa Caminho, não Exército.",
+        "b": "O texto usa Caminho, não Partido."
       },
       "hint": "Procure o nome do grupo em 9:2.",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Negação do encontro no caminho"
+          "text": "Orgulho do passado de Saulo"
         },
         {
           "id": "b",
-          "text": "Misericórdia ao perseguidor"
+          "text": "Negação do encontro no caminho"
         },
         {
           "id": "c",
-          "text": "Orgulho do passado de Saulo"
+          "text": "Misericórdia ao perseguidor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu sou Jesus, a quem você persegue",
       "feedbackCorrect": "O encontro em Atos vira testemunho: o perseguidor obteve misericórdia.",
       "feedbackWrong": {
-        "a": "Os dois textos afirmam o passado de perseguidor e a virada.",
-        "c": "Paulo não se orgulha; lembra a misericórdia."
+        "a": "Paulo não se orgulha; lembra a misericórdia.",
+        "b": "Os dois textos afirmam o passado de perseguidor e a virada."
       },
       "hint": "Veja o que Paulo diz do próprio passado.",
       "learningObjective": "Ligar o encontro à misericórdia confessada.",

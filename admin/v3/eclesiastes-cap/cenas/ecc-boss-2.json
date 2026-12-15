@@ -200,7 +200,7 @@
       "feedbackWrong": {
         "false": "Releia 12:1: lembre-se do Criador na juventude."
       },
-      "hint": "Veja de quem se deve lembrar.",
+      "hint": "Os anos chegam sem prazer.",
       "learningObjective": "Observar a ordem de lembrar o Criador.",
       "evidence": [
         "Eclesiastes 12:1"
@@ -221,7 +221,7 @@
       "options": [
         {
           "id": "a",
-          "text": "temem a Deus"
+          "text": "seus dias"
         },
         {
           "id": "b",
@@ -229,18 +229,18 @@
         },
         {
           "id": "c",
-          "text": "seus dias"
+          "text": "temem a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "será bem com aqueles que temem a Deus",
       "feedbackCorrect": "Será bem com os que temem a Deus.",
       "feedbackWrong": {
-        "b": "Isso descreve o pecador.",
-        "c": "Os dias do pecador se estendem; o bem é de quem teme."
+        "a": "Os dias do pecador se estendem; o bem é de quem teme.",
+        "b": "Isso descreve o pecador."
       },
-      "hint": "Veja com quem será bem.",
+      "hint": "Veja a certeza, apesar do pecador.",
       "learningObjective": "Identificar quem teme a Deus.",
       "evidence": [
         "Eclesiastes 8:12"
@@ -261,31 +261,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Semear"
-        },
-        {
-          "id": "b",
           "text": "Comer pão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Temer a Deus"
+        },
+        {
+          "id": "c",
+          "text": "Semear"
         },
         {
           "id": "d",
           "text": "Ir ao luto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem observa o vento nunca semeará",
       "feedbackCorrect": "Quem observa o vento nunca semeará.",
       "feedbackWrong": {
-        "b": "O pão está em 9:7.",
-        "c": "O temor está em 8:12.",
+        "a": "O pão está em 9:7.",
+        "b": "O temor está em 8:12.",
         "d": "O luto está em 7:2."
       },
-      "hint": "Veja o verbo depois de \"nunca\".",
+      "hint": "Note o que observar o vento impede.",
       "learningObjective": "Reconhecer a semeadura impedida.",
       "evidence": [
         "Eclesiastes 11:4"
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pão; Deus fecha."
       },
-      "hint": "Siga pão → vinho → Deus.",
+      "hint": "Note o convite à mesa e a aprovação que o sustenta.",
       "learningObjective": "Seguir a ordem do convite.",
       "evidence": [
         "Eclesiastes 9:7"
@@ -355,11 +355,11 @@
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "Rei"
         },
         {
           "id": "c",
-          "text": "banquete"
+          "text": "Mestre"
         }
       ],
       "correctOptionId": "a",
@@ -367,10 +367,10 @@
       "evidenceSpan": "Lembre-se do seu Criador",
       "feedbackCorrect": "Deve-se lembrar do Criador.",
       "feedbackWrong": {
-        "b": "O vento está em 11:4.",
-        "c": "O banquete está em 7:2."
+        "b": "Não é \"Rei\". O versículo diz \"Criador\": Lembre-se do seu Criador.",
+        "c": "Não é \"Mestre\". O versículo diz \"Criador\": Lembre-se do seu Criador."
       },
-      "hint": "Veja o objeto de \"Lembre-se\".",
+      "hint": "Note quem os dias da juventude devem honrar.",
       "learningObjective": "Lembrar a palavra Criador.",
       "evidence": [
         "Eclesiastes 12:1"
@@ -403,11 +403,11 @@
         },
         {
           "id": "b",
-          "text": "Esquecer Deus na juventude"
+          "text": "Só agir com vento perfeito"
         },
         {
           "id": "c",
-          "text": "Só agir com vento perfeito"
+          "text": "Esquecer Deus na juventude"
         }
       ],
       "correctOptionId": "a",
@@ -415,8 +415,8 @@
       "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
       "feedbackCorrect": "O fechamento do bloco é lembrar o Criador cedo.",
       "feedbackWrong": {
-        "b": "O texto manda lembrar.",
-        "c": "11:4 rejeita esperar o vento."
+        "b": "11:4 rejeita esperar o vento.",
+        "c": "O texto manda lembrar."
       },
       "hint": "Veja quando se deve lembrar.",
       "learningObjective": "Ligar o contexto ao lembrar cedo.",
@@ -443,11 +443,11 @@
         },
         {
           "id": "b",
-          "text": "todos os homens"
+          "text": "os vivos"
         },
         {
           "id": "c",
-          "text": "os vivos"
+          "text": "todos os homens"
         }
       ],
       "correctOptionId": "a",
@@ -455,8 +455,8 @@
       "evidenceSpan": "Melhor é ir à casa do luto",
       "feedbackCorrect": "Melhor é a casa do luto.",
       "feedbackWrong": {
-        "b": "Isso é o que se vê ali.",
-        "c": "Os vivos devem considerar; o lugar é o luto."
+        "b": "Os vivos devem considerar; o lugar é o luto.",
+        "c": "Isso é o que se vê ali."
       },
       "hint": "Veja o que é melhor no começo.",
       "learningObjective": "Identificar a casa do luto.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece pelo vento; colherá fecha."
       },
-      "hint": "Siga vento → nuvens → colheita.",
+      "hint": "Note a espera que impede tanto lançar quanto recolher.",
       "learningObjective": "Seguir a ordem do aviso.",
       "evidence": [
         "Eclesiastes 11:4"
@@ -558,24 +558,24 @@
       "options": [
         {
           "id": "a",
-          "text": "antes que"
+          "text": "prazer"
         },
         {
           "id": "b",
-          "text": "juventude"
+          "text": "antes que"
         },
         {
           "id": "c",
-          "text": "prazer"
+          "text": "juventude"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "antes que cheguem os dias ruins",
       "feedbackCorrect": "\"Antes que\" marca o limite do lembrar.",
       "feedbackWrong": {
-        "b": "Juventude é o tempo; o marcador é outra expressão.",
-        "c": "Prazer aparece no lamento."
+        "a": "Prazer aparece no lamento.",
+        "c": "Juventude é o tempo; o marcador é outra expressão."
       },
       "hint": "Ache a expressão antes dos dias ruins.",
       "learningObjective": "Tocar o marcador temporal.",
@@ -598,29 +598,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Embora o pecador prospere, será bem com quem teme"
-        },
-        {
-          "id": "b",
-          "text": "Embora o pecador prospere, o temor não importa"
-        },
-        {
-          "id": "c",
           "text": "Embora ninguém peque, todos temem"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Embora o pecador prospere, será bem com quem teme"
+        },
+        {
+          "id": "c",
           "text": "Embora haja juízo, nunca será bem"
+        },
+        {
+          "id": "d",
+          "text": "Embora o pecador prospere, o temor não importa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Embora o pecador faça o mal cem vezes",
       "feedbackCorrect": "A concessão não cancela o bem de quem teme.",
       "feedbackWrong": {
-        "b": "O texto afirma o bem de quem teme.",
-        "c": "O cenário é o pecador que faz o mal.",
-        "d": "Será bem com quem teme."
+        "a": "O cenário é o pecador que faz o mal.",
+        "c": "Será bem com quem teme.",
+        "d": "O texto afirma o bem de quem teme."
       },
       "hint": "Ligue \"Embora\" ao bem de quem teme.",
       "learningObjective": "Relacionar concessão e temor.",
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "Comece pelo luto; o Criador fecha."
       },
-      "hint": "Siga luto → temor → Criador.",
+      "hint": "Note o ensino do luto junto ao temor e à memória da juventude.",
       "learningObjective": "Ordenar a estrutura da Travessia.",
       "evidence": [
         "Eclesiastes 7:2",
@@ -681,33 +681,33 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-      "prompt": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-      "cue": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
+      "question": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+      "prompt": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+      "cue": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
       "verseRef": "Eclesiastes 12:1",
       "passageText": "Lembre-se do seu Criador nos dias da sua juventude, antes que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
       "template": "Lembre-se do seu Criador nos dias da sua juventude, ___ que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
       "options": [
         {
           "id": "a",
-          "text": "antes"
+          "text": "nunca"
         },
         {
           "id": "b",
-          "text": "depois"
+          "text": "antes"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "depois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "antes que cheguem os dias ruins",
       "feedbackCorrect": "\"Antes\" marca o tempo do lembrar.",
       "feedbackWrong": {
-        "b": "Não é depois.",
-        "c": "Há um tempo claro: antes."
+        "a": "Há um tempo claro: antes.",
+        "c": "Não é depois."
       },
       "hint": "Complete \"___ que cheguem\".",
       "learningObjective": "Lembrar o marcador temporal.",
@@ -738,24 +738,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Contar os dias com sabedoria"
-        },
-        {
-          "id": "b",
           "text": "Ignorar o fim da vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Adiar toda memória de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Contar os dias com sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nos dias da sua juventude",
       "feedbackCorrect": "Os dois textos pedem sabedoria diante dos dias limitados.",
       "feedbackWrong": {
-        "b": "Ambos apontam para o fim.",
-        "c": "Eclesiastes manda lembrar cedo."
+        "a": "Ambos apontam para o fim.",
+        "b": "Eclesiastes manda lembrar cedo."
       },
       "hint": "Compare juventude e contar os dias.",
       "learningObjective": "Ligar o lembrar cedo ao Salmo 90.",
@@ -779,23 +779,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "coração"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "luto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas o coração dos insensatos",
       "feedbackCorrect": "O \"mas\" introduz o contraste com os insensatos.",
       "feedbackWrong": {
-        "b": "Coração aparece nos dois lados.",
+        "a": "Coração aparece nos dois lados.",
         "c": "Luto é o lugar dos sábios."
       },
       "hint": "Ache a palavra no meio do versículo.",
@@ -842,7 +842,7 @@
       "feedbackWrong": {
         "default": "Comece pela força; o Criador fecha."
       },
-      "hint": "Siga força → semear → Criador.",
+      "hint": "Note a força presente junto à semeadura e à memória.",
       "learningObjective": "Ordenar ação e memória.",
       "evidence": [
         "Eclesiastes 9:10",
@@ -900,7 +900,7 @@
       "options": [
         {
           "id": "a",
-          "text": "casa eterna"
+          "text": "gafanhoto"
         },
         {
           "id": "b",
@@ -908,16 +908,16 @@
         },
         {
           "id": "c",
-          "text": "gafanhoto"
+          "text": "casa eterna"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o homem vai para sua casa eterna",
       "feedbackCorrect": "O destino é a casa eterna.",
       "feedbackWrong": {
-        "b": "Imagem do envelhecer; o destino é outra.",
-        "c": "Imagem do peso; o destino é outra."
+        "a": "Imagem do peso; o destino é outra.",
+        "b": "Imagem do envelhecer; o destino é outra."
       },
       "hint": "Veja para onde o homem vai.",
       "learningObjective": "Sustentar a casa eterna.",
@@ -940,28 +940,28 @@
       "options": [
         {
           "id": "a",
-          "text": "No fim, lembrar o Criador é o caminho que resta"
-        },
-        {
-          "id": "b",
           "text": "Só o vento perfeito importa no fim"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O temor a Deus é inútil"
+        },
+        {
+          "id": "c",
+          "text": "No fim, lembrar o Criador é o caminho que resta"
         },
         {
           "id": "d",
           "text": "A juventude dispensa qualquer memória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
       "feedbackCorrect": "Luto, temor, ação e o lembrar do Criador fecham o arco.",
       "feedbackWrong": {
-        "b": "11:4 rejeita esperar o vento.",
-        "c": "8:12 afirma o bem de quem teme.",
+        "a": "11:4 rejeita esperar o vento.",
+        "b": "8:12 afirma o bem de quem teme.",
         "d": "12:1 manda lembrar na juventude."
       },
       "hint": "Una 12:1 ao arco do bloco.",
@@ -1008,7 +1008,7 @@
       "feedbackWrong": {
         "default": "Comece pelo luto; o Criador fecha."
       },
-      "hint": "Siga luto → temor → Criador.",
+      "hint": "Note o ensino do luto junto ao temor e à memória enquanto é dia.",
       "learningObjective": "Ver o encadeamento até o Criador.",
       "evidence": [
         "Eclesiastes 7:2",
@@ -1032,7 +1032,7 @@
       "options": [
         {
           "id": "a",
-          "text": "semeie"
+          "text": "retire"
         },
         {
           "id": "b",
@@ -1040,18 +1040,18 @@
         },
         {
           "id": "c",
-          "text": "retire"
+          "text": "semeie"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pela manhã, semeie sua semente",
       "feedbackCorrect": "Semeie é a ação pedida.",
       "feedbackWrong": {
-        "b": "O texto não manda esperar.",
-        "c": "À tarde a ordem é não retirar."
+        "a": "À tarde a ordem é não retirar.",
+        "b": "O texto não manda esperar."
       },
-      "hint": "Veja o verbo depois de \"Pela manhã\".",
+      "hint": "Note a ação que a manhã pede, distinta da tarde.",
       "learningObjective": "Lembrar o verbo da semeadura.",
       "evidence": [
         "Eclesiastes 11:6"
@@ -1080,24 +1080,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A vida é vapor breve"
-        },
-        {
-          "id": "b",
           "text": "A vida humana é eterna aqui"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O fim nunca chega"
+        },
+        {
+          "id": "c",
+          "text": "A vida é vapor breve"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o homem vai para sua casa eterna",
       "feedbackCorrect": "Os dois textos apontam a brevidade da vida sob o sol.",
       "feedbackWrong": {
-        "b": "Ambos apontam o limite.",
-        "c": "Há casa eterna e vapor."
+        "a": "Ambos apontam o limite.",
+        "b": "Há casa eterna e vapor."
       },
       "hint": "Compare a casa eterna com a vida como vapor.",
       "learningObjective": "Ligar o fim ao vapor de Tiago.",
@@ -1121,26 +1121,26 @@
       "options": [
         {
           "id": "a",
-          "text": "o devoram"
+          "text": "favoráveis"
         },
         {
           "id": "b",
-          "text": "favoráveis"
+          "text": "o devoram"
         },
         {
           "id": "c",
           "text": "sábio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os lábios do tolo o devoram",
       "feedbackCorrect": "A ruína está em \"o devoram\".",
       "feedbackWrong": {
-        "b": "Favoráveis descreve o sábio.",
+        "a": "Favoráveis descreve o sábio.",
         "c": "O sábio é o contraste."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note a ação dos lábios do tolo.",
       "learningObjective": "Sustentar a ruína da fala tola.",
       "evidence": [
         "Eclesiastes 10:12"
@@ -1184,7 +1184,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pão; o Criador fecha."
       },
-      "hint": "Siga pão → semear → Criador.",
+      "hint": "Note o que se recebe junto ao que se lança e à memória.",
       "learningObjective": "Ver o fechamento no Criador.",
       "evidence": [
         "Eclesiastes 9:7",

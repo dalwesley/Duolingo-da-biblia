@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela espera esse fato para o último dia"
+          "text": "Ela espera que aconteça naquela hora"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Ela espera que aconteça naquela hora"
+          "text": "Ela espera esse fato para o último dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "no último dia",
       "feedbackCorrect": "Marta espera a ressurreição do irmão para o último dia.",
       "feedbackWrong": {
+        "a": "A hora presente não é o prazo que ela nomeia neste versículo.",
         "b": "O texto não liga a ressurreição ao dia em que ele adoeceu.",
-        "c": "Ela não marca o fim da conversa; marca o último dia.",
-        "d": "A hora presente não é o prazo que ela nomeia neste versículo."
+        "c": "Ela não marca o fim da conversa; marca o último dia."
       },
       "hint": "Veja a data no fim da resposta de Marta.",
       "learningObjective": "Observar o prazo que Marta dá para a ressurreição do irmão.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ficar"
-        },
-        {
-          "id": "b",
           "text": "partir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ressurgir"
+        },
+        {
+          "id": "c",
+          "text": "ficar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "irá ressurgir",
       "feedbackCorrect": "Jesus declara que o irmão de Marta irá ressurgir.",
       "feedbackWrong": {
-        "a": "Ficar caberia na gramática. O texto fala de outro desfecho.",
-        "b": "Partir caberia na frase. O verbo que Jesus usa é outro."
+        "a": "Partir caberia na frase. O verbo que Jesus usa é outro.",
+        "c": "Ficar caberia na gramática. O texto fala de outro desfecho."
       },
       "hint": "É o verbo no fim da frase de Jesus.",
       "learningObjective": "Lembrar o que Jesus declara sobre o irmão de Marta.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus atenderá a Jesus"
-        },
-        {
-          "id": "b",
           "text": "A morte é o fim"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Marta retira a queixa"
+        },
+        {
+          "id": "c",
+          "text": "Deus atenderá a Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus te concederá",
       "feedbackCorrect": "Com Lázaro morto, Marta ainda diz que Deus concederá o que Jesus pedir.",
       "feedbackWrong": {
-        "b": "Ela não trata a morte como o fim; ainda espera a resposta de Deus.",
-        "c": "O Mas não apaga a queixa; ela soma a confiança ao que já disse."
+        "a": "Ela não trata a morte como o fim; ainda espera a resposta de Deus.",
+        "b": "O Mas não apaga a queixa; ela soma a confiança ao que já disse."
       },
       "hint": "Veja o que ela afirma que Deus fará.",
       "learningObjective": "Ligar a fala de Marta à confiança que ela mantém depois da morte.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sei"
+          "text": "Mas"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "sei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas também sei",
       "feedbackCorrect": "Mas vira a fala: depois da queixa, ela ainda confia.",
       "feedbackWrong": {
-        "a": "Sei diz o que ela sabe; a marca do contraste abre a frase.",
-        "b": "Deus é quem concede; a virada está na palavra que abre o versículo."
+        "b": "Deus é quem concede; a virada está na palavra que abre o versículo.",
+        "c": "Sei diz o que ela sabe; a marca do contraste abre a frase."
       },
       "hint": "Procure a palavra curta que abre o versículo.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na fala de Marta.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela passa a falar só do último dia"
+          "text": "Ela anula a frase sobre a morte do irmão"
         },
         {
           "id": "b",
@@ -506,7 +506,7 @@
         },
         {
           "id": "c",
-          "text": "Ela anula a frase sobre a morte do irmão"
+          "text": "Ela passa a falar só do último dia"
         },
         {
           "id": "d",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Deus te concederá",
       "feedbackCorrect": "O Mas não apaga a queixa: ela segue confiando no que Jesus pedir.",
       "feedbackWrong": {
-        "a": "O último dia vem depois; aqui ela fala do que Deus fará agora.",
+        "a": "A queixa permanece; o Mas acrescenta confiança, não a retira.",
         "b": "Ela afirma o contrário: Deus concederá o que Jesus pedir.",
-        "c": "A queixa permanece; o Mas acrescenta confiança, não a retira."
+        "c": "O último dia vem depois; aqui ela fala do que Deus fará agora."
       },
       "hint": "Veja o que ela afirma logo depois da queixa.",
       "learningObjective": "Relacionar a queixa de Marta com a confiança que o Mas introduz.",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "partirá"
+          "text": "viverá"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "viverá"
+          "text": "partirá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda que morra, viverá",
       "feedbackCorrect": "Quem crê, ainda que morra, viverá: a morte não é a última palavra.",
       "feedbackWrong": {
-        "a": "Partirá caberia no fim da frase. O resultado que Jesus diz é outro.",
-        "b": "A frase já falou em morrer; o desfecho de quem crê é outro."
+        "b": "A frase já falou em morrer; o desfecho de quem crê é outro.",
+        "c": "Partirá caberia no fim da frase. O resultado que Jesus diz é outro."
       },
       "hint": "Olhe o verbo que fecha a frase.",
       "learningObjective": "Compreender o resultado de crer, ainda que a pessoa morra.",
@@ -718,11 +718,11 @@
         },
         {
           "id": "b",
-          "text": "viverá"
+          "text": "morra"
         },
         {
           "id": "c",
-          "text": "morra"
+          "text": "viverá"
         }
       ],
       "correctOptionId": "a",
@@ -730,8 +730,8 @@
       "evidenceSpan": "Eu sou a ressurreição e a vida",
       "feedbackCorrect": "Jesus fala de si com Eu sou, antes de falar de quem crê.",
       "feedbackWrong": {
-        "b": "Viverá é o desfecho de quem crê; a fala sobre Jesus vem antes.",
-        "c": "Morra fala do que pode acontecer com quem crê, não de quem Jesus é."
+        "b": "Morra fala do que pode acontecer com quem crê, não de quem Jesus é.",
+        "c": "Viverá é o desfecho de quem crê; a fala sobre Jesus vem antes."
       },
       "hint": "Procure como a frase dele começa, antes de falar de quem crê.",
       "learningObjective": "Sustentar com o texto que Jesus fala de si mesmo como a ressurreição.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem crê nunca chega a morrer"
-        },
-        {
-          "id": "b",
-          "text": "Quem crê vive, mesmo passando pela morte"
-        },
-        {
-          "id": "c",
           "text": "A vida prometida só começa no último dia"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A promessa não depende de crer nele"
+        },
+        {
+          "id": "c",
+          "text": "Quem crê nunca chega a morrer"
+        },
+        {
+          "id": "d",
+          "text": "Quem crê vive, mesmo passando pela morte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "ainda que morra, viverá",
       "feedbackCorrect": "Quem crê pode morrer e ainda assim viver, porque a vida está em Jesus.",
       "feedbackWrong": {
-        "a": "O texto admite a morte: ainda que morra. O que muda é o desfecho.",
-        "c": "Nestes versículos Jesus não marca a data; liga a vida a quem crê nele.",
-        "d": "A frase depende de crer: aquele que crê em mim é quem viverá."
+        "a": "Nestes versículos Jesus não marca a data; liga a vida a quem crê nele.",
+        "b": "A frase depende de crer: aquele que crê em mim é quem viverá.",
+        "c": "O texto admite a morte: ainda que morra. O que muda é o desfecho."
       },
       "hint": "Leia o que acontece com quem crê, ainda que morra.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre crer e morrer.",

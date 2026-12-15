@@ -197,7 +197,7 @@
       "options": [
         {
           "id": "a",
-          "text": "queixada"
+          "text": "homens"
         },
         {
           "id": "b",
@@ -205,16 +205,16 @@
         },
         {
           "id": "c",
-          "text": "homens"
+          "text": "queixada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "encontrou uma queixada de jumento",
       "feedbackCorrect": "Queixada.",
       "feedbackWrong": {
-        "b": "Jumento descreve a queixada.",
-        "c": "Homens são os feridos."
+        "a": "Homens são os feridos.",
+        "b": "Jumento descreve a queixada."
       },
       "hint": "O que ele toma na mão?",
       "learningObjective": "Identificar a queixada.",
@@ -237,29 +237,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Duas cordas novas"
-        },
-        {
-          "id": "b",
-          "text": "Correntes de bronze"
-        },
-        {
-          "id": "c",
           "text": "Fios de linho"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Uma queixada"
+        },
+        {
+          "id": "c",
+          "text": "Correntes de bronze"
+        },
+        {
+          "id": "d",
+          "text": "Duas cordas novas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "amarraram-no com duas cordas novas",
       "feedbackCorrect": "Duas cordas novas.",
       "feedbackWrong": {
-        "b": "Não há bronze aqui.",
-        "c": "Linho aparece depois.",
-        "d": "Queixada é a arma."
+        "a": "Linho aparece depois.",
+        "b": "Queixada é a arma.",
+        "c": "Não há bronze aqui."
       },
       "hint": "Leia o que Judá usa.",
       "learningObjective": "Reconhecer as cordas.",
@@ -331,11 +331,11 @@
         },
         {
           "id": "b",
-          "text": "cem"
+          "text": "dois"
         },
         {
           "id": "c",
-          "text": "dois"
+          "text": "cem"
         }
       ],
       "correctOptionId": "a",
@@ -343,8 +343,8 @@
       "evidenceSpan": "feriu com ela mil homens",
       "feedbackCorrect": "Mil.",
       "feedbackWrong": {
-        "b": "Não é cem.",
-        "c": "Não é dois."
+        "b": "Não é dois.",
+        "c": "Não é cem."
       },
       "hint": "Veja o número.",
       "learningObjective": "Lembrar mil.",
@@ -394,7 +394,7 @@
         "b": "Judá entrega Sansão.",
         "c": "Há livramento."
       },
-      "hint": "Quem se apossa?",
+      "hint": "Note quem age em Leí quando as amarras se desfazem.",
       "learningObjective": "Ligar Espírito e livramento.",
       "evidence": [
         "Juízes 15:14"
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "true": "O porém nega a morte."
       },
-      "hint": "Leia o porém.",
+      "hint": "Note o que Judá promete não fazer ao amarrar Sansão.",
       "learningObjective": "Ver o contraste.",
       "evidence": [
         "Juízes 15:13"
@@ -450,7 +450,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "mãos"
         },
         {
           "id": "b",
@@ -458,16 +458,16 @@
         },
         {
           "id": "c",
-          "text": "mãos"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém, de nenhuma sorte te mataremos",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Cordas são o meio.",
-        "c": "Mãos recebem."
+        "a": "Mãos recebem.",
+        "b": "Cordas são o meio."
       },
       "hint": "Olhe a virada.",
       "learningObjective": "Tocar o contraste.",
@@ -490,7 +490,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito apossa e as cordas se desfazem"
+          "text": "Judá pelea ao lado dele"
         },
         {
           "id": "b",
@@ -498,21 +498,21 @@
         },
         {
           "id": "c",
-          "text": "Os filisteus soltam Sansão"
+          "text": "O Espírito desfaz as cordas"
         },
         {
           "id": "d",
-          "text": "Judá pelea ao lado dele"
+          "text": "Os filisteus soltam Sansão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Espírito do Senhor se apossou dele de tal maneira que as cordas",
       "feedbackCorrect": "Espírito e resultado.",
       "feedbackWrong": {
+        "a": "Judá já entregou.",
         "b": "Há Espírito.",
-        "c": "Eles jubilam.",
-        "d": "Judá já entregou."
+        "d": "Eles jubilam."
       },
       "hint": "Leia o de tal maneira.",
       "learningObjective": "Compreender o resultado.",
@@ -585,11 +585,11 @@
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "Braço"
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "Anjo"
         }
       ],
       "correctOptionId": "a",
@@ -597,10 +597,10 @@
       "evidenceSpan": "o Espírito do Senhor se apossou dele",
       "feedbackCorrect": "Espírito.",
       "feedbackWrong": {
-        "b": "Não é o povo.",
-        "c": "Não é rei."
+        "b": "Não é \"Braço\". O versículo diz \"Espírito\": o Espírito do Senhor se apossou dele.",
+        "c": "Não é \"Anjo\". O versículo diz \"Espírito\": o Espírito do Senhor se apossou dele."
       },
-      "hint": "Quem se apossa?",
+      "hint": "Note quem toma Sansão quando as cordas cedem.",
       "learningObjective": "Lembrar Espírito.",
       "evidence": [
         "Juízes 15:14"
@@ -633,11 +633,11 @@
         },
         {
           "id": "b",
-          "text": "Só braço humano"
+          "text": "Sem livramento"
         },
         {
           "id": "c",
-          "text": "Sem livramento"
+          "text": "Só braço humano"
         }
       ],
       "correctOptionId": "a",
@@ -645,8 +645,8 @@
       "evidenceSpan": "o Espírito do Senhor se apossou dele",
       "feedbackCorrect": "O Espírito livra.",
       "feedbackWrong": {
-        "b": "Há Espírito.",
-        "c": "Há livramento."
+        "b": "Há livramento.",
+        "c": "Há Espírito."
       },
       "hint": "Compare o Espírito.",
       "learningObjective": "Ligar a Zacarias.",
@@ -705,26 +705,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sede"
+          "text": "servo"
         },
         {
           "id": "b",
-          "text": "servo"
+          "text": "sede"
         },
         {
           "id": "c",
           "text": "salvação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sentindo grande sede",
       "feedbackCorrect": "Sede.",
       "feedbackWrong": {
-        "b": "Servo é o título.",
+        "a": "Servo é o título.",
         "c": "Salvação já veio."
       },
-      "hint": "O que o faz clamar?",
+      "hint": "Note o clamor antes de falar em morrer.",
       "learningObjective": "Tocar a sede.",
       "evidence": [
         "Juízes 15:18"
@@ -745,7 +745,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor livra e ainda sustenta quem clama"
+          "text": "O Senhor livra e sustenta"
         },
         {
           "id": "b",
@@ -836,23 +836,23 @@
       "options": [
         {
           "id": "a",
-          "text": "rocha"
+          "text": "porta"
         },
         {
           "id": "b",
-          "text": "porta"
+          "text": "rocha"
         },
         {
           "id": "c",
           "text": "tenda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor fendeu a rocha",
       "feedbackCorrect": "Rocha.",
       "feedbackWrong": {
-        "b": "Não é porta.",
+        "a": "Não é porta.",
         "c": "Não é tenda."
       },
       "hint": "De onde sai a água?",
@@ -884,7 +884,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor é livramento"
+          "text": "Sem clamor"
         },
         {
           "id": "b",
@@ -892,16 +892,16 @@
         },
         {
           "id": "c",
-          "text": "Sem clamor"
+          "text": "O Senhor é livramento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "deste esta grande salvação",
       "feedbackCorrect": "Salvação do Senhor.",
       "feedbackWrong": {
-        "b": "Ele clama.",
-        "c": "Há clamor."
+        "a": "Há clamor.",
+        "b": "Ele clama."
       },
       "hint": "Compare a salvação.",
       "learningObjective": "Ligar ao Salmo.",

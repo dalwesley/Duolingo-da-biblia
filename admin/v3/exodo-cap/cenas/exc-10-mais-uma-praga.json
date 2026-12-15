@@ -196,11 +196,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "Egito"
+          "text": "Moisés"
         },
         {
           "id": "c",
@@ -212,8 +212,8 @@
       "evidenceSpan": "À meia-noite passarei pelo meio do Egito",
       "feedbackCorrect": "O horário anunciado é a meia-noite.",
       "feedbackWrong": {
-        "a": "Moisés anuncia; o horário é à meia-noite.",
-        "b": "Egito é o lugar; o horário é à meia-noite."
+        "a": "Egito é o lugar; o horário é à meia-noite.",
+        "b": "Moisés anuncia; o horário é à meia-noite."
       },
       "hint": "Começo da fala de Moisés.",
       "learningObjective": "Identificar o horário do juízo.",
@@ -236,28 +236,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os magos"
-        },
-        {
-          "id": "b",
           "text": "Todo primogênito"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Somente os oficiais"
+        },
+        {
+          "id": "c",
+          "text": "Só os magos"
         },
         {
           "id": "d",
           "text": "Apenas o gado de Gósen"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo primogênito na terra do Egito morrerá",
       "feedbackCorrect": "O alvo é todo primogênito.",
       "feedbackWrong": {
-        "a": "Não se limita aos magos.",
-        "c": "Vai além dos oficiais.",
+        "b": "Vai além dos oficiais.",
+        "c": "Não se limita aos magos.",
         "d": "Gósen é de Israel."
       },
       "hint": "Quem é nomeado no versículo.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece pela praga anunciada."
       },
-      "hint": "O que vem primeiro no anúncio?",
+      "hint": "A praga a mais é a razão da soltura.",
       "learningObjective": "Reconhecer a sequência do versículo.",
       "evidence": [
         "Êxodo 11:1"
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "distinção"
-        },
-        {
-          "id": "b",
           "text": "aliança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "muralha"
+        },
+        {
+          "id": "c",
+          "text": "distinção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor fez distinção entre os egípcios e os israelitas",
       "feedbackCorrect": "A palavra-chave é distinção.",
       "feedbackWrong": {
-        "b": "Aqui é distinção.",
-        "c": "Não fala de muralha."
+        "a": "Aqui é distinção.",
+        "b": "Não fala de muralha."
       },
       "hint": "Fez ___ entre os povos.",
       "learningObjective": "Lembrar o termo da separação.",
@@ -468,7 +468,7 @@
         "b": "Cão ilustra o silêncio.",
         "c": "Animais entram na distinção; o marcador é Mas."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Repare na abertura que muda o foco para Israel.",
       "learningObjective": "Reconhecer o contraste.",
       "evidence": [
         "Êxodo 11:7"
@@ -489,31 +489,31 @@
       "options": [
         {
           "id": "a",
-          "text": "A praga é só aviso sem efeito"
+          "text": "Faraó os solta por completo"
         },
         {
           "id": "b",
-          "text": "Depois da praga, Faraó deixará ir por completo"
+          "text": "A praga é só aviso sem efeito"
         },
         {
           "id": "c",
-          "text": "A praga substitui a saída"
+          "text": "A saída já ocorreu antes da praga"
         },
         {
           "id": "d",
-          "text": "A saída já ocorreu antes da praga"
+          "text": "A praga substitui a saída"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "então, ele os deixará ir daqui, e quando o fizer, será de forma completa",
       "feedbackCorrect": "A praga produz liberação completa.",
       "feedbackWrong": {
-        "a": "Há efeito anunciado.",
-        "c": "A praga leva à saída.",
-        "d": "Ainda não saíram."
+        "b": "Há efeito anunciado.",
+        "c": "Ainda não saíram.",
+        "d": "A praga leva à saída."
       },
-      "hint": "Leia o \"então\".",
+      "hint": "Repare no resultado anunciado depois do golpe.",
       "learningObjective": "Relacionar praga e libertação.",
       "evidence": [
         "Êxodo 11:1"
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece pela meia-noite."
       },
-      "hint": "O que vem depois da hora?",
+      "hint": "A morte dos primogênitos torna visível a distinção.",
       "learningObjective": "Compreender o movimento do anúncio.",
       "evidence": [
         "Êxodo 11:4",
@@ -704,26 +704,26 @@
       "options": [
         {
           "id": "a",
-          "text": "serva"
-        },
-        {
-          "id": "b",
           "text": "trono"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "primogênito dos animais"
+        },
+        {
+          "id": "c",
+          "text": "serva"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo primogênito dos animais",
       "feedbackCorrect": "O alcance inclui os animais.",
       "feedbackWrong": {
-        "a": "Serva marca o alcance humano; também há os animais.",
-        "b": "Trono marca o de Faraó; também há os animais."
+        "a": "Trono marca o de Faraó; também há os animais.",
+        "c": "Serva marca o alcance humano; também há os animais."
       },
-      "hint": "Fim do versículo.",
+      "hint": "Repare no grupo que não é gente, no fim da lista.",
       "learningObjective": "Sustentar o alcance total.",
       "evidence": [
         "Êxodo 11:5"
@@ -744,28 +744,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A última praga força liberação completa e distingue Israel"
+          "text": "Faraó já obedece de bom grado"
         },
         {
           "id": "b",
-          "text": "Israel e Egito sofrem iguais"
+          "text": "Libera o povo e distingue Israel"
         },
         {
           "id": "c",
-          "text": "Faraó já obedece de bom grado"
+          "text": "Israel e Egito sofrem iguais"
         },
         {
           "id": "d",
           "text": "As maravilhas terminaram em 11:1"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será de forma completa",
       "feedbackCorrect": "Praga, saída completa e distinção formam o quadro.",
       "feedbackWrong": {
-        "b": "Há distinção.",
-        "c": "O coração endureceu.",
+        "a": "O coração endureceu.",
+        "c": "Há distinção.",
         "d": "As maravilhas se multiplicam."
       },
       "hint": "Una 11:1, 11:7 e 11:9.",
@@ -841,20 +841,20 @@
         },
         {
           "id": "b",
-          "text": "rosnará"
+          "text": "nadará"
         },
         {
           "id": "c",
-          "text": "nadará"
+          "text": "rosnará"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem mesmo um cão rosnará",
       "feedbackCorrect": "Nem um cão rosnará contra Israel.",
       "feedbackWrong": {
         "a": "Não diz voará.",
-        "c": "Não diz nadará."
+        "b": "Não diz nadará."
       },
       "hint": "Verbo depois de \"cão\".",
       "learningObjective": "Lembrar a imagem do silêncio.",

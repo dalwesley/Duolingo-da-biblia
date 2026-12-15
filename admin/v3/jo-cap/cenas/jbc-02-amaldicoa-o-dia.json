@@ -186,24 +186,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pereça o dia"
+          "text": "a noite"
         },
         {
           "id": "b",
-          "text": "concebido um homem"
+          "text": "Pereça o dia"
         },
         {
           "id": "c",
-          "text": "a noite"
+          "text": "concebido um homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pereça o dia em que nasci",
       "feedbackCorrect": "O pedido abre com \"Pereça o dia\".",
       "feedbackWrong": {
-        "b": "Isso descreve a noite da concepção, não o desejo.",
-        "c": "A noite entra no lamento, mas o verbo inicial ataca o dia."
+        "a": "A noite entra no lamento, mas o verbo inicial ataca o dia.",
+        "c": "Isso descreve a noite da concepção, não o desejo."
       },
       "hint": "Comece pelo primeiro verbo.",
       "learningObjective": "Tocar o objeto do lamento inicial.",
@@ -234,11 +234,11 @@
         },
         {
           "id": "c",
-          "text": "Que seja lembrado em festa"
+          "text": "Que abra o ano novo"
         },
         {
           "id": "d",
-          "text": "Que abra o ano novo"
+          "text": "Que seja lembrado em festa"
         }
       ],
       "correctOptionId": "a",
@@ -247,8 +247,8 @@
       "feedbackCorrect": "O pedido é explícito: trevas sobre o dia.",
       "feedbackWrong": {
         "b": "Ele pede o oposto da luz.",
-        "c": "Não há festa; há esquecimento e trevas.",
-        "d": "Ele não quer o dia contado entre os dias."
+        "c": "Ele não quer o dia contado entre os dias.",
+        "d": "Não há festa; há esquecimento e trevas."
       },
       "hint": "Olhe o primeiro desejo de 3:4.",
       "learningObjective": "Registrar o pedido de trevas.",
@@ -320,11 +320,11 @@
         },
         {
           "id": "b",
-          "text": "festa"
+          "text": "paz"
         },
         {
           "id": "c",
-          "text": "paz"
+          "text": "festa"
         }
       ],
       "correctOptionId": "a",
@@ -332,8 +332,8 @@
       "evidenceSpan": "Converta-se aquele dia em trevas",
       "feedbackCorrect": "A palavra-chave concreta é trevas.",
       "feedbackWrong": {
-        "b": "Não há festa neste pedido.",
-        "c": "O contraste é trevas, não paz."
+        "b": "O contraste é trevas, não paz.",
+        "c": "Não há festa neste pedido."
       },
       "hint": "Fim da primeira cláusula de 3:4.",
       "learningObjective": "Lembrar a imagem central do lamento.",
@@ -364,23 +364,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Dor sem máscara"
+          "text": "Cântico de vitória"
         },
         {
           "id": "b",
-          "text": "Cântico de vitória"
+          "text": "Dor sem máscara"
         },
         {
           "id": "c",
           "text": "Silêncio dos amigos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pereça o dia em que nasci",
       "feedbackCorrect": "O versículo mostra a dor falando sem disfarce.",
       "feedbackWrong": {
-        "b": "Não há vitória aqui; há lamento.",
+        "a": "Não há vitória aqui; há lamento.",
         "c": "O foco é a boca de Jó, não o silêncio."
       },
       "hint": "Pense no tom do primeiro desejo.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Por que"
+          "text": "sofrimento"
         },
         {
           "id": "b",
-          "text": "portas"
+          "text": "Por que"
         },
         {
           "id": "c",
-          "text": "sofrimento"
+          "text": "portas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que não fechou as portas do ventre",
       "feedbackCorrect": "\"Por que\" marca a pergunta que carrega a relação.",
       "feedbackWrong": {
-        "b": "\"Portas\" é objeto; o marcador é \"Por que\".",
-        "c": "\"Sofrimento\" é o tema; o marcador abre a frase."
+        "a": "\"Sofrimento\" é o tema; o marcador abre a frase.",
+        "c": "\"Portas\" é objeto; o marcador é \"Por que\"."
       },
       "hint": "Primeiras palavras do versículo.",
       "learningObjective": "Tocar o marcador da pergunta.",
@@ -479,7 +479,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quer trevas para que Deus não se lembre do dia"
+          "text": "Pede que os amigos falem primeiro"
         },
         {
           "id": "b",
@@ -487,21 +487,21 @@
         },
         {
           "id": "c",
-          "text": "Pede que os amigos falem primeiro"
+          "text": "Afirma que o dia já foi esquecido"
         },
         {
           "id": "d",
-          "text": "Afirma que o dia já foi esquecido"
+          "text": "Trevas para Deus não lembrar o dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Deus, lá de cima, não se lembre dele",
       "feedbackCorrect": "Trevas e esquecimento divino andam juntos no desejo.",
       "feedbackWrong": {
+        "a": "Não há pedido aos amigos aqui.",
         "b": "Ele pede trevas, não celebração.",
-        "c": "Não há pedido aos amigos aqui.",
-        "d": "É desejo, não afirmação de fato cumprido."
+        "c": "É desejo, não afirmação de fato cumprido."
       },
       "hint": "Leia a cláusula sobre Deus e a memória.",
       "learningObjective": "Compreender o propósito do pedido de trevas.",
@@ -571,24 +571,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sofrimento"
-        },
-        {
-          "id": "b",
           "text": "júbilo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "colheita"
+        },
+        {
+          "id": "c",
+          "text": "sofrimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "escondeu de meus olhos o sofrimento",
       "feedbackCorrect": "A palavra que carrega a relação é sofrimento.",
       "feedbackWrong": {
-        "b": "Júbilo aparece na noite maldita, não aqui.",
-        "c": "Não há colheita neste versículo."
+        "a": "Júbilo aparece na noite maldita, não aqui.",
+        "b": "Não há colheita neste versículo."
       },
       "hint": "Última palavra da pergunta.",
       "learningObjective": "Lembrar a palavra da dor na pergunta.",
@@ -694,23 +694,23 @@
       "options": [
         {
           "id": "a",
-          "text": "não morri"
+          "text": "ao sair"
         },
         {
           "id": "b",
-          "text": "ao sair"
+          "text": "não morri"
         },
         {
           "id": "c",
           "text": "Por que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que não morri eu na madre?",
       "feedbackCorrect": "A pergunta sustenta o desejo de morte precoce no lamento.",
       "feedbackWrong": {
-        "b": "Completa a frase, mas o desejo está em \"não morri\".",
+        "a": "Completa a frase, mas o desejo está em \"não morri\".",
         "c": "Abre a pergunta; o conteúdo está no desejo de ter morrido."
       },
       "hint": "Olhe o miolo da primeira pergunta.",
@@ -734,29 +734,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé pode gemer com palavras duras sem esconder a dor"
-        },
-        {
-          "id": "b",
-          "text": "Jó prova que abandonou Deus de vez"
-        },
-        {
-          "id": "c",
           "text": "O lamento é só teatro para os amigos"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A fé pode gemer sem esconder a dor"
+        },
+        {
+          "id": "c",
           "text": "Perguntar \"por que\" é sempre pecado"
+        },
+        {
+          "id": "d",
+          "text": "Jó prova que abandonou Deus de vez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que não fechou as portas do ventre",
       "feedbackCorrect": "O texto registra lamento aberto e perguntas; não declara abandono.",
       "feedbackWrong": {
-        "b": "Não há declaração de abandono de Deus.",
-        "c": "O lamento é dirigido com gravidade, não como teatro.",
-        "d": "As Escrituras registram perguntas duras no lamento."
+        "a": "O lamento é dirigido com gravidade, não como teatro.",
+        "c": "As Escrituras registram perguntas duras no lamento.",
+        "d": "Não há declaração de abandono de Deus."
       },
       "hint": "Pense no tom do insight da cena.",
       "learningObjective": "Escolher a leitura sustentável do lamento.",
@@ -817,35 +817,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Jó 3:8, que palavra nomeia o grito que se levanta no lamento?",
-      "prompt": "Em Jó 3:8, que palavra nomeia o grito que se levanta no lamento?",
-      "cue": "Em Jó 3:8, que palavra nomeia o grito que se levanta no lamento?",
+      "question": "Em Jó 3:8, que palavra nomeia o que esses homens amaldiçoam?",
+      "prompt": "Em Jó 3:8, que palavra nomeia o que esses homens amaldiçoam?",
+      "cue": "Em Jó 3:8, que palavra nomeia o que esses homens amaldiçoam?",
       "verseRef": "Jó 3:8",
       "passageText": "Amaldiçoem-na os que amaldiçoam o dia e estão prontos para levantar o seu lamento.",
-      "template": "Amaldiçoem-na os que amaldiçoam o dia e estão prontos para levantar o seu ___.",
+      "template": "Amaldiçoem-na os que amaldiçoam o ___ e estão prontos para levantar o seu lamento.",
       "options": [
         {
           "id": "a",
-          "text": "lamento"
+          "text": "rei"
         },
         {
           "id": "b",
-          "text": "júbilo"
+          "text": "mar"
         },
         {
           "id": "c",
-          "text": "colheita"
+          "text": "dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "prontos para levantar o seu lamento",
-      "feedbackCorrect": "O termo que carrega o sentido é lamento.",
+      "feedbackCorrect": "O alvo da maldição nesse verso é o dia.",
       "feedbackWrong": {
-        "b": "Júbilo é o que ele quer banir da noite.",
-        "c": "Não há colheita neste versículo."
+        "a": "Ninguém amaldiçoa o rei aqui.",
+        "b": "O verso fala dos que amaldiçoam o tempo."
       },
-      "hint": "Última palavra do versículo.",
+      "hint": "Repare no alvo, antes do grito final.",
       "learningObjective": "Lembrar o termo do grito.",
       "evidence": [
         "Jó 3:8"
@@ -874,23 +874,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Lamento perto da morte"
+          "text": "Festa da colheita"
         },
         {
           "id": "b",
-          "text": "Festa da colheita"
+          "text": "Lamento perto da morte"
         },
         {
           "id": "c",
           "text": "Coroação do rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que não morri eu na madre?",
       "feedbackCorrect": "Ambos levam a Deus a proximidade da morte sem esconder a dor.",
       "feedbackWrong": {
-        "b": "Não há festa nestes textos.",
+        "a": "Não há festa nestes textos.",
         "c": "Não há coroação neste paralelo."
       },
       "hint": "Compare o tom de quem se sente perto da morte.",

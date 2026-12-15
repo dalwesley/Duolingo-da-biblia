@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lenha"
-        },
-        {
-          "id": "b",
           "text": "altar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sacerdotes"
+        },
+        {
+          "id": "c",
+          "text": "lenha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "disporão a lenha sobre o fogo",
       "feedbackCorrect": "A lenha alimenta o fogo do altar.",
       "feedbackWrong": {
-        "b": "O altar é onde se põe o fogo.",
-        "c": "Os sacerdotes são quem faz o trabalho."
+        "a": "O altar é onde se põe o fogo.",
+        "b": "Os sacerdotes são quem faz o trabalho."
       },
       "hint": "Veja o que alimenta o fogo do altar.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (1:7).",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aos filhos de Arão, os sacerdotes"
+          "text": "Aos levitas da porta da tenda"
         },
         {
           "id": "b",
-          "text": "Ao próprio Moisés na tenda"
-        },
-        {
-          "id": "c",
           "text": "Aos anciãos do povo reunido"
         },
         {
+          "id": "c",
+          "text": "Ao próprio Moisés na tenda"
+        },
+        {
           "id": "d",
-          "text": "Aos levitas da porta da tenda"
+          "text": "Aos filhos de Arão, os sacerdotes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "E a levará aos filhos de Arão, os sacerdotes",
       "feedbackCorrect": "Os sacerdotes recebem a oferta e queimam a porção memorial.",
       "feedbackWrong": {
-        "b": "Moisés recebe a lei, não a oferta.",
-        "c": "Os anciãos não aparecem aqui.",
-        "d": "O verso nomeia os sacerdotes, não os levitas."
+        "a": "O verso nomeia os sacerdotes, não os levitas.",
+        "b": "Os anciãos não aparecem aqui.",
+        "c": "Moisés recebe a lei, não a oferta."
       },
       "hint": "Veja quem tomava o punhado da farinha.",
       "learningObjective": "Escolher a leitura que o texto sustenta (2:2).",
@@ -343,11 +343,11 @@
         },
         {
           "id": "b",
-          "text": "alegria"
+          "text": "colheita"
         },
         {
           "id": "c",
-          "text": "colheita"
+          "text": "alegria"
         }
       ],
       "correctOptionId": "a",
@@ -355,8 +355,8 @@
       "evidenceSpan": "para a sua expiação",
       "feedbackCorrect": "O animal aceito cobre o pecado de quem oferta.",
       "feedbackWrong": {
-        "b": "O verso não fala de festa.",
-        "c": "A colheita aparece nas ofertas de grão, não aqui."
+        "b": "A colheita aparece nas ofertas de grão, não aqui.",
+        "c": "O verso não fala de festa."
       },
       "hint": "Veja o gesto da mão sobre a cabeça do animal.",
       "learningObjective": "Lembrar a palavra exata do versículo (1:4).",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A culpa confessada dispensa qualquer oferta"
-        },
-        {
-          "id": "b",
           "text": "Também a culpa descoberta pede oferta e expiação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só o sacerdote ungido traz oferta pela culpa"
+        },
+        {
+          "id": "c",
+          "text": "A culpa confessada dispensa qualquer oferta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o sacerdote fará expiação por ele",
       "feedbackCorrect": "A culpa confessada vem com cordeira ou cabra.",
       "feedbackWrong": {
-        "a": "O verso pede cordeira ou cabra.",
-        "c": "Qualquer culpado traz a oferta."
+        "b": "Qualquer culpado traz a oferta.",
+        "c": "O verso pede cordeira ou cabra."
       },
       "hint": "Veja que animais o culpado leva ao sacerdote.",
       "learningObjective": "Ligar o versículo ao seu contexto (5:6).",
@@ -427,24 +427,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cabeça"
+          "text": "mão"
         },
         {
           "id": "b",
-          "text": "porta"
+          "text": "cabeça"
         },
         {
           "id": "c",
-          "text": "mão"
+          "text": "porta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E trará o novilho à porta da tenda da congregação",
       "feedbackCorrect": "O novilho era imolado na entrada da tenda.",
       "feedbackWrong": {
-        "a": "Na cabeça ele põe a mão.",
-        "c": "A mão é o gesto, não o lugar."
+        "a": "A mão é o gesto, não o lugar.",
+        "b": "Na cabeça ele põe a mão."
       },
       "hint": "Veja em que ponto da tenda o novilho é imolado.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (4:4).",
@@ -546,24 +546,24 @@
       "options": [
         {
           "id": "a",
-          "text": "culpado"
+          "text": "situações"
         },
         {
           "id": "b",
-          "text": "confessará"
+          "text": "culpado"
         },
         {
           "id": "c",
-          "text": "situações"
+          "text": "confessará"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "confessará o que cometeu",
       "feedbackCorrect": "A confissão precede a oferta.",
       "feedbackWrong": {
-        "a": "\"Culpado\" é o estado, não a ação.",
-        "c": "\"Situações\" são os casos."
+        "a": "\"Situações\" são os casos.",
+        "b": "\"Culpado\" é o estado, não a ação."
       },
       "hint": "Veja o que a boca do culpado faz.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (5:5).",
@@ -590,25 +590,25 @@
         },
         {
           "id": "b",
-          "text": "O sacerdote abençoa o rebanho do povo"
-        },
-        {
-          "id": "c",
           "text": "O animal é marcado para ser vendido"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O animal é aceito no lugar do ofertante"
+        },
+        {
+          "id": "d",
+          "text": "O sacerdote abençoa o rebanho do povo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "este será aceito em seu favor",
       "feedbackCorrect": "O gesto liga o ofertante ao animal oferecido.",
       "feedbackWrong": {
         "a": "O verso fala de ser aceito em seu favor.",
-        "b": "Quem põe a mão é o ofertante.",
-        "c": "Nada se vende no altar."
+        "b": "Nada se vende no altar.",
+        "d": "Quem põe a mão é o ofertante."
       },
       "hint": "Veja em favor de quem o holocausto é aceito.",
       "learningObjective": "Escolher a leitura que o texto sustenta (1:4).",
@@ -676,23 +676,23 @@
       "options": [
         {
           "id": "a",
-          "text": "assadeira"
+          "text": "panela"
         },
         {
           "id": "b",
-          "text": "panela"
+          "text": "assadeira"
         },
         {
           "id": "c",
           "text": "grelha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cozida na assadeira",
       "feedbackCorrect": "A massa sem fermento ia ao fogo com azeite.",
       "feedbackWrong": {
-        "b": "Panela não aparece nas formas citadas.",
+        "a": "Panela não aparece nas formas citadas.",
         "c": "O texto não fala de grelha."
       },
       "hint": "Veja que a massa vai ao fogo sem fermento e com azeite.",
@@ -724,24 +724,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ofertas que nunca terminam"
-        },
-        {
-          "id": "b",
           "text": "Santidade pelo próprio esforço"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma oferta que santifica de vez"
+        },
+        {
+          "id": "c",
+          "text": "Ofertas que nunca terminam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porá a mão sobre a cabeça do holocausto",
       "feedbackCorrect": "Hebreus mostra o corpo de Jesus oferecido uma vez por todas.",
       "feedbackWrong": {
-        "a": "Hebreus fala de uma só vez.",
-        "b": "Hebreus diz que somos santificados pela oferta."
+        "a": "Hebreus diz que somos santificados pela oferta.",
+        "c": "Hebreus fala de uma só vez."
       },
       "hint": "Veja quantas vezes Hebreus diz que Jesus se ofereceu.",
       "learningObjective": "Ligar o versículo ao seu contexto (1:4).",
@@ -765,24 +765,24 @@
       "options": [
         {
           "id": "a",
-          "text": "calções"
+          "text": "túnica"
         },
         {
           "id": "b",
-          "text": "cinzas"
+          "text": "calções"
         },
         {
           "id": "c",
-          "text": "túnica"
+          "text": "cinzas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levantará as cinzas",
       "feedbackCorrect": "O que sobra do fogo também é tratado com cuidado.",
       "feedbackWrong": {
-        "a": "Calções são parte da roupa.",
-        "c": "A túnica é a veste de linho."
+        "a": "A túnica é a veste de linho.",
+        "b": "Calções são parte da roupa."
       },
       "hint": "Veja o que sobra depois que o fogo consome.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (6:10).",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ignorância"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "mandamentos"
+          "text": "ignorância"
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "mandamentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quando alguém pecar por ignorância",
       "feedbackCorrect": "Mesmo sem saber, o erro precisa de expiação.",
       "feedbackWrong": {
-        "b": "Os mandamentos são contra o que se peca.",
-        "c": "Os filhos de Israel são quem ouve a lei."
+        "a": "Os filhos de Israel são quem ouve a lei.",
+        "c": "Os mandamentos são contra o que se peca."
       },
       "hint": "Veja se a pessoa sabia o que estava fazendo.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (4:2).",
@@ -924,29 +924,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Até a tarefa das cinzas é feita com cuidado e reverência"
-        },
-        {
-          "id": "b",
           "text": "Recolher cinzas é tarefa sem importância para Deus"
         },
         {
+          "id": "b",
+          "text": "As cinzas ficam no altar para a próxima festa"
+        },
+        {
           "id": "c",
-          "text": "O sacerdote pode servir com a roupa que quiser"
+          "text": "Até a tarefa das cinzas é feita com cuidado e reverência"
         },
         {
           "id": "d",
-          "text": "As cinzas ficam no altar para a próxima festa"
+          "text": "O sacerdote pode servir com a roupa que quiser"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para um lugar limpo",
       "feedbackCorrect": "Até o serviço mais simples segue a ordem do Senhor.",
       "feedbackWrong": {
-        "b": "Ele usa linho e leva as cinzas a lugar limpo.",
-        "c": "O texto manda linho e troca de vestes.",
-        "d": "Elas são levadas para fora do acampamento."
+        "a": "Ele usa linho e leva as cinzas a lugar limpo.",
+        "b": "Elas são levadas para fora do acampamento.",
+        "d": "O texto manda linho e troca de vestes."
       },
       "hint": "Veja as roupas e o lugar ligados às cinzas.",
       "learningObjective": "Escolher a leitura que o texto sustenta (6:10–11).",
@@ -1014,24 +1014,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cordeiro"
-        },
-        {
-          "id": "b",
           "text": "boi"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "réptil"
+        },
+        {
+          "id": "c",
+          "text": "cordeiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "seja o corpo de um réptil imundo",
       "feedbackCorrect": "Tocar no réptil morto também contamina.",
       "feedbackWrong": {
-        "a": "O cordeiro é animal de oferta.",
-        "b": "O boi é gado limpo."
+        "a": "O boi é gado limpo.",
+        "c": "O cordeiro é animal de oferta."
       },
       "hint": "Veja os dois corpos que a pessoa podia tocar sem saber.",
       "learningObjective": "Lembrar a palavra exata do versículo (5:2).",
@@ -1062,24 +1062,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus é fogo que se apaga"
+          "text": "O fogo dispensa a reverência"
         },
         {
           "id": "b",
-          "text": "Deus é fogo consumidor"
+          "text": "Deus é fogo que se apaga"
         },
         {
           "id": "c",
-          "text": "O fogo dispensa a reverência"
+          "text": "Deus é fogo consumidor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "arder continuamente sobre o altar",
       "feedbackCorrect": "Hebreus pede culto com reverência, porque Deus é fogo consumidor.",
       "feedbackWrong": {
-        "a": "Hebreus não fala de fogo que se apaga.",
-        "c": "Hebreus liga o fogo à reverência."
+        "a": "Hebreus liga o fogo à reverência.",
+        "b": "Hebreus não fala de fogo que se apaga."
       },
       "hint": "Veja como Hebreus descreve o nosso Deus.",
       "learningObjective": "Ligar o versículo ao seu contexto (6:13).",
@@ -1103,11 +1103,11 @@
       "options": [
         {
           "id": "a",
-          "text": "amassados"
+          "text": "cozida"
         },
         {
           "id": "b",
-          "text": "cozida"
+          "text": "amassados"
         },
         {
           "id": "c",
@@ -1119,8 +1119,8 @@
       "evidenceSpan": "obreias asmas untadas com azeite",
       "feedbackCorrect": "As obreias eram untadas; os bolos, amassados.",
       "feedbackWrong": {
-        "a": "\"Amassados\" fala dos bolos.",
-        "b": "\"Cozida\" fala da oferta toda."
+        "a": "\"Cozida\" fala da oferta toda.",
+        "b": "\"Amassados\" fala dos bolos."
       },
       "hint": "Compare o que se faz com os bolos e com as obreias.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (2:4).",

@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "histórias"
+          "text": "fábulas"
         },
         {
           "id": "b",
@@ -213,7 +213,7 @@
         },
         {
           "id": "c",
-          "text": "fábulas"
+          "text": "histórias"
         }
       ],
       "correctOptionId": "b",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Tudo o que Deus criou é bom"
+          "text": "Alimentos são sempre maus"
         },
         {
           "id": "b",
-          "text": "Casamento é proibido por Deus"
-        },
-        {
-          "id": "c",
           "text": "Nada é bom"
         },
         {
+          "id": "c",
+          "text": "Tudo o que Deus criou é bom"
+        },
+        {
           "id": "d",
-          "text": "Alimentos são sempre maus"
+          "text": "Casamento é proibido por Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tudo o que Deus criou é bom",
       "feedbackCorrect": "Criação boa.",
       "feedbackWrong": {
-        "b": "Proibição é falsa.",
-        "c": "É bom.",
-        "d": "Com graças."
+        "a": "Com graças.",
+        "b": "É bom.",
+        "d": "Proibição é falsa."
       },
       "hint": "Leia.",
       "learningObjective": "Observar.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pelo exercício físico."
       },
-      "hint": "Comece.",
+      "hint": "Note o pouco valor do físico diante da piedade.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 4:8"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "morto"
+          "text": "vivo"
         },
         {
           "id": "b",
-          "text": "distante"
+          "text": "morto"
         },
         {
           "id": "c",
-          "text": "vivo"
+          "text": "distante"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esperança no Deus vivo",
       "feedbackCorrect": "Vivo.",
       "feedbackWrong": {
-        "a": "Não.",
-        "b": "Não."
+        "b": "Não.",
+        "c": "Não."
       },
       "hint": "Qual Deus.",
       "learningObjective": "Lembrar.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vida"
+          "text": "pouco"
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "vida"
         },
         {
           "id": "c",
-          "text": "pouco"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas a piedade é proveitosa",
       "feedbackCorrect": "Mas.",
       "feedbackWrong": {
-        "a": "Da promessa.",
-        "c": "Do físico."
+        "a": "Do físico.",
+        "b": "Da promessa."
       },
       "hint": "A conjunção.",
       "learningObjective": "Reconhecer.",
@@ -498,19 +498,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignorar a piedade"
-        },
-        {
-          "id": "b",
-          "text": "Rejeitar fábulas e exercitar a piedade proveitosa"
-        },
-        {
-          "id": "c",
           "text": "Só treinar o corpo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Exercite a piedade"
+        },
+        {
+          "id": "c",
           "text": "Abraçar fábulas"
+        },
+        {
+          "id": "d",
+          "text": "Ignorar a piedade"
         }
       ],
       "correctOptionId": "b",
@@ -518,11 +518,11 @@
       "evidenceSpan": "exercita-te pessoalmente na piedade",
       "feedbackCorrect": "Fábulas fora; piedade dentro.",
       "feedbackWrong": {
-        "a": "Há exercício.",
-        "c": "Pouco valor.",
-        "d": "Rejeita."
+        "a": "Pouco valor.",
+        "c": "Rejeita.",
+        "d": "Há exercício."
       },
-      "hint": "Una.",
+      "hint": "Note as fábulas e o treino da piedade.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 4:7–8"
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo alerta."
       },
-      "hint": "Siga.",
+      "hint": "Pense no alerta que pede criação boa e piedade.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 4:1",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "inútil"
+          "text": "proveitosa"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "proveitosa"
+          "text": "inútil"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas a piedade é proveitosa em todas as coisas",
       "feedbackCorrect": "A piedade é proveitosa em todas as coisas.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário.",
-        "b": "O contraste com o exercício físico mostra o valor da piedade."
+        "b": "O contraste com o exercício físico mostra o valor da piedade.",
+        "c": "O texto diz o contrário."
       },
       "hint": "Toque o adjetivo da piedade.",
       "learningObjective": "Lembrar.",
@@ -642,22 +642,22 @@
         },
         {
           "id": "b",
-          "text": "Piedade inútil"
+          "text": "Piedade proveitosa"
         },
         {
           "id": "c",
-          "text": "Piedade proveitosa"
+          "text": "Piedade inútil"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a piedade é proveitosa em todas as coisas",
       "feedbackCorrect": "Piedade.",
       "feedbackWrong": {
         "a": "Há contentamento depois.",
-        "b": "É proveitosa."
+        "c": "É proveitosa."
       },
-      "hint": "Compare.",
+      "hint": "Compare o valor da piedade nos dois versos.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 4:8",
@@ -754,11 +754,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem esperança"
+          "text": "Fábulas bastam"
         },
         {
           "id": "b",
-          "text": "Fábulas bastam"
+          "text": "Sem esperança"
         },
         {
           "id": "c",
@@ -766,7 +766,7 @@
         },
         {
           "id": "d",
-          "text": "Piedade com promessa supera regras falsas e o mero físico"
+          "text": "Piedade com vida prometida"
         }
       ],
       "correctOptionId": "d",
@@ -774,11 +774,11 @@
       "evidenceSpan": "traz a promessa da vida que agora é e da que há de ser",
       "feedbackCorrect": "Piedade promissora.",
       "feedbackWrong": {
-        "a": "Há esperança.",
-        "b": "Rejeitar.",
+        "a": "Rejeitar.",
+        "b": "Há esperança.",
         "c": "É falso."
       },
-      "hint": "Una.",
+      "hint": "Note a promessa que a piedade carrega.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 4:8"
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece pelas fábulas."
       },
-      "hint": "Siga.",
+      "hint": "Pense no treino longe das fábulas, firme no Deus vivo.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 4:7",
@@ -849,20 +849,20 @@
         },
         {
           "id": "b",
-          "text": "promessa"
+          "text": "dúvida"
         },
         {
           "id": "c",
-          "text": "dúvida"
+          "text": "promessa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "traz a promessa da vida",
       "feedbackCorrect": "Promessa.",
       "feedbackWrong": {
         "a": "Não.",
-        "c": "Não."
+        "b": "Não."
       },
       "hint": "O que traz.",
       "learningObjective": "Lembrar.",
@@ -893,7 +893,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem graças"
+          "text": "Criação má"
         },
         {
           "id": "b",
@@ -901,7 +901,7 @@
         },
         {
           "id": "c",
-          "text": "Criação má"
+          "text": "Sem graças"
         }
       ],
       "correctOptionId": "b",
@@ -909,10 +909,10 @@
       "evidenceSpan": "tudo o que Deus criou é bom",
       "feedbackCorrect": "Criação boa.",
       "feedbackWrong": {
-        "a": "Há graças.",
-        "c": "É bom."
+        "a": "É bom.",
+        "c": "Há graças."
       },
-      "hint": "Compare.",
+      "hint": "Compare o juízo de Deus sobre o que criou.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 4:4",

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cristão"
-        },
-        {
-          "id": "b",
           "text": "ladrão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "malfeitor"
+        },
+        {
+          "id": "c",
+          "text": "cristão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se sofrer como cristão, não se envergonhe disso",
       "feedbackCorrect": "Sofrer como cristão não traz vergonha.",
       "feedbackWrong": {
-        "b": "Ladrão é tipo de sofrimento proibido no v.15.",
-        "c": "Malfeitor também é rejeitado no v.15."
+        "a": "Ladrão é tipo de sofrimento proibido no v.15.",
+        "b": "Malfeitor também é rejeitado no v.15."
       },
       "hint": "Veja o nome depois de sofrer como.",
       "learningObjective": "Identificar o nome do sofrimento honroso.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "De sofrer como assassinos"
+          "text": "De abandonar a prática do bem"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "De abandonar a prática do bem"
+          "text": "De sofrer como assassinos"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "co-participantes dos sofrimentos de Cristo",
       "feedbackCorrect": "A alegria está em partilhar os sofrimentos de Cristo.",
       "feedbackWrong": {
-        "b": "Assassino é sofrimento proibido.",
+        "b": "O fim pede prática do bem.",
         "c": "Injúria por Cristo traz bem-aventurança.",
-        "d": "O fim pede prática do bem."
+        "d": "Assassino é sofrimento proibido."
       },
       "hint": "Leia co-participantes dos…",
       "learningObjective": "Reconhecer o objeto da alegria.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece com se sofrer como cristão."
       },
-      "hint": "O versículo abre com Mas, se sofrer.",
+      "hint": "Siga a condição rumo à honra devida.",
       "learningObjective": "Seguir a ordem do versículo 16.",
       "evidence": [
         "1 Pedro 4:16"
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Criador"
+          "text": "Pastor"
         },
         {
           "id": "b",
-          "text": "assassino"
+          "text": "Juiz"
         },
         {
           "id": "c",
-          "text": "ladrão"
+          "text": "Criador"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "entreguem suas almas ao fiel Criador",
       "feedbackCorrect": "A entrega é ao fiel Criador, na prática do bem.",
       "feedbackWrong": {
-        "b": "Assassino é sofrimento proibido.",
-        "c": "Ladrão também é rejeitado."
+        "a": "Não é \"Pastor\". O versículo diz \"Criador\": entreguem suas almas ao fiel Criador.",
+        "b": "Não é \"Juiz\". O versículo diz \"Criador\": entreguem suas almas ao fiel Criador."
       },
-      "hint": "Veja a quem entregam as almas.",
+      "hint": "Note a prática do bem ao lado do título.",
       "learningObjective": "Lembrar a quem entregar a alma.",
       "evidence": [
         "1 Pedro 4:19"
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Surpresa com o fogo"
+          "text": "Sofrer como malfeitor"
         },
         {
           "id": "c",
-          "text": "Sofrer como malfeitor"
+          "text": "Surpresa com o fogo"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "alegrem-se na medida em que são co-participantes dos sofrimentos de Cristo",
       "feedbackCorrect": "No fogo da prova, o chamado é alegrar-se partilhando os sofrimentos de Cristo.",
       "feedbackWrong": {
-        "b": "Não devem surpreender-se.",
-        "c": "Malfeitor é proibido."
+        "b": "Malfeitor é proibido.",
+        "c": "Não devem surpreender-se."
       },
       "hint": "Veja o verbo alegrem-se.",
       "learningObjective": "Ligar o contexto à alegria nos sofrimentos.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "glória"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que também, na revelação de sua glória, vocês se alegrem exultando",
       "feedbackCorrect": "Para que liga a alegria atual à alegria futura.",
       "feedbackWrong": {
-        "b": "Medida descreve o quanto partilham.",
-        "c": "Glória é o alvo, não o marcador."
+        "a": "Glória é o alvo, não o marcador.",
+        "b": "Medida descreve o quanto partilham."
       },
       "hint": "Procure a expressão de finalidade.",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "São bem-aventurados porque o Espírito de Deus repousa sobre eles"
+          "text": "Devem envergonhar-se do nome cristão"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "Devem envergonhar-se do nome cristão"
+          "text": "Bem-aventurados, pois o Espírito repousa"
         },
         {
           "id": "d",
           "text": "A injúria prova que praticaram o mal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bem-aventurados são vocês, porque o Espírito da glória e de Deus repousa sobre vocês",
       "feedbackCorrect": "A bem-aventurança se apoia na presença do Espírito.",
       "feedbackWrong": {
+        "a": "Não se envergonhar é a ordem do v.16.",
         "b": "O Espírito repousa sobre eles.",
-        "c": "Não se envergonhar é a ordem do v.16.",
         "d": "Injúria por Cristo não é sofrer como malfeitor."
       },
       "hint": "Leia a frase porque o Espírito.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
-        },
-        {
-          "id": "b",
           "text": "embora"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "enquanto"
+        },
+        {
+          "id": "c",
+          "text": "porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bem-aventurados são vocês, porque o Espírito da glória e de Deus repousa sobre vocês",
       "feedbackCorrect": "Porque marca a causa da bem-aventurança.",
       "feedbackWrong": {
-        "b": "Embora não está no texto.",
-        "c": "Enquanto aparece depois, no contraste com eles."
+        "a": "Embora não está no texto.",
+        "b": "Enquanto aparece depois, no contraste com eles."
       },
       "hint": "É a palavra que introduz a causa.",
       "learningObjective": "Lembrar o marcador causal.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "glorifique a Deus"
-        },
-        {
-          "id": "b",
           "text": "não se envergonhe"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esse nome"
+        },
+        {
+          "id": "c",
+          "text": "glorifique a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "glorifique a Deus com esse nome",
       "feedbackCorrect": "A resposta positiva é glorificar a Deus com o nome cristão.",
       "feedbackWrong": {
-        "b": "Não se envergonhe é a negação; o toque pede o sustento positivo.",
-        "c": "Esse nome é o meio; a ação é glorificar."
+        "a": "Não se envergonhe é a negação; o toque pede o sustento positivo.",
+        "b": "Esse nome é o meio; a ação é glorificar."
       },
       "hint": "Veja o que vem depois de ao contrário.",
       "learningObjective": "Sustentar a resposta à vergonha.",
@@ -753,7 +753,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A prova não é abandono; entregue-se ao Criador fazendo o bem"
+          "text": "A prova não é abandono; entregue-se no bem"
         },
         {
           "id": "b",
@@ -761,11 +761,11 @@
         },
         {
           "id": "c",
-          "text": "Sofrer como malfeitor glorifica a Deus"
+          "text": "Pare de praticar o bem até a prova passar"
         },
         {
           "id": "d",
-          "text": "Pare de praticar o bem até a prova passar"
+          "text": "Sofrer como malfeitor glorifica a Deus"
         }
       ],
       "correctOptionId": "a",
@@ -774,8 +774,8 @@
       "feedbackCorrect": "O fogo prova; a resposta é entrega fiel na prática do bem.",
       "feedbackWrong": {
         "b": "Não devem tratar como extraordinário abandono.",
-        "c": "Malfeitor é proibido.",
-        "d": "A prática do bem permanece."
+        "c": "A prática do bem permanece.",
+        "d": "Malfeitor é proibido."
       },
       "hint": "Una o destino da prova à entrega do v.19.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -845,7 +845,7 @@
       "options": [
         {
           "id": "a",
-          "text": "co-participantes"
+          "text": "surpreendidos"
         },
         {
           "id": "b",
@@ -853,16 +853,16 @@
         },
         {
           "id": "c",
-          "text": "surpreendidos"
+          "text": "co-participantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "são co-participantes dos sofrimentos de Cristo",
       "feedbackCorrect": "O termo carrega a partilha dos sofrimentos de Cristo.",
       "feedbackWrong": {
-        "b": "Malfeitores é o que não devem ser.",
-        "c": "Surpreendidos é o que não devem ficar."
+        "a": "Surpreendidos é o que não devem ficar.",
+        "b": "Malfeitores é o que não devem ser."
       },
       "hint": "É o substantivo depois de são.",
       "learningObjective": "Lembrar o termo da partilha.",
@@ -893,24 +893,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Padecer com Cristo"
+          "text": "Envergonhar-se do nome"
         },
         {
           "id": "b",
-          "text": "Sofrer como assassino"
+          "text": "Padecer com Cristo"
         },
         {
           "id": "c",
-          "text": "Envergonhar-se do nome"
+          "text": "Sofrer como assassino"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "co-participantes dos sofrimentos de Cristo",
       "feedbackCorrect": "Nos dois textos, padecer com Cristo se liga à glória futura.",
       "feedbackWrong": {
-        "b": "Assassino é rejeitado.",
-        "c": "Vergonha é o que se rejeita."
+        "a": "Vergonha é o que se rejeita.",
+        "c": "Assassino é rejeitado."
       },
       "hint": "Compare a partilha dos sofrimentos.",
       "learningObjective": "Ligar a co-participação em Pedro e Romanos.",

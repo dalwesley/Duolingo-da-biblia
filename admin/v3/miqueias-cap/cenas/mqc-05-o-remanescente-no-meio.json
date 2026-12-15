@@ -213,11 +213,11 @@
         },
         {
           "id": "b",
-          "text": "carros"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "carros"
         }
       ],
       "correctOptionId": "a",
@@ -225,8 +225,8 @@
       "evidenceSpan": "eliminarei do meio de ti os teus cavalos",
       "feedbackCorrect": "Eliminará os cavalos e destruirá os carros.",
       "feedbackWrong": {
-        "b": "Os carros também serão destruídos, mas o objeto de \"eliminarei\" são os cavalos.",
-        "c": "O Senhor é quem elimina, não o que é eliminado."
+        "b": "O Senhor é quem elimina, não o que é eliminado.",
+        "c": "Os carros também serão destruídos, mas o objeto de \"eliminarei\" são os cavalos."
       },
       "hint": "Procure o objeto após eliminarei.",
       "learningObjective": "Identificar o corte dos cavalos.",
@@ -253,27 +253,27 @@
         },
         {
           "id": "b",
-          "text": "Deitará abaixo todas elas"
-        },
-        {
-          "id": "c",
           "text": "As entregará aos ídolos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "As transformará em templos"
+        },
+        {
+          "id": "d",
+          "text": "Deitará abaixo todas elas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "deitarei abaixo todas as tuas fortalezas",
       "feedbackCorrect": "Deitará abaixo todas as fortalezas.",
       "feedbackWrong": {
         "a": "O texto diz deitar abaixo, não reforçar.",
-        "c": "O texto não entrega fortalezas aos ídolos.",
-        "d": "Não há conversão em templos no versículo."
+        "b": "O texto não entrega fortalezas aos ídolos.",
+        "c": "Não há conversão em templos no versículo."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "As cidades da terra caem com elas.",
       "learningObjective": "Observar o juízo sobre as fortalezas.",
       "evidence": [
         "Miqueias 5:11"
@@ -339,24 +339,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pássaro"
+          "text": "cordeiro"
         },
         {
           "id": "b",
-          "text": "leão"
+          "text": "pássaro"
         },
         {
           "id": "c",
-          "text": "cordeiro"
+          "text": "leão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como um leão entre os animais da selva",
       "feedbackCorrect": "É comparado a um leão.",
       "feedbackWrong": {
-        "a": "\"Pássaro\" não aparece em 5:8.",
-        "c": "\"Cordeiro\" não é a comparação de 5:8."
+        "a": "\"Cordeiro\" não é a comparação de 5:8.",
+        "b": "\"Pássaro\" não aparece em 5:8."
       },
       "hint": "É o animal na primeira comparação.",
       "learningObjective": "Lembrar a imagem do leão.",
@@ -391,20 +391,20 @@
         },
         {
           "id": "b",
-          "text": "Dependência só do Senhor"
+          "text": "Aliança com a Assíria"
         },
         {
           "id": "c",
-          "text": "Aliança com a Assíria"
+          "text": "Dependência só do Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não esperam pelo homem, nem dependem dos filhos dos homens",
       "feedbackCorrect": "O remanescente depende do Senhor, não do homem.",
       "feedbackWrong": {
         "a": "As fortalezas serão deitadas abaixo.",
-        "c": "O texto aponta livramento da Assíria, não aliança."
+        "b": "O texto aponta livramento da Assíria, não aliança."
       },
       "hint": "Veja de quem ele não depende.",
       "learningObjective": "Ligar remanescente e dependência do Senhor.",
@@ -462,23 +462,23 @@
       "options": [
         {
           "id": "a",
-          "text": "erva"
+          "text": "nem"
         },
         {
           "id": "b",
-          "text": "nem"
+          "text": "erva"
         },
         {
           "id": "c",
           "text": "povos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem dependem dos filhos dos homens",
       "feedbackCorrect": "\"Nem\" reforça: não esperam e também não dependem.",
       "feedbackWrong": {
-        "a": "Erva é parte da comparação.",
+        "b": "Erva é parte da comparação.",
         "c": "Povos é o cenário, não o marcador."
       },
       "hint": "É a palavra curta antes de \"dependem\".",
@@ -502,15 +502,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O remanescente precisa guardar todos os cavalos"
+          "text": "O Senhor reforça ídolos e carros de guerra"
         },
         {
           "id": "b",
-          "text": "As fortalezas são a prova da fé verdadeira"
+          "text": "O remanescente precisa guardar todos os cavalos"
         },
         {
           "id": "c",
-          "text": "O Senhor reforça ídolos e carros de guerra"
+          "text": "As fortalezas são a prova da fé verdadeira"
         },
         {
           "id": "d",
@@ -522,9 +522,9 @@
       "evidenceSpan": "deitarei abaixo todas as tuas fortalezas",
       "feedbackCorrect": "Dependência do Senhor e queda das seguranças humanas andam juntas.",
       "feedbackWrong": {
-        "a": "5:10 elimina os cavalos.",
-        "b": "5:11 deita abaixo as fortalezas.",
-        "c": "5:10–13 cortam carros e ídolos."
+        "a": "5:10–13 cortam carros e ídolos.",
+        "b": "5:10 elimina os cavalos.",
+        "c": "5:11 deita abaixo as fortalezas."
       },
       "hint": "Una o fim de 5:7 ao juízo de 5:10–11.",
       "learningObjective": "Relacionar dependência e corte de seguranças.",
@@ -592,23 +592,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Talvez"
+          "text": "Assim"
         },
         {
           "id": "b",
-          "text": "Assim"
+          "text": "Talvez"
         },
         {
           "id": "c",
           "text": "Nunca"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Assim, ele nos livrará da Assíria",
       "feedbackCorrect": "\"Assim\" liga a ação à libertação da Assíria.",
       "feedbackWrong": {
-        "a": "\"Talvez\" não aparece em 5:6.",
+        "b": "\"Talvez\" não aparece em 5:6.",
         "c": "\"Nunca\" não introduz o livramento."
       },
       "hint": "É a palavra antes de \"ele nos livrará\".",
@@ -640,24 +640,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fortalezas eternas do povo"
+          "text": "Não confiar em cavalos"
         },
         {
           "id": "b",
-          "text": "Confiança só em carros"
+          "text": "Fortalezas eternas do povo"
         },
         {
           "id": "c",
-          "text": "Não confiar em cavalos"
+          "text": "Confiança só em carros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eliminarei do meio de ti os teus cavalos",
       "feedbackCorrect": "Nos dois textos, a segurança não está em cavalos.",
       "feedbackWrong": {
-        "a": "As fortalezas são deitadas abaixo.",
-        "b": "Os textos cortam ou rejeitam essa confiança."
+        "b": "As fortalezas são deitadas abaixo.",
+        "c": "Os textos cortam ou rejeitam essa confiança."
       },
       "hint": "Compare cavalos e confiança.",
       "learningObjective": "Relacionar o corte de cavalos nos dois textos.",
@@ -716,26 +716,26 @@
       "options": [
         {
           "id": "a",
-          "text": "filhos dos homens"
+          "text": "erva"
         },
         {
           "id": "b",
-          "text": "chuviscos"
+          "text": "filhos dos homens"
         },
         {
           "id": "c",
-          "text": "erva"
+          "text": "chuviscos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não esperam pelo homem, nem dependem dos filhos dos homens",
       "feedbackCorrect": "Não esperam nem dependem dos filhos dos homens.",
       "feedbackWrong": {
-        "b": "Chuviscos é comparação, não o alvo da negação.",
-        "c": "Erva completa a imagem do orvalho."
+        "a": "Erva completa a imagem do orvalho.",
+        "c": "Chuviscos é comparação, não o alvo da negação."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "O orvalho não espera mão humana.",
       "learningObjective": "Sustentar a independência do homem.",
       "evidence": [
         "Miqueias 5:7"
@@ -756,11 +756,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Cavalos e fortalezas devem ser a base da fé"
+          "text": "O remanescente depende do Senhor, não de ídolos"
         },
         {
           "id": "b",
-          "text": "O remanescente depende do Senhor, não de ídolos ou armas"
+          "text": "Cavalos e fortalezas devem ser a base da fé"
         },
         {
           "id": "c",
@@ -771,12 +771,12 @@
           "text": "Os ídolos podem ficar ao lado do Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como o orvalho do Senhor",
       "feedbackCorrect": "Ele vive pelo Senhor; armas, fortalezas e ídolos são cortados.",
       "feedbackWrong": {
-        "a": "5:10–11 cortam cavalos e fortalezas.",
+        "b": "5:10–11 cortam cavalos e fortalezas.",
         "c": "5:7 nega depender do homem.",
         "d": "5:13 elimina os ídolos."
       },
@@ -848,24 +848,24 @@
       "options": [
         {
           "id": "a",
-          "text": "remanescente"
-        },
-        {
-          "id": "b",
           "text": "império"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mercado"
+        },
+        {
+          "id": "c",
+          "text": "remanescente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o remanescente de Jacó",
       "feedbackCorrect": "A palavra é remanescente.",
       "feedbackWrong": {
-        "b": "\"Império\" não nomeia o restante em 5:7.",
-        "c": "\"Mercado\" não aparece no versículo."
+        "a": "\"Império\" não nomeia o restante em 5:7.",
+        "b": "\"Mercado\" não aparece no versículo."
       },
       "hint": "É o substantivo no início da frase.",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -900,20 +900,20 @@
         },
         {
           "id": "b",
-          "text": "Confiança nas fortalezas"
+          "text": "Não por força, pelo Espírito"
         },
         {
           "id": "c",
-          "text": "Não por força, pelo Espírito"
+          "text": "Confiança nas fortalezas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não esperam pelo homem",
       "feedbackCorrect": "Nos dois textos, a obra não depende da força humana.",
       "feedbackWrong": {
         "a": "Os textos rejeitam essa lógica.",
-        "b": "As fortalezas são cortadas em Miquéias."
+        "c": "As fortalezas são cortadas em Miquéias."
       },
       "hint": "Compare dependência humana e ação de Deus.",
       "learningObjective": "Ligar Miquéias ao \"não por força\" de Zacarias.",

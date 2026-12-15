@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rodeai"
-        },
-        {
-          "id": "b",
           "text": "Passai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "armado"
+        },
+        {
+          "id": "c",
+          "text": "rodeai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Passai e rodeai a cidade",
       "feedbackCorrect": "Devem passar e rodear a cidade.",
       "feedbackWrong": {
-        "b": "Passai é o primeiro verbo; a ação à cidade é rodeai.",
-        "c": "Armado descreve quem vai adiante."
+        "a": "Passai é o primeiro verbo; a ação à cidade é rodeai.",
+        "b": "Armado descreve quem vai adiante."
       },
       "hint": "Veja o segundo verbo da ordem.",
       "learningObjective": "Identificar a ação ao redor da cidade.",
@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Gritar ou fazer ouvir a voz"
-        },
-        {
-          "id": "b",
           "text": "Tocar as trombetas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Carregar a arca"
+        },
+        {
+          "id": "c",
+          "text": "Gritar ou falar"
         },
         {
           "id": "d",
           "text": "Rodear a cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não gritem, nem façam ouvir a sua voz",
       "feedbackCorrect": "O silêncio vale até Josué mandar gritar.",
       "feedbackWrong": {
-        "b": "Trombetas já soam; o povo cala.",
-        "c": "Sacerdotes levam a arca.",
+        "a": "Trombetas já soam; o povo cala.",
+        "b": "Sacerdotes levam a arca.",
         "d": "Rodear é ordenado; gritar não."
       },
       "hint": "Leia a proibição de Josué.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela proibição de gritar."
       },
-      "hint": "O que vem primeiro na ordem?",
+      "hint": "A boca fica em silêncio até Josué autorizar o grito.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 6:10"
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Josué 6:15, complete: rodearam a cidade sete ___.",
-      "prompt": "Em Josué 6:15, complete: rodearam a cidade sete ___.",
-      "cue": "Em Josué 6:15, complete: rodearam a cidade sete ___.",
+      "question": "Em Josué 6:15, complete: No sétimo dia, ___ ao nascer da alva.",
+      "prompt": "Em Josué 6:15, complete: No sétimo dia, ___ ao nascer da alva.",
+      "cue": "Em Josué 6:15, complete: No sétimo dia, ___ ao nascer da alva.",
       "verseRef": "Josué 6:15",
       "passageText": "No sétimo dia, madrugaram ao nascer da alva e, da mesma forma, rodearam a cidade sete vezes; nesse dia rodearam a cidade apenas sete vezes.",
-      "template": "No sétimo dia, madrugaram ao nascer da alva e, da mesma forma, rodearam a cidade sete ___; nesse dia rodearam a cidade apenas sete vezes.",
+      "template": "No sétimo dia, ___ ao nascer da alva e, da mesma forma, rodearam a cidade sete vezes; nesse dia rodearam a cidade apenas sete vezes.",
       "options": [
         {
           "id": "a",
-          "text": "vezes"
+          "text": "dormiram"
         },
         {
           "id": "b",
-          "text": "muros"
+          "text": "madrugaram"
         },
         {
           "id": "c",
-          "text": "reis"
+          "text": "recuaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "rodearam a cidade sete vezes",
-      "feedbackCorrect": "No sétimo dia foram sete voltas.",
+      "feedbackCorrect": "No sétimo dia, madrugaram.",
       "feedbackWrong": {
-        "b": "Não é muros: o texto diz vezes.",
-        "c": "A palavra é vezes."
+        "a": "Não dormiram ao nascer da alva.",
+        "c": "Não recuaram ao nascer da alva."
       },
-      "hint": "Veja o numerador das voltas.",
+      "hint": "Note a ação ao romper da alva.",
       "learningObjective": "Lembrar as sete voltas.",
       "evidence": [
         "Josué 6:15"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio até a ordem"
-        },
-        {
-          "id": "b",
           "text": "Grito desde o dia um"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Arca só no acampamento"
+        },
+        {
+          "id": "c",
+          "text": "Silêncio até a ordem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não gritem, nem façam ouvir a sua voz",
       "feedbackCorrect": "No cerco, o povo cala até Josué mandar.",
       "feedbackWrong": {
-        "b": "Não há grito no primeiro dia.",
-        "c": "A arca rodeia a cidade."
+        "a": "Não há grito no primeiro dia.",
+        "b": "A arca rodeia a cidade."
       },
       "hint": "Veja a ordem ao povo.",
       "learningObjective": "Ligar o cerco ao silêncio.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
+          "text": "boca"
         },
         {
           "id": "b",
@@ -462,18 +462,18 @@
         },
         {
           "id": "c",
-          "text": "boca"
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém, Josué havia ordenado ao povo",
       "feedbackCorrect": "Porém introduz a ordem de não gritar.",
       "feedbackWrong": {
-        "b": "Povo recebe a ordem; a marca é Porém.",
-        "c": "Boca é o que deve calar; a marca é Porém."
+        "a": "Boca é o que deve calar; a marca é Porém.",
+        "b": "Povo recebe a ordem; a marca é Porém."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "Repare na frase que corta o som contínuo.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "Josué 6:10"
@@ -494,19 +494,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Seis dias uma volta; no sétimo, sete voltas"
+          "text": "Uma volta; sete no sétimo"
         },
         {
           "id": "b",
-          "text": "Todos os dias já eram sete voltas"
+          "text": "No sétimo não rodearam"
         },
         {
           "id": "c",
-          "text": "Só no sexto dia houve sete voltas"
+          "text": "Todos os dias já eram sete voltas"
         },
         {
           "id": "d",
-          "text": "No sétimo não rodearam"
+          "text": "Só no sexto dia houve sete voltas"
         }
       ],
       "correctOptionId": "a",
@@ -514,9 +514,9 @@
       "evidenceSpan": "assim procederam por seis dias",
       "feedbackCorrect": "O padrão muda no sétimo dia.",
       "feedbackWrong": {
-        "b": "Sete voltas são do sétimo dia.",
-        "c": "O texto marca o sétimo dia.",
-        "d": "No sétimo rodearam sete vezes."
+        "b": "No sétimo rodearam sete vezes.",
+        "c": "Sete voltas são do sétimo dia.",
+        "d": "O texto marca o sétimo dia."
       },
       "hint": "Compare 6:14 e 6:15.",
       "learningObjective": "Compreender a mudança no sétimo dia.",
@@ -576,35 +576,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Josué 6:10, complete: até o dia em que eu lhes disser: ___!",
-      "prompt": "Em Josué 6:10, complete: até o dia em que eu lhes disser: ___!",
-      "cue": "Em Josué 6:10, complete: até o dia em que eu lhes disser: ___!",
+      "question": "Em Josué 6:10, complete: Então, ___.",
+      "prompt": "Em Josué 6:10, complete: Então, ___.",
+      "cue": "Em Josué 6:10, complete: Então, ___.",
       "verseRef": "Josué 6:10",
       "passageText": "Porém, Josué havia ordenado ao povo dizendo: Não gritem, nem façam ouvir a sua voz, nem saia palavra alguma de sua boca, até o dia em que eu lhes disser: Gritem! Então, gritarão.",
-      "template": "Porém, Josué havia ordenado ao povo dizendo: Não gritem, nem façam ouvir a sua voz, nem saia palavra alguma de sua boca, até o dia em que eu lhes disser: ___! Então, gritarão.",
+      "template": "Porém, Josué havia ordenado ao povo dizendo: Não gritem, nem façam ouvir a sua voz, nem saia palavra alguma de sua boca, até o dia em que eu lhes disser: Gritem! Então, ___.",
       "options": [
         {
           "id": "a",
-          "text": "Gritem"
+          "text": "fugirão"
         },
         {
           "id": "b",
-          "text": "Fujam"
+          "text": "gritarão"
         },
         {
           "id": "c",
-          "text": "Calem"
+          "text": "dormirão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu lhes disser: Gritem!",
-      "feedbackCorrect": "O sinal é a ordem Gritem!",
+      "feedbackCorrect": "Ao sinal, o povo gritará.",
       "feedbackWrong": {
-        "b": "Não é Fujam.",
-        "c": "O verbo da ordem é Gritem."
+        "a": "Não fugirão.",
+        "c": "Não dormirão."
       },
-      "hint": "Veja a palavra depois de disser.",
+      "hint": "Note o que o povo faz ao receber o sinal.",
       "learningObjective": "Lembrar o verbo da ordem final.",
       "evidence": [
         "Josué 6:10"
@@ -633,7 +633,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdotes tocam trombetas"
+          "text": "Silêncio sem qualquer som"
         },
         {
           "id": "b",
@@ -641,16 +641,16 @@
         },
         {
           "id": "c",
-          "text": "Silêncio sem qualquer som"
+          "text": "Sacerdotes tocam trombetas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sete sacerdotes toquem sete trombetas",
       "feedbackCorrect": "Nos dois textos sacerdotes tocam trombetas.",
       "feedbackWrong": {
-        "b": "Não é o povo que toca.",
-        "c": "Há trombetas, não silêncio total."
+        "a": "Há trombetas, não silêncio total.",
+        "b": "Não é o povo que toca."
       },
       "hint": "Quem toca as trombetas?",
       "learningObjective": "Ligar as trombetas sacerdotais.",
@@ -709,7 +709,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sete vezes"
+          "text": "alva"
         },
         {
           "id": "b",
@@ -717,16 +717,16 @@
         },
         {
           "id": "c",
-          "text": "alva"
+          "text": "sete vezes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "rodearam a cidade sete vezes",
       "feedbackCorrect": "Sete vezes marca a diferença do dia.",
       "feedbackWrong": {
-        "b": "Madrugaram é o horário; a intensidade é sete vezes.",
-        "c": "Alva é o tempo; a marca é sete vezes."
+        "a": "Alva é o tempo; a marca é sete vezes.",
+        "b": "Madrugaram é o horário; a intensidade é sete vezes."
       },
       "hint": "Veja quantas vezes rodearam.",
       "learningObjective": "Tocar o que sustenta o sétimo dia.",
@@ -749,7 +749,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Obediência ritmada: silêncio, arca e prazo do grito"
+          "text": "A arca é irrelevante no cerco"
         },
         {
           "id": "b",
@@ -757,21 +757,21 @@
         },
         {
           "id": "c",
-          "text": "A arca é irrelevante no cerco"
+          "text": "Só soldados importam"
         },
         {
           "id": "d",
-          "text": "Só soldados importam"
+          "text": "Silêncio e arca até o grito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Não gritem, nem façam ouvir a sua voz",
       "feedbackCorrect": "O cerco é liturgia de obediência.",
       "feedbackWrong": {
+        "a": "A arca rodeia a cidade.",
         "b": "O grito só vem na ordem.",
-        "c": "A arca rodeia a cidade.",
-        "d": "Sacerdotes e trombetas são centrais."
+        "c": "Sacerdotes e trombetas são centrais."
       },
       "hint": "Una arca, silêncio e sétimo dia.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pelo silêncio ordenado."
       },
-      "hint": "O que Josué exige primeiro?",
+      "hint": "O povo cala enquanto as voltas se completam no sétimo dia.",
       "learningObjective": "Encadear silêncio e ritmo",
       "evidence": [
         "Josué 6:10",
@@ -840,23 +840,23 @@
       "options": [
         {
           "id": "a",
-          "text": "trombetas"
+          "text": "espadas"
         },
         {
           "id": "b",
-          "text": "espadas"
+          "text": "trombetas"
         },
         {
           "id": "c",
           "text": "muros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sete trombetas de chifre de carneiro",
       "feedbackCorrect": "O instrumento é trombetas.",
       "feedbackWrong": {
-        "b": "Não é espadas.",
+        "a": "Não é espadas.",
         "c": "A palavra é trombetas."
       },
       "hint": "Veja o objeto de toquem.",
@@ -888,7 +888,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Muros caem pela fé"
+          "text": "Arca abandonada"
         },
         {
           "id": "b",
@@ -896,16 +896,16 @@
         },
         {
           "id": "c",
-          "text": "Arca abandonada"
+          "text": "Muros caem pela fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "rodearam a cidade sete vezes",
       "feedbackCorrect": "A marcha obediente é o caminho da fé.",
       "feedbackWrong": {
-        "b": "Há ordem e prazo.",
-        "c": "A arca está no centro."
+        "a": "A arca está no centro.",
+        "b": "Há ordem e prazo."
       },
       "hint": "Pense no que Hebreus celebra.",
       "learningObjective": "Ligar o cerco à fé de Hebreus.",

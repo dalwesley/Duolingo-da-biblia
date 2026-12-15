@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o começo: Tiago pede alegria, e não tristeza, diante das provações."
       },
-      "hint": "Veja o que Tiago pede que os irmãos considerem.",
+      "hint": "Note o verbo de quem atravessa isso.",
       "learningObjective": "Observar que Tiago pede alegria diante das provações.",
       "evidence": [
         "Tiago 1:2"
@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "perseverança"
+          "text": "confirmada"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "confirmada"
+          "text": "perseverança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "gera perseverança",
       "feedbackCorrect": "A provação da fé confirmada gera perseverança.",
       "feedbackWrong": {
-        "b": "A provação é o que gera algo; ela não é o que nasce dela.",
-        "c": "Confirmada descreve a fé provada, e não o que ela gera."
+        "a": "Confirmada descreve a fé provada, e não o que ela gera.",
+        "b": "A provação é o que gera algo; ela não é o que nasce dela."
       },
       "hint": "Procure a palavra que fecha o versículo.",
       "learningObjective": "Identificar o que a provação da fé produz.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dá a todos com generosidade, sem censurar"
+          "text": "Dá só a quem já é sábio"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Dá depois de repreender o pedido"
+          "text": "Dá a todos com generosidade, sem censurar"
         },
         {
           "id": "d",
-          "text": "Dá só a quem já é sábio"
+          "text": "Dá depois de repreender o pedido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que a todos concede livremente e não censura",
       "feedbackCorrect": "Deus concede a todos livremente e não censura quem pede.",
       "feedbackWrong": {
+        "a": "O texto trata de quem carece de sabedoria, e não de quem já a tem.",
         "b": "A concessão é para todos, sem separar os mais antigos.",
-        "c": "Deus não censura: ele concede livremente.",
-        "d": "O texto trata de quem carece de sabedoria, e não de quem já a tem."
+        "d": "Deus não censura: ele concede livremente."
       },
       "hint": "Olhe como o versículo descreve o jeito de Deus dar.",
       "learningObjective": "Reconhecer a generosidade de Deus ao dar sabedoria.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pedido com fé; a imagem da onda vem por último."
       },
-      "hint": "O versículo abre com o pedido e fecha com a imagem.",
+      "hint": "Siga a firmeza pedida rumo à imagem instável.",
       "learningObjective": "Seguir a ordem do texto sobre pedir com fé.",
       "evidence": [
         "Tiago 1:6"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "onda"
+          "text": "areia"
         },
         {
           "id": "b",
-          "text": "ilha"
+          "text": "onda"
         },
         {
           "id": "c",
-          "text": "areia"
+          "text": "ilha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quem duvida é semelhante à onda do mar",
       "feedbackCorrect": "A imagem é a da onda do mar, levada e agitada pelo vento.",
       "feedbackWrong": {
-        "b": "A ilha não se move; a imagem do texto é de algo agitado.",
-        "c": "A areia fica parada; o texto usa algo que o vento agita."
+        "a": "A areia fica parada; o texto usa algo que o vento agita.",
+        "c": "A ilha não se move; a imagem do texto é de algo agitado."
       },
       "hint": "Pense na água do mar movida pelo vento.",
       "learningObjective": "Lembrar a imagem de quem duvida.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fuga de toda dificuldade"
+          "text": "Alegria diante das provações"
         },
         {
           "id": "b",
-          "text": "Alegria diante das provações"
+          "text": "Fuga de toda dificuldade"
         },
         {
           "id": "c",
           "text": "Silêncio diante do sofrimento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "considerem como um motivo de grande alegria",
       "feedbackCorrect": "Diante das provações, Tiago pede que se considere tudo motivo de grande alegria.",
       "feedbackWrong": {
-        "a": "Tiago não manda fugir: manda passar pelas provações com outro olhar.",
+        "b": "Tiago não manda fugir: manda passar pelas provações com outro olhar.",
         "c": "O versículo pede alegria, e não silêncio."
       },
       "hint": "Veja o que Tiago manda fazer com as provações.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "duvida"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "duvida"
         },
         {
           "id": "c",
           "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Peça-a, porém, com fé",
       "feedbackCorrect": "O \"porém\" contrasta: Deus dá livremente, mas o pedido deve vir com fé.",
       "feedbackWrong": {
-        "a": "Duvida nomeia o erro, e não a palavra que vira o argumento.",
+        "b": "Duvida nomeia o erro, e não a palavra que vira o argumento.",
         "c": "O \"pois\" introduz a razão da advertência, e não o contraste."
       },
       "hint": "Procure a palavra entre vírgulas, logo no começo.",
@@ -498,19 +498,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus dá com generosidade, mas o pedido deve vir sem dúvida"
+          "text": "Deus dá livremente; peça sem duvidar"
         },
         {
           "id": "b",
-          "text": "Deus só dá a quem já mostrou ter sabedoria"
+          "text": "A dúvida deixa o pedido mais sincero"
         },
         {
           "id": "c",
-          "text": "A fé torna desnecessário pedir a Deus"
+          "text": "Deus só dá a quem já mostrou ter sabedoria"
         },
         {
           "id": "d",
-          "text": "A dúvida deixa o pedido mais sincero"
+          "text": "A fé torna desnecessário pedir a Deus"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Peça-a, porém, com fé, sem hesitar",
       "feedbackCorrect": "Deus dá livremente, e o pedido deve vir com fé, sem hesitar.",
       "feedbackWrong": {
-        "b": "Deus concede a todos que carecem, e não só a quem já é sábio.",
-        "c": "O texto manda pedir: a fé acompanha o pedido, não o dispensa.",
-        "d": "O texto compara a dúvida a uma onda agitada, e não a sinceridade."
+        "b": "O texto compara a dúvida a uma onda agitada, e não a sinceridade.",
+        "c": "Deus concede a todos que carecem, e não só a quem já é sábio.",
+        "d": "O texto manda pedir: a fé acompanha o pedido, não o dispensa."
       },
       "hint": "Ligue o que Deus faz em 1:5 ao que se espera de quem pede.",
       "learningObjective": "Relacionar a generosidade de Deus com a fé de quem pede.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela prova da fé; o fim da obra vem por último."
       },
-      "hint": "Siga o caminho: prova, perseverança, resultado.",
+      "hint": "Siga o que o teste produz e o amadurecimento que isso pede.",
       "learningObjective": "Ordenar os passos do amadurecimento pela prova.",
       "evidence": [
         "Tiago 1:3–4"
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "gera"
+          "text": "evita"
         },
         {
           "id": "b",
-          "text": "evita"
+          "text": "gera"
         },
         {
           "id": "c",
           "text": "destrói"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "gera perseverança",
       "feedbackCorrect": "A provação confirmada \"gera\" perseverança: é a relação de causa do versículo.",
       "feedbackWrong": {
-        "b": "A prova não evita a perseverança: ela a produz.",
+        "a": "A prova não evita a perseverança: ela a produz.",
         "c": "O texto diz o contrário: a prova constrói perseverança."
       },
       "hint": "Veja o verbo que une a prova ao seu resultado.",
@@ -756,15 +756,15 @@
         },
         {
           "id": "b",
-          "text": "A alegria dispensa a perseverança"
-        },
-        {
-          "id": "c",
           "text": "O cristão deve fingir que a dor não existe"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A prova é castigo e deve ser evitada a todo custo"
+        },
+        {
+          "id": "d",
+          "text": "A alegria dispensa a perseverança"
         }
       ],
       "correctOptionId": "a",
@@ -772,9 +772,9 @@
       "evidenceSpan": "a provação da sua fé, uma vez confirmada, gera perseverança",
       "feedbackCorrect": "A alegria olha para o fruto: a prova da fé gera perseverança.",
       "feedbackWrong": {
-        "b": "A alegria vem justamente do que a perseverança vai produzir.",
-        "c": "Tiago não manda negar a dor; manda olhar o que a prova produz.",
-        "d": "O texto não fala de castigo, mas de uma fé provada que gera perseverança."
+        "b": "Tiago não manda negar a dor; manda olhar o que a prova produz.",
+        "c": "O texto não fala de castigo, mas de uma fé provada que gera perseverança.",
+        "d": "A alegria vem justamente do que a perseverança vai produzir."
       },
       "hint": "Pergunte por que a alegria é possível, segundo 1:3.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a alegria na prova.",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "riqueza"
-        },
-        {
-          "id": "b",
           "text": "paciência"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sabedoria"
+        },
+        {
+          "id": "c",
+          "text": "riqueza"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "carece de sabedoria",
       "feedbackCorrect": "Sabedoria é o que falta e o que Deus concede livremente a quem pede.",
       "feedbackWrong": {
-        "a": "O texto não fala de riqueza: o pedido é por algo que Deus dá sem censurar.",
-        "b": "Paciência é fruto da prova, mas o que se pede neste versículo é outra coisa."
+        "a": "Paciência é fruto da prova, mas o que se pede neste versículo é outra coisa.",
+        "c": "O texto não fala de riqueza: o pedido é por algo que Deus dá sem censurar."
       },
       "hint": "Veja o que o versículo diz que Deus concede livremente.",
       "learningObjective": "Lembrar o termo que carrega o pedido central da cena.",

@@ -216,22 +216,22 @@
         },
         {
           "id": "b",
-          "text": "cair"
+          "text": "terraço"
         },
         {
           "id": "c",
-          "text": "terraço"
+          "text": "cair"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "terraço",
       "feedbackCorrect": "Isso: \"terraço\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o lugar alto do palácio onde Davi passeia.",
       "learningObjective": "Identificar terraço.",
       "evidence": [
         "2 Samuel 11:2"
@@ -320,7 +320,7 @@
       "feedbackWrong": {
         "default": "Comece pelo retorno."
       },
-      "hint": "O que é negado?",
+      "hint": "Siga o que é pedido e o que se cumpre.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 14:24"
@@ -430,7 +430,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Absalão"
+          "text": "falou"
         },
         {
           "id": "b",
@@ -438,7 +438,7 @@
         },
         {
           "id": "c",
-          "text": "falou"
+          "text": "Absalão"
         }
       ],
       "correctOptionId": "b",
@@ -449,7 +449,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o sentimento por trás do silêncio.",
       "learningObjective": "Tocar odiava.",
       "evidence": [
         "2 Samuel 13:22"
@@ -493,7 +493,7 @@
       "feedbackWrong": {
         "default": "Comece pela espada."
       },
-      "hint": "Por quê?",
+      "hint": "Siga a ameaça e o motivo que ela traz.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 12:10"
@@ -568,7 +568,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que vira do rico para o pobre.",
       "learningObjective": "Tocar o Mas.",
       "evidence": [
         "2 Samuel 12:3"
@@ -589,29 +589,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Espada porque Davi desprezou o Senhor"
-        },
-        {
-          "id": "b",
           "text": "Silêncio sobre Bate-Seba"
         },
         {
+          "id": "b",
+          "text": "Espada porque Davi desprezou"
+        },
+        {
           "id": "c",
-          "text": "Espada como bênção"
+          "text": "Perdão sem custo"
         },
         {
           "id": "d",
-          "text": "Perdão sem custo"
+          "text": "Espada como bênção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque me desprezaste",
       "feedbackCorrect": "Causa.",
       "feedbackWrong": {
-        "b": "Há mulher tomada.",
-        "c": "Há juízo.",
-        "d": "Há anúncio."
+        "a": "Há mulher tomada.",
+        "c": "Há anúncio.",
+        "d": "Há juízo."
       },
       "hint": "Leia o porque.",
       "learningObjective": "Compreender a causa.",
@@ -671,35 +671,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 2 Samuel 12:5, complete: o ___ é digno de morte.",
-      "prompt": "Em 2 Samuel 12:5, complete: o ___ é digno de morte.",
-      "cue": "Em 2 Samuel 12:5, complete: o ___ é digno de morte.",
+      "question": "Em 2 Samuel 12:5, complete: o ___ de Davi se acendeu intensamente.",
+      "prompt": "Em 2 Samuel 12:5, complete: o ___ de Davi se acendeu intensamente.",
+      "cue": "Em 2 Samuel 12:5, complete: o ___ de Davi se acendeu intensamente.",
       "verseRef": "2 Samuel 12:5",
       "passageText": "Então, o furor de Davi se acendeu intensamente contra aquele homem, e disse a Natã: Tão certo como vive o SENHOR, o homem é digno de morte por ter feito isso.",
-      "template": "Então, o furor de Davi se acendeu intensamente contra aquele ___, e disse a Natã: Tão certo como vive o SENHOR, o homem é digno de morte por ter feito isso.",
+      "template": "Então, o ___ de Davi se acendeu intensamente contra aquele homem, e disse a Natã: Tão certo como vive o SENHOR, o homem é digno de morte por ter feito isso.",
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "riso"
         },
         {
           "id": "b",
-          "text": "anjo"
+          "text": "medo"
         },
         {
           "id": "c",
-          "text": "pobre"
+          "text": "furor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o homem é digno de morte",
       "feedbackCorrect": "Homem.",
       "feedbackWrong": {
-        "b": "Não é anjo.",
-        "c": "Não é pobre."
+        "a": "O versículo não traz “riso” nesta lacuna.",
+        "b": "O versículo não traz “medo” nesta lacuna."
       },
-      "hint": "Quem Davi condena?",
+      "hint": "Veja o que se acende em Davi contra o homem da parábola.",
       "learningObjective": "Lembrar homem.",
       "evidence": [
         "2 Samuel 12:5"
@@ -769,11 +769,11 @@
       "options": [
         {
           "id": "a",
-          "text": "porta"
+          "text": "deitou"
         },
         {
           "id": "b",
-          "text": "deitou"
+          "text": "porta"
         },
         {
           "id": "c",
@@ -788,7 +788,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que mostra Urias agindo diferente.",
       "learningObjective": "Tocar o porém.",
       "evidence": [
         "2 Samuel 11:9"
@@ -832,7 +832,7 @@
       "feedbackWrong": {
         "default": "Comece pelo confronto."
       },
-      "hint": "O que se espalha?",
+      "hint": "Veja o que a palavra do profeta provoca na casa.",
       "learningObjective": "Ordenar a rachadura.",
       "evidence": [
         "2 Samuel 12:7"
@@ -888,7 +888,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Retorna"
+          "text": "face"
         },
         {
           "id": "b",
@@ -896,18 +896,18 @@
         },
         {
           "id": "c",
-          "text": "face"
+          "text": "Retorna"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "face",
       "feedbackCorrect": "Isso: \"face\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja a ordem do rei: o que fica proibido.",
       "learningObjective": "Tocar face.",
       "evidence": [
         "2 Samuel 14:24"
@@ -932,25 +932,25 @@
         },
         {
           "id": "b",
-          "text": "Pecado escondido gera rachaduras na casa"
-        },
-        {
-          "id": "c",
           "text": "O pecado some sem custo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Absalão cura tudo"
+        },
+        {
+          "id": "d",
+          "text": "Pecado escondido racha a casa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a espada não se afastará da tua casa",
       "feedbackCorrect": "Rachadura anunciada.",
       "feedbackWrong": {
         "a": "Há confronto.",
-        "c": "Há espada.",
-        "d": "Há ódio."
+        "b": "Há espada.",
+        "c": "Há ódio."
       },
       "hint": "Una os fios.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -996,7 +996,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pecado."
       },
-      "hint": "O que se espalha?",
+      "hint": "Veja o que o mal guardado provoca na família.",
       "learningObjective": "Encadear consequências.",
       "evidence": [
         "2 Samuel 12:10"
@@ -1037,7 +1037,7 @@
         "a": "Não é matou.",
         "c": "Não é expulsou."
       },
-      "hint": "O que o rei faz?",
+      "hint": "Veja o gesto final do rei com Absalão.",
       "learningObjective": "Lembrar beijou.",
       "evidence": [
         "2 Samuel 14:33"
@@ -1106,26 +1106,26 @@
       "options": [
         {
           "id": "a",
-          "text": "espada"
-        },
-        {
-          "id": "b",
           "text": "Agora"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "afastará"
+        },
+        {
+          "id": "c",
+          "text": "espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "espada",
       "feedbackCorrect": "Isso: \"espada\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "\"Agora\" está no versículo, mas não responde à pergunta.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Agora\" está no versículo, mas não responde à pergunta.",
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que fica sobre a casa de Davi.",
       "learningObjective": "Tocar espada.",
       "evidence": [
         "2 Samuel 12:10"

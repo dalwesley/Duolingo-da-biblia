@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Hebrom"
+          "text": "abençoou"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "abençoou"
+          "text": "Hebrom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Hebrom como herança",
       "feedbackCorrect": "Concedeu Hebrom.",
       "feedbackWrong": {
-        "b": "Jefoné é o pai.",
-        "c": "Abençoou é a ação prévia."
+        "a": "Abençoou é a ação prévia.",
+        "b": "Jefoné é o pai."
       },
       "hint": "Veja o objeto da concessão.",
       "learningObjective": "Identificar a herança.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Permaneceu firme em seguir o Senhor"
-        },
-        {
-          "id": "b",
           "text": "Desanimou o povo também"
         },
         {
+          "id": "b",
+          "text": "Recusou espiar"
+        },
+        {
           "id": "c",
-          "text": "Voltou ao Egito"
+          "text": "Seguiu firme o Senhor"
         },
         {
           "id": "d",
-          "text": "Recusou espiar"
+          "text": "Voltou ao Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "permaneci firme em seguir ao Senhor, meu Deus",
       "feedbackCorrect": "Ele permaneceu firme.",
       "feedbackWrong": {
-        "b": "Ele não desanimou.",
-        "c": "Não voltou ao Egito.",
-        "d": "Ele já tinha espiado."
+        "a": "Ele não desanimou.",
+        "b": "Ele já tinha espiado.",
+        "d": "Não voltou ao Egito."
       },
       "hint": "Leia o porém.",
       "learningObjective": "Reconhecer a firmeza de Calebe.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelos irmãos."
       },
-      "hint": "Quem fala primeiro do desânimo?",
+      "hint": "Os irmãos desanimam o povo; Calebe permanece firme com o Senhor.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 14:8"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
+          "text": "exílio"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "exílio"
+          "text": "herança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Hebrom como herança",
       "feedbackCorrect": "Hebrom como herança.",
       "feedbackWrong": {
-        "b": "Não é prisão.",
-        "c": "A palavra é herança."
+        "a": "A palavra é herança.",
+        "b": "Não é prisão."
       },
       "hint": "Veja o substantivo final.",
       "learningObjective": "Lembrar que Hebrom é herança.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Hebrom por perseverança"
-        },
-        {
-          "id": "b",
           "text": "Herança por medo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Recusa de Josué"
+        },
+        {
+          "id": "c",
+          "text": "Hebrom por perseverança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "visto que perseverou em seguir o Senhor",
       "feedbackCorrect": "A herança responde à perseverança.",
       "feedbackWrong": {
-        "b": "Não é por medo.",
-        "c": "Josué concedeu."
+        "a": "Não é por medo.",
+        "b": "Josué concedeu."
       },
       "hint": "Veja o visto que.",
       "learningObjective": "Ligar o pedido à razão da herança.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "porém"
         },
         {
           "id": "c",
           "text": "irmãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu, porém, permaneci firme",
       "feedbackCorrect": "Porém introduz a firmeza.",
       "feedbackWrong": {
-        "b": "Povo foi desanimado.",
+        "a": "Povo foi desanimado.",
         "c": "Irmãos desanimaram; a marca é porém."
       },
       "hint": "Procure a conjunção após eu.",
@@ -494,28 +494,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Perseverou; por isso a terra será herança"
+          "text": "Espionou; por isso fica sem monte"
         },
         {
           "id": "b",
-          "text": "Desistiu; por isso perde a terra"
+          "text": "Perseverou; por isso a terra será herança"
         },
         {
           "id": "c",
-          "text": "Espionou; por isso fica sem monte"
+          "text": "Desistiu; por isso perde a terra"
         },
         {
           "id": "d",
           "text": "Jurou contra Moisés"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois perseveraste em seguir ao SENHOR",
       "feedbackCorrect": "O pois liga perseverança e herança.",
       "feedbackWrong": {
-        "b": "Ele perseverou.",
-        "c": "Recebe o monte.",
+        "a": "Recebe o monte.",
+        "c": "Ele perseverou.",
         "d": "Moisés jurou a favor."
       },
       "hint": "Leia o pois.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela memória."
       },
-      "hint": "O que Calebe faz primeiro?",
+      "hint": "A palavra de Cades sustenta o pedido do monte e a entrega de Hebrom.",
       "learningObjective": "Ordenar a sequência da cena",
       "evidence": [
         "Josué 14:6",
@@ -585,7 +585,7 @@
       "options": [
         {
           "id": "a",
-          "text": "firme"
+          "text": "longe"
         },
         {
           "id": "b",
@@ -593,16 +593,16 @@
         },
         {
           "id": "c",
-          "text": "longe"
+          "text": "firme"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "permaneci firme em seguir ao Senhor",
       "feedbackCorrect": "Permaneceu firme.",
       "feedbackWrong": {
-        "b": "Não é calado.",
-        "c": "A palavra é firme."
+        "a": "A palavra é firme.",
+        "b": "Não é calado."
       },
       "hint": "Veja o predicativo após permaneci.",
       "learningObjective": "Lembrar a firmeza de Calebe.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Calebe de outro espírito"
-        },
-        {
-          "id": "b",
           "text": "Calebe igual aos dez"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem qualquer herança"
+        },
+        {
+          "id": "c",
+          "text": "Calebe de outro espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "permaneci firme em seguir ao Senhor, meu Deus",
       "feedbackCorrect": "Nos dois textos Calebe segue o Senhor.",
       "feedbackWrong": {
-        "b": "Ele é distinto.",
-        "c": "Há herança."
+        "a": "Ele é distinto.",
+        "b": "Há herança."
       },
       "hint": "Compare o espírito de Calebe.",
       "learningObjective": "Ligar a firmeza a Números.",
@@ -713,11 +713,11 @@
         },
         {
           "id": "b",
-          "text": "quenezeu"
+          "text": "hoje"
         },
         {
           "id": "c",
-          "text": "hoje"
+          "text": "quenezeu"
         }
       ],
       "correctOptionId": "a",
@@ -725,8 +725,8 @@
       "evidenceSpan": "visto que perseverou em seguir o Senhor",
       "feedbackCorrect": "Perseverou fundamenta a doação.",
       "feedbackWrong": {
-        "b": "Quenezeu identifica a origem.",
-        "c": "Hoje marca a duração."
+        "b": "Hoje marca a duração.",
+        "c": "Quenezeu identifica a origem."
       },
       "hint": "Veja o visto que.",
       "learningObjective": "Tocar o que sustenta a herança.",
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aos oitenta e cinco, Calebe ainda confia e recebe"
-        },
-        {
-          "id": "b",
           "text": "A idade apaga a promessa de Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Josué nega Hebrom por causa dos anaquins"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Só a força física importa, sem fé"
+        },
+        {
+          "id": "d",
+          "text": "Aos oitenta e cinco, Calebe ainda confia e recebe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "visto que perseverou em seguir o Senhor, Deus de Israel",
       "feedbackCorrect": "Confiança e perseverança.",
       "feedbackWrong": {
-        "b": "A promessa permanece.",
-        "c": "Josué concede.",
-        "d": "A fé sustenta o pedido."
+        "a": "A promessa permanece.",
+        "b": "Josué concede.",
+        "c": "A fé sustenta o pedido."
       },
       "hint": "Una idade e perseverança.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela firmeza."
       },
-      "hint": "O que vem antes do pedido?",
+      "hint": "A firmeza contra o desânimo pede o monte e recebe Hebrom.",
       "learningObjective": "Encadear fé e herança",
       "evidence": [
         "Josué 14:8",
@@ -840,7 +840,7 @@
       "options": [
         {
           "id": "a",
-          "text": "seguir"
+          "text": "deixar"
         },
         {
           "id": "b",
@@ -848,16 +848,16 @@
         },
         {
           "id": "c",
-          "text": "deixar"
+          "text": "seguir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "perseverou em seguir o Senhor",
       "feedbackCorrect": "Perseverou em seguir.",
       "feedbackWrong": {
-        "b": "O verbo é seguir.",
-        "c": "Não é deixar."
+        "a": "Não é deixar.",
+        "b": "O verbo é seguir."
       },
       "hint": "Veja o infinitivo após em.",
       "learningObjective": "Lembrar o verbo seguir.",
@@ -888,23 +888,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé e perseverança herdam"
+          "text": "Herança sem fé"
         },
         {
           "id": "b",
-          "text": "Herança sem fé"
+          "text": "Fé e perseverança herdam"
         },
         {
           "id": "c",
           "text": "Promessa cancelada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "visto que perseverou em seguir o Senhor",
       "feedbackCorrect": "Nos dois textos herdar exige perseverança.",
       "feedbackWrong": {
-        "b": "O elo é perseverar.",
+        "a": "O elo é perseverar.",
         "c": "Há herança."
       },
       "hint": "Pense em quem herda.",

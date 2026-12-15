@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Balança desonesta"
+          "text": "alegria"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "Balança desonesta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Balança desonesta é abominação para o Senhor",
       "feedbackCorrect": "A balança desonesta é abominação para o Senhor.",
       "feedbackWrong": {
-        "b": "O peso correto é a alegria.",
-        "c": "Alegria é do peso correto."
+        "a": "Alegria é do peso correto.",
+        "b": "O peso correto é a alegria."
       },
       "hint": "Sujeito no início do versículo.",
       "learningObjective": "Identificar o que Deus abomina.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A integridade deles"
+          "text": "A destruição alheia"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "A soberba que se apresenta"
+          "text": "A integridade deles"
         },
         {
           "id": "d",
-          "text": "A destruição alheia"
+          "text": "A soberba que se apresenta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A integridade dos justos os guiará",
       "feedbackCorrect": "A integridade dos justos os guiará.",
       "feedbackWrong": {
+        "a": "Não é isso que os guia.",
         "b": "Falsidade leva à destruição.",
-        "c": "Soberba traz desonra.",
-        "d": "Não é isso que os guia."
+        "d": "Soberba traz desonra."
       },
       "hint": "Sujeito da primeira metade.",
       "learningObjective": "Observar o que guia os justos.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "riquezas"
+          "text": "ira"
         },
         {
           "id": "c",
-          "text": "ira"
+          "text": "riquezas"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "a justiça protege da morte",
       "feedbackCorrect": "A justiça protege da morte; as riquezas de nada servem.",
       "feedbackWrong": {
-        "b": "As riquezas de nada servem no dia da ira.",
-        "c": "A ira é o dia em que a riqueza falha."
+        "b": "A ira é o dia em que a riqueza falha.",
+        "c": "As riquezas de nada servem no dia da ira."
       },
       "hint": "Sujeito do verbo protege.",
       "learningObjective": "Lembrar o que protege da morte.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Fraude como culto"
+          "text": "Balança sem juízo"
         },
         {
           "id": "c",
-          "text": "Balança sem juízo"
+          "text": "Fraude como culto"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "o peso correto é a sua alegria",
       "feedbackCorrect": "O peso correto liga o versículo à integridade da cena.",
       "feedbackWrong": {
-        "b": "Fraude é abominação, não culto.",
-        "c": "Há juízo claro sobre a balança."
+        "b": "Há juízo claro sobre a balança.",
+        "c": "Fraude é abominação, não culto."
       },
       "hint": "Veja o que alegra o Senhor.",
       "learningObjective": "Ligar 11:1 à integridade.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "abominação"
+          "text": "alegria"
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "abominação"
         }
       ],
       "correctOptionId": "a",
@@ -474,10 +474,10 @@
       "evidenceSpan": "mas o peso correto é a sua alegria",
       "feedbackCorrect": "\"Mas\" marca o contraste entre abominação e alegria.",
       "feedbackWrong": {
-        "b": "Abominação é um polo.",
-        "c": "Alegria é o outro polo."
+        "b": "Alegria é o outro polo.",
+        "c": "Abominação é um polo."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Repare no que separa abominação e alegria.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 11:1"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Bênção dos justos engrandece; boca ímpia derruba"
+          "text": "A boca nunca afeta a cidade"
         },
         {
           "id": "b",
-          "text": "A boca nunca afeta a cidade"
+          "text": "Ímpios e justos têm o mesmo efeito"
         },
         {
           "id": "c",
@@ -510,19 +510,19 @@
         },
         {
           "id": "d",
-          "text": "Ímpios e justos têm o mesmo efeito"
+          "text": "Bênção ergue; boca ímpia derruba"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Pela bênção dos justos a cidade se engrandece",
       "feedbackCorrect": "Bênção edifica; boca ímpia derruba.",
       "feedbackWrong": {
-        "b": "O texto liga boca e derrubada.",
-        "c": "O foco é bênção e boca.",
-        "d": "Os efeitos são opostos."
+        "a": "O texto liga boca e derrubada.",
+        "b": "Os efeitos são opostos.",
+        "c": "O foco é bênção e boca."
       },
-      "hint": "Compare as duas metades.",
+      "hint": "Repare na bênção e na boca diante da cidade.",
       "learningObjective": "Relacionar fala e cidade.",
       "evidence": [
         "Provérbios 11:11"
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "guiará"
+          "text": "ocultará"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "ocultará"
+          "text": "guiará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A integridade dos justos os guiará",
       "feedbackCorrect": "\"Guiará\" carrega a relação: integridade conduz.",
       "feedbackWrong": {
-        "b": "Destruição é da falsidade.",
-        "c": "Não há ocultação aqui."
+        "a": "Não há ocultação aqui.",
+        "b": "Destruição é da falsidade."
       },
       "hint": "Verbo da primeira metade.",
       "learningObjective": "Lembrar a ação da integridade.",
@@ -642,11 +642,11 @@
         },
         {
           "id": "b",
-          "text": "Fraude como bênção"
+          "text": "Balança sem lei"
         },
         {
           "id": "c",
-          "text": "Balança sem lei"
+          "text": "Fraude como bênção"
         }
       ],
       "correctOptionId": "a",
@@ -654,8 +654,8 @@
       "evidenceSpan": "o peso correto é a sua alegria",
       "feedbackCorrect": "Os dois textos exigem peso justo diante de Deus.",
       "feedbackWrong": {
-        "b": "Fraude é abominação.",
-        "c": "Há exigência clara de peso justo."
+        "b": "Há exigência clara de peso justo.",
+        "c": "Fraude é abominação."
       },
       "hint": "Compare o tema dos pesos.",
       "learningObjective": "Cruzar balança em Provérbios e Lei.",
@@ -693,7 +693,7 @@
       "feedbackWrong": {
         "false": "Releia 11:10–11: a cidade exulta e se engrandece."
       },
-      "hint": "Veja o que a cidade faz quando os justos prosperam.",
+      "hint": "A boca dos ímpios derruba; a queda traz alegria.",
       "learningObjective": "Confirmar a leitura sobre justos e cidade.",
       "evidence": [
         "Provérbios 11:10",
@@ -719,11 +719,11 @@
         },
         {
           "id": "b",
-          "text": "bênção"
+          "text": "engrandece"
         },
         {
           "id": "c",
-          "text": "engrandece"
+          "text": "bênção"
         }
       ],
       "correctOptionId": "a",
@@ -731,8 +731,8 @@
       "evidenceSpan": "pela boca dos ímpios ela é derrubada",
       "feedbackCorrect": "A boca dos ímpios derruba a cidade.",
       "feedbackWrong": {
-        "b": "Bênção é dos justos.",
-        "c": "Engrandece é efeito da bênção justa."
+        "b": "Engrandece é efeito da bênção justa.",
+        "c": "Bênção é dos justos."
       },
       "hint": "Resultado na segunda metade.",
       "learningObjective": "Sustentar o efeito da boca ímpia.",
@@ -755,7 +755,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Integridade na balança e na fala constrói a cidade"
+          "text": "Riqueza basta no dia da ira"
         },
         {
           "id": "b",
@@ -763,20 +763,20 @@
         },
         {
           "id": "c",
-          "text": "Riqueza basta no dia da ira"
+          "text": "Balança e fala íntegras edificam"
         },
         {
           "id": "d",
           "text": "Soberba é caminho seguro de honra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Balança desonesta é abominação para o Senhor",
       "feedbackCorrect": "Balança, integridade e boca moldam a cidade.",
       "feedbackWrong": {
+        "a": "11:4 diz que riquezas de nada servem.",
         "b": "11:1 chama a fraude de abominação.",
-        "c": "11:4 diz que riquezas de nada servem.",
         "d": "11:2 liga soberba e desonra."
       },
       "hint": "Una balança, integridade e cidade.",
@@ -851,11 +851,11 @@
         },
         {
           "id": "b",
-          "text": "sabedoria"
+          "text": "alegria"
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "sabedoria"
         }
       ],
       "correctOptionId": "a",
@@ -863,10 +863,10 @@
       "evidenceSpan": "também surge a desonra",
       "feedbackCorrect": "Com a soberba surge a desonra.",
       "feedbackWrong": {
-        "b": "Sabedoria reside com os humildes.",
-        "c": "Alegria é do peso correto."
+        "b": "Alegria é do peso correto.",
+        "c": "Sabedoria reside com os humildes."
       },
-      "hint": "Palavra após \"surge a\".",
+      "hint": "Observe o que chega junto com a soberba.",
       "learningObjective": "Lembrar o fruto da soberba.",
       "evidence": [
         "Provérbios 11:2"
@@ -895,23 +895,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus resiste ao soberbo"
+          "text": "Soberba como glória"
         },
         {
           "id": "b",
-          "text": "Soberba como glória"
+          "text": "Deus resiste ao soberbo"
         },
         {
           "id": "c",
           "text": "Humildade sem fruto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quando a soberba se apresenta, também surge a desonra",
       "feedbackCorrect": "Soberba traz desonra; Deus resiste ao soberbo.",
       "feedbackWrong": {
-        "b": "O texto liga soberba e desonra.",
+        "a": "O texto liga soberba e desonra.",
         "c": "Há sabedoria com os humildes."
       },
       "hint": "Compare o destino da soberba.",

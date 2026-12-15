@@ -390,7 +390,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ressurreição distinta e sábios que brilham"
+          "text": "Ressurreição distinta; sábios brilham"
         },
         {
           "id": "b",
@@ -450,11 +450,11 @@
     {
       "difficulty": "caminhada",
       "type": "complete",
-      "question": "Em Daniel 12:10, que palavra marca o contraste com os ímpios?",
+      "question": "Em Daniel 12:10, complete o que acompanha a purificação na prova.",
       "verseRef": "Daniel 12:10",
       "evidenceSpan": "nenhum deles compreenderá, mas os sábios compreenderão",
-      "feedbackCorrect": "\"Mas\" marca: ímpios não; sábios sim.",
-      "hint": "É o contraste antes dos sábios.",
+      "feedbackCorrect": "Muitos serão purificados, embranquecidos e provados.",
+      "hint": "São três ações sobre os muitos.",
       "learningObjective": "Lembrar o marcador de contraste.",
       "evidence": [
         "Daniel 12:10"
@@ -462,21 +462,21 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "embranquecidos"
         },
         {
           "id": "b",
-          "text": "sempre"
+          "text": "escondidos"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "rejeitados"
         }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Não é \"sempre\".",
-        "c": "Não é \"nunca\"."
+        "b": "Não é escondidos em 12:10.",
+        "c": "Não é rejeitados em 12:10."
       }
     },
     {
@@ -529,7 +529,7 @@
       "feedbackWrong": {
         "true": "Releia o fim de 12:10."
       },
-      "hint": "Compare ímpios e sábios.",
+      "hint": "Nenhum deles entende o que os outros alcançam.",
       "learningObjective": "Interpretar a compreensão no fim.",
       "evidence": [
         "Daniel 12:10"
@@ -582,7 +582,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sábios resplandecem e compreendem no fim"
+          "text": "Sábios brilham e compreendem"
         },
         {
           "id": "b",

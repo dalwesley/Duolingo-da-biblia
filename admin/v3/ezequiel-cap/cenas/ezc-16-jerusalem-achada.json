@@ -235,7 +235,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma aliança"
+          "text": "Um muro"
         },
         {
           "id": "b",
@@ -247,19 +247,19 @@
         },
         {
           "id": "d",
-          "text": "Um muro"
+          "text": "Uma aliança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "estabeleci uma aliança com você",
       "feedbackCorrect": "Há juramento e aliança.",
       "feedbackWrong": {
+        "a": "Não há muro.",
         "b": "Não há imposto.",
-        "c": "Não há exílio aqui.",
-        "d": "Não há muro."
+        "c": "Não há exílio aqui."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o que Ele estabelece depois do juramento.",
       "learningObjective": "Reconhecer a aliança.",
       "evidence": [
         "Ezequiel 16:8"
@@ -344,7 +344,7 @@
         "b": "Não é guerra.",
         "c": "Não é feira."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Repare no que fica firmado junto ao juramento.",
       "learningObjective": "Lembrar o termo.",
       "evidence": [
         "Ezequiel 16:8"
@@ -373,7 +373,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ordem de viver"
+          "text": "Mãe heteia"
         },
         {
           "id": "b",
@@ -381,16 +381,16 @@
         },
         {
           "id": "c",
-          "text": "Mãe heteia"
+          "text": "Ordem de viver"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mesmo que estejas no teu sangue, vive",
       "feedbackCorrect": "A vida no sangue abre o resgate.",
       "feedbackWrong": {
-        "b": "É a origem, não o elo.",
-        "c": "É a origem, não o elo."
+        "a": "É a origem, não o elo.",
+        "b": "É a origem, não o elo."
       },
       "hint": "Compare a ordem.",
       "learningObjective": "Ligar ao contexto.",
@@ -448,24 +448,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ao contrário"
+          "text": "olhar"
         },
         {
           "id": "b",
-          "text": "nascimento"
+          "text": "ao contrário"
         },
         {
           "id": "c",
-          "text": "olhar"
+          "text": "nascimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ao contrário, você foi deixada exposta",
       "feedbackCorrect": "\"Ao contrário\" marca a virada.",
       "feedbackWrong": {
-        "b": "É o tempo.",
-        "c": "É o sujeito ausente."
+        "a": "É o sujeito ausente.",
+        "c": "É o tempo."
       },
       "hint": "Procure a expressão de contraste.",
       "learningObjective": "Tocar o marcador.",
@@ -488,7 +488,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Do abandono sem compaixão à aliança do Senhor"
+          "text": "O sangue impede qualquer aliança"
         },
         {
           "id": "b",
@@ -496,21 +496,21 @@
         },
         {
           "id": "c",
-          "text": "A aliança cancela o nascimento"
+          "text": "Do abandono à aliança do Senhor"
         },
         {
           "id": "d",
-          "text": "O sangue impede qualquer aliança"
+          "text": "A aliança cancela o nascimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Nenhum olhar se compadeceu de você",
       "feedbackCorrect": "Abandono humano → graça divina.",
       "feedbackWrong": {
+        "a": "Ele fala no sangue e faz aliança.",
         "b": "O manto cobre.",
-        "c": "A aliança vem depois.",
-        "d": "Ele fala no sangue e faz aliança."
+        "d": "A aliança vem depois."
       },
       "hint": "Una abandono e aliança.",
       "learningObjective": "Relacionar os polos.",
@@ -571,35 +571,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Ezequiel 16:6, Mesmo que estejas no teu sangue, ___.",
-      "prompt": "Em Ezequiel 16:6, Mesmo que estejas no teu sangue, ___.",
-      "cue": "Em Ezequiel 16:6, Mesmo que estejas no teu sangue, ___.",
+      "question": "Em Ezequiel 16:6, vi que estava se ___ no seu sangue.",
+      "prompt": "Em Ezequiel 16:6, vi que estava se ___ no seu sangue.",
+      "cue": "Em Ezequiel 16:6, vi que estava se ___ no seu sangue.",
       "verseRef": "Ezequiel 16:6",
       "passageText": "E, ao passar por você, vi que estava se debatendo no seu sangue e disse: Mesmo que estejas no teu sangue, vive! Sim, ainda que estejas no teu sangue, vive!",
-      "template": "E, ao passar por você, vi que estava se debatendo no seu sangue e disse: Mesmo que estejas no teu sangue, ___! Sim, ainda que estejas no teu sangue, vive!",
+      "template": "E, ao passar por você, vi que estava se ___ no seu sangue e disse: Mesmo que estejas no teu sangue, vive! Sim, ainda que estejas no teu sangue, vive!",
       "options": [
         {
           "id": "a",
-          "text": "vive"
+          "text": "banhando"
         },
         {
           "id": "b",
-          "text": "morre"
+          "text": "escondendo"
         },
         {
           "id": "c",
-          "text": "foge"
+          "text": "debatendo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mesmo que estejas no teu sangue, vive",
-      "feedbackCorrect": "A ordem é vive.",
+      "feedbackCorrect": "Ela estava se debatendo no sangue.",
       "feedbackWrong": {
-        "b": "Não é morre.",
-        "c": "Não é foge."
+        "a": "Não é \"banhando\". O versículo diz \"debatendo\": Mesmo que estejas no teu sangue, vive.",
+        "b": "Não é \"escondendo\". O versículo diz \"debatendo\": Mesmo que estejas no teu sangue, vive."
       },
-      "hint": "Veja o imperativo.",
+      "hint": "Note o gesto dela no próprio sangue.",
       "learningObjective": "Lembrar a ordem.",
       "evidence": [
         "Ezequiel 16:6"
@@ -628,24 +628,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Aliança de noivado"
+          "text": "Pai amorreu"
         },
         {
           "id": "b",
-          "text": "Umbigo não cortado"
+          "text": "Aliança de noivado"
         },
         {
           "id": "c",
-          "text": "Pai amorreu"
+          "text": "Umbigo não cortado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estabeleci uma aliança com você",
       "feedbackCorrect": "Nos dois, Deus faz aliança com o povo.",
       "feedbackWrong": {
-        "b": "É o abandono inicial.",
-        "c": "É a origem."
+        "a": "É a origem.",
+        "c": "É o abandono inicial."
       },
       "hint": "Compare a aliança.",
       "learningObjective": "Relacionar a Oséias.",
@@ -682,7 +682,7 @@
       "feedbackWrong": {
         "true": "O texto fecha com a posse."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a quem ela passa a pertencer no desfecho.",
       "learningObjective": "Interpretar a posse.",
       "evidence": [
         "Ezequiel 16:8"
@@ -703,24 +703,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ser minha"
+          "text": "juramento"
         },
         {
           "id": "b",
-          "text": "tempo do amor"
+          "text": "ser minha"
         },
         {
           "id": "c",
-          "text": "juramento"
+          "text": "tempo do amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e você passou a ser minha",
       "feedbackCorrect": "A frase fecha a posse.",
       "feedbackWrong": {
-        "b": "É o momento.",
-        "c": "É o ato, não a posse."
+        "a": "É o ato, não a posse.",
+        "c": "É o momento."
       },
       "hint": "Procure o fim.",
       "learningObjective": "Tocar o fechamento.",
@@ -743,28 +743,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonada, Jerusalém vive e entra em aliança por graça"
+          "text": "O Senhor só observa sem agir"
         },
         {
           "id": "b",
-          "text": "Ela sempre foi cuidada desde o nascimento"
+          "text": "Abandonada, vive e entra em aliança"
         },
         {
           "id": "c",
-          "text": "O Senhor só observa sem agir"
+          "text": "Ela sempre foi cuidada desde o nascimento"
         },
         {
           "id": "d",
           "text": "Não há aliança neste trecho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estabeleci uma aliança com você",
       "feedbackCorrect": "Abandono → vive → manto e aliança.",
       "feedbackWrong": {
-        "b": "Ninguém se compadeceu.",
-        "c": "Ele fala, cobre e faz aliança.",
+        "a": "Ele fala, cobre e faz aliança.",
+        "c": "Ninguém se compadeceu.",
         "d": "Há aliança explícita."
       },
       "hint": "Una abandono e graça.",
@@ -835,23 +835,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nudez"
+          "text": "origem"
         },
         {
           "id": "b",
-          "text": "origem"
+          "text": "nudez"
         },
         {
           "id": "c",
           "text": "faixa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cobri sua nudez",
       "feedbackCorrect": "A palavra é nudez.",
       "feedbackWrong": {
-        "b": "Não é origem.",
+        "a": "Não é origem.",
         "c": "Não é faixa."
       },
       "hint": "Veja o que foi coberto.",

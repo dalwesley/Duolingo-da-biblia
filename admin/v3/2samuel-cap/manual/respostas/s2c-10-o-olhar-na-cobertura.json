@@ -1,0 +1,714 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 11:2–7",
+    "passages": [
+      {
+        "ref": "2 Samuel 11:2–7"
+      },
+      {
+        "ref": "2 Samuel 11:8–13"
+      }
+    ],
+    "context": "Joabe está na guerra contra Amom, e Davi ficou em Jerusalém. O relato começa no terraço do palácio e segue até o rei chamar Urias de volta.",
+    "keyword": "Olhar",
+    "keywordGloss": "Do terraço, Davi vê a mulher, e esse ver abre o que ele faz com ela e com o marido.",
+    "focusQuestion": "O que você faz no instante em que um desejo pede o próximo passo?",
+    "reflectionPrompts": [
+      "O terraço à tarde",
+      "O nome do marido",
+      "Urias não desce"
+    ],
+    "facts": [
+      {
+        "text": "Ao cair da tarde, Davi se levantou e passeou pelo terraço do palácio.",
+        "evidenceRef": "2 Samuel 11:2",
+        "evidenceSpan": "Davi se levantou da cama e começou a passear pelo terraço"
+      },
+      {
+        "text": "Do terraço ele viu uma mulher que estava se banhando.",
+        "evidenceRef": "2 Samuel 11:2",
+        "evidenceSpan": "viu, do terraço, uma mulher que estava se banhando"
+      },
+      {
+        "text": "Os mensageiros disseram que ela era mulher de Urias, o heteu.",
+        "evidenceRef": "2 Samuel 11:3",
+        "evidenceSpan": "mulher de Urias, o heteu"
+      },
+      {
+        "text": "Davi mandou buscá-la e se deitou com ela.",
+        "evidenceRef": "2 Samuel 11:4",
+        "evidenceSpan": "ele se deitou com ela"
+      },
+      {
+        "text": "A mulher enviou um recado dizendo que estava grávida.",
+        "evidenceRef": "2 Samuel 11:5",
+        "evidenceSpan": "Estou grávida"
+      },
+      {
+        "text": "Urias não desceu para sua casa, nem depois de beber diante do rei.",
+        "evidenceRef": "2 Samuel 11:13",
+        "evidenceSpan": "porém não desceu para sua casa"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "formosa",
+        "gloss": "Assim o texto descreve a mulher que Davi viu se banhando no terraço."
+      },
+      {
+        "term": "grávida",
+        "gloss": "O recado que ela manda e que muda o que o rei faz em seguida."
+      },
+      {
+        "term": "embebedou",
+        "gloss": "O que Davi faz com Urias à mesa, tentando que ele desça para casa."
+      }
+    ],
+    "structure": [
+      {
+        "label": "Davi vê a mulher e manda identificá-la",
+        "evidenceRef": "2 Samuel 11:2–3"
+      },
+      {
+        "label": "Ele a busca e ela anuncia a gravidez",
+        "evidenceRef": "2 Samuel 11:4–5"
+      },
+      {
+        "label": "O rei chama Urias e o manda para casa",
+        "evidenceRef": "2 Samuel 11:6–8"
+      },
+      {
+        "label": "Urias recusa, também depois de beber",
+        "evidenceRef": "2 Samuel 11:9–13"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "sequência",
+        "text": "Depois de saber quem ela é, Davi manda mensageiros buscá-la.",
+        "marker": "Então",
+        "evidenceRef": "2 Samuel 11:4"
+      },
+      {
+        "kind": "contraste",
+        "text": "Davi manda Urias descer para casa, mas ele se deita à porta do rei.",
+        "marker": "porém",
+        "evidenceRef": "2 Samuel 11:9"
+      },
+      {
+        "kind": "resultado",
+        "text": "Davi o faz beber, e ainda assim Urias não desce para a própria casa.",
+        "marker": "porém",
+        "evidenceRef": "2 Samuel 11:13"
+      }
+    ],
+    "crossRefs": [
+      {
+        "ref": "Mateus 5:28",
+        "bridge": "Desejo que já adultera"
+      },
+      {
+        "ref": "Provérbios 28:13",
+        "bridge": "Encobrir o pecado"
+      },
+      {
+        "ref": "Tiago 1:15",
+        "bridge": "Cobiça gera pecado"
+      }
+    ],
+    "misreadings": [
+      {
+        "text": "Davi só soube que ela era casada depois de se deitar com ela.",
+        "why": "Os mensageiros dizem que ela é mulher de Urias antes de ele mandar buscá-la."
+      },
+      {
+        "text": "Urias ficou longe de casa porque já desconfiava do rei.",
+        "why": "Ele explica que a arca e o exército estão no campo, e por isso não entra em casa."
+      },
+      {
+        "text": "O banquete foi só um gesto de hospitalidade pela volta da guerra.",
+        "why": "O convite vem depois do recado da gravidez, e Urias continua sem descer para casa."
+      }
+    ],
+    "centralInsight": "O desejo abre a porta ao adultério e à mentira: Davi tenta esconder o pecado.",
+    "anchorQuestion": "O que Urias fez quando Davi mandou que ele fosse para casa?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "Davi mandou buscar a mulher depois de saber que ela era casada.",
+      "verseRef": "2 Samuel 11:3–4",
+      "correctOptionId": "true",
+      "evidenceSpan": "mulher de Urias, o heteu",
+      "feedbackCorrect": "Os mensageiros dizem que ela é mulher de Urias, e só então ele manda buscá-la.",
+      "feedbackWrong": {
+        "false": "O nome do marido vem antes: ela é mulher de Urias, e depois ele a manda buscar."
+      },
+      "hint": "Olhe a ordem entre a resposta dos mensageiros e o envio seguinte.",
+      "learningObjective": "Observar que Davi já sabia que Bate-Seba era casada antes de mandar buscá-la.",
+      "evidence": [
+        "2 Samuel 11:3–4"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 11:3, toque o marido da mulher que os mensageiros identificam.",
+      "verseRef": "2 Samuel 11:3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bate-Seba"
+        },
+        {
+          "id": "b",
+          "text": "Eliã"
+        },
+        {
+          "id": "c",
+          "text": "Urias"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "mulher de Urias, o heteu",
+      "feedbackCorrect": "Ela é apresentada como mulher de Urias; Eliã é o pai, Bate-Seba é ela.",
+      "feedbackWrong": {
+        "a": "Bate-Seba é a mulher identificada, não o marido.",
+        "b": "Eliã é o pai: o texto a chama de filha dele, não de esposa."
+      },
+      "hint": "Note o vínculo de esposa, não o de filha.",
+      "learningObjective": "Identificar Urias como o marido nomeado pelos mensageiros.",
+      "evidence": [
+        "2 Samuel 11:3"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "O que Davi fez ao cair da tarde, em 2 Samuel 11:2?",
+      "verseRef": "2 Samuel 11:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Levantou-se e andou no terraço"
+        },
+        {
+          "id": "b",
+          "text": "Desceu para casa e lavou os pés"
+        },
+        {
+          "id": "c",
+          "text": "Deitou-se à porta com os servos"
+        },
+        {
+          "id": "d",
+          "text": "Comeu e bebeu até se embriagar"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "Davi se levantou da cama e começou a passear pelo terraço",
+      "feedbackCorrect": "Ao cair da tarde, Davi se levanta da cama e passeia pelo terraço do palácio.",
+      "feedbackWrong": {
+        "b": "Descer e lavar os pés é a ordem que ele dá a Urias, não o que ele faz aqui.",
+        "c": "Quem se deita à porta com os servos é Urias, mais adiante.",
+        "d": "Comer, beber e a bebida forte vêm na noite em que Urias está com o rei."
+      },
+      "hint": "Olhe o que o rei faz ao deixar a cama.",
+      "learningObjective": "Observar o que Davi faz no terraço ao cair da tarde.",
+      "evidence": [
+        "2 Samuel 11:2"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte 2 Samuel 11:2 na ordem do texto.",
+      "verseRef": "2 Samuel 11:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "ao cair da tarde"
+        },
+        {
+          "id": "b",
+          "text": "Davi se levantou da cama"
+        },
+        {
+          "id": "c",
+          "text": "viu, do terraço, uma mulher"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "ao cair da tarde, Davi se levantou da cama",
+      "feedbackCorrect": "Primeiro a hora, depois ele se levanta, e então vê a mulher do terraço.",
+      "feedbackWrong": {
+        "default": "A hora abre o versículo; ver a mulher vem depois de ele se levantar."
+      },
+      "hint": "A tarde tira Davi da cama; no terraço aparece a mulher.",
+      "learningObjective": "Reconhecer a sequência do entardecer no terraço.",
+      "evidence": [
+        "2 Samuel 11:2"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 11:2, como o texto descreve a mulher no fim da frase?",
+      "verseRef": "2 Samuel 11:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "conhecida"
+        },
+        {
+          "id": "b",
+          "text": "temida"
+        },
+        {
+          "id": "c",
+          "text": "formosa"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "ela era extremamente formosa",
+      "feedbackCorrect": "O versículo fecha dizendo que ela era extremamente formosa.",
+      "feedbackWrong": {
+        "a": "O texto não diz que ela era conhecida; descreve a aparência.",
+        "b": "Nada no versículo a apresenta como temida."
+      },
+      "hint": "Olhe o adjetivo que fecha a frase sobre ela.",
+      "learningObjective": "Lembrar como o texto descreve a mulher vista do terraço.",
+      "evidence": [
+        "2 Samuel 11:2"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "Diante disso, o que 2 Samuel 11:4 mostra?",
+      "verseRef": "2 Samuel 11:4",
+      "passageA": {
+        "ref": "2 Samuel 11:4"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Os mensageiros acabam de dizer ao rei que a mulher tem marido."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O rei a manda de volta para casa"
+        },
+        {
+          "id": "b",
+          "text": "O rei a busca e se deita com ela"
+        },
+        {
+          "id": "c",
+          "text": "O rei chama o marido do campo"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "ele se deitou com ela",
+      "feedbackCorrect": "Sabendo quem ela é, ele manda buscá-la e se deita com ela.",
+      "feedbackWrong": {
+        "a": "Quem volta para casa, depois, é ela; antes disso ele se deita com ela.",
+        "c": "O marido só é chamado depois do recado da gravidez, não neste versículo."
+      },
+      "hint": "Olhe o que o rei faz ao mandar que a tragam.",
+      "learningObjective": "Ligar o que Davi já sabia ao que ele faz em seguida.",
+      "evidence": [
+        "2 Samuel 11:4"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "Urias desceu para a própria casa assim que o rei mandou lavar os pés.",
+      "verseRef": "2 Samuel 11:8–9",
+      "correctOptionId": "false",
+      "evidenceSpan": "não desceu para sua casa",
+      "feedbackCorrect": "A ordem é descer e lavar os pés; o porém mostra que ele não desceu.",
+      "feedbackWrong": {
+        "true": "Ele recebe a ordem e um presente, mas se deita à porta e não desce."
+      },
+      "hint": "Repare na palavra que separa a ordem do que Urias faz.",
+      "learningObjective": "Compreender o contraste entre a ordem de Davi e a recusa de Urias.",
+      "evidence": [
+        "2 Samuel 11:8–9"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 11:9, toque o termo que contrapõe Urias à ordem de descer.",
+      "verseRef": "2 Samuel 11:9",
+      "options": [
+        {
+          "id": "a",
+          "text": "deitou"
+        },
+        {
+          "id": "b",
+          "text": "porém"
+        },
+        {
+          "id": "c",
+          "text": "porta"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "Urias, porém, se deitou",
+      "feedbackCorrect": "Porém marca a virada: a ordem era descer, e ele fica à porta.",
+      "feedbackWrong": {
+        "a": "Deitou conta o que ele fez; a oposição à ordem está na palavra anterior.",
+        "c": "Porta é o lugar onde ele ficou, não o termo que marca o contraste."
+      },
+      "hint": "Repare no termo que vira a cena depois da ordem de descer.",
+      "learningObjective": "Reconhecer o marcador do contraste entre a ordem e a atitude de Urias.",
+      "evidence": [
+        "2 Samuel 11:9"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "Como o recado da mulher se liga ao chamado de Urias?",
+      "verseRef": "2 Samuel 11:5–6",
+      "options": [
+        {
+          "id": "a",
+          "text": "O aviso faz o rei chamar o marido"
+        },
+        {
+          "id": "b",
+          "text": "O aviso faz o rei premiar o soldado"
+        },
+        {
+          "id": "c",
+          "text": "A volta dela encerra o caso do rei"
+        },
+        {
+          "id": "d",
+          "text": "A purificação faz o rei desistir"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "Estou grávida",
+      "feedbackCorrect": "Logo depois do recado de gravidez, Davi manda chamar Urias.",
+      "feedbackWrong": {
+        "b": "O presente ao soldado vem mais tarde; aqui o recado dispara o chamado.",
+        "c": "Ela volta para casa em 11:4; o chamado do marido vem depois do recado.",
+        "d": "A purificação já ocorreu; o rei não desiste, ele chama Urias."
+      },
+      "hint": "Note o que o rei faz na frase que começa logo após o recado.",
+      "learningObjective": "Relacionar o recado da gravidez com o chamado de Urias.",
+      "evidence": [
+        "2 Samuel 11:5–6"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como avança a noite em 2 Samuel 11:12–13?",
+      "verseRef": "2 Samuel 11:12–13",
+      "options": [
+        {
+          "id": "a",
+          "text": "O rei pede mais um dia na cidade"
+        },
+        {
+          "id": "b",
+          "text": "Ele o leva à mesa até perder o juízo"
+        },
+        {
+          "id": "c",
+          "text": "O soldado dorme longe da própria casa"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "porém não desceu para sua casa",
+      "feedbackCorrect": "Davi segura Urias mais um dia, o embriaga, e ele ainda dorme com os servos.",
+      "feedbackWrong": {
+        "default": "A espera vem antes da mesa; dormir longe de casa é o desfecho."
+      },
+      "hint": "O dia a mais acaba na mesa; Urias dorme fora de casa.",
+      "learningObjective": "Compreender a sequência da tentativa de Davi e o resultado dela.",
+      "evidence": [
+        "2 Samuel 11:12–13"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 11:13, o que Davi fez com o convidado à mesa?",
+      "verseRef": "2 Samuel 11:13",
+      "options": [
+        {
+          "id": "a",
+          "text": "honrou"
+        },
+        {
+          "id": "b",
+          "text": "embebedou"
+        },
+        {
+          "id": "c",
+          "text": "despediu"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "e o embebedou",
+      "feedbackCorrect": "Depois de comer e beber diante dele, Davi o embebedou.",
+      "feedbackWrong": {
+        "a": "O texto não fala em honra; fala no que a bebida fez com Urias.",
+        "c": "Ele não o despede para casa; Urias sai e dorme com os servos."
+      },
+      "hint": "Repare no verbo do rei depois que os dois comem.",
+      "learningObjective": "Compreender o que Davi faz com Urias naquela refeição.",
+      "evidence": [
+        "2 Samuel 11:13"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 11:13 a Provérbios 28:13?",
+      "verseRef": "2 Samuel 11:13",
+      "passageA": {
+        "ref": "2 Samuel 11:13"
+      },
+      "passageB": {
+        "ref": "Provérbios 28:13"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A mesa confirma a amizade"
+        },
+        {
+          "id": "b",
+          "text": "Encobrir o mal não prospera"
+        },
+        {
+          "id": "c",
+          "text": "O soldado volta para casa"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "e o embebedou",
+      "feedbackCorrect": "Davi tenta encobrir o caso, e o provérbio diz que encobrir não prospera.",
+      "feedbackWrong": {
+        "a": "A mesa não sela amizade; é o meio de levar Urias para casa.",
+        "c": "O versículo fecha dizendo que ele não desceu para sua casa."
+      },
+      "hint": "Compare o desfecho da noite com o provérbio.",
+      "learningObjective": "Relacionar a tentativa de encobrir o caso ao que o provérbio diz.",
+      "evidence": [
+        "2 Samuel 11:13",
+        "Provérbios 28:13"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "Urias evitou a própria casa porque já conhecia o plano do rei.",
+      "verseRef": "2 Samuel 11:11",
+      "correctOptionId": "false",
+      "evidenceSpan": "A arca, Israel e Judá ficam em tendas",
+      "feedbackCorrect": "Ele recusa por causa da arca e do exército no campo, não por desconfiar do rei.",
+      "feedbackWrong": {
+        "true": "O texto não fala em desconfiança; Urias cita a arca, Israel, Judá e Joabe."
+      },
+      "hint": "Repare na arca em tendas e no acampamento.",
+      "learningObjective": "Rejeitar a leitura de que Urias já conhecia o plano de Davi.",
+      "evidence": [
+        "2 Samuel 11:11"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 11:11, toque quem está acampado ao ar livre com os servos.",
+      "verseRef": "2 Samuel 11:11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Israel"
+        },
+        {
+          "id": "b",
+          "text": "Judá"
+        },
+        {
+          "id": "c",
+          "text": "Joabe"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "Joabe, meu senhor, e os servos de meu senhor estão acampados",
+      "feedbackCorrect": "Israel e Judá ficam em tendas; Joabe e os servos estão acampados ao ar livre.",
+      "feedbackWrong": {
+        "a": "Israel fica em tendas, não ao ar livre com os servos.",
+        "b": "Judá também fica em tendas; o acampamento ao ar livre é de Joabe e dos servos."
+      },
+      "hint": "Note quem ele chama de senhor fora das tendas.",
+      "learningObjective": "Sustentar com o texto a razão que Urias dá para não entrar em casa.",
+      "evidence": [
+        "2 Samuel 11:11"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "O que o convite de Davi em 2 Samuel 11:13 revela?",
+      "verseRef": "2 Samuel 11:13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tentativa de mandá-lo para casa"
+        },
+        {
+          "id": "b",
+          "text": "Festa pela volta do soldado fiel"
+        },
+        {
+          "id": "c",
+          "text": "Desistência do rei quanto ao caso"
+        },
+        {
+          "id": "d",
+          "text": "Castigo público diante dos servos"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "porém não desceu para sua casa",
+      "feedbackCorrect": "A bebida serve ao plano de fazê-lo descer, e o porém mostra que falha.",
+      "feedbackWrong": {
+        "b": "Não é festa de boas-vindas: o alvo continua sendo a casa de Urias.",
+        "c": "O rei não desiste; insiste com a mesa, e Urias ainda não desce.",
+        "d": "Os servos são a companhia da noite, não um tribunal contra Urias."
+      },
+      "hint": "Pense no que ainda falta no fim do versículo.",
+      "learningObjective": "Interpretar a mesa de Davi como tentativa de encobrir, não como festa.",
+      "evidence": [
+        "2 Samuel 11:13"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Que lógica 2 Samuel 11:3–4 mostra na atitude do rei?",
+      "verseRef": "2 Samuel 11:3–4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os mensageiros dizem de quem ela é esposa"
+        },
+        {
+          "id": "b",
+          "text": "O rei manda que a tragam assim"
+        },
+        {
+          "id": "c",
+          "text": "Ele se deita com a mulher de outro"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "ele se deitou com ela",
+      "feedbackCorrect": "Ele ouve de quem ela é esposa, manda buscá-la e se deita com ela.",
+      "feedbackWrong": {
+        "default": "O nome do marido vem antes do envio, e o deitar vem por último."
+      },
+      "hint": "Siga a notícia recebida e o ato que ela provoca.",
+      "learningObjective": "Ver que Davi age depois de já saber que ela é casada.",
+      "evidence": [
+        "2 Samuel 11:3–4"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 11:5, o que a mulher diz que está, no recado a Davi?",
+      "verseRef": "2 Samuel 11:5",
+      "options": [
+        {
+          "id": "a",
+          "text": "grávida"
+        },
+        {
+          "id": "b",
+          "text": "doente"
+        },
+        {
+          "id": "c",
+          "text": "sozinha"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "Estou grávida",
+      "feedbackCorrect": "O recado é curto e direto: ela está grávida.",
+      "feedbackWrong": {
+        "b": "O recado não fala de doença; anuncia a gravidez.",
+        "c": "Ela não diz que está sozinha; diz o que concebeu."
+      },
+      "hint": "Leia o recado curto que ela manda ao rei.",
+      "learningObjective": "Lembrar o recado que muda o curso do relato.",
+      "evidence": [
+        "2 Samuel 11:5"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 11:2 a Mateus 5:28?",
+      "verseRef": "2 Samuel 11:2",
+      "passageA": {
+        "ref": "2 Samuel 11:2"
+      },
+      "passageB": {
+        "ref": "Mateus 5:28"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Desejo que já adultera"
+        },
+        {
+          "id": "b",
+          "text": "Banho no fim da tarde"
+        },
+        {
+          "id": "c",
+          "text": "Guerra longe da cidade"
+        }
+      ],
+      "correctOptionId": "a",
+      "evidenceSpan": "viu, do terraço, uma mulher",
+      "feedbackCorrect": "Jesus liga o olhar com intenção impura ao adultério no coração.",
+      "feedbackWrong": {
+        "b": "O banho é o cenário; o ensino de Jesus fala do olhar que deseja.",
+        "c": "A guerra explica onde Joabe está, não o que os dois textos ligam."
+      },
+      "hint": "Compare o que começa no terraço com o ensino de Jesus.",
+      "learningObjective": "Ligar o olhar de Davi ao que Jesus diz sobre o desejo.",
+      "evidence": [
+        "2 Samuel 11:2",
+        "Mateus 5:28"
+      ]
+    }
+  ]
+}

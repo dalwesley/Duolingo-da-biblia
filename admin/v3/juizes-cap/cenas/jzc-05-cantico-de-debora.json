@@ -197,26 +197,26 @@
       "options": [
         {
           "id": "a",
-          "text": "mãe em Israel"
+          "text": "aldeias"
         },
         {
           "id": "b",
-          "text": "aldeias"
+          "text": "mãe em Israel"
         },
         {
           "id": "c",
           "text": "Débora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "me levantei como mãe em Israel",
       "feedbackCorrect": "Mãe em Israel.",
       "feedbackWrong": {
-        "b": "Aldeias ficaram desertas.",
+        "a": "Aldeias ficaram desertas.",
         "c": "Débora é quem fala."
       },
-      "hint": "Veja a comparação.",
+      "hint": "Note como Débora se apresenta ao se erguer nas aldeias.",
       "learningObjective": "Identificar o papel.",
       "evidence": [
         "Juízes 5:7"
@@ -237,29 +237,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Débora e Baraque"
-        },
-        {
-          "id": "b",
-          "text": "Só Sísera"
-        },
-        {
-          "id": "c",
           "text": "Só Jael"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Os dois"
+        },
+        {
+          "id": "c",
           "text": "Só Jabim"
+        },
+        {
+          "id": "d",
+          "text": "Só Sísera"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Débora e Baraque, filho de Abinoam, cantaram",
       "feedbackCorrect": "Débora e Baraque.",
       "feedbackWrong": {
-        "b": "Não é Sísera.",
-        "c": "Não é só Jael.",
-        "d": "Não é Jabim."
+        "a": "Não é só Jael.",
+        "c": "Não é Jabim.",
+        "d": "Não é Sísera."
       },
       "hint": "Leia os sujeitos.",
       "learningObjective": "Reconhecer os cantores.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pelos líderes."
       },
-      "hint": "O que fecha o verso?",
+      "hint": "Olhe quem abre caminho na frente; o canto de bênção responde à oferta.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 5:2"
@@ -327,7 +327,7 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "medo"
         },
         {
           "id": "b",
@@ -335,18 +335,18 @@
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os atos de justiça do SENHOR",
       "feedbackCorrect": "Justiça.",
       "feedbackWrong": {
-        "b": "Não é guerra.",
-        "c": "Não é medo."
+        "a": "Não é medo.",
+        "b": "Não é guerra."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o que se anuncia junto à água sobre os atos do SENHOR.",
       "learningObjective": "Lembrar justiça.",
       "evidence": [
         "Juízes 5:11"
@@ -394,7 +394,7 @@
         "b": "Há louvor.",
         "c": "Sísera caiu."
       },
-      "hint": "O que tremia?",
+      "hint": "Note o que se abala na chegada divina, e o monte que também se move.",
       "learningObjective": "Ligar teofania e cântico.",
       "evidence": [
         "Juízes 5:5"
@@ -454,11 +454,11 @@
         },
         {
           "id": "b",
-          "text": "líderes"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "líderes"
         }
       ],
       "correctOptionId": "a",
@@ -466,10 +466,10 @@
       "evidenceSpan": "Por isso, os líderes tomaram a dianteira",
       "feedbackCorrect": "Por isso.",
       "feedbackWrong": {
-        "b": "Líderes agem.",
-        "c": "Povo se oferece."
+        "b": "Povo se oferece.",
+        "c": "Líderes agem."
       },
-      "hint": "Olhe o início.",
+      "hint": "Note o elo entre a oferta do povo e o canto.",
       "learningObjective": "Tocar a causa.",
       "evidence": [
         "Juízes 5:2"
@@ -490,11 +490,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deuses novos; então guerra às portas"
+          "text": "Fidelidade; então paz total"
         },
         {
           "id": "b",
-          "text": "Fidelidade; então paz total"
+          "text": "Deuses novos; então guerra"
         },
         {
           "id": "c",
@@ -505,12 +505,12 @@
           "text": "Louvor; então Sísera reina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Escolhiam deuses novos; então, a guerra estava às portas",
       "feedbackCorrect": "Deuses e guerra.",
       "feedbackWrong": {
-        "b": "Há guerra.",
+        "a": "Há guerra.",
         "c": "Há falta de armas.",
         "d": "Sísera cai."
       },
@@ -585,11 +585,11 @@
         },
         {
           "id": "b",
-          "text": "à força"
+          "text": "em silêncio"
         },
         {
           "id": "c",
-          "text": "em silêncio"
+          "text": "à força"
         }
       ],
       "correctOptionId": "a",
@@ -597,8 +597,8 @@
       "evidenceSpan": "que se ofereceram voluntariamente entre o povo",
       "feedbackCorrect": "Voluntariamente.",
       "feedbackWrong": {
-        "b": "Não é à força.",
-        "c": "Não é em silêncio."
+        "b": "Não é em silêncio.",
+        "c": "Não é à força."
       },
       "hint": "Veja o advérbio.",
       "learningObjective": "Lembrar voluntariamente.",
@@ -629,7 +629,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cântico após o livramento"
+          "text": "Lamento sem causa"
         },
         {
           "id": "b",
@@ -637,16 +637,16 @@
         },
         {
           "id": "c",
-          "text": "Lamento sem causa"
+          "text": "Cântico após o livramento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Débora e Baraque, filho de Abinoam, cantaram",
       "feedbackCorrect": "Cântico de vitória.",
       "feedbackWrong": {
-        "b": "Há canto.",
-        "c": "Há causa."
+        "a": "Há causa.",
+        "b": "Há canto."
       },
       "hint": "Compare o cântico.",
       "learningObjective": "Ligar ao Êxodo.",
@@ -709,11 +709,11 @@
         },
         {
           "id": "b",
-          "text": "estalos"
+          "text": "jumentas"
         },
         {
           "id": "c",
-          "text": "jumentas"
+          "text": "estalos"
         }
       ],
       "correctOptionId": "a",
@@ -721,8 +721,8 @@
       "evidenceSpan": "ali se proclamam os atos de justiça do SENHOR",
       "feedbackCorrect": "Atos de justiça.",
       "feedbackWrong": {
-        "b": "Estalos situam o lugar.",
-        "c": "Jumentas são outro verso."
+        "b": "Jumentas são outro verso.",
+        "c": "Estalos situam o lugar."
       },
       "hint": "Veja o que se proclama.",
       "learningObjective": "Tocar as justiças.",
@@ -745,19 +745,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando o povo se oferece, bendizei ao Senhor"
+          "text": "Oferta do povo e louvor"
         },
         {
           "id": "b",
-          "text": "Oferta dispensa o louvor"
-        },
-        {
-          "id": "c",
           "text": "Só reis devem cantar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Sem líderes não há pecado"
+        },
+        {
+          "id": "d",
+          "text": "Oferta dispensa o louvor"
         }
       ],
       "correctOptionId": "a",
@@ -765,9 +765,9 @@
       "evidenceSpan": "o povo se ofereceu de bom grado. Bendizei ao Senhor",
       "feedbackCorrect": "Oferta e bendizei.",
       "feedbackWrong": {
-        "b": "Há louvor.",
-        "c": "Há povo.",
-        "d": "Há líderes."
+        "b": "Há povo.",
+        "c": "Há líderes.",
+        "d": "Há louvor."
       },
       "hint": "Una oferta e bendizei.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pela oferta."
       },
-      "hint": "O que se proclama?",
+      "hint": "Pense no povo que se entrega e faz a mãe levantar; o anúncio nas aldeias nasce disso.",
       "learningObjective": "Encadear o louvor",
       "evidence": [
         "Juízes 5:2",
@@ -827,35 +827,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Juízes 5:5, complete: Os montes tremiam diante do ___.",
-      "prompt": "Em Juízes 5:5, complete: Os montes tremiam diante do ___.",
-      "cue": "Em Juízes 5:5, complete: Os montes tremiam diante do ___.",
+      "question": "Em Juízes 5:5, complete: e até o ___ se movia diante do Senhor.",
+      "prompt": "Em Juízes 5:5, complete: e até o ___ se movia diante do Senhor.",
+      "cue": "Em Juízes 5:5, complete: e até o ___ se movia diante do Senhor.",
       "verseRef": "Juízes 5:5",
       "passageText": "Os montes tremiam diante do Senhor, e até o Sinai se movia diante do Senhor, Deus de Israel.",
-      "template": "Os montes tremiam diante do ___, e até o Sinai se movia diante do Senhor, Deus de Israel.",
+      "template": "Os montes tremiam diante do Senhor, e até o ___ se movia diante do Senhor, Deus de Israel.",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Tabor"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "Sinai"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "Carmelo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Os montes tremiam diante do Senhor",
-      "feedbackCorrect": "Senhor.",
+      "feedbackCorrect": "Sinai.",
       "feedbackWrong": {
-        "b": "Não é o rei.",
-        "c": "Não é o povo."
+        "a": "O cântico lembra o monte da lei, não o Tabor.",
+        "c": "O cântico lembra o monte da lei, não o Carmelo."
       },
-      "hint": "Veja perante quem.",
+      "hint": "Note o monte que também se move quando os outros tremem.",
       "learningObjective": "Lembrar o Senhor.",
       "evidence": [
         "Juízes 5:5"
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oferecer-se a Deus"
+          "text": "Servir a Baal"
         },
         {
           "id": "b",
-          "text": "Calar o louvor"
+          "text": "Oferecer-se a Deus"
         },
         {
           "id": "c",
-          "text": "Servir a Baal"
+          "text": "Calar o louvor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o povo se ofereceu de bom grado",
       "feedbackCorrect": "Oferta.",
       "feedbackWrong": {
-        "b": "Há louvor.",
-        "c": "Não é Baal."
+        "a": "Não é Baal.",
+        "c": "Há louvor."
       },
       "hint": "Compare a oferta.",
       "learningObjective": "Ligar a Romanos.",

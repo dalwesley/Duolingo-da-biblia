@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 12:14: não busco os bens, mas a vocês mesmos."
       },
-      "hint": "Compare \"bens\" e \"vocês mesmos\".",
+      "hint": "A imagem é de pais que guardam tesouros para os filhos.",
       "learningObjective": "Observar o alvo da busca de Paulo.",
       "evidence": [
         "2 Coríntios 12:14"
@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "almas"
-        },
-        {
-          "id": "b",
           "text": "amado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vontade"
+        },
+        {
+          "id": "c",
+          "text": "almas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em prol de vossas almas",
       "feedbackCorrect": "Ele se gasta em prol das almas deles.",
       "feedbackWrong": {
-        "b": "\"Amado\" fala da resposta afetiva, não do alvo do gasto.",
-        "c": "\"Vontade\" não é o alvo do gasto no versículo."
+        "a": "\"Amado\" fala da resposta afetiva, não do alvo do gasto.",
+        "b": "\"Vontade\" não é o alvo do gasto no versículo."
       },
       "hint": "Veja o complemento de \"em prol de\".",
       "learningObjective": "Identificar o alvo do gasto de Paulo.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os pais para os filhos"
+          "text": "Os filhos para os pais"
         },
         {
           "id": "b",
@@ -253,23 +253,23 @@
         },
         {
           "id": "c",
-          "text": "Ninguém para ninguém"
+          "text": "Os pais para os filhos"
         },
         {
           "id": "d",
-          "text": "Os filhos para os pais"
+          "text": "Ninguém para ninguém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os pais para os filhos",
       "feedbackCorrect": "Os filhos não juntam para os pais; os pais juntam para os filhos.",
       "feedbackWrong": {
+        "a": "O texto inverte: os pais juntam para os filhos.",
         "b": "A imagem é familiar: pais e filhos.",
-        "c": "Há direção clara: pais para filhos.",
-        "d": "O texto inverte: os pais juntam para os filhos."
+        "d": "Há direção clara: pais para filhos."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o sentido do tesouro entre pais e filhos.",
       "learningObjective": "Observar a imagem dos pais.",
       "evidence": [
         "2 Coríntios 12:14"
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Alegria com o pecado contínuo"
+          "text": "Temor do pecado sem arrependimento"
         },
         {
           "id": "c",
-          "text": "Temor do pecado sem arrependimento"
+          "text": "Alegria com o pecado contínuo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não se arrependeram da impureza",
       "feedbackCorrect": "Ele teme chorar por quem pecou e não se arrependeu.",
       "feedbackWrong": {
         "a": "O versículo mostra cuidado pastoral intenso.",
-        "b": "O tom é de temor e choro, não de alegria."
+        "c": "O tom é de temor e choro, não de alegria."
       },
       "hint": "Veja o que falta em quem pecou.",
       "learningObjective": "Ligar a visita ao temor do pecado.",
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "bens"
         },
         {
           "id": "c",
-          "text": "bens"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não busco os bens de vocês, mas a vocês mesmos",
       "feedbackCorrect": "\"Mas\" marca o contraste: bens versus pessoas.",
       "feedbackWrong": {
         "a": "\"Terceira\" fala da visita, não do contraste.",
-        "c": "\"Bens\" é um lado do contraste; o marcador é \"mas\"."
+        "b": "\"Bens\" é um lado do contraste; o marcador é \"mas\"."
       },
       "hint": "Procure a conjunção entre bens e pessoas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -502,11 +502,11 @@
         },
         {
           "id": "b",
-          "text": "A fala serve só para se justificar diante deles"
+          "text": "A edificação exclui qualquer gasto pessoal"
         },
         {
           "id": "c",
-          "text": "A edificação exclui qualquer gasto pessoal"
+          "text": "A fala serve só para se justificar diante deles"
         },
         {
           "id": "d",
@@ -518,8 +518,8 @@
       "evidenceSpan": "tudo isso, amados, é para a edificação de vocês",
       "feedbackCorrect": "Buscar pessoas e falar para edificação andam juntos.",
       "feedbackWrong": {
-        "b": "Ele pergunta se ainda pensam que se justifica diante deles.",
-        "c": "12:15 mostra o gasto pelas almas.",
+        "b": "12:15 mostra o gasto pelas almas.",
+        "c": "Ele pergunta se ainda pensam que se justifica diante deles.",
         "d": "12:14 nega buscar os bens."
       },
       "hint": "Ligue edificação e almas.",
@@ -590,26 +590,26 @@
       "options": [
         {
           "id": "a",
-          "text": "exploração"
+          "text": "humilhação"
         },
         {
           "id": "b",
-          "text": "edificação"
+          "text": "exploração"
         },
         {
           "id": "c",
-          "text": "humilhação"
+          "text": "edificação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a edificação de vocês",
       "feedbackCorrect": "O fim declarado é a edificação.",
       "feedbackWrong": {
-        "a": "O texto fala de edificação, não exploração.",
-        "c": "O texto fala de edificação."
+        "a": "O texto fala de edificação.",
+        "b": "O texto fala de edificação, não exploração."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no propósito da fala de Paulo aos amados.",
       "learningObjective": "Lembrar o fim edificante da fala.",
       "evidence": [
         "2 Coríntios 12:19"
@@ -638,11 +638,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar só quando amado"
+          "text": "Guardar a vida para si"
         },
         {
           "id": "b",
-          "text": "Guardar a vida para si"
+          "text": "Amar só quando amado"
         },
         {
           "id": "c",
@@ -654,8 +654,8 @@
       "evidenceSpan": "me gastarei e ainda me deixarei gastar",
       "feedbackCorrect": "Nos dois textos, Paulo oferece mais que palavras: a própria vida.",
       "feedbackWrong": {
-        "a": "12:15 prevê ser menos amado.",
-        "b": "Ele se gasta e se deixa gastar."
+        "a": "Ele se gasta e se deixa gastar.",
+        "b": "12:15 prevê ser menos amado."
       },
       "hint": "Compare gastar-se e oferecer a vida.",
       "learningObjective": "Relacionar o gasto pelas almas em Paulo.",
@@ -693,7 +693,7 @@
       "feedbackWrong": {
         "false": "Releia o fim de 12:19: tudo é para a edificação de vocês."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o propósito que Paulo declara para a sua fala.",
       "learningObjective": "Interpretar o fim edificante da fala.",
       "evidence": [
         "2 Coríntios 12:19"
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "novamente"
+          "text": "não se arrependeram"
         },
         {
           "id": "b",
-          "text": "meu Deus"
+          "text": "novamente"
         },
         {
           "id": "c",
-          "text": "não se arrependeram"
+          "text": "meu Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se arrependeram da impureza",
       "feedbackCorrect": "O choro vem de pecados sem arrependimento.",
       "feedbackWrong": {
-        "a": "\"Novamente\" fala da visita, não da falha.",
-        "b": "\"Meu Deus\" introduz o temor; a falha é não se arrepender."
+        "b": "\"Novamente\" fala da visita, não da falha.",
+        "c": "\"Meu Deus\" introduz o temor; a falha é não se arrepender."
       },
       "hint": "Procure o que falta após \"pecaram e\".",
       "learningObjective": "Sustentar o problema do não arrependimento.",
@@ -754,28 +754,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar pessoas, gastar-se e zelar pelo arrependimento"
+          "text": "Ser fardo financeiro prova autoridade"
         },
         {
           "id": "b",
-          "text": "Amor pastoral depende de ser mais amado"
+          "text": "Busca pessoas, gasta-se e zela pelo arrependimento"
         },
         {
           "id": "c",
-          "text": "Ser fardo financeiro prova autoridade"
+          "text": "Amor pastoral depende de ser mais amado"
         },
         {
           "id": "d",
           "text": "Buscar bens e evitar qualquer confronto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não busco os bens de vocês, mas a vocês mesmos",
       "feedbackCorrect": "Pessoas, gasto e temor do pecado formam o arco.",
       "feedbackWrong": {
-        "b": "12:15 prevê ser menos amado.",
-        "c": "Ele nega ser fardo.",
+        "a": "Ele nega ser fardo.",
+        "c": "12:15 prevê ser menos amado.",
         "d": "12:20–21 mostra temor e confronto pastoral."
       },
       "hint": "Una 12:14, 12:15 e 12:21.",
@@ -850,20 +850,20 @@
         },
         {
           "id": "b",
-          "text": "mesmos"
+          "text": "títulos"
         },
         {
           "id": "c",
-          "text": "títulos"
+          "text": "mesmos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas a vocês mesmos",
       "feedbackCorrect": "O termo que carrega o alvo é \"mesmos\": as pessoas.",
       "feedbackWrong": {
         "a": "Ele nega buscar os bens.",
-        "c": "O texto não fala de títulos."
+        "b": "O texto não fala de títulos."
       },
       "hint": "Complete \"a vocês ___\" no contraste.",
       "learningObjective": "Lembrar o alvo pessoal da busca.",
@@ -894,7 +894,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar só o próprio lucro"
+          "text": "Ignorar as pessoas"
         },
         {
           "id": "b",
@@ -902,7 +902,7 @@
         },
         {
           "id": "c",
-          "text": "Ignorar as pessoas"
+          "text": "Buscar só o próprio lucro"
         }
       ],
       "correctOptionId": "b",
@@ -910,8 +910,8 @@
       "evidenceSpan": "os pais para os filhos",
       "feedbackCorrect": "Nos dois textos, o olhar sai de si e cuida do outro.",
       "feedbackWrong": {
-        "a": "Paulo recusa buscar os bens.",
-        "c": "O alvo são as pessoas."
+        "a": "O alvo são as pessoas.",
+        "c": "Paulo recusa buscar os bens."
       },
       "hint": "Compare cuidado com o outro.",
       "learningObjective": "Ligar a imagem dos pais ao cuidado mútuo.",

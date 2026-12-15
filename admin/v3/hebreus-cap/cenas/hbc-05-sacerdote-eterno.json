@@ -201,11 +201,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Filho"
+          "text": "dificuldades"
         },
         {
           "id": "b",
-          "text": "dificuldades"
+          "text": "Filho"
         },
         {
           "id": "c",
@@ -217,8 +217,8 @@
       "evidenceSpan": "aprendeu a obediência",
       "feedbackCorrect": "Jesus aprendeu a obediência por meio das dificuldades que enfrentou.",
       "feedbackWrong": {
-        "a": "Filho diz quem ele é, não o que aprendeu.",
-        "b": "As dificuldades são o meio da aprendizagem, não o que foi aprendido."
+        "a": "As dificuldades são o meio da aprendizagem, não o que foi aprendido.",
+        "b": "Filho diz quem ele é, não o que aprendeu."
       },
       "hint": "Veja o objeto do verbo aprendeu.",
       "learningObjective": "Identificar o que Jesus aprendeu.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um anjo ministrador"
-        },
-        {
-          "id": "b",
-          "text": "Um sumo sacerdote só humano"
-        },
-        {
-          "id": "c",
           "text": "Quem origina uma salvação sem fim"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Um mestre da lei de Moisés"
+        },
+        {
+          "id": "c",
+          "text": "Um sumo sacerdote só humano"
+        },
+        {
+          "id": "d",
+          "text": "Um anjo ministrador"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tornou-se o Autor da salvação eterna",
       "feedbackCorrect": "O versículo o chama Autor da salvação eterna.",
       "feedbackWrong": {
-        "a": "Os anjos são ministradores em Hebreus 1; aqui ele é Autor da salvação.",
-        "b": "Ele é o Autor da salvação eterna, não apenas um sacerdote humano.",
-        "d": "O texto não o chama mestre da lei, mas Autor da salvação."
+        "b": "O texto não o chama mestre da lei, mas Autor da salvação.",
+        "c": "Ele é o Autor da salvação eterna, não apenas um sacerdote humano.",
+        "d": "Os anjos são ministradores em Hebreus 1; aqui ele é Autor da salvação."
       },
       "hint": "Leia o título dado a ele depois de aperfeiçoado.",
       "learningObjective": "Observar o que Cristo se tornou.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "clamor"
+          "text": "temor"
         },
         {
           "id": "b",
-          "text": "temor"
+          "text": "clamor"
         },
         {
           "id": "c",
           "text": "tremor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "oferecendo com forte clamor e lágrimas",
       "feedbackCorrect": "As orações de Jesus foram feitas com forte clamor e lágrimas.",
       "feedbackWrong": {
-        "b": "Temor não é a palavra do texto; é o clamor que é forte.",
+        "a": "Temor não é a palavra do texto; é o clamor que é forte.",
         "c": "Tremor não aparece; a força das orações é o clamor."
       },
       "hint": "Pense na voz levantada junto com as lágrimas.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "aprendeu"
+          "text": "Embora"
         },
         {
           "id": "b",
@@ -462,18 +462,18 @@
         },
         {
           "id": "c",
-          "text": "Embora"
+          "text": "aprendeu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Embora sendo Filho",
       "feedbackCorrect": "Embora vira a frase: sendo Filho, mesmo assim aprendeu obediência.",
       "feedbackWrong": {
-        "a": "Aprendeu é a ação, não a palavra de contraste.",
-        "b": "Enfrentou descreve as dificuldades, não marca contraste."
+        "b": "Enfrentou descreve as dificuldades, não marca contraste.",
+        "c": "Aprendeu é a ação, não a palavra de contraste."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "As dificuldades não foram poupadas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Hebreus 5:8"
@@ -498,7 +498,7 @@
         },
         {
           "id": "b",
-          "text": "Foi aprendida na dificuldade e o aperfeiçoou como Autor da salvação"
+          "text": "Mostra que o Filho precisava ser salvo por outros"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Mostra que o Filho precisava ser salvo por outros"
+          "text": "Foi aprendida na dificuldade e o aperfeiçoou como Autor da salvação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "tendo sido aperfeiçoado, tornou-se o Autor da salvação eterna",
       "feedbackCorrect": "Depois de aprender a obediência, foi aperfeiçoado e tornou-se Autor da salvação.",
       "feedbackWrong": {
         "a": "A obediência não é castigo: leva ao aperfeiçoamento e à salvação.",
-        "c": "O texto diz que, embora Filho, ele aprendeu a obediência.",
-        "d": "Ele é o Autor da salvação, não alguém que precisa ser salvo."
+        "b": "Ele é o Autor da salvação, não alguém que precisa ser salvo.",
+        "c": "O texto diz que, embora Filho, ele aprendeu a obediência."
       },
       "hint": "Siga o caminho: aprender, ser aperfeiçoado, tornar-se Autor.",
       "learningObjective": "Compreender a relação entre obediência e salvação.",
@@ -584,11 +584,11 @@
       "options": [
         {
           "id": "a",
-          "text": "louvam"
+          "text": "servem"
         },
         {
           "id": "b",
-          "text": "servem"
+          "text": "louvam"
         },
         {
           "id": "c",
@@ -600,8 +600,8 @@
       "evidenceSpan": "para todos os que lhe obedecem",
       "feedbackCorrect": "A salvação eterna é para todos os que lhe obedecem.",
       "feedbackWrong": {
-        "a": "Louvar não aparece aqui; o verbo é obedecer.",
-        "b": "Servir não é o verbo do texto; é obedecer."
+        "a": "Servir não é o verbo do texto; é obedecer.",
+        "b": "Louvar não aparece aqui; o verbo é obedecer."
       },
       "hint": "Pense no que Jesus aprendeu e pede dos seus.",
       "learningObjective": "Lembrar a palavra que descreve quem recebe a salvação.",
@@ -632,11 +632,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdócio de curta duração"
+          "text": "Sacerdócio herdado de Levi"
         },
         {
           "id": "b",
-          "text": "Sacerdócio herdado de Levi"
+          "text": "Sacerdócio de curta duração"
         },
         {
           "id": "c",
@@ -648,8 +648,8 @@
       "evidenceSpan": "Tu és sacerdote para sempre, segundo a ordem de Melquisedeque",
       "feedbackCorrect": "Hebreus cita o Salmo: o sacerdócio de Cristo é eterno.",
       "feedbackWrong": {
-        "a": "Os dois textos falam de sacerdote para sempre.",
-        "b": "A ordem é a de Melquisedeque, não a de Levi."
+        "a": "A ordem é a de Melquisedeque, não a de Levi.",
+        "b": "Os dois textos falam de sacerdote para sempre."
       },
       "hint": "Compare o tempo do sacerdócio nos dois textos.",
       "learningObjective": "Ligar o versículo ao Salmo citado.",
@@ -712,11 +712,11 @@
         },
         {
           "id": "b",
-          "text": "livrá-lo da morte"
+          "text": "forte clamor"
         },
         {
           "id": "c",
-          "text": "forte clamor"
+          "text": "livrá-lo da morte"
         }
       ],
       "correctOptionId": "a",
@@ -724,8 +724,8 @@
       "evidenceSpan": "foi ouvido por causa de sua piedade",
       "feedbackCorrect": "O texto afirma que Jesus foi ouvido por causa de sua piedade.",
       "feedbackWrong": {
-        "b": "Isso diz de quem podia livrá-lo, não que ele foi atendido.",
-        "c": "O clamor mostra como Jesus orou, não a resposta de Deus."
+        "b": "O clamor mostra como Jesus orou, não a resposta de Deus.",
+        "c": "Isso diz de quem podia livrá-lo, não que ele foi atendido."
       },
       "hint": "Procure a frase que diz o resultado da oração.",
       "learningObjective": "Sustentar com o texto que a oração foi ouvida.",
@@ -748,7 +748,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Foi um chamado de Deus, não uma conquista de Cristo"
+          "text": "Foi dado pelos homens que o seguiam"
         },
         {
           "id": "b",
@@ -756,20 +756,20 @@
         },
         {
           "id": "c",
-          "text": "Foi dado pelos homens que o seguiam"
+          "text": "Foi um chamado de Deus, não uma conquista de Cristo"
         },
         {
           "id": "d",
           "text": "Cristo o tomou para si por mérito próprio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a si mesmo não se glorificou para se tornar sumo sacerdote",
       "feedbackCorrect": "Quem o glorificou foi Deus: o sacerdócio é chamado, não conquista.",
       "feedbackWrong": {
+        "a": "Quem o glorificou foi aquele que lhe disse: Tu és meu Filho.",
         "b": "O texto atribui a honra a Deus, não ao reconhecimento humano.",
-        "c": "Quem o glorificou foi aquele que lhe disse: Tu és meu Filho.",
         "d": "O texto diz que ele não se glorificou a si mesmo."
       },
       "hint": "Veja quem dá a glória no versículo.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Siga o caminho: oração, obediência aprendida e salvação."
       },
-      "hint": "Siga o caminho: orar, aprender, tornar-se Autor.",
+      "hint": "Lágrimas e piedade sustentam o ofício.",
       "learningObjective": "Encadear o caminho do Filho até a salvação.",
       "evidence": [
         "Hebreus 5:7",
@@ -891,20 +891,20 @@
         },
         {
           "id": "b",
-          "text": "Obediência do Filho até a morte"
+          "text": "Obediência só dos discípulos"
         },
         {
           "id": "c",
-          "text": "Obediência só dos discípulos"
+          "text": "Obediência do Filho até a morte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "aprendeu a obediência",
       "feedbackCorrect": "Os dois textos mostram o Filho obediente em meio ao sofrimento.",
       "feedbackWrong": {
         "a": "Nos textos, a obediência não é dispensada ao Filho.",
-        "c": "A obediência é do próprio Filho, não só dos discípulos."
+        "b": "A obediência é do próprio Filho, não só dos discípulos."
       },
       "hint": "Compare quem obedece nos dois textos.",
       "learningObjective": "Ligar a obediência do Filho em Hebreus e em Filipenses.",

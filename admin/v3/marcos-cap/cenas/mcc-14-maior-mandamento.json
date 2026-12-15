@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "um dos escribas"
+          "text": "sabedoria"
         },
         {
           "id": "b",
-          "text": "sabedoria"
+          "text": "um dos escribas"
         },
         {
           "id": "c",
           "text": "Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um dos escribas que os havia ouvido discutir",
       "feedbackCorrect": "O texto identifica um dos escribas como aquele que se aproximou para fazer a pergunta.",
       "feedbackWrong": {
-        "b": "Sabedoria descreve a resposta de Jesus, não uma pessoa que se aproximou.",
+        "a": "Sabedoria descreve a resposta de Jesus, não uma pessoa que se aproximou.",
         "c": "Jesus é aquele de quem o escriba se aproxima, não quem chega para perguntar."
       },
       "hint": "Procure o sujeito da ação no início do versículo.",
@@ -253,11 +253,11 @@
         },
         {
           "id": "c",
-          "text": "Quem tinha autoridade para ensinar no templo"
+          "text": "Qual sacrifício deveria ser oferecido primeiro"
         },
         {
           "id": "d",
-          "text": "Qual sacrifício deveria ser oferecido primeiro"
+          "text": "Quem tinha autoridade para ensinar no templo"
         }
       ],
       "correctOptionId": "a",
@@ -266,8 +266,8 @@
       "feedbackCorrect": "A pergunta do escriba procura identificar o mandamento que ocupa o primeiro lugar.",
       "feedbackWrong": {
         "b": "O número de escribas não é o assunto da pergunta.",
-        "c": "O texto não apresenta uma disputa sobre autoridade para ensinar.",
-        "d": "A pergunta é sobre mandamentos, não sobre a ordem dos sacrifícios."
+        "c": "A pergunta é sobre mandamentos, não sobre a ordem dos sacrifícios.",
+        "d": "O texto não apresenta uma disputa sobre autoridade para ensinar."
       },
       "hint": "Leia a pergunta que encerra Marcos 12:28.",
       "learningObjective": "Reconhecer o assunto explícito da pergunta do escriba.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "último"
+          "text": "principal"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "principal"
+          "text": "último"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Qual é o principal de todos os mandamentos?",
       "feedbackCorrect": "O escriba quer saber qual mandamento ocupa a posição principal.",
       "feedbackWrong": {
-        "a": "O texto não pergunta pelo último mandamento.",
-        "b": "A pergunta não procura o segundo mandamento, mas o principal de todos."
+        "b": "A pergunta não procura o segundo mandamento, mas o principal de todos.",
+        "c": "O texto não pergunta pelo último mandamento."
       },
       "hint": "Lembre-se da palavra usada pelo escriba para indicar prioridade.",
       "learningObjective": "Lembrar o termo que expressa a prioridade buscada pelo escriba.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A sabedoria de Jesus"
+          "text": "A ordem dos sacrifícios"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "A ordem dos sacrifícios"
+          "text": "A sabedoria de Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "percebendo que Jesus lhes havia respondido com sabedoria",
       "feedbackCorrect": "A pergunta nasce da percepção do escriba de que Jesus havia respondido com sabedoria.",
       "feedbackWrong": {
-        "b": "O contexto destaca a sabedoria de Jesus, não uma disputa por posições.",
-        "c": "O escriba pergunta sobre mandamentos, não sobre a ordem dos sacrifícios."
+        "a": "O escriba pergunta sobre mandamentos, não sobre a ordem dos sacrifícios.",
+        "b": "O contexto destaca a sabedoria de Jesus, não uma disputa por posições."
       },
       "hint": "Observe o que o escriba percebe antes de perguntar.",
       "learningObjective": "Relacionar a pergunta do escriba à percepção da sabedoria de Jesus.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "semelhante"
+          "text": "maior"
         },
         {
           "id": "b",
-          "text": "próximo"
+          "text": "semelhante"
         },
         {
           "id": "c",
-          "text": "maior"
+          "text": "próximo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é semelhante a este",
       "feedbackCorrect": "A palavra mostra que o segundo mandamento está ligado ao primeiro, não separado dele.",
       "feedbackWrong": {
-        "b": "Próximo identifica quem deve ser amado, não a relação entre os mandamentos.",
-        "c": "Maior aparece na conclusão sobre os mandamentos, não como marcador dessa relação."
+        "a": "Maior aparece na conclusão sobre os mandamentos, não como marcador dessa relação.",
+        "c": "Próximo identifica quem deve ser amado, não a relação entre os mandamentos."
       },
       "hint": "Procure a palavra que compara os dois mandamentos.",
       "learningObjective": "Identificar o marcador que relaciona o segundo mandamento ao primeiro.",
@@ -498,31 +498,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Os dois mandamentos tratam de obrigações sem relação entre si"
-        },
-        {
-          "id": "b",
-          "text": "O amor a Deus torna desnecessário amar outras pessoas"
-        },
-        {
-          "id": "c",
           "text": "O amor ao próximo está ligado ao amor a Deus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O amor ao próximo substitui o amor a Deus"
+        },
+        {
+          "id": "c",
+          "text": "Os dois mandamentos tratam de obrigações sem relação entre si"
+        },
+        {
+          "id": "d",
+          "text": "O amor a Deus torna desnecessário amar outras pessoas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E o segundo é semelhante a este",
       "feedbackCorrect": "Jesus apresenta o segundo mandamento como semelhante ao primeiro: amar a Deus e ao próximo estão ligados.",
       "feedbackWrong": {
-        "a": "A palavra que compara os dois mostra que eles estão relacionados.",
-        "b": "O próprio Jesus inclui o próximo na resposta sobre os maiores mandamentos.",
-        "d": "Jesus não substitui o primeiro mandamento; apresenta o amor ao próximo como o segundo."
+        "b": "Jesus não substitui o primeiro mandamento; apresenta o amor ao próximo como o segundo.",
+        "c": "A palavra que compara os dois mostra que eles estão relacionados.",
+        "d": "O próprio Jesus inclui o próximo na resposta sobre os maiores mandamentos."
       },
-      "hint": "Observe como Jesus introduz o segundo mandamento.",
+      "hint": "Uma palavra de semelhança liga os dois, e nenhum fica acima do par.",
       "learningObjective": "Compreender a ligação entre o amor a Deus e o amor ao próximo.",
       "evidence": [
         "Marcos 12:30–31"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inferior"
+          "text": "semelhante"
         },
         {
           "id": "b",
-          "text": "superior"
+          "text": "inferior"
         },
         {
           "id": "c",
-          "text": "semelhante"
+          "text": "superior"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é superior a todos os holocaustos e sacrifícios",
       "feedbackCorrect": "O escriba reconhece que o amor tem valor maior que a realização dos sacrifícios.",
       "feedbackWrong": {
-        "a": "O escriba não diminui o valor do amor; ele o coloca acima dos sacrifícios.",
-        "c": "O texto não compara o amor aos sacrifícios como equivalentes, mas como superior."
+        "a": "O texto não compara o amor aos sacrifícios como equivalentes, mas como superior.",
+        "b": "O escriba não diminui o valor do amor; ele o coloca acima dos sacrifícios."
       },
       "hint": "Observe a palavra usada para comparar o valor do amor e dos sacrifícios.",
       "learningObjective": "Reconhecer a conclusão do escriba sobre o valor do amor.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar a Deus por inteiro"
-        },
-        {
-          "id": "b",
           "text": "Oferecer sacrifícios no templo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Buscar autoridade sobre o próximo"
+        },
+        {
+          "id": "c",
+          "text": "Amar a Deus por inteiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Amarás o Senhor, teu Deus, com todo o teu coração",
       "feedbackCorrect": "Jesus retoma o mandamento de amar o Senhor com todo o ser, já presente em Deuteronômio.",
       "feedbackWrong": {
-        "b": "A ligação entre os textos é o amor a Deus, não a oferta de sacrifícios.",
-        "c": "Nenhum dos textos apresenta a busca de autoridade sobre o próximo."
+        "a": "A ligação entre os textos é o amor a Deus, não a oferta de sacrifícios.",
+        "b": "Nenhum dos textos apresenta a busca de autoridade sobre o próximo."
       },
       "hint": "Compare o mandamento citado por Jesus com o texto da Lei.",
       "learningObjective": "Relacionar o ensino de Jesus ao mandamento já apresentado em Deuteronômio.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não estás longe"
+          "text": "perguntas"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "perguntas"
+          "text": "Não estás longe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não estás longe do reino de Deus",
       "feedbackCorrect": "Jesus afirma que o escriba está perto do Reino, sem dizer que já entrou nele.",
       "feedbackWrong": {
-        "b": "A resposta sábia explica a avaliação de Jesus, mas não expressa a proximidade do Reino.",
-        "c": "O fim do versículo menciona as perguntas, não a posição do escriba diante do Reino."
+        "a": "O fim do versículo menciona as perguntas, não a posição do escriba diante do Reino.",
+        "b": "A resposta sábia explica a avaliação de Jesus, mas não expressa a proximidade do Reino."
       },
       "hint": "Procure a expressão usada por Jesus para descrever a posição do escriba.",
       "learningObjective": "Localizar a expressão que delimita o que Jesus afirma sobre o escriba.",
@@ -756,7 +756,7 @@
         },
         {
           "id": "b",
-          "text": "O amor ao próximo torna desnecessário o compromisso com Deus"
+          "text": "A realização de sacrifícios é mais importante que amar outras pessoas"
         },
         {
           "id": "c",
@@ -764,7 +764,7 @@
         },
         {
           "id": "d",
-          "text": "A realização de sacrifícios é mais importante que amar outras pessoas"
+          "text": "O amor ao próximo torna desnecessário o compromisso com Deus"
         }
       ],
       "correctOptionId": "a",
@@ -772,9 +772,9 @@
       "evidenceSpan": "é superior a todos os holocaustos e sacrifícios",
       "feedbackCorrect": "O texto liga os dois mandamentos e reconhece que esse amor tem valor superior aos sacrifícios.",
       "feedbackWrong": {
-        "b": "Jesus mantém o amor a Deus e acrescenta o amor ao próximo como mandamentos ligados.",
+        "b": "O escriba afirma que amar a Deus e ao próximo é superior aos sacrifícios.",
         "c": "Jesus apresenta o segundo mandamento como semelhante ao primeiro.",
-        "d": "O escriba afirma que amar a Deus e ao próximo é superior aos sacrifícios."
+        "d": "Jesus mantém o amor a Deus e acrescenta o amor ao próximo como mandamentos ligados."
       },
       "hint": "Considere juntos os dois mandamentos e a avaliação feita pelo escriba.",
       "learningObjective": "Interpretar a unidade entre o amor a Deus, o amor ao próximo e a prática religiosa.",
@@ -842,23 +842,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sacrifício"
+          "text": "reino"
         },
         {
           "id": "b",
-          "text": "reino"
+          "text": "sacrifício"
         },
         {
           "id": "c",
           "text": "templo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não estás longe do reino de Deus",
       "feedbackCorrect": "Jesus avalia a resposta do escriba em relação ao Reino de Deus.",
       "feedbackWrong": {
-        "a": "A conversa menciona sacrifícios, mas a conclusão de Jesus trata do Reino.",
+        "b": "A conversa menciona sacrifícios, mas a conclusão de Jesus trata do Reino.",
         "c": "O versículo não fala da proximidade do templo, mas do Reino de Deus."
       },
       "hint": "Lembre-se do destino espiritual mencionado na conclusão de Jesus.",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacrifícios como prova de devoção"
+          "text": "Autoridade sobre outras pessoas"
         },
         {
           "id": "b",
@@ -898,7 +898,7 @@
         },
         {
           "id": "c",
-          "text": "Autoridade sobre outras pessoas"
+          "text": "Sacrifícios como prova de devoção"
         }
       ],
       "correctOptionId": "b",
@@ -906,8 +906,8 @@
       "evidenceSpan": "Amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "Os textos mostram que o amor ao próximo não pode ser separado de uma relação verdadeira com Deus.",
       "feedbackWrong": {
-        "a": "A ligação entre os textos é o amor ao próximo, não a oferta de sacrifícios.",
-        "c": "Nenhum dos textos apresenta autoridade sobre outras pessoas como expressão do amor."
+        "a": "Nenhum dos textos apresenta autoridade sobre outras pessoas como expressão do amor.",
+        "c": "A ligação entre os textos é o amor ao próximo, não a oferta de sacrifícios."
       },
       "hint": "Observe o que o amor ao próximo revela sobre a relação com Deus.",
       "learningObjective": "Relacionar o mandamento de Jesus à ligação entre amar a Deus e amar o irmão.",

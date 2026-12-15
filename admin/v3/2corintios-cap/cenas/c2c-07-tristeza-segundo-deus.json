@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pouco tempo"
+          "text": "carta"
         },
         {
           "id": "b",
-          "text": "tristeza"
+          "text": "pouco tempo"
         },
         {
           "id": "c",
-          "text": "carta"
+          "text": "tristeza"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a carta que vos enviei",
       "feedbackCorrect": "Foi a carta de Paulo que causou tristeza aos coríntios.",
       "feedbackWrong": {
-        "a": "Pouco tempo diz quanto durou a tristeza, e não o que foi enviado.",
-        "b": "Tristeza é o efeito da carta, e não o que Paulo enviou."
+        "b": "Pouco tempo diz quanto durou a tristeza, e não o que foi enviado.",
+        "c": "Tristeza é o efeito da carta, e não o que Paulo enviou."
       },
       "hint": "Veja o que \"vos enviei\" retoma.",
       "learningObjective": "Identificar o que causou a tristeza.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Alívio e alegria"
-        },
-        {
-          "id": "b",
           "text": "Zelo pelas coisas de Deus"
         },
         {
+          "id": "b",
+          "text": "Arrependimento sem pesar"
+        },
+        {
           "id": "c",
-          "text": "A morte"
+          "text": "Alívio e alegria"
         },
         {
           "id": "d",
-          "text": "Arrependimento sem pesar"
+          "text": "A morte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "mas a tristeza do mundo produz a morte",
       "feedbackCorrect": "A tristeza do mundo produz a morte.",
       "feedbackWrong": {
-        "a": "O versículo diz que a tristeza do mundo produz morte.",
-        "b": "O zelo vem com o cuidado segundo Deus, no versículo 11.",
-        "d": "Esse é o fruto da tristeza segundo Deus, e não da do mundo."
+        "a": "O zelo vem com o cuidado segundo Deus, no versículo 11.",
+        "b": "Esse é o fruto da tristeza segundo Deus, e não da do mundo.",
+        "c": "O versículo diz que a tristeza do mundo produz morte."
       },
       "hint": "Veja o fim do versículo, depois de \"mas\".",
       "learningObjective": "Reconhecer o fruto da tristeza do mundo.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "justos"
+          "text": "fortes"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "fortes"
+          "text": "justos"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "Deus, que conforta os abatidos",
       "feedbackCorrect": "Deus conforta os abatidos, como Paulo estava.",
       "feedbackWrong": {
-        "a": "O versículo fala dos abatidos, e não dos justos.",
-        "c": "Deus conforta os abatidos, não os fortes."
+        "a": "Deus conforta os abatidos, não os fortes.",
+        "c": "O versículo fala dos abatidos, e não dos justos."
       },
       "hint": "Pense em como Paulo se encontrava.",
       "learningObjective": "Lembrar a quem Deus conforta.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Tristeza que traz vingança"
+          "text": "Alegria porque eles sofreram"
         },
         {
           "id": "c",
-          "text": "Alegria porque eles sofreram"
+          "text": "Tristeza que traz vingança"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "essa tristeza os conduziu ao arrependimento",
       "feedbackCorrect": "A tristeza dos coríntios foi segundo Deus e os conduziu ao arrependimento.",
       "feedbackWrong": {
-        "b": "O versículo diz que a tristeza os conduziu ao arrependimento.",
-        "c": "Paulo se alegra pelo arrependimento, não pelo sofrimento."
+        "b": "Paulo se alegra pelo arrependimento, não pelo sofrimento.",
+        "c": "O versículo diz que a tristeza os conduziu ao arrependimento."
       },
       "hint": "Veja onde a tristeza os conduziu.",
       "learningObjective": "Ligar a tristeza da carta ao fruto dela.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ninguém"
+          "text": "Porque"
         },
         {
           "id": "b",
@@ -466,7 +466,7 @@
         },
         {
           "id": "c",
-          "text": "Porque"
+          "text": "ninguém"
         }
       ],
       "correctOptionId": "b",
@@ -474,8 +474,8 @@
       "evidenceSpan": "mas a tristeza do mundo produz a morte",
       "feedbackCorrect": "Mas opõe a tristeza segundo Deus à tristeza do mundo.",
       "feedbackWrong": {
-        "a": "Ninguém fala de pesar, e não do contraste entre as tristezas.",
-        "c": "Porque abre o versículo com a razão, e não contrapõe as duas tristezas."
+        "a": "Porque abre o versículo com a razão, e não contrapõe as duas tristezas.",
+        "c": "Ninguém fala de pesar, e não do contraste entre as tristezas."
       },
       "hint": "Procure a palavra que vira o versículo.",
       "learningObjective": "Identificar a palavra que marca o contraste.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A carta visava expor quem cometeu a ofensa"
+          "text": "A carta mostrou o cuidado de Paulo, mais do que julgou a ofensa"
         },
         {
           "id": "b",
-          "text": "A carta mostrou o cuidado de Paulo, mais do que julgou a ofensa"
+          "text": "A carta visava expor quem cometeu a ofensa"
         },
         {
           "id": "c",
@@ -513,12 +513,12 @@
           "text": "A carta serviu para punir quem sofreu a ofensa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que a nossa solicitude por vocês fosse evidente diante de Deus",
       "feedbackCorrect": "O alvo da carta era tornar evidente o cuidado de Paulo, diante de Deus.",
       "feedbackWrong": {
-        "a": "Paulo diz que não foi por causa da ofensa.",
+        "b": "Paulo diz que não foi por causa da ofensa.",
         "c": "O propósito dito é mostrar o cuidado dele por eles.",
         "d": "Paulo diz que não escreveu por causa de quem sofreu a ofensa."
       },
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela chegada de Tito; o cuidado fecha."
       },
-      "hint": "Pense: consolo, arrependimento, cuidado.",
+      "hint": "Pense no consolo de Tito e no cuidado que o arrependimento mostra.",
       "learningObjective": "Ordenar os movimentos do trecho.",
       "evidence": [
         "2 Coríntios 7:6–7",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "desânimo"
+          "text": "ressentimento"
         },
         {
           "id": "b",
@@ -598,7 +598,7 @@
         },
         {
           "id": "c",
-          "text": "ressentimento"
+          "text": "desânimo"
         }
       ],
       "correctOptionId": "b",
@@ -606,8 +606,8 @@
       "evidenceSpan": "essa tristeza os conduziu ao arrependimento",
       "feedbackCorrect": "A tristeza segundo Deus conduziu os coríntios ao arrependimento.",
       "feedbackWrong": {
-        "a": "O versículo diz que a tristeza levou ao arrependimento.",
-        "c": "Paulo não fala de ressentimento, e sim de arrependimento."
+        "a": "Paulo não fala de ressentimento, e sim de arrependimento.",
+        "c": "O versículo diz que a tristeza levou ao arrependimento."
       },
       "hint": "Pense no fruto bom da tristeza segundo Deus.",
       "learningObjective": "Lembrar a palavra que carrega o fruto da tristeza.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Quebrantamento que Deus acolhe"
-        },
-        {
-          "id": "b",
           "text": "Sacrifícios no lugar do coração"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Quebrantamento que Deus despreza"
+        },
+        {
+          "id": "c",
+          "text": "Quebrantamento que Deus acolhe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a tristeza segundo Deus produz arrependimento para a salvação",
       "feedbackCorrect": "Os dois textos mostram que Deus acolhe a tristeza que o busca.",
       "feedbackWrong": {
-        "b": "O salmo põe o espírito quebrantado acima dos sacrifícios.",
-        "c": "No salmo, Deus não despreza o coração quebrantado."
+        "a": "O salmo põe o espírito quebrantado acima dos sacrifícios.",
+        "b": "No salmo, Deus não despreza o coração quebrantado."
       },
       "hint": "Compare o que Deus faz com o coração contrito.",
       "learningObjective": "Ligar a tristeza segundo Deus ao coração contrito.",
@@ -718,11 +718,11 @@
         },
         {
           "id": "b",
-          "text": "segundo a vontade"
+          "text": "neste assunto"
         },
         {
           "id": "c",
-          "text": "neste assunto"
+          "text": "segundo a vontade"
         }
       ],
       "correctOptionId": "a",
@@ -730,8 +730,8 @@
       "evidenceSpan": "trouxe em vocês: indignação, temor, saudade, zelo e até vingança",
       "feedbackCorrect": "O cuidado segundo Deus trouxe indignação, temor, saudade, zelo e até vingança.",
       "feedbackWrong": {
-        "b": "Esse trecho diz a medida do cuidado, não o fruto que ele trouxe.",
-        "c": "Neste assunto indica o caso, não o fruto do cuidado."
+        "b": "Neste assunto indica o caso, não o fruto do cuidado.",
+        "c": "Esse trecho diz a medida do cuidado, não o fruto que ele trouxe."
       },
       "hint": "Procure a lista que vem depois dos dois-pontos.",
       "learningObjective": "Tocar o trecho que sustenta a leitura.",
@@ -754,11 +754,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A tristeza foi útil porque levou ao arrependimento, sem dano"
+          "text": "A carta foi um erro de que Paulo se arrependeu"
         },
         {
           "id": "b",
-          "text": "Paulo se alegra ao ver os irmãos sofrerem"
+          "text": "A tristeza útil levou ao arrependimento, sem dano"
         },
         {
           "id": "c",
@@ -766,17 +766,17 @@
         },
         {
           "id": "d",
-          "text": "A carta foi um erro de que Paulo se arrependeu"
+          "text": "Paulo se alegra ao ver os irmãos sofrerem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vocês foram entristecidos conforme a vontade de Deus",
       "feedbackCorrect": "A tristeza foi segundo Deus: levou ao arrependimento e sem dano.",
       "feedbackWrong": {
-        "b": "Ele se alegra pelo arrependimento, não pelo sofrimento.",
+        "a": "Paulo diz expressamente que não se arrepende.",
         "c": "O texto fala de tristeza conforme a vontade de Deus.",
-        "d": "Paulo diz expressamente que não se arrepende."
+        "d": "Ele se alegra pelo arrependimento, não pelo sofrimento."
       },
       "hint": "Compare a alegria de Paulo com a razão que ele dá.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece pela carta; a salvação fecha."
       },
-      "hint": "Siga: carta, tristeza, arrependimento, salvação.",
+      "hint": "Siga a tristeza da carta e a salvação que o arrependimento sustenta.",
       "learningObjective": "Encadear a tristeza segundo Deus até a salvação.",
       "evidence": [
         "2 Coríntios 7:8",
@@ -846,23 +846,23 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
+          "text": "vitória"
         },
         {
           "id": "b",
-          "text": "vitória"
+          "text": "salvação"
         },
         {
           "id": "c",
           "text": "vingança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "produz arrependimento para a salvação",
       "feedbackCorrect": "O arrependimento conduz à salvação, sem pesar.",
       "feedbackWrong": {
-        "b": "O versículo diz salvação, e não vitória.",
+        "a": "O versículo diz salvação, e não vitória.",
         "c": "A tristeza segundo Deus leva à salvação, não à vingança."
       },
       "hint": "Pense no destino do arrependimento verdadeiro.",
@@ -894,11 +894,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O homem se arrepende sozinho"
+          "text": "Arrepender-se dispensa a bondade de Deus"
         },
         {
           "id": "b",
-          "text": "Arrepender-se dispensa a bondade de Deus"
+          "text": "O homem se arrepende sozinho"
         },
         {
           "id": "c",
@@ -910,8 +910,8 @@
       "evidenceSpan": "a tristeza segundo Deus produz arrependimento",
       "feedbackCorrect": "Nos dois textos, o arrependimento nasce da ação de Deus.",
       "feedbackWrong": {
-        "a": "Os dois textos mostram o arrependimento como obra de Deus.",
-        "b": "Em Romanos, é a bondade de Deus que conduz ao arrependimento."
+        "a": "Em Romanos, é a bondade de Deus que conduz ao arrependimento.",
+        "b": "Os dois textos mostram o arrependimento como obra de Deus."
       },
       "hint": "Veja o que, em Romanos, conduz ao arrependimento.",
       "learningObjective": "Ligar o arrependimento à bondade de Deus.",

@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abner"
+          "text": "Hebrom"
         },
         {
           "id": "b",
@@ -209,7 +209,7 @@
         },
         {
           "id": "c",
-          "text": "Hebrom"
+          "text": "Abner"
         }
       ],
       "correctOptionId": "b",
@@ -220,7 +220,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que vem logo depois de feriu.",
       "learningObjective": "Identificar o golpe.",
       "evidence": [
         "2 Samuel 3:27"
@@ -241,15 +241,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Que Joabe está limpo"
+          "text": "Que ordenou a morte"
         },
         {
           "id": "b",
-          "text": "Que é inocente quanto ao sangue de Abner"
+          "text": "Inocente do sangue de Abner"
         },
         {
           "id": "c",
-          "text": "Que ordenou a morte"
+          "text": "Que Joabe está limpo"
         },
         {
           "id": "d",
@@ -261,8 +261,8 @@
       "evidenceSpan": "Sou inocente, eu e meu reino",
       "feedbackCorrect": "Inocência pública.",
       "feedbackWrong": {
-        "a": "Ele culpa Joabe.",
-        "c": "Ele não ordenou.",
+        "a": "Ele não ordenou.",
+        "c": "Ele culpa Joabe.",
         "d": "Ele lamenta."
       },
       "hint": "Leia a declaração.",
@@ -398,7 +398,7 @@
         "b": "Há choro.",
         "c": "O rei chora."
       },
-      "hint": "O que o rei faz?",
+      "hint": "Veja a reação do rei no enterro.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 3:32"
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "irmão"
+          "text": "Abisai"
         },
         {
           "id": "b",
@@ -462,7 +462,7 @@
         },
         {
           "id": "c",
-          "text": "Abisai"
+          "text": "irmão"
         }
       ],
       "correctOptionId": "b",
@@ -473,7 +473,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que traz o motivo: Asael.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 3:30"
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Crime oculto de Joabe contra a inocência pública de Davi"
+          "text": "Crime oculto de Joabe contra Davi"
         },
         {
           "id": "b",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo crime."
       },
-      "hint": "O que vem depois da declaração?",
+      "hint": "Davi separa o próprio nome do sangue na porta.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 3:26",
@@ -728,7 +728,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Olhe o que estava livre quando Abner caiu.",
       "learningObjective": "Tocar grilhões.",
       "evidence": [
         "2 Samuel 3:34"
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei não compactua com a vingança e chora em público"
-        },
-        {
-          "id": "b",
-          "text": "O luto esconde a culpa do rei"
-        },
-        {
-          "id": "c",
           "text": "Davi ordenou o assassinato em segredo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Abner caiu em guerra justa"
+        },
+        {
+          "id": "c",
+          "text": "O luto esconde a culpa do rei"
+        },
+        {
+          "id": "d",
+          "text": "O rei não compactua com a vingança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Sou inocente, eu e meu reino",
       "feedbackCorrect": "Distância do crime.",
       "feedbackWrong": {
-        "b": "O pranto é público.",
-        "c": "Joabe agiu sem Davi.",
-        "d": "Caiu diante dos maus."
+        "a": "Joabe agiu sem Davi.",
+        "b": "Caiu diante dos maus.",
+        "c": "O pranto é público."
       },
       "hint": "Una inocência e pranto.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pelo crime."
       },
-      "hint": "O que fecha a cena?",
+      "hint": "Veja o que a descoberta provoca na fala e no choro.",
       "learningObjective": "Encadear a dignidade.",
       "evidence": [
         "2 Samuel 3:28"

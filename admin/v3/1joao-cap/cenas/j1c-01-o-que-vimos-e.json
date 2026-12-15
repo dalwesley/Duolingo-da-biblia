@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Palavra da vida"
+          "text": "princípio"
         },
         {
           "id": "b",
-          "text": "próprios olhos"
+          "text": "Palavra da vida"
         },
         {
           "id": "c",
-          "text": "princípio"
+          "text": "próprios olhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tocamos com as nossas mãos a Palavra da vida",
       "feedbackCorrect": "Tocaram a Palavra da vida.",
       "feedbackWrong": {
-        "b": "Os olhos são o meio de ver, não o que foi tocado.",
-        "c": "Princípio diz desde quando, não o que foi tocado."
+        "a": "Alegria aparece no v.4.",
+        "c": "Treva aparece no v.5."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Os olhos viram; as mãos chegaram ali.",
       "learningObjective": "Identificar o objeto do testemunho.",
       "evidence": [
         "1 João 1:1"
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que mantenham comunhão conosco"
-        },
-        {
-          "id": "b",
           "text": "Para que andem nas trevas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Para negar a vida eterna"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Para evitar qualquer alegria"
+        },
+        {
+          "id": "d",
+          "text": "Para que mantenham comunhão conosco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que igualmente mantenhais comunhão conosco",
       "feedbackCorrect": "O propósito do anúncio é a comunhão.",
       "feedbackWrong": {
-        "b": "Andar nas trevas é mentira.",
-        "c": "Anunciam a vida eterna.",
-        "d": "Escrevem para alegria completa."
+        "a": "Andar nas trevas é mentira.",
+        "b": "Anunciam a vida eterna.",
+        "c": "Escrevem para alegria completa."
       },
       "hint": "Leia a frase para que.",
       "learningObjective": "Reconhecer o propósito do anúncio.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece com Deus é luz."
       },
-      "hint": "A mensagem fecha o versículo.",
+      "hint": "Repare na mensagem ouvida: nele nada se mistura.",
       "learningObjective": "Seguir a ordem da mensagem.",
       "evidence": [
         "1 João 1:5"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Anúncio para comunhão"
-        },
-        {
-          "id": "b",
           "text": "Andar nas trevas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Negar a luz"
+        },
+        {
+          "id": "c",
+          "text": "Anúncio para comunhão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que igualmente mantenhais comunhão conosco",
       "feedbackCorrect": "No testemunho, o alvo é comunhão.",
       "feedbackWrong": {
-        "b": "Trevas são incompatíveis com a comunhão.",
-        "c": "A mensagem afirma a luz."
+        "a": "Trevas são incompatíveis com a comunhão.",
+        "b": "A mensagem afirma a luz."
       },
       "hint": "Veja o propósito para que.",
       "learningObjective": "Ligar o contexto à comunhão.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "sangue"
+          "text": "pecado"
         },
         {
           "id": "c",
-          "text": "pecado"
+          "text": "sangue"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "Se, porém, andarmos na luz",
       "feedbackCorrect": "Porém vira das trevas para a luz.",
       "feedbackWrong": {
-        "b": "Sangue é o meio da purificação.",
-        "c": "Pecado é o que é purificado."
+        "b": "Pecado é o que é purificado.",
+        "c": "Sangue é o meio da purificação."
       },
       "hint": "Procure a partícula depois de Se.",
       "learningObjective": "Tocar o marcador do contraste.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Comunhão falsa anda nas trevas; na luz há comunhão e purificação"
+          "text": "Mentira nas trevas; comunhão na luz"
         },
         {
           "id": "b",
@@ -581,36 +581,36 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 João 1:3, complete: para que igualmente mantenhais ___.",
-      "prompt": "Em 1 João 1:3, complete: para que igualmente mantenhais ___.",
-      "cue": "Em 1 João 1:3, complete: para que igualmente mantenhais ___.",
+      "question": "Em 1 João 1:3, o que fazem com o que viram e ouviram?",
+      "prompt": "Em 1 João 1:3, o que fazem com o que viram e ouviram?",
+      "cue": "Em 1 João 1:3, o que fazem com o que viram e ouviram?",
       "verseRef": "1 João 1:3",
       "passageText": "O que vimos e ouvimos, isso também vos anunciamos, para que igualmente mantenhais comunhão conosco; e nossa comunhão é com o Pai e com seu Filho, Jesus Cristo.",
-      "template": "O que vimos e ouvimos, isso também vos anunciamos, para que igualmente mantenhais ___ conosco; e nossa comunhão é com o Pai e com seu Filho, Jesus Cristo.",
+      "template": "O que vimos e ouvimos, isso também vos ___, para que igualmente mantenhais comunhão conosco; e nossa comunhão é com o Pai e com seu Filho, Jesus Cristo.",
       "options": [
         {
           "id": "a",
-          "text": "comunhão"
+          "text": "escondemos"
         },
         {
           "id": "b",
-          "text": "trevas"
+          "text": "negamos"
         },
         {
           "id": "c",
-          "text": "mentira"
+          "text": "anunciamos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "mantenhais comunhão conosco",
-      "feedbackCorrect": "O propósito é manter comunhão.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "isso também vos anunciamos",
+      "feedbackCorrect": "Eles anunciam o que viram e ouviram.",
       "feedbackWrong": {
-        "b": "Trevas quebram a comunhão.",
-        "c": "Mentira descreve a falsa comunhão."
+        "a": "Esconder não é o que fazem com o que viram.",
+        "b": "Negar não cabe no anúncio."
       },
-      "hint": "É o substantivo depois de mantenhais.",
-      "learningObjective": "Lembrar o termo do propósito.",
+      "hint": "A comunhão com o Pai depende desse ato.",
+      "learningObjective": "Lembrar o verbo do anúncio.",
       "evidence": [
         "1 João 1:3"
       ]
@@ -642,11 +642,11 @@
         },
         {
           "id": "b",
-          "text": "Andar nas trevas"
+          "text": "Negar o sangue"
         },
         {
           "id": "c",
-          "text": "Negar o sangue"
+          "text": "Andar nas trevas"
         }
       ],
       "correctOptionId": "a",
@@ -654,8 +654,8 @@
       "evidenceSpan": "tocamos com as nossas mãos a Palavra da vida",
       "feedbackCorrect": "Ambos testemunham o Verbo/Palavra feito próximo.",
       "feedbackWrong": {
-        "b": "Trevas não são a ponte.",
-        "c": "Sangue aparece no v.7."
+        "b": "Sangue aparece no v.7.",
+        "c": "Trevas não são a ponte."
       },
       "hint": "Compare o testemunho do Verbo.",
       "learningObjective": "Ligar o testemunho em 1 João e João.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "treva nenhuma"
+          "text": "anunciamos"
         },
         {
           "id": "b",
-          "text": "mensagem"
+          "text": "treva nenhuma"
         },
         {
           "id": "c",
-          "text": "anunciamos"
+          "text": "mensagem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nele não há treva nenhuma",
       "feedbackCorrect": "Nele não há treva nenhuma.",
       "feedbackWrong": {
-        "b": "Mensagem introduz o conteúdo.",
-        "c": "Anunciamos descreve a ação."
+        "a": "Anunciamos descreve a ação.",
+        "c": "Mensagem introduz o conteúdo."
       },
       "hint": "Veja o fim da mensagem.",
       "learningObjective": "Sustentar a pureza da luz.",
@@ -753,28 +753,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Testemunho real leva a comunhão na luz e purificação"
-        },
-        {
-          "id": "b",
           "text": "Deus mistura luz e trevas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Comunhão verbal basta sem andar na luz"
+        },
+        {
+          "id": "c",
+          "text": "Testemunho abre comunhão na luz"
         },
         {
           "id": "d",
           "text": "O sangue limpa quem recusa a luz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "andarmos na luz, assim como Ele está na luz",
       "feedbackCorrect": "Testemunho, comunhão e luz formam o padrão.",
       "feedbackWrong": {
-        "b": "Não há treva nele.",
-        "c": "Andar nas trevas é mentir.",
+        "a": "Não há treva nele.",
+        "b": "Andar nas trevas é mentir.",
         "d": "A purificação liga-se a andar na luz."
       },
       "hint": "Una o testemunho ao v.7.",
@@ -849,11 +849,11 @@
         },
         {
           "id": "b",
-          "text": "treva"
+          "text": "mentira"
         },
         {
           "id": "c",
-          "text": "mentira"
+          "text": "treva"
         }
       ],
       "correctOptionId": "a",
@@ -861,8 +861,8 @@
       "evidenceSpan": "Deus é luz",
       "feedbackCorrect": "A mensagem é Deus é luz.",
       "feedbackWrong": {
-        "b": "Nele não há treva.",
-        "c": "Mentira descreve a falsa comunhão."
+        "b": "Mentira descreve a falsa comunhão.",
+        "c": "Nele não há treva."
       },
       "hint": "É a palavra depois de Deus é.",
       "learningObjective": "Lembrar o termo da mensagem.",

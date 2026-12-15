@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Naquele que rejeita toda fé"
+          "text": "Naquele que justifica o ímpio"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Naquele que justifica o ímpio"
+          "text": "Naquele que rejeita toda fé"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "crê naquele que justifica o ímpio",
       "feedbackCorrect": "A fé se apoia em Deus que justifica o ímpio.",
       "feedbackWrong": {
         "a": "O texto diz o ímpio, não o já justo.",
-        "b": "A fé é exatamente o caminho apontado.",
-        "c": "Salário por obras é o contraste do versículo anterior."
+        "c": "Salário por obras é o contraste do versículo anterior.",
+        "d": "A fé é exatamente o caminho apontado."
       },
       "hint": "Leia a quem a fé se dirige.",
       "learningObjective": "Observar o objeto da fé.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "salário"
         },
         {
           "id": "b",
@@ -343,18 +343,18 @@
         },
         {
           "id": "c",
-          "text": "salário"
+          "text": "justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a sua fé lhe é atribuída como justiça",
       "feedbackCorrect": "A fé é atribuída como justiça a quem crê.",
       "feedbackWrong": {
-        "b": "Dívida é o salário de quem trabalha, não a fé.",
-        "c": "Salário é o contraste; a fé é justiça."
+        "a": "Salário é o contraste; a fé é justiça.",
+        "b": "Dívida é o salário de quem trabalha, não a fé."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note como a fé de quem não trabalha é contada.",
       "learningObjective": "Lembrar o que a fé se torna.",
       "evidence": [
         "Romanos 4:5"
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "ímpio"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "ímpio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas, para aquele que não trabalha",
       "feedbackCorrect": "\"Mas\" opõe o trabalhador ao que crê.",
       "feedbackWrong": {
         "a": "\"Fé\" é o caminho; o marcador do contraste abre o versículo.",
-        "b": "\"Ímpio\" é quem Deus justifica; não marca o contraste."
+        "c": "\"Ímpio\" é quem Deus justifica; não marca o contraste."
       },
       "hint": "Procure a palavra curta que abre o versículo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Obras dariam glória plena também diante de Deus"
+          "text": "Obras dariam glória humana, mas não diante de Deus"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "Obras dariam glória humana, mas não diante de Deus"
+          "text": "Obras dariam glória plena também diante de Deus"
         },
         {
           "id": "d",
           "text": "Abraão nunca poderia se gloriar em hipótese alguma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele teria motivo para se gloriar, mas não diante de Deus",
       "feedbackCorrect": "Se fosse por obras, a glória seria humana, não diante de Deus.",
       "feedbackWrong": {
-        "a": "O texto corta: mas não diante de Deus.",
         "b": "Salário de obras é dívida, não favor.",
+        "c": "O texto corta: mas não diante de Deus.",
         "d": "Haveria motivo para gloriar-se — só que não diante de Deus."
       },
       "hint": "Repare no \"mas não diante de Deus\".",
@@ -538,8 +538,8 @@
       "question": "Como avança o argumento em Romanos 4:2–5?",
       "prompt": "Como avança o argumento em Romanos 4:2–5?",
       "cue": "Como avança o argumento em Romanos 4:2–5?",
-      "verseRef": "Romanos 4:5",
-      "passageText": "Mas, para aquele que não trabalha, mas crê naquele que justifica o ímpio, a sua fé lhe é atribuída como justiça.",
+      "verseRef": "Romanos 4:4–5",
+      "passageText": "Agora, ao que trabalha, o salário não é visto como favor, mas como dívida. Mas, para aquele que não trabalha, mas crê naquele que justifica o ímpio, a sua fé lhe é atribuída como justiça.",
       "options": [
         {
           "id": "a",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela glória negada; a fé atribuída fecha."
       },
-      "hint": "Siga a ordem: obras, Escritura, fé.",
+      "hint": "Note como não gloriar-se por obras se apoia na Escritura e na fé que recebe.",
       "learningObjective": "Compreender o movimento do argumento.",
       "evidence": [
         "Romanos 4:2",
@@ -590,11 +590,11 @@
       "options": [
         {
           "id": "a",
-          "text": "dom"
+          "text": "favor"
         },
         {
           "id": "b",
-          "text": "favor"
+          "text": "dom"
         },
         {
           "id": "c",
@@ -606,8 +606,8 @@
       "evidenceSpan": "não é visto como favor, mas como dívida",
       "feedbackCorrect": "Salário de obra é dívida, não favor.",
       "feedbackWrong": {
-        "a": "Dom/favor é o contraste; aqui é dívida.",
-        "b": "O texto nega que seja favor."
+        "a": "O texto nega que seja favor.",
+        "b": "Dom/favor é o contraste; aqui é dívida."
       },
       "hint": "Veja a palavra depois de \"mas como\".",
       "learningObjective": "Lembrar o contraste do salário.",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abraão mereceu por obras"
+          "text": "Abraão creu e foi justificado"
         },
         {
           "id": "b",
@@ -646,16 +646,16 @@
         },
         {
           "id": "c",
-          "text": "Abraão creu e foi justificado"
+          "text": "Abraão mereceu por obras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Abraão creu em Deus",
       "feedbackCorrect": "Paulo cita Gênesis: a fé foi imputada como justiça.",
       "feedbackWrong": {
-        "a": "Os dois textos apontam fé, não merecimento.",
-        "b": "O versículo citado é sobre crer, não comprar."
+        "b": "O versículo citado é sobre crer, não comprar.",
+        "c": "Os dois textos apontam fé, não merecimento."
       },
       "hint": "Compare a frase sobre crer e justiça.",
       "learningObjective": "Relacionar Romanos à fé de Abraão em Gênesis.",
@@ -674,8 +674,8 @@
       "question": "Romanos 4:5–8 apresenta a bem-aventurança de quem recebe justiça e perdão independentemente das obras.",
       "prompt": "Romanos 4:5–8 apresenta a bem-aventurança de quem recebe justiça e perdão independentemente das obras.",
       "cue": "Romanos 4:5–8 apresenta a bem-aventurança de quem recebe justiça e perdão independentemente das obras.",
-      "verseRef": "Romanos 4:6",
-      "passageText": "Da mesma forma, Davi declara ser bem-aventurado o homem a quem Deus atribui justiça, independentemente das obras, dizendo:",
+      "verseRef": "Romanos 4:7–8",
+      "passageText": "Bem-aventurados aqueles cujas iniquidades foram perdoadas e cujos pecados foram cobertos; Bem-aventurado o homem a quem o Senhor jamais imputará pecado.",
       "options": [
         {
           "id": "true",
@@ -688,7 +688,7 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Deus atribui justiça, independentemente das obras",
+      "evidenceSpan": "Bem-aventurado o homem a quem o Senhor jamais imputará pecado",
       "feedbackCorrect": "Davi e Paulo falam de justiça e perdão sem obras.",
       "feedbackWrong": {
         "false": "Releia: justiça independentemente das obras e pecado não imputado."
@@ -718,22 +718,22 @@
         },
         {
           "id": "b",
-          "text": "atribuída"
+          "text": "justifica o ímpio"
         },
         {
           "id": "c",
-          "text": "justifica o ímpio"
+          "text": "atribuída"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "naquele que justifica o ímpio",
       "feedbackCorrect": "\"Justifica o ímpio\" sustenta a graça sem merecimento.",
       "feedbackWrong": {
         "a": "\"Não trabalha\" descreve a pessoa; o ato de Deus está em \"justifica o ímpio\".",
-        "b": "\"Atribuída\" fala da fé; o objeto da fé é quem justifica o ímpio."
+        "c": "\"Atribuída\" fala da fé; o objeto da fé é quem justifica o ímpio."
       },
-      "hint": "Procure quem Deus justifica.",
+      "hint": "Olhe em quem a fé se apoia.",
       "learningObjective": "Sustentar a justificação do ímpio.",
       "evidence": [
         "Romanos 4:5"
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece em Gênesis; Davi fecha com o perdão."
       },
-      "hint": "Siga a ordem: Abraão, Paulo, Davi.",
+      "hint": "Observe como a fé imputada do patriarca ecoa no apóstolo e no rei.",
       "learningObjective": "Ver a justiça pela fé na Escritura.",
       "evidence": [
         "Gênesis 15:6",
@@ -846,23 +846,23 @@
       "options": [
         {
           "id": "a",
-          "text": "neutro"
+          "text": "ímpio"
         },
         {
           "id": "b",
-          "text": "ímpio"
+          "text": "neutro"
         },
         {
           "id": "c",
           "text": "perfeito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "justifica o ímpio",
       "feedbackCorrect": "O termo duro da graça: Deus justifica o ímpio.",
       "feedbackWrong": {
-        "a": "O texto usa ímpio, não neutro.",
+        "b": "O texto usa ímpio, não neutro.",
         "c": "Não é o perfeito; é o ímpio."
       },
       "hint": "Veja o objeto do verbo justifica.",
@@ -898,20 +898,20 @@
         },
         {
           "id": "b",
-          "text": "Bem-aventurança do perdão"
+          "text": "Justiça por obras"
         },
         {
           "id": "c",
-          "text": "Justiça por obras"
+          "text": "Bem-aventurança do perdão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Bem-aventurados aqueles cujas iniquidades foram perdoadas",
       "feedbackCorrect": "Paulo cita o Salmo da bem-aventurança do perdão.",
       "feedbackWrong": {
         "a": "O Senhor jamais imputará pecado.",
-        "c": "O contexto é justiça independentemente das obras."
+        "b": "O contexto é justiça independentemente das obras."
       },
       "hint": "Compare a bem-aventurança nos dois textos.",
       "learningObjective": "Ligar o perdão de Romanos ao Salmo.",

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "órfão"
+          "text": "boi"
         },
         {
           "id": "b",
-          "text": "viúva"
+          "text": "órfão"
         },
         {
           "id": "c",
-          "text": "boi"
+          "text": "viúva"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tomam o jumento do órfão",
       "feedbackCorrect": "Tomam o jumento do órfão.",
       "feedbackWrong": {
-        "b": "Da viúva tomam o boi.",
-        "c": "Boi é o que tomam da viúva."
+        "a": "Boi é o que tomam da viúva.",
+        "c": "Da viúva tomam o boi."
       },
       "hint": "Veja o primeiro objeto.",
       "learningObjective": "Identificar o órfão.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Se esconder deles"
-        },
-        {
-          "id": "b",
           "text": "Governar as cidades"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Comprar os rebanhos"
+        },
+        {
+          "id": "c",
+          "text": "Se esconder deles"
         },
         {
           "id": "d",
           "text": "Julgar os tempos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "precisam se esconder deles",
       "feedbackCorrect": "Os pobres precisam se esconder.",
       "feedbackWrong": {
-        "b": "Não há governo neste versículo.",
-        "c": "Não há compra.",
+        "a": "Não há governo neste versículo.",
+        "b": "Não há compra.",
         "d": "Os tempos estão em 24:1."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Veja como os pobres se protegem deles.",
       "learningObjective": "Observar o medo dos pobres.",
       "evidence": [
         "Jó 24:4"
@@ -354,7 +354,7 @@
         "b": "Órfão está em 24:3.",
         "c": "Julgamento está em 24:1."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Repare na reação dos homens dentro das cidades.",
       "learningObjective": "Lembrar o gemido.",
       "evidence": [
         "Jó 24:12"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Juízo que parece oculto"
+          "text": "Louvor aos opressores"
         },
         {
           "id": "b",
-          "text": "Paz sem pergunta"
+          "text": "Juízo que parece oculto"
         },
         {
           "id": "c",
-          "text": "Louvor aos opressores"
+          "text": "Paz sem pergunta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não revela os tempos de julgamento",
       "feedbackCorrect": "A pergunta denuncia o juízo oculto.",
       "feedbackWrong": {
-        "b": "Há pergunta, não paz quieta.",
-        "c": "Não há louvor aos opressores."
+        "a": "Não há louvor aos opressores.",
+        "c": "Há pergunta, não paz quieta."
       },
       "hint": "Pense na pergunta.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "contudo"
+          "text": "feridos"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "feridos"
+          "text": "contudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "contudo, Deus não considera",
       "feedbackCorrect": "Contudo introduz o contraste.",
       "feedbackWrong": {
-        "b": "Cidades são o lugar do gemido.",
-        "c": "Feridos são quem clama."
+        "a": "Feridos são quem clama.",
+        "b": "Cidades são o lugar do gemido."
       },
       "hint": "Procure o marcador.",
       "learningObjective": "Reconhecer o marcador.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Responde à pergunta com o clamor ainda sem juízo visível"
-        },
-        {
-          "id": "b",
-          "text": "Nega que haja gemido nas cidades"
-        },
-        {
-          "id": "c",
           "text": "Afirma que o juízo já foi revelado"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Diz que os pobres não sofrem"
+        },
+        {
+          "id": "c",
+          "text": "Nega que haja gemido nas cidades"
+        },
+        {
+          "id": "d",
+          "text": "Responde com clamor sem juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a alma dos feridos clama",
       "feedbackCorrect": "Há clamor; o juízo ainda parece oculto.",
       "feedbackWrong": {
-        "b": "24:12 fala de gemido.",
-        "c": "24:1 pergunta pelos tempos.",
-        "d": "24:3–11 descreve o sofrimento."
+        "a": "24:1 pergunta pelos tempos.",
+        "b": "24:3–11 descreve o sofrimento.",
+        "c": "24:12 fala de gemido."
       },
       "hint": "Una pergunta e clamor.",
       "learningObjective": "Relacionar juízo e clamor.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta."
       },
-      "hint": "Pense: tempos → roubo → clamor.",
+      "hint": "Note a pergunta que o sofrimento deixa aberta.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 24:1–2"
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "clama"
+          "text": "órfão"
         },
         {
           "id": "b",
-          "text": "órfão"
+          "text": "clama"
         },
         {
           "id": "c",
           "text": "julgamento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a alma dos feridos clama",
       "feedbackCorrect": "A palavra é clama.",
       "feedbackWrong": {
-        "b": "Órfão está em 24:3.",
+        "a": "Órfão está em 24:3.",
         "c": "Julgamento está em 24:1."
       },
       "hint": "Veja o verbo do fim.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tempos de julgamento"
-        },
-        {
-          "id": "b",
           "text": "Todo-Poderoso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seus dias"
+        },
+        {
+          "id": "c",
+          "text": "tempos de julgamento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não revela os tempos de julgamento",
       "feedbackCorrect": "Não revela os tempos de julgamento.",
       "feedbackWrong": {
-        "b": "Todo-Poderoso é quem não revela.",
-        "c": "Seus dias são o que os que conhecem não percebem."
+        "a": "Todo-Poderoso é quem não revela.",
+        "b": "Seus dias são o que os que conhecem não percebem."
       },
       "hint": "Veja o objeto de revela.",
       "learningObjective": "Sustentar a leitura do juízo.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A injustiça do mundo entra na oração de Jó"
+          "text": "O juízo já é claro para todos"
         },
         {
           "id": "b",
@@ -760,20 +760,20 @@
         },
         {
           "id": "c",
-          "text": "O juízo já é claro para todos"
+          "text": "A injustiça entra na oração"
         },
         {
           "id": "d",
           "text": "Órfão e viúva estão seguros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não revela os tempos de julgamento",
       "feedbackCorrect": "Pergunta e clamor sustentam a leitura.",
       "feedbackWrong": {
+        "a": "24:1 pergunta pelos tempos.",
         "b": "24:2–12 descreve oprimidos.",
-        "c": "24:1 pergunta pelos tempos.",
         "d": "24:3 mostra o penhor."
       },
       "hint": "Una 24:1 e 24:12.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó."
       },
-      "hint": "Siga: Jó → Salmo → Tiago.",
+      "hint": "Compare o sofrimento ouvido em outras vozes.",
       "learningObjective": "Ver o fio do clamor.",
       "evidence": [
         "Jó 24:12",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "viúva"
+          "text": "clama"
         },
         {
           "id": "b",
-          "text": "gemem"
+          "text": "viúva"
         },
         {
           "id": "c",
-          "text": "clama"
+          "text": "gemem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o boi da viúva em penhor",
       "feedbackCorrect": "O termo é viúva.",
       "feedbackWrong": {
-        "b": "Gemem está em 24:12.",
-        "c": "Clama está em 24:12."
+        "a": "Clama está em 24:12.",
+        "c": "Gemem está em 24:12."
       },
       "hint": "Veja o segundo objeto.",
       "learningObjective": "Lembrar o termo teológico.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oprimir o pobre é insultar"
+          "text": "Conquista de terras"
         },
         {
           "id": "b",
-          "text": "Lista de leis"
+          "text": "Oprimir o pobre é insultar"
         },
         {
           "id": "c",
-          "text": "Conquista de terras"
+          "text": "Lista de leis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tomam o jumento do órfão",
       "feedbackCorrect": "Nos dois textos, oprimir o pobre ofende a Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de leis.",
-        "c": "Não se fala de conquista."
+        "a": "Não se fala de conquista.",
+        "c": "Não há lista de leis."
       },
       "hint": "Compare a opressão.",
       "learningObjective": "Ligar Jó a Provérbios.",

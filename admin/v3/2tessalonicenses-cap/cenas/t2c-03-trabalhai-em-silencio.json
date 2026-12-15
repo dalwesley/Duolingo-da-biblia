@@ -241,31 +241,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignorar a tradição"
+          "text": "Afastar o desordeiro"
         },
         {
           "id": "b",
-          "text": "Afastar-se do irmão desordeiro"
+          "text": "Imitar a desordem"
         },
         {
           "id": "c",
-          "text": "Receber sem critério"
+          "text": "Ignorar a tradição"
         },
         {
           "id": "d",
-          "text": "Imitar a desordem"
+          "text": "Receber sem critério"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que vos afasteis de todo irmão que vive de maneira desordeira",
       "feedbackCorrect": "Ordenam afastar-se do desordeiro.",
       "feedbackWrong": {
-        "a": "Devem seguir a tradição.",
-        "c": "Há critério na tradição.",
-        "d": "A ordem é o contrário."
+        "b": "A ordem é o contrário.",
+        "c": "Devem seguir a tradição.",
+        "d": "Há critério na tradição."
       },
-      "hint": "Qual é a ordem?",
+      "hint": "A tradição recebida marca quem fica de lado.",
       "learningObjective": "Ver o afastamento",
       "evidence": [
         "2 Tessalonicenses 3:6"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "trabalhar"
+          "text": "dormir"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "dormir"
+          "text": "trabalhar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se alguém não quiser trabalhar, também não coma",
       "feedbackCorrect": "A condição é querer trabalhar.",
       "feedbackWrong": {
-        "b": "O verbo aqui é trabalhar.",
-        "c": "O texto fala de trabalho."
+        "a": "O texto fala de trabalho.",
+        "b": "O verbo aqui é trabalhar."
       },
       "hint": "Toque o verbo da condição.",
       "learningObjective": "Completar o trabalho",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Trabalhar e comer o próprio"
-        },
-        {
-          "id": "b",
           "text": "Viver sem trabalho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Comer o pão alheio"
+        },
+        {
+          "id": "c",
+          "text": "Trabalhar e comer o próprio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "trabalhando tranquilamente, comam o seu próprio pão",
       "feedbackCorrect": "Exortam a trabalhar e comer o próprio pão.",
       "feedbackWrong": {
-        "b": "O trabalho é exigido.",
-        "c": "O pão deve ser o próprio."
+        "a": "O trabalho é exigido.",
+        "b": "O pão deve ser o próprio."
       },
       "hint": "Ligue trabalho e pão.",
       "learningObjective": "Ligar trabalho e pão",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "peso"
+          "text": "pão"
         },
         {
           "id": "b",
-          "text": "noite"
+          "text": "peso"
         },
         {
           "id": "c",
-          "text": "pão"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para não sermos um peso",
       "feedbackCorrect": "Trabalharam para não serem um peso.",
       "feedbackWrong": {
-        "b": "Noite marca o horário do trabalho.",
-        "c": "Pão é o que não comeram de graça."
+        "a": "Pão é o que não comeram de graça.",
+        "c": "Noite marca o horário do trabalho."
       },
       "hint": "Toque o que evitaram ser.",
       "learningObjective": "Ver o motivo do trabalho",
@@ -498,7 +498,7 @@
         },
         {
           "id": "b",
-          "text": "Desordem vira intromissão; a cura é trabalhar em paz"
+          "text": "Intromissão pede trabalho"
         },
         {
           "id": "c",
@@ -518,7 +518,7 @@
         "c": "Devem comer o próprio pão.",
         "d": "O trabalho ordena."
       },
-      "hint": "Qual o contraste?",
+      "hint": "O pão próprio vem de quem não vive do alheio.",
       "learningObjective": "Relacionar desordem e trabalho",
       "evidence": [
         "2 Tessalonicenses 3:11–12"
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Bem sem perseverança"
+          "text": "Não cansar do bem"
         },
         {
           "id": "b",
-          "text": "Desistir do bem"
+          "text": "Bem sem perseverança"
         },
         {
           "id": "c",
-          "text": "Não cansar do bem"
+          "text": "Desistir do bem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se fatigueis de fazer o bem",
       "feedbackCorrect": "Ambos exortam a não se cansar de fazer o bem.",
       "feedbackWrong": {
-        "a": "Há perseverança no bem.",
-        "b": "A ordem é não se fatigar."
+        "b": "Há perseverança no bem.",
+        "c": "A ordem é não se fatigar."
       },
       "hint": "Nomeie a ponte.",
       "learningObjective": "Ligar o bem perseverante",
@@ -707,24 +707,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ouvido"
-        },
-        {
-          "id": "b",
           "text": "se intrometem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "alguns"
+        },
+        {
+          "id": "c",
+          "text": "ouvido"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não trabalhando; ao contrário, se intrometem",
       "feedbackCorrect": "Em vez de trabalhar, se intrometem.",
       "feedbackWrong": {
-        "a": "Ouvido marca a informação recebida.",
-        "c": "Alguns são os que andam assim."
+        "b": "Alguns são os que andam assim.",
+        "c": "Ouvido marca a informação recebida."
       },
       "hint": "Toque a ação oposta.",
       "learningObjective": "Ver a intromissão",
@@ -751,7 +751,7 @@
         },
         {
           "id": "b",
-          "text": "O exemplo apostólico molda uma comunidade que trabalha"
+          "text": "Exemplo que ensina trabalho"
         },
         {
           "id": "c",
@@ -771,7 +771,7 @@
         "c": "O bem inclui trabalhar.",
         "d": "Têm direito, mas dão exemplo."
       },
-      "hint": "Qual o papel do exemplo?",
+      "hint": "Tinham direito ao sustento e ainda trabalharam.",
       "learningObjective": "Interpretar exemplo e ordem",
       "evidence": [
         "2 Tessalonicenses 3:9"
@@ -837,23 +837,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ruído"
+          "text": "bem"
         },
         {
           "id": "b",
-          "text": "bem"
+          "text": "ruído"
         },
         {
           "id": "c",
           "text": "mal"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se fatigueis de fazer o bem",
       "feedbackCorrect": "A ordem é não se fatigar de fazer o bem.",
       "feedbackWrong": {
-        "a": "O objeto é o bem.",
+        "b": "O objeto é o bem.",
         "c": "O texto fala do bem."
       },
       "hint": "Toque o objeto do fazer.",
@@ -889,20 +889,20 @@
         },
         {
           "id": "b",
-          "text": "Trabalho com as mãos"
+          "text": "Ócio como ideal"
         },
         {
           "id": "c",
-          "text": "Ócio como ideal"
+          "text": "Trabalho com as mãos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "trabalhamos com empenho, noite e dia",
       "feedbackCorrect": "Ambos valorizam o trabalho diligente.",
       "feedbackWrong": {
         "a": "Eles evitam ser peso.",
-        "c": "O ideal é trabalhar."
+        "b": "O ideal é trabalhar."
       },
       "hint": "Nomeie a ponte.",
       "learningObjective": "Ligar o trabalho diligente",

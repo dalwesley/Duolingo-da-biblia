@@ -128,7 +128,7 @@
       "question": "Segundo Êxodo 8:22, o que Deus fará com a terra de Gósen?",
       "verseRef": "Êxodo 8:22",
       "options": [
-        { "id": "a", "text": "Separá-la para não haver moscas" },
+        { "id": "a", "text": "Poupada das moscas" },
         { "id": "b", "text": "Entregá-la a Faraó" },
         { "id": "c", "text": "Queimá-la com fogo" },
         { "id": "d", "text": "Afogá-la no Nilo" }
@@ -159,7 +159,7 @@
       "evidenceSpan": "Isto é o dedo de Deus",
       "feedbackCorrect": "Confissão, endurecimento e surdez.",
       "feedbackWrong": { "default": "Comece pela fala dos magos." },
-      "hint": "O \"Porém\" vem depois da confissão.",
+      "hint": "O dedo de Deus não amolece o coração do rei.",
       "learningObjective": "Reconhecer a sequência de 8:19.",
       "evidence": ["Êxodo 8:19"]
     },
@@ -219,7 +219,7 @@
       "evidenceSpan": "o coração de Faraó se endureceu e não os ouviu",
       "feedbackCorrect": "O \"Porém\" marca o contraste: endureceu e não ouviu.",
       "feedbackWrong": { "true": "Releia: endureceu e não os ouviu." },
-      "hint": "O que vem depois de \"Porém\"?",
+      "hint": "Note o que o coração de Faraó faz após a fala dos magos.",
       "learningObjective": "Compreender o contraste confissão–endurecimento.",
       "evidence": ["Êxodo 8:19"]
     },
@@ -250,7 +250,7 @@
       "question": "Como Êxodo 8:22 liga a separação de Gósen ao conhecimento de Deus?",
       "verseRef": "Êxodo 8:22",
       "options": [
-        { "id": "a", "text": "Separar Gósen para saber que o Senhor está no meio" },
+        { "id": "a", "text": "Separar Gósen para se conhecer Deus" },
         { "id": "b", "text": "Separar Gósen para esconder Israel" },
         { "id": "c", "text": "Separar Gósen para agradar aos magos" },
         { "id": "d", "text": "Separar Gósen sem nenhum propósito" }
@@ -263,7 +263,7 @@
         "c": "Não é para os magos.",
         "d": "Há propósito explícito."
       },
-      "hint": "Leia o \"para que\".",
+      "hint": "Note o saber que a separação deve produzir.",
       "learningObjective": "Relacionar distinção e conhecimento.",
       "evidence": ["Êxodo 8:22"]
     },
@@ -288,21 +288,21 @@
     {
       "difficulty": "caminhada",
       "type": "complete",
-      "question": "Em Êxodo 8:17, o que Arão feriu com a vara?",
+      "question": "Em Êxodo 8:17, o que Arão estendeu com a vara?",
       "verseRef": "Êxodo 8:17",
       "options": [
-        { "id": "a", "text": "pó" },
-        { "id": "b", "text": "rio" },
-        { "id": "c", "text": "altar" }
+        { "id": "a", "text": "mão" },
+        { "id": "b", "text": "voz" },
+        { "id": "c", "text": "capa" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "feriu o pó da terra",
-      "feedbackCorrect": "Ele feriu o pó; o pó virou piolhos.",
+      "feedbackCorrect": "Arão estendeu a mão com a vara.",
       "feedbackWrong": {
-        "b": "Não é o rio neste sinal.",
-        "c": "Não há altar aqui."
+        "b": "Arão não estende a voz; estende o que segura a vara.",
+        "c": "Não é a capa que vai com a vara."
       },
-      "hint": "O que se transforma em piolhos?",
+      "hint": "Note a parte do corpo que segura a vara.",
       "learningObjective": "Lembrar o gesto de Arão.",
       "evidence": ["Êxodo 8:17"]
     },
@@ -401,7 +401,7 @@
       "evidence": ["Êxodo 8:19", "Salmos 8:3", "Lucas 11:20"],
       "feedbackCorrect": "Do Egito ao louvo e ao evangelho.",
       "feedbackWrong": { "default": "Comece pelos magos; depois Salmo e Lucas." },
-      "hint": "Ordem: Êxodo, Salmo, evangelho.",
+      "hint": "Note como a mesma obra é reconhecida e depois ligada ao reino.",
       "learningObjective": "Ver o dedo de Deus na Escritura."
     },
     {

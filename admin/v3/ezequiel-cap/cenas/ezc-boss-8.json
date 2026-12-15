@@ -188,7 +188,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma."
       },
-      "hint": "Veja 43:5.",
+      "hint": "Repare no que toma o templo quando o profeta é levado ao átrio.",
       "learningObjective": "Identificar a glória.",
       "evidence": [
         "Ezequiel 43:5"
@@ -209,23 +209,23 @@
       "options": [
         {
           "id": "a",
-          "text": "cana de medir"
+          "text": "homem"
         },
         {
           "id": "b",
-          "text": "homem"
+          "text": "cana de medir"
         },
         {
           "id": "c",
           "text": "entrada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma cana de medir",
       "feedbackCorrect": "A cana mede.",
       "feedbackWrong": {
-        "b": "É quem segura.",
+        "a": "É quem segura.",
         "c": "É o lugar."
       },
       "hint": "Procure a cana.",
@@ -253,7 +253,7 @@
         },
         {
           "id": "b",
-          "text": "Abrirá a todos"
+          "text": "Mudará para o norte"
         },
         {
           "id": "c",
@@ -261,7 +261,7 @@
         },
         {
           "id": "d",
-          "text": "Mudará para o norte"
+          "text": "Abrirá a todos"
         }
       ],
       "correctOptionId": "a",
@@ -269,9 +269,9 @@
       "evidenceSpan": "Esta porta ficará fechada",
       "feedbackCorrect": "Permanece fechada.",
       "feedbackWrong": {
-        "b": "Ninguém entra.",
+        "b": "É a do oriente.",
         "c": "Fica fechada.",
-        "d": "É a do oriente."
+        "d": "Ninguém entra."
       },
       "hint": "Veja o estado.",
       "learningObjective": "Reconhecer a porta.",
@@ -330,35 +330,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 47:5, era um ___ que eu não podia atravessar.",
-      "prompt": "Em Ezequiel 47:5, era um ___ que eu não podia atravessar.",
-      "cue": "Em Ezequiel 47:5, era um ___ que eu não podia atravessar.",
+      "question": "Em Ezequiel 47:5, águas que se deviam passar a ___.",
+      "prompt": "Em Ezequiel 47:5, águas que se deviam passar a ___.",
+      "cue": "Em Ezequiel 47:5, águas que se deviam passar a ___.",
       "verseRef": "Ezequiel 47:5",
       "passageText": "E mediu mais mil, e era um rio que eu não podia atravessar, pois as águas tinham crescido, águas que se deviam passar a nado; um rio pelo qual não se podia atravessar.",
-      "template": "E mediu mais mil, e era um ___ que eu não podia atravessar, pois as águas tinham crescido, águas que se deviam passar a nado; um rio pelo qual não se podia atravessar.",
+      "template": "E mediu mais mil, e era um rio que eu não podia atravessar, pois as águas tinham crescido, águas que se deviam passar a ___; um rio pelo qual não se podia atravessar.",
       "options": [
         {
           "id": "a",
-          "text": "rio"
+          "text": "nado"
         },
         {
           "id": "b",
-          "text": "muro"
+          "text": "cavalo"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "pé"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "era um rio que eu não podia atravessar",
-      "feedbackCorrect": "A palavra é rio.",
+      "feedbackCorrect": "A palavra é nado.",
       "feedbackWrong": {
-        "b": "Não é muro.",
-        "c": "Não é trono."
+        "b": "Não é \"cavalo\". O versículo diz \"nado\": era um rio que eu não podia atravessar.",
+        "c": "Não é \"pé\". O versículo diz \"nado\": era um rio que eu não podia atravessar."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Observe como se atravessa a água que cresceu demais.",
       "learningObjective": "Lembrar o rio.",
       "evidence": [
         "Ezequiel 47:5"
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tudo viverá"
+          "text": "Cedro cai"
         },
         {
           "id": "b",
-          "text": "Gogue sobe"
+          "text": "Tudo viverá"
         },
         {
           "id": "c",
-          "text": "Cedro cai"
+          "text": "Gogue sobe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tudo viverá por onde quer que esse ribeiro passe",
       "feedbackCorrect": "A vida fecha a travessia.",
       "feedbackWrong": {
-        "b": "Gogue está em 38.",
-        "c": "Cedro está em 31."
+        "a": "Cedro está em 31.",
+        "c": "Gogue está em 38."
       },
       "hint": "Compare a vida.",
       "learningObjective": "Ligar ao contexto.",
@@ -427,24 +427,24 @@
       "options": [
         {
           "id": "a",
-          "text": "águas"
-        },
-        {
-          "id": "b",
           "text": "umbral"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "altar"
+        },
+        {
+          "id": "c",
+          "text": "águas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "saíam águas de debaixo do umbral da casa",
       "feedbackCorrect": "Saíam águas.",
       "feedbackWrong": {
-        "b": "É o lugar.",
-        "c": "É referência."
+        "a": "É o lugar.",
+        "b": "É referência."
       },
       "hint": "Procure o que flui.",
       "learningObjective": "Tocar as águas.",
@@ -525,7 +525,7 @@
       "feedbackWrong": {
         "true": "Há proibição."
       },
-      "hint": "Veja 44:2.",
+      "hint": "Repare na ordem sobre quem pode passar por essa porta.",
       "learningObjective": "Ver a proibição.",
       "evidence": [
         "Ezequiel 44:2"
@@ -546,7 +546,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "ninguém"
         },
         {
           "id": "b",
@@ -554,16 +554,16 @@
         },
         {
           "id": "c",
-          "text": "ninguém"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o Senhor Deus de Israel entrou por ela",
       "feedbackCorrect": "\"Pois\" marca a causa.",
       "feedbackWrong": {
-        "b": "É o objeto.",
-        "c": "É a proibição."
+        "a": "É a proibição.",
+        "b": "É o objeto."
       },
       "hint": "Procure a causa.",
       "learningObjective": "Tocar o marcador.",
@@ -586,11 +586,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Do templo cheio de glória saem águas de vida"
+          "text": "A porta cancela o rio"
         },
         {
           "id": "b",
-          "text": "A glória seca as águas"
+          "text": "Do templo saem águas vivas"
         },
         {
           "id": "c",
@@ -598,17 +598,17 @@
         },
         {
           "id": "d",
-          "text": "A porta cancela o rio"
+          "text": "A glória seca as águas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a glória do Senhor encheu o templo",
       "feedbackCorrect": "Glória e águas se ligam ao templo.",
       "feedbackWrong": {
-        "b": "Há águas.",
+        "a": "O rio flui.",
         "c": "A glória permanece.",
-        "d": "O rio flui."
+        "d": "Há águas."
       },
       "hint": "Una glória e águas.",
       "learningObjective": "Relacionar glória e rio.",
@@ -726,24 +726,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus habita com os homens"
+          "text": "Cedro"
         },
         {
           "id": "b",
-          "text": "Gogue"
+          "text": "Deus habita com os homens"
         },
         {
           "id": "c",
-          "text": "Cedro"
+          "text": "Gogue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "onde habitarei no meio dos filhos de Israel para sempre",
       "feedbackCorrect": "Nos dois, Deus habita no meio.",
       "feedbackWrong": {
-        "b": "Gogue está em 38.",
-        "c": "Cedro está em 31."
+        "a": "Cedro está em 31.",
+        "c": "Gogue está em 38."
       },
       "hint": "Compare a habitação.",
       "learningObjective": "Relacionar a Apocalipse.",
@@ -766,7 +766,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
+          "text": "sal"
         },
         {
           "id": "b",
@@ -774,18 +774,18 @@
         },
         {
           "id": "c",
-          "text": "sal"
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém, os seus pântanos e os seus lodaçais não serão curados",
       "feedbackCorrect": "\"Porém\" marca o contraste.",
       "feedbackWrong": {
-        "b": "São o que não sara.",
-        "c": "É o destino."
+        "a": "É o destino.",
+        "b": "São o que não sara."
       },
-      "hint": "Procure o contraste.",
+      "hint": "Note a palavra que abre e separa os lodaçais da cura.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 47:11"
@@ -866,7 +866,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma."
       },
-      "hint": "Veja 47:9.",
+      "hint": "Veja o que acontece à criatura por onde o ribeiro passa.",
       "learningObjective": "Confirmar a vida.",
       "evidence": [
         "Ezequiel 47:9"
@@ -927,7 +927,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória volta e as águas do templo dão vida"
+          "text": "A porta abre a todos"
         },
         {
           "id": "b",
@@ -935,21 +935,21 @@
         },
         {
           "id": "c",
-          "text": "A porta abre a todos"
+          "text": "Nada vive no rio"
         },
         {
           "id": "d",
-          "text": "Nada vive no rio"
+          "text": "Glória e rio de vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a glória do Senhor encheu o templo",
       "feedbackCorrect": "Glória e rio de vida.",
       "feedbackWrong": {
+        "a": "Fechada.",
         "b": "Encheu.",
-        "c": "Fechada.",
-        "d": "Tudo viverá."
+        "c": "Tudo viverá."
       },
       "hint": "Una glória e rio.",
       "learningObjective": "Escolher a interpretação.",
@@ -1018,7 +1018,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ninguém"
+          "text": "alguém"
         },
         {
           "id": "b",
@@ -1026,16 +1026,16 @@
         },
         {
           "id": "c",
-          "text": "Gogue"
+          "text": "ninguém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ninguém entrará por ela",
       "feedbackCorrect": "A palavra é ninguém.",
       "feedbackWrong": {
-        "b": "Não é todos.",
-        "c": "Não é Gogue."
+        "a": "Não é \"alguém\". O versículo diz \"ninguém\": ninguém entrará por ela.",
+        "b": "Não é todos."
       },
       "hint": "Veja a proibição.",
       "learningObjective": "Lembrar a proibição.",
@@ -1066,24 +1066,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Rio da vida e folhas"
-        },
-        {
-          "id": "b",
           "text": "Monte Seir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Crocodilo"
+        },
+        {
+          "id": "c",
+          "text": "Rio da vida e folhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suas folhas não murcharão, nem faltarão os seus frutos",
       "feedbackCorrect": "Nos dois, rio e folhas.",
       "feedbackWrong": {
-        "b": "Seir está em 35.",
-        "c": "Crocodilo está em 32."
+        "a": "Seir está em 35.",
+        "b": "Crocodilo está em 32."
       },
       "hint": "Compare rio e folhas.",
       "learningObjective": "Ligar a Apocalipse.",
@@ -1106,7 +1106,7 @@
       "options": [
         {
           "id": "a",
-          "text": "glória do Senhor"
+          "text": "átrio"
         },
         {
           "id": "b",
@@ -1114,16 +1114,16 @@
         },
         {
           "id": "c",
-          "text": "átrio"
+          "text": "glória do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória do Senhor encheu o templo",
       "feedbackCorrect": "A glória encheu.",
       "feedbackWrong": {
-        "b": "Levantou Ezequiel.",
-        "c": "É o lugar."
+        "a": "É o lugar.",
+        "b": "Levantou Ezequiel."
       },
       "hint": "Procure o que enche.",
       "learningObjective": "Tocar a glória.",

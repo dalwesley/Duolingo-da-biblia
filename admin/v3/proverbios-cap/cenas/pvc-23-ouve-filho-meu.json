@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "meu filho"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "caminho"
+          "text": "meu filho"
         },
         {
           "id": "c",
-          "text": "coração"
+          "text": "caminho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ouça, meu filho, e seja sábio",
       "feedbackCorrect": "O chamado é ao filho.",
       "feedbackWrong": {
-        "b": "O caminho é o rumo a guiar.",
-        "c": "O coração é o que se guia."
+        "a": "O coração é o que se guia.",
+        "c": "O caminho é o rumo a guiar."
       },
       "hint": "Vocativo logo após Ouça.",
       "learningObjective": "Identificar o destinatário do chamado.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A verdade"
+          "text": "Os trapos"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Os trapos"
+          "text": "A verdade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Adquira a verdade e não a venda",
       "feedbackCorrect": "O mandato é adquirir a verdade e não a vender.",
       "feedbackWrong": {
+        "a": "Trapos cobrem o sonolento em 23:21.",
         "b": "A pobreza é consequência dos excessos.",
-        "c": "O vinho aparece no aviso da mesa.",
-        "d": "Trapos cobrem o sonolento em 23:21."
+        "c": "O vinho aparece no aviso da mesa."
       },
       "hint": "Primeiro bem listado no versículo.",
       "learningObjective": "Observar o valor da verdade.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pobreza"
+          "text": "folga"
         },
         {
           "id": "b",
-          "text": "honra"
+          "text": "pobreza"
         },
         {
           "id": "c",
-          "text": "folga"
+          "text": "honra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cairão em pobreza",
       "feedbackCorrect": "Eles cairão em pobreza.",
       "feedbackWrong": {
-        "b": "Não promete honra; promete pobreza.",
-        "c": "O texto fala de pobreza, não de folga."
+        "a": "O texto fala de pobreza, não de folga.",
+        "c": "Não promete honra; promete pobreza."
       },
       "hint": "Resultado anunciado após Porque.",
       "learningObjective": "Lembrar a consequência dos excessos.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesa sem risco"
+          "text": "Vinho obrigatório"
         },
         {
           "id": "b",
-          "text": "Companhia molda o fim"
+          "text": "Mesa sem risco"
         },
         {
           "id": "c",
-          "text": "Vinho obrigatório"
+          "text": "Companhia molda o fim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não esteja entre os bebedores de vinho",
       "feedbackCorrect": "Evitar a mesa dos bebedores liga o verso ao tema da companhia.",
       "feedbackWrong": {
-        "a": "O aviso mostra risco, não segurança.",
-        "c": "O texto manda não estar entre eles."
+        "a": "O texto manda não estar entre eles.",
+        "b": "O aviso mostra risco, não segurança."
       },
       "hint": "Pense no efeito da mesa escolhida.",
       "learningObjective": "Ligar 23:20 à escolha de companhia.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "pobreza"
         },
         {
           "id": "b",
-          "text": "pobreza"
+          "text": "Porque"
         },
         {
           "id": "c",
           "text": "trapos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque o beberrão e o comilão cairão em pobreza",
       "feedbackCorrect": "\"Porque\" introduz a causa da pobreza.",
       "feedbackWrong": {
-        "b": "Pobreza é o resultado, não o marcador.",
+        "a": "Pobreza é o resultado, não o marcador.",
         "c": "Trapos cobrem o sonolento."
       },
       "hint": "Palavra que abre o versículo.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o resultado de beber e comer sem freio"
+          "text": "Promete só sonolência sem custo"
         },
         {
           "id": "b",
-          "text": "Garante riqueza aos beberrões"
+          "text": "O excesso traz pobreza e trapos"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Promete só sonolência sem custo"
+          "text": "Garante riqueza aos beberrões"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cairão em pobreza",
       "feedbackCorrect": "O excesso desemboca em pobreza e trapos.",
       "feedbackWrong": {
-        "b": "O texto fala de pobreza, não de riqueza.",
+        "a": "Há custo: pobreza e trapos.",
         "c": "21 confirma o aviso de 20.",
-        "d": "Há custo: pobreza e trapos."
+        "d": "O texto fala de pobreza, não de riqueza."
       },
       "hint": "Una o Porque ao que cai sobre eles.",
       "learningObjective": "Relacionar excesso e consequência.",
@@ -593,11 +593,11 @@
         },
         {
           "id": "b",
-          "text": "honra"
+          "text": "folga"
         },
         {
           "id": "c",
-          "text": "folga"
+          "text": "honra"
         }
       ],
       "correctOptionId": "a",
@@ -605,8 +605,8 @@
       "evidenceSpan": "cobrirá de trapos o homem",
       "feedbackCorrect": "A sonolência cobrirá de trapos o homem.",
       "feedbackWrong": {
-        "b": "Não é honra; são trapos.",
-        "c": "Não é folga; são trapos."
+        "b": "Não é folga; são trapos.",
+        "c": "Não é honra; são trapos."
       },
       "hint": "O que cobre o homem sonolento.",
       "learningObjective": "Lembrar o resultado paralelo à pobreza.",
@@ -641,11 +641,11 @@
         },
         {
           "id": "b",
-          "text": "Vinho sempre santifica"
+          "text": "Mesa sem influência"
         },
         {
           "id": "c",
-          "text": "Mesa sem influência"
+          "text": "Vinho sempre santifica"
         }
       ],
       "correctOptionId": "a",
@@ -653,8 +653,8 @@
       "evidenceSpan": "Não esteja entre os bebedores de vinho",
       "feedbackCorrect": "Os dois textos alertam que a companhia molda o caráter.",
       "feedbackWrong": {
-        "b": "Nenhum santifica o excesso.",
-        "c": "Há influência clara da mesa."
+        "b": "Há influência clara da mesa.",
+        "c": "Nenhum santifica o excesso."
       },
       "hint": "Compare o efeito das companhias.",
       "learningObjective": "Cruzar o aviso das companhias.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seu coração"
-        },
-        {
-          "id": "b",
           "text": "meu filho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "caminhos"
+        },
+        {
+          "id": "c",
+          "text": "seu coração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Dê-me, meu filho, o seu coração",
       "feedbackCorrect": "O pedido central é o coração.",
       "feedbackWrong": {
-        "b": "\"Meu filho\" é o vocativo.",
-        "c": "Os caminhos são onde os olhos se alegram."
+        "a": "\"Meu filho\" é o vocativo.",
+        "b": "Os caminhos são onde os olhos se alegram."
       },
       "hint": "Objeto do verbo Dê-me.",
       "learningObjective": "Sustentar o pedido do coração.",
@@ -753,29 +753,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Entregar o coração guarda dos caminhos da cova"
+          "text": "A verdade pode ser vendida sem risco"
         },
         {
           "id": "b",
-          "text": "A sedução é inofensiva se o coração for dado"
-        },
-        {
-          "id": "c",
           "text": "Basta ouvir sem entregar o coração"
         },
         {
+          "id": "c",
+          "text": "A sedução é inofensiva se o coração for dado"
+        },
+        {
           "id": "d",
-          "text": "A verdade pode ser vendida sem risco"
+          "text": "Entregar o coração guarda dos caminhos da cova"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Dê-me, meu filho, o seu coração",
       "feedbackCorrect": "O coração entregue e a cova profunda formam o contraste do fim.",
       "feedbackWrong": {
-        "b": "A cova mostra risco real.",
-        "c": "O pedido é o coração, não só ouvir.",
-        "d": "23:23 proíbe vender a verdade."
+        "a": "23:23 proíbe vender a verdade.",
+        "b": "O pedido é o coração, não só ouvir.",
+        "c": "A cova mostra risco real."
       },
       "hint": "Una o pedido do coração à cova.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "coração"
+          "text": "prata"
         },
         {
           "id": "b",
@@ -854,16 +854,16 @@
         },
         {
           "id": "c",
-          "text": "prata"
+          "text": "coração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seu coração",
       "feedbackCorrect": "O termo teológico do pedido é o coração.",
       "feedbackWrong": {
-        "b": "Não pede vinho; pede o coração.",
-        "c": "Não pede prata; pede o coração."
+        "a": "Não pede prata; pede o coração.",
+        "b": "Não pede vinho; pede o coração."
       },
       "hint": "Objeto após Dê-me.",
       "learningObjective": "Lembrar o termo do pedido.",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Guarda o coração"
+          "text": "Venda a verdade"
         },
         {
           "id": "b",
-          "text": "Venda a verdade"
+          "text": "Guarda o coração"
         },
         {
           "id": "c",
           "text": "Busque só vinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o seu coração",
       "feedbackCorrect": "Nos dois textos o coração é o centro a entregar e guardar.",
       "feedbackWrong": {
-        "b": "A verdade não se vende.",
+        "a": "A verdade não se vende.",
         "c": "O tema é o coração, não o vinho."
       },
       "hint": "Compare o papel do coração.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia Atos 20:28: o Espírito Santo os designou bispos."
       },
-      "hint": "Procure quem designou os bispos.",
+      "hint": "O rebanho foi comprado com o próprio sangue.",
       "learningObjective": "Observar a origem do pastoreio.",
       "evidence": [
         "Atos 20:28"
@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "dar"
+          "text": "recordar"
         },
         {
           "id": "c",
-          "text": "recordar"
+          "text": "dar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mais bem-aventurado é dar do que receber",
       "feedbackCorrect": "Dar é a ação mais bem-aventurada, segundo Jesus.",
       "feedbackWrong": {
         "a": "Receber é o contraste; a bem-aventurança está em dar.",
-        "c": "Recordar é o que Paulo pede; a ação de Jesus é dar."
+        "b": "Recordar é o que Paulo pede; a ação de Jesus é dar."
       },
       "hint": "Olhe a comparação na frase citada de Jesus.",
       "learningObjective": "Identificar a ação exaltada por Jesus.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz sem nenhuma ameaça"
+          "text": "Anjos que pastoreiam no lugar deles"
         },
         {
           "id": "b",
-          "text": "Anjos que pastoreiam no lugar deles"
+          "text": "Tesouros de prata e ouro"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Tesouros de prata e ouro"
+          "text": "Paz sem nenhuma ameaça"
         }
       ],
       "correctOptionId": "c",
@@ -265,9 +265,9 @@
       "evidenceSpan": "surgirão entre vocês lobos vorazes que não pouparão o rebanho",
       "feedbackCorrect": "Paulo avisa: lobos vorazes virão e não pouparão o rebanho.",
       "feedbackWrong": {
-        "a": "Há aviso claro de ameaça ao rebanho.",
-        "b": "O texto fala de lobos, não de anjos pastores.",
-        "d": "Paulo diz que não cobiçou prata nem ouro."
+        "a": "O texto fala de lobos, não de anjos pastores.",
+        "b": "Paulo diz que não cobiçou prata nem ouro.",
+        "d": "Há aviso claro de ameaça ao rebanho."
       },
       "hint": "Leia a imagem usada no aviso.",
       "learningObjective": "Observar o perigo anunciado.",
@@ -335,11 +335,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ouro"
+          "text": "templo"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "ouro"
         },
         {
           "id": "c",
@@ -351,8 +351,8 @@
       "evidenceSpan": "comprou com seu próprio sangue",
       "feedbackCorrect": "A igreja foi comprada com o próprio sangue.",
       "feedbackWrong": {
-        "a": "Não foi ouro: foi sangue.",
-        "b": "Não foi templo: foi sangue."
+        "a": "Não foi templo: foi sangue.",
+        "b": "Não foi ouro: foi sangue."
       },
       "hint": "É o preço da compra no fim do versículo.",
       "learningObjective": "Lembrar o preço da igreja.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dar traz maior bem-aventurança"
-        },
-        {
-          "id": "b",
           "text": "Receber é melhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ignorar os necessitados"
+        },
+        {
+          "id": "c",
+          "text": "Dar traz maior bem-aventurança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mais bem-aventurado é dar do que receber",
       "feedbackCorrect": "A palavra de Jesus define o tom do cuidado: dar.",
       "feedbackWrong": {
-        "b": "Jesus diz o contrário.",
-        "c": "Paulo manda socorrer os necessitados."
+        "a": "Jesus diz o contrário.",
+        "b": "Paulo manda socorrer os necessitados."
       },
       "hint": "Compare dar e receber na citação.",
       "learningObjective": "Ligar a citação ao cuidado do rebanho.",
@@ -477,7 +477,7 @@
         "b": "\"Vigilantes\" é a ordem; o marcador da conclusão é \"Portanto\".",
         "c": "As lágrimas mostram o tom; o marcador é \"Portanto\"."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note a conclusão que chama à vigilância.",
       "learningObjective": "Reconhecer o marcador de conclusão.",
       "evidence": [
         "Atos 20:31"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pastorear porque o Espírito designou e Deus comprou a igreja"
+          "text": "Comprar a igreja com ouro e prata"
         },
         {
           "id": "b",
-          "text": "Abandonar o rebanho após a partida de Paulo"
-        },
-        {
-          "id": "c",
           "text": "Cuidar só de si, nunca do rebanho"
         },
         {
+          "id": "c",
+          "text": "Pastorear por designação e compra de Deus"
+        },
+        {
           "id": "d",
-          "text": "Comprar a igreja com ouro e prata"
+          "text": "Abandonar o rebanho após a partida de Paulo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Espírito Santo os designou bispos, para pastorear a igreja de Deus",
       "feedbackCorrect": "A designação do Espírito e o sangue de Deus sustentam o pastoreio.",
       "feedbackWrong": {
-        "b": "O texto manda pastorear, não abandonar.",
-        "c": "Cuidem de vocês e de todo o rebanho.",
-        "d": "A compra foi com sangue, não com ouro."
+        "a": "A compra foi com sangue, não com ouro.",
+        "b": "Cuidem de vocês e de todo o rebanho.",
+        "d": "O texto manda pastorear, não abandonar."
       },
       "hint": "Junte designação e compra no mesmo versículo.",
       "learningObjective": "Relacionar designação e pastoreio.",
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "graça"
         },
         {
           "id": "b",
-          "text": "graça"
+          "text": "ira"
         },
         {
           "id": "c",
           "text": "sorte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "à palavra da Sua graça",
       "feedbackCorrect": "A encomenda é à palavra da graça, que edifica.",
       "feedbackWrong": {
-        "a": "Não é ira: é graça.",
+        "b": "Não é ira: é graça.",
         "c": "Não é sorte: é graça."
       },
       "hint": "É a palavra que edifica e concede herança.",
@@ -636,11 +636,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A palavra é inútil"
+          "text": "A palavra some"
         },
         {
           "id": "b",
-          "text": "A palavra some"
+          "text": "A palavra é inútil"
         },
         {
           "id": "c",
@@ -652,8 +652,8 @@
       "evidenceSpan": "palavra da Sua graça, que tem poder para edificá-los",
       "feedbackCorrect": "A palavra que prevalece em Éfeso é a graça que edifica na despedida.",
       "feedbackWrong": {
-        "a": "Ela edifica e concede herança.",
-        "b": "Os dois textos exaltam o poder da palavra."
+        "a": "Os dois textos exaltam o poder da palavra.",
+        "b": "Ela edifica e concede herança."
       },
       "hint": "Pense no poder da palavra nos dois textos.",
       "learningObjective": "Relacionar prevalência e encomenda à graça.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "igreja de Deus"
+          "text": "próprio sangue"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "próprio sangue"
+          "text": "igreja de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para pastorear a igreja de Deus",
       "feedbackCorrect": "O objeto do pastoreio é a igreja de Deus, comprada com sangue.",
       "feedbackWrong": {
-        "b": "Os lobos são a ameaça, não o rebanho a pastorear.",
-        "c": "O sangue é o preço; o rebanho é a igreja de Deus."
+        "a": "O sangue é o preço; o rebanho é a igreja de Deus.",
+        "b": "Os lobos são a ameaça, não o rebanho a pastorear."
       },
       "hint": "Procure o objeto do verbo pastorear.",
       "learningObjective": "Tocar o trecho que sustenta o cuidado.",
@@ -752,28 +752,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Pastorear com vigilância e dar como Jesus ensinou"
-        },
-        {
-          "id": "b",
           "text": "Receber é mais feliz do que dar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Líderes podem descuidoar o rebanho"
+        },
+        {
+          "id": "c",
+          "text": "Vigiar o rebanho e dar como Jesus"
         },
         {
           "id": "d",
           "text": "Não haverá ameaça interna à igreja"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mais bem-aventurado é dar do que receber",
       "feedbackCorrect": "Cuidado, vigilância e o dar: esse é o perfil da despedida.",
       "feedbackWrong": {
-        "b": "Jesus diz o contrário.",
-        "c": "O texto manda cuidar de si e do rebanho.",
+        "a": "Jesus diz o contrário.",
+        "b": "O texto manda cuidar de si e do rebanho.",
         "d": "Paulo avisa lobos e homens entre eles."
       },
       "hint": "Junte pastorear, vigilância e a citação de Jesus.",
@@ -844,11 +844,11 @@
       "options": [
         {
           "id": "a",
-          "text": "mercado"
+          "text": "império"
         },
         {
           "id": "b",
-          "text": "império"
+          "text": "mercado"
         },
         {
           "id": "c",
@@ -860,8 +860,8 @@
       "evidenceSpan": "de todo o rebanho sobre o qual o Espírito Santo os designou bispos",
       "feedbackCorrect": "O rebanho é a igreja confiada aos bispos.",
       "feedbackWrong": {
-        "a": "Não é mercado: é rebanho.",
-        "b": "Não é império: é rebanho."
+        "a": "Não é império: é rebanho.",
+        "b": "Não é mercado: é rebanho."
       },
       "hint": "É a imagem do povo de Deus no versículo.",
       "learningObjective": "Lembrar o termo teológico do cuidado.",
@@ -892,11 +892,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandono do ministério"
+          "text": "Busca de prata e ouro"
         },
         {
           "id": "b",
-          "text": "Busca de prata e ouro"
+          "text": "Abandono do ministério"
         },
         {
           "id": "c",
@@ -908,8 +908,8 @@
       "evidenceSpan": "palavra da Sua graça",
       "feedbackCorrect": "O ministério do evangelho da graça e a encomenda à palavra da graça são o mesmo fio.",
       "feedbackWrong": {
-        "a": "Paulo completa a carreira; não abandona o chamado.",
-        "b": "Ele não cobiçou prata nem ouro."
+        "a": "Ele não cobiçou prata nem ouro.",
+        "b": "Paulo completa a carreira; não abandona o chamado."
       },
       "hint": "Procure a palavra graça nos dois textos.",
       "learningObjective": "Ligar o ministério à encomenda da graça.",

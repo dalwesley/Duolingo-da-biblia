@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o começo de 10:2: o anjo tinha na mão um livrinho aberto."
       },
-      "hint": "Olhe o começo do versículo.",
+      "hint": "Note o livrinho na mão e os pés sobre mar e terra.",
       "learningObjective": "Observar o livrinho aberto na mão do anjo.",
       "evidence": [
         "Apocalipse 10:2"
@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nuvem"
-        },
-        {
-          "id": "b",
           "text": "arco-íris"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "colunas de fogo"
+        },
+        {
+          "id": "c",
+          "text": "nuvem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "envolto em nuvem",
       "feedbackCorrect": "O anjo desce \"envolto em nuvem\": é ela que o cobre.",
       "feedbackWrong": {
-        "b": "O arco-íris está por cima da cabeça dele, e não o envolve.",
-        "c": "As colunas de fogo são as pernas do anjo, e não o que o envolve."
+        "a": "O arco-íris está por cima da cabeça dele, e não o envolve.",
+        "b": "As colunas de fogo são as pernas do anjo, e não o que o envolve."
       },
       "hint": "Procure o que cobre o anjo ao descer.",
       "learningObjective": "Observar como o anjo aparece ao descer do céu.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Apontou-a para a terra"
-        },
-        {
-          "id": "b",
           "text": "Pousou-a sobre o livrinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Estendeu-a sobre o mar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Levantou-a para o céu"
+        },
+        {
+          "id": "d",
+          "text": "Apontou-a para a terra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levantou a mão direita para o céu",
       "feedbackCorrect": "O anjo levanta a mão para o céu, o gesto de quem vai jurar.",
       "feedbackWrong": {
-        "a": "A mão vai para o céu, e não para a terra, onde está seu pé esquerdo.",
-        "b": "O livrinho está na outra mão do anjo; a mão direita sobe ao céu.",
-        "c": "O anjo está em pé sobre o mar; a mão direita sobe ao céu."
+        "a": "O livrinho está na outra mão do anjo; a mão direita sobe ao céu.",
+        "b": "O anjo está em pé sobre o mar; a mão direita sobe ao céu.",
+        "d": "A mão vai para o céu, e não para a terra, onde está seu pé esquerdo."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Em pé sobre mar e terra, ele presta juramento ao Criador.",
       "learningObjective": "Observar o gesto do anjo antes do juramento.",
       "evidence": [
         "Apocalipse 10:5"
@@ -335,11 +335,11 @@
       "options": [
         {
           "id": "a",
-          "text": "doze"
+          "text": "três"
         },
         {
           "id": "b",
-          "text": "três"
+          "text": "doze"
         },
         {
           "id": "c",
@@ -351,8 +351,8 @@
       "evidenceSpan": "os sete trovões emitiram suas próprias vozes",
       "feedbackCorrect": "Foram os sete trovões que emitiram suas próprias vozes.",
       "feedbackWrong": {
-        "a": "Doze é número das tribos; aqui são sete trovões.",
-        "b": "O texto fala de sete trovões, e não de três."
+        "a": "O texto fala de sete trovões, e não de três.",
+        "b": "Doze é número das tribos; aqui são sete trovões."
       },
       "hint": "O número se repete no versículo seguinte.",
       "learningObjective": "Lembrar quantos trovões falaram.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "Releia 10:4: a voz do céu manda guardar em segredo e não escrever."
       },
-      "hint": "Repare no que a voz do céu manda fazer.",
+      "hint": "Ele já ia anotar o estrondo, mas a ordem muda o plano.",
       "learningObjective": "Compreender a ordem de guardar segredo sobre os trovões.",
       "evidence": [
         "Apocalipse 10:4"
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "segredo"
         },
         {
           "id": "c",
-          "text": "segredo"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu ia escrevê-las, mas ouvi uma voz do céu",
       "feedbackCorrect": "\"Mas\" marca a virada: João ia escrever, e a voz do céu o interrompe.",
       "feedbackWrong": {
         "a": "\"Ia\" mostra a intenção de João, e não a virada.",
-        "c": "\"Segredo\" é o que a voz manda guardar, e não a palavra de virada."
+        "b": "\"Segredo\" é o que a voz manda guardar, e não a palavra de virada."
       },
       "hint": "Procure a palavra curta entre a intenção e a voz.",
       "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O anjo jura pelo Criador de tudo, e isso dá peso ao que promete"
-        },
-        {
-          "id": "b",
-          "text": "O anjo jura por si mesmo, como dono do mar e da terra"
-        },
-        {
-          "id": "c",
           "text": "O Criador jura obedecer ao anjo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O anjo jura pelo Criador de tudo, e isso dá peso ao que promete"
+        },
+        {
+          "id": "c",
           "text": "O juramento só vale enquanto a terra existir"
+        },
+        {
+          "id": "d",
+          "text": "O anjo jura por si mesmo, como dono do mar e da terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "jurou por Aquele que vive pelos séculos dos séculos",
       "feedbackCorrect": "Jurar pelo Criador eterno de tudo dá ao anúncio a maior garantia possível.",
       "feedbackWrong": {
-        "b": "O anjo pisa o mar e a terra, mas jura por Aquele que vive para sempre.",
-        "c": "O anjo é quem jura, e jura por Deus; Deus não jura obediência a ele.",
-        "d": "O texto jura por Aquele que vive pelos séculos dos séculos, e não por algo passageiro."
+        "a": "O anjo é quem jura, e jura por Deus; Deus não jura obediência a ele.",
+        "c": "O texto jura por Aquele que vive pelos séculos dos séculos, e não por algo passageiro.",
+        "d": "O anjo pisa o mar e a terra, mas jura por Aquele que vive para sempre."
       },
       "hint": "Veja por quem o anjo jura e o que isso garante.",
       "learningObjective": "Relacionar o juramento com o Deus criador.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
-        },
-        {
-          "id": "b",
           "text": "conforme"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "quando"
+        },
+        {
+          "id": "c",
+          "text": "porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "conforme foi anunciado aos seus servos",
       "feedbackCorrect": "\"Conforme\" liga o cumprimento ao anúncio: Deus faz o que disse aos profetas.",
       "feedbackWrong": {
-        "a": "\"Porque\" daria uma razão; o texto diz que o cumprimento segue o anúncio.",
-        "c": "\"Quando\" marca tempo; aqui a palavra liga o cumprimento ao que foi anunciado."
+        "b": "\"Quando\" marca tempo; aqui a palavra liga o cumprimento ao que foi anunciado.",
+        "c": "\"Porque\" daria uma razão; o texto diz que o cumprimento segue o anúncio."
       },
       "hint": "A palavra liga o cumprimento ao que foi dito antes.",
       "learningObjective": "Compreender que o cumprimento segue o anúncio dos profetas.",
@@ -756,25 +756,25 @@
         },
         {
           "id": "b",
-          "text": "O plano se cumpre como Deus anunciou aos profetas"
-        },
-        {
-          "id": "c",
           "text": "O plano depende de uma decisão dos anjos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O plano é um segredo que nenhum profeta conheceu"
+        },
+        {
+          "id": "d",
+          "text": "O plano se cumpre como Deus anunciou aos profetas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "cumprir-se-á, então, o mistério de Deus",
       "feedbackCorrect": "O mistério de Deus se cumpre, e isso confirma o que os profetas anunciaram.",
       "feedbackWrong": {
         "a": "Nada é refeito: o mistério se cumpre como foi anunciado.",
-        "c": "Os anjos tocam a trombeta, mas é o mistério de Deus que se cumpre.",
-        "d": "O texto diz o contrário: foi anunciado aos servos de Deus, os profetas."
+        "b": "Os anjos tocam a trombeta, mas é o mistério de Deus que se cumpre.",
+        "c": "O texto diz o contrário: foi anunciado aos servos de Deus, os profetas."
       },
       "hint": "Veja a quem o texto diz que o plano foi anunciado.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o plano de Deus.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Siga a Bíblia: juramento em Daniel (12:7), o de Ap 10:6 e o cumprimento em 10:7."
       },
-      "hint": "Siga a ordem da Bíblia: Daniel, depois Apocalipse.",
+      "hint": "Pense no mistério anunciado ligado ao juramento eterno.",
       "learningObjective": "Ver o juramento do anjo como parte de um fio que vem de Daniel.",
       "evidence": [
         "Apocalipse 10:6",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "castigo"
+          "text": "reino"
         },
         {
           "id": "b",
@@ -852,7 +852,7 @@
         },
         {
           "id": "c",
-          "text": "reino"
+          "text": "castigo"
         }
       ],
       "correctOptionId": "b",
@@ -860,8 +860,8 @@
       "evidenceSpan": "o mistério de Deus",
       "feedbackCorrect": "\"Mistério\" é o plano de Deus, que parecia oculto e agora se cumpre.",
       "feedbackWrong": {
-        "a": "O texto não fala de castigo, mas do mistério de Deus.",
-        "c": "O reino é tema do capítulo seguinte; aqui o termo é \"mistério\"."
+        "a": "O reino é tema do capítulo seguinte; aqui o termo é \"mistério\".",
+        "c": "O texto não fala de castigo, mas do mistério de Deus."
       },
       "hint": "É o termo para o plano que Deus mantinha oculto.",
       "learningObjective": "Lembrar o termo que carrega o sentido do cumprimento.",

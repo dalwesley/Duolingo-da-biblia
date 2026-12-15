@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "candelabro"
+          "text": "palácio"
         },
         {
           "id": "b",
@@ -213,7 +213,7 @@
         },
         {
           "id": "c",
-          "text": "palácio"
+          "text": "candelabro"
         }
       ],
       "correctOptionId": "b",
@@ -221,8 +221,8 @@
       "evidenceSpan": "apareceram dedos de uma mão humana, que escreviam",
       "feedbackCorrect": "Apareceram dedos de uma mão humana escrevendo.",
       "feedbackWrong": {
-        "a": "\"Candelabro\" indica o lugar, não o que escreve.",
-        "c": "\"Palácio\" é o cenário, não o que escreve."
+        "a": "\"Palácio\" é o cenário, não o que escreve.",
+        "c": "\"Candelabro\" indica o lugar, não o que escreve."
       },
       "hint": "Procure o que apareceu diante do candelabro.",
       "learningObjective": "Identificar o que escreve na parede.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aos deuses de ouro e pedra"
+          "text": "Ao Deus de Jerusalém"
         },
         {
           "id": "b",
-          "text": "Somente a Belsazar"
-        },
-        {
-          "id": "c",
           "text": "Aos profetas de Judá"
         },
         {
+          "id": "c",
+          "text": "Somente a Belsazar"
+        },
+        {
           "id": "d",
-          "text": "Ao Deus de Jerusalém"
+          "text": "Deuses de ouro e pedra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "louvaram os deuses de ouro, de prata, de bronze, de ferro, de madeira e de pedra",
       "feedbackCorrect": "Louvaram deuses de ouro, prata, bronze, ferro, madeira e pedra.",
       "feedbackWrong": {
-        "b": "O louvor é aos deuses materiais.",
-        "c": "Não há louvor a profetas neste versículo.",
-        "d": "O texto aponta ídolos, não o Deus de Jerusalém."
+        "a": "O texto aponta ídolos, não o Deus de Jerusalém.",
+        "b": "Não há louvor a profetas neste versículo.",
+        "c": "O louvor é aos deuses materiais."
       },
       "hint": "Veja o objeto do louvor.",
       "learningObjective": "Observar o louvor idólatra.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "mercado"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "mercado"
+          "text": "templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "havia retirado do templo que estava em Jerusalém",
       "feedbackCorrect": "Os utensílios vieram do templo em Jerusalém.",
       "feedbackWrong": {
-        "b": "\"Palácio\" não é a origem em 5:2.",
-        "c": "\"Mercado\" não aparece em 5:2."
+        "a": "\"Mercado\" não aparece em 5:2.",
+        "b": "\"Palácio\" não é a origem em 5:2."
       },
       "hint": "É o lugar sagrado nomeado no versículo.",
       "learningObjective": "Lembrar a origem dos utensílios.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sábios"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "sábios"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas não puderam ler a inscrição",
       "feedbackCorrect": "\"Mas\" marca: entraram, porém não puderam ler.",
       "feedbackWrong": {
-        "a": "\"Sábios\" são os agentes, não o marcador.",
-        "b": "\"Rei\" é o destinatário, não o marcador."
+        "b": "\"Sábios\" são os agentes, não o marcador.",
+        "c": "\"Rei\" é o destinatário, não o marcador."
       },
       "hint": "É a palavra curta antes de \"não puderam\".",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A escrita elogia os deuses de ouro"
+          "text": "O louvor idólatra é seguido na hora pela escrita"
         },
         {
           "id": "b",
-          "text": "O louvor idólatra é seguido na hora pela escrita"
+          "text": "A escrita elogia os deuses de ouro"
         },
         {
           "id": "c",
@@ -513,12 +513,12 @@
           "text": "O rei interrompe o banquete antes de qualquer sinal"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Na mesma hora, apareceram dedos de uma mão humana",
       "feedbackCorrect": "O louvor aos ídolos é seguido, na mesma hora, pela escrita na parede.",
       "feedbackWrong": {
-        "a": "A escrita traz terror, não elogio.",
+        "b": "A escrita traz terror, não elogio.",
         "c": "Os sábios são chamados depois.",
         "d": "O sinal vem durante o banquete."
       },
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ano"
+          "text": "hora"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "hora"
+          "text": "ano"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Na mesma hora, apareceram dedos",
       "feedbackCorrect": "\"Hora\" carrega a imediatidade do juízo.",
       "feedbackWrong": {
-        "a": "O texto diz \"hora\", não ano.",
-        "b": "O texto diz \"hora\", não semana."
+        "b": "O texto diz \"hora\", não semana.",
+        "c": "O texto diz \"hora\", não ano."
       },
       "hint": "Está na expressão \"Na mesma...\".",
       "learningObjective": "Lembrar o marcador de tempo.",
@@ -716,20 +716,20 @@
         },
         {
           "id": "b",
-          "text": "joelhos batiam"
+          "text": "sábios"
         },
         {
           "id": "c",
-          "text": "sábios"
+          "text": "joelhos batiam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seus joelhos batiam um contra o outro",
       "feedbackCorrect": "Os joelhos batiam: o terror é corporal.",
       "feedbackWrong": {
         "a": "\"Púrpura\" é a recompensa prometida depois.",
-        "c": "\"Sábios\" aparecem em 5:7, não neste terror."
+        "b": "\"Sábios\" aparecem em 5:7, não neste terror."
       },
       "hint": "Procure a ação dos joelhos.",
       "learningObjective": "Sustentar com o texto o terror do rei.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A escrita é só entretenimento real"
-        },
-        {
-          "id": "b",
-          "text": "Os vasos do templo não têm importância"
-        },
-        {
-          "id": "c",
           "text": "Profanar o santo traz juízo imediato"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ídolos protegem o rei no banquete"
+        },
+        {
+          "id": "c",
+          "text": "Os vasos do templo não têm importância"
+        },
+        {
+          "id": "d",
+          "text": "A escrita é só entretenimento real"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Na mesma hora, apareceram dedos de uma mão humana",
       "feedbackCorrect": "Profanar o santo e louvar ídolos traz o juízo escrito na parede.",
       "feedbackWrong": {
-        "a": "A escrita produz terror e angústia.",
-        "b": "O texto destaca a origem no templo.",
-        "d": "O rei fica aterrorizado, não protegido."
+        "b": "O rei fica aterrorizado, não protegido.",
+        "c": "O texto destaca a origem no templo.",
+        "d": "A escrita produz terror e angústia."
       },
       "hint": "Compare cada opção com 5:4–6.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dança"
-        },
-        {
-          "id": "b",
           "text": "música"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "interpretação"
+        },
+        {
+          "id": "c",
+          "text": "dança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ler esta escritura e me declarar a sua interpretação",
       "feedbackCorrect": "O rei exige a interpretação da escritura.",
       "feedbackWrong": {
-        "a": "\"Dança\" não aparece em 5:7.",
-        "b": "\"Música\" não é o pedido em 5:7."
+        "a": "\"Música\" não é o pedido em 5:7.",
+        "c": "\"Dança\" não aparece em 5:7."
       },
       "hint": "É o que ele quer declarado.",
       "learningObjective": "Lembrar o termo do sentido da escrita.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Templo sem santidade"
+          "text": "Glória não a ídolos"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Glória não a ídolos"
+          "text": "Templo sem santidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "louvaram os deuses de ouro, de prata, de bronze, de ferro, de madeira e de pedra",
       "feedbackCorrect": "Isaías: Deus não dá glória a ídolos; Belsazar louva ídolos.",
       "feedbackWrong": {
-        "a": "O templo é tratado como santo e profanado.",
-        "b": "Os textos não legitimam louvor a ídolos."
+        "b": "Os textos não legitimam louvor a ídolos.",
+        "c": "O templo é tratado como santo e profanado."
       },
       "hint": "Compare glória e ídolos.",
       "learningObjective": "Ligar o louvor idólatra à glória exclusiva de Deus.",

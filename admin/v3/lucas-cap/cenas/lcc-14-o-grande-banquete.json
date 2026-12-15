@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente quem preparou a ceia na casa"
+          "text": "Gente pobre, aleijada, cega e coxa"
         },
         {
           "id": "b",
-          "text": "Amigos, irmãos e vizinhos ricos"
-        },
-        {
-          "id": "c",
           "text": "Os três que deram desculpas antes"
         },
         {
+          "id": "c",
+          "text": "Amigos, irmãos e vizinhos ricos"
+        },
+        {
           "id": "d",
-          "text": "Gente pobre, aleijada, cega e coxa"
+          "text": "Somente quem preparou a ceia na casa"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os pobres, os aleijados, os cegos e os coxos",
       "feedbackCorrect": "Irado, o dono manda trazer pobres, aleijados, cegos e coxos.",
       "feedbackWrong": {
-        "a": "O servo é quem sai; ele não é o grupo a ser trazido.",
-        "b": "Amigos e vizinhos ricos não são o grupo desta ordem.",
-        "c": "Esses três se desculparam; a nova ordem busca outra gente."
+        "b": "Esses três se desculparam; a nova ordem busca outra gente.",
+        "c": "Amigos e vizinhos ricos não são o grupo desta ordem.",
+        "d": "O servo é quem sai; ele não é o grupo a ser trazido."
       },
       "hint": "Olhe a lista no fim da ordem do dono.",
       "learningObjective": "Reconhecer quem o dono manda trazer depois das desculpas.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "adiado"
+          "text": "cancelado"
         },
         {
           "id": "c",
-          "text": "cancelado"
+          "text": "adiado"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "tudo já está preparado",
       "feedbackCorrect": "O servo anuncia que tudo já está preparado na hora da ceia.",
       "feedbackWrong": {
-        "b": "Nada no versículo fala em adiamento; a ceia já está pronta.",
-        "c": "A ceia não é cancelada; o servo diz que tudo já está pronto."
+        "b": "A ceia não é cancelada; o servo diz que tudo já está pronto.",
+        "c": "Nada no versículo fala em adiamento; a ceia já está pronta."
       },
       "hint": "Ouça o aviso do servo sobre a ceia naquela hora.",
       "learningObjective": "Lembrar que a ceia já está pronta quando o servo chama.",
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "ao voltar"
+          "text": "Então"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "ao voltar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, o dono da casa, irado",
       "feedbackCorrect": "Então marca a virada: depois do relato, o dono dá nova ordem.",
       "feedbackWrong": {
         "a": "Irado descreve o dono; a virada da ordem vem na palavra anterior.",
-        "b": "Ao voltar situa o servo; a nova ordem é introduzida em seguida."
+        "c": "Ao voltar situa o servo; a nova ordem é introduzida em seguida."
       },
       "hint": "Procure a palavra curta entre o relato do servo e a ordem.",
       "learningObjective": "Reconhecer o marcador que introduz a nova ordem do dono.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "Eles provam a ceia quando sobra lugar"
+          "text": "O servo volta e aceita as desculpas"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "O servo volta e aceita as desculpas"
+          "text": "Eles provam a ceia quando sobra lugar"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "nenhum daqueles homens que foram convidados provará a minha ceia",
       "feedbackCorrect": "O senhor declara que nenhum daqueles homens provará a ceia.",
       "feedbackWrong": {
-        "b": "O texto não promete ceia a eles quando sobra lugar.",
+        "b": "O servo não volta para aceitar desculpas; a ceia segue sem eles.",
         "c": "Eles não entram depois; o senhor diz que não provarão a ceia.",
-        "d": "O servo não volta para aceitar desculpas; a ceia segue sem eles."
+        "d": "O texto não promete ceia a eles quando sobra lugar."
       },
       "hint": "Leia a declaração final sobre os homens convidados.",
       "learningObjective": "Compreender o resultado da recusa para os primeiros convidados.",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esvazie"
+          "text": "feche"
         },
         {
           "id": "b",
@@ -598,7 +598,7 @@
         },
         {
           "id": "c",
-          "text": "feche"
+          "text": "esvazie"
         }
       ],
       "correctOptionId": "b",
@@ -606,8 +606,8 @@
       "evidenceSpan": "a minha casa se encha",
       "feedbackCorrect": "O propósito da ordem é que a casa se encha de gente.",
       "feedbackWrong": {
-        "a": "O movimento é lotar a casa, não esvaziá-la.",
-        "c": "O senhor não manda fechar a casa; manda que ela fique cheia."
+        "a": "O senhor não manda fechar a casa; manda que ela fique cheia.",
+        "c": "O movimento é lotar a casa, não esvaziá-la."
       },
       "hint": "Veja o verbo no fim, sobre o que a casa deve fazer.",
       "learningObjective": "Lembrar o verbo que carrega o propósito da nova ordem.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Desculpas encerram a festa"
+          "text": "Pobres chamados ao banquete"
         },
         {
           "id": "c",
-          "text": "Pobres chamados ao banquete"
+          "text": "Desculpas encerram a festa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os pobres, os aleijados, os cegos e os coxos",
       "feedbackCorrect": "Jesus já mandou chamar os pobres ao banquete; o dono faz isso.",
       "feedbackWrong": {
         "a": "O elo não é os ricos à mesa; Jesus manda chamar os pobres.",
-        "b": "As desculpas não ligam os dois versos; o elo é quem é chamado."
+        "c": "As desculpas não ligam os dois versos; o elo é quem é chamado."
       },
       "hint": "Compare a lista de Lucas 14:13 com a ordem do dono.",
       "learningObjective": "Relacionar a ordem do dono ao que Jesus acabou de ensinar.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o senhor"
-        },
-        {
-          "id": "b",
           "text": "minha casa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pelos caminhos"
+        },
+        {
+          "id": "c",
+          "text": "o senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que a minha casa se encha",
       "feedbackCorrect": "O senhor quer a própria casa cheia; esse é o fim da ordem.",
       "feedbackWrong": {
-        "a": "O senhor é quem ordena, não o que deve ficar cheio.",
-        "c": "Os caminhos são o trajeto do servo, não o que se enche."
+        "b": "Os caminhos são o trajeto do servo, não o que se enche.",
+        "c": "O senhor é quem ordena, não o que deve ficar cheio."
       },
       "hint": "Olhe o fim da frase, o lugar que deve ficar cheio.",
       "learningObjective": "Localizar no texto o que sustenta a leitura de uma casa cheia.",
@@ -754,28 +754,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os primeiros chamados provam a ceia"
+          "text": "A casa se enche com quem foi buscado fora"
         },
         {
           "id": "b",
-          "text": "As desculpas obrigam o dono a esperar"
+          "text": "Só os primeiros chamados provam a ceia"
         },
         {
           "id": "c",
-          "text": "A casa se enche com quem foi buscado fora"
+          "text": "As desculpas obrigam o dono a esperar"
         },
         {
           "id": "d",
           "text": "A recusa dos primeiros encerra a ceia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que a minha casa se encha",
       "feedbackCorrect": "A casa se enche com quem foi buscado; os primeiros ficam de fora.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: os primeiros não provarão a ceia.",
-        "b": "O dono não espera; irado, manda buscar outra gente logo.",
+        "b": "O texto diz o contrário: os primeiros não provarão a ceia.",
+        "c": "O dono não espera; irado, manda buscar outra gente logo.",
         "d": "A recusa não encerra a ceia; o dono manda encher a casa."
       },
       "hint": "Compare cada leitura com o fim da ordem e com a declaração.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "servos"
+          "text": "convidados"
         },
         {
           "id": "b",
-          "text": "vizinhos"
+          "text": "servos"
         },
         {
           "id": "c",
-          "text": "convidados"
+          "text": "vizinhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "homens que foram convidados",
       "feedbackCorrect": "Convidados nomeia os primeiros, e nenhum deles provará a ceia.",
       "feedbackWrong": {
-        "a": "O servo obedece; quem fica de fora são os que foram chamados.",
-        "b": "O texto não fala de vizinhos aqui; fala dos que foram chamados."
+        "b": "O servo obedece; quem fica de fora são os que foram chamados.",
+        "c": "O texto não fala de vizinhos aqui; fala dos que foram chamados."
       },
       "hint": "É o particípio que qualifica aqueles homens.",
       "learningObjective": "Lembrar o termo que nomeia quem fica de fora da ceia.",
@@ -898,20 +898,20 @@
         },
         {
           "id": "b",
-          "text": "Festa restrita aos dignos"
+          "text": "Convite sai aos caminhos"
         },
         {
           "id": "c",
-          "text": "Convite sai aos caminhos"
+          "text": "Festa restrita aos dignos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pelos caminhos e atalhos",
       "feedbackCorrect": "Os dois mandam ir aos caminhos e chamar quem estiver por lá.",
       "feedbackWrong": {
         "a": "Os dois abrem o chamado a quem está fora; nenhum fecha a casa.",
-        "b": "Nenhum dos dois restringe a festa a um grupo especial; o elo é o chamado."
+        "c": "Nenhum dos dois restringe a festa a um grupo especial; o elo é o chamado."
       },
       "hint": "Veja para onde os servos são enviados nos dois textos.",
       "learningObjective": "Ligar a ordem de Lucas ao envio dos servos em Mateus.",

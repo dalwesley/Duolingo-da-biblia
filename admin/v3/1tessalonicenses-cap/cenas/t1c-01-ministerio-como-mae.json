@@ -208,11 +208,11 @@
         },
         {
           "id": "b",
-          "text": "homens"
+          "text": "evangelho"
         },
         {
           "id": "c",
-          "text": "evangelho"
+          "text": "homens"
         }
       ],
       "correctOptionId": "a",
@@ -220,8 +220,8 @@
       "evidenceSpan": "não para agradar aos homens, mas a Deus",
       "feedbackCorrect": "Agradam a Deus.",
       "feedbackWrong": {
-        "b": "Homens são o contraste.",
-        "c": "Evangelho é o conteúdo."
+        "b": "Evangelho é o conteúdo.",
+        "c": "Homens são o contraste."
       },
       "hint": "Procure o contraste.",
       "learningObjective": "Identificar o alvo.",
@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Palavras de bajulação nem pretexto para ganância"
-        },
-        {
-          "id": "b",
-          "text": "Ousadia para anunciar"
-        },
-        {
-          "id": "c",
           "text": "Carinho como de mãe"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Bajulação e ganância"
+        },
+        {
+          "id": "c",
           "text": "Oferta da própria vida"
+        },
+        {
+          "id": "d",
+          "text": "Ousadia para anunciar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nunca empregamos palavras de bajulação, nem usamos um pretexto para a ganância",
       "feedbackCorrect": "Sem bajulação nem ganância.",
       "feedbackWrong": {
-        "b": "Ousadia está em 2:2.",
-        "c": "Carinho está em 2:7.",
-        "d": "Oferta está em 2:8."
+        "a": "Carinho está em 2:7.",
+        "c": "Oferta está em 2:8.",
+        "d": "Ousadia está em 2:2."
       },
       "hint": "Leia o que nunca fizeram.",
       "learningObjective": "Observar a integridade.",
@@ -334,24 +334,24 @@
       "options": [
         {
           "id": "a",
-          "text": "bajulação"
-        },
-        {
-          "id": "b",
           "text": "ousadia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ganância"
+        },
+        {
+          "id": "c",
+          "text": "bajulação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tivemos ousadia em nosso Deus",
       "feedbackCorrect": "Ousadia apesar da luta.",
       "feedbackWrong": {
-        "a": "Bajulação é negada.",
-        "c": "Ganância é negada."
+        "b": "Ganância é negada.",
+        "c": "Bajulação é negada."
       },
       "hint": "Veja o que tiveram.",
       "learningObjective": "Lembrar a ousadia.",
@@ -386,20 +386,20 @@
         },
         {
           "id": "b",
-          "text": "Busca de glória"
+          "text": "Cuidado como de mãe"
         },
         {
           "id": "c",
-          "text": "Cuidado como de mãe"
+          "text": "Busca de glória"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como uma mãe que acaricia seus próprios filhos",
       "feedbackCorrect": "Tom maternal.",
       "feedbackWrong": {
         "a": "Há carinho.",
-        "b": "Negam busca de glória."
+        "c": "Negam busca de glória."
       },
       "hint": "Veja a comparação.",
       "learningObjective": "Ligar ao carinho.",
@@ -457,26 +457,26 @@
       "options": [
         {
           "id": "a",
-          "text": "assim"
+          "text": "corações"
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "assim"
         },
         {
           "id": "c",
-          "text": "corações"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não para agradar aos homens, mas a Deus",
       "feedbackCorrect": "Mas vira para Deus.",
       "feedbackWrong": {
-        "a": "Assim introduz a aprovação.",
-        "c": "Deus sonda os corações."
+        "a": "Deus sonda os corações.",
+        "b": "Assim introduz a aprovação."
       },
-      "hint": "Procure a conjunção.",
+      "hint": "Agradar gente ou quem sonda o íntimo.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "1 Tessalonicenses 2:4"
@@ -497,29 +497,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Guardam a vida e omitem o evangelho"
-        },
-        {
-          "id": "b",
-          "text": "Oferecem só discurso sem afeto"
-        },
-        {
-          "id": "c",
           "text": "Buscam glória dos ouvintes"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Oferecem evangelho e também a própria vida"
+        },
+        {
+          "id": "c",
+          "text": "Guardam a vida e omitem o evangelho"
+        },
+        {
+          "id": "d",
+          "text": "Oferecem só discurso sem afeto"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "prontos a oferecer não apenas o evangelho de Deus, mas também nossas próprias vidas",
       "feedbackCorrect": "Evangelho e vida juntos.",
       "feedbackWrong": {
-        "a": "Há evangelho e vidas.",
-        "b": "Há oferta da vida.",
-        "c": "Negam glória."
+        "a": "Negam glória.",
+        "c": "Há evangelho e vidas.",
+        "d": "Há oferta da vida."
       },
       "hint": "Una não apenas e mas também.",
       "learningObjective": "Relacionar mensagem e vida.",
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pela estada."
       },
-      "hint": "Siga fruto → ousadia → mãe.",
+      "hint": "O sofrimento não esvazia o afeto.",
       "learningObjective": "Compreender o movimento.",
       "evidence": [
         "1 Tessalonicenses 2:1–2"
@@ -587,23 +587,23 @@
       "options": [
         {
           "id": "a",
-          "text": "engano"
+          "text": "corações"
         },
         {
           "id": "b",
-          "text": "corações"
+          "text": "engano"
         },
         {
           "id": "c",
           "text": "homens"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que sonda os nossos corações",
       "feedbackCorrect": "O contraste termina com Deus, que sonda os corações.",
       "feedbackWrong": {
-        "a": "Engano aparece antes; aqui o foco é o exame de Deus.",
+        "b": "Engano aparece antes; aqui o foco é o exame de Deus.",
         "c": "Homens são quem não se busca agradar."
       },
       "hint": "Toque o que Deus sonda.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonar o evangelho"
+          "text": "Agradar homens"
         },
         {
           "id": "b",
-          "text": "Agradar a Deus"
+          "text": "Abandonar o evangelho"
         },
         {
           "id": "c",
-          "text": "Agradar homens"
+          "text": "Agradar a Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não para agradar aos homens, mas a Deus",
       "feedbackCorrect": "Servo de Cristo agrada a Deus.",
       "feedbackWrong": {
-        "a": "O evangelho é anunciado.",
-        "c": "É o contraste."
+        "a": "É o contraste.",
+        "b": "O evangelho é anunciado."
       },
       "hint": "Compare o alvo.",
       "learningObjective": "Relacionar agradar a Deus.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "evangelho"
-        },
-        {
-          "id": "b",
           "text": "amados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nossas próprias vidas"
+        },
+        {
+          "id": "c",
+          "text": "evangelho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas também nossas próprias vidas",
       "feedbackCorrect": "Oferecem a vida.",
       "feedbackWrong": {
-        "a": "O evangelho já está na oferta; o acréscimo é outro.",
-        "b": "Amados descreve o resultado, não o que oferecem."
+        "a": "Amados descreve o resultado, não o que oferecem.",
+        "c": "O evangelho já está na oferta; o acréscimo é outro."
       },
       "hint": "Procure mas também.",
       "learningObjective": "Sustentar a oferta.",
@@ -751,11 +751,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ministério sem glória humana, com ousadia e carinho"
+          "text": "Sem glória humana, com carinho"
         },
         {
           "id": "b",
-          "text": "Ousadia sem qualquer afeto"
+          "text": "Evangelho só para agradar ouvintes"
         },
         {
           "id": "c",
@@ -763,7 +763,7 @@
         },
         {
           "id": "d",
-          "text": "Evangelho só para agradar ouvintes"
+          "text": "Ousadia sem qualquer afeto"
         }
       ],
       "correctOptionId": "a",
@@ -771,9 +771,9 @@
       "evidenceSpan": "Não buscamos a glória dos homens",
       "feedbackCorrect": "Sem glória humana; com ousadia e carinho.",
       "feedbackWrong": {
-        "b": "Há carinho de mãe.",
+        "b": "Agradam a Deus.",
         "c": "Ganância é negada.",
-        "d": "Agradam a Deus."
+        "d": "Há carinho de mãe."
       },
       "hint": "Una o que negam e o tom maternal.",
       "learningObjective": "Escolher a leitura.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sofrimento."
       },
-      "hint": "Siga luta → ousadia → oferta.",
+      "hint": "A dor não cala quem entrega a vida.",
       "learningObjective": "Ver o encadeamento.",
       "evidence": [
         "1 Tessalonicenses 2:2",
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "glória"
         },
         {
           "id": "b",
-          "text": "fé"
+          "text": "paz"
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "fé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não buscamos a glória dos homens",
       "feedbackCorrect": "Sem busca de glória humana.",
       "feedbackWrong": {
-        "a": "Não é paz.",
-        "b": "Não é fé."
+        "b": "Não é paz.",
+        "c": "Não é fé."
       },
       "hint": "O que não buscam.",
       "learningObjective": "Lembrar o termo.",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Gastar-se pelos filhos"
+          "text": "Evitar o afeto"
         },
         {
           "id": "b",
@@ -898,16 +898,16 @@
         },
         {
           "id": "c",
-          "text": "Evitar o afeto"
+          "text": "Gastar-se pelos filhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "prontos a oferecer não apenas o evangelho de Deus, mas também nossas próprias vidas",
       "feedbackCorrect": "Doação pelos amados.",
       "feedbackWrong": {
-        "b": "Negam glória.",
-        "c": "Há desejo e amor."
+        "a": "Há desejo e amor.",
+        "b": "Negam glória."
       },
       "hint": "Compare a oferta da vida.",
       "learningObjective": "Ligar a doação pastoral.",

@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "Cristo"
+          "text": "Filho"
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cristo vive em mim",
       "feedbackCorrect": "Não sou eu quem vive, mas Cristo vive em mim.",
       "feedbackWrong": {
         "a": "Carne é o lugar da vida atual, não quem vive nele.",
-        "c": "\"Fé\" é o meio, não quem vive em Paulo."
+        "b": "Filho aparece depois; quem vive nele é Cristo."
       },
       "hint": "Veja o sujeito depois de mas.",
       "learningObjective": "Identificar quem vive em Paulo.",
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém peca mais"
+          "text": "Cristo morreu em vão"
         },
         {
           "id": "b",
-          "text": "A fé sobra"
+          "text": "Ninguém peca mais"
         },
         {
           "id": "c",
-          "text": "Cristo morreu em vão"
+          "text": "A fé sobra"
         },
         {
           "id": "d",
           "text": "A graça se confirma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se a justiça é pela lei, então Cristo morreu em vão",
       "feedbackCorrect": "Se a justiça viesse da lei, a morte de Cristo seria inútil.",
       "feedbackWrong": {
-        "a": "Não é o fim do pecado; é o valor da cruz.",
-        "b": "O texto não diz que a fé sobra.",
+        "b": "Não é o fim do pecado; é o valor da cruz.",
+        "c": "O texto não diz que a fé sobra.",
         "d": "Paulo não anula a graça ao rejeitar a justiça pela lei."
       },
       "hint": "Leia a conclusão depois de pois.",
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gálatas 2:16, complete: justificados pela ___ nele.",
-      "prompt": "Em Gálatas 2:16, complete: justificados pela ___ nele.",
-      "cue": "Em Gálatas 2:16, complete: justificados pela ___ nele.",
+      "question": "Em Gálatas 2:16, complete: nenhuma ___ será justificada.",
+      "prompt": "Em Gálatas 2:16, complete: nenhuma ___ será justificada.",
+      "cue": "Em Gálatas 2:16, complete: nenhuma ___ será justificada.",
       "verseRef": "Gálatas 2:16",
       "passageText": "Sabemos, entretanto, que o homem não é justificado por obras da lei, mas sim pela fé em Cristo Jesus. Por isso, também cremos em Cristo Jesus, a fim de sermos justificados pela fé nele e não por obras da lei, pois, por obras da lei, nenhuma carne será justificada.",
-      "template": "Sabemos, entretanto, que o homem não é justificado por obras da lei, mas sim pela ___ em Cristo Jesus. Por isso, também cremos em Cristo Jesus, a fim de sermos justificados pela fé nele e não por obras da lei, pois, por obras da lei, nenhuma carne será justificada.",
+      "template": "Sabemos, entretanto, que o homem não é justificado por obras da lei, mas sim pela fé em Cristo Jesus. Por isso, também cremos em Cristo Jesus, a fim de sermos justificados pela fé nele e não por obras da lei, pois, por obras da lei, nenhuma ___ será justificada.",
       "options": [
         {
           "id": "a",
-          "text": "carne"
-        },
-        {
-          "id": "b",
           "text": "lei"
         },
         {
+          "id": "b",
+          "text": "carne"
+        },
+        {
           "id": "c",
-          "text": "fé"
+          "text": "graça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "justificados pela fé nele",
-      "feedbackCorrect": "A justificação é pela fé nele, não por obras da lei.",
+      "feedbackCorrect": "Nenhuma carne será justificada por obras da lei.",
       "feedbackWrong": {
-        "a": "Carne não justifica ninguém neste versículo.",
-        "b": "Lei é o caminho rejeitado."
+        "a": "Lei é o caminho rejeitado.",
+        "c": "Graça não completa esta frase."
       },
-      "hint": "Veja a palavra depois de pela.",
+      "hint": "O que as obras da lei deixam sem justiça.",
       "learningObjective": "Lembrar a palavra-chave da justificação.",
       "evidence": [
         "Gálatas 2:16"
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Justificados pela fé"
+          "text": "Justificados pela lei"
         },
         {
           "id": "c",
-          "text": "Justificados pela lei"
+          "text": "Justificados pela fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "justificados pela fé nele",
       "feedbackCorrect": "O contexto comum é a justificação pela fé, não pelas obras.",
       "feedbackWrong": {
         "a": "Zelo não aparece como meio de justificação.",
-        "c": "A lei não justifica nenhuma carne."
+        "b": "A lei não justifica nenhuma carne."
       },
       "hint": "Ligue o versículo ao modo comum de justificação.",
       "learningObjective": "Ligar o contexto à fé em Cristo.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "obras"
+          "text": "mas"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "obras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas sim pela fé em Cristo Jesus",
       "feedbackCorrect": "O mas introduz a alternativa: pela fé em Cristo.",
       "feedbackWrong": {
-        "a": "Obras é o caminho rejeitado.",
-        "b": "Homem é quem é justificado, não o marcador."
+        "b": "Homem é quem é justificado, não o marcador.",
+        "c": "Obras é o caminho rejeitado."
       },
       "hint": "Procure a conjunção da alternativa.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A lei continua como caminho de vida"
-        },
-        {
-          "id": "b",
-          "text": "A morte para a lei tem o fim de viver para Deus"
-        },
-        {
-          "id": "c",
           "text": "Morrer para a lei anula a graça"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Viver para Deus exige voltar à lei"
+        },
+        {
+          "id": "c",
+          "text": "A lei continua como caminho de vida"
+        },
+        {
+          "id": "d",
+          "text": "Morrer para a lei visa viver para Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "morri para a lei, a fim de viver para Deus",
       "feedbackCorrect": "O a fim de liga a morte para a lei ao viver para Deus.",
       "feedbackWrong": {
-        "a": "A lei não é o caminho de vida aqui.",
-        "c": "Paulo não anula a graça.",
-        "d": "Voltar à lei é o que ele rejeita."
+        "a": "Paulo não anula a graça.",
+        "b": "Voltar à lei é o que ele rejeita.",
+        "c": "A lei não é o caminho de vida aqui."
       },
       "hint": "Leia a finalidade depois de a fim de.",
       "learningObjective": "Relacionar morte para a lei e vida para Deus.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela justificação pela fé."
       },
-      "hint": "Pense no fluxo: tese, morte, vida em Cristo.",
+      "hint": "A lei destruída não se reconstrói; a vida é de outro.",
       "learningObjective": "Ordenar o argumento da justificação.",
       "evidence": [
         "Gálatas 2:16–21"
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fim"
+          "text": "lei"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "lei"
+          "text": "fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a fim de viver para Deus",
       "feedbackCorrect": "A expressão a fim de marca o propósito da morte para a lei.",
       "feedbackWrong": {
-        "b": "Carne não carrega o propósito aqui.",
-        "c": "Lei é de onde ele morreu."
+        "a": "Lei é de onde ele morreu.",
+        "b": "Carne não carrega o propósito aqui."
       },
       "hint": "Veja a expressão de finalidade.",
       "learningObjective": "Lembrar o marcador de propósito.",
@@ -640,20 +640,20 @@
         },
         {
           "id": "b",
-          "text": "Justificados pela fé"
+          "text": "Justificados pela lei"
         },
         {
           "id": "c",
-          "text": "Justificados pela lei"
+          "text": "Justificados pela fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "justificados pela fé nele",
       "feedbackCorrect": "Ambos afirmam justificação pela fé, sem obras da lei.",
       "feedbackWrong": {
         "a": "A cruz com Cristo aparece em 2:20, não nesta ponte.",
-        "c": "A lei não justifica nos dois textos."
+        "b": "A lei não justifica nos dois textos."
       },
       "hint": "Compare o meio da justificação.",
       "learningObjective": "Ligar Gálatas e Romanos na fé.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Anular a lei é anular a graça"
+          "text": "A justificação é pela fé; Cristo vive, não a lei"
         },
         {
           "id": "b",
@@ -759,21 +759,21 @@
         },
         {
           "id": "c",
-          "text": "A justificação é pela fé; Cristo vive; a lei não justifica"
+          "text": "Cristo vive só depois do mérito humano"
         },
         {
           "id": "d",
-          "text": "Cristo vive só depois do mérito humano"
+          "text": "Anular a lei é anular a graça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não anulo a graça de Deus",
       "feedbackCorrect": "Fé justifica, Cristo vive, e rejeitar a lei não anula a graça.",
       "feedbackWrong": {
-        "a": "Paulo não anula a graça.",
         "b": "O texto opõe fé e obras da lei.",
-        "d": "A vida é pela fé no Filho."
+        "c": "A vida é pela fé no Filho.",
+        "d": "Paulo não anula a graça."
       },
       "hint": "Una justificação, vida em Cristo e graça.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "justificado"
-        },
-        {
-          "id": "b",
           "text": "anulado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "crucificado"
+        },
+        {
+          "id": "c",
+          "text": "justificado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Estou crucificado com Cristo",
       "feedbackCorrect": "Crucificado nomeia a união com a morte de Cristo.",
       "feedbackWrong": {
-        "a": "Justificado é o tema de 2:16.",
-        "b": "Anulado aparece na graça, não aqui."
+        "a": "Anulado aparece na graça, não aqui.",
+        "c": "Justificado é o tema de 2:16."
       },
       "hint": "Veja o verbo da união no início.",
       "learningObjective": "Lembrar o termo da união com Cristo.",

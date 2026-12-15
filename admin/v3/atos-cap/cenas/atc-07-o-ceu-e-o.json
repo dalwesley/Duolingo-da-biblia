@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "a terra"
+          "text": "O céu"
         },
         {
           "id": "b",
-          "text": "O céu"
+          "text": "a terra"
         },
         {
           "id": "c",
           "text": "meu descanso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O céu é o meu trono",
       "feedbackCorrect": "O céu é o trono; a terra é só o estrado dos pés.",
       "feedbackWrong": {
-        "a": "A terra é o estrado dos pés, não o trono.",
+        "b": "A terra é o estrado dos pés, não o trono.",
         "c": "\"Meu descanso\" é pergunta de Deus, não o trono."
       },
       "hint": "Olhe a primeira afirmação do versículo.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente entre os povos estrangeiros"
+          "text": "Em qualquer lugar da criação"
         },
         {
           "id": "b",
-          "text": "Em qualquer lugar da criação"
+          "text": "Em templos construídos por mãos humanas"
         },
         {
           "id": "c",
@@ -257,19 +257,19 @@
         },
         {
           "id": "d",
-          "text": "Em templos construídos por mãos humanas"
+          "text": "Somente entre os povos estrangeiros"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não habita em templos construídos por mãos humanas",
       "feedbackCorrect": "O Altíssimo não fica contido em templo feito por mãos.",
       "feedbackWrong": {
-        "a": "Não é questão de estrangeiros; é sobre templos humanos.",
-        "b": "O texto não nega a criação; nega templos de mãos.",
-        "c": "O céu é o trono; a negação é sobre templos humanos."
+        "a": "O texto não nega a criação; nega templos de mãos.",
+        "c": "O céu é o trono; a negação é sobre templos humanos.",
+        "d": "Não é questão de estrangeiros; é sobre templos humanos."
       },
-      "hint": "Leia o que vem depois de \"não habita\".",
+      "hint": "Note o que o profeta proclama sobre habitar.",
       "learningObjective": "Observar a negação sobre o templo humano.",
       "evidence": [
         "Atos 7:48"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Salomão"
+          "text": "Moisés"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "Moisés"
+          "text": "Salomão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Salomão foi quem edificou a casa para Ele",
       "feedbackCorrect": "Salomão edificou a casa; Davi apenas pedira morada.",
       "feedbackWrong": {
-        "b": "Josué levou a tenda; quem edificou a casa foi Salomão.",
-        "c": "Moisés recebeu o modelo da tenda; a casa é de Salomão."
+        "a": "Moisés recebeu o modelo da tenda; a casa é de Salomão.",
+        "b": "Josué levou a tenda; quem edificou a casa foi Salomão."
       },
       "hint": "É o nome que abre o versículo.",
       "learningObjective": "Lembrar quem edificou a casa.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus maior que o templo"
+          "text": "Deus mora só no prédio"
         },
         {
           "id": "b",
-          "text": "Mãos limitam a Deus"
+          "text": "Deus maior que o templo"
         },
         {
           "id": "c",
-          "text": "Deus mora só no prédio"
+          "text": "Mãos limitam a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Altíssimo não habita em templos construídos por mãos humanas",
       "feedbackCorrect": "O Altíssimo não fica preso a templo construído por mãos.",
       "feedbackWrong": {
-        "b": "Mãos edificam casas; não limitam o Altíssimo.",
-        "c": "O texto nega justamente essa leitura."
+        "a": "O texto nega justamente essa leitura.",
+        "c": "Mãos edificam casas; não limitam o Altíssimo."
       },
       "hint": "Veja o que o Altíssimo não faz.",
       "learningObjective": "Ligar a cena à grandeza de Deus.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Altíssimo"
+          "text": "Entretanto"
         },
         {
           "id": "b",
-          "text": "profeta"
+          "text": "Altíssimo"
         },
         {
           "id": "c",
-          "text": "Entretanto"
+          "text": "profeta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Entretanto, o Altíssimo não habita",
       "feedbackCorrect": "\"Entretanto\" vira a página: há casa, mas Deus não cabe nela.",
       "feedbackWrong": {
-        "a": "\"Altíssimo\" é quem não habita; o marcador é \"Entretanto\".",
-        "b": "O profeta é citado depois; o contraste abre o versículo."
+        "b": "\"Altíssimo\" é quem não habita; o marcador é \"Entretanto\".",
+        "c": "O profeta é citado depois; o contraste abre o versículo."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note o contraste que abre a fala do Altíssimo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Atos 7:48"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A citação explica por que Deus não cabe em templo humano"
-        },
-        {
-          "id": "b",
           "text": "A citação manda demolir toda casa de oração"
         },
         {
+          "id": "b",
+          "text": "A citação prova que Deus abandona a terra"
+        },
+        {
           "id": "c",
-          "text": "A citação anula a história da tenda e de Salomão"
+          "text": "A citação explica por que Deus não cabe em templo humano"
         },
         {
           "id": "d",
-          "text": "A citação prova que Deus abandona a terra"
+          "text": "A citação anula a história da tenda e de Salomão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O céu é o meu trono, e a terra é o estrado dos meus pés",
       "feedbackCorrect": "Se o céu é o trono, templo de mãos não contém o Altíssimo.",
       "feedbackWrong": {
-        "b": "O texto questiona a pretensão de conter Deus, não manda demolir.",
-        "c": "A história é narrada; a citação corrige a idolatria do prédio.",
-        "d": "A terra é o estrado dos pés: Deus governa aqui também."
+        "a": "O texto questiona a pretensão de conter Deus, não manda demolir.",
+        "b": "A terra é o estrado dos pés: Deus governa aqui também.",
+        "d": "A história é narrada; a citação corrige a idolatria do prédio."
       },
       "hint": "Leia a citação como apoio ao \"não habita\".",
       "learningObjective": "Relacionar a citação à negação do templo.",
@@ -636,23 +636,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus cabe num templo"
+          "text": "Céu é trono de Deus"
         },
         {
           "id": "b",
-          "text": "Céu é trono de Deus"
+          "text": "Deus cabe num templo"
         },
         {
           "id": "c",
           "text": "A terra não importa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O céu é o meu trono",
       "feedbackCorrect": "Estêvão cita Isaías: o céu é o trono; que casa conteria Deus?",
       "feedbackWrong": {
-        "a": "Os dois textos questionam a casa que conteria Deus.",
+        "b": "Os dois textos questionam a casa que conteria Deus.",
         "c": "A terra é o estrado dos pés: está sob o governo dele."
       },
       "hint": "Compare a imagem do trono.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templos"
+          "text": "Altíssimo"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "Altíssimo"
+          "text": "templos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Altíssimo não habita em templos",
       "feedbackCorrect": "\"Altíssimo\" sustenta a leitura: Deus está acima do prédio.",
       "feedbackWrong": {
-        "a": "Templos são o que não o contêm.",
-        "b": "O profeta é citado; o título de Deus é Altíssimo."
+        "b": "O profeta é citado; o título de Deus é Altíssimo.",
+        "c": "Templos são o que não o contêm."
       },
       "hint": "Procure o nome dado a Deus no versículo.",
       "learningObjective": "Sustentar a leitura com o título Altíssimo.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus fica preso para sempre no templo de Salomão"
-        },
-        {
-          "id": "b",
           "text": "Deus abandona a terra e só governa o céu distante"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A tenda foi invenção humana sem qualquer modelo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Deus ordenou a tenda e a casa, mas não cabe em mãos humanas"
+        },
+        {
+          "id": "d",
+          "text": "Deus fica preso para sempre no templo de Salomão"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O céu é o meu trono, e a terra é o estrado dos meus pés",
       "feedbackCorrect": "Há história de tenda e casa, e correção: o céu é o trono.",
       "feedbackWrong": {
-        "a": "7:48 nega que o Altíssimo habite em templos de mãos.",
-        "b": "A terra é o estrado dos pés: ele governa também aqui.",
-        "c": "7:44 fala do modelo que Moisés havia visto."
+        "a": "A terra é o estrado dos pés: ele governa também aqui.",
+        "b": "7:44 fala do modelo que Moisés havia visto.",
+        "d": "7:48 nega que o Altíssimo habite em templos de mãos."
       },
       "hint": "Una a história (7:44–47) à citação (7:48–50).",
       "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -848,20 +848,20 @@
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "prisão"
         },
         {
           "id": "c",
-          "text": "prisão"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O céu é o meu trono",
       "feedbackCorrect": "\"Trono\" carrega o sentido: Deus governa; não está preso ao templo.",
       "feedbackWrong": {
         "a": "Não é túmulo: é trono.",
-        "c": "Não é prisão: é trono."
+        "b": "Não é prisão: é trono."
       },
       "hint": "É o que o céu é para Deus na citação.",
       "learningObjective": "Lembrar o termo que marca o governo de Deus.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus cabe na casa"
+          "text": "Céus não contêm a Deus"
         },
         {
           "id": "b",
-          "text": "Céus não contêm a Deus"
+          "text": "Deus cabe na casa"
         },
         {
           "id": "c",
           "text": "Templo limita o Altíssimo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Altíssimo não habita em templos construídos por mãos humanas",
       "feedbackCorrect": "Salomão já confessava: nem os céus contêm a Deus; Estêvão ecoa.",
       "feedbackWrong": {
-        "a": "Os dois textos questionam essa pretensão.",
+        "b": "Os dois textos questionam essa pretensão.",
         "c": "O Altíssimo não é limitado pelo templo."
       },
       "hint": "Compare a pergunta de Salomão com a afirmação de Estêvão.",

@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "de novo"
+        "text": "O sol"
       },
       {
         "id": "b",
-        "text": "O sol"
+        "text": "de novo"
       },
       {
         "id": "c",
         "text": "lugar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O sol se levanta, e se põe",
     "feedbackCorrect": "É o sol que se levanta, se põe e retorna.",
     "feedbackWrong": {
-      "a": "\"De novo\" marca a repetição, e não o sujeito do ciclo.",
+      "b": "\"De novo\" marca a repetição, e não o sujeito do ciclo.",
       "c": "O lugar é para onde o sol retorna, e não o que se move."
     },
     "hint": "Comece pelo sujeito no início do versículo.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nada de novo"
+        "text": "Só o que os reis inventam"
       },
       {
         "id": "b",
-        "text": "Apenas o que os rios trazem"
-      },
-      {
-        "id": "c",
         "text": "Sempre algo inédito"
       },
       {
+        "id": "c",
+        "text": "Nada de novo"
+      },
+      {
         "id": "d",
-        "text": "Só o que os reis inventam"
+        "text": "Apenas o que os rios trazem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
     "feedbackCorrect": "O texto conclui: nada há de novo debaixo do sol.",
     "feedbackWrong": {
-      "b": "Os rios ilustram o ciclo; a conclusão é mais ampla.",
-      "c": "O versículo nega a novidade, e não a afirma.",
-      "d": "O texto não restringe a novidade a reis."
+      "a": "O texto não restringe a novidade a reis.",
+      "b": "O versículo nega a novidade, e não a afirma.",
+      "d": "Os rios ilustram o ciclo; a conclusão é mais ampla."
     },
     "hint": "Leia a conclusão depois de \"portanto\".",
     "learningObjective": "Reconhecer a afirmação de que nada é novo debaixo do sol.",
@@ -179,7 +179,7 @@
     "options": [
       {
         "id": "a",
-        "text": "circuitos"
+        "text": "templos"
       },
       {
         "id": "b",
@@ -187,16 +187,16 @@
       },
       {
         "id": "c",
-        "text": "templos"
+        "text": "circuitos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "retornando aos seus circuitos",
     "feedbackCorrect": "O vento gira e retorna aos seus circuitos.",
     "feedbackWrong": {
-      "b": "O texto não fala de portos: fala do giro do vento.",
-      "c": "Não são templos: o versículo fala dos circuitos do vento."
+      "a": "Não são templos: o versículo fala dos circuitos do vento.",
+      "b": "O texto não fala de portos: fala do giro do vento."
     },
     "hint": "Veja a última palavra do movimento do vento.",
     "learningObjective": "Lembrar a palavra que fecha o giro do vento.",
@@ -227,23 +227,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Tudo nasce completamente novo"
+        "text": "Olhos e ouvidos não fartam"
       },
       {
         "id": "b",
-        "text": "Olhos e ouvidos não fartam"
+        "text": "Tudo nasce completamente novo"
       },
       {
         "id": "c",
         "text": "O mar finalmente se enche"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os olhos nunca se fartam de ver, nem os ouvidos se satisfazem de ouvir",
     "feedbackCorrect": "O cansaço aparece assim: olhos e ouvidos nunca se fartam.",
     "feedbackWrong": {
-      "a": "O texto aponta cansaço e repetição, não novidade.",
+      "b": "O texto aponta cansaço e repetição, não novidade.",
       "c": "Em 1:7 o mar não se enche; 1:8 fala de olhos e ouvidos."
     },
     "hint": "Veja o que nunca se farta no versículo.",
@@ -302,24 +302,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sempre"
-      },
-      {
-        "id": "b",
         "text": "mas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Todos"
+      },
+      {
+        "id": "c",
+        "text": "sempre"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas o mar não se enche",
     "feedbackCorrect": "O \"mas\" introduz o contraste: o mar não se enche.",
     "feedbackWrong": {
-      "a": "\"Sempre\" fala do retorno dos rios, e não do contraste.",
-      "c": "\"Todos\" abre a frase dos rios, e não o contraste."
+      "b": "\"Todos\" abre a frase dos rios, e não o contraste.",
+      "c": "\"Sempre\" fala do retorno dos rios, e não do contraste."
     },
     "hint": "Ache a palavra pequena entre vírgula e o mar.",
     "learningObjective": "Tocar o marcador de contraste do versículo.",
@@ -342,7 +342,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O ciclo garante memória eterna nas gerações"
+        "text": "Como tudo se repete, nada é novo debaixo do sol"
       },
       {
         "id": "b",
@@ -350,23 +350,23 @@
       },
       {
         "id": "c",
-        "text": "Como tudo se repete, tudo é sempre inédito"
+        "text": "O ciclo garante memória eterna nas gerações"
       },
       {
         "id": "d",
-        "text": "Como tudo se repete, nada é novo debaixo do sol"
+        "text": "Como tudo se repete, tudo é sempre inédito"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
     "feedbackCorrect": "O \"portanto\" fecha o argumento: a repetição leva a \"nada de novo\".",
     "feedbackWrong": {
-      "a": "1:11 fala de falta de lembrança, não de memória eterna.",
       "b": "O mar que não se enche está em 1:7; aqui a conclusão é outra.",
-      "c": "O texto conclui o oposto: nada de novo."
+      "c": "1:11 fala de falta de lembrança, não de memória eterna.",
+      "d": "O texto conclui o oposto: nada de novo."
     },
-    "hint": "Leia o que vem depois de \"portanto\".",
+    "hint": "Observe o que a repetição faz com a novidade.",
     "learningObjective": "Ligar a repetição à conclusão de que nada é novo.",
     "evidence": [
       "Eclesiastes 1:9"
@@ -432,24 +432,24 @@
     "options": [
       {
         "id": "a",
-        "text": "portanto"
+        "text": "embora"
       },
       {
         "id": "b",
-        "text": "jamais"
+        "text": "portanto"
       },
       {
         "id": "c",
-        "text": "embora"
+        "text": "jamais"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
     "feedbackCorrect": "\"Portanto\" carrega o resultado: da repetição segue a falta de novidade.",
     "feedbackWrong": {
-      "b": "\"Jamais\" não é a palavra que marca a conclusão.",
-      "c": "O texto não usa \"embora\" neste ponto."
+      "a": "O texto não usa \"embora\" neste ponto.",
+      "c": "\"Jamais\" não é a palavra que marca a conclusão."
     },
     "hint": "Ache a palavra entre vírgulas antes de \"de novo\".",
     "learningObjective": "Lembrar o marcador de resultado no versículo.",
@@ -480,24 +480,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Criação sem qualquer limite"
+        "text": "Criação já plenamente nova"
       },
       {
         "id": "b",
-        "text": "Criação sujeita à vaidade"
+        "text": "Criação sem qualquer limite"
       },
       {
         "id": "c",
-        "text": "Criação já plenamente nova"
+        "text": "Criação sujeita à vaidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
     "feedbackCorrect": "Os dois textos falam da criação marcada pela vaidade e pela repetição.",
     "feedbackWrong": {
-      "a": "Os textos apontam limite e sujeição, não liberdade sem freio.",
-      "c": "Eclesiastes nega a novidade; Romanos ainda fala de gemido."
+      "a": "Eclesiastes nega a novidade; Romanos ainda fala de gemido.",
+      "b": "Os textos apontam limite e sujeição, não liberdade sem freio."
     },
     "hint": "Compare o cansaço debaixo do sol com a sujeição da criação.",
     "learningObjective": "Ligar o horizonte debaixo do sol à vaidade da criação.",
@@ -596,29 +596,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A memória humana conserva tudo para sempre"
+        "text": "A vida sob o sol já está plena de sentido final"
       },
       {
         "id": "b",
-        "text": "O Pregador garante novidade a cada geração"
-      },
-      {
-        "id": "c",
         "text": "Os ciclos cansam e as gerações esquecem"
       },
       {
+        "id": "c",
+        "text": "A memória humana conserva tudo para sempre"
+      },
+      {
         "id": "d",
-        "text": "A vida sob o sol já está plena de sentido final"
+        "text": "O Pregador garante novidade a cada geração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não há lembrança das coisas que ocorreram no passado",
     "feedbackCorrect": "O texto une cansaço do ciclo e memória curta das gerações.",
     "feedbackWrong": {
-      "a": "1:11 nega a lembrança firme do passado.",
-      "b": "1:9 nega a novidade debaixo do sol.",
-      "d": "A cena descreve cansaço e esquecimento, não plenitude final."
+      "a": "A cena descreve cansaço e esquecimento, não plenitude final.",
+      "c": "1:11 nega a lembrança firme do passado.",
+      "d": "1:9 nega a novidade debaixo do sol."
     },
     "hint": "Una o cansaço de 1:8–9 com o esquecimento de 1:11.",
     "learningObjective": "Escolher a interpretação que o trecho sustenta.",
@@ -687,24 +687,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sacerdote"
+        "text": "Pregador"
       },
       {
         "id": "b",
-        "text": "profeta"
+        "text": "Profeta"
       },
       {
         "id": "c",
-        "text": "Pregador"
+        "text": "Sacerdote"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Eu, o Pregador, fui rei sobre Israel em Jerusalém",
     "feedbackCorrect": "Quem fala é o Pregador, rei em Jerusalém.",
     "feedbackWrong": {
-      "a": "O título aqui é Pregador, não sacerdote.",
-      "b": "O texto não diz \"profeta\" neste versículo."
+      "b": "O texto não diz \"profeta\" neste versículo.",
+      "c": "O título aqui é Pregador, não sacerdote."
     },
     "hint": "Veja o título logo depois de \"Eu, o\".",
     "learningObjective": "Lembrar o termo que nomeia quem fala na cena.",
@@ -735,11 +735,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O tempo humano é eterno"
+        "text": "As gerações nunca esquecem"
       },
       {
         "id": "b",
-        "text": "As gerações nunca esquecem"
+        "text": "O tempo humano é eterno"
       },
       {
         "id": "c",
@@ -751,8 +751,8 @@
     "evidenceSpan": "Não há lembrança das coisas que ocorreram no passado",
     "feedbackCorrect": "As gerações esquecem; o Senhor permanece de eternidade a eternidade.",
     "feedbackWrong": {
-      "a": "O contraste é o oposto: o tempo humano passa.",
-      "b": "Eclesiastes 1:11 diz que não há lembrança."
+      "a": "Eclesiastes 1:11 diz que não há lembrança.",
+      "b": "O contraste é o oposto: o tempo humano passa."
     },
     "hint": "Compare a memória curta humana com a permanência de Deus.",
     "learningObjective": "Ligar o esquecimento das gerações ao Deus que permanece.",
@@ -811,24 +811,24 @@
     "options": [
       {
         "id": "a",
-        "text": "insensato"
-      },
-      {
-        "id": "b",
         "text": "vaidade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "esforço"
+      },
+      {
+        "id": "c",
+        "text": "insensato"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sábio ou insensato",
     "feedbackCorrect": "O herdeiro pode ser sábio ou insensato: ninguém sabe.",
     "feedbackWrong": {
-      "b": "Vaidade fecha a frase; a alternativa a sábio é outra.",
-      "c": "Esforço é o que o Pregador fez; a dúvida é sobre o herdeiro."
+      "a": "Vaidade fecha a frase; a alternativa a sábio é outra.",
+      "b": "Esforço é o que o Pregador fez; a dúvida é sobre o herdeiro."
     },
     "hint": "Veja a alternativa depois de \"sábio ou\".",
     "learningObjective": "Identificar a incerteza sobre o herdeiro.",
@@ -851,29 +851,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Recebe logo o herdeiro"
-      },
-      {
-        "id": "b",
-        "text": "Esquece todo o trabalho"
-      },
-      {
-        "id": "c",
         "text": "Fica em paz total"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Recebe logo o herdeiro"
+      },
+      {
+        "id": "c",
         "text": "Não descansa"
+      },
+      {
+        "id": "d",
+        "text": "Esquece todo o trabalho"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "até à noite o seu coração não descansa",
     "feedbackCorrect": "Até à noite o coração não descansa.",
     "feedbackWrong": {
-      "a": "O versículo fala do coração, não da herança.",
-      "b": "O trabalho continua a pesar no coração.",
-      "c": "O texto diz o contrário: não descansa."
+      "a": "O texto diz o contrário: não descansa.",
+      "b": "O versículo fala do coração, não da herança.",
+      "d": "O trabalho continua a pesar no coração."
     },
     "hint": "Leia o que o coração faz à noite.",
     "learningObjective": "Reconhecer o cansaço noturno do trabalhador.",
@@ -941,24 +941,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pensa"
+        "text": "trabalha"
       },
       {
         "id": "b",
-        "text": "descansa"
+        "text": "pensa"
       },
       {
         "id": "c",
-        "text": "trabalha"
+        "text": "descansa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o seu coração não descansa",
     "feedbackCorrect": "O coração não descansa até à noite.",
     "feedbackWrong": {
-      "a": "O texto não diz que ele não pensa.",
-      "c": "O trabalho é penoso; o verbo do coração é outro."
+      "a": "O trabalho é penoso; o verbo do coração é outro.",
+      "b": "O texto não diz que ele não pensa."
     },
     "hint": "Veja o verbo negado no fim da frase sobre o coração.",
     "learningObjective": "Lembrar a palavra do cansaço noturno.",
@@ -993,11 +993,11 @@
       },
       {
         "id": "b",
-        "text": "Negar qualquer esforço humano"
+        "text": "Celebrar o herdeiro certo"
       },
       {
         "id": "c",
-        "text": "Celebrar o herdeiro certo"
+        "text": "Negar qualquer esforço humano"
       }
     ],
     "correctOptionId": "a",
@@ -1005,8 +1005,8 @@
     "evidenceSpan": "aborreci todo o meu trabalho",
     "feedbackCorrect": "O contexto do herdeiro aparece no aborrecer o trabalho que outro receberá.",
     "feedbackWrong": {
-      "b": "Há trabalho real; o problema é deixá-lo a outro.",
-      "c": "Ele não celebra: ele aborrece."
+      "b": "Ele não celebra: ele aborrece.",
+      "c": "Há trabalho real; o problema é deixá-lo a outro."
     },
     "hint": "Veja o verbo que abre o versículo.",
     "learningObjective": "Ligar o contexto do herdeiro ao aborrecimento.",
@@ -1064,24 +1064,24 @@
     "options": [
       {
         "id": "a",
-        "text": "no entanto"
-      },
-      {
-        "id": "b",
         "text": "grande mal"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sabedoria"
+      },
+      {
+        "id": "c",
+        "text": "no entanto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "no entanto, deixará seu ganho",
     "feedbackCorrect": "\"No entanto\" vira o sentido: o ganho foge de quem se esforçou.",
     "feedbackWrong": {
-      "b": "Isso avalia o fato; o marcador do contraste vem antes.",
-      "c": "Sabedoria descreve o trabalho; o contraste é outra expressão."
+      "a": "Isso avalia o fato; o marcador do contraste vem antes.",
+      "b": "Sabedoria descreve o trabalho; o contraste é outra expressão."
     },
     "hint": "Ache a expressão entre vírgulas no meio do versículo.",
     "learningObjective": "Tocar o marcador de contraste.",
@@ -1104,31 +1104,31 @@
     "options": [
       {
         "id": "a",
-        "text": "Aborreceu o trabalho porque Deus o proibiu"
-      },
-      {
-        "id": "b",
         "text": "Aborreceu o trabalho porque era sempre prazer puro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Aborreceu o trabalho porque já não havia herdeiro"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Aborreceu o trabalho porque o deixaria a outro"
+      },
+      {
+        "id": "d",
+        "text": "Aborreceu o trabalho porque Deus o proibiu"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois teria que deixá-lo àquele que viria depois de mim",
     "feedbackCorrect": "O \"pois\" dá a causa: deixar o fruto a quem virá depois.",
     "feedbackWrong": {
-      "a": "O versículo não fala de proibição divina aqui.",
-      "b": "Ele aborrece, não celebra prazer puro.",
-      "c": "Há quem virá depois; o problema é a incerteza."
+      "a": "Ele aborrece, não celebra prazer puro.",
+      "b": "Há quem virá depois; o problema é a incerteza.",
+      "d": "O versículo não fala de proibição divina aqui."
     },
-    "hint": "Leia o que vem depois de \"pois\".",
+    "hint": "Note a quem ficará o trabalho que aborrece.",
     "learningObjective": "Ligar o aborrecimento à causa da herança.",
     "evidence": [
       "Eclesiastes 2:18"
@@ -1172,7 +1172,7 @@
     "feedbackWrong": {
       "default": "Comece pelo aborrecer a herança; o dom de Deus vem por último."
     },
-    "hint": "Siga angústia → desânimo → dom.",
+    "hint": "Note o dom que responde ao coração aborrecido pela herança.",
     "learningObjective": "Ordenar a estrutura do argumento sobre o trabalho.",
     "evidence": [
       "Eclesiastes 2:18–26"
@@ -1194,24 +1194,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pois"
-      },
-      {
-        "id": "b",
         "text": "mas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "se"
+      },
+      {
+        "id": "c",
+        "text": "pois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois teria que deixá-lo àquele que viria depois de mim",
     "feedbackCorrect": "\"Pois\" carrega a causa: deixar o trabalho a outro.",
     "feedbackWrong": {
-      "b": "O versículo não usa \"mas\" neste ponto.",
-      "c": "Não é condição: é causa com \"pois\"."
+      "a": "O versículo não usa \"mas\" neste ponto.",
+      "b": "Não é condição: é causa com \"pois\"."
     },
     "hint": "Veja a palavra antes de \"teria que deixá-lo\".",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -1242,7 +1242,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus proíbe todo prazer"
+        "text": "Deus dá para desfrutar"
       },
       {
         "id": "b",
@@ -1250,16 +1250,16 @@
       },
       {
         "id": "c",
-        "text": "Deus dá para desfrutar"
+        "text": "Deus proíbe todo prazer"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "isso vem da mão de Deus",
     "feedbackCorrect": "Os dois textos ligam o desfrutar ao dom de Deus.",
     "feedbackWrong": {
-      "a": "Ambos afirmam o dom para desfrutar.",
-      "b": "A origem é a mão de Deus, não o acaso."
+      "b": "A origem é a mão de Deus, não o acaso.",
+      "c": "Ambos afirmam o dom para desfrutar."
     },
     "hint": "Compare a origem do prazer nos dois textos.",
     "learningObjective": "Ligar o desfrutar à generosidade de Deus.",
@@ -1337,7 +1337,7 @@
       "a": "A alma desfruta; a origem é a mão de Deus.",
       "b": "Isso abre o conselho; a origem está no fim."
     },
-    "hint": "Leia o fim do versículo.",
+    "hint": "Repare na origem do desfrutar do trabalho.",
     "learningObjective": "Sustentar com o texto a origem divina do prazer.",
     "evidence": [
       "Eclesiastes 2:24"
@@ -1358,11 +1358,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O herdeiro garante sempre a mesma sabedoria"
+        "text": "Sem Deus o fruto angustia; com Deus o simples alegra"
       },
       {
         "id": "b",
-        "text": "Sem Deus o fruto angustia; com Deus o simples alegra"
+        "text": "Todo prazer no trabalho é condenado"
       },
       {
         "id": "c",
@@ -1370,17 +1370,17 @@
       },
       {
         "id": "d",
-        "text": "Todo prazer no trabalho é condenado"
+        "text": "O herdeiro garante sempre a mesma sabedoria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deus dá sabedoria, conhecimento e alegria",
     "feedbackCorrect": "A angústia da herança encontra resposta no dom de Deus.",
     "feedbackWrong": {
-      "a": "2:19 deixa o herdeiro em aberto.",
+      "b": "2:24 afirma o desfrutar como bem.",
       "c": "2:24–26 ligam o prazer a Deus.",
-      "d": "2:24 afirma o desfrutar como bem."
+      "d": "2:19 deixa o herdeiro em aberto."
     },
     "hint": "Una a angústia inicial ao dom final.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -1426,7 +1426,7 @@
     "feedbackWrong": {
       "default": "Comece pela herança; o dom de Deus fecha o arco."
     },
-    "hint": "Siga herança → cansaço → dom.",
+    "hint": "Observe a alegria dada ao coração cansado pelo fruto.",
     "learningObjective": "Ver o encadeamento da angústia ao dom.",
     "evidence": [
       "Eclesiastes 2:18–26"
@@ -1448,7 +1448,7 @@
     "options": [
       {
         "id": "a",
-        "text": "coroa"
+        "text": "alegria"
       },
       {
         "id": "b",
@@ -1456,16 +1456,16 @@
       },
       {
         "id": "c",
-        "text": "alegria"
+        "text": "coroa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deus dá sabedoria, conhecimento e alegria",
     "feedbackCorrect": "Alegria é o terceiro dom que Deus dá a quem lhe agrada.",
     "feedbackWrong": {
-      "a": "Não é coroa: é alegria.",
-      "b": "O versículo não lista riqueza neste trio."
+      "b": "O versículo não lista riqueza neste trio.",
+      "c": "Não é coroa: é alegria."
     },
     "hint": "Veja o terceiro item da lista do que Deus dá.",
     "learningObjective": "Lembrar o termo que carrega o dom central.",
@@ -1500,20 +1500,20 @@
       },
       {
         "id": "b",
-        "text": "Todo dom bom vem de Deus"
+        "text": "Deus nunca concede alegria"
       },
       {
         "id": "c",
-        "text": "Deus nunca concede alegria"
+        "text": "Todo dom bom vem de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus dá sabedoria, conhecimento e alegria",
     "feedbackCorrect": "Os dois textos afirmam que o dom bom vem de Deus.",
     "feedbackWrong": {
       "a": "Ambos apontam para Deus como doador.",
-      "c": "Eclesiastes diz que Deus dá alegria."
+      "b": "Eclesiastes diz que Deus dá alegria."
     },
     "hint": "Compare quem concede o dom nos dois textos.",
     "learningObjective": "Ligar os dons de Eclesiastes ao Pai das luzes.",
@@ -1576,20 +1576,20 @@
       },
       {
         "id": "b",
-        "text": "rir"
+        "text": "prantear"
       },
       {
         "id": "c",
-        "text": "prantear"
+        "text": "rir"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Tempo de chorar e tempo de rir",
     "feedbackCorrect": "O versículo opõe o tempo de chorar ao tempo de rir.",
     "feedbackWrong": {
       "a": "\"Chorar\" é o próprio termo do par; o oposto vem depois.",
-      "c": "\"Prantear\" é um sinônimo de chorar, e não o seu oposto."
+      "b": "\"Prantear\" é um sinônimo de chorar, e não o seu oposto."
     },
     "hint": "Procure o que vem logo depois de \"chorar e tempo de\".",
     "learningObjective": "Identificar o par do tempo de chorar.",
@@ -1612,11 +1612,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Uma regra que Deus não explica"
+        "text": "Um destino que ninguém pode conhecer"
       },
       {
         "id": "b",
-        "text": "Um tempo designado e um momento apropriado"
+        "text": "Uma regra que Deus não explica"
       },
       {
         "id": "c",
@@ -1624,19 +1624,19 @@
       },
       {
         "id": "d",
-        "text": "Um destino que ninguém pode conhecer"
+        "text": "Um tempo designado e um momento apropriado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Para tudo há um tempo designado, e para cada propósito debaixo do céu há um momento apropriado",
     "feedbackCorrect": "Para tudo há um tempo designado, e cada propósito tem seu momento apropriado.",
     "feedbackWrong": {
-      "a": "O versículo afirma que há tempo, sem falar de regra escondida.",
-      "c": "O tempo é designado; o texto não diz que cada um o escolhe.",
-      "d": "O versículo fala de tempo designado, e não de destino oculto."
+      "a": "O versículo fala de tempo designado, e não de destino oculto.",
+      "b": "O versículo afirma que há tempo, sem falar de regra escondida.",
+      "c": "O tempo é designado; o texto não diz que cada um o escolhe."
     },
-    "hint": "Leia o começo do versículo.",
+    "hint": "Olhe o par de tempos que abre o capítulo.",
     "learningObjective": "Observar o que o versículo afirma sobre o tempo.",
     "evidence": [
       "Eclesiastes 3:1"
@@ -1706,20 +1706,20 @@
       },
       {
         "id": "b",
-        "text": "silêncio"
+        "text": "dúvida"
       },
       {
         "id": "c",
-        "text": "dúvida"
+        "text": "silêncio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tempo de estar em silêncio e tempo de falar",
     "feedbackCorrect": "O versículo coloca o silêncio como par do tempo de falar.",
     "feedbackWrong": {
       "a": "Festa não aparece aqui; o par de falar é outro.",
-      "c": "Dúvida não é o par de falar neste versículo."
+      "b": "Dúvida não é o par de falar neste versículo."
     },
     "hint": "Pense no oposto de falar.",
     "learningObjective": "Lembrar o par do tempo de falar.",
@@ -1865,28 +1865,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A lista mostra que só os bons momentos são designados"
+        "text": "A frase geral diz que o tempo é inimigo do homem"
       },
       {
         "id": "b",
-        "text": "A frase geral abre a lista: tudo o que se faz tem sua hora"
+        "text": "A lista mostra que só os bons momentos são designados"
       },
       {
         "id": "c",
-        "text": "A frase geral diz que o tempo é inimigo do homem"
+        "text": "A frase geral abre a lista: tudo o que se faz tem sua hora"
       },
       {
         "id": "d",
         "text": "A lista contradiz a frase geral"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Para tudo há um tempo designado",
     "feedbackCorrect": "O versículo 1 afirma o princípio, e os pares seguintes mostram exemplos dele.",
     "feedbackWrong": {
-      "a": "Os exemplos incluem tempos difíceis, também designados.",
-      "c": "O texto não trata o tempo como inimigo; apenas o descreve.",
+      "a": "O texto não trata o tempo como inimigo; apenas o descreve.",
+      "b": "Os exemplos incluem tempos difíceis, também designados.",
       "d": "Os pares exemplificam a frase geral, e não a contradizem."
     },
     "hint": "Pense no que a lista faz em relação à primeira frase.",
@@ -1933,7 +1933,7 @@
     "feedbackWrong": {
       "default": "O princípio geral abre o trecho; os exemplos vêm depois."
     },
-    "hint": "Siga o texto: princípio e depois exemplos.",
+    "hint": "Tudo tem seu tempo, inclusive a hora de nascer e a de plantar.",
     "learningObjective": "Compreender o movimento do geral ao particular.",
     "evidence": [
       "Eclesiastes 3:1–2"
@@ -1955,24 +1955,24 @@
     "options": [
       {
         "id": "a",
-        "text": "esperar"
+        "text": "aborrecer"
       },
       {
         "id": "b",
-        "text": "perdoar"
+        "text": "esperar"
       },
       {
         "id": "c",
-        "text": "aborrecer"
+        "text": "perdoar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tempo de amar e tempo de aborrecer",
     "feedbackCorrect": "O texto opõe o tempo de amar ao tempo de aborrecer.",
     "feedbackWrong": {
-      "a": "Esperar não aparece neste par de tempos.",
-      "b": "Perdoar não é o oposto de amar no versículo."
+      "b": "Esperar não aparece neste par de tempos.",
+      "c": "Perdoar não é o oposto de amar no versículo."
     },
     "hint": "Pense no contrário de amar.",
     "learningObjective": "Lembrar a palavra que fecha o par.",
@@ -2003,7 +2003,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Chorar é falta de fé"
+        "text": "Choro e alegria têm seu lugar"
       },
       {
         "id": "b",
@@ -2011,16 +2011,16 @@
       },
       {
         "id": "c",
-        "text": "Choro e alegria têm seu lugar"
+        "text": "Chorar é falta de fé"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Tempo de chorar e tempo de rir",
     "feedbackCorrect": "Nos dois textos, chorar e se alegrar são parte da vida, cada um a seu tempo.",
     "feedbackWrong": {
-      "a": "Nenhum dos textos trata o choro como falta de fé.",
-      "b": "Os dois textos reconhecem a alegria, e não a evitam."
+      "b": "Os dois textos reconhecem a alegria, e não a evitam.",
+      "c": "Nenhum dos textos trata o choro como falta de fé."
     },
     "hint": "Compare o que os dois textos dizem sobre choro e alegria.",
     "learningObjective": "Ligar o par choro e riso ao ensino de Paulo.",
@@ -2083,20 +2083,20 @@
       },
       {
         "id": "b",
-        "text": "afastar-se do abraço"
+        "text": "abraçar"
       },
       {
         "id": "c",
-        "text": "abraçar"
+        "text": "afastar-se do abraço"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tempo de afastar-se do abraço",
     "feedbackCorrect": "Até o abraço tem seu fim: há tempo de abraçar e tempo de se afastar dele.",
     "feedbackWrong": {
       "a": "As pedras falam de outro par de tempos do versículo.",
-      "c": "\"Abraçar\" é o começo da proximidade, e não o seu fim."
+      "b": "\"Abraçar\" é o começo da proximidade, e não o seu fim."
     },
     "hint": "Procure o gesto que desfaz o abraço.",
     "learningObjective": "Sustentar com o texto uma leitura sobre as estações.",
@@ -2119,7 +2119,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só as estações boas da vida são designadas por Deus"
+        "text": "O homem deve acelerar cada fase para não perdê-la"
       },
       {
         "id": "b",
@@ -2127,11 +2127,11 @@
       },
       {
         "id": "c",
-        "text": "O homem deve acelerar cada fase para não perdê-la"
+        "text": "O tempo é uma força cega que ninguém compreende"
       },
       {
         "id": "d",
-        "text": "O tempo é uma força cega que ninguém compreende"
+        "text": "Só as estações boas da vida são designadas por Deus"
       }
     ],
     "correctOptionId": "b",
@@ -2139,9 +2139,9 @@
     "evidenceSpan": "Para tudo há um tempo designado",
     "feedbackCorrect": "Há tempo para tudo, inclusive para nascer e morrer: a sabedoria é reconhecer a estação.",
     "feedbackWrong": {
-      "a": "O versículo 2 inclui morrer e arrancar: todos têm tempo.",
-      "c": "O texto não manda acelerar nada: fala de momento apropriado.",
-      "d": "O texto não fala de força cega, mas de tempo designado."
+      "a": "O texto não manda acelerar nada: fala de momento apropriado.",
+      "c": "O texto não fala de força cega, mas de tempo designado.",
+      "d": "O versículo 2 inclui morrer e arrancar: todos têm tempo."
     },
     "hint": "Compare cada opção com a ideia de tempo designado.",
     "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -2211,24 +2211,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pecado"
+        "text": "propósito"
       },
       {
         "id": "b",
-        "text": "castigo"
+        "text": "pecado"
       },
       {
         "id": "c",
-        "text": "propósito"
+        "text": "castigo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para cada propósito debaixo do céu há um momento apropriado",
     "feedbackCorrect": "Cada propósito tem seu momento apropriado: o tempo serve ao que Deus quer fazer.",
     "feedbackWrong": {
-      "a": "Pecado não é o termo do versículo; ele fala da razão de ser das coisas.",
-      "b": "Castigo não aparece: o texto fala de propósito e de hora certa."
+      "b": "Pecado não é o termo do versículo; ele fala da razão de ser das coisas.",
+      "c": "Castigo não aparece: o texto fala de propósito e de hora certa."
     },
     "hint": "Veja a palavra que vem depois de \"para cada\".",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -2259,24 +2259,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Nossos tempos estão com Deus"
+        "text": "Cada um decide seu tempo"
       },
       {
         "id": "b",
-        "text": "O tempo é controlado pelo acaso"
+        "text": "Nossos tempos estão com Deus"
       },
       {
         "id": "c",
-        "text": "Cada um decide seu tempo"
+        "text": "O tempo é controlado pelo acaso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Para tudo há um tempo designado",
     "feedbackCorrect": "O salmista entrega seus tempos a Deus, como o Pregador reconhece o tempo designado.",
     "feedbackWrong": {
-      "b": "Nenhum dos textos atribui o tempo ao acaso.",
-      "c": "Nos dois textos, o tempo não é escolhido por quem vive."
+      "a": "Nos dois textos, o tempo não é escolhido por quem vive.",
+      "c": "Nenhum dos textos atribui o tempo ao acaso."
     },
     "hint": "Compare em mãos de quem estão os tempos.",
     "learningObjective": "Ligar o tempo designado ao salmo que o confia a Deus.",
@@ -2335,26 +2335,26 @@
     "options": [
       {
         "id": "a",
-        "text": "os dois"
+        "text": "alguém prevalecer"
       },
       {
         "id": "b",
-        "text": "três dobras"
+        "text": "os dois"
       },
       {
         "id": "c",
-        "text": "alguém prevalecer"
+        "text": "três dobras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o cordão de três dobras não se rompe facilmente",
     "feedbackCorrect": "É o cordão de três dobras que não se rompe facilmente.",
     "feedbackWrong": {
-      "a": "Os dois resistem juntos; a imagem final é o cordão.",
-      "c": "Isso descreve o ataque; o que resiste é o cordão."
+      "a": "Isso descreve o ataque; o que resiste é o cordão.",
+      "b": "Os dois resistem juntos; a imagem final é o cordão."
     },
-    "hint": "Leia a última frase do versículo.",
+    "hint": "Repare na imagem do cordão que resiste.",
     "learningObjective": "Identificar o cordão de três dobras.",
     "evidence": [
       "Eclesiastes 4:12"
@@ -2375,7 +2375,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O outro o levanta"
+        "text": "O solitário fica mais rico"
       },
       {
         "id": "b",
@@ -2383,21 +2383,21 @@
       },
       {
         "id": "c",
-        "text": "O solitário fica mais rico"
+        "text": "Ninguém pode se levantar"
       },
       {
         "id": "d",
-        "text": "Ninguém pode se levantar"
+        "text": "O outro o levanta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "se um cair, o outro o levanta",
     "feedbackCorrect": "Se um cair, o outro o levanta.",
     "feedbackWrong": {
+      "a": "O versículo fala de queda e ajuda, não de riqueza.",
       "b": "O texto mostra o contrário: um levanta o outro.",
-      "c": "O versículo fala de queda e ajuda, não de riqueza.",
-      "d": "Há quem ajude quando há companhia."
+      "c": "Há quem ajude quando há companhia."
     },
     "hint": "Veja o que o outro faz quando um cai.",
     "learningObjective": "Reconhecer a ajuda mútua na queda.",
@@ -2443,7 +2443,7 @@
     "feedbackWrong": {
       "default": "Comece por \"Melhor é serem dois\"; o trabalho fecha a frase."
     },
-    "hint": "Siga comparação → pois → trabalho.",
+    "hint": "Note o pois que justifica a comparação dos dois.",
     "learningObjective": "Seguir a ordem literal de 4:9.",
     "evidence": [
       "Eclesiastes 4:9"
@@ -2469,11 +2469,11 @@
       },
       {
         "id": "b",
-        "text": "levanta"
+        "text": "aquecerá"
       },
       {
         "id": "c",
-        "text": "aquecerá"
+        "text": "levanta"
       }
     ],
     "correctOptionId": "a",
@@ -2481,8 +2481,8 @@
     "evidenceSpan": "não se rompe facilmente",
     "feedbackCorrect": "O cordão não se rompe facilmente.",
     "feedbackWrong": {
-      "b": "Levantar está em 4:10; aqui o verbo é outro.",
-      "c": "Aquecer aparece em 4:11, não nesta frase."
+      "b": "Aquecer aparece em 4:11, não nesta frase.",
+      "c": "Levantar está em 4:10; aqui o verbo é outro."
     },
     "hint": "Veja o verbo negado no fim do versículo.",
     "learningObjective": "Lembrar a palavra da resistência do cordão.",
@@ -2513,7 +2513,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Solidão sem fim no trabalho"
+        "text": "Companhia abundante e leve"
       },
       {
         "id": "b",
@@ -2521,16 +2521,16 @@
       },
       {
         "id": "c",
-        "text": "Companhia abundante e leve"
+        "text": "Solidão sem fim no trabalho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "de todo o seu trabalho não há fim",
     "feedbackCorrect": "O contexto da solidão aparece no trabalho sem fim e sem ninguém.",
     "feedbackWrong": {
-      "b": "Ele justamente não faz a pergunta sobre o bem.",
-      "c": "O versículo descreve quem não tem ninguém."
+      "a": "O versículo descreve quem não tem ninguém.",
+      "b": "Ele justamente não faz a pergunta sobre o bem."
     },
     "hint": "Veja o que falta a esse homem.",
     "learningObjective": "Ligar o contexto à solidão no trabalho.",
@@ -2592,11 +2592,11 @@
       },
       {
         "id": "b",
-        "text": "levanta"
+        "text": "cair"
       },
       {
         "id": "c",
-        "text": "cair"
+        "text": "levanta"
       }
     ],
     "correctOptionId": "a",
@@ -2604,8 +2604,8 @@
     "evidenceSpan": "mas ai daquele que está só",
     "feedbackCorrect": "O \"mas\" introduz o ai de quem está só.",
     "feedbackWrong": {
-      "b": "Levantar é a ajuda; o contraste vem depois.",
-      "c": "Cair é a situação; o contraste é outra palavra."
+      "b": "Cair é a situação; o contraste é outra palavra.",
+      "c": "Levantar é a ajuda; o contraste vem depois."
     },
     "hint": "Ache a palavra pequena antes do \"ai\".",
     "learningObjective": "Tocar o marcador de contraste.",
@@ -2628,31 +2628,31 @@
     "options": [
       {
         "id": "a",
-        "text": "São melhores dois porque ninguém nunca cai"
+        "text": "São melhores dois porque o trabalho desaparece"
       },
       {
         "id": "b",
-        "text": "São melhores dois porque a recompensa do trabalho melhora"
-      },
-      {
-        "id": "c",
         "text": "São melhores dois porque a solidão enriquece"
       },
       {
+        "id": "c",
+        "text": "São melhores dois porque ninguém nunca cai"
+      },
+      {
         "id": "d",
-        "text": "São melhores dois porque o trabalho desaparece"
+        "text": "São melhores dois porque a recompensa do trabalho melhora"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
     "feedbackCorrect": "O \"pois\" dá a causa: melhor recompensa pelo trabalho.",
     "feedbackWrong": {
-      "a": "4:10 admite a queda; a ajuda é o ponto.",
-      "c": "A solidão é o problema da cena, não a solução.",
-      "d": "O trabalho continua; a recompensa é que melhora."
+      "a": "O trabalho continua; a recompensa é que melhora.",
+      "b": "A solidão é o problema da cena, não a solução.",
+      "c": "4:10 admite a queda; a ajuda é o ponto."
     },
-    "hint": "Leia o que vem depois de \"pois\".",
+    "hint": "Note a causa ligada à recompensa do trabalho.",
     "learningObjective": "Ligar a vantagem dos dois à recompensa.",
     "evidence": [
       "Eclesiastes 4:9"
@@ -2696,7 +2696,7 @@
     "feedbackWrong": {
       "default": "Comece pelo solitário; o cordão fecha a cena."
     },
-    "hint": "Siga solidão → dois → cordão.",
+    "hint": "Note a companhia que responde à solidão sem pergunta.",
     "learningObjective": "Ordenar a estrutura do argumento sobre companhia.",
     "evidence": [
       "Eclesiastes 4:7–12"
@@ -2718,7 +2718,7 @@
     "options": [
       {
         "id": "a",
-        "text": "se"
+        "text": "pois"
       },
       {
         "id": "b",
@@ -2726,16 +2726,16 @@
       },
       {
         "id": "c",
-        "text": "pois"
+        "text": "se"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
     "feedbackCorrect": "\"Pois\" carrega a causa: melhor recompensa.",
     "feedbackWrong": {
-      "a": "\"Se\" aparece nas cenas seguintes de queda e frio.",
-      "b": "O contraste \"mas\" aparece em 4:10, não aqui."
+      "b": "O contraste \"mas\" aparece em 4:10, não aqui.",
+      "c": "\"Se\" aparece nas cenas seguintes de queda e frio."
     },
     "hint": "Veja a palavra entre a comparação e a recompensa.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -2766,7 +2766,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Companhia atrapalha o trabalho"
+        "text": "Não é bom estar só"
       },
       {
         "id": "b",
@@ -2774,16 +2774,16 @@
       },
       {
         "id": "c",
-        "text": "Não é bom estar só"
+        "text": "Companhia atrapalha o trabalho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Melhor é serem dois do que um",
     "feedbackCorrect": "Os dois textos afirmam que não é bom ficar só.",
     "feedbackWrong": {
-      "a": "Eclesiastes diz que a recompensa melhora a dois.",
-      "b": "Ambos apontam a necessidade de companhia."
+      "b": "Ambos apontam a necessidade de companhia.",
+      "c": "Eclesiastes diz que a recompensa melhora a dois."
     },
     "hint": "Compare a avaliação da solidão nos dois textos.",
     "learningObjective": "Ligar a vantagem dos dois ao \"não é bom estar só\".",
@@ -2842,7 +2842,7 @@
     "options": [
       {
         "id": "a",
-        "text": "não se rompe"
+        "text": "alguém prevalecer"
       },
       {
         "id": "b",
@@ -2850,16 +2850,16 @@
       },
       {
         "id": "c",
-        "text": "alguém prevalecer"
+        "text": "não se rompe"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não se rompe facilmente",
     "feedbackCorrect": "A força aparece assim: o cordão não se rompe facilmente.",
     "feedbackWrong": {
-      "b": "Isso nomeia o alvo; a resistência está no cordão.",
-      "c": "Isso descreve o ataque, não a resistência."
+      "a": "Isso descreve o ataque, não a resistência.",
+      "b": "Isso nomeia o alvo; a resistência está no cordão."
     },
     "hint": "Veja o que o cordão não faz facilmente.",
     "learningObjective": "Sustentar com o texto a força da união.",
@@ -2882,29 +2882,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Dois juntos sempre enfraquecem o trabalho"
+        "text": "O solitário do texto já pergunta para quem trabalha"
       },
       {
         "id": "b",
-        "text": "Companhia é graça que sustenta e não se quebra fácil"
+        "text": "Dois juntos sempre enfraquecem o trabalho"
       },
       {
         "id": "c",
-        "text": "O forte deve evitar qualquer ajuda"
+        "text": "Companhia é graça que sustenta e não se quebra fácil"
       },
       {
         "id": "d",
-        "text": "O solitário do texto já pergunta para quem trabalha"
+        "text": "O forte deve evitar qualquer ajuda"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o cordão de três dobras não se rompe facilmente",
     "feedbackCorrect": "Melhor recompensa, levantamento mútuo e cordão resistente sustentam essa leitura.",
     "feedbackWrong": {
-      "a": "4:9 fala de melhor recompensa a dois.",
-      "c": "O texto elogia a ajuda e lamenta a solidão.",
-      "d": "4:8 diz que ele não faz essa pergunta."
+      "a": "4:8 diz que ele não faz essa pergunta.",
+      "b": "4:9 fala de melhor recompensa a dois.",
+      "d": "O texto elogia a ajuda e lamenta a solidão."
     },
     "hint": "Una 4:9 com a imagem do cordão.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2950,7 +2950,7 @@
     "feedbackWrong": {
       "default": "Comece pelo solitário; o cordão fecha o arco."
     },
-    "hint": "Siga solidão → ajuda → cordão.",
+    "hint": "Observe a união que responde a quem trabalha sem ninguém.",
     "learningObjective": "Ver o encadeamento da solidão à união forte.",
     "evidence": [
       "Eclesiastes 4:8–12"
@@ -2972,24 +2972,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouro"
+        "text": "cordão"
       },
       {
         "id": "b",
-        "text": "muro"
+        "text": "ouro"
       },
       {
         "id": "c",
-        "text": "cordão"
+        "text": "muro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o cordão de três dobras",
     "feedbackCorrect": "O termo é cordão: a imagem da união resistente.",
     "feedbackWrong": {
-      "a": "O texto não fala de ouro aqui.",
-      "b": "Não é muro: é cordão."
+      "b": "O texto não fala de ouro aqui.",
+      "c": "Não é muro: é cordão."
     },
     "hint": "Veja o sujeito de \"não se rompe\".",
     "learningObjective": "Lembrar o termo que carrega a união forte.",
@@ -3024,20 +3024,20 @@
       },
       {
         "id": "b",
-        "text": "Preferir cair sozinho"
+        "text": "Estimular-se na comunhão"
       },
       {
         "id": "c",
-        "text": "Estimular-se na comunhão"
+        "text": "Preferir cair sozinho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se um cair, o outro o levanta",
     "feedbackCorrect": "Os dois textos valorizam a comunhão que sustenta o outro.",
     "feedbackWrong": {
       "a": "Hebreus e Eclesiastes apontam para a ajuda mútua.",
-      "b": "O texto lamenta quem cai sem ajuda."
+      "c": "O texto lamenta quem cai sem ajuda."
     },
     "hint": "Compare o levantar mútuo com o estimular-se.",
     "learningObjective": "Ligar a ajuda na queda à comunhão cristã.",
@@ -3075,7 +3075,7 @@
     "feedbackWrong": {
       "false": "Releia 5:1: melhor ouvir do que sacrificar como tolo."
     },
-    "hint": "Compare ouvir e sacrificar no versículo.",
+    "hint": "Repare no pé, ao entrar na casa de Deus.",
     "learningObjective": "Observar a prioridade de ouvir na casa de Deus.",
     "evidence": [
       "Eclesiastes 5:1"
@@ -3096,24 +3096,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dos sonhos"
-      },
-      {
-        "id": "b",
         "text": "muitas palavras"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "teme a Deus"
+      },
+      {
+        "id": "c",
+        "text": "dos sonhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "portanto, teme a Deus",
     "feedbackCorrect": "A conclusão é: teme a Deus.",
     "feedbackWrong": {
-      "a": "Sonhos ilustram a vaidade; a ordem final é outra.",
-      "b": "Muitas palavras são o problema; a resposta é outra."
+      "a": "Muitas palavras são o problema; a resposta é outra.",
+      "c": "Sonhos ilustram a vaidade; a ordem final é outra."
     },
     "hint": "Leia depois de \"portanto\".",
     "learningObjective": "Identificar a ordem final: temer a Deus.",
@@ -3136,7 +3136,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Não fazer votos do que fazer e não cumprir"
+        "text": "Votar só para impressionar"
       },
       {
         "id": "b",
@@ -3144,21 +3144,21 @@
       },
       {
         "id": "c",
-        "text": "Votar só para impressionar"
+        "text": "Prometer rápido e esquecer"
       },
       {
         "id": "d",
-        "text": "Prometer rápido e esquecer"
+        "text": "Não fazer votos do que fazer e não cumprir"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Melhor é não fazer votos do que fazer votos e não cumprir",
     "feedbackCorrect": "Melhor não votar do que votar e falhar.",
     "feedbackWrong": {
+      "a": "O voto exige cumprimento, não exibição.",
       "b": "O texto alerta contra votar e não cumprir.",
-      "c": "O voto exige cumprimento, não exibição.",
-      "d": "Isso é exatamente o que se deve evitar."
+      "c": "Isso é exatamente o que se deve evitar."
     },
     "hint": "Leia a comparação completa do versículo.",
     "learningObjective": "Reconhecer a prioridade do cumprimento do voto.",
@@ -3204,7 +3204,7 @@
     "feedbackWrong": {
       "default": "Comece por não se apressar; as poucas palavras fecham."
     },
-    "hint": "Siga ordem → porque → portanto.",
+    "hint": "Note a razão nos céus que contém a fala.",
     "learningObjective": "Seguir a ordem literal de 5:2.",
     "evidence": [
       "Eclesiastes 5:2"
@@ -3226,26 +3226,26 @@
     "options": [
       {
         "id": "a",
-        "text": "cumpri-lo"
+        "text": "anunciá-lo"
       },
       {
         "id": "b",
-        "text": "anunciá-lo"
+        "text": "cumpri-lo"
       },
       {
         "id": "c",
         "text": "esquecê-lo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não tardes em cumpri-lo",
     "feedbackCorrect": "Não tardes em cumpri-lo.",
     "feedbackWrong": {
-      "b": "O ponto não é anunciar: é cumprir.",
+      "a": "O ponto não é anunciar: é cumprir.",
       "c": "O texto manda cumprir, não esquecer."
     },
-    "hint": "Veja o verbo depois de \"não tardes em\".",
+    "hint": "Observe a ação que o voto não deixa adiar.",
     "learningObjective": "Lembrar a palavra do cumprimento do voto.",
     "evidence": [
       "Eclesiastes 5:4"
@@ -3274,7 +3274,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouvir antes de oferecer"
+        "text": "Falar mais que ouvir"
       },
       {
         "id": "b",
@@ -3282,16 +3282,16 @@
       },
       {
         "id": "c",
-        "text": "Falar mais que ouvir"
+        "text": "Ouvir antes de oferecer"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é melhor inclinar-se para ouvir",
     "feedbackCorrect": "O contexto da casa de Deus aparece na prioridade de ouvir.",
     "feedbackWrong": {
-      "b": "Ele manda guardar o pé ao entrar.",
-      "c": "O texto prefere ouvir."
+      "a": "O texto prefere ouvir.",
+      "b": "Ele manda guardar o pé ao entrar."
     },
     "hint": "Compare ouvir e sacrificar.",
     "learningObjective": "Ligar o contexto à escuta na casa de Deus.",
@@ -3349,7 +3349,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vaidade"
+        "text": "portanto"
       },
       {
         "id": "b",
@@ -3357,16 +3357,16 @@
       },
       {
         "id": "c",
-        "text": "portanto"
+        "text": "vaidade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "portanto, teme a Deus",
     "feedbackCorrect": "\"Portanto\" introduz a conclusão: teme a Deus.",
     "feedbackWrong": {
-      "a": "Vaidade nomeia o problema; o marcador da conclusão é outro.",
-      "b": "Sonhos ilustram a vaidade; a conclusão é outra palavra."
+      "b": "Sonhos ilustram a vaidade; a conclusão é outra palavra.",
+      "c": "Vaidade nomeia o problema; o marcador da conclusão é outro."
     },
     "hint": "Ache a palavra antes de \"teme a Deus\".",
     "learningObjective": "Tocar o marcador de resultado.",
@@ -3389,29 +3389,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque Deus está longe, fale sem medida"
-      },
-      {
-        "id": "b",
-        "text": "Porque Deus ouve pouco, grite mais"
-      },
-      {
-        "id": "c",
         "text": "Porque Deus está nos céus, sejam poucas as palavras"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Porque estás na terra, multiplique promessas"
+      },
+      {
+        "id": "c",
+        "text": "Porque Deus está longe, fale sem medida"
+      },
+      {
+        "id": "d",
+        "text": "Porque Deus ouve pouco, grite mais"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque Deus está nos céus, e tu, na terra; portanto, que sejam poucas as tuas palavras",
     "feedbackCorrect": "A causa (Deus nos céus) leva à conclusão (poucas palavras).",
     "feedbackWrong": {
-      "a": "A distância relativa leva a poucas palavras, não a excesso.",
-      "b": "Não há ordem de gritar mais.",
-      "d": "O texto restringe palavras, não as multiplica."
+      "b": "O texto restringe palavras, não as multiplica.",
+      "c": "A distância relativa leva a poucas palavras, não a excesso.",
+      "d": "Não há ordem de gritar mais."
     },
     "hint": "Ligue o \"porque\" ao \"portanto\".",
     "learningObjective": "Relacionar a transcendência de Deus às poucas palavras.",
@@ -3457,7 +3457,7 @@
     "feedbackWrong": {
       "default": "Comece pela escuta; o temor fecha a cena."
     },
-    "hint": "Siga ouvir → voto → temor.",
+    "hint": "Note o temor que amarra a escuta e a promessa.",
     "learningObjective": "Ordenar a estrutura do ensino sobre a casa de Deus.",
     "evidence": [
       "Eclesiastes 5:1–7"
@@ -3479,7 +3479,7 @@
     "options": [
       {
         "id": "a",
-        "text": "quando"
+        "text": "porque"
       },
       {
         "id": "b",
@@ -3487,16 +3487,16 @@
       },
       {
         "id": "c",
-        "text": "porque"
+        "text": "quando"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque Deus está nos céus, e tu, na terra",
     "feedbackCorrect": "\"Porque\" carrega a razão: Deus nos céus, tu na terra.",
     "feedbackWrong": {
-      "a": "\"Quando\" aparece no voto de 5:4, não nesta razão.",
-      "b": "O texto não usa \"embora\" aqui."
+      "b": "O texto não usa \"embora\" aqui.",
+      "c": "\"Quando\" aparece no voto de 5:4, não nesta razão."
     },
     "hint": "Veja a palavra antes de \"Deus está nos céus\".",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -3527,11 +3527,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Falem sem qualquer freio"
+        "text": "Quanto mais palavras, melhor"
       },
       {
         "id": "b",
-        "text": "Quanto mais palavras, melhor"
+        "text": "Falem sem qualquer freio"
       },
       {
         "id": "c",
@@ -3543,8 +3543,8 @@
     "evidenceSpan": "que sejam poucas as tuas palavras",
     "feedbackCorrect": "Os dois textos rejeitam a abundância vazia de palavras.",
     "feedbackWrong": {
-      "a": "Ambos pedem contenção na fala.",
-      "b": "O ponto é o oposto: poucas palavras."
+      "a": "O ponto é o oposto: poucas palavras.",
+      "b": "Ambos pedem contenção na fala."
     },
     "hint": "Compare a advertência sobre muitas palavras.",
     "learningObjective": "Ligar as poucas palavras ao ensino de Jesus.",
@@ -3603,23 +3603,23 @@
     "options": [
       {
         "id": "a",
-        "text": "inclinar-se para ouvir"
+        "text": "casa de Deus"
       },
       {
         "id": "b",
-        "text": "casa de Deus"
+        "text": "inclinar-se para ouvir"
       },
       {
         "id": "c",
         "text": "fazendo o mal"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é melhor inclinar-se para ouvir",
     "feedbackCorrect": "A prioridade está em inclinar-se para ouvir.",
     "feedbackWrong": {
-      "b": "A casa é o lugar; a prioridade é a escuta.",
+      "a": "A casa é o lugar; a prioridade é a escuta.",
       "c": "Isso descreve os tolos; a prioridade é ouvir."
     },
     "hint": "Veja o que é \"melhor\" no versículo.",
@@ -3643,11 +3643,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fale muito para provar sua fé"
+        "text": "O temor de Deus é opcional se houver oferta"
       },
       {
         "id": "b",
-        "text": "O temor de Deus é opcional se houver oferta"
+        "text": "O voto pode ficar para depois sem peso"
       },
       {
         "id": "c",
@@ -3655,7 +3655,7 @@
       },
       {
         "id": "d",
-        "text": "O voto pode ficar para depois sem peso"
+        "text": "Fale muito para provar sua fé"
       }
     ],
     "correctOptionId": "c",
@@ -3663,9 +3663,9 @@
     "evidenceSpan": "portanto, teme a Deus",
     "feedbackCorrect": "Escuta, cumprimento do voto e temor fecham o ensino.",
     "feedbackWrong": {
-      "a": "O texto pede poucas palavras.",
-      "b": "5:7 conclui com o temor a Deus.",
-      "d": "5:4–5 exigem cumprimento."
+      "a": "5:7 conclui com o temor a Deus.",
+      "b": "5:4–5 exigem cumprimento.",
+      "d": "O texto pede poucas palavras."
     },
     "hint": "Una ouvir, cumprir e temer.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -3711,7 +3711,7 @@
     "feedbackWrong": {
       "default": "Comece pela escuta; o temor fecha o caminho."
     },
-    "hint": "Siga ouvir → cumprir → temer.",
+    "hint": "Observe o temor que segura a boca e a promessa feita.",
     "learningObjective": "Ver o encadeamento até o temor de Deus.",
     "evidence": [
       "Eclesiastes 5:1–7"
@@ -3724,36 +3724,36 @@
     "difficulty": "profundezas",
     "type": "complete",
     "skill": "interpret",
-    "question": "Em Eclesiastes 5:4, que termo nomeia a promessa que não se deve tardar em cumprir?",
-    "prompt": "Em Eclesiastes 5:4, que termo nomeia a promessa que não se deve tardar em cumprir?",
-    "cue": "Em Eclesiastes 5:4, que termo nomeia a promessa que não se deve tardar em cumprir?",
+    "question": "Em Eclesiastes 5:4, que verbo introduz o voto a Deus?",
+    "prompt": "Em Eclesiastes 5:4, que verbo introduz o voto a Deus?",
+    "cue": "Em Eclesiastes 5:4, que verbo introduz o voto a Deus?",
     "verseRef": "Eclesiastes 5:4",
     "passageText": "Quando fizeres um voto a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste.",
-    "template": "Quando fizeres um ___ a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste.",
+    "template": "Quando ___ um voto a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste.",
     "options": [
       {
         "id": "a",
-        "text": "sonho"
+        "text": "fizeres"
       },
       {
         "id": "b",
-        "text": "sacrifício"
+        "text": "adiares"
       },
       {
         "id": "c",
-        "text": "voto"
+        "text": "esqueceres"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Quando fizeres um voto a Deus",
-    "feedbackCorrect": "O termo é voto: a promessa que se cumpre sem tardar.",
+    "feedbackCorrect": "Fizeres é o verbo que introduz o voto a Deus.",
     "feedbackWrong": {
-      "a": "Sonhos aparecem em outro versículo.",
-      "b": "Sacrifício está em 5:1; aqui o termo é voto."
+      "b": "Adiar não cabe; o verbo é o de fazer o voto.",
+      "c": "Esquecer não é o verbo desta frase."
     },
-    "hint": "Veja o objeto de \"fizeres\" no começo.",
-    "learningObjective": "Lembrar o termo central da fidelidade prometida.",
+    "hint": "Observe a forma verbal no início da frase do voto.",
+    "learningObjective": "Lembrar o verbo que introduz o voto a Deus.",
     "evidence": [
       "Eclesiastes 5:4"
     ]
@@ -3781,7 +3781,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Lento para escutar"
+        "text": "Pronto para gritar"
       },
       {
         "id": "b",
@@ -3789,7 +3789,7 @@
       },
       {
         "id": "c",
-        "text": "Pronto para gritar"
+        "text": "Lento para escutar"
       }
     ],
     "correctOptionId": "b",
@@ -3797,8 +3797,8 @@
     "evidenceSpan": "é melhor inclinar-se para ouvir",
     "feedbackCorrect": "Os dois textos valorizam a prontidão para ouvir.",
     "feedbackWrong": {
-      "a": "O ponto é ouvir, não atrasar a escuta.",
-      "c": "Ambos freiam a pressa na fala."
+      "a": "Ambos freiam a pressa na fala.",
+      "c": "O ponto é ouvir, não atrasar a escuta."
     },
     "hint": "Compare a prioridade de ouvir nos dois textos.",
     "learningObjective": "Ligar a escuta de Eclesiastes ao ensino de Tiago.",
@@ -3857,7 +3857,7 @@
     "options": [
       {
         "id": "a",
-        "text": "também isso"
+        "text": "vista dos olhos"
       },
       {
         "id": "b",
@@ -3865,16 +3865,16 @@
       },
       {
         "id": "c",
-        "text": "vista dos olhos"
+        "text": "também isso"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Melhor é a vista dos olhos",
     "feedbackCorrect": "Melhor é a vista dos olhos do que o vaguear da alma.",
     "feedbackWrong": {
-      "a": "Isso introduz a avaliação; o melhor é a vista.",
-      "b": "Correr atrás do vento é a vaidade final, não o melhor."
+      "b": "Correr atrás do vento é a vaidade final, não o melhor.",
+      "c": "Isso introduz a avaliação; o melhor é a vista."
     },
     "hint": "Veja o que o versículo chama de melhor.",
     "learningObjective": "Identificar a vista dos olhos como o melhor.",
@@ -3897,7 +3897,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O apetite"
+        "text": "O estranho"
       },
       {
         "id": "b",
@@ -3905,21 +3905,21 @@
       },
       {
         "id": "c",
-        "text": "O sol"
+        "text": "O apetite"
       },
       {
         "id": "d",
-        "text": "O estranho"
+        "text": "O sol"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nunca se satisfaz o seu apetite",
     "feedbackCorrect": "O apetite nunca se satisfaz.",
     "feedbackWrong": {
+      "a": "O estranho aparece em 6:2.",
       "b": "O nascido morto está em 6:3.",
-      "c": "O sol não é o sujeito aqui.",
-      "d": "O estranho aparece em 6:2."
+      "d": "O sol não é o sujeito aqui."
     },
     "hint": "Leia o fim do versículo sobre a boca.",
     "learningObjective": "Reconhecer o apetite que não se farta.",
@@ -3965,7 +3965,7 @@
     "feedbackWrong": {
       "default": "Comece pela vista dos olhos; o vento fecha."
     },
-    "hint": "Siga melhor → comparação → vaidade.",
+    "hint": "Note o juízo de vaidade sobre a comparação.",
     "learningObjective": "Seguir a ordem literal de 6:9.",
     "evidence": [
       "Eclesiastes 6:9"
@@ -3987,24 +3987,24 @@
     "options": [
       {
         "id": "a",
-        "text": "apetite"
+        "text": "estranho"
       },
       {
         "id": "b",
-        "text": "sepultura"
+        "text": "apetite"
       },
       {
         "id": "c",
-        "text": "estranho"
+        "text": "sepultura"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nunca se satisfaz o seu apetite",
     "feedbackCorrect": "O apetite nunca se satisfaz.",
     "feedbackWrong": {
-      "b": "Sepultura aparece em 6:3.",
-      "c": "Estranho não é o sujeito deste versículo."
+      "a": "Estranho não é o sujeito deste versículo.",
+      "c": "Sepultura aparece em 6:3."
     },
     "hint": "Veja o sujeito de \"nunca se satisfaz\".",
     "learningObjective": "Lembrar a palavra do desejo sem freio.",
@@ -4039,11 +4039,11 @@
       },
       {
         "id": "b",
-        "text": "Pobreza como único mal"
+        "text": "Riqueza que sempre alegra"
       },
       {
         "id": "c",
-        "text": "Riqueza que sempre alegra"
+        "text": "Pobreza como único mal"
       }
     ],
     "correctOptionId": "a",
@@ -4051,8 +4051,8 @@
     "evidenceSpan": "Deus não lhe concede o poder para usufruir disso",
     "feedbackCorrect": "O contexto do mal aparece na riqueza sem usufruto.",
     "feedbackWrong": {
-      "b": "O mal aqui é ter sem saborear.",
-      "c": "O texto mostra aflição, não alegria automática."
+      "b": "O texto mostra aflição, não alegria automática.",
+      "c": "O mal aqui é ter sem saborear."
     },
     "hint": "Veja o que falta além das riquezas.",
     "learningObjective": "Ligar o contexto à riqueza sem usufruto.",
@@ -4110,24 +4110,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estranho"
-      },
-      {
-        "id": "b",
         "text": "porém"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "honra"
+      },
+      {
+        "id": "c",
+        "text": "estranho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porém, Deus não lhe concede o poder",
     "feedbackCorrect": "\"Porém\" introduz a falta do poder de usufruir.",
     "feedbackWrong": {
-      "a": "Estranho é quem consome; o marcador é outra palavra.",
-      "c": "Honra faz parte do que foi dado, não do contraste."
+      "b": "Honra faz parte do que foi dado, não do contraste.",
+      "c": "Estranho é quem consome; o marcador é outra palavra."
     },
     "hint": "Ache a palavra entre vírgulas no meio do versículo.",
     "learningObjective": "Tocar o marcador de contraste.",
@@ -4150,7 +4150,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O trabalho alimenta a boca, mas o apetite não se farta"
+        "text": "Alimenta a boca, mas o apetite não se farta"
       },
       {
         "id": "b",
@@ -4174,7 +4174,7 @@
       "c": "O texto diz que o apetite nunca se satisfaz.",
       "d": "O trabalho é para a boca."
     },
-    "hint": "Leia o que vem depois de \"no entanto\".",
+    "hint": "Note o apetite que o trabalho da boca não farta.",
     "learningObjective": "Relacionar trabalho e apetite insatisfatório.",
     "evidence": [
       "Eclesiastes 6:7"
@@ -4218,7 +4218,7 @@
     "feedbackWrong": {
       "default": "Comece pela riqueza sem usufruto; a vista fecha."
     },
-    "hint": "Siga ter → apetite → vista.",
+    "hint": "Observe a vista que responde ao desejo sem satisfação.",
     "learningObjective": "Ordenar a estrutura do mal observado.",
     "evidence": [
       "Eclesiastes 6:1–9"
@@ -4291,11 +4291,11 @@
       },
       {
         "id": "b",
-        "text": "Acumular sem jamais olhar"
+        "text": "Vaguear sem qualquer freio"
       },
       {
         "id": "c",
-        "text": "Vaguear sem qualquer freio"
+        "text": "Acumular sem jamais olhar"
       }
     ],
     "correctOptionId": "a",
@@ -4303,8 +4303,8 @@
     "evidenceSpan": "Melhor é a vista dos olhos do que o vaguear da alma",
     "feedbackCorrect": "Os dois textos valorizam contentar-se com o que se tem.",
     "feedbackWrong": {
-      "b": "O ponto é receber o que os olhos veem.",
-      "c": "Eclesiastes prefere a vista ao vaguear."
+      "b": "Eclesiastes prefere a vista ao vaguear.",
+      "c": "O ponto é receber o que os olhos veem."
     },
     "hint": "Compare a vista dos olhos com o contentamento.",
     "learningObjective": "Ligar a vista dos olhos ao contentamento.",
@@ -4363,7 +4363,7 @@
     "options": [
       {
         "id": "a",
-        "text": "poder para usufruir"
+        "text": "bens e honra"
       },
       {
         "id": "b",
@@ -4371,16 +4371,16 @@
       },
       {
         "id": "c",
-        "text": "bens e honra"
+        "text": "poder para usufruir"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o poder para usufruir disso",
     "feedbackCorrect": "O que falta é o poder para usufruir.",
     "feedbackWrong": {
-      "b": "O desejo está presente; falta o poder de saborear.",
-      "c": "Bens e honra foram dados; falta o usufruto."
+      "a": "Bens e honra foram dados; falta o usufruto.",
+      "b": "O desejo está presente; falta o poder de saborear."
     },
     "hint": "Veja o que Deus não concede.",
     "learningObjective": "Sustentar com o texto a falta de usufruto.",
@@ -4403,29 +4403,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ter sem saborear é vaidade; o desejo sem freio não se farta"
+        "text": "Vaguear da alma é melhor que a vista"
       },
       {
         "id": "b",
-        "text": "Mais trabalho sempre satisfaz o apetite"
+        "text": "Ter sem saborear é vaidade; o desejo não se farta"
       },
       {
         "id": "c",
-        "text": "Riqueza sem usufruto ainda é plena alegria"
+        "text": "Mais trabalho sempre satisfaz o apetite"
       },
       {
         "id": "d",
-        "text": "Vaguear da alma é melhor que a vista"
+        "text": "Riqueza sem usufruto ainda é plena alegria"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nunca se satisfaz o seu apetite",
     "feedbackCorrect": "Apetite insatisfatório e vista dos olhos sustentam essa leitura.",
     "feedbackWrong": {
-      "b": "6:7 diz que o apetite nunca se satisfaz.",
-      "c": "6:2 chama isso de aflição.",
-      "d": "6:9 prefere a vista dos olhos."
+      "a": "6:9 prefere a vista dos olhos.",
+      "c": "6:7 diz que o apetite nunca se satisfaz.",
+      "d": "6:2 chama isso de aflição."
     },
     "hint": "Una 6:2, 6:7 e 6:9.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -4471,7 +4471,7 @@
     "feedbackWrong": {
       "default": "Comece pela riqueza sem usufruto; a vista fecha."
     },
-    "hint": "Siga ter → apetite → vista.",
+    "hint": "Note a posse sem sabor diante do que os olhos recebem.",
     "learningObjective": "Ver o encadeamento até o contentamento.",
     "evidence": [
       "Eclesiastes 6:2–9"
@@ -4512,7 +4512,7 @@
       "a": "O texto não fala de vender.",
       "c": "Ele já acumula; falta usufruir."
     },
-    "hint": "Veja o verbo depois de \"poder para\".",
+    "hint": "Repare no verbo do poder que Deus recusa.",
     "learningObjective": "Lembrar o termo central do saborear.",
     "evidence": [
       "Eclesiastes 6:2"
@@ -4541,23 +4541,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Riqueza sem vida segura"
+        "text": "Riqueza que salva sozinha"
       },
       {
         "id": "b",
-        "text": "Riqueza que salva sozinha"
+        "text": "Riqueza sem vida segura"
       },
       {
         "id": "c",
         "text": "Alegria garantida pelo celeiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Deus não lhe concede o poder para usufruir disso",
     "feedbackCorrect": "Os dois textos mostram riqueza que não garante a vida saboreada.",
     "feedbackWrong": {
-      "b": "Nenhum dos textos trata a riqueza como salvação.",
+      "a": "Nenhum dos textos trata a riqueza como salvação.",
       "c": "Ambos questionam a segurança do acúmulo."
     },
     "hint": "Compare ter muito e ainda assim perder o usufruto.",
@@ -4661,25 +4661,25 @@
       },
       {
         "id": "b",
-        "text": "Aproveitar o que é bom"
+        "text": "Fingir que controla o futuro"
       },
       {
         "id": "c",
-        "text": "Recusar todo prazer"
+        "text": "Aproveitar o que é bom"
       },
       {
         "id": "d",
-        "text": "Fingir que controla o futuro"
+        "text": "Recusar todo prazer"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "No dia da prosperidade, aproveite o que é bom",
     "feedbackCorrect": "No dia bom, aproveite o que é bom.",
     "feedbackWrong": {
       "a": "Há também o dia da adversidade para refletir.",
-      "c": "O texto manda aproveitar o que é bom.",
-      "d": "O homem nada descobre do que virá."
+      "b": "O homem nada descobre do que virá.",
+      "d": "O texto manda aproveitar o que é bom."
     },
     "hint": "Leia a primeira ordem do versículo.",
     "learningObjective": "Reconhecer o aproveitar no dia bom.",
@@ -4725,7 +4725,7 @@
     "feedbackWrong": {
       "default": "Comece pela prosperidade; Deus fecha a razão."
     },
-    "hint": "Siga prosperidade → adversidade → Deus.",
+    "hint": "Note os dois dias unidos pela mesma ação de Deus.",
     "learningObjective": "Seguir a ordem literal dos dois dias.",
     "evidence": [
       "Eclesiastes 7:14"
@@ -4747,26 +4747,26 @@
     "options": [
       {
         "id": "a",
-        "text": "fuja"
+        "text": "reflita"
       },
       {
         "id": "b",
-        "text": "reflita"
+        "text": "fuja"
       },
       {
         "id": "c",
         "text": "negue"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "no dia da adversidade, reflita",
     "feedbackCorrect": "No dia da adversidade, reflita.",
     "feedbackWrong": {
-      "a": "O texto manda refletir, não fugir.",
+      "b": "O texto manda refletir, não fugir.",
       "c": "Não é negar: é refletir."
     },
-    "hint": "Veja o verbo depois de \"adversidade\".",
+    "hint": "Observe a atitude pedida no dia da adversidade.",
     "learningObjective": "Lembrar a palavra do dia duro.",
     "evidence": [
       "Eclesiastes 7:14"
@@ -4795,23 +4795,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Luto que ensina o fim"
+        "text": "Banquete que esconde a morte"
       },
       {
         "id": "b",
-        "text": "Banquete que esconde a morte"
+        "text": "Luto que ensina o fim"
       },
       {
         "id": "c",
         "text": "Alegria sem qualquer limite"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois naquela se vê o fim de todos os homens",
     "feedbackCorrect": "O contexto do aprendizado aparece no luto que mostra o fim.",
     "feedbackWrong": {
-      "b": "O banquete é o contraste, não a escola do fim.",
+      "a": "O banquete é o contraste, não a escola do fim.",
       "c": "O texto aponta o luto, não a alegria sem freio."
     },
     "hint": "Veja o que se vê na casa do luto.",
@@ -4870,7 +4870,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "homem"
       },
       {
         "id": "b",
@@ -4878,16 +4878,16 @@
       },
       {
         "id": "c",
-        "text": "homem"
+        "text": "mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas, no dia da adversidade, reflita",
     "feedbackCorrect": "O \"mas\" introduz o dia da adversidade.",
     "feedbackWrong": {
-      "b": "Bom descreve o que aproveitar; o contraste é outra palavra.",
-      "c": "Homem aparece no fim; o marcador é \"mas\"."
+      "a": "Homem aparece no fim; o marcador é \"mas\".",
+      "b": "Bom descreve o que aproveitar; o contraste é outra palavra."
     },
     "hint": "Ache a palavra entre prosperidade e adversidade.",
     "learningObjective": "Tocar o marcador de contraste.",
@@ -4910,7 +4910,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus fez os dois dias para o homem não descobrir o futuro"
+        "text": "Deus fez só a prosperidade, nunca a adversidade"
       },
       {
         "id": "b",
@@ -4918,21 +4918,21 @@
       },
       {
         "id": "c",
-        "text": "Deus fez só a prosperidade, nunca a adversidade"
+        "text": "Deus fez os dias para eliminar toda reflexão"
       },
       {
         "id": "d",
-        "text": "Deus fez os dias para eliminar toda reflexão"
+        "text": "Deus fez os dois dias para o homem não descobrir o futuro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "para que o homem nada descubra do que há de vir depois dele",
     "feedbackCorrect": "O propósito: o homem não descobre o que virá.",
     "feedbackWrong": {
+      "a": "Deus fez tanto um quanto o outro.",
       "b": "O texto nega o controle do futuro.",
-      "c": "Deus fez tanto um quanto o outro.",
-      "d": "No dia duro ele manda refletir."
+      "c": "No dia duro ele manda refletir."
     },
     "hint": "Leia o fim depois de \"para que\".",
     "learningObjective": "Ligar os dois dias ao limite do conhecimento.",
@@ -4978,7 +4978,7 @@
     "feedbackWrong": {
       "default": "Comece pelo luto; os dois dias fecham."
     },
-    "hint": "Siga luto → sabedoria → dois dias.",
+    "hint": "Note a sabedoria que lê o luto e os dias opostos.",
     "learningObjective": "Ordenar a estrutura do ensino dos dois dias.",
     "evidence": [
       "Eclesiastes 7:1–14"
@@ -5004,20 +5004,20 @@
       },
       {
         "id": "b",
-        "text": "para que"
+        "text": "mesmo se"
       },
       {
         "id": "c",
-        "text": "mesmo se"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que o homem nada descubra do que há de vir depois dele",
     "feedbackCorrect": "\"Para que\" carrega o propósito: o homem não descobre o futuro.",
     "feedbackWrong": {
       "a": "O texto não usa \"ainda que\" aqui.",
-      "c": "O texto não usa \"mesmo se\"."
+      "b": "O texto não usa \"mesmo se\"."
     },
     "hint": "Veja a expressão antes de \"o homem nada descubra\".",
     "learningObjective": "Lembrar o marcador de propósito.",
@@ -5048,7 +5048,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorar o fim da vida"
+        "text": "Controlar o dia de amanhã"
       },
       {
         "id": "b",
@@ -5056,7 +5056,7 @@
       },
       {
         "id": "c",
-        "text": "Controlar o dia de amanhã"
+        "text": "Ignorar o fim da vida"
       }
     ],
     "correctOptionId": "b",
@@ -5064,8 +5064,8 @@
     "evidenceSpan": "no dia da adversidade, reflita",
     "feedbackCorrect": "Os dois textos pedem sabedoria diante dos dias limitados.",
     "feedbackWrong": {
-      "a": "Ambos apontam para considerar o fim.",
-      "c": "Eclesiastes nega descobrir o que virá."
+      "a": "Eclesiastes nega descobrir o que virá.",
+      "c": "Ambos apontam para considerar o fim."
     },
     "hint": "Compare a reflexão nos dias com contar os dias.",
     "learningObjective": "Ligar a reflexão dos dias ao Salmo 90.",
@@ -5103,7 +5103,7 @@
     "feedbackWrong": {
       "true": "O texto diz o contrário: nada descobre do que virá."
     },
-    "hint": "Leia o fim do versículo.",
+    "hint": "Observe o que o homem não alcança conhecer.",
     "learningObjective": "Rejeitar a leitura de controle do futuro.",
     "evidence": [
       "Eclesiastes 7:14"
@@ -5124,23 +5124,23 @@
     "options": [
       {
         "id": "a",
-        "text": "aproveite"
+        "text": "tanto um quanto"
       },
       {
         "id": "b",
-        "text": "tanto um quanto"
+        "text": "aproveite"
       },
       {
         "id": "c",
         "text": "depois dele"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Deus fez tanto um quanto o outro",
     "feedbackCorrect": "A sustentação está em \"tanto um quanto o outro\".",
     "feedbackWrong": {
-      "a": "Aproveite é a ordem do dia bom; a tese é outra.",
+      "b": "Aproveite é a ordem do dia bom; a tese é outra.",
       "c": "Isso fala do futuro; a tese dos dois dias está antes."
     },
     "hint": "Procure a frase sobre o que Deus fez.",
@@ -5164,29 +5164,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O sábio descobre com certeza o que virá"
+        "text": "A alegria deve ser rejeitada em todo tempo"
       },
       {
         "id": "b",
-        "text": "Deus fez um e outro; a sabedoria aprende nos dois sem fingir controle"
-      },
-      {
-        "id": "c",
         "text": "Só a prosperidade vem de Deus"
       },
       {
+        "id": "c",
+        "text": "Deus fez os dois; o sábio não finge controle"
+      },
+      {
         "id": "d",
-        "text": "A alegria deve ser rejeitada em todo tempo"
+        "text": "O sábio descobre com certeza o que virá"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus fez tanto um quanto o outro",
     "feedbackCorrect": "Aproveitar, refletir e reconhecer o limite sustentam essa leitura.",
     "feedbackWrong": {
-      "a": "O homem nada descobre do que virá.",
-      "c": "Deus fez tanto um quanto o outro.",
-      "d": "No dia bom ele manda aproveitar."
+      "a": "No dia bom ele manda aproveitar.",
+      "b": "Deus fez tanto um quanto o outro.",
+      "d": "O homem nada descobre do que virá."
     },
     "hint": "Una aproveitar, refletir e o limite do futuro.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -5232,7 +5232,7 @@
     "feedbackWrong": {
       "default": "Comece pelo luto; Deus fecha o arco."
     },
-    "hint": "Siga luto → sabedoria → Deus.",
+    "hint": "Observe a vida que a sabedoria dá no luto e nos dias.",
     "learningObjective": "Ver o encadeamento até o Deus dos dois dias.",
     "evidence": [
       "Eclesiastes 7:2",
@@ -5260,20 +5260,20 @@
       },
       {
         "id": "b",
-        "text": "banquete"
+        "text": "adversidade"
       },
       {
         "id": "c",
-        "text": "adversidade"
+        "text": "banquete"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "no dia da adversidade, reflita",
     "feedbackCorrect": "Adversidade é o dia da reflexão.",
     "feedbackWrong": {
       "a": "Unguento está em 7:1.",
-      "b": "Banquete aparece em 7:2 como contraste."
+      "c": "Banquete aparece em 7:2 como contraste."
     },
     "hint": "Veja o dia oposto à prosperidade.",
     "learningObjective": "Lembrar o termo do dia de reflexão.",
@@ -5308,20 +5308,20 @@
       },
       {
         "id": "b",
-        "text": "Deus age em todas as coisas"
+        "text": "O futuro está sob nosso controle"
       },
       {
         "id": "c",
-        "text": "O futuro está sob nosso controle"
+        "text": "Deus age em todas as coisas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus fez tanto um quanto o outro",
     "feedbackCorrect": "Os dois textos afirmam a ação de Deus além do dia fácil.",
     "feedbackWrong": {
       "a": "Deus fez também a adversidade.",
-      "c": "Eclesiastes nega descobrir o que virá."
+      "b": "Eclesiastes nega descobrir o que virá."
     },
     "hint": "Compare Deus fazendo os dois dias com Deus em todas as coisas.",
     "learningObjective": "Ligar os dois dias à ação de Deus em tudo.",
@@ -5359,7 +5359,7 @@
     "feedbackWrong": {
       "false": "Releia 8:12: será bem com os que temem a Deus."
     },
-    "hint": "Veja com quem será bem.",
+    "hint": "Note o pecador que faz o mal cem vezes.",
     "learningObjective": "Observar o bem prometido a quem teme.",
     "evidence": [
       "Eclesiastes 8:12"
@@ -5380,11 +5380,11 @@
     "options": [
       {
         "id": "a",
-        "text": "o sábio"
+        "text": "debaixo do sol"
       },
       {
         "id": "b",
-        "text": "debaixo do sol"
+        "text": "o sábio"
       },
       {
         "id": "c",
@@ -5396,10 +5396,10 @@
     "evidenceSpan": "o homem não pode entender a obra",
     "feedbackCorrect": "O homem não pode entender a obra realizada debaixo do sol.",
     "feedbackWrong": {
-      "a": "O sábio também não alcança; o verbo é entender.",
-      "b": "Isso localiza a obra; o limite é entender."
+      "a": "Isso localiza a obra; o limite é entender.",
+      "b": "O sábio também não alcança; o verbo é entender."
     },
-    "hint": "Veja o verbo depois de \"não pode\".",
+    "hint": "Note o limite humano diante da obra de Deus.",
     "learningObjective": "Identificar o limite de entender a obra.",
     "evidence": [
       "Eclesiastes 8:17"
@@ -5424,25 +5424,25 @@
       },
       {
         "id": "b",
-        "text": "O coração se inclina a praticar o mal"
+        "text": "Todos passam a temer a Deus"
       },
       {
         "id": "c",
-        "text": "A alegria simples some da terra"
+        "text": "O coração se inclina a praticar o mal"
       },
       {
         "id": "d",
-        "text": "Todos passam a temer a Deus"
+        "text": "A alegria simples some da terra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o coração dos filhos dos homens está totalmente predisposto a praticar o mal",
     "feedbackCorrect": "A demora da sentença predispôe o coração ao mal.",
     "feedbackWrong": {
       "a": "O texto mostra o coração inclinado ao mal.",
-      "c": "A alegria aparece depois, em 8:15.",
-      "d": "A demora não produz temor automático."
+      "b": "A demora não produz temor automático.",
+      "d": "A alegria aparece depois, em 8:15."
     },
     "hint": "Leia o efeito sobre o coração.",
     "learningObjective": "Reconhecer o efeito da demora do juízo.",
@@ -5488,7 +5488,7 @@
     "feedbackWrong": {
       "default": "Comece por \"Embora\"; o bem de quem teme fecha."
     },
-    "hint": "Siga concessão → dias → bem.",
+    "hint": "Note a concessão que não cancela o favor.",
     "learningObjective": "Seguir a ordem literal de 8:12.",
     "evidence": [
       "Eclesiastes 8:12"
@@ -5514,22 +5514,22 @@
       },
       {
         "id": "b",
-        "text": "teme"
+        "text": "ouve"
       },
       {
         "id": "c",
-        "text": "ouve"
+        "text": "teme"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois não teme a Deus",
     "feedbackCorrect": "Ele não teme a Deus.",
     "feedbackWrong": {
       "a": "O texto diz \"teme\", não \"serve\".",
-      "c": "O verbo do versículo é temer."
+      "b": "O verbo do versículo é temer."
     },
-    "hint": "Veja o verbo depois de \"pois não\".",
+    "hint": "Repare na causa de os dias não se prolongarem.",
     "learningObjective": "Lembrar a palavra do temor ausente.",
     "evidence": [
       "Eclesiastes 8:13"
@@ -5558,7 +5558,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Coração já pleno de temor"
+        "text": "Juízo sempre imediato"
       },
       {
         "id": "b",
@@ -5566,7 +5566,7 @@
       },
       {
         "id": "c",
-        "text": "Juízo sempre imediato"
+        "text": "Coração já pleno de temor"
       }
     ],
     "correctOptionId": "b",
@@ -5574,8 +5574,8 @@
     "evidenceSpan": "não é imediatamente executada",
     "feedbackCorrect": "O contexto da demora aparece na sentença que não é imediata.",
     "feedbackWrong": {
-      "a": "O coração se inclina ao mal.",
-      "c": "O texto fala de demora, não de imediatismo."
+      "a": "O texto fala de demora, não de imediatismo.",
+      "c": "O coração se inclina ao mal."
     },
     "hint": "Veja o que falta à execução da sentença.",
     "learningObjective": "Ligar o contexto à demora do juízo.",
@@ -5677,25 +5677,25 @@
       },
       {
         "id": "b",
-        "text": "Porque a sentença demora, o coração se inclina ao mal"
+        "text": "Porque não há sentença, o coração fica neutro"
       },
       {
         "id": "c",
-        "text": "Porque a sentença demora, o mal some"
+        "text": "Porque a sentença demora, o coração se inclina ao mal"
       },
       {
         "id": "d",
-        "text": "Porque não há sentença, o coração fica neutro"
+        "text": "Porque a sentença demora, o mal some"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Porque a sentença acerca de uma má ação não é imediatamente executada",
     "feedbackCorrect": "A causa (demora) produz a predisposição ao mal.",
     "feedbackWrong": {
       "a": "O texto fala de demora, não de imediatismo.",
-      "c": "O efeito é o oposto: inclinação ao mal.",
-      "d": "Há sentença; o problema é a demora."
+      "b": "Há sentença; o problema é a demora.",
+      "d": "O efeito é o oposto: inclinação ao mal."
     },
     "hint": "Ligue o \"Porque\" ao efeito no coração.",
     "learningObjective": "Relacionar demora do juízo e inclinação ao mal.",
@@ -5741,7 +5741,7 @@
     "feedbackWrong": {
       "default": "Comece pela demora; o mistério fecha."
     },
-    "hint": "Siga demora → temor → mistério.",
+    "hint": "Note a causa do mal junto ao contraste e ao limite.",
     "learningObjective": "Ordenar a estrutura do juízo ao mistério.",
     "evidence": [
       "Eclesiastes 8:11–17"
@@ -5782,7 +5782,7 @@
       "b": "\"Embora\" abre 8:12, não esta causa.",
       "c": "\"Contudo\" aparece em 8:13."
     },
-    "hint": "Veja a primeira palavra do versículo.",
+    "hint": "Note o elo entre a demora e o coração.",
     "learningObjective": "Lembrar o marcador de causa.",
     "evidence": [
       "Eclesiastes 8:11"
@@ -5887,24 +5887,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seus dias"
-      },
-      {
-        "id": "b",
         "text": "será bem"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "cem vezes"
+      },
+      {
+        "id": "c",
+        "text": "seus dias"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "será bem com aqueles que temem a Deus",
     "feedbackCorrect": "A sustentação está em \"será bem\" com quem teme.",
     "feedbackWrong": {
-      "a": "Os dias do pecador se estendem; o bem é outra frase.",
-      "c": "Isso descreve o pecador; o bem está depois."
+      "b": "Isso descreve o pecador; o bem está depois.",
+      "c": "Os dias do pecador se estendem; o bem é outra frase."
     },
     "hint": "Procure a certeza depois da concessão.",
     "learningObjective": "Sustentar com o texto o bem de quem teme.",
@@ -5995,7 +5995,7 @@
     "feedbackWrong": {
       "default": "Comece pela demora; o mistério fecha."
     },
-    "hint": "Siga demora → temor → mistério.",
+    "hint": "Note a causa que convive com o contraste e com o limite.",
     "learningObjective": "Ver o encadeamento até o mistério.",
     "evidence": [
       "Eclesiastes 8:11–17"
@@ -6008,35 +6008,35 @@
     "difficulty": "profundezas",
     "type": "complete",
     "skill": "interpret",
-    "question": "Em Eclesiastes 8:17, que termo nomeia o que o homem não pode entender?",
-    "prompt": "Em Eclesiastes 8:17, que termo nomeia o que o homem não pode entender?",
-    "cue": "Em Eclesiastes 8:17, que termo nomeia o que o homem não pode entender?",
+    "question": "Em Eclesiastes 8:17, que verbo marca o limite do sábio diante da obra?",
+    "prompt": "Em Eclesiastes 8:17, que verbo marca o limite do sábio diante da obra?",
+    "cue": "Em Eclesiastes 8:17, que verbo marca o limite do sábio diante da obra?",
     "verseRef": "Eclesiastes 8:17",
     "passageText": "Então, observei toda a obra de Deus e percebi que o homem não pode entender a obra que é realizada debaixo do sol; por mais que o homem se empenhe em buscá-la, não a encontrará; e, ainda que o sábio afirme que a conhecerá, mesmo assim não a poderá alcançar.",
-    "template": "Então, observei toda a ___ de Deus e percebi que o homem não pode entender a obra que é realizada debaixo do sol; por mais que o homem se empenhe em buscá-la, não a encontrará; e, ainda que o sábio afirme que a conhecerá, mesmo assim não a poderá alcançar.",
+    "template": "Então, observei toda a obra de Deus e percebi que o homem não pode entender a obra que é realizada debaixo do sol; por mais que o homem se empenhe em buscá-la, não a encontrará; e, ainda que o sábio afirme que a conhecerá, mesmo assim não a poderá ___.",
     "options": [
       {
         "id": "a",
-        "text": "obra"
+        "text": "alcançar"
       },
       {
         "id": "b",
-        "text": "banquete"
+        "text": "medir"
       },
       {
         "id": "c",
-        "text": "sombra"
+        "text": "guardar"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
     "evidenceSpan": "não pode entender a obra que é realizada debaixo do sol",
-    "feedbackCorrect": "Obra é o termo do que Deus realiza e o homem não alcança.",
+    "feedbackCorrect": "Alcançar é o limite que nem o sábio vence.",
     "feedbackWrong": {
-      "b": "Banquete não aparece neste versículo.",
-      "c": "Sombra descreve o ímpio em 8:13."
+      "b": "Não é medir: o limite é outro verbo.",
+      "c": "O texto não fala em guardar a obra."
     },
-    "hint": "Veja o objeto de \"entender\".",
+    "hint": "Note o limite que permanece ao sábio.",
     "learningObjective": "Lembrar o termo do mistério divino.",
     "evidence": [
       "Eclesiastes 8:17"
@@ -6120,7 +6120,7 @@
     "feedbackWrong": {
       "false": "Releia 9:12: ele não conhece o seu tempo."
     },
-    "hint": "Veja o que o homem não conhece.",
+    "hint": "Veja os peixes na rede e os pássaros no laço.",
     "learningObjective": "Observar que o homem não conhece seu tempo.",
     "evidence": [
       "Eclesiastes 9:12"
@@ -6160,7 +6160,7 @@
       "a": "O vinho se bebe com prazer; a pergunta é sobre comer.",
       "b": "As obras são o motivo do agrado de Deus."
     },
-    "hint": "Veja o objeto de \"coma\".",
+    "hint": "Note o que se une à alegria, não ao prazer.",
     "learningObjective": "Identificar o pão comido com alegria.",
     "evidence": [
       "Eclesiastes 9:7"
@@ -6181,29 +6181,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Deixando para o além"
-      },
-      {
-        "id": "b",
         "text": "Conforme as tuas forças"
       },
       {
+        "id": "b",
+        "text": "Só se o vento estiver perfeito"
+      },
+      {
         "id": "c",
-        "text": "Sem qualquer empenho"
+        "text": "Deixando para o além"
       },
       {
         "id": "d",
-        "text": "Só se o vento estiver perfeito"
+        "text": "Sem qualquer empenho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "faze-o conforme as tuas forças",
     "feedbackCorrect": "Faça conforme as tuas forças.",
     "feedbackWrong": {
-      "a": "No além não há obra.",
-      "c": "O verbo é fazer com força.",
-      "d": "O texto manda fazer, não esperar condição ideal."
+      "b": "O texto manda fazer, não esperar condição ideal.",
+      "c": "No além não há obra.",
+      "d": "O verbo é fazer com força."
     },
     "hint": "Leia a ordem sobre as forças.",
     "learningObjective": "Reconhecer o fazer com força.",
@@ -6249,7 +6249,7 @@
     "feedbackWrong": {
       "default": "Comece pelo pão; o agrado de Deus fecha."
     },
-    "hint": "Siga pão → vinho → Deus.",
+    "hint": "Note o convite à mesa e a aprovação que o sustenta.",
     "learningObjective": "Seguir a ordem literal do convite.",
     "evidence": [
       "Eclesiastes 9:7"
@@ -6275,11 +6275,11 @@
       },
       {
         "id": "b",
-        "text": "medo"
+        "text": "orgulho"
       },
       {
         "id": "c",
-        "text": "orgulho"
+        "text": "medo"
       }
     ],
     "correctOptionId": "a",
@@ -6287,8 +6287,8 @@
     "evidenceSpan": "tudo depende do tempo e do acaso",
     "feedbackCorrect": "Tudo depende do tempo e do acaso.",
     "feedbackWrong": {
-      "b": "O texto não fala de medo aqui.",
-      "c": "Não é orgulho: é acaso."
+      "b": "Não é orgulho: é acaso.",
+      "c": "O texto não fala de medo aqui."
     },
     "hint": "Veja o par do tempo no fim.",
     "learningObjective": "Lembrar a palavra do acaso.",
@@ -6319,11 +6319,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Espera sem qualquer ação"
+        "text": "Recusa de todo prazer"
       },
       {
         "id": "b",
-        "text": "Recusa de todo prazer"
+        "text": "Espera sem qualquer ação"
       },
       {
         "id": "c",
@@ -6335,8 +6335,8 @@
     "evidenceSpan": "coma com alegria o seu pão e beba com prazer o seu vinho",
     "feedbackCorrect": "O contexto do dom simples aparece no pão e no vinho com alegria.",
     "feedbackWrong": {
-      "a": "Há ordem de ir e comer.",
-      "b": "O texto manda alegrar-se."
+      "a": "O texto manda alegrar-se.",
+      "b": "Há ordem de ir e comer."
     },
     "hint": "Veja o que se come e se bebe.",
     "learningObjective": "Ligar o contexto ao dom simples.",
@@ -6434,7 +6434,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Alegre-se no pão porque o acaso favorece sempre"
+        "text": "Alegre-se no pão porque Deus já se agrada das obras"
       },
       {
         "id": "b",
@@ -6442,21 +6442,21 @@
       },
       {
         "id": "c",
-        "text": "Alegre-se no pão porque Deus já se agrada das obras"
+        "text": "Alegre-se no pão porque não há porção nesta vida"
       },
       {
         "id": "d",
-        "text": "Alegre-se no pão porque não há porção nesta vida"
+        "text": "Alegre-se no pão porque o acaso favorece sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "pois Deus já se agrada das suas obras",
     "feedbackCorrect": "O \"pois\" dá a causa: Deus já se agrada das obras.",
     "feedbackWrong": {
-      "a": "9:11 relativiza o controle humano.",
       "b": "9:12 fala da calamidade repentina.",
-      "d": "9:9 fala da porção nesta vida."
+      "c": "9:9 fala da porção nesta vida.",
+      "d": "9:11 relativiza o controle humano."
     },
     "hint": "Leia o segundo \"pois\" do versículo.",
     "learningObjective": "Ligar a alegria ao agrado de Deus.",
@@ -6502,7 +6502,7 @@
     "feedbackWrong": {
       "default": "Comece pelo pão; o acaso fecha."
     },
-    "hint": "Siga alegria → força → tempo.",
+    "hint": "Note o dom que pede esforço enquanto o controle escapa.",
     "learningObjective": "Ordenar a estrutura do dia presente.",
     "evidence": [
       "Eclesiastes 9:7–12"
@@ -6524,23 +6524,23 @@
     "options": [
       {
         "id": "a",
-        "text": "embora"
+        "text": "porque"
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "embora"
       },
       {
         "id": "c",
         "text": "quando"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque no além, para onde vais, não há obra",
     "feedbackCorrect": "\"Porque\" carrega a razão: no além não há obra.",
     "feedbackWrong": {
-      "a": "O texto não usa \"embora\" aqui.",
+      "b": "O texto não usa \"embora\" aqui.",
       "c": "Não é \"quando\": é \"porque\"."
     },
     "hint": "Veja a palavra antes de \"no além\".",
@@ -6572,23 +6572,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Esperar a noite para agir"
+        "text": "Trabalhar enquanto é dia"
       },
       {
         "id": "b",
-        "text": "Trabalhar enquanto é dia"
+        "text": "Esperar a noite para agir"
       },
       {
         "id": "c",
         "text": "Deixar a obra para o além"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "faze-o conforme as tuas forças",
     "feedbackCorrect": "Os dois textos pedem agir enquanto ainda há tempo.",
     "feedbackWrong": {
-      "a": "Ambos apontam para o dia da obra.",
+      "b": "Ambos apontam para o dia da obra.",
       "c": "No além não há obra."
     },
     "hint": "Compare o fazer com força e o trabalhar de dia.",
@@ -6627,7 +6627,7 @@
     "feedbackWrong": {
       "true": "O texto diz que o homem não conhece o seu tempo."
     },
-    "hint": "Veja o que o homem não conhece.",
+    "hint": "A rede e o laço pegam de surpresa.",
     "learningObjective": "Rejeitar a leitura de controle da hora.",
     "evidence": [
       "Eclesiastes 9:12"
@@ -6648,24 +6648,24 @@
     "options": [
       {
         "id": "a",
-        "text": "os peixes"
-      },
-      {
-        "id": "b",
         "text": "não conhece"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "os pássaros"
+      },
+      {
+        "id": "c",
+        "text": "os peixes"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o homem não conhece o seu tempo",
     "feedbackCorrect": "A sustentação está em \"não conhece\" o seu tempo.",
     "feedbackWrong": {
-      "a": "Os peixes são a imagem; a tese é não conhecer.",
-      "c": "Os pássaros ilustram; a tese é outra."
+      "b": "Os pássaros ilustram; a tese é outra.",
+      "c": "Os peixes são a imagem; a tese é não conhecer."
     },
     "hint": "Comece pela afirmação sobre o homem.",
     "learningObjective": "Sustentar com o texto a ignorância da hora.",
@@ -6688,28 +6688,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Receba o simples e aja com força; a morte não avisa"
-      },
-      {
-        "id": "b",
         "text": "Adie o prazer porque a morte nunca chega"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Só os velozes e fortes merecem o pão"
+      },
+      {
+        "id": "c",
+        "text": "Receba o simples e aja com força; a morte não avisa"
       },
       {
         "id": "d",
         "text": "No além ainda há projetos e sabedoria"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o homem não conhece o seu tempo",
     "feedbackCorrect": "Alegria, força e a hora desconhecida sustentam essa leitura.",
     "feedbackWrong": {
-      "b": "O texto manda alegrar-se agora.",
-      "c": "9:11 nega essa lógica.",
+      "a": "O texto manda alegrar-se agora.",
+      "b": "9:11 nega essa lógica.",
       "d": "9:10 diz que no além não há obra."
     },
     "hint": "Una 9:7–10 com 9:12.",
@@ -6756,7 +6756,7 @@
     "feedbackWrong": {
       "default": "Comece pelo dom; a calamidade fecha."
     },
-    "hint": "Siga dom → força → hora.",
+    "hint": "Note o dom que pede esforço diante do que chega de súbito.",
     "learningObjective": "Ver o encadeamento até a hora desconhecida.",
     "evidence": [
       "Eclesiastes 9:7–12"
@@ -6778,11 +6778,11 @@
     "options": [
       {
         "id": "a",
-        "text": "torre"
+        "text": "coroa"
       },
       {
         "id": "b",
-        "text": "coroa"
+        "text": "torre"
       },
       {
         "id": "c",
@@ -6794,8 +6794,8 @@
     "evidenceSpan": "essa é a sua porção nesta vida",
     "feedbackCorrect": "Porção é o termo do que Deus deu nesta vida.",
     "feedbackWrong": {
-      "a": "Não é torre: é porção.",
-      "b": "O texto não fala de coroa aqui."
+      "a": "O texto não fala de coroa aqui.",
+      "b": "Não é torre: é porção."
     },
     "hint": "Veja o que \"essa\" é nesta vida.",
     "learningObjective": "Lembrar o termo da porção dada.",
@@ -6826,24 +6826,24 @@
     "options": [
       {
         "id": "a",
-        "text": "A vida humana é eterna aqui"
-      },
-      {
-        "id": "b",
         "text": "Conhecem toda a sua hora"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Não sabem o que será amanhã"
+      },
+      {
+        "id": "c",
+        "text": "A vida humana é eterna aqui"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o homem não conhece o seu tempo",
     "feedbackCorrect": "Os dois textos afirmam a ignorância do dia seguinte.",
     "feedbackWrong": {
-      "a": "Tiago e Eclesiastes apontam a fragilidade.",
-      "b": "Ambos negam esse conhecimento."
+      "a": "Ambos negam esse conhecimento.",
+      "c": "Tiago e Eclesiastes apontam a fragilidade."
     },
     "hint": "Compare o tempo desconhecido com o amanhã incerto.",
     "learningObjective": "Ligar o tempo desconhecido ao ensino de Tiago.",
@@ -6881,7 +6881,7 @@
     "feedbackWrong": {
       "false": "Releia 10:12: os lábios do tolo o devoram."
     },
-    "hint": "Compare as duas metades do versículo.",
+    "hint": "Note o mas que separa favor e ruína.",
     "learningObjective": "Observar o contraste entre sábio e tolo na fala.",
     "evidence": [
       "Eclesiastes 10:12"
@@ -6906,20 +6906,20 @@
       },
       {
         "id": "b",
-        "text": "telhado"
+        "text": "preguiça"
       },
       {
         "id": "c",
-        "text": "preguiça"
+        "text": "telhado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o telhado se afunda",
     "feedbackCorrect": "É o telhado que se afunda pela preguiça.",
     "feedbackWrong": {
       "a": "As mãos frouxas causam o gotejar; o afundar é do telhado.",
-      "c": "Preguiça é a causa; o que afunda é outro."
+      "b": "Preguiça é a causa; o que afunda é outro."
     },
     "hint": "Veja o sujeito de \"se afunda\".",
     "learningObjective": "Identificar o telhado que se afunda.",
@@ -6942,11 +6942,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Levar a tua voz"
+        "text": "Trazer o banquete da manhã"
       },
       {
         "id": "b",
-        "text": "Trazer o banquete da manhã"
+        "text": "Levar a tua voz"
       },
       {
         "id": "c",
@@ -6957,16 +6957,16 @@
         "text": "Consertar o telhado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "as aves do céu poderiam levar a tua voz",
     "feedbackCorrect": "As aves poderiam levar a tua voz.",
     "feedbackWrong": {
-      "b": "O banquete está em 10:16–17.",
+      "a": "O banquete está em 10:16–17.",
       "c": "O versículo fala de levar a voz.",
       "d": "O telhado está em 10:18."
     },
-    "hint": "Leia o que as aves poderiam fazer.",
+    "hint": "Repare no rei e no rico, mesmo no íntimo.",
     "learningObjective": "Reconhecer o aviso sobre a voz que voa.",
     "evidence": [
       "Eclesiastes 10:20"
@@ -7010,7 +7010,7 @@
     "feedbackWrong": {
       "default": "Comece pelas palavras do sábio; \"devoram\" fecha."
     },
-    "hint": "Siga favor → mas → devoram.",
+    "hint": "Note o contraste que separa fala útil e fala que destrói.",
     "learningObjective": "Seguir a ordem literal do contraste.",
     "evidence": [
       "Eclesiastes 10:12"
@@ -7032,23 +7032,23 @@
     "options": [
       {
         "id": "a",
-        "text": "canta"
+        "text": "goteja"
       },
       {
         "id": "b",
-        "text": "goteja"
+        "text": "canta"
       },
       {
         "id": "c",
         "text": "brilha"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a casa goteja",
     "feedbackCorrect": "Pela frouxidão das mãos a casa goteja.",
     "feedbackWrong": {
-      "a": "O texto não diz que a casa canta.",
+      "b": "O texto não diz que a casa canta.",
       "c": "O texto diz que a casa goteja."
     },
     "hint": "Veja o verbo no fim do versículo.",
@@ -7080,26 +7080,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra sem qualquer peso"
+        "text": "Fala que favorece ou devora"
       },
       {
         "id": "b",
-        "text": "Silêncio total sem risco"
+        "text": "Palavra sem qualquer peso"
       },
       {
         "id": "c",
-        "text": "Fala que favorece ou devora"
+        "text": "Silêncio total sem risco"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "As palavras do sábio são favoráveis, mas os lábios do tolo o devoram",
     "feedbackCorrect": "O contexto da língua aparece no contraste favorecer/devorar.",
     "feedbackWrong": {
-      "a": "A palavra aqui tem peso claro.",
-      "b": "O texto fala do poder da palavra, não do silêncio total."
+      "b": "A palavra aqui tem peso claro.",
+      "c": "O texto fala do poder da palavra, não do silêncio total."
     },
-    "hint": "Compare as duas metades do versículo.",
+    "hint": "Note o contraste entre o que ajuda e o que consome.",
     "learningObjective": "Ligar o contexto ao poder da fala.",
     "evidence": [
       "Eclesiastes 10:12"
@@ -7155,23 +7155,23 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "sábio"
       },
       {
         "id": "b",
-        "text": "sábio"
+        "text": "mas"
       },
       {
         "id": "c",
         "text": "favoráveis"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas os lábios do tolo o devoram",
     "feedbackCorrect": "O \"mas\" introduz os lábios do tolo.",
     "feedbackWrong": {
-      "b": "Sábio é o primeiro polo; o marcador vem depois.",
+      "a": "Sábio é o primeiro polo; o marcador vem depois.",
       "c": "Favoráveis descreve o sábio; o contraste é outra palavra."
     },
     "hint": "Ache a palavra no meio do versículo.",
@@ -7195,31 +7195,31 @@
     "options": [
       {
         "id": "a",
-        "text": "Não amaldiçoe no íntimo porque a voz pode voar"
+        "text": "As aves protegem toda palavra ociosa"
       },
       {
         "id": "b",
-        "text": "Amaldiçoe à vontade porque ninguém ouve"
+        "text": "Não amaldiçoe no íntimo porque a voz pode voar"
       },
       {
         "id": "c",
-        "text": "Fale mal do rei só em pensamento público"
+        "text": "Amaldiçoe à vontade porque ninguém ouve"
       },
       {
         "id": "d",
-        "text": "As aves protegem toda palavra ociosa"
+        "text": "Fale mal do rei só em pensamento público"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois as aves do céu poderiam levar a tua voz",
     "feedbackCorrect": "O \"pois\" dá a causa do cuidado: a voz pode ser levada.",
     "feedbackWrong": {
-      "b": "O texto manda não amaldiçoar.",
-      "c": "Até o pensamento é advertido.",
-      "d": "As aves levam a voz; não protegem a ociosidade."
+      "a": "As aves levam a voz; não protegem a ociosidade.",
+      "c": "O texto manda não amaldiçoar.",
+      "d": "Até o pensamento é advertido."
     },
-    "hint": "Leia o que vem depois de \"pois\".",
+    "hint": "Note o risco de a voz sair do íntimo.",
     "learningObjective": "Ligar o cuidado da boca à voz que voa.",
     "evidence": [
       "Eclesiastes 10:20"
@@ -7263,7 +7263,7 @@
     "feedbackWrong": {
       "default": "Comece pela palavra; a voz que voa fecha."
     },
-    "hint": "Siga língua → casa → voz.",
+    "hint": "Note o que a fala e o descuido ensinam sobre o pensamento.",
     "learningObjective": "Ordenar a estrutura do cuidado da boca.",
     "evidence": [
       "Eclesiastes 10:12–20"
@@ -7285,24 +7285,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
-      },
-      {
-        "id": "b",
         "text": "se"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pois"
+      },
+      {
+        "id": "c",
+        "text": "mas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois as aves do céu poderiam levar a tua voz",
     "feedbackCorrect": "\"Pois\" carrega a razão: a voz pode ser levada.",
     "feedbackWrong": {
-      "a": "O \"mas\" de contraste está em 10:12.",
-      "b": "Não é condição \"se\": é causa \"pois\"."
+      "a": "Não é condição \"se\": é causa \"pois\".",
+      "c": "O \"mas\" de contraste está em 10:12."
     },
     "hint": "Veja a palavra antes das aves.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -7333,24 +7333,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Morte e vida na língua"
-      },
-      {
-        "id": "b",
         "text": "A língua nunca tem peso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Só o silêncio destrói"
+      },
+      {
+        "id": "c",
+        "text": "Morte e vida na língua"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os lábios do tolo o devoram",
     "feedbackCorrect": "Os dois textos afirmam o poder de vida e morte na língua.",
     "feedbackWrong": {
-      "b": "Ambos mostram peso real na fala.",
-      "c": "Aqui a fala destrutiva é o problema."
+      "a": "Ambos mostram peso real na fala.",
+      "b": "Aqui a fala destrutiva é o problema."
     },
     "hint": "Compare o poder da boca nos dois textos.",
     "learningObjective": "Ligar os lábios que devoram à língua de Provérbios.",
@@ -7409,24 +7409,24 @@
     "options": [
       {
         "id": "a",
-        "text": "o rei"
+        "text": "tua voz"
       },
       {
         "id": "b",
-        "text": "o rico"
+        "text": "o rei"
       },
       {
         "id": "c",
-        "text": "tua voz"
+        "text": "o rico"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "as aves do céu poderiam levar a tua voz",
     "feedbackCorrect": "O risco está na tua voz, que pode ser levada.",
     "feedbackWrong": {
-      "a": "O rei é o alvo da advertência; o que voa é a voz.",
-      "b": "O rico é quem não se deve amaldiçoar; o risco da divulgação é a voz."
+      "b": "O rei é o alvo da advertência; o que voa é a voz.",
+      "c": "O rico é quem não se deve amaldiçoar; o risco da divulgação é a voz."
     },
     "hint": "Veja o que as aves poderiam levar.",
     "learningObjective": "Sustentar com o texto o risco da voz.",
@@ -7449,29 +7449,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A preguiça não afeta a casa"
-      },
-      {
-        "id": "b",
-        "text": "O íntimo nunca alcança consequência"
-      },
-      {
-        "id": "c",
         "text": "Falar como tolo é inofensivo"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A língua revela o coração: cuide do que fala"
+      },
+      {
+        "id": "c",
+        "text": "O íntimo nunca alcança consequência"
+      },
+      {
+        "id": "d",
+        "text": "A preguiça não afeta a casa"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "As palavras do sábio são favoráveis, mas os lábios do tolo o devoram",
     "feedbackCorrect": "Favor, ruína e a voz que voa pedem cuidado na fala.",
     "feedbackWrong": {
-      "a": "10:18 mostra a casa gotejando.",
-      "b": "10:20 adverte o íntimo.",
-      "c": "Os lábios do tolo o devoram."
+      "a": "Os lábios do tolo o devoram.",
+      "c": "10:20 adverte o íntimo.",
+      "d": "10:18 mostra a casa gotejando."
     },
     "hint": "Una 10:12 com 10:20.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -7517,7 +7517,7 @@
     "feedbackWrong": {
       "default": "Comece pela boca; o pensamento fecha."
     },
-    "hint": "Siga boca → casa → íntimo.",
+    "hint": "Note o cuidado que a fala também exige por dentro.",
     "learningObjective": "Ver o encadeamento até o cuidado íntimo.",
     "evidence": [
       "Eclesiastes 10:12–20"
@@ -7543,20 +7543,20 @@
       },
       {
         "id": "b",
-        "text": "lábios"
+        "text": "telhado"
       },
       {
         "id": "c",
-        "text": "telhado"
+        "text": "lábios"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os lábios do tolo o devoram",
     "feedbackCorrect": "Lábios é o termo da boca que o devora.",
     "feedbackWrong": {
       "a": "Dinheiro está em 10:19.",
-      "c": "Telhado está em 10:18."
+      "b": "Telhado está em 10:18."
     },
     "hint": "Veja o sujeito de \"devoram\".",
     "learningObjective": "Lembrar o termo da boca destrutiva.",
@@ -7587,24 +7587,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Só as mãos destroem"
-      },
-      {
-        "id": "b",
         "text": "A língua como fogo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A língua sem qualquer risco"
+      },
+      {
+        "id": "c",
+        "text": "Só as mãos destroem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os lábios do tolo o devoram",
     "feedbackCorrect": "Os dois textos mostram o poder destrutivo da língua.",
     "feedbackWrong": {
-      "a": "O foco aqui é a boca.",
-      "c": "Ambos afirmam risco real."
+      "b": "Ambos afirmam risco real.",
+      "c": "O foco aqui é a boca."
     },
     "hint": "Compare o poder destrutivo da fala.",
     "learningObjective": "Ligar os lábios que devoram à língua de Tiago.",
@@ -7642,7 +7642,7 @@
     "feedbackWrong": {
       "false": "Releia 11:4: quem observa o vento nunca semeará."
     },
-    "hint": "Veja o que nunca acontece a quem observa o vento.",
+    "hint": "Veja quem olha as nuvens e não colhe.",
     "learningObjective": "Observar o aviso contra esperar o vento.",
     "evidence": [
       "Eclesiastes 11:4"
@@ -7667,11 +7667,11 @@
       },
       {
         "id": "b",
-        "text": "as águas"
+        "text": "muitos dias"
       },
       {
         "id": "c",
-        "text": "muitos dias"
+        "text": "as águas"
       }
     ],
     "correctOptionId": "a",
@@ -7679,10 +7679,10 @@
     "evidenceSpan": "Reparte o teu pão sobre as águas",
     "feedbackCorrect": "É o pão que se reparte sobre as águas.",
     "feedbackWrong": {
-      "b": "As águas são o lugar; o objeto é o pão.",
-      "c": "Os dias são o prazo do reencontrar."
+      "b": "Os dias são o prazo do reencontrar.",
+      "c": "As águas são o lugar; o objeto é o pão."
     },
-    "hint": "Veja o objeto de \"Reparte\".",
+    "hint": "Note o que se lança e se reencontra.",
     "learningObjective": "Identificar o pão repartido.",
     "evidence": [
       "Eclesiastes 11:1"
@@ -7703,29 +7703,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só observe o vento"
-      },
-      {
-        "id": "b",
         "text": "Contemple as nuvens o dia todo"
       },
       {
+        "id": "b",
+        "text": "Só observe o vento"
+      },
+      {
         "id": "c",
-        "text": "Retire a mão e espere"
+        "text": "Semeie sua semente"
       },
       {
         "id": "d",
-        "text": "Semeie sua semente"
+        "text": "Retire a mão e espere"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Pela manhã, semeie sua semente",
     "feedbackCorrect": "De manhã, semeie sua semente.",
     "feedbackWrong": {
-      "a": "Observar o vento impede a semeadura.",
-      "b": "Contemplar nuvens impede a colheita.",
-      "c": "À tarde não retire a mão."
+      "a": "Contemplar nuvens impede a colheita.",
+      "b": "Observar o vento impede a semeadura.",
+      "d": "À tarde não retire a mão."
     },
     "hint": "Leia a primeira ordem do versículo.",
     "learningObjective": "Reconhecer a semeadura da manhã.",
@@ -7771,7 +7771,7 @@
     "feedbackWrong": {
       "default": "Comece pelo vento; \"nunca colherá\" fecha."
     },
-    "hint": "Siga vento → nuvens → colheita.",
+    "hint": "Note a espera que impede tanto lançar quanto recolher.",
     "learningObjective": "Seguir a ordem literal do aviso.",
     "evidence": [
       "Eclesiastes 11:4"
@@ -7793,26 +7793,26 @@
     "options": [
       {
         "id": "a",
-        "text": "andará"
-      },
-      {
-        "id": "b",
         "text": "semeará"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "dormirá"
+      },
+      {
+        "id": "c",
+        "text": "andará"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nunca semeará",
     "feedbackCorrect": "Quem observa o vento nunca semeará.",
     "feedbackWrong": {
-      "a": "Não é andar: é semear.",
-      "c": "O verbo do texto é semear."
+      "b": "O verbo do texto é semear.",
+      "c": "Não é andar: é semear."
     },
-    "hint": "Veja o verbo depois de \"nunca\".",
+    "hint": "Note a ação que a observação do vento impede.",
     "learningObjective": "Lembrar a palavra da semeadura perdida.",
     "evidence": [
       "Eclesiastes 11:4"
@@ -7841,23 +7841,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Observar demais impede semear"
+        "text": "Esperar o vento garante colheita"
       },
       {
         "id": "b",
-        "text": "Esperar o vento garante colheita"
+        "text": "Observar demais impede semear"
       },
       {
         "id": "c",
         "text": "Só as nuvens fazem semear"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Quem observa o vento nunca semeará",
     "feedbackCorrect": "O contexto da ação aparece no aviso: observar demais impede semear.",
     "feedbackWrong": {
-      "b": "O texto diz o contrário.",
+      "a": "O texto diz o contrário.",
       "c": "Contemplar nuvens impede colher."
     },
     "hint": "Veja o resultado de só observar o vento.",
@@ -7916,24 +7916,24 @@
     "options": [
       {
         "id": "a",
-        "text": "encontrarás"
-      },
-      {
-        "id": "b",
         "text": "Reparte"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "águas"
+      },
+      {
+        "id": "c",
+        "text": "encontrarás"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "depois de muitos dias o encontrarás",
     "feedbackCorrect": "\"Encontrarás\" carrega a promessa que motiva o repartir.",
     "feedbackWrong": {
-      "b": "Reparte é a ordem; o resultado prometido vem no fim.",
-      "c": "Águas é o lugar; a promessa é outra palavra."
+      "a": "Reparte é a ordem; o resultado prometido vem no fim.",
+      "b": "Águas é o lugar; a promessa é outra palavra."
     },
     "hint": "Veja o verbo no fim do versículo.",
     "learningObjective": "Tocar a palavra do reencontrar prometido.",
@@ -7956,29 +7956,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Observar o vento garante a semeadura"
-      },
-      {
-        "id": "b",
-        "text": "Esperar condições perfeitas impede agir; a obra de Deus supera a mente"
-      },
-      {
-        "id": "c",
         "text": "O homem compreende toda a obra antes de semear"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "As nuvens pedem que se retire a mão"
+      },
+      {
+        "id": "c",
+        "text": "Observar o vento garante a semeadura"
+      },
+      {
+        "id": "d",
+        "text": "Esperar o ideal impede agir; Deus supera a mente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "você não compreende as obras de Deus",
     "feedbackCorrect": "Quem só observa não semeia; e a obra de Deus não se compreende por completo.",
     "feedbackWrong": {
-      "a": "Observar o vento impede semear.",
-      "c": "11:5 nega essa compreensão total.",
-      "d": "11:6 manda não retirar a mão."
+      "a": "11:5 nega essa compreensão total.",
+      "b": "11:6 manda não retirar a mão.",
+      "c": "Observar o vento impede semear."
     },
     "hint": "Ligue 11:4 ao limite de 11:5.",
     "learningObjective": "Relacionar a espera do vento ao mistério da obra.",
@@ -8024,7 +8024,7 @@
     "feedbackWrong": {
       "default": "Comece pelo pão; a semeadura fecha."
     },
-    "hint": "Siga repartir → aviso → semear.",
+    "hint": "Note a generosidade sob o aviso de não parar a ação.",
     "learningObjective": "Ordenar a estrutura da ação sem controle total.",
     "evidence": [
       "Eclesiastes 11:1–6"
@@ -8046,7 +8046,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pois"
+        "text": "se"
       },
       {
         "id": "b",
@@ -8054,16 +8054,16 @@
       },
       {
         "id": "c",
-        "text": "se"
+        "text": "pois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois não sabes que mal pode sobrevir à terra",
     "feedbackCorrect": "\"Pois\" carrega a razão: você não sabe o mal que pode vir.",
     "feedbackWrong": {
-      "b": "Não há contraste \"mas\" neste ponto.",
-      "c": "Não é condição: é causa."
+      "a": "Não é condição: é causa.",
+      "b": "Não há contraste \"mas\" neste ponto."
     },
     "hint": "Veja a palavra antes de \"não sabes\".",
     "learningObjective": "Lembrar o marcador de causa do repartir.",
@@ -8094,24 +8094,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Espere o vento para agir"
+        "text": "Retire a mão ao meio-dia"
       },
       {
         "id": "b",
-        "text": "Não cansar de fazer o bem"
+        "text": "Espere o vento para agir"
       },
       {
         "id": "c",
-        "text": "Retire a mão ao meio-dia"
+        "text": "Não cansar de fazer o bem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "à tarde não retire a mão",
     "feedbackCorrect": "Os dois textos pedem perseverança na ação do bem.",
     "feedbackWrong": {
-      "a": "O texto rejeita a espera do vento.",
-      "c": "Eclesiastes manda não retirar a mão."
+      "a": "Eclesiastes manda não retirar a mão.",
+      "b": "O texto rejeita a espera do vento."
     },
     "hint": "Compare a semeadura contínua com não se cansar.",
     "learningObjective": "Ligar a semeadura ao não se cansar de fazer o bem.",
@@ -8210,7 +8210,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Aja sem conhecer todo o fruto; não espere o vento perfeito"
+        "text": "Só semeie quando entender toda a obra de Deus"
       },
       {
         "id": "b",
@@ -8222,17 +8222,17 @@
       },
       {
         "id": "d",
-        "text": "Só semeie quando entender toda a obra de Deus"
+        "text": "Aja sem conhecer todo o fruto; não espere o vento perfeito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "pois você não sabe qual prosperará",
     "feedbackCorrect": "Semeadura sem saber o fruto e sem espera do vento sustentam essa leitura.",
     "feedbackWrong": {
+      "a": "11:5 nega compreensão total.",
       "b": "11:4 condena essa espera.",
-      "c": "11:6 manda não retirar a mão.",
-      "d": "11:5 nega compreensão total."
+      "c": "11:6 manda não retirar a mão."
     },
     "hint": "Una 11:4 com 11:6.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -8278,7 +8278,7 @@
     "feedbackWrong": {
       "default": "Comece pelo pão; a semeadura fecha."
     },
-    "hint": "Siga repartir → não esperar → semear.",
+    "hint": "Note a generosidade que recusa condição perfeita.",
     "learningObjective": "Ver o encadeamento até a semeadura contínua.",
     "evidence": [
       "Eclesiastes 11:1–6"
@@ -8300,26 +8300,26 @@
     "options": [
       {
         "id": "a",
-        "text": "retire"
-      },
-      {
-        "id": "b",
         "text": "espere"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "semeie"
+      },
+      {
+        "id": "c",
+        "text": "retire"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Pela manhã, semeie sua semente",
     "feedbackCorrect": "Semeie é o verbo da ação pedida.",
     "feedbackWrong": {
-      "a": "À tarde a ordem é não retirar a mão.",
-      "b": "O texto não manda esperar."
+      "a": "O texto não manda esperar.",
+      "c": "À tarde a ordem é não retirar a mão."
     },
-    "hint": "Veja o verbo depois de \"Pela manhã\".",
+    "hint": "Note a ação pedida no começo do dia.",
     "learningObjective": "Lembrar o termo central da ação.",
     "evidence": [
       "Eclesiastes 11:6"
@@ -8348,23 +8348,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Obra de Deus inalcançável"
+        "text": "Obra divina simples demais"
       },
       {
         "id": "b",
-        "text": "Obra divina simples demais"
+        "text": "Obra de Deus inalcançável"
       },
       {
         "id": "c",
         "text": "O homem compreende tudo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "você não compreende as obras de Deus",
     "feedbackCorrect": "Os dois textos afirmam o limite humano diante da obra de Deus.",
     "feedbackWrong": {
-      "b": "O ponto é o mistério, não a simplicidade.",
+      "a": "O ponto é o mistério, não a simplicidade.",
       "c": "Ambos negam compreensão total."
     },
     "hint": "Compare o não compreender com o não alcançar.",
@@ -8403,7 +8403,7 @@
     "feedbackWrong": {
       "false": "Releia 12:1: lembre-se do Criador na juventude."
     },
-    "hint": "Veja de quem se deve lembrar.",
+    "hint": "Repare nos anos sem prazer.",
     "learningObjective": "Observar a ordem de lembrar o Criador.",
     "evidence": [
       "Eclesiastes 12:1"
@@ -8424,11 +8424,11 @@
     "options": [
       {
         "id": "a",
-        "text": "o pó"
+        "text": "terra"
       },
       {
         "id": "b",
-        "text": "terra"
+        "text": "o pó"
       },
       {
         "id": "c",
@@ -8440,10 +8440,10 @@
     "evidenceSpan": "o espírito retornará a Deus",
     "feedbackCorrect": "É o espírito que retorna a Deus, que o deu.",
     "feedbackWrong": {
-      "a": "O pó retorna à terra.",
-      "b": "A terra recebe o pó; a Deus volta o espírito."
+      "a": "A terra recebe o pó; a Deus volta o espírito.",
+      "b": "O pó retorna à terra."
     },
-    "hint": "Veja o que retorna a Deus.",
+    "hint": "Alguém o deu; o verso diz quem.",
     "learningObjective": "Identificar o espírito que volta a Deus.",
     "evidence": [
       "Eclesiastes 12:7"
@@ -8464,29 +8464,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Tudo é eterno debaixo do sol"
-      },
-      {
-        "id": "b",
         "text": "Vaidade das vaidades; tudo é vaidade"
       },
       {
+        "id": "b",
+        "text": "O pó nunca volta à terra"
+      },
+      {
         "id": "c",
-        "text": "A juventude nunca acaba"
+        "text": "Tudo é eterno debaixo do sol"
       },
       {
         "id": "d",
-        "text": "O pó nunca volta à terra"
+        "text": "A juventude nunca acaba"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Vaidade das vaidades, diz o Pregador, tudo é vaidade",
     "feedbackCorrect": "O Pregador fecha: tudo é vaidade.",
     "feedbackWrong": {
-      "a": "O veredito é vaidade, não eternidade sob o sol.",
-      "c": "O texto fala dos dias ruins.",
-      "d": "12:7 diz que o pó retorna à terra."
+      "b": "12:7 diz que o pó retorna à terra.",
+      "c": "O veredito é vaidade, não eternidade sob o sol.",
+      "d": "O texto fala dos dias ruins."
     },
     "hint": "Leia a frase completa do Pregador.",
     "learningObjective": "Reconhecer o veredito final de vaidade.",
@@ -8532,7 +8532,7 @@
     "feedbackWrong": {
       "default": "Comece pelo pó; \"que o deu\" fecha."
     },
-    "hint": "Siga pó → espírito → Deus.",
+    "hint": "Note o retorno do corpo e o de quem o soprou.",
     "learningObjective": "Seguir a ordem literal do retorno.",
     "evidence": [
       "Eclesiastes 12:7"
@@ -8554,26 +8554,26 @@
     "options": [
       {
         "id": "a",
-        "text": "pranteadores"
-      },
-      {
-        "id": "b",
         "text": "Pregador"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Criador"
+      },
+      {
+        "id": "c",
+        "text": "Mestre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Lembre-se do seu Criador",
     "feedbackCorrect": "Deve-se lembrar do Criador.",
     "feedbackWrong": {
-      "a": "Os pranteadores aparecem no fim da vida.",
-      "b": "O Pregador fala; o lembrado é o Criador."
+      "a": "O Pregador fala; o lembrado é o Criador.",
+      "c": "Não é \"Mestre\". O versículo diz \"Criador\": Lembre-se do seu Criador."
     },
-    "hint": "Veja o objeto de \"Lembre-se\".",
+    "hint": "Note quem os dias da juventude devem honrar.",
     "learningObjective": "Lembrar a palavra-chave Criador.",
     "evidence": [
       "Eclesiastes 12:1"
@@ -8602,7 +8602,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Esquecer Deus na juventude"
+        "text": "Só lembrar nos dias ruins"
       },
       {
         "id": "b",
@@ -8610,7 +8610,7 @@
       },
       {
         "id": "c",
-        "text": "Só lembrar nos dias ruins"
+        "text": "Esquecer Deus na juventude"
       }
     ],
     "correctOptionId": "b",
@@ -8618,8 +8618,8 @@
     "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
     "feedbackCorrect": "O contexto da juventude aparece no lembrar o Criador cedo.",
     "feedbackWrong": {
-      "a": "O texto manda lembrar, não esquecer.",
-      "c": "A ordem é lembrar antes dos dias ruins."
+      "a": "A ordem é lembrar antes dos dias ruins.",
+      "c": "O texto manda lembrar, não esquecer."
     },
     "hint": "Veja quando se deve lembrar.",
     "learningObjective": "Ligar o contexto ao lembrar cedo.",
@@ -8677,24 +8677,24 @@
     "options": [
       {
         "id": "a",
-        "text": "prazer"
+        "text": "antes que"
       },
       {
         "id": "b",
-        "text": "juventude"
+        "text": "prazer"
       },
       {
         "id": "c",
-        "text": "antes que"
+        "text": "juventude"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "antes que cheguem os dias ruins",
     "feedbackCorrect": "\"Antes que\" marca o limite: lembrar enquanto ainda é juventude.",
     "feedbackWrong": {
-      "a": "Prazer aparece no lamento dos dias ruins.",
-      "b": "Juventude é o tempo; o marcador temporal é outra expressão."
+      "b": "Prazer aparece no lamento dos dias ruins.",
+      "c": "Juventude é o tempo; o marcador temporal é outra expressão."
     },
     "hint": "Ache a expressão antes dos dias ruins.",
     "learningObjective": "Tocar o marcador de sequência temporal.",
@@ -8717,11 +8717,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Lembre o Criador na juventude, antes dos dias sem prazer"
+        "text": "Os dias ruins nunca chegam"
       },
       {
         "id": "b",
-        "text": "Os dias ruins nunca chegam"
+        "text": "Esqueça Deus na juventude e lembre só no fim"
       },
       {
         "id": "c",
@@ -8729,17 +8729,17 @@
       },
       {
         "id": "d",
-        "text": "Esqueça Deus na juventude e lembre só no fim"
+        "text": "Lembre o Criador na juventude, antes dos dias sem prazer"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "antes que cheguem os dias ruins",
     "feedbackCorrect": "A juventude é o tempo de lembrar, antes dos dias ruins.",
     "feedbackWrong": {
-      "b": "O texto prevê a chegada desses dias.",
-      "c": "A ordem é lembrar o Criador.",
-      "d": "O texto manda o oposto."
+      "a": "O texto prevê a chegada desses dias.",
+      "b": "O texto manda o oposto.",
+      "c": "A ordem é lembrar o Criador."
     },
     "hint": "Ligue a juventude ao \"antes que\".",
     "learningObjective": "Relacionar juventude e dias ruins.",
@@ -8785,7 +8785,7 @@
     "feedbackWrong": {
       "default": "Comece pelo lembrar; a vaidade fecha."
     },
-    "hint": "Siga lembrar → fim → vaidade.",
+    "hint": "Note o chamado que encara a ruptura e o veredito.",
     "learningObjective": "Ordenar a estrutura do fim.",
     "evidence": [
       "Eclesiastes 12:1–8"
@@ -8798,33 +8798,33 @@
     "difficulty": "caminhada",
     "type": "complete",
     "skill": "understand",
-    "question": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-    "prompt": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-    "cue": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
+    "question": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+    "prompt": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+    "cue": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
     "verseRef": "Eclesiastes 12:1",
     "passageText": "Lembre-se do seu Criador nos dias da sua juventude, antes que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
     "template": "Lembre-se do seu Criador nos dias da sua juventude, ___ que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
     "options": [
       {
         "id": "a",
-        "text": "antes"
+        "text": "nunca"
       },
       {
         "id": "b",
-        "text": "depois"
+        "text": "antes"
       },
       {
         "id": "c",
-        "text": "nunca"
+        "text": "depois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "antes que cheguem os dias ruins",
     "feedbackCorrect": "\"Antes\" marca o tempo do lembrar.",
     "feedbackWrong": {
-      "b": "O texto não diz depois.",
-      "c": "Há um tempo claro: antes."
+      "a": "Há um tempo claro: antes.",
+      "c": "O texto não diz depois."
     },
     "hint": "Complete a expressão \"___ que cheguem\".",
     "learningObjective": "Lembrar o marcador temporal.",
@@ -8855,24 +8855,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorar o fim da vida"
+        "text": "Contar os dias com sabedoria"
       },
       {
         "id": "b",
-        "text": "Adiar toda memória de Deus"
+        "text": "Ignorar o fim da vida"
       },
       {
         "id": "c",
-        "text": "Contar os dias com sabedoria"
+        "text": "Adiar toda memória de Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nos dias da sua juventude",
     "feedbackCorrect": "Os dois textos pedem sabedoria diante dos dias limitados.",
     "feedbackWrong": {
-      "a": "Ambos apontam para o fim.",
-      "b": "Eclesiastes manda lembrar cedo."
+      "b": "Ambos apontam para o fim.",
+      "c": "Eclesiastes manda lembrar cedo."
     },
     "hint": "Compare a juventude com contar os dias.",
     "learningObjective": "Ligar o lembrar cedo ao Salmo 90.",
@@ -8931,24 +8931,24 @@
     "options": [
       {
         "id": "a",
-        "text": "à terra"
+        "text": "como era antes"
       },
       {
         "id": "b",
-        "text": "que o deu"
+        "text": "à terra"
       },
       {
         "id": "c",
-        "text": "como era antes"
+        "text": "que o deu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a Deus, que o deu",
     "feedbackCorrect": "A origem está em \"que o deu\": Deus deu o espírito.",
     "feedbackWrong": {
-      "a": "A terra recebe o pó.",
-      "c": "Isso descreve o pó; a origem do espírito é outra."
+      "a": "Isso descreve o pó; a origem do espírito é outra.",
+      "b": "A terra recebe o pó."
     },
     "hint": "Leia o fim do versículo sobre Deus.",
     "learningObjective": "Sustentar com o texto que Deus deu o espírito.",
@@ -8975,24 +8975,24 @@
       },
       {
         "id": "b",
-        "text": "O espírito se dissolve no pó sem voltar a Deus"
+        "text": "Na juventude, lembre Deus; o fim é vaidade"
       },
       {
         "id": "c",
-        "text": "A juventude não é para esquecer Deus; o fim lembra a vaidade"
+        "text": "O espírito se dissolve no pó sem voltar a Deus"
       },
       {
         "id": "d",
         "text": "O Pregador nega qualquer vaidade final"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
     "feedbackCorrect": "Lembrar cedo e o veredito de vaidade sustentam essa leitura.",
     "feedbackWrong": {
       "a": "O texto descreve a chegada desses dias.",
-      "b": "12:7 diz que o espírito retorna a Deus.",
+      "c": "12:7 diz que o espírito retorna a Deus.",
       "d": "12:8 afirma: tudo é vaidade."
     },
     "hint": "Una 12:1 com 12:7–8.",
@@ -9039,7 +9039,7 @@
     "feedbackWrong": {
       "default": "Comece pelo lembrar; o espírito fecha."
     },
-    "hint": "Siga juventude → enfraquecer → Deus.",
+    "hint": "Note o chamado diante do corpo que se apaga e de quem o deu.",
     "learningObjective": "Ver o encadeamento até o retorno a Deus.",
     "evidence": [
       "Eclesiastes 12:1–7"
@@ -9052,35 +9052,35 @@
     "difficulty": "profundezas",
     "type": "complete",
     "skill": "interpret",
-    "question": "Em Eclesiastes 12:8, que termo resume o veredito do Pregador?",
-    "prompt": "Em Eclesiastes 12:8, que termo resume o veredito do Pregador?",
-    "cue": "Em Eclesiastes 12:8, que termo resume o veredito do Pregador?",
+    "question": "Em Eclesiastes 12:8, quem anuncia o veredito?",
+    "prompt": "Em Eclesiastes 12:8, quem anuncia o veredito?",
+    "cue": "Em Eclesiastes 12:8, quem anuncia o veredito?",
     "verseRef": "Eclesiastes 12:8",
     "passageText": "Vaidade das vaidades, diz o Pregador, tudo é vaidade.",
-    "template": "Vaidade das vaidades, diz o Pregador, tudo é ___.",
+    "template": "Vaidade das vaidades, diz o ___, tudo é vaidade.",
     "options": [
       {
         "id": "a",
-        "text": "prazer"
+        "text": "Pregador"
       },
       {
         "id": "b",
-        "text": "vaidade"
+        "text": "Rei"
       },
       {
         "id": "c",
-        "text": "juventude"
+        "text": "Sábio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "tudo é vaidade",
-    "feedbackCorrect": "Vaidade é o termo do veredito final.",
+    "feedbackCorrect": "O Pregador anuncia o veredito.",
     "feedbackWrong": {
-      "a": "Prazer aparece no lamento dos dias ruins.",
-      "c": "Juventude é o tempo do lembrar."
+      "b": "Ele foi rei, mas aqui o título é outro.",
+      "c": "O livro não se apresenta assim neste verso; quem fala é o Pregador."
     },
-    "hint": "Veja a última palavra do versículo.",
+    "hint": "Note quem diz que tudo é vaidade.",
     "learningObjective": "Lembrar o termo do veredito final.",
     "evidence": [
       "Eclesiastes 12:8"
@@ -9109,7 +9109,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus deu o fôlego de vida"
+        "text": "O espírito nasce do pó sozinho"
       },
       {
         "id": "b",
@@ -9117,16 +9117,16 @@
       },
       {
         "id": "c",
-        "text": "O espírito nasce do pó sozinho"
+        "text": "Deus deu o fôlego de vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "a Deus, que o deu",
     "feedbackCorrect": "Os dois textos afirmam que a vida vem de Deus, que a deu.",
     "feedbackWrong": {
-      "b": "O texto diz que Deus o deu.",
-      "c": "O espírito retorna a quem o deu."
+      "a": "O espírito retorna a quem o deu.",
+      "b": "O texto diz que Deus o deu."
     },
     "hint": "Compare \"que o deu\" com o fôlego de vida.",
     "learningObjective": "Ligar o retorno do espírito ao dom da criação.",
@@ -9185,24 +9185,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dois"
-      },
-      {
-        "id": "b",
         "text": "trabalho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "recompensa"
+      },
+      {
+        "id": "c",
+        "text": "dois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Melhor é serem dois do que um",
     "feedbackCorrect": "Melhor é serem dois do que um.",
     "feedbackWrong": {
-      "b": "O trabalho recebe a recompensa; o melhor é serem dois.",
-      "c": "A recompensa é o motivo; o melhor é serem dois."
+      "a": "O trabalho recebe a recompensa; o melhor é serem dois.",
+      "b": "A recompensa é o motivo; o melhor é serem dois."
     },
     "hint": "Veja o número comparado a um.",
     "learningObjective": "Identificar a vantagem dos dois.",
@@ -9233,23 +9233,23 @@
       },
       {
         "id": "c",
-        "text": "Um acaso sem qualquer ordem"
+        "text": "Um tempo designado"
       },
       {
         "id": "d",
-        "text": "Um tempo designado"
+        "text": "Um acaso sem qualquer ordem"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Para tudo há um tempo designado",
     "feedbackCorrect": "Para tudo há um tempo designado.",
     "feedbackWrong": {
       "a": "Não é silêncio eterno.",
       "b": "O herdeiro incerto está em outro trecho.",
-      "c": "O texto fala de tempo designado."
+      "d": "O texto fala de tempo designado."
     },
-    "hint": "Leia o começo do versículo.",
+    "hint": "Note o que há para tudo, não para cada propósito.",
     "learningObjective": "Reconhecer o tempo designado.",
     "evidence": [
       "Eclesiastes 3:1"
@@ -9293,7 +9293,7 @@
     "feedbackWrong": {
       "default": "Comece pelos rios; o retorno fecha."
     },
-    "hint": "Siga rios → mar → retorno.",
+    "hint": "Note o curso que não enche o destino e ainda volta.",
     "learningObjective": "Seguir a ordem do ciclo dos rios.",
     "evidence": [
       "Eclesiastes 1:7"
@@ -9315,24 +9315,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ver"
+        "text": "correr"
       },
       {
         "id": "b",
-        "text": "dormir"
+        "text": "ver"
       },
       {
         "id": "c",
-        "text": "correr"
+        "text": "dormir"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os olhos nunca se fartam de ver",
     "feedbackCorrect": "Os olhos nunca se fartam de ver.",
     "feedbackWrong": {
-      "b": "O texto fala de ver.",
-      "c": "Correr está nos rios, não nos olhos."
+      "a": "Correr está nos rios, não nos olhos.",
+      "c": "O texto fala de ver."
     },
     "hint": "Olhe o fim da frase sobre os olhos.",
     "learningObjective": "Lembrar o cansaço dos olhos.",
@@ -9363,7 +9363,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Olhos e ouvidos não fartam"
+        "text": "O mar finalmente se enche"
       },
       {
         "id": "b",
@@ -9371,16 +9371,16 @@
       },
       {
         "id": "c",
-        "text": "O mar finalmente se enche"
+        "text": "Olhos e ouvidos não fartam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os olhos nunca se fartam de ver, nem os ouvidos se satisfazem de ouvir",
     "feedbackCorrect": "O cansaço do bloco aparece nos olhos e ouvidos que não fartam.",
     "feedbackWrong": {
-      "b": "1:9 nega a novidade.",
-      "c": "1:7 diz que o mar não se enche."
+      "a": "1:7 diz que o mar não se enche.",
+      "b": "1:9 nega a novidade."
     },
     "hint": "Veja o que nunca se farta.",
     "learningObjective": "Ligar o contexto ao cansaço dos sentidos.",
@@ -9403,24 +9403,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tolos"
-      },
-      {
-        "id": "b",
         "text": "ouvir"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mal"
+      },
+      {
+        "id": "c",
+        "text": "tolos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "é melhor inclinar-se para ouvir",
     "feedbackCorrect": "Melhor é ouvir do que oferecer sacrifícios de tolos.",
     "feedbackWrong": {
-      "a": "Tolós descrevem o contraste; o melhor é ouvir.",
-      "c": "O mal é o que os tolos fazem; o melhor é ouvir."
+      "b": "O mal é o que os tolos fazem; o melhor é ouvir.",
+      "c": "Tolós descrevem o contraste; o melhor é ouvir."
     },
     "hint": "Veja o que é melhor no versículo.",
     "learningObjective": "Identificar a prioridade de ouvir.",
@@ -9466,7 +9466,7 @@
     "feedbackWrong": {
       "default": "Comece por nascer e morrer; arrancar fecha."
     },
-    "hint": "Siga vida → plantio → arrancar.",
+    "hint": "Note os pares que o tempo reparte entre vida e terra.",
     "learningObjective": "Seguir a ordem dos pares de tempo.",
     "evidence": [
       "Eclesiastes 3:2"
@@ -9562,29 +9562,29 @@
     "options": [
       {
         "id": "a",
-        "text": "São melhores dois porque a solidão enriquece"
-      },
-      {
-        "id": "b",
-        "text": "São melhores dois porque a recompensa melhora"
-      },
-      {
-        "id": "c",
         "text": "São melhores dois porque o trabalho some"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "São melhores dois porque ninguém cai"
+      },
+      {
+        "id": "c",
+        "text": "São melhores dois porque a recompensa melhora"
+      },
+      {
+        "id": "d",
+        "text": "São melhores dois porque a solidão enriquece"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
     "feedbackCorrect": "O \"pois\" dá a causa: melhor recompensa.",
     "feedbackWrong": {
-      "a": "A solidão é o problema.",
-      "c": "O trabalho continua.",
-      "d": "4:10 admite a queda."
+      "a": "O trabalho continua.",
+      "b": "4:10 admite a queda.",
+      "d": "A solidão é o problema."
     },
     "hint": "Leia depois de \"pois\".",
     "learningObjective": "Ligar a companhia à recompensa.",
@@ -9630,7 +9630,7 @@
     "feedbackWrong": {
       "default": "Comece pelo ciclo; a casa e a riqueza fecham."
     },
-    "hint": "Siga cansaço → dons → casa/riqueza.",
+    "hint": "Note o desgaste do ciclo junto ao que é dado e ao que não sacia.",
     "learningObjective": "Ordenar a estrutura da Travessia.",
     "evidence": [
       "Eclesiastes 1:9",
@@ -9658,20 +9658,20 @@
       },
       {
         "id": "b",
-        "text": "se"
+        "text": "pois"
       },
       {
         "id": "c",
-        "text": "pois"
+        "text": "se"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
     "feedbackCorrect": "\"Pois\" carrega a causa da vantagem.",
     "feedbackWrong": {
       "a": "O \"mas\" aparece em 4:10.",
-      "b": "\"Se\" aparece nas cenas de queda."
+      "c": "\"Se\" aparece nas cenas de queda."
     },
     "hint": "Veja a palavra entre a comparação e a recompensa.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -9743,24 +9743,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "Todos"
       },
       {
         "id": "b",
-        "text": "sempre"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "Todos"
+        "text": "sempre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas o mar não se enche",
     "feedbackCorrect": "O \"mas\" introduz: o mar não se enche.",
     "feedbackWrong": {
-      "b": "\"Sempre\" fala do retorno.",
-      "c": "\"Todos\" abre os rios."
+      "a": "\"Todos\" abre os rios.",
+      "c": "\"Sempre\" fala do retorno."
     },
     "hint": "Ache a palavra antes do mar.",
     "learningObjective": "Tocar o contraste dos rios.",
@@ -9806,7 +9806,7 @@
     "feedbackWrong": {
       "default": "Comece pelo trabalho; a companhia fecha."
     },
-    "hint": "Siga herança → tempo → dois.",
+    "hint": "Note o trabalho cedido em meio ao tempo e à companhia.",
     "learningObjective": "Ordenar esforço, tempo e companhia.",
     "evidence": [
       "Eclesiastes 2:18",
@@ -9904,29 +9904,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Riqueza sempre garante usufruto"
+        "text": "Há cansaço, e ainda assim dons como escuta e companhia"
       },
       {
         "id": "b",
-        "text": "Na casa de Deus o melhor é falar sem freio"
+        "text": "Riqueza sempre garante usufruto"
       },
       {
         "id": "c",
-        "text": "Só cansaço, sem qualquer bem"
+        "text": "Na casa de Deus o melhor é falar sem freio"
       },
       {
         "id": "d",
-        "text": "Há cansaço, e ainda assim dons como escuta e companhia"
+        "text": "Só cansaço, sem qualquer bem"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "é melhor inclinar-se para ouvir",
     "feedbackCorrect": "Cansaço e dons (ouvir, dois, tempo) convivem no bloco.",
     "feedbackWrong": {
-      "a": "6:2 mostra falta de usufruto.",
-      "b": "5:1–2 pedem ouvir e poucas palavras.",
-      "c": "Há tempo, companhia e escuta."
+      "b": "6:2 mostra falta de usufruto.",
+      "c": "5:1–2 pedem ouvir e poucas palavras.",
+      "d": "Há tempo, companhia e escuta."
     },
     "hint": "Una 1:8 com 4:9 e 5:1.",
     "learningObjective": "Escolher a leitura do cansaço com dons.",
@@ -9972,7 +9972,7 @@
     "feedbackWrong": {
       "default": "Comece pelo cansaço; a escuta fecha."
     },
-    "hint": "Siga cansaço → dons → ouvir.",
+    "hint": "Note o desgaste junto ao que é dado e ao gesto de escutar.",
     "learningObjective": "Ver o encadeamento do cansaço aos dons.",
     "evidence": [
       "Eclesiastes 1:8",
@@ -9996,26 +9996,26 @@
     "options": [
       {
         "id": "a",
-        "text": "acumular"
+        "text": "usufruir"
       },
       {
         "id": "b",
-        "text": "usufruir"
+        "text": "acumular"
       },
       {
         "id": "c",
         "text": "herdar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o poder para usufruir disso",
     "feedbackCorrect": "Usufruir é o poder que falta.",
     "feedbackWrong": {
-      "a": "Ele já tem riquezas.",
+      "b": "Ele já tem riquezas.",
       "c": "O herdeiro está em outro trecho."
     },
-    "hint": "Veja o verbo depois de \"poder para\".",
+    "hint": "Note o poder que Deus não concede sobre os bens.",
     "learningObjective": "Lembrar o termo do saborear.",
     "evidence": [
       "Eclesiastes 6:2"
@@ -10044,23 +10044,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Pronto para gritar"
+        "text": "Pronto para ouvir"
       },
       {
         "id": "b",
-        "text": "Pronto para ouvir"
+        "text": "Pronto para gritar"
       },
       {
         "id": "c",
         "text": "Lento para escutar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "é melhor inclinar-se para ouvir",
     "feedbackCorrect": "Os dois textos valorizam a prontidão para ouvir.",
     "feedbackWrong": {
-      "a": "Ambos freiam a pressa na fala.",
+      "b": "Ambos freiam a pressa na fala.",
       "c": "O ponto é ouvir."
     },
     "hint": "Compare a prioridade de ouvir.",
@@ -10085,7 +10085,7 @@
     "options": [
       {
         "id": "a",
-        "text": "na terra"
+        "text": "nos céus"
       },
       {
         "id": "b",
@@ -10093,7 +10093,7 @@
       },
       {
         "id": "c",
-        "text": "nos céus"
+        "text": "na terra"
       }
     ],
     "correctOptionId": "b",
@@ -10101,8 +10101,8 @@
     "evidenceSpan": "que sejam poucas as tuas palavras",
     "feedbackCorrect": "A conclusão é: poucas as tuas palavras.",
     "feedbackWrong": {
-      "a": "Isso localiza o homem; a conclusão é outra.",
-      "c": "Isso localiza Deus; a conclusão é outra."
+      "a": "Isso localiza Deus; a conclusão é outra.",
+      "c": "Isso localiza o homem; a conclusão é outra."
     },
     "hint": "Leia depois de \"portanto\".",
     "learningObjective": "Sustentar as poucas palavras.",
@@ -10148,7 +10148,7 @@
     "feedbackWrong": {
       "default": "Comece pelo cansaço; a escuta fecha."
     },
-    "hint": "Siga cansaço → dons → escuta.",
+    "hint": "Note o desgaste junto ao dom e à fala breve.",
     "learningObjective": "Ver o arco da Travessia até a escuta.",
     "evidence": [
       "Eclesiastes 1:8",
@@ -10185,7 +10185,7 @@
     "feedbackWrong": {
       "false": "Releia 12:1: lembre-se do Criador na juventude."
     },
-    "hint": "Veja de quem se deve lembrar.",
+    "hint": "Os anos chegam sem prazer.",
     "learningObjective": "Observar a ordem de lembrar o Criador.",
     "evidence": [
       "Eclesiastes 12:1"
@@ -10206,11 +10206,11 @@
     "options": [
       {
         "id": "a",
-        "text": "cem vezes"
+        "text": "seus dias"
       },
       {
         "id": "b",
-        "text": "seus dias"
+        "text": "cem vezes"
       },
       {
         "id": "c",
@@ -10222,10 +10222,10 @@
     "evidenceSpan": "será bem com aqueles que temem a Deus",
     "feedbackCorrect": "Será bem com os que temem a Deus.",
     "feedbackWrong": {
-      "a": "Isso descreve o pecador.",
-      "b": "Os dias do pecador se estendem; o bem é de quem teme."
+      "a": "Os dias do pecador se estendem; o bem é de quem teme.",
+      "b": "Isso descreve o pecador."
     },
-    "hint": "Veja com quem será bem.",
+    "hint": "Veja a certeza, apesar do pecador.",
     "learningObjective": "Identificar quem teme a Deus.",
     "evidence": [
       "Eclesiastes 8:12"
@@ -10246,31 +10246,31 @@
     "options": [
       {
         "id": "a",
-        "text": "Temer a Deus"
-      },
-      {
-        "id": "b",
         "text": "Comer pão"
       },
       {
+        "id": "b",
+        "text": "Temer a Deus"
+      },
+      {
         "id": "c",
-        "text": "Ir ao luto"
+        "text": "Semear"
       },
       {
         "id": "d",
-        "text": "Semear"
+        "text": "Ir ao luto"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Quem observa o vento nunca semeará",
     "feedbackCorrect": "Quem observa o vento nunca semeará.",
     "feedbackWrong": {
-      "a": "O temor está em 8:12.",
-      "b": "O pão está em 9:7.",
-      "c": "O luto está em 7:2."
+      "a": "O pão está em 9:7.",
+      "b": "O temor está em 8:12.",
+      "d": "O luto está em 7:2."
     },
-    "hint": "Veja o verbo depois de \"nunca\".",
+    "hint": "Note o que observar o vento impede.",
     "learningObjective": "Reconhecer a semeadura impedida.",
     "evidence": [
       "Eclesiastes 11:4"
@@ -10314,7 +10314,7 @@
     "feedbackWrong": {
       "default": "Comece pelo pão; Deus fecha."
     },
-    "hint": "Siga pão → vinho → Deus.",
+    "hint": "Note o convite à mesa e a aprovação que o sustenta.",
     "learningObjective": "Seguir a ordem do convite.",
     "evidence": [
       "Eclesiastes 9:7"
@@ -10336,26 +10336,26 @@
     "options": [
       {
         "id": "a",
-        "text": "vento"
-      },
-      {
-        "id": "b",
         "text": "Criador"
       },
       {
+        "id": "b",
+        "text": "Rei"
+      },
+      {
         "id": "c",
-        "text": "banquete"
+        "text": "Mestre"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Lembre-se do seu Criador",
     "feedbackCorrect": "Deve-se lembrar do Criador.",
     "feedbackWrong": {
-      "a": "O vento está em 11:4.",
-      "c": "O banquete está em 7:2."
+      "b": "Não é \"Rei\". O versículo diz \"Criador\": Lembre-se do seu Criador.",
+      "c": "Não é \"Mestre\". O versículo diz \"Criador\": Lembre-se do seu Criador."
     },
-    "hint": "Veja o objeto de \"Lembre-se\".",
+    "hint": "Note quem os dias da juventude devem honrar.",
     "learningObjective": "Lembrar a palavra Criador.",
     "evidence": [
       "Eclesiastes 12:1"
@@ -10384,24 +10384,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Esquecer Deus na juventude"
-      },
-      {
-        "id": "b",
         "text": "Lembrar o Criador cedo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Só agir com vento perfeito"
+      },
+      {
+        "id": "c",
+        "text": "Esquecer Deus na juventude"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
     "feedbackCorrect": "O fechamento do bloco é lembrar o Criador cedo.",
     "feedbackWrong": {
-      "a": "O texto manda lembrar.",
-      "c": "11:4 rejeita esperar o vento."
+      "b": "11:4 rejeita esperar o vento.",
+      "c": "O texto manda lembrar."
     },
     "hint": "Veja quando se deve lembrar.",
     "learningObjective": "Ligar o contexto ao lembrar cedo.",
@@ -10424,24 +10424,24 @@
     "options": [
       {
         "id": "a",
-        "text": "os vivos"
+        "text": "casa do luto"
       },
       {
         "id": "b",
-        "text": "todos os homens"
+        "text": "os vivos"
       },
       {
         "id": "c",
-        "text": "casa do luto"
+        "text": "todos os homens"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Melhor é ir à casa do luto",
     "feedbackCorrect": "Melhor é a casa do luto.",
     "feedbackWrong": {
-      "a": "Os vivos devem considerar; o lugar é o luto.",
-      "b": "Isso é o que se vê ali."
+      "b": "Os vivos devem considerar; o lugar é o luto.",
+      "c": "Isso é o que se vê ali."
     },
     "hint": "Veja o que é melhor no começo.",
     "learningObjective": "Identificar a casa do luto.",
@@ -10487,7 +10487,7 @@
     "feedbackWrong": {
       "default": "Comece pelo vento; colherá fecha."
     },
-    "hint": "Siga vento → nuvens → colheita.",
+    "hint": "Note a espera que impede tanto lançar quanto recolher.",
     "learningObjective": "Seguir a ordem do aviso.",
     "evidence": [
       "Eclesiastes 11:4"
@@ -10543,7 +10543,7 @@
     "options": [
       {
         "id": "a",
-        "text": "juventude"
+        "text": "prazer"
       },
       {
         "id": "b",
@@ -10551,7 +10551,7 @@
       },
       {
         "id": "c",
-        "text": "prazer"
+        "text": "juventude"
       }
     ],
     "correctOptionId": "b",
@@ -10559,8 +10559,8 @@
     "evidenceSpan": "antes que cheguem os dias ruins",
     "feedbackCorrect": "\"Antes que\" marca o limite do lembrar.",
     "feedbackWrong": {
-      "a": "Juventude é o tempo; o marcador é outra expressão.",
-      "c": "Prazer aparece no lamento."
+      "a": "Prazer aparece no lamento.",
+      "c": "Juventude é o tempo; o marcador é outra expressão."
     },
     "hint": "Ache a expressão antes dos dias ruins.",
     "learningObjective": "Tocar o marcador temporal.",
@@ -10583,11 +10583,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Embora o pecador prospere, será bem com quem teme"
+        "text": "Embora ninguém peque, todos temem"
       },
       {
         "id": "b",
-        "text": "Embora ninguém peque, todos temem"
+        "text": "Embora o pecador prospere, será bem com quem teme"
       },
       {
         "id": "c",
@@ -10598,12 +10598,12 @@
         "text": "Embora o pecador prospere, o temor não importa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Embora o pecador faça o mal cem vezes",
     "feedbackCorrect": "A concessão não cancela o bem de quem teme.",
     "feedbackWrong": {
-      "b": "O cenário é o pecador que faz o mal.",
+      "a": "O cenário é o pecador que faz o mal.",
       "c": "Será bem com quem teme.",
       "d": "O texto afirma o bem de quem teme."
     },
@@ -10651,7 +10651,7 @@
     "feedbackWrong": {
       "default": "Comece pelo luto; o Criador fecha."
     },
-    "hint": "Siga luto → temor → Criador.",
+    "hint": "Note o ensino do luto junto ao temor e à memória da juventude.",
     "learningObjective": "Ordenar a estrutura da Travessia.",
     "evidence": [
       "Eclesiastes 7:2",
@@ -10666,32 +10666,32 @@
     "difficulty": "caminhada",
     "type": "complete",
     "skill": "understand",
-    "question": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-    "prompt": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
-    "cue": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
+    "question": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+    "prompt": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
+    "cue": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
     "verseRef": "Eclesiastes 12:1",
     "passageText": "Lembre-se do seu Criador nos dias da sua juventude, antes que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
     "template": "Lembre-se do seu Criador nos dias da sua juventude, ___ que cheguem os dias ruins e os anos em que você dirá: Não tenho prazer neles;",
     "options": [
       {
         "id": "a",
-        "text": "antes"
+        "text": "nunca"
       },
       {
         "id": "b",
-        "text": "nunca"
+        "text": "antes"
       },
       {
         "id": "c",
         "text": "depois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "antes que cheguem os dias ruins",
     "feedbackCorrect": "\"Antes\" marca o tempo do lembrar.",
     "feedbackWrong": {
-      "b": "Há um tempo claro: antes.",
+      "a": "Há um tempo claro: antes.",
       "c": "Não é depois."
     },
     "hint": "Complete \"___ que cheguem\".",
@@ -10727,20 +10727,20 @@
       },
       {
         "id": "b",
-        "text": "Contar os dias com sabedoria"
+        "text": "Adiar toda memória de Deus"
       },
       {
         "id": "c",
-        "text": "Adiar toda memória de Deus"
+        "text": "Contar os dias com sabedoria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "nos dias da sua juventude",
     "feedbackCorrect": "Os dois textos pedem sabedoria diante dos dias limitados.",
     "feedbackWrong": {
       "a": "Ambos apontam para o fim.",
-      "c": "Eclesiastes manda lembrar cedo."
+      "b": "Eclesiastes manda lembrar cedo."
     },
     "hint": "Compare juventude e contar os dias.",
     "learningObjective": "Ligar o lembrar cedo ao Salmo 90.",
@@ -10764,24 +10764,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "coração"
       },
       {
         "id": "b",
-        "text": "luto"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "coração"
+        "text": "luto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas o coração dos insensatos",
     "feedbackCorrect": "O \"mas\" introduz o contraste com os insensatos.",
     "feedbackWrong": {
-      "b": "Luto é o lugar dos sábios.",
-      "c": "Coração aparece nos dois lados."
+      "a": "Coração aparece nos dois lados.",
+      "c": "Luto é o lugar dos sábios."
     },
     "hint": "Ache a palavra no meio do versículo.",
     "learningObjective": "Tocar o contraste do luto.",
@@ -10827,7 +10827,7 @@
     "feedbackWrong": {
       "default": "Comece pela força; o Criador fecha."
     },
-    "hint": "Siga força → semear → Criador.",
+    "hint": "Note a força presente junto à semeadura e à memória.",
     "learningObjective": "Ordenar ação e memória.",
     "evidence": [
       "Eclesiastes 9:10",
@@ -10885,11 +10885,11 @@
     "options": [
       {
         "id": "a",
-        "text": "amendoeira"
+        "text": "gafanhoto"
       },
       {
         "id": "b",
-        "text": "gafanhoto"
+        "text": "amendoeira"
       },
       {
         "id": "c",
@@ -10901,8 +10901,8 @@
     "evidenceSpan": "o homem vai para sua casa eterna",
     "feedbackCorrect": "O destino é a casa eterna.",
     "feedbackWrong": {
-      "a": "Imagem do envelhecer; o destino é outra.",
-      "b": "Imagem do peso; o destino é outra."
+      "a": "Imagem do peso; o destino é outra.",
+      "b": "Imagem do envelhecer; o destino é outra."
     },
     "hint": "Veja para onde o homem vai.",
     "learningObjective": "Sustentar a casa eterna.",
@@ -10925,7 +10925,7 @@
     "options": [
       {
         "id": "a",
-        "text": "No fim, lembrar o Criador é o caminho que resta"
+        "text": "Só o vento perfeito importa no fim"
       },
       {
         "id": "b",
@@ -10933,21 +10933,21 @@
       },
       {
         "id": "c",
-        "text": "A juventude dispensa qualquer memória"
+        "text": "No fim, lembrar o Criador é o caminho que resta"
       },
       {
         "id": "d",
-        "text": "Só o vento perfeito importa no fim"
+        "text": "A juventude dispensa qualquer memória"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
     "feedbackCorrect": "Luto, temor, ação e o lembrar do Criador fecham o arco.",
     "feedbackWrong": {
+      "a": "11:4 rejeita esperar o vento.",
       "b": "8:12 afirma o bem de quem teme.",
-      "c": "12:1 manda lembrar na juventude.",
-      "d": "11:4 rejeita esperar o vento."
+      "d": "12:1 manda lembrar na juventude."
     },
     "hint": "Una 12:1 ao arco do bloco.",
     "learningObjective": "Escolher a leitura do Criador no fim.",
@@ -10993,7 +10993,7 @@
     "feedbackWrong": {
       "default": "Comece pelo luto; o Criador fecha."
     },
-    "hint": "Siga luto → temor → Criador.",
+    "hint": "Note o ensino do luto junto ao temor e à memória enquanto é dia.",
     "learningObjective": "Ver o encadeamento até o Criador.",
     "evidence": [
       "Eclesiastes 7:2",
@@ -11036,7 +11036,7 @@
       "a": "À tarde a ordem é não retirar.",
       "b": "O texto não manda esperar."
     },
-    "hint": "Veja o verbo depois de \"Pela manhã\".",
+    "hint": "Note a ação que a manhã pede, distinta da tarde.",
     "learningObjective": "Lembrar o verbo da semeadura.",
     "evidence": [
       "Eclesiastes 11:6"
@@ -11106,26 +11106,26 @@
     "options": [
       {
         "id": "a",
-        "text": "o devoram"
+        "text": "favoráveis"
       },
       {
         "id": "b",
-        "text": "sábio"
+        "text": "o devoram"
       },
       {
         "id": "c",
-        "text": "favoráveis"
+        "text": "sábio"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os lábios do tolo o devoram",
     "feedbackCorrect": "A ruína está em \"o devoram\".",
     "feedbackWrong": {
-      "b": "O sábio é o contraste.",
-      "c": "Favoráveis descreve o sábio."
+      "a": "Favoráveis descreve o sábio.",
+      "c": "O sábio é o contraste."
     },
-    "hint": "Veja o fim do versículo.",
+    "hint": "Note a ação dos lábios do tolo.",
     "learningObjective": "Sustentar a ruína da fala tola.",
     "evidence": [
       "Eclesiastes 10:12"
@@ -11169,7 +11169,7 @@
     "feedbackWrong": {
       "default": "Comece pelo pão; o Criador fecha."
     },
-    "hint": "Siga pão → semear → Criador.",
+    "hint": "Note o que se recebe junto ao que se lança e à memória.",
     "learningObjective": "Ver o fechamento no Criador.",
     "evidence": [
       "Eclesiastes 9:7",

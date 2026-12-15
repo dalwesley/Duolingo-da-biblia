@@ -221,24 +221,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rei Herodes"
+          "text": "do Oriente"
         },
         {
           "id": "b",
-          "text": "alguns magos"
+          "text": "rei Herodes"
         },
         {
           "id": "c",
-          "text": "do Oriente"
+          "text": "alguns magos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vieram do Oriente a Jerusalém",
       "feedbackCorrect": "Os magos saíram do Oriente e chegaram a Jerusalém atrás do menino.",
       "feedbackWrong": {
-        "a": "Herodes é o rei da época, não o lugar de onde os magos vieram.",
-        "b": "Alguns magos são quem viajou, não o lugar de onde saíram."
+        "b": "Herodes é o rei da época, não o lugar de onde os magos vieram.",
+        "c": "Alguns magos são quem viajou, não o lugar de onde saíram."
       },
       "hint": "Procure a origem da viagem, antes de Jerusalém.",
       "learningObjective": "Observar de onde os magos partiram até Jerusalém.",
@@ -265,25 +265,25 @@
         },
         {
           "id": "b",
-          "text": "Batizavam no rio Jordão"
-        },
-        {
-          "id": "c",
           "text": "Lançavam redes ao mar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Consultavam os sacerdotes"
+        },
+        {
+          "id": "d",
+          "text": "Batizavam no rio Jordão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lançavam suas redes ao mar",
       "feedbackCorrect": "Jesus os encontrou lançando as redes ao mar, no meio do trabalho.",
       "feedbackWrong": {
         "a": "Quem consertava redes no barco eram Tiago e João, mais adiante.",
-        "b": "O batismo no Jordão é a cena de João, não o trabalho destes irmãos.",
-        "d": "Quem convoca os sacerdotes é Herodes, em outro capítulo."
+        "c": "Quem convoca os sacerdotes é Herodes, em outro capítulo.",
+        "d": "O batismo no Jordão é a cena de João, não o trabalho destes irmãos."
       },
       "hint": "Veja o que os dois faziam quando Jesus os viu.",
       "learningObjective": "Identificar o trabalho de Simão e André quando Jesus os viu.",
@@ -351,11 +351,11 @@
       "options": [
         {
           "id": "a",
-          "text": "anunciá-lo"
+          "text": "encontrá-lo"
         },
         {
           "id": "b",
-          "text": "encontrá-lo"
+          "text": "anunciá-lo"
         },
         {
           "id": "c",
@@ -367,8 +367,8 @@
       "evidenceSpan": "viemos para adorá-lo",
       "feedbackCorrect": "Eles declaram que vieram adorar o menino, não só achá-lo ou anunciá-lo.",
       "feedbackWrong": {
-        "a": "Eles não dizem que vieram anunciar. Olhe o verbo que fecha a fala.",
-        "b": "Achar o menino é o caminho. O verbo no fim da fala é outro."
+        "a": "Achar o menino é o caminho. O verbo no fim da fala é outro.",
+        "b": "Eles não dizem que vieram anunciar. Olhe o verbo que fecha a fala."
       },
       "hint": "Olhe o último verbo da fala deles.",
       "learningObjective": "Lembrar o propósito que os magos declaram em Mateus 2:2.",
@@ -403,20 +403,20 @@
         },
         {
           "id": "b",
-          "text": "Voltaram para o barco"
+          "text": "Deixaram as redes na hora"
         },
         {
           "id": "c",
-          "text": "Deixaram as redes na hora"
+          "text": "Voltaram para o barco"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "deixaram imediatamente as redes e o seguiram",
       "feedbackCorrect": "O chamado não espera: eles deixam as redes na hora e vão com Jesus.",
       "feedbackWrong": {
         "a": "Quem deixa o pai é o outro par de irmãos, no versículo seguinte.",
-        "b": "Eles não voltam ao barco. As redes ficam para trás na hora."
+        "c": "Eles não voltam ao barco. As redes ficam para trás na hora."
       },
       "hint": "Veja o que acontece com as redes nesse versículo.",
       "learningObjective": "Ligar Mateus 4:20 à resposta imediata dos pescadores.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "João Batista"
-        },
-        {
-          "id": "b",
           "text": "no deserto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nesse tempo"
+        },
+        {
+          "id": "c",
+          "text": "João Batista"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pregando no deserto da Judéia",
       "feedbackCorrect": "João aparece pregando no deserto da Judéia, não numa cidade.",
       "feedbackWrong": {
-        "a": "João Batista é quem prega, não o lugar da pregação.",
-        "c": "Nesse tempo marca o momento, não o ambiente."
+        "b": "Nesse tempo marca o momento, não o ambiente.",
+        "c": "João Batista é quem prega, não o lugar da pregação."
       },
       "hint": "Veja o lugar nomeado logo depois do verbo pregar.",
       "learningObjective": "Observar onde João Batista estava pregando.",
@@ -598,7 +598,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O tom muda e ele cobra uma resposta real"
+          "text": "Ele adia o batismo para outro dia"
         },
         {
           "id": "b",
@@ -606,21 +606,21 @@
         },
         {
           "id": "c",
-          "text": "Ele elogia a descendência de Abraão"
+          "text": "O tom muda e ele cobra uma resposta real"
         },
         {
           "id": "d",
-          "text": "Ele adia o batismo para outro dia"
+          "text": "Ele elogia a descendência de Abraão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ao ver, porém, que muitos fariseus e saduceus",
       "feedbackCorrect": "Ao vê-los, o tom muda: ele os confronta e cobra uma resposta real.",
       "feedbackWrong": {
+        "a": "O texto não adia o batismo. Ele fala com quem já se aproximava.",
         "b": "A palavra de virada mostra que a fala a eles não repete a da multidão.",
-        "c": "Ele não elogia a família. A cobrança de uma resposta vem em seguida.",
-        "d": "O texto não adia o batismo. Ele fala com quem já se aproximava."
+        "d": "Ele não elogia a família. A cobrança de uma resposta vem em seguida."
       },
       "hint": "Observe a mudança de tom e o que ele exige em seguida.",
       "learningObjective": "Relacionar a mudança de tom de João com a exigência que vem depois.",
@@ -689,7 +689,7 @@
       "options": [
         {
           "id": "a",
-          "text": "seguiram"
+          "text": "esperaram"
         },
         {
           "id": "b",
@@ -697,16 +697,16 @@
         },
         {
           "id": "c",
-          "text": "esperaram"
+          "text": "seguiram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seguiram",
       "feedbackCorrect": "Depois de deixar barco e pai, o verbo final diz que eles o seguiram.",
       "feedbackWrong": {
-        "b": "Eles não voltaram. O versículo fecha dizendo que o seguiram.",
-        "c": "Não há espera. O verbo final mostra que eles foram com ele."
+        "a": "Não há espera. O verbo final mostra que eles foram com ele.",
+        "b": "Eles não voltaram. O versículo fecha dizendo que o seguiram."
       },
       "hint": "Olhe o verbo que fecha o versículo.",
       "learningObjective": "Lembrar a ação que fecha a resposta de Tiago e João.",
@@ -737,24 +737,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A voz no deserto"
+          "text": "O batismo no Jordão"
         },
         {
           "id": "b",
-          "text": "A genealogia de Davi"
+          "text": "A voz no deserto"
         },
         {
           "id": "c",
-          "text": "O batismo no Jordão"
+          "text": "A genealogia de Davi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Voz do que clama no deserto",
       "feedbackCorrect": "Mateus aplica a João a voz que, em Isaías, prepara o caminho do Senhor.",
       "feedbackWrong": {
-        "b": "A genealogia abre o livro. Aqui a ligação é a frase do profeta.",
-        "c": "O batismo aparece nos versículos vizinhos. A ponte com Isaías é a citação."
+        "a": "O batismo aparece nos versículos vizinhos. A ponte com Isaías é a citação.",
+        "c": "A genealogia abre o livro. Aqui a ligação é a frase do profeta."
       },
       "hint": "Compare a citação dentro do versículo com Isaías.",
       "learningObjective": "Relacionar a citação de Mateus 3:3 com Isaías 40:3.",
@@ -898,24 +898,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vinde"
+          "text": "pescadores de homens"
         },
         {
           "id": "b",
-          "text": "após mim"
+          "text": "Vinde"
         },
         {
           "id": "c",
-          "text": "pescadores de homens"
+          "text": "após mim"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu vos farei pescadores de homens",
       "feedbackCorrect": "Jesus não os deixa no mesmo ofício: fará deles pescadores de homens.",
       "feedbackWrong": {
-        "a": "Vinde é o convite. O que ele fará vem depois de farei.",
-        "b": "Após mim é para onde ir, não o que ele fará deles."
+        "b": "Vinde é o convite. O que ele fará vem depois de farei.",
+        "c": "Após mim é para onde ir, não o que ele fará deles."
       },
       "hint": "Leia o ofício novo, no fim da frase.",
       "learningObjective": "Localizar o novo ofício que Jesus promete aos pescadores.",
@@ -938,11 +938,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os magos vêm adorar, e Herodes se perturba"
+          "text": "Os magos vieram só para avisar o palácio"
         },
         {
           "id": "b",
-          "text": "Os magos vieram só para avisar o palácio"
+          "text": "Herodes e a cidade se alegram com os magos"
         },
         {
           "id": "c",
@@ -950,17 +950,17 @@
         },
         {
           "id": "d",
-          "text": "Herodes e a cidade se alegram com os magos"
+          "text": "Os magos vêm adorar, e Herodes se perturba"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "alarmou-se, e toda a Jerusalém também ficou agitada",
       "feedbackCorrect": "Os magos vieram adorar. Herodes, ao ouvir, se alarma, e a cidade se agita.",
       "feedbackWrong": {
-        "b": "Eles declaram que vieram adorar, não que vieram só avisar o palácio.",
-        "c": "Não há combinação. A notícia alarma Herodes e agita a cidade.",
-        "d": "O júbilo é a reação dos magos à estrela. Herodes se alarmou."
+        "a": "Eles declaram que vieram adorar, não que vieram só avisar o palácio.",
+        "b": "O júbilo é a reação dos magos à estrela. Herodes se alarmou.",
+        "c": "Não há combinação. A notícia alarma Herodes e agita a cidade."
       },
       "hint": "Compare o fim da fala dos magos com a reação de Herodes.",
       "learningObjective": "Escolher a leitura que distingue a adoração dos magos do alarme de Herodes.",
@@ -1006,7 +1006,7 @@
       "feedbackWrong": {
         "default": "A lista vem primeiro; a visita dos magos fica no meio; o chamado fecha."
       },
-      "hint": "Siga a ordem dos capítulos: família, magos, chamado.",
+      "hint": "Quem ele é explica a visita de longe e o abandono do ofício.",
       "learningObjective": "Encadear a genealogia, a visita dos magos e o chamado dos pescadores.",
       "evidence": [
         "Mateus 1:1",
@@ -1030,24 +1030,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sacrifício"
-        },
-        {
-          "id": "b",
           "text": "arrependimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "conhecimento"
+        },
+        {
+          "id": "c",
+          "text": "sacrifício"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dignos de arrependimento",
       "feedbackCorrect": "A última palavra é arrependimento: a mudança de que essa produção deve ser digna.",
       "feedbackWrong": {
-        "a": "Não é sacrifício. A palavra do versículo é arrependimento.",
-        "c": "Não é conhecimento. O texto diz arrependimento."
+        "b": "Não é conhecimento. O texto diz arrependimento.",
+        "c": "Não é sacrifício. A palavra do versículo é arrependimento."
       },
       "hint": "Leia a última palavra do versículo.",
       "learningObjective": "Lembrar o termo que diz de que mudança os frutos devem ser dignos.",
@@ -1123,20 +1123,20 @@
         },
         {
           "id": "b",
-          "text": "frutos"
+          "text": "portanto"
         },
         {
           "id": "c",
-          "text": "portanto"
+          "text": "frutos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "frutos que sejam dignos de arrependimento",
       "feedbackCorrect": "João manda produzir frutos que sejam dignos de arrependimento.",
       "feedbackWrong": {
         "a": "Produzam é o verbo da ordem, não a coisa que deve ser produzida.",
-        "c": "Portanto só liga a frase. O que deve ser produzido é o substantivo."
+        "b": "Portanto só liga a frase. O que deve ser produzido é o substantivo."
       },
       "hint": "Veja o que a frase manda que passe a existir.",
       "learningObjective": "Localizar o que João diz que deve ser produzido.",

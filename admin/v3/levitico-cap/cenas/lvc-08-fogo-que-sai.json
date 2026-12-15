@@ -176,24 +176,24 @@
       "options": [
         {
           "id": "a",
-          "text": "peito"
+          "text": "direita"
         },
         {
           "id": "b",
-          "text": "oferta"
+          "text": "peito"
         },
         {
           "id": "c",
-          "text": "direita"
+          "text": "oferta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "moveu o peito e a coxa direita",
       "feedbackCorrect": "A coxa direita era movida perante o Senhor.",
       "feedbackWrong": {
-        "a": "O peito foi movido junto, mas não é a coxa.",
-        "b": "\"Oferta\" é o nome do gesto."
+        "b": "O peito foi movido junto, mas não é a coxa.",
+        "c": "\"Oferta\" é o nome do gesto."
       },
       "hint": "Veja de que lado era a coxa.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (9:21).",
@@ -216,29 +216,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Lavou as mãos e as vestes no altar"
-        },
-        {
-          "id": "b",
-          "text": "Mandou o povo voltar às tendas"
-        },
-        {
-          "id": "c",
           "text": "Pediu fogo do céu sobre o altar"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Lavou as mãos e as vestes no altar"
+        },
+        {
+          "id": "c",
           "text": "Levantou as mãos e abençoou o povo"
+        },
+        {
+          "id": "d",
+          "text": "Mandou o povo voltar às tendas"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levantou as mãos para o povo e os abençoou",
       "feedbackCorrect": "O sacerdote termina abençoando.",
       "feedbackWrong": {
-        "a": "O texto não fala de lavagem aqui.",
-        "b": "O povo fica e vê a glória.",
-        "c": "O fogo vem do Senhor sem pedido citado."
+        "a": "O fogo vem do Senhor sem pedido citado.",
+        "b": "O texto não fala de lavagem aqui.",
+        "d": "O povo fica e vê a glória."
       },
       "hint": "Veja o gesto de Arão voltado para o povo.",
       "learningObjective": "Escolher a leitura que o texto sustenta (9:22).",
@@ -306,23 +306,23 @@
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "nuvem"
         },
         {
           "id": "b",
-          "text": "nuvem"
+          "text": "glória"
         },
         {
           "id": "c",
           "text": "arca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a glória do Senhor se manifestou a todo o povo",
       "feedbackCorrect": "A presença de Deus se mostra a todos.",
       "feedbackWrong": {
-        "b": "O verso não fala de nuvem.",
+        "a": "O verso não fala de nuvem.",
         "c": "A arca não aparece nesta cena."
       },
       "hint": "Veja o que acontece depois que Moisés e Arão abençoam.",
@@ -354,11 +354,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo fica sem resposta e volta para casa"
+          "text": "Moisés e Arão escondem a glória do povo"
         },
         {
           "id": "b",
-          "text": "Moisés e Arão escondem a glória do povo"
+          "text": "O povo fica sem resposta e volta para casa"
         },
         {
           "id": "c",
@@ -370,8 +370,8 @@
       "evidenceSpan": "a glória do Senhor se manifestou a todo o povo",
       "feedbackCorrect": "Depois das ofertas, a glória aparece a todos.",
       "feedbackWrong": {
-        "a": "O povo vê a glória e o fogo.",
-        "b": "A glória se mostra a todo o povo."
+        "a": "A glória se mostra a todo o povo.",
+        "b": "O povo vê a glória e o fogo."
       },
       "hint": "Veja o que todo o povo vê.",
       "learningObjective": "Ligar o versículo ao seu contexto (9:23).",
@@ -433,20 +433,20 @@
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "mãos"
         },
         {
           "id": "c",
-          "text": "mãos"
+          "text": "povo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levantou as mãos para o povo",
       "feedbackCorrect": "As mãos erguidas abençoam.",
       "feedbackWrong": {
         "a": "O holocausto foi oferecido, não erguido.",
-        "b": "O povo é quem recebe a bênção."
+        "c": "O povo é quem recebe a bênção."
       },
       "hint": "Veja o gesto de bênção do sacerdote.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (9:22).",
@@ -469,11 +469,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Com alegria e prostrado com o rosto em terra"
+          "text": "Com medo, fugindo para longe do altar"
         },
         {
           "id": "b",
-          "text": "Com medo, fugindo para longe do altar"
+          "text": "Com pedidos de mais sinais do céu"
         },
         {
           "id": "c",
@@ -481,17 +481,17 @@
         },
         {
           "id": "d",
-          "text": "Com pedidos de mais sinais do céu"
+          "text": "Com alegria e prostrado com o rosto em terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "todo o povo se alegrou e se prostrou com o rosto em terra",
       "feedbackCorrect": "Alegria e adoração andam juntas.",
       "feedbackWrong": {
-        "b": "O povo não foge; se prostra.",
-        "c": "Há gestos claros de alegria e adoração.",
-        "d": "Ninguém pede mais sinais."
+        "a": "O povo não foge; se prostra.",
+        "b": "Ninguém pede mais sinais.",
+        "c": "Há gestos claros de alegria e adoração."
       },
       "hint": "Veja os dois verbos que descrevem o povo.",
       "learningObjective": "Escolher a leitura que o texto sustenta (9:23–24).",
@@ -559,24 +559,24 @@
       "options": [
         {
           "id": "a",
-          "text": "joelho"
+          "text": "rosto"
         },
         {
           "id": "b",
-          "text": "corpo"
+          "text": "joelho"
         },
         {
           "id": "c",
-          "text": "rosto"
+          "text": "corpo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se prostrou com o rosto em terra",
       "feedbackCorrect": "O povo adora com o rosto em terra.",
       "feedbackWrong": {
-        "a": "O texto não fala de joelho.",
-        "b": "O verso nomeia uma parte do corpo."
+        "b": "O texto não fala de joelho.",
+        "c": "O verso nomeia uma parte do corpo."
       },
       "hint": "Veja o que toca a terra na adoração do povo.",
       "learningObjective": "Lembrar a palavra exata do versículo (9:24).",
@@ -607,24 +607,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fogo que vem do profeta"
+          "text": "Oferta recusada pelo Senhor"
         },
         {
           "id": "b",
-          "text": "Fogo do Senhor aceita a oferta"
+          "text": "Fogo que vem do profeta"
         },
         {
           "id": "c",
-          "text": "Oferta recusada pelo Senhor"
+          "text": "Fogo do Senhor aceita a oferta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o fogo saiu da presença do SENHOR",
       "feedbackCorrect": "Com Elias, o fogo do Senhor também consome a oferta.",
       "feedbackWrong": {
-        "a": "O fogo vem do Senhor, não do profeta.",
-        "c": "O fogo mostra que a oferta foi aceita."
+        "a": "O fogo mostra que a oferta foi aceita.",
+        "b": "O fogo vem do Senhor, não do profeta."
       },
       "hint": "Veja o que o fogo consome no monte Carmelo.",
       "learningObjective": "Ligar o versículo ao seu contexto (9:24).",
@@ -683,7 +683,7 @@
       "options": [
         {
           "id": "a",
-          "text": "consumiu"
+          "text": "saiu"
         },
         {
           "id": "b",
@@ -691,7 +691,7 @@
         },
         {
           "id": "c",
-          "text": "saiu"
+          "text": "consumiu"
         }
       ],
       "correctOptionId": "b",
@@ -699,8 +699,8 @@
       "evidenceSpan": "todo o povo se alegrou",
       "feedbackCorrect": "A adoração vem com alegria.",
       "feedbackWrong": {
-        "a": "O fogo é que consumiu.",
-        "c": "O fogo é que saiu."
+        "a": "O fogo é que saiu.",
+        "c": "O fogo é que consumiu."
       },
       "hint": "Veja o primeiro verbo ligado ao povo.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (9:24).",
@@ -723,29 +723,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo acende o fogo para mostrar sua fé"
-        },
-        {
-          "id": "b",
           "text": "Deus aceita o culto, e o povo responde com adoração"
         },
         {
+          "id": "b",
+          "text": "O povo acende o fogo para mostrar sua fé"
+        },
+        {
           "id": "c",
-          "text": "O fogo mostra que Deus rejeitou a oferta"
+          "text": "A adoração depende de fazer barulho no altar"
         },
         {
           "id": "d",
-          "text": "A adoração depende de fazer barulho no altar"
+          "text": "O fogo mostra que Deus rejeitou a oferta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ao verem isso, todo o povo se alegrou e se prostrou",
       "feedbackCorrect": "O fogo do Senhor é sinal de aceitação.",
       "feedbackWrong": {
-        "a": "O fogo sai da presença do Senhor.",
-        "c": "O fogo consome a oferta, sinal de aceitação.",
-        "d": "O povo se prostra com o rosto em terra."
+        "b": "O fogo sai da presença do Senhor.",
+        "c": "O povo se prostra com o rosto em terra.",
+        "d": "O fogo consome a oferta, sinal de aceitação."
       },
       "hint": "Veja quem acende o fogo e o que o povo faz.",
       "learningObjective": "Escolher a leitura que o texto sustenta (9:24).",
@@ -817,11 +817,11 @@
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "levita"
         },
         {
           "id": "c",
-          "text": "levita"
+          "text": "rei"
         }
       ],
       "correctOptionId": "a",
@@ -829,8 +829,8 @@
       "evidenceSpan": "que era pelo povo",
       "feedbackCorrect": "Arão oferece em favor de todos.",
       "feedbackWrong": {
-        "b": "Não há rei nesta cena.",
-        "c": "O texto não fala de levitas aqui."
+        "b": "O texto não fala de levitas aqui.",
+        "c": "Não há rei nesta cena."
       },
       "hint": "Veja em favor de quem Arão oferece.",
       "learningObjective": "Lembrar a palavra exata do versículo (9:18).",
@@ -861,7 +861,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fogo e glória no templo"
+          "text": "Glória que some do povo"
         },
         {
           "id": "b",
@@ -869,16 +869,16 @@
         },
         {
           "id": "c",
-          "text": "Glória que some do povo"
+          "text": "Fogo e glória no templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "consumiu o holocausto",
       "feedbackCorrect": "Na dedicação do templo, o fogo também desce e a glória enche a casa.",
       "feedbackWrong": {
-        "b": "O fogo consome as ofertas, não o templo.",
-        "c": "A glória enche a casa."
+        "a": "A glória enche a casa.",
+        "b": "O fogo consome as ofertas, não o templo."
       },
       "hint": "Compare o fogo do tabernáculo com o do templo de Salomão.",
       "learningObjective": "Ligar o versículo ao seu contexto (9:24).",

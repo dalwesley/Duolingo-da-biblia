@@ -204,24 +204,24 @@
       "options": [
         {
           "id": "a",
-          "text": "passageiro"
+          "text": "hipócritas"
         },
         {
           "id": "b",
-          "text": "momentânea"
+          "text": "passageiro"
         },
         {
           "id": "c",
-          "text": "hipócritas"
+          "text": "momentânea"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "É passageiro.",
       "feedbackWrong": {
-        "b": "Momentânea descreve a alegria dos hipócritas.",
-        "c": "Hipócritas são o segundo grupo."
+        "a": "Hipócritas são o segundo grupo.",
+        "c": "Momentânea descreve a alegria dos hipócritas."
       },
       "hint": "Veja o predicado.",
       "learningObjective": "Identificar o adjetivo.",
@@ -244,11 +244,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Fel de áspides"
+          "text": "Mel puro"
         },
         {
           "id": "b",
-          "text": "Mel puro"
+          "text": "Pão doce"
         },
         {
           "id": "c",
@@ -256,19 +256,19 @@
         },
         {
           "id": "d",
-          "text": "Pão doce"
+          "text": "O fel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "será fel de áspides no seu interior",
       "feedbackCorrect": "Vira fel de áspides.",
       "feedbackWrong": {
-        "b": "Não há mel.",
-        "c": "Não há ouro.",
-        "d": "Não há pão doce."
+        "a": "Não há mel.",
+        "b": "Não há pão doce.",
+        "c": "Não há ouro."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare no que a comida vira por dentro.",
       "learningObjective": "Observar a transformação.",
       "evidence": [
         "Jó 20:14"
@@ -353,7 +353,7 @@
         "b": "Não diz eterna.",
         "c": "Não diz doce."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare na duração da alegria fingida.",
       "learningObjective": "Lembrar o adjetivo.",
       "evidence": [
         "Jó 20:5"
@@ -382,24 +382,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça usada como arma"
-        },
-        {
-          "id": "b",
           "text": "Consolo sem acusação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vitória de Jó"
+        },
+        {
+          "id": "c",
+          "text": "Justiça usada como arma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "O júbilo passageiro vira acusação.",
       "feedbackWrong": {
-        "b": "Não há consolo puro.",
-        "c": "Não há vitória de Jó."
+        "a": "Não há consolo puro.",
+        "b": "Não há vitória de Jó."
       },
       "hint": "Pense no tom de Zofar.",
       "learningObjective": "Ligar o versículo ao ataque.",
@@ -461,11 +461,11 @@
         },
         {
           "id": "b",
-          "text": "excremento"
+          "text": "sempre"
         },
         {
           "id": "c",
-          "text": "sempre"
+          "text": "excremento"
         }
       ],
       "correctOptionId": "a",
@@ -473,10 +473,10 @@
       "evidenceSpan": "Contudo, como seu próprio excremento",
       "feedbackCorrect": "Contudo introduz o contraste.",
       "feedbackWrong": {
-        "b": "Excremento é a imagem da queda.",
-        "c": "Sempre mede a duração da queda."
+        "b": "Sempre mede a duração da queda.",
+        "c": "Excremento é a imagem da queda."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Observe a virada depois da altura nas nuvens.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Jó 20:7"
@@ -497,11 +497,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Aplica o fim dos ímpios como acusação cega"
+          "text": "Absolve Jó claramente"
         },
         {
           "id": "b",
-          "text": "Absolve Jó claramente"
+          "text": "Fim dos ímpios vira acusação"
         },
         {
           "id": "c",
@@ -512,12 +512,12 @@
           "text": "Consola sem falar de ímpios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "A justiça real vira violência na aplicação.",
       "feedbackWrong": {
-        "b": "O tom é de ataque.",
+        "a": "O tom é de ataque.",
         "c": "A justiça é afirmada.",
         "d": "O discurso é sobre ímpios."
       },
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pelo júbilo."
       },
-      "hint": "Pense: júbilo → queda → fel.",
+      "hint": "Siga o brilho passageiro e o gosto que ele deixa na boca.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 20:4–14"
@@ -587,23 +587,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fel"
+          "text": "mel"
         },
         {
           "id": "b",
-          "text": "mel"
+          "text": "fel"
         },
         {
           "id": "c",
           "text": "leite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será fel de áspides",
       "feedbackCorrect": "A palavra é fel.",
       "feedbackWrong": {
-        "b": "Não há mel.",
+        "a": "Não há mel.",
         "c": "Não há leite."
       },
       "hint": "Veja o predicado.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ímpios em lugar escorregadio"
+          "text": "Templo sem luz"
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Ímpios em lugar escorregadio"
         },
         {
           "id": "c",
-          "text": "Templo sem luz"
+          "text": "Lista de reis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "Nos dois textos, o fim dos ímpios é súbito.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "c": "Não há lista de reis."
       },
       "hint": "Compare o fim dos ímpios.",
       "learningObjective": "Relacionar Zofar ao Salmo.",
@@ -711,26 +711,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fel de áspides"
+          "text": "suas entranhas"
         },
         {
           "id": "b",
-          "text": "suas entranhas"
+          "text": "fel de áspides"
         },
         {
           "id": "c",
           "text": "sua comida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será fel de áspides no seu interior",
       "feedbackCorrect": "Fel de áspides sustenta o amargo.",
       "feedbackWrong": {
-        "b": "Entranhas é onde acontece.",
+        "a": "Entranhas é onde acontece.",
         "c": "Comida é o que se transforma."
       },
-      "hint": "Veja o fim.",
+      "hint": "Repare no amargor em que o alimento se converte.",
       "learningObjective": "Sustentar a leitura do fel.",
       "evidence": [
         "Jó 20:14"
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A justiça de Deus é real — mas aplicá-la cegamente a Jó é violência"
+          "text": "Não há transformação da comida"
         },
         {
           "id": "b",
@@ -763,17 +763,17 @@
         },
         {
           "id": "d",
-          "text": "Não há transformação da comida"
+          "text": "Justiça real, mas cega em Jó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "Justiça real e aplicação cega.",
       "feedbackWrong": {
+        "a": "20:14 fala de fel.",
         "b": "O tom é de ataque.",
-        "c": "20:5 diz passageiro.",
-        "d": "20:14 fala de fel."
+        "c": "20:5 diz passageiro."
       },
       "hint": "Una o discurso e o alvo.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece por Zofar."
       },
-      "hint": "Siga: Zofar → Salmo → Jesus.",
+      "hint": "Siga o aviso sobre os maus e o eco que outras vozes dão.",
       "learningObjective": "Ver o fio do fim dos ímpios.",
       "evidence": [
         "Jó 20:5",
@@ -843,7 +843,7 @@
       "options": [
         {
           "id": "a",
-          "text": "júbilo"
+          "text": "sonho"
         },
         {
           "id": "b",
@@ -851,18 +851,18 @@
         },
         {
           "id": "c",
-          "text": "sonho"
+          "text": "júbilo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "O termo é júbilo.",
       "feedbackWrong": {
-        "b": "Fel está em 20:14.",
-        "c": "Sonho está em 20:8."
+        "a": "Sonho está em 20:8.",
+        "b": "Fel está em 20:14."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Repare no que dos maus passa depressa.",
       "learningObjective": "Lembrar o termo teológico.",
       "evidence": [
         "Jó 20:5"
@@ -894,11 +894,11 @@
         },
         {
           "id": "b",
-          "text": "Lista de leis"
+          "text": "Templo sem altar"
         },
         {
           "id": "c",
-          "text": "Templo sem altar"
+          "text": "Lista de leis"
         }
       ],
       "correctOptionId": "a",
@@ -906,8 +906,8 @@
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "Nos dois textos, a prosperidade ímpia não dura.",
       "feedbackWrong": {
-        "b": "Não há lista de leis.",
-        "c": "Não se fala de templo."
+        "b": "Não se fala de templo.",
+        "c": "Não há lista de leis."
       },
       "hint": "Compare prosperidade e fim.",
       "learningObjective": "Ligar Zofar a Tiago.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 8:9: sendo rico, se fez pobre por amor de vocês."
       },
-      "hint": "Veja o que Cristo fez, sendo rico.",
+      "hint": "A graça faz os outros ficarem ricos.",
       "learningObjective": "Observar a pobreza voluntária de Cristo.",
       "evidence": [
         "2 Coríntios 8:9"
@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "generosidade"
+          "text": "provação"
         },
         {
           "id": "b",
@@ -213,18 +213,18 @@
         },
         {
           "id": "c",
-          "text": "provação"
+          "text": "generosidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "gerou uma grande riqueza em generosidade",
       "feedbackCorrect": "A alegria gerou grande riqueza em generosidade.",
       "feedbackWrong": {
-        "b": "Pobreza é o cenário; o fruto é a generosidade.",
-        "c": "Provação é o cenário, não o fruto gerado."
+        "a": "Provação é o cenário, não o fruto gerado.",
+        "b": "Pobreza é o cenário; o fruto é a generosidade."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Repare na riqueza que a alegria produziu na pobreza.",
       "learningObjective": "Identificar o fruto da alegria macedônia.",
       "evidence": [
         "2 Coríntios 8:2"
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Isenção total da coleta"
+          "text": "Participar da assistência aos santos"
         },
         {
           "id": "b",
-          "text": "A graça de participar da assistência aos santos"
+          "text": "Que Tito ficasse só com eles"
         },
         {
           "id": "c",
-          "text": "Que Tito ficasse só com eles"
+          "text": "Isenção total da coleta"
         },
         {
           "id": "d",
           "text": "Autoridade sobre as outras igrejas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a graça de participar da assistência aos santos",
       "feedbackCorrect": "Eles pediram a graça de participar da assistência aos santos.",
       "feedbackWrong": {
-        "a": "Eles pediram para participar, não para ficar de fora.",
-        "c": "O versículo fala da assistência aos santos.",
+        "b": "O versículo fala da assistência aos santos.",
+        "c": "Eles pediram para participar, não para ficar de fora.",
         "d": "O pedido é assistência aos santos, não domínio."
       },
-      "hint": "Veja o objeto de \"pedindo-nos\".",
+      "hint": "Note o privilégio da assistência que a Macedônia suplicou.",
       "learningObjective": "Observar o pedido da Macedônia.",
       "evidence": [
         "2 Coríntios 8:4"
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pelo que esperavam; a entrega ao Senhor vem depois."
       },
-      "hint": "O versículo abre com \"não somente\".",
+      "hint": "Note a entrega que vai além do que se esperava.",
       "learningObjective": "Seguir a ordem da entrega macedônia.",
       "evidence": [
         "2 Coríntios 8:5"
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "tardios"
+          "text": "forçados"
         },
         {
           "id": "c",
-          "text": "forçados"
+          "text": "tardios"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "deram-se voluntariamente",
       "feedbackCorrect": "Deram-se voluntariamente, além da capacidade.",
       "feedbackWrong": {
-        "b": "O texto diz voluntariamente, não tardios.",
-        "c": "O texto diz voluntariamente, não forçados."
+        "b": "O texto diz voluntariamente, não forçados.",
+        "c": "O texto diz voluntariamente, não tardios."
       },
       "hint": "É o advérbio que fecha o versículo.",
       "learningObjective": "Lembrar o modo voluntário do dar.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "por amor"
+          "text": "para que"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "para que"
+          "text": "por amor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que, pela sua pobreza, vocês se tornassem ricos",
       "feedbackCorrect": "\"Para que\" introduz o fim: enriquecer pela pobreza dele.",
       "feedbackWrong": {
-        "a": "\"Por amor\" diz o motivo; o propósito é \"para que\".",
-        "b": "\"Sendo rico\" descreve o estado anterior, não o propósito."
+        "b": "\"Sendo rico\" descreve o estado anterior, não o propósito.",
+        "c": "\"Por amor\" diz o motivo; o propósito é \"para que\"."
       },
       "hint": "Procure o marcador antes de \"pela sua pobreza\".",
       "learningObjective": "Reconhecer o marcador de propósito em 8:9.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A prova acabou com a alegria deles"
-        },
-        {
-          "id": "b",
-          "text": "A alegria na pobreza gerou riqueza em generosidade"
-        },
-        {
-          "id": "c",
           "text": "A pobreza impediu qualquer generosidade"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A prova acabou com a alegria deles"
+        },
+        {
+          "id": "c",
           "text": "Só a riqueza material produziu a alegria"
+        },
+        {
+          "id": "d",
+          "text": "A alegria na pobreza gerou riqueza em generosidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "apesar da profunda pobreza, gerou uma grande riqueza em generosidade",
       "feedbackCorrect": "Apesar da pobreza, a alegria gerou generosidade.",
       "feedbackWrong": {
-        "a": "A alegria transbordou em meio à provação.",
-        "c": "O texto diz que gerou riqueza em generosidade.",
-        "d": "A alegria aparece em meio à prova e à pobreza."
+        "a": "O texto diz que gerou riqueza em generosidade.",
+        "b": "A alegria transbordou em meio à provação.",
+        "c": "A alegria aparece em meio à prova e à pobreza."
       },
       "hint": "Compare \"apesar\" com o que foi gerado.",
       "learningObjective": "Relacionar pobreza e generosidade no texto.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tito"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "santos"
+          "text": "Templo"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Tito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se entregaram primeiro ao Senhor",
       "feedbackCorrect": "Entregaram-se primeiro ao Senhor e depois a Paulo.",
       "feedbackWrong": {
-        "a": "Tito aparece em 8:6; aqui o primeiro é o Senhor.",
-        "b": "O texto diz primeiro ao Senhor."
+        "b": "Não é \"Templo\". O versículo diz \"Senhor\": se entregaram primeiro ao Senhor.",
+        "c": "Tito aparece em 8:6; aqui o primeiro é o Senhor."
       },
       "hint": "Veja a palavra depois de \"primeiro ao\".",
       "learningObjective": "Lembrar a prioridade da entrega ao Senhor.",
@@ -733,7 +733,7 @@
         "a": "\"Conhecem a graça\" introduz; o fim é tornarem-se ricos.",
         "b": "\"Senhor Jesus\" nomeia quem age; o fim é o enriquecimento."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Repare no propósito da pobreza de Cristo para os crentes.",
       "learningObjective": "Sustentar o fruto da pobreza de Cristo.",
       "evidence": [
         "2 Coríntios 8:9"
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só mandamento gera sinceridade de amor"
+          "text": "A oferta é só um imposto apostólico"
         },
         {
           "id": "b",
-          "text": "A oferta prova o amor, imitando a graça de Cristo"
-        },
-        {
-          "id": "c",
           "text": "A pobreza de Cristo não tem relação com o dar"
         },
         {
+          "id": "c",
+          "text": "A oferta prova o amor, imitando a graça de Cristo"
+        },
+        {
           "id": "d",
-          "text": "A oferta é só um imposto apostólico"
+          "text": "Só mandamento gera sinceridade de amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para provar, pela diligência dos outros, a sinceridade do amor de vocês",
       "feedbackCorrect": "Não é mandamento: prova o amor à luz da graça de Cristo.",
       "feedbackWrong": {
-        "a": "Paulo evita o tom de mandamento.",
-        "c": "8:9 é o modelo da generosidade.",
-        "d": "8:8 nega que seja mandamento."
+        "a": "8:8 nega que seja mandamento.",
+        "b": "8:9 é o modelo da generosidade.",
+        "d": "Paulo evita o tom de mandamento."
       },
       "hint": "Una o \"não mandamento\" com o modelo de Cristo.",
       "learningObjective": "Escolher a leitura sustentável da coleta.",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fraco"
+          "text": "rico"
         },
         {
           "id": "b",
@@ -854,16 +854,16 @@
         },
         {
           "id": "c",
-          "text": "rico"
+          "text": "fraco"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sendo rico, se fez pobre",
       "feedbackCorrect": "Ele era rico e se fez pobre por amor.",
       "feedbackWrong": {
-        "a": "O contraste do versículo é rico e pobre.",
-        "b": "O texto fala de rico que se fez pobre."
+        "b": "O texto fala de rico que se fez pobre.",
+        "c": "O contraste do versículo é rico e pobre."
       },
       "hint": "É o adjetivo antes de \"se fez pobre\".",
       "learningObjective": "Lembrar o contraste rico–pobre em Cristo.",

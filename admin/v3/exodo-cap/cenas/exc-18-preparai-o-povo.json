@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sinai"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "Sinai"
         },
         {
           "id": "c",
           "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "descerá sobre o monte Sinai",
       "feedbackCorrect": "O Senhor desceria sobre o monte Sinai.",
       "feedbackWrong": {
-        "b": "O povo vê; o monte nomeado é Sinai.",
+        "a": "O povo vê; o monte nomeado é Sinai.",
         "c": "Senhor é quem desce; o monte é Sinai."
       },
       "hint": "Leia o nome do monte.",
@@ -240,25 +240,25 @@
         },
         {
           "id": "b",
-          "text": "Receberia ouro"
+          "text": "Certamente morreria"
         },
         {
           "id": "c",
-          "text": "Virou sacerdote"
+          "text": "Receberia ouro"
         },
         {
           "id": "d",
-          "text": "Certamente morreria"
+          "text": "Virou sacerdote"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo aquele que tocar o monte certamente morrerá",
       "feedbackCorrect": "Tocar o monte traz morte certa.",
       "feedbackWrong": {
         "a": "A pena é morrer.",
-        "b": "Não há recompensa; há morte.",
-        "c": "O texto não fala de sacerdócio aqui."
+        "c": "Não há recompensa; há morte.",
+        "d": "O texto não fala de sacerdócio aqui."
       },
       "hint": "Leia a consequência de tocar.",
       "learningObjective": "Observar o limite sagrado.",
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fogo"
+          "text": "areia"
         },
         {
           "id": "b",
-          "text": "areia"
+          "text": "fogo"
         },
         {
           "id": "c",
           "text": "água"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "descido sobre ele em fogo",
       "feedbackCorrect": "O Senhor descera sobre o monte em fogo.",
       "feedbackWrong": {
-        "b": "O texto diz fogo.",
+        "a": "O texto diz fogo.",
         "c": "O sinal é fogo, não água."
       },
       "hint": "Veja em que Ele descera.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto a ídolos"
+          "text": "Fuga imediata do monte"
         },
         {
           "id": "b",
@@ -382,7 +382,7 @@
         },
         {
           "id": "c",
-          "text": "Fuga imediata do monte"
+          "text": "Culto a ídolos"
         }
       ],
       "correctOptionId": "b",
@@ -390,8 +390,8 @@
       "evidenceSpan": "purifique-os hoje e amanhã",
       "feedbackCorrect": "Purificar e lavar é o preparo para o encontro.",
       "feedbackWrong": {
-        "a": "Não há culto a ídolos aqui.",
-        "c": "O texto prepara, não manda fugir."
+        "a": "O texto prepara, não manda fugir.",
+        "c": "Não há culto a ídolos aqui."
       },
       "hint": "Compare a ordem com o momento.",
       "learningObjective": "Ligar preparo e encontro.",
@@ -449,23 +449,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vista"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "vista"
         },
         {
           "id": "c",
           "text": "monte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "prontos para o terceiro dia, pois no terceiro dia",
       "feedbackCorrect": "\"Pois\" liga o preparo à descida do Senhor.",
       "feedbackWrong": {
-        "a": "\"vista\" marca a visibilidade; a causa é pois.",
+        "b": "\"vista\" marca a visibilidade; a causa é pois.",
         "c": "\"monte\" é o lugar; o marcador de causa é pois."
       },
       "hint": "Procure a palavra que explica o preparo.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O limite era só decoração"
-        },
-        {
-          "id": "b",
-          "text": "Só animais podem tocar o monte"
-        },
-        {
-          "id": "c",
           "text": "O limite convida a subir sem medo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Tocar o monte traz morte; o limite protege"
+        },
+        {
+          "id": "c",
+          "text": "Só animais podem tocar o monte"
+        },
+        {
+          "id": "d",
+          "text": "O limite era só decoração"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo aquele que tocar o monte certamente morrerá",
       "feedbackCorrect": "O limite existe porque tocar o monte mata.",
       "feedbackWrong": {
-        "a": "A pena mostra seriedade.",
-        "b": "Animal ou homem: não viverá.",
-        "c": "O texto proíbe subir e tocar."
+        "a": "O texto proíbe subir e tocar.",
+        "c": "Animal ou homem: não viverá.",
+        "d": "A pena mostra seriedade."
       },
       "hint": "Una limite e consequência.",
       "learningObjective": "Relacionar limite e temor.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece pela purificação; o fogo fecha."
       },
-      "hint": "Siga preparo, limite e descida.",
+      "hint": "Siga o que se exige antes e o que irrompe no dia.",
       "learningObjective": "Compreender o movimento da cena.",
       "evidence": [
         "Êxodo 19:10",
@@ -629,7 +629,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Maná no deserto"
+          "text": "Trombeta e temor"
         },
         {
           "id": "b",
@@ -637,16 +637,16 @@
         },
         {
           "id": "c",
-          "text": "Trombeta e temor"
+          "text": "Maná no deserto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "forte som de trombeta",
       "feedbackCorrect": "Hebreus retoma o Sinai: fogo, trombeta e temor.",
       "feedbackWrong": {
-        "a": "O elo é a teofania, não o maná.",
-        "b": "A páscoa não é o tema aqui."
+        "b": "A páscoa não é o tema aqui.",
+        "c": "O elo é a teofania, não o maná."
       },
       "hint": "Compare trombeta e voz no monte.",
       "learningObjective": "Relacionar Sinai e Hebreus.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo podia tratar o monte como praça"
-        },
-        {
-          "id": "b",
           "text": "Só Moisés precisava se preparar"
         },
         {
+          "id": "b",
+          "text": "O povo podia tratar o monte como praça"
+        },
+        {
           "id": "c",
-          "text": "O fogo nega a presença do Senhor"
+          "text": "A santidade de Deus exige preparo e temor"
         },
         {
           "id": "d",
-          "text": "A santidade de Deus exige preparo e temor"
+          "text": "O fogo nega a presença do Senhor"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor tinha descido sobre ele em fogo",
       "feedbackCorrect": "Fogo e limites mostram santidade que pede preparo.",
       "feedbackWrong": {
-        "a": "Há limites e pena de morte.",
-        "b": "O povo inteiro é purificado.",
-        "c": "O fogo marca a descida do Senhor."
+        "a": "O povo inteiro é purificado.",
+        "b": "Há limites e pena de morte.",
+        "d": "O fogo marca a descida do Senhor."
       },
       "hint": "Una fogo, limite e preparo.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Sinai; depois Salmo e Hebreus."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Observe o assombro antigo e as vozes que o ecoam.",
       "learningObjective": "Ver o Sinai ecoar na Escritura.",
       "evidence": [
         "Êxodo 19:16",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "espalhe-os"
+          "text": "esqueça-os"
         },
         {
           "id": "b",
-          "text": "purifique-os"
+          "text": "espalhe-os"
         },
         {
           "id": "c",
-          "text": "esqueça-os"
+          "text": "purifique-os"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "purifique-os hoje e amanhã",
       "feedbackCorrect": "A ordem-chave é purifique-os.",
       "feedbackWrong": {
-        "a": "O verbo é purificar.",
-        "c": "Não é esquecer; é purificar."
+        "a": "Não é esquecer; é purificar.",
+        "b": "O verbo é purificar."
       },
       "hint": "Veja o primeiro imperativo ao povo.",
       "learningObjective": "Lembrar o termo do preparo.",
@@ -889,20 +889,20 @@
         },
         {
           "id": "b",
-          "text": "Alegria no Egito"
+          "text": "Temor no Sinai"
         },
         {
           "id": "c",
-          "text": "Temor no Sinai"
+          "text": "Alegria no Egito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo o monte tremia grandemente",
       "feedbackCorrect": "Hebreus lembra o temor diante do Sinai.",
       "feedbackWrong": {
         "a": "O maná não é o tema deste elo.",
-        "b": "O elo é temor, não alegria no Egito."
+        "c": "O elo é temor, não alegria no Egito."
       },
       "hint": "Compare tremor e temor.",
       "learningObjective": "Ligar Sinai a Hebreus.",

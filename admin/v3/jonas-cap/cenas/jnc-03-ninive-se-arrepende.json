@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "quarenta dias"
+          "text": "um dia"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "um dia"
+          "text": "quarenta dias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ainda quarenta dias, e Nínive será subvertida",
       "feedbackCorrect": "A mensagem é clara: ainda quarenta dias, e Nínive será subvertida.",
       "feedbackWrong": {
-        "b": "Três dias é o tamanho da cidade em 3:3, não o prazo do juízo.",
-        "c": "Um dia é o caminho que Jonas percorreu; o prazo é quarenta dias."
+        "a": "Um dia é o caminho que Jonas percorreu; o prazo é quarenta dias.",
+        "b": "Três dias é o tamanho da cidade em 3:3, não o prazo do juízo."
       },
       "hint": "Leia a frase que Jonas pregava.",
       "learningObjective": "Identificar o prazo anunciado a Nínive.",
@@ -245,19 +245,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Levantou-se, tirou as vestes reais e sentou-se sobre cinzas"
+          "text": "Tirou as vestes e sentou sobre cinzas"
         },
         {
           "id": "b",
-          "text": "Mandou prender Jonas imediatamente"
+          "text": "Fugiu da cidade para Társis"
         },
         {
           "id": "c",
-          "text": "Ignorou o povo e continuou no trono"
+          "text": "Mandou prender Jonas imediatamente"
         },
         {
           "id": "d",
-          "text": "Fugiu da cidade para Társis"
+          "text": "Ignorou o povo e continuou no trono"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "retirou as vestes reais, cobriu-se com pano de saco e sentou-se sobre cinzas",
       "feedbackCorrect": "O rei desce do trono e entra no luto do arrependimento.",
       "feedbackWrong": {
-        "b": "O texto não fala de prisão; fala do luto do rei.",
-        "c": "Ele se levanta do trono e se cobre de saco.",
-        "d": "Quem fugiu antes foi Jonas; o rei permanece e se humilha."
+        "b": "Quem fugiu antes foi Jonas; o rei permanece e se humilha.",
+        "c": "O texto não fala de prisão; fala do luto do rei.",
+        "d": "Ele se levanta do trono e se cobre de saco."
       },
       "hint": "Siga os gestos do rei depois de se levantar do trono.",
       "learningObjective": "Observar a humilhação do rei de Nínive.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "duvidaram"
-        },
-        {
-          "id": "b",
           "text": "creram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "riram"
+        },
+        {
+          "id": "c",
+          "text": "duvidaram"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Os habitantes de Nínive creram em Deus",
       "feedbackCorrect": "A primeira resposta da cidade é crer em Deus.",
       "feedbackWrong": {
-        "a": "O texto não fala de dúvida: eles creram.",
-        "c": "Não riem: creem, jejuam e vestem-se de saco."
+        "b": "Não riem: creem, jejuam e vestem-se de saco.",
+        "c": "O texto não fala de dúvida: eles creram."
       },
       "hint": "É o primeiro verbo da reação do povo.",
       "learningObjective": "Lembrar a fé inicial de Nínive.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus ignora a conversão"
+          "text": "O mal veio mesmo assim"
         },
         {
           "id": "b",
@@ -391,7 +391,7 @@
         },
         {
           "id": "c",
-          "text": "O mal veio mesmo assim"
+          "text": "Deus ignora a conversão"
         }
       ],
       "correctOptionId": "b",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Deus se arrependeu do mal que havia dito que lhes faria, e não o fez",
       "feedbackCorrect": "Deus vê a conversão e não executa o mal anunciado.",
       "feedbackWrong": {
-        "a": "Ele vê as obras e responde.",
-        "c": "O texto diz que não o fez."
+        "a": "O texto diz que não o fez.",
+        "c": "Ele vê as obras e responde."
       },
       "hint": "Veja o que Deus faz depois de ver as obras.",
       "learningObjective": "Ligar Jonas 3:10 à resposta de Deus à conversão.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "obras"
+          "text": "mal"
         },
         {
           "id": "b",
@@ -466,7 +466,7 @@
         },
         {
           "id": "c",
-          "text": "mal"
+          "text": "obras"
         }
       ],
       "correctOptionId": "b",
@@ -474,8 +474,8 @@
       "evidenceSpan": "como se converteram de seu mau caminho",
       "feedbackCorrect": "\"Como\" explica o que Deus viu: a conversão do mau caminho.",
       "feedbackWrong": {
-        "a": "\"Obras\" é o que ele viu; a ligação com a conversão vem em seguida.",
-        "c": "\"Mal\" é o que Deus deixa de fazer; não é a ligação."
+        "a": "\"Mal\" é o que Deus deixa de fazer; não é a ligação.",
+        "c": "\"Obras\" é o que ele viu; a ligação com a conversão vem em seguida."
       },
       "hint": "Procure a palavra entre \"obras deles\" e \"se converteram\".",
       "learningObjective": "Reconhecer o marcador que liga visão e conversão.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Expressa a esperança de que Deus afaste o furor"
-        },
-        {
-          "id": "b",
           "text": "Afirma que a destruição é certa e sem saída"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Manda o povo confiar só no jejum sem clamar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Nega qualquer possibilidade de Deus se arrepender"
+        },
+        {
+          "id": "d",
+          "text": "Expressa a esperança de que Deus afaste o furor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "se se arrependerá e afastará seu grande furor",
       "feedbackCorrect": "\"Quem sabe\" abre a esperança: Deus pode se arrepender e poupar.",
       "feedbackWrong": {
-        "b": "O versículo deixa aberta a possibilidade de não serem destruídos.",
-        "c": "3:8 manda clamar fortemente a Deus.",
-        "d": "O rei espera justamente que Deus se arrependa."
+        "a": "O versículo deixa aberta a possibilidade de não serem destruídos.",
+        "b": "3:8 manda clamar fortemente a Deus.",
+        "c": "O rei espera justamente que Deus se arrependa."
       },
       "hint": "Leia a pergunta que o decreto deixa no ar.",
       "learningObjective": "Relacionar o jejum à esperança da misericórdia.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "bom"
-        },
-        {
-          "id": "b",
           "text": "mau"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "longo"
+        },
+        {
+          "id": "c",
+          "text": "bom"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cada um se converterá de seu mau caminho",
       "feedbackCorrect": "A conversão é do mau caminho e da violência nas mãos.",
       "feedbackWrong": {
-        "a": "Não é do bom caminho: é do mau caminho.",
-        "c": "O texto fala de mau caminho, não de caminho longo."
+        "b": "O texto fala de mau caminho, não de caminho longo.",
+        "c": "Não é do bom caminho: é do mau caminho."
       },
       "hint": "Veja o adjetivo antes de \"caminho\".",
       "learningObjective": "Compreender o objeto da conversão pedida.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando o povo se arrepende, Deus se arrepende do mal anunciado"
+          "text": "O arrependimento do povo muda o mal anunciado"
         },
         {
           "id": "b",
@@ -760,11 +760,11 @@
         },
         {
           "id": "c",
-          "text": "Só houve rito externo, sem mudança de caminho"
+          "text": "O rei permaneceu indiferente ao anúncio"
         },
         {
           "id": "d",
-          "text": "O rei permaneceu indiferente ao anúncio"
+          "text": "Só houve rito externo, sem mudança de caminho"
         }
       ],
       "correctOptionId": "a",
@@ -773,8 +773,8 @@
       "feedbackCorrect": "A conversão vista por Deus encontra misericórdia: o mal não veio.",
       "feedbackWrong": {
         "b": "3:10 diz que Deus não fez o mal anunciado.",
-        "c": "3:8–10 falam de converter-se do mau caminho.",
-        "d": "O rei se humilha e decreta o jejum."
+        "c": "O rei se humilha e decreta o jejum.",
+        "d": "3:8–10 falam de converter-se do mau caminho."
       },
       "hint": "Compare a conversão do povo com a última ação de Deus.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre Nínive.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Siga a Bíblia: Jonas, Jeremias e Lucas."
       },
-      "hint": "Siga a ordem: Jonas, o profeta e o Evangelho.",
+      "hint": "A cidade que muda de rota vira exemplo para outros.",
       "learningObjective": "Ver o arrependimento de Nínive como fio bíblico.",
       "evidence": [
         "Jonas 3:10",
@@ -863,7 +863,7 @@
         "a": "Não é fingimento: Deus viu conversão real.",
         "c": "Não ocultaram: se converteram do mau caminho."
       },
-      "hint": "É o verbo ligado a \"mau caminho\" no versículo.",
+      "hint": "As obras vistas fizeram o mal anunciado recuar.",
       "learningObjective": "Lembrar o termo que carrega a conversão de Nínive.",
       "evidence": [
         "Jonas 3:10"
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nínive se arrependeu"
+          "text": "Só Israel se arrepende"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Só Israel se arrepende"
+          "text": "Nínive se arrependeu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os habitantes de Nínive creram em Deus",
       "feedbackCorrect": "Jesus lembra Nínive como povo que se arrependeu com a pregação.",
       "feedbackWrong": {
-        "b": "Eles creram e se arrependeram; não rejeitaram.",
-        "c": "Lucas usa Nínive como exemplo de arrependimento."
+        "a": "Lucas usa Nínive como exemplo de arrependimento.",
+        "b": "Eles creram e se arrependeram; não rejeitaram."
       },
       "hint": "Veja o que Jesus diz sobre os homens de Nínive.",
       "learningObjective": "Ligar a fé de Nínive ao ensino de Jesus.",

@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "true": "Releia Êxodo 4:1: ele teme que não creiam."
       },
-      "hint": "O que Moisés teme?",
+      "hint": "Note se ele prevê crédito ou recusa ao convocar.",
       "learningObjective": "Observar o medo de Moisés.",
       "evidence": [
         "Êxodo 4:1"
@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "bordão"
+          "text": "Senhor"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "bordão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Um bordão",
       "feedbackCorrect": "Ele respondeu: um bordão.",
       "feedbackWrong": {
-        "b": "A mão segura; o objeto é o bordão.",
-        "c": "O Senhor pergunta; a resposta é bordão."
+        "a": "O Senhor pergunta; a resposta é bordão.",
+        "b": "A mão segura; o objeto é o bordão."
       },
       "hint": "A resposta de Moisés.",
       "learningObjective": "Identificar o bordão.",
@@ -236,15 +236,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Virou fogo"
+          "text": "Sumiu"
         },
         {
           "id": "b",
-          "text": "Virou serpente"
+          "text": "Serpente"
         },
         {
           "id": "c",
-          "text": "Sumiu"
+          "text": "Virou fogo"
         },
         {
           "id": "d",
@@ -256,8 +256,8 @@
       "evidenceSpan": "se transformou em uma serpente",
       "feedbackCorrect": "Lançado ao chão, virou serpente.",
       "feedbackWrong": {
-        "a": "Não virou fogo.",
-        "c": "Não sumiu.",
+        "a": "Não sumiu.",
+        "c": "Não virou fogo.",
         "d": "Não virou pão."
       },
       "hint": "Resultado de lançar ao chão.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem de lançar."
       },
-      "hint": "A fuga vem por último.",
+      "hint": "O bicho no chão é o motivo da fuga.",
       "learningObjective": "Reconhecer a sequência.",
       "evidence": [
         "Êxodo 4:3"
@@ -374,11 +374,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sinais só para Faraó"
+          "text": "Sinais sem propósito"
         },
         {
           "id": "b",
-          "text": "Sinais sem propósito"
+          "text": "Sinais só para Faraó"
         },
         {
           "id": "c",
@@ -390,10 +390,10 @@
       "evidenceSpan": "Para que creiam que o Senhor",
       "feedbackCorrect": "O propósito é para que creiam.",
       "feedbackWrong": {
-        "a": "O alvo é a fé do povo.",
-        "b": "O texto declara o propósito."
+        "a": "O texto declara o propósito.",
+        "b": "O alvo é a fé do povo."
       },
-      "hint": "Leia o \"para que\".",
+      "hint": "Observe o fim que os sinais buscam no povo.",
       "learningObjective": "Ligar sinais e fé.",
       "evidence": [
         "Êxodo 4:5"
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "Releia: para que creiam."
       },
-      "hint": "Qual é o \"para que\"?",
+      "hint": "Note o propósito dos sinais junto ao Deus dos pais.",
       "learningObjective": "Compreender o propósito.",
       "evidence": [
         "Êxodo 4:5"
@@ -493,25 +493,25 @@
         },
         {
           "id": "b",
-          "text": "Só Faraó precisa dos sinais"
+          "text": "Devem ser expulsos do povo"
         },
         {
           "id": "c",
-          "text": "Talvez creiam na evidência do segundo"
+          "text": "Só Faraó precisa dos sinais"
         },
         {
           "id": "d",
-          "text": "Devem ser expulsos do povo"
+          "text": "Talvez creiam no segundo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "talvez acreditarão na evidência do segundo sinal",
       "feedbackCorrect": "Há segundo sinal para quem não crê no primeiro.",
       "feedbackWrong": {
         "a": "Deus acrescenta sinais.",
-        "b": "O alvo é o povo.",
-        "d": "Não fala de expulsão."
+        "b": "Não fala de expulsão.",
+        "c": "O alvo é o povo."
       },
       "hint": "Leia o que segue se não crerem.",
       "learningObjective": "Relacionar os dois sinais.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "A água é o terceiro sinal."
       },
-      "hint": "A água do rio vem por último.",
+      "hint": "A lepra na mão responde à incredulidade do bastão.",
       "learningObjective": "Compreender a ordem.",
       "evidence": [
         "Êxodo 4:3",
@@ -580,24 +580,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fugir"
-        },
-        {
-          "id": "b",
           "text": "creiam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "calar"
+        },
+        {
+          "id": "c",
+          "text": "fugir"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Para que creiam",
       "feedbackCorrect": "Para que creiam que o Senhor apareceu.",
       "feedbackWrong": {
-        "a": "O verbo é creiam.",
-        "c": "Não é calar."
+        "b": "Não é calar.",
+        "c": "O verbo é creiam."
       },
       "hint": "Verbo após \"Para que\".",
       "learningObjective": "Lembrar o verbo do propósito.",
@@ -628,7 +628,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Templo de Jerusalém"
+          "text": "Lei no Sinai"
         },
         {
           "id": "b",
@@ -636,7 +636,7 @@
         },
         {
           "id": "c",
-          "text": "Lei no Sinai"
+          "text": "Templo de Jerusalém"
         }
       ],
       "correctOptionId": "b",
@@ -644,8 +644,8 @@
       "evidenceSpan": "Para que creiam",
       "feedbackCorrect": "Nos dois, sinais apontam para a fé.",
       "feedbackWrong": {
-        "a": "João fala de sinais para crer.",
-        "c": "Não é o tema deste elo."
+        "a": "Não é o tema deste elo.",
+        "c": "João fala de sinais para crer."
       },
       "hint": "Objetivo comum dos sinais?",
       "learningObjective": "Relacionar sinais e fé.",
@@ -708,20 +708,20 @@
         },
         {
           "id": "b",
-          "text": "creiam"
+          "text": "o Senhor"
         },
         {
           "id": "c",
-          "text": "o Senhor"
+          "text": "creiam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor, o Deus de seus pais",
       "feedbackCorrect": "Para que creiam que o Senhor apareceu.",
       "feedbackWrong": {
         "a": "Abraão nomeia o Deus; quem apareceu é o Senhor.",
-        "b": "Creiam é o objetivo; quem apareceu é o Senhor."
+        "c": "Creiam é o objetivo; quem apareceu é o Senhor."
       },
       "hint": "Quem o povo deve crer que apareceu?",
       "learningObjective": "Sustentar o conteúdo da fé.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os sinais são apenas para Faraó"
+          "text": "Sinais respondem ao medo com fé"
         },
         {
           "id": "b",
-          "text": "Só o primeiro sinal importa"
-        },
-        {
-          "id": "c",
           "text": "Moisés inventa os sinais sozinho"
         },
         {
+          "id": "c",
+          "text": "Os sinais são apenas para Faraó"
+        },
+        {
           "id": "d",
-          "text": "Deus responde ao medo com sinais para gerar fé"
+          "text": "Só o primeiro sinal importa"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Para que creiam que o Senhor",
       "feedbackCorrect": "Diante do medo, Deus dá sinais com propósito.",
       "feedbackWrong": {
-        "a": "O alvo em 4:5 é o povo.",
-        "b": "Há segundo e terceiro.",
-        "c": "O Senhor ordena."
+        "b": "O Senhor ordena.",
+        "c": "O alvo em 4:5 é o povo.",
+        "d": "Há segundo e terceiro."
       },
       "hint": "Una 4:1 e 4:5.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "Note os sinais dados para crer e os textos que os retomam.",
       "learningObjective": "Ver sinais a serviço da fé.",
       "evidence": [
         "Êxodo 4:5",
@@ -841,11 +841,11 @@
         },
         {
           "id": "b",
-          "text": "pão"
+          "text": "fogo"
         },
         {
           "id": "c",
-          "text": "fogo"
+          "text": "pão"
         }
       ],
       "correctOptionId": "a",
@@ -853,8 +853,8 @@
       "evidenceSpan": "se transformou em uma serpente",
       "feedbackCorrect": "O bordão se transformou em uma serpente.",
       "feedbackWrong": {
-        "b": "Não virou pão.",
-        "c": "Não virou fogo."
+        "b": "Não virou fogo.",
+        "c": "Não virou pão."
       },
       "hint": "O que Moisés viu no chão?",
       "learningObjective": "Lembrar o termo do sinal.",

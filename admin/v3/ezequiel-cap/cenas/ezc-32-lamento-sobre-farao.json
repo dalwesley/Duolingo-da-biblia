@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rede"
+          "text": "Faraó"
         },
         {
           "id": "b",
-          "text": "povos"
+          "text": "rede"
         },
         {
           "id": "c",
-          "text": "Faraó"
+          "text": "povos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Estenderei sobre ti a minha rede",
       "feedbackCorrect": "A rede é o instrumento.",
       "feedbackWrong": {
-        "b": "São o meio.",
-        "c": "É o alvo."
+        "a": "É o alvo.",
+        "c": "São o meio."
       },
       "hint": "Procure o objeto.",
       "learningObjective": "Tocar a rede.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Cedro no Líbano"
+          "text": "Coração de carne"
         },
         {
           "id": "c",
-          "text": "Coração de carne"
+          "text": "Cedro no Líbano"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "Estenderei sobre ti a minha rede",
       "feedbackCorrect": "A rede resume o juízo.",
       "feedbackWrong": {
-        "b": "O cedro está em 31.",
-        "c": "Coração novo está em 36."
+        "b": "Coração novo está em 36.",
+        "c": "O cedro está em 31."
       },
       "hint": "Compare o juízo.",
       "learningObjective": "Ligar ao contexto.",
@@ -453,11 +453,11 @@
         },
         {
           "id": "b",
-          "text": "leão"
+          "text": "águas"
         },
         {
           "id": "c",
-          "text": "águas"
+          "text": "leão"
         }
       ],
       "correctOptionId": "a",
@@ -465,10 +465,10 @@
       "evidenceSpan": "mas não passas de um crocodilo nas águas",
       "feedbackCorrect": "\"Mas\" introduz o contraste.",
       "feedbackWrong": {
-        "b": "É a comparação inicial.",
-        "c": "É o lugar do crocodilo."
+        "b": "É o lugar do crocodilo.",
+        "c": "É a comparação inicial."
       },
-      "hint": "Procure o contraste.",
+      "hint": "Note a palavra que vira o leão em outra figura.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 32:2"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A captura na rede leva ao apagar dos céus"
-        },
-        {
-          "id": "b",
           "text": "A rede protege as estrelas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O crocodilo apaga o sol sozinho"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A rede cancela o lamento"
+        },
+        {
+          "id": "d",
+          "text": "A rede leva ao apagar dos céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Estenderei sobre ti a minha rede",
       "feedbackCorrect": "Rede e escurecimento andam juntos.",
       "feedbackWrong": {
-        "b": "As estrelas se escurecem.",
-        "c": "Deus é quem apaga.",
-        "d": "O lamento permanece."
+        "a": "As estrelas se escurecem.",
+        "b": "Deus é quem apaga.",
+        "c": "O lamento permanece."
       },
       "hint": "Una rede e céus.",
       "learningObjective": "Relacionar captura e trevas.",
@@ -581,24 +581,24 @@
       "options": [
         {
           "id": "a",
-          "text": "causa"
-        },
-        {
-          "id": "b",
           "text": "fé"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "paz"
+        },
+        {
+          "id": "c",
+          "text": "causa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por tua causa, todas as brilhantes luzes do céu se apagarão",
       "feedbackCorrect": "A palavra é causa.",
       "feedbackWrong": {
-        "b": "Não é fé.",
-        "c": "Não é paz."
+        "a": "Não é fé.",
+        "b": "Não é paz."
       },
       "hint": "Veja o início.",
       "learningObjective": "Lembrar o motivo.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Crocodilo e anzóis"
-        },
-        {
-          "id": "b",
           "text": "Duas varas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porta fechada"
+        },
+        {
+          "id": "c",
+          "text": "Crocodilo e anzóis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não passas de um crocodilo nas águas",
       "feedbackCorrect": "Nos dois, Faraó é o crocodilo.",
       "feedbackWrong": {
-        "b": "Varas estão em 37.",
-        "c": "Porta está em 44."
+        "a": "Varas estão em 37.",
+        "b": "Porta está em 44."
       },
       "hint": "Compare a imagem.",
       "learningObjective": "Relacionar a Ezequiel 29.",
@@ -683,7 +683,7 @@
       "feedbackWrong": {
         "false": "O texto afirma o escurecimento."
       },
-      "hint": "Veja 32:7–8.",
+      "hint": "Estrelas escuras, sol sob nuvem, lua sem brilho.",
       "learningObjective": "Confirmar as trevas.",
       "evidence": [
         "Ezequiel 32:7–8"
@@ -704,24 +704,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escuras"
-        },
-        {
-          "id": "b",
           "text": "nuvem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lua"
+        },
+        {
+          "id": "c",
+          "text": "escuras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tornarei escuras as tuas estrelas",
       "feedbackCorrect": "\"Escuras\" marca o juízo.",
       "feedbackWrong": {
-        "b": "Esconde o sol.",
-        "c": "Não deixa brilhar a luz."
+        "a": "Esconde o sol.",
+        "b": "Não deixa brilhar a luz."
       },
       "hint": "Procure o efeito nas estrelas.",
       "learningObjective": "Tocar o escurecimento.",
@@ -744,7 +744,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O crocodilo é capturado na rede e as luzes se apagam"
+          "text": "As luzes brilharão mais"
         },
         {
           "id": "b",
@@ -756,17 +756,17 @@
         },
         {
           "id": "d",
-          "text": "As luzes brilharão mais"
+          "text": "Crocodilo na rede e trevas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Estenderei sobre ti a minha rede",
       "feedbackCorrect": "Rede e trevas definem o lamento.",
       "feedbackWrong": {
+        "a": "As luzes se apagam.",
         "b": "Há contraste com crocodilo.",
-        "c": "A rede o puxa.",
-        "d": "As luzes se apagam."
+        "c": "A rede o puxa."
       },
       "hint": "Una crocodilo, rede e trevas.",
       "learningObjective": "Escolher a interpretação.",
@@ -837,7 +837,7 @@
       "options": [
         {
           "id": "a",
-          "text": "estrelas"
+          "text": "pastores"
         },
         {
           "id": "b",
@@ -845,16 +845,16 @@
         },
         {
           "id": "c",
-          "text": "pastores"
+          "text": "estrelas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tornarei escuras as tuas estrelas",
       "feedbackCorrect": "A palavra é estrelas.",
       "feedbackWrong": {
-        "b": "Não é redes.",
-        "c": "Não é pastores."
+        "a": "Não é pastores.",
+        "b": "Não é redes."
       },
       "hint": "Veja o que escurece.",
       "learningObjective": "Lembrar as estrelas.",
@@ -885,23 +885,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Estrelas escurecidas"
+          "text": "Duas varas"
         },
         {
           "id": "b",
-          "text": "Duas varas"
+          "text": "Estrelas escurecidas"
         },
         {
           "id": "c",
           "text": "Coração novo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tornarei escuras as tuas estrelas",
       "feedbackCorrect": "Nos dois, as luzes do céu falham.",
       "feedbackWrong": {
-        "b": "Varas estão em 37.",
+        "a": "Varas estão em 37.",
         "c": "Coração novo está em 36."
       },
       "hint": "Compare as estrelas.",

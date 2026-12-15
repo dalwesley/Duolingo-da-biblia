@@ -151,27 +151,27 @@
     {
       "difficulty": "semente",
       "type": "find_in_text",
-      "question": "Em 2 Timóteo 2:3, toque com quem Timóteo deve participar das aflições.",
+      "question": "Em 2 Timóteo 2:3, toque a imagem com que Timóteo deve participar das aflições.",
       "verseRef": "2 Timóteo 2:3",
       "options": [
         {
           "id": "a",
-          "text": "bom soldado"
+          "text": "portanto"
         },
         {
           "id": "b",
-          "text": "portanto"
+          "text": "bom soldado"
         },
         {
           "id": "c",
           "text": "aflições"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "como um bom soldado de Cristo Jesus",
       "feedbackCorrect": "A comparação é clara: participar das aflições como bom soldado.",
       "feedbackWrong": {
-        "b": "Portanto liga a conclusão; a pergunta pede a comparação.",
+        "a": "Portanto liga a conclusão; a pergunta pede a comparação.",
         "c": "Aflições é o que se sofre, não com quem se compara."
       },
       "hint": "Procure a imagem militar.",
@@ -211,7 +211,7 @@
         "c": "Isso é o que o soldado evita.",
         "d": "As algemas vêm depois; aqui é a graça."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "O pois apoia o filho, não a força própria.",
       "learningObjective": "Registrar o lugar do fortalecimento: a graça.",
       "evidence": [
         "2 Timóteo 2:1"
@@ -380,7 +380,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Evita assuntos da vida para agradar quem o recrutou"
+          "text": "Evita a vida civil para agradar o recrutador"
         },
         {
           "id": "b",
@@ -470,7 +470,7 @@
         "b": "O texto fala dos eleitos.",
         "c": "Não são juízes; são os eleitos."
       },
-      "hint": "Por amor de quem ele suporta?",
+      "hint": "O alvo é a salvação com glória eterna.",
       "learningObjective": "Lembrar a palavra eleitos.",
       "evidence": [
         "2 Timóteo 2:10"
@@ -572,7 +572,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fidelidade a Cristo inclui sofrer e não se dispersar"
+          "text": "Sofrer por Cristo sem se dispersar"
         },
         {
           "id": "b",
@@ -630,7 +630,7 @@
       "feedbackWrong": {
         "default": "Comece pela memória de Cristo; depois a prisão; por fim os eleitos."
       },
-      "hint": "Pense: centro, custo, propósito.",
+      "hint": "O Ressuscitado explica a palavra solta nas algemas.",
       "learningObjective": "Ver o encadeamento Cristo–sofrimento–eleitos.",
       "evidence": [
         "2 Timóteo 2:8–10"

@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "false": "Releia Apocalipse 8:1: ao abrir o sétimo selo, houve silêncio no céu."
       },
-      "hint": "Leia o que acontece quando o sétimo selo é aberto.",
+      "hint": "Mensageiros na presença divina ganham sete instrumentos de sopro.",
       "learningObjective": "Observar o silêncio que abre o sétimo selo.",
       "evidence": [
         "Apocalipse 8:1"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trovão"
+          "text": "louvor"
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "trovão"
         },
         {
           "id": "c",
-          "text": "louvor"
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "houve silêncio no céu por aproximadamente meia hora",
       "feedbackCorrect": "O céu fica em silêncio por cerca de meia hora, antes das trombetas.",
       "feedbackWrong": {
-        "a": "Trovões só aparecem mais adiante, em Apocalipse 8:5.",
-        "c": "O texto diz o oposto de louvor: o céu fica calado."
+        "a": "O texto diz o oposto de louvor: o céu fica calado.",
+        "b": "Trovões só aparecem mais adiante, em Apocalipse 8:5."
       },
       "hint": "É o oposto de barulho, por cerca de meia hora.",
       "learningObjective": "Lembrar o que marca a abertura do sétimo selo.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus ignora o pedido do povo"
+          "text": "Deus recebe as orações"
         },
         {
           "id": "b",
-          "text": "Anjos oram no lugar dos santos"
+          "text": "Deus ignora o pedido do povo"
         },
         {
           "id": "c",
-          "text": "Deus recebe as orações"
+          "text": "Anjos oram no lugar dos santos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "junto com as orações de todos os santos",
       "feedbackCorrect": "O incenso é oferecido junto com as orações de todos os santos diante do trono.",
       "feedbackWrong": {
-        "a": "As orações sobem à presença de Deus; o texto não fala de ignorar.",
-        "b": "As orações são dos santos; o anjo as oferece junto com o incenso."
+        "b": "As orações sobem à presença de Deus; o texto não fala de ignorar.",
+        "c": "As orações são dos santos; o anjo as oferece junto com o incenso."
       },
       "hint": "Veja com o que o incenso é oferecido.",
       "learningObjective": "Ligar o incenso às orações recebidas por Deus.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O fogo cai na terra antes de qualquer oração subir"
-        },
-        {
-          "id": "b",
           "text": "As orações sobem, e o altar responde com fogo sobre a terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "As orações são queimadas e esquecidas no altar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O fogo mostra o anjo castigando os próprios santos"
+        },
+        {
+          "id": "d",
+          "text": "O fogo cai na terra antes de qualquer oração subir"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "juntamente com as orações dos santos. E o anjo tomou o incensário",
       "feedbackCorrect": "Depois que as orações sobem, o fogo do altar é lançado e a terra reage.",
       "feedbackWrong": {
-        "a": "A ordem é inversa: as orações sobem em 8:4, e o fogo vem em 8:5.",
-        "c": "As orações sobem à presença de Deus; não são queimadas nem esquecidas.",
-        "d": "O fogo é lançado sobre a terra, não sobre os santos."
+        "b": "As orações sobem à presença de Deus; não são queimadas nem esquecidas.",
+        "c": "O fogo é lançado sobre a terra, não sobre os santos.",
+        "d": "A ordem é inversa: as orações sobem em 8:4, e o fogo vem em 8:5."
       },
       "hint": "Veja a ordem: primeiro as orações sobem, depois o anjo age.",
       "learningObjective": "Relacionar as orações que sobem com o fogo lançado à terra.",
@@ -632,11 +632,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio diante do Senhor"
+          "text": "Sacrifício de animais no templo"
         },
         {
           "id": "b",
-          "text": "Sacrifício de animais no templo"
+          "text": "Silêncio diante do Senhor"
         },
         {
           "id": "c",
@@ -648,8 +648,8 @@
       "evidenceSpan": "o fumo do incenso subiu da mão do anjo à presença de Deus, juntamente com as orações dos santos",
       "feedbackCorrect": "O salmista pede que a oração suba como incenso; Apocalipse mostra isso acontecendo.",
       "feedbackWrong": {
-        "a": "O silêncio é de Apocalipse 8:1; a ponte aqui é a oração como incenso.",
-        "b": "Nenhum dos textos fala de sacrifício de animais nesta ligação."
+        "a": "Nenhum dos textos fala de sacrifício de animais nesta ligação.",
+        "b": "O silêncio é de Apocalipse 8:1; a ponte aqui é a oração como incenso."
       },
       "hint": "Compare o que sobe diante de Deus nos dois textos.",
       "learningObjective": "Relacionar o incenso das orações com o Salmo 141.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "outro anjo"
+          "text": "altar de ouro"
         },
         {
           "id": "b",
-          "text": "altar de ouro"
+          "text": "outro anjo"
         },
         {
           "id": "c",
           "text": "muito incenso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sobre o altar de ouro que está diante do trono",
       "feedbackCorrect": "As orações são oferecidas sobre o altar de ouro, diante do trono.",
       "feedbackWrong": {
-        "a": "O outro anjo é quem oferece, não o lugar da oferta.",
+        "b": "O outro anjo é quem oferece, não o lugar da oferta.",
         "c": "O incenso é oferecido junto com as orações; o lugar vem no fim do versículo."
       },
       "hint": "Procure o lugar mencionado no fim do versículo.",
@@ -752,24 +752,24 @@
         },
         {
           "id": "b",
-          "text": "As orações chegam diante de Deus, e a resposta vem depois"
+          "text": "O anjo, e não os santos, faz as orações subirem"
         },
         {
           "id": "c",
-          "text": "O anjo, e não os santos, faz as orações subirem"
+          "text": "As orações chegam diante de Deus, e a resposta vem depois"
         },
         {
           "id": "d",
           "text": "As orações só valem depois que as trombetas soam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o fumo do incenso subiu da mão do anjo à presença de Deus, juntamente com as orações dos santos",
       "feedbackCorrect": "O incenso leva as orações à presença de Deus; só depois a cena avança.",
       "feedbackWrong": {
         "a": "Depois do silêncio, as orações sobem: o texto não diz que não adiantam.",
-        "c": "O anjo oferece o incenso junto com as orações dos santos; elas são deles.",
+        "b": "O anjo oferece o incenso junto com as orações dos santos; elas são deles.",
         "d": "As orações sobem antes de as trombetas soarem."
       },
       "hint": "Compare cada opção com o caminho das orações até Deus.",
@@ -840,11 +840,11 @@
       "options": [
         {
           "id": "a",
-          "text": "sacrifício"
+          "text": "fogo"
         },
         {
           "id": "b",
-          "text": "fogo"
+          "text": "sacrifício"
         },
         {
           "id": "c",
@@ -856,8 +856,8 @@
       "evidenceSpan": "o fumo do incenso subiu da mão do anjo à presença de Deus",
       "feedbackCorrect": "O fumo do incenso leva as orações dos santos à presença de Deus.",
       "feedbackWrong": {
-        "a": "O texto não fala de sacrifício subindo; fala do fumo de outro elemento.",
-        "b": "O fogo é lançado à terra no versículo seguinte; aqui sobe o fumo de outro elemento."
+        "a": "O fogo é lançado à terra no versículo seguinte; aqui sobe o fumo de outro elemento.",
+        "b": "O texto não fala de sacrifício subindo; fala do fumo de outro elemento."
       },
       "hint": "É o que o anjo recebeu em abundância no versículo anterior.",
       "learningObjective": "Lembrar o termo que carrega o sentido da oferta.",
@@ -888,23 +888,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio por falta de poder"
+          "text": "Silêncio reverente diante do Senhor"
         },
         {
           "id": "b",
-          "text": "Silêncio reverente diante do Senhor"
+          "text": "Silêncio por falta de poder"
         },
         {
           "id": "c",
           "text": "Silêncio após a derrota do inimigo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "houve silêncio no céu por aproximadamente meia hora",
       "feedbackCorrect": "Nos dois textos, o silêncio é reverência diante da presença do Senhor.",
       "feedbackWrong": {
-        "a": "O silêncio não é fraqueza: o Senhor está em seu templo e age em seguida.",
+        "b": "O silêncio não é fraqueza: o Senhor está em seu templo e age em seguida.",
         "c": "Os textos não falam de derrota do inimigo; falam de calar diante de Deus."
       },
       "hint": "Compare o motivo do silêncio nos dois textos.",

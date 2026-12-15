@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "ordem"
         },
         {
           "id": "b",
-          "text": "joelhos"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
-          "text": "ordem"
+          "text": "joelhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "janelas abertas voltadas para Jerusalém",
       "feedbackCorrect": "As janelas estavam voltadas para Jerusalém.",
       "feedbackWrong": {
-        "b": "\"Joelhos\" descreve a postura, não o destino.",
-        "c": "\"Ordem\" é o edito, não o destino das janelas."
+        "a": "\"Ordem\" é o edito, não o destino das janelas.",
+        "c": "\"Joelhos\" descreve a postura, não o destino."
       },
       "hint": "Procure o destino das janelas.",
       "learningObjective": "Identificar a orientação da oração.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Que o abandone"
+          "text": "Que o livre"
         },
         {
           "id": "b",
@@ -253,20 +253,20 @@
         },
         {
           "id": "c",
-          "text": "Que o livre"
+          "text": "Que o abandone"
         },
         {
           "id": "d",
           "text": "Que mude a lei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O teu Deus, a quem tu serves continuamente, que ele te livre",
       "feedbackCorrect": "O rei deseja que o Deus de Daniel o livre.",
       "feedbackWrong": {
-        "a": "O rei pede livramento, não abandono.",
         "b": "Não há pedido para calar a oração.",
+        "c": "O rei pede livramento, não abandono.",
         "d": "A lei não se pode mudar (6:15)."
       },
       "hint": "Veja a fala do rei na cova.",
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Adoração só ao rei"
+          "text": "Fuga imediata da cidade"
         },
         {
           "id": "b",
-          "text": "Fuga imediata da cidade"
+          "text": "Adoração só ao rei"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "como costumava fazer",
       "feedbackCorrect": "Mesmo com o edito, a oração continua como antes.",
       "feedbackWrong": {
-        "a": "Ele ora a Deus, não ao rei.",
-        "b": "Ele volta para casa e ora."
+        "a": "Ele volta para casa e ora.",
+        "b": "Ele ora a Deus, não ao rei."
       },
       "hint": "Compare o saber do decreto e a prática.",
       "learningObjective": "Ligar a oração contínua ao decreto.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "antes"
+          "text": "exilados"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "exilados"
+          "text": "antes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "antes, três vezes por dia, ele se dedica à sua oração",
       "feedbackCorrect": "\"Antes\" marca: em vez do edito, ele ora.",
       "feedbackWrong": {
-        "b": "\"Interdito\" é o que ele não observa.",
-        "c": "\"Exilados\" identifica a origem, não o contraste."
+        "a": "\"Exilados\" identifica a origem, não o contraste.",
+        "b": "\"Interdito\" é o que ele não observa."
       },
       "hint": "Procure o contraste perto da menção da oração.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O saber do edito não interrompe a oração"
+          "text": "Daniel ignora Jerusalém nas janelas"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Daniel para de orar ao saber do edito"
+          "text": "O saber do edito não interrompe a oração"
         },
         {
           "id": "d",
-          "text": "Daniel ignora Jerusalém nas janelas"
+          "text": "Daniel para de orar ao saber do edito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ao saber que a ordem havia sido assinada",
       "feedbackCorrect": "Sabendo do edito, Daniel ora como costumava; por isso é acusado.",
       "feedbackWrong": {
+        "a": "As janelas estão voltadas para Jerusalém.",
         "b": "O edito proíbe petição a outro.",
-        "c": "6:10 mostra continuidade.",
-        "d": "As janelas estão voltadas para Jerusalém."
+        "d": "6:10 mostra continuidade."
       },
       "hint": "Compare o saber e a prática.",
       "learningObjective": "Relacionar edito e fidelidade.",
@@ -589,23 +589,23 @@
       "options": [
         {
           "id": "a",
-          "text": "cova"
+          "text": "trono"
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "cova"
         },
         {
           "id": "c",
           "text": "templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o lançou na cova dos leões",
       "feedbackCorrect": "Daniel é lançado na cova dos leões.",
       "feedbackWrong": {
-        "b": "Não é o trono em 6:16.",
+        "a": "Não é o trono em 6:16.",
         "c": "Não é o templo em 6:16."
       },
       "hint": "É o destino nomeado no versículo.",
@@ -637,24 +637,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Calar toda oração"
-        },
-        {
-          "id": "b",
           "text": "Temer só a lei humana"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Obedecer a Deus antes"
+        },
+        {
+          "id": "c",
+          "text": "Calar toda oração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "orava e dava graças diante de seu Deus, como costumava fazer",
       "feedbackCorrect": "Daniel obedece a Deus antes do edito; Atos: obedecer a Deus antes dos homens.",
       "feedbackWrong": {
-        "a": "Daniel continua orando.",
-        "b": "Os textos priorizam Deus."
+        "a": "Os textos priorizam Deus.",
+        "c": "Daniel continua orando."
       },
       "hint": "Compare a prioridade da obediência.",
       "learningObjective": "Relacionar oração fiel e obedecer a Deus.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "costumava"
+          "text": "graças"
         },
         {
           "id": "b",
-          "text": "assinada"
+          "text": "costumava"
         },
         {
           "id": "c",
-          "text": "graças"
+          "text": "assinada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como costumava fazer",
       "feedbackCorrect": "\"Como costumava fazer\" sustenta a continuidade.",
       "feedbackWrong": {
-        "b": "\"Assinada\" refere-se à ordem, não ao hábito.",
-        "c": "\"Graças\" é parte da oração, não o marcador de hábito."
+        "a": "\"Graças\" é parte da oração, não o marcador de hábito.",
+        "c": "\"Assinada\" refere-se à ordem, não ao hábito."
       },
       "hint": "Procure a expressão final.",
       "learningObjective": "Sustentar a continuidade da oração.",
@@ -753,11 +753,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A lei humana cancela o dever de orar"
+          "text": "A cova prova que Deus abandonou Daniel"
         },
         {
           "id": "b",
-          "text": "A oração fiel permanece sob pressão da lei"
+          "text": "A lei humana cancela o dever de orar"
         },
         {
           "id": "c",
@@ -765,17 +765,17 @@
         },
         {
           "id": "d",
-          "text": "A cova prova que Deus abandonou Daniel"
+          "text": "A oração fiel permanece sob pressão da lei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "como costumava fazer",
       "feedbackCorrect": "A fidelidade na oração permanece mesmo sob lei hostil.",
       "feedbackWrong": {
-        "a": "Daniel ora apesar da lei.",
-        "c": "Ele ora contra o edito.",
-        "d": "O rei mesmo espera que Deus o livre."
+        "a": "O rei mesmo espera que Deus o livre.",
+        "b": "Daniel ora apesar da lei.",
+        "c": "Ele ora contra o edito."
       },
       "hint": "Compare cada opção com 6:10 e 6:16.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -845,24 +845,24 @@
       "options": [
         {
           "id": "a",
-          "text": "muralhas"
+          "text": "janelas"
         },
         {
           "id": "b",
-          "text": "portões"
+          "text": "muralhas"
         },
         {
           "id": "c",
-          "text": "janelas"
+          "text": "portões"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "havia janelas abertas voltadas para Jerusalém",
       "feedbackCorrect": "Janelas abertas: termo que marca a orientação da oração.",
       "feedbackWrong": {
-        "a": "O texto diz janelas, não muralhas.",
-        "b": "O texto diz janelas, não portões."
+        "b": "O texto diz janelas, não muralhas.",
+        "c": "O texto diz janelas, não portões."
       },
       "hint": "É o que estava aberto no quarto.",
       "learningObjective": "Lembrar o termo da orientação.",
@@ -893,7 +893,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Calar diante do rei"
+          "text": "Orar sem desistir"
         },
         {
           "id": "b",
@@ -901,16 +901,16 @@
         },
         {
           "id": "c",
-          "text": "Orar sem desistir"
+          "text": "Calar diante do rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "três vezes ao dia se punha de joelhos, orava e dava graças",
       "feedbackCorrect": "Nos dois textos, a oração é prática contínua.",
       "feedbackWrong": {
-        "a": "Daniel ora; não se cala.",
-        "b": "Os textos apontam constância, não só festa."
+        "b": "Os textos apontam constância, não só festa.",
+        "c": "Daniel ora; não se cala."
       },
       "hint": "Compare a constância da oração.",
       "learningObjective": "Ligar a oração diária ao orar sem cessar.",

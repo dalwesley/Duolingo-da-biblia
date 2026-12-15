@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "principal"
-        },
-        {
-          "id": "b",
           "text": "aceitação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mundo"
+        },
+        {
+          "id": "c",
+          "text": "principal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dos quais eu sou o principal",
       "feedbackCorrect": "Principal.",
       "feedbackWrong": {
-        "b": "Da palavra.",
-        "c": "Onde veio."
+        "a": "Da palavra.",
+        "b": "Onde veio."
       },
       "hint": "Procure eu sou.",
       "learningObjective": "Identificar.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória humana"
+          "text": "Ignorar o passado"
         },
         {
           "id": "b",
-          "text": "Condenação sem graça"
-        },
-        {
-          "id": "c",
           "text": "Misericórdia"
         },
         {
+          "id": "c",
+          "text": "Condenação sem graça"
+        },
+        {
           "id": "d",
-          "text": "Ignorar o passado"
+          "text": "Glória humana"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém obtive misericórdia",
       "feedbackCorrect": "Misericórdia.",
       "feedbackWrong": {
-        "a": "Não.",
-        "b": "Há misericórdia.",
-        "d": "Há confissão."
+        "a": "Há confissão.",
+        "c": "Há misericórdia.",
+        "d": "Não."
       },
       "hint": "Leia o porém.",
       "learningObjective": "Observar.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela palavra fiel."
       },
-      "hint": "Comece.",
+      "hint": "Note a palavra fiel que alcança o principal.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 1:15"
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "graça"
+          "text": "ira"
         },
         {
           "id": "b",
-          "text": "dúvida"
+          "text": "graça"
         },
         {
           "id": "c",
-          "text": "ira"
+          "text": "dúvida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a graça de nosso Senhor transbordou",
       "feedbackCorrect": "Graça.",
       "feedbackWrong": {
-        "b": "Não.",
+        "a": "Não.",
         "c": "Não."
       },
       "hint": "O sujeito.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Salvar só justos"
+          "text": "Sem misericórdia"
         },
         {
           "id": "b",
-          "text": "Salvar pecadores"
+          "text": "Salvar só justos"
         },
         {
           "id": "c",
-          "text": "Sem misericórdia"
+          "text": "Salvar pecadores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para salvar os pecadores",
       "feedbackCorrect": "Salvação.",
       "feedbackWrong": {
-        "a": "É pecadores.",
-        "c": "Há misericórdia."
+        "a": "Há misericórdia.",
+        "b": "É pecadores."
       },
       "hint": "O propósito.",
       "learningObjective": "Ligar.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cancela o evangelho"
+          "text": "Sem propósito"
         },
         {
           "id": "b",
-          "text": "Exclui outros pecadores"
+          "text": "Cancela o evangelho"
         },
         {
           "id": "c",
-          "text": "Serve de modelo da longanimidade de Cristo"
+          "text": "Exclui outros pecadores"
         },
         {
           "id": "d",
-          "text": "Sem propósito"
+          "text": "Modelo da longanimidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "servindo de modelo para aqueles que hão de crer",
       "feedbackCorrect": "Modelo.",
       "feedbackWrong": {
-        "a": "Há modelo.",
-        "b": "Para os que crerão.",
-        "d": "Há para que."
+        "a": "Há para que.",
+        "b": "Há modelo.",
+        "c": "Para os que crerão."
       },
       "hint": "Veja o para que.",
       "learningObjective": "Relacionar.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo passado."
       },
-      "hint": "Siga.",
+      "hint": "Pense no hostil que a misericórdia faz modelo.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 1:13–15"
@@ -588,20 +588,20 @@
         },
         {
           "id": "b",
-          "text": "misericórdia"
+          "text": "glória"
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "misericórdia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém obtive misericórdia",
       "feedbackCorrect": "Apesar do passado, Paulo obteve misericórdia.",
       "feedbackWrong": {
         "a": "O texto fala de misericórdia, não condenação.",
-        "c": "Glória não é o que ele diz ter obtido aqui."
+        "b": "Glória não é o que ele diz ter obtido aqui."
       },
       "hint": "Toque o que Paulo recebeu.",
       "learningObjective": "Lembrar.",
@@ -632,26 +632,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Salvar o perdido"
+          "text": "Sem pecadores"
         },
         {
           "id": "b",
-          "text": "Sem pecadores"
+          "text": "Salvar o perdido"
         },
         {
           "id": "c",
           "text": "Condenar só"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para salvar os pecadores",
       "feedbackCorrect": "Salvação.",
       "feedbackWrong": {
-        "b": "Há pecadores.",
+        "a": "Há pecadores.",
         "c": "É salvar."
       },
-      "hint": "Compare.",
+      "hint": "Compare o motivo da vinda nos dois textos.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 1:15",
@@ -748,7 +748,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo salva pecadores; a graça faz do pior um modelo"
+          "text": "Salva o pior como modelo"
         },
         {
           "id": "b",
@@ -756,11 +756,11 @@
         },
         {
           "id": "c",
-          "text": "Só quase justos são salvos"
+          "text": "Misericórdia sem passado"
         },
         {
           "id": "d",
-          "text": "Misericórdia sem passado"
+          "text": "Só quase justos são salvos"
         }
       ],
       "correctOptionId": "a",
@@ -769,10 +769,10 @@
       "feedbackCorrect": "Graça aos pecadores.",
       "feedbackWrong": {
         "b": "Há 1:17.",
-        "c": "É pecadores.",
-        "d": "Há passado."
+        "c": "Há passado.",
+        "d": "É pecadores."
       },
-      "hint": "Una.",
+      "hint": "Note o principal entre os pecadores salvos.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 1:15"
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece por Cristo."
       },
-      "hint": "Siga.",
+      "hint": "Pense no pecador que a misericórdia torna modelo.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 1:15",
@@ -843,11 +843,11 @@
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "trono"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "templo"
         }
       ],
       "correctOptionId": "a",
@@ -855,8 +855,8 @@
       "evidenceSpan": "Cristo Jesus veio ao mundo para salvar os pecadores",
       "feedbackCorrect": "A palavra fiel diz que Cristo veio ao mundo para salvar pecadores.",
       "feedbackWrong": {
-        "b": "O texto não fala de templo.",
-        "c": "O destino da vinda aqui é o mundo."
+        "b": "O destino da vinda aqui é o mundo.",
+        "c": "O texto não fala de templo."
       },
       "hint": "Toque o destino da vinda.",
       "learningObjective": "Lembrar.",
@@ -887,26 +887,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem fé"
-        },
-        {
-          "id": "b",
           "text": "Graça que transborda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Graça que some"
+        },
+        {
+          "id": "c",
+          "text": "Sem fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a graça de nosso Senhor transbordou",
       "feedbackCorrect": "Graça abundante.",
       "feedbackWrong": {
-        "a": "Há fé e amor.",
-        "c": "Transbordou."
+        "b": "Transbordou.",
+        "c": "Há fé e amor."
       },
-      "hint": "Compare.",
+      "hint": "Compare o volume da graça nos dois textos.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 1:14",

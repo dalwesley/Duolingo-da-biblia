@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o mundo"
+          "text": "vossa tristeza"
         },
         {
           "id": "b",
@@ -217,16 +217,16 @@
         },
         {
           "id": "c",
-          "text": "vossa tristeza"
+          "text": "o mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o mundo se alegrará",
       "feedbackCorrect": "Quem se alegra nessa hora é o mundo; os discípulos choram e lamentam.",
       "feedbackWrong": {
-        "b": "\"Vos digo\" só abre a fala de Jesus; não diz quem se alegra.",
-        "c": "A tristeza é o que eles sentem, não quem se alegra nessa hora."
+        "a": "A tristeza é o que eles sentem, não quem se alegra nessa hora.",
+        "b": "\"Vos digo\" só abre a fala de Jesus; não diz quem se alegra."
       },
       "hint": "Procure quem faz a ação de se alegrar.",
       "learningObjective": "Identificar quem se alegra enquanto os discípulos choram.",
@@ -249,28 +249,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Festejam com o mundo a despedida"
-        },
-        {
-          "id": "b",
           "text": "Já pedem ao Pai em nome de Jesus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Não entendem o que Jesus quer dizer"
+        },
+        {
+          "id": "c",
+          "text": "Festejam com o mundo a despedida"
         },
         {
           "id": "d",
           "text": "Já conhecem a hora da volta dele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não entendemos o que ele quer dizer.",
       "feedbackCorrect": "Eles mesmos dizem que não entendem o que Jesus quer dizer.",
       "feedbackWrong": {
-        "a": "Eles estão confusos, não em festa; a fala é de quem não entendeu.",
-        "b": "Pedir em nome de Jesus vem depois; aqui eles só confessam a dúvida.",
+        "a": "Pedir em nome de Jesus vem depois; aqui eles só confessam a dúvida.",
+        "c": "Eles estão confusos, não em festa; a fala é de quem não entendeu.",
         "d": "O texto mostra o contrário: eles não entendem a frase."
       },
       "hint": "Olhe a frase depois da pergunta deles.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria que ninguém tira"
-        },
-        {
-          "id": "b",
           "text": "Tristeza sem saída agora"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só um reencontro breve"
+        },
+        {
+          "id": "c",
+          "text": "Alegria que ninguém tira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a vossa alegria ninguém poderá tirar",
       "feedbackCorrect": "O versículo termina numa alegria que eles não vão perder.",
       "feedbackWrong": {
-        "b": "O contexto nega uma tristeza sem saída; o versículo abre outra saída.",
-        "c": "O versículo não reduz a promessa a um encontro que passa logo."
+        "a": "O contexto nega uma tristeza sem saída; o versículo abre outra saída.",
+        "b": "O versículo não reduz a promessa a um encontro que passa logo."
       },
       "hint": "Veja o que o fim do versículo promete.",
       "learningObjective": "Ligar João 16:22 à ideia de que a tristeza de agora não é o fim.",
@@ -466,20 +466,20 @@
         },
         {
           "id": "b",
-          "text": "tristes"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "tristes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tristes, porém",
       "feedbackCorrect": "Essa palavra vira a frase: a tristeza deles se converte em alegria.",
       "feedbackWrong": {
         "a": "\"Verdade\" só reforça a fala; não é a palavra que vira a tristeza.",
-        "b": "\"Tristes\" é o estado deles; a virada vem na palavra seguinte."
+        "c": "\"Tristes\" é o estado deles; a virada vem na palavra seguinte."
       },
       "hint": "Fica entre tristes e a frase que vem em seguida.",
       "learningObjective": "Reconhecer a palavra que marca a virada da tristeza.",
@@ -502,31 +502,31 @@
       "options": [
         {
           "id": "a",
-          "text": "A tristeza de agora cancela qualquer alegria futura"
-        },
-        {
-          "id": "b",
           "text": "A alegria vem e some se alguém quiser tirá-la"
         },
         {
+          "id": "b",
+          "text": "A tristeza de agora cancela qualquer alegria futura"
+        },
+        {
           "id": "c",
-          "text": "O reencontro só aprofunda a tristeza do coração"
+          "text": "A tristeza de agora cede a uma alegria que fica"
         },
         {
           "id": "d",
-          "text": "A tristeza de agora cede a uma alegria que fica"
+          "text": "O reencontro só aprofunda a tristeza do coração"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tendes tristeza; mas em breve vos verei novamente, e o vosso coração se alegrará",
       "feedbackCorrect": "Agora há tristeza, mas em breve o coração se alegra e essa alegria fica.",
       "feedbackWrong": {
-        "a": "O texto não apaga a alegria; a tristeza de agora dá lugar a ela.",
-        "b": "A alegria de que Jesus fala não fica à mercê de quem quiser tirá-la.",
-        "c": "O reencontro não aumenta a tristeza; ele alegra o coração."
+        "a": "A alegria de que Jesus fala não fica à mercê de quem quiser tirá-la.",
+        "b": "O texto não apaga a alegria; a tristeza de agora dá lugar a ela.",
+        "d": "O reencontro não aumenta a tristeza; ele alegra o coração."
       },
-      "hint": "Ligue o agora da tristeza ao que ele diz que vem depois.",
+      "hint": "O reencontro é breve, o coração se alegra, e ninguém tira isso.",
       "learningObjective": "Relacionar a tristeza de agora com a alegria que vem depois.",
       "evidence": [
         "João 16:22"
@@ -596,20 +596,20 @@
         },
         {
           "id": "b",
-          "text": "pouca"
+          "text": "cheia"
         },
         {
           "id": "c",
-          "text": "cheia"
+          "text": "pouca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a alegria de vocês seja cheia",
       "feedbackCorrect": "Eles pedem e recebem para que a alegria deles seja cheia.",
       "feedbackWrong": {
         "a": "Fraca não é a palavra; olhe como a frase descreve a alegria.",
-        "b": "O versículo não diz que a alegria fica pouca; o fim da frase é outro."
+        "c": "O versículo não diz que a alegria fica pouca; o fim da frase é outro."
       },
       "hint": "Olhe a última palavra do versículo.",
       "learningObjective": "Lembrar como fica a alegria de quem pede e recebe.",
@@ -640,23 +640,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria completa nos discípulos"
+          "text": "Festa só do mundo"
         },
         {
           "id": "b",
-          "text": "Festa só do mundo"
+          "text": "Alegria completa nos discípulos"
         },
         {
           "id": "c",
           "text": "Tristeza que não passa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que a alegria de vocês seja cheia",
       "feedbackCorrect": "Nos dois textos, Jesus quer a alegria dos discípulos completa.",
       "feedbackWrong": {
-        "b": "A ponte não é a festa do mundo; os dois falam da alegria deles.",
+        "a": "A ponte não é a festa do mundo; os dois falam da alegria deles.",
         "c": "Nenhum dos dois trata de uma tristeza que fica para sempre."
       },
       "hint": "Compare o fim de cada texto.",
@@ -716,24 +716,24 @@
       "options": [
         {
           "id": "a",
-          "text": "breve"
+          "text": "ninguém"
         },
         {
           "id": "b",
-          "text": "agora"
+          "text": "breve"
         },
         {
           "id": "c",
-          "text": "ninguém"
+          "text": "agora"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "alegria ninguém poderá tirar",
       "feedbackCorrect": "Essa palavra mostra que a alegria não fica na mão de outra pessoa.",
       "feedbackWrong": {
-        "a": "\"Breve\" diz que o reencontro vem logo, não que a alegria fica.",
-        "b": "\"Agora\" marca a tristeza do momento, não o que a faz permanecer."
+        "b": "\"Breve\" diz que o reencontro vem logo, não que a alegria fica.",
+        "c": "\"Agora\" marca a tristeza do momento, não o que a faz permanecer."
       },
       "hint": "Olhe as palavras finais da frase.",
       "learningObjective": "Localizar no texto o que mostra que essa alegria permanece.",
@@ -756,29 +756,29 @@
       "options": [
         {
           "id": "a",
-          "text": "É uma dor de parto que a mulher nunca esquece"
+          "text": "É uma alegria que alguém ainda pode tirar"
         },
         {
           "id": "b",
-          "text": "É uma dor que passa e deixa uma alegria firme"
+          "text": "É uma dor de parto que a mulher nunca esquece"
         },
         {
           "id": "c",
-          "text": "É uma tristeza atual que não tem virada"
+          "text": "É uma dor que passa e deixa uma alegria firme"
         },
         {
           "id": "d",
-          "text": "É uma alegria que alguém ainda pode tirar"
+          "text": "É uma tristeza atual que não tem virada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a vossa alegria ninguém poderá tirar",
       "feedbackCorrect": "A dor passa, como no parto, e a alegria que nasce fica com eles.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: depois do parto ela já não lembra a aflição.",
-        "c": "Há virada: agora há tristeza, mas em breve o coração se alegra.",
-        "d": "O versículo afirma que essa alegria não poderá ser tirada."
+        "a": "O versículo afirma que essa alegria não poderá ser tirada.",
+        "b": "O texto diz o contrário: depois do parto ela já não lembra a aflição.",
+        "d": "Há virada: agora há tristeza, mas em breve o coração se alegra."
       },
       "hint": "Junte a imagem do parto ao que ele diz da alegria.",
       "learningObjective": "Escolher a leitura que o parto e a promessa sustentam.",
@@ -895,23 +895,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria ao ver o Senhor"
+          "text": "A mulher esquece a aflição"
         },
         {
           "id": "b",
-          "text": "A mulher esquece a aflição"
+          "text": "Alegria ao ver o Senhor"
         },
         {
           "id": "c",
           "text": "O mundo festeja a ausência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o vosso coração se alegrará",
       "feedbackCorrect": "Em João 20:20 eles se alegram ao ver o Senhor, como a promessa dizia.",
       "feedbackWrong": {
-        "b": "O parto explica a dor que passa; não é o que liga os dois textos.",
+        "a": "O parto explica a dor que passa; não é o que liga os dois textos.",
         "c": "Nenhum dos dois fala da festa do mundo; os dois falam de ver e se alegrar."
       },
       "hint": "Veja a reação dos discípulos quando o encontram.",

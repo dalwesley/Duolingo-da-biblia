@@ -234,29 +234,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficarão isentas"
+          "text": "Serão ampliadas"
         },
         {
           "id": "b",
-          "text": "Virarão templos"
-        },
-        {
-          "id": "c",
           "text": "Perecerão"
         },
         {
+          "id": "c",
+          "text": "Virarão templos"
+        },
+        {
           "id": "d",
-          "text": "Serão ampliadas"
+          "text": "Ficarão isentas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as casas de marfim perecerão",
       "feedbackCorrect": "As casas de marfim perecerão; as grandes casas serão destruídas.",
       "feedbackWrong": {
-        "a": "Não há isenção para as casas de luxo.",
-        "b": "Não se tornam templos; perecem.",
-        "d": "O texto anuncia destruição, não ampliação."
+        "a": "O texto anuncia destruição, não ampliação.",
+        "c": "Não se tornam templos; perecem.",
+        "d": "Não há isenção para as casas de luxo."
       },
       "hint": "Veja o verbo ligado às casas de marfim.",
       "learningObjective": "Observar o fim do luxo anunciado.",
@@ -324,24 +324,24 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
-        },
-        {
-          "id": "b",
           "text": "justiça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "violência"
+        },
+        {
+          "id": "c",
+          "text": "paz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "armazenando nos seus palácios a violência e a devastação",
       "feedbackCorrect": "Armazena violência e devastação.",
       "feedbackWrong": {
-        "a": "\"Paz\" não é o que armazenam.",
-        "b": "O texto diz que não sabem fazer o justo."
+        "a": "O texto diz que não sabem fazer o justo.",
+        "c": "\"Paz\" não é o que armazenam."
       },
       "hint": "É a palavra antes de \"e a devastação\".",
       "learningObjective": "Lembrar o que enche os palácios.",
@@ -372,7 +372,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Palácios sem consequência"
+          "text": "Luxo sempre protegido"
         },
         {
           "id": "b",
@@ -380,7 +380,7 @@
         },
         {
           "id": "c",
-          "text": "Luxo sempre protegido"
+          "text": "Palácios sem consequência"
         }
       ],
       "correctOptionId": "b",
@@ -388,8 +388,8 @@
       "evidenceSpan": "armazenando nos seus palácios a violência",
       "feedbackCorrect": "Acumular violência nas fortalezas chama o Senhor contra si.",
       "feedbackWrong": {
-        "a": "3:11 anuncia saque dos palácios.",
-        "c": "As casas de marfim perecerão."
+        "a": "As casas de marfim perecerão.",
+        "c": "3:11 anuncia saque dos palácios."
       },
       "hint": "Ligue o armazenamento ao juízo que vem.",
       "learningObjective": "Ligar a violência acumulada ao juízo.",
@@ -447,26 +447,26 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
-        },
-        {
-          "id": "b",
           "text": "inimigo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Portanto"
+        },
+        {
+          "id": "c",
+          "text": "terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Portanto, assim diz o Senhor Deus",
       "feedbackCorrect": "\"Portanto\" introduz o juízo como resultado.",
       "feedbackWrong": {
-        "a": "\"Terra\" é o que será cercada, não o marcador.",
-        "b": "\"Inimigo\" é o agente do juízo, não o marcador."
+        "a": "\"Inimigo\" é o agente do juízo, não o marcador.",
+        "c": "\"Terra\" é o que será cercada, não o marcador."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note a palavra que liga a opressão ao cerco do inimigo.",
       "learningObjective": "Reconhecer o marcador de resultado.",
       "evidence": [
         "Amós 3:11"
@@ -491,25 +491,25 @@
         },
         {
           "id": "b",
-          "text": "As nações não devem olhar Samaria"
-        },
-        {
-          "id": "c",
           "text": "Só Betel é julgado; os palácios ficam"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A opressão interna traz inimigo e saque"
+        },
+        {
+          "id": "d",
+          "text": "As nações não devem olhar Samaria"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os teus palácios serão saqueados",
       "feedbackCorrect": "A opressão vista em Samaria traz inimigo, saque e casas destruídas.",
       "feedbackWrong": {
         "a": "As nações são convocadas e o inimigo vem.",
-        "b": "3:9 manda Asdode e Egito verem.",
-        "c": "3:15 destrói também as casas de luxo."
+        "b": "3:15 destrói também as casas de luxo.",
+        "d": "3:9 manda Asdode e Egito verem."
       },
       "hint": "Ligue tumultos, violência e o \"Portanto\".",
       "learningObjective": "Relacionar opressão e juízo no trecho.",
@@ -577,7 +577,7 @@
       "options": [
         {
           "id": "a",
-          "text": "rios"
+          "text": "fortalezas"
         },
         {
           "id": "b",
@@ -585,18 +585,18 @@
         },
         {
           "id": "c",
-          "text": "fortalezas"
+          "text": "rios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "derrubará as tuas fortalezas",
       "feedbackCorrect": "Derrubará as fortalezas; os palácios serão saqueados.",
       "feedbackWrong": {
-        "a": "\"Rios\" não é o que se derruba aqui.",
-        "b": "\"Nuvens\" não aparece em 3:11."
+        "b": "\"Nuvens\" não aparece em 3:11.",
+        "c": "\"Rios\" não é o que se derruba aqui."
       },
-      "hint": "É a palavra depois de \"derrubará as tuas\".",
+      "hint": "Olhe o que o inimigo derruba ao cercar a terra.",
       "learningObjective": "Lembrar o alvo do derrube.",
       "evidence": [
         "Amós 3:11"
@@ -625,24 +625,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Casas grandes vazias"
-        },
-        {
-          "id": "b",
           "text": "Luxo sem nenhum juízo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Palácios eternamente firmes"
+        },
+        {
+          "id": "c",
+          "text": "Casas grandes vazias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as grandes casas serão destruídas",
       "feedbackCorrect": "Nos dois textos, casas grandes ligadas à injustiça não ficam de pé.",
       "feedbackWrong": {
-        "b": "Os textos anunciam juízo sobre o luxo injusto.",
-        "c": "As casas serão destruídas."
+        "a": "Os textos anunciam juízo sobre o luxo injusto.",
+        "b": "As casas serão destruídas."
       },
       "hint": "Compare o fim das casas grandes.",
       "learningObjective": "Relacionar casas de luxo em Amós e Isaías.",
@@ -701,24 +701,24 @@
       "options": [
         {
           "id": "a",
-          "text": "verão"
+          "text": "inverno"
         },
         {
           "id": "b",
-          "text": "marfim"
+          "text": "verão"
         },
         {
           "id": "c",
-          "text": "inverno"
+          "text": "marfim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as casas de marfim perecerão",
       "feedbackCorrect": "Casas de marfim: luxo que perece no juízo.",
       "feedbackWrong": {
-        "a": "\"Verão\" nomeia a outra casa, não o material.",
-        "c": "\"Inverno\" nomeia a estação da casa, não o material que perece."
+        "a": "\"Inverno\" nomeia a estação da casa, não o material que perece.",
+        "b": "\"Verão\" nomeia a outra casa, não o material."
       },
       "hint": "Procure o material das casas no meio do versículo.",
       "learningObjective": "Sustentar o juízo sobre o luxo com o texto.",
@@ -741,11 +741,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o culto importa; casas ficam de fora"
+          "text": "As nações não devem ver Samaria"
         },
         {
           "id": "b",
-          "text": "Violência acumulada traz o Senhor contra as fortalezas"
+          "text": "Só o culto importa; casas ficam de fora"
         },
         {
           "id": "c",
@@ -753,17 +753,17 @@
         },
         {
           "id": "d",
-          "text": "As nações não devem ver Samaria"
+          "text": "Violência acumulada traz o Senhor contra as fortalezas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "armazenando nos seus palácios a violência",
       "feedbackCorrect": "Quem acumula violência nas fortalezas encontra o Senhor contra si.",
       "feedbackWrong": {
-        "a": "3:15 julga também as casas.",
-        "c": "Há inimigo, saque e destruição.",
-        "d": "3:9 convoca testemunhas."
+        "a": "3:9 convoca testemunhas.",
+        "b": "3:15 julga também as casas.",
+        "c": "Há inimigo, saque e destruição."
       },
       "hint": "Una armazenamento, inimigo e casas de marfim.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -809,7 +809,7 @@
       "feedbackWrong": {
         "default": "Siga: Amós 3, Isaías 5 e Tiago 5."
       },
-      "hint": "Parta de Amós e avance.",
+      "hint": "Note o juízo sobre a riqueza em casas de marfim e em casas grandes.",
       "learningObjective": "Ver o juízo do luxo injusto no fio bíblico.",
       "evidence": [
         "Amós 3:15",
@@ -833,26 +833,26 @@
       "options": [
         {
           "id": "a",
-          "text": "palha"
+          "text": "devastação"
         },
         {
           "id": "b",
-          "text": "barro"
+          "text": "palha"
         },
         {
           "id": "c",
-          "text": "devastação"
+          "text": "barro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a violência e a devastação",
       "feedbackCorrect": "Violência e devastação enchem os palácios.",
       "feedbackWrong": {
-        "a": "\"Palha\" não é o que se armazena.",
-        "b": "\"Barro\" não aparece em 3:10."
+        "b": "\"Palha\" não é o que se armazena.",
+        "c": "\"Barro\" não aparece em 3:10."
       },
-      "hint": "É a palavra depois de \"e a\".",
+      "hint": "Note o mal guardado nos palácios ao lado da violência.",
       "learningObjective": "Lembrar o segundo termo do armazenamento injusto.",
       "evidence": [
         "Amós 3:10"
@@ -880,24 +880,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Palácios sempre seguros"
-        },
-        {
-          "id": "b",
           "text": "Sião edificada com sangue"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Violência sem juízo algum"
+        },
+        {
+          "id": "c",
+          "text": "Palácios sempre seguros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "armazenando nos seus palácios a violência",
       "feedbackCorrect": "Nos dois textos, violência edificada/armazenada chama juízo sobre a cidade.",
       "feedbackWrong": {
-        "a": "Fortalezas e casas caem.",
-        "c": "Os textos anunciam juízo."
+        "b": "Os textos anunciam juízo.",
+        "c": "Fortalezas e casas caem."
       },
       "hint": "Compare violência e juízo urbano.",
       "learningObjective": "Ligar a violência de Amós à de Miqueias.",

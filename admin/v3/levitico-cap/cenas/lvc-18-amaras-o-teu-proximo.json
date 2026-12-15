@@ -172,23 +172,23 @@
       "options": [
         {
           "id": "a",
-          "text": "surdo"
+          "text": "cego"
         },
         {
           "id": "b",
-          "text": "cego"
+          "text": "surdo"
         },
         {
           "id": "c",
           "text": "Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem colocarás um tropeço diante do cego",
       "feedbackCorrect": "O cego não pode ver o tropeço.",
       "feedbackWrong": {
-        "a": "O surdo é quem não se amaldiçoa.",
+        "b": "O surdo é quem não se amaldiçoa.",
         "c": "Deus é a quem se teme."
       },
       "hint": "Veja quem não enxerga o obstáculo.",
@@ -216,25 +216,25 @@
         },
         {
           "id": "b",
-          "text": "Para o pobre e para o estrangeiro"
+          "text": "Para o dono no dia seguinte"
         },
         {
           "id": "c",
-          "text": "Para os animais do campo"
+          "text": "Para o pobre e para o estrangeiro"
         },
         {
           "id": "d",
-          "text": "Para o dono no dia seguinte"
+          "text": "Para os animais do campo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "deixá-los-ás para o pobre e para o estrangeiro",
       "feedbackCorrect": "A colheita deixa espaço para quem não tem.",
       "feedbackWrong": {
         "a": "Os sacerdotes não são citados.",
-        "c": "Os animais não aparecem.",
-        "d": "O dono não volta para buscar."
+        "b": "O dono não volta para buscar.",
+        "d": "Os animais não aparecem."
       },
       "hint": "Veja quem depende da sobra.",
       "learningObjective": "Escolher a leitura que o texto sustenta (19:10).",
@@ -280,7 +280,7 @@
       "feedbackWrong": {
         "default": "O amor fecha o verso."
       },
-      "hint": "Veja o que vem antes do amor.",
+      "hint": "Atente: o amor ao próximo ocupa o lugar da vingança.",
       "learningObjective": "Reconhecer a sequência do texto (19:18).",
       "evidence": [
         "Levítico 19:18"
@@ -302,24 +302,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descalço"
-        },
-        {
-          "id": "b",
           "text": "sozinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fofoqueiro"
+        },
+        {
+          "id": "c",
+          "text": "descalço"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não andarás como fofoqueiro entre o teu povo",
       "feedbackCorrect": "A língua também pode ferir o próximo.",
       "feedbackWrong": {
-        "a": "Descalço não tem relação com o verso.",
-        "b": "O verso não fala de solidão."
+        "a": "O verso não fala de solidão.",
+        "c": "Descalço não tem relação com o verso."
       },
       "hint": "Veja o que se levanta contra a vida do próximo.",
       "learningObjective": "Lembrar a palavra exata do versículo (19:16).",
@@ -350,24 +350,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ser santo inclui amar o próximo"
+          "text": "Ser santo é se afastar de todos"
         },
         {
           "id": "b",
-          "text": "Ser santo é só fazer sacrifícios"
+          "text": "Ser santo inclui amar o próximo"
         },
         {
           "id": "c",
-          "text": "Ser santo é se afastar de todos"
+          "text": "Ser santo é só fazer sacrifícios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "A santidade chega ao próximo.",
       "feedbackWrong": {
-        "b": "O verso fala de amar.",
-        "c": "O verso pede amor, não distância."
+        "a": "O verso pede amor, não distância.",
+        "c": "O verso fala de amar."
       },
       "hint": "Veja o mandamento do verso.",
       "learningObjective": "Ligar o versículo ao seu contexto (19:18).",
@@ -425,24 +425,24 @@
       "options": [
         {
           "id": "a",
-          "text": "próximo"
+          "text": "manhã"
         },
         {
           "id": "b",
-          "text": "jornaleiro"
+          "text": "próximo"
         },
         {
           "id": "c",
-          "text": "manhã"
+          "text": "jornaleiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a paga do jornaleiro",
       "feedbackCorrect": "O trabalhador do dia precisa do pagamento.",
       "feedbackWrong": {
-        "a": "\"Próximo\" é o geral.",
-        "c": "Manhã é o prazo."
+        "a": "Manhã é o prazo.",
+        "b": "\"Próximo\" é o geral."
       },
       "hint": "Veja o trabalhador pago por dia.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (19:13).",
@@ -465,11 +465,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Para a terra descansar até o ano seguinte"
+          "text": "Para deixar parte para o pobre e o estrangeiro"
         },
         {
           "id": "b",
-          "text": "Para deixar parte para o pobre e o estrangeiro"
+          "text": "Para a terra descansar até o ano seguinte"
         },
         {
           "id": "c",
@@ -480,12 +480,12 @@
           "text": "Para os sacerdotes recolherem a sobra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "deixá-los-ás para o pobre e para o estrangeiro",
       "feedbackCorrect": "A sobra é cuidado com quem não tem terra.",
       "feedbackWrong": {
-        "a": "O descanso da terra não é o motivo aqui.",
+        "b": "O descanso da terra não é o motivo aqui.",
         "c": "Não há venda.",
         "d": "O verso nomeia o pobre e o estrangeiro."
       },
@@ -555,7 +555,7 @@
       "options": [
         {
           "id": "a",
-          "text": "palavras"
+          "text": "falsidade"
         },
         {
           "id": "b",
@@ -563,16 +563,16 @@
         },
         {
           "id": "c",
-          "text": "falsidade"
+          "text": "palavras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem usarão de falsidade",
       "feedbackCorrect": "A verdade protege o próximo.",
       "feedbackWrong": {
-        "a": "Palavras não são proibidas.",
-        "b": "Ferramentas não têm relação."
+        "b": "Ferramentas não têm relação.",
+        "c": "Palavras não são proibidas."
       },
       "hint": "Veja o que acompanha a mentira.",
       "learningObjective": "Lembrar a palavra exata do versículo (19:11).",
@@ -603,24 +603,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mandamento sem importância"
-        },
-        {
-          "id": "b",
           "text": "Ordem só para Israel antigo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O segundo grande mandamento"
+        },
+        {
+          "id": "c",
+          "text": "Mandamento sem importância"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "Jesus cita este verso como o segundo grande mandamento.",
       "feedbackWrong": {
-        "a": "Jesus o coloca entre os maiores.",
-        "b": "Jesus o ensina a todos."
+        "a": "Jesus o ensina a todos.",
+        "c": "Jesus o coloca entre os maiores."
       },
       "hint": "Veja como Jesus classifica este mandamento.",
       "learningObjective": "Ligar o versículo ao seu contexto (19:18).",
@@ -679,11 +679,11 @@
       "options": [
         {
           "id": "a",
-          "text": "próximo"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "filhos"
+          "text": "próximo"
         },
         {
           "id": "c",
@@ -695,8 +695,8 @@
       "evidenceSpan": "nem alimentarás ira",
       "feedbackCorrect": "A ira alimentada vira vingança.",
       "feedbackWrong": {
-        "a": "O próximo é quem se ama.",
-        "b": "Os filhos do povo são o alvo."
+        "a": "Os filhos do povo são o alvo.",
+        "b": "O próximo é quem se ama."
       },
       "hint": "Veja o que cresce quando é alimentado.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (19:18).",
@@ -723,25 +723,25 @@
         },
         {
           "id": "b",
-          "text": "Ela julga o caso, não a pessoa que está nele"
+          "text": "Ela depende do humor do juiz"
         },
         {
           "id": "c",
-          "text": "Ela pode ceder ao mais importante"
+          "text": "Ela julga o caso, não a pessoa que está nele"
         },
         {
           "id": "d",
-          "text": "Ela depende do humor do juiz"
+          "text": "Ela pode ceder ao mais importante"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com justiça julgarás o teu próximo",
       "feedbackCorrect": "Nem pena do pobre, nem medo do grande.",
       "feedbackWrong": {
         "a": "O verso proíbe favorecer o pobre.",
-        "c": "O verso proíbe ceder ao grande.",
-        "d": "O critério é a justiça."
+        "b": "O critério é a justiça.",
+        "d": "O verso proíbe ceder ao grande."
       },
       "hint": "Veja os dois favorecimentos proibidos.",
       "learningObjective": "Escolher a leitura que o texto sustenta (19:15).",
@@ -809,24 +809,24 @@
       "options": [
         {
           "id": "a",
-          "text": "honrareis"
+          "text": "guardareis"
         },
         {
           "id": "b",
-          "text": "profanareis"
+          "text": "honrareis"
         },
         {
           "id": "c",
-          "text": "guardareis"
+          "text": "profanareis"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois profanareis o nome do vosso Deus",
       "feedbackCorrect": "Mentir jurando por Deus desonra o seu nome.",
       "feedbackWrong": {
-        "a": "Jurar falso não honra a Deus.",
-        "c": "Jurar falso não guarda o nome."
+        "a": "Jurar falso não guarda o nome.",
+        "b": "Jurar falso não honra a Deus."
       },
       "hint": "Veja a ligação entre jurar falso e o nome de Deus.",
       "learningObjective": "Lembrar a palavra exata do versículo (19:12).",
@@ -861,11 +861,11 @@
         },
         {
           "id": "b",
-          "text": "O amor anula a lei"
+          "text": "A lei proíbe o amor"
         },
         {
           "id": "c",
-          "text": "A lei proíbe o amor"
+          "text": "O amor anula a lei"
         }
       ],
       "correctOptionId": "a",
@@ -873,8 +873,8 @@
       "evidenceSpan": "amarás o teu próximo",
       "feedbackCorrect": "Paulo diz que o amor não faz mal ao próximo e cumpre a lei.",
       "feedbackWrong": {
-        "b": "Paulo diz que cumpre.",
-        "c": "A lei manda amar."
+        "b": "A lei manda amar.",
+        "c": "Paulo diz que cumpre."
       },
       "hint": "Veja o que Paulo diz que o amor faz com a lei.",
       "learningObjective": "Ligar o versículo ao seu contexto (19:18).",

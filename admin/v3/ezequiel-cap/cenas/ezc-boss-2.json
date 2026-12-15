@@ -221,23 +221,23 @@
       "options": [
         {
           "id": "a",
-          "text": "um sinal"
+          "text": "meio da cidade"
         },
         {
           "id": "b",
-          "text": "meio da cidade"
+          "text": "um sinal"
         },
         {
           "id": "c",
           "text": "abominações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "marca com um sinal na testa",
       "feedbackCorrect": "Ele marca com um sinal na testa dos que suspiram.",
       "feedbackWrong": {
-        "b": "É o caminho do percurso, não o que se marca.",
+        "a": "É o caminho do percurso, não o que se marca.",
         "c": "São o motivo do gemido, não a marca."
       },
       "hint": "Procure o objeto de marca.",
@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um só coração e um espírito novo"
-        },
-        {
-          "id": "b",
           "text": "Mais ídolos detestáveis"
         },
         {
+          "id": "b",
+          "text": "Um só coração e um espírito novo"
+        },
+        {
           "id": "c",
-          "text": "Um coração de pedra reforçado"
+          "text": "Armas para o santuário"
         },
         {
           "id": "d",
-          "text": "Armas para o santuário"
+          "text": "Um coração de pedra reforçado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhes darei um só coração, e dentro deles colocarei um espírito novo",
       "feedbackCorrect": "Ele dá um só coração e coloca um espírito novo.",
       "feedbackWrong": {
-        "b": "Eles retirarão os ídolos, não receberão mais.",
-        "c": "Ele tira o coração de pedra.",
-        "d": "Não há armas neste versículo."
+        "a": "Eles retirarão os ídolos, não receberão mais.",
+        "c": "Não há armas neste versículo.",
+        "d": "Ele tira o coração de pedra."
       },
       "hint": "Leia o que Ele dará e colocará dentro.",
       "learningObjective": "Reconhecer a promessa do coração novo.",
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "Comece pelo levantar da glória; a nuvem fecha."
       },
-      "hint": "Siga levantar, dirigir e encher.",
+      "hint": "A glória sobe do querubim à porta, e a casa fica cheia de nuvem.",
       "learningObjective": "Reconhecer a ordem do movimento da glória.",
       "evidence": [
         "Ezequiel 10:4"
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "chuva"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "ira"
         },
         {
           "id": "c",
-          "text": "chuva"
+          "text": "paz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enviarei sobre você a minha ira",
       "feedbackCorrect": "O que Ele envia é a sua ira.",
       "feedbackWrong": {
-        "b": "Não é paz: é ira.",
-        "c": "Não é chuva: é ira."
+        "a": "Não é chuva: é ira.",
+        "c": "Não é paz: é ira."
       },
       "hint": "Veja o substantivo depois de minha.",
       "learningObjective": "Lembrar o que o fim envia.",
@@ -399,24 +399,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Marca dos que gemem"
+          "text": "Coração de pedra"
         },
         {
           "id": "b",
-          "text": "Bagagem de emigrante"
+          "text": "Marca dos que gemem"
         },
         {
           "id": "c",
-          "text": "Coração de pedra"
+          "text": "Bagagem de emigrante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "marca com um sinal na testa dos homens que suspiram e gemem",
       "feedbackCorrect": "A marca dos que gemem liga ao contexto do juízo.",
       "feedbackWrong": {
-        "b": "É de outro momento da etapa.",
-        "c": "É o que Deus depois troca."
+        "a": "É o que Deus depois troca.",
+        "c": "É de outro momento da etapa."
       },
       "hint": "Una a marca ao tema da travessia.",
       "learningObjective": "Ligar a marca ao contexto.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "grandes abominações"
-        },
-        {
-          "id": "b",
           "text": "Filho do homem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "meu santuário"
+        },
+        {
+          "id": "c",
+          "text": "grandes abominações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "As grandes abominações que a casa de Israel pratica aqui",
       "feedbackCorrect": "Eles praticam grandes abominações ali.",
       "feedbackWrong": {
-        "b": "É o vocativo, não a prática.",
-        "c": "É o lugar de onde Deus se afastaria."
+        "a": "É o vocativo, não a prática.",
+        "b": "É o lugar de onde Deus se afastaria."
       },
       "hint": "Procure o que eles praticam aqui.",
       "learningObjective": "Identificar as abominações no templo.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece pelo só coração; a pedra vem depois."
       },
-      "hint": "Siga dar, colocar e tirar.",
+      "hint": "Siga o que é concedido e a troca que isso realiza.",
       "learningObjective": "Reconhecer a ordem da promessa interior.",
       "evidence": [
         "Ezequiel 11:19"
@@ -558,7 +558,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "mais horríveis"
         },
         {
           "id": "b",
@@ -566,18 +566,18 @@
         },
         {
           "id": "c",
-          "text": "mais horríveis"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que eu me afaste do meu santuário",
       "feedbackCorrect": "\"Para que\" introduz o propósito.",
       "feedbackWrong": {
-        "b": "É quem pratica, não o marcador.",
-        "c": "Aponta a piora, não a finalidade."
+        "a": "Aponta a piora, não a finalidade.",
+        "b": "É quem pratica, não o marcador."
       },
-      "hint": "Procure a expressão de finalidade.",
+      "hint": "Note as duas palavras que ligam a abominação ao afastamento.",
       "learningObjective": "Tocar o marcador de propósito.",
       "evidence": [
         "Ezequiel 8:6"
@@ -598,29 +598,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesmo espalhados, Deus ainda lhes serve de santuário"
+          "text": "O santuário passa a ser os ídolos das nações"
         },
         {
           "id": "b",
-          "text": "No exílio Deus os abandona por completo"
-        },
-        {
-          "id": "c",
           "text": "Só Jerusalém recebe presença; o espalhado não"
         },
         {
+          "id": "c",
+          "text": "Mesmo espalhados, Deus ainda lhes serve de santuário"
+        },
+        {
           "id": "d",
-          "text": "O santuário passa a ser os ídolos das nações"
+          "text": "No exílio Deus os abandona por completo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda assim lhes servirei de santuário",
       "feedbackCorrect": "O contraste \"ainda assim\" afirma presença no espalhar.",
       "feedbackWrong": {
-        "b": "Ele ainda será santuário.",
-        "c": "A promessa é nas terras para onde foram.",
-        "d": "O santuário é o próprio Senhor."
+        "a": "O santuário é o próprio Senhor.",
+        "b": "A promessa é nas terras para onde foram.",
+        "d": "Ele ainda será santuário."
       },
       "hint": "Leia o contraste depois do espalhar.",
       "learningObjective": "Relacionar exílio e santuário.",
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "Comece no fim; feche na glória e no coração."
       },
-      "hint": "Pense em fim, marca e glória.",
+      "hint": "Pense na ordem dos capítulos 7 a 11.",
       "learningObjective": "Ordenar os movimentos da etapa.",
       "evidence": [
         "Ezequiel 7:2",
@@ -683,35 +683,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Ezequiel 10:4, a ___ do Senhor se levantou do querubim.",
-      "prompt": "Em Ezequiel 10:4, a ___ do Senhor se levantou do querubim.",
-      "cue": "Em Ezequiel 10:4, a ___ do Senhor se levantou do querubim.",
+      "question": "Em Ezequiel 10:4, a casa encheu-se de ___.",
+      "prompt": "Em Ezequiel 10:4, a casa encheu-se de ___.",
+      "cue": "Em Ezequiel 10:4, a casa encheu-se de ___.",
       "verseRef": "Ezequiel 10:4",
       "passageText": "Então a glória do Senhor se levantou do querubim e se dirigiu à entrada da casa; a casa encheu-se de nuvem, e o átrio resplandeceu com a glória do Senhor.",
-      "template": "Então a ___ do Senhor se levantou do querubim e se dirigiu à entrada da casa; a casa encheu-se de nuvem, e o átrio resplandeceu com a glória do Senhor.",
+      "template": "Então a glória do Senhor se levantou do querubim e se dirigiu à entrada da casa; a casa encheu-se de ___, e o átrio resplandeceu com a glória do Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "nuvem"
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "água"
         },
         {
           "id": "c",
-          "text": "bagagem"
+          "text": "fumaça"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "a glória do Senhor se levantou do querubim",
-      "feedbackCorrect": "Quem se levanta é a glória do Senhor.",
+      "feedbackCorrect": "A palavra é nuvem.",
       "feedbackWrong": {
-        "b": "Não é espada: é glória.",
-        "c": "Não é bagagem: é glória."
+        "b": "Não é \"água\". O versículo diz \"nuvem\": a glória do Senhor se levantou do querubim.",
+        "c": "Não é \"fumaça\". O versículo diz \"nuvem\": a glória do Senhor se levantou do querubim."
       },
-      "hint": "Veja o sujeito que se levantou.",
+      "hint": "Note o que toma a casa quando a presença se move.",
       "learningObjective": "Lembrar o sujeito do movimento.",
       "evidence": [
         "Ezequiel 10:4"
@@ -744,11 +744,11 @@
         },
         {
           "id": "b",
-          "text": "Fim nos quatro cantos"
+          "text": "Brasas sobre a cidade"
         },
         {
           "id": "c",
-          "text": "Brasas sobre a cidade"
+          "text": "Fim nos quatro cantos"
         }
       ],
       "correctOptionId": "a",
@@ -756,8 +756,8 @@
       "evidenceSpan": "lhes darei um só coração",
       "feedbackCorrect": "Os dois prometem renovação interior no coração.",
       "feedbackWrong": {
-        "b": "Não é o elo.",
-        "c": "É de outro momento."
+        "b": "É de outro momento.",
+        "c": "Não é o elo."
       },
       "hint": "Compare a renovação do interior.",
       "learningObjective": "Relacionar o coração novo a Jeremias.",
@@ -780,24 +780,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ainda assim"
-        },
-        {
-          "id": "b",
           "text": "entre as nações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "por um pouco"
+        },
+        {
+          "id": "c",
+          "text": "ainda assim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda assim lhes servirei de santuário",
       "feedbackCorrect": "\"Ainda assim\" marca o contraste da presença no exílio.",
       "feedbackWrong": {
-        "b": "Descreve o espalhar, não o contraste.",
-        "c": "Marca duração, não o contraste."
+        "a": "Descreve o espalhar, não o contraste.",
+        "b": "Marca duração, não o contraste."
       },
       "hint": "Procure a expressão que vira a frase.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -843,7 +843,7 @@
       "feedbackWrong": {
         "default": "Comece pelos utensílios; a tarde fecha."
       },
-      "hint": "Siga preparo, dia e tarde.",
+      "hint": "Siga quem recebe a ordem e o que faz diante dos outros.",
       "learningObjective": "Compreender a sequência do sinal.",
       "evidence": [
         "Ezequiel 12:3",
@@ -904,11 +904,11 @@
         },
         {
           "id": "b",
-          "text": "um só coração"
+          "text": "dentro deles"
         },
         {
           "id": "c",
-          "text": "dentro deles"
+          "text": "um só coração"
         }
       ],
       "correctOptionId": "a",
@@ -916,8 +916,8 @@
       "evidenceSpan": "tirarei deles o coração de pedra e lhes darei um coração de carne",
       "feedbackCorrect": "Tirar o coração de pedra sustenta a troca interior.",
       "feedbackWrong": {
-        "b": "É o dom; a troca fica clara no tirar a pedra.",
-        "c": "Indica lugar, não a troca."
+        "b": "Indica lugar, não a troca.",
+        "c": "É o dom; a troca fica clara no tirar a pedra."
       },
       "hint": "Procure o que Ele tira deles.",
       "learningObjective": "Tocar o trecho da troca do coração.",
@@ -940,28 +940,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória se afasta do pecado, mas Deus ainda promete coração novo"
+          "text": "No exílio Deus abandona e não será santuário"
         },
         {
           "id": "b",
-          "text": "O juízo poupa a todos sem qualquer marca"
+          "text": "A glória se afasta, mas há coração novo"
         },
         {
           "id": "c",
-          "text": "No exílio Deus abandona e não será santuário"
+          "text": "O juízo poupa a todos sem qualquer marca"
         },
         {
           "id": "d",
           "text": "A glória nunca se move do querubim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhes darei um só coração, e dentro deles colocarei um espírito novo",
       "feedbackCorrect": "Afastamento e promessa interior caminham juntos na etapa.",
       "feedbackWrong": {
-        "b": "Há sinal e juízo seletivo.",
-        "c": "Ele ainda será santuário.",
+        "a": "Ele ainda será santuário.",
+        "c": "Há sinal e juízo seletivo.",
         "d": "A glória se levanta e se dirige à entrada."
       },
       "hint": "Una glória que se move e coração novo.",
@@ -1008,7 +1008,7 @@
       "feedbackWrong": {
         "default": "Comece nas abominações; feche no coração e no sinal."
       },
-      "hint": "Pense em afastamento, marca e promessa.",
+      "hint": "Pense no que faz a glória sair e no que Deus promete mesmo assim.",
       "learningObjective": "Encadear a lógica da etapa.",
       "evidence": [
         "Ezequiel 8:6",
@@ -1038,11 +1038,11 @@
         },
         {
           "id": "b",
-          "text": "pedra"
+          "text": "bronze"
         },
         {
           "id": "c",
-          "text": "bronze"
+          "text": "pedra"
         }
       ],
       "correctOptionId": "a",
@@ -1050,8 +1050,8 @@
       "evidenceSpan": "lhes darei um coração de carne",
       "feedbackCorrect": "O termo do novo coração é carne.",
       "feedbackWrong": {
-        "b": "A pedra é o que Ele tira.",
-        "c": "Não é bronze: é carne."
+        "b": "Não é bronze: é carne.",
+        "c": "A pedra é o que Ele tira."
       },
       "hint": "Veja o substantivo depois de coração de.",
       "learningObjective": "Lembrar o termo do coração novo.",
@@ -1082,24 +1082,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Marcados na testa"
-        },
-        {
-          "id": "b",
           "text": "Fim nos cantos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nuvem no átrio"
+        },
+        {
+          "id": "c",
+          "text": "Marcados na testa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "marca com um sinal na testa",
       "feedbackCorrect": "Os dois mostram preservação marcada na testa.",
       "feedbackWrong": {
-        "b": "Não é o elo.",
-        "c": "É de outro momento."
+        "a": "Não é o elo.",
+        "b": "É de outro momento."
       },
       "hint": "Compare o lugar da marca.",
       "learningObjective": "Ligar a marca a Apocalipse.",
@@ -1126,11 +1126,11 @@
         },
         {
           "id": "b",
-          "text": "sobre os ombros"
+          "text": "às escuras"
         },
         {
           "id": "c",
-          "text": "às escuras"
+          "text": "sobre os ombros"
         }
       ],
       "correctOptionId": "a",
@@ -1138,8 +1138,8 @@
       "evidenceSpan": "te pus como sinal à casa de Israel",
       "feedbackCorrect": "O papel sustentado é ser sinal à casa.",
       "feedbackWrong": {
-        "b": "É parte do gesto, não o papel nomeado.",
-        "c": "Descreve o modo, não o papel."
+        "b": "Descreve o modo, não o papel.",
+        "c": "É parte do gesto, não o papel nomeado."
       },
       "hint": "Procure o que Deus o pôs para ser.",
       "learningObjective": "Tocar o trecho do sinal.",
@@ -1185,7 +1185,7 @@
       "feedbackWrong": {
         "default": "Siga glória (Ez 10), coração (Ez 11) e templo no povo (1 Co 3:16)."
       },
-      "hint": "Siga a história: glória, coração, templo.",
+      "hint": "A glória que sai do querubim abre o coração novo e o Espírito no povo.",
       "learningObjective": "Ver o fio da presença de Deus.",
       "evidence": [
         "Ezequiel 10:4",

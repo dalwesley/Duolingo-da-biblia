@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "três pães"
+          "text": "um amigo"
         },
         {
           "id": "b",
-          "text": "um amigo"
+          "text": "três pães"
         },
         {
           "id": "c",
           "text": "meia-noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "empresta-me três pães",
       "feedbackCorrect": "O pedido da meia-noite é concreto: três pães emprestados.",
       "feedbackWrong": {
-        "b": "O amigo é a quem ele recorre, não o que ele pede emprestado.",
+        "a": "O amigo é a quem ele recorre, não o que ele pede emprestado.",
         "c": "Meia-noite marca a hora do pedido, não o objeto."
       },
       "hint": "Veja o objeto do pedido de empréstimo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus mandou recusar pedido feito de noite"
+          "text": "Não conhece a pessoa que bate à porta"
         },
         {
           "id": "b",
-          "text": "Não há pão guardado dentro da casa"
-        },
-        {
-          "id": "c",
           "text": "A porta está fechada e os filhos estão na cama"
         },
         {
+          "id": "c",
+          "text": "Jesus mandou recusar pedido feito de noite"
+        },
+        {
           "id": "d",
-          "text": "Não conhece a pessoa que bate à porta"
+          "text": "Não há pão guardado dentro da casa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a porta já está fechada, e meus filhos estão comigo na cama",
       "feedbackCorrect": "Ele alega a porta fechada e os filhos já deitados com ele.",
       "feedbackWrong": {
-        "a": "Jesus não manda recusar. Quem alega isso é o homem de dentro.",
-        "b": "A falta de pão está no pedido de fora, não nesta recusa.",
-        "d": "O texto não fala em desconhecimento. Ele reclama da importunação."
+        "a": "O texto não fala em desconhecimento. Ele reclama da importunação.",
+        "c": "Jesus não manda recusar. Quem alega isso é o homem de dentro.",
+        "d": "A falta de pão está no pedido de fora, não nesta recusa."
       },
       "hint": "Leia os motivos ditos de dentro da casa.",
       "learningObjective": "Identificar a alegação de quem não quer se levantar.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cinco"
+          "text": "três"
         },
         {
           "id": "b",
-          "text": "dois"
+          "text": "cinco"
         },
         {
           "id": "c",
-          "text": "três"
+          "text": "dois"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "empresta-me três pães",
       "feedbackCorrect": "O pedido é preciso: três pães para quem chegou de viagem.",
       "feedbackWrong": {
-        "a": "Cinco não aparece. O homem pede um número menor.",
-        "b": "Dois não aparece no versículo. O número dito é outro."
+        "b": "Cinco não aparece. O homem pede um número menor.",
+        "c": "Dois não aparece no versículo. O número dito é outro."
       },
       "hint": "Conte os pães no pedido de empréstimo.",
       "learningObjective": "Lembrar a quantidade de pães pedida na história.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos já na cama"
+          "text": "Nada para oferecer"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Nada para oferecer"
+          "text": "Filhos já na cama"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu não tenho nada para lhe oferecer",
       "feedbackCorrect": "O versículo explica o aperto: chegou visita e não há o que pôr à mesa.",
       "feedbackWrong": {
-        "a": "Os filhos na cama aparecem na recusa seguinte, não neste aperto.",
-        "b": "O Pai e o Espírito vêm no fim do ensino, não neste pedido."
+        "b": "O Pai e o Espírito vêm no fim do ensino, não neste pedido.",
+        "c": "Os filhos na cama aparecem na recusa seguinte, não neste aperto."
       },
       "hint": "Veja o que falta na casa quando a visita chega.",
       "learningObjective": "Ligar o pedido de pão à falta de algo para oferecer.",
@@ -498,24 +498,24 @@
         },
         {
           "id": "b",
-          "text": "O Pai dorme e só atende quem insiste muito"
+          "text": "Pais maus dão o bom; o Pai dá o Espírito"
         },
         {
           "id": "c",
-          "text": "Se pais maus dão o que é bom, o Pai ainda mais dará o Espírito"
+          "text": "O Pai dorme e só atende quem insiste muito"
         },
         {
           "id": "d",
           "text": "O Pai pode dar pedra ou cobra num pedido ruim"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quanto mais o Pai celestial dará o Espírito Santo",
       "feedbackCorrect": "O quanto mais sobe dos pais humanos ao Pai, que dá o Espírito Santo.",
       "feedbackWrong": {
         "a": "O argumento não diminui o Pai. Ele dá além do que pais maus sabem dar.",
-        "b": "Quem está na cama é o amigo da parábola, não o Pai celestial.",
+        "c": "Quem está na cama é o amigo da parábola, não o Pai celestial.",
         "d": "Pedra e cobra são o que um pai não dá. O Pai dá o Espírito Santo."
       },
       "hint": "Observe a comparação que começa em quanto mais.",
@@ -586,11 +586,11 @@
       "options": [
         {
           "id": "a",
-          "text": "amizade"
+          "text": "viagem"
         },
         {
           "id": "b",
-          "text": "viagem"
+          "text": "amizade"
         },
         {
           "id": "c",
@@ -602,8 +602,8 @@
       "evidenceSpan": "por causa da importunação",
       "feedbackCorrect": "Ele se levanta por causa da importunação, não por ser amigo.",
       "feedbackWrong": {
-        "a": "A amizade é o motivo que o texto diz não bastar para ele se levantar.",
-        "b": "A viagem explica a visita, não o motivo de ele sair da cama."
+        "a": "A viagem explica a visita, não o motivo de ele sair da cama.",
+        "b": "A amizade é o motivo que o texto diz não bastar para ele se levantar."
       },
       "hint": "Olhe o motivo citado logo depois de todavia.",
       "learningObjective": "Lembrar o motivo que leva o homem a dar o que falta.",
@@ -638,20 +638,20 @@
         },
         {
           "id": "b",
-          "text": "Pedir, buscar e bater"
+          "text": "Ovo no lugar do pão"
         },
         {
           "id": "c",
-          "text": "Ovo no lugar do pão"
+          "text": "Pedir, buscar e bater"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Peçam, e será-lhes dado; busquem e encontrarão; batam, e a porta se abrirá",
       "feedbackCorrect": "Os dois textos mandam pedir, buscar e bater, com a porta que se abre.",
       "feedbackWrong": {
         "a": "A porta fechada à noite é a parábola anterior, não o dito de Mateus.",
-        "c": "Ovo e pão estão na comparação dos pais, ausente em Mateus 7:7."
+        "b": "Ovo e pão estão na comparação dos pais, ausente em Mateus 7:7."
       },
       "hint": "Compare os três verbos que abrem os dois versículos.",
       "learningObjective": "Relacionar o chamado de Lucas 11:9 ao mesmo chamado em Mateus 7:7.",
@@ -714,20 +714,20 @@
         },
         {
           "id": "b",
-          "text": "seus filhos"
+          "text": "Espírito Santo"
         },
         {
           "id": "c",
-          "text": "Espírito Santo"
+          "text": "seus filhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dará o Espírito Santo àqueles que o pedirem",
       "feedbackCorrect": "O dom que Jesus nomeia não é objeto: é o Espírito Santo.",
       "feedbackWrong": {
         "a": "Boas dádivas são o que pais humanos sabem dar. O Pai dará o Espírito Santo.",
-        "b": "Seus filhos indica quem recebe dos pais, não o dom do Pai."
+        "c": "Seus filhos indica quem recebe dos pais, não o dom do Pai."
       },
       "hint": "Veja o dom nomeado depois de dará o.",
       "learningObjective": "Localizar o dom que o texto atribui ao Pai celestial.",
@@ -750,29 +750,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os filhos na cama anulam o pedido feito"
+          "text": "A recusa inicial cede quando a insistência continua"
         },
         {
           "id": "b",
-          "text": "A porta fechada encerra o pedido sem mudança"
-        },
-        {
-          "id": "c",
           "text": "Deus é o vizinho e só atende depois de cansar"
         },
         {
+          "id": "c",
+          "text": "Os filhos na cama anulam o pedido feito"
+        },
+        {
           "id": "d",
-          "text": "A recusa inicial cede quando a insistência continua"
+          "text": "A porta fechada encerra o pedido sem mudança"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "levantará, todavia, por causa da importunação, e lhe dará tudo o que necessitar",
       "feedbackCorrect": "Ele recusa de início, mas a importunação o faz dar o que falta.",
       "feedbackWrong": {
-        "a": "Os filhos explicam a desculpa inicial, não o fim da história.",
-        "b": "A recusa não é a última palavra. Ele se levanta e dá o necessário.",
-        "c": "O vizinho é o caso menor. Jesus não diz que o Pai age por cansaço."
+        "b": "O vizinho é o caso menor. Jesus não diz que o Pai age por cansaço.",
+        "c": "Os filhos explicam a desculpa inicial, não o fim da história.",
+        "d": "A recusa não é a última palavra. Ele se levanta e dá o necessário."
       },
       "hint": "Compare a desculpa do versículo 7 com o desfecho do 8.",
       "learningObjective": "Distinguir a recusa inicial do desfecho causado pela importunação.",
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "celestial"
+          "text": "relutante"
         },
         {
           "id": "b",
-          "text": "terreno"
+          "text": "celestial"
         },
         {
           "id": "c",
-          "text": "relutante"
+          "text": "terreno"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Pai celestial dará o Espírito Santo",
       "feedbackCorrect": "O contraste é com pais humanos: quem dá o Espírito é o Pai celestial.",
       "feedbackWrong": {
-        "b": "Terreno caberia aos pais da comparação. O texto diz Pai celestial.",
-        "c": "Relutante descreve o amigo da parábola, não o Pai deste versículo."
+        "a": "Relutante descreve o amigo da parábola, não o Pai deste versículo.",
+        "c": "Terreno caberia aos pais da comparação. O texto diz Pai celestial."
       },
       "hint": "Observe o adjetivo que acompanha a palavra Pai.",
       "learningObjective": "Lembrar o termo que distingue o Pai que dá o Espírito Santo.",
@@ -890,11 +890,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedido feito à meia-noite"
+          "text": "Vizinho que não se levanta"
         },
         {
           "id": "b",
-          "text": "Vizinho que não se levanta"
+          "text": "Pedido feito à meia-noite"
         },
         {
           "id": "c",
@@ -906,8 +906,8 @@
       "evidenceSpan": "quanto mais o Pai celestial dará o Espírito Santo",
       "feedbackCorrect": "Nos dois, o Pai dá além do que pais maus sabem dar aos filhos.",
       "feedbackWrong": {
-        "a": "A meia-noite abre a parábola. Mateus 7:11 fala de pais e do Pai.",
-        "b": "O vizinho que não quer se levantar não aparece em Mateus 7:11."
+        "a": "O vizinho que não quer se levantar não aparece em Mateus 7:11.",
+        "b": "A meia-noite abre a parábola. Mateus 7:11 fala de pais e do Pai."
       },
       "hint": "Compare a subida do argumento nos dois textos.",
       "learningObjective": "Ligar o argumento de Lucas 11:13 ao mesmo argumento em Mateus 7:11.",

@@ -240,7 +240,7 @@
         "a": "Provação é o cenário, não o fruto.",
         "c": "Pobreza é o cenário; o fruto é generosidade."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Repare na riqueza que a alegria da Macedônia produziu.",
       "learningObjective": "Identificar o fruto da alegria macedônia.",
       "evidence": [
         "2 Coríntios 8:2"
@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Úteis só para comparação entre líderes"
-        },
-        {
-          "id": "b",
           "text": "Poderosas em Deus, para destruir fortalezas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Feitas para destruir a igreja"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Apenas carnais e frágeis"
+        },
+        {
+          "id": "d",
+          "text": "Úteis só para comparação entre líderes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas sim poderosas em Deus, para destruir fortalezas",
       "feedbackCorrect": "As armas não são carnais; são poderosas em Deus.",
       "feedbackWrong": {
-        "a": "10:12 critica a comparação.",
-        "c": "A autoridade é para edificação.",
-        "d": "O texto diz poderosas em Deus."
+        "b": "A autoridade é para edificação.",
+        "c": "O texto diz poderosas em Deus.",
+        "d": "10:12 critica a comparação."
       },
       "hint": "Veja o contraste depois de \"não são carnais\".",
       "learningObjective": "Observar as armas poderosas em Deus.",
@@ -342,35 +342,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 2 Coríntios 9:6, quem semeia com abundância também ceifará com ___.",
-      "prompt": "Em 2 Coríntios 9:6, quem semeia com abundância também ceifará com ___.",
-      "cue": "Em 2 Coríntios 9:6, quem semeia com abundância também ceifará com ___.",
+      "question": "Em 2 Coríntios 9:6, quem semeia pouco também ___.",
+      "prompt": "Em 2 Coríntios 9:6, quem semeia pouco também ___.",
+      "cue": "Em 2 Coríntios 9:6, quem semeia pouco também ___.",
       "verseRef": "2 Coríntios 9:6",
       "passageText": "E digo isto: Aquele que semeia pouco, também ceifará pouco; e aquele que semeia com abundância, também ceifará com abundância.",
-      "template": "E digo isto: Aquele que semeia pouco, também ceifará pouco; e aquele que semeia com ___, também ceifará com abundância.",
+      "template": "E digo isto: Aquele que semeia pouco, também ___; e aquele que semeia com abundância, também ceifará com abundância.",
       "options": [
         {
           "id": "a",
-          "text": "escassez"
+          "text": "ceifará muito"
         },
         {
           "id": "b",
-          "text": "tristeza"
+          "text": "ceifará tristeza"
         },
         {
           "id": "c",
-          "text": "abundância"
+          "text": "ceifará pouco"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "também ceifará com abundância",
-      "feedbackCorrect": "A colheita acompanha a semeadura abundante.",
+      "feedbackCorrect": "Quem semeia pouco também ceifa pouco.",
       "feedbackWrong": {
-        "a": "O texto fala de abundância.",
-        "b": "O texto fala de abundância."
+        "a": "A colheita de quem semeia pouco é pouca, não muita.",
+        "b": "O versículo fala em ceifar pouco, não em tristeza."
       },
-      "hint": "Complete a segunda metade do contraste.",
+      "hint": "Note a colheita de quem semeia pouco neste contraste.",
       "learningObjective": "Lembrar a proporção semear–ceifar.",
       "evidence": [
         "2 Coríntios 9:6"
@@ -399,23 +399,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Autoridade sem qualquer fim"
+          "text": "Autoridade que edifica"
         },
         {
           "id": "b",
-          "text": "Autoridade que edifica"
+          "text": "Autoridade sem qualquer fim"
         },
         {
           "id": "c",
           "text": "Autoridade que destrói"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para edificação e não para destruição de vocês",
       "feedbackCorrect": "A autoridade foi confiada para edificação.",
       "feedbackWrong": {
-        "a": "O fim é edificação.",
+        "b": "O fim é edificação.",
         "c": "O texto exclui a destruição."
       },
       "hint": "Veja o par edificação / destruição.",
@@ -439,26 +439,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo"
+          "text": "altivez"
         },
         {
           "id": "b",
-          "text": "altivez"
+          "text": "Cristo"
         },
         {
           "id": "c",
           "text": "especulações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "à obediência de Cristo",
       "feedbackCorrect": "Todo pensamento vai à obediência de Cristo.",
       "feedbackWrong": {
-        "b": "Altivez é destruída, não o destino.",
+        "a": "Altivez é destruída, não o destino.",
         "c": "Especulações são destruídas."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Note a quem a obediência do pensamento se apoia.",
       "learningObjective": "Identificar o destino do pensamento.",
       "evidence": [
         "2 Coríntios 10:5"
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece por \"não com tristeza\"; alegria fecha."
       },
-      "hint": "A negação da tristeza vem antes do amor de Deus.",
+      "hint": "O dar alegre, sem tristeza nem obrigação, é o que Deus ama.",
       "learningObjective": "Reconhecer a sequência do dar alegre.",
       "evidence": [
         "2 Coríntios 9:7"
@@ -558,26 +558,26 @@
       "options": [
         {
           "id": "a",
-          "text": "graças"
-        },
-        {
-          "id": "b",
           "text": "Porque"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "santos"
+        },
+        {
+          "id": "c",
+          "text": "graças"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque este ministério não apenas supre",
       "feedbackCorrect": "\"Porque\" abre a razão: o ministério supre e gera graças.",
       "feedbackWrong": {
-        "a": "\"Graças\" é o fruto; o marcador abre o versículo.",
-        "c": "\"Santos\" são quem recebe a provisão, não o marcador."
+        "b": "\"Santos\" são quem recebe a provisão, não o marcador.",
+        "c": "\"Graças\" é o fruto; o marcador abre o versículo."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Repare na palavra que explica este ministério da oferta.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "2 Coríntios 9:12"
@@ -709,7 +709,7 @@
         "b": "Cartas aparecem depois; aqui são fortalezas.",
         "c": "A autoridade edifica a igreja."
       },
-      "hint": "Veja o objeto de \"destruir\".",
+      "hint": "Repare no que as armas poderosas em Deus derrubam.",
       "learningObjective": "Lembrar o alvo das armas.",
       "evidence": [
         "2 Coríntios 10:4"
@@ -742,20 +742,20 @@
         },
         {
           "id": "b",
-          "text": "A medida do dar volta"
+          "text": "Só receber importa"
         },
         {
           "id": "c",
-          "text": "Só receber importa"
+          "text": "A medida do dar volta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "também ceifará com abundância",
       "feedbackCorrect": "Nos dois textos, a medida do dar retorna.",
       "feedbackWrong": {
         "a": "Os dois falam de retorno generoso.",
-        "c": "O foco é dar e ceifar."
+        "b": "O foco é dar e ceifar."
       },
       "hint": "Compare medida e retorno.",
       "learningObjective": "Relacionar semeadura e medida.",
@@ -779,23 +779,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "armas"
         },
         {
           "id": "b",
-          "text": "armas"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "sofismas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não são carnais, mas sim poderosas em Deus",
       "feedbackCorrect": "\"Mas\" marca o contraste das armas.",
       "feedbackWrong": {
-        "b": "\"Armas\" é o tema; o contraste é \"mas\".",
+        "a": "\"Armas\" é o tema; o contraste é \"mas\".",
         "c": "\"Sofismas\" é o que se anula."
       },
       "hint": "Procure a conjunção no contraste.",
@@ -842,7 +842,7 @@
       "feedbackWrong": {
         "default": "Comece por 8:9; depois 9:7 e 10:5."
       },
-      "hint": "Siga Cristo → alegria → pensamento cativo.",
+      "hint": "Siga a pobreza de Cristo que liga a oferta alegre à obediência.",
       "learningObjective": "Compreender a lógica da etapa.",
       "evidence": [
         "2 Coríntios 8:9",
@@ -904,22 +904,22 @@
         },
         {
           "id": "b",
-          "text": "conhecem a graça"
+          "text": "tornassem ricos"
         },
         {
           "id": "c",
-          "text": "tornassem ricos"
+          "text": "conhecem a graça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vocês se tornassem ricos",
       "feedbackCorrect": "O fim é que, pela pobreza dele, se tornassem ricos.",
       "feedbackWrong": {
         "a": "Nomeia quem age; o fim é o enriquecimento.",
-        "b": "Conhecer a graça introduz; o fim é enriquecer."
+        "c": "Conhecer a graça introduz; o fim é enriquecer."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Repare no que a pobreza de Cristo realiza nos crentes.",
       "learningObjective": "Sustentar o fruto da pobreza de Cristo.",
       "evidence": [
         "2 Coríntios 8:9"
@@ -940,29 +940,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Serve com generosidade e luta com armas de Deus"
-        },
-        {
-          "id": "b",
           "text": "Busca destruir a igreja com autoridade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Depende de aparência e comparação"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Ordena a oferta como imposto rígido"
+        },
+        {
+          "id": "d",
+          "text": "Serve com generosidade e luta com armas de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para edificação e não para destruição de vocês",
       "feedbackCorrect": "Generosidade, alegria e edificação marcam a autoridade.",
       "feedbackWrong": {
-        "b": "10:8 exclui a destruição.",
-        "c": "10:12 chama a comparação de insensatez.",
-        "d": "8:8 nega o tom de mandamento."
+        "a": "10:8 exclui a destruição.",
+        "b": "10:12 chama a comparação de insensatez.",
+        "c": "8:8 nega o tom de mandamento."
       },
       "hint": "Una caps. 8, 9 e 10.",
       "learningObjective": "Escolher a leitura sustentável da etapa.",
@@ -1032,7 +1032,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tristeza"
+          "text": "opressão"
         },
         {
           "id": "b",
@@ -1040,7 +1040,7 @@
         },
         {
           "id": "c",
-          "text": "opressão"
+          "text": "tristeza"
         }
       ],
       "correctOptionId": "b",
@@ -1048,10 +1048,10 @@
       "evidenceSpan": "Deus ama quem dá com alegria",
       "feedbackCorrect": "A palavra que carrega o sentido é alegria.",
       "feedbackWrong": {
-        "a": "O texto exclui a tristeza.",
-        "c": "O texto aponta alegria."
+        "a": "O texto aponta alegria.",
+        "c": "O texto exclui a tristeza."
       },
-      "hint": "É a última palavra do versículo.",
+      "hint": "Repare no modo de contribuir que Deus ama.",
       "learningObjective": "Lembrar o termo do dar alegre.",
       "evidence": [
         "2 Coríntios 9:7"
@@ -1080,7 +1080,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Luta espiritual, não carne"
+          "text": "Armas apenas humanas"
         },
         {
           "id": "b",
@@ -1088,16 +1088,16 @@
         },
         {
           "id": "c",
-          "text": "Armas apenas humanas"
+          "text": "Luta espiritual, não carne"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não travamos a luta segundo a carne",
       "feedbackCorrect": "Nos dois textos, a luta não é segundo a carne.",
       "feedbackWrong": {
-        "b": "Efésios nega luta contra sangue e carne.",
-        "c": "As armas são poderosas em Deus."
+        "a": "As armas são poderosas em Deus.",
+        "b": "Efésios nega luta contra sangue e carne."
       },
       "hint": "Compare \"carne\" e a natureza da luta.",
       "learningObjective": "Ligar as armas em Coríntios e Efésios.",
@@ -1121,11 +1121,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "Graças"
         },
         {
           "id": "b",
-          "text": "Graças"
+          "text": "Deus"
         },
         {
           "id": "c",
@@ -1137,10 +1137,10 @@
       "evidenceSpan": "seu dom inefável",
       "feedbackCorrect": "O dom de Deus é chamado de inefável.",
       "feedbackWrong": {
-        "a": "\"Deus\" é quem dá; o adjetivo é inefável.",
-        "b": "\"Graças\" é a ação de agradecer."
+        "a": "\"Graças\" é a ação de agradecer.",
+        "b": "\"Deus\" é quem dá; o adjetivo é inefável."
       },
-      "hint": "É a última palavra do versículo.",
+      "hint": "Repare na qualidade do dom pelo qual Paulo agradece.",
       "learningObjective": "Sustentar o dom inefável.",
       "evidence": [
         "2 Coríntios 9:15"

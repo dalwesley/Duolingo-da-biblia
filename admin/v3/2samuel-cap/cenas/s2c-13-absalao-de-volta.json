@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "Joabe"
+          "text": "levantou"
         },
         {
           "id": "c",
-          "text": "levantou"
+          "text": "Joabe"
         }
       ],
       "correctOptionId": "a",
@@ -217,10 +217,10 @@
       "evidenceSpan": "Gesur",
       "feedbackCorrect": "Isso: \"Gesur\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "\"Joabe\" está no versículo, mas não responde à pergunta.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "\"Joabe\" está no versículo, mas não responde à pergunta."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o lugar aonde Joabe vai buscá-lo.",
       "learningObjective": "Identificar Gesur.",
       "evidence": [
         "2 Samuel 14:23"
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sete dias"
+          "text": "Quarenta anos"
         },
         {
           "id": "b",
@@ -249,11 +249,11 @@
         },
         {
           "id": "c",
-          "text": "Dois anos completos"
+          "text": "Dois anos"
         },
         {
           "id": "d",
-          "text": "Quarenta anos"
+          "text": "Sete dias"
         }
       ],
       "correctOptionId": "c",
@@ -261,9 +261,9 @@
       "evidenceSpan": "dois anos completos em Jerusalém",
       "feedbackCorrect": "Dois anos.",
       "feedbackWrong": {
-        "a": "Não é sete dias.",
+        "a": "Não é quarenta.",
         "b": "Não é três meses.",
-        "d": "Não é quarenta."
+        "d": "Não é sete dias."
       },
       "hint": "Leia o tempo.",
       "learningObjective": "Reconhecer os dois anos.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo retorno."
       },
-      "hint": "O que é negado?",
+      "hint": "Siga o que é pedido e o que se cumpre.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 14:24"
@@ -350,7 +350,7 @@
         "b": "Não é servo.",
         "c": "Não é velho."
       },
-      "hint": "Como o chama?",
+      "hint": "Veja como o rei chama Absalão nesse pedido.",
       "learningObjective": "Lembrar jovem.",
       "evidence": [
         "2 Samuel 14:21"
@@ -398,7 +398,7 @@
         "b": "Há distância.",
         "c": "Ele volta à cidade."
       },
-      "hint": "O que é negado?",
+      "hint": "Olhe a condição que o rei impõe à volta.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 14:24"
@@ -473,7 +473,7 @@
         "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que mostra a recusa de Joabe.",
       "learningObjective": "Tocar o porém.",
       "evidence": [
         "2 Samuel 14:29"
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Volta com trono garantido"
+          "text": "Exílio forçado a Gesur"
         },
         {
           "id": "b",
-          "text": "Exílio forçado a Gesur"
+          "text": "Volta sem ver a face do rei"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Volta à casa sem ver a face do rei"
+          "text": "Volta com trono garantido"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não vejas a minha face",
       "feedbackCorrect": "Resultado da ordem.",
       "feedbackWrong": {
-        "a": "Há distância.",
-        "b": "Ele já voltou.",
-        "c": "Joabe trouxe."
+        "a": "Ele já voltou.",
+        "c": "Joabe trouxe.",
+        "d": "Há distância."
       },
       "hint": "Leia a ordem.",
       "learningObjective": "Compreender a distância.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem."
       },
-      "hint": "O que fecha?",
+      "hint": "Note o que a obediência ao pedido muda na relação.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 14:21",
@@ -576,35 +576,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 2 Samuel 14:24, complete: não vejas a minha ___.",
-      "prompt": "Em 2 Samuel 14:24, complete: não vejas a minha ___.",
-      "cue": "Em 2 Samuel 14:24, complete: não vejas a minha ___.",
+      "question": "Em 2 Samuel 14:24, complete: Assim, Absalão ___ para sua casa.",
+      "prompt": "Em 2 Samuel 14:24, complete: Assim, Absalão ___ para sua casa.",
+      "cue": "Em 2 Samuel 14:24, complete: Assim, Absalão ___ para sua casa.",
       "verseRef": "2 Samuel 14:24",
       "passageText": "E o rei disse: \"Retorna para a tua casa e não vejas a minha face.\" Assim, Absalão voltou para sua casa e não viu a face do rei.",
-      "template": "E o rei disse: \"Retorna para a tua casa e não vejas a minha ___.\" Assim, Absalão voltou para sua casa e não viu a face do rei.",
+      "template": "E o rei disse: \"Retorna para a tua casa e não vejas a minha face.\" Assim, Absalão ___ para sua casa e não viu a face do rei.",
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "fugiu"
         },
         {
           "id": "b",
-          "text": "face"
+          "text": "subiu"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "voltou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não vejas a minha face",
       "feedbackCorrect": "Face.",
       "feedbackWrong": {
-        "a": "Não é casa.",
-        "c": "Não é espada."
+        "a": "O versículo não traz “fugiu” nesta lacuna.",
+        "b": "O versículo não traz “subiu” nesta lacuna."
       },
-      "hint": "O que é negado?",
+      "hint": "Veja o verbo da volta de Absalão para casa.",
       "learningObjective": "Lembrar face.",
       "evidence": [
         "2 Samuel 14:24"
@@ -728,7 +728,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que os servos fazem com a cevada.",
       "learningObjective": "Tocar fogo.",
       "evidence": [
         "2 Samuel 14:30"
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela volta."
       },
-      "hint": "O que fecha?",
+      "hint": "Note o que a distância prolongada faz com o gesto do rei.",
       "learningObjective": "Encadear a volta.",
       "evidence": [
         "2 Samuel 14:24"
@@ -858,7 +858,7 @@
         "a": "Não é expulsou.",
         "b": "Não é matou."
       },
-      "hint": "O que o rei faz?",
+      "hint": "Veja o gesto final do rei com Absalão.",
       "learningObjective": "Lembrar beijou.",
       "evidence": [
         "2 Samuel 14:33"

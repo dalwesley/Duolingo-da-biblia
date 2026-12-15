@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele o fará esperar em silêncio"
-        },
-        {
-          "id": "b",
           "text": "Ele o porá à prova outra vez"
         },
         {
+          "id": "b",
+          "text": "Ele o fará esperar em silêncio"
+        },
+        {
           "id": "c",
-          "text": "Ele o exaltará"
+          "text": "Ele o deixará sozinho"
         },
         {
           "id": "d",
-          "text": "Ele o deixará sozinho"
+          "text": "Ele o exaltará"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Humilhem-se na presença do Senhor, e ele os exaltará",
       "feedbackCorrect": "Quem se humilha na presença do Senhor é exaltado por ele.",
       "feedbackWrong": {
-        "a": "O versículo promete uma ação do Senhor, e não silêncio.",
-        "b": "O texto não fala de nova prova, mas de exaltação.",
-        "d": "O versículo promete o contrário: o Senhor o levanta."
+        "a": "O texto não fala de nova prova, mas de exaltação.",
+        "b": "O versículo promete uma ação do Senhor, e não silêncio.",
+        "c": "O versículo promete o contrário: o Senhor o levanta."
       },
       "hint": "Veja a promessa que vem depois da ordem de se humilhar.",
       "learningObjective": "Reconhecer a promessa feita a quem se humilha.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela sujeição a Deus; a fuga do diabo vem por último."
       },
-      "hint": "O versículo abre com a ordem a Deus e fecha com o resultado.",
+      "hint": "Siga a submissão rumo à fuga do adversário.",
       "learningObjective": "Seguir a ordem do texto sobre sujeição e resistência.",
       "evidence": [
         "Tiago 4:7"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mundo"
+          "text": "Rei"
         },
         {
           "id": "b",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "Mundo"
         }
       ],
       "correctOptionId": "b",
@@ -347,8 +347,8 @@
       "evidenceSpan": "Humilhem-se na presença do Senhor",
       "feedbackCorrect": "A humildade é diante do Senhor, que exalta.",
       "feedbackWrong": {
-        "a": "O texto não manda humilhar-se diante do mundo, mas diante de Deus.",
-        "c": "Nenhum rei aparece no versículo; a presença é a do Senhor."
+        "a": "Nenhum rei aparece no versículo; a presença é a do Senhor.",
+        "c": "O texto não manda humilhar-se diante do mundo, mas diante de Deus."
       },
       "hint": "Veja o título de quem exaltará os humildes.",
       "learningObjective": "Lembrar diante de quem Tiago manda se humilhar.",
@@ -383,11 +383,11 @@
         },
         {
           "id": "b",
-          "text": "Afastar-se dos irmãos"
+          "text": "Esperar de braços cruzados"
         },
         {
           "id": "c",
-          "text": "Esperar de braços cruzados"
+          "text": "Afastar-se dos irmãos"
         }
       ],
       "correctOptionId": "a",
@@ -395,8 +395,8 @@
       "evidenceSpan": "Aproximem-se de Deus, e Ele se aproximará de vocês",
       "feedbackCorrect": "O chamado de Tiago é para se aproximar de Deus, que também se aproxima.",
       "feedbackWrong": {
-        "b": "O versículo manda ir a Deus, e não se afastar dos irmãos.",
-        "c": "Tiago pede ação: aproximar-se e purificar as mãos."
+        "b": "Tiago pede ação: aproximar-se e purificar as mãos.",
+        "c": "O versículo manda ir a Deus, e não se afastar dos irmãos."
       },
       "hint": "Veja o primeiro pedido do versículo.",
       "learningObjective": "Ligar o contexto de volta a Deus ao chamado de Tiago 4:8.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "false": "O versículo diz que quem julga o irmão fala mal da lei e a julga."
       },
-      "hint": "Veja o que acontece com a lei quando se julga o irmão.",
+      "hint": "Note o título que substitui o observador.",
       "learningObjective": "Ver a relação entre julgar o irmão e julgar a lei.",
       "evidence": [
         "Tiago 4:11"
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
           "text": "próximo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "salvar"
+        },
+        {
+          "id": "c",
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas quem és tu para julgar o próximo",
       "feedbackCorrect": "O \"mas\" vira do poder de Deus para a pergunta a quem julga.",
       "feedbackWrong": {
-        "b": "Próximo é quem se julga, e não a palavra que marca a virada.",
-        "c": "Salvar descreve o poder do Juiz, e não a virada do argumento."
+        "a": "Próximo é quem se julga, e não a palavra que marca a virada.",
+        "b": "Salvar descreve o poder do Juiz, e não a virada do argumento."
       },
       "hint": "Procure a palavra que abre a pergunta, depois do ponto e vírgula.",
       "learningObjective": "Tocar o marcador de contraste do versículo.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O julgamento do irmão não afeta a lei"
+          "text": "Deus delega o julgamento aos irmãos mais firmes"
         },
         {
           "id": "b",
@@ -502,21 +502,21 @@
         },
         {
           "id": "c",
-          "text": "Deus delega o julgamento aos irmãos mais firmes"
+          "text": "Quem julga o irmão ocupa o lugar do único Juiz"
         },
         {
           "id": "d",
-          "text": "Quem julga o irmão ocupa o lugar do único Juiz"
+          "text": "O julgamento do irmão não afeta a lei"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se julgas a lei, não és observador da lei, mas juiz",
       "feedbackCorrect": "Quem julga passa de observador da lei a juiz, lugar que só Deus ocupa.",
       "feedbackWrong": {
-        "a": "Julgar o irmão é falar mal da lei, segundo o texto.",
+        "a": "O texto fala de um só Legislador e Juiz, e não de irmãos juízes.",
         "b": "O versículo diz o contrário: quem julga deixa de observar a lei.",
-        "c": "O texto fala de um só Legislador e Juiz, e não de irmãos juízes."
+        "d": "Julgar o irmão é falar mal da lei, segundo o texto."
       },
       "hint": "Compare o título de quem julga com o título de Deus.",
       "learningObjective": "Relacionar o julgamento do irmão ao lugar que é só de Deus.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "obedeçam"
+          "text": "resistam"
         },
         {
           "id": "b",
@@ -592,16 +592,16 @@
         },
         {
           "id": "c",
-          "text": "resistam"
+          "text": "obedeçam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas resistam ao diabo",
       "feedbackCorrect": "A ordem é resistir: o diabo foge de quem se sujeita a Deus e lhe resiste.",
       "feedbackWrong": {
-        "a": "Obedecer ao diabo seria o oposto do que o versículo manda.",
-        "b": "Servir ao diabo contradiz a ordem do texto."
+        "b": "Servir ao diabo contradiz a ordem do texto.",
+        "c": "Obedecer ao diabo seria o oposto do que o versículo manda."
       },
       "hint": "Veja a ação que vem depois do mas.",
       "learningObjective": "Lembrar o verbo que carrega a ação contra o diabo.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "observador"
+          "text": "juiz"
         },
         {
           "id": "b",
-          "text": "juiz"
+          "text": "observador"
         },
         {
           "id": "c",
           "text": "irmão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não és observador da lei, mas juiz",
       "feedbackCorrect": "Quem julga a lei deixa de ser observador e se faz juiz.",
       "feedbackWrong": {
-        "a": "Observador é o papel que a pessoa perde ao julgar.",
+        "b": "Observador é o papel que a pessoa perde ao julgar.",
         "c": "Irmão é quem é julgado, e não o papel de quem julga."
       },
       "hint": "Veja a última palavra do versículo.",
@@ -752,25 +752,25 @@
         },
         {
           "id": "b",
-          "text": "Resistir ao diabo dispensa a sujeição a Deus"
+          "text": "Deus só se aproxima de quem já é puro"
         },
         {
           "id": "c",
-          "text": "A vida com Deus une sujeição, resistência ao mal e aproximação"
+          "text": "Resistir ao diabo dispensa a sujeição a Deus"
         },
         {
           "id": "d",
-          "text": "Deus só se aproxima de quem já é puro"
+          "text": "A vida com Deus une sujeição, resistência ao mal e aproximação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Sujeitem-se, portanto, a Deus; mas resistam ao diabo",
       "feedbackCorrect": "A resistência nasce da sujeição, e a aproximação a Deus a sustenta.",
       "feedbackWrong": {
         "a": "O chamado a se aproximar de Deus faz parte da mesma ordem.",
-        "b": "O texto começa com a sujeição a Deus: é dela que nasce a resistência.",
-        "d": "O texto convida pecadores a se aproximarem, e Deus responde."
+        "b": "O texto convida pecadores a se aproximarem, e Deus responde.",
+        "c": "O texto começa com a sujeição a Deus: é dela que nasce a resistência."
       },
       "hint": "Una as três ordens dos dois versículos.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a vida diante de Deus.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Orgulho que Deus recompensa"
-        },
-        {
-          "id": "b",
           "text": "Humildade que Deus exalta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Força própria que vence o mal"
+        },
+        {
+          "id": "c",
+          "text": "Orgulho que Deus recompensa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Humilhem-se na presença do Senhor, e ele os exaltará",
       "feedbackCorrect": "Pedro repete Tiago: quem se humilha diante de Deus é por ele exaltado.",
       "feedbackWrong": {
-        "a": "Pedro diz que Deus resiste aos soberbos e concede graça aos humildes.",
-        "c": "Nos dois textos, a vitória vem de Deus, e não da força própria."
+        "b": "Nos dois textos, a vitória vem de Deus, e não da força própria.",
+        "c": "Pedro diz que Deus resiste aos soberbos e concede graça aos humildes."
       },
       "hint": "Compare o que Deus faz com quem se humilha nos dois textos.",
       "learningObjective": "Ligar a promessa de Tiago ao ensino de Pedro sobre a humildade.",

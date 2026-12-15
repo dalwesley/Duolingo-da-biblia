@@ -197,7 +197,7 @@
       "options": [
         {
           "id": "a",
-          "text": "navalha"
+          "text": "ventre"
         },
         {
           "id": "b",
@@ -205,16 +205,16 @@
         },
         {
           "id": "c",
-          "text": "ventre"
+          "text": "navalha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não passará navalha",
       "feedbackCorrect": "Navalha.",
       "feedbackWrong": {
-        "b": "Filisteus são o alvo.",
-        "c": "Ventre é o início."
+        "a": "Ventre é o início.",
+        "b": "Filisteus são o alvo."
       },
       "hint": "Veja a cabeça.",
       "learningObjective": "Identificar navalha.",
@@ -237,29 +237,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Era estéril"
-        },
-        {
-          "id": "b",
-          "text": "Tinha muitos filhos"
-        },
-        {
-          "id": "c",
           "text": "Era de Timna"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Era filisteia"
+        },
+        {
+          "id": "c",
+          "text": "Tinha muitos filhos"
+        },
+        {
+          "id": "d",
+          "text": "Era estéril"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "sua mulher era estéril e não tinha filhos",
       "feedbackCorrect": "Estéril.",
       "feedbackWrong": {
-        "b": "Não tinha filhos.",
-        "c": "Não é Timna.",
-        "d": "Não é filisteia."
+        "a": "Não é Timna.",
+        "b": "Não é filisteia.",
+        "c": "Não tinha filhos."
       },
       "hint": "Leia a condição.",
       "learningObjective": "Reconhecer a esterilidade.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pela navalha."
       },
-      "hint": "Qual a missão?",
+      "hint": "Repare no motivo: por que a navalha não passa?",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 13:5"
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nazireu"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "nazireu"
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o menino será nazireu consagrado a Deus",
       "feedbackCorrect": "Nazireu.",
       "feedbackWrong": {
-        "b": "Não é rei.",
-        "c": "Não é sacerdote."
+        "a": "Não é sacerdote.",
+        "c": "Não é rei."
       },
       "hint": "Veja o título.",
       "learningObjective": "Lembrar nazireu.",
@@ -375,24 +375,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração por instrução"
+          "text": "Sem filho"
         },
         {
           "id": "b",
-          "text": "Recusa do anjo"
+          "text": "Oração por instrução"
         },
         {
           "id": "c",
-          "text": "Sem filho"
+          "text": "Recusa do anjo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nos ensine o que devemos fazer com o menino",
       "feedbackCorrect": "Pedido de ensino.",
       "feedbackWrong": {
-        "b": "Há anjo.",
-        "c": "Há filho."
+        "a": "Há filho.",
+        "c": "Há anjo."
       },
       "hint": "O que Manoá pede?",
       "learningObjective": "Ligar oração e anúncio.",
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "true": "O porém introduz a promessa."
       },
-      "hint": "Leia o porém.",
+      "hint": "Repare no anúncio de um parto a esta mulher.",
       "learningObjective": "Ver a promessa.",
       "evidence": [
         "Juízes 13:3"
@@ -450,23 +450,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "estéril"
         },
         {
           "id": "b",
-          "text": "estéril"
+          "text": "porém"
         },
         {
           "id": "c",
           "text": "filho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém conceberás e darás à luz um filho",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Estéril é o início.",
+        "a": "Estéril é o início.",
         "c": "Filho é a promessa."
       },
       "hint": "Procure após nunca tiveste.",
@@ -490,11 +490,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Não bebas pois será nazireu"
+          "text": "Beba pois não há voto"
         },
         {
           "id": "b",
-          "text": "Beba pois não há voto"
+          "text": "Não bebas pois será nazireu"
         },
         {
           "id": "c",
@@ -505,16 +505,16 @@
           "text": "Ignore pois é só símbolo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois o menino será nazireu consagrado a Deus",
       "feedbackCorrect": "Causa das regras.",
       "feedbackWrong": {
-        "b": "Há voto.",
+        "a": "Há voto.",
         "c": "Há missão.",
         "d": "Há regras."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note por que a navalha não passa na cabeça.",
       "learningObjective": "Compreender a causa.",
       "evidence": [
         "Juízes 13:5"
@@ -581,7 +581,7 @@
       "options": [
         {
           "id": "a",
-          "text": "forte"
+          "text": "fria"
         },
         {
           "id": "b",
@@ -589,16 +589,16 @@
         },
         {
           "id": "c",
-          "text": "fria"
+          "text": "forte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não bebas vinho nem bebida forte",
       "feedbackCorrect": "Forte.",
       "feedbackWrong": {
-        "b": "Não é doce.",
-        "c": "Não é fria."
+        "a": "Não é fria.",
+        "b": "Não é doce."
       },
       "hint": "Veja o complemento.",
       "learningObjective": "Lembrar forte.",
@@ -629,23 +629,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Voto de nazireu"
+          "text": "Reinado de Dã"
         },
         {
           "id": "b",
-          "text": "Reinado de Dã"
+          "text": "Voto de nazireu"
         },
         {
           "id": "c",
           "text": "Culto a Dagom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o menino será nazireu consagrado a Deus",
       "feedbackCorrect": "Nazireado.",
       "feedbackWrong": {
-        "b": "Não é reinado.",
+        "a": "Não é reinado.",
         "c": "Não é Dagom."
       },
       "hint": "Compare o nazireu.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Do ventre estéril nasce o nazireu que começa a livrar"
-        },
-        {
-          "id": "b",
           "text": "Sem filho não há Deus"
         },
         {
+          "id": "b",
+          "text": "Só Manoá recebe o anúncio"
+        },
+        {
           "id": "c",
-          "text": "A mãe ignora as regras"
+          "text": "Estéril gera quem livra"
         },
         {
           "id": "d",
-          "text": "Só Manoá recebe o anúncio"
+          "text": "A mãe ignora as regras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele começará a livrar Israel do poder dos filisteus",
       "feedbackCorrect": "Promessa e missão.",
       "feedbackWrong": {
-        "b": "Há filho.",
-        "c": "Há regras.",
-        "d": "Há anúncio à mulher."
+        "a": "Há filho.",
+        "b": "Há anúncio à mulher.",
+        "d": "Há regras."
       },
       "hint": "Una ventre e livrar.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,7 +836,7 @@
       "options": [
         {
           "id": "a",
-          "text": "estéril"
+          "text": "filisteia"
         },
         {
           "id": "b",
@@ -844,18 +844,18 @@
         },
         {
           "id": "c",
-          "text": "filisteia"
+          "text": "estéril"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sua mulher era estéril e não tinha filhos",
       "feedbackCorrect": "Estéril.",
       "feedbackWrong": {
-        "b": "Não é viúva.",
-        "c": "Não é filisteia."
+        "a": "Não é filisteia.",
+        "b": "Não é viúva."
       },
-      "hint": "Veja o predicativo.",
+      "hint": "Repare na condição da mulher que não tinha filhos.",
       "learningObjective": "Lembrar estéril.",
       "evidence": [
         "Juízes 13:2"

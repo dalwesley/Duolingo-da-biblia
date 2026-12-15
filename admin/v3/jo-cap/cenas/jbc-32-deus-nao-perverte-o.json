@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "impiedade"
+          "text": "Portanto"
         },
         {
           "id": "b",
-          "text": "Portanto"
+          "text": "impiedade"
         },
         {
           "id": "c",
           "text": "homens sábios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus está distante da impiedade",
       "feedbackCorrect": "Deus está distante da impiedade.",
       "feedbackWrong": {
-        "b": "\"Portanto\" abre a conclusão de Eliú.",
+        "a": "\"Portanto\" abre a conclusão de Eliú.",
         "c": "Homens sabios sao os ouvintes, nao o que Deus evita."
       },
       "hint": "Veja o fim da primeira afirmação.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não considera o rico mais do que o pobre"
+          "text": "Só julga os príncipes"
         },
         {
           "id": "b",
-          "text": "Favorece sempre o rico"
-        },
-        {
-          "id": "c",
           "text": "Ignora o pobre e o rico"
         },
         {
+          "id": "c",
+          "text": "Não põe o rico acima"
+        },
+        {
           "id": "d",
-          "text": "Só julga os príncipes"
+          "text": "Favorece sempre o rico"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem considera o rico mais do que o pobre",
       "feedbackCorrect": "Rico e pobre são obra das mãos dele, sem acepção.",
       "feedbackWrong": {
-        "b": "O texto nega favor ao rico.",
-        "c": "Ele não faz acepção, mas não ignora.",
-        "d": "O trecho fala de todos, não só príncipes."
+        "a": "O trecho fala de todos, não só príncipes.",
+        "b": "Ele não faz acepção, mas não ignora.",
+        "d": "O texto nega favor ao rico."
       },
       "hint": "Leia a comparação entre rico e pobre.",
       "learningObjective": "Observar a imparcialidade de Deus.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "juízo"
-        },
-        {
-          "id": "b",
           "text": "universo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pó"
+        },
+        {
+          "id": "c",
+          "text": "juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem o Todo-Poderoso distorce o juízo",
       "feedbackCorrect": "A palavra-chave é juízo.",
       "feedbackWrong": {
-        "b": "\"Universo\" está em 34:13.",
-        "c": "\"Pó\" está em 34:15."
+        "a": "\"Universo\" está em 34:13.",
+        "b": "\"Pó\" está em 34:15."
       },
       "hint": "Veja o objeto do verbo \"distorce\".",
       "learningObjective": "Lembrar o que Deus não distorce.",
@@ -383,26 +383,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça sem favor de rosto"
-        },
-        {
-          "id": "b",
           "text": "Preferência pelos reis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Silêncio sobre o pobre"
+        },
+        {
+          "id": "c",
+          "text": "Justiça sem favor de rosto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não faz acepção de pessoas",
       "feedbackCorrect": "Sem acepção: rico e pobre são obra das mãos dele.",
       "feedbackWrong": {
-        "b": "O texto não prefere reis.",
-        "c": "O pobre entra na comparação."
+        "a": "O texto não prefere reis.",
+        "b": "O pobre entra na comparação."
       },
-      "hint": "Veja a expressão \"acepção de pessoas\".",
+      "hint": "Repare na balança igual entre rico e pobre.",
       "learningObjective": "Ligar o versículo à imparcialidade.",
       "evidence": [
         "Jó 34:19"
@@ -477,7 +477,7 @@
         "b": "\"Obras\" é o critério, não o marcador.",
         "c": "\"Caminho\" é o resultado individual."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note o elo que liga a obra à retribuição.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "Jó 34:11"
@@ -506,11 +506,11 @@
         },
         {
           "id": "c",
-          "text": "Afirma que o homem sustenta a si mesmo"
+          "text": "Diz que só o rico voltaria ao pó"
         },
         {
           "id": "d",
-          "text": "Diz que só o rico voltaria ao pó"
+          "text": "Afirma que o homem sustenta a si mesmo"
         }
       ],
       "correctOptionId": "a",
@@ -519,8 +519,8 @@
       "feedbackCorrect": "Se Deus recolhesse o fôlego, toda a carne expiraria.",
       "feedbackWrong": {
         "b": "34:13 afirma o domínio dele.",
-        "c": "O texto mostra dependência do fôlego de Deus.",
-        "d": "Toda a carne expiraria, não só o rico."
+        "c": "Toda a carne expiraria, não só o rico.",
+        "d": "O texto mostra dependência do fôlego de Deus."
       },
       "hint": "Leia o que aconteceria se Deus recolhesse o espírito.",
       "learningObjective": "Relacionar domínio e fôlego.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo caráter; a acepção fecha."
       },
-      "hint": "Pense: caráter → fôlego → acepção.",
+      "hint": "Siga o caráter divino e o que ele sustenta nas pessoas.",
       "learningObjective": "Compreender a estrutura do argumento.",
       "evidence": [
         "Jó 34:10–19"
@@ -607,7 +607,7 @@
         "b": "O texto fala de obra das mãos, não de \"criação\" nesta frase.",
         "c": "Não há \"pergunta\" no versículo."
       },
-      "hint": "Veja o substantivo depois de \"não faz\".",
+      "hint": "Repare no que Deus não pratica com as pessoas.",
       "learningObjective": "Lembrar a palavra da imparcialidade.",
       "evidence": [
         "Jó 34:19"
@@ -731,7 +731,7 @@
         "b": "O rico entra na comparação; a igualdade esta em serem obra das maos dele.",
         "c": "O pobre entra na comparação; a igualdade esta em serem obra das maos dele."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare na origem de todos eles.",
       "learningObjective": "Sustentar a leitura da imparcialidade.",
       "evidence": [
         "Jó 34:19"
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus é justo e não favorece rostos"
+          "text": "Deus age com malícia quando há dor"
         },
         {
           "id": "b",
-          "text": "Deus distorce o juízo nos mistérios"
-        },
-        {
-          "id": "c",
           "text": "Deus prefere o rico ao pobre"
         },
         {
+          "id": "c",
+          "text": "Deus é justo e não favorece rostos"
+        },
+        {
           "id": "d",
-          "text": "Deus age com malícia quando há dor"
+          "text": "Deus distorce o juízo nos mistérios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem o Todo-Poderoso distorce o juízo",
       "feedbackCorrect": "Caráter justo e sem acepção: essa é a leitura do trecho.",
       "feedbackWrong": {
-        "b": "34:12 nega distorção.",
-        "c": "34:19 nega preferência.",
-        "d": "34:12 nega malícia."
+        "a": "34:12 nega malícia.",
+        "b": "34:19 nega preferência.",
+        "d": "34:12 nega distorção."
       },
       "hint": "Una 34:12 e 34:19.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Eliú; Paulo fecha."
       },
-      "hint": "Siga: Eliú → Moisés → Paulo.",
+      "hint": "Siga a mesma recusa de favor em vozes de épocas distintas.",
       "learningObjective": "Ver a imparcialidade no fio bíblico.",
       "evidence": [
         "Jó 34:19",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "maliciosa"
-        },
-        {
-          "id": "b",
           "text": "silenciosa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "apressada"
+        },
+        {
+          "id": "c",
+          "text": "maliciosa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus não age de maneira maliciosa",
       "feedbackCorrect": "O termo que carrega o sentido é maliciosa.",
       "feedbackWrong": {
-        "b": "O texto não diz \"silenciosa\".",
-        "c": "O texto não diz \"apressada\"."
+        "a": "O texto não diz \"silenciosa\".",
+        "b": "O texto não diz \"apressada\"."
       },
       "hint": "Veja o adjetivo depois de \"maneira\".",
       "learningObjective": "Lembrar o termo do caráter de Deus.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça e juízo do trono"
-        },
-        {
-          "id": "b",
           "text": "Lista de inimigos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cântico sem palavras"
+        },
+        {
+          "id": "c",
+          "text": "Justiça e juízo do trono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem o Todo-Poderoso distorce o juízo",
       "feedbackCorrect": "Nos dois textos, o juízo de Deus permanece íntegro.",
       "feedbackWrong": {
-        "b": "Não há lista de inimigos.",
-        "c": "Não se fala de cântico sem palavras."
+        "a": "Não há lista de inimigos.",
+        "b": "Não se fala de cântico sem palavras."
       },
       "hint": "Compare juízo e trono.",
       "learningObjective": "Ligar o juízo íntegro ao Salmo.",

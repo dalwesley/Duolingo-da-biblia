@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "os judeus"
+          "text": "Jerusalém"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "Jerusalém"
+          "text": "os judeus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cercaram-no os judeus que haviam descido de Jerusalém",
       "feedbackCorrect": "Os judeus que desceram de Jerusalém cercaram Paulo com suas acusações.",
       "feedbackWrong": {
-        "b": "As acusações são o que eles trazem, não quem cerca Paulo.",
-        "c": "Jerusalém é de onde eles vieram, não quem cercou Paulo."
+        "a": "Jerusalém é de onde eles vieram, não quem cercou Paulo.",
+        "b": "As acusações são o que eles trazem, não quem cerca Paulo."
       },
       "hint": "Procure quem tinha descido de Jerusalém.",
       "learningObjective": "Identificar quem cerca Paulo diante de Festo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Contra Festo e o conselho"
-        },
-        {
-          "id": "b",
           "text": "Contra os apóstolos e a igreja"
         },
         {
+          "id": "b",
+          "text": "Contra Festo e o conselho"
+        },
+        {
           "id": "c",
-          "text": "Contra a lei, o templo e César"
+          "text": "Contra o rei Agripa e Berenice"
         },
         {
           "id": "d",
-          "text": "Contra o rei Agripa e Berenice"
+          "text": "Contra a lei, o templo e César"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Não cometi pecado algum contra a lei dos judeus, nem contra o templo nem contra César",
       "feedbackCorrect": "Paulo nega ter pecado contra a lei dos judeus, contra o templo e contra César.",
       "feedbackWrong": {
-        "a": "Festo e o conselho não aparecem na lista de Paulo neste versículo.",
-        "b": "A defesa de Paulo cita a lei, o templo e César, não a igreja.",
-        "d": "Agripa e Berenice só chegam a Cesareia depois, no versículo 13."
+        "a": "A defesa de Paulo cita a lei, o templo e César, não a igreja.",
+        "b": "Festo e o conselho não aparecem na lista de Paulo neste versículo.",
+        "c": "Agripa e Berenice só chegam a Cesareia depois, no versículo 13."
       },
       "hint": "Leia as três coisas que Paulo cita em sua defesa.",
       "learningObjective": "Observar o que Paulo nega em sua defesa.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "palácio"
-        },
-        {
-          "id": "b",
           "text": "tribunal"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "templo"
+        },
+        {
+          "id": "c",
+          "text": "palácio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "assentando-se no tribunal",
       "feedbackCorrect": "Festo se assentou no tribunal e mandou trazer Paulo.",
       "feedbackWrong": {
-        "a": "O texto não fala de palácio, mas do lugar de julgar.",
-        "c": "O templo é de Jerusalém; Festo estava em Cesareia."
+        "b": "O templo é de Jerusalém; Festo estava em Cesareia.",
+        "c": "O texto não fala de palácio, mas do lugar de julgar."
       },
       "hint": "Pense onde um governador ouve um caso.",
       "learningObjective": "Lembrar onde Festo ouve Paulo.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "muitas"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "muitas"
         },
         {
           "id": "c",
           "text": "cercaram-no"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "as quais, porém, não podiam comprovar",
       "feedbackCorrect": "\"Porém\" vira a página: muitas acusações, mas nenhuma comprovada.",
       "feedbackWrong": {
-        "a": "\"Muitas\" conta as acusações, mas não marca contraste.",
+        "b": "\"Muitas\" conta as acusações, mas não marca contraste.",
         "c": "\"Cercaram-no\" é a ação dos judeus, não o marcador."
       },
       "hint": "Procure uma palavra curta entre vírgulas, perto do fim.",
@@ -498,25 +498,25 @@
         },
         {
           "id": "b",
-          "text": "Porque a lei romana exigia o julgamento lá"
-        },
-        {
-          "id": "c",
           "text": "Para ganhar a simpatia dos judeus"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Para livrar Paulo da prisão em Cesareia"
+        },
+        {
+          "id": "d",
+          "text": "Porque a lei romana exigia o julgamento lá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "querendo garantir o apoio dos judeus",
       "feedbackCorrect": "Festo queria garantir o apoio dos judeus, e por isso faz a proposta.",
       "feedbackWrong": {
         "a": "A proposta parte de Festo, que faz a pergunta a Paulo.",
-        "b": "O texto liga a proposta ao apoio dos judeus, não a uma lei romana.",
-        "d": "O versículo não fala de libertar Paulo, mas de agradar os judeus."
+        "c": "O versículo não fala de libertar Paulo, mas de agradar os judeus.",
+        "d": "O texto liga a proposta ao apoio dos judeus, não a uma lei romana."
       },
       "hint": "Leia o motivo que o texto dá antes da pergunta de Festo.",
       "learningObjective": "Ver a relação entre o interesse de Festo e a sua proposta.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece com a disposição de Paulo; a resposta de Festo fecha a cena."
       },
-      "hint": "A decisão de Festo vem depois do apelo.",
+      "hint": "O conselho que Festo ouve firma o apelo a César.",
       "learningObjective": "Compreender o movimento do apelo à decisão de Festo.",
       "evidence": [
         "Atos 25:11–12"
@@ -632,11 +632,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Retirada para a fortaleza"
+          "text": "Divisão entre fariseus e saduceus"
         },
         {
           "id": "b",
-          "text": "Divisão entre fariseus e saduceus"
+          "text": "Retirada para a fortaleza"
         },
         {
           "id": "c",
@@ -648,8 +648,8 @@
       "evidenceSpan": "para César você irá",
       "feedbackCorrect": "O Senhor apontou Roma em Atos 23:11, e a decisão de Festo abre esse caminho.",
       "feedbackWrong": {
-        "a": "A fortaleza é de Atos 23, mas não é o elo com a decisão de Festo.",
-        "b": "A divisão do conselho não aparece na resposta de Festo."
+        "a": "A divisão do conselho não aparece na resposta de Festo.",
+        "b": "A fortaleza é de Atos 23, mas não é o elo com a decisão de Festo."
       },
       "hint": "Compare o destino nomeado pelo Senhor e o de Festo.",
       "learningObjective": "Ligar a promessa de Roma ao caminho aberto pelo apelo.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "agradá-los"
+          "text": "digno de morte"
         },
         {
           "id": "b",
-          "text": "não me recuso"
+          "text": "agradá-los"
         },
         {
           "id": "c",
-          "text": "digno de morte"
+          "text": "não me recuso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não me recuso a morrer",
       "feedbackCorrect": "\"Não me recuso a morrer\": Paulo não foge da pena se for culpado.",
       "feedbackWrong": {
-        "a": "\"Agradá-los\" é o que Paulo diz que não deve guiar o julgamento.",
-        "c": "Esse trecho descreve a culpa possível, não a disposição de Paulo."
+        "a": "Esse trecho descreve a culpa possível, não a disposição de Paulo.",
+        "b": "\"Agradá-los\" é o que Paulo diz que não deve guiar o julgamento."
       },
       "hint": "Procure o que Paulo diz estar disposto a aceitar.",
       "learningObjective": "Sustentar com o texto que o apelo não é fuga da justiça.",
@@ -748,7 +748,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo desconfia de Deus e foge sozinho da justiça"
+          "text": "Paulo admite culpa contra a lei, o templo ou César"
         },
         {
           "id": "b",
@@ -756,11 +756,11 @@
         },
         {
           "id": "c",
-          "text": "Paulo admite culpa contra a lei, o templo ou César"
+          "text": "Festo envia Paulo a César sem que ele tenha pedido"
         },
         {
           "id": "d",
-          "text": "Festo envia Paulo a César sem que ele tenha pedido"
+          "text": "Paulo desconfia de Deus e foge sozinho da justiça"
         }
       ],
       "correctOptionId": "b",
@@ -768,9 +768,9 @@
       "evidenceSpan": "apelo para César. Então, Festo, tendo consultado o conselho",
       "feedbackCorrect": "Paulo apela, Festo consulta o conselho e aceita: o apelo abre o caminho a César.",
       "feedbackWrong": {
-        "a": "Paulo aceita a pena se culpado; apela por justiça, não por desconfiança.",
-        "c": "Paulo diz que as acusações não são verdadeiras e que não se recusa a morrer se for culpado.",
-        "d": "O texto mostra o contrário: Paulo apela e só então Festo decide."
+        "a": "Paulo diz que as acusações não são verdadeiras e que não se recusa a morrer se for culpado.",
+        "c": "O texto mostra o contrário: Paulo apela e só então Festo decide.",
+        "d": "Paulo aceita a pena se culpado; apela por justiça, não por desconfiança."
       },
       "hint": "Compare cada opção com o apelo e com a resposta de Festo.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o apelo de Paulo.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Siga a história: promessa (At 23:11), apelo (At 25:11–12) e confirmação (At 27:24)."
       },
-      "hint": "Siga a ordem dos fatos: promessa, apelo e confirmação.",
+      "hint": "Note a promessa de Roma que o apelo a César torna ida confirmada.",
       "learningObjective": "Ver o apelo de Paulo como parte do caminho que Deus abre até Roma.",
       "evidence": [
         "Atos 23:11",
@@ -840,7 +840,7 @@
       "options": [
         {
           "id": "a",
-          "text": "irá"
+          "text": "ficará"
         },
         {
           "id": "b",
@@ -848,16 +848,16 @@
         },
         {
           "id": "c",
-          "text": "ficará"
+          "text": "irá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para César você irá",
       "feedbackCorrect": "\"Você irá\" confirma que o caminho de Paulo até César, e até Roma, está aberto.",
       "feedbackWrong": {
-        "b": "O texto não fala de falar, mas do destino da viagem.",
-        "c": "Ficar seria o contrário: Paulo não permanece em Jerusalém nem em Cesareia."
+        "a": "Ficar seria o contrário: Paulo não permanece em Jerusalém nem em Cesareia.",
+        "b": "O texto não fala de falar, mas do destino da viagem."
       },
       "hint": "Olhe o fim da resposta de Festo.",
       "learningObjective": "Lembrar o termo que carrega o sentido de caminho aberto.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo foge de César"
+          "text": "Deus conduz Paulo até César"
         },
         {
           "id": "b",
-          "text": "César liberta Paulo"
+          "text": "Paulo foge de César"
         },
         {
           "id": "c",
-          "text": "Deus conduz Paulo até César"
+          "text": "César liberta Paulo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "apelo para César",
       "feedbackCorrect": "O apelo de Paulo e a palavra de Deus no mar apontam para o mesmo destino: César.",
       "feedbackWrong": {
-        "a": "Nos dois textos, Paulo vai a César; ele não foge dele.",
-        "b": "Nenhum dos textos fala de César libertar Paulo."
+        "b": "Nos dois textos, Paulo vai a César; ele não foge dele.",
+        "c": "Nenhum dos textos fala de César libertar Paulo."
       },
       "hint": "Veja quem aparece diante de César nos dois textos.",
       "learningObjective": "Ligar o apelo de Paulo à confirmação de Deus sobre César.",

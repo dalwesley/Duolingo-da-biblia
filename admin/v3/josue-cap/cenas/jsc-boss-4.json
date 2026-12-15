@@ -221,11 +221,11 @@
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "terra"
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "Senhor"
         }
       ],
       "correctOptionId": "a",
@@ -233,8 +233,8 @@
       "evidenceSpan": "vocês serão remissos em ir possuir",
       "feedbackCorrect": "Remissos.",
       "feedbackWrong": {
-        "b": "Senhor deu a terra.",
-        "c": "Terra é o dom."
+        "b": "Terra é o dom.",
+        "c": "Senhor deu a terra."
       },
       "hint": "Veja o adjetivo.",
       "learningObjective": "Identificar remissos.",
@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cidades de refúgio"
-        },
-        {
-          "id": "b",
-          "text": "Carros de guerra"
-        },
-        {
-          "id": "c",
           "text": "Altar em Peor"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Cidades de refúgio"
+        },
+        {
+          "id": "c",
           "text": "Sortes em Gibeão"
+        },
+        {
+          "id": "d",
+          "text": "Carros de guerra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Separem para vocês as cidades de refúgio",
       "feedbackCorrect": "Cidades de refúgio.",
       "feedbackWrong": {
-        "b": "Não são carros.",
-        "c": "Não é Peor.",
-        "d": "Não é Gibeão."
+        "a": "Não é Peor.",
+        "c": "Não é Gibeão.",
+        "d": "Não são carros."
       },
       "hint": "Leia o imperativo.",
       "learningObjective": "Reconhecer o refúgio.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Descanso e exortação"
-        },
-        {
-          "id": "b",
           "text": "Guerra sem fim"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem herança"
+        },
+        {
+          "id": "c",
+          "text": "Descanso e exortação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor concedeu descanso a Israel",
       "feedbackCorrect": "Descanso precede a exortação.",
       "feedbackWrong": {
-        "b": "Há descanso.",
-        "c": "Há exortação."
+        "a": "Há descanso.",
+        "b": "Há exortação."
       },
       "hint": "Veja o que o Senhor concedeu.",
       "learningObjective": "Ligar descanso e aliança.",
@@ -435,24 +435,24 @@
       "options": [
         {
           "id": "a",
-          "text": "apegai-vos"
+          "text": "deuses"
         },
         {
           "id": "b",
-          "text": "nações"
+          "text": "apegai-vos"
         },
         {
           "id": "c",
-          "text": "deuses"
+          "text": "nações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas apegai-vos ao SENHOR, vosso Deus",
       "feedbackCorrect": "Apegai-vos.",
       "feedbackWrong": {
-        "b": "Nações são o risco.",
-        "c": "Deuses alheios."
+        "a": "Deuses alheios.",
+        "c": "Nações são o risco."
       },
       "hint": "Veja o verbo.",
       "learningObjective": "Tocar apegar-se.",
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece pela reunião."
       },
-      "hint": "O que fecha o verso?",
+      "hint": "Note a reunião em Siló e a terra já sujeita diante do povo.",
       "learningObjective": "Seguir 18:1.",
       "evidence": [
         "Josué 18:1"
@@ -554,7 +554,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que"
+          "text": "engano"
         },
         {
           "id": "b",
@@ -562,16 +562,16 @@
         },
         {
           "id": "c",
-          "text": "engano"
+          "text": "Para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Para que o homicida que, por engano",
       "feedbackCorrect": "Para que.",
       "feedbackWrong": {
-        "b": "Vingador é a ameaça.",
-        "c": "Engano descreve o ato."
+        "a": "Engano descreve o ato.",
+        "b": "Vingador é a ameaça."
       },
       "hint": "Olhe o início.",
       "learningObjective": "Tocar o propósito.",
@@ -594,11 +594,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor lutou; por isso as nações caíram"
+          "text": "Israel venceu sozinho"
         },
         {
           "id": "b",
-          "text": "Israel venceu sozinho"
+          "text": "Descanso apaga a memória"
         },
         {
           "id": "c",
@@ -606,17 +606,17 @@
         },
         {
           "id": "d",
-          "text": "Descanso apaga a memória"
+          "text": "Ele lutou; nações caíram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "porque o Senhor, seu Deus, é quem lutou por vocês",
       "feedbackCorrect": "Causa divina.",
       "feedbackWrong": {
-        "b": "Não lutou sozinho.",
-        "c": "Há luta de Deus.",
-        "d": "Há memória."
+        "a": "Não lutou sozinho.",
+        "b": "Há memória.",
+        "c": "Há luta de Deus."
       },
       "hint": "Leia o porque.",
       "learningObjective": "Compreender a causa.",
@@ -733,24 +733,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cidades de refúgio"
+          "text": "Sortes em Siló"
         },
         {
           "id": "b",
-          "text": "Altar de Peor"
+          "text": "Cidades de refúgio"
         },
         {
           "id": "c",
-          "text": "Sortes em Siló"
+          "text": "Altar de Peor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Separem para vocês as cidades de refúgio",
       "feedbackCorrect": "Mesmo mandato.",
       "feedbackWrong": {
-        "b": "Não é Peor.",
-        "c": "Não é Siló."
+        "a": "Não é Siló.",
+        "c": "Não é Peor."
       },
       "hint": "Compare o mandato.",
       "learningObjective": "Ligar a Números.",
@@ -774,24 +774,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "Abraão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Isaque"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu, porém, tomei Abraão",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Abraão é o pai.",
-        "c": "Isaque é o filho."
+        "a": "Abraão é o pai.",
+        "b": "Isaque é o filho."
       },
       "hint": "Procure após Eu.",
       "learningObjective": "Tocar o contraste.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "infidelidade"
-        },
-        {
-          "id": "b",
           "text": "altar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "congregação"
+        },
+        {
+          "id": "c",
+          "text": "infidelidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Que infidelidade é esta que cometestes",
       "feedbackCorrect": "Infidelidade.",
       "feedbackWrong": {
-        "b": "Altar é o objeto da acusação.",
-        "c": "Congregação é quem fala."
+        "a": "Altar é o objeto da acusação.",
+        "b": "Congregação é quem fala."
       },
       "hint": "Veja a pergunta.",
       "learningObjective": "Tocar a acusação.",
@@ -934,28 +934,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Adiar a posse contradiz a terra já dada"
+          "text": "Só Siló importa, sem posse"
         },
         {
           "id": "b",
-          "text": "Remissão é virtude"
+          "text": "Adiar a posse nega o dom"
         },
         {
           "id": "c",
-          "text": "Só Siló importa, sem posse"
+          "text": "Remissão é virtude"
         },
         {
           "id": "d",
           "text": "A Lei cancela a herança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "remissos em ir possuir a terra que o Senhor",
       "feedbackCorrect": "A terra já foi dada.",
       "feedbackWrong": {
-        "b": "Não é virtude.",
-        "c": "Há posse.",
+        "a": "Há posse.",
+        "c": "Não é virtude.",
         "d": "Há Lei e herança."
       },
       "hint": "Una remissão e dom.",
@@ -1025,24 +1025,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sujeita"
+          "text": "oculta"
         },
         {
           "id": "b",
-          "text": "perdida"
+          "text": "sujeita"
         },
         {
           "id": "c",
-          "text": "oculta"
+          "text": "perdida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a terra se encontrava sujeita diante deles",
       "feedbackCorrect": "Sujeita.",
       "feedbackWrong": {
-        "b": "Não é perdida.",
-        "c": "Não é oculta."
+        "a": "Não é oculta.",
+        "c": "Não é perdida."
       },
       "hint": "Veja o predicativo.",
       "learningObjective": "Lembrar sujeita.",
@@ -1073,24 +1073,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar e apegar-se ao Senhor"
+          "text": "Esquecer a Lei"
         },
         {
           "id": "b",
-          "text": "Servir outros deuses"
+          "text": "Amar e apegar-se ao Senhor"
         },
         {
           "id": "c",
-          "text": "Esquecer a Lei"
+          "text": "Servir outros deuses"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "apegai-vos ao SENHOR, vosso Deus",
       "feedbackCorrect": "Apego ao Senhor.",
       "feedbackWrong": {
-        "b": "Não é outros deuses.",
-        "c": "Não é esquecer."
+        "a": "Não é esquecer.",
+        "c": "Não é outros deuses."
       },
       "hint": "Compare o apego.",
       "learningObjective": "Ligar a Deuteronômio.",
@@ -1114,23 +1114,23 @@
       "options": [
         {
           "id": "a",
-          "text": "descanso"
+          "text": "inimigos"
         },
         {
           "id": "b",
-          "text": "inimigos"
+          "text": "descanso"
         },
         {
           "id": "c",
           "text": "idade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor concedeu descanso a Israel",
       "feedbackCorrect": "Descanso.",
       "feedbackWrong": {
-        "b": "Inimigos são o contexto.",
+        "a": "Inimigos são o contexto.",
         "c": "Idade descreve Josué."
       },
       "hint": "Veja o objeto do verbo.",

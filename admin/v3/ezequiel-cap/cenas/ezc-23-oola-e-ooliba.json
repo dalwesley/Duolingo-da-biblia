@@ -195,23 +195,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pelos assírios"
+          "text": "sendo minha"
         },
         {
           "id": "b",
-          "text": "sendo minha"
+          "text": "pelos assírios"
         },
         {
           "id": "c",
           "text": "seus amantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se deixou levar por seus amantes, pelos assírios, seus vizinhos",
       "feedbackCorrect": "Os amantes nomeados são os assírios.",
       "feedbackWrong": {
-        "b": "Indica a relação com o Senhor, não os amantes.",
+        "a": "Indica a relação com o Senhor, não os amantes.",
         "c": "É a categoria; o nome do povo é assírios."
       },
       "hint": "Procure o povo nomeado no fim.",
@@ -235,29 +235,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aos filhos da Assíria"
+          "text": "Aos pilotos de Tiro"
         },
         {
           "id": "b",
-          "text": "Aos príncipes do Egito"
+          "text": "Aos filhos da Assíria"
         },
         {
           "id": "c",
-          "text": "Aos anciãos de Israel"
+          "text": "Aos príncipes do Egito"
         },
         {
           "id": "d",
-          "text": "Aos pilotos de Tiro"
+          "text": "Aos anciãos de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nas mãos dos filhos da Assíria",
       "feedbackCorrect": "A entrega é nas mãos dos filhos da Assíria.",
       "feedbackWrong": {
-        "b": "O Egito é a origem da prostituição, não o executor aqui.",
-        "c": "Não são os anciãos neste versículo.",
-        "d": "Tiro não aparece neste trecho."
+        "a": "Tiro não aparece neste trecho.",
+        "c": "O Egito é a origem da prostituição, não o executor aqui.",
+        "d": "Não são os anciãos neste versículo."
       },
       "hint": "Leia em cujas mãos ela foi entregue.",
       "learningObjective": "Reconhecer o instrumento do juízo.",
@@ -303,7 +303,7 @@
       "feedbackWrong": {
         "default": "Comece pelos nomes; feche na identificação."
       },
-      "hint": "Siga nomes, relação e equivalência.",
+      "hint": "As irmãs recebem nomes figurados que o próprio versículo decifra.",
       "learningObjective": "Reconhecer a sequência de identificação.",
       "evidence": [
         "Ezequiel 23:4"
@@ -316,35 +316,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 23:4, Samaria é ___.",
-      "prompt": "Em Ezequiel 23:4, Samaria é ___.",
-      "cue": "Em Ezequiel 23:4, Samaria é ___.",
+      "question": "Em Ezequiel 23:4, ___ é Oolá.",
+      "prompt": "Em Ezequiel 23:4, ___ é Oolá.",
+      "cue": "Em Ezequiel 23:4, ___ é Oolá.",
       "verseRef": "Ezequiel 23:4",
       "passageText": "Os nomes delas eram: Oolá, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, Samaria é Oolá, e Jerusalém é Oolibá.",
-      "template": "Os nomes delas eram: ___, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, Samaria é Oolá, e Jerusalém é Oolibá.",
+      "template": "Os nomes delas eram: Oolá, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, ___ é Oolá, e Jerusalém é Oolibá.",
       "options": [
         {
           "id": "a",
-          "text": "Oolá"
-        },
-        {
-          "id": "b",
           "text": "Oolibá"
         },
         {
+          "id": "b",
+          "text": "Jerusalém"
+        },
+        {
           "id": "c",
-          "text": "Assíria"
+          "text": "Samaria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Samaria é Oolá",
-      "feedbackCorrect": "Samaria corresponde a Oolá.",
+      "feedbackCorrect": "A palavra do texto é Samaria.",
       "feedbackWrong": {
-        "b": "Oolibá é Jerusalém.",
-        "c": "Assíria é o amante, não o nome de Samaria."
+        "a": "Esse é o nome da irmã, não o da cidade.",
+        "b": "Essa cidade corresponde à outra irmã."
       },
-      "hint": "Veja o nome depois de \"Samaria é\".",
+      "hint": "Repare na cidade igualada à irmã mais velha.",
       "learningObjective": "Lembrar a identidade de Oolá.",
       "evidence": [
         "Ezequiel 23:4"
@@ -373,7 +373,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Entrega aos assírios"
+          "text": "Pilotos de Tiro"
         },
         {
           "id": "b",
@@ -381,16 +381,16 @@
         },
         {
           "id": "c",
-          "text": "Pilotos de Tiro"
+          "text": "Entrega aos assírios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se deixou levar por seus amantes, pelos assírios",
       "feedbackCorrect": "O versículo é a entrega que o contexto resume.",
       "feedbackWrong": {
-        "b": "Não há vela neste trecho.",
-        "c": "Tiro não entra nesta cena."
+        "a": "Tiro não entra nesta cena.",
+        "b": "Não há vela neste trecho."
       },
       "hint": "Compare a ação de Oolá com o tema.",
       "learningObjective": "Ligar Oolá ao contexto da cena.",
@@ -448,26 +448,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Portanto"
+          "text": "amantes"
         },
         {
           "id": "b",
-          "text": "amantes"
+          "text": "Portanto"
         },
         {
           "id": "c",
           "text": "Assíria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Portanto, a entreguei nas mãos dos seus amantes",
       "feedbackCorrect": "\"Portanto\" introduz a entrega como resultado.",
       "feedbackWrong": {
-        "b": "São o destino da entrega, não o marcador.",
+        "a": "São o destino da entrega, não o marcador.",
         "c": "Nomeia o povo; o marcador abre a frase."
       },
-      "hint": "Procure a palavra que abre o versículo.",
+      "hint": "Note o conectivo que abre a entrega nas mãos dos amantes.",
       "learningObjective": "Tocar o marcador de resultado.",
       "evidence": [
         "Ezequiel 23:9"
@@ -488,15 +488,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela se entrega aos assírios e é julgada por eles"
+          "text": "A entrega aos assírios vira juízo"
         },
         {
           "id": "b",
-          "text": "Os assírios a libertam do Senhor"
+          "text": "O Egito substitui a Assíria no juízo"
         },
         {
           "id": "c",
-          "text": "O Egito substitui a Assíria no juízo"
+          "text": "Os assírios a libertam do Senhor"
         },
         {
           "id": "d",
@@ -508,8 +508,8 @@
       "evidenceSpan": "se deixou levar por seus amantes, pelos assírios",
       "feedbackCorrect": "O desejo pelos assírios vira entrega nas mãos deles.",
       "feedbackWrong": {
-        "b": "A entrega é juízo, não libertação.",
-        "c": "Quem executa aqui é a Assíria.",
+        "b": "Quem executa aqui é a Assíria.",
+        "c": "A entrega é juízo, não libertação.",
         "d": "Ela se prostituiu sendo do Senhor."
       },
       "hint": "Una a paixão à entrega.",
@@ -556,7 +556,7 @@
       "feedbackWrong": {
         "default": "Comece pelas irmãs; feche no juízo."
       },
-      "hint": "Pense em nomes, paixão e juízo.",
+      "hint": "As irmãs recebem nome; Oolá busca a Assíria e o Senhor a entrega.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": [
         "Ezequiel 23:4",
@@ -599,7 +599,7 @@
         "b": "Não é fome: é espada.",
         "c": "Não é pedra: é espada."
       },
-      "hint": "Veja o substantivo depois de \"mataram à\".",
+      "hint": "Repare no instrumento com que a mataram depois da vergonha.",
       "learningObjective": "Lembrar o modo do juízo.",
       "evidence": [
         "Ezequiel 23:10"
@@ -632,11 +632,11 @@
         },
         {
           "id": "b",
-          "text": "Jerusalém é Oolibá"
+          "text": "Prostituição no Egito"
         },
         {
           "id": "c",
-          "text": "Prostituição no Egito"
+          "text": "Jerusalém é Oolibá"
         }
       ],
       "correctOptionId": "a",
@@ -644,8 +644,8 @@
       "evidenceSpan": "nas mãos dos filhos da Assíria",
       "feedbackCorrect": "Nos dois, Samaria cai nas mãos da Assíria.",
       "feedbackWrong": {
-        "b": "A identificação de Jerusalém não é o elo com 2 Reis 17.",
-        "c": "O Egito é origem; a queda aqui é pela Assíria."
+        "b": "O Egito é origem; a queda aqui é pela Assíria.",
+        "c": "A identificação de Jerusalém não é o elo com 2 Reis 17."
       },
       "hint": "Compare o destino de Samaria.",
       "learningObjective": "Relacionar a figura à queda histórica.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Samaria trai a aliança e cai pelos amantes"
-        },
-        {
-          "id": "b",
-          "text": "Oolá é Jerusalém e permanece fiel"
-        },
-        {
-          "id": "c",
           "text": "Os assírios são só figurativos sem juízo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Samaria trai a aliança e cai pelos amantes"
+        },
+        {
+          "id": "c",
           "text": "O Egito executa a espada final"
+        },
+        {
+          "id": "d",
+          "text": "Oolá é Jerusalém e permanece fiel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E Oolá se entregou à prostituição sendo minha",
       "feedbackCorrect": "Traição na aliança e juízo pelos assírios.",
       "feedbackWrong": {
-        "b": "Oolá é Samaria; ela se prostitui.",
-        "c": "Há morte à espada e juízos executados.",
-        "d": "Quem mata aqui são os assírios."
+        "a": "Há morte à espada e juízos executados.",
+        "c": "Quem mata aqui são os assírios.",
+        "d": "Oolá é Samaria; ela se prostitui."
       },
       "hint": "Una identidade, traição e juízo.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -812,7 +812,7 @@
       "feedbackWrong": {
         "default": "Comece na entrega voluntária; feche no juízo."
       },
-      "hint": "Pense em paixão, entrega e execução.",
+      "hint": "A entrega aos assírios volta contra ela; a espada executa o juízo.",
       "learningObjective": "Encadear a lógica do juízo.",
       "evidence": [
         "Ezequiel 23:5",
@@ -827,35 +827,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Ezequiel 23:4, Jerusalém é ___.",
-      "prompt": "Em Ezequiel 23:4, Jerusalém é ___.",
-      "cue": "Em Ezequiel 23:4, Jerusalém é ___.",
+      "question": "Em Ezequiel 23:4, ___ é Oolibá.",
+      "prompt": "Em Ezequiel 23:4, ___ é Oolibá.",
+      "cue": "Em Ezequiel 23:4, ___ é Oolibá.",
       "verseRef": "Ezequiel 23:4",
       "passageText": "Os nomes delas eram: Oolá, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, Samaria é Oolá, e Jerusalém é Oolibá.",
-      "template": "Os nomes delas eram: Oolá, a mais velha, e ___, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, Samaria é Oolá, e Jerusalém é Oolibá.",
+      "template": "Os nomes delas eram: Oolá, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, Samaria é Oolá, e ___ é Oolibá.",
       "options": [
         {
           "id": "a",
-          "text": "Oolibá"
+          "text": "Samaria"
         },
         {
           "id": "b",
-          "text": "Oolá"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
-          "text": "Assíria"
+          "text": "Oolá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Jerusalém é Oolibá",
-      "feedbackCorrect": "Jerusalém corresponde a Oolibá.",
+      "feedbackCorrect": "A palavra do texto é Jerusalém.",
       "feedbackWrong": {
-        "b": "Oolá é Samaria.",
-        "c": "Assíria não é o nome de Jerusalém."
+        "a": "Essa cidade corresponde à mais velha.",
+        "c": "Esse é o nome da mais velha, não o da cidade."
       },
-      "hint": "Veja o nome depois de \"Jerusalém é\".",
+      "hint": "Repare na cidade igualada à outra irmã.",
       "learningObjective": "Lembrar a identidade de Oolibá.",
       "evidence": [
         "Ezequiel 23:4"
@@ -882,23 +882,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Irmãs adúlteras"
+          "text": "Espada da Assíria"
         },
         {
           "id": "b",
-          "text": "Espada da Assíria"
+          "text": "Irmãs adúlteras"
         },
         {
           "id": "c",
           "text": "Vela bordada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "houve duas mulheres, filhas de uma mesma mãe",
       "feedbackCorrect": "Nos dois, irmãs figuram a infidelidade de Israel e Judá.",
       "feedbackWrong": {
-        "b": "A espada é o juízo; o elo é a figura das irmãs.",
+        "a": "A espada é o juízo; o elo é a figura das irmãs.",
         "c": "Não há vela neste trecho."
       },
       "hint": "Compare a figura das duas irmãs.",

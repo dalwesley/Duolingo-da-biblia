@@ -217,24 +217,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sacerdote"
-        },
-        {
-          "id": "b",
           "text": "prata"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vestuário"
+        },
+        {
+          "id": "c",
+          "text": "sacerdote"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sê-me por pai e sacerdote",
       "feedbackCorrect": "Sacerdote.",
       "feedbackWrong": {
-        "b": "Prata é o pagamento.",
-        "c": "Vestuário é o sustento."
+        "a": "Prata é o pagamento.",
+        "b": "Vestuário é o sustento."
       },
       "hint": "Veja o pedido.",
       "learningObjective": "Identificar sacerdote.",
@@ -265,11 +265,11 @@
         },
         {
           "id": "c",
-          "text": "Danitas"
+          "text": "Levita de Mica"
         },
         {
           "id": "d",
-          "text": "Levita de Mica"
+          "text": "Danitas"
         }
       ],
       "correctOptionId": "a",
@@ -278,8 +278,8 @@
       "feedbackCorrect": "Belial.",
       "feedbackWrong": {
         "b": "Não são anciãos.",
-        "c": "Não são danitas.",
-        "d": "Não é o levita."
+        "c": "Não é o levita.",
+        "d": "Não são danitas."
       },
       "hint": "Leia quem cerca.",
       "learningObjective": "Reconhecer Belial.",
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tribo"
+          "text": "arca"
         },
         {
           "id": "b",
@@ -355,18 +355,18 @@
         },
         {
           "id": "c",
-          "text": "arca"
+          "text": "tribo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que hoje falta uma tribo",
       "feedbackCorrect": "Tribo.",
       "feedbackWrong": {
-        "b": "Não é cidade.",
-        "c": "Não é arca."
+        "a": "Não é arca.",
+        "b": "Não é cidade."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o que Israel lamenta faltar hoje.",
       "learningObjective": "Lembrar tribo.",
       "evidence": [
         "Juízes 21:3"
@@ -395,7 +395,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Consultam a Deus"
+          "text": "Rei manda"
         },
         {
           "id": "b",
@@ -403,16 +403,16 @@
         },
         {
           "id": "c",
-          "text": "Rei manda"
+          "text": "Consultam a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "consultaram a Deus",
       "feedbackCorrect": "Consulta.",
       "feedbackWrong": {
-        "b": "Há consulta.",
-        "c": "Não há rei."
+        "a": "Não há rei.",
+        "b": "Há consulta."
       },
       "hint": "O que fazem em Betel?",
       "learningObjective": "Ligar caos e consulta.",
@@ -435,24 +435,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mispá"
+          "text": "benjamitas"
         },
         {
           "id": "b",
-          "text": "filha"
+          "text": "Mispá"
         },
         {
           "id": "c",
-          "text": "benjamitas"
+          "text": "filha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um juramento em Mispá",
       "feedbackCorrect": "Mispá.",
       "feedbackWrong": {
-        "b": "Filha é o objeto.",
-        "c": "Benjamitas são o alvo."
+        "a": "Benjamitas são o alvo.",
+        "c": "Filha é o objeto."
       },
       "hint": "Veja o lugar.",
       "learningObjective": "Tocar Mispá.",
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Agora."
       },
-      "hint": "Qual a causa?",
+      "hint": "Siga o saber de Mica; o levita explica o bem esperado.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 17:13"
@@ -554,23 +554,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "SENHOR"
         },
         {
           "id": "b",
-          "text": "SENHOR"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "bem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois tenho um levita como sacerdote",
       "feedbackCorrect": "Pois.",
       "feedbackWrong": {
-        "b": "SENHOR fará.",
+        "a": "SENHOR fará.",
         "c": "Bem é o objeto."
       },
       "hint": "Olhe a causa.",
@@ -594,11 +594,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Que faremos pois juramos"
+          "text": "Cale pois Siló manda"
         },
         {
           "id": "b",
-          "text": "Ignore pois não há voto"
+          "text": "Que faremos pois juramos"
         },
         {
           "id": "c",
@@ -606,19 +606,19 @@
         },
         {
           "id": "d",
-          "text": "Cale pois Siló manda"
+          "text": "Ignore pois não há voto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois juramos ao Senhor que não daremos nossas filhas",
       "feedbackCorrect": "Causa do impasse.",
       "feedbackWrong": {
-        "b": "Há voto.",
+        "a": "Siló recebe depois.",
         "c": "Não há rei.",
-        "d": "Siló recebe depois."
+        "d": "Há voto."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note o pois do voto sobre as filhas.",
       "learningObjective": "Compreender a causa.",
       "evidence": [
         "Juízes 21:7"
@@ -685,7 +685,7 @@
       "options": [
         {
           "id": "a",
-          "text": "filhas"
+          "text": "terras"
         },
         {
           "id": "b",
@@ -693,16 +693,16 @@
         },
         {
           "id": "c",
-          "text": "terras"
+          "text": "filhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não daremos nossas filhas",
       "feedbackCorrect": "Filhas.",
       "feedbackWrong": {
-        "b": "Não são filhos.",
-        "c": "Não são terras."
+        "a": "Não são terras.",
+        "b": "Não são filhos."
       },
       "hint": "Veja o ausente.",
       "learningObjective": "Lembrar rei.",
@@ -733,24 +733,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada um fazia o que queria"
+          "text": "Sem busca"
         },
         {
           "id": "b",
-          "text": "Havia rei justo"
+          "text": "Cada um fazia o que queria"
         },
         {
           "id": "c",
-          "text": "Sem busca"
+          "text": "Havia rei justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não havia rei em Israel",
       "feedbackCorrect": "Sem rei.",
       "feedbackWrong": {
-        "b": "Não há rei.",
-        "c": "Há busca."
+        "a": "Há busca.",
+        "c": "Não há rei."
       },
       "hint": "Compare a ausência.",
       "learningObjective": "Ligar ao refrão.",
@@ -774,26 +774,26 @@
       "options": [
         {
           "id": "a",
-          "text": "loucura"
+          "text": "irmãos"
         },
         {
           "id": "b",
-          "text": "irmãos"
+          "text": "loucura"
         },
         {
           "id": "c",
           "text": "proteção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não façais tal loucura",
       "feedbackCorrect": "Loucura.",
       "feedbackWrong": {
-        "b": "Irmãos é como ele chama os homens da cidade.",
+        "a": "Irmãos é como ele chama os homens da cidade.",
         "c": "Proteção é o motivo."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o nome do ato que ele barra.",
       "learningObjective": "Tocar loucura.",
       "evidence": [
         "Juízes 19:23"
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jabes-Gileade"
+          "text": "acampamento"
         },
         {
           "id": "b",
-          "text": "Mispá"
+          "text": "Jabes-Gileade"
         },
         {
           "id": "c",
-          "text": "acampamento"
+          "text": "Mispá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ninguém de Jabes-Gileade veio ao acampamento",
       "feedbackCorrect": "Jabes-Gileade.",
       "feedbackWrong": {
-        "b": "Mispá é a assembleia.",
-        "c": "Acampamento é o destino."
+        "a": "Acampamento é o destino.",
+        "c": "Mispá é a assembleia."
       },
       "hint": "Veja quem não veio.",
       "learningObjective": "Tocar Jabes-Gileade.",
@@ -934,29 +934,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem o Senhor como rei, cada um faz o que parece certo"
+          "text": "O levita governa bem"
         },
         {
           "id": "b",
-          "text": "Sem rei não há pecado"
-        },
-        {
-          "id": "c",
           "text": "Belial obedece a Lei"
         },
         {
+          "id": "c",
+          "text": "Sem rei, cada um faz"
+        },
+        {
           "id": "d",
-          "text": "O levita governa bem"
+          "text": "Sem rei não há pecado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não havia rei em Israel",
       "feedbackCorrect": "Vácuo e mal.",
       "feedbackWrong": {
-        "b": "Há pecado.",
-        "c": "Belial agride.",
-        "d": "Culto sob medida."
+        "a": "Culto sob medida.",
+        "b": "Belial agride.",
+        "d": "Há pecado."
       },
       "hint": "Una 18:1 e 19:22.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1002,7 +1002,7 @@
       "feedbackWrong": {
         "default": "Comece pelo culto."
       },
-      "hint": "O que falta?",
+      "hint": "Siga o culto particular; a violência deixa a tribo em falta.",
       "learningObjective": "Encadear o caos",
       "evidence": [
         "Juízes 17:13",
@@ -1025,26 +1025,26 @@
       "options": [
         {
           "id": "a",
-          "text": "bem"
+          "text": "mal"
         },
         {
           "id": "b",
-          "text": "mal"
+          "text": "bem"
         },
         {
           "id": "c",
           "text": "silêncio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o SENHOR me fará o bem",
       "feedbackCorrect": "Bem.",
       "feedbackWrong": {
-        "b": "Não é mal.",
+        "a": "Não é mal.",
         "c": "Não é silêncio."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o que Mica espera do SENHOR.",
       "learningObjective": "Lembrar bem.",
       "evidence": [
         "Juízes 17:13"
@@ -1073,24 +1073,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Aborrecei o mal"
-        },
-        {
-          "id": "b",
           "text": "Aprovai o crime"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Calai o horror"
+        },
+        {
+          "id": "c",
+          "text": "Aborrecei o mal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "filhos de Belial, cercaram a casa",
       "feedbackCorrect": "Aborrecer o mal.",
       "feedbackWrong": {
-        "b": "Não aprovar.",
-        "c": "Não calar."
+        "a": "Não aprovar.",
+        "b": "Não calar."
       },
       "hint": "Compare o mal.",
       "learningObjective": "Ligar a Romanos.",
@@ -1177,7 +1177,7 @@
       "feedbackWrong": {
         "default": "Comece pelo juramento."
       },
-      "hint": "O que falta?",
+      "hint": "Siga o voto de Mispá; a ausência puxa a tribo incompleta.",
       "learningObjective": "Encadear remendo e dor",
       "evidence": [
         "Juízes 21:1",

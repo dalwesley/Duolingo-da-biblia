@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "luzes"
+          "text": "mundo"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "mundo"
+          "text": "luzes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "resplandeceis como luzes no mundo",
       "feedbackCorrect": "Luzes no mundo.",
       "feedbackWrong": {
-        "b": "Geração é o meio.",
-        "c": "Mundo é o lugar."
+        "a": "Mundo é o lugar.",
+        "b": "Geração é o meio."
       },
       "hint": "Veja a comparação.",
       "learningObjective": "Identificar luzes.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem a palavra"
+          "text": "Sem murmurações nem contendas"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Sem murmurações nem contendas"
+          "text": "Só na presença de Paulo"
         },
         {
           "id": "d",
-          "text": "Só na presença de Paulo"
+          "text": "Sem a palavra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sem murmurações nem contendas",
       "feedbackCorrect": "Sem murmurações.",
       "feedbackWrong": {
-        "a": "Há palavra.",
         "b": "Murmuração é excluída.",
-        "d": "Há ausência."
+        "c": "Há ausência.",
+        "d": "Há palavra."
       },
       "hint": "Leia o mando.",
       "learningObjective": "Ver o sem murmuração.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela colaboração."
       },
-      "hint": "Siga 1:5–6.",
+      "hint": "A parceria no evangelho sustenta a convicção.",
       "learningObjective": "Seguir a obra.",
       "evidence": [
         "Filipenses 1:5–6"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "luz"
-        },
-        {
-          "id": "b",
           "text": "obra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "murmuração"
+        },
+        {
+          "id": "c",
+          "text": "luz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a boa obra",
       "feedbackCorrect": "Obra é o termo.",
       "feedbackWrong": {
-        "a": "Luz é de 2:15.",
-        "c": "Murmuração é excluída."
+        "b": "Murmuração é excluída.",
+        "c": "Luz é de 2:15."
       },
       "hint": "Veja o objeto.",
       "learningObjective": "Lembrar obra.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Obra só humana"
-        },
-        {
-          "id": "b",
           "text": "Murmurações como brilho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Luzes no mundo"
+        },
+        {
+          "id": "c",
+          "text": "Obra só humana"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "resplandeceis como luzes no mundo",
       "feedbackCorrect": "O brilho responde à obra de Deus.",
       "feedbackWrong": {
-        "a": "Deus aperfeiçoa.",
-        "b": "Murmuração é excluída."
+        "a": "Murmuração é excluída.",
+        "c": "Deus aperfeiçoa."
       },
       "hint": "Ligue luzes ao bloco.",
       "learningObjective": "Ligar o contexto às luzes.",
@@ -423,24 +423,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vontade"
-        },
-        {
-          "id": "b",
           "text": "Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "realizar"
+        },
+        {
+          "id": "c",
+          "text": "vontade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Deus é quem atua em vós",
       "feedbackCorrect": "Deus atua.",
       "feedbackWrong": {
-        "a": "Vontade é a medida.",
-        "c": "Realizar é o efeito."
+        "b": "Realizar é o efeito.",
+        "c": "Vontade é a medida."
       },
       "hint": "Veja o sujeito.",
       "learningObjective": "Identificar Deus.",
@@ -486,7 +486,7 @@
       "feedbackWrong": {
         "default": "Comece pelo mando."
       },
-      "hint": "Siga 2:14–15.",
+      "hint": "A geração pervertida é o cenário do brilho.",
       "learningObjective": "Seguir até as luzes.",
       "evidence": [
         "Filipenses 2:14–15"
@@ -542,26 +542,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "Deus"
         },
         {
           "id": "b",
-          "text": "vontade"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "vontade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque Deus é quem atua em vós",
       "feedbackCorrect": "Porque marca a causa.",
       "feedbackWrong": {
-        "b": "Vontade é a medida.",
-        "c": "Deus é quem atua."
+        "a": "Deus é quem atua.",
+        "c": "Vontade é a medida."
       },
-      "hint": "Procure a conjunção.",
+      "hint": "A atuação divina explica o querer e o realizar.",
       "learningObjective": "Tocar a causa.",
       "evidence": [
         "Filipenses 2:13"
@@ -582,28 +582,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus atua; eles brilham sem murmuração"
+          "text": "Luz dispensa a atuação"
         },
         {
           "id": "b",
-          "text": "Atuação exclui brilho"
+          "text": "Deus atua e eles brilham"
         },
         {
           "id": "c",
-          "text": "Luz dispensa a atuação"
+          "text": "Atuação exclui brilho"
         },
         {
           "id": "d",
           "text": "Murmuração aperfeiçoa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "resplandeceis como luzes no mundo",
       "feedbackCorrect": "Atuação e brilho juntos.",
       "feedbackWrong": {
-        "b": "Há atuação e brilho.",
-        "c": "Há luzes.",
+        "a": "Há luzes.",
+        "c": "Há atuação e brilho.",
         "d": "Sem murmuração."
       },
       "hint": "Una atuação e luzes.",
@@ -720,24 +720,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fim da colaboração"
-        },
-        {
-          "id": "b",
           "text": "Deus completa o chamado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só murmuração"
+        },
+        {
+          "id": "c",
+          "text": "Fim da colaboração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a aperfeiçoará até o Dia de Cristo Jesus",
       "feedbackCorrect": "Ambos confiam na fidelidade de Deus.",
       "feedbackWrong": {
-        "a": "Há colaboração.",
-        "c": "Murmuração é excluída."
+        "b": "Murmuração é excluída.",
+        "c": "Há colaboração."
       },
       "hint": "Compare quem completa.",
       "learningObjective": "Ligar a fidelidade.",
@@ -760,7 +760,7 @@
       "options": [
         {
           "id": "a",
-          "text": "agora"
+          "text": "desde"
         },
         {
           "id": "b",
@@ -768,7 +768,7 @@
         },
         {
           "id": "c",
-          "text": "desde"
+          "text": "agora"
         }
       ],
       "correctOptionId": "b",
@@ -776,8 +776,8 @@
       "evidenceSpan": "Pela sua colaboração no evangelho",
       "feedbackCorrect": "Pela marca a causa.",
       "feedbackWrong": {
-        "a": "Agora a continuidade.",
-        "c": "Desde o início."
+        "a": "Desde o início.",
+        "c": "Agora a continuidade."
       },
       "hint": "Procure a preposição.",
       "learningObjective": "Tocar a causa.",
@@ -823,7 +823,7 @@
       "feedbackWrong": {
         "default": "Comece pelo mando."
       },
-      "hint": "Siga 2:12–13.",
+      "hint": "O tremor mostra que a força não é só humana.",
       "learningObjective": "Ordenar o desenvolver.",
       "evidence": [
         "Filipenses 2:12–13"
@@ -879,23 +879,23 @@
       "options": [
         {
           "id": "a",
-          "text": "palavra"
+          "text": "dia"
         },
         {
           "id": "b",
-          "text": "dia"
+          "text": "palavra"
         },
         {
           "id": "c",
           "text": "vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Preservando a palavra da vida",
       "feedbackCorrect": "Palavra da vida.",
       "feedbackWrong": {
-        "b": "Dia é o horizonte de Paulo.",
+        "a": "Dia é o horizonte de Paulo.",
         "c": "Vida qualifica a palavra."
       },
       "hint": "Veja o objeto.",
@@ -923,25 +923,25 @@
         },
         {
           "id": "b",
-          "text": "Deus completa a obra; a igreja brilha sem murmuração"
+          "text": "Obra só humana"
         },
         {
           "id": "c",
-          "text": "Luz com contendas"
+          "text": "Deus completa e a igreja brilha"
         },
         {
           "id": "d",
-          "text": "Obra só humana"
+          "text": "Luz com contendas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a aperfeiçoará até o Dia de Cristo Jesus",
       "feedbackCorrect": "Obra e brilho.",
       "feedbackWrong": {
         "a": "Há ausência também.",
-        "c": "Sem contendas.",
-        "d": "Deus inicia."
+        "b": "Deus inicia.",
+        "d": "Sem contendas."
       },
       "hint": "Una obra e luzes.",
       "learningObjective": "Escolher a interpretação.",
@@ -1009,24 +1009,24 @@
       "options": [
         {
           "id": "a",
-          "text": "murmurações"
-        },
-        {
-          "id": "b",
           "text": "obra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "luzes"
+        },
+        {
+          "id": "c",
+          "text": "murmurações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sem murmurações nem contendas",
       "feedbackCorrect": "Murmurações é o excluído.",
       "feedbackWrong": {
-        "b": "Obra é de 1:6.",
-        "c": "Luzes é a imagem."
+        "a": "Obra é de 1:6.",
+        "b": "Luzes é a imagem."
       },
       "hint": "Veja o primeiro excluído.",
       "learningObjective": "Lembrar murmurações.",
@@ -1057,24 +1057,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Algemas"
+          "text": "Murmurações"
         },
         {
           "id": "b",
-          "text": "Luz no mundo"
+          "text": "Algemas"
         },
         {
           "id": "c",
-          "text": "Murmurações"
+          "text": "Luz no mundo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "resplandeceis como luzes no mundo",
       "feedbackCorrect": "Ambos chamam o povo de luz.",
       "feedbackWrong": {
-        "a": "Algemas são de Paulo.",
-        "c": "Murmuração é excluída."
+        "a": "Murmuração é excluída.",
+        "b": "Algemas são de Paulo."
       },
       "hint": "Compare a luz.",
       "learningObjective": "Ligar a luz do mundo.",
@@ -1097,11 +1097,11 @@
       "options": [
         {
           "id": "a",
-          "text": "convicto"
+          "text": "iniciou"
         },
         {
           "id": "b",
-          "text": "iniciou"
+          "text": "convicto"
         },
         {
           "id": "c",
@@ -1113,8 +1113,8 @@
       "evidenceSpan": "a aperfeiçoará até o Dia de Cristo Jesus",
       "feedbackCorrect": "Aperfeiçoará.",
       "feedbackWrong": {
-        "a": "Convicto é Paulo.",
-        "b": "Iniciou é o começo."
+        "a": "Iniciou é o começo.",
+        "b": "Convicto é Paulo."
       },
       "hint": "Veja o verbo futuro.",
       "learningObjective": "Tocar o aperfeiçoar.",
@@ -1160,7 +1160,7 @@
       "feedbackWrong": {
         "default": "Comece pelo amor."
       },
-      "hint": "Siga 1:9–11.",
+      "hint": "Ver com clareza produz honra.",
       "learningObjective": "Ordenar até o fruto.",
       "evidence": [
         "Filipenses 1:9–11"

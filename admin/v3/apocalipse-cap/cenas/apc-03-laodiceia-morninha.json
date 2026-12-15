@@ -209,11 +209,11 @@
       "options": [
         {
           "id": "a",
-          "text": "colírio"
+          "text": "vestiduras brancas"
         },
         {
           "id": "b",
-          "text": "vestiduras brancas"
+          "text": "colírio"
         },
         {
           "id": "c",
@@ -225,8 +225,8 @@
       "evidenceSpan": "ouro refinado pelo fogo, para que te enriqueças",
       "feedbackCorrect": "O ouro refinado pelo fogo é o que enriquece de verdade.",
       "feedbackWrong": {
-        "a": "O colírio é para ungir os olhos e ver, não para enriquecer.",
-        "b": "As vestiduras brancas cobrem a vergonha da nudez, não enriquecem."
+        "a": "As vestiduras brancas cobrem a vergonha da nudez, não enriquecem.",
+        "b": "O colírio é para ungir os olhos e ver, não para enriquecer."
       },
       "hint": "Veja o que vem logo depois de \"compres de mim\".",
       "learningObjective": "Identificar o que enriquece segundo Cristo.",
@@ -273,7 +273,7 @@
         "c": "Isso é o aviso a quem fica morno; a quem abre, ele promete comunhão.",
         "d": "Cristo mesmo diz \"entrarei\": não envia ninguém em seu lugar."
       },
-      "hint": "Leia o que vem depois de \"abrir a porta\".",
+      "hint": "Note a casa e a companhia prometidas a quem ouve.",
       "learningObjective": "Observar a promessa a quem abre a porta.",
       "evidence": [
         "Apocalipse 3:20"
@@ -317,7 +317,7 @@
       "feedbackWrong": {
         "default": "Comece com \"Eis que estou à porta\"; a ceia vem por último."
       },
-      "hint": "O versículo começa com \"Eis que\".",
+      "hint": "Repare na porta e na ceia que a mesma frase une.",
       "learningObjective": "Reconhecer a sequência de Apocalipse 3:20.",
       "evidence": [
         "Apocalipse 3:20"
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fidelidade em meio à perseguição"
+          "text": "Riqueza aparente, pobreza real"
         },
         {
           "id": "b",
-          "text": "Pobreza reconhecida pela igreja"
+          "text": "Fidelidade em meio à perseguição"
         },
         {
           "id": "c",
-          "text": "Riqueza aparente, pobreza real"
+          "text": "Pobreza reconhecida pela igreja"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não sabe que é infeliz, sim, miserável, pobre, cego e nu",
       "feedbackCorrect": "A igreja se acha rica, mas Cristo vê a pobreza que ela não enxerga.",
       "feedbackWrong": {
-        "a": "Isso é Pérgamo; em Laodiceia o problema é a autossuficiência.",
-        "b": "A igreja não reconhece: ela \"não sabe\" que é pobre."
+        "b": "Isso é Pérgamo; em Laodiceia o problema é a autossuficiência.",
+        "c": "A igreja não reconhece: ela \"não sabe\" que é pobre."
       },
       "hint": "Compare o que a igreja diz com o que vem depois de \"não sabe\".",
       "learningObjective": "Ligar a fala da igreja à realidade que Cristo vê.",
@@ -462,24 +462,24 @@
       "options": [
         {
           "id": "a",
-          "text": "de mim"
-        },
-        {
-          "id": "b",
           "text": "para que"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ouro"
+        },
+        {
+          "id": "c",
+          "text": "de mim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que te enriqueças",
       "feedbackCorrect": "\"Para que\" mostra o alvo do conselho: enriquecer, vestir e ver.",
       "feedbackWrong": {
-        "a": "\"De mim\" mostra de quem comprar; o propósito vem em outra expressão.",
-        "c": "\"Ouro\" é o que se compra; o propósito é marcado por outra expressão."
+        "b": "\"Ouro\" é o que se compra; o propósito é marcado por outra expressão.",
+        "c": "\"De mim\" mostra de quem comprar; o propósito vem em outra expressão."
       },
       "hint": "Procure a ligação entre comprar e enriquecer.",
       "learningObjective": "Reconhecer a expressão que marca o propósito do conselho.",
@@ -510,21 +510,21 @@
         },
         {
           "id": "c",
-          "text": "O conselho substitui o arrependimento"
+          "text": "O conselho responde à pobreza que a igreja não via"
         },
         {
           "id": "d",
-          "text": "O conselho responde à pobreza que a igreja não via"
+          "text": "O conselho substitui o arrependimento"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Aconselho-te que compres de mim ouro refinado pelo fogo",
       "feedbackCorrect": "A igreja se diz rica; Cristo oferece o que ela de fato não tem.",
       "feedbackWrong": {
         "a": "Cristo não elogia a riqueza; ele a chama de miséria.",
         "b": "O conselho é para a igreja que se diz sem necessidade, não só para quem passa fome.",
-        "c": "Em 3:19 ele ainda chama ao arrependimento."
+        "d": "Em 3:19 ele ainda chama ao arrependimento."
       },
       "hint": "Compare o que a igreja diz em 3:17 com o que Cristo oferece em 3:18.",
       "learningObjective": "Relacionar o diagnóstico de 3:17 com o conselho de 3:18.",
@@ -596,20 +596,20 @@
         },
         {
           "id": "b",
-          "text": "amo"
+          "text": "chamo"
         },
         {
           "id": "c",
-          "text": "chamo"
+          "text": "amo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu repreendo e disciplino a quantos amo",
       "feedbackCorrect": "A repreensão nasce do amor: ele disciplina a quantos ama.",
       "feedbackWrong": {
         "a": "O texto liga a disciplina a outra palavra, não a conhecer.",
-        "c": "O texto liga a disciplina ao amor, não ao chamado."
+        "b": "O texto liga a disciplina ao amor, não ao chamado."
       },
       "hint": "Veja o motivo dado no final da primeira frase.",
       "learningObjective": "Lembrar que a disciplina de Cristo vem do amor.",
@@ -640,24 +640,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Castigo sem relação com amor"
+          "text": "Disciplina que nasce do amor"
         },
         {
           "id": "b",
-          "text": "Prêmio por obras perfeitas"
+          "text": "Castigo sem relação com amor"
         },
         {
           "id": "c",
-          "text": "Disciplina que nasce do amor"
+          "text": "Prêmio por obras perfeitas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu repreendo e disciplino a quantos amo",
       "feedbackCorrect": "Nos dois textos, o Senhor disciplina porque ama.",
       "feedbackWrong": {
-        "a": "Nos dois textos, a disciplina está ligada ao amor.",
-        "b": "Nenhum dos textos fala de prêmio por obras perfeitas."
+        "b": "Nos dois textos, a disciplina está ligada ao amor.",
+        "c": "Nenhum dos textos fala de prêmio por obras perfeitas."
       },
       "hint": "Compare a razão da disciplina nos dois trechos.",
       "learningObjective": "Relacionar a disciplina de Cristo com a do Senhor em Hebreus.",
@@ -720,20 +720,20 @@
         },
         {
           "id": "b",
-          "text": "cearei com ele"
+          "text": "abrir a porta"
         },
         {
           "id": "c",
-          "text": "abrir a porta"
+          "text": "cearei com ele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se alguém ouvir a minha voz e abrir a porta",
       "feedbackCorrect": "Cristo bate, mas a resposta é de quem ouve a voz e abre a porta.",
       "feedbackWrong": {
         "a": "\"Estou à porta\" é o que Cristo faz; a resposta é de quem ouve.",
-        "b": "\"Cearei com ele\" é a promessa de Cristo, não a resposta da pessoa."
+        "c": "\"Cearei com ele\" é a promessa de Cristo, não a resposta da pessoa."
       },
       "hint": "Procure o que cabe a \"alguém\" depois de ouvir a voz.",
       "learningObjective": "Sustentar com o texto que o convite pede resposta pessoal.",
@@ -756,11 +756,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo convida à comunhão e reparte seu reino com quem vence"
+          "text": "Cristo já desistiu de Laodiceia e não chama mais"
         },
         {
           "id": "b",
-          "text": "A porta é só para quem está fora da igreja"
+          "text": "Cristo convida à comunhão e reparte seu reino com quem vence"
         },
         {
           "id": "c",
@@ -768,17 +768,17 @@
         },
         {
           "id": "d",
-          "text": "Cristo já desistiu de Laodiceia e não chama mais"
+          "text": "A porta é só para quem está fora da igreja"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ao vencedor, darei a honra de sentar-se comigo no meu trono",
       "feedbackCorrect": "A ceia é comunhão agora, e o trono é a honra prometida a quem vence.",
       "feedbackWrong": {
-        "b": "A carta é dirigida à igreja em Laodiceia; ele bate à porta de quem está nela.",
+        "a": "Ele ainda bate à porta: o convite está aberto.",
         "c": "O versículo 21 continua com \"Ao vencedor\"; a comunhão não dispensa isso.",
-        "d": "Ele ainda bate à porta: o convite está aberto."
+        "d": "A carta é dirigida à igreja em Laodiceia; ele bate à porta de quem está nela."
       },
       "hint": "Compare cada opção com o convite e com a promessa que vem depois.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o convite.",
@@ -824,7 +824,7 @@
       "feedbackWrong": {
         "default": "Siga a ordem: Cristo vence (Ap 3:21), promete ao vencedor e os fiéis reinam (2Tm 2:12)."
       },
-      "hint": "Comece por quem venceu primeiro.",
+      "hint": "Quem persevera reina com Cristo, assentado com o Pai no trono.",
       "learningObjective": "Ver a vitória de Cristo como base da promessa ao vencedor.",
       "evidence": [
         "Apocalipse 3:21",
@@ -851,20 +851,20 @@
         },
         {
           "id": "b",
-          "text": "colírio"
+          "text": "incenso"
         },
         {
           "id": "c",
-          "text": "incenso"
+          "text": "colírio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "colírio para ungires os olhos, a fim de que vejas",
       "feedbackCorrect": "O colírio ungido nos olhos é o que faz a igreja ver a própria condição.",
       "feedbackWrong": {
         "a": "O texto não fala de vinho para os olhos; fala de um remédio.",
-        "c": "O incenso não aparece; o que faz ver é outro termo."
+        "b": "O incenso não aparece; o que faz ver é outro termo."
       },
       "hint": "É o que se aplica aos olhos, no fim do versículo.",
       "learningObjective": "Lembrar o termo que carrega a ideia de enxergar.",
@@ -895,24 +895,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Juízo sobre as sete igrejas"
+          "text": "Fim do reino de Cristo"
         },
         {
           "id": "b",
-          "text": "Mesa e trono com Cristo"
+          "text": "Juízo sobre as sete igrejas"
         },
         {
           "id": "c",
-          "text": "Fim do reino de Cristo"
+          "text": "Mesa e trono com Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cearei com ele",
       "feedbackCorrect": "Nos dois textos, Cristo reparte a mesa e o trono com os seus.",
       "feedbackWrong": {
-        "a": "Lucas 22:30 não fala das sete igrejas; fala de mesa e tronos.",
-        "c": "O reino de Cristo é prometido a quem o acompanha, não encerrado."
+        "a": "O reino de Cristo é prometido a quem o acompanha, não encerrado.",
+        "b": "Lucas 22:30 não fala das sete igrejas; fala de mesa e tronos."
       },
       "hint": "Compare o que cada texto diz sobre comer à mesa e sentar.",
       "learningObjective": "Ligar a ceia e o trono de Apocalipse ao reino de Cristo em Lucas.",

@@ -194,24 +194,24 @@
       "options": [
         {
           "id": "a",
-          "text": "uma lamentação"
+          "text": "sobre Tiro"
         },
         {
           "id": "b",
-          "text": "filho do homem"
+          "text": "uma lamentação"
         },
         {
           "id": "c",
-          "text": "sobre Tiro"
+          "text": "filho do homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma lamentação sobre Tiro",
       "feedbackCorrect": "O que se levanta é uma lamentação.",
       "feedbackWrong": {
-        "b": "É o vocativo.",
-        "c": "É o alvo."
+        "a": "É o alvo.",
+        "c": "É o vocativo."
       },
       "hint": "Procure o substantivo.",
       "learningObjective": "Identificar o canto.",
@@ -234,31 +234,31 @@
       "options": [
         {
           "id": "a",
-          "text": "No coração dos mares"
+          "text": "No rio do Egito"
         },
         {
           "id": "b",
-          "text": "No deserto de Judá"
+          "text": "No coração dos mares"
         },
         {
           "id": "c",
-          "text": "Nas montanhas de Seir"
+          "text": "No deserto de Judá"
         },
         {
           "id": "d",
-          "text": "No rio do Egito"
+          "text": "Nas montanhas de Seir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "No coração dos mares, estão os teus limites",
       "feedbackCorrect": "Os limites estão no coração dos mares.",
       "feedbackWrong": {
-        "b": "Não é o deserto.",
-        "c": "Não é Seir.",
-        "d": "Não é o Egito."
+        "a": "Não é o Egito.",
+        "c": "Não é o deserto.",
+        "d": "Não é Seir."
       },
-      "hint": "Leia o início do versículo.",
+      "hint": "Note o lugar no meio das águas onde os limites ficam.",
       "learningObjective": "Reconhecer a localização.",
       "evidence": [
         "Ezequiel 27:4"
@@ -447,23 +447,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "Tiro"
         },
         {
           "id": "b",
-          "text": "Tiro"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Levanta, pois, ó filho do homem, uma lamentação",
       "feedbackCorrect": "\"Pois\" marca a sequência.",
       "feedbackWrong": {
-        "b": "É o alvo.",
+        "a": "É o alvo.",
         "c": "Faz parte do vocativo."
       },
       "hint": "Procure a palavra curta.",
@@ -487,7 +487,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A formosura gaba-se e os edificadores a aperfeiçoam"
+          "text": "A formosura gabada é aperfeiçoada"
         },
         {
           "id": "b",
@@ -579,7 +579,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pilotos"
+          "text": "sacerdotes"
         },
         {
           "id": "b",
@@ -587,16 +587,16 @@
         },
         {
           "id": "c",
-          "text": "sacerdotes"
+          "text": "pilotos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esses foram os teus pilotos",
       "feedbackCorrect": "Os sábios foram pilotos.",
       "feedbackWrong": {
-        "b": "Não são inimigos.",
-        "c": "Não são sacerdotes."
+        "a": "Não são sacerdotes.",
+        "b": "Não são inimigos."
       },
       "hint": "Veja o substantivo no fim.",
       "learningObjective": "Lembrar o papel.",
@@ -630,11 +630,11 @@
         },
         {
           "id": "b",
-          "text": "Curral de Amom"
+          "text": "Espada do Egito"
         },
         {
           "id": "c",
-          "text": "Espada do Egito"
+          "text": "Curral de Amom"
         }
       ],
       "correctOptionId": "a",
@@ -642,8 +642,8 @@
       "evidenceSpan": "Eu sou perfeita em formosura",
       "feedbackCorrect": "Nos dois, Tiro aparece ligada ao orgulho.",
       "feedbackWrong": {
-        "b": "Amom está noutra cena.",
-        "c": "O Egito está noutra cena."
+        "b": "O Egito está noutra cena.",
+        "c": "Amom está noutra cena."
       },
       "hint": "Compare o orgulho.",
       "learningObjective": "Relacionar a Isaías.",
@@ -701,24 +701,24 @@
       "options": [
         {
           "id": "a",
-          "text": "coração dos mares"
-        },
-        {
-          "id": "b",
           "text": "tua beleza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "te edificaram"
+        },
+        {
+          "id": "c",
+          "text": "coração dos mares"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "No coração dos mares, estão os teus limites",
       "feedbackCorrect": "\"Coração dos mares\" localiza os limites.",
       "feedbackWrong": {
-        "b": "É o resultado.",
-        "c": "São os agentes."
+        "a": "É o resultado.",
+        "b": "São os agentes."
       },
       "hint": "Procure a localização.",
       "learningObjective": "Tocar a localização.",
@@ -741,29 +741,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O lamento canta a formosura orgulhosa de Tiro no mar"
+          "text": "O lamento celebra vitória eterna de Tiro"
         },
         {
           "id": "b",
-          "text": "Tiro se confessa humilde e pobre"
-        },
-        {
-          "id": "c",
           "text": "Não há comércio nem marinheiros"
         },
         {
+          "id": "c",
+          "text": "Lamento pela formosura orgulhosa no mar"
+        },
+        {
           "id": "d",
-          "text": "O lamento celebra vitória eterna de Tiro"
+          "text": "Tiro se confessa humilde e pobre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu sou perfeita em formosura",
       "feedbackCorrect": "Lamento + orgulho + navio comercial.",
       "feedbackWrong": {
-        "b": "Ela se diz perfeita.",
-        "c": "Há remeiros e pilotos.",
-        "d": "É lamentação."
+        "a": "É lamentação.",
+        "b": "Há remeiros e pilotos.",
+        "d": "Ela se diz perfeita."
       },
       "hint": "Una lamento e orgulho.",
       "learningObjective": "Escolher a interpretação.",
@@ -833,23 +833,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Líbano"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "Egito"
+          "text": "Líbano"
         },
         {
           "id": "c",
           "text": "Basã"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "trouxeram cedros do Líbano",
       "feedbackCorrect": "A origem é o Líbano.",
       "feedbackWrong": {
-        "b": "Não é o Egito.",
+        "a": "Não é o Egito.",
         "c": "Basã entra nos carvalhos."
       },
       "hint": "Veja de onde vieram.",

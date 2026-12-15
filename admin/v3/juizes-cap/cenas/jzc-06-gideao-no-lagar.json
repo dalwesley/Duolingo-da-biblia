@@ -197,24 +197,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lagar"
-        },
-        {
-          "id": "b",
           "text": "carvalho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ofra"
+        },
+        {
+          "id": "c",
+          "text": "lagar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "malhando o trigo no lagar",
       "feedbackCorrect": "Lagar.",
       "feedbackWrong": {
-        "b": "Carvalho é o lugar do anjo.",
-        "c": "Ofra é a terra."
+        "a": "Carvalho é o lugar do anjo.",
+        "b": "Ofra é a terra."
       },
       "hint": "Veja o lugar do trigo.",
       "learningObjective": "Identificar o lagar.",
@@ -241,11 +241,11 @@
         },
         {
           "id": "b",
-          "text": "O maior de Manassés"
+          "text": "Rei de Midiã"
         },
         {
           "id": "c",
-          "text": "Rei de Midiã"
+          "text": "O maior de Manassés"
         },
         {
           "id": "d",
@@ -257,8 +257,8 @@
       "evidenceSpan": "eu o menor na casa de meu pai",
       "feedbackCorrect": "O menor.",
       "feedbackWrong": {
-        "b": "Não é o maior.",
-        "c": "Não é rei.",
+        "b": "Não é rei.",
+        "c": "Não é o maior.",
         "d": "Não é anjo."
       },
       "hint": "Leia a autoimagem.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pelo anjo."
       },
-      "hint": "Como o chama?",
+      "hint": "Olhe a chegada do mensageiro antes da fala que saúda com coragem.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 6:12"
@@ -327,23 +327,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz"
+          "text": "Fogo"
         },
         {
           "id": "b",
-          "text": "Fogo"
+          "text": "Paz"
         },
         {
           "id": "c",
           "text": "Medo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor É Paz",
       "feedbackCorrect": "Paz.",
       "feedbackWrong": {
-        "b": "Não é Fogo.",
+        "a": "Não é Fogo.",
         "c": "Não é Medo."
       },
       "hint": "Veja o nome.",
@@ -375,26 +375,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Envio para livrar"
+          "text": "Recusa sem missão"
         },
         {
           "id": "b",
-          "text": "Recusa sem missão"
+          "text": "Envio para livrar"
         },
         {
           "id": "c",
           "text": "Só o anjo fala"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "livrarás a Israel da mão dos midianitas",
       "feedbackCorrect": "Missão de livrar.",
       "feedbackWrong": {
-        "b": "Há missão.",
+        "a": "Há missão.",
         "c": "O Senhor fala."
       },
-      "hint": "Qual a missão?",
+      "hint": "Note o que o Senhor manda fazer com Israel diante de Midiã.",
       "learningObjective": "Ligar envio e livramento.",
       "evidence": [
         "Juízes 6:14"
@@ -454,11 +454,11 @@
         },
         {
           "id": "b",
-          "text": "midianitas"
+          "text": "homem"
         },
         {
           "id": "c",
-          "text": "homem"
+          "text": "midianitas"
         }
       ],
       "correctOptionId": "a",
@@ -466,10 +466,10 @@
       "evidenceSpan": "Porquanto eu hei de ser contigo",
       "feedbackCorrect": "Porquanto.",
       "feedbackWrong": {
-        "b": "Midianitas são o alvo.",
-        "c": "Homem fecha a imagem."
+        "b": "Homem fecha a imagem.",
+        "c": "Midianitas são o alvo."
       },
-      "hint": "Olhe o início.",
+      "hint": "Note o elo entre a companhia prometida e o golpe em Midiã.",
       "learningObjective": "Tocar a causa.",
       "evidence": [
         "Juízes 6:16"
@@ -490,7 +490,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Medo da visão; porém o Senhor fala paz"
+          "text": "Silêncio; porém Gideão reina"
         },
         {
           "id": "b",
@@ -498,21 +498,21 @@
         },
         {
           "id": "c",
-          "text": "Silêncio; porém Gideão reina"
+          "text": "Ira; porém Midiã louva"
         },
         {
           "id": "d",
-          "text": "Ira; porém Midiã louva"
+          "text": "Porém a paz tira o medo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Porém o Senhor lhe disse: A paz seja com você",
       "feedbackCorrect": "Contraste com paz.",
       "feedbackWrong": {
+        "a": "Há medo.",
         "b": "Há paz.",
-        "c": "Há medo.",
-        "d": "Há Senhor."
+        "c": "Há Senhor."
       },
       "hint": "Leia o Porém.",
       "learningObjective": "Compreender o contraste.",
@@ -600,7 +600,7 @@
         "b": "Não é tímido.",
         "c": "Não é ausente."
       },
-      "hint": "Veja o predicativo.",
+      "hint": "Note o elogio com que o anjo saúda Gideão.",
       "learningObjective": "Lembrar valoroso.",
       "evidence": [
         "Juízes 6:12"
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porquanto o Senhor é com ele, o menor livra"
+          "text": "O lagar cancela o envio"
         },
         {
           "id": "b",
-          "text": "Só o maior livra"
-        },
-        {
-          "id": "c",
           "text": "Sem sinal não há Senhor"
         },
         {
+          "id": "c",
+          "text": "Só o maior livra"
+        },
+        {
           "id": "d",
-          "text": "O lagar cancela o envio"
+          "text": "Menor com o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Porquanto eu hei de ser contigo",
       "feedbackCorrect": "Presença sustenta.",
       "feedbackWrong": {
-        "b": "Há menor.",
-        "c": "Há sinal.",
-        "d": "Há envio."
+        "a": "Há envio.",
+        "b": "Há sinal.",
+        "c": "Há menor."
       },
       "hint": "Una menor e presença.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,26 +836,26 @@
       "options": [
         {
           "id": "a",
-          "text": "menor"
+          "text": "maior"
         },
         {
           "id": "b",
-          "text": "maior"
+          "text": "menor"
         },
         {
           "id": "c",
           "text": "único"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu o menor na casa de meu pai",
       "feedbackCorrect": "Menor.",
       "feedbackWrong": {
-        "b": "Não é maior.",
+        "a": "Não é maior.",
         "c": "Não é único."
       },
-      "hint": "Veja o predicativo.",
+      "hint": "Note como Gideão se vê na casa do pai, em Manassés.",
       "learningObjective": "Lembrar menor.",
       "evidence": [
         "Juízes 6:15"
@@ -884,7 +884,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não temas, eu sou contigo"
+          "text": "Recuse a paz"
         },
         {
           "id": "b",
@@ -892,16 +892,16 @@
         },
         {
           "id": "c",
-          "text": "Recuse a paz"
+          "text": "Não temas, eu sou contigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não tema; você não morrerá",
       "feedbackCorrect": "Não temas.",
       "feedbackWrong": {
-        "b": "Não é fuga.",
-        "c": "Há paz."
+        "a": "Há paz.",
+        "b": "Não é fuga."
       },
       "hint": "Compare o não temas.",
       "learningObjective": "Ligar a Isaías.",

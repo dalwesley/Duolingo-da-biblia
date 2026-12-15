@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o começo de 2:7: os lábios devem guardar o conhecimento."
       },
-      "hint": "Olhe o começo do versículo.",
+      "hint": "Da boca do sacerdote sai a instrução do mensageiro.",
       "learningObjective": "Observar a tarefa dos lábios do sacerdote.",
       "evidence": [
         "Malaquias 2:7"
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "De riqueza e poder"
+          "text": "De guerra e conquista"
         },
         {
           "id": "b",
@@ -253,7 +253,7 @@
         },
         {
           "id": "c",
-          "text": "De guerra e conquista"
+          "text": "De riqueza e poder"
         },
         {
           "id": "d",
@@ -265,8 +265,8 @@
       "evidenceSpan": "Meu pacto com ele foi de vida e de paz",
       "feedbackCorrect": "O pacto foi de vida e de paz, para que Levi temesse o Senhor.",
       "feedbackWrong": {
-        "a": "O texto fala de vida e paz, não de riqueza.",
-        "c": "Não há guerra neste pacto; há vida e paz.",
+        "a": "Não há guerra neste pacto; há vida e paz.",
+        "c": "O texto fala de vida e paz, não de riqueza.",
         "d": "Levi andou com o Senhor; o pacto não é de isolamento."
       },
       "hint": "Leia as duas palavras que descrevem o pacto.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "injustiça"
+          "text": "iniquidade"
         },
         {
           "id": "c",
-          "text": "iniquidade"
+          "text": "injustiça"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "A verdadeira instrução estava em sua boca",
       "feedbackCorrect": "A verdadeira instrução estava na boca dele; a injustiça não se encontrou nos lábios.",
       "feedbackWrong": {
-        "b": "A injustiça não se encontrou nos lábios; o que estava na boca era a instrução verdadeira.",
-        "c": "Ele afastou muitos da iniquidade; não a tinha na boca."
+        "b": "Ele afastou muitos da iniquidade; não a tinha na boca.",
+        "c": "A injustiça não se encontrou nos lábios; o que estava na boca era a instrução verdadeira."
       },
       "hint": "Leia a primeira frase do versículo.",
       "learningObjective": "Lembrar o que caracterizava a boca de Levi.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdócio só ritual"
-        },
-        {
-          "id": "b",
           "text": "Lábios guardam conhecimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Povo ensina o sacerdote"
+        },
+        {
+          "id": "c",
+          "text": "Sacerdócio só ritual"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os lábios do sacerdote devem guardar o conhecimento",
       "feedbackCorrect": "Os lábios guardam o conhecimento; da boca se busca a instrução.",
       "feedbackWrong": {
-        "a": "O texto enfatiza conhecimento e instrução, não só ritual.",
-        "c": "É da boca do sacerdote que se busca a instrução."
+        "b": "É da boca do sacerdote que se busca a instrução.",
+        "c": "O texto enfatiza conhecimento e instrução, não só ritual."
       },
       "hint": "Veja o que os lábios devem fazer.",
       "learningObjective": "Ligar 2:7 à tarefa de ensinar.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "por causa"
+          "text": "aliança"
         },
         {
           "id": "b",
-          "text": "caminho"
+          "text": "por causa"
         },
         {
           "id": "c",
-          "text": "aliança"
+          "text": "caminho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por causa de sua instrução",
       "feedbackCorrect": "\"Por causa\" liga a instrução deles ao tropeço de muitos.",
       "feedbackWrong": {
-        "b": "\"Caminho\" é de onde se desviaram; a causa do tropeço vem depois.",
-        "c": "\"Aliança\" é o que violaram; a causa marcada é \"por causa\"."
+        "a": "\"Aliança\" é o que violaram; a causa marcada é \"por causa\".",
+        "c": "\"Caminho\" é de onde se desviaram; a causa do tropeço vem depois."
       },
       "hint": "Procure as duas palavras antes de \"de sua instrução\".",
       "learningObjective": "Reconhecer o marcador de causa no texto.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "O desvio leva o Senhor a fazê-los desprezíveis"
+          "text": "A lei parcial corrije o tropeço do povo"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "A lei parcial corrije o tropeço do povo"
+          "text": "O desvio leva o Senhor a fazê-los desprezíveis"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "eu os fiz desprezíveis e indignos diante de todo o povo",
       "feedbackCorrect": "\"Por isso\" liga o desvio ao julgamento: desprezíveis diante do povo.",
       "feedbackWrong": {
         "a": "O texto diz o contrário: foram feitos desprezíveis.",
-        "c": "O julgamento cai sobre os sacerdotes que se desviaram.",
-        "d": "A parcialidade na lei é parte da acusação, não a correção."
+        "b": "A parcialidade na lei é parte da acusação, não a correção.",
+        "c": "O julgamento cai sobre os sacerdotes que se desviaram."
       },
       "hint": "Veja a expressão \"Por isso\" no início de 2:9.",
       "learningObjective": "Relacionar desvio e julgamento.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo mandamento de 2:4; a instrução vem em 2:6–7."
       },
-      "hint": "Siga a ordem: mandamento, pacto, boca fiel.",
+      "hint": "A permanência com Levi pede temor e uma boca que ensina.",
       "learningObjective": "Compreender o movimento do ideal sacerdotal.",
       "evidence": [
         "Malaquias 2:4",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Talvez"
+          "text": "também"
         },
         {
           "id": "b",
-          "text": "Porém"
+          "text": "talvez"
         },
         {
           "id": "c",
-          "text": "também"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por isso, também eu os fiz desprezíveis",
       "feedbackCorrect": "\"Também\" marca a resposta do Senhor: ele os fez desprezíveis.",
       "feedbackWrong": {
-        "a": "Não há dúvida no texto; o Senhor age.",
-        "b": "O marcador de resultado aqui é \"Por isso, também\", não \"Porém\"."
+        "b": "Não há dúvida no texto; o Senhor age.",
+        "c": "O marcador aqui é \"Por isso, também\", não \"porém\"."
       },
       "hint": "Veja a palavra depois de \"Por isso,\" no início.",
       "learningObjective": "Compreender o marcador do julgamento.",
@@ -638,23 +638,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ensinar os juízos"
+          "text": "Guardar só o templo"
         },
         {
           "id": "b",
-          "text": "Guardar só o templo"
+          "text": "Ensinar os juízos"
         },
         {
           "id": "c",
           "text": "Silêncio dos lábios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "da sua boca devem buscar a instrução",
       "feedbackCorrect": "Nos dois textos, Levi ensina: juízos, conhecimento e instrução.",
       "feedbackWrong": {
-        "b": "O foco é ensinar, não só cuidar do prédio.",
+        "a": "O foco é ensinar, não só cuidar do prédio.",
         "c": "Os lábios devem guardar e transmitir, não calar."
       },
       "hint": "Compare a tarefa de ensinar em cada texto.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lábios"
-        },
-        {
-          "id": "b",
           "text": "conhecimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "buscar"
+        },
+        {
+          "id": "c",
+          "text": "lábios"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os lábios do sacerdote devem guardar o conhecimento",
       "feedbackCorrect": "Guardar o conhecimento sustenta o ofício de mensageiro do Senhor.",
       "feedbackWrong": {
-        "a": "\"Lábios\" são quem guarda; o que se guarda é o conhecimento.",
-        "c": "\"Buscar\" é o que o povo faz na boca do sacerdote."
+        "b": "\"Buscar\" é o que o povo faz na boca do sacerdote.",
+        "c": "\"Lábios\" são quem guarda; o que se guarda é o conhecimento."
       },
       "hint": "Veja o objeto do verbo \"guardar\".",
       "learningObjective": "Sustentar com o texto a tarefa de guardar o conhecimento.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem fidelidade do mensageiro, o povo tropeça"
-        },
-        {
-          "id": "b",
-          "text": "O ensino é opcional; só o ritual importa"
-        },
-        {
-          "id": "c",
           "text": "O povo tropeça sem ligação com os sacerdotes"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Sem fidelidade do mensageiro, o povo tropeça"
+        },
+        {
+          "id": "c",
           "text": "Parcialidade na lei honra a aliança de Levi"
+        },
+        {
+          "id": "d",
+          "text": "O ensino é opcional; só o ritual importa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fizeram muitos tropeçarem; violaram a aliança de Levi",
       "feedbackCorrect": "Instrução torta e aliança violada fazem o povo cair.",
       "feedbackWrong": {
-        "b": "O texto centra conhecimento e instrução nos lábios.",
-        "c": "O tropeço vem \"por causa de sua instrução\".",
-        "d": "A parcialidade é motivo de desprezo, não de honra."
+        "a": "O tropeço vem \"por causa de sua instrução\".",
+        "c": "A parcialidade é motivo de desprezo, não de honra.",
+        "d": "O texto centra conhecimento e instrução nos lábios."
       },
       "hint": "Una o ideal de 2:7 ao resultado de 2:8–9.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Siga a história: Deuteronômio, Malaquias e Tiago."
       },
-      "hint": "Siga a ordem: lei, profeta e carta.",
+      "hint": "Quem guarda a instrução será medido com mais rigor.",
       "learningObjective": "Ver o ensino fiel como fio bíblico.",
       "evidence": [
         "Deuteronômio 33:10",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "nação"
         },
         {
           "id": "b",
@@ -854,7 +854,7 @@
         },
         {
           "id": "c",
-          "text": "nação"
+          "text": "templo"
         }
       ],
       "correctOptionId": "b",
@@ -862,8 +862,8 @@
       "evidenceSpan": "violaram a aliança de Levi",
       "feedbackCorrect": "Violaram a aliança de Levi: o pacto de vida e paz foi quebrado.",
       "feedbackWrong": {
-        "a": "Não há \"templo\" neste versículo; a palavra é aliança.",
-        "c": "O texto não fala de nação aqui; fala da aliança de Levi."
+        "a": "O texto não fala de nação aqui; fala da aliança de Levi.",
+        "c": "Não há \"templo\" neste versículo; a palavra é aliança."
       },
       "hint": "Veja o que foi violado no fim do versículo.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "Prosperidade sem ensino"
+          "text": "Aliança sem responsabilidade"
         },
         {
           "id": "c",
-          "text": "Aliança sem responsabilidade"
+          "text": "Prosperidade sem ensino"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "por causa de sua instrução, fizeram muitos tropeçarem",
       "feedbackCorrect": "Nos dois textos, falta ou distorção do conhecimento destrói o povo.",
       "feedbackWrong": {
-        "b": "O tema é conhecimento e instrução, não prosperidade.",
-        "c": "A aliança violaada traz juízo, não isenção."
+        "b": "A aliança violaada traz juízo, não isenção.",
+        "c": "O tema é conhecimento e instrução, não prosperidade."
       },
       "hint": "Compare o efeito da falta de conhecimento fiel.",
       "learningObjective": "Ligar o tropeço em Malaquias à ruína em Oséias.",

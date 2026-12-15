@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cavalo"
+          "text": "pescoço"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "pescoço"
+          "text": "cavalo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Darás tu força ao cavalo?",
       "feedbackCorrect": "O alvo da pergunta é o cavalo.",
       "feedbackWrong": {
-        "b": "Crinas revestem o pescoço; não são o alvo da força.",
-        "c": "Pescoço recebe as crinas; o alvo é o animal."
+        "a": "Pescoço recebe as crinas; o alvo é o animal.",
+        "b": "Crinas revestem o pescoço; não são o alvo da força."
       },
       "hint": "Veja o fim da primeira pergunta.",
       "learningObjective": "Identificar o animal da pergunta.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Ri-se do medo e não se espanta"
-        },
-        {
-          "id": "b",
-          "text": "Foge ao primeiro som"
-        },
-        {
-          "id": "c",
           "text": "Esconde-se no vale"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Pede força a Jó"
+        },
+        {
+          "id": "c",
+          "text": "Foge ao primeiro som"
+        },
+        {
+          "id": "d",
+          "text": "Ri-se do medo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Ri-se do medo não se espanta",
       "feedbackCorrect": "O cavalo ri-se do medo e não se espanta.",
       "feedbackWrong": {
-        "b": "O texto diz que não se espanta.",
-        "c": "Ele escarva no vale e sai ao encontro.",
-        "d": "Deus pergunta se Jó dá a força; o cavalo não pede."
+        "a": "Ele escarva no vale e sai ao encontro.",
+        "b": "Deus pergunta se Jó dá a força; o cavalo não pede.",
+        "c": "O texto diz que não se espanta."
       },
-      "hint": "Leia a primeira frase do versículo.",
+      "hint": "Note como ele encara a espada.",
       "learningObjective": "Observar a coragem do cavalo.",
       "evidence": [
         "Jó 39:22"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trombeta"
+          "text": "gavião"
         },
         {
           "id": "b",
-          "text": "águia"
+          "text": "trombeta"
         },
         {
           "id": "c",
-          "text": "gavião"
+          "text": "águia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quando a trombeta soa",
       "feedbackCorrect": "A trombeta desperta o grito do cavalo.",
       "feedbackWrong": {
-        "b": "A águia vem depois, em 39:27.",
-        "c": "O gavião está em 39:26."
+        "a": "O gavião está em 39:26.",
+        "c": "A águia vem depois, em 39:27."
       },
       "hint": "Veja o que soa no começo.",
       "learningObjective": "Lembrar o som da batalha.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Criação fora do controle"
+          "text": "Silêncio total de Deus"
         },
         {
           "id": "b",
-          "text": "Vitória fácil de Jó"
+          "text": "Criação fora do controle"
         },
         {
           "id": "c",
-          "text": "Silêncio total de Deus"
+          "text": "Vitória fácil de Jó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Darás tu força ao cavalo?",
       "feedbackCorrect": "A pergunta mostra o que Jó não controla.",
       "feedbackWrong": {
-        "b": "Não há vitória fácil de Jó.",
-        "c": "Deus está falando, não em silêncio."
+        "a": "Deus está falando, não em silêncio.",
+        "c": "Não há vitória fácil de Jó."
       },
       "hint": "Pense no que a pergunta assume.",
       "learningObjective": "Ligar a pergunta ao contexto.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "Eia"
+          "text": "batalha"
         },
         {
           "id": "c",
-          "text": "batalha"
+          "text": "Eia"
         }
       ],
       "correctOptionId": "a",
@@ -474,10 +474,10 @@
       "evidenceSpan": "Quando a trombeta soa",
       "feedbackCorrect": "\"Quando\" marca o momento.",
       "feedbackWrong": {
-        "b": "\"Eia\" é o grito do cavalo.",
-        "c": "\"Batalha\" é o que ele cheira."
+        "b": "\"Batalha\" é o que ele cheira.",
+        "c": "\"Eia\" é o grito do cavalo."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Repare no marcador de tempo do soar da trombeta.",
       "learningObjective": "Reconhecer o marcador de tempo.",
       "evidence": [
         "Jó 39:25"
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "Mostra que Jó criou águia e cavalo"
+          "text": "Afirma que a águia depende de Jó"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "Afirma que a águia depende de Jó"
+          "text": "Mostra que Jó criou águia e cavalo"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "a águia voa por tua ordem",
       "feedbackCorrect": "Cavalo e águia fazem a mesma pergunta: quem governa?",
       "feedbackWrong": {
-        "b": "As perguntas pressupõem que Jó não criou.",
+        "b": "A pergunta espera o não.",
         "c": "O texto celebra a força das criaturas.",
-        "d": "A pergunta espera o não."
+        "d": "As perguntas pressupõem que Jó não criou."
       },
       "hint": "Compare as perguntas de 39:19 e 39:27.",
       "learningObjective": "Relacionar cavalo e águia.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cavalo; a presa fecha."
       },
-      "hint": "Pense: cavalo → guerra → águia.",
+      "hint": "Siga as perguntas sobre as criaturas e o que cada uma revela.",
       "learningObjective": "Compreender a estrutura do trecho.",
       "evidence": [
         "Jó 39:19–30"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "águia"
-        },
-        {
-          "id": "b",
           "text": "cavalo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "gafanhoto"
+        },
+        {
+          "id": "c",
+          "text": "águia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a águia voa por tua ordem",
       "feedbackCorrect": "A ave da pergunta é a águia.",
       "feedbackWrong": {
-        "b": "O cavalo está em 39:19.",
-        "c": "O gafanhoto está em 39:20."
+        "a": "O cavalo está em 39:19.",
+        "b": "O gafanhoto está em 39:20."
       },
       "hint": "Veja o sujeito do verbo \"voa\".",
       "learningObjective": "Lembrar a ave da pergunta.",
@@ -716,11 +716,11 @@
         },
         {
           "id": "b",
-          "text": "alto das rochas"
+          "text": "sua morada"
         },
         {
           "id": "c",
-          "text": "sua morada"
+          "text": "alto das rochas"
         }
       ],
       "correctOptionId": "a",
@@ -728,10 +728,10 @@
       "evidenceSpan": "se estabelece em lugares seguros",
       "feedbackCorrect": "Lugares seguros sustentam a morada fora do alcance de Jó.",
       "feedbackWrong": {
-        "b": "As rochas são o lugar; a segurança fecha a frase.",
-        "c": "A morada é feita; a segurança a completa."
+        "b": "A morada é feita; a segurança a completa.",
+        "c": "As rochas são o lugar; a segurança fecha a frase."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no tipo de pouso em que ela se fixa.",
       "learningObjective": "Sustentar a leitura da águia.",
       "evidence": [
         "Jó 39:28"
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A criação humilha quem quer julgar os caminhos de Deus"
+          "text": "Deus evita falar da criação"
         },
         {
           "id": "b",
@@ -760,21 +760,21 @@
         },
         {
           "id": "c",
-          "text": "As criaturas existem para confirmar o tribunal de Jó"
+          "text": "A criação humilha quem quer julgar os caminhos de Deus"
         },
         {
           "id": "d",
-          "text": "Deus evita falar da criação"
+          "text": "As criaturas existem para confirmar o tribunal de Jó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Darás tu força ao cavalo?",
       "feedbackCorrect": "As perguntas desmontam a pretensão de Jó.",
       "feedbackWrong": {
+        "a": "O trecho inteiro fala da criação.",
         "b": "As perguntas esperam o não.",
-        "c": "A criação não confirma o tribunal de Jó.",
-        "d": "O trecho inteiro fala da criação."
+        "d": "A criação não confirma o tribunal de Jó."
       },
       "hint": "Una cavalo e águia.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cavalo; as aves de Jesus fecham."
       },
-      "hint": "Siga: cavalo → Salmo → aves.",
+      "hint": "Siga a dependência da criatura e o cuidado que outras vozes confirmam.",
       "learningObjective": "Ver o fio da criação.",
       "evidence": [
         "Jó 39:19",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "crinas"
-        },
-        {
-          "id": "b",
           "text": "espada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "trombeta"
+        },
+        {
+          "id": "c",
+          "text": "crinas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "revestirás o seu pescoço de crinas",
       "feedbackCorrect": "O termo concreto é crinas.",
       "feedbackWrong": {
-        "b": "\"Espada\" está em 39:22.",
-        "c": "\"Trombeta\" está em 39:25."
+        "a": "\"Espada\" está em 39:22.",
+        "b": "\"Trombeta\" está em 39:25."
       },
       "hint": "Veja o fim da segunda pergunta.",
       "learningObjective": "Lembrar o detalhe do pescoço.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Asas como águias"
+          "text": "Lista de reis"
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Asas como águias"
         },
         {
           "id": "c",
           "text": "Templo sem véu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a águia voa por tua ordem",
       "feedbackCorrect": "Nos dois textos, a águia aponta para força que vem de Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
+        "a": "Não há lista de reis.",
         "c": "Não se fala de templo."
       },
       "hint": "Compare a imagem da águia.",

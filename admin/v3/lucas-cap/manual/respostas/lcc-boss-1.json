@@ -2,13 +2,27 @@
   "study": {
     "passageRef": "Lucas 4:16–21",
     "passages": [
-      { "ref": "Lucas 4:16–21" },
-      { "ref": "Lucas 1:26–31" },
-      { "ref": "Lucas 1:32–35" },
-      { "ref": "Lucas 2:41–46" },
-      { "ref": "Lucas 2:47–50" },
-      { "ref": "Lucas 3:7–12" },
-      { "ref": "Lucas 3:13–14" }
+      {
+        "ref": "Lucas 4:16–21"
+      },
+      {
+        "ref": "Lucas 1:26–31"
+      },
+      {
+        "ref": "Lucas 1:32–35"
+      },
+      {
+        "ref": "Lucas 2:41–46"
+      },
+      {
+        "ref": "Lucas 2:47–50"
+      },
+      {
+        "ref": "Lucas 3:7–12"
+      },
+      {
+        "ref": "Lucas 3:13–14"
+      }
     ],
     "context": "Esta travessia revisa o anúncio a Maria, o menino no templo, a pregação de João e a leitura em Nazaré. Gabriel fala com Maria. Aos doze anos, Jesus fica em Jerusalém. João pede frutos. Depois, Jesus lê na sinagoga.",
     "keyword": "cumpriu",
@@ -146,9 +160,11 @@
       "feedbackWrong": {
         "false": "Lucas 1:31 afirma a concepção do filho e também o nome de Jesus."
       },
-      "hint": "Leia o que se diz do filho e do nome.",
+      "hint": "Ela concebe, dá à luz, e o nome é dado por ela.",
       "learningObjective": "Observar o anúncio do filho e do nome de Jesus.",
-      "evidence": ["Lucas 1:31"]
+      "evidence": [
+        "Lucas 1:31"
+      ]
     },
     {
       "difficulty": "semente",
@@ -156,9 +172,18 @@
       "question": "Em Lucas 1:26, toque quem foi enviado da parte de Deus.",
       "verseRef": "Lucas 1:26",
       "options": [
-        { "id": "a", "text": "sexto mês" },
-        { "id": "b", "text": "anjo Gabriel" },
-        { "id": "c", "text": "Nazaré" }
+        {
+          "id": "a",
+          "text": "sexto mês"
+        },
+        {
+          "id": "b",
+          "text": "anjo Gabriel"
+        },
+        {
+          "id": "c",
+          "text": "Nazaré"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o anjo Gabriel foi enviado da parte de Deus",
@@ -169,7 +194,9 @@
       },
       "hint": "Procure o nome de quem parte da presença de Deus.",
       "learningObjective": "Identificar o mensageiro enviado a Nazaré.",
-      "evidence": ["Lucas 1:26"]
+      "evidence": [
+        "Lucas 1:26"
+      ]
     },
     {
       "difficulty": "semente",
@@ -177,10 +204,22 @@
       "question": "Segundo Lucas 2:46, onde acharam o menino Jesus?",
       "verseRef": "Lucas 2:46",
       "options": [
-        { "id": "a", "text": "No templo, sentado no meio dos doutores" },
-        { "id": "b", "text": "Na estrada, entre os parentes e conhecidos" },
-        { "id": "c", "text": "Em Nazaré, na casa onde ele morava" },
-        { "id": "d", "text": "No palácio, diante das autoridades" }
+        {
+          "id": "a",
+          "text": "No templo, sentado no meio dos doutores"
+        },
+        {
+          "id": "b",
+          "text": "Na estrada, entre os parentes e conhecidos"
+        },
+        {
+          "id": "c",
+          "text": "Em Nazaré, na casa onde ele morava"
+        },
+        {
+          "id": "d",
+          "text": "No palácio, diante das autoridades"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "encontraram-no no templo, assentado no meio dos doutores",
@@ -192,7 +231,9 @@
       },
       "hint": "Veja o lugar citado depois dos três dias.",
       "learningObjective": "Observar onde Jesus foi encontrado depois da festa.",
-      "evidence": ["Lucas 2:46"]
+      "evidence": [
+        "Lucas 2:46"
+      ]
     },
     {
       "difficulty": "semente",
@@ -200,11 +241,24 @@
       "question": "Monte Lucas 1:32 na ordem do texto.",
       "verseRef": "Lucas 1:32",
       "options": [
-        { "id": "a", "text": "Este será grande" },
-        { "id": "b", "text": "será chamado Filho do Altíssimo" },
-        { "id": "c", "text": "o trono de Davi, seu pai" }
+        {
+          "id": "a",
+          "text": "Este será grande"
+        },
+        {
+          "id": "b",
+          "text": "será chamado Filho do Altíssimo"
+        },
+        {
+          "id": "c",
+          "text": "o trono de Davi, seu pai"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "será chamado Filho do Altíssimo",
       "feedbackCorrect": "O versículo vai da grandeza do filho ao título e, então, ao trono.",
       "feedbackWrong": {
@@ -212,7 +266,9 @@
       },
       "hint": "A frase começa dizendo o que este será.",
       "learningObjective": "Reconhecer a sequência do anúncio em Lucas 1:32.",
-      "evidence": ["Lucas 1:32"]
+      "evidence": [
+        "Lucas 1:32"
+      ]
     },
     {
       "difficulty": "semente",
@@ -220,35 +276,57 @@
       "question": "Em Lucas 3:11, o que deve fazer quem tiver duas túnicas?",
       "verseRef": "Lucas 3:11",
       "options": [
-        { "id": "a", "text": "divida" },
-        { "id": "b", "text": "compartilhe" },
-        { "id": "c", "text": "troque" }
+        {
+          "id": "a",
+          "text": "compartilhe"
+        },
+        {
+          "id": "b",
+          "text": "troque"
+        },
+        {
+          "id": "c",
+          "text": "venda"
+        }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "compartilhe com quem não tem",
       "feedbackCorrect": "João pede partilha: quem tem duas túnicas reparte com quem não tem.",
       "feedbackWrong": {
-        "a": "Dividir se aproxima da ideia, mas o verbo do versículo é outro.",
-        "c": "Trocar não é o pedido; João fala em repartir com quem não tem."
+        "b": "Trocar não é o pedido; João fala em repartir com quem não tem.",
+        "c": "Vender não é o que João manda; é compartilhar."
       },
       "hint": "Leia o verbo dirigido a quem tem duas túnicas.",
       "learningObjective": "Lembrar a ação concreta pedida a quem tem duas túnicas.",
-      "evidence": ["Lucas 3:11"]
+      "evidence": [
+        "Lucas 3:11"
+      ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
       "question": "O que Lucas 4:21 comunica que se liga a este contexto?",
       "verseRef": "Lucas 4:21",
-      "passageA": { "ref": "Lucas 4:21" },
+      "passageA": {
+        "ref": "Lucas 4:21"
+      },
       "passageB": {
         "ref": "Contexto",
         "text": "Na sinagoga de Nazaré, Jesus lê o profeta e fala aos ouvintes daquele dia."
       },
       "options": [
-        { "id": "a", "text": "A festa segue sem leitura" },
-        { "id": "b", "text": "O livro permanece fechado" },
-        { "id": "c", "text": "A Escritura se cumpre hoje" }
+        {
+          "id": "a",
+          "text": "A festa segue sem leitura"
+        },
+        {
+          "id": "b",
+          "text": "O livro permanece fechado"
+        },
+        {
+          "id": "c",
+          "text": "A Escritura se cumpre hoje"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "esta Escritura se cumpriu diante de vocês",
@@ -259,7 +337,9 @@
       },
       "hint": "Veja o que Jesus diz logo depois da leitura.",
       "learningObjective": "Ligar Lucas 4:21 ao cumprimento anunciado na sinagoga.",
-      "evidence": ["Lucas 4:21"]
+      "evidence": [
+        "Lucas 4:21"
+      ]
     },
     {
       "difficulty": "semente",
@@ -267,9 +347,18 @@
       "question": "Em Lucas 2:49, toque de quem é a casa onde Jesus diz que precisa estar.",
       "verseRef": "Lucas 2:49",
       "options": [
-        { "id": "a", "text": "vocês" },
-        { "id": "b", "text": "buscavam" },
-        { "id": "c", "text": "meu Pai" }
+        {
+          "id": "a",
+          "text": "vocês"
+        },
+        {
+          "id": "b",
+          "text": "buscavam"
+        },
+        {
+          "id": "c",
+          "text": "meu Pai"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "estar na casa de meu Pai",
@@ -280,7 +369,9 @@
       },
       "hint": "Leia de quem é a casa no fim da resposta.",
       "learningObjective": "Observar a quem Jesus liga a casa onde precisa estar.",
-      "evidence": ["Lucas 2:49"]
+      "evidence": [
+        "Lucas 2:49"
+      ]
     },
     {
       "difficulty": "semente",
@@ -288,11 +379,24 @@
       "question": "Monte Lucas 4:16 na ordem do texto.",
       "verseRef": "Lucas 4:16",
       "options": [
-        { "id": "a", "text": "ao chegar a Nazaré" },
-        { "id": "b", "text": "entrou na sinagoga" },
-        { "id": "c", "text": "levantou-se para ler" }
+        {
+          "id": "a",
+          "text": "ao chegar a Nazaré"
+        },
+        {
+          "id": "b",
+          "text": "entrou na sinagoga"
+        },
+        {
+          "id": "c",
+          "text": "levantou-se para ler"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "entrou na sinagoga e levantou-se para ler",
       "feedbackCorrect": "Jesus chega a Nazaré, entra na sinagoga e se levanta para ler.",
       "feedbackWrong": {
@@ -300,7 +404,9 @@
       },
       "hint": "O versículo começa com a chegada.",
       "learningObjective": "Reconhecer a sequência da chegada de Jesus à sinagoga.",
-      "evidence": ["Lucas 4:16"]
+      "evidence": [
+        "Lucas 4:16"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -315,7 +421,9 @@
       },
       "hint": "Observe a palavra que une o Espírito à unção.",
       "learningObjective": "Compreender a ligação entre o Espírito e a unção no texto.",
-      "evidence": ["Lucas 4:18"]
+      "evidence": [
+        "Lucas 4:18"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -323,9 +431,18 @@
       "question": "Em Lucas 2:50, toque a palavra que marca o contraste com a resposta de Jesus.",
       "verseRef": "Lucas 2:50",
       "options": [
-        { "id": "a", "text": "porém" },
-        { "id": "b", "text": "compreenderam" },
-        { "id": "c", "text": "palavras" }
+        {
+          "id": "a",
+          "text": "porém"
+        },
+        {
+          "id": "b",
+          "text": "compreenderam"
+        },
+        {
+          "id": "c",
+          "text": "palavras"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "porém, não compreenderam",
@@ -336,7 +453,9 @@
       },
       "hint": "Procure a palavra curta que muda a direção do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste na reação dos pais.",
-      "evidence": ["Lucas 2:50"]
+      "evidence": [
+        "Lucas 2:50"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -344,10 +463,22 @@
       "question": "Como a resposta de Lucas 3:11 se liga à pergunta da multidão?",
       "verseRef": "Lucas 3:10–11",
       "options": [
-        { "id": "a", "text": "João traduz o arrependimento em partilha concreta" },
-        { "id": "b", "text": "João manda esperar o machado sem agir agora" },
-        { "id": "c", "text": "João troca a pergunta por um ritual secreto" },
-        { "id": "d", "text": "João pede que cada um guarde o que possui" }
+        {
+          "id": "a",
+          "text": "João traduz o arrependimento em partilha concreta"
+        },
+        {
+          "id": "b",
+          "text": "João manda esperar o machado sem agir agora"
+        },
+        {
+          "id": "c",
+          "text": "João troca a pergunta por um ritual secreto"
+        },
+        {
+          "id": "d",
+          "text": "João pede que cada um guarde o que possui"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "compartilhe com quem não tem",
@@ -359,7 +490,9 @@
       },
       "hint": "Veja o que João manda fazer com a túnica e o alimento.",
       "learningObjective": "Relacionar a pergunta da multidão com a partilha pedida por João.",
-      "evidence": ["Lucas 3:10–11"]
+      "evidence": [
+        "Lucas 3:10–11"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -367,11 +500,24 @@
       "question": "Como a cena de Nazaré avança em Lucas 4?",
       "verseRef": "Lucas 4:20–21",
       "options": [
-        { "id": "a", "text": "Jesus abre o livro na sinagoga" },
-        { "id": "b", "text": "A leitura anuncia liberdade aos pobres" },
-        { "id": "c", "text": "Ele declara o cumprimento naquele dia" }
+        {
+          "id": "a",
+          "text": "Jesus abre o livro na sinagoga"
+        },
+        {
+          "id": "b",
+          "text": "A leitura anuncia liberdade aos pobres"
+        },
+        {
+          "id": "c",
+          "text": "Ele declara o cumprimento naquele dia"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "esta Escritura se cumpriu",
       "feedbackCorrect": "Jesus lê na sinagoga, a leitura anuncia liberdade, e ele declara o cumprimento.",
       "feedbackWrong": {
@@ -379,7 +525,11 @@
       },
       "hint": "Siga da abertura do livro até a palavra final de Jesus.",
       "learningObjective": "Compreender os movimentos da leitura em Nazaré.",
-      "evidence": ["Lucas 4:17", "Lucas 4:18", "Lucas 4:21"]
+      "evidence": [
+        "Lucas 4:17",
+        "Lucas 4:18",
+        "Lucas 4:21"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -387,9 +537,18 @@
       "question": "Em Lucas 1:35, que palavra liga a vinda do Espírito ao nome do menino?",
       "verseRef": "Lucas 1:35",
       "options": [
-        { "id": "a", "text": "contudo" },
-        { "id": "b", "text": "todavia" },
-        { "id": "c", "text": "portanto" }
+        {
+          "id": "a",
+          "text": "contudo"
+        },
+        {
+          "id": "b",
+          "text": "todavia"
+        },
+        {
+          "id": "c",
+          "text": "portanto"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "portanto, também o Santo que há de nascer",
@@ -400,19 +559,34 @@
       },
       "hint": "Veja a palavra entre a sombra do Altíssimo e o título do menino.",
       "learningObjective": "Reconhecer a palavra que liga o Espírito ao título do menino.",
-      "evidence": ["Lucas 1:35"]
+      "evidence": [
+        "Lucas 1:35"
+      ]
     },
     {
       "difficulty": "caminhada",
       "type": "connect",
       "question": "O que liga Lucas 4:18 a Isaías 61:1?",
       "verseRef": "Lucas 4:18",
-      "passageA": { "ref": "Lucas 4:18" },
-      "passageB": { "ref": "Isaías 61:1" },
+      "passageA": {
+        "ref": "Lucas 4:18"
+      },
+      "passageB": {
+        "ref": "Isaías 61:1"
+      },
       "options": [
-        { "id": "a", "text": "O Espírito sobre o ungido" },
-        { "id": "b", "text": "A Páscoa em Jerusalém" },
-        { "id": "c", "text": "O silêncio dos doutores" }
+        {
+          "id": "a",
+          "text": "O Espírito sobre o ungido"
+        },
+        {
+          "id": "b",
+          "text": "A Páscoa em Jerusalém"
+        },
+        {
+          "id": "c",
+          "text": "O silêncio dos doutores"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "O Espírito do Senhor está sobre mim, porque me ungiu",
@@ -423,7 +597,10 @@
       },
       "hint": "Compare quem recebe o Espírito nos dois textos.",
       "learningObjective": "Relacionar a leitura de Nazaré com Isaías 61:1.",
-      "evidence": ["Lucas 4:18", "Isaías 61:1"]
+      "evidence": [
+        "Lucas 4:18",
+        "Isaías 61:1"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -431,9 +608,18 @@
       "question": "Em Lucas 3:8, toque o que João manda produzir como sinal de mudança.",
       "verseRef": "Lucas 3:8",
       "options": [
-        { "id": "a", "text": "Abraão" },
-        { "id": "b", "text": "frutos dignos" },
-        { "id": "c", "text": "estas pedras" }
+        {
+          "id": "a",
+          "text": "Abraão"
+        },
+        {
+          "id": "b",
+          "text": "frutos dignos"
+        },
+        {
+          "id": "c",
+          "text": "estas pedras"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Produzam frutos dignos de arrependimento",
@@ -442,9 +628,11 @@
         "a": "Abraão é a origem que eles não devem usar como desculpa.",
         "c": "As pedras entram na advertência de João, não no que ele manda produzir."
       },
-      "hint": "Leia o que João manda produzir no início do versículo.",
+      "hint": "Abraão não serve de escudo; até as pedras podem virar filhos.",
       "learningObjective": "Identificar o sinal concreto que João exige da multidão.",
-      "evidence": ["Lucas 3:8"]
+      "evidence": [
+        "Lucas 3:8"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -452,11 +640,24 @@
       "question": "Como o anúncio a Maria avança em Lucas 1:30–31?",
       "verseRef": "Lucas 1:30–31",
       "options": [
-        { "id": "a", "text": "O anjo diz a Maria que não tema" },
-        { "id": "b", "text": "Ele anuncia a concepção do filho" },
-        { "id": "c", "text": "O menino recebe o nome Jesus" }
+        {
+          "id": "a",
+          "text": "O anjo diz a Maria que não tema"
+        },
+        {
+          "id": "b",
+          "text": "Ele anuncia a concepção do filho"
+        },
+        {
+          "id": "c",
+          "text": "O menino recebe o nome Jesus"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "Maria, não temas",
       "feedbackCorrect": "O anjo acalma Maria, anuncia o filho e diz o nome que ele receberá.",
       "feedbackWrong": {
@@ -464,7 +665,9 @@
       },
       "hint": "Comece pela palavra que tira o medo.",
       "learningObjective": "Compreender os passos do anúncio em Lucas 1:30–31.",
-      "evidence": ["Lucas 1:30–31"]
+      "evidence": [
+        "Lucas 1:30–31"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -477,9 +680,11 @@
       "feedbackWrong": {
         "false": "O texto não adia o fato: a Escritura se cumpriu diante de quem acabou de ouvir."
       },
-      "hint": "Veja quando Jesus situa a Escritura e diante de quem.",
+      "hint": "O hoje marca o cumprimento, e os ouvintes acabam de escutar.",
       "learningObjective": "Interpretar o cumprimento da Escritura como algo já realizado ali.",
-      "evidence": ["Lucas 4:21"]
+      "evidence": [
+        "Lucas 4:21"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -487,9 +692,18 @@
       "question": "Em Lucas 1:33, toque o que o texto afirma sobre o fim do reino anunciado.",
       "verseRef": "Lucas 1:33",
       "options": [
-        { "id": "a", "text": "casa de Jacó" },
-        { "id": "b", "text": "não conhecerá fim" },
-        { "id": "c", "text": "reinará" }
+        {
+          "id": "a",
+          "text": "casa de Jacó"
+        },
+        {
+          "id": "b",
+          "text": "não conhecerá fim"
+        },
+        {
+          "id": "c",
+          "text": "reinará"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o seu reino não conhecerá fim",
@@ -500,7 +714,9 @@
       },
       "hint": "Leia a frase final, depois da casa de Jacó.",
       "learningObjective": "Localizar no texto o alcance do reino anunciado a Maria.",
-      "evidence": ["Lucas 1:33"]
+      "evidence": [
+        "Lucas 1:33"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -508,10 +724,22 @@
       "question": "Que leitura Lucas 1:30 sustenta sobre o anúncio feito a Maria?",
       "verseRef": "Lucas 1:30",
       "options": [
-        { "id": "a", "text": "Maria já merecia o anúncio por suas próprias obras" },
-        { "id": "b", "text": "O anúncio nasce do favor de Deus, não de um mérito de Maria" },
-        { "id": "c", "text": "O anjo repreende Maria por ter buscado essa honra" },
-        { "id": "d", "text": "A mensagem depende do medo que Maria deveria manter" }
+        {
+          "id": "a",
+          "text": "Maria já merecia o anúncio por suas próprias obras"
+        },
+        {
+          "id": "b",
+          "text": "O anúncio nasce do favor de Deus, não de um mérito de Maria"
+        },
+        {
+          "id": "c",
+          "text": "O anjo repreende Maria por ter buscado essa honra"
+        },
+        {
+          "id": "d",
+          "text": "A mensagem depende do medo que Maria deveria manter"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "você achou graça diante de Deus",
@@ -523,7 +751,9 @@
       },
       "hint": "Observe o que Maria achou diante de Deus.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o favor de Deus.",
-      "evidence": ["Lucas 1:30"]
+      "evidence": [
+        "Lucas 1:30"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -531,11 +761,24 @@
       "question": "Qual sequência mostra a promessa lida em Nazaré chegando a Jesus?",
       "verseRef": "Lucas 4:21",
       "options": [
-        { "id": "a", "text": "Isaías anuncia boas-novas aos quebrantados" },
-        { "id": "b", "text": "Jesus lê o profeta na sinagoga" },
-        { "id": "c", "text": "Jesus diz que a Escritura se cumpre hoje" }
+        {
+          "id": "a",
+          "text": "Isaías anuncia boas-novas aos quebrantados"
+        },
+        {
+          "id": "b",
+          "text": "Jesus lê o profeta na sinagoga"
+        },
+        {
+          "id": "c",
+          "text": "Jesus diz que a Escritura se cumpre hoje"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "esta Escritura se cumpriu",
       "feedbackCorrect": "A palavra de Isaías é lida na sinagoga, e Jesus diz que ela se cumpre hoje.",
       "feedbackWrong": {
@@ -543,7 +786,11 @@
       },
       "hint": "Siga a Bíblia: o profeta, a leitura, a palavra de Jesus.",
       "learningObjective": "Ver o cumprimento em Nazaré como continuação da palavra de Isaías.",
-      "evidence": ["Isaías 61:1", "Lucas 4:17", "Lucas 4:21"]
+      "evidence": [
+        "Isaías 61:1",
+        "Lucas 4:17",
+        "Lucas 4:21"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -551,9 +798,18 @@
       "question": "Em Lucas 3:8, João pede frutos dignos de quê?",
       "verseRef": "Lucas 3:8",
       "options": [
-        { "id": "a", "text": "vaidade" },
-        { "id": "b", "text": "arrependimento" },
-        { "id": "c", "text": "vingança" }
+        {
+          "id": "a",
+          "text": "vaidade"
+        },
+        {
+          "id": "b",
+          "text": "arrependimento"
+        },
+        {
+          "id": "c",
+          "text": "vingança"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "frutos dignos de arrependimento",
@@ -564,19 +820,34 @@
       },
       "hint": "Leia a palavra que vem logo após dignos de.",
       "learningObjective": "Lembrar o termo que dá sentido aos frutos pedidos por João.",
-      "evidence": ["Lucas 3:8"]
+      "evidence": [
+        "Lucas 3:8"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
       "question": "O que liga Lucas 1:32–33 a 2 Samuel 7:16?",
       "verseRef": "Lucas 1:32–33",
-      "passageA": { "ref": "Lucas 1:32–33" },
-      "passageB": { "ref": "2 Samuel 7:16" },
+      "passageA": {
+        "ref": "Lucas 1:32–33"
+      },
+      "passageB": {
+        "ref": "2 Samuel 7:16"
+      },
       "options": [
-        { "id": "a", "text": "A promessa fica cancelada" },
-        { "id": "b", "text": "O trono de Davi permanece" },
-        { "id": "c", "text": "Maria recusa o anúncio" }
+        {
+          "id": "a",
+          "text": "A promessa fica cancelada"
+        },
+        {
+          "id": "b",
+          "text": "O trono de Davi permanece"
+        },
+        {
+          "id": "c",
+          "text": "Maria recusa o anúncio"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "lhe concederá o trono de Davi",
@@ -587,7 +858,10 @@
       },
       "hint": "Compare o que os dois textos dizem do trono.",
       "learningObjective": "Ligar o anúncio a Maria à promessa do trono de Davi.",
-      "evidence": ["Lucas 1:32–33", "2 Samuel 7:16"]
+      "evidence": [
+        "Lucas 1:32–33",
+        "2 Samuel 7:16"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -595,9 +869,18 @@
       "question": "Em Lucas 2:49, toque a palavra que mostra a permanência no templo como dever.",
       "verseRef": "Lucas 2:49",
       "options": [
-        { "id": "a", "text": "necessário" },
-        { "id": "b", "text": "buscavam" },
-        { "id": "c", "text": "sabem" }
+        {
+          "id": "a",
+          "text": "necessário"
+        },
+        {
+          "id": "b",
+          "text": "buscavam"
+        },
+        {
+          "id": "c",
+          "text": "sabem"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "me é necessário estar na casa de meu Pai",
@@ -608,7 +891,9 @@
       },
       "hint": "Procure o termo que qualifica o estar na casa.",
       "learningObjective": "Sustentar com o texto que a permanência no templo era necessária.",
-      "evidence": ["Lucas 2:49"]
+      "evidence": [
+        "Lucas 2:49"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -616,11 +901,24 @@
       "question": "Qual sequência mostra o arrependimento que João pede?",
       "verseRef": "Lucas 3:10–11",
       "options": [
-        { "id": "a", "text": "João pede fruto que mostre mudança" },
-        { "id": "b", "text": "A multidão pergunta o que fazer" },
-        { "id": "c", "text": "A resposta é repartir o que tem" }
+        {
+          "id": "a",
+          "text": "João pede fruto que mostre mudança"
+        },
+        {
+          "id": "b",
+          "text": "A multidão pergunta o que fazer"
+        },
+        {
+          "id": "c",
+          "text": "A resposta é repartir o que tem"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "compartilhe com quem não tem",
       "feedbackCorrect": "João pede fruto, o povo pergunta o caminho, e a resposta chega na partilha.",
       "feedbackWrong": {
@@ -628,7 +926,11 @@
       },
       "hint": "Comece pelo pedido de João e termine na ação concreta.",
       "learningObjective": "Interpretar o arrependimento como mudança que aparece no dia a dia.",
-      "evidence": ["Lucas 3:8", "Lucas 3:10", "Lucas 3:11"]
+      "evidence": [
+        "Lucas 3:8",
+        "Lucas 3:10",
+        "Lucas 3:11"
+      ]
     }
   ]
 }

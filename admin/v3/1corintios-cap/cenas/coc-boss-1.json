@@ -213,7 +213,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Eu"
+          "text": "Deus"
         },
         {
           "id": "b",
@@ -221,16 +221,16 @@
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "Eu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas foi Deus quem deu o crescimento",
       "feedbackCorrect": "Paulo planta, Apolo rega, Deus dá o crescimento.",
       "feedbackWrong": {
-        "a": "Eu plantei; o crescimento é de Deus.",
-        "b": "Apolo regou; não deu o crescimento."
+        "b": "Apolo regou; não deu o crescimento.",
+        "c": "Eu plantei; o crescimento é de Deus."
       },
       "hint": "Veja o sujeito depois de mas foi.",
       "learningObjective": "Identificar quem dá o crescimento.",
@@ -343,11 +343,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo"
+          "text": "Apolo"
         },
         {
           "id": "b",
-          "text": "Apolo"
+          "text": "Paulo"
         },
         {
           "id": "c",
@@ -359,8 +359,8 @@
       "evidenceSpan": "que é Jesus Cristo",
       "feedbackCorrect": "O fundamento é Jesus Cristo.",
       "feedbackWrong": {
-        "a": "Paulo lançou o fundamento; o fundamento é Cristo.",
-        "b": "Apolo é servo, não o fundamento."
+        "a": "Apolo é servo, não o fundamento.",
+        "b": "Paulo lançou o fundamento; o fundamento é Cristo."
       },
       "hint": "Veja o título depois de Jesus.",
       "learningObjective": "Lembrar o nome do fundamento.",
@@ -391,23 +391,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Gloriar-se no Senhor"
+          "text": "Gloriar-se em Apolo"
         },
         {
           "id": "b",
-          "text": "Gloriar-se em Apolo"
+          "text": "Gloriar-se no Senhor"
         },
         {
           "id": "c",
           "text": "Gloriar-se na retórica"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "glorie-se no Senhor",
       "feedbackCorrect": "A citação fecha a etapa: a glória fica no Senhor.",
       "feedbackWrong": {
-        "b": "Apolo é servo, não o alvo da glória.",
+        "a": "Apolo é servo, não o alvo da glória.",
         "c": "Retórica é o que a pregação evita."
       },
       "hint": "Veja em quem a citação manda gloriar-se.",
@@ -431,7 +431,7 @@
       "options": [
         {
           "id": "a",
-          "text": "crucificado"
+          "text": "nada"
         },
         {
           "id": "b",
@@ -439,16 +439,16 @@
         },
         {
           "id": "c",
-          "text": "nada"
+          "text": "crucificado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus Cristo, e este crucificado",
       "feedbackCorrect": "A decisão é saber de Jesus Cristo, e este crucificado.",
       "feedbackWrong": {
-        "b": "Vocês é o público; o complemento de Cristo é crucificado.",
-        "c": "Nada é o que ele evita saber além de Cristo."
+        "a": "Nada é o que ele evita saber além de Cristo.",
+        "b": "Vocês é o público; o complemento de Cristo é crucificado."
       },
       "hint": "Veja a palavra depois de este.",
       "learningObjective": "Identificar o Cristo crucificado na decisão de Paulo.",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece pelos judeus; a sabedoria fecha o versículo."
       },
-      "hint": "Quem solicita aparece primeiro.",
+      "hint": "Judeus pedem sinais enquanto gregos procuram sabedoria.",
       "learningObjective": "Relembrar o pedido de judeus e gregos.",
       "evidence": [
         "1 Coríntios 1:22"
@@ -550,24 +550,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "sinais"
         },
         {
           "id": "b",
-          "text": "sabedoria"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "sinais"
+          "text": "sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas nós pregamos a Cristo crucificado",
       "feedbackCorrect": "Mas introduz a resposta da pregação.",
       "feedbackWrong": {
-        "b": "Sabedoria é o que os gregos procuram.",
-        "c": "Sinais é o pedido dos judeus."
+        "a": "Sinais é o pedido dos judeus.",
+        "c": "Sabedoria é o que os gregos procuram."
       },
       "hint": "Procure a conjunção que abre a resposta.",
       "learningObjective": "Tocar o marcador de contraste da pregação.",
@@ -590,29 +590,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O plantador é a fonte do crescimento"
+          "text": "Servos trabalham, mas só Deus faz crescer"
         },
         {
           "id": "b",
-          "text": "Servos trabalham, mas só Deus concede o crescimento"
+          "text": "O plantador é a fonte do crescimento"
         },
         {
           "id": "c",
-          "text": "Servos e Deus têm o mesmo papel"
+          "text": "O regador substitui Deus"
         },
         {
           "id": "d",
-          "text": "O regador substitui Deus"
+          "text": "Servos e Deus têm o mesmo papel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem quem planta nem quem rega é algo, mas sim Deus",
       "feedbackCorrect": "O contraste reserva o crescimento a Deus.",
       "feedbackWrong": {
-        "a": "Quem planta não é algo diante do crescimento.",
-        "c": "O texto distingue servos e Deus.",
-        "d": "Quem rega também não concede o crescimento."
+        "b": "Quem planta não é algo diante do crescimento.",
+        "c": "Quem rega também não concede o crescimento.",
+        "d": "O texto distingue servos e Deus."
       },
       "hint": "Leia o mas e o assim.",
       "learningObjective": "Relacionar o trabalho dos servos ao crescimento de Deus.",
@@ -684,22 +684,22 @@
         },
         {
           "id": "b",
-          "text": "Embora"
+          "text": "Para"
         },
         {
           "id": "c",
-          "text": "Para"
+          "text": "Embora"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que a sua fé não se sustentasse na sabedoria humana",
       "feedbackCorrect": "Para que introduz o propósito da pregação.",
       "feedbackWrong": {
         "a": "Quando não abre o versículo.",
-        "b": "Embora não está no texto."
+        "c": "Embora não está no texto."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "O contraste é o poder de Deus.",
       "learningObjective": "Lembrar a marca do propósito da fé.",
       "evidence": [
         "1 Coríntios 2:5"
@@ -728,24 +728,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Poder de Deus no evangelho"
+          "text": "Fidelidade do despenseiro"
         },
         {
           "id": "b",
-          "text": "Partidos em torno de Apolo"
+          "text": "Poder de Deus no evangelho"
         },
         {
           "id": "c",
-          "text": "Fidelidade do despenseiro"
+          "text": "Partidos em torno de Apolo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas no poder de Deus",
       "feedbackCorrect": "Nos dois textos, a confiança está no poder de Deus.",
       "feedbackWrong": {
-        "b": "Partidos são o problema local, não a ponte.",
-        "c": "Fidelidade é tema de 1 Coríntios 4, não de Romanos 1:16."
+        "a": "Fidelidade é tema de 1 Coríntios 4, não de Romanos 1:16.",
+        "c": "Partidos são o problema local, não a ponte."
       },
       "hint": "Compare a palavra poder.",
       "learningObjective": "Ligar a fé no poder ao evangelho como poder.",
@@ -772,11 +772,11 @@
         },
         {
           "id": "b",
-          "text": "culpado"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "Porque"
+          "text": "culpado"
         }
       ],
       "correctOptionId": "a",
@@ -784,8 +784,8 @@
       "evidenceSpan": "no entanto, isso não me torna justificado",
       "feedbackCorrect": "No entanto vira o argumento para o juízo do Senhor.",
       "feedbackWrong": {
-        "b": "Culpado descreve o sentimento, não o contraste.",
-        "c": "Porque abre a frase; o contraste está em no entanto."
+        "b": "Porque abre a frase; o contraste está em no entanto.",
+        "c": "Culpado descreve o sentimento, não o contraste."
       },
       "hint": "Procure a expressão no meio do versículo.",
       "learningObjective": "Tocar o marcador de contraste do juízo.",
@@ -891,20 +891,20 @@
         },
         {
           "id": "b",
-          "text": "Jesus Cristo"
+          "text": "outro fundamento"
         },
         {
           "id": "c",
-          "text": "outro fundamento"
+          "text": "Jesus Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que é Jesus Cristo",
       "feedbackCorrect": "O fundamento estabelecido é Jesus Cristo.",
       "feedbackWrong": {
         "a": "Ninguém pode introduz a proibição.",
-        "c": "Outro fundamento é o que ninguém pode estabelecer."
+        "b": "Outro fundamento é o que ninguém pode estabelecer."
       },
       "hint": "Veja a identificação no fim do versículo.",
       "learningObjective": "Tocar o trecho que nomeia o fundamento.",
@@ -927,29 +927,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O despenseiro se justifica pela fama"
-        },
-        {
-          "id": "b",
           "text": "A glória fica no Senhor, não em nomes humanos"
         },
         {
+          "id": "b",
+          "text": "A sabedoria humana é o fundamento da fé"
+        },
+        {
           "id": "c",
-          "text": "O crescimento depende do líder mais forte"
+          "text": "O despenseiro se justifica pela fama"
         },
         {
           "id": "d",
-          "text": "A sabedoria humana é o fundamento da fé"
+          "text": "O crescimento depende do líder mais forte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Aquele que se gloria, glorie-se no Senhor",
       "feedbackCorrect": "A etapa corta a jactância e aponta a glória ao Senhor.",
       "feedbackWrong": {
-        "a": "O critério do despenseiro é fidelidade.",
-        "c": "Só Deus dá o crescimento.",
-        "d": "A fé se sustenta no poder de Deus."
+        "b": "A fé se sustenta no poder de Deus.",
+        "c": "O critério do despenseiro é fidelidade.",
+        "d": "Só Deus dá o crescimento."
       },
       "hint": "Una cruz, crescimento e juízo ao fim de 1:31.",
       "learningObjective": "Escolher a interpretação unificadora da etapa.",
@@ -995,7 +995,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Para que ninguém se glorie."
       },
-      "hint": "Siga 1:29–31.",
+      "hint": "Note a glória humana ligada ao dom em Cristo.",
       "learningObjective": "Encadear o argumento até a glória no Senhor.",
       "evidence": [
         "1 Coríntios 1:29–31"
@@ -1017,23 +1017,23 @@
       "options": [
         {
           "id": "a",
-          "text": "famoso"
+          "text": "fiel"
         },
         {
           "id": "b",
-          "text": "fiel"
+          "text": "famoso"
         },
         {
           "id": "c",
           "text": "rico"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "seja encontrado fiel",
       "feedbackCorrect": "O termo do critério é fiel.",
       "feedbackWrong": {
-        "a": "Famoso não está no texto.",
+        "b": "Famoso não está no texto.",
         "c": "Rico não é o critério."
       },
       "hint": "Veja a última palavra do versículo.",
@@ -1105,24 +1105,24 @@
       "options": [
         {
           "id": "a",
-          "text": "poder"
-        },
-        {
-          "id": "b",
           "text": "persuasivas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "humana"
+        },
+        {
+          "id": "c",
+          "text": "poder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "demonstração do Espírito e de poder",
       "feedbackCorrect": "A demonstração é do Espírito e de poder, não de persuasão humana.",
       "feedbackWrong": {
-        "b": "Palavras persuasivas são o que a pregação não fundamentou.",
-        "c": "Sabedoria humana é rejeitada como fundamento."
+        "a": "Palavras persuasivas são o que a pregação não fundamentou.",
+        "b": "Sabedoria humana é rejeitada como fundamento."
       },
       "hint": "Veja o fim do versículo depois de mas.",
       "learningObjective": "Tocar o trecho que sustenta a demonstração do Espírito.",

@@ -192,7 +192,7 @@
       "feedbackWrong": {
         "false": "O verso diz que ele será levado ao sacerdote."
       },
-      "hint": "Veja a quem o leproso é levado.",
+      "hint": "Repare na lei do dia da purificação.",
       "learningObjective": "Julgar uma afirmação pelo texto (14:2).",
       "evidence": [
         "Levítico 14:2"
@@ -213,7 +213,7 @@
       "options": [
         {
           "id": "a",
-          "text": "réptil"
+          "text": "abominação"
         },
         {
           "id": "b",
@@ -221,18 +221,18 @@
         },
         {
           "id": "c",
-          "text": "abominação"
+          "text": "réptil"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Todo réptil que se arrasta sobre a terra",
       "feedbackCorrect": "O réptil é chamado de abominação.",
       "feedbackWrong": {
-        "b": "A terra é onde ele se arrasta.",
-        "c": "Abominação é o que ele é."
+        "a": "Abominação é o que ele é.",
+        "b": "A terra é onde ele se arrasta."
       },
-      "hint": "Veja o animal que se arrasta.",
+      "hint": "Veja o bicho que anda rente ao chão.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (11:41).",
       "evidence": [
         "Levítico 11:41"
@@ -391,24 +391,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Depois de parar o fluxo, ela fica limpa"
+          "text": "Ela fica limpa sem esperar nenhum dia"
         },
         {
           "id": "b",
-          "text": "Ela fica impura mesmo depois do fluxo parar"
+          "text": "Depois de parar o fluxo, ela fica limpa"
         },
         {
           "id": "c",
-          "text": "Ela fica limpa sem esperar nenhum dia"
+          "text": "Ela fica impura mesmo depois do fluxo parar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "após isso será considerada limpa",
       "feedbackCorrect": "A espera leva à pureza.",
       "feedbackWrong": {
-        "b": "O verso diz que ela será limpa.",
-        "c": "Ela conta sete dias."
+        "a": "Ela conta sete dias.",
+        "c": "O verso diz que ela será limpa."
       },
       "hint": "Veja o que ela conta depois do fluxo.",
       "learningObjective": "Ligar o versículo ao seu contexto (15:28).",
@@ -431,7 +431,7 @@
       "options": [
         {
           "id": "a",
-          "text": "dia"
+          "text": "prepúcio"
         },
         {
           "id": "b",
@@ -439,16 +439,16 @@
         },
         {
           "id": "c",
-          "text": "prepúcio"
+          "text": "dia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a carne do prepúcio do menino",
       "feedbackCorrect": "A circuncisão marcava a aliança.",
       "feedbackWrong": {
-        "a": "O dia é o oitavo.",
-        "b": "O menino é quem é circuncidado."
+        "b": "O menino é quem é circuncidado.",
+        "c": "O dia é o oitavo."
       },
       "hint": "Veja a parte do corpo citada.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (12:3).",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "O verso começa pelas aves."
       },
-      "hint": "Veja o que vem primeiro na lista.",
+      "hint": "Lembre: o cedro acompanha as aves porque há um homem a purificar.",
       "learningObjective": "Reconhecer a sequência do texto (14:4).",
       "evidence": [
         "Levítico 14:4"
@@ -550,23 +550,23 @@
       "options": [
         {
           "id": "a",
-          "text": "portanto"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "portanto"
         },
         {
           "id": "c",
           "text": "nenhum"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois eu sou santo",
       "feedbackCorrect": "O \"pois\" traz o motivo: Deus é santo.",
       "feedbackWrong": {
-        "a": "\"Portanto\" traz a ordem.",
+        "b": "\"Portanto\" traz a ordem.",
         "c": "\"Nenhum\" fala das criaturas."
       },
       "hint": "Procure o conector que explica por que o povo deve ser santo.",
@@ -594,7 +594,7 @@
         },
         {
           "id": "b",
-          "text": "A pobre espera o dobro do tempo"
+          "text": "A pobre não precisa de oferta"
         },
         {
           "id": "c",
@@ -602,7 +602,7 @@
         },
         {
           "id": "d",
-          "text": "A pobre não precisa de oferta"
+          "text": "A pobre espera o dobro do tempo"
         }
       ],
       "correctOptionId": "c",
@@ -611,8 +611,8 @@
       "feedbackCorrect": "A lei ajusta a oferta, não o resultado.",
       "feedbackWrong": {
         "a": "As duas são purificadas.",
-        "b": "O tempo não muda.",
-        "d": "Ela traz duas aves."
+        "b": "Ela traz duas aves.",
+        "d": "O tempo não muda."
       },
       "hint": "Compare o fim dos versos 7 e 8.",
       "learningObjective": "Escolher a leitura que o texto sustenta (12:7–8).",
@@ -680,24 +680,24 @@
       "options": [
         {
           "id": "a",
-          "text": "árvores"
-        },
-        {
-          "id": "b",
           "text": "cavernas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "águas"
+        },
+        {
+          "id": "c",
+          "text": "árvores"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toda alma vivente que se move nas águas",
       "feedbackCorrect": "A lei alcança terra, céu e águas.",
       "feedbackWrong": {
-        "a": "Árvores não são citadas.",
-        "b": "O verso não fala de cavernas."
+        "a": "O verso não fala de cavernas.",
+        "c": "Árvores não são citadas."
       },
       "hint": "Pense onde vivem os peixes.",
       "learningObjective": "Lembrar a palavra exata do versículo (11:46).",
@@ -728,7 +728,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus toca e purifica"
+          "text": "Jesus só observa a pele"
         },
         {
           "id": "b",
@@ -736,16 +736,16 @@
         },
         {
           "id": "c",
-          "text": "Jesus só observa a pele"
+          "text": "Jesus toca e purifica"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o sacerdote o declarará limpo",
       "feedbackCorrect": "O sacerdote declarava limpo; Jesus purifica com um toque.",
       "feedbackWrong": {
-        "b": "Jesus toca o leproso.",
-        "c": "Jesus purifica."
+        "a": "Jesus purifica.",
+        "b": "Jesus toca o leproso."
       },
       "hint": "Veja o que Jesus faz com a mão.",
       "learningObjective": "Ligar o versículo ao seu contexto (13:6).",
@@ -773,20 +773,20 @@
         },
         {
           "id": "b",
-          "text": "dia"
+          "text": "porta"
         },
         {
           "id": "c",
-          "text": "porta"
+          "text": "dia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "à porta da tenda da congregação",
       "feedbackCorrect": "A volta ao culto passa pela porta da tenda.",
       "feedbackWrong": {
         "a": "O sacerdote recebe as aves.",
-        "b": "O dia é o oitavo."
+        "c": "O dia é o oitavo."
       },
       "hint": "Veja a entrada da tenda.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (15:29).",
@@ -928,29 +928,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Na dúvida, é melhor expulsar logo"
+          "text": "Na dúvida, esperar é mais justo que condenar"
         },
         {
           "id": "b",
-          "text": "A dúvida mostra que o sacerdote errou"
+          "text": "Na dúvida, é melhor expulsar logo"
         },
         {
           "id": "c",
-          "text": "A dúvida dispensa novo exame"
+          "text": "A dúvida mostra que o sacerdote errou"
         },
         {
           "id": "d",
-          "text": "Na dúvida, esperar é mais justo que condenar"
+          "text": "A dúvida dispensa novo exame"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "isolará o portador da praga por sete dias",
       "feedbackCorrect": "O isolamento dá tempo à verdade.",
       "feedbackWrong": {
-        "a": "A lei manda isolar e esperar.",
-        "b": "É parte da lei.",
-        "c": "Há novo exame no sétimo dia."
+        "b": "A lei manda isolar e esperar.",
+        "c": "É parte da lei.",
+        "d": "Há novo exame no sétimo dia."
       },
       "hint": "Veja o que o sacerdote faz quando não é claro.",
       "learningObjective": "Escolher a leitura que o texto sustenta (13:4).",
@@ -996,7 +996,7 @@
       "feedbackWrong": {
         "default": "O chamado é resposta ao que Deus fez."
       },
-      "hint": "Veja o que vem antes do \"portanto\" do verso 45.",
+      "hint": "Observe: a santidade se pede porque ele é o Deus deles.",
       "learningObjective": "Reconhecer a sequência do texto (11:44–45).",
       "evidence": [
         "Levítico 11:44–45"
@@ -1022,20 +1022,20 @@
         },
         {
           "id": "b",
-          "text": "sete"
+          "text": "dez"
         },
         {
           "id": "c",
-          "text": "dez"
+          "text": "sete"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ficará fora da sua tenda por sete dias",
       "feedbackCorrect": "A volta é por etapas.",
       "feedbackWrong": {
         "a": "Três não é o número.",
-        "c": "Dez não aparece."
+        "b": "Dez não aparece."
       },
       "hint": "Veja quanto tempo dura a espera.",
       "learningObjective": "Lembrar a palavra exata do versículo (14:8).",
@@ -1066,11 +1066,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Maria traz um cordeiro"
+          "text": "Maria não cumpre a lei"
         },
         {
           "id": "b",
-          "text": "Maria não cumpre a lei"
+          "text": "Maria traz um cordeiro"
         },
         {
           "id": "c",
@@ -1082,8 +1082,8 @@
       "evidenceSpan": "duas rolas ou dois pombinhos",
       "feedbackCorrect": "Maria oferece duas rolas, como a lei previa para os pobres.",
       "feedbackWrong": {
-        "a": "Lucas cita aves.",
-        "b": "Lucas diz que cumpriram a lei."
+        "a": "Lucas diz que cumpriram a lei.",
+        "b": "Lucas cita aves."
       },
       "hint": "Veja o que Maria ofereceu.",
       "learningObjective": "Ligar o versículo ao seu contexto (12:8).",
@@ -1107,7 +1107,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sacerdote"
+          "text": "holocausto"
         },
         {
           "id": "b",
@@ -1115,7 +1115,7 @@
         },
         {
           "id": "c",
-          "text": "holocausto"
+          "text": "sacerdote"
         }
       ],
       "correctOptionId": "b",
@@ -1123,8 +1123,8 @@
       "evidenceSpan": "perante o SENHOR",
       "feedbackCorrect": "A restauração acontece diante de Deus.",
       "feedbackWrong": {
-        "a": "O sacerdote é quem faz.",
-        "c": "O holocausto é uma oferta."
+        "a": "O holocausto é uma oferta.",
+        "c": "O sacerdote é quem faz."
       },
       "hint": "Veja o nome divino no verso.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (15:30).",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia Lucas 1:26: Gabriel foi enviado da parte de Deus para Nazaré."
       },
-      "hint": "Veja para onde o anjo foi enviado.",
+      "hint": "O envio ocorre no sexto mês, rumo a uma cidade da Galileia.",
       "learningObjective": "Observar que Gabriel foi enviado da parte de Deus para Nazaré.",
       "evidence": [
         "Lucas 1:26"
@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "uma virgem"
+          "text": "José"
         },
         {
           "id": "b",
-          "text": "José"
+          "text": "uma virgem"
         },
         {
           "id": "c",
           "text": "Davi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A uma virgem desposada com um homem chamado José",
       "feedbackCorrect": "A pessoa desposada com José é a virgem de quem o versículo fala.",
       "feedbackWrong": {
-        "b": "José é o homem com quem ela estava desposada, não quem recebe a visita.",
+        "a": "José é o homem com quem ela estava desposada, não quem recebe a visita.",
         "c": "Davi indica a linhagem de José, não a pessoa desposada com ele."
       },
       "hint": "Procure a pessoa ligada a José no versículo.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela já é mãe de um menino chamado Jesus"
+          "text": "O anjo é quem dará à luz o menino"
         },
         {
           "id": "b",
-          "text": "O anjo é quem dará à luz o menino"
+          "text": "Ela já é mãe de um menino chamado Jesus"
         },
         {
           "id": "c",
@@ -265,8 +265,8 @@
       "evidenceSpan": "você conceberá e dará à luz um filho, a quem dará o nome de Jesus",
       "feedbackCorrect": "O anjo anuncia a concepção e diz que o filho receberá o nome de Jesus.",
       "feedbackWrong": {
-        "a": "O anúncio é sobre o que vai acontecer, não sobre um filho que ela já tem.",
-        "b": "Quem dará à luz é Maria; o anjo anuncia, não gera o menino.",
+        "a": "Quem dará à luz é Maria; o anjo anuncia, não gera o menino.",
+        "b": "O anúncio é sobre o que vai acontecer, não sobre um filho que ela já tem.",
         "c": "O texto diz que ela dará o nome de Jesus, não que José o fará à parte."
       },
       "hint": "Leia o que ela fará e que nome dará ao filho.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por como ela se apresenta; a saída do anjo fecha o versículo."
       },
-      "hint": "A fala de Maria vem antes da saída do anjo.",
+      "hint": "A serva se oferece para a palavra se cumprir nela.",
       "learningObjective": "Reconhecer a sequência da resposta de Maria em Lucas 1:38.",
       "evidence": [
         "Lucas 1:38"
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "perturbada"
+          "text": "serena"
         },
         {
           "id": "c",
-          "text": "serena"
+          "text": "perturbada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ela ficou muito perturbada",
       "feedbackCorrect": "Ao ouvir a saudação, Maria ficou muito perturbada e pôs-se a refletir.",
       "feedbackWrong": {
         "a": "O texto não diz que ela ficou alegre; diz que ficou muito perturbada.",
-        "c": "Ela não ficou serena: a saudação a deixou muito perturbada."
+        "b": "Ela não ficou serena: a saudação a deixou muito perturbada."
       },
       "hint": "Veja o estado dela logo depois de ouvir a saudação.",
       "learningObjective": "Lembrar como Maria ficou ao ouvir a saudação do anjo.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Visita por engano"
+          "text": "Medo sem motivo"
         },
         {
           "id": "b",
-          "text": "Graça diante de Deus"
+          "text": "Visita por engano"
         },
         {
           "id": "c",
-          "text": "Medo sem motivo"
+          "text": "Graça diante de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "você achou graça diante de Deus",
       "feedbackCorrect": "O anjo explica a saudação: Maria achou graça diante de Deus.",
       "feedbackWrong": {
-        "a": "A visita vem da parte de Deus; a saudação não é um engano.",
-        "c": "Ele manda não temer e dá um motivo: a graça, não um medo solto."
+        "a": "Ele manda não temer e dá um motivo: a graça, não um medo solto.",
+        "b": "A visita vem da parte de Deus; a saudação não é um engano."
       },
       "hint": "Veja o motivo que o anjo dá para ela não temer.",
       "learningObjective": "Ligar a saudação do anjo à graça que Maria achou diante de Deus.",
@@ -502,24 +502,24 @@
         },
         {
           "id": "b",
-          "text": "Para mostrar que para Deus nada fica impossível"
+          "text": "Para pedir que Maria espere chegar à velhice"
         },
         {
           "id": "c",
-          "text": "Para pedir que Maria espere chegar à velhice"
+          "text": "Para mostrar que para Deus nada fica impossível"
         },
         {
           "id": "d",
           "text": "Para negar que a promessa dependa de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para Deus não haverá impossíveis",
       "feedbackCorrect": "Isabel, tida como estéril, é o sinal de que para Deus não há impossíveis.",
       "feedbackWrong": {
         "a": "O texto a chama de estéril; a concepção não era o que se esperava.",
-        "c": "Isabel é um sinal para Maria, não um prazo para ela envelhecer.",
+        "b": "Isabel é um sinal para Maria, não um prazo para ela envelhecer.",
         "d": "O anjo afirma o contrário: a promessa cabe a Deus, não fora dele."
       },
       "hint": "Leia a frase que começa depois do caso de Isabel.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descerá"
+          "text": "afastará"
         },
         {
           "id": "b",
-          "text": "repousará"
+          "text": "descerá"
         },
         {
           "id": "c",
-          "text": "afastará"
+          "text": "repousará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Espírito Santo descerá sobre você",
       "feedbackCorrect": "O anjo responde ao como: o Espírito Santo descerá sobre Maria.",
       "feedbackWrong": {
-        "b": "O texto não diz que ele repousará; diz que descerá sobre Maria.",
-        "c": "O Espírito não se afasta: ele desce sobre Maria."
+        "a": "O Espírito não se afasta: ele desce sobre Maria.",
+        "c": "O texto não diz que ele repousará; diz que descerá sobre Maria."
       },
       "hint": "Veja o verbo ligado ao Espírito Santo no versículo.",
       "learningObjective": "Lembrar a ação do Espírito Santo na resposta do anjo.",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nada impossível para Deus"
+          "text": "Promessa limitada a Isabel"
         },
         {
           "id": "b",
@@ -646,16 +646,16 @@
         },
         {
           "id": "c",
-          "text": "Promessa limitada a Isabel"
+          "text": "Nada impossível para Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para Deus não haverá impossíveis",
       "feedbackCorrect": "Os dois textos afirmam que o que parece impossível não limita a Deus.",
       "feedbackWrong": {
-        "b": "Nenhum dos textos atribui a concepção à força humana.",
-        "c": "Isabel é o sinal em Lucas; a ponte é o poder de Deus, não um limite."
+        "a": "Isabel é o sinal em Lucas; a ponte é o poder de Deus, não um limite.",
+        "b": "Nenhum dos textos atribui a concepção à força humana."
       },
       "hint": "Compare o que cada texto diz sobre o poder de Deus.",
       "learningObjective": "Relacionar Lucas 1:37 à palavra de que nada é impossível para Deus.",
@@ -693,7 +693,7 @@
       "feedbackWrong": {
         "false": "A resposta do anjo não aponta um homem: aponta o Espírito e o Altíssimo."
       },
-      "hint": "Compare a pergunta de Maria com a resposta do anjo.",
+      "hint": "A sombra do Altíssimo e o Santo que nasce explicam o como.",
       "learningObjective": "Interpretar a resposta do anjo como obra do Espírito, não de relação humana.",
       "evidence": [
         "Lucas 1:34–35"
@@ -714,7 +714,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o anjo"
+          "text": "a serva"
         },
         {
           "id": "b",
@@ -722,16 +722,16 @@
         },
         {
           "id": "c",
-          "text": "a serva"
+          "text": "o anjo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Aqui está a serva do Senhor",
       "feedbackCorrect": "Maria se apresenta como a serva do Senhor e acolhe a palavra dele.",
       "feedbackWrong": {
-        "a": "O anjo é quem se retira; quem se apresenta é Maria.",
-        "b": "Tua palavra é o que ela pede que se cumpra, não o nome que dá a si."
+        "b": "Tua palavra é o que ela pede que se cumpra, não o nome que dá a si.",
+        "c": "O anjo é quem se retira; quem se apresenta é Maria."
       },
       "hint": "Veja o nome que ela usa para si diante do Senhor.",
       "learningObjective": "Localizar no texto como Maria se nomeia diante do Senhor.",
@@ -754,15 +754,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela recusa a palavra e manda o anjo ir"
-        },
-        {
-          "id": "b",
           "text": "Ela cede porque o anjo condena sua fé"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ela aceita um filho gerado por José"
+        },
+        {
+          "id": "c",
+          "text": "Ela recusa a palavra e manda o anjo ir"
         },
         {
           "id": "d",
@@ -774,9 +774,9 @@
       "evidenceSpan": "Aqui está a serva do Senhor",
       "feedbackCorrect": "Maria se diz serva do Senhor e pede que a palavra se cumpra nela.",
       "feedbackWrong": {
-        "a": "Ela não recusa: apresenta-se como serva e acolhe a palavra.",
-        "b": "O anjo diz para não temer e explica a graça; não condena a fé dela.",
-        "c": "Ela afirma que não tem relação com homem; o filho vem do Espírito."
+        "a": "O anjo diz para não temer e explica a graça; não condena a fé dela.",
+        "b": "Ela afirma que não tem relação com homem; o filho vem do Espírito.",
+        "c": "Ela não recusa: apresenta-se como serva e acolhe a palavra."
       },
       "hint": "Leia as palavras com que Maria responde ao anjo.",
       "learningObjective": "Escolher a leitura da resposta de Maria que o texto sustenta.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "A ordem vai da pergunta de Maria à explicação e, no fim, ao sim."
       },
-      "hint": "A pergunta de Maria vem antes do sim final.",
+      "hint": "A dúvida sobre o como pede o Espírito que desce.",
       "learningObjective": "Acompanhar a lógica que vai da pergunta de Maria ao seu sim.",
       "evidence": [
         "Lucas 1:34",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "impossíveis"
+          "text": "obstáculos"
         },
         {
           "id": "b",
@@ -854,16 +854,16 @@
         },
         {
           "id": "c",
-          "text": "obstáculos"
+          "text": "impossíveis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não haverá impossíveis em todas as suas promessas",
       "feedbackCorrect": "O anjo fecha o sinal de Isabel: para Deus não haverá impossíveis.",
       "feedbackWrong": {
-        "b": "Não é barreira que o anjo nega, e sim que haja impossíveis para Deus.",
-        "c": "O texto não fala em obstáculos: diz que não haverá impossíveis."
+        "a": "O texto não fala em obstáculos: diz que não haverá impossíveis.",
+        "b": "Não é barreira que o anjo nega, e sim que haja impossíveis para Deus."
       },
       "hint": "Leia o que o anjo exclui diante das promessas de Deus.",
       "learningObjective": "Lembrar o termo com que o anjo fala do poder de Deus.",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Gerado do Espírito Santo"
+          "text": "Sinal só para Isabel"
         },
         {
           "id": "b",
-          "text": "Sinal só para Isabel"
+          "text": "Gerado do Espírito Santo"
         },
         {
           "id": "c",
           "text": "Filho gerado por José"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Espírito Santo descerá sobre você",
       "feedbackCorrect": "Mateus confirma o anjo: o que é gerado em Maria é do Espírito Santo.",
       "feedbackWrong": {
-        "b": "Isabel é o sinal em Lucas 1:36; a ponte aqui é o Espírito Santo.",
+        "a": "Isabel é o sinal em Lucas 1:36; a ponte aqui é o Espírito Santo.",
         "c": "Os dois textos afastam a ideia de que o filho vem de José."
       },
       "hint": "Veja a origem que Mateus dá ao que há em Maria.",

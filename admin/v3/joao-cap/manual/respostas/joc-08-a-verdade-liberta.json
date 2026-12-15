@@ -2,7 +2,9 @@
   "study": {
     "passageRef": "João 8:31–36",
     "passages": [
-      { "ref": "João 8:31–36" }
+      {
+        "ref": "João 8:31–36"
+      }
     ],
     "context": "Jesus se dirige aos judeus que haviam crido nele. A frase seguinte é a resposta deles ao que acabaram de ouvir.",
     "keyword": "verdade",
@@ -60,10 +62,22 @@
       }
     ],
     "structure": [
-      { "label": "Chamado a permanecer na palavra", "evidenceRef": "João 8:31" },
-      { "label": "A verdade que liberta", "evidenceRef": "João 8:32" },
-      { "label": "A objeção da descendência", "evidenceRef": "João 8:33" },
-      { "label": "O Filho liberta de fato", "evidenceRef": "João 8:36" }
+      {
+        "label": "Chamado a permanecer na palavra",
+        "evidenceRef": "João 8:31"
+      },
+      {
+        "label": "A verdade que liberta",
+        "evidenceRef": "João 8:32"
+      },
+      {
+        "label": "A objeção da descendência",
+        "evidenceRef": "João 8:33"
+      },
+      {
+        "label": "O Filho liberta de fato",
+        "evidenceRef": "João 8:36"
+      }
     ],
     "relations": [
       {
@@ -86,9 +100,18 @@
       }
     ],
     "crossRefs": [
-      { "ref": "João 17:17", "bridge": "A palavra é a verdade" },
-      { "ref": "Romanos 6:18", "bridge": "Livres do pecado" },
-      { "ref": "Gálatas 5:1", "bridge": "Cristo liberta da escravidão" }
+      {
+        "ref": "João 17:17",
+        "bridge": "A palavra é a verdade"
+      },
+      {
+        "ref": "Romanos 6:18",
+        "bridge": "Livres do pecado"
+      },
+      {
+        "ref": "Gálatas 5:1",
+        "bridge": "Cristo liberta da escravidão"
+      }
     ],
     "misreadings": [
       {
@@ -121,7 +144,9 @@
       },
       "hint": "Leia a última oração do versículo.",
       "learningObjective": "Observar que a verdade é quem liberta em João 8:32.",
-      "evidence": ["João 8:32"]
+      "evidence": [
+        "João 8:32"
+      ]
     },
     {
       "difficulty": "semente",
@@ -129,9 +154,18 @@
       "question": "Em João 8:31, toque a quem Jesus dizia essas palavras.",
       "verseRef": "João 8:31",
       "options": [
-        { "id": "a", "text": "minha palavra" },
-        { "id": "b", "text": "judeus que haviam" },
-        { "id": "c", "text": "meus discípulos" }
+        {
+          "id": "a",
+          "text": "minha palavra"
+        },
+        {
+          "id": "b",
+          "text": "judeus que haviam"
+        },
+        {
+          "id": "c",
+          "text": "meus discípulos"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "aos judeus que haviam crido nele",
@@ -142,7 +176,9 @@
       },
       "hint": "Procure o grupo nomeado no início da frase.",
       "learningObjective": "Identificar a quem Jesus dirige essas palavras.",
-      "evidence": ["João 8:31"]
+      "evidence": [
+        "João 8:31"
+      ]
     },
     {
       "difficulty": "semente",
@@ -150,10 +186,22 @@
       "question": "Segundo João 8:33, o que esses judeus afirmam sobre si?",
       "verseRef": "João 8:33",
       "options": [
-        { "id": "a", "text": "Que o Filho já os libertou" },
-        { "id": "b", "text": "Que a verdade já fez a obra" },
-        { "id": "c", "text": "Que nunca foram escravos de ninguém" },
-        { "id": "d", "text": "Que já viviam na casa para sempre" }
+        {
+          "id": "a",
+          "text": "Que o Filho já os libertou"
+        },
+        {
+          "id": "b",
+          "text": "Que a verdade já fez a obra"
+        },
+        {
+          "id": "c",
+          "text": "Que nunca foram escravos de ninguém"
+        },
+        {
+          "id": "d",
+          "text": "Que já viviam na casa para sempre"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "jamais fomos escravos de alguém",
@@ -165,7 +213,9 @@
       },
       "hint": "Leia o que eles dizem logo depois de Abraão.",
       "learningObjective": "Observar o que esses judeus afirmam sobre nunca terem sido escravos.",
-      "evidence": ["João 8:33"]
+      "evidence": [
+        "João 8:33"
+      ]
     },
     {
       "difficulty": "semente",
@@ -173,11 +223,24 @@
       "question": "Monte João 8:35 na ordem do texto.",
       "verseRef": "João 8:35",
       "options": [
-        { "id": "a", "text": "O servo não permanece na casa" },
-        { "id": "b", "text": "ao contrário" },
-        { "id": "c", "text": "o Filho permanece para sempre" }
+        {
+          "id": "a",
+          "text": "O servo não permanece na casa"
+        },
+        {
+          "id": "b",
+          "text": "ao contrário"
+        },
+        {
+          "id": "c",
+          "text": "o Filho permanece para sempre"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "O servo não permanece na casa",
       "feedbackCorrect": "A ordem é a do versículo: o servo, o contraste e o Filho.",
       "feedbackWrong": {
@@ -185,7 +248,9 @@
       },
       "hint": "A frase abre falando do servo.",
       "learningObjective": "Reconhecer a ordem das três partes de João 8:35.",
-      "evidence": ["João 8:35"]
+      "evidence": [
+        "João 8:35"
+      ]
     },
     {
       "difficulty": "semente",
@@ -193,35 +258,57 @@
       "question": "Em João 8:34, o que é todo aquele que comete pecado?",
       "verseRef": "João 8:34",
       "options": [
-        { "id": "a", "text": "livre" },
-        { "id": "b", "text": "servo" },
-        { "id": "c", "text": "escravo" }
+        {
+          "id": "a",
+          "text": "livre"
+        },
+        {
+          "id": "b",
+          "text": "escravo"
+        },
+        {
+          "id": "c",
+          "text": "senhor"
+        }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "é escravo do pecado",
       "feedbackCorrect": "Quem comete pecado não está solto: é escravo do pecado.",
       "feedbackWrong": {
         "a": "Livre é o que serão se o Filho libertar. Aqui a palavra é outra.",
-        "b": "Servo está no versículo seguinte. Aqui, quem peca é escravo."
+        "c": "Quem peca não é senhor: é escravo."
       },
       "hint": "Veja o que ele é, logo após o verbo ser.",
       "learningObjective": "Lembrar a condição de quem comete pecado.",
-      "evidence": ["João 8:34"]
+      "evidence": [
+        "João 8:34"
+      ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
       "question": "O que João 8:36 comunica que se liga a este contexto?",
       "verseRef": "João 8:36",
-      "passageA": { "ref": "João 8:36" },
+      "passageA": {
+        "ref": "João 8:36"
+      },
       "passageB": {
         "ref": "Contexto",
         "text": "Eles se dizem livres por serem descendência de Abraão."
       },
       "options": [
-        { "id": "a", "text": "Abraão já garante tudo" },
-        { "id": "b", "text": "O Filho é quem liberta" },
-        { "id": "c", "text": "A casa prende o Filho" }
+        {
+          "id": "a",
+          "text": "Abraão já garante tudo"
+        },
+        {
+          "id": "b",
+          "text": "O Filho é quem liberta"
+        },
+        {
+          "id": "c",
+          "text": "A casa prende o Filho"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o Filho vos libertar",
@@ -232,7 +319,9 @@
       },
       "hint": "Veja quem pratica a ação de libertar no versículo.",
       "learningObjective": "Ligar João 8:36 à confiança deles na descendência de Abraão.",
-      "evidence": ["João 8:36"]
+      "evidence": [
+        "João 8:36"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -247,7 +336,9 @@
       },
       "hint": "Veja qual das duas ações a frase coloca primeiro.",
       "learningObjective": "Compreender que permanecer na palavra precede conhecer a verdade.",
-      "evidence": ["João 8:31–32"]
+      "evidence": [
+        "João 8:31–32"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -255,9 +346,18 @@
       "question": "Em João 8:35, toque a palavra que marca o contraste.",
       "verseRef": "João 8:35",
       "options": [
-        { "id": "a", "text": "servo" },
-        { "id": "b", "text": "contrário" },
-        { "id": "c", "text": "sempre" }
+        {
+          "id": "a",
+          "text": "servo"
+        },
+        {
+          "id": "b",
+          "text": "contrário"
+        },
+        {
+          "id": "c",
+          "text": "sempre"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "ao contrário",
@@ -268,7 +368,9 @@
       },
       "hint": "Ela fica no meio, entre as duas sentenças.",
       "learningObjective": "Reconhecer a palavra que marca o contraste em João 8:35.",
-      "evidence": ["João 8:35"]
+      "evidence": [
+        "João 8:35"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -276,10 +378,22 @@
       "question": "Como João 8:36 relaciona o Filho e o ser livre?",
       "verseRef": "João 8:36",
       "options": [
-        { "id": "a", "text": "Quem o Filho liberta fica livre de fato" },
-        { "id": "b", "text": "O servo recebe a liberdade no lugar dele" },
-        { "id": "c", "text": "A descendência torna o Filho desnecessário" },
-        { "id": "d", "text": "Ser livre acontece antes de ele agir" }
+        {
+          "id": "a",
+          "text": "Quem o Filho liberta fica livre de fato"
+        },
+        {
+          "id": "b",
+          "text": "O servo recebe a liberdade no lugar dele"
+        },
+        {
+          "id": "c",
+          "text": "A descendência torna o Filho desnecessário"
+        },
+        {
+          "id": "d",
+          "text": "Ser livre acontece antes de ele agir"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o Filho vos libertar, de fato sereis livres",
@@ -291,7 +405,9 @@
       },
       "hint": "Veja a condição e o que ela produz no fim da frase.",
       "learningObjective": "Relacionar a ação do Filho com a liberdade de fato.",
-      "evidence": ["João 8:36"]
+      "evidence": [
+        "João 8:36"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -299,11 +415,24 @@
       "question": "Como avança a fala de Jesus até a liberdade de fato?",
       "verseRef": "João 8:36",
       "options": [
-        { "id": "a", "text": "Chamado a permanecer na palavra" },
-        { "id": "b", "text": "A verdade que liberta" },
-        { "id": "c", "text": "O Filho liberta de fato" }
+        {
+          "id": "a",
+          "text": "Chamado a permanecer na palavra"
+        },
+        {
+          "id": "b",
+          "text": "A verdade que liberta"
+        },
+        {
+          "id": "c",
+          "text": "O Filho liberta de fato"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "de fato sereis livres",
       "feedbackCorrect": "A fala segue do chamado à verdade e, no fim, ao Filho que liberta.",
       "feedbackWrong": {
@@ -311,7 +440,11 @@
       },
       "hint": "Siga a fala de Jesus do começo ao desenlace.",
       "learningObjective": "Compreender os três movimentos da fala até a liberdade de fato.",
-      "evidence": ["João 8:31", "João 8:32", "João 8:36"]
+      "evidence": [
+        "João 8:31",
+        "João 8:32",
+        "João 8:36"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -319,9 +452,18 @@
       "question": "Em João 8:32, o que a verdade fará?",
       "verseRef": "João 8:32",
       "options": [
-        { "id": "a", "text": "esconderá" },
-        { "id": "b", "text": "libertará" },
-        { "id": "c", "text": "prenderá" }
+        {
+          "id": "a",
+          "text": "esconderá"
+        },
+        {
+          "id": "b",
+          "text": "libertará"
+        },
+        {
+          "id": "c",
+          "text": "prenderá"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a verdade vos libertará",
@@ -332,19 +474,34 @@
       },
       "hint": "Olhe o verbo no fim da frase.",
       "learningObjective": "Compreender o verbo que diz o que a verdade faz.",
-      "evidence": ["João 8:32"]
+      "evidence": [
+        "João 8:32"
+      ]
     },
     {
       "difficulty": "caminhada",
       "type": "connect",
       "question": "O que liga João 8:31 a João 17:17?",
       "verseRef": "João 8:31",
-      "passageA": { "ref": "João 8:31" },
-      "passageB": { "ref": "João 17:17" },
+      "passageA": {
+        "ref": "João 8:31"
+      },
+      "passageB": {
+        "ref": "João 17:17"
+      },
       "options": [
-        { "id": "a", "text": "Abraão é a verdade" },
-        { "id": "b", "text": "A palavra é a verdade" },
-        { "id": "c", "text": "O servo é a verdade" }
+        {
+          "id": "a",
+          "text": "Abraão é a verdade"
+        },
+        {
+          "id": "b",
+          "text": "A palavra é a verdade"
+        },
+        {
+          "id": "c",
+          "text": "O servo é a verdade"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "na minha palavra",
@@ -355,7 +512,10 @@
       },
       "hint": "Veja o que o outro texto afirma sobre a palavra.",
       "learningObjective": "Relacionar a palavra de Jesus em João 8:31 com João 17:17.",
-      "evidence": ["João 8:31", "João 17:17"]
+      "evidence": [
+        "João 8:31",
+        "João 17:17"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -370,7 +530,9 @@
       },
       "hint": "Repare na condição que abre a frase.",
       "learningObjective": "Interpretar a liberdade de fato como dependente do Filho.",
-      "evidence": ["João 8:36"]
+      "evidence": [
+        "João 8:36"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -378,9 +540,18 @@
       "question": "Em João 8:34, toque a condição de quem comete pecado.",
       "verseRef": "João 8:34",
       "options": [
-        { "id": "a", "text": "Em verdade" },
-        { "id": "b", "text": "eu vos digo" },
-        { "id": "c", "text": "escravo do pecado" }
+        {
+          "id": "a",
+          "text": "Em verdade"
+        },
+        {
+          "id": "b",
+          "text": "eu vos digo"
+        },
+        {
+          "id": "c",
+          "text": "escravo do pecado"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "é escravo do pecado",
@@ -391,7 +562,9 @@
       },
       "hint": "A condição aparece no fim do versículo.",
       "learningObjective": "Sustentar com o texto a condição de quem comete pecado.",
-      "evidence": ["João 8:34"]
+      "evidence": [
+        "João 8:34"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -399,10 +572,22 @@
       "question": "Que leitura João 8:35–36 sustenta sobre servo e Filho?",
       "verseRef": "João 8:35–36",
       "options": [
-        { "id": "a", "text": "Os dois permanecem do mesmo modo na casa" },
-        { "id": "b", "text": "A liberdade de fato dispensa o Filho" },
-        { "id": "c", "text": "O Filho permanece e liberta de fato" },
-        { "id": "d", "text": "O Filho sai para o servo ficar na casa" }
+        {
+          "id": "a",
+          "text": "Os dois permanecem do mesmo modo na casa"
+        },
+        {
+          "id": "b",
+          "text": "A liberdade de fato dispensa o Filho"
+        },
+        {
+          "id": "c",
+          "text": "O Filho permanece e liberta de fato"
+        },
+        {
+          "id": "d",
+          "text": "O Filho sai para o servo ficar na casa"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "o Filho permanece para sempre",
@@ -414,7 +599,9 @@
       },
       "hint": "Compare o lugar de cada um e quem pratica o libertar.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre servo e Filho.",
-      "evidence": ["João 8:35–36"]
+      "evidence": [
+        "João 8:35–36"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -422,11 +609,24 @@
       "question": "Qual lógica leva o argumento até a liberdade de fato?",
       "verseRef": "João 8:34–35",
       "options": [
-        { "id": "a", "text": "O pecado escraviza quem o comete" },
-        { "id": "b", "text": "O Filho permanece na casa" },
-        { "id": "c", "text": "Só o Filho liberta de fato" }
+        {
+          "id": "a",
+          "text": "O pecado escraviza quem o comete"
+        },
+        {
+          "id": "b",
+          "text": "O Filho permanece na casa"
+        },
+        {
+          "id": "c",
+          "text": "Só o Filho liberta de fato"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "é escravo do pecado",
       "feedbackCorrect": "O argumento vai da escravidão do pecado ao Filho que permanece e liberta.",
       "feedbackWrong": {
@@ -434,40 +634,68 @@
       },
       "hint": "A escravidão do pecado abre. A liberdade de fato fecha.",
       "learningObjective": "Acompanhar a lógica que vai da escravidão do pecado à liberdade.",
-      "evidence": ["João 8:34", "João 8:35", "João 8:36"]
+      "evidence": [
+        "João 8:34",
+        "João 8:35",
+        "João 8:36"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em João 8:32, o que eles conhecerão?",
+      "question": "Em João 8:32, que verbo abre o que eles farão com a verdade?",
       "verseRef": "João 8:32",
       "options": [
-        { "id": "a", "text": "palavra" },
-        { "id": "b", "text": "vida" },
-        { "id": "c", "text": "verdade" }
+        {
+          "id": "a",
+          "text": "escondereis"
+        },
+        {
+          "id": "b",
+          "text": "negareis"
+        },
+        {
+          "id": "c",
+          "text": "conhecereis"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "conhecereis a verdade",
-      "feedbackCorrect": "O que se conhece tem nome: a verdade, e é ela que liberta.",
+      "feedbackCorrect": "O verbo é conhecereis: é o que eles farão com a verdade.",
       "feedbackWrong": {
-        "a": "A palavra é onde se permanece. O que se conhece tem outro nome.",
-        "b": "Vida caberia na gramática. A frase repete outra palavra."
+        "a": "Escondereis é o inverso. O texto usa outro verbo.",
+        "b": "Negareis caberia na frase, mas não é o verbo escrito."
       },
-      "hint": "É o substantivo que a frase repete.",
+      "hint": "O verbo da abertura é o que eles farão com o substantivo repetido.",
       "learningObjective": "Lembrar o termo que nomeia o que se conhece e liberta.",
-      "evidence": ["João 8:32"]
+      "evidence": [
+        "João 8:32"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
       "question": "O que liga João 8:36 a Gálatas 5:1?",
       "verseRef": "João 8:36",
-      "passageA": { "ref": "João 8:36" },
-      "passageB": { "ref": "Gálatas 5:1" },
+      "passageA": {
+        "ref": "João 8:36"
+      },
+      "passageB": {
+        "ref": "Gálatas 5:1"
+      },
       "options": [
-        { "id": "a", "text": "Cristo liberta da escravidão" },
-        { "id": "b", "text": "Abraão encerra o jugo" },
-        { "id": "c", "text": "A casa é o jugo" }
+        {
+          "id": "a",
+          "text": "Cristo liberta da escravidão"
+        },
+        {
+          "id": "b",
+          "text": "Abraão encerra o jugo"
+        },
+        {
+          "id": "c",
+          "text": "A casa é o jugo"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o Filho vos libertar",
@@ -478,7 +706,10 @@
       },
       "hint": "Compare o agente da liberdade e o jugo no outro texto.",
       "learningObjective": "Ligar a liberdade pelo Filho ao que Gálatas 5:1 diz de Cristo.",
-      "evidence": ["João 8:36", "Gálatas 5:1"]
+      "evidence": [
+        "João 8:36",
+        "Gálatas 5:1"
+      ]
     }
   ]
 }

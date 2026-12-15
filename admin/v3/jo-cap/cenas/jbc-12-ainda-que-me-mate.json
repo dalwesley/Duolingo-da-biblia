@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "falarei"
+          "text": "venha"
         },
         {
           "id": "b",
-          "text": "Cale-se"
+          "text": "falarei"
         },
         {
           "id": "c",
-          "text": "venha"
+          "text": "Cale-se"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cale-se diante de mim",
       "feedbackCorrect": "Jó pede silêncio para poder falar.",
       "feedbackWrong": {
-        "a": "\"Falarei\" é o que Jó fará, não o pedido aos amigos.",
-        "c": "\"Venha\" fala do que pode acontecer a ele."
+        "a": "\"Venha\" fala do que pode acontecer a ele.",
+        "b": "\"Falarei\" é o que Jó fará, não o pedido aos amigos."
       },
       "hint": "Primeira ordem do versículo.",
       "learningObjective": "Identificar o pedido de silêncio.",
@@ -241,31 +241,31 @@
       "options": [
         {
           "id": "a",
-          "text": "De que será condenado sem defesa"
-        },
-        {
-          "id": "b",
-          "text": "De que será justificado"
-        },
-        {
-          "id": "c",
           "text": "De que os amigos falavam certo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "De que Deus nunca o ouvirá"
+        },
+        {
+          "id": "c",
+          "text": "De que será justificado"
+        },
+        {
+          "id": "d",
+          "text": "De que será condenado sem defesa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estou certo de que serei justificado",
       "feedbackCorrect": "Ele já comprovou a causa e está certo da justificação.",
       "feedbackWrong": {
-        "a": "Ele espera justificação, não condenação sem defesa.",
-        "c": "Ele pede silêncio aos amigos.",
-        "d": "Ele quer falar perante Deus."
+        "a": "Ele pede silêncio aos amigos.",
+        "b": "Ele quer falar perante Deus.",
+        "d": "Ele espera justificação, não condenação sem defesa."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare no que ele afirma depois de comprovar a causa.",
       "learningObjective": "Observar a certeza da causa de Jó.",
       "evidence": [
         "Jó 13:18"
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "A esperança vem antes da defesa."
       },
-      "hint": "O versículo começa com \"Ainda que\".",
+      "hint": "Siga a firmeza e o passo que ela ainda dá.",
       "learningObjective": "Seguir a sequência de Jó 13:15.",
       "evidence": [
         "Jó 13:15"
@@ -335,20 +335,20 @@
         },
         {
           "id": "b",
-          "text": "esperarei"
+          "text": "negarei"
         },
         {
           "id": "c",
-          "text": "negarei"
+          "text": "esperarei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "Esperarei nele: a confiança não depende de sobreviver.",
       "feedbackWrong": {
         "a": "Ele não fala em fugir.",
-        "c": "Ele não nega a Deus."
+        "b": "Ele não nega a Deus."
       },
       "hint": "Verbo da confiança no meio do verso.",
       "learningObjective": "Lembrar o verbo da confiança.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé só com respostas"
+          "text": "Silêncio eterno"
         },
         {
           "id": "b",
-          "text": "Confiança sem entender"
+          "text": "Fé só com respostas"
         },
         {
           "id": "c",
-          "text": "Silêncio eterno"
+          "text": "Confiança sem entender"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "A esperança permanece mesmo diante da morte.",
       "feedbackWrong": {
-        "a": "Ele espera sem ter todas as respostas.",
-        "c": "Ele quer falar, não calar para sempre."
+        "a": "Ele quer falar, não calar para sempre.",
+        "b": "Ele espera sem ter todas as respostas."
       },
       "hint": "Pense no que permanece sem explicação.",
       "learningObjective": "Ligar o versículo à confiança sem entendimento.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "true": "Releia o fim de 13:15: ele defenderá os caminhos diante dele."
       },
-      "hint": "Veja o que vem depois de \"esperarei nele\".",
+      "hint": "Repare no contraste depois da espera.",
       "learningObjective": "Compreender o contraste entre esperar e defender.",
       "evidence": [
         "Jó 13:15"
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "mate"
-        },
-        {
-          "id": "b",
           "text": "porém"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "caminhos"
+        },
+        {
+          "id": "c",
+          "text": "mate"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porém, defenderei os meus caminhos",
       "feedbackCorrect": "\"Porém\" une confiança e defesa no mesmo movimento.",
       "feedbackWrong": {
-        "a": "\"Mate\" é a hipótese, não a ligação.",
-        "c": "\"Caminhos\" é o objeto da defesa."
+        "b": "\"Caminhos\" é o objeto da defesa.",
+        "c": "\"Mate\" é a hipótese, não a ligação."
       },
-      "hint": "Procure a palavra curta antes de \"defenderei\".",
+      "hint": "Observe o contraste curto entre espera e defesa.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Jó 13:15"
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A salvação vem porque o ímpio não se apresenta a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O ímpio e o justo têm a mesma salvação automática"
-        },
-        {
-          "id": "c",
           "text": "Jó diz que a salvação é impossível"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Só o ímpio pode falar perante Deus"
+        },
+        {
+          "id": "c",
+          "text": "A salvação vem porque o ímpio não se apresenta a Deus"
+        },
+        {
+          "id": "d",
+          "text": "O ímpio e o justo têm a mesma salvação automática"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o ímpio não virá perante d'Ele",
       "feedbackCorrect": "Apresentar-se a Deus é, para Jó, sinal de salvação, não de impiedade.",
       "feedbackWrong": {
-        "b": "Ele distingue o ímpio de quem se apresenta.",
-        "c": "Ele chama isso de salvação.",
-        "d": "O ímpio não virá perante Deus."
+        "a": "Ele chama isso de salvação.",
+        "b": "O ímpio não virá perante Deus.",
+        "d": "Ele distingue o ímpio de quem se apresenta."
       },
       "hint": "Leia a razão depois de \"pois\".",
       "learningObjective": "Compreender a lógica da salvação em 13:16.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "O diálogo fecha; as duas coisas abrem o pedido."
       },
-      "hint": "O diálogo vem depois do alívio.",
+      "hint": "Com a mão afastada e o terror suspenso, cabe o diálogo.",
       "learningObjective": "Compreender o movimento do pedido.",
       "evidence": [
         "Jó 13:20",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiança na sombra"
-        },
-        {
-          "id": "b",
           "text": "Fé só na prosperidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Abandono total de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Confiança na sombra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "Nos dois textos, a confiança permanece no vale e na ameaça de morte.",
       "feedbackWrong": {
-        "b": "Os dois falam de presença na escuridão.",
-        "c": "Ambos afirmam confiança, não abandono."
+        "a": "Os dois falam de presença na escuridão.",
+        "b": "Ambos afirmam confiança, não abandono."
       },
       "hint": "Compare a confiança sob ameaça.",
       "learningObjective": "Cruzar a confiança de Jó com o salmo.",
@@ -714,11 +714,11 @@
         },
         {
           "id": "b",
-          "text": "responderei"
+          "text": "deixa-me"
         },
         {
           "id": "c",
-          "text": "deixa-me"
+          "text": "responderei"
         }
       ],
       "correctOptionId": "a",
@@ -726,8 +726,8 @@
       "evidenceSpan": "Interpela-me, e eu responderei",
       "feedbackCorrect": "\"Interpela-me\" abre o diálogo face a face que Jó busca.",
       "feedbackWrong": {
-        "b": "\"Responderei\" é a reação; o pedido começa com interpelar.",
-        "c": "\"Deixa-me\" é a segunda alternativa do diálogo."
+        "b": "\"Deixa-me\" é a segunda alternativa do diálogo.",
+        "c": "\"Responderei\" é a reação; o pedido começa com interpelar."
       },
       "hint": "Primeira ordem do versículo.",
       "learningObjective": "Sustentar o desejo de diálogo.",
@@ -750,29 +750,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele confia sem depender de entender e quer falar com Deus"
+          "text": "Ele evita qualquer aproximação de Deus"
         },
         {
           "id": "b",
-          "text": "Ele desiste de Deus e só pede a morte"
+          "text": "Confia sem entender e quer falar a Deus"
         },
         {
           "id": "c",
-          "text": "Ele aceita culpar-se para silenciar a dor"
+          "text": "Ele desiste de Deus e só pede a morte"
         },
         {
           "id": "d",
-          "text": "Ele evita qualquer aproximação de Deus"
+          "text": "Ele aceita culpar-se para silenciar a dor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "Esperança e defesa diante de Deus: fé que não foge do encontro.",
       "feedbackWrong": {
-        "b": "Ele espera nele e pede diálogo.",
-        "c": "Ele está certo de ser justificado.",
-        "d": "Ele pede para não se ocultar da presença."
+        "a": "Ele pede para não se ocultar da presença.",
+        "c": "Ele espera nele e pede diálogo.",
+        "d": "Ele está certo de ser justificado."
       },
       "hint": "Una esperança, defesa e o pedido de 13:22.",
       "learningObjective": "Escolher a leitura da fé dialogante.",
@@ -843,7 +843,7 @@
       "options": [
         {
           "id": "a",
-          "text": "condenado"
+          "text": "esquecido"
         },
         {
           "id": "b",
@@ -851,7 +851,7 @@
         },
         {
           "id": "c",
-          "text": "esquecido"
+          "text": "condenado"
         }
       ],
       "correctOptionId": "b",
@@ -859,8 +859,8 @@
       "evidenceSpan": "estou certo de que serei justificado",
       "feedbackCorrect": "Justificado: a certeza sustenta a ousadia de falar com Deus.",
       "feedbackWrong": {
-        "a": "Ele não espera condenação.",
-        "c": "Ele não fala em ser esquecido."
+        "a": "Ele não fala em ser esquecido.",
+        "c": "Ele não espera condenação."
       },
       "hint": "Fim do versículo, depois de \"certo de que\".",
       "learningObjective": "Lembrar o termo da certeza de Jó.",
@@ -895,11 +895,11 @@
         },
         {
           "id": "b",
-          "text": "Fé só com fartura"
+          "text": "Louvor sem Deus"
         },
         {
           "id": "c",
-          "text": "Louvor sem Deus"
+          "text": "Fé só com fartura"
         }
       ],
       "correctOptionId": "a",
@@ -907,8 +907,8 @@
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "Os dois textos confiam e louvam mesmo sem alívio visível.",
       "feedbackWrong": {
-        "b": "Os dois falam de fé na falta.",
-        "c": "O louvor é a Deus, não sem ele."
+        "b": "O louvor é a Deus, não sem ele.",
+        "c": "Os dois falam de fé na falta."
       },
       "hint": "Compare a confiança sem circunstância favorável.",
       "learningObjective": "Ligar a esperança de Jó ao louvor de Habacuque.",

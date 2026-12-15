@@ -217,11 +217,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus passar"
+          "text": "Ao ver"
         },
         {
           "id": "b",
-          "text": "Ao ver"
+          "text": "Jesus passar"
         },
         {
           "id": "c",
@@ -233,8 +233,8 @@
       "evidenceSpan": "Eis o Cordeiro de Deus",
       "feedbackCorrect": "Ao ver Jesus passar, João exclama o título Cordeiro de Deus.",
       "feedbackWrong": {
-        "a": "Isso é o que João vê, não o título que ele exclama.",
-        "b": "A abertura só marca o momento. O título vem na exclamação."
+        "a": "A abertura só marca o momento. O título vem na exclamação.",
+        "b": "Isso é o que João vê, não o título que ele exclama."
       },
       "hint": "Ouça a exclamação no fim do versículo.",
       "learningObjective": "Identificar o título que João proclama a respeito de Jesus.",
@@ -257,7 +257,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Em Caná da Galiléia"
+          "text": "No poço deixado por Jacó"
         },
         {
           "id": "b",
@@ -269,17 +269,17 @@
         },
         {
           "id": "d",
-          "text": "No poço deixado por Jacó"
+          "text": "Em Caná da Galiléia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "houve um casamento em Caná da Galiléia",
       "feedbackCorrect": "O casamento foi em Caná da Galiléia, e a mãe de Jesus estava ali.",
       "feedbackWrong": {
+        "a": "O poço de Jacó aparece em João 4, na conversa com a samaritana.",
         "b": "Jerusalém e a festa aparecem em João 5, não neste casamento.",
-        "c": "Betesda é o tanque de João 5, não o lugar do casamento.",
-        "d": "O poço de Jacó aparece em João 4, na conversa com a samaritana."
+        "c": "Betesda é o tanque de João 5, não o lugar do casamento."
       },
       "hint": "Leia o lugar nomeado no início do versículo.",
       "learningObjective": "Localizar o casamento no relato de Caná.",
@@ -338,35 +338,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em João 2:3, o que tinha acabado na festa?",
-      "prompt": "Em João 2:3, o que tinha acabado na festa?",
-      "cue": "Em João 2:3, o que tinha acabado na festa?",
+      "question": "Em João 2:3, que palavra diz o estado do vinho na festa?",
+      "prompt": "Em João 2:3, que palavra diz o estado do vinho na festa?",
+      "cue": "Em João 2:3, que palavra diz o estado do vinho na festa?",
       "verseRef": "João 2:3",
       "passageText": "E, tendo acabado o vinho, a mãe de Jesus lhe disse: Eles não têm mais vinho.",
-      "template": "E, tendo acabado o ___, a mãe de Jesus lhe disse: Eles não têm mais vinho.",
+      "template": "E, tendo ___ o vinho, a mãe de Jesus lhe disse: Eles não têm mais vinho.",
       "options": [
         {
           "id": "a",
-          "text": "azeite"
+          "text": "derramado"
         },
         {
           "id": "b",
-          "text": "pão"
+          "text": "comprado"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "acabado"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "tendo acabado o vinho",
-      "feedbackCorrect": "A mãe avisa Jesus que o vinho acabou. Esse é o problema da festa.",
+      "feedbackCorrect": "A palavra é acabado: o vinho da festa tinha se esgotado.",
       "feedbackWrong": {
-        "a": "Não é azeite. A mãe nomeia a bebida que faltou na festa.",
-        "b": "O versículo não fala de pão. O que acabou é outra coisa."
+        "a": "Derramado não é o que o versículo afirma. O estado é outro.",
+        "b": "Comprado caberia na gramática, mas o texto diz outro estado."
       },
-      "hint": "A mãe diz a Jesus o que eles não têm mais.",
+      "hint": "O particípio marca o estado da bebida na fala da mãe.",
       "learningObjective": "Lembrar o que faltou no casamento em Caná.",
       "evidence": [
         "João 2:3"
@@ -399,11 +399,11 @@
         },
         {
           "id": "b",
-          "text": "Cura junto ao tanque"
+          "text": "Vinho servido na festa"
         },
         {
           "id": "c",
-          "text": "Vinho servido na festa"
+          "text": "Cura junto ao tanque"
         }
       ],
       "correctOptionId": "a",
@@ -411,8 +411,8 @@
       "evidenceSpan": "nunca mais terá sede",
       "feedbackCorrect": "A água que Jesus dá acaba com a sede e se torna fonte em quem bebe.",
       "feedbackWrong": {
-        "b": "O tanque de Betesda é outra cena. Aqui Jesus fala da água que ele dá.",
-        "c": "O vinho é o problema de Caná, não o dom descrito neste versículo."
+        "b": "O vinho é o problema de Caná, não o dom descrito neste versículo.",
+        "c": "O tanque de Betesda é outra cena. Aqui Jesus fala da água que ele dá."
       },
       "hint": "Compare o versículo com o fato ao lado.",
       "learningObjective": "Ligar João 4:14 ao dom da água que Jesus oferece.",
@@ -435,23 +435,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Betesda"
+          "text": "Ovelhas"
         },
         {
           "id": "b",
-          "text": "Ovelhas"
+          "text": "Betesda"
         },
         {
           "id": "c",
           "text": "Jerusalém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "chamado em hebraico Betesda",
       "feedbackCorrect": "O tanque, perto da Porta das Ovelhas, chama-se Betesda em hebraico.",
       "feedbackWrong": {
-        "b": "Ovelhas é o nome da porta, não do tanque.",
+        "a": "Ovelhas é o nome da porta, não do tanque.",
         "c": "Jerusalém é a cidade. O nome hebraico do tanque vem depois."
       },
       "hint": "Procure a palavra depois de hebraico.",
@@ -598,11 +598,11 @@
         },
         {
           "id": "b",
-          "text": "Ela manda Jesus embora de Caná"
+          "text": "Ela pede vinho novo aos serventes"
         },
         {
           "id": "c",
-          "text": "Ela pede vinho novo aos serventes"
+          "text": "Ela manda Jesus embora de Caná"
         },
         {
           "id": "d",
@@ -614,8 +614,8 @@
       "evidenceSpan": "Façam tudo o que ele lhes disser",
       "feedbackCorrect": "A mãe aponta os serventes para a palavra de Jesus: obedeçam ao que ele disser.",
       "feedbackWrong": {
-        "b": "Ela não manda Jesus embora. Ela conduz os serventes à obediência.",
-        "c": "Ela não pede vinho aos serventes. Ela os manda obedecer a Jesus.",
+        "b": "Ela não pede vinho aos serventes. Ela os manda obedecer a Jesus.",
+        "c": "Ela não manda Jesus embora. Ela conduz os serventes à obediência.",
         "d": "Nada no versículo encerra a festa. A ordem é obedecer."
       },
       "hint": "Leia a ordem que a mãe dá aos serventes.",
@@ -686,11 +686,11 @@
       "options": [
         {
           "id": "a",
-          "text": "criou"
+          "text": "julgou"
         },
         {
           "id": "b",
-          "text": "julgou"
+          "text": "criou"
         },
         {
           "id": "c",
@@ -702,8 +702,8 @@
       "evidenceSpan": "Deus amou o mundo",
       "feedbackCorrect": "O verbo amou abre o versículo e explica por que Deus deu o Filho.",
       "feedbackWrong": {
-        "a": "Este versículo não fala da criação do mundo. O verbo nomeia outra atitude.",
-        "b": "O juízo entra nos versículos seguintes. Aqui a atitude de Deus é outra."
+        "a": "O juízo entra nos versículos seguintes. Aqui a atitude de Deus é outra.",
+        "b": "Este versículo não fala da criação do mundo. O verbo nomeia outra atitude."
       },
       "hint": "Olhe o primeiro verbo depois do nome de Deus.",
       "learningObjective": "Reconhecer o verbo que liga Deus ao mundo em João 3:16.",
@@ -738,20 +738,20 @@
         },
         {
           "id": "b",
-          "text": "Deus enviou o Filho unigênito"
+          "text": "O amor nasce no homem"
         },
         {
           "id": "c",
-          "text": "O amor nasce no homem"
+          "text": "Deus enviou o Filho unigênito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "deu o seu Filho unigênito",
       "feedbackCorrect": "Os dois textos afirmam o mesmo dom: Deus enviou o Filho unigênito.",
       "feedbackWrong": {
         "a": "João 3:17 diz que o Filho não veio para condenar o mundo.",
-        "c": "A carta mostra o amor partindo de Deus, não do homem."
+        "b": "A carta mostra o amor partindo de Deus, não do homem."
       },
       "hint": "Compare o que cada texto diz sobre o envio.",
       "learningObjective": "Relacionar o dom do Filho em João 3:16 com 1 João 4:9.",
@@ -779,20 +779,20 @@
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "trevas"
         },
         {
           "id": "c",
-          "text": "trevas"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque as suas obras eram más",
       "feedbackCorrect": "Porque introduz a causa: as obras eram más, e eles amaram as trevas.",
       "feedbackWrong": {
         "a": "A luz é o que veio ao mundo, não a causa do amor pelas trevas.",
-        "c": "Trevas é o que eles amaram, não a palavra que dá o motivo."
+        "b": "Trevas é o que eles amaram, não a palavra que dá o motivo."
       },
       "hint": "Olhe a última oração, junto das obras.",
       "learningObjective": "Reconhecer a palavra que marca a causa em João 3:19.",
@@ -896,7 +896,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o mundo"
+          "text": "todo aquele"
         },
         {
           "id": "b",
@@ -904,16 +904,16 @@
         },
         {
           "id": "c",
-          "text": "todo aquele"
+          "text": "o mundo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo aquele que nele crê",
       "feedbackCorrect": "A vida eterna alcança todo aquele que crê, não um grupo fechado.",
       "feedbackWrong": {
-        "a": "O mundo é amado. Quem recebe a vida é quem crê.",
-        "b": "O Filho é o dom de Deus, não quem recebe a vida eterna."
+        "b": "O Filho é o dom de Deus, não quem recebe a vida eterna.",
+        "c": "O mundo é amado. Quem recebe a vida é quem crê."
       },
       "hint": "A frase de propósito vem depois de unigênito.",
       "learningObjective": "Sustentar com o texto o alcance de quem recebe a vida eterna.",
@@ -936,29 +936,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus responde com uma ordem, não com o tanque"
+          "text": "O anjo precisa agitar a água antes de Jesus agir"
         },
         {
           "id": "b",
-          "text": "A cura depende de alguém colocar o homem na água"
-        },
-        {
-          "id": "c",
           "text": "Jesus recusa ajudar quem não tem quem o leve"
         },
         {
+          "id": "c",
+          "text": "A cura depende de alguém colocar o homem na água"
+        },
+        {
           "id": "d",
-          "text": "O anjo precisa agitar a água antes de Jesus agir"
+          "text": "Jesus responde com uma ordem, não com o tanque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Levanta-te, toma a tua cama e anda",
       "feedbackCorrect": "Jesus não entra no esquema do tanque. Ele responde com uma ordem direta.",
       "feedbackWrong": {
-        "b": "Esse é o relato do enfermo, não a resposta de Jesus.",
-        "c": "Jesus não recusa. Ele dirige uma ordem clara ao homem.",
-        "d": "O anjo está na espera do povo. Jesus não condiciona a ordem a isso."
+        "a": "O anjo está na espera do povo. Jesus não condiciona a ordem a isso.",
+        "b": "Jesus não recusa. Ele dirige uma ordem clara ao homem.",
+        "c": "Esse é o relato do enfermo, não a resposta de Jesus."
       },
       "hint": "Compare a queixa do enfermo com a frase final de Jesus.",
       "learningObjective": "Escolher a leitura que o diálogo em Betesda sustenta.",
@@ -1028,24 +1028,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Messias"
+          "text": "Profeta"
         },
         {
           "id": "b",
-          "text": "profeta"
+          "text": "Messias"
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "Rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Já encontramos o Messias",
       "feedbackCorrect": "André nomeia o Messias, e o texto explica que esse título é o Cristo.",
       "feedbackWrong": {
-        "b": "Profeta não é a palavra de André neste versículo.",
-        "c": "André não diz rei. O título que ele anuncia é outro."
+        "a": "Profeta não é a palavra de André neste versículo.",
+        "c": "André não diz Rei. O título que ele anuncia é outro."
       },
       "hint": "Veja o título antes do parêntese que traduz.",
       "learningObjective": "Lembrar o título que carrega o anúncio de André.",
@@ -1076,23 +1076,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sede que o poço resolve"
+          "text": "Água viva no interior"
         },
         {
           "id": "b",
-          "text": "Água viva no interior"
+          "text": "Sede que o poço resolve"
         },
         {
           "id": "c",
           "text": "Festa sem vinho em Caná"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "será nele uma fonte a jorrar para a vida eterna",
       "feedbackCorrect": "Nos dois textos, a água que Jesus dá brota no interior de quem crê.",
       "feedbackWrong": {
-        "a": "O poço não resolve a sede para sempre, como Jesus acaba de dizer.",
+        "b": "O poço não resolve a sede para sempre, como Jesus acaba de dizer.",
         "c": "Caná é outra cena. Aqui a ponte é a água que fica na pessoa."
       },
       "hint": "Leia o convite de Jesus no grande dia da festa.",
@@ -1117,7 +1117,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ser curado"
+          "text": "há muito tempo"
         },
         {
           "id": "b",
@@ -1125,16 +1125,16 @@
         },
         {
           "id": "c",
-          "text": "há muito tempo"
+          "text": "ser curado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sabendo que ele estava assim há muito tempo",
       "feedbackCorrect": "Jesus já sabe que o homem está assim há muito tempo, antes de perguntar.",
       "feedbackWrong": {
-        "a": "Essa é a pergunta de Jesus, não o tempo da enfermidade.",
-        "b": "Isso mostra a posição do homem, não a duração da espera."
+        "b": "Isso mostra a posição do homem, não a duração da espera.",
+        "c": "Essa é a pergunta de Jesus, não o tempo da enfermidade."
       },
       "hint": "Jesus já conhece a duração daquela condição.",
       "learningObjective": "Localizar o trecho que mostra Jesus conhecendo a longa espera.",

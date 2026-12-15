@@ -180,11 +180,11 @@
         },
         {
           "id": "b",
-          "text": "pães"
+          "text": "farinha"
         },
         {
           "id": "c",
-          "text": "farinha"
+          "text": "pães"
         }
       ],
       "correctOptionId": "a",
@@ -192,8 +192,8 @@
       "evidenceSpan": "levedados se cozerão",
       "feedbackCorrect": "Os pães da festa tinham fermento.",
       "feedbackWrong": {
-        "b": "Pães é o que se cozinha.",
-        "c": "Farinha é a matéria-prima."
+        "b": "Farinha é a matéria-prima.",
+        "c": "Pães é o que se cozinha."
       },
       "hint": "Veja o que muda na massa desta oferta.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (23:17).",
@@ -216,29 +216,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sete cordeiros sem defeito"
-        },
-        {
-          "id": "b",
-          "text": "Dois cordeiros com mancha"
-        },
-        {
-          "id": "c",
           "text": "Doze cordeiros de três anos"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Sete cordeiros sem defeito"
+        },
+        {
+          "id": "c",
           "text": "Um cordeiro de cada tribo"
+        },
+        {
+          "id": "d",
+          "text": "Dois cordeiros com mancha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "oferecerão sete cordeiros sem defeito",
       "feedbackCorrect": "Sete cordeiros de um ano iam com o pão.",
       "feedbackWrong": {
-        "b": "Os cordeiros eram sem defeito.",
-        "c": "O verso fala de um ano.",
-        "d": "O verso não fala de tribos."
+        "a": "O verso fala de um ano.",
+        "c": "O verso não fala de tribos.",
+        "d": "Os cordeiros eram sem defeito."
       },
       "hint": "Veja o número ligado aos cordeiros.",
       "learningObjective": "Escolher a leitura que o texto sustenta (23:18).",
@@ -306,7 +306,7 @@
       "options": [
         {
           "id": "a",
-          "text": "santa"
+          "text": "boa"
         },
         {
           "id": "b",
@@ -314,7 +314,7 @@
         },
         {
           "id": "c",
-          "text": "boa"
+          "text": "santa"
         }
       ],
       "correctOptionId": "b",
@@ -322,8 +322,8 @@
       "evidenceSpan": "nenhuma obra servil fareis",
       "feedbackCorrect": "O dia era de descanso e convocação.",
       "feedbackWrong": {
-        "a": "Obra santa não é proibida.",
-        "c": "O verso não proíbe o bem."
+        "a": "O verso não proíbe o bem.",
+        "c": "Obra santa não é proibida."
       },
       "hint": "Veja o trabalho do dia a dia.",
       "learningObjective": "Lembrar a palavra exata do versículo (23:21).",
@@ -433,20 +433,20 @@
         },
         {
           "id": "b",
-          "text": "ano"
+          "text": "bode"
         },
         {
           "id": "c",
-          "text": "bode"
+          "text": "ano"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um bode para expiação do pecado",
       "feedbackCorrect": "O bode trata do pecado na festa.",
       "feedbackWrong": {
         "a": "Os cordeiros eram oferta pacífica.",
-        "b": "\"Ano\" é a idade."
+        "c": "\"Ano\" é a idade."
       },
       "hint": "Veja o animal ligado ao pecado.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (23:19).",
@@ -469,28 +469,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperando a lua cheia do mês seguinte"
-        },
-        {
-          "id": "b",
           "text": "Contando sete semanas até cinquenta dias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Contando doze dias desde a Páscoa"
+        },
+        {
+          "id": "c",
+          "text": "Esperando a lua cheia do mês seguinte"
         },
         {
           "id": "d",
           "text": "Esperando a primeira chuva do ano"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "contareis cinquenta dias",
       "feedbackCorrect": "A festa tem data contada desde as primícias.",
       "feedbackWrong": {
-        "a": "O texto não fala da lua.",
-        "c": "Doze dias não aparece.",
+        "b": "Doze dias não aparece.",
+        "c": "O texto não fala da lua.",
         "d": "A chuva não é citada."
       },
       "hint": "Veja o que se conta.",
@@ -559,23 +559,23 @@
       "options": [
         {
           "id": "a",
-          "text": "moradas"
+          "text": "campos"
         },
         {
           "id": "b",
-          "text": "campos"
+          "text": "moradas"
         },
         {
           "id": "c",
           "text": "templos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Trareis de vossas moradas dois pães",
       "feedbackCorrect": "Os pães saíam das casas do povo.",
       "feedbackWrong": {
-        "b": "Os campos dão o grão, não o pão.",
+        "a": "Os campos dão o grão, não o pão.",
         "c": "O verso não fala de templos."
       },
       "hint": "Veja onde o pão é assado.",
@@ -687,20 +687,20 @@
         },
         {
           "id": "b",
-          "text": "campo"
+          "text": "estrangeiro"
         },
         {
           "id": "c",
-          "text": "estrangeiro"
+          "text": "campo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para o pobre e para o estrangeiro",
       "feedbackCorrect": "O estrangeiro também é lembrado.",
       "feedbackWrong": {
         "a": "O Senhor é quem dá a ordem.",
-        "b": "O campo é o lugar."
+        "c": "O campo é o lugar."
       },
       "hint": "Veja quem vive no meio do povo sem ser israelita.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (23:22).",
@@ -723,7 +723,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela deve deixar sobra para quem é pobre"
+          "text": "Ela deve ser vendida aos estrangeiros"
         },
         {
           "id": "b",
@@ -731,21 +731,21 @@
         },
         {
           "id": "c",
-          "text": "Ela deve ser vendida aos estrangeiros"
+          "text": "Ela não precisa de cuidado com ninguém"
         },
         {
           "id": "d",
-          "text": "Ela não precisa de cuidado com ninguém"
+          "text": "Ela deve deixar sobra para quem é pobre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "deixem-nas para o pobre e para o estrangeiro",
       "feedbackCorrect": "A fartura do dono inclui o necessitado.",
       "feedbackWrong": {
+        "a": "O verso manda deixar, não vender.",
         "b": "O verso divide a colheita.",
-        "c": "O verso manda deixar, não vender.",
-        "d": "O cuidado é o centro do verso."
+        "c": "O cuidado é o centro do verso."
       },
       "hint": "Pense em quem fica com o que cai.",
       "learningObjective": "Escolher a leitura que o texto sustenta (23:22).",
@@ -861,24 +861,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Rute compra trigo no mercado"
+          "text": "Rute colhe espigas que sobram"
         },
         {
           "id": "b",
-          "text": "Boaz proíbe a colheita"
+          "text": "Rute compra trigo no mercado"
         },
         {
           "id": "c",
-          "text": "Rute colhe espigas que sobram"
+          "text": "Boaz proíbe a colheita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem colham as espigas caídas",
       "feedbackCorrect": "Rute vive da lei que deixava espigas para o pobre e o estrangeiro.",
       "feedbackWrong": {
-        "a": "Rute recolhe, não compra.",
-        "b": "Boaz a deixa colher."
+        "b": "Rute recolhe, não compra.",
+        "c": "Boaz a deixa colher."
       },
       "hint": "Veja o que Rute pede para fazer.",
       "learningObjective": "Ligar o versículo ao seu contexto (23:22).",

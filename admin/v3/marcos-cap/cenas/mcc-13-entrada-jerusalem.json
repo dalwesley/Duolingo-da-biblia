@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "discípulos"
-        },
-        {
-          "id": "b",
           "text": "jumentinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "aldeia"
+        },
+        {
+          "id": "c",
+          "text": "discípulos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "preso um jumentinho",
       "feedbackCorrect": "Jesus orientou os discípulos a buscar um jumentinho que estava preso.",
       "feedbackWrong": {
-        "a": "Os discípulos receberam a ordem; o animal que deveriam buscar é outro.",
-        "c": "A aldeia é o lugar para onde Jesus os enviou, não o animal procurado."
+        "b": "A aldeia é o lugar para onde Jesus os enviou, não o animal procurado.",
+        "c": "Os discípulos receberam a ordem; o animal que deveriam buscar é outro."
       },
       "hint": "Procure o nome do animal mencionado na orientação.",
       "learningObjective": "Localizar o animal que Jesus mandou buscar.",
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um jumentinho preso junto ao portão"
+          "text": "Um jumentinho já conduzido por seu dono"
         },
         {
           "id": "b",
@@ -244,23 +244,23 @@
         },
         {
           "id": "c",
-          "text": "Um jumentinho já conduzido por seu dono"
+          "text": "Um cavalo preparado para a viagem"
         },
         {
           "id": "d",
-          "text": "Um cavalo preparado para a viagem"
+          "text": "Um jumentinho preso junto ao portão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Encontraram o jumentinho preso, junto ao portão",
       "feedbackCorrect": "Os discípulos encontraram exatamente o jumentinho preso, conforme Jesus havia dito.",
       "feedbackWrong": {
+        "a": "O jumentinho estava preso e foi desprendido pelos discípulos.",
         "b": "O versículo menciona o jumentinho, não uma multidão reunida.",
-        "c": "O jumentinho estava preso e foi desprendido pelos discípulos.",
-        "d": "O animal encontrado era um jumentinho, não um cavalo."
+        "c": "O animal encontrado era um jumentinho, não um cavalo."
       },
-      "hint": "Compare o que Jesus anunciou com o que os discípulos encontraram.",
+      "hint": "O laço e o portão estão do lado de fora da rua.",
       "learningObjective": "Reconhecer o cumprimento da orientação dada por Jesus.",
       "evidence": [
         "Marcos 11:4"
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "precisa"
+          "text": "enviou"
         },
         {
           "id": "b",
-          "text": "enviou"
+          "text": "precisa"
         },
         {
           "id": "c",
           "text": "devolverá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor precisa dele",
       "feedbackCorrect": "A orientação era dizer que o Senhor precisava do jumentinho e logo o devolveria.",
       "feedbackWrong": {
-        "b": "Jesus enviou os discípulos; a explicação sobre o animal usa outro verbo.",
+        "a": "Jesus enviou os discípulos; a explicação sobre o animal usa outro verbo.",
         "c": "O versículo diz que o Senhor logo o devolveria, mas essa não é a palavra da lacuna."
       },
       "hint": "Leia a justificativa que os discípulos deveriam apresentar.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A busca pelo animal"
+          "text": "A ordem aos discípulos"
         },
         {
           "id": "b",
@@ -382,7 +382,7 @@
         },
         {
           "id": "c",
-          "text": "A ordem aos discípulos"
+          "text": "A busca pelo animal"
         }
       ],
       "correctOptionId": "b",
@@ -390,8 +390,8 @@
       "evidenceSpan": "Muitos estendiam suas vestes no caminho",
       "feedbackCorrect": "As vestes e os ramos espalhados pelo trajeto mostram como o povo preparou o caminho para Jesus.",
       "feedbackWrong": {
-        "a": "A busca pelo jumentinho aparece antes, nos versículos 2 a 4.",
-        "c": "A ordem aos discípulos está no início da narrativa, não neste versículo."
+        "a": "A ordem aos discípulos está no início da narrativa, não neste versículo.",
+        "c": "A busca pelo jumentinho aparece antes, nos versículos 2 a 4."
       },
       "hint": "Observe o que as pessoas fizeram no trajeto por onde Jesus passava.",
       "learningObjective": "Relacionar a atitude do povo à preparação do caminho para Jesus.",
@@ -453,20 +453,20 @@
         },
         {
           "id": "b",
-          "text": "então"
+          "text": "ordenado"
         },
         {
           "id": "c",
-          "text": "ordenado"
+          "text": "então"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e então os deixaram ir",
       "feedbackCorrect": "A palavra marca a sequência: depois da explicação, os discípulos puderam seguir.",
       "feedbackWrong": {
         "a": "Essa palavra introduz a oposição à fala anterior, não a sequência da autorização.",
-        "c": "Essa palavra identifica o que Jesus havia determinado, não o que aconteceu depois."
+        "b": "Essa palavra identifica o que Jesus havia determinado, não o que aconteceu depois."
       },
       "hint": "Procure a palavra que introduz o acontecimento seguinte.",
       "learningObjective": "Identificar o marcador de sequência na narrativa.",
@@ -489,28 +489,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo busca outro animal para substituir o jumentinho."
+          "text": "O povo prepara o caminho e aclama aquele que chega."
         },
         {
           "id": "b",
-          "text": "O povo abandona o caminho e deixa Jesus entrar sozinho."
+          "text": "O povo busca outro animal para substituir o jumentinho."
         },
         {
           "id": "c",
-          "text": "O povo prepara o caminho e aclama aquele que chega."
+          "text": "O povo abandona o caminho e deixa Jesus entrar sozinho."
         },
         {
           "id": "d",
           "text": "O povo impede a passagem e questiona a presença de Jesus."
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E aqueles que iam à frente dele, assim como os que o seguiam, clamavam",
       "feedbackCorrect": "As pessoas preparam o trajeto e expressam sua aclamação enquanto Jesus entra na cidade.",
       "feedbackWrong": {
-        "a": "O jumentinho já havia sido levado a Jesus e ele estava montado nele.",
-        "b": "A multidão aparece tanto à frente quanto seguindo Jesus.",
+        "b": "O jumentinho já havia sido levado a Jesus e ele estava montado nele.",
+        "c": "A multidão aparece tanto à frente quanto seguindo Jesus.",
         "d": "O texto relata que as pessoas espalharam vestes e ramos e clamaram por Jesus."
       },
       "hint": "Relacione as ações do povo no caminho com as palavras que ele proclama.",
@@ -581,24 +581,24 @@
       "options": [
         {
           "id": "a",
-          "text": "encontrado"
-        },
-        {
-          "id": "b",
           "text": "ordenado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "espalhado"
+        },
+        {
+          "id": "c",
+          "text": "encontrado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o que Jesus havia ordenado",
       "feedbackCorrect": "Os discípulos responderam conforme a instrução que Jesus havia dado a eles.",
       "feedbackWrong": {
-        "a": "O encontro do jumentinho é narrado antes; aqui os discípulos explicam a ordem recebida.",
-        "c": "O texto fala de espalhar ramos em outro momento da entrada."
+        "b": "O texto fala de espalhar ramos em outro momento da entrada.",
+        "c": "O encontro do jumentinho é narrado antes; aqui os discípulos explicam a ordem recebida."
       },
       "hint": "Observe o verbo que descreve a instrução recebida de Jesus.",
       "learningObjective": "Reconhecer a relação entre a instrução de Jesus e a resposta dos discípulos.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A aclamação de Hosana"
-        },
-        {
-          "id": "b",
           "text": "A preparação dos discípulos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A busca pelo jumentinho"
+        },
+        {
+          "id": "c",
+          "text": "A aclamação de Hosana"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Hosana! Bendito aquele que vem em nome do Senhor!",
       "feedbackCorrect": "A aclamação de Marcos retoma palavras de louvor presentes no Salmo 118.",
       "feedbackWrong": {
-        "b": "O tema comum é a aclamação, não a preparação dos discípulos.",
-        "c": "A busca pelo jumentinho pertence à preparação da entrada, não à ligação entre esses textos."
+        "a": "O tema comum é a aclamação, não a preparação dos discípulos.",
+        "b": "A busca pelo jumentinho pertence à preparação da entrada, não à ligação entre esses textos."
       },
       "hint": "Compare as palavras de louvor proclamadas nos dois textos.",
       "learningObjective": "Relacionar a aclamação da entrada de Jesus com o louvor registrado nos Salmos.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Hosana!"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "Bendito aquele"
+          "text": "Hosana!"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Bendito aquele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em nome do Senhor",
       "feedbackCorrect": "A aclamação identifica aquele que vem como alguém que chega em nome do Senhor.",
       "feedbackWrong": {
-        "a": "Hosana é a aclamação de louvor, mas não identifica em nome de quem ele vem.",
-        "b": "Essa expressão introduz a bênção, mas a identificação aparece na continuação."
+        "b": "Hosana é a aclamação de louvor, mas não identifica em nome de quem ele vem.",
+        "c": "Essa expressão introduz a bênção, mas a identificação aparece na continuação."
       },
       "hint": "Procure a expressão que completa a declaração sobre aquele que vem.",
       "learningObjective": "Localizar no texto a expressão que identifica a autoridade em cujo nome Jesus vem.",
@@ -745,7 +745,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus demonstra sua realeza por meio de uma montaria de guerra."
+          "text": "Jesus evita qualquer reconhecimento público de sua chegada."
         },
         {
           "id": "b",
@@ -753,7 +753,7 @@
         },
         {
           "id": "c",
-          "text": "Jesus evita qualquer reconhecimento público de sua chegada."
+          "text": "Jesus demonstra sua realeza por meio de uma montaria de guerra."
         },
         {
           "id": "d",
@@ -765,9 +765,9 @@
       "evidenceSpan": "Jesus montou sobre ele",
       "feedbackCorrect": "O jumentinho e a aclamação do povo apresentam a chegada do Rei em uma cena marcada pela humildade.",
       "feedbackWrong": {
-        "a": "A cena apresenta um jumentinho, não uma montaria de guerra.",
+        "a": "O povo espalha vestes e ramos e aclama Jesus publicamente.",
         "b": "O texto mostra o povo preparando o caminho, mas não Jesus exigindo reconhecimento.",
-        "c": "O povo espalha vestes e ramos e aclama Jesus publicamente."
+        "c": "A cena apresenta um jumentinho, não uma montaria de guerra."
       },
       "hint": "Considere o animal escolhido e a maneira como o povo recebe Jesus.",
       "learningObjective": "Interpretar a entrada de Jesus como a chegada do Rei em uma postura humilde.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Observe como a cena passa das ações no caminho para as palavras de aclamação e seu conteúdo."
       },
-      "hint": "Siga o movimento da cena: preparação, aclamação e reconhecimento do reino.",
+      "hint": "O caminho preparado sustenta o grito, e o grito reconhece a chegada.",
       "learningObjective": "Interpretar o encadeamento entre a preparação do caminho e o reconhecimento do Rei.",
       "evidence": [
         "Marcos 11:8–9",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
-        },
-        {
-          "id": "b",
           "text": "Senhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Davi"
+        },
+        {
+          "id": "c",
+          "text": "Jerusalém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o reino de nosso pai Davi",
       "feedbackCorrect": "A multidão associa o reino que vem à linhagem de Davi em sua aclamação.",
       "feedbackWrong": {
-        "a": "Jerusalém é o destino da entrada, não o nome mencionado na declaração sobre o reino.",
-        "b": "O Senhor aparece na aclamação anterior, em Marcos 11:9, mas não completa essa expressão."
+        "a": "O Senhor aparece na aclamação anterior, em Marcos 11:9, mas não completa essa expressão.",
+        "c": "Jerusalém é o destino da entrada, não o nome mencionado na declaração sobre o reino."
       },
       "hint": "Leia a expressão que vem depois de “nosso pai”.",
       "learningObjective": "Identificar a referência a Davi na aclamação sobre o reino.",

@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cavalo"
-        },
-        {
-          "id": "b",
           "text": "crinas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pescoço"
+        },
+        {
+          "id": "c",
+          "text": "cavalo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Darás tu força ao cavalo?",
       "feedbackCorrect": "O alvo é o cavalo.",
       "feedbackWrong": {
-        "b": "Crinas revestem o pescoço.",
-        "c": "Pescoço recebe as crinas."
+        "a": "Crinas revestem o pescoço.",
+        "b": "Pescoço recebe as crinas."
       },
       "hint": "Veja o fim da primeira pergunta.",
       "learningObjective": "Identificar o animal.",
@@ -257,15 +257,15 @@
         },
         {
           "id": "b",
-          "text": "Um anzol"
-        },
-        {
-          "id": "c",
           "text": "Uma trombeta"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Uma coroa"
+        },
+        {
+          "id": "d",
+          "text": "Um anzol"
         }
       ],
       "correctOptionId": "a",
@@ -273,11 +273,11 @@
       "evidenceSpan": "Ponho a mão sobre a minha boca",
       "feedbackCorrect": "Jó põe a mão sobre a boca.",
       "feedbackWrong": {
-        "b": "Anzol está em 41:1.",
-        "c": "Trombeta está em 39:25.",
-        "d": "Não há coroa no versículo."
+        "b": "Trombeta está em 39:25.",
+        "c": "Não há coroa no versículo.",
+        "d": "Anzol está em 41:1."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Olhe o gesto de quem se cala.",
       "learningObjective": "Observar o gesto de Jó.",
       "evidence": [
         "Jó 40:4"
@@ -347,11 +347,11 @@
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "anzol"
         },
         {
           "id": "c",
-          "text": "anzol"
+          "text": "espada"
         }
       ],
       "correctOptionId": "a",
@@ -359,8 +359,8 @@
       "evidenceSpan": "revestirás o seu pescoço de crinas",
       "feedbackCorrect": "A palavra é crinas.",
       "feedbackWrong": {
-        "b": "Espada está em 39:22.",
-        "c": "Anzol está em 41:1."
+        "b": "Anzol está em 41:1.",
+        "c": "Espada está em 39:22."
       },
       "hint": "Veja o fim da segunda pergunta.",
       "learningObjective": "Lembrar o detalhe do pescoço.",
@@ -395,11 +395,11 @@
         },
         {
           "id": "b",
-          "text": "Vingança sem oração"
+          "text": "Silêncio eterno de Deus"
         },
         {
           "id": "c",
-          "text": "Silêncio eterno de Deus"
+          "text": "Vingança sem oração"
         }
       ],
       "correctOptionId": "a",
@@ -407,8 +407,8 @@
       "evidenceSpan": "quando ele orava por seus amigos",
       "feedbackCorrect": "A restauração vem com a oração.",
       "feedbackWrong": {
-        "b": "Não há vingança.",
-        "c": "Deus age restaurando."
+        "b": "Deus age restaurando.",
+        "c": "Não há vingança."
       },
       "hint": "Pense no quando da restauração.",
       "learningObjective": "Ligar o desfecho ao bloco.",
@@ -431,7 +431,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mão"
+          "text": "boca"
         },
         {
           "id": "b",
@@ -439,16 +439,16 @@
         },
         {
           "id": "c",
-          "text": "boca"
+          "text": "mão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ponho a mão sobre a minha boca",
       "feedbackCorrect": "A mão é o que ele põe.",
       "feedbackWrong": {
-        "b": "Indigno é como se declara.",
-        "c": "A boca é onde ele põe a mão."
+        "a": "A boca é onde ele põe a mão.",
+        "b": "Indigno é como se declara."
       },
       "hint": "Veja o objeto de Ponho.",
       "learningObjective": "Identificar o gesto.",
@@ -554,11 +554,11 @@
         },
         {
           "id": "b",
-          "text": "duas"
+          "text": "falei"
         },
         {
           "id": "c",
-          "text": "falei"
+          "text": "duas"
         }
       ],
       "correctOptionId": "a",
@@ -566,8 +566,8 @@
       "evidenceSpan": "porém não seguirei adiante",
       "feedbackCorrect": "Porém introduz a decisão.",
       "feedbackWrong": {
-        "b": "Duas vezes é o quanto já falou.",
-        "c": "Falei descreve o passado."
+        "b": "Falei descreve o passado.",
+        "c": "Duas vezes é o quanto já falou."
       },
       "hint": "Procure a palavra de contraste.",
       "learningObjective": "Reconhecer o marcador.",
@@ -590,11 +590,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Leva do indomável à pergunta: quem se ergue diante de Deus?"
+          "text": "Liga o indomável a quem enfrenta Deus"
         },
         {
           "id": "b",
-          "text": "Nega que o leviatã seja difícil"
+          "text": "Diz que qualquer audacioso o desperta"
         },
         {
           "id": "c",
@@ -602,7 +602,7 @@
         },
         {
           "id": "d",
-          "text": "Diz que qualquer audacioso o desperta"
+          "text": "Nega que o leviatã seja difícil"
         }
       ],
       "correctOptionId": "a",
@@ -610,9 +610,9 @@
       "evidenceSpan": "quem, pois, é aquele que pode se erguer diante de mim?",
       "feedbackCorrect": "Do anzol ao trono: a criatura aponta para Deus.",
       "feedbackWrong": {
-        "b": "As perguntas mostram a impossibilidade.",
+        "b": "41:10 diz que nenhum há tão audacioso.",
         "c": "41:4 pergunta se fará acordo.",
-        "d": "41:10 diz que nenhum há tão audacioso."
+        "d": "As perguntas mostram a impossibilidade."
       },
       "hint": "Leia o salto de 41:10.",
       "learningObjective": "Relacionar criatura e Criador.",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pela criação; a restauração fecha."
       },
-      "hint": "Pense: criação → limite → restauração.",
+      "hint": "O silêncio de Jó responde às perguntas de Deus.",
       "learningObjective": "Compreender o arco do bloco.",
       "evidence": [
         "Jó 39:19",
@@ -682,24 +682,24 @@
       "options": [
         {
           "id": "a",
-          "text": "juízo"
-        },
-        {
-          "id": "b",
           "text": "cavalo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "águia"
+        },
+        {
+          "id": "c",
+          "text": "juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "anularás o meu juízo?",
       "feedbackCorrect": "A palavra da disputa é juízo.",
       "feedbackWrong": {
-        "b": "Cavalo está em 39:19.",
-        "c": "Águia está em 39:27."
+        "a": "Cavalo está em 39:19.",
+        "b": "Águia está em 39:27."
       },
       "hint": "Veja o objeto de anularás.",
       "learningObjective": "Lembrar o que não se anula.",
@@ -730,24 +730,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Criatura não replica ao Criador"
-        },
-        {
-          "id": "b",
           "text": "Lista de reis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Templo sem altar"
+        },
+        {
+          "id": "c",
+          "text": "Criatura não replica ao Criador"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ponho a mão sobre a minha boca",
       "feedbackCorrect": "Nos dois textos, a criatura reconhece o limite.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não há lista de reis.",
+        "b": "Não se fala de templo."
       },
       "hint": "Compare a postura da criatura.",
       "learningObjective": "Relacionar Jó a Romanos.",
@@ -775,11 +775,11 @@
         },
         {
           "id": "b",
-          "text": "Eia"
+          "text": "batalha"
         },
         {
           "id": "c",
-          "text": "batalha"
+          "text": "Eia"
         }
       ],
       "correctOptionId": "a",
@@ -787,10 +787,10 @@
       "evidenceSpan": "Quando a trombeta soa",
       "feedbackCorrect": "Quando marca o momento.",
       "feedbackWrong": {
-        "b": "Eia é o grito do cavalo.",
-        "c": "Batalha é o que ele cheira."
+        "b": "Batalha é o que ele cheira.",
+        "c": "Eia é o grito do cavalo."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Note o marcador de tempo do soar da trombeta.",
       "learningObjective": "Reconhecer o marcador de tempo.",
       "evidence": [
         "Jó 39:25"
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sorte"
-        },
-        {
-          "id": "b",
           "text": "dobro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "amigos"
+        },
+        {
+          "id": "c",
+          "text": "sorte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "restaurou a sorte de Jó",
       "feedbackCorrect": "O objeto é a sorte.",
       "feedbackWrong": {
-        "b": "O dobro é o que ele deu depois.",
-        "c": "Os amigos são por quem Jó ora."
+        "a": "O dobro é o que ele deu depois.",
+        "b": "Os amigos são por quem Jó ora."
       },
       "hint": "Veja o objeto de restaurou.",
       "learningObjective": "Sustentar a restauração.",
@@ -930,11 +930,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus não deve explicações — e ainda assim restaura e ensina"
+          "text": "Restaura e ensina, sem explicar tudo"
         },
         {
           "id": "b",
-          "text": "Os amigos estavam teologicamente corretos"
+          "text": "A restauração veio sem qualquer oração"
         },
         {
           "id": "c",
@@ -942,7 +942,7 @@
         },
         {
           "id": "d",
-          "text": "A restauração veio sem qualquer oração"
+          "text": "Os amigos estavam teologicamente corretos"
         }
       ],
       "correctOptionId": "a",
@@ -950,9 +950,9 @@
       "evidenceSpan": "quando ele orava por seus amigos",
       "feedbackCorrect": "Criação, silêncio e restauração sustentam a leitura.",
       "feedbackWrong": {
-        "b": "42:7 nega isso.",
+        "b": "42:10 liga restauração e oração.",
         "c": "As perguntas de 40–41 expõem a impossibilidade.",
-        "d": "42:10 liga restauração e oração."
+        "d": "42:7 nega isso."
       },
       "hint": "Una criação e desfecho.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -998,7 +998,7 @@
       "feedbackWrong": {
         "default": "Comece pelo silêncio; a restauração fecha."
       },
-      "hint": "Siga: silêncio → Romanos → restauração.",
+      "hint": "Siga quem se cala e o bem que isso prepara.",
       "learningObjective": "Ver o fio da criatura.",
       "evidence": [
         "Jó 40:4",
@@ -1026,11 +1026,11 @@
         },
         {
           "id": "b",
-          "text": "metade"
+          "text": "nada"
         },
         {
           "id": "c",
-          "text": "nada"
+          "text": "metade"
         }
       ],
       "correctOptionId": "a",
@@ -1038,10 +1038,10 @@
       "evidenceSpan": "deu a Jó o dobro de tudo",
       "feedbackCorrect": "A palavra da abundância é dobro.",
       "feedbackWrong": {
-        "b": "O texto não diz metade.",
-        "c": "O texto não diz nada."
+        "b": "O texto não diz nada.",
+        "c": "O texto não diz metade."
       },
-      "hint": "Veja o que o Senhor deu.",
+      "hint": "Ele orava pelos amigos quando a sorte voltou.",
       "learningObjective": "Lembrar a medida da restauração.",
       "evidence": [
         "Jó 42:10"
@@ -1070,24 +1070,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar pelos que perseguem"
-        },
-        {
-          "id": "b",
           "text": "Lista de jejuns"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Conquista de cidades"
+        },
+        {
+          "id": "c",
+          "text": "Orar pelos que perseguem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando ele orava por seus amigos",
       "feedbackCorrect": "Nos dois textos, a oração alcança quem feriu.",
       "feedbackWrong": {
-        "b": "Não há lista de jejuns.",
-        "c": "Não se fala de conquista."
+        "a": "Não há lista de jejuns.",
+        "b": "Não se fala de conquista."
       },
       "hint": "Compare por quem se ora.",
       "learningObjective": "Ligar a intercessão a Mateus.",
@@ -1174,7 +1174,7 @@
       "feedbackWrong": {
         "default": "Comece pelo limite; a restauração fecha."
       },
-      "hint": "Siga: limite → Romanos → restauração.",
+      "hint": "Siga a superioridade e o cuidado que ela não impede.",
       "learningObjective": "Ver o fio do domínio.",
       "evidence": [
         "Jó 41:10",

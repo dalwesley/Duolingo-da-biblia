@@ -201,26 +201,26 @@
       "options": [
         {
           "id": "a",
-          "text": "carne"
+          "text": "desejos"
         },
         {
           "id": "b",
-          "text": "Senhor Jesus Cristo"
+          "text": "carne"
         },
         {
           "id": "c",
-          "text": "desejos"
+          "text": "Senhor Jesus Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "revistam-se do Senhor Jesus Cristo",
       "feedbackCorrect": "O revestir-se é de Cristo, não da carne.",
       "feedbackWrong": {
-        "a": "A carne é o que não se deve planejar.",
-        "c": "Os desejos da carne são rejeitados no fim."
+        "a": "Os desejos da carne são rejeitados no fim.",
+        "b": "A carne é o que não se deve planejar."
       },
-      "hint": "Leia o começo do versículo.",
+      "hint": "Note de quem a ordem manda se revestir, em contraste com a carne.",
       "learningObjective": "Identificar de quem se revestir.",
       "evidence": [
         "Romanos 13:14"
@@ -245,25 +245,25 @@
         },
         {
           "id": "b",
-          "text": "O mal"
-        },
-        {
-          "id": "c",
           "text": "A paz"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O bem"
+        },
+        {
+          "id": "d",
+          "text": "O mal"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O amor não faz o mal ao próximo",
       "feedbackCorrect": "Não fazer o mal ao próximo é o cumprimento da lei.",
       "feedbackWrong": {
         "a": "O texto não fala de oração aqui.",
-        "c": "Não é a paz o que o amor \"não faz\".",
-        "d": "O amor não se define por negar o bem."
+        "b": "Não é a paz o que o amor \"não faz\".",
+        "c": "O amor não se define por negar o bem."
       },
       "hint": "Leia a primeira frase.",
       "learningObjective": "Observar o que o amor recusa.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sono"
+          "text": "jejum"
         },
         {
           "id": "b",
-          "text": "jejum"
+          "text": "sono"
         },
         {
           "id": "c",
           "text": "culto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "já é hora de despertarmos do sono",
       "feedbackCorrect": "O tempo pede despertar, não permanência no sono.",
       "feedbackWrong": {
-        "b": "Não é jejum; é sono.",
+        "a": "Não é jejum; é sono.",
         "c": "Não é culto; é sono."
       },
       "hint": "Veja de que devemos despertar.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "Dívida permanente de amor"
+          "text": "Amor opcional e raro"
         },
         {
           "id": "c",
-          "text": "Amor opcional e raro"
+          "text": "Dívida permanente de amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "exceto o amor que têm uns pelos outros",
       "feedbackCorrect": "Tudo se paga, menos a dívida contínua do amor.",
       "feedbackWrong": {
         "a": "O texto destaca o amor, não só o dinheiro.",
-        "c": "O amor é a dívida que permanece."
+        "b": "O amor é a dívida que permanece."
       },
       "hint": "Veja a exceção da dívida.",
       "learningObjective": "Ligar 13:8 à dívida do amor.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cancela todos os mandamentos sem o amor"
+          "text": "Lista mandamentos sem ligação com o amor"
         },
         {
           "id": "b",
@@ -502,11 +502,11 @@
         },
         {
           "id": "c",
-          "text": "Lista mandamentos sem ligação com o amor"
+          "text": "Cancela todos os mandamentos sem o amor"
         },
         {
           "id": "d",
-          "text": "Explica que os mandamentos se resumem no amor ao próximo"
+          "text": "Os mandamentos se resumem no amor"
         }
       ],
       "correctOptionId": "d",
@@ -514,9 +514,9 @@
       "evidenceSpan": "tudo se resume nesta palavra: Amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "A lista de mandamentos desemboca no amor ao próximo.",
       "feedbackWrong": {
-        "a": "O amor cumpre, não cancela a lei.",
+        "a": "A lista se resume no amor.",
         "b": "O amor é o cumprimento da lei.",
-        "c": "A lista se resume no amor."
+        "c": "O amor cumpre, não cancela a lei."
       },
       "hint": "Veja a frase de resumo em 13:9.",
       "learningObjective": "Relacionar mandamentos e amor.",
@@ -575,35 +575,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Romanos 13:10, o cumprimento da lei é o ___.",
-      "prompt": "Em Romanos 13:10, o cumprimento da lei é o ___.",
-      "cue": "Em Romanos 13:10, o cumprimento da lei é o ___.",
+      "question": "Em Romanos 13:10, o que o amor não faz ao próximo?",
+      "prompt": "Em Romanos 13:10, o que o amor não faz ao próximo?",
+      "cue": "Em Romanos 13:10, o que o amor não faz ao próximo?",
       "verseRef": "Romanos 13:10",
       "passageText": "O amor não faz o mal ao próximo; assim, o cumprimento da lei é o amor.",
-      "template": "O ___ não faz o mal ao próximo; assim, o cumprimento da lei é o amor.",
+      "template": "O amor não faz o ___ ao próximo; assim, o cumprimento da lei é o amor.",
       "options": [
         {
           "id": "a",
-          "text": "medo"
+          "text": "bem"
         },
         {
           "id": "b",
-          "text": "orgulho"
+          "text": "mal"
         },
         {
           "id": "c",
-          "text": "amor"
+          "text": "favor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o cumprimento da lei é o amor",
-      "feedbackCorrect": "O amor é o cumprimento da lei.",
+      "feedbackCorrect": "O amor não faz o mal ao próximo.",
       "feedbackWrong": {
-        "a": "Não é medo; é amor.",
-        "b": "Não é orgulho; é amor."
+        "a": "O texto não diz que o amor evita o bem.",
+        "c": "Não é favor; é outra palavra."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o que o amor se recusa a fazer ao próximo.",
       "learningObjective": "Lembrar o que cumpre a lei.",
       "evidence": [
         "Romanos 13:10"
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar o próximo como a si"
+          "text": "Ignorar o próximo"
         },
         {
           "id": "b",
-          "text": "Amar só a si mesmo"
+          "text": "Amar o próximo como a si"
         },
         {
           "id": "c",
-          "text": "Ignorar o próximo"
+          "text": "Amar só a si mesmo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "Paulo resume a lei com a palavra antiga do amor ao próximo.",
       "feedbackWrong": {
-        "b": "O padrão inclui o próximo.",
-        "c": "Os dois textos mandam amar."
+        "a": "Os dois textos mandam amar.",
+        "c": "O padrão inclui o próximo."
       },
       "hint": "Compare a frase do amor ao próximo.",
       "learningObjective": "Relacionar Romanos 13 e Levítico 19.",
@@ -708,7 +708,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cumprido a lei"
+          "text": "uns pelos outros"
         },
         {
           "id": "b",
@@ -716,18 +716,18 @@
         },
         {
           "id": "c",
-          "text": "uns pelos outros"
+          "text": "cumprido a lei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem ama o próximo tem cumprido a lei",
       "feedbackCorrect": "Amar o próximo é cumprir a lei.",
       "feedbackWrong": {
-        "b": "\"Devendo nada\" introduz a dívida; o resultado está no fim.",
-        "c": "Isso descreve a direção do amor, não o resultado."
+        "a": "Isso descreve a direção do amor, não o resultado.",
+        "b": "\"Devendo nada\" introduz a dívida; o resultado está no fim."
       },
-      "hint": "Procure o fim do versículo.",
+      "hint": "Note o que quem ama o próximo já realizou.",
       "learningObjective": "Sustentar com o texto o cumprimento da lei.",
       "evidence": [
         "Romanos 13:8"
@@ -752,7 +752,7 @@
         },
         {
           "id": "b",
-          "text": "Revestir-se de Cristo sem cuidar do próximo"
+          "text": "O amor dispensa deixar as obras das trevas"
         },
         {
           "id": "c",
@@ -760,7 +760,7 @@
         },
         {
           "id": "d",
-          "text": "O amor dispensa deixar as obras das trevas"
+          "text": "Revestir-se de Cristo sem cuidar do próximo"
         }
       ],
       "correctOptionId": "c",
@@ -769,8 +769,8 @@
       "feedbackCorrect": "Amor que cumpre a lei e vida revestida de Cristo cabem juntos.",
       "feedbackWrong": {
         "a": "13:14 rejeita planos para a carne.",
-        "b": "13:8–10 centra o amor ao próximo.",
-        "d": "13:12 manda abandonar as trevas."
+        "b": "13:12 manda abandonar as trevas.",
+        "d": "13:8–10 centra o amor ao próximo."
       },
       "hint": "Una 13:8–10 e 13:12–14.",
       "learningObjective": "Escolher a leitura que une amor e revestir-se.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo amor; revestir-se de Cristo fecha."
       },
-      "hint": "Siga 8–10 → 11–12 → 14.",
+      "hint": "Note como o amor que cumpre a lei pede vigília e revestir-se de Cristo.",
       "learningObjective": "Ver o encadeamento do trecho.",
       "evidence": [
         "Romanos 13:8",
@@ -844,11 +844,11 @@
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "Nazareno"
         },
         {
           "id": "c",
-          "text": "império"
+          "text": "Mestre"
         }
       ],
       "correctOptionId": "a",
@@ -856,8 +856,8 @@
       "evidenceSpan": "revistam-se do Senhor Jesus Cristo",
       "feedbackCorrect": "O termo final carrega a identidade nova.",
       "feedbackWrong": {
-        "b": "Não é templo; é Cristo.",
-        "c": "Não é império; é Cristo."
+        "b": "Não é \"Nazareno\". O versículo diz \"Cristo\": revistam-se do Senhor Jesus Cristo.",
+        "c": "Não é \"Mestre\". O versículo diz \"Cristo\": revistam-se do Senhor Jesus Cristo."
       },
       "hint": "Complete o nome.",
       "learningObjective": "Lembrar de quem se revestir.",
@@ -888,23 +888,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O amor ignora o próximo"
+          "text": "A lei se cumpre no amor"
         },
         {
           "id": "b",
-          "text": "A lei se cumpre no amor"
+          "text": "O amor ignora o próximo"
         },
         {
           "id": "c",
           "text": "A lei anula o amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quem ama o próximo tem cumprido a lei",
       "feedbackCorrect": "Nos dois textos, amar o próximo cumpre a lei.",
       "feedbackWrong": {
-        "a": "O próximo é o alvo do amor.",
+        "b": "O próximo é o alvo do amor.",
         "c": "O amor cumpre a lei, não a anula."
       },
       "hint": "Compare o cumprimento da lei.",

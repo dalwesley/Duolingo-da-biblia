@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 17:1: melhor é o bocado seco com tranquilidade."
       },
-      "hint": "Compare as duas metades.",
+      "hint": "Repare na paz junto do bocado seco.",
       "learningObjective": "Observar a preferência pela paz.",
       "evidence": [
         "Provérbios 17:1"
@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "o SENHOR"
+          "text": "crisol"
         },
         {
           "id": "b",
-          "text": "crisol"
+          "text": "o SENHOR"
         },
         {
           "id": "c",
           "text": "prata"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o SENHOR é quem prova os corações",
       "feedbackCorrect": "Quem prova os corações é o SENHOR.",
       "feedbackWrong": {
-        "b": "Crisol é para a prata.",
+        "a": "Crisol é para a prata.",
         "c": "Prata é o que o crisol prova."
       },
       "hint": "Sujeito da segunda metade.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O amor"
+          "text": "As contendas"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "A punição"
+          "text": "O amor"
         },
         {
           "id": "d",
-          "text": "As contendas"
+          "text": "A punição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem encobre a transgressão procura o amor",
       "feedbackCorrect": "Encobrir a transgressão procura o amor.",
       "feedbackWrong": {
+        "a": "Contendas são de 17:1.",
         "b": "Separar é de quem expõe.",
-        "c": "Punição aparece em 17:5.",
-        "d": "Contendas são de 17:1."
+        "d": "Punição aparece em 17:5."
       },
       "hint": "Objeto de procura.",
       "learningObjective": "Observar o fruto de encobrir.",
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tranquilidade"
-        },
-        {
-          "id": "b",
           "text": "contendas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "iguarias"
+        },
+        {
+          "id": "c",
+          "text": "tranquilidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bocado seco e tranquilidade",
       "feedbackCorrect": "Tranquilidade completa o bem do bocado seco.",
       "feedbackWrong": {
-        "b": "Contendas são o contraste negativo.",
-        "c": "Iguarias estão na casa com briga."
+        "a": "Contendas são o contraste negativo.",
+        "b": "Iguarias estão na casa com briga."
       },
-      "hint": "Palavra após \"e\".",
+      "hint": "Note o que vem junto ao bocado seco.",
       "learningObjective": "Lembrar o bem do bocado seco.",
       "evidence": [
         "Provérbios 17:1"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz vale mais que banquete"
+          "text": "Iguarias sem custo"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Iguarias sem custo"
+          "text": "Paz vale mais que banquete"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Melhor é um bocado seco e tranquilidade",
       "feedbackCorrect": "O bocado com paz liga o versículo ao tema da cena.",
       "feedbackWrong": {
-        "b": "Briga é o contraste negativo.",
-        "c": "Há custo: contendas."
+        "a": "Há custo: contendas.",
+        "b": "Briga é o contraste negativo."
       },
       "hint": "Veja o que é chamado melhor.",
       "learningObjective": "Ligar 17:1 à paz.",
@@ -477,7 +477,7 @@
         "b": "Amor é o que se procura ao encobrir.",
         "c": "Transgressão é o objeto."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Lembre onde o amor buscado se separa.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 17:9"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Zombar do pobre ofende ao Criador"
-        },
-        {
-          "id": "b",
           "text": "Zombar do pobre agrada a Deus"
         },
         {
+          "id": "b",
+          "text": "Zombar do pobre ofende ao Criador"
+        },
+        {
           "id": "c",
-          "text": "Alegria na calamidade não tem juízo"
+          "text": "O pobre não tem Criador"
         },
         {
           "id": "d",
-          "text": "O pobre não tem Criador"
+          "text": "Alegria na calamidade não tem juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "zomba do pobre ofende ao seu Criador",
       "feedbackCorrect": "Zombar ofende ao Criador; alegrar-se na calamidade tem punição.",
       "feedbackWrong": {
-        "b": "Ofende, não agrada.",
-        "c": "Há punição.",
-        "d": "O texto aponta ao Criador."
+        "a": "Ofende, não agrada.",
+        "c": "O texto aponta ao Criador.",
+        "d": "Há punição."
       },
       "hint": "Veja o verbo ligado a zomba.",
       "learningObjective": "Relacionar pobre e Criador.",
@@ -594,11 +594,11 @@
         },
         {
           "id": "b",
-          "text": "procura"
+          "text": "prova"
         },
         {
           "id": "c",
-          "text": "prova"
+          "text": "procura"
         }
       ],
       "correctOptionId": "a",
@@ -606,8 +606,8 @@
       "evidenceSpan": "quem a expõe separa os melhores amigos",
       "feedbackCorrect": "\"Separa\" carrega o resultado de expor a falta.",
       "feedbackWrong": {
-        "b": "Procurar é de quem encobre.",
-        "c": "Provar é do SENHOR em 17:3."
+        "b": "Provar é do SENHOR em 17:3.",
+        "c": "Procurar é de quem encobre."
       },
       "hint": "Verbo da segunda metade.",
       "learningObjective": "Lembrar o efeito de expor.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amor cobre pecados"
+          "text": "Amizade sem cuidado"
         },
         {
           "id": "b",
-          "text": "Expor como virtude"
+          "text": "Amor cobre pecados"
         },
         {
           "id": "c",
-          "text": "Amizade sem cuidado"
+          "text": "Expor como virtude"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quem encobre a transgressão procura o amor",
       "feedbackCorrect": "Encobrir e cobrir apontam o amor que guarda.",
       "feedbackWrong": {
-        "b": "Expor separa amigos.",
-        "c": "Há cuidado explícito com a falta."
+        "a": "Há cuidado explícito com a falta.",
+        "c": "Expor separa amigos."
       },
       "hint": "Compare o papel do amor.",
       "learningObjective": "Cruzar amor que encobre.",
@@ -718,11 +718,11 @@
         },
         {
           "id": "b",
-          "text": "calamidade"
+          "text": "punição"
         },
         {
           "id": "c",
-          "text": "punição"
+          "text": "calamidade"
         }
       ],
       "correctOptionId": "a",
@@ -730,8 +730,8 @@
       "evidenceSpan": "ofende ao seu Criador",
       "feedbackCorrect": "Zombar do pobre ofende ao seu Criador.",
       "feedbackWrong": {
-        "b": "Calamidade é o outro pecado.",
-        "c": "Punição é o resultado da alegria na calamidade."
+        "b": "Punição é o resultado da alegria na calamidade.",
+        "c": "Calamidade é o outro pecado."
       },
       "hint": "Objeto de ofende.",
       "learningObjective": "Sustentar a ofensa ao Criador.",
@@ -754,7 +754,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz e lealdade valem mais que banquete e exposição cruel"
+          "text": "Zombar do pobre não toca a Deus"
         },
         {
           "id": "b",
@@ -762,21 +762,21 @@
         },
         {
           "id": "c",
-          "text": "Zombar do pobre não toca a Deus"
+          "text": "Expor a falta do amigo sempre une"
         },
         {
           "id": "d",
-          "text": "Expor a falta do amigo sempre une"
+          "text": "Paz e lealdade vencem banquete cruel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Melhor é um bocado seco e tranquilidade",
       "feedbackCorrect": "Paz, prova e amor que encobre percorrem o capítulo.",
       "feedbackWrong": {
+        "a": "17:5 liga zombar ao Criador.",
         "b": "17:1 rejeita contendas na mesa.",
-        "c": "17:5 liga zombar ao Criador.",
-        "d": "17:9 diz que expor separa."
+        "c": "17:9 diz que expor separa."
       },
       "hint": "Una paz, pobre e amor.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "prova"
+          "text": "zomba"
         },
         {
           "id": "b",
-          "text": "esconde"
+          "text": "prova"
         },
         {
           "id": "c",
-          "text": "zomba"
+          "text": "esconde"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o SENHOR é quem prova os corações",
       "feedbackCorrect": "\"Prova\" carrega a ação divina sobre o coração.",
       "feedbackWrong": {
-        "b": "Não há esconder aqui.",
-        "c": "Zombar é do homem contra o pobre."
+        "a": "Zombar é do homem contra o pobre.",
+        "c": "Não há esconder aqui."
       },
       "hint": "Verbo ligado aos corações.",
       "learningObjective": "Lembrar a prova divina.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "Corações sem exame"
+          "text": "Prova só de metais"
         },
         {
           "id": "c",
-          "text": "Prova só de metais"
+          "text": "Corações sem exame"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "o SENHOR é quem prova os corações",
       "feedbackCorrect": "Os dois textos afirmam a prova divina do coração.",
       "feedbackWrong": {
-        "b": "Há prova explícita.",
-        "c": "O foco é o coração, não só o metal."
+        "b": "O foco é o coração, não só o metal.",
+        "c": "Há prova explícita."
       },
       "hint": "Compare quem prova o coração.",
       "learningObjective": "Ligar a prova dos corações.",

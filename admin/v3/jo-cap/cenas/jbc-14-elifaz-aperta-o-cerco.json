@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "água"
+          "text": "homem"
         },
         {
           "id": "c",
-          "text": "homem"
+          "text": "água"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "bebe a iniquidade como água",
       "feedbackCorrect": "O homem bebe a iniquidade.",
       "feedbackWrong": {
-        "b": "Água é a comparação.",
-        "c": "Homem é quem bebe."
+        "b": "Homem é quem bebe.",
+        "c": "Água é a comparação."
       },
       "hint": "Veja o objeto de bebe.",
       "learningObjective": "Identificar o que se bebe.",
@@ -269,7 +269,7 @@
         "c": "Não diz esquecido.",
         "d": "Não diz coroado."
       },
-      "hint": "Leia o começo do versículo.",
+      "hint": "Repare no estado diário do ímpio.",
       "learningObjective": "Observar o tormento do ímpio.",
       "evidence": [
         "Jó 15:20"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Teologia que vira ataque"
-        },
-        {
-          "id": "b",
           "text": "Consolo sem acusação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vitória fácil de Jó"
+        },
+        {
+          "id": "c",
+          "text": "Teologia que vira ataque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estendeu a mão contra Deus",
       "feedbackCorrect": "A mão estendida é a ponta do ataque.",
       "feedbackWrong": {
-        "b": "Não há consolo puro aqui.",
-        "c": "Não há vitória fácil."
+        "a": "Não há consolo puro aqui.",
+        "b": "Não há vitória fácil."
       },
       "hint": "Pense no alvo da acusação.",
       "learningObjective": "Ligar o versículo ao ataque.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "Releia 15:15–16."
       },
-      "hint": "Compare céus e homem.",
+      "hint": "Deus não confia nos santos; o homem bebe iniquidade.",
       "learningObjective": "Compreender o contraste.",
       "evidence": [
         "Jó 15:15–16"
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "Deus"
         },
         {
           "id": "b",
-          "text": "mão"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "mão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque estendeu a mão",
       "feedbackCorrect": "Porque introduz a causa.",
       "feedbackWrong": {
-        "b": "Mão é o que foi estendido.",
-        "c": "Deus é contra quem a mão se estende."
+        "a": "Deus é contra quem a mão se estende.",
+        "c": "Mão é o que foi estendido."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Lembre o motivo do gesto contra o Todo-Poderoso.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "Jó 15:25"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aplica a impureza humana ao retrato acusador do ímpio"
-        },
-        {
-          "id": "b",
-          "text": "Nega que o homem beba iniquidade"
-        },
-        {
-          "id": "c",
           "text": "Consola Jó sem qualquer ataque"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Afirma que o ímpio nunca sofre"
+        },
+        {
+          "id": "c",
+          "text": "Nega que o homem beba iniquidade"
+        },
+        {
+          "id": "d",
+          "text": "Impureza humana vira acusação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Todos os dias o ímpio é atormentado",
       "feedbackCorrect": "Da impureza geral ao retrato que aperta Jó.",
       "feedbackWrong": {
-        "b": "15:16 afirma a iniquidade.",
-        "c": "O tom é de ataque.",
-        "d": "15:20 fala de tormento."
+        "a": "O tom é de ataque.",
+        "b": "15:20 fala de tormento.",
+        "c": "15:16 afirma a iniquidade."
       },
       "hint": "Una o começo e o fim.",
       "learningObjective": "Relacionar impureza e ataque.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela impureza."
       },
-      "hint": "Pense: impureza → retrato → acusação.",
+      "hint": "Siga o juízo amplo e o caso em que ele se aperta.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 15:14–25"
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mão"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "mão"
         },
         {
           "id": "c",
           "text": "altar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estendeu a mão contra Deus",
       "feedbackCorrect": "A palavra é mão.",
       "feedbackWrong": {
-        "b": "Não há paz.",
+        "a": "Não há paz.",
         "c": "Não há altar."
       },
       "hint": "Veja o objeto de estendeu.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém é justo"
-        },
-        {
-          "id": "b",
           "text": "Lista de reis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Templo sem véu"
+        },
+        {
+          "id": "c",
+          "text": "Ninguém é justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que seja justo?",
       "feedbackCorrect": "Nos dois textos, a justiça humana é questionada.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não há lista de reis.",
+        "b": "Não se fala de templo."
       },
       "hint": "Compare a pergunta sobre justiça.",
       "learningObjective": "Relacionar Elifaz a Romanos.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "como água"
+          "text": "corrupto"
         },
         {
           "id": "b",
-          "text": "Quanto menos"
+          "text": "como água"
         },
         {
           "id": "c",
-          "text": "corrupto"
+          "text": "Quanto menos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "bebe a iniquidade como água",
       "feedbackCorrect": "Beber como água sustenta a gravidade.",
       "feedbackWrong": {
-        "b": "Quanto menos introduz a comparação.",
-        "c": "Corrupto descreve o homem."
+        "a": "Corrupto descreve o homem.",
+        "c": "Quanto menos introduz a comparação."
       },
       "hint": "Veja a comparação do beber.",
       "learningObjective": "Sustentar a leitura da impureza.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando a teologia vira ataque, o sofredor fica sem ar"
+          "text": "A tradição dos sábios absolve Jó"
         },
         {
           "id": "b",
@@ -760,21 +760,21 @@
         },
         {
           "id": "c",
-          "text": "O ímpio nunca é atormentado"
+          "text": "O discurso vira ataque sufocante"
         },
         {
           "id": "d",
-          "text": "A tradição dos sábios absolve Jó"
+          "text": "O ímpio nunca é atormentado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estendeu a mão contra Deus",
       "feedbackCorrect": "O cerco do discurso sustenta essa leitura.",
       "feedbackWrong": {
+        "a": "A tradição é usada para apertar.",
         "b": "O tom é de acusação.",
-        "c": "15:20 fala de tormento.",
-        "d": "A tradição é usada para apertar."
+        "d": "15:20 fala de tormento."
       },
       "hint": "Una impureza e acusação.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Elifaz."
       },
-      "hint": "Siga: Elifaz → Paulo → Salmo.",
+      "hint": "Siga a dúvida sobre o homem e o que outros textos respondem.",
       "learningObjective": "Ver o fio da impureza.",
       "evidence": [
         "Jó 15:14",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pronto para ouvir"
-        },
-        {
-          "id": "b",
           "text": "Lista de leis"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Conquista de terras"
+        },
+        {
+          "id": "c",
+          "text": "Pronto para ouvir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ouça-me, e eu te mostrarei",
       "feedbackCorrect": "Nos dois textos, ouvir vem antes de falar.",
       "feedbackWrong": {
-        "b": "Não há lista de leis.",
-        "c": "Não se fala de conquista."
+        "a": "Não há lista de leis.",
+        "b": "Não se fala de conquista."
       },
       "hint": "Compare o pedido de ouvir.",
       "learningObjective": "Ligar o ouvir a Tiago.",

@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nu"
+          "text": "Sheol"
         },
         {
           "id": "b",
-          "text": "Sheol"
+          "text": "nu"
         },
         {
           "id": "c",
           "text": "abismo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Sheol está nu diante dele",
       "feedbackCorrect": "O Sheol está nu.",
       "feedbackWrong": {
-        "b": "Sheol é o sujeito.",
+        "a": "Sheol é o sujeito.",
         "c": "Abismo é o que não tem cobertura."
       },
       "hint": "Veja o predicado.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sobre o nada"
+          "text": "Sobre colunas humanas"
         },
         {
           "id": "b",
-          "text": "Sobre colunas humanas"
+          "text": "Sobre o nada"
         },
         {
           "id": "c",
@@ -260,16 +260,16 @@
           "text": "Sobre o trovão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pairar sobre o nada",
       "feedbackCorrect": "A terra paira sobre o nada.",
       "feedbackWrong": {
-        "b": "Não há colunas humanas.",
+        "a": "Não há colunas humanas.",
         "c": "Sheol está em 26:6.",
         "d": "Trovão está em 26:14."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Veja o apoio que a terra não tem.",
       "learningObjective": "Observar a terra.",
       "evidence": [
         "Jó 26:7"
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "bordas"
+          "text": "trovão"
         },
         {
           "id": "c",
-          "text": "trovão"
+          "text": "bordas"
         }
       ],
       "correctOptionId": "a",
@@ -351,10 +351,10 @@
       "evidenceSpan": "faz a terra pairar sobre o nada",
       "feedbackCorrect": "A palavra é pairar.",
       "feedbackWrong": {
-        "b": "Bordas está em 26:14.",
-        "c": "Trovão está em 26:14."
+        "b": "Trovão está em 26:14.",
+        "c": "Bordas está em 26:14."
       },
-      "hint": "Veja o verbo.",
+      "hint": "O norte é estendido sobre o vazio.",
       "learningObjective": "Lembrar o verbo.",
       "evidence": [
         "Jó 26:7"
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Domínio humano total"
+          "text": "Silêncio sem obras"
         },
         {
           "id": "c",
-          "text": "Silêncio sem obras"
+          "text": "Domínio humano total"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "o trovão de seu poder",
       "feedbackCorrect": "Há sussurro; o poder ultrapassa.",
       "feedbackWrong": {
-        "b": "Ninguém compreende o trovão.",
-        "c": "Há obras e sussurro."
+        "b": "Há obras e sussurro.",
+        "c": "Ninguém compreende o trovão."
       },
       "hint": "Pense no trovão.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "false": "Una 26:8 e 26:12."
       },
-      "hint": "Veja águas e mar.",
+      "hint": "Nuvens densas não se rompem; a altivez inimiga desaba.",
       "learningObjective": "Compreender o poder.",
       "evidence": [
         "Jó 26:8"
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "sussurro"
+          "text": "bordas"
         },
         {
           "id": "c",
-          "text": "bordas"
+          "text": "sussurro"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "Mas quem poderá compreender",
       "feedbackCorrect": "Mas introduz o contraste.",
       "feedbackWrong": {
-        "b": "Sussurro é o que se ouviu.",
-        "c": "Bordas são o alcance limitado."
+        "b": "Bordas são o alcance limitado.",
+        "c": "Sussurro é o que se ouviu."
       },
       "hint": "Procure o marcador.",
       "learningObjective": "Reconhecer o marcador.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Sheol."
       },
-      "hint": "Pense: Sheol → criação → bordas.",
+      "hint": "Note o que o poder revela e o que escapa.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 26:5–6"
@@ -592,11 +592,11 @@
         },
         {
           "id": "b",
-          "text": "Sheol"
+          "text": "rochedo"
         },
         {
           "id": "c",
-          "text": "pairar"
+          "text": "céu"
         }
       ],
       "correctOptionId": "a",
@@ -604,8 +604,8 @@
       "evidenceSpan": "fende o mar",
       "feedbackCorrect": "A palavra é mar.",
       "feedbackWrong": {
-        "b": "Sheol está em 26:6.",
-        "c": "Pairar está em 26:7."
+        "b": "Não é \"rochedo\". O versículo diz \"mar\": fende o mar.",
+        "c": "Não é \"céu\". O versículo diz \"mar\": fende o mar."
       },
       "hint": "Veja o objeto de fende.",
       "learningObjective": "Lembrar o mar.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Terra fundada por Deus"
+          "text": "Templo sem altar"
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Terra fundada por Deus"
         },
         {
           "id": "c",
-          "text": "Templo sem altar"
+          "text": "Lista de reis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faz a terra pairar sobre o nada",
       "feedbackCorrect": "Nos dois textos, Deus sustenta a terra.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "c": "Não há lista de reis."
       },
       "hint": "Compare a terra.",
       "learningObjective": "Relacionar Jó ao Salmo.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "seus caminhos"
+          "text": "Eis que"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "Eis que"
+          "text": "seus caminhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "apenas as bordas de seus caminhos",
       "feedbackCorrect": "As bordas limitam o ouvido.",
       "feedbackWrong": {
-        "b": "Sussurro é o que se ouviu.",
-        "c": "Eis que introduz a declaração."
+        "a": "Eis que introduz a declaração.",
+        "b": "Sussurro é o que se ouviu."
       },
       "hint": "Veja o objeto de apenas.",
       "learningObjective": "Sustentar a leitura das bordas.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesmo o trovão é só a beira dos caminhos de Deus"
+          "text": "Não há obras de Deus no mar"
         },
         {
           "id": "b",
-          "text": "O Sheol está oculto a Deus"
-        },
-        {
-          "id": "c",
           "text": "O homem compreende todo o poder"
         },
         {
+          "id": "c",
+          "text": "O Sheol está oculto a Deus"
+        },
+        {
           "id": "d",
-          "text": "Não há obras de Deus no mar"
+          "text": "O trovão é só a beira do poder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o trovão de seu poder",
       "feedbackCorrect": "Bordas e trovão sustentam a leitura.",
       "feedbackWrong": {
-        "b": "26:6 diz que está nu.",
-        "c": "26:14 pergunta quem compreende.",
-        "d": "26:12 fende o mar."
+        "a": "26:12 fende o mar.",
+        "b": "26:14 pergunta quem compreende.",
+        "c": "26:6 diz que está nu."
       },
       "hint": "Una 26:6 e 26:14.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó."
       },
-      "hint": "Siga: Jó → Isaías → Romanos.",
+      "hint": "Compare o que ninguém mede por inteiro.",
       "learningObjective": "Ver o fio do poder.",
       "evidence": [
         "Jó 26:14",
@@ -844,26 +844,26 @@
       "options": [
         {
           "id": "a",
-          "text": "trovão"
+          "text": "pairar"
         },
         {
           "id": "b",
-          "text": "nu"
+          "text": "trovão"
         },
         {
           "id": "c",
-          "text": "pairar"
+          "text": "nu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o trovão de seu poder",
       "feedbackCorrect": "O termo é trovão.",
       "feedbackWrong": {
-        "b": "Nu está em 26:6.",
-        "c": "Pairar está em 26:7."
+        "a": "Pairar está em 26:7.",
+        "c": "Nu está em 26:6."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o que fica além do sussurro leve.",
       "learningObjective": "Lembrar o termo teológico.",
       "evidence": [
         "Jó 26:14"

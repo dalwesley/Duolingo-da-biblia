@@ -201,11 +201,11 @@
         },
         {
           "id": "b",
-          "text": "Abraão"
+          "text": "Davi"
         },
         {
           "id": "c",
-          "text": "Davi"
+          "text": "Abraão"
         }
       ],
       "correctOptionId": "a",
@@ -213,8 +213,8 @@
       "evidenceSpan": "genealogia de Jesus Cristo, que é filho de Davi",
       "feedbackCorrect": "A genealogia é de Jesus Cristo; Davi e Abraão são os pais nomeados.",
       "feedbackWrong": {
-        "b": "Abraão é o outro pai; o filho nomeado é Jesus Cristo.",
-        "c": "Davi é o pai citado, não quem o título chama de filho dele."
+        "b": "Davi é o pai citado, não quem o título chama de filho dele.",
+        "c": "Abraão é o outro pai; o filho nomeado é Jesus Cristo."
       },
       "hint": "Procure o nome próprio no começo do versículo.",
       "learningObjective": "Identificar de quem é a genealogia aberta em Mateus 1:1.",
@@ -237,29 +237,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jessé, pai do rei Davi"
-        },
-        {
-          "id": "b",
-          "text": "Obede, na geração de Rute"
-        },
-        {
-          "id": "c",
           "text": "Salmon, pai de Boaz"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Jessé, pai do rei Davi"
+        },
+        {
+          "id": "c",
           "text": "O rei Davi, da mulher de Urias"
+        },
+        {
+          "id": "d",
+          "text": "Obede, na geração de Rute"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o rei Davi gerou Salomão, da mulher de Urias",
       "feedbackCorrect": "O rei Davi gerou Salomão, e o texto liga essa geração à mulher de Urias.",
       "feedbackWrong": {
-        "a": "Jessé gerou o rei Davi; Salomão vem na frase seguinte.",
-        "b": "Obede está na geração de Rute, bem antes de Salomão.",
-        "c": "Salmon gerou Boaz; Salomão só aparece com Davi."
+        "a": "Salmon gerou Boaz; Salomão só aparece com Davi.",
+        "b": "Jessé gerou o rei Davi; Salomão vem na frase seguinte.",
+        "d": "Obede está na geração de Rute, bem antes de Salomão."
       },
       "hint": "Veja o nome de quem gerou Salomão.",
       "learningObjective": "Identificar quem o texto diz que gerou Salomão.",
@@ -327,23 +327,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tamar"
+          "text": "Raabe"
         },
         {
           "id": "b",
-          "text": "Raabe"
+          "text": "Tamar"
         },
         {
           "id": "c",
           "text": "Rute"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Judá gerou de Tamar a Pérez e a Zera",
       "feedbackCorrect": "Judá gerou Pérez e Zera de Tamar, a primeira mulher nomeada.",
       "feedbackWrong": {
-        "b": "Raabe entra com Salmon, não com Judá.",
+        "a": "Raabe entra com Salmon, não com Judá.",
         "c": "Rute entra com Boaz, não com Judá."
       },
       "hint": "Veja o nome da mulher nesse versículo.",
@@ -375,7 +375,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o filho de Salomão"
+          "text": "Filho de Davi e Abraão"
         },
         {
           "id": "b",
@@ -383,16 +383,16 @@
         },
         {
           "id": "c",
-          "text": "Filho de Davi e Abraão"
+          "text": "Só o filho de Salomão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "filho de Davi e filho de Abraão",
       "feedbackCorrect": "Jesus é filho de Davi e de Abraão, os dois extremos da lista.",
       "feedbackWrong": {
-        "a": "Salomão vem depois; o título liga Jesus a Davi e a Abraão.",
-        "b": "O título nomeia dois pais; Jesus não surge sem família."
+        "b": "O título nomeia dois pais; Jesus não surge sem família.",
+        "c": "Salomão vem depois; o título liga Jesus a Davi e a Abraão."
       },
       "hint": "Veja os dois pais nomeados no título.",
       "learningObjective": "Ligar o título de Mateus 1:1 aos dois extremos da lista.",
@@ -450,7 +450,7 @@
       "options": [
         {
           "id": "a",
-          "text": "gerou"
+          "text": "Judá"
         },
         {
           "id": "b",
@@ -458,16 +458,16 @@
         },
         {
           "id": "c",
-          "text": "Judá"
+          "text": "gerou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Abraão gerou Isaque",
       "feedbackCorrect": "Esse verbo liga cada pai ao filho ao longo da lista.",
       "feedbackWrong": {
-        "b": "Abraão é o primeiro pai, não o elo entre as gerações.",
-        "c": "Judá é um nome no fim; o elo entre os nomes é outro."
+        "a": "Judá é um nome no fim; o elo entre os nomes é outro.",
+        "b": "Abraão é o primeiro pai, não o elo entre as gerações."
       },
       "hint": "É o verbo repetido entre um nome e outro.",
       "learningObjective": "Reconhecer o verbo que marca a passagem de uma geração à outra.",
@@ -490,29 +490,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Raabe e Rute ficam de fora dessa descendência."
-        },
-        {
-          "id": "b",
-          "text": "Jessé abre a lista e Salmon fica no fim."
-        },
-        {
-          "id": "c",
           "text": "Obede gera Boaz, e Salmon nasce por último."
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A linha desce de Salmon a Boaz, a Obede e a Jessé."
+        },
+        {
+          "id": "c",
+          "text": "Raabe e Rute ficam de fora dessa descendência."
+        },
+        {
+          "id": "d",
+          "text": "Jessé abre a lista e Salmon fica no fim."
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Salmon gerou de Raabe a Boaz; este, de Rute, gerou a Obede; e Obede gerou a Jessé",
       "feedbackCorrect": "Salmon gera Boaz, Boaz gera Obede, e Obede gera Jessé.",
       "feedbackWrong": {
-        "a": "Raabe e Rute são nomeadas nessa descida, não ficam de fora.",
-        "b": "A ordem não volta: Salmon está no início e Jessé no fim.",
-        "c": "Obede vem depois de Boaz; Salmon abre o versículo."
+        "a": "Obede vem depois de Boaz; Salmon abre o versículo.",
+        "c": "Raabe e Rute são nomeadas nessa descida, não ficam de fora.",
+        "d": "A ordem não volta: Salmon está no início e Jessé no fim."
       },
       "hint": "Siga os nascimentos do mais antigo ao mais novo.",
       "learningObjective": "Compreender a sequência de Salmon até Jessé.",
@@ -582,7 +582,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Obede"
+          "text": "Urias"
         },
         {
           "id": "b",
@@ -590,16 +590,16 @@
         },
         {
           "id": "c",
-          "text": "Urias"
+          "text": "Obede"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "da mulher de Urias",
       "feedbackCorrect": "O texto liga Salomão à mulher de Urias.",
       "feedbackWrong": {
-        "a": "Obede vem antes de Jessé; o último nome é outro.",
-        "b": "Jessé é pai de Davi, não o nome no fim do versículo."
+        "b": "Jessé é pai de Davi, não o nome no fim do versículo.",
+        "c": "Obede vem antes de Jessé; o último nome é outro."
       },
       "hint": "Leia o último nome do versículo.",
       "learningObjective": "Reconhecer de quem é a mulher ligada ao nascimento de Salomão.",
@@ -706,11 +706,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jessé"
+          "text": "rei Davi"
         },
         {
           "id": "b",
-          "text": "rei Davi"
+          "text": "Jessé"
         },
         {
           "id": "c",
@@ -722,8 +722,8 @@
       "evidenceSpan": "mulher de Urias",
       "feedbackCorrect": "Além de Davi, o texto nomeia a mulher de Urias com Salomão.",
       "feedbackWrong": {
-        "a": "Jessé gerou Davi; não é ele quem o texto liga a Salomão.",
-        "b": "O rei Davi é o pai; a pergunta pede quem mais é nomeado."
+        "a": "O rei Davi é o pai; a pergunta pede quem mais é nomeado.",
+        "b": "Jessé gerou Davi; não é ele quem o texto liga a Salomão."
       },
       "hint": "Olhe a expressão que fecha o versículo.",
       "learningObjective": "Localizar o trecho que identifica a mãe de Salomão.",
@@ -746,29 +746,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A lista omite as mulheres e guarda só os pais."
-        },
-        {
-          "id": "b",
           "text": "Rute é mãe de Davi, e Raabe é mãe de Salomão."
         },
         {
+          "id": "b",
+          "text": "A lista omite as mulheres e guarda só os pais."
+        },
+        {
           "id": "c",
-          "text": "Raabe, Rute e a mulher de Urias fazem parte dessa família."
+          "text": "A mulher de Urias é a mãe do rei Davi."
         },
         {
           "id": "d",
-          "text": "A mulher de Urias é a mãe do rei Davi."
+          "text": "Raabe, Rute e a mulher de Urias fazem parte dessa família."
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "de Raabe a Boaz; este, de Rute, gerou a Obede; e Obede gerou a Jessé; E Jessé gerou o rei Davi; e o rei Davi gerou Salomão, da mulher de Urias",
       "feedbackCorrect": "O trecho nomeia Raabe, Rute e a mulher de Urias na família do rei.",
       "feedbackWrong": {
-        "a": "Esses nomes estão na lista; o texto não os deixa de fora.",
-        "b": "Rute está com Obede, e Raabe com Boaz, não com Davi nem Salomão.",
-        "d": "Quem gera Davi é Jessé; a mulher de Urias é ligada a Salomão."
+        "a": "Rute está com Obede, e Raabe com Boaz, não com Davi nem Salomão.",
+        "b": "Esses nomes estão na lista; o texto não os deixa de fora.",
+        "c": "Quem gera Davi é Jessé; a mulher de Urias é ligada a Salomão."
       },
       "hint": "Confira quais mulheres o trecho nomeia.",
       "learningObjective": "Escolher a leitura que o trecho sustenta sobre as mulheres da lista.",
@@ -838,24 +838,24 @@
       "options": [
         {
           "id": "a",
-          "text": "genealogia"
+          "text": "promessa"
         },
         {
           "id": "b",
-          "text": "história"
+          "text": "genealogia"
         },
         {
           "id": "c",
-          "text": "promessa"
+          "text": "história"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Livro da genealogia de Jesus Cristo",
       "feedbackCorrect": "A primeira linha chama essa lista de genealogia de Jesus Cristo.",
       "feedbackWrong": {
-        "b": "História caberia na frase, mas não é a palavra escrita.",
-        "c": "A palavra do versículo não é promessa."
+        "a": "A palavra do versículo não é promessa.",
+        "c": "História caberia na frase, mas não é a palavra escrita."
       },
       "hint": "Leia a palavra que dá nome ao livro.",
       "learningObjective": "Lembrar o termo com que Mateus nomeia a lista de Jesus.",
@@ -890,11 +890,11 @@
         },
         {
           "id": "b",
-          "text": "Davi no lugar de Abraão"
+          "text": "Várias famílias sem ligação"
         },
         {
           "id": "c",
-          "text": "Várias famílias sem ligação"
+          "text": "Davi no lugar de Abraão"
         }
       ],
       "correctOptionId": "a",
@@ -902,8 +902,8 @@
       "evidenceSpan": "Jesus Cristo, que é filho de Davi e filho de Abraão",
       "feedbackCorrect": "Gálatas diz que a descendência de Abraão é Cristo, a quem Mateus apresenta.",
       "feedbackWrong": {
-        "b": "Jesus é filho de Davi e de Abraão; um não apaga o outro.",
-        "c": "Gálatas fala de uma só descendência, que é Cristo."
+        "b": "Gálatas fala de uma só descendência, que é Cristo.",
+        "c": "Jesus é filho de Davi e de Abraão; um não apaga o outro."
       },
       "hint": "Veja quem Gálatas põe na linha de Abraão.",
       "learningObjective": "Ligar Jesus, filho de Abraão, à descendência que Gálatas chama de Cristo.",

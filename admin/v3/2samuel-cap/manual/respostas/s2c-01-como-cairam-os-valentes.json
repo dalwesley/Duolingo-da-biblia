@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 1:17–27",
     "passages": [
       {
-        "ref": "2 Samuel 1:17–27"
+        "ref": "2 Samuel 1:17–27",
+        "text": "E Davi fez uma lamentação por Saul e por Jônatas, seu filho, com esta canção, e pranteou por eles. Dizendo que ensinassem aos filhos de Judá o Hino ao Arco, que está escrito no Livro dos Justos. Ó, glória de Israel! Foste atingida nos teus altos; como caíram os valentes! Não o noticieis em Gate, nem o publiqueis nas ruas de Ascalom, para que as filhas dos filisteus não se alegrem nem as filhas dos incircuncisos exultem Vós, montes de Gilboa, não caia sobre vós nem orvalho nem chuva, nem haja campos que produzam ofertas, pois ali foi profanado o escudo dos valentes, o escudo de Saul, que jamais será ungido com óleo. Do sangue dos feridos e da gordura dos valentes o arco de Jônatas nunca se afastou, nem a espada de Saul retornou sem nada Saul e Jônatas, tão amados e queridos, tanto na vida como na morte não se separaram! Eram mais ligeiros do que as águias, mais fortes do que os leões. Filhas de Israel, chorai por Saul, que vos vestia de rica escarlata e vos adornava com joias de ouro sobre os vossos vestidos. Como caíram os valentes no meio da peleja! Jônatas ferido nos montes, Angustiado estou por ti, meu irmão Jônatas; quão querido tu eras para mim! Seu amor era excepcional, superando o amor das mulheres. Como caíram os valentes, e se perderam as armas de combate"
       }
     ],
     "context": "Saul e Jônatas morreram. Davi responde com um cântico de luto: chora o rei e o amigo, e pede que Judá aprenda o Hino ao Arco.",
@@ -102,15 +103,18 @@
     "crossRefs": [
       {
         "ref": "1 Samuel 18:3",
-        "bridge": "Aliança de amor com Jônatas"
+        "bridge": "Aliança de amor com Jônatas",
+        "text": "Então Jônatas e Davi firmaram uma aliança, pois Jônatas amava Davi como ama a sua própria alma."
       },
       {
         "ref": "1 Samuel 31:1–2",
-        "bridge": "Morte de Saul e Jônatas"
+        "bridge": "Morte de Saul e Jônatas",
+        "text": "Os filisteus pelejaram contra Israel, e os homens de Israel fugiram diante dos filisteus, caindo feridos na montanha de Gilboa. E os filisteus pressionaram Saul e seus filhos, matando Jônatas, Abinadabe e Malquisua, filhos de Saul."
       },
       {
         "ref": "2 Samuel 1:12",
-        "bridge": "Pranto antes do cântico"
+        "bridge": "Pranto antes do cântico",
+        "text": "E prantearam, choraram e jejuaram até a tarde por Saul, por Jônatas, seu filho, pelo povo do Senhor e pela casa de Israel, porque tinham caído à espada."
       }
     ],
     "misreadings": [
@@ -156,25 +160,25 @@
       "options": [
         {
           "id": "a",
-          "text": "ensinassem"
+          "text": "Hino ao Arco"
         },
         {
           "id": "b",
-          "text": "Dizendo"
+          "text": "filhos"
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "ensinassem"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Dizendo",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "evidenceSpan": "Hino ao Arco",
+      "feedbackCorrect": "Isso: \"Hino ao Arco\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Procure o título de um cântico.",
       "learningObjective": "Identificar o Hino ao Arco.",
       "evidence": [
         "2 Samuel 1:18"
@@ -188,7 +192,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nas ruas de Ascalom"
+          "text": "Ruas de Ascalom"
         },
         {
           "id": "b",
@@ -290,7 +294,8 @@
       "question": "O que 2 Samuel 1:17 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 1:17",
       "passageA": {
-        "ref": "2 Samuel 1:17"
+        "ref": "2 Samuel 1:17",
+        "text": "E Davi fez uma lamentação por Saul e por Jônatas, seu filho, com esta canção, e pranteou por eles."
       },
       "passageB": {
         "ref": "Contexto",
@@ -299,7 +304,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lamentação por Saul e Jônatas"
+          "text": "Silêncio sem pranto"
         },
         {
           "id": "b",
@@ -307,17 +312,17 @@
         },
         {
           "id": "c",
-          "text": "Silêncio sem pranto"
+          "text": "Lamentação por Saul e Jônatas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "Davi fez uma lamentação por Saul e por Jônatas",
       "feedbackCorrect": "Há lamento, não festa.",
       "feedbackWrong": {
-        "b": "Há pranto.",
-        "c": "Há canção."
+        "a": "Há canção.",
+        "b": "Há pranto."
       },
-      "hint": "O que Davi faz?",
+      "hint": "Veja por quem Davi pranteia.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 1:17"
@@ -348,25 +353,25 @@
       "options": [
         {
           "id": "a",
-          "text": "Gate"
+          "text": "publiqueis"
         },
         {
           "id": "b",
-          "text": "noticieis"
+          "text": "Gate"
         },
         {
           "id": "c",
-          "text": "publiqueis"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "noticieis",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "evidenceSpan": "para que",
+      "feedbackCorrect": "Isso: \"para que\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache onde começa o motivo do silêncio.",
       "learningObjective": "Tocar o propósito.",
       "evidence": [
         "2 Samuel 1:20"
@@ -380,7 +385,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem orvalho nem chuva, pois o escudo foi profanado"
+          "text": "Sem orvalho nem chuva"
         },
         {
           "id": "b",
@@ -403,7 +408,7 @@
         "c": "Pede sem campos de ofertas.",
         "d": "Jamais será ungido."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note o que deve faltar sobre os montes.",
       "learningObjective": "Compreender a causa em Gilboa.",
       "evidence": [
         "2 Samuel 1:21"
@@ -483,31 +488,33 @@
       "question": "O que liga 2 Samuel 1:26 a 1 Samuel 18:3?",
       "verseRef": "2 Samuel 1:26",
       "passageA": {
-        "ref": "2 Samuel 1:26"
+        "ref": "2 Samuel 1:26",
+        "text": "Angustiado estou por ti, meu irmão Jônatas; quão querido tu eras para mim! Seu amor era excepcional, superando o amor das mulheres."
       },
       "passageB": {
-        "ref": "1 Samuel 18:3"
+        "ref": "1 Samuel 18:3",
+        "text": "Então Jônatas e Davi firmaram uma aliança, pois Jônatas amava Davi como ama a sua própria alma."
       },
       "options": [
         {
           "id": "a",
-          "text": "Aliança de amor com Jônatas"
+          "text": "Pacto só político"
         },
         {
           "id": "b",
-          "text": "Ódio entre os dois"
+          "text": "Aliança de amor com Jônatas"
         },
         {
           "id": "c",
-          "text": "Pacto só político"
+          "text": "Ódio entre os dois"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "Seu amor era excepcional",
       "feedbackCorrect": "O amor já vinha da aliança.",
       "feedbackWrong": {
-        "b": "Há amor.",
-        "c": "Há amor excepcional."
+        "a": "Há amor excepcional.",
+        "c": "Há amor."
       },
       "hint": "Compare o vínculo.",
       "learningObjective": "Ligar ao pacto com Jônatas.",
@@ -536,7 +543,7 @@
     {
       "difficulty": "profundezas",
       "type": "find_in_text",
-      "question": "Em 2 Samuel 1:26, toque o que sustenta o amor excepcional.",
+      "question": "Em 2 Samuel 1:26, toque a palavra que qualifica o amor de Jônatas.",
       "verseRef": "2 Samuel 1:26",
       "options": [
         {
@@ -545,21 +552,21 @@
         },
         {
           "id": "b",
-          "text": "Angustiado"
+          "text": "irmão"
         },
         {
           "id": "c",
-          "text": "irmão"
+          "text": "excepcional"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Angustiado",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "evidenceSpan": "excepcional",
+      "feedbackCorrect": "Isso: \"excepcional\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja como Davi compara esse amor ao das mulheres.",
       "learningObjective": "Tocar o amor.",
       "evidence": [
         "2 Samuel 1:26"
@@ -573,7 +580,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi honra inimigo e amigo no mesmo pranto"
+          "text": "Davi honra inimigo e amigo no pranto"
         },
         {
           "id": "b",
@@ -631,7 +638,7 @@
       "feedbackWrong": {
         "default": "Comece pela morte."
       },
-      "hint": "O que vem antes do cântico?",
+      "hint": "O Hino ao Arco une o rei e o amigo.",
       "learningObjective": "Encadear a dignidade do pranto.",
       "evidence": [
         "2 Samuel 1:17",
@@ -676,31 +683,33 @@
       "question": "O que liga 2 Samuel 1:25 a 1 Samuel 31:1–2?",
       "verseRef": "2 Samuel 1:25",
       "passageA": {
-        "ref": "2 Samuel 1:25"
+        "ref": "2 Samuel 1:25",
+        "text": "Como caíram os valentes no meio da peleja! Jônatas ferido nos montes,"
       },
       "passageB": {
-        "ref": "1 Samuel 31:1–2"
+        "ref": "1 Samuel 31:1–2",
+        "text": "Os filisteus pelejaram contra Israel, e os homens de Israel fugiram diante dos filisteus, caindo feridos na montanha de Gilboa. E os filisteus pressionaram Saul e seus filhos, matando Jônatas, Abinadabe e Malquisua, filhos de Saul."
       },
       "options": [
         {
           "id": "a",
-          "text": "Morte de Saul e Jônatas"
-        },
-        {
-          "id": "b",
           "text": "Vitória de Saul em Gate"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Coroação em Ascalom"
+        },
+        {
+          "id": "c",
+          "text": "Morte de Saul e Jônatas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "Como caíram os valentes no meio da peleja",
       "feedbackCorrect": "O lamento ecoa a queda na peleja.",
       "feedbackWrong": {
-        "b": "Há queda, não vitória.",
-        "c": "Não há coroação."
+        "a": "Há queda, não vitória.",
+        "b": "Não há coroação."
       },
       "hint": "Compare a peleja.",
       "learningObjective": "Ligar ao relato da morte.",

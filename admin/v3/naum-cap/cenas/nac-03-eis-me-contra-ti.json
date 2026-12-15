@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Que Nínive está destruída"
+          "text": "Que todos terão compaixão dela"
         },
         {
           "id": "b",
-          "text": "Que Nínive ainda reina em paz"
+          "text": "Que Nínive está destruída"
         },
         {
           "id": "c",
-          "text": "Que todos terão compaixão dela"
+          "text": "Que Nínive ainda reina em paz"
         },
         {
           "id": "d",
           "text": "Que suas muralhas nunca caem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Nínive está destruída! Quem terá compaixão dela?",
       "feedbackCorrect": "Quem a vir fugirá e dirá: Nínive está destruída.",
       "feedbackWrong": {
-        "b": "O texto anuncia destruição, não reinado em paz.",
-        "c": "A pergunta é: quem terá compaixão dela?",
+        "a": "A pergunta é: quem terá compaixão dela?",
+        "c": "O texto anuncia destruição, não reinado em paz.",
         "d": "O trecho fala de destruição, não de muralhas intactas."
       },
       "hint": "Veja a frase que os observadores pronunciam.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vitória"
-        },
-        {
-          "id": "b",
           "text": "exílio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "trono"
+        },
+        {
+          "id": "c",
+          "text": "vitória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "No entanto, foi levada ao exílio",
       "feedbackCorrect": "Apesar da força, foi levada ao exílio.",
       "feedbackWrong": {
-        "a": "O texto não fala de vitória; fala de exílio.",
-        "c": "Não há trono no fim; há exílio e grilhões."
+        "b": "Não há trono no fim; há exílio e grilhões.",
+        "c": "O texto não fala de vitória; fala de exílio."
       },
       "hint": "É o destino depois de \"foi levada ao\".",
       "learningObjective": "Lembrar o destino de No-Amon.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Exposição pública da opressora"
+          "text": "Proteção secreta de Nínive"
         },
         {
           "id": "b",
-          "text": "Proteção secreta de Nínive"
+          "text": "Exposição pública da opressora"
         },
         {
           "id": "c",
           "text": "Louvor das nações a Nínive"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mostrarei às nações a sua nudez e aos reinos a sua humilhação",
       "feedbackCorrect": "O juízo não é privado: nudez e humilhação diante das nações.",
       "feedbackWrong": {
-        "b": "O texto mostra exposição, não proteção secreta.",
+        "a": "O texto mostra exposição, não proteção secreta.",
         "c": "As nações veem a humilhação, não louvam a cidade."
       },
       "hint": "Veja o que será mostrado às nações.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "filhos"
+          "text": "grilhões"
         },
         {
           "id": "c",
-          "text": "grilhões"
+          "text": "filhos"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "No entanto, foi levada ao exílio",
       "feedbackCorrect": "\"No entanto\" vira a página: força não impediu o exílio.",
       "feedbackWrong": {
-        "b": "\"Filhos\" descreve a violência; o contraste está no início.",
-        "c": "\"Grilhões\" é o resultado; o marcador vem antes."
+        "b": "\"Grilhões\" é o resultado; o marcador vem antes.",
+        "c": "\"Filhos\" descreve a violência; o contraste está no início."
       },
       "hint": "Procure a expressão no começo do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em 3:10.",
@@ -502,15 +502,15 @@
         },
         {
           "id": "b",
-          "text": "Nínive é isenta porque é melhor que No-Amon"
-        },
-        {
-          "id": "c",
           "text": "No-Amon caiu, mas Nínive nunca cairá"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "As duas cidades são salvas pelas águas"
+        },
+        {
+          "id": "d",
+          "text": "Nínive é isenta porque é melhor que No-Amon"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Você também ficará embriagada e se esconderá",
       "feedbackCorrect": "O \"também\" aplica a Nínive o destino que já alcançou No-Amon.",
       "feedbackWrong": {
-        "b": "A pergunta de 3:8 desafia a ideia de ser melhor.",
-        "c": "3:11 aplica o mesmo destino a Nínive.",
-        "d": "As águas não salvaram No-Amon do exílio."
+        "b": "3:11 aplica o mesmo destino a Nínive.",
+        "c": "As águas não salvaram No-Amon do exílio.",
+        "d": "A pergunta de 3:8 desafia a ideia de ser melhor."
       },
       "hint": "Veja a palavra \"também\" em 3:11.",
       "learningObjective": "Relacionar a queda de No-Amon ao destino de Nínive.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo \"contra você\"; os figos fecham."
       },
-      "hint": "A declaração contra Nínive vem primeiro.",
+      "hint": "O confronto lembra No-Amon e figos que caem na boca.",
       "learningObjective": "Compreender o avanço do argumento do juízo.",
       "evidence": [
         "Naum 3:5–6"
@@ -579,35 +579,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Naum 3:11, que palavra aplica a Nínive o destino já visto em No-Amon?",
-      "prompt": "Em Naum 3:11, que palavra aplica a Nínive o destino já visto em No-Amon?",
-      "cue": "Em Naum 3:11, que palavra aplica a Nínive o destino já visto em No-Amon?",
+      "question": "Em Naum 3:11, o que Nínive buscará contra o inimigo?",
+      "prompt": "Em Naum 3:11, o que Nínive buscará contra o inimigo?",
+      "cue": "Em Naum 3:11, o que Nínive buscará contra o inimigo?",
       "verseRef": "Naum 3:11",
       "passageText": "Você também ficará embriagada e se esconderá; também buscará refúgio contra o inimigo.",
-      "template": "Você ___ ficará embriagada e se esconderá; também buscará refúgio contra o inimigo.",
+      "template": "Você também ficará embriagada e se esconderá; também buscará ___ contra o inimigo.",
       "options": [
         {
           "id": "a",
-          "text": "nunca"
+          "text": "vitória"
         },
         {
           "id": "b",
-          "text": "também"
+          "text": "aliança"
         },
         {
           "id": "c",
-          "text": "apenas"
+          "text": "refúgio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Você também ficará embriagada e se esconderá",
-      "feedbackCorrect": "\"Também\" liga o destino de No-Amon ao de Nínive.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "buscará refúgio contra o inimigo",
+      "feedbackCorrect": "Nínive buscará refúgio contra o inimigo.",
       "feedbackWrong": {
-        "a": "O texto não isenta Nínive; aplica o mesmo destino.",
-        "c": "Não há restrição; o \"também\" amplia o juízo."
+        "a": "Não é vitória o que ela busca; é refúgio.",
+        "b": "O texto não fala em aliança; fala em refúgio."
       },
-      "hint": "É a palavra logo após \"Você\".",
+      "hint": "A segunda ação fala do que se procura na fuga.",
       "learningObjective": "Lembrar a palavra que aplica o juízo a Nínive.",
       "evidence": [
         "Naum 3:11"
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "figos precoces"
+          "text": "boca do"
         },
         {
           "id": "b",
-          "text": "fortalezas"
+          "text": "figos precoces"
         },
         {
           "id": "c",
-          "text": "boca do"
+          "text": "fortalezas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "serão como figueiras com figos precoces",
       "feedbackCorrect": "As fortalezas caem como figos precoces ao serem sacudidos.",
       "feedbackWrong": {
-        "b": "\"Fortalezas\" é o que se compara; a imagem da fragilidade vem depois.",
-        "c": "\"Boca\" é o destino dos figos; a fragilidade está na imagem."
+        "a": "\"Boca\" é o destino dos figos; a fragilidade está na imagem.",
+        "c": "\"Fortalezas\" é o que se compara; a imagem da fragilidade vem depois."
       },
       "hint": "Procure a comparação depois de \"como\".",
       "learningObjective": "Sustentar com o texto a fragilidade das defesas.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Encontra vergonha pública diante do Senhor"
+          "text": "É isenta se for maior que No-Amon"
         },
         {
           "id": "b",
-          "text": "Fica protegida para sempre por suas águas"
+          "text": "Encontra vergonha pública diante do Senhor"
         },
         {
           "id": "c",
@@ -764,17 +764,17 @@
         },
         {
           "id": "d",
-          "text": "É isenta se for maior que No-Amon"
+          "text": "Fica protegida para sempre por suas águas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mostrarei às nações a sua nudez e aos reinos a sua humilhação",
       "feedbackCorrect": "O Senhor expõe a opressora: nudez e humilhação diante das nações.",
       "feedbackWrong": {
-        "b": "Nem No-Amon foi salva pelas águas.",
+        "a": "O texto aplica a Nínive o mesmo destino de No-Amon.",
         "c": "As nações veem a destruição, não louvam.",
-        "d": "O texto aplica a Nínive o mesmo destino de No-Amon."
+        "d": "Nem No-Amon foi salva pelas águas."
       },
       "hint": "Ligue a declaração \"contra você\" ao que é mostrado.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a opressão.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem despoja será despojado"
+          "text": "A violência fica sem resposta"
         },
         {
           "id": "b",
-          "text": "A violência fica sem resposta"
+          "text": "Quem despoja será despojado"
         },
         {
           "id": "c",
           "text": "A opressora é exaltada para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que estou contra você, diz o SENHOR dos Exércitos",
       "feedbackCorrect": "A cidade que oprimiu encontra o Senhor contra si: o despojo volta.",
       "feedbackWrong": {
-        "b": "Os dois textos mostram juízo, não silêncio.",
+        "a": "Os dois textos mostram juízo, não silêncio.",
         "c": "O destino é humilhação, não exaltação eterna."
       },
       "hint": "Compare o destino de quem pratica violência.",

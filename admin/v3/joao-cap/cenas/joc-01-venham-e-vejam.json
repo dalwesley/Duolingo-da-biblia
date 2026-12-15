@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "André"
+          "text": "João"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "João"
+          "text": "André"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "André, o irmão de Simão Pedro",
       "feedbackCorrect": "O versículo nomeia André como o irmão de Simão Pedro.",
       "feedbackWrong": {
-        "b": "Simão Pedro é o irmão que será achado; o nome pedido é o outro.",
-        "c": "João é quem deu o testemunho; o irmão de Simão é André."
+        "a": "João é quem deu o testemunho; o irmão de Simão é André.",
+        "b": "Simão Pedro é o irmão que será achado; o nome pedido é o outro."
       },
       "hint": "O nome está logo no início do versículo.",
       "learningObjective": "Identificar André como o irmão de Simão Pedro.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus estava ali sem companhia"
-        },
-        {
-          "id": "b",
           "text": "Dois discípulos o acompanhavam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma multidão vinha do templo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Simão Pedro já caminhava junto"
+        },
+        {
+          "id": "d",
+          "text": "Jesus estava ali sem companhia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "acompanhado de dois dos seus discípulos",
       "feedbackCorrect": "João estava novamente presente, acompanhado de dois dos seus discípulos.",
       "feedbackWrong": {
-        "a": "Jesus passa no versículo seguinte; aqui João está com dois discípulos.",
-        "c": "Não há multidão neste versículo; João está com dois discípulos.",
-        "d": "Simão ainda não está na cena; o texto fala de dois discípulos de João."
+        "b": "Não há multidão neste versículo; João está com dois discípulos.",
+        "c": "Simão ainda não está na cena; o texto fala de dois discípulos de João.",
+        "d": "Jesus passa no versículo seguinte; aqui João está com dois discípulos."
       },
       "hint": "Veja com quem João está no fim do versículo.",
       "learningObjective": "Observar quem estava com João quando Jesus passou.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sentado"
-        },
-        {
-          "id": "b",
           "text": "escondido"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "hospedado"
+        },
+        {
+          "id": "c",
+          "text": "sentado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "onde você está hospedado",
       "feedbackCorrect": "Eles perguntam onde Jesus está hospedado, e ele os convida a ver.",
       "feedbackWrong": {
-        "a": "O texto não diz que ele estava sentado; a pergunta é sobre a hospedagem.",
-        "b": "A pergunta não fala de esconderijo; eles querem saber onde ele mora."
+        "a": "A pergunta não fala de esconderijo; eles querem saber onde ele mora.",
+        "c": "O texto não diz que ele estava sentado; a pergunta é sobre a hospedagem."
       },
       "hint": "Leia a última palavra da pergunta dos discípulos.",
       "learningObjective": "Lembrar o que os discípulos perguntam sobre o lugar de Jesus.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Anúncio do Messias ao irmão"
+          "text": "Convite para ver a casa"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Convite para ver a casa"
+          "text": "Anúncio do Messias ao irmão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Já encontramos o Messias",
       "feedbackCorrect": "André acha Simão e lhe diz que já encontraram o Messias.",
       "feedbackWrong": {
-        "b": "O novo nome vem no versículo seguinte, na boca de Jesus.",
-        "c": "O convite para ver a morada está antes; aqui André fala com o irmão."
+        "a": "O convite para ver a morada está antes; aqui André fala com o irmão.",
+        "b": "O novo nome vem no versículo seguinte, na boca de Jesus."
       },
       "hint": "Veja o que André diz logo depois de achar Simão.",
       "learningObjective": "Ligar João 1:41 ao anúncio de André ao próprio irmão.",
@@ -506,11 +506,11 @@
         },
         {
           "id": "c",
-          "text": "Eles vão chamar Simão antes de ir"
+          "text": "Eles seguem sem ter ouvido João"
         },
         {
           "id": "d",
-          "text": "Eles seguem sem ter ouvido João"
+          "text": "Eles vão chamar Simão antes de ir"
         }
       ],
       "correctOptionId": "a",
@@ -519,8 +519,8 @@
       "feedbackCorrect": "O texto une as duas ações: ao ouvir João, eles seguem Jesus.",
       "feedbackWrong": {
         "b": "Eles não permanecem com João; o versículo diz que seguiram Jesus.",
-        "c": "Simão só aparece depois; aqui os dois seguem Jesus.",
-        "d": "O seguir não vem solto; a frase diz que eles ouviram e então foram."
+        "c": "O seguir não vem solto; a frase diz que eles ouviram e então foram.",
+        "d": "Simão só aparece depois; aqui os dois seguem Jesus."
       },
       "hint": "Veja a ordem entre ouvir João e ir atrás de Jesus.",
       "learningObjective": "Relacionar o anúncio de João com a decisão dos dois de seguir.",
@@ -590,11 +590,11 @@
       "options": [
         {
           "id": "a",
-          "text": "partiram"
+          "text": "voltaram"
         },
         {
           "id": "b",
-          "text": "voltaram"
+          "text": "partiram"
         },
         {
           "id": "c",
@@ -606,8 +606,8 @@
       "evidenceSpan": "ficaram com ele naquele dia",
       "feedbackCorrect": "Depois de ver a morada, eles ficaram com Jesus naquele dia.",
       "feedbackWrong": {
-        "a": "O texto não diz que partiram; eles permaneceram com ele naquele dia.",
-        "b": "Eles não voltam atrás; o verbo do versículo é permanecer com Jesus."
+        "a": "Eles não voltam atrás; o verbo do versículo é permanecer com Jesus.",
+        "b": "O texto não diz que partiram; eles permaneceram com ele naquele dia."
       },
       "hint": "Observe o verbo depois de verem onde ele morava.",
       "learningObjective": "Identificar o resultado do convite naquele dia.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Permanência na mesma casa"
+          "text": "Cordeiro anunciado por João"
         },
         {
           "id": "b",
-          "text": "Novo nome dado a Simão"
+          "text": "Permanência na mesma casa"
         },
         {
           "id": "c",
-          "text": "Cordeiro anunciado por João"
+          "text": "Novo nome dado a Simão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eis o Cordeiro de Deus",
       "feedbackCorrect": "Nos dois dias, João aponta Jesus com o mesmo título: Cordeiro de Deus.",
       "feedbackWrong": {
-        "a": "A permanência na morada vem depois; os dois textos trazem o título.",
-        "b": "O novo nome é dado por Jesus mais adiante, não nestes anúncios."
+        "b": "A permanência na morada vem depois; os dois textos trazem o título.",
+        "c": "O novo nome é dado por Jesus mais adiante, não nestes anúncios."
       },
       "hint": "Compare a exclamação de João nos dois textos.",
       "learningObjective": "Relacionar o anúncio de João 1:36 ao que ele já dissera.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "será chamado"
+          "text": "o levou"
         },
         {
           "id": "c",
-          "text": "o levou"
+          "text": "será chamado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E o levou a Jesus",
       "feedbackCorrect": "A primeira frase mostra o gesto de André: ele leva o irmão a Jesus.",
       "feedbackWrong": {
         "a": "Quem olha é Jesus, já diante de Simão; o gesto de André vem antes.",
-        "b": "A frase diz o nome futuro; quem conduz Simão é o gesto do início."
+        "c": "A frase diz o nome futuro; quem conduz Simão é o gesto do início."
       },
       "hint": "Olhe a primeira frase, antes de Jesus falar.",
       "learningObjective": "Localizar no texto o gesto de André ao trazer o irmão.",
@@ -754,11 +754,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus manda Simão embora sem o receber"
+          "text": "Cefas era o nome que Simão já tinha"
         },
         {
           "id": "b",
-          "text": "Cefas era o nome que Simão já tinha"
+          "text": "André anuncia o Messias e leva Simão"
         },
         {
           "id": "c",
@@ -766,17 +766,17 @@
         },
         {
           "id": "d",
-          "text": "André anuncia o Messias e leva Simão"
+          "text": "Jesus manda Simão embora sem o receber"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E o levou a Jesus",
       "feedbackCorrect": "André não cala o achado: anuncia o Messias e leva Simão a Jesus.",
       "feedbackWrong": {
-        "a": "Jesus não o despede; olha para Simão e lhe anuncia outro nome.",
-        "b": "O nome é futuro: você será chamado Cefas, não um nome que ele já usava.",
-        "c": "Ele não esconde; procura o irmão e diz que encontraram o Messias."
+        "a": "O nome é futuro: você será chamado Cefas, não um nome que ele já usava.",
+        "c": "Ele não esconde; procura o irmão e diz que encontraram o Messias.",
+        "d": "Jesus não o despede; olha para Simão e lhe anuncia outro nome."
       },
       "hint": "Compare cada leitura com o anúncio e com o que Jesus diz.",
       "learningObjective": "Escolher a leitura que o encontro de André com Simão sustenta.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Messias"
+          "text": "Rei"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "Messias"
         },
         {
           "id": "c",
-          "text": "profeta"
+          "text": "Profeta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Já encontramos o Messias",
       "feedbackCorrect": "André diz que encontraram o Messias, e o texto explica: o Cristo.",
       "feedbackWrong": {
-        "b": "O versículo não diz rei; André anuncia o Messias, isto é, o Cristo.",
-        "c": "O título na boca de André é Messias, não profeta."
+        "a": "O versículo não diz Rei; André anuncia o Messias, isto é, o Cristo.",
+        "c": "O título na boca de André é Messias, não Profeta."
       },
       "hint": "Leia o título antes do parêntese.",
       "learningObjective": "Lembrar o título que carrega o anúncio de André ao irmão.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Nome novo dado a Simão"
+          "text": "Chamar outro para ver"
         },
         {
           "id": "b",
-          "text": "Silêncio depois do encontro"
+          "text": "Nome novo dado a Simão"
         },
         {
           "id": "c",
-          "text": "Chamar outro para ver"
+          "text": "Silêncio depois do encontro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Já encontramos o Messias",
       "feedbackCorrect": "André chama o irmão, e a mulher também chama outros a ver o Cristo.",
       "feedbackWrong": {
-        "a": "O novo nome é de Simão; a ponte é chamar outra pessoa para ver.",
-        "b": "Nenhum dos dois textos fica no silêncio; os dois chamam alguém."
+        "b": "O novo nome é de Simão; a ponte é chamar outra pessoa para ver.",
+        "c": "Nenhum dos dois textos fica no silêncio; os dois chamam alguém."
       },
       "hint": "Veja o que a mulher pede que as pessoas façam.",
       "learningObjective": "Ligar o anúncio de André ao chamado para vir ver o Cristo.",

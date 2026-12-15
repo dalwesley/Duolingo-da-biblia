@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "sua morte"
         },
         {
           "id": "b",
-          "text": "sua morte"
+          "text": "santos"
         },
         {
           "id": "c",
           "text": "sem culpa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por meio da sua morte",
       "feedbackCorrect": "A reconciliação acontece por meio da morte de Cristo.",
       "feedbackWrong": {
-        "a": "\"Santos\" é o resultado da apresentação, não o meio.",
+        "b": "\"Santos\" é o resultado da apresentação, não o meio.",
         "c": "\"Sem culpa\" descreve o alvo, não o meio da reconciliação."
       },
       "hint": "Procure a expressão \"por meio\".",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para torná-los juízes das nações agora"
+          "text": "Para afastá-los dos gentios da igreja"
         },
         {
           "id": "b",
-          "text": "Para exigir obras que apaguem o passado"
+          "text": "Para torná-los juízes das nações agora"
         },
         {
           "id": "c",
-          "text": "Para apresentá-los santos e sem culpa diante dele"
+          "text": "Para exigir obras que apaguem o passado"
         },
         {
           "id": "d",
-          "text": "Para afastá-los dos gentios da igreja"
+          "text": "Para apresentá-los santos e sem culpa diante dele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para apresentar-vos diante dele santos, irrepreensíveis e sem culpa",
       "feedbackCorrect": "O alvo da reconciliação é apresentá-los santos diante dele.",
       "feedbackWrong": {
-        "a": "O texto fala de apresentação diante dele, não de juízo das nações.",
-        "b": "O texto aponta para a apresentação santa, não para autoexpiação.",
-        "d": "Não há exclusão de gentios; o mistério os inclui."
+        "a": "Não há exclusão de gentios; o mistério os inclui.",
+        "b": "O texto fala de apresentação diante dele, não de juízo das nações.",
+        "c": "O texto aponta para a apresentação santa, não para autoexpiação."
       },
       "hint": "Leia a cláusula que começa com \"para\".",
       "learningObjective": "Observar o propósito da reconciliação.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Inimizade sem mudança"
-        },
-        {
-          "id": "b",
           "text": "Só obras apagam culpa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "De inimigos a reconciliados"
+        },
+        {
+          "id": "c",
+          "text": "Inimizade sem mudança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "agora os reconciliou",
       "feedbackCorrect": "O texto marca a virada: outrora inimigos, agora reconciliados.",
       "feedbackWrong": {
-        "a": "O \"agora\" mostra mudança real, não inimizade permanente.",
-        "b": "A reconciliação é ação de Deus, não mérito das obras."
+        "a": "A reconciliação é ação de Deus, não mérito das obras.",
+        "c": "O \"agora\" mostra mudança real, não inimizade permanente."
       },
       "hint": "Compare \"outrora\" com \"agora\".",
       "learningObjective": "Ligar o versículo à virada da reconciliação.",
@@ -502,25 +502,25 @@
         },
         {
           "id": "b",
-          "text": "A morte é o meio que visa apresentá-los santos"
+          "text": "A morte cancela a necessidade de santidade"
         },
         {
           "id": "c",
-          "text": "A morte só ilustra um exemplo ético a imitar"
+          "text": "A morte é o meio que visa apresentá-los santos"
         },
         {
           "id": "d",
-          "text": "A morte cancela a necessidade de santidade"
+          "text": "A morte só ilustra um exemplo ético a imitar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por meio da sua morte, para apresentar-vos diante dele santos",
       "feedbackCorrect": "Meio e propósito juntos: morte para apresentação santa.",
       "feedbackWrong": {
         "a": "O mistério inclui os gentios; não os afasta.",
-        "c": "O texto fala de meio eficaz, não só de exemplo.",
-        "d": "O alvo é santos e sem culpa, não permissão para o pecado."
+        "b": "O alvo é santos e sem culpa, não permissão para o pecado.",
+        "d": "O texto fala de meio eficaz, não só de exemplo."
       },
       "hint": "Una \"por meio\" e \"para\".",
       "learningObjective": "Relacionar meio e propósito na reconciliação.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo outrora; a firmeza vem depois da reconciliação."
       },
-      "hint": "Siga: passado, reconciliação, condição.",
+      "hint": "A morte desfaz a inimizade e pede firmeza.",
       "learningObjective": "Compreender o movimento do argumento.",
       "evidence": [
         "Colossenses 1:21–22"
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Inimizade permanente"
+          "text": "Salvos sem Cristo"
         },
         {
           "id": "b",
@@ -644,7 +644,7 @@
         },
         {
           "id": "c",
-          "text": "Salvos sem Cristo"
+          "text": "Inimizade permanente"
         }
       ],
       "correctOptionId": "b",
@@ -652,8 +652,8 @@
       "evidenceSpan": "por meio da sua morte",
       "feedbackCorrect": "Nos dois textos, inimigos são reconciliados pela morte de Cristo.",
       "feedbackWrong": {
-        "a": "Os textos anunciam mudança, não inimizade eterna.",
-        "c": "A reconciliação é em Cristo, não sem ele."
+        "a": "A reconciliação é em Cristo, não sem ele.",
+        "c": "Os textos anunciam mudança, não inimizade eterna."
       },
       "hint": "Compare o que a morte de Cristo faz nos dois trechos.",
       "learningObjective": "Relacionar a reconciliação em Colossenses e Romanos.",
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo em vocês"
+          "text": "seus santos"
         },
         {
           "id": "b",
-          "text": "seus santos"
+          "text": "Cristo em vocês"
         },
         {
           "id": "c",
           "text": "os gentios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que é Cristo em vocês, a esperança da glória",
       "feedbackCorrect": "O mistério se define assim: Cristo em vocês, esperança da glória.",
       "feedbackWrong": {
-        "b": "Os santos recebem a revelação; o conteúdo é Cristo em vocês.",
+        "a": "Os santos recebem a revelação; o conteúdo é Cristo em vocês.",
         "c": "Os gentios são o âmbito; o conteúdo é Cristo em vocês."
       },
       "hint": "Procure a cláusula explicativa \"que é\".",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Mudança só de humor, sem custo na cruz"
+          "text": "Reconciliação que dispensa permanecer na fé"
         },
         {
           "id": "b",
-          "text": "Reconciliação que dispensa permanecer na fé"
+          "text": "Mudança só de humor, sem custo na cruz"
         },
         {
           "id": "c",
@@ -772,8 +772,8 @@
       "evidenceSpan": "agora os reconciliou",
       "feedbackCorrect": "O texto une passado hostil, morte reconciliadora e chamada a permanecer.",
       "feedbackWrong": {
-        "a": "Há corpo e morte reais no centro da reconciliação.",
-        "b": "O \"se, porém\" exige permanecer firmes.",
+        "a": "O \"se, porém\" exige permanecer firmes.",
+        "b": "Há corpo e morte reais no centro da reconciliação.",
         "d": "O texto parte justamente de quem era inimigo."
       },
       "hint": "Una outrora, morte e permanecer.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pelo mistério revelado; o alvo fecha o anúncio."
       },
-      "hint": "Siga: mistério → anúncio → apresentação.",
+      "hint": "Cristo revelado nos gentios pede anúncio que amadurece.",
       "learningObjective": "Ver o encadeamento do mistério ao anúncio.",
       "evidence": [
         "Colossenses 1:27–28"
@@ -842,7 +842,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mistério"
+          "text": "templo"
         },
         {
           "id": "b",
@@ -850,16 +850,16 @@
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "mistério"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O mistério que esteve oculto",
       "feedbackCorrect": "É o mistério oculto por séculos que agora se manifesta.",
       "feedbackWrong": {
-        "b": "Não há \"império\"; o termo é mistério.",
-        "c": "O texto não fala de templo aqui; fala de mistério."
+        "a": "O texto não fala de templo aqui; fala de mistério.",
+        "b": "Não há \"império\"; o termo é mistério."
       },
       "hint": "É a palavra que abre o versículo.",
       "learningObjective": "Lembrar o termo teológico central do trecho.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Exclusão dos gentios"
-        },
-        {
-          "id": "b",
           "text": "Lei sem Cristo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Gentios no mistério"
+        },
+        {
+          "id": "c",
+          "text": "Exclusão dos gentios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "deste mistério entre os gentios",
       "feedbackCorrect": "Nos dois textos, o mistério inclui os gentios em Cristo.",
       "feedbackWrong": {
-        "a": "Os textos incluem os gentios, não os excluem.",
-        "b": "O mistério aponta para Cristo, não para lei sem ele."
+        "a": "O mistério aponta para Cristo, não para lei sem ele.",
+        "c": "Os textos incluem os gentios, não os excluem."
       },
       "hint": "Nomeie a ponte entre o texto e o contexto ligado.",
       "learningObjective": "Ligar o mistério de Colossenses ao de Efésios.",

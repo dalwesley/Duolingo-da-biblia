@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 36:5 até \"a ninguém despreza\"."
       },
-      "hint": "Veja o que vem depois de \"contudo\".",
+      "hint": "Repare na atitude com as pessoas apesar da grandeza.",
       "learningObjective": "Observar o caráter de Deus grande.",
       "evidence": [
         "Jó 36:5"
@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "aflição"
+          "text": "angústia"
         },
         {
           "id": "c",
-          "text": "angústia"
+          "text": "aflição"
         }
       ],
       "correctOptionId": "a",
@@ -221,10 +221,10 @@
       "evidenceSpan": "lhe abre os ouvidos",
       "feedbackCorrect": "Pela opressão, Deus abre os ouvidos.",
       "feedbackWrong": {
-        "b": "\"Aflição\" é o que ele livra, não o que abre.",
-        "c": "\"Angústia\" está em 36:16."
+        "b": "\"Angústia\" está em 36:16.",
+        "c": "\"Aflição\" é o que ele livra, não o que abre."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no que a opressão abre no aflito.",
       "learningObjective": "Identificar o que a opressão abre.",
       "evidence": [
         "Jó 36:15"
@@ -269,7 +269,7 @@
         "c": "O texto afirma justiça, não ignorância.",
         "d": "Abrir ouvidos vem depois, em 36:10."
       },
-      "hint": "Leia a segunda metade do versículo.",
+      "hint": "Repare no contraste entre o ímpio e os oprimidos.",
       "learningObjective": "Observar o trato com os oprimidos.",
       "evidence": [
         "Jó 36:6"
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "instrução"
+          "text": "grilhões"
         },
         {
           "id": "b",
-          "text": "grilhões"
+          "text": "instrução"
         },
         {
           "id": "c",
           "text": "espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os ouvidos para a instrução",
       "feedbackCorrect": "O alvo é a instrução.",
       "feedbackWrong": {
-        "b": "\"Grilhões\" está em 36:8.",
+        "a": "\"Grilhões\" está em 36:8.",
         "c": "\"Espada\" está em 36:12."
       },
       "hint": "Veja o fim da primeira frase.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Opressão que abre ouvidos"
+          "text": "Silêncio eterno de Deus"
         },
         {
           "id": "b",
-          "text": "Riqueza sem ensino"
+          "text": "Opressão que abre ouvidos"
         },
         {
           "id": "c",
-          "text": "Silêncio eterno de Deus"
+          "text": "Riqueza sem ensino"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por meio da opressão, lhe abre os ouvidos",
       "feedbackCorrect": "A opressão vira caminho de instrução.",
       "feedbackWrong": {
-        "b": "O texto fala de abrir ouvidos, não de riqueza sem ensino.",
-        "c": "Deus age abrindo ouvidos."
+        "a": "Deus age abrindo ouvidos.",
+        "c": "O texto fala de abrir ouvidos, não de riqueza sem ensino."
       },
       "hint": "Veja o meio pelo qual Deus age.",
       "learningObjective": "Ligar o versículo à disciplina.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "contudo"
+          "text": "grande"
         },
         {
           "id": "b",
-          "text": "grande"
+          "text": "contudo"
         },
         {
           "id": "c",
           "text": "sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "contudo, a ninguém despreza",
       "feedbackCorrect": "\"Contudo\" marca o contraste.",
       "feedbackWrong": {
-        "b": "\"Grande\" é o ponto de partida.",
+        "a": "\"Grande\" é o ponto de partida.",
         "c": "\"Sabedoria\" fecha o versículo."
       },
       "hint": "Procure a palavra entre vírgulas.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra como Deus trata o justo na aflição: revela e instrui"
+          "text": "Diz que Deus fecha os ouvidos na dor"
         },
         {
           "id": "b",
-          "text": "Nega que Deus faça justiça aos oprimidos"
-        },
-        {
-          "id": "c",
           "text": "Afirma que grilhões são o fim sem ensino"
         },
         {
+          "id": "c",
+          "text": "Nega que Deus faça justiça aos oprimidos"
+        },
+        {
           "id": "d",
-          "text": "Diz que Deus fecha os ouvidos na dor"
+          "text": "Na aflição, revela e instrui o justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "abre-lhes também os ouvidos para a instrução",
       "feedbackCorrect": "Nos grilhões, Deus mostra transgressões e abre os ouvidos.",
       "feedbackWrong": {
-        "b": "36:6 afirma a justiça.",
-        "c": "36:10 mostra instrução.",
-        "d": "O texto fala de abrir, não fechar."
+        "a": "O texto fala de abrir, não fechar.",
+        "b": "36:10 mostra instrução.",
+        "c": "36:6 afirma a justiça."
       },
       "hint": "Leia o que Deus faz nos grilhões.",
       "learningObjective": "Relacionar justiça e instrução.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo caráter; o lugar espaçoso fecha."
       },
-      "hint": "Pense: caráter → ouvidos → livramento.",
+      "hint": "Siga quem é grande e o cuidado que essa grandeza produz.",
       "learningObjective": "Compreender a estrutura do trecho.",
       "evidence": [
         "Jó 36:5–16"
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "opressão"
+          "text": "delícias"
         },
         {
           "id": "b",
-          "text": "felicidade"
+          "text": "opressão"
         },
         {
           "id": "c",
-          "text": "delícias"
+          "text": "felicidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por meio da opressão, lhe abre os ouvidos",
       "feedbackCorrect": "O meio é a opressão.",
       "feedbackWrong": {
-        "b": "\"Felicidade\" está em 36:11.",
-        "c": "\"Delícias\" está em 36:11."
+        "a": "\"Delícias\" está em 36:11.",
+        "c": "\"Felicidade\" está em 36:11."
       },
-      "hint": "Veja a expressão \"por meio\".",
+      "hint": "Olhe o meio citado entre a aflição e o que se abre.",
       "learningObjective": "Lembrar o meio da instrução.",
       "evidence": [
         "Jó 36:15"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Aflito antes de guardar"
-        },
-        {
-          "id": "b",
           "text": "Lista de inimigos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Templo sem luz"
+        },
+        {
+          "id": "c",
+          "text": "Aflito antes de guardar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por meio da opressão, lhe abre os ouvidos",
       "feedbackCorrect": "Nos dois textos, a aflição precede o aprendizado.",
       "feedbackWrong": {
-        "b": "Não há lista de inimigos.",
-        "c": "Não se fala de templo."
+        "a": "Não há lista de inimigos.",
+        "b": "Não se fala de templo."
       },
       "hint": "Compare aflição e ensino.",
       "learningObjective": "Relacionar Eliú ao Salmo.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lugar espaçoso"
-        },
-        {
-          "id": "b",
           "text": "boca da angústia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tua mesa"
+        },
+        {
+          "id": "c",
+          "text": "lugar espaçoso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para um lugar espaçoso",
       "feedbackCorrect": "O destino é um lugar espaçoso.",
       "feedbackWrong": {
-        "b": "Isso e de onde ele livra, nao o destino.",
-        "c": "A mesa fecha o versiculo; o destino do livramento vem antes."
+        "a": "Isso e de onde ele livra, nao o destino.",
+        "b": "A mesa fecha o versiculo; o destino do livramento vem antes."
       },
       "hint": "Veja para onde Deus livra.",
       "learningObjective": "Sustentar a leitura do livramento.",
@@ -756,15 +756,15 @@
         },
         {
           "id": "b",
-          "text": "Deus grande despreza os aflitos"
-        },
-        {
-          "id": "c",
           "text": "Abrir os ouvidos é impossível na dor"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O lugar espaçoso nunca vem depois da angústia"
+        },
+        {
+          "id": "d",
+          "text": "Deus grande despreza os aflitos"
         }
       ],
       "correctOptionId": "a",
@@ -772,9 +772,9 @@
       "evidenceSpan": "por meio da opressão, lhe abre os ouvidos",
       "feedbackCorrect": "Ouvidos abertos e lugar espaçoso sustentam a leitura.",
       "feedbackWrong": {
-        "b": "36:5 diz que a ninguém despreza.",
-        "c": "36:10 e 36:15 falam de abrir ouvidos.",
-        "d": "36:16 fala do lugar espaçoso."
+        "b": "36:10 e 36:15 falam de abrir ouvidos.",
+        "c": "36:16 fala do lugar espaçoso.",
+        "d": "36:5 diz que a ninguém despreza."
       },
       "hint": "Una 36:15 e 36:16.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pela opressão; o lugar espaçoso fecha."
       },
-      "hint": "Siga: opressão → disciplina → lugar espaçoso.",
+      "hint": "Siga a ação formadora e o espaço que ela abre.",
       "learningObjective": "Ver o fio da disciplina.",
       "evidence": [
         "Jó 36:15",
@@ -863,7 +863,7 @@
         "b": "O texto não diz \"exalta\" aqui.",
         "c": "O texto não diz \"chama\" aqui."
       },
-      "hint": "Veja o verbo depois de \"ninguém\".",
+      "hint": "Repare na atitude que a grandeza não pratica com ninguém.",
       "learningObjective": "Lembrar o termo do caráter de Deus.",
       "evidence": [
         "Jó 36:5"
@@ -896,11 +896,11 @@
         },
         {
           "id": "b",
-          "text": "Lista de armas"
+          "text": "Cântico sem palavras"
         },
         {
           "id": "c",
-          "text": "Cântico sem palavras"
+          "text": "Lista de armas"
         }
       ],
       "correctOptionId": "a",
@@ -908,8 +908,8 @@
       "evidenceSpan": "para um lugar espaçoso",
       "feedbackCorrect": "Nos dois textos, o livramento leva a um lugar amplo.",
       "feedbackWrong": {
-        "b": "Não há lista de armas.",
-        "c": "Não se fala de cântico sem palavras."
+        "b": "Não se fala de cântico sem palavras.",
+        "c": "Não há lista de armas."
       },
       "hint": "Compare o destino do livramento.",
       "learningObjective": "Ligar o lugar espaçoso ao Salmo.",

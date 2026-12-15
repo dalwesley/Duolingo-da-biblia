@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Impôs trabalhos forçados, sem expulsar de todo"
-        },
-        {
-          "id": "b",
           "text": "Expulsou todos de imediato"
         },
         {
+          "id": "b",
+          "text": "Forçou, mas não expulsou"
+        },
+        {
           "id": "c",
-          "text": "Fez aliança de igualdade"
+          "text": "Abandonou as cidades"
         },
         {
           "id": "d",
-          "text": "Abandonou as cidades"
+          "text": "Fez aliança de igualdade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "impuseram aos cananeus trabalhos forçados",
       "feedbackCorrect": "Trabalho forçado, não expulsão total.",
       "feedbackWrong": {
-        "b": "Não expulsaram de todo.",
-        "c": "Não há aliança igual.",
-        "d": "Permaneceram na terra."
+        "a": "Não expulsaram de todo.",
+        "c": "Permaneceram na terra.",
+        "d": "Não há aliança igual."
       },
       "hint": "Leia o contudo.",
       "learningObjective": "Reconhecer a expulsão incompleta.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela condição."
       },
-      "hint": "O que Josué diz primeiro?",
+      "hint": "Josué manda o povo grande ao bosque para abrir clareira.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 17:15"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "quinhão"
-        },
-        {
-          "id": "b",
           "text": "exército"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "templo"
+        },
+        {
+          "id": "c",
+          "text": "quinhão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma sorte apenas e um quinhão",
       "feedbackCorrect": "Um quinhão.",
       "feedbackWrong": {
-        "b": "Não é exército.",
-        "c": "A palavra é quinhão."
+        "a": "Não é exército.",
+        "b": "A palavra é quinhão."
       },
       "hint": "Veja o segundo pedido.",
       "learningObjective": "Lembrar a palavra quinhão.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Subir e abrir o bosque"
+          "text": "Desistir da terra"
         },
         {
           "id": "b",
-          "text": "Desistir da terra"
+          "text": "Subir e abrir o bosque"
         },
         {
           "id": "c",
           "text": "Pedir carros de ferro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "subam ao bosque e façam para si lá uma clareira",
       "feedbackCorrect": "A resposta é tomar posse no bosque.",
       "feedbackWrong": {
-        "b": "Não é desistir.",
+        "a": "Não é desistir.",
         "c": "Não pedem carros."
       },
       "hint": "Veja a ordem de Josué.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
+          "text": "ferro"
         },
         {
           "id": "b",
-          "text": "ferro"
+          "text": "Porém"
         },
         {
           "id": "c",
           "text": "floresta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porém, a região montanhosa será sua",
       "feedbackCorrect": "Porém introduz a posse da montanha.",
       "feedbackWrong": {
-        "b": "Ferro é o medo.",
+        "a": "Ferro é o medo.",
         "c": "Floresta é o terreno."
       },
       "hint": "Olhe a primeira palavra.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "São grandes; por isso devem abrir o bosque"
+          "text": "São pequenos; por isso pedem menos"
         },
         {
           "id": "b",
-          "text": "São pequenos; por isso pedem menos"
+          "text": "São grandes; por isso devem abrir o bosque"
         },
         {
           "id": "c",
@@ -509,12 +509,12 @@
           "text": "O Senhor não os abençoou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Se vocês são um povo tão grande, subam ao bosque",
       "feedbackCorrect": "A grandeza vira missão.",
       "feedbackWrong": {
-        "b": "Não são tratados como pequenos.",
+        "a": "Não são tratados como pequenos.",
         "c": "Há ordem de ampliar.",
         "d": "Eles mesmos citam a bênção."
       },
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela expulsão incompleta."
       },
-      "hint": "O que vem antes da reclamação?",
+      "hint": "Os cananeus que ficam provocam a queixa do quinhão e a ordem do bosque.",
       "learningObjective": "Ordenar a sequência da cena",
       "evidence": [
         "Josué 17:12",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ferro"
+          "text": "barro"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "ferro"
         },
         {
           "id": "c",
-          "text": "barro"
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "têm carros de ferro",
       "feedbackCorrect": "Carros de ferro.",
       "feedbackWrong": {
-        "b": "Não é ouro.",
-        "c": "A palavra é ferro."
+        "a": "A palavra é ferro.",
+        "c": "Não é ouro."
       },
       "hint": "Veja o material dos carros.",
       "learningObjective": "Lembrar o medo nomeado.",
@@ -637,11 +637,11 @@
         },
         {
           "id": "b",
-          "text": "Fugir dos carros"
+          "text": "Adorar o ferro"
         },
         {
           "id": "c",
-          "text": "Adorar o ferro"
+          "text": "Fugir dos carros"
         }
       ],
       "correctOptionId": "a",
@@ -649,8 +649,8 @@
       "evidenceSpan": "ainda que tenham carros de ferro",
       "feedbackCorrect": "Nos dois textos carros não cancelam a ordem.",
       "feedbackWrong": {
-        "b": "O elo é não temer.",
-        "c": "Há expulsão."
+        "b": "Há expulsão.",
+        "c": "O elo é não temer."
       },
       "hint": "Compare o medo dos carros.",
       "learningObjective": "Ligar carros a Deuteronômio.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "expulsará"
+          "text": "floresta"
         },
         {
           "id": "b",
-          "text": "ferro"
+          "text": "expulsará"
         },
         {
           "id": "c",
-          "text": "floresta"
+          "text": "ferro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você expulsará os cananeus",
       "feedbackCorrect": "Expulsará marca a promessa.",
       "feedbackWrong": {
-        "b": "Ferro é o obstáculo.",
-        "c": "Floresta é o terreno."
+        "a": "Floresta é o terreno.",
+        "c": "Ferro é o obstáculo."
       },
       "hint": "Veja o verbo da promessa.",
       "learningObjective": "Tocar o que sustenta a vitória.",
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor já abençoou; falta tomar posse com fé"
-        },
-        {
-          "id": "b",
           "text": "O quinhão prova abandono divino"
         },
         {
+          "id": "b",
+          "text": "Abençoou; falta tomar posse"
+        },
+        {
           "id": "c",
-          "text": "Carros de ferro anulam a promessa"
+          "text": "Josué manda desistir do bosque"
         },
         {
           "id": "d",
-          "text": "Josué manda desistir do bosque"
+          "text": "Carros de ferro anulam a promessa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você expulsará os cananeus, ainda que tenham carros de ferro",
       "feedbackCorrect": "Bênção e expulsão.",
       "feedbackWrong": {
-        "b": "Há bênção citada.",
-        "c": "Carros não anulam.",
-        "d": "Há ordem de subir."
+        "a": "Há bênção citada.",
+        "c": "Há ordem de subir.",
+        "d": "Carros não anulam."
       },
       "hint": "Una bênção e ordem.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela reclamação."
       },
-      "hint": "O que vem antes da ordem?",
+      "hint": "A queixa do quinhão único recebe a ordem do bosque e a promessa apesar do ferro.",
       "learningObjective": "Encadear reclamação e fé",
       "evidence": [
         "Josué 17:14",
@@ -840,24 +840,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sua"
+          "text": "nossa"
         },
         {
           "id": "b",
-          "text": "deles"
+          "text": "sua"
         },
         {
           "id": "c",
-          "text": "nossa"
+          "text": "deles"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a região montanhosa será sua",
       "feedbackCorrect": "Será sua.",
       "feedbackWrong": {
-        "b": "O possessivo é sua.",
-        "c": "O texto diz sua."
+        "a": "O texto diz sua.",
+        "c": "O possessivo é sua."
       },
       "hint": "Veja o possessivo.",
       "learningObjective": "Lembrar a posse prometida.",
@@ -892,11 +892,11 @@
         },
         {
           "id": "b",
-          "text": "Abandonar a herança"
+          "text": "Temer o bosque"
         },
         {
           "id": "c",
-          "text": "Temer o bosque"
+          "text": "Abandonar a herança"
         }
       ],
       "correctOptionId": "a",
@@ -904,8 +904,8 @@
       "evidenceSpan": "subam ao bosque e façam para si lá uma clareira",
       "feedbackCorrect": "Nos dois textos há ordem de tomar posse.",
       "feedbackWrong": {
-        "b": "O elo é posse.",
-        "c": "Não é abandono."
+        "b": "Não é abandono.",
+        "c": "O elo é posse."
       },
       "hint": "Pense no ânimo para possuir.",
       "learningObjective": "Ligar o bosque à ordem inicial.",

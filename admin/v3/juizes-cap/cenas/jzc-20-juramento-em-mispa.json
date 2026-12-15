@@ -197,7 +197,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mispá"
+          "text": "benjamitas"
         },
         {
           "id": "b",
@@ -205,16 +205,16 @@
         },
         {
           "id": "c",
-          "text": "benjamitas"
+          "text": "Mispá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um juramento em Mispá",
       "feedbackCorrect": "Mispá.",
       "feedbackWrong": {
-        "b": "Filha é o objeto.",
-        "c": "Benjamitas são o alvo."
+        "a": "Benjamitas são o alvo.",
+        "b": "Filha é o objeto."
       },
       "hint": "Veja o lugar.",
       "learningObjective": "Identificar Mispá.",
@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quatrocentas"
+          "text": "Mil"
         },
         {
           "id": "b",
@@ -245,21 +245,21 @@
         },
         {
           "id": "c",
-          "text": "Mil"
+          "text": "Nenhuma"
         },
         {
           "id": "d",
-          "text": "Nenhuma"
+          "text": "400"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "quatrocentas moças virgens",
       "feedbackCorrect": "Quatrocentas.",
       "feedbackWrong": {
+        "a": "Não são mil.",
         "b": "Não são doze.",
-        "c": "Não são mil.",
-        "d": "Há moças."
+        "c": "Há moças."
       },
       "hint": "Leia o número.",
       "learningObjective": "Reconhecer quatrocentas.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pelo juramento."
       },
-      "hint": "A quem não dar?",
+      "hint": "Siga o juramento; a filha não vai aos benjamitas.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 21:1"
@@ -327,26 +327,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tribo"
+          "text": "cidade"
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "tribo"
         },
         {
           "id": "c",
           "text": "arca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que hoje falta uma tribo",
       "feedbackCorrect": "Tribo.",
       "feedbackWrong": {
-        "b": "Não é cidade.",
+        "a": "Não é cidade.",
         "c": "Não é arca."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o que hoje está em falta.",
       "learningObjective": "Lembrar tribo.",
       "evidence": [
         "Juízes 21:3"
@@ -375,7 +375,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Compadecimento de Benjamim"
+          "text": "Sem lamento"
         },
         {
           "id": "b",
@@ -383,18 +383,18 @@
         },
         {
           "id": "c",
-          "text": "Sem lamento"
+          "text": "Compadecimento de Benjamim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se compadeceram de seu irmão Benjamim",
       "feedbackCorrect": "Compadecimento.",
       "feedbackWrong": {
-        "b": "Há compadecimento.",
-        "c": "Há lamento."
+        "a": "Há lamento.",
+        "b": "Há compadecimento."
       },
-      "hint": "O que sentem?",
+      "hint": "Note o lamento pelo irmão eliminado.",
       "learningObjective": "Ligar lamento e compadecimento.",
       "evidence": [
         "Juízes 21:6"
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "false": "O pois liga juramento e crise."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note o pois que trava as filhas.",
       "learningObjective": "Ver a causa.",
       "evidence": [
         "Juízes 21:7"
@@ -490,15 +490,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Exterminem; entretanto poupem certas mulheres"
+          "text": "Exterminem, mas poupem virgens"
         },
         {
           "id": "b",
-          "text": "Exterminem a todos sem exceção"
+          "text": "Sem ordem de ataque"
         },
         {
           "id": "c",
-          "text": "Sem ordem de ataque"
+          "text": "Exterminem a todos sem exceção"
         },
         {
           "id": "d",
@@ -510,8 +510,8 @@
       "evidenceSpan": "Entretanto, isto é o que vocês devem fazer",
       "feedbackCorrect": "Contraste da ordem.",
       "feedbackWrong": {
-        "b": "Há exceção.",
-        "c": "Há ordem.",
+        "b": "Há ordem.",
+        "c": "Há exceção.",
         "d": "Homens são exterminados."
       },
       "hint": "Leia o Entretanto.",
@@ -600,7 +600,7 @@
         "b": "Não é banquete.",
         "c": "Não é templo."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o que fizeram em Mispá.",
       "learningObjective": "Lembrar juramento.",
       "evidence": [
         "Juízes 21:1"
@@ -629,23 +629,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pague o voto a Deus"
+          "text": "Ignore o juramento"
         },
         {
           "id": "b",
-          "text": "Ignore o juramento"
+          "text": "Pague o voto a Deus"
         },
         {
           "id": "c",
           "text": "Vote sem peso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois juramos ao Senhor",
       "feedbackCorrect": "Voto perante Deus.",
       "feedbackWrong": {
-        "b": "Não ignorar.",
+        "a": "Não ignorar.",
         "c": "Há peso."
       },
       "hint": "Compare o voto.",
@@ -745,7 +745,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O juramento deixa falta de tribo e pede remendo violento"
+          "text": "Sem ausência não há dor"
         },
         {
           "id": "b",
@@ -753,21 +753,21 @@
         },
         {
           "id": "c",
-          "text": "Sem ausência não há dor"
+          "text": "Siló ordenou o voto"
         },
         {
           "id": "d",
-          "text": "Siló ordenou o voto"
+          "text": "Juramento parte o povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "que hoje falta uma tribo",
       "feedbackCorrect": "Povo partido.",
       "feedbackWrong": {
+        "a": "Há dor.",
         "b": "Há remendo.",
-        "c": "Há dor.",
-        "d": "Voto em Mispá."
+        "c": "Voto em Mispá."
       },
       "hint": "Una juramento e falta.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pelo juramento."
       },
-      "hint": "O que trazem?",
+      "hint": "Note o voto sem esposas; a ausência puxa as virgens.",
       "learningObjective": "Encadear o remendo",
       "evidence": [
         "Juízes 21:1",
@@ -836,7 +836,7 @@
       "options": [
         {
           "id": "a",
-          "text": "quatrocentas"
+          "text": "mil"
         },
         {
           "id": "b",
@@ -844,16 +844,16 @@
         },
         {
           "id": "c",
-          "text": "mil"
+          "text": "quatrocentas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quatrocentas moças virgens",
       "feedbackCorrect": "Quatrocentas.",
       "feedbackWrong": {
-        "b": "Não são doze.",
-        "c": "Não são mil."
+        "a": "Não são mil.",
+        "b": "Não são doze."
       },
       "hint": "Veja o número.",
       "learningObjective": "Lembrar quatrocentas.",
@@ -888,11 +888,11 @@
         },
         {
           "id": "b",
-          "text": "Voto sem custo"
+          "text": "Paz sem espada"
         },
         {
           "id": "c",
-          "text": "Paz sem espada"
+          "text": "Voto sem custo"
         }
       ],
       "correctOptionId": "a",
@@ -900,8 +900,8 @@
       "evidenceSpan": "passem ao fio da espada os moradores de Jabes-Gileade",
       "feedbackCorrect": "Laço do voto.",
       "feedbackWrong": {
-        "b": "Há custo.",
-        "c": "Há espada."
+        "b": "Há espada.",
+        "c": "Há custo."
       },
       "hint": "Compare o laço.",
       "learningObjective": "Ligar a Provérbios.",

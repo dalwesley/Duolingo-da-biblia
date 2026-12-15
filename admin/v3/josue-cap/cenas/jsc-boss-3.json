@@ -192,7 +192,7 @@
       "feedbackWrong": {
         "false": "Cumpriu tudo."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note se Josué deixou alguma palavra sem cumprir.",
       "learningObjective": "Observar o cumprimento.",
       "evidence": [
         "Josué 11:15"
@@ -253,28 +253,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouviu a voz de um homem"
+          "text": "Parou só a chuva"
         },
         {
           "id": "b",
-          "text": "Ignorou Josué"
+          "text": "Ouviu um homem"
         },
         {
           "id": "c",
-          "text": "Parou só a chuva"
+          "text": "Ignorou Josué"
         },
         {
           "id": "d",
           "text": "Deixou Israel só"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tendo o Senhor ouvido a voz de um homem",
       "feedbackCorrect": "Ouviu a voz.",
       "feedbackWrong": {
-        "b": "Ele ouviu.",
-        "c": "Há luta.",
+        "a": "Há luta.",
+        "c": "Ele ouviu.",
         "d": "Há presença."
       },
       "hint": "Leia a razão do dia.",
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sol."
       },
-      "hint": "Qual astro primeiro?",
+      "hint": "Note o sol em Gibeão e a lua no vale na mesma ordem de parar.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 10:12"
@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "bosque"
+          "text": "mar"
         },
         {
           "id": "b",
@@ -351,16 +351,16 @@
         },
         {
           "id": "c",
-          "text": "mar"
+          "text": "bosque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "subam ao bosque",
       "feedbackCorrect": "Bosque.",
       "feedbackWrong": {
-        "b": "Não é vale.",
-        "c": "A palavra é bosque."
+        "a": "A palavra é bosque.",
+        "b": "Não é vale."
       },
       "hint": "Veja o destino.",
       "learningObjective": "Lembrar o bosque.",
@@ -431,24 +431,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "irmãos"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "irmãos"
+          "text": "povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu, porém, permaneci firme",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Povo foi desanimado.",
-        "c": "Irmãos desanimaram."
+        "a": "Irmãos desanimaram.",
+        "c": "Povo foi desanimado."
       },
       "hint": "Procure após eu.",
       "learningObjective": "Tocar o contraste.",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Senhor."
       },
-      "hint": "Quem ordena primeiro?",
+      "hint": "A ordem do Senhor e a de Moisés se encontram no cumprimento de Josué.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 11:15"
@@ -554,11 +554,11 @@
         },
         {
           "id": "b",
-          "text": "antes"
+          "text": "depois"
         },
         {
           "id": "c",
-          "text": "depois"
+          "text": "antes"
         }
       ],
       "correctOptionId": "a",
@@ -566,8 +566,8 @@
       "evidenceSpan": "porque o Senhor estava lutando",
       "feedbackCorrect": "Porque.",
       "feedbackWrong": {
-        "b": "Antes situa.",
-        "c": "Depois situa."
+        "b": "Depois situa.",
+        "c": "Antes situa."
       },
       "hint": "Procure a conjunção final.",
       "learningObjective": "Tocar a causa.",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Perseverou; por isso a terra será herança"
+          "text": "Jurou contra Moisés"
         },
         {
           "id": "b",
@@ -602,17 +602,17 @@
         },
         {
           "id": "d",
-          "text": "Jurou contra Moisés"
+          "text": "Firmeza gera a herança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois perseveraste em seguir ao SENHOR",
       "feedbackCorrect": "Perseverança e herança.",
       "feedbackWrong": {
+        "a": "Moisés a favor.",
         "b": "Ele perseverou.",
-        "c": "Recebe.",
-        "d": "Moisés a favor."
+        "c": "Recebe."
       },
       "hint": "Leia o pois.",
       "learningObjective": "Compreender a herança.",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pela luta."
       },
-      "hint": "O que abre o bloco?",
+      "hint": "Observe quem luta por Israel e o que Calebe pede em Hebrom.",
       "learningObjective": "Ordenar a sequência",
       "evidence": [
         "Josué 10:14",
@@ -685,11 +685,11 @@
         },
         {
           "id": "b",
-          "text": "calado"
+          "text": "longe"
         },
         {
           "id": "c",
-          "text": "longe"
+          "text": "calado"
         }
       ],
       "correctOptionId": "a",
@@ -697,8 +697,8 @@
       "evidenceSpan": "permaneci firme em seguir ao Senhor",
       "feedbackCorrect": "Firme.",
       "feedbackWrong": {
-        "b": "Não é calado.",
-        "c": "A palavra é firme."
+        "b": "A palavra é firme.",
+        "c": "Não é calado."
       },
       "hint": "Veja o predicativo.",
       "learningObjective": "Lembrar firme.",
@@ -729,26 +729,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor luta por vós"
-        },
-        {
-          "id": "b",
           "text": "Povo luta só"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sol sem ordem"
+        },
+        {
+          "id": "c",
+          "text": "Senhor luta por vós"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor estava lutando por Israel",
       "feedbackCorrect": "Luta divina.",
       "feedbackWrong": {
-        "b": "O elo é a luta.",
-        "c": "Há Deus."
+        "a": "O elo é a luta.",
+        "b": "Há Deus."
       },
-      "hint": "Quem luta?",
+      "hint": "Compare quem peleja por Israel neste dia com o mar.",
       "learningObjective": "Ligar ao Êxodo.",
       "evidence": [
         "Josué 10:14",
@@ -770,23 +770,23 @@
       "options": [
         {
           "id": "a",
-          "text": "carros de ferro"
+          "text": "Porém"
         },
         {
           "id": "b",
-          "text": "Porém"
+          "text": "carros de ferro"
         },
         {
           "id": "c",
           "text": "floresta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ainda que tenham carros de ferro",
       "feedbackCorrect": "Carros de ferro.",
       "feedbackWrong": {
-        "b": "Porém é contraste.",
+        "a": "Porém é contraste.",
         "c": "Floresta é o terreno."
       },
       "hint": "Veja o ainda que.",
@@ -833,7 +833,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cumprimento."
       },
-      "hint": "O que fecha?",
+      "hint": "Observe Josué cumprindo a ordem recebida e a terra saindo da guerra.",
       "learningObjective": "Ordenar cumprimento",
       "evidence": [
         "Josué 11:15",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nenhuma palavra"
+          "text": "servo"
         },
         {
           "id": "b",
@@ -898,16 +898,16 @@
         },
         {
           "id": "c",
-          "text": "servo"
+          "text": "nenhuma palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sem deixar de lado nenhuma palavra",
       "feedbackCorrect": "Nenhuma palavra.",
       "feedbackWrong": {
-        "b": "Moisés transmite.",
-        "c": "Servo descreve."
+        "a": "Servo descreve.",
+        "b": "Moisés transmite."
       },
       "hint": "Veja o que não ficou de lado.",
       "learningObjective": "Tocar a totalidade.",
@@ -930,7 +930,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aos oitenta e cinco, ainda confia e recebe"
+          "text": "Josué nega Hebrom"
         },
         {
           "id": "b",
@@ -938,21 +938,21 @@
         },
         {
           "id": "c",
-          "text": "Josué nega Hebrom"
+          "text": "Só força física importa"
         },
         {
           "id": "d",
-          "text": "Só força física importa"
+          "text": "Aos 85 ainda confia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "visto que perseverou em seguir o Senhor, Deus de Israel",
       "feedbackCorrect": "Perseverança.",
       "feedbackWrong": {
+        "a": "Josué concede.",
         "b": "Promessa vive.",
-        "c": "Josué concede.",
-        "d": "Fé sustenta."
+        "c": "Fé sustenta."
       },
       "hint": "Una idade e fé.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1021,24 +1021,24 @@
       "options": [
         {
           "id": "a",
-          "text": "repousou"
+          "text": "fugiu"
         },
         {
           "id": "b",
-          "text": "explodiu"
+          "text": "repousou"
         },
         {
           "id": "c",
-          "text": "fugiu"
+          "text": "explodiu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a terra repousou da guerra",
       "feedbackCorrect": "Repousou.",
       "feedbackWrong": {
-        "b": "Não explodiu.",
-        "c": "O verbo é repousou."
+        "a": "O verbo é repousou.",
+        "c": "Não explodiu."
       },
       "hint": "Veja o verbo.",
       "learningObjective": "Lembrar repouso.",
@@ -1069,23 +1069,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Não temer carros"
+          "text": "Fugir dos carros"
         },
         {
           "id": "b",
-          "text": "Fugir dos carros"
+          "text": "Não temer carros"
         },
         {
           "id": "c",
           "text": "Adorar o ferro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ainda que tenham carros de ferro",
       "feedbackCorrect": "Carros não cancelam.",
       "feedbackWrong": {
-        "b": "Não temer.",
+        "a": "Não temer.",
         "c": "Há expulsão."
       },
       "hint": "Compare carros.",
@@ -1110,7 +1110,7 @@
       "options": [
         {
           "id": "a",
-          "text": "detém-te"
+          "text": "vale"
         },
         {
           "id": "b",
@@ -1118,16 +1118,16 @@
         },
         {
           "id": "c",
-          "text": "vale"
+          "text": "detém-te"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sol, detém-te em Gibeão",
       "feedbackCorrect": "Detém-te.",
       "feedbackWrong": {
-        "b": "Lua no vale.",
-        "c": "Vale é o lugar."
+        "a": "Vale é o lugar.",
+        "b": "Lua no vale."
       },
       "hint": "Veja o imperativo.",
       "learningObjective": "Tocar detém-te.",
@@ -1173,7 +1173,7 @@
       "feedbackWrong": {
         "default": "Comece pela firmeza."
       },
-      "hint": "O que vem depois de Hebrom?",
+      "hint": "A firmeza de Calebe em Hebrom e a subida de José ao bosque são o mesmo chamado.",
       "learningObjective": "Encadear fé e posse",
       "evidence": [
         "Josué 14:8",

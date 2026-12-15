@@ -168,24 +168,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pele"
+          "text": "linho"
         },
         {
           "id": "b",
-          "text": "cinzas"
+          "text": "pele"
         },
         {
           "id": "c",
-          "text": "linho"
+          "text": "cinzas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vestirá sua túnica de linho",
       "feedbackCorrect": "Túnica e calções eram de linho.",
       "feedbackWrong": {
-        "a": "A pele é o corpo, não o tecido.",
-        "b": "As cinzas são o que ele recolhe."
+        "b": "A pele é o corpo, não o tecido.",
+        "c": "As cinzas são o que ele recolhe."
       },
       "hint": "Veja o que túnica e calções tinham em comum.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (6:10).",
@@ -208,7 +208,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lavava o altar com água"
+          "text": "Trocava as vestes por outras"
         },
         {
           "id": "b",
@@ -216,21 +216,21 @@
         },
         {
           "id": "c",
-          "text": "Oferecia mais um holocausto"
+          "text": "Lavava o altar com água"
         },
         {
           "id": "d",
-          "text": "Trocava as vestes por outras"
+          "text": "Oferecia mais um holocausto"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele despirá suas vestes e vestirá outras",
       "feedbackCorrect": "As roupas do altar não saíam do acampamento.",
       "feedbackWrong": {
-        "a": "A lavagem do altar não é citada.",
         "b": "O fogo nunca se apagava.",
-        "c": "O verso fala de cinzas, não de nova oferta."
+        "c": "A lavagem do altar não é citada.",
+        "d": "O verso fala de cinzas, não de nova oferta."
       },
       "hint": "Veja o que acontece com a roupa do sacerdote.",
       "learningObjective": "Escolher a leitura que o texto sustenta (6:11).",
@@ -276,7 +276,7 @@
       "feedbackWrong": {
         "default": "O verso começa com a regra do fogo."
       },
-      "hint": "Veja o que vem antes: a regra ou o trabalho do sacerdote?",
+      "hint": "Atente: o fogo fica aceso porque a lenha é renovada.",
       "learningObjective": "Reconhecer a sequência do texto (6:12).",
       "evidence": [
         "Levítico 6:12"
@@ -302,20 +302,20 @@
         },
         {
           "id": "b",
-          "text": "continuamente"
+          "text": "raramente"
         },
         {
           "id": "c",
-          "text": "raramente"
+          "text": "continuamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O fogo deve arder continuamente sobre o altar",
       "feedbackCorrect": "O fogo do altar nunca parava.",
       "feedbackWrong": {
         "a": "O verso não fala da força do fogo.",
-        "c": "\"Raramente\" contradiz o \"não se apagará\"."
+        "b": "\"Raramente\" contradiz o \"não se apagará\"."
       },
       "hint": "Veja o que o verso diz que nunca pode acontecer ao fogo.",
       "learningObjective": "Lembrar a palavra exata do versículo (6:13).",
@@ -346,24 +346,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O holocausto passa a ser queimado fora do altar"
+          "text": "O povo deixa de trazer ofertas ao altar"
         },
         {
           "id": "b",
-          "text": "Agora o sacerdote guarda o fogo da noite inteira"
+          "text": "O holocausto passa a ser queimado fora do altar"
         },
         {
           "id": "c",
-          "text": "O povo deixa de trazer ofertas ao altar"
+          "text": "Agora o sacerdote guarda o fogo da noite inteira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "toda a noite até pela manhã",
       "feedbackCorrect": "O holocausto queima a noite toda, e o sacerdote cuida do fogo.",
       "feedbackWrong": {
-        "a": "Ele permanece na lareira do altar.",
-        "c": "O verso não fala disso; é instrução aos sacerdotes."
+        "a": "O verso não fala disso; é instrução aos sacerdotes.",
+        "b": "Ele permanece na lareira do altar."
       },
       "hint": "Veja quanto tempo o holocausto fica na lareira.",
       "learningObjective": "Ligar o versículo ao seu contexto (6:9).",
@@ -425,20 +425,20 @@
         },
         {
           "id": "b",
-          "text": "noite"
+          "text": "lareira"
         },
         {
           "id": "c",
-          "text": "lareira"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "permanecerá na lareira do altar",
       "feedbackCorrect": "O holocausto ficava na lareira até o dia clarear.",
       "feedbackWrong": {
         "a": "Manhã é quando a noite termina.",
-        "b": "Noite é o tempo, não o lugar."
+        "c": "Noite é o tempo, não o lugar."
       },
       "hint": "Veja onde o fogo do altar ficava aceso.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (6:9).",
@@ -461,29 +461,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para mostrar que o culto não pode parar"
-        },
-        {
-          "id": "b",
-          "text": "Porque o fogo apagava todas as noites"
-        },
-        {
-          "id": "c",
           "text": "Para pedir mais lenha só nas festas"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Para mostrar que o culto não pode parar"
+        },
+        {
+          "id": "c",
           "text": "Porque cada sacerdote tinha um fogo"
+        },
+        {
+          "id": "d",
+          "text": "Porque o fogo apagava todas as noites"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não se apagará",
       "feedbackCorrect": "A repetição sublinha um culto contínuo.",
       "feedbackWrong": {
-        "b": "O texto diz que não se apagará.",
-        "c": "A lenha era posta cada manhã.",
-        "d": "O verso fala de um só altar."
+        "a": "A lenha era posta cada manhã.",
+        "c": "O verso fala de um só altar.",
+        "d": "O texto diz que não se apagará."
       },
       "hint": "Veja o que as duas frases dizem sobre o fogo.",
       "learningObjective": "Escolher a leitura que o texto sustenta (6:12–13).",
@@ -551,24 +551,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lado"
-        },
-        {
-          "id": "b",
           "text": "fundo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "meio"
+        },
+        {
+          "id": "c",
+          "text": "lado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e as colocará ao lado dele",
       "feedbackCorrect": "As cinzas esperavam junto ao altar antes de sair.",
       "feedbackWrong": {
-        "b": "O texto não fala do fundo do altar.",
-        "c": "Elas não ficam no meio do fogo."
+        "a": "O texto não fala do fundo do altar.",
+        "b": "Elas não ficam no meio do fogo."
       },
       "hint": "Pense em onde as cinzas esperam enquanto o sacerdote troca de roupa.",
       "learningObjective": "Lembrar a palavra exata do versículo (6:10).",
@@ -675,7 +675,7 @@
       "options": [
         {
           "id": "a",
-          "text": "altar"
+          "text": "continuamente"
         },
         {
           "id": "b",
@@ -683,16 +683,16 @@
         },
         {
           "id": "c",
-          "text": "continuamente"
+          "text": "altar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sobre o altar",
       "feedbackCorrect": "O altar nunca ficava sem fogo.",
       "feedbackWrong": {
-        "b": "O fogo é o que arde.",
-        "c": "\"Continuamente\" diz o tempo, não o lugar."
+        "a": "\"Continuamente\" diz o tempo, não o lugar.",
+        "b": "O fogo é o que arde."
       },
       "hint": "Veja onde ficava a lenha do sacerdote.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (6:13).",
@@ -715,29 +715,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O culto continua mesmo quando o povo dorme"
+          "text": "O holocausto é queimado às pressas"
         },
         {
           "id": "b",
-          "text": "O altar descansa durante a noite"
+          "text": "O culto continua mesmo quando o povo dorme"
         },
         {
           "id": "c",
-          "text": "O fogo só arde enquanto há gente olhando"
+          "text": "O altar descansa durante a noite"
         },
         {
           "id": "d",
-          "text": "O holocausto é queimado às pressas"
+          "text": "O fogo só arde enquanto há gente olhando"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toda a noite até pela manhã",
       "feedbackCorrect": "O altar trabalha a noite inteira diante do Senhor.",
       "feedbackWrong": {
-        "b": "O fogo se mantém aceso a noite toda.",
-        "c": "Ninguém precisa olhar: ele arde a noite inteira.",
-        "d": "Ele fica na lareira a noite toda."
+        "a": "Ele fica na lareira a noite toda.",
+        "c": "O fogo se mantém aceso a noite toda.",
+        "d": "Ninguém precisa olhar: ele arde a noite inteira."
       },
       "hint": "Veja quanto tempo o holocausto fica no altar.",
       "learningObjective": "Escolher a leitura que o texto sustenta (6:9).",
@@ -805,7 +805,7 @@
       "options": [
         {
           "id": "a",
-          "text": "baixo"
+          "text": "aceso"
         },
         {
           "id": "b",
@@ -813,16 +813,16 @@
         },
         {
           "id": "c",
-          "text": "aceso"
+          "text": "baixo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e o fogo do altar se manterá aceso",
       "feedbackCorrect": "O holocausto da noite exige fogo vivo.",
       "feedbackWrong": {
-        "a": "O verso não fala de fogo baixo.",
-        "b": "Nada cobre o fogo do altar."
+        "b": "Nada cobre o fogo do altar.",
+        "c": "O verso não fala de fogo baixo."
       },
       "hint": "Veja o que o holocausto da noite exige do fogo.",
       "learningObjective": "Lembrar a palavra exata do versículo (6:9).",
@@ -853,23 +853,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fervor que não esfria"
+          "text": "Zelo só de vez em quando"
         },
         {
           "id": "b",
-          "text": "Zelo só de vez em quando"
+          "text": "Fervor que não esfria"
         },
         {
           "id": "c",
           "text": "Serviço sem o espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sempre arderá sobre o altar",
       "feedbackCorrect": "Paulo pede fervor constante no serviço ao Senhor.",
       "feedbackWrong": {
-        "b": "Paulo pede zelo constante.",
+        "a": "Paulo pede zelo constante.",
         "c": "Paulo diz fervorosos no espírito."
       },
       "hint": "Veja como Paulo pede que se sirva ao Senhor.",

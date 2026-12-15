@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mostres"
+          "text": "Rogo-te"
         },
         {
           "id": "b",
-          "text": "glória"
+          "text": "mostres"
         },
         {
           "id": "c",
-          "text": "Rogo-te"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "me mostres a tua glória",
       "feedbackCorrect": "Ele pede ver a glória.",
       "feedbackWrong": {
-        "a": "Mostres é o verbo; o objeto é glória.",
-        "c": "Rogo-te introduz; o objeto é glória."
+        "a": "Rogo-te introduz; o objeto é glória.",
+        "b": "Mostres é o verbo; o objeto é glória."
       },
       "hint": "A última palavra do pedido.",
       "learningObjective": "Identificar o pedido da glória.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sua presença irá e dará descanso"
+          "text": "Negará qualquer graça"
         },
         {
           "id": "b",
-          "text": "Abandonará Moisés no deserto"
-        },
-        {
-          "id": "c",
           "text": "Mandará só um anjo sem presença"
         },
         {
+          "id": "c",
+          "text": "Sua presença irá e dará descanso"
+        },
+        {
           "id": "d",
-          "text": "Negará qualquer graça"
+          "text": "Abandonará Moisés no deserto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A minha presença irá contigo e eu te darei descanso",
       "feedbackCorrect": "Presença e descanso são a promessa.",
       "feedbackWrong": {
-        "b": "Há presença, não abandono.",
-        "c": "Ele promete a própria presença.",
-        "d": "Há graça e atendimento."
+        "a": "Há graça e atendimento.",
+        "b": "Ele promete a própria presença.",
+        "d": "Há presença, não abandono."
       },
       "hint": "Leia as duas partes da resposta.",
       "learningObjective": "Observar a promessa da presença.",
@@ -330,20 +330,20 @@
         },
         {
           "id": "b",
-          "text": "presença"
+          "text": "exército"
         },
         {
           "id": "c",
-          "text": "exército"
+          "text": "presença"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A minha presença irá contigo",
       "feedbackCorrect": "A presença irá com ele.",
       "feedbackWrong": {
         "a": "Não é ouro.",
-        "c": "O texto diz presença."
+        "b": "O texto diz presença."
       },
       "hint": "A minha ___ irá contigo.",
       "learningObjective": "Lembrar a palavra presença.",
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Desejo de ver a glória"
+          "text": "Volta ao Egito"
         },
         {
           "id": "b",
-          "text": "Volta ao Egito"
+          "text": "Desejo de ver a glória"
         },
         {
           "id": "c",
           "text": "Recusa de orar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "me mostres a tua glória",
       "feedbackCorrect": "O pedido da glória expressa o desejo da presença.",
       "feedbackWrong": {
-        "b": "Não há volta ao Egito.",
+        "a": "Não há volta ao Egito.",
         "c": "Há pedido, não recusa."
       },
       "hint": "Compare o contexto com o pedido.",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
+          "text": "Moisés"
         },
         {
           "id": "b",
@@ -457,7 +457,7 @@
         },
         {
           "id": "c",
-          "text": "Moisés"
+          "text": "nome"
         }
       ],
       "correctOptionId": "b",
@@ -465,10 +465,10 @@
       "evidenceSpan": "pois você achou graça diante de mim",
       "feedbackCorrect": "\"Pois\" introduz a graça como motivo.",
       "feedbackWrong": {
-        "a": "Nome vem depois; o marcador é pois.",
-        "c": "Moisés é o ouvinte; o marcador é pois."
+        "a": "Moisés é o ouvinte; o marcador é pois.",
+        "c": "Nome vem depois; o marcador é pois."
       },
-      "hint": "Qual palavra precede \"você achou graça\"?",
+      "hint": "Repare no motivo de o pedido ser atendido.",
       "learningObjective": "Tocar o marcador de resultado.",
       "evidence": [
         "Êxodo 33:17"
@@ -493,7 +493,7 @@
         },
         {
           "id": "b",
-          "text": "Ele faz passar a bondade e proclama o nome"
+          "text": "Ele recusa falar o próprio nome"
         },
         {
           "id": "c",
@@ -501,17 +501,17 @@
         },
         {
           "id": "d",
-          "text": "Ele recusa falar o próprio nome"
+          "text": "Ele faz passar a bondade e proclama o nome"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Farei passar toda a minha bondade",
       "feedbackCorrect": "A resposta à glória é bondade e proclamação do nome.",
       "feedbackWrong": {
         "a": "Há resposta clara.",
-        "c": "A face não será vista.",
-        "d": "Ele proclamará o nome."
+        "b": "Ele proclamará o nome.",
+        "c": "A face não será vista."
       },
       "hint": "O que Ele fará passar?",
       "learningObjective": "Relacionar glória e bondade.",
@@ -579,24 +579,24 @@
       "options": [
         {
           "id": "a",
-          "text": "bondade"
+          "text": "ira"
         },
         {
           "id": "b",
-          "text": "treva"
+          "text": "bondade"
         },
         {
           "id": "c",
-          "text": "ira"
+          "text": "treva"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toda a minha bondade",
       "feedbackCorrect": "Ele fará passar toda a sua bondade.",
       "feedbackWrong": {
-        "b": "O texto diz bondade.",
-        "c": "Não é ira neste versículo."
+        "a": "Não é ira neste versículo.",
+        "c": "O texto diz bondade."
       },
       "hint": "Toda a minha ___.",
       "learningObjective": "Lembrar a bondade que passa.",
@@ -627,7 +627,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mérito humano decisivo"
+          "text": "Misericórdia soberana de Deus"
         },
         {
           "id": "b",
@@ -635,16 +635,16 @@
         },
         {
           "id": "c",
-          "text": "Misericórdia soberana de Deus"
+          "text": "Mérito humano decisivo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "terei misericórdia de quem eu tiver misericórdia",
       "feedbackCorrect": "Paulo cita a misericórdia soberana anunciada a Moisés.",
       "feedbackWrong": {
-        "a": "O texto destaca a escolha de Deus.",
-        "b": "Há proclamação do nome."
+        "b": "Há proclamação do nome.",
+        "c": "O texto destaca a escolha de Deus."
       },
       "hint": "Quem decide a misericórdia?",
       "learningObjective": "Relacionar Êxodo e Romanos.",
@@ -744,15 +744,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ver a face plena é o direito de todo o povo"
+          "text": "Ela é dispensável se houver terra"
         },
         {
           "id": "b",
-          "text": "Deus recusa qualquer bondade a Moisés"
+          "text": "Ver a face plena é o direito de todo o povo"
         },
         {
           "id": "c",
-          "text": "Ela é dispensável se houver terra"
+          "text": "Deus recusa qualquer bondade a Moisés"
         },
         {
           "id": "d",
@@ -764,9 +764,9 @@
       "evidenceSpan": "Se a tua presença não for comigo, não nos faças subir",
       "feedbackCorrect": "A presença é indispensável; a glória vem com limite.",
       "feedbackWrong": {
-        "a": "Ninguém vê a face e vive.",
-        "b": "Ele faz passar a bondade.",
-        "c": "Moisés recusa subir sem presença."
+        "a": "Moisés recusa subir sem presença.",
+        "b": "Ninguém vê a face e vive.",
+        "c": "Ele faz passar a bondade."
       },
       "hint": "Una presença e limite da face.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pedido; João vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "O pedido de ver a glória recebe nome e bondade; João diz que a viram.",
       "learningObjective": "Ver o fio da glória na Escritura.",
       "evidence": [
         "Êxodo 33:18",
@@ -828,35 +828,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Êxodo 33:20, o que ninguém pode contemplar e viver?",
-      "prompt": "Em Êxodo 33:20, o que ninguém pode contemplar e viver?",
-      "cue": "Em Êxodo 33:20, o que ninguém pode contemplar e viver?",
+      "question": "Em Êxodo 33:20, complete: contemplar a face e ___.",
+      "prompt": "Em Êxodo 33:20, complete: contemplar a face e ___.",
+      "cue": "Em Êxodo 33:20, complete: contemplar a face e ___.",
       "verseRef": "Êxodo 33:20",
       "passageText": "Disse ainda: Não poderás ver a minha face, pois ninguém pode contemplar a minha face e viver.",
-      "template": "Disse ainda: Não poderás ver a minha ___, pois ninguém pode contemplar a minha face e viver.",
+      "template": "Disse ainda: Não poderás ver a minha face, pois ninguém pode contemplar a minha face e ___.",
       "options": [
         {
           "id": "a",
-          "text": "nuvem"
+          "text": "fugir"
         },
         {
           "id": "b",
-          "text": "face"
+          "text": "falar"
         },
         {
           "id": "c",
-          "text": "voz"
+          "text": "viver"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "contemplar a minha face e viver",
-      "feedbackCorrect": "Ninguém pode contemplar a face e viver.",
+      "feedbackCorrect": "A advertência termina em viver.",
       "feedbackWrong": {
-        "a": "O texto fala da face.",
-        "c": "O limite é a face."
+        "a": "O verso não fala de fuga.",
+        "b": "O perigo não é falar; é não sobreviver."
       },
-      "hint": "A minha ___ e viver.",
+      "hint": "Repare na palavra que fecha a advertência.",
       "learningObjective": "Lembrar o limite da visão.",
       "evidence": [
         "Êxodo 33:20"
@@ -885,7 +885,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Esconder o nome"
+          "text": "Ver a glória de Deus"
         },
         {
           "id": "b",
@@ -893,16 +893,16 @@
         },
         {
           "id": "c",
-          "text": "Ver a glória de Deus"
+          "text": "Esconder o nome"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tua glória",
       "feedbackCorrect": "O pedido de Moisés ecoa na glória vista em Cristo.",
       "feedbackWrong": {
-        "a": "Há revelação, não ocultação do tema.",
-        "b": "João afirma a glória vista."
+        "b": "João afirma a glória vista.",
+        "c": "Há revelação, não ocultação do tema."
       },
       "hint": "Que palavra une os dois textos?",
       "learningObjective": "Ligar glória em Êxodo e João.",

@@ -221,11 +221,11 @@
       "options": [
         {
           "id": "a",
-          "text": "fileiras"
+          "text": "ouro"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "fileiras"
         },
         {
           "id": "c",
@@ -237,8 +237,8 @@
       "evidenceSpan": "sobre a mesa de ouro puro",
       "feedbackCorrect": "Os pães ficavam sobre a mesa.",
       "feedbackWrong": {
-        "a": "Fileiras são a arrumação.",
-        "b": "Ouro é o material."
+        "a": "Ouro é o material.",
+        "b": "Fileiras são a arrumação."
       },
       "hint": "Veja onde as fileiras eram postas.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (24:6).",
@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "No primeiro sábado"
+          "text": "Na festa da Páscoa"
         },
         {
           "id": "b",
-          "text": "No Dia da Expiação"
+          "text": "No primeiro sábado"
         },
         {
           "id": "c",
-          "text": "No dia da colheita"
+          "text": "No Dia da Expiação"
         },
         {
           "id": "d",
-          "text": "Na festa da Páscoa"
+          "text": "No dia da colheita"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "no Dia da Expiação",
       "feedbackCorrect": "O jubileu começava com perdão.",
       "feedbackWrong": {
-        "a": "O verso não fala de sábado.",
-        "c": "A colheita não é citada.",
-        "d": "A Páscoa não aparece."
+        "a": "A Páscoa não aparece.",
+        "b": "O verso não fala de sábado.",
+        "d": "A colheita não é citada."
       },
       "hint": "Veja o nome do décimo dia do mês sétimo.",
       "learningObjective": "Escolher a leitura que o texto sustenta (25:9).",
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inteiras"
+          "text": "vazias"
         },
         {
           "id": "b",
-          "text": "curtas"
+          "text": "inteiras"
         },
         {
           "id": "c",
-          "text": "vazias"
+          "text": "curtas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "serão sete semanas inteiras",
       "feedbackCorrect": "A contagem não pulava dias.",
       "feedbackWrong": {
-        "b": "Curtas mudaria a conta.",
-        "c": "Vazias não faz sentido."
+        "a": "Vazias não faz sentido.",
+        "c": "Curtas mudaria a conta."
       },
       "hint": "Pense em uma contagem sem faltar dia.",
       "learningObjective": "Lembrar a palavra exata do versículo (23:15).",
@@ -399,24 +399,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A fonte disso é o Senhor que os santifica"
+          "text": "A fonte disso é a escolha do povo"
         },
         {
           "id": "b",
-          "text": "A fonte disso é o esforço dos levitas"
+          "text": "A fonte disso é o Senhor que os santifica"
         },
         {
           "id": "c",
-          "text": "A fonte disso é a escolha do povo"
+          "text": "A fonte disso é o esforço dos levitas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu, o SENHOR que o santifico, sou santo",
       "feedbackCorrect": "A santidade vem do Deus santo.",
       "feedbackWrong": {
-        "b": "O verso aponta para Deus.",
-        "c": "O povo não santifica."
+        "a": "O povo não santifica.",
+        "c": "O verso aponta para Deus."
       },
       "hint": "Veja quem é santo no fim do argumento.",
       "learningObjective": "Ligar o versículo ao seu contexto (21:8).",
@@ -537,7 +537,7 @@
       "feedbackWrong": {
         "false": "O verso cita os estrangeiros em Israel."
       },
-      "hint": "Veja quem mais apresenta oferta além de Israel.",
+      "hint": "Note onde a frase abre: qualquer que.",
       "learningObjective": "Julgar uma afirmação pelo texto (22:18).",
       "evidence": [
         "Levítico 22:18"
@@ -558,23 +558,23 @@
       "options": [
         {
           "id": "a",
-          "text": "lâmpada"
+          "text": "azeite"
         },
         {
           "id": "b",
-          "text": "azeite"
+          "text": "lâmpada"
         },
         {
           "id": "c",
           "text": "candelabro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "haja lâmpada acesa continuamente",
       "feedbackCorrect": "A luz não podia se apagar.",
       "feedbackWrong": {
-        "b": "O azeite alimenta a chama.",
+        "a": "O azeite alimenta a chama.",
         "c": "O candelabro segura a luz."
       },
       "hint": "Veja o que arde diante do Senhor.",
@@ -602,25 +602,25 @@
         },
         {
           "id": "b",
-          "text": "Do que compravam no Egito"
-        },
-        {
-          "id": "c",
           "text": "Do que a terra dava sozinha"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Do que os sacerdotes davam"
+        },
+        {
+          "id": "d",
+          "text": "Do que compravam no Egito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o que nascer espontaneamente",
       "feedbackCorrect": "Deus sustentava sem plantio.",
       "feedbackWrong": {
         "a": "Não se semeava.",
-        "b": "O Egito não aparece.",
-        "d": "Os sacerdotes não são citados."
+        "c": "Os sacerdotes não são citados.",
+        "d": "O Egito não aparece."
       },
       "hint": "Veja o que nasce sem semeadura.",
       "learningObjective": "Escolher a leitura que o texto sustenta (25:11).",
@@ -688,24 +688,24 @@
       "options": [
         {
           "id": "a",
-          "text": "governar"
-        },
-        {
-          "id": "b",
           "text": "ensinar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "contaminar"
+        },
+        {
+          "id": "c",
+          "text": "governar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nem se deixará contaminar",
       "feedbackCorrect": "O contato com a morte o tornava impuro.",
       "feedbackWrong": {
-        "a": "Governar não é o risco.",
-        "b": "Ensinar não é proibido."
+        "a": "Ensinar não é proibido.",
+        "c": "Governar não é o risco."
       },
       "hint": "Pense no contato com o morto da família.",
       "learningObjective": "Lembrar a palavra exata do versículo (21:11).",
@@ -736,7 +736,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo oferece animais doentes"
+          "text": "Sacrifício com mancha aceito"
         },
         {
           "id": "b",
@@ -744,7 +744,7 @@
         },
         {
           "id": "c",
-          "text": "Sacrifício com mancha aceito"
+          "text": "Cristo oferece animais doentes"
         }
       ],
       "correctOptionId": "b",
@@ -752,8 +752,8 @@
       "evidenceSpan": "que seja sem defeito",
       "feedbackCorrect": "Hebreus mostra Cristo como a oferta perfeita.",
       "feedbackWrong": {
-        "a": "Cristo oferece a si mesmo.",
-        "c": "Hebreus diz sem mácula."
+        "a": "Hebreus diz sem mácula.",
+        "c": "Cristo oferece a si mesmo."
       },
       "hint": "Veja o que Cristo oferece em Hebreus.",
       "learningObjective": "Ligar o versículo ao seu contexto (22:21).",
@@ -781,20 +781,20 @@
         },
         {
           "id": "b",
-          "text": "animais"
+          "text": "espada"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "animais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a espada não passará a sua região",
       "feedbackCorrect": "A guerra ficaria longe.",
       "feedbackWrong": {
         "a": "A paz é dada.",
-        "b": "Os animais cessam."
+        "c": "Os animais cessam."
       },
       "hint": "Veja a arma que ficaria longe.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (26:6).",
@@ -896,23 +896,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "marido"
         },
         {
           "id": "b",
-          "text": "marido"
+          "text": "santos"
         },
         {
           "id": "c",
           "text": "desonrada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois são santos diante de seu Deus",
       "feedbackCorrect": "O chamado explica a regra do casamento.",
       "feedbackWrong": {
-        "b": "Marido é do caso da repudiada.",
+        "a": "Marido é do caso da repudiada.",
         "c": "Desonrada é a mulher evitada."
       },
       "hint": "Veja a razão da regra do casamento.",
@@ -940,11 +940,11 @@
         },
         {
           "id": "b",
-          "text": "Só o pão bastava para celebrar"
+          "text": "A festa era só dos sacerdotes"
         },
         {
           "id": "c",
-          "text": "A festa era só dos sacerdotes"
+          "text": "Só o pão bastava para celebrar"
         },
         {
           "id": "d",
@@ -957,8 +957,8 @@
       "feedbackCorrect": "Celebrar não apaga o pecado; a festa o trata.",
       "feedbackWrong": {
         "a": "Há um bode pelo pecado.",
-        "b": "Havia animais também.",
-        "c": "O povo trazia as ofertas."
+        "b": "O povo trazia as ofertas.",
+        "c": "Havia animais também."
       },
       "hint": "Pense no bode junto dos cordeiros.",
       "learningObjective": "Escolher a leitura que o texto sustenta (23:18–19).",
@@ -1026,24 +1026,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dias"
+          "text": "anos"
         },
         {
           "id": "b",
-          "text": "mil"
+          "text": "dias"
         },
         {
           "id": "c",
-          "text": "anos"
+          "text": "mil"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "perseguirão dez mil",
       "feedbackCorrect": "Poucos venceriam multidões.",
       "feedbackWrong": {
-        "a": "Dias não são perseguidos.",
-        "c": "Anos não fazem sentido."
+        "a": "Anos não fazem sentido.",
+        "b": "Dias não são perseguidos."
       },
       "hint": "Pense em uma vitória fora de qualquer conta.",
       "learningObjective": "Lembrar a palavra exata do versículo (26:8).",
@@ -1074,24 +1074,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Voltar ao jugo da escravidão"
-        },
-        {
-          "id": "b",
           "text": "Liberdade só para os ricos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cristo nos libertou"
+        },
+        {
+          "id": "c",
+          "text": "Voltar ao jugo da escravidão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "proclamareis liberdade",
       "feedbackCorrect": "Paulo chama a permanecer na liberdade de Cristo.",
       "feedbackWrong": {
-        "a": "Paulo proíbe voltar ao jugo.",
-        "b": "A liberdade é para todos."
+        "a": "A liberdade é para todos.",
+        "c": "Paulo proíbe voltar ao jugo."
       },
       "hint": "Veja o que Paulo pede para manter firme.",
       "learningObjective": "Ligar o versículo ao seu contexto (25:10).",
@@ -1115,7 +1115,7 @@
       "options": [
         {
           "id": "a",
-          "text": "aceito"
+          "text": "defeito"
         },
         {
           "id": "b",
@@ -1123,16 +1123,16 @@
         },
         {
           "id": "c",
-          "text": "defeito"
+          "text": "aceito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois não será aceito",
       "feedbackCorrect": "Deus recusa a oferta defeituosa.",
       "feedbackWrong": {
-        "b": "Animal é quem é oferecido.",
-        "c": "Defeito é o problema."
+        "a": "Defeito é o problema.",
+        "b": "Animal é quem é oferecido."
       },
       "hint": "Veja o resultado da oferta defeituosa.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (22:20).",
@@ -1178,7 +1178,7 @@
       "feedbackWrong": {
         "default": "A paz completa a fartura."
       },
-      "hint": "Pense no que vem depois da mesa farta.",
+      "hint": "Olhe: o povo mora seguro porque uma safra alcança a outra.",
       "learningObjective": "Reconhecer a sequência do texto (26:5–6).",
       "evidence": [
         "Levítico 26:5–6"

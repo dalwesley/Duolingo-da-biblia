@@ -197,26 +197,26 @@
       "options": [
         {
           "id": "a",
-          "text": "lâmina"
-        },
-        {
-          "id": "b",
           "text": "mãe"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "homem"
+        },
+        {
+          "id": "c",
+          "text": "lâmina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Nunca passou uma lâmina sobre a minha cabeça",
       "feedbackCorrect": "Lâmina.",
       "feedbackWrong": {
-        "b": "Mãe marca o tempo.",
-        "c": "Homem é a comparação."
+        "a": "Mãe marca o tempo.",
+        "b": "Homem é a comparação."
       },
-      "hint": "O que não toca a cabeça?",
+      "hint": "Lembre o nazireu desde o ventre da mãe.",
       "learningObjective": "Identificar a lâmina.",
       "evidence": [
         "Juízes 16:17"
@@ -237,19 +237,19 @@
       "options": [
         {
           "id": "a",
-          "text": "As sete tranças da cabeça"
+          "text": "As sete tranças"
         },
         {
           "id": "b",
-          "text": "A barba de Sansão"
+          "text": "Os olhos dele"
         },
         {
           "id": "c",
-          "text": "As cordas novas"
+          "text": "A barba de Sansão"
         },
         {
           "id": "d",
-          "text": "Os olhos dele"
+          "text": "As cordas novas"
         }
       ],
       "correctOptionId": "a",
@@ -257,9 +257,9 @@
       "evidenceSpan": "raspou as sete tranças de sua cabeça",
       "feedbackCorrect": "Sete tranças.",
       "feedbackWrong": {
-        "b": "Não fala de barba.",
-        "c": "Cordas são noutro trecho.",
-        "d": "Olhos vêm depois."
+        "b": "Olhos vêm depois.",
+        "c": "Não fala de barba.",
+        "d": "Cordas são noutro trecho."
       },
       "hint": "Leia o que ela chama.",
       "learningObjective": "Reconhecer as tranças.",
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nazireu"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "nazireu"
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou nazireu de Deus",
       "feedbackCorrect": "Nazireu.",
       "feedbackWrong": {
-        "b": "Não é rei.",
-        "c": "Não é sacerdote."
+        "a": "Não é sacerdote.",
+        "c": "Não é rei."
       },
       "hint": "Veja o título.",
       "learningObjective": "Lembrar nazireu.",
@@ -375,26 +375,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Insistência até a morte"
-        },
-        {
-          "id": "b",
           "text": "Silêncio de Dalila"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem pressão"
+        },
+        {
+          "id": "c",
+          "text": "Insistência até a morte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "importunando-o todos os dias com suas palavras",
       "feedbackCorrect": "Importuna todos os dias.",
       "feedbackWrong": {
-        "b": "Há palavras.",
-        "c": "Há angústia."
+        "a": "Há palavras.",
+        "b": "Há angústia."
       },
-      "hint": "Com que frequência?",
+      "hint": "Note por quantos dias Dalila aperta com palavras.",
       "learningObjective": "Ligar insistência e queda.",
       "evidence": [
         "Juízes 16:16"
@@ -450,23 +450,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Contudo"
+          "text": "sono"
         },
         {
           "id": "b",
-          "text": "sono"
+          "text": "Contudo"
         },
         {
           "id": "c",
           "text": "filisteus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Contudo, ele não sabia",
       "feedbackCorrect": "Contudo.",
       "feedbackWrong": {
-        "b": "Sono é o estado.",
+        "a": "Sono é o estado.",
         "c": "Filisteus atacam."
       },
       "hint": "Olhe a virada.",
@@ -490,19 +490,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Se for rapado, a força se afasta"
+          "text": "Rapar afasta a força"
         },
         {
           "id": "b",
-          "text": "A força cresce ao rapar"
+          "text": "Sem condição alguma"
         },
         {
           "id": "c",
-          "text": "A lâmina aumenta o voto"
+          "text": "A força cresce ao rapar"
         },
         {
           "id": "d",
-          "text": "Sem condição alguma"
+          "text": "A lâmina aumenta o voto"
         }
       ],
       "correctOptionId": "a",
@@ -510,9 +510,9 @@
       "evidenceSpan": "se eu for rapado, a minha força se afastará de mim",
       "feedbackCorrect": "Condição e perda.",
       "feedbackWrong": {
-        "b": "A força se afasta.",
-        "c": "Lâmina quebra o sinal.",
-        "d": "Há se."
+        "b": "Há se.",
+        "c": "A força se afasta.",
+        "d": "Lâmina quebra o sinal."
       },
       "hint": "Leia o se.",
       "learningObjective": "Compreender a causa.",
@@ -581,26 +581,26 @@
       "options": [
         {
           "id": "a",
-          "text": "afastado"
-        },
-        {
-          "id": "b",
           "text": "aproximado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esquecido"
+        },
+        {
+          "id": "c",
+          "text": "afastado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor já havia se afastado dele",
       "feedbackCorrect": "Afastado.",
       "feedbackWrong": {
-        "b": "Não é aproximado.",
-        "c": "A palavra é afastado."
+        "a": "Não é aproximado.",
+        "b": "A palavra é afastado."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Repare na surpresa de Sansão ao acordar sem o Senhor.",
       "learningObjective": "Lembrar afastado.",
       "evidence": [
         "Juízes 16:20"
@@ -633,11 +633,11 @@
         },
         {
           "id": "b",
-          "text": "Lâmina obrigatória"
+          "text": "Sem consagração"
         },
         {
           "id": "c",
-          "text": "Sem consagração"
+          "text": "Lâmina obrigatória"
         }
       ],
       "correctOptionId": "a",
@@ -645,8 +645,8 @@
       "evidenceSpan": "Nunca passou uma lâmina sobre a minha cabeça",
       "feedbackCorrect": "Voto sem lâmina.",
       "feedbackWrong": {
-        "b": "Lâmina é proibida.",
-        "c": "Há nazireado."
+        "b": "Há nazireado.",
+        "c": "Lâmina é proibida."
       },
       "hint": "Compare o voto.",
       "learningObjective": "Ligar a Números.",
@@ -705,7 +705,7 @@
       "options": [
         {
           "id": "a",
-          "text": "força"
+          "text": "homem"
         },
         {
           "id": "b",
@@ -713,16 +713,16 @@
         },
         {
           "id": "c",
-          "text": "homem"
+          "text": "força"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a minha força se afastará de mim",
       "feedbackCorrect": "Força.",
       "feedbackWrong": {
-        "b": "Nazireu é o título.",
-        "c": "Homem é a comparação."
+        "a": "Homem é a comparação.",
+        "b": "Nazireu é o título."
       },
       "hint": "Qual título ele usa?",
       "learningObjective": "Tocar a força.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Entregar o consagrado afasta a presença do Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Dalila fortalece o voto"
-        },
-        {
-          "id": "c",
           "text": "O Senhor nunca se afasta"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A lâmina é só estética"
+        },
+        {
+          "id": "c",
+          "text": "Entregar afasta o Senhor"
+        },
+        {
+          "id": "d",
+          "text": "Dalila fortalece o voto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor já havia se afastado dele",
       "feedbackCorrect": "Consagrado entregue.",
       "feedbackWrong": {
-        "b": "Há queda.",
-        "c": "Há afastamento.",
-        "d": "Há perda de força."
+        "a": "Há afastamento.",
+        "b": "Há perda de força.",
+        "d": "Há queda."
       },
       "hint": "Una revelação e contudo.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tranças"
+          "text": "portas"
         },
         {
           "id": "b",
-          "text": "cordas"
+          "text": "tranças"
         },
         {
           "id": "c",
-          "text": "portas"
+          "text": "cordas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "raspou as sete tranças de sua cabeça",
       "feedbackCorrect": "Tranças.",
       "feedbackWrong": {
-        "b": "Não é cordas.",
-        "c": "Não é portas."
+        "a": "Não é portas.",
+        "c": "Não é cordas."
       },
       "hint": "O que está na cabeça?",
       "learningObjective": "Lembrar tranças.",
@@ -888,11 +888,11 @@
         },
         {
           "id": "b",
-          "text": "Revela tudo logo"
+          "text": "Sem cuidado"
         },
         {
           "id": "c",
-          "text": "Sem cuidado"
+          "text": "Revela tudo logo"
         }
       ],
       "correctOptionId": "a",
@@ -900,8 +900,8 @@
       "evidenceSpan": "revelou-lhe todo o seu coração",
       "feedbackCorrect": "O coração importa.",
       "feedbackWrong": {
-        "b": "Revelar tudo custa.",
-        "c": "Há aviso."
+        "b": "Há aviso.",
+        "c": "Revelar tudo custa."
       },
       "hint": "Compare o coração.",
       "learningObjective": "Ligar a Provérbios.",

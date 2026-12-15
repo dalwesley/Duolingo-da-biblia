@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A nuvem encheu o átrio interior"
+          "text": "O homem recusou entrar"
         },
         {
           "id": "b",
@@ -244,21 +244,21 @@
         },
         {
           "id": "c",
-          "text": "Os querubins sumiram"
+          "text": "A nuvem encheu o átrio interior"
         },
         {
           "id": "d",
-          "text": "O homem recusou entrar"
+          "text": "Os querubins sumiram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a nuvem encheu o átrio interior",
       "feedbackCorrect": "Com a entrada do homem, a nuvem encheu o átrio interior.",
       "feedbackWrong": {
+        "a": "Ele entrou à vista do profeta.",
         "b": "O texto diz que a nuvem encheu, não esvaziou.",
-        "c": "Os querubins estavam à direita da casa.",
-        "d": "Ele entrou à vista do profeta."
+        "d": "Os querubins estavam à direita da casa."
       },
       "hint": "Veja o fim do versículo sobre o átrio.",
       "learningObjective": "Reconhecer o efeito da entrada do homem.",
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nuvem"
+          "text": "espada"
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "nuvem"
         },
         {
           "id": "c",
           "text": "porta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a nuvem encheu o átrio interior",
       "feedbackCorrect": "A palavra concreta é \"nuvem\".",
       "feedbackWrong": {
-        "b": "Não é espada: o texto fala da nuvem.",
+        "a": "Não é espada: o texto fala da nuvem.",
         "c": "Não é porta: é a nuvem que enche."
       },
       "hint": "Veja o sujeito do verbo \"encheu\".",
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória que se levanta"
+          "text": "Quatro rodas de berilo"
         },
         {
           "id": "b",
-          "text": "Quatro rodas de berilo"
+          "text": "Glória que se levanta"
         },
         {
           "id": "c",
           "text": "Mão debaixo das asas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a glória do Senhor se levantou do querubim",
       "feedbackCorrect": "O levantamento da glória é o núcleo do contexto.",
       "feedbackWrong": {
-        "b": "As rodas aparecem depois; aqui o foco é a glória.",
+        "a": "As rodas aparecem depois; aqui o foco é a glória.",
         "c": "A mão sob as asas não é a ponte do contexto."
       },
       "hint": "Compare o movimento da glória com o tema da cena.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
           "text": "nuvem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "átrio"
+        },
+        {
+          "id": "c",
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então a glória do Senhor se levantou do querubim",
       "feedbackCorrect": "\"Então\" introduz o movimento da glória.",
       "feedbackWrong": {
-        "b": "A nuvem é o resultado, não o marcador do início.",
-        "c": "O átrio resplandece depois; não marca o início."
+        "a": "A nuvem é o resultado, não o marcador do início.",
+        "b": "O átrio resplandece depois; não marca o início."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "Note o que introduz o deslocamento da presença.",
       "learningObjective": "Tocar o marcador de sequência.",
       "evidence": [
         "Ezequiel 10:4"
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O juízo das brasas avança enquanto a glória se move"
+          "text": "As brasas limpam só o átrio interior"
         },
         {
           "id": "b",
@@ -497,20 +497,20 @@
         },
         {
           "id": "c",
-          "text": "As brasas limpam só o átrio interior"
+          "text": "Juízo das brasas e glória em movimento"
         },
         {
           "id": "d",
           "text": "O homem de linho permanece fora da casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as espalhe sobre a cidade",
       "feedbackCorrect": "Brasas sobre a cidade e glória em movimento ocorrem juntos na cena.",
       "feedbackWrong": {
+        "a": "A ordem é sobre a cidade, não só o átrio.",
         "b": "A glória se move; as brasas são espalhadas.",
-        "c": "A ordem é sobre a cidade, não só o átrio.",
         "d": "Ele entra à vista do profeta."
       },
       "hint": "Una a ordem das brasas ao movimento da glória.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece no trono, passe às brasas e feche na glória."
       },
-      "hint": "Pense em trono, juízo e presença.",
+      "hint": "O trono sobre os querubins manda brasas; a glória sobe e enche a casa.",
       "learningObjective": "Ordenar os movimentos da visão.",
       "evidence": [
         "Ezequiel 10:1",
@@ -585,23 +585,23 @@
       "options": [
         {
           "id": "a",
-          "text": "levantou"
+          "text": "escondeu"
         },
         {
           "id": "b",
-          "text": "escondeu"
+          "text": "levantou"
         },
         {
           "id": "c",
           "text": "apagou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a glória do Senhor se levantou do querubim",
       "feedbackCorrect": "A ação que carrega o movimento é \"levantou\".",
       "feedbackWrong": {
-        "b": "Ela não se esconde: se levanta.",
+        "a": "Ela não se esconde: se levanta.",
         "c": "Não se apaga: se levanta e a casa se enche."
       },
       "hint": "Veja o verbo ligado à glória.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Casa cheia de nuvem"
+          "text": "Rodas de berilo"
         },
         {
           "id": "b",
-          "text": "Brasas sobre a cidade"
+          "text": "Casa cheia de nuvem"
         },
         {
           "id": "c",
-          "text": "Rodas de berilo"
+          "text": "Brasas sobre a cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a casa encheu-se de nuvem",
       "feedbackCorrect": "Nos dois textos, a casa/tenda se enche da nuvem da presença.",
       "feedbackWrong": {
-        "b": "As brasas não são o elo com Êxodo 40.",
-        "c": "As rodas não aparecem em Êxodo 40."
+        "a": "As rodas não aparecem em Êxodo 40.",
+        "c": "As brasas não são o elo com Êxodo 40."
       },
       "hint": "Compare o enchimento da casa pela nuvem.",
       "learningObjective": "Relacionar a nuvem de Ezequiel à de Êxodo.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "entrada da casa"
+          "text": "nuvem"
         },
         {
           "id": "b",
-          "text": "querubim"
+          "text": "entrada da casa"
         },
         {
           "id": "c",
-          "text": "nuvem"
+          "text": "querubim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se dirigiu à entrada da casa",
       "feedbackCorrect": "\"Entrada da casa\" mostra para onde a glória se dirige.",
       "feedbackWrong": {
-        "b": "O querubim é a origem, não o destino.",
-        "c": "A nuvem enche a casa; o destino da glória é a entrada."
+        "a": "A nuvem enche a casa; o destino da glória é a entrada.",
+        "c": "O querubim é a origem, não o destino."
       },
       "hint": "Procure para onde a glória se dirigiu.",
       "learningObjective": "Tocar o destino do movimento da glória.",
@@ -748,11 +748,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A presença se move enquanto o juízo das brasas atinge a cidade"
+          "text": "A glória impede qualquer juízo sobre Jerusalém"
         },
         {
           "id": "b",
-          "text": "A glória impede qualquer juízo sobre Jerusalém"
+          "text": "Presença se move e brasas atingem a cidade"
         },
         {
           "id": "c",
@@ -763,12 +763,12 @@
           "text": "Os querubins abandonam Deus e fogem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as espalhe sobre a cidade",
       "feedbackCorrect": "Brasas sobre a cidade e glória em movimento formam a leitura sustentada.",
       "feedbackWrong": {
-        "b": "Há juízo: brasas sobre a cidade.",
+        "a": "Há juízo: brasas sobre a cidade.",
         "c": "A ordem é sobre a cidade.",
         "d": "Os querubins permanecem na visão com a glória."
       },
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece no trono, passe às brasas e feche no levantamento."
       },
-      "hint": "Pense em presença, juízo e partida.",
+      "hint": "O trono vê a ordem das brasas; a glória se levanta para sair.",
       "learningObjective": "Encadear o sentido da visão.",
       "evidence": [
         "Ezequiel 10:1",
@@ -835,35 +835,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Ezequiel 10:4, o átrio resplandeceu com a ___ do Senhor.",
-      "prompt": "Em Ezequiel 10:4, o átrio resplandeceu com a ___ do Senhor.",
-      "cue": "Em Ezequiel 10:4, o átrio resplandeceu com a ___ do Senhor.",
+      "question": "Em Ezequiel 10:4, a casa encheu-se de nuvem, e o ___ resplandeceu.",
+      "prompt": "Em Ezequiel 10:4, a casa encheu-se de nuvem, e o ___ resplandeceu.",
+      "cue": "Em Ezequiel 10:4, a casa encheu-se de nuvem, e o ___ resplandeceu.",
       "verseRef": "Ezequiel 10:4",
       "passageText": "Então a glória do Senhor se levantou do querubim e se dirigiu à entrada da casa; a casa encheu-se de nuvem, e o átrio resplandeceu com a glória do Senhor.",
-      "template": "Então a ___ do Senhor se levantou do querubim e se dirigiu à entrada da casa; a casa encheu-se de nuvem, e o átrio resplandeceu com a glória do Senhor.",
+      "template": "Então a glória do Senhor se levantou do querubim e se dirigiu à entrada da casa; a casa encheu-se de nuvem, e o ___ resplandeceu com a glória do Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "átrio"
         },
         {
           "id": "b",
-          "text": "sombra"
+          "text": "muro"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "templo"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "o átrio resplandeceu com a glória do Senhor",
-      "feedbackCorrect": "O termo que carrega o sentido é \"glória\".",
+      "feedbackCorrect": "O lugar que resplandece é o átrio.",
       "feedbackWrong": {
-        "b": "Não é sombra: o átrio resplandece com a glória.",
-        "c": "Não é espada: é a glória."
+        "b": "Não é \"muro\". O versículo diz \"átrio\": o átrio resplandeceu com a glória do Senhor.",
+        "c": "Não é \"templo\". O versículo diz \"átrio\": o átrio resplandeceu com a glória do Senhor."
       },
-      "hint": "Veja o substantivo no fim do versículo.",
+      "hint": "Note o lugar que resplandece depois da nuvem.",
       "learningObjective": "Lembrar o termo da presença resplandecente.",
       "evidence": [
         "Ezequiel 10:4"
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Templo cheio da presença"
+          "text": "Brasas nas mãos"
         },
         {
           "id": "b",
-          "text": "Brasas nas mãos"
+          "text": "Templo cheio da presença"
         },
         {
           "id": "c",
           "text": "Rodas de berilo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a casa encheu-se de nuvem",
       "feedbackCorrect": "Nos dois, o santuário se enche da presença gloriosa de Deus.",
       "feedbackWrong": {
-        "b": "As brasas não são o elo com Apocalipse 15.",
+        "a": "As brasas não são o elo com Apocalipse 15.",
         "c": "As rodas não aparecem ali."
       },
       "hint": "Compare o enchimento do santuário.",

@@ -141,7 +141,7 @@
         "why": "3:12–13 deixa um povo humilde e um remanescente sem temor."
       }
     ],
-    "centralInsight": "O dia do Senhor julga e deixa um povo que confia nele",
+    "centralInsight": "O dia do Senhor juíza e deixa um povo que confia nele",
     "anchorQuestion": "Segundo Sofonias 3:12, que povo o Senhor deixa após o juízo?",
     "relatedVerses": [
       {
@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mansidão"
-        },
-        {
-          "id": "b",
           "text": "abrigo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "porventura"
+        },
+        {
+          "id": "c",
+          "text": "mansidão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "busquem a justiça, busquem a mansidão",
       "feedbackCorrect": "O chamado une justiça e mansidão.",
       "feedbackWrong": {
-        "b": "O abrigo é o resultado possível; o que se busca aqui é a mansidão.",
-        "c": "\"Porventura\" marca a possibilidade; o objeto da busca é a mansidão."
+        "a": "O abrigo é o resultado possível; o que se busca aqui é a mansidão.",
+        "b": "\"Porventura\" marca a possibilidade; o objeto da busca é a mansidão."
       },
       "hint": "Veja o segundo objeto do verbo \"busquem\".",
       "learningObjective": "Identificar a mansidão no chamado de 2:3.",
@@ -249,7 +249,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um povo humilde e modesto que confia no Senhor"
+          "text": "Um povo que abandona a face do Senhor"
         },
         {
           "id": "b",
@@ -257,21 +257,21 @@
         },
         {
           "id": "c",
-          "text": "Um povo que abandona a face do Senhor"
+          "text": "Um povo que jura também por Milcom"
         },
         {
           "id": "d",
-          "text": "Um povo que jura também por Milcom"
+          "text": "Um povo humilde e modesto que confia no Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "um povo humilde e modesto, que confia no nome do Senhor",
       "feedbackCorrect": "O Senhor deixa um povo humilde, modesto e confiante nele.",
       "feedbackWrong": {
+        "a": "Quem abandona aparece em 1:6, não em 3:12.",
         "b": "A soberba é removida em 3:11; o povo restante é humilde.",
-        "c": "Quem abandona aparece em 1:6, não em 3:12.",
-        "d": "O juramento a Milcom está em 1:5, no juízo."
+        "c": "O juramento a Milcom está em 1:5, no juízo."
       },
       "hint": "Leia os adjetivos do povo deixado.",
       "learningObjective": "Observar o povo humilde de Sofonias 3.",
@@ -339,23 +339,23 @@
       "options": [
         {
           "id": "a",
-          "text": "jejum"
+          "text": "iniquidade"
         },
         {
           "id": "b",
-          "text": "iniquidade"
+          "text": "jejum"
         },
         {
           "id": "c",
           "text": "louvor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não cometerá iniquidade, nem proferirá mentira",
       "feedbackCorrect": "O remanescente não cometerá iniquidade nem proferirá mentira.",
       "feedbackWrong": {
-        "a": "O texto não fala de jejum aqui.",
+        "b": "O texto não fala de jejum aqui.",
         "c": "Não é louvor que falta; é iniquidade que não haverá."
       },
       "hint": "Veja o primeiro objeto de \"não cometerá\".",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Busca antes da ira"
+          "text": "Juízo só para Judá"
         },
         {
           "id": "b",
-          "text": "Abrigo sem busca"
+          "text": "Busca antes da ira"
         },
         {
           "id": "c",
-          "text": "Juízo só para Judá"
+          "text": "Abrigo sem busca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Busquem ao Senhor, todos vocês, os mansos da terra",
       "feedbackCorrect": "O versículo une busca urgente e possibilidade de abrigo.",
       "feedbackWrong": {
-        "b": "O abrigo vem após a busca, com \"porventura\".",
-        "c": "O juízo também alcança as nações em 2:4–5."
+        "a": "O juízo também alcança as nações em 2:4–5.",
+        "c": "O abrigo vem após a busca, com \"porventura\"."
       },
       "hint": "Veja o tempo do chamado em relação ao dia.",
       "learningObjective": "Ligar 2:3 ao chamado antes da ira.",
@@ -490,7 +490,7 @@
       "feedbackWrong": {
         "default": "Comece pelo \"Então\"; o serviço em unidade fecha o versículo."
       },
-      "hint": "O versículo começa com o resultado do juízo.",
+      "hint": "A dádiva da fala limpa existe para a adoração unida.",
       "learningObjective": "Reconhecer a sequência de Sofonias 3:9.",
       "evidence": [
         "Sofonias 3:9"
@@ -546,23 +546,23 @@
       "options": [
         {
           "id": "a",
-          "text": "diante"
+          "text": "porque"
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "diante"
         },
         {
           "id": "c",
           "text": "convidados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque o dia do Senhor se aproxima",
       "feedbackCorrect": "\"Porque\" liga o silêncio à proximidade do dia.",
       "feedbackWrong": {
-        "a": "\"Diante\" indica posição, não a causa.",
+        "b": "\"Diante\" indica posição, não a causa.",
         "c": "\"Convidados\" fecha o versículo; a causa vem no meio."
       },
       "hint": "Procure a conjunção que introduz a causa.",
@@ -586,29 +586,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A soberba é arrancada e permanece um povo humilde"
-        },
-        {
-          "id": "b",
-          "text": "A soberba cresce e o povo confia em si mesmo"
-        },
-        {
-          "id": "c",
           "text": "O Senhor remove todo o povo sem deixar ninguém"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A soberba é arrancada e permanece um povo humilde"
+        },
+        {
+          "id": "c",
           "text": "O remanescente volta a jurar por Milcom"
+        },
+        {
+          "id": "d",
+          "text": "A soberba cresce e o povo confia em si mesmo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu arrancarei do meio de você os que se regozijam em sua soberania",
       "feedbackCorrect": "3:11 remove a soberba; 3:12 deixa o povo humilde que confia.",
       "feedbackWrong": {
-        "b": "O texto remove a soberba, não a aumenta.",
-        "c": "3:12 deixa um povo no meio.",
-        "d": "O remanescente de 3:13 vive sem mentira, não com Milcom."
+        "a": "3:12 deixa um povo no meio.",
+        "c": "O remanescente de 3:13 vive sem mentira, não com Milcom.",
+        "d": "O texto remove a soberba, não a aumenta."
       },
       "hint": "Compare o que é arrancado com o que é deixado.",
       "learningObjective": "Relacionar remoção da soberba e povo humilde.",
@@ -678,24 +678,24 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulhoso"
+          "text": "violento"
         },
         {
           "id": "b",
-          "text": "humilde"
+          "text": "orgulhoso"
         },
         {
           "id": "c",
-          "text": "violento"
+          "text": "humilde"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um povo humilde e modesto",
       "feedbackCorrect": "Ele deixa um povo humilde.",
       "feedbackWrong": {
-        "a": "\"Orgulhoso\" é o oposto do texto.",
-        "c": "\"Violento\" não descreve esse povo."
+        "a": "\"Violento\" não descreve esse povo.",
+        "b": "\"Orgulhoso\" é o oposto do texto."
       },
       "hint": "É o primeiro adjetivo do povo.",
       "learningObjective": "Lembrar o adjetivo do povo remanescente.",
@@ -726,24 +726,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dia do Senhor próximo"
-        },
-        {
-          "id": "b",
           "text": "Festa sem juízo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Paz automática a todos"
+        },
+        {
+          "id": "c",
+          "text": "Dia do Senhor próximo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o dia do Senhor se aproxima",
       "feedbackCorrect": "Nos dois textos, o dia do Senhor se aproxima e exige seriedade.",
       "feedbackWrong": {
-        "b": "Amós e Sofonias não tratam o dia como festa vazia.",
-        "c": "O dia próximo não é paz automática."
+        "a": "Amós e Sofonias não tratam o dia como festa vazia.",
+        "b": "O dia próximo não é paz automática."
       },
       "hint": "Compare o tema do dia em ambos.",
       "learningObjective": "Relacionar o dia do Senhor em Sofonias e Amós.",
@@ -767,7 +767,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "unidade"
         },
         {
           "id": "b",
@@ -775,18 +775,18 @@
         },
         {
           "id": "c",
-          "text": "unidade"
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, darei uma língua pura aos povos",
       "feedbackCorrect": "\"Então\" liga o juízo ao dom da língua pura.",
       "feedbackWrong": {
-        "b": "\"Povos\" recebe o dom; não marca a sequência.",
-        "c": "\"Unidade\" descreve o serviço, não a ligação."
+        "a": "\"Unidade\" descreve o serviço, não a ligação.",
+        "b": "\"Povos\" recebe o dom; não marca a sequência."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "A língua pura é dádiva para invocar o nome.",
       "learningObjective": "Reconhecer o marcador de sequência em 3:9.",
       "evidence": [
         "Sofonias 3:9"
@@ -830,7 +830,7 @@
       "feedbackWrong": {
         "default": "Comece pela costa como pastagem; a restituição fecha 2:7."
       },
-      "hint": "Siga 2:6 e depois 2:7.",
+      "hint": "O pasto na costa passa a pertencer a quem o Senhor restitui.",
       "learningObjective": "Compreender juízo e restituição em Sofonias 2.",
       "evidence": [
         "Sofonias 2:6–7"
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "no meio"
-        },
-        {
-          "id": "b",
           "text": "confia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "modesto"
+        },
+        {
+          "id": "c",
+          "text": "no meio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que confia no nome do Senhor",
       "feedbackCorrect": "O verbo \"confia\" mostra o apoio no nome do Senhor.",
       "feedbackWrong": {
-        "a": "\"No meio\" indica o lugar do povo.",
-        "c": "\"Modesto\" descreve o caráter; a confiança está no verbo."
+        "b": "\"Modesto\" descreve o caráter; a confiança está no verbo.",
+        "c": "\"No meio\" indica o lugar do povo."
       },
       "hint": "Procure o verbo ligado ao nome do Senhor.",
       "learningObjective": "Sustentar com o texto a confiança no Senhor.",
@@ -996,7 +996,7 @@
       "feedbackWrong": {
         "default": "Comece pelo dia próximo; o povo humilde fecha o arco."
       },
-      "hint": "Siga juízo, busca e remanescente.",
+      "hint": "O peso do juízo ainda deixa abrigo a quem confia.",
       "learningObjective": "Ver o arco do dia do Senhor na etapa.",
       "evidence": [
         "Sofonias 1:7",
@@ -1011,35 +1011,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Sofonias 2:3, que verbo resume o chamado aos mansos?",
-      "prompt": "Em Sofonias 2:3, que verbo resume o chamado aos mansos?",
-      "cue": "Em Sofonias 2:3, que verbo resume o chamado aos mansos?",
+      "question": "Em Sofonias 2:3, o que se pode achar no dia da ira?",
+      "prompt": "Em Sofonias 2:3, o que se pode achar no dia da ira?",
+      "cue": "Em Sofonias 2:3, o que se pode achar no dia da ira?",
       "verseRef": "Sofonias 2:3",
       "passageText": "Busquem ao Senhor, todos vocês, os mansos da terra, que praticam a sua justiça; busquem a justiça, busquem a mansidão; porventura, vocês poderão encontrar abrigo no dia da ira do Senhor.",
-      "template": "Busquem ao Senhor, todos vocês, os mansos da terra, que praticam a sua justiça; ___ a justiça, busquem a mansidão; porventura, vocês poderão encontrar abrigo no dia da ira do Senhor.",
+      "template": "Busquem ao Senhor, todos vocês, os mansos da terra, que praticam a sua justiça; busquem a justiça, busquem a mansidão; porventura, vocês poderão encontrar ___ no dia da ira do Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "fujam"
+          "text": "abrigo"
         },
         {
           "id": "b",
-          "text": "busquem"
+          "text": "riqueza"
         },
         {
           "id": "c",
-          "text": "calem"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Busquem ao Senhor, todos vocês, os mansos da terra",
-      "feedbackCorrect": "O verbo da etapa intermediária é \"busquem\".",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "encontrar abrigo no dia da ira",
+      "feedbackCorrect": "Porventura, poderão encontrar abrigo no dia da ira.",
       "feedbackWrong": {
-        "a": "O texto não manda fugir; manda buscar.",
-        "c": "O silêncio está em 1:7; aqui o verbo é buscar."
+        "b": "O texto não fala em riqueza; fala em abrigo no dia da ira.",
+        "c": "Não é glória o que se pode achar; é abrigo."
       },
-      "hint": "É o verbo repetido no versículo.",
+      "hint": "O porventura deixa esse achado incerto.",
       "learningObjective": "Lembrar o termo da busca urgente.",
       "evidence": [
         "Sofonias 2:3"
@@ -1068,7 +1068,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus habita com o humilde"
+          "text": "Povo sem confiança alguma"
         },
         {
           "id": "b",
@@ -1076,16 +1076,16 @@
         },
         {
           "id": "c",
-          "text": "Povo sem confiança alguma"
+          "text": "Deus habita com o humilde"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um povo humilde e modesto, que confia no nome do Senhor",
       "feedbackCorrect": "Os dois textos unem a presença de Deus ao povo humilde.",
       "feedbackWrong": {
-        "b": "Sofonias remove a soberba; Isaías valoriza o contrito.",
-        "c": "3:12 afirma confiança no nome do Senhor."
+        "a": "3:12 afirma confiança no nome do Senhor.",
+        "b": "Sofonias remove a soberba; Isaías valoriza o contrito."
       },
       "hint": "Compare o tipo de pessoa em ambos.",
       "learningObjective": "Ligar o povo humilde em Sofonias e Isaías.",
@@ -1172,7 +1172,7 @@
       "feedbackWrong": {
         "default": "Comece em Sofonias; depois Isaías e Amós."
       },
-      "hint": "Siga Sofonias, Isaías e Amós.",
+      "hint": "A pressa e a justiça cabem no mesmo chamado.",
       "learningObjective": "Ver a busca ao Senhor como fio bíblico.",
       "evidence": [
         "Sofonias 2:3",

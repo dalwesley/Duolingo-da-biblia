@@ -204,22 +204,22 @@
         },
         {
           "id": "b",
-          "text": "consultou"
+          "text": "Hebrom"
         },
         {
           "id": "c",
-          "text": "Hebrom"
+          "text": "consultou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Hebrom",
       "feedbackCorrect": "Isso: \"Hebrom\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja a última resposta do Senhor.",
       "learningObjective": "Identificar Hebrom.",
       "evidence": [
         "2 Samuel 2:1"
@@ -308,7 +308,7 @@
       "feedbackWrong": {
         "default": "Comece pelos homens de Judá."
       },
-      "hint": "O que vem depois da unção?",
+      "hint": "Os que ungem Davi contam o sepultamento de Saul.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 2:4"
@@ -432,7 +432,7 @@
       "feedbackWrong": {
         "false": "O trecho está no versículo."
       },
-      "hint": "Compare com o palco.",
+      "hint": "Veja a bênção que Davi manda a Jabes-Gileade.",
       "learningObjective": "Ver a bênção a Jabes.",
       "evidence": [
         "2 Samuel 2:5"
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vossas"
+          "text": "pois"
         },
         {
           "id": "b",
@@ -461,18 +461,18 @@
         },
         {
           "id": "c",
-          "text": "pois"
+          "text": "vossas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois",
       "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que liga o apelo à morte de Saul.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 2:7"
@@ -517,7 +517,7 @@
         "b": "Há bênção, não castigo.",
         "c": "Há unção em Hebrom."
       },
-      "hint": "Leia o pois.",
+      "hint": "Veja o motivo do ânimo que Davi pede.",
       "learningObjective": "Compreender a causa.",
       "evidence": [
         "2 Samuel 2:7"
@@ -561,7 +561,7 @@
       "feedbackWrong": {
         "default": "Comece pela consulta."
       },
-      "hint": "O que fecha a cena?",
+      "hint": "Note o que a resposta recebida provoca em seguida.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 2:1",
@@ -707,26 +707,26 @@
       "options": [
         {
           "id": "a",
-          "text": "ungiram"
+          "text": "vieram"
         },
         {
           "id": "b",
-          "text": "vieram"
+          "text": "ungiram"
         },
         {
           "id": "c",
           "text": "homens"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ungiram",
       "feedbackCorrect": "Isso: \"ungiram\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "\"vieram\" está no versículo, mas não responde à pergunta.",
+        "a": "\"vieram\" está no versículo, mas não responde à pergunta.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que os homens de Judá fazem com Davi ao chegar.",
       "learningObjective": "Tocar a unção.",
       "evidence": [
         "2 Samuel 2:4"
@@ -747,29 +747,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi silencia Judá e esconde a unção"
+          "text": "Davi espera o Senhor e honra quem sepultou"
         },
         {
           "id": "b",
-          "text": "Davi corre sozinho e castiga Jabes"
-        },
-        {
-          "id": "c",
           "text": "Davi recusa Hebrom e busca Gate"
         },
         {
+          "id": "c",
+          "text": "Davi silencia Judá e esconde a unção"
+        },
+        {
           "id": "d",
-          "text": "Davi espera o Senhor e honra quem sepultou Saul"
+          "text": "Davi corre sozinho e castiga Jabes"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Davi consultou ao Senhor",
       "feedbackCorrect": "Ouvir e honrar.",
       "feedbackWrong": {
-        "a": "Há unção pública.",
-        "b": "Há bênção a Jabes.",
-        "c": "Ele sobe a Hebrom."
+        "b": "Ele sobe a Hebrom.",
+        "c": "Há unção pública.",
+        "d": "Há bênção a Jabes."
       },
       "hint": "Una os três movimentos.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -828,24 +828,24 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Samuel 2:4, complete: ungiram ali Davi rei sobre a casa de ___.",
-      "prompt": "Em 2 Samuel 2:4, complete: ungiram ali Davi rei sobre a casa de ___.",
-      "cue": "Em 2 Samuel 2:4, complete: ungiram ali Davi rei sobre a casa de ___.",
+      "question": "Em 2 Samuel 2:4, complete: foram os homens de Jabes-Gileade que sepultaram ___.",
+      "prompt": "Em 2 Samuel 2:4, complete: foram os homens de Jabes-Gileade que sepultaram ___.",
+      "cue": "Em 2 Samuel 2:4, complete: foram os homens de Jabes-Gileade que sepultaram ___.",
       "verseRef": "2 Samuel 2:4",
       "passageText": "Então, vieram os homens de Judá e ungiram ali Davi rei sobre a casa de Judá. E informaram a Davi, dizendo: Foram os homens de Jabes-Gileade que sepultaram Saul.",
-      "template": "Então, vieram os homens de ___ e ungiram ali Davi rei sobre a casa de Judá. E informaram a Davi, dizendo: Foram os homens de Jabes-Gileade que sepultaram Saul.",
+      "template": "Então, vieram os homens de Judá e ungiram ali Davi rei sobre a casa de Judá. E informaram a Davi, dizendo: Foram os homens de Jabes-Gileade que sepultaram ___.",
       "options": [
         {
           "id": "a",
-          "text": "Israel"
+          "text": "Joabe"
         },
         {
           "id": "b",
-          "text": "Judá"
+          "text": "Saul"
         },
         {
           "id": "c",
-          "text": "Gate"
+          "text": "Abner"
         }
       ],
       "correctOptionId": "b",
@@ -853,10 +853,10 @@
       "evidenceSpan": "ungiram ali Davi rei sobre a casa de Judá",
       "feedbackCorrect": "Judá.",
       "feedbackWrong": {
-        "a": "Ainda não é todo Israel.",
-        "c": "Não é Gate."
+        "a": "O versículo não traz “Joabe” nesta lacuna.",
+        "c": "O versículo não traz “Abner” nesta lacuna."
       },
-      "hint": "Veja o alcance.",
+      "hint": "Repare na notícia que Judá traz a Davi.",
       "learningObjective": "Lembrar Judá.",
       "evidence": [
         "2 Samuel 2:4"

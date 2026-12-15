@@ -213,11 +213,11 @@
         },
         {
           "id": "b",
-          "text": "Antioquia"
+          "text": "cidade"
         },
         {
           "id": "c",
-          "text": "cidade"
+          "text": "Antioquia"
         }
       ],
       "correctOptionId": "a",
@@ -225,8 +225,8 @@
       "evidenceSpan": "apedrejaram Paulo",
       "feedbackCorrect": "O alvo do apedrejamento é Paulo.",
       "feedbackWrong": {
-        "b": "Antioquia é de onde vieram alguns judeus, não o apedrejado.",
-        "c": "A cidade é o lugar; quem apedrejam é Paulo."
+        "b": "A cidade é o lugar; quem apedrejam é Paulo.",
+        "c": "Antioquia é de onde vieram alguns judeus, não o apedrejado."
       },
       "hint": "Procure o nome depois de \"apedrejaram\".",
       "learningObjective": "Identificar quem foi apedrejado.",
@@ -317,7 +317,7 @@
       "feedbackWrong": {
         "default": "Comece pelo fortalecimento do ânimo."
       },
-      "hint": "O versículo começa com \"Fortalecendo\".",
+      "hint": "Note o ânimo que se firma no caminho do reino.",
       "learningObjective": "Reconhecer a sequência de Atos 14:22.",
       "evidence": [
         "Atos 14:22"
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandono total da fé"
+          "text": "Reino sem qualquer custo"
         },
         {
           "id": "b",
-          "text": "Entrada por muitas tribulações"
+          "text": "Abandono total da fé"
         },
         {
           "id": "c",
-          "text": "Reino sem qualquer custo"
+          "text": "Entrada por muitas tribulações"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por meio de muitas tribulações, é necessário entrarmos no reino de Deus",
       "feedbackCorrect": "O fortalecimento inclui a verdade das tribulações no caminho.",
       "feedbackWrong": {
-        "a": "Eles exortam a permanecer firmes na fé.",
-        "c": "O texto fala de muitas tribulações, não de caminho sem custo."
+        "a": "O texto fala de muitas tribulações, não de caminho sem custo.",
+        "b": "Eles exortam a permanecer firmes na fé."
       },
       "hint": "Leia o que eles mostram sobre o reino.",
       "learningObjective": "Ligar Atos 14:22 ao fortalecimento após a oposição.",
@@ -462,7 +462,7 @@
       "options": [
         {
           "id": "a",
-          "text": "judeus"
+          "text": "morto"
         },
         {
           "id": "b",
@@ -470,7 +470,7 @@
         },
         {
           "id": "c",
-          "text": "morto"
+          "text": "judeus"
         }
       ],
       "correctOptionId": "b",
@@ -478,10 +478,10 @@
       "evidenceSpan": "Contudo, alguns judeus de Antioquia e de Icônio chegaram",
       "feedbackCorrect": "\"Contudo\" introduz a virada: a multidão é instigada.",
       "feedbackWrong": {
-        "a": "\"Judeus\" nomeia quem chega; o marcador está no início.",
-        "c": "\"Morto\" é o que acreditavam; o marcador é \"Contudo\"."
+        "a": "\"Morto\" é o que acreditavam; o marcador é \"Contudo\".",
+        "c": "\"Judeus\" nomeia quem chega; o marcador está no início."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note a virada em que Paulo é apedrejado.",
       "learningObjective": "Reconhecer o marcador de contraste em 14:19.",
       "evidence": [
         "Atos 14:19"
@@ -506,15 +506,15 @@
         },
         {
           "id": "b",
-          "text": "Paulo abandona Barnabé e a missão"
+          "text": "Eles deixam de anunciar o evangelho"
         },
         {
           "id": "c",
-          "text": "Paulo se levanta e volta fortalecendo os discípulos"
+          "text": "Ele se levanta e os fortalece"
         },
         {
           "id": "d",
-          "text": "Eles deixam de anunciar o evangelho"
+          "text": "Paulo abandona Barnabé e a missão"
         }
       ],
       "correctOptionId": "c",
@@ -523,8 +523,8 @@
       "feedbackCorrect": "O resultado não é desistência: ele se levanta e fortalece.",
       "feedbackWrong": {
         "a": "Eles retornam a Listra, Icônio e Antioquia.",
-        "b": "Ele parte com Barnabé e volta às cidades.",
-        "d": "Eles anunciam o evangelho e fazem discípulos."
+        "b": "Eles anunciam o evangelho e fazem discípulos.",
+        "d": "Ele parte com Barnabé e volta às cidades."
       },
       "hint": "Siga o que acontece depois de \"Rodeado pelos discípulos\".",
       "learningObjective": "Relacionar oposição e fortalecimento.",
@@ -570,7 +570,7 @@
       "feedbackWrong": {
         "default": "Comece pelo apedrejamento; o cuidado fecha."
       },
-      "hint": "O fortalecimento vem depois da retomada da viagem.",
+      "hint": "Tido por morto, ele parte no outro dia para Derbe.",
       "learningObjective": "Compreender o movimento da cena.",
       "evidence": [
         "Atos 14:19–20"
@@ -592,7 +592,7 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulho"
+          "text": "ânimo"
         },
         {
           "id": "b",
@@ -600,18 +600,18 @@
         },
         {
           "id": "c",
-          "text": "ânimo"
+          "text": "orgulho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Fortalecendo o ânimo dos discípulos",
       "feedbackCorrect": "O cuidado pastoral começa pelo ânimo.",
       "feedbackWrong": {
-        "a": "O texto fala de ânimo, não de orgulho.",
-        "b": "O texto fala de ânimo, não de medo."
+        "b": "O texto fala de ânimo, não de medo.",
+        "c": "O texto fala de ânimo, não de orgulho."
       },
-      "hint": "Complete: \"Fortalecendo o ___ dos discípulos\".",
+      "hint": "A exortação pede firmeza na fé, rumo ao reino.",
       "learningObjective": "Lembrar a ação pastoral de 14:22.",
       "evidence": [
         "Atos 14:22"
@@ -716,24 +716,24 @@
       "options": [
         {
           "id": "a",
-          "text": "discípulos"
-        },
-        {
-          "id": "b",
           "text": "muitas tribulações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mostrando"
+        },
+        {
+          "id": "c",
+          "text": "discípulos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por meio de muitas tribulações, é necessário entrarmos no reino de Deus",
       "feedbackCorrect": "O texto amarra a entrada no reino a muitas tribulações.",
       "feedbackWrong": {
-        "a": "\"Discípulos\" são os ouvintes; o custo está em \"tribulações\".",
-        "c": "\"Mostrando\" introduz a frase; o conteúdo é as tribulações."
+        "b": "\"Mostrando\" introduz a frase; o conteúdo é as tribulações.",
+        "c": "\"Discípulos\" são os ouvintes; o custo está em \"tribulações\"."
       },
       "hint": "Procure o meio pelo qual é necessário entrar.",
       "learningObjective": "Sustentar com o texto o custo do reino.",
@@ -756,29 +756,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Eles evangelizam e não cuidam de líderes"
+          "text": "Apedrejado, Paulo abandona Listra para sempre"
         },
         {
           "id": "b",
-          "text": "O reino se entra sem qualquer tribulação"
-        },
-        {
-          "id": "c",
           "text": "A oposição não impede fortalecer e constituir igrejas"
         },
         {
+          "id": "c",
+          "text": "Eles evangelizam e não cuidam de líderes"
+        },
+        {
           "id": "d",
-          "text": "Apedrejado, Paulo abandona Listra para sempre"
+          "text": "O reino se entra sem qualquer tribulação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tendo-lhes constituído presbíteros em cada igreja",
       "feedbackCorrect": "Eles voltam, fortalecem e constituem presbíteros.",
       "feedbackWrong": {
-        "a": "Eles constituem presbíteros e os encomendam ao Senhor.",
-        "b": "O texto fala de muitas tribulações.",
-        "d": "Ele entra de novo na cidade e depois retorna a Listra."
+        "a": "Ele entra de novo na cidade e depois retorna a Listra.",
+        "c": "Eles constituem presbíteros e os encomendam ao Senhor.",
+        "d": "O texto fala de muitas tribulações."
       },
       "hint": "Una 14:22 com a constituição de 14:23.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -867,7 +867,7 @@
         "a": "O texto fala de presbíteros, não de mercadores.",
         "b": "O texto fala de presbíteros, não de soldados."
       },
-      "hint": "Complete: \"constituído ___ em cada igreja\".",
+      "hint": "Note quem foi posto em cada igreja.",
       "learningObjective": "Lembrar o termo do cuidado pastoral.",
       "evidence": [
         "Atos 14:23"

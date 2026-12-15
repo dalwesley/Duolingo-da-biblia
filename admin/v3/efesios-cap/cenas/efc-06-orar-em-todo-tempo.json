@@ -205,20 +205,20 @@
         },
         {
           "id": "b",
-          "text": "dever"
+          "text": "embaixador"
         },
         {
           "id": "c",
-          "text": "embaixador"
+          "text": "dever"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sou embaixador em cadeias",
       "feedbackCorrect": "Ele é embaixador em cadeias.",
       "feedbackWrong": {
         "a": "Cadeias descreve a situação.",
-        "b": "Dever fala do falar."
+        "c": "Dever fala do falar."
       },
       "hint": "Veja o predicado de sou.",
       "learningObjective": "Identificar o embaixador.",
@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Esquecer os santos"
+          "text": "Silêncio nas cadeias"
         },
         {
           "id": "b",
-          "text": "Palavra e intrepidez para o evangelho"
+          "text": "Esquecer os santos"
         },
         {
           "id": "c",
-          "text": "Silêncio nas cadeias"
+          "text": "Palavra e intrepidez"
         },
         {
           "id": "d",
           "text": "Fim da oração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com intrepidez fazer conhecido o mistério do evangelho",
       "feedbackCorrect": "Palavra e intrepidez.",
       "feedbackWrong": {
-        "a": "Há súplica pelos santos.",
-        "c": "Ele quer falar.",
+        "a": "Ele quer falar.",
+        "b": "Há súplica pelos santos.",
         "d": "Há perseverança."
       },
       "hint": "Leia o pedido.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela oração."
       },
-      "hint": "Siga 6:18–19.",
+      "hint": "Note a vigília que carrega a súplica aos santos.",
       "learningObjective": "Seguir a ordem da oração.",
       "evidence": [
         "Efésios 6:18"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "silêncio"
+          "text": "Espírito"
         },
         {
           "id": "b",
-          "text": "vinho"
+          "text": "Silêncio"
         },
         {
           "id": "c",
-          "text": "Espírito"
+          "text": "Vinho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "no Espírito",
       "feedbackCorrect": "Espírito é o âmbito da oração.",
       "feedbackWrong": {
-        "a": "Silêncio não é o mando.",
-        "b": "Vinho é de outro capítulo."
+        "b": "Silêncio não foi pedido.",
+        "c": "Vinho cabe em outro capítulo."
       },
       "hint": "Veja o complemento no.",
       "learningObjective": "Lembrar a palavra Espírito.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração no Espírito por todos"
+          "text": "Sem perseverança"
         },
         {
           "id": "b",
-          "text": "Oração só por si"
+          "text": "Oração no Espírito por todos"
         },
         {
           "id": "c",
-          "text": "Sem perseverança"
+          "text": "Oração só por si"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Orando em todo o tempo com toda oração e súplica, no Espírito",
       "feedbackCorrect": "A oração no Espírito fecha a luta.",
       "feedbackWrong": {
-        "b": "Há súplica pelos santos.",
-        "c": "Há perseverança."
+        "a": "Há perseverança.",
+        "c": "Há súplica pelos santos."
       },
       "hint": "Ligue armadura e oração.",
       "learningObjective": "Ligar o contexto à oração.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "mistério"
         },
         {
           "id": "b",
-          "text": "mistério"
+          "text": "para que"
         },
         {
           "id": "c",
           "text": "também"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que me seja dada, no abrir da minha boca, a palavra",
       "feedbackCorrect": "Para que introduz o propósito.",
       "feedbackWrong": {
-        "b": "Mistério é o conteúdo.",
+        "a": "Mistério é o conteúdo.",
         "c": "Também amplia o pedido."
       },
       "hint": "Procure a finalidade.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele informa e consola o coração deles"
+          "text": "Informa e consola o coração"
         },
         {
           "id": "b",
@@ -584,24 +584,24 @@
       "options": [
         {
           "id": "a",
-          "text": "silêncio"
-        },
-        {
-          "id": "b",
           "text": "intrepidez"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "medo"
+        },
+        {
+          "id": "c",
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "com intrepidez fazer conhecido",
       "feedbackCorrect": "Intrepidez é o modo pedido.",
       "feedbackWrong": {
-        "a": "Silêncio é o oposto.",
-        "c": "Medo não é o pedido."
+        "b": "Medo não é o pedido.",
+        "c": "Silêncio é o oposto."
       },
       "hint": "Veja o modo de fazer conhecido.",
       "learningObjective": "Lembrar a palavra intrepidez.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar pela palavra"
-        },
-        {
-          "id": "b",
           "text": "Sem evangelho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fim da súplica"
+        },
+        {
+          "id": "c",
+          "text": "Orar pela palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fazer conhecido o mistério do evangelho",
       "feedbackCorrect": "Ambos pedem oração pela palavra do evangelho.",
       "feedbackWrong": {
-        "b": "Há mistério do evangelho.",
-        "c": "Há súplica contínua."
+        "a": "Há mistério do evangelho.",
+        "b": "Há súplica contínua."
       },
       "hint": "Compare o pedido pela palavra.",
       "learningObjective": "Ligar a oração pela palavra.",
@@ -686,7 +686,7 @@
       "feedbackWrong": {
         "true": "O texto amplia a oração."
       },
-      "hint": "Leia 6:18–19.",
+      "hint": "Note a súplica pelos santos e a boca aberta.",
       "learningObjective": "Avaliar a leitura errada da oração.",
       "evidence": [
         "Efésios 6:18–24"
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "amam sinceramente"
+          "text": "Amém"
         },
         {
           "id": "b",
@@ -715,16 +715,16 @@
         },
         {
           "id": "c",
-          "text": "Amém"
+          "text": "amam sinceramente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "amam sinceramente o nosso Senhor Jesus Cristo",
       "feedbackCorrect": "Amam sinceramente sustenta o destinatário.",
       "feedbackWrong": {
-        "b": "A graça é o desejo.",
-        "c": "Amém fecha."
+        "a": "Amém fecha.",
+        "b": "A graça é o desejo."
       },
       "hint": "Veja o critério dos destinatários.",
       "learningObjective": "Tocar o trecho do amor sincero.",
@@ -751,25 +751,25 @@
         },
         {
           "id": "b",
-          "text": "Oração perseverante serve aos santos e ao evangelho"
-        },
-        {
-          "id": "c",
           "text": "Graça sem amor ao Senhor"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Embaixador em cadeias não ora"
+        },
+        {
+          "id": "d",
+          "text": "Oração aos santos e ao evangelho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Orando em todo o tempo com toda oração e súplica, no Espírito",
       "feedbackCorrect": "Oração, evangelho, Tíquico e graça aos que amam.",
       "feedbackWrong": {
         "a": "Tíquico informa.",
-        "c": "Graça aos que amam.",
-        "d": "Ele pede oração."
+        "b": "Graça aos que amam.",
+        "c": "Ele pede oração."
       },
       "hint": "Una o fio final.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -885,24 +885,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fim da oração"
+          "text": "Coragem para falar"
         },
         {
           "id": "b",
-          "text": "Sem cadeias"
+          "text": "Fim da oração"
         },
         {
           "id": "c",
-          "text": "Coragem para falar"
+          "text": "Sem cadeias"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que eu tenha coragem de falar",
       "feedbackCorrect": "Ambos pedem coragem para falar a palavra.",
       "feedbackWrong": {
-        "a": "Há oração contínua.",
-        "b": "Ele está em cadeias."
+        "b": "Há oração contínua.",
+        "c": "Ele está em cadeias."
       },
       "hint": "Compare o pedido de coragem.",
       "learningObjective": "Ligar a coragem para falar.",

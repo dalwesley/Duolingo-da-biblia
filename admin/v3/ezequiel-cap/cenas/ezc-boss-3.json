@@ -217,24 +217,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seus ídolos"
+          "text": "diante de si"
         },
         {
           "id": "b",
-          "text": "Filho do homem"
+          "text": "seus ídolos"
         },
         {
           "id": "c",
-          "text": "diante de si"
+          "text": "Filho do homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ergueram seus ídolos dentro do coração",
       "feedbackCorrect": "Eles ergueram seus ídolos dentro do coração.",
       "feedbackWrong": {
-        "b": "É o vocativo, não o que ergueram.",
-        "c": "Indica posição do tropeço, não o erguido."
+        "a": "Indica posição do tropeço, não o erguido.",
+        "c": "É o vocativo, não o que ergueram."
       },
       "hint": "Procure o objeto de ergueram.",
       "learningObjective": "Identificar os ídolos interiores.",
@@ -261,7 +261,7 @@
         },
         {
           "id": "b",
-          "text": "Os mercadores do Líbano"
+          "text": "Os anciãos sem ídolos"
         },
         {
           "id": "c",
@@ -269,7 +269,7 @@
         },
         {
           "id": "d",
-          "text": "Os anciãos sem ídolos"
+          "text": "Os mercadores do Líbano"
         }
       ],
       "correctOptionId": "a",
@@ -277,9 +277,9 @@
       "evidenceSpan": "assim entregarei os habitantes de Jerusalém",
       "feedbackCorrect": "A comparação aponta aos habitantes de Jerusalém.",
       "feedbackWrong": {
-        "b": "Não são os mercadores neste versículo.",
+        "b": "O alvo são os habitantes de Jerusalém.",
         "c": "A imagem das raposas é de outra cena.",
-        "d": "O alvo são os habitantes de Jerusalém."
+        "d": "Não são os mercadores neste versículo."
       },
       "hint": "Leia o fim da comparação com o sarmento.",
       "learningObjective": "Reconhecer o alvo do juízo da videira.",
@@ -325,7 +325,7 @@
       "feedbackWrong": {
         "default": "Comece pela posse; o pecar e morrer fecha."
       },
-      "hint": "Siga posse, comparação e resultado.",
+      "hint": "A posse inclui pai e filho; a morte fica com quem peca.",
       "learningObjective": "Reconhecer a ordem de Ezequiel 18:4.",
       "evidence": [
         "Ezequiel 18:4"
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vida no abandono"
-        },
-        {
-          "id": "b",
           "text": "Raposa nas ruínas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vento oriental"
+        },
+        {
+          "id": "c",
+          "text": "Vida no abandono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mesmo que estejas no teu sangue, vive",
       "feedbackCorrect": "O vive no sangue liga ao contexto da graça.",
       "feedbackWrong": {
-        "b": "É de outra cena da etapa.",
-        "c": "Não está neste trecho do boss."
+        "a": "É de outra cena da etapa.",
+        "b": "Não está neste trecho do boss."
       },
       "hint": "Una o comando vive ao tema da etapa.",
       "learningObjective": "Ligar o vive ao contexto.",
@@ -454,7 +454,7 @@
         "b": "É comparação de posse, não o resultado.",
         "c": "Afirma a posse, não o destino de quem peca."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o destino de quem peca, depois da comparação com o pai.",
       "learningObjective": "Identificar o destino da alma que peca.",
       "evidence": [
         "Ezequiel 18:4"
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece pela águia; o cedro fecha."
       },
-      "hint": "Siga descrição, lugar e ação.",
+      "hint": "A águia de muitas cores chega ao Líbano e arranca a ponta do cedro.",
       "learningObjective": "Reconhecer a ordem da parábola.",
       "evidence": [
         "Ezequiel 17:3"
@@ -554,23 +554,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "visões falsas"
         },
         {
           "id": "b",
-          "text": "visões falsas"
+          "text": "porém"
         },
         {
           "id": "c",
           "text": "cumprimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém, o Senhor não os enviou",
       "feedbackCorrect": "\"Porém\" introduz o contraste com o envio falso.",
       "feedbackWrong": {
-        "b": "É o conteúdo da mentira, não o marcador.",
+        "a": "É o conteúdo da mentira, não o marcador.",
         "c": "É o que eles esperam, não o contraste."
       },
       "hint": "Procure a palavra curta que vira a frase.",
@@ -594,29 +594,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ídolos no coração exigem resposta e conversão"
-        },
-        {
-          "id": "b",
-          "text": "Os ídolos no coração dispensam qualquer mudança"
-        },
-        {
-          "id": "c",
           "text": "Consultar basta sem apartar-se"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A conversão é só para estrangeiros"
+        },
+        {
+          "id": "c",
+          "text": "Os ídolos no coração dispensam qualquer mudança"
+        },
+        {
+          "id": "d",
+          "text": "Ídolos no coração exigem resposta e conversão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "ergueram seus ídolos dentro do coração",
       "feedbackCorrect": "O diagnóstico interior leva à conquista do coração e ao chamado.",
       "feedbackWrong": {
-        "b": "Há chamado claro à conversão.",
-        "c": "A consulta com ídolos é confrontada.",
-        "d": "O chamado é à casa de Israel."
+        "a": "A consulta com ídolos é confrontada.",
+        "b": "O chamado é à casa de Israel.",
+        "c": "Há chamado claro à conversão."
       },
       "hint": "Una o diagnóstico ao propósito e ao chamado.",
       "learningObjective": "Relacionar ídolos e conversão.",
@@ -662,7 +662,7 @@
       "feedbackWrong": {
         "default": "Comece nos falsos; feche na responsabilidade."
       },
-      "hint": "Pense em mentira, graça e responsabilidade.",
+      "hint": "Lembre do capítulo 15: a madeira da videira só serve para o fogo.",
       "learningObjective": "Ordenar os movimentos da etapa.",
       "evidence": [
         "Ezequiel 13:4",
@@ -781,11 +781,11 @@
         },
         {
           "id": "b",
-          "text": "seus ídolos"
+          "text": "casa de Israel"
         },
         {
           "id": "c",
-          "text": "casa de Israel"
+          "text": "seus ídolos"
         }
       ],
       "correctOptionId": "a",
@@ -793,8 +793,8 @@
       "evidenceSpan": "Para que eu possa conquistar o coração da casa de Israel",
       "feedbackCorrect": "\"Para que\" introduz o propósito.",
       "feedbackWrong": {
-        "b": "São a causa do afastamento, não o marcador.",
-        "c": "É o objeto do propósito, não o marcador."
+        "b": "É o objeto do propósito, não o marcador.",
+        "c": "São a causa do afastamento, não o marcador."
       },
       "hint": "Procure a expressão de finalidade no início.",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -840,7 +840,7 @@
       "feedbackWrong": {
         "default": "Comece na exposição; o vive fecha."
       },
-      "hint": "Siga abandono, passagem e vive.",
+      "hint": "Siga o desamparo e a palavra que o interrompe.",
       "learningObjective": "Compreender a sequência da graça.",
       "evidence": [
         "Ezequiel 16:5",
@@ -901,11 +901,11 @@
         },
         {
           "id": "b",
-          "text": "árvores do bosque"
+          "text": "Senhor Deus"
         },
         {
           "id": "c",
-          "text": "Senhor Deus"
+          "text": "árvores do bosque"
         }
       ],
       "correctOptionId": "a",
@@ -913,8 +913,8 @@
       "evidenceSpan": "assim entregarei os habitantes de Jerusalém",
       "feedbackCorrect": "\"Assim entregarei\" aplica o juízo do sarmento a Jerusalém.",
       "feedbackWrong": {
-        "b": "É o cenário da comparação, não a aplicação.",
-        "c": "É quem fala; a aplicação é assim entregarei."
+        "b": "É quem fala; a aplicação é assim entregarei.",
+        "c": "É o cenário da comparação, não a aplicação."
       },
       "hint": "Procure a aplicação da comparação.",
       "learningObjective": "Tocar o trecho da aplicação do juízo.",
@@ -937,29 +937,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus confronta mentira e chama cada um a viver"
-        },
-        {
-          "id": "b",
           "text": "Consultar basta, mesmo com ídolos no coração"
         },
         {
+          "id": "b",
+          "text": "A videira é sempre útil e só elogia Israel"
+        },
+        {
           "id": "c",
-          "text": "Os filhos sempre carregam a iniquidade dos pais"
+          "text": "Deus confronta mentira e chama cada um a viver"
         },
         {
           "id": "d",
-          "text": "A videira é sempre útil e só elogia Israel"
+          "text": "Os filhos sempre carregam a iniquidade dos pais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "Mentira, ídolos e responsabilidade pessoal atravessam a etapa.",
       "feedbackWrong": {
-        "b": "Os ídolos no coração são confrontados.",
-        "c": "O provérbio é cancelado.",
-        "d": "O sarmento vai ao fogo."
+        "a": "Os ídolos no coração são confrontados.",
+        "b": "O sarmento vai ao fogo.",
+        "d": "O provérbio é cancelado."
       },
       "hint": "Una falsos, ídolos, graça e alma.",
       "learningObjective": "Escolher a interpretação da etapa.",
@@ -1005,7 +1005,7 @@
       "feedbackWrong": {
         "default": "Comece na mentira; feche na alma que responde."
       },
-      "hint": "Pense em mentira, graça e responsabilidade.",
+      "hint": "Lembre do capítulo 18: cada alma responde por si.",
       "learningObjective": "Encadear a lógica da etapa.",
       "evidence": [
         "Ezequiel 13:6",
@@ -1032,7 +1032,7 @@
       "options": [
         {
           "id": "a",
-          "text": "morrerá"
+          "text": "escapará"
         },
         {
           "id": "b",
@@ -1040,16 +1040,16 @@
         },
         {
           "id": "c",
-          "text": "escapará"
+          "text": "morrerá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "A palavra do destino é morrerá.",
       "feedbackWrong": {
-        "b": "Não é herdará: é morrerá.",
-        "c": "Não é escapará: é morrerá."
+        "a": "Não é escapará: é morrerá.",
+        "b": "Não é herdará: é morrerá."
       },
       "hint": "Veja o verbo no fim da frase.",
       "learningObjective": "Lembrar o verbo do juízo pessoal.",
@@ -1080,23 +1080,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Filho não morre pelo pai"
+          "text": "Sarmento ao fogo"
         },
         {
           "id": "b",
-          "text": "Sarmento ao fogo"
+          "text": "Filho não morre pelo pai"
         },
         {
           "id": "c",
           "text": "Águia leva o cedro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "Os dois afirmam juízo pessoal, não transferência.",
       "feedbackWrong": {
-        "b": "Não é o elo.",
+        "a": "Não é o elo.",
         "c": "É de outra cena."
       },
       "hint": "Compare quem morre por quem.",
@@ -1183,7 +1183,7 @@
       "feedbackWrong": {
         "default": "Siga Ez 18:3–4, Jr 31:30 e Rm 14:12."
       },
-      "hint": "Siga a ordem: Ezequiel, Jeremias, Romanos.",
+      "hint": "Siga a ruptura inicial e a conta pessoal que ela confirma.",
       "learningObjective": "Ver o fio da responsabilidade na Bíblia.",
       "evidence": [
         "Ezequiel 18:4",

@@ -217,11 +217,11 @@
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "anjo"
         },
         {
           "id": "c",
-          "text": "anjo"
+          "text": "Senhor"
         }
       ],
       "correctOptionId": "a",
@@ -229,8 +229,8 @@
       "evidenceSpan": "homem valoroso",
       "feedbackCorrect": "Valoroso.",
       "feedbackWrong": {
-        "b": "Senhor está contigo.",
-        "c": "Anjo aparece."
+        "b": "Anjo aparece.",
+        "c": "Senhor está contigo."
       },
       "hint": "Quantos ficam?",
       "learningObjective": "Identificar trezentos.",
@@ -253,7 +253,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor"
+          "text": "Midiã"
         },
         {
           "id": "b",
@@ -261,21 +261,21 @@
         },
         {
           "id": "c",
-          "text": "O espinheiro"
+          "text": "O Senhor"
         },
         {
           "id": "d",
-          "text": "Midiã"
+          "text": "O espinheiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o SENHOR dominará sobre vocês",
       "feedbackCorrect": "O Senhor.",
       "feedbackWrong": {
+        "a": "Não Midiã.",
         "b": "Não o filho.",
-        "c": "Não o espinheiro.",
-        "d": "Não Midiã."
+        "d": "Não o espinheiro."
       },
       "hint": "Leia o fim.",
       "learningObjective": "Reconhecer o reinado.",
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "Comece pelos trezentos."
       },
-      "hint": "O que entrega?",
+      "hint": "Siga os que lamberam; o livramento puxa a entrega.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 7:7"
@@ -347,11 +347,11 @@
         },
         {
           "id": "b",
-          "text": "filisteus"
+          "text": "moabitas"
         },
         {
           "id": "c",
-          "text": "moabitas"
+          "text": "filisteus"
         }
       ],
       "correctOptionId": "a",
@@ -359,8 +359,8 @@
       "evidenceSpan": "entregarei os midianitas",
       "feedbackCorrect": "Midianitas.",
       "feedbackWrong": {
-        "b": "Não são filisteus.",
-        "c": "Não são moabitas."
+        "b": "Não são moabitas.",
+        "c": "Não são filisteus."
       },
       "hint": "Veja o resultado.",
       "learningObjective": "Lembrar laço.",
@@ -391,26 +391,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Espinheiro aceita reinado"
-        },
-        {
-          "id": "b",
           "text": "Oliveira aceita"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem pedido"
+        },
+        {
+          "id": "c",
+          "text": "Espinheiro aceita reinado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "disseram ao espinheiro: Vem tu e reina sobre nós",
       "feedbackCorrect": "Pedido ao espinheiro.",
       "feedbackWrong": {
-        "b": "Oliveira recusa.",
-        "c": "Há pedido."
+        "a": "Oliveira recusa.",
+        "b": "Há pedido."
       },
-      "hint": "A quem pedem?",
+      "hint": "Note a quem as árvores pedem o reino.",
       "learningObjective": "Ligar parábola e poder.",
       "evidence": [
         "Juízes 9:14"
@@ -450,7 +450,7 @@
         "b": "Sombra é a oferta.",
         "c": "Fogo é a ameaça."
       },
-      "hint": "A quem falam?",
+      "hint": "Note quem fala se for ungido rei.",
       "learningObjective": "Identificar oliveira.",
       "evidence": [
         "Juízes 9:15"
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece pela recusa."
       },
-      "hint": "Quem domina?",
+      "hint": "Siga a recusa dele e do filho; o SENHOR fica com o domínio.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 8:23"
@@ -550,26 +550,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porquanto"
+          "text": "homem"
         },
         {
           "id": "b",
-          "text": "midianitas"
+          "text": "Porquanto"
         },
         {
           "id": "c",
-          "text": "homem"
+          "text": "midianitas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porquanto eu hei de ser contigo",
       "feedbackCorrect": "Porquanto.",
       "feedbackWrong": {
-        "b": "Midianitas são o alvo.",
-        "c": "Homem fecha a imagem."
+        "a": "Homem fecha a imagem.",
+        "c": "Midianitas são o alvo."
       },
-      "hint": "Olhe o início.",
+      "hint": "Note a palavra que abre a causa.",
       "learningObjective": "Tocar a causa.",
       "evidence": [
         "Juízes 6:16"
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedem domínio; porém Gideão recusa"
+          "text": "Foge; porém Midiã louva"
         },
         {
           "id": "b",
@@ -602,17 +602,17 @@
         },
         {
           "id": "d",
-          "text": "Foge; porém Midiã louva"
+          "text": "Pedem domínio; porém Gideão recusa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Porém Gideão lhes disse",
       "feedbackCorrect": "Contraste da recusa.",
       "feedbackWrong": {
+        "a": "Há pedido.",
         "b": "Há recusa.",
-        "c": "Há Senhor.",
-        "d": "Há pedido."
+        "c": "Há Senhor."
       },
       "hint": "Leia o Porém.",
       "learningObjective": "Compreender o contraste.",
@@ -681,26 +681,26 @@
       "options": [
         {
           "id": "a",
-          "text": "demais"
+          "text": "ausente"
         },
         {
           "id": "b",
-          "text": "ausente"
+          "text": "demais"
         },
         {
           "id": "c",
           "text": "único"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ainda há povo demais",
       "feedbackCorrect": "Demais.",
       "feedbackWrong": {
-        "b": "Não é ausente.",
+        "a": "Não é ausente.",
         "c": "Não é único."
       },
-      "hint": "Veja o predicativo.",
+      "hint": "Note o excesso que ainda resta.",
       "learningObjective": "Lembrar demais.",
       "evidence": [
         "Juízes 7:4"
@@ -733,11 +733,11 @@
         },
         {
           "id": "b",
-          "text": "Só por número"
+          "text": "Sem livramento"
         },
         {
           "id": "c",
-          "text": "Sem livramento"
+          "text": "Só por número"
         }
       ],
       "correctOptionId": "a",
@@ -745,8 +745,8 @@
       "evidenceSpan": "eu vos livrarei",
       "feedbackCorrect": "Livramento divino.",
       "feedbackWrong": {
-        "b": "Não só número.",
-        "c": "Há livramento."
+        "b": "Há livramento.",
+        "c": "Não só número."
       },
       "hint": "Compare a origem.",
       "learningObjective": "Ligar a Zacarias.",
@@ -770,7 +770,7 @@
       "options": [
         {
           "id": "a",
-          "text": "óleo"
+          "text": "homens"
         },
         {
           "id": "b",
@@ -778,18 +778,18 @@
         },
         {
           "id": "c",
-          "text": "homens"
+          "text": "óleo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deixaria eu o meu óleo",
       "feedbackCorrect": "Óleo.",
       "feedbackWrong": {
-        "b": "Deus estima o óleo.",
-        "c": "Homens também."
+        "a": "Homens também.",
+        "b": "Deus estima o óleo."
       },
-      "hint": "Olhe o início.",
+      "hint": "Note o que a oliveira recusa largar.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Juízes 9:9"
@@ -833,7 +833,7 @@
       "feedbackWrong": {
         "default": "Comece pela oliveira."
       },
-      "hint": "Quem aceita?",
+      "hint": "Note as recusas de quem produz; o seco aceita no fim.",
       "learningObjective": "Ordenar a parábola",
       "evidence": [
         "Juízes 9:9",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "éfode"
+          "text": "laço"
         },
         {
           "id": "b",
-          "text": "Ofra"
+          "text": "éfode"
         },
         {
           "id": "c",
-          "text": "laço"
+          "text": "Ofra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Gideão fez com isso um éfode",
       "feedbackCorrect": "Éfode.",
       "feedbackWrong": {
-        "b": "Ofra é a cidade.",
-        "c": "Laço é o resultado."
+        "a": "Laço é o resultado.",
+        "c": "Ofra é a cidade."
       },
       "hint": "De onde sai o fogo?",
       "learningObjective": "Identificar o espinheiro.",
@@ -930,29 +930,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Com poucos o Senhor livra; reinado humano sem fruto destrói"
+          "text": "O éfode prova fidelidade"
         },
         {
           "id": "b",
-          "text": "Mais gente garante glória"
+          "text": "Com poucos; rei sem fruto"
         },
         {
           "id": "c",
-          "text": "O espinheiro é modelo"
+          "text": "Mais gente garante glória"
         },
         {
           "id": "d",
-          "text": "O éfode prova fidelidade"
+          "text": "O espinheiro é modelo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu vos livrarei",
       "feedbackCorrect": "Vitória do Senhor.",
       "feedbackWrong": {
-        "b": "Há redução.",
-        "c": "Há laço.",
-        "d": "Há parábola."
+        "a": "Há parábola.",
+        "c": "Há redução.",
+        "d": "Há laço."
       },
       "hint": "Una trezentos e espinheiro.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1040,7 +1040,7 @@
         "b": "Não é maior.",
         "c": "Não é único."
       },
-      "hint": "Veja o predicativo.",
+      "hint": "Repare na família mais pobre de Manassés.",
       "learningObjective": "Lembrar menor.",
       "evidence": [
         "Juízes 6:15"
@@ -1069,23 +1069,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelos frutos os conhecereis"
+          "text": "Sombra basta"
         },
         {
           "id": "b",
-          "text": "Sombra basta"
+          "text": "Pelos frutos os conhecereis"
         },
         {
           "id": "c",
           "text": "Fogo é fruto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que saia fogo do espinheiro",
       "feedbackCorrect": "Sem fruto bom.",
       "feedbackWrong": {
-        "b": "Sombra não basta.",
+        "a": "Sombra não basta.",
         "c": "Fogo não é fruto."
       },
       "hint": "Compare o fruto.",
@@ -1110,26 +1110,26 @@
       "options": [
         {
           "id": "a",
-          "text": "trezentos"
+          "text": "água"
         },
         {
           "id": "b",
-          "text": "mão"
+          "text": "trezentos"
         },
         {
           "id": "c",
-          "text": "água"
+          "text": "mão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "foi de trezentos homens",
       "feedbackCorrect": "Trezentos.",
       "feedbackWrong": {
-        "b": "Mão à boca.",
-        "c": "Água é o teste."
+        "a": "Água é o teste.",
+        "c": "Mão à boca."
       },
-      "hint": "Como o chama?",
+      "hint": "Note quantos lamberam com a mão.",
       "learningObjective": "Tocar valoroso.",
       "evidence": [
         "Juízes 7:6"

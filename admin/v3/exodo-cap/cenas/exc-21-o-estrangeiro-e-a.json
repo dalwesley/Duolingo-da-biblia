@@ -236,28 +236,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Depois de um mês"
+          "text": "Antes do pôr do sol"
         },
         {
           "id": "b",
-          "text": "Nunca"
+          "text": "Depois de um mês"
         },
         {
           "id": "c",
-          "text": "Antes do pôr do sol"
+          "text": "Nunca"
         },
         {
           "id": "d",
           "text": "No ano do jubileu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "deverá restituí-la antes do pôr do sol",
       "feedbackCorrect": "A veste volta antes do pôr do sol.",
       "feedbackWrong": {
-        "a": "O prazo é o pôr do sol.",
-        "b": "Há restituição obrigatória.",
+        "b": "O prazo é o pôr do sol.",
+        "c": "Há restituição obrigatória.",
         "d": "Não é jubileu neste verso."
       },
       "hint": "Leia o prazo da restituição.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ignorarei"
-        },
-        {
-          "id": "b",
           "text": "ouvirei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "adiarei"
+        },
+        {
+          "id": "c",
+          "text": "ignorarei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu certamente ouvirei o clamor deles",
       "feedbackCorrect": "Ele certamente ouvirá o clamor.",
       "feedbackWrong": {
-        "a": "Ele não ignora.",
-        "c": "O Senhor não adia: ele ouvirá."
+        "b": "O Senhor não adia: ele ouvirá.",
+        "c": "Ele não ignora."
       },
       "hint": "Veja o verbo após certamente.",
       "learningObjective": "Lembrar que Deus ouve.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Explorar o fraco"
+          "text": "Cobrar juros altos"
         },
         {
           "id": "c",
-          "text": "Cobrar juros altos"
+          "text": "Explorar o fraco"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "A viúva e o órfão não afligirás",
       "feedbackCorrect": "A proteção de viúva e órfão é o elo com o contexto.",
       "feedbackWrong": {
-        "b": "O texto proíbe afligir.",
-        "c": "Juros ao pobre são vetados."
+        "b": "Juros ao pobre são vetados.",
+        "c": "O texto proíbe afligir."
       },
       "hint": "Compare a proibição e o cuidado de Deus.",
       "learningObjective": "Ligar lei e proteção.",
@@ -453,20 +453,20 @@
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "afligirás"
         },
         {
           "id": "c",
-          "text": "afligirás"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o forasteiro, pois vocês foram forasteiros",
       "feedbackCorrect": "\"Pois\" liga a ética à memória do Egito.",
       "feedbackWrong": {
         "a": "\"oprimirás\" é proibido; o marcador é pois.",
-        "c": "\"afligirás\" é a proibição; o motivo é pois."
+        "b": "\"afligirás\" é a proibição; o motivo é pois."
       },
       "hint": "Procure a palavra após forasteiro.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -489,15 +489,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele ignora o clamor dos fracos"
+          "text": "Ele pede juros ao pobre"
         },
         {
           "id": "b",
-          "text": "Ele premia quem oprime"
+          "text": "Ele ignora o clamor dos fracos"
         },
         {
           "id": "c",
-          "text": "Ele pede juros ao pobre"
+          "text": "Ele premia quem oprime"
         },
         {
           "id": "d",
@@ -509,9 +509,9 @@
       "evidenceSpan": "eu certamente ouvirei o clamor deles",
       "feedbackCorrect": "Ouvir o clamor acende a ira contra o opressor.",
       "feedbackWrong": {
-        "a": "O texto diz que ouvirá.",
-        "b": "A ira vem contra quem aflige.",
-        "c": "Juros ao pobre são proibidos."
+        "a": "Juros ao pobre são proibidos.",
+        "b": "O texto diz que ouvirá.",
+        "c": "A ira vem contra quem aflige."
       },
       "hint": "Una ouvir e ira.",
       "learningObjective": "Relacionar clamor e juízo.",
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Comece pelo forasteiro."
       },
-      "hint": "Siga forasteiro, viúva e veste.",
+      "hint": "Observe o cuidado com quem vive sem amparo.",
       "learningObjective": "Compreender o movimento da lei.",
       "evidence": [
         "Êxodo 22:21",
@@ -582,7 +582,7 @@
       "options": [
         {
           "id": "a",
-          "text": "distante"
+          "text": "indiferente"
         },
         {
           "id": "b",
@@ -590,7 +590,7 @@
         },
         {
           "id": "c",
-          "text": "indiferente"
+          "text": "distante"
         }
       ],
       "correctOptionId": "b",
@@ -598,8 +598,8 @@
       "evidenceSpan": "pois sou misericordioso",
       "feedbackCorrect": "Ele ouve porque é misericordioso.",
       "feedbackWrong": {
-        "a": "O atributo é misericordioso.",
-        "c": "Não é indiferente."
+        "a": "Não é indiferente.",
+        "c": "O atributo é misericordioso."
       },
       "hint": "Veja o que Ele diz ser.",
       "learningObjective": "Lembrar o atributo divino.",
@@ -634,20 +634,20 @@
         },
         {
           "id": "b",
-          "text": "Guerra santa"
+          "text": "Órfãos e viúvas"
         },
         {
           "id": "c",
-          "text": "Órfãos e viúvas"
+          "text": "Guerra santa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A viúva e o órfão não afligirás",
       "feedbackCorrect": "Tiago ecoa o cuidado com órfãos e viúvas.",
       "feedbackWrong": {
         "a": "Não é sobre dízimo.",
-        "b": "O elo é proteção dos fracos."
+        "c": "O elo é proteção dos fracos."
       },
       "hint": "Compare quem deve ser cuidado.",
       "learningObjective": "Relacionar lei e Tiago.",
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "afligires"
+          "text": "certamente"
         },
         {
           "id": "b",
@@ -715,16 +715,16 @@
         },
         {
           "id": "c",
-          "text": "certamente"
+          "text": "afligires"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu certamente ouvirei o clamor deles",
       "feedbackCorrect": "\"Certamente\" marca a certeza de que Deus ouve.",
       "feedbackWrong": {
-        "a": "\"afligires\" é a falta; o trecho é certamente.",
-        "b": "\"forma\" é hipótese; a certeza é certamente."
+        "b": "\"forma\" é hipótese; a certeza é certamente.",
+        "c": "\"afligires\" é a falta; o trecho é certamente."
       },
       "hint": "Procure o advérbio da certeza.",
       "learningObjective": "Sustentar a certeza do ouvir.",
@@ -747,7 +747,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O forasteiro está fora da lei"
+          "text": "A veste em penhor fica para sempre"
         },
         {
           "id": "b",
@@ -755,11 +755,11 @@
         },
         {
           "id": "c",
-          "text": "O pobre pode ser explorado sem risco"
+          "text": "O forasteiro está fora da lei"
         },
         {
           "id": "d",
-          "text": "A veste em penhor fica para sempre"
+          "text": "O pobre pode ser explorado sem risco"
         }
       ],
       "correctOptionId": "b",
@@ -767,9 +767,9 @@
       "evidenceSpan": "eu o ouvirei, pois sou misericordioso",
       "feedbackCorrect": "Misericórdia explica a audição do clamor.",
       "feedbackWrong": {
-        "a": "O forasteiro é protegido.",
-        "c": "Há ira contra o opressor.",
-        "d": "A veste volta antes do sol."
+        "a": "A veste volta antes do sol.",
+        "c": "O forasteiro é protegido.",
+        "d": "Há ira contra o opressor."
       },
       "hint": "Una clamor e atributo de Deus.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo; depois Levítico e Tiago."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "A lembrança do Egito sustenta o cuidado que a fé pratica.",
       "learningObjective": "Ver o cuidado ecoar na Escritura.",
       "evidence": [
         "Êxodo 22:21",
@@ -843,20 +843,20 @@
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "clamor"
         },
         {
           "id": "c",
-          "text": "clamor"
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ouvirei o clamor deles",
       "feedbackCorrect": "O termo é clamor.",
       "feedbackWrong": {
         "a": "O texto fala de clamor.",
-        "b": "Não é silêncio."
+        "c": "Não é silêncio."
       },
       "hint": "Veja o objeto de ouvirei.",
       "learningObjective": "Lembrar o termo do grito.",
@@ -887,24 +887,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Contar o povo"
+          "text": "Amar o estrangeiro"
         },
         {
           "id": "b",
-          "text": "Construir altares"
+          "text": "Contar o povo"
         },
         {
           "id": "c",
-          "text": "Amar o estrangeiro"
+          "text": "Construir altares"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não afligirás nem oprimirás o forasteiro",
       "feedbackCorrect": "Os dois textos protegem e mandam amar o estrangeiro.",
       "feedbackWrong": {
-        "a": "Não é censo.",
-        "b": "O elo é o estrangeiro."
+        "b": "Não é censo.",
+        "c": "O elo é o estrangeiro."
       },
       "hint": "Compare o tratamento ao forasteiro.",
       "learningObjective": "Ligar Êxodo e Levítico.",

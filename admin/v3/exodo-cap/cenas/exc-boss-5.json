@@ -208,24 +208,24 @@
       "options": [
         {
           "id": "a",
-          "text": "livre"
-        },
-        {
-          "id": "b",
           "text": "anos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "hebreu"
+        },
+        {
+          "id": "c",
+          "text": "livre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele sairá livre sem custo algum",
       "feedbackCorrect": "Ele sai livre sem custo.",
       "feedbackWrong": {
-        "b": "Anos medem o tempo; a palavra é livre.",
-        "c": "Hebreu identifica; a saída é livre."
+        "a": "Anos medem o tempo; a palavra é livre.",
+        "b": "Hebreu identifica; a saída é livre."
       },
       "hint": "Veja o adjetivo da saída.",
       "learningObjective": "Identificar a liberdade.",
@@ -252,7 +252,7 @@
         },
         {
           "id": "b",
-          "text": "A viúva e o órfão"
+          "text": "Viúva e órfão"
         },
         {
           "id": "c",
@@ -338,7 +338,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sovela"
+          "text": "martelo"
         },
         {
           "id": "b",
@@ -346,16 +346,16 @@
         },
         {
           "id": "c",
-          "text": "martelo"
+          "text": "sovela"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "furará a orelha com uma sovela",
       "feedbackCorrect": "O instrumento é uma sovela.",
       "feedbackWrong": {
-        "b": "Não é espada.",
-        "c": "O texto diz sovela."
+        "a": "O texto diz sovela.",
+        "b": "Não é espada."
       },
       "hint": "Veja o instrumento nomeado.",
       "learningObjective": "Lembrar a sovela.",
@@ -426,7 +426,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Egito"
+          "text": "terra"
         },
         {
           "id": "b",
@@ -434,7 +434,7 @@
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "Egito"
         }
       ],
       "correctOptionId": "b",
@@ -442,8 +442,8 @@
       "evidenceSpan": "Não afligirás nem oprimirás o forasteiro",
       "feedbackCorrect": "O forasteiro não deve ser oprimido.",
       "feedbackWrong": {
-        "a": "Egito é a memória.",
-        "c": "Terra situa o Egito; o alvo é forasteiro."
+        "a": "Terra situa o Egito; o alvo é forasteiro.",
+        "c": "Egito é a memória."
       },
       "hint": "Veja o objeto da proibição.",
       "learningObjective": "Identificar o forasteiro.",
@@ -545,7 +545,7 @@
       "options": [
         {
           "id": "a",
-          "text": "multidão"
+          "text": "direito"
         },
         {
           "id": "b",
@@ -553,16 +553,16 @@
         },
         {
           "id": "c",
-          "text": "direito"
+          "text": "multidão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não seguirás a multidão para praticar o mal",
       "feedbackCorrect": "Não seguir a multidão no mal.",
       "feedbackWrong": {
-        "b": "Demanda é o juízo.",
-        "c": "Direito se protege; a pressão é a multidão."
+        "a": "Direito se protege; a pressão é a multidão.",
+        "b": "Demanda é o juízo."
       },
       "hint": "Veja a quem não seguir.",
       "learningObjective": "Reconhecer a multidão.",
@@ -585,11 +585,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele premia quem oprime"
+          "text": "Ele ignora o clamor"
         },
         {
           "id": "b",
-          "text": "Ele ignora o clamor"
+          "text": "Ele ouve e sua ira se acende"
         },
         {
           "id": "c",
@@ -597,17 +597,17 @@
         },
         {
           "id": "d",
-          "text": "Ele ouve e sua ira se acende"
+          "text": "Ele premia quem oprime"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu certamente ouvirei o clamor deles",
       "feedbackCorrect": "Ouvir o clamor acende a ira.",
       "feedbackWrong": {
-        "a": "A ira vem contra o opressor.",
-        "b": "Ele ouvirá.",
-        "c": "Juros ao pobre são proibidos."
+        "a": "Ele ouvirá.",
+        "c": "Juros ao pobre são proibidos.",
+        "d": "A ira vem contra o opressor."
       },
       "hint": "Una ouvir e ira.",
       "learningObjective": "Relacionar clamor e juízo.",
@@ -654,7 +654,7 @@
       "feedbackWrong": {
         "default": "Comece pela liberdade do servo."
       },
-      "hint": "Siga servo, justiça e sangue.",
+      "hint": "A servidão tem prazo; a justiça não segue a turba e o sangue sela.",
       "learningObjective": "Compreender o arco da etapa.",
       "evidence": [
         "Êxodo 21:2",
@@ -678,7 +678,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cântico"
+          "text": "clamor"
         },
         {
           "id": "b",
@@ -686,16 +686,16 @@
         },
         {
           "id": "c",
-          "text": "clamor"
+          "text": "cântico"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ouvirei o clamor deles",
       "feedbackCorrect": "O termo é clamor.",
       "feedbackWrong": {
-        "a": "O texto fala de clamor.",
-        "b": "Não é silêncio."
+        "b": "Não é silêncio.",
+        "c": "O texto fala de clamor."
       },
       "hint": "Veja o objeto de ouvirei.",
       "learningObjective": "Lembrar o clamor.",
@@ -726,11 +726,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Coluna de fogo"
+          "text": "Maná no deserto"
         },
         {
           "id": "b",
-          "text": "Maná no deserto"
+          "text": "Coluna de fogo"
         },
         {
           "id": "c",
@@ -742,8 +742,8 @@
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "Hebreus retoma o sangue da aliança.",
       "feedbackWrong": {
-        "a": "A coluna não é o tema.",
-        "b": "O elo é o sangue."
+        "a": "O elo é o sangue.",
+        "b": "A coluna não é o tema."
       },
       "hint": "Compare a frase sobre o sangue.",
       "learningObjective": "Relacionar Êxodo e Hebreus.",
@@ -830,7 +830,7 @@
       "feedbackWrong": {
         "default": "Comece pelo forasteiro."
       },
-      "hint": "Siga proteção, justiça e sangue.",
+      "hint": "Forasteiro e fraco vêm antes; a maioria não manda e o sangue sela.",
       "learningObjective": "Compreender a lógica da etapa.",
       "evidence": [
         "Êxodo 22:21",
@@ -889,23 +889,23 @@
       "options": [
         {
           "id": "a",
-          "text": "aliança"
+          "text": "palavras"
         },
         {
           "id": "b",
-          "text": "palavras"
+          "text": "aliança"
         },
         {
           "id": "c",
           "text": "povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "É o sangue da aliança.",
       "feedbackWrong": {
-        "b": "Palavras fecham; o nome é aliança.",
+        "a": "Palavras fecham; o nome é aliança.",
         "c": "Povo recebe; o nome é aliança."
       },
       "hint": "Veja o nome dado ao sangue.",
@@ -929,11 +929,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça se curva à maioria"
+          "text": "Aliança pede justiça e sangue do pacto"
         },
         {
           "id": "b",
-          "text": "A aliança pede justiça e compromisso selado com sangue"
+          "text": "O fraco pode ser oprimido sem risco"
         },
         {
           "id": "c",
@@ -941,17 +941,17 @@
         },
         {
           "id": "d",
-          "text": "O fraco pode ser oprimido sem risco"
+          "text": "Justiça se curva à maioria"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "Justiça ao fraco e sangue do pacto andam juntos.",
       "feedbackWrong": {
-        "a": "É proibido seguir a multidão no mal.",
+        "b": "Deus ouve o clamor.",
         "c": "Há aspersão real e declaração.",
-        "d": "Deus ouve o clamor."
+        "d": "É proibido seguir a multidão no mal."
       },
       "hint": "Una justiça e sangue.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -997,7 +997,7 @@
       "feedbackWrong": {
         "default": "Comece por Moisés."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "O sangue aspergido no povo volta em Hebreus e na ceia de Jesus.",
       "learningObjective": "Ver a aliança ecoar na Escritura.",
       "evidence": [
         "Êxodo 24:8",
@@ -1012,35 +1012,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Êxodo 23:8, o que não se deve aceitar?",
-      "prompt": "Em Êxodo 23:8, o que não se deve aceitar?",
-      "cue": "Em Êxodo 23:8, o que não se deve aceitar?",
+      "question": "Em Êxodo 23:8, o suborno ___ os sábios.",
+      "prompt": "Em Êxodo 23:8, o suborno ___ os sábios.",
+      "cue": "Em Êxodo 23:8, o suborno ___ os sábios.",
       "verseRef": "Êxodo 23:8",
       "passageText": "Não aceitarás suborno, pois o suborno cega até os sábios e perverte as palavras dos justos.",
-      "template": "Não aceitarás ___, pois o suborno cega até os sábios e perverte as palavras dos justos.",
+      "template": "Não aceitarás suborno, pois o suborno ___ até os sábios e perverte as palavras dos justos.",
       "options": [
         {
           "id": "a",
-          "text": "suborno"
+          "text": "cega"
         },
         {
           "id": "b",
-          "text": "louvor"
+          "text": "enriquece"
         },
         {
           "id": "c",
-          "text": "conselho"
+          "text": "ensina"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Não aceitarás suborno",
-      "feedbackCorrect": "É proibido aceitar suborno.",
+      "feedbackCorrect": "O suborno cega os sábios.",
       "feedbackWrong": {
-        "b": "O objeto é suborno.",
-        "c": "Não é conselho."
+        "b": "O verso fala do que o suborno faz aos olhos.",
+        "c": "O suborno não ensina: tira a visão."
       },
-      "hint": "Veja o objeto de Não aceitarás.",
+      "hint": "Note o que o suborno faz aos sábios.",
       "learningObjective": "Lembrar o suborno.",
       "evidence": [
         "Êxodo 23:8"
@@ -1073,20 +1073,20 @@
         },
         {
           "id": "b",
-          "text": "Pão do céu"
+          "text": "Sangue da aliança"
         },
         {
           "id": "c",
-          "text": "Sangue da aliança"
+          "text": "Pão do céu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "Jesus retoma a linguagem do sangue da aliança.",
       "feedbackWrong": {
         "a": "O elo é o sangue.",
-        "b": "O pão não é o tema deste elo."
+        "c": "O pão não é o tema deste elo."
       },
       "hint": "Compare a frase sobre o sangue.",
       "learningObjective": "Ligar Sinai e a ceia.",
@@ -1110,24 +1110,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mão"
-        },
-        {
-          "id": "b",
           "text": "comeram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "escolhidos"
+        },
+        {
+          "id": "c",
+          "text": "mão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eles viram a Deus e comeram e beberam",
       "feedbackCorrect": "Eles comeram e beberam perante Deus.",
       "feedbackWrong": {
-        "a": "A mão não se estendeu.",
-        "c": "Escolhidos são quem; o trecho é comeram."
+        "b": "Escolhidos são quem; o trecho é comeram.",
+        "c": "A mão não se estendeu."
       },
       "hint": "Veja o que fizeram depois de ver.",
       "learningObjective": "Sustentar a comunhão.",
@@ -1173,7 +1173,7 @@
       "feedbackWrong": {
         "default": "Comece pela servidão limitada."
       },
-      "hint": "Siga servo, fraco e sangue.",
+      "hint": "O prazo da servidão protege o fraco; o sangue sela a refeição.",
       "learningObjective": "Ver o fio da Travessia.",
       "evidence": [
         "Êxodo 21:2",

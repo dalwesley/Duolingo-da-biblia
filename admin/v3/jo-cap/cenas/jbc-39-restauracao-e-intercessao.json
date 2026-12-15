@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não disseram de Deus o que era justo como Jó"
+          "text": "Roubaram o gado de Jó"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Roubaram o gado de Jó"
+          "text": "Não disseram o justo de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não disseram de mim o que era justo como fez o meu servo Jó",
       "feedbackCorrect": "A causa é a fala injusta sobre Deus.",
       "feedbackWrong": {
+        "a": "Não há roubo neste versículo.",
         "b": "O holocausto é ordem posterior.",
-        "c": "Não é o motivo declarado.",
-        "d": "Não há roubo neste versículo."
+        "c": "Não é o motivo declarado."
       },
       "hint": "Leia o porque do versículo.",
       "learningObjective": "Observar a repreensão.",
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "orará"
+          "text": "fugirá"
         },
         {
           "id": "b",
-          "text": "fugirá"
+          "text": "orará"
         },
         {
           "id": "c",
           "text": "acusará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O meu servo Jó orará por vocês",
       "feedbackCorrect": "A ação é orará.",
       "feedbackWrong": {
-        "b": "O texto não manda fugir.",
+        "a": "O texto não manda fugir.",
         "c": "O texto não manda acusar."
       },
       "hint": "Veja o verbo depois de Jó.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "servo"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "servo"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque não disseram de mim",
       "feedbackCorrect": "Porque introduz a causa.",
       "feedbackWrong": {
-        "b": "Ira é o que se acendeu.",
-        "c": "Servo é como Deus chama Jó."
+        "a": "Servo é como Deus chama Jó.",
+        "b": "Ira é o que se acendeu."
       },
       "hint": "Procure a palavra antes de não disseram.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o caminho: sacrifício, intercessão e restauração"
-        },
-        {
-          "id": "b",
           "text": "Nega que Jó precise orar"
         },
         {
+          "id": "b",
+          "text": "Diz que a restauração veio sem oração"
+        },
+        {
           "id": "c",
-          "text": "Afirma que os amigos estavam certos"
+          "text": "Liga sacrifício, oração e restauração"
         },
         {
           "id": "d",
-          "text": "Diz que a restauração veio sem oração"
+          "text": "Afirma que os amigos estavam certos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando ele orava por seus amigos",
       "feedbackCorrect": "Da repreensão ao holocausto e à oração que restaura.",
       "feedbackWrong": {
-        "b": "42:8 manda Jó orar.",
-        "c": "42:7 diz que não disseram o justo.",
-        "d": "42:10 liga restauração e oração."
+        "a": "42:8 manda Jó orar.",
+        "b": "42:10 liga restauração e oração.",
+        "d": "42:7 diz que não disseram o justo."
       },
       "hint": "Leia o fio de 42:8 a 42:10.",
       "learningObjective": "Relacionar repreensão e restauração.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela repreensão; o fim farto fecha."
       },
-      "hint": "Pense: repreensão → oração → fim.",
+      "hint": "Siga a censura e o bem que a resposta a ela produz.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 42:7–17"
@@ -592,11 +592,11 @@
         },
         {
           "id": "b",
-          "text": "metade"
+          "text": "nada"
         },
         {
           "id": "c",
-          "text": "nada"
+          "text": "metade"
         }
       ],
       "correctOptionId": "a",
@@ -604,10 +604,10 @@
       "evidenceSpan": "deu a Jó o dobro de tudo",
       "feedbackCorrect": "A palavra da abundância é dobro.",
       "feedbackWrong": {
-        "b": "O texto não diz metade.",
-        "c": "O texto não diz nada."
+        "b": "O texto não diz nada.",
+        "c": "O texto não diz metade."
       },
-      "hint": "Veja o que o Senhor deu.",
+      "hint": "A sorte foi restaurada enquanto ele orava pelos amigos.",
       "learningObjective": "Lembrar a medida da restauração.",
       "evidence": [
         "Jó 42:10"
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Orar pelos que perseguem"
+          "text": "Conquista de cidades"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Conquista de cidades"
+          "text": "Orar pelos que perseguem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando ele orava por seus amigos",
       "feedbackCorrect": "Nos dois textos, a oração alcança quem feriu.",
       "feedbackWrong": {
-        "b": "Não há lista de jejuns.",
-        "c": "Não se fala de conquista."
+        "a": "Não se fala de conquista.",
+        "b": "Não há lista de jejuns."
       },
       "hint": "Compare por quem se ora.",
       "learningObjective": "Relacionar a intercessão a Mateus.",
@@ -716,11 +716,11 @@
         },
         {
           "id": "b",
-          "text": "sete novilhos"
+          "text": "sua loucura"
         },
         {
           "id": "c",
-          "text": "sua loucura"
+          "text": "sete novilhos"
         }
       ],
       "correctOptionId": "a",
@@ -728,8 +728,8 @@
       "evidenceSpan": "O meu servo Jó orará por vocês",
       "feedbackCorrect": "A oração de Jó é o meio da aceitação.",
       "feedbackWrong": {
-        "b": "Os novilhos são o holocausto ordenado.",
-        "c": "A loucura é o risco se não houver intercessão."
+        "b": "A loucura é o risco se não houver intercessão.",
+        "c": "Os novilhos são o holocausto ordenado."
       },
       "hint": "Veja o que o servo Jó fará.",
       "learningObjective": "Sustentar a leitura da intercessão.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus restaura e ensina a interceder, sem explicar toda a dor"
+          "text": "Restaura e ensina a interceder"
         },
         {
           "id": "b",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó; Abraão fecha."
       },
-      "hint": "Siga: Jó → Jesus → Abraão.",
+      "hint": "Siga o pedido em favor de outros e o bem que ele produz.",
       "learningObjective": "Ver o fio da intercessão.",
       "evidence": [
         "Jó 42:10",
@@ -835,35 +835,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Jó 42:8, como Deus chama Jó diante dos amigos?",
-      "prompt": "Em Jó 42:8, como Deus chama Jó diante dos amigos?",
-      "cue": "Em Jó 42:8, como Deus chama Jó diante dos amigos?",
+      "question": "Em Jó 42:8, o que Deus aceitará por meio de Jó?",
+      "prompt": "Em Jó 42:8, o que Deus aceitará por meio de Jó?",
+      "cue": "Em Jó 42:8, o que Deus aceitará por meio de Jó?",
       "verseRef": "Jó 42:8",
       "passageText": "Tomem, portanto, sete novilhos e sete carneiros, e vão ao meu servo Jó; e ofereçam holocaustos por vocês. O meu servo Jó orará por vocês, pois por meio dele aceitarei a intercessão, para que não os trate de acordo com a sua loucura; pois vocês não disseram de mim o que era reto, como o meu servo Jó.",
-      "template": "Tomem, portanto, sete novilhos e sete carneiros, e vão ao meu ___ Jó; e ofereçam holocaustos por vocês. O meu servo Jó orará por vocês, pois por meio dele aceitarei a intercessão, para que não os trate de acordo com a sua loucura; pois vocês não disseram de mim o que era reto, como o meu servo Jó.",
+      "template": "Tomem, portanto, sete novilhos e sete carneiros, e vão ao meu servo Jó; e ofereçam holocaustos por vocês. O meu servo Jó orará por vocês, pois por meio dele aceitarei a ___, para que não os trate de acordo com a sua loucura; pois vocês não disseram de mim o que era reto, como o meu servo Jó.",
       "options": [
         {
           "id": "a",
-          "text": "servo"
+          "text": "oferta"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "intercessão"
         },
         {
           "id": "c",
-          "text": "juiz"
+          "text": "confissão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O meu servo Jó orará por vocês",
-      "feedbackCorrect": "O termo da cena é servo.",
+      "feedbackCorrect": "Deus aceita a intercessão feita por Jó.",
       "feedbackWrong": {
-        "b": "O texto não diz rei.",
-        "c": "O texto não diz juiz."
+        "a": "Deus aceita a oração de Jó por eles.",
+        "c": "Os amigos não confessam aqui; Jó ora por eles."
       },
-      "hint": "Veja o título que Deus dá a Jó.",
+      "hint": "A loucura deles fica de fora por causa do servo.",
       "learningObjective": "Lembrar o termo teológico.",
       "evidence": [
         "Jó 42:8"
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração do justo"
+          "text": "Templo sem altar"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Templo sem altar"
+          "text": "Oração do justo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando ele orava por seus amigos",
       "feedbackCorrect": "Nos dois textos, a oração do justo tem efeito.",
       "feedbackWrong": {
-        "b": "Não há lista de enfermidades.",
-        "c": "Não se fala de templo."
+        "a": "Não se fala de templo.",
+        "b": "Não há lista de enfermidades."
       },
       "hint": "Compare o poder da oração.",
       "learningObjective": "Ligar a intercessão a Tiago.",

@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "disposto"
+          "text": "fivelas"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "disposto"
         },
         {
           "id": "c",
-          "text": "fivelas"
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com o coração disposto",
       "feedbackCorrect": "O coração estava disposto.",
       "feedbackWrong": {
-        "b": "Ouro é o material; a qualidade é disposto.",
-        "c": "Fivelas são objetos."
+        "a": "Fivelas são objetos.",
+        "c": "Ouro é o material; a qualidade é disposto."
       },
       "hint": "Coração ___.",
       "learningObjective": "Identificar coração disposto.",
@@ -240,24 +240,24 @@
         },
         {
           "id": "b",
-          "text": "Para erguer um bezerro"
+          "text": "Para a tenda e vestes sagradas"
         },
         {
           "id": "c",
-          "text": "Para a obra da tenda da congregação e vestes sagradas"
+          "text": "Para erguer um bezerro"
         },
         {
           "id": "d",
           "text": "Para enriquecer a casa de Moisés"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para a obra da tenda da congregação",
       "feedbackCorrect": "A oferta era para a obra da tenda e as vestes.",
       "feedbackWrong": {
         "a": "Não é para armas.",
-        "b": "Não é para bezerro.",
+        "c": "Não é para bezerro.",
         "d": "Não é para Moisés enriquecer."
       },
       "hint": "Leia o destino da oferta.",
@@ -326,26 +326,26 @@
       "options": [
         {
           "id": "a",
-          "text": "secreta"
-        },
-        {
-          "id": "b",
           "text": "forçada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "voluntária"
+        },
+        {
+          "id": "c",
+          "text": "secreta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "trouxeram oferta voluntária ao SENHOR",
       "feedbackCorrect": "Trouxeram oferta voluntária.",
       "feedbackWrong": {
-        "a": "O texto diz voluntária.",
-        "b": "Não é forçada."
+        "a": "Não é forçada.",
+        "c": "O texto diz voluntária."
       },
-      "hint": "Oferta ___ ao SENHOR.",
+      "hint": "O coração de homens e mulheres os moveu para a obra de Moisés.",
       "learningObjective": "Lembrar oferta voluntária.",
       "evidence": [
         "Êxodo 35:29"
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ofertar de coração disposto"
+          "text": "Guardar o ouro"
         },
         {
           "id": "b",
@@ -382,16 +382,16 @@
         },
         {
           "id": "c",
-          "text": "Guardar o ouro"
+          "text": "Ofertar de coração disposto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com o coração disposto",
       "feedbackCorrect": "Coração disposto e oferta se unem.",
       "feedbackWrong": {
-        "b": "É disposição, não ameaça.",
-        "c": "Eles trouxeram, não guardaram."
+        "a": "Eles trouxeram, não guardaram.",
+        "b": "É disposição, não ameaça."
       },
       "hint": "Compare o contexto e o coração.",
       "learningObjective": "Ligar coração e oferta.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "Releia: mulheres hábeis fiavam e traziam."
       },
-      "hint": "O que as mulheres hábeis fizeram?",
+      "hint": "Repare no fio que as mãos hábeis produziram.",
       "learningObjective": "Compreender a participação das mulheres.",
       "evidence": [
         "Êxodo 35:25"
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "tenda"
         },
         {
           "id": "b",
-          "text": "moveu"
+          "text": "homem"
         },
         {
           "id": "c",
-          "text": "tenda"
+          "text": "moveu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seu coração moveu",
       "feedbackCorrect": "O coração moveu a trazer oferta.",
       "feedbackWrong": {
-        "a": "Homem é quem vem.",
-        "c": "Tenda é o destino da obra."
+        "a": "Tenda é o destino da obra.",
+        "b": "Homem é quem vem."
       },
       "hint": "Coração ___.",
       "learningObjective": "Tocar a ação do coração.",
@@ -489,11 +489,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A ordem era ofertar ao Egito"
+          "text": "O coração rejeitou a ordem de Moisés"
         },
         {
           "id": "b",
-          "text": "O coração dispôs a trazer o que o Senhor ordenara"
+          "text": "A ordem era ofertar ao Egito"
         },
         {
           "id": "c",
@@ -501,17 +501,17 @@
         },
         {
           "id": "d",
-          "text": "O coração rejeitou a ordem de Moisés"
+          "text": "O coração dispôs a cumprir a ordem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "cujo coração os dispôs para trazerem uma oferta",
       "feedbackCorrect": "Disposição do coração e ordem do Senhor caminham juntas.",
       "feedbackWrong": {
-        "a": "A oferta é ao SENHOR.",
-        "c": "O texto destaca o coração.",
-        "d": "Eles obedecem trazendo."
+        "a": "Eles obedecem trazendo.",
+        "b": "A oferta é ao SENHOR.",
+        "c": "O texto destaca o coração."
       },
       "hint": "Veja coração e ordenado juntos.",
       "learningObjective": "Relacionar coração e obediência.",
@@ -579,24 +579,24 @@
       "options": [
         {
           "id": "a",
-          "text": "medo"
+          "text": "espírito"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "medo"
         },
         {
           "id": "c",
-          "text": "espírito"
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cujo espírito o impeliu",
       "feedbackCorrect": "O espírito o impeliu a vir.",
       "feedbackWrong": {
-        "a": "Não é medo.",
-        "b": "Ouro é material."
+        "b": "Não é medo.",
+        "c": "Ouro é material."
       },
       "hint": "Cujo ___ o impeliu.",
       "learningObjective": "Lembrar espírito que impele.",
@@ -627,24 +627,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dar só por obrigação"
-        },
-        {
-          "id": "b",
           "text": "Guardar sem ofertar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Dar do coração com alegria"
+        },
+        {
+          "id": "c",
+          "text": "Dar só por obrigação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "coração disposto",
       "feedbackCorrect": "Coração disposto ecoa o dar com alegria.",
       "feedbackWrong": {
-        "a": "O texto destaca disposição.",
-        "b": "Eles trouxeram oferta."
+        "a": "Eles trouxeram oferta.",
+        "c": "O texto destaca disposição."
       },
       "hint": "De onde nasce o dar?",
       "learningObjective": "Relacionar coração em Êxodo e Paulo.",
@@ -704,26 +704,26 @@
       "options": [
         {
           "id": "a",
-          "text": "oferta voluntária"
+          "text": "intermédio de Moisés"
         },
         {
           "id": "b",
-          "text": "intermédio de Moisés"
+          "text": "oferta voluntária"
         },
         {
           "id": "c",
           "text": "filhos de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "oferta voluntária ao SENHOR",
       "feedbackCorrect": "É oferta voluntária ao SENHOR.",
       "feedbackWrong": {
-        "b": "Moisés é o intermediário; o tipo é voluntária.",
+        "a": "Moisés é o intermediário; o tipo é voluntária.",
         "c": "Filhos de Israel são quem traz."
       },
-      "hint": "Que tipo de oferta trouxeram?",
+      "hint": "Observe o que o coração os dispôs a trazer ao Senhor.",
       "learningObjective": "Sustentar a leitura da oferta voluntária.",
       "evidence": [
         "Êxodo 35:29"
@@ -744,15 +744,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Deve nascer de coração disposto, em homens e mulheres"
+          "text": "Coração disposto em homens e mulheres"
         },
         {
           "id": "b",
-          "text": "O material importa mais que o coração"
+          "text": "Só vale se for forçada pelo líder"
         },
         {
           "id": "c",
-          "text": "Só vale se for forçada pelo líder"
+          "text": "O material importa mais que o coração"
         },
         {
           "id": "d",
@@ -764,8 +764,8 @@
       "evidenceSpan": "cujo coração os dispôs",
       "feedbackCorrect": "Homens e mulheres de coração disposto ofertam.",
       "feedbackWrong": {
-        "b": "O texto destaca o coração.",
-        "c": "É voluntária.",
+        "b": "É voluntária.",
+        "c": "O texto destaca o coração.",
         "d": "Mulheres fiavam e traziam."
       },
       "hint": "Una coração disposto e participantes.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pelo coração; Paulo vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "O coração disposto traz a oferta; Paulo pede dar com alegria.",
       "learningObjective": "Ver o fio da oferta na Escritura.",
       "evidence": [
         "Êxodo 35:22",
@@ -837,26 +837,26 @@
       "options": [
         {
           "id": "a",
-          "text": "guerra"
+          "text": "festa"
         },
         {
           "id": "b",
-          "text": "oferta"
+          "text": "guerra"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "oferta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fazia uma oferta de ouro ao Senhor",
       "feedbackCorrect": "Cada um fazia uma oferta de ouro.",
       "feedbackWrong": {
-        "a": "Não é guerra.",
-        "c": "O termo é oferta."
+        "a": "O termo é oferta.",
+        "b": "Não é guerra."
       },
-      "hint": "Uma ___ de ouro ao Senhor.",
+      "hint": "Fivelas, anéis e braceletes saem de um coração disposto.",
       "learningObjective": "Lembrar o termo oferta.",
       "evidence": [
         "Êxodo 35:22"
@@ -885,23 +885,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor do rei só"
+          "text": "Oferta de coração voluntário"
         },
         {
           "id": "b",
-          "text": "Oferta de coração voluntário"
+          "text": "Temor do rei só"
         },
         {
           "id": "c",
           "text": "Recusa de trazer"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cujo coração os dispôs",
       "feedbackCorrect": "Nos dois textos, o povo oferta de coração.",
       "feedbackWrong": {
-        "a": "O elo é o coração.",
+        "b": "O elo é o coração.",
         "c": "Há oferta, não recusa."
       },
       "hint": "O que une os ofertantes?",

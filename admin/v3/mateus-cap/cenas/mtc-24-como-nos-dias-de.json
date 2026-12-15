@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Noé"
-        },
-        {
-          "id": "b",
           "text": "a vinda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Filho do Homem"
+        },
+        {
+          "id": "c",
+          "text": "Noé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a vinda do Filho do Homem",
       "feedbackCorrect": "A comparação aponta a vinda do Filho do Homem, no padrão dos dias de Noé.",
       "feedbackWrong": {
-        "a": "Noé marca os dias da comparação. A vinda de que o versículo fala é outra.",
-        "b": "A vinda é o acontecimento. O nome está no fim do versículo."
+        "a": "A vinda é o acontecimento. O nome está no fim do versículo.",
+        "c": "Noé marca os dias da comparação. A vinda de que o versículo fala é outra."
       },
       "hint": "O nome está no fim do versículo.",
       "learningObjective": "Identificar de quem é a vinda na comparação com os dias de Noé.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um é tomado e o outro é deixado"
-        },
-        {
-          "id": "b",
           "text": "Os dois permanecem juntos no campo"
         },
         {
+          "id": "b",
+          "text": "Os dois são tomados no mesmo instante"
+        },
+        {
           "id": "c",
-          "text": "Os dois já sabem a hora da vinda"
+          "text": "Um é tomado e o outro é deixado"
         },
         {
           "id": "d",
-          "text": "Os dois são tomados no mesmo instante"
+          "text": "Os dois já sabem a hora da vinda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um será tomado e o outro será deixado",
       "feedbackCorrect": "O versículo separa os dois no campo: um é tomado e o outro é deixado.",
       "feedbackWrong": {
-        "b": "Há separação no campo: um é tomado e o outro é deixado.",
-        "c": "Nada no versículo diz que eles conhecem a hora.",
-        "d": "O texto não toma os dois. Um é tomado e o outro é deixado."
+        "a": "Há separação no campo: um é tomado e o outro é deixado.",
+        "b": "O texto não toma os dois. Um é tomado e o outro é deixado.",
+        "d": "Nada no versículo diz que eles conhecem a hora."
       },
       "hint": "Leia a segunda frase do versículo.",
       "learningObjective": "Observar a separação dos dois que estão no campo.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vigilantes"
+          "text": "distraídos"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "distraídos"
+          "text": "vigilantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fiquem vigilantes",
       "feedbackCorrect": "A ordem é ficar vigilantes, porque o dia da vinda segue desconhecido.",
       "feedbackWrong": {
-        "b": "O texto não manda calar. A ordem diante do dia incerto é outra.",
-        "c": "Distraídos é o oposto do que o versículo pede."
+        "a": "Distraídos é o oposto do que o versículo pede.",
+        "b": "O texto não manda calar. A ordem diante do dia incerto é outra."
       },
       "hint": "A ordem está no início, antes do motivo.",
       "learningObjective": "Lembrar a ordem concreta de Mateus 24:42.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Os anjos guardam a data"
-        },
-        {
-          "id": "b",
           "text": "O dia já foi anunciado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só o Pai sabe"
+        },
+        {
+          "id": "c",
+          "text": "Os anjos guardam a data"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "exceto o Pai",
       "feedbackCorrect": "O versículo fecha a lista numa exceção: o conhecimento fica com o Pai.",
       "feedbackWrong": {
-        "a": "Os anjos dos céus entram na lista de quem não sabe.",
-        "b": "O texto não anuncia o dia. Diz que ninguém sabe."
+        "a": "O texto não anuncia o dia. Diz que ninguém sabe.",
+        "c": "Os anjos dos céus entram na lista de quem não sabe."
       },
       "hint": "Veja a única exceção no fim do versículo.",
       "learningObjective": "Ligar Mateus 24:36 ao fato de que só o Pai conhece o dia e a hora.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Conclui que é preciso vigiar sem conhecer o dia"
+          "text": "Apenas repete Noé e não traz ordem nova"
         },
         {
           "id": "b",
-          "text": "Apenas repete Noé e não traz ordem nova"
+          "text": "Conclui que é preciso vigiar sem conhecer o dia"
         },
         {
           "id": "c",
@@ -513,12 +513,12 @@
           "text": "Revela a data a quem já está vigilante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fiquem vigilantes, pois vocês não sabem",
       "feedbackCorrect": "O portanto une as duas partes: não sabem o dia, por isso a ordem é vigiar.",
       "feedbackWrong": {
-        "b": "A comparação com Noé ficou para trás. Aqui a frase traz uma ordem.",
+        "a": "A comparação com Noé ficou para trás. Aqui a frase traz uma ordem.",
         "c": "A rotina sem percepção é o perigo da comparação, não a ordem deste versículo.",
         "d": "O versículo não revela data. Diz que vocês não sabem em que dia."
       },
@@ -590,11 +590,11 @@
       "options": [
         {
           "id": "a",
-          "text": "dormiria"
+          "text": "sairia"
         },
         {
           "id": "b",
-          "text": "sairia"
+          "text": "dormiria"
         },
         {
           "id": "c",
@@ -606,8 +606,8 @@
       "evidenceSpan": "vigiaria e não permitiria",
       "feedbackCorrect": "Se soubesse a hora, vigiaria e não deixaria que arrombassem a casa.",
       "feedbackWrong": {
-        "a": "Dormir é o descuido que a imagem recusa. Quem sabe a hora vigia.",
-        "b": "O texto não fala em sair. Fala em cuidar para que a casa não seja arrombada."
+        "a": "O texto não fala em sair. Fala em cuidar para que a casa não seja arrombada.",
+        "b": "Dormir é o descuido que a imagem recusa. Quem sabe a hora vigia."
       },
       "hint": "O verbo está depois de soubesse a hora.",
       "learningObjective": "Compreender a ação que o conhecimento da hora produziria.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Noé avisa a cidade toda"
+          "text": "Mesma comparação com Noé"
         },
         {
           "id": "b",
-          "text": "Anjos revelam a data"
+          "text": "Noé avisa a cidade toda"
         },
         {
           "id": "c",
-          "text": "Mesma comparação com Noé"
+          "text": "Anjos revelam a data"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Assim como ocorreu nos dias de Noé",
       "feedbackCorrect": "Lucas repete a comparação: a vinda segue o padrão dos dias de Noé.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois versículos diz que Noé avisou a cidade.",
-        "b": "A ponte é a comparação com Noé, não um aviso dos anjos."
+        "b": "Nenhum dos dois versículos diz que Noé avisou a cidade.",
+        "c": "A ponte é a comparação com Noé, não um aviso dos anjos."
       },
       "hint": "Compare a imagem que abre os dois versículos.",
       "learningObjective": "Relacionar a comparação de Mateus 24:37 com Lucas 17:26.",
@@ -714,11 +714,11 @@
       "options": [
         {
           "id": "a",
-          "text": "pai de família"
+          "text": "sua casa"
         },
         {
           "id": "b",
-          "text": "sua casa"
+          "text": "pai de família"
         },
         {
           "id": "c",
@@ -730,8 +730,8 @@
       "evidenceSpan": "a que hora viria o ladrão",
       "feedbackCorrect": "O ladrão é a imagem da chegada numa hora que o pai de família não sabe.",
       "feedbackWrong": {
-        "a": "O pai de família é quem não sabe a hora, não quem viria.",
-        "b": "A casa é o lugar protegido. Quem viria está nomeado antes."
+        "a": "A casa é o lugar protegido. Quem viria está nomeado antes.",
+        "b": "O pai de família é quem não sabe a hora, não quem viria."
       },
       "hint": "Procure quem viria, não quem está na casa.",
       "learningObjective": "Localizar a imagem que sustenta a hora desconhecida.",
@@ -754,11 +754,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vigiar cabe só a quem já sabe a hora"
+          "text": "O ladrão acusa Jesus de invadir casas"
         },
         {
           "id": "b",
-          "text": "A hora desconhecida pede vigília, não espera parada"
+          "text": "Hora oculta pede vigília, não espera parada"
         },
         {
           "id": "c",
@@ -766,7 +766,7 @@
         },
         {
           "id": "d",
-          "text": "O ladrão acusa Jesus de invadir casas"
+          "text": "Vigiar cabe só a quem já sabe a hora"
         }
       ],
       "correctOptionId": "b",
@@ -774,9 +774,9 @@
       "evidenceSpan": "fiquem vigilantes, pois vocês não sabem",
       "feedbackCorrect": "Não saber o dia leva a vigiar. O ladrão ilustra a hora, sem acusar Jesus.",
       "feedbackWrong": {
-        "a": "A ordem nasce de não saber o dia, não de já conhecer a hora.",
+        "a": "O ladrão ilustra a hora desconhecida. Não é acusação contra Jesus.",
         "c": "O portanto manda vigiar. Esperar parado contraria a ordem.",
-        "d": "O ladrão ilustra a hora desconhecida. Não é acusação contra Jesus."
+        "d": "A ordem nasce de não saber o dia, não de já conhecer a hora."
       },
       "hint": "Compare a ordem de vigiar com o exemplo de quem não sabe a hora.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre vigilância e a hora.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dilúvio"
+          "text": "ladrão"
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "dilúvio"
         },
         {
           "id": "c",
-          "text": "ladrão"
+          "text": "vento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "veio o dilúvio e os levou a todos",
       "feedbackCorrect": "O dilúvio é a chegada que levou a todos enquanto ninguém percebia.",
       "feedbackWrong": {
-        "b": "O texto não fala de vento. Fala do que veio e levou a todos.",
-        "c": "O ladrão aparece depois, na imagem da casa. Aqui quem leva a todos é outro."
+        "a": "O ladrão aparece depois, na imagem da casa. Aqui quem leva a todos é outro.",
+        "c": "O texto não fala de vento. Fala do que veio e levou a todos."
       },
       "hint": "O nome está entre veio o e os levou.",
       "learningObjective": "Lembrar o termo que carrega a chegada inesperada em Mateus 24:39.",

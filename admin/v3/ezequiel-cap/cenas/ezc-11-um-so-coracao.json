@@ -196,26 +196,26 @@
       "options": [
         {
           "id": "a",
-          "text": "espírito novo"
-        },
-        {
-          "id": "b",
           "text": "coração de pedra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "coração de carne"
+        },
+        {
+          "id": "c",
+          "text": "espírito novo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dentro deles colocarei um espírito novo",
       "feedbackCorrect": "Ele colocará um espírito novo dentro deles.",
       "feedbackWrong": {
-        "b": "O coração de pedra é o que Ele tira, não o que coloca.",
-        "c": "O coração de carne é dado; o que Ele coloca dentro é o espírito novo."
+        "a": "O coração de pedra é o que Ele tira, não o que coloca.",
+        "b": "O coração de carne é dado; o que Ele coloca dentro é o espírito novo."
       },
-      "hint": "Procure o que Ele coloca dentro deles.",
+      "hint": "O dom interior acompanha o coração único.",
       "learningObjective": "Identificar o espírito novo.",
       "evidence": [
         "Ezequiel 11:19"
@@ -236,28 +236,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ajuntá-los e dar-lhes a terra de Israel"
+          "text": "Entregar a terra só a Jerusalém"
         },
         {
           "id": "b",
-          "text": "Deixá-los permanentemente entre as nações"
+          "text": "Ajuntá-los e dar-lhes a terra de Israel"
         },
         {
           "id": "c",
-          "text": "Entregar a terra só a Jerusalém"
+          "text": "Deixá-los permanentemente entre as nações"
         },
         {
           "id": "d",
           "text": "Apagar a memória de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhes darei a terra de Israel",
       "feedbackCorrect": "Ele os ajuntará e lhes dará a terra de Israel.",
       "feedbackWrong": {
-        "b": "A promessa é ajuntar, não deixar para sempre.",
-        "c": "A terra é dada aos que Ele traz de volta.",
+        "a": "A terra é dada aos que Ele traz de volta.",
+        "c": "A promessa é ajuntar, não deixar para sempre.",
         "d": "Não há apagamento da memória neste versículo."
       },
       "hint": "Veja o fim da promessa sobre a terra.",
@@ -317,35 +317,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 11:19, Deus dará um só ___.",
-      "prompt": "Em Ezequiel 11:19, Deus dará um só ___.",
-      "cue": "Em Ezequiel 11:19, Deus dará um só ___.",
+      "question": "Em Ezequiel 11:19, lhes darei um coração de ___.",
+      "prompt": "Em Ezequiel 11:19, lhes darei um coração de ___.",
+      "cue": "Em Ezequiel 11:19, lhes darei um coração de ___.",
       "verseRef": "Ezequiel 11:19",
       "passageText": "E lhes darei um só coração, e dentro deles colocarei um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne.",
-      "template": "E lhes darei um só ___, e dentro deles colocarei um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne.",
+      "template": "E lhes darei um só coração, e dentro deles colocarei um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de ___.",
       "options": [
         {
           "id": "a",
-          "text": "coração"
+          "text": "carne"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "bronze"
         },
         {
           "id": "c",
-          "text": "exército"
+          "text": "ferro"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "lhes darei um só coração",
-      "feedbackCorrect": "A palavra concreta é \"coração\".",
+      "feedbackCorrect": "O texto completa com carne.",
       "feedbackWrong": {
-        "b": "Não é templo aqui: é coração.",
-        "c": "Não é exército: é coração."
+        "b": "Não é \"bronze\". O versículo diz \"carne\": lhes darei um só coração.",
+        "c": "Não é \"ferro\". O versículo diz \"carne\": lhes darei um só coração."
       },
-      "hint": "Veja o substantivo depois de \"um só\".",
+      "hint": "Repare no que é dado no lugar da dureza.",
       "learningObjective": "Lembrar o dom do coração único.",
       "evidence": [
         "Ezequiel 11:19"
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Coração e espírito novos"
+          "text": "Terra só para Jerusalém"
         },
         {
           "id": "b",
-          "text": "Terra só para Jerusalém"
+          "text": "Coração e espírito novos"
         },
         {
           "id": "c",
           "text": "Ídolos guardados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhes darei um só coração, e dentro deles colocarei um espírito novo",
       "feedbackCorrect": "O versículo é a renovação prometida no contexto.",
       "feedbackWrong": {
-        "b": "A terra é prometida aos trazidos de volta.",
+        "a": "A terra é prometida aos trazidos de volta.",
         "c": "Os ídolos devem ser retirados."
       },
       "hint": "Compare a renovação interior com o tema da cena.",
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que"
-        },
-        {
-          "id": "b",
           "text": "meu povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seu Deus"
+        },
+        {
+          "id": "c",
+          "text": "Para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Para que andem conforme os meus estatutos",
       "feedbackCorrect": "\"Para que\" marca o propósito do coração novo.",
       "feedbackWrong": {
-        "b": "É o resultado da aliança, não o marcador de propósito.",
-        "c": "Fecha a aliança; não marca o propósito."
+        "a": "É o resultado da aliança, não o marcador de propósito.",
+        "b": "Fecha a aliança; não marca o propósito."
       },
       "hint": "Procure a expressão de finalidade no início.",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -493,15 +493,15 @@
         },
         {
           "id": "b",
-          "text": "Deus só age em Jerusalém e ignora os espalhados"
+          "text": "O santuário no exílio substitui para sempre a terra"
         },
         {
           "id": "c",
-          "text": "A renovação cancela qualquer retorno à terra"
+          "text": "Deus só age em Jerusalém e ignora os espalhados"
         },
         {
           "id": "d",
-          "text": "O santuário no exílio substitui para sempre a terra"
+          "text": "A renovação cancela qualquer retorno à terra"
         }
       ],
       "correctOptionId": "a",
@@ -509,9 +509,9 @@
       "evidenceSpan": "lhes servirei de santuário, por um pouco de tempo",
       "feedbackCorrect": "Presença no exílio e coração novo formam a mesma graça.",
       "feedbackWrong": {
-        "b": "Ele lhes serve de santuário nas terras.",
-        "c": "Ele também promete dar a terra.",
-        "d": "O santuário é por um pouco de tempo; a terra também é prometida."
+        "b": "O santuário é por um pouco de tempo; a terra também é prometida.",
+        "c": "Ele lhes serve de santuário nas terras.",
+        "d": "Ele também promete dar a terra."
       },
       "hint": "Una presença no exílio e promessa de coração novo.",
       "learningObjective": "Relacionar santuário no exílio e renovação.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece no retorno, passe à renovação e feche na aliança."
       },
-      "hint": "Pense em trazer, renovar e pertencer.",
+      "hint": "Deus traz o povo e renova o coração; a aliança diz de quem é o povo.",
       "learningObjective": "Ordenar os movimentos da promessa.",
       "evidence": [
         "Ezequiel 11:14",
@@ -586,26 +586,26 @@
       "options": [
         {
           "id": "a",
-          "text": "santuário"
+          "text": "mercado"
         },
         {
           "id": "b",
-          "text": "mercado"
+          "text": "santuário"
         },
         {
           "id": "c",
           "text": "exército"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhes servirei de santuário",
       "feedbackCorrect": "A palavra da presença no exílio é \"santuário\".",
       "feedbackWrong": {
-        "b": "Não é mercado: é santuário.",
+        "a": "Não é mercado: é santuário.",
         "c": "Não é exército: é santuário."
       },
-      "hint": "Veja o substantivo depois de \"servirei de\".",
+      "hint": "Note o que Ele será para o povo longe da terra.",
       "learningObjective": "Lembrar a palavra da presença no exílio.",
       "evidence": [
         "Ezequiel 11:16"
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus permanece com os exilados e renova o coração para a aliança"
-        },
-        {
-          "id": "b",
-          "text": "Os exilados foram descartados para sempre"
-        },
-        {
-          "id": "c",
           "text": "Só Jerusalém recebe coração novo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A terra importa mais que qualquer renovação interior"
+        },
+        {
+          "id": "c",
+          "text": "Os exilados foram descartados para sempre"
+        },
+        {
+          "id": "d",
+          "text": "Deus permanece com os exilados e renova o coração para a aliança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "lhes darei um só coração, e dentro deles colocarei um espírito novo",
       "feedbackCorrect": "Santuário no exílio, retorno, coração novo e aliança formam o conjunto.",
       "feedbackWrong": {
-        "b": "Ele lhes serve de santuário e os trará.",
-        "c": "A promessa é aos espalhados trazidos de volta.",
-        "d": "A renovação interior é central para serem seu povo."
+        "a": "A promessa é aos espalhados trazidos de volta.",
+        "b": "A renovação interior é central para serem seu povo.",
+        "c": "Ele lhes serve de santuário e os trará."
       },
       "hint": "Una santuário, coração novo e aliança.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece na presença, passe à renovação e feche na aliança."
       },
-      "hint": "Pense em presença, mudança e pertença.",
+      "hint": "No exílio já há presença; o coração novo sustenta a aliança.",
       "learningObjective": "Encadear a lógica da promessa.",
       "evidence": [
         "Ezequiel 11:14",
@@ -846,26 +846,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pedra"
-        },
-        {
-          "id": "b",
           "text": "ouro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "barro"
+        },
+        {
+          "id": "c",
+          "text": "pedra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tirarei deles o coração de pedra",
       "feedbackCorrect": "O termo da dureza é \"pedra\".",
       "feedbackWrong": {
-        "b": "Não é ouro: é pedra.",
-        "c": "Não é barro: é pedra."
+        "a": "Não é ouro: é pedra.",
+        "b": "Não é barro: é pedra."
       },
-      "hint": "Veja o substantivo depois de \"coração de\".",
+      "hint": "Note o material da dureza que será tirada.",
       "learningObjective": "Lembrar o termo do coração endurecido.",
       "evidence": [
         "Ezequiel 11:19"
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "Espada sobre os montes"
+          "text": "Brasas sobre a cidade"
         },
         {
           "id": "c",
-          "text": "Brasas sobre a cidade"
+          "text": "Espada sobre os montes"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "eles serão o meu povo, e eu serei o seu Deus",
       "feedbackCorrect": "Os dois fecham a renovação com a fórmula da aliança.",
       "feedbackWrong": {
-        "b": "Não é o elo com Jeremias 31.",
-        "c": "Brasas são de outra cena."
+        "b": "Brasas são de outra cena.",
+        "c": "Não é o elo com Jeremias 31."
       },
       "hint": "Compare a fórmula \"meu povo\" e \"seu Deus\".",
       "learningObjective": "Ligar a aliança de Ezequiel a Jeremias.",

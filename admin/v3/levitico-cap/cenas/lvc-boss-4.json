@@ -213,7 +213,7 @@
       "options": [
         {
           "id": "a",
-          "text": "propiciatório"
+          "text": "povo"
         },
         {
           "id": "b",
@@ -221,7 +221,7 @@
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "propiciatório"
         }
       ],
       "correctOptionId": "b",
@@ -229,8 +229,8 @@
       "evidenceSpan": "levará seu sangue para dentro do véu",
       "feedbackCorrect": "O sangue entra no lugar santíssimo.",
       "feedbackWrong": {
-        "a": "O propiciatório é onde ele asperge.",
-        "c": "O povo é por quem."
+        "a": "O povo é por quem.",
+        "c": "O propiciatório é onde ele asperge."
       },
       "hint": "Veja a cortina do santuário.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (16:15).",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A qualquer homem da casa de Israel"
-        },
-        {
-          "id": "b",
-          "text": "Só aos sacerdotes do altar"
-        },
-        {
-          "id": "c",
           "text": "Só aos estrangeiros do campo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Só aos anciãos de cada tribo"
+        },
+        {
+          "id": "c",
+          "text": "Só aos sacerdotes do altar"
+        },
+        {
+          "id": "d",
+          "text": "A qualquer homem da casa de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Qualquer homem da casa de Israel",
       "feedbackCorrect": "A regra é para todo o povo.",
       "feedbackWrong": {
-        "b": "O verso fala de qualquer homem.",
-        "c": "Os estrangeiros não são o foco aqui.",
-        "d": "O verso não limita aos anciãos."
+        "a": "Os estrangeiros não são o foco aqui.",
+        "b": "O verso não limita aos anciãos.",
+        "c": "O verso fala de qualquer homem."
       },
       "hint": "Veja de que casa é o homem citado.",
       "learningObjective": "Escolher a leitura que o texto sustenta (17:3).",
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "O exemplo das nações vem no fim."
       },
-      "hint": "Veja o que vem depois do \"pois\".",
+      "hint": "Atente: a proibição existe porque as nações ficaram impuras.",
       "learningObjective": "Reconhecer a sequência do texto (18:24).",
       "evidence": [
         "Levítico 18:24"
@@ -343,24 +343,24 @@
       "options": [
         {
           "id": "a",
-          "text": "centro"
-        },
-        {
-          "id": "b",
           "text": "bordas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sementes"
+        },
+        {
+          "id": "c",
+          "text": "centro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não colherão completamente as bordas do seu campo",
       "feedbackCorrect": "As bordas ficavam para quem não tinha.",
       "feedbackWrong": {
-        "a": "O centro era colhido.",
-        "c": "As sementes não são citadas."
+        "b": "As sementes não são citadas.",
+        "c": "O centro era colhido."
       },
       "hint": "Veja o que fica para o pobre no campo.",
       "learningObjective": "Lembrar a palavra exata do versículo (19:9).",
@@ -391,7 +391,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel compra a terra das nações"
+          "text": "A terra fica vazia para sempre"
         },
         {
           "id": "b",
@@ -399,7 +399,7 @@
         },
         {
           "id": "c",
-          "text": "A terra fica vazia para sempre"
+          "text": "Israel compra a terra das nações"
         }
       ],
       "correctOptionId": "b",
@@ -407,8 +407,8 @@
       "evidenceSpan": "Em herança, possuireis a terra deles",
       "feedbackCorrect": "A terra vem como presente, com chamado à santidade.",
       "feedbackWrong": {
-        "a": "Deus dá a terra.",
-        "c": "Israel vai habitá-la."
+        "a": "Israel vai habitá-la.",
+        "c": "Deus dá a terra."
       },
       "hint": "Veja como Israel recebe a terra.",
       "learningObjective": "Ligar o versículo ao seu contexto (20:24).",
@@ -431,23 +431,23 @@
       "options": [
         {
           "id": "a",
-          "text": "gordura"
+          "text": "sangue"
         },
         {
           "id": "b",
-          "text": "sangue"
+          "text": "gordura"
         },
         {
           "id": "c",
           "text": "altar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e queimará a gordura",
       "feedbackCorrect": "A gordura sobe como aroma.",
       "feedbackWrong": {
-        "b": "O sangue é aspergido.",
+        "a": "O sangue é aspergido.",
         "c": "O altar é onde se queima."
       },
       "hint": "Veja o que sobe em fumaça.",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "O verso fecha com o nome do Senhor."
       },
-      "hint": "Veja o que vem antes da assinatura.",
+      "hint": "Considere: a fofoca é barrada porque o Senhor se nomeia.",
       "learningObjective": "Reconhecer a sequência do texto (19:16).",
       "evidence": [
         "Levítico 19:16"
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só pelo povo reunido, nunca por si mesmo"
+          "text": "Só pelos estrangeiros que viviam no acampamento"
         },
         {
           "id": "b",
@@ -598,21 +598,21 @@
         },
         {
           "id": "c",
-          "text": "Por si, por sua casa e por toda a congregação"
+          "text": "Só pelo povo reunido, nunca por si mesmo"
         },
         {
           "id": "d",
-          "text": "Só pelos estrangeiros que viviam no acampamento"
+          "text": "Por si, por sua casa e por toda a congregação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "fará a expiação por si mesmo, por sua casa e por toda a congregação de Israel",
       "feedbackCorrect": "A expiação alcança todos, a começar pelo sacerdote.",
       "feedbackWrong": {
-        "a": "Arão inclui a si mesmo.",
+        "a": "O verso fala da congregação de Israel.",
         "b": "O povo está incluído.",
-        "d": "O verso fala da congregação de Israel."
+        "c": "Arão inclui a si mesmo."
       },
       "hint": "Veja a lista de quem é alcançado.",
       "learningObjective": "Escolher a leitura que o texto sustenta (16:17).",
@@ -680,24 +680,24 @@
       "options": [
         {
           "id": "a",
-          "text": "surdo"
+          "text": "pai"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "surdo"
         },
         {
           "id": "c",
-          "text": "pai"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não amaldiçoarás o surdo",
       "feedbackCorrect": "Quem não ouve não pode se defender.",
       "feedbackWrong": {
-        "b": "O rei não aparece.",
-        "c": "O pai não é citado aqui."
+        "a": "O pai não é citado aqui.",
+        "c": "O rei não aparece."
       },
       "hint": "Veja quem não ouve a maldição.",
       "learningObjective": "Lembrar a palavra exata do versículo (19:14).",
@@ -732,11 +732,11 @@
         },
         {
           "id": "b",
-          "text": "Culpa que fica escondida"
+          "text": "Perdão sem confissão"
         },
         {
           "id": "c",
-          "text": "Perdão sem confissão"
+          "text": "Culpa que fica escondida"
         }
       ],
       "correctOptionId": "a",
@@ -744,8 +744,8 @@
       "evidenceSpan": "confessará sobre ele todas as iniquidades",
       "feedbackCorrect": "Davi confessa e Deus perdoa a sua culpa.",
       "feedbackWrong": {
-        "b": "Davi decide confessar.",
-        "c": "O perdão vem depois de confessar."
+        "b": "O perdão vem depois de confessar.",
+        "c": "Davi decide confessar."
       },
       "hint": "Veja o que Davi faz com a sua transgressão.",
       "learningObjective": "Ligar o versículo ao seu contexto (16:21).",
@@ -769,24 +769,24 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
+          "text": "estatutos"
         },
         {
           "id": "b",
-          "text": "juízos"
+          "text": "terra"
         },
         {
           "id": "c",
-          "text": "estatutos"
+          "text": "juízos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todos os meus estatutos e todos os meus juízos",
       "feedbackCorrect": "Estatutos e juízos andam juntos.",
       "feedbackWrong": {
-        "a": "A terra é o que pode rejeitar.",
-        "c": "Estatutos já estão na pergunta."
+        "a": "Estatutos já estão na pergunta.",
+        "b": "A terra é o que pode rejeitar."
       },
       "hint": "Veja o segundo item que se guarda.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (20:22).",
@@ -888,7 +888,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vomite"
+          "text": "nações"
         },
         {
           "id": "b",
@@ -896,16 +896,16 @@
         },
         {
           "id": "c",
-          "text": "nações"
+          "text": "vomite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a terra não vos vomite",
       "feedbackCorrect": "A imagem forte mostra rejeição.",
       "feedbackWrong": {
-        "b": "\"Contaminardes\" é o que causaria.",
-        "c": "As nações foram o exemplo."
+        "a": "As nações foram o exemplo.",
+        "b": "\"Contaminardes\" é o que causaria."
       },
       "hint": "Veja o verbo forte ligado à terra.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (18:28).",
@@ -928,29 +928,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A culpa fica no acampamento"
-        },
-        {
-          "id": "b",
           "text": "O bode leva só os pecados leves"
         },
         {
+          "id": "b",
+          "text": "A culpa confessada é levada para longe"
+        },
+        {
           "id": "c",
-          "text": "O perdão depende de esquecer"
+          "text": "A culpa fica no acampamento"
         },
         {
           "id": "d",
-          "text": "A culpa confessada é levada para longe"
+          "text": "O perdão depende de esquecer"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O bode levará sobre si todas as iniquidades deles",
       "feedbackCorrect": "O perdão remove a culpa do meio do povo.",
       "feedbackWrong": {
-        "a": "O bode a leva embora.",
-        "b": "O verso diz todas.",
-        "c": "A culpa é confessada, não esquecida."
+        "a": "O verso diz todas.",
+        "c": "O bode a leva embora.",
+        "d": "A culpa é confessada, não esquecida."
       },
       "hint": "Veja quanto da culpa o bode leva.",
       "learningObjective": "Escolher a leitura que o texto sustenta (16:22).",
@@ -1066,24 +1066,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo sem dono"
-        },
-        {
-          "id": "b",
           "text": "Povo que pertence a Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Povo igual a todos"
+        },
+        {
+          "id": "c",
+          "text": "Povo sem dono"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que sejam meus",
       "feedbackCorrect": "Pedro chama a igreja de povo de propriedade exclusiva de Deus.",
       "feedbackWrong": {
-        "a": "Pedro diz que pertence a Deus.",
-        "c": "Pedro fala de povo escolhido."
+        "b": "Pedro fala de povo escolhido.",
+        "c": "Pedro diz que pertence a Deus."
       },
       "hint": "Veja como Pedro descreve o povo de Deus.",
       "learningObjective": "Ligar o versículo ao seu contexto (20:26).",
@@ -1107,24 +1107,24 @@
       "options": [
         {
           "id": "a",
-          "text": "roubarão"
-        },
-        {
-          "id": "b",
           "text": "próximo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mentirão"
+        },
+        {
+          "id": "c",
+          "text": "roubarão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cada um com seu próximo",
       "feedbackCorrect": "A verdade protege quem está perto.",
       "feedbackWrong": {
-        "a": "Roubar é outra proibição.",
-        "c": "Mentir é outra proibição."
+        "b": "Mentir é outra proibição.",
+        "c": "Roubar é outra proibição."
       },
       "hint": "Veja quem está ao lado de cada um.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (19:11).",

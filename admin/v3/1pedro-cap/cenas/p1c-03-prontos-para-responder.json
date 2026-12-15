@@ -200,11 +200,11 @@
         },
         {
           "id": "b",
-          "text": "ameaças"
+          "text": "corações"
         },
         {
           "id": "c",
-          "text": "corações"
+          "text": "ameaças"
         }
       ],
       "correctOptionId": "a",
@@ -212,8 +212,8 @@
       "evidenceSpan": "a razão da esperança que há em vós",
       "feedbackCorrect": "Pedem a razão da esperança que há neles.",
       "feedbackWrong": {
-        "b": "Ameaças são o que não devem temer no v.14.",
-        "c": "Corações é onde santificam a Cristo, não o conteúdo da resposta."
+        "b": "Corações é onde santificam a Cristo, não o conteúdo da resposta.",
+        "c": "Ameaças são o que não devem temer no v.14."
       },
       "hint": "Veja o fim da frase sobre responder.",
       "learningObjective": "Identificar o conteúdo da resposta.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelos pecados, o justo pelos injustos"
-        },
-        {
-          "id": "b",
-          "text": "Só pelos justos que já o seguiam"
-        },
-        {
-          "id": "c",
           "text": "Pelos anjos que pecaram"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Pelos reis da terra"
+        },
+        {
+          "id": "c",
+          "text": "Só pelos justos que já o seguiam"
+        },
+        {
+          "id": "d",
+          "text": "Pelos pecados, o justo pelos injustos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Cristo morreu uma única vez pelos pecados, o justo pelos injustos",
       "feedbackCorrect": "Ele, o justo, morreu pelos injustos, pelos pecados.",
       "feedbackWrong": {
-        "b": "O texto diz pelos injustos.",
-        "c": "Anjos não aparecem neste versículo.",
-        "d": "Reis não são o alvo aqui."
+        "a": "Anjos não aparecem neste versículo.",
+        "b": "Reis não são o alvo aqui.",
+        "c": "O texto diz pelos injustos."
       },
       "hint": "Leia quem é o justo e por quem ele morre.",
       "learningObjective": "Reconhecer o alcance da morte de Cristo.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece com se é a vontade de Deus."
       },
-      "hint": "O versículo abre com Porque, se é a vontade.",
+      "hint": "Siga o que Deus quer na comparação.",
       "learningObjective": "Seguir a ordem do versículo 17.",
       "evidence": [
         "1 Pedro 3:17"
@@ -330,11 +330,11 @@
         },
         {
           "id": "b",
-          "text": "ameaças"
+          "text": "alarme"
         },
         {
           "id": "c",
-          "text": "alarme"
+          "text": "ameaças"
         }
       ],
       "correctOptionId": "a",
@@ -342,8 +342,8 @@
       "evidenceSpan": "responder com mansidão e respeito",
       "feedbackCorrect": "A resposta sobre a esperança vem com mansidão e respeito.",
       "feedbackWrong": {
-        "b": "Ameaças são o que rejeitam no v.14.",
-        "c": "Alarme é o que não devem deixar no v.14."
+        "b": "Alarme é o que não devem deixar no v.14.",
+        "c": "Ameaças são o que rejeitam no v.14."
       },
       "hint": "Veja o tom pedido junto com respeito.",
       "learningObjective": "Lembrar o tom da resposta.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Prontos a responder"
+          "text": "Sofrer fazendo o mal"
         },
         {
           "id": "b",
@@ -382,16 +382,16 @@
         },
         {
           "id": "c",
-          "text": "Sofrer fazendo o mal"
+          "text": "Prontos a responder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estai sempre preparados para responder",
       "feedbackCorrect": "No sofrimento, o chamado é estar preparado para responder.",
       "feedbackWrong": {
-        "b": "Isso é o que o texto rejeita.",
-        "c": "É melhor sofrer fazendo o bem."
+        "a": "É melhor sofrer fazendo o bem.",
+        "b": "Isso é o que o texto rejeita."
       },
       "hint": "Veja o verbo estai sempre preparados.",
       "learningObjective": "Ligar o contexto à prontidão para responder.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Antes"
+          "text": "sempre"
         },
         {
           "id": "b",
-          "text": "sempre"
+          "text": "Antes"
         },
         {
           "id": "c",
           "text": "razão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Antes, santificai a Cristo, como Senhor",
       "feedbackCorrect": "Antes vira do medo para santificar a Cristo.",
       "feedbackWrong": {
-        "b": "Sempre descreve a prontidão, não a virada.",
+        "a": "Sempre descreve a prontidão, não a virada.",
         "c": "Razão é o conteúdo pedido, não o marcador."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note o chamado a santificar Cristo.",
       "learningObjective": "Tocar o marcador da virada.",
       "evidence": [
         "1 Pedro 3:15"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Morreu pelos injustos para nos conduzir a Deus"
-        },
-        {
-          "id": "b",
           "text": "Morreu para evitar qualquer sofrimento nosso"
         },
         {
+          "id": "b",
+          "text": "Morreu pelos injustos para nos conduzir a Deus"
+        },
+        {
           "id": "c",
-          "text": "Morreu só para dar exemplo de coragem civil"
+          "text": "Morreu muitas vezes pelos justos"
         },
         {
           "id": "d",
-          "text": "Morreu muitas vezes pelos justos"
+          "text": "Morreu só para dar exemplo de coragem civil"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para nos conduzir a Deus",
       "feedbackCorrect": "O propósito declarado é conduzir-nos a Deus.",
       "feedbackWrong": {
-        "b": "O contexto ainda fala de sofrer fazendo o bem.",
-        "c": "O texto dá propósito teológico, não só exemplo.",
-        "d": "Morreu uma única vez, pelos injustos."
+        "a": "O contexto ainda fala de sofrer fazendo o bem.",
+        "c": "Morreu uma única vez, pelos injustos.",
+        "d": "O texto dá propósito teológico, não só exemplo."
       },
       "hint": "Veja a frase para nos conduzir.",
       "learningObjective": "Compreender o propósito da morte de Cristo.",
@@ -708,11 +708,11 @@
         },
         {
           "id": "b",
-          "text": "morrido na carne"
+          "text": "única vez"
         },
         {
           "id": "c",
-          "text": "única vez"
+          "text": "morrido na carne"
         }
       ],
       "correctOptionId": "a",
@@ -720,8 +720,8 @@
       "evidenceSpan": "para nos conduzir a Deus",
       "feedbackCorrect": "O propósito é conduzir-nos a Deus.",
       "feedbackWrong": {
-        "b": "Morto na carne descreve o modo, não o propósito.",
-        "c": "Única vez fala da frequência, não do propósito."
+        "b": "Única vez fala da frequência, não do propósito.",
+        "c": "Morto na carne descreve o modo, não o propósito."
       },
       "hint": "Procure a frase depois de para nos.",
       "learningObjective": "Sustentar o propósito da morte.",
@@ -744,19 +744,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Santificar Cristo, responder com mansidão e preferir sofrer o bem"
+          "text": "Santificar, mansidão e sofrer o bem"
         },
         {
           "id": "b",
-          "text": "Temer ameaças e calar a esperança"
+          "text": "Responder com arrogância prova a fé"
         },
         {
           "id": "c",
-          "text": "Sofrer o mal é melhor que sofrer o bem"
+          "text": "Temer ameaças e calar a esperança"
         },
         {
           "id": "d",
-          "text": "Responder com arrogância prova a fé"
+          "text": "Sofrer o mal é melhor que sofrer o bem"
         }
       ],
       "correctOptionId": "a",
@@ -764,9 +764,9 @@
       "evidenceSpan": "estai sempre preparados para responder com mansidão e respeito",
       "feedbackCorrect": "Santificar, responder com mansidão e sofrer o bem formam o padrão.",
       "feedbackWrong": {
-        "b": "O texto rejeita o medo e pede resposta.",
-        "c": "É melhor sofrer fazendo o bem.",
-        "d": "Mansidão e respeito excluem arrogância."
+        "b": "Mansidão e respeito excluem arrogância.",
+        "c": "O texto rejeita o medo e pede resposta.",
+        "d": "É melhor sofrer fazendo o bem."
       },
       "hint": "Una o v.15 ao melhor do v.17.",
       "learningObjective": "Escolher a leitura sustentável do trecho.",
@@ -836,23 +836,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santificai"
+          "text": "amedronteis"
         },
         {
           "id": "b",
-          "text": "amedronteis"
+          "text": "santificai"
         },
         {
           "id": "c",
           "text": "alarme"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Antes, santificai a Cristo, como Senhor",
       "feedbackCorrect": "O verbo teológico é santificar a Cristo como Senhor.",
       "feedbackWrong": {
-        "b": "Amedronteis é o que não devem fazer no v.14.",
+        "a": "Amedronteis é o que não devem fazer no v.14.",
         "c": "Alarme também é rejeitado no v.14."
       },
       "hint": "É o verbo depois de Antes.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Resposta com graça"
-        },
-        {
-          "id": "b",
           "text": "Temor das ameaças"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sofrer fazendo o mal"
+        },
+        {
+          "id": "c",
+          "text": "Resposta com graça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "responder com mansidão e respeito",
       "feedbackCorrect": "Nos dois textos, a fala aos outros deve ter graça/mansidão.",
       "feedbackWrong": {
-        "b": "Temor das ameaças é rejeitado.",
-        "c": "Sofrer o mal não é a ponte."
+        "a": "Temor das ameaças é rejeitado.",
+        "b": "Sofrer o mal não é a ponte."
       },
       "hint": "Compare o tom da resposta.",
       "learningObjective": "Ligar o tom da resposta em Pedro e Paulo.",

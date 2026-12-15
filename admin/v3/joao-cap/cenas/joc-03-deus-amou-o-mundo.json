@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Filho do Homem"
+          "text": "Moisés"
         },
         {
           "id": "b",
-          "text": "Moisés"
+          "text": "Filho do Homem"
         },
         {
           "id": "c",
           "text": "no deserto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Moisés levantou a serpente",
       "feedbackCorrect": "Quem levanta a serpente nesse versículo é Moisés.",
       "feedbackWrong": {
-        "a": "O Filho do Homem é quem deve ser levantado, não quem levantou a serpente.",
+        "b": "O Filho do Homem é quem deve ser levantado, não quem levantou a serpente.",
         "c": "O deserto é o lugar da cena, não quem fez a ação."
       },
       "hint": "Procure o nome de quem ergue a serpente.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que o mundo fosse salvo por meio dele"
-        },
-        {
-          "id": "b",
-          "text": "Para limitar a salvação a quem já era bom"
-        },
-        {
-          "id": "c",
           "text": "Para que o mundo fosse condenado por ele"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Para anular a necessidade de crer nele"
+        },
+        {
+          "id": "c",
+          "text": "Para limitar a salvação a quem já era bom"
+        },
+        {
+          "id": "d",
+          "text": "Para que o mundo fosse salvo por meio dele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que o mundo fosse salvo por intermédio dele",
       "feedbackCorrect": "O propósito declarado é salvar o mundo por meio do Filho.",
       "feedbackWrong": {
-        "b": "O texto fala do mundo, sem limitar o envio a quem já era bom.",
-        "c": "O texto nega a condenação: o Filho não veio para condenar.",
-        "d": "O envio não cancela a fé; o trecho fala em salvar o mundo."
+        "a": "O texto nega a condenação: o Filho não veio para condenar.",
+        "b": "O envio não cancela a fé; o trecho fala em salvar o mundo.",
+        "c": "O texto fala do mundo, sem limitar o envio a quem já era bom."
       },
       "hint": "Leia o fim do versículo, depois da negativa.",
       "learningObjective": "Identificar o propósito declarado do envio do Filho.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "breve"
-        },
-        {
-          "id": "b",
           "text": "eterna"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "plena"
+        },
+        {
+          "id": "c",
+          "text": "breve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tenha a vida eterna",
       "feedbackCorrect": "Quem crê recebe vida eterna, não uma vida breve nem só plena.",
       "feedbackWrong": {
-        "a": "O versículo não fala de vida breve; a vida prometida é eterna.",
-        "c": "Plena não é a palavra do texto; a vida nomeada é eterna."
+        "b": "Plena não é a palavra do texto; a vida nomeada é eterna.",
+        "c": "O versículo não fala de vida breve; a vida prometida é eterna."
       },
       "hint": "Olhe o adjetivo junto de vida, no fim do versículo.",
       "learningObjective": "Lembrar como o texto nomeia a vida de quem crê.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "Serpente levantada no deserto"
+          "text": "Condenação do mundo"
         },
         {
           "id": "c",
-          "text": "Condenação do mundo"
+          "text": "Serpente levantada no deserto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Moisés levantou a serpente no deserto",
       "feedbackCorrect": "Jesus retoma a serpente que Moisés levantou no deserto.",
       "feedbackWrong": {
         "a": "Obras em Deus fecham o trecho; o versículo fala da serpente.",
-        "c": "A condenação do mundo entra depois; aqui o elo é a serpente."
+        "b": "A condenação do mundo entra depois; aqui o elo é a serpente."
       },
       "hint": "Lembre o episódio do deserto citado no contexto.",
       "learningObjective": "Ligar João 3:14 ao episódio da serpente no deserto.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "para que"
         },
         {
           "id": "c",
           "text": "de tal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que todo aquele que nele crê",
       "feedbackCorrect": "Para que abre o propósito do dom: crer e ter a vida eterna.",
       "feedbackWrong": {
-        "b": "Mas introduz um contraste no fim, não o propósito do dom.",
+        "a": "Mas introduz um contraste no fim, não o propósito do dom.",
         "c": "De tal maneira marca a força do amor, não o propósito do dom."
       },
       "hint": "Olhe a expressão de finalidade logo depois do Filho.",
@@ -494,28 +494,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque as obras deles eram más"
-        },
-        {
-          "id": "b",
           "text": "Porque a luz ainda não tinha vindo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porque crer no Filho já não importava"
+        },
+        {
+          "id": "c",
+          "text": "Porque as obras deles eram más"
         },
         {
           "id": "d",
           "text": "Porque Deus deixou de amar o mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque as suas obras eram más",
       "feedbackCorrect": "A causa está no fim: amaram as trevas porque as obras eram más.",
       "feedbackWrong": {
-        "b": "O versículo diz que a luz veio; ela não estava ausente.",
-        "c": "O trecho não anula o crer; explica a preferência pelas trevas.",
+        "a": "O versículo diz que a luz veio; ela não estava ausente.",
+        "b": "O trecho não anula o crer; explica a preferência pelas trevas.",
         "d": "A causa no versículo são as obras, não um Deus sem amor."
       },
       "hint": "Leia a explicação no fim do versículo.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "salvo"
+          "text": "julgado"
         },
         {
           "id": "b",
-          "text": "esquecido"
+          "text": "salvo"
         },
         {
           "id": "c",
-          "text": "julgado"
+          "text": "esquecido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o mundo fosse salvo",
       "feedbackCorrect": "O contraste fecha na salvação: o mundo seria salvo por meio dele.",
       "feedbackWrong": {
-        "b": "Esquecido não cabe na frase; o mundo é alvo de salvação.",
-        "c": "Julgar é o que o texto exclui; o fim anunciado é a salvação."
+        "a": "Julgar é o que o texto exclui; o fim anunciado é a salvação.",
+        "c": "Esquecido não cabe na frase; o mundo é alvo de salvação."
       },
       "hint": "Veja o verbo no fim, depois da virada da frase.",
       "learningObjective": "Lembrar o resultado que o texto anuncia para o mundo.",
@@ -638,11 +638,11 @@
         },
         {
           "id": "b",
-          "text": "Obras ocultas nas trevas"
+          "text": "Condenação sem escape"
         },
         {
           "id": "c",
-          "text": "Condenação sem escape"
+          "text": "Obras ocultas nas trevas"
         }
       ],
       "correctOptionId": "a",
@@ -650,8 +650,8 @@
       "evidenceSpan": "levantou a serpente no deserto",
       "feedbackCorrect": "Números mostra vida para quem olha; Jesus parte dessa cena.",
       "feedbackWrong": {
-        "b": "Obras ocultas são o fim de João 3, não o elo com Números.",
-        "c": "A condenação não é o elo; quem olhava a serpente vivia."
+        "b": "A condenação não é o elo; quem olhava a serpente vivia.",
+        "c": "Obras ocultas são o fim de João 3, não o elo com Números."
       },
       "hint": "Veja o desfecho de quem se voltava à serpente.",
       "learningObjective": "Relacionar a serpente de João 3:14 à cena de Números.",
@@ -714,20 +714,20 @@
         },
         {
           "id": "b",
-          "text": "detesta a luz"
+          "text": "pratica o mal"
         },
         {
           "id": "c",
-          "text": "pratica o mal"
+          "text": "detesta a luz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "detesta a luz e não se aproxima dela",
       "feedbackCorrect": "Quem pratica o mal detesta a luz e não se aproxima dela.",
       "feedbackWrong": {
         "a": "As obras são o que ele esconde; a reação à luz é outra.",
-        "c": "Praticar o mal descreve a pessoa; a reação à luz é detestar."
+        "b": "Praticar o mal descreve a pessoa; a reação à luz é detestar."
       },
       "hint": "Procure o verbo da recusa, antes de não se aproximar.",
       "learningObjective": "Localizar no texto a recusa da luz por quem pratica o mal.",
@@ -750,11 +750,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A vida chega sem o Filho que Deus deu"
+          "text": "Amar o mundo torna crer desnecessário"
         },
         {
           "id": "b",
-          "text": "Amar o mundo torna crer desnecessário"
+          "text": "A vida chega sem o Filho que Deus deu"
         },
         {
           "id": "c",
@@ -770,8 +770,8 @@
       "evidenceSpan": "deu o seu Filho unigênito",
       "feedbackCorrect": "Amor, dom do Filho e salvação do mundo andam juntos no trecho.",
       "feedbackWrong": {
-        "a": "A vida está ligada ao Filho dado, não a um mundo sem esse dom.",
-        "b": "O amor tem alvo claro: todo aquele que crê no Filho.",
+        "a": "O amor tem alvo claro: todo aquele que crê no Filho.",
+        "b": "A vida está ligada ao Filho dado, não a um mundo sem esse dom.",
         "d": "João 3:17 nega a condenação como finalidade do envio."
       },
       "hint": "Junte o gesto do amor com o fim declarado do envio.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Siga a frase: primeiro a serpente, depois o Filho, então a vida."
       },
-      "hint": "A comparação abre o trecho; a vida eterna o fecha.",
+      "hint": "Uma imagem antiga torna o gesto necessário, e o gesto existe para quem crê.",
       "learningObjective": "Acompanhar a lógica que vai da serpente à vida de quem crê.",
       "evidence": [
         "João 3:14–15"
@@ -844,20 +844,20 @@
         },
         {
           "id": "b",
-          "text": "unigênito"
+          "text": "amado"
         },
         {
           "id": "c",
-          "text": "amado"
+          "text": "unigênito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seu Filho unigênito",
       "feedbackCorrect": "Unigênito nomeia o Filho único que Deus entrega por amor.",
       "feedbackWrong": {
         "a": "Enviado aparece no versículo seguinte; aqui o termo é unigênito.",
-        "c": "Amado não é o termo do versículo; o texto diz unigênito."
+        "b": "Amado não é o termo do versículo; o texto diz unigênito."
       },
       "hint": "Leia o adjetivo colado a Filho nessa frase.",
       "learningObjective": "Lembrar o termo que nomeia o Filho entregue por Deus.",

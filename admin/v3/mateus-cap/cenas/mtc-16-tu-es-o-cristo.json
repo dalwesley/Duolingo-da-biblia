@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia a resposta de Pedro: ele diz que Jesus é o Cristo, o Filho do Deus vivo."
       },
-      "hint": "Leia a frase que Simão Pedro responde.",
+      "hint": "A fala começa por tu és e empilha dois títulos.",
       "learningObjective": "Observar a confissão de Pedro sobre quem é Jesus.",
       "evidence": [
         "Mateus 16:16"
@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "o Cristo"
+          "text": "Simão Pedro"
         },
         {
           "id": "c",
-          "text": "Simão Pedro"
+          "text": "o Cristo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Simão Pedro respondeu",
       "feedbackCorrect": "Quem responde é Simão Pedro; o Cristo é o título que ele confessa.",
       "feedbackWrong": {
         "a": "A expressão completa o título, mas não diz quem respondeu.",
-        "b": "Esse é o título confessado, não quem fala na frase."
+        "c": "Esse é o título confessado, não quem fala na frase."
       },
       "hint": "Procure o sujeito do verbo respondeu.",
       "learningObjective": "Identificar quem faz a confissão em Mateus 16:16.",
@@ -249,24 +249,24 @@
         },
         {
           "id": "b",
-          "text": "João Batista, Elias, Jeremias ou um profeta"
+          "text": "Um dos doze discípulos"
         },
         {
           "id": "c",
-          "text": "Um dos doze discípulos"
+          "text": "João, Elias, Jeremias ou um profeta"
         },
         {
           "id": "d",
           "text": "O próprio Simão Pedro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "João Batista; outros dizem que é Elias, e ainda outros que é Jeremias ou algum dos profetas.",
       "feedbackCorrect": "O povo é citado como João Batista, Elias, Jeremias ou algum profeta.",
       "feedbackWrong": {
         "a": "Esse título é a resposta de Pedro, no versículo 16, não a fala do povo.",
-        "c": "O texto cita profetas conhecidos, não um dos doze.",
+        "b": "O texto cita profetas conhecidos, não um dos doze.",
         "d": "Pedro responde depois; o povo não o aponta como o Filho do Homem."
       },
       "hint": "Leia os nomes que os discípulos relatam.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo"
+          "text": "Elias"
         },
         {
           "id": "b",
-          "text": "profeta"
+          "text": "Cristo"
         },
         {
           "id": "c",
-          "text": "Elias"
+          "text": "Profeta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tu és o Cristo",
       "feedbackCorrect": "Pedro confessa esse título: tu és o Cristo, o Filho do Deus vivo.",
       "feedbackWrong": {
-        "b": "Algum dos profetas é o que o povo diz, não a fala de Pedro.",
-        "c": "Elias é hipótese de alguns do povo, não a palavra de Pedro."
+        "a": "Elias é hipótese de alguns do povo, não a palavra de Pedro.",
+        "c": "Algum dos profetas é o que o povo diz, não a fala de Pedro."
       },
       "hint": "Olhe o título no centro da resposta de Pedro.",
       "learningObjective": "Lembrar o título concreto que Pedro dá a Jesus.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Revelação vinda do Pai"
+          "text": "Opinião repetida do povo"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Opinião repetida do povo"
+          "text": "Revelação vinda do Pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas pelo meu Pai que está nos céus",
       "feedbackCorrect": "Jesus atribui a confissão ao Pai, não à opinião do povo.",
       "feedbackWrong": {
-        "b": "O silêncio vem no fim do relato; aqui a ponte é o Pai.",
-        "c": "O povo deu outros nomes; aqui a origem apontada é o Pai."
+        "a": "O povo deu outros nomes; aqui a origem apontada é o Pai.",
+        "b": "O silêncio vem no fim do relato; aqui a ponte é o Pai."
       },
       "hint": "Veja quem Jesus aponta como origem da confissão.",
       "learningObjective": "Ligar a palavra de Jesus à origem da confissão no Pai.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vocês"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "Mas"
+          "text": "vocês"
         },
         {
           "id": "c",
           "text": "quem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas, vocês, quem dizem que eu sou?",
       "feedbackCorrect": "Mas marca a virada: Jesus deixa o povo e pergunta aos discípulos.",
       "feedbackWrong": {
-        "a": "Vocês indica a quem ele pergunta, não o contraste com o povo.",
+        "b": "Vocês indica a quem ele pergunta, não o contraste com o povo.",
         "c": "Quem abre a pergunta; o contraste está na palavra anterior."
       },
       "hint": "Procure a palavra curta logo depois dos dois-pontos.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pede aos discípulos uma resposta própria"
-        },
-        {
-          "id": "b",
           "text": "Confirma o acerto da opinião popular"
         },
         {
+          "id": "b",
+          "text": "Encerra o assunto sem outra pergunta"
+        },
+        {
           "id": "c",
-          "text": "Substitui Jesus por um profeta antigo"
+          "text": "Pede aos discípulos uma resposta própria"
         },
         {
           "id": "d",
-          "text": "Encerra o assunto sem outra pergunta"
+          "text": "Substitui Jesus por um profeta antigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas, vocês, quem dizem que eu sou?",
       "feedbackCorrect": "Com essa pergunta, Jesus deixa o povo e pede a fala dos discípulos.",
       "feedbackWrong": {
-        "b": "O povo citou profetas; Jesus não trata isso como acerto.",
-        "c": "Ele não muda de pessoa; pergunta quem ele mesmo é.",
-        "d": "A frase é uma pergunta nova, dirigida aos discípulos."
+        "a": "O povo citou profetas; Jesus não trata isso como acerto.",
+        "b": "A frase é uma pergunta nova, dirigida aos discípulos.",
+        "d": "Ele não muda de pessoa; pergunta quem ele mesmo é."
       },
       "hint": "Observe para quem a nova pergunta se volta.",
       "learningObjective": "Relacionar a opinião do povo com a pergunta aos discípulos.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inventado"
+          "text": "ocultado"
         },
         {
           "id": "b",
-          "text": "revelado"
+          "text": "inventado"
         },
         {
           "id": "c",
-          "text": "ocultado"
+          "text": "revelado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não foi revelado por carne e sangue",
       "feedbackCorrect": "Jesus diz que a confissão não foi revelada por carne e sangue.",
       "feedbackWrong": {
-        "a": "Não há invenção na frase; o que se nega é outra ação.",
-        "c": "O texto não fala em ocultar; o verbo é outro nessa frase."
+        "a": "O texto não fala em ocultar; o verbo é outro nessa frase.",
+        "b": "Não há invenção na frase; o que se nega é outra ação."
       },
       "hint": "Observe o verbo que vem depois de não foi.",
       "learningObjective": "Reconhecer o verbo que carrega a origem da confissão.",
@@ -846,11 +846,11 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "cidade"
         },
         {
           "id": "b",
-          "text": "cidade"
+          "text": "casa"
         },
         {
           "id": "c",
@@ -862,8 +862,8 @@
       "evidenceSpan": "edificarei a minha igreja",
       "feedbackCorrect": "Jesus declara que edificará a sua igreja, e as portas não prevalecem.",
       "feedbackWrong": {
-        "a": "O texto não fala em casa; o que ele edificará tem outro nome.",
-        "b": "Não é uma cidade; Jesus nomeia outra obra."
+        "a": "Não é uma cidade; Jesus nomeia outra obra.",
+        "b": "O texto não fala em casa; o que ele edificará tem outro nome."
       },
       "hint": "Veja o substantivo depois de a minha.",
       "learningObjective": "Lembrar o termo com que Jesus nomeia o que vai edificar.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "A carne revela o Filho"
+          "text": "O povo conhece o Filho"
         },
         {
           "id": "c",
-          "text": "O povo conhece o Filho"
+          "text": "A carne revela o Filho"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "mas pelo meu Pai que está nos céus",
       "feedbackCorrect": "Nos dois textos, conhecer o Filho está com o Pai.",
       "feedbackWrong": {
-        "b": "A carne não revela; Jesus diz que foi o Pai.",
-        "c": "O povo não conhece o Filho; em Mateus 11 isso cabe ao Pai."
+        "b": "O povo não conhece o Filho; em Mateus 11 isso cabe ao Pai.",
+        "c": "A carne não revela; Jesus diz que foi o Pai."
       },
       "hint": "Compare quem conhece o Filho nos dois trechos.",
       "learningObjective": "Ligar a revelação a Pedro ao conhecimento do Filho que está com o Pai.",

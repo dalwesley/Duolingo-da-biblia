@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "seu coração"
+          "text": "os mortos"
         },
         {
           "id": "b",
-          "text": "os mortos"
+          "text": "seu coração"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "confessar com a sua boca que Jesus é Senhor",
       "feedbackCorrect": "A confissão nomeia Jesus como Senhor.",
       "feedbackWrong": {
-        "a": "O coração é onde se crê; a confissão é com a boca.",
-        "b": "A ressurreição é o objeto da fé, não da confissão nomeada."
+        "a": "A ressurreição é o objeto da fé, não da confissão nomeada.",
+        "b": "O coração é onde se crê; a confissão é com a boca."
       },
       "hint": "Leia o conteúdo da confissão.",
       "learningObjective": "Identificar o conteúdo da confissão.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Longe, no céu inacessível"
+          "text": "Escondida só com os anjos"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Escondida só com os anjos"
+          "text": "Longe, no céu inacessível"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "A palavra está perto de ti, na tua boca e no teu coração",
       "feedbackCorrect": "A palavra da fé não está distante: está perto.",
       "feedbackWrong": {
-        "b": "O texto diz perto, não longe.",
+        "b": "Não está escondida com anjos.",
         "c": "Está perto de ti, não reservada a sábios.",
-        "d": "Não está escondida com anjos."
+        "d": "O texto diz perto, não longe."
       },
       "hint": "Leia onde a palavra está.",
       "learningObjective": "Observar a proximidade da palavra da fé.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela fé; a palavra de Cristo fecha."
       },
-      "hint": "O versículo começa com \"Então\".",
+      "hint": "Note como a fé depende do ouvir e o ouvir da palavra de Cristo.",
       "learningObjective": "Reconhecer a sequência de Romanos 10:17.",
       "evidence": [
         "Romanos 10:17"
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Romanos 10:17, a fé vem pelo ___.",
-      "prompt": "Em Romanos 10:17, a fé vem pelo ___.",
-      "cue": "Em Romanos 10:17, a fé vem pelo ___.",
+      "question": "Em Romanos 10:17, o que vem pelo ouvir?",
+      "prompt": "Em Romanos 10:17, o que vem pelo ouvir?",
+      "cue": "Em Romanos 10:17, o que vem pelo ouvir?",
       "verseRef": "Romanos 10:17",
       "passageText": "Então, a fé vem pelo ouvir, e o ouvir pela palavra de Cristo.",
-      "template": "Então, a fé vem pelo ___, e o ouvir pela palavra de Cristo.",
+      "template": "Então, a ___ vem pelo ouvir, e o ouvir pela palavra de Cristo.",
       "options": [
         {
           "id": "a",
-          "text": "silêncio"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "mérito"
+          "text": "lei"
         },
         {
           "id": "c",
-          "text": "ouvir"
+          "text": "fé"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "a fé vem pelo ouvir",
-      "feedbackCorrect": "A fé chega pelo ouvir a palavra.",
+      "feedbackCorrect": "O que vem pelo ouvir é a fé.",
       "feedbackWrong": {
-        "a": "Não é silêncio; é pelo ouvir.",
-        "b": "Não é mérito; é pelo ouvir."
+        "a": "Paz não é o que o verso diz que vem.",
+        "b": "Lei não é o que o verso diz que vem."
       },
-      "hint": "Veja o meio pelo qual a fé vem.",
+      "hint": "Note o que nasce quando se ouve a palavra de Cristo.",
       "learningObjective": "Lembrar de onde vem a fé.",
       "evidence": [
         "Romanos 10:17"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Invocar não muda nada"
+          "text": "Salvação por invocar o Senhor"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Salvação por invocar o Senhor"
+          "text": "Invocar não muda nada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo aquele que invocar o nome do Senhor será salvo",
       "feedbackCorrect": "A promessa é clara: invocar o Senhor e ser salvo.",
       "feedbackWrong": {
-        "a": "O texto liga invocar e ser salvo.",
-        "b": "Todo aquele, sem distinção de linhagem."
+        "b": "Todo aquele, sem distinção de linhagem.",
+        "c": "O texto liga invocar e ser salvo."
       },
       "hint": "Veja o resultado de invocar.",
       "learningObjective": "Ligar a invocação à salvação.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Cristo"
         },
         {
           "id": "b",
-          "text": "Cristo"
+          "text": "Então"
         },
         {
           "id": "c",
           "text": "fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, a fé vem pelo ouvir",
       "feedbackCorrect": "\"Então\" resume a cadeia das perguntas anteriores.",
       "feedbackWrong": {
-        "b": "\"Cristo\" fecha a fonte; o marcador de conclusão abre o verso.",
+        "a": "\"Cristo\" fecha a fonte; o marcador de conclusão abre o verso.",
         "c": "\"Fé\" é o resultado; o marcador é \"Então\"."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note a palavra que introduz a conclusão sobre a fé.",
       "learningObjective": "Reconhecer o marcador de conclusão em 10:17.",
       "evidence": [
         "Romanos 10:17"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a boca importa; o coração é irrelevante"
-        },
-        {
-          "id": "b",
           "text": "Só o coração importa; a boca fica em silêncio"
         },
         {
+          "id": "b",
+          "text": "Só a boca importa; o coração é irrelevante"
+        },
+        {
           "id": "c",
-          "text": "Coração e boca se contradizem na salvação"
+          "text": "Coração crê para justiça; boca confessa para salvação"
         },
         {
           "id": "d",
-          "text": "Coração crê para justiça; boca confessa para salvação"
+          "text": "Coração e boca se contradizem na salvação"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com o coração que se crê para a justiça e com a boca que se faz confissão para a salvação",
       "feedbackCorrect": "Fé e confissão caminham juntas, cada uma com seu papel.",
       "feedbackWrong": {
-        "a": "O coração também crê para a justiça.",
-        "b": "A boca confessa para a salvação.",
-        "c": "O texto une os dois, não os opõe."
+        "a": "A boca confessa para a salvação.",
+        "b": "O coração também crê para a justiça.",
+        "d": "O texto une os dois, não os opõe."
       },
       "hint": "Veja o papel de cada um.",
       "learningObjective": "Relacionar fé do coração e confissão da boca.",
@@ -592,20 +592,20 @@
         },
         {
           "id": "b",
-          "text": "rico"
+          "text": "pobre"
         },
         {
           "id": "c",
-          "text": "pobre"
+          "text": "rico"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um único Senhor é rico para com todos os que o invocam",
       "feedbackCorrect": "A generosidade do Senhor alcança todos que o invocam.",
       "feedbackWrong": {
         "a": "Ele é rico para com todos, não distante.",
-        "c": "O texto diz rico, não pobre."
+        "b": "O texto diz rico, não pobre."
       },
       "hint": "Veja o adjetivo ligado ao Senhor.",
       "learningObjective": "Lembrar a generosidade do Senhor.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Salvação só de Israel"
+          "text": "Invocar o nome do Senhor"
         },
         {
           "id": "b",
-          "text": "Proibição de invocar"
+          "text": "Salvação só de Israel"
         },
         {
           "id": "c",
-          "text": "Invocar o nome do Senhor"
+          "text": "Proibição de invocar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo aquele que invocar o nome do Senhor será salvo",
       "feedbackCorrect": "Paulo cita a mesma promessa: invocar e ser salvo.",
       "feedbackWrong": {
-        "a": "Todo aquele amplia o alcance.",
-        "b": "Os dois textos convidam a invocar."
+        "b": "Todo aquele amplia o alcance.",
+        "c": "Os dois textos convidam a invocar."
       },
       "hint": "Compare a frase sobre invocar.",
       "learningObjective": "Relacionar Romanos 10 com a promessa de Joel.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pés"
+          "text": "enviados"
         },
         {
           "id": "b",
@@ -720,7 +720,7 @@
         },
         {
           "id": "c",
-          "text": "enviados"
+          "text": "pés"
         }
       ],
       "correctOptionId": "b",
@@ -728,8 +728,8 @@
       "evidenceSpan": "Quão formosos são os pés dos que anunciam coisas boas!",
       "feedbackCorrect": "A Escritura chama de formosos os pés dos anunciadores.",
       "feedbackWrong": {
-        "a": "\"Pés\" são o objeto; o adjetivo de beleza é outro.",
-        "c": "\"Enviados\" responde à pergunta anterior; a beleza está na citação."
+        "a": "\"Enviados\" responde à pergunta anterior; a beleza está na citação.",
+        "c": "\"Pés\" são o objeto; o adjetivo de beleza é outro."
       },
       "hint": "Procure o adjetivo na citação.",
       "learningObjective": "Sustentar com o texto a beleza do anúncio.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só quem já crê precisa ouvir"
+          "text": "Fé nasce ao ouvir a Cristo"
         },
         {
           "id": "b",
-          "text": "A fé chega pelo ouvir a palavra de Cristo anunciada"
+          "text": "A pregação é opcional para a fé"
         },
         {
           "id": "c",
-          "text": "A fé nasce sem qualquer anúncio"
+          "text": "Só quem já crê precisa ouvir"
         },
         {
           "id": "d",
-          "text": "A pregação é opcional para a fé"
+          "text": "A fé nasce sem qualquer anúncio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a fé vem pelo ouvir, e o ouvir pela palavra de Cristo",
       "feedbackCorrect": "A cadeia termina na palavra de Cristo ouvida.",
       "feedbackWrong": {
-        "a": "O ouvir vem antes do crer na cadeia.",
-        "c": "10:14–17 exige ouvir e pregação.",
-        "d": "Sem quem pregue, não há como ouvir."
+        "b": "Sem quem pregue, não há como ouvir.",
+        "c": "O ouvir vem antes do crer na cadeia.",
+        "d": "10:14–17 exige ouvir e pregação."
       },
       "hint": "Veja a conclusão em 10:17.",
       "learningObjective": "Escolher a leitura sobre a origem da fé.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pés que fogem da missão"
+          "text": "Pés que anunciam o bem"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Pés que anunciam o bem"
+          "text": "Pés que fogem da missão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Quão formosos são os pés dos que anunciam coisas boas!",
       "feedbackCorrect": "Paulo ecoa Isaías: belos são os pés do anunciador.",
       "feedbackWrong": {
-        "a": "Os dois textos celebram quem anuncia.",
-        "b": "Há mensageiro: quem é enviado a pregar."
+        "b": "Há mensageiro: quem é enviado a pregar.",
+        "c": "Os dois textos celebram quem anuncia."
       },
       "hint": "Compare a imagem dos pés.",
       "learningObjective": "Ligar o anúncio em Romanos e Isaías.",

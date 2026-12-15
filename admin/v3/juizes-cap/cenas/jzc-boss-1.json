@@ -217,26 +217,26 @@
       "options": [
         {
           "id": "a",
-          "text": "baalins"
-        },
-        {
-          "id": "b",
           "text": "Israel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "SENHOR"
+        },
+        {
+          "id": "c",
+          "text": "baalins"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serviram aos baalins",
       "feedbackCorrect": "Baalins.",
       "feedbackWrong": {
-        "b": "Israel é quem serve.",
-        "c": "SENHOR é a quem ofendem."
+        "a": "Israel é quem serve.",
+        "b": "SENHOR é a quem ofendem."
       },
-      "hint": "Veja o fim.",
+      "hint": "Note a quem Israel prestou culto.",
       "learningObjective": "Identificar baalins.",
       "evidence": [
         "Juízes 2:11"
@@ -261,15 +261,15 @@
         },
         {
           "id": "b",
-          "text": "Rei de Moabe"
+          "text": "Profeta de Baal"
         },
         {
           "id": "c",
-          "text": "Filho de Eglom"
+          "text": "Rei de Moabe"
         },
         {
           "id": "d",
-          "text": "Profeta de Baal"
+          "text": "Filho de Eglom"
         }
       ],
       "correctOptionId": "a",
@@ -277,9 +277,9 @@
       "evidenceSpan": "um homem canhoto",
       "feedbackCorrect": "Canhoto.",
       "feedbackWrong": {
-        "b": "Não é rei.",
-        "c": "Não é filho de Eglom.",
-        "d": "Não é de Baal."
+        "b": "Não é de Baal.",
+        "c": "Não é rei.",
+        "d": "Não é filho de Eglom."
       },
       "hint": "Leia a descrição.",
       "learningObjective": "Reconhecer Eúde.",
@@ -325,7 +325,7 @@
       "feedbackWrong": {
         "default": "Comece pelo povo."
       },
-      "hint": "A quem serviram?",
+      "hint": "Juízes repete esta frase a cada novo ciclo.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 2:11"
@@ -347,24 +347,24 @@
       "options": [
         {
           "id": "a",
-          "text": "todo"
-        },
-        {
-          "id": "b",
           "text": "vez"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "longe"
+        },
+        {
+          "id": "c",
+          "text": "todo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas não os expulsou de todo",
       "feedbackCorrect": "Todo.",
       "feedbackWrong": {
-        "b": "Não é vez.",
-        "c": "Não é longe."
+        "a": "Não é vez.",
+        "b": "Não é longe."
       },
       "hint": "Veja o alcance.",
       "learningObjective": "Lembrar de todo.",
@@ -395,26 +395,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo se oferece"
+          "text": "Sem louvor"
         },
         {
           "id": "b",
-          "text": "Povo se esconde"
+          "text": "Povo se oferece"
         },
         {
           "id": "c",
-          "text": "Sem louvor"
+          "text": "Povo se esconde"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o povo se ofereceu de bom grado",
       "feedbackCorrect": "Oferta do povo.",
       "feedbackWrong": {
-        "b": "Há oferta.",
-        "c": "Há louvor."
+        "a": "Há louvor.",
+        "c": "Há oferta."
       },
-      "hint": "O que o povo fez?",
+      "hint": "Note o bom grado depois dos líderes.",
       "learningObjective": "Ligar oferta e cântico.",
       "evidence": [
         "Juízes 5:2"
@@ -435,24 +435,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
           "text": "Sísera"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Baraque"
+        },
+        {
+          "id": "c",
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "acaso não saiu o Senhor à sua frente",
       "feedbackCorrect": "O Senhor sai à frente de Baraque.",
       "feedbackWrong": {
-        "b": "Sísera é o inimigo.",
-        "c": "Baraque ouve Débora."
+        "a": "Sísera é o inimigo.",
+        "b": "Baraque ouve Débora."
       },
       "hint": "Veja a pergunta.",
       "learningObjective": "Tocar o Senhor.",
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece pelo clamor."
       },
-      "hint": "Quem é suscitado?",
+      "hint": "Siga o clamor; o SENHOR suscita o libertador.",
       "learningObjective": "Seguir 3:15.",
       "evidence": [
         "Juízes 3:15"
@@ -594,29 +594,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonaram; por isso a ira os entregou"
-        },
-        {
-          "id": "b",
-          "text": "Serviram e foram abençoados"
-        },
-        {
-          "id": "c",
           "text": "Sem causa sofreram"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Josué os entregou"
+        },
+        {
+          "id": "c",
+          "text": "Serviram e foram abençoados"
+        },
+        {
+          "id": "d",
+          "text": "Por isso a ira entrega"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Por isso, a ira do Senhor se acendeu",
       "feedbackCorrect": "Causa e ira.",
       "feedbackWrong": {
-        "b": "Há causa.",
-        "c": "Não é bênção.",
-        "d": "Não é Josué."
+        "a": "Não é bênção.",
+        "b": "Não é Josué.",
+        "c": "Há causa."
       },
       "hint": "Leia o Por isso.",
       "learningObjective": "Compreender a causa.",
@@ -685,24 +685,24 @@
       "options": [
         {
           "id": "a",
-          "text": "isso"
+          "text": "fim"
         },
         {
           "id": "b",
-          "text": "acaso"
+          "text": "isso"
         },
         {
           "id": "c",
-          "text": "fim"
+          "text": "acaso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por isso, a ira do Senhor se acendeu",
       "feedbackCorrect": "Isso.",
       "feedbackWrong": {
-        "b": "Não é acaso.",
-        "c": "Não é fim."
+        "a": "Não é fim.",
+        "c": "Não é acaso."
       },
       "hint": "Veja o marcador.",
       "learningObjective": "Lembrar isso.",
@@ -733,23 +733,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamar no dia da angústia"
+          "text": "Calar perante Eglom"
         },
         {
           "id": "b",
-          "text": "Calar perante Eglom"
+          "text": "Clamar no dia da angústia"
         },
         {
           "id": "c",
           "text": "Servir a Baal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os filhos de Israel clamaram ao SENHOR",
       "feedbackCorrect": "Clamor.",
       "feedbackWrong": {
-        "b": "Não é calar.",
+        "a": "Não é calar.",
         "c": "Não é Baal."
       },
       "hint": "Compare o clamor.",
@@ -774,7 +774,7 @@
       "options": [
         {
           "id": "a",
-          "text": "clamaram"
+          "text": "canhoto"
         },
         {
           "id": "b",
@@ -782,16 +782,16 @@
         },
         {
           "id": "c",
-          "text": "canhoto"
+          "text": "clamaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os filhos de Israel clamaram ao SENHOR",
       "feedbackCorrect": "Clamaram.",
       "feedbackWrong": {
-        "b": "Libertador é a resposta.",
-        "c": "Canhoto descreve Eúde."
+        "a": "Canhoto descreve Eúde.",
+        "b": "Libertador é a resposta."
       },
       "hint": "Veja o verbo do povo.",
       "learningObjective": "Tocar clamaram.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "baalins"
+          "text": "olhos"
         },
         {
           "id": "c",
-          "text": "olhos"
+          "text": "baalins"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "fizeram o que era mau",
       "feedbackCorrect": "Mau.",
       "feedbackWrong": {
-        "b": "Baalins são o serviço.",
-        "c": "Olhos são do SENHOR."
+        "b": "Olhos são do SENHOR.",
+        "c": "Baalins são o serviço."
       },
       "hint": "Veja o que fizeram.",
       "learningObjective": "Tocar mau.",
@@ -934,7 +934,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor responde ao clamor com um libertador"
+          "text": "A falha cancela o cântico"
         },
         {
           "id": "b",
@@ -942,21 +942,21 @@
         },
         {
           "id": "c",
-          "text": "Eúde age sem Deus"
+          "text": "Clamor ganha libertador"
         },
         {
           "id": "d",
-          "text": "A falha cancela o cântico"
+          "text": "Eúde age sem Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o SENHOR lhes suscitou um libertador",
       "feedbackCorrect": "Clamor e resposta.",
       "feedbackWrong": {
+        "a": "Há cântico.",
         "b": "Há pecado.",
-        "c": "Há Senhor.",
-        "d": "Há cântico."
+        "d": "Há Senhor."
       },
       "hint": "Una clamor e Eúde.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1025,24 +1025,24 @@
       "options": [
         {
           "id": "a",
-          "text": "canhoto"
-        },
-        {
-          "id": "b",
           "text": "cego"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mudo"
+        },
+        {
+          "id": "c",
+          "text": "canhoto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um homem canhoto",
       "feedbackCorrect": "Canhoto.",
       "feedbackWrong": {
-        "b": "Não é cego.",
-        "c": "Não é mudo."
+        "a": "Não é cego.",
+        "b": "Não é mudo."
       },
       "hint": "Veja a descrição.",
       "learningObjective": "Lembrar canhoto.",
@@ -1077,11 +1077,11 @@
         },
         {
           "id": "b",
-          "text": "Silêncio após a guerra"
+          "text": "Lamento sem causa"
         },
         {
           "id": "c",
-          "text": "Lamento sem causa"
+          "text": "Silêncio após a guerra"
         }
       ],
       "correctOptionId": "a",
@@ -1089,8 +1089,8 @@
       "evidenceSpan": "Bendizei ao Senhor",
       "feedbackCorrect": "Cântico.",
       "feedbackWrong": {
-        "b": "Há canto.",
-        "c": "Há causa."
+        "b": "Há causa.",
+        "c": "Há canto."
       },
       "hint": "Compare o louvor.",
       "learningObjective": "Ligar ao Êxodo.",
@@ -1133,7 +1133,7 @@
         "b": "Baraque persegue.",
         "c": "Carros caem com ele."
       },
-      "hint": "Veja a comparação.",
+      "hint": "Note quem foge a pé do carro.",
       "learningObjective": "Tocar mãe.",
       "evidence": [
         "Juízes 5:7"
@@ -1177,7 +1177,7 @@
       "feedbackWrong": {
         "default": "Comece pelos líderes."
       },
-      "hint": "O que fecha o verso?",
+      "hint": "Note a dianteira dos líderes; a oferta puxa o louvor.",
       "learningObjective": "Seguir 5:2.",
       "evidence": [
         "Juízes 5:2"

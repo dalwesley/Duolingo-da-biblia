@@ -244,28 +244,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O apetite"
-        },
-        {
-          "id": "b",
           "text": "O estranho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O nascido morto"
+        },
+        {
+          "id": "c",
+          "text": "O apetite"
         },
         {
           "id": "d",
           "text": "O sol"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nunca se satisfaz o seu apetite",
       "feedbackCorrect": "O apetite nunca se satisfaz.",
       "feedbackWrong": {
-        "b": "O estranho aparece em 6:2.",
-        "c": "O nascido morto está em 6:3.",
+        "a": "O estranho aparece em 6:2.",
+        "b": "O nascido morto está em 6:3.",
         "d": "O sol não é o sujeito aqui."
       },
       "hint": "Leia o fim do versículo sobre a boca.",
@@ -312,7 +312,7 @@
       "feedbackWrong": {
         "default": "Comece pela vista dos olhos; o vento fecha."
       },
-      "hint": "Siga melhor → comparação → vaidade.",
+      "hint": "Note o juízo de vaidade sobre a comparação.",
       "learningObjective": "Seguir a ordem literal de 6:9.",
       "evidence": [
         "Eclesiastes 6:9"
@@ -334,23 +334,23 @@
       "options": [
         {
           "id": "a",
-          "text": "apetite"
+          "text": "estranho"
         },
         {
           "id": "b",
-          "text": "estranho"
+          "text": "apetite"
         },
         {
           "id": "c",
           "text": "sepultura"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nunca se satisfaz o seu apetite",
       "feedbackCorrect": "O apetite nunca se satisfaz.",
       "feedbackWrong": {
-        "b": "Estranho não é o sujeito deste versículo.",
+        "a": "Estranho não é o sujeito deste versículo.",
         "c": "Sepultura aparece em 6:3."
       },
       "hint": "Veja o sujeito de \"nunca se satisfaz\".",
@@ -497,15 +497,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O trabalho alimenta a boca, mas o apetite não se farta"
+          "text": "Alimenta a boca, mas o apetite não se farta"
         },
         {
           "id": "b",
-          "text": "O trabalho acaba com todo desejo"
+          "text": "O apetite se satisfaz só com riqueza"
         },
         {
           "id": "c",
-          "text": "O apetite se satisfaz só com riqueza"
+          "text": "O trabalho acaba com todo desejo"
         },
         {
           "id": "d",
@@ -517,11 +517,11 @@
       "evidenceSpan": "no entanto, nunca se satisfaz o seu apetite",
       "feedbackCorrect": "O contraste: trabalho para a boca, apetite sem satisfação.",
       "feedbackWrong": {
-        "b": "O texto diz que o apetite nunca se satisfaz.",
-        "c": "A satisfação não vem automática da riqueza.",
+        "b": "A satisfação não vem automática da riqueza.",
+        "c": "O texto diz que o apetite nunca se satisfaz.",
         "d": "O trabalho é para a boca."
       },
-      "hint": "Leia o que vem depois de \"no entanto\".",
+      "hint": "Note o apetite que o trabalho da boca não farta.",
       "learningObjective": "Relacionar trabalho e apetite insatisfatório.",
       "evidence": [
         "Eclesiastes 6:7"
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pela riqueza sem usufruto; a vista fecha."
       },
-      "hint": "Siga ter → apetite → vista.",
+      "hint": "Observe a vista que responde ao desejo sem satisfação.",
       "learningObjective": "Ordenar a estrutura do mal observado.",
       "evidence": [
         "Eclesiastes 6:1–9"
@@ -587,7 +587,7 @@
       "options": [
         {
           "id": "a",
-          "text": "entretanto"
+          "text": "no entanto"
         },
         {
           "id": "b",
@@ -595,16 +595,16 @@
         },
         {
           "id": "c",
-          "text": "no entanto"
+          "text": "entretanto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "no entanto, nunca se satisfaz o seu apetite",
       "feedbackCorrect": "\"No entanto\" carrega o contraste: o apetite não se farta.",
       "feedbackWrong": {
-        "a": "O texto usa \"no entanto\", e não \"entretanto\".",
-        "b": "O texto não usa \"embora\" neste ponto."
+        "b": "O texto não usa \"embora\" neste ponto.",
+        "c": "O texto usa \"no entanto\", e não \"entretanto\"."
       },
       "hint": "Veja a expressão antes de \"nunca se satisfaz\".",
       "learningObjective": "Lembrar o marcador de contraste do apetite.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "poder para usufruir"
-        },
-        {
-          "id": "b",
           "text": "bens e honra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "alma deseja"
+        },
+        {
+          "id": "c",
+          "text": "poder para usufruir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o poder para usufruir disso",
       "feedbackCorrect": "O que falta é o poder para usufruir.",
       "feedbackWrong": {
-        "b": "Bens e honra foram dados; falta o usufruto.",
-        "c": "O desejo está presente; falta o poder de saborear."
+        "a": "Bens e honra foram dados; falta o usufruto.",
+        "b": "O desejo está presente; falta o poder de saborear."
       },
       "hint": "Veja o que Deus não concede.",
       "learningObjective": "Sustentar com o texto a falta de usufruto.",
@@ -750,28 +750,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ter sem saborear é vaidade; o desejo sem freio não se farta"
+          "text": "Vaguear da alma é melhor que a vista"
         },
         {
           "id": "b",
-          "text": "Mais trabalho sempre satisfaz o apetite"
+          "text": "Ter sem saborear é vaidade; o desejo não se farta"
         },
         {
           "id": "c",
-          "text": "Vaguear da alma é melhor que a vista"
+          "text": "Mais trabalho sempre satisfaz o apetite"
         },
         {
           "id": "d",
           "text": "Riqueza sem usufruto ainda é plena alegria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nunca se satisfaz o seu apetite",
       "feedbackCorrect": "Apetite insatisfatório e vista dos olhos sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "6:7 diz que o apetite nunca se satisfaz.",
-        "c": "6:9 prefere a vista dos olhos.",
+        "a": "6:9 prefere a vista dos olhos.",
+        "c": "6:7 diz que o apetite nunca se satisfaz.",
         "d": "6:2 chama isso de aflição."
       },
       "hint": "Una 6:2, 6:7 e 6:9.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece pela riqueza sem usufruto; a vista fecha."
       },
-      "hint": "Siga ter → apetite → vista.",
+      "hint": "Note a posse sem sabor diante do que os olhos recebem.",
       "learningObjective": "Ver o encadeamento até o contentamento.",
       "evidence": [
         "Eclesiastes 6:2–9"
@@ -840,26 +840,26 @@
       "options": [
         {
           "id": "a",
-          "text": "usufruir"
+          "text": "vender"
         },
         {
           "id": "b",
-          "text": "acumular"
+          "text": "usufruir"
         },
         {
           "id": "c",
-          "text": "vender"
+          "text": "acumular"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o poder para usufruir disso",
       "feedbackCorrect": "Usufruir é o termo do poder de saborear o que se tem.",
       "feedbackWrong": {
-        "b": "Ele já acumula; falta usufruir.",
-        "c": "O texto não fala de vender."
+        "a": "O texto não fala de vender.",
+        "c": "Ele já acumula; falta usufruir."
       },
-      "hint": "Veja o verbo depois de \"poder para\".",
+      "hint": "Repare no verbo do poder que Deus recusa.",
       "learningObjective": "Lembrar o termo central do saborear.",
       "evidence": [
         "Eclesiastes 6:2"
@@ -888,23 +888,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Riqueza sem vida segura"
+          "text": "Riqueza que salva sozinha"
         },
         {
           "id": "b",
-          "text": "Riqueza que salva sozinha"
+          "text": "Riqueza sem vida segura"
         },
         {
           "id": "c",
           "text": "Alegria garantida pelo celeiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus não lhe concede o poder para usufruir disso",
       "feedbackCorrect": "Os dois textos mostram riqueza que não garante a vida saboreada.",
       "feedbackWrong": {
-        "b": "Nenhum dos textos trata a riqueza como salvação.",
+        "a": "Nenhum dos textos trata a riqueza como salvação.",
         "c": "Ambos questionam a segurança do acúmulo."
       },
       "hint": "Compare ter muito e ainda assim perder o usufruto.",

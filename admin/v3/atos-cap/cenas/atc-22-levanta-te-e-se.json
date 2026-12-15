@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "a lei"
+          "text": "os judeus"
         },
         {
           "id": "c",
-          "text": "os judeus"
+          "text": "a lei"
         }
       ],
       "correctOptionId": "a",
@@ -217,8 +217,8 @@
       "evidenceSpan": "um certo Ananias",
       "feedbackCorrect": "Ananias era o homem piedoso, de bom testemunho entre os judeus.",
       "feedbackWrong": {
-        "b": "A lei é o padrão da piedade dele, não quem tinha bom testemunho.",
-        "c": "Os judeus são quem dava o bom testemunho, não quem o recebia."
+        "b": "Os judeus são quem dava o bom testemunho, não quem o recebia.",
+        "c": "A lei é o padrão da piedade dele, não quem tinha bom testemunho."
       },
       "hint": "Procure o nome próprio que abre o versículo.",
       "learningObjective": "Identificar Ananias como o homem de bom testemunho.",
@@ -241,19 +241,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Piedoso conforme a lei e de bom testemunho entre os judeus"
+          "text": "Piedoso na lei e bem visto pelos judeus"
         },
         {
           "id": "b",
-          "text": "Antigo perseguidor da igreja em Damasco"
-        },
-        {
-          "id": "c",
           "text": "Sacerdote do templo em Jerusalém"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Soldado romano de guarda em Damasco"
+        },
+        {
+          "id": "d",
+          "text": "Antigo perseguidor da igreja em Damasco"
         }
       ],
       "correctOptionId": "a",
@@ -261,9 +261,9 @@
       "evidenceSpan": "homem piedoso de acordo com a lei, que tinha um bom testemunho de todos os judeus",
       "feedbackCorrect": "Ananias é piedoso segundo a lei e bem visto por todos os judeus que moravam ali.",
       "feedbackWrong": {
-        "b": "O perseguidor era Saulo; Ananias é descrito como piedoso.",
-        "c": "O versículo não diz que ele era sacerdote.",
-        "d": "Ananias é apresentado entre os judeus de Damasco, não entre soldados."
+        "b": "O versículo não diz que ele era sacerdote.",
+        "c": "Ananias é apresentado entre os judeus de Damasco, não entre soldados.",
+        "d": "O perseguidor era Saulo; Ananias é descrito como piedoso."
       },
       "hint": "Leia o que se diz dele diante da lei e dos judeus.",
       "learningObjective": "Observar como Ananias é apresentado.",
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Atos 22:13, o que Paulo recobra na mesma hora em que Ananias fala?",
-      "prompt": "Em Atos 22:13, o que Paulo recobra na mesma hora em que Ananias fala?",
-      "cue": "Em Atos 22:13, o que Paulo recobra na mesma hora em que Ananias fala?",
+      "question": "Em Atos 22:13, que verbo mostra o que Paulo fez com a vista naquela hora?",
+      "prompt": "Em Atos 22:13, que verbo mostra o que Paulo fez com a vista naquela hora?",
+      "cue": "Em Atos 22:13, que verbo mostra o que Paulo fez com a vista naquela hora?",
       "verseRef": "Atos 22:13",
       "passageText": "Vindo até mim e, colocando-se ao meu lado, disse-me: Saulo, irmão, recebe novamente a vista. Nessa mesma hora, recobrei a vista e olhei para ele.",
-      "template": "Vindo até mim e, colocando-se ao meu lado, disse-me: Saulo, irmão, recebe novamente a ___. Nessa mesma hora, recobrei a vista e olhei para ele.",
+      "template": "Vindo até mim e, colocando-se ao meu lado, disse-me: Saulo, irmão, recebe novamente a vista. Nessa mesma hora, ___ a vista e olhei para ele.",
       "options": [
         {
           "id": "a",
-          "text": "força"
+          "text": "recobrei"
         },
         {
           "id": "b",
-          "text": "voz"
+          "text": "fechei"
         },
         {
           "id": "c",
-          "text": "vista"
+          "text": "perdi"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Nessa mesma hora, recobrei a vista e olhei para ele",
-      "feedbackCorrect": "Paulo recobra a vista na mesma hora e olha para Ananias.",
+      "feedbackCorrect": "Na mesma hora Paulo recobrou a vista e olhou para Ananias.",
       "feedbackWrong": {
-        "a": "O que Paulo perdeu e recobra é a visão, não a força.",
-        "b": "A cena fala de cegueira, e não de perda de voz."
+        "b": "Ele não fecha a vista; recobra-a e olha para Ananias.",
+        "c": "Ele não perde a vista nessa hora; o verbo é de recuperação."
       },
-      "hint": "Lembre o que a luz tinha tirado dele.",
+      "hint": "Note o verbo da mesma hora, junto da vista.",
       "learningObjective": "Lembrar o que Paulo recobra pela palavra de Ananias.",
       "evidence": [
         "Atos 22:13"
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Saulo é levado preso"
+          "text": "Saulo recebe a vista de volta"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Saulo recebe a vista de volta"
+          "text": "Saulo é levado preso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Saulo, irmão, recebe novamente a vista",
       "feedbackCorrect": "A palavra de Ananias devolve a vista a Saulo na mesma hora.",
       "feedbackWrong": {
-        "a": "Nada fala de prisão neste versículo; fala de visão devolvida.",
-        "b": "Ananias se aproxima e fica ao lado de Saulo."
+        "b": "Ananias se aproxima e fica ao lado de Saulo.",
+        "c": "Nada fala de prisão neste versículo; fala de visão devolvida."
       },
       "hint": "Pense no que faltava a Saulo.",
       "learningObjective": "Ligar a aproximação de Ananias à vista devolvida.",
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "diante"
+          "text": "Porque"
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "diante"
         },
         {
           "id": "c",
           "text": "visto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque tu serás testemunha dele",
       "feedbackCorrect": "\"Porque\" explica a escolha: Paulo será testemunha do que viu e ouviu.",
       "feedbackWrong": {
-        "a": "\"Diante\" indica onde Paulo testemunhará, não liga à escolha.",
+        "b": "\"Diante\" indica onde Paulo testemunhará, não liga à escolha.",
         "c": "\"Visto\" diz do que Paulo será testemunha, não liga os versículos."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note o elo entre ser escolhido e ser testemunha.",
       "learningObjective": "Reconhecer o marcador que explica a escolha de Paulo.",
       "evidence": [
         "Atos 22:15"
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra que Paulo deve guardar a visão só para si"
+          "text": "Limita a escolha de Paulo aos judeus de Damasco"
         },
         {
           "id": "b",
@@ -502,7 +502,7 @@
         },
         {
           "id": "c",
-          "text": "Limita a escolha de Paulo aos judeus de Damasco"
+          "text": "Mostra que Paulo deve guardar a visão só para si"
         },
         {
           "id": "d",
@@ -514,8 +514,8 @@
       "evidenceSpan": "das coisas que tens visto e ouvido",
       "feedbackCorrect": "A escolha leva a um testemunho aberto, diante de todos, do que Paulo viu e ouviu.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: Paulo será testemunha diante de todos.",
-        "c": "O texto fala de todos os homens, e não só dos judeus de Damasco.",
+        "a": "O texto fala de todos os homens, e não só dos judeus de Damasco.",
+        "c": "O texto diz o contrário: Paulo será testemunha diante de todos.",
         "d": "Uma coisa não troca a outra: a escolha vem primeiro e o batismo vem no versículo 16."
       },
       "hint": "Pense no que a escolha de Deus faz Paulo ser.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "A escolha de Deus é anunciada por último, depois que Saulo recobra a vista."
       },
-      "hint": "O anúncio da escolha vem depois da cura.",
+      "hint": "A vista que volta na hora é o olhar para quem traz a escolha.",
       "learningObjective": "Compreender o movimento da cura ao anúncio da escolha.",
       "evidence": [
         "Atos 22:13–14"
@@ -588,20 +588,20 @@
         },
         {
           "id": "b",
-          "text": "mudes"
+          "text": "conheças"
         },
         {
           "id": "c",
-          "text": "conheças"
+          "text": "mudes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "te escolheu para que conheças a sua vontade",
       "feedbackCorrect": "Deus escolheu Paulo para que ele conheça a vontade dele.",
       "feedbackWrong": {
         "a": "A escolha de Paulo tem o propósito contrário a ignorar.",
-        "b": "Paulo não é escolhido para mudar a vontade de Deus, mas para conhecê-la."
+        "c": "Paulo não é escolhido para mudar a vontade de Deus, mas para conhecê-la."
       },
       "hint": "Veja o propósito logo depois de \"para que\".",
       "learningObjective": "Lembrar o primeiro propósito da escolha de Paulo.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Testemunha diante de todos"
+          "text": "Silêncio diante de todos"
         },
         {
           "id": "b",
-          "text": "Escolha por mérito próprio"
+          "text": "Testemunha diante de todos"
         },
         {
           "id": "c",
-          "text": "Silêncio diante de todos"
+          "text": "Escolha por mérito próprio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tu serás testemunha dele diante de todos os homens",
       "feedbackCorrect": "Nos dois textos, o Senhor faz de seus escolhidos testemunhas que falam a todos.",
       "feedbackWrong": {
-        "b": "Nos dois textos a iniciativa é de Deus, e não do mérito de quem é chamado.",
-        "c": "Os dois textos falam em testemunhar, e não em calar."
+        "a": "Os dois textos falam em testemunhar, e não em calar.",
+        "c": "Nos dois textos a iniciativa é de Deus, e não do mérito de quem é chamado."
       },
       "hint": "Compare o que os dois textos dizem que o povo do Senhor será.",
       "learningObjective": "Ligar o chamado de Paulo ao chamado de testemunhar dado à igreja.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nome do Senhor"
+          "text": "te deténs"
         },
         {
           "id": "b",
-          "text": "te deténs"
+          "text": "nome do Senhor"
         },
         {
           "id": "c",
           "text": "teus pecados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por que te deténs?",
       "feedbackCorrect": "A pergunta sobre a demora mostra que a resposta ao Senhor não deve esperar.",
       "feedbackWrong": {
-        "a": "O nome do Senhor é a quem se invoca, não o motivo de não demorar.",
+        "b": "O nome do Senhor é a quem se invoca, não o motivo de não demorar.",
         "c": "\"Teus pecados\" diz o que é lavado, não que a decisão não deve esperar."
       },
       "hint": "Procure a pergunta que questiona a demora.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ananias escolheu Paulo segundo o seu próprio critério"
-        },
-        {
-          "id": "b",
-          "text": "Paulo seria testemunha apenas do que outros lhe contaram"
-        },
-        {
-          "id": "c",
           "text": "Paulo só será testemunha depois de ser aceito por todos"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deus escolheu Paulo para testemunhar o que ele mesmo viu e ouviu"
+        },
+        {
+          "id": "c",
+          "text": "Paulo seria testemunha apenas do que outros lhe contaram"
+        },
+        {
+          "id": "d",
+          "text": "Ananias escolheu Paulo segundo o seu próprio critério"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tu serás testemunha dele diante de todos os homens, das coisas que tens visto e ouvido",
       "feedbackCorrect": "A escolha vem de Deus, e Paulo testemunha o que ele mesmo viu e ouviu.",
       "feedbackWrong": {
-        "a": "Ananias fala em nome do Deus de nossos pais, que escolheu Paulo de antemão.",
-        "b": "O texto diz \"das coisas que tens visto e ouvido\", e não do que outros contaram.",
-        "c": "O texto não põe condição: ele será testemunha diante de todos os homens."
+        "a": "O texto não põe condição: ele será testemunha diante de todos os homens.",
+        "c": "O texto diz \"das coisas que tens visto e ouvido\", e não do que outros contaram.",
+        "d": "Ananias fala em nome do Deus de nossos pais, que escolheu Paulo de antemão."
       },
       "hint": "Veja quem escolhe e de que Paulo será testemunha.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o chamado de Paulo.",
@@ -840,11 +840,11 @@
       "options": [
         {
           "id": "a",
-          "text": "juiz"
+          "text": "mestre"
         },
         {
           "id": "b",
-          "text": "mestre"
+          "text": "juiz"
         },
         {
           "id": "c",
@@ -856,8 +856,8 @@
       "evidenceSpan": "tu serás testemunha dele diante de todos os homens",
       "feedbackCorrect": "Paulo não julga nem ensina por conta própria: ele conta o que viu e ouviu.",
       "feedbackWrong": {
-        "a": "O texto não faz de Paulo um juiz, mas alguém que conta o que viu.",
-        "b": "O papel dado a Paulo é contar o que viu e ouviu, e não o de mestre."
+        "a": "O papel dado a Paulo é contar o que viu e ouviu, e não o de mestre.",
+        "b": "O texto não faz de Paulo um juiz, mas alguém que conta o que viu."
       },
       "hint": "Pense em quem conta o que viu e ouviu.",
       "learningObjective": "Lembrar o termo que carrega o chamado de Paulo.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Batismo adiado para depois"
-        },
-        {
-          "id": "b",
           "text": "Batismo ligado ao perdão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Batismo como mérito humano"
+        },
+        {
+          "id": "c",
+          "text": "Batismo adiado para depois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Levanta-te, batiza-te e lava os teus pecados",
       "feedbackCorrect": "Nos dois textos, o batismo vem junto do perdão dos pecados e do nome do Senhor.",
       "feedbackWrong": {
-        "a": "Em Atos 22:16, a pergunta é por que demorar; não se fala em adiar.",
-        "c": "Os dois textos põem o nome do Senhor no centro, e não o mérito de quem se batiza."
+        "b": "Os dois textos põem o nome do Senhor no centro, e não o mérito de quem se batiza.",
+        "c": "Em Atos 22:16, a pergunta é por que demorar; não se fala em adiar."
       },
       "hint": "Compare o que os dois textos dizem sobre os pecados.",
       "learningObjective": "Ligar o chamado de Ananias ao batismo para perdão no começo de Atos.",

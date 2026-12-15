@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelo esforço de nos tornarmos amigos"
+          "text": "Pela ignorância do pecado"
         },
         {
           "id": "b",
-          "text": "Pela morte de seu Filho"
-        },
-        {
-          "id": "c",
           "text": "Pelas nossas obras prévias"
         },
         {
+          "id": "c",
+          "text": "Pela morte de seu Filho"
+        },
+        {
           "id": "d",
-          "text": "Pela ignorância do pecado"
+          "text": "Pelo esforço de nos tornarmos amigos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fomos reconciliados com Deus pela morte de seu Filho",
       "feedbackCorrect": "A reconciliação veio pela morte do Filho, quando éramos inimigos.",
       "feedbackWrong": {
-        "a": "A iniciativa é a morte do Filho.",
-        "c": "Éramos inimigos; não há obras prévias.",
-        "d": "O texto não aponta ignorância como meio."
+        "a": "O texto não aponta ignorância como meio.",
+        "b": "Éramos inimigos; não há obras prévias.",
+        "d": "A iniciativa é a morte do Filho."
       },
       "hint": "Leia o meio da reconciliação.",
       "learningObjective": "Observar o meio da reconciliação.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela demonstração do amor; a condição fecha."
       },
-      "hint": "O versículo começa com \"Mas Deus\".",
+      "hint": "Note o amor de Deus ligado à morte de Cristo enquanto ainda éramos pecadores.",
       "learningObjective": "Reconhecer a sequência de 5:8.",
       "evidence": [
         "Romanos 5:8"
@@ -350,7 +350,7 @@
         "b": "Não é salvo da fé; é da ira.",
         "c": "O texto fala da ira, não da lei."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note de que perigo o sangue nos livra no fim da frase.",
       "learningObjective": "Lembrar o que a justificação afasta.",
       "evidence": [
         "Romanos 5:9"
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Amor demonstrado na cruz"
+          "text": "Cruz sem amor de Deus"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Cruz sem amor de Deus"
+          "text": "Amor demonstrado na cruz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus demonstra o seu próprio amor por nós",
       "feedbackCorrect": "O amor não fica abstrato: demonstra-se na morte de Cristo.",
       "feedbackWrong": {
-        "b": "O texto diz ainda pecadores, não após merecer.",
-        "c": "A cruz é exatamente a demonstração do amor."
+        "a": "A cruz é exatamente a demonstração do amor.",
+        "b": "O texto diz ainda pecadores, não após merecer."
       },
       "hint": "Veja o verbo \"demonstra\".",
       "learningObjective": "Ligar o versículo ao amor demonstrado.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "próprio"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "próprio"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas Deus demonstra o seu próprio amor",
       "feedbackCorrect": "\"Mas\" opõe o raro gesto humano ao amor de Deus.",
       "feedbackWrong": {
-        "b": "\"Demonstra\" é a ação; o contraste abre com \"Mas\".",
-        "c": "\"Próprio\" enfatiza o amor; o marcador é \"Mas\"."
+        "a": "\"Próprio\" enfatiza o amor; o marcador é \"Mas\".",
+        "b": "\"Demonstra\" é a ação; o contraste abre com \"Mas\"."
       },
       "hint": "Procure a palavra que abre o versículo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -534,8 +534,8 @@
       "question": "Como avança a cena em Romanos 5:6–11?",
       "prompt": "Como avança a cena em Romanos 5:6–11?",
       "cue": "Como avança a cena em Romanos 5:6–11?",
-      "verseRef": "Romanos 5:8",
-      "passageText": "Mas Deus demonstra o seu próprio amor por nós, pelo fato de Cristo ter morrido por nós, sendo nós ainda pecadores.",
+      "verseRef": "Romanos 5:6–7",
+      "passageText": "Porque Cristo, quando nós ainda éramos fracos, morreu a seu tempo pelos ímpios. Porque raramente alguém morrerá por um justo; embora talvez alguém se atreva a morrer por um bom.",
       "options": [
         {
           "id": "a",
@@ -557,12 +557,12 @@
         "c"
       ],
       "correctAnswer": "a,b,c",
-      "evidenceSpan": "Deus demonstra o seu próprio amor por nós",
+      "evidenceSpan": "morreu a seu tempo pelos ímpios",
       "feedbackCorrect": "Da morte pelos ímpios ao amor demonstrado e à glória da reconciliação.",
       "feedbackWrong": {
         "default": "Comece pela morte pelos ímpios; a glória fecha."
       },
-      "hint": "Siga a ordem: morte, demonstração, glória.",
+      "hint": "Note como a morte pelos ímpios se liga ao amor mostrado e à glória em Deus.",
       "learningObjective": "Compreender o movimento do trecho.",
       "evidence": [
         "Romanos 5:6",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inimigos"
-        },
-        {
-          "id": "b",
           "text": "neutros"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "amigos"
+        },
+        {
+          "id": "c",
+          "text": "inimigos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando éramos inimigos",
       "feedbackCorrect": "Éramos inimigos; mesmo assim fomos reconciliados.",
       "feedbackWrong": {
-        "b": "O texto usa inimigos, não neutros.",
-        "c": "Amigos é o resultado, não o ponto de partida."
+        "a": "O texto usa inimigos, não neutros.",
+        "b": "Amigos é o resultado, não o ponto de partida."
       },
       "hint": "Veja o estado anterior à reconciliação.",
       "learningObjective": "Lembrar o contraste inimigos × reconciliados.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amor sem a cruz"
+          "text": "Nós amamos primeiro"
         },
         {
           "id": "b",
-          "text": "Amor: Deus enviou o Filho"
+          "text": "Amor sem a cruz"
         },
         {
           "id": "c",
-          "text": "Nós amamos primeiro"
+          "text": "Amor: Deus enviou o Filho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus demonstra o seu próprio amor por nós",
       "feedbackCorrect": "Nos dois textos, o amor começa em Deus que entrega o Filho.",
       "feedbackWrong": {
-        "a": "Os dois ligam amor e entrega do Filho.",
-        "c": "1 João diz que não amamos a Deus primeiro."
+        "a": "1 João diz que não amamos a Deus primeiro.",
+        "b": "Os dois ligam amor e entrega do Filho."
       },
       "hint": "Compare quem toma a iniciativa do amor.",
       "learningObjective": "Relacionar o amor demonstrado nos dois textos.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "demonstra"
-        },
-        {
-          "id": "b",
           "text": "ainda pecadores"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "próprio amor"
+        },
+        {
+          "id": "c",
+          "text": "demonstra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sendo nós ainda pecadores",
       "feedbackCorrect": "\"Ainda pecadores\" sustenta o amor sem merecimento.",
       "feedbackWrong": {
-        "a": "\"Demonstra\" é o verbo; a condição está no fim.",
-        "c": "Fala do amor; a condição dos amados é \"ainda pecadores\"."
+        "b": "Fala do amor; a condição dos amados é \"ainda pecadores\".",
+        "c": "\"Demonstra\" é o verbo; a condição está no fim."
       },
       "hint": "Procure a condição em que estávamos.",
       "learningObjective": "Sustentar o amor sem merecimento.",
@@ -745,34 +745,34 @@
       "question": "Que leitura Romanos 5:6–8 sustenta sobre o amor de Deus?",
       "prompt": "Que leitura Romanos 5:6–8 sustenta sobre o amor de Deus?",
       "cue": "Que leitura Romanos 5:6–8 sustenta sobre o amor de Deus?",
-      "verseRef": "Romanos 5:8",
-      "passageText": "Mas Deus demonstra o seu próprio amor por nós, pelo fato de Cristo ter morrido por nós, sendo nós ainda pecadores.",
+      "verseRef": "Romanos 5:7–8",
+      "passageText": "Porque raramente alguém morrerá por um justo; embora talvez alguém se atreva a morrer por um bom. Mas Deus demonstra o seu próprio amor por nós, pelo fato de Cristo ter morrido por nós, sendo nós ainda pecadores.",
       "options": [
         {
           "id": "a",
-          "text": "É resposta ao nosso amor prévio a Deus"
-        },
-        {
-          "id": "b",
-          "text": "É igual a alguém morrer por um justo"
-        },
-        {
-          "id": "c",
           "text": "É só sentimento, sem a cruz"
         },
         {
+          "id": "b",
+          "text": "Demonstrado na morte por pecadores"
+        },
+        {
+          "id": "c",
+          "text": "É igual a alguém morrer por um justo"
+        },
+        {
           "id": "d",
-          "text": "É demonstrado na morte de Cristo por ímpios e pecadores"
+          "text": "É resposta ao nosso amor prévio a Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cristo ter morrido por nós, sendo nós ainda pecadores",
       "feedbackCorrect": "O amor se demonstra na cruz por quem ainda era pecador.",
       "feedbackWrong": {
-        "a": "O texto parte de fracos, ímpios e pecadores.",
-        "b": "5:7 mostra o contraste com morrer por um justo.",
-        "c": "A demonstração é o fato de Cristo ter morrido."
+        "a": "A demonstração é o fato de Cristo ter morrido.",
+        "c": "5:7 mostra o contraste com morrer por um justo.",
+        "d": "O texto parte de fracos, ímpios e pecadores."
       },
       "hint": "Una 5:6 e 5:8.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece pela morte; a reconciliação fecha."
       },
-      "hint": "Siga: cruz, envio, reconciliação.",
+      "hint": "Note como morrer por pecadores se liga ao Filho enviado e à paz com Deus.",
       "learningObjective": "Ver o fio do amor salvador.",
       "evidence": [
         "Romanos 5:8",
@@ -833,35 +833,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Romanos 5:10, que termo nomeia o que já recebemos pela morte do Filho?",
-      "prompt": "Em Romanos 5:10, que termo nomeia o que já recebemos pela morte do Filho?",
-      "cue": "Em Romanos 5:10, que termo nomeia o que já recebemos pela morte do Filho?",
+      "question": "Em Romanos 5:10, pela vida do Filho, o que seremos?",
+      "prompt": "Em Romanos 5:10, pela vida do Filho, o que seremos?",
+      "cue": "Em Romanos 5:10, pela vida do Filho, o que seremos?",
       "verseRef": "Romanos 5:10",
       "passageText": "Pois, se quando éramos inimigos, fomos reconciliados com Deus pela morte de seu Filho, quanto mais, agora que já fomos reconciliados, seremos salvos por sua vida;",
-      "template": "Pois, se quando éramos inimigos, fomos ___ com Deus pela morte de seu Filho, quanto mais, agora que já fomos reconciliados, seremos salvos por sua vida;",
+      "template": "Pois, se quando éramos inimigos, fomos reconciliados com Deus pela morte de seu Filho, quanto mais, agora que já fomos reconciliados, seremos ___ por sua vida;",
       "options": [
         {
           "id": "a",
-          "text": "abandonados"
+          "text": "salvos"
         },
         {
           "id": "b",
-          "text": "reconciliados"
+          "text": "esquecidos"
         },
         {
           "id": "c",
           "text": "julgados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fomos reconciliados com Deus",
-      "feedbackCorrect": "Já fomos reconciliados: esse é o termo da graça presente.",
+      "feedbackCorrect": "Pela vida do Filho, seremos salvos.",
       "feedbackWrong": {
-        "a": "Não fomos abandonados; fomos reconciliados.",
-        "c": "O foco aqui é reconciliação, não juízo."
+        "b": "Não é esquecimento; o texto fala de ser salvo.",
+        "c": "Não é juízo; o texto fala de ser salvo."
       },
-      "hint": "Veja o que já aconteceu pela morte do Filho.",
+      "hint": "Note o que a vida do Filho ainda fará conosco.",
       "learningObjective": "Lembrar o termo da reconciliação.",
       "evidence": [
         "Romanos 5:10"
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem reconciliação possível"
+          "text": "Reconciliados por obras"
         },
         {
           "id": "b",
@@ -898,7 +898,7 @@
         },
         {
           "id": "c",
-          "text": "Reconciliados por obras"
+          "text": "Sem reconciliação possível"
         }
       ],
       "correctOptionId": "b",
@@ -906,8 +906,8 @@
       "evidenceSpan": "fomos reconciliados com Deus pela morte de seu Filho",
       "feedbackCorrect": "Nos dois textos, Deus reconcilia por meio de Cristo.",
       "feedbackWrong": {
-        "a": "Os textos afirmam a reconciliação já ocorrida.",
-        "c": "A reconciliação é pela morte do Filho, não por obras."
+        "a": "A reconciliação é pela morte do Filho, não por obras.",
+        "c": "Os textos afirmam a reconciliação já ocorrida."
       },
       "hint": "Compare o meio da reconciliação.",
       "learningObjective": "Ligar a reconciliação em Paulo.",

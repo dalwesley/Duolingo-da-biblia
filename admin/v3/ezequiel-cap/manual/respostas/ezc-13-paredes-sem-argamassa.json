@@ -248,30 +248,30 @@
       ]
     },
     {
-      "question": "Em Ezequiel 13:10, eles dizem paz quando não há ___.",
+      "question": "Em Ezequiel 13:10, quando se edifica uma ___.",
       "verseRef": "Ezequiel 13:10",
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "parede"
         },
         {
           "id": "b",
-          "text": "chuva"
+          "text": "torre"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "casa"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "quando não há paz",
-      "feedbackCorrect": "A palavra-chave do engano é paz.",
+      "feedbackCorrect": "O texto diz que se edifica uma parede.",
       "feedbackWrong": {
-        "b": "Não é chuva: é paz.",
-        "c": "Não é festa: é paz."
+        "b": "Não é \"torre\". O versículo diz \"parede\": quando não há paz.",
+        "c": "Não é \"casa\". O versículo diz \"parede\": quando não há paz."
       },
-      "hint": "Veja o substantivo no fim da frase sobre o anúncio.",
+      "hint": "Note o que se edifica antes do reboco.",
       "learningObjective": "Lembrar a palavra da paz falsa.",
       "difficulty": "semente",
       "type": "complete",
@@ -431,7 +431,7 @@
       "feedbackWrong": {
         "default": "Comece no ai, passe às visões e feche na paz falsa."
       },
-      "hint": "Pense em quem, como e com que mensagem.",
+      "hint": "O espírito próprio inventa visão; a paz anunciada é parede sem argamassa.",
       "learningObjective": "Ordenar os movimentos da denúncia.",
       "difficulty": "caminhada",
       "type": "order",
@@ -573,7 +573,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mensagens em nome do Senhor podem ser falsas se Ele não enviou"
+          "text": "Mensagens sem envio podem ser falsas"
         },
         {
           "id": "b",
@@ -631,7 +631,7 @@
       "feedbackWrong": {
         "default": "Comece na origem, passe à falha e feche na paz falsa."
       },
-      "hint": "Pense em origem, omissão e mensagem.",
+      "hint": "Siga de onde sai a fala e o dano que ela deixa no povo.",
       "learningObjective": "Encadear a lógica da denúncia.",
       "difficulty": "profundezas",
       "type": "order",

@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A morte e a vida"
+          "text": "Só a riqueza"
         },
         {
           "id": "b",
-          "text": "Só a riqueza"
+          "text": "A morte e a vida"
         },
         {
           "id": "c",
@@ -260,12 +260,12 @@
           "text": "Somente a vergonha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A morte e a vida estão no poder da língua",
       "feedbackCorrect": "Morte e vida estão no poder da língua.",
       "feedbackWrong": {
-        "b": "Riqueza aparece em 18:11.",
+        "a": "Riqueza aparece em 18:11.",
         "c": "Muralha é do rico.",
         "d": "Vergonha é de 18:13."
       },
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela morte e a vida."
       },
-      "hint": "Abre com A morte e a vida.",
+      "hint": "Siga o poder da língua rumo ao fruto de quem a ama.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Provérbios 18:21"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "humildade"
+          "text": "exalta"
         },
         {
           "id": "b",
@@ -343,18 +343,18 @@
         },
         {
           "id": "c",
-          "text": "exalta"
+          "text": "humildade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "antes da honra, vem a humildade",
       "feedbackCorrect": "Antes da honra vem a humildade.",
       "feedbackWrong": {
-        "b": "Ruína segue a exaltação.",
-        "c": "Exaltar é o que precede a ruína."
+        "a": "Exaltar é o que precede a ruína.",
+        "b": "Ruína segue a exaltação."
       },
-      "hint": "Palavra após \"vem a\".",
+      "hint": "Note o contrário da exaltação.",
       "learningObjective": "Lembrar o que precede a honra.",
       "evidence": [
         "Provérbios 18:12"
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Nome do Senhor como refúgio"
+          "text": "Riqueza como única torre"
         },
         {
           "id": "b",
-          "text": "Riqueza como única torre"
+          "text": "Nome do Senhor como refúgio"
         },
         {
           "id": "c",
           "text": "Nome sem segurança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A torre forte é o nome do Senhor",
       "feedbackCorrect": "A torre liga o nome do Senhor ao refúgio da cena.",
       "feedbackWrong": {
-        "b": "A muralha do rico é só visão.",
+        "a": "A muralha do rico é só visão.",
         "c": "Há segurança para o justo."
       },
       "hint": "Veja o predicado da torre.",
@@ -477,7 +477,7 @@
         "b": "Ruína é o polo da exaltação.",
         "c": "Honra segue a humildade."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Observe a exaltação diante da honra.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 18:12"
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Justo se acolhe no Senhor; rico confia na muralha"
+          "text": "Só a muralha salva de verdade"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "Só a muralha salva de verdade"
+          "text": "Justo se acolhe no Senhor; rico confia na muralha"
         },
         {
           "id": "d",
           "text": "O nome do Senhor não oferece segurança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a ele o justo se acolherá e estará seguro",
       "feedbackCorrect": "Torre do Senhor e muralha do rico se contrastam.",
       "feedbackWrong": {
+        "a": "A segurança está no Senhor.",
         "b": "Um é real; o outro é visão.",
-        "c": "A segurança está no Senhor.",
         "d": "O justo estará seguro."
       },
       "hint": "Compare torre e cidade-fortaleza.",
@@ -595,11 +595,11 @@
         },
         {
           "id": "b",
-          "text": "muralha"
+          "text": "ruína"
         },
         {
           "id": "c",
-          "text": "ruína"
+          "text": "muralha"
         }
       ],
       "correctOptionId": "a",
@@ -607,8 +607,8 @@
       "evidenceSpan": "no poder da língua",
       "feedbackCorrect": "Estão no poder da língua.",
       "feedbackWrong": {
-        "b": "Muralha é a visão do rico.",
-        "c": "Ruína segue a exaltação."
+        "b": "Ruína segue a exaltação.",
+        "c": "Muralha é a visão do rico."
       },
       "hint": "Palavra final da primeira frase.",
       "learningObjective": "Lembrar onde está o poder.",
@@ -643,11 +643,11 @@
         },
         {
           "id": "b",
-          "text": "Língua sem poder"
+          "text": "Silêncio como morte"
         },
         {
           "id": "c",
-          "text": "Silêncio como morte"
+          "text": "Língua sem poder"
         }
       ],
       "correctOptionId": "a",
@@ -655,8 +655,8 @@
       "evidenceSpan": "A morte e a vida estão no poder da língua",
       "feedbackCorrect": "Os dois textos mostram o poder enorme da língua.",
       "feedbackWrong": {
-        "b": "Há poder explícito.",
-        "c": "O tema é o poder da fala."
+        "b": "O tema é o poder da fala.",
+        "c": "Há poder explícito."
       },
       "hint": "Compare o poder da língua.",
       "learningObjective": "Cruzar o poder da língua.",
@@ -715,24 +715,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seu fruto"
-        },
-        {
-          "id": "b",
           "text": "morte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "poder"
+        },
+        {
+          "id": "c",
+          "text": "seu fruto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem a ama comerá de seu fruto",
       "feedbackCorrect": "Quem ama a língua comerá de seu fruto.",
       "feedbackWrong": {
-        "b": "Morte é um dos poderes.",
-        "c": "Poder descreve o alcance, não o fruto."
+        "a": "Morte é um dos poderes.",
+        "b": "Poder descreve o alcance, não o fruto."
       },
       "hint": "Resultado na segunda metade.",
       "learningObjective": "Sustentar o fruto da língua.",
@@ -755,7 +755,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Refúgio em Deus e cuidado com a fala guardam a vida"
+          "text": "Falar antes de ouvir é prudência"
         },
         {
           "id": "b",
@@ -763,21 +763,21 @@
         },
         {
           "id": "c",
-          "text": "Riqueza é o único refúgio seguro"
+          "text": "Refúgio e fala guardam a vida"
         },
         {
           "id": "d",
-          "text": "Falar antes de ouvir é prudência"
+          "text": "Riqueza é o único refúgio seguro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A morte e a vida estão no poder da língua",
       "feedbackCorrect": "Torre, humildade e língua percorrem o trecho.",
       "feedbackWrong": {
+        "a": "18:13 chama isso de estultícia.",
         "b": "18:21 afirma o poder da língua.",
-        "c": "18:10–11 contrastam os refúgios.",
-        "d": "18:13 chama isso de estultícia."
+        "d": "18:10–11 contrastam os refúgios."
       },
       "hint": "Una torre e língua.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -847,24 +847,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estultícia"
-        },
-        {
-          "id": "b",
           "text": "honra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "humildade"
+        },
+        {
+          "id": "c",
+          "text": "estultícia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é uma estultícia",
       "feedbackCorrect": "É estultícia e causa vergonha.",
       "feedbackWrong": {
-        "b": "Honra segue a humildade.",
-        "c": "Humildade precede a honra."
+        "a": "Honra segue a humildade.",
+        "b": "Humildade precede a honra."
       },
       "hint": "Predicado após \"é uma\".",
       "learningObjective": "Lembrar o juízo sobre falar cedo.",
@@ -899,11 +899,11 @@
         },
         {
           "id": "b",
-          "text": "Falar antes de ouvir"
+          "text": "Vergonha como meta"
         },
         {
           "id": "c",
-          "text": "Vergonha como meta"
+          "text": "Falar antes de ouvir"
         }
       ],
       "correctOptionId": "a",
@@ -911,8 +911,8 @@
       "evidenceSpan": "Responder antes de ouvir é uma estultícia",
       "feedbackCorrect": "Ouvir primeiro une Provérbios e Tiago.",
       "feedbackWrong": {
-        "b": "Isso é o erro condenado.",
-        "c": "Vergonha é consequência, não meta."
+        "b": "Vergonha é consequência, não meta.",
+        "c": "Isso é o erro condenado."
       },
       "hint": "Compare o valor de ouvir.",
       "learningObjective": "Ligar ouvir antes de falar.",

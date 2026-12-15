@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mão"
+          "text": "boca"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "boca"
+          "text": "mão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ponho a mão sobre a minha boca",
       "feedbackCorrect": "Jó põe a mão sobre a boca.",
       "feedbackWrong": {
-        "b": "Indigno é como ele se declara, não o que põe sobre a boca.",
-        "c": "A boca é onde ele põe a mão, não o que ele põe."
+        "a": "A boca é onde ele põe a mão, não o que ele põe.",
+        "b": "Indigno é como ele se declara, não o que põe sobre a boca."
       },
       "hint": "Veja o objeto do verbo Ponho.",
       "learningObjective": "Identificar o gesto de silêncio.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cinger os lombos como homem"
-        },
-        {
-          "id": "b",
           "text": "Fugir do redemoinho"
         },
         {
+          "id": "b",
+          "text": "Cinger os lombos como homem"
+        },
+        {
           "id": "c",
-          "text": "Acusar os amigos de novo"
+          "text": "Anular o juízo de Deus"
         },
         {
           "id": "d",
-          "text": "Anular o juízo de Deus"
+          "text": "Acusar os amigos de novo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cinge agora os teus lombos como homem",
       "feedbackCorrect": "Deus manda cinger os lombos como homem.",
       "feedbackWrong": {
-        "b": "Deus fala do redemoinho, não manda fugir.",
-        "c": "Não há ordem de acusar os amigos.",
-        "d": "40:8 questiona anular o juízo."
+        "a": "Deus fala do redemoinho, não manda fugir.",
+        "c": "40:8 questiona anular o juízo.",
+        "d": "Não há ordem de acusar os amigos."
       },
       "hint": "Leia a primeira ordem do versículo.",
       "learningObjective": "Observar a ordem de Deus.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "indigno"
-        },
-        {
-          "id": "b",
           "text": "vitorioso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "soberbo"
+        },
+        {
+          "id": "c",
+          "text": "indigno"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis que sou indigno",
       "feedbackCorrect": "A palavra da confissão é indigno.",
       "feedbackWrong": {
-        "b": "O texto não diz vitorioso.",
-        "c": "O texto não diz soberbo."
+        "a": "O texto não diz vitorioso.",
+        "b": "O texto não diz soberbo."
       },
       "hint": "Veja o adjetivo depois de sou.",
       "learningObjective": "Lembrar a confissão de Jó.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "duas"
+          "text": "falei"
         },
         {
           "id": "c",
-          "text": "falei"
+          "text": "duas"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "porém não seguirei adiante",
       "feedbackCorrect": "Porém introduz a decisão de não seguir.",
       "feedbackWrong": {
-        "b": "Duas vezes é o quanto já falou.",
-        "c": "Falei descreve o passado."
+        "b": "Falei descreve o passado.",
+        "c": "Duas vezes é o quanto já falou."
       },
       "hint": "Procure a palavra de contraste.",
       "learningObjective": "Reconhecer o marcador.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o que seria preciso para acusar a Deus: anular juízo e ter braço igual"
+          "text": "Diz que anular o juízo é fácil"
         },
         {
           "id": "b",
-          "text": "Nega que Jó tenha posto a mão na boca"
-        },
-        {
-          "id": "c",
           "text": "Afirma que Jó já tem braço semelhante a Deus"
         },
         {
+          "id": "c",
+          "text": "Nega que Jó tenha posto a mão na boca"
+        },
+        {
           "id": "d",
-          "text": "Diz que anular o juízo é fácil"
+          "text": "Exige poder igual para acusar a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "anularás o meu juízo?",
       "feedbackCorrect": "As perguntas de Deus explicam o peso do silêncio de Jó.",
       "feedbackWrong": {
-        "b": "40:4 registra o gesto.",
-        "c": "40:9 pergunta se tem braço semelhante.",
-        "d": "A pergunta expõe a gravidade, não a facilidade."
+        "a": "A pergunta expõe a gravidade, não a facilidade.",
+        "b": "40:9 pergunta se tem braço semelhante.",
+        "c": "40:4 registra o gesto."
       },
       "hint": "Leia as perguntas de 40:8–9.",
       "learningObjective": "Relacionar silêncio e desafio.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo desafio; o poder fecha."
       },
-      "hint": "Pense: desafio → silêncio → novo desafio.",
+      "hint": "O desafio ao censurador cala Jó; Deus então pede poder igual ao dele.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 40:1–14"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "juízo"
+          "text": "vitória"
         },
         {
           "id": "b",
-          "text": "redemoinho"
+          "text": "juízo"
         },
         {
           "id": "c",
-          "text": "vitória"
+          "text": "redemoinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "anularás o meu juízo?",
       "feedbackCorrect": "A palavra da disputa é juízo.",
       "feedbackWrong": {
-        "b": "Redemoinho está em 40:6.",
-        "c": "Vitória está em 40:14."
+        "a": "Vitória está em 40:14.",
+        "c": "Redemoinho está em 40:6."
       },
       "hint": "Veja o objeto de anularás.",
       "learningObjective": "Lembrar o que não se anula.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "braço semelhante"
+          "text": "de Deus"
         },
         {
           "id": "b",
-          "text": "voz da mesma"
+          "text": "braço semelhante"
         },
         {
           "id": "c",
-          "text": "de Deus"
+          "text": "voz da mesma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tens um braço semelhante ao de Deus?",
       "feedbackCorrect": "O braço semelhante é a medida do poder.",
       "feedbackWrong": {
-        "b": "A voz também compara, mas o braço abre a pergunta.",
-        "c": "De Deus fecha a comparação."
+        "a": "De Deus fecha a comparação.",
+        "c": "A voz também compara, mas o braço abre a pergunta."
       },
       "hint": "Veja a primeira pergunta.",
       "learningObjective": "Sustentar a leitura do poder.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem acusa a Deus precisa do mesmo poder — e Jó reconhece o limite"
+          "text": "O braço de Jó já iguala o de Deus"
         },
         {
           "id": "b",
@@ -760,21 +760,21 @@
         },
         {
           "id": "c",
-          "text": "Deus aceita ser condenado para justificar Jó"
+          "text": "Quem acusa a Deus esbarra no limite"
         },
         {
           "id": "d",
-          "text": "O braço de Jó já iguala o de Deus"
+          "text": "Deus aceita ser condenado para justificar Jó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ponho a mão sobre a minha boca",
       "feedbackCorrect": "Silêncio e perguntas de poder sustentam a leitura.",
       "feedbackWrong": {
+        "a": "40:9 pergunta se tem braço semelhante.",
         "b": "Jó para de seguir adiante.",
-        "c": "40:8 questiona essa troca.",
-        "d": "40:9 pergunta se tem braço semelhante."
+        "d": "40:8 questiona essa troca."
       },
       "hint": "Una 40:4 e 40:8–9.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó; Isaías fecha."
       },
-      "hint": "Siga: silêncio → Romanos → Isaías.",
+      "hint": "Siga quem se cala e a mesma lição em outras vozes.",
       "learningObjective": "Ver o fio da criatura.",
       "evidence": [
         "Jó 40:4",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lombos"
-        },
-        {
-          "id": "b",
           "text": "júbilo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sepulcro"
+        },
+        {
+          "id": "c",
+          "text": "lombos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cinge agora os teus lombos como homem",
       "feedbackCorrect": "O termo da preparação é lombos.",
       "feedbackWrong": {
-        "b": "Júbilo não está no versículo.",
-        "c": "Sepulcro está em 40:13."
+        "a": "Júbilo não está no versículo.",
+        "b": "Sepulcro está em 40:13."
       },
       "hint": "Veja o objeto de Cinge.",
       "learningObjective": "Lembrar o termo da preparação.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Aquietai-vos e sabeis"
-        },
-        {
-          "id": "b",
           "text": "Lista de nações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Conquista de muros"
+        },
+        {
+          "id": "c",
+          "text": "Aquietai-vos e sabeis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ponho a mão sobre a minha boca",
       "feedbackCorrect": "Nos dois textos, aquietar-se precede conhecer a Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de nações.",
-        "c": "Não se fala de muros."
+        "a": "Não há lista de nações.",
+        "b": "Não se fala de muros."
       },
       "hint": "Compare silêncio e conhecimento.",
       "learningObjective": "Ligar o silêncio ao Salmo.",

@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "filho"
+          "text": "servo"
         },
         {
           "id": "b",
@@ -213,7 +213,7 @@
         },
         {
           "id": "c",
-          "text": "servo"
+          "text": "filho"
         }
       ],
       "correctOptionId": "b",
@@ -221,8 +221,8 @@
       "evidenceSpan": "ó sacerdotes que desprezam o meu nome",
       "feedbackCorrect": "A acusação cai sobre os sacerdotes, não sobre um filho ou um servo genérico.",
       "feedbackWrong": {
-        "a": "\"Filho\" entra na comparação; quem é acusado são os sacerdotes.",
-        "c": "\"Servo\" ilustra o respeito devido; os acusados são os sacerdotes."
+        "a": "\"Servo\" ilustra o respeito devido; os acusados são os sacerdotes.",
+        "c": "\"Filho\" entra na comparação; quem é acusado são os sacerdotes."
       },
       "hint": "Procure o vocativo depois de \"diz o Senhor\".",
       "learningObjective": "Identificar os destinatários da acusação.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O melhor do rebanho, sem defeito"
-        },
-        {
-          "id": "b",
           "text": "Um animal cego, coxo ou enfermo"
         },
         {
+          "id": "b",
+          "text": "O melhor do rebanho, sem defeito"
+        },
+        {
           "id": "c",
-          "text": "Somente cordeiros primogênitos"
+          "text": "Animais comprados do governador"
         },
         {
           "id": "d",
-          "text": "Animais comprados do governador"
+          "text": "Somente cordeiros primogênitos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "trazem um animal cego para sacrificar",
       "feedbackCorrect": "O texto lista cego, coxo e enfermo: ofertas ruins no altar.",
       "feedbackWrong": {
-        "a": "O texto denuncia o contrário: trazem o defeituoso.",
-        "c": "Não há menção a primogênitos neste versículo.",
-        "d": "O governador aparece como quem não aceitaria tal oferta."
+        "b": "O texto denuncia o contrário: trazem o defeituoso.",
+        "c": "O governador aparece como quem não aceitaria tal oferta.",
+        "d": "Não há menção a primogênitos neste versículo."
       },
       "hint": "Leia os animais citados na pergunta do Senhor.",
       "learningObjective": "Observar a qualidade das ofertas trazidas.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "santa"
+          "text": "eterna"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "eterna"
+          "text": "santa"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "a mesa do SENHOR é desprezível",
       "feedbackCorrect": "Eles afirmam que a mesa do Senhor é desprezível: aí está o desprezo do nome.",
       "feedbackWrong": {
-        "a": "O texto não chama a mesa de santa; chama de desprezível.",
-        "c": "Não há \"eterna\" neste versículo; a palavra é desprezível."
+        "a": "Não há \"eterna\" neste versículo; a palavra é desprezível.",
+        "c": "O texto não chama a mesa de santa; chama de desprezível."
       },
       "hint": "Veja a afirmação com que o Senhor responde à pergunta deles.",
       "learningObjective": "Lembrar como o povo trata a mesa do Senhor.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto sem relação com Deus"
+          "text": "Honra devida ao Senhor"
         },
         {
           "id": "b",
-          "text": "Honra devida ao Senhor"
+          "text": "Culto sem relação com Deus"
         },
         {
           "id": "c",
           "text": "Liberdade para qualquer oferta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "onde está a minha honra",
       "feedbackCorrect": "Se ele é Pai e Senhor, a pergunta é pela honra e pelo respeito.",
       "feedbackWrong": {
-        "a": "O texto parte da relação pai–filho e senhor–servo.",
+        "b": "O texto parte da relação pai–filho e senhor–servo.",
         "c": "A honra pedida exclui ofertas que desprezam o nome."
       },
       "hint": "Veja as duas perguntas do Senhor no versículo.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "fruto"
         },
         {
           "id": "b",
-          "text": "mesa"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "fruto"
+          "text": "mesa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas vocês a profanam",
       "feedbackCorrect": "\"Mas\" vira a página: o nome é grande, porém vocês profanam.",
       "feedbackWrong": {
-        "b": "\"Mesa\" é o objeto da profanação, não o marcador do contraste.",
-        "c": "\"Fruto\" descreve a oferta; o contraste começa com \"Mas\"."
+        "a": "\"Fruto\" descreve a oferta; o contraste começa com \"Mas\".",
+        "c": "\"Mesa\" é o objeto da profanação, não o marcador do contraste."
       },
       "hint": "Procure a palavra curta no início do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "Ofertas ruins levam o Senhor a rejeitar a oferta"
+          "text": "O governador decide o que Deus aceita"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "O governador decide o que Deus aceita"
+          "text": "Ofertas ruins levam o Senhor a rejeitar a oferta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "nem aceitarei da sua mão a oferta",
       "feedbackCorrect": "Depois de denunciar o coxo e o enfermo, o Senhor diz que não aceitará a oferta.",
       "feedbackWrong": {
         "a": "O texto não fala de fervor; fala de rejeição da oferta da mão deles.",
-        "c": "Acender o fogo inutilmente é criticado, não recomendado.",
-        "d": "O governador é comparação; quem rejeita é o Senhor."
+        "b": "O governador é comparação; quem rejeita é o Senhor.",
+        "c": "Acender o fogo inutilmente é criticado, não recomendado."
       },
       "hint": "Veja o que o Senhor diz sobre prazer e oferta em 1:10.",
       "learningObjective": "Relacionar ofertas ruins e rejeição do Senhor.",
@@ -637,24 +637,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Animal sem defeito"
-        },
-        {
-          "id": "b",
           "text": "Qualquer animal serve"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só o governador julga"
+        },
+        {
+          "id": "c",
+          "text": "Animal sem defeito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando oferecem o coxo ou o enfermo",
       "feedbackCorrect": "A lei pedia oferta sem defeito; Malaquias denuncia o contrário.",
       "feedbackWrong": {
-        "b": "Os dois textos rejeitam o defeituoso no altar.",
-        "c": "Quem define a oferta aceitável é o Senhor, não o governador."
+        "a": "Os dois textos rejeitam o defeituoso no altar.",
+        "b": "Quem define a oferta aceitável é o Senhor, não o governador."
       },
       "hint": "Compare o que cada texto exige do animal.",
       "learningObjective": "Relacionar a denúncia de Malaquias à lei da oferta.",
@@ -717,20 +717,20 @@
         },
         {
           "id": "b",
-          "text": "grande Rei"
+          "text": "rebanho"
         },
         {
           "id": "c",
-          "text": "rebanho"
+          "text": "grande Rei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque eu sou grande Rei",
       "feedbackCorrect": "Ele se apresenta como grande Rei: por isso a oferta defeituosa é insulto.",
       "feedbackWrong": {
         "a": "\"Enganador\" é quem é maldito, não quem o Senhor é.",
-        "c": "\"Rebanho\" é o lugar do animal; a identidade do Senhor vem depois."
+        "b": "\"Rebanho\" é o lugar do animal; a identidade do Senhor vem depois."
       },
       "hint": "Procure o que o Senhor diz de si depois de \"porque\".",
       "learningObjective": "Sustentar com o texto a identidade régia do Senhor.",
@@ -753,29 +753,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O nome do Senhor é grande; ofertas ruins o desprezam"
-        },
-        {
-          "id": "b",
           "text": "O Senhor já rejeitou para sempre o culto de Israel"
         },
         {
+          "id": "b",
+          "text": "O nome do Senhor é grande; ofertas ruins o desprezam"
+        },
+        {
           "id": "c",
-          "text": "Faltar animal bom justifica oferecer o defeituoso"
+          "text": "Desprezar a mesa não toca o nome de Deus"
         },
         {
           "id": "d",
-          "text": "Desprezar a mesa não toca o nome de Deus"
+          "text": "Faltar animal bom justifica oferecer o defeituoso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu sou grande Rei",
       "feedbackCorrect": "O nome é grande; oferecer o defeituoso é engano contra o grande Rei.",
       "feedbackWrong": {
-        "b": "Ele rejeita a oferta ruim, não anula o valor do seu nome.",
-        "c": "O enganador tem animal sadio e ainda assim oferece o defeituoso.",
-        "d": "Desde 1:6–7, mesa e nome estão ligados."
+        "a": "Ele rejeita a oferta ruim, não anula o valor do seu nome.",
+        "c": "Desde 1:6–7, mesa e nome estão ligados.",
+        "d": "O enganador tem animal sadio e ainda assim oferece o defeituoso."
       },
       "hint": "Compare o nome grande com a maldição ao enganador.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Siga a história: Malaquias, 1 Samuel 2:30 e Romanos 12:1."
       },
-      "hint": "Siga a ordem: denúncia, princípio e resposta cristã.",
+      "hint": "O respeito devido ao Pai se mostra no corpo oferecido.",
       "learningObjective": "Ver a honra a Deus como fio que atravessa a Bíblia.",
       "evidence": [
         "Malaquias 1:6",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "exaltam"
+          "text": "escondem"
         },
         {
           "id": "b",
@@ -854,7 +854,7 @@
         },
         {
           "id": "c",
-          "text": "escondem"
+          "text": "exaltam"
         }
       ],
       "correctOptionId": "b",
@@ -862,8 +862,8 @@
       "evidenceSpan": "ó sacerdotes que desprezam o meu nome",
       "feedbackCorrect": "O verbo é \"desprezam\": tratar o nome do Senhor como sem valor.",
       "feedbackWrong": {
-        "a": "O texto não diz que exaltam; diz que desprezam.",
-        "c": "Não há \"escondem\"; a acusação é desprezar o nome."
+        "a": "Não há \"escondem\"; a acusação é desprezar o nome.",
+        "c": "O texto não diz que exaltam; diz que desprezam."
       },
       "hint": "É o verbo ligado aos sacerdotes no vocativo.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Honrar quem honra"
-        },
-        {
-          "id": "b",
           "text": "Culto sem julgamento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sacerdotes acima de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Honrar quem honra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "onde está a minha honra",
       "feedbackCorrect": "Nos dois textos, a honra a Deus não é opcional para quem serve no culto.",
       "feedbackWrong": {
-        "b": "Os dois textos mostram que Deus julga o culto sem honra.",
-        "c": "O Senhor exige honra dos sacerdotes; eles não estão acima dele."
+        "a": "Os dois textos mostram que Deus julga o culto sem honra.",
+        "b": "O Senhor exige honra dos sacerdotes; eles não estão acima dele."
       },
       "hint": "Compare o que cada texto diz sobre honrar a Deus.",
       "learningObjective": "Ligar a pergunta de Malaquias ao princípio de 1 Samuel.",

@@ -196,7 +196,7 @@
       "feedbackWrong": {
         "true": "Releia: sobre a arca."
       },
-      "hint": "Onde se coloca o propiciatório?",
+      "hint": "Note a posição do propiciatório em relação à arca.",
       "learningObjective": "Observar a posição do propiciatório.",
       "evidence": [
         "Êxodo 25:21"
@@ -217,26 +217,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tabernáculo"
+          "text": "modelo"
         },
         {
           "id": "b",
-          "text": "modelo"
+          "text": "tabernáculo"
         },
         {
           "id": "c",
           "text": "monte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "de acordo com o modelo",
       "feedbackCorrect": "O padrão é o modelo.",
       "feedbackWrong": {
-        "a": "Tabernáculo é o que se levanta.",
+        "b": "Tabernáculo é o que se levanta.",
         "c": "Monte é o lugar."
       },
-      "hint": "O que foi mostrado no monte?",
+      "hint": "Observe segundo o que a construção deve seguir.",
       "learningObjective": "Identificar o modelo.",
       "evidence": [
         "Êxodo 26:30"
@@ -257,11 +257,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Abandonar o acampamento"
+          "text": "Esquecer o povo"
         },
         {
           "id": "b",
-          "text": "Esquecer o povo"
+          "text": "Habitar no meio deles"
         },
         {
           "id": "c",
@@ -269,17 +269,17 @@
         },
         {
           "id": "d",
-          "text": "Habitar no meio de Israel e ser o seu Deus"
+          "text": "Abandonar o acampamento"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "habitarei no meio dos filhos de Israel",
       "feedbackCorrect": "Ele habitará no meio deles.",
       "feedbackWrong": {
-        "a": "Há habitação.",
-        "b": "Será o seu Deus.",
-        "c": "Não fica no Egito."
+        "a": "Será o seu Deus.",
+        "c": "Não fica no Egito.",
+        "d": "Há habitação."
       },
       "hint": "Leia a promessa.",
       "learningObjective": "Observar a habitação.",
@@ -347,24 +347,24 @@
       "options": [
         {
           "id": "a",
-          "text": "jogo"
+          "text": "sinal"
         },
         {
           "id": "b",
-          "text": "muro"
+          "text": "jogo"
         },
         {
           "id": "c",
-          "text": "sinal"
+          "text": "muro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "é um sinal entre mim e vós",
       "feedbackCorrect": "É um sinal.",
       "feedbackWrong": {
-        "a": "O termo é sinal.",
-        "b": "Não é muro."
+        "b": "O termo é sinal.",
+        "c": "Não é muro."
       },
       "hint": "É um ___.",
       "learningObjective": "Lembrar o sinal.",
@@ -395,23 +395,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio eterno"
+          "text": "Encontro sobre o propiciatório"
         },
         {
           "id": "b",
-          "text": "Encontro sobre o propiciatório"
+          "text": "Silêncio eterno"
         },
         {
           "id": "c",
           "text": "Arca vazia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ali me encontrarei com você",
       "feedbackCorrect": "Ali Ele se encontra e fala.",
       "feedbackWrong": {
-        "a": "Há fala.",
+        "b": "Há fala.",
         "c": "Há encontro."
       },
       "hint": "Compare encontro e habitação.",
@@ -454,7 +454,7 @@
         "a": "Ombreiras sustentam.",
         "b": "Memória é o fim."
       },
-      "hint": "O que vai sobre os ombros?",
+      "hint": "Observe o que as pedras guardam dos filhos de Israel.",
       "learningObjective": "Identificar os nomes.",
       "evidence": [
         "Êxodo 28:12"
@@ -533,7 +533,7 @@
       "feedbackWrong": {
         "true": "Releia: fará separação."
       },
-      "hint": "O que o véu fará?",
+      "hint": "Repare na função do véu entre os dois lugares santos.",
       "learningObjective": "Compreender a separação.",
       "evidence": [
         "Êxodo 26:33"
@@ -554,26 +554,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sábados"
-        },
-        {
-          "id": "b",
           "text": "sinal"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "para"
+        },
+        {
+          "id": "c",
+          "text": "sábados"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que saibam que eu sou o Senhor",
       "feedbackCorrect": "\"Para\" introduz o propósito.",
       "feedbackWrong": {
-        "a": "Sábados é o que se guarda.",
-        "b": "Sinal é o nome."
+        "a": "Sinal é o nome.",
+        "c": "Sábados é o que se guarda."
       },
-      "hint": "Qual palavra precede \"que saibam\"?",
+      "hint": "Repare na finalidade de saber quem santifica.",
       "learningObjective": "Tocar o marcador de propósito.",
       "evidence": [
         "Êxodo 31:13"
@@ -594,31 +594,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Ali Ele se encontra e fala o que ordenar"
+          "text": "Ali o povo inventa deuses"
         },
         {
           "id": "b",
-          "text": "Ali os querubins substituem Deus"
-        },
-        {
-          "id": "c",
           "text": "Ali Moisés se cala para sempre"
         },
         {
+          "id": "c",
+          "text": "Ali os querubins substituem Deus"
+        },
+        {
           "id": "d",
-          "text": "Ali o povo inventa deuses"
+          "text": "Ali Ele se encontra e fala o que ordenar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "ali me encontrarei com você",
       "feedbackCorrect": "Encontro e fala no propiciatório.",
       "feedbackWrong": {
+        "a": "Não há invenção de deuses.",
         "b": "Deus fala.",
-        "c": "Deus fala.",
-        "d": "Não há invenção de deuses."
+        "c": "Deus fala."
       },
-      "hint": "O que Deus faz ali?",
+      "hint": "Repare no que acontece do alto do propiciatório.",
       "learningObjective": "Relacionar lugar e fala.",
       "evidence": [
         "Êxodo 25:22"
@@ -686,24 +686,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mistura"
-        },
-        {
-          "id": "b",
           "text": "venda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "separação"
+        },
+        {
+          "id": "c",
+          "text": "mistura"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fará separação",
       "feedbackCorrect": "Fará separação.",
       "feedbackWrong": {
-        "a": "Não mistura.",
-        "b": "O termo é separação."
+        "a": "O termo é separação.",
+        "c": "Não mistura."
       },
       "hint": "Fará ___.",
       "learningObjective": "Lembrar a função do véu.",
@@ -734,24 +734,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fazer conforme o modelo"
+          "text": "Quebrar as tábuas"
         },
         {
           "id": "b",
-          "text": "Recusar o monte"
+          "text": "Fazer conforme o modelo"
         },
         {
           "id": "c",
-          "text": "Quebrar as tábuas"
+          "text": "Recusar o monte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de acordo com o modelo",
       "feedbackCorrect": "Hebreus cita o modelo do monte.",
       "feedbackWrong": {
-        "b": "O modelo foi mostrado no monte.",
-        "c": "O elo é o modelo."
+        "a": "O elo é o modelo.",
+        "c": "O modelo foi mostrado no monte."
       },
       "hint": "Que ordem Hebreus lembra?",
       "learningObjective": "Relacionar modelo.",
@@ -794,7 +794,7 @@
         "a": "Senhor é quem age.",
         "c": "Egito é a origem."
       },
-      "hint": "Qual verbo segue \"para\"?",
+      "hint": "Note a finalidade de estar no meio do povo.",
       "learningObjective": "Tocar o propósito.",
       "evidence": [
         "Êxodo 29:46"
@@ -901,22 +901,22 @@
         },
         {
           "id": "b",
-          "text": "me encontrarei"
+          "text": "Israel"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "me encontrarei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ali me encontrarei com você",
       "feedbackCorrect": "\"Me encontrarei\" marca a promessa.",
       "feedbackWrong": {
         "a": "Querubins marcam o lugar.",
-        "c": "Israel recebe a ordem."
+        "b": "Israel recebe a ordem."
       },
-      "hint": "Qual verbo promete o encontro?",
+      "hint": "Note o que Deus diz que fará ali com Moisés.",
       "learningObjective": "Sustentar o encontro.",
       "evidence": [
         "Êxodo 25:22"
@@ -937,7 +937,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus quer habitar no meio do povo santificado"
+          "text": "Quer habitar no meio do povo"
         },
         {
           "id": "b",
@@ -1081,20 +1081,20 @@
         },
         {
           "id": "b",
-          "text": "Templo vazio"
+          "text": "Deus habita com o povo"
         },
         {
           "id": "c",
-          "text": "Deus habita com o povo"
+          "text": "Templo vazio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "habitarei no meio dos filhos de Israel",
       "feedbackCorrect": "Habitação une os textos.",
       "feedbackWrong": {
         "a": "O elo é habitar.",
-        "b": "Há habitação."
+        "c": "Há habitação."
       },
       "hint": "O que Deus faz com o povo?",
       "learningObjective": "Ligar habitação.",
@@ -1137,7 +1137,7 @@
         "a": "Tábuas são o suporte.",
         "c": "Monte é o lugar."
       },
-      "hint": "Quem escreveu?",
+      "hint": "Note a origem da escrita nas pedras do Testemunho.",
       "learningObjective": "Sustentar a origem divina.",
       "evidence": [
         "Êxodo 31:18"

@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "conhecida por Ele"
+          "text": "ama a Deus"
         },
         {
           "id": "b",
-          "text": "ama a Deus"
+          "text": "conhecida por Ele"
         },
         {
           "id": "c",
           "text": "alguém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "essa pessoa é conhecida por Ele",
       "feedbackCorrect": "Quem ama a Deus é conhecido por Ele: o centro não é o saber, é o amor.",
       "feedbackWrong": {
-        "b": "\"Ama a Deus\" é a condição; toque o que Deus faz em resposta.",
+        "a": "\"Ama a Deus\" é a condição; toque o que Deus faz em resposta.",
         "c": "\"Alguém\" é o sujeito; o que importa é o que Deus faz com quem ama."
       },
       "hint": "Procure o que Deus faz em relação a quem ama.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "prêmio"
-        },
-        {
-          "id": "b",
           "text": "exemplo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tropeço"
+        },
+        {
+          "id": "c",
+          "text": "prêmio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um tropeço para os fracos",
       "feedbackCorrect": "A liberdade sem cuidado vira tropeço: o fraco cai por causa do forte.",
       "feedbackWrong": {
-        "a": "Não há prêmio aqui; o risco é a liberdade virar tropeço.",
-        "b": "O texto não fala em exemplo; fala em tropeço para os fracos."
+        "a": "O texto não fala em exemplo; fala em tropeço para os fracos.",
+        "c": "Não há prêmio aqui; o risco é a liberdade virar tropeço."
       },
       "hint": "Olhe o fim do aviso de Paulo.",
       "learningObjective": "Lembrar que a liberdade não pode ser tropeço.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Todos sabem o mesmo"
+          "text": "Consciência fraca se contamina"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Consciência fraca se contamina"
+          "text": "Todos sabem o mesmo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a consciência deles, por ser fraca, se contamina",
       "feedbackCorrect": "Nem todos têm o conhecimento; a consciência fraca se contamina ao comer.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: nem todos têm esse conhecimento.",
-        "b": "O alimento não recomenda a Deus; o risco é contaminar a consciência."
+        "b": "O alimento não recomenda a Deus; o risco é contaminar a consciência.",
+        "c": "O texto diz o contrário: nem todos têm esse conhecimento."
       },
       "hint": "Veja o que acontece com a consciência fraca.",
       "learningObjective": "Ligar o versículo ao fato de que o fraco pode se contaminar.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Exige que o fraco mude a consciência já"
-        },
-        {
-          "id": "b",
-          "text": "Mostra que o saber correto basta para todos"
-        },
-        {
-          "id": "c",
           "text": "Anula a afirmação de que há um só Deus"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Exige que o fraco mude a consciência já"
+        },
+        {
+          "id": "c",
           "text": "Lembra que nem todos têm esse conhecimento"
+        },
+        {
+          "id": "d",
+          "text": "Mostra que o saber correto basta para todos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sabemos que o ídolo, por si mesmo, não é nada no mundo",
       "feedbackCorrect": "O \"sabemos\" é verdadeiro, mas 8:7 lembra: nem todos têm esse conhecimento.",
       "feedbackWrong": {
-        "a": "Paulo cuida do fraco; não manda forçar a consciência dele.",
-        "b": "8:7 diz que nem todos têm esse conhecimento.",
-        "c": "8:6 afirma um só Deus; 8:7 não anula isso."
+        "a": "8:6 afirma um só Deus; 8:7 não anula isso.",
+        "b": "Paulo cuida do fraco; não manda forçar a consciência dele.",
+        "d": "8:7 diz que nem todos têm esse conhecimento."
       },
       "hint": "Compare o \"sabemos\" com \"nem todos têm\".",
       "learningObjective": "Relacionar conhecimento verdadeiro e consciência fraca.",
@@ -591,26 +591,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
           "text": "Pois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Contudo"
+        },
+        {
+          "id": "c",
+          "text": "Assim"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Contudo, para nós há um só Deus",
       "feedbackCorrect": "\"Contudo\" marca o contraste: muitos se chamam deuses; para nós há um só.",
       "feedbackWrong": {
-        "a": "\"Assim\" abre 8:4; em 8:6 a palavra de contraste é \"Contudo\".",
-        "b": "\"Pois\" abre 8:5; a virada de 8:6 é \"Contudo\"."
+        "a": "\"Pois\" abre 8:5; a virada de 8:6 é \"Contudo\".",
+        "c": "\"Assim\" abre 8:4; em 8:6 a palavra de contraste é \"Contudo\"."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "Note o contraste com os muitos deuses do verso vizinho.",
       "learningObjective": "Notar o marcador que afirma o Deus único.",
       "evidence": [
         "1 Coríntios 8:6"
@@ -639,24 +639,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Liberdade sem limites"
-        },
-        {
-          "id": "b",
           "text": "Não destruir o irmão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Comida decide a salvação"
+        },
+        {
+          "id": "c",
+          "text": "Liberdade sem limites"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um tropeço para os fracos",
       "feedbackCorrect": "Nos dois textos, a liberdade não pode destruir o irmão pelo alimento.",
       "feedbackWrong": {
-        "a": "Paulo limita a liberdade pelo cuidado com o fraco.",
-        "c": "Em 8:8 o alimento não recomenda a Deus; o risco é o irmão."
+        "b": "Em 8:8 o alimento não recomenda a Deus; o risco é o irmão.",
+        "c": "Paulo limita a liberdade pelo cuidado com o fraco."
       },
       "hint": "Compare o que a liberdade pode fazer ao irmão.",
       "learningObjective": "Relacionar cuidado com o fraco em Paulo.",
@@ -716,7 +716,7 @@
       "options": [
         {
           "id": "a",
-          "text": "se comemos"
+          "text": "não nos recomenda"
         },
         {
           "id": "b",
@@ -724,16 +724,16 @@
         },
         {
           "id": "c",
-          "text": "não nos recomenda"
+          "text": "se comemos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o alimento não nos recomenda a Deus",
       "feedbackCorrect": "Comer ou não comer não recomenda a Deus: o centro é o amor, não o menu.",
       "feedbackWrong": {
-        "a": "\"Se comemos\" introduz o contraste; a tese é que o alimento não recomenda.",
-        "b": "\"Nada nos falta\" é o outro lado; a chave é \"não nos recomenda\"."
+        "b": "\"Nada nos falta\" é o outro lado; a chave é \"não nos recomenda\".",
+        "c": "\"Se comemos\" introduz o contraste; a tese é que o alimento não recomenda."
       },
       "hint": "Procure o que o alimento não faz perante Deus.",
       "learningObjective": "Sustentar que o alimento não recomenda a Deus.",
@@ -756,7 +756,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A mesa do ídolo é indiferente para todos"
+          "text": "Quem sabe mais pode ignorar a consciência fraca"
         },
         {
           "id": "b",
@@ -768,7 +768,7 @@
         },
         {
           "id": "d",
-          "text": "Quem sabe mais pode ignorar a consciência fraca"
+          "text": "A mesa do ídolo é indiferente para todos"
         }
       ],
       "correctOptionId": "b",
@@ -776,9 +776,9 @@
       "evidenceSpan": "a sua liberdade não se torne, de algum modo, um tropeço para os fracos",
       "feedbackCorrect": "Saber sem amor incha; amor edifica e protege o fraco da queda.",
       "feedbackWrong": {
-        "a": "8:7: a consciência fraca se contamina; não é indiferente para todos.",
+        "a": "Essa é leitura errada: Paulo manda cuidar do tropeço.",
         "c": "8:8 diz que o alimento não recomenda a Deus.",
-        "d": "Essa é leitura errada: Paulo manda cuidar do tropeço."
+        "d": "8:7: a consciência fraca se contamina; não é indiferente para todos."
       },
       "hint": "Compare cada opção com 8:1 e 8:9.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -848,7 +848,7 @@
       "options": [
         {
           "id": "a",
-          "text": "incha"
+          "text": "julga"
         },
         {
           "id": "b",
@@ -856,7 +856,7 @@
         },
         {
           "id": "c",
-          "text": "julga"
+          "text": "incha"
         }
       ],
       "correctOptionId": "b",
@@ -864,8 +864,8 @@
       "evidenceSpan": "mas o amor edifica",
       "feedbackCorrect": "O amor edifica: constrói pessoas, em vez de inchá-las de saber.",
       "feedbackWrong": {
-        "a": "\"Incha\" é o efeito do saber, não do amor.",
-        "c": "\"Julga\" aparece em 8:2; o verbo do amor em 8:1 é \"edifica\"."
+        "a": "\"Julga\" aparece em 8:2; o verbo do amor em 8:1 é \"edifica\".",
+        "c": "\"Incha\" é o efeito do saber, não do amor."
       },
       "hint": "É o verbo oposto a \"incha\".",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -900,20 +900,20 @@
         },
         {
           "id": "b",
-          "text": "Liberdade para servir"
+          "text": "Saber acima do amor"
         },
         {
           "id": "c",
-          "text": "Saber acima do amor"
+          "text": "Liberdade para servir"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas o amor edifica",
       "feedbackCorrect": "Nos dois textos, a liberdade cristã se mede pelo serviço e pelo amor.",
       "feedbackWrong": {
         "a": "Em 8:4 o ídolo, por si, não é nada.",
-        "c": "Paulo contrapõe saber que incha a amor que edifica."
+        "b": "Paulo contrapõe saber que incha a amor que edifica."
       },
       "hint": "Veja para que serve a liberdade em Gálatas.",
       "learningObjective": "Ligar edificação pelo amor à liberdade que serve.",

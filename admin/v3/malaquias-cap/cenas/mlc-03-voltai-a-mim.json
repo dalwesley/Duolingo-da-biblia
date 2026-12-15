@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "dízimos"
         },
         {
           "id": "b",
-          "text": "dízimos"
+          "text": "homem"
         },
         {
           "id": "c",
           "text": "nação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Nos dízimos e nas ofertas",
       "feedbackCorrect": "O roubo está nos dízimos e nas ofertas.",
       "feedbackWrong": {
-        "a": "\"Homem\" abre a pergunta; a resposta do Senhor é dízimos e ofertas.",
+        "b": "\"Homem\" abre a pergunta; a resposta do Senhor é dízimos e ofertas.",
         "c": "A nação aparece em 3:9; aqui o ponto são os dízimos."
       },
       "hint": "Veja a resposta final do Senhor no versículo.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque o Senhor não muda"
+          "text": "Porque as nações os protegem"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Porque as nações os protegem"
+          "text": "Porque o templo está completo"
         },
         {
           "id": "d",
-          "text": "Porque o templo está completo"
+          "text": "Porque o Senhor não muda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "eu, o Senhor, não mudo; por isso",
       "feedbackCorrect": "O Senhor não muda; por isso Jacó não é consumido.",
       "feedbackWrong": {
+        "a": "Não há proteção das nações neste versículo.",
         "b": "O texto ainda os acusa de roubo nos dízimos.",
-        "c": "Não há proteção das nações neste versículo.",
-        "d": "A razão dada é a imutabilidade do Senhor."
+        "c": "A razão dada é a imutabilidade do Senhor."
       },
       "hint": "Leia a primeira afirmação e o \"por isso\".",
       "learningObjective": "Observar a razão da preservação de Jacó.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Retornem"
-        },
-        {
-          "id": "b",
           "text": "Escondam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Adiem"
+        },
+        {
+          "id": "c",
+          "text": "Retornem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Retornem para mim, e eu retornarei para vocês",
       "feedbackCorrect": "O chamado é \"Retornem\": voltar ao Senhor que também retorna.",
       "feedbackWrong": {
-        "b": "O texto não manda esconder; manda retornar.",
-        "c": "Não há adiamento; o Senhor chama a retornar."
+        "a": "O texto não manda esconder; manda retornar.",
+        "b": "Não há adiamento; o Senhor chama a retornar."
       },
       "hint": "Procure o imperativo no meio do versículo.",
       "learningObjective": "Lembrar o verbo do chamado ao retorno.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Fidelidade nos dízimos"
+          "text": "Bênção sem qualquer prova"
         },
         {
           "id": "c",
-          "text": "Bênção sem qualquer prova"
+          "text": "Fidelidade nos dízimos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
       "feedbackCorrect": "Trazer os dízimos é parte concreta do retorno ao Senhor.",
       "feedbackWrong": {
         "a": "O texto exige ação concreta na casa do tesouro.",
-        "c": "O Senhor diz \"provai-me nisto\", não bênção sem prova."
+        "b": "O Senhor diz \"provai-me nisto\", não bênção sem prova."
       },
       "hint": "Veja o que deve ser trazido à casa do tesouro.",
       "learningObjective": "Ligar 3:10 à fidelidade do retorno.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
-        },
-        {
-          "id": "b",
           "text": "por isso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por isso, vocês, ó filhos de Jacó, não serão consumidos",
       "feedbackCorrect": "\"Por isso\" liga a imutabilidade do Senhor à preservação de Jacó.",
       "feedbackWrong": {
-        "a": "\"Porque\" abre a causa; o resultado vem em \"por isso\".",
-        "c": "\"Senhor\" é quem não muda; o marcador do resultado é \"por isso\"."
+        "b": "\"Senhor\" é quem não muda; o marcador do resultado é \"por isso\".",
+        "c": "\"Porque\" abre a causa; o resultado vem em \"por isso\"."
       },
       "hint": "Procure as duas palavras depois do ponto e vírgula.",
       "learningObjective": "Reconhecer o marcador de resultado.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignora o roubo e fala só de bênção"
+          "text": "Responde ao roubo mandando trazer os dízimos"
         },
         {
           "id": "b",
-          "text": "Responde ao roubo com o chamado a trazer os dízimos"
+          "text": "Transfere o dízimo só para as nações"
         },
         {
           "id": "c",
-          "text": "Anula os dízimos como prática antiga"
+          "text": "Ignora o roubo e fala só de bênção"
         },
         {
           "id": "d",
-          "text": "Transfere o dízimo só para as nações"
+          "text": "Anula os dízimos como prática antiga"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
       "feedbackCorrect": "Acusados de roubo nos dízimos, são chamados a trazê-los de volta.",
       "feedbackWrong": {
-        "a": "A bênção vem depois da ordem de trazer os dízimos.",
-        "c": "O texto reforça os dízimos, não os anula.",
-        "d": "A casa do tesouro é a do Senhor, no meio do povo."
+        "b": "A casa do tesouro é a do Senhor, no meio do povo.",
+        "c": "A bênção vem depois da ordem de trazer os dízimos.",
+        "d": "O texto reforça os dízimos, não os anula."
       },
       "hint": "Compare o que falta em 3:8 com o que se manda em 3:10.",
       "learningObjective": "Relacionar acusação e chamado prático.",
@@ -643,11 +643,11 @@
         },
         {
           "id": "b",
-          "text": "Fim do culto em Judá"
+          "text": "Imposto só aos estrangeiros"
         },
         {
           "id": "c",
-          "text": "Imposto só aos estrangeiros"
+          "text": "Fim do culto em Judá"
         }
       ],
       "correctOptionId": "a",
@@ -655,8 +655,8 @@
       "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
       "feedbackCorrect": "Nos dois textos, os dízimos voltam à casa do tesouro.",
       "feedbackWrong": {
-        "b": "Os textos reforçam o cuidado da casa, não o fim do culto.",
-        "c": "O foco é o povo trazer o que é do Senhor."
+        "b": "O foco é o povo trazer o que é do Senhor.",
+        "c": "Os textos reforçam o cuidado da casa, não o fim do culto."
       },
       "hint": "Compare o destino dos dízimos em cada texto.",
       "learningObjective": "Relacionar Malaquias e Neemias sobre os dízimos.",
@@ -694,7 +694,7 @@
       "feedbackWrong": {
         "true": "O texto aponta dízimos e ofertas como o ponto do retorno."
       },
-      "hint": "Veja a resposta à pergunta \"Em que devemos retornar?\".",
+      "hint": "O roubo nos dízimos mostra que voltar tem prática.",
       "learningObjective": "Interpretar o retorno como fidelidade concreta.",
       "evidence": [
         "Malaquias 3:8–10"
@@ -715,7 +715,7 @@
       "options": [
         {
           "id": "a",
-          "text": "casa do tesouro"
+          "text": "mantimento"
         },
         {
           "id": "b",
@@ -723,7 +723,7 @@
         },
         {
           "id": "c",
-          "text": "mantimento"
+          "text": "casa do tesouro"
         }
       ],
       "correctOptionId": "b",
@@ -731,8 +731,8 @@
       "evidenceSpan": "abrir as janelas do céu",
       "feedbackCorrect": "As janelas do céu e a bênção sem medida são a promessa após a prova.",
       "feedbackWrong": {
-        "a": "A casa do tesouro é o destino dos dízimos, não a imagem da bênção.",
-        "c": "\"Mantimento\" é o propósito na casa; a bênção abundante está nas janelas."
+        "a": "\"Mantimento\" é o propósito na casa; a bênção abundante está nas janelas.",
+        "c": "A casa do tesouro é o destino dos dízimos, não a imagem da bênção."
       },
       "hint": "Procure o que o Senhor promete abrir.",
       "learningObjective": "Sustentar com o texto a promessa de bênção.",
@@ -763,11 +763,11 @@
         },
         {
           "id": "c",
-          "text": "Bênção vem sem qualquer prova de fidelidade"
+          "text": "Retorno é só palavra, sem dízimos"
         },
         {
           "id": "d",
-          "text": "Retorno é só palavra, sem dízimos"
+          "text": "Bênção vem sem qualquer prova de fidelidade"
         }
       ],
       "correctOptionId": "a",
@@ -776,8 +776,8 @@
       "feedbackCorrect": "O Senhor não muda; chama a retornar com fidelidade concreta.",
       "feedbackWrong": {
         "b": "Ele não muda; por isso Jacó não é consumido.",
-        "c": "Ele diz \"provai-me nisto\" após trazer os dízimos.",
-        "d": "A resposta ao \"em que retornar\" aponta dízimos e ofertas."
+        "c": "A resposta ao \"em que retornar\" aponta dízimos e ofertas.",
+        "d": "Ele diz \"provai-me nisto\" após trazer os dízimos."
       },
       "hint": "Una a imutabilidade, o chamado e os dízimos.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -823,7 +823,7 @@
       "feedbackWrong": {
         "default": "Siga: Deuteronômio, Malaquias e 2 Coríntios."
       },
-      "hint": "Siga a ordem: lei, profeta e carta.",
+      "hint": "O tesouro do céu responde a quem enche a casa.",
       "learningObjective": "Ver a provisão de Deus como fio bíblico.",
       "evidence": [
         "Deuteronômio 28:12",
@@ -847,23 +847,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mantimento"
+          "text": "exércitos"
         },
         {
           "id": "b",
-          "text": "exércitos"
+          "text": "mantimento"
         },
         {
           "id": "c",
           "text": "nações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que haja mantimento na minha casa",
       "feedbackCorrect": "O propósito é haver mantimento na casa do Senhor.",
       "feedbackWrong": {
-        "b": "\"Exércitos\" faz parte do título do Senhor, não do propósito da casa.",
+        "a": "\"Exércitos\" faz parte do título do Senhor, não do propósito da casa.",
         "c": "As nações aparecem em 3:12; aqui o propósito é o mantimento."
       },
       "hint": "Veja o que deve haver na casa depois de \"para que\".",
@@ -895,7 +895,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Graça abundante de Deus"
+          "text": "Bênção só para reis"
         },
         {
           "id": "b",
@@ -903,16 +903,16 @@
         },
         {
           "id": "c",
-          "text": "Bênção só para reis"
+          "text": "Graça abundante de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bênção sem medida",
       "feedbackCorrect": "Os dois textos apontam a generosidade de Deus que sobra para toda boa obra.",
       "feedbackWrong": {
-        "b": "Os textos falam de abundância, não de escassez permanente.",
-        "c": "A promessa alcança o povo que prova o Senhor, não só reis."
+        "a": "A promessa alcança o povo que prova o Senhor, não só reis.",
+        "b": "Os textos falam de abundância, não de escassez permanente."
       },
       "hint": "Compare a abundância prometida em cada texto.",
       "learningObjective": "Ligar as janelas do céu à graça abundante.",

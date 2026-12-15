@@ -209,7 +209,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o Senhor"
+          "text": "Vinde"
         },
         {
           "id": "b",
@@ -217,16 +217,16 @@
         },
         {
           "id": "c",
-          "text": "Vinde"
+          "text": "o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sabiam que era o Senhor",
       "feedbackCorrect": "Eles não perguntam quem é, porque já sabiam que era o Senhor.",
       "feedbackWrong": {
-        "b": "Os discípulos são quem sabia; o nome de quem eles reconheceram vem no fim.",
-        "c": "Vinde é o convite para comer, não quem eles reconheceram."
+        "a": "Vinde é o convite para comer, não quem eles reconheceram.",
+        "b": "Os discípulos são quem sabia; o nome de quem eles reconheceram vem no fim."
       },
       "hint": "Procure o nome no fim da frase, depois de sabiam.",
       "learningObjective": "Identificar quem os discípulos reconheceram à mesa.",
@@ -253,25 +253,25 @@
         },
         {
           "id": "b",
-          "text": "Ele celebrou a repetição da pergunta"
+          "text": "Ele passou a pergunta a outro"
         },
         {
           "id": "c",
-          "text": "Ele se entristeceu com a pergunta"
+          "text": "Ele celebrou a repetição da pergunta"
         },
         {
           "id": "d",
-          "text": "Ele passou a pergunta a outro"
+          "text": "Ele se entristeceu com a pergunta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Simão se entristeceu",
       "feedbackCorrect": "O texto diz que Simão se entristeceu quando a pergunta veio pela terceira vez.",
       "feedbackWrong": {
         "a": "Ele não se cala; responde que Jesus sabe todas as coisas.",
-        "b": "Não há celebração aqui; o texto diz que Simão se entristeceu.",
-        "d": "A pergunta continua com Pedro; ele não a passa a outro."
+        "b": "A pergunta continua com Pedro; ele não a passa a outro.",
+        "c": "Não há celebração aqui; o texto diz que Simão se entristeceu."
       },
       "hint": "Veja a reação de Simão logo depois da pergunta.",
       "learningObjective": "Observar a reação de Simão à terceira pergunta.",
@@ -339,7 +339,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vinho"
+          "text": "peixe"
         },
         {
           "id": "b",
@@ -347,7 +347,7 @@
         },
         {
           "id": "c",
-          "text": "peixe"
+          "text": "vinho"
         }
       ],
       "correctOptionId": "b",
@@ -355,8 +355,8 @@
       "evidenceSpan": "pegou o pão",
       "feedbackCorrect": "Ele pegou o pão e o ofereceu, da mesma forma que fez com o peixe.",
       "feedbackWrong": {
-        "a": "Vinho caberia na frase, mas o texto diz que ele pegou o pão.",
-        "c": "O peixe é a comparação; o que ele pegou e ofereceu nesta frase é o pão."
+        "a": "O peixe é a comparação; o que ele pegou e ofereceu nesta frase é o pão.",
+        "c": "Vinho caberia na frase, mas o texto diz que ele pegou o pão."
       },
       "hint": "Veja o alimento que ele pega antes de oferecer.",
       "learningObjective": "Lembrar o que Jesus pegou e ofereceu na refeição.",
@@ -462,24 +462,24 @@
       "options": [
         {
           "id": "a",
-          "text": "verdade"
-        },
-        {
-          "id": "b",
           "text": "jovem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mas"
+        },
+        {
+          "id": "c",
+          "text": "verdade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas quando fores velho",
       "feedbackCorrect": "Mas vira a cena: na velhice, outro o levará para onde ele não deseja.",
       "feedbackWrong": {
-        "a": "Verdade abre o anúncio solene; o contraste entre as idades vem depois.",
-        "b": "Jovem nomeia a primeira fase; a virada está na palavra curta entre elas."
+        "a": "Jovem nomeia a primeira fase; a virada está na palavra curta entre elas.",
+        "c": "Verdade abre o anúncio solene; o contraste entre as idades vem depois."
       },
       "hint": "Procure a palavra curta depois do ponto e vírgula.",
       "learningObjective": "Reconhecer a palavra que marca o contraste em João 21:18.",
@@ -502,29 +502,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Desde jovem outro já o conduzia"
-        },
-        {
-          "id": "b",
-          "text": "Outro o levará para onde ele não quer"
-        },
-        {
-          "id": "c",
           "text": "O anúncio fala só de quem o veste"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Na velhice ele anda para onde quiser"
+        },
+        {
+          "id": "c",
+          "text": "Outro o levará para onde ele não quer"
+        },
+        {
+          "id": "d",
+          "text": "Desde jovem outro já o conduzia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "te levará para onde não desejas",
       "feedbackCorrect": "O contraste mostra a virada: na velhice, outro o leva para onde ele não deseja.",
       "feedbackWrong": {
-        "a": "O texto diz que, jovem, ele andava para onde queria, sem ser levado.",
-        "c": "O anúncio não para na veste; outro também o leva para onde ele não deseja.",
-        "d": "Isso descreve a juventude, quando ele andava para onde queria."
+        "a": "O anúncio não para na veste; outro também o leva para onde ele não deseja.",
+        "b": "Isso descreve a juventude, quando ele andava para onde queria.",
+        "d": "O texto diz que, jovem, ele andava para onde queria, sem ser levado."
       },
       "hint": "Compare o que ele fazia jovem com o que outro fará depois.",
       "learningObjective": "Relacionar a juventude livre e a velhice conduzida em João 21:18.",
@@ -640,24 +640,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedro substitui o Pastor"
+          "text": "O pão substitui o rebanho"
         },
         {
           "id": "b",
-          "text": "Ovelhas do bom Pastor"
+          "text": "Pedro substitui o Pastor"
         },
         {
           "id": "c",
-          "text": "O pão substitui o rebanho"
+          "text": "Ovelhas do bom Pastor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Apascenta as minhas ovelhas",
       "feedbackCorrect": "Jesus, o bom Pastor, chama Pedro a cuidar de ovelhas que continuam dele.",
       "feedbackWrong": {
-        "a": "Pedro recebe um serviço; quem entrega a vida pelas ovelhas continua sendo Jesus.",
-        "c": "O pão é da refeição; a ponte entre os textos é o rebanho do Pastor."
+        "a": "O pão é da refeição; a ponte entre os textos é o rebanho do Pastor.",
+        "b": "Pedro recebe um serviço; quem entrega a vida pelas ovelhas continua sendo Jesus."
       },
       "hint": "Compare de quem são as ovelhas nos dois textos.",
       "learningObjective": "Relacionar o chamado de Pedro ao Pastor que dá a vida pelas ovelhas.",
@@ -716,7 +716,7 @@
       "options": [
         {
           "id": "a",
-          "text": "glorificaria"
+          "text": "tipo de morte"
         },
         {
           "id": "b",
@@ -724,16 +724,16 @@
         },
         {
           "id": "c",
-          "text": "tipo de morte"
+          "text": "glorificaria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele glorificaria a Deus",
       "feedbackCorrect": "O texto diz o sentido dessa morte: com ela Pedro glorificaria a Deus.",
       "feedbackWrong": {
-        "b": "Segue-me é o chamado depois; o sentido da morte está no verbo anterior.",
-        "c": "Tipo de morte nomeia o anúncio; o que ela faz em relação a Deus vem em seguida."
+        "a": "Tipo de morte nomeia o anúncio; o que ela faz em relação a Deus vem em seguida.",
+        "b": "Segue-me é o chamado depois; o sentido da morte está no verbo anterior."
       },
       "hint": "Procure o verbo que liga a morte a Deus.",
       "learningObjective": "Sustentar com o texto que a morte anunciada glorifica a Deus.",
@@ -756,7 +756,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A pergunta abre o cuidado das ovelhas de Jesus"
+          "text": "A tristeza de Pedro anula a resposta de amor"
         },
         {
           "id": "b",
@@ -764,21 +764,21 @@
         },
         {
           "id": "c",
-          "text": "A tristeza de Pedro anula a resposta de amor"
+          "text": "A pergunta humilha Pedro e lhe fecha o serviço"
         },
         {
           "id": "d",
-          "text": "A pergunta humilha Pedro e lhe fecha o serviço"
+          "text": "A pergunta abre o cuidado das ovelhas de Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Apascenta as minhas ovelhas",
       "feedbackCorrect": "Mesmo na terceira vez, a pergunta termina no cuidado das ovelhas de Jesus.",
       "feedbackWrong": {
+        "a": "Ele responde que ama, e Jesus confirma o chamado em seguida.",
         "b": "Jesus diz minhas ovelhas; o rebanho não passa a ser de Pedro.",
-        "c": "Ele responde que ama, e Jesus confirma o chamado em seguida.",
-        "d": "A tristeza não fecha a porta: Jesus ainda lhe entrega as ovelhas."
+        "c": "A tristeza não fecha a porta: Jesus ainda lhe entrega as ovelhas."
       },
       "hint": "Veja o que Jesus diz logo depois da resposta de Pedro.",
       "learningObjective": "Escolher a leitura que João 21:17 sustenta sobre a terceira pergunta.",
@@ -848,23 +848,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Conta"
+          "text": "Apascenta"
         },
         {
           "id": "b",
-          "text": "Apascenta"
+          "text": "Conta"
         },
         {
           "id": "c",
           "text": "Esconde"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Apascenta as minhas ovelhas",
       "feedbackCorrect": "Apascenta é o chamado: cuidar das ovelhas que Jesus chama de minhas.",
       "feedbackWrong": {
-        "a": "Contar caberia na frase, mas não é o verbo que Jesus usa aqui.",
+        "b": "Contar caberia na frase, mas não é o verbo que Jesus usa aqui.",
         "c": "Esconder caberia na frase, mas Jesus entrega um cuidado, não um ocultamento."
       },
       "hint": "É o verbo logo antes de as minhas ovelhas.",
@@ -900,20 +900,20 @@
         },
         {
           "id": "b",
-          "text": "O seguir prometido depois"
+          "text": "Pedro segue outro discípulo"
         },
         {
           "id": "c",
-          "text": "Pedro segue outro discípulo"
+          "text": "O seguir prometido depois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Segue-me",
       "feedbackCorrect": "Na ceia, o seguir ficava para depois; agora Jesus diz segue-me, até a morte.",
       "feedbackWrong": {
         "a": "Isso vale na ceia, naquele momento; João 21 mostra o seguir que ficara para depois.",
-        "c": "Nenhum dos dois textos manda Pedro seguir o outro discípulo."
+        "b": "Nenhum dos dois textos manda Pedro seguir o outro discípulo."
       },
       "hint": "Veja quando Jesus diz que Pedro poderia segui-lo.",
       "learningObjective": "Ligar o segue-me de João 21:19 ao seguir que Jesus havia deixado para depois.",

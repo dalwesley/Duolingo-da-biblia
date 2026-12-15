@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "trama"
+          "text": "príncipe"
         },
         {
           "id": "b",
-          "text": "príncipe"
+          "text": "trama"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "o juiz aceita suborno",
       "feedbackCorrect": "O juiz aceita suborno.",
       "feedbackWrong": {
-        "a": "A trama é o resultado conjunto, não o objeto do juiz.",
-        "b": "O príncipe exige condenação; não é o que o juiz aceita."
+        "a": "O príncipe exige condenação; não é o que o juiz aceita.",
+        "b": "A trama é o resultado conjunto, não o objeto do juiz."
       },
       "hint": "Procure o objeto após aceita.",
       "learningObjective": "Identificar a corrupção do juiz.",
@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A casa do profeta"
+          "text": "O homem justo"
         },
         {
           "id": "b",
-          "text": "Todo o suborno"
+          "text": "A casa do profeta"
         },
         {
           "id": "c",
-          "text": "O homem justo"
+          "text": "Todo o suborno"
         },
         {
           "id": "d",
           "text": "Toda a violência"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Já desapareceu o homem justo da terra",
       "feedbackCorrect": "Desapareceu o homem justo; não há quem seja reto.",
       "feedbackWrong": {
-        "a": "O texto não fala do desaparecimento da casa do profeta.",
-        "b": "O suborno aparece em 7:3.",
+        "b": "O texto não fala do desaparecimento da casa do profeta.",
+        "c": "O suborno aparece em 7:3.",
         "d": "O texto ainda descreve armadilhas e sangue."
       },
       "hint": "Veja o início do versículo.",
@@ -592,22 +592,22 @@
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "Talvez"
         },
         {
           "id": "c",
-          "text": "Talvez"
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque o filho desconsidera o pai",
       "feedbackCorrect": "\"Porque\" introduz a razão familiar da crise.",
       "feedbackWrong": {
         "a": "\"Nunca\" não é a primeira palavra.",
-        "c": "\"Talvez\" não abre 7:6."
+        "b": "\"Talvez\" não abre 7:6."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "O filho despreza o pai e a casa vira inimiga.",
       "learningObjective": "Lembrar o marcador de causa em 7:6.",
       "evidence": [
         "Miqueias 7:6"
@@ -636,23 +636,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar só no amigo"
+          "text": "Esperar em Deus"
         },
         {
           "id": "b",
-          "text": "Esperar em Deus"
+          "text": "Confiar só no amigo"
         },
         {
           "id": "c",
           "text": "Desistir da oração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esperarei no Deus da minha salvação",
       "feedbackCorrect": "Nos dois textos, a alma é chamada a esperar em Deus.",
       "feedbackWrong": {
-        "a": "7:5 manda não confiar no amigo.",
+        "b": "7:5 manda não confiar no amigo.",
         "c": "Os textos apontam espera, não desistência."
       },
       "hint": "Compare a espera em Deus.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
-        },
-        {
-          "id": "b",
           "text": "esperarei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ouvirá"
+        },
+        {
+          "id": "c",
+          "text": "salvação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esperarei no Deus da minha salvação",
       "feedbackCorrect": "O verbo é esperarei.",
       "feedbackWrong": {
-        "a": "\"Salvação\" é o conteúdo da espera, não o verbo.",
-        "c": "\"Ouvirá\" é a certeza final, não o verbo da espera."
+        "b": "\"Ouvirá\" é a certeza final, não o verbo da espera.",
+        "c": "\"Salvação\" é o conteúdo da espera, não o verbo."
       },
       "hint": "Procure o verbo após \"e\".",
       "learningObjective": "Sustentar com o texto a espera fiel.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O justo olha para o Senhor quando a confiança humana falha"
+          "text": "Basta confiar no amigo da casa"
         },
         {
           "id": "b",
-          "text": "Esperar em Deus não inclui ser ouvido"
-        },
-        {
-          "id": "c",
           "text": "Príncipe e juiz resolvem a crise com suborno"
         },
         {
+          "id": "c",
+          "text": "O justo olha para o Senhor quando a confiança falha"
+        },
+        {
           "id": "d",
-          "text": "Basta confiar no amigo da casa"
+          "text": "Esperar em Deus não inclui ser ouvido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "meu Deus me ouvirá",
       "feedbackCorrect": "Quando ninguém é de confiança, o justo espera o Deus que ouve.",
       "feedbackWrong": {
-        "b": "7:7 afirma: meu Deus me ouvirá.",
-        "c": "7:3 denuncia essa corrupção.",
-        "d": "7:5–6 desaconselham essa confiança."
+        "a": "7:5–6 desaconselham essa confiança.",
+        "b": "7:3 denuncia essa corrupção.",
+        "d": "7:7 afirma: meu Deus me ouvirá."
       },
       "hint": "Compare cada opção com 7:5–7.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -844,11 +844,11 @@
       "options": [
         {
           "id": "a",
-          "text": "famoso"
+          "text": "rico"
         },
         {
           "id": "b",
-          "text": "rico"
+          "text": "famoso"
         },
         {
           "id": "c",
@@ -860,8 +860,8 @@
       "evidenceSpan": "desapareceu o homem justo da terra",
       "feedbackCorrect": "O homem justo desapareceu da terra.",
       "feedbackWrong": {
-        "a": "\"Famoso\" não aparece no versículo.",
-        "b": "\"Rico\" não é a palavra de 7:2."
+        "a": "\"Rico\" não é a palavra de 7:2.",
+        "b": "\"Famoso\" não aparece no versículo."
       },
       "hint": "É o adjetivo após \"homem\".",
       "learningObjective": "Lembrar o termo do justo ausente.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar no suborno"
+          "text": "Esperar no Senhor"
         },
         {
           "id": "b",
-          "text": "Esperar no Senhor"
+          "text": "Confiar no suborno"
         },
         {
           "id": "c",
           "text": "Desistir da salvação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esperarei no Deus da minha salvação",
       "feedbackCorrect": "Nos dois textos, a esperança se firma no Senhor.",
       "feedbackWrong": {
-        "a": "O suborno é denunciado, não recomendado.",
+        "b": "O suborno é denunciado, não recomendado.",
         "c": "Os textos afirmam esperança."
       },
       "hint": "Compare a espera no Senhor.",

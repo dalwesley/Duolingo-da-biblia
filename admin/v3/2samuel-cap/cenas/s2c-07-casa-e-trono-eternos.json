@@ -201,26 +201,26 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
+          "text": "trono"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "nome"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "casa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "trono",
       "feedbackCorrect": "Isso: \"trono\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que o Senhor promete firmar para o reino.",
       "learningObjective": "Identificar ovelhas.",
       "evidence": [
         "2 Samuel 7:13"
@@ -398,7 +398,7 @@
         "a": "Há promessa.",
         "c": "Há eternidade."
       },
-      "hint": "Por quanto tempo?",
+      "hint": "Veja a duração da casa prometida.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 7:16"
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "false": "O trecho está no versículo."
       },
-      "hint": "Compare com o palco.",
+      "hint": "Veja o que Deus diz que não vai retirar.",
       "learningObjective": "Ver a misericórdia firme.",
       "evidence": [
         "2 Samuel 7:15"
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Minha"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "Minha"
         },
         {
           "id": "c",
           "text": "apartará"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porém",
       "feedbackCorrect": "Isso: \"porém\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "\"Minha\" está no versículo, mas não responde à pergunta.",
+        "b": "\"Minha\" está no versículo, mas não responde à pergunta.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que opõe Davi a Saul na misericórdia.",
       "learningObjective": "Tocar o porém.",
       "evidence": [
         "2 Samuel 7:15"
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Negou a casa a Davi"
-        },
-        {
-          "id": "b",
           "text": "Tirou o trono de Israel"
         },
         {
+          "id": "b",
+          "text": "Negou a casa a Davi"
+        },
+        {
           "id": "c",
-          "text": "Tirou das ovelhas para que fosse príncipe"
+          "text": "Deixou nas ovelhas para sempre"
         },
         {
           "id": "d",
-          "text": "Deixou nas ovelhas para sempre"
+          "text": "Tirou das ovelhas para ser príncipe"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que fosses príncipe sobre o meu povo",
       "feedbackCorrect": "Propósito do chamado.",
       "feedbackWrong": {
-        "a": "Há casa prometida.",
-        "b": "Há príncipe.",
-        "d": "Há chamado."
+        "a": "Há príncipe.",
+        "b": "Há casa prometida.",
+        "c": "Há chamado."
       },
       "hint": "Leia o para que.",
       "learningObjective": "Compreender o propósito.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelas ovelhas."
       },
-      "hint": "O que fecha a promessa?",
+      "hint": "Veja o que o passado de pastor provoca na promessa.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 7:8",
@@ -709,26 +709,26 @@
       "options": [
         {
           "id": "a",
-          "text": "serão"
+          "text": "reino"
         },
         {
           "id": "b",
-          "text": "para sempre"
+          "text": "serão"
         },
         {
           "id": "c",
-          "text": "reino"
+          "text": "para sempre"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para sempre",
       "feedbackCorrect": "Isso: \"para sempre\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja a expressão que aparece duas vezes no verso.",
       "learningObjective": "Tocar sempre.",
       "evidence": [
         "2 Samuel 7:16"
@@ -749,19 +749,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus firma a casa de Davi com fidelidade que não se retira como de Saul"
+          "text": "Deus firma a casa de Davi e não retira a fidelidade"
         },
         {
           "id": "b",
-          "text": "A promessa cai ao primeiro erro"
-        },
-        {
-          "id": "c",
           "text": "Saul permanece como modelo da misericórdia"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Davi edificará sozinho o templo eterno"
+        },
+        {
+          "id": "d",
+          "text": "A promessa cai ao primeiro erro"
         }
       ],
       "correctOptionId": "a",
@@ -769,9 +769,9 @@
       "evidenceSpan": "Minha misericórdia, porém, não se apartará dele",
       "feedbackCorrect": "Misericórdia e trono.",
       "feedbackWrong": {
-        "b": "Há castigo, mas misericórdia fica.",
-        "c": "Saul é contraste.",
-        "d": "O filho edifica."
+        "b": "Saul é contraste.",
+        "c": "O filho edifica.",
+        "d": "Há castigo, mas misericórdia fica."
       },
       "hint": "Una porém e para sempre.",
       "learningObjective": "Escolher a leitura sustentável.",

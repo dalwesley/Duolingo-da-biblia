@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tomé"
+          "text": "Jesus"
         },
         {
           "id": "b",
-          "text": "Jesus"
+          "text": "Tomé"
         },
         {
           "id": "c",
           "text": "dos doze"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tomé, um dos doze",
       "feedbackCorrect": "A frase começa por Tomé: ele não estava quando Jesus veio.",
       "feedbackWrong": {
-        "b": "Jesus é quem veio; quem faltava é outra pessoa.",
+        "a": "Jesus é quem veio; quem faltava é outra pessoa.",
         "c": "dos doze diz o grupo de que ele faz parte, não quem faltou."
       },
       "hint": "Olhe o primeiro nome da frase.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele continuava fora da reunião"
-        },
-        {
-          "id": "b",
-          "text": "Ele estava com os discípulos reunidos"
-        },
-        {
-          "id": "c",
           "text": "Ele saiu antes de Jesus chegar"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Ele continuava fora da reunião"
+        },
+        {
+          "id": "c",
           "text": "Ele já tinha confessado sua fé"
+        },
+        {
+          "id": "d",
+          "text": "Ele estava com os discípulos reunidos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Tomé estava com eles",
       "feedbackCorrect": "Oito dias depois, os discípulos estão reunidos e Tomé está com eles.",
       "feedbackWrong": {
-        "a": "Dessa vez ele não falta: o texto diz que Tomé estava com eles.",
-        "c": "Ele está na sala quando Jesus entra e se põe no meio.",
-        "d": "A confissão só vem depois, quando Jesus já falou com ele."
+        "a": "Ele está na sala quando Jesus entra e se põe no meio.",
+        "b": "Dessa vez ele não falta: o texto diz que Tomé estava com eles.",
+        "c": "A confissão só vem depois, quando Jesus já falou com ele."
       },
       "hint": "Veja com quem Tomé está no começo do versículo.",
       "learningObjective": "Observar que Tomé está presente na segunda reunião.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A exigência vira confissão"
+          "text": "Jesus fica em silêncio"
         },
         {
           "id": "b",
-          "text": "Jesus fica em silêncio"
+          "text": "A exigência vira confissão"
         },
         {
           "id": "c",
           "text": "Ele mantém a recusa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Meu Senhor e meu Deus",
       "feedbackCorrect": "No lugar da exigência, Tomé responde com uma confissão.",
       "feedbackWrong": {
-        "b": "Jesus não fica calado: Tomé responde, e Jesus ainda lhe fala.",
+        "a": "Jesus não fica calado: Tomé responde, e Jesus ainda lhe fala.",
         "c": "A fala dele não repete a recusa; ele nomeia quem Jesus é."
       },
       "hint": "Compare a fala final com o que ele pedia antes.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "Senhor"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas ele respondeu",
       "feedbackCorrect": "Mas vira a cena: eles viram, e Tomé responde com uma condição.",
       "feedbackWrong": {
-        "b": "então marca quando os outros falam, não o começo da resposta dele.",
-        "c": "Senhor é o que eles dizem ter visto, não a palavra que abre a resposta."
+        "a": "Senhor é o que eles dizem ter visto, não a palavra que abre a resposta.",
+        "b": "então marca quando os outros falam, não o começo da resposta dele."
       },
       "hint": "Procure a palavra curta no meio das duas falas.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na resposta de Tomé.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O relato encontra a recusa de Tomé"
-        },
-        {
-          "id": "b",
           "text": "Tomé confirma o que os outros viram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os outros passam a duvidar com ele"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "As duas falas dizem a mesma coisa"
+        },
+        {
+          "id": "d",
+          "text": "O relato encontra a recusa de Tomé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Mas ele respondeu",
       "feedbackCorrect": "O Mas separa as falas: eles viram, e Tomé recusa crer sem ver.",
       "feedbackWrong": {
-        "b": "Ele não confirma o relato; põe uma condição para acreditar.",
-        "c": "Os outros não adotam a dúvida; a condição é a fala de Tomé.",
-        "d": "As falas não coincidem: uma anuncia, a outra recusa."
+        "a": "Ele não confirma o relato; põe uma condição para acreditar.",
+        "b": "Os outros não adotam a dúvida; a condição é a fala de Tomé.",
+        "c": "As falas não coincidem: uma anuncia, a outra recusa."
       },
       "hint": "Veja o que muda quando Tomé começa a falar.",
       "learningObjective": "Relacionar o relato dos discípulos com a recusa de Tomé.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece por quem não estava; a condição para crer fecha o trecho."
       },
-      "hint": "A ausência abre; a condição para crer vem depois.",
+      "hint": "O relato dos discípulos encontra as marcas dos cravos.",
       "learningObjective": "Compreender o movimento da ausência até a condição de Tomé.",
       "evidence": [
         "João 20:24–25"
@@ -584,24 +584,24 @@
       "options": [
         {
           "id": "a",
-          "text": "calaste"
+          "text": "duvidaste"
         },
         {
           "id": "b",
-          "text": "creste"
+          "text": "calaste"
         },
         {
           "id": "c",
-          "text": "duvidaste"
+          "text": "creste"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque me viste, Tomé, creste",
       "feedbackCorrect": "Porque viu, creu: a frase liga a visão ao verbo da fé.",
       "feedbackWrong": {
-        "a": "Ele não fica em silêncio; o verbo da frase é de fé.",
-        "c": "Duvidar é o contrário do verbo que Jesus usa depois do nome dele."
+        "a": "Duvidar é o contrário do verbo que Jesus usa depois do nome dele.",
+        "b": "Ele não fica em silêncio; o verbo da frase é de fé."
       },
       "hint": "Veja o verbo logo depois do nome dele.",
       "learningObjective": "Compreender que ver, no texto, leva Tomé a crer.",
@@ -632,23 +632,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém fala de Jesus"
+          "text": "Eles viram o Senhor"
         },
         {
           "id": "b",
-          "text": "Eles viram o Senhor"
+          "text": "Ninguém fala de Jesus"
         },
         {
           "id": "c",
           "text": "Tomé estava na sala"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vimos o Senhor",
       "feedbackCorrect": "Em 20:20 eles viram o Senhor; em 20:25 contam isso a Tomé.",
       "feedbackWrong": {
-        "a": "Os dois textos falam de ver o Senhor, não de silêncio sobre ele.",
+        "b": "Os dois textos falam de ver o Senhor, não de silêncio sobre ele.",
         "c": "Tomé não estava nessa primeira visita; o relato é dos outros."
       },
       "hint": "Lembre o que aconteceu na primeira visita.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tomé respondeu"
+          "text": "meu Deus"
         },
         {
           "id": "b",
-          "text": "meu Deus"
+          "text": "Tomé respondeu"
         },
         {
           "id": "c",
           "text": "Meu Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "meu Deus",
       "feedbackCorrect": "A frase termina com meu Deus: é assim que Tomé chama Jesus.",
       "feedbackWrong": {
-        "a": "Isso só diz que ele respondeu; as últimas palavras vêm depois.",
+        "b": "Isso só diz que ele respondeu; as últimas palavras vêm depois.",
         "c": "Meu Senhor abre a confissão; não é o fim da frase."
       },
       "hint": "Olhe o que vem por último na fala dele.",
@@ -748,11 +748,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus é Senhor e Deus, e há bênção para quem crê sem ver"
+          "text": "Tomé só crê porque tocou as feridas"
         },
         {
           "id": "b",
-          "text": "Tomé só crê porque tocou as feridas"
+          "text": "Senhor e Deus, e bênção a quem crê sem ver"
         },
         {
           "id": "c",
@@ -763,12 +763,12 @@
           "text": "Tomé reconhece Jesus só como mestre humano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Meu Senhor e meu Deus",
       "feedbackCorrect": "Tomé o chama de Senhor e Deus, e há bênção para quem não viu.",
       "feedbackWrong": {
-        "b": "Jesus liga a fé ao que Tomé viu, e o texto não conta o toque.",
+        "a": "Jesus liga a fé ao que Tomé viu, e o texto não conta o toque.",
         "c": "A bênção é de quem não viu, não de quem viu as feridas.",
         "d": "A frase não para em mestre: Tomé diz meu Deus."
       },
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "crente"
-        },
-        {
-          "id": "b",
           "text": "firme"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "calado"
+        },
+        {
+          "id": "c",
+          "text": "crente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não seja incrédulo, mas crente",
       "feedbackCorrect": "Jesus não pede só firmeza: a palavra do texto é crente.",
       "feedbackWrong": {
-        "b": "Firme também caberia; o texto escolhe outra palavra.",
-        "c": "Jesus não pede silêncio: pede que Tomé creia."
+        "a": "Firme também caberia; o texto escolhe outra palavra.",
+        "b": "Jesus não pede silêncio: pede que Tomé creia."
       },
       "hint": "Olhe a última palavra do pedido de Jesus.",
       "learningObjective": "Lembrar o termo com que Jesus chama Tomé à fé.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Escrito para gerar fé"
+          "text": "Só vale quem esteve lá"
         },
         {
           "id": "b",
-          "text": "Sinais escritos por Tomé"
+          "text": "Escrito para gerar fé"
         },
         {
           "id": "c",
-          "text": "Só vale quem esteve lá"
+          "text": "Sinais escritos por Tomé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não viram e creram",
       "feedbackCorrect": "A bênção de quem não viu encontra o livro escrito para que creiam.",
       "feedbackWrong": {
-        "b": "O fim do capítulo não diz que Tomé escreveu os sinais.",
-        "c": "Os dois textos abrem a fé a quem não esteve na sala."
+        "a": "Os dois textos abrem a fé a quem não esteve na sala.",
+        "c": "O fim do capítulo não diz que Tomé escreveu os sinais."
       },
       "hint": "Veja para que fim o livro diz que foi feito.",
       "learningObjective": "Ligar a bênção de quem não viu ao propósito do livro.",

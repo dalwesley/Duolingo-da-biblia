@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rio"
+          "text": "cesto"
         },
         {
           "id": "b",
-          "text": "juncos"
+          "text": "rio"
         },
         {
           "id": "c",
-          "text": "cesto"
+          "text": "juncos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tomou um cesto de juncos",
       "feedbackCorrect": "Ela tomou um cesto de juncos e nele colocou o menino.",
       "feedbackWrong": {
-        "a": "O rio é o lugar; o recipiente é o cesto.",
-        "b": "Os juncos estão na margem; o menino vai no cesto."
+        "b": "O rio é o lugar; o recipiente é o cesto.",
+        "c": "Os juncos estão na margem; o menino vai no cesto."
       },
       "hint": "O que ela tomou e impermeabilizou?",
       "learningObjective": "Identificar o cesto.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Compaixão"
+          "text": "Raiva"
         },
         {
           "id": "b",
-          "text": "Indiferença"
-        },
-        {
-          "id": "c",
           "text": "Medo"
         },
         {
+          "id": "c",
+          "text": "Compaixão"
+        },
+        {
           "id": "d",
-          "text": "Raiva"
+          "text": "Indiferença"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "encheu-se de compaixão",
       "feedbackCorrect": "Ao vê-la chorando, encheu-se de compaixão.",
       "feedbackWrong": {
-        "b": "Ela se compadeceu e falou.",
-        "c": "Não há medo; há compaixão.",
-        "d": "O texto fala de compaixão, não de raiva."
+        "a": "O texto fala de compaixão, não de raiva.",
+        "b": "Não há medo; há compaixão.",
+        "d": "Ela se compadeceu e falou."
       },
       "hint": "Leia a reação ao choro.",
       "learningObjective": "Observar a compaixão da filha de Faraó.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece por não poder mais esconder."
       },
-      "hint": "O cesto vem antes do betume.",
+      "hint": "O revestimento protege o menino na água.",
       "learningObjective": "Reconhecer a sequência do cesto.",
       "evidence": [
         "Êxodo 2:3"
@@ -330,11 +330,11 @@
         },
         {
           "id": "b",
-          "text": "José"
+          "text": "Arão"
         },
         {
           "id": "c",
-          "text": "Arão"
+          "text": "José"
         }
       ],
       "correctOptionId": "a",
@@ -342,8 +342,8 @@
       "evidenceSpan": "o nomeou Moisés",
       "feedbackCorrect": "Ela o nomeou Moisés: porque das águas o tirei.",
       "feedbackWrong": {
-        "b": "José não é o nome deste menino.",
-        "c": "Arão é o irmão; o nome aqui é Moisés."
+        "b": "Arão é o irmão; o nome aqui é Moisés.",
+        "c": "José não é o nome deste menino."
       },
       "hint": "O nome explica tirar das águas.",
       "learningObjective": "Lembrar o nome Moisés.",
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "de longe"
+          "text": "sua irmã"
         },
         {
           "id": "b",
-          "text": "para observar"
+          "text": "de longe"
         },
         {
           "id": "c",
-          "text": "sua irmã"
+          "text": "para observar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para observar o que lhe aconteceria",
       "feedbackCorrect": "Ela ficou de longe para observar o que aconteceria.",
       "feedbackWrong": {
-        "a": "\"De longe\" diz onde; o propósito é \"para observar\".",
-        "c": "\"Sua irmã\" é quem; o propósito vem depois."
+        "a": "\"Sua irmã\" é quem; o propósito vem depois.",
+        "b": "\"De longe\" diz onde; o propósito é \"para observar\"."
       },
       "hint": "Procure o \"para\" que explica o motivo.",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -489,11 +489,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Por isso ela o deixa com a irmã"
+          "text": "Por isso ela o põe no cesto no rio"
         },
         {
           "id": "b",
-          "text": "Por isso ela foge com ele ao deserto"
+          "text": "Por isso ela o deixa com a irmã"
         },
         {
           "id": "c",
@@ -501,17 +501,17 @@
         },
         {
           "id": "d",
-          "text": "Por isso ela o põe no cesto no rio"
+          "text": "Por isso ela foge com ele ao deserto"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não podendo mais escondê-lo, tomou um cesto",
       "feedbackCorrect": "Não podendo esconder, ela prepara o cesto e o larga no rio.",
       "feedbackWrong": {
-        "a": "A irmã observa; quem age é a mãe com o cesto.",
-        "b": "Não há fuga ao deserto aqui.",
-        "c": "Ela não o entrega a Faraó neste versículo."
+        "b": "A irmã observa; quem age é a mãe com o cesto.",
+        "c": "Ela não o entrega a Faraó neste versículo.",
+        "d": "Não há fuga ao deserto aqui."
       },
       "hint": "Leia o começo de Êxodo 2:3.",
       "learningObjective": "Relacionar limite do esconder e ação no rio.",
@@ -631,20 +631,20 @@
         },
         {
           "id": "b",
-          "text": "Fuga imediata do Egito"
+          "text": "Pais esconderam Moisés"
         },
         {
           "id": "c",
-          "text": "Pais esconderam Moisés"
+          "text": "Fuga imediata do Egito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "escondeu-o por três meses",
       "feedbackCorrect": "Hebreus lê o esconder como ato de fé dos pais.",
       "feedbackWrong": {
         "a": "Não há aliança com Faraó nesses textos.",
-        "b": "Ainda não há êxodo; há esconder o menino."
+        "c": "Ainda não há êxodo; há esconder o menino."
       },
       "hint": "O que os pais fizeram por três meses?",
       "learningObjective": "Relacionar o esconder e a fé.",
@@ -703,7 +703,7 @@
       "options": [
         {
           "id": "a",
-          "text": "filha de Faraó"
+          "text": "a mulher"
         },
         {
           "id": "b",
@@ -711,16 +711,16 @@
         },
         {
           "id": "c",
-          "text": "a mulher"
+          "text": "filha de Faraó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a mulher tomou o menino e o criou",
       "feedbackCorrect": "A mulher — a mãe — tomou o menino e o criou.",
       "feedbackWrong": {
-        "a": "A filha de Faraó manda; quem toma é a mulher.",
-        "b": "Salário é o pagamento; quem cria é a mulher."
+        "b": "Salário é o pagamento; quem cria é a mulher.",
+        "c": "A filha de Faraó manda; quem toma é a mulher."
       },
       "hint": "Quem tomou o menino no fim do versículo?",
       "learningObjective": "Sustentar que a mãe o cria de novo.",
@@ -751,11 +751,11 @@
         },
         {
           "id": "c",
-          "text": "A mãe o abandonou sem qualquer plano"
+          "text": "Só o palácio importa; o rio foi acaso"
         },
         {
           "id": "d",
-          "text": "Só o palácio importa; o rio foi acaso"
+          "text": "A mãe o abandonou sem qualquer plano"
         }
       ],
       "correctOptionId": "b",
@@ -764,8 +764,8 @@
       "feedbackCorrect": "Do cesto à adoção, o menino é guardado e volta à mãe.",
       "feedbackWrong": {
         "a": "Ela diz: menino dos hebreus.",
-        "c": "Há cesto preparado e irmã observando.",
-        "d": "O rio é o meio da preservação."
+        "c": "O rio é o meio da preservação.",
+        "d": "Há cesto preparado e irmã observando."
       },
       "hint": "Siga do cesto até quem amamenta.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -811,7 +811,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cesto em Êxodo; depois Hebreus e Atos."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Note a criança posta a salvo e os relatos que retomam essa guarda.",
       "learningObjective": "Ver a preservação atravessar a Escritura.",
       "evidence": [
         "Êxodo 2:3",
@@ -839,11 +839,11 @@
         },
         {
           "id": "b",
-          "text": "vendeu"
+          "text": "entregou"
         },
         {
           "id": "c",
-          "text": "entregou"
+          "text": "vendeu"
         }
       ],
       "correctOptionId": "a",
@@ -851,8 +851,8 @@
       "evidenceSpan": "escondeu-o por três meses",
       "feedbackCorrect": "Vendo que era formoso, escondeu-o por três meses.",
       "feedbackWrong": {
-        "b": "O texto não diz que vendeu.",
-        "c": "Ela escondeu; não entregou ainda."
+        "b": "Ela escondeu; não entregou ainda.",
+        "c": "O texto não diz que vendeu."
       },
       "hint": "O verbo depois de ver que era formoso.",
       "learningObjective": "Lembrar a ação inicial de preservação.",
@@ -883,24 +883,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pragas sobre o Nilo"
+          "text": "Filha de Faraó adotou"
         },
         {
           "id": "b",
-          "text": "Moisés rejeita o Egito"
+          "text": "Pragas sobre o Nilo"
         },
         {
           "id": "c",
-          "text": "Filha de Faraó adotou"
+          "text": "Moisés rejeita o Egito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o adotou e o nomeou Moisés",
       "feedbackCorrect": "Atos retoma a adoção pela filha de Faraó.",
       "feedbackWrong": {
-        "a": "As pragas vêm depois na história.",
-        "b": "Ainda é a adoção, não a rejeição adulta."
+        "b": "As pragas vêm depois na história.",
+        "c": "Ainda é a adoção, não a rejeição adulta."
       },
       "hint": "O que a filha de Faraó faz com o menino?",
       "learningObjective": "Ligar a adoção em Êxodo e Atos.",

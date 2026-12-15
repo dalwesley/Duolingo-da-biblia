@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo se alegra"
-        },
-        {
-          "id": "b",
-          "text": "O povo suspira"
-        },
-        {
-          "id": "c",
           "text": "A terra se transtorna"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O povo se alegra"
+        },
+        {
+          "id": "c",
           "text": "A ira se revela toda"
+        },
+        {
+          "id": "d",
+          "text": "O povo suspira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o povo se alegra",
       "feedbackCorrect": "Quando os justos se multiplicam, o povo se alegra.",
       "feedbackWrong": {
-        "b": "Suspirar é sob o perverso.",
-        "c": "Transtornar é do amigo de impostos.",
-        "d": "Revelar toda a ira é do insensato."
+        "a": "Transtornar é do amigo de impostos.",
+        "c": "Revelar toda a ira é do insensato.",
+        "d": "Suspirar é sob o perverso."
       },
       "hint": "Resultado após os justos.",
       "learningObjective": "Observar o efeito do governo justo.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Cerviz dura quebra"
+          "text": "Repreensão inútil"
         },
         {
           "id": "c",
-          "text": "Repreensão inútil"
+          "text": "Cerviz dura quebra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "endurece a sua cerviz será quebrantado",
       "feedbackCorrect": "A cerviz dura liga o verso ao aviso do bloco.",
       "feedbackWrong": {
         "a": "Há quebrantamento.",
-        "c": "A repreensão é frequente e séria."
+        "b": "A repreensão é frequente e séria."
       },
       "hint": "Pense no fim da dureza.",
       "learningObjective": "Ligar 29:1 à cerviz dura.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "justos"
         },
         {
           "id": "c",
-          "text": "justos"
+          "text": "povo"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "mas quando o perverso domina",
       "feedbackCorrect": "\"Mas\" introduz o contraste.",
       "feedbackWrong": {
-        "b": "Povo é quem reage.",
-        "c": "Justos alegram o povo."
+        "b": "Justos alegram o povo.",
+        "c": "Povo é quem reage."
       },
       "hint": "Marcador no meio do verso.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,31 +498,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Contraste: um revela a ira; o outro a contém"
-        },
-        {
-          "id": "b",
           "text": "Ambos derramam toda a ira"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só o insensato contém a ira"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O sábio nunca sente ira"
+        },
+        {
+          "id": "d",
+          "text": "Revela a ira ou a contém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o sábio a modera e a contém",
       "feedbackCorrect": "O mas opõe revelar a moderar.",
       "feedbackWrong": {
-        "b": "Há contraste.",
-        "c": "Quem contém é o sábio.",
-        "d": "Ele modera, não nega a ira."
+        "a": "Há contraste.",
+        "b": "Quem contém é o sábio.",
+        "c": "Ele modera, não nega a ira."
       },
-      "hint": "Leia o mas.",
+      "hint": "Repare na ira do insensato e na do sábio.",
       "learningObjective": "Relacionar ira revelada e contida.",
       "evidence": [
         "Provérbios 29:11"
@@ -637,24 +637,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tardio para se irar"
-        },
-        {
-          "id": "b",
           "text": "Revele toda a ira"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Endureça a cerviz"
+        },
+        {
+          "id": "c",
+          "text": "Tardio para se irar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o sábio a modera e a contém",
       "feedbackCorrect": "Os dois textos valorizam conter a ira.",
       "feedbackWrong": {
-        "b": "Revelar toda a ira é do insensato.",
-        "c": "Endurecer a cerviz é o aviso de 29:1."
+        "a": "Revelar toda a ira é do insensato.",
+        "b": "Endurecer a cerviz é o aviso de 29:1."
       },
       "hint": "Compare o trato com a ira.",
       "learningObjective": "Cruzar a ira contida.",
@@ -713,23 +713,23 @@
       "options": [
         {
           "id": "a",
-          "text": "quebrantado"
+          "text": "frequentemente"
         },
         {
           "id": "b",
-          "text": "frequentemente"
+          "text": "quebrantado"
         },
         {
           "id": "c",
           "text": "homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será quebrantado de repente",
       "feedbackCorrect": "Será quebrantado de repente.",
       "feedbackWrong": {
-        "b": "Frequentemente descreve a repreensão.",
+        "a": "Frequentemente descreve a repreensão.",
         "c": "Homem é o sujeito."
       },
       "hint": "Verbo do desfecho.",
@@ -753,29 +753,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Dureza e ira sem freio destroem; justiça alegra"
+          "text": "O sábio revela toda a ira"
         },
         {
           "id": "b",
-          "text": "Endurecer a cerviz edifica"
-        },
-        {
-          "id": "c",
           "text": "O perverso alegra o povo"
         },
         {
+          "id": "c",
+          "text": "Endurecer a cerviz edifica"
+        },
+        {
           "id": "d",
-          "text": "O sábio revela toda a ira"
+          "text": "Dureza cai; justiça alegra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o povo se alegra",
       "feedbackCorrect": "Cerviz dura, governo justo e ira contida formam o fio.",
       "feedbackWrong": {
-        "b": "29:1 anuncia quebrantamento.",
-        "c": "29:2: o povo suspira sob o perverso.",
-        "d": "29:11: o sábio contém."
+        "a": "29:11: o sábio contém.",
+        "b": "29:2: o povo suspira sob o perverso.",
+        "c": "29:1 anuncia quebrantamento."
       },
       "hint": "Una cerviz, governo e ira.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo de dura cerviz"
+          "text": "Justos fazem suspirar"
         },
         {
           "id": "b",
-          "text": "Ira sempre santa"
+          "text": "Povo de dura cerviz"
         },
         {
           "id": "c",
-          "text": "Justos fazem suspirar"
+          "text": "Ira sempre santa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "endurece a sua cerviz",
       "feedbackCorrect": "Os dois textos usam a imagem da cerviz dura.",
       "feedbackWrong": {
-        "b": "O tema é dureza, não ira santa.",
-        "c": "Justos alegram o povo."
+        "a": "Justos alegram o povo.",
+        "c": "O tema é dureza, não ira santa."
       },
       "hint": "Compare a cerviz dura.",
       "learningObjective": "Ligar a cerviz ao povo endurecido.",

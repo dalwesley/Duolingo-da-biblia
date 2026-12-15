@@ -187,7 +187,7 @@
       "feedbackWrong": {
         "false": "Releia Êxodo 32:14."
       },
-      "hint": "O que o Senhor fez no fim?",
+      "hint": "A mudança cabe numa palavra: Então.",
       "learningObjective": "Observar a resposta à intercessão.",
       "evidence": [
         "Êxodo 32:14"
@@ -208,24 +208,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mostres"
-        },
-        {
-          "id": "b",
           "text": "Rogo-te"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "glória"
+        },
+        {
+          "id": "c",
+          "text": "mostres"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tua glória",
       "feedbackCorrect": "Ele pede ver a glória.",
       "feedbackWrong": {
-        "a": "Mostres é o verbo.",
-        "b": "Rogo-te introduz."
+        "a": "Rogo-te introduz.",
+        "c": "Mostres é o verbo."
       },
       "hint": "A última palavra do pedido.",
       "learningObjective": "Identificar o pedido da glória.",
@@ -248,11 +248,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Compassivo, clemente e longânime"
+          "text": "Ausente e mudo"
         },
         {
           "id": "b",
-          "text": "Desconhecido de Moisés"
+          "text": "Compassivo e clemente"
         },
         {
           "id": "c",
@@ -260,17 +260,17 @@
         },
         {
           "id": "d",
-          "text": "Ausente e mudo"
+          "text": "Desconhecido de Moisés"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "compassivo, clemente, longânime",
       "feedbackCorrect": "Compassivo, clemente e longânime.",
       "feedbackWrong": {
-        "b": "Ele se revela a Moisés.",
+        "a": "Ele se proclama.",
         "c": "Há misericórdia.",
-        "d": "Ele se proclama."
+        "d": "Ele se revela a Moisés."
       },
       "hint": "Leia os adjetivos.",
       "learningObjective": "Observar o caráter proclamado.",
@@ -338,24 +338,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fugiu"
+          "text": "suplicou"
         },
         {
           "id": "b",
-          "text": "calou"
+          "text": "fugiu"
         },
         {
           "id": "c",
-          "text": "suplicou"
+          "text": "calou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Moisés, então, suplicou ao Senhor",
       "feedbackCorrect": "Moisés suplicou.",
       "feedbackWrong": {
-        "a": "Não fugiu.",
-        "b": "Ele orou."
+        "b": "Não fugiu.",
+        "c": "Ele orou."
       },
       "hint": "O verbo após Moisés, então.",
       "learningObjective": "Lembrar a súplica.",
@@ -390,11 +390,11 @@
         },
         {
           "id": "b",
-          "text": "Silêncio de Moisés"
+          "text": "Bezerro aprovado"
         },
         {
           "id": "c",
-          "text": "Bezerro aprovado"
+          "text": "Silêncio de Moisés"
         }
       ],
       "correctOptionId": "a",
@@ -402,8 +402,8 @@
       "evidenceSpan": "o Senhor se arrependeu do mal",
       "feedbackCorrect": "A intercessão encontra misericórdia.",
       "feedbackWrong": {
-        "b": "Há súplica.",
-        "c": "O bezerro é pecado."
+        "b": "O bezerro é pecado.",
+        "c": "Há súplica."
       },
       "hint": "Compare súplica e resposta.",
       "learningObjective": "Ligar intercessão e misericórdia.",
@@ -426,23 +426,23 @@
       "options": [
         {
           "id": "a",
-          "text": "resplandecia"
+          "text": "tábuas"
         },
         {
           "id": "b",
-          "text": "tábuas"
+          "text": "resplandecia"
         },
         {
           "id": "c",
           "text": "descer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "rosto resplandecia",
       "feedbackCorrect": "O rosto resplandecia.",
       "feedbackWrong": {
-        "b": "Tábuas ele trazia.",
+        "a": "Tábuas ele trazia.",
         "c": "Descer é a ação."
       },
       "hint": "O que a pele do rosto fazia?",
@@ -549,11 +549,11 @@
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "mal"
         },
         {
           "id": "c",
-          "text": "mal"
+          "text": "povo"
         }
       ],
       "correctOptionId": "a",
@@ -561,8 +561,8 @@
       "evidenceSpan": "Então, o Senhor se arrependeu",
       "feedbackCorrect": "\"Então\" introduz o resultado.",
       "feedbackWrong": {
-        "b": "Povo recebe.",
-        "c": "Mal é o objeto."
+        "b": "Mal é o objeto.",
+        "c": "Povo recebe."
       },
       "hint": "A primeira palavra.",
       "learningObjective": "Tocar o marcador de resultado.",
@@ -585,29 +585,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Perdoa iniquidade e não inocenta o culpado"
-        },
-        {
-          "id": "b",
-          "text": "Só castiga sem perdão"
-        },
-        {
-          "id": "c",
           "text": "Só perdoa sem justiça"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deixa Moisés inventar o nome"
+        },
+        {
+          "id": "c",
+          "text": "Só castiga sem perdão"
+        },
+        {
+          "id": "d",
+          "text": "Perdoa, mas não inocenta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "que não inocenta o culpado",
       "feedbackCorrect": "Perdão e justiça juntos.",
       "feedbackWrong": {
-        "b": "Há perdão.",
-        "c": "Há justiça.",
-        "d": "Deus se proclama."
+        "a": "Há justiça.",
+        "b": "Deus se proclama.",
+        "c": "Há perdão."
       },
       "hint": "Leia perdão e culpado.",
       "learningObjective": "Relacionar misericórdia e justiça.",
@@ -678,24 +678,24 @@
       "options": [
         {
           "id": "a",
-          "text": "treva"
-        },
-        {
-          "id": "b",
           "text": "ira"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "bondade"
+        },
+        {
+          "id": "c",
+          "text": "treva"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "toda a minha bondade",
       "feedbackCorrect": "Toda a sua bondade.",
       "feedbackWrong": {
-        "a": "O termo é bondade.",
-        "b": "Não é ira aqui."
+        "a": "Não é ira aqui.",
+        "c": "O termo é bondade."
       },
       "hint": "Toda a minha ___.",
       "learningObjective": "Lembrar a bondade.",
@@ -726,26 +726,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Bezerro abençoado"
+          "text": "Fuga sem oração"
         },
         {
           "id": "b",
-          "text": "Moisés intercede e desvia"
+          "text": "Bezerro abençoado"
         },
         {
           "id": "c",
-          "text": "Fuga sem oração"
+          "text": "Moisés intercede e desvia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor se arrependeu do mal",
       "feedbackCorrect": "O salmo resume a intercessão eficaz.",
       "feedbackWrong": {
-        "a": "O elo é a intercessão.",
-        "c": "Há oração."
+        "a": "Há oração.",
+        "b": "O elo é a intercessão."
       },
-      "hint": "O que Moisés fez?",
+      "hint": "Compare a oração que muda o mal anunciado.",
       "learningObjective": "Relacionar Êxodo e o salmo.",
       "evidence": [
         "Êxodo 32:14",
@@ -786,7 +786,7 @@
         "b": "Perdoa é a misericórdia.",
         "c": "Gerações é o alcance."
       },
-      "hint": "Qual palavra precede \"inocenta\"?",
+      "hint": "Observe a recusa de deixar o culpado sem culpa.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Êxodo 34:7"
@@ -889,26 +889,26 @@
       "options": [
         {
           "id": "a",
-          "text": "prostrou"
+          "text": "chão"
         },
         {
           "id": "b",
-          "text": "imediatamente"
+          "text": "prostrou"
         },
         {
           "id": "c",
-          "text": "chão"
+          "text": "imediatamente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se prostrou",
       "feedbackCorrect": "Ele se prostrou.",
       "feedbackWrong": {
-        "b": "Imediatamente é o tempo.",
-        "c": "Chão é o lugar."
+        "a": "Chão é o lugar.",
+        "c": "Imediatamente é o tempo."
       },
-      "hint": "O que ele fez?",
+      "hint": "Observe a postura de Moisés ao fim da proclamação.",
       "learningObjective": "Sustentar a adoração.",
       "evidence": [
         "Êxodo 34:8"
@@ -929,29 +929,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aceita destruir Israel sem orar"
-        },
-        {
-          "id": "b",
-          "text": "Celebra o bezerro"
-        },
-        {
-          "id": "c",
           "text": "Recusa a presença de Deus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Intercede e deseja a glória de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Celebra o bezerro"
+        },
+        {
+          "id": "d",
+          "text": "Aceita destruir Israel sem orar"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Moisés, então, suplicou ao Senhor",
       "feedbackCorrect": "Súplica e desejo da glória marcam Moisés.",
       "feedbackWrong": {
-        "a": "Ele ora.",
-        "b": "Ele não celebra o bezerro.",
-        "c": "Ele pede a presença."
+        "a": "Ele pede a presença.",
+        "c": "Ele não celebra o bezerro.",
+        "d": "Ele ora."
       },
       "hint": "Una súplica e glória.",
       "learningObjective": "Escolher a interpretação.",
@@ -1026,20 +1026,20 @@
         },
         {
           "id": "b",
-          "text": "compassivo"
+          "text": "mudo"
         },
         {
           "id": "c",
-          "text": "mudo"
+          "text": "compassivo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é compassivo, clemente, longânime",
       "feedbackCorrect": "É compassivo.",
       "feedbackWrong": {
         "a": "Não ausente.",
-        "c": "Ele se proclama."
+        "b": "Ele se proclama."
       },
       "hint": "O primeiro adjetivo.",
       "learningObjective": "Lembrar compassivo.",
@@ -1070,26 +1070,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Bezerro no vale"
+          "text": "Maná no deserto"
         },
         {
           "id": "b",
-          "text": "Glória no rosto de Moisés"
+          "text": "Bezerro no vale"
         },
         {
           "id": "c",
-          "text": "Maná no deserto"
+          "text": "Glória no rosto de Moisés"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "rosto resplandecia",
       "feedbackCorrect": "Paulo lembra a glória no rosto.",
       "feedbackWrong": {
-        "a": "O elo é o brilho.",
-        "c": "Não é o maná."
+        "a": "Não é o maná.",
+        "b": "O elo é o brilho."
       },
-      "hint": "O que brilhava?",
+      "hint": "Compare o reflexo no rosto após a conversa no monte.",
       "learningObjective": "Ligar o brilho.",
       "evidence": [
         "Êxodo 34:29",
@@ -1111,26 +1111,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Disse ainda"
+          "text": "poderás"
         },
         {
           "id": "b",
-          "text": "minha face"
+          "text": "Disse ainda"
         },
         {
           "id": "c",
-          "text": "poderás"
+          "text": "minha face"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "contemplar a minha face e viver",
       "feedbackCorrect": "A face é o limite.",
       "feedbackWrong": {
-        "a": "Disse ainda introduz.",
-        "c": "Não poderás ver."
+        "a": "Não poderás ver.",
+        "b": "Disse ainda introduz."
       },
-      "hint": "O que não se contempla?",
+      "hint": "Observe o limite da visão que tira a vida.",
       "learningObjective": "Sustentar o limite.",
       "evidence": [
         "Êxodo 33:20"
@@ -1174,7 +1174,7 @@
       "feedbackWrong": {
         "default": "Comece pela bondade."
       },
-      "hint": "Siga 33–34.",
+      "hint": "A bondade passa; a face fica oculta e o rosto brilha após a fala.",
       "learningObjective": "Ordenar revelação e limite.",
       "evidence": [
         "Êxodo 33:19",

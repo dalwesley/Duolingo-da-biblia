@@ -466,7 +466,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A jactância é interrompida pela voz do céu"
+          "text": "A jactância é cortada pela voz"
         },
         {
           "id": "b",
@@ -603,7 +603,7 @@
       "verseRef": "Daniel 4:32",
       "evidenceSpan": "até que aprendas que o Altíssimo tem domínio",
       "feedbackCorrect": "\"Até que\" marca o aprendizado.",
-      "hint": "Procure o limite da sentença.",
+      "hint": "Sete tempos no pasto, comendo como o gado.",
       "learningObjective": "Revisar o propósito da humilhação.",
       "evidence": [
         "Daniel 4:32"
@@ -780,7 +780,11 @@
           "text": "Deus humilha a soberba"
         }
       ],
-      "correctOrder": "a",
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "feedbackWrong": {
         "default": "Siga o arco da etapa."
       }

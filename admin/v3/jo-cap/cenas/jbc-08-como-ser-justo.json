@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "justo"
+          "text": "verdade"
         },
         {
           "id": "b",
-          "text": "verdade"
+          "text": "justo"
         },
         {
           "id": "c",
           "text": "homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como pode o homem ser justo diante de Deus?",
       "feedbackCorrect": "A pergunta gira em torno de ser justo diante de Deus.",
       "feedbackWrong": {
-        "b": "\"Verdade\" abre o versículo; a pergunta é sobre ser justo.",
+        "a": "\"Verdade\" abre o versículo; a pergunta é sobre ser justo.",
         "c": "\"Homem\" é o sujeito; o predicado perguntado é justo."
       },
       "hint": "Procure o adjetivo depois de \"ser\".",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nem uma de mil"
+          "text": "As que os amigos ensinam"
         },
         {
           "id": "b",
@@ -249,23 +249,23 @@
         },
         {
           "id": "c",
-          "text": "Apenas as fáceis"
+          "text": "Nem uma de mil"
         },
         {
           "id": "d",
-          "text": "As que os amigos ensinam"
+          "text": "Apenas as fáceis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não conseguirá responder a uma de mil coisas",
       "feedbackCorrect": "O descompasso é total: nem uma de mil.",
       "feedbackWrong": {
+        "a": "Não há amigos neste versículo.",
         "b": "O texto diz o contrário.",
-        "c": "Não há distinção de fáceis.",
-        "d": "Não há amigos neste versículo."
+        "d": "Não há distinção de fáceis."
       },
-      "hint": "Fim do versículo.",
+      "hint": "Note quão pouco se consegue responder.",
       "learningObjective": "Registrar o limite de quem discute com Deus.",
       "evidence": [
         "Jó 9:3"
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Ele passa diante de mim\"."
       },
-      "hint": "O versículo abre com \"Eis que Ele passa\".",
+      "hint": "Ele passa sem ser visto e segue adiante sem ser percebido.",
       "learningObjective": "Seguir a ordem literal de 9:11.",
       "evidence": [
         "Jó 9:11"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça humana limitada"
+          "text": "Deus como réu"
         },
         {
           "id": "b",
-          "text": "Vitória fácil no tribunal"
+          "text": "Justiça humana limitada"
         },
         {
           "id": "c",
-          "text": "Deus como réu"
+          "text": "Vitória fácil no tribunal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como pode o homem ser justo diante de Deus?",
       "feedbackCorrect": "A pergunta já admite o limite humano.",
       "feedbackWrong": {
-        "b": "Não há vitória fácil neste versículo.",
-        "c": "Jó não coloca Deus no banco dos réus aqui."
+        "a": "Jó não coloca Deus no banco dos réus aqui.",
+        "c": "Não há vitória fácil neste versículo."
       },
       "hint": "Pense no que a pergunta admite.",
       "learningObjective": "Ligar o versículo ao insight da cena.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
-        },
-        {
-          "id": "b",
           "text": "verdade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "homem"
+        },
+        {
+          "id": "c",
+          "text": "porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque, como pode o homem ser justo diante de Deus?",
       "feedbackCorrect": "\"Porque\" introduz a razão da admissão.",
       "feedbackWrong": {
-        "b": "\"Verdade\" abre o versículo; o marcador é \"porque\".",
-        "c": "\"Homem\" é o sujeito da pergunta."
+        "a": "\"Verdade\" abre o versículo; o marcador é \"porque\".",
+        "b": "\"Homem\" é o sujeito da pergunta."
       },
       "hint": "Depois de \"assim é;\".",
       "learningObjective": "Tocar o marcador de causa.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus age e passa; o homem não o detém nem o percebe"
+          "text": "Deus só age se o homem o enxergar"
         },
         {
           "id": "b",
@@ -502,21 +502,21 @@
         },
         {
           "id": "c",
-          "text": "Deus só age se o homem o enxergar"
+          "text": "Jó vê Deus claramente a cada passo"
         },
         {
           "id": "d",
-          "text": "Jó vê Deus claramente a cada passo"
+          "text": "Deus age; o homem não detém nem vê"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Quem poderá impedi-lo?",
       "feedbackCorrect": "Passa sem ser visto; arrebata sem ser impedido.",
       "feedbackWrong": {
+        "a": "Ele age mesmo sem ser percebido.",
         "b": "Ninguém impede Deus.",
-        "c": "Ele age mesmo sem ser percebido.",
-        "d": "Jó diz que não o vê."
+        "c": "Jó diz que não o vê."
       },
       "hint": "Una 9:11 com a pergunta de 9:12.",
       "learningObjective": "Compreender a relação presença × impotência humana.",
@@ -587,7 +587,7 @@
       "options": [
         {
           "id": "a",
-          "text": "maravilhas"
+          "text": "acaso"
         },
         {
           "id": "b",
@@ -595,16 +595,16 @@
         },
         {
           "id": "c",
-          "text": "acaso"
+          "text": "maravilhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "maravilhas que são incontáveis",
       "feedbackCorrect": "\"Maravilhas\" carrega a ação incompreensível de Deus.",
       "feedbackWrong": {
-        "b": "Não há falhas neste versículo.",
-        "c": "O texto fala de maravilhas, não de acaso."
+        "a": "O texto fala de maravilhas, não de acaso.",
+        "b": "Não há falhas neste versículo."
       },
       "hint": "Segunda metade do versículo.",
       "learningObjective": "Lembrar a palavra que carrega as obras.",
@@ -635,7 +635,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém justo perante Deus"
+          "text": "Festa do tribunal"
         },
         {
           "id": "b",
@@ -643,16 +643,16 @@
         },
         {
           "id": "c",
-          "text": "Festa do tribunal"
+          "text": "Ninguém justo perante Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como pode o homem ser justo diante de Deus?",
       "feedbackCorrect": "Os dois textos enfrentam a justiça humana diante de Deus.",
       "feedbackWrong": {
-        "b": "Romanos nega justificação pela lei.",
-        "c": "Não há festa neste paralelo."
+        "a": "Não há festa neste paralelo.",
+        "b": "Romanos nega justificação pela lei."
       },
       "hint": "Pense no limite da justiça humana.",
       "learningObjective": "Cruzar a pergunta de Jó com Romanos.",
@@ -710,7 +710,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem poderá impedi-lo"
+          "text": "Eis que"
         },
         {
           "id": "b",
@@ -718,16 +718,16 @@
         },
         {
           "id": "c",
-          "text": "Eis que"
+          "text": "Quem poderá impedi-lo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem poderá impedi-lo?",
       "feedbackCorrect": "A pergunta retórica sustenta que ninguém o impede.",
       "feedbackWrong": {
-        "b": "\"Presa\" é o objeto; a pergunta é sobre impedir.",
-        "c": "\"Eis que\" só introduz a cena."
+        "a": "\"Eis que\" só introduz a cena.",
+        "b": "\"Presa\" é o objeto; a pergunta é sobre impedir."
       },
       "hint": "Meio do versículo.",
       "learningObjective": "Tocar a evidência da soberania irresistível.",
@@ -750,7 +750,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Diante de Deus não há tribunal humano que empate"
+          "text": "Deus só existe quando Jó o enxerga"
         },
         {
           "id": "b",
@@ -758,20 +758,20 @@
         },
         {
           "id": "c",
-          "text": "Deus só existe quando Jó o enxerga"
+          "text": "Diante de Deus não há tribunal humano que empate"
         },
         {
           "id": "d",
           "text": "Discutir com Deus é fácil e seguro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem se opôs a Ele e encontrou paz?",
       "feedbackCorrect": "Pergunta, poder e passagem apontam para o descompasso.",
       "feedbackWrong": {
+        "a": "Deus passa mesmo sem ser visto.",
         "b": "Nem uma de mil respostas.",
-        "c": "Deus passa mesmo sem ser visto.",
         "d": "Quem se opõe não encontra paz."
       },
       "hint": "Una 9:2–4 com 9:12.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "coração"
+          "text": "medo"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "coração"
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele é sábio de coração e grande em poder",
       "feedbackCorrect": "\"Coração\" carrega a sabedoria profunda de Deus.",
       "feedbackWrong": {
-        "b": "Não há ouro neste atributo.",
-        "c": "O texto fala de coração, não de medo."
+        "a": "O texto fala de coração, não de medo.",
+        "c": "Não há ouro neste atributo."
       },
       "hint": "Depois de \"sábio de\".",
       "learningObjective": "Lembrar o termo que carrega a sabedoria divina.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus faz o que quer"
-        },
-        {
-          "id": "b",
           "text": "Homem manda em Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Céu vazio"
+        },
+        {
+          "id": "c",
+          "text": "Deus faz o que quer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem lhe dirá: O que estás fazendo?",
       "feedbackCorrect": "Ambos afirmam a soberania de Deus sem contestação humana.",
       "feedbackWrong": {
-        "b": "O texto pergunta quem ousaria mandar.",
-        "c": "Não há céu vazio neste paralelo."
+        "a": "O texto pergunta quem ousaria mandar.",
+        "b": "Não há céu vazio neste paralelo."
       },
       "hint": "Pense em quem pode questionar o que Deus faz.",
       "learningObjective": "Cruzar a soberania em Jó e nos Salmos.",

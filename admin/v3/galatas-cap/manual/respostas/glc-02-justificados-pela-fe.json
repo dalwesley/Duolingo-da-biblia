@@ -258,12 +258,12 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em Gálatas 2:16, complete: justificados pela ___ nele.",
+      "question": "Em Gálatas 2:16, complete: nenhuma ___ será justificada.",
       "verseRef": "Gálatas 2:16",
       "options": [
         {
           "id": "a",
-          "text": "fé"
+          "text": "carne"
         },
         {
           "id": "b",
@@ -271,17 +271,17 @@
         },
         {
           "id": "c",
-          "text": "carne"
+          "text": "graça"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "justificados pela fé nele",
-      "feedbackCorrect": "A justificação é pela fé nele, não por obras da lei.",
+      "feedbackCorrect": "Nenhuma carne será justificada por obras da lei.",
       "feedbackWrong": {
         "b": "Lei é o caminho rejeitado.",
-        "c": "Carne não justifica ninguém neste versículo."
+        "c": "Graça não completa esta frase."
       },
-      "hint": "Veja a palavra depois de pela.",
+      "hint": "O que as obras da lei deixam sem justiça.",
       "learningObjective": "Lembrar a palavra-chave da justificação.",
       "evidence": [
         "Gálatas 2:16"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A morte para a lei tem o fim de viver para Deus"
+          "text": "Morrer para a lei visa viver para Deus"
         },
         {
           "id": "b",
@@ -441,7 +441,7 @@
       "feedbackWrong": {
         "default": "Comece pela justificação pela fé."
       },
-      "hint": "Pense no fluxo: tese, morte, vida em Cristo.",
+      "hint": "A lei destruída não se reconstrói; a vida é de outro.",
       "learningObjective": "Ordenar o argumento da justificação.",
       "evidence": [
         "Gálatas 2:16–21"
@@ -574,7 +574,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A justificação é pela fé; Cristo vive; a lei não justifica"
+          "text": "A justificação é pela fé; Cristo vive, não a lei"
         },
         {
           "id": "b",

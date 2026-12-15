@@ -176,24 +176,24 @@
       "options": [
         {
           "id": "a",
-          "text": "hissopo"
+          "text": "cedro"
         },
         {
           "id": "b",
-          "text": "carmesim"
+          "text": "hissopo"
         },
         {
           "id": "c",
-          "text": "cedro"
+          "text": "carmesim"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um pau de cedro",
       "feedbackCorrect": "O cedro entra junto com o carmesim e o hissopo.",
       "feedbackWrong": {
-        "a": "O hissopo é planta, não madeira de pau.",
-        "b": "O carmesim é tecido."
+        "b": "O hissopo é planta, não madeira de pau.",
+        "c": "O carmesim é tecido."
       },
       "hint": "Veja qual item do rito vem de uma árvore.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (14:4).",
@@ -216,11 +216,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sobre o altar do holocausto, na tenda"
+          "text": "Dentro do santuário, diante do véu"
         },
         {
           "id": "b",
-          "text": "Em um vaso de barro sobre águas correntes"
+          "text": "Sobre o altar do holocausto, na tenda"
         },
         {
           "id": "c",
@@ -228,17 +228,17 @@
         },
         {
           "id": "d",
-          "text": "Dentro do santuário, diante do véu"
+          "text": "Em um vaso de barro sobre águas correntes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "em um vaso de barro, sobre águas correntes",
       "feedbackCorrect": "O rito acontece fora, com água viva.",
       "feedbackWrong": {
-        "a": "O altar não é citado.",
-        "c": "O rito é fora do acampamento.",
-        "d": "O santuário não aparece."
+        "a": "O santuário não aparece.",
+        "b": "O altar não é citado.",
+        "c": "O rito é fora do acampamento."
       },
       "hint": "Veja o vaso e a água.",
       "learningObjective": "Escolher a leitura que o texto sustenta (14:5).",
@@ -306,7 +306,7 @@
       "options": [
         {
           "id": "a",
-          "text": "azeite"
+          "text": "vinho"
         },
         {
           "id": "b",
@@ -314,7 +314,7 @@
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "azeite"
         }
       ],
       "correctOptionId": "b",
@@ -322,8 +322,8 @@
       "evidenceSpan": "os molhará no sangue da ave",
       "feedbackCorrect": "O sangue da ave imolada marca a ave viva.",
       "feedbackWrong": {
-        "a": "O azeite não aparece aqui.",
-        "c": "O vinho não é citado."
+        "a": "O vinho não é citado.",
+        "c": "O azeite não aparece aqui."
       },
       "hint": "Veja o que saiu da ave degolada.",
       "learningObjective": "Lembrar a palavra exata do versículo (14:6).",
@@ -354,23 +354,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele fica para sempre fora do povo"
+          "text": "Agora é declarado limpo e pode voltar"
         },
         {
           "id": "b",
-          "text": "Agora é declarado limpo e pode voltar"
+          "text": "Ele fica para sempre fora do povo"
         },
         {
           "id": "c",
           "text": "Ele é limpo sem nenhum ritual"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "então, o declarará limpo",
       "feedbackCorrect": "O rito abre o caminho de volta.",
       "feedbackWrong": {
-        "a": "O verso o declara limpo.",
+        "b": "O verso o declara limpo.",
         "c": "Há aspersão e aves."
       },
       "hint": "Veja o que o sacerdote declara.",
@@ -429,7 +429,7 @@
       "options": [
         {
           "id": "a",
-          "text": "águas"
+          "text": "barro"
         },
         {
           "id": "b",
@@ -437,16 +437,16 @@
         },
         {
           "id": "c",
-          "text": "barro"
+          "text": "águas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em um vaso de barro",
       "feedbackCorrect": "Um vaso simples guarda o sangue.",
       "feedbackWrong": {
-        "a": "As águas correm por baixo.",
-        "b": "A ave é degolada."
+        "b": "A ave é degolada.",
+        "c": "As águas correm por baixo."
       },
       "hint": "Veja de que é feito o vaso.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (14:5).",
@@ -469,29 +469,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A ave leva a doença para outra pessoa"
-        },
-        {
-          "id": "b",
           "text": "O sacerdote desiste do ritual"
         },
         {
+          "id": "b",
+          "text": "A ave leva a doença para outra pessoa"
+        },
+        {
           "id": "c",
-          "text": "A impureza vai embora e a vida segue livre"
+          "text": "A ave volta para ser oferecida"
         },
         {
           "id": "d",
-          "text": "A ave volta para ser oferecida"
+          "text": "A impureza vai embora e a vida segue livre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "soltará a ave viva para o campo aberto",
       "feedbackCorrect": "A ave livre combina com a pessoa liberta.",
       "feedbackWrong": {
-        "a": "O texto não fala de passar a doença.",
-        "b": "O ritual se cumpre.",
-        "d": "A ave vai para o campo."
+        "a": "O ritual se cumpre.",
+        "b": "O texto não fala de passar a doença.",
+        "c": "A ave vai para o campo."
       },
       "hint": "Veja para onde a ave voa.",
       "learningObjective": "Escolher a leitura que o texto sustenta (14:6–7).",
@@ -559,23 +559,23 @@
       "options": [
         {
           "id": "a",
-          "text": "duas"
+          "text": "sete"
         },
         {
           "id": "b",
-          "text": "sete"
+          "text": "duas"
         },
         {
           "id": "c",
           "text": "doze"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aspergirá sete vezes",
       "feedbackCorrect": "A aspersão se repete antes da declaração.",
       "feedbackWrong": {
-        "a": "Duas são as aves, não as vezes.",
+        "b": "Duas são as aves, não as vezes.",
         "c": "Doze não aparece."
       },
       "hint": "Veja o que vem antes de ele ser declarado limpo.",
@@ -607,7 +607,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus manda cumprir a lei"
+          "text": "Jesus diz que a lei acabou"
         },
         {
           "id": "b",
@@ -615,16 +615,16 @@
         },
         {
           "id": "c",
-          "text": "Jesus diz que a lei acabou"
+          "text": "Jesus manda cumprir a lei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "será levado ao sacerdote",
       "feedbackCorrect": "Jesus cura e manda o homem ao sacerdote, como Moisés ordenou.",
       "feedbackWrong": {
-        "b": "Jesus manda ir ao sacerdote.",
-        "c": "Jesus manda cumprir o que Moisés ordenou."
+        "a": "Jesus manda cumprir o que Moisés ordenou.",
+        "b": "Jesus manda ir ao sacerdote."
       },
       "hint": "Veja aonde Jesus manda o curado.",
       "learningObjective": "Ligar o versículo ao seu contexto (14:2).",
@@ -683,24 +683,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sobrancelhas"
+          "text": "corpo"
         },
         {
           "id": "b",
-          "text": "vestes"
+          "text": "sobrancelhas"
         },
         {
           "id": "c",
-          "text": "corpo"
+          "text": "vestes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a cabeça, a barba e as sobrancelhas",
       "feedbackCorrect": "Tudo era rapado, até as sobrancelhas.",
       "feedbackWrong": {
-        "b": "As vestes eram lavadas.",
-        "c": "O corpo era banhado."
+        "a": "O corpo era banhado.",
+        "c": "As vestes eram lavadas."
       },
       "hint": "Veja o terceiro item da lista.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (14:9).",
@@ -723,28 +723,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O caminho de volta começa com alguém que vai até ele"
+          "text": "O sacerdote espera o leproso no santuário"
         },
         {
           "id": "b",
-          "text": "O leproso precisa entrar sozinho no acampamento"
+          "text": "O caminho de volta começa com alguém que vai até ele"
         },
         {
           "id": "c",
-          "text": "O sacerdote espera o leproso no santuário"
+          "text": "O leproso precisa entrar sozinho no acampamento"
         },
         {
           "id": "d",
           "text": "O leproso nunca pode voltar ao povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o sacerdote sairá do acampamento",
       "feedbackCorrect": "A restauração começa com alguém indo até quem está fora.",
       "feedbackWrong": {
-        "b": "É o sacerdote quem sai.",
-        "c": "O sacerdote vai até ele.",
+        "a": "O sacerdote vai até ele.",
+        "c": "É o sacerdote quem sai.",
         "d": "A lei prevê o dia da purificação."
       },
       "hint": "Veja quem se move no verso.",
@@ -813,23 +813,23 @@
       "options": [
         {
           "id": "a",
-          "text": "hissopo"
+          "text": "oliveira"
         },
         {
           "id": "b",
-          "text": "oliveira"
+          "text": "hissopo"
         },
         {
           "id": "c",
           "text": "palmeira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um ramo de hissopo",
       "feedbackCorrect": "O hissopo era usado para aspergir.",
       "feedbackWrong": {
-        "b": "A oliveira não aparece.",
+        "a": "A oliveira não aparece.",
         "c": "A palmeira não é citada."
       },
       "hint": "Veja o item que vem junto com o carmesim.",

@@ -176,24 +176,24 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
+          "text": "mel"
         },
         {
           "id": "b",
-          "text": "povos"
+          "text": "herança"
         },
         {
           "id": "c",
-          "text": "mel"
+          "text": "povos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "uma terra que mana leite e mel",
       "feedbackCorrect": "Leite e mel falam de fartura.",
       "feedbackWrong": {
-        "a": "Herança é como a terra é recebida.",
-        "b": "Povos são de onde Israel é separado."
+        "b": "Herança é como a terra é recebida.",
+        "c": "Povos são de onde Israel é separado."
       },
       "hint": "Veja o doce da terra.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (20:24).",
@@ -220,25 +220,25 @@
         },
         {
           "id": "b",
-          "text": "Porque praticaram todas essas coisas"
-        },
-        {
-          "id": "c",
           "text": "Porque não tinham terra boa"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Porque falavam outra língua"
+        },
+        {
+          "id": "d",
+          "text": "Porque praticaram todas essas coisas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois praticaram todas essas coisas",
       "feedbackCorrect": "O problema eram as práticas.",
       "feedbackWrong": {
         "a": "O tamanho não é o motivo.",
-        "c": "A terra deles era boa.",
-        "d": "A língua não é citada."
+        "b": "A terra deles era boa.",
+        "c": "A língua não é citada."
       },
       "hint": "Veja o que as nações praticaram.",
       "learningObjective": "Escolher a leitura que o texto sustenta (20:23).",
@@ -284,7 +284,7 @@
       "feedbackWrong": {
         "default": "O propósito fecha o verso."
       },
-      "hint": "Veja o que vem depois do motivo.",
+      "hint": "Observe: vocês são santos porque o Senhor também o é.",
       "learningObjective": "Reconhecer a sequência do texto (20:26).",
       "evidence": [
         "Levítico 20:26"
@@ -306,24 +306,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rejeite"
+          "text": "esconda"
         },
         {
           "id": "b",
-          "text": "alimente"
+          "text": "rejeite"
         },
         {
           "id": "c",
-          "text": "esconda"
+          "text": "alimente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não os rejeite",
       "feedbackCorrect": "A terra reage ao pecado.",
       "feedbackWrong": {
-        "b": "Alimentar é o oposto do aviso.",
-        "c": "Esconder não é citado."
+        "a": "Esconder não é citado.",
+        "c": "Alimentar é o oposto do aviso."
       },
       "hint": "Veja o aviso sobre a terra.",
       "learningObjective": "Lembrar a palavra exata do versículo (20:22).",
@@ -358,20 +358,20 @@
         },
         {
           "id": "b",
-          "text": "Agora diz que todos os povos são iguais"
+          "text": "Agora diz que separou Israel para ser dele"
         },
         {
           "id": "c",
-          "text": "Agora diz que separou Israel para ser dele"
+          "text": "Agora diz que todos os povos são iguais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os separei dos povos para que sejam meus",
       "feedbackCorrect": "A separação tem um motivo: pertencer a Deus.",
       "feedbackWrong": {
         "a": "O verso manda o contrário.",
-        "b": "Deus separa Israel."
+        "c": "Deus separa Israel."
       },
       "hint": "Veja para que Deus separou o povo.",
       "learningObjective": "Ligar o versículo ao seu contexto (20:26).",
@@ -429,24 +429,24 @@
       "options": [
         {
           "id": "a",
-          "text": "costumes"
+          "text": "coisas"
         },
         {
           "id": "b",
-          "text": "nações"
+          "text": "costumes"
         },
         {
           "id": "c",
-          "text": "coisas"
+          "text": "nações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não andem nos costumes das nações",
       "feedbackCorrect": "Andar nos costumes é imitar.",
       "feedbackWrong": {
-        "b": "As nações são de quem são os costumes.",
-        "c": "\"Coisas\" é o resumo das práticas."
+        "a": "\"Coisas\" é o resumo das práticas.",
+        "c": "As nações são de quem são os costumes."
       },
       "hint": "Veja o que pertence às nações.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (20:23).",
@@ -469,29 +469,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A terra muda os animais limpos em imundos"
+          "text": "Quem recebe a terra vive separado também na mesa"
         },
         {
           "id": "b",
-          "text": "A distinção vale só fora da terra"
-        },
-        {
-          "id": "c",
           "text": "A terra dispensa as regras de comida"
         },
         {
+          "id": "c",
+          "text": "A terra muda os animais limpos em imundos"
+        },
+        {
           "id": "d",
-          "text": "Quem recebe a terra vive separado também na mesa"
+          "text": "A distinção vale só fora da terra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que vos separei dos povos",
       "feedbackCorrect": "A separação toca a vida inteira.",
       "feedbackWrong": {
-        "a": "O texto não diz isso.",
-        "b": "A distinção vale na terra.",
-        "c": "As regras seguem na terra."
+        "b": "As regras seguem na terra.",
+        "c": "O texto não diz isso.",
+        "d": "A distinção vale na terra."
       },
       "hint": "Veja a frase sobre separar dos povos.",
       "learningObjective": "Escolher a leitura que o texto sustenta (20:24–25).",
@@ -559,24 +559,24 @@
       "options": [
         {
           "id": "a",
-          "text": "guerra"
-        },
-        {
-          "id": "b",
           "text": "herança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "compra"
+        },
+        {
+          "id": "c",
+          "text": "guerra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Em herança, possuireis a terra deles",
       "feedbackCorrect": "A terra é presente de Deus.",
       "feedbackWrong": {
-        "a": "O verso não fala de guerra.",
-        "c": "Não houve compra."
+        "b": "Não houve compra.",
+        "c": "O verso não fala de guerra."
       },
       "hint": "Veja como a terra é recebida.",
       "learningObjective": "Lembrar a palavra exata do versículo (20:24).",
@@ -607,24 +607,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo sem dono"
+          "text": "Povo de propriedade de Deus"
         },
         {
           "id": "b",
-          "text": "Povo igual a todos"
+          "text": "Povo sem dono"
         },
         {
           "id": "c",
-          "text": "Povo de propriedade de Deus"
+          "text": "Povo igual a todos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que sejam meus",
       "feedbackCorrect": "Pedro chama a igreja de povo de propriedade exclusiva de Deus.",
       "feedbackWrong": {
-        "a": "Pedro diz que pertence a Deus.",
-        "b": "Pedro fala de povo escolhido."
+        "b": "Pedro diz que pertence a Deus.",
+        "c": "Pedro fala de povo escolhido."
       },
       "hint": "Veja como Pedro chama o povo.",
       "learningObjective": "Ligar o versículo ao seu contexto (20:26).",
@@ -723,29 +723,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus separa porque o povo era melhor"
-        },
-        {
-          "id": "b",
-          "text": "Ser separado é viver longe de todos"
-        },
-        {
-          "id": "c",
           "text": "Deus separa para que o povo seja dele"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ser separado é regra sem motivo"
+        },
+        {
+          "id": "c",
+          "text": "Deus separa porque o povo era melhor"
+        },
+        {
+          "id": "d",
+          "text": "Ser separado é viver longe de todos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que sejam meus",
       "feedbackCorrect": "A separação nasce da posse amorosa de Deus.",
       "feedbackWrong": {
-        "a": "O texto não diz que eram melhores.",
-        "b": "É pertencer a Deus, não fugir de todos.",
-        "d": "O motivo é dado: Deus é santo."
+        "b": "O motivo é dado: Deus é santo.",
+        "c": "O texto não diz que eram melhores.",
+        "d": "É pertencer a Deus, não fugir de todos."
       },
       "hint": "Veja o que Deus quer que o povo seja para ele.",
       "learningObjective": "Escolher a leitura que o texto sustenta (20:26).",
@@ -817,11 +817,11 @@
         },
         {
           "id": "b",
-          "text": "comei"
+          "text": "guardai"
         },
         {
           "id": "c",
-          "text": "guardai"
+          "text": "comei"
         }
       ],
       "correctOptionId": "a",
@@ -829,8 +829,8 @@
       "evidenceSpan": "essas coisas apartai de vós",
       "feedbackCorrect": "O imundo devia ficar longe.",
       "feedbackWrong": {
-        "b": "Comer é o que se evita.",
-        "c": "Guardar não é a ordem."
+        "b": "Guardar não é a ordem.",
+        "c": "Comer é o que se evita."
       },
       "hint": "Veja a ordem sobre essas coisas.",
       "learningObjective": "Lembrar a palavra exata do versículo (20:25).",

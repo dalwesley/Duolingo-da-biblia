@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "estranhos"
+          "text": "estrangeiros"
         },
         {
           "id": "c",
-          "text": "estrangeiros"
+          "text": "estranhos"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "A nossa herança foi entregue a estranhos",
       "feedbackCorrect": "A herança foi entregue a estranhos.",
       "feedbackWrong": {
-        "b": "\"Estranhos\" são quem recebe, não o que se perde.",
-        "c": "\"Estrangeiros\" recebem as casas, não são o bem perdido."
+        "b": "\"Estrangeiros\" recebem as casas, não são o bem perdido.",
+        "c": "\"Estranhos\" são quem recebe, não o que se perde."
       },
       "hint": "Procure o sujeito no começo do versículo.",
       "learningObjective": "Identificar a herança perdida.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Água por preço e lenha a custo"
-        },
-        {
-          "id": "b",
-          "text": "De graça, como nos dias antigos"
-        },
-        {
-          "id": "c",
           "text": "Só com milagres sem esforço"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Já não precisam de água nem lenha"
+        },
+        {
+          "id": "c",
+          "text": "Água por preço e lenha a custo"
+        },
+        {
+          "id": "d",
+          "text": "De graça, como nos dias antigos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A nossa água bebemos por preço e a nossa lenha vem a custo",
       "feedbackCorrect": "Até o básico agora custa: água e lenha.",
       "feedbackWrong": {
-        "b": "O texto diz por preço e a custo.",
-        "c": "Há preço e custo, não milagre fácil.",
-        "d": "Eles ainda bebem e buscam lenha, com custo."
+        "a": "Há preço e custo, não milagre fácil.",
+        "b": "Eles ainda bebem e buscam lenha, com custo.",
+        "d": "O texto diz por preço e a custo."
       },
       "hint": "Leia as duas cláusulas do versículo.",
       "learningObjective": "Observar o custo da sobrevivência.",
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "reis"
-        },
-        {
-          "id": "b",
           "text": "Órfãos"
         },
         {
+          "id": "b",
+          "text": "Sacerdotes"
+        },
+        {
           "id": "c",
-          "text": "sacerdotes"
+          "text": "Reis"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Órfãos somos, já não temos pai",
       "feedbackCorrect": "Abrém dizendo: Órfãos somos.",
       "feedbackWrong": {
-        "a": "O texto diz órfãos, não reis.",
-        "c": "\"Sacerdotes\" não aparece em 5:3."
+        "b": "\"Sacerdotes\" não aparece em 5:3.",
+        "c": "O texto diz órfãos, não Reis."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Repare nas mães que ficam como viúvas.",
       "learningObjective": "Lembrar a condição confessada do povo.",
       "evidence": [
         "Lamentações 5:3"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamor na desonra"
+          "text": "Orgulho sem pedido"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Orgulho sem pedido"
+          "text": "Clamor na desonra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Lembra-te, Senhor, do que nos tem sucedido",
       "feedbackCorrect": "O clamor abre o canto: ainda há apelo ao Senhor.",
       "feedbackWrong": {
-        "b": "Há clamor explícito, não silêncio.",
-        "c": "Há pedido humilde, não orgulho."
+        "a": "Há pedido humilde, não orgulho.",
+        "b": "Há clamor explícito, não silêncio."
       },
       "hint": "Veja o primeiro verbo do versículo.",
       "learningObjective": "Ligar 5:1 ao clamor na ruína.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "Releia 5:2: herança a estranhos; casas a estrangeiros."
       },
-      "hint": "Veja a quem foram entregues herança e casas.",
+      "hint": "Dois grupos de fora recebem o que era do povo.",
       "learningObjective": "Compreender a perda da herança.",
       "evidence": [
         "Lamentações 5:2"
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em razão"
+          "text": "nosso pão"
         },
         {
           "id": "b",
-          "text": "nossas vidas"
+          "text": "em razão"
         },
         {
           "id": "c",
-          "text": "nosso pão"
+          "text": "nossas vidas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "em razão da espada do deserto",
       "feedbackCorrect": "\"Em razão\" introduz a causa: a espada do deserto.",
       "feedbackWrong": {
-        "b": "\"Nossas vidas\" é o que está em risco, não o marcador.",
-        "c": "\"Nosso pão\" é o que buscam, não a razão."
+        "a": "\"Nosso pão\" é o que buscam, não a razão.",
+        "c": "\"Nossas vidas\" é o que está em risco, não o marcador."
       },
       "hint": "Procure a expressão que introduz a causa.",
       "learningObjective": "Reconhecer o marcador de causa em 5:9.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O clamor nasce da desonra e da perda da herança"
+          "text": "O povo clama porque já descansa em paz"
         },
         {
           "id": "b",
-          "text": "O clamor celebra a herança intacta"
+          "text": "O clamor nasce da desonra e da perda da herança"
         },
         {
           "id": "c",
-          "text": "Não há relação entre oração e ruína"
+          "text": "O clamor celebra a herança intacta"
         },
         {
           "id": "d",
-          "text": "O povo clama porque já descansa em paz"
+          "text": "Não há relação entre oração e ruína"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "considera e olha para a nossa desonra",
       "feedbackCorrect": "Pedem que o Senhor veja a desonra; a herança já foi entregue.",
       "feedbackWrong": {
-        "b": "5:2 mostra herança perdida.",
-        "c": "5:1–2 unem clamor e perda.",
-        "d": "5:5 diz que não têm descanso."
+        "a": "5:5 diz que não têm descanso.",
+        "c": "5:2 mostra herança perdida.",
+        "d": "5:1–2 unem clamor e perda."
       },
       "hint": "Ligue o apelo de 5:1 à perda de 5:2.",
       "learningObjective": "Relacionar clamor e ruína.",
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "descanso"
+          "text": "peso"
         },
         {
           "id": "b",
-          "text": "peso"
+          "text": "descanso"
         },
         {
           "id": "c",
           "text": "perseguição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estamos exaustos e não temos descanso",
       "feedbackCorrect": "Estão exaustos e não têm descanso.",
       "feedbackWrong": {
-        "b": "Há peso sobre eles; o que falta é descanso.",
+        "a": "Há peso sobre eles; o que falta é descanso.",
         "c": "Há perseguição; o que falta é descanso."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "A perseguição pesa e eles ficam exaustos.",
       "learningObjective": "Lembrar a ausência de descanso.",
       "evidence": [
         "Lamentações 5:5"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lembra-te da tua herança"
+          "text": "Celebra a ruína alegre"
         },
         {
           "id": "b",
-          "text": "Esquece o teu povo"
+          "text": "Lembra-te da tua herança"
         },
         {
           "id": "c",
-          "text": "Celebra a ruína alegre"
+          "text": "Esquece o teu povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Lembra-te, Senhor, do que nos tem sucedido",
       "feedbackCorrect": "Nos dois textos, o povo pede: Lembra-te.",
       "feedbackWrong": {
-        "b": "Ambos pedem lembrança, não esquecimento.",
-        "c": "O tom é de clamor, não de celebração."
+        "a": "O tom é de clamor, não de celebração.",
+        "c": "Ambos pedem lembrança, não esquecimento."
       },
       "hint": "Compare o verbo do apelo.",
       "learningObjective": "Relacionar o Lembra-te de Lm e do Salmo.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "desonra"
+          "text": "nossa"
         },
         {
           "id": "b",
@@ -720,18 +720,18 @@
         },
         {
           "id": "c",
-          "text": "nossa"
+          "text": "desonra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "considera e olha para a nossa desonra",
       "feedbackCorrect": "\"Desonra\" é o que pedem que o Senhor veja.",
       "feedbackWrong": {
-        "b": "\"Sucedido\" resume os fatos; o pedido final aponta a desonra.",
-        "c": "\"Nossa\" apenas possui a desonra."
+        "a": "\"Nossa\" apenas possui a desonra.",
+        "b": "\"Sucedido\" resume os fatos; o pedido final aponta a desonra."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "O clamor pede memória do que sucedeu.",
       "learningObjective": "Sustentar com o texto o pedido sobre a desonra.",
       "evidence": [
         "Lamentações 5:1"
@@ -756,15 +756,15 @@
         },
         {
           "id": "b",
-          "text": "A ruína prova que orar não faz sentido"
+          "text": "O povo já descansa livre sob bons senhores"
         },
         {
           "id": "c",
-          "text": "Nada se perdeu; só há exagero poético"
+          "text": "A ruína prova que orar não faz sentido"
         },
         {
           "id": "d",
-          "text": "O povo já descansa livre sob bons senhores"
+          "text": "Nada se perdeu; só há exagero poético"
         }
       ],
       "correctOptionId": "a",
@@ -772,9 +772,9 @@
       "evidenceSpan": "Lembra-te, Senhor, do que nos tem sucedido",
       "feedbackCorrect": "O canto começa e segue com clamor diante da perda real.",
       "feedbackWrong": {
-        "b": "O texto modela o clamor, não o abandono da oração.",
-        "c": "5:2–8 descrevem perdas concretas.",
-        "d": "5:5 e 5:8 negam descanso e liberdade."
+        "b": "5:5 e 5:8 negam descanso e liberdade.",
+        "c": "O texto modela o clamor, não o abandono da oração.",
+        "d": "5:2–8 descrevem perdas concretas."
       },
       "hint": "Compare cada opção com 5:1 e 5:2.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esquece"
-        },
-        {
-          "id": "b",
           "text": "Lembra-te"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Afasta-te"
+        },
+        {
+          "id": "c",
+          "text": "Esquece"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Lembra-te, Senhor, do que nos tem sucedido",
       "feedbackCorrect": "O clamor abre com Lembra-te.",
       "feedbackWrong": {
-        "a": "O verbo é Lembra-te, não Esquece.",
-        "c": "Há apelo de proximidade, não afastamento."
+        "b": "Há apelo de proximidade, não afastamento.",
+        "c": "O verbo é Lembra-te, não Esquece."
       },
       "hint": "É a primeira palavra do capítulo.",
       "learningObjective": "Lembrar o verbo teológico do clamor.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamor na desonra do povo"
-        },
-        {
-          "id": "b",
           "text": "Silêncio sem qualquer pedido"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Orgulho na vitória militar"
+        },
+        {
+          "id": "c",
+          "text": "Clamor na desonra do povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "considera e olha para a nossa desonra",
       "feedbackCorrect": "Nos dois textos, o povo clama na desonra.",
       "feedbackWrong": {
-        "b": "Há clamor explícito nos dois.",
-        "c": "O tom é de desonra, não de vitória."
+        "a": "Há clamor explícito nos dois.",
+        "b": "O tom é de desonra, não de vitória."
       },
       "hint": "Compare o pedido diante da desonra.",
       "learningObjective": "Ligar o clamor de Lm ao do Salmo 79.",

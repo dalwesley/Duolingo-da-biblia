@@ -172,7 +172,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma a ação."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare na ave de grandes asas e no que ela tira do Líbano.",
       "learningObjective": "Identificar a ação da águia.",
       "evidence": [
         "Ezequiel 17:3"
@@ -193,23 +193,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ponta de um"
+          "text": "grandes asas"
         },
         {
           "id": "b",
-          "text": "grandes asas"
+          "text": "ponta de um"
         },
         {
           "id": "c",
           "text": "plumagem longa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levou a ponta de um cedro",
       "feedbackCorrect": "Levou a ponta do cedro.",
       "feedbackWrong": {
-        "b": "Descreve a águia.",
+        "a": "Descreve a águia.",
         "c": "Descreve a águia."
       },
       "hint": "Procure o objeto levado.",
@@ -233,29 +233,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Junto às muitas águas"
+          "text": "Dentro do templo"
         },
         {
           "id": "b",
-          "text": "No deserto seco"
-        },
-        {
-          "id": "c",
           "text": "Sobre o monte Seir"
         },
         {
+          "id": "c",
+          "text": "Junto às muitas águas"
+        },
+        {
           "id": "d",
-          "text": "Dentro do templo"
+          "text": "No deserto seco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a colocou junto às muitas águas como um salgueiro",
       "feedbackCorrect": "Foi posta junto às águas.",
       "feedbackWrong": {
-        "b": "Não é deserto.",
-        "c": "Não é Seir.",
-        "d": "Não é templo."
+        "a": "Não é templo.",
+        "b": "Não é Seir.",
+        "d": "Não é deserto."
       },
       "hint": "Leia o lugar do plantio.",
       "learningObjective": "Reconhecer o plantio.",
@@ -323,24 +323,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cedro"
-        },
-        {
-          "id": "b",
           "text": "salgueiro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "trigo"
+        },
+        {
+          "id": "c",
+          "text": "cedro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levou a ponta de um cedro",
       "feedbackCorrect": "A palavra é cedro.",
       "feedbackWrong": {
-        "b": "O salgueiro vem depois.",
-        "c": "Não é trigo."
+        "a": "O salgueiro vem depois.",
+        "b": "Não é trigo."
       },
       "hint": "Veja o que foi levado.",
       "learningObjective": "Lembrar o termo.",
@@ -371,23 +371,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Enigma e parábola"
+          "text": "Vento oriental"
         },
         {
           "id": "b",
-          "text": "Vento oriental"
+          "text": "Enigma e parábola"
         },
         {
           "id": "c",
           "text": "Cidade de mercadores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "propõe um enigma e usa uma parábola para a casa de Israel",
       "feedbackCorrect": "O versículo abre o gênero da cena.",
       "feedbackWrong": {
-        "b": "É o juízo final.",
+        "a": "É o juízo final.",
         "c": "É o destino do ramo."
       },
       "hint": "Compare a ordem inicial.",
@@ -446,26 +446,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Portanto"
+          "text": "plantada"
         },
         {
           "id": "b",
-          "text": "vento oriental"
+          "text": "Portanto"
         },
         {
           "id": "c",
-          "text": "plantada"
+          "text": "vento oriental"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Portanto, será que, estando plantada, ela prosperará",
       "feedbackCorrect": "\"Portanto\" introduz a conclusão.",
       "feedbackWrong": {
-        "b": "É o agente.",
-        "c": "É a condição."
+        "a": "É a condição.",
+        "c": "É o agente."
       },
-      "hint": "Procure a abertura.",
+      "hint": "Note o conectivo que abre a conclusão sobre a planta.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 17:10"
@@ -490,15 +490,15 @@
         },
         {
           "id": "b",
-          "text": "A segunda águia garante a colheita"
-        },
-        {
-          "id": "c",
           "text": "O vento oriental fortalece os ramos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A videira volta sozinha ao Líbano"
+        },
+        {
+          "id": "d",
+          "text": "A segunda águia garante a colheita"
         }
       ],
       "correctOptionId": "a",
@@ -506,9 +506,9 @@
       "evidenceSpan": "a videira lançou suas raízes em direção a ela",
       "feedbackCorrect": "Infidelidade → juízo do vento.",
       "feedbackWrong": {
-        "b": "Não há garantia.",
-        "c": "O vento seca.",
-        "d": "Não há retorno ao Líbano."
+        "b": "O vento seca.",
+        "c": "Não há retorno ao Líbano.",
+        "d": "Não há garantia."
       },
       "hint": "Una a virada e o juízo.",
       "learningObjective": "Relacionar os polos.",
@@ -569,35 +569,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Ezequiel 17:6, se tornou em ___, produzindo ramos.",
-      "prompt": "Em Ezequiel 17:6, se tornou em ___, produzindo ramos.",
-      "cue": "Em Ezequiel 17:6, se tornou em ___, produzindo ramos.",
+      "question": "Em Ezequiel 17:6, lançando ___.",
+      "prompt": "Em Ezequiel 17:6, lançando ___.",
+      "cue": "Em Ezequiel 17:6, lançando ___.",
       "verseRef": "Ezequiel 17:6",
       "passageText": "E brotou e se tornou uma videira muito ampla, de pouca altura, e para a águia se voltaram seus ramos, porque suas raízes estavam debaixo dela; assim, se tornou em videira, produzindo ramos e lançando renovos.",
-      "template": "E brotou e se tornou uma ___ muito ampla, de pouca altura, e para a águia se voltaram seus ramos, porque suas raízes estavam debaixo dela; assim, se tornou em videira, produzindo ramos e lançando renovos.",
+      "template": "E brotou e se tornou uma videira muito ampla, de pouca altura, e para a águia se voltaram seus ramos, porque suas raízes estavam debaixo dela; assim, se tornou em videira, produzindo ramos e lançando ___.",
       "options": [
         {
           "id": "a",
-          "text": "videira"
+          "text": "espinhos"
         },
         {
           "id": "b",
-          "text": "águia"
+          "text": "sementes"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "renovos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim, se tornou em videira, produzindo ramos e lançando renovos",
-      "feedbackCorrect": "A palavra é videira.",
+      "feedbackCorrect": "A palavra é renovos.",
       "feedbackWrong": {
-        "b": "A águia é quem leva.",
-        "c": "Não é trono."
+        "a": "Não é \"espinhos\". O versículo diz \"renovos\": assim, se tornou em videira, produzindo ramos e lançando renovos.",
+        "b": "Não é \"sementes\". O versículo diz \"renovos\": assim, se tornou em videira, produzindo ramos e lançando renovos."
       },
-      "hint": "Veja no que se tornou.",
+      "hint": "Repare no que a planta lança depois dos ramos.",
       "learningObjective": "Lembrar a figura.",
       "evidence": [
         "Ezequiel 17:6"
@@ -629,11 +629,11 @@
         },
         {
           "id": "b",
-          "text": "Ponta do cedro"
+          "text": "Campo fértil"
         },
         {
           "id": "c",
-          "text": "Campo fértil"
+          "text": "Ponta do cedro"
         }
       ],
       "correctOptionId": "a",
@@ -641,8 +641,8 @@
       "evidenceSpan": "a videira lançou suas raízes em direção a ela",
       "feedbackCorrect": "Nos dois, buscar outra potência falha.",
       "feedbackWrong": {
-        "b": "É a primeira ação.",
-        "c": "É o plantio inicial."
+        "b": "É o plantio inicial.",
+        "c": "É a primeira ação."
       },
       "hint": "Compare a busca de ajuda.",
       "learningObjective": "Relacionar a Jeremias.",
@@ -700,24 +700,24 @@
       "options": [
         {
           "id": "a",
-          "text": "secará totalmente"
-        },
-        {
-          "id": "b",
           "text": "estando plantada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vento oriental"
+        },
+        {
+          "id": "c",
+          "text": "secará totalmente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não se secará totalmente",
       "feedbackCorrect": "A secagem é o destino.",
       "feedbackWrong": {
-        "b": "É a condição.",
-        "c": "É o agente do juízo."
+        "a": "É a condição.",
+        "b": "É o agente do juízo."
       },
       "hint": "Procure o verbo de juízo.",
       "learningObjective": "Tocar o julgamento.",
@@ -744,15 +744,15 @@
         },
         {
           "id": "b",
-          "text": "A videira certamente prosperará onde está"
+          "text": "O vento oriental fortalece a videira"
         },
         {
           "id": "c",
-          "text": "Não há segunda águia na parábola"
+          "text": "A videira certamente prosperará onde está"
         },
         {
           "id": "d",
-          "text": "O vento oriental fortalece a videira"
+          "text": "Não há segunda águia na parábola"
         }
       ],
       "correctOptionId": "a",
@@ -760,9 +760,9 @@
       "evidenceSpan": "Se soprar um vento oriental, não se secará totalmente",
       "feedbackCorrect": "Virada → juízo → secagem.",
       "feedbackWrong": {
-        "b": "A pergunta anuncia o contrário.",
-        "c": "Há segunda águia.",
-        "d": "O vento seca."
+        "b": "O vento seca.",
+        "c": "A pergunta anuncia o contrário.",
+        "d": "Há segunda águia."
       },
       "hint": "Una virada e juízo.",
       "learningObjective": "Escolher a interpretação.",
@@ -823,35 +823,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Ezequiel 17:9, Não arrancará a águia suas ___.",
-      "prompt": "Em Ezequiel 17:9, Não arrancará a águia suas ___.",
-      "cue": "Em Ezequiel 17:9, Não arrancará a águia suas ___.",
+      "question": "Em Ezequiel 17:9, não cortará seu ___.",
+      "prompt": "Em Ezequiel 17:9, não cortará seu ___.",
+      "cue": "Em Ezequiel 17:9, não cortará seu ___.",
       "verseRef": "Ezequiel 17:9",
       "passageText": "Diga: Assim diz o Senhor Deus: Acaso, prosperará? Não arrancará a águia suas raízes e não cortará seu fruto, de modo que todas as folhas de seus brotos se sequem? Não será necessário nem um braço forte nem um grande número de pessoas para arrancá-la pelas raízes.",
-      "template": "Diga: Assim diz o Senhor Deus: Acaso, prosperará? Não arrancará a águia suas ___ e não cortará seu fruto, de modo que todas as folhas de seus brotos se sequem? Não será necessário nem um braço forte nem um grande número de pessoas para arrancá-la pelas raízes.",
+      "template": "Diga: Assim diz o Senhor Deus: Acaso, prosperará? Não arrancará a águia suas raízes e não cortará seu ___, de modo que todas as folhas de seus brotos se sequem? Não será necessário nem um braço forte nem um grande número de pessoas para arrancá-la pelas raízes.",
       "options": [
         {
           "id": "a",
-          "text": "raízes"
+          "text": "fruto"
         },
         {
           "id": "b",
-          "text": "penas"
+          "text": "trono"
         },
         {
           "id": "c",
-          "text": "asas"
+          "text": "nome"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Não arrancará a águia suas raízes",
-      "feedbackCorrect": "A palavra é raízes.",
+      "feedbackCorrect": "A palavra é fruto.",
       "feedbackWrong": {
-        "b": "Não é penas.",
-        "c": "Não é asas."
+        "b": "O versículo não diz que ela corta o trono.",
+        "c": "O versículo não diz que ela corta o nome."
       },
-      "hint": "Veja o que será arrancado.",
+      "hint": "Repare no que a águia corta depois de falar em arrancar.",
       "learningObjective": "Lembrar o termo.",
       "evidence": [
         "Ezequiel 17:9"
@@ -879,23 +879,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cedro levado"
+          "text": "Vento oriental"
         },
         {
           "id": "b",
-          "text": "Vento oriental"
+          "text": "Cedro levado"
         },
         {
           "id": "c",
           "text": "Salgueiro fértil"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levou a ponta de um cedro",
       "feedbackCorrect": "Nos dois, a elite é levada.",
       "feedbackWrong": {
-        "b": "É o juízo posterior.",
+        "a": "É o juízo posterior.",
         "c": "É o plantio."
       },
       "hint": "Compare o transporte.",

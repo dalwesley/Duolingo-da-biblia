@@ -243,29 +243,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sejam primeiramente testados"
-        },
-        {
-          "id": "b",
           "text": "Evitem qualquer teste"
         },
         {
+          "id": "b",
+          "text": "Sejam primeiramente testados"
+        },
+        {
           "id": "c",
-          "text": "Busquem lucro desonesto"
+          "text": "Ignorem a consciência"
         },
         {
           "id": "d",
-          "text": "Ignorem a consciência"
+          "text": "Busquem lucro desonesto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sejam primeiramente testados",
       "feedbackCorrect": "Testados.",
       "feedbackWrong": {
-        "b": "Há teste.",
-        "c": "Proibido.",
-        "d": "Há consciência limpa."
+        "a": "Há teste.",
+        "c": "Há consciência limpa.",
+        "d": "Proibido."
       },
       "hint": "Leia o antes.",
       "learningObjective": "Observar.",
@@ -311,7 +311,7 @@
       "feedbackWrong": {
         "default": "Comece pela casa."
       },
-      "hint": "Comece.",
+      "hint": "Note a casa que sustenta a verdade.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 3:15"
@@ -381,7 +381,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só prédio"
+          "text": "Coluna da verdade"
         },
         {
           "id": "b",
@@ -389,16 +389,16 @@
         },
         {
           "id": "c",
-          "text": "Coluna da verdade"
+          "text": "Só prédio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "coluna e sustentáculo da verdade",
       "feedbackCorrect": "Coluna.",
       "feedbackWrong": {
-        "a": "É a igreja.",
-        "b": "Há verdade."
+        "b": "Há verdade.",
+        "c": "É a igreja."
       },
       "hint": "A definição.",
       "learningObjective": "Ligar.",
@@ -456,7 +456,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "vivo"
         },
         {
           "id": "b",
@@ -464,16 +464,16 @@
         },
         {
           "id": "c",
-          "text": "vivo"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que entendas como deves agir",
       "feedbackCorrect": "Para que.",
       "feedbackWrong": {
-        "b": "Objeto.",
-        "c": "Qualidade."
+        "a": "Qualidade.",
+        "b": "Objeto."
       },
       "hint": "Finalidade.",
       "learningObjective": "Reconhecer.",
@@ -496,7 +496,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A igreja sustenta a verdade cujo centro é o mistério da piedade"
+          "text": "Sustenta o mistério"
         },
         {
           "id": "b",
@@ -504,11 +504,11 @@
         },
         {
           "id": "c",
-          "text": "Piedade só humana"
+          "text": "A verdade ignora Cristo"
         },
         {
           "id": "d",
-          "text": "A verdade ignora Cristo"
+          "text": "Piedade só humana"
         }
       ],
       "correctOptionId": "a",
@@ -517,10 +517,10 @@
       "feedbackCorrect": "Coluna e mistério.",
       "feedbackWrong": {
         "b": "Há mistério.",
-        "c": "Há hino.",
-        "d": "Há Cristo."
+        "c": "Há Cristo.",
+        "d": "Há hino."
       },
-      "hint": "Una.",
+      "hint": "Note a coluna e o mistério da piedade.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 3:15–16"
@@ -564,7 +564,7 @@
       "feedbackWrong": {
         "default": "Comece pelos diáconos."
       },
-      "hint": "Siga.",
+      "hint": "Note o serviço da casa e o mistério da piedade.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 3:8",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "contra"
+          "text": "sem"
         },
         {
           "id": "b",
@@ -596,7 +596,7 @@
         },
         {
           "id": "c",
-          "text": "sem"
+          "text": "contra"
         }
       ],
       "correctOptionId": "b",
@@ -635,11 +635,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem igreja"
+          "text": "Coluna falsa"
         },
         {
           "id": "b",
-          "text": "Coluna falsa"
+          "text": "Sem igreja"
         },
         {
           "id": "c",
@@ -651,10 +651,10 @@
       "evidenceSpan": "a casa de Deus, que é a igreja do Deus vivo",
       "feedbackCorrect": "Casa.",
       "feedbackWrong": {
-        "a": "Há igreja.",
-        "b": "Há verdade."
+        "a": "Há verdade.",
+        "b": "Há igreja."
       },
-      "hint": "Compare.",
+      "hint": "Compare onde o povo de Deus habita.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 3:15",
@@ -715,20 +715,20 @@
         },
         {
           "id": "b",
-          "text": "manifestado"
+          "text": "piedade"
         },
         {
           "id": "c",
-          "text": "piedade"
+          "text": "manifestado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "manifestado na carne",
       "feedbackCorrect": "Manifestado.",
       "feedbackWrong": {
         "a": "Adjetivo.",
-        "c": "Tema."
+        "b": "Tema."
       },
       "hint": "O primeiro.",
       "learningObjective": "Sustentar.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Igreja que guarda a verdade centrada em Cristo"
+          "text": "Verdade em Cristo"
         },
         {
           "id": "b",
@@ -759,11 +759,11 @@
         },
         {
           "id": "c",
-          "text": "Diáconos sem caráter"
+          "text": "Piedade sem Cristo"
         },
         {
           "id": "d",
-          "text": "Piedade sem Cristo"
+          "text": "Diáconos sem caráter"
         }
       ],
       "correctOptionId": "a",
@@ -772,10 +772,10 @@
       "feedbackCorrect": "Verdade em Cristo.",
       "feedbackWrong": {
         "b": "Há coluna.",
-        "c": "Há caráter.",
-        "d": "Há mistério."
+        "c": "Há mistério.",
+        "d": "Há caráter."
       },
-      "hint": "Una.",
+      "hint": "Note quem é o centro da coluna.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 3:15"
@@ -841,7 +841,7 @@
       "options": [
         {
           "id": "a",
-          "text": "dúvida"
+          "text": "piedade"
         },
         {
           "id": "b",
@@ -849,16 +849,16 @@
         },
         {
           "id": "c",
-          "text": "piedade"
+          "text": "dúvida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mistério da piedade",
       "feedbackCorrect": "Piedade.",
       "feedbackWrong": {
-        "a": "Não.",
-        "b": "Não."
+        "b": "Não.",
+        "c": "Não."
       },
       "hint": "O termo.",
       "learningObjective": "Lembrar.",
@@ -889,26 +889,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem encarnação"
+          "text": "Manifestado na carne"
         },
         {
           "id": "b",
-          "text": "Manifestado na carne"
+          "text": "Sem encarnação"
         },
         {
           "id": "c",
           "text": "Glória negada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "manifestado na carne",
       "feedbackCorrect": "Carne.",
       "feedbackWrong": {
-        "a": "Há manifesto.",
+        "b": "Há manifesto.",
         "c": "Há glória."
       },
-      "hint": "Compare.",
+      "hint": "Compare como o Verbo aparece entre nós.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 3:16",

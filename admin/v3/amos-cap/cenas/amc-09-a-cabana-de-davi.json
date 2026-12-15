@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tenda"
-        },
-        {
-          "id": "b",
           "text": "ruínas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "brechas"
+        },
+        {
+          "id": "c",
+          "text": "tenda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "levantarei a tenda caída de Davi",
       "feedbackCorrect": "Levantará a tenda caída de Davi e fechará suas brechas.",
       "feedbackWrong": {
-        "b": "As ruínas serão reerguidas; o objeto principal é a tenda.",
-        "c": "As brechas serão fechadas; o que se levanta é a tenda."
+        "a": "As ruínas serão reerguidas; o objeto principal é a tenda.",
+        "b": "As brechas serão fechadas; o que se levanta é a tenda."
       },
       "hint": "Procure o objeto de \"levantarei\".",
       "learningObjective": "Identificar a tenda de Davi.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Beber o vinho dos vinhedos"
+          "text": "Comer o fruto dos pomares"
         },
         {
           "id": "b",
-          "text": "Comer o fruto dos pomares"
+          "text": "Beber o vinho dos vinhedos"
         },
         {
           "id": "c",
@@ -260,8 +260,8 @@
       "evidenceSpan": "não serão mais arrancados dela",
       "feedbackCorrect": "Serão plantados na terra e não serão mais arrancados.",
       "feedbackWrong": {
-        "a": "Beberão o vinho que plantarem.",
-        "b": "Comerão o fruto dos pomares.",
+        "a": "Comerão o fruto dos pomares.",
+        "b": "Beberão o vinho que plantarem.",
         "d": "Eles habitarão nas cidades reedificadas."
       },
       "hint": "Leia o fim da promessa.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecerei"
+          "text": "plantarei"
         },
         {
           "id": "b",
-          "text": "arrancarei"
+          "text": "esquecerei"
         },
         {
           "id": "c",
-          "text": "plantarei"
+          "text": "arrancarei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu os plantarei na sua terra",
       "feedbackCorrect": "Ele os plantará na terra que lhes deu.",
       "feedbackWrong": {
-        "a": "Ele planta e firma; não esquece.",
-        "b": "O texto diz que não serão mais arrancados."
+        "b": "Ele planta e firma; não esquece.",
+        "c": "O texto diz que não serão mais arrancados."
       },
       "hint": "É o verbo da ação do Senhor.",
       "learningObjective": "Lembrar o verbo do plantio.",
@@ -382,11 +382,11 @@
         },
         {
           "id": "b",
-          "text": "Tenda caída para sempre"
+          "text": "Juízo sem nenhuma esperança"
         },
         {
           "id": "c",
-          "text": "Juízo sem nenhuma esperança"
+          "text": "Tenda caída para sempre"
         }
       ],
       "correctOptionId": "a",
@@ -394,8 +394,8 @@
       "evidenceSpan": "levantarei a tenda caída de Davi",
       "feedbackCorrect": "Depois do juízo, o Senhor restaura a casa de Davi.",
       "feedbackWrong": {
-        "b": "O Senhor promete levantá-la.",
-        "c": "Há promessa clara de restauração."
+        "b": "Há promessa clara de restauração.",
+        "c": "O Senhor promete levantá-la."
       },
       "hint": "Ligue a tenda caída ao levantamento.",
       "learningObjective": "Ligar juízo e restauração.",
@@ -453,26 +453,26 @@
       "options": [
         {
           "id": "a",
-          "text": "olhos"
-        },
-        {
-          "id": "b",
           "text": "reino"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mas"
+        },
+        {
+          "id": "c",
+          "text": "olhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas não destruirei de todo a casa de Jacó",
       "feedbackCorrect": "\"Mas\" introduz a reserva: não destruirá de todo.",
       "feedbackWrong": {
-        "a": "\"Olhos\" descrevem o olhar do Senhor, não o contraste.",
-        "b": "\"Reino\" é o alvo do juízo, não o marcador."
+        "a": "\"Reino\" é o alvo do juízo, não o marcador.",
+        "c": "\"Olhos\" descrevem o olhar do Senhor, não o contraste."
       },
-      "hint": "É a palavra curta antes de \"não destruirei\".",
+      "hint": "Note a palavrinha que poupa a casa de Jacó da ruína total.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Amós 9:8"
@@ -493,7 +493,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A tenda de Davi permanece caída"
+          "text": "Jacó é apagado sem remanescente"
         },
         {
           "id": "b",
@@ -505,7 +505,7 @@
         },
         {
           "id": "d",
-          "text": "Jacó é apagado sem remanescente"
+          "text": "A tenda de Davi permanece caída"
         }
       ],
       "correctOptionId": "b",
@@ -513,9 +513,9 @@
       "evidenceSpan": "levantarei a tenda caída de Davi",
       "feedbackCorrect": "Há juízo sem extinção total, e depois a tenda de Davi é levantada.",
       "feedbackWrong": {
-        "a": "9:11 promete levantá-la.",
+        "a": "9:8 reserva a casa de Jacó.",
         "c": "9:15 diz que não serão mais arrancados.",
-        "d": "9:8 reserva a casa de Jacó."
+        "d": "9:11 promete levantá-la."
       },
       "hint": "Una 9:8 ao \"Naquele dia\" de 9:11.",
       "learningObjective": "Relacionar juízo e restauração.",
@@ -583,23 +583,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que"
+          "text": "Por acaso"
         },
         {
           "id": "b",
-          "text": "Por acaso"
+          "text": "Para que"
         },
         {
           "id": "c",
           "text": "Sem que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que possuam o remanescente de Edom",
       "feedbackCorrect": "\"Para que\" liga a restauração à posse das nações.",
       "feedbackWrong": {
-        "b": "\"Por acaso\" não introduz propósito.",
+        "a": "\"Por acaso\" não introduz propósito.",
         "c": "\"Sem que\" não é o texto."
       },
       "hint": "São as duas primeiras palavras do versículo.",
@@ -635,11 +635,11 @@
         },
         {
           "id": "b",
-          "text": "Tenda caída para sempre"
+          "text": "Fim sem nenhuma restauração"
         },
         {
           "id": "c",
-          "text": "Fim sem nenhuma restauração"
+          "text": "Tenda caída para sempre"
         }
       ],
       "correctOptionId": "a",
@@ -647,8 +647,8 @@
       "evidenceSpan": "levantarei a tenda caída de Davi",
       "feedbackCorrect": "Nos dois textos, a linha de Davi é restaurada após a queda.",
       "feedbackWrong": {
-        "b": "Os textos prometem levantamento.",
-        "c": "Há promessa de restauração."
+        "b": "Há promessa de restauração.",
+        "c": "Os textos prometem levantamento."
       },
       "hint": "Compare a restauração da casa de Davi.",
       "learningObjective": "Relacionar a tenda de Davi ao ramo de Jessé.",
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "arrancados"
         },
         {
           "id": "b",
@@ -715,16 +715,16 @@
         },
         {
           "id": "c",
-          "text": "arrancados"
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não serão mais arrancados dela",
       "feedbackCorrect": "Plantados na terra, não serão mais arrancados.",
       "feedbackWrong": {
-        "a": "\"Deus\" fala; o verbo da segurança é outro.",
-        "b": "\"Terra\" é o lugar; a segurança está em não serem arrancados."
+        "b": "\"Terra\" é o lugar; a segurança está em não serem arrancados.",
+        "c": "\"Deus\" fala; o verbo da segurança é outro."
       },
       "hint": "Procure o verbo depois de \"não serão mais\".",
       "learningObjective": "Sustentar a segurança na terra com o texto.",
@@ -747,15 +747,15 @@
       "options": [
         {
           "id": "a",
-          "text": "A tenda de Davi permanece caída"
+          "text": "O povo será arrancado de novo"
         },
         {
           "id": "b",
-          "text": "Deus restaura a tenda de Davi e planta o povo"
+          "text": "Restaura a tenda de Davi e planta o povo"
         },
         {
           "id": "c",
-          "text": "O povo será arrancado de novo"
+          "text": "A tenda de Davi permanece caída"
         },
         {
           "id": "d",
@@ -767,8 +767,8 @@
       "evidenceSpan": "eu os plantarei na sua terra, e não serão mais arrancados dela",
       "feedbackCorrect": "Deus restaura a tenda de Davi e planta o povo para não ser arrancado.",
       "feedbackWrong": {
-        "a": "9:11 promete levantá-la.",
-        "c": "9:15 nega novo arrancamento.",
+        "a": "9:15 nega novo arrancamento.",
+        "c": "9:11 promete levantá-la.",
         "d": "9:8 reserva a casa de Jacó."
       },
       "hint": "Una 9:8, 9:11 e 9:15.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Siga: Amós 9, Isaías 11 e Atos 15."
       },
-      "hint": "Parta de Amós e avance.",
+      "hint": "Note a tenda caída de Davi ligada ao ramo de Jessé e à citação de Tiago.",
       "learningObjective": "Ver o fio da tenda de Davi na Bíblia.",
       "evidence": [
         "Amós 9:11",
@@ -839,26 +839,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Esquecerei"
-        },
-        {
-          "id": "b",
           "text": "Restaurarei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Arrancarei"
+        },
+        {
+          "id": "c",
+          "text": "Esquecerei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Restaurarei a sorte do meu povo Israel",
       "feedbackCorrect": "\"Restaurarei\": o Senhor recupera a sorte do seu povo.",
       "feedbackWrong": {
-        "a": "Ele restaura, não esquece.",
-        "c": "O arrancamento é negado em 9:15."
+        "b": "O arrancamento é negado em 9:15.",
+        "c": "Ele restaura, não esquece."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Repare nas cidades assoladas e nos vinhedos.",
       "learningObjective": "Lembrar o termo da restauração.",
       "evidence": [
         "Amós 9:14"

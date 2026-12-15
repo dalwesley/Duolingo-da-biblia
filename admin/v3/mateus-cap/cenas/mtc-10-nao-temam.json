@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dois pardais"
+          "text": "seu Pai"
         },
         {
           "id": "b",
-          "text": "um asse"
+          "text": "dois pardais"
         },
         {
           "id": "c",
-          "text": "seu Pai"
+          "text": "um asse"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dois pardais por um asse",
       "feedbackCorrect": "O texto diz que dois pardais se vendem por um asse.",
       "feedbackWrong": {
-        "b": "O asse é o preço, não o que está à venda.",
-        "c": "O Pai é quem consente na queda, não o que se vende."
+        "a": "O Pai é quem consente na queda, não o que se vende.",
+        "c": "O asse é o preço, não o que está à venda."
       },
       "hint": "A primeira frase diz o que custa esse preço.",
       "learningObjective": "Identificar o que o texto diz que se vende por um asse.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Continua escondido para sempre"
-        },
-        {
-          "id": "b",
-          "text": "Perde importância com o tempo"
-        },
-        {
-          "id": "c",
           "text": "Será trazido à luz"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Continua escondido para sempre"
+        },
+        {
+          "id": "c",
           "text": "Fica restrito aos doze"
+        },
+        {
+          "id": "d",
+          "text": "Perde importância com o tempo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nada há encoberto que não venha a ser revelado",
       "feedbackCorrect": "O encoberto não permanece oculto: o texto diz que ele vem a ser revelado.",
       "feedbackWrong": {
-        "a": "O versículo nega que o encoberto permaneça escondido.",
-        "b": "O assunto é revelação, não perda de importância.",
-        "d": "O texto não limita a revelação ao grupo dos doze."
+        "b": "O versículo nega que o encoberto permaneça escondido.",
+        "c": "O texto não limita a revelação ao grupo dos doze.",
+        "d": "O assunto é revelação, não perda de importância."
       },
       "hint": "Leia o que o texto diz que não deixa de ocorrer.",
       "learningObjective": "Observar o destino do que está encoberto.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem de não temer; o que será conhecido vem no fim."
       },
-      "hint": "A primeira parte é a ordem; a revelação vem em seguida.",
+      "hint": "O medo perde a razão diante do que estava encoberto.",
       "learningObjective": "Reconhecer a sequência de Mateus 10:26.",
       "evidence": [
         "Mateus 10:26"
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Mateus 10:28, o que quem mata o corpo não pode matar?",
-      "prompt": "Em Mateus 10:28, o que quem mata o corpo não pode matar?",
-      "cue": "Em Mateus 10:28, o que quem mata o corpo não pode matar?",
+      "question": "Em Mateus 10:28, onde pode perecer tanto a alma como o corpo?",
+      "prompt": "Em Mateus 10:28, onde pode perecer tanto a alma como o corpo?",
+      "cue": "Em Mateus 10:28, onde pode perecer tanto a alma como o corpo?",
       "verseRef": "Mateus 10:28",
       "passageText": "E não temam aqueles que matam o corpo, mas não podem matar a alma; temam, antes, aquele que pode fazer perecer no inferno tanto a alma como o corpo.",
-      "template": "E não temam aqueles que matam o corpo, mas não podem matar a ___; temam, antes, aquele que pode fazer perecer no inferno tanto a alma como o corpo.",
+      "template": "E não temam aqueles que matam o corpo, mas não podem matar a alma; temam, antes, aquele que pode fazer perecer no ___ tanto a alma como o corpo.",
       "options": [
         {
           "id": "a",
-          "text": "carne"
+          "text": "deserto"
         },
         {
           "id": "b",
-          "text": "alma"
+          "text": "inferno"
         },
         {
           "id": "c",
-          "text": "vida"
+          "text": "céu"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "não podem matar a alma",
-      "feedbackCorrect": "Quem mata o corpo não pode matar a alma: o limite está dito no texto.",
+      "feedbackCorrect": "O lugar é o inferno: ali podem perecer alma e corpo.",
       "feedbackWrong": {
-        "a": "O texto não diz carne; diz que não podem matar a alma.",
-        "c": "A palavra do versículo é alma, não vida."
+        "a": "Deserto não aparece. O lugar da perda é outro.",
+        "c": "Céu não é o lugar escrito. O texto nomeia outro."
       },
-      "hint": "É o que fica fora do alcance de quem mata o corpo.",
+      "hint": "O lugar nomeado fica na segunda advertência, com a perda dos dois.",
       "learningObjective": "Lembrar o que quem mata o corpo não pode destruir.",
       "evidence": [
         "Mateus 10:28"
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "encoberto"
+          "text": "Portanto"
         },
         {
           "id": "b",
-          "text": "revelado"
+          "text": "encoberto"
         },
         {
           "id": "c",
-          "text": "Portanto"
+          "text": "revelado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Portanto, não os temais",
       "feedbackCorrect": "Portanto amarra esta ordem ao aviso anterior: por isso, não os temais.",
       "feedbackWrong": {
-        "a": "Encoberto é o que será revelado, não o elo com o que veio antes.",
-        "b": "Revelado diz o destino do oculto, não a ligação com o aviso anterior."
+        "b": "Encoberto é o que será revelado, não o elo com o que veio antes.",
+        "c": "Revelado diz o destino do oculto, não a ligação com o aviso anterior."
       },
       "hint": "É a primeira palavra e puxa o que Jesus já tinha dito.",
       "learningObjective": "Reconhecer a palavra que liga esta fala ao aviso anterior.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O segredo que não deve ser anunciado"
+          "text": "Alguém capaz de atingir alma e corpo"
         },
         {
           "id": "b",
@@ -502,21 +502,21 @@
         },
         {
           "id": "c",
-          "text": "Alguém capaz de atingir alma e corpo"
+          "text": "Os pardais que caem sem o Pai saber"
         },
         {
           "id": "d",
-          "text": "Os pardais que caem sem o Pai saber"
+          "text": "O segredo que não deve ser anunciado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aquele que pode fazer perecer no inferno tanto a alma como o corpo",
       "feedbackCorrect": "O mas separa quem mata o corpo de quem pode fazer perecer alma e corpo.",
       "feedbackWrong": {
-        "a": "O segredo está em Mateus 10:27; aqui o contraste é sobre quem temer.",
         "b": "Quem mata o corpo não mata a alma; o texto não fala de um grupo assim.",
-        "d": "Os pardais vêm no versículo seguinte e não são o contraste desta frase."
+        "c": "Os pardais vêm no versículo seguinte e não são o contraste desta frase.",
+        "d": "O segredo está em Mateus 10:27; aqui o contraste é sobre quem temer."
       },
       "hint": "Olhe quem a frase manda temer depois de falar de quem mata o corpo.",
       "learningObjective": "Compreender o contraste entre quem mata o corpo e quem pode mais.",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "conhecimento"
+          "text": "consentimento"
         },
         {
           "id": "b",
@@ -594,18 +594,18 @@
         },
         {
           "id": "c",
-          "text": "consentimento"
+          "text": "conhecimento"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sem o consentimento do seu Pai",
       "feedbackCorrect": "Nenhum pardal cai sem o consentimento do Pai: a queda não fica fora dele.",
       "feedbackWrong": {
-        "a": "O texto não fala em conhecimento aqui; fala em consentimento.",
-        "b": "Não é um mandamento de queda; é o consentimento do Pai."
+        "b": "Não é um mandamento de queda; é o consentimento do Pai.",
+        "c": "O texto não fala em conhecimento aqui; fala em consentimento."
       },
-      "hint": "Leia a condição sem a qual o pardal não cai.",
+      "hint": "O preço de dois deles vem na frase; a queda depende do Pai.",
       "learningObjective": "Lembrar a palavra que liga a queda do pardal ao Pai.",
       "evidence": [
         "Mateus 10:29"
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Queda fora do alcance"
-        },
-        {
-          "id": "b",
           "text": "Preço que encerra o caso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cuidado até no pardal"
+        },
+        {
+          "id": "c",
+          "text": "Queda fora do alcance"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nenhum deles cairá em terra sem o consentimento do seu Pai",
       "feedbackCorrect": "Lucas diz que nenhum pardal é esquecido; Mateus, que nenhum cai sem o Pai.",
       "feedbackWrong": {
-        "a": "Os dois textos põem o pardal sob o cuidado de Deus, não fora dele.",
-        "b": "O preço só mostra que o pardal é barato; o cuidado continua."
+        "a": "O preço só mostra que o pardal é barato; o cuidado continua.",
+        "c": "Os dois textos põem o pardal sob o cuidado de Deus, não fora dele."
       },
       "hint": "Compare o que acontece com o pardal diante de Deus nos dois textos.",
       "learningObjective": "Relacionar o pardal de Mateus 10:29 ao cuidado descrito em Lucas 12:6.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tenham medo"
+          "text": "muitos pardais"
         },
         {
           "id": "b",
-          "text": "muito mais valor"
+          "text": "tenham medo"
         },
         {
           "id": "c",
-          "text": "muitos pardais"
+          "text": "muito mais valor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vocês são de muito mais valor",
       "feedbackCorrect": "Eles são de muito mais valor: essa é a medida que o texto põe acima dos pardais.",
       "feedbackWrong": {
-        "a": "Ter medo é a ordem que se nega, não a frase que diz o valor deles.",
-        "c": "Os pardais são a comparação; a medida do valor está ao lado."
+        "a": "Os pardais são a comparação; a medida do valor está ao lado.",
+        "b": "Ter medo é a ordem que se nega, não a frase que diz o valor deles."
       },
       "hint": "Procure a frase que mede o valor deles, não a ordem nem as aves.",
       "learningObjective": "Localizar no texto o que sustenta o valor dos discípulos.",
@@ -750,29 +750,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus manda temer quem persegue e mata"
-        },
-        {
-          "id": "b",
-          "text": "Corpo e alma morrem juntos diante dos homens"
-        },
-        {
-          "id": "c",
           "text": "O inferno ameaça quem anuncia a mensagem"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O medo dos homens não é o temor que Jesus pede"
+        },
+        {
+          "id": "c",
+          "text": "Corpo e alma morrem juntos diante dos homens"
+        },
+        {
+          "id": "d",
+          "text": "Jesus manda temer quem persegue e mata"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não temam aqueles que matam o corpo",
       "feedbackCorrect": "Jesus afasta o medo de quem mata o corpo e reserva o temor a quem pode mais.",
       "feedbackWrong": {
-        "a": "A ordem é não temer quem mata o corpo; essa pessoa não pode matar a alma.",
-        "b": "O texto separa as duas: matam o corpo, mas não podem matar a alma.",
-        "c": "O inferno diz a quem temer, não condena quem anuncia a mensagem."
+        "a": "O inferno diz a quem temer, não condena quem anuncia a mensagem.",
+        "c": "O texto separa as duas: matam o corpo, mas não podem matar a alma.",
+        "d": "A ordem é não temer quem mata o corpo; essa pessoa não pode matar a alma."
       },
       "hint": "Compare a ordem de não temer com quem a frase manda temer depois.",
       "learningObjective": "Escolher a leitura do temor que Mateus 10:28 sustenta.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pardal sob o Pai; a coragem de quem é enviado vem no fim."
       },
-      "hint": "O pardal vem primeiro; a coragem é o ponto de chegada.",
+      "hint": "Os cabelos contados são o cuidado que segura a coragem.",
       "learningObjective": "Interpretar a lógica que vai do pardal ao fim do temor.",
       "evidence": [
         "Mateus 10:29",
@@ -846,20 +846,20 @@
         },
         {
           "id": "b",
-          "text": "medo"
+          "text": "pressa"
         },
         {
           "id": "c",
-          "text": "pressa"
+          "text": "medo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não tenham medo",
       "feedbackCorrect": "Medo é o que Jesus afasta: eles não precisam tê-lo, pelo valor que têm.",
       "feedbackWrong": {
         "a": "Não é dúvida que Jesus nomeia; é o medo.",
-        "c": "O texto não fala de pressa; a ordem é não ter medo."
+        "b": "O texto não fala de pressa; a ordem é não ter medo."
       },
       "hint": "É o sentimento que a primeira frase manda deixar.",
       "learningObjective": "Lembrar o termo que carrega a ordem de Jesus aos enviados.",
@@ -890,23 +890,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Temer quem mata o corpo"
+          "text": "Temor a quem pode mais"
         },
         {
           "id": "b",
-          "text": "Temor a quem pode mais"
+          "text": "Temer quem mata o corpo"
         },
         {
           "id": "c",
           "text": "Medo de quem anuncia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temam, antes, aquele que pode fazer perecer",
       "feedbackCorrect": "Os dois textos desviam o temor de quem mata o corpo para quem pode mais.",
       "feedbackWrong": {
-        "a": "Quem mata o corpo é justamente quem os textos mandam não temer.",
+        "b": "Quem mata o corpo é justamente quem os textos mandam não temer.",
         "c": "O anúncio não é a ponte; os dois textos dizem a quem o temor cabe."
       },
       "hint": "Veja a quem os dois textos mandam temer de fato.",

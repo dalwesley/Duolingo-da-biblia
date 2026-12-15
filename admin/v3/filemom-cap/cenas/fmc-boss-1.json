@@ -204,26 +204,26 @@
       "options": [
         {
           "id": "a",
-          "text": "amada Áfia"
-        },
-        {
-          "id": "b",
           "text": "tua casa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Arquipo"
+        },
+        {
+          "id": "c",
+          "text": "amada Áfia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "à igreja que está em tua casa",
       "feedbackCorrect": "A igreja está na casa.",
       "feedbackWrong": {
-        "a": "Áfia é destinatária.",
-        "c": "Arquipo é companheiro."
+        "b": "Arquipo é companheiro.",
+        "c": "Áfia é destinatária."
       },
-      "hint": "Procure o fim do versículo.",
+      "hint": "Note o lar da reunião citada.",
       "learningObjective": "Identificar a igreja na casa.",
       "evidence": [
         "Filemom 1:2"
@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "De abandono da fé"
+          "text": "Só de riqueza"
         },
         {
           "id": "b",
-          "text": "De ódio aos santos"
+          "text": "De abandono da fé"
         },
         {
           "id": "c",
-          "text": "Do amor e da fé no Senhor e nos santos"
+          "text": "De ódio aos santos"
         },
         {
           "id": "d",
-          "text": "Só de riqueza"
+          "text": "Do amor e da fé"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "do amor que você tem e da fé que possui no Senhor Jesus e em todos os santos",
       "feedbackCorrect": "Amor e fé formam o testemunho.",
       "feedbackWrong": {
-        "a": "Há fé.",
-        "b": "Há amor aos santos.",
-        "d": "O texto fala de amor e fé."
+        "a": "O texto fala de amor e fé.",
+        "b": "Há fé.",
+        "c": "Há amor aos santos."
       },
       "hint": "Olhe o conteúdo do ouvir.",
       "learningObjective": "Registrar amor e fé.",
@@ -312,7 +312,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Para que."
       },
-      "hint": "O versículo abre com Para que.",
+      "hint": "Siga o alvo rumo ao campo em que ele vale.",
       "learningObjective": "Reconhecer a ordem de 1:6.",
       "evidence": [
         "Filemom 1:6"
@@ -334,7 +334,7 @@
       "options": [
         {
           "id": "a",
-          "text": "eficaz"
+          "text": "secreta"
         },
         {
           "id": "b",
@@ -342,18 +342,18 @@
         },
         {
           "id": "c",
-          "text": "secreta"
+          "text": "eficaz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se torne eficaz",
       "feedbackCorrect": "O pedido é eficácia.",
       "feedbackWrong": {
-        "b": "Não é inútil.",
-        "c": "O texto aponta eficácia."
+        "a": "O texto aponta eficácia.",
+        "b": "Não é inútil."
       },
-      "hint": "Qual adjetivo Paulo usa?",
+      "hint": "Note a qualidade que Paulo pede à fé.",
       "learningObjective": "Lembrar eficaz.",
       "evidence": [
         "Filemom 1:6"
@@ -382,7 +382,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé e amor conhecidos"
+          "text": "Fé escondida"
         },
         {
           "id": "b",
@@ -390,16 +390,16 @@
         },
         {
           "id": "c",
-          "text": "Fé escondida"
+          "text": "Fé e amor conhecidos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ouvindo falar do amor que você tem e da fé que possui",
       "feedbackCorrect": "O testemunho chega a Paulo pelo ouvir.",
       "feedbackWrong": {
-        "b": "Inclui os santos.",
-        "c": "Há ouvir público."
+        "a": "Há ouvir público.",
+        "b": "Inclui os santos."
       },
       "hint": "Veja o que Paulo ouve.",
       "learningObjective": "Ligar ao testemunho.",
@@ -426,11 +426,11 @@
         },
         {
           "id": "b",
-          "text": "colaborador"
+          "text": "Timóteo"
         },
         {
           "id": "c",
-          "text": "Timóteo"
+          "text": "colaborador"
         }
       ],
       "correctOptionId": "a",
@@ -438,8 +438,8 @@
       "evidenceSpan": "Paulo, prisioneiro de Cristo Jesus",
       "feedbackCorrect": "Ele se chama prisioneiro.",
       "feedbackWrong": {
-        "b": "Colaborador descreve Filemom.",
-        "c": "Timóteo está junto."
+        "b": "Timóteo está junto.",
+        "c": "Colaborador descreve Filemom."
       },
       "hint": "Procure o primeiro substantivo.",
       "learningObjective": "Identificar prisioneiro.",
@@ -485,7 +485,7 @@
       "feedbackWrong": {
         "default": "Comece por Agradeço."
       },
-      "hint": "O versículo abre com Agradeço.",
+      "hint": "Siga o reconhecimento dentro da memória.",
       "learningObjective": "Reconhecer a ordem de 1:4.",
       "evidence": [
         "Filemom 1:4"
@@ -541,23 +541,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo Jesus"
+          "text": "Para que"
         },
         {
           "id": "b",
-          "text": "Para que"
+          "text": "Cristo Jesus"
         },
         {
           "id": "c",
           "text": "todo o bem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Para que a comunhão da sua fé se torne eficaz",
       "feedbackCorrect": "Para que introduz o pedido.",
       "feedbackWrong": {
-        "a": "Cristo é o eixo do bem.",
+        "b": "Cristo é o eixo do bem.",
         "c": "É o conteúdo conhecido."
       },
       "hint": "Procure o início.",
@@ -581,29 +581,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele agradece porque ouve do amor e da fé"
-        },
-        {
-          "id": "b",
-          "text": "Ele ignora o amor aos santos"
-        },
-        {
-          "id": "c",
           "text": "Ele deixa de orar"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Ele agradece porque ouve do amor e da fé"
+        },
+        {
+          "id": "c",
           "text": "Ele agradece apesar de Filemom não ter fé"
+        },
+        {
+          "id": "d",
+          "text": "Ele ignora o amor aos santos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Agradeço ao meu Deus, lembrando-me sempre de você",
       "feedbackCorrect": "Gratidão nasce do que Paulo ouve.",
       "feedbackWrong": {
-        "b": "O amor inclui os santos.",
-        "c": "Há orações.",
-        "d": "Há fé."
+        "a": "Há orações.",
+        "c": "Há fé.",
+        "d": "O amor inclui os santos."
       },
       "hint": "Una agradecer e ouvir.",
       "learningObjective": "Relacionar gratidão e testemunho.",
@@ -649,7 +649,7 @@
       "feedbackWrong": {
         "default": "Siga: gratidão → motivo → propósito."
       },
-      "hint": "O Para que fecha.",
+      "hint": "Siga da lembrança grata ao propósito que ela carrega.",
       "learningObjective": "Ver o movimento da gratidão.",
       "evidence": [
         "Filemom 1:4–6"
@@ -690,7 +690,7 @@
         "b": "Não é solidão.",
         "c": "Não é rivalidade."
       },
-      "hint": "Qual substantivo abre o pedido?",
+      "hint": "Note o laço da fé nesse pedido.",
       "learningObjective": "Lembrar comunhão.",
       "evidence": [
         "Filemom 1:6"
@@ -718,23 +718,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ação de graças e comunhão"
+          "text": "Esquecimento na oração"
         },
         {
           "id": "b",
-          "text": "Esquecimento na oração"
+          "text": "Ação de graças e comunhão"
         },
         {
           "id": "c",
           "text": "Fé sem partilha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Agradeço ao meu Deus, lembrando-me sempre de você",
       "feedbackCorrect": "Nos dois textos, Paulo agradece e liga à comunhão.",
       "feedbackWrong": {
-        "b": "Há memória nas orações.",
+        "a": "Há memória nas orações.",
         "c": "Há comunhão da fé."
       },
       "hint": "Compare gratidão e partilha.",
@@ -759,23 +759,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "fé"
         },
         {
           "id": "b",
-          "text": "fé"
+          "text": "santos"
         },
         {
           "id": "c",
           "text": "Senhor Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "do amor que você tem e da fé que possui",
       "feedbackCorrect": "Amor e fé vêm juntos.",
       "feedbackWrong": {
-        "a": "Santos recebem o amor; a pergunta pede o par com amor.",
+        "b": "Santos recebem o amor; a pergunta pede o par com amor.",
         "c": "Senhor Jesus é em quem está a fé."
       },
       "hint": "Procure o par com amor.",
@@ -857,7 +857,7 @@
       "feedbackWrong": {
         "false": "O versículo fecha com por Cristo Jesus."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note em quem esse bem se encontra.",
       "learningObjective": "Interpretar a origem do bem.",
       "evidence": [
         "Filemom 1:6"
@@ -878,24 +878,24 @@
       "options": [
         {
           "id": "a",
-          "text": "por Cristo Jesus"
-        },
-        {
-          "id": "b",
           "text": "conhecimento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sua fé"
+        },
+        {
+          "id": "c",
+          "text": "por Cristo Jesus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todo o bem que há em nós, por Cristo Jesus",
       "feedbackCorrect": "Por Cristo Jesus ancora o bem.",
       "feedbackWrong": {
-        "b": "Fala do modo do conhecimento.",
-        "c": "Nomeia a comunhão."
+        "a": "Fala do modo do conhecimento.",
+        "b": "Nomeia a comunhão."
       },
       "hint": "Procure o fechamento.",
       "learningObjective": "Sustentar a leitura cristocêntrica.",
@@ -922,25 +922,25 @@
         },
         {
           "id": "b",
-          "text": "Fé e amor se tornam comunhão eficaz em Cristo"
-        },
-        {
-          "id": "c",
           "text": "O bem independe de Cristo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A fé não precisa de comunhão"
+        },
+        {
+          "id": "d",
+          "text": "Fé e amor se tornam comunhão eficaz em Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a comunhão da sua fé se torne eficaz",
       "feedbackCorrect": "Do testemunho nasce a oração pela comunhão eficaz.",
       "feedbackWrong": {
         "a": "Há Para que de eficácia.",
-        "c": "O bem é por Cristo.",
-        "d": "Há pedido pela comunhão."
+        "b": "O bem é por Cristo.",
+        "c": "Há pedido pela comunhão."
       },
       "hint": "Una amor, fé e o Para que.",
       "learningObjective": "Escolher a interpretação.",
@@ -1027,7 +1027,7 @@
         "a": "Não é esquecimento.",
         "c": "Não é silêncio."
       },
-      "hint": "Qual palavra vem depois de pleno?",
+      "hint": "Note o âmbito em que a eficácia vale.",
       "learningObjective": "Lembrar a palavra conhecimento.",
       "evidence": [
         "Filemom 1:6"
@@ -1056,23 +1056,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé sem amor"
+          "text": "Fé e amor aos santos"
         },
         {
           "id": "b",
-          "text": "Fé e amor aos santos"
+          "text": "Fé sem amor"
         },
         {
           "id": "c",
           "text": "Amor sem Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "do amor que você tem e da fé que possui no Senhor Jesus e em todos os santos",
       "feedbackCorrect": "Nos dois textos, Paulo celebra fé e amor.",
       "feedbackWrong": {
-        "a": "Ambos unem fé e amor.",
+        "b": "Ambos unem fé e amor.",
         "c": "A fé está no Senhor."
       },
       "hint": "Compare fé e amor.",
@@ -1097,24 +1097,24 @@
       "options": [
         {
           "id": "a",
-          "text": "todo o bem"
+          "text": "comunhão"
         },
         {
           "id": "b",
-          "text": "eficaz"
+          "text": "todo o bem"
         },
         {
           "id": "c",
-          "text": "comunhão"
+          "text": "eficaz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo o bem que há em nós, por Cristo Jesus",
       "feedbackCorrect": "O bem em nós é o que a comunhão faz conhecer.",
       "feedbackWrong": {
-        "b": "Eficaz descreve a comunhão, não o que há em nós.",
-        "c": "Comunhão é o sujeito do pedido."
+        "a": "Comunhão é o sujeito do pedido.",
+        "c": "Eficaz descreve a comunhão, não o que há em nós."
       },
       "hint": "Procure o que há em nós.",
       "learningObjective": "Sustentar o bem em Cristo.",

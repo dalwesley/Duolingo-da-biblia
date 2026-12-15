@@ -208,20 +208,20 @@
         },
         {
           "id": "b",
-          "text": "Ficará imunda"
+          "text": "sacerdotes"
         },
         {
           "id": "c",
-          "text": "sacerdotes"
+          "text": "Ficará imunda"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ficará imunda",
       "feedbackCorrect": "Os sacerdotes afirmam: Ficará imunda.",
       "feedbackWrong": {
         "a": "\"Cadáver\" é a causa da impureza, não a resposta final.",
-        "c": "\"Sacerdotes\" são quem responde, não o conteúdo da resposta."
+        "b": "\"Sacerdotes\" são quem responde, não o conteúdo da resposta."
       },
       "hint": "Procure a resposta final dos sacerdotes.",
       "learningObjective": "Identificar a resposta sobre impureza.",
@@ -244,7 +244,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abençoar o povo desde este dia"
+          "text": "Enviar outro exílio"
         },
         {
           "id": "b",
@@ -252,23 +252,23 @@
         },
         {
           "id": "c",
-          "text": "Enviar outro exílio"
+          "text": "Abençoar o povo desde este dia"
         },
         {
           "id": "d",
           "text": "Tirar a videira da terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desde este dia, Eu vos abençoarei",
       "feedbackCorrect": "O Senhor promete: desde este dia, Eu vos abençoarei.",
       "feedbackWrong": {
+        "a": "O versículo não fala de exílio.",
         "b": "O versículo anuncia bênção, não novo fechamento.",
-        "c": "O versículo não fala de exílio.",
         "d": "O texto fala de frutos futuros sob bênção, não de arrancar a videira."
       },
-      "hint": "Leia a última frase do versículo.",
+      "hint": "O celeiro vazio e a videira sem fruto mudam de tom.",
       "learningObjective": "Observar a promessa ligada a este dia.",
       "evidence": [
         "Ageu 2:19"
@@ -334,24 +334,24 @@
       "options": [
         {
           "id": "a",
-          "text": "julgarei"
+          "text": "esquecerei"
         },
         {
           "id": "b",
-          "text": "abençoarei"
+          "text": "julgarei"
         },
         {
           "id": "c",
-          "text": "esquecerei"
+          "text": "abençoarei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu vos abençoarei",
       "feedbackCorrect": "O Senhor promete: Eu vos abençoarei.",
       "feedbackWrong": {
-        "a": "\"Julgarei\" não é o verbo da promessa em 2:19.",
-        "c": "\"Esquecerei\" não é o verbo da promessa em 2:19."
+        "a": "\"Esquecerei\" não é o verbo da promessa em 2:19.",
+        "b": "\"Julgarei\" não é o verbo da promessa em 2:19."
       },
       "hint": "É o verbo da última frase.",
       "learningObjective": "Lembrar o verbo da promessa.",
@@ -386,11 +386,11 @@
         },
         {
           "id": "b",
-          "text": "Fim de toda a lei"
+          "text": "Volta imediata ao Egito"
         },
         {
           "id": "c",
-          "text": "Volta imediata ao Egito"
+          "text": "Fim de toda a lei"
         }
       ],
       "correctOptionId": "a",
@@ -398,8 +398,8 @@
       "evidenceSpan": "desde o dia em que se fundou o templo do SENHOR",
       "feedbackCorrect": "O marco da bênção é o dia em que o templo foi fundado.",
       "feedbackWrong": {
-        "b": "O texto não anuncia o fim da lei.",
-        "c": "O texto não fala de volta ao Egito."
+        "b": "O texto não fala de volta ao Egito.",
+        "c": "O texto não anuncia o fim da lei."
       },
       "hint": "Veja o dia que deve ser considerado.",
       "learningObjective": "Ligar 2:18 ao marco do alicerce.",
@@ -461,20 +461,20 @@
         },
         {
           "id": "b",
-          "text": "contudo"
+          "text": "saraiva"
         },
         {
           "id": "c",
-          "text": "saraiva"
+          "text": "contudo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "contudo, entre vocês não houve quem se voltasse para mim",
       "feedbackCorrect": "\"Contudo\" marca o contraste: houve praga, mas não houve volta.",
       "feedbackWrong": {
         "a": "\"Queimaduras\" é uma das pragas, não o marcador.",
-        "c": "\"Saraiva\" é uma das pragas, não o marcador."
+        "b": "\"Saraiva\" é uma das pragas, não o marcador."
       },
       "hint": "É a palavra que introduz o \"não houve\".",
       "learningObjective": "Reconhecer o marcador de contraste em 2:17.",
@@ -501,7 +501,7 @@
         },
         {
           "id": "b",
-          "text": "O povo já santificou tudo o que toca"
+          "text": "Só os sacerdotes estão imundos, não o povo"
         },
         {
           "id": "c",
@@ -509,7 +509,7 @@
         },
         {
           "id": "d",
-          "text": "Só os sacerdotes estão imundos, não o povo"
+          "text": "O povo já santificou tudo o que toca"
         }
       ],
       "correctOptionId": "a",
@@ -517,9 +517,9 @@
       "evidenceSpan": "tudo o que ali oferecem é imundo",
       "feedbackCorrect": "Como a impureza contamina, assim o povo e suas ofertas estão imundos.",
       "feedbackWrong": {
-        "b": "O texto diz que a obra e as ofertas são imundas.",
+        "b": "O Senhor aplica a palavra a este povo e esta nação.",
         "c": "O texto não diz que as ofertas limpam a nação.",
-        "d": "O Senhor aplica a palavra a este povo e esta nação."
+        "d": "O texto diz que a obra e as ofertas são imundas."
       },
       "hint": "Veja o que o Senhor diz da obra e das ofertas.",
       "learningObjective": "Relacionar a lei do impuro à situação do povo.",
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Impureza primeiro; a bênção fecha o trecho."
       },
-      "hint": "Comece pela aplicação ao povo.",
+      "hint": "A oferta imunda e a escassez cabem na bênção do alicerce.",
       "learningObjective": "Seguir o movimento de 2:14–19.",
       "evidence": [
         "Ageu 2:14–19"
@@ -587,23 +587,23 @@
       "options": [
         {
           "id": "a",
-          "text": "escondesse"
+          "text": "voltasse"
         },
         {
           "id": "b",
-          "text": "voltasse"
+          "text": "escondesse"
         },
         {
           "id": "c",
           "text": "alegrasse"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não houve quem se voltasse para mim",
       "feedbackCorrect": "Ninguém se voltasse para o Senhor: a volta faltou.",
       "feedbackWrong": {
-        "a": "\"Escondesse\" não é o verbo da falta em 2:17.",
+        "b": "\"Escondesse\" não é o verbo da falta em 2:17.",
         "c": "\"Alegrasse\" não é o verbo da falta em 2:17."
       },
       "hint": "É o verbo da volta que não aconteceu.",
@@ -639,11 +639,11 @@
         },
         {
           "id": "b",
-          "text": "Fim de toda prometida"
+          "text": "Castigo sem aviso prévio"
         },
         {
           "id": "c",
-          "text": "Castigo sem aviso prévio"
+          "text": "Fim de toda prometida"
         }
       ],
       "correctOptionId": "a",
@@ -651,8 +651,8 @@
       "evidenceSpan": "desde este dia, Eu vos abençoarei",
       "feedbackCorrect": "Nos dois textos, a bênção do Senhor responde à obediência prática.",
       "feedbackWrong": {
-        "b": "Os textos anunciam bênção, não fim das promessas.",
-        "c": "Os textos ligam bênção à resposta do povo, não castigo surpresa."
+        "b": "Os textos ligam bênção à resposta do povo, não castigo surpresa.",
+        "c": "Os textos anunciam bênção, não fim das promessas."
       },
       "hint": "Compare bênção e resposta do Senhor.",
       "learningObjective": "Relacionar a bênção de Ageu à de Malaquias.",
@@ -711,23 +711,23 @@
       "options": [
         {
           "id": "a",
-          "text": "é imundo"
+          "text": "esta nação"
         },
         {
           "id": "b",
-          "text": "esta nação"
+          "text": "é imundo"
         },
         {
           "id": "c",
           "text": "Ageu prosseguiu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tudo o que ali oferecem é imundo",
       "feedbackCorrect": "Tudo o que oferecem é imundo: a impureza alcança as ofertas.",
       "feedbackWrong": {
-        "b": "\"Esta nação\" é o sujeito da aplicação, não o estado das ofertas.",
+        "a": "\"Esta nação\" é o sujeito da aplicação, não o estado das ofertas.",
         "c": "\"Ageu prosseguiu\" introduz a fala, não descreve as ofertas."
       },
       "hint": "Procure o que o Senhor diz das ofertas.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Santo de empréstimo não limpa; bênção segue a obra retomada"
+          "text": "A bênção vem sem relação com o templo"
         },
         {
           "id": "b",
@@ -759,20 +759,20 @@
         },
         {
           "id": "c",
-          "text": "A bênção vem sem relação com o templo"
+          "text": "Santo de empréstimo não limpa; bênção segue a obra retomada"
         },
         {
           "id": "d",
           "text": "Só o passado de escassez importa, não o dia do alicerce"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Assim é este povo, e assim é esta nação perante mim",
       "feedbackCorrect": "Contato superficial com o santo não limpa a vida; a bênção vem com a obra retomada.",
       "feedbackWrong": {
+        "a": "A bênção está ligada ao dia da fundação do templo.",
         "b": "Os sacerdotes dizem que o santo na orla não santifica o tocado.",
-        "c": "A bênção está ligada ao dia da fundação do templo.",
         "d": "O Senhor manda considerar justamente o dia do alicerce."
       },
       "hint": "Ligue a lição dos sacerdotes à promessa do alicerce.",
@@ -890,23 +890,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Força e bênção na obra"
+          "text": "Abandono final de Sião"
         },
         {
           "id": "b",
-          "text": "Abandono final de Sião"
+          "text": "Força e bênção na obra"
         },
         {
           "id": "c",
           "text": "Proibição de construir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "desde este dia, Eu vos abençoarei",
       "feedbackCorrect": "Nos dois textos, a retomada da obra da Casa vem com promessa de bênção.",
       "feedbackWrong": {
-        "b": "Os textos animam a obra e prometem bênção, não abandono.",
+        "a": "Os textos animam a obra e prometem bênção, não abandono.",
         "c": "Os textos apontam construção, não proibição."
       },
       "hint": "Compare obra do templo e bênção.",

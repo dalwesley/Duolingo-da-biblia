@@ -159,28 +159,28 @@
       "evidenceSpan": "Os nomes delas eram: Oolá, a mais velha, e Oolibá, sua irmã",
       "feedbackCorrect": "Nomes, posse e identificação das cidades.",
       "feedbackWrong": { "default": "Comece pelos nomes; feche na identificação." },
-      "hint": "Siga nomes, relação e equivalência.",
+      "hint": "As irmãs recebem nomes figurados que o próprio versículo decifra.",
       "learningObjective": "Reconhecer a sequência de identificação.",
       "evidence": ["Ezequiel 23:4"]
     },
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em Ezequiel 23:4, Samaria é ___.",
+      "question": "Em Ezequiel 23:4, ___ é Oolá.",
       "verseRef": "Ezequiel 23:4",
       "options": [
-        { "id": "a", "text": "Oolá" },
-        { "id": "b", "text": "Oolibá" },
-        { "id": "c", "text": "Assíria" }
+        { "id": "a", "text": "Samaria" },
+        { "id": "b", "text": "Jerusalém" },
+        { "id": "c", "text": "Oolibá" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Samaria é Oolá",
-      "feedbackCorrect": "Samaria corresponde a Oolá.",
+      "feedbackCorrect": "A palavra do texto é Samaria.",
       "feedbackWrong": {
-        "b": "Oolibá é Jerusalém.",
-        "c": "Assíria é o amante, não o nome de Samaria."
+        "b": "Essa cidade corresponde à outra irmã.",
+        "c": "Esse é o nome da irmã, não o da cidade."
       },
-      "hint": "Veja o nome depois de \"Samaria é\".",
+      "hint": "Repare na cidade igualada à irmã mais velha.",
       "learningObjective": "Lembrar a identidade de Oolá.",
       "evidence": ["Ezequiel 23:4"]
     },
@@ -240,7 +240,7 @@
         "b": "São o destino da entrega, não o marcador.",
         "c": "Nomeia o povo; o marcador abre a frase."
       },
-      "hint": "Procure a palavra que abre o versículo.",
+      "hint": "Note o conectivo que abre a entrega nas mãos dos amantes.",
       "learningObjective": "Tocar o marcador de resultado.",
       "evidence": ["Ezequiel 23:9"]
     },
@@ -250,7 +250,7 @@
       "question": "Como Ezequiel 23:5 e 23:9 se relacionam?",
       "verseRef": "Ezequiel 23:5",
       "options": [
-        { "id": "a", "text": "Ela se entrega aos assírios e é julgada por eles" },
+        { "id": "a", "text": "A entrega aos assírios vira juízo" },
         { "id": "b", "text": "Os assírios a libertam do Senhor" },
         { "id": "c", "text": "O Egito substitui a Assíria no juízo" },
         { "id": "d", "text": "Oolá permanece fiel e é poupada" }
@@ -281,7 +281,7 @@
       "evidenceSpan": "a entreguei nas mãos dos seus amantes",
       "feedbackCorrect": "Apresentação → entrega voluntária → juízo.",
       "feedbackWrong": { "default": "Comece pelas irmãs; feche no juízo." },
-      "hint": "Pense em nomes, paixão e juízo.",
+      "hint": "As irmãs recebem nome; Oolá busca a Assíria e o Senhor a entrega.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": ["Ezequiel 23:4", "Ezequiel 23:5", "Ezequiel 23:9"]
     },
@@ -302,7 +302,7 @@
         "b": "Não é fome: é espada.",
         "c": "Não é pedra: é espada."
       },
-      "hint": "Veja o substantivo depois de \"mataram à\".",
+      "hint": "Repare no instrumento com que a mataram depois da vergonha.",
       "learningObjective": "Lembrar o modo do juízo.",
       "evidence": ["Ezequiel 23:10"]
     },
@@ -400,28 +400,28 @@
       "evidenceSpan": "sobre ela se executaram juízos",
       "feedbackCorrect": "Desejo → entrega divina → juízo mortal.",
       "feedbackWrong": { "default": "Comece na entrega voluntária; feche no juízo." },
-      "hint": "Pense em paixão, entrega e execução.",
+      "hint": "A entrega aos assírios volta contra ela; a espada executa o juízo.",
       "learningObjective": "Encadear a lógica do juízo.",
       "evidence": ["Ezequiel 23:5", "Ezequiel 23:9", "Ezequiel 23:10"]
     },
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em Ezequiel 23:4, Jerusalém é ___.",
+      "question": "Em Ezequiel 23:4, ___ é Oolibá.",
       "verseRef": "Ezequiel 23:4",
       "options": [
-        { "id": "a", "text": "Oolibá" },
-        { "id": "b", "text": "Oolá" },
-        { "id": "c", "text": "Assíria" }
+        { "id": "a", "text": "Jerusalém" },
+        { "id": "b", "text": "Samaria" },
+        { "id": "c", "text": "Oolá" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Jerusalém é Oolibá",
-      "feedbackCorrect": "Jerusalém corresponde a Oolibá.",
+      "feedbackCorrect": "A palavra do texto é Jerusalém.",
       "feedbackWrong": {
-        "b": "Oolá é Samaria.",
-        "c": "Assíria não é o nome de Jerusalém."
+        "b": "Essa cidade corresponde à mais velha.",
+        "c": "Esse é o nome da mais velha, não o da cidade."
       },
-      "hint": "Veja o nome depois de \"Jerusalém é\".",
+      "hint": "Repare na cidade igualada à outra irmã.",
       "learningObjective": "Lembrar a identidade de Oolibá.",
       "evidence": ["Ezequiel 23:4"]
     },

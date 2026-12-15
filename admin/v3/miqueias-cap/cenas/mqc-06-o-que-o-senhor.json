@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Arão"
+          "text": "Miriã"
         },
         {
           "id": "b",
@@ -213,7 +213,7 @@
         },
         {
           "id": "c",
-          "text": "Miriã"
+          "text": "Arão"
         }
       ],
       "correctOptionId": "b",
@@ -221,8 +221,8 @@
       "evidenceSpan": "eu te fiz sair da terra do Egito",
       "feedbackCorrect": "Fez sair da terra do Egito.",
       "feedbackWrong": {
-        "a": "Arão também foi enviado; o lugar é o Egito.",
-        "c": "Miriã foi enviada à frente, não o lugar da saída."
+        "a": "Miriã foi enviada à frente, não o lugar da saída.",
+        "c": "Arão também foi enviado; o lugar é o Egito."
       },
       "hint": "Procure o lugar após \"terra do\".",
       "learningObjective": "Identificar o êxodo na memória do Senhor.",
@@ -269,7 +269,7 @@
         "c": "O texto fala de controvérsia e juízo.",
         "d": "Os montes são chamados a ouvir."
       },
-      "hint": "Veja o que o Senhor tem com o povo.",
+      "hint": "Os montes ouvem a queixa e Israel vai a juízo.",
       "learningObjective": "Observar a contenda divina.",
       "evidence": [
         "Miqueias 6:2"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça, misericórdia e humildade"
+          "text": "Só holocaustos sem ética"
         },
         {
           "id": "b",
-          "text": "Silêncio diante da contenda"
+          "text": "Justiça, misericórdia e humildade"
         },
         {
           "id": "c",
-          "text": "Só holocaustos sem ética"
+          "text": "Silêncio diante da contenda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pratiques a justiça, ames a misericórdia e andes humildemente",
       "feedbackCorrect": "O Senhor pede justiça, misericórdia e humildade, não só ofertas.",
       "feedbackWrong": {
-        "b": "O Senhor exige resposta prática.",
-        "c": "6:7–8 relativiza ofertas sem essas práticas."
+        "a": "6:7–8 relativiza ofertas sem essas práticas.",
+        "c": "O Senhor exige resposta prática."
       },
       "hint": "Veja o trio de exigências.",
       "learningObjective": "Ligar 6:8 ao pedido central da cena.",
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "montes"
+          "text": "porque"
         },
         {
           "id": "c",
-          "text": "porque"
+          "text": "montes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porque o Senhor tem uma controvérsia",
       "feedbackCorrect": "\"Porque\" introduz a controvérsia como razão.",
       "feedbackWrong": {
         "a": "Terra é o cenário dos fundamentos.",
-        "b": "Montes são os ouvintes, não o marcador."
+        "c": "Montes são os ouvintes, não o marcador."
       },
       "hint": "É a palavra antes de \"o Senhor tem\".",
       "learningObjective": "Reconhecer o marcador de causa em 6:2.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Andar com Deus é opcional se houver azeite"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor só quer holocaustos sem justiça"
-        },
-        {
-          "id": "c",
           "text": "Milhares de carneiros cancelam o pedido ético"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ofertas não substituem justiça, misericórdia e humildade"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor só quer holocaustos sem justiça"
+        },
+        {
+          "id": "d",
+          "text": "Andar com Deus é opcional se houver azeite"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o que o SENHOR exige de ti",
       "feedbackCorrect": "Ofertas não bastam; o Senhor exige justiça, misericórdia e humildade.",
       "feedbackWrong": {
-        "a": "6:8 exige andar humildemente.",
-        "b": "6:8 declara o trio ético.",
-        "c": "6:7 questiona milhares de carneiros."
+        "a": "6:7 questiona milhares de carneiros.",
+        "c": "6:8 declara o trio ético.",
+        "d": "6:8 exige andar humildemente."
       },
       "hint": "Compare a pergunta de 6:6–7 com a resposta de 6:8.",
       "learningObjective": "Relacionar ritual e exigência ética.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "acaso"
+          "text": "nunca"
         },
         {
           "id": "b",
@@ -596,7 +596,7 @@
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "acaso"
         }
       ],
       "correctOptionId": "b",
@@ -604,8 +604,8 @@
       "evidenceSpan": "para que conheças os atos de justiça do Senhor",
       "feedbackCorrect": "\"Para\" introduz o propósito: conhecer os atos de justiça.",
       "feedbackWrong": {
-        "a": "\"Acaso\" não aparece nesse fim.",
-        "c": "\"Nunca\" não marca o propósito."
+        "a": "\"Nunca\" não marca o propósito.",
+        "c": "\"Acaso\" não aparece nesse fim."
       },
       "hint": "São as duas primeiras palavras do propósito final.",
       "learningObjective": "Lembrar o marcador de propósito em 6:5.",
@@ -636,23 +636,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto sem nenhuma ética"
+          "text": "Misericórdia, não só sacrifício"
         },
         {
           "id": "b",
-          "text": "Misericórdia, não só sacrifício"
+          "text": "Culto sem nenhuma ética"
         },
         {
           "id": "c",
           "text": "Só holocaustos bastam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ames a misericórdia",
       "feedbackCorrect": "Nos dois textos, misericórdia pesa mais que só sacrifício.",
       "feedbackWrong": {
-        "a": "A ética é exigida.",
+        "b": "A ética é exigida.",
         "c": "Os textos relativizam ofertas isoladas."
       },
       "hint": "Compare misericórdia e culto.",
@@ -760,21 +760,21 @@
         },
         {
           "id": "c",
-          "text": "Só rituais bastam sem mudança de vida"
+          "text": "Deus exige justiça, misericórdia e andar humilde"
         },
         {
           "id": "d",
-          "text": "Deus exige justiça, misericórdia e andar humilde"
+          "text": "Só rituais bastam sem mudança de vida"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pratiques a justiça, ames a misericórdia e andes humildemente",
       "feedbackCorrect": "Deus lembra a salvação e exige vida justa, misericordiosa e humilde.",
       "feedbackWrong": {
         "a": "6:8 exige andar humildemente.",
         "b": "6:4–5 traz a memória do êxodo.",
-        "c": "6:7–8 relativiza rituais isolados."
+        "d": "6:7–8 relativiza rituais isolados."
       },
       "hint": "Una 6:4–5 a 6:8.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto vazio de misericórdia"
+          "text": "Justiça, misericórdia e fé"
         },
         {
           "id": "b",
-          "text": "Justiça, misericórdia e fé"
+          "text": "Culto vazio de misericórdia"
         },
         {
           "id": "c",
           "text": "Só dízimo sem ética"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pratiques a justiça, ames a misericórdia",
       "feedbackCorrect": "Nos dois textos, justiça e misericórdia são o peso maior.",
       "feedbackWrong": {
-        "a": "Misericórdia é exigida.",
+        "b": "Misericórdia é exigida.",
         "c": "Os textos priorizam o essencial ético."
       },
       "hint": "Compare o essencial da prática.",

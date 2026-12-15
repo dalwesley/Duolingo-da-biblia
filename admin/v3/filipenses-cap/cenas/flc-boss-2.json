@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o versículo."
       },
-      "hint": "Olhe lucro e perda.",
+      "hint": "Cristo pesa mais que o passado.",
       "learningObjective": "Relembrar a perda.",
       "evidence": [
         "Filipenses 3:7"
@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "compreensão"
+          "text": "mente"
         },
         {
           "id": "c",
-          "text": "mente"
+          "text": "compreensão"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "a paz de Deus",
       "feedbackCorrect": "A paz de Deus.",
       "feedbackWrong": {
-        "b": "Compreensão é o que ultrapassa.",
-        "c": "Mente também é protegida."
+        "b": "Mente também é protegida.",
+        "c": "Compreensão é o que ultrapassa."
       },
       "hint": "Veja o sujeito.",
       "learningObjective": "Identificar a paz.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para a perfeição já plena"
-        },
-        {
-          "id": "b",
           "text": "Para a ansiedade"
         },
         {
+          "id": "b",
+          "text": "Para a perfeição já plena"
+        },
+        {
           "id": "c",
-          "text": "Para o alvo e o prêmio"
+          "text": "Para o lucro antigo"
         },
         {
           "id": "d",
-          "text": "Para o lucro antigo"
+          "text": "Para o alvo e o prêmio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "prossigo para o alvo, para o prêmio",
       "feedbackCorrect": "Alvo e prêmio.",
       "feedbackWrong": {
-        "a": "Ainda não é perfeito.",
-        "b": "Ansiedade é rejeitada.",
-        "d": "Lucro virou perda."
+        "a": "Ansiedade é rejeitada.",
+        "b": "Ainda não é perfeito.",
+        "c": "Lucro virou perda."
       },
       "hint": "Leia o fim.",
       "learningObjective": "Ver o alvo.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela perda."
       },
-      "hint": "Siga 3:7–8.",
+      "hint": "Cristo pesa mais que o antigo ganho.",
       "learningObjective": "Seguir até ganhar Cristo.",
       "evidence": [
         "Filipenses 3:7–8"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "lucro"
+          "text": "ansiedade"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "ansiedade"
+          "text": "lucro"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "prossigo para o alvo",
       "feedbackCorrect": "Alvo é a meta.",
       "feedbackWrong": {
-        "a": "Lucro virou perda.",
-        "c": "Ansiedade é rejeitada."
+        "a": "Ansiedade é rejeitada.",
+        "c": "Lucro virou perda."
       },
       "hint": "Veja o complemento.",
       "learningObjective": "Lembrar alvo.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ansiedade como mando"
+          "text": "Oração com ações de graças"
         },
         {
           "id": "b",
-          "text": "Lucro como meta"
+          "text": "Ansiedade como mando"
         },
         {
           "id": "c",
-          "text": "Oração com ações de graças"
+          "text": "Lucro como meta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "com ações de graças",
       "feedbackCorrect": "Oração responde à ansiedade no bloco.",
       "feedbackWrong": {
-        "a": "Ansiedade é rejeitada.",
-        "b": "Lucro virou perda."
+        "b": "Ansiedade é rejeitada.",
+        "c": "Lucro virou perda."
       },
       "hint": "Ligue oração ao bloco.",
       "learningObjective": "Ligar o contexto à oração.",
@@ -423,23 +423,23 @@
       "options": [
         {
           "id": "a",
-          "text": "prêmio"
+          "text": "alvo"
         },
         {
           "id": "b",
-          "text": "alvo"
+          "text": "prêmio"
         },
         {
           "id": "c",
           "text": "vocação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para o prêmio da soberana vocação",
       "feedbackCorrect": "Prêmio.",
       "feedbackWrong": {
-        "b": "Alvo é a meta.",
+        "a": "Alvo é a meta.",
         "c": "Vocação qualifica o prêmio."
       },
       "hint": "Veja o complemento do alvo.",
@@ -486,7 +486,7 @@
       "feedbackWrong": {
         "default": "Comece pela alegria."
       },
-      "hint": "Siga 4:4–5.",
+      "hint": "A alegria se apoia na proximidade.",
       "learningObjective": "Seguir a alegria.",
       "evidence": [
         "Filipenses 4:4–5"
@@ -542,7 +542,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nada"
+          "text": "oração"
         },
         {
           "id": "b",
@@ -550,7 +550,7 @@
         },
         {
           "id": "c",
-          "text": "oração"
+          "text": "nada"
         }
       ],
       "correctOptionId": "b",
@@ -558,10 +558,10 @@
       "evidenceSpan": "em tudo, porém, apresentem suas petições",
       "feedbackCorrect": "O porém marca a virada.",
       "feedbackWrong": {
-        "a": "Nada qualifica a ansiedade.",
-        "c": "Oração é o meio."
+        "a": "Oração é o meio.",
+        "c": "Nada qualifica a ansiedade."
       },
-      "hint": "Procure a conjunção.",
+      "hint": "A ansiedade cede e as petições sobem.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Filipenses 4:6"
@@ -586,25 +586,25 @@
         },
         {
           "id": "b",
-          "text": "O prêmio já foi tomado por completo"
+          "text": "Ainda não perfeito; por isso prossigo ao alvo"
         },
         {
           "id": "c",
-          "text": "Perfeição dispensa o alvo"
+          "text": "O prêmio já foi tomado por completo"
         },
         {
           "id": "d",
-          "text": "Ainda não perfeito; por isso prossigo ao alvo"
+          "text": "Perfeição dispensa o alvo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "prossigo para o alvo",
       "feedbackCorrect": "Não perfeito; prossigo.",
       "feedbackWrong": {
         "a": "Avança para o diante.",
-        "b": "Ainda não alcançou.",
-        "c": "Há prosseguir."
+        "c": "Ainda não alcançou.",
+        "d": "Há prosseguir."
       },
       "hint": "Una 3:12 e 3:14.",
       "learningObjective": "Relacionar perfeição e alvo.",
@@ -676,20 +676,20 @@
         },
         {
           "id": "b",
-          "text": "compreensão"
+          "text": "perda"
         },
         {
           "id": "c",
-          "text": "perda"
+          "text": "compreensão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que ultrapassa toda compreensão",
       "feedbackCorrect": "Compreensão é o que a paz ultrapassa.",
       "feedbackWrong": {
         "a": "Alvo é de 3:14.",
-        "c": "Perda é de 3:7."
+        "b": "Perda é de 3:7."
       },
       "hint": "Veja o que ultrapassa.",
       "learningObjective": "Lembrar compreensão.",
@@ -720,24 +720,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça pela fé"
+          "text": "Ansiedade"
         },
         {
           "id": "b",
-          "text": "Lucro da lei"
+          "text": "Justiça pela fé"
         },
         {
           "id": "c",
-          "text": "Ansiedade"
+          "text": "Lucro da lei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a justiça que vem de Deus, baseada na fé",
       "feedbackCorrect": "Ambos apontam justiça pela fé.",
       "feedbackWrong": {
-        "b": "Lei não justifica.",
-        "c": "Ansiedade é de 4:6."
+        "a": "Ansiedade é de 4:6.",
+        "c": "Lei não justifica."
       },
       "hint": "Compare a justiça.",
       "learningObjective": "Ligar a justiça pela fé.",
@@ -760,7 +760,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "amor"
         },
         {
           "id": "b",
@@ -768,18 +768,18 @@
         },
         {
           "id": "c",
-          "text": "amor"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas o que para mim era lucro",
       "feedbackCorrect": "O Mas marca a virada.",
       "feedbackWrong": {
-        "b": "Lucro é o passado.",
-        "c": "Amor a Cristo motiva."
+        "a": "Amor a Cristo motiva.",
+        "b": "Lucro é o passado."
       },
-      "hint": "Procure a conjunção.",
+      "hint": "O passado lucrativo muda de valor.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Filipenses 3:7"
@@ -823,7 +823,7 @@
       "feedbackWrong": {
         "default": "Comece pela ansiedade."
       },
-      "hint": "Siga 4:6–7.",
+      "hint": "Quem entrega o cuidado recebe guarda interior.",
       "learningObjective": "Ordenar até a paz.",
       "evidence": [
         "Filipenses 4:6–7"
@@ -923,25 +923,25 @@
         },
         {
           "id": "b",
-          "text": "Perfeição já plena"
+          "text": "Cristo é ganho e há paz"
         },
         {
           "id": "c",
-          "text": "Cristo é o ganho; a paz guarda pela oração"
+          "text": "Lucro humano é o alvo"
         },
         {
           "id": "d",
-          "text": "Lucro humano é o alvo"
+          "text": "Perfeição já plena"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para ganhar a Cristo",
       "feedbackCorrect": "Ganho e paz.",
       "feedbackWrong": {
         "a": "Ansiedade é rejeitada.",
-        "b": "Ainda prossigue.",
-        "d": "Lucro virou perda."
+        "c": "Lucro virou perda.",
+        "d": "Ainda prossigue."
       },
       "hint": "Una ganho e paz.",
       "learningObjective": "Escolher a interpretação.",
@@ -1013,11 +1013,11 @@
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "alvo"
         },
         {
           "id": "c",
-          "text": "alvo"
+          "text": "paz"
         }
       ],
       "correctOptionId": "a",
@@ -1025,8 +1025,8 @@
       "evidenceSpan": "as considero como refugo",
       "feedbackCorrect": "Refugo nomeia o antigo lucro.",
       "feedbackWrong": {
-        "b": "Paz é de 4:7.",
-        "c": "Alvo é de 3:14."
+        "b": "Alvo é de 3:14.",
+        "c": "Paz é de 4:7."
       },
       "hint": "Veja como ele nomeia o perdido.",
       "learningObjective": "Lembrar refugo.",
@@ -1057,24 +1057,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lucro da lei"
-        },
-        {
-          "id": "b",
           "text": "Perfeição plena"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Não andeis ansiosos"
+        },
+        {
+          "id": "c",
+          "text": "Lucro da lei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não estejam ansiosos por nada",
       "feedbackCorrect": "Ambos rejeitam a ansiedade.",
       "feedbackWrong": {
-        "a": "Lei não é o tema.",
-        "b": "Ainda prossigue."
+        "a": "Ainda prossigue.",
+        "c": "Lei não é o tema."
       },
       "hint": "Compare a ansiedade.",
       "learningObjective": "Ligar o não ansiosos.",
@@ -1097,7 +1097,7 @@
       "options": [
         {
           "id": "a",
-          "text": "prossigo"
+          "text": "perfeição"
         },
         {
           "id": "b",
@@ -1105,16 +1105,16 @@
         },
         {
           "id": "c",
-          "text": "perfeição"
+          "text": "prossigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas prossigo para conquistar",
       "feedbackCorrect": "Prossigo.",
       "feedbackWrong": {
-        "b": "Recebido é negado.",
-        "c": "Perfeição não atingida."
+        "a": "Perfeição não atingida.",
+        "b": "Recebido é negado."
       },
       "hint": "Veja o verbo depois de mas.",
       "learningObjective": "Tocar o prosseguir.",
@@ -1160,7 +1160,7 @@
       "feedbackWrong": {
         "default": "A paz fecha."
       },
-      "hint": "Siga 4:8–9.",
+      "hint": "O que ocupa a mente pede a mesma vida.",
       "learningObjective": "Ordenar até o Deus da paz.",
       "evidence": [
         "Filipenses 4:8–9"

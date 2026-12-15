@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "Siló"
+          "text": "peleja"
         },
         {
           "id": "c",
-          "text": "peleja"
+          "text": "Siló"
         }
       ],
       "correctOptionId": "a",
@@ -217,8 +217,8 @@
       "evidenceSpan": "enviaram Finéias, filho de Eleazar",
       "feedbackCorrect": "Enviaram Finéias.",
       "feedbackWrong": {
-        "b": "Siló é onde se reuniram.",
-        "c": "Peleja é o plano."
+        "b": "Peleja é o plano.",
+        "c": "Siló é onde se reuniram."
       },
       "hint": "Veja o objeto de enviaram.",
       "learningObjective": "Identificar o enviado.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para saírem à peleja"
-        },
-        {
-          "id": "b",
           "text": "Para celebrar a Páscoa"
         },
         {
+          "id": "b",
+          "text": "Para saírem à peleja"
+        },
+        {
           "id": "c",
-          "text": "Para lançar sortes"
+          "text": "Para edificar outro altar"
         },
         {
           "id": "d",
-          "text": "Para edificar outro altar"
+          "text": "Para lançar sortes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para saírem à peleja",
       "feedbackCorrect": "Reunião com intenção de pelear.",
       "feedbackWrong": {
-        "b": "Não é Páscoa aqui.",
-        "c": "Não são sortes.",
-        "d": "O altar já foi dos do leste."
+        "a": "Não é Páscoa aqui.",
+        "c": "O altar já foi dos do leste.",
+        "d": "Não são sortes."
       },
       "hint": "Leia o para.",
       "learningObjective": "Reconhecer a intenção de pelear.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo envio."
       },
-      "hint": "Quem envia primeiro?",
+      "hint": "Israel manda Finéias, filho de Eleazar, aos de Rúben.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 22:13"
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Josué 22:10, complete: edificaram um ___ junto ao Jordão.",
-      "prompt": "Em Josué 22:10, complete: edificaram um ___ junto ao Jordão.",
-      "cue": "Em Josué 22:10, complete: edificaram um ___ junto ao Jordão.",
+      "question": "Em Josué 22:10, complete: os filhos de Rúben ___ um altar.",
+      "prompt": "Em Josué 22:10, complete: os filhos de Rúben ___ um altar.",
+      "cue": "Em Josué 22:10, complete: os filhos de Rúben ___ um altar.",
       "verseRef": "Josué 22:10",
       "passageText": "E, ao chegarem aos limites do Jordão, na terra de Canaã, os filhos de Rúben, os filhos de Gade e a meia tribo de Manassés edificaram um altar junto ao Jordão, um altar grande e vistoso.",
-      "template": "E, ao chegarem aos limites do Jordão, na terra de Canaã, os filhos de Rúben, os filhos de Gade e a meia tribo de Manassés edificaram um ___ junto ao Jordão, um altar grande e vistoso.",
+      "template": "E, ao chegarem aos limites do Jordão, na terra de Canaã, os filhos de Rúben, os filhos de Gade e a meia tribo de Manassés ___ um altar junto ao Jordão, um altar grande e vistoso.",
       "options": [
         {
           "id": "a",
-          "text": "altar"
+          "text": "destruíram"
         },
         {
           "id": "b",
-          "text": "muro"
+          "text": "edificaram"
         },
         {
           "id": "c",
-          "text": "barco"
+          "text": "esconderam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "edificaram um altar junto ao Jordão",
-      "feedbackCorrect": "Um altar.",
+      "feedbackCorrect": "Eles edificaram um altar.",
       "feedbackWrong": {
-        "b": "Não é muro.",
-        "c": "A palavra é altar."
+        "a": "Não destruíram o altar.",
+        "c": "Não esconderam o altar."
       },
-      "hint": "Veja o objeto de edificaram.",
+      "hint": "Note o verbo da obra junto ao rio.",
       "learningObjective": "Lembrar o altar.",
       "evidence": [
         "Josué 22:10"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Envio antes da guerra"
-        },
-        {
-          "id": "b",
           "text": "Ataque sem aviso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fuga para o Egito"
+        },
+        {
+          "id": "c",
+          "text": "Envio antes da guerra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "enviaram Finéias, filho de Eleazar",
       "feedbackCorrect": "Antes de pelear, enviam mensageiros.",
       "feedbackWrong": {
-        "b": "Há envio.",
-        "c": "Não fogem."
+        "a": "Há envio.",
+        "b": "Não fogem."
       },
       "hint": "Veja o que fazem primeiro.",
       "learningObjective": "Ligar a crise ao envio.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "infidelidade"
-        },
-        {
-          "id": "b",
           "text": "altar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus"
+        },
+        {
+          "id": "c",
+          "text": "infidelidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Que infidelidade é esta",
       "feedbackCorrect": "Infidelidade nomeia a acusação.",
       "feedbackWrong": {
-        "b": "Altar é o objeto.",
-        "c": "Deus é ofendido."
+        "a": "Altar é o objeto.",
+        "b": "Deus é ofendido."
       },
       "hint": "Veja a pergunta inicial.",
       "learningObjective": "Tocar o termo da acusação.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Perguntam antes de concluir a guerra"
+          "text": "Ignoram Peor e Acã"
         },
         {
           "id": "b",
@@ -502,20 +502,20 @@
         },
         {
           "id": "c",
-          "text": "Ignoram Peor e Acã"
+          "text": "Perguntam antes de concluir a guerra"
         },
         {
           "id": "d",
           "text": "Elogiam o altar de imediato"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Que infidelidade é esta que cometestes",
       "feedbackCorrect": "Envio e pergunta abrem o diálogo.",
       "feedbackWrong": {
+        "a": "Citam Peor.",
         "b": "Não atacaram ainda.",
-        "c": "Citam Peor.",
         "d": "Acusam, não elogiam."
       },
       "hint": "Veja a ordem dos eventos.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "enviaram"
+          "text": "Eleazar"
         },
         {
           "id": "b",
-          "text": "sacerdote"
+          "text": "enviaram"
         },
         {
           "id": "c",
-          "text": "Eleazar"
+          "text": "sacerdote"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enviaram Finéias",
       "feedbackCorrect": "Enviaram marca o diálogo.",
       "feedbackWrong": {
-        "b": "Sacerdote descreve Finéias; a ação é enviaram.",
-        "c": "Eleazar é o pai; a ação é enviaram."
+        "a": "Eleazar é o pai; a ação é enviaram.",
+        "c": "Sacerdote descreve Finéias; a ação é enviaram."
       },
       "hint": "Veja o verbo do envio.",
       "learningObjective": "Tocar o que sustenta o diálogo.",
@@ -749,7 +749,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Antes de guerrear, Israel pergunta"
+          "text": "Finéias foi enviado só para atacar"
         },
         {
           "id": "b",
@@ -757,20 +757,20 @@
         },
         {
           "id": "c",
-          "text": "Finéias foi enviado só para atacar"
+          "text": "Antes de guerrear, Israel pergunta"
         },
         {
           "id": "d",
           "text": "Peor e Acã são irrelevantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "enviaram Finéias, filho de Eleazar, o sacerdote",
       "feedbackCorrect": "Pergunta antes da espada.",
       "feedbackWrong": {
+        "a": "O envio é de diálogo.",
         "b": "Ainda não ouviram a defesa.",
-        "c": "O envio é de diálogo.",
         "d": "Citam Peor e Acã."
       },
       "hint": "Una reunião e envio.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela reunião."
       },
-      "hint": "O que vem antes do envio?",
+      "hint": "A assembleia pronta para peleja manda Finéias e lembra Peor e Acã.",
       "learningObjective": "Encadear crise e pergunta",
       "evidence": [
         "Josué 22:12",
@@ -840,24 +840,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Siló"
+          "text": "Hebrom"
         },
         {
           "id": "b",
-          "text": "Ai"
+          "text": "Siló"
         },
         {
           "id": "c",
-          "text": "Hebrom"
+          "text": "Ai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se juntou em Siló",
       "feedbackCorrect": "Em Siló.",
       "feedbackWrong": {
-        "b": "Não é Ai.",
-        "c": "O lugar é Siló."
+        "a": "O lugar é Siló.",
+        "c": "Não é Ai."
       },
       "hint": "Veja o lugar da reunião.",
       "learningObjective": "Lembrar Siló.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Um lugar para o altar"
-        },
-        {
-          "id": "b",
           "text": "Qualquer altar serve"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Altar só em Gileade"
+        },
+        {
+          "id": "c",
+          "text": "Um lugar para o altar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "edificando um altar para vos rebelardes",
       "feedbackCorrect": "O medo é altar rival ao lugar escolhido.",
       "feedbackWrong": {
-        "b": "O elo é o lugar do culto.",
-        "c": "Há preocupação com altar."
+        "a": "O elo é o lugar do culto.",
+        "b": "Há preocupação com altar."
       },
       "hint": "Pense no lugar único.",
       "learningObjective": "Ligar a acusação a Deuteronômio.",

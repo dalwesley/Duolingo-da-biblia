@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mistérios"
+          "text": "despenseiros"
         },
         {
           "id": "b",
-          "text": "despenseiros"
+          "text": "mistérios"
         },
         {
           "id": "c",
           "text": "homens"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ministros de Cristo e despenseiros dos mistérios de Deus",
       "feedbackCorrect": "Devem ser considerados ministros de Cristo e despenseiros.",
       "feedbackWrong": {
-        "a": "Mistérios é o que eles administram, não o que eles são.",
+        "b": "Mistérios é o que eles administram, não o que eles são.",
         "c": "Homens é quem considera; o papel é despenseiros."
       },
       "hint": "Veja o segundo título depois de ministros.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor"
+          "text": "A própria consciência limpa"
         },
         {
           "id": "b",
-          "text": "Apolo"
+          "text": "O Senhor"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "A própria consciência limpa"
+          "text": "Apolo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois quem me julga é o Senhor",
       "feedbackCorrect": "Mesmo sem se sentir culpado, quem o julga é o Senhor.",
       "feedbackWrong": {
-        "b": "Apolo não é o juiz neste versículo.",
+        "a": "Consciência limpa não o justifica automaticamente.",
         "c": "Tribunal humano tem pouco valor no v.3.",
-        "d": "Consciência limpa não o justifica automaticamente."
+        "d": "Apolo não é o juiz neste versículo."
       },
       "hint": "Leia a frase final do versículo.",
       "learningObjective": "Reconhecer o Senhor como juiz.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tempo"
+          "text": "medo"
         },
         {
           "id": "b",
-          "text": "culto"
+          "text": "tempo"
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "culto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não julguem nada antes do tempo",
       "feedbackCorrect": "O texto manda não julgar nada antes do tempo, até que venha o Senhor.",
       "feedbackWrong": {
-        "b": "Culto não está nesta frase.",
-        "c": "Medo não completa o versículo."
+        "a": "Medo não completa o versículo.",
+        "c": "Culto não está nesta frase."
       },
       "hint": "Veja o substantivo depois de antes do.",
       "learningObjective": "Lembrar o limite temporal do juízo humano.",
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Exige-se julgamento precipitado"
+          "text": "Exige-se popularidade"
         },
         {
           "id": "b",
-          "text": "Exige-se popularidade"
+          "text": "Exige-se julgamento precipitado"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "seja encontrado fiel",
       "feedbackCorrect": "No papel de despenseiro, o critério é fidelidade.",
       "feedbackWrong": {
-        "a": "O texto depois pede para não julgar antes do tempo.",
-        "b": "Popularidade não é a exigência do texto."
+        "a": "Popularidade não é a exigência do texto.",
+        "b": "O texto depois pede para não julgar antes do tempo."
       },
       "hint": "Veja o adjetivo exigido do despenseiro.",
       "learningObjective": "Ligar o contexto do ministro à exigência de fidelidade.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Distinção prova mérito independente de Deus"
-        },
-        {
-          "id": "b",
-          "text": "Se tudo foi recebido, a jactância como se fosse próprio falha"
-        },
-        {
-          "id": "c",
           "text": "Receber autoriza gloriar-se sem gratidão"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Distinção prova mérito independente de Deus"
+        },
+        {
+          "id": "c",
           "text": "Só o que não se recebeu pode ser motivo de glória"
+        },
+        {
+          "id": "d",
+          "text": "Se tudo foi recebido, a jactância como se fosse próprio falha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "se o recebeste, por que te glorificas, como se não o tivesse recebido?",
       "feedbackCorrect": "O contraste como se corta a glória em cima do que veio de Deus.",
       "feedbackWrong": {
-        "a": "Quem te distingue? aponta para fora do mérito próprio.",
-        "c": "A pergunta de Paulo desafia exatamente essa glória.",
-        "d": "O texto pergunta o que tens que não tenha recebido."
+        "a": "A pergunta de Paulo desafia exatamente essa glória.",
+        "b": "Quem te distingue? aponta para fora do mérito próprio.",
+        "c": "O texto pergunta o que tens que não tenha recebido."
       },
       "hint": "Leia as três perguntas do versículo.",
       "learningObjective": "Relacionar o receber com o fim da jactância.",
@@ -592,20 +592,20 @@
         },
         {
           "id": "b",
-          "text": "como"
+          "text": "nunca"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "como"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como se não o tivesse recebido",
       "feedbackCorrect": "Como se marca a glória falsa: tratar o recebido como se não fosse dado.",
       "feedbackWrong": {
         "a": "Antes não está nessa frase.",
-        "c": "Nunca não completa o contraste do texto."
+        "b": "Nunca não completa o contraste do texto."
       },
       "hint": "Veja as duas palavras antes de se não.",
       "learningObjective": "Lembrar a marca do contraste na jactância.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jactância pelo recebido"
+          "text": "Mordomo fiel exigido"
         },
         {
           "id": "b",
-          "text": "Tribunal humano final"
+          "text": "Jactância pelo recebido"
         },
         {
           "id": "c",
-          "text": "Mordomo fiel exigido"
+          "text": "Tribunal humano final"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "seja encontrado fiel",
       "feedbackCorrect": "Nos dois textos, o administrador é medido pela fidelidade.",
       "feedbackWrong": {
-        "a": "Jactância é o problema do v.7, não a ponte com Lucas.",
-        "b": "O tribunal humano não é o critério final aqui."
+        "b": "Jactância é o problema do v.7, não a ponte com Lucas.",
+        "c": "O tribunal humano não é o critério final aqui."
       },
       "hint": "Compare o adjetivo do despenseiro/mordomo.",
       "learningObjective": "Ligar a fidelidade do despenseiro ao mordomo fiel.",
@@ -715,20 +715,20 @@
         },
         {
           "id": "b",
-          "text": "não tenha recebido"
+          "text": "te glorificas"
         },
         {
           "id": "c",
-          "text": "te glorificas"
+          "text": "não tenha recebido"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E o que tens que não tenha recebido?",
       "feedbackCorrect": "A pergunta assume: o que tens veio por recebimento.",
       "feedbackWrong": {
         "a": "Te distingue abre a série de perguntas, mas o sustento do mérito negado é recebido.",
-        "c": "Te glorificas nomeia o erro, não a prova de que tudo veio de Deus."
+        "b": "Te glorificas nomeia o erro, não a prova de que tudo veio de Deus."
       },
       "hint": "Veja o verbo da segunda pergunta.",
       "learningObjective": "Tocar o trecho que sustenta o receber contra a jactância.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Louvor humano antecipa o louvor de Deus"
+          "text": "O veredito espera o Senhor, não o tribunal humano"
         },
         {
           "id": "b",
-          "text": "A igreja deve julgar os desígnios agora"
+          "text": "Consciência limpa encerra o juízo de Deus"
         },
         {
           "id": "c",
-          "text": "O veredito final espera o Senhor, não o tribunal humano"
+          "text": "Louvor humano antecipa o louvor de Deus"
         },
         {
           "id": "d",
-          "text": "Consciência limpa encerra o juízo de Deus"
+          "text": "A igreja deve julgar os desígnios agora"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "então, cada um receberá o seu louvor da parte de Deus",
       "feedbackCorrect": "Até que venha o Senhor, o juízo humano não fecha o caso.",
       "feedbackWrong": {
-        "a": "O louvor vem da parte de Deus, no tempo dele.",
-        "b": "Não julguem nada antes do tempo.",
-        "d": "Paulo nega que a consciência limpa o justifique."
+        "b": "Paulo nega que a consciência limpa o justifique.",
+        "c": "O louvor vem da parte de Deus, no tempo dele.",
+        "d": "Não julguem nada antes do tempo."
       },
       "hint": "Veja quem traz à luz as coisas ocultas.",
       "learningObjective": "Escolher a interpretação do juízo reservado ao Senhor.",
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "famoso"
+          "text": "rico"
         },
         {
           "id": "b",
-          "text": "fiel"
+          "text": "famoso"
         },
         {
           "id": "c",
-          "text": "rico"
+          "text": "fiel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seja encontrado fiel",
       "feedbackCorrect": "O termo do critério é fiel.",
       "feedbackWrong": {
-        "a": "Famoso não está no texto.",
-        "c": "Rico não é o critério aqui."
+        "a": "Rico não é o critério aqui.",
+        "b": "Famoso não está no texto."
       },
       "hint": "Veja a última palavra do versículo.",
       "learningObjective": "Lembrar o termo teológico da fidelidade exigida.",
@@ -893,20 +893,20 @@
         },
         {
           "id": "b",
-          "text": "Fidelidade do despenseiro"
+          "text": "Juízo perante Deus"
         },
         {
           "id": "c",
-          "text": "Juízo perante Deus"
+          "text": "Fidelidade do despenseiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "até que venha o Senhor",
       "feedbackCorrect": "Nos dois textos, o juízo definitivo não fica com o irmão, mas com Deus.",
       "feedbackWrong": {
         "a": "Jactância aparece em 4:7, não em Romanos 14:10.",
-        "b": "Fidelidade é o tema de 4:2, não a ponte com Romanos 14:10."
+        "c": "Fidelidade é o tema de 4:2, não a ponte com Romanos 14:10."
       },
       "hint": "Compare diante de quem se comparece.",
       "learningObjective": "Ligar o esperar o Senhor ao tribunal de Deus.",

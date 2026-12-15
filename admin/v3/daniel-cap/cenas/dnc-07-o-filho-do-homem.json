@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nuvens"
+          "text": "visões"
         },
         {
           "id": "b",
-          "text": "visões"
+          "text": "nuvens"
         },
         {
           "id": "c",
           "text": "homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vinha com as nuvens do céu",
       "feedbackCorrect": "Ele vinha com as nuvens do céu.",
       "feedbackWrong": {
-        "b": "\"Visões\" é o quadro, não o acompanhamento.",
+        "a": "\"Visões\" é o quadro, não o acompanhamento.",
         "c": "\"Homem\" é a figura, não o acompanhamento."
       },
       "hint": "Procure o acompanhamento da chegada.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O animal"
+          "text": "Daniel"
         },
         {
           "id": "b",
-          "text": "Daniel"
+          "text": "O animal"
         },
         {
           "id": "c",
@@ -253,7 +253,7 @@
         },
         {
           "id": "d",
-          "text": "O Ancião de Dias"
+          "text": "Ancião"
         }
       ],
       "correctOptionId": "d",
@@ -261,8 +261,8 @@
       "evidenceSpan": "o Ancião de Dias se assentou",
       "feedbackCorrect": "O Ancião de Dias se assentou.",
       "feedbackWrong": {
-        "a": "O animal é julgado depois.",
-        "b": "Daniel observa, não se assenta.",
+        "a": "Daniel observa, não se assenta.",
+        "b": "O animal é julgado depois.",
         "c": "A ponta fala; não se assenta aqui."
       },
       "hint": "Veja quem se assenta no trono.",
@@ -322,12 +322,12 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Daniel 7:14, que palavra nomeia o governo dado ao Filho do homem?",
-      "prompt": "Em Daniel 7:14, que palavra nomeia o governo dado ao Filho do homem?",
-      "cue": "Em Daniel 7:14, que palavra nomeia o governo dado ao Filho do homem?",
+      "question": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
+      "prompt": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
+      "cue": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
       "verseRef": "Daniel 7:14",
       "passageText": "Foi-lhe dado domínio, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
-      "template": "Foi-lhe dado ___, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
+      "template": "Foi-lhe dado domínio, ___ e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
       "options": [
         {
           "id": "a",
@@ -335,22 +335,22 @@
         },
         {
           "id": "b",
-          "text": "domínio"
+          "text": "exílio"
         },
         {
           "id": "c",
-          "text": "exílio"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Foi-lhe dado domínio, glória e reino",
-      "feedbackCorrect": "Foi-lhe dado domínio.",
+      "feedbackCorrect": "Foi-lhe dado domínio, glória e reino.",
       "feedbackWrong": {
         "a": "Não é medo em 7:14.",
-        "c": "Não é exílio em 7:14."
+        "b": "Não é exílio em 7:14."
       },
-      "hint": "É a primeira palavra do que lhe foi dado.",
+      "hint": "Cabe no trio entregue a quem vem nas nuvens.",
       "learningObjective": "Lembrar o termo do governo.",
       "evidence": [
         "Daniel 7:14"
@@ -383,11 +383,11 @@
         },
         {
           "id": "b",
-          "text": "Animal coroado para sempre"
+          "text": "Livros fechados sem juízo"
         },
         {
           "id": "c",
-          "text": "Livros fechados sem juízo"
+          "text": "Animal coroado para sempre"
         }
       ],
       "correctOptionId": "a",
@@ -395,8 +395,8 @@
       "evidenceSpan": "seu domínio é um domínio eterno, que não passará",
       "feedbackCorrect": "No juízo celestial, o Filho do homem recebe reino eterno.",
       "feedbackWrong": {
-        "b": "O animal é morto.",
-        "c": "Os livros foram abertos."
+        "b": "Os livros foram abertos.",
+        "c": "O animal é morto."
       },
       "hint": "Compare juízo e dom.",
       "learningObjective": "Ligar o domínio eterno ao juízo.",
@@ -458,11 +458,11 @@
         },
         {
           "id": "b",
-          "text": "glória"
+          "text": "línguas"
         },
         {
           "id": "c",
-          "text": "línguas"
+          "text": "glória"
         }
       ],
       "correctOptionId": "a",
@@ -470,8 +470,8 @@
       "evidenceSpan": "para que todos os povos, nações e homens de todas as línguas o servissem",
       "feedbackCorrect": "\"Para que\" introduz o propósito do dom.",
       "feedbackWrong": {
-        "b": "\"Glória\" é parte do dom, não o marcador.",
-        "c": "\"Línguas\" são os que servem."
+        "b": "\"Línguas\" são os que servem.",
+        "c": "\"Glória\" é parte do dom, não o marcador."
       },
       "hint": "É a expressão antes de \"todos os povos\".",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Filho do homem não recebe reino"
+          "text": "Todos os domínios são iguais e eternos"
         },
         {
           "id": "b",
@@ -506,7 +506,7 @@
         },
         {
           "id": "d",
-          "text": "Todos os domínios são iguais e eternos"
+          "text": "O Filho do homem não recebe reino"
         }
       ],
       "correctOptionId": "c",
@@ -514,9 +514,9 @@
       "evidenceSpan": "seu domínio é um domínio eterno, que não passará",
       "feedbackCorrect": "Aos animais tira-se o domínio; ao Filho do homem dá-se domínio eterno.",
       "feedbackWrong": {
-        "a": "Foi-lhe dado domínio, glória e reino.",
+        "a": "7:14 distingue o eterno.",
         "b": "Aos animais tira-se o domínio.",
-        "d": "7:14 distingue o eterno."
+        "d": "Foi-lhe dado domínio, glória e reino."
       },
       "hint": "Compare o que se tira e o que se dá.",
       "learningObjective": "Relacionar juízo dos animais e dom eterno.",
@@ -585,11 +585,11 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
+          "text": "sempre"
         },
         {
           "id": "b",
-          "text": "sempre"
+          "text": "nunca"
         },
         {
           "id": "c",
@@ -601,8 +601,8 @@
       "evidenceSpan": "todavia, foi-lhes concedido um prolongamento de vida",
       "feedbackCorrect": "\"Todavia\" marca o contraste no destino dos outros animais.",
       "feedbackWrong": {
-        "a": "Não é \"nunca\" em 7:12.",
-        "b": "Não é \"sempre\" em 7:12."
+        "a": "Não é \"sempre\" em 7:12.",
+        "b": "Não é \"nunca\" em 7:12."
       },
       "hint": "É a palavra de contraste no versículo.",
       "learningObjective": "Lembrar o marcador de contraste.",
@@ -637,20 +637,20 @@
         },
         {
           "id": "b",
-          "text": "Animal reinando eterno"
+          "text": "Filho do homem nas nuvens"
         },
         {
           "id": "c",
-          "text": "Filho do homem nas nuvens"
+          "text": "Animal reinando eterno"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vinha com as nuvens do céu alguém semelhante a um filho do homem",
       "feedbackCorrect": "Jesus aplica a si a figura do Filho do homem nas nuvens.",
       "feedbackWrong": {
         "a": "Há Ancião e juízo no texto.",
-        "b": "Os textos exaltam o Filho do homem."
+        "c": "Os textos exaltam o Filho do homem."
       },
       "hint": "Compare nuvens e Filho do homem.",
       "learningObjective": "Relacionar Daniel e a palavra de Jesus.",
@@ -709,23 +709,23 @@
       "options": [
         {
           "id": "a",
-          "text": "reino"
+          "text": "eterno"
         },
         {
           "id": "b",
-          "text": "eterno"
+          "text": "reino"
         },
         {
           "id": "c",
           "text": "povos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "domínio eterno, que não passará",
       "feedbackCorrect": "Domínio eterno que não passará.",
       "feedbackWrong": {
-        "a": "\"Reino\" é dado; a duração é \"eterno\".",
+        "b": "\"Reino\" é dado; a duração é \"eterno\".",
         "c": "\"Povos\" são os que servem."
       },
       "hint": "Procure o adjetivo do domínio.",
@@ -753,15 +753,15 @@
         },
         {
           "id": "b",
-          "text": "O juízo nunca se estabelece"
+          "text": "Só Israel serve o Filho do homem"
         },
         {
           "id": "c",
-          "text": "Todos os reinos humanos são eternos"
+          "text": "O juízo nunca se estabelece"
         },
         {
           "id": "d",
-          "text": "Só Israel serve o Filho do homem"
+          "text": "Todos os reinos humanos são eternos"
         }
       ],
       "correctOptionId": "a",
@@ -769,9 +769,9 @@
       "evidenceSpan": "seu reino não será destruído",
       "feedbackCorrect": "O Reino do Filho do homem é eterno e não será destruído.",
       "feedbackWrong": {
-        "b": "O tribunal é estabelecido.",
-        "c": "Aos animais tira-se o domínio.",
-        "d": "Todos os povos o servirão."
+        "b": "Todos os povos o servirão.",
+        "c": "O tribunal é estabelecido.",
+        "d": "Aos animais tira-se o domínio."
       },
       "hint": "Compare cada opção com 7:14.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -841,26 +841,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Ancião"
+          "text": "Bode"
         },
         {
           "id": "b",
-          "text": "carneiro"
+          "text": "Carneiro"
         },
         {
           "id": "c",
-          "text": "bode"
+          "text": "Ancião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Ancião de Dias se assentou",
       "feedbackCorrect": "O Ancião de Dias se assenta para julgar.",
       "feedbackWrong": {
-        "b": "\"Carneiro\" não está em 7:9.",
-        "c": "\"Bode\" não está em 7:9."
+        "a": "\"Bode\" não está em 7:9.",
+        "b": "\"Carneiro\" não está em 7:9."
       },
-      "hint": "É o título de quem se assenta.",
+      "hint": "Repare na veste de neve e no cabelo de lã.",
       "learningObjective": "Lembrar o título do juiz celestial.",
       "evidence": [
         "Daniel 7:9"

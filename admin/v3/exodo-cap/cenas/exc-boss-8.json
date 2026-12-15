@@ -187,7 +187,7 @@
       "feedbackWrong": {
         "true": "Releia: coração disposto."
       },
-      "hint": "Como estava o coração?",
+      "hint": "Repare na atitude do coração de quem trouxe ouro.",
       "learningObjective": "Observar o coração disposto.",
       "evidence": [
         "Êxodo 35:22"
@@ -212,22 +212,22 @@
         },
         {
           "id": "b",
-          "text": "Moisés"
+          "text": "muito mais"
         },
         {
           "id": "c",
-          "text": "muito mais"
+          "text": "Moisés"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "muito mais do que é necessário",
       "feedbackCorrect": "Muito mais do que o necessário.",
       "feedbackWrong": {
         "a": "Serviço é o destino.",
-        "b": "Moisés ouve."
+        "c": "Moisés ouve."
       },
-      "hint": "Traz ___ ___ do que é necessário.",
+      "hint": "Note se o que o povo traz supera o pedido da obra.",
       "learningObjective": "Identificar o excesso.",
       "evidence": [
         "Êxodo 36:5"
@@ -248,7 +248,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Voltou ao Egito"
+          "text": "Rejeitou a obra"
         },
         {
           "id": "b",
@@ -256,21 +256,21 @@
         },
         {
           "id": "c",
-          "text": "Rejeitou a obra"
+          "text": "Os abençoou"
         },
         {
           "id": "d",
-          "text": "Os abençoou"
+          "text": "Voltou ao Egito"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Moisés os abençoou",
       "feedbackCorrect": "Moisés os abençoou.",
       "feedbackWrong": {
-        "a": "Não voltou.",
+        "a": "Não rejeitou.",
         "b": "Não quebrou.",
-        "c": "Não rejeitou."
+        "d": "Não voltou."
       },
       "hint": "A última ação do versículo.",
       "learningObjective": "Observar a bênção.",
@@ -338,24 +338,24 @@
       "options": [
         {
           "id": "a",
-          "text": "forçada"
+          "text": "voluntária"
         },
         {
           "id": "b",
-          "text": "secreta"
+          "text": "forçada"
         },
         {
           "id": "c",
-          "text": "voluntária"
+          "text": "secreta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "oferta voluntária ao SENHOR",
       "feedbackCorrect": "Oferta voluntária.",
       "feedbackWrong": {
-        "a": "Não forçada.",
-        "b": "O termo é voluntária."
+        "b": "Não forçada.",
+        "c": "O termo é voluntária."
       },
       "hint": "Oferta ___.",
       "learningObjective": "Lembrar voluntária.",
@@ -386,23 +386,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tenda vazia"
+          "text": "Glória que enche a casa"
         },
         {
           "id": "b",
-          "text": "Glória que enche a casa"
+          "text": "Tenda vazia"
         },
         {
           "id": "c",
           "text": "Obra rejeitada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "A glória enche após a obra.",
       "feedbackWrong": {
-        "a": "A glória enche.",
+        "b": "A glória enche.",
         "c": "Há bênção e glória."
       },
       "hint": "Compare obra e glória.",
@@ -426,7 +426,7 @@
       "options": [
         {
           "id": "a",
-          "text": "obra"
+          "text": "Senhor"
         },
         {
           "id": "b",
@@ -434,16 +434,16 @@
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "obra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi concluída toda a obra",
       "feedbackCorrect": "Toda a obra foi concluída.",
       "feedbackWrong": {
-        "b": "Moisés recebe.",
-        "c": "Senhor ordenou."
+        "a": "Senhor ordenou.",
+        "b": "Moisés recebe."
       },
       "hint": "Concluída toda a ___.",
       "learningObjective": "Identificar a obra.",
@@ -524,7 +524,7 @@
       "feedbackWrong": {
         "true": "Releia: impedido de trazer mais."
       },
-      "hint": "O que a proclamação mandou?",
+      "hint": "Repare na ordem proclamada no acampamento sobre trazer mais.",
       "learningObjective": "Compreender a parada.",
       "evidence": [
         "Êxodo 36:6"
@@ -545,24 +545,24 @@
       "options": [
         {
           "id": "a",
-          "text": "obra"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "obra"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, Moisés os abençoou",
       "feedbackCorrect": "\"Então\" introduz a bênção.",
       "feedbackWrong": {
-        "a": "Obra é o que viu.",
-        "b": "Senhor ordenou."
+        "b": "Obra é o que viu.",
+        "c": "Senhor ordenou."
       },
       "hint": "Antes de Moisés os abençoou.",
       "learningObjective": "Tocar o resultado.",
@@ -585,29 +585,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O coração dispôs a trazer o que o Senhor ordenara"
-        },
-        {
-          "id": "b",
           "text": "O coração rejeitou a ordem"
         },
         {
+          "id": "b",
+          "text": "Coração disposto à ordem"
+        },
+        {
           "id": "c",
-          "text": "Só o material importa"
+          "text": "A oferta era ao Egito"
         },
         {
           "id": "d",
-          "text": "A oferta era ao Egito"
+          "text": "Só o material importa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cujo coração os dispôs para trazerem uma oferta",
       "feedbackCorrect": "Disposição e ordem caminham juntas.",
       "feedbackWrong": {
-        "b": "Há disposição.",
-        "c": "O texto destaca o coração.",
-        "d": "A oferta é ao SENHOR."
+        "a": "Há disposição.",
+        "c": "A oferta é ao SENHOR.",
+        "d": "O texto destaca o coração."
       },
       "hint": "Una coração e ordenado.",
       "learningObjective": "Relacionar coração e ordem.",
@@ -677,7 +677,7 @@
       "options": [
         {
           "id": "a",
-          "text": "escasso"
+          "text": "proibido"
         },
         {
           "id": "b",
@@ -685,7 +685,7 @@
         },
         {
           "id": "c",
-          "text": "proibido"
+          "text": "escasso"
         }
       ],
       "correctOptionId": "b",
@@ -693,8 +693,8 @@
       "evidenceSpan": "era suficiente",
       "feedbackCorrect": "Era suficiente e ainda sobejava.",
       "feedbackWrong": {
-        "a": "Não escasso.",
-        "c": "O termo é suficiente."
+        "a": "O termo é suficiente.",
+        "c": "Não escasso."
       },
       "hint": "Era ___.",
       "learningObjective": "Lembrar suficiente.",
@@ -725,24 +725,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dar do coração com alegria"
-        },
-        {
-          "id": "b",
           "text": "Guardar sem ofertar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Dar só por obrigação"
+        },
+        {
+          "id": "c",
+          "text": "Dar do coração com alegria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "coração disposto",
       "feedbackCorrect": "Coração disposto ecoa o dar alegre.",
       "feedbackWrong": {
-        "b": "Há oferta.",
-        "c": "É disposição."
+        "a": "Há oferta.",
+        "b": "É disposição."
       },
       "hint": "De onde nasce o dar?",
       "learningObjective": "Relacionar coração.",
@@ -766,24 +766,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
           "text": "tenda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pois"
+        },
+        {
+          "id": "c",
+          "text": "Moisés"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois a nuvem permanecia sobre ela",
       "feedbackCorrect": "\"Pois\" introduz o motivo.",
       "feedbackWrong": {
-        "a": "Moisés é quem não entra.",
-        "b": "Tenda é o lugar."
+        "a": "Tenda é o lugar.",
+        "c": "Moisés é quem não entra."
       },
       "hint": "Qual palavra precede a nuvem?",
       "learningObjective": "Tocar a causa.",
@@ -888,26 +888,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tabernáculo"
-        },
-        {
-          "id": "b",
           "text": "glória"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "nuvem"
+        },
+        {
+          "id": "c",
+          "text": "tabernáculo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a nuvem cobriu a tenda",
       "feedbackCorrect": "A nuvem cobriu a tenda.",
       "feedbackWrong": {
-        "a": "Tabernáculo foi enchido.",
-        "b": "A glória encheu."
+        "a": "A glória encheu.",
+        "c": "Tabernáculo foi enchido."
       },
-      "hint": "O que cobriu?",
+      "hint": "Repare no que cobre a tenda antes da glória encher.",
       "learningObjective": "Sustentar a nuvem.",
       "evidence": [
         "Êxodo 40:34"
@@ -936,21 +936,21 @@
         },
         {
           "id": "c",
-          "text": "A glória dispensa qualquer oferta"
+          "text": "Obediência prepara a glória"
         },
         {
           "id": "d",
-          "text": "Obediência de coração prepara a habitação da glória"
+          "text": "A glória dispensa qualquer oferta"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "Coração, conformidade e glória se unem.",
       "feedbackWrong": {
         "a": "Fizeram conforme a ordem.",
         "b": "Ele abençoou.",
-        "c": "Há oferta e obra."
+        "d": "Há oferta e obra."
       },
       "hint": "Una coração, ordem e glória.",
       "learningObjective": "Escolher a interpretação.",
@@ -1021,11 +1021,11 @@
       "options": [
         {
           "id": "a",
-          "text": "vendeu"
+          "text": "evitou"
         },
         {
           "id": "b",
-          "text": "evitou"
+          "text": "vendeu"
         },
         {
           "id": "c",
@@ -1037,10 +1037,10 @@
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "Encheu o tabernáculo.",
       "feedbackWrong": {
-        "a": "O verbo é encheu.",
-        "b": "Não evitou."
+        "a": "Não evitou.",
+        "b": "O verbo é encheu."
       },
-      "hint": "O que a glória fez?",
+      "hint": "Observe o verbo da glória no interior do tabernáculo.",
       "learningObjective": "Lembrar encheu.",
       "evidence": [
         "Êxodo 40:34"
@@ -1069,23 +1069,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tenda abandonada"
+          "text": "Deus habita com o povo"
         },
         {
           "id": "b",
-          "text": "Deus habita com o povo"
+          "text": "Tenda abandonada"
         },
         {
           "id": "c",
           "text": "Glória só no passado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
       "feedbackCorrect": "Habitação de Deus une os textos.",
       "feedbackWrong": {
-        "a": "Há enchimento.",
+        "b": "Há enchimento.",
         "c": "Apocalipse aponta habitação."
       },
       "hint": "O que Deus faz com o povo?",
@@ -1110,7 +1110,7 @@
       "options": [
         {
           "id": "a",
-          "text": "assim"
+          "text": "obra"
         },
         {
           "id": "b",
@@ -1118,16 +1118,16 @@
         },
         {
           "id": "c",
-          "text": "obra"
+          "text": "assim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim fizeram os filhos de Israel toda a obra",
       "feedbackCorrect": "\"Assim\" marca a conformidade.",
       "feedbackWrong": {
-        "b": "Israel é quem faz.",
-        "c": "Obra é o objeto."
+        "a": "Obra é o objeto.",
+        "b": "Israel é quem faz."
       },
       "hint": "A palavra repetida da conformidade.",
       "learningObjective": "Sustentar a conformidade.",

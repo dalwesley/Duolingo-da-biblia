@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "alguns dias"
-        },
-        {
-          "id": "b",
           "text": "Ágabo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Judéia"
+        },
+        {
+          "id": "c",
+          "text": "alguns dias"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um profeta chamado Ágabo",
       "feedbackCorrect": "O profeta que chega a Cesaréia se chama Ágabo.",
       "feedbackWrong": {
-        "a": "\"Alguns dias\" marca o tempo da estadia, não o nome.",
-        "c": "Judéia é o lugar de onde ele vem, não o nome do profeta."
+        "b": "Judéia é o lugar de onde ele vem, não o nome do profeta.",
+        "c": "\"Alguns dias\" marca o tempo da estadia, não o nome."
       },
       "hint": "Procure o nome próprio do profeta.",
       "learningObjective": "Identificar o profeta que anuncia a prisão de Paulo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Seria expulso de Jerusalém pelos gentios"
+          "text": "Seria preso pelos judeus e entregue aos gentios"
         },
         {
           "id": "b",
-          "text": "Seria solto pelos gentios no dia seguinte"
-        },
-        {
-          "id": "c",
           "text": "Seria recebido com festa pelos judeus"
         },
         {
+          "id": "c",
+          "text": "Seria solto pelos gentios no dia seguinte"
+        },
+        {
           "id": "d",
-          "text": "Seria preso pelos judeus e entregue aos gentios"
+          "text": "Seria expulso de Jerusalém pelos gentios"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ligarão o dono deste cinto e o entregarão nas mãos dos gentios",
       "feedbackCorrect": "Ágabo anuncia que os judeus ligarão Paulo e o entregarão aos gentios.",
       "feedbackWrong": {
-        "a": "O aviso fala de prisão e entrega, não de expulsão.",
-        "b": "Ágabo não fala de libertação, mas de entrega aos gentios.",
-        "c": "A recepção alegre só vem depois, em Atos 21:17, entre os irmãos."
+        "b": "A recepção alegre só vem depois, em Atos 21:17, entre os irmãos.",
+        "c": "Ágabo não fala de libertação, mas de entrega aos gentios.",
+        "d": "O aviso fala de prisão e entrega, não de expulsão."
       },
       "hint": "Leia o que Ágabo diz depois de \"Isto diz o Espírito Santo\".",
       "learningObjective": "Observar o que o aviso de Ágabo anuncia.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "subisse"
+          "text": "voltasse"
         },
         {
           "id": "b",
-          "text": "descesse"
+          "text": "subisse"
         },
         {
           "id": "c",
-          "text": "voltasse"
+          "text": "descesse"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "suplicamos a Paulo que não subisse a Jerusalém",
       "feedbackCorrect": "Eles suplicam que Paulo não suba a Jerusalém.",
       "feedbackWrong": {
-        "b": "O pedido é sobre a ida a Jerusalém, e não sobre descer.",
-        "c": "Paulo ainda não estava voltando: o pedido era para que não fosse."
+        "a": "Paulo ainda não estava voltando: o pedido era para que não fosse.",
+        "c": "O pedido é sobre a ida a Jerusalém, e não sobre descer."
       },
       "hint": "Olhe o fim do versículo, antes de Jerusalém.",
       "learningObjective": "Lembrar o pedido que os amigos fazem a Paulo.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo desiste da viagem"
+          "text": "Aviso da prisão em Jerusalém"
         },
         {
           "id": "b",
-          "text": "Gentios recebem Paulo com festa"
+          "text": "Paulo desiste da viagem"
         },
         {
           "id": "c",
-          "text": "Aviso da prisão em Jerusalém"
+          "text": "Gentios recebem Paulo com festa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ligarão o dono deste cinto e o entregarão nas mãos dos gentios",
       "feedbackCorrect": "O gesto do cinto anuncia a prisão de Paulo em Jerusalém.",
       "feedbackWrong": {
-        "a": "O versículo não fala de desistência; fala do que o espera.",
-        "b": "A entrega aos gentios é parte do aviso de prisão, não uma festa."
+        "b": "O versículo não fala de desistência; fala do que o espera.",
+        "c": "A entrega aos gentios é parte do aviso de prisão, não uma festa."
       },
       "hint": "Pense no que o cinto amarrado representa.",
       "learningObjective": "Ligar o gesto de Ágabo ao anúncio da prisão de Paulo.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "Por que"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "Por que"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Paulo, porém, respondeu",
       "feedbackCorrect": "\"Porém\" vira a cena: o pedido de todos encontra a resposta firme de Paulo.",
       "feedbackWrong": {
-        "b": "\"Respondeu\" indica a ação, mas não marca o contraste.",
-        "c": "\"Por que\" abre a pergunta de Paulo, não o contraste."
+        "a": "\"Por que\" abre a pergunta de Paulo, não o contraste.",
+        "b": "\"Respondeu\" indica a ação, mas não marca o contraste."
       },
       "hint": "Procure uma palavra curta entre vírgulas, logo depois do nome.",
       "learningObjective": "Reconhecer o marcador de contraste na resposta de Paulo.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque o Espírito Santo manda que fiquem calados"
-        },
-        {
-          "id": "b",
           "text": "Porque Ágabo retira a profecia sobre a prisão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porque não conseguem convencer Paulo a desistir"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Porque Paulo promete voltar logo para Cesaréia"
+        },
+        {
+          "id": "d",
+          "text": "Porque o Espírito Santo manda que fiquem calados"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como não o podemos persuadir, nos conformamos",
       "feedbackCorrect": "Sem poder persuadir Paulo, eles se conformam e entregam tudo ao Senhor.",
       "feedbackWrong": {
-        "a": "Não há ordem de silêncio; eles dizem: Faça-se a vontade do Senhor.",
-        "b": "Ninguém retira o aviso; o que muda é que eles aceitam a decisão de Paulo.",
-        "d": "O texto não traz promessa de volta; traz o conformar-se."
+        "a": "Ninguém retira o aviso; o que muda é que eles aceitam a decisão de Paulo.",
+        "c": "O texto não traz promessa de volta; traz o conformar-se.",
+        "d": "Não há ordem de silêncio; eles dizem: Faça-se a vontade do Senhor."
       },
       "hint": "Veja a causa logo no começo do versículo.",
       "learningObjective": "Compreender o motivo que leva os amigos a se conformar.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecer"
+          "text": "persuadir"
         },
         {
           "id": "b",
@@ -592,16 +592,16 @@
         },
         {
           "id": "c",
-          "text": "persuadir"
+          "text": "esquecer"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como não o podemos persuadir",
       "feedbackCorrect": "Eles não puderam persuadir Paulo, e por isso se conformaram.",
       "feedbackWrong": {
-        "a": "Esquecer não muda a decisão de ninguém; o texto fala de convencer.",
-        "b": "Acompanhar não muda a decisão; o problema era convencê-lo."
+        "b": "Acompanhar não muda a decisão; o problema era convencê-lo.",
+        "c": "Esquecer não muda a decisão de ninguém; o texto fala de convencer."
       },
       "hint": "Pense no que se faz para mudar a opinião de alguém.",
       "learningObjective": "Lembrar a ação que não deu resultado e levou ao conformar-se.",
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo recusa subir a Jerusalém"
+          "text": "Prisões já anunciadas a Paulo"
         },
         {
           "id": "b",
@@ -640,16 +640,16 @@
         },
         {
           "id": "c",
-          "text": "Prisões já anunciadas a Paulo"
+          "text": "Paulo recusa subir a Jerusalém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Estou preparado não apenas para ser preso",
       "feedbackCorrect": "Nos dois textos, Paulo já sabe que prisões o esperam em Jerusalém.",
       "feedbackWrong": {
-        "a": "Nos dois textos Paulo está decidido a ir, não a recusar.",
-        "b": "Em Atos 20 não há carta de Ágabo; é o Espírito que avisa Paulo."
+        "b": "Em Atos 20 não há carta de Ágabo; é o Espírito que avisa Paulo.",
+        "c": "Nos dois textos Paulo está decidido a ir, não a recusar."
       },
       "hint": "Compare o que Paulo já sabe sobre Jerusalém nos dois textos.",
       "learningObjective": "Ligar a resposta de Paulo ao aviso que ele já tinha recebido.",
@@ -708,7 +708,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ser preso"
+          "text": "nome do Senhor"
         },
         {
           "id": "b",
@@ -716,16 +716,16 @@
         },
         {
           "id": "c",
-          "text": "nome do Senhor"
+          "text": "ser preso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por causa do nome do Senhor Jesus",
       "feedbackCorrect": "A razão de Paulo é o nome do Senhor Jesus: ele aceita tudo por causa dele.",
       "feedbackWrong": {
-        "a": "Ser preso é o que Paulo aceita, não a razão pela qual aceita.",
-        "b": "O choro é a reação dos amigos, não a razão de Paulo."
+        "b": "O choro é a reação dos amigos, não a razão de Paulo.",
+        "c": "Ser preso é o que Paulo aceita, não a razão pela qual aceita."
       },
       "hint": "Procure o motivo, não o que Paulo aceita sofrer.",
       "learningObjective": "Sustentar com o texto o motivo da entrega de Paulo.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo ignora o aviso do Espírito e segue por conta própria"
-        },
-        {
-          "id": "b",
-          "text": "Paulo cede ao choro dos amigos e muda de ideia"
-        },
-        {
-          "id": "c",
           "text": "Ágabo tenta impedir Paulo de chegar a Jerusalém"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Paulo conhece o custo e se entrega ao Senhor, pronto até para morrer"
+        },
+        {
+          "id": "c",
+          "text": "Paulo cede ao choro dos amigos e muda de ideia"
+        },
+        {
+          "id": "d",
+          "text": "Paulo ignora o aviso do Espírito e segue por conta própria"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Estou preparado não apenas para ser preso, mas também para morrer em Jerusalém",
       "feedbackCorrect": "Paulo sabe o que o espera e se entrega ao Senhor; os amigos acabam aceitando.",
       "feedbackWrong": {
-        "a": "Paulo não nega o aviso: ele aceita a prisão e a morte por Jesus.",
-        "b": "Os amigos não o persuadem; são eles que se conformam.",
-        "c": "Ágabo só anuncia o que o Espírito diz; quem suplica são os amigos."
+        "a": "Ágabo só anuncia o que o Espírito diz; quem suplica são os amigos.",
+        "c": "Os amigos não o persuadem; são eles que se conformam.",
+        "d": "Paulo não nega o aviso: ele aceita a prisão e a morte por Jesus."
       },
       "hint": "Compare cada opção com o que Paulo e os amigos fazem no fim.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a decisão de Paulo.",
@@ -844,11 +844,11 @@
         },
         {
           "id": "b",
-          "text": "glória"
+          "text": "palavra"
         },
         {
           "id": "c",
-          "text": "palavra"
+          "text": "glória"
         }
       ],
       "correctOptionId": "a",
@@ -856,8 +856,8 @@
       "evidenceSpan": "Faça-se a vontade do Senhor!",
       "feedbackCorrect": "Eles entregam o desfecho à vontade do Senhor, em vez de insistirem na própria.",
       "feedbackWrong": {
-        "b": "O pedido é sobre o que o Senhor quer, não sobre glória.",
-        "c": "O texto não pede que se faça a palavra, mas aquilo que o Senhor quer."
+        "b": "O texto não pede que se faça a palavra, mas aquilo que o Senhor quer.",
+        "c": "O pedido é sobre o que o Senhor quer, não sobre glória."
       },
       "hint": "Pense na entrega que Jesus faz na oração do Getsêmani.",
       "learningObjective": "Lembrar o termo que carrega o sentido de entregar a vida ao Senhor.",
@@ -892,20 +892,20 @@
         },
         {
           "id": "b",
-          "text": "Recusa do sofrimento"
+          "text": "Entrega à vontade de Deus"
         },
         {
           "id": "c",
-          "text": "Entrega à vontade de Deus"
+          "text": "Recusa do sofrimento"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Faça-se a vontade do Senhor!",
       "feedbackCorrect": "Nos dois textos, a vontade do Senhor vem antes da própria vontade, mesmo diante da dor.",
       "feedbackWrong": {
         "a": "Nenhum dos textos mostra fuga: ambos aceitam o caminho que o Senhor quer.",
-        "b": "Jesus e os amigos de Paulo aceitam o sofrimento, não o recusam."
+        "c": "Jesus e os amigos de Paulo aceitam o sofrimento, não o recusam."
       },
       "hint": "Compare o que se pede nas duas orações: a vontade de quem?",
       "learningObjective": "Ligar a entrega de Paulo à entrega de Jesus no Getsêmani.",

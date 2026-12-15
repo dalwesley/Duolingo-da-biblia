@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sete vezes"
-        },
-        {
-          "id": "b",
           "text": "fúria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "rosto"
+        },
+        {
+          "id": "c",
+          "text": "sete vezes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sete vezes mais do que se costumava",
       "feedbackCorrect": "A fornalha deveria ser acesa sete vezes mais.",
       "feedbackWrong": {
-        "b": "\"Fúria\" descreve o rei, não a medida do fogo.",
-        "c": "\"Rosto\" descreve a expressão, não a medida."
+        "a": "\"Fúria\" descreve o rei, não a medida do fogo.",
+        "b": "\"Rosto\" descreve a expressão, não a medida."
       },
       "hint": "Procure o número no mandato do rei.",
       "learningObjective": "Identificar a intensidade da fornalha.",
@@ -249,25 +249,25 @@
         },
         {
           "id": "b",
-          "text": "Poder algum"
+          "text": "Cheiro agradável de perfume"
         },
         {
           "id": "c",
-          "text": "Força para aquecer a cidade"
+          "text": "Poder algum"
         },
         {
           "id": "d",
-          "text": "Cheiro agradável de perfume"
+          "text": "Força para aquecer a cidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o fogo não teve poder algum sobre os corpos deles",
       "feedbackCorrect": "O fogo não teve poder algum sobre os corpos deles.",
       "feedbackWrong": {
         "a": "Não há ordem para apagar; eles saem intactos.",
-        "c": "O foco é o corpo deles, não a cidade.",
-        "d": "O texto diz que nem cheiro de fogo passou."
+        "b": "O texto diz que nem cheiro de fogo passou.",
+        "d": "O foco é o corpo deles, não a cidade."
       },
       "hint": "Veja o que os oficiais observam.",
       "learningObjective": "Observar a impotência do fogo.",
@@ -335,11 +335,11 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
+          "text": "vento"
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "exército"
         },
         {
           "id": "c",
@@ -351,8 +351,8 @@
       "evidenceSpan": "enviou seu anjo e livrou seus servos",
       "feedbackCorrect": "Deus enviou seu anjo e livrou seus servos.",
       "feedbackWrong": {
-        "a": "\"Exército\" não é o enviado em 3:28.",
-        "b": "\"Vento\" não aparece em 3:28."
+        "a": "\"Vento\" não aparece em 3:28.",
+        "b": "\"Exército\" não é o enviado em 3:28."
       },
       "hint": "É quem foi enviado no versículo.",
       "learningObjective": "Lembrar o enviado do livramento.",
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Fuga antes do fogo"
+          "text": "Adoração à imagem"
         },
         {
           "id": "b",
-          "text": "Adoração à imagem"
+          "text": "Fuga antes do fogo"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "livrou seus servos, que confiaram nele",
       "feedbackCorrect": "O livramento responde à confiança dos três no fogo.",
       "feedbackWrong": {
-        "a": "Eles foram lançados no fogo, não fugiram.",
-        "b": "Eles recusaram adorar a imagem."
+        "a": "Eles recusaram adorar a imagem.",
+        "b": "Eles foram lançados no fogo, não fugiram."
       },
       "hint": "Veja a razão do livramento no versículo.",
       "learningObjective": "Ligar o livramento à confiança no Altíssimo.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "exceto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Bendito"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois não quiseram cumprir a palavra do rei",
       "feedbackCorrect": "\"Pois\" liga o livramento à confiança e à recusa.",
       "feedbackWrong": {
-        "b": "\"Exceto\" fecha a exclusividade do Deus deles.",
-        "c": "\"Bendito\" abre o louvor, não a razão."
+        "a": "\"Exceto\" fecha a exclusividade do Deus deles.",
+        "b": "\"Bendito\" abre o louvor, não a razão."
       },
       "hint": "É a palavra curta antes de \"não quiseram\".",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Três atados viram quatro soltos sem dano"
-        },
-        {
-          "id": "b",
           "text": "O quarto é um dos executores"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O rei vê só cinzas dos três"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Os três saem antes de entrar no fogo"
+        },
+        {
+          "id": "d",
+          "text": "Três atados viram quatro soltos sem dano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Vejo quatro homens soltos andando no meio do fogo",
       "feedbackCorrect": "Lançaram três atados; o rei vê quatro soltos sem dano.",
       "feedbackWrong": {
-        "b": "Os executores morreram nas chamas (3:22).",
-        "c": "O rei vê homens andando, não cinzas.",
-        "d": "Eles caíram dentro da fornalha (3:23)."
+        "a": "Os executores morreram nas chamas (3:22).",
+        "b": "O rei vê homens andando, não cinzas.",
+        "c": "Eles caíram dentro da fornalha (3:23)."
       },
       "hint": "Compare o número e a condição.",
       "learningObjective": "Relacionar lançamento e visão do rei.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Distante"
-        },
-        {
-          "id": "b",
           "text": "Silencioso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Altíssimo"
+        },
+        {
+          "id": "c",
+          "text": "Distante"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "servos do Deus Altíssimo",
       "feedbackCorrect": "O rei chama o Deus deles de Altíssimo.",
       "feedbackWrong": {
-        "a": "\"Distante\" não é o título em 3:26.",
-        "b": "\"Silencioso\" não aparece em 3:26."
+        "a": "\"Silencioso\" não aparece em 3:26.",
+        "c": "\"Distante\" não é o título em 3:26."
       },
       "hint": "É o adjetivo do Deus deles no chamado.",
       "learningObjective": "Lembrar o título reconhecido pelo rei.",
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "vestes"
+          "text": "confiaram"
         },
         {
           "id": "b",
-          "text": "confiaram"
+          "text": "vestes"
         },
         {
           "id": "c",
           "text": "sátrapas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que confiaram nele",
       "feedbackCorrect": "Eles confiaram nele — essa é a postura do livramento.",
       "feedbackWrong": {
-        "a": "\"Vestes\" descreve o resultado, não a postura.",
+        "b": "\"Vestes\" descreve o resultado, não a postura.",
         "c": "\"Sátrapas\" aparece em 3:27, não como postura deles."
       },
       "hint": "Procure o verbo da confiança.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O fogo era fraco e por isso não queimou"
+          "text": "O anjo veio porque eles adoraram a imagem"
         },
         {
           "id": "b",
-          "text": "A confiança no Deus deles vence o poder do fogo"
-        },
-        {
-          "id": "c",
           "text": "Eles foram salvos por obedecer ao rei"
         },
         {
+          "id": "c",
+          "text": "O fogo era fraco e por isso não queimou"
+        },
+        {
           "id": "d",
-          "text": "O anjo veio porque eles adoraram a imagem"
+          "text": "A confiança no Deus deles vence o poder do fogo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o fogo não teve poder algum sobre os corpos deles",
       "feedbackCorrect": "O fogo extremo não vence quem confia no Deus que livra.",
       "feedbackWrong": {
-        "a": "A fornalha estava sete vezes mais acesa e matou executores.",
-        "c": "Eles não cumpriram a palavra do rei.",
-        "d": "Eles recusaram adorar outro deus."
+        "a": "Eles recusaram adorar outro deus.",
+        "b": "Eles não cumpriram a palavra do rei.",
+        "c": "A fornalha estava sete vezes mais acesa e matou executores."
       },
       "hint": "Compare cada opção com 3:27–28.",
       "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -848,22 +848,22 @@
         },
         {
           "id": "b",
-          "text": "perfume"
+          "text": "poder"
         },
         {
           "id": "c",
-          "text": "poder"
+          "text": "perfume"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o fogo não teve poder algum",
       "feedbackCorrect": "O fogo não teve poder — termo que carrega a impotência do julgamento.",
       "feedbackWrong": {
         "a": "\"Música\" não aparece em 3:27.",
-        "b": "\"Perfume\" não é o que 3:27 nega."
+        "c": "\"Perfume\" não é o que 3:27 nega."
       },
-      "hint": "É o que o fogo não teve.",
+      "hint": "Repare no cabelo e nas vestes intactos.",
       "learningObjective": "Lembrar o termo da impotência do fogo.",
       "evidence": [
         "Daniel 3:27"
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "Exílio sem esperança"
+          "text": "Anjo e livramento"
         },
         {
           "id": "c",
-          "text": "Anjo e livramento"
+          "text": "Exílio sem esperança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enviou seu anjo e livrou seus servos",
       "feedbackCorrect": "Nos dois textos, o anjo do Senhor está ligado ao livramento.",
       "feedbackWrong": {
         "a": "Daniel 3 celebra a recusa de adorar outro deus.",
-        "b": "Os textos apontam livramento, não desespero."
+        "c": "Os textos apontam livramento, não desespero."
       },
       "hint": "Compare o papel do anjo.",
       "learningObjective": "Ligar o anjo em Daniel ao anjo que cerca em Salmos.",

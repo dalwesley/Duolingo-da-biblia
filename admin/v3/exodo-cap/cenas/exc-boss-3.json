@@ -187,7 +187,7 @@
       "feedbackWrong": {
         "false": "Releia a coluna de nuvem e de fogo."
       },
-      "hint": "Veja como o Senhor ia à frente.",
+      "hint": "Serve para guiar o caminho e iluminar a marcha.",
       "learningObjective": "Observar a coluna guia.",
       "evidence": [
         "Êxodo 13:21"
@@ -212,22 +212,22 @@
         },
         {
           "id": "b",
-          "text": "sangue"
+          "text": "egípcios"
         },
         {
           "id": "c",
-          "text": "egípcios"
+          "text": "sangue"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando vir o sangue na verga da porta",
       "feedbackCorrect": "O sinal é o sangue na verga da porta.",
       "feedbackWrong": {
         "a": "O Destruidor é quem é impedido.",
-        "c": "Egípcios são feridos; o sinal é sangue."
+        "b": "Egípcios são feridos; o sinal é sangue."
       },
-      "hint": "Veja o que Ele verá na porta.",
+      "hint": "Ele fere os egípcios e barra o Destruidor nas casas.",
       "learningObjective": "Identificar o sangue.",
       "evidence": [
         "Êxodo 12:23"
@@ -248,19 +248,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Temeram muito e clamaram ao Senhor"
+          "text": "Temeram e clamaram"
         },
         {
           "id": "b",
-          "text": "Construiu um altar"
-        },
-        {
-          "id": "c",
           "text": "Voltaram ao trabalho"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Riram do exército"
+        },
+        {
+          "id": "d",
+          "text": "Construiu um altar"
         }
       ],
       "correctOptionId": "a",
@@ -268,9 +268,9 @@
       "evidenceSpan": "temeram muito e os filhos de Israel clamaram ao Senhor",
       "feedbackCorrect": "Temor e clamor marcam a cena.",
       "feedbackWrong": {
-        "b": "O gesto é clamar.",
-        "c": "Não voltam ao trabalho aqui.",
-        "d": "Não há riso."
+        "b": "Não voltam ao trabalho aqui.",
+        "c": "Não há riso.",
+        "d": "O gesto é clamar."
       },
       "hint": "Leia a reação do povo.",
       "learningObjective": "Observar o medo no mar.",
@@ -338,23 +338,23 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
+          "text": "exílio"
         },
         {
           "id": "b",
-          "text": "exílio"
+          "text": "salvação"
         },
         {
           "id": "c",
           "text": "derrota"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele me foi por salvação",
       "feedbackCorrect": "Ele me foi por salvação.",
       "feedbackWrong": {
-        "b": "O termo é salvação.",
+        "a": "O termo é salvação.",
         "c": "Não é derrota."
       },
       "hint": "Veja o que Ele foi por.",
@@ -426,7 +426,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nuvem"
+          "text": "fogo"
         },
         {
           "id": "b",
@@ -434,16 +434,16 @@
         },
         {
           "id": "c",
-          "text": "fogo"
+          "text": "nuvem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "à noite, em uma coluna de fogo",
       "feedbackCorrect": "À noite a coluna é de fogo.",
       "feedbackWrong": {
-        "a": "Nuvem é de dia.",
-        "b": "\"caminho\" é o percurso; o guia noturno é fogo."
+        "b": "\"caminho\" é o percurso; o guia noturno é fogo.",
+        "c": "Nuvem é de dia."
       },
       "hint": "Veja a coluna da noite.",
       "learningObjective": "Identificar o fogo noturno.",
@@ -524,7 +524,7 @@
       "feedbackWrong": {
         "true": "Releia: o Senhor triunfou gloriosamente."
       },
-      "hint": "Quem é o sujeito de triunfou?",
+      "hint": "Note quem lança o cavalo e o cavaleiro no mar.",
       "learningObjective": "Compreender a causa do cântico.",
       "evidence": [
         "Êxodo 15:1"
@@ -545,23 +545,23 @@
       "options": [
         {
           "id": "a",
-          "text": "passará"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "passará"
         },
         {
           "id": "c",
           "text": "porta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porém, quando vir o sangue",
       "feedbackCorrect": "\"Porém\" introduz a proteção pelo sangue.",
       "feedbackWrong": {
-        "a": "\"passará\" aparece nos dois lados.",
+        "b": "\"passará\" aparece nos dois lados.",
         "c": "\"porta\" é o lugar; o contraste é porém."
       },
       "hint": "Procure a palavra do contraste.",
@@ -585,11 +585,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo guia a si mesmo"
+          "text": "A coluna some ao entardecer"
         },
         {
           "id": "b",
-          "text": "A coluna some ao entardecer"
+          "text": "O povo guia a si mesmo"
         },
         {
           "id": "c",
@@ -597,7 +597,7 @@
         },
         {
           "id": "d",
-          "text": "A coluna não se afasta: guia dia e noite"
+          "text": "Coluna guia sem se afastar"
         }
       ],
       "correctOptionId": "d",
@@ -605,8 +605,8 @@
       "evidenceSpan": "Nunca se afastou do povo a nuvem durante o dia",
       "feedbackCorrect": "A coluna permanece: nuvem e fogo sem se afastar.",
       "feedbackWrong": {
-        "a": "O Senhor guia.",
-        "b": "Há fogo à noite.",
+        "a": "Há fogo à noite.",
+        "b": "O Senhor guia.",
         "c": "A coluna vai à frente do povo."
       },
       "hint": "Veja se a coluna se afasta.",
@@ -654,7 +654,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sangue na porta."
       },
-      "hint": "Siga Páscoa, guia e cântico.",
+      "hint": "O sangue na porta abre a saída; a coluna guia e o cântico vem após o mar.",
       "learningObjective": "Compreender o arco da etapa.",
       "evidence": [
         "Êxodo 12:23",
@@ -678,24 +678,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "talvez"
         },
         {
           "id": "b",
-          "text": "jamais"
+          "text": "porque"
         },
         {
           "id": "c",
-          "text": "talvez"
+          "text": "jamais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Cantarei ao Senhor, porque triunfou",
       "feedbackCorrect": "\"Porque\" introduz o triunfo do Senhor.",
       "feedbackWrong": {
-        "b": "O marcador é porque.",
-        "c": "O texto usa porque."
+        "a": "O texto usa porque.",
+        "c": "O marcador é porque."
       },
       "hint": "Veja a palavra antes de triunfou.",
       "learningObjective": "Lembrar o marcador de causa.",
@@ -726,7 +726,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Bezerro de ouro"
+          "text": "Cântico de Moisés"
         },
         {
           "id": "b",
@@ -734,16 +734,16 @@
         },
         {
           "id": "c",
-          "text": "Cântico de Moisés"
+          "text": "Bezerro de ouro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "entoaram este cântico ao Senhor",
       "feedbackCorrect": "Apocalipse retoma o cântico de Moisés.",
       "feedbackWrong": {
-        "a": "O bezerro não está neste elo.",
-        "b": "O elo é o cântico."
+        "b": "O elo é o cântico.",
+        "c": "O bezerro não está neste elo."
       },
       "hint": "Que cântico o Apocalipse nomeia?",
       "learningObjective": "Relacionar Êxodo e Apocalipse.",
@@ -767,24 +767,24 @@
       "options": [
         {
           "id": "a",
-          "text": "olhos"
+          "text": "clamaram"
         },
         {
           "id": "b",
-          "text": "egípcios"
+          "text": "olhos"
         },
         {
           "id": "c",
-          "text": "clamaram"
+          "text": "egípcios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os filhos de Israel clamaram ao Senhor",
       "feedbackCorrect": "Eles clamaram ao Senhor.",
       "feedbackWrong": {
-        "a": "Olhos veem; o verbo é clamaram.",
-        "b": "Egípcios são a ameaça."
+        "b": "Olhos veem; o verbo é clamaram.",
+        "c": "Egípcios são a ameaça."
       },
       "hint": "Veja o que fizeram ao Senhor.",
       "learningObjective": "Identificar o clamor.",
@@ -830,7 +830,7 @@
       "feedbackWrong": {
         "default": "Comece pelo temor."
       },
-      "hint": "Siga temor, clamor e cântico.",
+      "hint": "O medo do exército vira clamor; o cântico só vem após o livramento.",
       "learningObjective": "Compreender a lógica do livramento.",
       "evidence": [
         "Êxodo 14:10",
@@ -932,11 +932,11 @@
         },
         {
           "id": "b",
-          "text": "Israel se salvou sozinho"
+          "text": "A coluna foi só símbolo vazio"
         },
         {
           "id": "c",
-          "text": "A coluna foi só símbolo vazio"
+          "text": "Israel se salvou sozinho"
         },
         {
           "id": "d",
@@ -948,8 +948,8 @@
       "evidenceSpan": "O Senhor é a minha força e o meu cântico",
       "feedbackCorrect": "Do sangue ao cântico, o Senhor é o libertador.",
       "feedbackWrong": {
-        "b": "O cântico aponta para o Senhor.",
-        "c": "A coluna guia de fato.",
+        "b": "A coluna guia de fato.",
+        "c": "O cântico aponta para o Senhor.",
         "d": "O sangue é o sinal da Páscoa."
       },
       "hint": "Una os quatro blocos da etapa.",
@@ -996,7 +996,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cântico no mar."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "O cântico no mar atravessa a fé e reaparece no Apocalipse.",
       "learningObjective": "Ver a libertação ecoar na Escritura.",
       "evidence": [
         "Êxodo 15:1",
@@ -1020,26 +1020,26 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
-        },
-        {
-          "id": "b",
           "text": "cântico"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "deserto"
+        },
+        {
+          "id": "c",
+          "text": "exército"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "minha força e o meu cântico",
       "feedbackCorrect": "Força e cântico nomeiam o Senhor.",
       "feedbackWrong": {
-        "a": "Não é exército.",
-        "c": "O termo é cântico."
+        "b": "O termo é cântico.",
+        "c": "Não é exército."
       },
-      "hint": "Veja o paralelo de força.",
+      "hint": "Ele foi salvação; o Deus do pai será exaltado.",
       "learningObjective": "Lembrar o termo do louvor.",
       "evidence": [
         "Êxodo 15:2"
@@ -1068,7 +1068,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé no mar"
+          "text": "Suborno no juízo"
         },
         {
           "id": "b",
@@ -1076,16 +1076,16 @@
         },
         {
           "id": "c",
-          "text": "Suborno no juízo"
+          "text": "Fé no mar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "temeram muito e os filhos de Israel clamaram ao Senhor",
       "feedbackCorrect": "Do clamor no mar à fé que atravessa.",
       "feedbackWrong": {
-        "b": "O bezerro não é o tema.",
-        "c": "O elo é o mar."
+        "a": "O elo é o mar.",
+        "b": "O bezerro não é o tema."
       },
       "hint": "Compare medo, fé e travessia.",
       "learningObjective": "Ligar o mar a Hebreus.",
@@ -1172,7 +1172,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sangue; o cântico fecha."
       },
-      "hint": "Siga Páscoa, coluna e cântico.",
+      "hint": "A casa marcada no Egito segue a coluna; o cântico confessa o livramento.",
       "learningObjective": "Ver o fio da libertação.",
       "evidence": [
         "Êxodo 12:23",

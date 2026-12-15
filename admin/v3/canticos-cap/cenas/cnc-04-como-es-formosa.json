@@ -204,24 +204,24 @@
       "options": [
         {
           "id": "a",
-          "text": "teu amor"
-        },
-        {
-          "id": "b",
           "text": "especiarias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "perfumes"
+        },
+        {
+          "id": "c",
+          "text": "teu amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mais precioso é o teu amor do que o vinho",
       "feedbackCorrect": "O amor dela é mais precioso que o vinho.",
       "feedbackWrong": {
-        "b": "Especiarias fecham a comparação dos aromas.",
-        "c": "Perfumes são elogiados; o mais precioso que o vinho é o amor."
+        "a": "Especiarias fecham a comparação dos aromas.",
+        "b": "Perfumes são elogiados; o mais precioso que o vinho é o amor."
       },
       "hint": "Veja o que supera o vinho.",
       "learningObjective": "Identificar o amor mais precioso que o vinho.",
@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Com a torre de Davi"
+          "text": "Com mil escudos"
         },
         {
           "id": "b",
-          "text": "Com o rebanho de cabras"
-        },
-        {
-          "id": "c",
           "text": "Com um único olhar"
         },
         {
+          "id": "c",
+          "text": "Com a torre de Davi"
+        },
+        {
           "id": "d",
-          "text": "Com mil escudos"
+          "text": "Com o rebanho de cabras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "capturaste-me com um único olhar teu",
       "feedbackCorrect": "Um único olhar capturou o coração.",
       "feedbackWrong": {
-        "a": "A torre está em 4:4.",
-        "b": "Cabras estão em 4:1.",
-        "d": "Escudos estão em 4:4."
+        "a": "Escudos estão em 4:4.",
+        "c": "A torre está em 4:4.",
+        "d": "Cabras estão em 4:1."
       },
       "hint": "Leia como ela o capturou.",
       "learningObjective": "Reconhecer o poder de um olhar.",
@@ -312,7 +312,7 @@
       "feedbackWrong": {
         "default": "Comece por toda formosa; defeito fecha."
       },
-      "hint": "Siga formosa → em ti → defeito.",
+      "hint": "Note a formosura da amada sem defeito algum.",
       "learningObjective": "Seguir a ordem do elogio.",
       "evidence": [
         "Cantares 4:7"
@@ -325,12 +325,12 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Cantares 4:11, o que os lábios destilam?",
-      "prompt": "Em Cantares 4:11, o que os lábios destilam?",
-      "cue": "Em Cantares 4:11, o que os lábios destilam?",
+      "question": "Em Cantares 4:11, o que se junta ao mel debaixo da língua?",
+      "prompt": "Em Cantares 4:11, o que se junta ao mel debaixo da língua?",
+      "cue": "Em Cantares 4:11, o que se junta ao mel debaixo da língua?",
       "verseRef": "Cantares 4:11",
       "passageText": "Os teus lábios, ó noiva minha, destilam mel; mel e leite se encontram debaixo da tua língua, e a fragrância dos teus vestidos é como a do Líbano.",
-      "template": "Os teus lábios, ó noiva minha, destilam ___; mel e leite se encontram debaixo da tua língua, e a fragrância dos teus vestidos é como a do Líbano.",
+      "template": "Os teus lábios, ó noiva minha, destilam mel; mel e ___ se encontram debaixo da tua língua, e a fragrância dos teus vestidos é como a do Líbano.",
       "options": [
         {
           "id": "a",
@@ -338,23 +338,23 @@
         },
         {
           "id": "b",
-          "text": "vinho"
+          "text": "leite"
         },
         {
           "id": "c",
-          "text": "mel"
+          "text": "vinho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "destilam mel",
-      "feedbackCorrect": "Os lábios destilam mel.",
+      "feedbackCorrect": "Mel e leite se encontram debaixo da língua.",
       "feedbackWrong": {
-        "a": "O texto diz mel.",
-        "b": "Vinho está na comparação de 4:10."
+        "a": "O texto junta leite ao mel.",
+        "c": "Vinho não é o que se junta ao mel aqui."
       },
-      "hint": "Veja o que destilam os lábios.",
-      "learningObjective": "Lembrar o mel dos lábios.",
+      "hint": "Repare nos lábios da noiva e no Líbano.",
+      "learningObjective": "Lembrar o que se junta ao mel na língua.",
       "evidence": [
         "Cantares 4:11"
       ]
@@ -382,24 +382,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio diante da beleza"
+          "text": "Elogio completo sem defeito"
         },
         {
           "id": "b",
-          "text": "Crítica detalhada de falhas"
+          "text": "Silêncio diante da beleza"
         },
         {
           "id": "c",
-          "text": "Elogio completo sem defeito"
+          "text": "Crítica detalhada de falhas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Tu és toda formosa, amada minha, e em ti não há defeito",
       "feedbackCorrect": "O contexto do elogio aparece no \"toda formosa\" sem defeito.",
       "feedbackWrong": {
-        "a": "Há palavras claras de elogio.",
-        "b": "O texto celebra, não critica."
+        "b": "Há palavras claras de elogio.",
+        "c": "O texto celebra, não critica."
       },
       "hint": "Veja o tom do versículo inteiro.",
       "learningObjective": "Ligar o contexto ao elogio generoso.",
@@ -457,24 +457,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mirra"
+          "text": "incenso"
         },
         {
           "id": "b",
-          "text": "Até que"
+          "text": "mirra"
         },
         {
           "id": "c",
-          "text": "incenso"
+          "text": "Até que"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Até que o dia clareie",
       "feedbackCorrect": "\"Até que\" marca o tempo até o dia clarear.",
       "feedbackWrong": {
-        "a": "Mirra é o destino.",
-        "c": "Incenso é o outeiro."
+        "a": "Incenso é o outeiro.",
+        "b": "Mirra é o destino."
       },
       "hint": "Comece pelas primeiras palavras.",
       "learningObjective": "Tocar o marcador temporal.",
@@ -509,7 +509,7 @@
         },
         {
           "id": "d",
-          "text": "Um olhar captura o coração; o amor supera o vinho"
+          "text": "Olhar arrebata; amor vence o vinho"
         }
       ],
       "correctOptionId": "d",
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pela descrição; o mel fecha."
       },
-      "hint": "Siga descrever → arrebatar → amar.",
+      "hint": "Repare no olhar que arrebata e no amor precioso.",
       "learningObjective": "Ordenar a estrutura do elogio.",
       "evidence": [
         "Cantares 4:1–11"
@@ -578,20 +578,20 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Cantares 4:6, que expressão marca o tempo até o dia clarear?",
-      "prompt": "Em Cantares 4:6, que expressão marca o tempo até o dia clarear?",
-      "cue": "Em Cantares 4:6, que expressão marca o tempo até o dia clarear?",
+      "question": "Em Cantares 4:6, que palavra marca o prazo do dia clarear?",
+      "prompt": "Em Cantares 4:6, que palavra marca o prazo do dia clarear?",
+      "cue": "Em Cantares 4:6, que palavra marca o prazo do dia clarear?",
       "verseRef": "Cantares 4:6",
       "passageText": "Até que o dia clareie e as sombras desapareçam, irei ao monte da mirra e ao outeiro do incenso.",
       "template": "___ que o dia clareie e as sombras desapareçam, irei ao monte da mirra e ao outeiro do incenso.",
       "options": [
         {
           "id": "a",
-          "text": "Nunca"
+          "text": "Depois"
         },
         {
           "id": "b",
-          "text": "Depois"
+          "text": "Nunca"
         },
         {
           "id": "c",
@@ -603,10 +603,10 @@
       "evidenceSpan": "Até que o dia clareie",
       "feedbackCorrect": "\"Até\" marca o limite temporal.",
       "feedbackWrong": {
-        "a": "Há um tempo claro.",
-        "b": "O texto abre com Até."
+        "a": "O texto abre com Até.",
+        "b": "Há um tempo claro."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "Olhe o termo que liga o dia às sombras.",
       "learningObjective": "Lembrar o marcador temporal.",
       "evidence": [
         "Cantares 4:6"
@@ -638,11 +638,11 @@
         },
         {
           "id": "b",
-          "text": "Esconder toda beleza"
+          "text": "Negar qualquer cuidado"
         },
         {
           "id": "c",
-          "text": "Negar qualquer cuidado"
+          "text": "Esconder toda beleza"
         }
       ],
       "correctOptionId": "a",
@@ -650,8 +650,8 @@
       "evidenceSpan": "em ti não há defeito",
       "feedbackCorrect": "Os dois textos falam de apresentar a amada sem mancha/defeito.",
       "feedbackWrong": {
-        "b": "Há elogio aberto.",
-        "c": "Há cuidado generoso."
+        "b": "Há cuidado generoso.",
+        "c": "Há elogio aberto."
       },
       "hint": "Compare \"sem defeito\" com sem mancha.",
       "learningObjective": "Ligar o elogio a Efésios 5.",
@@ -710,26 +710,26 @@
       "options": [
         {
           "id": "a",
-          "text": "amada minha"
+          "text": "não há defeito"
         },
         {
           "id": "b",
-          "text": "toda formosa"
+          "text": "amada minha"
         },
         {
           "id": "c",
-          "text": "não há defeito"
+          "text": "toda formosa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em ti não há defeito",
       "feedbackCorrect": "A sustentação está em \"não há defeito\".",
       "feedbackWrong": {
-        "a": "Vocativo de carinho; a tese do defeito é outra.",
-        "b": "Isso afirma a beleza; a ausência de defeito vem depois."
+        "b": "Vocativo de carinho; a tese do defeito é outra.",
+        "c": "Isso afirma a beleza; a ausência de defeito vem depois."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o que ele nega haver na amada.",
       "learningObjective": "Sustentar com o texto a ausência de defeito.",
       "evidence": [
         "Cantares 4:7"
@@ -754,25 +754,25 @@
         },
         {
           "id": "b",
-          "text": "O amor verdadeiro evita qualquer elogio"
+          "text": "O vinho vale mais que o amor"
         },
         {
           "id": "c",
-          "text": "O olhar atento vê detalhes e responde com elogio generoso"
+          "text": "O amor verdadeiro evita qualquer elogio"
         },
         {
           "id": "d",
-          "text": "O vinho vale mais que o amor"
+          "text": "O olhar vê detalhes e responde com elogio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Tu és toda formosa, amada minha, e em ti não há defeito",
       "feedbackCorrect": "Descrição, arrebatamento e valor do amor sustentam essa leitura.",
       "feedbackWrong": {
         "a": "Há descrição detalhada.",
-        "b": "O texto está cheio de elogios.",
-        "d": "4:10 diz o contrário."
+        "b": "4:10 diz o contrário.",
+        "c": "O texto está cheio de elogios."
       },
       "hint": "Una a descrição ao elogio de 4:7 e 4:10.",
       "learningObjective": "Escolher a interpretação do olhar atento.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece pela descrição; o vinho fecha."
       },
-      "hint": "Siga descrever → olhar → valor.",
+      "hint": "Repare na beleza nomeada e no amor mais precioso.",
       "learningObjective": "Ver o encadeamento do olhar ao amor.",
       "evidence": [
         "Cantares 4:1–10"
@@ -844,20 +844,20 @@
         },
         {
           "id": "b",
-          "text": "torre"
+          "text": "noiva"
         },
         {
           "id": "c",
-          "text": "noiva"
+          "text": "torre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ó minha noiva",
       "feedbackCorrect": "O termo do convite é noiva.",
       "feedbackWrong": {
         "a": "Gazela está em 4:5.",
-        "b": "Torre está em 4:4."
+        "c": "Torre está em 4:4."
       },
       "hint": "Veja o vocativo depois de \"Líbano\".",
       "learningObjective": "Lembrar o termo noiva.",
@@ -892,11 +892,11 @@
         },
         {
           "id": "b",
-          "text": "Preferir o vinho ao amor"
+          "text": "Fugir de toda proximidade"
         },
         {
           "id": "c",
-          "text": "Fugir de toda proximidade"
+          "text": "Preferir o vinho ao amor"
         }
       ],
       "correctOptionId": "a",
@@ -904,8 +904,8 @@
       "evidenceSpan": "Quão belo é o teu amor",
       "feedbackCorrect": "Os dois textos celebram a alegria no amor da aliança.",
       "feedbackWrong": {
-        "b": "O amor supera o vinho.",
-        "c": "Há celebração da proximidade."
+        "b": "Há celebração da proximidade.",
+        "c": "O amor supera o vinho."
       },
       "hint": "Compare o valor do amor nos dois textos.",
       "learningObjective": "Ligar o amor do Cântico a Provérbios 5.",

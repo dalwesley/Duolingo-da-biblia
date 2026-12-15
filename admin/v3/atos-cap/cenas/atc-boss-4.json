@@ -257,7 +257,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele mora só em templos humanos"
+          "text": "Ele está longe de cada um"
         },
         {
           "id": "b",
@@ -265,21 +265,21 @@
         },
         {
           "id": "c",
-          "text": "Ele está longe de cada um"
+          "text": "Nele vivemos, nos movemos e existimos"
         },
         {
           "id": "d",
-          "text": "Nele vivemos, nos movemos e existimos"
+          "text": "Ele mora só em templos humanos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nele vivemos, nos movemos e existimos",
       "feedbackCorrect": "A tríade mostra a proximidade de Deus.",
       "feedbackWrong": {
-        "a": "Atos 17:24 nega que ele habite em santuários feitos por mãos.",
+        "a": "Ele não está longe.",
         "b": "Ele dá a vida; não precisa ser servido.",
-        "c": "Ele não está longe."
+        "d": "Atos 17:24 nega que ele habite em santuários feitos por mãos."
       },
       "hint": "Leia a tríade do versículo.",
       "learningObjective": "Observar a proximidade de Deus em Atenas.",
@@ -347,11 +347,11 @@
       "options": [
         {
           "id": "a",
-          "text": "oculta"
+          "text": "fraca"
         },
         {
           "id": "b",
-          "text": "fraca"
+          "text": "oculta"
         },
         {
           "id": "c",
@@ -363,8 +363,8 @@
       "evidenceSpan": "se estabelecia de maneira poderosa",
       "feedbackCorrect": "A palavra se estabelecia de maneira poderosa.",
       "feedbackWrong": {
-        "a": "Não era oculta: era poderosa.",
-        "b": "Não era fraca: era poderosa."
+        "a": "Não era fraca: era poderosa.",
+        "b": "Não era oculta: era poderosa."
       },
       "hint": "É o advérbio no fim do versículo.",
       "learningObjective": "Lembrar como a palavra prevalecia.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Receber é melhor"
-        },
-        {
-          "id": "b",
           "text": "Ignorar os fracos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Dar traz maior bem-aventurança"
+        },
+        {
+          "id": "c",
+          "text": "Receber é melhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mais bem-aventurado é dar do que receber",
       "feedbackCorrect": "A palavra de Jesus marca o tom do legado: dar.",
       "feedbackWrong": {
-        "a": "Jesus diz o contrário.",
-        "b": "Paulo manda socorrer os necessitados."
+        "a": "Paulo manda socorrer os necessitados.",
+        "c": "Jesus diz o contrário."
       },
       "hint": "Compare dar e receber na citação.",
       "learningObjective": "Ligar a citação ao avanço do bloco.",
@@ -558,11 +558,11 @@
         },
         {
           "id": "b",
-          "text": "mal"
+          "text": "todos"
         },
         {
           "id": "c",
-          "text": "todos"
+          "text": "mal"
         }
       ],
       "correctOptionId": "a",
@@ -570,8 +570,8 @@
       "evidenceSpan": "Mas Paulo bradou em alta voz",
       "feedbackCorrect": "Paulo bradou e impediu o carcereiro de se matar.",
       "feedbackWrong": {
-        "b": "\"mal\" faz parte da ordem, mas a virada é o brado de Paulo.",
-        "c": "\"todos\" descreve quem está vivo, não a ação que vira a cena."
+        "b": "\"todos\" descreve quem está vivo, não a ação que vira a cena.",
+        "c": "\"mal\" faz parte da ordem, mas a virada é o brado de Paulo."
       },
       "hint": "Procure o verbo da fala urgente de Paulo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -594,29 +594,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A exposição do falso leva à confissão e à prevalência"
-        },
-        {
-          "id": "b",
           "text": "Os sete vencem e a magia se fortalece"
         },
         {
+          "id": "b",
+          "text": "A palavra some em Éfeso"
+        },
+        {
           "id": "c",
-          "text": "Ninguém larga as práticas antigas"
+          "text": "Expor o falso gera confissão e avanço"
         },
         {
           "id": "d",
-          "text": "A palavra some em Éfeso"
+          "text": "Ninguém larga as práticas antigas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a palavra do Senhor crescia e se estabelecia de maneira poderosa",
       "feedbackCorrect": "Do constrangimento à confissão: a palavra cresce com poder.",
       "feedbackWrong": {
-        "b": "Os sete fogem nus e feridos.",
-        "c": "Muitos confessam e queimam os livros.",
-        "d": "A palavra crescia e se estabelecia."
+        "a": "Os sete fogem nus e feridos.",
+        "b": "A palavra crescia e se estabelecia.",
+        "d": "Muitos confessam e queimam os livros."
       },
       "hint": "Siga até o versículo 20.",
       "learningObjective": "Relacionar exposição e prevalência.",
@@ -686,24 +686,24 @@
       "options": [
         {
           "id": "a",
-          "text": "longe"
-        },
-        {
-          "id": "b",
           "text": "ausente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "contigo"
+        },
+        {
+          "id": "c",
+          "text": "longe"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu estou contigo",
       "feedbackCorrect": "A causa da coragem: o Senhor está contigo.",
       "feedbackWrong": {
-        "a": "Não está longe: está contigo.",
-        "b": "Não está ausente: está contigo."
+        "a": "Não está ausente: está contigo.",
+        "c": "Não está longe: está contigo."
       },
       "hint": "É a palavra da presença.",
       "learningObjective": "Lembrar a palavra da presença.",
@@ -738,20 +738,20 @@
         },
         {
           "id": "b",
-          "text": "Salvação sem o Senhor"
+          "text": "Deus perto que salva"
         },
         {
           "id": "c",
-          "text": "Deus perto que salva"
+          "text": "Salvação sem o Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Creia no Senhor Jesus e você será salvo",
       "feedbackCorrect": "O Senhor que salva em Filipos é o Deus perto em Atenas.",
       "feedbackWrong": {
         "a": "Os dois textos aproximam Deus do ouvinte.",
-        "b": "A salvação passa pelo Senhor Jesus."
+        "c": "A salvação passa pelo Senhor Jesus."
       },
       "hint": "Pense em proximidade e salvação.",
       "learningObjective": "Relacionar a fé em Filipos ao Deus perto.",
@@ -779,11 +779,11 @@
         },
         {
           "id": "b",
-          "text": "Conheço"
+          "text": "Paulo"
         },
         {
           "id": "c",
-          "text": "Paulo"
+          "text": "Conheço"
         }
       ],
       "correctOptionId": "a",
@@ -791,8 +791,8 @@
       "evidenceSpan": "mas vós, quem sois",
       "feedbackCorrect": "Mas vira a frase: conheço a Jesus e Paulo; vocês, quem são?",
       "feedbackWrong": {
-        "b": "Conheço afirma relação; o contraste começa em mas.",
-        "c": "Paulo é reconhecido; o contraste está em mas."
+        "b": "Paulo é reconhecido; o contraste está em mas.",
+        "c": "Conheço afirma relação; o contraste começa em mas."
       },
       "hint": "Procure a conjunção antes de vós.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -838,7 +838,7 @@
       "feedbackWrong": {
         "default": "Siga a ordem das cidades: Atenas, Corinto, Éfeso."
       },
-      "hint": "Éfeso fecha a sequência.",
+      "hint": "Note como o Deus perto puxa a ordem de falar e o crescimento da palavra.",
       "learningObjective": "Relacionar as três cidades do bloco.",
       "evidence": [
         "Atos 17:28",
@@ -896,23 +896,23 @@
       "options": [
         {
           "id": "a",
-          "text": "recordar"
+          "text": "dar"
         },
         {
           "id": "b",
-          "text": "dar"
+          "text": "recordar"
         },
         {
           "id": "c",
           "text": "receber"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mais bem-aventurado é dar do que receber",
       "feedbackCorrect": "Dar é a ação mais bem-aventurada, segundo Jesus.",
       "feedbackWrong": {
-        "a": "Recordar é o pedido de Paulo; a ação de Jesus é dar.",
+        "b": "Recordar é o pedido de Paulo; a ação de Jesus é dar.",
         "c": "Receber é o contraste; a bem-aventurança está em dar."
       },
       "hint": "Olhe a comparação na frase citada de Jesus.",
@@ -936,29 +936,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo foge de toda cidade sem anunciar"
-        },
-        {
-          "id": "b",
           "text": "A palavra enfraquece e some em Éfeso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Receber é mais feliz do que dar"
         },
         {
+          "id": "c",
+          "text": "O evangelho avança com fé e cuidado"
+        },
+        {
           "id": "d",
-          "text": "O evangelho avança cidade a cidade com fé e cuidado"
+          "text": "Paulo foge de toda cidade sem anunciar"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mais bem-aventurado é dar do que receber",
       "feedbackCorrect": "Filipos, Atenas, Corinto, Éfeso e a despedida: o evangelho avança.",
       "feedbackWrong": {
-        "a": "Ele permanece e anuncia em várias cidades.",
-        "b": "A palavra crescia de maneira poderosa.",
-        "c": "Jesus diz o contrário."
+        "a": "A palavra crescia de maneira poderosa.",
+        "b": "Jesus diz o contrário.",
+        "d": "Ele permanece e anuncia em várias cidades."
       },
       "hint": "Junte fé, presença e legado do bloco.",
       "learningObjective": "Escolher a interpretação do bloco.",
@@ -1004,7 +1004,7 @@
       "feedbackWrong": {
         "default": "Siga Filipos, Éfeso e a despedida."
       },
-      "hint": "A despedida fecha a sequência.",
+      "hint": "Note a fé que puxa a prevalência da palavra e o legado do dar.",
       "learningObjective": "Ver o evangelho atravessar o bloco.",
       "evidence": [
         "Atos 16:31",
@@ -1028,7 +1028,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Herodes"
+          "text": "César"
         },
         {
           "id": "b",
@@ -1036,7 +1036,7 @@
         },
         {
           "id": "c",
-          "text": "César"
+          "text": "Herodes"
         }
       ],
       "correctOptionId": "b",
@@ -1044,8 +1044,8 @@
       "evidenceSpan": "Creia no Senhor Jesus e você será salvo",
       "feedbackCorrect": "O convite aponta para o Senhor Jesus.",
       "feedbackWrong": {
-        "a": "Não é Herodes: é Jesus.",
-        "c": "Não é César: é Jesus."
+        "a": "Não é César: é Jesus.",
+        "c": "Não é Herodes: é Jesus."
       },
       "hint": "É o nome que segue Senhor.",
       "learningObjective": "Lembrar o nome do Salvador no bloco.",
@@ -1117,7 +1117,7 @@
       "options": [
         {
           "id": "a",
-          "text": "próprio sangue"
+          "text": "lobos vorazes"
         },
         {
           "id": "b",
@@ -1125,7 +1125,7 @@
         },
         {
           "id": "c",
-          "text": "lobos vorazes"
+          "text": "próprio sangue"
         }
       ],
       "correctOptionId": "b",
@@ -1133,8 +1133,8 @@
       "evidenceSpan": "para pastorear a igreja de Deus",
       "feedbackCorrect": "O objeto do pastoreio é a igreja de Deus.",
       "feedbackWrong": {
-        "a": "O sangue é o preço; o rebanho é a igreja.",
-        "c": "Os lobos são a ameaça, não o rebanho."
+        "a": "Os lobos são a ameaça, não o rebanho.",
+        "c": "O sangue é o preço; o rebanho é a igreja."
       },
       "hint": "Procure o objeto do verbo pastorear.",
       "learningObjective": "Tocar o trecho do cuidado final.",

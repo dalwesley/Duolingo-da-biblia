@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "aliança"
         },
         {
           "id": "b",
-          "text": "palavras"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "aliança"
+          "text": "palavras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "É o sangue da aliança.",
       "feedbackWrong": {
-        "a": "\"povo\" recebe o sangue; o nome é aliança.",
-        "b": "\"palavras\" fecham o verso; o nome é aliança."
+        "b": "\"povo\" recebe o sangue; o nome é aliança.",
+        "c": "\"palavras\" fecham o verso; o nome é aliança."
       },
       "hint": "Veja o nome dado ao sangue.",
       "learningObjective": "Identificar a aliança.",
@@ -240,24 +240,24 @@
         },
         {
           "id": "b",
-          "text": "Nas tendas"
+          "text": "Sobre o altar"
         },
         {
           "id": "c",
-          "text": "Sobre o altar"
+          "text": "Nas tendas"
         },
         {
           "id": "d",
           "text": "No deserto de Sin"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a outra metade ele aspergiu sobre o altar",
       "feedbackCorrect": "Metade foi aspergida sobre o altar.",
       "feedbackWrong": {
         "a": "Não é o Nilo.",
-        "b": "O texto aponta o altar.",
+        "c": "O texto aponta o altar.",
         "d": "O lugar é o altar."
       },
       "hint": "Leia o destino da outra metade.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Bezerro de ouro"
-        },
-        {
-          "id": "b",
           "text": "Fuga do monte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sangue sela a aliança"
+        },
+        {
+          "id": "c",
+          "text": "Bezerro de ouro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "O sangue aspergido sela a aliança.",
       "feedbackWrong": {
-        "a": "O bezerro não está nesta cena.",
-        "b": "O texto sela, não foge."
+        "a": "O texto sela, não foge.",
+        "c": "O bezerro não está nesta cena."
       },
       "hint": "Compare o gesto e o nome dado.",
       "learningObjective": "Ligar sangue e pacto.",
@@ -449,23 +449,23 @@
       "options": [
         {
           "id": "a",
-          "text": "escolhidos"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "escolhidos"
         },
         {
           "id": "c",
           "text": "mão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porém, eles viram a Deus e comeram e beberam",
       "feedbackCorrect": "\"Porém\" introduz o ver e comer sob graça.",
       "feedbackWrong": {
-        "a": "\"escolhidos\" são quem; o marcador é porém.",
+        "b": "\"escolhidos\" são quem; o marcador é porém.",
         "c": "\"mão\" é o que não se estendeu; o contraste é porém."
       },
       "hint": "Procure a palavra após Israel.",
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouviram e recusaram a aliança"
+          "text": "Ouviram e fugiram do monte"
         },
         {
           "id": "b",
@@ -501,7 +501,7 @@
         },
         {
           "id": "d",
-          "text": "Ouviram e fugiram do monte"
+          "text": "Ouviram e recusaram a aliança"
         }
       ],
       "correctOptionId": "c",
@@ -509,9 +509,9 @@
       "evidenceSpan": "Faremos tudo o que o Senhor disse",
       "feedbackCorrect": "A resposta é fazer e obedecer.",
       "feedbackWrong": {
-        "a": "O povo aceita.",
+        "a": "Não há fuga neste trecho.",
         "b": "Não pedem outro deus aqui.",
-        "d": "Não há fuga neste trecho."
+        "d": "O povo aceita."
       },
       "hint": "Compare as duas respostas do povo.",
       "learningObjective": "Relacionar palavra e obediência.",
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa do povo."
       },
-      "hint": "Siga promessa, sangue e visão.",
+      "hint": "O sangue sela uma palavra já dada.",
       "learningObjective": "Compreender o movimento da aliança.",
       "evidence": [
         "Êxodo 24:3",
@@ -582,24 +582,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dormiram"
+          "text": "viram"
         },
         {
           "id": "b",
-          "text": "fugiram"
+          "text": "dormiram"
         },
         {
           "id": "c",
-          "text": "viram"
+          "text": "fugiram"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eles viram a Deus e comeram e beberam",
       "feedbackCorrect": "Eles viram a Deus — e comeram e beberam.",
       "feedbackWrong": {
-        "a": "O verbo é viram.",
-        "b": "Não fugiram; viram."
+        "b": "O verbo é viram.",
+        "c": "Não fugiram; viram."
       },
       "hint": "Veja o primeiro verbo após porém.",
       "learningObjective": "Lembrar o verbo da visão.",
@@ -630,24 +630,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Maná no deserto"
-        },
-        {
-          "id": "b",
           "text": "Coluna de nuvem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sangue da aliança"
+        },
+        {
+          "id": "c",
+          "text": "Maná no deserto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "Hebreus retoma o sangue da aliança de Moisés.",
       "feedbackWrong": {
-        "a": "O elo é o sangue.",
-        "b": "A coluna não é o tema."
+        "a": "A coluna não é o tema.",
+        "c": "O elo é o sangue."
       },
       "hint": "Compare a frase sobre o sangue.",
       "learningObjective": "Relacionar Êxodo e Hebreus.",
@@ -707,24 +707,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escolhidos"
-        },
-        {
-          "id": "b",
           "text": "comeram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mão"
+        },
+        {
+          "id": "c",
+          "text": "escolhidos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eles viram a Deus e comeram e beberam",
       "feedbackCorrect": "Ver a Deus vem com comer e beber.",
       "feedbackWrong": {
-        "a": "\"escolhidos\" são quem; o trecho é comeram.",
-        "c": "A mão não se estendeu; a comunhão é comeram."
+        "b": "A mão não se estendeu; a comunhão é comeram.",
+        "c": "\"escolhidos\" são quem; o trecho é comeram."
       },
       "hint": "Veja o que fizeram depois de ver.",
       "learningObjective": "Sustentar a leitura da comunhão.",
@@ -747,19 +747,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Palavra, sangue e comunhão selam o pacto"
+          "text": "Palavra, sangue e refeição"
         },
         {
           "id": "b",
-          "text": "O sangue não tem nome especial"
-        },
-        {
-          "id": "c",
           "text": "Só bastava a promessa verbal"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Deus feriu os anciãos no monte"
+        },
+        {
+          "id": "d",
+          "text": "O sangue não tem nome especial"
         }
       ],
       "correctOptionId": "a",
@@ -767,9 +767,9 @@
       "evidenceSpan": "Eis aqui o sangue da aliança",
       "feedbackCorrect": "Promessa, sangue e refeição perante Deus.",
       "feedbackWrong": {
-        "b": "É chamado sangue da aliança.",
-        "c": "Há sangue e comunhão.",
-        "d": "Deus não estendeu a mão sobre eles."
+        "b": "Há sangue e comunhão.",
+        "c": "Deus não estendeu a mão sobre eles.",
+        "d": "É chamado sangue da aliança."
       },
       "hint": "Una promessa, aspersão e refeição.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece por Moisés; depois Hebreus e Jesus."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Repare na marca do pacto que a Escritura volta a citar.",
       "learningObjective": "Ver o sangue ecoar na Escritura.",
       "evidence": [
         "Êxodo 24:8",
@@ -830,35 +830,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Êxodo 24:8, que termo carrega o sentido do pacto selado?",
-      "prompt": "Em Êxodo 24:8, que termo carrega o sentido do pacto selado?",
-      "cue": "Em Êxodo 24:8, que termo carrega o sentido do pacto selado?",
+      "question": "Em Êxodo 24:8, quem fez a aliança com vocês?",
+      "prompt": "Em Êxodo 24:8, quem fez a aliança com vocês?",
+      "cue": "Em Êxodo 24:8, quem fez a aliança com vocês?",
       "verseRef": "Êxodo 24:8",
       "passageText": "Então, Moisés tomou aquele sangue e o aspergiu sobre o povo, e disse: Eis aqui o sangue da aliança que o SENHOR fez com vocês, conforme todas estas palavras.",
-      "template": "Então, Moisés tomou aquele ___ e o aspergiu sobre o povo, e disse: Eis aqui o sangue da aliança que o SENHOR fez com vocês, conforme todas estas palavras.",
+      "template": "Então, Moisés tomou aquele sangue e o aspergiu sobre o povo, e disse: Eis aqui o sangue da aliança que o ___ fez com vocês, conforme todas estas palavras.",
       "options": [
         {
           "id": "a",
-          "text": "areia"
+          "text": "MOISÉS"
         },
         {
           "id": "b",
-          "text": "sangue"
+          "text": "POVO"
         },
         {
           "id": "c",
-          "text": "vento"
+          "text": "SENHOR"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis aqui o sangue da aliança",
-      "feedbackCorrect": "O sangue carrega o selo da aliança.",
+      "feedbackCorrect": "O SENHOR fez a aliança com o povo.",
       "feedbackWrong": {
-        "a": "Não é areia.",
-        "c": "O termo é sangue."
+        "a": "Não é \"MOISÉS\". O versículo diz \"SENHOR\": Eis aqui o sangue da aliança.",
+        "b": "Não é \"POVO\". O versículo diz \"SENHOR\": Eis aqui o sangue da aliança."
       },
-      "hint": "Veja o que Moisés apresenta.",
+      "hint": "Olhe a origem do pacto citado depois do sangue.",
       "learningObjective": "Lembrar o termo teológico.",
       "evidence": [
         "Êxodo 24:8"

@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Gemei"
+          "text": "Filho do homem"
         },
         {
           "id": "b",
-          "text": "Aquele dia"
+          "text": "Gemei"
         },
         {
           "id": "c",
-          "text": "Filho do homem"
+          "text": "Aquele dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Gemei Ah! Aquele dia!",
       "feedbackCorrect": "A ordem é gemer.",
       "feedbackWrong": {
-        "b": "É o objeto do gemido.",
-        "c": "É o vocativo."
+        "a": "É o vocativo.",
+        "c": "É o objeto do gemido."
       },
       "hint": "Procure o verbo da ordem.",
       "learningObjective": "Identificar a ação.",
@@ -236,31 +236,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma espada"
-        },
-        {
-          "id": "b",
           "text": "Uma festa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma aliança"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Uma chuva suave"
+        },
+        {
+          "id": "d",
+          "text": "Uma espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Uma espada virá sobre o Egito",
       "feedbackCorrect": "A espada vem sobre o Egito.",
       "feedbackWrong": {
-        "b": "Não é festa.",
-        "c": "Não é aliança.",
-        "d": "Não é chuva suave."
+        "a": "Não é festa.",
+        "b": "Não é aliança.",
+        "c": "Não é chuva suave."
       },
-      "hint": "Leia o início do versículo.",
+      "hint": "Note a arma que o anúncio faz chegar ao Egito.",
       "learningObjective": "Reconhecer o juízo.",
       "evidence": [
         "Ezequiel 30:4"
@@ -317,35 +317,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 30:3, está próximo o ___ do Senhor.",
-      "prompt": "Em Ezequiel 30:3, está próximo o ___ do Senhor.",
-      "cue": "Em Ezequiel 30:3, está próximo o ___ do Senhor.",
+      "question": "Em Ezequiel 30:3, será o ___ dos gentios.",
+      "prompt": "Em Ezequiel 30:3, será o ___ dos gentios.",
+      "cue": "Em Ezequiel 30:3, será o ___ dos gentios.",
       "verseRef": "Ezequiel 30:3",
       "passageText": "Porque está próximo o dia do Senhor, sim, está próximo um dia nublado; será o tempo dos gentios.",
-      "template": "Porque está próximo o ___ do Senhor, sim, está próximo um dia nublado; será o tempo dos gentios.",
+      "template": "Porque está próximo o dia do Senhor, sim, está próximo um dia nublado; será o ___ dos gentios.",
       "options": [
         {
           "id": "a",
-          "text": "dia"
-        },
-        {
-          "id": "b",
           "text": "templo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "trono"
+        },
+        {
+          "id": "c",
+          "text": "tempo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "está próximo o dia do Senhor",
-      "feedbackCorrect": "A palavra é dia.",
+      "feedbackCorrect": "A palavra é tempo.",
       "feedbackWrong": {
-        "b": "Não é templo.",
-        "c": "Não é trono."
+        "a": "Não é templo.",
+        "b": "Não é trono."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Repare no que o anúncio reserva aos gentios.",
       "learningObjective": "Lembrar a palavra.",
       "evidence": [
         "Ezequiel 30:3"
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dia do Senhor próximo"
+          "text": "Formosura de Tiro"
         },
         {
           "id": "b",
@@ -382,16 +382,16 @@
         },
         {
           "id": "c",
-          "text": "Formosura de Tiro"
+          "text": "Dia do Senhor próximo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "está próximo o dia do Senhor",
       "feedbackCorrect": "O versículo resume o tema.",
       "feedbackWrong": {
-        "b": "O crocodilo está em Ezequiel 29.",
-        "c": "Tiro está noutra cena."
+        "a": "Tiro está noutra cena.",
+        "b": "O crocodilo está em Ezequiel 29."
       },
       "hint": "Compare o tema.",
       "learningObjective": "Ligar ao contexto.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "O texto diz que cairão juntos."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o que acontece aos aliados junto do Egito.",
       "learningObjective": "Perceber a queda conjunta.",
       "evidence": [
         "Ezequiel 30:5"
@@ -468,7 +468,7 @@
         "b": "Descreve o dia.",
         "c": "Nomeia o tempo."
       },
-      "hint": "Procure a abertura.",
+      "hint": "Observe a palavra que explica o gemido pelo que se aproxima.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 30:3"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O dia próximo humilha o orgulho do poder"
+          "text": "O orgulho cancela o dia nublado"
         },
         {
           "id": "b",
-          "text": "O dia eleva o orgulho do Egito"
+          "text": "O dia próximo humilha o orgulho do poder"
         },
         {
           "id": "c",
-          "text": "Os gentios protegem Siene"
+          "text": "O dia eleva o orgulho do Egito"
         },
         {
           "id": "d",
-          "text": "O orgulho cancela o dia nublado"
+          "text": "Os gentios protegem Siene"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "está próximo o dia do Senhor",
       "feedbackCorrect": "O dia traz a humilhação do orgulho.",
       "feedbackWrong": {
-        "b": "O orgulho será humilhado.",
-        "c": "Cairão à espada.",
-        "d": "O dia permanece."
+        "a": "O dia permanece.",
+        "c": "O orgulho será humilhado.",
+        "d": "Cairão à espada."
       },
       "hint": "Una o dia ao orgulho.",
       "learningObjective": "Relacionar dia e humilhação.",
@@ -581,26 +581,26 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulho"
-        },
-        {
-          "id": "b",
           "text": "templo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "rio"
+        },
+        {
+          "id": "c",
+          "text": "orgulho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "será humilhado o orgulho de seu poder",
       "feedbackCorrect": "A palavra é orgulho.",
       "feedbackWrong": {
-        "b": "Não é templo.",
-        "c": "Não é rio."
+        "a": "Não é templo.",
+        "b": "Não é rio."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note o que o juízo abate no poder egípcio.",
       "learningObjective": "Lembrar o que cai.",
       "evidence": [
         "Ezequiel 30:6"
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dia do Senhor próximo"
-        },
-        {
-          "id": "b",
           "text": "Príncipe de Tiro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Bastão de cana"
+        },
+        {
+          "id": "c",
+          "text": "Dia do Senhor próximo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "está próximo o dia do Senhor",
       "feedbackCorrect": "Nos dois, o dia do Senhor se aproxima.",
       "feedbackWrong": {
-        "b": "Tiro está noutra cena.",
-        "c": "A cana está em Ezequiel 29."
+        "a": "Tiro está noutra cena.",
+        "b": "A cana está em Ezequiel 29."
       },
       "hint": "Compare o dia.",
       "learningObjective": "Relacionar a Joel.",
@@ -704,24 +704,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sou o Senhor"
+          "text": "prestavam auxílio"
         },
         {
           "id": "b",
-          "text": "puser fogo"
+          "text": "sou o Senhor"
         },
         {
           "id": "c",
-          "text": "prestavam auxílio"
+          "text": "puser fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E saberão que Eu sou o Senhor, quando Eu puser fogo no Egito",
       "feedbackCorrect": "\"Sou o Senhor\" é o conteúdo do saber.",
       "feedbackWrong": {
-        "b": "É a ação, não o conteúdo do saber.",
-        "c": "São os aliados destruídos."
+        "a": "São os aliados destruídos.",
+        "c": "É a ação, não o conteúdo do saber."
       },
       "hint": "Procure o que saberão.",
       "learningObjective": "Tocar o reconhecimento.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O dia do Senhor traz espada e humilha o orgulho"
+          "text": "O orgulho egípcio permanece intacto"
         },
         {
           "id": "b",
-          "text": "O dia está longe e é alegre"
+          "text": "Espada e dia humilham o orgulho"
         },
         {
           "id": "c",
-          "text": "Os aliados salvam o Egito"
+          "text": "O dia está longe e é alegre"
         },
         {
           "id": "d",
-          "text": "O orgulho egípcio permanece intacto"
+          "text": "Os aliados salvam o Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "está próximo o dia do Senhor",
       "feedbackCorrect": "Dia próximo, espada e orgulho humilhado.",
       "feedbackWrong": {
-        "b": "Está próximo e terrível.",
-        "c": "Aliados caem juntos.",
-        "d": "O orgulho será humilhado."
+        "a": "O orgulho será humilhado.",
+        "c": "Está próximo e terrível.",
+        "d": "Aliados caem juntos."
       },
       "hint": "Una dia, espada e orgulho.",
       "learningObjective": "Escolher a interpretação.",
@@ -836,7 +836,7 @@
       "options": [
         {
           "id": "a",
-          "text": "espada"
+          "text": "chuva"
         },
         {
           "id": "b",
@@ -844,18 +844,18 @@
         },
         {
           "id": "c",
-          "text": "chuva"
+          "text": "espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Uma espada virá sobre o Egito",
       "feedbackCorrect": "A palavra é espada.",
       "feedbackWrong": {
-        "b": "Não é festa.",
-        "c": "Não é chuva."
+        "a": "Não é chuva.",
+        "b": "Não é festa."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note a arma que o anúncio traz contra essa terra.",
       "learningObjective": "Lembrar o instrumento.",
       "evidence": [
         "Ezequiel 30:4"
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Dia nublado e terrível"
+          "text": "Príncipe de Tiro"
         },
         {
           "id": "b",
-          "text": "Crocodilo no Nilo"
+          "text": "Dia nublado e terrível"
         },
         {
           "id": "c",
-          "text": "Príncipe de Tiro"
+          "text": "Crocodilo no Nilo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "está próximo um dia nublado",
       "feedbackCorrect": "Nos dois, o dia do Senhor é próximo e sombrio.",
       "feedbackWrong": {
-        "b": "O crocodilo está em Ezequiel 29.",
-        "c": "Tiro está noutra cena."
+        "a": "Tiro está noutra cena.",
+        "c": "O crocodilo está em Ezequiel 29."
       },
       "hint": "Compare o dia nublado.",
       "learningObjective": "Ligar a Sofonias.",

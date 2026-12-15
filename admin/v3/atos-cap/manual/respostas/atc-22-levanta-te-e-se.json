@@ -171,7 +171,7 @@
       "question": "Segundo Atos 22:12, como Ananias é descrito?",
       "verseRef": "Atos 22:12",
       "options": [
-        { "id": "a", "text": "Piedoso conforme a lei e de bom testemunho entre os judeus" },
+        { "id": "a", "text": "Piedoso na lei e bem visto pelos judeus" },
         { "id": "b", "text": "Sacerdote do templo em Jerusalém" },
         { "id": "c", "text": "Soldado romano de guarda em Damasco" },
         { "id": "d", "text": "Antigo perseguidor da igreja em Damasco" }
@@ -211,21 +211,21 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em Atos 22:13, o que Paulo recobra na mesma hora em que Ananias fala?",
+      "question": "Em Atos 22:13, que verbo mostra o que Paulo fez com a vista naquela hora?",
       "verseRef": "Atos 22:13",
       "options": [
-        { "id": "a", "text": "vista" },
-        { "id": "b", "text": "voz" },
-        { "id": "c", "text": "força" }
+        { "id": "a", "text": "recobrei" },
+        { "id": "b", "text": "perdi" },
+        { "id": "c", "text": "fechei" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Nessa mesma hora, recobrei a vista e olhei para ele",
-      "feedbackCorrect": "Paulo recobra a vista na mesma hora e olha para Ananias.",
+      "feedbackCorrect": "Na mesma hora Paulo recobrou a vista e olhou para Ananias.",
       "feedbackWrong": {
-        "b": "A cena fala de cegueira, e não de perda de voz.",
-        "c": "O que Paulo perdeu e recobra é a visão, não a força."
+        "b": "Ele não perde a vista nessa hora; o verbo é de recuperação.",
+        "c": "Ele não fecha a vista; recobra-a e olha para Ananias."
       },
-      "hint": "Lembre o que a luz tinha tirado dele.",
+      "hint": "Note o verbo da mesma hora, junto da vista.",
       "learningObjective": "Lembrar o que Paulo recobra pela palavra de Ananias.",
       "evidence": ["Atos 22:13"]
     },
@@ -287,7 +287,7 @@
         "b": "\"Diante\" indica onde Paulo testemunhará, não liga à escolha.",
         "c": "\"Visto\" diz do que Paulo será testemunha, não liga os versículos."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note o elo entre ser escolhido e ser testemunha.",
       "learningObjective": "Reconhecer o marcador que explica a escolha de Paulo.",
       "evidence": ["Atos 22:15"]
     },
@@ -330,7 +330,7 @@
       "feedbackWrong": {
         "default": "A escolha de Deus é anunciada por último, depois que Saulo recobra a vista."
       },
-      "hint": "O anúncio da escolha vem depois da cura.",
+      "hint": "A vista que volta na hora é o olhar para quem traz a escolha.",
       "learningObjective": "Compreender o movimento da cura ao anúncio da escolha.",
       "evidence": ["Atos 22:13–14"]
     },

@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "servos"
+          "text": "carne"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "carne"
+          "text": "servos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "servos uns dos outros, pelo amor",
       "feedbackCorrect": "Devem ser servos uns dos outros pelo amor.",
       "feedbackWrong": {
-        "b": "Irmãos nomeia os leitores.",
-        "c": "Carne é a oportunidade proibida."
+        "a": "Carne é a oportunidade proibida.",
+        "b": "Irmãos nomeia os leitores."
       },
       "hint": "Veja o que sejam, antes.",
       "learningObjective": "Identificar o serviço mútuo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar o próximo como a si mesmo"
+          "text": "Ficar sob a lei"
         },
         {
           "id": "b",
-          "text": "Morder uns aos outros"
+          "text": "Amar o próximo como a si mesmo"
         },
         {
           "id": "c",
-          "text": "Usar a liberdade para a carne"
+          "text": "Morder uns aos outros"
         },
         {
           "id": "d",
-          "text": "Ficar sob a lei"
+          "text": "Usar a liberdade para a carne"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ame o seu próximo como a si mesmo",
       "feedbackCorrect": "Um só preceito: amar o próximo.",
       "feedbackWrong": {
-        "b": "Morder é o aviso de 5:15.",
-        "c": "Carne é proibida.",
-        "d": "Guiados pelo Espírito não estão sob a lei."
+        "a": "Guiados pelo Espírito não estão sob a lei.",
+        "c": "Morder é o aviso de 5:15.",
+        "d": "Carne é proibida."
       },
       "hint": "Leia o preceito citado.",
       "learningObjective": "Ver o cumprimento da lei no amor.",
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gálatas 5:13, complete: chamados à ___.",
-      "prompt": "Em Gálatas 5:13, complete: chamados à ___.",
-      "cue": "Em Gálatas 5:13, complete: chamados à ___.",
+      "question": "Em Gálatas 5:13, complete: servos uns dos outros, pelo ___.",
+      "prompt": "Em Gálatas 5:13, complete: servos uns dos outros, pelo ___.",
+      "cue": "Em Gálatas 5:13, complete: servos uns dos outros, pelo ___.",
       "verseRef": "Gálatas 5:13",
       "passageText": "Porque vocês, irmãos, foram chamados à liberdade; porém, não usem essa liberdade como oportunidade para a carne; sejam, antes, servos uns dos outros, pelo amor.",
-      "template": "Porque vocês, irmãos, foram chamados à ___; porém, não usem essa liberdade como oportunidade para a carne; sejam, antes, servos uns dos outros, pelo amor.",
+      "template": "Porque vocês, irmãos, foram chamados à liberdade; porém, não usem essa liberdade como oportunidade para a carne; sejam, antes, servos uns dos outros, pelo ___.",
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "amor"
         },
         {
           "id": "b",
-          "text": "liberdade"
+          "text": "orgulho"
         },
         {
           "id": "c",
-          "text": "carne"
+          "text": "medo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foram chamados à liberdade",
-      "feedbackCorrect": "Liberdade é o chamado.",
+      "feedbackCorrect": "O serviço mútuo é pelo amor.",
       "feedbackWrong": {
-        "a": "Lei aparece depois.",
-        "c": "Carne é a oportunidade proibida."
+        "b": "Orgulho não é o meio do serviço em 5:13.",
+        "c": "Medo não aparece neste chamado."
       },
-      "hint": "Veja o complemento de chamados à.",
+      "hint": "O laço que faz irmãos servirem uns aos outros.",
       "learningObjective": "Lembrar a palavra do chamado.",
       "evidence": [
         "Gálatas 5:13"
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "chamados"
+          "text": "irmãos"
         },
         {
           "id": "b",
@@ -462,7 +462,7 @@
         },
         {
           "id": "c",
-          "text": "irmãos"
+          "text": "chamados"
         }
       ],
       "correctOptionId": "b",
@@ -470,8 +470,8 @@
       "evidenceSpan": "porém, não usem essa liberdade",
       "feedbackCorrect": "O porém marca o limite: não para a carne.",
       "feedbackWrong": {
-        "a": "Chamados introduz o status.",
-        "c": "Irmãos nomeia os leitores."
+        "a": "Irmãos nomeia os leitores.",
+        "c": "Chamados introduz o status."
       },
       "hint": "Procure a conjunção do limite.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A carne guia o Espírito"
-        },
-        {
-          "id": "b",
-          "text": "Carne e Espírito cooperam sempre"
-        },
-        {
-          "id": "c",
           "text": "A luta acaba a liberdade"
         },
         {
+          "id": "b",
+          "text": "Andar no Espírito trava a carne"
+        },
+        {
+          "id": "c",
+          "text": "Carne e Espírito cooperam sempre"
+        },
+        {
           "id": "d",
-          "text": "Andar no Espírito impede satisfazer a carne em conflito"
+          "text": "A carne guia o Espírito"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "andem no Espírito e jamais satisfarão os desejos da carne",
       "feedbackCorrect": "Andar no Espírito e a luta explicam o conflito.",
       "feedbackWrong": {
-        "a": "O Espírito guia, não a carne.",
-        "b": "Estão em conflito, não cooperação.",
-        "c": "A liberdade permanece no amor."
+        "a": "A liberdade permanece no amor.",
+        "c": "Estão em conflito, não cooperação.",
+        "d": "O Espírito guia, não a carne."
       },
       "hint": "Una andem no Espírito e a luta.",
       "learningObjective": "Relacionar Espírito e carne.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo chamado."
       },
-      "hint": "Pense no fluxo: liberdade, amor, Espírito.",
+      "hint": "Servir o outro cumpre a norma e trava o desejo.",
       "learningObjective": "Ordenar liberdade, amor e Espírito.",
       "evidence": [
         "Gálatas 5:13–18"
@@ -584,11 +584,11 @@
       "options": [
         {
           "id": "a",
-          "text": "fé"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "fé"
         },
         {
           "id": "c",
@@ -600,8 +600,8 @@
       "evidenceSpan": "desejos da carne",
       "feedbackCorrect": "Carne é o que o andar no Espírito impede.",
       "feedbackWrong": {
-        "a": "Fé não completa esta frase.",
-        "b": "Paz não está aqui."
+        "a": "Paz não está aqui.",
+        "b": "Fé não completa esta frase."
       },
       "hint": "Veja o objeto de satisfarão.",
       "learningObjective": "Lembrar a palavra do contraste.",
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Oportunidade para a carne"
+          "text": "Guiados pela lei"
         },
         {
           "id": "b",
@@ -640,7 +640,7 @@
         },
         {
           "id": "c",
-          "text": "Guiados pela lei"
+          "text": "Oportunidade para a carne"
         }
       ],
       "correctOptionId": "b",
@@ -648,8 +648,8 @@
       "evidenceSpan": "Ame o seu próximo como a si mesmo",
       "feedbackCorrect": "Ambos ligam o amor ao cumprimento da lei.",
       "feedbackWrong": {
-        "a": "Carne não é a ponte.",
-        "c": "Guiados pelo Espírito não estão sob a lei."
+        "a": "Guiados pelo Espírito não estão sob a lei.",
+        "c": "Carne não é a ponte."
       },
       "hint": "Compare amor e lei.",
       "learningObjective": "Ligar o amor que cumpre a lei.",
@@ -707,23 +707,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pelo amor"
+          "text": "oportunidade"
         },
         {
           "id": "b",
-          "text": "oportunidade"
+          "text": "pelo amor"
         },
         {
           "id": "c",
           "text": "irmãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "servos uns dos outros, pelo amor",
       "feedbackCorrect": "Pelo amor sustenta o serviço como uso certo.",
       "feedbackWrong": {
-        "b": "Oportunidade liga ao uso errado.",
+        "a": "Oportunidade liga ao uso errado.",
         "c": "Irmãos nomeia os leitores."
       },
       "hint": "Veja o meio do serviço.",
@@ -751,25 +751,25 @@
         },
         {
           "id": "b",
-          "text": "Amor ao próximo é opcional"
-        },
-        {
-          "id": "c",
           "text": "Liberdade autoriza a carne"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Liberdade serve no amor e anda no Espírito"
+        },
+        {
+          "id": "d",
+          "text": "Amor ao próximo é opcional"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "andem no Espírito e jamais satisfarão os desejos da carne",
       "feedbackCorrect": "Liberdade, amor e Espírito caminham juntos contra a carne.",
       "feedbackWrong": {
         "a": "Há conflito, não convivência.",
-        "b": "A lei se cumpre no amor.",
-        "c": "Carne é proibida."
+        "b": "Carne é proibida.",
+        "d": "A lei se cumpre no amor."
       },
       "hint": "Una liberdade, amor e Espírito.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -841,11 +841,11 @@
         },
         {
           "id": "b",
-          "text": "preceito"
+          "text": "Preceito"
         },
         {
           "id": "c",
-          "text": "próximo"
+          "text": "Próximo"
         }
       ],
       "correctOptionId": "a",
@@ -885,23 +885,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Morder uns aos outros"
+          "text": "Andar no Espírito"
         },
         {
           "id": "b",
-          "text": "Andar no Espírito"
+          "text": "Morder uns aos outros"
         },
         {
           "id": "c",
           "text": "Oportunidade para a carne"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "andem no Espírito",
       "feedbackCorrect": "Ambos apontam o andar segundo o Espírito.",
       "feedbackWrong": {
-        "a": "Morder é o aviso negativo.",
+        "b": "Morder é o aviso negativo.",
         "c": "Carne é o uso proibido."
       },
       "hint": "Compare o modo de andar nos dois textos.",

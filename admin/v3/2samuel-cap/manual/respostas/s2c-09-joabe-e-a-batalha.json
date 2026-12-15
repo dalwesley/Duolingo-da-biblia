@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 10:9–14",
     "passages": [
       {
-        "ref": "2 Samuel 10:9–14"
+        "ref": "2 Samuel 10:9–14",
+        "text": "Vendo, portanto, Joabe que a batalha estava pronta contra ele, tanto pela frente quanto pela retaguarda, escolheu entre os mais valentes de Israel e os formou em linha contra os sírios. E o restante do povo entregou a seu irmão Abisai, que formou uma linha contra os filhos de Amom. E disse Joabe: Se os sírios forem mais fortes do que eu, vem ajudar-me; e, se os filhos de Amom forem mais fortes do que tu, eu irei ao teu socorro. Esforça-te pois, lutemos com bravura pelo nosso povo e pelas cidades do nosso Deus; e que o Senhor faça o que lhe aprouver. Joabe e o povo que o acompanhava avançaram para a batalha contra os sírios e estes fugiram de diante deles. Vendo os filhos de Amom que os sírios fugiam também eles fugiram de diante de Abisai e entraram na cidade; então, Joabe voltou dos filhos de Amom para Jerusalém."
       }
     ],
     "context": "Joabe vê a batalha pela frente e pela retaguarda. Divide as tropas com Abisai, anima-se e deixa o resultado com o Senhor.",
@@ -106,11 +107,13 @@
       },
       {
         "ref": "Salmos 20:7",
-        "bridge": "Confiança no Senhor"
+        "bridge": "Confiança no Senhor",
+        "text": "Uns confiam em carros, outros em cavalos; mas nós nos gloriaremos no nome do Senhor, nosso Deus."
       },
       {
         "ref": "1 Samuel 14:6",
-        "bridge": "Coragem e confiança"
+        "bridge": "Coragem e confiança",
+        "text": "Disse, então, Jônatas ao seu escudeiro: Vem, passemos à guarnição desses incircuncisos; porventura, o Senhor nos ajudará, pois para o Senhor não há impedimento em livrar com muitos ou com poucos."
       }
     ],
     "misreadings": [
@@ -156,25 +159,25 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "entregou"
         },
         {
           "id": "b",
-          "text": "restante"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "entregou"
+          "text": "Amom"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "restante",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "evidenceSpan": "Amom",
+      "feedbackCorrect": "Isso: \"Amom\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja qual povo fica diante de Abisai.",
       "learningObjective": "Identificar Amom.",
       "evidence": [
         "2 Samuel 10:10"
@@ -290,7 +293,8 @@
       "question": "O que 2 Samuel 10:12 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 10:12",
       "passageA": {
-        "ref": "2 Samuel 10:12"
+        "ref": "2 Samuel 10:12",
+        "text": "Esforça-te pois, lutemos com bravura pelo nosso povo e pelas cidades do nosso Deus; e que o Senhor faça o que lhe aprouver."
       },
       "passageB": {
         "ref": "Contexto",
@@ -299,22 +303,22 @@
       "options": [
         {
           "id": "a",
-          "text": "Esforço e entrega"
+          "text": "Desistência total"
         },
         {
           "id": "b",
-          "text": "Desistência total"
+          "text": "Esforço e entrega"
         },
         {
           "id": "c",
           "text": "Confiança só em si"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "que o Senhor faça o que lhe aprouver",
       "feedbackCorrect": "Esforço com entrega.",
       "feedbackWrong": {
-        "b": "Há esforço.",
+        "a": "Há esforço.",
         "c": "Há o Senhor."
       },
       "hint": "O que Joabe une?",
@@ -334,7 +338,7 @@
       "feedbackWrong": {
         "false": "O trecho está no versículo."
       },
-      "hint": "Compare com o palco.",
+      "hint": "Veja em quem Joabe deixa o resultado da luta.",
       "learningObjective": "Ver a entrega do resultado.",
       "evidence": [
         "2 Samuel 10:12"
@@ -343,7 +347,7 @@
     {
       "difficulty": "caminhada",
       "type": "find_in_text",
-      "question": "Em 2 Samuel 10:12, toque o marcador de causa.",
+      "question": "Em 2 Samuel 10:12, toque por quem Joabe chama a lutar.",
       "verseRef": "2 Samuel 10:12",
       "options": [
         {
@@ -352,7 +356,7 @@
         },
         {
           "id": "b",
-          "text": "Esforça"
+          "text": "povo"
         },
         {
           "id": "c",
@@ -360,14 +364,14 @@
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "Esforça",
+      "evidenceSpan": "povo",
       "feedbackCorrect": "O texto aponta para esse trecho.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Tocar o pois.",
+      "hint": "Veja quem eles defendem, além das cidades.",
+      "learningObjective": "Tocar por quem Joabe chama a lutar.",
       "evidence": [
         "2 Samuel 10:12"
       ]
@@ -380,7 +384,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ajuda mútua e esforço, com o desfecho no Senhor"
+          "text": "Ajuda mútua e o Senhor no fim"
         },
         {
           "id": "b",
@@ -483,10 +487,12 @@
       "question": "O que liga 2 Samuel 10:12 a Salmos 20:7?",
       "verseRef": "2 Samuel 10:12",
       "passageA": {
-        "ref": "2 Samuel 10:12"
+        "ref": "2 Samuel 10:12",
+        "text": "Esforça-te pois, lutemos com bravura pelo nosso povo e pelas cidades do nosso Deus; e que o Senhor faça o que lhe aprouver."
       },
       "passageB": {
-        "ref": "Salmos 20:7"
+        "ref": "Salmos 20:7",
+        "text": "Uns confiam em carros, outros em cavalos; mas nós nos gloriaremos no nome do Senhor, nosso Deus."
       },
       "options": [
         {
@@ -495,19 +501,19 @@
         },
         {
           "id": "b",
-          "text": "Confiança nos carros"
+          "text": "Medo sem luta"
         },
         {
           "id": "c",
-          "text": "Medo sem luta"
+          "text": "Confiança nos carros"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "que o Senhor faça o que lhe aprouver",
       "feedbackCorrect": "Confiança no Senhor.",
       "feedbackWrong": {
-        "b": "Há entrega.",
-        "c": "Há esforço com fé."
+        "b": "Há esforço com fé.",
+        "c": "Há entrega."
       },
       "hint": "Compare a confiança.",
       "learningObjective": "Ligar à confiança.",
@@ -541,25 +547,25 @@
       "options": [
         {
           "id": "a",
-          "text": "nosso"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "lutemos"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "nosso"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "lutemos",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Senhor",
+      "feedbackCorrect": "Isso: \"Senhor\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja a quem Joabe deixa o resultado.",
       "learningObjective": "Tocar Senhor.",
       "evidence": [
         "2 Samuel 10:12"
@@ -573,7 +579,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Coragem humana com o desfecho nas mãos do Senhor"
+          "text": "Coragem humana, desfecho com o Senhor"
         },
         {
           "id": "b",
@@ -675,31 +681,33 @@
       "question": "O que liga 2 Samuel 10:12 a 1 Samuel 14:6?",
       "verseRef": "2 Samuel 10:12",
       "passageA": {
-        "ref": "2 Samuel 10:12"
+        "ref": "2 Samuel 10:12",
+        "text": "Esforça-te pois, lutemos com bravura pelo nosso povo e pelas cidades do nosso Deus; e que o Senhor faça o que lhe aprouver."
       },
       "passageB": {
-        "ref": "1 Samuel 14:6"
+        "ref": "1 Samuel 14:6",
+        "text": "Disse, então, Jônatas ao seu escudeiro: Vem, passemos à guarnição desses incircuncisos; porventura, o Senhor nos ajudará, pois para o Senhor não há impedimento em livrar com muitos ou com poucos."
       },
       "options": [
         {
           "id": "a",
-          "text": "O Senhor salva"
-        },
-        {
-          "id": "b",
           "text": "O povo salva sozinho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fuga sem luta"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor salva"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "que o Senhor faça o que lhe aprouver",
       "feedbackCorrect": "Salvação do Senhor.",
       "feedbackWrong": {
-        "b": "Há o Senhor.",
-        "c": "Há batalha."
+        "a": "Há o Senhor.",
+        "b": "Há batalha."
       },
       "hint": "Compare a confiança.",
       "learningObjective": "Ligar à salvação.",

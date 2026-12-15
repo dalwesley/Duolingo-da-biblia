@@ -200,11 +200,11 @@
       "options": [
         {
           "id": "a",
-          "text": "mão"
+          "text": "muro"
         },
         {
           "id": "b",
-          "text": "muro"
+          "text": "mão"
         },
         {
           "id": "c",
@@ -216,8 +216,8 @@
       "evidenceSpan": "tinha um prumo na mão",
       "feedbackCorrect": "Estava sobre um muro a prumo, com um prumo na mão.",
       "feedbackWrong": {
-        "a": "\"Mão\" é o lugar; o objeto que ele tem é o prumo.",
-        "b": "O muro é onde ele está; na mão há um prumo."
+        "a": "O muro é onde ele está; na mão há um prumo.",
+        "b": "\"Mão\" é o lugar; o objeto que ele tem é o prumo."
       },
       "hint": "Procure o objeto na mão.",
       "learningObjective": "Identificar o prumo na visão.",
@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Destruiu Jacó na hora"
+          "text": "Ignorou o pedido de Amós"
         },
         {
           "id": "b",
-          "text": "Ignorou o pedido de Amós"
+          "text": "Mandou mais gafanhotos"
         },
         {
           "id": "c",
@@ -252,7 +252,7 @@
         },
         {
           "id": "d",
-          "text": "Mandou mais gafanhotos"
+          "text": "Destruiu Jacó na hora"
         }
       ],
       "correctOptionId": "c",
@@ -260,9 +260,9 @@
       "evidenceSpan": "o Senhor se arrependeu disso",
       "feedbackCorrect": "Ele se arrependeu: isso não acontecerá.",
       "feedbackWrong": {
-        "a": "Jacó é poupado nesta visão.",
-        "b": "O texto diz que ele se arrependeu.",
-        "d": "Ele diz: isso não acontecerá."
+        "a": "O texto diz que ele se arrependeu.",
+        "b": "Ele diz: isso não acontecerá.",
+        "d": "Jacó é poupado nesta visão."
       },
       "hint": "Leia a reação do Senhor.",
       "learningObjective": "Observar o arrependimento do Senhor.",
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Senhor"
         },
         {
           "id": "b",
@@ -461,18 +461,18 @@
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, o Senhor se arrependeu disso",
       "feedbackCorrect": "\"Então\" introduz o arrependimento do Senhor.",
       "feedbackWrong": {
-        "b": "\"Disse\" fecha a frase, não marca a sequência.",
-        "c": "\"Senhor\" é quem se arrepende, não o marcador."
+        "a": "\"Senhor\" é quem se arrepende, não o marcador.",
+        "b": "\"Disse\" fecha a frase, não marca a sequência."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note a palavra que liga o pedido ao recuo do Senhor.",
       "learningObjective": "Reconhecer o marcador de sequência.",
       "evidence": [
         "Amós 7:3"
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Amós nunca intercede em nenhuma visão"
-        },
-        {
-          "id": "b",
           "text": "O prumo cancela as duas primeiras visões"
         },
         {
+          "id": "b",
+          "text": "Intercessão detém duas vezes; o prumo não passa"
+        },
+        {
           "id": "c",
-          "text": "Intercessão detém duas vezes; o prumo não passa mais"
+          "text": "Todas as visões terminam sem juízo"
         },
         {
           "id": "d",
-          "text": "Todas as visões terminam sem juízo"
+          "text": "Amós nunca intercede em nenhuma visão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "jamais passarei por ele",
       "feedbackCorrect": "Nas duas primeiras há arrependimento; no prumo, jamais passará.",
       "feedbackWrong": {
-        "a": "Ele intercede em 7:2 e 7:5.",
-        "b": "O prumo é uma nova etapa, não um cancelamento.",
-        "d": "O prumo traz juízo sem passagem."
+        "a": "O prumo é uma nova etapa, não um cancelamento.",
+        "c": "O prumo traz juízo sem passagem.",
+        "d": "Ele intercede em 7:2 e 7:5."
       },
       "hint": "Compare 7:3 e 7:6 com 7:8.",
       "learningObjective": "Relacionar intercessão e limite do juízo.",
@@ -583,11 +583,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Nunca"
+          "text": "Talvez"
         },
         {
           "id": "b",
-          "text": "Talvez"
+          "text": "Nunca"
         },
         {
           "id": "c",
@@ -599,8 +599,8 @@
       "evidenceSpan": "Pois ele é tão pequeno",
       "feedbackCorrect": "\"Pois\" liga a fragilidade de Jacó ao pedido de perdão.",
       "feedbackWrong": {
-        "a": "\"Nunca\" não introduz a razão.",
-        "b": "\"Talvez\" não aparece neste pedido."
+        "a": "\"Talvez\" não aparece neste pedido.",
+        "b": "\"Nunca\" não introduz a razão."
       },
       "hint": "É a palavra antes de \"ele é tão pequeno\".",
       "learningObjective": "Lembrar o marcador de causa.",
@@ -630,7 +630,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Intercessão que detém o juízo"
+          "text": "Juízo sem nenhum pedido"
         },
         {
           "id": "b",
@@ -638,16 +638,16 @@
         },
         {
           "id": "c",
-          "text": "Juízo sem nenhum pedido"
+          "text": "Intercessão que detém o juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor se arrependeu disso",
       "feedbackCorrect": "Nos dois textos, a intercessão detém o juízo anunciado.",
       "feedbackWrong": {
-        "b": "Amós insiste que Jacó é pequeno.",
-        "c": "Há intercessão clara nos dois textos."
+        "a": "Há intercessão clara nos dois textos.",
+        "b": "Amós insiste que Jacó é pequeno."
       },
       "hint": "Compare o pedido e o arrependimento do Senhor.",
       "learningObjective": "Relacionar a intercessão de Amós e Moisés.",
@@ -706,24 +706,24 @@
       "options": [
         {
           "id": "a",
-          "text": "jamais"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "Amós"
+          "text": "jamais"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "Amós"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "jamais passarei por ele",
       "feedbackCorrect": "\"Jamais\" marca o fim da passagem misericordiosa.",
       "feedbackWrong": {
-        "b": "\"Amós\" é quem vê; a palavra do limite é outra.",
-        "c": "\"Povo\" recebe o prumo; o limite está em \"jamais\"."
+        "a": "\"Povo\" recebe o prumo; o limite está em \"jamais\".",
+        "c": "\"Amós\" é quem vê; a palavra do limite é outra."
       },
       "hint": "Procure a palavra antes de \"passarei\".",
       "learningObjective": "Sustentar o limite do juízo com o texto.",
@@ -746,7 +746,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Há tempo de intercessão e tempo em que o prumo cai"
+          "text": "A intercessão nunca muda o anúncio"
         },
         {
           "id": "b",
@@ -754,20 +754,20 @@
         },
         {
           "id": "c",
-          "text": "A intercessão nunca muda o anúncio"
+          "text": "Há tempo de intercessão; o prumo cai"
         },
         {
           "id": "d",
           "text": "Jacó é grande demais para cair"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "jamais passarei por ele",
       "feedbackCorrect": "Há tempo em que a intercessão segura, e tempo em que o prumo cai.",
       "feedbackWrong": {
+        "a": "7:3 e 7:6 mostram mudança após o pedido.",
         "b": "7:9 traz devastação e espada.",
-        "c": "7:3 e 7:6 mostram mudança após o pedido.",
         "d": "Amós diz que Jacó é pequeno."
       },
       "hint": "Una 7:3–6 com 7:8.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Siga: Amós 7, Êxodo 32 e Jeremias 18."
       },
-      "hint": "Parta de Amós e avance.",
+      "hint": "Compare a intercessão que faz o Senhor deter o juízo anunciado.",
       "learningObjective": "Ver o fio da intercessão na Bíblia.",
       "evidence": [
         "Amós 7:3",
@@ -842,20 +842,20 @@
         },
         {
           "id": "b",
-          "text": "arrependeu"
+          "text": "aprovou"
         },
         {
           "id": "c",
-          "text": "aprovou"
+          "text": "arrependeu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor se arrependeu disso",
       "feedbackCorrect": "Ele se arrependeu: isso não acontecerá.",
       "feedbackWrong": {
         "a": "Ele não esquece; se arrepende do mal anunciado.",
-        "c": "Ele não aprova o juízo nesta visão; o detém."
+        "b": "Ele não aprova o juízo nesta visão; o detém."
       },
       "hint": "É o verbo da reação do Senhor.",
       "learningObjective": "Lembrar o termo do arrependimento divino.",
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo grande demais para cair"
-        },
-        {
-          "id": "b",
           "text": "Juízo sem nenhuma mudança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus se arrepende do mal anunciado"
+        },
+        {
+          "id": "c",
+          "text": "Povo grande demais para cair"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor se arrependeu disso",
       "feedbackCorrect": "Nos dois textos, Deus se arrepende do mal quando há resposta.",
       "feedbackWrong": {
-        "a": "Amós insiste na pequenez de Jacó.",
-        "b": "Os textos mostram mudança possível."
+        "a": "Os textos mostram mudança possível.",
+        "c": "Amós insiste na pequenez de Jacó."
       },
       "hint": "Compare o arrependimento do Senhor.",
       "learningObjective": "Ligar o arrependimento divino em Amós e Jeremias.",

@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "futuro"
+          "text": "você"
         },
         {
           "id": "c",
-          "text": "você"
+          "text": "futuro"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "Não se glorie do dia de amanhã",
       "feedbackCorrect": "O objeto é o dia de amanhã.",
       "feedbackWrong": {
-        "b": "Futuro explica a razão.",
-        "c": "Você é o sujeito implícito."
+        "b": "Você é o sujeito implícito.",
+        "c": "Futuro explica a razão."
       },
       "hint": "Objeto após Não se glorie.",
       "learningObjective": "Identificar o alvo da jactância.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A repreensão direta"
+          "text": "Os beijos de quem odeia"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Os beijos de quem odeia"
+          "text": "A inveja"
         },
         {
           "id": "d",
-          "text": "A inveja"
+          "text": "A repreensão direta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Melhor é a repreensão direta",
       "feedbackCorrect": "A repreensão direta é melhor que o amor encoberto.",
       "feedbackWrong": {
+        "a": "Beijos de quem odeia são enganosos.",
         "b": "A ira é peso, não o melhor.",
-        "c": "Beijos de quem odeia são enganosos.",
-        "d": "A inveja é irresistível no verso 4."
+        "c": "A inveja é irresistível no verso 4."
       },
       "hint": "Primeiro termo da comparação Melhor.",
       "learningObjective": "Observar o valor da repreensão.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Beijo sempre melhor"
+          "text": "Ódio sincero salva"
         },
         {
           "id": "b",
-          "text": "Ferida leal edifica"
+          "text": "Beijo sempre melhor"
         },
         {
           "id": "c",
-          "text": "Ódio sincero salva"
+          "text": "Ferida leal edifica"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Fiéis são as feridas causadas por quem ama",
       "feedbackCorrect": "As feridas fiéis ligam o verso ao amigo leal.",
       "feedbackWrong": {
-        "a": "Beijos de quem odeia enganam.",
-        "c": "Quem odeia engana com beijos."
+        "a": "Quem odeia engana com beijos.",
+        "b": "Beijos de quem odeia enganam."
       },
       "hint": "Pense no valor da correção leal.",
       "learningObjective": "Ligar 27:6 ao amigo fiel.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Contraste entre feridas fiéis e beijos enganosos"
-        },
-        {
-          "id": "b",
-          "text": "Igualdade entre amar e odiar"
-        },
-        {
-          "id": "c",
           "text": "Beijos de quem odeia são fiéis"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Feridas de quem ama são enganosas"
+        },
+        {
+          "id": "c",
+          "text": "Feridas fiéis, beijos enganosos"
+        },
+        {
+          "id": "d",
+          "text": "Igualdade entre amar e odiar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Fiéis são as feridas causadas por quem ama",
       "feedbackCorrect": "O mas opõe feridas fiéis a beijos enganosos.",
       "feedbackWrong": {
-        "b": "Há contraste claro.",
-        "c": "Beijos de quem odeia enganam.",
-        "d": "Feridas de quem ama são fiéis."
+        "a": "Beijos de quem odeia enganam.",
+        "b": "Feridas de quem ama são fiéis.",
+        "d": "Há contraste claro."
       },
       "hint": "Leia o mas no meio.",
       "learningObjective": "Relacionar ferida e beijo.",
@@ -589,24 +589,24 @@
       "options": [
         {
           "id": "a",
-          "text": "futuro"
+          "text": "óleo"
         },
         {
           "id": "b",
-          "text": "amigo"
+          "text": "futuro"
         },
         {
           "id": "c",
-          "text": "óleo"
+          "text": "amigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o que o futuro revelará",
       "feedbackCorrect": "Você não sabe o que o futuro revelará.",
       "feedbackWrong": {
-        "b": "Não é amigo; é futuro.",
-        "c": "Óleo aparece em 27:9."
+        "a": "Óleo aparece em 27:9.",
+        "c": "Não é amigo; é futuro."
       },
       "hint": "Objeto do revelará.",
       "learningObjective": "Lembrar a incerteza do futuro.",
@@ -637,23 +637,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Não sabeis o dia de amanhã"
+          "text": "Gloriai-vos do futuro"
         },
         {
           "id": "b",
-          "text": "Gloriai-vos do futuro"
+          "text": "Não sabeis o dia de amanhã"
         },
         {
           "id": "c",
           "text": "Ignore o amigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois você não sabe",
       "feedbackCorrect": "Os dois textos cortam a jactância sobre o amanhã.",
       "feedbackWrong": {
-        "b": "Ambos proíbem a glória.",
+        "a": "Ambos proíbem a glória.",
         "c": "O tema aqui é o futuro incerto."
       },
       "hint": "Compare a incerteza do amanhã.",
@@ -713,7 +713,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fiéis são"
+          "text": "odeia"
         },
         {
           "id": "b",
@@ -721,16 +721,16 @@
         },
         {
           "id": "c",
-          "text": "odeia"
+          "text": "Fiéis são"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Fiéis são as feridas causadas por quem ama",
       "feedbackCorrect": "Fiéis são as feridas de quem ama.",
       "feedbackWrong": {
-        "b": "Beijos de quem odeia enganam.",
-        "c": "Odeia descreve a fonte dos beijos."
+        "a": "Odeia descreve a fonte dos beijos.",
+        "b": "Beijos de quem odeia enganam."
       },
       "hint": "Abertura do contraste.",
       "learningObjective": "Sustentar as feridas fiéis.",
@@ -753,28 +753,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Humildade no futuro e correção leal do amigo"
+          "text": "Amor encoberto supera a repreensão"
         },
         {
           "id": "b",
-          "text": "Gloriar-se do amanhã edifica"
+          "text": "Humildade no futuro e correção leal do amigo"
         },
         {
           "id": "c",
-          "text": "Amor encoberto supera a repreensão"
+          "text": "Gloriar-se do amanhã edifica"
         },
         {
           "id": "d",
           "text": "Beijos de quem odeia são seguros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Melhor é a repreensão direta",
       "feedbackCorrect": "Sem jactância do amanhã e com feridas fiéis: essa é a leitura. ",
       "feedbackWrong": {
-        "b": "27:1 proíbe a glória.",
-        "c": "27:5 prefere a repreensão.",
+        "a": "27:5 prefere a repreensão.",
+        "c": "27:1 proíbe a glória.",
         "d": "27:6 chama os beijos de enganosos."
       },
       "hint": "Una 27:1 a 27:5–6.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "repreensão"
+          "text": "fúria"
         },
         {
           "id": "b",
-          "text": "inveja"
+          "text": "repreensão"
         },
         {
           "id": "c",
-          "text": "fúria"
+          "text": "inveja"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Melhor é a repreensão direta",
       "feedbackCorrect": "O termo é a repreensão.",
       "feedbackWrong": {
-        "b": "Inveja aparece em 27:4.",
-        "c": "Fúria aparece em 27:4."
+        "a": "Fúria aparece em 27:4.",
+        "c": "Inveja aparece em 27:4."
       },
       "hint": "Primeiro bem da comparação.",
       "learningObjective": "Lembrar o termo da correção.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "Beijo do inimigo basta"
+          "text": "Amanhã é certo"
         },
         {
           "id": "c",
-          "text": "Amanhã é certo"
+          "text": "Beijo do inimigo basta"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "Fiéis são as feridas causadas por quem ama",
       "feedbackCorrect": "Nos dois textos o amigo verdadeiro ama de modo leal.",
       "feedbackWrong": {
-        "b": "Beijos de quem odeia enganam.",
-        "c": "O amanhã é incerto em 27:1."
+        "b": "O amanhã é incerto em 27:1.",
+        "c": "Beijos de quem odeia enganam."
       },
       "hint": "Compare a lealdade do amigo.",
       "learningObjective": "Ligar feridas fiéis ao amigo que ama.",

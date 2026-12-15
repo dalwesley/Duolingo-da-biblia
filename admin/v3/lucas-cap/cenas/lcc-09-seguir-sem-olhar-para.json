@@ -197,24 +197,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
           "text": "um homem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "eles"
+        },
+        {
+          "id": "c",
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um homem lhe disse: Senhor, eu te seguirei",
       "feedbackCorrect": "Quem toma a palavra e oferece seguir é um homem no caminho.",
       "feedbackWrong": {
-        "a": "Senhor é o tratamento dirigido a Jesus, não quem faz a oferta.",
-        "c": "Eles são o grupo que caminhava. Quem fala é outra pessoa."
+        "b": "Eles são o grupo que caminhava. Quem fala é outra pessoa.",
+        "c": "Senhor é o tratamento dirigido a Jesus, não quem faz a oferta."
       },
       "hint": "Procure quem toma a palavra no meio do versículo.",
       "learningObjective": "Identificar quem oferece seguir Jesus no caminho.",
@@ -241,25 +241,25 @@
         },
         {
           "id": "b",
-          "text": "Ele tem covil como as raposas"
+          "text": "Ele pede licença para o enterro"
         },
         {
           "id": "c",
-          "text": "Ele não tem onde reclinar a cabeça"
+          "text": "Ele tem covil como as raposas"
         },
         {
           "id": "d",
-          "text": "Ele pede licença para o enterro"
+          "text": "Ele não tem onde reclinar a cabeça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o Filho do Homem não tem onde reclinar a cabeça",
       "feedbackCorrect": "Jesus diz que o Filho do Homem não tem onde reclinar a cabeça.",
       "feedbackWrong": {
         "a": "Os ninhos são das aves. O Filho do Homem fica sem lugar assim.",
-        "b": "Os covis são das raposas, citados como contraste, não como bem dele.",
-        "d": "O enterro do pai surge no diálogo seguinte, com outra pessoa."
+        "b": "O enterro do pai surge no diálogo seguinte, com outra pessoa.",
+        "c": "Os covis são das raposas, citados como contraste, não como bem dele."
       },
       "hint": "Leia o que vem depois da comparação com os animais.",
       "learningObjective": "Observar o que Jesus diz que falta ao Filho do Homem.",
@@ -327,7 +327,7 @@
       "options": [
         {
           "id": "a",
-          "text": "covil"
+          "text": "ninho"
         },
         {
           "id": "b",
@@ -335,7 +335,7 @@
         },
         {
           "id": "c",
-          "text": "ninho"
+          "text": "covil"
         }
       ],
       "correctOptionId": "b",
@@ -343,8 +343,8 @@
       "evidenceSpan": "ao colocar a mão no arado",
       "feedbackCorrect": "A mão vai ao arado. Essa imagem fecha a resposta de Jesus.",
       "feedbackWrong": {
-        "a": "Covil é das raposas, no versículo anterior. Não é onde a mão é posta.",
-        "c": "Ninho aparece com as aves, em outro versículo. Aqui a mão vai ao arado."
+        "a": "Ninho aparece com as aves, em outro versículo. Aqui a mão vai ao arado.",
+        "c": "Covil é das raposas, no versículo anterior. Não é onde a mão é posta."
       },
       "hint": "Veja o objeto nomeado depois da mão.",
       "learningObjective": "Lembrar a imagem concreta com que Jesus fecha o diálogo.",
@@ -375,24 +375,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Falta de um abrigo"
-        },
-        {
-          "id": "b",
           "text": "Pedido de despedida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Oferta de seguir Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Falta de um abrigo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu te seguirei para onde quer que vás",
       "feedbackCorrect": "O homem se oferece para seguir Jesus a qualquer lugar do caminho.",
       "feedbackWrong": {
-        "a": "A falta de abrigo vem na resposta de Jesus, no versículo seguinte.",
-        "b": "A despedida aparece mais adiante, na fala de outra pessoa."
+        "a": "A despedida aparece mais adiante, na fala de outra pessoa.",
+        "c": "A falta de abrigo vem na resposta de Jesus, no versículo seguinte."
       },
       "hint": "Leia o que o homem promete fazer.",
       "learningObjective": "Ligar a fala de Lucas 9:57 à oferta de seguir no caminho.",
@@ -454,20 +454,20 @@
         },
         {
           "id": "b",
-          "text": "Deixa"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "Deixa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tu, porém, vai e anuncia o reino de Deus",
       "feedbackCorrect": "Porém vira a frase: os mortos sepultam os mortos, e este homem deve anunciar o reino.",
       "feedbackWrong": {
         "a": "Mortos nomeia quem sepulta. O contraste da ordem aparece na palavra seguinte.",
-        "b": "Deixa abre o mandamento. A virada entre as duas tarefas vem depois."
+        "c": "Deixa abre o mandamento. A virada entre as duas tarefas vem depois."
       },
       "hint": "Busque a palavra entre vírgulas, depois de tu.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na ordem de Jesus.",
@@ -490,11 +490,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O sepultamento fica antes do chamado"
+          "text": "O anúncio do reino toma o lugar do adiamento"
         },
         {
           "id": "b",
-          "text": "O anúncio do reino toma o lugar do adiamento"
+          "text": "O sepultamento fica antes do chamado"
         },
         {
           "id": "c",
@@ -505,12 +505,12 @@
           "text": "A família deve ir junto no trajeto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tu, porém, vai e anuncia o reino de Deus",
       "feedbackCorrect": "Jesus não aceita ir primeiro. Manda anunciar o reino no lugar do adiamento.",
       "feedbackWrong": {
-        "a": "O texto não põe o enterro antes. Jesus desvia o homem para o anúncio.",
+        "b": "O texto não põe o enterro antes. Jesus desvia o homem para o anúncio.",
         "c": "Jesus não diz que espera a volta. A resposta troca o primeiro passo.",
         "d": "Nada indica que a família deva ir junto. A ordem é para este homem."
       },
@@ -582,24 +582,24 @@
       "options": [
         {
           "id": "a",
-          "text": "recusa"
+          "text": "esconde"
         },
         {
           "id": "b",
-          "text": "anuncia"
+          "text": "recusa"
         },
         {
           "id": "c",
-          "text": "esconde"
+          "text": "anuncia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vai e anuncia o reino de Deus",
       "feedbackCorrect": "O verbo da ordem é anunciar. Jesus manda ir e tornar o reino conhecido.",
       "feedbackWrong": {
-        "a": "Recusar o reino inverteria a ordem. Jesus manda que ele o torne conhecido.",
-        "c": "Jesus não manda esconder o reino. A ordem é torná-lo conhecido."
+        "a": "Jesus não manda esconder o reino. A ordem é torná-lo conhecido.",
+        "b": "Recusar o reino inverteria a ordem. Jesus manda que ele o torne conhecido."
       },
       "hint": "Leia o verbo que segue a palavra vai.",
       "learningObjective": "Identificar a ação que Jesus põe no lugar do adiamento.",
@@ -746,28 +746,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Olhar para trás tira a aptidão para o Reino"
-        },
-        {
-          "id": "b",
           "text": "A intenção sincera basta mesmo olhando atrás"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O arado só descreve o serviço no campo"
+        },
+        {
+          "id": "c",
+          "text": "Olhar para trás tira a aptidão para o Reino"
         },
         {
           "id": "d",
           "text": "Despedir-se primeiro deixa a pessoa apta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "olha para trás é apto para o Reino de Deus",
       "feedbackCorrect": "Jesus liga o olhar para trás à perda da aptidão para o Reino.",
       "feedbackWrong": {
-        "b": "O texto não abre exceção para intenção. Ninguém nessa condição é apto.",
-        "c": "A imagem responde a um pedido de despedida, não a uma aula de lavoura.",
+        "a": "O texto não abre exceção para intenção. Ninguém nessa condição é apto.",
+        "b": "A imagem responde a um pedido de despedida, não a uma aula de lavoura.",
         "d": "Despedir-se primeiro é o pedido recusado, não o que torna alguém apto."
       },
       "hint": "Compare o pedido de despedida com a imagem que Jesus usa.",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "apto"
+          "text": "famoso"
         },
         {
           "id": "b",
-          "text": "rico"
+          "text": "apto"
         },
         {
           "id": "c",
-          "text": "famoso"
+          "text": "rico"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é apto para o Reino de Deus",
       "feedbackCorrect": "Apto é a condição que Jesus nega a quem olha para trás.",
       "feedbackWrong": {
-        "b": "Riqueza não é a condição que Jesus põe.",
-        "c": "Fama não é a condição que Jesus põe."
+        "a": "Fama não é a condição que Jesus põe.",
+        "c": "Riqueza não é a condição que Jesus põe."
       },
       "hint": "Veja a palavra que liga a pessoa ao Reino.",
       "learningObjective": "Lembrar o termo que carrega a condição para o Reino de Deus.",
@@ -885,7 +885,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A família autoriza a ida"
+          "text": "Seguir exige renúncia"
         },
         {
           "id": "b",
@@ -893,16 +893,16 @@
         },
         {
           "id": "c",
-          "text": "Seguir exige renúncia"
+          "text": "A família autoriza a ida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "olha para trás é apto para o Reino de Deus",
       "feedbackCorrect": "Nos dois textos, seguir Jesus pede deixar o que ainda prende a pessoa.",
       "feedbackWrong": {
-        "a": "Lucas não diz que a família autoriza a ida. O pedido de despedida é recusado.",
-        "b": "Nenhum dos textos aceita prometer agora e resolver o resto depois."
+        "b": "Nenhum dos textos aceita prometer agora e resolver o resto depois.",
+        "c": "Lucas não diz que a família autoriza a ida. O pedido de despedida é recusado."
       },
       "hint": "Leia a condição de Lucas 14 para ser discípulo.",
       "learningObjective": "Ligar o aviso do arado à exigência de renúncia para ser discípulo.",

@@ -242,7 +242,7 @@
       "feedbackCorrect": "A boca do justo é manancial de vida.",
       "feedbackWrong": {
         "b": "Violência é dos perversos.",
-        "c": "Boca é o sujeito; a pergunta pede o que ela é."
+        "c": "Ódio aparece em 10:12."
       },
       "hint": "Imagem após \"é\".",
       "learningObjective": "Relembrar a boca justa.",
@@ -265,29 +265,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Desvia a ira"
-        },
-        {
-          "id": "b",
-          "text": "Provoca o furor"
-        },
-        {
-          "id": "c",
           "text": "Esconde a violência"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Derruba a cidade"
+        },
+        {
+          "id": "c",
+          "text": "Provoca o furor"
+        },
+        {
+          "id": "d",
+          "text": "Desvia a ira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "A resposta suave desvia a ira",
       "feedbackCorrect": "A resposta suave desvia a ira.",
       "feedbackWrong": {
-        "b": "Furor é da palavra dura.",
-        "c": "Violência é de 10:11.",
-        "d": "Derrubada é de 11:11."
+        "a": "Violência é de 10:11.",
+        "b": "Derrubada é de 11:11.",
+        "c": "Furor é da palavra dura."
       },
       "hint": "Verbo da primeira metade.",
       "learningObjective": "Relembrar a brandura.",
@@ -355,23 +355,23 @@
       "options": [
         {
           "id": "a",
-          "text": "instrução"
+          "text": "zombaria"
         },
         {
           "id": "b",
-          "text": "zombaria"
+          "text": "instrução"
         },
         {
           "id": "c",
           "text": "violência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ouve a instrução do pai",
       "feedbackCorrect": "O filho sábio ouve a instrução do pai.",
       "feedbackWrong": {
-        "b": "Zombaria é do zombador.",
+        "a": "Zombaria é do zombador.",
         "c": "Violência não é o objeto aqui."
       },
       "hint": "Objeto de ouve.",
@@ -403,24 +403,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mentira ofende ao Senhor"
-        },
-        {
-          "id": "b",
           "text": "Mentira como prazer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lábios sem juízo"
+        },
+        {
+          "id": "c",
+          "text": "Mentira ofende ao Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os lábios mentirosos são abomináveis ao Senhor",
       "feedbackCorrect": "Abominação liga a mentira ao juízo do bloco.",
       "feedbackWrong": {
-        "b": "Prazer é dos fiéis.",
-        "c": "Há juízo claro."
+        "a": "Prazer é dos fiéis.",
+        "b": "Há juízo claro."
       },
       "hint": "Predicado dos lábios mentirosos.",
       "learningObjective": "Ligar mentira ao juízo do bloco.",
@@ -443,24 +443,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fonte de vida"
-        },
-        {
-          "id": "b",
           "text": "laços"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "morte"
+        },
+        {
+          "id": "c",
+          "text": "fonte de vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O temor do SENHOR é fonte de vida",
       "feedbackCorrect": "O temor do SENHOR é fonte de vida.",
       "feedbackWrong": {
-        "b": "Laços são evitados.",
-        "c": "Morte é o destino dos laços."
+        "a": "Laços são evitados.",
+        "b": "Morte é o destino dos laços."
       },
       "hint": "Imagem após \"é\".",
       "learningObjective": "Relembrar o temor como fonte.",
@@ -562,26 +562,26 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "ira"
         },
         {
           "id": "b",
-          "text": "suave"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "ira"
+          "text": "suave"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas a palavra dura provoca o furor",
       "feedbackCorrect": "\"Mas\" introduz a palavra dura.",
       "feedbackWrong": {
-        "b": "Suave é o primeiro polo.",
-        "c": "Ira é o que a suave desvia."
+        "a": "Ira é o que a suave desvia.",
+        "c": "Suave é o primeiro polo."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Compare a resposta suave com a palavra dura.",
       "learningObjective": "Reconhecer o contraste da brandura.",
       "evidence": [
         "Provérbios 15:1"
@@ -602,31 +602,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Bênção dos justos engrandece; boca ímpia derruba"
-        },
-        {
-          "id": "b",
           "text": "A boca nunca afeta a cidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só a riqueza constrói"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Justos e ímpios têm o mesmo efeito"
+        },
+        {
+          "id": "d",
+          "text": "Bênção ergue; boca ímpia derruba"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Pela bênção dos justos a cidade se engrandece",
       "feedbackCorrect": "Bênção edifica; boca ímpia derruba.",
       "feedbackWrong": {
-        "b": "Há efeito explícito.",
-        "c": "O foco é bênção e boca.",
-        "d": "Os efeitos são opostos."
+        "a": "Há efeito explícito.",
+        "b": "O foco é bênção e boca.",
+        "c": "Os efeitos são opostos."
       },
-      "hint": "Compare as duas metades.",
+      "hint": "Repare na bênção e na boca sobre a cidade.",
       "learningObjective": "Relacionar fala e cidade.",
       "evidence": [
         "Provérbios 11:11"
@@ -694,23 +694,23 @@
       "options": [
         {
           "id": "a",
-          "text": "dirige"
+          "text": "provoca"
         },
         {
           "id": "b",
-          "text": "provoca"
+          "text": "dirige"
         },
         {
           "id": "c",
           "text": "esconde"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor dirige os seus passos",
       "feedbackCorrect": "\"Dirige\" marca a ação do Senhor nos passos.",
       "feedbackWrong": {
-        "b": "Provocar é do ódio ou da palavra dura.",
+        "a": "Provocar é do ódio ou da palavra dura.",
         "c": "Esconder violência é de 10:11."
       },
       "hint": "Verbo da segunda metade.",
@@ -783,23 +783,23 @@
       "options": [
         {
           "id": "a",
-          "text": "o amor"
+          "text": "ódio"
         },
         {
           "id": "b",
-          "text": "ódio"
+          "text": "o amor"
         },
         {
           "id": "c",
           "text": "contendas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o amor cobre todas as transgressões",
       "feedbackCorrect": "O amor cobre todas as transgressões.",
       "feedbackWrong": {
-        "b": "Ódio provoca contendas.",
+        "a": "Ódio provoca contendas.",
         "c": "Contendas são o efeito do ódio."
       },
       "hint": "Sujeito da segunda metade.",
@@ -908,11 +908,11 @@
         },
         {
           "id": "b",
-          "text": "necessitado"
+          "text": "honra"
         },
         {
           "id": "c",
-          "text": "honra"
+          "text": "necessitado"
         }
       ],
       "correctOptionId": "a",
@@ -920,8 +920,8 @@
       "evidenceSpan": "aquele que o formou",
       "feedbackCorrect": "Oprimir o pobre ofende aquele que o formou.",
       "feedbackWrong": {
-        "b": "\"Necessitado\" é quem recebe compaixão.",
-        "c": "\"Honra\" é o resultado de quem tem compaixão."
+        "b": "\"Honra\" é o resultado de quem tem compaixão.",
+        "c": "\"Necessitado\" é quem recebe compaixão."
       },
       "hint": "Objeto de ofende.",
       "learningObjective": "Sustentar a ofensa ao Criador.",
@@ -944,11 +944,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Boca, balança e temor praticam a sabedoria diante de Deus"
+          "text": "A fala nunca importa"
         },
         {
           "id": "b",
-          "text": "A fala nunca importa"
+          "text": "Mentira e fraude agradam ao Senhor"
         },
         {
           "id": "c",
@@ -956,17 +956,17 @@
         },
         {
           "id": "d",
-          "text": "Mentira e fraude agradam ao Senhor"
+          "text": "Boca, balança e temor a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Confia ao Senhor as tuas obras",
       "feedbackCorrect": "Prática da boca à balança e aos planos percorre o bloco.",
       "feedbackWrong": {
-        "b": "10–12 enfatizam a boca.",
-        "c": "11 e 16 mostram juízo e direção.",
-        "d": "11:1 e 12:22 chamam de abominação."
+        "a": "10–12 enfatizam a boca.",
+        "b": "11:1 e 12:22 chamam de abominação.",
+        "c": "11 e 16 mostram juízo e direção."
       },
       "hint": "Una boca, balança e confiança.",
       "learningObjective": "Escolher a leitura do bloco.",
@@ -1036,24 +1036,24 @@
       "options": [
         {
           "id": "a",
-          "text": "guiará"
-        },
-        {
-          "id": "b",
           "text": "destruirá"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "enganará"
+        },
+        {
+          "id": "c",
+          "text": "guiará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A integridade dos justos os guiará",
       "feedbackCorrect": "A integridade guiará os justos.",
       "feedbackWrong": {
-        "b": "Destruição é da falsidade.",
-        "c": "Não há engano aqui."
+        "a": "Destruição é da falsidade.",
+        "b": "Não há engano aqui."
       },
       "hint": "Verbo da primeira metade.",
       "learningObjective": "Lembrar a ação da integridade.",
@@ -1084,24 +1084,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar e Ele endireita"
-        },
-        {
-          "id": "b",
           "text": "Passos sem Senhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Coração autossuficiente"
+        },
+        {
+          "id": "c",
+          "text": "Confiar e Ele endireita"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor dirige os seus passos",
       "feedbackCorrect": "Dirigir e endireitar se encontram na confiança.",
       "feedbackWrong": {
-        "b": "O Senhor dirige.",
-        "c": "O coração traça, mas não manda sozinho."
+        "a": "O Senhor dirige.",
+        "b": "O coração traça, mas não manda sozinho."
       },
       "hint": "Compare a direção do Senhor.",
       "learningObjective": "Ligar dirigir e endireitar.",
@@ -1125,24 +1125,24 @@
       "options": [
         {
           "id": "a",
-          "text": "temor do SENHOR"
+          "text": "misericórdia"
         },
         {
           "id": "b",
-          "text": "culpa"
+          "text": "temor do SENHOR"
         },
         {
           "id": "c",
-          "text": "misericórdia"
+          "text": "culpa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pelo temor do SENHOR os homens evitam o mal",
       "feedbackCorrect": "Pelo temor do SENHOR evitam o mal.",
       "feedbackWrong": {
-        "b": "Culpa é o que se expia.",
-        "c": "Misericórdia e verdade expiam a culpa; o mal se evita pelo temor."
+        "a": "Castigo aparece noutro verso.",
+        "c": "Culpa é o que se expia."
       },
       "hint": "Meio de evitar o mal.",
       "learningObjective": "Sustentar o temor no bloco.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma essa esperança."
       },
-      "hint": "Leia o que esperam segundo a promessa.",
+      "hint": "Note o contraste com o que vinha sendo dito.",
       "learningObjective": "Observar a esperança da promessa.",
       "evidence": [
         "2 Pedro 3:13"
@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "engano"
+          "text": "glória"
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "engano"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "cresçam na graça e no conhecimento",
       "feedbackCorrect": "Devem crescer na graça e no conhecimento.",
       "feedbackWrong": {
-        "b": "Engano é o que arrasta no v.17.",
-        "c": "Glória é atribuída a Cristo no fim."
+        "b": "Glória é atribuída a Cristo no fim.",
+        "c": "Engano é o que arrasta no v.17."
       },
       "hint": "Veja o primeiro termo depois de cresçam na.",
       "learningObjective": "Identificar o lugar do crescimento.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Em paz, sem mácula e irrepreensíveis"
+          "text": "Arrastados pelo engano de ímpios"
         },
         {
           "id": "b",
-          "text": "Arrastados pelo engano de ímpios"
+          "text": "Em paz, sem mácula e irrepreensíveis"
         },
         {
           "id": "c",
@@ -260,12 +260,12 @@
           "text": "Sem esperar novos céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "encontrados por ele em paz, sem mácula e irrepreensíveis",
       "feedbackCorrect": "O empenho visa paz, sem mácula e irrepreensíveis.",
       "feedbackWrong": {
-        "b": "Isso é o que devem evitar.",
+        "a": "Isso é o que devem evitar.",
         "c": "Distorcer leva à destruição.",
         "d": "A esperança dos novos céus permanece."
       },
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece com cresçam na graça."
       },
-      "hint": "O versículo abre com Antes, cresçam.",
+      "hint": "Siga o crescimento rumo à pessoa a quem ele visa.",
       "learningObjective": "Seguir a ordem do versículo 18.",
       "evidence": [
         "2 Pedro 3:18"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Crescer na graça"
+          "text": "Distorcer as Escrituras"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Distorcer as Escrituras"
+          "text": "Crescer na graça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "cresçam na graça e no conhecimento",
       "feedbackCorrect": "No fechamento, o chamado positivo é crescer na graça.",
       "feedbackWrong": {
-        "b": "Deslizar é o que devem evitar.",
-        "c": "Distorcer leva à destruição."
+        "a": "Distorcer leva à destruição.",
+        "b": "Deslizar é o que devem evitar."
       },
       "hint": "Veja o imperativo Antes, cresçam.",
       "learningObjective": "Ligar o contexto ao crescimento.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "No entanto"
+          "text": "justiça"
         },
         {
           "id": "b",
-          "text": "promessa"
+          "text": "No entanto"
         },
         {
           "id": "c",
-          "text": "justiça"
+          "text": "promessa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "No entanto, segundo a sua promessa, esperamos",
       "feedbackCorrect": "No entanto vira da dissolução para a esperança da promessa.",
       "feedbackWrong": {
-        "b": "Promessa é a base, não o marcador.",
-        "c": "Justiça habita na nova terra."
+        "a": "Justiça habita na nova terra.",
+        "c": "Promessa é a base, não o marcador."
       },
       "hint": "É a abertura do versículo.",
       "learningObjective": "Tocar o marcador do contraste.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Em vez de deslizar pelo engano, cresçam na graça"
-        },
-        {
-          "id": "b",
-          "text": "Deslizar prova crescimento na graça"
-        },
-        {
-          "id": "c",
           "text": "Engano de ímpios fortalece a firmeza automaticamente"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Em vez de deslizar pelo engano, cresçam na graça"
+        },
+        {
+          "id": "c",
           "text": "Crescer na graça é opcional se houver paz"
+        },
+        {
+          "id": "d",
+          "text": "Deslizar prova crescimento na graça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Antes, cresçam na graça e no conhecimento",
       "feedbackCorrect": "O contraste Antes vira do cuidado contra o deslize para o crescimento.",
       "feedbackWrong": {
-        "b": "Deslizar é o perigo.",
-        "c": "Devem cuidar para não ser arrastados.",
-        "d": "O crescimento é mandado."
+        "a": "Devem cuidar para não ser arrastados.",
+        "c": "O crescimento é mandado.",
+        "d": "Deslizar é o perigo."
       },
       "hint": "Una o v.17 ao Antes do v.18.",
       "learningObjective": "Compreender o contraste final.",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Novos céus e nova terra"
+          "text": "Engano de ímpios"
         },
         {
           "id": "b",
@@ -646,16 +646,16 @@
         },
         {
           "id": "c",
-          "text": "Engano de ímpios"
+          "text": "Novos céus e nova terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esperamos novos céus e nova terra",
       "feedbackCorrect": "Pedro e Apocalipse apontam novos céus e nova terra.",
       "feedbackWrong": {
-        "b": "Distorção não é a ponte.",
-        "c": "Engano não é a ponte."
+        "a": "Engano não é a ponte.",
+        "b": "Distorção não é a ponte."
       },
       "hint": "Compare a esperança cósmica.",
       "learningObjective": "Ligar a promessa dos novos céus.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "firmeza"
-        },
-        {
-          "id": "b",
           "text": "engano"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ímpios"
+        },
+        {
+          "id": "c",
+          "text": "firmeza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não deslizem da firmeza que possuem",
       "feedbackCorrect": "Não devem deslizar da firmeza que possuem.",
       "feedbackWrong": {
-        "b": "Engano é o que arrasta.",
-        "c": "Ímpios são a fonte do engano."
+        "a": "Engano é o que arrasta.",
+        "b": "Ímpios são a fonte do engano."
       },
       "hint": "Veja o que vem depois de deslizem da.",
       "learningObjective": "Sustentar o que preservar.",
@@ -753,29 +753,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aguardar o Dia com santidade, firmeza e crescimento na graça"
-        },
-        {
-          "id": "b",
-          "text": "A demora cancela a promessa dos novos céus"
-        },
-        {
-          "id": "c",
           "text": "Distorcer Escrituras é sinal de maturidade"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Santidade, firmeza e crescimento na graça"
+        },
+        {
+          "id": "c",
           "text": "Deslizar da firmeza é inevitável e bom"
+        },
+        {
+          "id": "d",
+          "text": "A demora cancela a promessa dos novos céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cresçam na graça e no conhecimento de nosso Senhor e Salvador Jesus Cristo",
       "feedbackCorrect": "Santo procedimento, empenho, firmeza e crescimento formam o padrão.",
       "feedbackWrong": {
-        "b": "A longanimidade é salvação, não cancelamento.",
-        "c": "Distorcer leva à destruição.",
-        "d": "Devem cuidar para não deslizar."
+        "a": "Distorcer leva à destruição.",
+        "c": "Devem cuidar para não deslizar.",
+        "d": "A longanimidade é salvação, não cancelamento."
       },
       "hint": "Una o v.11 ao v.18.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -845,7 +845,7 @@
       "options": [
         {
           "id": "a",
-          "text": "engano"
+          "text": "procedimento"
         },
         {
           "id": "b",
@@ -853,16 +853,16 @@
         },
         {
           "id": "c",
-          "text": "procedimento"
+          "text": "engano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não sendo arrastados pelo engano de ímpios",
       "feedbackCorrect": "O perigo é ser arrastado pelo engano de ímpios.",
       "feedbackWrong": {
-        "b": "Conhecimento é o lugar do crescimento no v.18.",
-        "c": "Procedimento santo é o chamado do v.11."
+        "a": "Procedimento santo é o chamado do v.11.",
+        "b": "Conhecimento é o lugar do crescimento no v.18."
       },
       "hint": "Veja o que arrasta no versículo.",
       "learningObjective": "Lembrar o termo do perigo do deslize.",
@@ -893,24 +893,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Crescer em Cristo"
+          "text": "Deslizar da firmeza"
         },
         {
           "id": "b",
-          "text": "Distorcer Escrituras"
+          "text": "Crescer em Cristo"
         },
         {
           "id": "c",
-          "text": "Deslizar da firmeza"
+          "text": "Distorcer Escrituras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cresçam na graça e no conhecimento",
       "feedbackCorrect": "Nos dois textos, o crescimento aponta para Cristo.",
       "feedbackWrong": {
-        "b": "Distorção não é a ponte.",
-        "c": "Deslizar é o perigo, não a ponte."
+        "a": "Deslizar é o perigo, não a ponte.",
+        "c": "Distorção não é a ponte."
       },
       "hint": "Compare o crescimento em Cristo.",
       "learningObjective": "Ligar o crescimento em Pedro e Paulo.",

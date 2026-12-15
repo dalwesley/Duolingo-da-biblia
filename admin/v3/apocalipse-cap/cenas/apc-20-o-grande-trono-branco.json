@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Livro da Vida"
+          "text": "registrado"
         },
         {
           "id": "b",
-          "text": "lago de fogo"
+          "text": "Livro da Vida"
         },
         {
           "id": "c",
-          "text": "registrado"
+          "text": "lago de fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "registrado no Livro da Vida",
       "feedbackCorrect": "A decisão passa pelo Livro da Vida.",
       "feedbackWrong": {
-        "b": "O lago é o resultado; o livro decisivo é o da Vida.",
-        "c": "Registrado descreve a condição; o livro é o da Vida."
+        "a": "Registrado descreve a condição; o livro é o da Vida.",
+        "c": "O lago é o resultado; o livro decisivo é o da Vida."
       },
       "hint": "Procure o livro citado na condição.",
       "learningObjective": "Identificar o livro decisivo.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Segundo as suas obras, conforme o escrito nos livros"
+          "text": "Segundo a cor do cavalo"
         },
         {
           "id": "b",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Segundo a cor do cavalo"
+          "text": "Segundo as suas obras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "julgados segundo as suas obras, conforme o que estava escrito nos livros",
       "feedbackCorrect": "O critério são as obras escritas nos livros.",
       "feedbackWrong": {
+        "a": "Cavalo branco está em outra cena.",
         "b": "Riqueza não é o critério neste versículo.",
-        "c": "Diademas não aparecem aqui.",
-        "d": "Cavalo branco está em outra cena."
+        "c": "Diademas não aparecem aqui."
       },
       "hint": "Leia o critério do juízo.",
       "learningObjective": "Observar o critério do juízo dos mortos.",
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Apocalipse 20:14, esta é a segunda morte, o lago de quê?",
-      "prompt": "Em Apocalipse 20:14, esta é a segunda morte, o lago de quê?",
-      "cue": "Em Apocalipse 20:14, esta é a segunda morte, o lago de quê?",
+      "question": "Em Apocalipse 20:14, o que foi lançado no lago de fogo junto com a morte?",
+      "prompt": "Em Apocalipse 20:14, o que foi lançado no lago de fogo junto com a morte?",
+      "cue": "Em Apocalipse 20:14, o que foi lançado no lago de fogo junto com a morte?",
       "verseRef": "Apocalipse 20:14",
       "passageText": "E a morte e o inferno foram lançados no lago de fogo. Esta é a segunda morte, o lago de fogo.",
-      "template": "E a morte e o inferno foram lançados no lago de ___. Esta é a segunda morte, o lago de fogo.",
+      "template": "E a morte e o ___ foram lançados no lago de fogo. Esta é a segunda morte, o lago de fogo.",
       "options": [
         {
           "id": "a",
-          "text": "fogo"
+          "text": "trono"
         },
         {
           "id": "b",
-          "text": "vidro"
+          "text": "inferno"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "altar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lago de fogo",
-      "feedbackCorrect": "A segunda morte é o lago de fogo.",
+      "feedbackCorrect": "A morte e o inferno foram lançados no lago de fogo.",
       "feedbackWrong": {
-        "b": "Vidro não aparece aqui.",
-        "c": "Ouro não aparece aqui."
+        "a": "Trono não foi lançado com a morte.",
+        "c": "Altar não foi lançado com a morte."
       },
-      "hint": "Veja o aposto depois de segunda morte.",
+      "hint": "Veja o que acompanha a morte no lago.",
       "learningObjective": "Lembrar o que é a segunda morte.",
       "evidence": [
         "Apocalipse 20:14"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Livro da Vida decide"
+          "text": "O diabo julga os mortos"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "O diabo julga os mortos"
+          "text": "Livro da Vida decide"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "registrado no Livro da Vida",
       "feedbackCorrect": "O versículo liga registro e destino no lago.",
       "feedbackWrong": {
-        "b": "Quem não está registrado é lançado.",
-        "c": "O diabo já foi lançado; quem julga é o Assentado."
+        "a": "O diabo já foi lançado; quem julga é o Assentado.",
+        "b": "Quem não está registrado é lançado."
       },
       "hint": "Leia a condição e o resultado.",
       "learningObjective": "Ligar 20:15 ao papel do Livro da Vida.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "segundo"
+          "text": "pequenos"
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "segundo"
         },
         {
           "id": "c",
-          "text": "pequenos"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "julgados segundo as suas obras",
       "feedbackCorrect": "Segundo introduz o critério das obras.",
       "feedbackWrong": {
-        "b": "Trono localiza a cena.",
-        "c": "Pequenos descreve os mortos."
+        "a": "Pequenos descreve os mortos.",
+        "c": "Trono localiza a cena."
       },
       "hint": "Procure a palavra antes de as suas obras.",
       "learningObjective": "Reconhecer o marcador do critério.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Depois do diabo no lago, vem o juízo dos mortos"
+          "text": "O diabo escapa depois do trono branco"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "O diabo escapa depois do trono branco"
+          "text": "Os livros permanecem fechados"
         },
         {
           "id": "d",
-          "text": "Os livros permanecem fechados"
+          "text": "Depois do diabo no lago, vem o juízo dos mortos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o diabo, que os enganava, foi lançado no lago de fogo e enxofre",
       "feedbackCorrect": "O diabo é lançado; depois vêm trono, livros e juízo.",
       "feedbackWrong": {
+        "a": "Ele já está no lago.",
         "b": "O diabo é lançado antes da visão do trono branco.",
-        "c": "Ele já está no lago.",
-        "d": "Os livros se abriram."
+        "c": "Os livros se abriram."
       },
       "hint": "Compare a ordem entre 20:10 e 20:11.",
       "learningObjective": "Relacionar a sequência diabo–juízo.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela derrota das nações."
       },
-      "hint": "A peleja vem antes do trono branco.",
+      "hint": "Gogue cai e o diabo vai ao lago, enquanto o trono branco julga pelos livros.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": [
         "Apocalipse 20:8–15"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "obras"
-        },
-        {
-          "id": "b",
           "text": "coroas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "naves"
+        },
+        {
+          "id": "c",
+          "text": "obras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "segundo as suas obras",
       "feedbackCorrect": "O critério são as obras.",
       "feedbackWrong": {
-        "b": "Coroas não aparecem aqui.",
-        "c": "Naves não aparecem aqui."
+        "a": "Coroas não aparecem aqui.",
+        "b": "Naves não aparecem aqui."
       },
       "hint": "Veja o substantivo depois de segundo.",
       "learningObjective": "Lembrar a palavra do critério.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Obras e Livro da Vida entram no juízo final"
-        },
-        {
-          "id": "b",
-          "text": "Só a riqueza decide o lago de fogo"
-        },
-        {
-          "id": "c",
           "text": "Os livros permanecem irrelevantes"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O Livro da Vida não aparece no juízo"
+        },
+        {
+          "id": "c",
+          "text": "Obras e Livro da Vida entram no juízo final"
+        },
+        {
+          "id": "d",
+          "text": "Só a riqueza decide o lago de fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "julgados segundo as suas obras",
       "feedbackCorrect": "Obras nos livros e registro no Livro da Vida formam o quadro.",
       "feedbackWrong": {
-        "b": "O critério são obras e o Livro da Vida.",
-        "c": "Os livros se abriram para o juízo.",
-        "d": "O Livro da Vida decide em 20:15."
+        "a": "Os livros se abriram para o juízo.",
+        "b": "O Livro da Vida decide em 20:15.",
+        "d": "O critério são obras e o Livro da Vida."
       },
       "hint": "Una o critério das obras ao Livro da Vida.",
       "learningObjective": "Escolher a leitura sustentável do juízo.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pelo lançamento do diabo."
       },
-      "hint": "O diabo vai ao lago antes do juízo dos mortos.",
+      "hint": "O enganador cai no lago; os mortos são julgados pelo Livro da Vida.",
       "learningObjective": "Encadear lago, juízo e Livro.",
       "evidence": [
         "Apocalipse 20:10–15"
@@ -832,35 +832,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Apocalipse 20:14, esta é a segunda morte, o lago de fogo — o termo teológico é segunda quê?",
-      "prompt": "Em Apocalipse 20:14, esta é a segunda morte, o lago de fogo — o termo teológico é segunda quê?",
-      "cue": "Em Apocalipse 20:14, esta é a segunda morte, o lago de fogo — o termo teológico é segunda quê?",
+      "question": "Em Apocalipse 20:14, a morte e o inferno foram o quê no lago de fogo?",
+      "prompt": "Em Apocalipse 20:14, a morte e o inferno foram o quê no lago de fogo?",
+      "cue": "Em Apocalipse 20:14, a morte e o inferno foram o quê no lago de fogo?",
       "verseRef": "Apocalipse 20:14",
       "passageText": "E a morte e o inferno foram lançados no lago de fogo. Esta é a segunda morte, o lago de fogo.",
-      "template": "E a ___ e o inferno foram lançados no lago de fogo. Esta é a segunda morte, o lago de fogo.",
+      "template": "E a morte e o inferno foram ___ no lago de fogo. Esta é a segunda morte, o lago de fogo.",
       "options": [
         {
           "id": "a",
-          "text": "morte"
+          "text": "guardados"
         },
         {
           "id": "b",
-          "text": "porta"
+          "text": "lançados"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "escondidos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "segunda morte",
-      "feedbackCorrect": "O termo é segunda morte.",
+      "feedbackCorrect": "A morte e o inferno foram lançados no lago de fogo.",
       "feedbackWrong": {
-        "b": "Porta não aparece.",
-        "c": "Festa não aparece."
+        "a": "Guardados não cabe: eles foram lançados.",
+        "c": "Escondidos não cabe: eles foram lançados."
       },
-      "hint": "Veja o nome dado ao lago de fogo.",
+      "hint": "Note o que fizeram com a morte e o inferno.",
       "learningObjective": "Lembrar o termo segunda morte.",
       "evidence": [
         "Apocalipse 20:14"
@@ -893,11 +893,11 @@
         },
         {
           "id": "b",
-          "text": "Gogue reunido de novo"
+          "text": "Trono sem Assentado"
         },
         {
           "id": "c",
-          "text": "Trono sem Assentado"
+          "text": "Gogue reunido de novo"
         }
       ],
       "correctOptionId": "a",
@@ -905,8 +905,8 @@
       "evidenceSpan": "segunda morte, o lago de fogo",
       "feedbackCorrect": "Os dois textos nomeiam o lago de fogo como segunda morte.",
       "feedbackWrong": {
-        "b": "Gogue já foi derrotado.",
-        "c": "Há quem está assentado no trono."
+        "b": "Há quem está assentado no trono.",
+        "c": "Gogue já foi derrotado."
       },
       "hint": "Compare o nome do lago.",
       "learningObjective": "Ligar 20:14 à segunda morte em 21:8.",

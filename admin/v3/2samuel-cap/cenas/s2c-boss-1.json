@@ -235,7 +235,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja quem o lamento chora no fim.",
       "learningObjective": "Identificar valentes.",
       "evidence": [
         "2 Samuel 1:19"
@@ -324,7 +324,7 @@
       "feedbackWrong": {
         "default": "Comece pelos anciãos."
       },
-      "hint": "O que fecha?",
+      "hint": "Siga quem se reúne e o pacto que se segue.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 5:3"
@@ -434,11 +434,11 @@
       "options": [
         {
           "id": "a",
-          "text": "consultou"
+          "text": "Davi"
         },
         {
           "id": "b",
-          "text": "Davi"
+          "text": "consultou"
         },
         {
           "id": "c",
@@ -453,7 +453,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja a última resposta do Senhor.",
       "learningObjective": "Tocar Hebrom.",
       "evidence": [
         "2 Samuel 2:1"
@@ -497,7 +497,7 @@
       "feedbackWrong": {
         "default": "Comece pelos ímpios."
       },
-      "hint": "Onde mataram?",
+      "hint": "Siga a acusação e o lugar do crime.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 4:11"
@@ -553,26 +553,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "fortalecendo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "poder"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois",
       "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que explica por que Davi cresce.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 5:10"
@@ -593,15 +593,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Contraste: esperam prêmio, porém Davi julga"
+          "text": "Esperam prêmio, porém Davi julga"
         },
         {
           "id": "b",
-          "text": "Acordo imediato com Recabe"
+          "text": "Aliança com Baana"
         },
         {
           "id": "c",
-          "text": "Aliança com Baana"
+          "text": "Acordo imediato com Recabe"
         },
         {
           "id": "d",
@@ -613,8 +613,8 @@
       "evidenceSpan": "Porém, Davi, respondendo",
       "feedbackCorrect": "Contraste do juízo.",
       "feedbackWrong": {
-        "b": "Há Porém.",
-        "c": "Há condenação.",
+        "b": "Há condenação.",
+        "c": "Há Porém.",
         "d": "Há juízo."
       },
       "hint": "Leia o Porém.",
@@ -661,7 +661,7 @@
       "feedbackWrong": {
         "default": "Comece pelo lamento."
       },
-      "hint": "O que fecha o bloco?",
+      "hint": "Note o que a perda do rei anterior provoca no reinado seguinte.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 1:17",
@@ -791,7 +791,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Repare na palavra que vira a resposta de Davi.",
       "learningObjective": "Tocar o Porém.",
       "evidence": [
         "2 Samuel 4:9"
@@ -835,7 +835,7 @@
       "feedbackWrong": {
         "default": "Comece pela oferta."
       },
-      "hint": "O que o Porém inaugura?",
+      "hint": "Note o que o presente trazido provoca na sentença.",
       "learningObjective": "Ordenar o contraste.",
       "evidence": [
         "2 Samuel 4:8",
@@ -892,26 +892,26 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
-        },
-        {
-          "id": "b",
           "text": "ímpios"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "homens"
+        },
+        {
+          "id": "c",
+          "text": "casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "casa",
       "feedbackCorrect": "Isso: \"casa\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja onde o justo foi morto, antes do leito.",
       "learningObjective": "Tocar o leito.",
       "evidence": [
         "2 Samuel 4:11"
@@ -932,29 +932,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi sobe pelo assassinato de Abner"
-        },
-        {
-          "id": "b",
-          "text": "Recabe garante o trono"
-        },
-        {
-          "id": "c",
           "text": "O lamento esconde ambição só política"
         },
         {
+          "id": "b",
+          "text": "O Senhor estabelece Davi sem o crime alheio"
+        },
+        {
+          "id": "c",
+          "text": "Davi sobe pelo assassinato de Abner"
+        },
+        {
           "id": "d",
-          "text": "O Senhor estabelece Davi sem precisar do crime alheio"
+          "text": "Recabe garante o trono"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois o Senhor, Deus dos Exércitos, era com ele",
       "feedbackCorrect": "Sem atalho criminoso.",
       "feedbackWrong": {
-        "a": "Ele se declara inocente.",
-        "b": "Ele os julga.",
-        "c": "Há pranto real."
+        "a": "Há pranto real.",
+        "c": "Ele se declara inocente.",
+        "d": "Ele os julga."
       },
       "hint": "Una inocência e presença.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1041,7 +1041,7 @@
         "a": "Não é janela.",
         "c": "Não é planície."
       },
-      "hint": "O que ele captura?",
+      "hint": "Veja o que Davi toma em Sião.",
       "learningObjective": "Lembrar fortaleza.",
       "evidence": [
         "2 Samuel 5:7"
@@ -1111,26 +1111,26 @@
       "options": [
         {
           "id": "a",
-          "text": "capturou"
+          "text": "Sião"
         },
         {
           "id": "b",
-          "text": "Entretanto"
+          "text": "capturou"
         },
         {
           "id": "c",
-          "text": "Sião"
+          "text": "Entretanto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Sião",
       "feedbackCorrect": "Isso: \"Sião\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "\"Entretanto\" está no versículo, mas não responde à pergunta."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "\"Entretanto\" está no versículo, mas não responde à pergunta."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o nome que vem depois de fortaleza.",
       "learningObjective": "Tocar Sião.",
       "evidence": [
         "2 Samuel 5:7"

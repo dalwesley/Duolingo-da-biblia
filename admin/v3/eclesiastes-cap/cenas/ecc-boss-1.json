@@ -221,24 +221,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dois"
-        },
-        {
-          "id": "b",
           "text": "trabalho"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "recompensa"
+        },
+        {
+          "id": "c",
+          "text": "dois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Melhor é serem dois do que um",
       "feedbackCorrect": "Melhor é serem dois do que um.",
       "feedbackWrong": {
-        "b": "O trabalho recebe a recompensa; o melhor é serem dois.",
-        "c": "A recompensa é o motivo; o melhor é serem dois."
+        "a": "O trabalho recebe a recompensa; o melhor é serem dois.",
+        "b": "A recompensa é o motivo; o melhor é serem dois."
       },
       "hint": "Veja o número comparado a um.",
       "learningObjective": "Identificar a vantagem dos dois.",
@@ -261,31 +261,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Um tempo designado"
-        },
-        {
-          "id": "b",
-          "text": "Um acaso sem qualquer ordem"
-        },
-        {
-          "id": "c",
           "text": "Um silêncio eterno"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Um herdeiro sempre sábio"
+        },
+        {
+          "id": "c",
+          "text": "Um tempo designado"
+        },
+        {
+          "id": "d",
+          "text": "Um acaso sem qualquer ordem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Para tudo há um tempo designado",
       "feedbackCorrect": "Para tudo há um tempo designado.",
       "feedbackWrong": {
-        "b": "O texto fala de tempo designado.",
-        "c": "Não é silêncio eterno.",
-        "d": "O herdeiro incerto está em outro trecho."
+        "a": "Não é silêncio eterno.",
+        "b": "O herdeiro incerto está em outro trecho.",
+        "d": "O texto fala de tempo designado."
       },
-      "hint": "Leia o começo do versículo.",
+      "hint": "Note o que há para tudo, não para cada propósito.",
       "learningObjective": "Reconhecer o tempo designado.",
       "evidence": [
         "Eclesiastes 3:1"
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "Comece pelos rios; o retorno fecha."
       },
-      "hint": "Siga rios → mar → retorno.",
+      "hint": "Note o curso que não enche o destino e ainda volta.",
       "learningObjective": "Seguir a ordem do ciclo dos rios.",
       "evidence": [
         "Eclesiastes 1:7"
@@ -351,23 +351,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ver"
+          "text": "correr"
         },
         {
           "id": "b",
-          "text": "correr"
+          "text": "ver"
         },
         {
           "id": "c",
           "text": "dormir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os olhos nunca se fartam de ver",
       "feedbackCorrect": "Os olhos nunca se fartam de ver.",
       "feedbackWrong": {
-        "b": "Correr está nos rios, não nos olhos.",
+        "a": "Correr está nos rios, não nos olhos.",
         "c": "O texto fala de ver."
       },
       "hint": "Olhe o fim da frase sobre os olhos.",
@@ -399,7 +399,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Olhos e ouvidos não fartam"
+          "text": "O mar finalmente se enche"
         },
         {
           "id": "b",
@@ -407,16 +407,16 @@
         },
         {
           "id": "c",
-          "text": "O mar finalmente se enche"
+          "text": "Olhos e ouvidos não fartam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os olhos nunca se fartam de ver, nem os ouvidos se satisfazem de ouvir",
       "feedbackCorrect": "O cansaço do bloco aparece nos olhos e ouvidos que não fartam.",
       "feedbackWrong": {
-        "b": "1:9 nega a novidade.",
-        "c": "1:7 diz que o mar não se enche."
+        "a": "1:7 diz que o mar não se enche.",
+        "b": "1:9 nega a novidade."
       },
       "hint": "Veja o que nunca se farta.",
       "learningObjective": "Ligar o contexto ao cansaço dos sentidos.",
@@ -443,11 +443,11 @@
         },
         {
           "id": "b",
-          "text": "tolos"
+          "text": "mal"
         },
         {
           "id": "c",
-          "text": "mal"
+          "text": "tolos"
         }
       ],
       "correctOptionId": "a",
@@ -455,8 +455,8 @@
       "evidenceSpan": "é melhor inclinar-se para ouvir",
       "feedbackCorrect": "Melhor é ouvir do que oferecer sacrifícios de tolos.",
       "feedbackWrong": {
-        "b": "Tolós descrevem o contraste; o melhor é ouvir.",
-        "c": "O mal é o que os tolos fazem; o melhor é ouvir."
+        "b": "O mal é o que os tolos fazem; o melhor é ouvir.",
+        "c": "Tolós descrevem o contraste; o melhor é ouvir."
       },
       "hint": "Veja o que é melhor no versículo.",
       "learningObjective": "Identificar a prioridade de ouvir.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece por nascer e morrer; arrancar fecha."
       },
-      "hint": "Siga vida → plantio → arrancar.",
+      "hint": "Note os pares que o tempo reparte entre vida e terra.",
       "learningObjective": "Seguir a ordem dos pares de tempo.",
       "evidence": [
         "Eclesiastes 3:2"
@@ -558,23 +558,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "honra"
         },
         {
           "id": "b",
-          "text": "honra"
+          "text": "porém"
         },
         {
           "id": "c",
           "text": "estranho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém, Deus não lhe concede o poder",
       "feedbackCorrect": "\"Porém\" introduz a falta do usufruto.",
       "feedbackWrong": {
-        "b": "Honra faz parte do que foi dado.",
+        "a": "Honra faz parte do que foi dado.",
         "c": "Estranho consome; o marcador é outra palavra."
       },
       "hint": "Ache a palavra entre vírgulas no meio.",
@@ -598,29 +598,29 @@
       "options": [
         {
           "id": "a",
-          "text": "São melhores dois porque a recompensa melhora"
-        },
-        {
-          "id": "b",
           "text": "São melhores dois porque o trabalho some"
         },
         {
+          "id": "b",
+          "text": "São melhores dois porque ninguém cai"
+        },
+        {
           "id": "c",
-          "text": "São melhores dois porque a solidão enriquece"
+          "text": "São melhores dois porque a recompensa melhora"
         },
         {
           "id": "d",
-          "text": "São melhores dois porque ninguém cai"
+          "text": "São melhores dois porque a solidão enriquece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
       "feedbackCorrect": "O \"pois\" dá a causa: melhor recompensa.",
       "feedbackWrong": {
-        "b": "O trabalho continua.",
-        "c": "A solidão é o problema.",
-        "d": "4:10 admite a queda."
+        "a": "O trabalho continua.",
+        "b": "4:10 admite a queda.",
+        "d": "A solidão é o problema."
       },
       "hint": "Leia depois de \"pois\".",
       "learningObjective": "Ligar a companhia à recompensa.",
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "Comece pelo ciclo; a casa e a riqueza fecham."
       },
-      "hint": "Siga cansaço → dons → casa/riqueza.",
+      "hint": "Note o desgaste do ciclo junto ao que é dado e ao que não sacia.",
       "learningObjective": "Ordenar a estrutura da Travessia.",
       "evidence": [
         "Eclesiastes 1:9",
@@ -690,23 +690,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "se"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
       "feedbackCorrect": "\"Pois\" carrega a causa da vantagem.",
       "feedbackWrong": {
-        "b": "O \"mas\" aparece em 4:10.",
+        "a": "O \"mas\" aparece em 4:10.",
         "c": "\"Se\" aparece nas cenas de queda."
       },
       "hint": "Veja a palavra entre a comparação e a recompensa.",
@@ -738,23 +738,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Não é bom estar só"
+          "text": "A solidão é sempre melhor"
         },
         {
           "id": "b",
-          "text": "A solidão é sempre melhor"
+          "text": "Não é bom estar só"
         },
         {
           "id": "c",
           "text": "Companhia atrapalha o trabalho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Melhor é serem dois do que um",
       "feedbackCorrect": "Os dois textos afirmam que não é bom ficar só.",
       "feedbackWrong": {
-        "b": "Ambos apontam a necessidade de companhia.",
+        "a": "Ambos apontam a necessidade de companhia.",
         "c": "Eclesiastes diz que a recompensa melhora."
       },
       "hint": "Compare a avaliação da solidão.",
@@ -779,23 +779,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "Todos"
         },
         {
           "id": "b",
-          "text": "Todos"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas o mar não se enche",
       "feedbackCorrect": "O \"mas\" introduz: o mar não se enche.",
       "feedbackWrong": {
-        "b": "\"Todos\" abre os rios.",
+        "a": "\"Todos\" abre os rios.",
         "c": "\"Sempre\" fala do retorno."
       },
       "hint": "Ache a palavra antes do mar.",
@@ -842,7 +842,7 @@
       "feedbackWrong": {
         "default": "Comece pelo trabalho; a companhia fecha."
       },
-      "hint": "Siga herança → tempo → dois.",
+      "hint": "Note o trabalho cedido em meio ao tempo e à companhia.",
       "learningObjective": "Ordenar esforço, tempo e companhia.",
       "evidence": [
         "Eclesiastes 2:18",
@@ -944,15 +944,15 @@
         },
         {
           "id": "b",
-          "text": "Só cansaço, sem qualquer bem"
-        },
-        {
-          "id": "c",
           "text": "Riqueza sempre garante usufruto"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Na casa de Deus o melhor é falar sem freio"
+        },
+        {
+          "id": "d",
+          "text": "Só cansaço, sem qualquer bem"
         }
       ],
       "correctOptionId": "a",
@@ -960,9 +960,9 @@
       "evidenceSpan": "é melhor inclinar-se para ouvir",
       "feedbackCorrect": "Cansaço e dons (ouvir, dois, tempo) convivem no bloco.",
       "feedbackWrong": {
-        "b": "Há tempo, companhia e escuta.",
-        "c": "6:2 mostra falta de usufruto.",
-        "d": "5:1–2 pedem ouvir e poucas palavras."
+        "b": "6:2 mostra falta de usufruto.",
+        "c": "5:1–2 pedem ouvir e poucas palavras.",
+        "d": "Há tempo, companhia e escuta."
       },
       "hint": "Una 1:8 com 4:9 e 5:1.",
       "learningObjective": "Escolher a leitura do cansaço com dons.",
@@ -1008,7 +1008,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cansaço; a escuta fecha."
       },
-      "hint": "Siga cansaço → dons → ouvir.",
+      "hint": "Note o desgaste junto ao que é dado e ao gesto de escutar.",
       "learningObjective": "Ver o encadeamento do cansaço aos dons.",
       "evidence": [
         "Eclesiastes 1:8",
@@ -1051,7 +1051,7 @@
         "b": "Ele já tem riquezas.",
         "c": "O herdeiro está em outro trecho."
       },
-      "hint": "Veja o verbo depois de \"poder para\".",
+      "hint": "Note o poder que Deus não concede sobre os bens.",
       "learningObjective": "Lembrar o termo do saborear.",
       "evidence": [
         "Eclesiastes 6:2"
@@ -1121,23 +1121,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tuas palavras"
+          "text": "nos céus"
         },
         {
           "id": "b",
-          "text": "nos céus"
+          "text": "tuas palavras"
         },
         {
           "id": "c",
           "text": "na terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que sejam poucas as tuas palavras",
       "feedbackCorrect": "A conclusão é: poucas as tuas palavras.",
       "feedbackWrong": {
-        "b": "Isso localiza Deus; a conclusão é outra.",
+        "a": "Isso localiza Deus; a conclusão é outra.",
         "c": "Isso localiza o homem; a conclusão é outra."
       },
       "hint": "Leia depois de \"portanto\".",
@@ -1184,7 +1184,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cansaço; a escuta fecha."
       },
-      "hint": "Siga cansaço → dons → escuta.",
+      "hint": "Note o desgaste junto ao dom e à fala breve.",
       "learningObjective": "Ver o arco da Travessia até a escuta.",
       "evidence": [
         "Eclesiastes 1:8",

@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vinte e dois mil"
+          "text": "Nenhum"
         },
         {
           "id": "b",
@@ -249,17 +249,17 @@
         },
         {
           "id": "d",
-          "text": "Nenhum"
+          "text": "22 mil"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "vinte e dois mil homens de Israel",
       "feedbackCorrect": "Vinte e dois mil.",
       "feedbackWrong": {
+        "a": "Há baixas.",
         "b": "Não são dez.",
-        "c": "Não são três.",
-        "d": "Há baixas."
+        "c": "Não são três."
       },
       "hint": "Leia o número.",
       "learningObjective": "Reconhecer as baixas.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pela consulta."
       },
-      "hint": "Quem sobe?",
+      "hint": "Siga a consulta; a resposta nomeia Judá.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 20:18"
@@ -327,7 +327,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jejuaram"
+          "text": "Fugiram"
         },
         {
           "id": "b",
@@ -335,18 +335,18 @@
         },
         {
           "id": "c",
-          "text": "Fugiram"
+          "text": "Jejuaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jejuaram naquele dia até à tarde",
       "feedbackCorrect": "Jejuaram.",
       "feedbackWrong": {
-        "b": "Não é dançaram.",
-        "c": "Não é fugiram."
+        "a": "Não é fugiram.",
+        "b": "Não é dançaram."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que dura até à tarde.",
       "learningObjective": "Lembrar jejuaram.",
       "evidence": [
         "Juízes 20:26"
@@ -375,26 +375,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Promessa de entrega"
+          "text": "Sem resposta"
         },
         {
           "id": "b",
-          "text": "Ordem de desistir"
+          "text": "Promessa de entrega"
         },
         {
           "id": "c",
-          "text": "Sem resposta"
+          "text": "Ordem de desistir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "amanhã eu os entregarei nas suas mãos",
       "feedbackCorrect": "Entrega prometida.",
       "feedbackWrong": {
-        "b": "Não é desistir.",
-        "c": "Há resposta."
+        "a": "Há resposta.",
+        "c": "Não é desistir."
       },
-      "hint": "O que promete?",
+      "hint": "Note o amanhã nas mãos de quem luta.",
       "learningObjective": "Ligar jejum e promessa.",
       "evidence": [
         "Juízes 20:28"
@@ -450,26 +450,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Entretanto"
+          "text": "batalha"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "Entretanto"
         },
         {
           "id": "c",
-          "text": "batalha"
+          "text": "povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Entretanto, o povo de Israel se animou",
       "feedbackCorrect": "Entretanto.",
       "feedbackWrong": {
-        "b": "Povo se anima.",
-        "c": "Batalha continua."
+        "a": "Batalha continua.",
+        "c": "Povo se anima."
       },
-      "hint": "Olhe o início.",
+      "hint": "Note a palavra que abre o contraste.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Juízes 20:22"
@@ -490,31 +490,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Vá pois amanhã eu entregarei"
+          "text": "Fuja pois não há arca"
         },
         {
           "id": "b",
-          "text": "Pare pois já venceu"
+          "text": "Vá pois amanhã eu entregarei"
         },
         {
           "id": "c",
-          "text": "Fuja pois não há arca"
+          "text": "Pare pois já venceu"
         },
         {
           "id": "d",
           "text": "Cale pois Finéias manda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vá, pois amanhã eu os entregarei nas suas mãos",
       "feedbackCorrect": "Causa da ida.",
       "feedbackWrong": {
-        "b": "Há entrega.",
-        "c": "Há arca.",
+        "a": "Há arca.",
+        "c": "Há entrega.",
         "d": "Finéias pergunta."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note o pois do amanhã na resposta.",
       "learningObjective": "Compreender a causa.",
       "evidence": [
         "Juízes 20:28"
@@ -581,26 +581,26 @@
       "options": [
         {
           "id": "a",
-          "text": "entregarei"
+          "text": "amaldiçoarei"
         },
         {
           "id": "b",
-          "text": "esquecerei"
+          "text": "entregarei"
         },
         {
           "id": "c",
-          "text": "amaldiçoarei"
+          "text": "esquecerei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "amanhã eu os entregarei nas suas mãos",
       "feedbackCorrect": "Entregarei.",
       "feedbackWrong": {
-        "b": "Não é esquecerei.",
-        "c": "Não é amaldiçoarei."
+        "a": "Não é amaldiçoarei.",
+        "c": "Não é esquecerei."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que o Senhor fará amanhã.",
       "learningObjective": "Lembrar entregarei.",
       "evidence": [
         "Juízes 20:28"
@@ -709,11 +709,11 @@
         },
         {
           "id": "b",
-          "text": "Benjamim"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Benjamim"
         }
       ],
       "correctOptionId": "a",
@@ -721,8 +721,8 @@
       "evidenceSpan": "Benjamim, nosso irmão",
       "feedbackCorrect": "Irmão.",
       "feedbackWrong": {
-        "b": "Benjamim é o nome.",
-        "c": "Senhor é consultado."
+        "b": "Senhor é consultado.",
+        "c": "Benjamim é o nome."
       },
       "hint": "Veja o apelativo.",
       "learningObjective": "Tocar irmão.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mesmo na guerra, o Senhor é consultado e promete"
-        },
-        {
-          "id": "b",
           "text": "Consulta cancela a dor"
         },
         {
+          "id": "b",
+          "text": "Judá age sozinho"
+        },
+        {
           "id": "c",
-          "text": "Sem jejum não há irmão"
+          "text": "Consulta e Ele promete"
         },
         {
           "id": "d",
-          "text": "Judá age sozinho"
+          "text": "Sem jejum não há irmão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "amanhã eu os entregarei nas suas mãos",
       "feedbackCorrect": "Consulta e promessa.",
       "feedbackWrong": {
-        "b": "Há dor.",
-        "c": "Há irmão.",
-        "d": "Há povo."
+        "a": "Há dor.",
+        "b": "Há povo.",
+        "d": "Há irmão."
       },
       "hint": "Una choro e entrega.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,26 +836,26 @@
       "options": [
         {
           "id": "a",
-          "text": "consultaram"
+          "text": "acusaram"
         },
         {
           "id": "b",
-          "text": "ignoraram"
+          "text": "consultaram"
         },
         {
           "id": "c",
-          "text": "acusaram"
+          "text": "ignoraram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "consultaram a Deus",
       "feedbackCorrect": "Consultaram.",
       "feedbackWrong": {
-        "b": "Não é ignoraram.",
-        "c": "Não é acusaram."
+        "a": "Não é acusaram.",
+        "c": "Não é ignoraram."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que Israel faz em Betel.",
       "learningObjective": "Lembrar consultaram.",
       "evidence": [
         "Juízes 20:18"
@@ -888,11 +888,11 @@
         },
         {
           "id": "b",
-          "text": "Esquecer o irmão"
+          "text": "Odiar Benjamim"
         },
         {
           "id": "c",
-          "text": "Odiar Benjamim"
+          "text": "Esquecer o irmão"
         }
       ],
       "correctOptionId": "a",
@@ -900,8 +900,8 @@
       "evidenceSpan": "Benjamim, nosso irmão",
       "feedbackCorrect": "Irmão.",
       "feedbackWrong": {
-        "b": "Não esquecer.",
-        "c": "Não odiar."
+        "b": "Não odiar.",
+        "c": "Não esquecer."
       },
       "hint": "Compare o irmão.",
       "learningObjective": "Ligar a Mateus.",

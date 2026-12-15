@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma os instrumentos."
       },
-      "hint": "Veja 40:3.",
+      "hint": "Observe o que o homem de bronze segura na mão.",
       "learningObjective": "Identificar a cana.",
       "evidence": [
         "Ezequiel 40:3"
@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cana de medir"
-        },
-        {
-          "id": "b",
           "text": "homem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "entrada"
+        },
+        {
+          "id": "c",
+          "text": "cana de medir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma cana de medir",
       "feedbackCorrect": "A cana mede.",
       "feedbackWrong": {
-        "b": "É quem segura.",
-        "c": "É o lugar."
+        "a": "É quem segura.",
+        "b": "É o lugar."
       },
       "hint": "Procure a cana.",
       "learningObjective": "Tocar a cana.",
@@ -236,19 +236,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Ver, ouvir, guardar e anunciar"
+          "text": "Ver e anunciar"
         },
         {
           "id": "b",
-          "text": "Calar e esquecer"
-        },
-        {
-          "id": "c",
           "text": "Fugir do monte"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Quebrar a cana"
+        },
+        {
+          "id": "d",
+          "text": "Calar e esquecer"
         }
       ],
       "correctOptionId": "a",
@@ -256,9 +256,9 @@
       "evidenceSpan": "veja com seus próprios olhos e ouça com seus próprios ouvidos",
       "feedbackCorrect": "Deve ver e anunciar.",
       "feedbackWrong": {
-        "b": "Deve anunciar.",
-        "c": "Foi trazido para ver.",
-        "d": "A cana mede."
+        "b": "Foi trazido para ver.",
+        "c": "A cana mede.",
+        "d": "Deve anunciar."
       },
       "hint": "Veja a ordem.",
       "learningObjective": "Reconhecer a missão.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "oriente"
+          "text": "deserto"
         },
         {
           "id": "b",
-          "text": "ocidente"
+          "text": "oriente"
         },
         {
           "id": "c",
-          "text": "deserto"
+          "text": "ocidente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "veio à porta que se voltava para o oriente",
       "feedbackCorrect": "A palavra é oriente.",
       "feedbackWrong": {
-        "b": "Não é ocidente.",
-        "c": "Não é deserto."
+        "a": "Não é deserto.",
+        "c": "Não é ocidente."
       },
       "hint": "Veja a direção.",
       "learningObjective": "Lembrar a porta.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ver e anunciar"
+          "text": "Gogue de Magogue"
         },
         {
           "id": "b",
-          "text": "Rede sobre Faraó"
+          "text": "Ver e anunciar"
         },
         {
           "id": "c",
-          "text": "Gogue de Magogue"
+          "text": "Rede sobre Faraó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Anuncie, portanto, à casa de Israel tudo o que você está vendo",
       "feedbackCorrect": "A ordem resume a cena.",
       "feedbackWrong": {
-        "b": "Rede está em 32.",
-        "c": "Gogue está em 38."
+        "a": "Gogue está em 38.",
+        "c": "Rede está em 32."
       },
       "hint": "Compare a missão.",
       "learningObjective": "Ligar ao contexto.",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "Israel"
         },
         {
           "id": "b",
@@ -457,16 +457,16 @@
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois você foi trazido aqui para isso",
       "feedbackCorrect": "\"Pois\" marca o propósito.",
       "feedbackWrong": {
-        "b": "É onde guardar.",
-        "c": "É quem ouve o anúncio."
+        "a": "É quem ouve o anúncio.",
+        "b": "É onde guardar."
       },
       "hint": "Procure o marcador.",
       "learningObjective": "Tocar o propósito.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A cana serve para medir a porta do oriente"
-        },
-        {
-          "id": "b",
           "text": "A cana impede a medição"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A porta cancela a visão"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O bronze substitui a cana"
+        },
+        {
+          "id": "d",
+          "text": "A cana mede a porta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "uma cana de medir",
       "feedbackCorrect": "Instrumento e medida se ligam.",
       "feedbackWrong": {
-        "b": "Ele mede.",
-        "c": "A porta é medida.",
-        "d": "Aparência do homem."
+        "a": "Ele mede.",
+        "b": "A porta é medida.",
+        "c": "Aparência do homem."
       },
       "hint": "Una cana e porta.",
       "learningObjective": "Relacionar instrumento e medida.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Homem com cordel de medir"
+          "text": "Monte Seir"
         },
         {
           "id": "b",
-          "text": "Crocodilo"
+          "text": "Homem com cordel de medir"
         },
         {
           "id": "c",
-          "text": "Monte Seir"
+          "text": "Crocodilo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tinha na mão um cordel de linho e uma cana de medir",
       "feedbackCorrect": "Nos dois, há medição.",
       "feedbackWrong": {
-        "b": "Crocodilo está em 32.",
-        "c": "Seir está em 35."
+        "a": "Seir está em 35.",
+        "c": "Crocodilo está em 32."
       },
       "hint": "Compare o cordel.",
       "learningObjective": "Relacionar a Zacarias.",
@@ -704,7 +704,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Anuncie"
+          "text": "ouvidos"
         },
         {
           "id": "b",
@@ -712,16 +712,16 @@
         },
         {
           "id": "c",
-          "text": "ouvidos"
+          "text": "Anuncie"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Anuncie, portanto, à casa de Israel",
       "feedbackCorrect": "Anuncie é a missão.",
       "feedbackWrong": {
-        "b": "São para ver.",
-        "c": "São para ouvir."
+        "a": "São para ouvir.",
+        "b": "São para ver."
       },
       "hint": "Procure o verbo da missão.",
       "learningObjective": "Tocar o anúncio.",
@@ -744,11 +744,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus mostra o templo para ser visto, medido e anunciado"
+          "text": "Ezequiel pode ignorar a visão"
         },
         {
           "id": "b",
-          "text": "Ezequiel pode ignorar a visão"
+          "text": "A porta olha só ao norte"
         },
         {
           "id": "c",
@@ -756,17 +756,17 @@
         },
         {
           "id": "d",
-          "text": "A porta olha só ao norte"
+          "text": "Ver, medir e anunciar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Anuncie, portanto, à casa de Israel tudo o que você está vendo",
       "feedbackCorrect": "Ver, medir e anunciar.",
       "feedbackWrong": {
-        "b": "Foi trazido para isso.",
-        "c": "Há cana.",
-        "d": "Oriente."
+        "a": "Foi trazido para isso.",
+        "b": "Oriente.",
+        "c": "Há cana."
       },
       "hint": "Una visão e anúncio.",
       "learningObjective": "Escolher a interpretação.",
@@ -837,7 +837,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cana"
+          "text": "rede"
         },
         {
           "id": "b",
@@ -845,16 +845,16 @@
         },
         {
           "id": "c",
-          "text": "rede"
+          "text": "cana"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma cana de medir",
       "feedbackCorrect": "A palavra é cana.",
       "feedbackWrong": {
-        "b": "Não é espada.",
-        "c": "Não é rede."
+        "a": "Não é rede.",
+        "b": "Não é espada."
       },
       "hint": "Veja o instrumento.",
       "learningObjective": "Lembrar a cana.",
@@ -885,23 +885,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Medir o templo"
+          "text": "Gogue"
         },
         {
           "id": "b",
-          "text": "Gogue"
+          "text": "Medir o templo"
         },
         {
           "id": "c",
           "text": "Cedro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma cana de medir",
       "feedbackCorrect": "Nos dois, o templo é medido.",
       "feedbackWrong": {
-        "b": "Gogue está em 38.",
+        "a": "Gogue está em 38.",
         "c": "Cedro está em 31."
       },
       "hint": "Compare a medição.",

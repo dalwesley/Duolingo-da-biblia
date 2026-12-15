@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma a união."
       },
-      "hint": "Veja 37:17.",
+      "hint": "Observe o resultado de juntar as madeiras na mão.",
       "learningObjective": "Identificar o bastão.",
       "evidence": [
         "Ezequiel 37:17"
@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "um só bastão"
+          "text": "um ao outro"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "um ao outro"
+          "text": "um só bastão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "faze deles um só bastão",
       "feedbackCorrect": "Tornam-se um só bastão.",
       "feedbackWrong": {
-        "b": "É onde ficam unidos; o que se tornam é um só bastão.",
-        "c": "É o gesto de juntar; o resultado é um só bastão."
+        "a": "É o gesto de juntar; o resultado é um só bastão.",
+        "b": "É onde ficam unidos; o que se tornam é um só bastão."
       },
       "hint": "Procure o resultado.",
       "learningObjective": "Tocar o bastão.",
@@ -236,19 +236,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma só nação com um só rei"
+          "text": "Uma nação e um rei"
         },
         {
           "id": "b",
-          "text": "Duas nações eternas"
-        },
-        {
-          "id": "c",
           "text": "Três reinos rivais"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Um exílio sem fim"
+        },
+        {
+          "id": "d",
+          "text": "Duas nações eternas"
         }
       ],
       "correctOptionId": "a",
@@ -256,9 +256,9 @@
       "evidenceSpan": "Farei deles uma só nação na terra, nos montes de Israel, e um só rei governará todos eles",
       "feedbackCorrect": "Uma nação e um rei.",
       "feedbackWrong": {
-        "b": "Nunca mais serão duas.",
-        "c": "Há um só rei.",
-        "d": "Há retorno à terra."
+        "b": "Há um só rei.",
+        "c": "Há retorno à terra.",
+        "d": "Nunca mais serão duas."
       },
       "hint": "Veja nação e rei.",
       "learningObjective": "Reconhecer a união.",
@@ -345,7 +345,7 @@
         "b": "Não é rede.",
         "c": "Não é trombeta."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Observe o que se forma na terra, com um só rei.",
       "learningObjective": "Lembrar a nação.",
       "evidence": [
         "Ezequiel 37:22"
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Um só bastão"
+          "text": "Monte Seir"
         },
         {
           "id": "b",
-          "text": "Cedro no Líbano"
+          "text": "Um só bastão"
         },
         {
           "id": "c",
-          "text": "Monte Seir"
+          "text": "Cedro no Líbano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faze deles um só bastão",
       "feedbackCorrect": "O bastão resume a união.",
       "feedbackWrong": {
-        "b": "Cedro está em 31.",
-        "c": "Seir está em 35."
+        "a": "Seir está em 35.",
+        "c": "Cedro está em 31."
       },
       "hint": "Compare a união.",
       "learningObjective": "Ligar ao contexto.",
@@ -449,23 +449,23 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "bastão"
         },
         {
           "id": "b",
-          "text": "bastão"
+          "text": "para que"
         },
         {
           "id": "c",
           "text": "mão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que se tornem um na tua mão",
       "feedbackCorrect": "\"Para que\" marca o propósito.",
       "feedbackWrong": {
-        "b": "É o resultado material.",
+        "a": "É o resultado material.",
         "c": "É o lugar da união."
       },
       "hint": "Procure o propósito.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O bastão único aponta para uma só nação"
-        },
-        {
-          "id": "b",
-          "text": "O bastão confirma a divisão"
-        },
-        {
-          "id": "c",
           "text": "A nação cancela o bastão"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O bastão aponta a uma nação"
+        },
+        {
+          "id": "c",
           "text": "O rei multiplica as varas"
+        },
+        {
+          "id": "d",
+          "text": "O bastão confirma a divisão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faze deles um só bastão",
       "feedbackCorrect": "Símbolo e cumprimento se ligam.",
       "feedbackWrong": {
-        "b": "Há união.",
-        "c": "O bastão ilustra a nação.",
-        "d": "Há um só rei."
+        "a": "O bastão ilustra a nação.",
+        "c": "Há um só rei.",
+        "d": "Há união."
       },
       "hint": "Una bastão e nação.",
       "learningObjective": "Relacionar símbolo e cumprimento.",
@@ -581,7 +581,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi"
+          "text": "Gogue"
         },
         {
           "id": "b",
@@ -589,16 +589,16 @@
         },
         {
           "id": "c",
-          "text": "Gogue"
+          "text": "Davi"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E meu servo Davi reinará sobre eles",
       "feedbackCorrect": "A palavra é Davi.",
       "feedbackWrong": {
-        "b": "Não é Faraó.",
-        "c": "Não é Gogue."
+        "a": "Não é Gogue.",
+        "b": "Não é Faraó."
       },
       "hint": "Veja o servo.",
       "learningObjective": "Lembrar o rei.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Um rebanho um pastor"
-        },
-        {
-          "id": "b",
           "text": "Rede sobre Faraó"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porta fechada"
+        },
+        {
+          "id": "c",
+          "text": "Um rebanho um pastor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todos terão um só pastor",
       "feedbackCorrect": "Nos dois, um pastor reúne.",
       "feedbackWrong": {
-        "b": "Rede está em 32.",
-        "c": "Porta está em 44."
+        "a": "Rede está em 32.",
+        "b": "Porta está em 44."
       },
       "hint": "Compare o pastor.",
       "learningObjective": "Relacionar a João.",
@@ -683,7 +683,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma a aliança."
       },
-      "hint": "Veja 37:26.",
+      "hint": "Note a duração do pacto firmado com eles.",
       "learningObjective": "Confirmar a aliança.",
       "evidence": [
         "Ezequiel 37:26"
@@ -704,23 +704,23 @@
       "options": [
         {
           "id": "a",
-          "text": "perpétua"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "perpétua"
         },
         {
           "id": "c",
           "text": "santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será uma aliança perpétua",
       "feedbackCorrect": "\"Perpétua\" marca a duração.",
       "feedbackWrong": {
-        "b": "É o tipo da aliança.",
+        "a": "É o tipo da aliança.",
         "c": "É o que Deus põe no meio."
       },
       "hint": "Procure a duração.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus une o povo sob um rei e aliança perpétua"
-        },
-        {
-          "id": "b",
           "text": "A divisão das casas permanece"
         },
         {
+          "id": "b",
+          "text": "A aliança é passageira"
+        },
+        {
           "id": "c",
-          "text": "Haverá muitos pastores rivais"
+          "text": "Deus une sob rei e aliança"
         },
         {
           "id": "d",
-          "text": "A aliança é passageira"
+          "text": "Haverá muitos pastores rivais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu farei com eles uma aliança de paz; será uma aliança perpétua",
       "feedbackCorrect": "União, rei e aliança.",
       "feedbackWrong": {
-        "b": "Há um só bastão.",
-        "c": "Há um só pastor.",
-        "d": "É perpétua."
+        "a": "Há um só bastão.",
+        "b": "É perpétua.",
+        "d": "Há um só pastor."
       },
       "hint": "Una bastão e aliança.",
       "learningObjective": "Escolher a interpretação.",
@@ -837,7 +837,7 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "ouro"
         },
         {
           "id": "b",
@@ -845,16 +845,16 @@
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "paz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu farei com eles uma aliança de paz",
       "feedbackCorrect": "A palavra é paz.",
       "feedbackWrong": {
-        "b": "Não é guerra.",
-        "c": "Não é ouro."
+        "a": "Não é ouro.",
+        "b": "Não é guerra."
       },
       "hint": "Veja o tipo da aliança.",
       "learningObjective": "Lembrar a paz.",
@@ -889,11 +889,11 @@
         },
         {
           "id": "b",
-          "text": "Crocodilo nas águas"
+          "text": "Dia do Egito"
         },
         {
           "id": "c",
-          "text": "Dia do Egito"
+          "text": "Crocodilo nas águas"
         }
       ],
       "correctOptionId": "a",
@@ -901,8 +901,8 @@
       "evidenceSpan": "Farei deles uma só nação na terra",
       "feedbackCorrect": "Nos dois, as casas se unem.",
       "feedbackWrong": {
-        "b": "Crocodilo está em 32.",
-        "c": "Dia está em 30."
+        "b": "Dia está em 30.",
+        "c": "Crocodilo está em 32."
       },
       "hint": "Compare a união.",
       "learningObjective": "Ligar a Oséias.",

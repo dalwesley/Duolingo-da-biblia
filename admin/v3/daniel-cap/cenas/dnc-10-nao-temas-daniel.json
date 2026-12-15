@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "muito amado"
+          "text": "tremendo"
         },
         {
           "id": "b",
-          "text": "tremendo"
+          "text": "muito amado"
         },
         {
           "id": "c",
           "text": "enviado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Daniel, homem muito amado",
       "feedbackCorrect": "Ele é chamado homem muito amado.",
       "feedbackWrong": {
-        "b": "\"Tremendo\" descreve a postura.",
+        "a": "\"Tremendo\" descreve a postura.",
         "c": "\"Enviado\" refere-se ao mensageiro."
       },
       "hint": "Procure o título depois do nome.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Nabucodonosor"
+          "text": "Miguel"
         },
         {
           "id": "c",
@@ -257,19 +257,19 @@
         },
         {
           "id": "d",
-          "text": "Miguel"
+          "text": "Nabucodonosor"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Miguel, um dos principais príncipes, veio para me ajudar",
       "feedbackCorrect": "Miguel veio para ajudar.",
       "feedbackWrong": {
         "a": "Não aparece aqui.",
-        "b": "Não aparece aqui.",
-        "c": "O príncipe da Pérsia se opôs."
+        "c": "O príncipe da Pérsia se opôs.",
+        "d": "Não aparece aqui."
       },
-      "hint": "Veja quem veio ajudar.",
+      "hint": "Um dos principais príncipes, após vinte e um dias.",
       "learningObjective": "Observar o auxílio de Miguel.",
       "evidence": [
         "Daniel 10:13"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "abandonou"
+          "text": "fortaleceu"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "fortaleceu"
+          "text": "abandonou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "me tocou e me fortaleceu",
       "feedbackCorrect": "O toque o fortaleceu.",
       "feedbackWrong": {
-        "a": "Não abandonou.",
-        "b": "Não calou; fortaleceu."
+        "b": "Não calou; fortaleceu.",
+        "c": "Não abandonou."
       },
       "hint": "É o verbo do resultado do toque.",
       "learningObjective": "Lembrar a ação do fortalecimento.",
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Recusa de toda visão"
+          "text": "Silêncio total de Deus"
         },
         {
           "id": "b",
-          "text": "Silêncio total de Deus"
+          "text": "Recusa de toda visão"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "suas palavras foram ouvidas",
       "feedbackCorrect": "A oração humilde é ouvida desde o primeiro dia.",
       "feedbackWrong": {
-        "a": "A visão é explicada.",
-        "b": "As palavras foram ouvidas."
+        "a": "As palavras foram ouvidas.",
+        "b": "A visão é explicada."
       },
       "hint": "Compare disposição e escuta.",
       "learningObjective": "Ligar a humildade à escuta divina.",
@@ -462,22 +462,22 @@
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "Pérsia"
         },
         {
           "id": "c",
-          "text": "Pérsia"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque desde o primeiro dia",
       "feedbackCorrect": "\"Porque\" introduz a razão da escuta.",
       "feedbackWrong": {
         "a": "\"Daniel\" é o vocativo.",
-        "c": "\"Pérsia\" aparece em 10:13."
+        "b": "\"Pérsia\" aparece em 10:13."
       },
-      "hint": "Procure o marcador da razão.",
+      "hint": "Desde o dia em que ele se humilhou, foi ouvido.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "Daniel 10:12"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Miguel se opôs a Daniel"
+          "text": "Cedo ouvido; demora é oposição"
         },
         {
           "id": "b",
-          "text": "Não houve nenhuma oposição"
-        },
-        {
-          "id": "c",
           "text": "Deus nunca ouviu Daniel"
         },
         {
+          "id": "c",
+          "text": "Miguel se opôs a Daniel"
+        },
+        {
           "id": "d",
-          "text": "Ouvido desde o início; demora por oposição"
+          "text": "Não houve nenhuma oposição"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas o príncipe do reino da Pérsia se opôs a mim por vinte e um dias",
       "feedbackCorrect": "As palavras foram ouvidas; a demora veio da oposição, não do silêncio de Deus.",
       "feedbackWrong": {
-        "a": "Miguel veio ajudar.",
-        "b": "Houve oposição de 21 dias.",
-        "c": "10:12 afirma a escuta."
+        "b": "10:12 afirma a escuta.",
+        "c": "Miguel veio ajudar.",
+        "d": "Houve oposição de 21 dias."
       },
       "hint": "Compare a escuta e o \"Mas\".",
       "learningObjective": "Relacionar escuta e oposição.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "nunca"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém Miguel, um dos principais príncipes, veio para me ajudar",
       "feedbackCorrect": "\"Porém\" marca a virada: Miguel veio ajudar.",
       "feedbackWrong": {
-        "b": "Não é \"sempre\".",
-        "c": "Não é \"nunca\"."
+        "a": "Não é \"nunca\".",
+        "b": "Não é \"sempre\"."
       },
       "hint": "É o contraste antes de Miguel.",
       "learningObjective": "Lembrar o marcador de contraste.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não temas e fortalece"
+          "text": "Tema e fuja"
         },
         {
           "id": "b",
-          "text": "Cale toda oração"
+          "text": "Não temas e fortalece"
         },
         {
           "id": "c",
-          "text": "Tema e fuja"
+          "text": "Cale toda oração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não tema, Daniel",
       "feedbackCorrect": "Nos dois textos, Deus diz não temer e há fortalecimento.",
       "feedbackWrong": {
-        "b": "Há palavra e fortalecimento.",
-        "c": "Os textos mandam não temer."
+        "a": "Os textos mandam não temer.",
+        "c": "Há palavra e fortalecimento."
       },
       "hint": "Compare o \"não tema\".",
       "learningObjective": "Relacionar o ânimo em Daniel e Isaías.",
@@ -716,20 +716,20 @@
         },
         {
           "id": "b",
-          "text": "Seja forte"
+          "text": "amado"
         },
         {
           "id": "c",
-          "text": "amado"
+          "text": "Seja forte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Seja forte, seja forte",
       "feedbackCorrect": "\"Seja forte\" é o ânimo repetido.",
       "feedbackWrong": {
         "a": "\"Paz\" é a saudação; o ânimo é \"Seja forte\".",
-        "c": "\"Amado\" é o título; o ânimo é \"Seja forte\"."
+        "b": "\"Amado\" é o título; o ânimo é \"Seja forte\"."
       },
       "hint": "Procure o mandato de força.",
       "learningObjective": "Sustentar o fortalecimento.",
@@ -752,15 +752,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Miguel se opôs às palavras de Daniel"
+          "text": "Daniel não precisa de fortalecimento"
         },
         {
           "id": "b",
-          "text": "Ouvida desde o início; Deus fortalece na demora"
+          "text": "Ouvida cedo; Deus fortalece na demora"
         },
         {
           "id": "c",
-          "text": "Daniel não precisa de fortalecimento"
+          "text": "Miguel se opôs às palavras de Daniel"
         },
         {
           "id": "d",
@@ -772,8 +772,8 @@
       "evidenceSpan": "suas palavras foram ouvidas",
       "feedbackCorrect": "A oração é ouvida desde o início; a demora pode vir de oposição, e Deus fortalece.",
       "feedbackWrong": {
-        "a": "Miguel veio ajudar.",
-        "c": "Ele é tocado e fortalecido.",
+        "a": "Ele é tocado e fortalecido.",
+        "c": "Miguel veio ajudar.",
         "d": "As palavras foram ouvidas."
       },
       "hint": "Compare cada opção com 10:12–19.",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecido"
+          "text": "amado"
         },
         {
           "id": "b",
@@ -852,16 +852,16 @@
         },
         {
           "id": "c",
-          "text": "amado"
+          "text": "esquecido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "homem muito amado",
       "feedbackCorrect": "Homem muito amado — termo que carrega a cena.",
       "feedbackWrong": {
-        "a": "Não é esquecido.",
-        "b": "Não é rejeitado."
+        "b": "Não é rejeitado.",
+        "c": "Não é esquecido."
       },
       "hint": "É o adjetivo do título.",
       "learningObjective": "Lembrar o termo-chave.",
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "Miguel calado para sempre"
+          "text": "Miguel em conflito celestial"
         },
         {
           "id": "c",
-          "text": "Miguel em conflito celestial"
+          "text": "Miguel calado para sempre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Miguel, um dos principais príncipes, veio para me ajudar",
       "feedbackCorrect": "Nos dois textos, Miguel aparece como príncipe/arcanjo em conflito.",
       "feedbackWrong": {
         "a": "Há oposição explícita.",
-        "b": "Miguel age e aparece."
+        "c": "Miguel age e aparece."
       },
       "hint": "Compare o papel de Miguel.",
       "learningObjective": "Ligar Miguel em Daniel e em Judas.",

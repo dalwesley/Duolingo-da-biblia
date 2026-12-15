@@ -169,7 +169,7 @@
       "verseRef": "Êxodo 26:33",
       "options": [
         {"id": "a", "text": "Une o átrio ao acampamento"},
-        {"id": "b", "text": "Faz separação entre o Santo Lugar e o Santo dos Santos"},
+        {"id": "b", "text": "Separa os lugares santos"},
         {"id": "c", "text": "Cobre o altar de bronze"},
         {"id": "d", "text": "Substitui as tábuas da lei"}
       ],
@@ -303,7 +303,7 @@
         "c": "A ordem é levantar o tabernáculo.",
         "d": "O modelo é o do monte, não do Egito."
       },
-      "hint": "Veja a expressão \"de acordo com\".",
+      "hint": "Note de onde Moisés tira a forma da tenda.",
       "learningObjective": "Relacionar modelo e construção.",
       "evidence": ["Êxodo 26:30"]
     },
@@ -342,7 +342,7 @@
         "b": "O texto diz para dentro do véu.",
         "c": "Fora fica a mesa; a arca vai para dentro."
       },
-      "hint": "A frase é \"para ___ do véu\".",
+      "hint": "Lembre o trajeto da arca do Testemunho em relação ao véu.",
       "learningObjective": "Lembrar para onde vai a arca.",
       "evidence": ["Êxodo 26:33"]
     },
@@ -451,14 +451,14 @@
       "verseRef": "Êxodo 26:30",
       "options": [
         {"id": "a", "text": "monte"},
-        {"id": "b", "text": "Egito"},
+        {"id": "b", "text": "deserto"},
         {"id": "c", "text": "vale"}
       ],
       "correctOptionId": "a",
       "evidenceSpan": "mostrado no monte",
       "feedbackCorrect": "O padrão foi mostrado no monte.",
       "feedbackWrong": {
-        "b": "Não foi no Egito.",
+        "b": "Não é \"deserto\". O versículo diz \"monte\": mostrado no monte.",
         "c": "O texto diz no monte."
       },
       "hint": "No fim do versículo: mostrado no ___",

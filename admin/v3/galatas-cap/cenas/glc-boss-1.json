@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sangue"
+          "text": "gentios"
         },
         {
           "id": "b",
-          "text": "Filho"
+          "text": "sangue"
         },
         {
           "id": "c",
-          "text": "gentios"
+          "text": "Filho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pregasse entre os gentios",
       "feedbackCorrect": "O alvo da pregação são os gentios.",
       "feedbackWrong": {
-        "a": "Sangue aparece na recusa de consulta.",
-        "b": "Filho é quem foi revelado."
+        "b": "Sangue aparece na recusa de consulta.",
+        "c": "Filho é quem foi revelado."
       },
       "hint": "Veja o público da pregação.",
       "learningObjective": "Identificar o público dos gentios.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os da carne"
-        },
-        {
-          "id": "b",
           "text": "Os sem Espírito"
         },
         {
+          "id": "b",
+          "text": "Os da carne"
+        },
+        {
           "id": "c",
-          "text": "Só os da lei"
+          "text": "Os que têm fé"
         },
         {
           "id": "d",
-          "text": "Os que têm fé"
+          "text": "Só os da lei"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os que têm fé são filhos de Abraão",
       "feedbackCorrect": "A filiação a Abraão é pela fé.",
       "feedbackWrong": {
-        "a": "Carne é o erro.",
-        "b": "O Espírito veio pela fé.",
-        "c": "A lei não define os filhos aqui."
+        "a": "O Espírito veio pela fé.",
+        "b": "Carne é o erro.",
+        "d": "A lei não define os filhos aqui."
       },
       "hint": "Leia a conclusão.",
       "learningObjective": "Relembrar os filhos de Abraão.",
@@ -387,23 +387,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Justificados pela lei"
+          "text": "Espírito pela pregação da fé"
         },
         {
           "id": "b",
-          "text": "Espírito pela pregação da fé"
+          "text": "Justificados pela lei"
         },
         {
           "id": "c",
           "text": "Consulta a Jerusalém logo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pela pregação da fé",
       "feedbackCorrect": "O Espírito veio pela pregação da fé.",
       "feedbackWrong": {
-        "a": "A lei não justifica.",
+        "b": "A lei não justifica.",
         "c": "Paulo não consultou logo Jerusalém."
       },
       "hint": "Ligue o Espírito ao tema do bloco.",
@@ -427,7 +427,7 @@
       "options": [
         {
           "id": "a",
-          "text": "carne"
+          "text": "Cristo"
         },
         {
           "id": "b",
@@ -435,16 +435,16 @@
         },
         {
           "id": "c",
-          "text": "Cristo"
+          "text": "carne"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cristo vive em mim",
       "feedbackCorrect": "Cristo vive nele.",
       "feedbackWrong": {
-        "a": "Carne é o lugar da vida atual.",
-        "b": "Lei é o caminho rejeitado."
+        "b": "Lei é o caminho rejeitado.",
+        "c": "Carne é o lugar da vida atual."
       },
       "hint": "Veja o sujeito depois de mas.",
       "learningObjective": "Identificar quem vive nele.",
@@ -546,23 +546,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "homem"
         },
         {
           "id": "b",
-          "text": "homem"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "obras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas sim pela fé em Cristo Jesus",
       "feedbackCorrect": "O mas introduz a fé.",
       "feedbackWrong": {
-        "b": "Homem é quem é justificado.",
+        "a": "Homem é quem é justificado.",
         "c": "Obras é o caminho rejeitado."
       },
       "hint": "Procure a conjunção da alternativa.",
@@ -680,20 +680,20 @@
         },
         {
           "id": "b",
-          "text": "carne"
+          "text": "graça"
         },
         {
           "id": "c",
-          "text": "graça"
+          "text": "carne"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se aperfeiçoando na carne",
       "feedbackCorrect": "Carne nomeia o aperfeiçoamento errado.",
       "feedbackWrong": {
         "a": "Fé é o caminho certo.",
-        "c": "Graça é o chamado."
+        "b": "Graça é o chamado."
       },
       "hint": "Veja o oposto do Espírito.",
       "learningObjective": "Lembrar a palavra do contraste.",
@@ -724,7 +724,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aperfeiçoar na carne"
+          "text": "Justificados pela fé"
         },
         {
           "id": "b",
@@ -732,16 +732,16 @@
         },
         {
           "id": "c",
-          "text": "Justificados pela fé"
+          "text": "Aperfeiçoar na carne"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "justificados pela fé nele",
       "feedbackCorrect": "Ambos afirmam justificação pela fé.",
       "feedbackWrong": {
-        "a": "Carne é o erro.",
-        "b": "Pedro é visita tardia."
+        "b": "Pedro é visita tardia.",
+        "c": "Carne é o erro."
       },
       "hint": "Compare o meio da justificação.",
       "learningObjective": "Ligar a justificação pela fé.",
@@ -827,7 +827,7 @@
       "feedbackWrong": {
         "default": "Comece pela morte para a lei."
       },
-      "hint": "Siga 2:19–20.",
+      "hint": "O que morre com a cruz continua pela fé do Filho.",
       "learningObjective": "Ordenar a união com Cristo.",
       "evidence": [
         "Gálatas 2:19–20"
@@ -887,11 +887,11 @@
         },
         {
           "id": "b",
-          "text": "sem detença"
+          "text": "seu Filho"
         },
         {
           "id": "c",
-          "text": "seu Filho"
+          "text": "sem detença"
         }
       ],
       "correctOptionId": "a",
@@ -899,8 +899,8 @@
       "evidenceSpan": "não consultei carne e sangue",
       "feedbackCorrect": "Não consultei sustenta a independência.",
       "feedbackWrong": {
-        "b": "Sem detença fala de prontidão.",
-        "c": "Filho é quem foi revelado."
+        "b": "Filho é quem foi revelado.",
+        "c": "Sem detença fala de prontidão."
       },
       "hint": "Veja a negação sobre carne e sangue.",
       "learningObjective": "Tocar o trecho da independência.",
@@ -923,11 +923,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A lei completa a fé"
+          "text": "A carne aperfeiçoa o Espírito"
         },
         {
           "id": "b",
-          "text": "A carne aperfeiçoa o Espírito"
+          "text": "A lei completa a fé"
         },
         {
           "id": "c",
@@ -935,7 +935,7 @@
         },
         {
           "id": "d",
-          "text": "Chamado, justificação e Espírito vêm pela graça e pela fé"
+          "text": "Graça e fé trazem chamado, justiça e Espírito"
         }
       ],
       "correctOptionId": "d",
@@ -943,8 +943,8 @@
       "evidenceSpan": "mas sim pela fé em Cristo Jesus",
       "feedbackCorrect": "Graça e fé percorrem chamado, justificação e Espírito.",
       "feedbackWrong": {
-        "a": "A lei não justifica.",
-        "b": "Carne é insensatez.",
+        "a": "Carne é insensatez.",
+        "b": "A lei não justifica.",
         "c": "Paulo não consultou logo."
       },
       "hint": "Una graça, fé e Espírito.",
@@ -1013,24 +1013,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nação"
+          "text": "lei"
         },
         {
           "id": "b",
-          "text": "fé"
+          "text": "nação"
         },
         {
           "id": "c",
-          "text": "lei"
+          "text": "fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pela pregação da fé",
       "feedbackCorrect": "Fé é o meio do Espírito.",
       "feedbackWrong": {
-        "a": "Nação é o passado de Paulo.",
-        "c": "Lei é a alternativa rejeitada."
+        "a": "Lei é a alternativa rejeitada.",
+        "b": "Nação é o passado de Paulo."
       },
       "hint": "Veja o oposto das obras.",
       "learningObjective": "Lembrar o termo da pregação.",
@@ -1061,24 +1061,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Devastação da igreja"
-        },
-        {
-          "id": "b",
           "text": "Quinze dias com Pedro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fé imputada justiça"
+        },
+        {
+          "id": "c",
+          "text": "Devastação da igreja"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "essa fé lhe foi imputada justiça",
       "feedbackCorrect": "Ambos apontam a fé de Abraão contada como justiça.",
       "feedbackWrong": {
-        "a": "Devastação é o passado.",
-        "b": "Pedro é visita tardia."
+        "a": "Pedro é visita tardia.",
+        "c": "Devastação é o passado."
       },
       "hint": "Compare a fé de Abraão.",
       "learningObjective": "Ligar Abraão nos dois textos.",
@@ -1101,24 +1101,24 @@
       "options": [
         {
           "id": "a",
-          "text": "portanto"
-        },
-        {
-          "id": "b",
           "text": "Saibam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "têm fé"
+        },
+        {
+          "id": "c",
+          "text": "portanto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os que têm fé são filhos de Abraão",
       "feedbackCorrect": "Têm fé sustenta a filiação.",
       "feedbackWrong": {
-        "a": "Portanto marca a conclusão.",
-        "b": "Saibam introduz o apelo."
+        "a": "Saibam introduz o apelo.",
+        "c": "Portanto marca a conclusão."
       },
       "hint": "Veja o critério da filiação.",
       "learningObjective": "Tocar o trecho da filiação pela fé.",

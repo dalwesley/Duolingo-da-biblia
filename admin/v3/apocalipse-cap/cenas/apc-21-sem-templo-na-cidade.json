@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o Cordeiro"
-        },
-        {
-          "id": "b",
           "text": "do sol"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "da lua"
+        },
+        {
+          "id": "c",
+          "text": "o Cordeiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Cordeiro é a sua lâmpada",
       "feedbackCorrect": "A lâmpada é o Cordeiro.",
       "feedbackWrong": {
-        "b": "A cidade não necessita do sol.",
-        "c": "A cidade não necessita da lua."
+        "a": "A cidade não necessita do sol.",
+        "b": "A cidade não necessita da lua."
       },
       "hint": "Procure quem é a lâmpada no fim.",
       "learningObjective": "Identificar a lâmpada da cidade.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os cujos nomes estão no Livro da Vida do Cordeiro"
+          "text": "Só os reis, sem o Livro"
         },
         {
           "id": "b",
@@ -249,21 +249,21 @@
         },
         {
           "id": "c",
-          "text": "Os que contaminam o culto"
+          "text": "Quem está no Livro da Vida"
         },
         {
           "id": "d",
-          "text": "Só os reis, sem o Livro"
+          "text": "Os que contaminam o culto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "unicamente aqueles cujos nomes estão escritos no Livro da Vida do Cordeiro",
       "feedbackCorrect": "Só entram os do Livro da Vida do Cordeiro.",
       "feedbackWrong": {
+        "a": "Reis trazem glória, mas a entrada é pelo Livro.",
         "b": "Mentira é excluída.",
-        "c": "Contaminação é excluída.",
-        "d": "Reis trazem glória, mas a entrada é pelo Livro."
+        "d": "Contaminação é excluída."
       },
       "hint": "Leia a restrição final.",
       "learningObjective": "Observar quem entra na cidade.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "resplandece"
+          "text": "esconde"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "esconde"
+          "text": "resplandece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória de Deus a resplandece",
       "feedbackCorrect": "A glória de Deus a resplandece.",
       "feedbackWrong": {
-        "b": "Apaga não aparece.",
-        "c": "Esconde não aparece."
+        "a": "Esconde não aparece.",
+        "b": "Apaga não aparece."
       },
       "hint": "Veja o verbo da glória.",
       "learningObjective": "Lembrar o que a glória faz na cidade.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "nela"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vi"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o seu templo é o Senhor",
       "feedbackCorrect": "Pois introduz a razão: o templo é o Senhor e o Cordeiro.",
       "feedbackWrong": {
-        "b": "Nela localiza a cidade.",
-        "c": "Vi é a ação de João."
+        "a": "Nela localiza a cidade.",
+        "b": "Vi é a ação de João."
       },
       "hint": "Procure a palavra antes de o seu templo.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não se fecham de dia porque não haverá noite"
+          "text": "Dependem do sol para abrir"
         },
         {
           "id": "b",
@@ -502,21 +502,21 @@
         },
         {
           "id": "c",
-          "text": "Abrem só uma hora por mês"
+          "text": "As portas não se fecham de dia"
         },
         {
           "id": "d",
-          "text": "Dependem do sol para abrir"
+          "text": "Abrem só uma hora por mês"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nunca jamais se fecharão de dia, porque ali não haverá noite",
       "feedbackCorrect": "A ausência de noite explica as portas abertas.",
       "feedbackWrong": {
+        "a": "A cidade não necessita do sol.",
         "b": "Não haverá noite.",
-        "c": "O texto não limita a uma hora.",
-        "d": "A cidade não necessita do sol."
+        "d": "O texto não limita a uma hora."
       },
       "hint": "Leia a razão depois de porque.",
       "learningObjective": "Relacionar portas e ausência de noite.",
@@ -584,24 +584,24 @@
       "options": [
         {
           "id": "a",
-          "text": "noite"
+          "text": "luz"
         },
         {
           "id": "b",
-          "text": "porta"
+          "text": "noite"
         },
         {
           "id": "c",
-          "text": "luz"
+          "text": "porta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não haverá noite",
       "feedbackCorrect": "A razão é a ausência de noite.",
       "feedbackWrong": {
-        "b": "Porta é o sujeito.",
-        "c": "Luz há; o que não haverá é noite."
+        "a": "Luz há; o que não haverá é noite.",
+        "c": "Porta é o sujeito."
       },
       "hint": "Veja o que não haverá.",
       "learningObjective": "Lembrar a palavra da razão das portas.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem noite, Senhor ilumina"
-        },
-        {
-          "id": "b",
           "text": "Templo de pedra restaurado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lua como única lâmpada"
+        },
+        {
+          "id": "c",
+          "text": "Sem noite, Senhor ilumina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não necessita nem do sol, nem da lua",
       "feedbackCorrect": "Os dois textos ligam a cidade à luz de Deus sem noite.",
       "feedbackWrong": {
-        "b": "Não há templo de pedra.",
-        "c": "A lâmpada é o Cordeiro."
+        "a": "Não há templo de pedra.",
+        "b": "A lâmpada é o Cordeiro."
       },
       "hint": "Compare a ausência de sol e noite.",
       "learningObjective": "Ligar 21:23 à iluminação de 22:5.",
@@ -711,11 +711,11 @@
         },
         {
           "id": "b",
-          "text": "abominação"
+          "text": "mentira"
         },
         {
           "id": "c",
-          "text": "mentira"
+          "text": "abominação"
         }
       ],
       "correctOptionId": "a",
@@ -723,8 +723,8 @@
       "evidenceSpan": "nomes estão escritos no Livro da Vida do Cordeiro",
       "feedbackCorrect": "A entrada positiva está no Livro da Vida do Cordeiro.",
       "feedbackWrong": {
-        "b": "Abominação é o que não penetra.",
-        "c": "Mentira é o que não penetra."
+        "b": "Mentira é o que não penetra.",
+        "c": "Abominação é o que não penetra."
       },
       "hint": "Procure o critério positivo no fim.",
       "learningObjective": "Tocar o trecho de quem entra.",
@@ -747,29 +747,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus e o Cordeiro substituem templo e astros"
-        },
-        {
-          "id": "b",
-          "text": "A cidade depende de um templo de pedra"
-        },
-        {
-          "id": "c",
           "text": "O sol continua sendo necessário"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O Cordeiro fica fora da iluminação"
+        },
+        {
+          "id": "c",
+          "text": "A cidade depende de um templo de pedra"
+        },
+        {
+          "id": "d",
+          "text": "Deus e o Cordeiro substituem templo e astros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o Cordeiro é a sua lâmpada",
       "feedbackCorrect": "Templo e lâmpada concentram-se no Senhor e no Cordeiro.",
       "feedbackWrong": {
-        "b": "João não viu templo separado.",
-        "c": "Não necessita do sol.",
-        "d": "O Cordeiro é a lâmpada."
+        "a": "Não necessita do sol.",
+        "b": "O Cordeiro é a lâmpada.",
+        "c": "João não viu templo separado."
       },
       "hint": "Una templo e lâmpada no texto.",
       "learningObjective": "Escolher a leitura sustentável da presença de Deus.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece por quem é o templo."
       },
-      "hint": "O templo vem antes da restrição da entrada.",
+      "hint": "Deus e o Cordeiro são o templo que ilumina as nações e guarda a entrada.",
       "learningObjective": "Encadear templo, luz e Livro.",
       "evidence": [
         "Apocalipse 21:22–23"
@@ -837,23 +837,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cordeiro"
+          "text": "Dragão"
         },
         {
           "id": "b",
-          "text": "dragão"
+          "text": "Cordeiro"
         },
         {
           "id": "c",
-          "text": "sol"
+          "text": "Sol"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e o Cordeiro",
       "feedbackCorrect": "O templo é o Senhor e o Cordeiro.",
       "feedbackWrong": {
-        "b": "O dragão não é templo.",
+        "a": "O dragão não é templo.",
         "c": "O sol não é necessário."
       },
       "hint": "Veja quem completa o templo.",
@@ -885,23 +885,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus, a luz do mundo"
+          "text": "Portas sempre fechadas"
         },
         {
           "id": "b",
-          "text": "Portas sempre fechadas"
+          "text": "Jesus, a luz do mundo"
         },
         {
           "id": "c",
           "text": "Lua como templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Cordeiro é a sua lâmpada",
       "feedbackCorrect": "Os dois textos ligam Jesus/Cordeiro à luz.",
       "feedbackWrong": {
-        "b": "As portas não se fecham.",
+        "a": "As portas não se fecham.",
         "c": "A lua não é necessária."
       },
       "hint": "Compare a função de luz.",

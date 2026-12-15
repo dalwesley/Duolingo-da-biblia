@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "false": "Releia 11:4: quem observa o vento nunca semeará."
       },
-      "hint": "Veja o que nunca acontece a quem observa o vento.",
+      "hint": "Veja quem olha as nuvens e não colhe.",
       "learningObjective": "Observar o aviso contra esperar o vento.",
       "evidence": [
         "Eclesiastes 11:4"
@@ -220,7 +220,7 @@
         "b": "Os dias são o prazo do reencontrar.",
         "c": "As águas são o lugar; o objeto é o pão."
       },
-      "hint": "Veja o objeto de \"Reparte\".",
+      "hint": "Note o que se lança e se reencontra.",
       "learningObjective": "Identificar o pão repartido.",
       "evidence": [
         "Eclesiastes 11:1"
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Semeie sua semente"
+          "text": "Contemple as nuvens o dia todo"
         },
         {
           "id": "b",
-          "text": "Retire a mão e espere"
-        },
-        {
-          "id": "c",
           "text": "Só observe o vento"
         },
         {
+          "id": "c",
+          "text": "Semeie sua semente"
+        },
+        {
           "id": "d",
-          "text": "Contemple as nuvens o dia todo"
+          "text": "Retire a mão e espere"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pela manhã, semeie sua semente",
       "feedbackCorrect": "De manhã, semeie sua semente.",
       "feedbackWrong": {
-        "b": "À tarde não retire a mão.",
-        "c": "Observar o vento impede a semeadura.",
-        "d": "Contemplar nuvens impede a colheita."
+        "a": "Contemplar nuvens impede a colheita.",
+        "b": "Observar o vento impede a semeadura.",
+        "d": "À tarde não retire a mão."
       },
       "hint": "Leia a primeira ordem do versículo.",
       "learningObjective": "Reconhecer a semeadura da manhã.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo vento; \"nunca colherá\" fecha."
       },
-      "hint": "Siga vento → nuvens → colheita.",
+      "hint": "Note a espera que impede tanto lançar quanto recolher.",
       "learningObjective": "Seguir a ordem literal do aviso.",
       "evidence": [
         "Eclesiastes 11:4"
@@ -350,7 +350,7 @@
         "b": "O verbo do texto é semear.",
         "c": "Não é andar: é semear."
       },
-      "hint": "Veja o verbo depois de \"nunca\".",
+      "hint": "Note a ação que a observação do vento impede.",
       "learningObjective": "Lembrar a palavra da semeadura perdida.",
       "evidence": [
         "Eclesiastes 11:4"
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Observar demais impede semear"
+          "text": "Esperar o vento garante colheita"
         },
         {
           "id": "b",
-          "text": "Esperar o vento garante colheita"
+          "text": "Observar demais impede semear"
         },
         {
           "id": "c",
           "text": "Só as nuvens fazem semear"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quem observa o vento nunca semeará",
       "feedbackCorrect": "O contexto da ação aparece no aviso: observar demais impede semear.",
       "feedbackWrong": {
-        "b": "O texto diz o contrário.",
+        "a": "O texto diz o contrário.",
         "c": "Contemplar nuvens impede colher."
       },
       "hint": "Veja o resultado de só observar o vento.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "encontrarás"
+          "text": "Reparte"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "Reparte"
+          "text": "encontrarás"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "depois de muitos dias o encontrarás",
       "feedbackCorrect": "\"Encontrarás\" carrega a promessa que motiva o repartir.",
       "feedbackWrong": {
-        "b": "Águas é o lugar; a promessa é outra palavra.",
-        "c": "Reparte é a ordem; o resultado prometido vem no fim."
+        "a": "Reparte é a ordem; o resultado prometido vem no fim.",
+        "b": "Águas é o lugar; a promessa é outra palavra."
       },
       "hint": "Veja o verbo no fim do versículo.",
       "learningObjective": "Tocar a palavra do reencontrar prometido.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperar condições perfeitas impede agir; a obra de Deus supera a mente"
-        },
-        {
-          "id": "b",
-          "text": "Observar o vento garante a semeadura"
-        },
-        {
-          "id": "c",
           "text": "O homem compreende toda a obra antes de semear"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "As nuvens pedem que se retire a mão"
+        },
+        {
+          "id": "c",
+          "text": "Observar o vento garante a semeadura"
+        },
+        {
+          "id": "d",
+          "text": "Esperar o ideal impede agir; Deus supera a mente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "você não compreende as obras de Deus",
       "feedbackCorrect": "Quem só observa não semeia; e a obra de Deus não se compreende por completo.",
       "feedbackWrong": {
-        "b": "Observar o vento impede semear.",
-        "c": "11:5 nega essa compreensão total.",
-        "d": "11:6 manda não retirar a mão."
+        "a": "11:5 nega essa compreensão total.",
+        "b": "11:6 manda não retirar a mão.",
+        "c": "Observar o vento impede semear."
       },
       "hint": "Ligue 11:4 ao limite de 11:5.",
       "learningObjective": "Relacionar a espera do vento ao mistério da obra.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pão; a semeadura fecha."
       },
-      "hint": "Siga repartir → aviso → semear.",
+      "hint": "Note a generosidade sob o aviso de não parar a ação.",
       "learningObjective": "Ordenar a estrutura da ação sem controle total.",
       "evidence": [
         "Eclesiastes 11:1–6"
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "se"
         },
         {
           "id": "b",
@@ -592,16 +592,16 @@
         },
         {
           "id": "c",
-          "text": "se"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois não sabes que mal pode sobrevir à terra",
       "feedbackCorrect": "\"Pois\" carrega a razão: você não sabe o mal que pode vir.",
       "feedbackWrong": {
-        "b": "Não há contraste \"mas\" neste ponto.",
-        "c": "Não é condição: é causa."
+        "a": "Não é condição: é causa.",
+        "b": "Não há contraste \"mas\" neste ponto."
       },
       "hint": "Veja a palavra antes de \"não sabes\".",
       "learningObjective": "Lembrar o marcador de causa do repartir.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não cansar de fazer o bem"
-        },
-        {
-          "id": "b",
           "text": "Retire a mão ao meio-dia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Espere o vento para agir"
+        },
+        {
+          "id": "c",
+          "text": "Não cansar de fazer o bem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à tarde não retire a mão",
       "feedbackCorrect": "Os dois textos pedem perseverança na ação do bem.",
       "feedbackWrong": {
-        "b": "Eclesiastes manda não retirar a mão.",
-        "c": "O texto rejeita a espera do vento."
+        "a": "Eclesiastes manda não retirar a mão.",
+        "b": "O texto rejeita a espera do vento."
       },
       "hint": "Compare a semeadura contínua com não se cansar.",
       "learningObjective": "Ligar a semeadura ao não se cansar de fazer o bem.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não compreende"
-        },
-        {
-          "id": "b",
           "text": "mulher grávida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "todas as coisas"
+        },
+        {
+          "id": "c",
+          "text": "não compreende"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "você não compreende as obras de Deus",
       "feedbackCorrect": "O limite está em \"não compreende\" as obras de Deus.",
       "feedbackWrong": {
-        "b": "Isso é a imagem; a tese é não compreender.",
-        "c": "Isso descreve o que Deus realiza; o limite é outro."
+        "a": "Isso é a imagem; a tese é não compreender.",
+        "b": "Isso descreve o que Deus realiza; o limite é outro."
       },
       "hint": "Procure o verbo negado sobre as obras.",
       "learningObjective": "Sustentar com o texto o limite da mente.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aja sem conhecer todo o fruto; não espere o vento perfeito"
-        },
-        {
-          "id": "b",
           "text": "Só semeie quando entender toda a obra de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Observe o vento até ele ficar ideal"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Retire a mão à tarde e espere"
+        },
+        {
+          "id": "d",
+          "text": "Aja sem conhecer todo o fruto; não espere o vento perfeito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois você não sabe qual prosperará",
       "feedbackCorrect": "Semeadura sem saber o fruto e sem espera do vento sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "11:5 nega compreensão total.",
-        "c": "11:4 condena essa espera.",
-        "d": "11:6 manda não retirar a mão."
+        "a": "11:5 nega compreensão total.",
+        "b": "11:4 condena essa espera.",
+        "c": "11:6 manda não retirar a mão."
       },
       "hint": "Una 11:4 com 11:6.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pão; a semeadura fecha."
       },
-      "hint": "Siga repartir → não esperar → semear.",
+      "hint": "Note a generosidade que recusa condição perfeita.",
       "learningObjective": "Ver o encadeamento até a semeadura contínua.",
       "evidence": [
         "Eclesiastes 11:1–6"
@@ -838,26 +838,26 @@
       "options": [
         {
           "id": "a",
-          "text": "semeie"
+          "text": "espere"
         },
         {
           "id": "b",
-          "text": "espere"
+          "text": "semeie"
         },
         {
           "id": "c",
           "text": "retire"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pela manhã, semeie sua semente",
       "feedbackCorrect": "Semeie é o verbo da ação pedida.",
       "feedbackWrong": {
-        "b": "O texto não manda esperar.",
+        "a": "O texto não manda esperar.",
         "c": "À tarde a ordem é não retirar a mão."
       },
-      "hint": "Veja o verbo depois de \"Pela manhã\".",
+      "hint": "Note a ação pedida no começo do dia.",
       "learningObjective": "Lembrar o termo central da ação.",
       "evidence": [
         "Eclesiastes 11:6"
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Obra de Deus inalcançável"
+          "text": "Obra divina simples demais"
         },
         {
           "id": "b",
-          "text": "O homem compreende tudo"
+          "text": "Obra de Deus inalcançável"
         },
         {
           "id": "c",
-          "text": "Obra divina simples demais"
+          "text": "O homem compreende tudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você não compreende as obras de Deus",
       "feedbackCorrect": "Os dois textos afirmam o limite humano diante da obra de Deus.",
       "feedbackWrong": {
-        "b": "Ambos negam compreensão total.",
-        "c": "O ponto é o mistério, não a simplicidade."
+        "a": "O ponto é o mistério, não a simplicidade.",
+        "c": "Ambos negam compreensão total."
       },
       "hint": "Compare o não compreender com o não alcançar.",
       "learningObjective": "Ligar o limite de 11:5 ao mistério de 8:17.",

@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma a oposição."
       },
-      "hint": "Veja 38:3.",
+      "hint": "Note contra quem o Senhor se declara neste anúncio.",
       "learningObjective": "Identificar a oposição.",
       "evidence": [
         "Ezequiel 38:3"
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Como tempestade e nuvem"
+          "text": "Como porta fechada"
         },
         {
           "id": "b",
-          "text": "Como cordeiro manso"
+          "text": "Como tempestade e nuvem"
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Como porta fechada"
+          "text": "Como cordeiro manso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "virás como tempestade, farás como nuvem que cobre a terra",
       "feedbackCorrect": "Vem como tempestade.",
       "feedbackWrong": {
-        "b": "Não é cordeiro.",
+        "a": "Não é porta.",
         "c": "Vem com multidões.",
-        "d": "Não é porta."
+        "d": "Não é cordeiro."
       },
       "hint": "Veja as imagens.",
       "learningObjective": "Reconhecer a imagem.",
@@ -326,26 +326,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tempestade"
+          "text": "atalaia"
         },
         {
           "id": "b",
-          "text": "cedro"
+          "text": "tempestade"
         },
         {
           "id": "c",
-          "text": "atalaia"
+          "text": "cedro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "virás como tempestade, farás como nuvem que cobre a terra",
       "feedbackCorrect": "A palavra é tempestade.",
       "feedbackWrong": {
-        "b": "Não é cedro.",
-        "c": "Não é atalaia."
+        "a": "Não é atalaia.",
+        "c": "Não é cedro."
       },
-      "hint": "Veja a comparação.",
+      "hint": "Observe a primeira imagem da subida, pareada com a nuvem.",
       "learningObjective": "Lembrar a imagem.",
       "evidence": [
         "Ezequiel 38:9"
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus contra Gogue"
-        },
-        {
-          "id": "b",
           "text": "Coração de pedra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Duas varas"
+        },
+        {
+          "id": "c",
+          "text": "Deus contra Gogue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis que estou contra ti, ó Gog",
       "feedbackCorrect": "A oposição resume o oráculo.",
       "feedbackWrong": {
-        "b": "Coração está em 36.",
-        "c": "Varas estão em 37."
+        "a": "Coração está em 36.",
+        "b": "Varas estão em 37."
       },
       "hint": "Compare o alvo.",
       "learningObjective": "Ligar ao contexto.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Depois"
+          "text": "terra"
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "Depois"
         },
         {
           "id": "c",
           "text": "espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Depois de muitos dias, serás visitado",
       "feedbackCorrect": "\"Depois\" marca a sequência.",
       "feedbackWrong": {
-        "b": "É o destino.",
+        "a": "É o destino.",
         "c": "É o passado da terra."
       },
-      "hint": "Procure a abertura.",
+      "hint": "Note a palavra que abre o prazo de muitos dias.",
       "learningObjective": "Tocar a sequência.",
       "evidence": [
         "Ezequiel 38:8"
@@ -581,26 +581,26 @@
       "options": [
         {
           "id": "a",
-          "text": "anzóis"
+          "text": "flores"
         },
         {
           "id": "b",
-          "text": "flores"
+          "text": "anzóis"
         },
         {
           "id": "c",
           "text": "pães"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "colocarei anzóis nos teus queixos",
       "feedbackCorrect": "A palavra é anzóis.",
       "feedbackWrong": {
-        "b": "Não é flores.",
+        "a": "Não é flores.",
         "c": "Não é pães."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Observe o instrumento preso nos queixos.",
       "learningObjective": "Lembrar os anzóis.",
       "evidence": [
         "Ezequiel 38:4"
@@ -629,7 +629,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Gogue e Magogue"
+          "text": "Coração novo"
         },
         {
           "id": "b",
@@ -637,16 +637,16 @@
         },
         {
           "id": "c",
-          "text": "Coração novo"
+          "text": "Gogue e Magogue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "volta o teu rosto contra Gogue, da terra de Magogue",
       "feedbackCorrect": "Nos dois, Gogue e Magogue aparecem.",
       "feedbackWrong": {
-        "b": "Porta está em 44.",
-        "c": "Coração está em 36."
+        "a": "Coração está em 36.",
+        "b": "Porta está em 44."
       },
       "hint": "Compare os nomes.",
       "learningObjective": "Relacionar a Apocalipse.",
@@ -683,7 +683,7 @@
       "feedbackWrong": {
         "true": "Há ação divina."
       },
-      "hint": "Veja 38:4.",
+      "hint": "Note quem conduz a marcha e o que prende os queixos.",
       "learningObjective": "Rejeitar a autonomia.",
       "evidence": [
         "Ezequiel 38:4"
@@ -708,11 +708,11 @@
         },
         {
           "id": "b",
-          "text": "cavalos"
+          "text": "espada"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "cavalos"
         }
       ],
       "correctOptionId": "a",
@@ -720,8 +720,8 @@
       "evidenceSpan": "colocarei anzóis nos teus queixos",
       "feedbackCorrect": "Os anzóis nos queixos mostram o controle de Deus sobre Gogue.",
       "feedbackWrong": {
-        "b": "Os cavalos fazem parte do exército; o controle aparece nos queixos.",
-        "c": "A espada não é o trecho que marca o controle aqui."
+        "b": "A espada não é o trecho que marca o controle aqui.",
+        "c": "Os cavalos fazem parte do exército; o controle aparece nos queixos."
       },
       "hint": "Procure o instrumento divino.",
       "learningObjective": "Tocar o controle.",
@@ -744,29 +744,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus puxa Gogue; ele vem no tempo marcado como tempestade"
-        },
-        {
-          "id": "b",
-          "text": "Gogue age sem a mão de Deus"
-        },
-        {
-          "id": "c",
           "text": "A visita é imediata"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Deus puxa Gogue no tempo"
+        },
+        {
+          "id": "c",
           "text": "Gogue sobe sem tropas"
+        },
+        {
+          "id": "d",
+          "text": "Gogue age sem a mão de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Depois de muitos dias, serás visitado",
       "feedbackCorrect": "Anzóis, tempo e tempestade.",
       "feedbackWrong": {
-        "b": "Há anzóis.",
-        "c": "Muitos dias.",
-        "d": "Há multidões."
+        "a": "Muitos dias.",
+        "c": "Há multidões.",
+        "d": "Há anzóis."
       },
       "hint": "Una anzóis e tempo.",
       "learningObjective": "Escolher a interpretação.",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "contra"
+          "text": "sob"
         },
         {
           "id": "b",
-          "text": "com"
+          "text": "contra"
         },
         {
           "id": "c",
-          "text": "sob"
+          "text": "com"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que estou contra ti, ó Gog",
       "feedbackCorrect": "A palavra é contra.",
       "feedbackWrong": {
-        "b": "Não é com.",
-        "c": "Não é sob."
+        "a": "Não é sob.",
+        "c": "Não é com."
       },
       "hint": "Veja a posição.",
       "learningObjective": "Lembrar a oposição.",

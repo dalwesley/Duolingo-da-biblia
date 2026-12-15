@@ -155,29 +155,29 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "question": "Em Atos 12:7, toque o que caiu das mãos de Pedro.",
-      "verseRef": "Atos 12:7",
+      "verseRef": "Atos 12:7–8",
       "options": [
         {
           "id": "a",
-          "text": "cadeias"
+          "text": "capa"
         },
         {
           "id": "b",
-          "text": "luz"
+          "text": "cadeias"
         },
         {
           "id": "c",
-          "text": "lado"
+          "text": "sandálias"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "as cadeias caíram de suas mãos",
       "feedbackCorrect": "As cadeias caem; o livramento começa nas mãos.",
       "feedbackWrong": {
-        "b": "A luz brilha na prisão; o que cai das mãos são as cadeias.",
-        "c": "O lado é onde o anjo toca; o que cai são as cadeias."
+        "a": "A capa vem na ordem de vestir-se, não cai das mãos.",
+        "c": "As sandálias aparecem na ordem seguinte, não caem aqui."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no que se solta das mãos de Pedro.",
       "learningObjective": "Identificar o que caiu das mãos de Pedro.",
       "evidence": [
         "Atos 12:7"
@@ -214,7 +214,7 @@
         "c": "Não há pedido de cartas; há oração a Deus.",
         "d": "Eles oram sem parar, não se calam."
       },
-      "hint": "Leia a segunda parte do versículo.",
+      "hint": "Note o que a igreja fazia sem cessar.",
       "learningObjective": "Observar a oração da igreja.",
       "evidence": [
         "Atos 12:5"
@@ -249,7 +249,7 @@
       "feedbackWrong": {
         "default": "Comece pelo anjo e pela luz; as cadeias fecham."
       },
-      "hint": "A luz vem antes do toque.",
+      "hint": "O toque no lado é a razão de as cadeias caírem.",
       "learningObjective": "Reconhecer a sequência de Atos 12:7.",
       "evidence": [
         "Atos 12:7"
@@ -473,7 +473,7 @@
         "b": "O texto usa Então, não Jamais.",
         "c": "O texto usa Então, não Talvez."
       },
-      "hint": "Procure a palavra antes de \"as cadeias caíram\".",
+      "hint": "Note o elo entre a ordem e a queda.",
       "learningObjective": "Lembrar o marcador de resultado.",
       "evidence": [
         "Atos 12:7"
@@ -575,7 +575,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração da igreja e livramento do Senhor andam juntos"
+          "text": "Oração e livramento andam juntos"
         },
         {
           "id": "b",
@@ -667,7 +667,7 @@
         "b": "O texto fala de livrar, não de esquecer.",
         "c": "O texto fala de livrar, não de condenar."
       },
-      "hint": "Complete: \"enviou seu anjo e me ___\".",
+      "hint": "Note o que o anjo enviado fez por Pedro.",
       "learningObjective": "Lembrar o termo do livramento.",
       "evidence": [
         "Atos 12:11"

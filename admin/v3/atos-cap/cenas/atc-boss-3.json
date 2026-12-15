@@ -236,7 +236,7 @@
         "b": "Pedro é o beneficiário; a ação da igreja é orar.",
         "c": "O cárcere é o lugar; a ação é oração incessante."
       },
-      "hint": "Procure o que a igreja fazia.",
+      "hint": "A prisão continua, e Deus é o destinatário.",
       "learningObjective": "Identificar a ação da igreja.",
       "evidence": [
         "Atos 12:5"
@@ -261,7 +261,7 @@
         },
         {
           "id": "b",
-          "text": "Pelo ouro do templo"
+          "text": "Pela graça do Senhor Jesus Cristo"
         },
         {
           "id": "c",
@@ -269,17 +269,17 @@
         },
         {
           "id": "d",
-          "text": "Pela graça do Senhor Jesus Cristo"
+          "text": "Pelo ouro do templo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo",
       "feedbackCorrect": "A salvação é pela graça do Senhor Jesus, assim como eles.",
       "feedbackWrong": {
         "a": "O concílio aponta para a graça, não para a circuncisão.",
-        "b": "O texto não fala de ouro.",
-        "c": "Pedro rejeita o jugo que ninguém suportou."
+        "c": "Pedro rejeita o jugo que ninguém suportou.",
+        "d": "O texto não fala de ouro."
       },
       "hint": "Leia a frase depois de \"Antes cremos\".",
       "learningObjective": "Observar o meio da salvação no concílio.",
@@ -347,26 +347,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tribulações"
+          "text": "honras"
         },
         {
           "id": "b",
-          "text": "festas"
+          "text": "tribulações"
         },
         {
           "id": "c",
-          "text": "honras"
+          "text": "festas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por meio de muitas tribulações, é necessário entrarmos no reino de Deus",
       "feedbackCorrect": "O caminho do reino passa por muitas tribulações.",
       "feedbackWrong": {
-        "b": "Não são festas: são tribulações.",
-        "c": "Não são honras: são tribulações."
+        "a": "Não são honras: são tribulações.",
+        "c": "Não são festas: são tribulações."
       },
-      "hint": "É a palavra depois de \"muitas\".",
+      "hint": "Lembre o que acompanha o entrar no reino de Deus.",
       "learningObjective": "Lembrar a palavra concreta do caminho.",
       "evidence": [
         "Atos 14:22"
@@ -399,20 +399,20 @@
         },
         {
           "id": "b",
-          "text": "Jugo salva os gentios"
+          "text": "Mesma graça para todos"
         },
         {
           "id": "c",
-          "text": "Mesma graça para todos"
+          "text": "Jugo salva os gentios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo, assim como também eles",
       "feedbackCorrect": "A mesma graça une os povos no concílio.",
       "feedbackWrong": {
         "a": "O texto inclui \"assim como também eles\".",
-        "b": "Pedro rejeita o jugo e aponta a graça."
+        "c": "Pedro rejeita o jugo e aponta a graça."
       },
       "hint": "Compare \"nós\" e \"eles\" no versículo.",
       "learningObjective": "Ligar o versículo ao insight do bloco.",
@@ -439,20 +439,20 @@
         },
         {
           "id": "b",
-          "text": "grande número"
+          "text": "mão do Senhor"
         },
         {
           "id": "c",
-          "text": "mão do Senhor"
+          "text": "grande número"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a mão do Senhor estava com eles",
       "feedbackCorrect": "A mão do Senhor estava com eles, e muitos creram.",
       "feedbackWrong": {
         "a": "Antioquia é o lugar; a presença é a mão do Senhor.",
-        "b": "O grande número é o resultado; a presença é a mão do Senhor."
+        "c": "O grande número é o resultado; a presença é a mão do Senhor."
       },
       "hint": "Procure o que \"estava com eles\".",
       "learningObjective": "Identificar a presença de Deus na missão.",
@@ -554,24 +554,24 @@
       "options": [
         {
           "id": "a",
-          "text": "contudo"
-        },
-        {
-          "id": "b",
           "text": "igreja"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "preso"
+        },
+        {
+          "id": "c",
+          "text": "contudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pedro, portanto, estava preso; contudo, a igreja fazia orações",
       "feedbackCorrect": "\"Contudo\" marca a oração da igreja contra o cenário da prisão.",
       "feedbackWrong": {
-        "b": "A igreja ora; o marcador do contraste é \"contudo\".",
-        "c": "\"Preso\" descreve Pedro; o contraste está em \"contudo\"."
+        "a": "A igreja ora; o marcador do contraste é \"contudo\".",
+        "b": "\"Preso\" descreve Pedro; o contraste está em \"contudo\"."
       },
       "hint": "Procure a conjunção entre a prisão e a oração.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -594,29 +594,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedro exclui os gentios da salvação"
-        },
-        {
-          "id": "b",
-          "text": "O mesmo Espírito e a mesma graça confirmam os gentios"
-        },
-        {
-          "id": "c",
           "text": "Deus fez distinção e negou o Espírito aos gentios"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Pedro exclui os gentios da salvação"
+        },
+        {
+          "id": "c",
           "text": "Só o jugo da lei salva judeus e gentios"
+        },
+        {
+          "id": "d",
+          "text": "O mesmo Espírito e a mesma graça confirmam os gentios"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo, assim como também eles",
       "feedbackCorrect": "Espírito dado, sem distinção, graça comum: o concílio confirma a missão.",
       "feedbackWrong": {
-        "a": "Ele inclui: assim como também eles.",
-        "c": "Deus outorgou o Espírito também a eles.",
-        "d": "Pedro rejeita o jugo."
+        "a": "Deus outorgou o Espírito também a eles.",
+        "b": "Ele inclui: assim como também eles.",
+        "c": "Pedro rejeita o jugo."
       },
       "hint": "Junte o Espírito de 15:8 com a graça de 15:11.",
       "learningObjective": "Relacionar o concílio à missão gentílica.",
@@ -686,26 +686,26 @@
       "options": [
         {
           "id": "a",
-          "text": "distinção"
-        },
-        {
-          "id": "b",
           "text": "aliança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "promessa"
+        },
+        {
+          "id": "c",
+          "text": "distinção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não fez distinção alguma entre nós e eles",
       "feedbackCorrect": "Sem distinção: a fé purifica os corações dos dois.",
       "feedbackWrong": {
-        "b": "A palavra do texto é distinção.",
-        "c": "A palavra do texto é distinção."
+        "a": "A palavra do texto é distinção.",
+        "b": "A palavra do texto é distinção."
       },
-      "hint": "É o que Deus \"não fez\".",
+      "hint": "Os corações são purificados pela fé.",
       "learningObjective": "Lembrar a palavra da igualdade.",
       "evidence": [
         "Atos 15:9"
@@ -734,24 +734,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fechar a porta aos gregos"
-        },
-        {
-          "id": "b",
           "text": "Salvar só pela circuncisão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porta da fé aos gentios"
+        },
+        {
+          "id": "c",
+          "text": "Fechar a porta aos gregos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo, assim como também eles",
       "feedbackCorrect": "A porta da fé aberta se confirma na graça comum do concílio.",
       "feedbackWrong": {
-        "a": "Os dois textos abrem caminho aos gentios.",
-        "b": "A salvação é pela graça e pela fé."
+        "a": "A salvação é pela graça e pela fé.",
+        "c": "Os dois textos abrem caminho aos gentios."
       },
       "hint": "Pense no que Deus abriu aos gentios.",
       "learningObjective": "Relacionar a porta da fé à graça do concílio.",
@@ -794,7 +794,7 @@
         "b": "\"Eles\" são os gentios; a virada começa em \"Antes\".",
         "c": "\"Cremos\" afirma a fé; a virada está em \"Antes\"."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note a virada que recusa o jugo e afirma a graça.",
       "learningObjective": "Reconhecer o marcador da virada.",
       "evidence": [
         "Atos 15:11"
@@ -838,7 +838,7 @@
       "feedbackWrong": {
         "default": "Comece pelo livramento de Pedro; as tribulações fecham."
       },
-      "hint": "Pedro livrado vem antes da missão aos confins.",
+      "hint": "A luz até os confins atravessa as muitas tribulações.",
       "learningObjective": "Relacionar livramento, missão e perseverança.",
       "evidence": [
         "Atos 12:11",
@@ -900,20 +900,20 @@
         },
         {
           "id": "b",
-          "text": "também"
+          "text": "graça"
         },
         {
           "id": "c",
-          "text": "graça"
+          "text": "também"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo",
       "feedbackCorrect": "A graça do Senhor Jesus é o centro da igualdade.",
       "feedbackWrong": {
         "a": "\"Cremos\" é a resposta; o conteúdo é a graça.",
-        "b": "\"Também\" liga os povos; o conteúdo é a graça."
+        "c": "\"Também\" liga os povos; o conteúdo é a graça."
       },
       "hint": "É a palavra pelo quê somos salvos.",
       "learningObjective": "Tocar o termo teológico do bloco.",
@@ -944,21 +944,21 @@
         },
         {
           "id": "c",
-          "text": "O reino chega sem nenhuma tribulação"
+          "text": "A graça de Deus alcança todos os povos"
         },
         {
           "id": "d",
-          "text": "A graça de Deus alcança todos os povos"
+          "text": "O reino chega sem nenhuma tribulação"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo, assim como também eles",
       "feedbackCorrect": "De Antioquia ao concílio, a graça alcança os povos.",
       "feedbackWrong": {
         "a": "O concílio une judeus e gentios na graça.",
         "b": "A igreja ora e Pedro é livrado.",
-        "c": "Atos 14:22 fala de muitas tribulações."
+        "d": "Atos 14:22 fala de muitas tribulações."
       },
       "hint": "Junte o nome cristãos, a missão e a graça.",
       "learningObjective": "Escolher a interpretação do bloco.",
@@ -1080,20 +1080,20 @@
         },
         {
           "id": "b",
-          "text": "Salvos sem o Senhor Jesus"
+          "text": "Salvos pela fé em Jesus"
         },
         {
           "id": "c",
-          "text": "Salvos pela fé em Jesus"
+          "text": "Salvos sem o Senhor Jesus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somos salvos pela graça do Senhor Jesus Cristo",
       "feedbackCorrect": "A graça do concílio e a fé em Filipos apontam ao mesmo Senhor Jesus.",
       "feedbackWrong": {
         "a": "Os dois textos apontam para Jesus, não para o jugo.",
-        "b": "Em ambos o Senhor Jesus está no centro."
+        "c": "Em ambos o Senhor Jesus está no centro."
       },
       "hint": "Nos dois, a salvação passa pelo Senhor Jesus.",
       "learningObjective": "Ligar o concílio à fé anunciada em Filipos.",
@@ -1117,7 +1117,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ânimo"
+          "text": "cidade"
         },
         {
           "id": "b",
@@ -1125,7 +1125,7 @@
         },
         {
           "id": "c",
-          "text": "cidade"
+          "text": "ânimo"
         }
       ],
       "correctOptionId": "b",
@@ -1133,8 +1133,8 @@
       "evidenceSpan": "entrarmos no reino de Deus",
       "feedbackCorrect": "O destino é o reino de Deus, pelo caminho das tribulações.",
       "feedbackWrong": {
-        "a": "O ânimo é fortalecido; o destino é o reino de Deus.",
-        "c": "As cidades são o itinerário; o destino é o reino."
+        "a": "As cidades são o itinerário; o destino é o reino.",
+        "c": "O ânimo é fortalecido; o destino é o reino de Deus."
       },
       "hint": "Procure o que se entra no fim da frase.",
       "learningObjective": "Tocar o destino da perseverança.",

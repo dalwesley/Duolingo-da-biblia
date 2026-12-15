@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Filho"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "coração"
+          "text": "Filho"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "que clama: Aba, Pai",
       "feedbackCorrect": "O Espírito clama Aba, Pai.",
       "feedbackWrong": {
-        "a": "Filho nomeia de quem é o Espírito.",
-        "b": "Coração é onde o Espírito é enviado."
+        "a": "Coração é onde o Espírito é enviado.",
+        "b": "Filho nomeia de quem é o Espírito."
       },
       "hint": "Veja a palavra após clama.",
       "learningObjective": "Identificar o clamor do Espírito.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Escravo da lei"
+          "text": "Herdeiro de Deus"
         },
         {
           "id": "b",
@@ -253,23 +253,23 @@
         },
         {
           "id": "c",
-          "text": "Herdeiro de Deus por meio de Cristo"
+          "text": "Guarda de estações"
         },
         {
           "id": "d",
-          "text": "Guarda de estações"
+          "text": "Escravo da lei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "também é herdeiro de Deus por meio de Cristo",
       "feedbackCorrect": "Sendo filho, também é herdeiro por Cristo.",
       "feedbackWrong": {
-        "a": "Já não é escravo.",
         "b": "Servir a deuses é o passado.",
-        "d": "Guardar dias é o retorno temido."
+        "c": "Guardar dias é o retorno temido.",
+        "d": "Já não é escravo."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Sendo filho, o status segue por meio de Cristo.",
       "learningObjective": "Ver a herança do filho.",
       "evidence": [
         "Gálatas 4:7"
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gálatas 4:7, complete: já não é mais escravo, mas ___.",
-      "prompt": "Em Gálatas 4:7, complete: já não é mais escravo, mas ___.",
-      "cue": "Em Gálatas 4:7, complete: já não é mais escravo, mas ___.",
+      "question": "Em Gálatas 4:7, complete: já não é mais ___, mas filho.",
+      "prompt": "Em Gálatas 4:7, complete: já não é mais ___, mas filho.",
+      "cue": "Em Gálatas 4:7, complete: já não é mais ___, mas filho.",
       "verseRef": "Gálatas 4:7",
       "passageText": "Assim, você já não é mais escravo, mas filho; e, sendo filho, também é herdeiro de Deus por meio de Cristo.",
-      "template": "Assim, você já não é mais escravo, mas ___; e, sendo filho, também é herdeiro de Deus por meio de Cristo.",
+      "template": "Assim, você já não é mais ___, mas filho; e, sendo filho, também é herdeiro de Deus por meio de Cristo.",
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "escravo"
         },
         {
           "id": "b",
-          "text": "tempo"
+          "text": "tutor"
         },
         {
           "id": "c",
-          "text": "filho"
+          "text": "menino"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "já não é mais escravo, mas filho",
-      "feedbackCorrect": "Filho é a identidade nova.",
+      "feedbackCorrect": "Já não é escravo, mas filho.",
       "feedbackWrong": {
-        "a": "Lei é o domínio do passado.",
-        "b": "Tempo aparece na plenitude, não aqui."
+        "b": "Tutor não aparece neste versículo.",
+        "c": "Menino não é o status negado em 4:7."
       },
-      "hint": "Veja o contraste com escravo.",
+      "hint": "O status que o texto diz ter acabado.",
       "learningObjective": "Lembrar a identidade de filho.",
       "evidence": [
         "Gálatas 4:7"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Servir a deuses"
-        },
-        {
-          "id": "b",
           "text": "Espírito clama Aba, Pai"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Guardar dias e anos"
+        },
+        {
+          "id": "c",
+          "text": "Servir a deuses"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que clama: Aba, Pai",
       "feedbackCorrect": "O Espírito confirma a filiação com o clamor Aba, Pai.",
       "feedbackWrong": {
-        "a": "Servir a deuses é o passado.",
-        "c": "Guardar dias é o retorno temido."
+        "b": "Guardar dias é o retorno temido.",
+        "c": "Servir a deuses é o passado."
       },
       "hint": "Ligue o Espírito ao status de filhos.",
       "learningObjective": "Ligar o contexto ao clamor Aba.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Por serem filhos, Deus envia o Espírito que clama Aba"
+          "text": "Aba prova mérito sob a lei"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "Aba prova mérito sob a lei"
+          "text": "Por serem filhos, Deus envia o Espírito que clama Aba"
         },
         {
           "id": "d",
           "text": "Só o herdeiro merece o Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por serem filhos, Deus enviou ao nosso coração o Espírito",
       "feedbackCorrect": "A filiação precede o envio do Espírito que clama Aba.",
       "feedbackWrong": {
+        "a": "Aba não é prova de mérito da lei.",
         "b": "O Espírito confirma filhos, não escravos.",
-        "c": "Aba não é prova de mérito da lei.",
         "d": "Herdeiro segue a filiação."
       },
       "hint": "Leia a causa por serem filhos.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo envio do Filho."
       },
-      "hint": "Pense no fluxo: envio, adoção, aviso.",
+      "hint": "A plenitude do tempo não cabe em elementos fracos.",
       "learningObjective": "Ordenar envio, adoção e aviso.",
       "evidence": [
         "Gálatas 4:4–10"
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "escravidão"
+          "text": "adoção"
         },
         {
           "id": "b",
-          "text": "adoção"
+          "text": "escravidão"
         },
         {
           "id": "c",
           "text": "estação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a adoção de filhos",
       "feedbackCorrect": "Adoção nomeia o fim do resgate.",
       "feedbackWrong": {
-        "a": "Escravidão é o que termina.",
+        "b": "Escravidão é o que termina.",
         "c": "Estação aparece em 4:10."
       },
       "hint": "Veja o termo depois de recebêssemos.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito de adoção: Aba"
+          "text": "Servir a deuses"
         },
         {
           "id": "b",
-          "text": "Guardar meses e anos"
+          "text": "Espírito de adoção: Aba"
         },
         {
           "id": "c",
-          "text": "Servir a deuses"
+          "text": "Guardar meses e anos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que clama: Aba, Pai",
       "feedbackCorrect": "Ambos ligam o Espírito ao clamor Aba, Pai.",
       "feedbackWrong": {
-        "b": "Guardar dias não liga os textos.",
-        "c": "Deuses falsos são o passado."
+        "a": "Deuses falsos são o passado.",
+        "c": "Guardar dias não liga os textos."
       },
       "hint": "Compare o clamor Aba.",
       "learningObjective": "Ligar o Espírito de adoção nos dois textos.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rudimentos fracos"
+          "text": "melhor"
         },
         {
           "id": "b",
-          "text": "conhecendo"
+          "text": "rudimentos fracos"
         },
         {
           "id": "c",
-          "text": "melhor"
+          "text": "conhecendo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "rudimentos fracos e pobres",
       "feedbackCorrect": "Rudimentos fracos nomeia o retorno à escravidão.",
       "feedbackWrong": {
-        "b": "Conhecendo descreve o presente.",
-        "c": "Melhor corrige conhecendo a Deus."
+        "a": "Melhor corrige conhecendo a Deus.",
+        "c": "Conhecendo descreve o presente."
       },
       "hint": "Veja o objeto de voltando outra vez.",
       "learningObjective": "Tocar o trecho do retorno errado.",
@@ -755,15 +755,15 @@
         },
         {
           "id": "b",
-          "text": "Guardar dias completa a adoção"
-        },
-        {
-          "id": "c",
           "text": "Escravo é o status maduro"
         },
         {
+          "id": "c",
+          "text": "Guardar dias completa a adoção"
+        },
+        {
           "id": "d",
-          "text": "Somos filhos e herdeiros; voltar aos rudimentos é escravidão"
+          "text": "Filhos e herdeiros; voltar é escravidão"
         }
       ],
       "correctOptionId": "d",
@@ -772,8 +772,8 @@
       "feedbackCorrect": "Filhos e herdeiros não devem voltar aos rudimentos.",
       "feedbackWrong": {
         "a": "O Espírito vem porque são filhos.",
-        "b": "Guardar dias é o temor de Paulo.",
-        "c": "Escravo é o passado."
+        "b": "Escravo é o passado.",
+        "c": "Guardar dias é o temor de Paulo."
       },
       "hint": "Una filiação e o aviso de 4:9–11.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -845,11 +845,11 @@
         },
         {
           "id": "b",
-          "text": "escravo"
+          "text": "rudimento"
         },
         {
           "id": "c",
-          "text": "rudimento"
+          "text": "escravo"
         }
       ],
       "correctOptionId": "a",
@@ -857,8 +857,8 @@
       "evidenceSpan": "também é herdeiro de Deus por meio de Cristo",
       "feedbackCorrect": "Herdeiro completa a identidade do filho.",
       "feedbackWrong": {
-        "b": "Escravo é o que deixou de ser.",
-        "c": "Rudimento é o retorno temido."
+        "b": "Rudimento é o retorno temido.",
+        "c": "Escravo é o que deixou de ser."
       },
       "hint": "Veja o que o filho também é.",
       "learningObjective": "Lembrar o termo herdeiro.",
@@ -889,24 +889,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Guardar estações"
+          "text": "Adoção de filhos"
         },
         {
           "id": "b",
-          "text": "Deuses que não são"
+          "text": "Guardar estações"
         },
         {
           "id": "c",
-          "text": "Adoção de filhos"
+          "text": "Deuses que não são"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a adoção de filhos",
       "feedbackCorrect": "Ambos apontam a adoção como filhos.",
       "feedbackWrong": {
-        "a": "Estações não ligam os textos.",
-        "b": "Deuses falsos são o passado."
+        "b": "Estações não ligam os textos.",
+        "c": "Deuses falsos são o passado."
       },
       "hint": "Compare o tema da adoção.",
       "learningObjective": "Ligar a adoção nos dois textos.",

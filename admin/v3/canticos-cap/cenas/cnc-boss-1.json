@@ -186,7 +186,7 @@
       "feedbackWrong": {
         "false": "Releia 4:7: não há defeito."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o que ele nega existir na amada.",
       "learningObjective": "Observar o elogio sem defeito.",
       "evidence": [
         "Cantares 4:7"
@@ -247,7 +247,7 @@
       "options": [
         {
           "id": "a",
-          "text": "À torre de Davi"
+          "text": "Ao monte da mirra"
         },
         {
           "id": "b",
@@ -255,11 +255,11 @@
         },
         {
           "id": "c",
-          "text": "Ao monte da mirra"
+          "text": "À torre de Davi"
         },
         {
           "id": "d",
-          "text": "Às éguas dos carros de Faraó"
+          "text": "Às éguas de Faraó"
         }
       ],
       "correctOptionId": "d",
@@ -267,9 +267,9 @@
       "evidenceSpan": "às éguas dos carros de Faraó",
       "feedbackCorrect": "A comparação é com as éguas de Faraó.",
       "feedbackWrong": {
-        "a": "Torre está em 4:4.",
+        "a": "Mirra está em 4:6.",
         "b": "Colunas de fumo estão em 3:6.",
-        "c": "Mirra está em 4:6."
+        "c": "Torre está em 4:4."
       },
       "hint": "Leia a comparação do versículo.",
       "learningObjective": "Reconhecer a comparação inicial.",
@@ -315,7 +315,7 @@
       "feedbackWrong": {
         "default": "Comece por toda formosa; defeito fecha."
       },
-      "hint": "Siga formosa → amada → defeito.",
+      "hint": "Note a formosura inteira da amada sem mácula.",
       "learningObjective": "Seguir a ordem do elogio.",
       "evidence": [
         "Cantares 4:7"
@@ -337,7 +337,7 @@
       "options": [
         {
           "id": "a",
-          "text": "colheita"
+          "text": "desposório"
         },
         {
           "id": "b",
@@ -345,16 +345,16 @@
         },
         {
           "id": "c",
-          "text": "desposório"
+          "text": "colheita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "no dia do seu desposório",
       "feedbackCorrect": "É o dia do desposório.",
       "feedbackWrong": {
-        "a": "O texto diz desposório.",
-        "b": "O texto diz desposório."
+        "b": "O texto diz desposório.",
+        "c": "O texto diz desposório."
       },
       "hint": "Veja o dia da alegria.",
       "learningObjective": "Lembrar o desposório.",
@@ -389,20 +389,20 @@
         },
         {
           "id": "b",
-          "text": "Esconder o elogio"
+          "text": "Nomear sem reserva"
         },
         {
           "id": "c",
-          "text": "Nomear sem reserva"
+          "text": "Esconder o elogio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tu és toda formosa, amada minha",
       "feedbackCorrect": "O elogio completo nomeia e celebra.",
       "feedbackWrong": {
         "a": "Há nomeação clara.",
-        "b": "Há celebração aberta."
+        "c": "Há celebração aberta."
       },
       "hint": "Veja o tom do versículo.",
       "learningObjective": "Ligar o contexto ao nomear.",
@@ -425,24 +425,24 @@
       "options": [
         {
           "id": "a",
-          "text": "montes"
+          "text": "outeiros"
         },
         {
           "id": "b",
-          "text": "meu amado"
+          "text": "montes"
         },
         {
           "id": "c",
-          "text": "outeiros"
+          "text": "meu amado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A voz do meu amado",
       "feedbackCorrect": "A voz do meu amado: a presença se anuncia antes de chegar.",
       "feedbackWrong": {
-        "a": "\"Montes\" é o cenário do salto, não de quem fala.",
-        "c": "\"Outeiros\" também descreve o caminho, não a voz."
+        "a": "\"Outeiros\" também descreve o caminho, não a voz.",
+        "b": "\"Montes\" é o cenário do salto, não de quem fala."
       },
       "hint": "Veja o início do versículo.",
       "learningObjective": "Tocar o convite e vem.",
@@ -488,7 +488,7 @@
       "feedbackWrong": {
         "default": "Comece por Levanta-te; vem fecha."
       },
-      "hint": "Siga levantar → formosa → vem.",
+      "hint": "Note a querida formosa dentro do chamado para vir.",
       "learningObjective": "Ordenar o chamado do amado.",
       "evidence": [
         "Cantares 2:10"
@@ -584,11 +584,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião contempla o dia do desposório com alegria"
+          "text": "A coroa é escondida da mãe"
         },
         {
           "id": "b",
-          "text": "A coroa é escondida da mãe"
+          "text": "O amor deve ficar só no esconderijo"
         },
         {
           "id": "c",
@@ -596,17 +596,17 @@
         },
         {
           "id": "d",
-          "text": "O amor deve ficar só no esconderijo"
+          "text": "Sião contempla o desposório com alegria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "no dia do seu desposório, no dia da alegria do seu coração",
       "feedbackCorrect": "Há chamada pública e alegria compartilhada.",
       "feedbackWrong": {
-        "b": "A mãe pôs a coroa.",
-        "c": "Há filhas de Sião.",
-        "d": "Há saída e contemplação."
+        "a": "A mãe pôs a coroa.",
+        "b": "Há saída e contemplação.",
+        "c": "Há filhas de Sião."
       },
       "hint": "Veja quem contempla e o que celebra.",
       "learningObjective": "Relacionar desposório e público.",
@@ -652,7 +652,7 @@
       "feedbackWrong": {
         "default": "Comece pelo nomear; o cortejo fecha."
       },
-      "hint": "Siga nomear → chamar → celebrar.",
+      "hint": "Note a beleza nomeada e a voz na festa pública.",
       "learningObjective": "Ordenar a estrutura do bloco.",
       "evidence": [
         "Cantares 1:15",
@@ -676,7 +676,7 @@
       "options": [
         {
           "id": "a",
-          "text": "doze"
+          "text": "mil"
         },
         {
           "id": "b",
@@ -684,7 +684,7 @@
         },
         {
           "id": "c",
-          "text": "mil"
+          "text": "doze"
         }
       ],
       "correctOptionId": "b",
@@ -764,24 +764,24 @@
       "options": [
         {
           "id": "a",
-          "text": "perfumes"
+          "text": "especiarias"
         },
         {
           "id": "b",
-          "text": "teu amor"
+          "text": "perfumes"
         },
         {
           "id": "c",
-          "text": "especiarias"
+          "text": "teu amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mais precioso é o teu amor do que o vinho",
       "feedbackCorrect": "O amor supera o vinho.",
       "feedbackWrong": {
-        "a": "Perfumes são elogiados à parte.",
-        "c": "Especiarias fecham a comparação dos aromas."
+        "a": "Especiarias fecham a comparação dos aromas.",
+        "b": "Perfumes são elogiados à parte."
       },
       "hint": "Veja o que é mais precioso.",
       "learningObjective": "Tocar o amor mais precioso.",
@@ -827,7 +827,7 @@
       "feedbackWrong": {
         "default": "Comece pelo amor; o vinho fecha."
       },
-      "hint": "Siga amor → precioso → vinho.",
+      "hint": "Compare o amor dela com o valor do vinho.",
       "learningObjective": "Ordenar a comparação do amor.",
       "evidence": [
         "Cantares 4:10"
@@ -883,24 +883,24 @@
       "options": [
         {
           "id": "a",
-          "text": "único olhar"
+          "text": "Líbano"
         },
         {
           "id": "b",
-          "text": "leopardos"
+          "text": "único olhar"
         },
         {
           "id": "c",
-          "text": "Líbano"
+          "text": "leopardos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "capturaste-me com um único olhar teu",
       "feedbackCorrect": "Um único olhar capturou o coração.",
       "feedbackWrong": {
-        "b": "Leopardos estão em 4:8.",
-        "c": "Líbano está em 4:8."
+        "a": "Líbano está em 4:8.",
+        "c": "Leopardos estão em 4:8."
       },
       "hint": "Veja com o que ela o capturou.",
       "learningObjective": "Sustentar o poder do olhar.",
@@ -927,25 +927,25 @@
         },
         {
           "id": "b",
-          "text": "O amor fiel cala toda beleza"
+          "text": "O amor fiel vê, nomeia e celebra o outro"
         },
         {
           "id": "c",
-          "text": "O amor fiel evita qualquer elogio"
+          "text": "O amor fiel cala toda beleza"
         },
         {
           "id": "d",
-          "text": "O amor fiel vê, nomeia e celebra o outro"
+          "text": "O amor fiel evita qualquer elogio"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tu és toda formosa, amada minha, e em ti não há defeito",
       "feedbackCorrect": "Nomeação, tempo, cortejo e elogio sustentam essa leitura.",
       "feedbackWrong": {
         "a": "Há conjuro do tempo e cortejo.",
-        "b": "Há muitos elogios.",
-        "c": "Há celebração clara."
+        "c": "Há muitos elogios.",
+        "d": "Há celebração clara."
       },
       "hint": "Una nomear, tempo e celebrar.",
       "learningObjective": "Escolher a interpretação do bloco.",
@@ -991,7 +991,7 @@
       "feedbackWrong": {
         "default": "Comece pelo nomear; o vinho fecha."
       },
-      "hint": "Siga nomear → olhar → valor.",
+      "hint": "Repare no olhar que arrebata e no valor do amor.",
       "learningObjective": "Ver o encadeamento do elogio.",
       "evidence": [
         "Cantares 4:7–10"
@@ -1013,24 +1013,24 @@
       "options": [
         {
           "id": "a",
-          "text": "gazela"
-        },
-        {
-          "id": "b",
           "text": "torre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "noiva"
+        },
+        {
+          "id": "c",
+          "text": "gazela"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ó minha noiva",
       "feedbackCorrect": "O termo do convite é noiva.",
       "feedbackWrong": {
-        "a": "Gazela está em 4:5.",
-        "b": "Torre está em 4:4."
+        "a": "Torre está em 4:4.",
+        "c": "Gazela está em 4:5."
       },
       "hint": "Veja o vocativo do Líbano.",
       "learningObjective": "Lembrar o termo noiva.",
@@ -1101,24 +1101,24 @@
       "options": [
         {
           "id": "a",
-          "text": "olhos"
-        },
-        {
-          "id": "b",
           "text": "és formosa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pombas"
+        },
+        {
+          "id": "c",
+          "text": "olhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eis que tu és formosa, ó querida minha, eis que tu és formosa",
       "feedbackCorrect": "A repetição está em és formosa.",
       "feedbackWrong": {
-        "a": "Olhos recebem a comparação.",
-        "c": "Pombas descrevem os olhos."
+        "b": "Pombas descrevem os olhos.",
+        "c": "Olhos recebem a comparação."
       },
       "hint": "Ache o que se repete.",
       "learningObjective": "Tocar a repetição do elogio.",
@@ -1164,7 +1164,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta; o desposório fecha."
       },
-      "hint": "Siga pergunta → liteira → desposório.",
+      "hint": "Repare na liteira dos valentes sob o olhar de Sião.",
       "learningObjective": "Ordenar o cortejo público.",
       "evidence": [
         "Cantares 3:6–11"

@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedro"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "Pedro"
         },
         {
           "id": "c",
           "text": "meu irmão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pedro, aproximando-se, lhe perguntou",
       "feedbackCorrect": "Pedro é quem se aproxima e pergunta até quantas vezes perdoar.",
       "feedbackWrong": {
-        "b": "Senhor é o tratamento dado a Jesus, não quem faz a pergunta.",
+        "a": "Senhor é o tratamento dado a Jesus, não quem faz a pergunta.",
         "c": "Meu irmão é o tema da pergunta, não quem a faz."
       },
       "hint": "Veja o nome no começo, antes da pergunta.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que fosse vendido com a família e os bens"
-        },
-        {
-          "id": "b",
           "text": "Que o conservo fosse solto sem pagamento"
         },
         {
+          "id": "b",
+          "text": "Que fosse vendido com a família e os bens"
+        },
+        {
           "id": "c",
-          "text": "Que Pedro pagasse os dez mil talentos"
+          "text": "Que a dívida fosse cancelada na mesma hora"
         },
         {
           "id": "d",
-          "text": "Que a dívida fosse cancelada na mesma hora"
+          "text": "Que Pedro pagasse os dez mil talentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ordenou que fosse vendido, juntamente com a mulher, os filhos e tudo quanto possuía",
       "feedbackCorrect": "Sem ter com que pagar, a ordem foi vender o servo com a família e os bens.",
       "feedbackWrong": {
-        "b": "O conservo ainda não está na cena. A ordem é vender o servo.",
-        "c": "Pedro não entra no pagamento. A ordem recai sobre o servo.",
-        "d": "O perdão vem depois. Neste versículo a ordem é vender."
+        "a": "O conservo ainda não está na cena. A ordem é vender o servo.",
+        "c": "O perdão vem depois. Neste versículo a ordem é vender.",
+        "d": "Pedro não entra no pagamento. A ordem recai sobre o servo."
       },
       "hint": "Leia a ordem que vem depois de não ter com que pagar.",
       "learningObjective": "Observar a ordem dada quando o servo não podia pagar.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "calado"
-        },
-        {
-          "id": "b",
           "text": "paciente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "severo"
+        },
+        {
+          "id": "c",
+          "text": "calado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Sê paciente comigo",
       "feedbackCorrect": "Prostrado, o servo pede paciência e promete pagar tudo.",
       "feedbackWrong": {
-        "a": "O pedido não é silêncio. Ele roga tempo para pagar tudo.",
-        "c": "Ele não pede rigor. O pedido é paciência para poder pagar."
+        "b": "Ele não pede rigor. O pedido é paciência para poder pagar.",
+        "c": "O pedido não é silêncio. Ele roga tempo para pagar tudo."
       },
       "hint": "Olhe a primeira palavra do rogo do servo.",
       "learningObjective": "Lembrar o que o servo roga ao senhor.",
@@ -379,11 +379,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Prisão até saldar a dívida"
+          "text": "Venda da família do servo"
         },
         {
           "id": "b",
-          "text": "Venda da família do servo"
+          "text": "Prisão até saldar a dívida"
         },
         {
           "id": "c",
@@ -395,8 +395,8 @@
       "evidenceSpan": "mas até setenta vezes sete",
       "feedbackCorrect": "Jesus não fecha o perdão nas sete vezes que Pedro sugeriu.",
       "feedbackWrong": {
-        "a": "A prisão vem no fim. Aqui Jesus fala do alcance do perdão.",
-        "b": "A venda da família está na parábola, não nesta resposta."
+        "a": "A venda da família está na parábola, não nesta resposta.",
+        "b": "A prisão vem no fim. Aqui Jesus fala do alcance do perdão."
       },
       "hint": "Compare o número de Pedro com o da resposta.",
       "learningObjective": "Ligar a resposta de Jesus à conta de sete vezes.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Saindo"
+          "text": "denários"
         },
         {
           "id": "b",
@@ -462,7 +462,7 @@
         },
         {
           "id": "c",
-          "text": "denários"
+          "text": "Saindo"
         }
       ],
       "correctOptionId": "b",
@@ -470,8 +470,8 @@
       "evidenceSpan": "Saindo, porém, aquele servo",
       "feedbackCorrect": "Porém marca a virada: o servo perdoado passa a cobrar.",
       "feedbackWrong": {
-        "a": "Saindo indica a saída. O contraste está na palavra seguinte.",
-        "c": "Denários nomeia o valor. Não marca o contraste."
+        "a": "Denários nomeia o valor. Não marca o contraste.",
+        "c": "Saindo indica a saída. O contraste está na palavra seguinte."
       },
       "hint": "Procure a palavra curta entre vírgulas.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na cena.",
@@ -498,25 +498,25 @@
         },
         {
           "id": "b",
-          "text": "O servo aceita esperar e cancela a dívida pequena"
-        },
-        {
-          "id": "c",
           "text": "O servo recusa o pedido e manda prender o companheiro"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O rei paga os cem denários no lugar do servo"
+        },
+        {
+          "id": "d",
+          "text": "O servo aceita esperar e cancela a dívida pequena"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não quis; antes, afastando-se, lançou-o na prisão",
       "feedbackCorrect": "O companheiro pede espera, mas o servo não quer e o prende.",
       "feedbackWrong": {
         "a": "Quem implora é o companheiro. Quem prende é o servo.",
-        "b": "O texto diz o contrário: ele não quis e lançou o outro na prisão.",
-        "d": "O rei não age aqui. Quem recusa e prende é o servo."
+        "c": "O rei não age aqui. Quem recusa e prende é o servo.",
+        "d": "O texto diz o contrário: ele não quis e lançou o outro na prisão."
       },
       "hint": "Leia o que o servo faz depois do pedido de paciência.",
       "learningObjective": "Relacionar o pedido do companheiro com a recusa do servo.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "perdoou"
-        },
-        {
-          "id": "b",
           "text": "cobrou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dobrou"
+        },
+        {
+          "id": "c",
+          "text": "perdoou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "perdoou a dívida",
       "feedbackCorrect": "Movido de compaixão, o senhor dispensa o servo e perdoa a dívida.",
       "feedbackWrong": {
-        "b": "Ele não cobra essa dívida. O verbo do versículo é perdoar.",
-        "c": "A dívida não é dobrada. O senhor a perdoa."
+        "a": "Ele não cobra essa dívida. O verbo do versículo é perdoar.",
+        "b": "A dívida não é dobrada. O senhor a perdoa."
       },
       "hint": "Olhe o verbo que vem logo depois de dispensou.",
       "learningObjective": "Compreender o que a compaixão produz na dívida.",
@@ -638,11 +638,11 @@
         },
         {
           "id": "b",
-          "text": "Limite fechado em sete"
+          "text": "Cobrança da dívida pequena"
         },
         {
           "id": "c",
-          "text": "Cobrança da dívida pequena"
+          "text": "Limite fechado em sete"
         }
       ],
       "correctOptionId": "a",
@@ -650,8 +650,8 @@
       "evidenceSpan": "perdoou a dívida",
       "feedbackCorrect": "Os dois textos unem o perdão recebido ao perdão oferecido.",
       "feedbackWrong": {
-        "b": "Sete vezes é a conta de Pedro. Colossenses fala em perdoar como o Senhor.",
-        "c": "A cobrança vem depois. A ponte é o perdão, não a cobrança."
+        "b": "A cobrança vem depois. A ponte é o perdão, não a cobrança.",
+        "c": "Sete vezes é a conta de Pedro. Colossenses fala em perdoar como o Senhor."
       },
       "hint": "Leia em Colossenses a comparação no fim do versículo.",
       "learningObjective": "Relacionar o perdão do rei ao perdão de que fala Colossenses.",
@@ -710,23 +710,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Não te digo"
+          "text": "setenta vezes sete"
         },
         {
           "id": "b",
-          "text": "setenta vezes sete"
+          "text": "Não te digo"
         },
         {
           "id": "c",
           "text": "sete vezes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas até setenta vezes sete",
       "feedbackCorrect": "O alcance indicado é setenta vezes sete, não a conta de Pedro.",
       "feedbackWrong": {
-        "a": "Não te digo abre a recusa. O alcance vem em seguida.",
+        "b": "Não te digo abre a recusa. O alcance vem em seguida.",
         "c": "Sete vezes é a conta recusada, não o alcance indicado."
       },
       "hint": "Olhe o número que fica depois da recusa.",
@@ -750,11 +750,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei só perdoou pela promessa de pagar tudo"
+          "text": "Quem foi perdoado deve misericórdia ao outro"
         },
         {
           "id": "b",
-          "text": "Sete vezes já bastam para cumprir a resposta"
+          "text": "O rei só perdoou pela promessa de pagar tudo"
         },
         {
           "id": "c",
@@ -762,17 +762,17 @@
         },
         {
           "id": "d",
-          "text": "Quem foi perdoado deve misericórdia ao outro"
+          "text": "Sete vezes já bastam para cumprir a resposta"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "movido de compaixão, o dispensou e perdoou a dívida",
       "feedbackCorrect": "Ele foi perdoado por compaixão. Cobrar o outro destoa desse gesto.",
       "feedbackWrong": {
-        "a": "O motivo nomeado é a compaixão, não a promessa de pagar.",
-        "b": "Jesus já havia recusado parar em sete vezes.",
-        "c": "O porém não autoriza a cobrança. Ele marca a virada depois do perdão."
+        "b": "O motivo nomeado é a compaixão, não a promessa de pagar.",
+        "c": "O porém não autoriza a cobrança. Ele marca a virada depois do perdão.",
+        "d": "Jesus já havia recusado parar em sete vezes."
       },
       "hint": "Compare o motivo do perdão com o gesto que vem depois.",
       "learningObjective": "Escolher a leitura que o perdão e o porém sustentam.",
@@ -841,7 +841,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "compaixão"
         },
         {
           "id": "b",
@@ -849,16 +849,16 @@
         },
         {
           "id": "c",
-          "text": "compaixão"
+          "text": "ira"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "movido de compaixão",
       "feedbackCorrect": "O senhor perdoa porque é movido de compaixão, não por pagamento.",
       "feedbackWrong": {
-        "a": "O texto não fala em ira. O motivo nomeado é a compaixão.",
-        "b": "Não há medo no relato. A palavra do motivo é compaixão."
+        "b": "Não há medo no relato. A palavra do motivo é compaixão.",
+        "c": "O texto não fala em ira. O motivo nomeado é a compaixão."
       },
       "hint": "Olhe o motivo nomeado antes de ele dispensar o servo.",
       "learningObjective": "Lembrar o termo que explica por que o senhor perdoa.",
@@ -889,24 +889,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Compaixão com o conservo"
-        },
-        {
-          "id": "b",
           "text": "Perdão só até sete"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Venda de mulher e filhos"
+        },
+        {
+          "id": "c",
+          "text": "Compaixão com o conservo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "encontrou um dos conservos que lhe devia cem denários",
       "feedbackCorrect": "O rei lembra a compaixão que faltou com o conservo.",
       "feedbackWrong": {
-        "b": "Sete vezes é a conta de Pedro. O rei fala do conservo.",
-        "c": "A venda ocorreu antes do perdão. A ponte é o conservo."
+        "a": "Sete vezes é a conta de Pedro. O rei fala do conservo.",
+        "b": "A venda ocorreu antes do perdão. A ponte é o conservo."
       },
       "hint": "Leia a pergunta do rei sobre o outro servo.",
       "learningObjective": "Ligar a cobrança do servo à compaixão que o rei exige.",

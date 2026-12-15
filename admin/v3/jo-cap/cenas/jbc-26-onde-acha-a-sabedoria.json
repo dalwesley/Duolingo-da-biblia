@@ -192,24 +192,24 @@
       "options": [
         {
           "id": "a",
-          "text": "temor do Senhor"
+          "text": "entendimento"
         },
         {
           "id": "b",
-          "text": "afastar-se"
+          "text": "temor do Senhor"
         },
         {
           "id": "c",
-          "text": "entendimento"
+          "text": "afastar-se"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o temor do Senhor é a sabedoria",
       "feedbackCorrect": "A sabedoria é o temor do Senhor.",
       "feedbackWrong": {
-        "b": "Faz parte do entendimento.",
-        "c": "É o segundo termo; a sabedoria é o temor."
+        "a": "É o segundo termo; a sabedoria é o temor.",
+        "c": "Faz parte do entendimento."
       },
       "hint": "Início da declaração.",
       "learningObjective": "Tocar a definição da sabedoria.",
@@ -232,28 +232,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "As aves do céu"
         },
         {
           "id": "b",
-          "text": "Todo vivente"
+          "text": "Deus"
         },
         {
           "id": "c",
-          "text": "As aves do céu"
+          "text": "Todo vivente"
         },
         {
           "id": "d",
           "text": "O abismo sozinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é Ele quem conhece o seu lugar",
       "feedbackCorrect": "Só Deus conhece o lugar.",
       "feedbackWrong": {
-        "b": "Está oculta aos viventes.",
-        "c": "Está encoberta às aves.",
+        "a": "Está encoberta às aves.",
+        "c": "Está oculta aos viventes.",
         "d": "O abismo só ouviu a fama."
       },
       "hint": "Quem compreende o caminho.",
@@ -326,11 +326,11 @@
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "vento"
         },
         {
           "id": "c",
-          "text": "vento"
+          "text": "ouro"
         }
       ],
       "correctOptionId": "a",
@@ -338,8 +338,8 @@
       "evidenceSpan": "o temor do Senhor é a sabedoria",
       "feedbackCorrect": "A palavra-chave é temor.",
       "feedbackWrong": {
-        "b": "Não há ouro neste versículo.",
-        "c": "Vento aparece em 28:25."
+        "b": "Vento aparece em 28:25.",
+        "c": "Não há ouro neste versículo."
       },
       "hint": "Antes de \"do Senhor\".",
       "learningObjective": "Lembrar a palavra concreta.",
@@ -374,11 +374,11 @@
         },
         {
           "id": "b",
-          "text": "Sabedoria que se compra"
+          "text": "Sabedoria das aves"
         },
         {
           "id": "c",
-          "text": "Sabedoria das aves"
+          "text": "Sabedoria que se compra"
         }
       ],
       "correctOptionId": "a",
@@ -386,8 +386,8 @@
       "evidenceSpan": "o temor do Senhor é a sabedoria",
       "feedbackCorrect": "O temor é o caminho declarado.",
       "feedbackWrong": {
-        "b": "O texto não ensina compra.",
-        "c": "Está encoberta às aves."
+        "b": "Está encoberta às aves.",
+        "c": "O texto não ensina compra."
       },
       "hint": "Pense na declaração final.",
       "learningObjective": "Ligar o versículo ao insight.",
@@ -424,7 +424,7 @@
       "feedbackWrong": {
         "false": "Releia o início de 28:21."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Note de quem a sabedoria fica fora do alcance.",
       "learningObjective": "Ver a relação de causa.",
       "evidence": [
         "Jó 28:21"
@@ -449,11 +449,11 @@
         },
         {
           "id": "b",
-          "text": "oculta"
+          "text": "vivente"
         },
         {
           "id": "c",
-          "text": "vivente"
+          "text": "oculta"
         }
       ],
       "correctOptionId": "a",
@@ -461,8 +461,8 @@
       "evidenceSpan": "Porque está oculta aos olhos de todo vivente",
       "feedbackCorrect": "\"Porque\" marca a causa.",
       "feedbackWrong": {
-        "b": "É o estado; o marcador é \"Porque\".",
-        "c": "É o sujeito da ocultação."
+        "b": "É o sujeito da ocultação.",
+        "c": "É o estado; o marcador é \"Porque\"."
       },
       "hint": "Primeira palavra.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -485,11 +485,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele conhece o lugar porque perscruta a terra"
+          "text": "Conhece o lugar ao perscrutar"
         },
         {
           "id": "b",
-          "text": "Ele ignora o caminho da sabedoria"
+          "text": "O abismo ensina Deus"
         },
         {
           "id": "c",
@@ -497,7 +497,7 @@
         },
         {
           "id": "d",
-          "text": "O abismo ensina Deus"
+          "text": "Ele ignora o caminho da sabedoria"
         }
       ],
       "correctOptionId": "a",
@@ -505,9 +505,9 @@
       "evidenceSpan": "Porque Ele perscruta até os confins da terra",
       "feedbackCorrect": "Conhecer e perscrutar se ligam.",
       "feedbackWrong": {
-        "b": "Ele compreende o caminho.",
+        "b": "O abismo só ouviu a fama.",
         "c": "Está encoberta às aves.",
-        "d": "O abismo só ouviu a fama."
+        "d": "Ele compreende o caminho."
       },
       "hint": "Una 28:23 e 28:24.",
       "learningObjective": "Compreender causa e conhecimento.",
@@ -578,7 +578,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Talvez"
         },
         {
           "id": "b",
@@ -586,18 +586,18 @@
         },
         {
           "id": "c",
-          "text": "Talvez"
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, Ele a viu, a manifestou",
       "feedbackCorrect": "\"Então\" marca o resultado da ação divina.",
       "feedbackWrong": {
-        "b": "Não há \"Nunca\".",
-        "c": "O marcador é \"Então\"."
+        "a": "O marcador é \"Então\".",
+        "b": "Não há \"Nunca\"."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Note o marco de tempo da ação dele.",
       "learningObjective": "Lembrar o marcador de sequência.",
       "evidence": [
         "Jó 28:27"
@@ -626,24 +626,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor é o princípio"
-        },
-        {
-          "id": "b",
           "text": "Festa da colheita"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Trono dos anjos"
+        },
+        {
+          "id": "c",
+          "text": "Temor é o princípio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o temor do Senhor é a sabedoria",
       "feedbackCorrect": "Ambos ligam temor do Senhor e sabedoria.",
       "feedbackWrong": {
-        "b": "Não há colheita neste paralelo.",
-        "c": "Não há trono neste cruzamento."
+        "a": "Não há colheita neste paralelo.",
+        "b": "Não há trono neste cruzamento."
       },
       "hint": "Compare o temor do Senhor.",
       "learningObjective": "Cruzar o princípio da sabedoria.",
@@ -701,7 +701,7 @@
       "options": [
         {
           "id": "a",
-          "text": "afastar-se do mal"
+          "text": "Eis que"
         },
         {
           "id": "b",
@@ -709,16 +709,16 @@
         },
         {
           "id": "c",
-          "text": "Eis que"
+          "text": "afastar-se do mal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o afastar-se do mal é o entendimento",
       "feedbackCorrect": "O entendimento é afastar-se do mal.",
       "feedbackWrong": {
-        "b": "É a sabedoria; o entendimento é o afastamento.",
-        "c": "Abre a frase."
+        "a": "Abre a frase.",
+        "b": "É a sabedoria; o entendimento é o afastamento."
       },
       "hint": "Segunda metade do versículo.",
       "learningObjective": "Tocar a evidência do entendimento.",
@@ -741,11 +741,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria vem de Deus e começa no temor"
+          "text": "Sabedoria mora no abismo"
         },
         {
           "id": "b",
-          "text": "Sabedoria mora no abismo"
+          "text": "Sabedoria vem de Deus e começa no temor"
         },
         {
           "id": "c",
@@ -756,12 +756,12 @@
           "text": "Aves revelam o caminho completo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o temor do Senhor é a sabedoria",
       "feedbackCorrect": "Oculamento, conhecimento divino e declaração se unem.",
       "feedbackWrong": {
-        "b": "O abismo só ouviu a fama.",
+        "a": "O abismo só ouviu a fama.",
         "c": "Está oculta aos viventes.",
         "d": "Está encoberta às aves."
       },
@@ -881,24 +881,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedir sabedoria a Deus"
-        },
-        {
-          "id": "b",
           "text": "Comprar com ouro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Consultar o abismo"
+        },
+        {
+          "id": "c",
+          "text": "Pedir sabedoria a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus compreende o seu caminho",
       "feedbackCorrect": "Só Deus conhece; Tiago manda pedir a Ele.",
       "feedbackWrong": {
-        "b": "Não há compra neste paralelo.",
-        "c": "O abismo não a possui."
+        "a": "Não há compra neste paralelo.",
+        "b": "O abismo não a possui."
       },
       "hint": "Pense em quem tem a sabedoria.",
       "learningObjective": "Cruzar a fonte da sabedoria.",

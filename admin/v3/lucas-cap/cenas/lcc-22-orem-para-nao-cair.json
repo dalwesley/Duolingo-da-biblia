@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "do céu"
+          "text": "um anjo"
         },
         {
           "id": "b",
-          "text": "um anjo"
+          "text": "do céu"
         },
         {
           "id": "c",
           "text": "o confortava"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "apareceu um anjo do céu que o confortava",
       "feedbackCorrect": "Quem aparece e conforta Jesus é um anjo vindo do céu.",
       "feedbackWrong": {
-        "a": "Isso diz de onde ele veio, não quem apareceu.",
+        "b": "Isso diz de onde ele veio, não quem apareceu.",
         "c": "Isso é a ação, não quem chegou até Jesus."
       },
       "hint": "Procure o sujeito que aparece nesse versículo.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O silêncio do anjo diante do cálice"
+          "text": "A vontade do Pai, acima da dele"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "A vontade do Pai, acima da dele"
+          "text": "A vontade dele, acima da do Pai"
         },
         {
           "id": "d",
-          "text": "A vontade dele, acima da do Pai"
+          "text": "O silêncio do anjo diante do cálice"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se faça a minha vontade, mas a tua",
       "feedbackCorrect": "O pedido termina na vontade do Pai, não na dele.",
       "feedbackWrong": {
-        "a": "O anjo aparece depois para confortar, não para se calar.",
         "b": "Quem se afasta é Jesus. O versículo não pede a saída deles.",
-        "d": "O texto inverte isso. Não a vontade dele, mas a do Pai."
+        "c": "O texto inverte isso. Não a vontade dele, mas a do Pai.",
+        "d": "O anjo aparece depois para confortar, não para se calar."
       },
       "hint": "Leia o fechamento da oração, depois do cálice.",
       "learningObjective": "Reconhecer a quem Jesus entrega a decisão na oração.",
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "água"
+          "text": "sangue"
         },
         {
           "id": "c",
-          "text": "sangue"
+          "text": "água"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como gotas de sangue",
       "feedbackCorrect": "Na agonia, o suor se tornou como gotas de sangue sobre a terra.",
       "feedbackWrong": {
         "a": "Lágrimas não aparecem aqui. O texto fala em gotas de sangue.",
-        "b": "O versículo não fala em água. O suor virou como gotas de sangue."
+        "c": "O versículo não fala em água. O suor virou como gotas de sangue."
       },
       "hint": "Veja no que o suor se transformou.",
       "learningObjective": "Lembrar a imagem concreta do suor de Jesus na agonia.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Conforto trazido pelo anjo"
+          "text": "Subida habitual ao monte"
         },
         {
           "id": "c",
-          "text": "Subida habitual ao monte"
+          "text": "Conforto trazido pelo anjo"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Orem para que não caiam em tentação",
       "feedbackCorrect": "O pedido de oração prepara os discípulos para a hora que vem.",
       "feedbackWrong": {
-        "b": "O anjo aparece mais adiante. Aqui Jesus fala com os discípulos.",
-        "c": "O hábito do monte está no versículo anterior, não neste pedido."
+        "b": "O hábito do monte está no versículo anterior, não neste pedido.",
+        "c": "O anjo aparece mais adiante. Aqui Jesus fala com os discípulos."
       },
       "hint": "Ligue o pedido de Jesus ao momento que se aproxima.",
       "learningObjective": "Ligar o pedido de oração à hora difícil que se aproxima.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "quiseres"
+          "text": "entretanto"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "entretanto"
+          "text": "quiseres"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "entretanto, não se faça a minha vontade",
       "feedbackCorrect": "Entretanto marca a virada. O pedido cede à vontade do Pai.",
       "feedbackWrong": {
-        "a": "Quiseres abre a condição inicial. A virada vem mais adiante.",
-        "b": "Afasta é o pedido em si. A virada aparece depois do cálice."
+        "b": "Afasta é o pedido em si. A virada aparece depois do cálice.",
+        "c": "Quiseres abre a condição inicial. A virada vem mais adiante."
       },
       "hint": "Busque a palavra que fica entre o cálice e o não.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na oração.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A oração começa somente após a queda"
+          "text": "O anjo ora no lugar dos discípulos"
         },
         {
           "id": "b",
@@ -506,11 +506,11 @@
         },
         {
           "id": "c",
-          "text": "O anjo ora no lugar dos discípulos"
+          "text": "O sono funciona como fuga da tentação"
         },
         {
           "id": "d",
-          "text": "O sono funciona como fuga da tentação"
+          "text": "A oração começa somente após a queda"
         }
       ],
       "correctOptionId": "b",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Orem para que não caiam em tentação",
       "feedbackCorrect": "Jesus liga a oração a um fim. Não cair em tentação.",
       "feedbackWrong": {
-        "a": "O texto não põe a oração depois da queda. Ela existe para evitá-la.",
-        "c": "O anjo conforta Jesus. A oração pedida é a dos discípulos.",
-        "d": "O sono não é a saída. Jesus pede oração contra a tentação."
+        "a": "O anjo conforta Jesus. A oração pedida é a dos discípulos.",
+        "c": "O sono não é a saída. Jesus pede oração contra a tentação.",
+        "d": "O texto não põe a oração depois da queda. Ela existe para evitá-la."
       },
       "hint": "Veja com que fim Jesus pede a oração.",
       "learningObjective": "Compreender o propósito do pedido de oração aos discípulos.",
@@ -590,23 +590,23 @@
       "options": [
         {
           "id": "a",
-          "text": "intensamente"
+          "text": "baixo"
         },
         {
           "id": "b",
-          "text": "baixo"
+          "text": "intensamente"
         },
         {
           "id": "c",
           "text": "depressa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "orava mais intensamente",
       "feedbackCorrect": "A agonia não afrouxa a oração. Jesus orava mais intensamente.",
       "feedbackWrong": {
-        "b": "O texto não diz que a oração ficou baixa. Ela cresceu.",
+        "a": "O texto não diz que a oração ficou baixa. Ela cresceu.",
         "c": "Não é pressa. A palavra mostra intensidade, não velocidade."
       },
       "hint": "Olhe o que vem logo depois de mais.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Anjo que retira o cálice"
+          "text": "Entrega da vontade ao Pai"
         },
         {
           "id": "c",
-          "text": "Entrega da vontade ao Pai"
+          "text": "Anjo que retira o cálice"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não se faça a minha vontade, mas a tua",
       "feedbackCorrect": "Nos dois textos, Jesus pede o cálice e entrega a vontade ao Pai.",
       "feedbackWrong": {
         "a": "O paralelo fala da oração de Jesus, não de um discípulo vigiando.",
-        "b": "Nenhum dos dois textos diz que um anjo retira o cálice."
+        "c": "Nenhum dos dois textos diz que um anjo retira o cálice."
       },
       "hint": "Compare o desfecho do pedido nos dois textos.",
       "learningObjective": "Relacionar a oração de Lucas à mesma entrega narrada em Marcos.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "mas a tua"
+          "text": "este cálice"
         },
         {
           "id": "c",
-          "text": "este cálice"
+          "text": "mas a tua"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas a tua",
       "feedbackCorrect": "O fim da frase entrega o desfecho. Não a vontade dele, mas a do Pai.",
       "feedbackWrong": {
         "a": "Essa é a vontade que ele pede que não se faça.",
-        "c": "O cálice é o que ele quer afastar. A aceitação está no fim."
+        "b": "O cálice é o que ele quer afastar. A aceitação está no fim."
       },
       "hint": "Olhe as últimas palavras da oração.",
       "learningObjective": "Localizar o trecho que sustenta a entrega de Jesus ao Pai.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele impõe a própria vontade ao fazer o pedido"
+          "text": "Ele duvida que o Pai tenha poder para agir"
         },
         {
           "id": "b",
-          "text": "Ele pede que os discípulos afastem o cálice"
-        },
-        {
-          "id": "c",
           "text": "Ele pede alívio e ainda entrega a decisão ao Pai"
         },
         {
+          "id": "c",
+          "text": "Ele pede que os discípulos afastem o cálice"
+        },
+        {
           "id": "d",
-          "text": "Ele duvida que o Pai tenha poder para agir"
+          "text": "Ele impõe a própria vontade ao fazer o pedido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não se faça a minha vontade, mas a tua",
       "feedbackCorrect": "Ele pede que o cálice passe e, ainda assim, deixa a decisão com o Pai.",
       "feedbackWrong": {
-        "a": "O texto não impõe a vontade dele. O entretanto a põe abaixo da do Pai.",
-        "b": "Quem ora é Jesus. Ele não transfere o cálice aos discípulos.",
-        "d": "Se quiseres não mede o poder do Pai. O pedido se curva à vontade dele."
+        "a": "Se quiseres não mede o poder do Pai. O pedido se curva à vontade dele.",
+        "c": "Quem ora é Jesus. Ele não transfere o cálice aos discípulos.",
+        "d": "O texto não impõe a vontade dele. O entretanto a põe abaixo da do Pai."
       },
       "hint": "Acompanhe a oração até o fechamento da frase.",
       "learningObjective": "Escolher a leitura que o pedido de Jesus realmente sustenta.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Siga a lógica. O pedido, a entrega ao Pai, a oração na agonia."
       },
-      "hint": "O cálice abre a oração. A agonia vem depois.",
+      "hint": "O cálice pedido cede à vontade do Pai.",
       "learningObjective": "Interpretar o caminho do pedido à oração mais intensa.",
       "evidence": [
         "Lucas 22:42",
@@ -845,24 +845,24 @@
       "options": [
         {
           "id": "a",
-          "text": "agonia"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "agonia"
         },
         {
           "id": "c",
-          "text": "paz"
+          "text": "silêncio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "em agonia, orava mais intensamente",
       "feedbackCorrect": "Agonia é o nome do sofrimento em que a oração fica mais intensa.",
       "feedbackWrong": {
-        "b": "O texto não descreve silêncio. Nomeia a agonia de Jesus.",
-        "c": "Não é paz. O versículo chama esse momento de agonia."
+        "a": "Não é paz. O versículo chama esse momento de agonia.",
+        "c": "O texto não descreve silêncio. Nomeia a agonia de Jesus."
       },
       "hint": "Leia a condição de Jesus logo antes de orava.",
       "learningObjective": "Lembrar o termo que nomeia o sofrimento da oração de Jesus.",
@@ -897,20 +897,20 @@
         },
         {
           "id": "b",
-          "text": "Anjo no lugar do Pai"
+          "text": "Oração com forte clamor"
         },
         {
           "id": "c",
-          "text": "Oração com forte clamor"
+          "text": "Anjo no lugar do Pai"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "em agonia, orava mais intensamente",
       "feedbackCorrect": "Hebreus lembra orações de Jesus com forte clamor. Lucas mostra a agonia.",
       "feedbackWrong": {
         "a": "O sono dos discípulos é outro momento. Os dois textos falam da oração.",
-        "b": "Hebreus fala das orações de Jesus, não de um anjo no lugar do Pai."
+        "c": "Hebreus fala das orações de Jesus, não de um anjo no lugar do Pai."
       },
       "hint": "Veja com que intensidade Hebreus descreve as orações.",
       "learningObjective": "Ligar a agonia de Lucas às orações de Jesus com forte clamor.",

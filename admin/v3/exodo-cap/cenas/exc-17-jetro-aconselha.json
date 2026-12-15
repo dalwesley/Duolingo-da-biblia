@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "bom"
-        },
-        {
-          "id": "b",
           "text": "sogro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "faz"
+        },
+        {
+          "id": "c",
+          "text": "bom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não é bom o que você faz",
       "feedbackCorrect": "Jetro resume: não é bom o que você faz.",
       "feedbackWrong": {
-        "b": "\"sogro\" quem fala; a palavra é \"bom\".",
-        "c": "\"faz\" é a ação; o juízo é \"bom\"."
+        "a": "\"sogro\" quem fala; a palavra é \"bom\".",
+        "b": "\"faz\" é a ação; o juízo é \"bom\"."
       },
       "hint": "Veja o adjetivo da frase de Jetro.",
       "learningObjective": "Identificar o veredito de Jetro.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A tarefa era demasiadamente pesada"
-        },
-        {
-          "id": "b",
-          "text": "Deus proibiu juízes"
-        },
-        {
-          "id": "c",
           "text": "Jetro queria o trono"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O povo não queria ouvir"
+        },
+        {
+          "id": "c",
+          "text": "Deus proibiu juízes"
+        },
+        {
+          "id": "d",
+          "text": "A tarefa era pesada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "essa tarefa é demasiadamente pesada para você",
       "feedbackCorrect": "A tarefa é demasiadamente pesada para um só.",
       "feedbackWrong": {
-        "b": "Jetro propõe juízes.",
-        "c": "Jetro aconselha; não busca o trono.",
-        "d": "O texto fala do peso, não da recusa."
+        "a": "Jetro aconselha; não busca o trono.",
+        "b": "O texto fala do peso, não da recusa.",
+        "c": "Jetro propõe juízes."
       },
       "hint": "Leia o motivo da fadiga.",
       "learningObjective": "Observar o peso da tarefa.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "inútil"
+          "text": "pesada"
         },
         {
           "id": "b",
@@ -334,16 +334,16 @@
         },
         {
           "id": "c",
-          "text": "pesada"
+          "text": "inútil"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "demasiadamente pesada para você",
       "feedbackCorrect": "A tarefa é demasiadamente pesada.",
       "feedbackWrong": {
-        "a": "Não chama a tarefa de inútil.",
-        "b": "O texto diz pesada, não leve."
+        "b": "O texto diz pesada, não leve.",
+        "c": "Não chama a tarefa de inútil."
       },
       "hint": "Veja o adjetivo da tarefa.",
       "learningObjective": "Lembrar o peso da tarefa.",
@@ -453,20 +453,20 @@
         },
         {
           "id": "b",
-          "text": "disse"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "disse"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O sogro de Moisés, porém, lhe disse",
       "feedbackCorrect": "\"Porém\" introduz a correção de Jetro.",
       "feedbackWrong": {
         "a": "Moisés é o ouvinte; o marcador é porém.",
-        "b": "\"disse\" é o verbo; o contraste é porém."
+        "c": "\"disse\" é o verbo; o contraste é porém."
       },
       "hint": "Procure a palavra após \"Moisés\".",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -489,28 +489,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O povo não precisa de juízes"
+          "text": "Moisés deve parar de ensinar as leis"
         },
         {
           "id": "b",
-          "text": "Homens capazes julgam o simples e aliviam a carga"
+          "text": "O povo não precisa de juízes"
         },
         {
           "id": "c",
-          "text": "Moisés deve parar de ensinar as leis"
+          "text": "Capazes julgam o simples e aliviam"
         },
         {
           "id": "d",
           "text": "Só ricos devem julgar as causas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "você possa aliviar sua carga",
       "feedbackCorrect": "Líderes capazes julgam o simples e aliviam Moisés.",
       "feedbackWrong": {
-        "a": "O conselho é escolher juízes.",
-        "c": "Jetro manda ensinar estatutos e leis.",
+        "a": "Jetro manda ensinar estatutos e leis.",
+        "b": "O conselho é escolher juízes.",
         "d": "O critério é caráter, não riqueza."
       },
       "hint": "Una a escolha dos homens e o alívio.",
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Comece pelo julgamento solo; os juízes fecham."
       },
-      "hint": "Siga problema, diagnóstico e solução.",
+      "hint": "Siga quem vê o excesso e o remédio que indica.",
       "learningObjective": "Compreender o movimento da cena.",
       "evidence": [
         "Êxodo 18:13",
@@ -582,24 +582,24 @@
       "options": [
         {
           "id": "a",
-          "text": "aliviar"
+          "text": "aumentar"
         },
         {
           "id": "b",
-          "text": "esconder"
+          "text": "aliviar"
         },
         {
           "id": "c",
-          "text": "aumentar"
+          "text": "esconder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você possa aliviar sua carga",
       "feedbackCorrect": "Os juízes existem para aliviar a carga.",
       "feedbackWrong": {
-        "b": "O texto fala em aliviar.",
-        "c": "O alvo é aliviar, não aumentar."
+        "a": "O alvo é aliviar, não aumentar.",
+        "c": "O texto fala em aliviar."
       },
       "hint": "Veja o verbo do propósito.",
       "learningObjective": "Lembrar o verbo do alívio.",
@@ -630,24 +630,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Rejeitar todo serviço"
+          "text": "Escolher homens capazes"
         },
         {
           "id": "b",
-          "text": "Centralizar tudo num só"
+          "text": "Rejeitar todo serviço"
         },
         {
           "id": "c",
-          "text": "Escolher homens capazes"
+          "text": "Centralizar tudo num só"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "homens capazes, tementes a Deus",
       "feedbackCorrect": "Nos dois textos, escolhem-se homens capazes para servir.",
       "feedbackWrong": {
-        "a": "O elo é escolha para o serviço.",
-        "b": "O ponto é partilhar, não centralizar."
+        "b": "O elo é escolha para o serviço.",
+        "c": "O ponto é partilhar, não centralizar."
       },
       "hint": "Compare o critério dos escolhidos.",
       "learningObjective": "Relacionar Jetro e Atos.",
@@ -711,20 +711,20 @@
         },
         {
           "id": "b",
-          "text": "tementes"
+          "text": "avareza"
         },
         {
           "id": "c",
-          "text": "avareza"
+          "text": "tementes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tementes a Deus",
       "feedbackCorrect": "Os líderes devem ser tementes a Deus.",
       "feedbackWrong": {
         "a": "\"mil\" é escala; o caráter é tementes.",
-        "c": "Aborrecer avareza acompanha; o trecho é tementes."
+        "b": "Aborrecer avareza acompanha; o trecho é tementes."
       },
       "hint": "Procure quem eles devem temer.",
       "learningObjective": "Sustentar o critério do temor.",
@@ -747,29 +747,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Caráter não importa nos juízes"
+          "text": "Líder fiel nunca divide tarefas"
         },
         {
           "id": "b",
-          "text": "Jetro manda Moisés fugir"
+          "text": "Partilhar a carga cuida do povo"
         },
         {
           "id": "c",
-          "text": "Ouvir conselho e partilhar a carga cuida do povo"
+          "text": "Jetro manda Moisés fugir"
         },
         {
           "id": "d",
-          "text": "Líder fiel nunca divide tarefas"
+          "text": "Caráter não importa nos juízes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eles a suportarão com você",
       "feedbackCorrect": "Partilhar com homens capazes cuida de Moisés e do povo.",
       "feedbackWrong": {
-        "a": "Jetro exige caráter claro.",
-        "b": "O conselho é permanecer com ajuda.",
-        "d": "O texto corrige o isolamento."
+        "a": "O texto corrige o isolamento.",
+        "c": "O conselho é permanecer com ajuda.",
+        "d": "Jetro exige caráter claro."
       },
       "hint": "Una diagnóstico e solução.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece por Jetro; depois juízes e Atos."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Siga o conselho antigo e quem o põe em prática.",
       "learningObjective": "Ver a partilha ecoar na Escritura.",
       "evidence": [
         "Êxodo 18:21",
@@ -840,24 +840,24 @@
       "options": [
         {
           "id": "a",
-          "text": "abandonarei"
+          "text": "condenarei"
         },
         {
           "id": "b",
-          "text": "aconselharei"
+          "text": "abandonarei"
         },
         {
           "id": "c",
-          "text": "condenarei"
+          "text": "aconselharei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu te aconselharei",
       "feedbackCorrect": "Jetro diz: eu te aconselharei.",
       "feedbackWrong": {
-        "a": "Ele aconselha, não abandona.",
-        "c": "O verbo é aconselhar."
+        "a": "O verbo é aconselhar.",
+        "b": "Ele aconselha, não abandona."
       },
       "hint": "Veja o que Jetro promete fazer.",
       "learningObjective": "Lembrar o termo do conselho.",

@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "carne"
+          "text": "Deus"
         },
         {
           "id": "b",
-          "text": "espírito"
+          "text": "carne"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Jesus Cristo veio em carne",
       "feedbackCorrect": "A confissão é que veio em carne.",
       "feedbackWrong": {
-        "b": "Espírito é o que confessa, não aquilo em que Jesus veio.",
-        "c": "De Deus é o espírito que confessa; Jesus veio em carne."
+        "a": "Erro é o espírito oposto no v.6.",
+        "c": "Mundo aparece no contraste dos vv.4–5."
       },
       "hint": "Veja o fim da confissão.",
       "learningObjective": "Identificar a confissão.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque maior é aquele que está em vocês"
-        },
-        {
-          "id": "b",
-          "text": "Porque o mundo é maior"
-        },
-        {
-          "id": "c",
           "text": "Porque não precisam provar espíritos"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Porque maior é aquele que está em vocês"
+        },
+        {
+          "id": "c",
           "text": "Porque negam Jesus em carne"
+        },
+        {
+          "id": "d",
+          "text": "Porque o mundo é maior"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "maior é aquele que está em vocês do que aquele que está no mundo",
       "feedbackCorrect": "A vitória se apoia em quem está neles.",
       "feedbackWrong": {
-        "b": "O texto diz o contrário.",
-        "c": "Devem provar.",
-        "d": "Negar marca o anticristo."
+        "a": "Devem provar.",
+        "c": "Negar marca o anticristo.",
+        "d": "O texto diz o contrário."
       },
       "hint": "Leia a frase pois maior.",
       "learningObjective": "Reconhecer a causa da vitória.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece com todo espírito que confessa."
       },
-      "hint": "A confissão fecha em é de Deus.",
+      "hint": "Repare no Espírito reconhecido pela carne de Jesus.",
       "learningObjective": "Seguir a ordem do critério.",
       "evidence": [
         "1 João 4:2"
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "provem"
+          "text": "neguem"
         },
         {
           "id": "b",
-          "text": "creiam"
+          "text": "provem"
         },
         {
           "id": "c",
-          "text": "neguem"
+          "text": "creiam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "antes, provem se os espíritos procedem de Deus",
       "feedbackCorrect": "O imperativo é provem.",
       "feedbackWrong": {
-        "b": "Não creiam em qualquer.",
-        "c": "Negar a carne marca o erro."
+        "a": "Negar a carne marca o erro.",
+        "c": "Não creiam em qualquer."
       },
       "hint": "É o verbo depois de antes.",
       "learningObjective": "Lembrar o verbo do teste.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Confessar Jesus em carne"
+          "text": "Temer o mundo como maior"
         },
         {
           "id": "b",
-          "text": "Crer em qualquer espírito"
+          "text": "Confessar Jesus em carne"
         },
         {
           "id": "c",
-          "text": "Temer o mundo como maior"
+          "text": "Crer em qualquer espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Jesus Cristo veio em carne é de Deus",
       "feedbackCorrect": "No teste dos espíritos, o critério é confessar Jesus em carne.",
       "feedbackWrong": {
-        "b": "Não devem crer em qualquer.",
-        "c": "Maior é quem está neles."
+        "a": "Maior é quem está neles.",
+        "c": "Não devem crer em qualquer."
       },
       "hint": "Veja o critério do reconhecimento.",
       "learningObjective": "Ligar o contexto ao critério.",
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "Amados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mundo"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois muitos falsos profetas já apareceram no mundo",
       "feedbackCorrect": "Pois introduz a causa: muitos falsos.",
       "feedbackWrong": {
-        "b": "Amados é o vocativo.",
-        "c": "Mundo é onde apareceram."
+        "a": "Amados é o vocativo.",
+        "b": "Mundo é onde apareceram."
       },
       "hint": "Procure a partícula causal.",
       "learningObjective": "Tocar o marcador causal.",
@@ -489,11 +489,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Confessar Jesus em carne é de Deus; negar é do anticristo"
+          "text": "Negar a carne ainda é de Deus"
         },
         {
           "id": "b",
-          "text": "Negar a carne ainda é de Deus"
+          "text": "Confessar a carne é de Deus; negar não é"
         },
         {
           "id": "c",
@@ -504,12 +504,12 @@
           "text": "O anticristo só virá no futuro remoto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo espírito que confessa que Jesus Cristo veio em carne é de Deus",
       "feedbackCorrect": "O contraste define Deus e anticristo pela confissão.",
       "feedbackWrong": {
-        "b": "Não confessar não é de Deus.",
+        "a": "Não confessar não é de Deus.",
         "c": "Há contraste claro.",
         "d": "Já está no mundo."
       },
@@ -572,36 +572,36 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 João 4:4, complete: maior é aquele que está em ___.",
-      "prompt": "Em 1 João 4:4, complete: maior é aquele que está em ___.",
-      "cue": "Em 1 João 4:4, complete: maior é aquele que está em ___.",
+      "question": "Em 1 João 4:4, onde está aquele que é menor?",
+      "prompt": "Em 1 João 4:4, onde está aquele que é menor?",
+      "cue": "Em 1 João 4:4, onde está aquele que é menor?",
       "verseRef": "1 João 4:4",
       "passageText": "Filhinhos, vocês são de Deus e já derrotaram os falsos profetas, pois maior é aquele que está em vocês do que aquele que está no mundo.",
-      "template": "Filhinhos, ___ são de Deus e já derrotaram os falsos profetas, pois maior é aquele que está em vocês do que aquele que está no mundo.",
+      "template": "Filhinhos, vocês são de Deus e já derrotaram os falsos profetas, pois maior é aquele que está em vocês do que aquele que está no ___.",
       "options": [
         {
           "id": "a",
-          "text": "vocês"
+          "text": "templo"
         },
         {
           "id": "b",
-          "text": "mundo"
+          "text": "céu"
         },
         {
           "id": "c",
-          "text": "erro"
+          "text": "mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "maior é aquele que está em vocês",
-      "feedbackCorrect": "Maior é quem está em vocês.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "aquele que está no mundo",
+      "feedbackCorrect": "O menor da comparação está no mundo.",
       "feedbackWrong": {
-        "b": "O mundo é o termo menor da comparação.",
-        "c": "Erro é o espírito oposto."
+        "a": "Templo não entra neste contraste.",
+        "b": "Céu não é o lado menor da comparação."
       },
-      "hint": "Veja o complemento de está em.",
-      "learningObjective": "Lembrar onde está o maior.",
+      "hint": "Repare nos filhinhos e nos profetas falsos.",
+      "learningObjective": "Lembrar onde está o menor.",
       "evidence": [
         "1 João 4:4"
       ]
@@ -633,11 +633,11 @@
         },
         {
           "id": "b",
-          "text": "Temer o mundo maior"
+          "text": "Crer em qualquer espírito"
         },
         {
           "id": "c",
-          "text": "Crer em qualquer espírito"
+          "text": "Temer o mundo maior"
         }
       ],
       "correctOptionId": "a",
@@ -645,8 +645,8 @@
       "evidenceSpan": "Jesus Cristo veio em carne",
       "feedbackCorrect": "Ambas as cartas marcam a confissão da carne de Cristo.",
       "feedbackWrong": {
-        "b": "Maior é quem está nos crentes.",
-        "c": "Não devem crer em qualquer."
+        "b": "Não devem crer em qualquer.",
+        "c": "Maior é quem está nos crentes."
       },
       "hint": "Compare a confissão da carne.",
       "learningObjective": "Ligar o critério nas cartas.",
@@ -661,9 +661,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "Segundo 1 João 4:2, todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
-      "prompt": "Segundo 1 João 4:2, todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
-      "cue": "Segundo 1 João 4:2, todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
+      "question": "Segundo 1 João 4:2, confessar que Jesus veio em carne marca o espírito que é de Deus.",
+      "prompt": "Segundo 1 João 4:2, confessar que Jesus veio em carne marca o espírito que é de Deus.",
+      "cue": "Segundo 1 João 4:2, confessar que Jesus veio em carne marca o espírito que é de Deus.",
       "verseRef": "1 João 4:2",
       "passageText": "Nisto vocês reconhecem o Espírito de Deus: todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
       "options": [
@@ -704,24 +704,24 @@
       "options": [
         {
           "id": "a",
-          "text": "anticristo"
-        },
-        {
-          "id": "b",
           "text": "Filhinhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ouvistes"
+        },
+        {
+          "id": "c",
+          "text": "anticristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "este é o espírito do anticristo",
       "feedbackCorrect": "É o espírito do anticristo.",
       "feedbackWrong": {
-        "b": "Filhinhos é vocativo no v.4.",
-        "c": "Ouvistes refere-se ao aviso prévio."
+        "a": "Filhinhos é vocativo no v.4.",
+        "b": "Ouvistes refere-se ao aviso prévio."
       },
       "hint": "Veja o que este é.",
       "learningObjective": "Sustentar a identidade do erro.",
@@ -744,11 +744,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Provar espíritos pela confissão de Jesus; maior é quem está em vós"
+          "text": "Crer em qualquer espírito religioso"
         },
         {
           "id": "b",
-          "text": "Crer em qualquer espírito religioso"
+          "text": "Negar a carne ainda é ortodooxo"
         },
         {
           "id": "c",
@@ -756,17 +756,17 @@
         },
         {
           "id": "d",
-          "text": "Negar a carne ainda é ortodooxo"
+          "text": "Provar e vencer: maior está em vós"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "maior é aquele que está em vocês",
       "feedbackCorrect": "Teste, confissão e vitória formam o padrão.",
       "feedbackWrong": {
-        "b": "Não creiam em qualquer.",
-        "c": "Maior é quem está em vós.",
-        "d": "Negar marca o anticristo."
+        "a": "Não creiam em qualquer.",
+        "b": "Negar marca o anticristo.",
+        "c": "Maior é quem está em vós."
       },
       "hint": "Una o provar ao maior.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "erro"
+          "text": "pai"
         },
         {
           "id": "b",
-          "text": "carne"
+          "text": "erro"
         },
         {
           "id": "c",
-          "text": "Pai"
+          "text": "mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o espírito da verdade e o espírito do erro",
       "feedbackCorrect": "O contraste final é verdade e erro.",
       "feedbackWrong": {
-        "b": "Carne é o conteúdo da confissão.",
-        "c": "Pai não fecha este contraste."
+        "a": "pai não fecha este contraste.",
+        "c": "Não é \"mundo\". O versículo diz \"erro\": o espírito da verdade e o espírito do erro."
       },
       "hint": "É o oposto de verdade.",
       "learningObjective": "Lembrar o termo do contraste.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito da verdade"
+          "text": "Falsos sem prova"
         },
         {
           "id": "b",
-          "text": "Espírito do anticristo"
+          "text": "Espírito da verdade"
         },
         {
           "id": "c",
-          "text": "Falsos sem prova"
+          "text": "Espírito do anticristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o espírito da verdade",
       "feedbackCorrect": "Ambos apontam o Espírito da verdade.",
       "feedbackWrong": {
-        "b": "Anticristo é o oposto.",
-        "c": "A prova é mandada."
+        "a": "A prova é mandada.",
+        "c": "Anticristo é o oposto."
       },
       "hint": "Compare a expressão nos dois textos.",
       "learningObjective": "Ligar o Espírito da verdade.",

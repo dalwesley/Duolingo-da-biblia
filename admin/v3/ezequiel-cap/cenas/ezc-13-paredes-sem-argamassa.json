@@ -244,11 +244,11 @@
         },
         {
           "id": "c",
-          "text": "Silêncio total no templo"
+          "text": "Arrependimento sincero"
         },
         {
           "id": "d",
-          "text": "Arrependimento sincero"
+          "text": "Silêncio total no templo"
         }
       ],
       "correctOptionId": "a",
@@ -257,8 +257,8 @@
       "feedbackCorrect": "Enganam dizendo paz quando não há paz.",
       "feedbackWrong": {
         "b": "Não anunciam guerra aqui; anunciam paz falsa.",
-        "c": "Eles falam, e falam mentira.",
-        "d": "O texto denuncia engano, não arrependimento."
+        "c": "O texto denuncia engano, não arrependimento.",
+        "d": "Eles falam, e falam mentira."
       },
       "hint": "Veja a palavra entre aspas no versículo.",
       "learningObjective": "Reconhecer o anúncio falso de paz.",
@@ -317,35 +317,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 13:10, eles dizem paz quando não há ___.",
-      "prompt": "Em Ezequiel 13:10, eles dizem paz quando não há ___.",
-      "cue": "Em Ezequiel 13:10, eles dizem paz quando não há ___.",
+      "question": "Em Ezequiel 13:10, quando se edifica uma ___.",
+      "prompt": "Em Ezequiel 13:10, quando se edifica uma ___.",
+      "cue": "Em Ezequiel 13:10, quando se edifica uma ___.",
       "verseRef": "Ezequiel 13:10",
       "passageText": "Porque, de fato, andam enganando o meu povo, dizendo: \"Paz!\" quando não há paz; e quando se edifica uma parede, eis que a rebocam de cal não adubada.",
-      "template": "Porque, de fato, andam enganando o meu povo, dizendo: \"Paz!\" quando não há ___; e quando se edifica uma parede, eis que a rebocam de cal não adubada.",
+      "template": "Porque, de fato, andam enganando o meu povo, dizendo: \"Paz!\" quando não há paz; e quando se edifica uma ___, eis que a rebocam de cal não adubada.",
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "torre"
         },
         {
           "id": "b",
-          "text": "chuva"
+          "text": "parede"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quando não há paz",
-      "feedbackCorrect": "A palavra-chave do engano é paz.",
+      "feedbackCorrect": "O texto diz que se edifica uma parede.",
       "feedbackWrong": {
-        "b": "Não é chuva: é paz.",
-        "c": "Não é festa: é paz."
+        "a": "Não é \"torre\". O versículo diz \"parede\": quando não há paz.",
+        "c": "Não é \"casa\". O versículo diz \"parede\": quando não há paz."
       },
-      "hint": "Veja o substantivo no fim da frase sobre o anúncio.",
+      "hint": "Note o que se edifica antes do reboco.",
       "learningObjective": "Lembrar a palavra da paz falsa.",
       "evidence": [
         "Ezequiel 13:10"
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz falsa ao povo"
+          "text": "Envio certo do Senhor"
         },
         {
           "id": "b",
-          "text": "Brechas bem reparadas"
+          "text": "Paz falsa ao povo"
         },
         {
           "id": "c",
-          "text": "Envio certo do Senhor"
+          "text": "Brechas bem reparadas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dizendo: \"Paz!\" quando não há paz",
       "feedbackCorrect": "A paz falsa resume o engano do contexto.",
       "feedbackWrong": {
-        "b": "Eles não repararam as brechas.",
-        "c": "O Senhor não os enviou."
+        "a": "O Senhor não os enviou.",
+        "c": "Eles não repararam as brechas."
       },
       "hint": "Compare o anúncio de paz com o tema da cena.",
       "learningObjective": "Ligar a paz falsa ao contexto.",
@@ -453,11 +453,11 @@
         },
         {
           "id": "b",
-          "text": "visões"
+          "text": "palavra"
         },
         {
           "id": "c",
-          "text": "palavra"
+          "text": "visões"
         }
       ],
       "correctOptionId": "a",
@@ -465,8 +465,8 @@
       "evidenceSpan": "porém, o Senhor não os enviou",
       "feedbackCorrect": "Porém introduz a negação do envio.",
       "feedbackWrong": {
-        "b": "São o conteúdo falso, não o marcador.",
-        "c": "É o que eles esperam cumprir, não o contraste."
+        "b": "É o que eles esperam cumprir, não o contraste.",
+        "c": "São o conteúdo falso, não o marcador."
       },
       "hint": "Procure a conjunção antes de negar o envio.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -493,11 +493,11 @@
         },
         {
           "id": "b",
-          "text": "Eles repararam tudo e por isso há paz"
+          "text": "A paz verdadeira veio das brechas fechadas"
         },
         {
           "id": "c",
-          "text": "A paz verdadeira veio das brechas fechadas"
+          "text": "Eles repararam tudo e por isso há paz"
         },
         {
           "id": "d",
@@ -509,8 +509,8 @@
       "evidenceSpan": "Não subistes às brechas, nem reparastes o muro da casa de Israel",
       "feedbackCorrect": "Falharam no reparo e ainda assim anunciam paz.",
       "feedbackWrong": {
-        "b": "O texto diz que não repararam.",
-        "c": "Não há paz.",
+        "b": "Não há paz.",
+        "c": "O texto diz que não repararam.",
         "d": "Eles não mantiveram firme a casa."
       },
       "hint": "Una a falha no muro ao anúncio de paz.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece no ai, passe às visões e feche na paz falsa."
       },
-      "hint": "Pense em quem, como e com que mensagem.",
+      "hint": "O espírito próprio inventa visão; a paz anunciada é parede sem argamassa.",
       "learningObjective": "Ordenar os movimentos da denúncia.",
       "evidence": [
         "Ezequiel 13:1",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "enviou"
+          "text": "escondeu"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "escondeu"
+          "text": "enviou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor não os enviou",
       "feedbackCorrect": "A palavra que carrega a relação é enviou.",
       "feedbackWrong": {
-        "b": "Não é louvor: é a ausência de envio.",
-        "c": "Não é esconder: é não enviar."
+        "a": "Não é esconder: é não enviar.",
+        "b": "Não é louvor: é a ausência de envio."
       },
       "hint": "Veja o verbo no fim do contraste.",
       "learningObjective": "Lembrar o verbo do não envio.",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz quando não há"
+          "text": "Brechas no muro"
         },
         {
           "id": "b",
@@ -644,16 +644,16 @@
         },
         {
           "id": "c",
-          "text": "Brechas no muro"
+          "text": "Paz quando não há"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dizendo: \"Paz!\" quando não há paz",
       "feedbackCorrect": "Os dois denunciam o anúncio de paz inexistente.",
       "feedbackWrong": {
-        "b": "A imagem das raposas não é o elo.",
-        "c": "As brechas são desta cena; o elo é a paz falsa."
+        "a": "As brechas são desta cena; o elo é a paz falsa.",
+        "b": "A imagem das raposas não é o elo."
       },
       "hint": "Compare o anúncio de paz nos dois textos.",
       "learningObjective": "Relacionar a paz falsa a Jeremias.",
@@ -711,7 +711,7 @@
       "options": [
         {
           "id": "a",
-          "text": "não há paz"
+          "text": "meu povo"
         },
         {
           "id": "b",
@@ -719,16 +719,16 @@
         },
         {
           "id": "c",
-          "text": "meu povo"
+          "text": "não há paz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando não há paz",
       "feedbackCorrect": "Não há paz desmascara o anúncio.",
       "feedbackWrong": {
-        "b": "A parede ilustra o reboco; o engano da mensagem é a paz.",
-        "c": "É quem é enganado, não o conteúdo falso."
+        "a": "É quem é enganado, não o conteúdo falso.",
+        "b": "A parede ilustra o reboco; o engano da mensagem é a paz."
       },
       "hint": "Procure a negação depois da palavra paz.",
       "learningObjective": "Tocar o trecho que desmascara a paz.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mensagens em nome do Senhor podem ser falsas se Ele não enviou"
+          "text": "Mensagens sem envio podem ser falsas"
         },
         {
           "id": "b",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece na origem, passe à falha e feche na paz falsa."
       },
-      "hint": "Pense em origem, omissão e mensagem.",
+      "hint": "Siga de onde sai a fala e o dano que ela deixa no povo.",
       "learningObjective": "Encadear a lógica da denúncia.",
       "evidence": [
         "Ezequiel 13:1",
@@ -850,24 +850,24 @@
       "options": [
         {
           "id": "a",
-          "text": "adubada"
-        },
-        {
-          "id": "b",
           "text": "dourada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "antiga"
+        },
+        {
+          "id": "c",
+          "text": "adubada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "rebocam de cal não adubada",
       "feedbackCorrect": "O termo da falsidade do reboco é adubada.",
       "feedbackWrong": {
-        "b": "Não é dourada: é não adubada.",
-        "c": "Não é antiga: é não adubada."
+        "a": "Não é dourada: é não adubada.",
+        "b": "Não é antiga: é não adubada."
       },
       "hint": "Veja o adjetivo no fim da imagem da parede.",
       "learningObjective": "Lembrar o termo do reboco falso.",

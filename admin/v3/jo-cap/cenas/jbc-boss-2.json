@@ -237,23 +237,23 @@
       "options": [
         {
           "id": "a",
-          "text": "retos"
+          "text": "inocente"
         },
         {
           "id": "b",
-          "text": "inocente"
+          "text": "retos"
         },
         {
           "id": "c",
           "text": "destruídos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "acaso já pereceu algum inocente?",
       "feedbackCorrect": "O inocente: Elifaz sugere que quem perece não é inocente.",
       "feedbackWrong": {
-        "a": "Os retos vêm na segunda pergunta.",
+        "b": "Os retos vêm na segunda pergunta.",
         "c": "\"Destruídos\" é o verbo da segunda pergunta."
       },
       "hint": "Objeto da primeira pergunta.",
@@ -281,27 +281,27 @@
         },
         {
           "id": "b",
-          "text": "Curam"
+          "text": "Passam a culpa aos amigos"
         },
         {
           "id": "c",
-          "text": "Só castigam sem alívio"
+          "text": "Curam"
         },
         {
           "id": "d",
-          "text": "Passam a culpa aos amigos"
+          "text": "Só castigam sem alívio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as Suas mãos curam",
       "feedbackCorrect": "Elifaz diz que Deus fere e também cura.",
       "feedbackWrong": {
         "a": "O texto fala de curar.",
-        "c": "Há enfaixar e curar.",
-        "d": "Não há transferência de culpa aqui."
+        "b": "Não há transferência de culpa aqui.",
+        "d": "Há enfaixar e curar."
       },
-      "hint": "Fim do versículo.",
+      "hint": "Repare na ação das mãos depois da ferida.",
       "learningObjective": "Observar ferida e cura em Elifaz.",
       "evidence": [
         "Jó 5:18"
@@ -367,24 +367,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fogem"
-        },
-        {
-          "id": "b",
           "text": "colhem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cantam"
+        },
+        {
+          "id": "c",
+          "text": "fogem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "isso mesmo eles colhem",
       "feedbackCorrect": "Colhem o mal semeado: a regra da colheita de Elifaz.",
       "feedbackWrong": {
-        "a": "Não fogem; colhem.",
-        "c": "Não há canto neste verso."
+        "b": "Não há canto neste verso.",
+        "c": "Não fogem; colhem."
       },
       "hint": "Verbo que responde a \"semeiam\".",
       "learningObjective": "Lembrar a lei da colheita.",
@@ -415,24 +415,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé só com respostas"
-        },
-        {
-          "id": "b",
           "text": "Confiança sob ameaça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Desistência total"
+        },
+        {
+          "id": "c",
+          "text": "Fé só com respostas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "A Travessia fecha o ciclo com a confiança de Jó.",
       "feedbackWrong": {
-        "a": "Ele espera sem todas as respostas.",
-        "c": "Ele espera e defende os caminhos."
+        "b": "Ele espera e defende os caminhos.",
+        "c": "Ele espera sem todas as respostas."
       },
       "hint": "Veja o que permanece diante da morte.",
       "learningObjective": "Ligar o versículo à confiança de Jó.",
@@ -455,23 +455,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pais"
+          "text": "gerações passadas"
         },
         {
           "id": "b",
-          "text": "gerações passadas"
+          "text": "pais"
         },
         {
           "id": "c",
           "text": "experiência"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pergunta agora às gerações passadas",
       "feedbackCorrect": "As gerações passadas: a tradição como argumento.",
       "feedbackWrong": {
-        "a": "Os pais vêm na segunda ordem.",
+        "b": "Os pais vêm na segunda ordem.",
         "c": "A experiência é o que se deve prestar atenção."
       },
       "hint": "Objeto da primeira ordem.",
@@ -518,7 +518,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta; a mão vem no meio."
       },
-      "hint": "O versículo começa com \"Quem\".",
+      "hint": "Siga a indagação e o autor do feito.",
       "learningObjective": "Seguir Jó 12:9.",
       "evidence": [
         "Jó 12:9"
@@ -574,26 +574,26 @@
       "options": [
         {
           "id": "a",
-          "text": "ferida"
-        },
-        {
-          "id": "b",
           "text": "Porque"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "curam"
+        },
+        {
+          "id": "c",
+          "text": "ferida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque Ele faz a ferida",
       "feedbackCorrect": "\"Porque\" liga a bem-aventurança da disciplina à ação de ferir e curar.",
       "feedbackWrong": {
-        "a": "\"Ferida\" é o objeto, não o marcador.",
-        "c": "\"Curam\" é o resultado."
+        "b": "\"Curam\" é o resultado.",
+        "c": "\"Ferida\" é o objeto, não o marcador."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Note o elo que introduz o cuidado depois da dor.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "Jó 5:18"
@@ -614,29 +614,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperar em Deus exclui qualquer defesa"
-        },
-        {
-          "id": "b",
-          "text": "Jó espera nele e, contudo, defende seus caminhos"
-        },
-        {
-          "id": "c",
           "text": "Só a defesa importa; a esperança some"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Jó desiste de Deus e dos caminhos"
+        },
+        {
+          "id": "c",
+          "text": "Esperar em Deus exclui qualquer defesa"
+        },
+        {
+          "id": "d",
+          "text": "Jó espera nele e, contudo, defende seus caminhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "porém, defenderei os meus caminhos diante dele",
       "feedbackCorrect": "O \"porém\" une confiança e defesa no mesmo fôlego.",
       "feedbackWrong": {
-        "a": "Ele defende depois de esperar.",
-        "c": "A esperança vem primeiro.",
-        "d": "Ele espera nele."
+        "a": "A esperança vem primeiro.",
+        "b": "Ele espera nele.",
+        "c": "Ele defende depois de esperar."
       },
       "hint": "Veja o que segue \"esperarei nele\".",
       "learningObjective": "Compreender esperança e defesa juntas.",
@@ -706,24 +706,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fogem"
+          "text": "calam"
         },
         {
           "id": "b",
-          "text": "curam"
+          "text": "fogem"
         },
         {
           "id": "c",
-          "text": "calam"
+          "text": "curam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as Suas mãos curam",
       "feedbackCorrect": "Curam: o verbo carrega a esperança do consolo de Elifaz.",
       "feedbackWrong": {
-        "a": "Não fogem.",
-        "c": "Não calam; curam."
+        "a": "Não calam; curam.",
+        "b": "Não fogem."
       },
       "hint": "Último verbo do versículo.",
       "learningObjective": "Lembrar o verbo da cura.",
@@ -799,20 +799,20 @@
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "caminhos"
         },
         {
           "id": "c",
-          "text": "caminhos"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém, defenderei os meus caminhos",
       "feedbackCorrect": "\"Porém\" une esperar e defender.",
       "feedbackWrong": {
         "a": "\"Mate\" é a hipótese.",
-        "c": "\"Caminhos\" é o objeto da defesa."
+        "b": "\"Caminhos\" é o objeto da defesa."
       },
       "hint": "Antes de \"defenderei\".",
       "learningObjective": "Reconhecer o contraste.",
@@ -915,24 +915,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo-Poderoso"
-        },
-        {
-          "id": "b",
           "text": "segredos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "perfeição"
+        },
+        {
+          "id": "c",
+          "text": "Todo-Poderoso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "desvendar os segredos de Deus",
       "feedbackCorrect": "Os segredos de Deus: mistério usado para silenciar.",
       "feedbackWrong": {
-        "a": "Todo-Poderoso é o título, não o objeto de desvendar.",
-        "c": "A perfeição acompanha o título."
+        "b": "A perfeição acompanha o título.",
+        "c": "Todo-Poderoso é o título, não o objeto de desvendar."
       },
       "hint": "Objeto de \"desvendar\".",
       "learningObjective": "Sustentar o uso do mistério.",
@@ -955,29 +955,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Acusar é fácil; Jó responde confiando e buscando a Deus"
-        },
-        {
-          "id": "b",
           "text": "Os amigos nunca erram ao explicar a dor"
         },
         {
+          "id": "b",
+          "text": "Só a tradição dos pais basta sem diálogo com Deus"
+        },
+        {
           "id": "c",
-          "text": "Jó abandona toda esperança em Deus"
+          "text": "Acusar é fácil; Jó responde confiando e buscando a Deus"
         },
         {
           "id": "d",
-          "text": "Só a tradição dos pais basta sem diálogo com Deus"
+          "text": "Jó abandona toda esperança em Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "acaso já pereceu algum inocente?",
       "feedbackCorrect": "Da regra de Elifaz à esperança de Jó: acompanhar a dor é outra coisa.",
       "feedbackWrong": {
-        "b": "O Senhor depois corrige os amigos.",
-        "c": "Em 13:15 ele espera nele.",
-        "d": "Jó quer falar com Deus."
+        "a": "O Senhor depois corrige os amigos.",
+        "b": "Jó quer falar com Deus.",
+        "d": "Em 13:15 ele espera nele."
       },
       "hint": "Compare a acusação com 13:15.",
       "learningObjective": "Escolher a leitura da Travessia.",
@@ -1052,20 +1052,20 @@
         },
         {
           "id": "b",
-          "text": "barro"
+          "text": "ferro"
         },
         {
           "id": "c",
-          "text": "ferro"
+          "text": "barro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "me formaste como barro",
       "feedbackCorrect": "Barro: a mesma mão que forma agora parece destruir.",
       "feedbackWrong": {
         "a": "Não é ouro.",
-        "c": "Não é ferro."
+        "b": "Não é ferro."
       },
       "hint": "Matéria do oleiro.",
       "learningObjective": "Lembrar a imagem do barro.",
@@ -1096,7 +1096,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegrar-se sem colheita"
+          "text": "Louvor sem Deus"
         },
         {
           "id": "b",
@@ -1104,16 +1104,16 @@
         },
         {
           "id": "c",
-          "text": "Louvor sem Deus"
+          "text": "Alegrar-se sem colheita"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "Confiança sem alívio visível: Jó e Habacuque.",
       "feedbackWrong": {
-        "b": "Os dois falam de fé na falta.",
-        "c": "O louvor é a Deus."
+        "a": "O louvor é a Deus.",
+        "b": "Os dois falam de fé na falta."
       },
       "hint": "Compare a confiança sem circunstância.",
       "learningObjective": "Ligar Jó a Habacuque.",
@@ -1137,24 +1137,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mate"
-        },
-        {
-          "id": "b",
           "text": "esperarei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "caminhos"
+        },
+        {
+          "id": "c",
+          "text": "mate"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "Esperarei nele: o coração da Travessia.",
       "feedbackWrong": {
-        "a": "\"Mate\" é a hipótese, não o que Jó fará.",
-        "c": "\"Caminhos\" é o objeto da defesa."
+        "b": "\"Caminhos\" é o objeto da defesa.",
+        "c": "\"Mate\" é a hipótese, não o que Jó fará."
       },
       "hint": "Verbo da confiança.",
       "learningObjective": "Sustentar a declaração de confiança.",
@@ -1200,7 +1200,7 @@
       "feedbackWrong": {
         "default": "Siga Jó 4:7, Jó 13:15 e Jó 42:7."
       },
-      "hint": "A correção do Senhor vem por último.",
+      "hint": "Elifaz garante o inocente; Jó espera mesmo sem entender.",
       "learningObjective": "Ver acusação, fé e correção.",
       "evidence": [
         "Jó 4:7",

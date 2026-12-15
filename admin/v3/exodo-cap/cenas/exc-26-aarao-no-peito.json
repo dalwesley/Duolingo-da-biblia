@@ -236,31 +236,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Para glória e ornamentação"
-        },
-        {
-          "id": "b",
-          "text": "Para venda no mercado"
-        },
-        {
-          "id": "c",
           "text": "Para guerra contra o Egito"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Para esconder Arão do povo"
+        },
+        {
+          "id": "c",
+          "text": "Para glória e ornamentação"
+        },
+        {
+          "id": "d",
+          "text": "Para venda no mercado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para glória e ornamentação",
       "feedbackCorrect": "As vestes são para glória e ornamentação.",
       "feedbackWrong": {
-        "b": "Não é para venda.",
-        "c": "Não é para guerra.",
-        "d": "Não é para esconder."
+        "a": "Não é para guerra.",
+        "b": "Não é para esconder.",
+        "d": "Não é para venda."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Olhe o que as vestes devem produzir em Arão.",
       "learningObjective": "Observar o propósito das vestes.",
       "evidence": [
         "Êxodo 28:2"
@@ -317,35 +317,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Êxodo 28:12, para que Arão leva os nomes sobre os ombros?",
-      "prompt": "Em Êxodo 28:12, para que Arão leva os nomes sobre os ombros?",
-      "cue": "Em Êxodo 28:12, para que Arão leva os nomes sobre os ombros?",
+      "question": "Em Êxodo 28:12, o que Arão leva dos filhos sobre os ombros?",
+      "prompt": "Em Êxodo 28:12, o que Arão leva dos filhos sobre os ombros?",
+      "cue": "Em Êxodo 28:12, o que Arão leva dos filhos sobre os ombros?",
       "verseRef": "Êxodo 28:12",
       "passageText": "E você colocará as duas pedras nas ombreiras do éfode, como pedras de memória para os filhos de Israel; e Arão levará os nomes deles sobre ambos os ombros, para memória diante do SENHOR.",
-      "template": "E você colocará as duas pedras nas ombreiras do éfode, como pedras de ___ para os filhos de Israel; e Arão levará os nomes deles sobre ambos os ombros, para memória diante do SENHOR.",
+      "template": "E você colocará as duas pedras nas ombreiras do éfode, como pedras de memória para os filhos de Israel; e Arão levará os ___ deles sobre ambos os ombros, para memória diante do SENHOR.",
       "options": [
         {
           "id": "a",
-          "text": "memória"
+          "text": "pecados"
         },
         {
           "id": "b",
-          "text": "castigo"
+          "text": "nomes"
         },
         {
           "id": "c",
-          "text": "esquecimento"
+          "text": "filhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para memória diante do SENHOR",
-      "feedbackCorrect": "Ele leva os nomes para memória diante do Senhor.",
+      "feedbackCorrect": "Arão leva os nomes deles sobre os ombros.",
       "feedbackWrong": {
-        "b": "Não é castigo; é memória.",
-        "c": "O texto diz memória, não esquecimento."
+        "a": "O verso fala de memória, não de pecados.",
+        "c": "Arão não leva filhos nos ombros; leva o que está gravado nas pedras."
       },
-      "hint": "A frase é \"para ___ diante\".",
+      "hint": "Lembre o que acompanha Arão sobre ambos os ombros.",
       "learningObjective": "Lembrar o propósito das pedras.",
       "evidence": [
         "Êxodo 28:12"
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Levar o povo perante Deus"
+          "text": "Esquecer Israel no culto"
         },
         {
           "id": "b",
-          "text": "Esquecer Israel no culto"
+          "text": "Levar o povo perante Deus"
         },
         {
           "id": "c",
           "text": "Entrar sem os nomes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Arão levará os nomes deles",
       "feedbackCorrect": "Arão leva os nomes para memória diante do Senhor.",
       "feedbackWrong": {
-        "b": "O texto marca memória, não esquecimento.",
+        "a": "O texto marca memória, não esquecimento.",
         "c": "Os nomes vão nos ombros."
       },
       "hint": "O que as pedras representam no peito/ombros?",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sabedoria"
+          "text": "hábeis"
         },
         {
           "id": "b",
@@ -457,7 +457,7 @@
         },
         {
           "id": "c",
-          "text": "hábeis"
+          "text": "sabedoria"
         }
       ],
       "correctOptionId": "b",
@@ -465,10 +465,10 @@
       "evidenceSpan": "a fim de consagrá-lo",
       "feedbackCorrect": "\"Consagrá-lo\" marca o propósito das vestes.",
       "feedbackWrong": {
-        "a": "Sabedoria enche os artesãos; o fim é consagrar.",
-        "c": "Hábeis são os artesãos; o fim é consagrar."
+        "a": "Hábeis são os artesãos; o fim é consagrar.",
+        "c": "Sabedoria enche os artesãos; o fim é consagrar."
       },
-      "hint": "A frase é \"a fim de\".",
+      "hint": "Olhe o ofício para o qual as vestes preparam Arão.",
       "learningObjective": "Tocar o marcador de propósito.",
       "evidence": [
         "Êxodo 28:3"
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele deixa os nomes no acampamento"
+          "text": "Ele esconde os nomes para o povo não saber"
         },
         {
           "id": "b",
@@ -497,11 +497,11 @@
         },
         {
           "id": "c",
-          "text": "Ele esconde os nomes para o povo não saber"
+          "text": "Ele troca os nomes por ouro no altar"
         },
         {
           "id": "d",
-          "text": "Ele troca os nomes por ouro no altar"
+          "text": "Ele deixa os nomes no acampamento"
         }
       ],
       "correctOptionId": "b",
@@ -509,9 +509,9 @@
       "evidenceSpan": "levará os nomes deles sobre ambos os ombros, para memória",
       "feedbackCorrect": "Os nomes nos ombros ligam o sacerdote ao povo perante Deus.",
       "feedbackWrong": {
-        "a": "Os nomes vão nos ombros dele.",
-        "c": "É memória, não esconder.",
-        "d": "Não há troca por ouro."
+        "a": "É memória, não esconder.",
+        "c": "Não há troca por ouro.",
+        "d": "Os nomes vão nos ombros dele."
       },
       "hint": "O que ele leva sobre os ombros?",
       "learningObjective": "Relacionar sacerdote e povo.",
@@ -583,20 +583,20 @@
         },
         {
           "id": "b",
-          "text": "ombros"
+          "text": "mãos"
         },
         {
           "id": "c",
-          "text": "mãos"
+          "text": "ombros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sobre ambos os ombros",
       "feedbackCorrect": "Os nomes ficam sobre ambos os ombros.",
       "feedbackWrong": {
         "a": "Não é nos pés.",
-        "c": "O texto diz ombros."
+        "b": "O texto diz ombros."
       },
       "hint": "Sobre ambos os ___.",
       "learningObjective": "Lembrar onde vão os nomes.",
@@ -627,7 +627,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto sem mediador"
+          "text": "Sacerdote em favor do povo"
         },
         {
           "id": "b",
@@ -635,16 +635,16 @@
         },
         {
           "id": "c",
-          "text": "Sacerdote em favor do povo"
+          "text": "Culto sem mediador"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para me oficiarem como sacerdotes",
       "feedbackCorrect": "Nos dois textos, o sacerdote age perante Deus em favor dos homens.",
       "feedbackWrong": {
-        "a": "O ofício é mediação, não ausência.",
-        "b": "Há chamado ao ofício, não rejeição."
+        "b": "Há chamado ao ofício, não rejeição.",
+        "c": "O ofício é mediação, não ausência."
       },
       "hint": "Para quem o sacerdote oficia?",
       "learningObjective": "Relacionar o chamado sacerdotal.",
@@ -703,11 +703,11 @@
       "options": [
         {
           "id": "a",
-          "text": "éfode"
+          "text": "ombreiras"
         },
         {
           "id": "b",
-          "text": "ombreiras"
+          "text": "éfode"
         },
         {
           "id": "c",
@@ -719,10 +719,10 @@
       "evidenceSpan": "para memória diante do SENHOR",
       "feedbackCorrect": "A memória é diante do SENHOR.",
       "feedbackWrong": {
-        "a": "O éfode carrega; o perante é o SENHOR.",
-        "b": "Ombreiras são o lugar das pedras."
+        "a": "Ombreiras são o lugar das pedras.",
+        "b": "O éfode carrega; o perante é o SENHOR."
       },
-      "hint": "Diante de quem?",
+      "hint": "Repare nos nomes que Arão leva nos ombros.",
       "learningObjective": "Sustentar perante quem está a memória.",
       "evidence": [
         "Êxodo 28:12"
@@ -743,11 +743,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O sacerdote leva o povo em memória perante Deus"
+          "text": "O sacerdote entra só por interesse pessoal"
         },
         {
           "id": "b",
-          "text": "O sacerdote entra só por interesse pessoal"
+          "text": "O sacerdote leva o povo em memória perante Deus"
         },
         {
           "id": "c",
@@ -758,12 +758,12 @@
           "text": "Qualquer um se nomeia sacerdote sozinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levará os nomes deles sobre ambos os ombros, para memória",
       "feedbackCorrect": "Chamado, vestes e nomes apontam para o povo perante Deus.",
       "feedbackWrong": {
-        "b": "Os nomes de Israel desmentem o interesse só pessoal.",
+        "a": "Os nomes de Israel desmentem o interesse só pessoal.",
         "c": "As pedras são de memória para Israel.",
         "d": "Deus nomeia Arão e os filhos."
       },
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "reis"
-        },
-        {
-          "id": "b",
           "text": "soldados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sacerdotes"
+        },
+        {
+          "id": "c",
+          "text": "reis"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como sacerdotes",
       "feedbackCorrect": "O ofício é o de sacerdotes.",
       "feedbackWrong": {
-        "a": "O texto diz sacerdotes.",
-        "b": "Não é soldado neste versículo."
+        "a": "Não é soldado neste versículo.",
+        "c": "O texto diz sacerdotes."
       },
       "hint": "A frase final: oficiarem como ___.",
       "learningObjective": "Lembrar o termo do ofício.",
@@ -884,23 +884,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Levar o povo perante Deus"
+          "text": "Abandonar a intercessão"
         },
         {
           "id": "b",
-          "text": "Abandonar a intercessão"
+          "text": "Levar o povo perante Deus"
         },
         {
           "id": "c",
           "text": "Esquecer os nomes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para memória diante do SENHOR",
       "feedbackCorrect": "Arão leva nomes; Cristo intercede pelos que se aproximam.",
       "feedbackWrong": {
-        "b": "Os dois textos afirmam presença perante Deus.",
+        "a": "Os dois textos afirmam presença perante Deus.",
         "c": "É memória e intercessão, não esquecimento."
       },
       "hint": "O que une memória e intercessão?",

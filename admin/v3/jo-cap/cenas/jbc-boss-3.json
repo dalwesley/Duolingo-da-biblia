@@ -229,11 +229,11 @@
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "fim"
         },
         {
           "id": "c",
-          "text": "fim"
+          "text": "terra"
         }
       ],
       "correctOptionId": "a",
@@ -241,10 +241,10 @@
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "O Redentor vive.",
       "feedbackWrong": {
-        "b": "Terra é onde se levantará.",
-        "c": "Fim marca o tempo."
+        "b": "Fim marca o tempo.",
+        "c": "Terra é onde se levantará."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Note quem está vivo nessa confissão.",
       "learningObjective": "Identificar o Redentor.",
       "evidence": [
         "Jó 19:25"
@@ -265,11 +265,11 @@
       "options": [
         {
           "id": "a",
-          "text": "No céu"
+          "text": "Entre os amigos"
         },
         {
           "id": "b",
-          "text": "Entre os amigos"
+          "text": "No céu"
         },
         {
           "id": "c",
@@ -280,12 +280,12 @@
           "text": "Na tenda do ímpio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a minha testemunha está no céu",
       "feedbackCorrect": "A testemunha está no céu.",
       "feedbackWrong": {
-        "b": "Os amigos zombam.",
+        "a": "Os amigos zombam.",
         "c": "Não há Sheol neste verso.",
         "d": "Não há tenda neste verso."
       },
@@ -355,24 +355,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lâmpada"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "Redentor"
+          "text": "lâmpada"
         },
         {
           "id": "c",
-          "text": "testemunha"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a lâmpada dele se apagará",
       "feedbackCorrect": "A lâmpada se apaga.",
       "feedbackWrong": {
-        "b": "Redentor está em 19:25.",
-        "c": "Testemunha está em 16:19."
+        "a": "Não é \"casa\". O versículo diz \"lâmpada\": a lâmpada dele se apagará.",
+        "c": "Não é \"glória\". O versículo diz \"lâmpada\": a lâmpada dele se apagará."
       },
       "hint": "Veja o sujeito do fim.",
       "learningObjective": "Lembrar a lâmpada.",
@@ -403,24 +403,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Confissão sob acusação"
-        },
-        {
-          "id": "b",
           "text": "Rendição total"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vitória dos amigos"
+        },
+        {
+          "id": "c",
+          "text": "Confissão sob acusação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Há confissão no meio do ciclo.",
       "feedbackWrong": {
-        "b": "Ele confessa, não se rende.",
-        "c": "Não há vitória dos amigos."
+        "a": "Ele confessa, não se rende.",
+        "b": "Não há vitória dos amigos."
       },
       "hint": "Pense no que atravessa.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -443,24 +443,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ímpios"
-        },
-        {
-          "id": "b",
           "text": "poderosos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "envelhecem"
+        },
+        {
+          "id": "c",
+          "text": "ímpios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por que os ímpios vivem",
       "feedbackCorrect": "Os ímpios vivem e envelhecem.",
       "feedbackWrong": {
-        "b": "Poderosos descreve o resultado.",
-        "c": "Envelhecem é o segundo verbo."
+        "a": "Poderosos descreve o resultado.",
+        "b": "Envelhecem é o segundo verbo."
       },
       "hint": "Veja o sujeito da pergunta.",
       "learningObjective": "Identificar os ímpios.",
@@ -566,11 +566,11 @@
         },
         {
           "id": "b",
-          "text": "Redentor"
+          "text": "terra"
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "Redentor"
         }
       ],
       "correctOptionId": "a",
@@ -578,10 +578,10 @@
       "evidenceSpan": "Porque eu sei",
       "feedbackCorrect": "Porque introduz a causa.",
       "feedbackWrong": {
-        "b": "Redentor é o objeto do saber.",
-        "c": "Terra é onde se levantará."
+        "b": "Terra é onde se levantará.",
+        "c": "Redentor é o objeto do saber."
       },
-      "hint": "Procure a primeira palavra.",
+      "hint": "Note o elo que abre a confissão.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "Jó 19:25"
@@ -606,11 +606,11 @@
         },
         {
           "id": "b",
-          "text": "Nega qualquer testemunha no céu"
+          "text": "Afirma que a lâmpada nunca se apaga"
         },
         {
           "id": "c",
-          "text": "Afirma que a lâmpada nunca se apaga"
+          "text": "Nega qualquer testemunha no céu"
         },
         {
           "id": "d",
@@ -622,8 +622,8 @@
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Da testemunha ao Redentor.",
       "feedbackWrong": {
-        "b": "16:19 afirma a testemunha.",
-        "c": "18:6 fala da lâmpada.",
+        "b": "18:6 fala da lâmpada.",
+        "c": "16:19 afirma a testemunha.",
         "d": "21:7 pergunta sobre prosperidade."
       },
       "hint": "Una 16:19 e 19:25.",
@@ -670,7 +670,7 @@
       "feedbackWrong": {
         "default": "Comece pela testemunha."
       },
-      "hint": "Pense: acusação → Redentor → prosperidade.",
+      "hint": "Siga o ataque e a esperança que ele não apaga.",
       "learningObjective": "Compreender a etapa.",
       "evidence": [
         "Jó 16:19"
@@ -692,24 +692,24 @@
       "options": [
         {
           "id": "a",
-          "text": "passageiro"
+          "text": "eterno"
         },
         {
           "id": "b",
-          "text": "Redentor"
+          "text": "seguro"
         },
         {
           "id": "c",
-          "text": "lâmpada"
+          "text": "passageiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o júbilo dos ímpios é passageiro",
       "feedbackCorrect": "É passageiro.",
       "feedbackWrong": {
-        "b": "Redentor está em 19:25.",
-        "c": "Lâmpada está em 18:6."
+        "a": "Não é \"eterno\". O versículo diz \"passageiro\": o júbilo dos ímpios é passageiro.",
+        "b": "Não é \"seguro\". O versículo diz \"passageiro\": o júbilo dos ímpios é passageiro."
       },
       "hint": "Veja o predicado.",
       "learningObjective": "Lembrar o júbilo.",
@@ -744,11 +744,11 @@
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Templo sem luz"
         },
         {
           "id": "c",
-          "text": "Templo sem luz"
+          "text": "Lista de reis"
         }
       ],
       "correctOptionId": "a",
@@ -756,8 +756,8 @@
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Nos dois textos, há Redentor.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
-        "c": "Não se fala de templo."
+        "b": "Não se fala de templo.",
+        "c": "Não há lista de reis."
       },
       "hint": "Compare o Redentor.",
       "learningObjective": "Relacionar Jó ao Salmo.",
@@ -781,24 +781,24 @@
       "options": [
         {
           "id": "a",
-          "text": "puro"
-        },
-        {
-          "id": "b",
           "text": "homem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mulher"
+        },
+        {
+          "id": "c",
+          "text": "puro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que se torne puro",
       "feedbackCorrect": "Puro: o cerco de Elifaz.",
       "feedbackWrong": {
-        "b": "Homem é o sujeito.",
-        "c": "Mulher marca o nascimento."
+        "a": "Homem é o sujeito.",
+        "b": "Mulher marca o nascimento."
       },
       "hint": "Veja o fim da pergunta.",
       "learningObjective": "Identificar a pureza.",
@@ -844,7 +844,7 @@
       "feedbackWrong": {
         "default": "Comece por Elifaz."
       },
-      "hint": "Siga: cerco → céu → Redentor.",
+      "hint": "Siga a pressão inicial e o que ela não consegue calar.",
       "learningObjective": "Ver o movimento do ciclo.",
       "evidence": [
         "Jó 15:14",
@@ -921,7 +921,7 @@
         "b": "Eu sei introduz a confissão.",
         "c": "Redentor nomeia quem vive."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o lugar em que ele se levantará.",
       "learningObjective": "Sustentar a leitura do Redentor.",
       "evidence": [
         "Jó 19:25"
@@ -942,29 +942,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé atravessa a acusação e confessa o Redentor"
-        },
-        {
-          "id": "b",
           "text": "Não há testemunha no céu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Prosperidade prova inocência"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Jó abandona toda esperança"
+        },
+        {
+          "id": "d",
+          "text": "A fé atravessa a acusação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Testemunha e Redentor sustentam a leitura.",
       "feedbackWrong": {
-        "b": "16:19 afirma a testemunha.",
-        "c": "21:7 quebra o esquema.",
-        "d": "19:25 confessa esperança."
+        "a": "16:19 afirma a testemunha.",
+        "b": "21:7 quebra o esquema.",
+        "c": "19:25 confessa esperança."
       },
       "hint": "Una 16:19, 19:25 e 21:7.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1010,7 +1010,7 @@
       "feedbackWrong": {
         "default": "Comece pela testemunha."
       },
-      "hint": "Siga: testemunha → Redentor → advogado.",
+      "hint": "Siga a mesma defesa em vozes de épocas distintas.",
       "learningObjective": "Ver o fio da defesa.",
       "evidence": [
         "Jó 16:19",
@@ -1038,11 +1038,11 @@
         },
         {
           "id": "b",
-          "text": "lâmpada"
+          "text": "passageiro"
         },
         {
           "id": "c",
-          "text": "passageiro"
+          "text": "lâmpada"
         }
       ],
       "correctOptionId": "a",
@@ -1050,10 +1050,10 @@
       "evidenceSpan": "a minha testemunha está no céu",
       "feedbackCorrect": "O termo é testemunha.",
       "feedbackWrong": {
-        "b": "Lâmpada está em 18:6.",
-        "c": "Passageiro está em 20:5."
+        "b": "Passageiro está em 20:5.",
+        "c": "Lâmpada está em 18:6."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Repare no papel de quem está no céu.",
       "learningObjective": "Lembrar o termo teológico.",
       "evidence": [
         "Jó 16:19"
@@ -1086,11 +1086,11 @@
         },
         {
           "id": "b",
-          "text": "Lista de leis"
+          "text": "Conquista de terras"
         },
         {
           "id": "c",
-          "text": "Conquista de terras"
+          "text": "Lista de leis"
         }
       ],
       "correctOptionId": "a",
@@ -1098,8 +1098,8 @@
       "evidenceSpan": "o meu Redentor vive",
       "feedbackCorrect": "Nos dois textos, há quem viva e interceda.",
       "feedbackWrong": {
-        "b": "Não há lista de leis.",
-        "c": "Não se fala de conquista."
+        "b": "Não se fala de conquista.",
+        "c": "Não há lista de leis."
       },
       "hint": "Compare a defesa viva.",
       "learningObjective": "Ligar o Redentor a Hebreus.",
@@ -1123,24 +1123,24 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "vara"
         },
         {
           "id": "b",
-          "text": "temor"
+          "text": "paz"
         },
         {
           "id": "c",
-          "text": "vara"
+          "text": "temor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "As suas casas têm paz",
       "feedbackCorrect": "As casas têm paz.",
       "feedbackWrong": {
-        "b": "O texto diz sem temor.",
-        "c": "A vara não está sobre eles."
+        "a": "A vara não está sobre eles.",
+        "c": "O texto diz sem temor."
       },
       "hint": "Veja o objeto de têm.",
       "learningObjective": "Identificar a paz.",
@@ -1186,7 +1186,7 @@
       "feedbackWrong": {
         "default": "Comece por Zofar."
       },
-      "hint": "Siga: Zofar → Jó → Travessia.",
+      "hint": "Siga a tese fácil e a pergunta que a deixa em aberto.",
       "learningObjective": "Ver o fio da prosperidade.",
       "evidence": [
         "Jó 20:5",

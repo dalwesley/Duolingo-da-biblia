@@ -240,27 +240,27 @@
         },
         {
           "id": "b",
-          "text": "O nome de Faraó"
-        },
-        {
-          "id": "c",
           "text": "As pirâmides"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A sua aliança"
+        },
+        {
+          "id": "d",
+          "text": "O nome de Faraó"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lembrei-me da minha aliança",
       "feedbackCorrect": "Ouviu os gemidos e lembrou-se da aliança.",
       "feedbackWrong": {
         "a": "Não fala de tesouros.",
-        "b": "Não é o nome de Faraó.",
-        "c": "Pirâmides não aparecem."
+        "b": "Pirâmides não aparecem.",
+        "d": "Não é o nome de Faraó."
       },
-      "hint": "O que Ele lembrou?",
+      "hint": "Observe o pacto citado depois dos gemidos.",
       "learningObjective": "Observar a memória da aliança.",
       "evidence": [
         "Êxodo 6:5"
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor promete libertar"
+          "text": "Faraó já se arrependeu"
         },
         {
           "id": "b",
-          "text": "Faraó já se arrependeu"
+          "text": "Senhor promete libertar"
         },
         {
           "id": "c",
           "text": "Israel deve fugir sozinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vos libertarei das cargas do Egito",
       "feedbackCorrect": "Diante das cargas, o Senhor promete libertar.",
       "feedbackWrong": {
-        "b": "Ainda não; a promessa vem primeiro.",
+        "a": "Ainda não; a promessa vem primeiro.",
         "c": "A libertação é ato do Senhor."
       },
       "hint": "Compare gemidos e promessa.",
@@ -468,7 +468,7 @@
         "b": "Julgamentos são o meio; o marcador é Portanto.",
         "c": "Filhos são os destinatários."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Note o termo que abre o anúncio aos filhos de Israel.",
       "learningObjective": "Reconhecer o marcador de conclusão.",
       "evidence": [
         "Êxodo 6:6"
@@ -489,31 +489,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Ser povo dispensa conhecer a Deus"
-        },
-        {
-          "id": "b",
           "text": "O conhecimento vem de Faraó"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Tomados por povo, saberão que Ele os tira"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Só conhecerão depois de conquistar Canaã"
+        },
+        {
+          "id": "d",
+          "text": "Ser povo dispensa conhecer a Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sabereis que eu sou o Senhor vosso Deus",
       "feedbackCorrect": "A relação povo–Deus inclui saber quem os tira.",
       "feedbackWrong": {
-        "a": "O texto une povo e conhecimento.",
-        "b": "Faraó não ensina esse saber.",
-        "d": "O saber está ligado à saída do Egito."
+        "a": "Faraó não ensina esse saber.",
+        "c": "O saber está ligado à saída do Egito.",
+        "d": "O texto une povo e conhecimento."
       },
-      "hint": "Leia o \"sabereis\".",
+      "hint": "Note o saber que nasce ao ser tomado por povo.",
       "learningObjective": "Relacionar aliança e conhecimento.",
       "evidence": [
         "Êxodo 6:7"
@@ -580,23 +580,23 @@
       "options": [
         {
           "id": "a",
-          "text": "aliança"
+          "text": "coroa"
         },
         {
           "id": "b",
-          "text": "coroa"
+          "text": "aliança"
         },
         {
           "id": "c",
           "text": "pirâmide"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lembrei-me da minha aliança",
       "feedbackCorrect": "Os gemidos despertam a memória da aliança.",
       "feedbackWrong": {
-        "b": "Não é coroa.",
+        "a": "Não é coroa.",
         "c": "Não é pirâmide."
       },
       "hint": "Minha ___ no fim do verso.",
@@ -748,24 +748,24 @@
         },
         {
           "id": "b",
-          "text": "O Senhor se revela e age para ter um povo"
+          "text": "Deus esqueceu a aliança dos pais"
         },
         {
           "id": "c",
-          "text": "Deus esqueceu a aliança dos pais"
+          "text": "O Senhor se revela e age para ter um povo"
         },
         {
           "id": "d",
           "text": "Israel conquista Canaã sem Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu vos tomarei por meu povo",
       "feedbackCorrect": "Revelação, libertação e relação povo–Deus.",
       "feedbackWrong": {
         "a": "Há também ser povo e conhecer a Deus.",
-        "c": "Ele lembrou-se da aliança.",
+        "b": "Ele lembrou-se da aliança.",
         "d": "Ele dá a terra."
       },
       "hint": "Una 6:2, 6:6 e 6:7.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece por Gênesis; depois Êxodo e Paulo."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "Pense em \"me lembrei da minha aliança\" (Êxodo 6:5).",
       "learningObjective": "Ver a aliança atravessar a Escritura.",
       "evidence": [
         "Gênesis 17:7",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "humano"
+          "text": "poderoso"
         },
         {
           "id": "b",
-          "text": "fraco"
+          "text": "humano"
         },
         {
           "id": "c",
-          "text": "poderoso"
+          "text": "fraco"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "com braço poderoso",
       "feedbackCorrect": "O resgate é com braço poderoso e julgamentos.",
       "feedbackWrong": {
-        "a": "Não é braço humano.",
-        "b": "O texto diz poderoso."
+        "b": "Não é braço humano.",
+        "c": "O texto diz poderoso."
       },
       "hint": "Adjetivo de \"braço\".",
       "learningObjective": "Lembrar o termo do poder de Deus.",
@@ -885,11 +885,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Construção de barcos"
+          "text": "Lista de pragas"
         },
         {
           "id": "b",
-          "text": "Lista de pragas"
+          "text": "Construção de barcos"
         },
         {
           "id": "c",
@@ -901,8 +901,8 @@
       "evidenceSpan": "serei o vosso Deus",
       "feedbackCorrect": "Paulo ecoa a fórmula da aliança do Êxodo.",
       "feedbackWrong": {
-        "a": "Não é o tema.",
-        "b": "Não é lista de pragas."
+        "a": "Não é lista de pragas.",
+        "b": "Não é o tema."
       },
       "hint": "A fórmula povo–Deus.",
       "learningObjective": "Ligar Êxodo e a igreja.",

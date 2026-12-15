@@ -172,23 +172,23 @@
       "options": [
         {
           "id": "a",
-          "text": "cabra"
+          "text": "homem"
         },
         {
           "id": "b",
-          "text": "homem"
+          "text": "cabra"
         },
         {
           "id": "c",
           "text": "acampamento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um boi, um cordeiro ou uma cabra",
       "feedbackCorrect": "Três animais de sacrifício são citados.",
       "feedbackWrong": {
-        "b": "O homem é quem sacrifica.",
+        "a": "O homem é quem sacrifica.",
         "c": "O acampamento é o lugar."
       },
       "hint": "Veja o terceiro animal.",
@@ -212,29 +212,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pagava uma multa ao sacerdote"
-        },
-        {
-          "id": "b",
-          "text": "Ficava impuro até à tarde"
-        },
-        {
-          "id": "c",
           "text": "Era cortado do meio do seu povo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Pagava uma multa ao sacerdote"
+        },
+        {
+          "id": "c",
           "text": "Devia oferecer dois animais"
+        },
+        {
+          "id": "d",
+          "text": "Ficava impuro até à tarde"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esse homem será cortado do meio do seu povo",
       "feedbackCorrect": "A desobediência era grave.",
       "feedbackWrong": {
-        "a": "Não há multa citada.",
-        "b": "O verso fala de algo bem mais sério.",
-        "d": "O texto não pede dobro."
+        "b": "Não há multa citada.",
+        "c": "O texto não pede dobro.",
+        "d": "O verso fala de algo bem mais sério."
       },
       "hint": "Veja o que acontece com esse homem.",
       "learningObjective": "Escolher a leitura que o texto sustenta (17:4).",
@@ -302,24 +302,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pobres"
-        },
-        {
-          "id": "b",
           "text": "demônios"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "reis"
+        },
+        {
+          "id": "c",
+          "text": "pobres"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aos demônios",
       "feedbackCorrect": "O culto do campo podia virar idolatria.",
       "feedbackWrong": {
-        "a": "O texto não fala de pobres.",
-        "c": "Reis não aparecem."
+        "b": "Reis não aparecem.",
+        "c": "O texto não fala de pobres."
       },
       "hint": "Veja a quem o povo se prostituía.",
       "learningObjective": "Lembrar a palavra exata do versículo (17:7).",
@@ -425,24 +425,24 @@
       "options": [
         {
           "id": "a",
-          "text": "campo"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "tenda"
+          "text": "campo"
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "tenda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que imolam em campo aberto",
       "feedbackCorrect": "O sacrifício no campo devia ser levado à tenda.",
       "feedbackWrong": {
-        "b": "A tenda é para onde devem ir.",
-        "c": "O sacerdote é quem recebe."
+        "a": "O sacerdote é quem recebe.",
+        "c": "A tenda é para onde devem ir."
       },
       "hint": "Veja o lugar aberto do verso.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (17:5).",
@@ -465,29 +465,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que o sacerdote venda a carne no campo"
-        },
-        {
-          "id": "b",
-          "text": "Para oferecê-los ao Senhor como ofertas pacíficas"
-        },
-        {
-          "id": "c",
           "text": "Para contar quantos animais havia no povo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Para que o sacerdote venda a carne no campo"
+        },
+        {
+          "id": "c",
           "text": "Para guardar o sangue dentro do santuário"
+        },
+        {
+          "id": "d",
+          "text": "Para oferecê-los ao Senhor como ofertas pacíficas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "e os ofereçam como ofertas pacíficas ao SENHOR",
       "feedbackCorrect": "O que era feito no campo vira culto ao Senhor.",
       "feedbackWrong": {
-        "a": "Não há venda.",
-        "c": "O texto não fala de contagem.",
-        "d": "O sangue vai ao altar."
+        "a": "O texto não fala de contagem.",
+        "b": "Não há venda.",
+        "c": "O sangue vai ao altar."
       },
       "hint": "Veja o tipo de oferta citado.",
       "learningObjective": "Escolher a leitura que o texto sustenta (17:5).",
@@ -603,24 +603,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ídolos não fazem diferença"
+          "text": "Sacrifício aos ídolos é aos demônios"
         },
         {
           "id": "b",
-          "text": "Comunhão com todos os deuses"
+          "text": "Ídolos não fazem diferença"
         },
         {
           "id": "c",
-          "text": "Sacrifício aos ídolos é aos demônios"
+          "text": "Comunhão com todos os deuses"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aos demônios",
       "feedbackCorrect": "Paulo também liga o sacrifício pagão aos demônios.",
       "feedbackWrong": {
-        "a": "Paulo alerta contra isso.",
-        "b": "Paulo não quer comunhão com demônios."
+        "b": "Paulo alerta contra isso.",
+        "c": "Paulo não quer comunhão com demônios."
       },
       "hint": "Veja a quem Paulo diz que vão os sacrifícios pagãos.",
       "learningObjective": "Ligar o versículo ao seu contexto (17:7).",
@@ -719,7 +719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O lugar do sacrifício não importava a Deus"
+          "text": "Os demônios aceitavam ofertas pacíficas"
         },
         {
           "id": "b",
@@ -727,11 +727,11 @@
         },
         {
           "id": "c",
-          "text": "Os demônios aceitavam ofertas pacíficas"
+          "text": "O povo já não corria risco de idolatria"
         },
         {
           "id": "d",
-          "text": "O povo já não corria risco de idolatria"
+          "text": "O lugar do sacrifício não importava a Deus"
         }
       ],
       "correctOptionId": "b",
@@ -739,9 +739,9 @@
       "evidenceSpan": "E nunca mais oferecerão seus sacrifícios aos demônios",
       "feedbackCorrect": "O lugar certo protege o povo da idolatria.",
       "feedbackWrong": {
-        "a": "A lei manda ir à tenda.",
-        "c": "O texto proíbe isso.",
-        "d": "O verso mostra que o risco era real."
+        "a": "O texto proíbe isso.",
+        "c": "O verso mostra que o risco era real.",
+        "d": "A lei manda ir à tenda."
       },
       "hint": "Veja a quem o povo oferecia sacrifícios no campo.",
       "learningObjective": "Escolher a leitura que o texto sustenta (17:7).",
@@ -813,11 +813,11 @@
         },
         {
           "id": "b",
-          "text": "guardou"
+          "text": "vendeu"
         },
         {
           "id": "c",
-          "text": "vendeu"
+          "text": "guardou"
         }
       ],
       "correctOptionId": "a",
@@ -825,8 +825,8 @@
       "evidenceSpan": "ele derramou sangue",
       "feedbackCorrect": "Matar fora do altar era derramar sangue.",
       "feedbackWrong": {
-        "b": "Ele não guardou o sangue.",
-        "c": "Não há venda."
+        "b": "Não há venda.",
+        "c": "Ele não guardou o sangue."
       },
       "hint": "Veja como o verso descreve o ato dele.",
       "learningObjective": "Lembrar a palavra exata do versículo (17:4).",
@@ -857,24 +857,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Adorar só no monte"
+          "text": "Adorar em espírito e verdade"
         },
         {
           "id": "b",
-          "text": "Adorar sem verdade"
+          "text": "Adorar só no monte"
         },
         {
           "id": "c",
-          "text": "Adorar em espírito e verdade"
+          "text": "Adorar sem verdade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "à porta da tenda da congregação",
       "feedbackCorrect": "Jesus fala de verdadeiros adoradores em espírito e verdade.",
       "feedbackWrong": {
-        "a": "Jesus vai além do monte.",
-        "b": "Jesus pede verdade."
+        "b": "Jesus vai além do monte.",
+        "c": "Jesus pede verdade."
       },
       "hint": "Veja como Jesus descreve os verdadeiros adoradores.",
       "learningObjective": "Ligar o versículo ao seu contexto (17:5).",

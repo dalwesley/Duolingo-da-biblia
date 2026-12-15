@@ -1,0 +1,713 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 21:1–9",
+    "passages": [
+      {
+        "ref": "2 Samuel 21:1–9"
+      }
+    ],
+    "context": "Nos dias de Josué, Israel jurou poupar Gibeão. Saul, depois, perseguiu esse povo. No reinado de Davi a terra fica anos sem colheita.",
+    "keyword": "juramento",
+    "keywordGloss": "Voto de poupar os gibeonitas, quebrado por Saul e ainda cobrado quando a fome chega.",
+    "focusQuestion": "Há algum compromisso antigo, quebrado por outros, que ainda pesa sobre você?",
+    "reflectionPrompts": [
+      "Três anos de fome",
+      "Voto quebrado",
+      "Filho de Jônatas"
+    ],
+    "facts": [
+      {
+        "text": "Houve fome por três anos seguidos nos dias de Davi.",
+        "evidenceRef": "2 Samuel 21:1",
+        "evidenceSpan": "três anos consecutivos"
+      },
+      {
+        "text": "O Senhor respondeu que havia culpa de sangue sobre Saul e sua casa.",
+        "evidenceRef": "2 Samuel 21:1",
+        "evidenceSpan": "Há culpa de sangue sobre Saul"
+      },
+      {
+        "text": "Os filhos de Israel tinham jurado poupar os gibeonitas.",
+        "evidenceRef": "2 Samuel 21:2",
+        "evidenceSpan": "juramento para poupá-los"
+      },
+      {
+        "text": "Saul buscou destruir os gibeonitas, apesar desse voto.",
+        "evidenceRef": "2 Samuel 21:2",
+        "evidenceSpan": "Saul buscou destruí-los"
+      },
+      {
+        "text": "Davi poupou Mefibosete, filho de Jônatas, por causa do juramento.",
+        "evidenceRef": "2 Samuel 21:7",
+        "evidenceSpan": "o rei poupou Mefibosete"
+      },
+      {
+        "text": "Os sete morreram juntos no início da colheita da cevada.",
+        "evidenceRef": "2 Samuel 21:9",
+        "evidenceSpan": "os sete morreram juntos"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "juramento",
+        "gloss": "Voto de poupar os gibeonitas e também o vínculo entre Davi e Jônatas."
+      },
+      {
+        "term": "gibeonitas",
+        "gloss": "Povo poupado por Israel e, mais tarde, atacado por Saul."
+      },
+      {
+        "term": "fome",
+        "gloss": "Os três anos sem colheita que levam Davi a consultar o Senhor."
+      }
+    ],
+    "structure": [
+      {
+        "label": "Fome e resposta do Senhor",
+        "evidenceRef": "2 Samuel 21:1"
+      },
+      {
+        "label": "O voto que Saul quebrou",
+        "evidenceRef": "2 Samuel 21:2"
+      },
+      {
+        "label": "O pedido dos sete homens",
+        "evidenceRef": "2 Samuel 21:3–6"
+      },
+      {
+        "label": "Um poupado e sete entregues",
+        "evidenceRef": "2 Samuel 21:7–9"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "causa",
+        "text": "Há culpa de sangue sobre Saul porque ele matou os gibeonitas.",
+        "marker": "porque",
+        "evidenceRef": "2 Samuel 21:1"
+      },
+      {
+        "kind": "contraste",
+        "text": "Israel tinha jurado poupá-los; contudo, Saul buscou destruí-los.",
+        "marker": "contudo",
+        "evidenceRef": "2 Samuel 21:2"
+      },
+      {
+        "kind": "contraste",
+        "text": "Davi entrega filhos de Saul, porém poupa o filho de Jônatas.",
+        "marker": "Porém",
+        "evidenceRef": "2 Samuel 21:7"
+      }
+    ],
+    "crossRefs": [
+      {
+        "ref": "Josué 9:15",
+        "bridge": "Juramento que poupa Gibeão"
+      },
+      {
+        "ref": "1 Samuel 20:42",
+        "bridge": "Juramento entre as descendências"
+      },
+      {
+        "ref": "2 Samuel 9:7",
+        "bridge": "Bondade por amor de Jônatas"
+      }
+    ],
+    "misreadings": [
+      {
+        "text": "A fome de três anos não tem causa no texto.",
+        "why": "Davi consulta o Senhor, e a resposta aponta culpa de sangue de Saul."
+      },
+      {
+        "text": "Davi entregou aos gibeonitas o filho de Jônatas.",
+        "why": "O rei poupa Mefibosete, filho de Jônatas, por causa do juramento."
+      },
+      {
+        "text": "Os gibeonitas pediram prata e ouro como resgate.",
+        "why": "Eles dizem que a questão não é por prata nem por ouro."
+      }
+    ],
+    "centralInsight": "Davi busca reparar o juramento quebrado: a justiça adiada ainda pesa.",
+    "anchorQuestion": "Por que Davi poupou o filho de Jônatas diante dos gibeonitas?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "Em 2 Samuel 21:1, Davi consultou o Senhor e ouviu que havia culpa de sangue sobre Saul.",
+      "verseRef": "2 Samuel 21:1",
+      "correctOptionId": "true",
+      "evidenceSpan": "Há culpa de sangue sobre Saul",
+      "feedbackCorrect": "Davi consulta, e a resposta aponta culpa de sangue sobre Saul.",
+      "feedbackWrong": {
+        "false": "A resposta nomeia Saul e a casa dele por causa dos gibeonitas."
+      },
+      "hint": "Leia a resposta que Davi recebe depois de consultar.",
+      "learningObjective": "Observar a resposta do Senhor sobre a culpa de Saul.",
+      "evidence": [
+        "2 Samuel 21:1"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 21:1, toque o que persistiu por três anos.",
+      "verseRef": "2 Samuel 21:1",
+      "options": [
+        {
+          "id": "a",
+          "text": "sangue"
+        },
+        {
+          "id": "b",
+          "text": "fome"
+        },
+        {
+          "id": "c",
+          "text": "casa"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "uma fome que persistiu por três anos",
+      "feedbackCorrect": "A fome é o que dura três anos, antes da consulta de Davi.",
+      "feedbackWrong": {
+        "a": "O sangue é a culpa apontada, não o que durou três anos.",
+        "c": "A casa é a de Saul, citada na resposta, não o flagelo dos anos."
+      },
+      "hint": "Procure o que o texto diz que durou anos, antes da consulta.",
+      "learningObjective": "Identificar a fome como o que durou três anos.",
+      "evidence": [
+        "2 Samuel 21:1"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "Segundo 2 Samuel 21:6, quantos homens os gibeonitas pediram da casa de Saul?",
+      "verseRef": "2 Samuel 21:6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dois homens da casa"
+        },
+        {
+          "id": "b",
+          "text": "Sete homens da casa"
+        },
+        {
+          "id": "c",
+          "text": "Cinco homens da casa"
+        },
+        {
+          "id": "d",
+          "text": "Dez homens da casa"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "sete homens de seus filhos",
+      "feedbackCorrect": "O pedido é de sete homens dos filhos de Saul.",
+      "feedbackWrong": {
+        "a": "Dois é o número dos filhos de Rispa, não o total pedido.",
+        "c": "Cinco é o número dos filhos de Merabe, não o total.",
+        "d": "Dez não aparece. O pedido fala em sete."
+      },
+      "hint": "Leia o número que os gibeonitas pedem para entregar.",
+      "learningObjective": "Observar que o pedido foi de sete homens.",
+      "evidence": [
+        "2 Samuel 21:6"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte 2 Samuel 21:1 na ordem do texto.",
+      "verseRef": "2 Samuel 21:1",
+      "options": [
+        {
+          "id": "a",
+          "text": "houve uma fome que persistiu por três anos"
+        },
+        {
+          "id": "b",
+          "text": "Davi consultou ao SENHOR"
+        },
+        {
+          "id": "c",
+          "text": "Há culpa de sangue sobre Saul"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "houve uma fome que persistiu por três anos",
+      "feedbackCorrect": "O versículo vai da fome à consulta e, então, à resposta.",
+      "feedbackWrong": {
+        "default": "A falta vem primeiro. A consulta leva à resposta."
+      },
+      "hint": "Siga o sofrimento longo e a pergunta que recebe um responsável.",
+      "learningObjective": "Reconhecer a ordem da fome, da consulta e da resposta.",
+      "evidence": [
+        "2 Samuel 21:1"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 21:9, que palavra o texto usa no fim da colheita que começava?",
+      "verseRef": "2 Samuel 21:9",
+      "options": [
+        {
+          "id": "a",
+          "text": "prata"
+        },
+        {
+          "id": "b",
+          "text": "cevada"
+        },
+        {
+          "id": "c",
+          "text": "sangue"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "colheita da cevada",
+      "feedbackCorrect": "Os sete morrem no início da colheita da cevada.",
+      "feedbackWrong": {
+        "a": "Prata aparece na recusa do resgate, não no fim deste versículo.",
+        "c": "Sangue é a culpa de Saul, não o que se colhia naqueles dias."
+      },
+      "hint": "Note a última palavra do versículo.",
+      "learningObjective": "Lembrar a colheita nomeada na morte dos sete.",
+      "evidence": [
+        "2 Samuel 21:9"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "Diante disso, o que 2 Samuel 21:2 mostra?",
+      "verseRef": "2 Samuel 21:2",
+      "passageA": {
+        "ref": "2 Samuel 21:2"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Nos dias de Josué, Israel jurou poupar o povo de Gibeão e deixá-lo viver."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Josué renovou a guerra em Gibeão"
+        },
+        {
+          "id": "b",
+          "text": "Saul tentou destruir os poupados"
+        },
+        {
+          "id": "c",
+          "text": "Israel nunca fez voto algum"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "Saul buscou destruí-los",
+      "feedbackCorrect": "O voto antigo existe. Saul, contudo, buscou destruir esse povo.",
+      "feedbackWrong": {
+        "a": "Josué não reabre a guerra aqui. Quem persegue é Saul.",
+        "c": "O texto afirma o voto. O que falha é o respeito a ele."
+      },
+      "hint": "Leia o que aconteceu com o voto depois que ele foi feito.",
+      "learningObjective": "Ligar o voto antigo à perseguição feita por Saul.",
+      "evidence": [
+        "2 Samuel 21:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "Em 2 Samuel 21:4, os gibeonitas pediram prata e ouro a Davi como resgate.",
+      "verseRef": "2 Samuel 21:4",
+      "correctOptionId": "false",
+      "evidenceSpan": "Não é por prata nem ouro",
+      "feedbackCorrect": "Eles negam prata e ouro. A questão com Saul é de outro tipo.",
+      "feedbackWrong": {
+        "true": "A frase começa com uma negativa. Não é prata nem ouro que eles pedem."
+      },
+      "hint": "Note o que os gibeonitas dizem sobre prata e ouro.",
+      "learningObjective": "Compreender que o pedido não é um resgate em metal.",
+      "evidence": [
+        "2 Samuel 21:4"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 21:1, toque a palavra que liga a culpa de Saul à morte dos gibeonitas.",
+      "verseRef": "2 Samuel 21:1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Então"
+        },
+        {
+          "id": "b",
+          "text": "porque"
+        },
+        {
+          "id": "c",
+          "text": "sobre"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "porque ele matou os gibeonitas",
+      "feedbackCorrect": "Porque explica a culpa: Saul matou os gibeonitas.",
+      "feedbackWrong": {
+        "a": "Então liga a fome à consulta, não a culpa ao assassinato.",
+        "c": "Sobre diz onde a culpa recai, não por que ela existe."
+      },
+      "hint": "Note o elo entre a culpa e o que Saul fez a esse povo.",
+      "learningObjective": "Reconhecer a causa que o Senhor dá para a culpa de Saul.",
+      "evidence": [
+        "2 Samuel 21:1"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "Como o juramento de Israel se relaciona com a ação de Saul em 2 Samuel 21:2?",
+      "verseRef": "2 Samuel 21:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saul renovou o voto de poupar todos"
+        },
+        {
+          "id": "b",
+          "text": "Saul quis destruir os poupados"
+        },
+        {
+          "id": "c",
+          "text": "Israel nunca jurou coisa alguma a eles"
+        },
+        {
+          "id": "d",
+          "text": "Os gibeonitas eram filhos de Israel"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "contudo, Saul buscou destruí-los",
+      "feedbackCorrect": "Havia voto de poupar. Saul, contudo, buscou destruir esse povo.",
+      "feedbackWrong": {
+        "a": "Saul não renova o voto. Ele age contra ele.",
+        "c": "O texto afirma que Israel jurou poupá-los.",
+        "d": "Eles não eram de Israel. Eram do resto dos amorreus."
+      },
+      "hint": "Compare o voto de poupar com o que Saul fez depois.",
+      "learningObjective": "Relacionar o juramento de Israel à perseguição de Saul.",
+      "evidence": [
+        "2 Samuel 21:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como avança o relato da fome e dos gibeonitas?",
+      "verseRef": "2 Samuel 21:7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Três anos sem colheita"
+        },
+        {
+          "id": "b",
+          "text": "O voto antigo foi quebrado"
+        },
+        {
+          "id": "c",
+          "text": "Sete são entregues e um é poupado"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "o rei poupou Mefibosete",
+      "feedbackCorrect": "A fome leva ao voto quebrado e, só então, à separação dos nomes.",
+      "feedbackWrong": {
+        "default": "A terra sofre antes. A separação dos nomes vem por último."
+      },
+      "hint": "Note que a resposta divina explica o passado antes de qualquer nome ser separado.",
+      "learningObjective": "Compreender o caminho da fome até quem é poupado.",
+      "evidence": [
+        "2 Samuel 21:7"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 21:2, o que o texto põe como causa da perseguição de Saul?",
+      "verseRef": "2 Samuel 21:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "medo"
+        },
+        {
+          "id": "b",
+          "text": "zelo"
+        },
+        {
+          "id": "c",
+          "text": "cansaço"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "por causa de seu zelo",
+      "feedbackCorrect": "Saul age por zelo pelos filhos de Israel e de Judá.",
+      "feedbackWrong": {
+        "a": "O texto não fala de medo. A causa nomeada é outra.",
+        "c": "Não é cansaço. O motivo citado é o fervor de Saul pelo povo."
+      },
+      "hint": "Note a palavra que explica Saul, perto do fim do versículo.",
+      "learningObjective": "Compreender o motivo que o texto dá para a ação de Saul.",
+      "evidence": [
+        "2 Samuel 21:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 21:2 a Josué 9:15?",
+      "verseRef": "2 Samuel 21:2",
+      "passageA": {
+        "ref": "2 Samuel 21:2"
+      },
+      "passageB": {
+        "ref": "Josué 9:15"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Guerra aberta sem acordo"
+        },
+        {
+          "id": "b",
+          "text": "Juramento que poupa Gibeão"
+        },
+        {
+          "id": "c",
+          "text": "Aliança paga com ouro"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "juramento para poupá-los",
+      "feedbackCorrect": "Josué jurou poupar Gibeão. Samuel lembra esse voto feito a eles.",
+      "feedbackWrong": {
+        "a": "Os dois textos falam de um acordo de vida, não de guerra aberta.",
+        "c": "Nem Josué nem este relato cobram ouro por aquele povo."
+      },
+      "hint": "Compare o que foi garantido àquele povo com este relato.",
+      "learningObjective": "Relacionar o voto de Josué ao juramento lembrado por Davi.",
+      "evidence": [
+        "2 Samuel 21:2",
+        "Josué 9:15"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "Em 2 Samuel 21:7, Davi entregou Mefibosete, filho de Jônatas, aos gibeonitas.",
+      "verseRef": "2 Samuel 21:7",
+      "correctOptionId": "false",
+      "evidenceSpan": "o rei poupou Mefibosete",
+      "feedbackCorrect": "O filho de Jônatas é poupado. Outro Mefibosete, filho de Rispa, é que sai.",
+      "feedbackWrong": {
+        "true": "O versículo diz que o rei poupou o filho de Jônatas por causa do juramento."
+      },
+      "hint": "Leia o verbo do rei sobre o filho de Jônatas.",
+      "learningObjective": "Distinguir o filho de Jônatas poupado do outro Mefibosete.",
+      "evidence": [
+        "2 Samuel 21:7"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 21:7, toque o que o rei fez com o filho de Jônatas.",
+      "verseRef": "2 Samuel 21:7",
+      "options": [
+        {
+          "id": "a",
+          "text": "juramento"
+        },
+        {
+          "id": "b",
+          "text": "poupou"
+        },
+        {
+          "id": "c",
+          "text": "Jônatas"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "o rei poupou Mefibosete",
+      "feedbackCorrect": "O rei poupa o filho de Jônatas por causa do juramento entre ele e Davi.",
+      "feedbackWrong": {
+        "a": "O juramento é a razão, não o gesto do rei com o filho.",
+        "c": "Jônatas é o pai. O que o rei faz com o filho é outra palavra."
+      },
+      "hint": "Olhe a primeira frase, antes da razão do gesto.",
+      "learningObjective": "Sustentar no texto que Davi poupou o filho de Jônatas.",
+      "evidence": [
+        "2 Samuel 21:7"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "Que leitura 2 Samuel 21:7–8 sustenta sobre Mefibosete, filho de Jônatas?",
+      "verseRef": "2 Samuel 21:7–8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ele foi um dos sete enforcados"
+        },
+        {
+          "id": "b",
+          "text": "O voto com Jônatas o protege"
+        },
+        {
+          "id": "c",
+          "text": "Davi esqueceu o voto com Jônatas"
+        },
+        {
+          "id": "d",
+          "text": "Rispa pediu que ele fosse poupado"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "em razão do juramento ao Senhor",
+      "feedbackCorrect": "O juramento entre Davi e Jônatas faz o rei poupar esse filho.",
+      "feedbackWrong": {
+        "a": "O enforcado de mesmo nome é filho de Rispa, não de Jônatas.",
+        "c": "Davi não esquece. O texto diz que ele poupa por causa do juramento.",
+        "d": "Rispa não pede isso neste trecho. Quem poupa é o rei, pelo voto."
+      },
+      "hint": "Compare o filho de Jônatas com os nomes que o rei toma em seguida.",
+      "learningObjective": "Interpretar a poupança do filho de Jônatas como fidelidade ao juramento.",
+      "evidence": [
+        "2 Samuel 21:7–8"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Coloque estes passos na ordem em que a Bíblia os conta.",
+      "verseRef": "2 Samuel 21:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Israel jura poupar Gibeão"
+        },
+        {
+          "id": "b",
+          "text": "Saul tenta apagar esse povo"
+        },
+        {
+          "id": "c",
+          "text": "Davi acerta a culpa adiada"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "Saul buscou destruí-los",
+      "feedbackCorrect": "O voto é antigo. Saul o fere, e Davi é quem enfrenta a culpa.",
+      "feedbackWrong": {
+        "default": "O compromisso vem de uma geração anterior. O acerto de Davi é o último passo."
+      },
+      "hint": "Siga o fio de um compromisso que não morre quando alguém o fere.",
+      "learningObjective": "Ver a fome de Davi como cobrança de um voto antigo.",
+      "evidence": [
+        "2 Samuel 21:2",
+        "Josué 9:15",
+        "2 Samuel 21:1"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 21:7, o que havia entre Davi e Jônatas e levou o rei a poupar o filho?",
+      "verseRef": "2 Samuel 21:7–8",
+      "options": [
+        {
+          "id": "a",
+          "text": "banquete"
+        },
+        {
+          "id": "b",
+          "text": "juramento"
+        },
+        {
+          "id": "c",
+          "text": "temor"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "em razão do juramento ao Senhor",
+      "feedbackCorrect": "O juramento entre Davi e Jônatas é a razão de poupar o filho.",
+      "feedbackWrong": {
+        "a": "Não há banquete neste versículo. O vínculo citado é outro.",
+        "c": "Temor não é a palavra. O texto fala de um compromisso diante do Senhor."
+      },
+      "hint": "Lembre o que está escrito logo antes de ao Senhor.",
+      "learningObjective": "Lembrar o termo que protege o filho de Jônatas.",
+      "evidence": [
+        "2 Samuel 21:7"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 21:7 a 1 Samuel 20:42?",
+      "verseRef": "2 Samuel 21:7",
+      "passageA": {
+        "ref": "2 Samuel 21:7"
+      },
+      "passageB": {
+        "ref": "1 Samuel 20:42"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Ruptura entre as casas"
+        },
+        {
+          "id": "b",
+          "text": "Juramento entre as casas"
+        },
+        {
+          "id": "c",
+          "text": "Banquete na mesa real"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "juramento ao Senhor que existia entre Davi e Jônatas",
+      "feedbackCorrect": "O voto entre Davi e Jônatas alcança a descendência, e o filho é poupado.",
+      "feedbackWrong": {
+        "a": "Os dois textos falam de um laço que permanece, não de ruptura.",
+        "c": "A mesa de Davi está em outro relato. Aqui o laço é o voto."
+      },
+      "hint": "Leia o que vale entre a descendência de Davi e a de Jônatas.",
+      "learningObjective": "Ligar a poupança do filho ao voto feito entre Davi e Jônatas.",
+      "evidence": [
+        "2 Samuel 21:7",
+        "1 Samuel 20:42"
+      ]
+    }
+  ]
+}

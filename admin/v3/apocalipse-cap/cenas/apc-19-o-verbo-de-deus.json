@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Palavra de Deus"
-        },
-        {
-          "id": "b",
           "text": "cavalos brancos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "linho finíssimo"
+        },
+        {
+          "id": "c",
+          "text": "Palavra de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seu nome é a Palavra de Deus",
       "feedbackCorrect": "O nome é a Palavra de Deus.",
       "feedbackWrong": {
-        "b": "Cavalos brancos aparecem com os exércitos.",
-        "c": "Linho descreve as vestes dos exércitos."
+        "a": "Cavalos brancos aparecem com os exércitos.",
+        "b": "Linho descreve as vestes dos exércitos."
       },
       "hint": "Procure o nome no fim do versículo.",
       "learningObjective": "Identificar o nome do cavaleiro.",
@@ -245,15 +245,15 @@
         },
         {
           "id": "b",
-          "text": "Servo dos servos e amigo dos reis"
-        },
-        {
-          "id": "c",
           "text": "Profeta dos mares e juiz oculto"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Guardião da besta e do dragão"
+        },
+        {
+          "id": "d",
+          "text": "Servo dos servos e amigo dos reis"
         }
       ],
       "correctOptionId": "a",
@@ -261,11 +261,11 @@
       "evidenceSpan": "Rei dos Reis e Senhor dos Senhores",
       "feedbackCorrect": "O título inscrito é Rei dos Reis e Senhor dos Senhores.",
       "feedbackWrong": {
-        "b": "Esse título não aparece no versículo.",
-        "c": "O texto não usa esse nome.",
-        "d": "Ele fere as nações; não guarda a besta."
+        "b": "O texto não usa esse nome.",
+        "c": "Ele fere as nações; não guarda a besta.",
+        "d": "Esse título não aparece no versículo."
       },
-      "hint": "Leia o nome inscrito.",
+      "hint": "O cavaleiro de olhos em chama traz muitos diademas.",
       "learningObjective": "Observar o título no manto e na coxa.",
       "evidence": [
         "Apocalipse 19:16"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "afiada"
+          "text": "oculta"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "oculta"
+          "text": "afiada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "espada afiada",
       "feedbackCorrect": "A espada que sai da boca é afiada.",
       "feedbackWrong": {
-        "b": "Quebrada não aparece.",
-        "c": "Oculta não aparece."
+        "a": "Oculta não aparece.",
+        "b": "Quebrada não aparece."
       },
       "hint": "Veja o adjetivo da espada.",
       "learningObjective": "Lembrar como a espada é descrita.",
@@ -374,7 +374,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "No manto e na coxa está o título Rei dos Reis e Senhor dos Senhores."
+        "text": "No manto e na coxa do cavaleiro está inscrito um nome."
       },
       "options": [
         {
@@ -383,11 +383,11 @@
         },
         {
           "id": "b",
-          "text": "A besta governa sozinha"
+          "text": "O céu permanece fechado"
         },
         {
           "id": "c",
-          "text": "O céu permanece fechado"
+          "text": "A besta governa sozinha"
         }
       ],
       "correctOptionId": "a",
@@ -395,8 +395,8 @@
       "evidenceSpan": "Rei dos Reis e Senhor dos Senhores",
       "feedbackCorrect": "O título inscrito define a autoridade do cavaleiro.",
       "feedbackWrong": {
-        "b": "Ele fere as nações e traz o título real.",
-        "c": "O céu está aberto no início da visão."
+        "b": "O céu está aberto no início da visão.",
+        "c": "Ele fere as nações e traz o título real."
       },
       "hint": "Leia o nome inscrito.",
       "learningObjective": "Ligar 19:16 ao título real.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "para"
+          "text": "cetro"
         },
         {
           "id": "b",
-          "text": "cetro"
+          "text": "para"
         },
         {
           "id": "c",
           "text": "lagar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para ferir as nações",
       "feedbackCorrect": "Para introduz o propósito: ferir as nações.",
       "feedbackWrong": {
-        "b": "Cetro descreve o governo.",
+        "a": "Cetro descreve o governo.",
         "c": "Lagar descreve outra ação."
       },
       "hint": "Procure a palavra antes de ferir.",
@@ -584,23 +584,23 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "engano"
         },
         {
           "id": "b",
-          "text": "engano"
+          "text": "justiça"
         },
         {
           "id": "c",
           "text": "medo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "guerreia com justiça",
       "feedbackCorrect": "O modo da guerra é com justiça.",
       "feedbackWrong": {
-        "b": "Engano não aparece.",
+        "a": "Engano não aparece.",
         "c": "Medo não aparece."
       },
       "hint": "Veja a palavra no fim da frase.",
@@ -632,23 +632,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A Palavra era Deus"
+          "text": "Os diademas da cabeça"
         },
         {
           "id": "b",
-          "text": "Os diademas da cabeça"
+          "text": "A Palavra era Deus"
         },
         {
           "id": "c",
           "text": "O lagar da ira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Palavra de Deus",
       "feedbackCorrect": "Os dois textos ligam Jesus à Palavra.",
       "feedbackWrong": {
-        "b": "Diademas estão em 19:12; a ponte é a Palavra.",
+        "a": "Diademas estão em 19:12; a ponte é a Palavra.",
         "c": "O lagar está em 19:15; a ponte é a Palavra."
       },
       "hint": "Compare o nome Palavra.",
@@ -711,11 +711,11 @@
         },
         {
           "id": "b",
-          "text": "sua coxa"
+          "text": "seu manto"
         },
         {
           "id": "c",
-          "text": "seu manto"
+          "text": "sua coxa"
         }
       ],
       "correctOptionId": "a",
@@ -723,8 +723,8 @@
       "evidenceSpan": "Rei dos Reis e Senhor dos Senhores",
       "feedbackCorrect": "O título está em Rei dos Reis e Senhor dos Senhores.",
       "feedbackWrong": {
-        "b": "Coxa é o lugar da inscrição.",
-        "c": "Manto é o lugar da inscrição."
+        "b": "Manto é o lugar da inscrição.",
+        "c": "Coxa é o lugar da inscrição."
       },
       "hint": "Procure o nome inscrito.",
       "learningObjective": "Tocar o trecho do título real.",
@@ -751,11 +751,11 @@
         },
         {
           "id": "b",
-          "text": "O cavaleiro guerreia sem qualquer justiça"
+          "text": "O céu permanece fechado nesta visão"
         },
         {
           "id": "c",
-          "text": "O céu permanece fechado nesta visão"
+          "text": "O cavaleiro guerreia sem qualquer justiça"
         },
         {
           "id": "d",
@@ -767,8 +767,8 @@
       "evidenceSpan": "julga e guerreia com justiça",
       "feedbackCorrect": "O texto amarra juízo e guerra à justiça.",
       "feedbackWrong": {
-        "b": "O texto diz com justiça.",
-        "c": "João vê o céu aberto.",
+        "b": "João vê o céu aberto.",
+        "c": "O texto diz com justiça.",
         "d": "O cavaleiro é Fiel e Verdadeiro."
       },
       "hint": "Veja o modo do juízo e da guerra.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Fiel que julga."
       },
-      "hint": "O nome Fiel abre antes do título final.",
+      "hint": "O Fiel julga com justiça, a Palavra cavalga e o título é Rei dos Reis.",
       "learningObjective": "Encadear justiça, Palavra e título.",
       "evidence": [
         "Apocalipse 19:11–16"
@@ -841,11 +841,11 @@
         },
         {
           "id": "b",
-          "text": "marte"
+          "text": "Verdade"
         },
         {
           "id": "c",
-          "text": "Roma"
+          "text": "Vida"
         }
       ],
       "correctOptionId": "a",
@@ -853,8 +853,8 @@
       "evidenceSpan": "Palavra de Deus",
       "feedbackCorrect": "O nome é a Palavra de Deus.",
       "feedbackWrong": {
-        "b": "Marte não aparece.",
-        "c": "Roma não aparece."
+        "b": "Não é \"Verdade\". O versículo diz \"Deus\": Palavra de Deus.",
+        "c": "Não é \"Vida\". O versículo diz \"Deus\": Palavra de Deus."
       },
       "hint": "Veja de quem é a Palavra.",
       "learningObjective": "Lembrar o termo teológico do nome.",
@@ -885,24 +885,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor dos senhores vence"
+          "text": "Cavalos da besta"
         },
         {
           "id": "b",
-          "text": "O manto sem inscrição"
+          "text": "Senhor dos senhores vence"
         },
         {
           "id": "c",
-          "text": "Cavalos da besta"
+          "text": "O manto sem inscrição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Senhor dos Senhores",
       "feedbackCorrect": "Em 17:14 o Senhor dos senhores vence; em 19:16 o título está inscrito.",
       "feedbackWrong": {
-        "b": "O manto tem inscrição.",
-        "c": "Os cavalos brancos são dos exércitos do céu."
+        "a": "Os cavalos brancos são dos exércitos do céu.",
+        "c": "O manto tem inscrição."
       },
       "hint": "Compare o título Senhor dos Senhores.",
       "learningObjective": "Ligar o título de 19:16 à vitória de 17:14.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "true": "A astúcia é a que eles tramavam. Quem percebe é quem lhes responde."
       },
-      "hint": "Veja quem trama e quem percebe a trama.",
+      "hint": "Quem percebe a armadilha é o interrogado, não os espiões.",
       "learningObjective": "Observar quem percebe a astúcia e quem a preparava.",
       "evidence": [
         "Lucas 20:23"
@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "justos"
+          "text": "governador"
         },
         {
           "id": "b",
@@ -213,7 +213,7 @@
         },
         {
           "id": "c",
-          "text": "governador"
+          "text": "justos"
         }
       ],
       "correctOptionId": "b",
@@ -221,8 +221,8 @@
       "evidenceSpan": "enviaram espiões",
       "feedbackCorrect": "Os enviados são os espiões, que se faziam passar por justos.",
       "feedbackWrong": {
-        "a": "Justos é o disfarce. O grupo enviado recebe outro nome.",
-        "c": "O governador é o destino da entrega, não quem foi enviado."
+        "a": "O governador é o destino da entrega, não quem foi enviado.",
+        "c": "Justos é o disfarce. O grupo enviado recebe outro nome."
       },
       "hint": "Procure o grupo enviado no início do versículo.",
       "learningObjective": "Identificar quem foi enviado para pegar Jesus numa palavra.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Se o governador podia julgar o povo"
+          "text": "Se César devia adorar o Deus de Israel"
         },
         {
           "id": "b",
-          "text": "Se era correto pagar tributo a César"
-        },
-        {
-          "id": "c",
           "text": "Se Jesus devia impostos ao templo"
         },
         {
+          "id": "c",
+          "text": "Se o governador podia julgar o povo"
+        },
+        {
           "id": "d",
-          "text": "Se César devia adorar o Deus de Israel"
+          "text": "Se era correto pagar tributo a César"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "É correto pagar tributo a César ou não?",
       "feedbackCorrect": "A pergunta é se é correto pagar tributo a César ou não.",
       "feedbackWrong": {
-        "a": "O governador está no plano, mas a pergunta é sobre o tributo.",
-        "c": "O templo não entra na pergunta. O tema é o tributo a César.",
-        "d": "Ninguém pergunta se César deve adorar. O tema é o tributo."
+        "a": "Ninguém pergunta se César deve adorar. O tema é o tributo.",
+        "b": "O templo não entra na pergunta. O tema é o tributo a César.",
+        "c": "O governador está no plano, mas a pergunta é sobre o tributo."
       },
       "hint": "Leia a frase curta que vem depois do elogio.",
       "learningObjective": "Reconhecer a pergunta literal feita a Jesus.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "denário"
-        },
-        {
-          "id": "b",
           "text": "tributo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "selo"
+        },
+        {
+          "id": "c",
+          "text": "denário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mostrem-me um denário",
       "feedbackCorrect": "Jesus pede um denário, a moeda usada na pergunta seguinte.",
       "feedbackWrong": {
-        "b": "O tributo é o tema da pergunta. O objeto pedido é outro.",
-        "c": "Ele não pede um selo. Pede a moeda que está em jogo."
+        "a": "O tributo é o tema da pergunta. O objeto pedido é outro.",
+        "b": "Ele não pede um selo. Pede a moeda que está em jogo."
       },
       "hint": "É o objeto que Jesus pede para ver.",
       "learningObjective": "Lembrar o objeto concreto que Jesus pede para ver.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Plano para entregar Jesus"
+          "text": "Dúvida honesta sobre César"
         },
         {
           "id": "b",
-          "text": "Dúvida honesta sobre César"
+          "text": "Plano para entregar Jesus"
         },
         {
           "id": "c",
           "text": "Elogio sincero ao Mestre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para pegá-lo em alguma palavra e entregá-lo",
       "feedbackCorrect": "O versículo mostra o plano: pegar Jesus numa palavra e entregá-lo.",
       "feedbackWrong": {
-        "b": "A cena não nasce de uma dúvida honesta. Houve envio à espreita.",
+        "a": "A cena não nasce de uma dúvida honesta. Houve envio à espreita.",
         "c": "O elogio é a capa. O versículo revela o plano por trás dele."
       },
       "hint": "Observe com que finalidade os enviados se aproximam.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "César"
-        },
-        {
-          "id": "b",
           "text": "pois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus"
+        },
+        {
+          "id": "c",
+          "text": "César"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Deem, pois,",
       "feedbackCorrect": "Pois amarra a ordem à moeda que acabou de ser mostrada.",
       "feedbackWrong": {
-        "a": "César é um destinatário. O marcador da conclusão vem antes do nome.",
-        "c": "Deus é o outro destinatário. O marcador está no início da frase."
+        "b": "Deus é o outro destinatário. O marcador está no início da frase.",
+        "c": "César é um destinatário. O marcador da conclusão vem antes do nome."
       },
       "hint": "Ela fica logo após o verbo que abre a frase.",
       "learningObjective": "Reconhecer a palavra que marca o resultado da moeda.",
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada um recebe somente o que lhe pertence"
+          "text": "O tributo fica proibido para honrar a Deus"
         },
         {
           "id": "b",
-          "text": "Deus fica de fora e César leva tudo"
+          "text": "Cada um recebe somente o que lhe pertence"
         },
         {
           "id": "c",
-          "text": "O tributo fica proibido para honrar a Deus"
+          "text": "Deus fica de fora e César leva tudo"
         },
         {
           "id": "d",
           "text": "César recebe também o culto devido a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a César o que é de César e a Deus o que é de Deus",
       "feedbackCorrect": "Jesus não mistura os dois. Cada um recebe o que é seu.",
       "feedbackWrong": {
-        "b": "Deus não fica de fora. A frase reserva a ele o que é dele.",
-        "c": "O tributo da moeda não é proibido. César recebe o que é dele.",
+        "a": "O tributo da moeda não é proibido. César recebe o que é dele.",
+        "c": "Deus não fica de fora. A frase reserva a ele o que é dele.",
         "d": "O culto não passa a César. Deus continua com o que é dele."
       },
       "hint": "Veja se a frase entrega tudo a um só ou reparte.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "O elogio vem primeiro. A moeda vem no meio. A resposta fecha."
       },
-      "hint": "O elogio abre a cena. A resposta vem depois da moeda.",
+      "hint": "A moeda desmascara a trama dos espiões.",
       "learningObjective": "Compreender os movimentos da cena até a resposta de Jesus.",
       "evidence": [
         "Lucas 20:20–22",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "astúcia"
+          "text": "inocência"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "inocência"
+          "text": "astúcia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "percebendo a astúcia que eles tramavam",
       "feedbackCorrect": "O texto chama de astúcia o plano escondido na pergunta.",
       "feedbackWrong": {
-        "b": "Mentira não nomeia a trama aqui. O versículo usa outra palavra.",
-        "c": "Não havia inocência na trama; Jesus percebe a astúcia."
+        "a": "Não havia inocência na trama; Jesus percebe a astúcia.",
+        "b": "Mentira não nomeia a trama aqui. O versículo usa outra palavra."
       },
       "hint": "É o nome que o versículo dá ao plano escondido.",
       "learningObjective": "Lembrar a palavra que nomeia o plano percebido por Jesus.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Isenção de todo tributo"
-        },
-        {
-          "id": "b",
           "text": "Culto devido a César"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Tributo a quem é devido"
+        },
+        {
+          "id": "c",
+          "text": "Isenção de todo tributo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a César o que é de César",
       "feedbackCorrect": "Os dois textos mandam entregar o tributo a quem ele pertence.",
       "feedbackWrong": {
-        "a": "Romanos não isenta ninguém. Ele manda pagar o tributo devido.",
-        "b": "O vínculo é o tributo, não um culto prestado a César."
+        "a": "O vínculo é o tributo, não um culto prestado a César.",
+        "c": "Romanos não isenta ninguém. Ele manda pagar o tributo devido."
       },
       "hint": "Compare a ordem de Jesus com o que Romanos manda pagar.",
       "learningObjective": "Relacionar a ordem de Jesus ao tributo devido em Romanos.",
@@ -718,11 +718,11 @@
         },
         {
           "id": "b",
-          "text": "admirados"
+          "text": "palavra"
         },
         {
           "id": "c",
-          "text": "palavra"
+          "text": "admirados"
         }
       ],
       "correctOptionId": "a",
@@ -730,8 +730,8 @@
       "evidenceSpan": "calaram-se",
       "feedbackCorrect": "Diante da resposta, eles se calam. A armadilha não os alcança.",
       "feedbackWrong": {
-        "b": "Admirados descreve o estado deles. A ação está no fim da frase.",
-        "c": "Palavra é o que eles não conseguiram. O gesto deles é outro."
+        "b": "Palavra é o que eles não conseguiram. O gesto deles é outro.",
+        "c": "Admirados descreve o estado deles. A ação está no fim da frase."
       },
       "hint": "A ação deles aparece no fim da frase.",
       "learningObjective": "Localizar o gesto que mostra o fracasso da armadilha.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus entrega a César o que pertence a Deus"
+          "text": "Jesus separa o que cabe a César do que cabe a Deus"
         },
         {
           "id": "b",
-          "text": "Jesus manda negar o tributo para ficar só com Deus"
+          "text": "Jesus entrega a César o que pertence a Deus"
         },
         {
           "id": "c",
-          "text": "Jesus vê na moeda um culto devido a César"
+          "text": "Jesus manda negar o tributo para ficar só com Deus"
         },
         {
           "id": "d",
-          "text": "Jesus separa o que cabe a César do que cabe a Deus"
+          "text": "Jesus vê na moeda um culto devido a César"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Deem, pois, a César o que é de César e a Deus o que é de Deus",
       "feedbackCorrect": "A resposta sustentável reparte: César fica com o dele, Deus com o dele.",
       "feedbackWrong": {
-        "a": "O que pertence a Deus não vai para César. A frase o reserva.",
-        "b": "Jesus não nega o tributo. César recebe o que é de César.",
-        "c": "A moeda identifica o dono do tributo. Ela não vira culto."
+        "b": "O que pertence a Deus não vai para César. A frase o reserva.",
+        "c": "Jesus não nega o tributo. César recebe o que é de César.",
+        "d": "A moeda identifica o dono do tributo. Ela não vira culto."
       },
       "hint": "Compare cada leitura com a frase inteira de Jesus.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre César e Deus.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece pela moeda. O tributo volta ao dono. Deus recebe o que é dele."
       },
-      "hint": "A moeda vem antes da frase que reparte os dois.",
+      "hint": "A efígie revela o dono a quem o tributo volta.",
       "learningObjective": "Acompanhar a lógica da moeda até o que pertence a Deus.",
       "evidence": [
         "Lucas 20:24",
@@ -845,24 +845,24 @@
       "options": [
         {
           "id": "a",
-          "text": "marca"
-        },
-        {
-          "id": "b",
           "text": "assinatura"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "efígie"
+        },
+        {
+          "id": "c",
+          "text": "marca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "De quem é a efígie e a inscrição",
       "feedbackCorrect": "Efígie é a imagem na moeda, e por ela eles reconhecem César.",
       "feedbackWrong": {
-        "a": "Marca não é o termo usado. Jesus pergunta pela efígie.",
-        "b": "A moeda tem efígie e inscrição, não assinatura."
+        "a": "A moeda tem efígie e inscrição, não assinatura.",
+        "c": "Marca não é o termo usado. Jesus pergunta pela efígie."
       },
       "hint": "Jesus cita duas coisas gravadas na moeda.",
       "learningObjective": "Lembrar o termo que mostra de quem é a moeda.",
@@ -897,20 +897,20 @@
         },
         {
           "id": "b",
-          "text": "Temer Deus, honrar o rei"
+          "text": "Negar honra a todo rei"
         },
         {
           "id": "c",
-          "text": "Negar honra a todo rei"
+          "text": "Temer Deus, honrar o rei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a Deus o que é de Deus",
       "feedbackCorrect": "Pedro pede temor a Deus e honra ao rei, sem misturar os dois.",
       "feedbackWrong": {
         "a": "Pedro não manda adorar o rei. O temor fica com Deus.",
-        "c": "Pedro pede honra ao rei. Negar essa honra não é a ponte."
+        "b": "Pedro pede honra ao rei. Negar essa honra não é a ponte."
       },
       "hint": "Veja o que Pedro pede em relação a Deus e ao rei.",
       "learningObjective": "Ligar a resposta de Jesus ao temor a Deus e à honra ao rei.",

@@ -213,7 +213,7 @@
       "options": [
         {
           "id": "a",
-          "text": "telhado"
+          "text": "porta"
         },
         {
           "id": "b",
@@ -221,16 +221,16 @@
         },
         {
           "id": "c",
-          "text": "porta"
+          "text": "telhado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fizera subir ao telhado",
       "feedbackCorrect": "No telhado.",
       "feedbackWrong": {
-        "b": "Linho cobre.",
-        "c": "Porta é noutro verso."
+        "a": "Porta é noutro verso.",
+        "b": "Linho cobre."
       },
       "hint": "Veja para onde subiram.",
       "learningObjective": "Identificar o telhado.",
@@ -253,11 +253,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A arca da aliança do Senhor"
+          "text": "As pedras primeiro"
         },
         {
           "id": "b",
-          "text": "O povo sozinho"
+          "text": "A arca da aliança"
         },
         {
           "id": "c",
@@ -265,19 +265,19 @@
         },
         {
           "id": "d",
-          "text": "As pedras primeiro"
+          "text": "O povo sozinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a arca da aliança do Senhor de toda a terra está passando pelo Jordão à sua frente",
       "feedbackCorrect": "A arca vai à frente.",
       "feedbackWrong": {
-        "b": "O povo segue.",
+        "a": "Pedras vêm depois.",
         "c": "Não há carros.",
-        "d": "Pedras vêm depois."
+        "d": "O povo segue."
       },
-      "hint": "Leia quem passa à frente.",
+      "hint": "O título é Senhor de toda a terra.",
       "learningObjective": "Reconhecer a arca.",
       "evidence": [
         "Josué 3:11"
@@ -391,24 +391,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Promessa de obediência"
+          "text": "Pedido de voltar"
         },
         {
           "id": "b",
-          "text": "Recusa de atravessar"
+          "text": "Promessa de obediência"
         },
         {
           "id": "c",
-          "text": "Pedido de voltar"
+          "text": "Recusa de atravessar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tudo quanto nos ordenares faremos",
       "feedbackCorrect": "Obediência ante a travessia.",
       "feedbackWrong": {
-        "b": "Prometem ir.",
-        "c": "Não pedem voltar."
+        "a": "Não pedem voltar.",
+        "c": "Prometem ir."
       },
       "hint": "Veja a resposta.",
       "learningObjective": "Ligar preparo e promessa.",
@@ -431,23 +431,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Santifiquem-se"
+          "text": "amanhã"
         },
         {
           "id": "b",
-          "text": "amanhã"
+          "text": "Santifiquem-se"
         },
         {
           "id": "c",
           "text": "maravilhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Santifiquem-se porque amanhã",
       "feedbackCorrect": "Santificar-se.",
       "feedbackWrong": {
-        "b": "Amanhã é o tempo.",
+        "a": "Amanhã é o tempo.",
         "c": "Maravilhas são o motivo."
       },
       "hint": "Veja o imperativo.",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece por Moisés."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Compare a escuta a Moisés com a escuta prometida a Josué.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 1:17"
@@ -550,26 +550,26 @@
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "amanhã"
         },
         {
           "id": "b",
-          "text": "amanhã"
+          "text": "porque"
         },
         {
           "id": "c",
           "text": "povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Santifiquem-se porque amanhã",
       "feedbackCorrect": "Porque marca a causa.",
       "feedbackWrong": {
-        "b": "Amanhã é o tempo.",
+        "a": "Amanhã é o tempo.",
         "c": "Povo recebe a ordem."
       },
-      "hint": "Procure a conjunção.",
+      "hint": "Note o elo entre santificar-se e as maravilhas.",
       "learningObjective": "Tocar o marcador de causa.",
       "evidence": [
         "Josué 3:5"
@@ -590,28 +590,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Famílias ficam; valentes passam armados"
+          "text": "Ninguém cruza"
         },
         {
           "id": "b",
-          "text": "Todos ficam a leste"
+          "text": "Ficam; valentes vão"
         },
         {
           "id": "c",
-          "text": "Ninguém cruza"
+          "text": "Todos ficam a leste"
         },
         {
           "id": "d",
           "text": "Só mulheres passam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "permanecerão na terra que Moisés vos deu deste lado do Jordão; porém vós",
       "feedbackCorrect": "O porém marca o contraste.",
       "feedbackWrong": {
-        "b": "Há quem passa.",
-        "c": "Há travessia.",
+        "a": "Há travessia.",
+        "c": "Há quem passa.",
         "d": "Valentes passam."
       },
       "hint": "Leia o porém.",
@@ -681,23 +681,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "logo"
         },
         {
           "id": "b",
-          "text": "logo"
+          "text": "porém"
         },
         {
           "id": "c",
           "text": "nunca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém vós, todos os valentes",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Não é logo.",
+        "a": "Não é logo.",
         "c": "A conjunção é porém."
       },
       "hint": "Veja a palavra do contraste.",
@@ -770,23 +770,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Para que"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "filhos"
+          "text": "Para que"
         },
         {
           "id": "c",
           "text": "pedras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para que isso sirva de sinal",
       "feedbackCorrect": "Para que marca o propósito.",
       "feedbackWrong": {
-        "b": "Filhos perguntam.",
+        "a": "Filhos perguntam.",
         "c": "Pedras são o sinal."
       },
       "hint": "Olhe o início.",
@@ -833,7 +833,7 @@
       "feedbackWrong": {
         "default": "Comece pela santificação."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Pense no preparo do povo e na presença do Deus vivo no meio.",
       "learningObjective": "Ordenar santificação e arca",
       "evidence": [
         "Josué 3:5",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "memorial"
+          "text": "arca"
         },
         {
           "id": "b",
-          "text": "águas"
+          "text": "memorial"
         },
         {
           "id": "c",
-          "text": "arca"
+          "text": "águas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "memorial perpétuo para os filhos de Israel",
       "feedbackCorrect": "Memorial perpétuo.",
       "feedbackWrong": {
-        "b": "Águas são o milagre.",
-        "c": "Arca está no relato."
+        "a": "Arca está no relato.",
+        "c": "Águas são o milagre."
       },
       "hint": "Veja como as pedras servirão.",
       "learningObjective": "Tocar o memorial.",
@@ -930,11 +930,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Obediência a Josué sob a presença do Senhor"
+          "text": "Obediência sem o Senhor"
         },
         {
           "id": "b",
-          "text": "Obediência sem o Senhor"
+          "text": "Ouvir Josué se o Senhor"
         },
         {
           "id": "c",
@@ -945,12 +945,12 @@
           "text": "Pedras sem história"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "somente que o Senhor, teu Deus, esteja contigo",
       "feedbackCorrect": "Ouvir e presença.",
       "feedbackWrong": {
-        "b": "Há condição do Senhor.",
+        "a": "Há condição do Senhor.",
         "c": "Arca é central.",
         "d": "Pedras narram."
       },
@@ -998,7 +998,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa."
       },
-      "hint": "O que fecha a Entrada?",
+      "hint": "Note a promessa de ouvir Josué e o memorial que as pedras guardam.",
       "learningObjective": "Encadear a Entrada",
       "evidence": [
         "Josué 1:16",
@@ -1025,11 +1025,11 @@
         },
         {
           "id": "b",
-          "text": "distante"
+          "text": "ausente"
         },
         {
           "id": "c",
-          "text": "ausente"
+          "text": "distante"
         }
       ],
       "correctOptionId": "a",
@@ -1037,8 +1037,8 @@
       "evidenceSpan": "o Deus vivo está no meio de vocês",
       "feedbackCorrect": "Deus vivo.",
       "feedbackWrong": {
-        "b": "Não é distante.",
-        "c": "O adjetivo é vivo."
+        "b": "O adjetivo é vivo.",
+        "c": "Não é distante."
       },
       "hint": "Veja o adjetivo de Deus.",
       "learningObjective": "Lembrar Deus vivo.",
@@ -1069,24 +1069,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Contar às gerações"
+          "text": "Memória só de reis"
         },
         {
           "id": "b",
-          "text": "Esconder o milagre"
+          "text": "Contar às gerações"
         },
         {
           "id": "c",
-          "text": "Memória só de reis"
+          "text": "Esconder o milagre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "memorial perpétuo para os filhos de Israel",
       "feedbackCorrect": "Memória geracional.",
       "feedbackWrong": {
-        "b": "Há transmissão.",
-        "c": "Não se esconde."
+        "a": "Não se esconde.",
+        "c": "Há transmissão."
       },
       "hint": "Pense nos filhos.",
       "learningObjective": "Ligar o memorial ao Salmo.",
@@ -1114,11 +1114,11 @@
         },
         {
           "id": "b",
-          "text": "Moisés"
+          "text": "ouviremos"
         },
         {
           "id": "c",
-          "text": "ouviremos"
+          "text": "Moisés"
         }
       ],
       "correctOptionId": "a",
@@ -1126,8 +1126,8 @@
       "evidenceSpan": "esteja contigo, como esteve com Moisés",
       "feedbackCorrect": "Esteja contigo.",
       "feedbackWrong": {
-        "b": "Moisés é o modelo.",
-        "c": "Ouviremos é a promessa."
+        "b": "Ouviremos é a promessa.",
+        "c": "Moisés é o modelo."
       },
       "hint": "Veja o somente que.",
       "learningObjective": "Tocar a condição.",
@@ -1173,7 +1173,7 @@
       "feedbackWrong": {
         "default": "Comece por Raabe."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Compare o esconder dos espias com o sinal das pedras aos filhos.",
       "learningObjective": "Encadear fé e memorial",
       "evidence": [
         "Josué 2:4",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 32:8: o sopro do Todo-Poderoso torna sábio."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note a fonte da sabedoria no homem.",
       "learningObjective": "Observar a fonte da sabedoria segundo Eliú.",
       "evidence": [
         "Jó 32:8"
@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "filho"
+          "text": "Baraquel"
         },
         {
           "id": "c",
-          "text": "Baraquel"
+          "text": "filho"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "Eliú, filho de Baraquel, o buzita, respondeu",
       "feedbackCorrect": "Quem toma a palavra é Eliú.",
       "feedbackWrong": {
-        "b": "Jó não é quem responde neste versículo.",
-        "c": "Baraquel é o pai de Eliú, não quem fala."
+        "b": "Baraquel é o pai de Eliú, não quem fala.",
+        "c": "Jó não é quem responde neste versículo."
       },
       "hint": "Veja o nome no começo.",
       "learningObjective": "Identificar quem fala.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Refutar Jó nem responder a suas razões"
-        },
-        {
-          "id": "b",
           "text": "Fazer Jó calar para sempre"
         },
         {
+          "id": "b",
+          "text": "Refutar Jó nem responder a suas razões"
+        },
+        {
           "id": "c",
-          "text": "Convencer Eliú a ficar quieto"
+          "text": "Encontrar a sabedoria nos anos"
         },
         {
           "id": "d",
-          "text": "Encontrar a sabedoria nos anos"
+          "text": "Convencer Eliú a ficar quieto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nenhum de vocês conseguiu refutar Jó",
       "feedbackCorrect": "Eliú constata o fracasso: ninguém refutou Jó.",
       "feedbackWrong": {
-        "b": "O texto não fala de fazer Jó calar.",
-        "c": "Não há menção a convencer Eliú.",
-        "d": "Eles buscaram o que dizer, mas falharam em refutar."
+        "a": "O texto não fala de fazer Jó calar.",
+        "c": "Eles buscaram o que dizer, mas falharam em refutar.",
+        "d": "Não há menção a convencer Eliú."
       },
       "hint": "Leia o que Eliú diz depois de \"eis que\".",
       "learningObjective": "Observar o fracasso dos amigos.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sábios"
+          "text": "pobres"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "pobres"
+          "text": "sábios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não são necessariamente sábios",
       "feedbackCorrect": "A idade não garante sabedoria automaticamente.",
       "feedbackWrong": {
-        "b": "O texto fala de idosos, não de jovens.",
-        "c": "Não se fala de pobreza aqui."
+        "a": "Não se fala de pobreza aqui.",
+        "b": "O texto fala de idosos, não de jovens."
       },
       "hint": "Veja o adjetivo negado no começo.",
       "learningObjective": "Lembrar o que a idade não garante.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Vitória fácil dos amigos"
+          "text": "Silêncio de Eliú para sempre"
         },
         {
           "id": "c",
-          "text": "Silêncio de Eliú para sempre"
+          "text": "Vitória fácil dos amigos"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "nenhum de vocês conseguiu refutar Jó",
       "feedbackCorrect": "O fracasso dos amigos abre espaço para a voz nova.",
       "feedbackWrong": {
-        "b": "O texto diz que falharam.",
-        "c": "Eliú está prestes a falar."
+        "b": "Eliú está prestes a falar.",
+        "c": "O texto diz que falharam."
       },
       "hint": "Pense no resultado da espera de Eliú.",
       "learningObjective": "Ligar o versículo ao fracasso dos amigos.",
@@ -502,15 +502,15 @@
         },
         {
           "id": "b",
-          "text": "Confirma que só idosos ensinam sabedoria"
-        },
-        {
-          "id": "c",
           "text": "Nega que exista espírito no homem"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Afirma que Eliú nunca deveria falar"
+        },
+        {
+          "id": "d",
+          "text": "Confirma que só idosos ensinam sabedoria"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Os mais velhos não são necessariamente sábios",
       "feedbackCorrect": "O sopro de Deus e a falha dos idosos corrigem a expectativa dos anos.",
       "feedbackWrong": {
-        "b": "32:9 diz o contrário.",
-        "c": "32:8 afirma o espírito no homem.",
-        "d": "32:10 mostra Eliú decidido a falar."
+        "b": "32:8 afirma o espírito no homem.",
+        "c": "32:10 mostra Eliú decidido a falar.",
+        "d": "32:9 diz o contrário."
       },
       "hint": "Leia o contraste entre 32:7 e 32:9.",
       "learningObjective": "Relacionar expectativa e correção.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo temor; o fracasso fecha."
       },
-      "hint": "Pense: temor → sopro → fracasso.",
+      "hint": "Note por que o respeito aos mais velhos não basta.",
       "learningObjective": "Compreender a estrutura da introdução de Eliú.",
       "evidence": [
         "Jó 32:6–14"
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "refutar"
-        },
-        {
-          "id": "b",
           "text": "ouvir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esperar"
+        },
+        {
+          "id": "c",
+          "text": "refutar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nenhum de vocês conseguiu refutar Jó",
       "feedbackCorrect": "A ação que falhou é refutar.",
       "feedbackWrong": {
-        "b": "Eles ouviram e buscaram o que dizer.",
-        "c": "Eliú é quem esperou."
+        "a": "Eles ouviram e buscaram o que dizer.",
+        "b": "Eliú é quem esperou."
       },
-      "hint": "Veja o verbo depois de \"conseguiu\".",
+      "hint": "Veja o que faltou diante das razões dele.",
       "learningObjective": "Lembrar o verbo do fracasso.",
       "evidence": [
         "Jó 32:12"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabedoria pedida a Deus"
+          "text": "Templo sem luz"
         },
         {
           "id": "b",
-          "text": "Riqueza como prova"
+          "text": "Sabedoria pedida a Deus"
         },
         {
           "id": "c",
-          "text": "Templo sem luz"
+          "text": "Riqueza como prova"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o sopro do Todo-Poderoso o torna sábio",
       "feedbackCorrect": "Nos dois textos, a sabedoria vem de Deus, não só da idade.",
       "feedbackWrong": {
-        "b": "Não se fala de riqueza como prova.",
-        "c": "Não há templo no trecho."
+        "a": "Não há templo no trecho.",
+        "c": "Não se fala de riqueza como prova."
       },
       "hint": "Compare a origem da sabedoria.",
       "learningObjective": "Relacionar o sopro de Deus ao pedido de Tiago.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "palavras de vocês"
+          "text": "Ele não"
         },
         {
           "id": "b",
@@ -720,18 +720,18 @@
         },
         {
           "id": "c",
-          "text": "Ele não"
+          "text": "palavras de vocês"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não lhe responderei com as palavras de vocês",
       "feedbackCorrect": "Eliú se recusa a responder com as mesmas palavras.",
       "feedbackWrong": {
-        "b": "Isso diz que Jó não falou a Eliú.",
-        "c": "\"Ele não\" abre o versículo, mas a recusa está no fim."
+        "a": "\"Ele não\" abre o versículo, mas a recusa está no fim.",
+        "b": "Isso diz que Jó não falou a Eliú."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare na fala alheia que Eliú descarta.",
       "learningObjective": "Sustentar que Eliú muda o discurso.",
       "evidence": [
         "Jó 32:14"
@@ -752,28 +752,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus pode ensinar além da idade, e os discursos falharam"
-        },
-        {
-          "id": "b",
           "text": "Só a idade ensina, e Eliú erra ao falar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os amigos venceram Jó com sabedoria madura"
+        },
+        {
+          "id": "c",
+          "text": "Além da idade, os discursos falham"
         },
         {
           "id": "d",
           "text": "Eliú despreza Deus e confia só em si"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o sopro do Todo-Poderoso o torna sábio",
       "feedbackCorrect": "O sopro de Deus e o fracasso dos amigos sustentam a voz nova.",
       "feedbackWrong": {
-        "b": "32:9 nega que a idade bastasse.",
-        "c": "32:12 diz que falharam.",
+        "a": "32:9 nega que a idade bastasse.",
+        "b": "32:12 diz que falharam.",
         "d": "Eliú aponta o sopro do Todo-Poderoso."
       },
       "hint": "Una 32:8 e 32:12.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Eliú; Paulo fecha o fio."
       },
-      "hint": "Siga: Eliú → Tiago → Paulo.",
+      "hint": "Compare o dom que outras vozes atribuem a Deus.",
       "learningObjective": "Ver o tema da sabedoria na Bíblia.",
       "evidence": [
         "Jó 32:8",
@@ -844,26 +844,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sopro"
-        },
-        {
-          "id": "b",
           "text": "temor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "júbilo"
+        },
+        {
+          "id": "c",
+          "text": "sopro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o sopro do Todo-Poderoso o torna sábio",
       "feedbackCorrect": "O termo que carrega o sentido é sopro.",
       "feedbackWrong": {
-        "b": "\"Temor\" está em 32:6, de Eliú.",
-        "c": "\"Júbilo\" não está no versículo."
+        "a": "\"Temor\" está em 32:6, de Eliú.",
+        "b": "\"Júbilo\" não está no versículo."
       },
-      "hint": "É o que o Todo-Poderoso dá no versículo.",
+      "hint": "Na verdade, não são os muitos anos.",
       "learningObjective": "Lembrar o termo teológico da cena.",
       "evidence": [
         "Jó 32:8"
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Entendimento além dos anciãos"
+          "text": "Lista de reis antigos"
         },
         {
           "id": "b",
-          "text": "Lista de reis antigos"
+          "text": "Entendimento além dos anciãos"
         },
         {
           "id": "c",
           "text": "Culto sem oração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Os mais velhos não são necessariamente sábios",
       "feedbackCorrect": "Nos dois textos, a idade não é o limite do entendimento.",
       "feedbackWrong": {
-        "b": "Não há lista de reis.",
+        "a": "Não há lista de reis.",
         "c": "Não se fala de culto aqui."
       },
       "hint": "Compare idade e entendimento.",

@@ -186,24 +186,24 @@
       "options": [
         {
           "id": "a",
-          "text": "me esmagar"
-        },
-        {
-          "id": "b",
           "text": "Sua mão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "minha vida"
+        },
+        {
+          "id": "c",
+          "text": "me esmagar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus desejasse me esmagar",
       "feedbackCorrect": "O pedido extremo é ser esmagado.",
       "feedbackWrong": {
-        "b": "É o instrumento; o pedido é esmagar.",
-        "c": "É o fim; o verbo do pedido é esmagar."
+        "a": "É o instrumento; o pedido é esmagar.",
+        "b": "É o fim; o verbo do pedido é esmagar."
       },
       "hint": "Olhe o desejo atribuído a Deus.",
       "learningObjective": "Tocar o pedido extremo de Jó.",
@@ -226,31 +226,31 @@
       "options": [
         {
           "id": "a",
-          "text": "As palavras do Santo"
-        },
-        {
-          "id": "b",
           "text": "O ouro dos amigos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A chave do templo"
+        },
+        {
+          "id": "c",
+          "text": "As palavras do Santo"
         },
         {
           "id": "d",
           "text": "O mapa da cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não escondi as palavras do Santo",
       "feedbackCorrect": "A consolação dele está em não esconder as palavras do Santo.",
       "feedbackWrong": {
-        "b": "Não há ouro neste versículo.",
-        "c": "Não há templo aqui.",
+        "a": "Não há ouro neste versículo.",
+        "b": "Não há templo aqui.",
         "d": "Não há mapa no texto."
       },
-      "hint": "Fim do versículo.",
+      "hint": "Repare na consolação que ele ainda guarda.",
       "learningObjective": "Registrar a consolação de Jó.",
       "evidence": [
         "Jó 6:10"
@@ -316,24 +316,24 @@
       "options": [
         {
           "id": "a",
-          "text": "consolação"
-        },
-        {
-          "id": "b",
           "text": "vitória"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "riqueza"
+        },
+        {
+          "id": "c",
+          "text": "consolação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seria a minha consolação",
       "feedbackCorrect": "A palavra-chave é consolação.",
       "feedbackWrong": {
-        "b": "Não há vitória neste versículo.",
-        "c": "O texto fala de consolação, não de riqueza."
+        "a": "Não há vitória neste versículo.",
+        "b": "O texto fala de consolação, não de riqueza."
       },
       "hint": "Depois de \"seria a minha\".",
       "learningObjective": "Lembrar a palavra concreta da cena.",
@@ -479,29 +479,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Compaixão é o dever; falta dela sugere abandono do temor"
+          "text": "O aflito nunca precisa de amigo"
         },
         {
           "id": "b",
-          "text": "O amigo deve aumentar a culpa do aflito"
+          "text": "Compaixão é dever; sem ela, o temor cai"
         },
         {
           "id": "c",
-          "text": "Compaixão só vale para os ricos"
+          "text": "O amigo deve aumentar a culpa do aflito"
         },
         {
           "id": "d",
-          "text": "O aflito nunca precisa de amigo"
+          "text": "Compaixão só vale para os ricos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ao aflito o amigo deve mostrar compaixão",
       "feedbackCorrect": "O dever e a exceção sobre o temor formam a relação.",
       "feedbackWrong": {
-        "b": "Jó pede compaixão, não peso extra.",
-        "c": "Não há restrição aos ricos.",
-        "d": "O texto parte do contrário."
+        "a": "O texto parte do contrário.",
+        "c": "Jó pede compaixão, não peso extra.",
+        "d": "Não há restrição aos ricos."
       },
       "hint": "Leia o versículo inteiro.",
       "learningObjective": "Compreender o dever e a exceção.",
@@ -562,35 +562,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Jó 6:12, que palavra nomeia o que Jó compara à pedra?",
-      "prompt": "Em Jó 6:12, que palavra nomeia o que Jó compara à pedra?",
-      "cue": "Em Jó 6:12, que palavra nomeia o que Jó compara à pedra?",
+      "question": "Em Jó 6:12, que palavra nomeia a imagem da primeira comparação?",
+      "prompt": "Em Jó 6:12, que palavra nomeia a imagem da primeira comparação?",
+      "cue": "Em Jó 6:12, que palavra nomeia a imagem da primeira comparação?",
       "verseRef": "Jó 6:12",
       "passageText": "É a minha força semelhante à força de uma pedra? Ou é a minha carne comparável à de bronze?",
-      "template": "É a minha ___ semelhante à força de uma pedra? Ou é a minha carne comparável à de bronze?",
+      "template": "É a minha força semelhante à força de uma ___? Ou é a minha carne comparável à de bronze?",
       "options": [
         {
           "id": "a",
-          "text": "força"
+          "text": "chama"
         },
         {
           "id": "b",
-          "text": "festa"
+          "text": "árvore"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "pedra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "É a minha força semelhante à força de uma pedra?",
-      "feedbackCorrect": "\"Força\" carrega a comparação do esgotamento.",
+      "feedbackCorrect": "A primeira comparação fala da pedra.",
       "feedbackWrong": {
-        "b": "Não há festa neste versículo.",
-        "c": "O texto fala de força, não de ouro."
+        "a": "A comparação é com algo duro, não com fogo.",
+        "b": "Jó compara sua força com algo duro e sem dor."
       },
-      "hint": "Palavra repetida na comparação com a pedra.",
+      "hint": "Semelhante à força; a carne é de bronze.",
       "learningObjective": "Lembrar a palavra da comparação.",
       "evidence": [
         "Jó 6:12"
@@ -698,11 +698,11 @@
         },
         {
           "id": "b",
-          "text": "Todo-Poderoso"
+          "text": "deixado de lado"
         },
         {
           "id": "c",
-          "text": "deixado de lado"
+          "text": "Todo-Poderoso"
         }
       ],
       "correctOptionId": "a",
@@ -710,8 +710,8 @@
       "evidenceSpan": "deve mostrar compaixão",
       "feedbackCorrect": "\"Mostrar compaixão\" sustenta o dever.",
       "feedbackWrong": {
-        "b": "É o termo da exceção.",
-        "c": "Faz parte da exceção, não do dever."
+        "b": "Faz parte da exceção, não do dever.",
+        "c": "É o termo da exceção."
       },
       "hint": "Meio da primeira cláusula.",
       "learningObjective": "Tocar a evidência do dever.",
@@ -734,11 +734,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Dor extrema ainda clama por amigo compassivo"
+          "text": "Força de pedra basta ao aflito"
         },
         {
           "id": "b",
-          "text": "Jó rejeita qualquer palavra do Santo"
+          "text": "Dor extrema ainda clama por amigo compassivo"
         },
         {
           "id": "c",
@@ -746,17 +746,17 @@
         },
         {
           "id": "d",
-          "text": "Força de pedra basta ao aflito"
+          "text": "Jó rejeita qualquer palavra do Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ao aflito o amigo deve mostrar compaixão",
       "feedbackCorrect": "O pedido extremo e o dever do amigo caminham juntos.",
       "feedbackWrong": {
-        "b": "Ele não escondeu as palavras do Santo.",
+        "a": "Ele pergunta se tem essa força — e não.",
         "c": "O texto pede compaixão.",
-        "d": "Ele pergunta se tem essa força — e não."
+        "d": "Ele não escondeu as palavras do Santo."
       },
       "hint": "Una 6:9–10 com 6:14.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -826,23 +826,23 @@
       "options": [
         {
           "id": "a",
-          "text": "aflito"
+          "text": "rei"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "aflito"
         },
         {
           "id": "c",
           "text": "soldado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ao aflito o amigo deve mostrar compaixão",
       "feedbackCorrect": "\"Aflito\" carrega o foco do dever.",
       "feedbackWrong": {
-        "b": "Não há rei neste versículo.",
+        "a": "Não há rei neste versículo.",
         "c": "O texto fala do aflito."
       },
       "hint": "Primeira palavra substantiva.",
@@ -874,24 +874,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Levar as cargas"
+          "text": "Calar a dor"
         },
         {
           "id": "b",
-          "text": "Buscar só ouro"
+          "text": "Levar as cargas"
         },
         {
           "id": "c",
-          "text": "Calar a dor"
+          "text": "Buscar só ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mostrar compaixão",
       "feedbackCorrect": "Ambos pedem carregar com o outro o peso da aflição.",
       "feedbackWrong": {
-        "b": "Não é o paralelo.",
-        "c": "Há presença compassiva, não silêncio imposto."
+        "a": "Há presença compassiva, não silêncio imposto.",
+        "c": "Não é o paralelo."
       },
       "hint": "Pense em cargas e compaixão.",
       "learningObjective": "Cruzar o dever de carregar com o aflito.",

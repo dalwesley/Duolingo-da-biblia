@@ -1,243 +1,251 @@
 {
   "study": {
-    "passageRef": "2 Samuel 15:13–23",
+    "passageRef": "2 Samuel 19:4–8",
     "passages": [
       {
-        "ref": "2 Samuel 15:13–23"
+        "ref": "2 Samuel 15:13–20"
       },
       {
-        "ref": "2 Samuel 16:5–14"
+        "ref": "2 Samuel 16:5–12"
       },
       {
-        "ref": "2 Samuel 17:5–14"
+        "ref": "2 Samuel 17:5–12"
       },
       {
-        "ref": "2 Samuel 18:9–17"
+        "ref": "2 Samuel 18:9–16"
       },
       {
         "ref": "2 Samuel 19:1–8"
       }
     ],
-    "context": "Esta Travessia revisa: Revise a fuga, Simei, Husai, a morte de Absalão e o luto de Davi.",
-    "keyword": "Então",
-    "keywordGloss": "Termo central da revisão.",
-    "focusQuestion": "O que esta Travessia pede de você diante de Deus?",
+    "context": "Esta Travessia revisa a fuga de Jerusalém, as pedras de Simei, o conselho de Husai, a morte de Absalão no bosque e o luto do rei.",
+    "keyword": "Luto",
+    "keywordGloss": "A vitória do dia vira choro porque o rei perde o filho.",
+    "focusQuestion": "Quando a dor apertar, você ainda se levanta por quem caminhou com você?",
     "reflectionPrompts": [
-      "Revisão",
-      "Decisão",
-      "Fidelidade"
+      "Fuga com o povo",
+      "Maldição nas mãos do Senhor",
+      "Rei à porta"
     ],
     "facts": [
       {
-        "text": "O texto em 2 Samuel 15:13 menciona Então.",
+        "text": "O povo de Israel se volta decididamente para Absalão.",
         "evidenceRef": "2 Samuel 15:13",
-        "evidenceSpan": "Então"
+        "evidenceSpan": "O povo de Israel se volta decididamente para Absalão"
       },
       {
-        "text": "O texto em 2 Samuel 15:14 menciona Disse.",
+        "text": "Davi manda os seus homens se levantarem e fugirem.",
         "evidenceRef": "2 Samuel 15:14",
-        "evidenceSpan": "Disse"
+        "evidenceSpan": "Levantem-se e fujam"
       },
       {
-        "text": "O texto em 2 Samuel 15:15 menciona servos.",
-        "evidenceRef": "2 Samuel 15:15",
-        "evidenceSpan": "servos"
+        "text": "Simei, filho de Gera, começou a amaldiçoar Davi.",
+        "evidenceRef": "2 Samuel 16:5",
+        "evidenceSpan": "cujo nome era Simei, filho de Gera"
       },
       {
-        "text": "O texto em 2 Samuel 15:16 menciona saiu.",
-        "evidenceRef": "2 Samuel 15:16",
-        "evidenceSpan": "saiu"
+        "text": "Davi diz que o Senhor ordenou a maldição.",
+        "evidenceRef": "2 Samuel 16:11",
+        "evidenceSpan": "pois o SENHOR lhe ordenou"
       },
       {
-        "text": "O texto em 2 Samuel 15:17 menciona saiu.",
-        "evidenceRef": "2 Samuel 15:17",
-        "evidenceSpan": "saiu"
+        "text": "A cabeça de Absalão ficou presa no carvalho.",
+        "evidenceRef": "2 Samuel 18:9",
+        "evidenceSpan": "sua cabeça ficou presa"
+      },
+      {
+        "text": "Joabe cravou três dardos no coração de Absalão.",
+        "evidenceRef": "2 Samuel 18:14",
+        "evidenceSpan": "tomou três dardos e os cravou no coração de Absalão"
       }
     ],
     "keyTerms": [
       {
-        "term": "Então",
-        "gloss": "Termo do trecho."
+        "term": "maldição",
+        "gloss": "O insulto de Simei, que Davi deixa nas mãos do Senhor."
       },
       {
-        "term": "veio",
-        "gloss": "Termo do trecho."
+        "term": "carvalho",
+        "gloss": "A árvore em que a cabeça de Absalão ficou presa."
       },
       {
-        "term": "mensageiro",
-        "gloss": "Termo do trecho."
+        "term": "luto",
+        "gloss": "O clima em que a vitória se transforma por causa do filho."
       }
     ],
     "structure": [
       {
-        "label": "Movimento 1",
+        "label": "O povo se volta e Davi foge",
         "evidenceRef": "2 Samuel 15:13"
       },
       {
-        "label": "Movimento 2",
-        "evidenceRef": "2 Samuel 15:14"
+        "label": "Simei amaldiçoa e Davi espera",
+        "evidenceRef": "2 Samuel 16:11"
       },
       {
-        "label": "Movimento 3",
-        "evidenceRef": "2 Samuel 15:15"
+        "label": "Absalão fica preso no bosque",
+        "evidenceRef": "2 Samuel 18:9"
       },
       {
-        "label": "Movimento 4",
-        "evidenceRef": "2 Samuel 15:16"
+        "label": "O luto cede lugar à porta",
+        "evidenceRef": "2 Samuel 19:8"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "A etapa avança cena após cena.",
-        "marker": null,
-        "evidenceRef": "2 Samuel 15:13"
+        "kind": "propósito",
+        "text": "Davi manda fugir para que Absalão não alcance a cidade de repente.",
+        "marker": "para",
+        "evidenceRef": "2 Samuel 15:14"
       },
       {
-        "kind": "resultado",
-        "text": "O desfecho da revisão aparece no fim.",
-        "marker": null,
-        "evidenceRef": "2 Samuel 15:17"
+        "kind": "contraste",
+        "text": "O rei sai com a casa, porém deixa dez concubinas para cuidar dela.",
+        "marker": "porém",
+        "evidenceRef": "2 Samuel 15:16"
+      },
+      {
+        "kind": "causa",
+        "text": "Davi deixa Simei amaldiçoar porque entende que o Senhor lhe ordenou.",
+        "marker": "pois",
+        "evidenceRef": "2 Samuel 16:11"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 37:5",
-        "bridge": "Entregar o caminho"
+        "ref": "2 Samuel 12:10",
+        "bridge": "Espada sobre a casa"
       },
       {
-        "ref": "Provérbios 3:5",
-        "bridge": "Confiar no Senhor"
+        "ref": "Salmos 3:1–2",
+        "bridge": "Inimigos se levantam"
       },
       {
-        "ref": "Salmos 51:1",
-        "bridge": "Misericórdia e pecado"
+        "ref": "Romanos 12:19",
+        "bridge": "Vingança pertence ao Senhor"
       }
     ],
     "misreadings": [
       {
-        "text": "A etapa não tem fio condutor.",
-        "why": "As cenas se encadeiam na revisão."
+        "text": "Davi fugiu sozinho, porque ninguém quis acompanhá-lo.",
+        "why": "Servos, quereteus, peleteus e seiscentos geteus vão com ele."
       },
       {
-        "text": "O Senhor está ausente do bloco.",
-        "why": "O Senhor atravessa as decisões."
+        "text": "Davi aceitou que Simei tinha razão e que o reino já era de Absalão.",
+        "why": "Ele não confirma a acusação; deixa a maldição ao Senhor e espera o bem."
       },
       {
-        "text": "Não há custo nas escolhas.",
-        "why": "Cada cena carrega consequência."
+        "text": "Os soldados mataram Absalão contra a vontade de Joabe, que queria poupá-lo.",
+        "why": "O mensageiro recusou ferir; foi Joabe quem cravou três dardos."
       }
     ],
-    "anchorQuestion": "Segundo 2 Samuel 15:14, o que a revisão destaca?",
-    "centralInsight": "Deus restaura o rei, mas a dor do filho marca a volta"
+    "centralInsight": "Deus restaura o rei, mas a dor do filho marca a volta",
+    "anchorQuestion": "Por que a vitória daquele dia se transformou em luto?"
   },
   "questions": [
     {
       "difficulty": "semente",
       "type": "true_false",
-      "feedbackCorrect": "Conforme o texto.",
-      "hint": "Veja o verso.",
-      "learningObjective": "Avaliar o fato.",
-      "question": "Em 2 Samuel 15:13, o texto menciona Então.",
-      "verseRef": "2 Samuel 15:13",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
+      "question": "Em 2 Samuel 15:18, apenas os geteus seguiram Davi, enquanto quereteus e peleteus permaneceram na cidade.",
+      "verseRef": "2 Samuel 15:18",
+      "correctOptionId": "false",
+      "evidenceSpan": "todos os quereteus e todos os peleteus",
+      "feedbackCorrect": "Quereteus, peleteus e os seiscentos geteus vão com Davi; ninguém fica citado para trás.",
       "feedbackWrong": {
-        "false": "Releia."
+        "true": "O texto soma os grupos: homens, quereteus, peleteus e geteus marcham com o rei."
       },
+      "hint": "Olhe todos os grupos que marcham com o rei.",
+      "learningObjective": "Observar quem acompanha Davi na fuga.",
       "evidence": [
-        "2 Samuel 15:13"
+        "2 Samuel 15:18"
       ]
     },
     {
       "difficulty": "semente",
       "type": "find_in_text",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar.",
-      "question": "Em 2 Samuel 15:13, toque o termo pedido.",
-      "verseRef": "2 Samuel 15:13",
+      "question": "Em 2 Samuel 16:5, toque quem começou a amaldiçoar Davi em Bahurim.",
+      "verseRef": "2 Samuel 16:5",
       "options": [
         {
           "id": "a",
-          "text": "mensageiro"
+          "text": "Gera"
         },
         {
           "id": "b",
-          "text": "veio"
+          "text": "Saul"
         },
         {
           "id": "c",
-          "text": "Davi"
+          "text": "Simei"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "veio",
+      "correctOptionId": "c",
+      "evidenceSpan": "cujo nome era Simei",
+      "feedbackCorrect": "O homem da família de Saul que amaldiçoa ao sair é Simei.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Gera é o pai; quem amaldiçoa é o filho.",
+        "b": "Saul é a família de origem, não quem atira as palavras."
       },
+      "hint": "Olhe o nome de quem começa a amaldiçoar ao sair.",
+      "learningObjective": "Identificar quem amaldiçoa Davi em Bahurim.",
       "evidence": [
-        "2 Samuel 15:13"
+        "2 Samuel 16:5"
       ]
     },
     {
       "difficulty": "semente",
       "type": "choice",
-      "feedbackCorrect": "Fato.",
-      "hint": "Leia.",
-      "learningObjective": "Escolher.",
-      "question": "Segundo 2 Samuel 15:14, o que se destaca?",
-      "verseRef": "2 Samuel 15:14",
+      "question": "Segundo 2 Samuel 18:9, o que prendeu Absalão enquanto o mulo seguia?",
+      "verseRef": "2 Samuel 18:9",
       "options": [
         {
           "id": "a",
-          "text": "O relato fala de Disse"
+          "text": "Os homens de Davi o prenderam"
         },
         {
           "id": "b",
-          "text": "Uma leitura que o texto não sustenta"
+          "text": "A cabeça no carvalho"
         },
         {
           "id": "c",
-          "text": "Outro detalhe alheio"
+          "text": "O mulo parou na hora"
         },
         {
           "id": "d",
-          "text": "Conclusão invertida"
+          "text": "Joabe lançou cordas nele"
         }
       ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
+      "correctOptionId": "b",
+      "evidenceSpan": "sua cabeça ficou presa",
+      "feedbackCorrect": "A cabeça ficou presa nos ramos do carvalho, e o mulo seguiu.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não.",
-        "d": "Não."
+        "a": "Ele encontrou os homens de Davi, mas quem o prende é a árvore.",
+        "c": "O mulo não para; ele segue adiante e deixa Absalão suspenso.",
+        "d": "Joabe ainda não entrou nesta cena; o texto só descreve o carvalho."
       },
+      "hint": "Leia o que acontece com a cabeça debaixo dos ramos.",
+      "learningObjective": "Observar como Absalão fica retido no carvalho.",
       "evidence": [
-        "2 Samuel 15:14"
+        "2 Samuel 18:9"
       ]
     },
     {
       "difficulty": "semente",
       "type": "order",
-      "feedbackCorrect": "Ordem.",
-      "hint": "Início.",
-      "learningObjective": "Ordenar.",
-      "question": "Monte 2 Samuel 15:13 na ordem do texto.",
-      "verseRef": "2 Samuel 15:13",
+      "question": "Monte 2 Samuel 15:14 na ordem do texto.",
+      "verseRef": "2 Samuel 15:14",
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Levantem-se e fujam"
         },
         {
           "id": "b",
-          "text": "veio um mensageiro a Davi"
+          "text": "não conseguiremos escapar de Absalão"
         },
         {
           "id": "c",
-          "text": "dizendo: O povo de Israel se volta decididamente para Absalão."
+          "text": "Apressemo-nos a sair"
         }
       ],
       "correctOrder": [
@@ -245,137 +253,137 @@
         "b",
         "c"
       ],
-      "evidenceSpan": "Então",
+      "evidenceSpan": "Levantem-se e fujam",
+      "feedbackCorrect": "A ordem de fugir vem primeiro, o motivo no meio e a pressa depois.",
       "feedbackWrong": {
-        "default": "Siga o texto."
+        "default": "A ordem de se levantar abre a fala; a pressa de sair vem depois do motivo."
       },
+      "hint": "Siga a lógica que liga o perigo imediato ao motivo da pressa.",
+      "learningObjective": "Reconhecer a sequência da ordem de fuga.",
       "evidence": [
-        "2 Samuel 15:13"
+        "2 Samuel 15:14"
       ]
     },
     {
       "difficulty": "semente",
       "type": "complete",
-      "feedbackCorrect": "Palavra do texto.",
-      "hint": "Palavra exata.",
-      "learningObjective": "Completar.",
-      "question": "Em 2 Samuel 15:15, complete a lacuna.",
-      "verseRef": "2 Samuel 15:15",
+      "question": "Em 2 Samuel 16:7, que insulto Simei junta ao homem de sangue?",
+      "verseRef": "2 Samuel 16:7",
       "options": [
         {
           "id": "a",
-          "text": "servos"
+          "text": "Valor"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "Belial"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "Bem"
         }
       ],
-      "correctOptionId": "a",
-      "evidenceSpan": "servos",
+      "correctOptionId": "b",
+      "evidenceSpan": "homem de Belial",
+      "feedbackCorrect": "Simei chama Davi de homem de sangue e de homem de Belial.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não."
+        "a": "O insulto não é de honra; a frase o chama de perverso.",
+        "c": "Não há elogio aqui; o grito é de rejeição."
       },
+      "hint": "Leia o segundo título que ele grita, depois do homem de sangue.",
+      "learningObjective": "Lembrar o insulto de Simei contra Davi.",
       "evidence": [
-        "2 Samuel 15:15"
+        "2 Samuel 16:7"
       ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
-      "feedbackCorrect": "Liga.",
-      "hint": "Contexto.",
-      "learningObjective": "Ligar.",
-      "question": "O que 2 Samuel 15:13 comunica neste bloco?",
-      "verseRef": "2 Samuel 15:13",
+      "question": "O que 2 Samuel 18:9 comunica que se liga a este contexto?",
+      "verseRef": "2 Samuel 18:9",
       "passageA": {
-        "ref": "2 Samuel 15:13"
+        "ref": "2 Samuel 18:9"
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Revise a fuga, Simei, Husai, a morte de Absalão e o luto de Davi."
+        "text": "O plano era alcançar Davi onde ele estivesse e não deixar ninguém."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fato da etapa"
+          "text": "Davi é quem fica sem saída"
         },
         {
           "id": "b",
-          "text": "Sem ligação"
+          "text": "O mulo para e o protege"
         },
         {
           "id": "c",
-          "text": "Outro bloco"
+          "text": "A cabeça de Absalão fica presa"
         }
       ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
+      "correctOptionId": "c",
+      "evidenceSpan": "sua cabeça ficou presa",
+      "feedbackCorrect": "O alvo do plano era Davi, mas quem fica preso nos ramos é Absalão.",
       "feedbackWrong": {
-        "b": "Há.",
-        "c": "Deste bloco."
+        "a": "Davi não é quem fica suspenso; o encontro prende o filho.",
+        "b": "O animal não para para proteger; ele segue e deixa o cavaleiro para trás."
       },
+      "hint": "Veja o que acontece com quem ia montado neste encontro.",
+      "learningObjective": "Ligar o revés no carvalho ao plano de alcançar Davi.",
       "evidence": [
-        "2 Samuel 15:13"
+        "2 Samuel 18:9"
       ]
     },
     {
       "difficulty": "semente",
       "type": "find_in_text",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar.",
-      "question": "Em 2 Samuel 15:14, toque outro termo do relato.",
-      "verseRef": "2 Samuel 15:14",
+      "question": "Em 2 Samuel 18:9, toque onde a cabeça de Absalão ficou presa.",
+      "verseRef": "2 Samuel 18:9",
       "options": [
         {
           "id": "a",
-          "text": "portanto"
+          "text": "um mulo"
         },
         {
           "id": "b",
-          "text": "Disse"
+          "text": "grande carvalho"
         },
         {
           "id": "c",
-          "text": "Davi"
+          "text": "a terra"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "Disse",
+      "evidenceSpan": "ramos espessos de um grande carvalho",
+      "feedbackCorrect": "A cabeça prende nos ramos do grande carvalho, entre o céu e a terra.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "O mulo é o animal que segue adiante, não o lugar da prisão.",
+        "c": "A terra entra na imagem de onde ele ficou pendurado, não no que o prendeu."
       },
+      "hint": "Note o lugar citado logo antes de a cabeça ficar presa.",
+      "learningObjective": "Observar o lugar em que Absalão fica retido.",
       "evidence": [
-        "2 Samuel 15:14"
+        "2 Samuel 18:9"
       ]
     },
     {
       "difficulty": "semente",
       "type": "order",
-      "feedbackCorrect": "Chamado, conflito e resposta.",
-      "hint": "Fluxo.",
-      "learningObjective": "Encadear.",
-      "question": "Ordene o encadeamento da revisão.",
-      "verseRef": "2 Samuel 15:15",
+      "question": "Monte 2 Samuel 18:9 na ordem do texto.",
+      "verseRef": "2 Samuel 18:9",
       "options": [
         {
           "id": "a",
-          "text": "Os servos do rei disseram ao rei: Aqui estão os teus servos"
+          "text": "Absalão, montado em um mulo"
         },
         {
           "id": "b",
-          "text": "prontos para realizar tudo o que o rei"
+          "text": "sua cabeça ficou presa"
         },
         {
           "id": "c",
-          "text": "nosso senhor, determinar."
+          "text": "ficou pendurado entre o céu e a terra"
         }
       ],
       "correctOrder": [
@@ -383,142 +391,38 @@
         "b",
         "c"
       ],
-      "evidenceSpan": "Os servos do rei disseram ao rei: Aqui estão os teus servos",
+      "evidenceSpan": "sua cabeça ficou presa",
+      "feedbackCorrect": "Primeiro a montaria, depois a cabeça presa e então a posição suspensa.",
       "feedbackWrong": {
-        "default": "Comece pelo chamado."
+        "default": "A montaria vem primeiro; a posição suspensa só aparece depois da cabeça presa."
       },
+      "hint": "Observe como um avanço se transforma numa posição sem apoio.",
+      "learningObjective": "Reconhecer a sequência do acidente de Absalão.",
       "evidence": [
-        "2 Samuel 15:15"
+        "2 Samuel 18:9"
       ]
     },
     {
       "difficulty": "caminhada",
       "type": "true_false",
-      "feedbackCorrect": "Conforme o texto.",
-      "hint": "Veja o verso.",
-      "learningObjective": "Avaliar o fato.",
-      "question": "Em 2 Samuel 15:14, o texto menciona Disse.",
-      "verseRef": "2 Samuel 15:14",
+      "question": "Em 2 Samuel 16:11–12, Davi deixa a maldição seguir porque a atribui ao Senhor e espera ser recompensado com o bem.",
+      "verseRef": "2 Samuel 16:11–12",
       "correctOptionId": "true",
-      "evidenceSpan": "Disse",
+      "evidenceSpan": "pois o SENHOR lhe ordenou",
+      "feedbackCorrect": "Ele manda deixar a maldição, atribui a ordem ao Senhor e espera o bem.",
       "feedbackWrong": {
-        "false": "Releia."
+        "false": "Os dois versículos ligam a ordem do Senhor à esperança de recompensa."
       },
+      "hint": "Repare no motivo que ele dá para não calar Simei à força.",
+      "learningObjective": "Compreender por que Davi deixa Simei amaldiçoar.",
       "evidence": [
-        "2 Samuel 15:14"
+        "2 Samuel 16:11–12"
       ]
     },
     {
       "difficulty": "caminhada",
       "type": "find_in_text",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar.",
-      "question": "Em 2 Samuel 15:14, toque o termo pedido.",
-      "verseRef": "2 Samuel 15:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "Davi"
-        },
-        {
-          "id": "b",
-          "text": "portanto"
-        },
-        {
-          "id": "c",
-          "text": "homens"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "portanto",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "evidence": [
-        "2 Samuel 15:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "feedbackCorrect": "Fato.",
-      "hint": "Leia.",
-      "learningObjective": "Escolher.",
-      "question": "Segundo 2 Samuel 15:15, o que se destaca?",
-      "verseRef": "2 Samuel 15:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato destaca a decisão central da cena"
-        },
-        {
-          "id": "b",
-          "text": "Uma leitura que o texto não sustenta"
-        },
-        {
-          "id": "c",
-          "text": "Outro detalhe alheio ao trecho"
-        },
-        {
-          "id": "d",
-          "text": "Uma conclusão invertida do relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "servos",
-      "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não.",
-        "d": "Não."
-      },
-      "evidence": [
-        "2 Samuel 15:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "feedbackCorrect": "Ordem da etapa.",
-      "hint": "Fluxo.",
-      "learningObjective": "Ordenar etapa.",
-      "question": "Ordene os movimentos da etapa.",
-      "verseRef": "2 Samuel 15:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Abertura do bloco"
-        },
-        {
-          "id": "b",
-          "text": "Conflito no centro"
-        },
-        {
-          "id": "c",
-          "text": "Virada do relato"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "servos",
-      "feedbackWrong": {
-        "default": "Comece pelo primeiro."
-      },
-      "evidence": [
-        "2 Samuel 15:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "feedbackCorrect": "Palavra do texto.",
-      "hint": "Palavra exata.",
-      "learningObjective": "Completar.",
-      "question": "Em 2 Samuel 15:16, complete a lacuna.",
+      "question": "Em 2 Samuel 15:16, toque a palavra que marca o contraste no meio da saída.",
       "verseRef": "2 Samuel 15:16",
       "options": [
         {
@@ -527,114 +431,80 @@
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "porém"
         },
         {
           "id": "c",
           "text": "casa"
         }
       ],
-      "correctOptionId": "a",
-      "evidenceSpan": "saiu",
+      "correctOptionId": "b",
+      "evidenceSpan": "porém, deixou dez concubinas",
+      "feedbackCorrect": "O porém introduz o que fica: dez concubinas para cuidar da casa.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não."
+        "a": "Saiu é o movimento de todos; o contraste é o que foi deixado.",
+        "c": "A casa é o lugar cuidado, não a palavra que vira a frase."
       },
+      "hint": "Repare no termo que introduz o que ficou para trás na saída.",
+      "learningObjective": "Reconhecer o contraste na saída da casa real.",
       "evidence": [
         "2 Samuel 15:16"
       ]
     },
     {
       "difficulty": "caminhada",
-      "type": "connect",
-      "feedbackCorrect": "Confiança.",
-      "hint": "Compare.",
-      "learningObjective": "Ligar.",
-      "question": "O que liga 2 Samuel 15:15 a Salmos 37:5?",
-      "verseRef": "2 Samuel 15:15",
-      "passageA": {
-        "ref": "2 Samuel 15:15"
-      },
-      "passageB": {
-        "ref": "Salmos 37:5"
-      },
+      "type": "choice",
+      "question": "Como 2 Samuel 18:12 se relaciona com o que Joabe pede em 2 Samuel 18:11?",
+      "verseRef": "2 Samuel 18:11–12",
       "options": [
         {
           "id": "a",
-          "text": "Entregar o caminho"
+          "text": "O homem obedece e fere Absalão"
         },
         {
           "id": "b",
-          "text": "Fugir do Senhor"
+          "text": "A ordem do rei trava a mão"
         },
         {
           "id": "c",
-          "text": "Sem confiança"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "servos",
-      "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não."
-      },
-      "evidence": [
-        "2 Samuel 15:15",
-        "Salmos 37:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar.",
-      "question": "Em 2 Samuel 15:15, toque outro termo do relato.",
-      "verseRef": "2 Samuel 15:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aqui"
+          "text": "Joabe retira o prêmio oferecido"
         },
         {
-          "id": "b",
-          "text": "disseram"
-        },
-        {
-          "id": "c",
-          "text": "estão"
+          "id": "d",
+          "text": "Abisai é quem guarda o jovem"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "disseram",
+      "evidenceSpan": "Guardem, cada um de vocês, o jovem Absalão",
+      "feedbackCorrect": "O homem recusa o prêmio porque ouviu a ordem de poupar o jovem.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Ele recusa ferir; cita a ordem que proíbe estender a mão.",
+        "c": "Joabe tinha oferecido prata e um cinto; quem recusa é o mensageiro.",
+        "d": "Abisai é um dos que ouviram a ordem, não quem responde a Joabe aqui."
       },
+      "hint": "Note o que o mensageiro diz ter ouvido da boca do rei.",
+      "learningObjective": "Relacionar a oferta de Joabe com a ordem de poupar Absalão.",
       "evidence": [
-        "2 Samuel 15:15"
+        "2 Samuel 18:11–12"
       ]
     },
     {
       "difficulty": "caminhada",
       "type": "order",
-      "feedbackCorrect": "Chamado, conflito e resposta.",
-      "hint": "Fluxo.",
-      "learningObjective": "Encadear.",
-      "question": "Ordene o encadeamento da revisão. (cam)",
-      "verseRef": "2 Samuel 15:16",
+      "question": "Como avança a fala de Davi a Itai em 2 Samuel 15:19–20?",
+      "verseRef": "2 Samuel 15:19–20",
       "options": [
         {
           "id": "a",
-          "text": "Relembrar a aliança"
+          "text": "Davi manda o estrangeiro voltar"
         },
         {
           "id": "b",
-          "text": "Enfrentar a crise"
+          "text": "Ele lembra que a chegada foi recente"
         },
         {
           "id": "c",
-          "text": "Confiar o desfecho"
+          "text": "Deseja fidelidade a quem parte"
         }
       ],
       "correctOrder": [
@@ -642,120 +512,258 @@
         "b",
         "c"
       ],
-      "evidenceSpan": "saiu",
+      "evidenceSpan": "Você chegou apenas ontem",
+      "feedbackCorrect": "Primeiro a dispensa, depois o ontem recente e o desejo de fidelidade.",
       "feedbackWrong": {
-        "default": "Comece pelo chamado."
+        "default": "A dispensa vem antes; o desejo final só aparece no fim da fala."
       },
+      "hint": "Note como a incerteza do caminho muda o convite de despedida.",
+      "learningObjective": "Compreender o movimento da fala de Davi a Itai.",
       "evidence": [
-        "2 Samuel 15:16"
+        "2 Samuel 15:19–20"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 19:3, de que modo o povo entrou na cidade?",
+      "verseRef": "2 Samuel 19:3",
+      "options": [
+        {
+          "id": "a",
+          "text": "pressas"
+        },
+        {
+          "id": "b",
+          "text": "claras"
+        },
+        {
+          "id": "c",
+          "text": "furtadelas"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "entrou às furtadelas na cidade",
+      "feedbackCorrect": "O povo entra às furtadelas, como quem foge envergonhado da batalha.",
+      "feedbackWrong": {
+        "a": "Não é pressa: o texto fala de um povo envergonhado, que entra sem ser visto.",
+        "b": "Ao contrário: ninguém entra às claras depois daquela vitória."
+      },
+      "hint": "Leia o modo da entrada, comparado a quem foge da batalha.",
+      "learningObjective": "Compreender como a vergonha muda a entrada do povo.",
+      "evidence": [
+        "2 Samuel 19:3"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 16:11 a Romanos 12:19?",
+      "verseRef": "2 Samuel 16:11",
+      "passageA": {
+        "ref": "2 Samuel 16:11"
+      },
+      "passageB": {
+        "ref": "Romanos 12:19"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Abisai deve cortar a cabeça"
+        },
+        {
+          "id": "b",
+          "text": "Deixar a vingança ao Senhor"
+        },
+        {
+          "id": "c",
+          "text": "A maldição vem sem Deus"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "Deixem-no que amaldiçoe",
+      "feedbackCorrect": "Davi não retalha, e Paulo manda deixar a vingança ao Senhor.",
+      "feedbackWrong": {
+        "a": "Abisai queria ferir; Davi o impede e entrega o caso ao Senhor.",
+        "c": "Davi atribui a maldição a uma ordem do Senhor, não à ausência dele."
+      },
+      "hint": "Compare a atitude de Davi diante do insulto com o conselho de Paulo.",
+      "learningObjective": "Relacionar a recusa de vingança de Davi com o ensino de Paulo.",
+      "evidence": [
+        "2 Samuel 16:11",
+        "Romanos 12:19"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 19:2, toque em que a vitória daquele dia se transformou.",
+      "verseRef": "2 Samuel 19:2",
+      "options": [
+        {
+          "id": "a",
+          "text": "povo"
+        },
+        {
+          "id": "b",
+          "text": "filho"
+        },
+        {
+          "id": "c",
+          "text": "luto"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "se transformou em luto",
+      "feedbackCorrect": "A vitória se transforma em luto porque o rei chora o filho.",
+      "feedbackWrong": {
+        "a": "O povo é quem sente a mudança, não aquilo em que a vitória se tornou.",
+        "b": "O filho é a causa do choro, não o nome da transformação."
+      },
+      "hint": "Olhe o que substitui a vitória na frase, antes da causa.",
+      "learningObjective": "Relacionar a vitória do dia com o choro do rei.",
+      "evidence": [
+        "2 Samuel 19:2"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como avança a cobrança de Joabe em 2 Samuel 19:6–7?",
+      "verseRef": "2 Samuel 19:6–7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Joabe expõe o amor invertido"
+        },
+        {
+          "id": "b",
+          "text": "Ele exige que o rei se levante"
+        },
+        {
+          "id": "c",
+          "text": "A tropa pode não permanecer"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "Levanta-te agora",
+      "feedbackCorrect": "Primeiro a acusação, depois a ordem de se levantar e o risco da tropa.",
+      "feedbackWrong": {
+        "default": "A acusação vem antes; o risco de ficar sem ninguém só aparece no fim."
+      },
+      "hint": "Siga a relação entre a cobrança e o risco de ficar só.",
+      "learningObjective": "Compreender o movimento da fala de Joabe ao rei.",
+      "evidence": [
+        "2 Samuel 19:6–7"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "true_false",
-      "feedbackCorrect": "Conforme o texto.",
-      "hint": "Veja o verso.",
-      "learningObjective": "Avaliar o fato.",
-      "question": "Em 2 Samuel 15:15, o texto omite qualquer menção a servos.",
-      "verseRef": "2 Samuel 15:15",
+      "question": "Em 2 Samuel 18:14, Joabe obedece à ordem de poupar Absalão e deixa o jovem vivo no carvalho.",
+      "verseRef": "2 Samuel 18:14",
       "correctOptionId": "false",
-      "evidenceSpan": "servos",
+      "evidenceSpan": "tomou três dardos e os cravou no coração de Absalão",
+      "feedbackCorrect": "Joabe não poupa: crava três dardos enquanto Absalão ainda está vivo.",
       "feedbackWrong": {
-        "true": "Releia."
+        "true": "A ordem de poupar foi citada antes; neste versículo Joabe fere o jovem."
       },
+      "hint": "Veja o que Joabe faz com Absalão ainda vivo no carvalho.",
+      "learningObjective": "Rejeitar a leitura de que Joabe poupou Absalão.",
       "evidence": [
-        "2 Samuel 15:15"
+        "2 Samuel 18:14"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "find_in_text",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar.",
-      "question": "Em 2 Samuel 15:15, toque o termo pedido.",
-      "verseRef": "2 Samuel 15:15",
+      "question": "Em 2 Samuel 19:8, toque onde o rei se assentou quando o povo voltou a ele.",
+      "verseRef": "2 Samuel 19:8",
       "options": [
         {
           "id": "a",
-          "text": "estão"
+          "text": "suas tendas"
         },
         {
           "id": "b",
-          "text": "Aqui"
+          "text": "o rei"
         },
         {
           "id": "c",
-          "text": "teus"
+          "text": "à porta"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Aqui",
+      "correctOptionId": "c",
+      "evidenceSpan": "se assentou à porta",
+      "feedbackCorrect": "O rei se levanta do luto e se assenta à porta, e o povo vem.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "As tendas são para onde Israel fugiu, não onde o rei se sentou.",
+        "b": "O rei é quem se senta, não o lugar."
       },
+      "hint": "Procure o lugar em que ele se senta para ser visto.",
+      "learningObjective": "Sustentar com o texto o retorno do rei ao povo.",
       "evidence": [
-        "2 Samuel 15:15"
+        "2 Samuel 19:8"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "choice",
-      "feedbackCorrect": "Fato.",
-      "hint": "Leia.",
-      "learningObjective": "Escolher.",
-      "question": "Segundo 2 Samuel 15:16, o que se destaca?",
-      "verseRef": "2 Samuel 15:16",
+      "question": "Que leitura 2 Samuel 19:7–8 sustenta sobre o rei depois do luto?",
+      "verseRef": "2 Samuel 19:7–8",
       "options": [
         {
           "id": "a",
-          "text": "O relato destaca a decisão central da cena"
+          "text": "O luto encerra o reinado de Davi"
         },
         {
           "id": "b",
-          "text": "Uma leitura que o texto não sustenta"
+          "text": "Ele se mostra ao povo"
         },
         {
           "id": "c",
-          "text": "Outro detalhe alheio ao trecho"
+          "text": "Joabe assume o trono naquela noite"
         },
         {
           "id": "d",
-          "text": "Uma conclusão invertida do relato"
+          "text": "Israel entra festivo pela cidade"
         }
       ],
-      "correctOptionId": "a",
-      "evidenceSpan": "saiu",
+      "correctOptionId": "b",
+      "evidenceSpan": "se assentou à porta",
+      "feedbackCorrect": "Joabe exige que ele saia, e o rei se assenta à porta diante do povo.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não.",
-        "d": "Não."
+        "a": "O reinado não se encerra; o rei volta a ser visto.",
+        "c": "Joabe cobra, mas quem se assenta à porta é o rei.",
+        "d": "Israel tinha fugido cada um para as tendas; quem vem é o povo que estava com ele."
       },
+      "hint": "Compare o que Joabe exige com o que o rei faz em seguida.",
+      "learningObjective": "Escolher a leitura que o gesto à porta sustenta.",
       "evidence": [
-        "2 Samuel 15:16"
+        "2 Samuel 19:7–8"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "order",
-      "feedbackCorrect": "Ordem da etapa.",
-      "hint": "Fluxo.",
-      "learningObjective": "Ordenar etapa.",
-      "question": "Ordene os movimentos da etapa. (pro)",
-      "verseRef": "2 Samuel 15:16",
+      "question": "Qual sequência revela o fio da casa de Davi que passa por 2 Samuel 15:13?",
+      "verseRef": "2 Samuel 15:13",
       "options": [
         {
           "id": "a",
-          "text": "Chamado inicial"
+          "text": "A espada é anunciada sobre a casa"
         },
         {
           "id": "b",
-          "text": "Prova da fé"
+          "text": "O filho toma o coração do povo"
         },
         {
           "id": "c",
-          "text": "Resposta final"
+          "text": "O rei chora e volta à porta"
         }
       ],
       "correctOrder": [
@@ -763,137 +771,139 @@
         "b",
         "c"
       ],
-      "evidenceSpan": "saiu",
+      "evidenceSpan": "O povo de Israel se volta decididamente para Absalão",
+      "feedbackCorrect": "A palavra sobre a casa segue na revolta do filho e no retorno doloroso.",
       "feedbackWrong": {
-        "default": "Comece pelo primeiro."
+        "default": "A palavra antiga vem antes; o choro e a porta ficam no fim da história."
       },
+      "hint": "Siga o fio que uma palavra antiga ganha na revolta e no retorno.",
+      "learningObjective": "Ver a revolta de Absalão no fio da palavra sobre a casa de Davi.",
       "evidence": [
-        "2 Samuel 15:16"
+        "2 Samuel 12:10",
+        "2 Samuel 15:13",
+        "2 Samuel 19:8"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "feedbackCorrect": "Palavra do texto.",
-      "hint": "Palavra exata.",
-      "learningObjective": "Completar.",
-      "question": "Em 2 Samuel 15:17, complete a lacuna.",
-      "verseRef": "2 Samuel 15:17",
+      "question": "Em 2 Samuel 16:12, o que Davi espera que o Senhor olhe?",
+      "verseRef": "2 Samuel 16:12",
       "options": [
         {
           "id": "a",
-          "text": "toda"
+          "text": "vitória"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "culpa"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "aflição"
         }
       ],
-      "correctOptionId": "a",
-      "evidenceSpan": "toda",
+      "correctOptionId": "c",
+      "evidenceSpan": "olhe para a minha aflição",
+      "feedbackCorrect": "Ele espera que o Senhor olhe a aflição e pague o mal com o bem.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não."
+        "a": "Não há vitória nesta frase; há esperança de um olhar sobre o sofrimento.",
+        "b": "Ele não pede um olhar sobre a culpa; pede um olhar sobre o que dói."
       },
+      "hint": "Leia o que ele espera que seja visto neste dia de insulto.",
+      "learningObjective": "Lembrar o termo da esperança de Davi sob a maldição.",
       "evidence": [
-        "2 Samuel 15:17"
+        "2 Samuel 16:12"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
-      "feedbackCorrect": "Confiança.",
-      "hint": "Compare.",
-      "learningObjective": "Ligar.",
-      "question": "O que liga 2 Samuel 15:17 a Provérbios 3:5?",
-      "verseRef": "2 Samuel 15:17",
+      "question": "O que liga 2 Samuel 15:14 a Salmos 3:1–2?",
+      "verseRef": "2 Samuel 15:14",
       "passageA": {
-        "ref": "2 Samuel 15:17"
+        "ref": "2 Samuel 15:14"
       },
       "passageB": {
-        "ref": "Provérbios 3:5"
+        "ref": "Salmos 3:1–2"
       },
       "options": [
         {
           "id": "a",
-          "text": "Confiar no Senhor"
+          "text": "A cidade permanece em paz"
         },
         {
           "id": "b",
-          "text": "Confiar só em si"
+          "text": "Absalão desiste da revolta"
         },
         {
           "id": "c",
-          "text": "Sem caminho"
+          "text": "Inimigos se levantam contra ele"
         }
       ],
-      "correctOptionId": "a",
-      "evidenceSpan": "saiu",
+      "correctOptionId": "c",
+      "evidenceSpan": "não conseguiremos escapar de Absalão",
+      "feedbackCorrect": "Davi foge porque o povo se volta, e o salmo clama cercado de inimigos.",
       "feedbackWrong": {
-        "b": "Não.",
-        "c": "Não."
+        "a": "A cidade corre risco de espada; não é um quadro de paz.",
+        "b": "A fuga existe porque a revolta avança, não porque ela acaba."
       },
+      "hint": "Compare a fuga apressada com o clamor de quem se vê cercado.",
+      "learningObjective": "Ligar a fuga de Davi ao clamor de quem vê os inimigos crescerem.",
       "evidence": [
-        "2 Samuel 15:17",
-        "Provérbios 3:5"
+        "2 Samuel 15:14",
+        "Salmos 3:1–2"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "find_in_text",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar.",
-      "question": "Em 2 Samuel 15:16, toque outro termo do relato.",
-      "verseRef": "2 Samuel 15:16",
+      "question": "Em 2 Samuel 18:14, toque o que Joabe cravou em Absalão.",
+      "verseRef": "2 Samuel 18:14",
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "coração"
         },
         {
           "id": "b",
-          "text": "acompanhado"
+          "text": "carvalho"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "três dardos"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "acompanhado",
+      "correctOptionId": "c",
+      "evidenceSpan": "três dardos e os cravou",
+      "feedbackCorrect": "Joabe toma três dardos e os crava no coração de Absalão.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "O coração é o lugar do ferimento, não o que ele cravou.",
+        "b": "O carvalho é onde Absalão ainda estava vivo, não a arma."
       },
+      "hint": "Note o que aparece entre a pressa dele e o lugar do ferimento.",
+      "learningObjective": "Sustentar com o texto que Joabe feriu Absalão.",
       "evidence": [
-        "2 Samuel 15:16"
+        "2 Samuel 18:14"
       ]
     },
     {
       "difficulty": "profundezas",
       "type": "order",
-      "feedbackCorrect": "Chamado, conflito e resposta.",
-      "hint": "Fluxo.",
-      "learningObjective": "Encadear.",
-      "question": "Ordene o encadeamento da revisão. (pro)",
-      "verseRef": "2 Samuel 15:17",
+      "question": "Qual sequência revela a lógica de Davi em 2 Samuel 16:11–12?",
+      "verseRef": "2 Samuel 16:11–12",
       "options": [
         {
           "id": "a",
-          "text": "Confessar a falha"
+          "text": "O filho já busca a vida de Davi"
         },
         {
           "id": "b",
-          "text": "Aceitar a disciplina"
+          "text": "Davi deixa o benjamita amaldiçoar"
         },
         {
           "id": "c",
-          "text": "Voltar ao Senhor"
+          "text": "Ele espera o bem no lugar da maldição"
         }
       ],
       "correctOrder": [
@@ -901,12 +911,15 @@
         "b",
         "c"
       ],
-      "evidenceSpan": "saiu",
+      "evidenceSpan": "me recompense com o bem",
+      "feedbackCorrect": "A dor do filho explica a paciência, e a esperança fecha o raciocínio.",
       "feedbackWrong": {
-        "default": "Comece pelo chamado."
+        "default": "A ameaça do filho vem antes; a esperança de bem só aparece no fim."
       },
+      "hint": "Note como a dor da própria casa muda o trato com o insulto.",
+      "learningObjective": "Interpretar a paciência de Davi diante de Simei.",
       "evidence": [
-        "2 Samuel 15:17"
+        "2 Samuel 16:11–12"
       ]
     }
   ]

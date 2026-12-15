@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Grande Babilônia"
-        },
-        {
-          "id": "b",
           "text": "fronte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mãe"
+        },
+        {
+          "id": "c",
+          "text": "Grande Babilônia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A Grande Babilônia",
       "feedbackCorrect": "O nome é a Grande Babilônia.",
       "feedbackWrong": {
-        "b": "Fronte é o lugar.",
-        "c": "Mãe faz parte da descrição seguinte."
+        "a": "Fronte é o lugar.",
+        "b": "Mãe faz parte da descrição seguinte."
       },
       "hint": "Procure o nome depois de Mistério.",
       "learningObjective": "Identificar o nome na fronte.",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Em uma só hora"
-        },
-        {
-          "id": "b",
-          "text": "Em mil anos"
-        },
-        {
-          "id": "c",
           "text": "Em sete semanas"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Em uma só hora"
+        },
+        {
+          "id": "c",
           "text": "Em três dias"
+        },
+        {
+          "id": "d",
+          "text": "Em mil anos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "em uma só hora, chegou o teu juízo",
       "feedbackCorrect": "O prazo é uma só hora.",
       "feedbackWrong": {
-        "b": "O texto diz uma só hora.",
-        "c": "Não fala em sete semanas.",
-        "d": "Não fala em três dias."
+        "a": "Não fala em sete semanas.",
+        "c": "Não fala em três dias.",
+        "d": "O texto diz uma só hora."
       },
       "hint": "Olhe o prazo no lamento.",
       "learningObjective": "Observar o prazo do juízo.",
@@ -343,24 +343,24 @@
       "options": [
         {
           "id": "a",
-          "text": "julgamentos"
-        },
-        {
-          "id": "b",
           "text": "mercados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pilotos"
+        },
+        {
+          "id": "c",
+          "text": "julgamentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "teus julgamentos",
       "feedbackCorrect": "O altar afirma os julgamentos.",
       "feedbackWrong": {
-        "b": "Mercados não aparecem aqui.",
-        "c": "Pilotos estão em 18."
+        "a": "Mercados não aparecem aqui.",
+        "b": "Pilotos estão em 18."
       },
       "hint": "Veja o substantivo final.",
       "learningObjective": "Lembrar o que o altar afirma.",
@@ -395,11 +395,11 @@
         },
         {
           "id": "b",
-          "text": "Babilônia sem juízo"
+          "text": "Taças vazias"
         },
         {
           "id": "c",
-          "text": "Taças vazias"
+          "text": "Babilônia sem juízo"
         }
       ],
       "correctOptionId": "a",
@@ -407,8 +407,8 @@
       "evidenceSpan": "verdadeiros e justos são os teus julgamentos",
       "feedbackCorrect": "O altar confirma a justiça dos juízos.",
       "feedbackWrong": {
-        "b": "O juízo chega a Babilônia.",
-        "c": "As taças são derramadas."
+        "b": "As taças são derramadas.",
+        "c": "O juízo chega a Babilônia."
       },
       "hint": "Leia a proclamação do altar.",
       "learningObjective": "Ligar 16:7 à justiça do juízo.",
@@ -431,7 +431,7 @@
       "options": [
         {
           "id": "a",
-          "text": "uma só hora"
+          "text": "poderosa cidade"
         },
         {
           "id": "b",
@@ -439,16 +439,16 @@
         },
         {
           "id": "c",
-          "text": "poderosa cidade"
+          "text": "uma só hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em uma só hora, chegou o teu juízo",
       "feedbackCorrect": "O prazo é uma só hora.",
       "feedbackWrong": {
-        "b": "Grande cidade nomeia Babilônia.",
-        "c": "Poderosa cidade também a nomeia."
+        "a": "Poderosa cidade também a nomeia.",
+        "b": "Grande cidade nomeia Babilônia."
       },
       "hint": "Procure o prazo antes de chegou.",
       "learningObjective": "Identificar o prazo.",
@@ -550,23 +550,23 @@
       "options": [
         {
           "id": "a",
-          "text": "por isso"
+          "text": "santos"
         },
         {
           "id": "b",
-          "text": "santos"
+          "text": "por isso"
         },
         {
           "id": "c",
           "text": "profetas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por isso, tu lhes deste a beber sangue",
       "feedbackCorrect": "Por isso marca o resultado.",
       "feedbackWrong": {
-        "b": "Santos são as vítimas.",
+        "a": "Santos são as vítimas.",
         "c": "Profetas são as vítimas."
       },
       "hint": "Procure a expressão do resultado.",
@@ -590,29 +590,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A cidade poderosa cai em uma só hora"
+          "text": "Os reis ocupam a cidade"
         },
         {
           "id": "b",
-          "text": "O poder impede o juízo"
-        },
-        {
-          "id": "c",
           "text": "O juízo nunca chega"
         },
         {
+          "id": "c",
+          "text": "A poderosa cai numa hora"
+        },
+        {
           "id": "d",
-          "text": "Os reis ocupam a cidade"
+          "text": "O poder impede o juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "poderosa cidade! Pois, em uma só hora, chegou o teu juízo",
       "feedbackCorrect": "Poder e juízo rápido aparecem juntos.",
       "feedbackWrong": {
-        "b": "O juízo chegou.",
-        "c": "Chegou o juízo.",
-        "d": "Eles ficam de longe."
+        "a": "Eles ficam de longe.",
+        "b": "Chegou o juízo.",
+        "d": "O juízo chegou."
       },
       "hint": "Compare poderosa cidade com uma só hora.",
       "learningObjective": "Relacionar poder e juízo.",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cântico."
       },
-      "hint": "O cântico vem antes das taças.",
+      "hint": "O cântico no mar de vidro acompanha as taças e o aparecimento de Babilônia.",
       "learningObjective": "Ordenar os movimentos do bloco.",
       "evidence": [
         "Apocalipse 15:3"
@@ -680,24 +680,24 @@
       "options": [
         {
           "id": "a",
-          "text": "medo"
-        },
-        {
-          "id": "b",
           "text": "canto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sono"
+        },
+        {
+          "id": "c",
+          "text": "medo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pelo medo do seu tormento",
       "feedbackCorrect": "A razão é o medo.",
       "feedbackWrong": {
-        "b": "Canto não aparece.",
-        "c": "Sono não aparece."
+        "a": "Canto não aparece.",
+        "b": "Sono não aparece."
       },
       "hint": "Veja a razão da distância.",
       "learningObjective": "Lembrar a causa da distância.",
@@ -728,24 +728,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Caiu a grande Babilônia"
+          "text": "As harpas de Deus"
         },
         {
           "id": "b",
-          "text": "O cântico de Moisés"
+          "text": "Caiu a grande Babilônia"
         },
         {
           "id": "c",
-          "text": "As harpas de Deus"
+          "text": "O cântico de Moisés"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Babilônia, daquela poderosa cidade",
       "feedbackCorrect": "Os dois textos tratam da queda de Babilônia.",
       "feedbackWrong": {
-        "b": "O cântico está em 15.",
-        "c": "As harpas estão em 15."
+        "a": "As harpas estão em 15.",
+        "c": "O cântico está em 15."
       },
       "hint": "Compare o nome Babilônia.",
       "learningObjective": "Ligar o juízo de 18 ao anúncio de 14.",
@@ -768,7 +768,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "céu"
         },
         {
           "id": "b",
@@ -776,16 +776,16 @@
         },
         {
           "id": "c",
-          "text": "céu"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois com estes se consumou a ira de Deus",
       "feedbackCorrect": "Pois marca a razão.",
       "feedbackWrong": {
-        "b": "Sinal nomeia a visão.",
-        "c": "Céu localiza."
+        "a": "Céu localiza.",
+        "b": "Sinal nomeia a visão."
       },
       "hint": "Procure a palavra antes de com estes.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -831,7 +831,7 @@
       "feedbackWrong": {
         "default": "Comece pelas taças."
       },
-      "hint": "As taças vêm antes da queda.",
+      "hint": "As taças e o altar respondem enquanto Babilônia aparece e cai numa hora.",
       "learningObjective": "Ordenar taças, mulher e queda.",
       "evidence": [
         "Apocalipse 17:5"
@@ -931,7 +931,7 @@
         },
         {
           "id": "b",
-          "text": "O poder da cidade cancela o juízo"
+          "text": "O juízo é só ameaça sem chegada"
         },
         {
           "id": "c",
@@ -939,7 +939,7 @@
         },
         {
           "id": "d",
-          "text": "O juízo é só ameaça sem chegada"
+          "text": "O poder da cidade cancela o juízo"
         }
       ],
       "correctOptionId": "a",
@@ -947,9 +947,9 @@
       "evidenceSpan": "em uma só hora, chegou o teu juízo",
       "feedbackCorrect": "Chegou o juízo em uma hora.",
       "feedbackWrong": {
-        "b": "O juízo chegou.",
+        "b": "Chegou o juízo.",
         "c": "Eles estão de longe.",
-        "d": "Chegou o juízo."
+        "d": "O juízo chegou."
       },
       "hint": "Una poderosa cidade e uma só hora.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -995,7 +995,7 @@
       "feedbackWrong": {
         "default": "Comece pelo louvor justo."
       },
-      "hint": "O cântico precede a queda.",
+      "hint": "Deus é louvado como justo enquanto as taças derrubam Babilônia.",
       "learningObjective": "Encadear louvor, taças e queda.",
       "evidence": [
         "Apocalipse 15:3"
@@ -1021,11 +1021,11 @@
         },
         {
           "id": "b",
-          "text": "dragão"
+          "text": "Dragão"
         },
         {
           "id": "c",
-          "text": "leopardo"
+          "text": "Leopardo"
         }
       ],
       "correctOptionId": "a",
@@ -1069,11 +1069,11 @@
         },
         {
           "id": "b",
-          "text": "Uma só hora"
+          "text": "Taças da cólera"
         },
         {
           "id": "c",
-          "text": "Taças da cólera"
+          "text": "Uma só hora"
         }
       ],
       "correctOptionId": "a",
@@ -1081,8 +1081,8 @@
       "evidenceSpan": "cântico de Moisés, servo de Deus",
       "feedbackCorrect": "Os dois textos ligam Moisés ao cântico.",
       "feedbackWrong": {
-        "b": "Uma hora está em 18.",
-        "c": "As taças estão em 16."
+        "b": "As taças estão em 16.",
+        "c": "Uma hora está em 18."
       },
       "hint": "Compare o nome do cântico nos dois textos.",
       "learningObjective": "Ligar 15:3 a Êxodo 15.",
@@ -1105,7 +1105,7 @@
       "options": [
         {
           "id": "a",
-          "text": "em uma hora"
+          "text": "pedras preciosas"
         },
         {
           "id": "b",
@@ -1113,16 +1113,16 @@
         },
         {
           "id": "c",
-          "text": "pedras preciosas"
+          "text": "em uma hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em uma hora tantas riquezas foram devastadas",
       "feedbackCorrect": "A velocidade está em em uma hora.",
       "feedbackWrong": {
-        "b": "Linho descreve o luxo.",
-        "c": "Pedras descrevem o luxo."
+        "a": "Pedras descrevem o luxo.",
+        "b": "Linho descreve o luxo."
       },
       "hint": "Procure o prazo.",
       "learningObjective": "Tocar a velocidade da queda.",

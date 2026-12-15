@@ -2,8 +2,12 @@
   "study": {
     "passageRef": "Lucas 21:1–4",
     "passages": [
-      { "ref": "Lucas 21:1–4" },
-      { "ref": "Lucas 21:5–7" }
+      {
+        "ref": "Lucas 21:1–4"
+      },
+      {
+        "ref": "Lucas 21:5–7"
+      }
     ],
     "context": "Jesus está no templo e observa quem deposita ofertas no gazofilácio, o cofre das contribuições. Os ricos se aproximam com o que trazem. Uma viúva pobre chega e lança duas pequenas moedas.",
     "keyword": "sustento",
@@ -143,7 +147,9 @@
       },
       "hint": "Observe a pessoa que aparece neste versículo.",
       "learningObjective": "Reconhecer o gesto da viúva que Jesus observa no templo.",
-      "evidence": ["Lucas 21:2"]
+      "evidence": [
+        "Lucas 21:2"
+      ]
     },
     {
       "difficulty": "semente",
@@ -151,9 +157,18 @@
       "question": "Em Lucas 21:1, toque quem Jesus viu colocando as ofertas.",
       "verseRef": "Lucas 21:1",
       "options": [
-        { "id": "a", "text": "observando" },
-        { "id": "b", "text": "os ricos" },
-        { "id": "c", "text": "gazofilácio" }
+        {
+          "id": "a",
+          "text": "observando"
+        },
+        {
+          "id": "b",
+          "text": "os ricos"
+        },
+        {
+          "id": "c",
+          "text": "gazofilácio"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "viu os ricos colocando suas ofertas",
@@ -164,7 +179,9 @@
       },
       "hint": "Procure as pessoas que depositam algo neste versículo.",
       "learningObjective": "Identificar quem Jesus observa colocando ofertas no gazofilácio.",
-      "evidence": ["Lucas 21:1"]
+      "evidence": [
+        "Lucas 21:1"
+      ]
     },
     {
       "difficulty": "semente",
@@ -172,10 +189,22 @@
       "question": "O que Jesus declara em Lucas 21:3?",
       "verseRef": "Lucas 21:3",
       "options": [
-        { "id": "a", "text": "A viúva deu mais do que os demais" },
-        { "id": "b", "text": "Os ricos deram mais por grandes quantias" },
-        { "id": "c", "text": "A viúva não colocou oferta alguma" },
-        { "id": "d", "text": "As ofertas tiveram o mesmo valor" }
+        {
+          "id": "a",
+          "text": "A viúva deu mais do que os demais"
+        },
+        {
+          "id": "b",
+          "text": "Os ricos deram mais por grandes quantias"
+        },
+        {
+          "id": "c",
+          "text": "A viúva não colocou oferta alguma"
+        },
+        {
+          "id": "d",
+          "text": "As ofertas tiveram o mesmo valor"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "esta viúva pobre deu mais do que todos",
@@ -187,7 +216,9 @@
       },
       "hint": "Leia a frase que Jesus diz neste versículo.",
       "learningObjective": "Identificar o que Jesus afirma sobre a oferta da viúva.",
-      "evidence": ["Lucas 21:3"]
+      "evidence": [
+        "Lucas 21:3"
+      ]
     },
     {
       "difficulty": "semente",
@@ -195,11 +226,24 @@
       "question": "Monte Lucas 21:4 na ordem do texto.",
       "verseRef": "Lucas 21:4",
       "options": [
-        { "id": "a", "text": "Porque todos aqueles deram como oferta do que lhes sobrava" },
-        { "id": "b", "text": "mas esta, da sua pobreza" },
-        { "id": "c", "text": "deu tudo o que possuía, o seu sustento" }
+        {
+          "id": "a",
+          "text": "Porque todos aqueles deram como oferta do que lhes sobrava"
+        },
+        {
+          "id": "b",
+          "text": "mas esta, da sua pobreza"
+        },
+        {
+          "id": "c",
+          "text": "deu tudo o que possuía, o seu sustento"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "Porque todos aqueles deram como oferta do que lhes sobrava",
       "feedbackCorrect": "A frase vai da sobra dos outros à pobreza dela e, no fim, ao sustento.",
       "feedbackWrong": {
@@ -207,7 +251,9 @@
       },
       "hint": "A explicação abre com o que os outros deram.",
       "learningObjective": "Reconhecer a ordem da explicação de Jesus em Lucas 21:4.",
-      "evidence": ["Lucas 21:4"]
+      "evidence": [
+        "Lucas 21:4"
+      ]
     },
     {
       "difficulty": "semente",
@@ -215,35 +261,57 @@
       "question": "Em Lucas 21:2, o que a viúva pobre lançou no gazofilácio?",
       "verseRef": "Lucas 21:2",
       "options": [
-        { "id": "a", "text": "pedras" },
-        { "id": "b", "text": "ofertas" },
-        { "id": "c", "text": "moedas" }
+        {
+          "id": "a",
+          "text": "joias"
+        },
+        {
+          "id": "b",
+          "text": "moedas"
+        },
+        {
+          "id": "c",
+          "text": "pedras"
+        }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "b",
       "evidenceSpan": "lançar ali duas pequenas moedas",
       "feedbackCorrect": "Ela lança duas pequenas moedas, o gesto que Jesus observa ali.",
       "feedbackWrong": {
-        "a": "Pedras aparecem no templo ornado, não no gesto da viúva.",
-        "b": "Ofertas nomeia o que os ricos colocam; aqui o texto fala em moedas."
+        "a": "Joias não: ela lança duas pequenas moedas.",
+        "c": "Pedras aparecem no templo ornado, não no gesto da viúva."
       },
       "hint": "Olhe o objeto pequeno no fim da frase.",
       "learningObjective": "Lembrar o que a viúva lançou no gazofilácio.",
-      "evidence": ["Lucas 21:2"]
+      "evidence": [
+        "Lucas 21:2"
+      ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
       "question": "O que Lucas 21:4 comunica que se liga a este contexto?",
       "verseRef": "Lucas 21:4",
-      "passageA": { "ref": "Lucas 21:4" },
+      "passageA": {
+        "ref": "Lucas 21:4"
+      },
       "passageB": {
         "ref": "Contexto",
         "text": "Ricos e uma viúva pobre colocam ofertas no mesmo cofre do templo."
       },
       "options": [
-        { "id": "a", "text": "Oferta igual à dos ricos" },
-        { "id": "b", "text": "Entrega de todo o sustento" },
-        { "id": "c", "text": "Moedas guardadas em segredo" }
+        {
+          "id": "a",
+          "text": "Oferta igual à dos ricos"
+        },
+        {
+          "id": "b",
+          "text": "Entrega de todo o sustento"
+        },
+        {
+          "id": "c",
+          "text": "Moedas guardadas em segredo"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "deu tudo o que possuía, o seu sustento",
@@ -254,7 +322,9 @@
       },
       "hint": "Veja o que distingue a oferta dela da sobra dos outros.",
       "learningObjective": "Ligar a explicação de Lucas 21:4 ao gesto da viúva no gazofilácio.",
-      "evidence": ["Lucas 21:4"]
+      "evidence": [
+        "Lucas 21:4"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -269,7 +339,9 @@
       },
       "hint": "Leia a explicação que segue a frase sobre dar mais.",
       "learningObjective": "Compreender que deu mais não significa uma quantia superior.",
-      "evidence": ["Lucas 21:3–4"]
+      "evidence": [
+        "Lucas 21:3–4"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -277,9 +349,18 @@
       "question": "Em Lucas 21:4, toque a palavra que abre a explicação de Jesus.",
       "verseRef": "Lucas 21:4",
       "options": [
-        { "id": "a", "text": "Porque" },
-        { "id": "b", "text": "mas" },
-        { "id": "c", "text": "esta" }
+        {
+          "id": "a",
+          "text": "Porque"
+        },
+        {
+          "id": "b",
+          "text": "mas"
+        },
+        {
+          "id": "c",
+          "text": "esta"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Porque todos aqueles deram",
@@ -290,7 +371,9 @@
       },
       "hint": "Olhe a primeira palavra do versículo.",
       "learningObjective": "Reconhecer a palavra que introduz o motivo da comparação.",
-      "evidence": ["Lucas 21:4"]
+      "evidence": [
+        "Lucas 21:4"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -298,10 +381,22 @@
       "question": "Qual contraste Lucas 21:4 estabelece entre as ofertas?",
       "verseRef": "Lucas 21:4",
       "options": [
-        { "id": "a", "text": "Eles deram o excedente; ela deu o sustento" },
-        { "id": "b", "text": "Os dois grupos entregaram apenas a sobra" },
-        { "id": "c", "text": "Ela deu a sobra; os ricos deram o sustento" },
-        { "id": "d", "text": "O custo da oferta foi o mesmo para todos" }
+        {
+          "id": "a",
+          "text": "Eles deram o excedente; ela deu o sustento"
+        },
+        {
+          "id": "b",
+          "text": "Os dois grupos entregaram apenas a sobra"
+        },
+        {
+          "id": "c",
+          "text": "Ela deu a sobra; os ricos deram o sustento"
+        },
+        {
+          "id": "d",
+          "text": "O custo da oferta foi o mesmo para todos"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "deram como oferta do que lhes sobrava",
@@ -313,7 +408,9 @@
       },
       "hint": "Compare a origem da oferta de cada grupo.",
       "learningObjective": "Relacionar a sobra dos outros com o sustento entregue pela viúva.",
-      "evidence": ["Lucas 21:4"]
+      "evidence": [
+        "Lucas 21:4"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -321,11 +418,24 @@
       "question": "Qual sequência organiza a cena de Lucas 21:1–4?",
       "verseRef": "Lucas 21:1–2",
       "options": [
-        { "id": "a", "text": "Jesus observa os ricos no gazofilácio" },
-        { "id": "b", "text": "A viúva lança duas pequenas moedas" },
-        { "id": "c", "text": "Jesus explica a medida da oferta" }
+        {
+          "id": "a",
+          "text": "Jesus observa os ricos no gazofilácio"
+        },
+        {
+          "id": "b",
+          "text": "A viúva lança duas pequenas moedas"
+        },
+        {
+          "id": "c",
+          "text": "Jesus explica a medida da oferta"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "viu os ricos colocando suas ofertas",
       "feedbackCorrect": "O olhar vê as ofertas, a viúva lança as moedas, e Jesus explica a medida.",
       "feedbackWrong": {
@@ -333,7 +443,11 @@
       },
       "hint": "Siga do que Jesus vê até a frase que explica.",
       "learningObjective": "Compreender os três movimentos da cena da oferta.",
-      "evidence": ["Lucas 21:1", "Lucas 21:2", "Lucas 21:3–4"]
+      "evidence": [
+        "Lucas 21:1",
+        "Lucas 21:2",
+        "Lucas 21:3–4"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -341,9 +455,18 @@
       "question": "Em Lucas 21:4, de que condição a viúva deu tudo o que possuía?",
       "verseRef": "Lucas 21:4",
       "options": [
-        { "id": "a", "text": "pobreza" },
-        { "id": "b", "text": "riqueza" },
-        { "id": "c", "text": "sobra" }
+        {
+          "id": "a",
+          "text": "pobreza"
+        },
+        {
+          "id": "b",
+          "text": "riqueza"
+        },
+        {
+          "id": "c",
+          "text": "sobra"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "da sua pobreza, deu tudo o que possuía",
@@ -354,19 +477,34 @@
       },
       "hint": "A condição dela aparece logo antes de dizer o que ela deu.",
       "learningObjective": "Lembrar a condição da qual a viúva fez a sua oferta.",
-      "evidence": ["Lucas 21:4"]
+      "evidence": [
+        "Lucas 21:4"
+      ]
     },
     {
       "difficulty": "caminhada",
       "type": "connect",
       "question": "O que liga Lucas 21:3 a 2 Coríntios 8:12?",
       "verseRef": "Lucas 21:3",
-      "passageA": { "ref": "Lucas 21:3" },
-      "passageB": { "ref": "2 Coríntios 8:12" },
+      "passageA": {
+        "ref": "Lucas 21:3"
+      },
+      "passageB": {
+        "ref": "2 Coríntios 8:12"
+      },
       "options": [
-        { "id": "a", "text": "Conforme o que possui" },
-        { "id": "b", "text": "Soma superior em moedas" },
-        { "id": "c", "text": "Dom rejeitado por Deus" }
+        {
+          "id": "a",
+          "text": "Conforme o que possui"
+        },
+        {
+          "id": "b",
+          "text": "Soma superior em moedas"
+        },
+        {
+          "id": "c",
+          "text": "Dom rejeitado por Deus"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "esta viúva pobre deu mais do que todos",
@@ -377,7 +515,10 @@
       },
       "hint": "Veja pelo que a oferta é recebida no outro texto.",
       "learningObjective": "Relacionar o deu mais de Jesus ao critério do que cada um possui.",
-      "evidence": ["Lucas 21:3", "2 Coríntios 8:12"]
+      "evidence": [
+        "Lucas 21:3",
+        "2 Coríntios 8:12"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -392,7 +533,9 @@
       },
       "hint": "Veja se o relato nega a oferta deles ou a compara.",
       "learningObjective": "Interpretar a comparação sem anular a oferta dos ricos.",
-      "evidence": ["Lucas 21:3–4"]
+      "evidence": [
+        "Lucas 21:3–4"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -400,9 +543,18 @@
       "question": "Em Lucas 21:4, toque o trecho que mostra a extensão da oferta da viúva.",
       "verseRef": "Lucas 21:4",
       "options": [
-        { "id": "a", "text": "sua pobreza" },
-        { "id": "b", "text": "todos aqueles" },
-        { "id": "c", "text": "deu tudo" }
+        {
+          "id": "a",
+          "text": "sua pobreza"
+        },
+        {
+          "id": "b",
+          "text": "todos aqueles"
+        },
+        {
+          "id": "c",
+          "text": "deu tudo"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "deu tudo o que possuía",
@@ -413,7 +565,9 @@
       },
       "hint": "Procure até onde a frase diz que a oferta chegou.",
       "learningObjective": "Localizar o trecho que mostra a extensão do que a viúva deu.",
-      "evidence": ["Lucas 21:4"]
+      "evidence": [
+        "Lucas 21:4"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -421,10 +575,22 @@
       "question": "Que leitura de Lucas 21:3–4 permanece fiel ao texto?",
       "verseRef": "Lucas 21:3–4",
       "options": [
-        { "id": "a", "text": "Ela deu mais ao entregar o que tinha para viver" },
-        { "id": "b", "text": "Duas moedas valiam mais que as ofertas dos ricos" },
-        { "id": "c", "text": "Jesus recusa a oferta dos ricos e aceita só a dela" },
-        { "id": "d", "text": "Ele elogia só a pobreza, sem olhar o que ela deu" }
+        {
+          "id": "a",
+          "text": "Ela deu mais ao entregar o que tinha para viver"
+        },
+        {
+          "id": "b",
+          "text": "Duas moedas valiam mais que as ofertas dos ricos"
+        },
+        {
+          "id": "c",
+          "text": "Jesus recusa a oferta dos ricos e aceita só a dela"
+        },
+        {
+          "id": "d",
+          "text": "Ele elogia só a pobreza, sem olhar o que ela deu"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "deu tudo o que possuía, o seu sustento",
@@ -436,7 +602,9 @@
       },
       "hint": "Separe o que ela entregou da simples condição de ser pobre.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a oferta da viúva.",
-      "evidence": ["Lucas 21:3–4"]
+      "evidence": [
+        "Lucas 21:3–4"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -444,19 +612,34 @@
       "question": "Qual encadeamento segue a fala de Jesus em Lucas 21:3–4?",
       "verseRef": "Lucas 21:3–4",
       "options": [
-        { "id": "a", "text": "Jesus afirma que a viúva deu mais" },
-        { "id": "b", "text": "Os outros deram apenas o excedente" },
-        { "id": "c", "text": "Ela entregou o próprio sustento" }
+        {
+          "id": "a",
+          "text": "Jesus afirma que a viúva deu mais"
+        },
+        {
+          "id": "b",
+          "text": "Os outros deram apenas o excedente"
+        },
+        {
+          "id": "c",
+          "text": "Ela entregou o próprio sustento"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "esta viúva pobre deu mais do que todos",
       "feedbackCorrect": "Primeiro vem o juízo de que ela deu mais; depois, sobra e sustento.",
       "feedbackWrong": {
         "default": "A fala começa pelo deu mais e só então explica sobra e sustento."
       },
-      "hint": "A afirmação abre a fala; a explicação vem em seguida.",
+      "hint": "O excedente dos outros contrasta com o sustento dela.",
       "learningObjective": "Acompanhar o argumento de Jesus, do juízo à explicação.",
-      "evidence": ["Lucas 21:3–4"]
+      "evidence": [
+        "Lucas 21:3–4"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -464,9 +647,18 @@
       "question": "Em Lucas 21:4, que nome o texto dá ao que a viúva possuía e deu?",
       "verseRef": "Lucas 21:4",
       "options": [
-        { "id": "a", "text": "tesouro" },
-        { "id": "b", "text": "sustento" },
-        { "id": "c", "text": "exemplo" }
+        {
+          "id": "a",
+          "text": "tesouro"
+        },
+        {
+          "id": "b",
+          "text": "sustento"
+        },
+        {
+          "id": "c",
+          "text": "exemplo"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o seu sustento",
@@ -477,19 +669,34 @@
       },
       "hint": "Está no fim do versículo, depois de tudo o que ela possuía.",
       "learningObjective": "Lembrar o termo que nomeia tudo o que a viúva entregou.",
-      "evidence": ["Lucas 21:4"]
+      "evidence": [
+        "Lucas 21:4"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
       "question": "O que liga Lucas 21:4 a 2 Coríntios 8:2?",
       "verseRef": "Lucas 21:4",
-      "passageA": { "ref": "Lucas 21:4" },
-      "passageB": { "ref": "2 Coríntios 8:2" },
+      "passageA": {
+        "ref": "Lucas 21:4"
+      },
+      "passageB": {
+        "ref": "2 Coríntios 8:2"
+      },
       "options": [
-        { "id": "a", "text": "Valor maior das moedas" },
-        { "id": "b", "text": "Oferta feita por obrigação" },
-        { "id": "c", "text": "Generosidade na pobreza" }
+        {
+          "id": "a",
+          "text": "Valor maior das moedas"
+        },
+        {
+          "id": "b",
+          "text": "Oferta feita por obrigação"
+        },
+        {
+          "id": "c",
+          "text": "Generosidade na pobreza"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "da sua pobreza, deu tudo o que possuía",
@@ -500,7 +707,10 @@
       },
       "hint": "Compare a condição de quem dá nos dois textos.",
       "learningObjective": "Ligar a oferta da viúva, feita na pobreza, à generosidade de 2 Coríntios 8:2.",
-      "evidence": ["Lucas 21:4", "2 Coríntios 8:2"]
+      "evidence": [
+        "Lucas 21:4",
+        "2 Coríntios 8:2"
+      ]
     }
   ]
 }

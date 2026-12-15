@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A sua fortaleza"
-        },
-        {
-          "id": "b",
           "text": "O produto da oliveira"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O gado nos currais"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A figueira florescendo"
+        },
+        {
+          "id": "d",
+          "text": "A sua fortaleza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O Senhor Deus é a minha fortaleza",
       "feedbackCorrect": "O Senhor Deus é a fortaleza dele — não o gado nos currais.",
       "feedbackWrong": {
-        "b": "A oliveira pode falhar em 3:17; a fortaleza é o Senhor.",
-        "c": "O gado pode faltar; 3:19 aponta outra fortaleza.",
-        "d": "A figueira pode não florescer; a fortaleza é o Senhor."
+        "a": "A oliveira pode falhar em 3:17; a fortaleza é o Senhor.",
+        "b": "O gado pode faltar; 3:19 aponta outra fortaleza.",
+        "c": "A figueira pode não florescer; a fortaleza é o Senhor."
       },
       "hint": "Leia a primeira afirmação do versículo.",
       "learningObjective": "Observar quem é a fortaleza do profeta.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fortaleza"
+          "text": "malhada"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "malhada"
+          "text": "fortaleza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é a minha fortaleza",
       "feedbackCorrect": "Ele é a fortaleza: segurança firme quando o campo falha.",
       "feedbackWrong": {
-        "b": "A figueira pode falhar; não é o título de 3:19.",
-        "c": "\"Malhada\" aparece na falta de 3:17, não como título do Senhor."
+        "a": "\"Malhada\" aparece na falta de 3:17, não como título do Senhor.",
+        "b": "A figueira pode falhar; não é o título de 3:19."
       },
       "hint": "É a palavra depois de \"minha\".",
       "learningObjective": "Lembrar o título dado ao Senhor em 3:19.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria apesar da falta"
+          "text": "Alegria só com colheita"
         },
         {
           "id": "b",
-          "text": "Alegria só com colheita"
+          "text": "Alegria apesar da falta"
         },
         {
           "id": "c",
           "text": "Fé sem nenhum tremor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Contudo, eu me alegro no Senhor",
       "feedbackCorrect": "Mesmo na falta, a alegria se ancora no Senhor.",
       "feedbackWrong": {
-        "b": "3:17–18 mostra alegria sem colheita.",
+        "a": "3:17–18 mostra alegria sem colheita.",
         "c": "3:16 descreve tremor antes da alegria."
       },
       "hint": "Ligue o \"Contudo\" ao quadro de 3:17.",
@@ -473,7 +473,7 @@
         "b": "\"Exulto\" é a ação da fé, não o marcador do contraste.",
         "c": "\"Salvação\" nomeia a Deus, não o contraste gramatical."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "A alegria no Deus da salvação rompe a escassez.",
       "learningObjective": "Reconhecer o marcador de contraste em 3:18.",
       "evidence": [
         "Habacuque 3:18"
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Treme e espera, mas ainda se alegra no Senhor"
+          "text": "A alegria vem do gado que enche os currais"
         },
         {
           "id": "b",
-          "text": "Só se alegra porque nada faltou nos campos"
-        },
-        {
-          "id": "c",
           "text": "O tremor cancela qualquer alegria possível"
         },
         {
+          "id": "c",
+          "text": "Treme e espera, mas ainda se alegra no Senhor"
+        },
+        {
           "id": "d",
-          "text": "A alegria vem do gado que enche os currais"
+          "text": "Só se alegra porque nada faltou nos campos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Contudo, eu me alegro no Senhor",
       "feedbackCorrect": "O profeta treme e espera; ainda assim escolhe alegrar-se no Senhor.",
       "feedbackWrong": {
-        "b": "3:17 descreve falta; a alegria vem depois do \"Contudo\".",
-        "c": "3:18 declara alegria depois do tremor.",
-        "d": "O gado pode faltar; a alegria é no Senhor."
+        "a": "O gado pode faltar; a alegria é no Senhor.",
+        "b": "3:18 declara alegria depois do tremor.",
+        "d": "3:17 descreve falta; a alegria vem depois do \"Contudo\"."
       },
       "hint": "Una o íntimo agitado de 3:16 ao \"Contudo\" de 3:18.",
       "learningObjective": "Relacionar o tremor à alegria que permanece.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Tremor primeiro; alegria e pés firmes por último."
       },
-      "hint": "Comece pela ação divina; a alegria fecha.",
+      "hint": "O tremor e a figueira seca ainda cabem na exultação.",
       "learningObjective": "Seguir o movimento do juízo à confiança.",
       "evidence": [
         "Habacuque 3:16–19"
@@ -712,11 +712,11 @@
         },
         {
           "id": "b",
-          "text": "instrumentos de cordas"
+          "text": "mestre de canto"
         },
         {
           "id": "c",
-          "text": "mestre de canto"
+          "text": "instrumentos de cordas"
         }
       ],
       "correctOptionId": "a",
@@ -724,8 +724,8 @@
       "evidenceSpan": "O Senhor Deus é a minha fortaleza",
       "feedbackCorrect": "A fortaleza é o Senhor Deus, não o rebanho.",
       "feedbackWrong": {
-        "b": "\"Instrumentos de cordas\" fecham a rubrica musical, não a segurança.",
-        "c": "\"Mestre de canto\" é rubrica litúrgica, não a fortaleza."
+        "b": "\"Mestre de canto\" é rubrica litúrgica, não a fortaleza.",
+        "c": "\"Instrumentos de cordas\" fecham a rubrica musical, não a segurança."
       },
       "hint": "Procure o título depois de \"é a minha\".",
       "learningObjective": "Sustentar com o texto a fortaleza no Senhor.",
@@ -752,11 +752,11 @@
         },
         {
           "id": "b",
-          "text": "A alegria só vale se a figueira florescer"
+          "text": "O profeta não treme nem espera angústia"
         },
         {
           "id": "c",
-          "text": "O profeta não treme nem espera angústia"
+          "text": "A alegria só vale se a figueira florescer"
         },
         {
           "id": "d",
@@ -768,8 +768,8 @@
       "evidenceSpan": "Contudo, eu me alegro no Senhor",
       "feedbackCorrect": "A fé treme, vê a falta e ainda assim se alegra no Senhor, sua fortaleza.",
       "feedbackWrong": {
-        "b": "3:17–18 mostra alegria na falta.",
-        "c": "3:16 descreve tremor e espera.",
+        "b": "3:16 descreve tremor e espera.",
+        "c": "3:17–18 mostra alegria na falta.",
         "d": "3:19 chama o Senhor de fortaleza."
       },
       "hint": "Una tremor, falta e o \"Contudo\".",
@@ -844,20 +844,20 @@
         },
         {
           "id": "b",
-          "text": "corças"
+          "text": "águas"
         },
         {
           "id": "c",
-          "text": "águas"
+          "text": "corças"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "meus pés sejam como os das corças",
       "feedbackCorrect": "Os pés serão como os das corças: firmeza dada pelo Senhor.",
       "feedbackWrong": {
         "a": "\"Leopardos\" não aparecem em 3:19.",
-        "c": "\"Águas\" estão em 3:15; a comparação dos pés é outra."
+        "b": "\"Águas\" estão em 3:15; a comparação dos pés é outra."
       },
       "hint": "É a comparação depois de \"como os das\".",
       "learningObjective": "Lembrar a imagem teológica dos pés firmes.",

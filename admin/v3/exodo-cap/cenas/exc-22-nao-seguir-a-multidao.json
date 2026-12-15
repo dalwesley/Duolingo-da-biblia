@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sábios"
+          "text": "justos"
         },
         {
           "id": "b",
@@ -204,7 +204,7 @@
         },
         {
           "id": "c",
-          "text": "justos"
+          "text": "sábios"
         }
       ],
       "correctOptionId": "b",
@@ -212,8 +212,8 @@
       "evidenceSpan": "Não aceitarás suborno",
       "feedbackCorrect": "É proibido aceitar suborno.",
       "feedbackWrong": {
-        "a": "\"sábios\" sofrem o efeito; o objeto é suborno.",
-        "c": "\"justos\" são afetados; o objeto é suborno."
+        "a": "\"justos\" são afetados; o objeto é suborno.",
+        "c": "\"sábios\" sofrem o efeito; o objeto é suborno."
       },
       "hint": "Veja o objeto de Não aceitarás.",
       "learningObjective": "Identificar o suborno.",
@@ -244,21 +244,21 @@
         },
         {
           "id": "c",
-          "text": "Levá-lo de volta a ele"
+          "text": "Vender no mercado"
         },
         {
           "id": "d",
-          "text": "Vender no mercado"
+          "text": "Levá-lo de volta a ele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "deverás levá-lo de volta a ele",
       "feedbackCorrect": "Deve-se devolver ao inimigo.",
       "feedbackWrong": {
         "a": "Não é para ficar.",
         "b": "Há obrigação de devolver.",
-        "d": "O texto manda devolver."
+        "c": "O texto manda devolver."
       },
       "hint": "Leia a ação devida.",
       "learningObjective": "Observar a ajuda ao inimigo.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cega"
+          "text": "ilumina"
         },
         {
           "id": "b",
@@ -334,16 +334,16 @@
         },
         {
           "id": "c",
-          "text": "ilumina"
+          "text": "cega"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o suborno cega até os sábios",
       "feedbackCorrect": "O suborno cega até os sábios.",
       "feedbackWrong": {
-        "b": "O verbo é cegar.",
-        "c": "Não ilumina; cega."
+        "a": "Não ilumina; cega.",
+        "b": "O verbo é cegar."
       },
       "hint": "Veja o verbo do efeito.",
       "learningObjective": "Lembrar o efeito do suborno.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça acima da maioria"
-        },
-        {
-          "id": "b",
           "text": "Seguir sempre a multidão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Odiar o inimigo"
+        },
+        {
+          "id": "c",
+          "text": "Justiça acima da maioria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não seguirás a multidão para praticar o mal",
       "feedbackCorrect": "A lei coloca a justiça acima da maioria.",
       "feedbackWrong": {
-        "b": "É proibido seguir no mal.",
-        "c": "Há ajuda ao inimigo noutros versos."
+        "a": "É proibido seguir no mal.",
+        "b": "Há ajuda ao inimigo noutros versos."
       },
       "hint": "Compare a proibição e o contexto.",
       "learningObjective": "Ligar justiça e pressão.",
@@ -497,21 +497,21 @@
         },
         {
           "id": "c",
-          "text": "Ódio justifica negligência"
+          "text": "Mesmo o inimigo merece ajuda concreta"
         },
         {
           "id": "d",
-          "text": "Mesmo o inimigo merece ajuda concreta"
+          "text": "Ódio justifica negligência"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com certeza o ajudarás a se erguer",
       "feedbackCorrect": "A justiça ajuda até quem aborrece.",
       "feedbackWrong": {
         "a": "O texto manda ajudar.",
         "b": "Inclui o inimigo.",
-        "c": "Ódio não cancela a ajuda."
+        "d": "Ódio não cancela a ajuda."
       },
       "hint": "Una devolver e erguer.",
       "learningObjective": "Relacionar inimigo e ajuda.",
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Comece pela multidão."
       },
-      "hint": "Siga maioria, inimigo e suborno.",
+      "hint": "Note o juízo que resiste à pressão de qualquer lado.",
       "learningObjective": "Compreender o movimento da lei.",
       "evidence": [
         "Êxodo 23:2",
@@ -582,7 +582,7 @@
       "options": [
         {
           "id": "a",
-          "text": "inclinando-te"
+          "text": "fugindo"
         },
         {
           "id": "b",
@@ -590,16 +590,16 @@
         },
         {
           "id": "c",
-          "text": "fugindo"
+          "text": "inclinando-te"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "inclinando-te para a maioria",
       "feedbackCorrect": "Inclinar-se à maioria pode perverter o direito.",
       "feedbackWrong": {
-        "b": "Não é louvar.",
-        "c": "O verbo é inclinando-te."
+        "a": "O verbo é inclinando-te.",
+        "b": "Não é louvar."
       },
       "hint": "Veja o gerúndio no fim.",
       "learningObjective": "Lembrar o verbo da pressão.",
@@ -707,24 +707,24 @@
       "options": [
         {
           "id": "a",
-          "text": "inocente"
-        },
-        {
-          "id": "b",
           "text": "ímpio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "acusações"
+        },
+        {
+          "id": "c",
+          "text": "inocente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não mate o inocente e o justo",
       "feedbackCorrect": "É proibido matar o inocente e o justo.",
       "feedbackWrong": {
-        "b": "O ímpio não será absolvido; o protegido é o inocente.",
-        "c": "\"acusações\" se afastam; o protegido é o inocente."
+        "a": "O ímpio não será absolvido; o protegido é o inocente.",
+        "b": "\"acusações\" se afastam; o protegido é o inocente."
       },
       "hint": "Veja quem não se mata.",
       "learningObjective": "Sustentar a proteção do inocente.",
@@ -747,11 +747,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A maioria sempre tem razão"
+          "text": "Não cede a grupo, paga ou ódio"
         },
         {
           "id": "b",
-          "text": "Justiça não se curva a maioria, presente ou ódio"
+          "text": "Suborno fortalece os sábios"
         },
         {
           "id": "c",
@@ -759,17 +759,17 @@
         },
         {
           "id": "d",
-          "text": "Suborno fortalece os sábios"
+          "text": "A maioria sempre tem razão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o suborno cega até os sábios e perverte",
       "feedbackCorrect": "Multidão, suborno e ódio não mandam na justiça.",
       "feedbackWrong": {
-        "a": "Seguir a multidão no mal é proibido.",
+        "b": "Suborno cega.",
         "c": "O forasteiro é protegido.",
-        "d": "Suborno cega."
+        "d": "Seguir a multidão no mal é proibido."
       },
       "hint": "Una as proibições do bloco.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo; depois Provérbios e Jesus."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Veja a justiça que a Escritura não deixa torcer.",
       "learningObjective": "Ver a justiça ecoar na Escritura.",
       "evidence": [
         "Êxodo 23:2",
@@ -891,20 +891,20 @@
         },
         {
           "id": "b",
-          "text": "Justiça distorcida"
+          "text": "Festa no Sinai"
         },
         {
           "id": "c",
-          "text": "Festa no Sinai"
+          "text": "Justiça distorcida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "perverte as palavras dos justos",
       "feedbackCorrect": "Os dois textos condenam torcer o justo.",
       "feedbackWrong": {
         "a": "Não é sobre a arca.",
-        "c": "O elo é justiça."
+        "b": "O elo é justiça."
       },
       "hint": "Compare o que perverte o justo.",
       "learningObjective": "Ligar lei e Provérbios.",

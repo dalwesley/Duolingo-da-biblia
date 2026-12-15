@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "meus irmãos"
-        },
-        {
-          "id": "b",
           "text": "segundo a carne"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "anátema"
+        },
+        {
+          "id": "c",
+          "text": "meus irmãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por amor de meus irmãos, meus compatriotas segundo a carne",
       "feedbackCorrect": "O alvo do amor extremo são os irmãos israelitas.",
       "feedbackWrong": {
-        "b": "\"Segundo a carne\" qualifica os compatriotas; o amor é pelos irmãos.",
-        "c": "Anátema é o que ele desejaria ser, não por quem."
+        "a": "\"Segundo a carne\" qualifica os compatriotas; o amor é pelos irmãos.",
+        "b": "Anátema é o que ele desejaria ser, não por quem."
       },
       "hint": "Procure a quem o amor se dirige.",
       "learningObjective": "Identificar por quem Paulo se dói.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Adoção, glória, alianças, lei, culto e promessas"
+          "text": "Apenas o culto, sem promessas"
         },
         {
           "id": "b",
-          "text": "Somente a legislação civil de Roma"
-        },
-        {
-          "id": "c",
           "text": "Nenhum privilégio da aliança"
         },
         {
+          "id": "c",
+          "text": "Adoção, glória, alianças e culto"
+        },
+        {
           "id": "d",
-          "text": "Apenas o culto, sem promessas"
+          "text": "Somente a legislação civil de Roma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a adoção de filhos, a glória, as alianças, a legislação, o culto e as promessas",
       "feedbackCorrect": "Paulo lista os dons históricos dados a Israel.",
       "feedbackWrong": {
-        "b": "O texto fala dos dons da aliança, não da lei romana.",
-        "c": "Há uma lista longa de privilégios.",
-        "d": "Há culto e também promessas, entre outros."
+        "a": "Há culto e também promessas, entre outros.",
+        "b": "Há uma lista longa de privilégios.",
+        "d": "O texto fala dos dons da aliança, não da lei romana."
       },
       "hint": "Leia a lista depois de \"a quem pertencem\".",
       "learningObjective": "Observar os dons dados a Israel.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela grande tristeza; o coração fecha."
       },
-      "hint": "O versículo começa com \"Tenho\".",
+      "hint": "Olhe o peso que Paulo carrega no peito.",
       "learningObjective": "Reconhecer a sequência de Romanos 9:2.",
       "evidence": [
         "Romanos 9:2"
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "chegou"
-        },
-        {
-          "id": "b",
           "text": "falou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "falhou"
+        },
+        {
+          "id": "c",
+          "text": "chegou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a palavra de Deus não falhou",
       "feedbackCorrect": "Paulo protege a fidelidade da palavra: ela não falhou.",
       "feedbackWrong": {
-        "a": "O texto não diz que não chegou; diz que não falhou.",
-        "b": "Não é \"não falou\"; é \"não falhou\"."
+        "a": "Não é \"não falou\"; é \"não falhou\".",
+        "c": "O texto não diz que não chegou; diz que não falhou."
       },
-      "hint": "Veja o verbo depois de \"não\".",
+      "hint": "Note o verbo que diz se a palavra de Deus ficou de pé.",
       "learningObjective": "Lembrar a afirmação central sobre a palavra.",
       "evidence": [
         "Romanos 9:6"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos da carne bastam"
+          "text": "Filhos da promessa contam"
         },
         {
           "id": "b",
-          "text": "A promessa foi anulada"
+          "text": "Filhos da carne bastam"
         },
         {
           "id": "c",
-          "text": "Filhos da promessa contam"
+          "text": "A promessa foi anulada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os filhos da promessa são considerados como descendência",
       "feedbackCorrect": "Quem conta como descendência são os filhos da promessa.",
       "feedbackWrong": {
-        "a": "O texto nega que os da carne bastem.",
-        "b": "A promessa define a descendência; não foi anulada."
+        "b": "O texto nega que os da carne bastem.",
+        "c": "A promessa define a descendência; não foi anulada."
       },
       "hint": "Compare filhos da carne e da promessa.",
       "learningObjective": "Ligar 9:8 à descendência pela promessa.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
           "text": "filhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus"
+        },
+        {
+          "id": "c",
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas os filhos da promessa são considerados como descendência",
       "feedbackCorrect": "\"Mas\" vira a definição: não a carne, e sim a promessa.",
       "feedbackWrong": {
-        "b": "\"Filhos\" aparece nos dois lados; o contraste é a conjunção.",
-        "c": "\"Deus\" nomeia de quem são os filhos; não marca o contraste."
+        "a": "\"Filhos\" aparece nos dois lados; o contraste é a conjunção.",
+        "b": "\"Deus\" nomeia de quem são os filhos; não marca o contraste."
       },
       "hint": "Procure a conjunção entre as duas frases.",
       "learningObjective": "Reconhecer o marcador de contraste em 9:8.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Explica que a dor não significa falha da palavra de Deus"
-        },
-        {
-          "id": "b",
-          "text": "Afirma que Cristo não veio de Israel"
-        },
-        {
-          "id": "c",
           "text": "Nega a dor e chama Paulo de mentiroso"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Diz que os dons de Israel foram inventados"
+        },
+        {
+          "id": "c",
+          "text": "A dor não indica falha da palavra de Deus"
+        },
+        {
+          "id": "d",
+          "text": "Afirma que Cristo não veio de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a palavra de Deus não falhou",
       "feedbackCorrect": "A dor é real, mas a fidelidade da palavra permanece.",
       "feedbackWrong": {
-        "b": "9:5 diz que Cristo descende deles.",
-        "c": "9:1 afirma a verdade da dor.",
-        "d": "9:4 lista dons reais."
+        "a": "9:1 afirma a verdade da dor.",
+        "b": "9:4 lista dons reais.",
+        "d": "9:5 diz que Cristo descende deles."
       },
       "hint": "Una a dor inicial à conclusão de 9:6.",
       "learningObjective": "Relacionar a dor de Paulo à fidelidade da palavra.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo amor; a palavra que não falhou fecha."
       },
-      "hint": "O amor vem antes da lista de dons.",
+      "hint": "O amor pelos compatriotas nomeia os dons de Israel e a palavra que não falhou.",
       "learningObjective": "Compreender o movimento de 9:3–6.",
       "evidence": [
         "Romanos 9:3",
@@ -594,20 +594,20 @@
         },
         {
           "id": "b",
-          "text": "sorte"
+          "text": "promessa"
         },
         {
           "id": "c",
-          "text": "promessa"
+          "text": "sorte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os filhos da promessa são considerados como descendência",
       "feedbackCorrect": "A palavra-chave: a descendência segue a promessa.",
       "feedbackWrong": {
         "a": "Os da carne são justamente os que não bastam.",
-        "b": "Não é sorte; é promessa."
+        "c": "Não é sorte; é promessa."
       },
       "hint": "Veja o contraste com filhos da carne.",
       "learningObjective": "Lembrar o termo que define a descendência.",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Todos os filhos são iguais"
+          "text": "A promessa foi cancelada"
         },
         {
           "id": "b",
@@ -646,7 +646,7 @@
         },
         {
           "id": "c",
-          "text": "A promessa foi cancelada"
+          "text": "Todos os filhos são iguais"
         }
       ],
       "correctOptionId": "b",
@@ -654,8 +654,8 @@
       "evidenceSpan": "Por meio de Isaque será chamada a tua descendência",
       "feedbackCorrect": "Paulo cita a palavra antiga: a linha passa por Isaque.",
       "feedbackWrong": {
-        "a": "O texto distingue filhos e descendência chamada.",
-        "c": "A citação confirma a promessa, não a cancela."
+        "a": "A citação confirma a promessa, não a cancela.",
+        "c": "O texto distingue filhos e descendência chamada."
       },
       "hint": "Compare a frase sobre Isaque.",
       "learningObjective": "Relacionar Romanos 9 com a promessa a Abraão.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descendem de Israel"
+          "text": "não falhou"
         },
         {
           "id": "b",
-          "text": "portanto"
+          "text": "descendem de Israel"
         },
         {
           "id": "c",
-          "text": "não falhou"
+          "text": "portanto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a palavra de Deus não falhou",
       "feedbackCorrect": "A frase-chave protege a fidelidade da palavra.",
       "feedbackWrong": {
-        "a": "Isso descreve a origem; a fidelidade está em \"não falhou\".",
-        "b": "\"Portanto\" liga o argumento; não afirma a fidelidade."
+        "b": "Isso descreve a origem; a fidelidade está em \"não falhou\".",
+        "c": "\"Portanto\" liga o argumento; não afirma a fidelidade."
       },
       "hint": "Procure o verbo ligado à palavra de Deus.",
       "learningObjective": "Sustentar com o texto a fidelidade da palavra.",
@@ -754,7 +754,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A palavra falhou porque muitos não creram"
+          "text": "Paulo rejeita Israel sem amor"
         },
         {
           "id": "b",
@@ -766,7 +766,7 @@
         },
         {
           "id": "d",
-          "text": "Paulo rejeita Israel sem amor"
+          "text": "A palavra falhou porque muitos não creram"
         }
       ],
       "correctOptionId": "b",
@@ -774,9 +774,9 @@
       "evidenceSpan": "a palavra de Deus não falhou",
       "feedbackCorrect": "Dor sincera e fidelidade da palavra cabem juntas no texto.",
       "feedbackWrong": {
-        "a": "9:6 nega a falha.",
+        "a": "9:2–3 mostram amor extremo.",
         "c": "9:8 aponta a promessa, não só a carne.",
-        "d": "9:2–3 mostram amor extremo."
+        "d": "9:6 nega a falha."
       },
       "hint": "Una a dor inicial à conclusão de 9:6–8.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -823,7 +823,7 @@
       "feedbackWrong": {
         "default": "Comece pela distinção; a definição pela promessa fecha."
       },
-      "hint": "Siga 9:7–8.",
+      "hint": "Note como a descendência de Abraão se define pela promessa em Isaque.",
       "learningObjective": "Ver o encadeamento da argumentação.",
       "evidence": [
         "Romanos 9:7",
@@ -865,7 +865,7 @@
         "a": "Não é juiz; o termo é anátema.",
         "b": "Ele já é apóstolo; o desejo extremo é ser anátema."
       },
-      "hint": "Veja o que ele desejaria ser.",
+      "hint": "Repare nos compatriotas segundo a carne.",
       "learningObjective": "Lembrar o termo do amor extremo de Paulo.",
       "evidence": [
         "Romanos 9:3"
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos só da carne"
+          "text": "Promessa sem herdeiros"
         },
         {
           "id": "b",
-          "text": "Filhos da promessa"
+          "text": "Filhos só da carne"
         },
         {
           "id": "c",
-          "text": "Promessa sem herdeiros"
+          "text": "Filhos da promessa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os filhos da promessa são considerados como descendência",
       "feedbackCorrect": "Paulo usa a mesma categoria: filhos da promessa.",
       "feedbackWrong": {
-        "a": "Os dois textos apontam a promessa, não só a carne.",
-        "c": "Há herdeiros: os da promessa."
+        "a": "Há herdeiros: os da promessa.",
+        "b": "Os dois textos apontam a promessa, não só a carne."
       },
       "hint": "Compare a categoria usada nos dois textos.",
       "learningObjective": "Ligar a descendência pela promessa em Romanos e Gálatas.",

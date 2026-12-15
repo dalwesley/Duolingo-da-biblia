@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deixa a casa fechada e dispensa todos os servos"
+          "text": "Entrega todas as tarefas somente ao porteiro"
         },
         {
           "id": "b",
-          "text": "Escolhe um servo para decidir quando ele deve voltar"
+          "text": "Deixa a casa fechada e dispensa todos os servos"
         },
         {
           "id": "c",
-          "text": "Entrega sua casa aos cuidados dos servos e distribui tarefas"
+          "text": "Escolhe um servo para decidir quando ele deve voltar"
         },
         {
           "id": "d",
-          "text": "Entrega todas as tarefas somente ao porteiro"
+          "text": "Entrega sua casa aos cuidados dos servos e distribui tarefas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "deixou sua casa sob a responsabilidade dos servos, a cada um atribuindo sua tarefa",
       "feedbackCorrect": "O homem confia a casa aos servos e dá uma tarefa a cada um.",
       "feedbackWrong": {
-        "a": "O texto diz que a casa fica sob a responsabilidade dos servos.",
-        "b": "O texto não entrega aos servos o controle sobre a volta do dono.",
-        "d": "Cada servo recebe uma tarefa; o porteiro também tem uma responsabilidade específica."
+        "a": "Cada servo recebe uma tarefa; o porteiro também tem uma responsabilidade específica.",
+        "b": "O texto diz que a casa fica sob a responsabilidade dos servos.",
+        "c": "O texto não entrega aos servos o controle sobre a volta do dono."
       },
       "hint": "Observe o que o homem deixa organizado antes de viajar.",
       "learningObjective": "Identificar as responsabilidades distribuídas na parábola.",
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "figueira"
+          "text": "videira"
         },
         {
           "id": "b",
-          "text": "videira"
+          "text": "figueira"
         },
         {
           "id": "c",
           "text": "oliveira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a parábola da figueira",
       "feedbackCorrect": "A figueira é a imagem usada por Jesus para falar sobre reconhecer os sinais.",
       "feedbackWrong": {
-        "b": "O versículo não menciona a videira.",
+        "a": "O versículo não menciona a videira.",
         "c": "O versículo não menciona a oliveira."
       },
       "hint": "Leia o nome da árvore no início do versículo.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Distribuir tarefas aos servos"
+          "text": "Reconhecer sinais de proximidade"
         },
         {
           "id": "b",
-          "text": "Descobrir a hora exata"
+          "text": "Distribuir tarefas aos servos"
         },
         {
           "id": "c",
-          "text": "Reconhecer sinais de proximidade"
+          "text": "Descobrir a hora exata"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quando virdes acontecer estas coisas, sabei que está próximo",
       "feedbackCorrect": "Jesus relaciona os acontecimentos observados ao reconhecimento de que algo está próximo.",
       "feedbackWrong": {
-        "a": "A distribuição de tarefas aparece na parábola do dono da casa.",
-        "b": "Jesus afirma que ninguém sabe o dia e a hora."
+        "b": "A distribuição de tarefas aparece na parábola do dono da casa.",
+        "c": "Jesus afirma que ninguém sabe o dia e a hora."
       },
       "hint": "Relacione a imagem da figueira com o que ela permite perceber.",
       "learningObjective": "Ligar a imagem da figueira ao reconhecimento da proximidade dos acontecimentos.",
@@ -453,20 +453,20 @@
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "alertas"
         },
         {
           "id": "c",
-          "text": "alertas"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois vocês não sabem quando será o momento",
       "feedbackCorrect": "A palavra liga a ordem de vigiar à razão: os discípulos não sabem quando será o momento.",
       "feedbackWrong": {
         "a": "Essa palavra nomeia aquilo que os discípulos desconhecem, não a ligação entre as ideias.",
-        "c": "Essa palavra descreve a postura ordenada por Jesus."
+        "b": "Essa palavra descreve a postura ordenada por Jesus."
       },
       "hint": "Procure a palavra que introduz a explicação da ordem.",
       "learningObjective": "Reconhecer o marcador que apresenta a razão da vigilância.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A vigilância começa somente quando o dono chega à casa"
+          "text": "A vigilância é responsabilidade exclusiva do porteiro"
         },
         {
           "id": "b",
-          "text": "A vigilância consiste em descobrir quando o dono retornará"
-        },
-        {
-          "id": "c",
           "text": "A vigilância se expressa enquanto os servos cumprem as tarefas recebidas"
         },
         {
+          "id": "c",
+          "text": "A vigilância começa somente quando o dono chega à casa"
+        },
+        {
           "id": "d",
-          "text": "A vigilância é responsabilidade exclusiva do porteiro"
+          "text": "A vigilância consiste em descobrir quando o dono retornará"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a cada um atribuindo sua tarefa, e ordenou ao porteiro que permanecesse vigilante",
       "feedbackCorrect": "A parábola apresenta servos com tarefas e um porteiro que deve permanecer atento.",
       "feedbackWrong": {
-        "a": "A responsabilidade dos servos existe durante a ausência do dono.",
-        "b": "Jesus afirma que os servos não sabem quando será o momento.",
-        "d": "O porteiro tem uma orientação específica, mas a ordem de vigiar é dirigida aos discípulos."
+        "a": "O porteiro tem uma orientação específica, mas a ordem de vigiar é dirigida aos discípulos.",
+        "c": "A responsabilidade dos servos existe durante a ausência do dono.",
+        "d": "Jesus afirma que os servos não sabem quando será o momento."
       },
       "hint": "Observe o que acontece enquanto o dono está ausente.",
       "learningObjective": "Relacionar a ordem de vigilância à responsabilidade dos servos durante a ausência do dono.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece pelo que Jesus afirma sobre a hora e siga para a ordem e a parábola."
       },
-      "hint": "A parábola vem depois da ordem para vigiar e orar.",
+      "hint": "O porteiro fica de guarda porque a hora é oculta.",
       "learningObjective": "Compreender o desenvolvimento do ensino de Jesus sobre a espera vigilante.",
       "evidence": [
         "Marcos 13:32–34"
@@ -579,7 +579,7 @@
       "options": [
         {
           "id": "a",
-          "text": "viagem"
+          "text": "tarefa"
         },
         {
           "id": "b",
@@ -587,16 +587,16 @@
         },
         {
           "id": "c",
-          "text": "tarefa"
+          "text": "viagem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a cada um atribuindo sua tarefa",
       "feedbackCorrect": "Cada servo recebe uma tarefa, mostrando que a espera inclui responsabilidade.",
       "feedbackWrong": {
-        "a": "O homem se ausenta do país; a viagem não é distribuída entre os servos.",
-        "b": "A casa fica sob a responsabilidade dos servos, mas não é o que o homem atribui a cada um."
+        "b": "A casa fica sob a responsabilidade dos servos, mas não é o que o homem atribui a cada um.",
+        "c": "O homem se ausenta do país; a viagem não é distribuída entre os servos."
       },
       "hint": "Procure o que é distribuído individualmente.",
       "learningObjective": "Identificar o que cada servo recebe na parábola.",
@@ -627,24 +627,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A distribuição de tarefas"
+          "text": "A vigilância na espera"
         },
         {
           "id": "b",
-          "text": "A chegada do verão"
+          "text": "A distribuição de tarefas"
         },
         {
           "id": "c",
-          "text": "A vigilância na espera"
+          "text": "A chegada do verão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Fiquem alertas, vigiem e orem",
       "feedbackCorrect": "Os dois textos chamam os discípulos a permanecerem despertos e atentos.",
       "feedbackWrong": {
-        "a": "A distribuição de tarefas faz parte da parábola em Marcos.",
-        "b": "O verão aparece na ilustração da figueira, não no tema compartilhado pelos textos."
+        "b": "A distribuição de tarefas faz parte da parábola em Marcos.",
+        "c": "O verão aparece na ilustração da figueira, não no tema compartilhado pelos textos."
       },
       "hint": "Compare a orientação dada aos que aguardam o dia do Senhor.",
       "learningObjective": "Relacionar o chamado à vigilância em Marcos e na carta aos Tessalonicenses.",
@@ -703,24 +703,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o céu"
+          "text": "não passarão"
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "o céu"
         },
         {
           "id": "c",
-          "text": "não passarão"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "as minhas palavras não passarão",
       "feedbackCorrect": "Jesus contrasta o que passará com a permanência de suas palavras.",
       "feedbackWrong": {
-        "a": "O céu é o que passará; a permanência é das palavras de Jesus.",
-        "b": "Essa palavra marca o contraste, mas não afirma por si só a permanência."
+        "b": "O céu é o que passará; a permanência é das palavras de Jesus.",
+        "c": "Essa palavra marca o contraste, mas não afirma por si só a permanência."
       },
       "hint": "Procure a afirmação que vem depois do contraste.",
       "learningObjective": "Localizar a afirmação de Jesus sobre a permanência de suas palavras.",
@@ -743,7 +743,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A incerteza da hora permite que cada pessoa adie sua responsabilidade"
+          "text": "A incerteza da hora chama a uma vida atenta, em vez de cálculos sobre datas"
         },
         {
           "id": "b",
@@ -751,21 +751,21 @@
         },
         {
           "id": "c",
-          "text": "A vigilância serve para descobrir sinais que revelem a data exata"
+          "text": "A incerteza da hora permite que cada pessoa adie sua responsabilidade"
         },
         {
           "id": "d",
-          "text": "A incerteza da hora chama a uma vida atenta, em vez de cálculos sobre datas"
+          "text": "A vigilância serve para descobrir sinais que revelem a data exata"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ninguém sabe; nem os anjos que estão no céu, nem o Filho, exceto o Pai",
       "feedbackCorrect": "Jesus não ensina a calcular a hora, mas a permanecer vigilante porque ela é desconhecida.",
       "feedbackWrong": {
-        "a": "A parábola apresenta servos que continuam responsáveis enquanto o dono está ausente.",
         "b": "A ordem é dirigida aos discípulos e, ao final, a todos.",
-        "c": "Jesus afirma que ninguém sabe o dia e a hora e manda vigiar."
+        "c": "A parábola apresenta servos que continuam responsáveis enquanto o dono está ausente.",
+        "d": "Jesus afirma que ninguém sabe o dia e a hora e manda vigiar."
       },
       "hint": "Compare o que Jesus diz sobre a hora com a ordem que vem em seguida.",
       "learningObjective": "Interpretar a vigilância como resposta à incerteza da volta de Jesus.",
@@ -833,24 +833,24 @@
       "options": [
         {
           "id": "a",
-          "text": "servos"
+          "text": "tarefas"
         },
         {
           "id": "b",
-          "text": "palavras"
+          "text": "servos"
         },
         {
           "id": "c",
-          "text": "tarefas"
+          "text": "palavras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as minhas palavras não passarão",
       "feedbackCorrect": "Jesus afirma que suas palavras permanecem, mesmo quando o céu e a terra passarão.",
       "feedbackWrong": {
-        "a": "Os servos aparecem na parábola, mas não são o assunto dessa afirmação.",
-        "c": "As tarefas são atribuídas aos servos na parábola, não são o que Jesus declara permanente."
+        "a": "As tarefas são atribuídas aos servos na parábola, não são o que Jesus declara permanente.",
+        "b": "Os servos aparecem na parábola, mas não são o assunto dessa afirmação."
       },
       "hint": "Observe o que Jesus contrasta com o céu e a terra.",
       "learningObjective": "Reconhecer a permanência das palavras de Jesus como fundamento de sua advertência.",

@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "santos"
         },
         {
           "id": "c",
           "text": "eu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Sede santos, pois eu sou santo",
       "feedbackCorrect": "O chamado e o caráter de Deus usam a mesma palavra: santos/santo.",
       "feedbackWrong": {
-        "b": "Pois liga a causa; o padrão é ser santo.",
+        "a": "Pois liga a causa; o padrão é ser santo.",
         "c": "Eu aponta o falante; o padrão é a santidade."
       },
       "hint": "É a palavra repetida no chamado e na razão.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Com coisas corruptíveis, como prata ou ouro"
-        },
-        {
-          "id": "b",
-          "text": "Com o precioso sangue de Cristo"
-        },
-        {
-          "id": "c",
           "text": "Com a revelação de Jesus Cristo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Com prata ou ouro corruptível"
+        },
+        {
+          "id": "c",
           "text": "Com a graça trazida aos eleitos"
+        },
+        {
+          "id": "d",
+          "text": "Com o precioso sangue de Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não fostes resgatados com coisas corruptíveis, como prata ou ouro",
       "feedbackCorrect": "O texto nega o resgate por prata ou ouro.",
       "feedbackWrong": {
-        "b": "O sangue aparece no versículo seguinte como o meio verdadeiro.",
-        "c": "A revelação liga-se à esperança no v.13, não ao preço do resgate.",
-        "d": "A graça é o alvo da esperança, não o meio do resgate aqui."
+        "a": "A revelação liga-se à esperança no v.13, não ao preço do resgate.",
+        "c": "A graça é o alvo da esperança, não o meio do resgate aqui.",
+        "d": "O sangue aparece no versículo seguinte como o meio verdadeiro."
       },
       "hint": "Leia a negação no início do versículo.",
       "learningObjective": "Reconhecer o que o texto exclui do resgate.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sangue"
-        },
-        {
-          "id": "b",
           "text": "ouro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "temor"
+        },
+        {
+          "id": "c",
+          "text": "sangue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas com o precioso sangue de Cristo",
       "feedbackCorrect": "O contraste com prata e ouro aponta o precioso sangue de Cristo.",
       "feedbackWrong": {
-        "b": "Ouro foi excluído no versículo anterior.",
-        "c": "Temor aparece no v.17, não como preço do resgate."
+        "a": "Ouro foi excluído no versículo anterior.",
+        "b": "Temor aparece no v.17, não como preço do resgate."
       },
       "hint": "É o que se opõe a prata ou ouro no contraste.",
       "learningObjective": "Lembrar o meio do resgate no versículo 19.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Santos em toda a vida"
+          "text": "Paixões da ignorância"
         },
         {
           "id": "b",
-          "text": "Prata como preço"
+          "text": "Santos em toda a vida"
         },
         {
           "id": "c",
-          "text": "Paixões da ignorância"
+          "text": "Prata como preço"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tornai-vos também santos em toda a vossa maneira de viver",
       "feedbackCorrect": "No chamado à esperança, o padrão é santidade em toda a maneira de viver.",
       "feedbackWrong": {
-        "b": "Prata é o que o texto exclui do resgate.",
-        "c": "As paixões são o que não devem moldar os filhos da obediência."
+        "a": "As paixões são o que não devem moldar os filhos da obediência.",
+        "c": "Prata é o que o texto exclui do resgate."
       },
       "hint": "Veja o que devem tornar-se, como aquele que chamou.",
       "learningObjective": "Ligar o contexto do chamado à ordem de ser santo.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "viver"
         },
         {
           "id": "b",
-          "text": "chamou"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "viver"
+          "text": "chamou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas, assim como é santo aquele que vos chamou",
       "feedbackCorrect": "Mas abre o contraste: em vez de amoldar-se, tornar-se santo.",
       "feedbackWrong": {
-        "b": "Chamou identifica quem é santo; o contraste começa em Mas.",
-        "c": "Viver é o alcance da santidade, não o marcador do contraste."
+        "a": "Viver é o alcance da santidade, não o marcador do contraste.",
+        "c": "Chamou identifica quem é santo; o contraste começa em Mas."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note a virada contra as paixões antigas.",
       "learningObjective": "Tocar o marcador do contraste entre paixões e santidade.",
       "evidence": [
         "1 Pedro 1:15"
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não foi com corruptíveis, mas com o sangue de Cristo"
+          "text": "Foi com tradições para evitar o juízo"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Foi com ouro para livrar da peregrinação"
+          "text": "Não foi com corruptíveis, mas com o sangue de Cristo"
         },
         {
           "id": "d",
-          "text": "Foi com tradições para evitar o juízo"
+          "text": "Foi com ouro para livrar da peregrinação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não fostes resgatados com coisas corruptíveis",
       "feedbackCorrect": "O contraste exclui metal e aponta o precioso sangue de Cristo.",
       "feedbackWrong": {
+        "a": "Tradições dos pais descrevem a maneira fútil deixada para trás.",
         "b": "Prata é explicitamente negada.",
-        "c": "Ouro também é negado como meio.",
-        "d": "Tradições dos pais descrevem a maneira fútil deixada para trás."
+        "d": "Ouro também é negado como meio."
       },
       "hint": "Compare a negação do v.18 com o Mas do v.19.",
       "learningObjective": "Compreender o contraste do preço do resgate.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "mas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "quando"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sede santos, pois eu sou santo",
       "feedbackCorrect": "Pois marca a causa: a santidade de Deus fundamenta o chamado.",
       "feedbackWrong": {
-        "b": "Mas marca contraste no v.15; aqui a ligação é causal.",
-        "c": "Quando não está no versículo."
+        "a": "Mas marca contraste no v.15; aqui a ligação é causal.",
+        "b": "Quando não está no versículo."
       },
       "hint": "É a palavra que liga o chamado à razão.",
       "learningObjective": "Lembrar o marcador causal do chamado à santidade.",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sede santos, eu sou santo"
+          "text": "Paixões da ignorância"
         },
         {
           "id": "b",
@@ -646,16 +646,16 @@
         },
         {
           "id": "c",
-          "text": "Paixões da ignorância"
+          "text": "Sede santos, eu sou santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sede santos, pois eu sou santo",
       "feedbackCorrect": "Pedro ecoa o chamado de Levítico: santidade porque Deus é santo.",
       "feedbackWrong": {
-        "b": "Prata não aparece em nenhum dos dois como meio de santidade.",
-        "c": "As paixões são o que Pedro rejeita, não a ponte com Levítico."
+        "a": "As paixões são o que Pedro rejeita, não a ponte com Levítico.",
+        "b": "Prata não aparece em nenhum dos dois como meio de santidade."
       },
       "hint": "Compare as palavras do chamado em ambos os textos.",
       "learningObjective": "Ligar o chamado de Pedro à citação de Levítico.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fútil maneira"
+          "text": "vossos pais"
         },
         {
           "id": "b",
-          "text": "prata ou ouro"
+          "text": "fútil maneira"
         },
         {
           "id": "c",
-          "text": "vossos pais"
+          "text": "prata ou ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "da vossa fútil maneira de viver",
       "feedbackCorrect": "O resgate liberta da fútil maneira de viver herdada.",
       "feedbackWrong": {
-        "b": "Prata ou ouro é o meio negado, não o de que foram resgatados.",
-        "c": "Os pais ligam-se à tradição da maneira fútil, não ao objeto direto."
+        "a": "Os pais ligam-se à tradição da maneira fútil, não ao objeto direto.",
+        "c": "Prata ou ouro é o meio negado, não o de que foram resgatados."
       },
       "hint": "Procure a expressão depois de resgatados… da.",
       "learningObjective": "Sustentar que o resgate liberta da maneira fútil de viver.",
@@ -758,15 +758,15 @@
         },
         {
           "id": "b",
-          "text": "O preço foi prata dos pais para comprar tradição"
-        },
-        {
-          "id": "c",
           "text": "Santidade basta sem lembrar o custo do resgate"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Paixões antigas ainda podem moldar quem foi resgatado"
+        },
+        {
+          "id": "d",
+          "text": "O preço foi prata dos pais para comprar tradição"
         }
       ],
       "correctOptionId": "a",
@@ -774,9 +774,9 @@
       "evidenceSpan": "Mas com o precioso sangue de Cristo",
       "feedbackCorrect": "O contraste exclui corruptíveis e aponta o sangue precioso.",
       "feedbackWrong": {
-        "b": "Prata é negada; tradições descrevem a vida deixada.",
-        "c": "O texto liga o chamado à consciência do preço pago.",
-        "d": "Filhos da obediência não se amoldam às paixões anteriores."
+        "b": "O texto liga o chamado à consciência do preço pago.",
+        "c": "Filhos da obediência não se amoldam às paixões anteriores.",
+        "d": "Prata é negada; tradições descrevem a vida deixada."
       },
       "hint": "Compare o que é negado com o que vem depois de Mas.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o resgate.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "resgatados"
-        },
-        {
-          "id": "b",
           "text": "julgados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "chamados"
+        },
+        {
+          "id": "c",
+          "text": "resgatados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sabendo que não fostes resgatados com coisas corruptíveis",
       "feedbackCorrect": "O termo carrega o sentido: foram resgatados, mas não com corruptíveis.",
       "feedbackWrong": {
-        "b": "Julga aparece no v.17; aqui o verbo é resgatados.",
-        "c": "Chamou aparece no v.15; aqui o foco é o resgate."
+        "a": "Julga aparece no v.17; aqui o verbo é resgatados.",
+        "b": "Chamou aparece no v.15; aqui o foco é o resgate."
       },
       "hint": "É o verbo depois de não fostes.",
       "learningObjective": "Lembrar o termo teológico do preço pago.",

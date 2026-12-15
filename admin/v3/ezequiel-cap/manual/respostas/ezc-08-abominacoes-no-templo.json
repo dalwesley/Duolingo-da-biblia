@@ -186,7 +186,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Répteis, bestas abomináveis e ídolos"
+          "text": "Répteis, bestas e ídolos"
         },
         {
           "id": "b",
@@ -244,7 +244,7 @@
       "feedbackWrong": {
         "default": "Primeiro a ordem de entrar, depois a entrada e o que viu."
       },
-      "hint": "Siga comando, ação e descoberta.",
+      "hint": "A ordem de entrar leva o olhar às figuras nas paredes.",
       "learningObjective": "Reconhecer a sequência da descoberta.",
       "difficulty": "semente",
       "type": "order",
@@ -254,30 +254,30 @@
       ]
     },
     {
-      "question": "Em Ezequiel 8:4, a ___ do Deus de Israel estava ali.",
+      "question": "Em Ezequiel 8:4, a glória que ele tinha ___ na visão anterior.",
       "verseRef": "Ezequiel 8:4",
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "visto"
         },
         {
           "id": "b",
-          "text": "sombra"
+          "text": "ouvido"
         },
         {
           "id": "c",
-          "text": "porta"
+          "text": "sonhado"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a glória do Deus de Israel estava ali",
-      "feedbackCorrect": "A palavra concreta é \"glória\".",
+      "feedbackCorrect": "A palavra concreta é \"visto\".",
       "feedbackWrong": {
-        "b": "Não é sombra: o texto fala da glória.",
-        "c": "A porta é o lugar; o que estava ali é a glória."
+        "b": "Não é ouvido: o texto diz que ele tinha visto.",
+        "c": "Não é sonhado: o texto diz que ele tinha visto."
       },
-      "hint": "Veja o sujeito da frase sobre o Deus de Israel.",
+      "hint": "Note a ação dos olhos na visão anterior.",
       "learningObjective": "Lembrar o que estava presente no templo.",
       "difficulty": "semente",
       "type": "complete",
@@ -365,7 +365,7 @@
         "b": "É o lugar do afastamento, não o marcador.",
         "c": "É o conteúdo da prática, não o marcador de propósito."
       },
-      "hint": "Procure a expressão de finalidade.",
+      "hint": "Repare na finalidade que explica o afastamento.",
       "learningObjective": "Tocar o marcador de propósito.",
       "difficulty": "caminhada",
       "type": "find_in_text",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória está presente, mas eles dizem que o Senhor não vê"
+          "text": "A glória está, mas dizem que Deus não vê"
         },
         {
           "id": "b",
@@ -470,7 +470,7 @@
         "b": "O texto fala de afastamento, não aproximação.",
         "c": "Não há alegria: o efeito é o afastamento."
       },
-      "hint": "Veja o verbo depois de \"para que eu me\".",
+      "hint": "Note a ação de se distanciar do lugar santo.",
       "learningObjective": "Lembrar a ação ligada ao propósito.",
       "difficulty": "caminhada",
       "type": "complete",
@@ -629,7 +629,7 @@
       "feedbackWrong": {
         "default": "Comece na glória, passe às abominações e feche na mentira."
       },
-      "hint": "Pense em presença, prática e desculpa.",
+      "hint": "A glória ainda no templo não impede as trevas de dizer que ele não vê.",
       "learningObjective": "Encadear o sentido da visão.",
       "difficulty": "profundezas",
       "type": "order",

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "décima parte"
-        },
-        {
-          "id": "b",
           "text": "sobreviventes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sete mil"
+        },
+        {
+          "id": "c",
+          "text": "décima parte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "morreram sete mil pessoas",
       "feedbackCorrect": "O texto diz que morreram sete mil pessoas no terremoto.",
       "feedbackWrong": {
-        "a": "A décima parte é a porção da cidade que desabou, e não o número de mortos.",
-        "b": "Os sobreviventes são os que ficaram vivos, e não os que morreram."
+        "a": "Os sobreviventes são os que ficaram vivos, e não os que morreram.",
+        "c": "A décima parte é a porção da cidade que desabou, e não o número de mortos."
       },
       "hint": "Procure um número de pessoas.",
       "learningObjective": "Observar o número de mortos no terremoto.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Reconstruíram a cidade"
+          "text": "Deram glória ao Deus do céu"
         },
         {
           "id": "c",
@@ -257,19 +257,19 @@
         },
         {
           "id": "d",
-          "text": "Deram glória ao Deus do céu"
+          "text": "Reconstruíram a cidade"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os sobreviventes aterrorizados deram glória ao Deus do céu",
       "feedbackCorrect": "Aterrorizados, os sobreviventes deram glória ao Deus do céu.",
       "feedbackWrong": {
         "a": "O texto não fala de fuga: eles dão glória a Deus.",
-        "b": "Não há reconstrução no texto; a reação é dar glória a Deus.",
-        "c": "Eles não se voltam a ídolos: dão glória ao Deus do céu."
+        "c": "Eles não se voltam a ídolos: dão glória ao Deus do céu.",
+        "d": "Não há reconstrução no texto; a reação é dar glória a Deus."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare na reação dos sobreviventes aterrorizados.",
       "learningObjective": "Observar a reação dos sobreviventes ao terremoto.",
       "evidence": [
         "Apocalipse 11:13"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O reino passa aos homens"
+          "text": "Cristo reina sobre o mundo"
         },
         {
           "id": "b",
-          "text": "O mundo continua sem dono"
+          "text": "O reino passa aos homens"
         },
         {
           "id": "c",
-          "text": "Cristo reina sobre o mundo"
+          "text": "O mundo continua sem dono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O reino do mundo se tornou de nosso Senhor e de seu Cristo",
       "feedbackCorrect": "O reino do mundo passa a ser do Senhor e de Cristo: ele é o dono e o Rei.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: o reino do mundo passa a ser do Senhor e de Cristo.",
-        "b": "O mundo tem dono: nosso Senhor e seu Cristo."
+        "b": "O texto diz o contrário: o reino do mundo passa a ser do Senhor e de Cristo.",
+        "c": "O mundo tem dono: nosso Senhor e seu Cristo."
       },
       "hint": "Veja de quem o reino do mundo passa a ser.",
       "learningObjective": "Ligar o anúncio das vozes ao reinado de Cristo.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "agradecemos"
-        },
-        {
-          "id": "b",
           "text": "pois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Todo-Poderoso"
+        },
+        {
+          "id": "c",
+          "text": "agradecemos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois assumiste o teu grande poder e passaste a reinar",
       "feedbackCorrect": "\"Pois\" abre o motivo: Deus assumiu o seu grande poder e passou a reinar.",
       "feedbackWrong": {
-        "a": "\"Agradecemos\" é o que eles fazem, e não o motivo.",
-        "c": "\"Todo-Poderoso\" é como chamam a Deus, e não o motivo do agradecimento."
+        "b": "\"Todo-Poderoso\" é como chamam a Deus, e não o motivo do agradecimento.",
+        "c": "\"Agradecemos\" é o que eles fazem, e não o motivo."
       },
       "hint": "Procure a palavra curta que liga o agradecimento à razão dele.",
       "learningObjective": "Reconhecer o marcador que dá o motivo do agradecimento.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os anciãos discordam do anúncio dos céus"
+          "text": "Os anciãos adoram a Deus, que reinará para sempre"
         },
         {
           "id": "b",
-          "text": "Os anciãos adoram a Deus, que reinará para sempre"
+          "text": "Os anciãos discordam do anúncio dos céus"
         },
         {
           "id": "c",
@@ -513,12 +513,12 @@
           "text": "Os anciãos pedem que o reino passe a eles"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "prostraram-se sobre os seus rostos e adoraram a Deus",
       "feedbackCorrect": "Diante do anúncio do reino, os anciãos respondem com adoração a Deus.",
       "feedbackWrong": {
-        "a": "Eles não discordam: prostram-se e adoram a Deus.",
+        "b": "Eles não discordam: prostram-se e adoram a Deus.",
         "c": "O texto mostra adoração, e não silêncio.",
         "d": "Eles não querem o reino para si: dão a Deus a glória."
       },
@@ -588,26 +588,26 @@
       "options": [
         {
           "id": "a",
-          "text": "calar"
-        },
-        {
-          "id": "b",
           "text": "reinar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "julgar"
+        },
+        {
+          "id": "c",
+          "text": "calar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "assumiste o teu grande poder e passaste a reinar",
       "feedbackCorrect": "Ao assumir seu grande poder, Deus passa a reinar.",
       "feedbackWrong": {
-        "a": "O texto não fala de calar: Deus passa a reinar.",
-        "c": "O juízo vem em 11:18; aqui o que Deus passa a fazer é reinar."
+        "b": "O juízo vem em 11:18; aqui o que Deus passa a fazer é reinar.",
+        "c": "O texto não fala de calar: Deus passa a reinar."
       },
-      "hint": "Veja o que vem depois de \"passaste a\".",
+      "hint": "Note a ação que acompanha o grande poder de Deus.",
       "learningObjective": "Compreender que assumir o poder é começar a reinar.",
       "evidence": [
         "Apocalipse 11:17"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Nações obedecem a Deus"
-        },
-        {
-          "id": "b",
           "text": "Nações se enfurecem contra Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus se enfurece sem motivo"
+        },
+        {
+          "id": "c",
+          "text": "Nações obedecem a Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "As nações se enfureceram",
       "feedbackCorrect": "Nos dois textos, as nações se enfurecem contra o Senhor e contra o seu reino.",
       "feedbackWrong": {
-        "a": "Nos dois textos, as nações se enfurecem em vez de obedecer.",
-        "c": "A fúria é das nações; a ira de Deus vem como resposta."
+        "b": "A fúria é das nações; a ira de Deus vem como resposta.",
+        "c": "Nos dois textos, as nações se enfurecem em vez de obedecer."
       },
       "hint": "Compare quem se enfurece nos dois textos.",
       "learningObjective": "Relacionar a fúria das nações em Apocalipse e nos Salmos.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A fúria das nações mostra que Deus perdeu o controle"
+          "text": "Deus precisa vencer as nações antes de assumir o poder"
         },
         {
           "id": "b",
@@ -760,11 +760,11 @@
         },
         {
           "id": "c",
-          "text": "Deus precisa vencer as nações antes de assumir o poder"
+          "text": "A ira das nações e a ira de Deus são a mesma coisa"
         },
         {
           "id": "d",
-          "text": "A ira das nações e a ira de Deus são a mesma coisa"
+          "text": "A fúria das nações mostra que Deus perdeu o controle"
         }
       ],
       "correctOptionId": "b",
@@ -772,9 +772,9 @@
       "evidenceSpan": "chegou, porém, a tua ira, e o tempo determinado para serem julgados os mortos",
       "feedbackCorrect": "As nações se enfurecem, mas a ira e o juízo de Deus chegam no tempo determinado.",
       "feedbackWrong": {
-        "a": "O tempo é determinado por Deus: a ira dele chega, porém, no seu momento.",
-        "c": "Em 11:17 ele já assumiu o poder; a fúria das nações vem depois.",
-        "d": "O texto separa as duas: as nações se enfurecem, porém chega a ira de Deus."
+        "a": "Em 11:17 ele já assumiu o poder; a fúria das nações vem depois.",
+        "c": "O texto separa as duas: as nações se enfurecem, porém chega a ira de Deus.",
+        "d": "O tempo é determinado por Deus: a ira dele chega, porém, no seu momento."
       },
       "hint": "Veja o que chega depois que as nações se enfurecem.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o juízo de Deus.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Siga a Bíblia: canto de Moisés (Êx 15:18), visão de Daniel (7:14) e proclamação (Ap 11:15)."
       },
-      "hint": "Siga a ordem da Bíblia: Êxodo, Daniel, Apocalipse.",
+      "hint": "Pense no reinado que permanece de geração em geração.",
       "learningObjective": "Ver o reino de Cristo como o fim de um fio que atravessa a Bíblia.",
       "evidence": [
         "Apocalipse 11:15",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "castigo"
+          "text": "galardão"
         },
         {
           "id": "b",
@@ -852,16 +852,16 @@
         },
         {
           "id": "c",
-          "text": "galardão"
+          "text": "castigo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para se dar o galardão aos teus servos",
       "feedbackCorrect": "\"Galardão\" é a recompensa de Deus: ele não esquece quem lhe foi fiel.",
       "feedbackWrong": {
-        "a": "O castigo é para os que destroem a terra; aos servos Deus dá recompensa.",
-        "b": "Tributo é o que se paga a um rei; aqui Deus é quem dá."
+        "b": "Tributo é o que se paga a um rei; aqui Deus é quem dá.",
+        "c": "O castigo é para os que destroem a terra; aos servos Deus dá recompensa."
       },
       "hint": "É a recompensa dada aos servos de Deus.",
       "learningObjective": "Lembrar o termo que mostra a recompensa de Deus aos seus servos.",

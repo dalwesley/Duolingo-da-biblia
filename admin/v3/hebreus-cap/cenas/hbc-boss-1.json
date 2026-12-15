@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cetro"
-        },
-        {
-          "id": "b",
           "text": "trono"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "reino"
+        },
+        {
+          "id": "c",
+          "text": "cetro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o teu trono é para todo o sempre",
       "feedbackCorrect": "O texto diz: o teu trono é para todo o sempre.",
       "feedbackWrong": {
-        "a": "O cetro é de equidade; o que dura para sempre é o trono.",
-        "c": "Reino aparece no fim; o que é para todo o sempre é o trono."
+        "b": "Reino aparece no fim; o que é para todo o sempre é o trono.",
+        "c": "O cetro é de equidade; o que dura para sempre é o trono."
       },
       "hint": "Procure o sujeito antes de é para todo o sempre.",
       "learningObjective": "Identificar o que permanece para sempre no Filho.",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Apenas por Israel"
+          "text": "Somente pelos apóstolos"
         },
         {
           "id": "b",
-          "text": "Só pelos anjos"
-        },
-        {
-          "id": "c",
           "text": "Por todo homem"
         },
         {
+          "id": "c",
+          "text": "Só pelos anjos"
+        },
+        {
           "id": "d",
-          "text": "Somente pelos apóstolos"
+          "text": "Apenas por Israel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "provasse a morte por todo homem",
       "feedbackCorrect": "O versículo diz que ele provou a morte por todo homem.",
       "feedbackWrong": {
-        "a": "O alcance declarado é todo homem, não só Israel.",
-        "b": "O texto não limita a morte aos anjos.",
-        "d": "O versículo não restringe a morte aos apóstolos."
+        "a": "O versículo não restringe a morte aos apóstolos.",
+        "c": "O texto não limita a morte aos anjos.",
+        "d": "O alcance declarado é todo homem, não só Israel."
       },
       "hint": "Leia o fim do versículo sobre a morte.",
       "learningObjective": "Reconhecer o alcance da morte de Jesus.",
@@ -343,24 +343,24 @@
       "options": [
         {
           "id": "a",
-          "text": "governadores"
-        },
-        {
-          "id": "b",
           "text": "criadores"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ministradores"
+        },
+        {
+          "id": "c",
+          "text": "governadores"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "espíritos ministradores, enviados para o serviço",
       "feedbackCorrect": "Os anjos são chamados espíritos ministradores.",
       "feedbackWrong": {
-        "a": "Governadores não aparece; o texto fala de serviço.",
-        "b": "Criadores não aparece; o papel dos anjos é servir."
+        "a": "Criadores não aparece; o papel dos anjos é servir.",
+        "c": "Governadores não aparece; o texto fala de serviço."
       },
       "hint": "Veja o adjetivo depois de espíritos.",
       "learningObjective": "Lembrar como o texto nomeia os anjos.",
@@ -391,23 +391,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Descanso já cancelado"
+          "text": "Descanso ainda reservado"
         },
         {
           "id": "b",
-          "text": "Descanso ainda reservado"
+          "text": "Descanso já cancelado"
         },
         {
           "id": "c",
           "text": "Descanso só para anjos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda há um descanso reservado para o povo de Deus",
       "feedbackCorrect": "O versículo confirma: ainda há descanso reservado ao povo de Deus.",
       "feedbackWrong": {
-        "a": "O texto diz ainda há, não que foi cancelado.",
+        "b": "O texto diz ainda há, não que foi cancelado.",
         "c": "O descanso é para o povo de Deus, não para anjos."
       },
       "hint": "Veja para quem o descanso está reservado.",
@@ -550,23 +550,23 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "Eles"
         },
         {
           "id": "b",
-          "text": "Eles"
+          "text": "porém"
         },
         {
           "id": "c",
           "text": "veste"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eles perecerão; porém, tu permanecerás",
       "feedbackCorrect": "Porém introduz a virada: eles perecem, tu permaneces.",
       "feedbackWrong": {
-        "b": "Eles nomeia o que perece; a marca do contraste é porém.",
+        "a": "Eles nomeia o que perece; a marca do contraste é porém.",
         "c": "Veste é a imagem do envelhecer, não o marcador do contraste."
       },
       "hint": "Procure a conjunção entre perecerão e permanecerás.",
@@ -594,15 +594,15 @@
         },
         {
           "id": "b",
-          "text": "A participação não depende de nenhuma confiança"
-        },
-        {
-          "id": "c",
           "text": "A confiança inicial dispensa a firmeza posterior"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Participamos só no começo, sem precisar continuar"
+        },
+        {
+          "id": "d",
+          "text": "A participação não depende de nenhuma confiança"
         }
       ],
       "correctOptionId": "a",
@@ -610,9 +610,9 @@
       "evidenceSpan": "se, de fato, mantivermos firmemente até o fim a confiança",
       "feedbackCorrect": "A participação em Cristo depende de manter a confiança até o fim.",
       "feedbackWrong": {
-        "b": "O versículo condiciona a participação à confiança firme.",
-        "c": "A confiança do princípio precisa ser mantida firmemente.",
-        "d": "O texto exige manutenção até o fim, não só o começo."
+        "b": "A confiança do princípio precisa ser mantida firmemente.",
+        "c": "O texto exige manutenção até o fim, não só o começo.",
+        "d": "O versículo condiciona a participação à confiança firme."
       },
       "hint": "Leia a condição introduzida por se, de fato.",
       "learningObjective": "Relacionar participação em Cristo à confiança firme.",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pelo trono do Filho; o descanso fecha a etapa."
       },
-      "hint": "Pense no fluxo: trono, cruz, descanso.",
+      "hint": "Morte enfrentada e acolhida cabem em quem reina.",
       "learningObjective": "Ordenar os movimentos da revisão da etapa.",
       "evidence": [
         "Hebreus 1:8–13"
@@ -680,24 +680,24 @@
       "options": [
         {
           "id": "a",
-          "text": "embora"
+          "text": "para que"
         },
         {
           "id": "b",
-          "text": "depois"
+          "text": "embora"
         },
         {
           "id": "c",
-          "text": "para que"
+          "text": "depois"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que, por meio da morte, destruísse",
       "feedbackCorrect": "Para que marca o propósito da participação na morte.",
       "feedbackWrong": {
-        "a": "Embora marcaria concessão; o texto marca propósito.",
-        "b": "Depois marcaria só tempo; o texto marca finalidade."
+        "b": "Embora marcaria concessão; o texto marca propósito.",
+        "c": "Depois marcaria só tempo; o texto marca finalidade."
       },
       "hint": "Veja a expressão que introduz a finalidade.",
       "learningObjective": "Lembrar o marcador de propósito em 2:14.",
@@ -769,26 +769,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
-        },
-        {
-          "id": "b",
           "text": "princípio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "participantes"
+        },
+        {
+          "id": "c",
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque nos tornamos participantes de Cristo",
       "feedbackCorrect": "Porque abre a razão: a participação depende da confiança firme.",
       "feedbackWrong": {
-        "b": "Princípio marca o início da confiança, não a razão.",
-        "c": "Participantes é o resultado; a razão abre com Porque."
+        "a": "Princípio marca o início da confiança, não a razão.",
+        "b": "Participantes é o resultado; a razão abre com Porque."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "A participação depende da confiança firme.",
       "learningObjective": "Reconhecer o marcador que introduz a razão.",
       "evidence": [
         "Hebreus 3:14"
@@ -928,29 +928,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Anjos e Filho dividem o mesmo trono eterno"
-        },
-        {
-          "id": "b",
-          "text": "Josué já esgotou qualquer descanso futuro"
-        },
-        {
-          "id": "c",
           "text": "O Filho reina; ouça hoje e entre no descanso"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A confiança inicial basta, sem perseverar"
+        },
+        {
+          "id": "c",
+          "text": "Josué já esgotou qualquer descanso futuro"
+        },
+        {
+          "id": "d",
+          "text": "Anjos e Filho dividem o mesmo trono eterno"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda há um descanso reservado para o povo de Deus",
       "feedbackCorrect": "A etapa une trono do Filho, ouvir de hoje e descanso ainda aberto.",
       "feedbackWrong": {
-        "a": "O trono é do Filho; anjos são ministradores.",
-        "b": "O texto diz que ainda há descanso reservado.",
-        "d": "A participação exige manter a confiança até o fim."
+        "b": "A participação exige manter a confiança até o fim.",
+        "c": "O texto diz que ainda há descanso reservado.",
+        "d": "O trono é do Filho; anjos são ministradores."
       },
       "hint": "Una o trono, o ouvir e o descanso ainda aberto.",
       "learningObjective": "Escolher a interpretação que resume a etapa.",
@@ -1023,20 +1023,20 @@
         },
         {
           "id": "b",
-          "text": "provocação"
+          "text": "confiança"
         },
         {
           "id": "c",
-          "text": "confiança"
+          "text": "provocação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mantivermos firmemente até o fim a confiança",
       "feedbackCorrect": "A confiança mantida até o fim é a condição da participação.",
       "feedbackWrong": {
         "a": "Incredulidade afasta; o texto manda manter a confiança.",
-        "b": "Provocação é o exemplo a evitar, não o que se mantém."
+        "c": "Provocação é o exemplo a evitar, não o que se mantém."
       },
       "hint": "Veja o objeto do verbo mantivermos.",
       "learningObjective": "Lembrar o termo que carrega a condição da participação.",
@@ -1067,24 +1067,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Josué cancela o descanso"
+          "text": "Filho destrói obras do diabo"
         },
         {
           "id": "b",
-          "text": "Anjos reinam no trono eterno"
+          "text": "Josué cancela o descanso"
         },
         {
           "id": "c",
-          "text": "Filho destrói obras do diabo"
+          "text": "Anjos reinam no trono eterno"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "destruísse aquele que tem o poder da morte, isto é, o diabo",
       "feedbackCorrect": "Nos dois textos, o Filho age para destruir o diabo e suas obras.",
       "feedbackWrong": {
-        "a": "Josué e o descanso não ligam esses dois versículos.",
-        "b": "Nenhum dos textos coloca anjos no trono eterno."
+        "b": "Josué e o descanso não ligam esses dois versículos.",
+        "c": "Nenhum dos textos coloca anjos no trono eterno."
       },
       "hint": "Veja o alvo da ação do Filho nos dois textos.",
       "learningObjective": "Ligar a destruição do diabo em Hebreus e em 1 João.",
@@ -1112,11 +1112,11 @@
         },
         {
           "id": "b",
-          "text": "Portanto"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "Portanto"
         }
       ],
       "correctOptionId": "a",
@@ -1124,8 +1124,8 @@
       "evidenceSpan": "ainda há um descanso reservado",
       "feedbackCorrect": "Ainda há mostra que o descanso não foi esgotado.",
       "feedbackWrong": {
-        "b": "Portanto introduz a conclusão; o sustento é ainda há.",
-        "c": "Povo nomeia os destinatários, não a permanência do descanso."
+        "b": "Povo nomeia os destinatários, não a permanência do descanso.",
+        "c": "Portanto introduz a conclusão; o sustento é ainda há."
       },
       "hint": "Procure a expressão que afirma a permanência.",
       "learningObjective": "Sustentar com o texto que o descanso ainda resta.",

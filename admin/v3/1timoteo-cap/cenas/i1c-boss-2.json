@@ -225,20 +225,20 @@
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "a fé"
         },
         {
           "id": "c",
-          "text": "a fé"
+          "text": "casa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "negou a fé",
       "feedbackCorrect": "A fé.",
       "feedbackWrong": {
         "a": "Comparação.",
-        "b": "Quem cuidar."
+        "c": "Quem cuidar."
       },
       "hint": "O objeto.",
       "learningObjective": "Identificar.",
@@ -261,28 +261,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Piedade unida ao contentamento"
-        },
-        {
-          "id": "b",
           "text": "Só enriquecer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Abandonar a fé"
+        },
+        {
+          "id": "c",
+          "text": "Piedade contente"
         },
         {
           "id": "d",
           "text": "Amor ao dinheiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "piedade unida ao contentamento",
       "feedbackCorrect": "Contentamento.",
       "feedbackWrong": {
-        "b": "É o contraste.",
-        "c": "Há luta.",
+        "a": "É o contraste.",
+        "b": "Há luta.",
         "d": "É a raiz."
       },
       "hint": "Leia.",
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "Comece pelo físico."
       },
-      "hint": "Comece.",
+      "hint": "Repare no pouco valor do corpo diante da piedade.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 4:8"
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ruína"
+          "text": "ganância"
         },
         {
           "id": "b",
-          "text": "fé"
+          "text": "ruína"
         },
         {
           "id": "c",
-          "text": "ganância"
+          "text": "fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bom combate da fé",
       "feedbackCorrect": "Fé.",
       "feedbackWrong": {
-        "a": "Perigo.",
-        "c": "Fugir."
+        "a": "Fugir.",
+        "b": "Perigo."
       },
       "hint": "O combate.",
       "learningObjective": "Lembrar.",
@@ -399,23 +399,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Piedade com contentamento"
+          "text": "Só enriquecer"
         },
         {
           "id": "b",
-          "text": "Só enriquecer"
+          "text": "Piedade com contentamento"
         },
         {
           "id": "c",
           "text": "Sem ganho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "piedade unida ao contentamento",
       "feedbackCorrect": "Ganho.",
       "feedbackWrong": {
-        "b": "Contraste.",
+        "a": "Contraste.",
         "c": "Há ganho."
       },
       "hint": "A definição.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "piedade"
-        },
-        {
-          "id": "b",
           "text": "fábulas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "histórias"
+        },
+        {
+          "id": "c",
+          "text": "piedade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "exercita-te pessoalmente na piedade",
       "feedbackCorrect": "Piedade.",
       "feedbackWrong": {
-        "b": "Rejeitar.",
-        "c": "Rejeitar."
+        "a": "Rejeitar.",
+        "b": "Rejeitar."
       },
       "hint": "O objeto.",
       "learningObjective": "Identificar.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece pela proibição."
       },
-      "hint": "Comece.",
+      "hint": "Olhe a severidade e a exortação como a família.",
       "learningObjective": "Reconhecer.",
       "evidence": [
         "1 Timóteo 5:1"
@@ -558,7 +558,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pouco"
+          "text": "vida"
         },
         {
           "id": "b",
@@ -566,7 +566,7 @@
         },
         {
           "id": "c",
-          "text": "vida"
+          "text": "pouco"
         }
       ],
       "correctOptionId": "b",
@@ -574,8 +574,8 @@
       "evidenceSpan": "mas a piedade é proveitosa",
       "feedbackCorrect": "Mas.",
       "feedbackWrong": {
-        "a": "Do físico.",
-        "c": "Da promessa."
+        "a": "Da promessa.",
+        "c": "Do físico."
       },
       "hint": "A conjunção.",
       "learningObjective": "Reconhecer.",
@@ -598,7 +598,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Piedade se prova no cuidado da casa e no contentamento"
+          "text": "Contentamento é enriquecer"
         },
         {
           "id": "b",
@@ -606,23 +606,23 @@
         },
         {
           "id": "c",
-          "text": "Contentamento é enriquecer"
+          "text": "Piedade dispensa a casa"
         },
         {
           "id": "d",
-          "text": "Piedade dispensa a casa"
+          "text": "Casa piedosa e contente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "negou a fé e é pior do que um infiel",
       "feedbackCorrect": "Cuidado e fé.",
       "feedbackWrong": {
+        "a": "Há contentamento.",
         "b": "Há luta.",
-        "c": "Há contentamento.",
-        "d": "Há cuidar."
+        "c": "Há cuidar."
       },
-      "hint": "Una.",
+      "hint": "Repare em quem descuida dos seus e fica pior que infiel.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 5:8"
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "Comece pela piedade."
       },
-      "hint": "Siga.",
+      "hint": "Repare na piedade que cuida e luta com contentamento.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 4:7",
@@ -690,7 +690,7 @@
       "options": [
         {
           "id": "a",
-          "text": "talvez"
+          "text": "nunca"
         },
         {
           "id": "b",
@@ -698,7 +698,7 @@
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "talvez"
         }
       ],
       "correctOptionId": "b",
@@ -738,26 +738,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem piedade"
+          "text": "Avareza"
         },
         {
           "id": "b",
-          "text": "Contentamento"
+          "text": "Sem piedade"
         },
         {
           "id": "c",
-          "text": "Avareza"
+          "text": "Contentamento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "piedade unida ao contentamento",
       "feedbackCorrect": "Contentamento.",
       "feedbackWrong": {
-        "a": "Há piedade.",
-        "c": "Oposto."
+        "a": "Oposto.",
+        "b": "Há piedade."
       },
-      "hint": "Compare.",
+      "hint": "Compare o que dispensa a avareza nos dois.",
       "learningObjective": "Relacionar.",
       "evidence": [
         "1 Timóteo 6:6",
@@ -779,24 +779,24 @@
       "options": [
         {
           "id": "a",
-          "text": "primeiro"
-        },
-        {
-          "id": "b",
           "text": "netos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pois"
+        },
+        {
+          "id": "c",
+          "text": "primeiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois isto é aceitável diante de Deus",
       "feedbackCorrect": "Pois.",
       "feedbackWrong": {
-        "a": "Ordem.",
-        "b": "Quem."
+        "a": "Quem.",
+        "c": "Ordem."
       },
       "hint": "A ligação.",
       "learningObjective": "Reconhecer.",
@@ -842,7 +842,7 @@
       "feedbackWrong": {
         "default": "Comece pelo ganho."
       },
-      "hint": "Siga.",
+      "hint": "Siga o contentamento e a luta frente ao enriquecer.",
       "learningObjective": "Compreender.",
       "evidence": [
         "1 Timóteo 6:6",
@@ -879,7 +879,7 @@
       "feedbackWrong": {
         "true": "Releia a raiz."
       },
-      "hint": "Veja o amor ao dinheiro.",
+      "hint": "Repare na raiz dos males e nas muitas dores.",
       "learningObjective": "Interpretar.",
       "evidence": [
         "1 Timóteo 6:10"
@@ -904,20 +904,20 @@
         },
         {
           "id": "b",
-          "text": "vida eterna"
+          "text": "chamado"
         },
         {
           "id": "c",
-          "text": "chamado"
+          "text": "vida eterna"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Aproveita a vida eterna",
       "feedbackCorrect": "Vida eterna.",
       "feedbackWrong": {
         "a": "Combate é a luta da fé, não o que se aproveita.",
-        "c": "Chamado marca o propósito da vida eterna."
+        "b": "Chamado marca o propósito da vida eterna."
       },
       "hint": "O objeto.",
       "learningObjective": "Sustentar.",
@@ -944,27 +944,27 @@
         },
         {
           "id": "b",
-          "text": "Fábulas como centro"
+          "text": "Abandonar a família"
         },
         {
           "id": "c",
-          "text": "Piedade, cuidado da casa e luta contra o amor ao dinheiro"
+          "text": "Fábulas como centro"
         },
         {
           "id": "d",
-          "text": "Abandonar a família"
+          "text": "Piedade, casa, luta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a piedade é proveitosa em todas as coisas",
       "feedbackCorrect": "Piedade integral.",
       "feedbackWrong": {
         "a": "É o perigo.",
-        "b": "Rejeitar.",
-        "d": "Há cuidar."
+        "b": "Há cuidar.",
+        "c": "Rejeitar."
       },
-      "hint": "Una.",
+      "hint": "Note a piedade que cuida e combate o ouro.",
       "learningObjective": "Escolher.",
       "evidence": [
         "1 Timóteo 4:8"
@@ -1008,7 +1008,7 @@
       "feedbackWrong": {
         "default": "Comece pela piedade."
       },
-      "hint": "Siga.",
+      "hint": "Note o treino que sustenta a casa com contentamento.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 4:8",
@@ -1032,11 +1032,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ódio"
+          "text": "orgulho"
         },
         {
           "id": "b",
-          "text": "orgulho"
+          "text": "ódio"
         },
         {
           "id": "c",
@@ -1084,22 +1084,22 @@
         },
         {
           "id": "b",
-          "text": "Luta abandonada"
+          "text": "Boa luta da fé"
         },
         {
           "id": "c",
-          "text": "Boa luta da fé"
+          "text": "Luta abandonada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Luta o bom combate da fé",
       "feedbackCorrect": "Boa luta.",
       "feedbackWrong": {
         "a": "Há fé.",
-        "b": "Há luta."
+        "c": "Há luta."
       },
-      "hint": "Compare.",
+      "hint": "Compare o combate que cada texto afirma.",
       "learningObjective": "Ligar.",
       "evidence": [
         "1 Timóteo 6:12",
@@ -1121,11 +1121,11 @@
       "options": [
         {
           "id": "a",
-          "text": "fiéis"
+          "text": "esperança"
         },
         {
           "id": "b",
-          "text": "esperança"
+          "text": "fiéis"
         },
         {
           "id": "c",
@@ -1137,8 +1137,8 @@
       "evidenceSpan": "esperança no Deus vivo",
       "feedbackCorrect": "Deus vivo.",
       "feedbackWrong": {
-        "a": "Fiéis são o grupo especial, não o objeto da esperança.",
-        "b": "Esperança é o que se colocou; o alvo é outra pessoa."
+        "a": "Esperança é o que se colocou; o alvo é outra pessoa.",
+        "b": "Fiéis são o grupo especial, não o objeto da esperança."
       },
       "hint": "Em quem.",
       "learningObjective": "Sustentar.",
@@ -1184,7 +1184,7 @@
       "feedbackWrong": {
         "default": "Comece pela piedade."
       },
-      "hint": "Siga.",
+      "hint": "Siga o treino e o combate contra o amor ao dinheiro.",
       "learningObjective": "Ver.",
       "evidence": [
         "1 Timóteo 4:7",

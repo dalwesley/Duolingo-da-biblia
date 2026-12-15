@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "false": "Releia 5:1: melhor ouvir do que sacrificar como tolo."
       },
-      "hint": "Compare ouvir e sacrificar no versículo.",
+      "hint": "Repare no pé, ao entrar na casa de Deus.",
       "learningObjective": "Observar a prioridade de ouvir na casa de Deus.",
       "evidence": [
         "Eclesiastes 5:1"
@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "teme a Deus"
+          "text": "muitas palavras"
         },
         {
           "id": "b",
-          "text": "muitas palavras"
+          "text": "teme a Deus"
         },
         {
           "id": "c",
           "text": "dos sonhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "portanto, teme a Deus",
       "feedbackCorrect": "A conclusão é: teme a Deus.",
       "feedbackWrong": {
-        "b": "Muitas palavras são o problema; a resposta é outra.",
+        "a": "Muitas palavras são o problema; a resposta é outra.",
         "c": "Sonhos ilustram a vaidade; a ordem final é outra."
       },
       "hint": "Leia depois de \"portanto\".",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não fazer votos do que fazer e não cumprir"
+          "text": "Votar só para impressionar"
         },
         {
           "id": "b",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Votar só para impressionar"
+          "text": "Não fazer votos do que fazer e não cumprir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Melhor é não fazer votos do que fazer votos e não cumprir",
       "feedbackCorrect": "Melhor não votar do que votar e falhar.",
       "feedbackWrong": {
+        "a": "O voto exige cumprimento, não exibição.",
         "b": "O texto alerta contra votar e não cumprir.",
-        "c": "Isso é exatamente o que se deve evitar.",
-        "d": "O voto exige cumprimento, não exibição."
+        "c": "Isso é exatamente o que se deve evitar."
       },
       "hint": "Leia a comparação completa do versículo.",
       "learningObjective": "Reconhecer a prioridade do cumprimento do voto.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece por não se apressar; as poucas palavras fecham."
       },
-      "hint": "Siga ordem → porque → portanto.",
+      "hint": "Note a razão nos céus que contém a fala.",
       "learningObjective": "Seguir a ordem literal de 5:2.",
       "evidence": [
         "Eclesiastes 5:2"
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "cumpri-lo"
+          "text": "anunciá-lo"
         },
         {
           "id": "b",
-          "text": "esquecê-lo"
+          "text": "cumpri-lo"
         },
         {
           "id": "c",
-          "text": "anunciá-lo"
+          "text": "esquecê-lo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não tardes em cumpri-lo",
       "feedbackCorrect": "Não tardes em cumpri-lo.",
       "feedbackWrong": {
-        "b": "O texto manda cumprir, não esquecer.",
-        "c": "O ponto não é anunciar: é cumprir."
+        "a": "O ponto não é anunciar: é cumprir.",
+        "c": "O texto manda cumprir, não esquecer."
       },
-      "hint": "Veja o verbo depois de \"não tardes em\".",
+      "hint": "Observe a ação que o voto não deixa adiar.",
       "learningObjective": "Lembrar a palavra do cumprimento do voto.",
       "evidence": [
         "Eclesiastes 5:4"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir antes de oferecer"
-        },
-        {
-          "id": "b",
           "text": "Falar mais que ouvir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Entrar sem qualquer cuidado"
+        },
+        {
+          "id": "c",
+          "text": "Ouvir antes de oferecer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é melhor inclinar-se para ouvir",
       "feedbackCorrect": "O contexto da casa de Deus aparece na prioridade de ouvir.",
       "feedbackWrong": {
-        "b": "O texto prefere ouvir.",
-        "c": "Ele manda guardar o pé ao entrar."
+        "a": "O texto prefere ouvir.",
+        "b": "Ele manda guardar o pé ao entrar."
       },
       "hint": "Compare ouvir e sacrificar.",
       "learningObjective": "Ligar o contexto à escuta na casa de Deus.",
@@ -498,11 +498,11 @@
         },
         {
           "id": "b",
-          "text": "Porque Deus está longe, fale sem medida"
+          "text": "Porque estás na terra, multiplique promessas"
         },
         {
           "id": "c",
-          "text": "Porque estás na terra, multiplique promessas"
+          "text": "Porque Deus está longe, fale sem medida"
         },
         {
           "id": "d",
@@ -514,8 +514,8 @@
       "evidenceSpan": "porque Deus está nos céus, e tu, na terra; portanto, que sejam poucas as tuas palavras",
       "feedbackCorrect": "A causa (Deus nos céus) leva à conclusão (poucas palavras).",
       "feedbackWrong": {
-        "b": "A distância relativa leva a poucas palavras, não a excesso.",
-        "c": "O texto restringe palavras, não as multiplica.",
+        "b": "O texto restringe palavras, não as multiplica.",
+        "c": "A distância relativa leva a poucas palavras, não a excesso.",
         "d": "Não há ordem de gritar mais."
       },
       "hint": "Ligue o \"porque\" ao \"portanto\".",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela escuta; o temor fecha a cena."
       },
-      "hint": "Siga ouvir → voto → temor.",
+      "hint": "Note o temor que amarra a escuta e a promessa.",
       "learningObjective": "Ordenar a estrutura do ensino sobre a casa de Deus.",
       "evidence": [
         "Eclesiastes 5:1–7"
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não multipliqueis palavras"
+          "text": "Quanto mais palavras, melhor"
         },
         {
           "id": "b",
@@ -640,16 +640,16 @@
         },
         {
           "id": "c",
-          "text": "Quanto mais palavras, melhor"
+          "text": "Não multipliqueis palavras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que sejam poucas as tuas palavras",
       "feedbackCorrect": "Os dois textos rejeitam a abundância vazia de palavras.",
       "feedbackWrong": {
-        "b": "Ambos pedem contenção na fala.",
-        "c": "O ponto é o oposto: poucas palavras."
+        "a": "O ponto é o oposto: poucas palavras.",
+        "b": "Ambos pedem contenção na fala."
       },
       "hint": "Compare a advertência sobre muitas palavras.",
       "learningObjective": "Ligar as poucas palavras ao ensino de Jesus.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "inclinar-se para ouvir"
+          "text": "casa de Deus"
         },
         {
           "id": "b",
-          "text": "casa de Deus"
+          "text": "inclinar-se para ouvir"
         },
         {
           "id": "c",
           "text": "fazendo o mal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é melhor inclinar-se para ouvir",
       "feedbackCorrect": "A prioridade está em inclinar-se para ouvir.",
       "feedbackWrong": {
-        "b": "A casa é o lugar; a prioridade é a escuta.",
+        "a": "A casa é o lugar; a prioridade é a escuta.",
         "c": "Isso descreve os tolos; a prioridade é ouvir."
       },
       "hint": "Veja o que é \"melhor\" no versículo.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Menos palavras vazias; mais escuta e fidelidade ao voto"
+          "text": "O temor de Deus é opcional se houver oferta"
         },
         {
           "id": "b",
-          "text": "Fale muito para provar sua fé"
-        },
-        {
-          "id": "c",
           "text": "O voto pode ficar para depois sem peso"
         },
         {
+          "id": "c",
+          "text": "Menos palavras vazias; mais escuta e fidelidade ao voto"
+        },
+        {
           "id": "d",
-          "text": "O temor de Deus é opcional se houver oferta"
+          "text": "Fale muito para provar sua fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "portanto, teme a Deus",
       "feedbackCorrect": "Escuta, cumprimento do voto e temor fecham o ensino.",
       "feedbackWrong": {
-        "b": "O texto pede poucas palavras.",
-        "c": "5:4–5 exigem cumprimento.",
-        "d": "5:7 conclui com o temor a Deus."
+        "a": "5:7 conclui com o temor a Deus.",
+        "b": "5:4–5 exigem cumprimento.",
+        "d": "O texto pede poucas palavras."
       },
       "hint": "Una ouvir, cumprir e temer.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pela escuta; o temor fecha o caminho."
       },
-      "hint": "Siga ouvir → cumprir → temer.",
+      "hint": "Observe o temor que segura a boca e a promessa feita.",
       "learningObjective": "Ver o encadeamento até o temor de Deus.",
       "evidence": [
         "Eclesiastes 5:1–7"
@@ -829,36 +829,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Eclesiastes 5:4, que termo nomeia a promessa que não se deve tardar em cumprir?",
-      "prompt": "Em Eclesiastes 5:4, que termo nomeia a promessa que não se deve tardar em cumprir?",
-      "cue": "Em Eclesiastes 5:4, que termo nomeia a promessa que não se deve tardar em cumprir?",
+      "question": "Em Eclesiastes 5:4, que verbo introduz o voto a Deus?",
+      "prompt": "Em Eclesiastes 5:4, que verbo introduz o voto a Deus?",
+      "cue": "Em Eclesiastes 5:4, que verbo introduz o voto a Deus?",
       "verseRef": "Eclesiastes 5:4",
       "passageText": "Quando fizeres um voto a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste.",
-      "template": "Quando fizeres um ___ a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste.",
+      "template": "Quando ___ um voto a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste.",
       "options": [
         {
           "id": "a",
-          "text": "voto"
+          "text": "fizeres"
         },
         {
           "id": "b",
-          "text": "sonho"
+          "text": "adiares"
         },
         {
           "id": "c",
-          "text": "sacrifício"
+          "text": "esqueceres"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "Quando fizeres um voto a Deus",
-      "feedbackCorrect": "O termo é voto: a promessa que se cumpre sem tardar.",
+      "feedbackCorrect": "Fizeres é o verbo que introduz o voto a Deus.",
       "feedbackWrong": {
-        "b": "Sonhos aparecem em outro versículo.",
-        "c": "Sacrifício está em 5:1; aqui o termo é voto."
+        "b": "Adiar não cabe; o verbo é o de fazer o voto.",
+        "c": "Esquecer não é o verbo desta frase."
       },
-      "hint": "Veja o objeto de \"fizeres\" no começo.",
-      "learningObjective": "Lembrar o termo central da fidelidade prometida.",
+      "hint": "Observe a forma verbal no início da frase do voto.",
+      "learningObjective": "Lembrar o verbo que introduz o voto a Deus.",
       "evidence": [
         "Eclesiastes 5:4"
       ]
@@ -886,23 +886,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pronto para ouvir"
+          "text": "Pronto para gritar"
         },
         {
           "id": "b",
-          "text": "Pronto para gritar"
+          "text": "Pronto para ouvir"
         },
         {
           "id": "c",
           "text": "Lento para escutar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é melhor inclinar-se para ouvir",
       "feedbackCorrect": "Os dois textos valorizam a prontidão para ouvir.",
       "feedbackWrong": {
-        "b": "Ambos freiam a pressa na fala.",
+        "a": "Ambos freiam a pressa na fala.",
         "c": "O ponto é ouvir, não atrasar a escuta."
       },
       "hint": "Compare a prioridade de ouvir nos dois textos.",

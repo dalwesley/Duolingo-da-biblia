@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus ordenou que a família ficasse longe"
-        },
-        {
-          "id": "b",
           "text": "Eles não queriam ver Jesus naquele dia"
         },
         {
+          "id": "b",
+          "text": "Jesus ordenou que a família ficasse longe"
+        },
+        {
           "id": "c",
-          "text": "A multidão impedia a aproximação deles"
+          "text": "O barco já ia para a outra margem"
         },
         {
           "id": "d",
-          "text": "O barco já ia para a outra margem"
+          "text": "A multidão impedia a aproximação deles"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não podiam se aproximar devido à multidão",
       "feedbackCorrect": "O versículo aponta a multidão como o obstáculo à aproximação.",
       "feedbackWrong": {
-        "a": "Lucas 8:19 não traz ordem de Jesus. O empecilho citado é a multidão.",
-        "b": "O versículo dá outro motivo: eles não conseguiam se aproximar.",
-        "d": "O barco ainda não entrou no relato. O versículo fala da multidão."
+        "a": "O versículo dá outro motivo: eles não conseguiam se aproximar.",
+        "b": "Lucas 8:19 não traz ordem de Jesus. O empecilho citado é a multidão.",
+        "c": "O barco ainda não entrou no relato. O versículo fala da multidão."
       },
       "hint": "Leia o motivo que fecha o versículo.",
       "learningObjective": "Observar o que impediu a mãe e os irmãos de se aproximar.",
@@ -343,20 +343,20 @@
         },
         {
           "id": "b",
-          "text": "tempestade"
+          "text": "multidão"
         },
         {
           "id": "c",
-          "text": "multidão"
+          "text": "tempestade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "devido à multidão",
       "feedbackCorrect": "A palavra final do versículo nomeia o obstáculo: a multidão.",
       "feedbackWrong": {
         "a": "A calmaria só aparece depois da repreensão de Jesus.",
-        "b": "A tempestade vem mais tarde, no lago, não neste encontro."
+        "c": "A tempestade vem mais tarde, no lago, não neste encontro."
       },
       "hint": "Olhe a palavra que fecha o versículo.",
       "learningObjective": "Lembrar o que impediu a mãe e os irmãos de chegar até Jesus.",
@@ -462,24 +462,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "ouvem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "praticam"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele, porém, lhes respondeu",
       "feedbackCorrect": "Porém introduz o contraste: mãe e irmãos são quem ouve e pratica.",
       "feedbackWrong": {
-        "b": "Ouvem descreve a ação deles, sem marcar a virada da frase.",
-        "c": "Praticam fecha a definição, sem ser o contraste da resposta."
+        "a": "Ouvem descreve a ação deles, sem marcar a virada da frase.",
+        "b": "Praticam fecha a definição, sem ser o contraste da resposta."
       },
       "hint": "Procure uma palavra curta entre vírgulas, no início.",
       "learningObjective": "Reconhecer o marcador de contraste na resposta de Jesus.",
@@ -502,11 +502,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A calmaria já existia enquanto Jesus dormia"
+          "text": "Os discípulos produzem a calmaria com o grito"
         },
         {
           "id": "b",
-          "text": "Os discípulos produzem a calmaria com o grito"
+          "text": "A calmaria chega como resultado da repreensão"
         },
         {
           "id": "c",
@@ -514,17 +514,17 @@
         },
         {
           "id": "d",
-          "text": "A calmaria chega como resultado da repreensão"
+          "text": "A calmaria já existia enquanto Jesus dormia"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "repreendeu o vento e a fúria das águas; e tudo cessou, e veio uma grande calmaria",
       "feedbackCorrect": "O versículo segue da repreensão para o cessar e, então, a calmaria.",
       "feedbackWrong": {
-        "a": "Enquanto ele dormia, a água enchia o barco. A calmaria vem depois.",
-        "b": "O grito expressa o medo. Quem repreende o vento é Jesus.",
-        "c": "O relato não diz que a fúria cresceu. Diz que tudo cessou."
+        "a": "O grito expressa o medo. Quem repreende o vento é Jesus.",
+        "c": "O relato não diz que a fúria cresceu. Diz que tudo cessou.",
+        "d": "Enquanto ele dormia, a água enchia o barco. A calmaria vem depois."
       },
       "hint": "Observe o que o versículo narra logo após a repreensão.",
       "learningObjective": "Relacionar a repreensão de Jesus com a calmaria que se segue.",
@@ -594,7 +594,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cresceu"
+          "text": "voltou"
         },
         {
           "id": "b",
@@ -602,7 +602,7 @@
         },
         {
           "id": "c",
-          "text": "voltou"
+          "text": "cresceu"
         }
       ],
       "correctOptionId": "b",
@@ -610,8 +610,8 @@
       "evidenceSpan": "e tudo cessou",
       "feedbackCorrect": "Depois da repreensão, tudo cessou, e veio uma grande calmaria.",
       "feedbackWrong": {
-        "a": "O texto não fala em crescimento da fúria. O verbo é outro.",
-        "c": "Não é um retorno do vento. O versículo marca o fim da fúria."
+        "a": "Não é um retorno do vento. O versículo marca o fim da fúria.",
+        "c": "O texto não fala em crescimento da fúria. O verbo é outro."
       },
       "hint": "Leia o verbo que aparece logo depois da repreensão.",
       "learningObjective": "Identificar o resultado imediato da repreensão de Jesus.",
@@ -642,23 +642,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Vento e mar obedecem"
+          "text": "Família que ouve e pratica"
         },
         {
           "id": "b",
-          "text": "Família que ouve e pratica"
+          "text": "Vento e mar obedecem"
         },
         {
           "id": "c",
           "text": "Pedido para não atormentar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Quem é este que até aos ventos e às ondas manda",
       "feedbackCorrect": "Nos dois relatos os discípulos perguntam quem é este, a quem o mar obedece.",
       "feedbackWrong": {
-        "b": "Ouvir e praticar define a família em Lucas 8:21, não esta pergunta.",
+        "a": "Ouvir e praticar define a família em Lucas 8:21, não esta pergunta.",
         "c": "O pedido para não ser atormentado vem depois, já em terra."
       },
       "hint": "Compare o que os discípulos perguntam nos dois relatos.",
@@ -697,7 +697,7 @@
       "feedbackWrong": {
         "false": "O texto põe a calmaria primeiro. A pergunta pela fé vem em seguida."
       },
-      "hint": "Veja o que já ocorreu antes da pergunta de Jesus.",
+      "hint": "O vento e as águas se aquietam; a fé entra na fala seguinte.",
       "learningObjective": "Interpretar a pergunta pela fé como posterior à calmaria.",
       "evidence": [
         "Lucas 8:24–25"
@@ -718,24 +718,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ventos"
-        },
-        {
-          "id": "b",
           "text": "admiração"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ondas"
+        },
+        {
+          "id": "c",
+          "text": "ventos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "possuídos de temor e admiração",
       "feedbackCorrect": "O texto une os dois: temor e admiração, antes da pergunta.",
       "feedbackWrong": {
-        "a": "Ventos são o que Jesus manda, não o sentimento ao lado do temor.",
-        "c": "Ondas também lhe obedecem. O par do temor é outro."
+        "b": "Ondas também lhe obedecem. O par do temor é outro.",
+        "c": "Ventos são o que Jesus manda, não o sentimento ao lado do temor."
       },
       "hint": "Olhe a palavra que vem logo depois do temor.",
       "learningObjective": "Sustentar com o texto que o temor vem junto com admiração.",
@@ -758,7 +758,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O temor dos discípulos é só pânico sem admiração"
+          "text": "Jesus repreende, a calmaria vem, e o temor inclui admiração"
         },
         {
           "id": "b",
@@ -766,21 +766,21 @@
         },
         {
           "id": "c",
-          "text": "Jesus repreende, a calmaria vem, e o temor inclui admiração"
+          "text": "A fé dos discípulos é o que faz a tempestade cessar"
         },
         {
           "id": "d",
-          "text": "A fé dos discípulos é o que faz a tempestade cessar"
+          "text": "O temor dos discípulos é só pânico sem admiração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "veio uma grande calmaria. E lhes disse: Onde está a vossa fé?",
       "feedbackCorrect": "Jesus repreende, a calmaria vem, e o temor aparece com admiração.",
       "feedbackWrong": {
-        "a": "O texto não deixa o temor sozinho: fala em temor e admiração.",
         "b": "A calmaria não chega sozinha. Ela segue a repreensão de Jesus.",
-        "d": "A fé é pergunta depois da calmaria, não a causa do cessar."
+        "c": "A fé é pergunta depois da calmaria, não a causa do cessar.",
+        "d": "O texto não deixa o temor sozinho: fala em temor e admiração."
       },
       "hint": "Siga a ordem do relato e o par de sentimentos.",
       "learningObjective": "Distinguir a leitura que o texto sustenta sobre calmaria e temor.",
@@ -853,20 +853,20 @@
         },
         {
           "id": "b",
-          "text": "fé"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Onde está a vossa fé?",
       "feedbackCorrect": "A pergunta de Jesus, depois da calmaria, busca a fé dos discípulos.",
       "feedbackWrong": {
         "a": "O texto não fala em força. A pergunta de Jesus é sobre a fé.",
-        "c": "Casa aparece no homem em terra, não nesta pergunta do barco."
+        "b": "Casa aparece no homem em terra, não nesta pergunta do barco."
       },
       "hint": "Leia a pergunta que Jesus faz no início do versículo.",
       "learningObjective": "Lembrar o termo que carrega a pergunta de Jesus aos discípulos.",
@@ -897,23 +897,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Família que ouve a palavra"
+          "text": "Quem aquieta a tempestade"
         },
         {
           "id": "b",
-          "text": "Quem aquieta a tempestade"
+          "text": "Família que ouve a palavra"
         },
         {
           "id": "c",
           "text": "Homem vivendo nos sepulcros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e tudo cessou, e veio uma grande calmaria",
       "feedbackCorrect": "No salmo, a tempestade cessa. Em Lucas, Jesus repreende e tudo cessa.",
       "feedbackWrong": {
-        "a": "A família que ouve a palavra está em Lucas 8:21, não neste verso.",
+        "b": "A família que ouve a palavra está em Lucas 8:21, não neste verso.",
         "c": "O homem dos sepulcros entra depois. O salmo fala da tempestade."
       },
       "hint": "Compare o que acontece com a tempestade nos dois textos.",

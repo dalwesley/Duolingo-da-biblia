@@ -1,0 +1,485 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 18:9–14",
+    "passages": [
+      { "ref": "2 Samuel 18:9–14" },
+      { "ref": "2 Samuel 18:15–17" }
+    ],
+    "context": "A batalha segue no bosque. Antes dela, o rei pediu brandura com o jovem Absalão a Joabe, a Abisai e a Itai.",
+    "keyword": "carvalho",
+    "keywordGloss": "É a árvore em que a cabeça de Absalão fica presa, ainda vivo, quando Joabe o fere.",
+    "focusQuestion": "O que você faz quando uma ordem clara entra em conflito com o que parece urgente?",
+    "reflectionPrompts": [
+      "Preso no carvalho",
+      "A ordem de guardar",
+      "A fuga de Israel"
+    ],
+    "facts": [
+      {
+        "text": "A cabeça de Absalão ficou presa, e ele ficou pendurado.",
+        "evidenceRef": "2 Samuel 18:9",
+        "evidenceSpan": "sua cabeça ficou presa"
+      },
+      {
+        "text": "O mulo que Absalão montava seguiu adiante.",
+        "evidenceRef": "2 Samuel 18:9",
+        "evidenceSpan": "o mulo que montava seguiu adiante"
+      },
+      {
+        "text": "Um homem viu a cena e avisou a Joabe.",
+        "evidenceRef": "2 Samuel 18:10",
+        "evidenceSpan": "avisou a Joabe"
+      },
+      {
+        "text": "O rei tinha ordenado que guardassem o jovem Absalão.",
+        "evidenceRef": "2 Samuel 18:12",
+        "evidenceSpan": "Guardem, cada um de vocês, o jovem Absalão"
+      },
+      {
+        "text": "Joabe cravou três dardos no coração de Absalão.",
+        "evidenceRef": "2 Samuel 18:14",
+        "evidenceSpan": "os cravou no coração de Absalão"
+      },
+      {
+        "text": "Todo o Israel fugiu, cada um para a sua casa.",
+        "evidenceRef": "2 Samuel 18:17",
+        "evidenceSpan": "todo o Israel fugiu, cada um para sua casa"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "carvalho",
+        "gloss": "A árvore do bosque em que Absalão fica preso entre o céu e a terra."
+      },
+      {
+        "term": "dardos",
+        "gloss": "As três armas que Joabe crava no coração de Absalão ainda vivo."
+      },
+      {
+        "term": "Guardem",
+        "gloss": "A ordem do rei, citada pelo mensageiro, de poupar o jovem Absalão."
+      }
+    ],
+    "structure": [
+      { "label": "Absalão fica preso no carvalho", "evidenceRef": "2 Samuel 18:9–10" },
+      { "label": "O mensageiro recusa feri-lo", "evidenceRef": "2 Samuel 18:11–13" },
+      { "label": "Joabe fere e os jovens matam", "evidenceRef": "2 Samuel 18:14–15" },
+      { "label": "A perseguição cessa e Israel foge", "evidenceRef": "2 Samuel 18:16–17" }
+    ],
+    "relations": [
+      {
+        "kind": "contraste",
+        "text": "Joabe oferece prata, mas o mensageiro recusa ferir o filho do rei.",
+        "marker": "porém",
+        "evidenceRef": "2 Samuel 18:12"
+      },
+      {
+        "kind": "resultado",
+        "text": "Joabe toca a trombeta e o povo deixa de perseguir Israel.",
+        "marker": "Então",
+        "evidenceRef": "2 Samuel 18:16"
+      },
+      {
+        "kind": "sequência",
+        "text": "A cabeça fica presa, o mulo segue, e Absalão permanece pendurado.",
+        "marker": null,
+        "evidenceRef": "2 Samuel 18:9"
+      }
+    ],
+    "crossRefs": [
+      { "ref": "Provérbios 16:18", "bridge": "A altivez precede a queda" },
+      { "ref": "2 Samuel 17:14", "bridge": "O mal previsto alcança Absalão" },
+      { "ref": "2 Samuel 18:5", "bridge": "A ordem de poupar o filho" }
+    ],
+    "misreadings": [
+      {
+        "text": "Joabe cumpre a ordem do rei ao ferir Absalão.",
+        "why": "O mensageiro lembra que o rei mandou guardar o jovem. Joabe fere assim mesmo."
+      },
+      {
+        "text": "Absalão desce do mulo e se entrega aos homens de Davi.",
+        "why": "A cabeça fica presa, o mulo segue adiante, e ele permanece pendurado vivo."
+      },
+      {
+        "text": "A batalha continua depois da morte de Absalão.",
+        "why": "Joabe toca a trombeta, o povo cessa a perseguição, e Israel foge para casa."
+      }
+    ],
+    "centralInsight": "A revolta termina no bosque: o filho do rei cai, e Israel foge.",
+    "anchorQuestion": "O que aconteceu com Absalão no carvalho, e o que Israel fez depois?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "Joabe prometeu mil moedas a quem ferisse Absalão no carvalho.",
+      "verseRef": "2 Samuel 18:11",
+      "correctOptionId": "false",
+      "evidenceSpan": "dez moedas de prata",
+      "feedbackCorrect": "A oferta de Joabe é de dez moedas de prata e um cinto, não de mil.",
+      "feedbackWrong": {
+        "true": "Mil moedas é a hipótese do mensageiro. Joabe ofereceu dez e um cinto."
+      },
+      "hint": "Olhe o número da oferta de Joabe nesta fala.",
+      "learningObjective": "Observar quanto Joabe ofereceu a quem ferisse Absalão.",
+      "evidence": ["2 Samuel 18:11"]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 18:9, toque onde a cabeça de Absalão ficou presa.",
+      "verseRef": "2 Samuel 18:9",
+      "options": [
+        { "id": "a", "text": "um mulo" },
+        { "id": "b", "text": "os homens" },
+        { "id": "c", "text": "grande carvalho" }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "ramos espessos de um grande carvalho",
+      "feedbackCorrect": "A cabeça ficou presa nos ramos espessos de um grande carvalho.",
+      "feedbackWrong": {
+        "a": "O mulo é o que ele montava, e esse animal segue adiante.",
+        "b": "Os homens são quem ele encontra, não o lugar da prisão."
+      },
+      "hint": "Procure o que está acima dele quando a montaria segue.",
+      "learningObjective": "Identificar onde a cabeça de Absalão ficou presa.",
+      "evidence": ["2 Samuel 18:9"]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "O que o homem disse a Joabe?",
+      "verseRef": "2 Samuel 18:10",
+      "options": [
+        { "id": "a", "text": "Viu o rei entrar no bosque" },
+        { "id": "b", "text": "Viu Absalão preso na árvore" },
+        { "id": "c", "text": "Viu o animal cair com ele" },
+        { "id": "d", "text": "Viu Joabe soltar o rapaz" }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "Vi Absalão pendurado em um carvalho",
+      "feedbackCorrect": "Ele avisa que viu Absalão pendurado em um carvalho.",
+      "feedbackWrong": {
+        "a": "O rei não entra neste aviso. O recado é sobre Absalão preso.",
+        "c": "O animal não cai no recado. Absalão é que está pendurado.",
+        "d": "Joabe não solta ninguém aqui. O homem só conta o que viu."
+      },
+      "hint": "Leia o recado curto que ele dá a Joabe.",
+      "learningObjective": "Observar o que o mensageiro contou a Joabe.",
+      "evidence": ["2 Samuel 18:10"]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte 2 Samuel 18:9 na ordem do texto.",
+      "verseRef": "2 Samuel 18:9",
+      "options": [
+        { "id": "a", "text": "Absalão, montado em um mulo, encontrou-se com os homens de Davi" },
+        { "id": "b", "text": "sua cabeça ficou presa" },
+        { "id": "c", "text": "ele ficou pendurado entre o céu e a terra" }
+      ],
+      "correctOrder": ["a", "b", "c"],
+      "evidenceSpan": "ele ficou pendurado entre o céu e a terra",
+      "feedbackCorrect": "Ele encontra os homens, a cabeça prende, e o corpo fica pendurado.",
+      "feedbackWrong": {
+        "default": "O encontro vem antes da cabeça presa, e o corpo pendurado vem depois."
+      },
+      "hint": "O mulo segue; a cabeça de Absalão prende e ele fica no ar.",
+      "learningObjective": "Reconhecer a sequência de 2 Samuel 18:9.",
+      "evidence": ["2 Samuel 18:9"]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 18:9, como Absalão ficou entre o céu e a terra?",
+      "verseRef": "2 Samuel 18:9",
+      "options": [
+        { "id": "a", "text": "sentado" },
+        { "id": "b", "text": "pendurado" },
+        { "id": "c", "text": "escondido" }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "ficou pendurado entre o céu e a terra",
+      "feedbackCorrect": "Ele ficou pendurado entre o céu e a terra, e o mulo seguiu.",
+      "feedbackWrong": {
+        "a": "Não está sentado. O corpo fica suspenso depois que a montaria segue.",
+        "c": "Não é um esconderijo. A cabeça prendeu e ele ficou no alto."
+      },
+      "hint": "Note a posição dele depois que a montaria segue sem ele.",
+      "learningObjective": "Lembrar como Absalão ficou entre o céu e a terra.",
+      "evidence": ["2 Samuel 18:9"]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "Diante disso, o que 2 Samuel 18:10 mostra?",
+      "verseRef": "2 Samuel 18:10",
+      "passageA": { "ref": "2 Samuel 18:10" },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "A cabeça de Absalão prendeu nos ramos e a montaria seguiu sem ele."
+      },
+      "options": [
+        { "id": "a", "text": "Joabe já feriu o rapaz" },
+        { "id": "b", "text": "Um homem avisa Joabe do que viu" },
+        { "id": "c", "text": "O rei solta o filho no ato" }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "avisou a Joabe",
+      "feedbackCorrect": "Um homem vê a cena e avisa Joabe de que Absalão está pendurado.",
+      "feedbackWrong": {
+        "a": "Neste versículo ninguém fere. Alguém apenas conta o que viu.",
+        "c": "O rei não aparece. Quem age é o homem que avisa Joabe."
+      },
+      "hint": "Leia quem fala e a quem a cena é contada.",
+      "learningObjective": "Ligar a prisão no carvalho ao aviso que chega a Joabe.",
+      "evidence": ["2 Samuel 18:10"]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "Joabe oferece prata porque o rei tinha mandado ferir Absalão.",
+      "verseRef": "2 Samuel 18:11–12",
+      "correctOptionId": "false",
+      "evidenceSpan": "Guardem, cada um de vocês, o jovem Absalão",
+      "feedbackCorrect": "A prata é oferta de Joabe. A ordem do rei era guardar o jovem.",
+      "feedbackWrong": {
+        "true": "O rei não mandou ferir. O homem cita a ordem de guardar Absalão."
+      },
+      "hint": "Compare a oferta de prata com a ordem que o homem cita.",
+      "learningObjective": "Compreender o contraste entre a oferta de Joabe e a ordem do rei.",
+      "evidence": ["2 Samuel 18:11–12"]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 18:14, toque quantos dardos Joabe cravou em Absalão.",
+      "verseRef": "2 Samuel 18:14",
+      "options": [
+        { "id": "a", "text": "coração" },
+        { "id": "b", "text": "três dardos" },
+        { "id": "c", "text": "tempo" }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "tomou três dardos",
+      "feedbackCorrect": "Joabe tomou três dardos e os cravou no coração de Absalão.",
+      "feedbackWrong": {
+        "a": "O coração é o lugar do golpe, não a quantidade do que ele toma.",
+        "c": "Tempo é o que ele não quer perder na conversa, não o que crava."
+      },
+      "hint": "Siga o gesto de Joabe depois que ele corta a conversa.",
+      "learningObjective": "Identificar quantos dardos Joabe usou contra Absalão.",
+      "evidence": ["2 Samuel 18:14"]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "Por que o mensageiro não feriu Absalão no carvalho?",
+      "verseRef": "2 Samuel 18:12",
+      "options": [
+        { "id": "a", "text": "Ele não tinha visto o rapaz preso" },
+        { "id": "b", "text": "O rei mandou guardar o jovem" },
+        { "id": "c", "text": "Joabe já tinha tocado o sinal" },
+        { "id": "d", "text": "A montaria ainda o carregava" }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "Guardem, cada um de vocês, o jovem Absalão",
+      "feedbackCorrect": "Ele não estende a mão porque o rei mandou guardar o jovem.",
+      "feedbackWrong": {
+        "a": "Ele viu Absalão e avisou Joabe. A recusa vem da ordem do rei.",
+        "c": "O sinal vem depois da morte, não como motivo desta recusa.",
+        "d": "A montaria já tinha seguido. O motivo é a ordem de guardar."
+      },
+      "hint": "Leia a ordem que o homem diz ter ouvido do rei.",
+      "learningObjective": "Relacionar a recusa do mensageiro com a ordem de guardar Absalão.",
+      "evidence": ["2 Samuel 18:12"]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como Joabe passa da conversa ao golpe em 2 Samuel 18:14–15?",
+      "verseRef": "2 Samuel 18:14–15",
+      "options": [
+        { "id": "a", "text": "Joabe corta a conversa" },
+        { "id": "b", "text": "Os golpes entram no peito" },
+        { "id": "c", "text": "Os jovens cercam e matam" }
+      ],
+      "correctOrder": ["a", "b", "c"],
+      "evidenceSpan": "os cravou no coração de Absalão",
+      "feedbackCorrect": "Joabe corta a fala, crava os golpes, e os jovens cercam e matam.",
+      "feedbackWrong": {
+        "default": "Os golpes no peito ficam entre o corte da conversa e o cerco dos jovens."
+      },
+      "hint": "Note o contraste entre a conversa e o gesto que a substitui.",
+      "learningObjective": "Compreender o movimento da prisão de Absalão até o fim da luta.",
+      "evidence": ["2 Samuel 18:14–15"]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 18:16, o que Joabe tocou para o povo cessar a perseguição?",
+      "verseRef": "2 Samuel 18:16",
+      "options": [
+        { "id": "a", "text": "harpa" },
+        { "id": "b", "text": "porta" },
+        { "id": "c", "text": "trombeta" }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "Joabe tocou a trombeta",
+      "feedbackCorrect": "Joabe tocou a trombeta, e o povo cessou de perseguir Israel.",
+      "feedbackWrong": {
+        "a": "Não é instrumento de festa. O sinal que faz o povo parar é outro.",
+        "b": "Porta não cabe no gesto. Ele faz soar um sinal de guerra."
+      },
+      "hint": "Procure o que Joabe faz soar para frear o povo.",
+      "learningObjective": "Lembrar o sinal com que Joabe interrompe a perseguição.",
+      "evidence": ["2 Samuel 18:16"]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 18:9 a Provérbios 16:18?",
+      "verseRef": "2 Samuel 18:9",
+      "passageA": { "ref": "2 Samuel 18:9" },
+      "passageB": { "ref": "Provérbios 16:18" },
+      "options": [
+        { "id": "a", "text": "O mulo salva o fugitivo" },
+        { "id": "b", "text": "A altivez termina em queda" },
+        { "id": "c", "text": "A árvore esconde o rei" }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "ficou pendurado entre o céu e a terra",
+      "feedbackCorrect": "A revolta que se exaltou termina com o filho do rei preso e caído.",
+      "feedbackWrong": {
+        "a": "O mulo não o salva. Segue e o deixa preso.",
+        "c": "A árvore não esconde o rei. Retém o filho que se levantou contra ele."
+      },
+      "hint": "Compare o desfecho de quem se exalta.",
+      "learningObjective": "Relacionar a queda de Absalão no carvalho com a altivez que precede a ruína.",
+      "evidence": ["2 Samuel 18:9", "Provérbios 16:18"]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "A perseguição cessa e Israel se dispersa, cada um para a sua casa.",
+      "verseRef": "2 Samuel 18:16–17",
+      "correctOptionId": "true",
+      "evidenceSpan": "todo o Israel fugiu, cada um para sua casa",
+      "feedbackCorrect": "O povo para de perseguir, e Israel foge, cada um para a sua casa.",
+      "feedbackWrong": {
+        "false": "O texto mostra as duas coisas. A perseguição cessa, e Israel foge para casa."
+      },
+      "hint": "Veja o que o povo faz quando a perseguição é interrompida.",
+      "learningObjective": "Reconhecer que a morte de Absalão encerra a perseguição e dispersa Israel.",
+      "evidence": ["2 Samuel 18:16–17"]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 18:17, toque o que levantaram sobre o corpo de Absalão.",
+      "verseRef": "2 Samuel 18:17",
+      "options": [
+        { "id": "a", "text": "grande cova" },
+        { "id": "b", "text": "sua casa" },
+        { "id": "c", "text": "montão de pedras" }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "um mui grande montão de pedras",
+      "feedbackCorrect": "Levantaram sobre ele um grande montão de pedras, no bosque.",
+      "feedbackWrong": {
+        "a": "A cova é onde o lançam. O que levantam por cima é outra coisa.",
+        "b": "A casa é o destino de quem foge, não o que põem sobre o corpo."
+      },
+      "hint": "Veja o que fica por cima dele no bosque.",
+      "learningObjective": "Identificar o que foi levantado sobre Absalão.",
+      "evidence": ["2 Samuel 18:17"]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "O que 2 Samuel 18:12 sustenta sobre a ordem do rei?",
+      "verseRef": "2 Samuel 18:12",
+      "options": [
+        { "id": "a", "text": "Matar o filho se houvesse prata" },
+        { "id": "b", "text": "Deixar Joabe decidir no bosque" },
+        { "id": "c", "text": "Guardar o jovem e não feri-lo" },
+        { "id": "d", "text": "Esconder depois o caso do rei" }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "Guardem, cada um de vocês, o jovem Absalão",
+      "feedbackCorrect": "A ordem citada é guardar o jovem, não ferir o filho do rei.",
+      "feedbackWrong": {
+        "a": "A prata é oferta de Joabe. O homem diz que nem mil moedas o fariam ferir.",
+        "b": "A ordem não entrega a decisão a Joabe. Manda guardar o jovem.",
+        "d": "O homem diz o contrário. Nada ficaria oculto ao rei."
+      },
+      "hint": "Leia a frase que o homem diz ter ouvido do rei.",
+      "learningObjective": "Interpretar a ordem do rei como guarda do filho, não como licença para ferir.",
+      "evidence": ["2 Samuel 18:12"]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Qual lógica leva a revolta ao fim no bosque?",
+      "verseRef": "2 Samuel 18:17",
+      "options": [
+        { "id": "a", "text": "O filho fica retido na árvore" },
+        { "id": "b", "text": "A ordem de poupar é rompida" },
+        { "id": "c", "text": "Quem seguia a revolta se dispersa" }
+      ],
+      "correctOrder": ["a", "b", "c"],
+      "evidenceSpan": "todo o Israel fugiu, cada um para sua casa",
+      "feedbackCorrect": "O filho fica retido, a ordem de poupar é rompida, e Israel se dispersa.",
+      "feedbackWrong": {
+        "default": "Romper a ordem fica entre o filho retido e a dispersão de quem o seguia."
+      },
+      "hint": "Pense em como uma desobediência muda o rumo de uma luta.",
+      "learningObjective": "Interpretar o fim da revolta como queda do filho e fuga de Israel.",
+      "evidence": ["2 Samuel 18:17"]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 18:14, em que estado Absalão ainda se encontrava no carvalho?",
+      "verseRef": "2 Samuel 18:14",
+      "options": [
+        { "id": "a", "text": "morto" },
+        { "id": "b", "text": "livre" },
+        { "id": "c", "text": "vivo" }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "que ainda se encontrava vivo",
+      "feedbackCorrect": "Absalão ainda estava vivo no carvalho quando Joabe cravou os dardos.",
+      "feedbackWrong": {
+        "a": "A morte vem no versículo seguinte. Aqui ele ainda se encontrava vivo.",
+        "b": "Não está livre. Está preso no carvalho e ainda com vida."
+      },
+      "hint": "Leia o estado dele no meio da árvore quando os dardos chegam.",
+      "learningObjective": "Lembrar que Absalão ainda estava vivo quando Joabe o feriu.",
+      "evidence": ["2 Samuel 18:14"]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 18:14 a 2 Samuel 17:14?",
+      "verseRef": "2 Samuel 18:14",
+      "passageA": { "ref": "2 Samuel 18:14" },
+      "passageB": { "ref": "2 Samuel 17:14" },
+      "options": [
+        { "id": "a", "text": "Husai fere o filho do rei" },
+        { "id": "b", "text": "Aitofel poupa o jovem" },
+        { "id": "c", "text": "O mal chega sobre Absalão" }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "os cravou no coração de Absalão",
+      "feedbackCorrect": "O mal que o Senhor ordenara sobre Absalão chega quando Joabe o fere.",
+      "feedbackWrong": {
+        "a": "Quem fere é Joabe, não Husai.",
+        "b": "Aitofel não poupa o jovem neste desenlace."
+      },
+      "hint": "Leia o fim que o texto anterior já tinha marcado.",
+      "learningObjective": "Ligar o golpe de Joabe ao mal que o Senhor ordenara sobre Absalão.",
+      "evidence": ["2 Samuel 18:14", "2 Samuel 17:14"]
+    }
+  ]
+}

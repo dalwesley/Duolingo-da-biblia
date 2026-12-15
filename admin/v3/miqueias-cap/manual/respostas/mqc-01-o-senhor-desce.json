@@ -177,7 +177,7 @@
       "verseRef": "Miqueias 1:2",
       "evidenceSpan": "o Senhor, desde o seu santo templo",
       "feedbackCorrect": "Ele é testemunha desde o seu santo templo.",
-      "hint": "Veja o fim do versículo.",
+      "hint": "A testemunha fala a partir do lugar santo.",
       "learningObjective": "Observar a origem da testemunha divina.",
       "evidence": ["Miqueias 1:2"],
       "options": [
@@ -282,7 +282,7 @@
       "verseRef": "Miqueias 1:3",
       "evidenceSpan": "Porque eis que o Senhor sai",
       "feedbackCorrect": "\"Porque\" introduz a razão: o Senhor sai e desce.",
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "A conjunção que explica a saída do lugar.",
       "learningObjective": "Reconhecer o marcador de causa em 1:3.",
       "evidence": ["Miqueias 1:3"],
       "options": [
@@ -394,7 +394,7 @@
       "feedbackWrong": {
         "false": "Releia 1:9: a ferida se espalhou até Judá e Jerusalém."
       },
-      "hint": "Veja até onde a ferida se espalha em 1:9.",
+      "hint": "O pranto de chacais vem com a porta do povo.",
       "learningObjective": "Interpretar o alcance do juízo além de Samaria.",
       "evidence": ["Miqueias 1:5–9"]
     },
@@ -465,22 +465,22 @@
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em Miqueias 1:5, que palavra nomeia a culpa de Jacó?",
+      "question": "Em Miqueias 1:5, que cidade responde pelos altos de Judá?",
       "verseRef": "Miqueias 1:5",
       "evidenceSpan": "por causa da transgressão de Jacó",
-      "feedbackCorrect": "A palavra que carrega a culpa é transgressão.",
-      "hint": "É o substantivo logo após \"por causa da\".",
+      "feedbackCorrect": "Jerusalém é a cidade dos altos de Judá.",
+      "hint": "A cidade dos altos, não a capital de Jacó.",
       "learningObjective": "Lembrar o termo teológico da culpa de Jacó.",
       "evidence": ["Miqueias 1:5"],
       "options": [
-        { "id": "a", "text": "vitória" },
-        { "id": "b", "text": "transgressão" },
-        { "id": "c", "text": "paz" }
+        { "id": "a", "text": "Samaria" },
+        { "id": "b", "text": "Jerusalém" },
+        { "id": "c", "text": "Tiro" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Vitória\" não nomeia a culpa em 1:5.",
-        "c": "\"Paz\" não aparece como causa em 1:5."
+        "a": "Samaria responde pela culpa de Jacó, não pelos altos.",
+        "c": "Tiro não aparece em 1:5."
       }
     },
     {

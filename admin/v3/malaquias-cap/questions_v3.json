@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "filho"
-      },
-      {
-        "id": "b",
         "text": "servo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sacerdotes"
+      },
+      {
+        "id": "c",
+        "text": "filho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ó sacerdotes que desprezam o meu nome",
     "feedbackCorrect": "A acusação cai sobre os sacerdotes, não sobre um filho ou um servo genérico.",
     "feedbackWrong": {
-      "a": "\"Filho\" entra na comparação; quem é acusado são os sacerdotes.",
-      "b": "\"Servo\" ilustra o respeito devido; os acusados são os sacerdotes."
+      "a": "\"Servo\" ilustra o respeito devido; os acusados são os sacerdotes.",
+      "c": "\"Filho\" entra na comparação; quem é acusado são os sacerdotes."
     },
     "hint": "Procure o vocativo depois de \"diz o Senhor\".",
     "learningObjective": "Identificar os destinatários da acusação.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Animais comprados do governador"
-      },
-      {
-        "id": "b",
-        "text": "Somente cordeiros primogênitos"
-      },
-      {
-        "id": "c",
         "text": "Um animal cego, coxo ou enfermo"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O melhor do rebanho, sem defeito"
+      },
+      {
+        "id": "c",
+        "text": "Animais comprados do governador"
+      },
+      {
+        "id": "d",
+        "text": "Somente cordeiros primogênitos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "trazem um animal cego para sacrificar",
     "feedbackCorrect": "O texto lista cego, coxo e enfermo: ofertas ruins no altar.",
     "feedbackWrong": {
-      "a": "O governador aparece como quem não aceitaria tal oferta.",
-      "b": "Não há menção a primogênitos neste versículo.",
-      "d": "O texto denuncia o contrário: trazem o defeituoso."
+      "b": "O texto denuncia o contrário: trazem o defeituoso.",
+      "c": "O governador aparece como quem não aceitaria tal oferta.",
+      "d": "Não há menção a primogênitos neste versículo."
     },
     "hint": "Leia os animais citados na pergunta do Senhor.",
     "learningObjective": "Observar a qualidade das ofertas trazidas.",
@@ -179,23 +179,23 @@
     "options": [
       {
         "id": "a",
-        "text": "desprezível"
+        "text": "eterna"
       },
       {
         "id": "b",
-        "text": "eterna"
+        "text": "desprezível"
       },
       {
         "id": "c",
         "text": "santa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a mesa do SENHOR é desprezível",
     "feedbackCorrect": "Eles afirmam que a mesa do Senhor é desprezível: aí está o desprezo do nome.",
     "feedbackWrong": {
-      "b": "Não há \"eterna\" neste versículo; a palavra é desprezível.",
+      "a": "Não há \"eterna\" neste versículo; a palavra é desprezível.",
       "c": "O texto não chama a mesa de santa; chama de desprezível."
     },
     "hint": "Veja a afirmação com que o Senhor responde à pergunta deles.",
@@ -231,11 +231,11 @@
       },
       {
         "id": "b",
-        "text": "Liberdade para qualquer oferta"
+        "text": "Culto sem relação com Deus"
       },
       {
         "id": "c",
-        "text": "Culto sem relação com Deus"
+        "text": "Liberdade para qualquer oferta"
       }
     ],
     "correctOptionId": "a",
@@ -243,8 +243,8 @@
     "evidenceSpan": "onde está a minha honra",
     "feedbackCorrect": "Se ele é Pai e Senhor, a pergunta é pela honra e pelo respeito.",
     "feedbackWrong": {
-      "b": "A honra pedida exclui ofertas que desprezam o nome.",
-      "c": "O texto parte da relação pai–filho e senhor–servo."
+      "b": "O texto parte da relação pai–filho e senhor–servo.",
+      "c": "A honra pedida exclui ofertas que desprezam o nome."
     },
     "hint": "Veja as duas perguntas do Senhor no versículo.",
     "learningObjective": "Ligar Malaquias 1:6 à exigência de honra.",
@@ -302,24 +302,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "fruto"
       },
       {
         "id": "b",
-        "text": "mesa"
+        "text": "Mas"
       },
       {
         "id": "c",
-        "text": "fruto"
+        "text": "mesa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas vocês a profanam",
     "feedbackCorrect": "\"Mas\" vira a página: o nome é grande, porém vocês profanam.",
     "feedbackWrong": {
-      "b": "\"Mesa\" é o objeto da profanação, não o marcador do contraste.",
-      "c": "\"Fruto\" descreve a oferta; o contraste começa com \"Mas\"."
+      "a": "\"Fruto\" descreve a oferta; o contraste começa com \"Mas\".",
+      "c": "\"Mesa\" é o objeto da profanação, não o marcador do contraste."
     },
     "hint": "Procure a palavra curta no início do versículo.",
     "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -342,11 +342,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O governador decide o que Deus aceita"
+        "text": "O Senhor aceita o coxo se houver fervor"
       },
       {
         "id": "b",
-        "text": "O Senhor aceita o coxo se houver fervor"
+        "text": "O governador decide o que Deus aceita"
       },
       {
         "id": "c",
@@ -362,8 +362,8 @@
     "evidenceSpan": "nem aceitarei da sua mão a oferta",
     "feedbackCorrect": "Depois de denunciar o coxo e o enfermo, o Senhor diz que não aceitará a oferta.",
     "feedbackWrong": {
-      "a": "O governador é comparação; quem rejeita é o Senhor.",
-      "b": "O texto não fala de fervor; fala de rejeição da oferta da mão deles.",
+      "a": "O texto não fala de fervor; fala de rejeição da oferta da mão deles.",
+      "b": "O governador é comparação; quem rejeita é o Senhor.",
       "c": "Acender o fogo inutilmente é criticado, não recomendado."
     },
     "hint": "Veja o que o Senhor diz sobre prazer e oferta em 1:10.",
@@ -481,24 +481,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o governador julga"
+        "text": "Qualquer animal serve"
       },
       {
         "id": "b",
-        "text": "Animal sem defeito"
+        "text": "Só o governador julga"
       },
       {
         "id": "c",
-        "text": "Qualquer animal serve"
+        "text": "Animal sem defeito"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "quando oferecem o coxo ou o enfermo",
     "feedbackCorrect": "A lei pedia oferta sem defeito; Malaquias denuncia o contrário.",
     "feedbackWrong": {
-      "a": "Quem define a oferta aceitável é o Senhor, não o governador.",
-      "c": "Os dois textos rejeitam o defeituoso no altar."
+      "a": "Os dois textos rejeitam o defeituoso no altar.",
+      "b": "Quem define a oferta aceitável é o Senhor, não o governador."
     },
     "hint": "Compare o que cada texto exige do animal.",
     "learningObjective": "Relacionar a denúncia de Malaquias à lei da oferta.",
@@ -561,20 +561,20 @@
       },
       {
         "id": "b",
-        "text": "grande Rei"
+        "text": "rebanho"
       },
       {
         "id": "c",
-        "text": "rebanho"
+        "text": "grande Rei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque eu sou grande Rei",
     "feedbackCorrect": "Ele se apresenta como grande Rei: por isso a oferta defeituosa é insulto.",
     "feedbackWrong": {
       "a": "\"Enganador\" é quem é maldito, não quem o Senhor é.",
-      "c": "\"Rebanho\" é o lugar do animal; a identidade do Senhor vem depois."
+      "b": "\"Rebanho\" é o lugar do animal; a identidade do Senhor vem depois."
     },
     "hint": "Procure o que o Senhor diz de si depois de \"porque\".",
     "learningObjective": "Sustentar com o texto a identidade régia do Senhor.",
@@ -597,7 +597,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Faltar animal bom justifica oferecer o defeituoso"
+        "text": "O Senhor já rejeitou para sempre o culto de Israel"
       },
       {
         "id": "b",
@@ -609,7 +609,7 @@
       },
       {
         "id": "d",
-        "text": "O Senhor já rejeitou para sempre o culto de Israel"
+        "text": "Faltar animal bom justifica oferecer o defeituoso"
       }
     ],
     "correctOptionId": "b",
@@ -617,9 +617,9 @@
     "evidenceSpan": "eu sou grande Rei",
     "feedbackCorrect": "O nome é grande; oferecer o defeituoso é engano contra o grande Rei.",
     "feedbackWrong": {
-      "a": "O enganador tem animal sadio e ainda assim oferece o defeituoso.",
+      "a": "Ele rejeita a oferta ruim, não anula o valor do seu nome.",
       "c": "Desde 1:6–7, mesa e nome estão ligados.",
-      "d": "Ele rejeita a oferta ruim, não anula o valor do seu nome."
+      "d": "O enganador tem animal sadio e ainda assim oferece o defeituoso."
     },
     "hint": "Compare o nome grande com a maldição ao enganador.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -666,7 +666,7 @@
     "feedbackWrong": {
       "default": "Siga a história: Malaquias, 1 Samuel 2:30 e Romanos 12:1."
     },
-    "hint": "Siga a ordem: denúncia, princípio e resposta cristã.",
+    "hint": "O respeito devido ao Pai se mostra no corpo oferecido.",
     "learningObjective": "Ver a honra a Deus como fio que atravessa a Bíblia.",
     "evidence": [
       "Malaquias 1:6",
@@ -742,20 +742,20 @@
       },
       {
         "id": "b",
-        "text": "Honrar quem honra"
+        "text": "Sacerdotes acima de Deus"
       },
       {
         "id": "c",
-        "text": "Sacerdotes acima de Deus"
+        "text": "Honrar quem honra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "onde está a minha honra",
     "feedbackCorrect": "Nos dois textos, a honra a Deus não é opcional para quem serve no culto.",
     "feedbackWrong": {
       "a": "Os dois textos mostram que Deus julga o culto sem honra.",
-      "c": "O Senhor exige honra dos sacerdotes; eles não estão acima dele."
+      "b": "O Senhor exige honra dos sacerdotes; eles não estão acima dele."
     },
     "hint": "Compare o que cada texto diz sobre honrar a Deus.",
     "learningObjective": "Ligar a pergunta de Malaquias ao princípio de 1 Samuel.",
@@ -793,7 +793,7 @@
     "feedbackWrong": {
       "false": "Releia o começo de 2:7: os lábios devem guardar o conhecimento."
     },
-    "hint": "Olhe o começo do versículo.",
+    "hint": "Da boca do sacerdote sai a instrução do mensageiro.",
     "learningObjective": "Observar a tarefa dos lábios do sacerdote.",
     "evidence": [
       "Malaquias 2:7"
@@ -818,20 +818,20 @@
       },
       {
         "id": "b",
-        "text": "instrução"
+        "text": "mensageiro"
       },
       {
         "id": "c",
-        "text": "mensageiro"
+        "text": "instrução"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele é o mensageiro do Senhor dos Exércitos",
     "feedbackCorrect": "O sacerdote é o mensageiro do Senhor dos Exércitos.",
     "feedbackWrong": {
       "a": "\"Conhecimento\" é o que os lábios guardam, não o título do sacerdote.",
-      "b": "\"Instrução\" é o que se busca na boca dele; o título é mensageiro."
+      "c": "\"Instrução\" é o que se busca na boca dele; o título é mensageiro."
     },
     "hint": "Veja o fim do versículo, depois de \"pois\".",
     "learningObjective": "Identificar o título do sacerdote no texto.",
@@ -862,11 +862,11 @@
       },
       {
         "id": "c",
-        "text": "De silêncio e isolamento"
+        "text": "De riqueza e poder"
       },
       {
         "id": "d",
-        "text": "De riqueza e poder"
+        "text": "De silêncio e isolamento"
       }
     ],
     "correctOptionId": "b",
@@ -875,8 +875,8 @@
     "feedbackCorrect": "O pacto foi de vida e de paz, para que Levi temesse o Senhor.",
     "feedbackWrong": {
       "a": "Não há guerra neste pacto; há vida e paz.",
-      "c": "Levi andou com o Senhor; o pacto não é de isolamento.",
-      "d": "O texto fala de vida e paz, não de riqueza."
+      "c": "O texto fala de vida e paz, não de riqueza.",
+      "d": "Levi andou com o Senhor; o pacto não é de isolamento."
     },
     "hint": "Leia as duas palavras que descrevem o pacto.",
     "learningObjective": "Observar o conteúdo do pacto com Levi.",
@@ -944,24 +944,24 @@
     "options": [
       {
         "id": "a",
-        "text": "iniquidade"
+        "text": "verdadeira"
       },
       {
         "id": "b",
-        "text": "injustiça"
+        "text": "iniquidade"
       },
       {
         "id": "c",
-        "text": "verdadeira"
+        "text": "injustiça"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "A verdadeira instrução estava em sua boca",
     "feedbackCorrect": "A verdadeira instrução estava na boca dele; a injustiça não se encontrou nos lábios.",
     "feedbackWrong": {
-      "a": "Ele afastou muitos da iniquidade; não a tinha na boca.",
-      "b": "A injustiça não se encontrou nos lábios; o que estava na boca era a instrução verdadeira."
+      "b": "Ele afastou muitos da iniquidade; não a tinha na boca.",
+      "c": "A injustiça não se encontrou nos lábios; o que estava na boca era a instrução verdadeira."
     },
     "hint": "Leia a primeira frase do versículo.",
     "learningObjective": "Lembrar o que caracterizava a boca de Levi.",
@@ -992,24 +992,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Sacerdócio só ritual"
-      },
-      {
-        "id": "b",
         "text": "Lábios guardam conhecimento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Povo ensina o sacerdote"
+      },
+      {
+        "id": "c",
+        "text": "Sacerdócio só ritual"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os lábios do sacerdote devem guardar o conhecimento",
     "feedbackCorrect": "Os lábios guardam o conhecimento; da boca se busca a instrução.",
     "feedbackWrong": {
-      "a": "O texto enfatiza conhecimento e instrução, não só ritual.",
-      "c": "É da boca do sacerdote que se busca a instrução."
+      "b": "É da boca do sacerdote que se busca a instrução.",
+      "c": "O texto enfatiza conhecimento e instrução, não só ritual."
     },
     "hint": "Veja o que os lábios devem fazer.",
     "learningObjective": "Ligar 2:7 à tarefa de ensinar.",
@@ -1067,24 +1067,24 @@
     "options": [
       {
         "id": "a",
-        "text": "caminho"
-      },
-      {
-        "id": "b",
         "text": "aliança"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "por causa"
+      },
+      {
+        "id": "c",
+        "text": "caminho"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "por causa de sua instrução",
     "feedbackCorrect": "\"Por causa\" liga a instrução deles ao tropeço de muitos.",
     "feedbackWrong": {
-      "a": "\"Caminho\" é de onde se desviaram; a causa do tropeço vem depois.",
-      "b": "\"Aliança\" é o que violaram; a causa marcada é \"por causa\"."
+      "a": "\"Aliança\" é o que violaram; a causa marcada é \"por causa\".",
+      "c": "\"Caminho\" é de onde se desviaram; a causa do tropeço vem depois."
     },
     "hint": "Procure as duas palavras antes de \"de sua instrução\".",
     "learningObjective": "Reconhecer o marcador de causa no texto.",
@@ -1107,11 +1107,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A lei parcial corrije o tropeço do povo"
+        "text": "O Senhor os honra apesar da aliança violada"
       },
       {
         "id": "b",
-        "text": "O Senhor os honra apesar da aliança violada"
+        "text": "A lei parcial corrije o tropeço do povo"
       },
       {
         "id": "c",
@@ -1127,8 +1127,8 @@
     "evidenceSpan": "eu os fiz desprezíveis e indignos diante de todo o povo",
     "feedbackCorrect": "\"Por isso\" liga o desvio ao julgamento: desprezíveis diante do povo.",
     "feedbackWrong": {
-      "a": "A parcialidade na lei é parte da acusação, não a correção.",
-      "b": "O texto diz o contrário: foram feitos desprezíveis.",
+      "a": "O texto diz o contrário: foram feitos desprezíveis.",
+      "b": "A parcialidade na lei é parte da acusação, não a correção.",
       "c": "O julgamento cai sobre os sacerdotes que se desviaram."
     },
     "hint": "Veja a expressão \"Por isso\" no início de 2:9.",
@@ -1175,7 +1175,7 @@
     "feedbackWrong": {
       "default": "Comece pelo mandamento de 2:4; a instrução vem em 2:6–7."
     },
-    "hint": "Siga a ordem: mandamento, pacto, boca fiel.",
+    "hint": "A permanência com Levi pede temor e uma boca que ensina.",
     "learningObjective": "Compreender o movimento do ideal sacerdotal.",
     "evidence": [
       "Malaquias 2:4",
@@ -1199,24 +1199,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Talvez"
+        "text": "também"
       },
       {
         "id": "b",
-        "text": "Porém"
+        "text": "talvez"
       },
       {
         "id": "c",
-        "text": "também"
+        "text": "porém"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Por isso, também eu os fiz desprezíveis",
     "feedbackCorrect": "\"Também\" marca a resposta do Senhor: ele os fez desprezíveis.",
     "feedbackWrong": {
-      "a": "Não há dúvida no texto; o Senhor age.",
-      "b": "O marcador de resultado aqui é \"Por isso, também\", não \"Porém\"."
+      "b": "Não há dúvida no texto; o Senhor age.",
+      "c": "O marcador aqui é \"Por isso, também\", não \"porém\"."
     },
     "hint": "Veja a palavra depois de \"Por isso,\" no início.",
     "learningObjective": "Compreender o marcador do julgamento.",
@@ -1247,24 +1247,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Ensinar os juízos"
+        "text": "Guardar só o templo"
       },
       {
         "id": "b",
-        "text": "Silêncio dos lábios"
+        "text": "Ensinar os juízos"
       },
       {
         "id": "c",
-        "text": "Guardar só o templo"
+        "text": "Silêncio dos lábios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "da sua boca devem buscar a instrução",
     "feedbackCorrect": "Nos dois textos, Levi ensina: juízos, conhecimento e instrução.",
     "feedbackWrong": {
-      "b": "Os lábios devem guardar e transmitir, não calar.",
-      "c": "O foco é ensinar, não só cuidar do prédio."
+      "a": "O foco é ensinar, não só cuidar do prédio.",
+      "c": "Os lábios devem guardar e transmitir, não calar."
     },
     "hint": "Compare a tarefa de ensinar em cada texto.",
     "learningObjective": "Relacionar o mensageiro de Malaquias à bênção de Levi.",
@@ -1323,7 +1323,7 @@
     "options": [
       {
         "id": "a",
-        "text": "lábios"
+        "text": "conhecimento"
       },
       {
         "id": "b",
@@ -1331,16 +1331,16 @@
       },
       {
         "id": "c",
-        "text": "conhecimento"
+        "text": "lábios"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os lábios do sacerdote devem guardar o conhecimento",
     "feedbackCorrect": "Guardar o conhecimento sustenta o ofício de mensageiro do Senhor.",
     "feedbackWrong": {
-      "a": "\"Lábios\" são quem guarda; o que se guarda é o conhecimento.",
-      "b": "\"Buscar\" é o que o povo faz na boca do sacerdote."
+      "b": "\"Buscar\" é o que o povo faz na boca do sacerdote.",
+      "c": "\"Lábios\" são quem guarda; o que se guarda é o conhecimento."
     },
     "hint": "Veja o objeto do verbo \"guardar\".",
     "learningObjective": "Sustentar com o texto a tarefa de guardar o conhecimento.",
@@ -1363,11 +1363,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O ensino é opcional; só o ritual importa"
+        "text": "O povo tropeça sem ligação com os sacerdotes"
       },
       {
         "id": "b",
-        "text": "O povo tropeça sem ligação com os sacerdotes"
+        "text": "Sem fidelidade do mensageiro, o povo tropeça"
       },
       {
         "id": "c",
@@ -1375,17 +1375,17 @@
       },
       {
         "id": "d",
-        "text": "Sem fidelidade do mensageiro, o povo tropeça"
+        "text": "O ensino é opcional; só o ritual importa"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "fizeram muitos tropeçarem; violaram a aliança de Levi",
     "feedbackCorrect": "Instrução torta e aliança violada fazem o povo cair.",
     "feedbackWrong": {
-      "a": "O texto centra conhecimento e instrução nos lábios.",
-      "b": "O tropeço vem \"por causa de sua instrução\".",
-      "c": "A parcialidade é motivo de desprezo, não de honra."
+      "a": "O tropeço vem \"por causa de sua instrução\".",
+      "c": "A parcialidade é motivo de desprezo, não de honra.",
+      "d": "O texto centra conhecimento e instrução nos lábios."
     },
     "hint": "Una o ideal de 2:7 ao resultado de 2:8–9.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -1431,7 +1431,7 @@
     "feedbackWrong": {
       "default": "Siga a história: Deuteronômio, Malaquias e Tiago."
     },
-    "hint": "Siga a ordem: lei, profeta e carta.",
+    "hint": "Quem guarda a instrução será medido com mais rigor.",
     "learningObjective": "Ver o ensino fiel como fio bíblico.",
     "evidence": [
       "Deuteronômio 33:10",
@@ -1459,20 +1459,20 @@
       },
       {
         "id": "b",
-        "text": "templo"
+        "text": "aliança"
       },
       {
         "id": "c",
-        "text": "aliança"
+        "text": "templo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "violaram a aliança de Levi",
     "feedbackCorrect": "Violaram a aliança de Levi: o pacto de vida e paz foi quebrado.",
     "feedbackWrong": {
       "a": "O texto não fala de nação aqui; fala da aliança de Levi.",
-      "b": "Não há \"templo\" neste versículo; a palavra é aliança."
+      "c": "Não há \"templo\" neste versículo; a palavra é aliança."
     },
     "hint": "Veja o que foi violado no fim do versículo.",
     "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -1503,7 +1503,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Prosperidade sem ensino"
+        "text": "Povo sem conhecimento"
       },
       {
         "id": "b",
@@ -1511,16 +1511,16 @@
       },
       {
         "id": "c",
-        "text": "Povo sem conhecimento"
+        "text": "Prosperidade sem ensino"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por causa de sua instrução, fizeram muitos tropeçarem",
     "feedbackCorrect": "Nos dois textos, falta ou distorção do conhecimento destrói o povo.",
     "feedbackWrong": {
-      "a": "O tema é conhecimento e instrução, não prosperidade.",
-      "b": "A aliança violaada traz juízo, não isenção."
+      "b": "A aliança violaada traz juízo, não isenção.",
+      "c": "O tema é conhecimento e instrução, não prosperidade."
     },
     "hint": "Compare o efeito da falta de conhecimento fiel.",
     "learningObjective": "Ligar o tropeço em Malaquias à ruína em Oséias.",
@@ -1619,7 +1619,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque o Senhor não muda"
+        "text": "Porque as nações os protegem"
       },
       {
         "id": "b",
@@ -1631,17 +1631,17 @@
       },
       {
         "id": "d",
-        "text": "Porque as nações os protegem"
+        "text": "Porque o Senhor não muda"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "eu, o Senhor, não mudo; por isso",
     "feedbackCorrect": "O Senhor não muda; por isso Jacó não é consumido.",
     "feedbackWrong": {
+      "a": "Não há proteção das nações neste versículo.",
       "b": "O texto ainda os acusa de roubo nos dízimos.",
-      "c": "A razão dada é a imutabilidade do Senhor.",
-      "d": "Não há proteção das nações neste versículo."
+      "c": "A razão dada é a imutabilidade do Senhor."
     },
     "hint": "Leia a primeira afirmação e o \"por isso\".",
     "learningObjective": "Observar a razão da preservação de Jacó.",
@@ -1713,20 +1713,20 @@
       },
       {
         "id": "b",
-        "text": "Retornem"
+        "text": "Adiem"
       },
       {
         "id": "c",
-        "text": "Adiem"
+        "text": "Retornem"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Retornem para mim, e eu retornarei para vocês",
     "feedbackCorrect": "O chamado é \"Retornem\": voltar ao Senhor que também retorna.",
     "feedbackWrong": {
       "a": "O texto não manda esconder; manda retornar.",
-      "c": "Não há adiamento; o Senhor chama a retornar."
+      "b": "Não há adiamento; o Senhor chama a retornar."
     },
     "hint": "Procure o imperativo no meio do versículo.",
     "learningObjective": "Lembrar o verbo do chamado ao retorno.",
@@ -1757,7 +1757,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Fidelidade nos dízimos"
+        "text": "Culto sem responsabilidade"
       },
       {
         "id": "b",
@@ -1765,16 +1765,16 @@
       },
       {
         "id": "c",
-        "text": "Culto sem responsabilidade"
+        "text": "Fidelidade nos dízimos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
     "feedbackCorrect": "Trazer os dízimos é parte concreta do retorno ao Senhor.",
     "feedbackWrong": {
-      "b": "O Senhor diz \"provai-me nisto\", não bênção sem prova.",
-      "c": "O texto exige ação concreta na casa do tesouro."
+      "a": "O texto exige ação concreta na casa do tesouro.",
+      "b": "O Senhor diz \"provai-me nisto\", não bênção sem prova."
     },
     "hint": "Veja o que deve ser trazido à casa do tesouro.",
     "learningObjective": "Ligar 3:10 à fidelidade do retorno.",
@@ -1832,24 +1832,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "por isso"
       },
       {
         "id": "b",
-        "text": "Porque"
+        "text": "Senhor"
       },
       {
         "id": "c",
-        "text": "por isso"
+        "text": "Porque"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por isso, vocês, ó filhos de Jacó, não serão consumidos",
     "feedbackCorrect": "\"Por isso\" liga a imutabilidade do Senhor à preservação de Jacó.",
     "feedbackWrong": {
-      "a": "\"Senhor\" é quem não muda; o marcador do resultado é \"por isso\".",
-      "b": "\"Porque\" abre a causa; o resultado vem em \"por isso\"."
+      "b": "\"Senhor\" é quem não muda; o marcador do resultado é \"por isso\".",
+      "c": "\"Porque\" abre a causa; o resultado vem em \"por isso\"."
     },
     "hint": "Procure as duas palavras depois do ponto e vírgula.",
     "learningObjective": "Reconhecer o marcador de resultado.",
@@ -1872,28 +1872,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Transfere o dízimo só para as nações"
+        "text": "Responde ao roubo mandando trazer os dízimos"
       },
       {
         "id": "b",
-        "text": "Ignora o roubo e fala só de bênção"
+        "text": "Transfere o dízimo só para as nações"
       },
       {
         "id": "c",
-        "text": "Responde ao roubo com o chamado a trazer os dízimos"
+        "text": "Ignora o roubo e fala só de bênção"
       },
       {
         "id": "d",
         "text": "Anula os dízimos como prática antiga"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
     "feedbackCorrect": "Acusados de roubo nos dízimos, são chamados a trazê-los de volta.",
     "feedbackWrong": {
-      "a": "A casa do tesouro é a do Senhor, no meio do povo.",
-      "b": "A bênção vem depois da ordem de trazer os dízimos.",
+      "b": "A casa do tesouro é a do Senhor, no meio do povo.",
+      "c": "A bênção vem depois da ordem de trazer os dízimos.",
       "d": "O texto reforça os dízimos, não os anula."
     },
     "hint": "Compare o que falta em 3:8 com o que se manda em 3:10.",
@@ -1965,24 +1965,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para"
+        "text": "embora"
       },
       {
         "id": "b",
-        "text": "depois"
+        "text": "para"
       },
       {
         "id": "c",
-        "text": "embora"
+        "text": "depois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que haja mantimento na minha casa",
     "feedbackCorrect": "\"Para\" marca o propósito: haver mantimento na casa do Senhor.",
     "feedbackWrong": {
-      "b": "O texto usa \"para\", não \"depois\".",
-      "c": "Não há concessão; há propósito."
+      "a": "Não há concessão; há propósito.",
+      "c": "O texto usa \"para\", não \"depois\"."
     },
     "hint": "Procure a palavra antes de \"que haja mantimento\".",
     "learningObjective": "Compreender o propósito dos dízimos no texto.",
@@ -2017,11 +2017,11 @@
       },
       {
         "id": "b",
-        "text": "Fim do culto em Judá"
+        "text": "Imposto só aos estrangeiros"
       },
       {
         "id": "c",
-        "text": "Imposto só aos estrangeiros"
+        "text": "Fim do culto em Judá"
       }
     ],
     "correctOptionId": "a",
@@ -2029,8 +2029,8 @@
     "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
     "feedbackCorrect": "Nos dois textos, os dízimos voltam à casa do tesouro.",
     "feedbackWrong": {
-      "b": "Os textos reforçam o cuidado da casa, não o fim do culto.",
-      "c": "O foco é o povo trazer o que é do Senhor."
+      "b": "O foco é o povo trazer o que é do Senhor.",
+      "c": "Os textos reforçam o cuidado da casa, não o fim do culto."
     },
     "hint": "Compare o destino dos dízimos em cada texto.",
     "learningObjective": "Relacionar Malaquias e Neemias sobre os dízimos.",
@@ -2068,7 +2068,7 @@
     "feedbackWrong": {
       "true": "O texto aponta dízimos e ofertas como o ponto do retorno."
     },
-    "hint": "Veja a resposta à pergunta \"Em que devemos retornar?\".",
+    "hint": "O roubo nos dízimos mostra que voltar tem prática.",
     "learningObjective": "Interpretar o retorno como fidelidade concreta.",
     "evidence": [
       "Malaquias 3:8–10"
@@ -2089,24 +2089,24 @@
     "options": [
       {
         "id": "a",
-        "text": "janelas do céu"
+        "text": "mantimento"
       },
       {
         "id": "b",
-        "text": "casa do tesouro"
+        "text": "janelas do céu"
       },
       {
         "id": "c",
-        "text": "mantimento"
+        "text": "casa do tesouro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "abrir as janelas do céu",
     "feedbackCorrect": "As janelas do céu e a bênção sem medida são a promessa após a prova.",
     "feedbackWrong": {
-      "b": "A casa do tesouro é o destino dos dízimos, não a imagem da bênção.",
-      "c": "\"Mantimento\" é o propósito na casa; a bênção abundante está nas janelas."
+      "a": "\"Mantimento\" é o propósito na casa; a bênção abundante está nas janelas.",
+      "c": "A casa do tesouro é o destino dos dízimos, não a imagem da bênção."
     },
     "hint": "Procure o que o Senhor promete abrir.",
     "learningObjective": "Sustentar com o texto a promessa de bênção.",
@@ -2129,7 +2129,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Bênção vem sem qualquer prova de fidelidade"
+        "text": "Voltar inclui fidelidade no que é dele"
       },
       {
         "id": "b",
@@ -2137,21 +2137,21 @@
       },
       {
         "id": "c",
-        "text": "Voltar inclui fidelidade no que é dele"
+        "text": "Retorno é só palavra, sem dízimos"
       },
       {
         "id": "d",
-        "text": "Retorno é só palavra, sem dízimos"
+        "text": "Bênção vem sem qualquer prova de fidelidade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Retornem para mim, e eu retornarei para vocês",
     "feedbackCorrect": "O Senhor não muda; chama a retornar com fidelidade concreta.",
     "feedbackWrong": {
-      "a": "Ele diz \"provai-me nisto\" após trazer os dízimos.",
       "b": "Ele não muda; por isso Jacó não é consumido.",
-      "d": "A resposta ao \"em que retornar\" aponta dízimos e ofertas."
+      "c": "A resposta ao \"em que retornar\" aponta dízimos e ofertas.",
+      "d": "Ele diz \"provai-me nisto\" após trazer os dízimos."
     },
     "hint": "Una a imutabilidade, o chamado e os dízimos.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2197,7 +2197,7 @@
     "feedbackWrong": {
       "default": "Siga: Deuteronômio, Malaquias e 2 Coríntios."
     },
-    "hint": "Siga a ordem: lei, profeta e carta.",
+    "hint": "O tesouro do céu responde a quem enche a casa.",
     "learningObjective": "Ver a provisão de Deus como fio bíblico.",
     "evidence": [
       "Deuteronômio 28:12",
@@ -2269,24 +2269,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Graça abundante de Deus"
-      },
-      {
-        "id": "b",
         "text": "Bênção só para reis"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Escassez como regra final"
+      },
+      {
+        "id": "c",
+        "text": "Graça abundante de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "bênção sem medida",
     "feedbackCorrect": "Os dois textos apontam a generosidade de Deus que sobra para toda boa obra.",
     "feedbackWrong": {
-      "b": "A promessa alcança o povo que prova o Senhor, não só reis.",
-      "c": "Os textos falam de abundância, não de escassez permanente."
+      "a": "A promessa alcança o povo que prova o Senhor, não só reis.",
+      "b": "Os textos falam de abundância, não de escassez permanente."
     },
     "hint": "Compare a abundância prometida em cada texto.",
     "learningObjective": "Ligar as janelas do céu à graça abundante.",
@@ -2324,7 +2324,7 @@
     "feedbackWrong": {
       "false": "Releia 4:2: para vocês que temem, nascerá o sol da justiça."
     },
-    "hint": "Veja o que nasce para os que temem.",
+    "hint": "As asas trazem salvação e o bezerro salta da estrebaria.",
     "learningObjective": "Observar a promessa aos que temem.",
     "evidence": [
       "Malaquias 4:2"
@@ -2385,7 +2385,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A uma fornalha"
+        "text": "A uma noite sem fim"
       },
       {
         "id": "b",
@@ -2393,21 +2393,21 @@
       },
       {
         "id": "c",
-        "text": "A uma brisa suave"
+        "text": "A uma fornalha"
       },
       {
         "id": "d",
-        "text": "A uma noite sem fim"
+        "text": "A uma brisa suave"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vem o dia ardendo como uma fornalha",
     "feedbackCorrect": "O dia vem ardendo como uma fornalha para os arrogantes.",
     "feedbackWrong": {
+      "a": "A imagem é fogo de fornalha, não noite.",
       "b": "Para os arrogantes o dia consome; não é colheita alegre.",
-      "c": "O texto fala de fornalha, não de brisa.",
-      "d": "A imagem é fogo de fornalha, não noite."
+      "d": "O texto fala de fornalha, não de brisa."
     },
     "hint": "Veja a comparação depois de \"ardendo como\".",
     "learningObjective": "Observar a imagem do dia do Senhor.",
@@ -2475,7 +2475,7 @@
     "options": [
       {
         "id": "a",
-        "text": "palha"
+        "text": "rocha"
       },
       {
         "id": "b",
@@ -2483,16 +2483,16 @@
       },
       {
         "id": "c",
-        "text": "rocha"
+        "text": "palha"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "serão como a palha",
     "feedbackCorrect": "Arrogantes e perversos serão como a palha no dia que consome.",
     "feedbackWrong": {
-      "b": "O texto não fala de ouro; fala de palha.",
-      "c": "Não há rocha aqui; a comparação é com a palha."
+      "a": "Não há rocha aqui; a comparação é com a palha.",
+      "b": "O texto não fala de ouro; fala de palha."
     },
     "hint": "Veja a comparação depois de \"serão como\".",
     "learningObjective": "Lembrar a imagem dos arrogantes no dia.",
@@ -2523,23 +2523,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Mesmo destino para todos"
+        "text": "Salvação para quem teme"
       },
       {
         "id": "b",
-        "text": "Salvação para quem teme"
+        "text": "Mesmo destino para todos"
       },
       {
         "id": "c",
         "text": "Fim sem qualquer esperança"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "trazendo salvação em suas asas",
     "feedbackCorrect": "O sol da justiça traz salvação em suas asas para quem teme.",
     "feedbackWrong": {
-      "a": "Há contraste: fornalha para uns, sol para outros.",
+      "b": "Há contraste: fornalha para uns, sol para outros.",
       "c": "Há salvação e salto de alegria no texto."
     },
     "hint": "Veja o que o sol traz em suas asas.",
@@ -2598,26 +2598,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "sol"
       },
       {
         "id": "b",
-        "text": "sol"
+        "text": "Mas"
       },
       {
         "id": "c",
         "text": "asas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas para vocês, que temem o meu nome",
     "feedbackCorrect": "\"Mas\" vira a página: do fogo dos arrogantes ao sol dos que temem.",
     "feedbackWrong": {
-      "b": "\"Sol\" é a promessa; o contraste começa com \"Mas\".",
+      "a": "\"Sol\" é a promessa; o contraste começa com \"Mas\".",
       "c": "\"Asas\" descrevem a salvação; o marcador é \"Mas\"."
     },
-    "hint": "Procure a primeira palavra do versículo.",
+    "hint": "O bezerro solto da estrebaria acompanha as asas.",
     "learningObjective": "Reconhecer o marcador de contraste.",
     "evidence": [
       "Malaquias 4:2"
@@ -2638,28 +2638,28 @@
     "options": [
       {
         "id": "a",
-        "text": "A Lei substitui qualquer envio de profeta"
-      },
-      {
-        "id": "b",
         "text": "Elias é enviado antes, para converter corações"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A maldição já caiu e não pode ser evitada"
+      },
+      {
+        "id": "c",
+        "text": "A Lei substitui qualquer envio de profeta"
       },
       {
         "id": "d",
         "text": "Elias vem depois do Dia, só para celebrar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "antes que venha o grande e terrível Dia do SENHOR",
     "feedbackCorrect": "Elias vem antes do Dia e converte corações para evitar a maldição.",
     "feedbackWrong": {
-      "a": "A Lei deve ser lembrada; Elias ainda é anunciado.",
-      "c": "A conversão existe \"para que eu não venha e fira\".",
+      "b": "A conversão existe \"para que eu não venha e fira\".",
+      "c": "A Lei deve ser lembrada; Elias ainda é anunciado.",
       "d": "O texto diz \"antes\", não depois."
     },
     "hint": "Veja a palavra \"antes\" em 4:5 e o \"para que\" em 4:6.",
@@ -2730,23 +2730,23 @@
     "options": [
       {
         "id": "a",
-        "text": "depois"
+        "text": "antes"
       },
       {
         "id": "b",
-        "text": "antes"
+        "text": "depois"
       },
       {
         "id": "c",
         "text": "durante"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "antes que venha o grande e terrível Dia do SENHOR",
     "feedbackCorrect": "\"Antes\" marca a sequência: Elias vem, e então o Dia.",
     "feedbackWrong": {
-      "a": "O texto não diz depois; diz antes.",
+      "b": "O texto não diz depois; diz antes.",
       "c": "Não é durante o Dia; é antes que ele venha."
     },
     "hint": "Olhe a relação entre o envio e o Dia no versículo.",
@@ -2782,11 +2782,11 @@
       },
       {
         "id": "b",
-        "text": "Dia sem qualquer preparo"
+        "text": "Fim da profecia em Israel"
       },
       {
         "id": "c",
-        "text": "Fim da profecia em Israel"
+        "text": "Dia sem qualquer preparo"
       }
     ],
     "correctOptionId": "a",
@@ -2794,8 +2794,8 @@
     "evidenceSpan": "eu vos envio o profeta Elias",
     "feedbackCorrect": "Lucas lê o envio de Elias no preparo do caminho do Senhor.",
     "feedbackWrong": {
-      "b": "Há enviado antes do Dia; há preparo.",
-      "c": "Os textos anunciam envio e preparo, não o fim da profecia."
+      "b": "Os textos anunciam envio e preparo, não o fim da profecia.",
+      "c": "Há enviado antes do Dia; há preparo."
     },
     "hint": "Compare o enviado e a conversão dos corações.",
     "learningObjective": "Relacionar Elias em Malaquias e em Lucas.",
@@ -2854,11 +2854,11 @@
     "options": [
       {
         "id": "a",
-        "text": "estrebaria"
+        "text": "bezerros"
       },
       {
         "id": "b",
-        "text": "bezerros"
+        "text": "estrebaria"
       },
       {
         "id": "c",
@@ -2870,8 +2870,8 @@
     "evidenceSpan": "trazendo salvação em suas asas",
     "feedbackCorrect": "O sol traz salvação em suas asas: há livramento concreto.",
     "feedbackWrong": {
-      "a": "\"Estrebaria\" fecha a imagem; o que sustenta a leitura é salvação.",
-      "b": "\"Bezerros\" ilustram a alegria; a salvação está antes."
+      "a": "\"Bezerros\" ilustram a alegria; a salvação está antes.",
+      "b": "\"Estrebaria\" fecha a imagem; o que sustenta a leitura é salvação."
     },
     "hint": "Procure o que o sol traz em suas asas.",
     "learningObjective": "Sustentar com o texto a salvação prometida.",
@@ -2894,29 +2894,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Há juízo e salvação, conforme o temor ao nome"
+        "text": "O dia é igual para arrogantes e tementes"
       },
       {
         "id": "b",
-        "text": "O sol da justiça dispensa temer o nome"
-      },
-      {
-        "id": "c",
         "text": "Só existe fornalha, sem qualquer esperança"
       },
       {
+        "id": "c",
+        "text": "Há juízo e salvação, conforme o temor ao nome"
+      },
+      {
         "id": "d",
-        "text": "O dia é igual para arrogantes e tementes"
+        "text": "O sol da justiça dispensa temer o nome"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas para vocês, que temem o meu nome",
     "feedbackCorrect": "Fornalha para os arrogantes; sol da justiça para quem teme.",
     "feedbackWrong": {
-      "b": "A promessa é justamente para quem teme o nome.",
-      "c": "Há salvação e alegria para os que temem.",
-      "d": "O \"Mas\" de 4:2 mostra destinos diferentes."
+      "a": "O \"Mas\" de 4:2 mostra destinos diferentes.",
+      "b": "Há salvação e alegria para os que temem.",
+      "d": "A promessa é justamente para quem teme o nome."
     },
     "hint": "Compare as duas imagens: fornalha e sol.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2962,7 +2962,7 @@
     "feedbackWrong": {
       "default": "Siga: Malaquias, Mateus e Apocalipse."
     },
-    "hint": "Siga a ordem: promessa, preparo e cumprimento.",
+    "hint": "O brilho com asas pede alguém que aplaina a estrada e a alva.",
     "learningObjective": "Ver o sol da justiça no fio da Bíblia.",
     "evidence": [
       "Malaquias 4:2",
@@ -2986,11 +2986,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Horebe"
+        "text": "tempestade"
       },
       {
         "id": "b",
-        "text": "estrebaria"
+        "text": "colheita"
       },
       {
         "id": "c",
@@ -3002,8 +3002,8 @@
     "evidenceSpan": "vem o dia ardendo como uma fornalha",
     "feedbackCorrect": "A fornalha nomeia o juízo do dia sobre arrogantes e perversos.",
     "feedbackWrong": {
-      "a": "\"Horebe\" é o lugar da Lei em 4:4.",
-      "b": "\"Estrebaria\" aparece na alegria de 4:2, não no juízo."
+      "a": "Não é \"tempestade\". O versículo diz \"fornalha\": vem o dia ardendo como uma fornalha.",
+      "b": "Não é \"colheita\". O versículo diz \"fornalha\": vem o dia ardendo como uma fornalha."
     },
     "hint": "Veja a comparação do dia que arde.",
     "learningObjective": "Lembrar o termo que carrega o juízo da cena.",
@@ -3034,23 +3034,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Estrela da manhã"
+        "text": "Fim sem luz alguma"
       },
       {
         "id": "b",
-        "text": "Fim sem luz alguma"
+        "text": "Estrela da manhã"
       },
       {
         "id": "c",
         "text": "Juízo sem salvação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nascerá o sol da justiça",
     "feedbackCorrect": "A luz prometida aos que temem encontra eco em Cristo, a estrela da manhã.",
     "feedbackWrong": {
-      "b": "Os dois textos falam de luz, não de escuridão final.",
+      "a": "Os dois textos falam de luz, não de escuridão final.",
       "c": "Malaquias fala de salvação; Apocalipse apresenta a estrela."
     },
     "hint": "Compare as imagens de luz nos dois textos.",
@@ -3114,20 +3114,20 @@
       },
       {
         "id": "b",
-        "text": "instrução"
+        "text": "mensageiro"
       },
       {
         "id": "c",
-        "text": "mensageiro"
+        "text": "instrução"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele é o mensageiro do Senhor dos Exércitos",
     "feedbackCorrect": "O sacerdote é o mensageiro do Senhor dos Exércitos.",
     "feedbackWrong": {
       "a": "\"Conhecimento\" é o que os lábios guardam, não o título.",
-      "b": "\"Instrução\" é o que se busca; o título é mensageiro."
+      "c": "\"Instrução\" é o que se busca; o título é mensageiro."
     },
     "hint": "Olhe o fim do versículo, depois de \"pois\".",
     "learningObjective": "Identificar o título do sacerdote.",
@@ -3150,29 +3150,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nas guerras contra as nações"
-      },
-      {
-        "id": "b",
-        "text": "Só em palavras ofensivas"
-      },
-      {
-        "id": "c",
         "text": "No descanso do sábado apenas"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Nas guerras contra as nações"
+      },
+      {
+        "id": "c",
         "text": "Nos dízimos e nas ofertas"
+      },
+      {
+        "id": "d",
+        "text": "Só em palavras ofensivas"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Nos dízimos e nas ofertas",
     "feedbackCorrect": "A resposta do Senhor é clara: nos dízimos e nas ofertas.",
     "feedbackWrong": {
-      "a": "Não há guerra neste versículo.",
-      "b": "O texto aponta dízimos e ofertas, não só palavras.",
-      "c": "O ponto aqui são dízimos e ofertas."
+      "a": "O ponto aqui são dízimos e ofertas.",
+      "b": "Não há guerra neste versículo.",
+      "d": "O texto aponta dízimos e ofertas, não só palavras."
     },
     "hint": "Veja a resposta final do Senhor no versículo.",
     "learningObjective": "Observar o conteúdo do roubo a Deus.",
@@ -3244,20 +3244,20 @@
       },
       {
         "id": "b",
-        "text": "Escondam"
+        "text": "Retornem"
       },
       {
         "id": "c",
-        "text": "Retornem"
+        "text": "Escondam"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Retornem para mim, e eu retornarei para vocês",
     "feedbackCorrect": "O chamado é Retornem: voltar ao Senhor que também retorna.",
     "feedbackWrong": {
       "a": "Não há adiamento; o Senhor chama a retornar.",
-      "b": "O texto não manda esconder; manda retornar."
+      "c": "O texto não manda esconder; manda retornar."
     },
     "hint": "Procure o imperativo no meio do versículo.",
     "learningObjective": "Lembrar o verbo do chamado ao retorno.",
@@ -3288,11 +3288,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Aceitação automática da oferta"
+        "text": "Culto sem qualquer juízo"
       },
       {
         "id": "b",
-        "text": "Culto sem qualquer juízo"
+        "text": "Aceitação automática da oferta"
       },
       {
         "id": "c",
@@ -3304,8 +3304,8 @@
     "evidenceSpan": "nem aceitarei da sua mão a oferta",
     "feedbackCorrect": "O Senhor não tem prazer neles e não aceita a oferta da mão deles.",
     "feedbackWrong": {
-      "a": "O texto afirma o contrário: não aceitará a oferta.",
-      "b": "Há juízo claro sobre o culto sem honra."
+      "a": "Há juízo claro sobre o culto sem honra.",
+      "b": "O texto afirma o contrário: não aceitará a oferta."
     },
     "hint": "Veja o que o Senhor diz sobre a oferta no fim.",
     "learningObjective": "Ligar 1:10 à rejeição das ofertas ruins.",
@@ -3447,24 +3447,24 @@
     "options": [
       {
         "id": "a",
-        "text": "caminho"
+        "text": "por causa"
       },
       {
         "id": "b",
-        "text": "aliança"
+        "text": "caminho"
       },
       {
         "id": "c",
-        "text": "por causa"
+        "text": "aliança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por causa de sua instrução",
     "feedbackCorrect": "\"Por causa\" liga a instrução deles ao tropeço de muitos.",
     "feedbackWrong": {
-      "a": "\"Caminho\" é de onde se desviaram; a causa vem depois.",
-      "b": "\"Aliança\" é o que violaram; o marcador de causa é \"por causa\"."
+      "b": "\"Caminho\" é de onde se desviaram; a causa vem depois.",
+      "c": "\"Aliança\" é o que violaram; o marcador de causa é \"por causa\"."
     },
     "hint": "Procure as duas palavras antes de \"de sua instrução\".",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -3487,7 +3487,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Transfere o dízimo só para as nações"
+        "text": "Ignora o roubo e fala só de bênção"
       },
       {
         "id": "b",
@@ -3495,21 +3495,21 @@
       },
       {
         "id": "c",
-        "text": "Ignora o roubo e fala só de bênção"
+        "text": "Responde ao roubo mandando trazer os dízimos"
       },
       {
         "id": "d",
-        "text": "Responde ao roubo com o chamado a trazer os dízimos"
+        "text": "Transfere o dízimo só para as nações"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
     "feedbackCorrect": "Acusados de roubo, são chamados a trazer os dízimos de volta.",
     "feedbackWrong": {
-      "a": "A casa do tesouro é a do Senhor, no meio do povo.",
+      "a": "A bênção vem depois da ordem de trazer.",
       "b": "O texto reforça os dízimos, não os anula.",
-      "c": "A bênção vem depois da ordem de trazer."
+      "d": "A casa do tesouro é a do Senhor, no meio do povo."
     },
     "hint": "Compare o que falta em 3:8 com o que se manda em 3:10.",
     "learningObjective": "Relacionar acusação e chamado prático.",
@@ -3580,24 +3580,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouve"
+        "text": "mudo"
       },
       {
         "id": "b",
-        "text": "espera"
+        "text": "ouve"
       },
       {
         "id": "c",
-        "text": "mudo"
+        "text": "espera"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eu, o Senhor, não mudo",
     "feedbackCorrect": "O Senhor não muda; por isso Jacó não é consumido.",
     "feedbackWrong": {
-      "a": "O texto não fala de ouvir; fala de não mudar.",
-      "b": "Não há \"espera\" aqui; o verbo é \"mudo\"."
+      "b": "O texto não fala de ouvir; fala de não mudar.",
+      "c": "Não há \"espera\" aqui; o verbo é \"mudo\"."
     },
     "hint": "Leia a afirmação que o Senhor faz sobre si mesmo.",
     "learningObjective": "Compreender a imutabilidade do Senhor no texto.",
@@ -3673,11 +3673,11 @@
       },
       {
         "id": "b",
-        "text": "asas"
+        "text": "sol"
       },
       {
         "id": "c",
-        "text": "sol"
+        "text": "asas"
       }
     ],
     "correctOptionId": "a",
@@ -3685,10 +3685,10 @@
     "evidenceSpan": "Mas para vocês, que temem o meu nome",
     "feedbackCorrect": "\"Mas\" vira a página: do fogo dos arrogantes ao sol dos que temem.",
     "feedbackWrong": {
-      "b": "\"Asas\" descrevem a salvação; o marcador é \"Mas\".",
-      "c": "\"Sol\" é a promessa; o contraste começa com \"Mas\"."
+      "b": "\"Sol\" é a promessa; o contraste começa com \"Mas\".",
+      "c": "\"Asas\" descrevem a salvação; o marcador é \"Mas\"."
     },
-    "hint": "Procure a primeira palavra do versículo.",
+    "hint": "O salto do bezerro solto acompanha as asas.",
     "learningObjective": "Reconhecer o marcador de contraste.",
     "evidence": [
       "Malaquias 4:2"
@@ -3790,24 +3790,24 @@
     "options": [
       {
         "id": "a",
-        "text": "estrebaria"
-      },
-      {
-        "id": "b",
         "text": "salvação"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "bezerros"
+      },
+      {
+        "id": "c",
+        "text": "estrebaria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "trazendo salvação em suas asas",
     "feedbackCorrect": "O sol traz salvação em suas asas: há livramento concreto.",
     "feedbackWrong": {
-      "a": "\"Estrebaria\" fecha a imagem; o que sustenta é salvação.",
-      "c": "\"Bezerros\" ilustram alegria; a salvação está antes."
+      "b": "\"Bezerros\" ilustram alegria; a salvação está antes.",
+      "c": "\"Estrebaria\" fecha a imagem; o que sustenta é salvação."
     },
     "hint": "Procure o que o sol traz em suas asas.",
     "learningObjective": "Sustentar com o texto a salvação prometida.",
@@ -3834,25 +3834,25 @@
       },
       {
         "id": "b",
-        "text": "O ensino sacerdotal não afeta o povo"
+        "text": "O Senhor chama a voltar com fidelidade concreta"
       },
       {
         "id": "c",
-        "text": "O Senhor rejeita Israel sem qualquer convite"
+        "text": "O ensino sacerdotal não afeta o povo"
       },
       {
         "id": "d",
-        "text": "O Senhor chama a voltar com fidelidade concreta"
+        "text": "O Senhor rejeita Israel sem qualquer convite"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Retornem para mim, e eu retornarei para vocês",
     "feedbackCorrect": "Há juízo, mas também chamado a retornar e promessa aos que temem.",
     "feedbackWrong": {
       "a": "Há fornalha e sol da justiça, destinos diferentes.",
-      "b": "Por causa da instrução, muitos tropeçaram.",
-      "c": "O Senhor manda retornar e promete retornar."
+      "c": "Por causa da instrução, muitos tropeçaram.",
+      "d": "O Senhor manda retornar e promete retornar."
     },
     "hint": "Una o chamado de 3:7 ao contraste de 4:1–2.",
     "learningObjective": "Escolher a interpretação do bloco.",
@@ -3898,7 +3898,7 @@
     "feedbackWrong": {
       "default": "Siga: Malaquias 1:6, 1 Samuel 2:30 e Lucas 1:17."
     },
-    "hint": "Siga a ordem: denúncia, princípio e preparo.",
+    "hint": "O respeito devido ao Pai pede corações preparados.",
     "learningObjective": "Ver a honra a Deus no fio da Bíblia.",
     "evidence": [
       "Malaquias 1:6",
@@ -3926,11 +3926,11 @@
       },
       {
         "id": "b",
-        "text": "exércitos"
+        "text": "fornalha"
       },
       {
         "id": "c",
-        "text": "fornalha"
+        "text": "exércitos"
       }
     ],
     "correctOptionId": "a",
@@ -3938,8 +3938,8 @@
     "evidenceSpan": "Trazei todos os dízimos à casa do tesouro",
     "feedbackCorrect": "Os dízimos são o termo concreto do retorno e da prova.",
     "feedbackWrong": {
-      "b": "\"Exércitos\" faz parte do título do Senhor.",
-      "c": "\"Fornalha\" é imagem do dia em 4:1, não do que se traz."
+      "b": "\"Fornalha\" é imagem do dia em 4:1, não do que se traz.",
+      "c": "\"Exércitos\" faz parte do título do Senhor."
     },
     "hint": "É o objeto do verbo \"Trazei\".",
     "learningObjective": "Lembrar o termo concreto do retorno.",
@@ -3970,24 +3970,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Dia sem qualquer preparo"
+        "text": "Fim da profecia em Israel"
       },
       {
         "id": "b",
-        "text": "Espírito e poder de Elias"
+        "text": "Dia sem qualquer preparo"
       },
       {
         "id": "c",
-        "text": "Fim da profecia em Israel"
+        "text": "Espírito e poder de Elias"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "eu vos envio o profeta Elias",
     "feedbackCorrect": "Lucas lê o envio de Elias no preparo do caminho do Senhor.",
     "feedbackWrong": {
-      "a": "Há enviado antes do Dia; há preparo.",
-      "c": "Os textos anunciam envio e preparo, não o fim da profecia."
+      "a": "Os textos anunciam envio e preparo, não o fim da profecia.",
+      "b": "Há enviado antes do Dia; há preparo."
     },
     "hint": "Compare o enviado e a conversão dos corações.",
     "learningObjective": "Ligar Elias em Malaquias e em Lucas.",
@@ -4011,24 +4011,24 @@
     "options": [
       {
         "id": "a",
-        "text": "grande Rei"
+        "text": "rebanho"
       },
       {
         "id": "b",
-        "text": "enganador"
+        "text": "grande Rei"
       },
       {
         "id": "c",
-        "text": "rebanho"
+        "text": "enganador"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porque eu sou grande Rei",
     "feedbackCorrect": "Ele se apresenta como grande Rei: a oferta defeituosa é insulto.",
     "feedbackWrong": {
-      "b": "\"Enganador\" é quem é maldito, não quem o Senhor é.",
-      "c": "\"Rebanho\" é o lugar do animal; a identidade vem depois."
+      "a": "\"Rebanho\" é o lugar do animal; a identidade vem depois.",
+      "c": "\"Enganador\" é quem é maldito, não quem o Senhor é."
     },
     "hint": "Procure o que o Senhor diz de si depois de \"porque\".",
     "learningObjective": "Sustentar a identidade régia do Senhor.",

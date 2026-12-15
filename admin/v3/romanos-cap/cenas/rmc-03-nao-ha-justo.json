@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "vantagem"
+          "text": "domínio"
         },
         {
           "id": "c",
-          "text": "domínio"
+          "text": "vantagem"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "tanto judeus quanto gregos",
       "feedbackCorrect": "Judeus e gregos: todos sob o domínio do pecado.",
       "feedbackWrong": {
-        "b": "Vantagem é a pergunta; o grupo junto aos judeus é gregos.",
-        "c": "Domínio descreve a condição; o grupo é gregos."
+        "b": "Domínio descreve a condição; o grupo é gregos.",
+        "c": "Vantagem é a pergunta; o grupo junto aos judeus é gregos."
       },
       "hint": "Procure o segundo grupo nomeado com os judeus.",
       "learningObjective": "Identificar o alcance universal do pecado.",
@@ -249,27 +249,27 @@
         },
         {
           "id": "b",
-          "text": "Pleno conhecimento do pecado"
+          "text": "Isenção do juízo de Deus"
         },
         {
           "id": "c",
-          "text": "Justificação plena por obras"
+          "text": "Pleno conhecimento do pecado"
         },
         {
           "id": "d",
-          "text": "Isenção do juízo de Deus"
+          "text": "Justificação plena por obras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "é pela lei que se obtém o pleno conhecimento do pecado",
       "feedbackCorrect": "A lei faz conhecer o pecado; não justifica por obras.",
       "feedbackWrong": {
         "a": "Paulo já negou vantagem em 3:9.",
-        "c": "O texto nega justificação por obras da lei.",
-        "d": "A lei não isenta; cala a boca diante de Deus."
+        "b": "A lei não isenta; cala a boca diante de Deus.",
+        "d": "O texto nega justificação por obras da lei."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a frase com pois, sobre o que a lei faz conhecer.",
       "learningObjective": "Observar o efeito da lei.",
       "evidence": [
         "Romanos 3:20"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mal"
+          "text": "bem"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "bem"
+          "text": "mal"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não há quem faça o bem",
       "feedbackCorrect": "Não há quem faça o bem, nem um sequer.",
       "feedbackWrong": {
-        "a": "O texto nega quem faça o bem, não o mal.",
-        "b": "Não fala de voto; fala do bem."
+        "b": "Não fala de voto; fala do bem.",
+        "c": "O texto nega quem faça o bem, não o mal."
       },
       "hint": "Leia o que falta depois de \"não há quem faça\".",
       "learningObjective": "Lembrar a palavra concreta da citação.",
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só gregos pecam"
+          "text": "Há muitos justos ocultos"
         },
         {
           "id": "b",
-          "text": "Há muitos justos ocultos"
+          "text": "Só gregos pecam"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Não há justo, nem mesmo um",
       "feedbackCorrect": "A Escritura fecha a porta: não há justo, nem um.",
       "feedbackWrong": {
-        "a": "Judeus e gregos estão juntos sob o pecado.",
-        "b": "O texto diz nem mesmo um."
+        "a": "O texto diz nem mesmo um.",
+        "b": "Judeus e gregos estão juntos sob o pecado."
       },
       "hint": "Veja a extensão da negação.",
       "learningObjective": "Ligar a citação ao pecado universal.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabemos"
+          "text": "mundo"
         },
         {
           "id": "b",
-          "text": "para que"
+          "text": "Sabemos"
         },
         {
           "id": "c",
-          "text": "mundo"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que toda boca se cale",
       "feedbackCorrect": "\"Para que\" marca o propósito: calar toda boca.",
       "feedbackWrong": {
-        "a": "\"Sabemos\" introduz o fato; o propósito vem depois.",
-        "c": "\"Mundo\" é quem fica culpável; o marcador é \"para que\"."
+        "a": "\"Mundo\" é quem fica culpável; o marcador é \"para que\".",
+        "b": "\"Sabemos\" introduz o fato; o propósito vem depois."
       },
       "hint": "Procure a expressão que introduz o objetivo.",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A lei fala para isentar o mundo do juízo"
+          "text": "A lei fala só para elogiar os cumpridores"
         },
         {
           "id": "b",
-          "text": "A lei fala para calar toda boca diante de Deus"
+          "text": "A lei fala para isentar o mundo do juízo"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "A lei fala só para elogiar os cumpridores"
+          "text": "A lei fala para calar toda boca diante de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para que toda boca se cale e o mundo inteiro seja culpável",
       "feedbackCorrect": "A lei se dirige aos que vivem nela a fim de calar toda boca.",
       "feedbackWrong": {
-        "a": "O mundo fica culpável, não isento.",
-        "c": "A lei é dirigida aos que vivem na lei.",
-        "d": "O efeito é calar e tornar culpável, não elogiar."
+        "a": "O efeito é calar e tornar culpável, não elogiar.",
+        "b": "O mundo fica culpável, não isento.",
+        "c": "A lei é dirigida aos que vivem na lei."
       },
       "hint": "Veja o \"para que\" no meio do versículo.",
       "learningObjective": "Relacionar lei e boca calada.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo domínio do pecado; a lei fecha o argumento."
       },
-      "hint": "Siga a ordem: acusação, citação, lei.",
+      "hint": "Note o laço do pecado de todos com a Escritura e com a lei.",
       "learningObjective": "Compreender o movimento do argumento.",
       "evidence": [
         "Romanos 3:9",
@@ -594,20 +594,20 @@
         },
         {
           "id": "b",
-          "text": "talvez"
+          "text": "pois"
         },
         {
           "id": "c",
-          "text": "pois"
+          "text": "talvez"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois é pela lei que se obtém o pleno conhecimento do pecado",
       "feedbackCorrect": "\"Pois\" introduz a causa: a lei faz conhecer o pecado.",
       "feedbackWrong": {
         "a": "A palavra do texto é \"pois\".",
-        "b": "Não há dúvida; a explicação vem com \"pois\"."
+        "c": "Não há dúvida; a explicação vem com \"pois\"."
       },
       "hint": "Procure a palavra que introduz a explicação.",
       "learningObjective": "Lembrar o marcador de causa.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há quem faça o bem"
-        },
-        {
-          "id": "b",
           "text": "Só Israel é culpado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Há justos escondidos"
+        },
+        {
+          "id": "c",
+          "text": "Não há quem faça o bem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não há justo, nem mesmo um",
       "feedbackCorrect": "Paulo cita o Salmo: não há quem faça o bem, nem um.",
       "feedbackWrong": {
-        "b": "O alcance é universal nos dois textos.",
-        "c": "Os dois textos negam exceção."
+        "a": "O alcance é universal nos dois textos.",
+        "b": "Os dois textos negam exceção."
       },
       "hint": "Compare a negação nos dois textos.",
       "learningObjective": "Relacionar a citação ao Salmo.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "conhecimento do pecado"
+          "text": "ninguém será justificado"
         },
         {
           "id": "c",
-          "text": "ninguém será justificado"
+          "text": "conhecimento do pecado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ninguém será justificado diante dele por meio das obras da lei",
       "feedbackCorrect": "\"Ninguém será justificado\" fecha a porta das obras da lei.",
       "feedbackWrong": {
         "a": "\"Portanto\" introduz a conclusão; o conteúdo está no que segue.",
-        "b": "Isso mostra o efeito da lei, não a negação da justificação por obras."
+        "c": "Isso mostra o efeito da lei, não a negação da justificação por obras."
       },
       "hint": "Procure a negação sobre ser justificado.",
       "learningObjective": "Sustentar a leitura com o texto.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Judeus escapam por terem a lei"
-        },
-        {
-          "id": "b",
-          "text": "Há um resto de justos naturais"
-        },
-        {
-          "id": "c",
           "text": "Gregos escapam por ignorância"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Todos estão sob o pecado; não há justo"
+        },
+        {
+          "id": "c",
+          "text": "Judeus escapam por terem a lei"
+        },
+        {
+          "id": "d",
+          "text": "Há um resto de justos naturais"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estão sob o domínio do pecado",
       "feedbackCorrect": "Sem vantagem: todos sob o pecado; não há justo.",
       "feedbackWrong": {
-        "a": "Paulo diz de maneira nenhuma quanto à vantagem.",
-        "b": "Nem mesmo um justo.",
-        "c": "Gregos estão sob o mesmo domínio."
+        "a": "Gregos estão sob o mesmo domínio.",
+        "c": "Paulo diz de maneira nenhuma quanto à vantagem.",
+        "d": "Nem mesmo um justo."
       },
       "hint": "Una a conclusão de 3:9 com a citação de 3:10.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -846,11 +846,11 @@
       "options": [
         {
           "id": "a",
-          "text": "rico"
+          "text": "sábio"
         },
         {
           "id": "b",
-          "text": "sábio"
+          "text": "rico"
         },
         {
           "id": "c",
@@ -862,8 +862,8 @@
       "evidenceSpan": "Não há justo, nem mesmo um",
       "feedbackCorrect": "O termo da cena é justo: não há nenhum.",
       "feedbackWrong": {
-        "a": "Não é riqueza; é justiça.",
-        "b": "O texto fala de justo, não de sábio."
+        "a": "O texto fala de justo, não de sábio.",
+        "b": "Não é riqueza; é justiça."
       },
       "hint": "É a palavra que a citação nega.",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Juízo é só humano"
+          "text": "Ninguém é justo diante dele"
         },
         {
           "id": "b",
-          "text": "Ninguém é justo diante dele"
+          "text": "Juízo é só humano"
         },
         {
           "id": "c",
           "text": "Obras da lei bastam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ninguém será justificado diante dele",
       "feedbackCorrect": "Os dois textos confessam: diante de Deus ninguém é justo.",
       "feedbackWrong": {
-        "a": "O juízo em vista é diante de Deus.",
+        "b": "O juízo em vista é diante de Deus.",
         "c": "Romanos nega justificação por obras da lei."
       },
       "hint": "Compare a ausência de justos diante de Deus.",

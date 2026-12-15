@@ -212,21 +212,21 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em 1 Coríntios 10:21, o que não se pode beber junto com o cálice do Senhor?",
+      "question": "Em 1 Coríntios 10:21, o que não se pode ser nas duas mesas?",
       "verseRef": "1 Coríntios 10:21",
       "options": [
-        { "id": "a", "text": "água" },
-        { "id": "b", "text": "demônios" },
-        { "id": "c", "text": "vinho" }
+        { "id": "a", "text": "donos" },
+        { "id": "b", "text": "participantes" },
+        { "id": "c", "text": "herdeiros" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o cálice do Senhor e o cálice dos demônios",
-      "feedbackCorrect": "Não dá para beber o cálice do Senhor e o dos demônios.",
+      "feedbackCorrect": "O texto nega ser participantes das duas mesas.",
       "feedbackWrong": {
-        "a": "O texto opõe Senhor e demônios, não água.",
-        "c": "Não é sobre tipo de bebida; é sobre a mesa dos demônios."
+        "a": "Donos não é a palavra do texto.",
+        "c": "Herdeiros não está neste versículo."
       },
-      "hint": "Olhe o segundo cálice do versículo.",
+      "hint": "Note o que o texto nega além dos dois cálices.",
       "learningObjective": "Lembrar a incompatibilidade das duas mesas.",
       "evidence": ["1 Coríntios 10:21"]
     },
@@ -288,7 +288,7 @@
         "b": "\"Amados\" é o tom; a ligação lógica é \"Portanto\".",
         "c": "\"Idolatria\" é o objeto da fuga, não o conector."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note o elo entre a fuga e o alerta anterior.",
       "learningObjective": "Reconhecer o marcador de resultado.",
       "evidence": ["1 Coríntios 10:14"]
     },

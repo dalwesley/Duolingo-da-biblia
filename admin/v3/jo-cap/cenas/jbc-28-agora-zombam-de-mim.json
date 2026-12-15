@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lama"
-        },
-        {
-          "id": "b",
           "text": "pó"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cinza"
+        },
+        {
+          "id": "c",
+          "text": "lama"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele me lançou na lama",
       "feedbackCorrect": "Jó diz que foi lançado na lama.",
       "feedbackWrong": {
-        "b": "\"Pó\" é aquilo com que ele se parece, não onde foi lançado.",
-        "c": "\"Cinza\" é aquilo com que ele se parece, não onde foi lançado."
+        "a": "\"Pó\" é aquilo com que ele se parece, não onde foi lançado.",
+        "b": "\"Cinza\" é aquilo com que ele se parece, não onde foi lançado."
       },
       "hint": "Veja o fim da primeira frase.",
       "learningObjective": "Identificar onde Jó diz ter sido lançado.",
@@ -249,11 +249,11 @@
         },
         {
           "id": "b",
-          "text": "Responde com palavras duras"
+          "text": "Envia um mensageiro"
         },
         {
           "id": "c",
-          "text": "Envia um mensageiro"
+          "text": "Responde com palavras duras"
         },
         {
           "id": "d",
@@ -265,8 +265,8 @@
       "evidenceSpan": "Clamo a Ti, e não me respondes",
       "feedbackCorrect": "Jó diz que clama, e Deus não responde: apenas o olha.",
       "feedbackWrong": {
-        "b": "Jó diz que Deus não responde, nem com palavras duras.",
-        "c": "O versículo não fala de mensageiro.",
+        "b": "O versículo não fala de mensageiro.",
+        "c": "Jó diz que Deus não responde, nem com palavras duras.",
         "d": "O versículo não fala de resposta durante a noite."
       },
       "hint": "Leia a frase inteira, até o fim do versículo.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperança que virou dor"
+          "text": "Vitória sobre os inimigos"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Vitória sobre os inimigos"
+          "text": "Esperança que virou dor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Aguardava o bem, e eis que me sobreveio o mal",
       "feedbackCorrect": "Jó esperava o bem e a luz, e veio o mal e a escuridão.",
       "feedbackWrong": {
-        "b": "Jó não teve o pedido atendido; veio o mal.",
-        "c": "Nada no versículo fala de vitória sobre inimigos."
+        "a": "Nada no versículo fala de vitória sobre inimigos.",
+        "b": "Jó não teve o pedido atendido; veio o mal."
       },
       "hint": "Compare o que Jó esperava com o que veio.",
       "learningObjective": "Ligar o versículo à esperança frustrada de Jó.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "Clamo"
+          "text": "olhas"
         },
         {
           "id": "c",
-          "text": "olhas"
+          "text": "Clamo"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "estou em pé, mas apenas me olhas",
       "feedbackCorrect": "\"Mas\" vira a frase: Jó está em pé, e Deus apenas o olha.",
       "feedbackWrong": {
-        "b": "\"Clamo\" é a ação de Jó, não a palavra que marca o contraste.",
-        "c": "\"Olhas\" é a ação de Deus, não a palavra que marca o contraste."
+        "b": "\"Olhas\" é a ação de Deus, não a palavra que marca o contraste.",
+        "c": "\"Clamo\" é a ação de Jó, não a palavra que marca o contraste."
       },
       "hint": "Procure uma palavra curta depois do ponto e vírgula.",
       "learningObjective": "Reconhecer o marcador de contraste no texto.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele esperava bem por ter cuidado de outros, mas veio o mal"
+          "text": "Ele esperava o mal, e o mal veio"
         },
         {
           "id": "b",
-          "text": "Ele mereceu o mal por ter chorado demais"
-        },
-        {
-          "id": "c",
           "text": "Ele chorou pelo aflito para ganhar fama"
         },
         {
+          "id": "c",
+          "text": "Esperava o bem pelo cuidado, veio mal"
+        },
+        {
           "id": "d",
-          "text": "Ele esperava o mal, e o mal veio"
+          "text": "Ele mereceu o mal por ter chorado demais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Aguardava o bem, e eis que me sobreveio o mal",
       "feedbackCorrect": "Jó cuidou do aflito, esperava o bem e recebeu o mal: é essa a ferida dele.",
       "feedbackWrong": {
-        "b": "O texto não diz que o choro de Jó foi motivo de castigo.",
-        "c": "O texto não fala de fama; fala de compaixão sincera.",
-        "d": "Jó esperava o bem, não o mal."
+        "a": "Jó esperava o bem, não o mal.",
+        "b": "O texto não fala de fama; fala de compaixão sincera.",
+        "d": "O texto não diz que o choro de Jó foi motivo de castigo."
       },
       "hint": "Leia o que Jó esperava depois de chorar pelo aflito.",
       "learningObjective": "Relacionar o cuidado de Jó com o aflito ao mal que ele recebeu.",
@@ -592,11 +592,11 @@
         },
         {
           "id": "b",
-          "text": "tempo"
+          "text": "fim"
         },
         {
           "id": "c",
-          "text": "fim"
+          "text": "tempo"
         }
       ],
       "correctOptionId": "a",
@@ -604,8 +604,8 @@
       "evidenceSpan": "eis que me sobreveio o mal",
       "feedbackCorrect": "O bem esperado deu lugar ao mal: é o contraste que sustenta o versículo.",
       "feedbackWrong": {
-        "b": "\"Tempo\" não é o que o texto diz sobre o que sobreveio.",
-        "c": "\"Fim\" é outra ideia; o texto fala do mal que veio."
+        "b": "\"Fim\" é outra ideia; o texto fala do mal que veio.",
+        "c": "\"Tempo\" não é o que o texto diz sobre o que sobreveio."
       },
       "hint": "Pense no oposto do bem que Jó esperava.",
       "learningObjective": "Compreender o contraste entre o que Jó esperava e o que veio.",
@@ -636,23 +636,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamar sem ouvir resposta"
+          "text": "Deus responde na mesma hora"
         },
         {
           "id": "b",
-          "text": "Deus responde na mesma hora"
+          "text": "Clamar sem ouvir resposta"
         },
         {
           "id": "c",
           "text": "Vitória sobre o sofrimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Clamo a Ti, e não me respondes",
       "feedbackCorrect": "Nos dois textos, alguém clama a Deus e sente que não há resposta.",
       "feedbackWrong": {
-        "b": "Nos dois textos, a resposta não vem na hora.",
+        "a": "Nos dois textos, a resposta não vem na hora.",
         "c": "Nenhum dos dois textos fala de vitória sobre o sofrimento."
       },
       "hint": "Compare o que quem clama sente nos dois textos.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "chorei pelo aflito"
+          "text": "necessitado"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "necessitado"
+          "text": "chorei pelo aflito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não chorei pelo aflito",
       "feedbackCorrect": "Jó lembra que chorou pelo aflito: a compaixão dele era real.",
       "feedbackWrong": {
-        "b": "\"Dias difíceis\" descreve a situação do aflito, não o choro de Jó.",
-        "c": "\"Necessitado\" é quem Jó ajudava, não o ato de chorar."
+        "a": "\"Necessitado\" é quem Jó ajudava, não o ato de chorar.",
+        "b": "\"Dias difíceis\" descreve a situação do aflito, não o choro de Jó."
       },
       "hint": "Procure o verbo que mostra Jó se comovendo.",
       "learningObjective": "Sustentar com o texto a compaixão de Jó pelo aflito.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jó se sente levado por Deus, como ao vento, rumo à morte"
-        },
-        {
-          "id": "b",
           "text": "Jó descobre que a tempestade é sinal de bênção"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jó decide morrer para se livrar da dor"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Jó acredita que Deus o está recompensando"
+        },
+        {
+          "id": "d",
+          "text": "Jó se sente levado por Deus, como ao vento, rumo à morte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Porque eu sei que me levarás à morte",
       "feedbackCorrect": "Jó se vê arrastado como ao vento e acredita que o fim dele é a morte.",
       "feedbackWrong": {
-        "b": "Para Jó, a tempestade é ameaça, não bênção.",
-        "c": "Jó fala de ser levado por Deus, não de decidir morrer.",
-        "d": "Jó sente o contrário: sente-se atacado, não recompensado."
+        "a": "Para Jó, a tempestade é ameaça, não bênção.",
+        "b": "Jó fala de ser levado por Deus, não de decidir morrer.",
+        "c": "Jó sente o contrário: sente-se atacado, não recompensado."
       },
       "hint": "Compare cada opção com a imagem do vento e da tempestade.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a visão de Jó.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Siga o livro: clamor (30:20), resposta (38:1) e encontro (42:5)."
       },
-      "hint": "Siga a ordem do livro: clamor, resposta, encontro.",
+      "hint": "Siga quem chama e o que a espera revela.",
       "learningObjective": "Ver o clamor de Jó como parte de uma história que Deus responde.",
       "evidence": [
         "Jó 30:20",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "escuridão"
+          "text": "vitória"
         },
         {
           "id": "b",
@@ -852,16 +852,16 @@
         },
         {
           "id": "c",
-          "text": "vitória"
+          "text": "escuridão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esperava a luz, e me veio a escuridão",
       "feedbackCorrect": "Jó esperava a luz e veio a escuridão: a dor dele é dor de esperança frustrada.",
       "feedbackWrong": {
-        "b": "\"Alegria\" é o que Jó esperava, não o que veio.",
-        "c": "\"Vitória\" não aparece no texto; veio o oposto da luz."
+        "a": "\"Vitória\" não aparece no texto; veio o oposto da luz.",
+        "b": "\"Alegria\" é o que Jó esperava, não o que veio."
       },
       "hint": "Pense no contrário de luz.",
       "learningObjective": "Lembrar o termo que carrega a dor da esperança frustrada.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamor e lágrimas a Deus"
-        },
-        {
-          "id": "b",
           "text": "Silêncio de quem desistiu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Oração só em momentos de paz"
+        },
+        {
+          "id": "c",
+          "text": "Clamor e lágrimas a Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Clamo a Ti, e não me respondes",
       "feedbackCorrect": "Hebreus mostra que até Jesus ofereceu clamor e lágrimas a Deus; clamar não é falta de fé.",
       "feedbackWrong": {
-        "b": "Nos dois textos, há clamor, não desistência.",
-        "c": "Nos dois textos, a oração nasce da dor, não da paz."
+        "a": "Nos dois textos, há clamor, não desistência.",
+        "b": "Nos dois textos, a oração nasce da dor, não da paz."
       },
       "hint": "Veja como cada texto descreve a voz de quem ora.",
       "learningObjective": "Ligar o clamor de Jó ao clamor de Jesus como o NT o descreve.",

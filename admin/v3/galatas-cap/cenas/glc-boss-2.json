@@ -209,11 +209,11 @@
       "options": [
         {
           "id": "a",
-          "text": "irmãos"
+          "text": "carne"
         },
         {
           "id": "b",
-          "text": "carne"
+          "text": "irmãos"
         },
         {
           "id": "c",
@@ -225,10 +225,10 @@
       "evidenceSpan": "servos uns dos outros, pelo amor",
       "feedbackCorrect": "O serviço é pelo amor.",
       "feedbackWrong": {
-        "a": "Irmãos nomeia os leitores.",
-        "b": "Carne é a oportunidade proibida."
+        "a": "Carne é a oportunidade proibida.",
+        "b": "Irmãos nomeia os leitores."
       },
-      "hint": "Veja o meio do serviço.",
+      "hint": "Irmãos servem recusando a oportunidade da carne.",
       "learningObjective": "Identificar o amor no serviço.",
       "evidence": [
         "Gálatas 5:13"
@@ -253,25 +253,25 @@
         },
         {
           "id": "b",
-          "text": "Escravidão"
+          "text": "Vida eterna"
         },
         {
           "id": "c",
-          "text": "Corrupção"
+          "text": "Escravidão"
         },
         {
           "id": "d",
-          "text": "Vida eterna"
+          "text": "Corrupção"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "do Espírito colherá vida eterna",
       "feedbackCorrect": "A colheita do Espírito é vida eterna.",
       "feedbackWrong": {
         "a": "Rudimentos são o retorno temido.",
-        "b": "Escravidão é o passado.",
-        "c": "Corrupção é da carne."
+        "c": "Escravidão é o passado.",
+        "d": "Corrupção é da carne."
       },
       "hint": "Leia o fim do contraste.",
       "learningObjective": "Relembrar a colheita do Espírito.",
@@ -317,7 +317,7 @@
       "feedbackWrong": {
         "default": "Comece pelo envio."
       },
-      "hint": "Siga 4:4–5.",
+      "hint": "Do envio do Filho ao resgate que adota.",
       "learningObjective": "Seguir a ordem do envio.",
       "evidence": [
         "Gálatas 4:4–5"
@@ -343,20 +343,20 @@
         },
         {
           "id": "b",
-          "text": "estações"
+          "text": "cargas"
         },
         {
           "id": "c",
-          "text": "cargas"
+          "text": "estações"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Levem as cargas uns dos outros",
       "feedbackCorrect": "Cargas é o cuidado mútuo.",
       "feedbackWrong": {
         "a": "Rudimentos são fracos e pobres.",
-        "b": "Estações são o retorno temido."
+        "c": "Estações são o retorno temido."
       },
       "hint": "Veja o objeto de Levem.",
       "learningObjective": "Lembrar a palavra cargas.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Servos uns aos outros pelo amor"
+          "text": "Guardar dias e anos"
         },
         {
           "id": "b",
-          "text": "Oportunidade para a carne"
+          "text": "Servos uns aos outros pelo amor"
         },
         {
           "id": "c",
-          "text": "Guardar dias e anos"
+          "text": "Oportunidade para a carne"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "servos uns dos outros, pelo amor",
       "feedbackCorrect": "A liberdade vira serviço pelo amor.",
       "feedbackWrong": {
-        "b": "Carne é proibida.",
-        "c": "Guardar dias é o temor."
+        "a": "Guardar dias é o temor.",
+        "c": "Carne é proibida."
       },
       "hint": "Ligue liberdade e serviço.",
       "learningObjective": "Ligar o contexto ao serviço no amor.",
@@ -490,7 +490,7 @@
       "feedbackWrong": {
         "default": "Comece pelo chamado."
       },
-      "hint": "Siga 5:13–14.",
+      "hint": "Do chamado ao amor que cumpre o preceito.",
       "learningObjective": "Seguir a ordem da liberdade.",
       "evidence": [
         "Gálatas 5:13–14"
@@ -586,29 +586,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Por serem filhos, Deus envia o Espírito que clama Aba"
-        },
-        {
-          "id": "b",
-          "text": "O Espírito torna escravos"
-        },
-        {
-          "id": "c",
           "text": "Herdeiro dispensa o Espírito"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Filhos: Deus envia o Espírito"
+        },
+        {
+          "id": "c",
           "text": "Aba prova mérito da lei"
+        },
+        {
+          "id": "d",
+          "text": "O Espírito torna escravos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por serem filhos, Deus enviou ao nosso coração o Espírito",
       "feedbackCorrect": "A filiação precede o Espírito.",
       "feedbackWrong": {
-        "b": "Filhos, não escravos.",
-        "c": "Herdeiro segue a filiação.",
-        "d": "Aba não é mérito da lei."
+        "a": "Herdeiro segue a filiação.",
+        "c": "Aba não é mérito da lei.",
+        "d": "Filhos, não escravos."
       },
       "hint": "Leia a causa por serem filhos.",
       "learningObjective": "Relacionar filiação e Espírito.",
@@ -676,23 +676,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "assim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas aquele que semeia para o Espírito",
       "feedbackCorrect": "O mas introduz a semeadura para o Espírito.",
       "feedbackWrong": {
-        "b": "Pois abre a regra geral.",
+        "a": "Pois abre a regra geral.",
         "c": "Assim aparece em 6:2."
       },
       "hint": "Veja a conjunção do segundo lado.",
@@ -724,7 +724,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Semeadura da carne"
+          "text": "Espírito de adoção: Aba"
         },
         {
           "id": "b",
@@ -732,16 +732,16 @@
         },
         {
           "id": "c",
-          "text": "Espírito de adoção: Aba"
+          "text": "Semeadura da carne"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que clama: Aba, Pai",
       "feedbackCorrect": "Ambos ligam o Espírito ao clamor Aba.",
       "feedbackWrong": {
-        "a": "Carne colhe corrupção.",
-        "b": "Estações são o retorno."
+        "b": "Estações são o retorno.",
+        "c": "Carne colhe corrupção."
       },
       "hint": "Compare o clamor Aba.",
       "learningObjective": "Ligar o Espírito de adoção.",
@@ -783,7 +783,7 @@
         "a": "Cristo nomeia a lei.",
         "c": "Levem é o mando."
       },
-      "hint": "Procure o marcador do resultado.",
+      "hint": "A conjunção liga as cargas ao cumprimento.",
       "learningObjective": "Tocar o marcador de resultado.",
       "evidence": [
         "Gálatas 6:2"
@@ -827,7 +827,7 @@
       "feedbackWrong": {
         "default": "Comece pelo andar."
       },
-      "hint": "Siga 5:16–18.",
+      "hint": "O desejo e a guia disputam o mesmo caminho.",
       "learningObjective": "Ordenar o andar no Espírito.",
       "evidence": [
         "Gálatas 5:16–18"
@@ -902,7 +902,7 @@
         "b": "Tentados é o risco.",
         "c": "Falta é o problema."
       },
-      "hint": "Veja o modo de restaurar.",
+      "hint": "Quem restaura vigia o próprio risco de cair.",
       "learningObjective": "Tocar o trecho da brandura.",
       "evidence": [
         "Gálatas 6:1"
@@ -923,19 +923,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Escravidão sob rudimentos é madura"
+          "text": "Cargas anulam a lei de Cristo"
         },
         {
           "id": "b",
-          "text": "Filhos livres servem no amor e semeiam no Espírito"
+          "text": "Filhos livres servem no amor e no Espírito"
         },
         {
           "id": "c",
-          "text": "Liberdade autoriza a carne"
+          "text": "Escravidão sob rudimentos é madura"
         },
         {
           "id": "d",
-          "text": "Cargas anulam a lei de Cristo"
+          "text": "Liberdade autoriza a carne"
         }
       ],
       "correctOptionId": "b",
@@ -943,9 +943,9 @@
       "evidenceSpan": "servos uns dos outros, pelo amor",
       "feedbackCorrect": "Filiação, liberdade e cargas no Espírito formam o bloco.",
       "feedbackWrong": {
-        "a": "Rudimentos são fracos.",
-        "c": "Carne é proibida.",
-        "d": "Cargas cumprem a lei de Cristo."
+        "a": "Cargas cumprem a lei de Cristo.",
+        "c": "Rudimentos são fracos.",
+        "d": "Carne é proibida."
       },
       "hint": "Una filiação, liberdade e cargas.",
       "learningObjective": "Escolher a interpretação do bloco.",
@@ -1061,23 +1061,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Guardar meses"
+          "text": "Amar cumpre a lei"
         },
         {
           "id": "b",
-          "text": "Amar cumpre a lei"
+          "text": "Guardar meses"
         },
         {
           "id": "c",
           "text": "Colheita da carne"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ame o seu próximo como a si mesmo",
       "feedbackCorrect": "Ambos ligam amor e cumprimento da lei.",
       "feedbackWrong": {
-        "a": "Meses são o retorno.",
+        "b": "Meses são o retorno.",
         "c": "Carne colhe corrupção."
       },
       "hint": "Compare amor e lei.",
@@ -1101,24 +1101,24 @@
       "options": [
         {
           "id": "a",
-          "text": "melhor"
+          "text": "rudimentos fracos"
         },
         {
           "id": "b",
-          "text": "conhecendo"
+          "text": "melhor"
         },
         {
           "id": "c",
-          "text": "rudimentos fracos"
+          "text": "conhecendo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "rudimentos fracos e pobres",
       "feedbackCorrect": "Rudimentos fracos nomeia o retorno.",
       "feedbackWrong": {
-        "a": "Melhor corrige a frase.",
-        "b": "Conhecendo descreve o presente."
+        "b": "Melhor corrige a frase.",
+        "c": "Conhecendo descreve o presente."
       },
       "hint": "Veja o objeto de voltando.",
       "learningObjective": "Tocar o trecho do retorno.",
@@ -1164,7 +1164,7 @@
       "feedbackWrong": {
         "default": "A semeadura fecha."
       },
-      "hint": "Siga 6:1–8.",
+      "hint": "O trato com o caído alimenta o campo que será colhido.",
       "learningObjective": "Encadear brandura, cargas e semeadura.",
       "evidence": [
         "Gálatas 6:1–8"

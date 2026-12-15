@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Rejeitou o altar e abominou o santuário"
+          "text": "Entregou o altar aos sacerdotes fiéis"
         },
         {
           "id": "b",
-          "text": "Exaltou o altar acima das nações"
-        },
-        {
-          "id": "c",
           "text": "Protegeu o santuário de qualquer dano"
         },
         {
+          "id": "c",
+          "text": "Exaltou o altar acima das nações"
+        },
+        {
           "id": "d",
-          "text": "Entregou o altar aos sacerdotes fiéis"
+          "text": "Rejeitou o altar e abominou o santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O Senhor rejeitou o seu altar, abominou o seu santuário",
       "feedbackCorrect": "Até o culto cai sob a ira do Senhor.",
       "feedbackWrong": {
-        "b": "O texto fala de rejeição, não de exaltação.",
-        "c": "O santuário é abominado, não protegido.",
-        "d": "Há rejeição e entrega aos inimigos."
+        "a": "Há rejeição e entrega aos inimigos.",
+        "b": "O santuário é abominado, não protegido.",
+        "c": "O texto fala de rejeição, não de exaltação."
       },
       "hint": "Leia os dois primeiros verbos.",
       "learningObjective": "Observar a rejeição do santuário.",
@@ -370,7 +370,7 @@
         "a": "O verbo é Lembra-te, não Esquece.",
         "c": "Há apelo de proximidade, não afastamento."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "O clamor pede olhar a desonra.",
       "learningObjective": "Lembrar o verbo do clamor.",
       "evidence": [
         "Lamentações 5:1"
@@ -399,24 +399,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Confissão na disciplina"
-        },
-        {
-          "id": "b",
           "text": "Negação total da culpa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Orgulho sem arrependimento"
+        },
+        {
+          "id": "c",
+          "text": "Confissão na disciplina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Justo é o Senhor, pois me rebelei contra a sua palavra",
       "feedbackCorrect": "A confissão une justiça do Senhor e rebelião da cidade.",
       "feedbackWrong": {
-        "b": "Há confissão explícita de rebelião.",
-        "c": "O tom é de confissão, não de orgulho."
+        "a": "Há confissão explícita de rebelião.",
+        "b": "O tom é de confissão, não de orgulho."
       },
       "hint": "Veja o que a cidade admite após chamar o Senhor de justo.",
       "learningObjective": "Ligar 1:18 à confissão da etapa.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o ouro"
+          "text": "as pedras"
         },
         {
           "id": "b",
-          "text": "as ruas"
+          "text": "o ouro"
         },
         {
           "id": "c",
-          "text": "as pedras"
+          "text": "as ruas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Como se escureceu o ouro!",
       "feedbackCorrect": "O ouro se escureceu: imagem da glória perdida.",
       "feedbackWrong": {
-        "b": "As ruas recebem as pedras; o que escurece é o ouro.",
-        "c": "As pedras estão espalhadas; o que escurece é o ouro."
+        "a": "As pedras estão espalhadas; o que escurece é o ouro.",
+        "c": "As ruas recebem as pedras; o que escurece é o ouro."
       },
       "hint": "Leia a primeira exclamação.",
       "learningObjective": "Identificar o ouro escurecido.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece pelo entristecer; as misericórdias fecham."
       },
-      "hint": "O versículo abre com \"Antes\".",
+      "hint": "Repare em alguém entristecido e na grandeza.",
       "learningObjective": "Reconhecer a sequência de 3:32.",
       "evidence": [
         "Lamentações 3:32"
@@ -558,7 +558,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "cativeiro"
         },
         {
           "id": "b",
@@ -566,16 +566,16 @@
         },
         {
           "id": "c",
-          "text": "cativeiro"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Justo é o Senhor, pois me rebelei",
       "feedbackCorrect": "\"Pois\" introduz a causa: a rebelião confessada.",
       "feedbackWrong": {
-        "b": "\"Justo\" é o atributo; a ligação causal vem depois.",
-        "c": "\"Cativeiro\" é o resultado final, não o marcador."
+        "a": "\"Cativeiro\" é o resultado final, não o marcador.",
+        "b": "\"Justo\" é o atributo; a ligação causal vem depois."
       },
       "hint": "Procure a palavra curta entre as duas cláusulas.",
       "learningObjective": "Reconhecer o marcador de causa em 1:18.",
@@ -598,11 +598,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Entristece, mas se compadece segundo suas misericórdias"
+          "text": "Entristece, mas se compadece"
         },
         {
           "id": "b",
-          "text": "Rejeita para sempre sem qualquer compaixão"
+          "text": "Aflige de bom grado e sem medida"
         },
         {
           "id": "c",
@@ -610,7 +610,7 @@
         },
         {
           "id": "d",
-          "text": "Aflige de bom grado e sem medida"
+          "text": "Rejeita para sempre sem qualquer compaixão"
         }
       ],
       "correctOptionId": "a",
@@ -618,9 +618,9 @@
       "evidenceSpan": "usará de compaixão, conforme a grandeza das suas misericórdias",
       "feedbackCorrect": "Há disciplina, mas também compaixão segundo as misericórdias.",
       "feedbackWrong": {
-        "b": "3:31 nega rejeição definitiva.",
+        "b": "3:33 nega afligir de bom grado.",
         "c": "Há entristecer; não é só consolo.",
-        "d": "3:33 nega afligir de bom grado."
+        "d": "3:31 nega rejeição definitiva."
       },
       "hint": "Leia o movimento de 3:31–32.",
       "learningObjective": "Relacionar disciplina e misericórdia.",
@@ -740,11 +740,11 @@
         },
         {
           "id": "b",
-          "text": "Ira sem qualquer limite"
+          "text": "Ausência de piedade"
         },
         {
           "id": "c",
-          "text": "Ausência de piedade"
+          "text": "Ira sem qualquer limite"
         }
       ],
       "correctOptionId": "a",
@@ -752,8 +752,8 @@
       "evidenceSpan": "conforme a grandeza das suas misericórdias",
       "feedbackCorrect": "Nos dois textos, misericórdia e compaixão marcam o trato de Deus.",
       "feedbackWrong": {
-        "b": "Ambos destacam misericórdia, não ira sem limite.",
-        "c": "Há compaixão e misericórdias."
+        "b": "Há compaixão e misericórdias.",
+        "c": "Ambos destacam misericórdia, não ira sem limite."
       },
       "hint": "Compare o trato de Deus nos dois textos.",
       "learningObjective": "Relacionar misericórdias em Lm e no Salmo.",
@@ -781,11 +781,11 @@
         },
         {
           "id": "b",
-          "text": "peito"
+          "text": "deserto"
         },
         {
           "id": "c",
-          "text": "deserto"
+          "text": "peito"
         }
       ],
       "correctOptionId": "a",
@@ -793,8 +793,8 @@
       "evidenceSpan": "mas a filha do meu povo tornou-se cruel",
       "feedbackCorrect": "\"Mas\" vira a cena: chacais amamentam; o povo tornou-se cruel.",
       "feedbackWrong": {
-        "b": "\"Peito\" descreve os chacais, não o contraste.",
-        "c": "\"Deserto\" fecha a comparação, não marca o contraste."
+        "b": "\"Deserto\" fecha a comparação, não marca o contraste.",
+        "c": "\"Peito\" descreve os chacais, não o contraste."
       },
       "hint": "Procure a palavra curta no meio do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em 4:3.",
@@ -840,7 +840,7 @@
       "feedbackWrong": {
         "default": "Comece pela confissão; a esperança fecha."
       },
-      "hint": "A esperança de 3:31 vem depois da ira.",
+      "hint": "A mão que cobre Sião também mede compaixão.",
       "learningObjective": "Relacionar confissão, ira e esperança.",
       "evidence": [
         "Lamentações 3:31–32"
@@ -915,7 +915,7 @@
         "b": "\"Sucedido\" resume os fatos; o pedido final aponta a desonra.",
         "c": "\"Nossa\" apenas possui a desonra."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Pedem que o Senhor olhe o que os envergonha.",
       "learningObjective": "Sustentar com o texto o clamor sobre a desonra.",
       "evidence": [
         "Lamentações 5:1"
@@ -940,7 +940,7 @@
         },
         {
           "id": "b",
-          "text": "A cidade é inocente e o Senhor injusto"
+          "text": "Na ruína não resta clamor algum"
         },
         {
           "id": "c",
@@ -948,7 +948,7 @@
         },
         {
           "id": "d",
-          "text": "Na ruína não resta clamor algum"
+          "text": "A cidade é inocente e o Senhor injusto"
         }
       ],
       "correctOptionId": "a",
@@ -956,9 +956,9 @@
       "evidenceSpan": "o Senhor não rejeitará para sempre",
       "feedbackCorrect": "Confissão, ira, misericórdia e clamor atravessam a etapa.",
       "feedbackWrong": {
-        "b": "1:18 confessa a justiça do Senhor.",
+        "b": "5:1 abre com clamor.",
         "c": "3:31–32 afirmam misericórdia.",
-        "d": "5:1 abre com clamor."
+        "d": "1:18 confessa a justiça do Senhor."
       },
       "hint": "Una 1:18, 3:31 e 5:1.",
       "learningObjective": "Escolher a interpretação do arco da etapa.",
@@ -1028,7 +1028,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cruel"
+          "text": "Ausente"
         },
         {
           "id": "b",
@@ -1036,7 +1036,7 @@
         },
         {
           "id": "c",
-          "text": "Ausente"
+          "text": "Cruel"
         }
       ],
       "correctOptionId": "b",
@@ -1044,10 +1044,10 @@
       "evidenceSpan": "Justo é o Senhor, pois me rebelei contra a sua palavra",
       "feedbackCorrect": "A confissão começa: Justo é o Senhor.",
       "feedbackWrong": {
-        "a": "O texto não chama o Senhor de cruel.",
-        "c": "O texto afirma justiça, não ausência."
+        "a": "O texto afirma justiça, não ausência.",
+        "c": "O texto não chama o Senhor de cruel."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "A rebelião contra a palavra explica o título.",
       "learningObjective": "Lembrar o termo teológico da confissão.",
       "evidence": [
         "Lamentações 1:18"
@@ -1076,23 +1076,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Lembra-te da herança"
+          "text": "Esquece o teu povo"
         },
         {
           "id": "b",
-          "text": "Esquece o teu povo"
+          "text": "Lembra-te da herança"
         },
         {
           "id": "c",
           "text": "Celebra a ruína alegre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Lembra-te, Senhor, do que nos tem sucedido",
       "feedbackCorrect": "Nos dois textos, o povo pede: Lembra-te.",
       "feedbackWrong": {
-        "b": "Ambos pedem lembrança, não esquecimento.",
+        "a": "Ambos pedem lembrança, não esquecimento.",
         "c": "O tom é de clamor, não de celebração."
       },
       "hint": "Compare o verbo do apelo.",
@@ -1117,24 +1117,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seu santuário"
-        },
-        {
-          "id": "b",
           "text": "dia de festa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seus castelos"
+        },
+        {
+          "id": "c",
+          "text": "seu santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "abominou o seu santuário",
       "feedbackCorrect": "\"Seu santuário\" é o alvo abominado na disciplina.",
       "feedbackWrong": {
-        "b": "\"Dia de festa\" é comparação dos gritos, não o alvo.",
-        "c": "Os castelos são entregues; o lugar santo é o santuário."
+        "a": "\"Dia de festa\" é comparação dos gritos, não o alvo.",
+        "b": "Os castelos são entregues; o lugar santo é o santuário."
       },
       "hint": "Procure o objeto de \"abominou\".",
       "learningObjective": "Sustentar com o texto a queda do santuário.",

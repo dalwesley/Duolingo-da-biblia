@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "alvoroçadora"
+          "text": "vinho"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "alvoroçadora"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "O vinho é zombador",
       "feedbackCorrect": "O vinho é zombador.",
       "feedbackWrong": {
-        "b": "\"Alvoroçador\" descreve a bebida forte.",
-        "c": "\"Vinho\" é o sujeito, não o predicado."
+        "b": "\"Vinho\" é o sujeito, não o predicado.",
+        "c": "\"Alvoroçador\" descreve a bebida forte."
       },
       "hint": "Veja o predicado após é.",
       "learningObjective": "Identificar o que o vinho é.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Evitar contendas"
-        },
-        {
-          "id": "b",
-          "text": "Meter-se em rixas"
-        },
-        {
-          "id": "c",
           "text": "Ser vencido pelo vinho"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Usar dois pesos"
+        },
+        {
+          "id": "c",
+          "text": "Meter-se em rixas"
+        },
+        {
+          "id": "d",
+          "text": "Evitar contendas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "É honroso para o homem evitar contendas",
       "feedbackCorrect": "É honroso evitar contendas.",
       "feedbackWrong": {
-        "b": "Isso é do insensato.",
-        "c": "Isso não é sabedoria.",
-        "d": "Pesos falsos são abominação."
+        "a": "Isso não é sabedoria.",
+        "b": "Pesos falsos são abominação.",
+        "c": "Isso é do insensato."
       },
       "hint": "Objeto de é honroso.",
       "learningObjective": "Observar o que é honroso.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "SENHOR"
+          "text": "REI"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "SÁBIO"
         },
         {
           "id": "c",
-          "text": "preguiçoso"
+          "text": "SENHOR"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o SENHOR os fez",
       "feedbackCorrect": "O SENHOR fez ouvidos e olhos.",
       "feedbackWrong": {
-        "b": "O rei aparece noutros versos.",
-        "c": "Preguiçoso é de 20:4."
+        "a": "Não é \"REI\". O versículo diz \"SENHOR\": o SENHOR os fez.",
+        "b": "Não é \"SÁBIO\". O versículo diz \"SENHOR\": o SENHOR os fez."
       },
       "hint": "Sujeito que os fez.",
       "learningObjective": "Lembrar quem fez os sentidos.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vinho zomba de quem cede"
-        },
-        {
-          "id": "b",
           "text": "Vinho como sabedoria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Embriaguez sem juízo"
+        },
+        {
+          "id": "c",
+          "text": "Vinho zomba de quem cede"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O vinho é zombador",
       "feedbackCorrect": "Zombador liga o vinho ao aviso da cena.",
       "feedbackWrong": {
-        "b": "Quem é vencido não é sábio.",
-        "c": "Há juízo claro."
+        "a": "Quem é vencido não é sábio.",
+        "b": "Há juízo claro."
       },
       "hint": "Veja o predicado do vinho.",
       "learningObjective": "Ligar 20:1 ao autodomínio.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "rixas"
         },
         {
           "id": "b",
-          "text": "honroso"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "rixas"
+          "text": "honroso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas todo insensato se mete em rixas",
       "feedbackCorrect": "\"Mas\" introduz o insensato nas rixas.",
       "feedbackWrong": {
-        "b": "Honroso é o primeiro polo.",
-        "c": "Rixas são o destino do insensato."
+        "a": "Rixas são o destino do insensato.",
+        "c": "Honroso é o primeiro polo."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Compare o homem honroso com as rixas.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 20:3"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Dois pesos e medidas são abominação ao Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Pesos falsos agradam a Deus"
-        },
-        {
-          "id": "c",
           "text": "Só um peso importa"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O Senhor ignora medidas"
+        },
+        {
+          "id": "c",
+          "text": "Pesos falsos agradam a Deus"
+        },
+        {
+          "id": "d",
+          "text": "São abominação ao Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Dois pesos e duas medidas são uma abominação ao Senhor",
       "feedbackCorrect": "Pesos e medidas falsas são abominação.",
       "feedbackWrong": {
-        "b": "São abominação.",
-        "c": "Tanto um quanto outro.",
-        "d": "Há juízo explícito."
+        "a": "Tanto um quanto outro.",
+        "b": "Há juízo explícito.",
+        "c": "São abominação."
       },
       "hint": "Veja o predicado do versículo.",
       "learningObjective": "Relacionar pesos e juízo.",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "integridade"
+          "text": "rixas"
         },
         {
           "id": "b",
@@ -598,18 +598,18 @@
         },
         {
           "id": "c",
-          "text": "rixas"
+          "text": "integridade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "caminha em sua integridade",
       "feedbackCorrect": "O justo caminha em sua integridade.",
       "feedbackWrong": {
-        "b": "Embriaguez é o aviso de 20:1.",
-        "c": "Rixas são do insensato."
+        "a": "Rixas são do insensato.",
+        "b": "Embriaguez é o aviso de 20:1."
       },
-      "hint": "Palavra após \"sua\".",
+      "hint": "Note o modo de andar do justo.",
       "learningObjective": "Lembrar o caminho do justo.",
       "evidence": [
         "Provérbios 20:7"
@@ -638,23 +638,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Não se embriaguem"
+          "text": "Vinho como culto"
         },
         {
           "id": "b",
-          "text": "Vinho como culto"
+          "text": "Não se embriaguem"
         },
         {
           "id": "c",
           "text": "Embriaguez sem aviso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todo aquele que por eles é vencido não é sábio",
       "feedbackCorrect": "Os dois textos alertam contra ser vencido pela bebida.",
       "feedbackWrong": {
-        "b": "Não há culto ao vinho aqui.",
+        "a": "Não há culto ao vinho aqui.",
         "c": "Há aviso claro."
       },
       "hint": "Compare o aviso sobre bebida.",
@@ -754,11 +754,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Autodomínio e justiça vêm de Deus, que fez ouvido e olho"
+          "text": "Rixas são o caminho honroso"
         },
         {
           "id": "b",
-          "text": "Ser vencido pelo vinho é sabedoria"
+          "text": "Autodomínio e justiça vêm de Deus"
         },
         {
           "id": "c",
@@ -766,17 +766,17 @@
         },
         {
           "id": "d",
-          "text": "Rixas são o caminho honroso"
+          "text": "Ser vencido pelo vinho é sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O vinho é zombador",
       "feedbackCorrect": "Vinho, contendas, pesos e sentidos percorrem o capítulo.",
       "feedbackWrong": {
-        "b": "20:1 diz que não é sábio.",
+        "a": "20:3 prefere evitar contendas.",
         "c": "20:10 chama de abominação.",
-        "d": "20:3 prefere evitar contendas."
+        "d": "20:1 diz que não é sábio."
       },
       "hint": "Una vinho, pesos e sentidos.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "abominação"
-        },
-        {
-          "id": "b",
           "text": "alegria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "honra"
+        },
+        {
+          "id": "c",
+          "text": "abominação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "são uma abominação ao Senhor",
       "feedbackCorrect": "São abominação ao Senhor.",
       "feedbackWrong": {
-        "b": "Não há alegria aqui.",
-        "c": "Honra é evitar contendas."
+        "a": "Não há alegria aqui.",
+        "b": "Honra é evitar contendas."
       },
       "hint": "Predicado após \"são uma\".",
       "learningObjective": "Lembrar o juízo sobre pesos.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "Sentidos sem Criador"
+          "text": "Olhos sem propósito"
         },
         {
           "id": "c",
-          "text": "Olhos sem propósito"
+          "text": "Sentidos sem Criador"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "o SENHOR os fez, tanto um quanto o outro",
       "feedbackCorrect": "Os dois textos apontam ao Criador dos sentidos.",
       "feedbackWrong": {
-        "b": "Há Criador explícito.",
-        "c": "Ele os fez de propósito."
+        "b": "Ele os fez de propósito.",
+        "c": "Há Criador explícito."
       },
       "hint": "Compare o Criador nos dois textos.",
       "learningObjective": "Ligar os sentidos ao Criador.",

@@ -212,29 +212,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um cordeiro de um ano"
-        },
-        {
-          "id": "b",
           "text": "Um bode pelo povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Duas rolas sem defeito"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O carneiro do holocausto"
+        },
+        {
+          "id": "d",
+          "text": "Um cordeiro de um ano"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fez chegar o carneiro do holocausto",
       "feedbackCorrect": "O carneiro foi o segundo sacrifício.",
       "feedbackWrong": {
-        "a": "Cordeiro não aparece aqui.",
-        "b": "O bode não é citado.",
-        "c": "Rolas não aparecem nesta cena."
+        "a": "O bode não é citado.",
+        "b": "Rolas não aparecem nesta cena.",
+        "d": "Cordeiro não aparece aqui."
       },
       "hint": "Veja o animal sobre o qual impuseram as mãos de novo.",
       "learningObjective": "Escolher a leitura que o texto sustenta (8:18).",
@@ -302,7 +302,7 @@
       "options": [
         {
           "id": "a",
-          "text": "coração"
+          "text": "redenho"
         },
         {
           "id": "b",
@@ -310,16 +310,16 @@
         },
         {
           "id": "c",
-          "text": "redenho"
+          "text": "coração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o redenho do fígado",
       "feedbackCorrect": "O redenho também era queimado no altar.",
       "feedbackWrong": {
-        "a": "O coração não é citado.",
-        "b": "O sangue já tinha sido usado."
+        "b": "O sangue já tinha sido usado.",
+        "c": "O coração não é citado."
       },
       "hint": "Veja o que Moisés retira junto com a gordura das entranhas.",
       "learningObjective": "Lembrar a palavra exata do versículo (8:16).",
@@ -354,11 +354,11 @@
         },
         {
           "id": "b",
-          "text": "Eles já estavam limpos e não precisavam de nada"
+          "text": "Só o povo precisava de oferta pelo pecado"
         },
         {
           "id": "c",
-          "text": "Só o povo precisava de oferta pelo pecado"
+          "text": "Eles já estavam limpos e não precisavam de nada"
         }
       ],
       "correctOptionId": "a",
@@ -366,8 +366,8 @@
       "evidenceSpan": "o novilho da oferta pelo pecado",
       "feedbackCorrect": "Os próprios sacerdotes começam com expiação.",
       "feedbackWrong": {
-        "b": "O novilho é pela culpa deles.",
-        "c": "Arão e os filhos impõem as mãos."
+        "b": "Arão e os filhos impõem as mãos.",
+        "c": "O novilho é pela culpa deles."
       },
       "hint": "Veja sobre qual oferta Arão impõe as mãos.",
       "learningObjective": "Ligar o versículo ao seu contexto (8:14).",
@@ -425,24 +425,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pele"
+          "text": "acampamento"
         },
         {
           "id": "b",
-          "text": "excremento"
+          "text": "pele"
         },
         {
           "id": "c",
-          "text": "acampamento"
+          "text": "excremento"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foi queimado fora do acampamento",
       "feedbackCorrect": "O novilho do pecado sai do arraial.",
       "feedbackWrong": {
-        "a": "A pele foi queimada junto.",
-        "b": "O excremento também foi queimado."
+        "b": "A pele foi queimada junto.",
+        "c": "O excremento também foi queimado."
       },
       "hint": "Veja o lugar fora do qual o novilho foi levado.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (8:17).",
@@ -465,15 +465,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Para enfeitar os chifres do altar"
+          "text": "Para avisar o povo da oferta"
         },
         {
           "id": "b",
-          "text": "Para marcar o lugar do sacerdote"
+          "text": "Para enfeitar os chifres do altar"
         },
         {
           "id": "c",
-          "text": "Para avisar o povo da oferta"
+          "text": "Para marcar o lugar do sacerdote"
         },
         {
           "id": "d",
@@ -485,9 +485,9 @@
       "evidenceSpan": "e purificou o altar",
       "feedbackCorrect": "O próprio altar precisava ser purificado.",
       "feedbackWrong": {
-        "a": "Não se trata de enfeite.",
-        "b": "O sangue não marca lugar.",
-        "c": "O povo não aparece neste verso."
+        "a": "O povo não aparece neste verso.",
+        "b": "Não se trata de enfeite.",
+        "c": "O sangue não marca lugar."
       },
       "hint": "Veja os dois verbos que Moisés aplica ao altar.",
       "learningObjective": "Escolher a leitura que o texto sustenta (8:15).",
@@ -555,7 +555,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pele"
+          "text": "gordura"
         },
         {
           "id": "b",
@@ -563,16 +563,16 @@
         },
         {
           "id": "c",
-          "text": "gordura"
+          "text": "pele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Moisés queimou a cabeça, os pedaços e a gordura",
       "feedbackCorrect": "Tudo do carneiro sobe ao altar.",
       "feedbackWrong": {
-        "a": "A pele do carneiro não é citada aqui.",
-        "b": "O texto não fala de lã."
+        "b": "O texto não fala de lã.",
+        "c": "A pele do carneiro não é citada aqui."
       },
       "hint": "Veja o que já tinha sido retirado das entranhas no novilho.",
       "learningObjective": "Lembrar a palavra exata do versículo (8:20).",
@@ -719,29 +719,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O cargo de sacerdote apaga o pecado sozinho"
-        },
-        {
-          "id": "b",
-          "text": "O altar é santo por si e não precisa de sangue"
-        },
-        {
-          "id": "c",
           "text": "A consagração depende só da roupa do sacerdote"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Quem serve também precisa de expiação antes de começar"
+        },
+        {
+          "id": "c",
+          "text": "O cargo de sacerdote apaga o pecado sozinho"
+        },
+        {
+          "id": "d",
+          "text": "O altar é santo por si e não precisa de sangue"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para fazer expiação por ele",
       "feedbackCorrect": "Altar e sacerdotes passam pelo sangue.",
       "feedbackWrong": {
-        "a": "Arão impõe as mãos sobre o novilho pelo pecado.",
-        "b": "O altar é purificado com sangue.",
-        "c": "O texto fala de sangue, não de roupa."
+        "a": "O texto fala de sangue, não de roupa.",
+        "c": "Arão impõe as mãos sobre o novilho pelo pecado.",
+        "d": "O altar é purificado com sangue."
       },
       "hint": "Veja sobre quem as mãos são impostas.",
       "learningObjective": "Escolher a leitura que o texto sustenta (8:14–15).",
@@ -809,24 +809,24 @@
       "options": [
         {
           "id": "a",
-          "text": "forte"
-        },
-        {
-          "id": "b",
           "text": "agradável"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "amargo"
+        },
+        {
+          "id": "c",
+          "text": "forte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "era um holocausto de aroma agradável",
       "feedbackCorrect": "O holocausto inteiro agrada ao Senhor.",
       "feedbackWrong": {
-        "a": "O verso não fala de força do cheiro.",
-        "c": "Nada aqui é amargo."
+        "b": "Nada aqui é amargo.",
+        "c": "O verso não fala de força do cheiro."
       },
       "hint": "Veja como o Senhor recebe a oferta queimada.",
       "learningObjective": "Lembrar a palavra exata do versículo (8:21).",

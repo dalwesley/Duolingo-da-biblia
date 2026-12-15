@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vinho"
-      },
-      {
-        "id": "b",
         "text": "legumes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "iguarias"
+      },
+      {
+        "id": "c",
+        "text": "vinho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "dando-lhes em troca legumes",
     "feedbackCorrect": "Em troca das iguarias e do vinho, receberam legumes.",
     "feedbackWrong": {
-      "a": "O vinho foi retirado, não dado em troca.",
-      "c": "As iguarias foram retiradas, não dadas em troca."
+      "b": "As iguarias foram retiradas, não dadas em troca.",
+      "c": "O vinho foi retirado, não dado em troca."
     },
     "hint": "Procure o alimento no fim do versículo.",
     "learningObjective": "Identificar o alimento da troca.",
@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Mais saudáveis e mais robustos"
+        "text": "Iguais aos magos do reino"
       },
       {
         "id": "b",
@@ -101,17 +101,17 @@
       },
       {
         "id": "d",
-        "text": "Iguais aos magos do reino"
+        "text": "Mais saudáveis e mais robustos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "mais saudáveis e estavam mais robustos",
     "feedbackCorrect": "Pareciam mais saudáveis e robustos do que os que comiam as iguarias.",
     "feedbackWrong": {
+      "a": "A comparação com magos vem depois, em 1:20.",
       "b": "O texto fala de saúde e robustez, não de doença.",
-      "c": "O texto diz o contrário: estavam melhores.",
-      "d": "A comparação com magos vem depois, em 1:20."
+      "c": "O texto diz o contrário: estavam melhores."
     },
     "hint": "Compare o estado deles com o dos outros jovens.",
     "learningObjective": "Observar o resultado visível da prova.",
@@ -227,7 +227,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Saber concedido por Deus"
+        "text": "Recusa de servir o rei"
       },
       {
         "id": "b",
@@ -235,16 +235,16 @@
       },
       {
         "id": "c",
-        "text": "Recusa de servir o rei"
+        "text": "Saber concedido por Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
     "feedbackCorrect": "No exílio, o saber dos quatro vem de Deus, não só da corte.",
     "feedbackWrong": {
-      "b": "O texto aponta Deus como doador do saber.",
-      "c": "Eles passam a servir diante do rei (1:19)."
+      "a": "Eles passam a servir diante do rei (1:19).",
+      "b": "O texto aponta Deus como doador do saber."
     },
     "hint": "Veja quem concede o conhecimento.",
     "learningObjective": "Ligar 1:17 ao dom de Deus no exílio.",
@@ -306,20 +306,20 @@
       },
       {
         "id": "b",
-        "text": "falou"
+        "text": "porém"
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "falou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porém, entre todos",
     "feedbackCorrect": "\"Porém\" vira a cena: o rei fala, mas ninguém se iguala.",
     "feedbackWrong": {
       "a": "\"Servir\" é o resultado, não o marcador.",
-      "b": "\"Falou\" descreve a ação do rei, não o contraste."
+      "c": "\"Falou\" descreve a ação do rei, não o contraste."
     },
     "hint": "É a palavra curta depois da fala do rei.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -350,11 +350,11 @@
       },
       {
         "id": "c",
-        "text": "Só Nabucodonosor concede o discernimento"
+        "text": "Os magos ensinam os quatro em segredo"
       },
       {
         "id": "d",
-        "text": "Os magos ensinam os quatro em segredo"
+        "text": "Só Nabucodonosor concede o discernimento"
       }
     ],
     "correctOptionId": "a",
@@ -363,8 +363,8 @@
     "feedbackCorrect": "O saber que o rei mede vem do que Deus concedeu antes.",
     "feedbackWrong": {
       "b": "1:17 atribui o saber a Deus.",
-      "c": "Quem concede é Deus, não o rei.",
-      "d": "O texto não fala de ensino secreto dos magos."
+      "c": "O texto não fala de ensino secreto dos magos.",
+      "d": "Quem concede é Deus, não o rei."
     },
     "hint": "Compare quem dá o saber e o que o rei constata.",
     "learningObjective": "Relacionar o dom de Deus ao resultado na corte.",
@@ -437,11 +437,11 @@
       },
       {
         "id": "b",
-        "text": "roubou"
+        "text": "vendeu"
       },
       {
         "id": "c",
-        "text": "vendeu"
+        "text": "roubou"
       }
     ],
     "correctOptionId": "a",
@@ -449,8 +449,8 @@
     "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
     "feedbackCorrect": "Deus lhes concedeu: o verbo carrega a ação doadora.",
     "feedbackWrong": {
-      "b": "\"Roubou\" não aparece; Deus concede o saber.",
-      "c": "\"Vendeu\" não aparece; Deus concede o saber."
+      "b": "\"Vendeu\" não aparece; Deus concede o saber.",
+      "c": "\"Roubou\" não aparece; Deus concede o saber."
     },
     "hint": "É o verbo ligado a Deus no início do versículo.",
     "learningObjective": "Lembrar o verbo da concessão divina.",
@@ -481,24 +481,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Sabedoria pedida a Deus"
-      },
-      {
-        "id": "b",
         "text": "Recusa de todo aprendizado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sabedoria só da corte"
+      },
+      {
+        "id": "c",
+        "text": "Sabedoria pedida a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
     "feedbackCorrect": "Nos dois textos, a sabedoria é pedida e recebida de Deus.",
     "feedbackWrong": {
-      "b": "O saber é concedido e buscado, não recusado.",
-      "c": "Os textos apontam Deus, não a corte, como fonte."
+      "a": "O saber é concedido e buscado, não recusado.",
+      "b": "Os textos apontam Deus, não a corte, como fonte."
     },
     "hint": "Compare a origem da sabedoria.",
     "learningObjective": "Relacionar o dom em Daniel ao pedido em Tiago.",
@@ -561,11 +561,11 @@
       },
       {
         "id": "b",
-        "text": "quatro jovens"
+        "text": "cultura"
       },
       {
         "id": "c",
-        "text": "cultura"
+        "text": "quatro jovens"
       }
     ],
     "correctOptionId": "a",
@@ -573,8 +573,8 @@
     "evidenceSpan": "discernimento em todas as visões e sonhos",
     "feedbackCorrect": "A Daniel foi dado discernimento em visões e sonhos.",
     "feedbackWrong": {
-      "b": "\"Quatro jovens\" são os receptores comuns do saber.",
-      "c": "\"Cultura\" faz parte do saber comum, não do dom exclusivo."
+      "b": "\"Cultura\" faz parte do saber comum, não do dom exclusivo.",
+      "c": "\"Quatro jovens\" são os receptores comuns do saber."
     },
     "hint": "Procure o que só Daniel recebe no versículo.",
     "learningObjective": "Sustentar com o texto o dom especial de Daniel.",
@@ -597,7 +597,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só a dieta explica todo o desempenho na corte"
+        "text": "Deus se afastou e eles venceram sozinhos"
       },
       {
         "id": "b",
@@ -609,7 +609,7 @@
       },
       {
         "id": "d",
-        "text": "Deus se afastou e eles venceram sozinhos"
+        "text": "Só a dieta explica todo o desempenho na corte"
       }
     ],
     "correctOptionId": "b",
@@ -617,9 +617,9 @@
     "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
     "feedbackCorrect": "A fidelidade no exílio encontra resposta no dom de Deus, não só em técnica humana.",
     "feedbackWrong": {
-      "a": "1:17 atribui o saber a Deus.",
+      "a": "O texto mostra Deus ativo concedendo.",
       "c": "O rei constata; quem concede é Deus.",
-      "d": "O texto mostra Deus ativo concedendo."
+      "d": "1:17 atribui o saber a Deus."
     },
     "hint": "Compare cada opção com quem concede o saber.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -689,24 +689,24 @@
     "options": [
       {
         "id": "a",
-        "text": "coroa"
-      },
-      {
-        "id": "b",
         "text": "sabedoria"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "riqueza"
+      },
+      {
+        "id": "c",
+        "text": "coroa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "conhecimento e sabedoria",
     "feedbackCorrect": "Deus concede conhecimento e sabedoria — o termo carrega o sentido da cena.",
     "feedbackWrong": {
-      "a": "\"Coroa\" não aparece em 1:17.",
-      "c": "\"Riqueza\" não é o que 1:17 destaca."
+      "b": "\"Riqueza\" não é o que 1:17 destaca.",
+      "c": "\"Coroa\" não aparece em 1:17."
     },
     "hint": "É uma das duas palavras do que Deus concede.",
     "learningObjective": "Lembrar o termo-chave do dom.",
@@ -737,23 +737,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Do Senhor vem o saber"
+        "text": "Magos ensinam a Torah"
       },
       {
         "id": "b",
-        "text": "Magos ensinam a Torah"
+        "text": "Do Senhor vem o saber"
       },
       {
         "id": "c",
         "text": "Saber nasce do acaso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Deus lhes concedeu conhecimento e sabedoria",
     "feedbackCorrect": "Nos dois textos, do Senhor vem o conhecimento e a sabedoria.",
     "feedbackWrong": {
-      "b": "Nenhum dos textos aponta magos como fonte.",
+      "a": "Nenhum dos textos aponta magos como fonte.",
       "c": "Os textos atribuem o saber a Deus."
     },
     "hint": "Compare a origem do saber.",
@@ -813,7 +813,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mistério"
+        "text": "noite"
       },
       {
         "id": "b",
@@ -821,16 +821,16 @@
       },
       {
         "id": "c",
-        "text": "noite"
+        "text": "mistério"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o mistério foi revelado a Daniel",
     "feedbackCorrect": "O mistério foi revelado a Daniel numa visão de noite.",
     "feedbackWrong": {
-      "b": "\"Céus\" aponta a Deus, não o conteúdo revelado.",
-      "c": "\"Noite\" é quando veio a visão, não o que foi revelado."
+      "a": "\"Noite\" é quando veio a visão, não o que foi revelado.",
+      "b": "\"Céus\" aponta a Deus, não o conteúdo revelado."
     },
     "hint": "Procure o sujeito do que foi revelado.",
     "learningObjective": "Identificar o que Deus revelou.",
@@ -853,28 +853,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Dos magos da Babilônia"
-      },
-      {
-        "id": "b",
         "text": "De Arioque"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "De Deus"
+      },
+      {
+        "id": "c",
+        "text": "Dos magos da Babilônia"
       },
       {
         "id": "d",
         "text": "Do rei Nabucodonosor"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "dele são a sabedoria e o poder",
     "feedbackCorrect": "De Deus são a sabedoria e o poder.",
     "feedbackWrong": {
-      "a": "Os magos não podem revelar o mistério.",
-      "b": "Arioque só introduz Daniel ao rei.",
+      "a": "Arioque só introduz Daniel ao rei.",
+      "c": "Os magos não podem revelar o mistério.",
       "d": "O louvor é ao nome de Deus, não ao rei."
     },
     "hint": "Veja a razão do louvor no versículo.",
@@ -943,7 +943,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esconde"
+        "text": "vende"
       },
       {
         "id": "b",
@@ -951,7 +951,7 @@
       },
       {
         "id": "c",
-        "text": "vende"
+        "text": "esconde"
       }
     ],
     "correctOptionId": "b",
@@ -959,8 +959,8 @@
     "evidenceSpan": "que revela os mistérios",
     "feedbackCorrect": "Há um Deus nos céus que revela os mistérios.",
     "feedbackWrong": {
-      "a": "O texto diz que Ele revela, não esconde.",
-      "c": "\"Vende\" não aparece; Deus revela."
+      "a": "\"Vende\" não aparece; Deus revela.",
+      "c": "O texto diz que Ele revela, não esconde."
     },
     "hint": "É o verbo da ação de Deus no versículo.",
     "learningObjective": "Lembrar a ação de Deus sobre os mistérios.",
@@ -1066,24 +1066,24 @@
     "options": [
       {
         "id": "a",
-        "text": "visão"
-      },
-      {
-        "id": "b",
         "text": "por isso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "noite"
+      },
+      {
+        "id": "c",
+        "text": "visão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por isso, Daniel louvou",
     "feedbackCorrect": "\"Por isso\" marca o resultado: revelado, Daniel louva.",
     "feedbackWrong": {
-      "a": "\"Visão\" é o meio, não o marcador.",
-      "c": "\"Noite\" indica quando, não a ligação lógica."
+      "b": "\"Noite\" indica quando, não a ligação lógica.",
+      "c": "\"Visão\" é o meio, não o marcador."
     },
     "hint": "É a expressão entre a visão e o louvor.",
     "learningObjective": "Reconhecer o marcador de resultado.",
@@ -1106,29 +1106,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só Deus revela o que nenhum sábio pode"
-      },
-      {
-        "id": "b",
         "text": "Os magos corrigem o que Deus esconde"
       },
       {
+        "id": "b",
+        "text": "Sábios e Deus revelam com o mesmo poder"
+      },
+      {
         "id": "c",
-        "text": "Daniel nega que exista Deus nos céus"
+        "text": "Só Deus revela o que nenhum sábio pode"
       },
       {
         "id": "d",
-        "text": "Sábios e Deus revelam com o mesmo poder"
+        "text": "Daniel nega que exista Deus nos céus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas há um Deus nos céus que revela os mistérios",
     "feedbackCorrect": "Humanos não podem; Deus nos céus revela o mistério.",
     "feedbackWrong": {
-      "b": "Não há correção dos magos sobre Deus.",
-      "c": "Daniel afirma que há um Deus nos céus.",
-      "d": "O texto nega a capacidade dos sábios."
+      "a": "Não há correção dos magos sobre Deus.",
+      "b": "O texto nega a capacidade dos sábios.",
+      "d": "Daniel afirma que há um Deus nos céus."
     },
     "hint": "Repare no contraste depois de \"Mas\".",
     "learningObjective": "Relacionar incapacidade humana e revelação divina.",
@@ -1196,26 +1196,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "Assim"
       },
       {
         "id": "b",
-        "text": "Assim"
+        "text": "Mas"
       },
       {
         "id": "c",
         "text": "Logo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas há um Deus nos céus",
     "feedbackCorrect": "\"Mas\" abre o contraste: humanos não podem; Deus revela.",
     "feedbackWrong": {
-      "b": "\"Assim\" não abre 2:28.",
+      "a": "\"Assim\" não abre 2:28.",
       "c": "\"Logo\" não abre 2:28."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Repare no Deus nos céus, não nos magos do rei.",
     "learningObjective": "Lembrar o marcador de contraste em 2:28.",
     "evidence": [
       "Daniel 2:28"
@@ -1244,24 +1244,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Magos vencem sozinhos"
-      },
-      {
-        "id": "b",
         "text": "Reis inventam mistérios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus dá a interpretação"
+      },
+      {
+        "id": "c",
+        "text": "Magos vencem sozinhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "há um Deus nos céus que revela os mistérios",
     "feedbackCorrect": "José e Daniel apontam: a interpretação vem de Deus.",
     "feedbackWrong": {
-      "a": "Os textos apontam Deus, não magos.",
-      "b": "Os textos não dizem que reis inventam o mistério."
+      "a": "Os textos não dizem que reis inventam o mistério.",
+      "c": "Os textos apontam Deus, não magos."
     },
     "hint": "Compare quem dá a interpretação do sonho.",
     "learningObjective": "Relacionar Daniel e José na revelação de sonhos.",
@@ -1360,7 +1360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O mistério permanece fechado para sempre"
+        "text": "Daniel inventou o sonho para se salvar"
       },
       {
         "id": "b",
@@ -1368,7 +1368,7 @@
       },
       {
         "id": "c",
-        "text": "Daniel inventou o sonho para se salvar"
+        "text": "O mistério permanece fechado para sempre"
       },
       {
         "id": "d",
@@ -1380,9 +1380,9 @@
     "evidenceSpan": "há um Deus nos céus que revela os mistérios",
     "feedbackCorrect": "A revelação vem de Deus nos céus, não da técnica da corte.",
     "feedbackWrong": {
-      "a": "O mistério é revelado a Daniel e anunciado ao rei.",
+      "a": "O texto fala de revelação recebida, não de invenção.",
       "b": "2:27 exclui magos; 2:28 aponta só a Deus.",
-      "c": "O texto fala de revelação recebida, não de invenção."
+      "c": "O mistério é revelado a Daniel e anunciado ao rei."
     },
     "hint": "Compare cada opção com 2:27–28.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -1452,7 +1452,7 @@
     "options": [
       {
         "id": "a",
-        "text": "riqueza"
+        "text": "coroa"
       },
       {
         "id": "b",
@@ -1460,7 +1460,7 @@
       },
       {
         "id": "c",
-        "text": "coroa"
+        "text": "riqueza"
       }
     ],
     "correctOptionId": "b",
@@ -1468,8 +1468,8 @@
     "evidenceSpan": "dele são a sabedoria e o poder",
     "feedbackCorrect": "Dele são a sabedoria e o poder — termo que carrega o sentido da cena.",
     "feedbackWrong": {
-      "a": "\"Riqueza\" não é o par com poder em 2:20.",
-      "c": "\"Coroa\" não aparece em 2:20."
+      "a": "\"Coroa\" não aparece em 2:20.",
+      "c": "\"Riqueza\" não é o par com poder em 2:20."
     },
     "hint": "É o que Daniel liga ao nome de Deus.",
     "learningObjective": "Lembrar o termo-chave do louvor.",
@@ -1500,24 +1500,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Trevas vencem a luz"
-      },
-      {
-        "id": "b",
         "text": "Deus revela o profundo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Reis escondem a verdade"
+      },
+      {
+        "id": "c",
+        "text": "Trevas vencem a luz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Ele revela o profundo e o escondido",
     "feedbackCorrect": "Nos dois textos, Deus revela o profundo que estava escondido.",
     "feedbackWrong": {
-      "a": "Os textos falam de revelação, não de vitória das trevas.",
-      "c": "O foco é Deus que revela, não reis que escondem."
+      "b": "O foco é Deus que revela, não reis que escondem.",
+      "c": "Os textos falam de revelação, não de vitória das trevas."
     },
     "hint": "Compare o que é revelado do profundo.",
     "learningObjective": "Ligar a revelação do profundo em Daniel e em Paulo.",
@@ -1576,24 +1576,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sete vezes"
-      },
-      {
-        "id": "b",
         "text": "fúria"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "rosto"
+      },
+      {
+        "id": "c",
+        "text": "sete vezes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "sete vezes mais do que se costumava",
     "feedbackCorrect": "A fornalha deveria ser acesa sete vezes mais.",
     "feedbackWrong": {
-      "b": "\"Fúria\" descreve o rei, não a medida do fogo.",
-      "c": "\"Rosto\" descreve a expressão, não a medida."
+      "a": "\"Fúria\" descreve o rei, não a medida do fogo.",
+      "b": "\"Rosto\" descreve a expressão, não a medida."
     },
     "hint": "Procure o número no mandato do rei.",
     "learningObjective": "Identificar a intensidade da fornalha.",
@@ -1620,25 +1620,25 @@
       },
       {
         "id": "b",
-        "text": "Poder algum"
+        "text": "Cheiro agradável de perfume"
       },
       {
         "id": "c",
-        "text": "Força para aquecer a cidade"
+        "text": "Poder algum"
       },
       {
         "id": "d",
-        "text": "Cheiro agradável de perfume"
+        "text": "Força para aquecer a cidade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o fogo não teve poder algum sobre os corpos deles",
     "feedbackCorrect": "O fogo não teve poder algum sobre os corpos deles.",
     "feedbackWrong": {
       "a": "Não há ordem para apagar; eles saem intactos.",
-      "c": "O foco é o corpo deles, não a cidade.",
-      "d": "O texto diz que nem cheiro de fogo passou."
+      "b": "O texto diz que nem cheiro de fogo passou.",
+      "d": "O foco é o corpo deles, não a cidade."
     },
     "hint": "Veja o que os oficiais observam.",
     "learningObjective": "Observar a impotência do fogo.",
@@ -1706,11 +1706,11 @@
     "options": [
       {
         "id": "a",
-        "text": "exército"
+        "text": "vento"
       },
       {
         "id": "b",
-        "text": "vento"
+        "text": "exército"
       },
       {
         "id": "c",
@@ -1722,8 +1722,8 @@
     "evidenceSpan": "enviou seu anjo e livrou seus servos",
     "feedbackCorrect": "Deus enviou seu anjo e livrou seus servos.",
     "feedbackWrong": {
-      "a": "\"Exército\" não é o enviado em 3:28.",
-      "b": "\"Vento\" não aparece em 3:28."
+      "a": "\"Vento\" não aparece em 3:28.",
+      "b": "\"Exército\" não é o enviado em 3:28."
     },
     "hint": "É quem foi enviado no versículo.",
     "learningObjective": "Lembrar o enviado do livramento.",
@@ -1754,11 +1754,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga antes do fogo"
+        "text": "Adoração à imagem"
       },
       {
         "id": "b",
-        "text": "Adoração à imagem"
+        "text": "Fuga antes do fogo"
       },
       {
         "id": "c",
@@ -1770,8 +1770,8 @@
     "evidenceSpan": "livrou seus servos, que confiaram nele",
     "feedbackCorrect": "O livramento responde à confiança dos três no fogo.",
     "feedbackWrong": {
-      "a": "Eles foram lançados no fogo, não fugiram.",
-      "b": "Eles recusaram adorar a imagem."
+      "a": "Eles recusaram adorar a imagem.",
+      "b": "Eles foram lançados no fogo, não fugiram."
     },
     "hint": "Veja a razão do livramento no versículo.",
     "learningObjective": "Ligar o livramento à confiança no Altíssimo.",
@@ -1829,24 +1829,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pois"
-      },
-      {
-        "id": "b",
         "text": "exceto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Bendito"
+      },
+      {
+        "id": "c",
+        "text": "pois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois não quiseram cumprir a palavra do rei",
     "feedbackCorrect": "\"Pois\" liga o livramento à confiança e à recusa.",
     "feedbackWrong": {
-      "b": "\"Exceto\" fecha a exclusividade do Deus deles.",
-      "c": "\"Bendito\" abre o louvor, não a razão."
+      "a": "\"Exceto\" fecha a exclusividade do Deus deles.",
+      "b": "\"Bendito\" abre o louvor, não a razão."
     },
     "hint": "É a palavra curta antes de \"não quiseram\".",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -1869,29 +1869,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Três atados viram quatro soltos sem dano"
-      },
-      {
-        "id": "b",
         "text": "O quarto é um dos executores"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "O rei vê só cinzas dos três"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Os três saem antes de entrar no fogo"
+      },
+      {
+        "id": "d",
+        "text": "Três atados viram quatro soltos sem dano"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Vejo quatro homens soltos andando no meio do fogo",
     "feedbackCorrect": "Lançaram três atados; o rei vê quatro soltos sem dano.",
     "feedbackWrong": {
-      "b": "Os executores morreram nas chamas (3:22).",
-      "c": "O rei vê homens andando, não cinzas.",
-      "d": "Eles caíram dentro da fornalha (3:23)."
+      "a": "Os executores morreram nas chamas (3:22).",
+      "b": "O rei vê homens andando, não cinzas.",
+      "c": "Eles caíram dentro da fornalha (3:23)."
     },
     "hint": "Compare o número e a condição.",
     "learningObjective": "Relacionar lançamento e visão do rei.",
@@ -1959,24 +1959,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Distante"
-      },
-      {
-        "id": "b",
         "text": "Silencioso"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Altíssimo"
+      },
+      {
+        "id": "c",
+        "text": "Distante"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "servos do Deus Altíssimo",
     "feedbackCorrect": "O rei chama o Deus deles de Altíssimo.",
     "feedbackWrong": {
-      "a": "\"Distante\" não é o título em 3:26.",
-      "b": "\"Silencioso\" não aparece em 3:26."
+      "a": "\"Silencioso\" não aparece em 3:26.",
+      "c": "\"Distante\" não é o título em 3:26."
     },
     "hint": "É o adjetivo do Deus deles no chamado.",
     "learningObjective": "Lembrar o título reconhecido pelo rei.",
@@ -2083,23 +2083,23 @@
     "options": [
       {
         "id": "a",
-        "text": "vestes"
+        "text": "confiaram"
       },
       {
         "id": "b",
-        "text": "confiaram"
+        "text": "vestes"
       },
       {
         "id": "c",
         "text": "sátrapas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que confiaram nele",
     "feedbackCorrect": "Eles confiaram nele — essa é a postura do livramento.",
     "feedbackWrong": {
-      "a": "\"Vestes\" descreve o resultado, não a postura.",
+      "b": "\"Vestes\" descreve o resultado, não a postura.",
       "c": "\"Sátrapas\" aparece em 3:27, não como postura deles."
     },
     "hint": "Procure o verbo da confiança.",
@@ -2123,29 +2123,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O fogo era fraco e por isso não queimou"
+        "text": "O anjo veio porque eles adoraram a imagem"
       },
       {
         "id": "b",
-        "text": "A confiança no Deus deles vence o poder do fogo"
-      },
-      {
-        "id": "c",
         "text": "Eles foram salvos por obedecer ao rei"
       },
       {
+        "id": "c",
+        "text": "O fogo era fraco e por isso não queimou"
+      },
+      {
         "id": "d",
-        "text": "O anjo veio porque eles adoraram a imagem"
+        "text": "A confiança no Deus deles vence o poder do fogo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "o fogo não teve poder algum sobre os corpos deles",
     "feedbackCorrect": "O fogo extremo não vence quem confia no Deus que livra.",
     "feedbackWrong": {
-      "a": "A fornalha estava sete vezes mais acesa e matou executores.",
-      "c": "Eles não cumpriram a palavra do rei.",
-      "d": "Eles recusaram adorar outro deus."
+      "a": "Eles recusaram adorar outro deus.",
+      "b": "Eles não cumpriram a palavra do rei.",
+      "c": "A fornalha estava sete vezes mais acesa e matou executores."
     },
     "hint": "Compare cada opção com 3:27–28.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -2219,22 +2219,22 @@
       },
       {
         "id": "b",
-        "text": "perfume"
+        "text": "poder"
       },
       {
         "id": "c",
-        "text": "poder"
+        "text": "perfume"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o fogo não teve poder algum",
     "feedbackCorrect": "O fogo não teve poder — termo que carrega a impotência do julgamento.",
     "feedbackWrong": {
       "a": "\"Música\" não aparece em 3:27.",
-      "b": "\"Perfume\" não é o que 3:27 nega."
+      "c": "\"Perfume\" não é o que 3:27 nega."
     },
-    "hint": "É o que o fogo não teve.",
+    "hint": "Repare no cabelo e nas vestes intactos.",
     "learningObjective": "Lembrar o termo da impotência do fogo.",
     "evidence": [
       "Daniel 3:27"
@@ -2267,20 +2267,20 @@
       },
       {
         "id": "b",
-        "text": "Exílio sem esperança"
+        "text": "Anjo e livramento"
       },
       {
         "id": "c",
-        "text": "Anjo e livramento"
+        "text": "Exílio sem esperança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "enviou seu anjo e livrou seus servos",
     "feedbackCorrect": "Nos dois textos, o anjo do Senhor está ligado ao livramento.",
     "feedbackWrong": {
       "a": "Daniel 3 celebra a recusa de adorar outro deus.",
-      "b": "Os textos apontam livramento, não desespero."
+      "c": "Os textos apontam livramento, não desespero."
     },
     "hint": "Compare o papel do anjo.",
     "learningObjective": "Ligar o anjo em Daniel ao anjo que cerca em Salmos.",
@@ -2343,20 +2343,20 @@
       },
       {
         "id": "b",
-        "text": "teu reino"
+        "text": "do céu"
       },
       {
         "id": "c",
-        "text": "do céu"
+        "text": "teu reino"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Já passou de ti o teu reino",
     "feedbackCorrect": "A voz anuncia: já passou de ti o teu reino.",
     "feedbackWrong": {
       "a": "\"Uma voz\" anuncia; o que passa é o reino.",
-      "c": "\"Do céu\" indica origem da voz, não o que passou."
+      "b": "\"Do céu\" indica origem da voz, não o que passou."
     },
     "hint": "Procure o que a voz diz que passou.",
     "learningObjective": "Identificar a sentença sobre o reino.",
@@ -2379,7 +2379,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Iguarias da mesa real"
+        "text": "Erva como os bois"
       },
       {
         "id": "b",
@@ -2387,20 +2387,20 @@
       },
       {
         "id": "c",
-        "text": "Erva como os bois"
+        "text": "Iguarias da mesa real"
       },
       {
         "id": "d",
         "text": "Frutos do jardim"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "passando a comer erva como os bois",
     "feedbackCorrect": "Ele passou a comer erva como os bois.",
     "feedbackWrong": {
-      "a": "O texto o põe entre os animais, não na mesa real.",
       "b": "Não há pão do templo neste versículo.",
+      "c": "O texto o põe entre os animais, não na mesa real.",
       "d": "O texto fala de erva, como os bois."
     },
     "hint": "Veja a comparação com os animais.",
@@ -2469,7 +2469,7 @@
     "options": [
       {
         "id": "a",
-        "text": "coroar"
+        "text": "elogiar"
       },
       {
         "id": "b",
@@ -2477,7 +2477,7 @@
       },
       {
         "id": "c",
-        "text": "elogiar"
+        "text": "coroar"
       }
     ],
     "correctOptionId": "b",
@@ -2485,8 +2485,8 @@
     "evidenceSpan": "ele tem poder para humilhar os que se conduzem com soberba",
     "feedbackCorrect": "Ele tem poder para humilhar os que se conduzem com soberba.",
     "feedbackWrong": {
-      "a": "O texto fala de humilhar, não de coroar.",
-      "c": "O texto não fala de elogiar soberbos."
+      "a": "O texto não fala de elogiar soberbos.",
+      "c": "O texto fala de humilhar, não de coroar."
     },
     "hint": "É o verbo da ação sobre os soberbos.",
     "learningObjective": "Lembrar a ação de Deus sobre a soberba.",
@@ -2521,20 +2521,20 @@
       },
       {
         "id": "b",
-        "text": "Louvor imediato ao Altíssimo"
+        "text": "Glória atribuída a si"
       },
       {
         "id": "c",
-        "text": "Glória atribuída a si"
+        "text": "Louvor imediato ao Altíssimo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "com o poder de minha força e para a glória de minha majestade",
     "feedbackCorrect": "A jactância do rei prepara a sentença que o humilha.",
     "feedbackWrong": {
       "a": "O reino lhe é tirado, não abdicação voluntária.",
-      "b": "O louvor ao Altíssimo vem depois, em 4:34–37."
+      "c": "O louvor ao Altíssimo vem depois, em 4:34–37."
     },
     "hint": "Veja a quem ele atribui a glória.",
     "learningObjective": "Ligar a jactância ao julgamento que vem.",
@@ -2596,20 +2596,20 @@
       },
       {
         "id": "b",
-        "text": "até que"
+        "text": "ervas"
       },
       {
         "id": "c",
-        "text": "ervas"
+        "text": "até que"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "até que aprendas que o Altíssimo tem domínio",
     "feedbackCorrect": "\"Até que\" marca o propósito: aprender o domínio do Altíssimo.",
     "feedbackWrong": {
       "a": "\"Bois\" é comparação, não o marcador.",
-      "c": "\"Ervas\" descreve o alimento, não o limite."
+      "b": "\"Ervas\" descreve o alimento, não o limite."
     },
     "hint": "É a expressão antes de \"aprendas\".",
     "learningObjective": "Reconhecer o marcador de propósito.",
@@ -2632,7 +2632,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A jactância é interrompida pela voz do céu"
+        "text": "A sentença só viria muitos anos depois"
       },
       {
         "id": "b",
@@ -2640,21 +2640,21 @@
       },
       {
         "id": "c",
-        "text": "A sentença só viria muitos anos depois"
+        "text": "O céu elogia a força do rei"
       },
       {
         "id": "d",
-        "text": "O céu elogia a força do rei"
+        "text": "A jactância é interrompida pela voz do céu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Estava ainda a palavra na boca do rei, quando uma voz desceu do céu",
     "feedbackCorrect": "Ainda na boca a jactância, a voz anuncia: o reino passou.",
     "feedbackWrong": {
+      "a": "4:33: naquela mesma hora cumpriu-se.",
       "b": "A voz fala enquanto a palavra ainda está na boca.",
-      "c": "4:33: naquela mesma hora cumpriu-se.",
-      "d": "A voz anuncia perda do reino, não elogio."
+      "c": "A voz anuncia perda do reino, não elogio."
     },
     "hint": "Veja o momento em que a voz desce.",
     "learningObjective": "Relacionar a palavra soberba à sentença imediata.",
@@ -2722,24 +2722,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Altíssimo"
+        "text": "Sátrapa"
       },
       {
         "id": "b",
-        "text": "adivinho"
+        "text": "Altíssimo"
       },
       {
         "id": "c",
-        "text": "sátrapa"
+        "text": "Adivinho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Altíssimo tem domínio sobre o reino dos homens",
     "feedbackCorrect": "O Altíssimo tem domínio sobre o reino dos homens.",
     "feedbackWrong": {
-      "b": "\"Adivinho\" não aparece em 4:32.",
-      "c": "\"Sátrapa\" não é quem tem o domínio em 4:32."
+      "a": "\"Sátrapa\" não é quem tem o domínio em 4:32.",
+      "c": "\"Adivinho\" não aparece em 4:32."
     },
     "hint": "É o título de quem governa o reino.",
     "learningObjective": "Lembrar quem detém o domínio.",
@@ -2770,23 +2770,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Soberba garante o trono"
+        "text": "Soberba precede a queda"
       },
       {
         "id": "b",
-        "text": "Soberba precede a queda"
+        "text": "Soberba garante o trono"
       },
       {
         "id": "c",
         "text": "Humildade é fraqueza"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele tem poder para humilhar os que se conduzem com soberba",
     "feedbackCorrect": "Nos dois textos, a soberba encontra queda e humilhação.",
     "feedbackWrong": {
-      "a": "Os textos ligam soberba a humilhação, não a garantia.",
+      "b": "Os textos ligam soberba a humilhação, não a garantia.",
       "c": "O contraste é com soberba, não com humildade fraca."
     },
     "hint": "Compare soberba e consequência.",
@@ -2847,23 +2847,23 @@
     "options": [
       {
         "id": "a",
-        "text": "caminhos"
+        "text": "soberba"
       },
       {
         "id": "b",
-        "text": "soberba"
+        "text": "caminhos"
       },
       {
         "id": "c",
         "text": "obras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os que se conduzem com soberba",
     "feedbackCorrect": "Deus humilha os que se conduzem com soberba.",
     "feedbackWrong": {
-      "a": "\"Caminhos\" são justos; a postura humilhada é a soberba.",
+      "b": "\"Caminhos\" são justos; a postura humilhada é a soberba.",
       "c": "\"Obras\" são verdadeiras; a postura humilhada é a soberba."
     },
     "hint": "Procure a palavra da postura no fim.",
@@ -2887,7 +2887,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A soberba do rei foi aprovada como virtude"
+        "text": "Deus pode humilhar quem se conduz com soberba"
       },
       {
         "id": "b",
@@ -2895,21 +2895,21 @@
       },
       {
         "id": "c",
-        "text": "O domínio humano é absoluto e sem limite"
+        "text": "A soberba do rei foi aprovada como virtude"
       },
       {
         "id": "d",
-        "text": "Deus pode humilhar quem se conduz com soberba"
+        "text": "O domínio humano é absoluto e sem limite"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ele tem poder para humilhar os que se conduzem com soberba",
     "feedbackCorrect": "O Rei do céu governa e pode humilhar a soberba humana.",
     "feedbackWrong": {
-      "a": "4:37 condena a soberba.",
       "b": "O texto afirma o domínio do Altíssimo.",
-      "c": "4:32: o Altíssimo dá o reino a quem quiser."
+      "c": "4:37 condena a soberba.",
+      "d": "4:32: o Altíssimo dá o reino a quem quiser."
     },
     "hint": "Compare cada opção com 4:32 e 4:37.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -3027,7 +3027,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus humilha os altos"
+        "text": "Reis mandam no céu"
       },
       {
         "id": "b",
@@ -3035,16 +3035,16 @@
       },
       {
         "id": "c",
-        "text": "Reis mandam no céu"
+        "text": "Deus humilha os altos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ele tem poder para humilhar os que se conduzem com soberba",
     "feedbackCorrect": "Nos dois textos, Deus derruba ou humilha os poderosos soberbos.",
     "feedbackWrong": {
-      "b": "Os textos mostram ação contra a soberba.",
-      "c": "O foco é o governo de Deus, não o dos reis."
+      "a": "O foco é o governo de Deus, não o dos reis.",
+      "b": "Os textos mostram ação contra a soberba."
     },
     "hint": "Compare a ação de Deus sobre os altos.",
     "learningObjective": "Ligar a humilhação em Daniel ao cântico de Lucas.",
@@ -3103,7 +3103,7 @@
     "options": [
       {
         "id": "a",
-        "text": "candelabro"
+        "text": "palácio"
       },
       {
         "id": "b",
@@ -3111,7 +3111,7 @@
       },
       {
         "id": "c",
-        "text": "palácio"
+        "text": "candelabro"
       }
     ],
     "correctOptionId": "b",
@@ -3119,8 +3119,8 @@
     "evidenceSpan": "apareceram dedos de uma mão humana, que escreviam",
     "feedbackCorrect": "Apareceram dedos de uma mão humana escrevendo.",
     "feedbackWrong": {
-      "a": "\"Candelabro\" indica o lugar, não o que escreve.",
-      "c": "\"Palácio\" é o cenário, não o que escreve."
+      "a": "\"Palácio\" é o cenário, não o que escreve.",
+      "c": "\"Candelabro\" indica o lugar, não o que escreve."
     },
     "hint": "Procure o que apareceu diante do candelabro.",
     "learningObjective": "Identificar o que escreve na parede.",
@@ -3143,29 +3143,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Aos deuses de ouro e pedra"
+        "text": "Ao Deus de Jerusalém"
       },
       {
         "id": "b",
-        "text": "Somente a Belsazar"
-      },
-      {
-        "id": "c",
         "text": "Aos profetas de Judá"
       },
       {
+        "id": "c",
+        "text": "Somente a Belsazar"
+      },
+      {
         "id": "d",
-        "text": "Ao Deus de Jerusalém"
+        "text": "Deuses de ouro e pedra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "louvaram os deuses de ouro, de prata, de bronze, de ferro, de madeira e de pedra",
     "feedbackCorrect": "Louvaram deuses de ouro, prata, bronze, ferro, madeira e pedra.",
     "feedbackWrong": {
-      "b": "O louvor é aos deuses materiais.",
-      "c": "Não há louvor a profetas neste versículo.",
-      "d": "O texto aponta ídolos, não o Deus de Jerusalém."
+      "a": "O texto aponta ídolos, não o Deus de Jerusalém.",
+      "b": "Não há louvor a profetas neste versículo.",
+      "c": "O louvor é aos deuses materiais."
     },
     "hint": "Veja o objeto do louvor.",
     "learningObjective": "Observar o louvor idólatra.",
@@ -3233,7 +3233,7 @@
     "options": [
       {
         "id": "a",
-        "text": "templo"
+        "text": "mercado"
       },
       {
         "id": "b",
@@ -3241,16 +3241,16 @@
       },
       {
         "id": "c",
-        "text": "mercado"
+        "text": "templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "havia retirado do templo que estava em Jerusalém",
     "feedbackCorrect": "Os utensílios vieram do templo em Jerusalém.",
     "feedbackWrong": {
-      "b": "\"Palácio\" não é a origem em 5:2.",
-      "c": "\"Mercado\" não aparece em 5:2."
+      "a": "\"Mercado\" não aparece em 5:2.",
+      "b": "\"Palácio\" não é a origem em 5:2."
     },
     "hint": "É o lugar sagrado nomeado no versículo.",
     "learningObjective": "Lembrar a origem dos utensílios.",
@@ -3356,24 +3356,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sábios"
+        "text": "mas"
       },
       {
         "id": "b",
-        "text": "rei"
+        "text": "sábios"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "rei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas não puderam ler a inscrição",
     "feedbackCorrect": "\"Mas\" marca: entraram, porém não puderam ler.",
     "feedbackWrong": {
-      "a": "\"Sábios\" são os agentes, não o marcador.",
-      "b": "\"Rei\" é o destinatário, não o marcador."
+      "b": "\"Sábios\" são os agentes, não o marcador.",
+      "c": "\"Rei\" é o destinatário, não o marcador."
     },
     "hint": "É a palavra curta antes de \"não puderam\".",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -3396,11 +3396,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A escrita elogia os deuses de ouro"
+        "text": "O louvor idólatra é seguido na hora pela escrita"
       },
       {
         "id": "b",
-        "text": "O louvor idólatra é seguido na hora pela escrita"
+        "text": "A escrita elogia os deuses de ouro"
       },
       {
         "id": "c",
@@ -3411,12 +3411,12 @@
         "text": "O rei interrompe o banquete antes de qualquer sinal"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Na mesma hora, apareceram dedos de uma mão humana",
     "feedbackCorrect": "O louvor aos ídolos é seguido, na mesma hora, pela escrita na parede.",
     "feedbackWrong": {
-      "a": "A escrita traz terror, não elogio.",
+      "b": "A escrita traz terror, não elogio.",
       "c": "Os sábios são chamados depois.",
       "d": "O sinal vem durante o banquete."
     },
@@ -3486,7 +3486,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ano"
+        "text": "hora"
       },
       {
         "id": "b",
@@ -3494,16 +3494,16 @@
       },
       {
         "id": "c",
-        "text": "hora"
+        "text": "ano"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Na mesma hora, apareceram dedos",
     "feedbackCorrect": "\"Hora\" carrega a imediatidade do juízo.",
     "feedbackWrong": {
-      "a": "O texto diz \"hora\", não ano.",
-      "b": "O texto diz \"hora\", não semana."
+      "b": "O texto diz \"hora\", não semana.",
+      "c": "O texto diz \"hora\", não ano."
     },
     "hint": "Está na expressão \"Na mesma...\".",
     "learningObjective": "Lembrar o marcador de tempo.",
@@ -3614,20 +3614,20 @@
       },
       {
         "id": "b",
-        "text": "joelhos batiam"
+        "text": "sábios"
       },
       {
         "id": "c",
-        "text": "sábios"
+        "text": "joelhos batiam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seus joelhos batiam um contra o outro",
     "feedbackCorrect": "Os joelhos batiam: o terror é corporal.",
     "feedbackWrong": {
       "a": "\"Púrpura\" é a recompensa prometida depois.",
-      "c": "\"Sábios\" aparecem em 5:7, não neste terror."
+      "b": "\"Sábios\" aparecem em 5:7, não neste terror."
     },
     "hint": "Procure a ação dos joelhos.",
     "learningObjective": "Sustentar com o texto o terror do rei.",
@@ -3650,29 +3650,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A escrita é só entretenimento real"
-      },
-      {
-        "id": "b",
-        "text": "Os vasos do templo não têm importância"
-      },
-      {
-        "id": "c",
         "text": "Profanar o santo traz juízo imediato"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ídolos protegem o rei no banquete"
+      },
+      {
+        "id": "c",
+        "text": "Os vasos do templo não têm importância"
+      },
+      {
+        "id": "d",
+        "text": "A escrita é só entretenimento real"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Na mesma hora, apareceram dedos de uma mão humana",
     "feedbackCorrect": "Profanar o santo e louvar ídolos traz o juízo escrito na parede.",
     "feedbackWrong": {
-      "a": "A escrita produz terror e angústia.",
-      "b": "O texto destaca a origem no templo.",
-      "d": "O rei fica aterrorizado, não protegido."
+      "b": "O rei fica aterrorizado, não protegido.",
+      "c": "O texto destaca a origem no templo.",
+      "d": "A escrita produz terror e angústia."
     },
     "hint": "Compare cada opção com 5:4–6.",
     "learningObjective": "Escolher a interpretação sustentada.",
@@ -3742,24 +3742,24 @@
     "options": [
       {
         "id": "a",
-        "text": "dança"
-      },
-      {
-        "id": "b",
         "text": "música"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "interpretação"
+      },
+      {
+        "id": "c",
+        "text": "dança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ler esta escritura e me declarar a sua interpretação",
     "feedbackCorrect": "O rei exige a interpretação da escritura.",
     "feedbackWrong": {
-      "a": "\"Dança\" não aparece em 5:7.",
-      "b": "\"Música\" não é o pedido em 5:7."
+      "a": "\"Música\" não é o pedido em 5:7.",
+      "c": "\"Dança\" não aparece em 5:7."
     },
     "hint": "É o que ele quer declarado.",
     "learningObjective": "Lembrar o termo do sentido da escrita.",
@@ -3790,7 +3790,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Templo sem santidade"
+        "text": "Glória não a ídolos"
       },
       {
         "id": "b",
@@ -3798,16 +3798,16 @@
       },
       {
         "id": "c",
-        "text": "Glória não a ídolos"
+        "text": "Templo sem santidade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "louvaram os deuses de ouro, de prata, de bronze, de ferro, de madeira e de pedra",
     "feedbackCorrect": "Isaías: Deus não dá glória a ídolos; Belsazar louva ídolos.",
     "feedbackWrong": {
-      "a": "O templo é tratado como santo e profanado.",
-      "b": "Os textos não legitimam louvor a ídolos."
+      "b": "Os textos não legitimam louvor a ídolos.",
+      "c": "O templo é tratado como santo e profanado."
     },
     "hint": "Compare glória e ídolos.",
     "learningObjective": "Ligar o louvor idólatra à glória exclusiva de Deus.",
@@ -3866,24 +3866,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jerusalém"
+        "text": "ordem"
       },
       {
         "id": "b",
-        "text": "joelhos"
+        "text": "Jerusalém"
       },
       {
         "id": "c",
-        "text": "ordem"
+        "text": "joelhos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "janelas abertas voltadas para Jerusalém",
     "feedbackCorrect": "As janelas estavam voltadas para Jerusalém.",
     "feedbackWrong": {
-      "b": "\"Joelhos\" descreve a postura, não o destino.",
-      "c": "\"Ordem\" é o edito, não o destino das janelas."
+      "a": "\"Ordem\" é o edito, não o destino das janelas.",
+      "c": "\"Joelhos\" descreve a postura, não o destino."
     },
     "hint": "Procure o destino das janelas.",
     "learningObjective": "Identificar a orientação da oração.",
@@ -3906,7 +3906,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Que o abandone"
+        "text": "Que o livre"
       },
       {
         "id": "b",
@@ -3914,20 +3914,20 @@
       },
       {
         "id": "c",
-        "text": "Que o livre"
+        "text": "Que o abandone"
       },
       {
         "id": "d",
         "text": "Que mude a lei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "O teu Deus, a quem tu serves continuamente, que ele te livre",
     "feedbackCorrect": "O rei deseja que o Deus de Daniel o livre.",
     "feedbackWrong": {
-      "a": "O rei pede livramento, não abandono.",
       "b": "Não há pedido para calar a oração.",
+      "c": "O rei pede livramento, não abandono.",
       "d": "A lei não se pode mudar (6:15)."
     },
     "hint": "Veja a fala do rei na cova.",
@@ -4044,11 +4044,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Adoração só ao rei"
+        "text": "Fuga imediata da cidade"
       },
       {
         "id": "b",
-        "text": "Fuga imediata da cidade"
+        "text": "Adoração só ao rei"
       },
       {
         "id": "c",
@@ -4060,8 +4060,8 @@
     "evidenceSpan": "como costumava fazer",
     "feedbackCorrect": "Mesmo com o edito, a oração continua como antes.",
     "feedbackWrong": {
-      "a": "Ele ora a Deus, não ao rei.",
-      "b": "Ele volta para casa e ora."
+      "a": "Ele volta para casa e ora.",
+      "b": "Ele ora a Deus, não ao rei."
     },
     "hint": "Compare o saber do decreto e a prática.",
     "learningObjective": "Ligar a oração contínua ao decreto.",
@@ -4119,7 +4119,7 @@
     "options": [
       {
         "id": "a",
-        "text": "antes"
+        "text": "exilados"
       },
       {
         "id": "b",
@@ -4127,16 +4127,16 @@
       },
       {
         "id": "c",
-        "text": "exilados"
+        "text": "antes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "antes, três vezes por dia, ele se dedica à sua oração",
     "feedbackCorrect": "\"Antes\" marca: em vez do edito, ele ora.",
     "feedbackWrong": {
-      "b": "\"Interdito\" é o que ele não observa.",
-      "c": "\"Exilados\" identifica a origem, não o contraste."
+      "a": "\"Exilados\" identifica a origem, não o contraste.",
+      "b": "\"Interdito\" é o que ele não observa."
     },
     "hint": "Procure o contraste perto da menção da oração.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -4159,7 +4159,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O saber do edito não interrompe a oração"
+        "text": "Daniel ignora Jerusalém nas janelas"
       },
       {
         "id": "b",
@@ -4167,21 +4167,21 @@
       },
       {
         "id": "c",
-        "text": "Daniel para de orar ao saber do edito"
+        "text": "O saber do edito não interrompe a oração"
       },
       {
         "id": "d",
-        "text": "Daniel ignora Jerusalém nas janelas"
+        "text": "Daniel para de orar ao saber do edito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ao saber que a ordem havia sido assinada",
     "feedbackCorrect": "Sabendo do edito, Daniel ora como costumava; por isso é acusado.",
     "feedbackWrong": {
+      "a": "As janelas estão voltadas para Jerusalém.",
       "b": "O edito proíbe petição a outro.",
-      "c": "6:10 mostra continuidade.",
-      "d": "As janelas estão voltadas para Jerusalém."
+      "d": "6:10 mostra continuidade."
     },
     "hint": "Compare o saber e a prática.",
     "learningObjective": "Relacionar edito e fidelidade.",
@@ -4250,23 +4250,23 @@
     "options": [
       {
         "id": "a",
-        "text": "cova"
+        "text": "trono"
       },
       {
         "id": "b",
-        "text": "trono"
+        "text": "cova"
       },
       {
         "id": "c",
         "text": "templo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o lançou na cova dos leões",
     "feedbackCorrect": "Daniel é lançado na cova dos leões.",
     "feedbackWrong": {
-      "b": "Não é o trono em 6:16.",
+      "a": "Não é o trono em 6:16.",
       "c": "Não é o templo em 6:16."
     },
     "hint": "É o destino nomeado no versículo.",
@@ -4298,24 +4298,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Calar toda oração"
-      },
-      {
-        "id": "b",
         "text": "Temer só a lei humana"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Obedecer a Deus antes"
+      },
+      {
+        "id": "c",
+        "text": "Calar toda oração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "orava e dava graças diante de seu Deus, como costumava fazer",
     "feedbackCorrect": "Daniel obedece a Deus antes do edito; Atos: obedecer a Deus antes dos homens.",
     "feedbackWrong": {
-      "a": "Daniel continua orando.",
-      "b": "Os textos priorizam Deus."
+      "a": "Os textos priorizam Deus.",
+      "c": "Daniel continua orando."
     },
     "hint": "Compare a prioridade da obediência.",
     "learningObjective": "Relacionar oração fiel e obedecer a Deus.",
@@ -4374,24 +4374,24 @@
     "options": [
       {
         "id": "a",
-        "text": "costumava"
+        "text": "graças"
       },
       {
         "id": "b",
-        "text": "assinada"
+        "text": "costumava"
       },
       {
         "id": "c",
-        "text": "graças"
+        "text": "assinada"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "como costumava fazer",
     "feedbackCorrect": "\"Como costumava fazer\" sustenta a continuidade.",
     "feedbackWrong": {
-      "b": "\"Assinada\" refere-se à ordem, não ao hábito.",
-      "c": "\"Graças\" é parte da oração, não o marcador de hábito."
+      "a": "\"Graças\" é parte da oração, não o marcador de hábito.",
+      "c": "\"Assinada\" refere-se à ordem, não ao hábito."
     },
     "hint": "Procure a expressão final.",
     "learningObjective": "Sustentar a continuidade da oração.",
@@ -4414,11 +4414,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A lei humana cancela o dever de orar"
+        "text": "A cova prova que Deus abandonou Daniel"
       },
       {
         "id": "b",
-        "text": "A oração fiel permanece sob pressão da lei"
+        "text": "A lei humana cancela o dever de orar"
       },
       {
         "id": "c",
@@ -4426,17 +4426,17 @@
       },
       {
         "id": "d",
-        "text": "A cova prova que Deus abandonou Daniel"
+        "text": "A oração fiel permanece sob pressão da lei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "como costumava fazer",
     "feedbackCorrect": "A fidelidade na oração permanece mesmo sob lei hostil.",
     "feedbackWrong": {
-      "a": "Daniel ora apesar da lei.",
-      "c": "Ele ora contra o edito.",
-      "d": "O rei mesmo espera que Deus o livre."
+      "a": "O rei mesmo espera que Deus o livre.",
+      "b": "Daniel ora apesar da lei.",
+      "c": "Ele ora contra o edito."
     },
     "hint": "Compare cada opção com 6:10 e 6:16.",
     "learningObjective": "Escolher a interpretação sustentada.",
@@ -4506,24 +4506,24 @@
     "options": [
       {
         "id": "a",
-        "text": "muralhas"
+        "text": "janelas"
       },
       {
         "id": "b",
-        "text": "portões"
+        "text": "muralhas"
       },
       {
         "id": "c",
-        "text": "janelas"
+        "text": "portões"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "havia janelas abertas voltadas para Jerusalém",
     "feedbackCorrect": "Janelas abertas: termo que marca a orientação da oração.",
     "feedbackWrong": {
-      "a": "O texto diz janelas, não muralhas.",
-      "b": "O texto diz janelas, não portões."
+      "b": "O texto diz janelas, não muralhas.",
+      "c": "O texto diz janelas, não portões."
     },
     "hint": "É o que estava aberto no quarto.",
     "learningObjective": "Lembrar o termo da orientação.",
@@ -4554,7 +4554,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Calar diante do rei"
+        "text": "Orar sem desistir"
       },
       {
         "id": "b",
@@ -4562,16 +4562,16 @@
       },
       {
         "id": "c",
-        "text": "Orar sem desistir"
+        "text": "Calar diante do rei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "três vezes ao dia se punha de joelhos, orava e dava graças",
     "feedbackCorrect": "Nos dois textos, a oração é prática contínua.",
     "feedbackWrong": {
-      "a": "Daniel ora; não se cala.",
-      "b": "Os textos apontam constância, não só festa."
+      "b": "Os textos apontam constância, não só festa.",
+      "c": "Daniel ora; não se cala."
     },
     "hint": "Compare a constância da oração.",
     "learningObjective": "Ligar a oração diária ao orar sem cessar.",
@@ -4630,23 +4630,23 @@
     "options": [
       {
         "id": "a",
-        "text": "nuvens"
+        "text": "visões"
       },
       {
         "id": "b",
-        "text": "visões"
+        "text": "nuvens"
       },
       {
         "id": "c",
         "text": "homem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vinha com as nuvens do céu",
     "feedbackCorrect": "Ele vinha com as nuvens do céu.",
     "feedbackWrong": {
-      "b": "\"Visões\" é o quadro, não o acompanhamento.",
+      "a": "\"Visões\" é o quadro, não o acompanhamento.",
       "c": "\"Homem\" é a figura, não o acompanhamento."
     },
     "hint": "Procure o acompanhamento da chegada.",
@@ -4670,11 +4670,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O animal"
+        "text": "Daniel"
       },
       {
         "id": "b",
-        "text": "Daniel"
+        "text": "O animal"
       },
       {
         "id": "c",
@@ -4682,7 +4682,7 @@
       },
       {
         "id": "d",
-        "text": "O Ancião de Dias"
+        "text": "Ancião"
       }
     ],
     "correctOptionId": "d",
@@ -4690,8 +4690,8 @@
     "evidenceSpan": "o Ancião de Dias se assentou",
     "feedbackCorrect": "O Ancião de Dias se assentou.",
     "feedbackWrong": {
-      "a": "O animal é julgado depois.",
-      "b": "Daniel observa, não se assenta.",
+      "a": "Daniel observa, não se assenta.",
+      "b": "O animal é julgado depois.",
       "c": "A ponta fala; não se assenta aqui."
     },
     "hint": "Veja quem se assenta no trono.",
@@ -4751,12 +4751,12 @@
     "difficulty": "semente",
     "type": "complete",
     "skill": "observe",
-    "question": "Em Daniel 7:14, que palavra nomeia o governo dado ao Filho do homem?",
-    "prompt": "Em Daniel 7:14, que palavra nomeia o governo dado ao Filho do homem?",
-    "cue": "Em Daniel 7:14, que palavra nomeia o governo dado ao Filho do homem?",
+    "question": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
+    "prompt": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
+    "cue": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
     "verseRef": "Daniel 7:14",
     "passageText": "Foi-lhe dado domínio, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
-    "template": "Foi-lhe dado ___, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
+    "template": "Foi-lhe dado domínio, ___ e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
     "options": [
       {
         "id": "a",
@@ -4764,22 +4764,22 @@
       },
       {
         "id": "b",
-        "text": "domínio"
+        "text": "exílio"
       },
       {
         "id": "c",
-        "text": "exílio"
+        "text": "glória"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Foi-lhe dado domínio, glória e reino",
-    "feedbackCorrect": "Foi-lhe dado domínio.",
+    "feedbackCorrect": "Foi-lhe dado domínio, glória e reino.",
     "feedbackWrong": {
       "a": "Não é medo em 7:14.",
-      "c": "Não é exílio em 7:14."
+      "b": "Não é exílio em 7:14."
     },
-    "hint": "É a primeira palavra do que lhe foi dado.",
+    "hint": "Cabe no trio entregue a quem vem nas nuvens.",
     "learningObjective": "Lembrar o termo do governo.",
     "evidence": [
       "Daniel 7:14"
@@ -4812,11 +4812,11 @@
       },
       {
         "id": "b",
-        "text": "Animal coroado para sempre"
+        "text": "Livros fechados sem juízo"
       },
       {
         "id": "c",
-        "text": "Livros fechados sem juízo"
+        "text": "Animal coroado para sempre"
       }
     ],
     "correctOptionId": "a",
@@ -4824,8 +4824,8 @@
     "evidenceSpan": "seu domínio é um domínio eterno, que não passará",
     "feedbackCorrect": "No juízo celestial, o Filho do homem recebe reino eterno.",
     "feedbackWrong": {
-      "b": "O animal é morto.",
-      "c": "Os livros foram abertos."
+      "b": "Os livros foram abertos.",
+      "c": "O animal é morto."
     },
     "hint": "Compare juízo e dom.",
     "learningObjective": "Ligar o domínio eterno ao juízo.",
@@ -4887,11 +4887,11 @@
       },
       {
         "id": "b",
-        "text": "glória"
+        "text": "línguas"
       },
       {
         "id": "c",
-        "text": "línguas"
+        "text": "glória"
       }
     ],
     "correctOptionId": "a",
@@ -4899,8 +4899,8 @@
     "evidenceSpan": "para que todos os povos, nações e homens de todas as línguas o servissem",
     "feedbackCorrect": "\"Para que\" introduz o propósito do dom.",
     "feedbackWrong": {
-      "b": "\"Glória\" é parte do dom, não o marcador.",
-      "c": "\"Línguas\" são os que servem."
+      "b": "\"Línguas\" são os que servem.",
+      "c": "\"Glória\" é parte do dom, não o marcador."
     },
     "hint": "É a expressão antes de \"todos os povos\".",
     "learningObjective": "Reconhecer o marcador de propósito.",
@@ -4923,7 +4923,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O Filho do homem não recebe reino"
+        "text": "Todos os domínios são iguais e eternos"
       },
       {
         "id": "b",
@@ -4935,7 +4935,7 @@
       },
       {
         "id": "d",
-        "text": "Todos os domínios são iguais e eternos"
+        "text": "O Filho do homem não recebe reino"
       }
     ],
     "correctOptionId": "c",
@@ -4943,9 +4943,9 @@
     "evidenceSpan": "seu domínio é um domínio eterno, que não passará",
     "feedbackCorrect": "Aos animais tira-se o domínio; ao Filho do homem dá-se domínio eterno.",
     "feedbackWrong": {
-      "a": "Foi-lhe dado domínio, glória e reino.",
+      "a": "7:14 distingue o eterno.",
       "b": "Aos animais tira-se o domínio.",
-      "d": "7:14 distingue o eterno."
+      "d": "Foi-lhe dado domínio, glória e reino."
     },
     "hint": "Compare o que se tira e o que se dá.",
     "learningObjective": "Relacionar juízo dos animais e dom eterno.",
@@ -5014,11 +5014,11 @@
     "options": [
       {
         "id": "a",
-        "text": "nunca"
+        "text": "sempre"
       },
       {
         "id": "b",
-        "text": "sempre"
+        "text": "nunca"
       },
       {
         "id": "c",
@@ -5030,8 +5030,8 @@
     "evidenceSpan": "todavia, foi-lhes concedido um prolongamento de vida",
     "feedbackCorrect": "\"Todavia\" marca o contraste no destino dos outros animais.",
     "feedbackWrong": {
-      "a": "Não é \"nunca\" em 7:12.",
-      "b": "Não é \"sempre\" em 7:12."
+      "a": "Não é \"sempre\" em 7:12.",
+      "b": "Não é \"nunca\" em 7:12."
     },
     "hint": "É a palavra de contraste no versículo.",
     "learningObjective": "Lembrar o marcador de contraste.",
@@ -5066,20 +5066,20 @@
       },
       {
         "id": "b",
-        "text": "Animal reinando eterno"
+        "text": "Filho do homem nas nuvens"
       },
       {
         "id": "c",
-        "text": "Filho do homem nas nuvens"
+        "text": "Animal reinando eterno"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vinha com as nuvens do céu alguém semelhante a um filho do homem",
     "feedbackCorrect": "Jesus aplica a si a figura do Filho do homem nas nuvens.",
     "feedbackWrong": {
       "a": "Há Ancião e juízo no texto.",
-      "b": "Os textos exaltam o Filho do homem."
+      "c": "Os textos exaltam o Filho do homem."
     },
     "hint": "Compare nuvens e Filho do homem.",
     "learningObjective": "Relacionar Daniel e a palavra de Jesus.",
@@ -5138,23 +5138,23 @@
     "options": [
       {
         "id": "a",
-        "text": "reino"
+        "text": "eterno"
       },
       {
         "id": "b",
-        "text": "eterno"
+        "text": "reino"
       },
       {
         "id": "c",
         "text": "povos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "domínio eterno, que não passará",
     "feedbackCorrect": "Domínio eterno que não passará.",
     "feedbackWrong": {
-      "a": "\"Reino\" é dado; a duração é \"eterno\".",
+      "b": "\"Reino\" é dado; a duração é \"eterno\".",
       "c": "\"Povos\" são os que servem."
     },
     "hint": "Procure o adjetivo do domínio.",
@@ -5182,15 +5182,15 @@
       },
       {
         "id": "b",
-        "text": "O juízo nunca se estabelece"
+        "text": "Só Israel serve o Filho do homem"
       },
       {
         "id": "c",
-        "text": "Todos os reinos humanos são eternos"
+        "text": "O juízo nunca se estabelece"
       },
       {
         "id": "d",
-        "text": "Só Israel serve o Filho do homem"
+        "text": "Todos os reinos humanos são eternos"
       }
     ],
     "correctOptionId": "a",
@@ -5198,9 +5198,9 @@
     "evidenceSpan": "seu reino não será destruído",
     "feedbackCorrect": "O Reino do Filho do homem é eterno e não será destruído.",
     "feedbackWrong": {
-      "b": "O tribunal é estabelecido.",
-      "c": "Aos animais tira-se o domínio.",
-      "d": "Todos os povos o servirão."
+      "b": "Todos os povos o servirão.",
+      "c": "O tribunal é estabelecido.",
+      "d": "Aos animais tira-se o domínio."
     },
     "hint": "Compare cada opção com 7:14.",
     "learningObjective": "Escolher a interpretação sustentada.",
@@ -5270,26 +5270,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Ancião"
+        "text": "Bode"
       },
       {
         "id": "b",
-        "text": "carneiro"
+        "text": "Carneiro"
       },
       {
         "id": "c",
-        "text": "bode"
+        "text": "Ancião"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Ancião de Dias se assentou",
     "feedbackCorrect": "O Ancião de Dias se assenta para julgar.",
     "feedbackWrong": {
-      "b": "\"Carneiro\" não está em 7:9.",
-      "c": "\"Bode\" não está em 7:9."
+      "a": "\"Bode\" não está em 7:9.",
+      "b": "\"Carneiro\" não está em 7:9."
     },
-    "hint": "É o título de quem se assenta.",
+    "hint": "Repare na veste de neve e no cabelo de lã.",
     "learningObjective": "Lembrar o título do juiz celestial.",
     "evidence": [
       "Daniel 7:9"
@@ -5398,20 +5398,20 @@
       },
       {
         "id": "b",
-        "text": "Gabriel"
+        "text": "visão"
       },
       {
         "id": "c",
-        "text": "visão"
+        "text": "Gabriel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Gabriel, dá a entender esta visão",
     "feedbackCorrect": "Gabriel deve dar a entender a visão.",
     "feedbackWrong": {
       "a": "\"Ulai\" é o lugar da voz.",
-      "c": "\"Visão\" é o objeto, não quem interpreta."
+      "b": "\"Visão\" é o objeto, não quem interpreta."
     },
     "hint": "Procure o nome chamado pela voz.",
     "learningObjective": "Identificar o intérprete.",
@@ -5434,29 +5434,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O Príncipe dos príncipes"
+        "text": "O povo santo"
       },
       {
         "id": "b",
-        "text": "O rei da Grécia"
+        "text": "O Príncipe dos príncipes"
       },
       {
         "id": "c",
-        "text": "Os reis da Média e da Pérsia"
+        "text": "O rei da Grécia"
       },
       {
         "id": "d",
-        "text": "O povo santo"
+        "text": "Os reis da Média e da Pérsia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "representa os reis da Média e da Pérsia",
     "feedbackCorrect": "O carneiro representa os reis da Média e da Pérsia.",
     "feedbackWrong": {
-      "a": "O Príncipe aparece em 8:25.",
-      "b": "A Grécia é o bode (8:21).",
-      "d": "O povo santo aparece depois."
+      "a": "O povo santo aparece depois.",
+      "b": "O Príncipe aparece em 8:25.",
+      "c": "A Grécia é o bode (8:21)."
     },
     "hint": "Veja a interpretação do carneiro.",
     "learningObjective": "Observar o sentido do carneiro.",
@@ -5524,23 +5524,23 @@
     "options": [
       {
         "id": "a",
-        "text": "bode"
+        "text": "leão"
       },
       {
         "id": "b",
-        "text": "leão"
+        "text": "bode"
       },
       {
         "id": "c",
         "text": "carneiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o bode peludo é o rei da Grécia",
     "feedbackCorrect": "O bode peludo é o rei da Grécia.",
     "feedbackWrong": {
-      "b": "\"Leão\" não aparece em 8:21.",
+      "a": "\"Leão\" não aparece em 8:21.",
       "c": "O carneiro é Média e Pérsia."
     },
     "hint": "É o animal interpretado no versículo.",
@@ -5626,7 +5626,7 @@
     "feedbackWrong": {
       "true": "Releia o fim de 8:17."
     },
-    "hint": "Veja a que tempo a visão se refere.",
+    "hint": "Ele se prostra; o anjo aponta dias derradeiros.",
     "learningObjective": "Compreender o horizonte da visão.",
     "evidence": [
       "Daniel 8:17"
@@ -5687,11 +5687,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Daniel explica sozinho sem ajuda"
+        "text": "Gabriel se cala diante do medo"
       },
       {
         "id": "b",
-        "text": "Gabriel se cala diante do medo"
+        "text": "A visão é cancelada por causa do medo"
       },
       {
         "id": "c",
@@ -5699,7 +5699,7 @@
       },
       {
         "id": "d",
-        "text": "A visão é cancelada por causa do medo"
+        "text": "Daniel explica sozinho sem ajuda"
       }
     ],
     "correctOptionId": "c",
@@ -5707,9 +5707,9 @@
     "evidenceSpan": "ele, porém, me tocou e me fez levantar",
     "feedbackCorrect": "Daniel cai amedrontado; Gabriel o toca, levanta e explica o fim.",
     "feedbackWrong": {
-      "a": "Gabriel é mandado a dar a entender.",
-      "b": "Ele fala e toca.",
-      "d": "A visão continua sendo explicada."
+      "a": "Ele fala e toca.",
+      "b": "A visão continua sendo explicada.",
+      "d": "Gabriel é mandado a dar a entender."
     },
     "hint": "Compare a queda e o toque.",
     "learningObjective": "Relacionar medo e revelação.",
@@ -5777,24 +5777,24 @@
     "options": [
       {
         "id": "a",
-        "text": "nunca"
+        "text": "embora"
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "nunca"
       },
       {
         "id": "c",
-        "text": "embora"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque esta visão se refere ao tempo determinado do fim",
     "feedbackCorrect": "\"Porque\" introduz a razão: a visão é do fim.",
     "feedbackWrong": {
-      "a": "Não é \"nunca\" em 8:19.",
-      "c": "Não é \"embora\" em 8:19."
+      "a": "Não é \"embora\" em 8:19.",
+      "b": "Não é \"nunca\" em 8:19."
     },
     "hint": "É a palavra que introduz a razão.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -5825,7 +5825,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Gabriel anunciando de Deus"
+        "text": "Visão sem mensageiro"
       },
       {
         "id": "b",
@@ -5833,16 +5833,16 @@
       },
       {
         "id": "c",
-        "text": "Visão sem mensageiro"
+        "text": "Gabriel anunciando de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Gabriel, dá a entender esta visão",
     "feedbackCorrect": "Nos dois textos, Gabriel traz mensagem de Deus a entender.",
     "feedbackWrong": {
-      "b": "Gabriel fala e anuncia.",
-      "c": "Há mensageiro explícito."
+      "a": "Há mensageiro explícito.",
+      "b": "Gabriel fala e anuncia."
     },
     "hint": "Compare o papel de Gabriel.",
     "learningObjective": "Relacionar Gabriel em Daniel e em Lucas.",
@@ -5941,29 +5941,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só magos podem interpretar a visão"
-      },
-      {
-        "id": "b",
         "text": "Daniel não precisa de intérprete"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "A visão é falsa e deve ser descartada"
       },
       {
+        "id": "c",
+        "text": "Deus explica visão verdadeira e distante"
+      },
+      {
         "id": "d",
-        "text": "Deus explica visão verdadeira para dias distantes"
+        "text": "Só magos podem interpretar a visão"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "é verdadeira; mas tu, encerra a visão, pois se refere a dias ainda muito distantes",
     "feedbackCorrect": "Deus explica uma visão verdadeira, mesmo quando o cumprimento é distante.",
     "feedbackWrong": {
-      "a": "Gabriel interpreta.",
-      "b": "Ele busca e recebe explicação.",
-      "c": "8:26 diz que é verdadeira."
+      "a": "Ele busca e recebe explicação.",
+      "b": "8:26 diz que é verdadeira.",
+      "d": "Gabriel interpreta."
     },
     "hint": "Compare cada opção com 8:16 e 8:26.",
     "learningObjective": "Escolher a interpretação sustentada.",
@@ -6033,24 +6033,24 @@
     "options": [
       {
         "id": "a",
-        "text": "guerra"
+        "text": "coroa"
       },
       {
         "id": "b",
-        "text": "visão"
+        "text": "guerra"
       },
       {
         "id": "c",
-        "text": "coroa"
+        "text": "visão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "ao ter visto a visão, busquei entendê-la",
     "feedbackCorrect": "Ele busca entender a visão.",
     "feedbackWrong": {
-      "a": "Não é guerra em 8:15.",
-      "c": "Não é coroa em 8:15."
+      "a": "Não é coroa em 8:15.",
+      "b": "Não é guerra em 8:15."
     },
     "hint": "É o objeto da busca.",
     "learningObjective": "Lembrar o termo-chave da cena.",
@@ -6081,24 +6081,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Silêncio sem sentido"
-      },
-      {
-        "id": "b",
         "text": "Visão descartável"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Palavra revelada firme"
+      },
+      {
+        "id": "c",
+        "text": "Silêncio sem sentido"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é verdadeira",
     "feedbackCorrect": "Nos dois textos, a palavra revelada é firme e verdadeira.",
     "feedbackWrong": {
-      "a": "Há palavra anunciada.",
-      "b": "Os textos afirmam verdade e firmeza."
+      "a": "Os textos afirmam verdade e firmeza.",
+      "c": "Há palavra anunciada."
     },
     "hint": "Compare a qualidade da revelação.",
     "learningObjective": "Ligar a visão verdadeira à palavra profética firme.",
@@ -6161,20 +6161,20 @@
       },
       {
         "id": "b",
-        "text": "tarde"
+        "text": "Gabriel"
       },
       {
         "id": "c",
-        "text": "Gabriel"
+        "text": "tarde"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o homem Gabriel, que eu tinha visto anteriormente, veio voando",
     "feedbackCorrect": "Gabriel veio voando na hora do sacrifício.",
     "feedbackWrong": {
       "a": "\"Oração\" é o contexto, não quem veio.",
-      "b": "\"Tarde\" marca a hora."
+      "c": "\"Tarde\" marca a hora."
     },
     "hint": "Procure o nome do que veio.",
     "learningObjective": "Identificar o mensageiro.",
@@ -6197,29 +6197,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Na sabedoria dos magos"
-      },
-      {
-        "id": "b",
-        "text": "No poder de Babilônia"
-      },
-      {
-        "id": "c",
         "text": "Nas próprias justiças"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Nas misericórdias de Deus"
+      },
+      {
+        "id": "c",
+        "text": "No poder de Babilônia"
+      },
+      {
+        "id": "d",
+        "text": "Na sabedoria dos magos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas em tuas muitas misericórdias",
     "feedbackCorrect": "Ele confia nas muitas misericórdias de Deus.",
     "feedbackWrong": {
-      "a": "Não há magos neste pedido.",
-      "b": "Não há confiança em Babilônia.",
-      "c": "O texto nega confiança nas justiças próprias."
+      "a": "O texto nega confiança nas justiças próprias.",
+      "c": "Não há confiança em Babilônia.",
+      "d": "Não há magos neste pedido."
     },
     "hint": "Veja o contraste no fim do versículo.",
     "learningObjective": "Observar a base da súplica.",
@@ -6287,7 +6287,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ungido"
+        "text": "Gabriel"
       },
       {
         "id": "b",
@@ -6295,16 +6295,16 @@
       },
       {
         "id": "c",
-        "text": "Gabriel"
+        "text": "Ungido"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Ungido será morto e não estará mais presente",
     "feedbackCorrect": "O Ungido será morto.",
     "feedbackWrong": {
-      "b": "Nabucodonosor não está em 9:26.",
-      "c": "Gabriel anuncia, não é morto aqui."
+      "a": "Gabriel anuncia, não é morto aqui.",
+      "b": "Nabucodonosor não está em 9:26."
     },
     "hint": "É o título de quem será morto.",
     "learningObjective": "Lembrar quem é cortado.",
@@ -6335,23 +6335,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Resposta desde o princípio"
+        "text": "Rejeição da oração"
       },
       {
         "id": "b",
-        "text": "Rejeição da oração"
+        "text": "Resposta desde o princípio"
       },
       {
         "id": "c",
         "text": "Silêncio sem resposta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "No princípio das suas súplicas, saiu a ordem",
     "feedbackCorrect": "A oração de confissão encontra resposta imediata.",
     "feedbackWrong": {
-      "b": "Gabriel veio porque é amado.",
+      "a": "Gabriel veio porque é amado.",
       "c": "Saiu a ordem no princípio."
     },
     "hint": "Compare oração e resposta.",
@@ -6410,24 +6410,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "cidade"
       },
       {
         "id": "b",
-        "text": "olhos"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "cidade"
+        "text": "olhos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas em tuas muitas misericórdias",
     "feedbackCorrect": "\"Mas\" marca: não justiças próprias, e sim misericórdias.",
     "feedbackWrong": {
-      "b": "\"Olhos\" é o pedido para olhar.",
-      "c": "\"Cidade\" é o objeto do olhar."
+      "a": "\"Cidade\" é o objeto do olhar.",
+      "c": "\"Olhos\" é o pedido para olhar."
     },
     "hint": "Procure o contraste perto das misericórdias.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -6458,11 +6458,11 @@
       },
       {
         "id": "c",
-        "text": "Deus só responde depois de anos"
+        "text": "A ordem sai sem nenhuma súplica"
       },
       {
         "id": "d",
-        "text": "A ordem sai sem nenhuma súplica"
+        "text": "Deus só responde depois de anos"
       }
     ],
     "correctOptionId": "b",
@@ -6471,8 +6471,8 @@
     "feedbackCorrect": "Enquanto ora, Gabriel chega; a ordem saiu no princípio das súplicas.",
     "feedbackWrong": {
       "a": "Gabriel veio para declarar.",
-      "c": "9:23: no princípio das súplicas.",
-      "d": "A ordem liga-se às súplicas."
+      "c": "A ordem liga-se às súplicas.",
+      "d": "9:23: no princípio das súplicas."
     },
     "hint": "Compare o tempo da oração e da ordem.",
     "learningObjective": "Relacionar oração e resposta divina.",
@@ -6541,7 +6541,7 @@
     "options": [
       {
         "id": "a",
-        "text": "nunca"
+        "text": "porque"
       },
       {
         "id": "b",
@@ -6549,16 +6549,16 @@
       },
       {
         "id": "c",
-        "text": "porque"
+        "text": "nunca"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque és muito amado",
     "feedbackCorrect": "Porque és muito amado.",
     "feedbackWrong": {
-      "a": "Não é \"nunca\".",
-      "b": "Não é \"embora\"."
+      "b": "Não é \"embora\".",
+      "c": "Não é \"nunca\"."
     },
     "hint": "É a palavra que introduz a razão.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -6589,23 +6589,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Confissão pelo povo"
+        "text": "Silêncio sem súplica"
       },
       {
         "id": "b",
-        "text": "Silêncio sem súplica"
+        "text": "Confissão pelo povo"
       },
       {
         "id": "c",
         "text": "Jactância sem pecado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas em tuas muitas misericórdias",
     "feedbackCorrect": "Nos dois textos, há confissão e súplica pelo povo.",
     "feedbackWrong": {
-      "b": "Há súplica explícita.",
+      "a": "Há súplica explícita.",
       "c": "Há confissão, não jactância."
     },
     "hint": "Compare confissão e pedido.",
@@ -6665,24 +6665,24 @@
     "options": [
       {
         "id": "a",
-        "text": "iniquidade"
+        "text": "Setenta semanas"
       },
       {
         "id": "b",
-        "text": "profecia"
+        "text": "iniquidade"
       },
       {
         "id": "c",
-        "text": "Setenta semanas"
+        "text": "profecia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Setenta semanas estão determinadas",
     "feedbackCorrect": "Setenta semanas estão determinadas.",
     "feedbackWrong": {
-      "a": "\"Iniquidade\" é o que se expia.",
-      "b": "\"Profecia\" é o que se sela."
+      "b": "\"Iniquidade\" é o que se expia.",
+      "c": "\"Profecia\" é o que se sela."
     },
     "hint": "Procure o número no início.",
     "learningObjective": "Sustentar o tempo determinado.",
@@ -6705,29 +6705,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O plano ignora o pecado do povo"
+        "text": "A oração não recebe nenhuma resposta"
       },
       {
         "id": "b",
-        "text": "Deus responde com plano até o Ungido"
+        "text": "O plano ignora o pecado do povo"
       },
       {
         "id": "c",
-        "text": "O Ungido nunca é mencionado"
+        "text": "Deus responde com plano até o Ungido"
       },
       {
         "id": "d",
-        "text": "A oração não recebe nenhuma resposta"
+        "text": "O Ungido nunca é mencionado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Setenta semanas estão determinadas",
     "feedbackCorrect": "Deus responde à confissão com um plano que leva ao Ungido e ao fim do pecado.",
     "feedbackWrong": {
-      "a": "As semanas visam cessar pecados.",
-      "c": "9:25–26 falam do Ungido.",
-      "d": "Gabriel veio declarar."
+      "a": "Gabriel veio declarar.",
+      "b": "As semanas visam cessar pecados.",
+      "d": "9:25–26 falam do Ungido."
     },
     "hint": "Compare cada opção com 9:23–26.",
     "learningObjective": "Escolher a interpretação sustentada.",
@@ -6801,11 +6801,11 @@
       },
       {
         "id": "b",
-        "text": "exércitos"
+        "text": "tesouros"
       },
       {
         "id": "c",
-        "text": "tesouros"
+        "text": "exércitos"
       }
     ],
     "correctOptionId": "a",
@@ -6813,8 +6813,8 @@
     "evidenceSpan": "mas em tuas muitas misericórdias",
     "feedbackCorrect": "A base são as misericórdias de Deus.",
     "feedbackWrong": {
-      "b": "Não é exércitos em 9:18.",
-      "c": "Não é tesouros em 9:18."
+      "b": "Não é tesouros em 9:18.",
+      "c": "Não é exércitos em 9:18."
     },
     "hint": "É o termo depois de \"mas\".",
     "learningObjective": "Lembrar o termo-chave da súplica.",
@@ -6845,24 +6845,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Rei eterno sem sofrer"
+        "text": "Templo sem profecia"
       },
       {
         "id": "b",
-        "text": "Ungido cortado da terra"
+        "text": "Rei eterno sem sofrer"
       },
       {
         "id": "c",
-        "text": "Templo sem profecia"
+        "text": "Ungido cortado da terra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Ungido será morto e não estará mais presente",
     "feedbackCorrect": "Nos dois textos, o Ungido/Servo é cortado.",
     "feedbackWrong": {
-      "a": "Os textos falam de corte/morte.",
-      "c": "O foco é o Ungido."
+      "a": "O foco é o Ungido.",
+      "b": "Os textos falam de corte/morte."
     },
     "hint": "Compare a morte do Ungido.",
     "learningObjective": "Ligar Daniel e Isaías no Ungido cortado.",
@@ -6921,23 +6921,23 @@
     "options": [
       {
         "id": "a",
-        "text": "muito amado"
+        "text": "tremendo"
       },
       {
         "id": "b",
-        "text": "tremendo"
+        "text": "muito amado"
       },
       {
         "id": "c",
         "text": "enviado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Daniel, homem muito amado",
     "feedbackCorrect": "Ele é chamado homem muito amado.",
     "feedbackWrong": {
-      "b": "\"Tremendo\" descreve a postura.",
+      "a": "\"Tremendo\" descreve a postura.",
       "c": "\"Enviado\" refere-se ao mensageiro."
     },
     "hint": "Procure o título depois do nome.",
@@ -6965,7 +6965,7 @@
       },
       {
         "id": "b",
-        "text": "Nabucodonosor"
+        "text": "Miguel"
       },
       {
         "id": "c",
@@ -6973,19 +6973,19 @@
       },
       {
         "id": "d",
-        "text": "Miguel"
+        "text": "Nabucodonosor"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Miguel, um dos principais príncipes, veio para me ajudar",
     "feedbackCorrect": "Miguel veio para ajudar.",
     "feedbackWrong": {
       "a": "Não aparece aqui.",
-      "b": "Não aparece aqui.",
-      "c": "O príncipe da Pérsia se opôs."
+      "c": "O príncipe da Pérsia se opôs.",
+      "d": "Não aparece aqui."
     },
-    "hint": "Veja quem veio ajudar.",
+    "hint": "Um dos principais príncipes, após vinte e um dias.",
     "learningObjective": "Observar o auxílio de Miguel.",
     "evidence": [
       "Daniel 10:13"
@@ -7051,7 +7051,7 @@
     "options": [
       {
         "id": "a",
-        "text": "abandonou"
+        "text": "fortaleceu"
       },
       {
         "id": "b",
@@ -7059,16 +7059,16 @@
       },
       {
         "id": "c",
-        "text": "fortaleceu"
+        "text": "abandonou"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "me tocou e me fortaleceu",
     "feedbackCorrect": "O toque o fortaleceu.",
     "feedbackWrong": {
-      "a": "Não abandonou.",
-      "b": "Não calou; fortaleceu."
+      "b": "Não calou; fortaleceu.",
+      "c": "Não abandonou."
     },
     "hint": "É o verbo do resultado do toque.",
     "learningObjective": "Lembrar a ação do fortalecimento.",
@@ -7099,11 +7099,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Recusa de toda visão"
+        "text": "Silêncio total de Deus"
       },
       {
         "id": "b",
-        "text": "Silêncio total de Deus"
+        "text": "Recusa de toda visão"
       },
       {
         "id": "c",
@@ -7115,8 +7115,8 @@
     "evidenceSpan": "suas palavras foram ouvidas",
     "feedbackCorrect": "A oração humilde é ouvida desde o primeiro dia.",
     "feedbackWrong": {
-      "a": "A visão é explicada.",
-      "b": "As palavras foram ouvidas."
+      "a": "As palavras foram ouvidas.",
+      "b": "A visão é explicada."
     },
     "hint": "Compare disposição e escuta.",
     "learningObjective": "Ligar a humildade à escuta divina.",
@@ -7178,22 +7178,22 @@
       },
       {
         "id": "b",
-        "text": "porque"
+        "text": "Pérsia"
       },
       {
         "id": "c",
-        "text": "Pérsia"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque desde o primeiro dia",
     "feedbackCorrect": "\"Porque\" introduz a razão da escuta.",
     "feedbackWrong": {
       "a": "\"Daniel\" é o vocativo.",
-      "c": "\"Pérsia\" aparece em 10:13."
+      "b": "\"Pérsia\" aparece em 10:13."
     },
-    "hint": "Procure o marcador da razão.",
+    "hint": "Desde o dia em que ele se humilhou, foi ouvido.",
     "learningObjective": "Reconhecer o marcador de causa.",
     "evidence": [
       "Daniel 10:12"
@@ -7214,29 +7214,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Miguel se opôs a Daniel"
+        "text": "Cedo ouvido; demora é oposição"
       },
       {
         "id": "b",
-        "text": "Não houve nenhuma oposição"
-      },
-      {
-        "id": "c",
         "text": "Deus nunca ouviu Daniel"
       },
       {
+        "id": "c",
+        "text": "Miguel se opôs a Daniel"
+      },
+      {
         "id": "d",
-        "text": "Ouvido desde o início; demora por oposição"
+        "text": "Não houve nenhuma oposição"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mas o príncipe do reino da Pérsia se opôs a mim por vinte e um dias",
     "feedbackCorrect": "As palavras foram ouvidas; a demora veio da oposição, não do silêncio de Deus.",
     "feedbackWrong": {
-      "a": "Miguel veio ajudar.",
-      "b": "Houve oposição de 21 dias.",
-      "c": "10:12 afirma a escuta."
+      "b": "10:12 afirma a escuta.",
+      "c": "Miguel veio ajudar.",
+      "d": "Houve oposição de 21 dias."
     },
     "hint": "Compare a escuta e o \"Mas\".",
     "learningObjective": "Relacionar escuta e oposição.",
@@ -7304,7 +7304,7 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
+        "text": "nunca"
       },
       {
         "id": "b",
@@ -7312,16 +7312,16 @@
       },
       {
         "id": "c",
-        "text": "nunca"
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porém Miguel, um dos principais príncipes, veio para me ajudar",
     "feedbackCorrect": "\"Porém\" marca a virada: Miguel veio ajudar.",
     "feedbackWrong": {
-      "b": "Não é \"sempre\".",
-      "c": "Não é \"nunca\"."
+      "a": "Não é \"nunca\".",
+      "b": "Não é \"sempre\"."
     },
     "hint": "É o contraste antes de Miguel.",
     "learningObjective": "Lembrar o marcador de contraste.",
@@ -7352,24 +7352,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Não temas e fortalece"
+        "text": "Tema e fuja"
       },
       {
         "id": "b",
-        "text": "Cale toda oração"
+        "text": "Não temas e fortalece"
       },
       {
         "id": "c",
-        "text": "Tema e fuja"
+        "text": "Cale toda oração"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Não tema, Daniel",
     "feedbackCorrect": "Nos dois textos, Deus diz não temer e há fortalecimento.",
     "feedbackWrong": {
-      "b": "Há palavra e fortalecimento.",
-      "c": "Os textos mandam não temer."
+      "a": "Os textos mandam não temer.",
+      "c": "Há palavra e fortalecimento."
     },
     "hint": "Compare o \"não tema\".",
     "learningObjective": "Relacionar o ânimo em Daniel e Isaías.",
@@ -7432,20 +7432,20 @@
       },
       {
         "id": "b",
-        "text": "Seja forte"
+        "text": "amado"
       },
       {
         "id": "c",
-        "text": "amado"
+        "text": "Seja forte"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Seja forte, seja forte",
     "feedbackCorrect": "\"Seja forte\" é o ânimo repetido.",
     "feedbackWrong": {
       "a": "\"Paz\" é a saudação; o ânimo é \"Seja forte\".",
-      "c": "\"Amado\" é o título; o ânimo é \"Seja forte\"."
+      "b": "\"Amado\" é o título; o ânimo é \"Seja forte\"."
     },
     "hint": "Procure o mandato de força.",
     "learningObjective": "Sustentar o fortalecimento.",
@@ -7468,15 +7468,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Miguel se opôs às palavras de Daniel"
+        "text": "Daniel não precisa de fortalecimento"
       },
       {
         "id": "b",
-        "text": "Ouvida desde o início; Deus fortalece na demora"
+        "text": "Ouvida cedo; Deus fortalece na demora"
       },
       {
         "id": "c",
-        "text": "Daniel não precisa de fortalecimento"
+        "text": "Miguel se opôs às palavras de Daniel"
       },
       {
         "id": "d",
@@ -7488,8 +7488,8 @@
     "evidenceSpan": "suas palavras foram ouvidas",
     "feedbackCorrect": "A oração é ouvida desde o início; a demora pode vir de oposição, e Deus fortalece.",
     "feedbackWrong": {
-      "a": "Miguel veio ajudar.",
-      "c": "Ele é tocado e fortalecido.",
+      "a": "Ele é tocado e fortalecido.",
+      "c": "Miguel veio ajudar.",
       "d": "As palavras foram ouvidas."
     },
     "hint": "Compare cada opção com 10:12–19.",
@@ -7560,7 +7560,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecido"
+        "text": "amado"
       },
       {
         "id": "b",
@@ -7568,16 +7568,16 @@
       },
       {
         "id": "c",
-        "text": "amado"
+        "text": "esquecido"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "homem muito amado",
     "feedbackCorrect": "Homem muito amado — termo que carrega a cena.",
     "feedbackWrong": {
-      "a": "Não é esquecido.",
-      "b": "Não é rejeitado."
+      "b": "Não é rejeitado.",
+      "c": "Não é esquecido."
     },
     "hint": "É o adjetivo do título.",
     "learningObjective": "Lembrar o termo-chave.",
@@ -7612,20 +7612,20 @@
       },
       {
         "id": "b",
-        "text": "Miguel calado para sempre"
+        "text": "Miguel em conflito celestial"
       },
       {
         "id": "c",
-        "text": "Miguel em conflito celestial"
+        "text": "Miguel calado para sempre"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Miguel, um dos principais príncipes, veio para me ajudar",
     "feedbackCorrect": "Nos dois textos, Miguel aparece como príncipe/arcanjo em conflito.",
     "feedbackWrong": {
       "a": "Há oposição explícita.",
-      "b": "Miguel age e aparece."
+      "c": "Miguel age e aparece."
     },
     "hint": "Compare o papel de Miguel.",
     "learningObjective": "Ligar Miguel em Daniel e em Judas.",
@@ -7684,7 +7684,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Quitim"
+        "text": "navios"
       },
       {
         "id": "b",
@@ -7692,7 +7692,7 @@
       },
       {
         "id": "c",
-        "text": "navios"
+        "text": "Quitim"
       }
     ],
     "correctOptionId": "b",
@@ -7700,8 +7700,8 @@
     "evidenceSpan": "profanarão o santuário, a nossa fortaleza",
     "feedbackCorrect": "Profanarão o santuário.",
     "feedbackWrong": {
-      "a": "\"Quitim\" está em 11:30.",
-      "c": "\"Navios\" estão em 11:30."
+      "a": "\"Navios\" estão em 11:30.",
+      "c": "\"Quitim\" está em 11:30."
     },
     "hint": "Procure o objeto da profanação.",
     "learningObjective": "Identificar o alvo da profanação.",
@@ -7724,11 +7724,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ensinarão a muitos"
+        "text": "Abandonarão o pacto"
       },
       {
         "id": "b",
-        "text": "Estabelecerão a abominação"
+        "text": "Ensinarão a muitos"
       },
       {
         "id": "c",
@@ -7736,17 +7736,17 @@
       },
       {
         "id": "d",
-        "text": "Abandonarão o pacto"
+        "text": "Estabelecerão a abominação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Os sábios entre o povo ensinarão a muitos",
     "feedbackCorrect": "Eles ensinarão a muitos.",
     "feedbackWrong": {
-      "b": "Isso descreve as forças.",
+      "a": "Isso descreve outros.",
       "c": "Eles ensinam, não calam.",
-      "d": "Isso descreve outros."
+      "d": "Isso descreve as forças."
     },
     "hint": "Veja a ação dos sábios.",
     "learningObjective": "Observar o ensino dos sábios.",
@@ -7814,24 +7814,24 @@
     "options": [
       {
         "id": "a",
-        "text": "odeia"
-      },
-      {
-        "id": "b",
         "text": "esquece"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "conhece"
+      },
+      {
+        "id": "c",
+        "text": "odeia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o povo que conhece ao seu Deus",
     "feedbackCorrect": "O povo que conhece ao seu Deus.",
     "feedbackWrong": {
-      "a": "Não é odeia.",
-      "b": "Não é esquece."
+      "a": "Não é esquece.",
+      "c": "Não é odeia."
     },
     "hint": "É o verbo da relação com Deus.",
     "learningObjective": "Lembrar o verbo-chave.",
@@ -7862,7 +7862,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Conhecer a Deus fortalece"
+        "text": "Lisonjas salvam o pacto"
       },
       {
         "id": "b",
@@ -7870,16 +7870,16 @@
       },
       {
         "id": "c",
-        "text": "Lisonjas salvam o pacto"
+        "text": "Conhecer a Deus fortalece"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o povo que conhece ao seu Deus se tornará forte",
     "feedbackCorrect": "Sob pressão do pacto violado, conhecer a Deus gera força.",
     "feedbackWrong": {
-      "b": "11:33–35: cairão.",
-      "c": "Lisonjas pervertem."
+      "a": "Lisonjas pervertem.",
+      "b": "11:33–35: cairão."
     },
     "hint": "Compare pressão e força.",
     "learningObjective": "Ligar o conhecimento de Deus à força.",
@@ -7977,29 +7977,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Caem porque não conhecem a Deus"
-      },
-      {
-        "id": "b",
-        "text": "Ensinam e nunca sofrem"
-      },
-      {
-        "id": "c",
         "text": "A prova cancela todo ensino"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Ensinam, caem e são provados até o fim"
+      },
+      {
+        "id": "c",
+        "text": "Ensinam e nunca sofrem"
+      },
+      {
+        "id": "d",
+        "text": "Caem porque não conhecem a Deus"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para serem provados, purificados e esclarecidos",
     "feedbackCorrect": "Eles ensinam e também caem para serem provados até o fim.",
     "feedbackWrong": {
-      "a": "O povo que conhece está em 11:32.",
-      "b": "11:33: cairão.",
-      "c": "O ensino continua no quadro."
+      "a": "O ensino continua no quadro.",
+      "c": "11:33: cairão.",
+      "d": "O povo que conhece está em 11:32."
     },
     "hint": "Compare ensino e propósito da queda.",
     "learningObjective": "Relacionar ensino e prova.",
@@ -8115,24 +8115,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorar o conhecimento de Deus"
-      },
-      {
-        "id": "b",
         "text": "Gloriar-se em conhecer a Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Força só por lisonjas"
+      },
+      {
+        "id": "c",
+        "text": "Ignorar o conhecimento de Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o povo que conhece ao seu Deus se tornará forte",
     "feedbackCorrect": "Nos dois textos, conhecer a Deus é o centro da glória/força.",
     "feedbackWrong": {
-      "a": "Os textos exaltam conhecer a Deus.",
-      "c": "Lisonjas pervertem."
+      "b": "Lisonjas pervertem.",
+      "c": "Os textos exaltam conhecer a Deus."
     },
     "hint": "Compare o conhecer a Deus.",
     "learningObjective": "Relacionar força e glória no conhecimento.",
@@ -8191,24 +8191,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tempo"
-      },
-      {
-        "id": "b",
         "text": "provados"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "sábios"
+      },
+      {
+        "id": "c",
+        "text": "tempo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para serem provados, purificados e esclarecidos",
     "feedbackCorrect": "Caem para serem provados, purificados e esclarecidos.",
     "feedbackWrong": {
-      "a": "\"Tempo\" é o horizonte; o propósito é a prova.",
-      "c": "\"Sábios\" são quem cai; o propósito é serem provados."
+      "b": "\"Sábios\" são quem cai; o propósito é serem provados.",
+      "c": "\"Tempo\" é o horizonte; o propósito é a prova."
     },
     "hint": "Procure o propósito após a queda.",
     "learningObjective": "Sustentar o propósito da prova.",
@@ -8231,11 +8231,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só lisonjas dão força ao povo"
+        "text": "O pacto santo não sofre ataque"
       },
       {
         "id": "b",
-        "text": "O pacto santo não sofre ataque"
+        "text": "Conhecer a Deus fortalece sob pressão"
       },
       {
         "id": "c",
@@ -8243,17 +8243,17 @@
       },
       {
         "id": "d",
-        "text": "Conhecer a Deus fortalece sob pressão"
+        "text": "Só lisonjas dão força ao povo"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o povo que conhece ao seu Deus se tornará forte",
     "feedbackCorrect": "Conhecer a Deus dá força mesmo sob profanação e prova.",
     "feedbackWrong": {
-      "a": "Lisonjas pervertem.",
-      "b": "Há indignação e profanação.",
-      "c": "11:35: serão provados."
+      "a": "Há indignação e profanação.",
+      "c": "11:35: serão provados.",
+      "d": "Lisonjas pervertem."
     },
     "hint": "Compare cada opção com 11:32–35.",
     "learningObjective": "Escolher a interpretação sustentada.",
@@ -8323,24 +8323,24 @@
     "options": [
       {
         "id": "a",
-        "text": "forças"
-      },
-      {
-        "id": "b",
         "text": "sábios"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "navios"
+      },
+      {
+        "id": "c",
+        "text": "forças"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Os sábios entre o povo ensinarão a muitos",
     "feedbackCorrect": "Os sábios ensinam a muitos.",
     "feedbackWrong": {
-      "a": "Forças profanam em 11:31.",
-      "c": "Não é navios."
+      "b": "Não é navios.",
+      "c": "Forças profanam em 11:31."
     },
     "hint": "É o sujeito do ensino.",
     "learningObjective": "Lembrar o termo dos mestres.",
@@ -8371,24 +8371,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Conhecer a Deus"
+        "text": "Confiar em lisonjas"
       },
       {
         "id": "b",
-        "text": "Ignorar o Santo"
+        "text": "Conhecer a Deus"
       },
       {
         "id": "c",
-        "text": "Confiar em lisonjas"
+        "text": "Ignorar o Santo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o povo que conhece ao seu Deus",
     "feedbackCorrect": "Nos dois textos, conhecer a Deus está no centro da vida/força.",
     "feedbackWrong": {
-      "b": "Os textos exaltam o conhecimento.",
-      "c": "Lisonjas pervertem."
+      "a": "Lisonjas pervertem.",
+      "c": "Os textos exaltam o conhecimento."
     },
     "hint": "Compare o tema central dos dois textos.",
     "learningObjective": "Ligar força e vida eterna no conhecimento.",
@@ -8447,24 +8447,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sábios"
-      },
-      {
-        "id": "b",
         "text": "firmamento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "estrelas"
+      },
+      {
+        "id": "c",
+        "text": "sábios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os sábios resplandecerão como o fulgor do firmamento",
     "feedbackCorrect": "Os sábios resplandecerão.",
     "feedbackWrong": {
-      "b": "\"Firmamento\" é a comparação do fulgor.",
-      "c": "\"Estrelas\" é a comparação dos que conduzem à justiça."
+      "a": "\"Firmamento\" é a comparação do fulgor.",
+      "b": "\"Estrelas\" é a comparação dos que conduzem à justiça."
     },
     "hint": "Procure o sujeito do resplandecer.",
     "learningObjective": "Identificar quem resplandece.",
@@ -8487,29 +8487,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O rei da Pérsia"
+        "text": "Miguel"
       },
       {
         "id": "b",
-        "text": "Nabucodonosor"
+        "text": "O rei da Pérsia"
       },
       {
         "id": "c",
-        "text": "O homem de linho só"
+        "text": "Nabucodonosor"
       },
       {
         "id": "d",
-        "text": "Miguel"
+        "text": "O homem de linho só"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "se levantará Miguel, o grande príncipe",
     "feedbackCorrect": "Miguel, o grande príncipe, se levantará.",
     "feedbackWrong": {
-      "a": "Não é o defensor aqui.",
-      "b": "Não aparece em 12:1.",
-      "c": "O linho aparece depois."
+      "b": "Não é o defensor aqui.",
+      "c": "Não aparece em 12:1.",
+      "d": "O linho aparece depois."
     },
     "hint": "Veja quem se levanta.",
     "learningObjective": "Observar o defensor do povo.",
@@ -8577,24 +8577,24 @@
     "options": [
       {
         "id": "a",
-        "text": "quebra"
+        "text": "sela"
       },
       {
         "id": "b",
-        "text": "vende"
+        "text": "quebra"
       },
       {
         "id": "c",
-        "text": "sela"
+        "text": "vende"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "sela este livro até o tempo do fim",
     "feedbackCorrect": "Ele deve selar o livro até o tempo do fim.",
     "feedbackWrong": {
-      "a": "Não quebra.",
-      "b": "Não vende."
+      "b": "Não quebra.",
+      "c": "Não vende."
     },
     "hint": "É o verbo junto de \"este livro\".",
     "learningObjective": "Lembrar a ação sobre o livro.",
@@ -8704,20 +8704,20 @@
       },
       {
         "id": "b",
-        "text": "porém"
+        "text": "angústia"
       },
       {
         "id": "c",
-        "text": "angústia"
+        "text": "porém"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porém, naquele tempo, o teu povo será salvo",
     "feedbackCorrect": "\"Porém\" marca a virada para a salvação.",
     "feedbackWrong": {
       "a": "\"Nação\" descreve a comparação.",
-      "c": "\"Angústia\" é o que antecede o contraste."
+      "b": "\"Angústia\" é o que antecede o contraste."
     },
     "hint": "Procure o contraste perto da salvação.",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -8740,7 +8740,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ressurreição distinta e sábios que brilham"
+        "text": "Só há um destino para todos"
       },
       {
         "id": "b",
@@ -8748,21 +8748,21 @@
       },
       {
         "id": "c",
-        "text": "Sábios desaparecem na angústia"
+        "text": "Ressurreição distinta; sábios brilham"
       },
       {
         "id": "d",
-        "text": "Só há um destino para todos"
+        "text": "Sábios desaparecem na angústia"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Os sábios resplandecerão como o fulgor do firmamento",
     "feedbackCorrect": "Há ressurreição com destinos distintos; os sábios resplandecem e conduzem à justiça.",
     "feedbackWrong": {
+      "a": "Há vida e vergonha.",
       "b": "12:2 afirma ressurreição.",
-      "c": "Eles resplandecem.",
-      "d": "Há vida e vergonha."
+      "d": "Eles resplandecem."
     },
     "hint": "Compare 12:2 e 12:3.",
     "learningObjective": "Relacionar ressurreição e resplendor.",
@@ -8821,35 +8821,35 @@
     "difficulty": "caminhada",
     "type": "complete",
     "skill": "understand",
-    "question": "Em Daniel 12:10, que palavra marca o contraste com os ímpios?",
-    "prompt": "Em Daniel 12:10, que palavra marca o contraste com os ímpios?",
-    "cue": "Em Daniel 12:10, que palavra marca o contraste com os ímpios?",
+    "question": "Em Daniel 12:10, complete o que acompanha a purificação na prova.",
+    "prompt": "Em Daniel 12:10, complete o que acompanha a purificação na prova.",
+    "cue": "Em Daniel 12:10, complete o que acompanha a purificação na prova.",
     "verseRef": "Daniel 12:10",
     "passageText": "Muitos serão purificados, embranquecidos e provados; mas os ímpios agirão de maneira ímpia e obstinada; e nenhum deles compreenderá, mas os sábios compreenderão.",
-    "template": "Muitos serão purificados, embranquecidos e provados; ___ os ímpios agirão de maneira ímpia e obstinada; e nenhum deles compreenderá, mas os sábios compreenderão.",
+    "template": "Muitos serão purificados, ___ e provados; mas os ímpios agirão de maneira ímpia e obstinada; e nenhum deles compreenderá, mas os sábios compreenderão.",
     "options": [
       {
         "id": "a",
-        "text": "sempre"
+        "text": "embranquecidos"
       },
       {
         "id": "b",
-        "text": "mas"
+        "text": "rejeitados"
       },
       {
         "id": "c",
-        "text": "nunca"
+        "text": "escondidos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "nenhum deles compreenderá, mas os sábios compreenderão",
-    "feedbackCorrect": "\"Mas\" marca: ímpios não; sábios sim.",
+    "feedbackCorrect": "Muitos serão purificados, embranquecidos e provados.",
     "feedbackWrong": {
-      "a": "Não é \"sempre\".",
-      "c": "Não é \"nunca\"."
+      "b": "Não é rejeitados em 12:10.",
+      "c": "Não é escondidos em 12:10."
     },
-    "hint": "É o contraste antes dos sábios.",
+    "hint": "São três ações sobre os muitos.",
     "learningObjective": "Lembrar o marcador de contraste.",
     "evidence": [
       "Daniel 12:10"
@@ -8878,11 +8878,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só juízo sem vida"
+        "text": "Sono sem despertar"
       },
       {
         "id": "b",
-        "text": "Sono sem despertar"
+        "text": "Só juízo sem vida"
       },
       {
         "id": "c",
@@ -8894,8 +8894,8 @@
     "evidenceSpan": "uns para a vida eterna, e outros para vergonha e horror eterno",
     "feedbackCorrect": "Nos dois textos, há ressurreição para vida ou juízo.",
     "feedbackWrong": {
-      "a": "Há também vida eterna.",
-      "b": "Há ressurreição explícita."
+      "a": "Há ressurreição explícita.",
+      "b": "Há também vida eterna."
     },
     "hint": "Compare os destinos.",
     "learningObjective": "Relacionar a ressurreição em Daniel e João.",
@@ -8933,7 +8933,7 @@
     "feedbackWrong": {
       "true": "Releia o fim de 12:10."
     },
-    "hint": "Compare ímpios e sábios.",
+    "hint": "Nenhum deles entende o que os outros alcançam.",
     "learningObjective": "Interpretar a compreensão no fim.",
     "evidence": [
       "Daniel 12:10"
@@ -8954,7 +8954,7 @@
     "options": [
       {
         "id": "a",
-        "text": "tempo do fim"
+        "text": "ímpios agirão"
       },
       {
         "id": "b",
@@ -8962,7 +8962,7 @@
       },
       {
         "id": "c",
-        "text": "ímpios agirão"
+        "text": "tempo do fim"
       }
     ],
     "correctOptionId": "b",
@@ -8970,8 +8970,8 @@
     "evidenceSpan": "mas os sábios compreenderão",
     "feedbackCorrect": "Os sábios compreenderão.",
     "feedbackWrong": {
-      "a": "É o horizonte, não quem compreende.",
-      "c": "Ímpios não compreendem."
+      "a": "Ímpios não compreendem.",
+      "c": "É o horizonte, não quem compreende."
     },
     "hint": "Procure quem compreende no fim.",
     "learningObjective": "Sustentar a compreensão dos sábios.",
@@ -8994,29 +8994,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Miguel abandona o povo"
+        "text": "Sábios brilham e compreendem"
       },
       {
         "id": "b",
-        "text": "Sábios resplandecem e compreendem no fim"
-      },
-      {
-        "id": "c",
         "text": "O livro nunca é selado"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Não há juízo nem ressurreição"
+      },
+      {
+        "id": "d",
+        "text": "Miguel abandona o povo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Os sábios resplandecerão como o fulgor do firmamento",
     "feedbackCorrect": "Há angústia e salvação, ressurreição, e sábios que compreendem e brilham.",
     "feedbackWrong": {
-      "a": "Miguel defende o povo.",
-      "c": "12:4 e 12:9 selam.",
-      "d": "12:2 afirma ressurreição."
+      "b": "12:4 e 12:9 selam.",
+      "c": "12:2 afirma ressurreição.",
+      "d": "Miguel defende o povo."
     },
     "hint": "Compare cada opção com 12:1–10.",
     "learningObjective": "Escolher a interpretação sustentada.",
@@ -9090,11 +9090,11 @@
       },
       {
         "id": "b",
-        "text": "desaparecerão"
+        "text": "esquecerão"
       },
       {
         "id": "c",
-        "text": "esquecerão"
+        "text": "desaparecerão"
       }
     ],
     "correctOptionId": "a",
@@ -9102,8 +9102,8 @@
     "evidenceSpan": "ressuscitarão, uns para a vida eterna",
     "feedbackCorrect": "Eles ressuscitarão.",
     "feedbackWrong": {
-      "b": "Não desaparecerão.",
-      "c": "Não esquecerão."
+      "b": "Não esquecerão.",
+      "c": "Não desaparecerão."
     },
     "hint": "É o verbo central do versículo.",
     "learningObjective": "Lembrar o termo da ressurreição.",
@@ -9134,24 +9134,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Justos que brilham"
+        "text": "Ímpios que brilham"
       },
       {
         "id": "b",
-        "text": "Livro sem esperança"
+        "text": "Justos que brilham"
       },
       {
         "id": "c",
-        "text": "Ímpios que brilham"
+        "text": "Livro sem esperança"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "aqueles que conduzem muitos à justiça brilharão como as estrelas",
     "feedbackCorrect": "Nos dois textos, os justos/sábios brilham.",
     "feedbackWrong": {
-      "b": "Há esperança de resplendor.",
-      "c": "São justos/sábios."
+      "a": "São justos/sábios.",
+      "c": "Há esperança de resplendor."
     },
     "hint": "Compare o brilho dos justos.",
     "learningObjective": "Ligar o resplendor em Daniel e Mateus.",
@@ -9210,24 +9210,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus nos céus"
-      },
-      {
-        "id": "b",
         "text": "adivinho"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mago"
+      },
+      {
+        "id": "c",
+        "text": "Deus nos céus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "há um Deus nos céus que revela os mistérios",
     "feedbackCorrect": "Há um Deus nos céus que revela.",
     "feedbackWrong": {
-      "b": "Adivinhos não podem revelar.",
-      "c": "Magos não podem revelar."
+      "a": "Adivinhos não podem revelar.",
+      "b": "Magos não podem revelar."
     },
     "hint": "Procure quem revela.",
     "learningObjective": "Revisar a revelação em Daniel 2.",
@@ -9250,28 +9250,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Cinco"
-      },
-      {
-        "id": "b",
         "text": "Quatro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Três"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Dois"
+      },
+      {
+        "id": "d",
+        "text": "Cinco"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Vejo quatro homens soltos andando no meio do fogo",
     "feedbackCorrect": "Ele vê quatro homens soltos.",
     "feedbackWrong": {
-      "a": "São quatro.",
-      "c": "Lançaram três; vê quatro.",
+      "b": "Lançaram três; vê quatro.",
+      "c": "São quatro.",
       "d": "São quatro."
     },
     "hint": "Conte quantos o rei vê.",
@@ -9340,24 +9340,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ouro"
+        "text": "legumes"
       },
       {
         "id": "b",
-        "text": "púrpura"
+        "text": "ouro"
       },
       {
         "id": "c",
-        "text": "legumes"
+        "text": "púrpura"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "dando-lhes em troca legumes",
     "feedbackCorrect": "Deram-lhes legumes.",
     "feedbackWrong": {
-      "a": "Não é ouro.",
-      "b": "Não é púrpura."
+      "b": "Não é ouro.",
+      "c": "Não é púrpura."
     },
     "hint": "É o alimento da troca.",
     "learningObjective": "Revisar a troca da comida.",
@@ -9388,7 +9388,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Confiança e livramento"
+        "text": "Adoração à imagem"
       },
       {
         "id": "b",
@@ -9396,16 +9396,16 @@
       },
       {
         "id": "c",
-        "text": "Adoração à imagem"
+        "text": "Confiança e livramento"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "livrou seus servos, que confiaram nele",
     "feedbackCorrect": "Na etapa, Deus livra quem confia e humilha a soberba.",
     "feedbackWrong": {
-      "b": "A soberba é humilhada.",
-      "c": "Eles recusaram a imagem."
+      "a": "Eles recusaram a imagem.",
+      "b": "A soberba é humilhada."
     },
     "hint": "Compare o tema da etapa com o versículo.",
     "learningObjective": "Revisar o livramento.",
@@ -9432,20 +9432,20 @@
       },
       {
         "id": "b",
-        "text": "obras"
+        "text": "soberba"
       },
       {
         "id": "c",
-        "text": "soberba"
+        "text": "obras"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os que se conduzem com soberba",
     "feedbackCorrect": "Deus humilha os soberbos.",
     "feedbackWrong": {
       "a": "Caminhos são justos.",
-      "b": "Obras são verdadeiras."
+      "c": "Obras são verdadeiras."
     },
     "hint": "Procure a postura no fim.",
     "learningObjective": "Revisar a humilhação.",
@@ -9547,24 +9547,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
-      },
-      {
-        "id": "b",
         "text": "servir"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "falou"
+      },
+      {
+        "id": "c",
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porém, entre todos",
     "feedbackCorrect": "\"Porém\" marca: ninguém se iguala.",
     "feedbackWrong": {
-      "b": "É o resultado.",
-      "c": "É a ação do rei."
+      "a": "É o resultado.",
+      "b": "É a ação do rei."
     },
     "hint": "Procure o contraste.",
     "learningObjective": "Revisar o contraste na corte.",
@@ -9587,28 +9587,28 @@
     "options": [
       {
         "id": "a",
-        "text": "O céu elogia a força do rei"
+        "text": "A jactância é cortada pela voz"
       },
       {
         "id": "b",
-        "text": "A jactância é interrompida pela voz do céu"
+        "text": "O rei cala e é exaltado"
       },
       {
         "id": "c",
-        "text": "O rei cala e é exaltado"
+        "text": "O céu elogia a força do rei"
       },
       {
         "id": "d",
         "text": "Nada acontece na hora"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Estava ainda a palavra na boca do rei, quando uma voz desceu do céu",
     "feedbackCorrect": "Ainda na boca a jactância, a voz anuncia a perda do reino.",
     "feedbackWrong": {
-      "a": "A voz tira o reino.",
-      "c": "Há juízo, não exaltação.",
+      "b": "Há juízo, não exaltação.",
+      "c": "A voz tira o reino.",
       "d": "A sentença é imediata."
     },
     "hint": "Veja o momento da voz.",
@@ -9679,24 +9679,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
-      },
-      {
-        "id": "b",
         "text": "Assim"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Logo"
+      },
+      {
+        "id": "c",
+        "text": "Mas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas há um Deus nos céus",
     "feedbackCorrect": "\"Mas\" abre o contraste.",
     "feedbackWrong": {
-      "b": "Não é Assim.",
-      "c": "Não é Logo."
+      "a": "Não é Assim.",
+      "b": "Não é Logo."
     },
     "hint": "É a primeira palavra.",
     "learningObjective": "Revisar o marcador.",
@@ -9727,7 +9727,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Templo em ruínas"
+        "text": "Exílio sem esperança"
       },
       {
         "id": "b",
@@ -9735,7 +9735,7 @@
       },
       {
         "id": "c",
-        "text": "Exílio sem esperança"
+        "text": "Templo em ruínas"
       }
     ],
     "correctOptionId": "b",
@@ -9743,8 +9743,8 @@
     "evidenceSpan": "o fogo não teve poder algum sobre os corpos deles",
     "feedbackCorrect": "Nos dois textos, o fogo não consome quem Deus guarda.",
     "feedbackWrong": {
-      "a": "Não é o elo aqui.",
-      "c": "Há livramento."
+      "a": "Há livramento.",
+      "c": "Não é o elo aqui."
     },
     "hint": "Compare a impotência do fogo.",
     "learningObjective": "Revisar o livramento no fogo.",
@@ -9768,7 +9768,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ervas"
+        "text": "bois"
       },
       {
         "id": "b",
@@ -9776,7 +9776,7 @@
       },
       {
         "id": "c",
-        "text": "bois"
+        "text": "ervas"
       }
     ],
     "correctOptionId": "b",
@@ -9784,10 +9784,10 @@
     "evidenceSpan": "até que aprendas que o Altíssimo tem domínio",
     "feedbackCorrect": "\"Até que\" marca o aprendizado.",
     "feedbackWrong": {
-      "a": "É o alimento.",
-      "c": "É a comparação."
+      "a": "É a comparação.",
+      "c": "É o alimento."
     },
-    "hint": "Procure o limite da sentença.",
+    "hint": "Sete tempos no pasto, comendo como o gado.",
     "learningObjective": "Revisar o propósito da humilhação.",
     "evidence": [
       "Daniel 4:32"
@@ -9889,24 +9889,24 @@
     "options": [
       {
         "id": "a",
-        "text": "confiaram"
+        "text": "vestes"
       },
       {
         "id": "b",
-        "text": "sátrapas"
+        "text": "confiaram"
       },
       {
         "id": "c",
-        "text": "vestes"
+        "text": "sátrapas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que confiaram nele",
     "feedbackCorrect": "Eles confiaram nele.",
     "feedbackWrong": {
-      "b": "Observadores em 3:27.",
-      "c": "Resultado, não postura."
+      "a": "Resultado, não postura.",
+      "c": "Observadores em 3:27."
     },
     "hint": "Procure o verbo da confiança.",
     "learningObjective": "Sustentar a confiança.",
@@ -10022,24 +10022,24 @@
     "options": [
       {
         "id": "a",
-        "text": "coroa"
-      },
-      {
-        "id": "b",
         "text": "mistério"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "exército"
+      },
+      {
+        "id": "c",
+        "text": "coroa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o mistério foi revelado a Daniel",
     "feedbackCorrect": "O mistério foi revelado.",
     "feedbackWrong": {
-      "a": "Não é coroa.",
-      "c": "Não é exército."
+      "b": "Não é exército.",
+      "c": "Não é coroa."
     },
     "hint": "É o sujeito do que foi revelado.",
     "learningObjective": "Lembrar o termo da revelação.",
@@ -10232,24 +10232,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jerusalém"
-      },
-      {
-        "id": "b",
         "text": "joelhos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ordem"
+      },
+      {
+        "id": "c",
+        "text": "Jerusalém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "janelas abertas voltadas para Jerusalém",
     "feedbackCorrect": "Voltadas para Jerusalém.",
     "feedbackWrong": {
-      "b": "É a postura.",
-      "c": "É o edito."
+      "a": "É a postura.",
+      "b": "É o edito."
     },
     "hint": "Procure o destino das janelas.",
     "learningObjective": "Revisar a oração de Daniel.",
@@ -10353,35 +10353,35 @@
     "difficulty": "semente",
     "type": "complete",
     "skill": "observe",
-    "question": "Em Daniel 5:5, o que apareceu escrevendo?",
-    "prompt": "Em Daniel 5:5, o que apareceu escrevendo?",
-    "cue": "Em Daniel 5:5, o que apareceu escrevendo?",
+    "question": "Em Daniel 5:5, a mão escrevia diante de que móvel?",
+    "prompt": "Em Daniel 5:5, a mão escrevia diante de que móvel?",
+    "cue": "Em Daniel 5:5, a mão escrevia diante de que móvel?",
     "verseRef": "Daniel 5:5",
     "passageText": "Na mesma hora, apareceram dedos de uma mão humana, que escreviam, diante do candelabro, na superfície da parede do palácio real; e o rei via os dedos que estavam escrevendo.",
-    "template": "Na mesma hora, apareceram ___ de uma mão humana, que escreviam, diante do candelabro, na superfície da parede do palácio real; e o rei via os dedos que estavam escrevendo.",
+    "template": "Na mesma hora, apareceram dedos de uma mão humana, que escreviam, diante do ___, na superfície da parede do palácio real; e o rei via os dedos que estavam escrevendo.",
     "options": [
       {
         "id": "a",
-        "text": "livros"
+        "text": "candelabro"
       },
       {
         "id": "b",
-        "text": "dedos"
+        "text": "trono"
       },
       {
         "id": "c",
-        "text": "tronos"
+        "text": "altar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "apareceram dedos de uma mão humana, que escreviam",
-    "feedbackCorrect": "Dedos de uma mão humana.",
+    "feedbackCorrect": "A mão escrevia diante do candelabro.",
     "feedbackWrong": {
-      "a": "Livros em 7:10.",
-      "c": "Tronos em 7:9."
+      "b": "Trono não está em 5:5.",
+      "c": "Altar não está em 5:5."
     },
-    "hint": "É o que apareceu.",
+    "hint": "A iluminação do palácio real marca o ponto.",
     "learningObjective": "Revisar a mão na parede.",
     "evidence": [
       "Daniel 5:5"
@@ -10410,23 +10410,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga do decreto"
+        "text": "Oração sem mudar o hábito"
       },
       {
         "id": "b",
-        "text": "Oração sem mudar o hábito"
+        "text": "Fuga do decreto"
       },
       {
         "id": "c",
         "text": "Adoração só ao rei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "como costumava fazer",
     "feedbackCorrect": "Na etapa, oração e revelação permanecem sob pressão.",
     "feedbackWrong": {
-      "a": "Ele ora, não foge.",
+      "b": "Ele ora, não foge.",
       "c": "Ele ora a Deus."
     },
     "hint": "Compare o hábito e a pressão.",
@@ -10454,20 +10454,20 @@
       },
       {
         "id": "b",
-        "text": "homem"
+        "text": "nuvens"
       },
       {
         "id": "c",
-        "text": "nuvens"
+        "text": "homem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vinha com as nuvens do céu",
     "feedbackCorrect": "Com as nuvens do céu.",
     "feedbackWrong": {
       "a": "É o quadro.",
-      "b": "É a figura."
+      "c": "É a figura."
     },
     "hint": "Procure o acompanhamento.",
     "learningObjective": "Revisar a chegada.",
@@ -10569,11 +10569,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sábios"
+        "text": "rei"
       },
       {
         "id": "b",
-        "text": "rei"
+        "text": "sábios"
       },
       {
         "id": "c",
@@ -10585,8 +10585,8 @@
     "evidenceSpan": "mas não puderam ler a inscrição",
     "feedbackCorrect": "\"Mas\" marca a incapacidade.",
     "feedbackWrong": {
-      "a": "São os agentes.",
-      "b": "É o destinatário."
+      "a": "É o destinatário.",
+      "b": "São os agentes."
     },
     "hint": "Procure o contraste.",
     "learningObjective": "Reconhecer o marcador.",
@@ -10617,21 +10617,21 @@
       },
       {
         "id": "c",
-        "text": "Animais perdem; o Filho do homem recebe eterno"
+        "text": "Não há domínio dado"
       },
       {
         "id": "d",
-        "text": "Não há domínio dado"
+        "text": "Animais caem; o Filho é eterno"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "seu domínio é um domínio eterno, que não passará",
     "feedbackCorrect": "Animais perdem domínio; o Filho do homem recebe eterno.",
     "feedbackWrong": {
       "a": "Aos animais tira-se.",
       "b": "Há distinção.",
-      "d": "Foi-lhe dado."
+      "c": "Foi-lhe dado."
     },
     "hint": "Compare o que se tira e o que se dá.",
     "learningObjective": "Relacionar juízo e reino.",
@@ -10750,23 +10750,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Trono vazio"
+        "text": "Filho do homem nas nuvens"
       },
       {
         "id": "b",
-        "text": "Filho do homem nas nuvens"
+        "text": "Trono vazio"
       },
       {
         "id": "c",
         "text": "Animal eterno"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "vinha com as nuvens do céu alguém semelhante a um filho do homem",
     "feedbackCorrect": "Jesus aplica a si o Filho do homem nas nuvens.",
     "feedbackWrong": {
-      "a": "Há Ancião e juízo.",
+      "b": "Há Ancião e juízo.",
       "c": "O foco é o Filho do homem."
     },
     "hint": "Compare nuvens e Filho do homem.",
@@ -10791,11 +10791,11 @@
     "options": [
       {
         "id": "a",
-        "text": "exilados"
+        "text": "interdito"
       },
       {
         "id": "b",
-        "text": "interdito"
+        "text": "exilados"
       },
       {
         "id": "c",
@@ -10807,8 +10807,8 @@
     "evidenceSpan": "antes, três vezes por dia",
     "feedbackCorrect": "\"Antes\" marca a prioridade da oração.",
     "feedbackWrong": {
-      "a": "É a origem.",
-      "b": "É o edito."
+      "a": "É o edito.",
+      "b": "É a origem."
     },
     "hint": "Procure o contraste perto da oração.",
     "learningObjective": "Reconhecer o marcador.",
@@ -10891,7 +10891,7 @@
     "feedbackWrong": {
       "true": "Compare 6:10 e 7:14."
     },
-    "hint": "Veja oração e domínio.",
+    "hint": "Janelas para Jerusalém, três vezes, de joelhos.",
     "learningObjective": "Interpretar a etapa.",
     "evidence": [
       "Daniel 6:10"
@@ -10952,7 +10952,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O Filho do homem não recebe reino"
+        "text": "A visão é falsa"
       },
       {
         "id": "b",
@@ -10960,21 +10960,21 @@
       },
       {
         "id": "c",
-        "text": "Deus julga reinos e dá domínio eterno"
+        "text": "O Filho do homem não recebe reino"
       },
       {
         "id": "d",
-        "text": "A visão é falsa"
+        "text": "Deus julga reinos e dá domínio eterno"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "seu reino não será destruído",
     "feedbackCorrect": "Sob reinos humanos, Deus julga, ouve a oração e dá domínio eterno.",
     "feedbackWrong": {
-      "a": "7:14: foi-lhe dado.",
+      "a": "8:26: verdadeira.",
       "b": "Daniel ora.",
-      "d": "8:26: verdadeira."
+      "c": "7:14: foi-lhe dado."
     },
     "hint": "Compare as cenas da etapa.",
     "learningObjective": "Interpretar o arco.",
@@ -11036,35 +11036,35 @@
     "difficulty": "profundezas",
     "type": "complete",
     "skill": "interpret",
-    "question": "Em Daniel 7:14, que palavra nomeia o governo eterno?",
-    "prompt": "Em Daniel 7:14, que palavra nomeia o governo eterno?",
-    "cue": "Em Daniel 7:14, que palavra nomeia o governo eterno?",
+    "question": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
+    "prompt": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
+    "cue": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
     "verseRef": "Daniel 7:14",
     "passageText": "Foi-lhe dado domínio, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
-    "template": "Foi-lhe dado ___, glória e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
+    "template": "Foi-lhe dado domínio, ___ e reino, para que todos os povos, nações e homens de todas as línguas o servissem; seu domínio é um domínio eterno, que não passará, e seu reino não será destruído.",
     "options": [
       {
         "id": "a",
-        "text": "medo"
-      },
-      {
-        "id": "b",
         "text": "exílio"
       },
       {
+        "id": "b",
+        "text": "glória"
+      },
+      {
         "id": "c",
-        "text": "domínio"
+        "text": "medo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Foi-lhe dado domínio, glória e reino",
-    "feedbackCorrect": "Domínio.",
+    "feedbackCorrect": "Foi-lhe dado domínio, glória e reino.",
     "feedbackWrong": {
-      "a": "Não é medo.",
-      "b": "Não é exílio."
+      "a": "Não é exílio.",
+      "c": "Não é medo."
     },
-    "hint": "É a primeira palavra do dom.",
+    "hint": "Cabe no trio do que lhe foi entregue.",
     "learningObjective": "Lembrar o termo.",
     "evidence": [
       "Daniel 7:14"
@@ -11134,23 +11134,23 @@
     "options": [
       {
         "id": "a",
-        "text": "joelhos batiam"
+        "text": "púrpura"
       },
       {
         "id": "b",
-        "text": "púrpura"
+        "text": "joelhos batiam"
       },
       {
         "id": "c",
         "text": "sábios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "seus joelhos batiam um contra o outro",
     "feedbackCorrect": "Os joelhos batiam.",
     "feedbackWrong": {
-      "b": "É a recompensa prometida.",
+      "a": "É a recompensa prometida.",
       "c": "Vêm depois."
     },
     "hint": "Procure a ação dos joelhos.",
@@ -11259,20 +11259,20 @@
       },
       {
         "id": "b",
-        "text": "Pérsia"
+        "text": "primeiro dia"
       },
       {
         "id": "c",
-        "text": "primeiro dia"
+        "text": "Pérsia"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "desde o primeiro dia",
     "feedbackCorrect": "Desde o primeiro dia.",
     "feedbackWrong": {
       "a": "É o ajudador.",
-      "b": "É a oposição."
+      "c": "É a oposição."
     },
     "hint": "Procure o marco temporal.",
     "learningObjective": "Revisar a escuta.",
@@ -11295,7 +11295,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Serve às lisonjas"
+        "text": "Se torna forte"
       },
       {
         "id": "b",
@@ -11307,17 +11307,17 @@
       },
       {
         "id": "d",
-        "text": "Se torna forte"
+        "text": "Serve às lisonjas"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "o povo que conhece ao seu Deus se tornará forte e realizará grandes feitos",
     "feedbackCorrect": "Se torna forte e realiza feitos.",
     "feedbackWrong": {
-      "a": "Lisonjas pervertem outros.",
       "b": "É o contraste.",
-      "c": "Há força e feitos."
+      "c": "Há força e feitos.",
+      "d": "Lisonjas pervertem outros."
     },
     "hint": "Veja o resultado.",
     "learningObjective": "Revisar o povo que conhece.",
@@ -11385,23 +11385,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Ungido"
+        "text": "Gabriel"
       },
       {
         "id": "b",
-        "text": "Gabriel"
+        "text": "Ungido"
       },
       {
         "id": "c",
         "text": "Miguel"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Ungido será morto e não estará mais presente",
     "feedbackCorrect": "O Ungido.",
     "feedbackWrong": {
-      "b": "Gabriel anuncia.",
+      "a": "Gabriel anuncia.",
       "c": "Miguel defende."
     },
     "hint": "É o título de quem é morto.",
@@ -11473,24 +11473,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Quitim"
+        "text": "navios"
       },
       {
         "id": "b",
-        "text": "santuário"
+        "text": "Quitim"
       },
       {
         "id": "c",
-        "text": "navios"
+        "text": "santuário"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "profanarão o santuário",
     "feedbackCorrect": "O santuário.",
     "feedbackWrong": {
       "a": "Em 11:30.",
-      "c": "Em 11:30."
+      "b": "Em 11:30."
     },
     "hint": "Procure o objeto.",
     "learningObjective": "Revisar a profanação.",
@@ -11592,24 +11592,24 @@
     "options": [
       {
         "id": "a",
-        "text": "lisonjas"
+        "text": "mas"
       },
       {
         "id": "b",
-        "text": "pacto"
+        "text": "lisonjas"
       },
       {
         "id": "c",
-        "text": "mas"
+        "text": "pacto"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas o povo que conhece ao seu Deus",
     "feedbackCorrect": "\"Mas\" marca o povo que conhece.",
     "feedbackWrong": {
-      "a": "Ferramenta de perversão.",
-      "b": "O que se viola."
+      "b": "Ferramenta de perversão.",
+      "c": "O que se viola."
     },
     "hint": "Procure o contraste.",
     "learningObjective": "Reconhecer o marcador.",
@@ -11632,29 +11632,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Nunca ouvido"
-      },
-      {
-        "id": "b",
-        "text": "Ouvido desde o início; demora por oposição"
-      },
-      {
-        "id": "c",
         "text": "Sem oposição"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Miguel se opôs a Daniel"
+      },
+      {
+        "id": "c",
+        "text": "Ouvido cedo; demora é luta"
+      },
+      {
+        "id": "d",
+        "text": "Nunca ouvido"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "suas palavras foram ouvidas",
     "feedbackCorrect": "Ouvidas desde o início; demora por oposição.",
     "feedbackWrong": {
-      "a": "10:12 afirma escuta.",
-      "c": "Houve 21 dias.",
-      "d": "Miguel ajuda."
+      "a": "Houve 21 dias.",
+      "b": "Miguel ajuda.",
+      "d": "10:12 afirma escuta."
     },
     "hint": "Compare escuta e oposição.",
     "learningObjective": "Relacionar oração e demora.",
@@ -11743,7 +11743,7 @@
       "b": "Não é embora.",
       "c": "Não é nunca."
     },
-    "hint": "Procure o marcador da razão.",
+    "hint": "Desde o dia em que ele se humilhou, foi ouvido.",
     "learningObjective": "Lembrar o marcador.",
     "evidence": [
       "Daniel 10:12"
@@ -11813,7 +11813,7 @@
     "options": [
       {
         "id": "a",
-        "text": "nação"
+        "text": "porém"
       },
       {
         "id": "b",
@@ -11821,16 +11821,16 @@
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "nação"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porém, naquele tempo, o teu povo será salvo",
     "feedbackCorrect": "\"Porém\" marca a salvação.",
     "feedbackWrong": {
-      "a": "Comparação.",
-      "b": "Antecede o contraste."
+      "b": "Antecede o contraste.",
+      "c": "Comparação."
     },
     "hint": "Procure o contraste.",
     "learningObjective": "Reconhecer o marcador.",
@@ -11934,7 +11934,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ímpios agirão"
+        "text": "tempo do fim"
       },
       {
         "id": "b",
@@ -11942,7 +11942,7 @@
       },
       {
         "id": "c",
-        "text": "tempo do fim"
+        "text": "ímpios agirão"
       }
     ],
     "correctOptionId": "b",
@@ -11950,8 +11950,8 @@
     "evidenceSpan": "mas os sábios compreenderão",
     "feedbackCorrect": "Os sábios compreenderão.",
     "feedbackWrong": {
-      "a": "Ímpios não compreendem.",
-      "c": "É o horizonte."
+      "a": "É o horizonte.",
+      "c": "Ímpios não compreendem."
     },
     "hint": "Procure quem compreende.",
     "learningObjective": "Sustentar a compreensão.",
@@ -11978,15 +11978,15 @@
       },
       {
         "id": "b",
-        "text": "A oração nunca é ouvida"
-      },
-      {
-        "id": "c",
         "text": "Não há ressurreição"
       },
       {
+        "id": "c",
+        "text": "A oração nunca é ouvida"
+      },
+      {
         "id": "d",
-        "text": "Sábios resplandecem e compreendem no fim"
+        "text": "Sábios brilham e compreendem"
       }
     ],
     "correctOptionId": "d",
@@ -11995,8 +11995,8 @@
     "feedbackCorrect": "Há plano, ânimo, força e sábios que brilham no fim.",
     "feedbackWrong": {
       "a": "11:32: força.",
-      "b": "10:12: ouvidas.",
-      "c": "12:2 afirma."
+      "b": "12:2 afirma.",
+      "c": "10:12: ouvidas."
     },
     "hint": "Compare as cenas.",
     "learningObjective": "Interpretar o arco.",
@@ -12067,23 +12067,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tesouros"
-      },
-      {
-        "id": "b",
         "text": "misericórdias"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "exércitos"
+      },
+      {
+        "id": "c",
+        "text": "tesouros"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas em tuas muitas misericórdias",
     "feedbackCorrect": "Misericórdias.",
     "feedbackWrong": {
-      "a": "Não.",
+      "b": "Não.",
       "c": "Não."
     },
     "hint": "É o termo depois de \"mas\".",
@@ -12115,24 +12115,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Sono sem despertar"
-      },
-      {
-        "id": "b",
         "text": "Só juízo sem vida"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ressurreição para vida ou juízo"
+      },
+      {
+        "id": "c",
+        "text": "Sono sem despertar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "uns para a vida eterna, e outros para vergonha e horror eterno",
     "feedbackCorrect": "Nos dois textos, há ressurreição para vida ou juízo.",
     "feedbackWrong": {
-      "a": "Há ressurreição.",
-      "b": "Há também vida."
+      "a": "Há também vida.",
+      "c": "Há ressurreição."
     },
     "hint": "Compare os destinos.",
     "learningObjective": "Ligar a ressurreição.",

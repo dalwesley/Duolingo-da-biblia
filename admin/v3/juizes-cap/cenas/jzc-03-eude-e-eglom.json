@@ -201,11 +201,11 @@
         },
         {
           "id": "b",
-          "text": "libertador"
+          "text": "benjamita"
         },
         {
           "id": "c",
-          "text": "benjamita"
+          "text": "libertador"
         }
       ],
       "correctOptionId": "a",
@@ -213,8 +213,8 @@
       "evidenceSpan": "um homem canhoto",
       "feedbackCorrect": "Canhoto.",
       "feedbackWrong": {
-        "b": "Libertador é o papel.",
-        "c": "Benjamita é a tribo."
+        "b": "Benjamita é a tribo.",
+        "c": "Libertador é o papel."
       },
       "hint": "Veja o fim da frase.",
       "learningObjective": "Identificar canhoto.",
@@ -241,7 +241,7 @@
         },
         {
           "id": "b",
-          "text": "Três dias"
+          "text": "Um mês"
         },
         {
           "id": "c",
@@ -249,7 +249,7 @@
         },
         {
           "id": "d",
-          "text": "Um mês"
+          "text": "Três dias"
         }
       ],
       "correctOptionId": "a",
@@ -257,9 +257,9 @@
       "evidenceSpan": "durante dezoito anos",
       "feedbackCorrect": "Dezoito anos.",
       "feedbackWrong": {
-        "b": "Não são três.",
+        "b": "Não é um mês.",
         "c": "Não são quarenta.",
-        "d": "Não é um mês."
+        "d": "Não são três."
       },
       "hint": "Leia a duração.",
       "learningObjective": "Reconhecer o tempo.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pela mão."
       },
-      "hint": "Onde crava?",
+      "hint": "Siga a mão inesperada que puxa o punhal e alcança o ventre.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 3:21"
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "coxa direita"
+          "text": "porta"
         },
         {
           "id": "b",
-          "text": "mão esquerda"
+          "text": "coxa direita"
         },
         {
           "id": "c",
-          "text": "porta"
+          "text": "mão esquerda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "na coxa direita",
       "feedbackCorrect": "Coxa direita.",
       "feedbackWrong": {
-        "b": "Mão é no golpe.",
-        "c": "Porta é depois."
+        "a": "Porta é depois.",
+        "c": "Mão é no golpe."
       },
       "hint": "Veja o lugar.",
       "learningObjective": "Lembrar a coxa.",
@@ -375,26 +375,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamor e libertador"
+          "text": "Silêncio sem resposta"
         },
         {
           "id": "b",
-          "text": "Silêncio sem resposta"
+          "text": "Clamor e libertador"
         },
         {
           "id": "c",
           "text": "Eglom como juiz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os filhos de Israel clamaram ao SENHOR",
       "feedbackCorrect": "Clamor abre o livramento.",
       "feedbackWrong": {
-        "b": "Há clamor.",
+        "a": "Há clamor.",
         "c": "Eglom oprime."
       },
-      "hint": "O que o povo fez?",
+      "hint": "Note o grito do povo e quem surge para livrá-lo.",
       "learningObjective": "Ligar clamor e livramento.",
       "evidence": [
         "Juízes 3:15"
@@ -454,11 +454,11 @@
         },
         {
           "id": "b",
-          "text": "Eglom"
+          "text": "moabitas"
         },
         {
           "id": "c",
-          "text": "moabitas"
+          "text": "Eglom"
         }
       ],
       "correctOptionId": "a",
@@ -466,8 +466,8 @@
       "evidenceSpan": "por isso, o SENHOR deu poder a Eglom",
       "feedbackCorrect": "Por isso.",
       "feedbackWrong": {
-        "b": "Eglom é o rei.",
-        "c": "Moabitas são o povo."
+        "b": "Moabitas são o povo.",
+        "c": "Eglom é o rei."
       },
       "hint": "Procure após o mal.",
       "learningObjective": "Tocar a causa.",
@@ -490,7 +490,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamaram; então o Senhor suscitou Eúde"
+          "text": "Sem tributo não há livramento"
         },
         {
           "id": "b",
@@ -498,21 +498,21 @@
         },
         {
           "id": "c",
-          "text": "Eúde se nomeou"
+          "text": "Clamor, então Eúde surge"
         },
         {
           "id": "d",
-          "text": "Sem tributo não há livramento"
+          "text": "Eúde se nomeou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os filhos de Israel clamaram ao SENHOR, e o SENHOR lhes suscitou",
       "feedbackCorrect": "Clamor e resposta.",
       "feedbackWrong": {
+        "a": "Há tributo depois.",
         "b": "Há clamor.",
-        "c": "Há suscitar.",
-        "d": "Há tributo depois."
+        "d": "Há suscitar."
       },
       "hint": "Leia o Então.",
       "learningObjective": "Compreender a sequência.",
@@ -581,7 +581,7 @@
       "options": [
         {
           "id": "a",
-          "text": "libertador"
+          "text": "sacerdote"
         },
         {
           "id": "b",
@@ -589,18 +589,18 @@
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "libertador"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suscitou um libertador: Eúde",
       "feedbackCorrect": "Libertador.",
       "feedbackWrong": {
-        "b": "Não é carrasco.",
-        "c": "Não é sacerdote."
+        "a": "Não é sacerdote.",
+        "b": "Não é carrasco."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o papel de Eúde quando o grito é ouvido.",
       "learningObjective": "Lembrar libertador.",
       "evidence": [
         "Juízes 3:15"
@@ -629,7 +629,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamar no dia da angústia"
+          "text": "Servir a Eglom"
         },
         {
           "id": "b",
@@ -637,16 +637,16 @@
         },
         {
           "id": "c",
-          "text": "Servir a Eglom"
+          "text": "Clamar no dia da angústia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os filhos de Israel clamaram ao SENHOR",
       "feedbackCorrect": "Clamor.",
       "feedbackWrong": {
-        "b": "Não é calar.",
-        "c": "Não é servir."
+        "a": "Não é servir.",
+        "b": "Não é calar."
       },
       "hint": "Compare o clamor.",
       "learningObjective": "Ligar ao Salmo.",
@@ -705,7 +705,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mão esquerda"
+          "text": "ventre"
         },
         {
           "id": "b",
@@ -713,16 +713,16 @@
         },
         {
           "id": "c",
-          "text": "ventre"
+          "text": "mão esquerda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "estendendo a mão esquerda",
       "feedbackCorrect": "Mão esquerda.",
       "feedbackWrong": {
-        "b": "Coxa guarda a arma.",
-        "c": "Ventre é o alvo."
+        "a": "Ventre é o alvo.",
+        "b": "Coxa guarda a arma."
       },
       "hint": "Veja o gesto.",
       "learningObjective": "Tocar a mão.",
@@ -749,11 +749,11 @@
         },
         {
           "id": "b",
-          "text": "Só a força direita importa"
+          "text": "Eglom escolhe o libertador"
         },
         {
           "id": "c",
-          "text": "Eglom escolhe o libertador"
+          "text": "Só a força direita importa"
         },
         {
           "id": "d",
@@ -765,8 +765,8 @@
       "evidenceSpan": "o SENHOR lhes suscitou um libertador: Eúde",
       "feedbackCorrect": "Senhor escolhe.",
       "feedbackWrong": {
-        "b": "Há canhoto.",
-        "c": "Há Senhor.",
+        "b": "Há Senhor.",
+        "c": "Há canhoto.",
         "d": "Há clamor."
       },
       "hint": "Una clamor e Eúde.",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Eglom"
-        },
-        {
-          "id": "b",
           "text": "Eúde"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Gera"
+        },
+        {
+          "id": "c",
+          "text": "Eglom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o SENHOR deu poder a Eglom",
       "feedbackCorrect": "Eglom.",
       "feedbackWrong": {
-        "b": "Eúde é o libertador.",
-        "c": "Gera é o pai."
+        "a": "Eúde é o libertador.",
+        "b": "Gera é o pai."
       },
       "hint": "Veja o nome.",
       "learningObjective": "Lembrar Eglom.",

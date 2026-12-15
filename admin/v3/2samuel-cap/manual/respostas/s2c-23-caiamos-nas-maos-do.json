@@ -1,0 +1,713 @@
+{
+  "study": {
+    "passageRef": "2 Samuel 24:13–16",
+    "passages": [
+      {
+        "ref": "2 Samuel 24:10–19"
+      }
+    ],
+    "context": "Depois do censo, o coração de Davi o acusa. Pela manhã, Gad traz uma palavra do Senhor: três calamidades, e o rei precisa escolher uma.",
+    "keyword": "Misericórdias",
+    "keywordGloss": "É o motivo que Davi declara para preferir as mãos do Senhor às dos homens.",
+    "focusQuestion": "Quando o peso chegar, você entrega o caso às mãos do Senhor?",
+    "reflectionPrompts": [
+      "Coração que acusa",
+      "Três prazos duros",
+      "A ordem de parar"
+    ],
+    "facts": [
+      {
+        "text": "O coração de Davi o recriminou depois do censo.",
+        "evidenceRef": "2 Samuel 24:10",
+        "evidenceSpan": "o coração de Davi o recriminou"
+      },
+      {
+        "text": "A fome oferecida duraria sete anos.",
+        "evidenceRef": "2 Samuel 24:13",
+        "evidenceSpan": "sete anos de fome"
+      },
+      {
+        "text": "A fuga diante dos inimigos duraria três meses.",
+        "evidenceRef": "2 Samuel 24:13",
+        "evidenceSpan": "por três meses, você fuja"
+      },
+      {
+        "text": "A peste na terra duraria três dias.",
+        "evidenceRef": "2 Samuel 24:13",
+        "evidenceSpan": "peste em sua terra por três dias"
+      },
+      {
+        "text": "Morreram setenta mil homens do povo.",
+        "evidenceRef": "2 Samuel 24:15",
+        "evidenceSpan": "morreram setenta mil homens do povo"
+      },
+      {
+        "text": "O Senhor mandou o anjo retirar a mão.",
+        "evidenceRef": "2 Samuel 24:16",
+        "evidenceSpan": "Basta, retire sua mão"
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "misericórdias",
+        "gloss": "Davi apoia a escolha nelas, e não no prazo mais curto."
+      },
+      {
+        "term": "peste",
+        "gloss": "O castigo de três dias que o Senhor envia sobre Israel."
+      },
+      {
+        "term": "ovelhas",
+        "gloss": "Imagem de Davi para o povo, que ele diz não ter culpa."
+      }
+    ],
+    "structure": [
+      {
+        "label": "O coração acusa o censo",
+        "evidenceRef": "2 Samuel 24:10"
+      },
+      {
+        "label": "Três castigos são oferecidos",
+        "evidenceRef": "2 Samuel 24:13"
+      },
+      {
+        "label": "Davi escolhe as mãos do Senhor",
+        "evidenceRef": "2 Samuel 24:14"
+      },
+      {
+        "label": "A peste corre e a ordem a detém",
+        "evidenceRef": "2 Samuel 24:15"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "contraste",
+        "text": "Na angústia, Davi ainda escolhe cair nas mãos do Senhor.",
+        "marker": "contudo",
+        "evidenceRef": "2 Samuel 24:14"
+      },
+      {
+        "kind": "contraste",
+        "text": "Ele aceita as mãos do Senhor e recusa as mãos dos homens.",
+        "marker": "mas",
+        "evidenceRef": "2 Samuel 24:14"
+      },
+      {
+        "kind": "resultado",
+        "text": "Depois da escolha, o Senhor envia a peste sobre Israel.",
+        "marker": "Então",
+        "evidenceRef": "2 Samuel 24:15"
+      }
+    ],
+    "crossRefs": [
+      {
+        "ref": "Salmos 103:8",
+        "bridge": "Senhor misericordioso e compassivo"
+      },
+      {
+        "ref": "1 Crônicas 21:15",
+        "bridge": "O Senhor detém o anjo"
+      },
+      {
+        "ref": "Lamentações 3:22",
+        "bridge": "Misericórdias que não acabam"
+      }
+    ],
+    "misreadings": [
+      {
+        "text": "Davi escolheu a peste só porque três dias pareciam menos que sete anos.",
+        "why": "Ele nomeia as misericórdias e recusa as mãos dos homens, que são a fuga de três meses."
+      },
+      {
+        "text": "O Senhor quis destruir Jerusalém até o fim e não voltou atrás.",
+        "why": "Ele se arrepende do mal e diz ao anjo: basta, retire a mão."
+      },
+      {
+        "text": "O povo pecou no censo, e Davi pede que a mão continue sobre Israel.",
+        "why": "Davi diz que ele pecou e pergunta o que as ovelhas fizeram."
+      }
+    ],
+    "centralInsight": "Melhor cair nas mãos do Senhor do que nas dos homens: Ele é misericordioso.",
+    "anchorQuestion": "Por que Davi preferiu cair nas mãos do Senhor?"
+  },
+  "questions": [
+    {
+      "difficulty": "semente",
+      "type": "true_false",
+      "question": "Em 2 Samuel 24:13, a fome duraria três dias e a peste duraria sete anos.",
+      "verseRef": "2 Samuel 24:13",
+      "correctOptionId": "false",
+      "evidenceSpan": "sete anos de fome",
+      "feedbackCorrect": "Os prazos estão trocados: a fome é de sete anos e a peste, de três dias.",
+      "feedbackWrong": {
+        "true": "A fome viria por sete anos; a peste é que ficaria três dias na terra."
+      },
+      "hint": "Compare o prazo da fome com o prazo da peste.",
+      "learningObjective": "Observar os três prazos distintos oferecidos a Davi.",
+      "evidence": [
+        "2 Samuel 24:13"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 24:15, toque quantos homens do povo morreram na peste.",
+      "verseRef": "2 Samuel 24:15",
+      "options": [
+        {
+          "id": "a",
+          "text": "desde a manhã"
+        },
+        {
+          "id": "b",
+          "text": "setenta mil"
+        },
+        {
+          "id": "c",
+          "text": "Berseba"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "morreram setenta mil homens do povo",
+      "feedbackCorrect": "O texto conta setenta mil homens, de Dã até Berseba.",
+      "feedbackWrong": {
+        "a": "Esse trecho marca o horário em que a peste começou, não o número de mortos.",
+        "c": "Berseba é o limite sul da terra, não a conta dos que morreram."
+      },
+      "hint": "Olhe o número no fim do relato da peste.",
+      "learningObjective": "Observar a extensão da peste sobre o povo.",
+      "evidence": [
+        "2 Samuel 24:15"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "choice",
+      "question": "Segundo 2 Samuel 24:13, por quanto tempo duraria a fuga diante dos inimigos?",
+      "verseRef": "2 Samuel 24:13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sete anos sobre a terra"
+        },
+        {
+          "id": "b",
+          "text": "Três dias de perseguição"
+        },
+        {
+          "id": "c",
+          "text": "Três meses em fuga"
+        },
+        {
+          "id": "d",
+          "text": "Um ano longe da terra"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "por três meses, você fuja",
+      "feedbackCorrect": "A fuga diante dos inimigos é o prazo do meio: três meses.",
+      "feedbackWrong": {
+        "a": "Sete anos é o prazo da fome, não o da fuga.",
+        "b": "Três dias é o prazo da peste, não o da perseguição.",
+        "d": "O texto não oferece um ano; a fuga duraria três meses."
+      },
+      "hint": "Leia o prazo do meio, entre a fome e a peste.",
+      "learningObjective": "Observar a duração da fuga oferecida a Davi.",
+      "evidence": [
+        "2 Samuel 24:13"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "order",
+      "question": "Monte 2 Samuel 24:14 na ordem do texto.",
+      "verseRef": "2 Samuel 24:14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estou em grande angústia"
+        },
+        {
+          "id": "b",
+          "text": "caiamos nas mãos do Senhor"
+        },
+        {
+          "id": "c",
+          "text": "não quero cair nas mãos dos homens"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "caiamos nas mãos do Senhor",
+      "feedbackCorrect": "A fala vai da angústia à escolha e, no fim, à recusa.",
+      "feedbackWrong": {
+        "default": "A angústia abre a fala; a recusa das mãos humanas vem por último."
+      },
+      "hint": "Observe como a fala une o que pesa e o que é preferido.",
+      "learningObjective": "Reconhecer a sequência da fala de Davi a Gad.",
+      "evidence": [
+        "2 Samuel 24:14"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "complete",
+      "question": "Em 2 Samuel 24:10, como Davi qualifica a forma da sua ação?",
+      "verseRef": "2 Samuel 24:10",
+      "options": [
+        {
+          "id": "a",
+          "text": "justa"
+        },
+        {
+          "id": "b",
+          "text": "louca"
+        },
+        {
+          "id": "c",
+          "text": "sábia"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "agi de forma muito louca",
+      "feedbackCorrect": "Davi não ameniza o censo: diz que agiu de forma muito louca.",
+      "feedbackWrong": {
+        "a": "Ele não chama o ato de justo; pede perdão pela iniquidade.",
+        "c": "Davi não se chama de sábio; confessa que agiu como louco."
+      },
+      "hint": "Leia o adjetivo no fim da confissão de Davi.",
+      "learningObjective": "Lembrar como Davi descreve o próprio censo.",
+      "evidence": [
+        "2 Samuel 24:10"
+      ]
+    },
+    {
+      "difficulty": "semente",
+      "type": "connect",
+      "question": "O que 2 Samuel 24:14 comunica que se liga a este contexto?",
+      "verseRef": "2 Samuel 24:14",
+      "passageA": {
+        "ref": "2 Samuel 24:14"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Gad apresentou três calamidades e espera a decisão de Davi."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Davi entrega Israel aos inimigos"
+        },
+        {
+          "id": "b",
+          "text": "Davi recusa os três castigos"
+        },
+        {
+          "id": "c",
+          "text": "Davi aceita a misericórdia do Senhor"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "pois muitas são as suas misericórdias",
+      "feedbackCorrect": "Diante das três calamidades, ele escolhe as mãos do Senhor pelas misericórdias.",
+      "feedbackWrong": {
+        "a": "Ele recusa cair nas mãos dos homens, que seriam os inimigos.",
+        "b": "A peste ainda vem; ele não recusa todo castigo, escolhe em quem cair."
+      },
+      "hint": "Veja em quem ele aceita cair e qual motivo declara.",
+      "learningObjective": "Ligar a escolha de Davi ao cenário das três calamidades.",
+      "evidence": [
+        "2 Samuel 24:14"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "question": "Em 2 Samuel 24:14, a angústia de Davi não o impede de escolher as mãos do Senhor e de recusar as dos homens.",
+      "verseRef": "2 Samuel 24:14",
+      "correctOptionId": "true",
+      "evidenceSpan": "contudo, caiamos nas mãos do Senhor",
+      "feedbackCorrect": "O contudo mantém a escolha: angustiado, ele ainda prefere as mãos do Senhor.",
+      "feedbackWrong": {
+        "false": "A angústia está na frase, mas o contudo conduz à escolha e à recusa."
+      },
+      "hint": "Repare na virada no meio da fala angustiada.",
+      "learningObjective": "Compreender o contraste entre a angústia e a escolha.",
+      "evidence": [
+        "2 Samuel 24:14"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 24:17, toque a palavra que opõe Davi ao povo ferido.",
+      "verseRef": "2 Samuel 24:17",
+      "options": [
+        {
+          "id": "a",
+          "text": "anjo"
+        },
+        {
+          "id": "b",
+          "text": "mas"
+        },
+        {
+          "id": "c",
+          "text": "casa"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "mas estas ovelhas, o que fizeram?",
+      "feedbackCorrect": "O mas separa a culpa de Davi da inocência que ele atribui ao povo.",
+      "feedbackWrong": {
+        "a": "O anjo é quem fere; a oposição entre rei e povo vem na fala seguinte.",
+        "c": "A casa é o lugar para onde ele pede que a mão se volte, não o contraste."
+      },
+      "hint": "Procure o termo que separa a culpa dele da sorte do povo.",
+      "learningObjective": "Reconhecer o contraste entre a culpa de Davi e o povo.",
+      "evidence": [
+        "2 Samuel 24:17"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "choice",
+      "question": "Como 2 Samuel 24:16 se relaciona com a peste já enviada?",
+      "verseRef": "2 Samuel 24:16",
+      "options": [
+        {
+          "id": "a",
+          "text": "O anjo poupa a cidade por conta própria"
+        },
+        {
+          "id": "b",
+          "text": "Davi manda o anjo retirar a mão"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor manda o anjo parar"
+        },
+        {
+          "id": "d",
+          "text": "A peste consome Jerusalém por inteiro"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "Basta, retire sua mão",
+      "feedbackCorrect": "Com a mão já estendida, o Senhor se arrepende e manda o anjo parar.",
+      "feedbackWrong": {
+        "a": "Quem dá a ordem é o Senhor; o anjo estava para destruir a cidade.",
+        "b": "Neste versículo quem fala ao anjo é o Senhor, não Davi.",
+        "d": "A frase de parar chega antes de Jerusalém ser destruída."
+      },
+      "hint": "Note quem fala ao anjo quando a mão já está estendida.",
+      "learningObjective": "Relacionar a peste em curso com a ordem de parar.",
+      "evidence": [
+        "2 Samuel 24:16"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "order",
+      "question": "Como avança a cena em 2 Samuel 24:13–14?",
+      "verseRef": "2 Samuel 24:13–14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Três calamidades são oferecidas"
+        },
+        {
+          "id": "b",
+          "text": "Davi confessa grande angústia"
+        },
+        {
+          "id": "c",
+          "text": "Ele recusa as mãos humanas"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "mas não quero cair nas mãos dos homens",
+      "feedbackCorrect": "Primeiro a oferta, depois a angústia, e a recusa fecha a resposta.",
+      "feedbackWrong": {
+        "default": "A oferta de Gad vem antes; a recusa só aparece no fim da resposta."
+      },
+      "hint": "Siga o que a proposta inicial produz na resposta.",
+      "learningObjective": "Compreender o movimento da oferta até a recusa.",
+      "evidence": [
+        "2 Samuel 24:13–14"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "complete",
+      "question": "Em 2 Samuel 24:17, com que imagem Davi fala do povo ferido?",
+      "verseRef": "2 Samuel 24:17",
+      "options": [
+        {
+          "id": "a",
+          "text": "cidades"
+        },
+        {
+          "id": "b",
+          "text": "guerras"
+        },
+        {
+          "id": "c",
+          "text": "ovelhas"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "mas estas ovelhas, o que fizeram?",
+      "feedbackCorrect": "Ele chama o povo de ovelhas e pergunta o que elas fizeram.",
+      "feedbackWrong": {
+        "a": "O texto não fala de cidades aqui; a imagem é do rebanho inocente.",
+        "b": "Não há guerra nesta frase; Davi fala de quem sofreu sem culpa."
+      },
+      "hint": "Pense na imagem que ele usa para quem sofreu sem culpa.",
+      "learningObjective": "Compreender a imagem com que Davi defende o povo.",
+      "evidence": [
+        "2 Samuel 24:17"
+      ]
+    },
+    {
+      "difficulty": "caminhada",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 24:14 a Salmos 103:8?",
+      "verseRef": "2 Samuel 24:14",
+      "passageA": {
+        "ref": "2 Samuel 24:14"
+      },
+      "passageB": {
+        "ref": "Salmos 103:8"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Ira que nunca se acalma"
+        },
+        {
+          "id": "b",
+          "text": "Misericórdia no caráter do Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Mãos humanas mais seguras"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "muitas são as suas misericórdias",
+      "feedbackCorrect": "Davi aposta nas misericórdias, e o salmo descreve o Senhor assim.",
+      "feedbackWrong": {
+        "a": "O salmo chama o Senhor de longânimo; a ira não é a última palavra.",
+        "c": "Davi recusa as mãos dos homens; o salmo fala do caráter do Senhor."
+      },
+      "hint": "Compare o motivo da escolha com o que o salmo diz do Senhor.",
+      "learningObjective": "Relacionar a escolha de Davi com o caráter misericordioso do Senhor.",
+      "evidence": [
+        "2 Samuel 24:14",
+        "Salmos 103:8"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "question": "Em 2 Samuel 24:17, Davi culpa o povo pelo censo e pede que a mão continue sobre Israel.",
+      "verseRef": "2 Samuel 24:17",
+      "correctOptionId": "false",
+      "evidenceSpan": "mas estas ovelhas, o que fizeram?",
+      "feedbackCorrect": "Ele assume a culpa e pede que a mão se volte contra ele e a casa do pai.",
+      "feedbackWrong": {
+        "true": "A pergunta sobre as ovelhas inocenta o povo; a mão pedida é contra Davi."
+      },
+      "hint": "Repare nas ovelhas e na casa do pai.",
+      "learningObjective": "Rejeitar a leitura que culpa o povo pelo censo.",
+      "evidence": [
+        "2 Samuel 24:17"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "find_in_text",
+      "question": "Em 2 Samuel 24:16, toque a ordem que faz o anjo parar sobre Jerusalém.",
+      "verseRef": "2 Samuel 24:16",
+      "options": [
+        {
+          "id": "a",
+          "text": "destruí-la"
+        },
+        {
+          "id": "b",
+          "text": "eira de Araúna"
+        },
+        {
+          "id": "c",
+          "text": "Basta"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "Basta, retire sua mão",
+      "feedbackCorrect": "Basta é a ordem que interrompe a mão já estendida sobre a cidade.",
+      "feedbackWrong": {
+        "a": "Esse verbo diz o que o anjo ia fazer, não a ordem que o detém.",
+        "b": "A eira marca o lugar onde o anjo estava, não a palavra de parar."
+      },
+      "hint": "Procure o que o Senhor diz ao anjo com a mão estendida.",
+      "learningObjective": "Sustentar com o texto que o Senhor detém a destruição.",
+      "evidence": [
+        "2 Samuel 24:16"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "choice",
+      "question": "Que leitura 2 Samuel 24:14 sustenta sobre a escolha de Davi?",
+      "verseRef": "2 Samuel 24:14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ele escolhe pelo prazo mais curto"
+        },
+        {
+          "id": "b",
+          "text": "Ele confia na misericórdia"
+        },
+        {
+          "id": "c",
+          "text": "Ele prefere as mãos dos homens"
+        },
+        {
+          "id": "d",
+          "text": "Ele nega a culpa do censo"
+        }
+      ],
+      "correctOptionId": "b",
+      "evidenceSpan": "pois muitas são as suas misericórdias",
+      "feedbackCorrect": "O motivo declarado são as misericórdias, não a conta dos dias.",
+      "feedbackWrong": {
+        "a": "Ele não compara os prazos; nomeia as misericórdias do Senhor.",
+        "c": "A frase final recusa cair nas mãos dos homens.",
+        "d": "A angústia pressupõe a culpa; a escolha é sobre em quem cair."
+      },
+      "hint": "Compare o motivo que ele declara com cada leitura.",
+      "learningObjective": "Escolher a leitura que o motivo declarado sustenta.",
+      "evidence": [
+        "2 Samuel 24:14"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "order",
+      "question": "Qual sequência revela o fio da misericórdia que começa em 2 Samuel 24:14?",
+      "verseRef": "2 Samuel 24:14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Davi pede as mãos misericordiosas"
+        },
+        {
+          "id": "b",
+          "text": "O salmo louva o Senhor compassivo"
+        },
+        {
+          "id": "c",
+          "text": "O perdão divino não se esgota"
+        }
+      ],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
+      "evidenceSpan": "muitas são as suas misericórdias",
+      "feedbackCorrect": "A escolha de Davi encontra eco no louvor e nas misericórdias sem fim.",
+      "feedbackWrong": {
+        "default": "Comece pela escolha de Davi; o louvor e o perdão sem fim vêm depois."
+      },
+      "hint": "Siga o fio que essa preferência encontra em outros louvores.",
+      "learningObjective": "Ver a misericórdia de 2 Samuel 24 como fio que atravessa a Bíblia.",
+      "evidence": [
+        "2 Samuel 24:14",
+        "Salmos 103:8",
+        "Lamentações 3:22"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "complete",
+      "question": "Em 2 Samuel 24:14, o que Davi diz que o Senhor tem em grande número?",
+      "verseRef": "2 Samuel 24:14",
+      "options": [
+        {
+          "id": "a",
+          "text": "promessas"
+        },
+        {
+          "id": "b",
+          "text": "vitórias"
+        },
+        {
+          "id": "c",
+          "text": "misericórdias"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "pois muitas são as suas misericórdias",
+      "feedbackCorrect": "O motivo da escolha é este: muitas são as misericórdias do Senhor.",
+      "feedbackWrong": {
+        "a": "Ele não fala de promessas aqui; o motivo é o caráter compassivo.",
+        "b": "A frase não conta vitórias; ela justifica em quem ele quer cair."
+      },
+      "hint": "Leia o motivo que ele dá para preferir aquelas mãos.",
+      "learningObjective": "Lembrar o termo que carrega a escolha de Davi.",
+      "evidence": [
+        "2 Samuel 24:14"
+      ]
+    },
+    {
+      "difficulty": "profundezas",
+      "type": "connect",
+      "question": "O que liga 2 Samuel 24:16 a 1 Crônicas 21:15?",
+      "verseRef": "2 Samuel 24:16",
+      "passageA": {
+        "ref": "2 Samuel 24:16"
+      },
+      "passageB": {
+        "ref": "1 Crônicas 21:15"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O anjo consuma a cidade"
+        },
+        {
+          "id": "b",
+          "text": "Davi impede o anjo"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor detém a destruição"
+        }
+      ],
+      "correctOptionId": "c",
+      "evidenceSpan": "o Senhor se arrependeu do mal",
+      "feedbackCorrect": "Nos dois relatos, o Senhor manda o anjo retirar a mão.",
+      "feedbackWrong": {
+        "a": "A ordem chega para interromper; a cidade não é consumida.",
+        "b": "Quem fala ao anjo, nos dois textos, é o Senhor."
+      },
+      "hint": "Compare o que os dois relatos mandam o anjo fazer.",
+      "learningObjective": "Ligar a ordem de parar ao relato paralelo do censo.",
+      "evidence": [
+        "2 Samuel 24:16",
+        "1 Crônicas 21:15"
+      ]
+    }
+  ]
+}

@@ -176,11 +176,11 @@
       "options": [
         {
           "id": "a",
-          "text": "sangue"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "sangue"
         },
         {
           "id": "c",
@@ -192,8 +192,8 @@
       "evidenceSpan": "que será do sacerdote que aspergir o sangue",
       "feedbackCorrect": "O bolo ficava com quem aspergia o sangue.",
       "feedbackWrong": {
-        "a": "O sangue é o que ele asperge.",
-        "b": "Ao Senhor o bolo é elevado, mas fica com outro."
+        "a": "Ao Senhor o bolo é elevado, mas fica com outro.",
+        "b": "O sangue é o que ele asperge."
       },
       "hint": "Veja quem aspergia o sangue da oferta pacífica.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (7:14).",
@@ -220,25 +220,25 @@
         },
         {
           "id": "b",
-          "text": "No terceiro dia, com a família"
+          "text": "Na próxima festa do povo"
         },
         {
           "id": "c",
-          "text": "No mesmo dia em que era oferecida"
+          "text": "No terceiro dia, com a família"
         },
         {
           "id": "d",
-          "text": "Na próxima festa do povo"
+          "text": "No mesmo dia em que era oferecida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "será comida no dia do seu oferecimento",
       "feedbackCorrect": "A gratidão se celebrava no próprio dia.",
       "feedbackWrong": {
         "a": "O verso proíbe deixar até a manhã.",
-        "b": "O terceiro dia era proibido (7:18).",
-        "d": "Não há festa citada aqui."
+        "b": "Não há festa citada aqui.",
+        "c": "O terceiro dia era proibido (7:18)."
       },
       "hint": "Veja o que não podia ficar para a manhã.",
       "learningObjective": "Escolher a leitura que o texto sustenta (7:15).",
@@ -306,7 +306,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vendido"
+          "text": "guardado"
         },
         {
           "id": "b",
@@ -314,7 +314,7 @@
         },
         {
           "id": "c",
-          "text": "guardado"
+          "text": "vendido"
         }
       ],
       "correctOptionId": "b",
@@ -322,8 +322,8 @@
       "evidenceSpan": "no terceiro dia, será queimado",
       "feedbackCorrect": "A carne vencida não era comida.",
       "feedbackWrong": {
-        "a": "Vender a carne santa não é opção do texto.",
-        "c": "Guardar era justamente o que não podia."
+        "a": "Guardar era justamente o que não podia.",
+        "c": "Vender a carne santa não é opção do texto."
       },
       "hint": "Veja que a carne não podia passar para o quarto dia.",
       "learningObjective": "Lembrar a palavra exata do versículo (7:17).",
@@ -354,7 +354,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aqui a oferta pode nascer só da gratidão"
+          "text": "Só quem pecou traz oferta pacífica"
         },
         {
           "id": "b",
@@ -362,16 +362,16 @@
         },
         {
           "id": "c",
-          "text": "Só quem pecou traz oferta pacífica"
+          "text": "Aqui a oferta pode nascer só da gratidão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se oferecer como ação de graças",
       "feedbackCorrect": "A oferta pacífica abre lugar para agradecer.",
       "feedbackWrong": {
-        "b": "O verso fala de gratidão, não de culpa.",
-        "c": "A gratidão é motivo suficiente."
+        "a": "A gratidão é motivo suficiente.",
+        "b": "O verso fala de gratidão, não de culpa."
       },
       "hint": "Veja o motivo que abre o verso.",
       "learningObjective": "Ligar o versículo ao seu contexto (7:12).",
@@ -429,24 +429,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sacrifício"
-        },
-        {
-          "id": "b",
           "text": "voluntária"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seguinte"
+        },
+        {
+          "id": "c",
+          "text": "sacrifício"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Se a oferta for um voto ou uma oferta voluntária",
       "feedbackCorrect": "Voto e oferta voluntária seguem a mesma regra.",
       "feedbackWrong": {
-        "a": "\"Sacrifício\" é o nome geral.",
-        "c": "\"Seguinte\" fala do dia, não da oferta."
+        "b": "\"Seguinte\" fala do dia, não da oferta.",
+        "c": "\"Sacrifício\" é o nome geral."
       },
       "hint": "Veja a oferta que alguém traz sem ter prometido.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (7:16).",
@@ -473,7 +473,7 @@
         },
         {
           "id": "b",
-          "text": "Gratidão até o fim do dia; voto, até o dia seguinte"
+          "text": "Nenhuma das duas tem prazo para ser comida"
         },
         {
           "id": "c",
@@ -481,17 +481,17 @@
         },
         {
           "id": "d",
-          "text": "Nenhuma das duas tem prazo para ser comida"
+          "text": "Gratidão até o fim do dia; voto, até o dia seguinte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o que sobrar também será comido no dia seguinte",
       "feedbackCorrect": "Cada oferta tem seu prazo.",
       "feedbackWrong": {
         "a": "No terceiro dia, a carne era queimada.",
-        "c": "É o contrário: o voto tem um dia a mais.",
-        "d": "O texto fixa os dias."
+        "b": "O texto fixa os dias.",
+        "c": "É o contrário: o voto tem um dia a mais."
       },
       "hint": "Compare \"até a manhã\" e \"dia seguinte\".",
       "learningObjective": "Escolher a leitura que o texto sustenta (7:15–16).",
@@ -559,23 +559,23 @@
       "options": [
         {
           "id": "a",
-          "text": "elevada"
+          "text": "queimada"
         },
         {
           "id": "b",
-          "text": "queimada"
+          "text": "elevada"
         },
         {
           "id": "c",
           "text": "escondida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "trará um bolo como oferta elevada ao Senhor",
       "feedbackCorrect": "O bolo era erguido diante do Senhor e dado ao sacerdote.",
       "feedbackWrong": {
-        "b": "O bolo não ia ao fogo; ficava com o sacerdote.",
+        "a": "O bolo não ia ao fogo; ficava com o sacerdote.",
         "c": "Nada era escondido nesta oferta."
       },
       "hint": "Veja o gesto feito com o bolo diante do Senhor.",
@@ -607,7 +607,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Gratidão que substitui obediência"
+          "text": "Oferta que compra favores"
         },
         {
           "id": "b",
@@ -615,7 +615,7 @@
         },
         {
           "id": "c",
-          "text": "Oferta que compra favores"
+          "text": "Gratidão que substitui obediência"
         }
       ],
       "correctOptionId": "b",
@@ -623,8 +623,8 @@
       "evidenceSpan": "Se oferecer como ação de graças",
       "feedbackCorrect": "O salmo pede que se ofereça a Deus ação de graças.",
       "feedbackWrong": {
-        "a": "O salmo une gratidão e cumprir votos.",
-        "c": "Deus não se vende por ofertas."
+        "a": "Deus não se vende por ofertas.",
+        "c": "O salmo une gratidão e cumprir votos."
       },
       "hint": "Veja o que o salmo manda oferecer a Deus.",
       "learningObjective": "Ligar o versículo ao seu contexto (7:12).",
@@ -683,11 +683,11 @@
       "options": [
         {
           "id": "a",
-          "text": "aceito"
+          "text": "iniquidade"
         },
         {
           "id": "b",
-          "text": "iniquidade"
+          "text": "aceito"
         },
         {
           "id": "c",
@@ -699,8 +699,8 @@
       "evidenceSpan": "será considerada uma coisa abominável",
       "feedbackCorrect": "A carne fora do prazo vira algo rejeitado.",
       "feedbackWrong": {
-        "a": "\"Aceito\" é o que o ofertante deixa de ser.",
-        "b": "\"Iniquidade\" é o que a pessoa leva."
+        "a": "\"Iniquidade\" é o que a pessoa leva.",
+        "b": "\"Aceito\" é o que o ofertante deixa de ser."
       },
       "hint": "Veja o adjetivo dado à carne vencida.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (7:18).",
@@ -727,7 +727,7 @@
         },
         {
           "id": "b",
-          "text": "Comer a carne a qualquer hora mostra mais gratidão"
+          "text": "Só o sacerdote pecava se comesse no terceiro dia"
         },
         {
           "id": "c",
@@ -735,7 +735,7 @@
         },
         {
           "id": "d",
-          "text": "Só o sacerdote pecava se comesse no terceiro dia"
+          "text": "Comer a carne a qualquer hora mostra mais gratidão"
         }
       ],
       "correctOptionId": "c",
@@ -744,8 +744,8 @@
       "feedbackCorrect": "A oferta pede reverência também no modo de comer.",
       "feedbackWrong": {
         "a": "O verso fala de aceitação e iniquidade.",
-        "b": "Fora do tempo, a oferta é rejeitada.",
-        "d": "Quem come leva a iniquidade, seja quem for."
+        "b": "Quem come leva a iniquidade, seja quem for.",
+        "d": "Fora do tempo, a oferta é rejeitada."
       },
       "hint": "Veja o que o verso diz de quem come.",
       "learningObjective": "Escolher a leitura que o texto sustenta (7:18).",
@@ -813,24 +813,24 @@
       "options": [
         {
           "id": "a",
-          "text": "manhã"
+          "text": "festa"
         },
         {
           "id": "b",
-          "text": "noite"
+          "text": "manhã"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nada deverá ser deixado até a manhã",
       "feedbackCorrect": "A carne da gratidão era celebrada no mesmo dia.",
       "feedbackWrong": {
-        "b": "A noite ainda é parte do dia da oferta.",
-        "c": "Não há festa citada aqui."
+        "a": "Não há festa citada aqui.",
+        "c": "A noite ainda é parte do dia da oferta."
       },
       "hint": "Veja que a carne é comida no dia do oferecimento.",
       "learningObjective": "Lembrar a palavra exata do versículo (7:15).",
@@ -861,24 +861,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Louvor só no templo antigo"
+          "text": "Louvor como sacrifício contínuo"
         },
         {
           "id": "b",
-          "text": "Gratidão que dispensa os lábios"
+          "text": "Louvor só no templo antigo"
         },
         {
           "id": "c",
-          "text": "Louvor como sacrifício contínuo"
+          "text": "Gratidão que dispensa os lábios"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sacrifício de ação de graças",
       "feedbackCorrect": "Hebreus chama o louvor dos lábios de sacrifício a Deus.",
       "feedbackWrong": {
-        "a": "Hebreus pede louvor sempre.",
-        "b": "Hebreus fala do fruto dos lábios."
+        "b": "Hebreus pede louvor sempre.",
+        "c": "Hebreus fala do fruto dos lábios."
       },
       "hint": "Veja o que Hebreus chama de sacrifício.",
       "learningObjective": "Ligar o versículo ao seu contexto (7:13).",

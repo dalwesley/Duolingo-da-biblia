@@ -49,26 +49,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Palavra da vida"
+        "text": "princípio"
       },
       {
         "id": "b",
-        "text": "próprios olhos"
+        "text": "Palavra da vida"
       },
       {
         "id": "c",
-        "text": "princípio"
+        "text": "próprios olhos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tocamos com as nossas mãos a Palavra da vida",
     "feedbackCorrect": "Tocaram a Palavra da vida.",
     "feedbackWrong": {
-      "b": "Os olhos são o meio de ver, não o que foi tocado.",
-      "c": "Princípio diz desde quando, não o que foi tocado."
+      "a": "Alegria aparece no v.4.",
+      "c": "Treva aparece no v.5."
     },
-    "hint": "Veja o fim do versículo.",
+    "hint": "Os olhos viram; as mãos chegaram ali.",
     "learningObjective": "Identificar o objeto do testemunho.",
     "evidence": [
       "1 João 1:1"
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Para que mantenham comunhão conosco"
-      },
-      {
-        "id": "b",
         "text": "Para que andem nas trevas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Para negar a vida eterna"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Para evitar qualquer alegria"
+      },
+      {
+        "id": "d",
+        "text": "Para que mantenham comunhão conosco"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "para que igualmente mantenhais comunhão conosco",
     "feedbackCorrect": "O propósito do anúncio é a comunhão.",
     "feedbackWrong": {
-      "b": "Andar nas trevas é mentira.",
-      "c": "Anunciam a vida eterna.",
-      "d": "Escrevem para alegria completa."
+      "a": "Andar nas trevas é mentira.",
+      "b": "Anunciam a vida eterna.",
+      "c": "Escrevem para alegria completa."
     },
     "hint": "Leia a frase para que.",
     "learningObjective": "Reconhecer o propósito do anúncio.",
@@ -157,7 +157,7 @@
     "feedbackWrong": {
       "default": "Comece com Deus é luz."
     },
-    "hint": "A mensagem fecha o versículo.",
+    "hint": "Repare na mensagem ouvida: nele nada se mistura.",
     "learningObjective": "Seguir a ordem da mensagem.",
     "evidence": [
       "1 João 1:5"
@@ -227,24 +227,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Anúncio para comunhão"
-      },
-      {
-        "id": "b",
         "text": "Andar nas trevas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Negar a luz"
+      },
+      {
+        "id": "c",
+        "text": "Anúncio para comunhão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que igualmente mantenhais comunhão conosco",
     "feedbackCorrect": "No testemunho, o alvo é comunhão.",
     "feedbackWrong": {
-      "b": "Trevas são incompatíveis com a comunhão.",
-      "c": "A mensagem afirma a luz."
+      "a": "Trevas são incompatíveis com a comunhão.",
+      "b": "A mensagem afirma a luz."
     },
     "hint": "Veja o propósito para que.",
     "learningObjective": "Ligar o contexto à comunhão.",
@@ -306,11 +306,11 @@
       },
       {
         "id": "b",
-        "text": "sangue"
+        "text": "pecado"
       },
       {
         "id": "c",
-        "text": "pecado"
+        "text": "sangue"
       }
     ],
     "correctOptionId": "a",
@@ -318,8 +318,8 @@
     "evidenceSpan": "Se, porém, andarmos na luz",
     "feedbackCorrect": "Porém vira das trevas para a luz.",
     "feedbackWrong": {
-      "b": "Sangue é o meio da purificação.",
-      "c": "Pecado é o que é purificado."
+      "b": "Pecado é o que é purificado.",
+      "c": "Sangue é o meio da purificação."
     },
     "hint": "Procure a partícula depois de Se.",
     "learningObjective": "Tocar o marcador do contraste.",
@@ -342,7 +342,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Comunhão falsa anda nas trevas; na luz há comunhão e purificação"
+        "text": "Mentira nas trevas; comunhão na luz"
       },
       {
         "id": "b",
@@ -425,36 +425,36 @@
     "difficulty": "caminhada",
     "type": "complete",
     "skill": "understand",
-    "question": "Em 1 João 1:3, complete: para que igualmente mantenhais ___.",
-    "prompt": "Em 1 João 1:3, complete: para que igualmente mantenhais ___.",
-    "cue": "Em 1 João 1:3, complete: para que igualmente mantenhais ___.",
+    "question": "Em 1 João 1:3, o que fazem com o que viram e ouviram?",
+    "prompt": "Em 1 João 1:3, o que fazem com o que viram e ouviram?",
+    "cue": "Em 1 João 1:3, o que fazem com o que viram e ouviram?",
     "verseRef": "1 João 1:3",
     "passageText": "O que vimos e ouvimos, isso também vos anunciamos, para que igualmente mantenhais comunhão conosco; e nossa comunhão é com o Pai e com seu Filho, Jesus Cristo.",
-    "template": "O que vimos e ouvimos, isso também vos anunciamos, para que igualmente mantenhais ___ conosco; e nossa comunhão é com o Pai e com seu Filho, Jesus Cristo.",
+    "template": "O que vimos e ouvimos, isso também vos ___, para que igualmente mantenhais comunhão conosco; e nossa comunhão é com o Pai e com seu Filho, Jesus Cristo.",
     "options": [
       {
         "id": "a",
-        "text": "comunhão"
+        "text": "escondemos"
       },
       {
         "id": "b",
-        "text": "trevas"
+        "text": "negamos"
       },
       {
         "id": "c",
-        "text": "mentira"
+        "text": "anunciamos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "mantenhais comunhão conosco",
-    "feedbackCorrect": "O propósito é manter comunhão.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "isso também vos anunciamos",
+    "feedbackCorrect": "Eles anunciam o que viram e ouviram.",
     "feedbackWrong": {
-      "b": "Trevas quebram a comunhão.",
-      "c": "Mentira descreve a falsa comunhão."
+      "a": "Esconder não é o que fazem com o que viram.",
+      "b": "Negar não cabe no anúncio."
     },
-    "hint": "É o substantivo depois de mantenhais.",
-    "learningObjective": "Lembrar o termo do propósito.",
+    "hint": "A comunhão com o Pai depende desse ato.",
+    "learningObjective": "Lembrar o verbo do anúncio.",
     "evidence": [
       "1 João 1:3"
     ]
@@ -486,11 +486,11 @@
       },
       {
         "id": "b",
-        "text": "Andar nas trevas"
+        "text": "Negar o sangue"
       },
       {
         "id": "c",
-        "text": "Negar o sangue"
+        "text": "Andar nas trevas"
       }
     ],
     "correctOptionId": "a",
@@ -498,8 +498,8 @@
     "evidenceSpan": "tocamos com as nossas mãos a Palavra da vida",
     "feedbackCorrect": "Ambos testemunham o Verbo/Palavra feito próximo.",
     "feedbackWrong": {
-      "b": "Trevas não são a ponte.",
-      "c": "Sangue aparece no v.7."
+      "b": "Sangue aparece no v.7.",
+      "c": "Trevas não são a ponte."
     },
     "hint": "Compare o testemunho do Verbo.",
     "learningObjective": "Ligar o testemunho em 1 João e João.",
@@ -557,24 +557,24 @@
     "options": [
       {
         "id": "a",
-        "text": "treva nenhuma"
+        "text": "anunciamos"
       },
       {
         "id": "b",
-        "text": "mensagem"
+        "text": "treva nenhuma"
       },
       {
         "id": "c",
-        "text": "anunciamos"
+        "text": "mensagem"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "nele não há treva nenhuma",
     "feedbackCorrect": "Nele não há treva nenhuma.",
     "feedbackWrong": {
-      "b": "Mensagem introduz o conteúdo.",
-      "c": "Anunciamos descreve a ação."
+      "a": "Anunciamos descreve a ação.",
+      "c": "Mensagem introduz o conteúdo."
     },
     "hint": "Veja o fim da mensagem.",
     "learningObjective": "Sustentar a pureza da luz.",
@@ -597,28 +597,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Testemunho real leva a comunhão na luz e purificação"
-      },
-      {
-        "id": "b",
         "text": "Deus mistura luz e trevas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Comunhão verbal basta sem andar na luz"
+      },
+      {
+        "id": "c",
+        "text": "Testemunho abre comunhão na luz"
       },
       {
         "id": "d",
         "text": "O sangue limpa quem recusa a luz"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "andarmos na luz, assim como Ele está na luz",
     "feedbackCorrect": "Testemunho, comunhão e luz formam o padrão.",
     "feedbackWrong": {
-      "b": "Não há treva nele.",
-      "c": "Andar nas trevas é mentir.",
+      "a": "Não há treva nele.",
+      "b": "Andar nas trevas é mentir.",
       "d": "A purificação liga-se a andar na luz."
     },
     "hint": "Una o testemunho ao v.7.",
@@ -693,11 +693,11 @@
       },
       {
         "id": "b",
-        "text": "treva"
+        "text": "mentira"
       },
       {
         "id": "c",
-        "text": "mentira"
+        "text": "treva"
       }
     ],
     "correctOptionId": "a",
@@ -705,8 +705,8 @@
     "evidenceSpan": "Deus é luz",
     "feedbackCorrect": "A mensagem é Deus é luz.",
     "feedbackWrong": {
-      "b": "Nele não há treva.",
-      "c": "Mentira descreve a falsa comunhão."
+      "b": "Mentira descreve a falsa comunhão.",
+      "c": "Nele não há treva."
     },
     "hint": "É a palavra depois de Deus é.",
     "learningObjective": "Lembrar o termo da mensagem.",
@@ -812,24 +812,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus Cristo"
-      },
-      {
-        "id": "b",
         "text": "filhinhos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mundo"
+      },
+      {
+        "id": "c",
+        "text": "Jesus Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus Cristo, o Justo",
     "feedbackCorrect": "O Advogado é Jesus Cristo, o Justo.",
     "feedbackWrong": {
-      "b": "Filhinhos é o vocativo.",
-      "c": "Mundo aparece no v.2."
+      "a": "Filhinhos é o vocativo.",
+      "b": "Mundo aparece no v.2."
     },
     "hint": "Veja o nome depois de Advogado.",
     "learningObjective": "Identificar o Advogado.",
@@ -856,11 +856,11 @@
       },
       {
         "id": "b",
-        "text": "Se só dizemos conhecê-lo"
+        "text": "Se ignoramos a palavra"
       },
       {
         "id": "c",
-        "text": "Se ignoramos a palavra"
+        "text": "Se só dizemos conhecê-lo"
       },
       {
         "id": "d",
@@ -872,8 +872,8 @@
     "evidenceSpan": "se guardamos os Seus mandamentos",
     "feedbackCorrect": "Guardar os mandamentos prova o conhecimento.",
     "feedbackWrong": {
-      "b": "Só dizer sem observar é mentira.",
-      "c": "Guardar a palavra aperfeiçoa o amor.",
+      "b": "Guardar a palavra aperfeiçoa o amor.",
+      "c": "Só dizer sem observar é mentira.",
       "d": "Devem andar como ele andou."
     },
     "hint": "Leia a frase se guardamos.",
@@ -942,24 +942,24 @@
     "options": [
       {
         "id": "a",
-        "text": "propiciação"
+        "text": "filhinhos"
       },
       {
         "id": "b",
-        "text": "mentiroso"
+        "text": "propiciação"
       },
       {
         "id": "c",
-        "text": "filhinhos"
+        "text": "mentiroso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele é a propiciação pelos nossos pecados",
     "feedbackCorrect": "Ele é a propiciação pelos pecados.",
     "feedbackWrong": {
-      "b": "Mentiroso descreve quem não observa.",
-      "c": "Filhinhos é o vocativo."
+      "a": "Filhinhos é o vocativo.",
+      "c": "Mentiroso descreve quem não observa."
     },
     "hint": "É o substantivo depois de ele é a.",
     "learningObjective": "Lembrar o termo da obra de Cristo.",
@@ -994,11 +994,11 @@
       },
       {
         "id": "b",
-        "text": "Mentir sobre mandamentos"
+        "text": "Negar o Advogado"
       },
       {
         "id": "c",
-        "text": "Negar o Advogado"
+        "text": "Mentir sobre mandamentos"
       }
     ],
     "correctOptionId": "a",
@@ -1006,8 +1006,8 @@
     "evidenceSpan": "também deve andar assim como ele andou",
     "feedbackCorrect": "No contexto do Advogado, permanecer exige andar como ele.",
     "feedbackWrong": {
-      "b": "Mentir é denunciado.",
-      "c": "O Advogado é afirmado."
+      "b": "O Advogado é afirmado.",
+      "c": "Mentir é denunciado."
     },
     "hint": "Veja o dever depois de permanece nele.",
     "learningObjective": "Ligar o contexto ao andar.",
@@ -1065,26 +1065,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "amor"
       },
       {
         "id": "b",
-        "text": "amor"
+        "text": "Mas"
       },
       {
         "id": "c",
         "text": "palavra"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas qualquer que guarda a sua palavra",
     "feedbackCorrect": "Mas vira do mentiroso para quem guarda.",
     "feedbackWrong": {
-      "b": "Amor é o que se aperfeiçoa.",
+      "a": "Amor é o que se aperfeiçoa.",
       "c": "Palavra é o que se guarda."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "O amor se aperfeiçoa em quem guarda.",
     "learningObjective": "Tocar o marcador do contraste.",
     "evidence": [
       "1 João 2:5"
@@ -1105,7 +1105,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Não pequem; se pecarem, há Advogado e propiciação"
+        "text": "Guardar mandamentos cancela o Advogado"
       },
       {
         "id": "b",
@@ -1113,21 +1113,21 @@
       },
       {
         "id": "c",
-        "text": "A propiciação exclui todo o mundo"
+        "text": "Não pequem; se pecarem, há Advogado e propiciação"
       },
       {
         "id": "d",
-        "text": "Guardar mandamentos cancela o Advogado"
+        "text": "A propiciação exclui todo o mundo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "escrevo estas coisas para que não pequeis; e, se alguém pecar, temos um Advogado",
     "feedbackCorrect": "O alvo é não pecar; o recurso é o Advogado e a propiciação.",
     "feedbackWrong": {
+      "a": "Obediência e Advogado convivem.",
       "b": "Há Advogado.",
-      "c": "Inclui todo o mundo.",
-      "d": "Obediência e Advogado convivem."
+      "d": "Inclui todo o mundo."
     },
     "hint": "Una o para que não pequeis ao se alguém pecar.",
     "learningObjective": "Compreender pecado e Advogado.",
@@ -1197,23 +1197,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pequeis"
+        "text": "guardeis"
       },
       {
         "id": "b",
-        "text": "guardeis"
+        "text": "pequeis"
       },
       {
         "id": "c",
         "text": "andais"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que não pequeis",
     "feedbackCorrect": "O propósito da escrita é que não pequem.",
     "feedbackWrong": {
-      "b": "Guardar é a prova do conhecimento.",
+      "a": "Guardar é a prova do conhecimento.",
       "c": "Andar como ele é o dever do v.6."
     },
     "hint": "É o verbo depois de para que não.",
@@ -1245,24 +1245,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Propiciação pelos pecados"
+        "text": "Negar o Justo"
       },
       {
         "id": "b",
-        "text": "Mentira dos mandamentos"
+        "text": "Propiciação pelos pecados"
       },
       {
         "id": "c",
-        "text": "Negar o Justo"
+        "text": "Mentira dos mandamentos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele é a propiciação pelos nossos pecados",
     "feedbackCorrect": "Ambos falam de propiciação em Cristo.",
     "feedbackWrong": {
-      "b": "Mentira não é a ponte.",
-      "c": "O Justo é o Advogado."
+      "a": "O Justo é o Advogado.",
+      "c": "Mentira não é a ponte."
     },
     "hint": "Compare a propiciação.",
     "learningObjective": "Ligar a propiciação.",
@@ -1360,29 +1360,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Há Advogado; conhecer e permanecer exigem obediência e andar"
-      },
-      {
-        "id": "b",
-        "text": "Dizer conhecer basta sem mandamentos"
-      },
-      {
-        "id": "c",
         "text": "Permanecer nele libera de andar como ele"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "A propiciação torna a obediência irrelevante"
+      },
+      {
+        "id": "c",
+        "text": "Conhecer exige obediência e andar"
+      },
+      {
+        "id": "d",
+        "text": "Dizer conhecer basta sem mandamentos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "também deve andar assim como ele andou",
     "feedbackCorrect": "Advogado, obediência e andar como ele formam o padrão.",
     "feedbackWrong": {
-      "b": "Só dizer é mentira.",
-      "c": "O dever de andar permanece.",
-      "d": "Guardar mandamentos prova o conhecimento."
+      "a": "O dever de andar permanece.",
+      "b": "Guardar mandamentos prova o conhecimento.",
+      "d": "Só dizer é mentira."
     },
     "hint": "Una o Advogado ao v.6.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -1500,24 +1500,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Amar é guardar mandamentos"
+        "text": "Andar nas trevas"
       },
       {
         "id": "b",
-        "text": "Negar o Advogado"
+        "text": "Amar é guardar mandamentos"
       },
       {
         "id": "c",
-        "text": "Andar nas trevas"
+        "text": "Negar o Advogado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "se guardamos os Seus mandamentos",
     "feedbackCorrect": "Nos dois textos, guardar mandamentos marca o relacionamento.",
     "feedbackWrong": {
-      "b": "O Advogado é afirmado.",
-      "c": "Trevas não são a ponte."
+      "a": "Trevas não são a ponte.",
+      "c": "O Advogado é afirmado."
     },
     "hint": "Compare guardar mandamentos.",
     "learningObjective": "Ligar a obediência.",
@@ -1575,26 +1575,26 @@
     "options": [
       {
         "id": "a",
-        "text": "amor"
+        "text": "Pai"
       },
       {
         "id": "b",
-        "text": "mundo"
+        "text": "amor"
       },
       {
         "id": "c",
-        "text": "Pai"
+        "text": "mundo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que grande amor o Pai nos concedeu",
     "feedbackCorrect": "O Pai concedeu grande amor.",
     "feedbackWrong": {
-      "b": "Mundo não nos conhece.",
-      "c": "O Pai é quem concede, não o que é concedido."
+      "a": "Pecado é removido no v.5.",
+      "c": "Mundo não nos conhece."
     },
-    "hint": "Veja o que o Pai concedeu.",
+    "hint": "O mundo não conhece quem recebeu esse dom.",
     "learningObjective": "Identificar o dom do Pai.",
     "evidence": [
       "1 João 3:1"
@@ -1615,11 +1615,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Purifica a si mesmo, assim como Ele é puro"
+        "text": "Espera sem qualquer mudança"
       },
       {
         "id": "b",
-        "text": "Continua no pecado sem cuidado"
+        "text": "Purifica-se como Ele é puro"
       },
       {
         "id": "c",
@@ -1627,17 +1627,17 @@
       },
       {
         "id": "d",
-        "text": "Espera sem qualquer mudança"
+        "text": "Continua no pecado sem cuidado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "purifica a si mesmo, assim como Ele é puro",
     "feedbackCorrect": "A esperança produz purificação.",
     "feedbackWrong": {
-      "b": "Permanecer não convive com pecar.",
+      "a": "A esperança purifica.",
       "c": "Já somos filhos.",
-      "d": "A esperança purifica."
+      "d": "Permanecer não convive com pecar."
     },
     "hint": "Leia o verbo principal.",
     "learningObjective": "Reconhecer o efeito da esperança.",
@@ -1705,24 +1705,24 @@
     "options": [
       {
         "id": "a",
-        "text": "semelhantes"
-      },
-      {
-        "id": "b",
         "text": "estranhos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ímpios"
+      },
+      {
+        "id": "c",
+        "text": "semelhantes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "seremos semelhantes a Ele",
     "feedbackCorrect": "Quando Ele se manifestar, seremos semelhantes a Ele.",
     "feedbackWrong": {
-      "b": "O mundo é que não nos conhece.",
-      "c": "Ímpios não é o alvo."
+      "a": "O mundo é que não nos conhece.",
+      "b": "Ímpios não é o alvo."
     },
     "hint": "É o adjetivo depois de seremos.",
     "learningObjective": "Lembrar o termo da esperança.",
@@ -1753,23 +1753,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Somos filhos de Deus"
+        "text": "O mundo nos conhece bem"
       },
       {
         "id": "b",
-        "text": "O mundo nos conhece bem"
+        "text": "Somos filhos de Deus"
       },
       {
         "id": "c",
         "text": "Permanecer no pecado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "de fato, somos filhos de Deus",
     "feedbackCorrect": "No contexto, a base é a identidade de filhos.",
     "feedbackWrong": {
-      "b": "O mundo não nos conhece.",
+      "a": "O mundo não nos conhece.",
       "c": "Permanecer nele corta o pecado."
     },
     "hint": "Veja a afirmação de fato.",
@@ -1868,29 +1868,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele remove pecados; quem permanece nele não peca"
-      },
-      {
-        "id": "b",
-        "text": "Ele remove pecados para que continuemos neles"
-      },
-      {
-        "id": "c",
         "text": "Permanecer nele é indiferente ao pecado"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "NEle há pecado misturado"
+      },
+      {
+        "id": "c",
+        "text": "Ele remove pecados; quem permanece nele não peca"
+      },
+      {
+        "id": "d",
+        "text": "Ele remove pecados para que continuemos neles"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Aquele que permanece n'Ele não peca",
     "feedbackCorrect": "A manifestação para remover pecados sustenta a permanência sem pecar.",
     "feedbackWrong": {
-      "b": "O propósito é remover.",
-      "c": "Permanecer e pecar se excluem.",
-      "d": "NEle não há pecado."
+      "a": "Permanecer e pecar se excluem.",
+      "b": "NEle não há pecado.",
+      "d": "O propósito é remover."
     },
     "hint": "Una o v.5 ao v.6.",
     "learningObjective": "Compreender remoção e permanência.",
@@ -1960,24 +1960,24 @@
     "options": [
       {
         "id": "a",
-        "text": "remover"
-      },
-      {
-        "id": "b",
         "text": "aumentar"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ignorar"
+      },
+      {
+        "id": "c",
+        "text": "remover"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para remover nossos pecados",
     "feedbackCorrect": "O propósito é remover nossos pecados.",
     "feedbackWrong": {
-      "b": "Remover é o verbo.",
-      "c": "Ele age contra o pecado."
+      "a": "Remover é o verbo.",
+      "b": "Ele age contra o pecado."
     },
     "hint": "É o verbo depois de para.",
     "learningObjective": "Lembrar o propósito da manifestação.",
@@ -2083,7 +2083,7 @@
     "options": [
       {
         "id": "a",
-        "text": "não peca"
+        "text": "aquele que peca"
       },
       {
         "id": "b",
@@ -2091,16 +2091,16 @@
       },
       {
         "id": "c",
-        "text": "aquele que peca"
+        "text": "não peca"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Aquele que permanece n'Ele não peca",
     "feedbackCorrect": "Quem permanece não peca.",
     "feedbackWrong": {
-      "b": "Não o viu descreve quem peca.",
-      "c": "Não o conheceu também descreve quem peca."
+      "a": "Não o conheceu também descreve quem peca.",
+      "b": "Não o viu descreve quem peca."
     },
     "hint": "Veja o predicado de quem permanece.",
     "learningObjective": "Sustentar a permanência.",
@@ -2123,29 +2123,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Filhos agora, esperança que purifica, permanência longe do pecado"
-      },
-      {
-        "id": "b",
         "text": "Filhos só no futuro, sem purificação"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Permanecer nele permite pecar sem tensão"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Nele há pecado"
+      },
+      {
+        "id": "d",
+        "text": "Filhos agora, puros e longe do pecado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Aquele que permanece n'Ele não peca",
     "feedbackCorrect": "Filiação, esperança e permanência formam o padrão.",
     "feedbackWrong": {
-      "b": "Agora somos filhos.",
-      "c": "Permanecer corta o pecar.",
-      "d": "NEle não há pecado."
+      "a": "Agora somos filhos.",
+      "b": "Permanecer corta o pecar.",
+      "c": "NEle não há pecado."
     },
     "hint": "Una o agora ao permanece.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -2206,36 +2206,36 @@
     "difficulty": "profundezas",
     "type": "complete",
     "skill": "interpret",
-    "question": "Em 1 João 3:6, complete: Aquele que permanece n'Ele não ___.",
-    "prompt": "Em 1 João 3:6, complete: Aquele que permanece n'Ele não ___.",
-    "cue": "Em 1 João 3:6, complete: Aquele que permanece n'Ele não ___.",
+    "question": "Em 1 João 3:6, o que quem peca não fez, além de ver?",
+    "prompt": "Em 1 João 3:6, o que quem peca não fez, além de ver?",
+    "cue": "Em 1 João 3:6, o que quem peca não fez, além de ver?",
     "verseRef": "1 João 3:6",
     "passageText": "Aquele que permanece n'Ele não peca; aquele que peca não o viu nem o conheceu.",
-    "template": "Aquele que permanece n'Ele não ___; aquele que peca não o viu nem o conheceu.",
+    "template": "Aquele que permanece n'Ele não peca; aquele que peca não o viu nem o ___.",
     "options": [
       {
         "id": "a",
-        "text": "peca"
+        "text": "amou"
       },
       {
         "id": "b",
-        "text": "espera"
+        "text": "serviu"
       },
       {
         "id": "c",
-        "text": "purifica"
+        "text": "conheceu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "não peca",
-    "feedbackCorrect": "Permanecer e pecar se excluem no texto.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "não o viu nem o conheceu",
+    "feedbackCorrect": "Quem peca não o viu nem o conheceu.",
     "feedbackWrong": {
-      "b": "A esperança é positiva no v.3.",
-      "c": "Purificar é o efeito da esperança."
+      "a": "Amou não é o verbo que falta a quem peca.",
+      "b": "Serviu não é o que o texto nega."
     },
-    "hint": "É o verbo depois de não.",
-    "learningObjective": "Lembrar o verbo da permanência.",
+    "hint": "Permanecer nele está no lado oposto.",
+    "learningObjective": "Lembrar o que falta a quem peca.",
     "evidence": [
       "1 João 3:6"
     ]
@@ -2263,23 +2263,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Semelhança futura com Cristo"
+        "text": "Continuar no pecado"
       },
       {
         "id": "b",
-        "text": "Continuar no pecado"
+        "text": "Semelhança futura com Cristo"
       },
       {
         "id": "c",
         "text": "Negar a filiação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "seremos semelhantes a Ele",
     "feedbackCorrect": "Ambos apontam transformação à semelhança de Cristo.",
     "feedbackWrong": {
-      "b": "Pecado é removido.",
+      "a": "Pecado é removido.",
       "c": "A filiação é afirmada."
     },
     "hint": "Compare a semelhança futura.",
@@ -2338,24 +2338,24 @@
     "options": [
       {
         "id": "a",
-        "text": "carne"
+        "text": "Deus"
       },
       {
         "id": "b",
-        "text": "espírito"
+        "text": "carne"
       },
       {
         "id": "c",
-        "text": "Deus"
+        "text": "espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Jesus Cristo veio em carne",
     "feedbackCorrect": "A confissão é que veio em carne.",
     "feedbackWrong": {
-      "b": "Espírito é o que confessa, não aquilo em que Jesus veio.",
-      "c": "De Deus é o espírito que confessa; Jesus veio em carne."
+      "a": "Erro é o espírito oposto no v.6.",
+      "c": "Mundo aparece no contraste dos vv.4–5."
     },
     "hint": "Veja o fim da confissão.",
     "learningObjective": "Identificar a confissão.",
@@ -2378,29 +2378,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque maior é aquele que está em vocês"
-      },
-      {
-        "id": "b",
-        "text": "Porque o mundo é maior"
-      },
-      {
-        "id": "c",
         "text": "Porque não precisam provar espíritos"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Porque maior é aquele que está em vocês"
+      },
+      {
+        "id": "c",
         "text": "Porque negam Jesus em carne"
+      },
+      {
+        "id": "d",
+        "text": "Porque o mundo é maior"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "maior é aquele que está em vocês do que aquele que está no mundo",
     "feedbackCorrect": "A vitória se apoia em quem está neles.",
     "feedbackWrong": {
-      "b": "O texto diz o contrário.",
-      "c": "Devem provar.",
-      "d": "Negar marca o anticristo."
+      "a": "Devem provar.",
+      "c": "Negar marca o anticristo.",
+      "d": "O texto diz o contrário."
     },
     "hint": "Leia a frase pois maior.",
     "learningObjective": "Reconhecer a causa da vitória.",
@@ -2446,7 +2446,7 @@
     "feedbackWrong": {
       "default": "Comece com todo espírito que confessa."
     },
-    "hint": "A confissão fecha em é de Deus.",
+    "hint": "Repare no Espírito reconhecido pela carne de Jesus.",
     "learningObjective": "Seguir a ordem do critério.",
     "evidence": [
       "1 João 4:2"
@@ -2468,24 +2468,24 @@
     "options": [
       {
         "id": "a",
-        "text": "provem"
+        "text": "neguem"
       },
       {
         "id": "b",
-        "text": "creiam"
+        "text": "provem"
       },
       {
         "id": "c",
-        "text": "neguem"
+        "text": "creiam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "antes, provem se os espíritos procedem de Deus",
     "feedbackCorrect": "O imperativo é provem.",
     "feedbackWrong": {
-      "b": "Não creiam em qualquer.",
-      "c": "Negar a carne marca o erro."
+      "a": "Negar a carne marca o erro.",
+      "c": "Não creiam em qualquer."
     },
     "hint": "É o verbo depois de antes.",
     "learningObjective": "Lembrar o verbo do teste.",
@@ -2516,24 +2516,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Confessar Jesus em carne"
+        "text": "Temer o mundo como maior"
       },
       {
         "id": "b",
-        "text": "Crer em qualquer espírito"
+        "text": "Confessar Jesus em carne"
       },
       {
         "id": "c",
-        "text": "Temer o mundo como maior"
+        "text": "Crer em qualquer espírito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Jesus Cristo veio em carne é de Deus",
     "feedbackCorrect": "No teste dos espíritos, o critério é confessar Jesus em carne.",
     "feedbackWrong": {
-      "b": "Não devem crer em qualquer.",
-      "c": "Maior é quem está neles."
+      "a": "Maior é quem está neles.",
+      "c": "Não devem crer em qualquer."
     },
     "hint": "Veja o critério do reconhecimento.",
     "learningObjective": "Ligar o contexto ao critério.",
@@ -2591,24 +2591,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pois"
-      },
-      {
-        "id": "b",
         "text": "Amados"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mundo"
+      },
+      {
+        "id": "c",
+        "text": "pois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois muitos falsos profetas já apareceram no mundo",
     "feedbackCorrect": "Pois introduz a causa: muitos falsos.",
     "feedbackWrong": {
-      "b": "Amados é o vocativo.",
-      "c": "Mundo é onde apareceram."
+      "a": "Amados é o vocativo.",
+      "b": "Mundo é onde apareceram."
     },
     "hint": "Procure a partícula causal.",
     "learningObjective": "Tocar o marcador causal.",
@@ -2631,11 +2631,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Confessar Jesus em carne é de Deus; negar é do anticristo"
+        "text": "Negar a carne ainda é de Deus"
       },
       {
         "id": "b",
-        "text": "Negar a carne ainda é de Deus"
+        "text": "Confessar a carne é de Deus; negar não é"
       },
       {
         "id": "c",
@@ -2646,12 +2646,12 @@
         "text": "O anticristo só virá no futuro remoto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "todo espírito que confessa que Jesus Cristo veio em carne é de Deus",
     "feedbackCorrect": "O contraste define Deus e anticristo pela confissão.",
     "feedbackWrong": {
-      "b": "Não confessar não é de Deus.",
+      "a": "Não confessar não é de Deus.",
       "c": "Há contraste claro.",
       "d": "Já está no mundo."
     },
@@ -2714,36 +2714,36 @@
     "difficulty": "caminhada",
     "type": "complete",
     "skill": "understand",
-    "question": "Em 1 João 4:4, complete: maior é aquele que está em ___.",
-    "prompt": "Em 1 João 4:4, complete: maior é aquele que está em ___.",
-    "cue": "Em 1 João 4:4, complete: maior é aquele que está em ___.",
+    "question": "Em 1 João 4:4, onde está aquele que é menor?",
+    "prompt": "Em 1 João 4:4, onde está aquele que é menor?",
+    "cue": "Em 1 João 4:4, onde está aquele que é menor?",
     "verseRef": "1 João 4:4",
     "passageText": "Filhinhos, vocês são de Deus e já derrotaram os falsos profetas, pois maior é aquele que está em vocês do que aquele que está no mundo.",
-    "template": "Filhinhos, ___ são de Deus e já derrotaram os falsos profetas, pois maior é aquele que está em vocês do que aquele que está no mundo.",
+    "template": "Filhinhos, vocês são de Deus e já derrotaram os falsos profetas, pois maior é aquele que está em vocês do que aquele que está no ___.",
     "options": [
       {
         "id": "a",
-        "text": "vocês"
+        "text": "templo"
       },
       {
         "id": "b",
-        "text": "mundo"
+        "text": "céu"
       },
       {
         "id": "c",
-        "text": "erro"
+        "text": "mundo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "maior é aquele que está em vocês",
-    "feedbackCorrect": "Maior é quem está em vocês.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "aquele que está no mundo",
+    "feedbackCorrect": "O menor da comparação está no mundo.",
     "feedbackWrong": {
-      "b": "O mundo é o termo menor da comparação.",
-      "c": "Erro é o espírito oposto."
+      "a": "Templo não entra neste contraste.",
+      "b": "Céu não é o lado menor da comparação."
     },
-    "hint": "Veja o complemento de está em.",
-    "learningObjective": "Lembrar onde está o maior.",
+    "hint": "Repare nos filhinhos e nos profetas falsos.",
+    "learningObjective": "Lembrar onde está o menor.",
     "evidence": [
       "1 João 4:4"
     ]
@@ -2775,11 +2775,11 @@
       },
       {
         "id": "b",
-        "text": "Temer o mundo maior"
+        "text": "Crer em qualquer espírito"
       },
       {
         "id": "c",
-        "text": "Crer em qualquer espírito"
+        "text": "Temer o mundo maior"
       }
     ],
     "correctOptionId": "a",
@@ -2787,8 +2787,8 @@
     "evidenceSpan": "Jesus Cristo veio em carne",
     "feedbackCorrect": "Ambas as cartas marcam a confissão da carne de Cristo.",
     "feedbackWrong": {
-      "b": "Maior é quem está nos crentes.",
-      "c": "Não devem crer em qualquer."
+      "b": "Não devem crer em qualquer.",
+      "c": "Maior é quem está nos crentes."
     },
     "hint": "Compare a confissão da carne.",
     "learningObjective": "Ligar o critério nas cartas.",
@@ -2803,9 +2803,9 @@
     "difficulty": "profundezas",
     "type": "true_false",
     "skill": "interpret",
-    "question": "Segundo 1 João 4:2, todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
-    "prompt": "Segundo 1 João 4:2, todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
-    "cue": "Segundo 1 João 4:2, todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
+    "question": "Segundo 1 João 4:2, confessar que Jesus veio em carne marca o espírito que é de Deus.",
+    "prompt": "Segundo 1 João 4:2, confessar que Jesus veio em carne marca o espírito que é de Deus.",
+    "cue": "Segundo 1 João 4:2, confessar que Jesus veio em carne marca o espírito que é de Deus.",
     "verseRef": "1 João 4:2",
     "passageText": "Nisto vocês reconhecem o Espírito de Deus: todo espírito que confessa que Jesus Cristo veio em carne é de Deus.",
     "options": [
@@ -2846,24 +2846,24 @@
     "options": [
       {
         "id": "a",
-        "text": "anticristo"
-      },
-      {
-        "id": "b",
         "text": "Filhinhos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "ouvistes"
+      },
+      {
+        "id": "c",
+        "text": "anticristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "este é o espírito do anticristo",
     "feedbackCorrect": "É o espírito do anticristo.",
     "feedbackWrong": {
-      "b": "Filhinhos é vocativo no v.4.",
-      "c": "Ouvistes refere-se ao aviso prévio."
+      "a": "Filhinhos é vocativo no v.4.",
+      "b": "Ouvistes refere-se ao aviso prévio."
     },
     "hint": "Veja o que este é.",
     "learningObjective": "Sustentar a identidade do erro.",
@@ -2886,11 +2886,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Provar espíritos pela confissão de Jesus; maior é quem está em vós"
+        "text": "Crer em qualquer espírito religioso"
       },
       {
         "id": "b",
-        "text": "Crer em qualquer espírito religioso"
+        "text": "Negar a carne ainda é ortodooxo"
       },
       {
         "id": "c",
@@ -2898,17 +2898,17 @@
       },
       {
         "id": "d",
-        "text": "Negar a carne ainda é ortodooxo"
+        "text": "Provar e vencer: maior está em vós"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "maior é aquele que está em vocês",
     "feedbackCorrect": "Teste, confissão e vitória formam o padrão.",
     "feedbackWrong": {
-      "b": "Não creiam em qualquer.",
-      "c": "Maior é quem está em vós.",
-      "d": "Negar marca o anticristo."
+      "a": "Não creiam em qualquer.",
+      "b": "Negar marca o anticristo.",
+      "c": "Maior é quem está em vós."
     },
     "hint": "Una o provar ao maior.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -2978,24 +2978,24 @@
     "options": [
       {
         "id": "a",
-        "text": "erro"
+        "text": "pai"
       },
       {
         "id": "b",
-        "text": "carne"
+        "text": "erro"
       },
       {
         "id": "c",
-        "text": "Pai"
+        "text": "mundo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o espírito da verdade e o espírito do erro",
     "feedbackCorrect": "O contraste final é verdade e erro.",
     "feedbackWrong": {
-      "b": "Carne é o conteúdo da confissão.",
-      "c": "Pai não fecha este contraste."
+      "a": "pai não fecha este contraste.",
+      "c": "Não é \"mundo\". O versículo diz \"erro\": o espírito da verdade e o espírito do erro."
     },
     "hint": "É o oposto de verdade.",
     "learningObjective": "Lembrar o termo do contraste.",
@@ -3026,24 +3026,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Espírito da verdade"
+        "text": "Falsos sem prova"
       },
       {
         "id": "b",
-        "text": "Espírito do anticristo"
+        "text": "Espírito da verdade"
       },
       {
         "id": "c",
-        "text": "Falsos sem prova"
+        "text": "Espírito do anticristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o espírito da verdade",
     "feedbackCorrect": "Ambos apontam o Espírito da verdade.",
     "feedbackWrong": {
-      "b": "Anticristo é o oposto.",
-      "c": "A prova é mandada."
+      "a": "A prova é mandada.",
+      "c": "Anticristo é o oposto."
     },
     "hint": "Compare a expressão nos dois textos.",
     "learningObjective": "Ligar o Espírito da verdade.",
@@ -3101,24 +3101,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Filho de Deus"
+        "text": "mundo"
       },
       {
         "id": "b",
-        "text": "mundo"
+        "text": "Filho de Deus"
       },
       {
         "id": "c",
         "text": "aquele"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "crê que Jesus é o Filho de Deus",
     "feedbackCorrect": "A fé confessa Jesus como Filho de Deus.",
     "feedbackWrong": {
-      "b": "Mundo é o que se vence.",
-      "c": "Aquele é quem vence e crê, não o que Jesus é."
+      "a": "Mundo é o que se vence.",
+      "c": "Mandamentos aparecem nos vv.2–3."
     },
     "hint": "Veja o fim da pergunta.",
     "learningObjective": "Identificar o conteúdo da fé.",
@@ -3141,29 +3141,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Todo aquele que crê que Jesus é o Cristo"
+        "text": "Quem vence sem fé"
       },
       {
         "id": "b",
-        "text": "Quem nega que Jesus é o Cristo"
-      },
-      {
-        "id": "c",
         "text": "Quem acha os mandamentos pesados demais"
       },
       {
+        "id": "c",
+        "text": "Todo aquele que crê que Jesus é o Cristo"
+      },
+      {
         "id": "d",
-        "text": "Quem vence sem fé"
+        "text": "Quem nega que Jesus é o Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Todo aquele que crê que Jesus é o Cristo é nascido de Deus",
     "feedbackCorrect": "Crer que Jesus é o Cristo marca o nascimento de Deus.",
     "feedbackWrong": {
-      "b": "Negar contradiz o versículo.",
-      "c": "Os mandamentos não são pesados.",
-      "d": "A vitória é a fé."
+      "a": "A vitória é a fé.",
+      "b": "Os mandamentos não são pesados.",
+      "d": "Negar contradiz o versículo."
     },
     "hint": "Leia o início do versículo.",
     "learningObjective": "Reconhecer quem é nascido.",
@@ -3209,7 +3209,7 @@
     "feedbackWrong": {
       "default": "Comece com todo aquele que é nascido."
     },
-    "hint": "O versículo fecha nomeando a fé.",
+    "hint": "Repare em quem nasce de Deus e atravessa o mundo.",
     "learningObjective": "Seguir a ordem do v.4.",
     "evidence": [
       "1 João 5:4"
@@ -3231,23 +3231,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pesados"
+        "text": "guardados"
       },
       {
         "id": "b",
-        "text": "guardados"
+        "text": "pesados"
       },
       {
         "id": "c",
         "text": "amados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os seus mandamentos não são pesados",
     "feedbackCorrect": "Os mandamentos não são pesados.",
     "feedbackWrong": {
-      "b": "Guardar é o amor de Deus.",
+      "a": "Guardar é o amor de Deus.",
       "c": "Amar a Deus inclui guardar."
     },
     "hint": "É o adjetivo depois de não são.",
@@ -3283,11 +3283,11 @@
       },
       {
         "id": "b",
-        "text": "Mandamentos pesados"
+        "text": "Negar o Filho"
       },
       {
         "id": "c",
-        "text": "Negar o Filho"
+        "text": "Mandamentos pesados"
       }
     ],
     "correctOptionId": "a",
@@ -3295,8 +3295,8 @@
     "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
     "feedbackCorrect": "No fio da fé e do nascimento, a vitória é a fé.",
     "feedbackWrong": {
-      "b": "Não são pesados.",
-      "c": "Crer no Filho vence."
+      "b": "Crer no Filho vence.",
+      "c": "Não são pesados."
     },
     "hint": "Veja o que é a vitória.",
     "learningObjective": "Ligar o contexto à fé.",
@@ -3333,7 +3333,7 @@
     "feedbackWrong": {
       "true": "A negação é explícita."
     },
-    "hint": "Leia o fim do versículo.",
+    "hint": "Guardar os mandamentos cabe no amor.",
     "learningObjective": "Ver a avaliação dos mandamentos.",
     "evidence": [
       "1 João 5:3"
@@ -3358,11 +3358,11 @@
       },
       {
         "id": "b",
-        "text": "mundo"
+        "text": "vitória"
       },
       {
         "id": "c",
-        "text": "vitória"
+        "text": "mundo"
       }
     ],
     "correctOptionId": "a",
@@ -3370,10 +3370,10 @@
     "evidenceSpan": "Porque todo aquele que é nascido de Deus vence o mundo",
     "feedbackCorrect": "Porque abre a causa.",
     "feedbackWrong": {
-      "b": "Mundo é o que se vence.",
-      "c": "Vitória é o resultado nomeado."
+      "b": "Vitória é o resultado nomeado.",
+      "c": "Mundo é o que se vence."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "O nascido de Deus vence, e a fé entra nisso.",
     "learningObjective": "Tocar o marcador causal.",
     "evidence": [
       "1 João 5:4"
@@ -3394,7 +3394,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A fé no Filho de Deus é a vitória que vence o mundo"
+        "text": "Só água, sem sangue, basta"
       },
       {
         "id": "b",
@@ -3402,21 +3402,21 @@
       },
       {
         "id": "c",
-        "text": "Os mandamentos pesados vencem o mundo"
+        "text": "A fé no Filho é a vitória"
       },
       {
         "id": "d",
-        "text": "Só água, sem sangue, basta"
+        "text": "Os mandamentos pesados vencem o mundo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
     "feedbackCorrect": "A fé no Filho é a vitória.",
     "feedbackWrong": {
+      "a": "Veio por água e sangue.",
       "b": "Vence quem crê.",
-      "c": "Mandamentos não são pesados.",
-      "d": "Veio por água e sangue."
+      "d": "Mandamentos não são pesados."
     },
     "hint": "Una o v.4 ao v.5.",
     "learningObjective": "Compreender fé e vitória.",
@@ -3477,36 +3477,36 @@
     "difficulty": "caminhada",
     "type": "complete",
     "skill": "understand",
-    "question": "Em 1 João 5:6, complete: não somente por água, mas também por água e por ___.",
-    "prompt": "Em 1 João 5:6, complete: não somente por água, mas também por água e por ___.",
-    "cue": "Em 1 João 5:6, complete: não somente por água, mas também por água e por ___.",
+    "question": "Em 1 João 5:6, o Espírito é a ___.",
+    "prompt": "Em 1 João 5:6, o Espírito é a ___.",
+    "cue": "Em 1 João 5:6, o Espírito é a ___.",
     "verseRef": "1 João 5:6",
     "passageText": "Este é o que veio por meio de água e sangue, Jesus Cristo; não somente por água, mas também por água e por sangue. E o Espírito é quem dá testemunho, porque o Espírito é a verdade.",
-    "template": "Este é o que veio por meio de água e ___, Jesus Cristo; não somente por água, mas também por água e por sangue. E o Espírito é quem dá testemunho, porque o Espírito é a verdade.",
+    "template": "Este é o que veio por meio de água e sangue, Jesus Cristo; não somente por água, mas também por água e por sangue. E o Espírito é quem dá testemunho, porque o Espírito é a ___.",
     "options": [
       {
         "id": "a",
-        "text": "sangue"
+        "text": "vida"
       },
       {
         "id": "b",
-        "text": "mundo"
+        "text": "luz"
       },
       {
         "id": "c",
-        "text": "erro"
+        "text": "verdade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "também por água e por sangue",
-    "feedbackCorrect": "O contraste inclui o sangue.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "o Espírito é a verdade",
+    "feedbackCorrect": "O Espírito que testemunha é a verdade.",
     "feedbackWrong": {
-      "b": "Mundo é o que se vence.",
-      "c": "Erro não está neste versículo."
+      "a": "Não é \"vida\". O versículo diz \"verdade\": o Espírito é a verdade.",
+      "b": "Não é \"luz\". O versículo diz \"verdade\": o Espírito é a verdade."
     },
-    "hint": "Veja o que acompanha a água.",
-    "learningObjective": "Lembrar o contraste água-sangue.",
+    "hint": "Jesus veio por água, e há testemunho.",
+    "learningObjective": "Lembrar o que o Espírito é.",
     "evidence": [
       "1 João 5:6"
     ]
@@ -3538,11 +3538,11 @@
       },
       {
         "id": "b",
-        "text": "Mandamentos pesados"
+        "text": "Negar o Filho"
       },
       {
         "id": "c",
-        "text": "Negar o Filho"
+        "text": "Mandamentos pesados"
       }
     ],
     "correctOptionId": "a",
@@ -3550,8 +3550,8 @@
     "evidenceSpan": "vence o mundo",
     "feedbackCorrect": "Ambos falam de vitória sobre o mundo em Cristo/fé.",
     "feedbackWrong": {
-      "b": "Mandamentos não são pesados.",
-      "c": "Crer no Filho vence."
+      "b": "Crer no Filho vence.",
+      "c": "Mandamentos não são pesados."
     },
     "hint": "Compare a linguagem de vitória nos dois textos.",
     "learningObjective": "Ligar a vitória.",
@@ -3613,11 +3613,11 @@
       },
       {
         "id": "b",
-        "text": "água"
+        "text": "sangue"
       },
       {
         "id": "c",
-        "text": "sangue"
+        "text": "água"
       }
     ],
     "correctOptionId": "a",
@@ -3625,8 +3625,8 @@
     "evidenceSpan": "o Espírito é quem dá testemunho, porque o Espírito é a verdade",
     "feedbackCorrect": "O Espírito dá testemunho porque é a verdade.",
     "feedbackWrong": {
-      "b": "Água é meio da vinda, não o sujeito do testemunho aqui.",
-      "c": "Sangue também é meio da vinda."
+      "b": "Sangue também é meio da vinda.",
+      "c": "Água é meio da vinda, não o sujeito do testemunho aqui."
     },
     "hint": "Veja quem dá testemunho.",
     "learningObjective": "Sustentar o testemunho do Espírito.",
@@ -3649,15 +3649,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Fé no Filho vence; água, sangue e Espírito testemunham"
+        "text": "Fé no Filho vence o mundo"
       },
       {
         "id": "b",
-        "text": "Vitória sem fé no Filho"
+        "text": "Jesus veio só por água"
       },
       {
         "id": "c",
-        "text": "Jesus veio só por água"
+        "text": "Vitória sem fé no Filho"
       },
       {
         "id": "d",
@@ -3669,8 +3669,8 @@
     "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
     "feedbackCorrect": "Fé vencedora e testemunho triplo na terra formam o padrão.",
     "feedbackWrong": {
-      "b": "A fé é a vitória.",
-      "c": "Também por sangue.",
+      "b": "Também por sangue.",
+      "c": "A fé é a vitória.",
       "d": "Não são pesados."
     },
     "hint": "Una o v.4 ao v.6 e 5:8.",
@@ -3743,7 +3743,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vitória"
+        "text": "carne"
       },
       {
         "id": "b",
@@ -3751,16 +3751,16 @@
       },
       {
         "id": "c",
-        "text": "carne"
+        "text": "vitória"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
     "feedbackCorrect": "A vitória é nomeada e identificada com a fé.",
     "feedbackWrong": {
-      "b": "Água aparece no testemunho.",
-      "c": "Carne não está neste versículo."
+      "a": "Carne não está neste versículo.",
+      "b": "Água aparece no testemunho."
     },
     "hint": "É o substantivo depois de esta é a.",
     "learningObjective": "Lembrar o termo teológico da fé.",
@@ -3795,11 +3795,11 @@
       },
       {
         "id": "b",
-        "text": "Mandamentos pesados"
+        "text": "Negar o nascimento"
       },
       {
         "id": "c",
-        "text": "Negar o nascimento"
+        "text": "Mandamentos pesados"
       }
     ],
     "correctOptionId": "a",
@@ -3807,8 +3807,8 @@
     "evidenceSpan": "a vitória que vence o mundo",
     "feedbackCorrect": "Ambos celebram a vitória dada em Cristo/fé.",
     "feedbackWrong": {
-      "b": "Mandamentos não são pesados.",
-      "c": "O nascimento é afirmado."
+      "b": "O nascimento é afirmado.",
+      "c": "Mandamentos não são pesados."
     },
     "hint": "Compare a linguagem da vitória.",
     "learningObjective": "Ligar a vitória.",
@@ -3866,7 +3866,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus Cristo"
+        "text": "mundo"
       },
       {
         "id": "b",
@@ -3874,16 +3874,16 @@
       },
       {
         "id": "c",
-        "text": "mundo"
+        "text": "Jesus Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus Cristo, o Justo",
     "feedbackCorrect": "O Advogado é Jesus Cristo.",
     "feedbackWrong": {
-      "b": "Filhinhos é o vocativo.",
-      "c": "Mundo aparece no v.2."
+      "a": "Mundo aparece no v.2.",
+      "b": "Filhinhos é o vocativo."
     },
     "hint": "Veja o nome do Advogado.",
     "learningObjective": "Identificar o Advogado.",
@@ -3906,29 +3906,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A nossa fé"
-      },
-      {
-        "id": "b",
-        "text": "Andar nas trevas"
-      },
-      {
-        "id": "c",
         "text": "Negar a carne de Jesus"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Mandamentos pesados"
+      },
+      {
+        "id": "c",
+        "text": "A nossa fé"
+      },
+      {
+        "id": "d",
+        "text": "Andar nas trevas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
     "feedbackCorrect": "A fé é a vitória.",
     "feedbackWrong": {
-      "b": "Trevas quebram a comunhão.",
-      "c": "Confessar a carne é de Deus.",
-      "d": "Não são pesados."
+      "a": "Confessar a carne é de Deus.",
+      "b": "Não são pesados.",
+      "d": "Trevas quebram a comunhão."
     },
     "hint": "Leia depois dos dois-pontos.",
     "learningObjective": "Reconhecer a vitória.",
@@ -3996,7 +3996,7 @@
     "options": [
       {
         "id": "a",
-        "text": "carne"
+        "text": "erro"
       },
       {
         "id": "b",
@@ -4004,16 +4004,16 @@
       },
       {
         "id": "c",
-        "text": "erro"
+        "text": "carne"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Jesus Cristo veio em carne",
     "feedbackCorrect": "A confissão é veio em carne.",
     "feedbackWrong": {
-      "b": "Treva é excluída de Deus.",
-      "c": "Erro é o espírito oposto."
+      "a": "Erro é o espírito oposto.",
+      "b": "Treva é excluída de Deus."
     },
     "hint": "Veja o fim da confissão.",
     "learningObjective": "Lembrar a confissão.",
@@ -4048,11 +4048,11 @@
       },
       {
         "id": "b",
-        "text": "Negar o Advogado"
+        "text": "Crer em qualquer espírito"
       },
       {
         "id": "c",
-        "text": "Crer em qualquer espírito"
+        "text": "Negar o Advogado"
       }
     ],
     "correctOptionId": "a",
@@ -4060,8 +4060,8 @@
     "evidenceSpan": "andarmos na luz, assim como Ele está na luz",
     "feedbackCorrect": "No arco da carta, andar na luz abre a comunhão verdadeira.",
     "feedbackWrong": {
-      "b": "Há Advogado.",
-      "c": "Devem provar os espíritos."
+      "b": "Devem provar os espíritos.",
+      "c": "Há Advogado."
     },
     "hint": "Veja a condição Se, porém.",
     "learningObjective": "Ligar o contexto à luz.",
@@ -4147,7 +4147,7 @@
     "feedbackWrong": {
       "default": "Comece com maior é."
     },
-    "hint": "A comparação fecha o versículo.",
+    "hint": "Repare nos filhinhos que já venceram os profetas falsos.",
     "learningObjective": "Seguir a ordem da comparação.",
     "evidence": [
       "1 João 4:4"
@@ -4182,7 +4182,7 @@
     "feedbackWrong": {
       "true": "O veredito é mentiroso."
     },
-    "hint": "Leia o fim do versículo.",
+    "hint": "Quem diz e não guarda recebe outro nome.",
     "learningObjective": "Ver a relação dizer-guardar.",
     "evidence": [
       "1 João 2:4"
@@ -4203,24 +4203,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porém"
-      },
-      {
-        "id": "b",
         "text": "sangue"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pecado"
+      },
+      {
+        "id": "c",
+        "text": "porém"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Se, porém, andarmos na luz",
     "feedbackCorrect": "Porém vira para a luz.",
     "feedbackWrong": {
-      "b": "Sangue é o meio da purificação.",
-      "c": "Pecado é o que é purificado."
+      "a": "Sangue é o meio da purificação.",
+      "b": "Pecado é o que é purificado."
     },
     "hint": "Procure a partícula depois de Se.",
     "learningObjective": "Tocar o contraste.",
@@ -4243,19 +4243,19 @@
     "options": [
       {
         "id": "a",
-        "text": "Confessar Jesus em carne é de Deus; negar é do anticristo"
+        "text": "Confessar a carne é de Deus"
       },
       {
         "id": "b",
-        "text": "Negar a carne ainda é de Deus"
-      },
-      {
-        "id": "c",
         "text": "Confessar e negar são iguais"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Não é preciso provar espíritos"
+      },
+      {
+        "id": "d",
+        "text": "Negar a carne ainda é de Deus"
       }
     ],
     "correctOptionId": "a",
@@ -4263,9 +4263,9 @@
     "evidenceSpan": "todo espírito que confessa que Jesus Cristo veio em carne é de Deus",
     "feedbackCorrect": "O critério divide Deus e anticristo.",
     "feedbackWrong": {
-      "b": "Não confessar não é de Deus.",
-      "c": "Há contraste.",
-      "d": "Devem provar."
+      "b": "Há contraste.",
+      "c": "Devem provar.",
+      "d": "Não confessar não é de Deus."
     },
     "hint": "Compare os vv.2–3.",
     "learningObjective": "Compreender o critério.",
@@ -4387,11 +4387,11 @@
       },
       {
         "id": "b",
-        "text": "Andar nas trevas"
+        "text": "Negar a carne"
       },
       {
         "id": "c",
-        "text": "Negar a carne"
+        "text": "Andar nas trevas"
       }
     ],
     "correctOptionId": "a",
@@ -4399,8 +4399,8 @@
     "evidenceSpan": "deve andar assim como ele andou",
     "feedbackCorrect": "Permanecer/amar se prova em andar/obedecer.",
     "feedbackWrong": {
-      "b": "Trevas são mentira.",
-      "c": "A carne deve ser confessada."
+      "b": "A carne deve ser confessada.",
+      "c": "Trevas são mentira."
     },
     "hint": "Compare o dever prático.",
     "learningObjective": "Ligar obediência.",
@@ -4427,11 +4427,11 @@
       },
       {
         "id": "b",
-        "text": "fé"
+        "text": "mundo"
       },
       {
         "id": "c",
-        "text": "mundo"
+        "text": "fé"
       }
     ],
     "correctOptionId": "a",
@@ -4439,8 +4439,8 @@
     "evidenceSpan": "Porque todo aquele que é nascido de Deus vence o mundo",
     "feedbackCorrect": "Porque abre a causa.",
     "feedbackWrong": {
-      "b": "Fé é a vitória nomeada.",
-      "c": "Mundo é o que se vence."
+      "b": "Mundo é o que se vence.",
+      "c": "Fé é a vitória nomeada."
     },
     "hint": "É a primeira palavra.",
     "learningObjective": "Tocar o marcador.",
@@ -4584,29 +4584,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Comunhão na luz, obediência, filiação, discernimento e fé vencedora"
+        "text": "Vitória sem fé no Filho"
       },
       {
         "id": "b",
-        "text": "Palavras bastam sem andar na luz"
+        "text": "Luz, obediência, filhos e fé"
       },
       {
         "id": "c",
-        "text": "Negar a carne ainda é de Deus"
+        "text": "Palavras bastam sem andar na luz"
       },
       {
         "id": "d",
-        "text": "Vitória sem fé no Filho"
+        "text": "Negar a carne ainda é de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
     "feedbackCorrect": "Luz, Advogado, filhos, prova e fé formam o fio.",
     "feedbackWrong": {
-      "b": "Andar nas trevas é mentir.",
-      "c": "Negar marca o anticristo.",
-      "d": "A fé é a vitória."
+      "a": "A fé é a vitória.",
+      "c": "Andar nas trevas é mentir.",
+      "d": "Negar marca o anticristo."
     },
     "hint": "Una luz, Advogado e fé.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -4676,7 +4676,7 @@
     "options": [
       {
         "id": "a",
-        "text": "andar"
+        "text": "mentir"
       },
       {
         "id": "b",
@@ -4684,16 +4684,16 @@
       },
       {
         "id": "c",
-        "text": "mentir"
+        "text": "andar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "também deve andar assim como ele andou",
     "feedbackCorrect": "O verbo do dever é andar.",
     "feedbackWrong": {
-      "b": "Negar a carne é erro.",
-      "c": "Mentir descreve a falsa confissão."
+      "a": "Mentir descreve a falsa confissão.",
+      "b": "Negar a carne é erro."
     },
     "hint": "É o verbo depois de deve.",
     "learningObjective": "Lembrar o verbo do permanecer.",
@@ -4724,24 +4724,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Vitória sobre o mundo"
+        "text": "Negar o Advogado"
       },
       {
         "id": "b",
-        "text": "Andar nas trevas"
+        "text": "Vitória sobre o mundo"
       },
       {
         "id": "c",
-        "text": "Negar o Advogado"
+        "text": "Andar nas trevas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "vence o mundo",
     "feedbackCorrect": "Ambos celebram vitória sobre o mundo em Cristo/fé.",
     "feedbackWrong": {
-      "b": "Trevas são rejeitadas.",
-      "c": "Há Advogado."
+      "a": "Há Advogado.",
+      "c": "Trevas são rejeitadas."
     },
     "hint": "Compare a vitória.",
     "learningObjective": "Ligar a vitória.",
@@ -4768,11 +4768,11 @@
       },
       {
         "id": "b",
-        "text": "Filhinhos"
+        "text": "mundo"
       },
       {
         "id": "c",
-        "text": "mundo"
+        "text": "Filhinhos"
       }
     ],
     "correctOptionId": "a",
@@ -4780,8 +4780,8 @@
     "evidenceSpan": "este é o espírito do anticristo",
     "feedbackCorrect": "É o espírito do anticristo.",
     "feedbackWrong": {
-      "b": "Filhinhos é vocativo no v.4.",
-      "c": "Mundo é onde já está."
+      "b": "Mundo é onde já está.",
+      "c": "Filhinhos é vocativo no v.4."
     },
     "hint": "Veja o que este é.",
     "learningObjective": "Sustentar a identidade.",

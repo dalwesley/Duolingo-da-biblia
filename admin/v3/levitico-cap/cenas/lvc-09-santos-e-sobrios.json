@@ -216,7 +216,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Em uma carroça"
+          "text": "Em suas túnicas"
         },
         {
           "id": "b",
@@ -228,17 +228,17 @@
         },
         {
           "id": "d",
-          "text": "Em suas túnicas"
+          "text": "Em uma carroça"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os levaram em suas túnicas",
       "feedbackCorrect": "Eles foram levados com as próprias túnicas.",
       "feedbackWrong": {
-        "a": "Não há carroça no texto.",
         "b": "O altar não é usado para isso.",
-        "c": "O verso fala das túnicas."
+        "c": "O verso fala das túnicas.",
+        "d": "Não há carroça no texto."
       },
       "hint": "Veja com que roupa eles foram carregados.",
       "learningObjective": "Escolher a leitura que o texto sustenta (10:5).",
@@ -306,23 +306,23 @@
       "options": [
         {
           "id": "a",
-          "text": "óleo"
+          "text": "manto"
         },
         {
           "id": "b",
-          "text": "manto"
+          "text": "óleo"
         },
         {
           "id": "c",
           "text": "fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois sobre vós está o óleo da unção do SENHOR",
       "feedbackCorrect": "A unção os prendia ao serviço.",
       "feedbackWrong": {
-        "b": "O manto não é citado aqui.",
+        "a": "O manto não é citado aqui.",
         "c": "O fogo não está sobre eles."
       },
       "hint": "Veja o que separava os sacerdotes para o serviço.",
@@ -469,7 +469,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque tinham medo dos irmãos mortos"
+          "text": "Porque o óleo da unção estava sobre eles"
         },
         {
           "id": "b",
@@ -481,17 +481,17 @@
         },
         {
           "id": "d",
-          "text": "Porque o óleo da unção estava sobre eles"
+          "text": "Porque tinham medo dos irmãos mortos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois sobre vós está o óleo da unção do SENHOR",
       "feedbackCorrect": "A unção os ligava ao serviço naquela hora.",
       "feedbackWrong": {
-        "a": "O texto não fala de medo.",
         "b": "Moisés transmite a palavra do Senhor.",
-        "c": "O fogo não está na tenda."
+        "c": "O fogo não está na tenda.",
+        "d": "O texto não fala de medo."
       },
       "hint": "Veja o que estava derramado sobre os sacerdotes.",
       "learningObjective": "Escolher a leitura que o texto sustenta (10:6–7).",
@@ -559,24 +559,24 @@
       "options": [
         {
           "id": "a",
-          "text": "profano"
-        },
-        {
-          "id": "b",
           "text": "antigo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "escondido"
+        },
+        {
+          "id": "c",
+          "text": "profano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "entre o santo e o profano",
       "feedbackCorrect": "O sacerdote ensina a diferença entre santo e comum.",
       "feedbackWrong": {
-        "b": "\"Antigo\" não é o oposto de santo no verso.",
-        "c": "Nada aqui fala de escondido."
+        "a": "\"Antigo\" não é o oposto de santo no verso.",
+        "b": "Nada aqui fala de escondido."
       },
       "hint": "Pense no outro par do verso: imundo e limpo.",
       "learningObjective": "Lembrar a palavra exata do versículo (10:10).",
@@ -611,20 +611,20 @@
         },
         {
           "id": "b",
-          "text": "Embriaguez permitida nas festas"
+          "text": "Cheios do Espírito, não de vinho"
         },
         {
           "id": "c",
-          "text": "Cheios do Espírito, não de vinho"
+          "text": "Embriaguez permitida nas festas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não beberão",
       "feedbackCorrect": "Paulo troca o vinho pelo Espírito.",
       "feedbackWrong": {
         "a": "Paulo diz não vos embriagueis.",
-        "b": "Paulo não abre exceção."
+        "c": "Paulo não abre exceção."
       },
       "hint": "Veja com o que Paulo manda se encher.",
       "learningObjective": "Ligar o versículo ao seu contexto (10:9).",
@@ -683,24 +683,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
           "text": "estatutos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Moisés"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos os estatutos que o Senhor lhes comunicou",
       "feedbackCorrect": "Ensinar a lei também era tarefa do sacerdote.",
       "feedbackWrong": {
-        "a": "Moisés é por quem veio a lei.",
-        "c": "O Senhor é quem comunicou."
+        "b": "O Senhor é quem comunicou.",
+        "c": "Moisés é por quem veio a lei."
       },
       "hint": "Veja o que o Senhor comunicou por Moisés.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (10:11).",
@@ -813,24 +813,24 @@
       "options": [
         {
           "id": "a",
-          "text": "perpétuo"
+          "text": "opcional"
         },
         {
           "id": "b",
-          "text": "provisório"
+          "text": "perpétuo"
         },
         {
           "id": "c",
-          "text": "opcional"
+          "text": "provisório"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este será um estatuto perpétuo",
       "feedbackCorrect": "A regra vale para sempre.",
       "feedbackWrong": {
-        "b": "\"Provisório\" contradiz \"entre as vossas gerações\".",
-        "c": "A regra não é opcional."
+        "a": "A regra não é opcional.",
+        "c": "\"Provisório\" contradiz \"entre as vossas gerações\"."
       },
       "hint": "Veja por quanto tempo a regra vale.",
       "learningObjective": "Lembrar a palavra exata do versículo (10:9).",
@@ -861,24 +861,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto sem nenhuma reverência"
-        },
-        {
-          "id": "b",
           "text": "Culto com reverência e temor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Reverência só no Antigo Testamento"
+        },
+        {
+          "id": "c",
+          "text": "Culto sem nenhuma reverência"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mostrarei minha santidade",
       "feedbackCorrect": "Hebreus pede culto agradável com reverência e temor.",
       "feedbackWrong": {
-        "a": "Hebreus pede reverência.",
-        "c": "Hebreus fala aos cristãos."
+        "b": "Hebreus fala aos cristãos.",
+        "c": "Hebreus pede reverência."
       },
       "hint": "Veja como Hebreus pede que se sirva a Deus.",
       "learningObjective": "Ligar o versículo ao seu contexto (10:3).",

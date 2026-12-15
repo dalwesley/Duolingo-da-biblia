@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "Releia: as mesmas palavras que estavam nas primeiras."
       },
-      "hint": "Compare com as primeiras tábuas.",
+      "hint": "As de pedra substituem as que Moisés quebrou.",
       "learningObjective": "Observar as novas tábuas.",
       "evidence": [
         "Êxodo 34:1"
@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fidelidade"
-        },
-        {
-          "id": "b",
           "text": "longânime"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "compassivo"
+        },
+        {
+          "id": "c",
+          "text": "fidelidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é compassivo, clemente, longânime",
       "feedbackCorrect": "O primeiro adjetivo é compassivo.",
       "feedbackWrong": {
-        "a": "Fidelidade fecha a lista.",
-        "b": "Longânime vem depois."
+        "a": "Longânime vem depois.",
+        "c": "Fidelidade fecha a lista."
       },
       "hint": "A lista começa com que palavra?",
       "learningObjective": "Identificar compassivo.",
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Inclinou-se até o chão e se prostrou"
+          "text": "Quebrou as novas tábuas"
         },
         {
           "id": "b",
-          "text": "Voltou ao Egito"
+          "text": "Curvou-se e prostrou-se"
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Quebrou as novas tábuas"
+          "text": "Voltou ao Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Moisés inclinou-se até o chão e se prostrou",
       "feedbackCorrect": "Ele se inclinou e se prostrou.",
       "feedbackWrong": {
-        "b": "Não voltou ao Egito.",
+        "a": "Não quebrou as tábuas aqui.",
         "c": "Ele adorou.",
-        "d": "Não quebrou as tábuas aqui."
+        "d": "Não voltou ao Egito."
       },
       "hint": "Leia a reação imediata.",
       "learningObjective": "Observar a adoração de Moisés.",
@@ -322,28 +322,28 @@
       "cue": "Em Êxodo 34:7, o que o Senhor perdoa?",
       "verseRef": "Êxodo 34:7",
       "passageText": "Que guarda a misericórdia por mil gerações; que perdoa a iniquidade, a transgressão e o pecado; que não inocenta o culpado; que visita a iniquidade dos pais sobre os filhos e sobre os filhos dos filhos, até à terceira e quarta geração!",
-      "template": "Que guarda a misericórdia por mil gerações; que perdoa a ___, a transgressão e o pecado; que não inocenta o culpado; que visita a iniquidade dos pais sobre os filhos e sobre os filhos dos filhos, até à terceira e quarta geração!",
+      "template": "Que guarda a misericórdia por mil gerações; que perdoa a iniquidade, a ___ e o pecado; que não inocenta o culpado; que visita a iniquidade dos pais sobre os filhos e sobre os filhos dos filhos, até à terceira e quarta geração!",
       "options": [
         {
           "id": "a",
-          "text": "obediência"
+          "text": "doença"
         },
         {
           "id": "b",
-          "text": "aliança"
+          "text": "transgressão"
         },
         {
           "id": "c",
-          "text": "iniquidade"
+          "text": "dívida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que perdoa a iniquidade",
-      "feedbackCorrect": "Ele perdoa a iniquidade, a transgressão e o pecado.",
+      "feedbackCorrect": "Ele perdoa a transgressão.",
       "feedbackWrong": {
-        "a": "Não é obediência.",
-        "b": "O texto diz iniquidade."
+        "a": "O verso fala de culpa, não de doença.",
+        "c": "O verso não fala de dívida."
       },
       "hint": "Que perdoa a ___.",
       "learningObjective": "Lembrar o que é perdoado.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio total no monte"
+          "text": "Rejeição de Moisés"
         },
         {
           "id": "b",
-          "text": "Caráter misericordioso de Deus"
+          "text": "Silêncio total no monte"
         },
         {
           "id": "c",
-          "text": "Rejeição de Moisés"
+          "text": "Caráter misericordioso de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "compassivo, clemente, longânime",
       "feedbackCorrect": "A proclamação revela o caráter compassivo.",
       "feedbackWrong": {
-        "a": "Há proclamação, não silêncio.",
-        "c": "Moisés é atendido e adora."
+        "a": "Moisés é atendido e adora.",
+        "b": "Há proclamação, não silêncio."
       },
       "hint": "Compare a subida e a proclamação.",
       "learningObjective": "Ligar novas tábuas e caráter de Deus.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "gerações"
-        },
-        {
-          "id": "b",
           "text": "não"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "perdoa"
+        },
+        {
+          "id": "c",
+          "text": "gerações"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que não inocenta o culpado",
       "feedbackCorrect": "\"Não\" marca o contraste com a inocência do culpado.",
       "feedbackWrong": {
-        "a": "Gerações fala do alcance.",
-        "c": "Perdoa é a misericórdia; o contraste é não."
+        "b": "Perdoa é a misericórdia; o contraste é não.",
+        "c": "Gerações fala do alcance."
       },
-      "hint": "Qual palavra precede \"inocenta\"?",
+      "hint": "A misericórdia cobre mil gerações; a visita chega à quarta.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "Êxodo 34:7"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só castiga, sem qualquer perdão"
-        },
-        {
-          "id": "b",
           "text": "Só perdoa e apaga toda justiça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deixa Moisés descrever a Deus sozinho"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Perdoa iniquidade e não inocenta o culpado"
+        },
+        {
+          "id": "d",
+          "text": "Só castiga, sem qualquer perdão"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que perdoa a iniquidade",
       "feedbackCorrect": "O próprio Senhor une perdão e não inocentar o culpado.",
       "feedbackWrong": {
-        "a": "Há perdão declarado.",
-        "b": "Há justiça: não inocenta.",
-        "c": "Deus mesmo se proclama."
+        "a": "Há justiça: não inocenta.",
+        "b": "Deus mesmo se proclama.",
+        "d": "Há perdão declarado."
       },
       "hint": "Leia perdão e \"não inocenta\" juntos.",
       "learningObjective": "Relacionar misericórdia e justiça.",
@@ -580,26 +580,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fim"
+          "text": "nome"
         },
         {
           "id": "b",
-          "text": "nome"
+          "text": "fim"
         },
         {
           "id": "c",
           "text": "medo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "proclamou o nome do Senhor",
       "feedbackCorrect": "Ele proclamou o nome do Senhor.",
       "feedbackWrong": {
-        "a": "O texto diz nome.",
+        "b": "O texto diz nome.",
         "c": "Não é medo."
       },
-      "hint": "Proclamou o ___ do Senhor.",
+      "hint": "A nuvem o traz para o lado de quem espera.",
       "learningObjective": "Lembrar a proclamação do nome.",
       "evidence": [
         "Êxodo 34:5"
@@ -628,7 +628,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus só juiz sem graça"
+          "text": "Deus compassivo e misericordioso"
         },
         {
           "id": "b",
@@ -636,16 +636,16 @@
         },
         {
           "id": "c",
-          "text": "Deus compassivo e misericordioso"
+          "text": "Deus só juiz sem graça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "compassivo, clemente, longânime",
       "feedbackCorrect": "O salmo ecoa o Deus compassivo de Êxodo 34.",
       "feedbackWrong": {
-        "a": "Há misericórdia declarada.",
-        "b": "Há proclamação do caráter."
+        "b": "Há proclamação do caráter.",
+        "c": "Há misericórdia declarada."
       },
       "hint": "Que adjetivos os textos compartilham?",
       "learningObjective": "Relacionar Êxodo e o salmo.",
@@ -705,26 +705,26 @@
       "options": [
         {
           "id": "a",
-          "text": "imediatamente"
-        },
-        {
-          "id": "b",
           "text": "prostrou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "chão"
+        },
+        {
+          "id": "c",
+          "text": "imediatamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se prostrou",
       "feedbackCorrect": "Ele se prostrou diante do Senhor.",
       "feedbackWrong": {
-        "a": "Imediatamente marca o tempo.",
-        "c": "Chão é o lugar; o verbo é prostrou."
+        "b": "Chão é o lugar; o verbo é prostrou.",
+        "c": "Imediatamente marca o tempo."
       },
-      "hint": "O que ele fez no fim?",
+      "hint": "Observe a postura de Moisés diante do que ouviu.",
       "learningObjective": "Sustentar a adoração no texto.",
       "evidence": [
         "Êxodo 34:8"
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece pela proclamação; o salmo vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "A proclamação compassiva dobra Moisés; o salmo repete a mesma misericórdia.",
       "learningObjective": "Ver o fio do caráter de Deus.",
       "evidence": [
         "Êxodo 34:6",
@@ -842,20 +842,20 @@
         },
         {
           "id": "b",
-          "text": "clemente"
+          "text": "ausente"
         },
         {
           "id": "c",
-          "text": "ausente"
+          "text": "clemente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "compassivo, clemente, longânime",
       "feedbackCorrect": "A lista segue: clemente e longânime.",
       "feedbackWrong": {
         "a": "Ele se proclama.",
-        "c": "Não é ausente."
+        "b": "Não é ausente."
       },
       "hint": "O segundo adjetivo da lista.",
       "learningObjective": "Lembrar o termo do caráter.",
@@ -886,11 +886,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Bezerro de ouro"
+          "text": "Tábuas quebradas só"
         },
         {
           "id": "b",
-          "text": "Tábuas quebradas só"
+          "text": "Bezerro de ouro"
         },
         {
           "id": "c",
@@ -902,8 +902,8 @@
       "evidenceSpan": "compassivo, clemente, longânime",
       "feedbackCorrect": "Joel retoma o Deus compassivo e longânime.",
       "feedbackWrong": {
-        "a": "O elo é o caráter de Deus.",
-        "b": "O elo não é só as tábuas."
+        "a": "O elo não é só as tábuas.",
+        "b": "O elo é o caráter de Deus."
       },
       "hint": "Que adjetivos Joel ecoa?",
       "learningObjective": "Ligar Êxodo e Joel no caráter de Deus.",

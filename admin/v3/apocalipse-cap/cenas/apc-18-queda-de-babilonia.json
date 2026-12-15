@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "suas mercadorias"
+          "text": "os mercadores"
         },
         {
           "id": "b",
-          "text": "os mercadores"
+          "text": "suas mercadorias"
         },
         {
           "id": "c",
           "text": "da terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ninguém compra suas mercadorias",
       "feedbackCorrect": "Ninguém compra suas mercadorias.",
       "feedbackWrong": {
-        "b": "Os mercadores choram; o que ninguém compra são as mercadorias.",
+        "a": "Os mercadores choram; o que ninguém compra são as mercadorias.",
         "c": "Da terra localiza os mercadores; o objeto são as mercadorias."
       },
       "hint": "Procure o objeto que ninguém compra.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Chorarão e se lamentarão por ela"
+          "text": "Apagarão o fogo juntos"
         },
         {
           "id": "b",
-          "text": "Entrarão para celebrar a cidade"
-        },
-        {
-          "id": "c",
           "text": "Comprarão mais mercadorias"
         },
         {
+          "id": "c",
+          "text": "Entrarão para celebrar a cidade"
+        },
+        {
           "id": "d",
-          "text": "Apagarão o fogo juntos"
+          "text": "Chorarão e se lamentarão por ela"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "chorarão e se lamentarão por ela",
       "feedbackCorrect": "A reação é choro e lamento.",
       "feedbackWrong": {
-        "b": "Não há celebração; há choro.",
-        "c": "Depois ninguém compra as mercadorias.",
-        "d": "Eles ficam de longe, com medo."
+        "a": "Eles ficam de longe, com medo.",
+        "b": "Depois ninguém compra as mercadorias.",
+        "c": "Não há celebração; há choro."
       },
       "hint": "Veja os verbos da reação dos reis.",
       "learningObjective": "Observar a reação dos reis.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "festejo"
+          "text": "acordo"
         },
         {
           "id": "c",
-          "text": "acordo"
+          "text": "festejo"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "chegou o teu juízo",
       "feedbackCorrect": "O que chega em uma hora é o juízo.",
       "feedbackWrong": {
-        "b": "Festejo não aparece.",
-        "c": "Acordo não aparece."
+        "b": "Acordo não aparece.",
+        "c": "Festejo não aparece."
       },
       "hint": "Veja o que chega no fim do ai.",
       "learningObjective": "Lembrar o que chega em uma hora.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Riquezas devastadas em uma hora"
+          "text": "Os reis entram na cidade"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Os reis entram na cidade"
+          "text": "Riquezas devastadas em uma hora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em uma hora tantas riquezas foram devastadas",
       "feedbackCorrect": "O lamento fecha com a devastação rápida das riquezas.",
       "feedbackWrong": {
-        "b": "O texto diz devastadas, não crescimento.",
-        "c": "Eles se mantêm a distância."
+        "a": "Eles se mantêm a distância.",
+        "b": "O texto diz devastadas, não crescimento."
       },
       "hint": "Leia o prazo e o que foi devastado.",
       "learningObjective": "Ligar 18:17 à queda rápida das riquezas.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "choram"
         },
         {
           "id": "c",
-          "text": "choram"
+          "text": "terra"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "pois já ninguém compra suas mercadorias",
       "feedbackCorrect": "Pois introduz a razão: ninguém compra.",
       "feedbackWrong": {
-        "b": "Terra localiza os mercadores.",
-        "c": "Choram é a ação; a razão está em pois."
+        "b": "Choram é a ação; a razão está em pois.",
+        "c": "Terra localiza os mercadores."
       },
       "hint": "Procure a palavra antes de já ninguém compra.",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A cidade poderosa cai em uma só hora"
-        },
-        {
-          "id": "b",
-          "text": "A cidade poderosa cresce por mil anos"
-        },
-        {
-          "id": "c",
           "text": "O juízo nunca chega à cidade"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A cidade poderosa cai em uma só hora"
+        },
+        {
+          "id": "c",
           "text": "Os reis ocupam o trono dela"
+        },
+        {
+          "id": "d",
+          "text": "A cidade poderosa cresce por mil anos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "poderosa cidade! Pois, em uma só hora, chegou o teu juízo",
       "feedbackCorrect": "O lamento une poder e juízo rápido.",
       "feedbackWrong": {
-        "b": "O prazo é uma hora, não mil anos.",
-        "c": "O juízo chegou.",
-        "d": "Os reis choram de longe."
+        "a": "O juízo chegou.",
+        "c": "Os reis choram de longe.",
+        "d": "O prazo é uma hora, não mil anos."
       },
       "hint": "Compare poderosa cidade com o prazo do juízo.",
       "learningObjective": "Relacionar poder e juízo rápido.",
@@ -592,11 +592,11 @@
         },
         {
           "id": "b",
-          "text": "amor"
+          "text": "sono"
         },
         {
           "id": "c",
-          "text": "sono"
+          "text": "amor"
         }
       ],
       "correctOptionId": "a",
@@ -604,8 +604,8 @@
       "evidenceSpan": "pelo medo do seu tormento",
       "feedbackCorrect": "A razão da distância é o medo.",
       "feedbackWrong": {
-        "b": "Amor não aparece.",
-        "c": "Sono não aparece."
+        "b": "Sono não aparece.",
+        "c": "Amor não aparece."
       },
       "hint": "Veja a razão da distância.",
       "learningObjective": "Lembrar a palavra que carrega a causa da distância.",
@@ -636,23 +636,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Anúncio: caiu Babilônia"
+          "text": "As taças ainda fechadas"
         },
         {
           "id": "b",
-          "text": "As taças ainda fechadas"
+          "text": "Anúncio: caiu Babilônia"
         },
         {
           "id": "c",
           "text": "O mar de vidro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Babilônia, daquela poderosa cidade",
       "feedbackCorrect": "Em 14:8 cai Babilônia; em 18:10 o juízo dela chega em uma hora.",
       "feedbackWrong": {
-        "b": "As taças já foram tema anterior; a ponte é Babilônia.",
+        "a": "As taças já foram tema anterior; a ponte é Babilônia.",
         "c": "Mar de vidro está em 15; a ponte é Babilônia."
       },
       "hint": "Compare o nome da cidade.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O juízo chega depressa, apesar do poder da cidade"
-        },
-        {
-          "id": "b",
-          "text": "O poder da cidade impede qualquer juízo"
-        },
-        {
-          "id": "c",
           "text": "Os reis celebram a queda de perto"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O juízo é adiado por muitas horas de festa"
+        },
+        {
+          "id": "c",
+          "text": "O juízo chega depressa, apesar do poder da cidade"
+        },
+        {
+          "id": "d",
+          "text": "O poder da cidade impede qualquer juízo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em uma só hora, chegou o teu juízo",
       "feedbackCorrect": "Poderosa cidade e uma só hora sustentam juízo rápido.",
       "feedbackWrong": {
-        "b": "O juízo chegou.",
-        "c": "Eles estão de longe, com medo.",
-        "d": "O prazo é uma hora de juízo, não festa."
+        "a": "Eles estão de longe, com medo.",
+        "b": "O prazo é uma hora de juízo, não festa.",
+        "d": "O juízo chegou."
       },
       "hint": "Compare poderosa cidade com uma só hora.",
       "learningObjective": "Escolher a leitura sustentável do juízo.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pelo incêndio e o afastamento."
       },
-      "hint": "O incêndio vem antes da lista de mercadorias.",
+      "hint": "A cidade queima, o comércio perde compradores e as riquezas caem numa hora.",
       "learningObjective": "Encadear fogo, comércio e devastação.",
       "evidence": [
         "Apocalipse 18:9–17"
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "devastadas"
-        },
-        {
-          "id": "b",
           "text": "multiplicadas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "guardadas"
+        },
+        {
+          "id": "c",
+          "text": "devastadas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em uma hora tantas riquezas foram devastadas",
       "feedbackCorrect": "O termo do resultado é devastadas.",
       "feedbackWrong": {
-        "b": "O texto diz devastadas, não multiplicadas.",
-        "c": "Guardadas não aparece."
+        "a": "O texto diz devastadas, não multiplicadas.",
+        "b": "Guardadas não aparece."
       },
       "hint": "Veja o verbo do fim do lamento.",
       "learningObjective": "Lembrar o termo do fim das riquezas.",
@@ -889,7 +889,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Reis com a meretriz"
+          "text": "Almas humanas à venda"
         },
         {
           "id": "b",
@@ -897,16 +897,16 @@
         },
         {
           "id": "c",
-          "text": "Almas humanas à venda"
+          "text": "Reis com a meretriz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "reis da terra, que se entregaram à imoralidade com ela",
       "feedbackCorrect": "Os dois textos ligam os reis da terra a Babilônia.",
       "feedbackWrong": {
-        "b": "Pilotos aparecem em 18:17; a ponte são os reis.",
-        "c": "Almas humanas estão em 18:13; a ponte são os reis."
+        "a": "Almas humanas estão em 18:13; a ponte são os reis.",
+        "b": "Pilotos aparecem em 18:17; a ponte são os reis."
       },
       "hint": "Compare o papel dos reis da terra.",
       "learningObjective": "Ligar o choro dos reis à união de 17:2.",

@@ -102,7 +102,7 @@
       "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
       "feedbackCorrect": "A ordem é clara: lembrar o Criador na juventude.",
       "feedbackWrong": { "false": "Releia 12:1: lembre-se do Criador na juventude." },
-      "hint": "Veja de quem se deve lembrar.",
+      "hint": "Repare nos anos sem prazer.",
       "learningObjective": "Observar a ordem de lembrar o Criador.",
       "evidence": ["Eclesiastes 12:1"]
     },
@@ -123,7 +123,7 @@
         "b": "O pó retorna à terra.",
         "c": "A terra recebe o pó; a Deus volta o espírito."
       },
-      "hint": "Veja o que retorna a Deus.",
+      "hint": "Alguém o deu; o verso diz quem.",
       "learningObjective": "Identificar o espírito que volta a Deus.",
       "evidence": ["Eclesiastes 12:7"]
     },
@@ -164,7 +164,7 @@
       "evidenceSpan": "E o pó retornará à terra, como era antes, e o espírito retornará a Deus, que o deu",
       "feedbackCorrect": "Primeiro o pó; depois o espírito; por fim quem o deu.",
       "feedbackWrong": { "default": "Comece pelo pó; \"que o deu\" fecha." },
-      "hint": "Siga pó → espírito → Deus.",
+      "hint": "Note o retorno do corpo e o de quem o soprou.",
       "learningObjective": "Seguir a ordem literal do retorno.",
       "evidence": ["Eclesiastes 12:7"]
     },
@@ -176,16 +176,16 @@
       "options": [
         { "id": "a", "text": "Criador" },
         { "id": "b", "text": "Pregador" },
-        { "id": "c", "text": "pranteadores" }
+        { "id": "c", "text": "Mestre" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Lembre-se do seu Criador",
       "feedbackCorrect": "Deve-se lembrar do Criador.",
       "feedbackWrong": {
         "b": "O Pregador fala; o lembrado é o Criador.",
-        "c": "Os pranteadores aparecem no fim da vida."
+        "c": "Não é \"Mestre\". O versículo diz \"Criador\": Lembre-se do seu Criador."
       },
-      "hint": "Veja o objeto de \"Lembre-se\".",
+      "hint": "Note quem os dias da juventude devem honrar.",
       "learningObjective": "Lembrar a palavra-chave Criador.",
       "evidence": ["Eclesiastes 12:1"]
     },
@@ -286,14 +286,14 @@
       "evidenceSpan": "Vaidade das vaidades, diz o Pregador, tudo é vaidade",
       "feedbackCorrect": "Do lembrar ao fim do corpo e ao veredito de vaidade.",
       "feedbackWrong": { "default": "Comece pelo lembrar; a vaidade fecha." },
-      "hint": "Siga lembrar → fim → vaidade.",
+      "hint": "Note o chamado que encara a ruptura e o veredito.",
       "learningObjective": "Ordenar a estrutura do fim.",
       "evidence": ["Eclesiastes 12:1–8"]
     },
     {
       "difficulty": "caminhada",
       "type": "complete",
-      "question": "Em Eclesiastes 12:1, que expressão marca o limite antes dos dias ruins?",
+      "question": "Em Eclesiastes 12:1, que palavra marca o prazo dos dias ruins?",
       "verseRef": "Eclesiastes 12:1",
       "options": [
         { "id": "a", "text": "antes" },
@@ -374,7 +374,7 @@
       "question": "Que leitura Eclesiastes 12:1–8 sustenta sobre juventude e fim?",
       "verseRef": "Eclesiastes 12:1",
       "options": [
-        { "id": "a", "text": "A juventude não é para esquecer Deus; o fim lembra a vaidade" },
+        { "id": "a", "text": "Na juventude, lembre Deus; o fim é vaidade" },
         { "id": "b", "text": "O espírito se dissolve no pó sem voltar a Deus" },
         { "id": "c", "text": "Os dias ruins nunca chegam de verdade" },
         { "id": "d", "text": "O Pregador nega qualquer vaidade final" }
@@ -405,28 +405,28 @@
       "evidenceSpan": "o espírito retornará a Deus, que o deu",
       "feedbackCorrect": "Do lembrar cedo ao enfraquecer e ao retorno a Deus.",
       "feedbackWrong": { "default": "Comece pelo lembrar; o espírito fecha." },
-      "hint": "Siga juventude → enfraquecer → Deus.",
+      "hint": "Note o chamado diante do corpo que se apaga e de quem o deu.",
       "learningObjective": "Ver o encadeamento até o retorno a Deus.",
       "evidence": ["Eclesiastes 12:1–7"]
     },
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em Eclesiastes 12:8, que termo resume o veredito do Pregador?",
+      "question": "Em Eclesiastes 12:8, quem anuncia o veredito?",
       "verseRef": "Eclesiastes 12:8",
       "options": [
-        { "id": "a", "text": "vaidade" },
-        { "id": "b", "text": "juventude" },
-        { "id": "c", "text": "prazer" }
+        { "id": "a", "text": "Pregador" },
+        { "id": "b", "text": "Sábio" },
+        { "id": "c", "text": "Rei" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "tudo é vaidade",
-      "feedbackCorrect": "Vaidade é o termo do veredito final.",
+      "feedbackCorrect": "O Pregador anuncia o veredito.",
       "feedbackWrong": {
-        "b": "Juventude é o tempo do lembrar.",
-        "c": "Prazer aparece no lamento dos dias ruins."
+        "b": "O livro não se apresenta assim neste verso; quem fala é o Pregador.",
+        "c": "Ele foi rei, mas aqui o título é outro."
       },
-      "hint": "Veja a última palavra do versículo.",
+      "hint": "Note quem diz que tudo é vaidade.",
       "learningObjective": "Lembrar o termo do veredito final.",
       "evidence": ["Eclesiastes 12:8"]
     },

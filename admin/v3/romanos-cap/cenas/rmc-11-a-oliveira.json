@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "oliveira brava"
-        },
-        {
-          "id": "b",
           "text": "da seiva"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ramos"
+        },
+        {
+          "id": "c",
+          "text": "oliveira brava"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "participante da raiz e da seiva da oliveira",
       "feedbackCorrect": "O enxerto participa da raiz e da seiva.",
       "feedbackWrong": {
-        "a": "Oliveira brava é o que você era, não o que recebe.",
-        "c": "Os ramos quebrados não são o que se compartilha."
+        "b": "Os ramos quebrados não são o que se compartilha.",
+        "c": "Oliveira brava é o que você era, não o que recebe."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o segundo bem que o enxerto partilha com a raiz.",
       "learningObjective": "Identificar o que o enxerto recebe.",
       "evidence": [
         "Romanos 11:17"
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Por excesso de seiva"
+          "text": "Por falta de espaço na oliveira"
         },
         {
           "id": "b",
@@ -253,7 +253,7 @@
         },
         {
           "id": "c",
-          "text": "Por falta de espaço na oliveira"
+          "text": "Por excesso de seiva"
         },
         {
           "id": "d",
@@ -265,8 +265,8 @@
       "evidenceSpan": "foram quebrados por causa da incredulidade",
       "feedbackCorrect": "A causa é a incredulidade, não o capricho do enxerto.",
       "feedbackWrong": {
-        "a": "Não há menção a excesso de seiva.",
-        "c": "O texto aponta incredulidade, não espaço.",
+        "a": "O texto aponta incredulidade, não espaço.",
+        "c": "Não há menção a excesso de seiva.",
         "d": "Não foram os gentios quem ordenaram."
       },
       "hint": "Leia a causa depois de \"Certo\".",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela causa da quebra; o tema fecha."
       },
-      "hint": "O versículo começa com \"Certo\".",
+      "hint": "Note o contraste da incredulidade com a fé que pede temor.",
       "learningObjective": "Reconhecer a sequência de Romanos 11:20.",
       "evidence": [
         "Romanos 11:20"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "força"
+          "text": "fé"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "força"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "está firme pela fé",
       "feedbackCorrect": "A firmeza é pela fé, não por mérito próprio.",
       "feedbackWrong": {
-        "a": "Não é força própria; é fé.",
-        "b": "Não é sorte; é fé."
+        "b": "Não é sorte; é fé.",
+        "c": "Não é força própria; é fé."
       },
       "hint": "Veja o meio da firmeza.",
       "learningObjective": "Lembrar o meio da firmeza do enxerto.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Só bondade, nunca severidade"
+          "text": "Deus indiferente aos ramos"
         },
         {
           "id": "c",
-          "text": "Deus indiferente aos ramos"
+          "text": "Só bondade, nunca severidade"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "a bondade e a severidade de Deus",
       "feedbackCorrect": "Paulo manda observar os dois lados do caráter de Deus.",
       "feedbackWrong": {
-        "b": "Há também severidade para com os que caíram.",
-        "c": "Deus age com bondade e severidade."
+        "b": "Deus age com bondade e severidade.",
+        "c": "Há também severidade para com os que caíram."
       },
       "hint": "Veja o que se deve observar.",
       "learningObjective": "Ligar 11:22 à bondade e severidade.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "Certo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tema"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "você, porém, está firme pela fé",
       "feedbackCorrect": "\"Porém\" separa incredulidade e firmeza pela fé.",
       "feedbackWrong": {
-        "b": "\"Certo\" confirma a causa; o contraste vem depois.",
-        "c": "\"Tema\" é o comando; não marca o contraste."
+        "a": "\"Certo\" confirma a causa; o contraste vem depois.",
+        "b": "\"Tema\" é o comando; não marca o contraste."
       },
       "hint": "Procure a conjunção depois de \"você\".",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O enxerto passa a sustentar a raiz"
+          "text": "A seiva não dá direito à glória"
         },
         {
           "id": "b",
-          "text": "Participar da seiva não autoriza gloriar-se contra os ramos"
+          "text": "O enxerto passa a sustentar a raiz"
         },
         {
           "id": "c",
-          "text": "Gloriar-se é o próximo passo da fé"
+          "text": "A raiz depende agora do gentio"
         },
         {
           "id": "d",
-          "text": "A raiz depende agora do gentio"
+          "text": "Gloriar-se é o próximo passo da fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não se glorie contra os ramos",
       "feedbackCorrect": "O privilégio do enxerto vem com humildade.",
       "feedbackWrong": {
-        "a": "11:18 diz o contrário: a raiz sustenta você.",
-        "c": "O texto proíbe a glória contra os ramos.",
-        "d": "A raiz sustenta o enxerto."
+        "b": "11:18 diz o contrário: a raiz sustenta você.",
+        "c": "A raiz sustenta o enxerto.",
+        "d": "O texto proíbe a glória contra os ramos."
       },
       "hint": "Veja o comando depois do enxerto.",
       "learningObjective": "Relacionar participação e humildade.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela firmeza; o cuidado de 11:21 fecha."
       },
-      "hint": "O tema e a soberba vêm antes do aviso de 11:21.",
+      "hint": "A fé sem soberba lembra os ramos naturais que Deus não poupou.",
       "learningObjective": "Compreender o avanço do aviso.",
       "evidence": [
         "Romanos 11:20–21"
@@ -579,35 +579,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Romanos 11:22, observe a bondade e a ___ de Deus.",
-      "prompt": "Em Romanos 11:22, observe a bondade e a ___ de Deus.",
-      "cue": "Em Romanos 11:22, observe a bondade e a ___ de Deus.",
+      "question": "Em Romanos 11:22, o que acontece a quem não permanece na bondade?",
+      "prompt": "Em Romanos 11:22, o que acontece a quem não permanece na bondade?",
+      "cue": "Em Romanos 11:22, o que acontece a quem não permanece na bondade?",
       "verseRef": "Romanos 11:22",
       "passageText": "Observe, portanto, a bondade e a severidade de Deus: para com os que caíram, houve severidade; mas, para contigo, a bondade de Deus, se nela permanecer; caso contrário, também você será cortado.",
-      "template": "Observe, portanto, a bondade e a ___ de Deus: para com os que caíram, houve severidade; mas, para contigo, a bondade de Deus, se nela permanecer; caso contrário, também você será cortado.",
+      "template": "Observe, portanto, a bondade e a severidade de Deus: para com os que caíram, houve severidade; mas, para contigo, a bondade de Deus, se nela permanecer; caso contrário, também você será ___.",
       "options": [
         {
           "id": "a",
-          "text": "indiferença"
+          "text": "louvado"
         },
         {
           "id": "b",
-          "text": "ausência"
+          "text": "cortado"
         },
         {
           "id": "c",
-          "text": "severidade"
+          "text": "poupado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a bondade e a severidade de Deus",
-      "feedbackCorrect": "Os dois lados aparecem juntos no texto.",
+      "feedbackCorrect": "Quem não permanece será cortado.",
       "feedbackWrong": {
-        "a": "Não é indiferença; é severidade.",
-        "b": "Deus não está ausente; há bondade e severidade."
+        "a": "Louvado não é o que o texto diz.",
+        "c": "Poupado não é o que o texto diz."
       },
-      "hint": "Veja o segundo substantivo do par.",
+      "hint": "Note o verbo sobre quem não permanece na bondade.",
       "learningObjective": "Lembrar o par bondade e severidade.",
       "evidence": [
         "Romanos 11:22"
@@ -636,11 +636,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Soberba como virtude"
+          "text": "Salvação pelas obras"
         },
         {
           "id": "b",
-          "text": "Salvação pelas obras"
+          "text": "Soberba como virtude"
         },
         {
           "id": "c",
@@ -652,8 +652,8 @@
       "evidenceSpan": "está firme pela fé",
       "feedbackCorrect": "Nos dois textos, a fé é o meio, não o orgulho.",
       "feedbackWrong": {
-        "a": "11:20 manda não se ensoberbecer.",
-        "b": "A firmeza e a salvação são pela fé."
+        "a": "A firmeza e a salvação são pela fé.",
+        "b": "11:20 manda não se ensoberbecer."
       },
       "hint": "Compare o papel da fé.",
       "learningObjective": "Relacionar firmeza e salvação pela fé.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "raiz que sustenta"
+          "text": "ramos"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "ramos"
+          "text": "raiz que sustenta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a raiz que sustenta você",
       "feedbackCorrect": "Quem sustenta é a raiz: o enxerto não se gloria.",
       "feedbackWrong": {
-        "b": "\"Se gloriar\" é o que se proíbe; o fundamento está na raiz.",
-        "c": "\"Ramos\" são contra quem não se deve gloriar."
+        "a": "\"Ramos\" são contra quem não se deve gloriar.",
+        "b": "\"Se gloriar\" é o que se proíbe; o fundamento está na raiz."
       },
       "hint": "Procure quem sustenta você.",
       "learningObjective": "Sustentar com o texto a humildade do enxerto.",
@@ -752,15 +752,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Nunca haverá reenxerto dos ramos naturais"
-        },
-        {
-          "id": "b",
           "text": "Pode desprezar Israel com segurança"
         },
         {
+          "id": "b",
+          "text": "Nunca haverá reenxerto dos ramos naturais"
+        },
+        {
           "id": "c",
-          "text": "Participa pela fé, sem soberba, sob bondade e severidade"
+          "text": "Fé sem soberba, sob bondade e severidade"
         },
         {
           "id": "d",
@@ -772,8 +772,8 @@
       "evidenceSpan": "está firme pela fé. Não se ensoberbeça, mas tema",
       "feedbackCorrect": "Fé, humildade e o caráter de Deus: a leitura do texto.",
       "feedbackWrong": {
-        "a": "11:23 fala do poder de enxertar novamente.",
-        "b": "11:18 proíbe gloriar-se contra os ramos.",
+        "a": "11:18 proíbe gloriar-se contra os ramos.",
+        "b": "11:23 fala do poder de enxertar novamente.",
         "d": "A raiz sustenta o enxerto."
       },
       "hint": "Una 11:18, 11:20 e 11:22–23.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pelo enxerto; o reenxerto fecha."
       },
-      "hint": "Siga 11:17 → 11:20 → 11:23.",
+      "hint": "Note como o enxerto dos gentios pede humildade e conversa com a bondade que reenxerta.",
       "learningObjective": "Ver o encadeamento da metáfora.",
       "evidence": [
         "Romanos 11:17",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecido"
+          "text": "desprezado"
         },
         {
           "id": "b",
-          "text": "enxertado"
+          "text": "esquecido"
         },
         {
           "id": "c",
-          "text": "desprezado"
+          "text": "enxertado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi enxertado entre eles",
       "feedbackCorrect": "O termo carrega a inclusão na oliveira.",
       "feedbackWrong": {
-        "a": "Não foi esquecido; foi enxertado.",
-        "c": "Não foi desprezado; foi enxertado."
+        "a": "Não foi desprezado; foi enxertado.",
+        "b": "Não foi esquecido; foi enxertado."
       },
       "hint": "Veja o verbo da inclusão.",
       "learningObjective": "Lembrar o termo da inclusão gentia.",
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "Permanecer sem soberba"
+          "text": "Cair é impossível"
         },
         {
           "id": "c",
-          "text": "Cair é impossível"
+          "text": "Permanecer sem soberba"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se nela permanecer; caso contrário, também você será cortado",
       "feedbackCorrect": "Os dois textos avisam quem se acha firme.",
       "feedbackWrong": {
         "a": "Há aviso claro para permanecer na bondade.",
-        "c": "Há aviso real de corte se não permanecer."
+        "b": "Há aviso real de corte se não permanecer."
       },
       "hint": "Compare o aviso a quem está firme.",
       "learningObjective": "Ligar o aviso de permanência em Paulo.",

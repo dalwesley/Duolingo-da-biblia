@@ -192,24 +192,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedro"
-        },
-        {
-          "id": "b",
           "text": "Mestre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Moisés"
+        },
+        {
+          "id": "c",
+          "text": "Pedro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Elias e Moisés",
       "feedbackCorrect": "Moisés aparece junto de Elias, e os dois conversam com Jesus.",
       "feedbackWrong": {
-        "a": "Pedro estava presente como discípulo, mas não é um dos dois personagens que apareceram.",
-        "b": "\"Mestre\" é como Pedro chama Jesus, não quem apareceu."
+        "a": "\"Mestre\" é como Pedro chama Jesus, não quem apareceu.",
+        "c": "Pedro estava presente como discípulo, mas não é um dos dois personagens que apareceram."
       },
       "hint": "Leia o início do versículo e identifique os dois que apareceram.",
       "learningObjective": "Reconhecer os personagens que apareceram com Jesus.",
@@ -232,7 +232,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficaram escuras como a noite."
+          "text": "Desapareceram diante dos discípulos."
         },
         {
           "id": "b",
@@ -240,7 +240,7 @@
         },
         {
           "id": "c",
-          "text": "Desapareceram diante dos discípulos."
+          "text": "Ficaram escuras como a noite."
         },
         {
           "id": "d",
@@ -252,9 +252,9 @@
       "evidenceSpan": "suas vestes tornaram-se resplandecentes, extremamente brancas",
       "feedbackCorrect": "O brilho das vestes é descrito como extraordinário, além do que qualquer lavandeiro poderia produzir.",
       "feedbackWrong": {
-        "a": "O versículo destaca o branco intenso das vestes, não uma aparência escura.",
+        "a": "As vestes não desaparecem; o texto descreve como ficaram.",
         "b": "Moisés aparece conversando com Jesus, mas o texto não diz que as roupas mudaram para as dele.",
-        "c": "As vestes não desaparecem; o texto descreve como ficaram."
+        "c": "O versículo destaca o branco intenso das vestes, não uma aparência escura."
       },
       "hint": "Observe a comparação que o versículo faz com a capacidade de um lavandeiro.",
       "learningObjective": "Observar a descrição da aparência de Jesus na transfiguração.",
@@ -322,24 +322,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Seis"
+          "text": "Três"
         },
         {
           "id": "b",
-          "text": "Quarenta"
+          "text": "Seis"
         },
         {
           "id": "c",
-          "text": "Três"
+          "text": "Quarenta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Seis dias depois",
       "feedbackCorrect": "A narrativa situa a transfiguração seis dias depois dos acontecimentos anteriores.",
       "feedbackWrong": {
-        "b": "O número quarenta não aparece na indicação de tempo desta cena.",
-        "c": "Releia a primeira expressão do versículo, que marca o intervalo de tempo."
+        "a": "Releia a primeira expressão do versículo, que marca o intervalo de tempo.",
+        "c": "O número quarenta não aparece na indicação de tempo desta cena."
       },
       "hint": "A resposta está nas primeiras palavras do versículo.",
       "learningObjective": "Identificar a indicação de tempo que abre a narrativa.",
@@ -370,24 +370,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma conversa entre discípulos"
-        },
-        {
-          "id": "b",
           "text": "Uma viagem para outra cidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma revelação sobre Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Uma conversa entre discípulos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este é o meu Filho amado",
       "feedbackCorrect": "A voz da nuvem revela aos discípulos quem é Jesus.",
       "feedbackWrong": {
-        "a": "A voz não apresenta uma conversa entre discípulos, mas uma declaração sobre Jesus.",
-        "b": "O contexto acontece no monte; a voz não anuncia uma viagem."
+        "a": "O contexto acontece no monte; a voz não anuncia uma viagem.",
+        "c": "A voz não apresenta uma conversa entre discípulos, mas uma declaração sobre Jesus."
       },
       "hint": "Observe o que a voz revela sobre a identidade de Jesus.",
       "learningObjective": "Relacionar a declaração da nuvem ao acontecimento testemunhado pelos discípulos.",
@@ -445,23 +445,23 @@
       "options": [
         {
           "id": "a",
-          "text": "uma nuvem"
+          "text": "a ele ouvi"
         },
         {
           "id": "b",
-          "text": "a ele ouvi"
+          "text": "uma nuvem"
         },
         {
           "id": "c",
           "text": "meu Filho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a ele ouvi",
       "feedbackCorrect": "A voz não apenas identifica Jesus; também ordena que os discípulos o ouçam.",
       "feedbackWrong": {
-        "a": "A nuvem compõe o cenário da revelação, mas não expressa a ordem.",
+        "b": "A nuvem compõe o cenário da revelação, mas não expressa a ordem.",
         "c": "A expressão identifica Jesus como Filho amado; a ordem vem depois."
       },
       "hint": "Procure no final do versículo a orientação dada aos discípulos.",
@@ -485,28 +485,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A proposta demonstrou que Pedro compreendeu tudo o que viu."
-        },
-        {
-          "id": "b",
           "text": "A proposta surgiu enquanto os discípulos estavam aterrorizados."
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A proposta interrompeu uma discussão entre Moisés e Elias."
+        },
+        {
+          "id": "c",
+          "text": "A proposta demonstrou que Pedro compreendeu tudo o que viu."
         },
         {
           "id": "d",
           "text": "A proposta foi feita depois que os discípulos perderam o medo."
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pois não sabia o que dizer, porque estavam aterrorizados.",
       "feedbackCorrect": "Marcos explica a fala de Pedro pelo estado de terror dos discípulos.",
       "feedbackWrong": {
-        "a": "Marcos afirma que Pedro não sabia o que dizer, não que compreendeu tudo.",
-        "c": "Moisés e Elias conversavam com Jesus, mas nenhuma discussão é mencionada.",
+        "b": "Moisés e Elias conversavam com Jesus, mas nenhuma discussão é mencionada.",
+        "c": "Marcos afirma que Pedro não sabia o que dizer, não que compreendeu tudo.",
         "d": "O texto não diz que o medo passou antes da proposta; afirma que estavam aterrorizados."
       },
       "hint": "Leia a explicação que vem logo depois da fala de Pedro.",
@@ -575,7 +575,7 @@
       "options": [
         {
           "id": "a",
-          "text": "depois"
+          "text": "senão"
         },
         {
           "id": "b",
@@ -583,7 +583,7 @@
         },
         {
           "id": "c",
-          "text": "senão"
+          "text": "depois"
         }
       ],
       "correctOptionId": "b",
@@ -591,8 +591,8 @@
       "evidenceSpan": "porque estavam aterrorizados",
       "feedbackCorrect": "A palavra introduz a razão apresentada por Marcos para a reação dos discípulos.",
       "feedbackWrong": {
-        "a": "O versículo não usa uma indicação de tempo para explicar a reação.",
-        "c": "Essa palavra aparece no versículo 8, em outro contexto da narrativa."
+        "a": "Essa palavra aparece no versículo 8, em outro contexto da narrativa.",
+        "c": "O versículo não usa uma indicação de tempo para explicar a reação."
       },
       "hint": "Procure a palavra que introduz o motivo do comportamento descrito.",
       "learningObjective": "Identificar o marcador que apresenta a causa da reação dos discípulos.",
@@ -627,11 +627,11 @@
         },
         {
           "id": "b",
-          "text": "Construir tendas no monte"
+          "text": "Aparições de profetas antigos"
         },
         {
           "id": "c",
-          "text": "Aparições de profetas antigos"
+          "text": "Construir tendas no monte"
         }
       ],
       "correctOptionId": "a",
@@ -639,8 +639,8 @@
       "evidenceSpan": "a ele ouvi",
       "feedbackCorrect": "Os dois textos destacam a importância de ouvir aquele que Deus apresenta ao seu povo.",
       "feedbackWrong": {
-        "b": "As tendas aparecem na fala de Pedro, mas não são a ponte entre esses textos.",
-        "c": "Moisés e Elias aparecem na cena, mas a ligação central é a ordem de ouvir."
+        "b": "Moisés e Elias aparecem na cena, mas a ligação central é a ordem de ouvir.",
+        "c": "As tendas aparecem na fala de Pedro, mas não são a ponte entre esses textos."
       },
       "hint": "Compare a ordem dada pela voz com a orientação de Moisés.",
       "learningObjective": "Relacionar a ordem de ouvir Jesus com a promessa de um profeta enviado por Deus.",
@@ -699,23 +699,23 @@
       "options": [
         {
           "id": "a",
-          "text": "senão Jesus"
+          "text": "ninguém"
         },
         {
           "id": "b",
-          "text": "ninguém"
+          "text": "senão Jesus"
         },
         {
           "id": "c",
           "text": "ao redor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não viram mais ninguém, senão Jesus, com eles",
       "feedbackCorrect": "Ao final da cena, somente Jesus permanece com os discípulos.",
       "feedbackWrong": {
-        "b": "Eles não viram mais ninguém, exceto um: Jesus.",
+        "a": "Eles não viram mais ninguém, exceto um: Jesus.",
         "c": "\"Ao redor\" é para onde olharam, não quem ficou."
       },
       "hint": "Observe a expressão que vem depois de 'não viram mais ninguém'.",
@@ -739,29 +739,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés e Elias recebem a mesma autoridade de Jesus."
+          "text": "Pedro compreende plenamente a revelação e passa a conduzir o grupo."
         },
         {
           "id": "b",
-          "text": "A nuvem revela que a experiência no monte deve ser repetida por todos."
-        },
-        {
-          "id": "c",
           "text": "Jesus é identificado como Filho amado e recebe a ordem de ser ouvido."
         },
         {
+          "id": "c",
+          "text": "Moisés e Elias recebem a mesma autoridade de Jesus."
+        },
+        {
           "id": "d",
-          "text": "Pedro compreende plenamente a revelação e passa a conduzir o grupo."
+          "text": "A nuvem revela que a experiência no monte deve ser repetida por todos."
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este é o meu Filho amado; a ele ouvi.",
       "feedbackCorrect": "A voz identifica Jesus e ordena que os discípulos o ouçam; o encerramento mantém o foco nele.",
       "feedbackWrong": {
-        "a": "A voz não iguala os três; identifica Jesus como Filho amado e manda ouvi-lo.",
-        "b": "O texto narra uma experiência específica, sem ordenar que todos a repitam.",
-        "d": "Marcos diz que Pedro não sabia o que dizer, não que passou a conduzir o grupo."
+        "a": "Marcos diz que Pedro não sabia o que dizer, não que passou a conduzir o grupo.",
+        "c": "A voz não iguala os três; identifica Jesus como Filho amado e manda ouvi-lo.",
+        "d": "O texto narra uma experiência específica, sem ordenar que todos a repitam."
       },
       "hint": "Considere tanto a declaração da voz quanto quem permanece no final.",
       "learningObjective": "Interpretar a centralidade e a autoridade de Jesus na transfiguração.",
@@ -829,24 +829,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amado"
+          "text": "aterrorizados"
         },
         {
           "id": "b",
-          "text": "resplandecentes"
+          "text": "amado"
         },
         {
           "id": "c",
-          "text": "aterrorizados"
+          "text": "resplandecentes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este é o meu Filho amado",
       "feedbackCorrect": "A voz identifica Jesus como o Filho amado, revelando sua relação singular com o Pai.",
       "feedbackWrong": {
-        "b": "Essa palavra descreve as vestes de Jesus, não sua relação com o Pai.",
-        "c": "Essa palavra descreve a reação dos discípulos, não a identidade de Jesus."
+        "a": "Essa palavra descreve a reação dos discípulos, não a identidade de Jesus.",
+        "c": "Essa palavra descreve as vestes de Jesus, não sua relação com o Pai."
       },
       "hint": "Procure a palavra que completa a declaração sobre o Filho.",
       "learningObjective": "Compreender o termo que expressa a identidade de Jesus na declaração divina.",
@@ -877,7 +877,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A voz da glória no monte"
+          "text": "O aparecimento de dois profetas"
         },
         {
           "id": "b",
@@ -885,16 +885,16 @@
         },
         {
           "id": "c",
-          "text": "O aparecimento de dois profetas"
+          "text": "A voz da glória no monte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dela saiu uma voz que dizia",
       "feedbackCorrect": "Pedro relembra a honra e a glória recebidas por Jesus e a voz que veio do céu no monte.",
       "feedbackWrong": {
-        "b": "As tendas aparecem na proposta de Pedro, mas não são o tema retomado em 2 Pedro.",
-        "c": "A ligação destacada por Pedro é a voz da glória, não apenas a aparição de Moisés e Elias."
+        "a": "A ligação destacada por Pedro é a voz da glória, não apenas a aparição de Moisés e Elias.",
+        "b": "As tendas aparecem na proposta de Pedro, mas não são o tema retomado em 2 Pedro."
       },
       "hint": "Observe qual acontecimento Pedro relembra ao falar da glória de Jesus.",
       "learningObjective": "Relacionar o testemunho da transfiguração em Marcos à lembrança de Pedro em sua carta.",

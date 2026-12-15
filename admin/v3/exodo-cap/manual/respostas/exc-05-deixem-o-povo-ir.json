@@ -187,7 +187,7 @@
         },
         {
           "id": "b",
-          "text": "Palha para os tijolos"
+          "text": "Palha ao povo"
         },
         {
           "id": "c",
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "true": "Releia: a mesma quantidade; não diminuirão nada."
       },
-      "hint": "O que acontece com a quantidade?",
+      "hint": "Note se a cota de tijolos cai ou permanece.",
       "learningObjective": "Compreender a lógica da opressão.",
       "evidence": [
         "Êxodo 5:8"
@@ -375,7 +375,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Agravar o trabalho para não ouvir palavras mentirosas"
+          "text": "Agravar o serviço para calar a fala"
         },
         {
           "id": "b",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pedido; a carga vem depois."
       },
-      "hint": "A rejeição vem antes da ordem aos capatazes.",
+      "hint": "Quem não conhece o Senhor agrava os tijolos.",
       "learningObjective": "Compreender o movimento da cena.",
       "evidence": [
         "Êxodo 5:1",
@@ -443,30 +443,30 @@
     {
       "difficulty": "caminhada",
       "type": "complete",
-      "question": "Em Êxodo 5:7, o que o povo deve ajuntar?",
+      "question": "Em Êxodo 5:7, o que se fabricava com a palha?",
       "verseRef": "Êxodo 5:7",
       "options": [
         {
           "id": "a",
-          "text": "ouro"
+          "text": "pães"
         },
         {
           "id": "b",
-          "text": "palha"
+          "text": "tijolos"
         },
         {
           "id": "c",
-          "text": "trigo"
+          "text": "cestos"
         }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "ajuntar a palha",
-      "feedbackCorrect": "Sem fornecimento, eles mesmos ajuntam a palha.",
+      "feedbackCorrect": "A palha servia para fazer tijolos.",
       "feedbackWrong": {
-        "a": "Não é ouro neste versículo.",
-        "c": "O texto fala de palha para tijolos."
+        "a": "O povo não fazia pão com essa palha.",
+        "c": "Não eram cestos: a palha era para os tijolos."
       },
-      "hint": "Material dos tijolos.",
+      "hint": "Note o produto que a palha ajudava a formar.",
       "learningObjective": "Lembrar o detalhe da nova ordem.",
       "evidence": [
         "Êxodo 5:7"
@@ -569,7 +569,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignorar o Senhor e oprimir mais quem pede liberdade"
+          "text": "Ignorar o Senhor e oprimir quem pede"
         },
         {
           "id": "b",
@@ -633,36 +633,36 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo; depois Salmo e Atos."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Note a recusa inicial e as memórias que a retomam depois.",
       "learningObjective": "Ver a opressão ecoar na Escritura."
     },
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em Êxodo 5:2, quem Faraó diz não conhecer?",
+      "question": "Em Êxodo 5:2, o que Faraó se recusa a ouvir?",
       "verseRef": "Êxodo 5:2",
       "options": [
         {
           "id": "a",
-          "text": "Moisés"
+          "text": "lei"
         },
         {
           "id": "b",
-          "text": "Arão"
+          "text": "promessa"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "voz"
         }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "Não conheço o Senhor",
-      "feedbackCorrect": "A crise é teológica: Não conheço o Senhor.",
+      "feedbackCorrect": "Faraó recusa ouvir a voz do pedido.",
       "feedbackWrong": {
-        "a": "Ele responde sobre o Senhor, não só sobre Moisés.",
-        "b": "Arão não é o objeto da frase."
+        "a": "Faraó não fala de lei: ele recusa ouvir o Senhor.",
+        "b": "Faraó não fala de promessa: ele recusa ouvir o Senhor."
       },
-      "hint": "Nome no centro da recusa.",
+      "hint": "Note o que ele se recusa a escutar.",
       "learningObjective": "Lembrar o termo teológico da cena.",
       "evidence": [
         "Êxodo 5:2"

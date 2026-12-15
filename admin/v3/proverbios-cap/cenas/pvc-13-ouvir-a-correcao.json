@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Preserva a sua alma"
-        },
-        {
-          "id": "b",
           "text": "Se arruína"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Gera só contendas"
+        },
+        {
+          "id": "c",
+          "text": "Preserva a sua alma"
         },
         {
           "id": "d",
           "text": "Ignora a instrução"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem controla a boca preserva a sua alma",
       "feedbackCorrect": "Controlar a boca preserva a alma.",
       "feedbackWrong": {
-        "b": "Arruinar-se é de quem abre demais os lábios.",
-        "c": "Contendas vêm da soberba em 13:10.",
+        "a": "Arruinar-se é de quem abre demais os lábios.",
+        "b": "Contendas vêm da soberba em 13:10.",
         "d": "Ignorar é do zombador."
       },
       "hint": "Resultado da primeira metade.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "contendas"
+          "text": "instrução"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "instrução"
+          "text": "contendas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A soberba apenas gera contendas",
       "feedbackCorrect": "A soberba apenas gera contendas.",
       "feedbackWrong": {
-        "b": "Sabedoria vem do conselho dos sábios.",
-        "c": "Instrução é o que o filho sábio ouve."
+        "a": "Instrução é o que o filho sábio ouve.",
+        "b": "Sabedoria vem do conselho dos sábios."
       },
       "hint": "Objeto de gera.",
       "learningObjective": "Lembrar o fruto da soberba.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir a instrução do pai"
+          "text": "Silêncio sem aprendizado"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Silêncio sem aprendizado"
+          "text": "Ouvir a instrução do pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O filho sábio ouve a instrução do pai",
       "feedbackCorrect": "Ouvir a instrução liga o versículo ao tema da cena.",
       "feedbackWrong": {
-        "b": "Zombar é o contraste negativo.",
-        "c": "Há escuta ativa do filho sábio."
+        "a": "Há escuta ativa do filho sábio.",
+        "b": "Zombar é o contraste negativo."
       },
       "hint": "Veja o que o filho sábio faz.",
       "learningObjective": "Ligar 13:1 à correção.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
           "text": "adiada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "coração"
+        },
+        {
+          "id": "c",
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas o desejo realizado é árvore de vida",
       "feedbackCorrect": "\"Mas\" introduz o desejo realizado.",
       "feedbackWrong": {
-        "b": "Adiada descreve a esperança.",
-        "c": "Coração é o que adoece."
+        "a": "Adiada descreve a esperança.",
+        "b": "Coração é o que adoece."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Note o giro da espera doente para a vida.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 13:12"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Espera adiada adoece; desejo cumprido é vida"
+          "text": "Espera adiada sempre fortalece"
         },
         {
           "id": "b",
-          "text": "Espera adiada sempre fortalece"
+          "text": "Não há diferença entre os dois"
         },
         {
           "id": "c",
@@ -510,19 +510,19 @@
         },
         {
           "id": "d",
-          "text": "Não há diferença entre os dois"
+          "text": "Espera adoece; desejo é vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o desejo realizado é árvore de vida",
       "feedbackCorrect": "O contraste une espera dolorosa e desejo que dá vida.",
       "feedbackWrong": {
-        "b": "O texto diz que adoece o coração.",
-        "c": "Desejo cumprido é árvore de vida.",
-        "d": "Há contraste claro."
+        "a": "O texto diz que adoece o coração.",
+        "b": "Há contraste claro.",
+        "c": "Desejo cumprido é árvore de vida."
       },
-      "hint": "Compare as duas metades.",
+      "hint": "Repare no coração doente e na árvore.",
       "learningObjective": "Relacionar esperança e desejo.",
       "evidence": [
         "Provérbios 13:12"
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pronto para ouvir"
+          "text": "Falar sem escuta"
         },
         {
           "id": "b",
@@ -646,16 +646,16 @@
         },
         {
           "id": "c",
-          "text": "Falar sem escuta"
+          "text": "Pronto para ouvir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O filho sábio ouve a instrução do pai",
       "feedbackCorrect": "Ouvir a instrução e ser pronto para ouvir se encontram.",
       "feedbackWrong": {
-        "b": "Zombar é o contraste negativo.",
-        "c": "Os dois textos valorizam a escuta."
+        "a": "Os dois textos valorizam a escuta.",
+        "b": "Zombar é o contraste negativo."
       },
       "hint": "Compare o valor de ouvir.",
       "learningObjective": "Cruzar instrução e prontidão para ouvir.",
@@ -715,24 +715,24 @@
       "options": [
         {
           "id": "a",
-          "text": "se arruína"
+          "text": "alma"
         },
         {
           "id": "b",
-          "text": "preserva"
+          "text": "se arruína"
         },
         {
           "id": "c",
-          "text": "alma"
+          "text": "preserva"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quem abre excessivamente os lábios se arruína",
       "feedbackCorrect": "Abrir demais os lábios leva à ruína.",
       "feedbackWrong": {
-        "b": "Preservar é de quem controla a boca.",
-        "c": "Alma é o que se preserva ao controlar."
+        "a": "Alma é o que se preserva ao controlar.",
+        "c": "Preservar é de quem controla a boca."
       },
       "hint": "Resultado da segunda metade.",
       "learningObjective": "Sustentar o risco da boca aberta.",
@@ -755,29 +755,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir correção e esperar bem são caminhos de sabedoria"
-        },
-        {
-          "id": "b",
-          "text": "Zombar da repreensão é sabedoria madura"
-        },
-        {
-          "id": "c",
           "text": "Soberba elimina contendas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Esperança adiada nunca afeta o coração"
+        },
+        {
+          "id": "c",
+          "text": "Ouvir correção e esperar bem é sábio"
+        },
+        {
+          "id": "d",
+          "text": "Zombar da repreensão é sabedoria madura"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O filho sábio ouve a instrução do pai",
       "feedbackCorrect": "Ouvir, controlar a boca e esperar bem percorrem o capítulo.",
       "feedbackWrong": {
-        "b": "13:1 condena o zombador.",
-        "c": "13:10 diz que soberba gera contendas.",
-        "d": "13:12 diz que adoece o coração."
+        "a": "13:10 diz que soberba gera contendas.",
+        "b": "13:12 diz que adoece o coração.",
+        "d": "13:1 condena o zombador."
       },
       "hint": "Una ouvir e desejo cumprido.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -847,7 +847,7 @@
       "options": [
         {
           "id": "a",
-          "text": "adoecer"
+          "text": "ouve"
         },
         {
           "id": "b",
@@ -855,16 +855,16 @@
         },
         {
           "id": "c",
-          "text": "ouve"
+          "text": "adoecer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A esperança adiada faz adoecer o coração",
       "feedbackCorrect": "\"Adoecer\" carrega o peso da espera prolongada.",
       "feedbackWrong": {
-        "b": "Preservar é de quem controla a boca.",
-        "c": "Ouvir é do filho sábio."
+        "a": "Ouvir é do filho sábio.",
+        "b": "Preservar é de quem controla a boca."
       },
       "hint": "Verbo após \"faz\".",
       "learningObjective": "Lembrar o efeito da espera adiada.",
@@ -895,23 +895,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Árvore plantada e fruto"
+          "text": "Espera como ruína eterna"
         },
         {
           "id": "b",
-          "text": "Espera como ruína eterna"
+          "text": "Árvore plantada e fruto"
         },
         {
           "id": "c",
           "text": "Desejo sem vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o desejo realizado é árvore de vida",
       "feedbackCorrect": "Árvore de vida e árvore plantada falam de fruto e vida.",
       "feedbackWrong": {
-        "b": "Há também desejo realizado que dá vida.",
+        "a": "Há também desejo realizado que dá vida.",
         "c": "O texto chama o desejo de árvore de vida."
       },
       "hint": "Compare a imagem da árvore.",

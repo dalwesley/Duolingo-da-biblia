@@ -204,7 +204,7 @@
       "options": [
         {
           "id": "a",
-          "text": "parar"
+          "text": "Orem"
         },
         {
           "id": "b",
@@ -212,16 +212,16 @@
         },
         {
           "id": "c",
-          "text": "Orem"
+          "text": "parar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Orem sem parar",
       "feedbackCorrect": "A ordem é orar sem parar.",
       "feedbackWrong": {
-        "a": "Parar é o que não se faz; o verbo é outro.",
-        "b": "Sem acompanha o verbo, não é a ação."
+        "b": "Sem acompanha o verbo, não é a ação.",
+        "c": "Parar é o que não se faz; o verbo é outro."
       },
       "hint": "Toque o verbo do versículo.",
       "learningObjective": "Identificar a oração.",
@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Amparem os fracos"
-        },
-        {
-          "id": "b",
-          "text": "Apaguem o Espírito"
-        },
-        {
-          "id": "c",
           "text": "Retribuam mal"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Amparem os fracos"
+        },
+        {
+          "id": "c",
           "text": "Ignorem os fracos"
+        },
+        {
+          "id": "d",
+          "text": "Apaguem o Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "amparem os fracos",
       "feedbackCorrect": "Amparem.",
       "feedbackWrong": {
-        "b": "Proibido em 5:19.",
-        "c": "Proibido em 5:15.",
-        "d": "É amparar."
+        "a": "Proibido em 5:15.",
+        "c": "É amparar.",
+        "d": "Proibido em 5:19."
       },
       "hint": "Leia a lista.",
       "learningObjective": "Observar o cuidado.",
@@ -334,24 +334,24 @@
       "options": [
         {
           "id": "a",
-          "text": "altar"
+          "text": "Espírito"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "Altar"
         },
         {
           "id": "c",
-          "text": "Espírito"
+          "text": "Templo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não apagueis o Espírito",
       "feedbackCorrect": "Não apagar o Espírito.",
       "feedbackWrong": {
-        "a": "Não é altar.",
-        "b": "Não é templo."
+        "b": "Não é Altar.",
+        "c": "Não é Templo."
       },
       "hint": "Veja o objeto.",
       "learningObjective": "Lembrar o Espírito.",
@@ -382,24 +382,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só queixa"
-        },
-        {
-          "id": "b",
           "text": "Graças nunca"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Graças em tudo"
+        },
+        {
+          "id": "c",
+          "text": "Só queixa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Em tudo, dai graças, pois esta é a vontade de Deus",
       "feedbackCorrect": "Vontade = graças.",
       "feedbackWrong": {
-        "a": "É dar graças.",
-        "b": "É em tudo."
+        "a": "É em tudo.",
+        "c": "É dar graças."
       },
       "hint": "Una graças e vontade.",
       "learningObjective": "Ligar à vontade.",
@@ -457,7 +457,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pelo contrário"
+          "text": "cuidado"
         },
         {
           "id": "b",
@@ -465,16 +465,16 @@
         },
         {
           "id": "c",
-          "text": "cuidado"
+          "text": "pelo contrário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pelo contrário, busquem sempre o bem",
       "feedbackCorrect": "Pelo contrário introduz o bem.",
       "feedbackWrong": {
-        "b": "É o alcance.",
-        "c": "É o aviso."
+        "a": "É o aviso.",
+        "b": "É o alcance."
       },
       "hint": "Procure a expressão.",
       "learningObjective": "Reconhecer o marcador.",
@@ -497,29 +497,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Dar graças em tudo é a vontade de Deus em Cristo"
+          "text": "A vontade de Deus é só queixar"
         },
         {
           "id": "b",
-          "text": "A vontade de Deus cancela a oração"
-        },
-        {
-          "id": "c",
           "text": "A vontade de Deus ignora a gratidão"
         },
         {
+          "id": "c",
+          "text": "Dar graças em tudo é a vontade"
+        },
+        {
           "id": "d",
-          "text": "A vontade de Deus é só queixar"
+          "text": "A vontade de Deus cancela a oração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois esta é a vontade de Deus em Cristo Jesus para vocês",
       "feedbackCorrect": "Pois liga graças à vontade.",
       "feedbackWrong": {
-        "b": "Há orar sem parar.",
-        "c": "É a vontade.",
-        "d": "É dar graças."
+        "a": "É dar graças.",
+        "b": "É a vontade.",
+        "d": "Há orar sem parar."
       },
       "hint": "Veja o pois.",
       "learningObjective": "Relacionar graças e vontade.",
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pelos líderes."
       },
-      "hint": "Siga honra → cuidado → tríade.",
+      "hint": "Quem é estimado também ampara e agradece.",
       "learningObjective": "Compreender o movimento.",
       "evidence": [
         "1 Tessalonicenses 5:12–14"
@@ -587,7 +587,7 @@
       "options": [
         {
           "id": "a",
-          "text": "bem"
+          "text": "mal"
         },
         {
           "id": "b",
@@ -595,16 +595,16 @@
         },
         {
           "id": "c",
-          "text": "mal"
+          "text": "bem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "busquem sempre o bem",
       "feedbackCorrect": "O bem.",
       "feedbackWrong": {
-        "b": "Não é medo.",
-        "c": "É o oposto."
+        "a": "É o oposto.",
+        "b": "Não é medo."
       },
       "hint": "Veja o alvo.",
       "learningObjective": "Lembrar o bem.",
@@ -635,23 +635,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Graças em tudo"
+          "text": "Silêncio a Deus"
         },
         {
           "id": "b",
-          "text": "Silêncio a Deus"
+          "text": "Graças em tudo"
         },
         {
           "id": "c",
           "text": "Graças só no culto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Em tudo, dai graças",
       "feedbackCorrect": "Gratidão constante.",
       "feedbackWrong": {
-        "b": "Há dar graças.",
+        "a": "Há dar graças.",
         "c": "É em tudo."
       },
       "hint": "Compare em tudo.",
@@ -715,11 +715,11 @@
         },
         {
           "id": "b",
-          "text": "Examinai"
+          "text": "todas"
         },
         {
           "id": "c",
-          "text": "todas"
+          "text": "Examinai"
         }
       ],
       "correctOptionId": "a",
@@ -727,8 +727,8 @@
       "evidenceSpan": "retende o que é bom",
       "feedbackCorrect": "Depois de examinar tudo, retém-se o que é bom.",
       "feedbackWrong": {
-        "b": "Examinai é o primeiro passo, não o que se retém.",
-        "c": "Todas as coisas se examinam; o retido é outro."
+        "b": "Todas as coisas se examinam; o retido é outro.",
+        "c": "Examinai é o primeiro passo, não o que se retém."
       },
       "hint": "Toque o adjetivo do que permanece.",
       "learningObjective": "Sustentar o bem.",
@@ -751,19 +751,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Comunidade vigilante: honra, cuidado, gratidão e discernimento"
+          "text": "Honra, cuidado, graças e exame"
         },
         {
           "id": "b",
-          "text": "Retribuir mal por mal"
-        },
-        {
-          "id": "c",
           "text": "Aceitar tudo sem examinar"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Igreja sem líderes nem cuidado"
+        },
+        {
+          "id": "d",
+          "text": "Retribuir mal por mal"
         }
       ],
       "correctOptionId": "a",
@@ -771,9 +771,9 @@
       "evidenceSpan": "Em tudo, dai graças, pois esta é a vontade de Deus",
       "feedbackCorrect": "Vida comunitária e vontade de Deus.",
       "feedbackWrong": {
-        "b": "Há o contrário.",
-        "c": "Há examinar.",
-        "d": "Há apreço aos líderes."
+        "b": "Há examinar.",
+        "c": "Há apreço aos líderes.",
+        "d": "Há o contrário."
       },
       "hint": "Una a tríade e o examinar.",
       "learningObjective": "Escolher a leitura.",
@@ -845,20 +845,20 @@
         },
         {
           "id": "b",
-          "text": "dúvida"
+          "text": "vontade"
         },
         {
           "id": "c",
-          "text": "vontade"
+          "text": "dúvida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esta é a vontade de Deus",
       "feedbackCorrect": "Vontade de Deus.",
       "feedbackWrong": {
         "a": "Não é ira.",
-        "b": "Não é dúvida."
+        "c": "Não é dúvida."
       },
       "hint": "Veja o que é.",
       "learningObjective": "Lembrar o termo.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ansiedade no comando"
+          "text": "Silêncio forçado"
         },
         {
           "id": "b",
-          "text": "Alegria e oração"
+          "text": "Ansiedade no comando"
         },
         {
           "id": "c",
-          "text": "Silêncio forçado"
+          "text": "Alegria e oração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Regozijem-se sempre. Orem sem parar",
       "feedbackCorrect": "Alegria e oração constantes.",
       "feedbackWrong": {
-        "a": "Há alegria e oração.",
-        "c": "Há orar."
+        "a": "Há orar.",
+        "b": "Há alegria e oração."
       },
       "hint": "Nomeie a ponte entre os dois textos.",
       "learningObjective": "Ligar a tríade.",

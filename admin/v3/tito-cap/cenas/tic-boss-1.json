@@ -225,24 +225,24 @@
       "options": [
         {
           "id": "a",
-          "text": "testemunho"
+          "text": "Portanto"
         },
         {
           "id": "b",
-          "text": "sadios na fé"
+          "text": "testemunho"
         },
         {
           "id": "c",
-          "text": "Portanto"
+          "text": "sadios na fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que estejam sadios na fé",
       "feedbackCorrect": "O alvo é a saúde da fé.",
       "feedbackWrong": {
-        "a": "Testemunho abre o versículo.",
-        "c": "Portanto introduz a ordem."
+        "a": "Portanto introduz a ordem.",
+        "b": "Testemunho abre o versículo."
       },
       "hint": "Procure o para que.",
       "learningObjective": "Identificar o alvo da repreensão.",
@@ -265,31 +265,31 @@
       "options": [
         {
           "id": "a",
-          "text": "O que nega a Deus pelas obras"
-        },
-        {
-          "id": "b",
-          "text": "O que é adequado à sã doutrina"
-        },
-        {
-          "id": "c",
           "text": "O que difama a palavra"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O que nega a Deus pelas obras"
+        },
+        {
+          "id": "c",
           "text": "Fábulas judaicas"
+        },
+        {
+          "id": "d",
+          "text": "O que é adequado à sã doutrina"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "fale o que é adequado à sã doutrina",
       "feedbackCorrect": "A ordem é falar o adequado.",
       "feedbackWrong": {
-        "a": "Isso é o problema de 1:16.",
-        "c": "O texto protege a palavra.",
-        "d": "Fábulas devem ser evitadas."
+        "a": "O texto protege a palavra.",
+        "b": "Isso é o problema de 1:16.",
+        "c": "Fábulas devem ser evitadas."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "O porém separa Tito dos que falam mal.",
       "learningObjective": "Registrar a ordem sobre a doutrina.",
       "evidence": [
         "Tito 2:1"
@@ -374,7 +374,7 @@
         "a": "É doutrina.",
         "c": "Não é riqueza."
       },
-      "hint": "O que se embeleza?",
+      "hint": "Não é o que se furta; é o que a fidelidade honra.",
       "learningObjective": "Lembrar doutrina.",
       "evidence": [
         "Tito 2:10"
@@ -407,20 +407,20 @@
         },
         {
           "id": "b",
-          "text": "Dano e ganância no ensino"
+          "text": "Ensino sem efeito"
         },
         {
           "id": "c",
-          "text": "Ensino sem efeito"
+          "text": "Dano e ganância no ensino"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ensinando coisas que não devem, por avareza",
       "feedbackCorrect": "O transtorno vem ligado à avareza.",
       "feedbackWrong": {
         "a": "Há transtorno, não fortalecimento.",
-        "c": "Há efeito: casas transtornadas."
+        "b": "Há efeito: casas transtornadas."
       },
       "hint": "Veja o dano e o motivo.",
       "learningObjective": "Ligar ao dano do falso ensino.",
@@ -443,7 +443,7 @@
       "options": [
         {
           "id": "a",
-          "text": "donas de casa"
+          "text": "sensatas"
         },
         {
           "id": "b",
@@ -451,7 +451,7 @@
         },
         {
           "id": "c",
-          "text": "sensatas"
+          "text": "donas de casa"
         }
       ],
       "correctOptionId": "b",
@@ -459,10 +459,10 @@
       "evidenceSpan": "para que a palavra de Deus não seja difamada",
       "feedbackCorrect": "O alvo é proteger a palavra.",
       "feedbackWrong": {
-        "a": "Papel, não o que se difama.",
-        "c": "Qualidade, não o risco."
+        "a": "Qualidade, não o risco.",
+        "c": "Papel, não o que se difama."
       },
-      "hint": "Procure o fim do versículo.",
+      "hint": "Maridos, casa e bondade protegem algo sagrado.",
       "learningObjective": "Identificar a palavra de Deus.",
       "evidence": [
         "Tito 2:5"
@@ -566,20 +566,20 @@
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "lavar"
         },
         {
           "id": "c",
-          "text": "lavar"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas segundo a sua misericórdia",
       "feedbackCorrect": "Mas vira das obras para a misericórdia.",
       "feedbackWrong": {
         "a": "Espírito regenera.",
-        "c": "Lavar é o meio."
+        "b": "Lavar é o meio."
       },
       "hint": "Procure o conector da oposição.",
       "learningObjective": "Reconhecer o contraste.",
@@ -602,7 +602,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O rigor existe só para humilhar"
+          "text": "O fim é espalhar fábulas"
         },
         {
           "id": "b",
@@ -610,21 +610,21 @@
         },
         {
           "id": "c",
-          "text": "O fim é espalhar fábulas"
+          "text": "O rigor visa a fé sadia"
         },
         {
           "id": "d",
-          "text": "O rigor serve para que estejam sadios na fé"
+          "text": "O rigor existe só para humilhar"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que estejam sadios na fé",
       "feedbackCorrect": "O para que define o alvo.",
       "feedbackWrong": {
-        "a": "Há propósito pastoral.",
+        "a": "Fábulas devem ser evitadas.",
         "b": "O texto declara o propósito.",
-        "c": "Fábulas devem ser evitadas."
+        "d": "Há propósito pastoral."
       },
       "hint": "Olhe o para que.",
       "learningObjective": "Relacionar rigor e saúde da fé.",
@@ -692,7 +692,7 @@
       "options": [
         {
           "id": "a",
-          "text": "indiferentes"
+          "text": "orgulhosos"
         },
         {
           "id": "b",
@@ -700,7 +700,7 @@
         },
         {
           "id": "c",
-          "text": "orgulhosos"
+          "text": "indiferentes"
         }
       ],
       "correctOptionId": "b",
@@ -708,10 +708,10 @@
       "evidenceSpan": "para que estejam sadios na fé",
       "feedbackCorrect": "Saúde da fé é o alvo.",
       "feedbackWrong": {
-        "a": "Não é indiferença.",
-        "c": "Não é orgulho."
+        "a": "Não é orgulho.",
+        "c": "Não é indiferença."
       },
-      "hint": "Qual adjetivo descreve a fé?",
+      "hint": "O testemunho cretense puxa uma correção dura.",
       "learningObjective": "Lembrar sadios.",
       "evidence": [
         "Tito 1:13"
@@ -781,7 +781,7 @@
       "options": [
         {
           "id": "a",
-          "text": "submissas"
+          "text": "para que"
         },
         {
           "id": "b",
@@ -789,16 +789,16 @@
         },
         {
           "id": "c",
-          "text": "para que"
+          "text": "submissas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que a palavra de Deus não seja difamada",
       "feedbackCorrect": "Para que introduz o propósito.",
       "feedbackWrong": {
-        "a": "Conduta, não marcador.",
-        "b": "Qualidade, não marcador."
+        "b": "Qualidade, não marcador.",
+        "c": "Conduta, não marcador."
       },
       "hint": "Procure o marcador de finalidade.",
       "learningObjective": "Reconhecer o propósito.",
@@ -844,7 +844,7 @@
       "feedbackWrong": {
         "default": "Siga: problema → calar → repreender."
       },
-      "hint": "O Portanto de 1:13 fecha.",
+      "hint": "Casas transtornadas exigem silêncio a serviço da saúde.",
       "learningObjective": "Ver o movimento à correção.",
       "evidence": [
         "Tito 1:10–13"
@@ -900,11 +900,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Reconhecem"
+          "text": "boa obra"
         },
         {
           "id": "b",
-          "text": "boa obra"
+          "text": "Reconhecem"
         },
         {
           "id": "c",
@@ -916,8 +916,8 @@
       "evidenceSpan": "o negam por suas obras",
       "feedbackCorrect": "As obras são o lugar da negação.",
       "feedbackWrong": {
-        "a": "É a confissão verbal.",
-        "b": "Fala da reprovação final."
+        "a": "Fala da reprovação final.",
+        "b": "É a confissão verbal."
       },
       "hint": "Procure o que as obras fazem.",
       "learningObjective": "Sustentar obras que negam.",
@@ -944,25 +944,25 @@
         },
         {
           "id": "b",
-          "text": "Doutrina sem efeito na vida"
+          "text": "Obras compram a misericórdia"
         },
         {
           "id": "c",
-          "text": "Misericórdia salva; doutrina e conduta respondem"
+          "text": "Doutrina sem efeito na vida"
         },
         {
           "id": "d",
-          "text": "Obras compram a misericórdia"
+          "text": "Misericórdia salva; a vida responde"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "mas segundo a sua misericórdia, ele nos salvou",
       "feedbackCorrect": "Misericórdia, correção e conduta cabem juntos.",
       "feedbackWrong": {
         "a": "Há para que em 1:13.",
-        "b": "Tito 2 liga doutrina e vida.",
-        "d": "O texto nega as obras como meio."
+        "b": "O texto nega as obras como meio.",
+        "c": "Tito 2 liga doutrina e vida."
       },
       "hint": "Una 1:13, 2:10 e 3:5.",
       "learningObjective": "Escolher a interpretação do bloco.",
@@ -1053,7 +1053,7 @@
         "b": "Há amor, não indiferença.",
         "c": "Não é cobrança."
       },
-      "hint": "Qual palavra vem depois de segundo a sua?",
+      "hint": "O lavar e a renovação vêm do Espírito.",
       "learningObjective": "Lembrar misericórdia.",
       "evidence": [
         "Tito 3:5"
@@ -1086,20 +1086,20 @@
         },
         {
           "id": "b",
-          "text": "Ser exemplo"
+          "text": "Doutrina sem vida"
         },
         {
           "id": "c",
-          "text": "Doutrina sem vida"
+          "text": "Ser exemplo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seja um padrão de boas obras",
       "feedbackCorrect": "Nos dois textos, o líder deve ser exemplo.",
       "feedbackWrong": {
         "a": "O chamado é ser exemplo.",
-        "c": "Ambos unem doutrina e vida."
+        "b": "Ambos unem doutrina e vida."
       },
       "hint": "Compare padrão e exemplo.",
       "learningObjective": "Relacionar exemplo do líder.",
@@ -1123,7 +1123,7 @@
       "options": [
         {
           "id": "a",
-          "text": "toda a fidelidade"
+          "text": "embelezar a doutrina"
         },
         {
           "id": "b",
@@ -1131,16 +1131,16 @@
         },
         {
           "id": "c",
-          "text": "embelezar a doutrina"
+          "text": "toda a fidelidade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "possam embelezar a doutrina de Deus, nosso Salvador",
       "feedbackCorrect": "Embelezar nomeia o efeito.",
       "feedbackWrong": {
-        "a": "É o meio.",
-        "b": "É a conduta."
+        "b": "É a conduta.",
+        "c": "É o meio."
       },
       "hint": "Procure o verbo do propósito.",
       "learningObjective": "Sustentar o embelezamento.",

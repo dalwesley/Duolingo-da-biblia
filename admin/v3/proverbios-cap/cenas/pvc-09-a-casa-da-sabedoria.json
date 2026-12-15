@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "sete colunas"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "sete colunas"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "A Sabedoria edificou a sua casa",
       "feedbackCorrect": "Quem edifica é a Sabedoria.",
       "feedbackWrong": {
-        "b": "As colunas são o que ela lavrou.",
-        "c": "A casa é o que foi edificada."
+        "b": "A casa é o que foi edificada.",
+        "c": "As colunas são o que ela lavrou."
       },
       "hint": "Sujeito do verbo edificou.",
       "learningObjective": "Identificar quem edifica.",
@@ -245,15 +245,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Aos simples e aos que carecem de entendimento"
+          "text": "Aos simples e carentes"
         },
         {
           "id": "b",
-          "text": "Só aos já perfeitos"
+          "text": "Apenas aos escarnecedores"
         },
         {
           "id": "c",
-          "text": "Apenas aos escarnecedores"
+          "text": "Só aos já perfeitos"
         },
         {
           "id": "d",
@@ -265,8 +265,8 @@
       "evidenceSpan": "Venham os simples",
       "feedbackCorrect": "O convite é aos simples e aos que carecem de entendimento.",
       "feedbackWrong": {
-        "b": "Ela chama quem ainda carece.",
-        "c": "O escarnecedor aparece depois como aviso.",
+        "b": "O escarnecedor aparece depois como aviso.",
+        "c": "Ela chama quem ainda carece.",
         "d": "Não restringe a reis."
       },
       "hint": "Vocativo do convite.",
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "início"
+          "text": "estorvo"
         },
         {
           "id": "b",
-          "text": "fim"
+          "text": "início"
         },
         {
           "id": "c",
-          "text": "estorvo"
+          "text": "fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é o início da sabedoria",
       "feedbackCorrect": "O temor do Senhor é o início da sabedoria.",
       "feedbackWrong": {
-        "b": "Não é o fim; é o início.",
-        "c": "Não é estorvo; é início."
+        "a": "Não é estorvo; é início.",
+        "c": "Não é o fim; é o início."
       },
-      "hint": "Palavra após \"é o\".",
+      "hint": "Note o temor do Senhor junto da sabedoria.",
       "learningObjective": "Lembrar o papel do temor.",
       "evidence": [
         "Provérbios 9:10"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Convite só aos perfeitos"
-        },
-        {
-          "id": "b",
           "text": "Convite aos que podem voltar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Recusa aos simples"
+        },
+        {
+          "id": "c",
+          "text": "Convite só aos perfeitos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Venham os simples, voltem-se para cá",
       "feedbackCorrect": "O chamado aos simples liga o versículo ao convite da cena.",
       "feedbackWrong": {
-        "a": "Ela chama quem carece, não só os perfeitos.",
-        "c": "Há convite, não recusa."
+        "b": "Há convite, não recusa.",
+        "c": "Ela chama quem carece, não só os perfeitos."
       },
       "hint": "Veja a quem ela diz venham.",
       "learningObjective": "Ligar 9:4 ao convite.",
@@ -459,26 +459,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "anos"
         },
         {
           "id": "b",
-          "text": "dias"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "anos"
+          "text": "dias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque por meu intermédio se multiplicarão seus dias",
       "feedbackCorrect": "\"Porque\" liga o intermédio da sabedoria à multiplicação dos dias.",
       "feedbackWrong": {
-        "b": "\"Dias\" é o fruto; o marcador é Porque.",
-        "c": "\"Anos\" completa o fruto."
+        "a": "\"Anos\" completa o fruto.",
+        "c": "\"Dias\" é o fruto; o marcador é Porque."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Olhe o que liga o intermédio aos dias longos.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "Provérbios 9:11"
@@ -499,7 +499,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Corrigir o sábio gera amor; o zombador aborrece"
+          "text": "O sábio odeia quem o corrige"
         },
         {
           "id": "b",
@@ -507,23 +507,23 @@
         },
         {
           "id": "c",
-          "text": "O sábio odeia quem o corrige"
+          "text": "Não há diferença entre os dois"
         },
         {
           "id": "d",
-          "text": "Não há diferença entre os dois"
+          "text": "Corrigir o sábio gera amor; o zombador aborrece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "corrige o sábio, e ele te amará",
       "feedbackCorrect": "O contraste mostra respostas opostas à correção.",
       "feedbackWrong": {
+        "a": "O sábio ama quem corrige.",
         "b": "O zombador aborrece.",
-        "c": "O sábio ama quem corrige.",
-        "d": "O versículo distingue os dois."
+        "c": "O versículo distingue os dois."
       },
-      "hint": "Compare as duas metades do versículo.",
+      "hint": "Repare no zombador e no sábio sob a correção.",
       "learningObjective": "Relacionar correção e resposta.",
       "evidence": [
         "Provérbios 9:8"
@@ -591,24 +591,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amará"
+          "text": "zombara"
         },
         {
           "id": "b",
-          "text": "fugirá"
+          "text": "amará"
         },
         {
           "id": "c",
-          "text": "zombara"
+          "text": "fugirá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ele te amará",
       "feedbackCorrect": "\"Amará\" carrega a relação positiva do sábio com quem corrige.",
       "feedbackWrong": {
-        "b": "Ele não foge; ama.",
-        "c": "Zombar é do escarnecedor."
+        "a": "Zombar é do escarnecedor.",
+        "c": "Ele não foge; ama."
       },
       "hint": "Verbo no fim do versículo.",
       "learningObjective": "Lembrar a resposta do sábio.",
@@ -639,24 +639,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor inicia a sabedoria"
+          "text": "Sabedoria sem temor"
         },
         {
           "id": "b",
-          "text": "Temor como estorvo"
+          "text": "Temor inicia a sabedoria"
         },
         {
           "id": "c",
-          "text": "Sabedoria sem temor"
+          "text": "Temor como estorvo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O temor do Senhor é o início da sabedoria",
       "feedbackCorrect": "Os dois textos ligam temor do Senhor e início da sabedoria.",
       "feedbackWrong": {
-        "b": "O temor é início, não estorvo.",
-        "c": "Há ligação explícita com o temor."
+        "a": "Há ligação explícita com o temor.",
+        "c": "O temor é início, não estorvo."
       },
       "hint": "Compare o papel do temor.",
       "learningObjective": "Cruzar temor e sabedoria.",
@@ -716,23 +716,23 @@
       "options": [
         {
           "id": "a",
-          "text": "temor do Senhor"
+          "text": "Santo"
         },
         {
           "id": "b",
-          "text": "Santo"
+          "text": "temor do Senhor"
         },
         {
           "id": "c",
           "text": "discernimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O temor do Senhor é o início da sabedoria",
       "feedbackCorrect": "\"Temor do Senhor\" sustenta o início da sabedoria.",
       "feedbackWrong": {
-        "b": "\"Santo\" liga ao conhecimento; o início é o temor.",
+        "a": "\"Santo\" liga ao conhecimento; o início é o temor.",
         "c": "\"Discernimento\" é o fruto do conhecimento do Santo."
       },
       "hint": "Sujeito da primeira frase.",
@@ -756,7 +756,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Há convite de vida aos simples e aviso sobre o escarnecedor"
+          "text": "Repreender o escarnecedor sempre edifica"
         },
         {
           "id": "b",
@@ -764,20 +764,20 @@
         },
         {
           "id": "c",
-          "text": "Repreender o escarnecedor sempre edifica"
+          "text": "Convite ao simples e aviso ao escarnecedor"
         },
         {
           "id": "d",
           "text": "O temor do Senhor é irrelevante à sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Venham os simples, voltem-se para cá",
       "feedbackCorrect": "Convite, contraste com o escarnecedor e temor formam a leitura.",
       "feedbackWrong": {
+        "a": "9:7–8 alerta o contrário.",
         "b": "9:4 chama os simples.",
-        "c": "9:7–8 alerta o contrário.",
         "d": "9:10 chama o temor de início."
       },
       "hint": "Una convite, aviso e 9:10.",
@@ -849,24 +849,24 @@
       "options": [
         {
           "id": "a",
-          "text": "simples"
+          "text": "reis"
         },
         {
           "id": "b",
-          "text": "perfeitos"
+          "text": "simples"
         },
         {
           "id": "c",
-          "text": "reis"
+          "text": "perfeitos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Venham os simples",
       "feedbackCorrect": "\"Simples\" carrega o sentido teológico do convite aberto.",
       "feedbackWrong": {
-        "b": "Não chama perfeitos; chama simples.",
-        "c": "Não restringe a reis."
+        "a": "Não restringe a reis.",
+        "c": "Não chama perfeitos; chama simples."
       },
       "hint": "Vocativo após Venham.",
       "learningObjective": "Lembrar o termo dos convidados.",

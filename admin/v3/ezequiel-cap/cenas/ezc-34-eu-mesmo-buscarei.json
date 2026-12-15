@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma o ai."
       },
-      "hint": "Veja 34:2.",
+      "hint": "Note o lamento contra quem só se alimenta.",
       "learningObjective": "Identificar o ai.",
       "evidence": [
         "Ezequiel 34:2"
@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pastores"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "ovelhas"
+          "text": "pastores"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "ovelhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ai dos pastores de Israel que se apascentam a si mesmos",
       "feedbackCorrect": "Os pastores cuidam de si.",
       "feedbackWrong": {
-        "b": "São as abandonadas.",
-        "c": "Aparecem depois."
+        "a": "Aparecem depois.",
+        "c": "São as abandonadas."
       },
       "hint": "Procure o sujeito do ai.",
       "learningObjective": "Tocar os pastores.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O próprio Senhor"
-        },
-        {
-          "id": "b",
           "text": "Os pastores falhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "As feras do campo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O Faraó"
+        },
+        {
+          "id": "d",
+          "text": "O próprio Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Eis que eu mesmo buscarei as minhas ovelhas e as procurarei",
       "feedbackCorrect": "Deus mesmo busca.",
       "feedbackWrong": {
-        "b": "Deus está contra eles.",
-        "c": "As feras pastam as ovelhas.",
-        "d": "Não é Faraó."
+        "a": "Deus está contra eles.",
+        "b": "As feras pastam as ovelhas.",
+        "c": "Não é Faraó."
       },
       "hint": "Veja quem fala.",
       "learningObjective": "Reconhecer o pastor.",
@@ -330,11 +330,11 @@
         },
         {
           "id": "b",
-          "text": "venderei"
+          "text": "esquecerei"
         },
         {
           "id": "c",
-          "text": "esquecerei"
+          "text": "venderei"
         }
       ],
       "correctOptionId": "a",
@@ -342,10 +342,10 @@
       "evidenceSpan": "Eis que eu mesmo buscarei as minhas ovelhas",
       "feedbackCorrect": "A palavra é buscarei.",
       "feedbackWrong": {
-        "b": "Não é venderei.",
-        "c": "Não é esquecerei."
+        "b": "Não é esquecerei.",
+        "c": "Não é venderei."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note a ação que o dono assume sobre o rebanho.",
       "learningObjective": "Lembrar a ação.",
       "evidence": [
         "Ezequiel 34:11"
@@ -369,29 +369,29 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Pastores falham; Deus mesmo busca as ovelhas."
+        "text": "Pastores falham; o dono sai à procura das ovelhas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus mesmo busca"
-        },
-        {
-          "id": "b",
           "text": "Rede sobre Faraó"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cedro no Líbano"
+        },
+        {
+          "id": "c",
+          "text": "Deus mesmo busca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis que eu mesmo buscarei as minhas ovelhas",
       "feedbackCorrect": "O Senhor assume o pastoreio.",
       "feedbackWrong": {
-        "b": "Rede está em 32.",
-        "c": "Cedro está em 31."
+        "a": "Rede está em 32.",
+        "b": "Cedro está em 31."
       },
       "hint": "Compare quem busca.",
       "learningObjective": "Ligar ao contexto.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "O texto diz o contrário."
       },
-      "hint": "Veja 34:5.",
+      "hint": "Note o efeito da falta de quem conduz o rebanho.",
       "learningObjective": "Ver a dispersão.",
       "evidence": [
         "Ezequiel 34:5"
@@ -493,15 +493,15 @@
         },
         {
           "id": "b",
-          "text": "Pastores bastam e Deus se afasta"
+          "text": "Feras cuidam do rebanho"
         },
         {
           "id": "c",
-          "text": "Ovelhas pastoreiam os pastores"
+          "text": "Pastores bastam e Deus se afasta"
         },
         {
           "id": "d",
-          "text": "Feras cuidam do rebanho"
+          "text": "Ovelhas pastoreiam os pastores"
         }
       ],
       "correctOptionId": "a",
@@ -509,9 +509,9 @@
       "evidenceSpan": "Ai dos pastores de Israel que se apascentam a si mesmos",
       "feedbackCorrect": "O ai abre caminho para o Senhor buscar.",
       "feedbackWrong": {
-        "b": "Deus busca.",
-        "c": "Não é isso.",
-        "d": "As feras pastam as ovelhas."
+        "b": "As feras pastam as ovelhas.",
+        "c": "Deus busca.",
+        "d": "Não é isso."
       },
       "hint": "Una ai e buscarei.",
       "learningObjective": "Relacionar falha e busca.",
@@ -581,23 +581,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "nunca"
         },
         {
           "id": "b",
-          "text": "nunca"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "sem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Assim se dispersaram, pois não havia pastor",
       "feedbackCorrect": "A palavra é pois.",
       "feedbackWrong": {
-        "b": "Não é nunca.",
+        "a": "Não é nunca.",
         "c": "Não é sem."
       },
       "hint": "Veja a causa.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor é meu pastor"
+          "text": "Porta fechada"
         },
         {
           "id": "b",
-          "text": "Gogue de Magogue"
+          "text": "O Senhor é meu pastor"
         },
         {
           "id": "c",
-          "text": "Porta fechada"
+          "text": "Gogue de Magogue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que eu mesmo buscarei as minhas ovelhas",
       "feedbackCorrect": "Nos dois, o Senhor pastoreia.",
       "feedbackWrong": {
-        "b": "Gogue está em 38.",
-        "c": "Porta está em 44."
+        "a": "Porta está em 44.",
+        "c": "Gogue está em 38."
       },
       "hint": "Compare o pastor.",
       "learningObjective": "Relacionar ao Salmo.",
@@ -683,7 +683,7 @@
       "feedbackWrong": {
         "false": "O texto afirma a busca divina."
       },
-      "hint": "Veja 34:11.",
+      "hint": "Note quem sai atrás das que se espalharam e as tira de lá.",
       "learningObjective": "Confirmar a busca.",
       "evidence": [
         "Ezequiel 34:11–12"
@@ -704,24 +704,24 @@
       "options": [
         {
           "id": "a",
-          "text": "eu mesmo"
+          "text": "Senhor Deus"
         },
         {
           "id": "b",
-          "text": "ovelhas"
+          "text": "eu mesmo"
         },
         {
           "id": "c",
-          "text": "Senhor Deus"
+          "text": "ovelhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que eu mesmo buscarei as minhas ovelhas",
       "feedbackCorrect": "\"Eu mesmo\" marca a ação pessoal.",
       "feedbackWrong": {
-        "b": "São o objeto.",
-        "c": "É a fórmula."
+        "a": "É a fórmula.",
+        "c": "São o objeto."
       },
       "hint": "Procure a ênfase pessoal.",
       "learningObjective": "Tocar a ênfase.",
@@ -744,7 +744,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pastores falham; Deus mesmo busca o rebanho"
+          "text": "Deus deixa só os líderes"
         },
         {
           "id": "b",
@@ -752,21 +752,21 @@
         },
         {
           "id": "c",
-          "text": "Deus deixa só os líderes"
+          "text": "Ovelhas estavam seguras"
         },
         {
           "id": "d",
-          "text": "Ovelhas estavam seguras"
+          "text": "Deus busca o rebanho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Eis que eu mesmo buscarei as minhas ovelhas",
       "feedbackCorrect": "Falha humana e busca divina.",
       "feedbackWrong": {
+        "a": "Ele mesmo busca.",
         "b": "Há ai sobre eles.",
-        "c": "Ele mesmo busca.",
-        "d": "Estavam dispersas."
+        "c": "Estavam dispersas."
       },
       "hint": "Una ai e buscarei.",
       "learningObjective": "Escolher a interpretação.",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "contra"
+          "text": "sob"
         },
         {
           "id": "b",
-          "text": "com"
+          "text": "contra"
         },
         {
           "id": "c",
-          "text": "sob"
+          "text": "com"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que estou contra os pastores",
       "feedbackCorrect": "A palavra é contra.",
       "feedbackWrong": {
-        "b": "Não é com.",
-        "c": "Não é sob."
+        "a": "Não é sob.",
+        "c": "Não é com."
       },
       "hint": "Veja a posição de Deus.",
       "learningObjective": "Lembrar a oposição.",
@@ -885,7 +885,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Bom Pastor dá a vida"
+          "text": "Dia do Egito"
         },
         {
           "id": "b",
@@ -893,16 +893,16 @@
         },
         {
           "id": "c",
-          "text": "Dia do Egito"
+          "text": "Bom Pastor dá a vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis que eu mesmo buscarei as minhas ovelhas",
       "feedbackCorrect": "O Senhor pastoreia de verdade.",
       "feedbackWrong": {
-        "b": "Crocodilo está em 32.",
-        "c": "Dia está em 30."
+        "a": "Dia está em 30.",
+        "b": "Crocodilo está em 32."
       },
       "hint": "Compare o pastor.",
       "learningObjective": "Ligar a João.",

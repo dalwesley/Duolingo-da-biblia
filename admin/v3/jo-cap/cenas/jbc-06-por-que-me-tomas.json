@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "Se pequei"
+          "text": "Vigilante"
         },
         {
           "id": "c",
-          "text": "Vigilante"
+          "text": "Se pequei"
         }
       ],
       "correctOptionId": "a",
@@ -217,8 +217,8 @@
       "evidenceSpan": "Por que me tornaste um alvo",
       "feedbackCorrect": "A imagem dolorosa é clara: tornou-se um alvo.",
       "feedbackWrong": {
-        "b": "Abre a hipótese; o que ele se tornou é alvo.",
-        "c": "É o título de Deus; a imagem é o alvo."
+        "b": "É o título de Deus; a imagem é o alvo.",
+        "c": "Abre a hipótese; o que ele se tornou é alvo."
       },
       "hint": "Procure o objeto depois de \"tornaste\".",
       "learningObjective": "Identificar a imagem do alvo.",
@@ -249,11 +249,11 @@
         },
         {
           "id": "c",
-          "text": "Com festa na cidade"
+          "text": "Com anjos mensageiros"
         },
         {
           "id": "d",
-          "text": "Com anjos mensageiros"
+          "text": "Com festa na cidade"
         }
       ],
       "correctOptionId": "a",
@@ -262,8 +262,8 @@
       "feedbackCorrect": "O texto liga o assombro aos sonhos e às visões.",
       "feedbackWrong": {
         "b": "Não há ouro neste versículo.",
-        "c": "Não há festa aqui.",
-        "d": "O texto fala de sonhos e visões."
+        "c": "O texto fala de sonhos e visões.",
+        "d": "Não há festa aqui."
       },
       "hint": "Primeira parte do versículo.",
       "learningObjective": "Registrar o que inquieta o sono de Jó.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo título Vigilante; depois o alvo."
       },
-      "hint": "A pergunta do alvo vem depois do título.",
+      "hint": "O Vigilante dos homens é quem ouve a queixa de ser alvo.",
       "learningObjective": "Seguir a ordem literal de 7:20.",
       "evidence": [
         "Jó 7:20"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "olhar"
-        },
-        {
-          "id": "b",
           "text": "templo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ouro"
+        },
+        {
+          "id": "c",
+          "text": "olhar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não apartarás de mim o teu olhar",
       "feedbackCorrect": "O pedido é sobre o olhar que não se afasta.",
       "feedbackWrong": {
-        "b": "Não há templo neste versículo.",
-        "c": "O texto fala do olhar, não de ouro."
+        "a": "Não há templo neste versículo.",
+        "b": "O texto fala do olhar, não de ouro."
       },
       "hint": "Fim da primeira pergunta do versículo.",
       "learningObjective": "Lembrar a palavra do olhar divino.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dor do olhar que marca"
+          "text": "Silêncio absoluto"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Silêncio absoluto"
+          "text": "Dor do olhar que marca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por que me tornaste um alvo",
       "feedbackCorrect": "A imagem do alvo traduz a pergunta dolorosa a Deus.",
       "feedbackWrong": {
-        "b": "Não há festa neste clamor.",
-        "c": "Jó fala; não se cala."
+        "a": "Jó fala; não se cala.",
+        "b": "Não há festa neste clamor."
       },
       "hint": "Pense na imagem central do versículo.",
       "learningObjective": "Ligar o versículo ao clamor da cena.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Espera conforto na cama, mas é assombrado com sonhos"
-        },
-        {
-          "id": "b",
-          "text": "Dorme em paz e acorda curado"
-        },
-        {
-          "id": "c",
           "text": "A cama resolve toda a angústia"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Espera conforto na cama, mas é assombrado com sonhos"
+        },
+        {
+          "id": "c",
           "text": "Os sonhos trazem respostas claras de Deus"
+        },
+        {
+          "id": "d",
+          "text": "Dorme em paz e acorda curado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, me assombras com sonhos",
       "feedbackCorrect": "O \"Então\" marca o resultado: em vez de alívio, assombro.",
       "feedbackWrong": {
-        "b": "Não há cura no sono aqui.",
-        "c": "A cama não resolve; vem o assombro.",
-        "d": "O texto fala de inquietação, não de respostas claras."
+        "a": "A cama não resolve; vem o assombro.",
+        "c": "O texto fala de inquietação, não de respostas claras.",
+        "d": "Não há cura no sono aqui."
       },
       "hint": "Veja o que vem depois da esperança no leito.",
       "learningObjective": "Compreender a virada do conforto ao assombro.",
@@ -587,26 +587,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Nunca"
         },
         {
           "id": "b",
-          "text": "Nunca"
+          "text": "Então"
         },
         {
           "id": "c",
           "text": "Talvez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, me assombras com sonhos",
       "feedbackCorrect": "\"Então\" marca o resultado: o assombro no lugar do alívio.",
       "feedbackWrong": {
-        "b": "Não há \"Nunca\": o versículo abre com \"Então\".",
+        "a": "Não há \"Nunca\": o versículo abre com \"Então\".",
         "c": "O marcador da sequência é \"Então\"."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Olhe o que introduz o assombro noturno.",
       "learningObjective": "Lembrar o marcador de resultado.",
       "evidence": [
         "Jó 7:14"
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Que é o homem"
+          "text": "Trono dos ímpios"
         },
         {
           "id": "b",
-          "text": "Fuga do exame"
+          "text": "Que é o homem"
         },
         {
           "id": "c",
-          "text": "Trono dos ímpios"
+          "text": "Fuga do exame"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Que é o homem, para que tanto o estimes",
       "feedbackCorrect": "Os dois textos perguntam o que é o homem diante de Deus.",
       "feedbackWrong": {
-        "b": "Não é o paralelo: a pergunta comum é sobre o homem.",
-        "c": "Não há trono neste cruzamento."
+        "a": "Não há trono neste cruzamento.",
+        "c": "Não é o paralelo: a pergunta comum é sobre o homem."
       },
       "hint": "Compare a pergunta de abertura.",
       "learningObjective": "Cruzar a pergunta sobre o homem.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não me perdoas"
+          "text": "já não"
         },
         {
           "id": "b",
-          "text": "no pó"
+          "text": "não me perdoas"
         },
         {
           "id": "c",
-          "text": "já não"
+          "text": "no pó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por que não me perdoas a minha transgressão",
       "feedbackCorrect": "O pedido de perdão mostra que o diálogo com Deus continua.",
       "feedbackWrong": {
-        "b": "O pó é o destino; o pedido está em \"não me perdoas\".",
-        "c": "\"Já não\" fala da ausência; o clamor de perdão vem antes."
+        "a": "\"Já não\" fala da ausência; o clamor de perdão vem antes.",
+        "c": "O pó é o destino; o pedido está em \"não me perdoas\"."
       },
       "hint": "Começo do versículo.",
       "learningObjective": "Tocar a evidência do pedido de perdão.",
@@ -751,28 +751,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé pode gemer e perguntar a Deus sem calar a dor"
-        },
-        {
-          "id": "b",
           "text": "Jó prova que Deus é cruel por natureza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Perguntar a Deus é sempre pecado"
+        },
+        {
+          "id": "c",
+          "text": "Gemer e perguntar a Deus ainda é fé"
         },
         {
           "id": "d",
           "text": "Jó deixa de falar com Deus para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ó Vigilante dos homens",
       "feedbackCorrect": "O clamor vai a Deus: olhar, alvo e perdão.",
       "feedbackWrong": {
-        "b": "Jó pergunta; não fecha um veredito final.",
-        "c": "O livro deixa a pergunta chegar a Deus.",
+        "a": "Jó pergunta; não fecha um veredito final.",
+        "b": "O livro deixa a pergunta chegar a Deus.",
         "d": "Ele continua falando ao Vigilante."
       },
       "hint": "Una o título Vigilante ao pedido de perdão.",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vigilante"
+          "text": "Juiz"
         },
         {
           "id": "b",
@@ -852,16 +852,16 @@
         },
         {
           "id": "c",
-          "text": "Juiz"
+          "text": "Vigilante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ó Vigilante dos homens",
       "feedbackCorrect": "O termo teológico da cena é Vigilante.",
       "feedbackWrong": {
-        "b": "\"Pastor\" não aparece neste versículo.",
-        "c": "O título no texto é Vigilante."
+        "a": "O título no texto é Vigilante.",
+        "b": "\"Pastor\" não aparece neste versículo."
       },
       "hint": "Depois de \"ó\".",
       "learningObjective": "Lembrar o título que carrega a cena.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Até quando, Senhor"
+          "text": "Vitória fácil"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Vitória fácil"
+          "text": "Até quando, Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Até quando não apartarás de mim o teu olhar",
       "feedbackCorrect": "Os dois clamores perguntam \"até quando\" diante de Deus.",
       "feedbackWrong": {
-        "b": "Não há colheita neste paralelo.",
-        "c": "O tom é de espera dolorosa, não de vitória fácil."
+        "a": "O tom é de espera dolorosa, não de vitória fácil.",
+        "b": "Não há colheita neste paralelo."
       },
       "hint": "Compare a abertura \"Até quando\".",
       "learningObjective": "Cruzar o clamor do tempo que pesa.",

@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Diótrefes"
-        },
-        {
-          "id": "b",
           "text": "primazia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "igreja"
+        },
+        {
+          "id": "c",
+          "text": "Diótrefes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "deseja exercer a primazia entre eles",
       "feedbackCorrect": "Ele deseja a primazia.",
       "feedbackWrong": {
-        "a": "Diótrefes é quem deseja, não o que ele deseja.",
-        "c": "Igreja é o destinatário da carta."
+        "b": "Igreja é o destinatário da carta.",
+        "c": "Amor descreve Gaio no v.6."
       },
-      "hint": "Veja o que deseja exercer.",
+      "hint": "Note o contraste: ele não acolhe.",
       "learningObjective": "Identificar o desejo de Diótrefes.",
       "evidence": [
         "3 João 1:9"
@@ -249,24 +249,24 @@
         },
         {
           "id": "b",
-          "text": "Quem deseja só a primazia"
+          "text": "Aquele que pratica o bem"
         },
         {
           "id": "c",
-          "text": "Aquele que pratica o bem"
+          "text": "Quem deseja só a primazia"
         },
         {
           "id": "d",
           "text": "Aquele que pratica o mal"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Aquele que pratica o bem é procedente de Deus",
       "feedbackCorrect": "Praticar o bem marca a procedência de Deus.",
       "feedbackWrong": {
         "a": "Impedir é obra de Diótrefes.",
-        "b": "Primazia descreve Diótrefes.",
+        "c": "Primazia descreve Diótrefes.",
         "d": "Quem pratica o mal nunca viu a Deus."
       },
       "hint": "Leia a primeira metade do versículo.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece com devemos acolher."
       },
-      "hint": "O propósito fecha o versículo.",
+      "hint": "Siga a ação rumo ao motivo que a explica.",
       "learningObjective": "Seguir a ordem do v.8.",
       "evidence": [
         "3 João 1:8"
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Primazia sem acolher"
+          "text": "Cooperadores pelo acolher"
         },
         {
           "id": "b",
-          "text": "Cooperadores pelo acolher"
+          "text": "Primazia sem acolher"
         },
         {
           "id": "c",
           "text": "Imitar o mal"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cooperadores da verdade",
       "feedbackCorrect": "No contraste com Diótrefes, acolher faz cooperadores da verdade.",
       "feedbackWrong": {
-        "a": "Primazia descreve Diótrefes.",
+        "b": "Primazia descreve Diótrefes.",
         "c": "Devem imitar o bem."
       },
       "hint": "Veja o propósito do acolher.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "Não nos acolhe é o resultado."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a recusa diante da carta à igreja.",
       "learningObjective": "Ver a relação primazia-acolher.",
       "evidence": [
         "3 João 1:9"
@@ -498,19 +498,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Acolher faz cooperadores; primazia sem acolher imita o mal"
+          "text": "Acolher coopera; primazia imita o mal"
         },
         {
           "id": "b",
-          "text": "Praticar o mal ainda é de Deus"
-        },
-        {
-          "id": "c",
           "text": "Impedir o acolhimento é boa ação"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Primazia prova cooperação com a verdade"
+        },
+        {
+          "id": "d",
+          "text": "Praticar o mal ainda é de Deus"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "cooperadores da verdade",
       "feedbackCorrect": "Gaio e Diótrefes ilustram bem e mal no acolher.",
       "feedbackWrong": {
-        "b": "Quem pratica o mal nunca viu a Deus.",
-        "c": "Impedir é obra de Diótrefes.",
-        "d": "Primazia impede o acolher."
+        "b": "Impedir é obra de Diótrefes.",
+        "c": "Primazia impede o acolher.",
+        "d": "Quem pratica o mal nunca viu a Deus."
       },
       "hint": "Compare Gaio e Diótrefes.",
       "learningObjective": "Compreender o contraste.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "expulsa"
-        },
-        {
-          "id": "b",
           "text": "escreve"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "acolhe"
+        },
+        {
+          "id": "c",
+          "text": "expulsa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não nos acolhe",
       "feedbackCorrect": "A primazia vem junto com a recusa de acolher.",
       "feedbackWrong": {
-        "a": "Expulsando aparece no v.10, sobre outros.",
-        "b": "Escrevi é a ação de João no início."
+        "a": "Escrevi é a ação de João no início.",
+        "c": "Expulsando aparece no v.10, sobre outros."
       },
       "hint": "Veja o verbo no fim do versículo.",
       "learningObjective": "Lembrar o termo do conflito.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Acolher é cooperar"
-        },
-        {
-          "id": "b",
           "text": "Primazia na igreja"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Impedir os irmãos"
+        },
+        {
+          "id": "c",
+          "text": "Acolher é cooperar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "devemos acolher, a fim de que sejamos cooperadores da verdade",
       "feedbackCorrect": "Acolher os enviados liga-se a cooperar/receber a Cristo.",
       "feedbackWrong": {
-        "b": "Primazia descreve Diótrefes.",
-        "c": "Impedir é o mal."
+        "a": "Primazia descreve Diótrefes.",
+        "b": "Impedir é o mal."
       },
       "hint": "Compare o acolher dos enviados.",
       "learningObjective": "Ligar o acolhimento.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "imite"
-        },
-        {
-          "id": "b",
           "text": "Amado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pratica"
+        },
+        {
+          "id": "c",
+          "text": "imite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não imite o que é mau",
       "feedbackCorrect": "O texto manda não imitar o que é mau, e sim o que é bom.",
       "feedbackWrong": {
-        "b": "Amado é o vocativo, não a ação proibida.",
-        "c": "Pratica aparece depois; a ordem é não imitar o mau."
+        "a": "Amado é o vocativo, não a ação proibida.",
+        "b": "Pratica aparece depois; a ordem é não imitar o mau."
       },
       "hint": "Toque o verbo da proibição.",
       "learningObjective": "Sustentar o veredito.",
@@ -753,11 +753,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Cooperar com a verdade dispensa acolher"
+          "text": "Acolher e imitar o bem; recusar a primazia"
         },
         {
           "id": "b",
-          "text": "Acolher a verdade e imitar o bem; recusar a primazia que impede"
+          "text": "Primazia e impedir acolhimento são de Deus"
         },
         {
           "id": "c",
@@ -765,17 +765,17 @@
         },
         {
           "id": "d",
-          "text": "Primazia e impedir acolhimento são de Deus"
+          "text": "Cooperar com a verdade dispensa acolher"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não imite o que é mau, mas sim o que é bom",
       "feedbackCorrect": "Gaio, cooperação e imitar o bem formam o padrão.",
       "feedbackWrong": {
-        "a": "Acolher faz cooperadores.",
+        "b": "Diótrefes é o contraste negativo.",
         "c": "Quem pratica o mal nunca viu a Deus.",
-        "d": "Diótrefes é o contraste negativo."
+        "d": "Acolher faz cooperadores."
       },
       "hint": "Una o v.8 ao v.11.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -845,24 +845,24 @@
       "options": [
         {
           "id": "a",
-          "text": "acolher"
+          "text": "expulsar"
         },
         {
           "id": "b",
-          "text": "impedir"
+          "text": "acolher"
         },
         {
           "id": "c",
-          "text": "expulsar"
+          "text": "impedir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "devemos acolher",
       "feedbackCorrect": "O verbo do chamado é acolher.",
       "feedbackWrong": {
-        "b": "Impedir é obra de Diótrefes.",
-        "c": "Expulsar também é obra dele."
+        "a": "Expulsar também é obra dele.",
+        "c": "Impedir é obra de Diótrefes."
       },
       "hint": "É o verbo depois de devemos.",
       "learningObjective": "Lembrar o termo da parceria.",

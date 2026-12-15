@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vem"
+          "text": "Pedro"
         },
         {
           "id": "b",
-          "text": "Jesus"
+          "text": "Vem"
         },
         {
           "id": "c",
-          "text": "Pedro"
+          "text": "Jesus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Pedro, descendo do barco, andou sobre as águas",
       "feedbackCorrect": "Quem desce do barco e anda sobre as águas é Pedro.",
       "feedbackWrong": {
-        "a": "Vem é a ordem de Jesus, não quem desce do barco.",
-        "b": "Jesus é o destino de Pedro, não quem desce."
+        "b": "Vem é a ordem de Jesus, não quem desce do barco.",
+        "c": "Jesus é o destino de Pedro, não quem desce."
       },
       "hint": "Procure o nome de quem desce do barco.",
       "learningObjective": "Identificar quem desceu do barco e andou sobre as águas.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Já tinha chegado ao outro lado do mar"
+          "text": "Estava longe da terra, açoitado pelas ondas"
         },
         {
           "id": "b",
@@ -249,21 +249,21 @@
         },
         {
           "id": "c",
-          "text": "Estava longe da terra, açoitado pelas ondas"
+          "text": "Seguia com vento a favor e mar calmo"
         },
         {
           "id": "d",
-          "text": "Seguia com vento a favor e mar calmo"
+          "text": "Já tinha chegado ao outro lado do mar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "distante da terra, sendo açoitado pelas ondas",
       "feedbackCorrect": "O barco estava distante da terra e açoitado pelas ondas.",
       "feedbackWrong": {
-        "a": "O outro lado ainda não chegou. O barco segue longe da terra.",
         "b": "Os discípulos já tinham embarcado. A praia ficou para trás.",
-        "d": "O texto diz que o vento era contrário, não a favor."
+        "c": "O texto diz que o vento era contrário, não a favor.",
+        "d": "O outro lado ainda não chegou. O barco segue longe da terra."
       },
       "hint": "Leia onde o barco está e o que as ondas fazem.",
       "learningObjective": "Observar a situação do barco sob o vento contrário.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fantasma"
-        },
-        {
-          "id": "b",
           "text": "profeta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "anjo"
+        },
+        {
+          "id": "c",
+          "text": "fantasma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "É um fantasma!",
       "feedbackCorrect": "Eles disseram que era um fantasma e gritaram de medo.",
       "feedbackWrong": {
-        "b": "Eles não falam em profeta. Chamam o que veem de fantasma.",
-        "c": "O texto não fala em anjo. O grito deles é fantasma."
+        "a": "Eles não falam em profeta. Chamam o que veem de fantasma.",
+        "b": "O texto não fala em anjo. O grito deles é fantasma."
       },
       "hint": "Olhe a palavra entre aspas no meio do versículo.",
       "learningObjective": "Lembrar o que os discípulos disseram ao ver Jesus.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração solitária no monte"
+          "text": "Grito de medo no mar"
         },
         {
           "id": "b",
-          "text": "Adoração ao Filho de Deus"
+          "text": "Oração solitária no monte"
         },
         {
           "id": "c",
-          "text": "Grito de medo no mar"
+          "text": "Adoração ao Filho de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "subiu ao monte para orar sozinho",
       "feedbackCorrect": "Jesus sobe ao monte e ora sozinho, longe das multidões.",
       "feedbackWrong": {
-        "b": "A adoração só aparece no fim, depois do socorro no barco.",
-        "c": "O grito de medo vem depois, quando eles veem Jesus no mar."
+        "a": "O grito de medo vem depois, quando eles veem Jesus no mar.",
+        "c": "A adoração só aparece no fim, depois do socorro no barco."
       },
       "hint": "Veja o que Jesus foi fazer quando subiu.",
       "learningObjective": "Ligar a subida ao monte com a oração solitária de Jesus.",
@@ -458,20 +458,20 @@
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "bom ânimo"
         },
         {
           "id": "c",
-          "text": "bom ânimo"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus, porém, falou imediatamente",
       "feedbackCorrect": "Porém marca a virada do grito de medo para a voz de Jesus.",
       "feedbackWrong": {
         "a": "Sou eu é a identificação, não o marcador do contraste.",
-        "c": "Bom ânimo é o encorajamento, não a palavra de contraste."
+        "b": "Bom ânimo é o encorajamento, não a palavra de contraste."
       },
       "hint": "Procure a palavra curta entre o nome e o verbo falou.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na fala de Jesus.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus se identifica e anima quem gritou de medo"
+          "text": "Jesus confirma que viram um fantasma no mar"
         },
         {
           "id": "b",
-          "text": "Jesus manda o barco voltar até a praia"
-        },
-        {
-          "id": "c",
           "text": "Jesus se cala até o vento contrário cessar"
         },
         {
+          "id": "c",
+          "text": "Jesus se identifica e anima quem gritou de medo"
+        },
+        {
           "id": "d",
-          "text": "Jesus confirma que viram um fantasma no mar"
+          "text": "Jesus manda o barco voltar até a praia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus, porém, falou imediatamente",
       "feedbackCorrect": "Jesus responde ao medo com bom ânimo e com a palavra Sou eu.",
       "feedbackWrong": {
-        "b": "Não há ordem de voltar. Ele fala com quem está no barco.",
-        "c": "Ele não se cala. Fala imediatamente ao ouvir o grito.",
-        "d": "Ele não confirma o fantasma. Diz quem é e manda ter ânimo."
+        "a": "Ele não confirma o fantasma. Diz quem é e manda ter ânimo.",
+        "b": "Ele não se cala. Fala imediatamente ao ouvir o grito.",
+        "d": "Não há ordem de voltar. Ele fala com quem está no barco."
       },
       "hint": "Observe como Jesus responde ao susto dos discípulos.",
       "learningObjective": "Relacionar o grito dos discípulos com a resposta de Jesus.",
@@ -586,23 +586,23 @@
       "options": [
         {
           "id": "a",
-          "text": "depois"
+          "text": "imediatamente"
         },
         {
           "id": "b",
-          "text": "imediatamente"
+          "text": "depois"
         },
         {
           "id": "c",
           "text": "então"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "imediatamente, Jesus estendeu a mão",
       "feedbackCorrect": "A palavra mostra que Jesus age na hora, sem demora.",
       "feedbackWrong": {
-        "a": "Depois atrasaria o gesto. O texto marca a hora sem espera.",
+        "b": "Depois atrasaria o gesto. O texto marca a hora sem espera.",
         "c": "Então não está nesse versículo. A rapidez tem outra palavra."
       },
       "hint": "Olhe o advérbio logo no início da frase.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sou eu diante do medo"
-        },
-        {
-          "id": "b",
           "text": "Pedro anda sem nenhum medo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vento que cessa sozinho"
+        },
+        {
+          "id": "c",
+          "text": "Sou eu diante do medo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sou eu",
       "feedbackCorrect": "Nos dois textos, Jesus diz Sou eu a quem está aterrado.",
       "feedbackWrong": {
-        "b": "Andar sem medo não é a ponte. Os dois textos falam do susto e da voz de Jesus.",
-        "c": "O vento que cessa é outro momento. Aqui a ponte é a voz de Jesus."
+        "a": "Andar sem medo não é a ponte. Os dois textos falam do susto e da voz de Jesus.",
+        "b": "O vento que cessa é outro momento. Aqui a ponte é a voz de Jesus."
       },
       "hint": "Compare a frase com que Jesus responde ao susto.",
       "learningObjective": "Relacionar a voz de Jesus em Mateus com o relato de Marcos.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pouca fé"
+          "text": "por que"
         },
         {
           "id": "b",
-          "text": "estendeu a mão"
+          "text": "pouca fé"
         },
         {
           "id": "c",
-          "text": "por que"
+          "text": "estendeu a mão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus estendeu a mão, segurou-o",
       "feedbackCorrect": "Jesus estende a mão e, no mesmo instante, segura Pedro.",
       "feedbackWrong": {
-        "a": "Pouca fé é a palavra dita a Pedro, não o gesto que o segura.",
-        "c": "Por que abre a pergunta de Jesus, não descreve o gesto."
+        "a": "Por que abre a pergunta de Jesus, não descreve o gesto.",
+        "b": "Pouca fé é a palavra dita a Pedro, não o gesto que o segura."
       },
       "hint": "Procure a ação física de Jesus antes da fala.",
       "learningObjective": "Localizar o gesto que mostra Jesus segurando Pedro.",
@@ -754,11 +754,11 @@
         },
         {
           "id": "b",
-          "text": "Os discípulos já sabiam que aquele vulto era Jesus"
+          "text": "A mão de Jesus só vem depois da repreensão"
         },
         {
           "id": "c",
-          "text": "A mão de Jesus só vem depois da repreensão"
+          "text": "Os discípulos já sabiam que aquele vulto era Jesus"
         },
         {
           "id": "d",
@@ -770,8 +770,8 @@
       "evidenceSpan": "Jesus estendeu a mão, segurou-o",
       "feedbackCorrect": "O vento desperta o medo, e Jesus logo estende a mão e segura.",
       "feedbackWrong": {
-        "b": "Eles falam em fantasma e gritam. O reconhecimento não é imediato.",
-        "c": "A mão vem antes da fala. Ele segura Pedro e então fala da fé.",
+        "b": "A mão vem antes da fala. Ele segura Pedro e então fala da fé.",
+        "c": "Eles falam em fantasma e gritam. O reconhecimento não é imediato.",
         "d": "Jesus o chama de homem de pouca fé, porque houve dúvida."
       },
       "hint": "Compare cada leitura com o medo e com o gesto de Jesus.",
@@ -846,11 +846,11 @@
         },
         {
           "id": "b",
-          "text": "Servo"
+          "text": "Anjo"
         },
         {
           "id": "c",
-          "text": "Anjo"
+          "text": "Servo"
         }
       ],
       "correctOptionId": "a",
@@ -858,8 +858,8 @@
       "evidenceSpan": "és o Filho de Deus",
       "feedbackCorrect": "Eles adoram e confessam Jesus como o Filho de Deus.",
       "feedbackWrong": {
-        "b": "O texto não diz servo. A confissão é Filho de Deus.",
-        "c": "Eles não chamam Jesus de anjo. Dizem Filho de Deus."
+        "b": "Eles não chamam Jesus de anjo. Dizem Filho de Deus.",
+        "c": "O texto não diz servo. A confissão é Filho de Deus."
       },
       "hint": "Leia o título confessado no fim da frase.",
       "learningObjective": "Lembrar o título que os do barco confessam a Jesus.",
@@ -894,20 +894,20 @@
         },
         {
           "id": "b",
-          "text": "Repreensão sem nenhum socorro"
+          "text": "Mão que livra das águas"
         },
         {
           "id": "c",
-          "text": "Mão que livra das águas"
+          "text": "Repreensão sem nenhum socorro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Jesus estendeu a mão",
       "feedbackCorrect": "O salmo e o relato mostram mão estendida que livra das águas.",
       "feedbackWrong": {
         "a": "Quem clama não é vencido pelas águas. A mão livra.",
-        "b": "Jesus não fica só na repreensão. Ele estende a mão e segura."
+        "c": "Jesus não fica só na repreensão. Ele estende a mão e segura."
       },
       "hint": "Compare o gesto de livramento nas duas passagens.",
       "learningObjective": "Ligar a mão de Jesus ao livramento das águas no salmo.",

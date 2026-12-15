@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "trombeta"
+          "text": "espada"
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "trombeta"
         },
         {
           "id": "c",
           "text": "terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "deve tocar a trombeta para alertar o povo",
       "feedbackCorrect": "A trombeta alerta o povo.",
       "feedbackWrong": {
-        "b": "É o perigo.",
+        "a": "É o perigo.",
         "c": "É o lugar."
       },
       "hint": "Procure o instrumento.",
@@ -241,15 +241,15 @@
       "options": [
         {
           "id": "a",
-          "text": "O sangue será sobre a sua cabeça"
+          "text": "Sangue sobre a cabeça"
         },
         {
           "id": "b",
-          "text": "Será nomeado atalaia"
+          "text": "Salvará a vida do povo"
         },
         {
           "id": "c",
-          "text": "Salvará a vida do povo"
+          "text": "Será nomeado atalaia"
         },
         {
           "id": "d",
@@ -261,11 +261,11 @@
       "evidenceSpan": "o seu sangue será sobre a sua cabeça",
       "feedbackCorrect": "A responsabilidade cai sobre ele.",
       "feedbackWrong": {
-        "b": "Não vira atalaia.",
-        "c": "Não salva ninguém assim.",
+        "b": "Não salva ninguém assim.",
+        "c": "Não vira atalaia.",
         "d": "A espada o abate."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note o que recai sobre quem ignora o som.",
       "learningObjective": "Reconhecer a responsabilidade.",
       "evidence": [
         "Ezequiel 33:4"
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "atalaia"
+          "text": "rei"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "atalaia"
         },
         {
           "id": "c",
           "text": "soldado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
       "feedbackCorrect": "A palavra é atalaia.",
       "feedbackWrong": {
-        "b": "Não é rei.",
+        "a": "Não é rei.",
         "c": "Não é soldado."
       },
       "hint": "Veja o ofício dado.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Trombeta que alerta o povo"
+          "text": "Cedro no Líbano"
         },
         {
           "id": "b",
-          "text": "Cedro no Líbano"
+          "text": "Trombeta que alerta o povo"
         },
         {
           "id": "c",
           "text": "Rede sobre Faraó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "deve tocar a trombeta para alertar o povo",
       "feedbackCorrect": "A trombeta resume o dever da cena.",
       "feedbackWrong": {
-        "b": "O cedro está em Ezequiel 31.",
+        "a": "O cedro está em Ezequiel 31.",
         "c": "A rede está em Ezequiel 32."
       },
       "hint": "Compare o dever.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "true": "O texto exige conta do atalaia."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Observe quem responde se o povo não for alertado.",
       "learningObjective": "Perceber a responsabilidade.",
       "evidence": [
         "Ezequiel 33:6"
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Contudo"
+          "text": "trombeta"
         },
         {
           "id": "b",
-          "text": "trombeta"
+          "text": "Contudo"
         },
         {
           "id": "c",
           "text": "sangue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Contudo, aquele que se dá por avisado salvará a sua vida",
       "feedbackCorrect": "\"Contudo\" introduz quem se salva.",
       "feedbackWrong": {
-        "b": "É o sinal.",
+        "a": "É o sinal.",
         "c": "É a consequência."
       },
       "hint": "Procure a virada.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Avisar salva; calar traz sangue sobre o atalaia"
+          "text": "Calar livra o atalaia e condena só o povo"
         },
         {
           "id": "b",
-          "text": "Calar livra o atalaia e condena só o povo"
+          "text": "Avisar salva; calar traz sangue sobre o atalaia"
         },
         {
           "id": "c",
@@ -509,12 +509,12 @@
           "text": "O sangue nunca cai sobre o atalaia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "do sangue dele exigirei conta do atalaia",
       "feedbackCorrect": "Aviso salva; silêncio responsabiliza.",
       "feedbackWrong": {
-        "b": "O atalaia responde pelo sangue.",
+        "a": "O atalaia responde pelo sangue.",
         "c": "Deve tocar a trombeta.",
         "d": "O texto exige conta."
       },
@@ -639,11 +639,11 @@
         },
         {
           "id": "b",
-          "text": "Cedro e formosura"
+          "text": "Monte Seir desolado"
         },
         {
           "id": "c",
-          "text": "Monte Seir desolado"
+          "text": "Cedro e formosura"
         }
       ],
       "correctOptionId": "a",
@@ -651,8 +651,8 @@
       "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
       "feedbackCorrect": "Nos dois, Ezequiel é atalaia responsável.",
       "feedbackWrong": {
-        "b": "O cedro está em Ezequiel 31.",
-        "c": "Seir está em Ezequiel 35."
+        "b": "Seir está em Ezequiel 35.",
+        "c": "O cedro está em Ezequiel 31."
       },
       "hint": "Compare o ofício.",
       "learningObjective": "Relacionar a Ezequiel 3.",
@@ -689,7 +689,7 @@
       "feedbackWrong": {
         "true": "O texto diz que terá livrado a alma."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o que resta à alma de quem deu o aviso.",
       "learningObjective": "Rejeitar a culpa pelo não convertido.",
       "evidence": [
         "Ezequiel 33:9"
@@ -714,11 +714,11 @@
         },
         {
           "id": "b",
-          "text": "não se converter"
+          "text": "sua iniquidade"
         },
         {
           "id": "c",
-          "text": "sua iniquidade"
+          "text": "não se converter"
         }
       ],
       "correctOptionId": "a",
@@ -726,8 +726,8 @@
       "evidenceSpan": "mas você terá livrado a sua alma",
       "feedbackCorrect": "Advertir livra a alma do atalaia.",
       "feedbackWrong": {
-        "b": "É a reação do ímpio.",
-        "c": "É a causa da morte do ímpio."
+        "b": "É a causa da morte do ímpio.",
+        "c": "É a reação do ímpio."
       },
       "hint": "Procure o resultado para o atalaia.",
       "learningObjective": "Tocar o livramento.",
@@ -843,7 +843,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sangue"
+          "text": "pão"
         },
         {
           "id": "b",
@@ -851,16 +851,16 @@
         },
         {
           "id": "c",
-          "text": "pão"
+          "text": "sangue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "do sangue dele exigirei conta do atalaia",
       "feedbackCorrect": "A palavra é sangue.",
       "feedbackWrong": {
-        "b": "Não é ouro.",
-        "c": "Não é pão."
+        "a": "Não é pão.",
+        "b": "Não é ouro."
       },
       "hint": "Veja o que é exigido.",
       "learningObjective": "Lembrar o termo.",
@@ -891,23 +891,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Livre do sangue de todos"
+          "text": "Cedro no jardim"
         },
         {
           "id": "b",
-          "text": "Cedro no jardim"
+          "text": "Livre do sangue de todos"
         },
         {
           "id": "c",
           "text": "Coração de pedra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas você terá livrado a sua alma",
       "feedbackCorrect": "Nos dois, avisar livra da culpa do sangue.",
       "feedbackWrong": {
-        "b": "O cedro está em Ezequiel 31.",
+        "a": "O cedro está em Ezequiel 31.",
         "c": "O coração novo está em Ezequiel 36."
       },
       "hint": "Compare o livramento.",

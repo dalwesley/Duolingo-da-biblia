@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma."
       },
-      "hint": "Veja 43:5.",
+      "hint": "Veja quem enche o templo depois que o Espírito levanta o profeta.",
       "learningObjective": "Identificar a glória.",
       "evidence": [
         "Ezequiel 43:5"
@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "glória do Senhor"
+          "text": "átrio"
         },
         {
           "id": "b",
@@ -204,16 +204,16 @@
         },
         {
           "id": "c",
-          "text": "átrio"
+          "text": "glória do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória do Senhor encheu o templo",
       "feedbackCorrect": "A glória encheu.",
       "feedbackWrong": {
-        "b": "Levantou Ezequiel.",
-        "c": "É o lugar interior."
+        "a": "É o lugar interior.",
+        "b": "Levantou Ezequiel."
       },
       "hint": "Procure o que enche.",
       "learningObjective": "Tocar a glória.",
@@ -240,11 +240,11 @@
         },
         {
           "id": "b",
-          "text": "Pelo norte só"
+          "text": "Pelo rio Quebar"
         },
         {
           "id": "c",
-          "text": "Pelo rio Quebar"
+          "text": "Pelo norte só"
         },
         {
           "id": "d",
@@ -256,8 +256,8 @@
       "evidenceSpan": "a glória do Senhor entrou no templo pela porta que se abre para o Oriente",
       "feedbackCorrect": "Entrou pelo Oriente.",
       "feedbackWrong": {
-        "b": "É a porta do Oriente.",
-        "c": "É comparação da visão.",
+        "b": "É comparação da visão.",
+        "c": "É a porta do Oriente.",
         "d": "A entrada é pelo Oriente."
       },
       "hint": "Veja a porta.",
@@ -326,26 +326,26 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
-        },
-        {
-          "id": "b",
           "text": "exílio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "medo"
+        },
+        {
+          "id": "c",
+          "text": "trono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "este é o lugar do meu trono",
       "feedbackCorrect": "A palavra é trono.",
       "feedbackWrong": {
-        "b": "Não é exílio.",
-        "c": "Não é medo."
+        "a": "Não é exílio.",
+        "b": "Não é medo."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note o lugar que Deus chama de seu, junto às plantas dos pés.",
       "learningObjective": "Lembrar o trono.",
       "evidence": [
         "Ezequiel 43:7"
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória enche o templo"
+          "text": "Rede sobre Faraó"
         },
         {
           "id": "b",
-          "text": "Rede sobre Faraó"
+          "text": "Glória enche o templo"
         },
         {
           "id": "c",
           "text": "Duas varas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a glória do Senhor encheu o templo",
       "feedbackCorrect": "O enchimento resume a cena.",
       "feedbackWrong": {
-        "b": "Rede está em 32.",
+        "a": "Rede está em 32.",
         "c": "Varas estão em 37."
       },
       "hint": "Compare a glória.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "O texto diz entrou."
       },
-      "hint": "Veja 43:4.",
+      "hint": "Repare na porta do Oriente e no movimento da glória.",
       "learningObjective": "Ver a entrada.",
       "evidence": [
         "Ezequiel 43:4"
@@ -453,11 +453,11 @@
         },
         {
           "id": "b",
-          "text": "reis"
+          "text": "meio"
         },
         {
           "id": "c",
-          "text": "meio"
+          "text": "reis"
         }
       ],
       "correctOptionId": "a",
@@ -465,10 +465,10 @@
       "evidenceSpan": "Agora, afastem de mim a sua prostituição",
       "feedbackCorrect": "\"Agora\" marca a virada.",
       "feedbackWrong": {
-        "b": "São parte do problema.",
-        "c": "É onde Deus habita."
+        "b": "É onde Deus habita.",
+        "c": "São parte do problema."
       },
-      "hint": "Procure a abertura.",
+      "hint": "Note a primeira palavra, que marca a virada pedida aos reis.",
       "learningObjective": "Tocar a virada.",
       "evidence": [
         "Ezequiel 43:9"
@@ -489,11 +489,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória que entra marca o trono da habitação"
+          "text": "A entrada marca o trono"
         },
         {
           "id": "b",
-          "text": "A entrada impede a habitação"
+          "text": "A glória parte de novo"
         },
         {
           "id": "c",
@@ -501,7 +501,7 @@
         },
         {
           "id": "d",
-          "text": "A glória parte de novo"
+          "text": "A entrada impede a habitação"
         }
       ],
       "correctOptionId": "a",
@@ -509,9 +509,9 @@
       "evidenceSpan": "a glória do Senhor entrou no templo",
       "feedbackCorrect": "Entrada e trono se ligam.",
       "feedbackWrong": {
-        "b": "Habitará.",
+        "b": "Encheu.",
         "c": "Há trono.",
-        "d": "Encheu."
+        "d": "Habitará."
       },
       "hint": "Una entrada e trono.",
       "learningObjective": "Relacionar glória e habitação.",
@@ -683,7 +683,7 @@
       "feedbackWrong": {
         "true": "Há ordem de afastar."
       },
-      "hint": "Veja 43:9.",
+      "hint": "Veja o que deve ser afastado para Deus habitar no meio.",
       "learningObjective": "Rejeitar a mistura.",
       "evidence": [
         "Ezequiel 43:9"
@@ -704,24 +704,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para sempre"
-        },
-        {
-          "id": "b",
           "text": "trono"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "reis"
+        },
+        {
+          "id": "c",
+          "text": "para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "onde habitarei no meio dos filhos de Israel para sempre",
       "feedbackCorrect": "\"Para sempre\" marca a duração.",
       "feedbackWrong": {
-        "b": "É o lugar.",
-        "c": "Não contaminarão mais."
+        "a": "É o lugar.",
+        "b": "Não contaminarão mais."
       },
       "hint": "Procure a duração.",
       "learningObjective": "Tocar a duração.",
@@ -744,15 +744,15 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória volta para habitar; abominações devem sair"
+          "text": "Glória volta e o mal sai"
         },
         {
           "id": "b",
-          "text": "A glória fica fora"
+          "text": "Deus não habitará"
         },
         {
           "id": "c",
-          "text": "Deus não habitará"
+          "text": "A glória fica fora"
         },
         {
           "id": "d",
@@ -764,8 +764,8 @@
       "evidenceSpan": "a glória do Senhor encheu o templo",
       "feedbackCorrect": "Volta, enche e exige pureza.",
       "feedbackWrong": {
-        "b": "Entrou.",
-        "c": "Habitará.",
+        "b": "Habitará.",
+        "c": "Entrou.",
         "d": "Afastem."
       },
       "hint": "Una glória e pureza.",
@@ -837,26 +837,26 @@
       "options": [
         {
           "id": "a",
-          "text": "encheu"
-        },
-        {
-          "id": "b",
           "text": "evitou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vendeu"
+        },
+        {
+          "id": "c",
+          "text": "encheu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a glória do Senhor encheu o templo",
       "feedbackCorrect": "A palavra é encheu.",
       "feedbackWrong": {
-        "b": "Não é evitou.",
-        "c": "Não é vendeu."
+        "a": "Não é evitou.",
+        "b": "Não é vendeu."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que a glória faz ao templo no átrio interior.",
       "learningObjective": "Lembrar o enchimento.",
       "evidence": [
         "Ezequiel 43:5"
@@ -885,23 +885,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus habita com os homens"
+          "text": "Crocodilo"
         },
         {
           "id": "b",
-          "text": "Crocodilo"
+          "text": "Deus habita com os homens"
         },
         {
           "id": "c",
           "text": "Monte Seir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "onde habitarei no meio dos filhos de Israel para sempre",
       "feedbackCorrect": "Nos dois, Deus habita no meio.",
       "feedbackWrong": {
-        "b": "Crocodilo está em 32.",
+        "a": "Crocodilo está em 32.",
         "c": "Seir está em 35."
       },
       "hint": "Compare a habitação.",

@@ -149,12 +149,12 @@
     {
       "difficulty": "semente",
       "type": "find_in_text",
-      "question": "Em Judas 1:9, toque quem Miguel diz que repreenda.",
+      "question": "Em Judas 1:9, toque quem Miguel diz que fará a repreensão.",
       "verseRef": "Judas 1:9",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Moisés"
         },
         {
           "id": "b",
@@ -162,15 +162,15 @@
         },
         {
           "id": "c",
-          "text": "Moisés"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "O Senhor te repreenda",
       "feedbackCorrect": "Miguel entrega a repreensão ao Senhor.",
       "feedbackWrong": {
-        "b": "Caim aparece no v.11.",
-        "c": "Corá aparece no v.11."
+        "a": "Moisés é aquele cujo corpo estava em disputa.",
+        "b": "O diabo seria o repreendido, não quem repreende."
       },
       "hint": "Veja quem repreende.",
       "learningObjective": "Identificar quem repreende.",
@@ -347,7 +347,7 @@
         "b": "Manchas é imagem do v.12.",
         "c": "Ventos impelam nuvens no v.12."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o castigo que dura para sempre.",
       "learningObjective": "Identificar a punição.",
       "evidence": [
         "Judas 1:7"
@@ -382,7 +382,7 @@
       "feedbackWrong": {
         "default": "Comece com Ondas."
       },
-      "hint": "O destino fecha o versículo.",
+      "hint": "Siga as imagens sem direção ao que lhes está guardado.",
       "learningObjective": "Seguir a ordem do v.13.",
       "evidence": [
         "Judas 1:13"
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vigilância: juízo certo, sem difamar, contra o engano vazio"
+          "text": "Vigilância, juízo e recusa do engano"
         },
         {
           "id": "b",
@@ -870,7 +870,7 @@
         "b": "Brutos é a comparação.",
         "c": "Natural descreve o instinto."
       },
-      "hint": "Veja o objeto do falar mal.",
+      "hint": "Note aquilo que lhes escapa.",
       "learningObjective": "Sustentar o objeto.",
       "evidence": [
         "Judas 1:10"

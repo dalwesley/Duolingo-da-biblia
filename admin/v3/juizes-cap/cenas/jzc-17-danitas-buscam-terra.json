@@ -197,26 +197,26 @@
       "options": [
         {
           "id": "a",
-          "text": "herança"
+          "text": "sorte"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "herança"
         },
         {
           "id": "c",
-          "text": "sorte"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "buscava para si uma herança onde habitar",
       "feedbackCorrect": "Herança.",
       "feedbackWrong": {
-        "b": "Rei falta no tempo.",
-        "c": "Sorte é o que faltou."
+        "a": "Sorte é o que faltou.",
+        "c": "Rei falta no tempo."
       },
-      "hint": "O que buscavam para habitar?",
+      "hint": "Note o que queriam para morar.",
       "learningObjective": "Identificar a herança.",
       "evidence": [
         "Juízes 18:1"
@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cinco homens valentes"
+          "text": "Cinco homens"
         },
         {
           "id": "b",
@@ -327,23 +327,23 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "guerra"
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "paz"
         },
         {
           "id": "c",
           "text": "silêncio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vão em paz",
       "feedbackCorrect": "Paz.",
       "feedbackWrong": {
-        "b": "Não é guerra.",
+        "a": "Não é guerra.",
         "c": "Não é silêncio."
       },
       "hint": "Veja a resposta do sacerdote.",
@@ -375,24 +375,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Povo em paz"
-        },
-        {
-          "id": "b",
           "text": "Cidade sitiada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Rei presente"
+        },
+        {
+          "id": "c",
+          "text": "Povo em paz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em paz e confiado",
       "feedbackCorrect": "Laís segura.",
       "feedbackWrong": {
-        "b": "Não há sítio.",
-        "c": "Não há rei."
+        "a": "Não há sítio.",
+        "b": "Não há rei."
       },
       "hint": "Como vivia o povo?",
       "learningObjective": "Ligar Laís ao relatório.",
@@ -454,11 +454,11 @@
         },
         {
           "id": "b",
-          "text": "Consulte"
+          "text": "caminho"
         },
         {
           "id": "c",
-          "text": "caminho"
+          "text": "Consulte"
         }
       ],
       "correctOptionId": "a",
@@ -466,8 +466,8 @@
       "evidenceSpan": "para que possamos saber",
       "feedbackCorrect": "Para que.",
       "feedbackWrong": {
-        "b": "Consulte é o pedido.",
-        "c": "Caminho é o objeto."
+        "b": "Caminho é o objeto.",
+        "c": "Consulte é o pedido."
       },
       "hint": "Procure o propósito.",
       "learningObjective": "Tocar o propósito.",
@@ -490,7 +490,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscam herança pois não receberam sorte"
+          "text": "Param pois Laís é má"
         },
         {
           "id": "b",
@@ -498,23 +498,23 @@
         },
         {
           "id": "c",
-          "text": "Param pois Laís é má"
+          "text": "Recusam pois o levita manda"
         },
         {
           "id": "d",
-          "text": "Recusam pois o levita manda"
+          "text": "Buscam herança sem sorte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois até aquele dia não havia recebido sorte",
       "feedbackCorrect": "Herança e causa.",
       "feedbackWrong": {
+        "a": "Laís é boa.",
         "b": "Não há rei.",
-        "c": "Laís é boa.",
-        "d": "Não recusam."
+        "c": "Não recusam."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note o pois que explica a busca.",
       "learningObjective": "Compreender a causa.",
       "evidence": [
         "Juízes 18:1"
@@ -558,7 +558,7 @@
       "feedbackWrong": {
         "default": "Comece pela busca."
       },
-      "hint": "O que vem depois da consulta?",
+      "hint": "A casa de Mica é o pouso de quem espia Laís.",
       "learningObjective": "Ordenar o relato",
       "evidence": [
         "Juízes 18:1"
@@ -584,11 +584,11 @@
         },
         {
           "id": "b",
-          "text": "fria"
+          "text": "pobre"
         },
         {
           "id": "c",
-          "text": "pobre"
+          "text": "fria"
         }
       ],
       "correctOptionId": "a",
@@ -596,8 +596,8 @@
       "evidenceSpan": "ela é muito boa",
       "feedbackCorrect": "Boa.",
       "feedbackWrong": {
-        "b": "Não é fria.",
-        "c": "Não é pobre."
+        "b": "Não é pobre.",
+        "c": "Não é fria."
       },
       "hint": "Veja o julgamento da terra.",
       "learningObjective": "Lembrar boa.",
@@ -628,24 +628,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem rei cada um"
-        },
-        {
-          "id": "b",
           "text": "Rei em Sião"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sorte já dada"
+        },
+        {
+          "id": "c",
+          "text": "Sem rei cada um"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não havia rei em Israel",
       "feedbackCorrect": "Mesmo refrão.",
       "feedbackWrong": {
-        "b": "Não há rei.",
-        "c": "Falta sorte."
+        "a": "Não há rei.",
+        "b": "Falta sorte."
       },
       "hint": "Compare o refrão.",
       "learningObjective": "Ligar ao refrão.",
@@ -722,7 +722,7 @@
         "b": "Lugar descreve o destino.",
         "c": "Terra é o que foi dado."
       },
-      "hint": "Quem entregou?",
+      "hint": "Note quem entrega a terra vasta.",
       "learningObjective": "Tocar Deus.",
       "evidence": [
         "Juízes 18:10"
@@ -743,7 +743,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem rei, a busca de herança vira conquista fácil"
+          "text": "Laís pede guerra justa"
         },
         {
           "id": "b",
@@ -751,21 +751,21 @@
         },
         {
           "id": "c",
-          "text": "Laís pede guerra justa"
+          "text": "Dã já tinha sorte plena"
         },
         {
           "id": "d",
-          "text": "Dã já tinha sorte plena"
+          "text": "Sem rei vira conquista"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "buscava para si uma herança onde habitar",
       "feedbackCorrect": "Busca sem rei.",
       "feedbackWrong": {
+        "a": "Laís está segura.",
         "b": "O levita abençoa.",
-        "c": "Laís está segura.",
-        "d": "Falta sorte."
+        "c": "Falta sorte."
       },
       "hint": "Una refrão e relatório.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -833,24 +833,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sacerdote"
-        },
-        {
-          "id": "b",
           "text": "rei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "juiz"
+        },
+        {
+          "id": "c",
+          "text": "sacerdote"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu sou seu sacerdote",
       "feedbackCorrect": "Sacerdote.",
       "feedbackWrong": {
-        "b": "Não é rei.",
-        "c": "Não é juiz."
+        "a": "Não é rei.",
+        "b": "Não é juiz."
       },
       "hint": "Veja o ofício.",
       "learningObjective": "Lembrar sacerdote.",
@@ -881,7 +881,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Subamos e tomemos"
+          "text": "Voltemos ao Egito"
         },
         {
           "id": "b",
@@ -889,16 +889,16 @@
         },
         {
           "id": "c",
-          "text": "Voltemos ao Egito"
+          "text": "Subamos e tomemos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Levantem-se e subamos contra eles",
       "feedbackCorrect": "Urge subir.",
       "feedbackWrong": {
-        "b": "O texto cobra urgência.",
-        "c": "Não voltam."
+        "a": "Não voltam.",
+        "b": "O texto cobra urgência."
       },
       "hint": "Compare a urgência.",
       "learningObjective": "Ligar a Números.",

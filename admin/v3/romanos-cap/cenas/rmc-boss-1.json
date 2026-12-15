@@ -225,24 +225,24 @@
       "options": [
         {
           "id": "a",
-          "text": "justo"
+          "text": "mesmo"
         },
         {
           "id": "b",
-          "text": "escrito"
+          "text": "justo"
         },
         {
           "id": "c",
-          "text": "mesmo"
+          "text": "escrito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não há justo, nem mesmo um",
       "feedbackCorrect": "Não há justo, nem mesmo um.",
       "feedbackWrong": {
-        "b": "\"Escrito\" introduz a citação; o ausente é o justo.",
-        "c": "\"Mesmo\" intensifica; o ausente é o justo."
+        "a": "\"Mesmo\" intensifica; o ausente é o justo.",
+        "c": "\"Escrito\" introduz a citação; o ausente é o justo."
       },
       "hint": "Procure o substantivo depois de \"Não há\".",
       "learningObjective": "Relembrar a ausência de justos.",
@@ -355,11 +355,11 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulho"
+          "text": "favoritismo"
         },
         {
           "id": "b",
-          "text": "favoritismo"
+          "text": "orgulho"
         },
         {
           "id": "c",
@@ -371,10 +371,10 @@
       "evidenceSpan": "conduz ao arrependimento",
       "feedbackCorrect": "A bondade conduz ao arrependimento.",
       "feedbackWrong": {
-        "a": "Não é orgulho; é arrependimento.",
-        "b": "Favoritismo não é o alvo da bondade aqui."
+        "a": "Favoritismo não é o alvo da bondade aqui.",
+        "b": "Não é orgulho; é arrependimento."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare em quem despreza a riqueza.",
       "learningObjective": "Relembrar o alvo da bondade.",
       "evidence": [
         "Romanos 2:4"
@@ -407,20 +407,20 @@
         },
         {
           "id": "b",
-          "text": "Fé justifica o ímpio"
+          "text": "Só justos são aceitos"
         },
         {
           "id": "c",
-          "text": "Só justos são aceitos"
+          "text": "Fé justifica o ímpio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "justifica o ímpio, a sua fé lhe é atribuída",
       "feedbackCorrect": "Deus justifica o ímpio; a fé é atribuída como justiça.",
       "feedbackWrong": {
         "a": "Quem trabalha recebe dívida; a fé é outro caminho.",
-        "c": "O texto fala de justificar o ímpio."
+        "b": "O texto fala de justificar o ímpio."
       },
       "hint": "Veja quem Deus justifica.",
       "learningObjective": "Ligar a fé à justificação.",
@@ -443,23 +443,23 @@
       "options": [
         {
           "id": "a",
-          "text": "condena"
+          "text": "pratica"
         },
         {
           "id": "b",
-          "text": "pratica"
+          "text": "condena"
         },
         {
           "id": "c",
           "text": "homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você se condena a si mesmo",
       "feedbackCorrect": "Ao julgar, a pessoa se condena a si mesma.",
       "feedbackWrong": {
-        "b": "\"Pratica\" explica a causa; a ação sobre si é condenar.",
+        "a": "\"Pratica\" explica a causa; a ação sobre si é condenar.",
         "c": "\"Homem\" é o vocativo; a ação é condenar-se."
       },
       "hint": "Procure o verbo reflexivo no meio do versículo.",
@@ -606,25 +606,25 @@
         },
         {
           "id": "b",
-          "text": "Obras geram dívida; fé recebe justiça como favor"
+          "text": "Só obras justificam o ímpio"
         },
         {
           "id": "c",
-          "text": "Obras e fé produzem o mesmo salário"
+          "text": "Obras geram dívida; fé, justiça"
         },
         {
           "id": "d",
-          "text": "Só obras justificam o ímpio"
+          "text": "Obras e fé produzem o mesmo salário"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o salário não é visto como favor, mas como dívida",
       "feedbackCorrect": "O contraste é claro: dívida de quem trabalha × justiça de quem crê.",
       "feedbackWrong": {
         "a": "A fé é o caminho apontado.",
-        "c": "O texto opõe dívida e fé atribuída.",
-        "d": "Quem justifica o ímpio é objeto da fé, não das obras."
+        "b": "Quem justifica o ímpio é objeto da fé, não das obras.",
+        "d": "O texto opõe dívida e fé atribuída."
       },
       "hint": "Compare salário/dívida com fé/justiça.",
       "learningObjective": "Relacionar obras e fé.",
@@ -685,35 +685,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Romanos 4:5, que palavra marca o contraste com quem trabalha?",
-      "prompt": "Em Romanos 4:5, que palavra marca o contraste com quem trabalha?",
-      "cue": "Em Romanos 4:5, que palavra marca o contraste com quem trabalha?",
+      "question": "Em Romanos 4:5, a fé de quem crê é atribuída como quê?",
+      "prompt": "Em Romanos 4:5, a fé de quem crê é atribuída como quê?",
+      "cue": "Em Romanos 4:5, a fé de quem crê é atribuída como quê?",
       "verseRef": "Romanos 4:5",
       "passageText": "Mas, para aquele que não trabalha, mas crê naquele que justifica o ímpio, a sua fé lhe é atribuída como justiça.",
-      "template": "___, para aquele que não trabalha, mas crê naquele que justifica o ímpio, a sua fé lhe é atribuída como justiça.",
+      "template": "Mas, para aquele que não trabalha, mas crê naquele que justifica o ímpio, a sua fé lhe é atribuída como ___.",
       "options": [
         {
           "id": "a",
-          "text": "Depois"
+          "text": "dívida"
         },
         {
           "id": "b",
-          "text": "Mas"
+          "text": "justiça"
         },
         {
           "id": "c",
-          "text": "Assim"
+          "text": "culpa"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "Mas, para aquele que não trabalha",
-      "feedbackCorrect": "\"Mas\" opõe o trabalhador ao que crê.",
+      "feedbackCorrect": "A fé de quem crê é atribuída como justiça.",
       "feedbackWrong": {
-        "a": "Não é \"Depois\"; o contraste abre com \"Mas\".",
-        "c": "A palavra do texto é \"Mas\"."
+        "a": "Dívida é a conta de quem trabalha, não esta.",
+        "c": "Culpa não é o que a fé recebe aqui."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "Note como a fé de quem crê no Justificador é contada.",
       "learningObjective": "Lembrar o marcador de contraste.",
       "evidence": [
         "Romanos 4:5"
@@ -783,11 +783,11 @@
       "options": [
         {
           "id": "a",
-          "text": "conduz"
+          "text": "ignorando"
         },
         {
           "id": "b",
-          "text": "ignorando"
+          "text": "conduz"
         },
         {
           "id": "c",
@@ -799,8 +799,8 @@
       "evidenceSpan": "despreza a riqueza da sua bondade",
       "feedbackCorrect": "A riqueza da bondade, tolerância e longanimidade pode ser desprezada.",
       "feedbackWrong": {
-        "a": "\"Conduz\" é o verbo da bondade; o objeto do desprezo é a riqueza.",
-        "b": "\"Ignorando\" descreve a atitude; o objeto é a riqueza."
+        "a": "\"Ignorando\" descreve a atitude; o objeto é a riqueza.",
+        "b": "\"Conduz\" é o verbo da bondade; o objeto do desprezo é a riqueza."
       },
       "hint": "Veja o objeto do verbo desprezar.",
       "learningObjective": "Observar o que se despreza da bondade.",
@@ -904,24 +904,24 @@
       "options": [
         {
           "id": "a",
-          "text": "atribuída"
-        },
-        {
-          "id": "b",
           "text": "não trabalha"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "justifica o ímpio"
+        },
+        {
+          "id": "c",
+          "text": "atribuída"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "justifica o ímpio",
       "feedbackCorrect": "Deus justifica o ímpio: graça sem merecimento.",
       "feedbackWrong": {
-        "a": "Fala da fé; o objeto da fé é quem justifica o ímpio.",
-        "b": "Descreve a pessoa; o ato de graça é justificar o ímpio."
+        "a": "Descreve a pessoa; o ato de graça é justificar o ímpio.",
+        "c": "Fala da fé; o objeto da fé é quem justifica o ímpio."
       },
       "hint": "Procure quem Deus justifica.",
       "learningObjective": "Sustentar a justificação do ímpio.",
@@ -944,11 +944,11 @@
       "options": [
         {
           "id": "a",
-          "text": "É salário devido às obras da lei"
+          "text": "É revelada no evangelho e recebida pela fé"
         },
         {
           "id": "b",
-          "text": "É glória humana válida diante de Deus"
+          "text": "É salário devido às obras da lei"
         },
         {
           "id": "c",
@@ -956,17 +956,17 @@
         },
         {
           "id": "d",
-          "text": "É revelada no evangelho e recebida pela fé"
+          "text": "É glória humana válida diante de Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nele é revelada a justiça de Deus, de fé em fé",
       "feedbackCorrect": "A justiça se revela no evangelho, de fé em fé.",
       "feedbackWrong": {
-        "a": "Obras geram dívida, não essa justiça.",
-        "b": "Glória por obras não vale diante de Deus.",
-        "c": "Quem julga se condena; não há privilégio."
+        "b": "Obras geram dívida, não essa justiça.",
+        "c": "Quem julga se condena; não há privilégio.",
+        "d": "Glória por obras não vale diante de Deus."
       },
       "hint": "Volte a 1:17 e ao contraste de 4:4–5.",
       "learningObjective": "Escolher a leitura do bloco.",
@@ -1036,24 +1036,24 @@
       "options": [
         {
           "id": "a",
-          "text": "filosofia"
+          "text": "tradição"
         },
         {
           "id": "b",
-          "text": "evangelho"
+          "text": "filosofia"
         },
         {
           "id": "c",
-          "text": "tradição"
+          "text": "evangelho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não me envergonho do evangelho",
       "feedbackCorrect": "O termo do bloco é evangelho: poder de Deus para salvar.",
       "feedbackWrong": {
-        "a": "Não é filosofia; é evangelho.",
-        "c": "Não é tradição; é evangelho."
+        "a": "Não é tradição; é evangelho.",
+        "b": "Não é filosofia; é evangelho."
       },
       "hint": "É o que Paulo não se envergonha de anunciar.",
       "learningObjective": "Lembrar o termo central do bloco.",
@@ -1084,23 +1084,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Abraão creu e foi justificado"
+          "text": "Abraão comprou justiça"
         },
         {
           "id": "b",
-          "text": "Abraão comprou justiça"
+          "text": "Abraão creu e foi justificado"
         },
         {
           "id": "c",
           "text": "Obras de Abraão bastaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Abraão creu em Deus",
       "feedbackCorrect": "Os dois textos dizem o mesmo: creu, e foi imputado.",
       "feedbackWrong": {
-        "b": "Não há compra; há fé imputada.",
+        "a": "Não há compra; há fé imputada.",
         "c": "O ponto é a fé, não as obras."
       },
       "hint": "Compare a frase sobre crer e justiça.",
@@ -1125,24 +1125,24 @@
       "options": [
         {
           "id": "a",
-          "text": "verdade"
+          "text": "Amém"
         },
         {
           "id": "b",
-          "text": "criatura em lugar"
+          "text": "verdade"
         },
         {
           "id": "c",
-          "text": "Amém"
+          "text": "criatura em lugar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serviram a criatura em lugar do Criador",
       "feedbackCorrect": "Servir a criatura em lugar do Criador é a troca.",
       "feedbackWrong": {
-        "a": "A verdade foi mudada em mentira; a troca da adoração está no fim.",
-        "c": "\"Amém\" fecha o louvor ao Criador."
+        "a": "\"Amém\" fecha o louvor ao Criador.",
+        "b": "A verdade foi mudada em mentira; a troca da adoração está no fim."
       },
       "hint": "Procure o que foi servido no lugar do Criador.",
       "learningObjective": "Sustentar a leitura da idolatria.",
@@ -1188,7 +1188,7 @@
       "feedbackWrong": {
         "default": "Comece pela ira; a fé imputada fecha."
       },
-      "hint": "Siga o arco: ira, acusação, fé.",
+      "hint": "Note como a ira e a falta de justos pedem a justiça imputada pela fé.",
       "learningObjective": "Ver por que todos precisam do evangelho.",
       "evidence": [
         "Romanos 1:18",

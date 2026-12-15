@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cedro"
-        },
-        {
-          "id": "b",
           "text": "folhagem sombrosa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ramos espessos"
+        },
+        {
+          "id": "c",
+          "text": "cedro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A Assíria era um cedro no Líbano",
       "feedbackCorrect": "A figura é o cedro.",
       "feedbackWrong": {
-        "b": "Descreve a sombra.",
-        "c": "Descreve o topo."
+        "a": "Descreve a sombra.",
+        "b": "Descreve o topo."
       },
       "hint": "Procure a árvore nomeada.",
       "learningObjective": "Identificar a figura.",
@@ -240,7 +240,7 @@
       "options": [
         {
           "id": "a",
-          "text": "As águas"
+          "text": "O vento só"
         },
         {
           "id": "b",
@@ -248,23 +248,23 @@
         },
         {
           "id": "c",
-          "text": "A seca"
+          "text": "As águas"
         },
         {
           "id": "d",
-          "text": "O vento só"
+          "text": "A seca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "As águas o fizeram crescer",
       "feedbackCorrect": "As águas o fizeram crescer.",
       "feedbackWrong": {
+        "a": "O texto aponta as águas.",
         "b": "Não é fogo.",
-        "c": "Não é seca.",
-        "d": "O texto aponta as águas."
+        "d": "Não é seca."
       },
-      "hint": "Leia o início do versículo.",
+      "hint": "Repare no que sobe das profundezas e o faz crescer.",
       "learningObjective": "Reconhecer a causa do crescimento.",
       "evidence": [
         "Ezequiel 31:4"
@@ -330,26 +330,26 @@
       "options": [
         {
           "id": "a",
-          "text": "beleza"
-        },
-        {
-          "id": "b",
           "text": "sombra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sede"
+        },
+        {
+          "id": "c",
+          "text": "beleza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nenhuma árvore no jardim de Deus se assemelhava a ele em sua beleza",
       "feedbackCorrect": "A palavra é beleza.",
       "feedbackWrong": {
-        "b": "Não é sombra.",
-        "c": "Não é sede."
+        "a": "Não é sombra.",
+        "b": "Não é sede."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note o aspecto em que o jardim não o igualava.",
       "learningObjective": "Lembrar a comparação.",
       "evidence": [
         "Ezequiel 31:8"
@@ -378,23 +378,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cedro altíssimo no Líbano"
+          "text": "Rede sobre Faraó"
         },
         {
           "id": "b",
-          "text": "Rede sobre Faraó"
+          "text": "Cedro altíssimo no Líbano"
         },
         {
           "id": "c",
           "text": "Trombeta do atalaia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A Assíria era um cedro no Líbano",
       "feedbackCorrect": "O versículo resume a figura da cena.",
       "feedbackWrong": {
-        "b": "A rede está em Ezequiel 32.",
+        "a": "A rede está em Ezequiel 32.",
         "c": "A trombeta está em Ezequiel 33."
       },
       "hint": "Compare a figura.",
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Por isso"
+          "text": "campo"
         },
         {
           "id": "b",
@@ -461,18 +461,18 @@
         },
         {
           "id": "c",
-          "text": "campo"
+          "text": "Por isso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por isso, se elevou a sua altura",
       "feedbackCorrect": "\"Por isso\" introduz o resultado.",
       "feedbackWrong": {
-        "b": "Descreve o crescimento.",
-        "c": "Nomeia o lugar."
+        "a": "Nomeia o lugar.",
+        "b": "Descreve o crescimento."
       },
-      "hint": "Procure a abertura.",
+      "hint": "Repare na palavra que liga as águas ao que cresce.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 31:5"
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "As águas exaltam e por isso a altura se eleva"
+          "text": "A altura vem sem nenhuma água"
         },
         {
           "id": "b",
-          "text": "A altura seca as águas do Líbano"
-        },
-        {
-          "id": "c",
           "text": "As águas impedem o crescimento"
         },
         {
+          "id": "c",
+          "text": "As águas fazem a altura subir"
+        },
+        {
           "id": "d",
-          "text": "A altura vem sem nenhuma água"
+          "text": "A altura seca as águas do Líbano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "As águas o fizeram crescer",
       "feedbackCorrect": "Águas → elevação da altura.",
       "feedbackWrong": {
-        "b": "As águas exaltam o cedro.",
-        "c": "Elas o fizeram crescer.",
-        "d": "Recebia muitas águas."
+        "a": "Recebia muitas águas.",
+        "b": "Elas o fizeram crescer.",
+        "d": "As águas exaltam o cedro."
       },
       "hint": "Una águas e altura.",
       "learningObjective": "Relacionar causa e resultado.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Árvore alta e abrigo"
+          "text": "Coração de pedra"
         },
         {
           "id": "b",
-          "text": "Rede sobre o Nilo"
+          "text": "Árvore alta e abrigo"
         },
         {
           "id": "c",
-          "text": "Coração de pedra"
+          "text": "Rede sobre o Nilo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A Assíria era um cedro no Líbano",
       "feedbackCorrect": "Nos dois, uma árvore altíssima abriga.",
       "feedbackWrong": {
-        "b": "A rede está em Ezequiel 32.",
-        "c": "O coração novo está em Ezequiel 36."
+        "a": "O coração novo está em Ezequiel 36.",
+        "c": "A rede está em Ezequiel 32."
       },
       "hint": "Compare a árvore.",
       "learningObjective": "Relacionar a Daniel.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Eu o fiz"
+          "text": "jardim de Deus"
         },
         {
           "id": "b",
-          "text": "árvores do Éden"
+          "text": "Eu o fiz"
         },
         {
           "id": "c",
-          "text": "jardim de Deus"
+          "text": "árvores do Éden"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu o fiz formoso com a abundância de seus ramos",
       "feedbackCorrect": "\"Eu o fiz\" aponta o Senhor.",
       "feedbackWrong": {
-        "b": "São as que invejavam.",
-        "c": "É o cenário."
+        "a": "É o cenário.",
+        "c": "São as que invejavam."
       },
       "hint": "Procure o sujeito da ação.",
       "learningObjective": "Tocar o agente.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A grandeza formosa é obra do Senhor, sem rival no jardim"
-        },
-        {
-          "id": "b",
-          "text": "Outras árvores igualavam o cedro em beleza"
-        },
-        {
-          "id": "c",
           "text": "Faraó não é confrontado com essa grandeza"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A Assíria cresceu sem águas nem Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Outras árvores igualavam o cedro em beleza"
+        },
+        {
+          "id": "d",
+          "text": "Beleza sem rival, feita pelo Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Eu o fiz formoso com a abundância de seus ramos",
       "feedbackCorrect": "Beleza sem rival, feita pelo Senhor.",
       "feedbackWrong": {
-        "b": "Nenhuma árvore se assemelhava.",
-        "c": "A pergunta é a Faraó.",
-        "d": "Águas e o Senhor o exaltaram."
+        "a": "A pergunta é a Faraó.",
+        "b": "Águas e o Senhor o exaltaram.",
+        "c": "Nenhuma árvore se assemelhava."
       },
       "hint": "Una beleza e quem a fez.",
       "learningObjective": "Escolher a interpretação.",
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "formoso"
+          "text": "baixo"
         },
         {
           "id": "b",
-          "text": "seco"
+          "text": "formoso"
         },
         {
           "id": "c",
-          "text": "baixo"
+          "text": "seco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu o fiz formoso com a abundância de seus ramos",
       "feedbackCorrect": "A palavra é formoso.",
       "feedbackWrong": {
-        "b": "Não é seco.",
-        "c": "Não é baixo."
+        "a": "Não é baixo.",
+        "c": "Não é seco."
       },
       "hint": "Veja o adjetivo da ação.",
       "learningObjective": "Lembrar o termo-chave.",
@@ -889,7 +889,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cedros do Líbano humilhados"
+          "text": "Coração de carne"
         },
         {
           "id": "b",
@@ -897,16 +897,16 @@
         },
         {
           "id": "c",
-          "text": "Coração de carne"
+          "text": "Cedros do Líbano humilhados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A Assíria era um cedro no Líbano",
       "feedbackCorrect": "Nos dois, cedros altíssimos entram no juízo.",
       "feedbackWrong": {
-        "b": "A trombeta está em Ezequiel 33.",
-        "c": "O coração novo está em Ezequiel 36."
+        "a": "O coração novo está em Ezequiel 36.",
+        "b": "A trombeta está em Ezequiel 33."
       },
       "hint": "Compare o cedro.",
       "learningObjective": "Ligar a Isaías.",

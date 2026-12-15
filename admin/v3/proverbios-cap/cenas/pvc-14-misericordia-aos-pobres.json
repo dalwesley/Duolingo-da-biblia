@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ofende aquele que o formou"
-        },
-        {
-          "id": "b",
           "text": "Honra ao Criador"
         },
         {
+          "id": "b",
+          "text": "Torna-se fonte de vida"
+        },
+        {
           "id": "c",
-          "text": "Ganha abrigo seguro"
+          "text": "Ofende aquele que o formou"
         },
         {
           "id": "d",
-          "text": "Torna-se fonte de vida"
+          "text": "Ganha abrigo seguro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quem oprime o pobre ofende aquele que o formou",
       "feedbackCorrect": "Oprimir o pobre ofende ao Criador.",
       "feedbackWrong": {
-        "b": "Honrar é de quem tem compaixão.",
-        "c": "Abrigo é do temor em 14:26.",
-        "d": "Fonte de vida é o temor."
+        "a": "Honrar é de quem tem compaixão.",
+        "b": "Fonte de vida é o temor.",
+        "d": "Abrigo é do temor em 14:26."
       },
       "hint": "Verbo da primeira metade.",
       "learningObjective": "Observar o efeito de oprimir.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Compaixão traz felicidade"
+          "text": "Pobreza sem próximo"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Pobreza sem próximo"
+          "text": "Compaixão traz felicidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem se compadece dos pobres é feliz",
       "feedbackCorrect": "Compaixão e felicidade ligam o versículo à cena.",
       "feedbackWrong": {
-        "b": "Desprezar é pecado.",
-        "c": "Há próximo e pobres no texto."
+        "a": "Há próximo e pobres no texto.",
+        "b": "Desprezar é pecado."
       },
       "hint": "Veja o predicado de quem se compadece.",
       "learningObjective": "Ligar 14:21 à compaixão.",
@@ -477,7 +477,7 @@
         "b": "Oprime é o primeiro polo.",
         "c": "Formou aponta ao Criador."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Repare na virada da ofensa ao pobre.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 14:31"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor oferece abrigo e fonte de vida"
+          "text": "Temor é só medo sem refúgio"
         },
         {
           "id": "b",
-          "text": "Temor é só medo sem refúgio"
+          "text": "Temor oferece abrigo e fonte de vida"
         },
         {
           "id": "c",
@@ -513,12 +513,12 @@
           "text": "Temor não alcança os filhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "No temor do Senhor, há um abrigo seguro",
       "feedbackCorrect": "Abrigo e fonte de vida descrevem o temor.",
       "feedbackWrong": {
-        "b": "Há abrigo seguro.",
+        "a": "Há abrigo seguro.",
         "c": "O temor evita os laços da morte.",
         "d": "Torna-se refúgio para os filhos."
       },
@@ -591,23 +591,23 @@
       "options": [
         {
           "id": "a",
-          "text": "honra"
+          "text": "ofende"
         },
         {
           "id": "b",
-          "text": "ofende"
+          "text": "honra"
         },
         {
           "id": "c",
           "text": "oprime"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o necessitado o honra",
       "feedbackCorrect": "\"Honra\" carrega a relação positiva com o Criador.",
       "feedbackWrong": {
-        "b": "Ofender é de quem oprime.",
+        "a": "Ofender é de quem oprime.",
         "c": "Oprimir é a ação contrária."
       },
       "hint": "Verbo no fim do versículo.",
@@ -639,24 +639,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Misericordiosos são bem-aventurados"
-        },
-        {
-          "id": "b",
           "text": "Desprezo como bem-aventurança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pobreza sem felicidade"
+        },
+        {
+          "id": "c",
+          "text": "Misericordiosos são bem-aventurados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem se compadece dos pobres é feliz",
       "feedbackCorrect": "Compaixão e misericórdia ligam felicidade e bem-aventurança.",
       "feedbackWrong": {
-        "b": "Desprezar é pecado.",
-        "c": "Há felicidade para quem se compadece."
+        "a": "Desprezar é pecado.",
+        "b": "Há felicidade para quem se compadece."
       },
       "hint": "Compare compaixão e misericórdia.",
       "learningObjective": "Cruzar felicidade e bem-aventurança.",
@@ -755,29 +755,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor e compaixão sustentam casa e povo diante de Deus"
-        },
-        {
-          "id": "b",
-          "text": "O pobre pode ser oprimido sem tocar a Deus"
-        },
-        {
-          "id": "c",
           "text": "Temor do Senhor não oferece abrigo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Desprezar o próximo nunca é pecado"
+        },
+        {
+          "id": "c",
+          "text": "O pobre pode ser oprimido sem tocar a Deus"
+        },
+        {
+          "id": "d",
+          "text": "Temor e compaixão sustentam casa e povo diante de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "quem tem compaixão do necessitado o honra",
       "feedbackCorrect": "Temor, abrigo e compaixão percorrem o trecho.",
       "feedbackWrong": {
-        "b": "14:31 liga opressão ao Criador.",
-        "c": "14:26 fala de abrigo seguro.",
-        "d": "14:21 chama o desprezo de pecado."
+        "a": "14:26 fala de abrigo seguro.",
+        "b": "14:21 chama o desprezo de pecado.",
+        "c": "14:31 liga opressão ao Criador."
       },
       "hint": "Una temor e cuidado com o pobre.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -847,26 +847,26 @@
       "options": [
         {
           "id": "a",
-          "text": "entendimento"
-        },
-        {
-          "id": "b",
           "text": "loucura"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "inveja"
+        },
+        {
+          "id": "c",
+          "text": "entendimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "demonstra grande entendimento",
       "feedbackCorrect": "Longanimidade revela grande entendimento.",
       "feedbackWrong": {
-        "b": "Loucura é do precipitado.",
-        "c": "Inveja aparece em 14:30."
+        "a": "Loucura é do precipitado.",
+        "b": "Inveja aparece em 14:30."
       },
-      "hint": "Palavra após \"grande\".",
+      "hint": "Note o que a paciência longa revela.",
       "learningObjective": "Lembrar o fruto da longanimidade.",
       "evidence": [
         "Provérbios 14:29"
@@ -895,24 +895,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Recursos e irmão necessitado"
-        },
-        {
-          "id": "b",
           "text": "Opressão como culto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pobre sem Criador"
+        },
+        {
+          "id": "c",
+          "text": "Recursos e irmão necessitado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem tem compaixão do necessitado o honra",
       "feedbackCorrect": "Cuidar do necessitado honra a Deus nos dois textos.",
       "feedbackWrong": {
-        "b": "Opressão ofende ao Criador.",
-        "c": "O texto aponta ao que formou o pobre."
+        "a": "Opressão ofende ao Criador.",
+        "b": "O texto aponta ao que formou o pobre."
       },
       "hint": "Compare o cuidado com o necessitado.",
       "learningObjective": "Ligar compaixão e recursos.",

@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "O versículo afirma a união."
       },
-      "hint": "Veja 37:17.",
+      "hint": "Veja o que os dois pedaços devem formar na mão.",
       "learningObjective": "Identificar o bastão.",
       "evidence": [
         "Ezequiel 37:17"
@@ -249,11 +249,11 @@
         },
         {
           "id": "b",
-          "text": "Como cordeiro"
+          "text": "Como pastor"
         },
         {
           "id": "c",
-          "text": "Como pastor"
+          "text": "Como cordeiro"
         },
         {
           "id": "d",
@@ -265,8 +265,8 @@
       "evidenceSpan": "virás como tempestade",
       "feedbackCorrect": "Vem como tempestade.",
       "feedbackWrong": {
-        "b": "Não é cordeiro.",
-        "c": "Não é pastor.",
+        "b": "Não é pastor.",
+        "c": "Não é cordeiro.",
         "d": "Não é porta."
       },
       "hint": "Veja a imagem.",
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "nação"
+          "text": "rede"
         },
         {
           "id": "b",
-          "text": "rede"
+          "text": "nação"
         },
         {
           "id": "c",
           "text": "trombeta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Farei deles uma só nação na terra",
       "feedbackCorrect": "A palavra é nação.",
       "feedbackWrong": {
-        "b": "Não é rede.",
+        "a": "Não é rede.",
         "c": "Não é trombeta."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note o que Deus fará deles, um só, na terra.",
       "learningObjective": "Lembrar a nação.",
       "evidence": [
         "Ezequiel 37:22"
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Santo em Israel"
+          "text": "Cedro no Líbano"
         },
         {
           "id": "b",
-          "text": "Cedro no Líbano"
+          "text": "Santo em Israel"
         },
         {
           "id": "c",
           "text": "Porta fechada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as nações saberão que eu sou o Senhor, o Santo em Israel",
       "feedbackCorrect": "O reconhecimento fecha a travessia.",
       "feedbackWrong": {
-        "b": "Cedro está em 31.",
+        "a": "Cedro está em 31.",
         "c": "Porta está em 44."
       },
       "hint": "Compare o saber.",
@@ -423,23 +423,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Gogue"
+          "text": "Filho do homem"
         },
         {
           "id": "b",
-          "text": "Filho do homem"
+          "text": "Gogue"
         },
         {
           "id": "c",
           "text": "rosto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "volta o teu rosto contra Gogue, da terra de Magogue",
       "feedbackCorrect": "O alvo é Gogue.",
       "feedbackWrong": {
-        "b": "É o endereço da fala, não o alvo.",
+        "a": "É o endereço da fala, não o alvo.",
         "c": "O rosto é voltado; o alvo é Gogue."
       },
       "hint": "Procure o nome.",
@@ -521,7 +521,7 @@
       "feedbackWrong": {
         "true": "O texto diz cairás."
       },
-      "hint": "Veja 39:4.",
+      "hint": "Veja o que acontece a Gogue e às tropas nos montes.",
       "learningObjective": "Ver a queda.",
       "evidence": [
         "Ezequiel 39:4"
@@ -582,29 +582,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A união do povo acompanha o reconhecimento das nações"
-        },
-        {
-          "id": "b",
-          "text": "A união esconde o nome"
-        },
-        {
-          "id": "c",
           "text": "Gogue une as casas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O Santo divide as nações"
+        },
+        {
+          "id": "c",
+          "text": "A união esconde o nome"
+        },
+        {
+          "id": "d",
+          "text": "União revela o Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Farei deles uma só nação na terra",
       "feedbackCorrect": "União e revelação andam juntos.",
       "feedbackWrong": {
-        "b": "O nome é conhecido.",
-        "c": "Gogue cai.",
-        "d": "Há um só povo."
+        "a": "Gogue cai.",
+        "b": "Há um só povo.",
+        "c": "O nome é conhecido."
       },
       "hint": "Una nação e Santo.",
       "learningObjective": "Relacionar união e saber.",
@@ -674,26 +674,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tempestade"
+          "text": "cordeiro"
         },
         {
           "id": "b",
-          "text": "cordeiro"
+          "text": "tempestade"
         },
         {
           "id": "c",
           "text": "cedro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "virás como tempestade",
       "feedbackCorrect": "A palavra é tempestade.",
       "feedbackWrong": {
-        "b": "Não é cordeiro.",
+        "a": "Não é cordeiro.",
         "c": "Não é cedro."
       },
-      "hint": "Veja a comparação.",
+      "hint": "Note a imagem com que a subida é comparada.",
       "learningObjective": "Lembrar a tempestade.",
       "evidence": [
         "Ezequiel 38:9"
@@ -722,23 +722,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Um rebanho um pastor"
+          "text": "Rede sobre Faraó"
         },
         {
           "id": "b",
-          "text": "Rede sobre Faraó"
+          "text": "Um rebanho um pastor"
         },
         {
           "id": "c",
           "text": "Porta fechada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos terão um só pastor",
       "feedbackCorrect": "Nos dois, um pastor reúne.",
       "feedbackWrong": {
-        "b": "Rede está em 32.",
+        "a": "Rede está em 32.",
         "c": "Porta está em 44."
       },
       "hint": "Compare o pastor.",
@@ -766,11 +766,11 @@
         },
         {
           "id": "b",
-          "text": "campo"
+          "text": "SENHOR"
         },
         {
           "id": "c",
-          "text": "SENHOR"
+          "text": "campo"
         }
       ],
       "correctOptionId": "a",
@@ -778,8 +778,8 @@
       "evidenceSpan": "Cairás em campo aberto, porque eu falei",
       "feedbackCorrect": "\"Porque\" marca a causa.",
       "feedbackWrong": {
-        "b": "É o lugar.",
-        "c": "É quem fala."
+        "b": "É quem fala.",
+        "c": "É o lugar."
       },
       "hint": "Procure o marcador.",
       "learningObjective": "Tocar a causa.",
@@ -862,7 +862,7 @@
       "feedbackWrong": {
         "true": "O texto nega."
       },
-      "hint": "Veja 39:7.",
+      "hint": "Veja o que Deus fará com o santo nome daqui em diante.",
       "learningObjective": "Rejeitar a profanação.",
       "evidence": [
         "Ezequiel 39:7"
@@ -883,7 +883,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cairás"
+          "text": "tropas"
         },
         {
           "id": "b",
@@ -891,16 +891,16 @@
         },
         {
           "id": "c",
-          "text": "tropas"
+          "text": "cairás"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Nos montes de Israel, cairás",
       "feedbackCorrect": "Ele cairá.",
       "feedbackWrong": {
-        "b": "É o lugar.",
-        "c": "Caem com ele."
+        "a": "Caem com ele.",
+        "b": "É o lugar."
       },
       "hint": "Procure o verbo.",
       "learningObjective": "Tocar a derrota.",
@@ -923,11 +923,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus une o povo e revela o Santo na queda de Gogue"
+          "text": "As casas ficam divididas"
         },
         {
           "id": "b",
-          "text": "As casas ficam divididas"
+          "text": "O nome continua profanado"
         },
         {
           "id": "c",
@@ -935,17 +935,17 @@
         },
         {
           "id": "d",
-          "text": "O nome continua profanado"
+          "text": "Deus une e revela o Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "as nações saberão que eu sou o Senhor, o Santo em Israel",
       "feedbackCorrect": "União e revelação.",
       "feedbackWrong": {
-        "b": "Há uma nação.",
-        "c": "Ele cai.",
-        "d": "Jamais permitirá."
+        "a": "Há uma nação.",
+        "b": "Jamais permitirá.",
+        "c": "Ele cai."
       },
       "hint": "Una união e Santo.",
       "learningObjective": "Escolher a interpretação.",
@@ -1016,26 +1016,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fogo"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "fogo"
         },
         {
           "id": "c",
           "text": "ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Enviarei fogo a Magogue",
       "feedbackCorrect": "A palavra é fogo.",
       "feedbackWrong": {
-        "b": "Não é paz.",
+        "a": "Não é paz.",
         "c": "Não é ouro."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o que é enviado a Magogue e às ilhas.",
       "learningObjective": "Lembrar o fogo.",
       "evidence": [
         "Ezequiel 39:6"
@@ -1064,24 +1064,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Saibam que eu sou o Senhor"
-        },
-        {
-          "id": "b",
           "text": "Duas varas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cedro"
+        },
+        {
+          "id": "c",
+          "text": "Saibam que eu sou o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "as nações saberão que eu sou o Senhor",
       "feedbackCorrect": "Nos dois, as nações devem saber.",
       "feedbackWrong": {
-        "b": "Varas estão em 37.",
-        "c": "Cedro está em 31."
+        "a": "Varas estão em 37.",
+        "b": "Cedro está em 31."
       },
       "hint": "Compare o saber.",
       "learningObjective": "Ligar a Isaías.",
@@ -1104,7 +1104,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Santo"
+          "text": "povo"
         },
         {
           "id": "b",
@@ -1112,16 +1112,16 @@
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Santo em Israel",
       "feedbackCorrect": "O título é Santo.",
       "feedbackWrong": {
-        "b": "São quem sabe.",
-        "c": "É Israel."
+        "a": "É Israel.",
+        "b": "São quem sabe."
       },
       "hint": "Procure o título.",
       "learningObjective": "Tocar o Santo.",

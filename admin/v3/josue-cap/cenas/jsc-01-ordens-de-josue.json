@@ -200,23 +200,23 @@
       "options": [
         {
           "id": "a",
-          "text": "líderes do povo"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "líderes do povo"
         },
         {
           "id": "c",
           "text": "ordens"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ordens aos líderes do povo",
       "feedbackCorrect": "Josué falou primeiro aos líderes do povo.",
       "feedbackWrong": {
-        "b": "Então marca o tempo; o destinatário são os líderes.",
+        "a": "Então marca o tempo; o destinatário são os líderes.",
         "c": "Ordens é o que ele deu; a quem? aos líderes do povo."
       },
       "hint": "Veja o complemento de deu ordens.",
@@ -244,15 +244,15 @@
         },
         {
           "id": "b",
-          "text": "Só armas para a guerra"
-        },
-        {
-          "id": "c",
           "text": "Permissão para ficar no Egito"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Um novo líder no lugar de Josué"
+        },
+        {
+          "id": "d",
+          "text": "Só armas para a guerra"
         }
       ],
       "correctOptionId": "a",
@@ -260,9 +260,9 @@
       "evidenceSpan": "vos dá descanso e vos dá esta terra",
       "feedbackCorrect": "Moisés havia dito: o Senhor dá descanso e esta terra.",
       "feedbackWrong": {
-        "b": "O versículo fala de descanso e terra, não só de armas.",
-        "c": "Não há volta ao Egito; há descanso e terra.",
-        "d": "O líder aqui é Josué; o dom é descanso e terra."
+        "b": "Não há volta ao Egito; há descanso e terra.",
+        "c": "O líder aqui é Josué; o dom é descanso e terra.",
+        "d": "O versículo fala de descanso e terra, não só de armas."
       },
       "hint": "Repare o que Moisés disse que o Senhor dá.",
       "learningObjective": "Reconhecer o duplo dom: descanso e terra.",
@@ -382,11 +382,11 @@
         },
         {
           "id": "b",
-          "text": "Pedido para voltar ao Egito"
+          "text": "Recusa de atravessar o Jordão"
         },
         {
           "id": "c",
-          "text": "Recusa de atravessar o Jordão"
+          "text": "Pedido para voltar ao Egito"
         }
       ],
       "correctOptionId": "a",
@@ -394,8 +394,8 @@
       "evidenceSpan": "Tudo quanto nos ordenares faremos",
       "feedbackCorrect": "Diante da preparação, o povo promete fazer e ir.",
       "feedbackWrong": {
-        "b": "Não há volta ao Egito neste versículo.",
-        "c": "Eles prometem ir, não recusam a travessia."
+        "b": "Eles prometem ir, não recusam a travessia.",
+        "c": "Não há volta ao Egito neste versículo."
       },
       "hint": "Veja o que eles dizem que farão.",
       "learningObjective": "Ligar o preparo à promessa de obediência.",
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "gado"
         },
         {
           "id": "b",
@@ -461,16 +461,16 @@
         },
         {
           "id": "c",
-          "text": "gado"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "permanecerão na terra que Moisés vos deu deste lado do Jordão; porém vós",
       "feedbackCorrect": "O porém introduz a virada: os valentes passam à frente.",
       "feedbackWrong": {
-        "b": "Mulheres nomeia quem fica, não a marca do contraste.",
-        "c": "Gado fica com as famílias; a marca é porém."
+        "a": "Gado fica com as famílias; a marca é porém.",
+        "b": "Mulheres nomeia quem fica, não a marca do contraste."
       },
       "hint": "Procure a conjunção depois de permanecerão.",
       "learningObjective": "Tocar o marcador do contraste no versículo.",
@@ -497,15 +497,15 @@
         },
         {
           "id": "b",
-          "text": "Assim que cruzarem o Jordão"
-        },
-        {
-          "id": "c",
           "text": "Antes de ajudar qualquer irmão"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Quando Moisés voltar a ordenar"
+        },
+        {
+          "id": "d",
+          "text": "Assim que cruzarem o Jordão"
         }
       ],
       "correctOptionId": "a",
@@ -513,9 +513,9 @@
       "evidenceSpan": "Até que o Senhor dê descanso a vossos irmãos",
       "feedbackCorrect": "Só voltam depois do descanso e da posse dos irmãos.",
       "feedbackWrong": {
-        "b": "Cruzar não basta; há de ajudar até a posse dos irmãos.",
-        "c": "A ordem é ajudar primeiro, não voltar antes.",
-        "d": "Moisés já ordenou; agora o prazo é o descanso dos irmãos."
+        "b": "A ordem é ajudar primeiro, não voltar antes.",
+        "c": "Moisés já ordenou; agora o prazo é o descanso dos irmãos.",
+        "d": "Cruzar não basta; há de ajudar até a posse dos irmãos."
       },
       "hint": "Leia o Até que no início do versículo.",
       "learningObjective": "Entender a sequência do compromisso fraterno.",
@@ -561,7 +561,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem de Josué; a promessa do povo vem no fim."
       },
-      "hint": "Quem fala primeiro no trecho?",
+      "hint": "Josué chama à travessia e as tribos do leste respondem com promessa.",
       "learningObjective": "Ver a sequência de ordem, lembrete e resposta.",
       "evidence": [
         "Josué 1:10–18"
@@ -583,7 +583,7 @@
       "options": [
         {
           "id": "a",
-          "text": "possuirdes"
+          "text": "vendê-la"
         },
         {
           "id": "b",
@@ -591,16 +591,16 @@
         },
         {
           "id": "c",
-          "text": "vendê-la"
+          "text": "possuirdes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vos dá para a possuirdes",
       "feedbackCorrect": "O fim da ordem é possuir a terra dada pelo Senhor.",
       "feedbackWrong": {
-        "b": "Não é abandonar: o verbo é possuirdes.",
-        "c": "O texto fala de posse, não de venda."
+        "a": "O texto fala de posse, não de venda.",
+        "b": "Não é abandonar: o verbo é possuirdes."
       },
       "hint": "Olhe o infinitivo no fim da ordem.",
       "learningObjective": "Lembrar o verbo que carrega o propósito da entrada.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esteja contigo"
-        },
-        {
-          "id": "b",
           "text": "ouvimos a Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "assim também"
+        },
+        {
+          "id": "c",
+          "text": "esteja contigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "somente que o Senhor, teu Deus, esteja contigo",
       "feedbackCorrect": "A condição é que o Senhor esteja com Josué.",
       "feedbackWrong": {
-        "b": "Isso compara o passado; a condição é esteja contigo.",
-        "c": "Assim também liga a escuta; a condição é a presença."
+        "a": "Isso compara o passado; a condição é esteja contigo.",
+        "b": "Assim também liga a escuta; a condição é a presença."
       },
       "hint": "Olhe o pedido depois de somente que.",
       "learningObjective": "Tocar a condição da presença divina.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Obediência plena a Josué, sob a presença do Senhor"
-        },
-        {
-          "id": "b",
           "text": "Obediência só às ordens fáceis de Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Liberdade para rebelar-se sem consequência"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Descanso imediato sem atravessar o Jordão"
+        },
+        {
+          "id": "d",
+          "text": "Obediência plena a Josué, sob a presença do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "assim também te ouviremos; somente que o Senhor, teu Deus, esteja contigo",
       "feedbackCorrect": "Fazer, ir e ouvir, com o Senhor presente e rebelião punida.",
       "feedbackWrong": {
-        "b": "Eles prometem tudo quanto ordenares, não só o fácil.",
-        "c": "O rebelde será morto; não há liberdade para rebelar-se.",
-        "d": "O descanso vem com posse e ajuda; não há atalho sem travessia."
+        "a": "Eles prometem tudo quanto ordenares, não só o fácil.",
+        "b": "O rebelde será morto; não há liberdade para rebelar-se.",
+        "c": "O descanso vem com posse e ajuda; não há atalho sem travessia."
       },
       "hint": "Una a promessa de ouvir e a condição do Senhor.",
       "learningObjective": "Interpretar a aliança de obediência sob a presença de Deus.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Comece pelo passado com Moisés; a condição do Senhor fecha."
       },
-      "hint": "A comparação com Moisés vem primeiro.",
+      "hint": "A obediência dada a Moisés se estende a Josué, com o Senhor junto dele.",
       "learningObjective": "Encadear memória, promessa e presença.",
       "evidence": [
         "Josué 1:16–18"

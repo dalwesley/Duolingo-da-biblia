@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "à mesa"
-        },
-        {
-          "id": "b",
           "text": "o pão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lhes deu"
+        },
+        {
+          "id": "c",
+          "text": "à mesa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tomou o pão",
       "feedbackCorrect": "À mesa ele toma o pão, e é esse alimento que parte e entrega.",
       "feedbackWrong": {
-        "a": "À mesa indica o lugar. A pergunta pede o que ele tomou.",
-        "c": "Dar é o que ele faz depois. A pergunta pede o que ele tomou."
+        "b": "Dar é o que ele faz depois. A pergunta pede o que ele tomou.",
+        "c": "À mesa indica o lugar. A pergunta pede o que ele tomou."
       },
       "hint": "Procure o alimento que ele toma nas mãos.",
       "learningObjective": "Identificar o que ele toma quando estão à mesa.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "declina"
+          "text": "chega"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "chega"
+          "text": "declina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o dia já declina",
       "feedbackCorrect": "O dia já declina. Por isso eles pedem que ele fique.",
       "feedbackWrong": {
-        "b": "O dia não nasce nessa fala. O movimento é o oposto.",
-        "c": "A fala não diz que o dia chega. O verbo é outro."
+        "a": "A fala não diz que o dia chega. O verbo é outro.",
+        "b": "O dia não nasce nessa fala. O movimento é o oposto."
       },
       "hint": "Olhe o verbo do dia no fim do convite.",
       "learningObjective": "Lembrar o que o dia já faz quando eles pedem que ele fique.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Busca pelos onze reunidos"
+          "text": "Reconhecimento ao partir o pão"
         },
         {
           "id": "b",
-          "text": "Convite para seguir viagem"
+          "text": "Busca pelos onze reunidos"
         },
         {
           "id": "c",
-          "text": "Reconhecimento ao partir o pão"
+          "text": "Convite para seguir viagem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foi reconhecido ao partir o pão",
       "feedbackCorrect": "O versículo fecha a cena nesse reconhecimento, no gesto do pão.",
       "feedbackWrong": {
-        "a": "Os onze surgem na volta. Este versículo fala do reconhecimento.",
-        "b": "Seguir em frente foi só uma menção dele. Eles pediram o contrário."
+        "b": "Os onze surgem na volta. Este versículo fala do reconhecimento.",
+        "c": "Seguir em frente foi só uma menção dele. Eles pediram o contrário."
       },
       "hint": "Leia o fim do versículo, no modo do reconhecimento.",
       "learningObjective": "Ligar o relato final ao reconhecimento no gesto do pão.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "desapareceu"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "desapareceu"
         },
         {
           "id": "c",
           "text": "olhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, os olhos deles foram abertos",
       "feedbackCorrect": "Então abre o versículo e marca o que segue o gesto à mesa.",
       "feedbackWrong": {
-        "a": "Esse verbo é o desfecho. Quem introduz a sequência vem no início.",
+        "b": "Esse verbo é o desfecho. Quem introduz a sequência vem no início.",
         "c": "Olhos diz o que se abre. A palavra que introduz a cena vem antes."
       },
       "hint": "Ela abre o versículo, antes de falar dos olhos.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele permanece sentado e visível com eles"
+          "text": "O coração deixa de arder nesse instante"
         },
         {
           "id": "b",
-          "text": "O fato só se confirma em Jerusalém"
-        },
-        {
-          "id": "c",
           "text": "Ele some da vista logo em seguida"
         },
         {
+          "id": "c",
+          "text": "Ele permanece sentado e visível com eles"
+        },
+        {
           "id": "d",
-          "text": "O coração deixa de arder nesse instante"
+          "text": "O fato só se confirma em Jerusalém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas ele desapareceu de sua vista",
       "feedbackCorrect": "O reconhecimento e o sumiço vêm juntos. Ele não fica à vista.",
       "feedbackWrong": {
-        "a": "O texto não o deixa sentado à vista. Ele some em seguida.",
-        "b": "O reconhecimento é à mesa, antes da volta a Jerusalém.",
-        "d": "O ardor é memória do caminho. Não se apaga nesse instante."
+        "a": "O ardor é memória do caminho. Não se apaga nesse instante.",
+        "c": "O texto não o deixa sentado à vista. Ele some em seguida.",
+        "d": "O reconhecimento é à mesa, antes da volta a Jerusalém."
       },
       "hint": "Leia a frase que vem depois de eles o reconhecerem.",
       "learningObjective": "Relacionar o reconhecimento ao desaparecimento da vista deles.",
@@ -594,20 +594,20 @@
         },
         {
           "id": "b",
-          "text": "doía"
+          "text": "ardia"
         },
         {
           "id": "c",
-          "text": "ardia"
+          "text": "doía"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ardia o nosso coração",
       "feedbackCorrect": "Eles lembram que o coração ardia enquanto ele falava no caminho.",
       "feedbackWrong": {
         "a": "O texto não fala de batida. O verbo do coração é outro.",
-        "b": "Não é dor. Eles lembram um ardor enquanto ele falava."
+        "c": "Não é dor. Eles lembram um ardor enquanto ele falava."
       },
       "hint": "Ouça o verbo que eles usam ao falar do coração.",
       "learningObjective": "Identificar o que o coração fazia enquanto ele falava no caminho.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "No partir do pão"
+          "text": "Doutrina dos apóstolos"
         },
         {
           "id": "c",
-          "text": "Doutrina dos apóstolos"
+          "text": "No partir do pão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi reconhecido ao partir o pão",
       "feedbackCorrect": "Os dois textos apontam o partir do pão como gesto da comunhão.",
       "feedbackWrong": {
         "a": "As orações fecham o versículo de Atos. O elo com Lucas é outro.",
-        "c": "A doutrina está em Atos, mas Lucas 24:35 destaca outro gesto."
+        "b": "A doutrina está em Atos, mas Lucas 24:35 destaca outro gesto."
       },
       "hint": "Compare o gesto nomeado no fim de cada texto.",
       "learningObjective": "Relacionar o reconhecimento à mesa ao partir do pão em Atos.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "havia ocorrido"
+          "text": "partir o pão"
         },
         {
           "id": "c",
-          "text": "partir o pão"
+          "text": "havia ocorrido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "reconhecido ao partir o pão",
       "feedbackCorrect": "O versículo fecha dizendo em que gesto ocorreu o reconhecimento.",
       "feedbackWrong": {
         "a": "O caminho é o que houve antes. O modo do reconhecimento vem no fim.",
-        "b": "Isso abre o relato do caminho, não o modo do reconhecimento."
+        "c": "Isso abre o relato do caminho, não o modo do reconhecimento."
       },
       "hint": "Olhe o fim do versículo, depois da palavra reconhecido.",
       "learningObjective": "Localizar o trecho que sustenta como ele foi reconhecido.",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ressuscitou"
+          "text": "falou"
         },
         {
           "id": "b",
@@ -854,18 +854,18 @@
         },
         {
           "id": "c",
-          "text": "falou"
+          "text": "ressuscitou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor ressuscitou",
       "feedbackCorrect": "A fala dos onze começa por aí. O Senhor ressuscitou.",
       "feedbackWrong": {
-        "b": "Aparecer não é o verbo logo após o Senhor. O texto diz outro.",
-        "c": "Falar foi no caminho. Aqui os onze afirmam outro verbo."
+        "a": "Falar foi no caminho. Aqui os onze afirmam outro verbo.",
+        "b": "Aparecer não é o verbo logo após o Senhor. O texto diz outro."
       },
-      "hint": "Leia o primeiro verbo que vem depois de o Senhor.",
+      "hint": "A frase confirma um fato e uma visita a Simão.",
       "learningObjective": "Lembrar o verbo que anuncia o que ocorreu com o Senhor.",
       "evidence": [
         "Lucas 24:34"

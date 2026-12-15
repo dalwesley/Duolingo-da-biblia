@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "entre os"
+          "text": "saquitel de mirra"
         },
         {
           "id": "c",
-          "text": "saquitel de mirra"
+          "text": "entre os"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um saquitel de mirra",
       "feedbackCorrect": "Para ela, o amado é um saquitel de mirra.",
       "feedbackWrong": {
         "a": "\"Meu amado\" nomeia quem ele é; a imagem está depois.",
-        "b": "Isso só liga a frase; a imagem do amado é outra."
+        "c": "Isso só liga a frase; a imagem do amado é outra."
       },
       "hint": "Procure a imagem depois de \"para mim\".",
       "learningObjective": "Identificar a imagem do amado como mirra.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei fecha a casa"
-        },
-        {
-          "id": "b",
           "text": "As vigas caem sozinhas"
         },
         {
+          "id": "b",
+          "text": "O nardo dela exala perfume"
+        },
+        {
           "id": "c",
-          "text": "Ela foge do encontro"
+          "text": "O rei fecha a casa"
         },
         {
           "id": "d",
-          "text": "O nardo dela exala perfume"
+          "text": "Ela foge do encontro"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o meu nardo exala o seu perfume",
       "feedbackCorrect": "Enquanto o rei está à mesa, o nardo dela exala perfume.",
       "feedbackWrong": {
-        "a": "Não há fechamento da casa neste versículo.",
-        "b": "As vigas aparecem em 1:17, não aqui.",
-        "c": "O texto não fala de fuga; fala de perfume."
+        "a": "As vigas aparecem em 1:17, não aqui.",
+        "c": "Não há fechamento da casa neste versículo.",
+        "d": "O texto não fala de fuga; fala de perfume."
       },
       "hint": "Veja o que o nardo faz no versículo.",
       "learningObjective": "Reconhecer o perfume no momento da mesa.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pelo primeiro \"Eis que tu és formosa\"; os olhos vêm no fim."
       },
-      "hint": "Siga a ordem: elogio, repetição, olhos.",
+      "hint": "Note o elogio da beleza junto da imagem dos olhos.",
       "learningObjective": "Seguir a ordem literal do elogio.",
       "evidence": [
         "Cantares 1:15"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vergonha de nomear o outro"
-        },
-        {
-          "id": "b",
           "text": "Silêncio forçado no encontro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Elogio aberto da beleza"
+        },
+        {
+          "id": "c",
+          "text": "Vergonha de nomear o outro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que tu és formosa, ó querida minha",
       "feedbackCorrect": "O contexto de nomeação aparece no elogio aberto: ela é formosa.",
       "feedbackWrong": {
-        "a": "O texto faz o oposto: nomeia com alegria.",
-        "b": "O versículo é cheio de palavras, não de silêncio."
+        "a": "O versículo é cheio de palavras, não de silêncio.",
+        "c": "O texto faz o oposto: nomeia com alegria."
       },
       "hint": "Veja o que ele diz em voz alta sobre ela.",
       "learningObjective": "Ligar o contexto do encontro ao elogio aberto.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mesa"
+          "text": "perfume"
         },
         {
           "id": "b",
-          "text": "Enquanto"
+          "text": "mesa"
         },
         {
           "id": "c",
-          "text": "perfume"
+          "text": "Enquanto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Enquanto o rei se encontra à sua mesa",
       "feedbackCorrect": "\"Enquanto\" marca a relação de tempo: mesa e perfume juntos.",
       "feedbackWrong": {
-        "a": "Mesa é o cenário; a palavra de tempo está no início.",
-        "c": "Perfume é o que acontece; a marca de tempo é outra."
+        "a": "Perfume é o que acontece; a marca de tempo é outra.",
+        "b": "Mesa é o cenário; a palavra de tempo está no início."
       },
       "hint": "Comece pela primeira palavra do versículo.",
       "learningObjective": "Tocar o marcador de sequência temporal.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O encontro acontece sem qualquer palavra"
-        },
-        {
-          "id": "b",
-          "text": "Eles evitam nomear um ao outro"
-        },
-        {
-          "id": "c",
           "text": "Só ela recebe elogio, nunca ele"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O encontro acontece sem qualquer palavra"
+        },
+        {
+          "id": "c",
           "text": "O elogio da beleza é mútuo"
+        },
+        {
+          "id": "d",
+          "text": "Eles evitam nomear um ao outro"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eis que és formoso e amável, ó meu amado",
       "feedbackCorrect": "Ele a chama formosa; ela o chama formoso e amável.",
       "feedbackWrong": {
-        "a": "Há palavras claras de um para o outro.",
-        "b": "Os versículos estão cheios de vocativos e elogios.",
-        "c": "Em 1:16 ela também elogia o amado."
+        "a": "Em 1:16 ela também elogia o amado.",
+        "b": "Há palavras claras de um para o outro.",
+        "d": "Os versículos estão cheios de vocativos e elogios."
       },
       "hint": "Compare o que ele diz em 1:15 com o que ela diz em 1:16.",
       "learningObjective": "Relacionar os elogios mútuos do casal.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo elogio inicial dele; o elogio mútuo vem depois."
       },
-      "hint": "Siga a ordem da cena: elogio, resposta, troca.",
+      "hint": "Note como elogio e perfume se encontram na beleza mútua.",
       "learningObjective": "Ordenar a estrutura do diálogo de amor.",
       "evidence": [
         "Cantares 1:9–16"
@@ -592,22 +592,22 @@
         },
         {
           "id": "b",
-          "text": "nardo"
+          "text": "vinho"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "nardo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o meu nardo exala o seu perfume",
       "feedbackCorrect": "É o nardo que exala perfume no momento da mesa.",
       "feedbackWrong": {
         "a": "O versículo nomeia o nardo, e não o incenso.",
-        "c": "O texto não fala de vinho neste versículo."
+        "b": "O texto não fala de vinho neste versículo."
       },
-      "hint": "Veja o que exala o perfume no versículo.",
+      "hint": "Repare no aroma que a amada chama de seu.",
       "learningObjective": "Lembrar o perfume que marca o encontro.",
       "evidence": [
         "Cantares 1:12"
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "cipreste"
+          "text": "nossa casa"
         },
         {
           "id": "b",
-          "text": "nossa casa"
+          "text": "cipreste"
         },
         {
           "id": "c",
           "text": "seus caibros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "As vigas da nossa casa são de cedro",
       "feedbackCorrect": "\"Nossa casa\" mostra o espaço compartilhado do amor.",
       "feedbackWrong": {
-        "a": "Cipreste é material; a partilha está em \"nossa casa\".",
+        "b": "Cipreste é material; a partilha está em \"nossa casa\".",
         "c": "Caibros descrevem a estrutura; a partilha está em \"nossa\"."
       },
       "hint": "Procure a palavra que mostra a quem a casa pertence.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O amor verdadeiro nunca usa palavras de elogio"
+          "text": "O amor santo nomeia a beleza sem vergonha"
         },
         {
           "id": "b",
-          "text": "O amor santo nomeia a beleza sem vergonha"
+          "text": "A beleza do outro deve ser escondida"
         },
         {
           "id": "c",
@@ -764,17 +764,17 @@
         },
         {
           "id": "d",
-          "text": "A beleza do outro deve ser escondida"
+          "text": "O amor verdadeiro nunca usa palavras de elogio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eis que tu és formosa, ó querida minha",
       "feedbackCorrect": "A cena é cheia de nomeação cuidadosa e elogio aberto.",
       "feedbackWrong": {
-        "a": "O texto está cheio de elogios falados.",
+        "b": "O amado e a amada dizem a beleza em voz alta.",
         "c": "Eles nomeiam um ao outro com clareza.",
-        "d": "O amado e a amada dizem a beleza em voz alta."
+        "d": "O texto está cheio de elogios falados."
       },
       "hint": "Una o elogio de 1:15–16 com o tom da cena.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -833,36 +833,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Cantares 1:15, que termo carrega o elogio central à amada?",
-      "prompt": "Em Cantares 1:15, que termo carrega o elogio central à amada?",
-      "cue": "Em Cantares 1:15, que termo carrega o elogio central à amada?",
+      "question": "Em Cantares 1:15, a que os olhos dela são comparados?",
+      "prompt": "Em Cantares 1:15, a que os olhos dela são comparados?",
+      "cue": "Em Cantares 1:15, a que os olhos dela são comparados?",
       "verseRef": "Cantares 1:15",
       "passageText": "Eis que tu és formosa, ó querida minha, eis que tu és formosa; os teus olhos são como os das pombas.",
-      "template": "Eis que tu és ___, ó querida minha, eis que tu és formosa; os teus olhos são como os das pombas.",
+      "template": "Eis que tu és formosa, ó querida minha, eis que tu és formosa; os teus olhos são como os das ___.",
       "options": [
         {
           "id": "a",
-          "text": "formosa"
+          "text": "gazelas"
         },
         {
           "id": "b",
-          "text": "oculta"
+          "text": "ovelhas"
         },
         {
           "id": "c",
-          "text": "triste"
+          "text": "pombas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tu és formosa",
-      "feedbackCorrect": "\"Formosa\" é o termo que carrega o elogio repetido.",
+      "feedbackCorrect": "Os olhos são comparados aos das pombas.",
       "feedbackWrong": {
-        "b": "O elogio é aberto, não oculto.",
-        "c": "O texto não a chama triste."
+        "a": "Gazelas não aparecem neste elogio.",
+        "b": "Ovelhas não são a imagem dos olhos."
       },
-      "hint": "Veja o adjetivo repetido no versículo.",
-      "learningObjective": "Lembrar o termo teológico-afetivo do elogio.",
+      "hint": "Repare na imagem usada para os olhos.",
+      "learningObjective": "Lembrar a imagem dos olhos neste elogio.",
       "evidence": [
         "Cantares 1:15"
       ]
@@ -890,11 +890,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio obrigatório no casal"
+          "text": "Fuga de toda proximidade"
         },
         {
           "id": "b",
-          "text": "Fuga de toda proximidade"
+          "text": "Silêncio obrigatório no casal"
         },
         {
           "id": "c",
@@ -906,8 +906,8 @@
       "evidenceSpan": "Eis que és formoso e amável, ó meu amado",
       "feedbackCorrect": "Os dois textos celebram a alegria no amor da aliança.",
       "feedbackWrong": {
-        "a": "Há palavras de alegria, não silêncio forçado.",
-        "b": "Os textos apontam proximidade, não fuga."
+        "a": "Os textos apontam proximidade, não fuga.",
+        "b": "Há palavras de alegria, não silêncio forçado."
       },
       "hint": "Compare o tom de alegria com o amado.",
       "learningObjective": "Ligar o Cântico ao ensino de alegrar-se no amor.",

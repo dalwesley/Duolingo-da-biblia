@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "coração de carne"
+          "text": "espírito novo"
         },
         {
           "id": "b",
-          "text": "espírito novo"
+          "text": "coração de carne"
         },
         {
           "id": "c",
           "text": "coração novo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tirarei deles o coração de pedra e lhes darei um coração de carne",
       "feedbackCorrect": "Pedra → carne.",
       "feedbackWrong": {
-        "b": "É colocado dentro; a troca da pedra é pela carne.",
+        "a": "É colocado dentro; a troca da pedra é pela carne.",
         "c": "É o dom geral; a troca da pedra é pela carne."
       },
       "hint": "Procure o contraste com pedra.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelo seu santo nome"
+          "text": "Por ouro do templo"
         },
         {
           "id": "b",
-          "text": "Por mérito de Israel"
-        },
-        {
-          "id": "c",
           "text": "Por pedido das nações"
         },
         {
+          "id": "c",
+          "text": "Por mérito de Israel"
+        },
+        {
           "id": "d",
-          "text": "Por ouro do templo"
+          "text": "Pelo seu santo nome"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "mas pelo meu santo nome, que vocês profanastes",
       "feedbackCorrect": "O motivo é o nome.",
       "feedbackWrong": {
-        "b": "Não é por amor a eles.",
-        "c": "Não é pedido das nações.",
-        "d": "Não há ouro aqui."
+        "a": "Não há ouro aqui.",
+        "b": "Não é pedido das nações.",
+        "c": "Não é por amor a eles."
       },
       "hint": "Leia o contraste.",
       "learningObjective": "Reconhecer o motivo.",
@@ -317,35 +317,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 36:26, lhes darei um ___ novo.",
-      "prompt": "Em Ezequiel 36:26, lhes darei um ___ novo.",
-      "cue": "Em Ezequiel 36:26, lhes darei um ___ novo.",
+      "question": "Em Ezequiel 36:26, ___ deles o coração de pedra.",
+      "prompt": "Em Ezequiel 36:26, ___ deles o coração de pedra.",
+      "cue": "Em Ezequiel 36:26, ___ deles o coração de pedra.",
       "verseRef": "Ezequiel 36:26",
       "passageText": "E lhes darei um coração novo e colocarei dentro deles um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne.",
-      "template": "E lhes darei um ___ novo e colocarei dentro deles um espírito novo; tirarei deles o coração de pedra e lhes darei um coração de carne.",
+      "template": "E lhes darei um coração novo e colocarei dentro deles um espírito novo; ___ deles o coração de pedra e lhes darei um coração de carne.",
       "options": [
         {
           "id": "a",
-          "text": "coração"
+          "text": "esconderei"
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "tirarei"
         },
         {
           "id": "c",
-          "text": "exército"
+          "text": "plantarei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lhes darei um coração novo",
-      "feedbackCorrect": "A palavra é coração.",
+      "feedbackCorrect": "A palavra é tirarei.",
       "feedbackWrong": {
-        "b": "Não é templo.",
-        "c": "Não é exército."
+        "a": "Não é esconderei.",
+        "c": "Não é plantarei."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note a ação ligada ao coração de pedra.",
       "learningObjective": "Lembrar o termo.",
       "evidence": [
         "Ezequiel 36:26"
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ação pelo nome"
+          "text": "Opróbrio da fome"
         },
         {
           "id": "b",
@@ -382,16 +382,16 @@
         },
         {
           "id": "c",
-          "text": "Opróbrio da fome"
+          "text": "Ação pelo nome"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não é por amor a vocês que eu faço isso, ó casa de Israel, mas pelo meu santo nome",
       "feedbackCorrect": "O motivo abre a restauração.",
       "feedbackWrong": {
-        "b": "É benefício posterior.",
-        "c": "É o que será removido."
+        "a": "É o que será removido.",
+        "b": "É benefício posterior."
       },
       "hint": "Compare o motivo.",
       "learningObjective": "Ligar ao contexto.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "O contraste é explícito."
       },
-      "hint": "Leia o \"não... mas\".",
+      "hint": "Note o motivo que vem depois da negativa sobre o amor.",
       "learningObjective": "Perceber o contraste.",
       "evidence": [
         "Ezequiel 36:22"
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "nações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas pelo meu santo nome",
       "feedbackCorrect": "\"Mas\" introduz o verdadeiro motivo.",
       "feedbackWrong": {
-        "b": "É o vocativo.",
+        "a": "É o vocativo.",
         "c": "É o cenário da profanação."
       },
-      "hint": "Procure a conjunção.",
+      "hint": "Observe a virada que troca o povo pelo nome.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 36:22"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O nome santo motiva o dom do coração novo"
+          "text": "Só há reunião geográfica sem mudança interior"
         },
         {
           "id": "b",
-          "text": "O mérito de Israel compra o espírito novo"
-        },
-        {
-          "id": "c",
           "text": "A pedra permanece apesar do nome"
         },
         {
+          "id": "c",
+          "text": "O nome santo motiva o dom do coração novo"
+        },
+        {
           "id": "d",
-          "text": "Só há reunião geográfica sem mudança interior"
+          "text": "O mérito de Israel compra o espírito novo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas pelo meu santo nome",
       "feedbackCorrect": "Nome → coração novo.",
       "feedbackWrong": {
-        "b": "Não é por amor a eles.",
-        "c": "A pedra é tirada.",
-        "d": "Há coração e Espírito."
+        "a": "Há coração e Espírito.",
+        "b": "A pedra é tirada.",
+        "d": "Não é por amor a eles."
       },
       "hint": "Una motivo e dom.",
       "learningObjective": "Relacionar os polos.",
@@ -629,7 +629,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lei no coração"
+          "text": "Opróbrio da fome"
         },
         {
           "id": "b",
@@ -637,16 +637,16 @@
         },
         {
           "id": "c",
-          "text": "Opróbrio da fome"
+          "text": "Lei no coração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lhes darei um coração novo",
       "feedbackCorrect": "Nos dois, Deus grava por dentro.",
       "feedbackWrong": {
-        "b": "É benefício agrícola.",
-        "c": "É o que será removido."
+        "a": "É o que será removido.",
+        "b": "É benefício agrícola."
       },
       "hint": "Compare o interior.",
       "learningObjective": "Relacionar a Jeremias.",
@@ -704,23 +704,23 @@
       "options": [
         {
           "id": "a",
-          "text": "andeis nos meus"
+          "text": "meu Espírito"
         },
         {
           "id": "b",
-          "text": "meu Espírito"
+          "text": "andeis nos meus"
         },
         {
           "id": "c",
           "text": "meus juízos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "farei com que andeis nos meus estatutos",
       "feedbackCorrect": "O efeito é andar nos estatutos.",
       "feedbackWrong": {
-        "b": "É o dom.",
+        "a": "É o dom.",
         "c": "É o que se guarda."
       },
       "hint": "Procure o efeito.",
@@ -744,11 +744,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus restaura pelo nome, com limpeza e coração novo"
+          "text": "Restaura pelo nome e o coração"
         },
         {
           "id": "b",
-          "text": "Deus restaura porque Israel merece"
+          "text": "O povo não precisa se envergonhar"
         },
         {
           "id": "c",
@@ -756,7 +756,7 @@
         },
         {
           "id": "d",
-          "text": "O povo não precisa se envergonhar"
+          "text": "Deus restaura porque Israel merece"
         }
       ],
       "correctOptionId": "a",
@@ -764,9 +764,9 @@
       "evidenceSpan": "mas pelo meu santo nome",
       "feedbackCorrect": "Nome → purificação → coração.",
       "feedbackWrong": {
-        "b": "Não é por amor a eles.",
+        "b": "Envergonhem-se.",
         "c": "Há coração e Espírito.",
-        "d": "Envergonhem-se."
+        "d": "Não é por amor a eles."
       },
       "hint": "Una motivo e dons.",
       "learningObjective": "Escolher a interpretação.",
@@ -840,11 +840,11 @@
         },
         {
           "id": "b",
-          "text": "exército"
+          "text": "Temor"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "Nome"
         }
       ],
       "correctOptionId": "a",
@@ -852,8 +852,8 @@
       "evidenceSpan": "colocarei dentro de vós o meu Espírito",
       "feedbackCorrect": "A palavra é Espírito.",
       "feedbackWrong": {
-        "b": "Não é exército.",
-        "c": "Não é ouro."
+        "b": "Não é \"Temor\". O versículo diz \"Espírito\": colocarei dentro de vós o meu Espírito.",
+        "c": "Não é \"Nome\". O versículo diz \"Espírito\": colocarei dentro de vós o meu Espírito."
       },
       "hint": "Veja o que é colocado.",
       "learningObjective": "Lembrar o termo.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Água e Espírito"
-        },
-        {
-          "id": "b",
           "text": "Trigo multiplicado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Opróbrio da fome"
+        },
+        {
+          "id": "c",
+          "text": "Água e Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "aspergirei água pura sobre vocês",
       "feedbackCorrect": "Nos dois, água e Espírito renovam.",
       "feedbackWrong": {
-        "b": "É benefício agrícola.",
-        "c": "É o que será removido."
+        "a": "É benefício agrícola.",
+        "b": "É o que será removido."
       },
       "hint": "Compare o que renova por dentro.",
       "learningObjective": "Ligar a João.",

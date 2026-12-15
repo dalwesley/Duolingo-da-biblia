@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "campos"
+          "text": "porcos"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "porcos"
+          "text": "campos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a cuidar de porcos",
       "feedbackCorrect": "O cidadão o enviou aos campos para cuidar de porcos.",
       "feedbackWrong": {
-        "a": "Os campos são o lugar; o cuidado é com os porcos.",
-        "b": "Os cidadãos são de quem ele se aproximou, não o que ele cuida."
+        "b": "Os cidadãos são de quem ele se aproximou, não o que ele cuida.",
+        "c": "Os campos são o lugar; o cuidado é com os porcos."
       },
       "hint": "Olhe o complemento do verbo cuidar, no fim.",
       "learningObjective": "Identificar o que o filho foi enviado a cuidar.",
@@ -249,24 +249,24 @@
         },
         {
           "id": "b",
-          "text": "O pai já não tem pão para ninguém"
+          "text": "Os trabalhadores têm pão em fartura"
         },
         {
           "id": "c",
-          "text": "Os trabalhadores têm pão em fartura"
+          "text": "O pai já não tem pão para ninguém"
         },
         {
           "id": "d",
           "text": "Os servos deixaram a casa do pai"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "trabalhadores de meu pai têm pão com fartura",
       "feedbackCorrect": "Caindo em si, ele lembra o pão com fartura na casa do pai.",
       "feedbackWrong": {
         "a": "O contraste é o oposto: eles têm fartura e ele está com fome.",
-        "b": "Há fartura na casa; o texto não diz que o pão acabou.",
+        "c": "Há fartura na casa; o texto não diz que o pão acabou.",
         "d": "Os trabalhadores permanecem na casa, com pão em fartura."
       },
       "hint": "Leia o que ele diz sobre os trabalhadores do pai.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O filho paga a dívida"
-        },
-        {
-          "id": "b",
           "text": "A fome cancela a volta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O pai corre ao encontro"
+        },
+        {
+          "id": "c",
+          "text": "O filho paga a dívida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "correndo, lançou-se ao seu pescoço e o beijou",
       "feedbackCorrect": "Mesmo sem bens, o pai corre, abraça e beija o filho que volta.",
       "feedbackWrong": {
-        "a": "O versículo não cobra dívida; mostra o pai indo ao encontro.",
-        "b": "A fome ficou para trás; o pai corre ao filho que volta."
+        "a": "A fome ficou para trás; o pai corre ao filho que volta.",
+        "c": "O versículo não cobra dívida; mostra o pai indo ao encontro."
       },
       "hint": "Veja o que o pai faz ao avistar quem volta sem bens.",
       "learningObjective": "Ligar a corrida do pai à volta de quem gastou tudo.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "servos"
+          "text": "rapidamente"
         },
         {
           "id": "c",
-          "text": "rapidamente"
+          "text": "servos"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "Mas o pai disse aos seus servos",
       "feedbackCorrect": "\"Mas\" abre o contraste: o pai não segue o tom da fala do filho.",
       "feedbackWrong": {
-        "b": "Servos são quem recebe a ordem, não a palavra do contraste.",
-        "c": "Rapidamente diz a pressa da ordem, não o contraste com a fala."
+        "b": "Rapidamente diz a pressa da ordem, não o contraste com a fala.",
+        "c": "Servos são quem recebe a ordem, não a palavra do contraste."
       },
       "hint": "Observe a palavra que abre o versículo.",
       "learningObjective": "Reconhecer o marcador de contraste na resposta do pai.",
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Vem uma grande fome e ele passa necessidade"
-        },
-        {
-          "id": "b",
           "text": "Os bens gastos lhe são devolvidos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Alguém lhe entrega as alfarrobas"
+        },
+        {
+          "id": "c",
+          "text": "Vem uma grande fome e ele passa necessidade"
         },
         {
           "id": "d",
           "text": "O pai sai correndo ao seu encontro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "depois de ter consumido tudo, sobreveio àquela terra uma grande fome",
       "feedbackCorrect": "Depois de consumir tudo, o resultado é a fome e a necessidade.",
       "feedbackWrong": {
-        "b": "Os bens não voltam; o texto fala em fome e necessidade.",
-        "c": "Ninguém lhe dá as alfarrobas; o resultado é a necessidade.",
+        "a": "Os bens não voltam; o texto fala em fome e necessidade.",
+        "b": "Ninguém lhe dá as alfarrobas; o resultado é a necessidade.",
         "d": "A corrida do pai vem bem adiante; aqui o resultado é a fome."
       },
       "hint": "Veja o que sobrevém logo após ele consumir tudo.",
@@ -590,23 +590,23 @@
       "options": [
         {
           "id": "a",
-          "text": "esperando"
+          "text": "correndo"
         },
         {
           "id": "b",
-          "text": "correndo"
+          "text": "esperando"
         },
         {
           "id": "c",
           "text": "parando"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "correndo, lançou-se",
       "feedbackCorrect": "Correndo: a compaixão vira pressa, e ele se lança ao pescoço.",
       "feedbackWrong": {
-        "a": "Ele não espera; a compaixão o põe a caminho na hora.",
+        "b": "Ele não espera; a compaixão o põe a caminho na hora.",
         "c": "Não há pausa; a compaixão segue em movimento até o abraço."
       },
       "hint": "Olhe a forma verbal entre a compaixão e o abraço.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Cobrança dos bens gastos"
+          "text": "Júbilo por quem volta"
         },
         {
           "id": "c",
-          "text": "Júbilo por quem volta"
+          "text": "Cobrança dos bens gastos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "E começaram a se alegrar",
       "feedbackCorrect": "Os dois textos ligam júbilo a quem se arrepende e volta.",
       "feedbackWrong": {
         "a": "Não há silêncio; Lucas 15:10 fala em júbilo pelo arrependido.",
-        "b": "Nenhum dos textos cobra os bens; os dois falam de alegria."
+        "c": "Nenhum dos textos cobra os bens; os dois falam de alegria."
       },
       "hint": "Compare o motivo da alegria nos dois trechos.",
       "learningObjective": "Relacionar a alegria de Lucas 15:24 ao júbilo de Lucas 15:10.",
@@ -714,7 +714,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o beijou"
+          "text": "ainda longe"
         },
         {
           "id": "b",
@@ -722,16 +722,16 @@
         },
         {
           "id": "c",
-          "text": "ainda longe"
+          "text": "o beijou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "enquanto estava ainda longe, seu pai o avistou",
       "feedbackCorrect": "A frase marca a distância: ele estava ainda longe.",
       "feedbackWrong": {
-        "a": "O beijo vem depois; a distância está na expressão do meio.",
-        "b": "\"Seu pai\" diz quem vê, não a distância em que o filho estava."
+        "b": "\"Seu pai\" diz quem vê, não a distância em que o filho estava.",
+        "c": "O beijo vem depois; a distância está na expressão do meio."
       },
       "hint": "Procure a expressão de distância antes da corrida.",
       "learningObjective": "Localizar no texto a distância do filho quando o pai o vê.",
@@ -758,25 +758,25 @@
         },
         {
           "id": "b",
-          "text": "O pai manda o filho de volta aos porcos"
-        },
-        {
-          "id": "c",
           "text": "A melhor roupa devolve a honra de filho"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A roupa só vem após pagar a dívida"
+        },
+        {
+          "id": "d",
+          "text": "O pai manda o filho de volta aos porcos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Trazei rapidamente a melhor roupa",
       "feedbackCorrect": "A ordem é a melhor roupa, sinal de honra, não de posto de servo.",
       "feedbackWrong": {
         "a": "O pai não confirma o posto de servo; manda vestir a melhor roupa.",
-        "b": "Nada o manda de volta aos porcos; a ordem é vestir e honrar.",
-        "d": "Não há condição de pagamento; a ordem da roupa é imediata."
+        "c": "Não há condição de pagamento; a ordem da roupa é imediata.",
+        "d": "Nada o manda de volta aos porcos; a ordem é vestir e honrar."
       },
       "hint": "Leia a primeira ordem que o pai dá aos servos.",
       "learningObjective": "Escolher a leitura que a ordem da melhor roupa sustenta.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escondido"
-        },
-        {
-          "id": "b",
           "text": "perdido"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ferido"
+        },
+        {
+          "id": "c",
+          "text": "escondido"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tinha-se perdido e foi encontrado",
       "feedbackCorrect": "Perdido é o termo do pai: o que se foi agora foi encontrado.",
       "feedbackWrong": {
-        "a": "Não é esconderijo; o pai diz que o filho se tinha perdido.",
-        "c": "O texto não fala de ferimento; fala de perdido e encontrado."
+        "b": "O texto não fala de ferimento; fala de perdido e encontrado.",
+        "c": "Não é esconderijo; o pai diz que o filho se tinha perdido."
       },
       "hint": "Leia a palavra que vem logo após tinha-se.",
       "learningObjective": "Lembrar o termo com que o pai descreve o filho que se foi.",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar e salvar perdidos"
+          "text": "Herança devolvida em dia"
         },
         {
           "id": "b",
-          "text": "Herança devolvida em dia"
+          "text": "Buscar e salvar perdidos"
         },
         {
           "id": "c",
           "text": "Festa apenas para justos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tinha-se perdido e foi encontrado",
       "feedbackCorrect": "Lucas 19:10 diz a mesma busca: buscar e salvar os perdidos.",
       "feedbackWrong": {
-        "b": "Não se trata de devolver herança; trata de achar o perdido.",
+        "a": "Não se trata de devolver herança; trata de achar o perdido.",
         "c": "A festa não é só para justos; o pai festeja o filho que se perdeu."
       },
       "hint": "Veja o que o Filho do Homem veio fazer.",

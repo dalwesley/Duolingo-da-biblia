@@ -204,7 +204,7 @@
       "feedbackWrong": {
         "false": "Lucas 1:31 afirma a concepção do filho e também o nome de Jesus."
       },
-      "hint": "Leia o que se diz do filho e do nome.",
+      "hint": "Ela concebe, dá à luz, e o nome é dado por ela.",
       "learningObjective": "Observar o anúncio do filho e do nome de Jesus.",
       "evidence": [
         "Lucas 1:31"
@@ -225,11 +225,11 @@
       "options": [
         {
           "id": "a",
-          "text": "sexto mês"
+          "text": "Nazaré"
         },
         {
           "id": "b",
-          "text": "Nazaré"
+          "text": "sexto mês"
         },
         {
           "id": "c",
@@ -241,8 +241,8 @@
       "evidenceSpan": "o anjo Gabriel foi enviado da parte de Deus",
       "feedbackCorrect": "Gabriel é o mensageiro enviado da parte de Deus para Nazaré.",
       "feedbackWrong": {
-        "a": "O sexto mês marca o tempo, não quem recebeu a missão.",
-        "b": "Nazaré é a cidade de destino, não o mensageiro enviado."
+        "a": "Nazaré é a cidade de destino, não o mensageiro enviado.",
+        "b": "O sexto mês marca o tempo, não quem recebeu a missão."
       },
       "hint": "Procure o nome de quem parte da presença de Deus.",
       "learningObjective": "Identificar o mensageiro enviado a Nazaré.",
@@ -265,29 +265,29 @@
       "options": [
         {
           "id": "a",
-          "text": "No templo, sentado no meio dos doutores"
-        },
-        {
-          "id": "b",
           "text": "Em Nazaré, na casa onde ele morava"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "No palácio, diante das autoridades"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Na estrada, entre os parentes e conhecidos"
+        },
+        {
+          "id": "d",
+          "text": "No templo, sentado no meio dos doutores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "encontraram-no no templo, assentado no meio dos doutores",
       "feedbackCorrect": "Três dias depois, eles o acham no templo, entre os doutores.",
       "feedbackWrong": {
-        "b": "Nazaré é a cidade de origem, não o lugar deste encontro.",
-        "c": "O texto fala do templo e dos doutores, não de um palácio.",
-        "d": "A busca entre parentes acontece na viagem, antes do retorno a Jerusalém."
+        "a": "Nazaré é a cidade de origem, não o lugar deste encontro.",
+        "b": "O texto fala do templo e dos doutores, não de um palácio.",
+        "c": "A busca entre parentes acontece na viagem, antes do retorno a Jerusalém."
       },
       "hint": "Veja o lugar citado depois dos três dias.",
       "learningObjective": "Observar onde Jesus foi encontrado depois da festa.",
@@ -355,24 +355,24 @@
       "options": [
         {
           "id": "a",
-          "text": "compartilhe"
-        },
-        {
-          "id": "b",
           "text": "troque"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "venda"
+        },
+        {
+          "id": "c",
+          "text": "compartilhe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "compartilhe com quem não tem",
       "feedbackCorrect": "João pede partilha: quem tem duas túnicas reparte com quem não tem.",
       "feedbackWrong": {
-        "b": "Trocar não é o pedido; João fala em repartir com quem não tem.",
-        "c": "Vender não é o que João manda; é compartilhar."
+        "a": "Trocar não é o pedido; João fala em repartir com quem não tem.",
+        "b": "Vender não é o que João manda; é compartilhar."
       },
       "hint": "Leia o verbo dirigido a quem tem duas túnicas.",
       "learningObjective": "Lembrar a ação concreta pedida a quem tem duas túnicas.",
@@ -403,7 +403,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A festa segue sem leitura"
+          "text": "A Escritura se cumpre hoje"
         },
         {
           "id": "b",
@@ -411,16 +411,16 @@
         },
         {
           "id": "c",
-          "text": "A Escritura se cumpre hoje"
+          "text": "A festa segue sem leitura"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "esta Escritura se cumpriu diante de vocês",
       "feedbackCorrect": "Jesus não deixa a leitura no passado: diz que ela se cumpre naquele dia.",
       "feedbackWrong": {
-        "a": "A cena é uma leitura na sinagoga, não a festa da Páscoa.",
-        "b": "Jesus abre o livro, lê e depois declara o cumprimento."
+        "b": "Jesus abre o livro, lê e depois declara o cumprimento.",
+        "c": "A cena é uma leitura na sinagoga, não a festa da Páscoa."
       },
       "hint": "Veja o que Jesus diz logo depois da leitura.",
       "learningObjective": "Ligar Lucas 4:21 ao cumprimento anunciado na sinagoga.",
@@ -562,11 +562,11 @@
       "options": [
         {
           "id": "a",
-          "text": "compreenderam"
+          "text": "palavras"
         },
         {
           "id": "b",
-          "text": "palavras"
+          "text": "compreenderam"
         },
         {
           "id": "c",
@@ -578,8 +578,8 @@
       "evidenceSpan": "porém, não compreenderam",
       "feedbackCorrect": "Porém marca o contraste: Jesus falou da casa do Pai, e eles não compreenderam.",
       "feedbackWrong": {
-        "a": "Compreenderam diz o que faltou; a virada do contraste está noutra palavra.",
-        "b": "Palavras nomeia o que Jesus dissera, não o contraste."
+        "a": "Palavras nomeia o que Jesus dissera, não o contraste.",
+        "b": "Compreenderam diz o que faltou; a virada do contraste está noutra palavra."
       },
       "hint": "Procure a palavra curta que muda a direção do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste na reação dos pais.",
@@ -602,15 +602,15 @@
       "options": [
         {
           "id": "a",
-          "text": "João troca a pergunta por um ritual secreto"
-        },
-        {
-          "id": "b",
           "text": "João pede que cada um guarde o que possui"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "João manda esperar o machado sem agir agora"
+        },
+        {
+          "id": "c",
+          "text": "João troca a pergunta por um ritual secreto"
         },
         {
           "id": "d",
@@ -622,9 +622,9 @@
       "evidenceSpan": "compartilhe com quem não tem",
       "feedbackCorrect": "A pergunta pede um caminho; João responde com partilha de roupa e comida.",
       "feedbackWrong": {
-        "a": "Não há ritual secreto: João fala de túnicas e de alimento.",
-        "b": "A ordem é repartir com quem não tem, não guardar para si.",
-        "c": "O machado aparece antes; aqui a resposta é uma ação de partilha."
+        "a": "A ordem é repartir com quem não tem, não guardar para si.",
+        "b": "O machado aparece antes; aqui a resposta é uma ação de partilha.",
+        "c": "Não há ritual secreto: João fala de túnicas e de alimento."
       },
       "hint": "Veja o que João manda fazer com a túnica e o alimento.",
       "learningObjective": "Relacionar a pergunta da multidão com a partilha pedida por João.",
@@ -694,24 +694,24 @@
       "options": [
         {
           "id": "a",
-          "text": "portanto"
-        },
-        {
-          "id": "b",
           "text": "contudo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "todavia"
+        },
+        {
+          "id": "c",
+          "text": "portanto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "portanto, também o Santo que há de nascer",
       "feedbackCorrect": "Portanto une a vinda do Espírito ao título do menino: Filho de Deus.",
       "feedbackWrong": {
-        "b": "Contudo marcaria oposição; o texto apresenta uma consequência.",
-        "c": "Todavia também oporia as partes; aqui uma leva à outra."
+        "a": "Contudo marcaria oposição; o texto apresenta uma consequência.",
+        "b": "Todavia também oporia as partes; aqui uma leva à outra."
       },
       "hint": "Veja a palavra entre a sombra do Altíssimo e o título do menino.",
       "learningObjective": "Reconhecer a palavra que liga o Espírito ao título do menino.",
@@ -746,11 +746,11 @@
         },
         {
           "id": "b",
-          "text": "O silêncio dos doutores"
+          "text": "A Páscoa em Jerusalém"
         },
         {
           "id": "c",
-          "text": "A Páscoa em Jerusalém"
+          "text": "O silêncio dos doutores"
         }
       ],
       "correctOptionId": "a",
@@ -758,8 +758,8 @@
       "evidenceSpan": "O Espírito do Senhor está sobre mim, porque me ungiu",
       "feedbackCorrect": "Isaías e Lucas falam do Espírito sobre quem foi ungido para anunciar.",
       "feedbackWrong": {
-        "b": "Os doutores estão no templo; aqui o vínculo é a unção do Espírito.",
-        "c": "A Páscoa aparece na infância de Jesus, não nesta leitura."
+        "b": "A Páscoa aparece na infância de Jesus, não nesta leitura.",
+        "c": "Os doutores estão no templo; aqui o vínculo é a unção do Espírito."
       },
       "hint": "Compare quem recebe o Espírito nos dois textos.",
       "learningObjective": "Relacionar a leitura de Nazaré com Isaías 61:1.",
@@ -787,22 +787,22 @@
         },
         {
           "id": "b",
-          "text": "frutos dignos"
+          "text": "estas pedras"
         },
         {
           "id": "c",
-          "text": "estas pedras"
+          "text": "frutos dignos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Produzam frutos dignos de arrependimento",
       "feedbackCorrect": "João pede frutos dignos: a mudança aparece em atos, não só em palavras.",
       "feedbackWrong": {
         "a": "Abraão é a origem que eles não devem usar como desculpa.",
-        "c": "As pedras entram na advertência de João, não no que ele manda produzir."
+        "b": "As pedras entram na advertência de João, não no que ele manda produzir."
       },
-      "hint": "Leia o que João manda produzir no início do versículo.",
+      "hint": "Abraão não serve de escudo; até as pedras podem virar filhos.",
       "learningObjective": "Identificar o sinal concreto que João exige da multidão.",
       "evidence": [
         "Lucas 3:8"
@@ -881,7 +881,7 @@
       "feedbackWrong": {
         "false": "O texto não adia o fato: a Escritura se cumpriu diante de quem acabou de ouvir."
       },
-      "hint": "Veja quando Jesus situa a Escritura e diante de quem.",
+      "hint": "O hoje marca o cumprimento, e os ouvintes acabam de escutar.",
       "learningObjective": "Interpretar o cumprimento da Escritura como algo já realizado ali.",
       "evidence": [
         "Lucas 4:21"
@@ -902,24 +902,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não conhecerá fim"
-        },
-        {
-          "id": "b",
           "text": "reinará"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "casa de Jacó"
+        },
+        {
+          "id": "c",
+          "text": "não conhecerá fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seu reino não conhecerá fim",
       "feedbackCorrect": "O reino anunciado não tem prazo: o texto diz que ele não conhecerá fim.",
       "feedbackWrong": {
-        "b": "Reinar é a ação; o alcance no tempo aparece noutra expressão.",
-        "c": "A casa de Jacó indica sobre quem ele reina, não até quando."
+        "a": "Reinar é a ação; o alcance no tempo aparece noutra expressão.",
+        "b": "A casa de Jacó indica sobre quem ele reina, não até quando."
       },
       "hint": "Leia a frase final, depois da casa de Jacó.",
       "learningObjective": "Localizar no texto o alcance do reino anunciado a Maria.",
@@ -946,25 +946,25 @@
         },
         {
           "id": "b",
-          "text": "O anjo repreende Maria por ter buscado essa honra"
+          "text": "O anúncio nasce do favor de Deus, não de um mérito de Maria"
         },
         {
           "id": "c",
-          "text": "Maria já merecia o anúncio por suas próprias obras"
+          "text": "O anjo repreende Maria por ter buscado essa honra"
         },
         {
           "id": "d",
-          "text": "O anúncio nasce do favor de Deus, não de um mérito de Maria"
+          "text": "Maria já merecia o anúncio por suas próprias obras"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você achou graça diante de Deus",
       "feedbackCorrect": "O anjo fala de graça: o anúncio vem do favor de Deus, não de mérito.",
       "feedbackWrong": {
         "a": "O medo é o que o anjo pede que ela deixe, não a base da mensagem.",
-        "b": "Não há repreensão: o anjo diz que ela não tema e que achou graça.",
-        "c": "O texto não lista obras de Maria; diz que ela achou graça diante de Deus."
+        "c": "Não há repreensão: o anjo diz que ela não tema e que achou graça.",
+        "d": "O texto não lista obras de Maria; diz que ela achou graça diante de Deus."
       },
       "hint": "Observe o que Maria achou diante de Deus.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o favor de Deus.",
@@ -1034,7 +1034,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vaidade"
+          "text": "vingança"
         },
         {
           "id": "b",
@@ -1042,7 +1042,7 @@
         },
         {
           "id": "c",
-          "text": "vingança"
+          "text": "vaidade"
         }
       ],
       "correctOptionId": "b",
@@ -1050,8 +1050,8 @@
       "evidenceSpan": "frutos dignos de arrependimento",
       "feedbackCorrect": "Os frutos que João pede são dignos de arrependimento: a vida mostra a mudança.",
       "feedbackWrong": {
-        "a": "Vaidade não cabe no pedido; João fala de uma mudança real.",
-        "c": "Vingança não é o termo; João pede fruto que mostre mudança de caminho."
+        "a": "Vingança não é o termo; João pede fruto que mostre mudança de caminho.",
+        "c": "Vaidade não cabe no pedido; João fala de uma mudança real."
       },
       "hint": "Leia a palavra que vem logo após dignos de.",
       "learningObjective": "Lembrar o termo que dá sentido aos frutos pedidos por João.",
@@ -1086,20 +1086,20 @@
         },
         {
           "id": "b",
-          "text": "O trono de Davi permanece"
+          "text": "Maria recusa o anúncio"
         },
         {
           "id": "c",
-          "text": "Maria recusa o anúncio"
+          "text": "O trono de Davi permanece"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lhe concederá o trono de Davi",
       "feedbackCorrect": "Samuel fala de um trono firme para sempre; o anjo anuncia esse trono a Maria.",
       "feedbackWrong": {
         "a": "Nada é cancelado: os dois textos falam de um reino que permanece.",
-        "c": "Maria faz uma pergunta depois; aqui o vínculo é o trono prometido."
+        "b": "Maria faz uma pergunta depois; aqui o vínculo é o trono prometido."
       },
       "hint": "Compare o que os dois textos dizem do trono.",
       "learningObjective": "Ligar o anúncio a Maria à promessa do trono de Davi.",
@@ -1123,11 +1123,11 @@
       "options": [
         {
           "id": "a",
-          "text": "buscavam"
+          "text": "sabem"
         },
         {
           "id": "b",
-          "text": "sabem"
+          "text": "buscavam"
         },
         {
           "id": "c",
@@ -1139,8 +1139,8 @@
       "evidenceSpan": "me é necessário estar na casa de meu Pai",
       "feedbackCorrect": "Necessário mostra que ficar ali não foi acaso: Jesus fala de um dever.",
       "feedbackWrong": {
-        "a": "Buscavam descreve a procura dos pais, não o dever de Jesus.",
-        "b": "Sabem abre a pergunta; o dever está no que ele diz ser preciso."
+        "a": "Sabem abre a pergunta; o dever está no que ele diz ser preciso.",
+        "b": "Buscavam descreve a procura dos pais, não o dever de Jesus."
       },
       "hint": "Procure o termo que qualifica o estar na casa.",
       "learningObjective": "Sustentar com o texto que a permanência no templo era necessária.",

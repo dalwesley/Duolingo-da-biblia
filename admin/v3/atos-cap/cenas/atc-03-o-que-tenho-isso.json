@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "juntos"
+          "text": "ao templo"
         },
         {
           "id": "b",
-          "text": "hora nona"
+          "text": "juntos"
         },
         {
           "id": "c",
-          "text": "ao templo"
+          "text": "hora nona"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "subiam juntos ao templo",
       "feedbackCorrect": "Subiam ao templo para a oração da hora nona.",
       "feedbackWrong": {
-        "a": "\"Juntos\" diz como iam, não para onde.",
-        "b": "\"Hora nona\" marca o tempo da oração, não o destino."
+        "b": "\"Juntos\" diz como iam, não para onde.",
+        "c": "\"Hora nona\" marca o tempo da oração, não o destino."
       },
       "hint": "Procure o lugar da oração.",
       "learningObjective": "Identificar o destino de Pedro e João.",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "O que possui, em nome de Jesus Cristo"
+          "text": "Prata e ouro em abundância"
         },
         {
           "id": "d",
-          "text": "Prata e ouro em abundância"
+          "text": "O que tem em nome de Jesus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o que possuo, isso te dou: em nome de Jesus Cristo",
       "feedbackCorrect": "Sem prata nem ouro, Pedro dá o que tem: o nome de Jesus.",
       "feedbackWrong": {
         "a": "O texto não fala de emprego; fala do nome de Jesus.",
         "b": "Não há carta: há ordem para levantar-se e andar.",
-        "d": "Ele diz explicitamente que não tem prata nem ouro."
+        "c": "Ele diz explicitamente que não tem prata nem ouro."
       },
       "hint": "Compare o que ele não tem com o que dá.",
       "learningObjective": "Observar o que Pedro oferece.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Esmola era o essencial"
+          "text": "O nome de Jesus basta"
         },
         {
           "id": "b",
-          "text": "O nome de Jesus basta"
+          "text": "Esmola era o essencial"
         },
         {
           "id": "c",
           "text": "Só dinheiro resolve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "em nome de Jesus Cristo, o Nazareno, levanta-te e anda",
       "feedbackCorrect": "O contraste é o ponto: sem ouro, o nome de Jesus levanta.",
       "feedbackWrong": {
-        "a": "O homem pedia esmola; Pedro dá algo maior.",
+        "b": "O homem pedia esmola; Pedro dá algo maior.",
         "c": "Pedro declara não ter prata nem ouro."
       },
       "hint": "Veja o que Pedro dá no lugar do ouro.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "prata"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "prata"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pedro, porém, respondeu",
       "feedbackCorrect": "\"Porém\" vira a expectativa: em vez de esmola, o nome de Jesus.",
       "feedbackWrong": {
-        "b": "\"Anda\" é a ordem final, não o marcador de contraste.",
-        "c": "\"Prata\" é o que falta; o contraste está em \"porém\"."
+        "a": "\"Prata\" é o que falta; o contraste está em \"porém\".",
+        "b": "\"Anda\" é a ordem final, não o marcador de contraste."
       },
       "hint": "Procure a palavra logo após \"Pedro\".",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "A ordem se cumpre: ao levantá-lo, os pés se firmam"
+          "text": "Pedro se arrepende e oferece só esmola"
         },
         {
           "id": "c",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Pedro se arrepende e oferece só esmola"
+          "text": "A ordem se cumpre e os pés se firmam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "imediatamente, os pés e tornozelos dele se firmaram",
       "feedbackCorrect": "A palavra em nome de Jesus produz resultado imediato.",
       "feedbackWrong": {
         "a": "João está com Pedro; ninguém impede o gesto.",
-        "c": "Os pés e tornozelos se firmaram imediatamente.",
-        "d": "Não há arrependimento: há levantamento pela mão direita."
+        "b": "Não há arrependimento: há levantamento pela mão direita.",
+        "c": "Os pés e tornozelos se firmaram imediatamente."
       },
       "hint": "Veja o que acontece \"imediatamente\".",
       "learningObjective": "Relacionar a ordem ao resultado da cura.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "depois"
-        },
-        {
-          "id": "b",
           "text": "imediatamente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lentamente"
+        },
+        {
+          "id": "c",
+          "text": "depois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "imediatamente, os pés e tornozelos dele se firmaram",
       "feedbackCorrect": "\"Imediatamente\" marca o resultado: a cura não demora.",
       "feedbackWrong": {
-        "a": "Não é \"depois\": o firmamento é imediato.",
-        "c": "O texto não fala de lentidão; fala de imediatamente."
+        "b": "O texto não fala de lentidão; fala de imediatamente.",
+        "c": "Não é \"depois\": o firmamento é imediato."
       },
       "hint": "É o advérbio antes de \"os pés\".",
       "learningObjective": "Perceber a palavra que marca o resultado.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio no templo"
-        },
-        {
-          "id": "b",
           "text": "Coxos que saltam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Coxos que desistem"
+        },
+        {
+          "id": "c",
+          "text": "Silêncio no templo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dando um salto, levantou-se, andou",
       "feedbackCorrect": "Isaías anuncia coxos que saltam; Atos mostra o salto e o louvor.",
       "feedbackWrong": {
-        "a": "Há salto e louvor, não silêncio.",
-        "c": "Nos dois textos o coxo se move com alegria, não desiste."
+        "b": "Nos dois textos o coxo se move com alegria, não desiste.",
+        "c": "Há salto e louvor, não silêncio."
       },
       "hint": "Compare o gesto do coxo nos dois textos.",
       "learningObjective": "Relacionar a cura à promessa de Isaías.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nome de Jesus"
+          "text": "prata nem ouro"
         },
         {
           "id": "b",
-          "text": "o que possuo"
+          "text": "nome de Jesus"
         },
         {
           "id": "c",
-          "text": "prata nem ouro"
+          "text": "o que possuo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "em nome de Jesus Cristo, o Nazareno",
       "feedbackCorrect": "A autoridade não é o ouro: é o nome de Jesus Cristo.",
       "feedbackWrong": {
-        "b": "\"O que possuo\" introduz o dom; a autoridade está no nome.",
-        "c": "Prata e ouro são o que falta, não a autoridade."
+        "a": "Prata e ouro são o que falta, não a autoridade.",
+        "c": "\"O que possuo\" introduz o dom; a autoridade está no nome."
       },
       "hint": "Procure em nome de quem ele fala.",
       "learningObjective": "Sustentar que a cura vem no nome de Jesus.",
@@ -756,15 +756,15 @@
         },
         {
           "id": "b",
-          "text": "Pedro curou pelo próprio poder e riqueza"
-        },
-        {
-          "id": "c",
           "text": "Esmola era tudo o que o homem precisava"
         },
         {
+          "id": "c",
+          "text": "Pedro curou pelo próprio poder e riqueza"
+        },
+        {
           "id": "d",
-          "text": "Jesus, pelo seu nome, levanta onde o ouro não alcança"
+          "text": "Jesus levanta onde o ouro não chega"
         }
       ],
       "correctOptionId": "d",
@@ -773,8 +773,8 @@
       "feedbackCorrect": "Sem ouro, o nome de Jesus levanta; o povo vê e admira.",
       "feedbackWrong": {
         "a": "Todo o povo o viu andar e louvar a Deus.",
-        "b": "Pedro nega ter prata e ouro e aponta para Jesus.",
-        "c": "Ele pedia esmola; recebeu levantar-se e andar."
+        "b": "Ele pedia esmola; recebeu levantar-se e andar.",
+        "c": "Pedro nega ter prata e ouro e aponta para Jesus."
       },
       "hint": "Una o que Pedro não tem com o que o povo vê.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Agir sem o nome"
+          "text": "Confiar só no ouro"
         },
         {
           "id": "b",
@@ -900,7 +900,7 @@
         },
         {
           "id": "c",
-          "text": "Confiar só no ouro"
+          "text": "Agir sem o nome"
         }
       ],
       "correctOptionId": "b",
@@ -908,8 +908,8 @@
       "evidenceSpan": "em nome de Jesus Cristo, o Nazareno",
       "feedbackCorrect": "Jesus ensina a pedir em seu nome; Pedro age nesse nome.",
       "feedbackWrong": {
-        "a": "Os dois textos colocam o nome de Jesus no centro.",
-        "c": "Atos mostra a ausência de ouro; João aponta ao nome."
+        "a": "Atos mostra a ausência de ouro; João aponta ao nome.",
+        "c": "Os dois textos colocam o nome de Jesus no centro."
       },
       "hint": "Compare o papel do nome de Jesus.",
       "learningObjective": "Ligar a cura ao ensino de Jesus sobre o seu nome.",

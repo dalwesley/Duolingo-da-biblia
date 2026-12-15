@@ -209,24 +209,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Filho de Deus"
+          "text": "mundo"
         },
         {
           "id": "b",
-          "text": "mundo"
+          "text": "Filho de Deus"
         },
         {
           "id": "c",
           "text": "aquele"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "crê que Jesus é o Filho de Deus",
       "feedbackCorrect": "A fé confessa Jesus como Filho de Deus.",
       "feedbackWrong": {
-        "b": "Mundo é o que se vence.",
-        "c": "Aquele é quem vence e crê, não o que Jesus é."
+        "a": "Mundo é o que se vence.",
+        "c": "Mandamentos aparecem nos vv.2–3."
       },
       "hint": "Veja o fim da pergunta.",
       "learningObjective": "Identificar o conteúdo da fé.",
@@ -249,29 +249,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo aquele que crê que Jesus é o Cristo"
+          "text": "Quem vence sem fé"
         },
         {
           "id": "b",
-          "text": "Quem nega que Jesus é o Cristo"
-        },
-        {
-          "id": "c",
           "text": "Quem acha os mandamentos pesados demais"
         },
         {
+          "id": "c",
+          "text": "Todo aquele que crê que Jesus é o Cristo"
+        },
+        {
           "id": "d",
-          "text": "Quem vence sem fé"
+          "text": "Quem nega que Jesus é o Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Todo aquele que crê que Jesus é o Cristo é nascido de Deus",
       "feedbackCorrect": "Crer que Jesus é o Cristo marca o nascimento de Deus.",
       "feedbackWrong": {
-        "b": "Negar contradiz o versículo.",
-        "c": "Os mandamentos não são pesados.",
-        "d": "A vitória é a fé."
+        "a": "A vitória é a fé.",
+        "b": "Os mandamentos não são pesados.",
+        "d": "Negar contradiz o versículo."
       },
       "hint": "Leia o início do versículo.",
       "learningObjective": "Reconhecer quem é nascido.",
@@ -317,7 +317,7 @@
       "feedbackWrong": {
         "default": "Comece com todo aquele que é nascido."
       },
-      "hint": "O versículo fecha nomeando a fé.",
+      "hint": "Repare em quem nasce de Deus e atravessa o mundo.",
       "learningObjective": "Seguir a ordem do v.4.",
       "evidence": [
         "1 João 5:4"
@@ -339,23 +339,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pesados"
+          "text": "guardados"
         },
         {
           "id": "b",
-          "text": "guardados"
+          "text": "pesados"
         },
         {
           "id": "c",
           "text": "amados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os seus mandamentos não são pesados",
       "feedbackCorrect": "Os mandamentos não são pesados.",
       "feedbackWrong": {
-        "b": "Guardar é o amor de Deus.",
+        "a": "Guardar é o amor de Deus.",
         "c": "Amar a Deus inclui guardar."
       },
       "hint": "É o adjetivo depois de não são.",
@@ -391,11 +391,11 @@
         },
         {
           "id": "b",
-          "text": "Mandamentos pesados"
+          "text": "Negar o Filho"
         },
         {
           "id": "c",
-          "text": "Negar o Filho"
+          "text": "Mandamentos pesados"
         }
       ],
       "correctOptionId": "a",
@@ -403,8 +403,8 @@
       "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
       "feedbackCorrect": "No fio da fé e do nascimento, a vitória é a fé.",
       "feedbackWrong": {
-        "b": "Não são pesados.",
-        "c": "Crer no Filho vence."
+        "b": "Crer no Filho vence.",
+        "c": "Não são pesados."
       },
       "hint": "Veja o que é a vitória.",
       "learningObjective": "Ligar o contexto à fé.",
@@ -441,7 +441,7 @@
       "feedbackWrong": {
         "true": "A negação é explícita."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Guardar os mandamentos cabe no amor.",
       "learningObjective": "Ver a avaliação dos mandamentos.",
       "evidence": [
         "1 João 5:3"
@@ -466,11 +466,11 @@
         },
         {
           "id": "b",
-          "text": "mundo"
+          "text": "vitória"
         },
         {
           "id": "c",
-          "text": "vitória"
+          "text": "mundo"
         }
       ],
       "correctOptionId": "a",
@@ -478,10 +478,10 @@
       "evidenceSpan": "Porque todo aquele que é nascido de Deus vence o mundo",
       "feedbackCorrect": "Porque abre a causa.",
       "feedbackWrong": {
-        "b": "Mundo é o que se vence.",
-        "c": "Vitória é o resultado nomeado."
+        "b": "Vitória é o resultado nomeado.",
+        "c": "Mundo é o que se vence."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "O nascido de Deus vence, e a fé entra nisso.",
       "learningObjective": "Tocar o marcador causal.",
       "evidence": [
         "1 João 5:4"
@@ -502,7 +502,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé no Filho de Deus é a vitória que vence o mundo"
+          "text": "Só água, sem sangue, basta"
         },
         {
           "id": "b",
@@ -510,21 +510,21 @@
         },
         {
           "id": "c",
-          "text": "Os mandamentos pesados vencem o mundo"
+          "text": "A fé no Filho é a vitória"
         },
         {
           "id": "d",
-          "text": "Só água, sem sangue, basta"
+          "text": "Os mandamentos pesados vencem o mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
       "feedbackCorrect": "A fé no Filho é a vitória.",
       "feedbackWrong": {
+        "a": "Veio por água e sangue.",
         "b": "Vence quem crê.",
-        "c": "Mandamentos não são pesados.",
-        "d": "Veio por água e sangue."
+        "d": "Mandamentos não são pesados."
       },
       "hint": "Una o v.4 ao v.5.",
       "learningObjective": "Compreender fé e vitória.",
@@ -585,36 +585,36 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 João 5:6, complete: não somente por água, mas também por água e por ___.",
-      "prompt": "Em 1 João 5:6, complete: não somente por água, mas também por água e por ___.",
-      "cue": "Em 1 João 5:6, complete: não somente por água, mas também por água e por ___.",
+      "question": "Em 1 João 5:6, o Espírito é a ___.",
+      "prompt": "Em 1 João 5:6, o Espírito é a ___.",
+      "cue": "Em 1 João 5:6, o Espírito é a ___.",
       "verseRef": "1 João 5:6",
       "passageText": "Este é o que veio por meio de água e sangue, Jesus Cristo; não somente por água, mas também por água e por sangue. E o Espírito é quem dá testemunho, porque o Espírito é a verdade.",
-      "template": "Este é o que veio por meio de água e ___, Jesus Cristo; não somente por água, mas também por água e por sangue. E o Espírito é quem dá testemunho, porque o Espírito é a verdade.",
+      "template": "Este é o que veio por meio de água e sangue, Jesus Cristo; não somente por água, mas também por água e por sangue. E o Espírito é quem dá testemunho, porque o Espírito é a ___.",
       "options": [
         {
           "id": "a",
-          "text": "sangue"
+          "text": "vida"
         },
         {
           "id": "b",
-          "text": "mundo"
+          "text": "luz"
         },
         {
           "id": "c",
-          "text": "erro"
+          "text": "verdade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "também por água e por sangue",
-      "feedbackCorrect": "O contraste inclui o sangue.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "o Espírito é a verdade",
+      "feedbackCorrect": "O Espírito que testemunha é a verdade.",
       "feedbackWrong": {
-        "b": "Mundo é o que se vence.",
-        "c": "Erro não está neste versículo."
+        "a": "Não é \"vida\". O versículo diz \"verdade\": o Espírito é a verdade.",
+        "b": "Não é \"luz\". O versículo diz \"verdade\": o Espírito é a verdade."
       },
-      "hint": "Veja o que acompanha a água.",
-      "learningObjective": "Lembrar o contraste água-sangue.",
+      "hint": "Jesus veio por água, e há testemunho.",
+      "learningObjective": "Lembrar o que o Espírito é.",
       "evidence": [
         "1 João 5:6"
       ]
@@ -646,11 +646,11 @@
         },
         {
           "id": "b",
-          "text": "Mandamentos pesados"
+          "text": "Negar o Filho"
         },
         {
           "id": "c",
-          "text": "Negar o Filho"
+          "text": "Mandamentos pesados"
         }
       ],
       "correctOptionId": "a",
@@ -658,8 +658,8 @@
       "evidenceSpan": "vence o mundo",
       "feedbackCorrect": "Ambos falam de vitória sobre o mundo em Cristo/fé.",
       "feedbackWrong": {
-        "b": "Mandamentos não são pesados.",
-        "c": "Crer no Filho vence."
+        "b": "Crer no Filho vence.",
+        "c": "Mandamentos não são pesados."
       },
       "hint": "Compare a linguagem de vitória nos dois textos.",
       "learningObjective": "Ligar a vitória.",
@@ -721,11 +721,11 @@
         },
         {
           "id": "b",
-          "text": "água"
+          "text": "sangue"
         },
         {
           "id": "c",
-          "text": "sangue"
+          "text": "água"
         }
       ],
       "correctOptionId": "a",
@@ -733,8 +733,8 @@
       "evidenceSpan": "o Espírito é quem dá testemunho, porque o Espírito é a verdade",
       "feedbackCorrect": "O Espírito dá testemunho porque é a verdade.",
       "feedbackWrong": {
-        "b": "Água é meio da vinda, não o sujeito do testemunho aqui.",
-        "c": "Sangue também é meio da vinda."
+        "b": "Sangue também é meio da vinda.",
+        "c": "Água é meio da vinda, não o sujeito do testemunho aqui."
       },
       "hint": "Veja quem dá testemunho.",
       "learningObjective": "Sustentar o testemunho do Espírito.",
@@ -757,15 +757,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé no Filho vence; água, sangue e Espírito testemunham"
+          "text": "Fé no Filho vence o mundo"
         },
         {
           "id": "b",
-          "text": "Vitória sem fé no Filho"
+          "text": "Jesus veio só por água"
         },
         {
           "id": "c",
-          "text": "Jesus veio só por água"
+          "text": "Vitória sem fé no Filho"
         },
         {
           "id": "d",
@@ -777,8 +777,8 @@
       "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
       "feedbackCorrect": "Fé vencedora e testemunho triplo na terra formam o padrão.",
       "feedbackWrong": {
-        "b": "A fé é a vitória.",
-        "c": "Também por sangue.",
+        "b": "Também por sangue.",
+        "c": "A fé é a vitória.",
         "d": "Não são pesados."
       },
       "hint": "Una o v.4 ao v.6 e 5:8.",
@@ -851,7 +851,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vitória"
+          "text": "carne"
         },
         {
           "id": "b",
@@ -859,16 +859,16 @@
         },
         {
           "id": "c",
-          "text": "carne"
+          "text": "vitória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
       "feedbackCorrect": "A vitória é nomeada e identificada com a fé.",
       "feedbackWrong": {
-        "b": "Água aparece no testemunho.",
-        "c": "Carne não está neste versículo."
+        "a": "Carne não está neste versículo.",
+        "b": "Água aparece no testemunho."
       },
       "hint": "É o substantivo depois de esta é a.",
       "learningObjective": "Lembrar o termo teológico da fé.",
@@ -903,11 +903,11 @@
         },
         {
           "id": "b",
-          "text": "Mandamentos pesados"
+          "text": "Negar o nascimento"
         },
         {
           "id": "c",
-          "text": "Negar o nascimento"
+          "text": "Mandamentos pesados"
         }
       ],
       "correctOptionId": "a",
@@ -915,8 +915,8 @@
       "evidenceSpan": "a vitória que vence o mundo",
       "feedbackCorrect": "Ambos celebram a vitória dada em Cristo/fé.",
       "feedbackWrong": {
-        "b": "Mandamentos não são pesados.",
-        "c": "O nascimento é afirmado."
+        "b": "O nascimento é afirmado.",
+        "c": "Mandamentos não são pesados."
       },
       "hint": "Compare a linguagem da vitória.",
       "learningObjective": "Ligar a vitória.",

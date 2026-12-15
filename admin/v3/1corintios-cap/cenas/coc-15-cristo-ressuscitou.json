@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "os mortos"
+          "text": "que dormem"
         },
         {
           "id": "b",
-          "text": "que dormem"
+          "text": "os mortos"
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
       "evidenceSpan": "Cristo ressuscitou dentre os mortos",
       "feedbackCorrect": "O sujeito da virada é Cristo: ele ressuscitou dentre os mortos.",
       "feedbackWrong": {
-        "a": "\"Os mortos\" dizem de onde ele saiu, não quem ressuscitou.",
-        "b": "\"Que dormem\" descreve os que recebem a esperança; quem ressuscitou é Cristo."
+        "a": "\"Que dormem\" descreve os que recebem a esperança; quem ressuscitou é Cristo.",
+        "b": "\"Os mortos\" dizem de onde ele saiu, não quem ressuscitou."
       },
       "hint": "Procure o nome próprio no meio do versículo.",
       "learningObjective": "Identificar Cristo como quem ressuscitou.",
@@ -249,25 +249,25 @@
         },
         {
           "id": "b",
-          "text": "Que todos já tinham ressuscitado"
-        },
-        {
-          "id": "c",
           "text": "Que não há ressurreição de mortos"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Que a pregação de Paulo era perfeita"
+        },
+        {
+          "id": "d",
+          "text": "Que todos já tinham ressuscitado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "afirmam que não há ressurreição de mortos",
       "feedbackCorrect": "O problema em Corinto é a negação da ressurreição dos mortos.",
       "feedbackWrong": {
         "a": "O anúncio parte de Cristo ressuscitado dentre os mortos.",
-        "b": "O texto não diz que todos já ressuscitaram; alguns negam a ressurreição.",
-        "d": "Paulo está confrontando a negação, não elogiando a pregação deles."
+        "c": "Paulo está confrontando a negação, não elogiando a pregação deles.",
+        "d": "O texto não diz que todos já ressuscitaram; alguns negam a ressurreição."
       },
       "hint": "Leia o fim da pergunta que Paulo faz a eles.",
       "learningObjective": "Observar a negação que Paulo enfrenta.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela hipótese sobre Cristo; a fé fecha o versículo."
       },
-      "hint": "O versículo começa com \"E, se Cristo\".",
+      "hint": "Note a hipótese sobre Cristo e o que ela faz com a fé.",
       "learningObjective": "Reconhecer a sequência de 15:14.",
       "evidence": [
         "1 Coríntios 15:14"
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Coríntios 15:14, sem a ressurreição, como fica a fé?",
-      "prompt": "Em 1 Coríntios 15:14, sem a ressurreição, como fica a fé?",
-      "cue": "Em 1 Coríntios 15:14, sem a ressurreição, como fica a fé?",
+      "question": "Em 1 Coríntios 15:14, complete o que fica vão junto com a fé.",
+      "prompt": "Em 1 Coríntios 15:14, complete o que fica vão junto com a fé.",
+      "cue": "Em 1 Coríntios 15:14, complete o que fica vão junto com a fé.",
       "verseRef": "1 Coríntios 15:14",
       "passageText": "E, se Cristo não ressuscitou, é vã a nossa pregação, e vã também a vossa fé.",
-      "template": "E, se Cristo não ressuscitou, é ___ a nossa pregação, e vã também a vossa fé.",
+      "template": "E, se Cristo não ressuscitou, é vã a nossa ___, e vã também a vossa fé.",
       "options": [
         {
           "id": "a",
-          "text": "nova"
+          "text": "promessa"
         },
         {
           "id": "b",
-          "text": "firme"
+          "text": "pregação"
         },
         {
           "id": "c",
-          "text": "vã"
+          "text": "aliança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e vã também a vossa fé",
-      "feedbackCorrect": "Pregação e fé ficam vãs se Cristo não ressuscitou.",
+      "feedbackCorrect": "A hipótese chama a pregação de vã, junto com a fé.",
       "feedbackWrong": {
-        "a": "Não há \"fé nova\" aqui; a palavra é \"vã\".",
-        "b": "O texto não chama a fé de firme neste versículo; chama de vã."
+        "a": "Promessa não está neste versículo.",
+        "c": "Aliança não está neste versículo."
       },
-      "hint": "A mesma palavra descreve a pregação e a fé.",
+      "hint": "Note o substantivo ao lado de nossa, na hipótese.",
       "learningObjective": "Lembrar o adjetivo que Paulo usa para a fé sem ressurreição.",
       "evidence": [
         "1 Coríntios 15:14"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé só nesta vida"
+          "text": "Cristo como primícias"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Cristo como primícias"
+          "text": "Fé só nesta vida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tornando-se as primícias dos que dormem",
       "feedbackCorrect": "A virada do argumento: Cristo ressuscitou e abre o caminho dos que dormem.",
       "feedbackWrong": {
-        "a": "15:19 chama isso de miséria; 15:20 aponta além desta vida.",
-        "b": "Os versículos anteriores mostram consequências graves."
+        "b": "Os versículos anteriores mostram consequências graves.",
+        "c": "15:19 chama isso de miséria; 15:20 aponta além desta vida."
       },
       "hint": "Veja o que Cristo se torna depois de ressuscitar.",
       "learningObjective": "Ligar 15:20 à esperança dos que dormem.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fato"
+          "text": "dormem"
         },
         {
           "id": "b",
-          "text": "Mas"
+          "text": "fato"
         },
         {
           "id": "c",
-          "text": "dormem"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas, de fato, Cristo ressuscitou",
       "feedbackCorrect": "\"Mas\" vira a página: depois do desastre hipotético, vem a afirmação da ressurreição.",
       "feedbackWrong": {
-        "a": "\"Fato\" reforça a afirmação; o contraste começa em \"Mas\".",
-        "c": "\"Dormem\" descreve os mortos em Cristo, não o contraste."
+        "a": "\"Dormem\" descreve os mortos em Cristo, não o contraste.",
+        "b": "\"Fato\" reforça a afirmação; o contraste começa em \"Mas\"."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note a palavra que vira o tom da afirmação.",
       "learningObjective": "Reconhecer o marcador de contraste em 15:20.",
       "evidence": [
         "1 Coríntios 15:20"
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a pregação sofre; a fé fica intacta"
+          "text": "Os pecados já foram apagados sem a cruz"
         },
         {
           "id": "b",
-          "text": "Os pecados já foram apagados sem a cruz"
+          "text": "Só a pregação sofre; a fé fica intacta"
         },
         {
           "id": "c",
@@ -518,8 +518,8 @@
       "evidenceSpan": "é vã a sua fé, e vocês ainda permanecem nos seus pecados",
       "feedbackCorrect": "Paulo amarra fé vazia e pecado não tratado à ausência da ressurreição.",
       "feedbackWrong": {
-        "a": "Em 15:14, pregação e fé são ambas vãs.",
-        "b": "O versículo fala de permanecer nos pecados, não de pecados apagados.",
+        "a": "O versículo fala de permanecer nos pecados, não de pecados apagados.",
+        "b": "Em 15:14, pregação e fé são ambas vãs.",
         "c": "O texto diz que a fé é vã se Cristo não ressuscitou."
       },
       "hint": "Veja as duas consequências no mesmo versículo.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperança só nesta vida"
-        },
-        {
-          "id": "b",
           "text": "Negação da vida futura"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os que dormem em Jesus"
+        },
+        {
+          "id": "c",
+          "text": "Esperança só nesta vida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as primícias dos que dormem",
       "feedbackCorrect": "Nos dois textos, a ressurreição de Cristo garante os que dormem nele.",
       "feedbackWrong": {
-        "a": "Paulo rejeita a esperança restrita a esta vida (15:19).",
-        "b": "Ambos afirmam esperança além da morte, não negação."
+        "a": "Ambos afirmam esperança além da morte, não negação.",
+        "c": "Paulo rejeita a esperança restrita a esta vida (15:19)."
       },
       "hint": "Compare o que os dois textos dizem dos que morreram em Cristo.",
       "learningObjective": "Relacionar as primícias com a esperança dos que dormem.",
@@ -755,11 +755,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé depende da ressurreição real de Cristo"
+          "text": "A ressurreição dos mortos é detalhe opcional"
         },
         {
           "id": "b",
-          "text": "A ressurreição dos mortos é detalhe opcional"
+          "text": "A esperança cristã se limita a esta vida"
         },
         {
           "id": "c",
@@ -767,17 +767,17 @@
         },
         {
           "id": "d",
-          "text": "A esperança cristã se limita a esta vida"
+          "text": "A fé depende da ressurreição real de Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "é vã a sua fé, e vocês ainda permanecem nos seus pecados",
       "feedbackCorrect": "Sem Cristo ressuscitado, fé e perdão caem; com ele, há primícias e esperança.",
       "feedbackWrong": {
-        "b": "15:13 liga a ressurreição dos mortos à de Cristo.",
-        "c": "15:14 e 15:17 chamam essa fé de vã.",
-        "d": "15:19 chama isso de miséria; 15:20 aponta além."
+        "a": "15:13 liga a ressurreição dos mortos à de Cristo.",
+        "b": "15:19 chama isso de miséria; 15:20 aponta além.",
+        "c": "15:14 e 15:17 chamam essa fé de vã."
       },
       "hint": "Compare as consequências de 15:14–19 com a afirmação de 15:20.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a fé.",
@@ -825,7 +825,7 @@
       "feedbackWrong": {
         "default": "Siga: morte (Rm 5:12 / 1 Co 15:21), primícias (1 Co 15:20) e os que dormem (1 Ts 4:14)."
       },
-      "hint": "Siga a ordem: morte, Cristo, os que dormem.",
+      "hint": "Note a morte por um homem ligada a Cristo e aos que dormem.",
       "learningObjective": "Ver a ressurreição como fio que atravessa a Bíblia.",
       "evidence": [
         "1 Coríntios 15:21",
@@ -897,23 +897,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Morte por um homem"
+          "text": "Vida sem origem humana"
         },
         {
           "id": "b",
-          "text": "Vida sem origem humana"
+          "text": "Morte por um homem"
         },
         {
           "id": "c",
           "text": "Pecado sem consequências"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a morte entrou no mundo por meio de um homem",
       "feedbackCorrect": "Os dois textos ligam a morte à entrada por um homem; Paulo aponta também a vida por um homem.",
       "feedbackWrong": {
-        "b": "Paulo fala de um homem na morte e na ressurreição.",
+        "a": "Paulo fala de um homem na morte e na ressurreição.",
         "c": "Romanos e 1 Coríntios tratam a morte como consequência real."
       },
       "hint": "Compare o que cada texto diz sobre a entrada da morte.",

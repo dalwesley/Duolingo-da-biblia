@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "Releia: pela manhã se fartarão de pão."
       },
-      "hint": "Veja a promessa para a manhã.",
+      "hint": "As queixas são ouvidas: carne no entardecer.",
       "learningObjective": "Observar a promessa do pão.",
       "evidence": [
         "Êxodo 16:12"
@@ -196,11 +196,11 @@
       "options": [
         {
           "id": "a",
-          "text": "alimento"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "alimento"
         },
         {
           "id": "c",
@@ -212,8 +212,8 @@
       "evidenceSpan": "Este é o pão que o Senhor vos dá",
       "feedbackCorrect": "Moisés chama aquilo de pão que o Senhor dá.",
       "feedbackWrong": {
-        "a": "\"alimento\" é o fim; a palavra pedida é pão.",
-        "b": "Israel pergunta; Moisés responde com pão."
+        "a": "Israel pergunta; Moisés responde com pão.",
+        "b": "\"alimento\" é o fim; a palavra pedida é pão."
       },
       "hint": "Ouça a explicação de Moisés.",
       "learningObjective": "Identificar o pão do Senhor.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O dobro do vizinho"
-        },
-        {
-          "id": "b",
           "text": "Dez gômeres por tenda"
         },
         {
+          "id": "b",
+          "text": "O dobro do vizinho"
+        },
+        {
           "id": "c",
-          "text": "Nada, só esperar chuva"
+          "text": "Um gômer por pessoa"
         },
         {
           "id": "d",
-          "text": "Um gômer por pessoa"
+          "text": "Nada, só esperar chuva"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um gômer por pessoa",
       "feedbackCorrect": "A instrução é clara: um gômer por pessoa.",
       "feedbackWrong": {
-        "a": "A medida é por pessoa, não por comparação.",
-        "b": "O texto diz um gômer, não dez.",
-        "c": "Eles deveriam colher."
+        "a": "O texto diz um gômer, não dez.",
+        "b": "A medida é por pessoa, não por comparação.",
+        "d": "Eles deveriam colher."
       },
       "hint": "Leia a medida por pessoa.",
       "learningObjective": "Observar a regra do gômer.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "siclos"
+          "text": "gômer"
         },
         {
           "id": "b",
-          "text": "talentos"
+          "text": "siclos"
         },
         {
           "id": "c",
-          "text": "gômer"
+          "text": "talentos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um gômer por pessoa",
       "feedbackCorrect": "A medida é um gômer por pessoa.",
       "feedbackWrong": {
-        "a": "O texto fala de gômer.",
-        "b": "Não são talentos."
+        "b": "O texto fala de gômer.",
+        "c": "Não são talentos."
       },
       "hint": "Veja a unidade da instrução.",
       "learningObjective": "Lembrar a medida do pão.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pão dado pelo Senhor"
-        },
-        {
-          "id": "b",
           "text": "Construção do bezerro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Volta imediata ao Egito"
+        },
+        {
+          "id": "c",
+          "text": "Pão dado pelo Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Este é o pão que o Senhor vos dá",
       "feedbackCorrect": "O pão é a resposta do Senhor no deserto.",
       "feedbackWrong": {
-        "b": "O bezerro não está nesta cena.",
-        "c": "O texto fala de pão, não de retorno."
+        "a": "O bezerro não está nesta cena.",
+        "b": "O texto fala de pão, não de retorno."
       },
       "hint": "Compare a necessidade e o dom.",
       "learningObjective": "Ligar o pão ao cuidado de Deus.",
@@ -453,11 +453,11 @@
         },
         {
           "id": "b",
-          "text": "gômer"
+          "text": "muito"
         },
         {
           "id": "c",
-          "text": "muito"
+          "text": "gômer"
         }
       ],
       "correctOptionId": "a",
@@ -465,8 +465,8 @@
       "evidenceSpan": "Porém, ao medi-lo",
       "feedbackCorrect": "\"Porém\" introduz o contraste: não sobejava nem faltava.",
       "feedbackWrong": {
-        "b": "Gômer é a medida.",
-        "c": "Muito descreve quem colheu; o contraste é Porém."
+        "b": "Muito descreve quem colheu; o contraste é Porém.",
+        "c": "Gômer é a medida."
       },
       "hint": "Procure a palavra no início do verso.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ao voltar ao Egito, conhecerão Faraó"
+          "text": "Ao vender o maná, enriquecerão"
         },
         {
           "id": "b",
@@ -497,21 +497,21 @@
         },
         {
           "id": "c",
-          "text": "Ao receber carne e pão, saberão que Ele é o Senhor"
+          "text": "Ao voltar ao Egito, conhecerão Faraó"
         },
         {
           "id": "d",
-          "text": "Ao vender o maná, enriquecerão"
+          "text": "Ao comer, saberão que Ele é o Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "e saberão que eu sou o Senhor, seu Deus",
       "feedbackCorrect": "O alimento leva a saber que Ele é o Senhor.",
       "feedbackWrong": {
-        "a": "O alvo é conhecer o Senhor, não Faraó.",
+        "a": "Não há venda do maná neste verso.",
         "b": "O texto liga provisão a conhecimento, não jejum.",
-        "d": "Não há venda do maná neste verso."
+        "c": "O alvo é conhecer o Senhor, não Faraó."
       },
       "hint": "Veja a cláusula \"e saberão\".",
       "learningObjective": "Relacionar provisão e conhecimento.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa; a medição fecha."
       },
-      "hint": "Siga promessa, explicação e medição.",
+      "hint": "Pense no que se anuncia e no fruto de cumprir.",
       "learningObjective": "Compreender o movimento da cena.",
       "evidence": [
         "Êxodo 16:12",
@@ -600,7 +600,7 @@
         "a": "\"faltava\" é do que colheu pouco.",
         "c": "O texto não usa esconder."
       },
-      "hint": "Veja o verbo ligado a quem colheu muito.",
+      "hint": "Mediram com o gômer; cada um ficou só com o que podia comer.",
       "learningObjective": "Lembrar o verbo do contraste.",
       "evidence": [
         "Êxodo 16:18"
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sobejava"
-        },
-        {
-          "id": "b",
           "text": "gômer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "faltava"
+        },
+        {
+          "id": "c",
+          "text": "sobejava"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "nem faltava para quem havia colhido pouco",
       "feedbackCorrect": "Nem faltava ao que havia colhido pouco.",
       "feedbackWrong": {
-        "a": "Sobejava é o outro lado.",
-        "b": "Gômer é a medida."
+        "a": "Gômer é a medida.",
+        "c": "Sobejava é o outro lado."
       },
       "hint": "Procure o verbo ligado a quem colheu pouco.",
       "learningObjective": "Sustentar a leitura da suficiência.",
@@ -745,11 +745,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem junta mais prova mais fé"
+          "text": "Só os chefes podiam colher"
         },
         {
           "id": "b",
-          "text": "Só os chefes podiam colher"
+          "text": "A medida dá o bastante a cada um"
         },
         {
           "id": "c",
@@ -757,17 +757,17 @@
         },
         {
           "id": "d",
-          "text": "O Senhor dá o bastante; a medida corrige a ganância"
+          "text": "Quem junta mais prova mais fé"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não sobejava para quem havia colhido muito, nem faltava",
       "feedbackCorrect": "O Senhor dá e a medida ensina o bastante.",
       "feedbackWrong": {
-        "a": "Quem colheu muito não ficou com sobra.",
-        "b": "Cada um colhia para sua tenda.",
-        "c": "Moisés nomeia o pão que o Senhor dá."
+        "a": "Cada um colhia para sua tenda.",
+        "c": "Moisés nomeia o pão que o Senhor dá.",
+        "d": "Quem colheu muito não ficou com sobra."
       },
       "hint": "Una o pão nomeado e a medição.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece pelo maná; depois Salmo e João."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Siga o episódio e as memórias que o prolongam.",
       "learningObjective": "Ver o pão ecoar na Escritura.",
       "evidence": [
         "Êxodo 16:15",
@@ -838,26 +838,26 @@
       "options": [
         {
           "id": "a",
-          "text": "juramentos"
-        },
-        {
-          "id": "b",
           "text": "cânticos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "queixas"
+        },
+        {
+          "id": "c",
+          "text": "juramentos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ouvi as queixas dos filhos de Israel",
       "feedbackCorrect": "Ele ouve as queixas e responde com pão.",
       "feedbackWrong": {
-        "a": "O termo do verso é queixas.",
-        "b": "Aqui são queixas, não cânticos."
+        "a": "Aqui são queixas, não cânticos.",
+        "c": "O termo do verso é queixas."
       },
-      "hint": "Veja o objeto de \"Ouvi\".",
+      "hint": "Repare no que o Senhor diz ter escutado dos filhos.",
       "learningObjective": "Lembrar o termo da murmuração.",
       "evidence": [
         "Êxodo 16:12"

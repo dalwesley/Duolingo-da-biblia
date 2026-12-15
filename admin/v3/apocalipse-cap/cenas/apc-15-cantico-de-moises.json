@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "harpas de Deus"
+          "text": "número"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "número"
+          "text": "harpas de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "possuíam as harpas de Deus",
       "feedbackCorrect": "Eles estavam em pé com as harpas de Deus.",
       "feedbackWrong": {
-        "b": "Sinal pertence ao que venceram; o que possuem são as harpas.",
-        "c": "Número também é do que venceram; o que possuem são as harpas."
+        "a": "Número também é do que venceram; o que possuem são as harpas.",
+        "b": "Sinal pertence ao que venceram; o que possuem são as harpas."
       },
       "hint": "Procure o que eles possuíam no fim do versículo.",
       "learningObjective": "Identificar o que os vencedores tinham nas mãos.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Grandes e admiráveis são as tuas obras"
+          "text": "As obras foram rejeitadas pelas nações"
         },
         {
           "id": "b",
-          "text": "Pequenas e ocultas são as tuas obras"
+          "text": "Grandes e admiráveis são as tuas obras"
         },
         {
           "id": "c",
-          "text": "As obras ficaram sem testemunha"
+          "text": "Pequenas e ocultas são as tuas obras"
         },
         {
           "id": "d",
-          "text": "As obras foram rejeitadas pelas nações"
+          "text": "As obras ficaram sem testemunha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Grandes e admiráveis são as tuas obras",
       "feedbackCorrect": "O cântico abre celebrando obras grandes e admiráveis.",
       "feedbackWrong": {
-        "b": "O texto diz grandes e admiráveis, não pequenas e ocultas.",
-        "c": "O cântico testemunha as obras; não as deixa sem voz.",
-        "d": "As nações são chamadas a adorar; não rejeitam as obras neste versículo."
+        "a": "As nações são chamadas a adorar; não rejeitam as obras neste versículo.",
+        "c": "O texto diz grandes e admiráveis, não pequenas e ocultas.",
+        "d": "O cântico testemunha as obras; não as deixa sem voz."
       },
       "hint": "Leia a primeira frase do cântico.",
       "learningObjective": "Observar o que o cântico diz das obras de Deus.",
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Apocalipse 15:2, os vencedores estavam em pé junto ao mar de quê?",
-      "prompt": "Em Apocalipse 15:2, os vencedores estavam em pé junto ao mar de quê?",
-      "cue": "Em Apocalipse 15:2, os vencedores estavam em pé junto ao mar de quê?",
+      "question": "Em Apocalipse 15:2, o mar de vidro estava mesclado com quê?",
+      "prompt": "Em Apocalipse 15:2, o mar de vidro estava mesclado com quê?",
+      "cue": "Em Apocalipse 15:2, o mar de vidro estava mesclado com quê?",
       "verseRef": "Apocalipse 15:2",
       "passageText": "E vi como um mar de vidro mesclado com fogo; e aqueles que venceram a besta, sua imagem, seu sinal e o número do seu nome, estavam em pé junto ao mar de vidro, e possuíam as harpas de Deus.",
-      "template": "E vi como um mar de ___ mesclado com fogo; e aqueles que venceram a besta, sua imagem, seu sinal e o número do seu nome, estavam em pé junto ao mar de vidro, e possuíam as harpas de Deus.",
+      "template": "E vi como um mar de vidro mesclado com ___; e aqueles que venceram a besta, sua imagem, seu sinal e o número do seu nome, estavam em pé junto ao mar de vidro, e possuíam as harpas de Deus.",
       "options": [
         {
           "id": "a",
-          "text": "vidro"
+          "text": "fogo"
         },
         {
           "id": "b",
-          "text": "areia"
+          "text": "sangue"
         },
         {
           "id": "c",
-          "text": "ferro"
+          "text": "ouro"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "mar de vidro",
-      "feedbackCorrect": "O texto descreve um mar de vidro mesclado com fogo.",
+      "feedbackCorrect": "O mar de vidro está mesclado com fogo.",
       "feedbackWrong": {
-        "b": "Areia não aparece aqui; o mar é de vidro.",
-        "c": "Ferro não aparece; o mar é de vidro."
+        "b": "Sangue não aparece; o mar está mesclado com fogo.",
+        "c": "Ouro não aparece; o mar está mesclado com fogo."
       },
-      "hint": "Veja o material do mar no início da visão.",
+      "hint": "Repare no que se mistura ao mar.",
       "learningObjective": "Lembrar de que o mar junto aos vencedores é feito.",
       "evidence": [
         "Apocalipse 15:2"
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Entrada livre no templo"
+          "text": "Vitória da besta"
         },
         {
           "id": "c",
-          "text": "Vitória da besta"
+          "text": "Entrada livre no templo"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Grandes e admiráveis são as tuas obras",
       "feedbackCorrect": "O cântico celebra obras e caminhos justos e verdadeiros.",
       "feedbackWrong": {
-        "b": "Ninguém podia entrar no templo até as pragas se cumprirem.",
-        "c": "Eles venceram a besta; não cantam a vitória dela."
+        "b": "Eles venceram a besta; não cantam a vitória dela.",
+        "c": "Ninguém podia entrar no templo até as pragas se cumprirem."
       },
       "hint": "Leia o conteúdo do cântico.",
       "learningObjective": "Ligar o cântico ao louvor das obras do Senhor.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "céu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sinal"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois com estes se consumou a ira de Deus",
       "feedbackCorrect": "Pois introduz a razão: com estes a ira se consumou.",
       "feedbackWrong": {
-        "b": "Céu localiza o sinal; a razão está em pois.",
-        "c": "Sinal nomeia a visão; a razão está em pois."
+        "a": "Céu localiza o sinal; a razão está em pois.",
+        "b": "Sinal nomeia a visão; a razão está em pois."
       },
       "hint": "Procure a palavra curta antes de com estes.",
       "learningObjective": "Reconhecer a palavra que marca a causa.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Todas as nações virão e adorarão diante dele"
+          "text": "O templo se fechará para sempre"
         },
         {
           "id": "b",
-          "text": "As nações fugirão sem adorar"
-        },
-        {
-          "id": "c",
           "text": "Só Israel poderá se aproximar"
         },
         {
+          "id": "c",
+          "text": "As nações fugirão sem adorar"
+        },
+        {
           "id": "d",
-          "text": "O templo se fechará para sempre"
+          "text": "Todas as nações virão adorar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "por isso, todas as nações virão e adorarão diante de ti",
       "feedbackCorrect": "O por isso liga a santidade à adoração das nações.",
       "feedbackWrong": {
-        "b": "O texto diz que virão e adorarão, não que fugirão.",
-        "c": "O alcance é todas as nações, não só um povo.",
-        "d": "O templo se enche de fumaça depois; aqui o resultado é adoração."
+        "a": "O templo se enche de fumaça depois; aqui o resultado é adoração.",
+        "b": "O alcance é todas as nações, não só um povo.",
+        "c": "O texto diz que virão e adorarão, não que fugirão."
       },
       "hint": "Olhe o que vem depois de por isso.",
       "learningObjective": "Relacionar santidade e adoração das nações.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "evidentes"
+          "text": "fracos"
         },
         {
           "id": "b",
-          "text": "ocultos"
+          "text": "evidentes"
         },
         {
           "id": "c",
-          "text": "fracos"
+          "text": "ocultos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os teus atos de justiça se tornaram evidentes",
       "feedbackCorrect": "A razão da adoração é que os atos de justiça se tornaram evidentes.",
       "feedbackWrong": {
-        "b": "O texto diz evidentes, não ocultos.",
-        "c": "Fracos não aparece; o adjetivo é evidentes."
+        "a": "Fracos não aparece; o adjetivo é evidentes.",
+        "c": "O texto diz evidentes, não ocultos."
       },
       "hint": "Veja o adjetivo no fim da razão.",
       "learningObjective": "Lembrar a palavra que carrega o resultado da justiça.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cântico de Moisés no mar"
+          "text": "A fumaça do templo"
         },
         {
           "id": "b",
-          "text": "As sete taças de ouro"
+          "text": "Cântico de Moisés no mar"
         },
         {
           "id": "c",
-          "text": "A fumaça do templo"
+          "text": "As sete taças de ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cântico de Moisés, servo de Deus",
       "feedbackCorrect": "Os dois textos ligam Moisés ao cântico depois da libertação.",
       "feedbackWrong": {
-        "b": "As taças vêm depois; a ponte com Êxodo 15 é o cântico.",
-        "c": "A fumaça está em 15:8; a ponte é o cântico de Moisés."
+        "a": "A fumaça está em 15:8; a ponte é o cântico de Moisés.",
+        "c": "As taças vêm depois; a ponte com Êxodo 15 é o cântico."
       },
       "hint": "Compare o nome do cântico nos dois textos.",
       "learningObjective": "Ligar o cântico de Moisés em 15:3 a Êxodo 15.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ninguém podia adentrar"
-        },
-        {
-          "id": "b",
           "text": "fumaça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "poder"
+        },
+        {
+          "id": "c",
+          "text": "ninguém podia adentrar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ninguém podia adentrar no templo até que se cumprissem as sete pragas",
       "feedbackCorrect": "A restrição está em ninguém podia adentrar até o cumprimento.",
       "feedbackWrong": {
-        "b": "Fumaça descreve o templo; a restrição está em ninguém podia.",
-        "c": "Poder explica a glória; a restrição está na entrada."
+        "a": "Fumaça descreve o templo; a restrição está em ninguém podia.",
+        "b": "Poder explica a glória; a restrição está na entrada."
       },
       "hint": "Procure a negação sobre entrar no templo.",
       "learningObjective": "Tocar o trecho que limita a entrada no templo.",
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os últimos flagelos consomem a ira de Deus"
-        },
-        {
-          "id": "b",
           "text": "Os flagelos são só o começo da ira"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A ira de Deus permanece incompleta"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Os anjos guardam os flagelos sem usá-los"
+        },
+        {
+          "id": "d",
+          "text": "Os últimos flagelos consomem a ira de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "com estes se consumou a ira de Deus",
       "feedbackCorrect": "O texto liga os últimos flagelos ao consumar da ira.",
       "feedbackWrong": {
-        "b": "São últimos e consomem a ira; não são só o começo.",
-        "c": "Consumou aponta conclusão, não incompletude.",
-        "d": "Eles tinham os flagelos para o juízo que se consuma."
+        "a": "São últimos e consomem a ira; não são só o começo.",
+        "b": "Consumou aponta conclusão, não incompletude.",
+        "c": "Eles tinham os flagelos para o juízo que se consuma."
       },
       "hint": "Veja o que o pois explica sobre a ira.",
       "learningObjective": "Escolher a leitura sustentável sobre os últimos flagelos.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cântico; a entrada bloqueada vem por último."
       },
-      "hint": "O louvor dos vencedores precede a abertura do santuário.",
+      "hint": "Os vencedores cantam ao Senhor quando o santuário mostra as pragas.",
       "learningObjective": "Encadear cântico, santuário e cumprimento.",
       "evidence": [
         "Apocalipse 15:2–8"
@@ -845,11 +845,11 @@
         },
         {
           "id": "b",
-          "text": "dragão"
+          "text": "Dragão"
         },
         {
           "id": "c",
-          "text": "leopardo"
+          "text": "Leopardo"
         }
       ],
       "correctOptionId": "a",
@@ -889,7 +889,7 @@
       "options": [
         {
           "id": "a",
-          "text": "As taças saem do santuário"
+          "text": "As harpas de Deus"
         },
         {
           "id": "b",
@@ -897,16 +897,16 @@
         },
         {
           "id": "c",
-          "text": "As harpas de Deus"
+          "text": "As taças saem do santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sete taças de ouro, cheias da cólera de Deus",
       "feedbackCorrect": "Em 15:7 as taças são dadas; em 16:1 a voz manda derramá-las.",
       "feedbackWrong": {
-        "b": "O mar de vidro está em 15:2; a ponte com 16:1 são as taças.",
-        "c": "As harpas são dos vencedores; a ponte são as taças."
+        "a": "As harpas são dos vencedores; a ponte são as taças.",
+        "b": "O mar de vidro está em 15:2; a ponte com 16:1 são as taças."
       },
       "hint": "Veja o que os anjos recebem antes de 16:1.",
       "learningObjective": "Ligar as taças dadas ao derramar em 16:1.",

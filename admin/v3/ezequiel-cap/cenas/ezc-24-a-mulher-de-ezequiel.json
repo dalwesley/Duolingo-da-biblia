@@ -174,7 +174,7 @@
       "feedbackWrong": {
         "false": "O versículo une a morte à tarde e a obediência na manhã."
       },
-      "hint": "Veja a sequência manhã, tarde e manhã seguinte.",
+      "hint": "A fala ao povo vem cedo.",
       "learningObjective": "Identificar a morte e a obediência.",
       "evidence": [
         "Ezequiel 24:18"
@@ -195,26 +195,26 @@
       "options": [
         {
           "id": "a",
-          "text": "delícia"
+          "text": "Filho do homem"
         },
         {
           "id": "b",
-          "text": "Filho do homem"
+          "text": "delícia"
         },
         {
           "id": "c",
           "text": "tuas lágrimas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu tirarei de você a delícia dos teus olhos",
       "feedbackCorrect": "O Senhor tirará a delícia dos seus olhos.",
       "feedbackWrong": {
-        "b": "É o endereço da fala, não o que se tira.",
+        "a": "É o endereço da fala, não o que se tira.",
         "c": "As lágrimas vêm depois; o que se tira é a delícia."
       },
-      "hint": "Procure o objeto de \"tirarei\".",
+      "hint": "Repare no que será tirado dos olhos do profeta.",
       "learningObjective": "Identificar a perda anunciada.",
       "evidence": [
         "Ezequiel 24:16"
@@ -243,11 +243,11 @@
         },
         {
           "id": "c",
-          "text": "Um sacerdote no templo"
+          "text": "Um juiz das nações"
         },
         {
           "id": "d",
-          "text": "Um juiz das nações"
+          "text": "Um sacerdote no templo"
         }
       ],
       "correctOptionId": "a",
@@ -256,8 +256,8 @@
       "feedbackCorrect": "Ele será um sinal do que o povo fará.",
       "feedbackWrong": {
         "b": "O texto não o chama de rei.",
-        "c": "Não há posse sacerdotal neste versículo.",
-        "d": "O papel declarado é sinal."
+        "c": "O papel declarado é sinal.",
+        "d": "Não há posse sacerdotal neste versículo."
       },
       "hint": "Leia o que ele será para vocês.",
       "learningObjective": "Reconhecer o papel de sinal.",
@@ -329,11 +329,11 @@
         },
         {
           "id": "b",
-          "text": "muro"
+          "text": "trono"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "muro"
         }
       ],
       "correctOptionId": "a",
@@ -341,10 +341,10 @@
       "evidenceSpan": "Ezequiel será para vocês um sinal",
       "feedbackCorrect": "A palavra do texto é sinal.",
       "feedbackWrong": {
-        "b": "Não é muro: é sinal.",
-        "c": "Não é trono: é sinal."
+        "b": "Não é trono: é sinal.",
+        "c": "Não é muro: é sinal."
       },
-      "hint": "Veja o substantivo depois de \"um\".",
+      "hint": "Repare no papel que Ezequiel terá para o povo.",
       "learningObjective": "Lembrar o papel de Ezequiel.",
       "evidence": [
         "Ezequiel 24:24"
@@ -373,23 +373,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Profeta como sinal"
+          "text": "Turbante na cabeça"
         },
         {
           "id": "b",
-          "text": "Turbante na cabeça"
+          "text": "Profeta como sinal"
         },
         {
           "id": "c",
           "text": "Pão dos pranteadores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ezequiel será para vocês um sinal",
       "feedbackCorrect": "O versículo resume o papel de sinal do contexto.",
       "feedbackWrong": {
-        "b": "O turbante é detalhe da ordem, não o elo central.",
+        "a": "O turbante é detalhe da ordem, não o elo central.",
         "c": "O pão aparece na proibição, não neste elo."
       },
       "hint": "Compare o papel declarado com o tema.",
@@ -448,24 +448,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
           "text": "delícia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lágrimas"
+        },
+        {
+          "id": "c",
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas não lamentarás, não chorarás",
       "feedbackCorrect": "\"Mas\" introduz a proibição do luto.",
       "feedbackWrong": {
-        "b": "É o que se tira, não o marcador.",
-        "c": "Faz parte da proibição, não o contraste inicial."
+        "a": "É o que se tira, não o marcador.",
+        "b": "Faz parte da proibição, não o contraste inicial."
       },
       "hint": "Procure a conjunção no meio do versículo.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -488,29 +488,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A delícia do profeta aponta à delícia do santuário"
+          "text": "O santuário é poupado porque ele obedece"
         },
         {
           "id": "b",
-          "text": "A esposa substitui o santuário para sempre"
-        },
-        {
-          "id": "c",
           "text": "O luto do profeta cancela a profanação"
         },
         {
+          "id": "c",
+          "text": "A delícia do profeta aponta à delícia do santuário"
+        },
+        {
           "id": "d",
-          "text": "O santuário é poupado porque ele obedece"
+          "text": "A esposa substitui o santuário para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a delícia dos teus olhos",
       "feedbackCorrect": "A mesma expressão liga esposa e santuário como delícia dos olhos.",
       "feedbackWrong": {
-        "b": "O sinal é analogia, não substituição eterna.",
-        "c": "O luto é proibido; a profanação é anunciada.",
-        "d": "O Senhor anunciará a profanação do santuário."
+        "a": "O Senhor anunciará a profanação do santuário.",
+        "b": "O luto é proibido; a profanação é anunciada.",
+        "d": "O sinal é analogia, não substituição eterna."
       },
       "hint": "Compare \"delícia dos olhos\" nos dois versículos.",
       "learningObjective": "Relacionar esposa e santuário.",
@@ -556,7 +556,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem; feche no sinal."
       },
-      "hint": "Pense em ordem, morte e sinal.",
+      "hint": "Sem pranto pela esposa, o povo pergunta; o santuário cairá como sinal.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": [
         "Ezequiel 24:16",
@@ -599,7 +599,7 @@
         "b": "Não é o exílio: é o santuário.",
         "c": "Não é o deserto: é o santuário."
       },
-      "hint": "Veja o substantivo depois de \"meu\".",
+      "hint": "Repare no que o Senhor diz que vai profanar.",
       "learningObjective": "Lembrar o que será profanado.",
       "evidence": [
         "Ezequiel 24:21"
@@ -627,23 +627,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Luto proibido como sinal"
+          "text": "Santuário glorificado"
         },
         {
           "id": "b",
-          "text": "Santuário glorificado"
+          "text": "Luto proibido como sinal"
         },
         {
           "id": "c",
           "text": "Esposa coroada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não lamentarás, não chorarás",
       "feedbackCorrect": "Nos dois, o luto costumeiro é barrado como sinal.",
       "feedbackWrong": {
-        "b": "Aqui o santuário será profanado.",
+        "a": "Aqui o santuário será profanado.",
         "c": "A esposa morre; não é coroação."
       },
       "hint": "Compare a proibição do luto.",
@@ -707,11 +707,11 @@
         },
         {
           "id": "b",
-          "text": "mais alto orgulho"
+          "text": "cairão à espada"
         },
         {
           "id": "c",
-          "text": "cairão à espada"
+          "text": "mais alto orgulho"
         }
       ],
       "correctOptionId": "a",
@@ -719,8 +719,8 @@
       "evidenceSpan": "eu profanarei o meu santuário",
       "feedbackCorrect": "O santuário é chamado delícia dos olhos; é o que Deus profanará.",
       "feedbackWrong": {
-        "b": "Descreve como o povo via o santuário, não o objeto principal pedido.",
-        "c": "É o destino dos filhos; o elo com a esposa é o santuário."
+        "b": "É o destino dos filhos; o elo com a esposa é o santuário.",
+        "c": "Descreve como o povo via o santuário, não o objeto principal pedido."
       },
       "hint": "Procure a expressão já usada sobre a esposa.",
       "learningObjective": "Tocar o elo lexical esposa–santuário.",
@@ -747,7 +747,7 @@
         },
         {
           "id": "b",
-          "text": "Ezequiel pranteia para ensinar o povo a chorar"
+          "text": "O sinal não tem relação com o que o povo fará"
         },
         {
           "id": "c",
@@ -755,7 +755,7 @@
         },
         {
           "id": "d",
-          "text": "O sinal não tem relação com o que o povo fará"
+          "text": "Ezequiel pranteia para ensinar o povo a chorar"
         }
       ],
       "correctOptionId": "a",
@@ -763,9 +763,9 @@
       "evidenceSpan": "conforme tudo o que ele fez, assim também farão",
       "feedbackCorrect": "O gesto do profeta antecipa a reação à perda do santuário.",
       "feedbackWrong": {
-        "b": "O luto é proibido, não ensinado.",
+        "b": "O povo fará conforme ele fez.",
         "c": "O Senhor anunciará a profanação.",
-        "d": "O povo fará conforme ele fez."
+        "d": "O luto é proibido, não ensinado."
       },
       "hint": "Una esposa, santuário e sinal.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -811,7 +811,7 @@
       "feedbackWrong": {
         "default": "Comece na perda; feche na imitação."
       },
-      "hint": "Pense em perda, santuário e imitação.",
+      "hint": "A esposa de Ezequiel é a figura do templo amado.",
       "learningObjective": "Encadear a lógica do sinal.",
       "evidence": [
         "Ezequiel 24:16",
@@ -883,24 +883,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sinais em Israel"
-        },
-        {
-          "id": "b",
           "text": "Luto com pão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Turbante solto"
+        },
+        {
+          "id": "c",
+          "text": "Sinais em Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ezequiel será para vocês um sinal",
       "feedbackCorrect": "Nos dois, pessoas são dadas como sinais em Israel.",
       "feedbackWrong": {
-        "b": "O pão do luto é proibido, não o elo.",
-        "c": "O turbante fica; não é o elo com Isaías."
+        "a": "O pão do luto é proibido, não o elo.",
+        "b": "O turbante fica; não é o elo com Isaías."
       },
       "hint": "Compare o papel de sinal.",
       "learningObjective": "Ligar Ezequiel aos sinais de Isaías.",

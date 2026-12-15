@@ -221,7 +221,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nazireu"
+          "text": "filisteus"
         },
         {
           "id": "b",
@@ -229,18 +229,18 @@
         },
         {
           "id": "c",
-          "text": "filisteus"
+          "text": "nazireu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o menino será nazireu consagrado a Deus",
       "feedbackCorrect": "Nazireu.",
       "feedbackWrong": {
-        "b": "Navalha não passa.",
-        "c": "Filisteus são o alvo."
+        "a": "Filisteus são o alvo.",
+        "b": "Navalha não passa."
       },
-      "hint": "Qual título?",
+      "hint": "Note o título da consagração.",
       "learningObjective": "Identificar nazireu.",
       "evidence": [
         "Juízes 13:5"
@@ -261,11 +261,11 @@
       "options": [
         {
           "id": "a",
-          "text": "As sete tranças"
+          "text": "O lagar"
         },
         {
           "id": "b",
-          "text": "A queixada"
+          "text": "As sete tranças"
         },
         {
           "id": "c",
@@ -273,17 +273,17 @@
         },
         {
           "id": "d",
-          "text": "O lagar"
+          "text": "A queixada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "raspou as sete tranças de sua cabeça",
       "feedbackCorrect": "Sete tranças.",
       "feedbackWrong": {
-        "b": "Queixada é noutro ciclo.",
+        "a": "Lagar é de Gideão.",
         "c": "Voto é de Jefté.",
-        "d": "Lagar é de Gideão."
+        "d": "Queixada é noutro ciclo."
       },
       "hint": "Veja a cabeça.",
       "learningObjective": "Reconhecer as tranças.",
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "Comece pela filha."
       },
-      "hint": "Quem sai?",
+      "hint": "Repare em quem sai de casa e no detalhe triste sobre ela.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 11:34"
@@ -351,7 +351,7 @@
       "options": [
         {
           "id": "a",
-          "text": "apoderou"
+          "text": "afastou"
         },
         {
           "id": "b",
@@ -359,18 +359,18 @@
         },
         {
           "id": "c",
-          "text": "afastou"
+          "text": "apoderou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Espírito do Senhor se apoderou dele",
       "feedbackCorrect": "Apoderou.",
       "feedbackWrong": {
-        "b": "Não é esqueceu.",
-        "c": "Não é afastou."
+        "a": "Não é afastou.",
+        "b": "Não é esqueceu."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que o Espírito faz com ele.",
       "learningObjective": "Lembrar apoderou.",
       "evidence": [
         "Juízes 14:6"
@@ -399,26 +399,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Revelou o coração"
-        },
-        {
-          "id": "b",
           "text": "Guardou o voto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Raspa sozinho"
+        },
+        {
+          "id": "c",
+          "text": "Revelou o coração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "revelou-lhe todo o seu coração",
       "feedbackCorrect": "Segredo entregue.",
       "feedbackWrong": {
-        "b": "Há revelação.",
-        "c": "Dalila chama um homem."
+        "a": "Há revelação.",
+        "b": "Dalila chama um homem."
       },
-      "hint": "O que ele faz?",
+      "hint": "Note o segredo contado a Dalila.",
       "learningObjective": "Ligar segredo e queda.",
       "evidence": [
         "Juízes 16:17"
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "chibolete"
+          "text": "Jordão"
         },
         {
           "id": "b",
-          "text": "sibolete"
+          "text": "chibolete"
         },
         {
           "id": "c",
-          "text": "Jordão"
+          "text": "sibolete"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Diga, pois, chibolete",
       "feedbackCorrect": "Chibolete.",
       "feedbackWrong": {
-        "b": "Sibolete é o erro.",
-        "c": "Jordão é o lugar."
+        "a": "Jordão é o lugar.",
+        "c": "Sibolete é o erro."
       },
       "hint": "O que pedem para dizer?",
       "learningObjective": "Identificar chibolete.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece pela cabeça."
       },
-      "hint": "O que não passa?",
+      "hint": "Siga a navalha barrada; a consagração vem do ventre.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 13:5"
@@ -537,7 +537,7 @@
       "feedbackWrong": {
         "true": "O porém marca a virada."
       },
-      "hint": "Leia o porém.",
+      "hint": "Note o porém depois da esterilidade.",
       "learningObjective": "Ver o contraste.",
       "evidence": [
         "Juízes 13:3"
@@ -558,7 +558,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "filho"
         },
         {
           "id": "b",
@@ -566,16 +566,16 @@
         },
         {
           "id": "c",
-          "text": "filho"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém conceberás e darás à luz um filho",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Estéril é o estado.",
-        "c": "Filho é a promessa."
+        "a": "Filho é a promessa.",
+        "b": "Estéril é o estado."
       },
       "hint": "Olhe a virada.",
       "learningObjective": "Tocar o contraste.",
@@ -598,11 +598,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Revela o coração; as tranças são raspadas"
+          "text": "Guarda o segredo; Dalila desiste"
         },
         {
           "id": "b",
-          "text": "Guarda o segredo; Dalila desiste"
+          "text": "Voto pago; Jefté canta"
         },
         {
           "id": "c",
@@ -610,17 +610,17 @@
         },
         {
           "id": "d",
-          "text": "Voto pago; Jefté canta"
+          "text": "Revela o coração; as tranças são raspadas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "revelou-lhe todo o seu coração",
       "feedbackCorrect": "Segredo e queda.",
       "feedbackWrong": {
-        "b": "Há revelação.",
-        "c": "Há revelação.",
-        "d": "Outro ciclo."
+        "a": "Há revelação.",
+        "b": "Outro ciclo.",
+        "c": "Há revelação."
       },
       "hint": "Siga a revelação.",
       "learningObjective": "Compreender o resultado.",
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "Comece pelo voto."
       },
-      "hint": "O nazireado vem depois.",
+      "hint": "Efraim cobra a guerra do voto de Jefté.",
       "learningObjective": "Ordenar a etapa",
       "evidence": [
         "Juízes 11:30",
@@ -708,7 +708,7 @@
         "b": "Não é coroa.",
         "c": "Não é água."
       },
-      "hint": "O que nunca passou?",
+      "hint": "Note o que nunca tocou a cabeça.",
       "learningObjective": "Lembrar lâmina.",
       "evidence": [
         "Juízes 16:17"
@@ -737,24 +737,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pagar o voto"
+          "text": "Promessa vazia"
         },
         {
           "id": "b",
-          "text": "Voto sem custo"
+          "text": "Pagar o voto"
         },
         {
           "id": "c",
-          "text": "Promessa vazia"
+          "text": "Voto sem custo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Jefté fez um voto ao SENHOR",
       "feedbackCorrect": "Voto tem peso.",
       "feedbackWrong": {
-        "b": "Há custo.",
-        "c": "Há voto real."
+        "a": "Há voto real.",
+        "c": "Há custo."
       },
       "hint": "Compare o voto.",
       "learningObjective": "Ligar a Eclesiastes.",
@@ -778,7 +778,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito"
+          "text": "mãos"
         },
         {
           "id": "b",
@@ -786,16 +786,16 @@
         },
         {
           "id": "c",
-          "text": "mãos"
+          "text": "Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Espírito do Senhor se apoderou dele",
       "feedbackCorrect": "Espírito.",
       "feedbackWrong": {
-        "b": "Cabrito é a comparação.",
-        "c": "Mãos estão vazias."
+        "a": "Mãos estão vazias.",
+        "b": "Cabrito é a comparação."
       },
       "hint": "Quem age nele?",
       "learningObjective": "Tocar o Espírito.",
@@ -841,7 +841,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sono."
       },
-      "hint": "O que ela faz primeiro?",
+      "hint": "Siga o sono nos joelhos; a raspagem chega à cabeça.",
       "learningObjective": "Seguir a queda.",
       "evidence": [
         "Juízes 16:19"
@@ -897,23 +897,23 @@
       "options": [
         {
           "id": "a",
-          "text": "única"
+          "text": "adufes"
         },
         {
           "id": "b",
-          "text": "adufes"
+          "text": "única"
         },
         {
           "id": "c",
           "text": "danças"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ela era única",
       "feedbackCorrect": "Única.",
       "feedbackWrong": {
-        "b": "Adufes acompanham.",
+        "a": "Adufes acompanham.",
         "c": "Danças acompanham."
       },
       "hint": "Quantos filhos?",
@@ -937,28 +937,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Tratar o consagrado com leveza custa caro"
+          "text": "Dalila fortalece o nazireado"
         },
         {
           "id": "b",
-          "text": "O voto de Jefté é irrelevante"
+          "text": "Leveza com o consagrado custa"
         },
         {
           "id": "c",
-          "text": "Dalila fortalece o nazireado"
+          "text": "O voto de Jefté é irrelevante"
         },
         {
           "id": "d",
           "text": "Sem Espírito não há leão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois sou nazireu de Deus desde o ventre de minha mãe",
       "feedbackCorrect": "Consagração ferida.",
       "feedbackWrong": {
-        "b": "O voto pesa.",
-        "c": "Há raspagem.",
+        "a": "Há raspagem.",
+        "c": "O voto pesa.",
         "d": "Há Espírito antes."
       },
       "hint": "Una nazireu e revelação.",
@@ -1027,7 +1027,7 @@
       "options": [
         {
           "id": "a",
-          "text": "navalha"
+          "text": "sombra"
         },
         {
           "id": "b",
@@ -1035,18 +1035,18 @@
         },
         {
           "id": "c",
-          "text": "sombra"
+          "text": "navalha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não passará navalha",
       "feedbackCorrect": "Navalha.",
       "feedbackWrong": {
-        "b": "Não é água.",
-        "c": "Não é sombra."
+        "a": "Não é sombra.",
+        "b": "Não é água."
       },
-      "hint": "O que não passa na cabeça?",
+      "hint": "Note o que é barrado na cabeça.",
       "learningObjective": "Lembrar navalha.",
       "evidence": [
         "Juízes 13:5"
@@ -1120,11 +1120,11 @@
         },
         {
           "id": "b",
-          "text": "filisteus"
+          "text": "braços"
         },
         {
           "id": "c",
-          "text": "braços"
+          "text": "filisteus"
         }
       ],
       "correctOptionId": "a",
@@ -1132,10 +1132,10 @@
       "evidenceSpan": "as cordas que ele tinha nos braços se tornaram como fios de linho",
       "feedbackCorrect": "Cordas.",
       "feedbackWrong": {
-        "b": "Filisteus jubilam.",
-        "c": "Braços têm as cordas."
+        "b": "Braços têm as cordas.",
+        "c": "Filisteus jubilam."
       },
-      "hint": "O que se desfaz?",
+      "hint": "Note o que vira fio queimado.",
       "learningObjective": "Tocar cordas.",
       "evidence": [
         "Juízes 15:14"
@@ -1179,7 +1179,7 @@
       "feedbackWrong": {
         "default": "Comece pelo nazireado."
       },
-      "hint": "O afastamento fecha.",
+      "hint": "Siga o voto no ventre; a força cede quando o segredo sai.",
       "learningObjective": "Encadear Sansão",
       "evidence": [
         "Juízes 13:5",

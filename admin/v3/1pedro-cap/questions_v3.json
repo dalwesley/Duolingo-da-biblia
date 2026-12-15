@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "santos"
+        "text": "pois"
       },
       {
         "id": "b",
-        "text": "pois"
+        "text": "santos"
       },
       {
         "id": "c",
         "text": "eu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Sede santos, pois eu sou santo",
     "feedbackCorrect": "O chamado e o caráter de Deus usam a mesma palavra: santos/santo.",
     "feedbackWrong": {
-      "b": "Pois liga a causa; o padrão é ser santo.",
+      "a": "Pois liga a causa; o padrão é ser santo.",
       "c": "Eu aponta o falante; o padrão é a santidade."
     },
     "hint": "É a palavra repetida no chamado e na razão.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Com coisas corruptíveis, como prata ou ouro"
-      },
-      {
-        "id": "b",
-        "text": "Com o precioso sangue de Cristo"
-      },
-      {
-        "id": "c",
         "text": "Com a revelação de Jesus Cristo"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Com prata ou ouro corruptível"
+      },
+      {
+        "id": "c",
         "text": "Com a graça trazida aos eleitos"
+      },
+      {
+        "id": "d",
+        "text": "Com o precioso sangue de Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não fostes resgatados com coisas corruptíveis, como prata ou ouro",
     "feedbackCorrect": "O texto nega o resgate por prata ou ouro.",
     "feedbackWrong": {
-      "b": "O sangue aparece no versículo seguinte como o meio verdadeiro.",
-      "c": "A revelação liga-se à esperança no v.13, não ao preço do resgate.",
-      "d": "A graça é o alvo da esperança, não o meio do resgate aqui."
+      "a": "A revelação liga-se à esperança no v.13, não ao preço do resgate.",
+      "c": "A graça é o alvo da esperança, não o meio do resgate aqui.",
+      "d": "O sangue aparece no versículo seguinte como o meio verdadeiro."
     },
     "hint": "Leia a negação no início do versículo.",
     "learningObjective": "Reconhecer o que o texto exclui do resgate.",
@@ -179,24 +179,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sangue"
-      },
-      {
-        "id": "b",
         "text": "ouro"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "temor"
+      },
+      {
+        "id": "c",
+        "text": "sangue"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mas com o precioso sangue de Cristo",
     "feedbackCorrect": "O contraste com prata e ouro aponta o precioso sangue de Cristo.",
     "feedbackWrong": {
-      "b": "Ouro foi excluído no versículo anterior.",
-      "c": "Temor aparece no v.17, não como preço do resgate."
+      "a": "Ouro foi excluído no versículo anterior.",
+      "b": "Temor aparece no v.17, não como preço do resgate."
     },
     "hint": "É o que se opõe a prata ou ouro no contraste.",
     "learningObjective": "Lembrar o meio do resgate no versículo 19.",
@@ -227,24 +227,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Santos em toda a vida"
+        "text": "Paixões da ignorância"
       },
       {
         "id": "b",
-        "text": "Prata como preço"
+        "text": "Santos em toda a vida"
       },
       {
         "id": "c",
-        "text": "Paixões da ignorância"
+        "text": "Prata como preço"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "tornai-vos também santos em toda a vossa maneira de viver",
     "feedbackCorrect": "No chamado à esperança, o padrão é santidade em toda a maneira de viver.",
     "feedbackWrong": {
-      "b": "Prata é o que o texto exclui do resgate.",
-      "c": "As paixões são o que não devem moldar os filhos da obediência."
+      "a": "As paixões são o que não devem moldar os filhos da obediência.",
+      "c": "Prata é o que o texto exclui do resgate."
     },
     "hint": "Veja o que devem tornar-se, como aquele que chamou.",
     "learningObjective": "Ligar o contexto do chamado à ordem de ser santo.",
@@ -302,26 +302,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Mas"
+        "text": "viver"
       },
       {
         "id": "b",
-        "text": "chamou"
+        "text": "Mas"
       },
       {
         "id": "c",
-        "text": "viver"
+        "text": "chamou"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas, assim como é santo aquele que vos chamou",
     "feedbackCorrect": "Mas abre o contraste: em vez de amoldar-se, tornar-se santo.",
     "feedbackWrong": {
-      "b": "Chamou identifica quem é santo; o contraste começa em Mas.",
-      "c": "Viver é o alcance da santidade, não o marcador do contraste."
+      "a": "Viver é o alcance da santidade, não o marcador do contraste.",
+      "c": "Chamou identifica quem é santo; o contraste começa em Mas."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note a virada contra as paixões antigas.",
     "learningObjective": "Tocar o marcador do contraste entre paixões e santidade.",
     "evidence": [
       "1 Pedro 1:15"
@@ -342,7 +342,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Não foi com corruptíveis, mas com o sangue de Cristo"
+        "text": "Foi com tradições para evitar o juízo"
       },
       {
         "id": "b",
@@ -350,21 +350,21 @@
       },
       {
         "id": "c",
-        "text": "Foi com ouro para livrar da peregrinação"
+        "text": "Não foi com corruptíveis, mas com o sangue de Cristo"
       },
       {
         "id": "d",
-        "text": "Foi com tradições para evitar o juízo"
+        "text": "Foi com ouro para livrar da peregrinação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não fostes resgatados com coisas corruptíveis",
     "feedbackCorrect": "O contraste exclui metal e aponta o precioso sangue de Cristo.",
     "feedbackWrong": {
+      "a": "Tradições dos pais descrevem a maneira fútil deixada para trás.",
       "b": "Prata é explicitamente negada.",
-      "c": "Ouro também é negado como meio.",
-      "d": "Tradições dos pais descrevem a maneira fútil deixada para trás."
+      "d": "Ouro também é negado como meio."
     },
     "hint": "Compare a negação do v.18 com o Mas do v.19.",
     "learningObjective": "Compreender o contraste do preço do resgate.",
@@ -434,24 +434,24 @@
     "options": [
       {
         "id": "a",
-        "text": "pois"
-      },
-      {
-        "id": "b",
         "text": "mas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "quando"
+      },
+      {
+        "id": "c",
+        "text": "pois"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Sede santos, pois eu sou santo",
     "feedbackCorrect": "Pois marca a causa: a santidade de Deus fundamenta o chamado.",
     "feedbackWrong": {
-      "b": "Mas marca contraste no v.15; aqui a ligação é causal.",
-      "c": "Quando não está no versículo."
+      "a": "Mas marca contraste no v.15; aqui a ligação é causal.",
+      "b": "Quando não está no versículo."
     },
     "hint": "É a palavra que liga o chamado à razão.",
     "learningObjective": "Lembrar o marcador causal do chamado à santidade.",
@@ -482,7 +482,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sede santos, eu sou santo"
+        "text": "Paixões da ignorância"
       },
       {
         "id": "b",
@@ -490,16 +490,16 @@
       },
       {
         "id": "c",
-        "text": "Paixões da ignorância"
+        "text": "Sede santos, eu sou santo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Sede santos, pois eu sou santo",
     "feedbackCorrect": "Pedro ecoa o chamado de Levítico: santidade porque Deus é santo.",
     "feedbackWrong": {
-      "b": "Prata não aparece em nenhum dos dois como meio de santidade.",
-      "c": "As paixões são o que Pedro rejeita, não a ponte com Levítico."
+      "a": "As paixões são o que Pedro rejeita, não a ponte com Levítico.",
+      "b": "Prata não aparece em nenhum dos dois como meio de santidade."
     },
     "hint": "Compare as palavras do chamado em ambos os textos.",
     "learningObjective": "Ligar o chamado de Pedro à citação de Levítico.",
@@ -558,24 +558,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fútil maneira"
+        "text": "vossos pais"
       },
       {
         "id": "b",
-        "text": "prata ou ouro"
+        "text": "fútil maneira"
       },
       {
         "id": "c",
-        "text": "vossos pais"
+        "text": "prata ou ouro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "da vossa fútil maneira de viver",
     "feedbackCorrect": "O resgate liberta da fútil maneira de viver herdada.",
     "feedbackWrong": {
-      "b": "Prata ou ouro é o meio negado, não o de que foram resgatados.",
-      "c": "Os pais ligam-se à tradição da maneira fútil, não ao objeto direto."
+      "a": "Os pais ligam-se à tradição da maneira fútil, não ao objeto direto.",
+      "c": "Prata ou ouro é o meio negado, não o de que foram resgatados."
     },
     "hint": "Procure a expressão depois de resgatados… da.",
     "learningObjective": "Sustentar que o resgate liberta da maneira fútil de viver.",
@@ -602,15 +602,15 @@
       },
       {
         "id": "b",
-        "text": "O preço foi prata dos pais para comprar tradição"
-      },
-      {
-        "id": "c",
         "text": "Santidade basta sem lembrar o custo do resgate"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Paixões antigas ainda podem moldar quem foi resgatado"
+      },
+      {
+        "id": "d",
+        "text": "O preço foi prata dos pais para comprar tradição"
       }
     ],
     "correctOptionId": "a",
@@ -618,9 +618,9 @@
     "evidenceSpan": "Mas com o precioso sangue de Cristo",
     "feedbackCorrect": "O contraste exclui corruptíveis e aponta o sangue precioso.",
     "feedbackWrong": {
-      "b": "Prata é negada; tradições descrevem a vida deixada.",
-      "c": "O texto liga o chamado à consciência do preço pago.",
-      "d": "Filhos da obediência não se amoldam às paixões anteriores."
+      "b": "O texto liga o chamado à consciência do preço pago.",
+      "c": "Filhos da obediência não se amoldam às paixões anteriores.",
+      "d": "Prata é negada; tradições descrevem a vida deixada."
     },
     "hint": "Compare o que é negado com o que vem depois de Mas.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre o resgate.",
@@ -690,24 +690,24 @@
     "options": [
       {
         "id": "a",
-        "text": "resgatados"
-      },
-      {
-        "id": "b",
         "text": "julgados"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "chamados"
+      },
+      {
+        "id": "c",
+        "text": "resgatados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Sabendo que não fostes resgatados com coisas corruptíveis",
     "feedbackCorrect": "O termo carrega o sentido: foram resgatados, mas não com corruptíveis.",
     "feedbackWrong": {
-      "b": "Julga aparece no v.17; aqui o verbo é resgatados.",
-      "c": "Chamou aparece no v.15; aqui o foco é o resgate."
+      "a": "Julga aparece no v.17; aqui o verbo é resgatados.",
+      "b": "Chamou aparece no v.15; aqui o foco é o resgate."
     },
     "hint": "É o verbo depois de não fostes.",
     "learningObjective": "Lembrar o termo teológico do preço pago.",
@@ -854,7 +854,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Emudecer a ignorância dos insensatos"
+        "text": "Honrar só o rei"
       },
       {
         "id": "b",
@@ -862,20 +862,20 @@
       },
       {
         "id": "c",
-        "text": "Honrar só o rei"
+        "text": "Emudecer a ignorância dos insensatos"
       },
       {
         "id": "d",
         "text": "Usar a liberdade como pretexto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "façam emudecer a ignorância dos insensatos",
     "feedbackCorrect": "Praticar o bem deve emudecer a ignorância dos insensatos.",
     "feedbackWrong": {
+      "a": "Honrar o rei aparece no v.17, junto com outros deveres.",
       "b": "Punir o mal é papel dos governantes no v.14.",
-      "c": "Honrar o rei aparece no v.17, junto com outros deveres.",
       "d": "Isso é o que o v.16 proíbe."
     },
     "hint": "Leia o fim do versículo 15.",
@@ -944,23 +944,23 @@
     "options": [
       {
         "id": "a",
-        "text": "grato"
+        "text": "livre"
       },
       {
         "id": "b",
-        "text": "livre"
+        "text": "grato"
       },
       {
         "id": "c",
         "text": "difícil"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "isto é grato a Deus",
     "feedbackCorrect": "Sofrer ao praticar o bem com paciência é grato a Deus.",
     "feedbackWrong": {
-      "b": "Livre descreve as pessoas no v.16, não a avaliação de Deus.",
+      "a": "Livre descreve as pessoas no v.16, não a avaliação de Deus.",
       "c": "Difícil aparece nos senhores do v.18, não aqui."
     },
     "hint": "É a palavra final da avaliação divina.",
@@ -996,11 +996,11 @@
       },
       {
         "id": "b",
-        "text": "Liberdade como pretexto"
+        "text": "Sofrer por pecar"
       },
       {
         "id": "c",
-        "text": "Sofrer por pecar"
+        "text": "Liberdade como pretexto"
       }
     ],
     "correctOptionId": "a",
@@ -1008,8 +1008,8 @@
     "evidenceSpan": "por amor ao Senhor",
     "feedbackCorrect": "No meio das autoridades, o motivo da sujeição é o Senhor.",
     "feedbackWrong": {
-      "b": "Isso é o que o texto proíbe.",
-      "c": "Sofrer por pecar não traz louvor no v.20."
+      "b": "Sofrer por pecar não traz louvor no v.20.",
+      "c": "Isso é o que o texto proíbe."
     },
     "hint": "Veja a frase por amor ao…",
     "learningObjective": "Ligar o contexto à sujeição por amor ao Senhor.",
@@ -1067,23 +1067,23 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "livres"
       },
       {
         "id": "b",
-        "text": "livres"
+        "text": "mas"
       },
       {
         "id": "c",
         "text": "maldade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas vivendo como servos de Deus",
     "feedbackCorrect": "Mas vira a liberdade para o serviço a Deus.",
     "feedbackWrong": {
-      "b": "Livres descreve o ponto de partida, não o contraste.",
+      "a": "Livres descreve o ponto de partida, não o contraste.",
       "c": "Maldade é o que se rejeita; o marcador é mas."
     },
     "hint": "Procure a partícula antes de vivendo como servos.",
@@ -1107,29 +1107,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Só sofrer ao fazer o bem com paciência é grato a Deus"
-      },
-      {
-        "id": "b",
-        "text": "Sofrer por pecar e pelo bem têm o mesmo louvor"
-      },
-      {
-        "id": "c",
         "text": "Sofrer por pecar é o que Deus mais agradece"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Nenhum sofrimento importa se houver paciência"
+      },
+      {
+        "id": "c",
+        "text": "Sofrer por pecar e pelo bem têm o mesmo louvor"
+      },
+      {
+        "id": "d",
+        "text": "Só sofrer ao fazer o bem com paciência é grato a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "quando praticais o bem, sois igualmente afligidos e o suportais com paciência, isto é grato a Deus",
     "feedbackCorrect": "O contraste mostra que o louvor cabe ao sofrer fazendo o bem.",
     "feedbackWrong": {
-      "b": "O texto pergunta que louvor há no sofrer por pecar.",
-      "c": "Sofrer por pecar não recebe louvor.",
-      "d": "A paciência importa no contexto de praticar o bem."
+      "a": "Sofrer por pecar não recebe louvor.",
+      "b": "A paciência importa no contexto de praticar o bem.",
+      "c": "O texto pergunta que louvor há no sofrer por pecar."
     },
     "hint": "Compare as duas perguntas do versículo.",
     "learningObjective": "Compreender o contraste entre sofrer por pecar e pelo bem.",
@@ -1247,7 +1247,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Liberdade sem pretexto"
+        "text": "Sofrer por pecar"
       },
       {
         "id": "b",
@@ -1255,16 +1255,16 @@
       },
       {
         "id": "c",
-        "text": "Sofrer por pecar"
+        "text": "Liberdade sem pretexto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não usando todavia a liberdade por pretexto da maldade",
     "feedbackCorrect": "Nos dois textos, a liberdade não vira ocasião para a carne/maldade.",
     "feedbackWrong": {
-      "b": "Honrar o rei é um dever local; a ponte é a liberdade.",
-      "c": "Sofrer por pecar não é o tema de Gálatas 5:13."
+      "a": "Sofrer por pecar não é o tema de Gálatas 5:13.",
+      "b": "Honrar o rei é um dever local; a ponte é a liberdade."
     },
     "hint": "Compare o uso da liberdade nos dois textos.",
     "learningObjective": "Ligar a liberdade responsável em Pedro e Paulo.",
@@ -1323,24 +1323,24 @@
     "options": [
       {
         "id": "a",
-        "text": "consciência diante"
-      },
-      {
-        "id": "b",
         "text": "tristezas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "alguém"
+      },
+      {
+        "id": "c",
+        "text": "consciência diante"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por causa da consciência diante de Deus",
     "feedbackCorrect": "O reconhecimento vem da consciência diante de Deus.",
     "feedbackWrong": {
-      "b": "Tristezas descrevem o sofrimento, não o motivo do reconhecimento.",
-      "c": "Alguém é genérico; o motivo é a consciência diante de Deus."
+      "a": "Tristezas descrevem o sofrimento, não o motivo do reconhecimento.",
+      "b": "Alguém é genérico; o motivo é a consciência diante de Deus."
     },
     "hint": "Procure a frase por causa da…",
     "learningObjective": "Sustentar o motivo do sofrer injustamente.",
@@ -1363,29 +1363,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Liberdade serve a Deus; sofrer o bem com paciência lhe é grato"
-      },
-      {
-        "id": "b",
-        "text": "Liberdade autoriza o mal se houver paciência depois"
-      },
-      {
-        "id": "c",
         "text": "Só senhores bons merecem sujeição e honra"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Sofrer por pecar é tão grato quanto sofrer pelo bem"
+      },
+      {
+        "id": "c",
+        "text": "Liberdade autoriza o mal se houver paciência depois"
+      },
+      {
+        "id": "d",
+        "text": "Liberdade serve a Deus; sofrer o bem com paciência lhe é grato"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "vivendo como servos de Deus",
     "feedbackCorrect": "Liberdade como servos e sofrer o bem formam o padrão do trecho.",
     "feedbackWrong": {
-      "b": "O pretexto da maldade é proibido.",
-      "c": "O texto inclui senhores difíceis.",
-      "d": "O v.20 distingue claramente os dois casos."
+      "a": "O texto inclui senhores difíceis.",
+      "b": "O v.20 distingue claramente os dois casos.",
+      "c": "O pretexto da maldade é proibido."
     },
     "hint": "Una o mas do v.16 ao isto é grato do v.20.",
     "learningObjective": "Escolher a leitura que une liberdade e sofrimento.",
@@ -1456,7 +1456,7 @@
     "options": [
       {
         "id": "a",
-        "text": "consciência"
+        "text": "ignorância"
       },
       {
         "id": "b",
@@ -1464,16 +1464,16 @@
       },
       {
         "id": "c",
-        "text": "ignorância"
+        "text": "consciência"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por causa da consciência diante de Deus",
     "feedbackCorrect": "A consciência diante de Deus sustenta o sofrer injusto.",
     "feedbackWrong": {
-      "b": "Liberdade é o tema do v.16, não o motivo aqui.",
-      "c": "Ignorância é dos insensatos no v.15."
+      "a": "Ignorância é dos insensatos no v.15.",
+      "b": "Liberdade é o tema do v.16, não o motivo aqui."
     },
     "hint": "É o que fica diante de Deus no versículo.",
     "learningObjective": "Lembrar o termo que sustenta o sofrer injusto.",
@@ -1508,11 +1508,11 @@
       },
       {
         "id": "b",
-        "text": "Pretexto da maldade"
+        "text": "Sofrer por pecar"
       },
       {
         "id": "c",
-        "text": "Sofrer por pecar"
+        "text": "Pretexto da maldade"
       }
     ],
     "correctOptionId": "a",
@@ -1520,8 +1520,8 @@
     "evidenceSpan": "Sujeitem-se, portanto, a toda a autoridade humana",
     "feedbackCorrect": "Pedro e Paulo pedem sujeição às autoridades humanas.",
     "feedbackWrong": {
-      "b": "Pretexto da maldade é o que Pedro rejeita.",
-      "c": "Sofrer por pecar não é a ponte com Romanos 13."
+      "b": "Sofrer por pecar não é a ponte com Romanos 13.",
+      "c": "Pretexto da maldade é o que Pedro rejeita."
     },
     "hint": "Compare o verbo de sujeição nos dois textos.",
     "learningObjective": "Ligar a sujeição civil em Pedro e Romanos.",
@@ -1584,11 +1584,11 @@
       },
       {
         "id": "b",
-        "text": "ameaças"
+        "text": "corações"
       },
       {
         "id": "c",
-        "text": "corações"
+        "text": "ameaças"
       }
     ],
     "correctOptionId": "a",
@@ -1596,8 +1596,8 @@
     "evidenceSpan": "a razão da esperança que há em vós",
     "feedbackCorrect": "Pedem a razão da esperança que há neles.",
     "feedbackWrong": {
-      "b": "Ameaças são o que não devem temer no v.14.",
-      "c": "Corações é onde santificam a Cristo, não o conteúdo da resposta."
+      "b": "Corações é onde santificam a Cristo, não o conteúdo da resposta.",
+      "c": "Ameaças são o que não devem temer no v.14."
     },
     "hint": "Veja o fim da frase sobre responder.",
     "learningObjective": "Identificar o conteúdo da resposta.",
@@ -1620,29 +1620,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Pelos pecados, o justo pelos injustos"
-      },
-      {
-        "id": "b",
-        "text": "Só pelos justos que já o seguiam"
-      },
-      {
-        "id": "c",
         "text": "Pelos anjos que pecaram"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Pelos reis da terra"
+      },
+      {
+        "id": "c",
+        "text": "Só pelos justos que já o seguiam"
+      },
+      {
+        "id": "d",
+        "text": "Pelos pecados, o justo pelos injustos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Cristo morreu uma única vez pelos pecados, o justo pelos injustos",
     "feedbackCorrect": "Ele, o justo, morreu pelos injustos, pelos pecados.",
     "feedbackWrong": {
-      "b": "O texto diz pelos injustos.",
-      "c": "Anjos não aparecem neste versículo.",
-      "d": "Reis não são o alvo aqui."
+      "a": "Anjos não aparecem neste versículo.",
+      "b": "Reis não são o alvo aqui.",
+      "c": "O texto diz pelos injustos."
     },
     "hint": "Leia quem é o justo e por quem ele morre.",
     "learningObjective": "Reconhecer o alcance da morte de Cristo.",
@@ -1688,7 +1688,7 @@
     "feedbackWrong": {
       "default": "Comece com se é a vontade de Deus."
     },
-    "hint": "O versículo abre com Porque, se é a vontade.",
+    "hint": "Siga o que Deus quer na comparação.",
     "learningObjective": "Seguir a ordem do versículo 17.",
     "evidence": [
       "1 Pedro 3:17"
@@ -1714,11 +1714,11 @@
       },
       {
         "id": "b",
-        "text": "ameaças"
+        "text": "alarme"
       },
       {
         "id": "c",
-        "text": "alarme"
+        "text": "ameaças"
       }
     ],
     "correctOptionId": "a",
@@ -1726,8 +1726,8 @@
     "evidenceSpan": "responder com mansidão e respeito",
     "feedbackCorrect": "A resposta sobre a esperança vem com mansidão e respeito.",
     "feedbackWrong": {
-      "b": "Ameaças são o que rejeitam no v.14.",
-      "c": "Alarme é o que não devem deixar no v.14."
+      "b": "Alarme é o que não devem deixar no v.14.",
+      "c": "Ameaças são o que rejeitam no v.14."
     },
     "hint": "Veja o tom pedido junto com respeito.",
     "learningObjective": "Lembrar o tom da resposta.",
@@ -1758,7 +1758,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Prontos a responder"
+        "text": "Sofrer fazendo o mal"
       },
       {
         "id": "b",
@@ -1766,16 +1766,16 @@
       },
       {
         "id": "c",
-        "text": "Sofrer fazendo o mal"
+        "text": "Prontos a responder"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estai sempre preparados para responder",
     "feedbackCorrect": "No sofrimento, o chamado é estar preparado para responder.",
     "feedbackWrong": {
-      "b": "Isso é o que o texto rejeita.",
-      "c": "É melhor sofrer fazendo o bem."
+      "a": "É melhor sofrer fazendo o bem.",
+      "b": "Isso é o que o texto rejeita."
     },
     "hint": "Veja o verbo estai sempre preparados.",
     "learningObjective": "Ligar o contexto à prontidão para responder.",
@@ -1833,26 +1833,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Antes"
+        "text": "sempre"
       },
       {
         "id": "b",
-        "text": "sempre"
+        "text": "Antes"
       },
       {
         "id": "c",
         "text": "razão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Antes, santificai a Cristo, como Senhor",
     "feedbackCorrect": "Antes vira do medo para santificar a Cristo.",
     "feedbackWrong": {
-      "b": "Sempre descreve a prontidão, não a virada.",
+      "a": "Sempre descreve a prontidão, não a virada.",
       "c": "Razão é o conteúdo pedido, não o marcador."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note o chamado a santificar Cristo.",
     "learningObjective": "Tocar o marcador da virada.",
     "evidence": [
       "1 Pedro 3:15"
@@ -1873,29 +1873,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Morreu pelos injustos para nos conduzir a Deus"
-      },
-      {
-        "id": "b",
         "text": "Morreu para evitar qualquer sofrimento nosso"
       },
       {
+        "id": "b",
+        "text": "Morreu pelos injustos para nos conduzir a Deus"
+      },
+      {
         "id": "c",
-        "text": "Morreu só para dar exemplo de coragem civil"
+        "text": "Morreu muitas vezes pelos justos"
       },
       {
         "id": "d",
-        "text": "Morreu muitas vezes pelos justos"
+        "text": "Morreu só para dar exemplo de coragem civil"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para nos conduzir a Deus",
     "feedbackCorrect": "O propósito declarado é conduzir-nos a Deus.",
     "feedbackWrong": {
-      "b": "O contexto ainda fala de sofrer fazendo o bem.",
-      "c": "O texto dá propósito teológico, não só exemplo.",
-      "d": "Morreu uma única vez, pelos injustos."
+      "a": "O contexto ainda fala de sofrer fazendo o bem.",
+      "c": "Morreu uma única vez, pelos injustos.",
+      "d": "O texto dá propósito teológico, não só exemplo."
     },
     "hint": "Veja a frase para nos conduzir.",
     "learningObjective": "Compreender o propósito da morte de Cristo.",
@@ -2092,11 +2092,11 @@
       },
       {
         "id": "b",
-        "text": "morrido na carne"
+        "text": "única vez"
       },
       {
         "id": "c",
-        "text": "única vez"
+        "text": "morrido na carne"
       }
     ],
     "correctOptionId": "a",
@@ -2104,8 +2104,8 @@
     "evidenceSpan": "para nos conduzir a Deus",
     "feedbackCorrect": "O propósito é conduzir-nos a Deus.",
     "feedbackWrong": {
-      "b": "Morto na carne descreve o modo, não o propósito.",
-      "c": "Única vez fala da frequência, não do propósito."
+      "b": "Única vez fala da frequência, não do propósito.",
+      "c": "Morto na carne descreve o modo, não o propósito."
     },
     "hint": "Procure a frase depois de para nos.",
     "learningObjective": "Sustentar o propósito da morte.",
@@ -2128,19 +2128,19 @@
     "options": [
       {
         "id": "a",
-        "text": "Santificar Cristo, responder com mansidão e preferir sofrer o bem"
+        "text": "Santificar, mansidão e sofrer o bem"
       },
       {
         "id": "b",
-        "text": "Temer ameaças e calar a esperança"
+        "text": "Responder com arrogância prova a fé"
       },
       {
         "id": "c",
-        "text": "Sofrer o mal é melhor que sofrer o bem"
+        "text": "Temer ameaças e calar a esperança"
       },
       {
         "id": "d",
-        "text": "Responder com arrogância prova a fé"
+        "text": "Sofrer o mal é melhor que sofrer o bem"
       }
     ],
     "correctOptionId": "a",
@@ -2148,9 +2148,9 @@
     "evidenceSpan": "estai sempre preparados para responder com mansidão e respeito",
     "feedbackCorrect": "Santificar, responder com mansidão e sofrer o bem formam o padrão.",
     "feedbackWrong": {
-      "b": "O texto rejeita o medo e pede resposta.",
-      "c": "É melhor sofrer fazendo o bem.",
-      "d": "Mansidão e respeito excluem arrogância."
+      "b": "Mansidão e respeito excluem arrogância.",
+      "c": "O texto rejeita o medo e pede resposta.",
+      "d": "É melhor sofrer fazendo o bem."
     },
     "hint": "Una o v.15 ao melhor do v.17.",
     "learningObjective": "Escolher a leitura sustentável do trecho.",
@@ -2220,23 +2220,23 @@
     "options": [
       {
         "id": "a",
-        "text": "santificai"
+        "text": "amedronteis"
       },
       {
         "id": "b",
-        "text": "amedronteis"
+        "text": "santificai"
       },
       {
         "id": "c",
         "text": "alarme"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Antes, santificai a Cristo, como Senhor",
     "feedbackCorrect": "O verbo teológico é santificar a Cristo como Senhor.",
     "feedbackWrong": {
-      "b": "Amedronteis é o que não devem fazer no v.14.",
+      "a": "Amedronteis é o que não devem fazer no v.14.",
       "c": "Alarme também é rejeitado no v.14."
     },
     "hint": "É o verbo depois de Antes.",
@@ -2268,24 +2268,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Resposta com graça"
-      },
-      {
-        "id": "b",
         "text": "Temor das ameaças"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sofrer fazendo o mal"
+      },
+      {
+        "id": "c",
+        "text": "Resposta com graça"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "responder com mansidão e respeito",
     "feedbackCorrect": "Nos dois textos, a fala aos outros deve ter graça/mansidão.",
     "feedbackWrong": {
-      "b": "Temor das ameaças é rejeitado.",
-      "c": "Sofrer o mal não é a ponte."
+      "a": "Temor das ameaças é rejeitado.",
+      "b": "Sofrer o mal não é a ponte."
     },
     "hint": "Compare o tom da resposta.",
     "learningObjective": "Ligar o tom da resposta em Pedro e Paulo.",
@@ -2343,24 +2343,24 @@
     "options": [
       {
         "id": "a",
-        "text": "cristão"
-      },
-      {
-        "id": "b",
         "text": "ladrão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "malfeitor"
+      },
+      {
+        "id": "c",
+        "text": "cristão"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "se sofrer como cristão, não se envergonhe disso",
     "feedbackCorrect": "Sofrer como cristão não traz vergonha.",
     "feedbackWrong": {
-      "b": "Ladrão é tipo de sofrimento proibido no v.15.",
-      "c": "Malfeitor também é rejeitado no v.15."
+      "a": "Ladrão é tipo de sofrimento proibido no v.15.",
+      "b": "Malfeitor também é rejeitado no v.15."
     },
     "hint": "Veja o nome depois de sofrer como.",
     "learningObjective": "Identificar o nome do sofrimento honroso.",
@@ -2387,7 +2387,7 @@
       },
       {
         "id": "b",
-        "text": "De sofrer como assassinos"
+        "text": "De abandonar a prática do bem"
       },
       {
         "id": "c",
@@ -2395,7 +2395,7 @@
       },
       {
         "id": "d",
-        "text": "De abandonar a prática do bem"
+        "text": "De sofrer como assassinos"
       }
     ],
     "correctOptionId": "a",
@@ -2403,9 +2403,9 @@
     "evidenceSpan": "co-participantes dos sofrimentos de Cristo",
     "feedbackCorrect": "A alegria está em partilhar os sofrimentos de Cristo.",
     "feedbackWrong": {
-      "b": "Assassino é sofrimento proibido.",
+      "b": "O fim pede prática do bem.",
       "c": "Injúria por Cristo traz bem-aventurança.",
-      "d": "O fim pede prática do bem."
+      "d": "Assassino é sofrimento proibido."
     },
     "hint": "Leia co-participantes dos…",
     "learningObjective": "Reconhecer o objeto da alegria.",
@@ -2451,7 +2451,7 @@
     "feedbackWrong": {
       "default": "Comece com se sofrer como cristão."
     },
-    "hint": "O versículo abre com Mas, se sofrer.",
+    "hint": "Siga a condição rumo à honra devida.",
     "learningObjective": "Seguir a ordem do versículo 16.",
     "evidence": [
       "1 Pedro 4:16"
@@ -2473,26 +2473,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Criador"
+        "text": "Pastor"
       },
       {
         "id": "b",
-        "text": "assassino"
+        "text": "Juiz"
       },
       {
         "id": "c",
-        "text": "ladrão"
+        "text": "Criador"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "entreguem suas almas ao fiel Criador",
     "feedbackCorrect": "A entrega é ao fiel Criador, na prática do bem.",
     "feedbackWrong": {
-      "b": "Assassino é sofrimento proibido.",
-      "c": "Ladrão também é rejeitado."
+      "a": "Não é \"Pastor\". O versículo diz \"Criador\": entreguem suas almas ao fiel Criador.",
+      "b": "Não é \"Juiz\". O versículo diz \"Criador\": entreguem suas almas ao fiel Criador."
     },
-    "hint": "Veja a quem entregam as almas.",
+    "hint": "Note a prática do bem ao lado do título.",
     "learningObjective": "Lembrar a quem entregar a alma.",
     "evidence": [
       "1 Pedro 4:19"
@@ -2525,11 +2525,11 @@
       },
       {
         "id": "b",
-        "text": "Surpresa com o fogo"
+        "text": "Sofrer como malfeitor"
       },
       {
         "id": "c",
-        "text": "Sofrer como malfeitor"
+        "text": "Surpresa com o fogo"
       }
     ],
     "correctOptionId": "a",
@@ -2537,8 +2537,8 @@
     "evidenceSpan": "alegrem-se na medida em que são co-participantes dos sofrimentos de Cristo",
     "feedbackCorrect": "No fogo da prova, o chamado é alegrar-se partilhando os sofrimentos de Cristo.",
     "feedbackWrong": {
-      "b": "Não devem surpreender-se.",
-      "c": "Malfeitor é proibido."
+      "b": "Malfeitor é proibido.",
+      "c": "Não devem surpreender-se."
     },
     "hint": "Veja o verbo alegrem-se.",
     "learningObjective": "Ligar o contexto à alegria nos sofrimentos.",
@@ -2596,7 +2596,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "glória"
       },
       {
         "id": "b",
@@ -2604,16 +2604,16 @@
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que também, na revelação de sua glória, vocês se alegrem exultando",
     "feedbackCorrect": "Para que liga a alegria atual à alegria futura.",
     "feedbackWrong": {
-      "b": "Medida descreve o quanto partilham.",
-      "c": "Glória é o alvo, não o marcador."
+      "a": "Glória é o alvo, não o marcador.",
+      "b": "Medida descreve o quanto partilham."
     },
     "hint": "Procure a expressão de finalidade.",
     "learningObjective": "Tocar o marcador de propósito.",
@@ -2636,7 +2636,7 @@
     "options": [
       {
         "id": "a",
-        "text": "São bem-aventurados porque o Espírito de Deus repousa sobre eles"
+        "text": "Devem envergonhar-se do nome cristão"
       },
       {
         "id": "b",
@@ -2644,20 +2644,20 @@
       },
       {
         "id": "c",
-        "text": "Devem envergonhar-se do nome cristão"
+        "text": "Bem-aventurados, pois o Espírito repousa"
       },
       {
         "id": "d",
         "text": "A injúria prova que praticaram o mal"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "bem-aventurados são vocês, porque o Espírito da glória e de Deus repousa sobre vocês",
     "feedbackCorrect": "A bem-aventurança se apoia na presença do Espírito.",
     "feedbackWrong": {
+      "a": "Não se envergonhar é a ordem do v.16.",
       "b": "O Espírito repousa sobre eles.",
-      "c": "Não se envergonhar é a ordem do v.16.",
       "d": "Injúria por Cristo não é sofrer como malfeitor."
     },
     "hint": "Leia a frase porque o Espírito.",
@@ -2728,24 +2728,24 @@
     "options": [
       {
         "id": "a",
-        "text": "porque"
-      },
-      {
-        "id": "b",
         "text": "embora"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "enquanto"
+      },
+      {
+        "id": "c",
+        "text": "porque"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "bem-aventurados são vocês, porque o Espírito da glória e de Deus repousa sobre vocês",
     "feedbackCorrect": "Porque marca a causa da bem-aventurança.",
     "feedbackWrong": {
-      "b": "Embora não está no texto.",
-      "c": "Enquanto aparece depois, no contraste com eles."
+      "a": "Embora não está no texto.",
+      "b": "Enquanto aparece depois, no contraste com eles."
     },
     "hint": "É a palavra que introduz a causa.",
     "learningObjective": "Lembrar o marcador causal.",
@@ -2851,24 +2851,24 @@
     "options": [
       {
         "id": "a",
-        "text": "glorifique a Deus"
-      },
-      {
-        "id": "b",
         "text": "não se envergonhe"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "esse nome"
+      },
+      {
+        "id": "c",
+        "text": "glorifique a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "glorifique a Deus com esse nome",
     "feedbackCorrect": "A resposta positiva é glorificar a Deus com o nome cristão.",
     "feedbackWrong": {
-      "b": "Não se envergonhe é a negação; o toque pede o sustento positivo.",
-      "c": "Esse nome é o meio; a ação é glorificar."
+      "a": "Não se envergonhe é a negação; o toque pede o sustento positivo.",
+      "b": "Esse nome é o meio; a ação é glorificar."
     },
     "hint": "Veja o que vem depois de ao contrário.",
     "learningObjective": "Sustentar a resposta à vergonha.",
@@ -2891,7 +2891,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A prova não é abandono; entregue-se ao Criador fazendo o bem"
+        "text": "A prova não é abandono; entregue-se no bem"
       },
       {
         "id": "b",
@@ -2899,11 +2899,11 @@
       },
       {
         "id": "c",
-        "text": "Sofrer como malfeitor glorifica a Deus"
+        "text": "Pare de praticar o bem até a prova passar"
       },
       {
         "id": "d",
-        "text": "Pare de praticar o bem até a prova passar"
+        "text": "Sofrer como malfeitor glorifica a Deus"
       }
     ],
     "correctOptionId": "a",
@@ -2912,8 +2912,8 @@
     "feedbackCorrect": "O fogo prova; a resposta é entrega fiel na prática do bem.",
     "feedbackWrong": {
       "b": "Não devem tratar como extraordinário abandono.",
-      "c": "Malfeitor é proibido.",
-      "d": "A prática do bem permanece."
+      "c": "A prática do bem permanece.",
+      "d": "Malfeitor é proibido."
     },
     "hint": "Una o destino da prova à entrega do v.19.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -2983,7 +2983,7 @@
     "options": [
       {
         "id": "a",
-        "text": "co-participantes"
+        "text": "surpreendidos"
       },
       {
         "id": "b",
@@ -2991,16 +2991,16 @@
       },
       {
         "id": "c",
-        "text": "surpreendidos"
+        "text": "co-participantes"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "são co-participantes dos sofrimentos de Cristo",
     "feedbackCorrect": "O termo carrega a partilha dos sofrimentos de Cristo.",
     "feedbackWrong": {
-      "b": "Malfeitores é o que não devem ser.",
-      "c": "Surpreendidos é o que não devem ficar."
+      "a": "Surpreendidos é o que não devem ficar.",
+      "b": "Malfeitores é o que não devem ser."
     },
     "hint": "É o substantivo depois de são.",
     "learningObjective": "Lembrar o termo da partilha.",
@@ -3031,24 +3031,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Padecer com Cristo"
+        "text": "Envergonhar-se do nome"
       },
       {
         "id": "b",
-        "text": "Sofrer como assassino"
+        "text": "Padecer com Cristo"
       },
       {
         "id": "c",
-        "text": "Envergonhar-se do nome"
+        "text": "Sofrer como assassino"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "co-participantes dos sofrimentos de Cristo",
     "feedbackCorrect": "Nos dois textos, padecer com Cristo se liga à glória futura.",
     "feedbackWrong": {
-      "b": "Assassino é rejeitado.",
-      "c": "Vergonha é o que se rejeita."
+      "a": "Vergonha é o que se rejeita.",
+      "c": "Assassino é rejeitado."
     },
     "hint": "Compare a partilha dos sofrimentos.",
     "learningObjective": "Ligar a co-participação em Pedro e Romanos.",
@@ -3122,8 +3122,8 @@
     "evidenceSpan": "como um leão que ruge",
     "feedbackCorrect": "O adversário anda como um leão que ruge.",
     "feedbackWrong": {
-      "b": "Sóbrios é o que os leitores devem ser, não a imagem do diabo.",
-      "c": "Vigilantes é a atitude pedida, não a imagem do diabo."
+      "b": "Mão de Deus é o lugar da humilhação no v.6.",
+      "c": "Tempo oportuno é da exaltação no v.6."
     },
     "hint": "Veja a comparação depois de anda em derredor.",
     "learningObjective": "Identificar a imagem do adversário.",
@@ -3146,7 +3146,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sob a poderosa mão de Deus"
+        "text": "Sob a glória própria"
       },
       {
         "id": "b",
@@ -3158,17 +3158,17 @@
       },
       {
         "id": "d",
-        "text": "Sob a glória própria"
+        "text": "Sob a poderosa mão de Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "sob a poderosa mão de Deus",
     "feedbackCorrect": "A humilhação é sob a poderosa mão de Deus.",
     "feedbackWrong": {
+      "a": "A exaltação vem de Deus, no tempo oportuno.",
       "b": "Ao diabo devem resistir, não se humilhar sob ele.",
-      "c": "A preocupação se lança sobre Deus.",
-      "d": "A exaltação vem de Deus, no tempo oportuno."
+      "c": "A preocupação se lança sobre Deus."
     },
     "hint": "Leia sob a…",
     "learningObjective": "Reconhecer o lugar da humilhação.",
@@ -3214,7 +3214,7 @@
     "feedbackWrong": {
       "default": "Comece com Humilhem-se."
     },
-    "hint": "O versículo abre com Humilhem-se, portanto.",
+    "hint": "Siga a postura baixa rumo ao que ela promete.",
     "learningObjective": "Seguir a ordem do versículo 6.",
     "evidence": [
       "1 Pedro 5:6"
@@ -3236,7 +3236,7 @@
     "options": [
       {
         "id": "a",
-        "text": "graça"
+        "text": "derrota"
       },
       {
         "id": "b",
@@ -3244,16 +3244,16 @@
       },
       {
         "id": "c",
-        "text": "derrota"
+        "text": "graça"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Deus de toda a graça",
     "feedbackCorrect": "É o Deus de toda a graça quem aperfeiçoa após o sofrimento.",
     "feedbackWrong": {
-      "b": "Preocupação é o que se lança no v.7.",
-      "c": "Derrota não está no texto."
+      "a": "Derrota não está no texto.",
+      "b": "Preocupação é o que se lança no v.7."
     },
     "hint": "Veja o título de Deus no início do versículo.",
     "learningObjective": "Lembrar o título de Deus no v.10.",
@@ -3284,23 +3284,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Humilhar-se sob Deus"
+        "text": "Devorar como leão"
       },
       {
         "id": "b",
-        "text": "Devorar como leão"
+        "text": "Humilhar-se sob Deus"
       },
       {
         "id": "c",
         "text": "Ignorar a preocupação"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Humilhem-se, portanto, sob a poderosa mão de Deus",
     "feedbackCorrect": "No fechamento, o primeiro passo é humilhar-se sob Deus.",
     "feedbackWrong": {
-      "b": "Devorar é a busca do diabo.",
+      "a": "Devorar é a busca do diabo.",
       "c": "Devem lançar a preocupação, não ignorá-la sem Deus."
     },
     "hint": "Veja o primeiro imperativo do trecho.",
@@ -3359,7 +3359,7 @@
     "options": [
       {
         "id": "a",
-        "text": "porque"
+        "text": "Lancem"
       },
       {
         "id": "b",
@@ -3367,16 +3367,16 @@
       },
       {
         "id": "c",
-        "text": "Lancem"
+        "text": "porque"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porque ele se importa com vocês",
     "feedbackCorrect": "Porque introduz o motivo: ele se importa.",
     "feedbackWrong": {
-      "b": "Toda descreve a extensão da preocupação.",
-      "c": "Lancem é o imperativo, não o marcador causal."
+      "a": "Lancem é o imperativo, não o marcador causal.",
+      "b": "Toda descreve a extensão da preocupação."
     },
     "hint": "Procure a partícula antes de ele se importa.",
     "learningObjective": "Tocar o marcador causal.",
@@ -3399,7 +3399,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Vigiar e resistir-lhe firmes na fé"
+        "text": "Lançar a fé como preocupação inútil"
       },
       {
         "id": "b",
@@ -3407,21 +3407,21 @@
       },
       {
         "id": "c",
-        "text": "Lançar a fé como preocupação inútil"
+        "text": "Ignorar os sofrimentos da irmandade"
       },
       {
         "id": "d",
-        "text": "Ignorar os sofrimentos da irmandade"
+        "text": "Vigiar e resistir-lhe firmes na fé"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Resistam-lhe firmes na fé",
     "feedbackCorrect": "Sobriedade, vigilância e resistência na fé respondem ao adversário.",
     "feedbackWrong": {
+      "a": "A preocupação se lança sobre Deus; a fé se mantém firme.",
       "b": "Humilhar-se é sob Deus, não sob o diabo.",
-      "c": "A preocupação se lança sobre Deus; a fé se mantém firme.",
-      "d": "Devem estar cientes dos sofrimentos da irmandade."
+      "c": "Devem estar cientes dos sofrimentos da irmandade."
     },
     "hint": "Una sejam sóbrios ao resistam-lhe.",
     "learningObjective": "Compreender a resposta ao diabo.",
@@ -3491,23 +3491,23 @@
     "options": [
       {
         "id": "a",
-        "text": "exalte"
+        "text": "devore"
       },
       {
         "id": "b",
-        "text": "devore"
+        "text": "exalte"
       },
       {
         "id": "c",
         "text": "ignore"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que ele, no tempo oportuno, os exalte",
     "feedbackCorrect": "O propósito da humilhação é a exaltação no tempo oportuno.",
     "feedbackWrong": {
-      "b": "Devorar é a busca do diabo.",
+      "a": "Devorar é a busca do diabo.",
       "c": "Deus se importa; não os ignora."
     },
     "hint": "É o verbo final do propósito.",
@@ -3539,7 +3539,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Lançar o cuidado sobre Deus"
+        "text": "Sofrer para sempre"
       },
       {
         "id": "b",
@@ -3547,16 +3547,16 @@
       },
       {
         "id": "c",
-        "text": "Sofrer para sempre"
+        "text": "Lançar o cuidado sobre Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Lancem sobre ele toda a sua preocupação",
     "feedbackCorrect": "Nos dois textos, o cuidado se lança sobre Deus que sustenta.",
     "feedbackWrong": {
-      "b": "O leão descreve o diabo.",
-      "c": "O sofrimento é por um pouco."
+      "a": "O sofrimento é por um pouco.",
+      "b": "O leão descreve o diabo."
     },
     "hint": "Compare o lançar do cuidado.",
     "learningObjective": "Ligar o lançar da preocupação.",
@@ -3614,7 +3614,7 @@
     "options": [
       {
         "id": "a",
-        "text": "aperfeiçoar"
+        "text": "chamou"
       },
       {
         "id": "b",
@@ -3622,16 +3622,16 @@
       },
       {
         "id": "c",
-        "text": "chamou"
+        "text": "aperfeiçoar"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vos há de aperfeiçoar, confirmar, fortalecer e fundamentar",
     "feedbackCorrect": "Deus mesmo há de aperfeiçoar após o sofrimento breve.",
     "feedbackWrong": {
-      "b": "Sofrido descreve o tempo breve, não a ação final.",
-      "c": "Chamou fala do passado do chamado."
+      "a": "Chamou fala do passado do chamado.",
+      "b": "Sofrido descreve o tempo breve, não a ação final."
     },
     "hint": "Veja o primeiro verbo depois de ele mesmo vos há de.",
     "learningObjective": "Sustentar a ação de Deus.",
@@ -3654,28 +3654,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Humildade, cuidado lançado e resistência; depois a graça aperfeiçoa"
+        "text": "Preocupação deve ser guardada para provar força"
       },
       {
         "id": "b",
-        "text": "Humildade cancela a necessidade de vigiar o diabo"
+        "text": "Humildade, cuidado e resistência; a graça aperfeiçoa"
       },
       {
         "id": "c",
-        "text": "Preocupação deve ser guardada para provar força"
+        "text": "Humildade cancela a necessidade de vigiar o diabo"
       },
       {
         "id": "d",
         "text": "O diabo exalta no tempo oportuno"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "ele mesmo vos há de aperfeiçoar, confirmar, fortalecer e fundamentar",
     "feedbackCorrect": "O fio une humildade, cuidado, resistência e a graça que completa.",
     "feedbackWrong": {
-      "b": "Vigilância permanece.",
-      "c": "A preocupação se lança sobre Deus.",
+      "a": "A preocupação se lança sobre Deus.",
+      "c": "Vigilância permanece.",
       "d": "Quem exalta é Deus."
     },
     "hint": "Una os imperativos à promessa do v.10.",
@@ -3750,11 +3750,11 @@
       },
       {
         "id": "b",
-        "text": "preocupação"
+        "text": "derrota"
       },
       {
         "id": "c",
-        "text": "derrota"
+        "text": "preocupação"
       }
     ],
     "correctOptionId": "a",
@@ -3762,8 +3762,8 @@
     "evidenceSpan": "Resistam-lhe firmes na fé",
     "feedbackCorrect": "A resistência ao diabo é firme na fé.",
     "feedbackWrong": {
-      "b": "Preocupação se lança sobre Deus.",
-      "c": "Derrota não está no versículo."
+      "b": "Derrota não está no versículo.",
+      "c": "Preocupação se lança sobre Deus."
     },
     "hint": "É a palavra depois de firmes na.",
     "learningObjective": "Lembrar o termo da resistência.",
@@ -3794,24 +3794,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Humilhar-se e ser exaltado"
+        "text": "Ignorar a graça"
       },
       {
         "id": "b",
-        "text": "Devorar a irmandade"
+        "text": "Humilhar-se e ser exaltado"
       },
       {
         "id": "c",
-        "text": "Ignorar a graça"
+        "text": "Devorar a irmandade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que ele, no tempo oportuno, os exalte",
     "feedbackCorrect": "Pedro e Tiago unem humilhar-se diante de Deus e ser exaltado.",
     "feedbackWrong": {
-      "b": "Devorar é a busca do diabo.",
-      "c": "A graça é o título de Deus no v.10."
+      "a": "A graça é o título de Deus no v.10.",
+      "c": "Devorar é a busca do diabo."
     },
     "hint": "Compare humilhar e exaltar.",
     "learningObjective": "Ligar a humildade em Pedro e Tiago.",
@@ -3869,7 +3869,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Senhor"
+        "text": "governantes"
       },
       {
         "id": "b",
@@ -3877,16 +3877,16 @@
       },
       {
         "id": "c",
-        "text": "governantes"
+        "text": "Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por amor ao Senhor",
     "feedbackCorrect": "A sujeição é por amor ao Senhor.",
     "feedbackWrong": {
-      "b": "Rei é uma autoridade, não o motivo.",
-      "c": "Governantes são enviados; o motivo é o Senhor."
+      "a": "Governantes são enviados; o motivo é o Senhor.",
+      "b": "Rei é uma autoridade, não o motivo."
     },
     "hint": "Veja a frase por amor ao…",
     "learningObjective": "Identificar o motivo da sujeição.",
@@ -3909,7 +3909,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Com mansidão e respeito"
+        "text": "Com pretexto da maldade"
       },
       {
         "id": "b",
@@ -3917,20 +3917,20 @@
       },
       {
         "id": "c",
-        "text": "Com pretexto da maldade"
+        "text": "Com mansidão e respeito"
       },
       {
         "id": "d",
         "text": "Com vergonha do nome"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "responder com mansidão e respeito",
     "feedbackCorrect": "Mansidão e respeito marcam a resposta.",
     "feedbackWrong": {
+      "a": "Pretexto da maldade é proibido em 2:16.",
       "b": "Ameaças e alarme são rejeitados.",
-      "c": "Pretexto da maldade é proibido em 2:16.",
       "d": "Vergonha do nome cristão é rejeitada em 4:16."
     },
     "hint": "Leia depois de responder com.",
@@ -3977,7 +3977,7 @@
     "feedbackWrong": {
       "default": "Comece com Lancem sobre ele."
     },
-    "hint": "O versículo abre com Lancem.",
+    "hint": "Siga o desabafo rumo ao cuidado dele.",
     "learningObjective": "Seguir a ordem do versículo 7.",
     "evidence": [
       "1 Pedro 5:7"
@@ -4003,11 +4003,11 @@
       },
       {
         "id": "b",
-        "text": "ladrão"
+        "text": "assassino"
       },
       {
         "id": "c",
-        "text": "assassino"
+        "text": "ladrão"
       }
     ],
     "correctOptionId": "a",
@@ -4015,8 +4015,8 @@
     "evidenceSpan": "se sofrer como cristão",
     "feedbackCorrect": "O nome honroso do sofrimento é cristão.",
     "feedbackWrong": {
-      "b": "Ladrão é proibido no v.15.",
-      "c": "Assassino também é rejeitado."
+      "b": "Assassino também é rejeitado.",
+      "c": "Ladrão é proibido no v.15."
     },
     "hint": "Veja o nome depois de sofrer como.",
     "learningObjective": "Lembrar o nome do sofrimento honroso.",
@@ -4051,11 +4051,11 @@
       },
       {
         "id": "b",
-        "text": "Prata como resgate"
+        "text": "Pretexto da maldade"
       },
       {
         "id": "c",
-        "text": "Pretexto da maldade"
+        "text": "Prata como resgate"
       }
     ],
     "correctOptionId": "a",
@@ -4063,8 +4063,8 @@
     "evidenceSpan": "Sede santos, pois eu sou santo",
     "feedbackCorrect": "No fio da carta, a santidade ecoa o caráter de Deus.",
     "feedbackWrong": {
-      "b": "Prata é excluída do resgate.",
-      "c": "Pretexto é rejeitado."
+      "b": "Pretexto é rejeitado.",
+      "c": "Prata é excluída do resgate."
     },
     "hint": "Veja o chamado do versículo.",
     "learningObjective": "Ligar o contexto à santidade.",
@@ -4087,7 +4087,7 @@
     "options": [
       {
         "id": "a",
-        "text": "leão que ruge"
+        "text": "vigilantes"
       },
       {
         "id": "b",
@@ -4095,16 +4095,16 @@
       },
       {
         "id": "c",
-        "text": "vigilantes"
+        "text": "leão que ruge"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "como um leão que ruge",
     "feedbackCorrect": "A imagem é de um leão que ruge.",
     "feedbackWrong": {
-      "b": "Sóbrios é o chamado aos leitores, não a imagem do diabo.",
-      "c": "Vigilantes é o chamado aos leitores, não a imagem do diabo."
+      "a": "Vigilantes é o chamado aos leitores, não a imagem do diabo.",
+      "b": "Sóbrios é o chamado aos leitores, não a imagem do diabo."
     },
     "hint": "Veja quem é chamado adversário.",
     "learningObjective": "Identificar o adversário.",
@@ -4150,7 +4150,7 @@
     "feedbackWrong": {
       "default": "Comece com não se surpreendam; destinando a prova no fim."
     },
-    "hint": "O versículo abre com Amados, não se surpreendam.",
+    "hint": "Siga a imagem inesperada rumo ao seu propósito.",
     "learningObjective": "Seguir a ordem do aviso sobre o fogo.",
     "evidence": [
       "1 Pedro 4:12"
@@ -4206,26 +4206,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Antes"
+        "text": "respeito"
       },
       {
         "id": "b",
-        "text": "sempre"
+        "text": "Antes"
       },
       {
         "id": "c",
-        "text": "respeito"
+        "text": "sempre"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Antes, santificai a Cristo, como Senhor",
     "feedbackCorrect": "Antes vira do medo para santificar a Cristo.",
     "feedbackWrong": {
-      "b": "Sempre marca a prontidão.",
-      "c": "Respeito é o tom, não a virada."
+      "a": "Respeito é o tom, não a virada.",
+      "c": "Sempre marca a prontidão."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note o chamado a tratar Cristo como Senhor.",
     "learningObjective": "Tocar o marcador da virada.",
     "evidence": [
       "1 Pedro 3:15"
@@ -4246,7 +4246,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Humilham-se para que Deus os exalte no tempo oportuno"
+        "text": "Humilham-se para nunca serem exaltados"
       },
       {
         "id": "b",
@@ -4254,21 +4254,21 @@
       },
       {
         "id": "c",
-        "text": "Humilham-se para nunca serem exaltados"
+        "text": "Humilham-se sob o leão que ruge"
       },
       {
         "id": "d",
-        "text": "Humilham-se sob o leão que ruge"
+        "text": "Humilham-se e Deus exalta no tempo certo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "para que ele, no tempo oportuno, os exalte",
     "feedbackCorrect": "O propósito da humilhação é a exaltação divina.",
     "feedbackWrong": {
+      "a": "A exaltação é prometida.",
       "b": "Quem exalta é Deus.",
-      "c": "A exaltação é prometida.",
-      "d": "Sob a mão de Deus, não sob o diabo."
+      "c": "Sob a mão de Deus, não sob o diabo."
     },
     "hint": "Leia a frase para que ele…",
     "learningObjective": "Compreender o propósito da humildade.",
@@ -4338,23 +4338,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sangue"
+        "text": "ouro"
       },
       {
         "id": "b",
-        "text": "ouro"
+        "text": "sangue"
       },
       {
         "id": "c",
         "text": "pretexto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Mas com o precioso sangue de Cristo",
     "feedbackCorrect": "O contraste aponta o sangue de Cristo.",
     "feedbackWrong": {
-      "b": "Ouro foi excluído.",
+      "a": "Ouro foi excluído.",
       "c": "Pretexto é tema da liberdade."
     },
     "hint": "É o que se opõe a prata ou ouro.",
@@ -4386,24 +4386,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Sede santos, eu sou santo"
-      },
-      {
-        "id": "b",
         "text": "Liberdade como pretexto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Fogo extraordinário"
+      },
+      {
+        "id": "c",
+        "text": "Sede santos, eu sou santo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Sede santos, pois eu sou santo",
     "feedbackCorrect": "Pedro ecoa o chamado de Levítico.",
     "feedbackWrong": {
-      "b": "Pretexto não é a ponte.",
-      "c": "O fogo não é o tema de Levítico 19:2."
+      "a": "Pretexto não é a ponte.",
+      "b": "O fogo não é o tema de Levítico 19:2."
     },
     "hint": "Compare as palavras do chamado.",
     "learningObjective": "Ligar o chamado à santidade.",
@@ -4426,7 +4426,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "exultando"
       },
       {
         "id": "b",
@@ -4434,16 +4434,16 @@
       },
       {
         "id": "c",
-        "text": "exultando"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que também, na revelação de sua glória",
     "feedbackCorrect": "Para que liga a alegria presente à futura.",
     "feedbackWrong": {
-      "b": "Medida descreve a partilha.",
-      "c": "Exultando descreve a alegria futura."
+      "a": "Exultando descreve a alegria futura.",
+      "b": "Medida descreve a partilha."
     },
     "hint": "Procure a expressão de finalidade.",
     "learningObjective": "Tocar o propósito da alegria.",
@@ -4547,7 +4547,7 @@
     "options": [
       {
         "id": "a",
-        "text": "glorifique a Deus"
+        "text": "malfeitor"
       },
       {
         "id": "b",
@@ -4555,16 +4555,16 @@
       },
       {
         "id": "c",
-        "text": "malfeitor"
+        "text": "glorifique a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "glorifique a Deus com esse nome",
     "feedbackCorrect": "A resposta é glorificar a Deus com o nome cristão.",
     "feedbackWrong": {
-      "b": "Ladrão é sofrimento rejeitado.",
-      "c": "Malfeitor também é rejeitado."
+      "a": "Malfeitor também é rejeitado.",
+      "b": "Ladrão é sofrimento rejeitado."
     },
     "hint": "Veja o que vem depois de ao contrário.",
     "learningObjective": "Sustentar a resposta à vergonha.",
@@ -4587,7 +4587,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sofrer como cristão e fazendo o bem glorifica a Deus"
+        "text": "Preocupação deve ser escondida de Deus"
       },
       {
         "id": "b",
@@ -4599,17 +4599,17 @@
       },
       {
         "id": "d",
-        "text": "Preocupação deve ser escondida de Deus"
+        "text": "Sofrer como cristão e fazendo o bem glorifica a Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "glorifique a Deus com esse nome",
     "feedbackCorrect": "O fio honra o sofrer cristão e o bem praticado.",
     "feedbackWrong": {
+      "a": "A preocupação se lança sobre Deus.",
       "b": "Pedro distingue os casos.",
-      "c": "Pretexto da maldade é proibido.",
-      "d": "A preocupação se lança sobre Deus."
+      "c": "Pretexto da maldade é proibido."
     },
     "hint": "Una 2:20 e 4:16.",
     "learningObjective": "Escolher a leitura sustentável do sofrimento.",
@@ -4679,7 +4679,7 @@
     "options": [
       {
         "id": "a",
-        "text": "graça"
+        "text": "vergonha"
       },
       {
         "id": "b",
@@ -4687,16 +4687,16 @@
       },
       {
         "id": "c",
-        "text": "vergonha"
+        "text": "graça"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Deus de toda a graça",
     "feedbackCorrect": "O título carrega a conclusão da carta.",
     "feedbackWrong": {
-      "b": "Maldade é o que se rejeita.",
-      "c": "Vergonha é o que se rejeita no sofrer cristão."
+      "a": "Vergonha é o que se rejeita no sofrer cristão.",
+      "b": "Maldade é o que se rejeita."
     },
     "hint": "Veja o título de Deus no v.10.",
     "learningObjective": "Lembrar o termo final da graça.",
@@ -4771,11 +4771,11 @@
       },
       {
         "id": "b",
-        "text": "única vez"
+        "text": "carne"
       },
       {
         "id": "c",
-        "text": "carne"
+        "text": "única vez"
       }
     ],
     "correctOptionId": "a",
@@ -4783,8 +4783,8 @@
     "evidenceSpan": "para nos conduzir a Deus",
     "feedbackCorrect": "O propósito é conduzir-nos a Deus.",
     "feedbackWrong": {
-      "b": "Única vez fala da frequência.",
-      "c": "Carne descreve o modo da morte."
+      "b": "Carne descreve o modo da morte.",
+      "c": "Única vez fala da frequência."
     },
     "hint": "Procure a frase depois de para nos.",
     "learningObjective": "Sustentar o propósito da cruz.",

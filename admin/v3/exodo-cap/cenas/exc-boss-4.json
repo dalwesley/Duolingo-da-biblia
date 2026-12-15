@@ -212,23 +212,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés"
+          "text": "pão"
         },
         {
           "id": "b",
-          "text": "pão"
+          "text": "Moisés"
         },
         {
           "id": "c",
           "text": "Israel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Este é o pão que o Senhor vos dá",
       "feedbackCorrect": "É o pão que o Senhor dá.",
       "feedbackWrong": {
-        "a": "Moisés é quem fala, não o que o Senhor dá.",
+        "b": "Moisés é quem fala, não o que o Senhor dá.",
         "c": "Israel pergunta; a resposta é pão."
       },
       "hint": "Ouça a explicação de Moisés.",
@@ -252,28 +252,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Só da chuva"
+          "text": "Das cisternas do Egito"
         },
         {
           "id": "b",
-          "text": "Da rocha em Horeb"
+          "text": "Só da chuva"
         },
         {
           "id": "c",
-          "text": "Das cisternas do Egito"
+          "text": "Da rocha em Horeb"
         },
         {
           "id": "d",
           "text": "Do Nilo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sobre a rocha em Horeb; você a ferirá e dela sairá água",
       "feedbackCorrect": "Água sai da rocha em Horeb.",
       "feedbackWrong": {
-        "a": "O texto aponta a rocha.",
-        "c": "Não são cisternas do Egito.",
+        "a": "Não são cisternas do Egito.",
+        "b": "O texto aponta a rocha.",
         "d": "Não é o Nilo."
       },
       "hint": "Leia o lugar da água.",
@@ -342,23 +342,23 @@
       "options": [
         {
           "id": "a",
-          "text": "gômer"
+          "text": "siclos"
         },
         {
           "id": "b",
-          "text": "siclos"
+          "text": "gômer"
         },
         {
           "id": "c",
           "text": "talentos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um gômer por pessoa",
       "feedbackCorrect": "A medida é um gômer por pessoa.",
       "feedbackWrong": {
-        "b": "O texto fala de gômer.",
+        "a": "O texto fala de gômer.",
         "c": "Não são talentos."
       },
       "hint": "Veja a unidade da instrução.",
@@ -430,24 +430,24 @@
       "options": [
         {
           "id": "a",
-          "text": "água"
+          "text": "anciãos"
         },
         {
           "id": "b",
-          "text": "rocha"
+          "text": "água"
         },
         {
           "id": "c",
-          "text": "anciãos"
+          "text": "rocha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dela sairá água",
       "feedbackCorrect": "A água sai da rocha.",
       "feedbackWrong": {
-        "a": "Água é o resultado; a fonte é a rocha.",
-        "c": "Anciãos observam; a fonte é a rocha."
+        "a": "Anciãos observam; a fonte é a rocha.",
+        "b": "Água é o resultado; a fonte é a rocha."
       },
       "hint": "Veja o objeto ferido.",
       "learningObjective": "Identificar a rocha.",
@@ -549,23 +549,23 @@
       "options": [
         {
           "id": "a",
-          "text": "muito"
+          "text": "Porém"
         },
         {
           "id": "b",
-          "text": "Porém"
+          "text": "muito"
         },
         {
           "id": "c",
           "text": "pouco"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porém, ao medi-lo com o gômer",
       "feedbackCorrect": "\"Porém\" vira a cena na medição.",
       "feedbackWrong": {
-        "a": "\"muito\" é quantidade; o contraste é Porém.",
+        "b": "\"muito\" é quantidade; o contraste é Porém.",
         "c": "\"pouco\" é quantidade; o marcador é Porém."
       },
       "hint": "Procure a palavra no início.",
@@ -589,7 +589,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor não descerá à vista do povo"
+          "text": "O preparo é opcional"
         },
         {
           "id": "b",
@@ -597,11 +597,11 @@
         },
         {
           "id": "c",
-          "text": "O preparo é opcional"
+          "text": "O Senhor não descerá à vista do povo"
         },
         {
           "id": "d",
-          "text": "Estejam prontos porque Ele descerá no terceiro dia"
+          "text": "Prontos: Ele desce no terceiro dia"
         }
       ],
       "correctOptionId": "d",
@@ -609,9 +609,9 @@
       "evidenceSpan": "estejam prontos para o terceiro dia, pois no terceiro dia o Senhor",
       "feedbackCorrect": "O \"pois\" liga preparo e descida.",
       "feedbackWrong": {
-        "a": "Descerá à vista de todo o povo.",
+        "a": "O preparo é ordem.",
         "b": "Há limites e preparo.",
-        "c": "O preparo é ordem."
+        "c": "Descerá à vista de todo o povo."
       },
       "hint": "Veja o pois do versículo.",
       "learningObjective": "Relacionar preparo e teofania.",
@@ -657,7 +657,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sustento."
       },
-      "hint": "Siga pão, conselho e Sinai.",
+      "hint": "Pão e água no caminho; Jetro reparte a carga antes do Sinai.",
       "learningObjective": "Compreender o arco da etapa.",
       "evidence": [
         "Êxodo 16:15",
@@ -729,24 +729,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Bezerro de ouro"
-        },
-        {
-          "id": "b",
           "text": "Pão do céu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Suborno no juízo"
+        },
+        {
+          "id": "c",
+          "text": "Bezerro de ouro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Este é o pão que o Senhor vos dá",
       "feedbackCorrect": "João retoma o pão do céu.",
       "feedbackWrong": {
-        "a": "O bezerro não é o tema.",
-        "c": "O elo é o pão."
+        "b": "O elo é o pão.",
+        "c": "O bezerro não é o tema."
       },
       "hint": "Compare o alimento do deserto.",
       "learningObjective": "Relacionar maná e João.",
@@ -770,24 +770,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Massá"
+          "text": "Meribá"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "Massá"
         },
         {
           "id": "c",
-          "text": "Meribá"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Meribá e Massá",
       "feedbackCorrect": "Massá marca a tentação do Senhor.",
       "feedbackWrong": {
-        "b": "Senhor é quem tentaram; o nome é Massá.",
-        "c": "Meribá é a contenda; a pergunta pede Massá."
+        "a": "Meribá é a contenda; a pergunta pede Massá.",
+        "c": "Senhor é quem tentaram; o nome é Massá."
       },
       "hint": "Veja os nomes do lugar.",
       "learningObjective": "Identificar Massá.",
@@ -833,7 +833,7 @@
       "feedbackWrong": {
         "default": "Comece pela suficiência."
       },
-      "hint": "Siga bastar, partilhar e ouvir.",
+      "hint": "O bastante no deserto alivia o peso; o monte espera quem vai ouvir.",
       "learningObjective": "Compreender a lógica da etapa.",
       "evidence": [
         "Êxodo 16:18",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Sinai"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "Sinai"
         },
         {
           "id": "c",
           "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "descerá sobre o monte Sinai",
       "feedbackCorrect": "O monte é o Sinai.",
       "feedbackWrong": {
-        "b": "O povo vê; o monte é Sinai.",
+        "a": "O povo vê; o monte é Sinai.",
         "c": "Senhor é quem desce; o monte é Sinai."
       },
       "hint": "Leia o nome do monte.",
@@ -936,25 +936,25 @@
         },
         {
           "id": "b",
-          "text": "O Senhor basta e fala; o povo deve ouvir"
+          "text": "Jetro manda Moisés abandonar o povo"
         },
         {
           "id": "c",
-          "text": "O sábado não importa"
+          "text": "O Senhor basta e fala; o povo deve ouvir"
         },
         {
           "id": "d",
-          "text": "Jetro manda Moisés abandonar o povo"
+          "text": "O sábado não importa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Lembre-se do dia de sábado, para santificá-lo",
       "feedbackCorrect": "Sustento e palavras moldam o povo.",
       "feedbackWrong": {
         "a": "Há pão e água.",
-        "c": "O sábado é mandamento.",
-        "d": "Jetro aconselha partilha."
+        "b": "Jetro aconselha partilha.",
+        "d": "O sábado é mandamento."
       },
       "hint": "Una sustento e mandamentos.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -1000,7 +1000,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pão."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "O pão no deserto aponta à rocha; Hebreus ainda olha o Sinai.",
       "learningObjective": "Ver a etapa ecoar na Escritura.",
       "evidence": [
         "Êxodo 16:15",
@@ -1024,24 +1024,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cítara"
+          "text": "trombeta"
         },
         {
           "id": "b",
-          "text": "tambor"
+          "text": "cítara"
         },
         {
           "id": "c",
-          "text": "trombeta"
+          "text": "tambor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um forte som de trombeta",
       "feedbackCorrect": "Há forte som de trombeta.",
       "feedbackWrong": {
-        "a": "Não é cítara.",
-        "b": "O texto fala de trombeta."
+        "b": "Não é cítara.",
+        "c": "O texto fala de trombeta."
       },
       "hint": "Veja o som no amanhecer.",
       "learningObjective": "Lembrar a trombeta.",
@@ -1113,24 +1113,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sábado"
+          "text": "Lembre-se"
         },
         {
           "id": "b",
-          "text": "dia"
+          "text": "sábado"
         },
         {
           "id": "c",
-          "text": "Lembre-se"
+          "text": "dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Lembre-se do dia de sábado, para santificá-lo",
       "feedbackCorrect": "O dia a santificar é o sábado.",
       "feedbackWrong": {
-        "b": "\"dia\" é genérico; o nome é sábado.",
-        "c": "Lembre-se é o verbo; o nome é sábado."
+        "a": "Lembre-se é o verbo; o nome é sábado.",
+        "c": "\"dia\" é genérico; o nome é sábado."
       },
       "hint": "Veja o nome do dia.",
       "learningObjective": "Sustentar o sábado.",
@@ -1176,7 +1176,7 @@
       "feedbackWrong": {
         "default": "Comece pela suficiência."
       },
-      "hint": "Siga bastar, partilhar e guardar.",
+      "hint": "O bastante de cada um se reparte; a palavra guarda sábado e próximo.",
       "learningObjective": "Ver o fio da Travessia.",
       "evidence": [
         "Êxodo 16:18",

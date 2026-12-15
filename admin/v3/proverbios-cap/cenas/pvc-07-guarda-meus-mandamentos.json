@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "minha irmã"
+          "text": "prudência"
         },
         {
           "id": "b",
-          "text": "prudência"
+          "text": "minha irmã"
         },
         {
           "id": "c",
           "text": "Diga"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Você é minha irmã",
       "feedbackCorrect": "A sabedoria deve ser chamada de irmã.",
       "feedbackWrong": {
-        "b": "A prudência é chamada de consanguínea.",
+        "a": "A prudência é chamada de consanguínea.",
         "c": "\"Diga\" é o verbo; o conteúdo é minha irmã."
       },
       "hint": "Palavras entre aspas no versículo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para guardar da mulher alheia"
+          "text": "Para caminhar só de noite"
         },
         {
           "id": "b",
-          "text": "Para impressionar a cidade"
-        },
-        {
-          "id": "c",
           "text": "Para evitar toda correção"
         },
         {
+          "id": "c",
+          "text": "Para impressionar a cidade"
+        },
+        {
           "id": "d",
-          "text": "Para caminhar só de noite"
+          "text": "Para guardar da mulher alheia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Para te guardarem da mulher alheia",
       "feedbackCorrect": "O propósito é guarda diante da mulher alheia.",
       "feedbackWrong": {
-        "b": "O alvo é proteção, não ostentação.",
-        "c": "O capítulo exalta a lei, não evita correção.",
-        "d": "A noite é o cenário do perigo, não a meta."
+        "a": "A noite é o cenário do perigo, não a meta.",
+        "b": "O capítulo exalta a lei, não evita correção.",
+        "c": "O alvo é proteção, não ostentação."
       },
       "hint": "Cláusula que começa com Para.",
       "learningObjective": "Observar o propósito da guarda.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "olhos"
+          "text": "ruas"
         },
         {
           "id": "b",
-          "text": "ruas"
+          "text": "olhos"
         },
         {
           "id": "c",
           "text": "portas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "menina dos teus olhos",
       "feedbackCorrect": "Como a menina dos olhos: cuidado extremo.",
       "feedbackWrong": {
-        "b": "Não são ruas; são olhos.",
+        "a": "Não são ruas; são olhos.",
         "c": "Não são portas; são olhos."
       },
       "hint": "Última palavra do versículo.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Lei como enfeite"
+          "text": "Cuidado extremo com a lei"
         },
         {
           "id": "b",
-          "text": "Cuidado extremo com a lei"
+          "text": "Lei como enfeite"
         },
         {
           "id": "c",
           "text": "Lei só de longe"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como a menina dos teus olhos",
       "feedbackCorrect": "A menina dos olhos liga o versículo ao cuidado protetor.",
       "feedbackWrong": {
-        "a": "Menina dos olhos não é enfeite descartável.",
+        "b": "Menina dos olhos não é enfeite descartável.",
         "c": "O cuidado é íntimo, não distante."
       },
       "hint": "Pense no valor da comparação.",
@@ -459,11 +459,11 @@
         },
         {
           "id": "b",
-          "text": "alheia"
+          "text": "palavras"
         },
         {
           "id": "c",
-          "text": "palavras"
+          "text": "alheia"
         }
       ],
       "correctOptionId": "a",
@@ -471,10 +471,10 @@
       "evidenceSpan": "Para te guardarem da mulher alheia",
       "feedbackCorrect": "\"Para\" introduz o propósito: guarda da mulher alheia.",
       "feedbackWrong": {
-        "b": "\"Alheia\" nomeia o perigo; o marcador é Para.",
-        "c": "\"Palavras\" descreve a lisonja."
+        "b": "\"Palavras\" descreve a lisonja.",
+        "c": "\"Alheia\" nomeia o perigo; o marcador é Para."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Olhe o propósito da guarda contra a lisonja.",
       "learningObjective": "Reconhecer o marcador de propósito.",
       "evidence": [
         "Provérbios 7:5"
@@ -495,29 +495,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O jovem se aproxima na escuridão crescente"
+          "text": "A noite cancela qualquer risco"
         },
         {
           "id": "b",
-          "text": "O encontro ocorre só ao meio-dia"
+          "text": "O jovem se aproxima na escuridão crescente"
         },
         {
           "id": "c",
-          "text": "Ele evita a esquina da mulher estranha"
+          "text": "O encontro ocorre só ao meio-dia"
         },
         {
           "id": "d",
-          "text": "A noite cancela qualquer risco"
+          "text": "Ele evita a esquina da mulher estranha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "No crepúsculo, ao final do dia",
       "feedbackCorrect": "Caminho até a casa e escurecer da noite mostram a aproximação.",
       "feedbackWrong": {
-        "b": "O texto situa no crepúsculo e nas trevas.",
-        "c": "Ele segue pelo caminho até a casa dela.",
-        "d": "A escuridão acompanha o perigo."
+        "a": "A escuridão acompanha o perigo.",
+        "c": "O texto situa no crepúsculo e nas trevas.",
+        "d": "Ele segue pelo caminho até a casa dela."
       },
       "hint": "Veja o horário em 7:9.",
       "learningObjective": "Relacionar caminho e escuridão.",
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "guardarem"
+          "text": "esquecem"
         },
         {
           "id": "b",
-          "text": "esquecem"
+          "text": "guardarem"
         },
         {
           "id": "c",
           "text": "vendem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para te guardarem da mulher alheia",
       "feedbackCorrect": "\"Guardarem\" carrega o propósito protetor.",
       "feedbackWrong": {
-        "b": "Elas não esquecem; guardam.",
+        "a": "Elas não esquecem; guardam.",
         "c": "Não há venda; há guarda."
       },
       "hint": "Verbo logo após \"Para te\".",
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "Esquecer a lei"
+          "text": "Esconder a lei"
         },
         {
           "id": "c",
-          "text": "Esconder a lei"
+          "text": "Esquecer a lei"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "Amarre-os nos seus dedos",
       "feedbackCorrect": "Nos dois textos, a lei se liga à mão e ao corpo.",
       "feedbackWrong": {
-        "b": "O movimento é lembrar, não esquecer.",
-        "c": "É amarrar à vista, não esconder."
+        "b": "É amarrar à vista, não esconder.",
+        "c": "O movimento é lembrar, não esquecer."
       },
       "hint": "Compare dedos e mão.",
       "learningObjective": "Cruzar o amarrar a lei em Provérbios e Deuteronômio.",
@@ -717,11 +717,11 @@
         },
         {
           "id": "b",
-          "text": "simples"
+          "text": "jovens"
         },
         {
           "id": "c",
-          "text": "jovens"
+          "text": "simples"
         }
       ],
       "correctOptionId": "a",
@@ -729,8 +729,8 @@
       "evidenceSpan": "um rapaz carente de juízo",
       "feedbackCorrect": "\"Carente de juízo\" sustenta a vulnerabilidade dele.",
       "feedbackWrong": {
-        "b": "\"Simples\" descreve o grupo; a falta do rapaz é juízo.",
-        "c": "\"Jovens\" é o círculo; a falta é carente de juízo."
+        "b": "\"Jovens\" é o círculo; a falta é carente de juízo.",
+        "c": "\"Simples\" descreve o grupo; a falta do rapaz é juízo."
       },
       "hint": "Qualidade negativa no fim do versículo.",
       "learningObjective": "Sustentar no texto a falta de juízo.",
@@ -753,11 +753,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A lei íntima protege antes da tentação na esquina"
+          "text": "A tentação só ocorre em plena luz do dia"
         },
         {
           "id": "b",
-          "text": "A tentação só ocorre em plena luz do dia"
+          "text": "Basta conhecer a lei de longe"
         },
         {
           "id": "c",
@@ -765,17 +765,17 @@
         },
         {
           "id": "d",
-          "text": "Basta conhecer a lei de longe"
+          "text": "A lei íntima protege antes da tentação na esquina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Para te guardarem da mulher alheia",
       "feedbackCorrect": "Guarda íntima e risco noturno formam a leitura do texto.",
       "feedbackWrong": {
-        "b": "7:9 situa nas trevas.",
-        "c": "7:5 dá propósito protetor.",
-        "d": "7:1–3 manda guardar de perto."
+        "a": "7:9 situa nas trevas.",
+        "b": "7:1–3 manda guardar de perto.",
+        "c": "7:5 dá propósito protetor."
       },
       "hint": "Una menina dos olhos e crepúsculo.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -846,7 +846,7 @@
       "options": [
         {
           "id": "a",
-          "text": "lisonjeia"
+          "text": "corrige"
         },
         {
           "id": "b",
@@ -854,16 +854,16 @@
         },
         {
           "id": "c",
-          "text": "corrige"
+          "text": "lisonjeia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que lisonjeia com suas palavras",
       "feedbackCorrect": "\"Lisonjeia\" carrega o sentido da sedução pela fala.",
       "feedbackWrong": {
-        "b": "Ela não silencia; lisonjeia.",
-        "c": "Não corrige; lisonjeia."
+        "a": "Não corrige; lisonjeia.",
+        "b": "Ela não silencia; lisonjeia."
       },
       "hint": "Verbo no fim do versículo.",
       "learningObjective": "Lembrar o termo da lisonja.",
@@ -898,11 +898,11 @@
         },
         {
           "id": "b",
-          "text": "Palavra esquecida"
+          "text": "Palavra só na rua"
         },
         {
           "id": "c",
-          "text": "Palavra só na rua"
+          "text": "Palavra esquecida"
         }
       ],
       "correctOptionId": "a",
@@ -910,8 +910,8 @@
       "evidenceSpan": "conserva em ti os meus mandamentos",
       "feedbackCorrect": "Guardar e conservar no íntimo ecoa no Salmo.",
       "feedbackWrong": {
-        "b": "O movimento é conservar, não esquecer.",
-        "c": "O lugar é o coração, não só a rua."
+        "b": "O lugar é o coração, não só a rua.",
+        "c": "O movimento é conservar, não esquecer."
       },
       "hint": "Compare guardar e coração.",
       "learningObjective": "Ligar a guarda de Provérbios ao Salmo.",

@@ -253,7 +253,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aos homens"
+          "text": "À ganância"
         },
         {
           "id": "b",
@@ -261,7 +261,7 @@
         },
         {
           "id": "c",
-          "text": "À ganância"
+          "text": "Aos homens"
         },
         {
           "id": "d",
@@ -273,9 +273,9 @@
       "evidenceSpan": "não para agradar aos homens, mas a Deus",
       "feedbackCorrect": "A Deus.",
       "feedbackWrong": {
-        "a": "É o contraste.",
+        "a": "Negada.",
         "b": "Negada.",
-        "c": "Negada."
+        "c": "É o contraste."
       },
       "hint": "Leia o contraste.",
       "learningObjective": "Observar o alvo.",
@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "medo"
+          "text": "Templo"
         },
         {
           "id": "b",
@@ -351,7 +351,7 @@
         },
         {
           "id": "c",
-          "text": "mundo"
+          "text": "Sábado"
         }
       ],
       "correctOptionId": "b",
@@ -359,8 +359,8 @@
       "evidenceSpan": "permanecem firmes no Senhor",
       "feedbackCorrect": "Firmes no Senhor.",
       "feedbackWrong": {
-        "a": "Não é medo.",
-        "c": "Não é mundo."
+        "a": "Não é \"Templo\". O versículo diz \"Senhor\": permanecem firmes no Senhor.",
+        "c": "Não é \"Sábado\". O versículo diz \"Senhor\": permanecem firmes no Senhor."
       },
       "hint": "Veja o fim.",
       "learningObjective": "Lembrar o Senhor.",
@@ -431,24 +431,24 @@
       "options": [
         {
           "id": "a",
-          "text": "testemunha"
-        },
-        {
-          "id": "b",
           "text": "bajulação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus"
+        },
+        {
+          "id": "c",
+          "text": "testemunha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nunca empregamos palavras de bajulação",
       "feedbackCorrect": "Sem bajulação.",
       "feedbackWrong": {
-        "a": "É Deus.",
-        "c": "É a testemunha."
+        "b": "É a testemunha.",
+        "c": "É Deus."
       },
       "hint": "Procure o que nunca.",
       "learningObjective": "Identificar a integridade.",
@@ -550,26 +550,26 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "assim"
         },
         {
           "id": "b",
-          "text": "corações"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "assim"
+          "text": "corações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas a Deus",
       "feedbackCorrect": "Mas.",
       "feedbackWrong": {
-        "b": "Deus sonda.",
-        "c": "Introduz aprovação."
+        "a": "Introduz aprovação.",
+        "c": "Deus sonda."
       },
-      "hint": "Procure a conjunção.",
+      "hint": "Agradar gente ou quem sonda o íntimo.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "1 Tessalonicenses 2:4"
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Amor cresce para santidade na vinda"
+          "text": "Amor cresce para a santidade"
         },
         {
           "id": "b",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pelo ministério."
       },
-      "hint": "Siga mãe → consolo → amor.",
+      "hint": "O carinho sustenta quem pede mais afeto.",
       "learningObjective": "Compreender o arco.",
       "evidence": [
         "1 Tessalonicenses 2:7",
@@ -686,20 +686,20 @@
         },
         {
           "id": "b",
-          "text": "Talvez"
+          "text": "Por isso"
         },
         {
           "id": "c",
-          "text": "Por isso"
+          "text": "Talvez"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por isso, irmãos, ficamos consolados",
       "feedbackCorrect": "Por isso.",
       "feedbackWrong": {
         "a": "Não é jamais.",
-        "b": "Não é talvez."
+        "c": "Não é talvez."
       },
       "hint": "Abertura.",
       "learningObjective": "Lembrar o marcador.",
@@ -730,24 +730,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Agradar homens"
+          "text": "Agradar a Deus"
         },
         {
           "id": "b",
-          "text": "Abandonar o evangelho"
+          "text": "Agradar homens"
         },
         {
           "id": "c",
-          "text": "Agradar a Deus"
+          "text": "Abandonar o evangelho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não para agradar aos homens, mas a Deus",
       "feedbackCorrect": "Agradar a Deus.",
       "feedbackWrong": {
-        "a": "É o contraste.",
-        "b": "Evangelho anunciado."
+        "b": "É o contraste.",
+        "c": "Evangelho anunciado."
       },
       "hint": "Compare o alvo.",
       "learningObjective": "Relacionar.",
@@ -771,24 +771,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Agora"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "Timóteo"
+          "text": "Agora"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "Timóteo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Agora, porém, Timóteo voltou",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "a": "É o tempo.",
-        "b": "É quem voltou."
+        "b": "É o tempo.",
+        "c": "É quem voltou."
       },
       "hint": "Após Agora.",
       "learningObjective": "Reconhecer o marcador.",
@@ -930,29 +930,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ministério por ganância"
+          "text": "Cuidado e fé que consolam"
         },
         {
           "id": "b",
-          "text": "Fé sem efeito"
-        },
-        {
-          "id": "c",
           "text": "Sem oração pelo amor"
         },
         {
+          "id": "c",
+          "text": "Ministério por ganância"
+        },
+        {
           "id": "d",
-          "text": "Cuidado sacrificial e fé que consola até a vinda"
+          "text": "Fé sem efeito"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "prontos a oferecer não apenas o evangelho de Deus, mas também nossas próprias vidas",
       "feedbackCorrect": "Doação e crescimento.",
       "feedbackWrong": {
-        "a": "Ganância negada.",
-        "b": "Há consolo.",
-        "c": "Há oração."
+        "b": "Há oração.",
+        "c": "Ganância negada.",
+        "d": "Há consolo."
       },
       "hint": "Una oferta e amor.",
       "learningObjective": "Escolher a leitura.",
@@ -998,7 +998,7 @@
       "feedbackWrong": {
         "default": "Comece pela oferta."
       },
-      "hint": "Siga oferta → consolo → vinda.",
+      "hint": "Entregar a vida alivia e pede mais afeto.",
       "learningObjective": "Ver o encadeamento.",
       "evidence": [
         "1 Tessalonicenses 2:8",
@@ -1070,7 +1070,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Amor que some"
+          "text": "Sem oração"
         },
         {
           "id": "b",
@@ -1078,7 +1078,7 @@
         },
         {
           "id": "c",
-          "text": "Sem oração"
+          "text": "Amor que some"
         }
       ],
       "correctOptionId": "b",
@@ -1086,8 +1086,8 @@
       "evidenceSpan": "cresçam e abundem em amor",
       "feedbackCorrect": "Amor crescente.",
       "feedbackWrong": {
-        "a": "É crescer.",
-        "c": "Há pedido."
+        "a": "Há pedido.",
+        "c": "É crescer."
       },
       "hint": "Compare o pedido.",
       "learningObjective": "Ligar o amor.",
@@ -1111,7 +1111,7 @@
       "options": [
         {
           "id": "a",
-          "text": "amados"
+          "text": "nossas próprias vidas"
         },
         {
           "id": "b",
@@ -1119,16 +1119,16 @@
         },
         {
           "id": "c",
-          "text": "nossas próprias vidas"
+          "text": "amados"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas também nossas próprias vidas",
       "feedbackCorrect": "A vida.",
       "feedbackWrong": {
-        "a": "Amados descreve o resultado, não o oferecido.",
-        "b": "O evangelho já está na oferta; o acréscimo é outro."
+        "b": "O evangelho já está na oferta; o acréscimo é outro.",
+        "c": "Amados descreve o resultado, não o oferecido."
       },
       "hint": "Mas também.",
       "learningObjective": "Sustentar a oferta.",

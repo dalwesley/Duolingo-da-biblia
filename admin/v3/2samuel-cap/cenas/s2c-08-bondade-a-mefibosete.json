@@ -201,26 +201,26 @@
       "options": [
         {
           "id": "a",
-          "text": "aleijado"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "aleijado"
         },
         {
           "id": "c",
           "text": "ninguém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "aleijado",
       "feedbackCorrect": "Isso: \"aleijado\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
+        "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja como Ziba descreve os pés do filho.",
       "learningObjective": "Identificar aleijado.",
       "evidence": [
         "2 Samuel 9:3"
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "disse"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "temas"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois",
       "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que dá o motivo de não temer.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 9:7"
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela busca."
       },
-      "hint": "O que fecha a cena?",
+      "hint": "Veja o que a pergunta inicial provoca no convite.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 9:1",
@@ -728,7 +728,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Olhe se a bondade deixa alguém de fora.",
       "learningObjective": "Tocar pés.",
       "evidence": [
         "2 Samuel 9:3"
@@ -753,25 +753,25 @@
         },
         {
           "id": "b",
-          "text": "Davi esquece Jônatas"
-        },
-        {
-          "id": "c",
           "text": "Mefibosete é rejeitado em Lo-Debar"
         },
         {
+          "id": "c",
+          "text": "A bondade alcança o frágil pela aliança"
+        },
+        {
           "id": "d",
-          "text": "A bondade de Deus alcança o frágil por causa da aliança"
+          "text": "Davi esquece Jônatas"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serei bondoso contigo, por amor de Jônatas",
       "feedbackCorrect": "Aliança e mesa.",
       "feedbackWrong": {
         "a": "Há mesa.",
-        "b": "Há amor a Jônatas.",
-        "c": "Ele é trazido."
+        "b": "Ele é trazido.",
+        "d": "Há amor a Jônatas."
       },
       "hint": "Una amor e mesa.",
       "learningObjective": "Escolher a leitura sustentável.",

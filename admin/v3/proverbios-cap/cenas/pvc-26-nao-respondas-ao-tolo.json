@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ao cão que retorna ao vômito"
-        },
-        {
-          "id": "b",
           "text": "Ao mensageiro fiel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "À neve na colheita"
+        },
+        {
+          "id": "c",
+          "text": "Ao cão que volta"
         },
         {
           "id": "d",
           "text": "À língua branda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o cão que retorna ao seu vômito",
       "feedbackCorrect": "A imagem é o cão que volta ao vômito.",
       "feedbackWrong": {
-        "b": "Mensageiro fiel está em outro trecho.",
-        "c": "Neve é imagem de 25:13.",
+        "a": "Mensageiro fiel está em outro trecho.",
+        "b": "Neve é imagem de 25:13.",
         "d": "Língua branda é de 25:15."
       },
       "hint": "Comparação Como o cão.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esperança"
+          "text": "funda"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "funda"
+          "text": "esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Há mais esperança para um insensato",
       "feedbackCorrect": "Há mais esperança para o insensato.",
       "feedbackWrong": {
-        "b": "Não é honra; é esperança.",
-        "c": "Funda é imagem de 26:8."
+        "a": "Funda é imagem de 26:8.",
+        "b": "Não é honra; é esperança."
       },
       "hint": "O que há em maior medida.",
       "learningObjective": "Lembrar a esperança relativa.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sempre grite de volta"
-        },
-        {
-          "id": "b",
           "text": "Calar pode ser sábio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Estultícia é virtude"
+        },
+        {
+          "id": "c",
+          "text": "Sempre grite de volta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não responda ao insensato conforme sua estultícia",
       "feedbackCorrect": "O não responder liga o verso ao discernimento de calar.",
       "feedbackWrong": {
-        "a": "O texto limita a resposta.",
-        "c": "A estultícia é o risco."
+        "b": "A estultícia é o risco.",
+        "c": "O texto limita a resposta."
       },
       "hint": "Pense no propósito do silêncio.",
       "learningObjective": "Ligar 26:4 ao discernimento.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "insensatez"
+          "text": "olhos"
         },
         {
           "id": "c",
-          "text": "olhos"
+          "text": "insensatez"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "para que não se considere sábio",
       "feedbackCorrect": "\"Para que\" introduz o propósito.",
       "feedbackWrong": {
-        "b": "Insensatez é o modo da resposta.",
-        "c": "Olhos fecham a expressão sábio aos próprios olhos."
+        "b": "Olhos fecham a expressão sábio aos próprios olhos.",
+        "c": "Insensatez é o modo da resposta."
       },
       "hint": "Marcador antes de não se considere.",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Dois propósitos distintos guiam calar ou responder"
-        },
-        {
-          "id": "b",
           "text": "Só calar é sempre certo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só responder é sempre certo"
+        },
+        {
+          "id": "c",
+          "text": "Dois fins no calar ou responder"
         },
         {
           "id": "d",
           "text": "Não há propósito em nenhum dos dois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que você não se torne semelhante a ele",
       "feedbackCorrect": "Um evita semelhança; o outro evita soberba do insensato.",
       "feedbackWrong": {
-        "b": "26:5 também manda responder.",
-        "c": "26:4 também manda calar.",
+        "a": "26:5 também manda responder.",
+        "b": "26:4 também manda calar.",
         "d": "Há para que em ambos."
       },
       "hint": "Compare os dois para que.",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "semelhante"
+          "text": "mensageiro"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "mensageiro"
+          "text": "semelhante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "semelhante a ele",
       "feedbackCorrect": "Para não se tornar semelhante a ele.",
       "feedbackWrong": {
-        "b": "Não é honrado; é semelhante.",
-        "c": "Mensageiro aparece no dano de 26:6."
+        "a": "Mensageiro aparece no dano de 26:6.",
+        "b": "Não é honrado; é semelhante."
       },
       "hint": "Palavra do propósito final.",
       "learningObjective": "Lembrar o risco de se tornar igual.",
@@ -642,11 +642,11 @@
         },
         {
           "id": "b",
-          "text": "Honrai o insensato"
+          "text": "Repeti a estultícia"
         },
         {
           "id": "c",
-          "text": "Repeti a estultícia"
+          "text": "Honrai o insensato"
         }
       ],
       "correctOptionId": "a",
@@ -654,8 +654,8 @@
       "evidenceSpan": "se julga sábio a seus próprios olhos",
       "feedbackCorrect": "Os dois textos alertam contra a soberba de se achar sábio.",
       "feedbackWrong": {
-        "b": "26:8 condena honrar o insensato.",
-        "c": "26:11 critica reiterar a estultícia."
+        "b": "26:11 critica reiterar a estultícia.",
+        "c": "26:8 condena honrar o insensato."
       },
       "hint": "Compare a soberba dos próprios olhos.",
       "learningObjective": "Cruzar o aviso da soberba.",
@@ -714,23 +714,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mais esperança"
+          "text": "próprios olhos"
         },
         {
           "id": "b",
-          "text": "próprios olhos"
+          "text": "mais esperança"
         },
         {
           "id": "c",
           "text": "homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Há mais esperança para um insensato",
       "feedbackCorrect": "Há mais esperança para o insensato do que para o soberbo.",
       "feedbackWrong": {
-        "b": "Próprios olhos descrevem o soberbo.",
+        "a": "Próprios olhos descrevem o soberbo.",
         "c": "Homem é o sujeito da pergunta."
       },
       "hint": "Comparação de esperança no verso.",
@@ -754,28 +754,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Discernir resposta evita a armadilha; soberba é pior"
+          "text": "Sempre responder na mesma moeda edifica"
         },
         {
           "id": "b",
-          "text": "Sempre calar resolve tudo"
+          "text": "Discernir a resposta; soberba é pior"
         },
         {
           "id": "c",
-          "text": "Sempre responder na mesma moeda edifica"
+          "text": "Sempre calar resolve tudo"
         },
         {
           "id": "d",
           "text": "Honrar o insensato traz esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que você não se torne semelhante a ele",
       "feedbackCorrect": "Calar e responder têm propósitos; o soberbo fica abaixo do insensato.",
       "feedbackWrong": {
-        "b": "26:5 também manda responder.",
-        "c": "26:4 alerta contra a mesma moeda.",
+        "a": "26:4 alerta contra a mesma moeda.",
+        "c": "26:5 também manda responder.",
         "d": "26:8 condena a honra ao insensato."
       },
       "hint": "Una os dois para que a 26:12.",
@@ -847,24 +847,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estultícia"
+          "text": "funda"
         },
         {
           "id": "b",
-          "text": "honra"
+          "text": "estultícia"
         },
         {
           "id": "c",
-          "text": "funda"
+          "text": "honra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "conforme sua estultícia",
       "feedbackCorrect": "O termo teológico do risco é a estultícia.",
       "feedbackWrong": {
-        "b": "Honra aparece em 26:8.",
-        "c": "Funda é imagem de 26:8."
+        "a": "Funda é imagem de 26:8.",
+        "c": "Honra aparece em 26:8."
       },
       "hint": "Palavra ligada ao modo de responder.",
       "learningObjective": "Lembrar o termo da tolice.",

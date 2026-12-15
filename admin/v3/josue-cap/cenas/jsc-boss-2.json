@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Prevaricou nas coisas consagradas"
-        },
-        {
-          "id": "b",
-          "text": "Venceu Ai de imediato"
-        },
-        {
-          "id": "c",
           "text": "Consultou o Senhor em tudo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Prevaricou nas coisas consagradas"
+        },
+        {
+          "id": "c",
           "text": "Leu a lei no Ebal naquele verso"
+        },
+        {
+          "id": "d",
+          "text": "Venceu Ai de imediato"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "prevaricaram nas coisas consagradas",
       "feedbackCorrect": "Prevaricaram.",
       "feedbackWrong": {
-        "b": "Há derrota depois.",
-        "c": "Não consultaram em Ai.",
-        "d": "A lei vem no cap. 8."
+        "a": "Não consultaram em Ai.",
+        "c": "A lei vem no cap. 8.",
+        "d": "Há derrota depois."
       },
       "hint": "Leia o verbo inicial.",
       "learningObjective": "Reconhecer a prevaricação.",
@@ -325,7 +325,7 @@
       "feedbackWrong": {
         "default": "Comece pela ordem."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Note o pedido sobre os pés e o motivo do lugar santo.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 5:15"
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "conselho"
+          "text": "pão"
         },
         {
           "id": "b",
@@ -355,16 +355,16 @@
         },
         {
           "id": "c",
-          "text": "pão"
+          "text": "conselho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não pediram conselho ao SENHOR",
       "feedbackCorrect": "Conselho.",
       "feedbackWrong": {
-        "b": "Não é guerra.",
-        "c": "A palavra é conselho."
+        "a": "A palavra é conselho.",
+        "b": "Não é guerra."
       },
       "hint": "Veja o objeto.",
       "learningObjective": "Lembrar conselho.",
@@ -435,24 +435,24 @@
       "options": [
         {
           "id": "a",
-          "text": "maldições"
+          "text": "livro"
         },
         {
           "id": "b",
-          "text": "voz"
+          "text": "maldições"
         },
         {
           "id": "c",
-          "text": "livro"
+          "text": "voz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as bênçãos e as maldições",
       "feedbackCorrect": "Maldições também.",
       "feedbackWrong": {
-        "b": "Voz é o modo.",
-        "c": "Livro é a fonte."
+        "a": "Livro é a fonte.",
+        "c": "Voz é o modo."
       },
       "hint": "Veja o segundo item.",
       "learningObjective": "Identificar maldições.",
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta."
       },
-      "hint": "O que Josué pergunta?",
+      "hint": "Lembre o lamento de Josué pela fuga diante dos inimigos.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 7:8"
@@ -554,7 +554,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
+          "text": "trombetas"
         },
         {
           "id": "b",
@@ -562,16 +562,16 @@
         },
         {
           "id": "c",
-          "text": "trombetas"
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém, Josué havia ordenado",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Povo recebe.",
-        "c": "Trombetas soam noutro verso."
+        "a": "Trombetas soam noutro verso.",
+        "b": "Povo recebe."
       },
       "hint": "Olhe a primeira palavra.",
       "learningObjective": "Tocar o marcador.",
@@ -594,7 +594,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem consulta, firmam paz e juramento"
+          "text": "Só Finéias jura"
         },
         {
           "id": "b",
@@ -606,19 +606,19 @@
         },
         {
           "id": "d",
-          "text": "Só Finéias jura"
+          "text": "Paz e juramento sem pedir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "fez uma aliança com eles, garantindo-lhes a vida",
       "feedbackCorrect": "Omissão precede o pacto.",
       "feedbackWrong": {
+        "a": "Príncipes juraram.",
         "b": "Não consultaram.",
-        "c": "Houve aliança.",
-        "d": "Príncipes juraram."
+        "c": "Houve aliança."
       },
-      "hint": "Leia 9:14–15.",
+      "hint": "Compare a provisão tomada com o conselho que não pedem.",
       "learningObjective": "Compreender omissão e pacto.",
       "evidence": [
         "Josué 9:14–15"
@@ -662,7 +662,7 @@
       "feedbackWrong": {
         "default": "Comece pelo lugar santo."
       },
-      "hint": "O que abre a conquista?",
+      "hint": "Observe a reverência junto a Jericó e o juramento sem consulta.",
       "learningObjective": "Ordenar a sequência",
       "evidence": [
         "Josué 9:14"
@@ -684,7 +684,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "festa"
         },
         {
           "id": "b",
@@ -692,16 +692,16 @@
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "ira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a ira do Senhor se acendeu",
       "feedbackCorrect": "Ira.",
       "feedbackWrong": {
-        "b": "Não é paz.",
-        "c": "A palavra é ira."
+        "a": "A palavra é ira.",
+        "b": "Não é paz."
       },
       "hint": "Veja o sujeito.",
       "learningObjective": "Lembrar a ira.",
@@ -732,24 +732,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sandálias e chão santo"
+          "text": "Trombetas"
         },
         {
           "id": "b",
-          "text": "Maná no deserto"
+          "text": "Sandálias e chão santo"
         },
         {
           "id": "c",
-          "text": "Trombetas"
+          "text": "Maná no deserto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Descalça as sandálias dos pés",
       "feedbackCorrect": "Sandálias fora.",
       "feedbackWrong": {
-        "b": "O elo é o lugar santo.",
-        "c": "Não é maná."
+        "a": "Não é maná.",
+        "c": "O elo é o lugar santo."
       },
       "hint": "Compare sandálias.",
       "learningObjective": "Ligar a Moisés.",
@@ -773,24 +773,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "príncipe"
         },
         {
           "id": "b",
-          "text": "sandálias"
+          "text": "pois"
         },
         {
           "id": "c",
-          "text": "príncipe"
+          "text": "sandálias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois o lugar em que estás é santo",
       "feedbackCorrect": "Pois.",
       "feedbackWrong": {
-        "b": "Sandálias são o objeto.",
-        "c": "Príncipe fala."
+        "a": "Príncipe fala.",
+        "c": "Sandálias são o objeto."
       },
       "hint": "Procure a conjunção que introduz o motivo.",
       "learningObjective": "Tocar a causa.",
@@ -893,7 +893,7 @@
       "options": [
         {
           "id": "a",
-          "text": "costas"
+          "text": "direi"
         },
         {
           "id": "b",
@@ -901,16 +901,16 @@
         },
         {
           "id": "c",
-          "text": "direi"
+          "text": "costas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Israel virou as costas",
       "feedbackCorrect": "Costas.",
       "feedbackWrong": {
-        "b": "Senhor é a quem ora.",
-        "c": "Direi é a pergunta."
+        "a": "Direi é a pergunta.",
+        "b": "Senhor é a quem ora."
       },
       "hint": "Veja o que Israel fez.",
       "learningObjective": "Tocar a fuga.",
@@ -933,11 +933,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vitória e queda dependem de ouvir o Senhor"
+          "text": "A lei no Ebal é irrelevante"
         },
         {
           "id": "b",
-          "text": "Vitória só por número"
+          "text": "Depende de ouvir o Senhor"
         },
         {
           "id": "c",
@@ -945,17 +945,17 @@
         },
         {
           "id": "d",
-          "text": "A lei no Ebal é irrelevante"
+          "text": "Vitória só por número"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não pediram conselho ao SENHOR",
       "feedbackCorrect": "Ouvir vs omitir.",
       "feedbackWrong": {
-        "b": "Há derrota por pecado.",
+        "a": "Há leitura da lei.",
         "c": "Consulta faltou.",
-        "d": "Há leitura da lei."
+        "d": "Há derrota por pecado."
       },
       "hint": "Una Ai e Gibeão.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1001,7 +1001,7 @@
       "feedbackWrong": {
         "default": "Comece pela prevaricação."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Observe a prevaricação em Ai e a lei lida no Ebal.",
       "learningObjective": "Encadear ouvir e falhar",
       "evidence": [
         "Josué 7:1",
@@ -1024,23 +1024,23 @@
       "options": [
         {
           "id": "a",
-          "text": "santo"
+          "text": "longe"
         },
         {
           "id": "b",
-          "text": "longe"
+          "text": "santo"
         },
         {
           "id": "c",
           "text": "fraco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o lugar em que estás é santo",
       "feedbackCorrect": "Santo.",
       "feedbackWrong": {
-        "b": "Não é longe.",
+        "a": "Não é longe.",
         "c": "O adjetivo é santo."
       },
       "hint": "Veja o predicativo.",
@@ -1072,24 +1072,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Muros caem pela fé"
+          "text": "Arca abandonada"
         },
         {
           "id": "b",
-          "text": "Grito sem ordem"
+          "text": "Muros caem pela fé"
         },
         {
           "id": "c",
-          "text": "Arca abandonada"
+          "text": "Grito sem ordem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "rodearam a cidade sete vezes",
       "feedbackCorrect": "Marcha obediente.",
       "feedbackWrong": {
-        "b": "Há fé e ordem.",
-        "c": "Arca no cerco."
+        "a": "Arca no cerco.",
+        "c": "Há fé e ordem."
       },
       "hint": "Pense em Jericó.",
       "learningObjective": "Ligar a Hebreus.",
@@ -1113,24 +1113,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estrangeiros"
-        },
-        {
-          "id": "b",
           "text": "Josué"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "palavra"
+        },
+        {
+          "id": "c",
+          "text": "estrangeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os estrangeiros que se encontravam entre eles",
       "feedbackCorrect": "Estrangeiros.",
       "feedbackWrong": {
-        "b": "Josué lê.",
-        "c": "Palavra é o conteúdo."
+        "a": "Josué lê.",
+        "b": "Palavra é o conteúdo."
       },
       "hint": "Veja o fim da lista.",
       "learningObjective": "Tocar a inclusão.",
@@ -1176,7 +1176,7 @@
       "feedbackWrong": {
         "default": "Comece pelo santo."
       },
-      "hint": "O que fecha com a lei?",
+      "hint": "Note a reverência no lugar santo e a leitura de bênção e maldição.",
       "learningObjective": "Encadear a Conquista",
       "evidence": [
         "Josué 5:15",

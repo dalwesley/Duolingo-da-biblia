@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 9:1–8",
     "passages": [
       {
-        "ref": "2 Samuel 9:1–8"
+        "ref": "2 Samuel 9:1–8",
+        "text": "E Davi perguntou: Resta ainda alguém da casa de Saul, para que eu possa fazer um benefício a ele, por amor a Jônatas? Havia um servo na casa de Saul, chamado Ziba. Chamaram-no que viesse a Davi, e o rei lhe perguntou: \"És tu Ziba?\" Ele respondeu: \"Eu mesmo, sou teu servo.\" E o rei perguntou: Não há ninguém da casa de Saul a quem eu possa demonstrar a bondade de Deus? Ziba respondeu ao rei: Ainda há um filho de Jônatas, aleijado de ambos os pés. E o rei lhe perguntou: Onde está ele? E Ziba respondeu ao rei: Está na casa de Maquir, filho de Amiel, em Lo-Debar. Então, o rei Davi mandou trazê-lo da casa de Maquir, filho de Amiel, em Lo-Debar. Entrando Mefibosete, filho de Jônatas, filho de Saul, diante de Davi, prostrou-se com o rosto em terra. Davi disse: Mefibosete! Ele respondeu: Aqui está teu servo. E Davi lhe disse: Não temas, pois certamente serei bondoso contigo, por amor de Jônatas, teu pai; restaurarei todas as terras de Saul, teu pai, e sempre comerás pão à minha mesa. Então se inclinou e disse: Quem é teu servo, para que tenhas olhado para um cão morto como eu?"
       }
     ],
     "context": "Davi busca alguém da casa de Saul para fazer bem por amor a Jônatas. Acham Mefibosete, aleijado, e o rei o põe à sua mesa.",
@@ -102,15 +103,18 @@
     "crossRefs": [
       {
         "ref": "1 Samuel 20:14–15",
-        "bridge": "Aliança de bondade"
+        "bridge": "Aliança de bondade",
+        "text": "E, se porventura ainda viver, não usarás comigo da benignidade do Senhor, para que não morra? Nem tão pouco cortarás da minha casa a tua benignidade; nem mesmo quando o Senhor destruir da terra todos os inimigos de Davi."
       },
       {
         "ref": "Lucas 14:13–14",
-        "bridge": "Convidar os aleijados"
+        "bridge": "Convidar os aleijados",
+        "text": "Antes, quando der um banquete, chame os pobres, os aleijados, os mancos e os cegos; E você será bem-aventurado, pois não têm com o que recompensá-lo; porém, você receberá a sua recompensa na ressurreição dos justos."
       },
       {
         "ref": "Efésios 2:6–7",
-        "bridge": "Assentados com Cristo"
+        "bridge": "Assentados com Cristo",
+        "text": "E nos ressuscitou juntamente com Ele, e nos fez assentar nos lugares celestiais em Cristo Jesus; Para revelar, nos séculos futuros, a incomparável riqueza da sua graça, por sua bondade para conosco, em Cristo Jesus."
       }
     ],
     "misreadings": [
@@ -156,25 +160,25 @@
       "options": [
         {
           "id": "a",
-          "text": "ninguém"
+          "text": "aleijado"
         },
         {
           "id": "b",
-          "text": "perguntou"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "ninguém"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "perguntou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "evidenceSpan": "aleijado",
+      "feedbackCorrect": "Isso: \"aleijado\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja como Ziba descreve os pés do filho.",
       "learningObjective": "Identificar aleijado.",
       "evidence": [
         "2 Samuel 9:3"
@@ -290,7 +294,8 @@
       "question": "O que 2 Samuel 9:1 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 9:1",
       "passageA": {
-        "ref": "2 Samuel 9:1"
+        "ref": "2 Samuel 9:1",
+        "text": "E Davi perguntou: Resta ainda alguém da casa de Saul, para que eu possa fazer um benefício a ele, por amor a Jônatas?"
       },
       "passageB": {
         "ref": "Contexto",
@@ -303,19 +308,19 @@
         },
         {
           "id": "b",
-          "text": "Busca de vingança"
+          "text": "Esquecimento de Jônatas"
         },
         {
           "id": "c",
-          "text": "Esquecimento de Jônatas"
+          "text": "Busca de vingança"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "para que eu possa fazer um benefício a ele",
       "feedbackCorrect": "Há busca de bem.",
       "feedbackWrong": {
-        "b": "Há benefício.",
-        "c": "Há amor a Jônatas."
+        "b": "Há amor a Jônatas.",
+        "c": "Há benefício."
       },
       "hint": "O que Davi procura?",
       "learningObjective": "Ligar verso e contexto.",
@@ -348,25 +353,25 @@
       "options": [
         {
           "id": "a",
-          "text": "disse"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "Davi"
+          "text": "disse"
         },
         {
           "id": "c",
           "text": "temas"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Davi",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "evidenceSpan": "pois",
+      "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que dá o motivo de não temer.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 9:7"
@@ -438,7 +443,7 @@
       "feedbackWrong": {
         "default": "Comece pela busca."
       },
-      "hint": "O que fecha a cena?",
+      "hint": "Veja o que a pergunta inicial provoca no convite.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 9:1",
@@ -483,30 +488,32 @@
       "question": "O que liga 2 Samuel 9:7 a 1 Samuel 20:14–15?",
       "verseRef": "2 Samuel 9:7",
       "passageA": {
-        "ref": "2 Samuel 9:7"
+        "ref": "2 Samuel 9:7",
+        "text": "E Davi lhe disse: Não temas, pois certamente serei bondoso contigo, por amor de Jônatas, teu pai; restaurarei todas as terras de Saul, teu pai, e sempre comerás pão à minha mesa."
       },
       "passageB": {
-        "ref": "1 Samuel 20:14–15"
+        "ref": "1 Samuel 20:14–15",
+        "text": "E, se porventura ainda viver, não usarás comigo da benignidade do Senhor, para que não morra? Nem tão pouco cortarás da minha casa a tua benignidade; nem mesmo quando o Senhor destruir da terra todos os inimigos de Davi."
       },
       "options": [
         {
           "id": "a",
-          "text": "Aliança de bondade"
+          "text": "Fim da aliança"
         },
         {
           "id": "b",
-          "text": "Fim da aliança"
+          "text": "Aliança de bondade"
         },
         {
           "id": "c",
           "text": "Ódio a Jônatas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "por amor de Jônatas, teu pai",
       "feedbackCorrect": "A aliança se cumpre.",
       "feedbackWrong": {
-        "b": "Há cumprimento.",
+        "a": "Há cumprimento.",
         "c": "Há amor."
       },
       "hint": "Compare a aliança.",
@@ -559,7 +566,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Olhe se a bondade deixa alguém de fora.",
       "learningObjective": "Tocar pés.",
       "evidence": [
         "2 Samuel 9:3"
@@ -573,7 +580,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A bondade de Deus alcança o frágil por causa da aliança"
+          "text": "A bondade alcança o frágil pela aliança"
         },
         {
           "id": "b",
@@ -675,31 +682,33 @@
       "question": "O que liga 2 Samuel 9:7 a Lucas 14:13–14?",
       "verseRef": "2 Samuel 9:7",
       "passageA": {
-        "ref": "2 Samuel 9:7"
+        "ref": "2 Samuel 9:7",
+        "text": "E Davi lhe disse: Não temas, pois certamente serei bondoso contigo, por amor de Jônatas, teu pai; restaurarei todas as terras de Saul, teu pai, e sempre comerás pão à minha mesa."
       },
       "passageB": {
-        "ref": "Lucas 14:13–14"
+        "ref": "Lucas 14:13–14",
+        "text": "Antes, quando der um banquete, chame os pobres, os aleijados, os mancos e os cegos; E você será bem-aventurado, pois não têm com o que recompensá-lo; porém, você receberá a sua recompensa na ressurreição dos justos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Convidar os aleijados"
-        },
-        {
-          "id": "b",
           "text": "Excluir os fracos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só convidar ricos"
+        },
+        {
+          "id": "c",
+          "text": "Convidar os aleijados"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "sempre comerás pão à minha mesa",
       "feedbackCorrect": "Mesa para o aleijado.",
       "feedbackWrong": {
-        "b": "Há inclusão.",
-        "c": "Há mesa."
+        "a": "Há inclusão.",
+        "b": "Há mesa."
       },
       "hint": "Compare o convite.",
       "learningObjective": "Ligar ao convite.",

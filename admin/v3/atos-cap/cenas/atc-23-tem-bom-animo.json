@@ -205,11 +205,11 @@
         },
         {
           "id": "b",
-          "text": "os soldados"
+          "text": "intensa disputa"
         },
         {
           "id": "c",
-          "text": "intensa disputa"
+          "text": "os soldados"
         }
       ],
       "correctOptionId": "a",
@@ -217,8 +217,8 @@
       "evidenceSpan": "levando-o para a fortaleza",
       "feedbackCorrect": "Paulo é retirado e levado para a fortaleza.",
       "feedbackWrong": {
-        "b": "Os soldados executam a ordem; o destino é a fortaleza.",
-        "c": "A disputa motiva a retirada, mas não é o destino."
+        "b": "A disputa motiva a retirada, mas não é o destino.",
+        "c": "Os soldados executam a ordem; o destino é a fortaleza."
       },
       "hint": "Veja o fim do versículo, para onde o levam.",
       "learningObjective": "Identificar para onde Paulo é levado após o tumulto.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Que reconhecem anjo, espírito e ressurreição"
+          "text": "Que não há ressurreição, nem anjo, nem espírito"
         },
         {
           "id": "b",
-          "text": "Que não há ressurreição, nem anjo, nem espírito"
+          "text": "Que nenhum mal há neste homem"
         },
         {
           "id": "c",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Que nenhum mal há neste homem"
+          "text": "Que reconhecem anjo, espírito e ressurreição"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os saduceus afirmam que não há ressurreição, nem anjo, nem espírito",
       "feedbackCorrect": "Os saduceus negam ressurreição, anjo e espírito.",
       "feedbackWrong": {
-        "a": "Quem reconhece essas coisas são os fariseus.",
+        "b": "Essa frase é dos escribas fariseus, não dos saduceus.",
         "c": "Isso vem da palavra do Senhor a Paulo, no versículo 11.",
-        "d": "Essa frase é dos escribas fariseus, não dos saduceus."
+        "d": "Quem reconhece essas coisas são os fariseus."
       },
       "hint": "Leia o que o versículo atribui aos saduceus.",
       "learningObjective": "Observar a negação dos saduceus sobre ressurreição e anjos.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "condenação"
-        },
-        {
-          "id": "b",
           "text": "sepultura"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ressurreição"
+        },
+        {
+          "id": "c",
+          "text": "condenação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "à ressurreição dos mortos, sou julgado",
       "feedbackCorrect": "Paulo liga seu julgamento à esperança e à ressurreição dos mortos.",
       "feedbackWrong": {
-        "a": "O texto não fala de condenação dos mortos neste versículo.",
-        "b": "Sepultura não é a palavra que Paulo usa aqui."
+        "a": "Sepultura não é a palavra que Paulo usa aqui.",
+        "c": "O texto não fala de condenação dos mortos neste versículo."
       },
       "hint": "Veja o tema que Paulo levanta no conselho.",
       "learningObjective": "Lembrar o tema central que Paulo declara no Sinédrio.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Saduceus vencem o conselho"
+          "text": "Senhor anima Paulo"
         },
         {
           "id": "b",
-          "text": "Senhor anima Paulo"
+          "text": "Saduceus vencem o conselho"
         },
         {
           "id": "c",
           "text": "Paulo foge de Jerusalém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor, pondo-se ao lado dele, disse: Coragem!",
       "feedbackCorrect": "O Senhor fica ao lado de Paulo e fala: Coragem!",
       "feedbackWrong": {
-        "a": "O texto não diz que os saduceus venceram o conselho.",
+        "b": "O texto não diz que os saduceus venceram o conselho.",
         "c": "O Senhor aponta para Roma, não para fuga imediata."
       },
       "hint": "Ligue a cena da noite ao que o Senhor faz.",
@@ -458,20 +458,20 @@
         },
         {
           "id": "b",
-          "text": "existência"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "Porque"
+          "text": "existência"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque os saduceus afirmam",
       "feedbackCorrect": "\"Porque\" marca a razão da controvérsia descrita antes.",
       "feedbackWrong": {
         "a": "\"Enquanto\" marca o contraste, não a causa inicial.",
-        "b": "\"Existência\" é o conteúdo da crença, não o marcador."
+        "c": "\"Existência\" é o conteúdo da crença, não o marcador."
       },
       "hint": "Procure o marcador no início da explicação.",
       "learningObjective": "Tocar o marcador de causa que explica a divisão.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Queria que Paulo testemunhasse em Roma"
+          "text": "Temia que Paulo fosse agredido na disputa"
         },
         {
           "id": "b",
@@ -502,20 +502,20 @@
         },
         {
           "id": "c",
-          "text": "Temia que Paulo fosse agredido na disputa"
+          "text": "Queria que Paulo testemunhasse em Roma"
         },
         {
           "id": "d",
           "text": "Achava que Paulo inventara a controvérsia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temendo que Paulo fosse agredido por eles",
       "feedbackCorrect": "O temor de agressão leva o comandante a retirar Paulo.",
       "feedbackWrong": {
-        "a": "Isso vem da palavra do Senhor, não da ordem do comandante.",
         "b": "Quem age é o comandante, por temor, não um pedido fariseu.",
+        "c": "Isso vem da palavra do Senhor, não da ordem do comandante.",
         "d": "O texto fala do temor de agressão, não de julgamento sobre a controvérsia."
       },
       "hint": "Leia o motivo ligado ao temor do comandante.",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cesaréia"
-        },
-        {
-          "id": "b",
           "text": "Damasco"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Roma"
+        },
+        {
+          "id": "c",
+          "text": "Cesaréia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "assim importa que também o faça em Roma",
       "feedbackCorrect": "O Senhor liga o testemunho de Jerusalém ao que ainda acontecerá em Roma.",
       "feedbackWrong": {
-        "a": "Cesaréia não aparece nesta palavra do Senhor.",
-        "b": "Damasco não é o destino anunciado nesta noite."
+        "a": "Damasco não é o destino anunciado nesta noite.",
+        "c": "Cesaréia não aparece nesta palavra do Senhor."
       },
       "hint": "Veja a cidade nomeada no fim do versículo.",
       "learningObjective": "Lembrar o destino que o Senhor aponta a Paulo.",
@@ -752,7 +752,7 @@
         },
         {
           "id": "b",
-          "text": "Os escribas pedem a retirada para a fortaleza"
+          "text": "Alguns escribas fariseus não acham mal em Paulo"
         },
         {
           "id": "c",
@@ -760,17 +760,17 @@
         },
         {
           "id": "d",
-          "text": "Alguns escribas fariseus não acham mal em Paulo"
+          "text": "Os escribas pedem a retirada para a fortaleza"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Nenhum mal encontramos neste homem",
       "feedbackCorrect": "Escribas da parte dos fariseus dizem que nenhum mal encontram nele.",
       "feedbackWrong": {
         "a": "Quem nega anjo e espírito são os saduceus, no versículo 8.",
-        "b": "Quem manda retirar Paulo é o comandante, no versículo 10.",
-        "c": "Só alguns escribas fariseus falam assim; não é o conselho inteiro."
+        "c": "Só alguns escribas fariseus falam assim; não é o conselho inteiro.",
+        "d": "Quem manda retirar Paulo é o comandante, no versículo 10."
       },
       "hint": "Veja o que os escribas da parte dos fariseus dizem.",
       "learningObjective": "Interpretar o clamor parcial dos escribas fariseus sem generalizar.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo testemunho de Paulo e termine com a palavra sobre Roma."
       },
-      "hint": "Pense em testemunho, crise e confirmação.",
+      "hint": "Note como o julgamento pela esperança abre o conflito e a confirmação noturna.",
       "learningObjective": "Ver o encadeamento do testemunho até a palavra do Senhor.",
       "evidence": [
         "Atos 23:6"
@@ -838,23 +838,23 @@
       "options": [
         {
           "id": "a",
-          "text": "testemunho"
+          "text": "tumulto"
         },
         {
           "id": "b",
-          "text": "tumulto"
+          "text": "testemunho"
         },
         {
           "id": "c",
           "text": "clamor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você deu testemunho a meu respeito em Jerusalém",
       "feedbackCorrect": "O Senhor nomeia o testemunho já dado e o que ainda importa dar.",
       "feedbackWrong": {
-        "b": "Tumulto não é o termo que o Senhor usa aqui.",
+        "a": "Tumulto não é o termo que o Senhor usa aqui.",
         "c": "Clamor descreve a briga do conselho, não a palavra do Senhor."
       },
       "hint": "Veja o que Paulo já fez a respeito do Senhor em Jerusalém.",

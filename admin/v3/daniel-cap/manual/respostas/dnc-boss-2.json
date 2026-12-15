@@ -270,11 +270,11 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em Daniel 5:5, o que apareceu escrevendo?",
+      "question": "Em Daniel 5:5, a mão escrevia diante de que móvel?",
       "verseRef": "Daniel 5:5",
       "evidenceSpan": "apareceram dedos de uma mão humana, que escreviam",
-      "feedbackCorrect": "Dedos de uma mão humana.",
-      "hint": "É o que apareceu.",
+      "feedbackCorrect": "A mão escrevia diante do candelabro.",
+      "hint": "A iluminação do palácio real marca o ponto.",
       "learningObjective": "Revisar a mão na parede.",
       "evidence": [
         "Daniel 5:5"
@@ -282,21 +282,21 @@
       "options": [
         {
           "id": "a",
-          "text": "dedos"
+          "text": "candelabro"
         },
         {
           "id": "b",
-          "text": "tronos"
+          "text": "trono"
         },
         {
           "id": "c",
-          "text": "livros"
+          "text": "altar"
         }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Tronos em 7:9.",
-        "c": "Livros em 7:10."
+        "b": "Trono não está em 5:5.",
+        "c": "Altar não está em 5:5."
       }
     },
     {
@@ -470,7 +470,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Animais perdem; o Filho do homem recebe eterno"
+          "text": "Animais caem; o Filho é eterno"
         },
         {
           "id": "b",
@@ -680,7 +680,7 @@
       "feedbackWrong": {
         "true": "Compare 6:10 e 7:14."
       },
-      "hint": "Veja oração e domínio.",
+      "hint": "Janelas para Jerusalém, três vezes, de joelhos.",
       "learningObjective": "Interpretar a etapa.",
       "evidence": [
         "Daniel 6:10"
@@ -796,11 +796,11 @@
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em Daniel 7:14, que palavra nomeia o governo eterno?",
+      "question": "Em Daniel 7:14, complete o que foi dado com domínio e reino.",
       "verseRef": "Daniel 7:14",
       "evidenceSpan": "Foi-lhe dado domínio, glória e reino",
-      "feedbackCorrect": "Domínio.",
-      "hint": "É a primeira palavra do dom.",
+      "feedbackCorrect": "Foi-lhe dado domínio, glória e reino.",
+      "hint": "Cabe no trio do que lhe foi entregue.",
       "learningObjective": "Lembrar o termo.",
       "evidence": [
         "Daniel 7:14"
@@ -808,7 +808,7 @@
       "options": [
         {
           "id": "a",
-          "text": "domínio"
+          "text": "glória"
         },
         {
           "id": "b",

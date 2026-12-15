@@ -220,11 +220,11 @@
         },
         {
           "id": "b",
-          "text": "príncipes"
+          "text": "Israel"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "príncipes"
         }
       ],
       "correctOptionId": "a",
@@ -232,8 +232,8 @@
       "evidenceSpan": "Levanta uma lamentação em favor dos príncipes de Israel",
       "feedbackCorrect": "O que se levanta é uma lamentação.",
       "feedbackWrong": {
-        "b": "São os destinatários do lamento.",
-        "c": "Nomeia o povo; o objeto levantado é a lamentação."
+        "b": "Nomeia o povo; o objeto levantado é a lamentação.",
+        "c": "São os destinatários do lamento."
       },
       "hint": "Procure o substantivo depois de \"Levanta uma\".",
       "learningObjective": "Identificar o gênero do canto.",
@@ -256,11 +256,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Tanto o justo quanto o ímpio"
+          "text": "Nenhum habitante"
         },
         {
           "id": "b",
-          "text": "Só o ímpio"
+          "text": "Justo e ímpio"
         },
         {
           "id": "c",
@@ -268,19 +268,19 @@
         },
         {
           "id": "d",
-          "text": "Nenhum habitante"
+          "text": "Só o ímpio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eliminarei do meio de você tanto o justo quanto o ímpio",
       "feedbackCorrect": "Justo e ímpio entram no juízo da espada.",
       "feedbackWrong": {
-        "b": "O texto inclui também o justo.",
+        "a": "Há eliminação declarada.",
         "c": "O texto inclui também o ímpio.",
-        "d": "Há eliminação declarada."
+        "d": "O texto inclui também o justo."
       },
-      "hint": "Veja a expressão \"tanto... quanto\".",
+      "hint": "Note quem entra no corte, dos dois lados.",
       "learningObjective": "Reconhecer o alcance da espada.",
       "evidence": [
         "Ezequiel 21:3"
@@ -346,7 +346,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sangue"
+          "text": "ouro"
         },
         {
           "id": "b",
@@ -354,18 +354,18 @@
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "sangue"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não intentam outra coisa senão derramar sangue",
       "feedbackCorrect": "A palavra do texto é sangue.",
       "feedbackWrong": {
-        "b": "Não é óleo: é sangue.",
-        "c": "Não é ouro: é sangue."
+        "a": "Não é ouro: é sangue.",
+        "b": "Não é óleo: é sangue."
       },
-      "hint": "Veja o objeto de \"derramar\".",
+      "hint": "Cada um age segundo o próprio poder.",
       "learningObjective": "Lembrar a acusação aos príncipes.",
       "evidence": [
         "Ezequiel 22:6"
@@ -394,24 +394,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Perda sem lamento"
-        },
-        {
-          "id": "b",
           "text": "Rede das nações"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Leão entre leões"
+        },
+        {
+          "id": "c",
+          "text": "Perda sem lamento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu tirarei de você a delícia dos teus olhos, mas não lamentarás",
       "feedbackCorrect": "A perda sem luto prepara o sinal do contexto.",
       "feedbackWrong": {
-        "b": "A rede não está neste versículo.",
-        "c": "A leoa está em Ezequiel 19."
+        "a": "A rede não está neste versículo.",
+        "b": "A leoa está em Ezequiel 19."
       },
       "hint": "Compare a ordem ao tema do sinal.",
       "learningObjective": "Ligar a perda ao contexto da travessia.",
@@ -438,11 +438,11 @@
         },
         {
           "id": "b",
-          "text": "Filho do homem"
+          "text": "os santuários"
         },
         {
           "id": "c",
-          "text": "os santuários"
+          "text": "Filho do homem"
         }
       ],
       "correctOptionId": "a",
@@ -450,8 +450,8 @@
       "evidenceSpan": "volta o teu rosto para Jerusalém",
       "feedbackCorrect": "O alvo do rosto é Jerusalém.",
       "feedbackWrong": {
-        "b": "É o vocativo.",
-        "c": "Contra eles se derramam palavras; o rosto volta a Jerusalém."
+        "b": "Contra eles se derramam palavras; o rosto volta a Jerusalém.",
+        "c": "É o vocativo."
       },
       "hint": "Procure o lugar depois de \"volta o teu rosto\".",
       "learningObjective": "Identificar o alvo da profecia.",
@@ -532,7 +532,7 @@
       "feedbackWrong": {
         "false": "O versículo une morte e obediência."
       },
-      "hint": "Veja a sequência tarde e manhã seguinte.",
+      "hint": "A fala ao povo vem cedo.",
       "learningObjective": "Compreender a obediência do sinal.",
       "evidence": [
         "Ezequiel 24:18"
@@ -553,24 +553,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "suspira"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "amargura"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Tu, porém, ó filho do homem, suspira",
       "feedbackCorrect": "\"Porém\" contrapõe o suspiro à espada.",
       "feedbackWrong": {
-        "b": "É a ação; o marcador vem antes.",
-        "c": "Descreve o modo, não o contraste."
+        "a": "É a ação; o marcador vem antes.",
+        "b": "Descreve o modo, não o contraste."
       },
       "hint": "Procure a conjunção depois de \"Tu\".",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -593,29 +593,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Samaria, sendo do Senhor, se entrega aos assírios"
+          "text": "Oolibá é Samaria no texto"
         },
         {
           "id": "b",
-          "text": "Oolá é Jerusalém e permanece fiel"
-        },
-        {
-          "id": "c",
           "text": "Os assírios libertam Samaria"
         },
         {
+          "id": "c",
+          "text": "Samaria se entrega aos assírios"
+        },
+        {
           "id": "d",
-          "text": "Oolibá é Samaria no texto"
+          "text": "Oolá é Jerusalém e permanece fiel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Samaria é Oolá, e Jerusalém é Oolibá",
       "feedbackCorrect": "Oolá/Samaria se entrega aos assírios sendo do Senhor.",
       "feedbackWrong": {
-        "b": "Oolá é Samaria e se prostitui.",
-        "c": "Ela se deixa levar por eles.",
-        "d": "Oolibá é Jerusalém."
+        "a": "Oolibá é Jerusalém.",
+        "b": "Ela se deixa levar por eles.",
+        "d": "Oolá é Samaria e se prostitui."
       },
       "hint": "Una a identidade à entrega.",
       "learningObjective": "Relacionar Oolá e os assírios.",
@@ -661,7 +661,7 @@
       "feedbackWrong": {
         "default": "Comece pelo lamento; feche no sinal."
       },
-      "hint": "Pense em lamento, juízo e sinal.",
+      "hint": "Siga a dor que abre a etapa e o gesto que a torna visível.",
       "learningObjective": "Ordenar os movimentos da etapa.",
       "evidence": [
         "Ezequiel 19:1",
@@ -685,7 +685,7 @@
       "options": [
         {
           "id": "a",
-          "text": "consultareis"
+          "text": "louvareis"
         },
         {
           "id": "b",
@@ -693,16 +693,16 @@
         },
         {
           "id": "c",
-          "text": "louvareis"
+          "text": "consultareis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não me consultareis",
       "feedbackCorrect": "O verbo da recusa é consultareis.",
       "feedbackWrong": {
-        "b": "Não é chamar: é consultar.",
-        "c": "Não é louvar: é consultar."
+        "a": "Não é louvar: é consultar.",
+        "b": "Não é chamar: é consultar."
       },
       "hint": "Veja o verbo no fim da frase.",
       "learningObjective": "Lembrar a recusa da consulta.",
@@ -733,23 +733,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Mãos cheias de sangue"
+          "text": "Consulta dos anciãos"
         },
         {
           "id": "b",
-          "text": "Consulta dos anciãos"
+          "text": "Mãos cheias de sangue"
         },
         {
           "id": "c",
           "text": "Leoa e filhotes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ai da cidade que derrama sangue no meio dela",
       "feedbackCorrect": "Nos dois, a cidade é acusada de sangue.",
       "feedbackWrong": {
-        "b": "A consulta está em Ezequiel 20.",
+        "a": "A consulta está em Ezequiel 20.",
         "c": "A leoa está em Ezequiel 19."
       },
       "hint": "Compare a acusação de sangue.",
@@ -792,7 +792,7 @@
         "b": "É o conteúdo, não o marcador.",
         "c": "Nomeia quem fala; o marcador abre."
       },
-      "hint": "Procure a palavra que abre o versículo.",
+      "hint": "Note o termo que abre a chegada da mensagem.",
       "learningObjective": "Tocar o marcador de sequência.",
       "evidence": [
         "Ezequiel 20:2"
@@ -836,7 +836,7 @@
       "feedbackWrong": {
         "default": "Comece pela cova; feche na Assíria."
       },
-      "hint": "Siga príncipes, cidade e irmãs.",
+      "hint": "Siga a captura inicial e a entrega que vem mais adiante.",
       "learningObjective": "Ordenar juízos sobre liderança.",
       "evidence": [
         "Ezequiel 19:4",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "não lamentarás"
+          "text": "teus olhos"
         },
         {
           "id": "b",
-          "text": "teus olhos"
+          "text": "não lamentarás"
         },
         {
           "id": "c",
           "text": "Filho do homem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas não lamentarás, não chorarás",
       "feedbackCorrect": "\"Não lamentarás\" sustenta a proibição.",
       "feedbackWrong": {
-        "b": "É o que se tira, não a proibição.",
+        "a": "É o que se tira, não a proibição.",
         "c": "É o vocativo."
       },
       "hint": "Procure a ordem depois de \"mas\".",
@@ -934,11 +934,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Juízo sério sobre liderança, com sinal que ainda ensina"
+          "text": "Oolá fiel e sem juízo"
         },
         {
           "id": "b",
-          "text": "Consulta aceita e espada recolhida"
+          "text": "Juízo duro e sinal que ensina"
         },
         {
           "id": "c",
@@ -946,17 +946,17 @@
         },
         {
           "id": "d",
-          "text": "Oolá fiel e sem juízo"
+          "text": "Consulta aceita e espada recolhida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não intentam outra coisa senão derramar sangue",
       "feedbackCorrect": "A etapa une juízo duro e ensino pelo sinal.",
       "feedbackWrong": {
-        "b": "A consulta é recusada e a espada não volta.",
+        "a": "Oolá se entrega aos assírios.",
         "c": "Os príncipes são acusados.",
-        "d": "Oolá se entrega aos assírios."
+        "d": "A consulta é recusada e a espada não volta."
       },
       "hint": "Una juízo e sinal.",
       "learningObjective": "Escolher a interpretação da etapa.",
@@ -1002,7 +1002,7 @@
       "feedbackWrong": {
         "default": "Comece na recusa; feche no sinal."
       },
-      "hint": "Pense em recusa, juízo e sinal.",
+      "hint": "Siga a negativa que abre e o ensino que ela ainda deixa.",
       "learningObjective": "Encadear o sentido da etapa.",
       "evidence": [
         "Ezequiel 20:3",
@@ -1017,35 +1017,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Ezequiel 23:4, Samaria é ___.",
-      "prompt": "Em Ezequiel 23:4, Samaria é ___.",
-      "cue": "Em Ezequiel 23:4, Samaria é ___.",
+      "question": "Em Ezequiel 23:4, deram à luz filhos e ___.",
+      "prompt": "Em Ezequiel 23:4, deram à luz filhos e ___.",
+      "cue": "Em Ezequiel 23:4, deram à luz filhos e ___.",
       "verseRef": "Ezequiel 23:4",
       "passageText": "Os nomes delas eram: Oolá, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, Samaria é Oolá, e Jerusalém é Oolibá.",
-      "template": "Os nomes delas eram: ___, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e filhas; quanto ao seu nome, Samaria é Oolá, e Jerusalém é Oolibá.",
+      "template": "Os nomes delas eram: Oolá, a mais velha, e Oolibá, sua irmã; elas eram minhas e deram à luz filhos e ___; quanto ao seu nome, Samaria é Oolá, e Jerusalém é Oolibá.",
       "options": [
         {
           "id": "a",
-          "text": "Oolá"
+          "text": "servos"
         },
         {
           "id": "b",
-          "text": "Oolibá"
+          "text": "filhas"
         },
         {
           "id": "c",
-          "text": "Assíria"
+          "text": "netos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Samaria é Oolá",
-      "feedbackCorrect": "Samaria corresponde a Oolá.",
+      "feedbackCorrect": "A palavra é filhas.",
       "feedbackWrong": {
-        "b": "Oolibá é Jerusalém.",
-        "c": "Assíria é o amante."
+        "a": "Não é \"servos\". O versículo diz \"filhas\": Samaria é Oolá.",
+        "c": "Não é \"netos\". O versículo diz \"filhas\": Samaria é Oolá."
       },
-      "hint": "Veja o nome depois de \"Samaria é\".",
+      "hint": "Note quem nasce junto com os filhos.",
       "learningObjective": "Lembrar a identidade de Oolá.",
       "evidence": [
         "Ezequiel 23:4"
@@ -1073,24 +1073,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Luto proibido como sinal"
+          "text": "Leoa entre leões"
         },
         {
           "id": "b",
-          "text": "Espada na bainha"
+          "text": "Luto proibido como sinal"
         },
         {
           "id": "c",
-          "text": "Leoa entre leões"
+          "text": "Espada na bainha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas não lamentarás, não chorarás",
       "feedbackCorrect": "Nos dois, o luto é barrado como sinal.",
       "feedbackWrong": {
-        "b": "A espada está em Ezequiel 21.",
-        "c": "A leoa está em Ezequiel 19."
+        "a": "A leoa está em Ezequiel 19.",
+        "c": "A espada está em Ezequiel 21."
       },
       "hint": "Compare a proibição do luto.",
       "learningObjective": "Ligar o sinal a Jeremias.",
@@ -1114,24 +1114,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sendo minha"
-        },
-        {
-          "id": "b",
           "text": "seus vizinhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seus amantes"
+        },
+        {
+          "id": "c",
+          "text": "sendo minha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se entregou à prostituição sendo minha",
       "feedbackCorrect": "\"Sendo minha\" situa a traição na aliança.",
       "feedbackWrong": {
-        "b": "Localiza os assírios.",
-        "c": "Nomeia os parceiros, não a posse."
+        "a": "Localiza os assírios.",
+        "b": "Nomeia os parceiros, não a posse."
       },
       "hint": "Procure a expressão sobre a quem ela pertencia.",
       "learningObjective": "Tocar a frase da aliança traída.",
@@ -1177,7 +1177,7 @@
       "feedbackWrong": {
         "default": "Comece na perda; feche no sentido."
       },
-      "hint": "Pense em perda, pergunta e sentido.",
+      "hint": "Siga o que é tirado em silêncio e o que o gesto esclarece.",
       "learningObjective": "Encadear a lógica do sinal.",
       "evidence": [
         "Ezequiel 24:16",

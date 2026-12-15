@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Como feridas que nunca cicatrizam"
+          "text": "Como fogo que ainda queima"
         },
         {
           "id": "b",
@@ -249,11 +249,11 @@
         },
         {
           "id": "c",
-          "text": "Como um livro aberto para sempre"
+          "text": "Como feridas que nunca cicatrizam"
         },
         {
           "id": "d",
-          "text": "Como fogo que ainda queima"
+          "text": "Como um livro aberto para sempre"
         }
       ],
       "correctOptionId": "b",
@@ -261,9 +261,9 @@
       "evidenceSpan": "deles só terá lembrança como de águas que já passaram",
       "feedbackCorrect": "A promessa de Zofar é que a dor virará memória distante, como água passada.",
       "feedbackWrong": {
-        "a": "Ele não fala de feridas permanentes.",
-        "c": "Não há livro neste versículo.",
-        "d": "A imagem é de água, não de fogo."
+        "a": "A imagem é de água, não de fogo.",
+        "c": "Ele não fala de feridas permanentes.",
+        "d": "Não há livro neste versículo."
       },
       "hint": "Veja a comparação no fim do versículo.",
       "learningObjective": "Observar a promessa sobre a memória da dor.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo rosto levantado; o temor vem por último."
       },
-      "hint": "O versículo começa com \"Então\".",
+      "hint": "O rosto sem mácula traz segurança, e o medo sai.",
       "learningObjective": "Seguir a sequência da promessa de Zofar.",
       "evidence": [
         "Jó 11:15"
@@ -335,20 +335,20 @@
         },
         {
           "id": "b",
-          "text": "segredos"
+          "text": "anjos"
         },
         {
           "id": "c",
-          "text": "anjos"
+          "text": "segredos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desvendar os segredos de Deus",
       "feedbackCorrect": "Os segredos de Deus: Zofar põe o mistério fora do alcance de Jó.",
       "feedbackWrong": {
         "a": "\"Planos\" não é a palavra do versículo.",
-        "c": "\"Anjos\" não aparecem aqui."
+        "b": "\"Anjos\" não aparecem aqui."
       },
       "hint": "É o objeto de \"desvendar\".",
       "learningObjective": "Lembrar a palavra-chave do mistério.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus é pequeno demais"
+          "text": "Jó já sabe tudo"
         },
         {
           "id": "b",
-          "text": "Mistério para silenciar"
+          "text": "Deus é pequeno demais"
         },
         {
           "id": "c",
-          "text": "Jó já sabe tudo"
+          "text": "Mistério para silenciar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desvendar os segredos de Deus",
       "feedbackCorrect": "A pergunta põe Deus além de Jó e serve para fechar a boca da dor.",
       "feedbackWrong": {
-        "a": "Zofar faz o oposto: exalta a grandeza de Deus.",
-        "c": "A pergunta assume que Jó não alcança."
+        "a": "A pergunta assume que Jó não alcança.",
+        "b": "Zofar faz o oposto: exalta a grandeza de Deus."
       },
       "hint": "Pense no efeito dessa pergunta sobre Jó.",
       "learningObjective": "Ligar o mistério ao uso que Zofar faz dele.",
@@ -455,7 +455,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "temerás"
         },
         {
           "id": "b",
@@ -463,18 +463,18 @@
         },
         {
           "id": "c",
-          "text": "temerás"
+          "text": "Então"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, levantarás o rosto sem mácula",
       "feedbackCorrect": "\"Então\" marca o resultado: depois das condições, vem a segurança.",
       "feedbackWrong": {
-        "b": "\"Rosto\" é o que se levanta, não o marcador.",
-        "c": "\"Temerás\" faz parte do resultado, não da ligação."
+        "a": "\"Temerás\" faz parte do resultado, não da ligação.",
+        "b": "\"Rosto\" é o que se levanta, não o marcador."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Repare na virada depois das condições.",
       "learningObjective": "Reconhecer o marcador de resultado.",
       "evidence": [
         "Jó 11:15"
@@ -495,7 +495,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dizer que o homem sem entendimento quase nunca se torna sábio"
+          "text": "Ensinar sobre a criação dos animais no deserto"
         },
         {
           "id": "b",
@@ -503,21 +503,21 @@
         },
         {
           "id": "c",
-          "text": "Ensinar sobre a criação dos animais no deserto"
+          "text": "Provar que Deus prefere o asno ao homem"
         },
         {
           "id": "d",
-          "text": "Provar que Deus prefere o asno ao homem"
+          "text": "O tolo quase nunca chega a ser sábio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "quando um asno montês der à luz um homem",
       "feedbackCorrect": "A imagem impossível ironiza a chance de o tolo se tornar sábio sozinho.",
       "feedbackWrong": {
+        "a": "Não é aula de zoologia; é ironia.",
         "b": "A imagem diz o contrário: a mudança é quase impossível.",
-        "c": "Não é aula de zoologia; é ironia.",
-        "d": "Não há preferência divina pelo asno."
+        "c": "Não há preferência divina pelo asno."
       },
       "hint": "Pense no que a imagem impossível sugere.",
       "learningObjective": "Compreender a ironia de Zofar.",
@@ -563,7 +563,7 @@
       "feedbackWrong": {
         "default": "A segurança vem por último; antes, coração e mãos limpas."
       },
-      "hint": "O rosto sem mácula fecha a sequência.",
+      "hint": "Coração e mãos abertas afastam a iniquidade; o rosto então se levanta.",
       "learningObjective": "Compreender o movimento do conselho de Zofar.",
       "evidence": [
         "Jó 11:13",
@@ -587,23 +587,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sujo"
+          "text": "mácula"
         },
         {
           "id": "b",
-          "text": "mácula"
+          "text": "sujo"
         },
         {
           "id": "c",
           "text": "triste"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "rosto sem mácula",
       "feedbackCorrect": "\"Sem mácula\" é o resultado prometido depois das condições.",
       "feedbackWrong": {
-        "a": "\"Sujo\" é o oposto do texto.",
+        "b": "\"Sujo\" é o oposto do texto.",
         "c": "\"Triste\" não aparece."
       },
       "hint": "Palavra depois de \"sem\" no começo do verso.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Profundezas de Deus"
-        },
-        {
-          "id": "b",
           "text": "Deus sem mistério"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sabedoria humana basta"
+        },
+        {
+          "id": "c",
+          "text": "Profundezas de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desvendar os segredos de Deus",
       "feedbackCorrect": "Os dois textos exaltam a profundidade do saber de Deus.",
       "feedbackWrong": {
-        "b": "Os dois afirmam mistério, não ausência dele.",
-        "c": "Os dois põem a sabedoria humana abaixo da de Deus."
+        "a": "Os dois afirmam mistério, não ausência dele.",
+        "b": "Os dois põem a sabedoria humana abaixo da de Deus."
       },
       "hint": "Compare o que ambos dizem da sabedoria divina.",
       "learningObjective": "Cruzar o mistério em Zofar e em Paulo.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "afastares a iniquidade"
-        },
-        {
-          "id": "b",
           "text": "tua tenda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "injustiça"
+        },
+        {
+          "id": "c",
+          "text": "afastares a iniquidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se afastares a iniquidade de tuas mãos",
       "feedbackCorrect": "A condição é afastar a iniquidade: a dor de Jó é tratada como culpa.",
       "feedbackWrong": {
-        "b": "A tenda é o lugar; a condição é afastar a iniquidade.",
-        "c": "\"Injustiça\" também aparece, mas a ordem central é afastar a iniquidade."
+        "a": "A tenda é o lugar; a condição é afastar a iniquidade.",
+        "b": "\"Injustiça\" também aparece, mas a ordem central é afastar a iniquidade."
       },
       "hint": "Procure o verbo da condição.",
       "learningObjective": "Sustentar com o texto a condição acusatória.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele acerta na grandeza de Deus e erra ao usá-la para silenciar a dor"
+          "text": "Ele nega que Deus seja maior que o homem"
         },
         {
           "id": "b",
@@ -759,20 +759,20 @@
         },
         {
           "id": "c",
-          "text": "Ele nega que Deus seja maior que o homem"
+          "text": "Acerta a grandeza e erra ao calar a dor"
         },
         {
           "id": "d",
           "text": "Ele oferece consolo sem nenhuma exigência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se afastares a iniquidade de tuas mãos",
       "feedbackCorrect": "O mistério é verdadeiro; a pressão para confessar culpa é o erro.",
       "feedbackWrong": {
+        "a": "Ele exalta a grandeza de Deus.",
         "b": "Zofar assume culpa; o livro não confirma isso.",
-        "c": "Ele exalta a grandeza de Deus.",
         "d": "Há condições claras em 11:13–15."
       },
       "hint": "Separe o que ele acerta do que ele exige.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pensamentos mais altos"
+          "text": "Deus pensa como nós"
         },
         {
           "id": "b",
-          "text": "Deus pensa como nós"
+          "text": "Pensamentos mais altos"
         },
         {
           "id": "c",
           "text": "Céus sem sentido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tão elevada quanto os céus",
       "feedbackCorrect": "Os dois textos comparam os caminhos de Deus à altura dos céus.",
       "feedbackWrong": {
-        "b": "Os dois dizem o contrário: Deus está acima.",
+        "a": "Os dois dizem o contrário: Deus está acima.",
         "c": "A imagem dos céus marca altura, não vazio."
       },
       "hint": "Compare a altura dos céus nos dois textos.",

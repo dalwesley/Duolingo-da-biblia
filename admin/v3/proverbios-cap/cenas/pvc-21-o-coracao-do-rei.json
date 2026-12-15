@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 21:1: na mão do Senhor."
       },
-      "hint": "Compare coração e mão.",
+      "hint": "A imagem dos ribeiros mostra quem inclina o rumo.",
       "learningObjective": "Observar o governo de Deus sobre o rei.",
       "evidence": [
         "Provérbios 21:1"
@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "sacrifícios"
+          "text": "orgulho"
         },
         {
           "id": "c",
-          "text": "orgulho"
+          "text": "sacrifícios"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "Fazer justiça e exercer o juízo é mais aceitável ao Senhor",
       "feedbackCorrect": "Fazer justiça e juízo é mais aceitável.",
       "feedbackWrong": {
-        "b": "Sacrifícios são o contraste inferior.",
-        "c": "Orgulho é pecado em 21:4."
+        "b": "Orgulho é pecado em 21:4.",
+        "c": "Sacrifícios são o contraste inferior."
       },
       "hint": "Início do versículo.",
       "learningObjective": "Identificar o que Deus prefere.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "À abundância"
+          "text": "Só à pobreza"
         },
         {
           "id": "b",
-          "text": "Só à pobreza"
+          "text": "À abundância"
         },
         {
           "id": "c",
@@ -260,12 +260,12 @@
           "text": "Ao laço mortal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Os planos do diligente levam à abundância",
       "feedbackCorrect": "Os planos do diligente levam à abundância.",
       "feedbackWrong": {
-        "b": "Pobreza é da pressa.",
+        "a": "Pobreza é da pressa.",
         "c": "Ruína é dos ímpios em 21:7.",
         "d": "Laço é de 21:6."
       },
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "corações"
+          "text": "ribeiros"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "ribeiros"
+          "text": "corações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor sonda os corações",
       "feedbackCorrect": "O Senhor sonda os corações.",
       "feedbackWrong": {
-        "b": "Sacrifícios aparecem em 21:3.",
-        "c": "Ribeiros são a imagem de 21:1."
+        "a": "Ribeiros são a imagem de 21:1.",
+        "b": "Sacrifícios aparecem em 21:3."
       },
       "hint": "Objeto de sonda.",
       "learningObjective": "Lembrar o que Deus sonda.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "false": "Releia 21:5: os planos do diligente levam à abundância."
       },
-      "hint": "Compare diligência e pressa.",
+      "hint": "O outro polo da frase é a pobreza.",
       "learningObjective": "Compreender diligência e pressa.",
       "evidence": [
         "Provérbios 21:5"
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "abundância"
+          "text": "planos"
         },
         {
           "id": "c",
-          "text": "planos"
+          "text": "abundância"
         }
       ],
       "correctOptionId": "a",
@@ -474,10 +474,10 @@
       "evidenceSpan": "mas a pressa exagerada resulta apenas em pobreza",
       "feedbackCorrect": "\"Mas\" introduz a pressa e a pobreza.",
       "feedbackWrong": {
-        "b": "Abundância é da diligência.",
-        "c": "Planos são do diligente."
+        "b": "Planos são do diligente.",
+        "c": "Abundância é da diligência."
       },
-      "hint": "Palavra curta no meio.",
+      "hint": "Compare a abundância com a pobreza.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 21:5"
@@ -498,19 +498,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Justiça e juízo pesam mais que sacrifícios"
+          "text": "Justiça vale mais que rito"
         },
         {
           "id": "b",
-          "text": "Sacrifício basta sem justiça"
-        },
-        {
-          "id": "c",
           "text": "Deus rejeita todo juízo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Ritual substitui a vida reta"
+        },
+        {
+          "id": "d",
+          "text": "Sacrifício basta sem justiça"
         }
       ],
       "correctOptionId": "a",
@@ -518,11 +518,11 @@
       "evidenceSpan": "é mais aceitável ao Senhor do que oferecer sacrifícios",
       "feedbackCorrect": "Justiça e juízo são mais aceitáveis que sacrifícios.",
       "feedbackWrong": {
-        "b": "Há prioridade clara.",
-        "c": "Juízo é valorizado.",
-        "d": "O texto inverte essa lógica."
+        "b": "Juízo é valorizado.",
+        "c": "O texto inverte essa lógica.",
+        "d": "Há prioridade clara."
       },
-      "hint": "Compare as duas metades.",
+      "hint": "Repare na justiça diante do sacrifício.",
       "learningObjective": "Relacionar justiça e ritual.",
       "evidence": [
         "Provérbios 21:3"
@@ -590,26 +590,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Diligente"
         },
         {
           "id": "b",
-          "text": "ímpio"
+          "text": "Ímpio"
         },
         {
           "id": "c",
-          "text": "diligente"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "na mão do Senhor",
       "feedbackCorrect": "Está na mão do Senhor.",
       "feedbackWrong": {
-        "b": "Não é do ímpio.",
-        "c": "Diligente aparece em 21:5."
+        "a": "Diligente aparece em 21:5.",
+        "b": "Não é do ímpio."
       },
-      "hint": "Palavra após \"mão do\".",
+      "hint": "Note quem inclina o coração do rei.",
       "learningObjective": "Lembrar de quem é a mão.",
       "evidence": [
         "Provérbios 21:1"
@@ -642,11 +642,11 @@
         },
         {
           "id": "b",
-          "text": "Sacrifício acima de tudo"
+          "text": "Juízo sem valor"
         },
         {
           "id": "c",
-          "text": "Juízo sem valor"
+          "text": "Sacrifício acima de tudo"
         }
       ],
       "correctOptionId": "a",
@@ -654,8 +654,8 @@
       "evidenceSpan": "Fazer justiça e exercer o juízo é mais aceitável ao Senhor",
       "feedbackCorrect": "Justiça prática une Provérbios e Miqueias.",
       "feedbackWrong": {
-        "b": "Sacrifício é relativizado.",
-        "c": "Juízo é valorizado."
+        "b": "Juízo é valorizado.",
+        "c": "Sacrifício é relativizado."
       },
       "hint": "Compare o pedido de justiça.",
       "learningObjective": "Cruzar justiça prática.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mão do Senhor"
+          "text": "águas"
         },
         {
           "id": "b",
-          "text": "ribeiros"
+          "text": "mão do Senhor"
         },
         {
           "id": "c",
-          "text": "águas"
+          "text": "ribeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "na mão do Senhor",
       "feedbackCorrect": "O coração do rei está na mão do Senhor.",
       "feedbackWrong": {
-        "b": "Ribeiros é a imagem comparativa.",
-        "c": "Águas completa a imagem."
+        "a": "Águas completa a imagem.",
+        "c": "Ribeiros é a imagem comparativa."
       },
       "hint": "Onde está o coração.",
       "learningObjective": "Sustentar o governo divino.",
@@ -754,19 +754,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus governa o poderoso; justiça pesa mais que ritual"
+          "text": "Deus governa; justiça vence o ritual"
         },
         {
           "id": "b",
-          "text": "O rei controla o próprio coração sozinho"
+          "text": "Pressa é o caminho da abundância"
         },
         {
           "id": "c",
-          "text": "Sacrifício basta sem justiça"
+          "text": "O rei controla o próprio coração sozinho"
         },
         {
           "id": "d",
-          "text": "Pressa é o caminho da abundância"
+          "text": "Sacrifício basta sem justiça"
         }
       ],
       "correctOptionId": "a",
@@ -774,9 +774,9 @@
       "evidenceSpan": "o coração do rei na mão do Senhor",
       "feedbackCorrect": "Governo divino, justiça e diligência percorrem o trecho.",
       "feedbackWrong": {
-        "b": "21:1 põe o coração na mão de Deus.",
-        "c": "21:3 prefere justiça.",
-        "d": "21:5 liga pressa à pobreza."
+        "b": "21:5 liga pressa à pobreza.",
+        "c": "21:1 põe o coração na mão de Deus.",
+        "d": "21:3 prefere justiça."
       },
       "hint": "Una rei, justiça e diligência.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -846,24 +846,24 @@
       "options": [
         {
           "id": "a",
-          "text": "reta"
-        },
-        {
-          "id": "b",
           "text": "tortuosa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mortal"
+        },
+        {
+          "id": "c",
+          "text": "reta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a ação do íntegro é reta",
       "feedbackCorrect": "A ação do íntegro é reta.",
       "feedbackWrong": {
-        "b": "Tortuoso é o caminho do outro.",
-        "c": "Laço mortal é de 21:6."
+        "a": "Tortuoso é o caminho do outro.",
+        "b": "Laço mortal é de 21:6."
       },
       "hint": "Predicado após \"é\".",
       "learningObjective": "Lembrar a ação do íntegro.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor vê o coração"
+          "text": "Corações sem sonda"
         },
         {
           "id": "b",
-          "text": "Aparência basta"
+          "text": "Senhor vê o coração"
         },
         {
           "id": "c",
-          "text": "Corações sem sonda"
+          "text": "Aparência basta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor sonda os corações",
       "feedbackCorrect": "Sondar e ver o coração se encontram.",
       "feedbackWrong": {
-        "b": "O Senhor vai além da aparência.",
-        "c": "Há sondagem explícita."
+        "a": "Há sondagem explícita.",
+        "c": "O Senhor vai além da aparência."
       },
       "hint": "Compare o olhar de Deus ao coração.",
       "learningObjective": "Ligar a sonda dos corações.",

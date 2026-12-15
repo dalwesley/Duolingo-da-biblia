@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "essa morrerá"
+          "text": "Me pertencem"
         },
         {
           "id": "b",
-          "text": "alma do pai"
+          "text": "essa morrerá"
         },
         {
           "id": "c",
-          "text": "Me pertencem"
+          "text": "alma do pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "A alma que pecar, essa morrerá.",
       "feedbackWrong": {
-        "b": "É comparação de posse, não o resultado do pecado.",
-        "c": "Afirma a posse de Deus, não o destino de quem peca."
+        "a": "Afirma a posse de Deus, não o destino de quem peca.",
+        "c": "É comparação de posse, não o resultado do pecado."
       },
       "hint": "Leia o fim do versículo sobre quem peca.",
       "learningObjective": "Identificar o destino da alma que peca.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Esse justo certamente viverá"
-        },
-        {
-          "id": "b",
           "text": "Os filhos pagarão por ele"
         },
         {
+          "id": "b",
+          "text": "Só o pai dele será julgado"
+        },
+        {
           "id": "c",
-          "text": "Ele deve repetir o provérbio antigo"
+          "text": "Esse justo certamente viverá"
         },
         {
           "id": "d",
-          "text": "Só o pai dele será julgado"
+          "text": "Ele deve repetir o provérbio antigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esse justo certamente viverá",
       "feedbackCorrect": "O justo que procede retamente certamente viverá.",
       "feedbackWrong": {
-        "b": "O capítulo afirma responsabilidade pessoal.",
-        "c": "O provérbio é cancelado.",
-        "d": "Cada alma responde por si."
+        "a": "O capítulo afirma responsabilidade pessoal.",
+        "b": "Cada alma responde por si.",
+        "d": "O provérbio é cancelado."
       },
       "hint": "Leia a conclusão do retrato do justo.",
       "learningObjective": "Reconhecer o destino do justo.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece pela posse; o pecar e morrer fecha."
       },
-      "hint": "Siga posse, comparação e resultado.",
+      "hint": "Tanto a alma do pai quanto a do filho é dele; quem peca morre.",
       "learningObjective": "Reconhecer a ordem do versículo.",
       "evidence": [
         "Ezequiel 18:4"
@@ -374,23 +374,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Responsabilidade pessoal"
+          "text": "Sarmento no fogo"
         },
         {
           "id": "b",
-          "text": "Águia no Líbano"
+          "text": "Responsabilidade pessoal"
         },
         {
           "id": "c",
-          "text": "Sarmento no fogo"
+          "text": "Águia no Líbano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "A alma que peca morre: núcleo da responsabilidade pessoal.",
       "feedbackWrong": {
-        "b": "É de outra cena.",
+        "a": "É de outra cena.",
         "c": "É de outra cena."
       },
       "hint": "Una o versículo ao cancelamento do provérbio.",
@@ -489,28 +489,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O provérbio dos pais é substituído pela responsabilidade pessoal"
+          "text": "O provérbio continua como regra de juízo"
         },
         {
           "id": "b",
-          "text": "Os filhos sempre pagam o que os pais comeram"
+          "text": "O ditado cede à responsabilidade pessoal"
         },
         {
           "id": "c",
-          "text": "O provérbio continua como regra de juízo"
+          "text": "Os filhos sempre pagam o que os pais comeram"
         },
         {
           "id": "d",
           "text": "Só o pai responde; o filho fica isento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Os pais comeram uvas verdes",
       "feedbackCorrect": "O ditado é cancelado; cada alma responde por si.",
       "feedbackWrong": {
-        "b": "É exatamente o que Deus rejeita.",
-        "c": "Ele manda nunca mais dizê-lo.",
+        "a": "Ele manda nunca mais dizê-lo.",
+        "c": "É exatamente o que Deus rejeita.",
         "d": "Pai e filho: cada alma é julgada."
       },
       "hint": "Una o ditado ao destino da alma que peca.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Comece no provérbio; feche na vida do justo."
       },
-      "hint": "Pense em ditado, alma e justo.",
+      "hint": "As uvas verdes dos pais não embotam mais os dentes dos filhos.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": [
         "Ezequiel 18:2",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "provérbio"
+          "text": "júbilo"
         },
         {
           "id": "b",
@@ -594,16 +594,16 @@
         },
         {
           "id": "c",
-          "text": "júbilo"
+          "text": "provérbio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nunca mais direis este provérbio em Israel",
       "feedbackCorrect": "O que é cancelado é o provérbio.",
       "feedbackWrong": {
-        "b": "Não é estatuto: é provérbio.",
-        "c": "Não é júbilo: é provérbio."
+        "a": "Não é júbilo: é provérbio.",
+        "b": "Não é estatuto: é provérbio."
       },
       "hint": "Veja o substantivo depois de este.",
       "learningObjective": "Lembrar o objeto cancelado.",
@@ -638,11 +638,11 @@
         },
         {
           "id": "b",
-          "text": "Águia leva o cedro"
+          "text": "Manto cobre a nudez"
         },
         {
           "id": "c",
-          "text": "Manto cobre a nudez"
+          "text": "Águia leva o cedro"
         }
       ],
       "correctOptionId": "a",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "certamente viverá"
+          "text": "Senhor Deus"
         },
         {
           "id": "b",
-          "text": "meus estatutos"
+          "text": "certamente viverá"
         },
         {
           "id": "c",
-          "text": "Senhor Deus"
+          "text": "meus estatutos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esse justo certamente viverá",
       "feedbackCorrect": "O destino anunciado é certamente viverá.",
       "feedbackWrong": {
-        "b": "É o caminho do justo, não o destino em si.",
-        "c": "É quem fala; o destino é viverá."
+        "a": "É quem fala; o destino é viverá.",
+        "c": "É o caminho do justo, não o destino em si."
       },
       "hint": "Procure o fim do anúncio sobre o justo.",
       "learningObjective": "Tocar o trecho da vida do justo.",
@@ -753,7 +753,7 @@
         },
         {
           "id": "b",
-          "text": "Os filhos sempre carregam a iniquidade dos pais"
+          "text": "A justiça é só sentimento, sem obras concretas"
         },
         {
           "id": "c",
@@ -761,7 +761,7 @@
         },
         {
           "id": "d",
-          "text": "A justiça é só sentimento, sem obras concretas"
+          "text": "Os filhos sempre carregam a iniquidade dos pais"
         }
       ],
       "correctOptionId": "a",
@@ -769,9 +769,9 @@
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "Responsabilidade pessoal e destino conforme o caminho.",
       "feedbackWrong": {
-        "b": "O provérbio é cancelado.",
+        "b": "Há lista de obras no retrato do justo.",
         "c": "O justo é descrito por ações concretas.",
-        "d": "Há lista de obras no retrato do justo."
+        "d": "O provérbio é cancelado."
       },
       "hint": "Una o cancelamento do ditado ao destino da alma.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece no provérbio; feche no justo que vive."
       },
-      "hint": "Pense em ditado, alma e justo.",
+      "hint": "Compare o dito rejeitado com o destino de quem pratica o que é reto.",
       "learningObjective": "Encadear a lógica da responsabilidade.",
       "evidence": [
         "Ezequiel 18:2",
@@ -846,23 +846,23 @@
       "options": [
         {
           "id": "a",
-          "text": "justo"
+          "text": "rebelde"
         },
         {
           "id": "b",
-          "text": "rebelde"
+          "text": "justo"
         },
         {
           "id": "c",
           "text": "estranho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Se o homem é justo e exerce o juízo e a justiça",
       "feedbackCorrect": "O termo que abre o retrato é justo.",
       "feedbackWrong": {
-        "b": "Não é rebelde: é justo.",
+        "a": "Não é rebelde: é justo.",
         "c": "Não é estranho: é justo."
       },
       "hint": "Veja o adjetivo depois de o homem é.",

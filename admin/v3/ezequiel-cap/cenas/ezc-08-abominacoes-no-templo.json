@@ -199,24 +199,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Setenta homens"
+          "text": "filho de Safã"
         },
         {
           "id": "b",
-          "text": "nuvem de incenso"
+          "text": "Setenta homens"
         },
         {
           "id": "c",
-          "text": "filho de Safã"
+          "text": "nuvem de incenso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Setenta homens dos anciãos da casa de Israel",
       "feedbackCorrect": "Eram setenta homens dos anciãos diante das imagens.",
       "feedbackWrong": {
-        "b": "A nuvem descreve o aroma, não quem estava em pé.",
-        "c": "Jaazanias é um deles, não o grupo inteiro pedido."
+        "a": "Jaazanias é um deles, não o grupo inteiro pedido.",
+        "c": "A nuvem descreve o aroma, não quem estava em pé."
       },
       "hint": "Procure o número no início do versículo.",
       "learningObjective": "Identificar quem pratica o culto idólatra.",
@@ -239,29 +239,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Répteis, bestas abomináveis e ídolos"
-        },
-        {
-          "id": "b",
-          "text": "Somente estrelas e anjos"
-        },
-        {
-          "id": "c",
           "text": "Mapas das nações vizinhas"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Cenas da saída do Egito"
+        },
+        {
+          "id": "c",
+          "text": "Répteis, bestas e ídolos"
+        },
+        {
+          "id": "d",
+          "text": "Somente estrelas e anjos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "répteis, bestas abomináveis e todos os ídolos",
       "feedbackCorrect": "O texto lista répteis, bestas e ídolos nas paredes.",
       "feedbackWrong": {
-        "b": "Não são anjos: são répteis, bestas e ídolos.",
-        "c": "Não há mapas no versículo.",
-        "d": "O tema não é o êxodo; são ídolos pintados."
+        "a": "Não há mapas no versículo.",
+        "b": "O tema não é o êxodo; são ídolos pintados.",
+        "d": "Não são anjos: são répteis, bestas e ídolos."
       },
       "hint": "Liste o que o olho de Ezequiel viu nas paredes.",
       "learningObjective": "Reconhecer o conteúdo das pinturas.",
@@ -307,7 +307,7 @@
       "feedbackWrong": {
         "default": "Primeiro a ordem de entrar, depois a entrada e o que viu."
       },
-      "hint": "Siga comando, ação e descoberta.",
+      "hint": "A ordem de entrar leva o olhar às figuras nas paredes.",
       "learningObjective": "Reconhecer a sequência da descoberta.",
       "evidence": [
         "Ezequiel 8:9",
@@ -321,35 +321,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 8:4, a ___ do Deus de Israel estava ali.",
-      "prompt": "Em Ezequiel 8:4, a ___ do Deus de Israel estava ali.",
-      "cue": "Em Ezequiel 8:4, a ___ do Deus de Israel estava ali.",
+      "question": "Em Ezequiel 8:4, a glória que ele tinha ___ na visão anterior.",
+      "prompt": "Em Ezequiel 8:4, a glória que ele tinha ___ na visão anterior.",
+      "cue": "Em Ezequiel 8:4, a glória que ele tinha ___ na visão anterior.",
       "verseRef": "Ezequiel 8:4",
       "passageText": "E a glória do Deus de Israel estava ali, assim como a glória que eu tinha visto no vale.",
-      "template": "E a ___ do Deus de Israel estava ali, assim como a glória que eu tinha visto no vale.",
+      "template": "E a glória do Deus de Israel estava ali, assim como a glória que eu tinha ___ no vale.",
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "visto"
         },
         {
           "id": "b",
-          "text": "sombra"
+          "text": "ouvido"
         },
         {
           "id": "c",
-          "text": "porta"
+          "text": "sonhado"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "a glória do Deus de Israel estava ali",
-      "feedbackCorrect": "A palavra concreta é \"glória\".",
+      "feedbackCorrect": "A palavra concreta é \"visto\".",
       "feedbackWrong": {
-        "b": "Não é sombra: o texto fala da glória.",
-        "c": "A porta é o lugar; o que estava ali é a glória."
+        "b": "Não é ouvido: o texto diz que ele tinha visto.",
+        "c": "Não é sonhado: o texto diz que ele tinha visto."
       },
-      "hint": "Veja o sujeito da frase sobre o Deus de Israel.",
+      "hint": "Note a ação dos olhos na visão anterior.",
       "learningObjective": "Lembrar o que estava presente no templo.",
       "evidence": [
         "Ezequiel 8:4"
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Negam que o Senhor vê"
-        },
-        {
-          "id": "b",
           "text": "Glória ausente do vale"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Buraco na parede"
+        },
+        {
+          "id": "c",
+          "text": "Negam que o Senhor vê"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor não nos vê",
       "feedbackCorrect": "A frase deles resume o contexto: agem nas trevas como se Deus não visse.",
       "feedbackWrong": {
-        "b": "A glória estava ali; não está ausente neste ponto.",
-        "c": "O buraco é o meio da descoberta, não a ponte do contexto."
+        "a": "A glória estava ali; não está ausente neste ponto.",
+        "b": "O buraco é o meio da descoberta, não a ponte do contexto."
       },
       "hint": "Compare a fala dos anciãos com o tema da cena.",
       "learningObjective": "Ligar a fala dos anciãos ao culto nas trevas.",
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "abominações"
         },
         {
           "id": "b",
@@ -461,18 +461,18 @@
         },
         {
           "id": "c",
-          "text": "abominações"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que eu me afaste do meu santuário",
       "feedbackCorrect": "\"Para que\" marca o propósito: o afastamento.",
       "feedbackWrong": {
-        "b": "É o lugar do afastamento, não o marcador.",
-        "c": "É o conteúdo da prática, não o marcador de propósito."
+        "a": "É o conteúdo da prática, não o marcador de propósito.",
+        "b": "É o lugar do afastamento, não o marcador."
       },
-      "hint": "Procure a expressão de finalidade.",
+      "hint": "Repare na finalidade que explica o afastamento.",
       "learningObjective": "Tocar o marcador de propósito.",
       "evidence": [
         "Ezequiel 8:6"
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória está presente, mas eles dizem que o Senhor não vê"
-        },
-        {
-          "id": "b",
           "text": "A glória partiu e por isso eles têm razão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só os estrangeiros estão no templo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Não há ídolos; só há nuvem"
+        },
+        {
+          "id": "d",
+          "text": "A glória está, mas dizem que Deus não vê"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a glória do Deus de Israel estava ali",
       "feedbackCorrect": "A presença da glória contradiz a mentira de que o Senhor não vê.",
       "feedbackWrong": {
-        "b": "A glória estava ali; eles não têm razão.",
-        "c": "Os anciãos de Israel estão no centro da cena.",
-        "d": "Há ídolos pintados e incenso."
+        "a": "A glória estava ali; eles não têm razão.",
+        "b": "Os anciãos de Israel estão no centro da cena.",
+        "c": "Há ídolos pintados e incenso."
       },
       "hint": "Compare a presença da glória com a fala nas trevas.",
       "learningObjective": "Relacionar presença divina e mentira dos anciãos.",
@@ -584,26 +584,26 @@
       "options": [
         {
           "id": "a",
-          "text": "afaste"
+          "text": "alegre"
         },
         {
           "id": "b",
-          "text": "aproxime"
+          "text": "afaste"
         },
         {
           "id": "c",
-          "text": "alegre"
+          "text": "aproxime"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que eu me afaste do meu santuário",
       "feedbackCorrect": "A ação de propósito é \"afaste\".",
       "feedbackWrong": {
-        "b": "O texto fala de afastamento, não aproximação.",
-        "c": "Não há alegria: o efeito é o afastamento."
+        "a": "Não há alegria: o efeito é o afastamento.",
+        "c": "O texto fala de afastamento, não aproximação."
       },
-      "hint": "Veja o verbo depois de \"para que eu me\".",
+      "hint": "Note a ação de se distanciar do lugar santo.",
       "learningObjective": "Lembrar a ação ligada ao propósito.",
       "evidence": [
         "Ezequiel 8:6"
@@ -631,23 +631,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Dizem que Deus não vê"
+          "text": "Glória no vale"
         },
         {
           "id": "b",
-          "text": "Glória no vale"
+          "text": "Dizem que Deus não vê"
         },
         {
           "id": "c",
           "text": "Buraco na parede"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor não nos vê",
       "feedbackCorrect": "Nos dois textos, pessoas afirmam que Deus não vê — e o texto as confronta.",
       "feedbackWrong": {
-        "b": "A glória no vale não é o elo com Salmos 94.",
+        "a": "A glória no vale não é o elo com Salmos 94.",
         "c": "O buraco é só o meio da visão."
       },
       "hint": "Compare a fala sobre Deus não ver.",
@@ -706,7 +706,7 @@
       "options": [
         {
           "id": "a",
-          "text": "não nos vê"
+          "text": "anciãos"
         },
         {
           "id": "b",
@@ -714,16 +714,16 @@
         },
         {
           "id": "c",
-          "text": "anciãos"
+          "text": "não nos vê"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O Senhor não nos vê",
       "feedbackCorrect": "A frase \"não nos vê\" é o núcleo da mentira que o texto expõe.",
       "feedbackWrong": {
-        "b": "É o lugar da prática, não a mentira sobre Deus.",
-        "c": "São os agentes; a mentira é a frase sobre ver."
+        "a": "São os agentes; a mentira é a frase sobre ver.",
+        "b": "É o lugar da prática, não a mentira sobre Deus."
       },
       "hint": "Procure a frase que eles dizem sobre o Senhor.",
       "learningObjective": "Tocar a frase que o texto expõe como erro.",
@@ -746,11 +746,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A glória está presente enquanto líderes praticam abominações nas trevas"
+          "text": "A glória já partiu, por isso o culto idólatra é inevitável"
         },
         {
           "id": "b",
-          "text": "A glória já partiu, por isso o culto idólatra é inevitável"
+          "text": "Deus não vê o que acontece nas câmaras"
         },
         {
           "id": "c",
@@ -758,17 +758,17 @@
         },
         {
           "id": "d",
-          "text": "Deus não vê o que acontece nas câmaras"
+          "text": "A glória está presente enquanto líderes praticam abominações nas trevas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "a glória do Deus de Israel estava ali",
       "feedbackCorrect": "A tensão da cena é glória presente e abominações escondidas.",
       "feedbackWrong": {
-        "b": "A glória estava ali.",
-        "c": "Os anciãos de Israel estão no centro.",
-        "d": "A visão prova que Deus vê."
+        "a": "A glória estava ali.",
+        "b": "A visão prova que Deus vê.",
+        "c": "Os anciãos de Israel estão no centro."
       },
       "hint": "Una 8:4 com 8:11–12.",
       "learningObjective": "Escolher a interpretação sustentada pela visão.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece na glória, passe às abominações e feche na mentira."
       },
-      "hint": "Pense em presença, prática e desculpa.",
+      "hint": "A glória ainda no templo não impede as trevas de dizer que ele não vê.",
       "learningObjective": "Encadear o sentido da visão.",
       "evidence": [
         "Ezequiel 8:1",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trevas"
-        },
-        {
-          "id": "b",
           "text": "praças"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "montanhas"
+        },
+        {
+          "id": "c",
+          "text": "trevas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fazem nas trevas, cada um em suas câmaras de imagens",
       "feedbackCorrect": "\"Trevas\" carrega o sentido do culto escondido.",
       "feedbackWrong": {
-        "b": "Não é nas praças: o texto fala das trevas.",
-        "c": "Não são montanhas: são câmaras nas trevas."
+        "a": "Não é nas praças: o texto fala das trevas.",
+        "b": "Não são montanhas: são câmaras nas trevas."
       },
       "hint": "Veja onde eles fazem o que fazem.",
       "learningObjective": "Lembrar o termo do culto escondido.",
@@ -884,23 +884,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Abominações no santuário"
+          "text": "Vento do norte"
         },
         {
           "id": "b",
-          "text": "Vento do norte"
+          "text": "Abominações no santuário"
         },
         {
           "id": "c",
           "text": "Rolo de lamentações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "As grandes abominações que a casa de Israel pratica aqui",
       "feedbackCorrect": "Os dois confrontam práticas detestáveis no lugar que deveria ser santo.",
       "feedbackWrong": {
-        "b": "O vento do norte não é o elo com Jeremias 7.",
+        "a": "O vento do norte não é o elo com Jeremias 7.",
         "c": "O rolo pertence a outra cena."
       },
       "hint": "Compare o tema do templo profanado.",

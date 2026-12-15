@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "caminho"
+          "text": "dor"
         },
         {
           "id": "b",
-          "text": "o Senhor"
+          "text": "caminho"
         },
         {
           "id": "c",
-          "text": "dor"
+          "text": "o Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor me afligiu no dia do furor da sua ira",
       "feedbackCorrect": "Quem aflige é o Senhor, no dia do furor da sua ira.",
       "feedbackWrong": {
-        "a": "\"Caminho\" é onde passam os ouvintes, não quem aflige.",
-        "c": "\"Dor\" é o efeito; quem aflige vem no fim do versículo."
+        "a": "\"Dor\" é o efeito; quem aflige vem no fim do versículo.",
+        "b": "\"Caminho\" é onde passam os ouvintes, não quem aflige."
       },
       "hint": "Procure o sujeito da aflição no fim do versículo.",
       "learningObjective": "Identificar quem afligiu a cidade.",
@@ -249,11 +249,11 @@
         },
         {
           "id": "b",
-          "text": "Novos muros já reconstruídos"
+          "text": "Aliados fiéis entre os vizinhos"
         },
         {
           "id": "c",
-          "text": "Aliados fiéis entre os vizinhos"
+          "text": "Novos muros já reconstruídos"
         },
         {
           "id": "d",
@@ -265,8 +265,8 @@
       "evidenceSpan": "mas não há quem a console",
       "feedbackCorrect": "Sião estende as mãos, mas não há quem a console.",
       "feedbackWrong": {
-        "b": "O texto não fala de muros reconstruídos aqui.",
-        "c": "Os vizinhos se tornaram inimigos, não aliados.",
+        "b": "Os vizinhos se tornaram inimigos, não aliados.",
+        "c": "O texto não fala de muros reconstruídos aqui.",
         "d": "O versículo não menciona profetas."
       },
       "hint": "Leia o contraste após \"estende as mãos\".",
@@ -339,22 +339,22 @@
         },
         {
           "id": "b",
-          "text": "consolador"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "consolador"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o consolador que devia restaurar minhas forças se afastou de mim",
       "feedbackCorrect": "O consolador que deveria restaurar as forças se afastou.",
       "feedbackWrong": {
         "a": "O inimigo prevaleceu; quem se afastou é o consolador.",
-        "c": "\"Povo\" não é quem se afastou em 1:16."
+        "b": "\"Povo\" não é quem se afastou em 1:16."
       },
-      "hint": "Procure quem deveria restaurar as forças.",
+      "hint": "Repare no choro e nas águas dos olhos.",
       "learningObjective": "Lembrar a ausência do consolador.",
       "evidence": [
         "Lamentações 1:16"
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Confissão na disciplina"
+          "text": "Negação da culpa"
         },
         {
           "id": "b",
-          "text": "Negação da culpa"
+          "text": "Confissão na disciplina"
         },
         {
           "id": "c",
           "text": "Culpa só dos vizinhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Justo é o Senhor, pois me rebelei contra a sua palavra",
       "feedbackCorrect": "A confissão une justiça do Senhor e rebelião da cidade.",
       "feedbackWrong": {
-        "b": "O texto confessa a rebelião, não a nega.",
+        "a": "O texto confessa a rebelião, não a nega.",
         "c": "A culpa confessada é a própria rebelião."
       },
       "hint": "Veja o que a cidade admite após chamar o Senhor de justo.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justo"
+          "text": "cativeiro"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "Justo"
         },
         {
           "id": "c",
-          "text": "cativeiro"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Justo é o Senhor, pois me rebelei",
       "feedbackCorrect": "\"Pois\" introduz a causa: a rebelião explica a justiça confessada.",
       "feedbackWrong": {
-        "a": "\"Justo\" é o atributo; a ligação causal vem depois.",
-        "c": "\"Cativeiro\" é o resultado final, não o marcador."
+        "a": "\"Cativeiro\" é o resultado final, não o marcador.",
+        "b": "\"Justo\" é o atributo; a ligação causal vem depois."
       },
       "hint": "Procure a palavra curta entre as duas cláusulas.",
       "learningObjective": "Reconhecer o marcador de causa em 1:18.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "A dor prova que o Senhor age sem justiça"
+          "text": "A justiça do Senhor não se relaciona com a dor"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "A justiça do Senhor não se relaciona com a dor"
+          "text": "A dor prova que o Senhor age sem justiça"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Justo é o Senhor, pois me rebelei contra a sua palavra",
       "feedbackCorrect": "A confissão une justiça divina e rebelião humana.",
       "feedbackWrong": {
-        "b": "O texto afirma que o Senhor é justo.",
+        "b": "O \"pois\" liga justiça e rebelião.",
         "c": "Ela admite rebelião, não inocência.",
-        "d": "O \"pois\" liga justiça e rebelião."
+        "d": "O texto afirma que o Senhor é justo."
       },
       "hint": "Leia a razão após \"Justo é o Senhor\".",
       "learningObjective": "Relacionar justiça, rebelião e dor.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "todos os povos"
+          "text": "minha dor"
         },
         {
           "id": "b",
@@ -720,7 +720,7 @@
         },
         {
           "id": "c",
-          "text": "minha dor"
+          "text": "todos os povos"
         }
       ],
       "correctOptionId": "b",
@@ -728,8 +728,8 @@
       "evidenceSpan": "pois me rebelei contra a sua palavra",
       "feedbackCorrect": "\"Me rebelei\" é a confissão que sustenta a leitura.",
       "feedbackWrong": {
-        "a": "\"Todos os povos\" são os ouvintes, não a culpa.",
-        "c": "\"Minha dor\" é o efeito; a culpa está na rebelião."
+        "a": "\"Minha dor\" é o efeito; a culpa está na rebelião.",
+        "c": "\"Todos os povos\" são os ouvintes, não a culpa."
       },
       "hint": "Procure o verbo da confissão após \"pois\".",
       "learningObjective": "Sustentar com o texto a confissão de culpa.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A cidade confessa justiça do Senhor e a própria rebelião"
+          "text": "Há consolador perto e a dor já passou"
         },
         {
           "id": "b",
-          "text": "A cidade se declara inocente diante dos inimigos"
+          "text": "A cidade confessa justiça do Senhor e a própria rebelião"
         },
         {
           "id": "c",
@@ -764,17 +764,17 @@
         },
         {
           "id": "d",
-          "text": "Há consolador perto e a dor já passou"
+          "text": "A cidade se declara inocente diante dos inimigos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Justo é o Senhor, pois me rebelei contra a sua palavra",
       "feedbackCorrect": "O trecho fecha com confissão: justo é o Senhor; ela se rebelou.",
       "feedbackWrong": {
-        "b": "Ela admite rebelião, não inocência.",
+        "a": "1:16–17 diz que o consolador se afastou.",
         "c": "O \"pois\" liga a disciplina à rebelião.",
-        "d": "1:16–17 diz que o consolador se afastou."
+        "d": "Ela admite rebelião, não inocência."
       },
       "hint": "Compare cada opção com o fim de 1:18.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -848,22 +848,22 @@
         },
         {
           "id": "b",
-          "text": "Justo"
+          "text": "Ausente"
         },
         {
           "id": "c",
-          "text": "Ausente"
+          "text": "Justo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Justo é o Senhor, pois me rebelei contra a sua palavra",
       "feedbackCorrect": "A confissão começa: Justo é o Senhor.",
       "feedbackWrong": {
         "a": "O texto não chama o Senhor de cruel.",
-        "c": "O texto afirma justiça, não ausência."
+        "b": "O texto afirma justiça, não ausência."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "A rebelião contra a palavra explica o título.",
       "learningObjective": "Lembrar o termo teológico da confissão.",
       "evidence": [
         "Lamentações 1:18"
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus é justo e reto"
+          "text": "Deus ignora a culpa"
         },
         {
           "id": "b",
-          "text": "Deus age ao acaso"
+          "text": "Deus é justo e reto"
         },
         {
           "id": "c",
-          "text": "Deus ignora a culpa"
+          "text": "Deus age ao acaso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Justo é o Senhor",
       "feedbackCorrect": "Nos dois textos, o Senhor é justo e reto.",
       "feedbackWrong": {
-        "b": "Ambos afirmam justiça, não acaso.",
-        "c": "A justiça divina enfrenta a culpa confessada."
+        "a": "A justiça divina enfrenta a culpa confessada.",
+        "c": "Ambos afirmam justiça, não acaso."
       },
       "hint": "Compare o atributo de Deus nos dois trechos.",
       "learningObjective": "Ligar a confissão ao Deus justo da Torá.",

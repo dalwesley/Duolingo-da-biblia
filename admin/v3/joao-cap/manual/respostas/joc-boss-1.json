@@ -215,21 +215,21 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em João 2:3, o que tinha acabado na festa?",
+      "question": "Em João 2:3, que palavra diz o estado do vinho na festa?",
       "verseRef": "João 2:3",
       "options": [
-        { "id": "a", "text": "pão" },
-        { "id": "b", "text": "vinho" },
-        { "id": "c", "text": "azeite" }
+        { "id": "a", "text": "comprado" },
+        { "id": "b", "text": "acabado" },
+        { "id": "c", "text": "derramado" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "tendo acabado o vinho",
-      "feedbackCorrect": "A mãe avisa Jesus que o vinho acabou. Esse é o problema da festa.",
+      "feedbackCorrect": "A palavra é acabado: o vinho da festa tinha se esgotado.",
       "feedbackWrong": {
-        "a": "O versículo não fala de pão. O que acabou é outra coisa.",
-        "c": "Não é azeite. A mãe nomeia a bebida que faltou na festa."
+        "a": "Comprado caberia na gramática, mas o texto diz outro estado.",
+        "c": "Derramado não é o que o versículo afirma. O estado é outro."
       },
-      "hint": "A mãe diz a Jesus o que eles não têm mais.",
+      "hint": "O particípio marca o estado da bebida na fala da mãe.",
       "learningObjective": "Lembrar o que faltou no casamento em Caná.",
       "evidence": ["João 2:3"]
     },
@@ -549,15 +549,15 @@
       "question": "Em João 1:41, que título André diz que eles já encontraram?",
       "verseRef": "João 1:41",
       "options": [
-        { "id": "a", "text": "rei" },
+        { "id": "a", "text": "Rei" },
         { "id": "b", "text": "Messias" },
-        { "id": "c", "text": "profeta" }
+        { "id": "c", "text": "Profeta" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Já encontramos o Messias",
       "feedbackCorrect": "André nomeia o Messias, e o texto explica que esse título é o Cristo.",
       "feedbackWrong": {
-        "a": "André não diz rei. O título que ele anuncia é outro.",
+        "a": "André não diz Rei. O título que ele anuncia é outro.",
         "c": "Profeta não é a palavra de André neste versículo."
       },
       "hint": "Veja o título antes do parêntese que traduz.",

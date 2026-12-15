@@ -176,23 +176,23 @@
       "options": [
         {
           "id": "a",
-          "text": "doze"
+          "text": "duas"
         },
         {
           "id": "b",
-          "text": "duas"
+          "text": "doze"
         },
         {
           "id": "c",
           "text": "efa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cozerás doze pães",
       "feedbackCorrect": "Doze pães, um para cada tribo.",
       "feedbackWrong": {
-        "b": "\"Duas\" fala da medida.",
+        "a": "\"Duas\" fala da medida.",
         "c": "Efa é a medida de farinha."
       },
       "hint": "Veja o número ligado aos pães.",
@@ -220,11 +220,11 @@
         },
         {
           "id": "b",
-          "text": "Em uma pilha só de doze"
+          "text": "Em três fileiras de quatro"
         },
         {
           "id": "c",
-          "text": "Em três fileiras de quatro"
+          "text": "Em uma pilha só de doze"
         },
         {
           "id": "d",
@@ -236,8 +236,8 @@
       "evidenceSpan": "seis em cada fileira",
       "feedbackCorrect": "Duas fileiras, seis em cada.",
       "feedbackWrong": {
-        "b": "O verso fala de fileiras.",
-        "c": "São duas fileiras.",
+        "b": "São duas fileiras.",
+        "c": "O verso fala de fileiras.",
         "d": "Eles ficam sobre a mesa."
       },
       "hint": "Veja quantos pães ia em cada fileira.",
@@ -358,20 +358,20 @@
         },
         {
           "id": "b",
-          "text": "Também o pão é renovado a cada sábado"
+          "text": "A mesa fica vazia depois da festa"
         },
         {
           "id": "c",
-          "text": "A mesa fica vazia depois da festa"
+          "text": "Também o pão é renovado a cada sábado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A cada sábado, Arão os disporá",
       "feedbackCorrect": "Luz e pão contínuos diante do Senhor.",
       "feedbackWrong": {
         "a": "O pão é posto de novo.",
-        "c": "A mesa não fica vazia."
+        "b": "A mesa não fica vazia."
       },
       "hint": "Veja o dia em que Arão dispõe o pão.",
       "learningObjective": "Ligar o versículo ao seu contexto (24:8).",
@@ -429,24 +429,24 @@
       "options": [
         {
           "id": "a",
-          "text": "incenso"
-        },
-        {
-          "id": "b",
           "text": "pão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fileira"
+        },
+        {
+          "id": "c",
+          "text": "incenso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "colocarás incenso puro",
       "feedbackCorrect": "O incenso acompanhava os pães.",
       "feedbackWrong": {
-        "b": "O pão é o que está na fileira.",
-        "c": "A fileira é o lugar."
+        "a": "O pão é o que está na fileira.",
+        "b": "A fileira é o lugar."
       },
       "hint": "Veja o que sobe como cheiro diante de Deus.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (24:7).",
@@ -469,7 +469,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Para a lâmpada ficar acesa sempre"
+          "text": "Para temperar os pães da mesa"
         },
         {
           "id": "b",
@@ -477,20 +477,20 @@
         },
         {
           "id": "c",
-          "text": "Para temperar os pães da mesa"
+          "text": "Para a lâmpada ficar acesa sempre"
         },
         {
           "id": "d",
           "text": "Para vender aos povos vizinhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a fim de que haja lâmpada acesa continuamente",
       "feedbackCorrect": "A luz não podia se apagar.",
       "feedbackWrong": {
+        "a": "O azeite não é para os pães.",
         "b": "Não há reis aqui.",
-        "c": "O azeite não é para os pães.",
         "d": "Não há venda."
       },
       "hint": "Veja o que não podia se apagar.",
@@ -559,7 +559,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Arão"
+          "text": "Josué"
         },
         {
           "id": "b",
@@ -567,16 +567,16 @@
         },
         {
           "id": "c",
-          "text": "Josué"
+          "text": "Arão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E será de Arão e de seus filhos",
       "feedbackCorrect": "Os sacerdotes comiam o pão santo.",
       "feedbackWrong": {
-        "b": "Moisés não é o sacerdote.",
-        "c": "Josué não aparece."
+        "a": "Josué não aparece.",
+        "b": "Moisés não é o sacerdote."
       },
       "hint": "Pense em quem dispõe o pão a cada sábado.",
       "learningObjective": "Lembrar a palavra exata do versículo (24:9).",
@@ -607,24 +607,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pão que perece logo"
-        },
-        {
-          "id": "b",
           "text": "Jesus, o pão da vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fome que nunca acaba"
+        },
+        {
+          "id": "c",
+          "text": "Pão que perece logo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cozerás doze pães",
       "feedbackCorrect": "Jesus se apresenta como o pão que sacia de verdade.",
       "feedbackWrong": {
-        "a": "Jesus fala de pão que não perece.",
-        "c": "Jesus promete que não terá fome."
+        "b": "Jesus promete que não terá fome.",
+        "c": "Jesus fala de pão que não perece."
       },
       "hint": "Veja como Jesus chama a si mesmo.",
       "learningObjective": "Ligar o versículo ao seu contexto (24:5).",
@@ -683,24 +683,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tarde"
-        },
-        {
-          "id": "b",
           "text": "tenda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "véu"
+        },
+        {
+          "id": "c",
+          "text": "tarde"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fora do véu do Testemunho",
       "feedbackCorrect": "A lâmpada ardia fora do véu.",
       "feedbackWrong": {
-        "a": "\"Tarde\" é tempo.",
-        "b": "A tenda é o lugar todo."
+        "a": "A tenda é o lugar todo.",
+        "c": "\"Tarde\" é tempo."
       },
       "hint": "Veja o que cobria o Testemunho.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (24:3).",
@@ -723,11 +723,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A luz servia só nas festas anuais"
+          "text": "O cuidado diante de Deus é contínuo"
         },
         {
           "id": "b",
-          "text": "O cuidado diante de Deus é contínuo"
+          "text": "A luz servia só nas festas anuais"
         },
         {
           "id": "c",
@@ -738,12 +738,12 @@
           "text": "A luz era acesa para os vizinhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "diante do Senhor, continuamente",
       "feedbackCorrect": "O serviço diante de Deus não tem pausa.",
       "feedbackWrong": {
-        "a": "A luz é contínua.",
+        "b": "A luz é contínua.",
         "c": "Arão cuida delas.",
         "d": "A luz é perante o Senhor."
       },
@@ -813,23 +813,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pequena"
+          "text": "memorial"
         },
         {
           "id": "b",
-          "text": "memorial"
+          "text": "pequena"
         },
         {
           "id": "c",
           "text": "dobrada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porção memorial para o pão",
       "feedbackCorrect": "O incenso lembrava a oferta diante de Deus.",
       "feedbackWrong": {
-        "a": "O tamanho não é o assunto.",
+        "b": "O tamanho não é o assunto.",
         "c": "Não há porção dobrada."
       },
       "hint": "Veja o que o incenso faz diante do Senhor.",
@@ -861,11 +861,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Luz que se apaga à noite"
+          "text": "Trevas sem nenhuma luz"
         },
         {
           "id": "b",
-          "text": "Trevas sem nenhuma luz"
+          "text": "Luz que se apaga à noite"
         },
         {
           "id": "c",
@@ -877,8 +877,8 @@
       "evidenceSpan": "lâmpada acesa continuamente",
       "feedbackCorrect": "Jesus é a luz que tira das trevas.",
       "feedbackWrong": {
-        "a": "A luz de Jesus não se apaga.",
-        "b": "Jesus tira das trevas."
+        "a": "Jesus tira das trevas.",
+        "b": "A luz de Jesus não se apaga."
       },
       "hint": "Veja o que Jesus diz ser.",
       "learningObjective": "Ligar o versículo ao seu contexto (24:2).",

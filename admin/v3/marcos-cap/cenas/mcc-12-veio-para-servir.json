@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mestre"
-        },
-        {
-          "id": "b",
           "text": "pedir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Tiago e João"
+        },
+        {
+          "id": "c",
+          "text": "Mestre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tiago e João, filhos de Zebedeu, se aproximaram dele",
       "feedbackCorrect": "O versículo nomeia Tiago e João como os dois que se aproximaram de Jesus.",
       "feedbackWrong": {
-        "a": "Essa palavra aparece na fala dirigida a Jesus, não identifica quem se aproximou.",
-        "b": "\"Pedir\" é o que eles querem, não quem se aproximou."
+        "a": "\"Pedir\" é o que eles querem, não quem se aproximou.",
+        "c": "Essa palavra aparece na fala dirigida a Jesus, não identifica quem se aproximou."
       },
       "hint": "Procure os nomes próprios no início do versículo.",
       "learningObjective": "Reconhecer os dois discípulos que fizeram o pedido.",
@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Lugares de destaque ao lado de Jesus em sua glória."
+          "text": "A oportunidade de ensinar no lugar de Jesus."
         },
         {
           "id": "b",
-          "text": "Permissão para deixar de seguir os outros discípulos."
+          "text": "Lugares de destaque ao lado de Jesus em sua glória."
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "A oportunidade de ensinar no lugar de Jesus."
+          "text": "Permissão para deixar de seguir os outros discípulos."
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "na tua glória um à tua direita e o outro à tua esquerda",
       "feedbackCorrect": "Os irmãos pediram posições de honra, uma à direita e outra à esquerda de Jesus.",
       "feedbackWrong": {
-        "b": "Eles não pediram para deixar o grupo; queriam posições de destaque junto de Jesus.",
+        "a": "Eles não pediram para ensinar; pediram lugares de honra.",
         "c": "O pedido não foi por governo sobre as nações, mas por lugares na glória de Jesus.",
-        "d": "Eles não pediram para ensinar; pediram lugares de honra."
+        "d": "Eles não pediram para deixar o grupo; queriam posições de destaque junto de Jesus."
       },
       "hint": "Observe quais posições os irmãos mencionam no pedido.",
       "learningObjective": "Identificar o conteúdo do pedido feito por Tiago e João.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "batismo"
         },
         {
           "id": "b",
@@ -334,16 +334,16 @@
         },
         {
           "id": "c",
-          "text": "batismo"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "na tua glória",
       "feedbackCorrect": "O pedido dos irmãos era por posições de honra junto de Jesus em sua glória.",
       "feedbackWrong": {
-        "b": "O cálice aparece na resposta de Jesus sobre o sofrimento, não no lugar pedido.",
-        "c": "O batismo aparece na pergunta de Jesus, não como o lugar desejado pelos irmãos."
+        "a": "O batismo aparece na pergunta de Jesus, não como o lugar desejado pelos irmãos.",
+        "b": "O cálice aparece na resposta de Jesus sobre o sofrimento, não no lugar pedido."
       },
       "hint": "Releia a expressão que descreve onde os irmãos queriam estar.",
       "learningObjective": "Lembrar o contexto em que os irmãos desejavam ocupar posições de destaque.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Reação de indignação dos dez"
+          "text": "Disposição para servir a todos"
         },
         {
           "id": "b",
@@ -382,7 +382,7 @@
         },
         {
           "id": "c",
-          "text": "Disposição para servir a todos"
+          "text": "Reação de indignação dos dez"
         }
       ],
       "correctOptionId": "b",
@@ -390,8 +390,8 @@
       "evidenceSpan": "um à tua direita e o outro à tua esquerda",
       "feedbackCorrect": "O pedido revela o desejo dos irmãos por posições de destaque junto de Jesus.",
       "feedbackWrong": {
-        "a": "A indignação dos dez acontece depois que o pedido se torna conhecido.",
-        "c": "O serviço aparece na resposta de Jesus, mas não é o conteúdo do pedido dos irmãos."
+        "a": "O serviço aparece na resposta de Jesus, mas não é o conteúdo do pedido dos irmãos.",
+        "c": "A indignação dos dez acontece depois que o pedido se torna conhecido."
       },
       "hint": "Observe o que os lugares solicitados representam para os irmãos.",
       "learningObjective": "Relacionar o pedido dos irmãos ao desejo de ocupar posições de destaque.",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "será assim"
+          "text": "Entre vós"
         },
         {
           "id": "b",
@@ -457,7 +457,7 @@
         },
         {
           "id": "c",
-          "text": "Entre vós"
+          "text": "será assim"
         }
       ],
       "correctOptionId": "b",
@@ -465,8 +465,8 @@
       "evidenceSpan": "pelo contrário, quem desejar ser grande entre vós",
       "feedbackCorrect": "A expressão marca a oposição entre o domínio dos governantes e o serviço esperado dos discípulos.",
       "feedbackWrong": {
-        "a": "O texto afirma que entre os discípulos não será assim; a mudança é introduzida depois.",
-        "c": "A expressão identifica o grupo ao qual Jesus dirige o ensino, mas não marca a oposição."
+        "a": "A expressão identifica o grupo ao qual Jesus dirige o ensino, mas não marca a oposição.",
+        "c": "O texto afirma que entre os discípulos não será assim; a mudança é introduzida depois."
       },
       "hint": "Procure a expressão que vem depois da negação do modelo anterior.",
       "learningObjective": "Reconhecer o marcador que introduz o contraste no ensino de Jesus.",
@@ -489,7 +489,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus afirma que a grandeza depende de receber reconhecimento público."
+          "text": "Jesus contrapõe o domínio dos governantes ao serviço entre os discípulos."
         },
         {
           "id": "b",
@@ -497,20 +497,20 @@
         },
         {
           "id": "c",
-          "text": "Jesus contrapõe o domínio dos governantes ao serviço entre os discípulos."
+          "text": "Jesus afirma que a grandeza depende de receber reconhecimento público."
         },
         {
           "id": "d",
           "text": "Jesus apresenta o domínio dos governantes como modelo para os discípulos."
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Entre vós não será assim; pelo contrário",
       "feedbackCorrect": "Jesus contrapõe o domínio exercido pelos governantes à disposição de servir entre os discípulos.",
       "feedbackWrong": {
-        "a": "O texto define a grandeza pelo serviço, não pelo reconhecimento público.",
         "b": "O ensino muda o foco da disputa por posições para o serviço.",
+        "c": "O texto define a grandeza pelo serviço, não pelo reconhecimento público.",
         "d": "Jesus usa o domínio dos governantes como contraste, não como modelo para os discípulos."
       },
       "hint": "Compare o que Jesus descreve sobre os governantes com o que diz aos discípulos.",
@@ -583,20 +583,20 @@
         },
         {
           "id": "b",
-          "text": "primeiro"
+          "text": "contrário"
         },
         {
           "id": "c",
-          "text": "contrário"
+          "text": "primeiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pelo contrário",
       "feedbackCorrect": "A expressão marca a mudança entre o domínio dos governantes e o serviço dos discípulos.",
       "feedbackWrong": {
         "a": "O serviço é o tema do ensino, mas não completa a expressão usada para marcar o contraste.",
-        "b": "O primeiro aparece no versículo seguinte, em outro contexto da explicação."
+        "c": "O primeiro aparece no versículo seguinte, em outro contexto da explicação."
       },
       "hint": "Releia a expressão que vem logo depois de 'Entre vós não será assim'.",
       "learningObjective": "Lembrar a palavra que marca a oposição no ensino de Jesus.",
@@ -631,20 +631,20 @@
         },
         {
           "id": "b",
-          "text": "Cristo assume a condição de servo"
+          "text": "O domínio sobre as nações"
         },
         {
           "id": "c",
-          "text": "O domínio sobre as nações"
+          "text": "Cristo assume a condição de servo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem desejar ser grande entre vós, esse será o que vos serve",
       "feedbackCorrect": "Os textos apresentam o serviço como parte do caminho de Jesus e do modo de viver de seus seguidores.",
       "feedbackWrong": {
         "a": "Os lugares de honra aparecem no pedido dos irmãos, não são o tema comum dos textos.",
-        "c": "O domínio dos governantes é apresentado como contraste, não como a atitude de Cristo."
+        "b": "O domínio dos governantes é apresentado como contraste, não como a atitude de Cristo."
       },
       "hint": "Compare a atitude esperada dos discípulos com a condição assumida por Cristo.",
       "learningObjective": "Relacionar o chamado ao serviço com a atitude de Cristo apresentada em Filipenses.",
@@ -703,24 +703,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ser servido"
+          "text": "sua vida"
         },
         {
           "id": "b",
-          "text": "muitos"
+          "text": "ser servido"
         },
         {
           "id": "c",
-          "text": "sua vida"
+          "text": "muitos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dar a sua vida em resgate por muitos",
       "feedbackCorrect": "Jesus descreve sua missão como serviço que inclui a entrega da própria vida.",
       "feedbackWrong": {
-        "a": "O texto nega que o Filho do Homem tenha vindo para receber serviço.",
-        "b": "A palavra indica quem é alcançado pelo resgate, não o custo da entrega."
+        "b": "O texto nega que o Filho do Homem tenha vindo para receber serviço.",
+        "c": "A palavra indica quem é alcançado pelo resgate, não o custo da entrega."
       },
       "hint": "Procure no final do versículo o que Jesus entrega em favor de outros.",
       "learningObjective": "Identificar a entrega da vida como parte central da missão do Filho do Homem.",
@@ -743,11 +743,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A autoridade dos governantes deve ser reproduzida pelos discípulos."
+          "text": "A entrega de Jesus foi apenas um exemplo, sem propósito em favor de outros."
         },
         {
           "id": "b",
-          "text": "A grandeza dos discípulos segue o exemplo de serviço do próprio Jesus."
+          "text": "A autoridade dos governantes deve ser reproduzida pelos discípulos."
         },
         {
           "id": "c",
@@ -755,17 +755,17 @@
         },
         {
           "id": "d",
-          "text": "A entrega de Jesus foi apenas um exemplo, sem propósito em favor de outros."
+          "text": "A grandeza dos discípulos segue o exemplo de serviço do próprio Jesus."
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O Filho do Homem não veio para ser servido, mas para servir",
       "feedbackCorrect": "Jesus não apenas ensina o serviço; ele mesmo o vive e entrega a vida em favor de muitos.",
       "feedbackWrong": {
-        "a": "Jesus contrapõe o domínio dos governantes ao serviço esperado dos discípulos.",
-        "c": "O ensino de Jesus liga a grandeza ao serviço prestado aos outros.",
-        "d": "O texto declara que Jesus entrega a vida em resgate por muitos."
+        "a": "O texto declara que Jesus entrega a vida em resgate por muitos.",
+        "b": "Jesus contrapõe o domínio dos governantes ao serviço esperado dos discípulos.",
+        "c": "O ensino de Jesus liga a grandeza ao serviço prestado aos outros."
       },
       "hint": "Leia o ensino sobre os discípulos junto da descrição da missão de Jesus.",
       "learningObjective": "Interpretar a missão de Jesus como fundamento do caminho de serviço dos discípulos.",
@@ -833,26 +833,26 @@
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "resgate"
         },
         {
           "id": "b",
-          "text": "domínio"
+          "text": "glória"
         },
         {
           "id": "c",
-          "text": "resgate"
+          "text": "domínio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dar a sua vida em resgate por muitos",
       "feedbackCorrect": "Jesus declara que entrega sua vida em resgate por muitos, dando propósito à sua missão.",
       "feedbackWrong": {
-        "a": "A glória aparece no pedido dos irmãos, não como propósito da entrega da vida.",
-        "b": "O domínio é o modelo dos governantes que Jesus contrapõe ao serviço."
+        "b": "A glória aparece no pedido dos irmãos, não como propósito da entrega da vida.",
+        "c": "O domínio é o modelo dos governantes que Jesus contrapõe ao serviço."
       },
-      "hint": "Observe a expressão que explica por que o Filho do Homem entrega sua vida.",
+      "hint": "O serviço se opõe a ser servido, e a vida é dada por muitos.",
       "learningObjective": "Compreender o termo que expressa o propósito da entrega de Jesus.",
       "evidence": [
         "Marcos 10:45"
@@ -881,24 +881,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O domínio dos governantes"
+          "text": "A vida entregue como resgate"
         },
         {
           "id": "b",
-          "text": "A disputa por posições de honra"
+          "text": "O domínio dos governantes"
         },
         {
           "id": "c",
-          "text": "A vida entregue como resgate"
+          "text": "A disputa por posições de honra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dar a sua vida em resgate por muitos",
       "feedbackCorrect": "Os dois textos relacionam a entrega de Cristo ao resgate em favor de outros.",
       "feedbackWrong": {
-        "a": "O domínio dos governantes é um contraste no ensino de Jesus, não o tema comum dos textos.",
-        "b": "A disputa por posições aparece no pedido de Tiago e João, não na ligação com 1 Timóteo."
+        "b": "O domínio dos governantes é um contraste no ensino de Jesus, não o tema comum dos textos.",
+        "c": "A disputa por posições aparece no pedido de Tiago e João, não na ligação com 1 Timóteo."
       },
       "hint": "Compare o que os dois textos dizem sobre a entrega de Cristo.",
       "learningObjective": "Relacionar a declaração de Jesus sobre sua missão ao ensino apostólico sobre o resgate.",

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "favos de mel"
-        },
-        {
-          "id": "b",
           "text": "azeite"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lábios"
+        },
+        {
+          "id": "c",
+          "text": "favos de mel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "destilam favos de mel",
       "feedbackCorrect": "Eles destilam favos de mel: a doçura inicial.",
       "feedbackWrong": {
-        "b": "O azeite compara as palavras; o destilado é mel.",
-        "c": "Os lábios são quem destila, não o que se destila."
+        "a": "O azeite compara as palavras; o destilado é mel.",
+        "b": "Os lábios são quem destila, não o que se destila."
       },
       "hint": "Objeto do verbo destilam.",
       "learningObjective": "Identificar a imagem da doçura.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Afastar-se do caminho dela e da porta"
-        },
-        {
-          "id": "b",
           "text": "Aproximar-se só um pouco da porta"
         },
         {
+          "id": "b",
+          "text": "Ignorar o aviso do pai"
+        },
+        {
           "id": "c",
-          "text": "Conversar longamente na esquina"
+          "text": "Afastar-se do caminho dela e da porta"
         },
         {
           "id": "d",
-          "text": "Ignorar o aviso do pai"
+          "text": "Conversar longamente na esquina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Afasta-te do seu caminho",
       "feedbackCorrect": "O texto manda afastar-se do caminho e não se aproximar da porta.",
       "feedbackWrong": {
-        "b": "Não se aproximar da porta é a ordem.",
-        "c": "O aviso é o contrário.",
-        "d": "O pai pede atenção e obediência."
+        "a": "Não se aproximar da porta é a ordem.",
+        "b": "O pai pede atenção e obediência.",
+        "d": "O aviso é o contrário."
       },
       "hint": "Verbos de distância no versículo.",
       "learningObjective": "Observar a ordem de afastamento.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "praça"
+          "text": "festa"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "praça"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "Seus pés descem à morte",
       "feedbackCorrect": "Os pés descem à morte; o caminho leva ao Sheol.",
       "feedbackWrong": {
-        "b": "Não é a praça; é a morte.",
-        "c": "Não é festa; é morte."
+        "b": "Não é festa; é morte.",
+        "c": "Não é a praça; é a morte."
       },
       "hint": "Destino no começo do versículo.",
       "learningObjective": "Lembrar o destino do caminho.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Doçura sem fim"
-        },
-        {
-          "id": "b",
           "text": "Fim amargo da sedução"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Mel como destino"
+        },
+        {
+          "id": "c",
+          "text": "Doçura sem fim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o seu fim é amargoso como o absinto",
       "feedbackCorrect": "O fim amargo liga o versículo ao aviso da cena.",
       "feedbackWrong": {
-        "a": "O texto fala do fim amargo.",
-        "c": "O mel é o começo; o destino é absinto."
+        "b": "O mel é o começo; o destino é absinto.",
+        "c": "O texto fala do fim amargo."
       },
       "hint": "Foque a palavra fim.",
       "learningObjective": "Ligar 5:4 ao contraste da cena.",
@@ -459,26 +459,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "espada"
         },
         {
           "id": "b",
-          "text": "absinto"
+          "text": "Mas"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "absinto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas o seu fim é amargoso",
       "feedbackCorrect": "\"Mas\" vira a página do mel para o fim amargo.",
       "feedbackWrong": {
-        "b": "\"Absinto\" é a imagem do fim; o contraste começa com Mas.",
-        "c": "\"Espada\" completa a imagem; não marca o contraste."
+        "a": "\"Espada\" completa a imagem; não marca o contraste.",
+        "c": "\"Absinto\" é a imagem do fim; o contraste começa com Mas."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Repare no que vira o doce em fim amargo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Provérbios 5:4"
@@ -499,11 +499,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Afastar-se serve para não perder honra e anos"
+          "text": "Aproximar-se garante honra duradoura"
         },
         {
           "id": "b",
-          "text": "Aproximar-se garante honra duradoura"
+          "text": "Não há risco em dar anos a cruéis"
         },
         {
           "id": "c",
@@ -511,17 +511,17 @@
         },
         {
           "id": "d",
-          "text": "Não há risco em dar anos a cruéis"
+          "text": "Afastar-se serve para não perder honra e anos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Para que não dês a outros a tua honra",
       "feedbackCorrect": "O afastamento tem propósito: preservar honra e anos.",
       "feedbackWrong": {
-        "b": "O texto manda afastar-se.",
-        "c": "A porta é o que se deve evitar.",
-        "d": "5:9 avisa exatamente esse risco."
+        "a": "O texto manda afastar-se.",
+        "b": "5:9 avisa exatamente esse risco.",
+        "c": "A porta é o que se deve evitar."
       },
       "hint": "Leia o \"Para que\" após a ordem.",
       "learningObjective": "Relacionar afastamento e preservação.",
@@ -592,24 +592,24 @@
       "options": [
         {
           "id": "a",
-          "text": "honra"
+          "text": "mel"
         },
         {
           "id": "b",
-          "text": "porta"
+          "text": "honra"
         },
         {
           "id": "c",
-          "text": "mel"
+          "text": "porta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não dês a outros a tua honra",
       "feedbackCorrect": "O propósito do afastamento é não dar a honra a outros.",
       "feedbackWrong": {
-        "b": "A porta é o lugar a evitar; o bem perdido é a honra.",
-        "c": "O mel descreve a fala; o bem em risco é a honra."
+        "a": "O mel descreve a fala; o bem em risco é a honra.",
+        "c": "A porta é o lugar a evitar; o bem perdido é a honra."
       },
       "hint": "Objeto de \"não dês\".",
       "learningObjective": "Lembrar o bem que o afastamento preserva.",
@@ -640,24 +640,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugir da impureza"
-        },
-        {
-          "id": "b",
           "text": "Aproximar-se do perigo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ignorar o aviso"
+        },
+        {
+          "id": "c",
+          "text": "Fugir da impureza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Afasta-te do seu caminho",
       "feedbackCorrect": "Os dois textos mandam distância diante da impureza.",
       "feedbackWrong": {
-        "b": "Ambos mandam fugir, não aproximar.",
-        "c": "O aviso é para ser ouvido."
+        "a": "Ambos mandam fugir, não aproximar.",
+        "b": "O aviso é para ser ouvido."
       },
       "hint": "Compare o movimento de distância.",
       "learningObjective": "Cruzar o afastamento em Provérbios e em Paulo.",
@@ -721,11 +721,11 @@
         },
         {
           "id": "b",
-          "text": "dirás"
+          "text": "coração"
         },
         {
           "id": "c",
-          "text": "coração"
+          "text": "dirás"
         }
       ],
       "correctOptionId": "a",
@@ -733,8 +733,8 @@
       "evidenceSpan": "Como eu aborreci o ensino",
       "feedbackCorrect": "\"Aborreci\" sustenta a leitura de rejeição consciente.",
       "feedbackWrong": {
-        "b": "\"Dirás\" introduz a fala; a rejeição está no verbo aborreci.",
-        "c": "O coração recebe a correção desprezada; o verbo é aborreci."
+        "b": "O coração recebe a correção desprezada; o verbo é aborreci.",
+        "c": "\"Dirás\" introduz a fala; a rejeição está no verbo aborreci."
       },
       "hint": "Verbo da confissão sobre o ensino.",
       "learningObjective": "Sustentar no texto a rejeição confessada.",
@@ -757,11 +757,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A sedução doce exige afastamento antes do fim amargo"
+          "text": "Se a fala é doce, o caminho é seguro"
         },
         {
           "id": "b",
-          "text": "Se a fala é doce, o caminho é seguro"
+          "text": "O fim amargo não tem ligação com a escolha"
         },
         {
           "id": "c",
@@ -769,17 +769,17 @@
         },
         {
           "id": "d",
-          "text": "O fim amargo não tem ligação com a escolha"
+          "text": "A sedução doce exige afastamento antes do fim amargo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Mas o seu fim é amargoso como o absinto",
       "feedbackCorrect": "Mel, absinto e a ordem de afastar-se formam a leitura do texto.",
       "feedbackWrong": {
-        "b": "O Mas de 5:4 desfaz essa leitura.",
-        "c": "5:8 proíbe aproximar-se.",
-        "d": "O lamento depois admite a escolha errada."
+        "a": "O Mas de 5:4 desfaz essa leitura.",
+        "b": "O lamento depois admite a escolha errada.",
+        "c": "5:8 proíbe aproximar-se."
       },
       "hint": "Una o contraste ao verbo Afasta-te.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -850,23 +850,23 @@
       "options": [
         {
           "id": "a",
-          "text": "absinto"
+          "text": "nardo"
         },
         {
           "id": "b",
-          "text": "nardo"
+          "text": "absinto"
         },
         {
           "id": "c",
           "text": "trigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "amargoso como o absinto",
       "feedbackCorrect": "\"Absinto\" carrega o sentido teológico da amargura final.",
       "feedbackWrong": {
-        "b": "Não é nardo; é absinto.",
+        "a": "Não é nardo; é absinto.",
         "c": "Não é trigo; é absinto."
       },
       "hint": "Planta da comparação amarga.",
@@ -902,11 +902,11 @@
         },
         {
           "id": "b",
-          "text": "Doçura sem juízo"
+          "text": "Porta sem perigo"
         },
         {
           "id": "c",
-          "text": "Porta sem perigo"
+          "text": "Doçura sem juízo"
         }
       ],
       "correctOptionId": "a",
@@ -914,8 +914,8 @@
       "evidenceSpan": "o seu fim é amargoso como o absinto",
       "feedbackCorrect": "O fim amargo da adultera encontra o chamado a honrar o casamento.",
       "feedbackWrong": {
-        "b": "Há juízo implícito no fim amargo.",
-        "c": "O texto trata de perigo, não de segurança da porta."
+        "b": "O texto trata de perigo, não de segurança da porta.",
+        "c": "Há juízo implícito no fim amargo."
       },
       "hint": "Pense no contraste com a fidelidade.",
       "learningObjective": "Ligar o aviso de Provérbios à honra do casamento.",

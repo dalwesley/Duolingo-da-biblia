@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "true": "O texto diz que fugiram."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note a reação dos três mil diante de Ai.",
       "learningObjective": "Observar o resultado do ataque.",
       "evidence": [
         "Josué 7:4"
@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "prevaricaram"
+          "text": "Judá"
         },
         {
           "id": "b",
-          "text": "Acã"
+          "text": "prevaricaram"
         },
         {
           "id": "c",
-          "text": "Judá"
+          "text": "Acã"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "prevaricaram nas coisas consagradas",
       "feedbackCorrect": "Israel prevaricou nas coisas consagradas.",
       "feedbackWrong": {
-        "b": "Acã é o nome; a ação é prevaricaram.",
-        "c": "Judá é a tribo; a ação é prevaricaram."
+        "a": "Judá é a tribo; a ação é prevaricaram.",
+        "c": "Acã é o nome; a ação é prevaricaram."
       },
       "hint": "Veja o verbo principal.",
       "learningObjective": "Identificar a falta de Israel.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Virou as costas"
-        },
-        {
-          "id": "b",
           "text": "Ficou firme"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cercou Ai"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Cantou vitória"
+        },
+        {
+          "id": "d",
+          "text": "Virou as costas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Israel virou as costas diante de seus inimigos",
       "feedbackCorrect": "Josué lamenta a fuga.",
       "feedbackWrong": {
-        "b": "Não ficaram firmes.",
-        "c": "Não cercaram com sucesso.",
-        "d": "Não há canto de vitória."
+        "a": "Não ficaram firmes.",
+        "b": "Não cercaram com sucesso.",
+        "c": "Não há canto de vitória."
       },
       "hint": "Leia a queixa de Josué.",
       "learningObjective": "Reconhecer a fuga de Israel.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta ao Senhor."
       },
-      "hint": "O que Josué pergunta primeiro?",
+      "hint": "Josué pergunta ao Senhor quando Israel vira as costas.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 7:8"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "derreteu"
+          "text": "endureceu"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "endureceu"
+          "text": "derreteu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o coração do povo se derreteu",
       "feedbackCorrect": "O coração se derreteu.",
       "feedbackWrong": {
-        "b": "Não se alegrou.",
-        "c": "O verbo é derreteu."
+        "a": "O verbo é derreteu.",
+        "b": "Não se alegrou."
       },
       "hint": "Veja o verbo do coração.",
       "learningObjective": "Lembrar a reação do povo.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "Zera"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "Zera"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois Acã, filho de Carmi",
       "feedbackCorrect": "Pois introduz a explicação.",
       "feedbackWrong": {
-        "b": "Ira é o resultado; a marca é pois.",
-        "c": "Zera é ancestral; a marca é pois."
+        "a": "Zera é ancestral; a marca é pois.",
+        "b": "Ira é o resultado; a marca é pois."
       },
       "hint": "Procure a conjunção antes de Acã.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Atravessar parece ter levado à destruição"
+          "text": "Josué celebra vitória"
         },
         {
           "id": "b",
-          "text": "Atravessar garantiu descanso"
-        },
-        {
-          "id": "c",
           "text": "A derrota prova ausência de Deus"
         },
         {
+          "id": "c",
+          "text": "Atravessar garantiu descanso"
+        },
+        {
           "id": "d",
-          "text": "Josué celebra vitória"
+          "text": "Atravessar parece ter levado à destruição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para nos entregares nas mãos dos amorreus",
       "feedbackCorrect": "Josué liga a travessia à entrega aos amorreus.",
       "feedbackWrong": {
-        "b": "Não há descanso nesta queixa.",
-        "c": "Ele ora ao Senhor.",
-        "d": "Não há celebração."
+        "a": "Não há celebração.",
+        "b": "Ele ora ao Senhor.",
+        "c": "Não há descanso nesta queixa."
       },
       "hint": "Leia o para na pergunta.",
       "learningObjective": "Compreender a queixa de Josué.",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ira"
+          "text": "festa"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "ira"
         },
         {
           "id": "c",
-          "text": "festa"
+          "text": "paz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a ira do Senhor se acendeu",
       "feedbackCorrect": "A ira do Senhor se acendeu.",
       "feedbackWrong": {
-        "b": "Não é paz.",
-        "c": "A palavra é ira."
+        "a": "A palavra é ira.",
+        "c": "Não é paz."
       },
       "hint": "Veja o sujeito que se acendeu.",
       "learningObjective": "Lembrar a reação do Senhor.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fuga diante dos inimigos"
-        },
-        {
-          "id": "b",
           "text": "Descanso pleno"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Aliança com Ai"
+        },
+        {
+          "id": "c",
+          "text": "Fuga diante dos inimigos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Israel virou as costas diante de seus inimigos",
       "feedbackCorrect": "Nos dois textos a fuga marca o juízo.",
       "feedbackWrong": {
-        "b": "Não há descanso aqui.",
-        "c": "Não há aliança com Ai."
+        "a": "Não há descanso aqui.",
+        "b": "Não há aliança com Ai."
       },
       "hint": "Compare a fuga.",
       "learningObjective": "Ligar costas viradas à maldição.",
@@ -749,7 +749,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem o Senhor, o povo volta as costas"
+          "text": "Acã não tem relação com a derrota"
         },
         {
           "id": "b",
@@ -757,21 +757,21 @@
         },
         {
           "id": "c",
-          "text": "Josué não deve perguntar"
+          "text": "Sem o Senhor, o povo volta as costas"
         },
         {
           "id": "d",
-          "text": "Acã não tem relação com a derrota"
+          "text": "Josué não deve perguntar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a ira do Senhor se acendeu contra os filhos de Israel",
       "feedbackCorrect": "A ira e a fuga explicam a derrota.",
       "feedbackWrong": {
+        "a": "Acã abre o capítulo.",
         "b": "O texto aponta a prevaricação.",
-        "c": "Josué se prostra e pergunta.",
-        "d": "Acã abre o capítulo."
+        "d": "Josué se prostra e pergunta."
       },
       "hint": "Una prevaricação e costas.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela prevaricação."
       },
-      "hint": "O que vem antes da fuga?",
+      "hint": "A prevaricação acende a ira na fuga de Ai e na confissão de Josué.",
       "learningObjective": "Encadear juízo e lamento",
       "evidence": [
         "Josué 7:1",
@@ -840,7 +840,7 @@
       "options": [
         {
           "id": "a",
-          "text": "costas"
+          "text": "pedras"
         },
         {
           "id": "b",
@@ -848,16 +848,16 @@
         },
         {
           "id": "c",
-          "text": "pedras"
+          "text": "costas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Israel virou as costas",
       "feedbackCorrect": "Costas marca a fuga.",
       "feedbackWrong": {
-        "b": "Não é portas.",
-        "c": "A palavra é costas."
+        "a": "A palavra é costas.",
+        "b": "Não é portas."
       },
       "hint": "Veja o objeto de virou.",
       "learningObjective": "Lembrar o termo costas.",
@@ -892,11 +892,11 @@
         },
         {
           "id": "b",
-          "text": "Trombetas de Jericó"
+          "text": "Doze pedras"
         },
         {
           "id": "c",
-          "text": "Doze pedras"
+          "text": "Trombetas de Jericó"
         }
       ],
       "correctOptionId": "a",
@@ -904,8 +904,8 @@
       "evidenceSpan": "prevaricaram nas coisas consagradas",
       "feedbackCorrect": "A advertência de 6:18 se cumpre na prevaricação.",
       "feedbackWrong": {
-        "b": "O elo é o consagrado.",
-        "c": "O elo não é as pedras."
+        "b": "O elo não é as pedras.",
+        "c": "O elo é o consagrado."
       },
       "hint": "Pense no que não se podia tomar.",
       "learningObjective": "Ligar a falta ao aviso de Jericó.",

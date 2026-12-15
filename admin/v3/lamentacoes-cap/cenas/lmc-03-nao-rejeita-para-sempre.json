@@ -208,11 +208,11 @@
         },
         {
           "id": "b",
-          "text": "alguém"
+          "text": "grandeza"
         },
         {
           "id": "c",
-          "text": "grandeza"
+          "text": "alguém"
         }
       ],
       "correctOptionId": "a",
@@ -220,10 +220,10 @@
       "evidenceSpan": "conforme a grandeza das suas misericórdias",
       "feedbackCorrect": "A compaixão segue a grandeza das suas misericórdias.",
       "feedbackWrong": {
-        "b": "\"Alguém\" é quem é entristecido, não a medida.",
-        "c": "\"Grandeza\" qualifica; o que se mede são as misericórdias."
+        "b": "\"Grandeza\" qualifica; o que se mede são as misericórdias.",
+        "c": "\"Alguém\" é quem é entristecido, não a medida."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Alguém é entristecido, e a grandeza pesa.",
       "learningObjective": "Identificar a base da compaixão.",
       "evidence": [
         "Lamentações 3:32"
@@ -248,7 +248,7 @@
         },
         {
           "id": "b",
-          "text": "Ignorar a culpa e seguir em silêncio"
+          "text": "Esperar sem examinar o próprio coração"
         },
         {
           "id": "c",
@@ -256,7 +256,7 @@
         },
         {
           "id": "d",
-          "text": "Esperar sem examinar o próprio coração"
+          "text": "Ignorar a culpa e seguir em silêncio"
         }
       ],
       "correctOptionId": "a",
@@ -264,9 +264,9 @@
       "evidenceSpan": "Esquadrinhemos nossos caminhos e os provemos, voltemos ao Senhor",
       "feedbackCorrect": "O chamado é examinar e voltar ao Senhor.",
       "feedbackWrong": {
-        "b": "O texto manda examinar e voltar.",
+        "b": "Há exame e retorno, não espera passiva.",
         "c": "O foco é o próprio caminho, não só o inimigo.",
-        "d": "Há exame e retorno, não espera passiva."
+        "d": "O texto manda examinar e voltar."
       },
       "hint": "Leia os dois verbos de exame e o de retorno.",
       "learningObjective": "Observar o chamado ao retorno.",
@@ -312,7 +312,7 @@
       "feedbackWrong": {
         "default": "Comece pelo entristecer; as misericórdias fecham."
       },
-      "hint": "O versículo abre com \"Antes\".",
+      "hint": "Repare em alguém entristecido e na grandeza.",
       "learningObjective": "Reconhecer a sequência de 3:32.",
       "evidence": [
         "Lamentações 3:32"
@@ -338,11 +338,11 @@
         },
         {
           "id": "b",
-          "text": "hoje"
+          "text": "nunca"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "hoje"
         }
       ],
       "correctOptionId": "a",
@@ -350,8 +350,8 @@
       "evidenceSpan": "o Senhor não rejeitará para sempre",
       "feedbackCorrect": "A negação é clara: não rejeitará para sempre.",
       "feedbackWrong": {
-        "b": "O texto diz \"para sempre\", não \"para hoje\".",
-        "c": "\"Nunca\" inverteria o sentido do versículo."
+        "b": "\"Nunca\" inverteria o sentido do versículo.",
+        "c": "O texto diz \"para sempre\", não \"para hoje\"."
       },
       "hint": "Veja a última palavra do versículo.",
       "learningObjective": "Lembrar o alcance da esperança.",
@@ -386,11 +386,11 @@
         },
         {
           "id": "b",
-          "text": "Rejeição sem fim algum"
+          "text": "Ausência total de Deus"
         },
         {
           "id": "c",
-          "text": "Ausência total de Deus"
+          "text": "Rejeição sem fim algum"
         }
       ],
       "correctOptionId": "a",
@@ -398,8 +398,8 @@
       "evidenceSpan": "o Senhor não rejeitará para sempre",
       "feedbackCorrect": "A disciplina não apaga a esperança no Senhor.",
       "feedbackWrong": {
-        "b": "O texto nega rejeição definitiva.",
-        "c": "Há Senhor presente que não rejeita para sempre."
+        "b": "Há Senhor presente que não rejeita para sempre.",
+        "c": "O texto nega rejeição definitiva."
       },
       "hint": "Veja o que o Senhor não fará.",
       "learningObjective": "Ligar 3:31 à esperança no lamento.",
@@ -457,26 +457,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
-        },
-        {
-          "id": "b",
           "text": "aflige"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "homens"
+        },
+        {
+          "id": "c",
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque Ele não aflige nem entristece",
       "feedbackCorrect": "\"Porque\" introduz a razão do caráter do Senhor.",
       "feedbackWrong": {
-        "b": "\"Aflige\" é o verbo negado, não o marcador.",
-        "c": "\"Homens\" é o objeto, não a razão."
+        "a": "\"Aflige\" é o verbo negado, não o marcador.",
+        "b": "\"Homens\" é o objeto, não a razão."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Os filhos dos homens não são o alvo do gosto.",
       "learningObjective": "Reconhecer o marcador de causa em 3:33.",
       "evidence": [
         "Lamentações 3:33"
@@ -497,7 +497,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Entristece, mas se compadece segundo suas misericórdias"
+          "text": "Entristece, mas se compadece"
         },
         {
           "id": "b",
@@ -587,7 +587,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vingança"
+          "text": "indiferença"
         },
         {
           "id": "b",
@@ -595,7 +595,7 @@
         },
         {
           "id": "c",
-          "text": "indiferença"
+          "text": "vingança"
         }
       ],
       "correctOptionId": "b",
@@ -603,8 +603,8 @@
       "evidenceSpan": "usará de compaixão, conforme a grandeza das suas misericórdias",
       "feedbackCorrect": "Após entristecer, usará de compaixão.",
       "feedbackWrong": {
-        "a": "O texto fala de compaixão, não de vingança.",
-        "c": "Há compaixão ativa, não indiferença."
+        "a": "Há compaixão ativa, não indiferença.",
+        "c": "O texto fala de compaixão, não de vingança."
       },
       "hint": "Veja o que segue a \"usará de\".",
       "learningObjective": "Lembrar a palavra da resposta divina.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "voltemos"
+          "text": "provemos"
         },
         {
           "id": "b",
-          "text": "caminhos"
+          "text": "voltemos"
         },
         {
           "id": "c",
-          "text": "provemos"
+          "text": "caminhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "voltemos ao Senhor",
       "feedbackCorrect": "\"Voltemos\" é o chamado que sustenta a leitura de retorno.",
       "feedbackWrong": {
-        "b": "\"Caminhos\" é o que se examina; o retorno é \"voltemos\".",
-        "c": "\"Provemos\" é o exame; o retorno vem depois."
+        "a": "\"Provemos\" é o exame; o retorno vem depois.",
+        "c": "\"Caminhos\" é o que se examina; o retorno é \"voltemos\"."
       },
       "hint": "Procure o verbo de retorno no fim.",
       "learningObjective": "Sustentar com o texto o chamado a voltar.",
@@ -754,15 +754,15 @@
         },
         {
           "id": "b",
-          "text": "A disciplina é rejeição sem fim e sem misericórdia"
+          "text": "Deus se agrada de afligir sem compaixão"
         },
         {
           "id": "c",
-          "text": "Não há necessidade de examinar os caminhos"
+          "text": "A disciplina é rejeição sem fim e sem misericórdia"
         },
         {
           "id": "d",
-          "text": "Deus se agrada de afligir sem compaixão"
+          "text": "Não há necessidade de examinar os caminhos"
         }
       ],
       "correctOptionId": "a",
@@ -770,9 +770,9 @@
       "evidenceSpan": "usará de compaixão, conforme a grandeza das suas misericórdias",
       "feedbackCorrect": "Há esperança, compaixão e chamado ao retorno.",
       "feedbackWrong": {
-        "b": "3:31 nega rejeição definitiva.",
-        "c": "3:40 manda esquadrinhar e voltar.",
-        "d": "3:33 nega afligir de bom grado."
+        "b": "3:33 nega afligir de bom grado.",
+        "c": "3:31 nega rejeição definitiva.",
+        "d": "3:40 manda esquadrinhar e voltar."
       },
       "hint": "Una 3:31–33 com 3:40.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -842,7 +842,7 @@
       "options": [
         {
           "id": "a",
-          "text": "abençoará"
+          "text": "lembrará"
         },
         {
           "id": "b",
@@ -850,7 +850,7 @@
         },
         {
           "id": "c",
-          "text": "lembrará"
+          "text": "abençoará"
         }
       ],
       "correctOptionId": "b",
@@ -858,8 +858,8 @@
       "evidenceSpan": "o Senhor não rejeitará para sempre",
       "feedbackCorrect": "O verbo negado é rejeitará: não para sempre.",
       "feedbackWrong": {
-        "a": "O texto não nega abençoar; nega rejeitar para sempre.",
-        "c": "O verbo do versículo é rejeitará."
+        "a": "O verbo do versículo é rejeitará.",
+        "c": "O texto não nega abençoar; nega rejeitar para sempre."
       },
       "hint": "Veja o verbo após \"não\".",
       "learningObjective": "Lembrar o verbo teológico da esperança.",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Voltar e achar misericórdia"
+          "text": "Endurecer o coração"
         },
         {
           "id": "b",
@@ -898,16 +898,16 @@
         },
         {
           "id": "c",
-          "text": "Endurecer o coração"
+          "text": "Voltar e achar misericórdia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "voltemos ao Senhor",
       "feedbackCorrect": "Nos dois textos, voltar ao Senhor encontra misericórdia.",
       "feedbackWrong": {
-        "b": "Ambos chamam a voltar, não a fugir.",
-        "c": "O chamado é retorno, não endurecimento."
+        "a": "O chamado é retorno, não endurecimento.",
+        "b": "Ambos chamam a voltar, não a fugir."
       },
       "hint": "Compare o movimento de retorno.",
       "learningObjective": "Ligar o retorno de Lm ao de Isaías.",

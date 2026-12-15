@@ -168,24 +168,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cama"
-        },
-        {
-          "id": "b",
           "text": "coisa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fluxo"
+        },
+        {
+          "id": "c",
+          "text": "cama"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Toda cama em que ela se deitar",
       "feedbackCorrect": "A cama recebia a mesma impureza.",
       "feedbackWrong": {
-        "b": "\"Coisa\" é o geral, não o móvel.",
-        "c": "O fluxo é a causa."
+        "a": "\"Coisa\" é o geral, não o móvel.",
+        "b": "O fluxo é a causa."
       },
       "hint": "Veja onde ela se deita.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (15:26).",
@@ -208,28 +208,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Contava sete dias e era limpa"
-        },
-        {
-          "id": "b",
           "text": "Ia ao sacerdote no mesmo dia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ficava fora do povo um mês"
+        },
+        {
+          "id": "c",
+          "text": "Contava sete dias e era limpa"
         },
         {
           "id": "d",
           "text": "Lavava a casa toda com água"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "então contará sete dias",
       "feedbackCorrect": "A espera antecede a volta.",
       "feedbackWrong": {
-        "b": "Ela vai ao sacerdote no oitavo dia.",
-        "c": "O texto não fala de um mês.",
+        "a": "Ela vai ao sacerdote no oitavo dia.",
+        "b": "O texto não fala de um mês.",
         "d": "Lavar a casa não é citado."
       },
       "hint": "Veja o número de dias da espera.",
@@ -276,7 +276,7 @@
       "feedbackWrong": {
         "default": "O banho vem depois de lavar as vestes."
       },
-      "hint": "Veja o que vem primeiro: vestes ou banho?",
+      "hint": "Veja: a veste é lavada porque o toque deixou imundo.",
       "learningObjective": "Reconhecer a sequência do texto (15:27).",
       "evidence": [
         "Levítico 15:27"
@@ -298,24 +298,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sétimo"
+          "text": "oitavo"
         },
         {
           "id": "b",
-          "text": "terceiro"
+          "text": "sétimo"
         },
         {
           "id": "c",
-          "text": "oitavo"
+          "text": "terceiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "No oitavo dia",
       "feedbackCorrect": "Depois dos sete dias, vem a oferta.",
       "feedbackWrong": {
-        "a": "O sétimo é o fim da contagem.",
-        "b": "Terceiro não é citado."
+        "b": "O sétimo é o fim da contagem.",
+        "c": "Terceiro não é citado."
       },
       "hint": "Veja o dia que vem depois da contagem.",
       "learningObjective": "Lembrar a palavra exata do versículo (15:29).",
@@ -346,7 +346,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Há um dia certo para ela voltar ao culto"
+          "text": "Ela volta sem nenhuma oferta"
         },
         {
           "id": "b",
@@ -354,16 +354,16 @@
         },
         {
           "id": "c",
-          "text": "Ela volta sem nenhuma oferta"
+          "text": "Há um dia certo para ela voltar ao culto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e os trará ao sacerdote à porta da tenda da congregação",
       "feedbackCorrect": "O caminho de volta tem data e oferta.",
       "feedbackWrong": {
-        "b": "Ela vai à porta da tenda.",
-        "c": "Ela traz duas aves."
+        "a": "Ela traz duas aves.",
+        "b": "Ela vai à porta da tenda."
       },
       "hint": "Veja aonde ela leva as aves.",
       "learningObjective": "Ligar o versículo ao seu contexto (15:29).",
@@ -461,11 +461,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pelo fluxo de sangue fora do tempo"
+          "text": "Por ter faltado ao culto"
         },
         {
           "id": "b",
-          "text": "Por ter feito algo errado de propósito"
+          "text": "Pelo fluxo de sangue fora do tempo"
         },
         {
           "id": "c",
@@ -473,17 +473,17 @@
         },
         {
           "id": "d",
-          "text": "Por ter faltado ao culto"
+          "text": "Por ter feito algo errado de propósito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fluxo de sangue por muitos dias",
       "feedbackCorrect": "A impureza vem da condição do corpo, não de culpa moral.",
       "feedbackWrong": {
-        "b": "O texto não fala de culpa intencional.",
+        "a": "Faltar ao culto não é a causa.",
         "c": "Morto não é citado.",
-        "d": "Faltar ao culto não é a causa."
+        "d": "O texto não fala de culpa intencional."
       },
       "hint": "Veja do que o verso fala.",
       "learningObjective": "Escolher a leitura que o texto sustenta (15:25).",
@@ -551,7 +551,7 @@
       "options": [
         {
           "id": "a",
-          "text": "noite"
+          "text": "tarde"
         },
         {
           "id": "b",
@@ -559,16 +559,16 @@
         },
         {
           "id": "c",
-          "text": "tarde"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "será imundo até à tarde",
       "feedbackCorrect": "A impureza do contato era curta.",
       "feedbackWrong": {
-        "a": "O verso não diz noite.",
-        "b": "O verso não fala do dia seguinte."
+        "b": "O verso não fala do dia seguinte.",
+        "c": "O verso não diz noite."
       },
       "hint": "Veja o que acontece depois do banho.",
       "learningObjective": "Lembrar a palavra exata do versículo (15:27).",
@@ -599,23 +599,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus foge da mulher"
+          "text": "Jesus estanca o fluxo"
         },
         {
           "id": "b",
-          "text": "Jesus estanca o fluxo"
+          "text": "Jesus foge da mulher"
         },
         {
           "id": "c",
           "text": "O fluxo continua"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fluxo de sangue por muitos dias",
       "feedbackCorrect": "A mulher toca Jesus e o fluxo para.",
       "feedbackWrong": {
-        "a": "Jesus se volta para ela.",
+        "b": "Jesus se volta para ela.",
         "c": "O fluxo seca na hora."
       },
       "hint": "Veja o que acontece quando ela toca Jesus.",
@@ -675,24 +675,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dias"
+          "text": "menstruação"
         },
         {
           "id": "b",
-          "text": "sangue"
+          "text": "dias"
         },
         {
           "id": "c",
-          "text": "menstruação"
+          "text": "sangue"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fora do seu tempo de menstruação",
       "feedbackCorrect": "O fluxo fora desse tempo era o caso da lei.",
       "feedbackWrong": {
-        "a": "Dias é a contagem.",
-        "b": "Sangue é o fluxo."
+        "b": "Dias é a contagem.",
+        "c": "Sangue é o fluxo."
       },
       "hint": "Veja com que tempo o fluxo é comparado.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (15:25).",
@@ -715,29 +715,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A mulher fica marcada para sempre como impura"
-        },
-        {
-          "id": "b",
-          "text": "A oferta serve só para o sacerdote comer"
-        },
-        {
-          "id": "c",
           "text": "A impureza do corpo some sem nenhum rito"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Deus abre caminho de volta para quem estava impuro"
+        },
+        {
+          "id": "c",
+          "text": "A oferta serve só para o sacerdote comer"
+        },
+        {
+          "id": "d",
+          "text": "A mulher fica marcada para sempre como impura"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a expiação do fluxo da sua impureza perante o SENHOR",
       "feedbackCorrect": "O rito restaura a mulher perante o Senhor.",
       "feedbackWrong": {
-        "a": "Ela é declarada limpa.",
-        "b": "As aves são oferecidas.",
-        "c": "Há expiação diante do Senhor."
+        "a": "Há expiação diante do Senhor.",
+        "c": "As aves são oferecidas.",
+        "d": "Ela é declarada limpa."
       },
       "hint": "Veja perante quem a expiação é feita.",
       "learningObjective": "Escolher a leitura que o texto sustenta (15:30).",
@@ -805,24 +805,24 @@
       "options": [
         {
           "id": "a",
-          "text": "santa"
+          "text": "imunda"
         },
         {
           "id": "b",
-          "text": "nova"
+          "text": "santa"
         },
         {
           "id": "c",
-          "text": "imunda"
+          "text": "nova"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "toda coisa em que tocar será imunda",
       "feedbackCorrect": "O contato espalhava a impureza.",
       "feedbackWrong": {
-        "a": "O verso não fala de santidade.",
-        "b": "Nada se torna novo."
+        "b": "O verso não fala de santidade.",
+        "c": "Nada se torna novo."
       },
       "hint": "Veja como a cama dela era considerada.",
       "learningObjective": "Lembrar a palavra exata do versículo (15:26).",
@@ -857,20 +857,20 @@
         },
         {
           "id": "b",
-          "text": "Lavagem que afasta de Deus"
+          "text": "Corpo lavado com água pura"
         },
         {
           "id": "c",
-          "text": "Corpo lavado com água pura"
+          "text": "Lavagem que afasta de Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "banhar-se-á em água",
       "feedbackCorrect": "Hebreus usa a imagem da lavagem para quem se chega a Deus.",
       "feedbackWrong": {
         "a": "Hebreus fala de água pura.",
-        "b": "Hebreus chama a chegar perto."
+        "c": "Hebreus chama a chegar perto."
       },
       "hint": "Veja para que Hebreus fala do corpo lavado.",
       "learningObjective": "Ligar o versículo ao seu contexto (15:27).",

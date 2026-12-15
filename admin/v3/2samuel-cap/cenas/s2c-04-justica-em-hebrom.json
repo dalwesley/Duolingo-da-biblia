@@ -200,26 +200,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Isbosete"
+          "text": "beerotita"
         },
         {
           "id": "b",
-          "text": "Rimom"
+          "text": "Isbosete"
         },
         {
           "id": "c",
-          "text": "beerotita"
+          "text": "Rimom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Isbosete",
       "feedbackCorrect": "Isso: \"Isbosete\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
+        "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja de quem era a casa onde entraram.",
       "learningObjective": "Identificar Isbosete.",
       "evidence": [
         "2 Samuel 4:5"
@@ -244,25 +244,25 @@
         },
         {
           "id": "b",
-          "text": "Na porta da cidade"
-        },
-        {
-          "id": "c",
           "text": "No templo"
         },
         {
+          "id": "c",
+          "text": "Na casa e no leito"
+        },
+        {
           "id": "d",
-          "text": "Em sua própria casa, no seu leito"
+          "text": "Na porta da cidade"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mataram um homem justo em sua própria casa, no seu leito",
       "feedbackCorrect": "No leito.",
       "feedbackWrong": {
         "a": "Não foi em batalha.",
-        "b": "Não foi na porta.",
-        "c": "Não foi no templo."
+        "b": "Não foi no templo.",
+        "d": "Não foi na porta."
       },
       "hint": "Leia o lugar.",
       "learningObjective": "Reconhecer o crime.",
@@ -308,7 +308,7 @@
       "feedbackWrong": {
         "default": "Comece pela chegada."
       },
-      "hint": "O que eles dizem?",
+      "hint": "Os irmãos chamam o assassinato de vingança do Senhor.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 4:8"
@@ -432,7 +432,7 @@
       "feedbackWrong": {
         "false": "O trecho está no versículo."
       },
-      "hint": "Compare com o palco.",
+      "hint": "Veja como Davi abre a resposta a Recabe.",
       "learningObjective": "Ver o contraste.",
       "evidence": [
         "2 Samuel 4:9"
@@ -472,7 +472,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Repare na palavra que vira a fala de Davi.",
       "learningObjective": "Tocar o Porém.",
       "evidence": [
         "2 Samuel 4:9"
@@ -501,21 +501,21 @@
         },
         {
           "id": "c",
-          "text": "Nomeia Isbosete como ímpio"
+          "text": "Recusa a recompensa por lógica já julgada"
         },
         {
           "id": "d",
-          "text": "Recusa a recompensa porque já julgou lógica semelhante"
+          "text": "Nomeia Isbosete como ímpio"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém, Davi, respondendo",
       "feedbackCorrect": "Contraste e causa.",
       "feedbackWrong": {
         "a": "Há execução.",
         "b": "Ele rejeita.",
-        "c": "Chama Isbosete justo."
+        "d": "Chama Isbosete justo."
       },
       "hint": "Una Porém e Pois.",
       "learningObjective": "Compreender a recusa.",
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mataram"
+          "text": "casa"
         },
         {
           "id": "b",
@@ -715,18 +715,18 @@
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "mataram"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "casa",
       "feedbackCorrect": "Isso: \"casa\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido.",
+        "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja onde o justo foi morto, antes do leito.",
       "learningObjective": "Tocar o leito.",
       "evidence": [
         "2 Samuel 4:11"

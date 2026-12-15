@@ -233,11 +233,11 @@
         },
         {
           "id": "b",
-          "text": "vós mesmos"
+          "text": "preço"
         },
         {
           "id": "c",
-          "text": "preço"
+          "text": "vós mesmos"
         }
       ],
       "correctOptionId": "a",
@@ -245,8 +245,8 @@
       "evidenceSpan": "o vosso corpo é o templo do Espírito Santo",
       "feedbackCorrect": "O corpo é templo do Espírito Santo, recebido de Deus.",
       "feedbackWrong": {
-        "b": "\"Não sois de vós mesmos\" é a conclusão; o nome é templo.",
-        "c": "\"Preço\" aparece em 6:20; aqui o corpo é templo."
+        "b": "\"Preço\" aparece em 6:20; aqui o corpo é templo.",
+        "c": "\"Não sois de vós mesmos\" é a conclusão; o nome é templo."
       },
       "hint": "Procure a palavra depois de \"é o\".",
       "learningObjective": "Identificar o corpo como templo.",
@@ -269,29 +269,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Do acaso, sem doador"
+          "text": "De Deus, o dom de cada um"
         },
         {
           "id": "b",
-          "text": "Da rivalidade na igreja"
+          "text": "Só do estado civil romano"
         },
         {
           "id": "c",
-          "text": "De Deus, o próprio dom de cada um"
+          "text": "Do acaso, sem doador"
         },
         {
           "id": "d",
-          "text": "Só do estado civil romano"
+          "text": "Da rivalidade na igreja"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "cada um tem de Deus o seu próprio dom",
       "feedbackCorrect": "Casamento e celibato são dons que vêm de Deus.",
       "feedbackWrong": {
-        "a": "Há doador: de Deus.",
-        "b": "O texto aponta Deus, não a rivalidade.",
-        "d": "Não é o estado romano; é dom de Deus."
+        "b": "Não é o estado romano; é dom de Deus.",
+        "c": "Há doador: de Deus.",
+        "d": "O texto aponta Deus, não a rivalidade."
       },
       "hint": "Leia de quem cada um tem o dom.",
       "learningObjective": "Observar que o dom vem de Deus.",
@@ -350,9 +350,9 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Coríntios 6:20, por que preço fostes adquiridos?",
-      "prompt": "Em 1 Coríntios 6:20, por que preço fostes adquiridos?",
-      "cue": "Em 1 Coríntios 6:20, por que preço fostes adquiridos?",
+      "question": "Em 1 Coríntios 6:20, complete por que fostes comprados.",
+      "prompt": "Em 1 Coríntios 6:20, complete por que fostes comprados.",
+      "cue": "Em 1 Coríntios 6:20, complete por que fostes comprados.",
       "verseRef": "1 Coríntios 6:20",
       "passageText": "Porque fostes comprados por preço; agora, portanto, glorificai a Deus no vosso corpo e no vosso espírito, que são de Deus.",
       "template": "Porque fostes comprados por ___; agora, portanto, glorificai a Deus no vosso corpo e no vosso espírito, que são de Deus.",
@@ -402,29 +402,29 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Cristo é o Cordeiro pascal oferecido pela igreja."
+        "text": "Israel celebrava a páscoa tirando o fermento, à espera do sacrifício."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fermento que deve ficar"
-        },
-        {
-          "id": "b",
           "text": "Cordeiro pascal oferecido"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Massa sem Cristo"
+        },
+        {
+          "id": "c",
+          "text": "Fermento que deve ficar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Cristo, nosso Cordeiro pascal, foi oferecido em sacrifício por nós",
       "feedbackCorrect": "A nova massa existe porque o Cordeiro foi oferecido.",
       "feedbackWrong": {
-        "a": "O chamado é eliminar o velho fermento.",
-        "c": "A razão da nova massa é Cristo oferecido."
+        "b": "A razão da nova massa é Cristo oferecido.",
+        "c": "O chamado é eliminar o velho fermento."
       },
       "hint": "Veja quem é o Cordeiro pascal.",
       "learningObjective": "Ligar a páscoa a Cristo.",
@@ -566,23 +566,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Pois"
+          "text": "para"
         },
         {
           "id": "b",
-          "text": "para"
+          "text": "Pois"
         },
         {
           "id": "c",
           "text": "Portanto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que vocês sejam uma nova massa",
       "feedbackCorrect": "\"Para\" aponta o fim: serem nova massa, sem fermento.",
       "feedbackWrong": {
-        "a": "\"Pois\" introduz a razão do Cordeiro; o propósito é \"para\".",
+        "b": "\"Pois\" introduz a razão do Cordeiro; o propósito é \"para\".",
         "c": "\"Portanto\" abre o versículo; o propósito está em \"para\"."
       },
       "hint": "Procure a palavra antes de \"que vocês sejam\".",
@@ -606,11 +606,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Edificar e tropeçar são o mesmo gesto"
+          "text": "O saber que incha autoriza ignorar o fraco"
         },
         {
           "id": "b",
-          "text": "O amor que edifica cuida para a liberdade não ser tropeço"
+          "text": "O amor edifica para a liberdade não ser tropeço"
         },
         {
           "id": "c",
@@ -618,7 +618,7 @@
         },
         {
           "id": "d",
-          "text": "O saber que incha autoriza ignorar o fraco"
+          "text": "Edificar e tropeçar são o mesmo gesto"
         }
       ],
       "correctOptionId": "b",
@@ -626,9 +626,9 @@
       "evidenceSpan": "O saber incha, mas o amor edifica",
       "feedbackCorrect": "Amor que edifica se traduz em cuidado para não fazer o fraco cair.",
       "feedbackWrong": {
-        "a": "Edificar e tropeçar são opostos.",
+        "a": "8:9 manda cuidar do tropeço.",
         "c": "A liberdade é limitada pelo amor.",
-        "d": "8:9 manda cuidar do tropeço."
+        "d": "Edificar e tropeçar são opostos."
       },
       "hint": "Ligue \"edifica\" a \"tropeço\".",
       "learningObjective": "Relacionar amor e cuidado com o fraco.",
@@ -703,11 +703,11 @@
         },
         {
           "id": "b",
-          "text": "e"
+          "text": "ou"
         },
         {
           "id": "c",
-          "text": "ou"
+          "text": "e"
         }
       ],
       "correctOptionId": "a",
@@ -715,8 +715,8 @@
       "evidenceSpan": "O saber incha, mas o amor edifica",
       "feedbackCorrect": "\"Mas\" opõe inchamento e edificação.",
       "feedbackWrong": {
-        "b": "O conector de contraste é \"mas\".",
-        "c": "Não é alternativa com \"ou\"; é \"mas\"."
+        "b": "Não é alternativa com \"ou\"; é \"mas\".",
+        "c": "O conector de contraste é \"mas\"."
       },
       "hint": "Procure a conjunção entre \"incha\" e \"o amor\".",
       "learningObjective": "Notar o marcador de contraste.",
@@ -747,24 +747,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Páscoa sem Cordeiro"
+          "text": "Guardar o velho fermento"
         },
         {
           "id": "b",
-          "text": "Tirar o fermento"
+          "text": "Páscoa sem Cordeiro"
         },
         {
           "id": "c",
-          "text": "Guardar o velho fermento"
+          "text": "Tirar o fermento"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eliminem o velho fermento",
       "feedbackCorrect": "Paulo relê a páscoa: tirar fermento porque o Cordeiro foi oferecido.",
       "feedbackWrong": {
-        "a": "Há Cordeiro: Cristo foi oferecido.",
-        "c": "Os dois textos mandam remover o fermento."
+        "a": "Os dois textos mandam remover o fermento.",
+        "b": "Há Cordeiro: Cristo foi oferecido."
       },
       "hint": "Compare a ordem sobre o fermento.",
       "learningObjective": "Relacionar páscoa e pureza da igreja.",
@@ -792,11 +792,11 @@
         },
         {
           "id": "b",
-          "text": "homens"
+          "text": "Gostaria"
         },
         {
           "id": "c",
-          "text": "Gostaria"
+          "text": "homens"
         }
       ],
       "correctOptionId": "a",
@@ -804,8 +804,8 @@
       "evidenceSpan": "no entanto, cada um tem de Deus o seu próprio dom",
       "feedbackCorrect": "\"No entanto\" marca a virada: cada um tem de Deus o seu próprio dom.",
       "feedbackWrong": {
-        "b": "\"Homens\" é o objeto do desejo, não o conector.",
-        "c": "\"Gostaria\" é o desejo; a virada está em \"no entanto\"."
+        "b": "\"Gostaria\" é o desejo; a virada está em \"no entanto\".",
+        "c": "\"Homens\" é o objeto do desejo, não o conector."
       },
       "hint": "Procure a expressão que introduz \"cada um tem\".",
       "learningObjective": "Reconhecer o contraste desejo/dom.",
@@ -907,26 +907,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sinceridade"
+          "text": "maldade"
         },
         {
           "id": "b",
-          "text": "maldade"
+          "text": "sinceridade"
         },
         {
           "id": "c",
           "text": "velho fermento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com os asmos da sinceridade e da verdade",
       "feedbackCorrect": "A festa é com asmos de sinceridade e verdade, não com malícia.",
       "feedbackWrong": {
-        "b": "Maldade e malícia são o fermento a evitar.",
+        "a": "Maldade e malícia são o fermento a evitar.",
         "c": "O velho fermento é o que se rejeita."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Note com que pães a festa deve ser celebrada.",
       "learningObjective": "Sustentar a celebração em sinceridade e verdade.",
       "evidence": [
         "1 Coríntios 5:8"
@@ -947,29 +947,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Autoriza tolerar o fermento na massa"
+          "text": "Torna o corpo propriedade só minha"
         },
         {
           "id": "b",
-          "text": "Serve à pureza, ao templo do corpo e ao fraco"
+          "text": "Autoriza tolerar o fermento na massa"
         },
         {
           "id": "c",
-          "text": "Permite ignorar a consciência fraca"
+          "text": "Serve à pureza, ao templo do corpo e ao fraco"
         },
         {
           "id": "d",
-          "text": "Torna o corpo propriedade só minha"
+          "text": "Permite ignorar a consciência fraca"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a sua liberdade não se torne, de algum modo, um tropeço para os fracos",
       "feedbackCorrect": "Liberdade sem amor e sem pureza deixa de ser cristã.",
       "feedbackWrong": {
-        "a": "5:6–7 manda eliminar o fermento.",
-        "c": "8:9: a liberdade não pode ser tropeço.",
-        "d": "6:19–20: não sois de vós mesmos."
+        "a": "6:19–20: não sois de vós mesmos.",
+        "b": "5:6–7 manda eliminar o fermento.",
+        "d": "8:9: a liberdade não pode ser tropeço."
       },
       "hint": "Una caps. 5, 6 e 8.",
       "learningObjective": "Escolher a leitura sustentável da etapa.",
@@ -1087,24 +1087,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Corpo como culto"
+          "text": "Espírito ausente"
         },
         {
           "id": "b",
-          "text": "Corpo sem valor"
+          "text": "Corpo como culto"
         },
         {
           "id": "c",
-          "text": "Espírito ausente"
+          "text": "Corpo sem valor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o vosso corpo é o templo do Espírito Santo",
       "feedbackCorrect": "Templo e sacrifício vivo: o corpo pertence ao culto de Deus.",
       "feedbackWrong": {
-        "b": "Os dois textos dignificam o corpo diante de Deus.",
-        "c": "Em 6:19 o Espírito habita no corpo."
+        "a": "Em 6:19 o Espírito habita no corpo.",
+        "c": "Os dois textos dignificam o corpo diante de Deus."
       },
       "hint": "Compare templo e sacrifício vivo.",
       "learningObjective": "Ligar templo do Espírito ao culto racional.",
@@ -1128,7 +1128,7 @@
       "options": [
         {
           "id": "a",
-          "text": "alguém"
+          "text": "ama a Deus"
         },
         {
           "id": "b",
@@ -1136,16 +1136,16 @@
         },
         {
           "id": "c",
-          "text": "ama a Deus"
+          "text": "alguém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se alguém ama a Deus, essa pessoa é conhecida por Ele",
       "feedbackCorrect": "Conhecido por Deus é quem ama — não quem só julga saber.",
       "feedbackWrong": {
-        "a": "\"Alguém\" é genérico; a condição é amar a Deus.",
-        "b": "\"Mas\" introduz; a condição está em amar."
+        "b": "\"Mas\" introduz; a condição está em amar.",
+        "c": "\"Alguém\" é genérico; a condição é amar a Deus."
       },
       "hint": "Procure a condição do \"se\".",
       "learningObjective": "Sustentar que o amor a Deus é o critério.",

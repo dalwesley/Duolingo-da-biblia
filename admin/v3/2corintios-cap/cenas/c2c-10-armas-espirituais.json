@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "altivez"
+          "text": "especulações"
         },
         {
           "id": "b",
-          "text": "especulações"
+          "text": "altivez"
         },
         {
           "id": "c",
@@ -221,10 +221,10 @@
       "evidenceSpan": "levando cativo todo pensamento à obediência de Cristo",
       "feedbackCorrect": "Todo pensamento vai à obediência de Cristo.",
       "feedbackWrong": {
-        "a": "Altivez é o que se levanta contra Deus, não o destino do pensamento.",
-        "b": "Especulações são destruídas; o cativeiro é a Cristo."
+        "a": "Especulações são destruídas; o cativeiro é a Cristo.",
+        "b": "Altivez é o que se levanta contra Deus, não o destino do pensamento."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Note a quem a obediência do pensamento se dirige.",
       "learningObjective": "Identificar o destino do pensamento cativo.",
       "evidence": [
         "2 Coríntios 10:5"
@@ -249,15 +249,15 @@
         },
         {
           "id": "b",
-          "text": "Para lutar segundo a carne"
-        },
-        {
-          "id": "c",
           "text": "Só para aterrorizar por cartas"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Para comparar líderes entre si"
+        },
+        {
+          "id": "d",
+          "text": "Para lutar segundo a carne"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "para edificação e não para destruição de vocês",
       "feedbackCorrect": "A autoridade serve à edificação, não à destruição.",
       "feedbackWrong": {
-        "b": "10:3 nega a luta segundo a carne.",
-        "c": "10:9 nega o intuito de aterrorizar.",
-        "d": "10:12 critica a comparação vã."
+        "b": "10:9 nega o intuito de aterrorizar.",
+        "c": "10:12 critica a comparação vã.",
+        "d": "10:3 nega a luta segundo a carne."
       },
       "hint": "Veja o par edificação / destruição.",
       "learningObjective": "Observar o fim da autoridade.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por \"embora\"; \"segundo a carne\" fecha."
       },
-      "hint": "O versículo abre com \"embora\".",
+      "hint": "Note a carne em que andam e a luta que não segue esse modo.",
       "learningObjective": "Seguir o contraste de 10:3.",
       "evidence": [
         "2 Coríntios 10:3"
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fortalezas"
+          "text": "cartas"
         },
         {
           "id": "b",
-          "text": "cartas"
+          "text": "fortalezas"
         },
         {
           "id": "c",
           "text": "igrejas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para destruir fortalezas",
       "feedbackCorrect": "As armas destroem fortalezas, anulando sofismas.",
       "feedbackWrong": {
-        "b": "Cartas aparecem depois; aqui o objeto são fortalezas.",
+        "a": "Cartas aparecem depois; aqui o objeto são fortalezas.",
         "c": "A autoridade é para edificação, não para destruir igrejas."
       },
-      "hint": "Veja o objeto de \"destruir\".",
+      "hint": "Repare no alvo das armas que não são carnais.",
       "learningObjective": "Lembrar o alvo das armas.",
       "evidence": [
         "2 Coríntios 10:4"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Comparar-se é insensatez"
+          "text": "Medir-se é obrigatório"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Medir-se é obrigatório"
+          "text": "Comparar-se é insensatez"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "demonstram insensatez",
       "feedbackCorrect": "Quem se mede e se compara entre si demonstra insensatez.",
       "feedbackWrong": {
-        "b": "O texto chama isso de insensatez.",
-        "c": "Paulo diz que não tem coragem de se classificar assim."
+        "a": "Paulo diz que não tem coragem de se classificar assim.",
+        "b": "O texto chama isso de insensatez."
       },
       "hint": "Veja o que demonstram os que se comparam.",
       "learningObjective": "Ligar a comparação vã à insensatez.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "armas"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "armas"
         },
         {
           "id": "c",
           "text": "sofismas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não são carnais, mas sim poderosas em Deus",
       "feedbackCorrect": "\"Mas\" vira a página: não carnais, e sim poderosas em Deus.",
       "feedbackWrong": {
-        "a": "\"Armas\" é o tema; o contraste é marcado por \"mas\".",
+        "b": "\"Armas\" é o tema; o contraste é marcado por \"mas\".",
         "c": "\"Sofismas\" é o que se anula, não o marcador."
       },
       "hint": "Procure a conjunção no meio do contraste.",
@@ -502,15 +502,15 @@
         },
         {
           "id": "b",
-          "text": "Só especulações humanas são preservadas"
-        },
-        {
-          "id": "c",
           "text": "O pensamento fica livre de qualquer cativeiro"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A altivez governa o conhecimento de Deus"
+        },
+        {
+          "id": "d",
+          "text": "Só especulações humanas são preservadas"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Destruindo as especulações e toda a altivez",
       "feedbackCorrect": "Especulações e altivez caem; o pensamento fica cativo a Cristo.",
       "feedbackWrong": {
-        "b": "As especulações são destruídas.",
-        "c": "O texto fala de levar cativo todo pensamento.",
-        "d": "A altivez se levanta contra o conhecimento de Deus."
+        "b": "O texto fala de levar cativo todo pensamento.",
+        "c": "A altivez se levanta contra o conhecimento de Deus.",
+        "d": "As especulações são destruídas."
       },
       "hint": "Siga destruir → levar cativo.",
       "learningObjective": "Relacionar queda da altivez e cativeiro do pensamento.",
@@ -590,11 +590,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ostentação"
+          "text": "destruição"
         },
         {
           "id": "b",
-          "text": "destruição"
+          "text": "ostentação"
         },
         {
           "id": "c",
@@ -606,8 +606,8 @@
       "evidenceSpan": "para edificação e não para destruição",
       "feedbackCorrect": "O Senhor confiou autoridade para edificação.",
       "feedbackWrong": {
-        "a": "O termo do versículo é edificação.",
-        "b": "O texto exclui a destruição."
+        "a": "O texto exclui a destruição.",
+        "b": "O termo do versículo é edificação."
       },
       "hint": "Veja o primeiro fim depois de \"para\".",
       "learningObjective": "Lembrar o fim edificante da autoridade.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Luta só contra pessoas"
+          "text": "Luta espiritual, não carne"
         },
         {
           "id": "c",
-          "text": "Luta espiritual, não carne"
+          "text": "Luta só contra pessoas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não travamos a luta segundo a carne",
       "feedbackCorrect": "Nos dois textos, a luta não é segundo a carne.",
       "feedbackWrong": {
         "a": "As armas são poderosas em Deus.",
-        "b": "Efésios diz que não lutamos contra sangue e carne."
+        "c": "Efésios diz que não lutamos contra sangue e carne."
       },
       "hint": "Compare \"carne\" e a natureza da luta.",
       "learningObjective": "Relacionar as armas em Coríntios e Efésios.",
@@ -714,7 +714,7 @@
       "options": [
         {
           "id": "a",
-          "text": "conhecimento de Deus"
+          "text": "toda a altivez"
         },
         {
           "id": "b",
@@ -722,7 +722,7 @@
         },
         {
           "id": "c",
-          "text": "toda a altivez"
+          "text": "conhecimento de Deus"
         }
       ],
       "correctOptionId": "b",
@@ -730,8 +730,8 @@
       "evidenceSpan": "à obediência de Cristo",
       "feedbackCorrect": "O cativeiro do pensamento tem destino: a obediência de Cristo.",
       "feedbackWrong": {
-        "a": "O conhecimento de Deus é o que a altivez ataca.",
-        "c": "A altivez é destruída, não é o fim do pensamento."
+        "a": "A altivez é destruída, não é o fim do pensamento.",
+        "c": "O conhecimento de Deus é o que a altivez ataca."
       },
       "hint": "Olhe o complemento de \"levando cativo\".",
       "learningObjective": "Sustentar o fim da obediência de Cristo.",
@@ -758,24 +758,24 @@
         },
         {
           "id": "b",
-          "text": "A luta cristã depende de aparência pessoal"
+          "text": "Armas de Deus derrubam altivez e a autoridade edifica"
         },
         {
           "id": "c",
-          "text": "Armas de Deus derrubam altivez e a autoridade edifica"
+          "text": "A luta cristã depende de aparência pessoal"
         },
         {
           "id": "d",
           "text": "Comparar líderes entre si é o padrão sábio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "poderosas em Deus, para destruir fortalezas",
       "feedbackCorrect": "Armas poderosas em Deus e autoridade para edificar formam o eixo.",
       "feedbackWrong": {
         "a": "10:8 exclui a destruição.",
-        "b": "10:7 questiona quem se baseia nas aparências.",
+        "c": "10:7 questiona quem se baseia nas aparências.",
         "d": "10:12 chama isso de insensatez."
       },
       "hint": "Una fortalezas, edificação e 10:12.",

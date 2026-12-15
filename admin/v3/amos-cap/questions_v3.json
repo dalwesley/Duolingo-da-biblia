@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ferro"
-      },
-      {
-        "id": "b",
         "text": "Gileade"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Damasco"
+      },
+      {
+        "id": "c",
+        "text": "ferro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "transgressões de Damasco",
     "feedbackCorrect": "Damasco é a primeira nação nomeada no oráculo.",
     "feedbackWrong": {
-      "a": "Ferro descreve os trilhos, não a cidade.",
-      "b": "Gileade é a vítima, não a cidade julgada no início."
+      "a": "Gileade é a vítima, não a cidade julgada no início.",
+      "c": "Ferro descreve os trilhos, não a cidade."
     },
     "hint": "Procure o nome depois de \"transgressões de\".",
     "learningObjective": "Identificar Damasco no oráculo.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Assinaram paz com Damasco"
-      },
-      {
-        "id": "b",
         "text": "Levaram o povo em cativeiro para Edom"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Plantaram figueiras em Gileade"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Edificaram o templo em Jerusalém"
+      },
+      {
+        "id": "d",
+        "text": "Assinaram paz com Damasco"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "levaram em cativeiro todo o povo, para os entregarem a Edom",
     "feedbackCorrect": "Levaram todo o povo em cativeiro para entregar a Edom.",
     "feedbackWrong": {
-      "a": "O trecho não fala de paz com Damasco.",
-      "c": "Não há plantio de figueiras neste oráculo.",
-      "d": "O texto fala de cativeiro, não de edificar templo."
+      "b": "Não há plantio de figueiras neste oráculo.",
+      "c": "O texto fala de cativeiro, não de edificar templo.",
+      "d": "O trecho não fala de paz com Damasco."
     },
     "hint": "Veja a razão do castigo depois de \"porque\".",
     "learningObjective": "Observar o crime de Gaza.",
@@ -198,7 +198,7 @@
       "a": "\"Hino\" não aparece em 1:3.",
       "c": "\"Banquete\" não aparece em 1:3."
     },
-    "hint": "É a palavra depois de \"sustarei o\".",
+    "hint": "Note o que o Senhor recusa sustar contra Damasco.",
     "learningObjective": "Lembrar que o castigo não será sustado.",
     "evidence": [
       "Amós 1:3"
@@ -227,23 +227,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Violência sem consequência"
+        "text": "Crueldade chama juízo"
       },
       {
         "id": "b",
-        "text": "Crueldade chama juízo"
+        "text": "Violência sem consequência"
       },
       {
         "id": "c",
         "text": "Castigo sempre sustado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "trilharam Gileade com trilhos de ferro",
     "feedbackCorrect": "A crueldade contra indefesos chama o juízo que não se susta.",
     "feedbackWrong": {
-      "a": "O texto anuncia castigo, não impunidade.",
+      "b": "O texto anuncia castigo, não impunidade.",
       "c": "O Senhor diz que não sustará o castigo."
     },
     "hint": "Ligue a violência à recusa de sustar o castigo.",
@@ -306,20 +306,20 @@
       },
       {
         "id": "b",
-        "text": "Hazael"
+        "text": "Por isso"
       },
       {
         "id": "c",
-        "text": "Por isso"
+        "text": "Hazael"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Por isso, farei arder fogo",
     "feedbackCorrect": "\"Por isso\" introduz o fogo como resultado do crime.",
     "feedbackWrong": {
       "a": "\"Castelos\" são o que o fogo consome, não o marcador.",
-      "b": "\"Hazael\" é o alvo do fogo, não o marcador."
+      "c": "\"Hazael\" é o alvo do fogo, não o marcador."
     },
     "hint": "São as duas primeiras palavras do versículo.",
     "learningObjective": "Reconhecer o marcador de resultado em 1:4.",
@@ -342,29 +342,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O fogo é só metáfora sem juízo real"
-      },
-      {
-        "id": "b",
         "text": "Só Israel é julgado nestes versículos"
       },
       {
+        "id": "b",
+        "text": "Os crimes ficam sem qualquer resposta"
+      },
+      {
         "id": "c",
-        "text": "A crueldade gera o fogo do juízo anunciado"
+        "text": "O fogo é só metáfora sem juízo real"
       },
       {
         "id": "d",
-        "text": "Os crimes ficam sem qualquer resposta"
+        "text": "A crueldade gera o fogo do juízo anunciado"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Por isso, farei arder fogo",
     "feedbackCorrect": "Cada crime (crueldade, cativeiro, aliança quebrada) traz fogo e castigo.",
     "feedbackWrong": {
-      "a": "O texto anuncia fogo que consome castelos.",
-      "b": "Damasco, Gaza e Tiro são julgados aqui.",
-      "d": "O Senhor diz que não sustará o castigo."
+      "a": "Damasco, Gaza e Tiro são julgados aqui.",
+      "b": "O Senhor diz que não sustará o castigo.",
+      "c": "O texto anuncia fogo que consome castelos."
     },
     "hint": "Ligue o \"porque/pois\" ao \"Por isso\".",
     "learningObjective": "Relacionar crime e castigo nos oráculos.",
@@ -432,7 +432,7 @@
     "options": [
       {
         "id": "a",
-        "text": "colheita"
+        "text": "muralha"
       },
       {
         "id": "b",
@@ -440,7 +440,7 @@
       },
       {
         "id": "c",
-        "text": "muralha"
+        "text": "colheita"
       }
     ],
     "correctOptionId": "b",
@@ -448,10 +448,10 @@
     "evidenceSpan": "não se lembraram da aliança entre irmãos",
     "feedbackCorrect": "Não se lembraram da aliança entre irmãos.",
     "feedbackWrong": {
-      "a": "\"Colheita\" não aparece em 1:9.",
-      "c": "\"Muralha\" não é o que esqueceram."
+      "a": "\"Muralha\" não é o que esqueceram.",
+      "c": "\"Colheita\" não aparece em 1:9."
     },
-    "hint": "É a palavra depois de \"lembraram da\".",
+    "hint": "Note o que Tiro esqueceu no trato entre irmãos.",
     "learningObjective": "Lembrar o termo da aliança quebrada.",
     "evidence": [
       "Amós 1:9"
@@ -480,23 +480,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Paz eterna sem juízo"
+        "text": "Violência contra o irmão"
       },
       {
         "id": "b",
-        "text": "Violência contra o irmão"
+        "text": "Paz eterna sem juízo"
       },
       {
         "id": "c",
         "text": "Aliança sempre honrada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não se lembraram da aliança entre irmãos",
     "feedbackCorrect": "Nos dois textos, violência contra o irmão/aliança chama juízo.",
     "feedbackWrong": {
-      "a": "Os textos anunciam juízo, não paz sem conta.",
+      "b": "Os textos anunciam juízo, não paz sem conta.",
       "c": "O problema é precisamente a aliança esquecida."
     },
     "hint": "Compare a traição contra o irmão.",
@@ -556,23 +556,23 @@
     "options": [
       {
         "id": "a",
-        "text": "trilhos de ferro"
+        "text": "Assim diz"
       },
       {
         "id": "b",
-        "text": "Assim diz"
+        "text": "trilhos de ferro"
       },
       {
         "id": "c",
         "text": "não sustarei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "trilharam Gileade com trilhos de ferro",
     "feedbackCorrect": "Trilhos de ferro sobre Gileade nomeiam a crueldade.",
     "feedbackWrong": {
-      "b": "\"Assim diz\" abre a fórmula, não descreve a crueldade.",
+      "a": "\"Assim diz\" abre a fórmula, não descreve a crueldade.",
       "c": "\"Não sustarei\" anuncia o juízo, não o crime."
     },
     "hint": "Procure a imagem depois de \"porque\".",
@@ -596,7 +596,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Crueldade contra indefesos não importa a Deus"
+        "text": "Só Israel é julgado nestes oráculos"
       },
       {
         "id": "b",
@@ -604,11 +604,11 @@
       },
       {
         "id": "c",
-        "text": "Só Israel é julgado nestes oráculos"
+        "text": "Quebrar aliança entre irmãos não tem peso"
       },
       {
         "id": "d",
-        "text": "Quebrar aliança entre irmãos não tem peso"
+        "text": "Crueldade contra indefesos não importa a Deus"
       }
     ],
     "correctOptionId": "b",
@@ -616,9 +616,9 @@
     "evidenceSpan": "não sustarei o castigo",
     "feedbackCorrect": "O Senhor não esquece a crueldade contra povos indefesos.",
     "feedbackWrong": {
-      "a": "O castigo vem exatamente por essa crueldade.",
-      "c": "Damasco, Gaza e Tiro são julgados.",
-      "d": "1:9 cita a aliança esquecida como razão."
+      "a": "Damasco, Gaza e Tiro são julgados.",
+      "c": "1:9 cita a aliança esquecida como razão.",
+      "d": "O castigo vem exatamente por essa crueldade."
     },
     "hint": "Una Gileade, cativos e aliança esquecida.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -688,26 +688,26 @@
     "options": [
       {
         "id": "a",
-        "text": "transgressões"
+        "text": "festas"
       },
       {
         "id": "b",
-        "text": "colheitas"
+        "text": "transgressões"
       },
       {
         "id": "c",
-        "text": "festas"
+        "text": "colheitas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Por três transgressões de Damasco",
     "feedbackCorrect": "Transgressões é o termo que carrega a conta do Senhor.",
     "feedbackWrong": {
-      "b": "\"Colheitas\" não aparece em 1:3.",
-      "c": "\"Festas\" não é o que o Senhor conta aqui."
+      "a": "\"Festas\" não é o que o Senhor conta aqui.",
+      "c": "\"Colheitas\" não aparece em 1:3."
     },
-    "hint": "É a palavra depois de \"três\".",
+    "hint": "Note o que se conta por três e por quatro em Damasco.",
     "learningObjective": "Lembrar o termo central do oráculo.",
     "evidence": [
       "Amós 1:3"
@@ -812,7 +812,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sandálias"
+        "text": "castigo"
       },
       {
         "id": "b",
@@ -820,7 +820,7 @@
       },
       {
         "id": "c",
-        "text": "castigo"
+        "text": "sandálias"
       }
     ],
     "correctOptionId": "b",
@@ -828,8 +828,8 @@
     "evidenceSpan": "os justos são vendidos por dinheiro",
     "feedbackCorrect": "Os justos são vendidos por dinheiro.",
     "feedbackWrong": {
-      "a": "Sandálias são o preço do necessitado, não dos justos neste trecho.",
-      "c": "Castigo é o que não se sustará, não o preço da venda."
+      "a": "Castigo é o que não se sustará, não o preço da venda.",
+      "c": "Sandálias são o preço do necessitado, não dos justos neste trecho."
     },
     "hint": "Procure a palavra depois de \"vendidos por\".",
     "learningObjective": "Identificar o preço da injustiça.",
@@ -852,11 +852,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Profetizem mais alto"
+        "text": "Não profetizem"
       },
       {
         "id": "b",
-        "text": "Não profetizem"
+        "text": "Edifiquem um altar"
       },
       {
         "id": "c",
@@ -864,19 +864,19 @@
       },
       {
         "id": "d",
-        "text": "Edifiquem um altar"
+        "text": "Profetizem mais alto"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "disseram aos profetas: Não profetizem",
     "feedbackCorrect": "Mandaram: Não profetizem.",
     "feedbackWrong": {
-      "a": "O texto manda calar, não falar mais alto.",
+      "b": "O versículo não manda edificar altar.",
       "c": "Não há ordem de voltar ao Egito aqui.",
-      "d": "O versículo não manda edificar altar."
+      "d": "O texto manda calar, não falar mais alto."
     },
-    "hint": "Leia o fim do versículo.",
+    "hint": "Note a ordem com que o povo cala os profetas.",
     "learningObjective": "Observar o silenciamento dos profetas.",
     "evidence": [
       "Amós 2:12"
@@ -961,7 +961,7 @@
       "b": "\"Chuva\" não aparece em 2:4.",
       "c": "\"Muralha\" não é o que rejeitaram."
     },
-    "hint": "É a palavra depois de \"rejeitaram a\".",
+    "hint": "Olhe o que Judá largou junto dos estatutos.",
     "learningObjective": "Lembrar o que Judá rejeitou.",
     "evidence": [
       "Amós 2:4"
@@ -990,24 +990,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel isento do juízo"
-      },
-      {
-        "id": "b",
         "text": "Aliança também responde"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Só nações pagãs pagam"
+      },
+      {
+        "id": "c",
+        "text": "Israel isento do juízo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os justos são vendidos por dinheiro",
     "feedbackCorrect": "O povo da aliança também responde: vende o justo por dinheiro.",
     "feedbackWrong": {
-      "a": "O castigo de Israel não será sustado.",
-      "c": "O capítulo 2 vira contra Judá e Israel."
+      "b": "O capítulo 2 vira contra Judá e Israel.",
+      "c": "O castigo de Israel não será sustado."
     },
     "hint": "Ligue a venda do justo ao juízo sobre Israel.",
     "learningObjective": "Ligar a opressão ao juízo do povo da aliança.",
@@ -1084,7 +1084,7 @@
       "a": "\"Quatro\" faz parte da fórmula, não da razão.",
       "b": "\"Israel\" nomeia o povo, não a razão gramatical."
     },
-    "hint": "É a palavra curta antes de \"os justos\".",
+    "hint": "Note o elo entre o castigo e a venda por dinheiro.",
     "learningObjective": "Reconhecer o marcador de causa em 2:6.",
     "evidence": [
       "Amós 2:6"
@@ -1105,29 +1105,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os profetas foram sempre bem acolhidos"
+        "text": "Os nazireus pediram vinho ao Senhor"
       },
       {
         "id": "b",
-        "text": "Deus libertou e enviou; o povo calou e corrompeu"
-      },
-      {
-        "id": "c",
         "text": "Israel nunca recebeu libertação alguma"
       },
       {
+        "id": "c",
+        "text": "Deus libertou e enviou; o povo calou e corrompeu"
+      },
+      {
         "id": "d",
-        "text": "Os nazireus pediram vinho ao Senhor"
+        "text": "Os profetas foram sempre bem acolhidos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "deram vinho aos nazireus",
     "feedbackCorrect": "Deus libertou e suscitou enviados; o povo corrompeu e calou.",
     "feedbackWrong": {
-      "a": "2:12 manda: Não profetizem.",
-      "c": "2:10 lembra o êxodo e o deserto.",
-      "d": "O povo deu vinho aos nazireus, corrompendo-os."
+      "a": "O povo deu vinho aos nazireus, corrompendo-os.",
+      "b": "2:10 lembra o êxodo e o deserto.",
+      "d": "2:12 manda: Não profetizem."
     },
     "hint": "Compare 2:10–11 com o \"Mas\" de 2:12.",
     "learningObjective": "Relacionar graça passada e rejeição presente.",
@@ -1173,7 +1173,7 @@
     "feedbackWrong": {
       "default": "Judá primeiro; rejeição dos enviados por último."
     },
-    "hint": "Comece por Judá; o silenciamento fecha.",
+    "hint": "Note como o juízo da lei desprezada alcança quem oprime o justo e recusa os enviados.",
     "learningObjective": "Seguir o movimento do oráculo duplo.",
     "evidence": [
       "Amós 2:4–12"
@@ -1195,26 +1195,26 @@
     "options": [
       {
         "id": "a",
-        "text": "nazireus"
+        "text": "reis"
       },
       {
         "id": "b",
-        "text": "anjos"
+        "text": "nazireus"
       },
       {
         "id": "c",
-        "text": "reis"
+        "text": "anjos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "deram vinho aos nazireus",
     "feedbackCorrect": "Deram vinho aos nazireus, corrompendo o consagrado.",
     "feedbackWrong": {
-      "b": "\"Anjos\" não aparece em 2:12.",
-      "c": "\"Reis\" não é o objeto dessa frase."
+      "a": "\"Reis\" não é o objeto dessa frase.",
+      "c": "\"Anjos\" não aparece em 2:12."
     },
-    "hint": "É a palavra depois de \"vinho aos\".",
+    "hint": "Note quem recebeu o vinho na fala que cala os profetas.",
     "learningObjective": "Lembrar quem foi corrompido com vinho.",
     "evidence": [
       "Amós 2:12"
@@ -1243,24 +1243,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Não torcer o direito"
-      },
-      {
-        "id": "b",
         "text": "Vender o justo é lícito"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sandálias sem valor moral"
+      },
+      {
+        "id": "c",
+        "text": "Não torcer o direito"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os justos são vendidos por dinheiro",
     "feedbackCorrect": "Nos dois textos, torcer o direito do justo é pecado grave.",
     "feedbackWrong": {
-      "b": "Os textos condenam torcer o direito.",
-      "c": "O preço baixo mostra desprezo pelo necessitado."
+      "a": "Os textos condenam torcer o direito.",
+      "b": "O preço baixo mostra desprezo pelo necessitado."
     },
     "hint": "Compare a venda do justo e o direito.",
     "learningObjective": "Relacionar a opressão de Amós à Lei.",
@@ -1319,7 +1319,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pó da terra"
+        "text": "santo nome"
       },
       {
         "id": "b",
@@ -1327,18 +1327,18 @@
       },
       {
         "id": "c",
-        "text": "santo nome"
+        "text": "pó da terra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "profanando o meu santo nome",
     "feedbackCorrect": "Profanam o santo nome do Senhor.",
     "feedbackWrong": {
-      "a": "\"Pó da terra\" descreve a opressão, não o que é profanado.",
-      "b": "\"Caminho\" dos mansos é pervertido, não o nome."
+      "b": "\"Caminho\" dos mansos é pervertido, não o nome.",
+      "c": "\"Pó da terra\" descreve a opressão, não o que é profanado."
     },
-    "hint": "Procure o fim do versículo.",
+    "hint": "Olhe o que pai e filho mancham ao tomar a mesma jovem.",
     "learningObjective": "Sustentar a profanação do nome com o texto.",
     "evidence": [
       "Amós 2:7"
@@ -1367,7 +1367,7 @@
       },
       {
         "id": "c",
-        "text": "O povo da aliança também responde por opressão"
+        "text": "O povo da aliança responde por opressão"
       },
       {
         "id": "d",
@@ -1427,7 +1427,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 2, Miqueias 3 e Atos 7."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Compare a recusa dos enviados com a denúncia dos príncipes e o resumo da resistência.",
     "learningObjective": "Ver a rejeição dos enviados no fio bíblico.",
     "evidence": [
       "Amós 2:11–12",
@@ -1451,23 +1451,23 @@
     "options": [
       {
         "id": "a",
-        "text": "muros"
+        "text": "justos"
       },
       {
         "id": "b",
-        "text": "justos"
+        "text": "muros"
       },
       {
         "id": "c",
         "text": "anjos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "os justos são vendidos por dinheiro",
     "feedbackCorrect": "Justos é o termo que carrega a injustiça de Israel.",
     "feedbackWrong": {
-      "a": "\"Muros\" não é quem é vendido.",
+      "b": "\"Muros\" não é quem é vendido.",
       "c": "\"Anjos\" não aparece em 2:6."
     },
     "hint": "É o sujeito de \"são vendidos\".",
@@ -1499,24 +1499,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Acolher toda profecia"
+        "text": "Silêncio sem culpa"
       },
       {
         "id": "b",
-        "text": "Resistir aos enviados"
+        "text": "Acolher toda profecia"
       },
       {
         "id": "c",
-        "text": "Silêncio sem culpa"
+        "text": "Resistir aos enviados"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "disseram aos profetas: Não profetizem",
     "feedbackCorrect": "Nos dois textos, o povo resiste aos enviados de Deus.",
     "feedbackWrong": {
-      "a": "Os textos mostram rejeição, não acolhida plena.",
-      "c": "Calar os enviados é tratado como pecado."
+      "a": "Calar os enviados é tratado como pecado.",
+      "b": "Os textos mostram rejeição, não acolhida plena."
     },
     "hint": "Compare o tratamento dos profetas.",
     "learningObjective": "Ligar o silenciamento em Amós à resistência em Atos.",
@@ -1615,29 +1615,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ficarão isentas"
+        "text": "Serão ampliadas"
       },
       {
         "id": "b",
-        "text": "Virarão templos"
-      },
-      {
-        "id": "c",
         "text": "Perecerão"
       },
       {
+        "id": "c",
+        "text": "Virarão templos"
+      },
+      {
         "id": "d",
-        "text": "Serão ampliadas"
+        "text": "Ficarão isentas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "as casas de marfim perecerão",
     "feedbackCorrect": "As casas de marfim perecerão; as grandes casas serão destruídas.",
     "feedbackWrong": {
-      "a": "Não há isenção para as casas de luxo.",
-      "b": "Não se tornam templos; perecem.",
-      "d": "O texto anuncia destruição, não ampliação."
+      "a": "O texto anuncia destruição, não ampliação.",
+      "c": "Não se tornam templos; perecem.",
+      "d": "Não há isenção para as casas de luxo."
     },
     "hint": "Veja o verbo ligado às casas de marfim.",
     "learningObjective": "Observar o fim do luxo anunciado.",
@@ -1705,24 +1705,24 @@
     "options": [
       {
         "id": "a",
-        "text": "paz"
-      },
-      {
-        "id": "b",
         "text": "justiça"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "violência"
+      },
+      {
+        "id": "c",
+        "text": "paz"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "armazenando nos seus palácios a violência e a devastação",
     "feedbackCorrect": "Armazena violência e devastação.",
     "feedbackWrong": {
-      "a": "\"Paz\" não é o que armazenam.",
-      "b": "O texto diz que não sabem fazer o justo."
+      "a": "O texto diz que não sabem fazer o justo.",
+      "c": "\"Paz\" não é o que armazenam."
     },
     "hint": "É a palavra antes de \"e a devastação\".",
     "learningObjective": "Lembrar o que enche os palácios.",
@@ -1753,7 +1753,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Palácios sem consequência"
+        "text": "Luxo sempre protegido"
       },
       {
         "id": "b",
@@ -1761,7 +1761,7 @@
       },
       {
         "id": "c",
-        "text": "Luxo sempre protegido"
+        "text": "Palácios sem consequência"
       }
     ],
     "correctOptionId": "b",
@@ -1769,8 +1769,8 @@
     "evidenceSpan": "armazenando nos seus palácios a violência",
     "feedbackCorrect": "Acumular violência nas fortalezas chama o Senhor contra si.",
     "feedbackWrong": {
-      "a": "3:11 anuncia saque dos palácios.",
-      "c": "As casas de marfim perecerão."
+      "a": "As casas de marfim perecerão.",
+      "c": "3:11 anuncia saque dos palácios."
     },
     "hint": "Ligue o armazenamento ao juízo que vem.",
     "learningObjective": "Ligar a violência acumulada ao juízo.",
@@ -1828,26 +1828,26 @@
     "options": [
       {
         "id": "a",
-        "text": "terra"
-      },
-      {
-        "id": "b",
         "text": "inimigo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Portanto"
+      },
+      {
+        "id": "c",
+        "text": "terra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Portanto, assim diz o Senhor Deus",
     "feedbackCorrect": "\"Portanto\" introduz o juízo como resultado.",
     "feedbackWrong": {
-      "a": "\"Terra\" é o que será cercada, não o marcador.",
-      "b": "\"Inimigo\" é o agente do juízo, não o marcador."
+      "a": "\"Inimigo\" é o agente do juízo, não o marcador.",
+      "c": "\"Terra\" é o que será cercada, não o marcador."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note a palavra que liga a opressão ao cerco do inimigo.",
     "learningObjective": "Reconhecer o marcador de resultado.",
     "evidence": [
       "Amós 3:11"
@@ -1872,25 +1872,25 @@
       },
       {
         "id": "b",
-        "text": "As nações não devem olhar Samaria"
-      },
-      {
-        "id": "c",
         "text": "Só Betel é julgado; os palácios ficam"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "A opressão interna traz inimigo e saque"
+      },
+      {
+        "id": "d",
+        "text": "As nações não devem olhar Samaria"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "os teus palácios serão saqueados",
     "feedbackCorrect": "A opressão vista em Samaria traz inimigo, saque e casas destruídas.",
     "feedbackWrong": {
       "a": "As nações são convocadas e o inimigo vem.",
-      "b": "3:9 manda Asdode e Egito verem.",
-      "c": "3:15 destrói também as casas de luxo."
+      "b": "3:15 destrói também as casas de luxo.",
+      "d": "3:9 manda Asdode e Egito verem."
     },
     "hint": "Ligue tumultos, violência e o \"Portanto\".",
     "learningObjective": "Relacionar opressão e juízo no trecho.",
@@ -1958,7 +1958,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rios"
+        "text": "fortalezas"
       },
       {
         "id": "b",
@@ -1966,18 +1966,18 @@
       },
       {
         "id": "c",
-        "text": "fortalezas"
+        "text": "rios"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "derrubará as tuas fortalezas",
     "feedbackCorrect": "Derrubará as fortalezas; os palácios serão saqueados.",
     "feedbackWrong": {
-      "a": "\"Rios\" não é o que se derruba aqui.",
-      "b": "\"Nuvens\" não aparece em 3:11."
+      "b": "\"Nuvens\" não aparece em 3:11.",
+      "c": "\"Rios\" não é o que se derruba aqui."
     },
-    "hint": "É a palavra depois de \"derrubará as tuas\".",
+    "hint": "Olhe o que o inimigo derruba ao cercar a terra.",
     "learningObjective": "Lembrar o alvo do derrube.",
     "evidence": [
       "Amós 3:11"
@@ -2006,24 +2006,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Casas grandes vazias"
-      },
-      {
-        "id": "b",
         "text": "Luxo sem nenhum juízo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Palácios eternamente firmes"
+      },
+      {
+        "id": "c",
+        "text": "Casas grandes vazias"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "as grandes casas serão destruídas",
     "feedbackCorrect": "Nos dois textos, casas grandes ligadas à injustiça não ficam de pé.",
     "feedbackWrong": {
-      "b": "Os textos anunciam juízo sobre o luxo injusto.",
-      "c": "As casas serão destruídas."
+      "a": "Os textos anunciam juízo sobre o luxo injusto.",
+      "b": "As casas serão destruídas."
     },
     "hint": "Compare o fim das casas grandes.",
     "learningObjective": "Relacionar casas de luxo em Amós e Isaías.",
@@ -2082,24 +2082,24 @@
     "options": [
       {
         "id": "a",
-        "text": "verão"
+        "text": "inverno"
       },
       {
         "id": "b",
-        "text": "marfim"
+        "text": "verão"
       },
       {
         "id": "c",
-        "text": "inverno"
+        "text": "marfim"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "as casas de marfim perecerão",
     "feedbackCorrect": "Casas de marfim: luxo que perece no juízo.",
     "feedbackWrong": {
-      "a": "\"Verão\" nomeia a outra casa, não o material.",
-      "c": "\"Inverno\" nomeia a estação da casa, não o material que perece."
+      "a": "\"Inverno\" nomeia a estação da casa, não o material que perece.",
+      "b": "\"Verão\" nomeia a outra casa, não o material."
     },
     "hint": "Procure o material das casas no meio do versículo.",
     "learningObjective": "Sustentar o juízo sobre o luxo com o texto.",
@@ -2122,11 +2122,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o culto importa; casas ficam de fora"
+        "text": "As nações não devem ver Samaria"
       },
       {
         "id": "b",
-        "text": "Violência acumulada traz o Senhor contra as fortalezas"
+        "text": "Só o culto importa; casas ficam de fora"
       },
       {
         "id": "c",
@@ -2134,17 +2134,17 @@
       },
       {
         "id": "d",
-        "text": "As nações não devem ver Samaria"
+        "text": "Violência acumulada traz o Senhor contra as fortalezas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "armazenando nos seus palácios a violência",
     "feedbackCorrect": "Quem acumula violência nas fortalezas encontra o Senhor contra si.",
     "feedbackWrong": {
-      "a": "3:15 julga também as casas.",
-      "c": "Há inimigo, saque e destruição.",
-      "d": "3:9 convoca testemunhas."
+      "a": "3:9 convoca testemunhas.",
+      "b": "3:15 julga também as casas.",
+      "c": "Há inimigo, saque e destruição."
     },
     "hint": "Una armazenamento, inimigo e casas de marfim.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2190,7 +2190,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 3, Isaías 5 e Tiago 5."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Note o juízo sobre a riqueza em casas de marfim e em casas grandes.",
     "learningObjective": "Ver o juízo do luxo injusto no fio bíblico.",
     "evidence": [
       "Amós 3:15",
@@ -2214,26 +2214,26 @@
     "options": [
       {
         "id": "a",
-        "text": "palha"
+        "text": "devastação"
       },
       {
         "id": "b",
-        "text": "barro"
+        "text": "palha"
       },
       {
         "id": "c",
-        "text": "devastação"
+        "text": "barro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a violência e a devastação",
     "feedbackCorrect": "Violência e devastação enchem os palácios.",
     "feedbackWrong": {
-      "a": "\"Palha\" não é o que se armazena.",
-      "b": "\"Barro\" não aparece em 3:10."
+      "b": "\"Palha\" não é o que se armazena.",
+      "c": "\"Barro\" não aparece em 3:10."
     },
-    "hint": "É a palavra depois de \"e a\".",
+    "hint": "Note o mal guardado nos palácios ao lado da violência.",
     "learningObjective": "Lembrar o segundo termo do armazenamento injusto.",
     "evidence": [
       "Amós 3:10"
@@ -2261,24 +2261,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Palácios sempre seguros"
-      },
-      {
-        "id": "b",
         "text": "Sião edificada com sangue"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Violência sem juízo algum"
+      },
+      {
+        "id": "c",
+        "text": "Palácios sempre seguros"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "armazenando nos seus palácios a violência",
     "feedbackCorrect": "Nos dois textos, violência edificada/armazenada chama juízo sobre a cidade.",
     "feedbackWrong": {
-      "a": "Fortalezas e casas caem.",
-      "c": "Os textos anunciam juízo."
+      "b": "Os textos anunciam juízo.",
+      "c": "Fortalezas e casas caem."
     },
     "hint": "Compare violência e juízo urbano.",
     "learningObjective": "Ligar a violência de Amós à de Miqueias.",
@@ -2337,23 +2337,23 @@
     "options": [
       {
         "id": "a",
-        "text": "pobres"
+        "text": "maridos"
       },
       {
         "id": "b",
-        "text": "maridos"
+        "text": "pobres"
       },
       {
         "id": "c",
         "text": "monte"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "oprimem os pobres",
     "feedbackCorrect": "Oprimem os pobres e esmagam os necessitados.",
     "feedbackWrong": {
-      "b": "Os maridos ouvem a ordem \"Dá cá\"; não são os oprimidos nomeados.",
+      "a": "Os maridos ouvem a ordem \"Dá cá\"; não são os oprimidos nomeados.",
       "c": "O monte é o lugar de Samaria, não a vítima."
     },
     "hint": "Procure o objeto de \"oprimem\".",
@@ -2401,7 +2401,7 @@
       "c": "O trecho fala de falta de pão, não de ouro.",
       "d": "Não há anúncio de paz aqui."
     },
-    "hint": "Veja o que Deus deixou em todas as cidades.",
+    "hint": "Repare na falta de pão e na recusa de voltar.",
     "learningObjective": "Observar a escassez enviada.",
     "evidence": [
       "Amós 4:6"
@@ -2471,22 +2471,22 @@
       },
       {
         "id": "b",
-        "text": "escassez"
+        "text": "festa"
       },
       {
         "id": "c",
-        "text": "festa"
+        "text": "escassez"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vos deixei com escassez de alimento",
     "feedbackCorrect": "Escassez de alimento em todas as cidades.",
     "feedbackWrong": {
       "a": "\"Abundância\" contradiz o texto.",
-      "c": "\"Festa\" não aparece em 4:6."
+      "b": "\"Festa\" não aparece em 4:6."
     },
-    "hint": "É a palavra depois de \"com\".",
+    "hint": "Repare que a fome não os faz voltar.",
     "learningObjective": "Lembrar a palavra da falta enviada.",
     "evidence": [
       "Amós 4:6"
@@ -2590,23 +2590,23 @@
     "options": [
       {
         "id": "a",
-        "text": "no entanto"
+        "text": "alimento"
       },
       {
         "id": "b",
-        "text": "alimento"
+        "text": "no entanto"
       },
       {
         "id": "c",
         "text": "cidades"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "no entanto, não vos convertestes a mim",
     "feedbackCorrect": "\"No entanto\" introduz a recusa de conversão.",
     "feedbackWrong": {
-      "b": "\"Alimento\" descreve a falta, não o contraste.",
+      "a": "\"Alimento\" descreve a falta, não o contraste.",
       "c": "\"Cidades\" situam a escassez, não o contraste."
     },
     "hint": "São as duas palavras antes de \"não vos convertestes\".",
@@ -2630,29 +2630,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Betel mostra arrependimento verdadeiro"
-      },
-      {
-        "id": "b",
         "text": "Oprimir pobres fica fora do oráculo"
       },
       {
+        "id": "b",
+        "text": "Betel mostra arrependimento verdadeiro"
+      },
+      {
         "id": "c",
-        "text": "A escassez prova conversão sincera"
+        "text": "Opressão e culto vazio resistem à disciplina"
       },
       {
         "id": "d",
-        "text": "Opressão e culto vazio resistem à disciplina"
+        "text": "A escassez prova conversão sincera"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não vos convertestes a mim",
     "feedbackCorrect": "Oprimem pobres, ritualizam em Betel, e mesmo assim não se convertem.",
     "feedbackWrong": {
-      "a": "4:4 ironiza o culto que aumenta transgressão.",
-      "b": "4:1 abre com a opressão.",
-      "c": "O texto diz que não se converteram."
+      "a": "4:1 abre com a opressão.",
+      "b": "4:4 ironiza o culto que aumenta transgressão.",
+      "d": "O texto diz que não se converteram."
     },
     "hint": "Una 4:1, 4:4 e o refrão de 4:6–8.",
     "learningObjective": "Relacionar opressão, culto e coração duro.",
@@ -2768,7 +2768,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Povo que não busca o Senhor"
+        "text": "Arrependimento imediato total"
       },
       {
         "id": "b",
@@ -2776,16 +2776,16 @@
       },
       {
         "id": "c",
-        "text": "Arrependimento imediato total"
+        "text": "Povo que não busca o Senhor"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não vos convertestes a mim",
     "feedbackCorrect": "Nos dois textos, o povo sofre e ainda assim não busca o Senhor.",
     "feedbackWrong": {
-      "b": "A escassez vem como disciplina com chamado.",
-      "c": "Os textos afirmam a recusa de buscar."
+      "a": "Os textos afirmam a recusa de buscar.",
+      "b": "A escassez vem como disciplina com chamado."
     },
     "hint": "Compare a recusa de voltar-se a Deus.",
     "learningObjective": "Relacionar a não conversão em Amós e Isaías.",
@@ -2884,7 +2884,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A escassez veio por acaso sem Deus"
+        "text": "Oprimir pobres não entra no oráculo"
       },
       {
         "id": "b",
@@ -2896,7 +2896,7 @@
       },
       {
         "id": "d",
-        "text": "Oprimir pobres não entra no oráculo"
+        "text": "A escassez veio por acaso sem Deus"
       }
     ],
     "correctOptionId": "b",
@@ -2904,9 +2904,9 @@
     "evidenceSpan": "não se converteram a mim",
     "feedbackCorrect": "Mesmo com fome e sede enviadas, o povo não voltou a ele.",
     "feedbackWrong": {
-      "a": "O Senhor diz \"vos deixei\" e \"retenho\".",
+      "a": "4:1 acusa a opressão.",
       "c": "4:4 ironiza o culto transgressor.",
-      "d": "4:1 acusa a opressão."
+      "d": "O Senhor diz \"vos deixei\" e \"retenho\"."
     },
     "hint": "Una opressão, culto irônico e o refrão.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -2952,7 +2952,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 4, Isaías 9 e Apocalipse 9."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Note a fome e as pragas que não geram busca nem conversão.",
     "learningObjective": "Ver o endurecimento sob disciplina no fio bíblico.",
     "evidence": [
       "Amós 4:6",
@@ -2976,24 +2976,24 @@
     "options": [
       {
         "id": "a",
-        "text": "converteram"
+        "text": "viajaram"
       },
       {
         "id": "b",
-        "text": "beberam"
+        "text": "converteram"
       },
       {
         "id": "c",
-        "text": "viajaram"
+        "text": "beberam"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não se converteram a mim",
     "feedbackCorrect": "Não se converteram a ele, apesar da sede.",
     "feedbackWrong": {
-      "b": "Buscaram beber e não se saciaram; a falha é a conversão.",
-      "c": "Eles vagaram; o problema é não se converterem."
+      "a": "Eles vagaram; o problema é não se converterem.",
+      "c": "Buscaram beber e não se saciaram; a falha é a conversão."
     },
     "hint": "É o verbo do refrão final.",
     "learningObjective": "Lembrar o termo da recusa central.",
@@ -3103,20 +3103,20 @@
       },
       {
         "id": "b",
-        "text": "Betel"
+        "text": "vida"
       },
       {
         "id": "c",
-        "text": "vida"
+        "text": "Betel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não busquem Betel",
     "feedbackCorrect": "Não busquem Betel; Gilgal e Berseba também caem.",
     "feedbackWrong": {
       "a": "\"Casa\" não é o santuário proibido aqui.",
-      "c": "\"Vida\" é a promessa de quem busca o Senhor."
+      "b": "\"Vida\" é a promessa de quem busca o Senhor."
     },
     "hint": "Leia o começo da proibição.",
     "learningObjective": "Identificar o culto proibido.",
@@ -3139,7 +3139,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um mercado de trigo"
+        "text": "O juízo"
       },
       {
         "id": "b",
@@ -3147,23 +3147,23 @@
       },
       {
         "id": "c",
-        "text": "O juízo"
+        "text": "Um mercado de trigo"
       },
       {
         "id": "d",
         "text": "Festas sem juízo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "Aborreçam o mal, amem o bem e estabeleçam o juízo na porta.",
     "feedbackWrong": {
-      "a": "O texto manda juízo, não comércio.",
       "b": "Betel é o lugar a não buscar.",
+      "c": "O texto manda juízo, não comércio.",
       "d": "O chamado é ao juízo, não a festas vazias."
     },
-    "hint": "Veja o que se estabelece na porta.",
+    "hint": "Repare no ódio ao mal e no amor ao bem.",
     "learningObjective": "Observar o chamado ao juízo na porta.",
     "evidence": [
       "Amós 5:15"
@@ -3229,7 +3229,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Betel"
+        "text": "ouro"
       },
       {
         "id": "b",
@@ -3237,7 +3237,7 @@
       },
       {
         "id": "c",
-        "text": "ouro"
+        "text": "culto"
       }
     ],
     "correctOptionId": "b",
@@ -3245,8 +3245,8 @@
     "evidenceSpan": "Busquem o bem e não o mal",
     "feedbackCorrect": "Busquem o bem e não o mal, para que vivam.",
     "feedbackWrong": {
-      "a": "Betel é o lugar a não buscar.",
-      "c": "\"Ouro\" não aparece no chamado."
+      "a": "\"Ouro\" não aparece no chamado.",
+      "c": "Não é \"culto\". O versículo diz \"bem\": Busquem o bem e não o mal."
     },
     "hint": "É o oposto do mal no versículo.",
     "learningObjective": "Lembrar o que se deve buscar.",
@@ -3277,7 +3277,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Betel como fonte de vida"
+        "text": "Vida sem buscar o Senhor"
       },
       {
         "id": "b",
@@ -3285,7 +3285,7 @@
       },
       {
         "id": "c",
-        "text": "Vida sem buscar o Senhor"
+        "text": "Betel como fonte de vida"
       }
     ],
     "correctOptionId": "b",
@@ -3293,8 +3293,8 @@
     "evidenceSpan": "Busquem-me e terão vida",
     "feedbackCorrect": "A vida vem de buscar o Senhor, não os santuários vazios.",
     "feedbackWrong": {
-      "a": "5:5 proíbe buscar Betel.",
-      "c": "A vida está ligada a buscá-lo."
+      "a": "A vida está ligada a buscá-lo.",
+      "c": "5:5 proíbe buscar Betel."
     },
     "hint": "Ligue o convite à promessa de vida.",
     "learningObjective": "Ligar busca e vida.",
@@ -3352,7 +3352,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "Busquem"
       },
       {
         "id": "b",
@@ -3360,16 +3360,16 @@
       },
       {
         "id": "c",
-        "text": "Busquem"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que vivam",
     "feedbackCorrect": "\"Para que\" introduz o propósito: viver.",
     "feedbackWrong": {
-      "b": "\"Exércitos\" faz parte do nome do Senhor.",
-      "c": "\"Busquem\" é a ordem, não o marcador de propósito."
+      "a": "\"Busquem\" é a ordem, não o marcador de propósito.",
+      "b": "\"Exércitos\" faz parte do nome do Senhor."
     },
     "hint": "São as duas palavras antes de \"vivam\".",
     "learningObjective": "Reconhecer o marcador de propósito.",
@@ -3392,28 +3392,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Os pobres pedem tributo aos ricos"
+        "text": "Oprimem e não habitarão o que edificaram"
       },
       {
         "id": "b",
-        "text": "Oprimem e por isso não habitarão o que edificaram"
+        "text": "Edificar pedra lava o pecado"
       },
       {
         "id": "c",
-        "text": "Edificar pedra lava o pecado"
+        "text": "Os pobres pedem tributo aos ricos"
       },
       {
         "id": "d",
         "text": "A opressão garante casas eternas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "edificaram casas de pedra lavrada, mas não habitarão nelas",
     "feedbackCorrect": "Por oprimirem os pobres, edificam e não habitarão.",
     "feedbackWrong": {
-      "a": "São os ricos que exigem tributo dos pobres.",
-      "c": "Casas de pedra não apagam a opressão.",
+      "b": "Casas de pedra não apagam a opressão.",
+      "c": "São os ricos que exigem tributo dos pobres.",
       "d": "O texto anuncia que não habitarão."
     },
     "hint": "Una o \"Portanto\" ao contraste \"mas não\".",
@@ -3482,7 +3482,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Nunca"
+        "text": "Talvez"
       },
       {
         "id": "b",
@@ -3490,7 +3490,7 @@
       },
       {
         "id": "c",
-        "text": "Talvez"
+        "text": "Nunca"
       }
     ],
     "correctOptionId": "b",
@@ -3498,10 +3498,10 @@
     "evidenceSpan": "Portanto, visto que vocês oprimem os pobres",
     "feedbackCorrect": "\"Portanto\" liga a opressão à perda das casas e do vinho.",
     "feedbackWrong": {
-      "a": "\"Nunca\" não abre o versículo.",
-      "c": "\"Talvez\" aparece em 5:15, não aqui."
+      "a": "\"Talvez\" aparece em 5:15, não aqui.",
+      "c": "\"Nunca\" não abre o versículo."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note a palavra que introduz o futuro de quem oprime.",
     "learningObjective": "Lembrar o marcador de resultado.",
     "evidence": [
       "Amós 5:11"
@@ -3534,20 +3534,20 @@
       },
       {
         "id": "b",
-        "text": "Fazer juízo e amar a misericórdia"
+        "text": "Oprimir pobres com tributo"
       },
       {
         "id": "c",
-        "text": "Oprimir pobres com tributo"
+        "text": "Fazer juízo e amar a misericórdia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "Nos dois textos, o Senhor pede juízo vivo, não só culto.",
     "feedbackWrong": {
       "a": "Os textos pedem juízo, não Betel vazio.",
-      "c": "A opressão é o contrário do chamado."
+      "b": "A opressão é o contrário do chamado."
     },
     "hint": "Compare o chamado ao juízo e ao bem.",
     "learningObjective": "Relacionar juízo em Amós e Miquéias.",
@@ -3606,24 +3606,24 @@
     "options": [
       {
         "id": "a",
-        "text": "juízo"
+        "text": "compaixão"
       },
       {
         "id": "b",
-        "text": "José"
+        "text": "juízo"
       },
       {
         "id": "c",
-        "text": "compaixão"
+        "text": "José"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "estabeleçam o juízo na porta",
     "feedbackCorrect": "O juízo na porta é a prática do bem pedido.",
     "feedbackWrong": {
-      "b": "José é o remanescente; o que se estabelece é o juízo.",
-      "c": "A compaixão é esperança do Senhor, não o que estabelecem."
+      "a": "A compaixão é esperança do Senhor, não o que estabelecem.",
+      "c": "José é o remanescente; o que se estabelece é o juízo."
     },
     "hint": "Procure o que se estabelece.",
     "learningObjective": "Sustentar com o texto o juízo na porta.",
@@ -3650,25 +3650,25 @@
       },
       {
         "id": "b",
-        "text": "Buscar o Senhor é amar o bem e estabelecer juízo"
+        "text": "Oprimir pobres não entra neste chamado"
       },
       {
         "id": "c",
-        "text": "Bastava ir a Betel e Gilgal para achar vida"
+        "text": "Buscar o Senhor é amar o bem e estabelecer juízo"
       },
       {
         "id": "d",
-        "text": "Oprimir pobres não entra neste chamado"
+        "text": "Bastava ir a Betel e Gilgal para achar vida"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Aborreçam o mal, e amem o bem",
     "feedbackCorrect": "Buscar o Senhor é odiar o mal, amar o bem e fazer juízo.",
     "feedbackWrong": {
       "a": "5:14 liga a presença ao buscar o bem.",
-      "c": "5:5 proíbe Betel e Gilgal.",
-      "d": "5:11–12 denuncia a opressão."
+      "b": "5:11–12 denuncia a opressão.",
+      "d": "5:5 proíbe Betel e Gilgal."
     },
     "hint": "Una 5:4 ao chamado de 5:14–15.",
     "learningObjective": "Escolher a interpretação do chamado.",
@@ -3714,7 +3714,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 5, Isaías 55 e Romanos 12."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Note o convite a buscar o Senhor no ódio ao mal e no apego ao bem.",
     "learningObjective": "Ver o fio de buscar o Senhor e o bem.",
     "evidence": [
       "Amós 5:4",
@@ -3742,11 +3742,11 @@
       },
       {
         "id": "b",
-        "text": "Esqueçam"
+        "text": "Fugi"
       },
       {
         "id": "c",
-        "text": "Fugi"
+        "text": "Esqueçam"
       }
     ],
     "correctOptionId": "a",
@@ -3754,8 +3754,8 @@
     "evidenceSpan": "Busquem-me e terão vida",
     "feedbackCorrect": "\"Busquem-me\": a vida começa por procurar o Senhor.",
     "feedbackWrong": {
-      "b": "\"Esqueçam\" contradiz o convite.",
-      "c": "O texto manda buscar, não fugir."
+      "b": "O texto manda buscar, não fugir.",
+      "c": "\"Esqueçam\" contradiz o convite."
     },
     "hint": "É o verbo com hífen no convite.",
     "learningObjective": "Lembrar o termo central do convite.",
@@ -3786,23 +3786,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Vida sem retorno a Deus"
+        "text": "Buscar o Senhor enquanto há tempo"
       },
       {
         "id": "b",
-        "text": "Buscar o Senhor enquanto há tempo"
+        "text": "Vida sem retorno a Deus"
       },
       {
         "id": "c",
         "text": "Buscar só Betel e Gilgal"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Busquem-me e terão vida",
     "feedbackCorrect": "Nos dois textos, buscar o Senhor enquanto há tempo traz vida.",
     "feedbackWrong": {
-      "a": "Os textos ligam busca e vida.",
+      "b": "Os textos ligam busca e vida.",
       "c": "Amós proíbe esses santuários."
     },
     "hint": "Compare o chamado a buscar o Senhor.",
@@ -3841,7 +3841,7 @@
     "feedbackWrong": {
       "false": "Releia o começo de Amós 6:1."
     },
-    "hint": "Veja a primeira palavra do versículo.",
+    "hint": "Olhe o lamento sobre Sião e sobre quem se sente seguro.",
     "learningObjective": "Observar o ai aos confortáveis.",
     "evidence": [
       "Amós 6:1"
@@ -3902,7 +3902,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A falta de liras"
+        "text": "A falta de vinho nas taças"
       },
       {
         "id": "b",
@@ -3910,7 +3910,7 @@
       },
       {
         "id": "c",
-        "text": "A falta de vinho nas taças"
+        "text": "A falta de liras"
       },
       {
         "id": "d",
@@ -3922,9 +3922,9 @@
     "evidenceSpan": "não se afligem com a ruína de José",
     "feedbackCorrect": "Bebem e se ungem, mas não se afligem com a ruína de José.",
     "feedbackWrong": {
-      "a": "Cantam ao som da lira.",
+      "a": "Eles bebem vinho em taças.",
       "b": "Ungem-se com o melhor óleo.",
-      "c": "Eles bebem vinho em taças."
+      "c": "Cantam ao som da lira."
     },
     "hint": "Leia o contraste no fim do versículo.",
     "learningObjective": "Observar a indiferença pela ruína.",
@@ -3992,24 +3992,24 @@
     "options": [
       {
         "id": "a",
-        "text": "soberba"
-      },
-      {
-        "id": "b",
         "text": "misericórdia"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "humildade"
+      },
+      {
+        "id": "c",
+        "text": "soberba"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Abomino a soberba de Jacó",
     "feedbackCorrect": "Abomina a soberba de Jacó e odeia os castelos.",
     "feedbackWrong": {
-      "b": "\"Misericórdia\" não é o que ele abomina.",
-      "c": "O texto acusa soberba, não humildade."
+      "a": "\"Misericórdia\" não é o que ele abomina.",
+      "b": "O texto acusa soberba, não humildade."
     },
     "hint": "É o que ele abomina.",
     "learningObjective": "Lembrar o alvo do juramento.",
@@ -4040,23 +4040,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Luxo sem dor por José"
+        "text": "Festa que cura a ruína"
       },
       {
         "id": "b",
-        "text": "Festa que cura a ruína"
+        "text": "Luxo sem dor por José"
       },
       {
         "id": "c",
         "text": "Óleo que traz arrependimento"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "não se afligem com a ruína de José",
     "feedbackCorrect": "O luxo sem dor pelo povo atrai o juízo anunciado.",
     "feedbackWrong": {
-      "b": "A festa ignora a ruína; não a cura.",
+      "a": "A festa ignora a ruína; não a cura.",
       "c": "O óleo marca luxo, não arrependimento."
     },
     "hint": "Ligue o banquete à indiferença.",
@@ -4115,26 +4115,26 @@
     "options": [
       {
         "id": "a",
-        "text": "vinho"
-      },
-      {
-        "id": "b",
         "text": "mas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "óleo"
+      },
+      {
+        "id": "c",
+        "text": "vinho"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas não se afligem com a ruína de José",
     "feedbackCorrect": "\"Mas\" introduz a indiferença pela ruína de José.",
     "feedbackWrong": {
-      "a": "\"Vinho\" descreve o luxo, não o contraste.",
-      "c": "\"Óleo\" é parte do banquete, não o marcador."
+      "b": "\"Óleo\" é parte do banquete, não o marcador.",
+      "c": "\"Vinho\" descreve o luxo, não o contraste."
     },
-    "hint": "É a palavra curta antes de \"não se afligem\".",
+    "hint": "Olhe o que opõe o óleo fino à dor da casa de José.",
     "learningObjective": "Reconhecer o marcador de contraste.",
     "evidence": [
       "Amós 6:6"
@@ -4155,29 +4155,29 @@
     "options": [
       {
         "id": "a",
-        "text": "O luxo garante proteção eterna"
-      },
-      {
-        "id": "b",
         "text": "A indiferença pela ruína leva ao cativeiro"
       },
       {
+        "id": "b",
+        "text": "O luxo garante proteção eterna"
+      },
+      {
         "id": "c",
-        "text": "As festas continuam sem interrupção"
+        "text": "O cativeiro premia quem se aflige"
       },
       {
         "id": "d",
-        "text": "O cativeiro premia quem se aflige"
+        "text": "As festas continuam sem interrupção"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "irão em cativeiro entre os primeiros que forem levados",
     "feedbackCorrect": "Porque não se afligem, irão cativos entre os primeiros.",
     "feedbackWrong": {
-      "a": "6:7 anuncia cativeiro, não proteção.",
-      "c": "As festas dos desenfreados cessarão.",
-      "d": "Quem não se aflige é levado primeiro."
+      "b": "6:7 anuncia cativeiro, não proteção.",
+      "c": "Quem não se aflige é levado primeiro.",
+      "d": "As festas dos desenfreados cessarão."
     },
     "hint": "Una o \"mas\" de 6:6 ao \"Portanto\" de 6:7.",
     "learningObjective": "Relacionar indiferença e cativeiro.",
@@ -4245,26 +4245,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Portanto"
+        "text": "Talvez"
       },
       {
         "id": "b",
-        "text": "Nunca"
+        "text": "Portanto"
       },
       {
         "id": "c",
-        "text": "Talvez"
+        "text": "Nunca"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Portanto, agora irão em cativeiro",
     "feedbackCorrect": "\"Portanto\" liga a indiferença ao cativeiro.",
     "feedbackWrong": {
-      "b": "\"Nunca\" contradiz o anúncio.",
-      "c": "\"Talvez\" não abre o juízo."
+      "a": "\"Talvez\" não abre o juízo.",
+      "c": "\"Nunca\" contradiz o anúncio."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note a palavra que introduz o cativeiro de quem festeja.",
     "learningObjective": "Lembrar o marcador de resultado.",
     "evidence": [
       "Amós 6:7"
@@ -4293,24 +4293,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Jejum coletivo sincero"
-      },
-      {
-        "id": "b",
         "text": "Festas sem olhar a Deus"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Cativeiro já cancelado"
+      },
+      {
+        "id": "c",
+        "text": "Jejum coletivo sincero"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não se afligem com a ruína de José",
     "feedbackCorrect": "Nos dois textos, festas e vinho cegam para a obra de Deus.",
     "feedbackWrong": {
-      "a": "Os textos denunciam festas, não jejum.",
-      "c": "O juízo ainda é anunciado."
+      "b": "O juízo ainda é anunciado.",
+      "c": "Os textos denunciam festas, não jejum."
     },
     "hint": "Compare festas sem olhar o que importa.",
     "learningObjective": "Relacionar o luxo cego em Amós e Isaías.",
@@ -4348,7 +4348,7 @@
     "feedbackWrong": {
       "false": "Releia o juramento de Amós 6:8."
     },
-    "hint": "Veja o que o Senhor diz abominar e odiar.",
+    "hint": "Repare no abandono da cidade e de tudo nela.",
     "learningObjective": "Interpretar o juramento contra a soberba.",
     "evidence": [
       "Amós 6:8"
@@ -4369,7 +4369,7 @@
     "options": [
       {
         "id": "a",
-        "text": "SENHOR"
+        "text": "cidade"
       },
       {
         "id": "b",
@@ -4377,7 +4377,7 @@
       },
       {
         "id": "c",
-        "text": "cidade"
+        "text": "SENHOR"
       }
     ],
     "correctOptionId": "b",
@@ -4385,8 +4385,8 @@
     "evidenceSpan": "odeio os seus castelos",
     "feedbackCorrect": "Odeia os castelos de Jacó e abandonará a cidade.",
     "feedbackWrong": {
-      "a": "\"SENHOR\" é quem jura, não o alvo.",
-      "c": "A cidade será abandonada; o ódio nomeia os castelos."
+      "a": "A cidade será abandonada; o ódio nomeia os castelos.",
+      "c": "\"SENHOR\" é quem jura, não o alvo."
     },
     "hint": "Procure o objeto de \"odeio\".",
     "learningObjective": "Sustentar com o texto o ódio aos castelos.",
@@ -4409,7 +4409,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O Senhor aprova a soberba de Jacó"
+        "text": "O dia mau está longe e sem risco"
       },
       {
         "id": "b",
@@ -4417,11 +4417,11 @@
       },
       {
         "id": "c",
-        "text": "O luxo em si é louvado sem crítica"
+        "text": "O Senhor aprova a soberba de Jacó"
       },
       {
         "id": "d",
-        "text": "O dia mau está longe e sem risco"
+        "text": "O luxo em si é louvado sem crítica"
       }
     ],
     "correctOptionId": "b",
@@ -4429,9 +4429,9 @@
     "evidenceSpan": "não se afligem com a ruína de José",
     "feedbackCorrect": "Conforto sem dor pelo povo atrai o juramento do Senhor.",
     "feedbackWrong": {
-      "a": "6:8 abomina a soberba.",
-      "c": "O luxo é ligado à indiferença e ao cativeiro.",
-      "d": "6:3 denuncia quem pensa isso."
+      "a": "6:3 denuncia quem pensa isso.",
+      "c": "6:8 abomina a soberba.",
+      "d": "O luxo é ligado à indiferença e ao cativeiro."
     },
     "hint": "Una luxo, indiferença e o juramento.",
     "learningObjective": "Escolher a interpretação do oráculo.",
@@ -4477,7 +4477,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 6, Isaías 5 e Tiago 5."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Note o luxo e as festas que ignoram a ruína e a obra de Deus.",
     "learningObjective": "Ver o fio do luxo sem dor na Bíblia.",
     "evidence": [
       "Amós 6:6",
@@ -4501,24 +4501,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Edom"
+        "text": "Egito"
       },
       {
         "id": "b",
-        "text": "José"
+        "text": "Edom"
       },
       {
         "id": "c",
-        "text": "Egito"
+        "text": "José"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não se afligem com a ruína de José",
     "feedbackCorrect": "A ruína de José é o povo que eles não choram.",
     "feedbackWrong": {
-      "a": "Edom não aparece neste versículo.",
-      "c": "Egito não é o povo nomeado aqui."
+      "a": "Egito não é o povo nomeado aqui.",
+      "b": "Edom não aparece neste versículo."
     },
     "hint": "É o nome no fim do versículo.",
     "learningObjective": "Lembrar o termo do povo ignorado.",
@@ -4552,20 +4552,20 @@
       },
       {
         "id": "b",
-        "text": "Luxo cego à miséria"
+        "text": "Pobreza como única virtude"
       },
       {
         "id": "c",
-        "text": "Pobreza como única virtude"
+        "text": "Luxo cego à miséria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "repousam em camas de marfim",
     "feedbackCorrect": "Nos dois textos, luxo cego à miséria do próximo.",
     "feedbackWrong": {
       "a": "As festas ignoram a ruína.",
-      "c": "O problema é a indiferença, não a riqueza sozinha."
+      "b": "O problema é a indiferença, não a riqueza sozinha."
     },
     "hint": "Compare o rico que se deleita e ignora.",
     "learningObjective": "Ligar o luxo de Amós ao rico de Lucas.",
@@ -4624,11 +4624,11 @@
     "options": [
       {
         "id": "a",
-        "text": "mão"
+        "text": "muro"
       },
       {
         "id": "b",
-        "text": "muro"
+        "text": "mão"
       },
       {
         "id": "c",
@@ -4640,8 +4640,8 @@
     "evidenceSpan": "tinha um prumo na mão",
     "feedbackCorrect": "Estava sobre um muro a prumo, com um prumo na mão.",
     "feedbackWrong": {
-      "a": "\"Mão\" é o lugar; o objeto que ele tem é o prumo.",
-      "b": "O muro é onde ele está; na mão há um prumo."
+      "a": "O muro é onde ele está; na mão há um prumo.",
+      "b": "\"Mão\" é o lugar; o objeto que ele tem é o prumo."
     },
     "hint": "Procure o objeto na mão.",
     "learningObjective": "Identificar o prumo na visão.",
@@ -4664,11 +4664,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Destruiu Jacó na hora"
+        "text": "Ignorou o pedido de Amós"
       },
       {
         "id": "b",
-        "text": "Ignorou o pedido de Amós"
+        "text": "Mandou mais gafanhotos"
       },
       {
         "id": "c",
@@ -4676,7 +4676,7 @@
       },
       {
         "id": "d",
-        "text": "Mandou mais gafanhotos"
+        "text": "Destruiu Jacó na hora"
       }
     ],
     "correctOptionId": "c",
@@ -4684,9 +4684,9 @@
     "evidenceSpan": "o Senhor se arrependeu disso",
     "feedbackCorrect": "Ele se arrependeu: isso não acontecerá.",
     "feedbackWrong": {
-      "a": "Jacó é poupado nesta visão.",
-      "b": "O texto diz que ele se arrependeu.",
-      "d": "Ele diz: isso não acontecerá."
+      "a": "O texto diz que ele se arrependeu.",
+      "b": "Ele diz: isso não acontecerá.",
+      "d": "Jacó é poupado nesta visão."
     },
     "hint": "Leia a reação do Senhor.",
     "learningObjective": "Observar o arrependimento do Senhor.",
@@ -4877,7 +4877,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Então"
+        "text": "Senhor"
       },
       {
         "id": "b",
@@ -4885,18 +4885,18 @@
       },
       {
         "id": "c",
-        "text": "Senhor"
+        "text": "Então"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Então, o Senhor se arrependeu disso",
     "feedbackCorrect": "\"Então\" introduz o arrependimento do Senhor.",
     "feedbackWrong": {
-      "b": "\"Disse\" fecha a frase, não marca a sequência.",
-      "c": "\"Senhor\" é quem se arrepende, não o marcador."
+      "a": "\"Senhor\" é quem se arrepende, não o marcador.",
+      "b": "\"Disse\" fecha a frase, não marca a sequência."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note a palavra que liga o pedido ao recuo do Senhor.",
     "learningObjective": "Reconhecer o marcador de sequência.",
     "evidence": [
       "Amós 7:3"
@@ -4917,29 +4917,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Amós nunca intercede em nenhuma visão"
-      },
-      {
-        "id": "b",
         "text": "O prumo cancela as duas primeiras visões"
       },
       {
+        "id": "b",
+        "text": "Intercessão detém duas vezes; o prumo não passa"
+      },
+      {
         "id": "c",
-        "text": "Intercessão detém duas vezes; o prumo não passa mais"
+        "text": "Todas as visões terminam sem juízo"
       },
       {
         "id": "d",
-        "text": "Todas as visões terminam sem juízo"
+        "text": "Amós nunca intercede em nenhuma visão"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "jamais passarei por ele",
     "feedbackCorrect": "Nas duas primeiras há arrependimento; no prumo, jamais passará.",
     "feedbackWrong": {
-      "a": "Ele intercede em 7:2 e 7:5.",
-      "b": "O prumo é uma nova etapa, não um cancelamento.",
-      "d": "O prumo traz juízo sem passagem."
+      "a": "O prumo é uma nova etapa, não um cancelamento.",
+      "c": "O prumo traz juízo sem passagem.",
+      "d": "Ele intercede em 7:2 e 7:5."
     },
     "hint": "Compare 7:3 e 7:6 com 7:8.",
     "learningObjective": "Relacionar intercessão e limite do juízo.",
@@ -5007,11 +5007,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Nunca"
+        "text": "Talvez"
       },
       {
         "id": "b",
-        "text": "Talvez"
+        "text": "Nunca"
       },
       {
         "id": "c",
@@ -5023,8 +5023,8 @@
     "evidenceSpan": "Pois ele é tão pequeno",
     "feedbackCorrect": "\"Pois\" liga a fragilidade de Jacó ao pedido de perdão.",
     "feedbackWrong": {
-      "a": "\"Nunca\" não introduz a razão.",
-      "b": "\"Talvez\" não aparece neste pedido."
+      "a": "\"Talvez\" não aparece neste pedido.",
+      "b": "\"Nunca\" não introduz a razão."
     },
     "hint": "É a palavra antes de \"ele é tão pequeno\".",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -5054,7 +5054,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Intercessão que detém o juízo"
+        "text": "Juízo sem nenhum pedido"
       },
       {
         "id": "b",
@@ -5062,16 +5062,16 @@
       },
       {
         "id": "c",
-        "text": "Juízo sem nenhum pedido"
+        "text": "Intercessão que detém o juízo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor se arrependeu disso",
     "feedbackCorrect": "Nos dois textos, a intercessão detém o juízo anunciado.",
     "feedbackWrong": {
-      "b": "Amós insiste que Jacó é pequeno.",
-      "c": "Há intercessão clara nos dois textos."
+      "a": "Há intercessão clara nos dois textos.",
+      "b": "Amós insiste que Jacó é pequeno."
     },
     "hint": "Compare o pedido e o arrependimento do Senhor.",
     "learningObjective": "Relacionar a intercessão de Amós e Moisés.",
@@ -5130,24 +5130,24 @@
     "options": [
       {
         "id": "a",
-        "text": "jamais"
+        "text": "povo"
       },
       {
         "id": "b",
-        "text": "Amós"
+        "text": "jamais"
       },
       {
         "id": "c",
-        "text": "povo"
+        "text": "Amós"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "jamais passarei por ele",
     "feedbackCorrect": "\"Jamais\" marca o fim da passagem misericordiosa.",
     "feedbackWrong": {
-      "b": "\"Amós\" é quem vê; a palavra do limite é outra.",
-      "c": "\"Povo\" recebe o prumo; o limite está em \"jamais\"."
+      "a": "\"Povo\" recebe o prumo; o limite está em \"jamais\".",
+      "c": "\"Amós\" é quem vê; a palavra do limite é outra."
     },
     "hint": "Procure a palavra antes de \"passarei\".",
     "learningObjective": "Sustentar o limite do juízo com o texto.",
@@ -5170,7 +5170,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Há tempo de intercessão e tempo em que o prumo cai"
+        "text": "A intercessão nunca muda o anúncio"
       },
       {
         "id": "b",
@@ -5178,20 +5178,20 @@
       },
       {
         "id": "c",
-        "text": "A intercessão nunca muda o anúncio"
+        "text": "Há tempo de intercessão; o prumo cai"
       },
       {
         "id": "d",
         "text": "Jacó é grande demais para cair"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "jamais passarei por ele",
     "feedbackCorrect": "Há tempo em que a intercessão segura, e tempo em que o prumo cai.",
     "feedbackWrong": {
+      "a": "7:3 e 7:6 mostram mudança após o pedido.",
       "b": "7:9 traz devastação e espada.",
-      "c": "7:3 e 7:6 mostram mudança após o pedido.",
       "d": "Amós diz que Jacó é pequeno."
     },
     "hint": "Una 7:3–6 com 7:8.",
@@ -5238,7 +5238,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 7, Êxodo 32 e Jeremias 18."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Compare a intercessão que faz o Senhor deter o juízo anunciado.",
     "learningObjective": "Ver o fio da intercessão na Bíblia.",
     "evidence": [
       "Amós 7:3",
@@ -5266,20 +5266,20 @@
       },
       {
         "id": "b",
-        "text": "arrependeu"
+        "text": "aprovou"
       },
       {
         "id": "c",
-        "text": "aprovou"
+        "text": "arrependeu"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o Senhor se arrependeu disso",
     "feedbackCorrect": "Ele se arrependeu: isso não acontecerá.",
     "feedbackWrong": {
       "a": "Ele não esquece; se arrepende do mal anunciado.",
-      "c": "Ele não aprova o juízo nesta visão; o detém."
+      "b": "Ele não aprova o juízo nesta visão; o detém."
     },
     "hint": "É o verbo da reação do Senhor.",
     "learningObjective": "Lembrar o termo do arrependimento divino.",
@@ -5310,24 +5310,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Povo grande demais para cair"
-      },
-      {
-        "id": "b",
         "text": "Juízo sem nenhuma mudança"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Deus se arrepende do mal anunciado"
+      },
+      {
+        "id": "c",
+        "text": "Povo grande demais para cair"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "o Senhor se arrependeu disso",
     "feedbackCorrect": "Nos dois textos, Deus se arrepende do mal quando há resposta.",
     "feedbackWrong": {
-      "a": "Amós insiste na pequenez de Jacó.",
-      "b": "Os textos mostram mudança possível."
+      "a": "Os textos mostram mudança possível.",
+      "c": "Amós insiste na pequenez de Jacó."
     },
     "hint": "Compare o arrependimento do Senhor.",
     "learningObjective": "Ligar o arrependimento divino em Amós e Jeremias.",
@@ -5386,7 +5386,7 @@
     "options": [
       {
         "id": "a",
-        "text": "celeiros"
+        "text": "trigo"
       },
       {
         "id": "b",
@@ -5394,7 +5394,7 @@
       },
       {
         "id": "c",
-        "text": "trigo"
+        "text": "celeiros"
       }
     ],
     "correctOptionId": "b",
@@ -5402,8 +5402,8 @@
     "evidenceSpan": "avareza contra os necessitados",
     "feedbackCorrect": "Têm avareza contra os necessitados e buscam destruir os miseráveis.",
     "feedbackWrong": {
-      "a": "Celeiros aparecem em 8:5; a avareza é contra pessoas.",
-      "c": "Trigo é a mercadoria; a avareza é contra os necessitados."
+      "a": "Trigo é a mercadoria; a avareza é contra os necessitados.",
+      "c": "Celeiros aparecem em 8:5; a avareza é contra pessoas."
     },
     "hint": "Procure o objeto da avareza.",
     "learningObjective": "Identificar os oprimidos.",
@@ -5426,7 +5426,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Aprovará as balanças enganadoras"
+        "text": "Cancelará o sábado para sempre"
       },
       {
         "id": "b",
@@ -5434,7 +5434,7 @@
       },
       {
         "id": "c",
-        "text": "Cancelará o sábado para sempre"
+        "text": "Aprovará as balanças enganadoras"
       },
       {
         "id": "d",
@@ -5446,9 +5446,9 @@
     "evidenceSpan": "Não me esquecerei de nenhuma de suas obras, para sempre",
     "feedbackCorrect": "Jurou pela glória de Jacó: não esquecerá nenhuma obra.",
     "feedbackWrong": {
-      "a": "As balanças são denunciadas, não aprovadas.",
+      "a": "O sábado é desprezado por eles, não cancelado por Deus.",
       "b": "O texto diz \"para sempre\".",
-      "c": "O sábado é desprezado por eles, não cancelado por Deus."
+      "c": "As balanças são denunciadas, não aprovadas."
     },
     "hint": "Leia o conteúdo do juramento.",
     "learningObjective": "Observar o juramento do Senhor.",
@@ -5516,24 +5516,24 @@
     "options": [
       {
         "id": "a",
-        "text": "chuva"
+        "text": "fome"
       },
       {
         "id": "b",
-        "text": "festa"
+        "text": "chuva"
       },
       {
         "id": "c",
-        "text": "fome"
+        "text": "festa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "enviarei fome sobre a terra",
     "feedbackCorrect": "Enviará fome: de ouvir as palavras do Senhor.",
     "feedbackWrong": {
-      "a": "\"Chuva\" não é o anúncio deste versículo.",
-      "b": "As festas viram luto em 8:10."
+      "b": "\"Chuva\" não é o anúncio deste versículo.",
+      "c": "As festas viram luto em 8:10."
     },
     "hint": "É o substantivo depois de \"enviarei\".",
     "learningObjective": "Lembrar a palavra central do juízo.",
@@ -5564,7 +5564,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Abundância de pão e água"
+        "text": "Fome de ouvir a palavra"
       },
       {
         "id": "b",
@@ -5572,16 +5572,16 @@
       },
       {
         "id": "c",
-        "text": "Fome de ouvir a palavra"
+        "text": "Abundância de pão e água"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas de ouvir as palavras do Senhor",
     "feedbackCorrect": "A opressão leva a dias sem a palavra que desprezaram.",
     "feedbackWrong": {
-      "a": "O texto nega fome de pão e sede de água.",
-      "b": "8:12 diz que não a encontrarão."
+      "b": "8:12 diz que não a encontrarão.",
+      "c": "O texto nega fome de pão e sede de água."
     },
     "hint": "Ligue a fome à palavra.",
     "learningObjective": "Ligar fome e palavra.",
@@ -5679,29 +5679,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A opressão leva a dias sem achar a palavra"
+        "text": "O Senhor esquecerá as obras injustas"
       },
       {
         "id": "b",
-        "text": "A fome é só de pão e água"
+        "text": "A opressão leva a dias sem achar a palavra"
       },
       {
         "id": "c",
-        "text": "Oprimir necessitados fica fora do oráculo"
+        "text": "A fome é só de pão e água"
       },
       {
         "id": "d",
-        "text": "O Senhor esquecerá as obras injustas"
+        "text": "Oprimir necessitados fica fora do oráculo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas não a encontrarão",
     "feedbackCorrect": "Quem oprime e despreza o santo tempo perde o acesso à palavra.",
     "feedbackWrong": {
-      "b": "8:11 nega pão e água como o foco.",
-      "c": "8:4–6 abre com a opressão.",
-      "d": "8:7 jura não esquecer."
+      "a": "8:7 jura não esquecer.",
+      "c": "8:11 nega pão e água como o foco.",
+      "d": "8:4–6 abre com a opressão."
     },
     "hint": "Una a acusação ao anúncio de 8:11–12.",
     "learningObjective": "Relacionar injustiça e privação da palavra.",
@@ -5769,7 +5769,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecerei"
+        "text": "aprovarei"
       },
       {
         "id": "b",
@@ -5777,16 +5777,16 @@
       },
       {
         "id": "c",
-        "text": "aprovarei"
+        "text": "esquecerei"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Não me esquecerei de nenhuma de suas obras",
     "feedbackCorrect": "Ele não se esquecerá: o juramento prende a memória à injustiça.",
     "feedbackWrong": {
-      "b": "O sujeito é o Senhor na primeira pessoa.",
-      "c": "Ele não aprova; jura lembrar."
+      "a": "Ele não aprova; jura lembrar.",
+      "b": "O sujeito é o Senhor na primeira pessoa."
     },
     "hint": "É o verbo depois de \"Não me\".",
     "learningObjective": "Lembrar a ação do juramento.",
@@ -5817,24 +5817,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Só pão basta para viver"
-      },
-      {
-        "id": "b",
         "text": "Palavra sem nenhuma urgência"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Viver da palavra de Deus"
+      },
+      {
+        "id": "c",
+        "text": "Só pão basta para viver"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas de ouvir as palavras do Senhor",
     "feedbackCorrect": "Nos dois textos, a vida depende de ouvir a palavra, não só de pão.",
     "feedbackWrong": {
-      "a": "Os textos colocam a palavra acima do pão.",
-      "b": "A fome mostra a urgência da palavra."
+      "a": "A fome mostra a urgência da palavra.",
+      "c": "Os textos colocam a palavra acima do pão."
     },
     "hint": "Compare pão e palavra.",
     "learningObjective": "Relacionar a fome da palavra à lição do maná.",
@@ -5893,24 +5893,24 @@
     "options": [
       {
         "id": "a",
-        "text": "norte"
-      },
-      {
-        "id": "b",
         "text": "encontrarão"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mar"
+      },
+      {
+        "id": "c",
+        "text": "norte"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas não a encontrarão",
     "feedbackCorrect": "Percorrerão por toda parte, mas não a encontrarão.",
     "feedbackWrong": {
-      "a": "\"Norte\" marca a direção da busca, não o resultado.",
-      "c": "\"Mar\" situa a busca; o resultado é não encontrar."
+      "b": "\"Mar\" situa a busca; o resultado é não encontrar.",
+      "c": "\"Norte\" marca a direção da busca, não o resultado."
     },
     "hint": "Procure o verbo depois de \"mas não a\".",
     "learningObjective": "Sustentar a privação da palavra com o texto.",
@@ -5933,28 +5933,28 @@
     "options": [
       {
         "id": "a",
-        "text": "O Senhor esquecerá as obras injustas"
+        "text": "A fome anunciada é só falta de pão"
       },
       {
         "id": "b",
-        "text": "Virão dias de fome de ouvir a palavra"
+        "text": "O Senhor esquecerá as obras injustas"
       },
       {
         "id": "c",
-        "text": "A fome anunciada é só falta de pão"
+        "text": "Virão dias de fome de ouvir a palavra"
       },
       {
         "id": "d",
         "text": "Oprimir necessitados não entra no oráculo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas de ouvir as palavras do Senhor",
     "feedbackCorrect": "Virão dias de fome de ouvir a palavra que desprezaram.",
     "feedbackWrong": {
-      "a": "8:7 jura não esquecer.",
-      "c": "8:11 nega pão e água como o foco.",
+      "a": "8:11 nega pão e água como o foco.",
+      "b": "8:7 jura não esquecer.",
       "d": "8:4 abre com a avareza."
     },
     "hint": "Una opressão, juramento e fome.",
@@ -6001,7 +6001,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 8, Deuteronômio 8 e Mateus 4."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Note a fome de ouvir Deus, que vale mais do que o pão.",
     "learningObjective": "Ver o fio da palavra que sustenta.",
     "evidence": [
       "Amós 8:11",
@@ -6025,23 +6025,23 @@
     "options": [
       {
         "id": "a",
-        "text": "palavras"
+        "text": "sandálias"
       },
       {
         "id": "b",
-        "text": "sandálias"
+        "text": "palavras"
       },
       {
         "id": "c",
         "text": "balanças"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas de ouvir as palavras do Senhor",
     "feedbackCorrect": "Fome de ouvir as palavras — a palavra do Senhor.",
     "feedbackWrong": {
-      "b": "Sandálias marcam a compra dos pobres.",
+      "a": "Sandálias marcam a compra dos pobres.",
       "c": "Balanças são a injustiça; a fome é da palavra."
     },
     "hint": "É o substantivo no fim do contraste.",
@@ -6077,20 +6077,20 @@
       },
       {
         "id": "b",
-        "text": "Viver pela palavra"
+        "text": "Só pão basta para viver"
       },
       {
         "id": "c",
-        "text": "Só pão basta para viver"
+        "text": "Viver pela palavra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não de pão, nem sede de água, mas de ouvir as palavras do Senhor",
     "feedbackCorrect": "Jesus ecoa: o homem vive da palavra, não só de pão.",
     "feedbackWrong": {
       "a": "A fome mostra o valor da palavra.",
-      "c": "Os textos colocam a palavra acima do pão."
+      "b": "Os textos colocam a palavra acima do pão."
     },
     "hint": "Compare pão e palavra nos dois textos.",
     "learningObjective": "Ligar a fome de Amós à tentação de Jesus.",
@@ -6149,24 +6149,24 @@
     "options": [
       {
         "id": "a",
-        "text": "tenda"
-      },
-      {
-        "id": "b",
         "text": "ruínas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "brechas"
+      },
+      {
+        "id": "c",
+        "text": "tenda"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "levantarei a tenda caída de Davi",
     "feedbackCorrect": "Levantará a tenda caída de Davi e fechará suas brechas.",
     "feedbackWrong": {
-      "b": "As ruínas serão reerguidas; o objeto principal é a tenda.",
-      "c": "As brechas serão fechadas; o que se levanta é a tenda."
+      "a": "As ruínas serão reerguidas; o objeto principal é a tenda.",
+      "b": "As brechas serão fechadas; o que se levanta é a tenda."
     },
     "hint": "Procure o objeto de \"levantarei\".",
     "learningObjective": "Identificar a tenda de Davi.",
@@ -6189,11 +6189,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Beber o vinho dos vinhedos"
+        "text": "Comer o fruto dos pomares"
       },
       {
         "id": "b",
-        "text": "Comer o fruto dos pomares"
+        "text": "Beber o vinho dos vinhedos"
       },
       {
         "id": "c",
@@ -6209,8 +6209,8 @@
     "evidenceSpan": "não serão mais arrancados dela",
     "feedbackCorrect": "Serão plantados na terra e não serão mais arrancados.",
     "feedbackWrong": {
-      "a": "Beberão o vinho que plantarem.",
-      "b": "Comerão o fruto dos pomares.",
+      "a": "Comerão o fruto dos pomares.",
+      "b": "Beberão o vinho que plantarem.",
       "d": "Eles habitarão nas cidades reedificadas."
     },
     "hint": "Leia o fim da promessa.",
@@ -6279,24 +6279,24 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecerei"
+        "text": "plantarei"
       },
       {
         "id": "b",
-        "text": "arrancarei"
+        "text": "esquecerei"
       },
       {
         "id": "c",
-        "text": "plantarei"
+        "text": "arrancarei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "eu os plantarei na sua terra",
     "feedbackCorrect": "Ele os plantará na terra que lhes deu.",
     "feedbackWrong": {
-      "a": "Ele planta e firma; não esquece.",
-      "b": "O texto diz que não serão mais arrancados."
+      "b": "Ele planta e firma; não esquece.",
+      "c": "O texto diz que não serão mais arrancados."
     },
     "hint": "É o verbo da ação do Senhor.",
     "learningObjective": "Lembrar o verbo do plantio.",
@@ -6331,11 +6331,11 @@
       },
       {
         "id": "b",
-        "text": "Tenda caída para sempre"
+        "text": "Juízo sem nenhuma esperança"
       },
       {
         "id": "c",
-        "text": "Juízo sem nenhuma esperança"
+        "text": "Tenda caída para sempre"
       }
     ],
     "correctOptionId": "a",
@@ -6343,8 +6343,8 @@
     "evidenceSpan": "levantarei a tenda caída de Davi",
     "feedbackCorrect": "Depois do juízo, o Senhor restaura a casa de Davi.",
     "feedbackWrong": {
-      "b": "O Senhor promete levantá-la.",
-      "c": "Há promessa clara de restauração."
+      "b": "Há promessa clara de restauração.",
+      "c": "O Senhor promete levantá-la."
     },
     "hint": "Ligue a tenda caída ao levantamento.",
     "learningObjective": "Ligar juízo e restauração.",
@@ -6402,26 +6402,26 @@
     "options": [
       {
         "id": "a",
-        "text": "olhos"
-      },
-      {
-        "id": "b",
         "text": "reino"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mas"
+      },
+      {
+        "id": "c",
+        "text": "olhos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas não destruirei de todo a casa de Jacó",
     "feedbackCorrect": "\"Mas\" introduz a reserva: não destruirá de todo.",
     "feedbackWrong": {
-      "a": "\"Olhos\" descrevem o olhar do Senhor, não o contraste.",
-      "b": "\"Reino\" é o alvo do juízo, não o marcador."
+      "a": "\"Reino\" é o alvo do juízo, não o marcador.",
+      "c": "\"Olhos\" descrevem o olhar do Senhor, não o contraste."
     },
-    "hint": "É a palavra curta antes de \"não destruirei\".",
+    "hint": "Note a palavrinha que poupa a casa de Jacó da ruína total.",
     "learningObjective": "Reconhecer o marcador de contraste.",
     "evidence": [
       "Amós 9:8"
@@ -6442,7 +6442,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A tenda de Davi permanece caída"
+        "text": "Jacó é apagado sem remanescente"
       },
       {
         "id": "b",
@@ -6454,7 +6454,7 @@
       },
       {
         "id": "d",
-        "text": "Jacó é apagado sem remanescente"
+        "text": "A tenda de Davi permanece caída"
       }
     ],
     "correctOptionId": "b",
@@ -6462,9 +6462,9 @@
     "evidenceSpan": "levantarei a tenda caída de Davi",
     "feedbackCorrect": "Há juízo sem extinção total, e depois a tenda de Davi é levantada.",
     "feedbackWrong": {
-      "a": "9:11 promete levantá-la.",
+      "a": "9:8 reserva a casa de Jacó.",
       "c": "9:15 diz que não serão mais arrancados.",
-      "d": "9:8 reserva a casa de Jacó."
+      "d": "9:11 promete levantá-la."
     },
     "hint": "Una 9:8 ao \"Naquele dia\" de 9:11.",
     "learningObjective": "Relacionar juízo e restauração.",
@@ -6532,23 +6532,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Para que"
+        "text": "Por acaso"
       },
       {
         "id": "b",
-        "text": "Por acaso"
+        "text": "Para que"
       },
       {
         "id": "c",
         "text": "Sem que"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Para que possuam o remanescente de Edom",
     "feedbackCorrect": "\"Para que\" liga a restauração à posse das nações.",
     "feedbackWrong": {
-      "b": "\"Por acaso\" não introduz propósito.",
+      "a": "\"Por acaso\" não introduz propósito.",
       "c": "\"Sem que\" não é o texto."
     },
     "hint": "São as duas primeiras palavras do versículo.",
@@ -6584,11 +6584,11 @@
       },
       {
         "id": "b",
-        "text": "Tenda caída para sempre"
+        "text": "Fim sem nenhuma restauração"
       },
       {
         "id": "c",
-        "text": "Fim sem nenhuma restauração"
+        "text": "Tenda caída para sempre"
       }
     ],
     "correctOptionId": "a",
@@ -6596,8 +6596,8 @@
     "evidenceSpan": "levantarei a tenda caída de Davi",
     "feedbackCorrect": "Nos dois textos, a linha de Davi é restaurada após a queda.",
     "feedbackWrong": {
-      "b": "Os textos prometem levantamento.",
-      "c": "Há promessa de restauração."
+      "b": "Há promessa de restauração.",
+      "c": "Os textos prometem levantamento."
     },
     "hint": "Compare a restauração da casa de Davi.",
     "learningObjective": "Relacionar a tenda de Davi ao ramo de Jessé.",
@@ -6656,7 +6656,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
+        "text": "arrancados"
       },
       {
         "id": "b",
@@ -6664,16 +6664,16 @@
       },
       {
         "id": "c",
-        "text": "arrancados"
+        "text": "Deus"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não serão mais arrancados dela",
     "feedbackCorrect": "Plantados na terra, não serão mais arrancados.",
     "feedbackWrong": {
-      "a": "\"Deus\" fala; o verbo da segurança é outro.",
-      "b": "\"Terra\" é o lugar; a segurança está em não serem arrancados."
+      "b": "\"Terra\" é o lugar; a segurança está em não serem arrancados.",
+      "c": "\"Deus\" fala; o verbo da segurança é outro."
     },
     "hint": "Procure o verbo depois de \"não serão mais\".",
     "learningObjective": "Sustentar a segurança na terra com o texto.",
@@ -6696,15 +6696,15 @@
     "options": [
       {
         "id": "a",
-        "text": "A tenda de Davi permanece caída"
+        "text": "O povo será arrancado de novo"
       },
       {
         "id": "b",
-        "text": "Deus restaura a tenda de Davi e planta o povo"
+        "text": "Restaura a tenda de Davi e planta o povo"
       },
       {
         "id": "c",
-        "text": "O povo será arrancado de novo"
+        "text": "A tenda de Davi permanece caída"
       },
       {
         "id": "d",
@@ -6716,8 +6716,8 @@
     "evidenceSpan": "eu os plantarei na sua terra, e não serão mais arrancados dela",
     "feedbackCorrect": "Deus restaura a tenda de Davi e planta o povo para não ser arrancado.",
     "feedbackWrong": {
-      "a": "9:11 promete levantá-la.",
-      "c": "9:15 nega novo arrancamento.",
+      "a": "9:15 nega novo arrancamento.",
+      "c": "9:11 promete levantá-la.",
       "d": "9:8 reserva a casa de Jacó."
     },
     "hint": "Una 9:8, 9:11 e 9:15.",
@@ -6764,7 +6764,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 9, Isaías 11 e Atos 15."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Note a tenda caída de Davi ligada ao ramo de Jessé e à citação de Tiago.",
     "learningObjective": "Ver o fio da tenda de Davi na Bíblia.",
     "evidence": [
       "Amós 9:11",
@@ -6788,26 +6788,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Esquecerei"
-      },
-      {
-        "id": "b",
         "text": "Restaurarei"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Arrancarei"
+      },
+      {
+        "id": "c",
+        "text": "Esquecerei"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Restaurarei a sorte do meu povo Israel",
     "feedbackCorrect": "\"Restaurarei\": o Senhor recupera a sorte do seu povo.",
     "feedbackWrong": {
-      "a": "Ele restaura, não esquece.",
-      "c": "O arrancamento é negado em 9:15."
+      "b": "O arrancamento é negado em 9:15.",
+      "c": "Ele restaura, não esquece."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Repare nas cidades assoladas e nos vinhedos.",
     "learningObjective": "Lembrar o termo da restauração.",
     "evidence": [
       "Amós 9:14"
@@ -6952,7 +6952,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A chuva sobre Samaria"
+        "text": "Os castelos de Ben-Hadade"
       },
       {
         "id": "b",
@@ -6960,21 +6960,21 @@
       },
       {
         "id": "c",
-        "text": "Os castelos de Ben-Hadade"
+        "text": "A lei do Senhor"
       },
       {
         "id": "d",
-        "text": "A lei do Senhor"
+        "text": "A chuva sobre Samaria"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "rejeitaram a lei do Senhor",
     "feedbackCorrect": "Judá rejeitou a lei do Senhor e não guardou seus estatutos.",
     "feedbackWrong": {
-      "a": "A chuva aparece no capítulo 4.",
+      "a": "Ben-Hadade aparece no oráculo de Damasco.",
       "b": "O comércio com Tiro não é a acusação de 2:4.",
-      "c": "Ben-Hadade aparece no oráculo de Damasco."
+      "d": "A chuva aparece no capítulo 4."
     },
     "hint": "Leia o motivo do castigo de Judá.",
     "learningObjective": "Observar a culpa de Judá.",
@@ -7046,11 +7046,11 @@
       },
       {
         "id": "b",
-        "text": "paz"
+        "text": "justiça"
       },
       {
         "id": "c",
-        "text": "justiça"
+        "text": "paz"
       }
     ],
     "correctOptionId": "a",
@@ -7058,8 +7058,8 @@
     "evidenceSpan": "armazenando nos seus palácios a violência e a devastação",
     "feedbackCorrect": "Armazenam violência e devastação, não o que é justo.",
     "feedbackWrong": {
-      "b": "\"Paz\" não é o que armazenam.",
-      "c": "O texto diz que não sabem fazer o justo."
+      "b": "O texto diz que não sabem fazer o justo.",
+      "c": "\"Paz\" não é o que armazenam."
     },
     "hint": "Veja o que guardam nos palácios.",
     "learningObjective": "Lembrar o que Samaria acumula.",
@@ -7253,11 +7253,11 @@
       },
       {
         "id": "b",
-        "text": "cidades"
+        "text": "alimento"
       },
       {
         "id": "c",
-        "text": "alimento"
+        "text": "cidades"
       }
     ],
     "correctOptionId": "a",
@@ -7265,8 +7265,8 @@
     "evidenceSpan": "no entanto, não vos convertestes a mim",
     "feedbackCorrect": "\"No entanto\" introduz a recusa de conversão.",
     "feedbackWrong": {
-      "b": "\"Cidades\" situam a escassez, não o contraste.",
-      "c": "\"Alimento\" descreve a falta, não o contraste."
+      "b": "\"Alimento\" descreve a falta, não o contraste.",
+      "c": "\"Cidades\" situam a escassez, não o contraste."
     },
     "hint": "São as duas palavras antes de \"não vos convertestes\".",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -7289,29 +7289,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Os palácios ficam seguros para sempre"
-      },
-      {
-        "id": "b",
         "text": "O inimigo premia a justiça de Samaria"
       },
       {
+        "id": "b",
+        "text": "Os palácios ficam seguros para sempre"
+      },
+      {
         "id": "c",
-        "text": "A violência guardada atrai o saque do inimigo"
+        "text": "Não há ligação entre palácios e juízo"
       },
       {
         "id": "d",
-        "text": "Não há ligação entre palácios e juízo"
+        "text": "A violência guardada atrai o saque do inimigo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "os teus palácios serão saqueados",
     "feedbackCorrect": "Porque armazenam violência, um inimigo saqueará os palácios.",
     "feedbackWrong": {
-      "a": "3:11 anuncia fortalezas derrubadas e palácios saqueados.",
-      "b": "O texto acusa violência, não justiça.",
-      "d": "O \"Portanto\" liga a acusação ao juízo."
+      "a": "O texto acusa violência, não justiça.",
+      "b": "3:11 anuncia fortalezas derrubadas e palácios saqueados.",
+      "c": "O \"Portanto\" liga a acusação ao juízo."
     },
     "hint": "Una o que armazenam com o \"Portanto\".",
     "learningObjective": "Relacionar violência acumulada e saque anunciado.",
@@ -7379,7 +7379,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Talvez"
+        "text": "Portanto"
       },
       {
         "id": "b",
@@ -7387,18 +7387,18 @@
       },
       {
         "id": "c",
-        "text": "Portanto"
+        "text": "Talvez"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Portanto, assim diz o Senhor Deus",
     "feedbackCorrect": "\"Portanto\" liga a violência ao inimigo que virá.",
     "feedbackWrong": {
-      "a": "\"Talvez\" não abre o juízo anunciado.",
-      "b": "\"Nunca\" contradiz o anúncio."
+      "b": "\"Nunca\" contradiz o anúncio.",
+      "c": "\"Talvez\" não abre o juízo anunciado."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Note a palavra que introduz o inimigo e o saque.",
     "learningObjective": "Lembrar o marcador de resultado.",
     "evidence": [
       "Amós 3:11"
@@ -7431,20 +7431,20 @@
       },
       {
         "id": "b",
-        "text": "Lei guardada com zelo"
+        "text": "Justiça vendida e oprimida"
       },
       {
         "id": "c",
-        "text": "Justiça vendida e oprimida"
+        "text": "Lei guardada com zelo"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "os justos são vendidos por dinheiro",
     "feedbackCorrect": "Nos dois textos, a justiça é vendida e o necessitado sofre.",
     "feedbackWrong": {
       "a": "Os textos denunciam opressão, não proteção.",
-      "b": "Judá e Israel falham em guardar a lei."
+      "c": "Judá e Israel falham em guardar a lei."
     },
     "hint": "Compare o tratamento do justo e do pobre.",
     "learningObjective": "Relacionar a venda do justo em Amós e Isaías.",
@@ -7468,24 +7468,24 @@
     "options": [
       {
         "id": "a",
-        "text": "castigo"
+        "text": "porque"
       },
       {
         "id": "b",
-        "text": "Damasco"
+        "text": "castigo"
       },
       {
         "id": "c",
-        "text": "porque"
+        "text": "Damasco"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "porque trilharam Gileade com trilhos de ferro",
     "feedbackCorrect": "\"Porque\" introduz a crueldade contra Gileade.",
     "feedbackWrong": {
-      "a": "\"Castigo\" é o efeito anunciado.",
-      "b": "\"Damasco\" nomeia a cidade, não a causa."
+      "b": "\"Castigo\" é o efeito anunciado.",
+      "c": "\"Damasco\" nomeia a cidade, não a causa."
     },
     "hint": "Procure a palavra antes de \"trilharam\".",
     "learningObjective": "Reconhecer o marcador de causa.",
@@ -7531,7 +7531,7 @@
     "feedbackWrong": {
       "default": "Primeiro a rejeição; o fogo fecha em 2:5."
     },
-    "hint": "A acusação vem antes do fogo.",
+    "hint": "Judá rejeita a lei e vive de mentiras sob o fogo do Senhor.",
     "learningObjective": "Compreender causa e resultado em Judá.",
     "evidence": [
       "Amós 2:4–5"
@@ -7587,26 +7587,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel"
-      },
-      {
-        "id": "b",
         "text": "devastação"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Senhor"
+      },
+      {
+        "id": "c",
+        "text": "Israel"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a violência e a devastação",
     "feedbackCorrect": "Além da violência, armazenam devastação nos palácios.",
     "feedbackWrong": {
-      "a": "\"Israel\" é quem armazena, não o conteúdo.",
-      "c": "\"Senhor\" fala; o conteúdo é devastação."
+      "b": "\"Senhor\" fala; o conteúdo é devastação.",
+      "c": "\"Israel\" é quem armazena, não o conteúdo."
     },
-    "hint": "Veja o que vem depois de \"violência e\".",
+    "hint": "Olhe o que se acumula nos palácios junto com a violência.",
     "learningObjective": "Sustentar com o texto a acusação a Samaria.",
     "evidence": [
       "Amós 3:10"
@@ -7631,7 +7631,7 @@
       },
       {
         "id": "b",
-        "text": "Samaria só guarda riquezas honestas"
+        "text": "A escassez veio por acaso sem Deus"
       },
       {
         "id": "c",
@@ -7639,7 +7639,7 @@
       },
       {
         "id": "d",
-        "text": "A escassez veio por acaso sem Deus"
+        "text": "Samaria só guarda riquezas honestas"
       }
     ],
     "correctOptionId": "c",
@@ -7648,8 +7648,8 @@
     "feedbackCorrect": "Ele julga opressão em todas as nações, inclusive no seu povo.",
     "feedbackWrong": {
       "a": "2:4–6 inclui Judá e Israel.",
-      "b": "3:10 fala de violência e devastação.",
-      "d": "4:6 diz que o Senhor deixou escassez."
+      "b": "4:6 diz que o Senhor deixou escassez.",
+      "d": "3:10 fala de violência e devastação."
     },
     "hint": "Una nações, Judá, Israel e Basã.",
     "learningObjective": "Escolher a interpretação do bloco.",
@@ -7695,7 +7695,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 2, Miquéias 3 e Tiago 5."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Note o justo vendido e os líderes que esmagam sob a riqueza injusta.",
     "learningObjective": "Ver o fio bíblico contra a opressão.",
     "evidence": [
       "Amós 2:6",
@@ -7719,24 +7719,24 @@
     "options": [
       {
         "id": "a",
-        "text": "plantastes"
+        "text": "convertestes"
       },
       {
         "id": "b",
-        "text": "comestes"
+        "text": "plantastes"
       },
       {
         "id": "c",
-        "text": "convertestes"
+        "text": "comestes"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não vos convertestes a mim",
     "feedbackCorrect": "Não se converteram, apesar da escassez enviada.",
     "feedbackWrong": {
-      "a": "Aqui falta converter-se, não plantar.",
-      "b": "Houve falta de pão; a falha é a conversão."
+      "b": "Aqui falta converter-se, não plantar.",
+      "c": "Houve falta de pão; a falha é a conversão."
     },
     "hint": "É o verbo do refrão final.",
     "learningObjective": "Lembrar o termo da recusa central.",
@@ -7770,20 +7770,20 @@
       },
       {
         "id": "b",
-        "text": "Povo sempre protegido"
+        "text": "Líderes que esmagam o povo"
       },
       {
         "id": "c",
-        "text": "Líderes que esmagam o povo"
+        "text": "Povo sempre protegido"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "armazenando nos seus palácios a violência e a devastação",
     "feedbackCorrect": "Nos dois textos, líderes acumulam violência contra o povo.",
     "feedbackWrong": {
       "a": "Os textos acusam violência, não justiça.",
-      "b": "A denúncia é de opressão."
+      "c": "A denúncia é de opressão."
     },
     "hint": "Compare a violência de quem governa.",
     "learningObjective": "Ligar a violência de Samaria a Miquéias.",
@@ -7926,24 +7926,24 @@
     "options": [
       {
         "id": "a",
-        "text": "melhor óleo"
-      },
-      {
-        "id": "b",
         "text": "ruína de José"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "vinho"
+      },
+      {
+        "id": "c",
+        "text": "melhor óleo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não se afligem com a ruína de José",
     "feedbackCorrect": "Não se afligem com a ruína de José.",
     "feedbackWrong": {
-      "a": "O óleo é o luxo; a indiferença é por José.",
-      "c": "O vinho marca o banquete, não a dor ignorada."
+      "b": "O vinho marca o banquete, não a dor ignorada.",
+      "c": "O óleo é o luxo; a indiferença é por José."
     },
     "hint": "Procure o nome no fim do versículo.",
     "learningObjective": "Identificar a indiferença por José.",
@@ -7966,29 +7966,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Um prumo"
-      },
-      {
-        "id": "b",
         "text": "Um celeiro aberto"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Uma festa"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Uma cama de marfim"
+      },
+      {
+        "id": "d",
+        "text": "Um prumo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "colocarei o prumo no meio do meu povo de Israel",
     "feedbackCorrect": "Colocará o prumo e jamais passará por ele.",
     "feedbackWrong": {
-      "b": "Celeiros aparecem no capítulo 8.",
-      "c": "Festas não são o objeto desta visão.",
-      "d": "Camas de marfim aparecem no capítulo 6."
+      "a": "Celeiros aparecem no capítulo 8.",
+      "b": "Festas não são o objeto desta visão.",
+      "c": "Camas de marfim aparecem no capítulo 6."
     },
     "hint": "Veja a resposta de Amós e a decisão do Senhor.",
     "learningObjective": "Observar a visão do prumo.",
@@ -8056,11 +8056,11 @@
     "options": [
       {
         "id": "a",
-        "text": "prumo"
+        "text": "fortaleza"
       },
       {
         "id": "b",
-        "text": "fortaleza"
+        "text": "prumo"
       },
       {
         "id": "c",
@@ -8072,8 +8072,8 @@
     "evidenceSpan": "levantarei a tenda caída de Davi",
     "feedbackCorrect": "Levantará a tenda caída de Davi.",
     "feedbackWrong": {
-      "a": "O prumo é da visão do capítulo 7.",
-      "b": "Não é uma fortaleza; é a tenda de Davi."
+      "a": "Não é uma fortaleza; é a tenda de Davi.",
+      "b": "O prumo é da visão do capítulo 7."
     },
     "hint": "É o objeto de \"levantarei\".",
     "learningObjective": "Lembrar a promessa da tenda.",
@@ -8108,11 +8108,11 @@
       },
       {
         "id": "b",
-        "text": "Vida sem buscar o Senhor"
+        "text": "Betel como fonte de vida"
       },
       {
         "id": "c",
-        "text": "Betel como fonte de vida"
+        "text": "Vida sem buscar o Senhor"
       }
     ],
     "correctOptionId": "a",
@@ -8120,8 +8120,8 @@
     "evidenceSpan": "Busquem-me e terão vida",
     "feedbackCorrect": "Buscar o Senhor é o caminho da vida nesta etapa.",
     "feedbackWrong": {
-      "b": "A vida está ligada a buscá-lo.",
-      "c": "5:5 proíbe buscar Betel."
+      "b": "5:5 proíbe buscar Betel.",
+      "c": "A vida está ligada a buscá-lo."
     },
     "hint": "Ligue o convite à vida prometida.",
     "learningObjective": "Ligar busca e vida.",
@@ -8263,26 +8263,26 @@
     "options": [
       {
         "id": "a",
-        "text": "disse"
-      },
-      {
-        "id": "b",
         "text": "Então"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Senhor"
+      },
+      {
+        "id": "c",
+        "text": "disse"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Então, o Senhor se arrependeu disso",
     "feedbackCorrect": "\"Então\" introduz o arrependimento do Senhor.",
     "feedbackWrong": {
-      "a": "\"Disse\" fecha a frase.",
-      "c": "\"Senhor\" é quem se arrepende, não o marcador."
+      "b": "\"Senhor\" é quem se arrepende, não o marcador.",
+      "c": "\"Disse\" fecha a frase."
     },
-    "hint": "É a primeira palavra do versículo.",
+    "hint": "Olhe a palavra que une o clamor de Amós ao recuo do Senhor.",
     "learningObjective": "Reconhecer o marcador de sequência.",
     "evidence": [
       "Amós 7:3"
@@ -8303,29 +8303,29 @@
     "options": [
       {
         "id": "a",
-        "text": "A vida não depende de buscar o bem"
-      },
-      {
-        "id": "b",
-        "text": "Bastava ir a Betel para achar vida"
-      },
-      {
-        "id": "c",
         "text": "Buscar o Senhor é buscar o bem para viver"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "O mal pode ser buscado sem consequência"
+      },
+      {
+        "id": "c",
+        "text": "Bastava ir a Betel para achar vida"
+      },
+      {
+        "id": "d",
+        "text": "A vida não depende de buscar o bem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Busquem o bem e não o mal, para que vivam",
     "feedbackCorrect": "Buscar o Senhor se traduz em buscar o bem para viver.",
     "feedbackWrong": {
-      "a": "5:14 liga o bem à vida.",
-      "b": "5:5 proíbe Betel.",
-      "d": "O chamado é a odiar o mal."
+      "b": "O chamado é a odiar o mal.",
+      "c": "5:5 proíbe Betel.",
+      "d": "5:14 liga o bem à vida."
     },
     "hint": "Una 5:4 e 5:14.",
     "learningObjective": "Relacionar busca do Senhor e busca do bem.",
@@ -8393,7 +8393,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "por acaso"
       },
       {
         "id": "b",
@@ -8401,16 +8401,16 @@
       },
       {
         "id": "c",
-        "text": "por acaso"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que vivam",
     "feedbackCorrect": "\"Para que\" introduz o propósito: viver.",
     "feedbackWrong": {
-      "b": "\"Sem que\" não é o texto.",
-      "c": "\"Por acaso\" não marca propósito."
+      "a": "\"Por acaso\" não marca propósito.",
+      "b": "\"Sem que\" não é o texto."
     },
     "hint": "São as duas palavras antes de \"vivam\".",
     "learningObjective": "Lembrar o marcador de propósito.",
@@ -8445,20 +8445,20 @@
       },
       {
         "id": "b",
-        "text": "Buscar o Senhor enquanto há tempo"
+        "text": "Vida sem retorno a Deus"
       },
       {
         "id": "c",
-        "text": "Vida sem retorno a Deus"
+        "text": "Buscar o Senhor enquanto há tempo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Busquem-me e terão vida",
     "feedbackCorrect": "Nos dois textos, buscar o Senhor enquanto há tempo traz vida.",
     "feedbackWrong": {
       "a": "Amós proíbe esses santuários.",
-      "c": "Os textos ligam busca e vida."
+      "b": "Os textos ligam busca e vida."
     },
     "hint": "Compare o chamado a buscar o Senhor.",
     "learningObjective": "Relacionar o convite de Amós a Isaías.",
@@ -8482,11 +8482,11 @@
     "options": [
       {
         "id": "a",
-        "text": "taças"
+        "text": "óleo"
       },
       {
         "id": "b",
-        "text": "óleo"
+        "text": "taças"
       },
       {
         "id": "c",
@@ -8498,10 +8498,10 @@
     "evidenceSpan": "mas não se afligem com a ruína de José",
     "feedbackCorrect": "\"Mas\" introduz a indiferença pela ruína.",
     "feedbackWrong": {
-      "a": "\"Taças\" fazem parte do banquete.",
-      "b": "\"Óleo\" descreve o luxo, não o contraste."
+      "a": "\"Óleo\" descreve o luxo, não o contraste.",
+      "b": "\"Taças\" fazem parte do banquete."
     },
-    "hint": "É a palavra curta antes de \"não se afligem\".",
+    "hint": "Olhe o que opõe as taças de vinho à dor da casa de José.",
     "learningObjective": "Reconhecer o marcador de contraste.",
     "evidence": [
       "Amós 6:6"
@@ -8545,7 +8545,7 @@
     "feedbackWrong": {
       "default": "Pedido primeiro; \"não acontecerá\" fecha."
     },
-    "hint": "A intercessão vem antes do arrependimento.",
+    "hint": "Amós pede perdão por Jacó, e o Senhor suspende o juízo.",
     "learningObjective": "Compreender causa e resultado da intercessão.",
     "evidence": [
       "Amós 7:2–3"
@@ -8605,20 +8605,20 @@
       },
       {
         "id": "b",
-        "text": "palavras"
+        "text": "pão"
       },
       {
         "id": "c",
-        "text": "pão"
+        "text": "palavras"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas de ouvir as palavras do Senhor",
     "feedbackCorrect": "A fome é de ouvir as palavras do Senhor.",
     "feedbackWrong": {
       "a": "\"Água\" também é negada.",
-      "c": "\"Pão\" é o que a fome não é."
+      "b": "\"Pão\" é o que a fome não é."
     },
     "hint": "Procure o substantivo no fim do contraste.",
     "learningObjective": "Sustentar a fome da palavra com o texto.",
@@ -8641,11 +8641,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A fome anunciada é só falta de pão"
+        "text": "A tenda de Davi permanece caída"
       },
       {
         "id": "b",
-        "text": "Buscar o Senhor é amar o bem; no fim, ele restaura"
+        "text": "Buscar o Senhor é amar o bem; ele restaura"
       },
       {
         "id": "c",
@@ -8653,7 +8653,7 @@
       },
       {
         "id": "d",
-        "text": "A tenda de Davi permanece caída"
+        "text": "A fome anunciada é só falta de pão"
       }
     ],
     "correctOptionId": "b",
@@ -8661,9 +8661,9 @@
     "evidenceSpan": "Busquem-me e terão vida",
     "feedbackCorrect": "Buscar o Senhor é amar o bem; no fim, ele restaura.",
     "feedbackWrong": {
-      "a": "8:11 fala de ouvir a palavra.",
+      "a": "9:11 promete levantá-la.",
       "c": "5:5 proíbe Betel.",
-      "d": "9:11 promete levantá-la."
+      "d": "8:11 fala de ouvir a palavra."
     },
     "hint": "Una convite, juízo e restauração.",
     "learningObjective": "Escolher a interpretação da etapa.",
@@ -8709,7 +8709,7 @@
     "feedbackWrong": {
       "default": "Siga: Amós 5, Isaías 55 e Atos 15."
     },
-    "hint": "Parta de Amós e avance.",
+    "hint": "Siga o convite a buscar o Senhor rumo à vida e à tenda restaurada.",
     "learningObjective": "Ver o fio da etapa na Bíblia.",
     "evidence": [
       "Amós 5:4",
@@ -8724,36 +8724,36 @@
     "difficulty": "profundezas",
     "type": "complete",
     "skill": "interpret",
-    "question": "Em Amós 7:8, o que o Senhor colocará no meio do seu povo?",
-    "prompt": "Em Amós 7:8, o que o Senhor colocará no meio do seu povo?",
-    "cue": "Em Amós 7:8, o que o Senhor colocará no meio do seu povo?",
+    "question": "Em Amós 7:8, que verbo diz a ação do Senhor com o prumo?",
+    "prompt": "Em Amós 7:8, que verbo diz a ação do Senhor com o prumo?",
+    "cue": "Em Amós 7:8, que verbo diz a ação do Senhor com o prumo?",
     "verseRef": "Amós 7:8",
     "passageText": "E o Senhor me perguntou: O que você vê, Amós? Eu respondi: Um prumo. Então o Senhor disse: Eis que colocarei o prumo no meio do meu povo de Israel, e jamais passarei por ele.",
-    "template": "E o Senhor me perguntou: O que você vê, Amós? Eu respondi: Um ___. Então o Senhor disse: Eis que colocarei o prumo no meio do meu povo de Israel, e jamais passarei por ele.",
+    "template": "E o Senhor me perguntou: O que você vê, Amós? Eu respondi: Um prumo. Então o Senhor disse: Eis que ___ o prumo no meio do meu povo de Israel, e jamais passarei por ele.",
     "options": [
       {
         "id": "a",
-        "text": "trono"
+        "text": "esconderei"
       },
       {
         "id": "b",
-        "text": "altar"
+        "text": "retirarei"
       },
       {
         "id": "c",
-        "text": "prumo"
+        "text": "colocarei"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
     "evidenceSpan": "colocarei o prumo no meio do meu povo de Israel",
-    "feedbackCorrect": "O prumo marca o juízo que não se detém mais.",
+    "feedbackCorrect": "Colocarei: o Senhor põe o prumo no meio do povo.",
     "feedbackWrong": {
-      "a": "O trono da violência aparece no capítulo 6.",
-      "b": "Não é um altar; é o prumo."
+      "a": "Esconder não cabe; o Senhor diz colocarei.",
+      "b": "Retirar inverte o gesto; o texto diz colocarei."
     },
-    "hint": "É o objeto que Amós viu.",
-    "learningObjective": "Lembrar o termo do juízo medido.",
+    "hint": "Note o verbo com que o Senhor age sobre o prumo.",
+    "learningObjective": "Reconhecer o verbo com que o Senhor aplica o prumo.",
     "evidence": [
       "Amós 7:8"
     ]
@@ -8785,11 +8785,11 @@
       },
       {
         "id": "b",
-        "text": "Tenda caída sem cumprimento"
+        "text": "Promessa só para Edom"
       },
       {
         "id": "c",
-        "text": "Promessa só para Edom"
+        "text": "Tenda caída sem cumprimento"
       }
     ],
     "correctOptionId": "a",
@@ -8797,8 +8797,8 @@
     "evidenceSpan": "levantarei a tenda caída de Davi",
     "feedbackCorrect": "Tiago cita Amós: a tenda de Davi se levanta para as nações.",
     "feedbackWrong": {
-      "b": "Atos trata como cumprimento em curso.",
-      "c": "A promessa alcança as nações."
+      "b": "A promessa alcança as nações.",
+      "c": "Atos trata como cumprimento em curso."
     },
     "hint": "Veja como o NT lê esta promessa.",
     "learningObjective": "Ligar a tenda de Davi à leitura de Atos.",
@@ -8822,24 +8822,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus"
-      },
-      {
-        "id": "b",
         "text": "arrancados"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "terra"
+      },
+      {
+        "id": "c",
+        "text": "Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "não serão mais arrancados dela",
     "feedbackCorrect": "Plantados na terra, não serão mais arrancados.",
     "feedbackWrong": {
-      "a": "\"Deus\" fala; o verbo da segurança é outro.",
-      "c": "\"Terra\" é o lugar; a segurança está em não serem arrancados."
+      "b": "\"Terra\" é o lugar; a segurança está em não serem arrancados.",
+      "c": "\"Deus\" fala; o verbo da segurança é outro."
     },
     "hint": "Procure o verbo depois de \"não serão mais\".",
     "learningObjective": "Sustentar a segurança na terra.",

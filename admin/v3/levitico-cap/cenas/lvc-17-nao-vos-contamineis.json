@@ -212,11 +212,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Por terem perdido uma guerra antiga"
+          "text": "Por não terem templos próprios"
         },
         {
           "id": "b",
-          "text": "Por não terem templos próprios"
+          "text": "Por terem pouca comida na terra"
         },
         {
           "id": "c",
@@ -224,7 +224,7 @@
         },
         {
           "id": "d",
-          "text": "Por terem pouca comida na terra"
+          "text": "Por terem perdido uma guerra antiga"
         }
       ],
       "correctOptionId": "c",
@@ -232,9 +232,9 @@
       "evidenceSpan": "por todas essas coisas, as nações",
       "feedbackCorrect": "As práticas contaminam.",
       "feedbackWrong": {
-        "a": "Guerra não é a causa.",
-        "b": "Templo não é citado.",
-        "d": "Comida não é o assunto."
+        "a": "Templo não é citado.",
+        "b": "Comida não é o assunto.",
+        "d": "Guerra não é a causa."
       },
       "hint": "Veja o que tornou as nações impuras.",
       "learningObjective": "Escolher a leitura que o texto sustenta (18:24).",
@@ -302,24 +302,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vomitou"
+          "text": "guardou"
         },
         {
           "id": "b",
-          "text": "abençoou"
+          "text": "vomitou"
         },
         {
           "id": "c",
-          "text": "guardou"
+          "text": "abençoou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como vomitou as nações",
       "feedbackCorrect": "A imagem forte mostra rejeição.",
       "feedbackWrong": {
-        "b": "A terra não as abençoou.",
-        "c": "Ela não as guardou."
+        "a": "Ela não as guardou.",
+        "c": "A terra não as abençoou."
       },
       "hint": "Veja a imagem do corpo que rejeita.",
       "learningObjective": "Lembrar a palavra exata do versículo (18:28).",
@@ -354,11 +354,11 @@
         },
         {
           "id": "b",
-          "text": "As nações viviam essas práticas sem nenhum efeito"
+          "text": "Israel devia aprender os costumes das nações"
         },
         {
           "id": "c",
-          "text": "Israel devia aprender os costumes das nações"
+          "text": "As nações viviam essas práticas sem nenhum efeito"
         }
       ],
       "correctOptionId": "a",
@@ -366,8 +366,8 @@
       "evidenceSpan": "Não vos contamineis com nenhuma dessas práticas",
       "feedbackCorrect": "O aviso explica a lista: essas práticas contaminam.",
       "feedbackWrong": {
-        "b": "O verso diz que as nações se tornaram impuras.",
-        "c": "Deus manda não imitar."
+        "b": "Deus manda não imitar.",
+        "c": "O verso diz que as nações se tornaram impuras."
       },
       "hint": "Veja o que aconteceu com as nações.",
       "learningObjective": "Ligar o versículo ao seu contexto (18:24).",
@@ -425,26 +425,26 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
+          "text": "homens"
         },
         {
           "id": "b",
-          "text": "abominações"
+          "text": "terra"
         },
         {
           "id": "c",
-          "text": "homens"
+          "text": "abominações"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todas essas abominações foram cometidas",
       "feedbackCorrect": "As práticas eram abominações.",
       "feedbackWrong": {
-        "a": "A terra é onde aconteceram.",
-        "c": "Os homens são quem as cometeu."
+        "a": "Os homens são quem as cometeu.",
+        "b": "A terra é onde aconteceram."
       },
-      "hint": "Veja o que foi cometido.",
+      "hint": "Considere o que essas práticas fizeram com o chão.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (18:27).",
       "evidence": [
         "Levítico 18:27"
@@ -465,7 +465,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignora a contaminação da terra"
+          "text": "Dá a terra aos mesmos moradores"
         },
         {
           "id": "b",
@@ -473,7 +473,7 @@
         },
         {
           "id": "c",
-          "text": "Dá a terra aos mesmos moradores"
+          "text": "Ignora a contaminação da terra"
         },
         {
           "id": "d",
@@ -485,8 +485,8 @@
       "evidenceSpan": "eu farei recair sobre ela a sua iniquidade",
       "feedbackCorrect": "O pecado tem consequência sobre a terra.",
       "feedbackWrong": {
-        "a": "Deus age.",
-        "c": "A terra expulsa os moradores.",
+        "a": "A terra expulsa os moradores.",
+        "c": "Deus age.",
         "d": "O verso fala de iniquidade que recai."
       },
       "hint": "Veja o que recai sobre a terra.",
@@ -555,7 +555,7 @@
       "options": [
         {
           "id": "a",
-          "text": "eliminados"
+          "text": "perdoados"
         },
         {
           "id": "b",
@@ -563,16 +563,16 @@
         },
         {
           "id": "c",
-          "text": "perdoados"
+          "text": "eliminados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serão eliminados do seu povo",
       "feedbackCorrect": "A consequência é ser cortado do povo.",
       "feedbackWrong": {
-        "b": "Não há honra nisso.",
-        "c": "O verso não fala de perdão aqui."
+        "a": "O verso não fala de perdão aqui.",
+        "b": "Não há honra nisso."
       },
       "hint": "Veja o que acontece com eles no povo.",
       "learningObjective": "Lembrar a palavra exata do versículo (18:29).",
@@ -679,7 +679,7 @@
       "options": [
         {
           "id": "a",
-          "text": "costumes"
+          "text": "mandamentos"
         },
         {
           "id": "b",
@@ -687,16 +687,16 @@
         },
         {
           "id": "c",
-          "text": "mandamentos"
+          "text": "costumes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "guardem os Meus mandamentos",
       "feedbackCorrect": "Guardar a lei protege do costume abominável.",
       "feedbackWrong": {
-        "a": "Os costumes são o que se evita.",
-        "b": "Deus é quem dá a lei."
+        "b": "Deus é quem dá a lei.",
+        "c": "Os costumes são o que se evita."
       },
       "hint": "Veja o que pertence ao Senhor no verso.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (18:30).",
@@ -719,11 +719,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel podia pecar sem consequência na terra"
+          "text": "Israel também pode sofrer o juízo das nações"
         },
         {
           "id": "b",
-          "text": "Israel também pode sofrer o juízo das nações"
+          "text": "Israel podia pecar sem consequência na terra"
         },
         {
           "id": "c",
@@ -734,12 +734,12 @@
           "text": "O juízo das nações não ensina nada a Israel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "como vomitou as nações que nela estavam antes de vós",
       "feedbackCorrect": "O que aconteceu com as nações é aviso.",
       "feedbackWrong": {
-        "a": "O verso alerta Israel.",
+        "b": "O verso alerta Israel.",
         "c": "A terra pode vomitar Israel também.",
         "d": "O exemplo é dado para ensinar."
       },
@@ -809,24 +809,24 @@
       "options": [
         {
           "id": "a",
-          "text": "florida"
+          "text": "vazia"
         },
         {
           "id": "b",
-          "text": "contaminada"
+          "text": "florida"
         },
         {
           "id": "c",
-          "text": "vazia"
+          "text": "contaminada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a terra se tornou contaminada",
       "feedbackCorrect": "O pecado mancha a própria terra.",
       "feedbackWrong": {
-        "a": "Florida é o oposto.",
-        "c": "Ela ainda tinha moradores."
+        "a": "Ela ainda tinha moradores.",
+        "b": "Florida é o oposto."
       },
       "hint": "Veja o efeito das práticas na terra.",
       "learningObjective": "Lembrar a palavra exata do versículo (18:25).",
@@ -861,11 +861,11 @@
         },
         {
           "id": "b",
-          "text": "Santos só no culto"
+          "text": "Santidade sem Deus"
         },
         {
           "id": "c",
-          "text": "Santidade sem Deus"
+          "text": "Santos só no culto"
         }
       ],
       "correctOptionId": "a",
@@ -873,8 +873,8 @@
       "evidenceSpan": "pois Eu sou o Senhor, o seu Deus",
       "feedbackCorrect": "Pedro pede santidade em tudo, porque Deus é santo.",
       "feedbackWrong": {
-        "b": "Pedro fala de todo o procedimento.",
-        "c": "Pedro liga a santidade a Deus."
+        "b": "Pedro liga a santidade a Deus.",
+        "c": "Pedro fala de todo o procedimento."
       },
       "hint": "Veja onde Pedro pede santidade.",
       "learningObjective": "Ligar o versículo ao seu contexto (18:30).",

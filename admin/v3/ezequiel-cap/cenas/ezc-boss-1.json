@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A cidade de Jerusalém"
-        },
-        {
-          "id": "b",
           "text": "O nome de Babilônia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma lista de reis"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O mapa do Egito"
+        },
+        {
+          "id": "d",
+          "text": "A cidade de Jerusalém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Nele, grava a cidade de Jerusalém",
       "feedbackCorrect": "No tijolo se grava a cidade de Jerusalém.",
       "feedbackWrong": {
-        "b": "O texto manda gravar Jerusalém, não Babilônia.",
-        "c": "Não há lista de reis neste versículo.",
-        "d": "O Egito não aparece neste sinal."
+        "a": "O texto manda gravar Jerusalém, não Babilônia.",
+        "b": "Não há lista de reis neste versículo.",
+        "c": "O Egito não aparece neste sinal."
       },
       "hint": "Leia o fim do versículo sobre o que se grava.",
       "learningObjective": "Reconhecer o conteúdo do sinal no tijolo.",
@@ -351,7 +351,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "Nínive"
         },
         {
           "id": "b",
@@ -359,16 +359,16 @@
         },
         {
           "id": "c",
-          "text": "Nínive"
+          "text": "Jerusalém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Esta é Jerusalém, que coloquei no centro das nações",
       "feedbackCorrect": "A cidade no centro é Jerusalém.",
       "feedbackWrong": {
-        "b": "O texto nomeia Jerusalém, não Babilônia.",
-        "c": "A cidade nomeada é Jerusalém."
+        "a": "A cidade nomeada é Jerusalém.",
+        "b": "O texto nomeia Jerusalém, não Babilônia."
       },
       "hint": "Veja o nome depois de \"Esta é\".",
       "learningObjective": "Lembrar a cidade posta no centro.",
@@ -399,24 +399,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito que levanta"
-        },
-        {
-          "id": "b",
           "text": "Cabelo ao vento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Altares desolados"
+        },
+        {
+          "id": "c",
+          "text": "Espírito que levanta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Espírito entrou em mim enquanto falava comigo, e me levantou em pé",
       "feedbackCorrect": "O versículo liga o contexto ao Espírito que põe o profeta em pé.",
       "feedbackWrong": {
-        "b": "O cabelo ao vento está em Ezequiel 5.",
-        "c": "Os altares desolados estão em Ezequiel 6."
+        "a": "O cabelo ao vento está em Ezequiel 5.",
+        "b": "Os altares desolados estão em Ezequiel 6."
       },
       "hint": "Veja quem entra e levanta o profeta.",
       "learningObjective": "Ligar o levantar do Espírito ao contexto da travessia.",
@@ -439,26 +439,26 @@
       "options": [
         {
           "id": "a",
-          "text": "os seus altos"
+          "text": "aos vales"
         },
         {
           "id": "b",
-          "text": "aos outeiros"
+          "text": "os seus altos"
         },
         {
           "id": "c",
-          "text": "aos vales"
+          "text": "aos outeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "destruirei os seus altos",
       "feedbackCorrect": "O objeto da destruição é os altos.",
       "feedbackWrong": {
-        "b": "Os outeiros ouvem a palavra; o destruído são os altos.",
-        "c": "Os vales são destinatários, não o alvo destruído."
+        "a": "Os vales são destinatários, não o alvo destruído.",
+        "c": "Os outeiros ouvem a palavra; o destruído são os altos."
       },
-      "hint": "Procure o objeto de \"destruirei\".",
+      "hint": "Note o que a espada atinge no fim da ameaça aos montes.",
       "learningObjective": "Identificar o alvo do juízo nos montes.",
       "evidence": [
         "Ezequiel 6:3"
@@ -598,11 +598,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito o põe em pé para ouvir antes de ser enviado"
+          "text": "O Espírito o afasta para não falar ao povo"
         },
         {
           "id": "b",
-          "text": "O Espírito o afasta para não falar ao povo"
+          "text": "O levantar cancela qualquer envio posterior"
         },
         {
           "id": "c",
@@ -610,17 +610,17 @@
         },
         {
           "id": "d",
-          "text": "O levantar cancela qualquer envio posterior"
+          "text": "O Espírito o põe em pé para ouvir antes de ser enviado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o Espírito entrou em mim enquanto falava comigo, e me levantou em pé e eu ouvi",
       "feedbackCorrect": "O Espírito o levanta e ele ouve; o envio vem sobre essa preparação.",
       "feedbackWrong": {
-        "b": "O Espírito o prepara para ouvir, não para calar.",
-        "c": "O texto diz que o Espírito o levantou.",
-        "d": "O levantar prepara o envio, não o cancela."
+        "a": "O Espírito o prepara para ouvir, não para calar.",
+        "b": "O levantar prepara o envio, não o cancela.",
+        "c": "O texto diz que o Espírito o levantou."
       },
       "hint": "Veja a sequência entrar, levantar e ouvir.",
       "learningObjective": "Compreender a relação entre o Espírito e o envio.",
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "Comece pela glória; o juízo nos montes fecha."
       },
-      "hint": "Pense em visão, envio e juízo.",
+      "hint": "Note como cada passo nasce do anterior.",
       "learningObjective": "Ordenar os movimentos principais da etapa.",
       "evidence": [
         "Ezequiel 1:5",
@@ -695,11 +695,11 @@
         },
         {
           "id": "b",
-          "text": "embora"
+          "text": "nunca"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "embora"
         }
       ],
       "correctOptionId": "a",
@@ -707,8 +707,8 @@
       "evidenceSpan": "não te ouvirá pois não deseja ouvir a Mim",
       "feedbackCorrect": "\"Pois\" carrega a causa da recusa ao profeta.",
       "feedbackWrong": {
-        "b": "O texto usa \"pois\", não \"embora\".",
-        "c": "A palavra que liga a causa é \"pois\"."
+        "b": "A palavra que liga a causa é \"pois\".",
+        "c": "O texto usa \"pois\", não \"embora\"."
       },
       "hint": "Veja a palavra curta entre as duas frases.",
       "learningObjective": "Lembrar o marcador de causa na recusa.",
@@ -739,24 +739,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não temer ao falar"
-        },
-        {
-          "id": "b",
           "text": "Tijolo com aríetes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cabelo em três partes"
+        },
+        {
+          "id": "c",
+          "text": "Não temer ao falar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não os temas nem tenhas medo das suas palavras",
       "feedbackCorrect": "Nos dois chamados, o enviado recebe ordem de não temer.",
       "feedbackWrong": {
-        "b": "O tijolo está em Ezequiel 4.",
-        "c": "O cabelo está em Ezequiel 5."
+        "a": "O tijolo está em Ezequiel 4.",
+        "b": "O cabelo está em Ezequiel 5."
       },
       "hint": "Compare a ordem de não temer nos dois textos.",
       "learningObjective": "Relacionar o chamado de Ezequiel ao de Jeremias.",
@@ -784,11 +784,11 @@
         },
         {
           "id": "b",
-          "text": "quarenta"
+          "text": "Judá"
         },
         {
           "id": "c",
-          "text": "Judá"
+          "text": "quarenta"
         }
       ],
       "correctOptionId": "a",
@@ -796,10 +796,10 @@
       "evidenceSpan": "Quando tiveres cumprido estes dias",
       "feedbackCorrect": "\"Quando\" marca a virada para o lado direito e Judá.",
       "feedbackWrong": {
-        "b": "\"Quarenta\" é o número de dias, não o marcador.",
-        "c": "\"Judá\" é o destino do sinal; a sequência está em \"Quando\"."
+        "b": "\"Judá\" é o destino do sinal; a sequência está em \"Quando\".",
+        "c": "\"Quarenta\" é o número de dias, não o marcador."
       },
-      "hint": "Procure a palavra que abre o versículo.",
+      "hint": "Note a palavra que abre o lado direito e os dias de Judá.",
       "learningObjective": "Tocar o marcador de sequência entre Israel e Judá.",
       "evidence": [
         "Ezequiel 4:6"
@@ -905,11 +905,11 @@
         },
         {
           "id": "b",
-          "text": "casa rebelde"
+          "text": "não os temas"
         },
         {
           "id": "c",
-          "text": "não os temas"
+          "text": "casa rebelde"
         }
       ],
       "correctOptionId": "a",
@@ -917,8 +917,8 @@
       "evidenceSpan": "Fiz como diamante a tua testa",
       "feedbackCorrect": "\"Como diamante\" sustenta a firmeza dada à testa do profeta.",
       "feedbackWrong": {
-        "b": "Descreve o povo, não a firmeza dada.",
-        "c": "É a ordem de atitude; a imagem da firmeza é o diamante."
+        "b": "É a ordem de atitude; a imagem da firmeza é o diamante.",
+        "c": "Descreve o povo, não a firmeza dada."
       },
       "hint": "Procure a comparação feita com a testa.",
       "learningObjective": "Sustentar com o texto o fortalecimento do profeta.",
@@ -945,11 +945,11 @@
         },
         {
           "id": "b",
-          "text": "A visão dispensa qualquer envio ao povo"
+          "text": "Os sinais do tijolo e do cabelo não apontam juízo"
         },
         {
           "id": "c",
-          "text": "Os sinais do tijolo e do cabelo não apontam juízo"
+          "text": "A visão dispensa qualquer envio ao povo"
         },
         {
           "id": "d",
@@ -961,8 +961,8 @@
       "evidenceSpan": "eu te envio aos filhos de Israel, às nações rebeldes",
       "feedbackCorrect": "A etapa une visão, envio e juízo sobre um povo rebelde.",
       "feedbackWrong": {
-        "b": "Depois da visão vem o envio explícito.",
-        "c": "Tijolo e cabelo são sinais de juízo.",
+        "b": "Tijolo e cabelo são sinais de juízo.",
+        "c": "Depois da visão vem o envio explícito.",
         "d": "Ela foi colocada no centro das nações."
       },
       "hint": "Una a visão, o envio e os sinais de juízo.",
@@ -1009,7 +1009,7 @@
       "feedbackWrong": {
         "default": "Comece pela glória; o juízo fecha."
       },
-      "hint": "Pense em revelação, missão e juízo.",
+      "hint": "A glória vista no rio manda o profeta; sinais e juízo vêm sobre a casa.",
       "learningObjective": "Encadear o sentido teológico da etapa.",
       "evidence": [
         "Ezequiel 1:4",
@@ -1053,7 +1053,7 @@
         "b": "O texto não fala de coroa neste gesto.",
         "c": "O que ele põe sobre si é a iniquidade."
       },
-      "hint": "Veja o que ele põe sobre o lado esquerdo.",
+      "hint": "Deitado, ele carrega o peso por dias.",
       "learningObjective": "Lembrar o termo teológico do peso carregado.",
       "evidence": [
         "Ezequiel 4:4"
@@ -1082,24 +1082,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Quatro seres ao redor"
-        },
-        {
-          "id": "b",
           "text": "Tijolo sitiado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cabelo ao vento"
+        },
+        {
+          "id": "c",
+          "text": "Quatro seres ao redor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quatro rostos e também quatro asas",
       "feedbackCorrect": "Os dois textos descrevem quatro seres ligados à glória de Deus.",
       "feedbackWrong": {
-        "b": "O tijolo está em Ezequiel 4.",
-        "c": "O cabelo ao vento está em Ezequiel 5."
+        "a": "O tijolo está em Ezequiel 4.",
+        "b": "O cabelo ao vento está em Ezequiel 5."
       },
       "hint": "Compare os seres descritos nos dois textos.",
       "learningObjective": "Ligar os seres de Ezequiel aos de Apocalipse.",
@@ -1123,24 +1123,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seus ídolos"
+          "text": "ficarão desolados"
         },
         {
           "id": "b",
-          "text": "imagens de incenso"
+          "text": "seus ídolos"
         },
         {
           "id": "c",
-          "text": "ficarão desolados"
+          "text": "imagens de incenso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "diante dos seus ídolos",
       "feedbackCorrect": "\"Seus ídolos\" une a morte ao lugar do culto falso.",
       "feedbackWrong": {
-        "b": "As imagens são quebradas; o trecho que une morte e culto é outro.",
-        "c": "Descreve os altares; a união com os ídolos está no fim."
+        "a": "Descreve os altares; a união com os ídolos está no fim.",
+        "c": "As imagens são quebradas; o trecho que une morte e culto é outro."
       },
       "hint": "Procure diante de quem os mortos são arremessados.",
       "learningObjective": "Sustentar com o texto o juízo junto aos ídolos.",
@@ -1186,7 +1186,7 @@
       "feedbackWrong": {
         "default": "Comece pelo centro; o juízo fecha."
       },
-      "hint": "Pense em privilégio, rebeldia e juízo.",
+      "hint": "Quanto mais Jerusalém recebe, mais pesa a culpa.",
       "learningObjective": "Encadear privilégio e juízo sobre Jerusalém.",
       "evidence": [
         "Ezequiel 5:5–6",

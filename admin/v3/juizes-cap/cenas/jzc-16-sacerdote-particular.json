@@ -197,7 +197,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sacerdote"
+          "text": "vestuário"
         },
         {
           "id": "b",
@@ -205,16 +205,16 @@
         },
         {
           "id": "c",
-          "text": "vestuário"
+          "text": "sacerdote"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sê-me por pai e sacerdote",
       "feedbackCorrect": "Sacerdote.",
       "feedbackWrong": {
-        "b": "Prata é o pagamento.",
-        "c": "Vestuário é o sustento."
+        "a": "Vestuário é o sustento.",
+        "b": "Prata é o pagamento."
       },
       "hint": "Veja o pedido.",
       "learningObjective": "Identificar sacerdote.",
@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Levita"
+          "text": "Filisteu"
         },
         {
           "id": "b",
@@ -245,21 +245,21 @@
         },
         {
           "id": "c",
-          "text": "Filisteu"
+          "text": "Profeta de Baal"
         },
         {
           "id": "d",
-          "text": "Profeta de Baal"
+          "text": "Levita"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "que era levita",
       "feedbackCorrect": "Levita.",
       "feedbackWrong": {
+        "a": "Não é filisteu.",
         "b": "Não é rei.",
-        "c": "Não é filisteu.",
-        "d": "Não é de Baal."
+        "c": "Não é de Baal."
       },
       "hint": "Leia a identidade.",
       "learningObjective": "Reconhecer o levita.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Agora."
       },
-      "hint": "Qual a causa?",
+      "hint": "Siga o que Mica sabe; o levita é o motivo do bem.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 17:13"
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "siclos"
-        },
-        {
-          "id": "b",
           "text": "talentos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "jarros"
+        },
+        {
+          "id": "c",
+          "text": "siclos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dez siclos de prata",
       "feedbackCorrect": "Siclos.",
       "feedbackWrong": {
-        "b": "Não são talentos.",
-        "c": "Não são jarros."
+        "a": "Não são talentos.",
+        "b": "Não são jarros."
       },
       "hint": "Veja a medida.",
       "learningObjective": "Lembrar siclos.",
@@ -394,7 +394,7 @@
         "b": "É em casa.",
         "c": "Há consagração."
       },
-      "hint": "Onde serve?",
+      "hint": "Note onde o moço levita permanece após a consagração.",
       "learningObjective": "Ligar casa e culto.",
       "evidence": [
         "Juízes 17:12"
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "false": "O pois marca a lógica."
       },
-      "hint": "Leia o pois.",
+      "hint": "Repare no título de sacerdote que ele cita.",
       "learningObjective": "Ver a causa.",
       "evidence": [
         "Juízes 17:13"
@@ -450,7 +450,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "levita"
         },
         {
           "id": "b",
@@ -458,16 +458,16 @@
         },
         {
           "id": "c",
-          "text": "levita"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois tenho um levita como sacerdote",
       "feedbackCorrect": "Pois.",
       "feedbackWrong": {
-        "b": "SENHOR é quem fará.",
-        "c": "Levita é o motivo."
+        "a": "Levita é o motivo.",
+        "b": "SENHOR é quem fará."
       },
       "hint": "Olhe a causa.",
       "learningObjective": "Tocar o pois.",
@@ -490,7 +490,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fica; e será pai e sacerdote"
+          "text": "Reina; e Mica serve"
         },
         {
           "id": "b",
@@ -502,17 +502,17 @@
         },
         {
           "id": "d",
-          "text": "Reina; e Mica serve"
+          "text": "Fica; e será pai e sacerdote"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Fica comigo e sê-me por pai e sacerdote",
       "feedbackCorrect": "Convite e ofício.",
       "feedbackWrong": {
+        "a": "Mica contrata.",
         "b": "Há convite.",
-        "c": "Há contrato.",
-        "d": "Mica contrata."
+        "c": "Há contrato."
       },
       "hint": "Leia o pedido.",
       "learningObjective": "Compreender o contrato.",
@@ -600,7 +600,7 @@
         "b": "Não é mal.",
         "c": "Não é silêncio."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o que Mica espera que o SENHOR lhe faça.",
       "learningObjective": "Lembrar bem.",
       "evidence": [
         "Juízes 17:13"
@@ -629,7 +629,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Não oferecer em qualquer lugar"
+          "text": "Levita garante tudo"
         },
         {
           "id": "b",
@@ -637,16 +637,16 @@
         },
         {
           "id": "c",
-          "text": "Levita garante tudo"
+          "text": "Não oferecer em qualquer lugar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois tenho um levita como sacerdote",
       "feedbackCorrect": "Lugar e culto.",
       "feedbackWrong": {
-        "b": "Não basta qualquer.",
-        "c": "Não garante tudo."
+        "a": "Não garante tudo.",
+        "b": "Não basta qualquer."
       },
       "hint": "Compare o culto.",
       "learningObjective": "Ligar a Deuteronômio.",
@@ -705,24 +705,24 @@
       "options": [
         {
           "id": "a",
-          "text": "consagrou"
+          "text": "jovem"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "consagrou"
         },
         {
           "id": "c",
-          "text": "jovem"
+          "text": "casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mica consagrou o moço levita",
       "feedbackCorrect": "Consagrou.",
       "feedbackWrong": {
-        "b": "Casa é o lugar.",
-        "c": "Jovem é o levita."
+        "a": "Jovem é o levita.",
+        "c": "Casa é o lugar."
       },
       "hint": "Veja a ação de Mica.",
       "learningObjective": "Tocar consagrou.",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "levita"
+          "text": "juiz"
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "levita"
         },
         {
           "id": "c",
-          "text": "juiz"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que era levita",
       "feedbackCorrect": "Levita.",
       "feedbackWrong": {
-        "b": "Não é rei.",
-        "c": "Não é juiz."
+        "a": "Não é juiz.",
+        "c": "Não é rei."
       },
       "hint": "Veja a identidade.",
       "learningObjective": "Lembrar levita.",
@@ -888,11 +888,11 @@
         },
         {
           "id": "b",
-          "text": "Lei plena"
+          "text": "Sem sacerdote"
         },
         {
           "id": "c",
-          "text": "Sem sacerdote"
+          "text": "Lei plena"
         }
       ],
       "correctOptionId": "a",
@@ -900,8 +900,8 @@
       "evidenceSpan": "pois tenho um levita como sacerdote",
       "feedbackCorrect": "Segundo o desejo.",
       "feedbackWrong": {
-        "b": "Não é Lei plena.",
-        "c": "Há sacerdote."
+        "b": "Há sacerdote.",
+        "c": "Não é Lei plena."
       },
       "hint": "Compare o desejo.",
       "learningObjective": "Ligar a Timóteo.",

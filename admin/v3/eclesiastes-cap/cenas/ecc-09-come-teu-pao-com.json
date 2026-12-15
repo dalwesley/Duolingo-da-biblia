@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "false": "Releia 9:12: ele não conhece o seu tempo."
       },
-      "hint": "Veja o que o homem não conhece.",
+      "hint": "Veja os peixes na rede e os pássaros no laço.",
       "learningObjective": "Observar que o homem não conhece seu tempo.",
       "evidence": [
         "Eclesiastes 9:12"
@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "seu pão"
+          "text": "seu vinho"
         },
         {
           "id": "b",
@@ -209,18 +209,18 @@
         },
         {
           "id": "c",
-          "text": "seu vinho"
+          "text": "seu pão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "coma com alegria o seu pão",
       "feedbackCorrect": "É o pão que se come com alegria.",
       "feedbackWrong": {
-        "b": "As obras são o motivo do agrado de Deus.",
-        "c": "O vinho se bebe com prazer; a pergunta é sobre comer."
+        "a": "O vinho se bebe com prazer; a pergunta é sobre comer.",
+        "b": "As obras são o motivo do agrado de Deus."
       },
-      "hint": "Veja o objeto de \"coma\".",
+      "hint": "Note o que se une à alegria, não ao prazer.",
       "learningObjective": "Identificar o pão comido com alegria.",
       "evidence": [
         "Eclesiastes 9:7"
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pão; o agrado de Deus fecha."
       },
-      "hint": "Siga pão → vinho → Deus.",
+      "hint": "Note o convite à mesa e a aprovação que o sustenta.",
       "learningObjective": "Seguir a ordem literal do convite.",
       "evidence": [
         "Eclesiastes 9:7"
@@ -335,11 +335,11 @@
         },
         {
           "id": "b",
-          "text": "medo"
+          "text": "orgulho"
         },
         {
           "id": "c",
-          "text": "orgulho"
+          "text": "medo"
         }
       ],
       "correctOptionId": "a",
@@ -347,8 +347,8 @@
       "evidenceSpan": "tudo depende do tempo e do acaso",
       "feedbackCorrect": "Tudo depende do tempo e do acaso.",
       "feedbackWrong": {
-        "b": "O texto não fala de medo aqui.",
-        "c": "Não é orgulho: é acaso."
+        "b": "Não é orgulho: é acaso.",
+        "c": "O texto não fala de medo aqui."
       },
       "hint": "Veja o par do tempo no fim.",
       "learningObjective": "Lembrar a palavra do acaso.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pão e vinho com alegria"
-        },
-        {
-          "id": "b",
           "text": "Recusa de todo prazer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Espera sem qualquer ação"
+        },
+        {
+          "id": "c",
+          "text": "Pão e vinho com alegria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "coma com alegria o seu pão e beba com prazer o seu vinho",
       "feedbackCorrect": "O contexto do dom simples aparece no pão e no vinho com alegria.",
       "feedbackWrong": {
-        "b": "O texto manda alegrar-se.",
-        "c": "Há ordem de ir e comer."
+        "a": "O texto manda alegrar-se.",
+        "b": "Há ordem de ir e comer."
       },
       "hint": "Veja o que se come e se bebe.",
       "learningObjective": "Ligar o contexto ao dom simples.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
+          "text": "velozes"
         },
         {
           "id": "b",
-          "text": "velozes"
+          "text": "mas"
         },
         {
           "id": "c",
           "text": "sábios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas tudo depende do tempo e do acaso",
       "feedbackCorrect": "O \"mas\" introduz tempo e acaso contra a lógica da força.",
       "feedbackWrong": {
-        "b": "Velozes são o exemplo; o contraste é outra palavra.",
+        "a": "Velozes são o exemplo; o contraste é outra palavra.",
         "c": "Sábios entram na lista; o marcador é \"mas\"."
       },
       "hint": "Ache a palavra antes de \"tudo depende\".",
@@ -502,11 +502,11 @@
         },
         {
           "id": "c",
-          "text": "Alegre-se no pão porque o acaso favorece sempre"
+          "text": "Alegre-se no pão porque não há porção nesta vida"
         },
         {
           "id": "d",
-          "text": "Alegre-se no pão porque não há porção nesta vida"
+          "text": "Alegre-se no pão porque o acaso favorece sempre"
         }
       ],
       "correctOptionId": "a",
@@ -515,8 +515,8 @@
       "feedbackCorrect": "O \"pois\" dá a causa: Deus já se agrada das obras.",
       "feedbackWrong": {
         "b": "9:12 fala da calamidade repentina.",
-        "c": "9:11 relativiza o controle humano.",
-        "d": "9:9 fala da porção nesta vida."
+        "c": "9:9 fala da porção nesta vida.",
+        "d": "9:11 relativiza o controle humano."
       },
       "hint": "Leia o segundo \"pois\" do versículo.",
       "learningObjective": "Ligar a alegria ao agrado de Deus.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo pão; o acaso fecha."
       },
-      "hint": "Siga alegria → força → tempo.",
+      "hint": "Note o dom que pede esforço enquanto o controle escapa.",
       "learningObjective": "Ordenar a estrutura do dia presente.",
       "evidence": [
         "Eclesiastes 9:7–12"
@@ -687,7 +687,7 @@
       "feedbackWrong": {
         "true": "O texto diz que o homem não conhece o seu tempo."
       },
-      "hint": "Veja o que o homem não conhece.",
+      "hint": "A rede e o laço pegam de surpresa.",
       "learningObjective": "Rejeitar a leitura de controle da hora.",
       "evidence": [
         "Eclesiastes 9:12"
@@ -712,11 +712,11 @@
         },
         {
           "id": "b",
-          "text": "os peixes"
+          "text": "os pássaros"
         },
         {
           "id": "c",
-          "text": "os pássaros"
+          "text": "os peixes"
         }
       ],
       "correctOptionId": "a",
@@ -724,8 +724,8 @@
       "evidenceSpan": "o homem não conhece o seu tempo",
       "feedbackCorrect": "A sustentação está em \"não conhece\" o seu tempo.",
       "feedbackWrong": {
-        "b": "Os peixes são a imagem; a tese é não conhecer.",
-        "c": "Os pássaros ilustram; a tese é outra."
+        "b": "Os pássaros ilustram; a tese é outra.",
+        "c": "Os peixes são a imagem; a tese é não conhecer."
       },
       "hint": "Comece pela afirmação sobre o homem.",
       "learningObjective": "Sustentar com o texto a ignorância da hora.",
@@ -748,28 +748,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Receba o simples e aja com força; a morte não avisa"
-        },
-        {
-          "id": "b",
           "text": "Adie o prazer porque a morte nunca chega"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só os velozes e fortes merecem o pão"
+        },
+        {
+          "id": "c",
+          "text": "Receba o simples e aja com força; a morte não avisa"
         },
         {
           "id": "d",
           "text": "No além ainda há projetos e sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o homem não conhece o seu tempo",
       "feedbackCorrect": "Alegria, força e a hora desconhecida sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "O texto manda alegrar-se agora.",
-        "c": "9:11 nega essa lógica.",
+        "a": "O texto manda alegrar-se agora.",
+        "b": "9:11 nega essa lógica.",
         "d": "9:10 diz que no além não há obra."
       },
       "hint": "Una 9:7–10 com 9:12.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece pelo dom; a calamidade fecha."
       },
-      "hint": "Siga dom → força → hora.",
+      "hint": "Note o dom que pede esforço diante do que chega de súbito.",
       "learningObjective": "Ver o encadeamento até a hora desconhecida.",
       "evidence": [
         "Eclesiastes 9:7–12"
@@ -838,24 +838,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porção"
-        },
-        {
-          "id": "b",
           "text": "coroa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "torre"
+        },
+        {
+          "id": "c",
+          "text": "porção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "essa é a sua porção nesta vida",
       "feedbackCorrect": "Porção é o termo do que Deus deu nesta vida.",
       "feedbackWrong": {
-        "b": "O texto não fala de coroa aqui.",
-        "c": "Não é torre: é porção."
+        "a": "O texto não fala de coroa aqui.",
+        "b": "Não é torre: é porção."
       },
       "hint": "Veja o que \"essa\" é nesta vida.",
       "learningObjective": "Lembrar o termo da porção dada.",
@@ -886,23 +886,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Não sabem o que será amanhã"
+          "text": "Conhecem toda a sua hora"
         },
         {
           "id": "b",
-          "text": "Conhecem toda a sua hora"
+          "text": "Não sabem o que será amanhã"
         },
         {
           "id": "c",
           "text": "A vida humana é eterna aqui"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o homem não conhece o seu tempo",
       "feedbackCorrect": "Os dois textos afirmam a ignorância do dia seguinte.",
       "feedbackWrong": {
-        "b": "Ambos negam esse conhecimento.",
+        "a": "Ambos negam esse conhecimento.",
         "c": "Tiago e Eclesiastes apontam a fragilidade."
       },
       "hint": "Compare o tempo desconhecido com o amanhã incerto.",

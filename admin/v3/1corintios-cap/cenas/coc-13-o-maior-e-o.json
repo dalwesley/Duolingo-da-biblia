@@ -196,24 +196,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amor"
-        },
-        {
-          "id": "b",
           "text": "esperança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fé"
+        },
+        {
+          "id": "c",
+          "text": "amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o maior entre eles é o amor",
       "feedbackCorrect": "Permanecem três; o maior entre elas é o amor.",
       "feedbackWrong": {
-        "b": "A esperança permanece, mas o maior é o amor.",
-        "c": "A fé permanece, mas o maior é o amor."
+        "a": "A esperança permanece, mas o maior é o amor.",
+        "b": "A fé permanece, mas o maior é o amor."
       },
       "hint": "Olhe a última frase do versículo.",
       "learningObjective": "Identificar o amor como o maior.",
@@ -240,15 +240,15 @@
         },
         {
           "id": "b",
-          "text": "Com ciência completa já agora"
-        },
-        {
-          "id": "c",
           "text": "Face a face, sem sombra"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Sem qualquer conhecimento de Deus"
+        },
+        {
+          "id": "d",
+          "text": "Com ciência completa já agora"
         }
       ],
       "correctOptionId": "a",
@@ -256,9 +256,9 @@
       "evidenceSpan": "agora vemos como em um espelho, de maneira obscura",
       "feedbackCorrect": "Agora o ver é em espelho, obscuro; o face a face é \"então\".",
       "feedbackWrong": {
-        "b": "Agora conhecemos apenas em parte.",
-        "c": "Face a face é o \"então\", não o agora.",
-        "d": "Há conhecimento, porém parcial e obscuro."
+        "b": "Face a face é o \"então\", não o agora.",
+        "c": "Há conhecimento, porém parcial e obscuro.",
+        "d": "Agora conhecemos apenas em parte."
       },
       "hint": "Leia o que se diz do \"agora\".",
       "learningObjective": "Observar o conhecimento parcial atual.",
@@ -326,24 +326,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amor"
-        },
-        {
-          "id": "b",
           "text": "eterno"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "parcial"
+        },
+        {
+          "id": "c",
+          "text": "amor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o que é parcial será abolido",
       "feedbackCorrect": "O perfeito abole o parcial; o amor, porém, não acaba.",
       "feedbackWrong": {
-        "a": "O amor nunca acaba; o abolido é o parcial.",
-        "b": "O abolido é o parcial, não o eterno."
+        "a": "O abolido é o parcial, não o eterno.",
+        "c": "O amor nunca acaba; o abolido é o parcial."
       },
       "hint": "Olhe o que será abolido no fim.",
       "learningObjective": "Lembrar que o parcial será abolido.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Conhecemos apenas em parte"
+          "text": "Profecia nunca é parcial"
         },
         {
           "id": "b",
@@ -382,16 +382,16 @@
         },
         {
           "id": "c",
-          "text": "Profecia nunca é parcial"
+          "text": "Conhecemos apenas em parte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "conhecemos apenas em parte",
       "feedbackCorrect": "Conhecer e profetizar ainda são \"em parte\".",
       "feedbackWrong": {
-        "b": "O texto diz \"apenas em parte\".",
-        "c": "Profetizamos também em parte."
+        "a": "Profetizamos também em parte.",
+        "b": "O texto diz \"apenas em parte\"."
       },
       "hint": "Veja o alcance do conhecimento no versículo.",
       "learningObjective": "Ligar o versículo ao conhecimento parcial.",
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
-        },
-        {
-          "id": "b",
           "text": "ciência"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "porém"
+        },
+        {
+          "id": "c",
+          "text": "nunca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as profecias, porém, serão eliminadas",
       "feedbackCorrect": "\"Porém\" separa o que permanece do que será eliminado.",
       "feedbackWrong": {
-        "a": "\"Nunca\" afirma a duração do amor; o contraste é \"porém\".",
-        "b": "\"Ciência\" é o que passa; o marcador é \"porém\"."
+        "a": "\"Ciência\" é o que passa; o marcador é \"porém\".",
+        "c": "\"Nunca\" afirma a duração do amor; o contraste é \"porém\"."
       },
       "hint": "Procure a conjunção após \"profecias\".",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -489,19 +489,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Nada do que é parcial mudará jamais"
-        },
-        {
-          "id": "b",
-          "text": "O perfeito já veio e aboliu o amor"
-        },
-        {
-          "id": "c",
           "text": "O parcial já é o perfeito completo"
         },
         {
+          "id": "b",
+          "text": "Nada do que é parcial mudará jamais"
+        },
+        {
+          "id": "c",
+          "text": "O perfeito já veio e aboliu o amor"
+        },
+        {
           "id": "d",
-          "text": "O perfeito virá e abolirá o que agora é parcial"
+          "text": "O perfeito virá e abolirá o parcial"
         }
       ],
       "correctOptionId": "d",
@@ -509,9 +509,9 @@
       "evidenceSpan": "Quando, porém, vier o que é perfeito, então, o que é parcial será abolido",
       "feedbackCorrect": "Conhecemos em parte; quando vier o perfeito, o parcial cai.",
       "feedbackWrong": {
-        "a": "13:10 diz que o parcial será abolido.",
-        "b": "O amor nunca acaba; o abolido é o parcial.",
-        "c": "13:9 insiste no \"em parte\"."
+        "a": "13:9 insiste no \"em parte\".",
+        "b": "13:10 diz que o parcial será abolido.",
+        "c": "O amor nunca acaba; o abolido é o parcial."
       },
       "hint": "Ligue \"em parte\" a \"quando vier o perfeito\".",
       "learningObjective": "Relacionar parcial e perfeito.",
@@ -581,24 +581,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
+          "text": "então"
         },
         {
           "id": "b",
-          "text": "apenas"
+          "text": "nunca"
         },
         {
           "id": "c",
-          "text": "então"
+          "text": "apenas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "então, o que é parcial será abolido",
       "feedbackCorrect": "\"Então\" marca o resultado: o parcial é abolido.",
       "feedbackWrong": {
-        "a": "\"Nunca\" está em 13:8 sobre o amor.",
-        "b": "\"Apenas\" está em 13:9; aqui o resultado é \"então\"."
+        "b": "\"Nunca\" está em 13:8 sobre o amor.",
+        "c": "\"Apenas\" está em 13:9; aqui o resultado é \"então\"."
       },
       "hint": "Procure a palavra antes de \"o que é parcial\".",
       "learningObjective": "Notar o marcador de resultado.",
@@ -629,23 +629,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Amor menor que a fé"
+          "text": "Amor vínculo da perfeição"
         },
         {
           "id": "b",
-          "text": "Amor vínculo da perfeição"
+          "text": "Amor menor que a fé"
         },
         {
           "id": "c",
           "text": "Amor que logo acaba"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o maior entre eles é o amor",
       "feedbackCorrect": "Nos dois textos o amor ocupa o lugar máximo na vida cristã.",
       "feedbackWrong": {
-        "a": "Em 13:13 o amor é o maior.",
+        "b": "Em 13:13 o amor é o maior.",
         "c": "O amor nunca acaba (13:8)."
       },
       "hint": "Compare o lugar do amor nos dois trechos.",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "igual"
+          "text": "menor"
         },
         {
           "id": "b",
-          "text": "maior"
+          "text": "igual"
         },
         {
           "id": "c",
-          "text": "menor"
+          "text": "maior"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o maior entre eles é o amor",
       "feedbackCorrect": "Entre fé, esperança e amor, o maior é o amor.",
       "feedbackWrong": {
-        "a": "Não são iguais em lugar: o maior é o amor.",
-        "c": "O texto diz maior, não menor."
+        "a": "O texto diz maior, não menor.",
+        "b": "Não são iguais em lugar: o maior é o amor."
       },
       "hint": "É o adjetivo antes de \"entre eles\".",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -885,24 +885,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ciência acima do amor"
+          "text": "Amor só passageiro"
         },
         {
           "id": "b",
-          "text": "Amor que não acaba"
+          "text": "Ciência acima do amor"
         },
         {
           "id": "c",
-          "text": "Amor só passageiro"
+          "text": "Amor que não acaba"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O amor nunca acaba",
       "feedbackCorrect": "O amor que não acaba ecoa quem Deus é: Deus é amor.",
       "feedbackWrong": {
-        "a": "A ciência passará; o amor permanece.",
-        "c": "13:8: o amor nunca acaba."
+        "a": "13:8: o amor nunca acaba.",
+        "b": "A ciência passará; o amor permanece."
       },
       "hint": "Compare a duração do amor com quem Deus é.",
       "learningObjective": "Ligar o amor que permanece a Deus que é amor.",

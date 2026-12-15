@@ -180,24 +180,24 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
-        },
-        {
-          "id": "b",
           "text": "Arão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pele"
+        },
+        {
+          "id": "c",
+          "text": "homem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "será levado a Arão, o sacerdote",
       "feedbackCorrect": "O sacerdote examinava a pele.",
       "feedbackWrong": {
-        "a": "O homem é quem tem a mancha.",
-        "c": "A pele é onde está a mancha."
+        "b": "A pele é onde está a mancha.",
+        "c": "O homem é quem tem a mancha."
       },
       "hint": "Veja o nome do sacerdote.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (13:2).",
@@ -220,29 +220,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cabelo branco e lesão mais funda que a pele"
+          "text": "Coceira leve sem nenhuma mudança na pele"
         },
         {
           "id": "b",
-          "text": "Mancha pequena que some num único dia"
+          "text": "Cabelo branco e lesão mais funda que a pele"
         },
         {
           "id": "c",
-          "text": "Pele vermelha depois de muito tempo ao sol"
+          "text": "Mancha pequena que some num único dia"
         },
         {
           "id": "d",
-          "text": "Coceira leve sem nenhuma mudança na pele"
+          "text": "Pele vermelha depois de muito tempo ao sol"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se o cabelo na lesão se tornar branco",
       "feedbackCorrect": "Dois sinais juntos marcavam a lepra.",
       "feedbackWrong": {
-        "b": "O verso fala de lesão profunda.",
-        "c": "Sol não é citado.",
-        "d": "O verso não fala de coceira."
+        "a": "O verso não fala de coceira.",
+        "c": "O verso fala de lesão profunda.",
+        "d": "Sol não é citado."
       },
       "hint": "Veja o que acontece com o cabelo na lesão.",
       "learningObjective": "Escolher a leitura que o texto sustenta (13:3).",
@@ -310,11 +310,11 @@
       "options": [
         {
           "id": "a",
-          "text": "terceiro"
+          "text": "décimo"
         },
         {
           "id": "b",
-          "text": "décimo"
+          "text": "terceiro"
         },
         {
           "id": "c",
@@ -326,8 +326,8 @@
       "evidenceSpan": "ao sétimo dia, o sacerdote o examinará",
       "feedbackCorrect": "O isolamento durava uma semana.",
       "feedbackWrong": {
-        "a": "Terceiro não é o dia citado.",
-        "b": "Décimo não aparece."
+        "a": "Décimo não aparece.",
+        "b": "Terceiro não é o dia citado."
       },
       "hint": "Veja quanto durava o isolamento.",
       "learningObjective": "Lembrar a palavra exata do versículo (13:5).",
@@ -433,24 +433,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pele"
-        },
-        {
-          "id": "b",
           "text": "mancha"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "brancos"
+        },
+        {
+          "id": "c",
+          "text": "pele"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e os pelos não se tiverem tornado brancos",
       "feedbackCorrect": "Pelos brancos eram sinal da praga.",
       "feedbackWrong": {
-        "a": "A pele é onde está a mancha.",
-        "b": "A mancha é a lesão."
+        "a": "A mancha é a lesão.",
+        "c": "A pele é onde está a mancha."
       },
       "hint": "Veja a cor ligada aos pelos.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (13:4).",
@@ -473,29 +473,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque queria castigar o doente"
-        },
-        {
-          "id": "b",
-          "text": "Porque os sinais ainda não eram claros"
-        },
-        {
-          "id": "c",
           "text": "Porque não sabia examinar a pele"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Porque o povo pediu isolamento"
+        },
+        {
+          "id": "c",
+          "text": "Porque os sinais ainda não eram claros"
+        },
+        {
+          "id": "d",
+          "text": "Porque queria castigar o doente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "isolará o portador da praga por sete dias",
       "feedbackCorrect": "O tempo mostra o que o primeiro olhar não mostra.",
       "feedbackWrong": {
-        "a": "O isolamento não é castigo.",
-        "c": "Ele examina com cuidado.",
-        "d": "O povo não aparece."
+        "a": "Ele examina com cuidado.",
+        "b": "O povo não aparece.",
+        "d": "O isolamento não é castigo."
       },
       "hint": "Veja como a mancha parecia no primeiro exame.",
       "learningObjective": "Escolher a leitura que o texto sustenta (13:4–5).",
@@ -563,23 +563,23 @@
       "options": [
         {
           "id": "a",
-          "text": "apresentará"
+          "text": "esconderá"
         },
         {
           "id": "b",
-          "text": "esconderá"
+          "text": "apresentará"
         },
         {
           "id": "c",
           "text": "curará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ela se apresentará novamente ao sacerdote",
       "feedbackCorrect": "A mudança leva a pessoa de volta ao sacerdote.",
       "feedbackWrong": {
-        "b": "Esconder não é saída.",
+        "a": "Esconder não é saída.",
         "c": "A erupção que se estende não está curada."
       },
       "hint": "Veja para onde a pessoa volta.",
@@ -615,20 +615,20 @@
         },
         {
           "id": "b",
-          "text": "Jesus toca e limpa o leproso"
+          "text": "Jesus evita tocar o leproso"
         },
         {
           "id": "c",
-          "text": "Jesus evita tocar o leproso"
+          "text": "Jesus toca e limpa o leproso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O sacerdote examinará a lesão",
       "feedbackCorrect": "O sacerdote declarava; Jesus toca e purifica.",
       "feedbackWrong": {
         "a": "Jesus o purifica.",
-        "c": "Jesus estende a mão e toca."
+        "b": "Jesus estende a mão e toca."
       },
       "hint": "Veja o que Jesus faz com a mão.",
       "learningObjective": "Ligar o versículo ao seu contexto (13:3).",
@@ -687,24 +687,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pústula"
+          "text": "vestes"
         },
         {
           "id": "b",
-          "text": "sétimo"
+          "text": "pústula"
         },
         {
           "id": "c",
-          "text": "vestes"
+          "text": "sétimo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é apenas uma pústula",
       "feedbackCorrect": "Nem toda mancha era lepra.",
       "feedbackWrong": {
-        "b": "Sétimo é o dia do exame.",
-        "c": "As vestes são lavadas."
+        "a": "As vestes são lavadas.",
+        "c": "Sétimo é o dia do exame."
       },
       "hint": "Veja o nome dado à ferida simples.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (13:6).",
@@ -727,29 +727,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O primeiro olhar basta para condenar"
+          "text": "Antes de declarar, é preciso examinar com paciência"
         },
         {
           "id": "b",
-          "text": "Na dúvida, a pessoa deve ser expulsa"
-        },
-        {
-          "id": "c",
           "text": "O exame repetido mostra desconfiança de Deus"
         },
         {
+          "id": "c",
+          "text": "O primeiro olhar basta para condenar"
+        },
+        {
           "id": "d",
-          "text": "Antes de declarar, é preciso examinar com paciência"
+          "text": "Na dúvida, a pessoa deve ser expulsa"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o sacerdote o examinará novamente ao sétimo dia",
       "feedbackCorrect": "A espera evita julgar mal.",
       "feedbackWrong": {
-        "a": "O sacerdote examina mais de uma vez.",
-        "b": "Na dúvida, ele isola e espera.",
-        "c": "O exame segue a lei de Deus."
+        "b": "O exame segue a lei de Deus.",
+        "c": "O sacerdote examina mais de uma vez.",
+        "d": "Na dúvida, ele isola e espera."
       },
       "hint": "Veja quantas vezes o sacerdote examina.",
       "learningObjective": "Escolher a leitura que o texto sustenta (13:5–6).",
@@ -817,7 +817,7 @@
       "options": [
         {
           "id": "a",
-          "text": "escura"
+          "text": "seca"
         },
         {
           "id": "b",
@@ -825,7 +825,7 @@
         },
         {
           "id": "c",
-          "text": "seca"
+          "text": "escura"
         }
       ],
       "correctOptionId": "b",
@@ -833,8 +833,8 @@
       "evidenceSpan": "uma mancha lustrosa",
       "feedbackCorrect": "O brilho da mancha pedia exame.",
       "feedbackWrong": {
-        "a": "O verso não fala de mancha escura.",
-        "c": "\"Seca\" não aparece."
+        "a": "\"Seca\" não aparece.",
+        "c": "O verso não fala de mancha escura."
       },
       "hint": "Veja os três sinais da pele no verso.",
       "learningObjective": "Lembrar a palavra exata do versículo (13:2).",
@@ -865,23 +865,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tardio para julgar com pressa"
+          "text": "Pressa em decidir"
         },
         {
           "id": "b",
-          "text": "Pressa em decidir"
+          "text": "Tardio para julgar com pressa"
         },
         {
           "id": "c",
           "text": "Julgar sem ouvir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "isolará o portador da praga",
       "feedbackCorrect": "Tiago pede lentidão para falar e para se irar.",
       "feedbackWrong": {
-        "b": "Tiago pede calma.",
+        "a": "Tiago pede calma.",
         "c": "Tiago pede pronto para ouvir."
       },
       "hint": "Veja o que Tiago diz para ser tardio.",

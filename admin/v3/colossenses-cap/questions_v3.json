@@ -49,23 +49,23 @@
     "options": [
       {
         "id": "a",
-        "text": "santos"
+        "text": "sua morte"
       },
       {
         "id": "b",
-        "text": "sua morte"
+        "text": "santos"
       },
       {
         "id": "c",
         "text": "sem culpa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "por meio da sua morte",
     "feedbackCorrect": "A reconciliação acontece por meio da morte de Cristo.",
     "feedbackWrong": {
-      "a": "\"Santos\" é o resultado da apresentação, não o meio.",
+      "b": "\"Santos\" é o resultado da apresentação, não o meio.",
       "c": "\"Sem culpa\" descreve o alvo, não o meio da reconciliação."
     },
     "hint": "Procure a expressão \"por meio\".",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Para torná-los juízes das nações agora"
+        "text": "Para afastá-los dos gentios da igreja"
       },
       {
         "id": "b",
-        "text": "Para exigir obras que apaguem o passado"
+        "text": "Para torná-los juízes das nações agora"
       },
       {
         "id": "c",
-        "text": "Para apresentá-los santos e sem culpa diante dele"
+        "text": "Para exigir obras que apaguem o passado"
       },
       {
         "id": "d",
-        "text": "Para afastá-los dos gentios da igreja"
+        "text": "Para apresentá-los santos e sem culpa diante dele"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "para apresentar-vos diante dele santos, irrepreensíveis e sem culpa",
     "feedbackCorrect": "O alvo da reconciliação é apresentá-los santos diante dele.",
     "feedbackWrong": {
-      "a": "O texto fala de apresentação diante dele, não de juízo das nações.",
-      "b": "O texto aponta para a apresentação santa, não para autoexpiação.",
-      "d": "Não há exclusão de gentios; o mistério os inclui."
+      "a": "Não há exclusão de gentios; o mistério os inclui.",
+      "b": "O texto fala de apresentação diante dele, não de juízo das nações.",
+      "c": "O texto aponta para a apresentação santa, não para autoexpiação."
     },
     "hint": "Leia a cláusula que começa com \"para\".",
     "learningObjective": "Observar o propósito da reconciliação.",
@@ -227,24 +227,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Inimizade sem mudança"
-      },
-      {
-        "id": "b",
         "text": "Só obras apagam culpa"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "De inimigos a reconciliados"
+      },
+      {
+        "id": "c",
+        "text": "Inimizade sem mudança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "agora os reconciliou",
     "feedbackCorrect": "O texto marca a virada: outrora inimigos, agora reconciliados.",
     "feedbackWrong": {
-      "a": "O \"agora\" mostra mudança real, não inimizade permanente.",
-      "b": "A reconciliação é ação de Deus, não mérito das obras."
+      "a": "A reconciliação é ação de Deus, não mérito das obras.",
+      "c": "O \"agora\" mostra mudança real, não inimizade permanente."
     },
     "hint": "Compare \"outrora\" com \"agora\".",
     "learningObjective": "Ligar o versículo à virada da reconciliação.",
@@ -346,25 +346,25 @@
       },
       {
         "id": "b",
-        "text": "A morte é o meio que visa apresentá-los santos"
+        "text": "A morte cancela a necessidade de santidade"
       },
       {
         "id": "c",
-        "text": "A morte só ilustra um exemplo ético a imitar"
+        "text": "A morte é o meio que visa apresentá-los santos"
       },
       {
         "id": "d",
-        "text": "A morte cancela a necessidade de santidade"
+        "text": "A morte só ilustra um exemplo ético a imitar"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por meio da sua morte, para apresentar-vos diante dele santos",
     "feedbackCorrect": "Meio e propósito juntos: morte para apresentação santa.",
     "feedbackWrong": {
       "a": "O mistério inclui os gentios; não os afasta.",
-      "c": "O texto fala de meio eficaz, não só de exemplo.",
-      "d": "O alvo é santos e sem culpa, não permissão para o pecado."
+      "b": "O alvo é santos e sem culpa, não permissão para o pecado.",
+      "d": "O texto fala de meio eficaz, não só de exemplo."
     },
     "hint": "Una \"por meio\" e \"para\".",
     "learningObjective": "Relacionar meio e propósito na reconciliação.",
@@ -410,7 +410,7 @@
     "feedbackWrong": {
       "default": "Comece pelo outrora; a firmeza vem depois da reconciliação."
     },
-    "hint": "Siga: passado, reconciliação, condição.",
+    "hint": "A morte desfaz a inimizade e pede firmeza.",
     "learningObjective": "Compreender o movimento do argumento.",
     "evidence": [
       "Colossenses 1:21–22"
@@ -480,7 +480,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Inimizade permanente"
+        "text": "Salvos sem Cristo"
       },
       {
         "id": "b",
@@ -488,7 +488,7 @@
       },
       {
         "id": "c",
-        "text": "Salvos sem Cristo"
+        "text": "Inimizade permanente"
       }
     ],
     "correctOptionId": "b",
@@ -496,8 +496,8 @@
     "evidenceSpan": "por meio da sua morte",
     "feedbackCorrect": "Nos dois textos, inimigos são reconciliados pela morte de Cristo.",
     "feedbackWrong": {
-      "a": "Os textos anunciam mudança, não inimizade eterna.",
-      "c": "A reconciliação é em Cristo, não sem ele."
+      "a": "A reconciliação é em Cristo, não sem ele.",
+      "c": "Os textos anunciam mudança, não inimizade eterna."
     },
     "hint": "Compare o que a morte de Cristo faz nos dois trechos.",
     "learningObjective": "Relacionar a reconciliação em Colossenses e Romanos.",
@@ -556,23 +556,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo em vocês"
+        "text": "seus santos"
       },
       {
         "id": "b",
-        "text": "seus santos"
+        "text": "Cristo em vocês"
       },
       {
         "id": "c",
         "text": "os gentios"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "que é Cristo em vocês, a esperança da glória",
     "feedbackCorrect": "O mistério se define assim: Cristo em vocês, esperança da glória.",
     "feedbackWrong": {
-      "b": "Os santos recebem a revelação; o conteúdo é Cristo em vocês.",
+      "a": "Os santos recebem a revelação; o conteúdo é Cristo em vocês.",
       "c": "Os gentios são o âmbito; o conteúdo é Cristo em vocês."
     },
     "hint": "Procure a cláusula explicativa \"que é\".",
@@ -596,11 +596,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Mudança só de humor, sem custo na cruz"
+        "text": "Reconciliação que dispensa permanecer na fé"
       },
       {
         "id": "b",
-        "text": "Reconciliação que dispensa permanecer na fé"
+        "text": "Mudança só de humor, sem custo na cruz"
       },
       {
         "id": "c",
@@ -616,8 +616,8 @@
     "evidenceSpan": "agora os reconciliou",
     "feedbackCorrect": "O texto une passado hostil, morte reconciliadora e chamada a permanecer.",
     "feedbackWrong": {
-      "a": "Há corpo e morte reais no centro da reconciliação.",
-      "b": "O \"se, porém\" exige permanecer firmes.",
+      "a": "O \"se, porém\" exige permanecer firmes.",
+      "b": "Há corpo e morte reais no centro da reconciliação.",
       "d": "O texto parte justamente de quem era inimigo."
     },
     "hint": "Una outrora, morte e permanecer.",
@@ -664,7 +664,7 @@
     "feedbackWrong": {
       "default": "Comece pelo mistério revelado; o alvo fecha o anúncio."
     },
-    "hint": "Siga: mistério → anúncio → apresentação.",
+    "hint": "Cristo revelado nos gentios pede anúncio que amadurece.",
     "learningObjective": "Ver o encadeamento do mistério ao anúncio.",
     "evidence": [
       "Colossenses 1:27–28"
@@ -686,7 +686,7 @@
     "options": [
       {
         "id": "a",
-        "text": "mistério"
+        "text": "templo"
       },
       {
         "id": "b",
@@ -694,16 +694,16 @@
       },
       {
         "id": "c",
-        "text": "templo"
+        "text": "mistério"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "O mistério que esteve oculto",
     "feedbackCorrect": "É o mistério oculto por séculos que agora se manifesta.",
     "feedbackWrong": {
-      "b": "Não há \"império\"; o termo é mistério.",
-      "c": "O texto não fala de templo aqui; fala de mistério."
+      "a": "O texto não fala de templo aqui; fala de mistério.",
+      "b": "Não há \"império\"; o termo é mistério."
     },
     "hint": "É a palavra que abre o versículo.",
     "learningObjective": "Lembrar o termo teológico central do trecho.",
@@ -734,24 +734,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Exclusão dos gentios"
-      },
-      {
-        "id": "b",
         "text": "Lei sem Cristo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Gentios no mistério"
+      },
+      {
+        "id": "c",
+        "text": "Exclusão dos gentios"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "deste mistério entre os gentios",
     "feedbackCorrect": "Nos dois textos, o mistério inclui os gentios em Cristo.",
     "feedbackWrong": {
-      "a": "Os textos incluem os gentios, não os excluem.",
-      "b": "O mistério aponta para Cristo, não para lei sem ele."
+      "a": "O mistério aponta para Cristo, não para lei sem ele.",
+      "c": "Os textos incluem os gentios, não os excluem."
     },
     "hint": "Nomeie a ponte entre o texto e o contexto ligado.",
     "learningObjective": "Ligar o mistério de Colossenses ao de Efésios.",
@@ -858,11 +858,11 @@
       },
       {
         "id": "c",
-        "text": "É a severidade contra o corpo"
+        "text": "É a lista de ordenanças"
       },
       {
         "id": "d",
-        "text": "É a lista de ordenanças"
+        "text": "É a severidade contra o corpo"
       }
     ],
     "correctOptionId": "b",
@@ -871,10 +871,10 @@
     "feedbackCorrect": "As sombras apontam; o corpo, a realidade, é de Cristo.",
     "feedbackWrong": {
       "a": "Culto aos anjos é rejeitado no texto seguinte.",
-      "c": "Severidade aparece depois como aparência sem valor.",
-      "d": "Ordenanças são o que Paulo questiona."
+      "c": "Ordenanças são o que Paulo questiona.",
+      "d": "Severidade aparece depois como aparência sem valor."
     },
-    "hint": "Leia a segunda metade do versículo.",
+    "hint": "As coisas por vir têm substância numa pessoa.",
     "learningObjective": "Observar que a realidade é Cristo.",
     "evidence": [
       "Colossenses 2:17"
@@ -940,7 +940,7 @@
     "options": [
       {
         "id": "a",
-        "text": "promessas"
+        "text": "ordenanças"
       },
       {
         "id": "b",
@@ -948,16 +948,16 @@
       },
       {
         "id": "c",
-        "text": "ordenanças"
+        "text": "promessas"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "vos sujeitais a ordenanças",
     "feedbackCorrect": "Mortos com Cristo, não devem sujeitar-se a ordenanças.",
     "feedbackWrong": {
-      "a": "O texto fala de ordenanças, não de promessas.",
-      "b": "A palavra no fim é ordenanças."
+      "b": "A palavra no fim é ordenanças.",
+      "c": "O texto fala de ordenanças, não de promessas."
     },
     "hint": "Veja o fim da pergunta de Paulo.",
     "learningObjective": "Lembrar o que não devem aceitar.",
@@ -988,11 +988,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sábados são a realidade"
+        "text": "Anjos substituem Cristo"
       },
       {
         "id": "b",
-        "text": "Anjos substituem Cristo"
+        "text": "Sábados são a realidade"
       },
       {
         "id": "c",
@@ -1004,8 +1004,8 @@
     "evidenceSpan": "São apenas sombras das coisas que estavam por vir",
     "feedbackCorrect": "As festas são sombras; o corpo é de Cristo.",
     "feedbackWrong": {
-      "a": "Sábados estão entre as sombras, não na realidade.",
-      "b": "O texto rejeita culto que não retém a cabeça."
+      "a": "O texto rejeita culto que não retém a cabeça.",
+      "b": "Sábados estão entre as sombras, não na realidade."
     },
     "hint": "Compare sombra e corpo no versículo.",
     "learningObjective": "Ligar o versículo à realidade em Cristo.",
@@ -1063,24 +1063,24 @@
     "options": [
       {
         "id": "a",
-        "text": "mas"
+        "text": "vir"
       },
       {
         "id": "b",
-        "text": "apenas"
+        "text": "mas"
       },
       {
         "id": "c",
-        "text": "vir"
+        "text": "apenas"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "mas o corpo é de Cristo",
     "feedbackCorrect": "\"Mas\" vira a página: sombras de um lado, Cristo do outro.",
     "feedbackWrong": {
-      "b": "\"Apenas\" reduz as sombras; o contraste é \"mas\".",
-      "c": "\"Vir\" fala do futuro apontado, não do contraste."
+      "a": "\"Vir\" fala do futuro apontado, não do contraste.",
+      "c": "\"Apenas\" reduz as sombras; o contraste é \"mas\"."
     },
     "hint": "Procure a conjunção antes de \"o corpo\".",
     "learningObjective": "Reconhecer o marcador de contraste.",
@@ -1103,7 +1103,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Morrer com Cristo exige mais listas de \"não toques\""
+        "text": "Morrer com Cristo anula qualquer sabedoria prática"
       },
       {
         "id": "b",
@@ -1115,7 +1115,7 @@
       },
       {
         "id": "d",
-        "text": "Morrer com Cristo anula qualquer sabedoria prática"
+        "text": "Morrer com Cristo exige mais listas de \"não toques\""
       }
     ],
     "correctOptionId": "b",
@@ -1123,9 +1123,9 @@
     "evidenceSpan": "se vocês morreram com Cristo em relação aos rudimentos do mundo, por que",
     "feedbackCorrect": "A morte com Cristo questiona a sujeição a ordenanças mundanas.",
     "feedbackWrong": {
-      "a": "\"Não toques\" é o exemplo do que Paulo rejeita.",
+      "a": "O texto rejeita ordenanças, não a sabedoria em Cristo.",
       "c": "Culto aos anjos é criticado, não exigido.",
-      "d": "O texto rejeita ordenanças, não a sabedoria em Cristo."
+      "d": "\"Não toques\" é o exemplo do que Paulo rejeita."
     },
     "hint": "Una a condição \"se morreram\" com a pergunta \"por que\".",
     "learningObjective": "Relacionar morte com Cristo e liberdade de ordenanças.",
@@ -1171,7 +1171,7 @@
     "feedbackWrong": {
       "default": "Comece pelo juízo; o crescimento em Cristo vem por último."
     },
-    "hint": "Siga: juízo → sombras → cabeça.",
+    "hint": "O que é sombra não nutre quem retém a cabeça.",
     "learningObjective": "Compreender o movimento do argumento.",
     "evidence": [
       "Colossenses 2:16–17"
@@ -1193,11 +1193,11 @@
     "options": [
       {
         "id": "a",
-        "text": "lei"
+        "text": "alma"
       },
       {
         "id": "b",
-        "text": "alma"
+        "text": "lei"
       },
       {
         "id": "c",
@@ -1209,8 +1209,8 @@
     "evidenceSpan": "não têm valor algum contra a satisfação da carne",
     "feedbackCorrect": "Aparência de sabedoria não vence a satisfação da carne.",
     "feedbackWrong": {
-      "a": "O termo final é carne, não lei.",
-      "b": "O texto diz carne."
+      "a": "O texto diz carne.",
+      "b": "O termo final é carne, não lei."
     },
     "hint": "Veja a última palavra da crítica.",
     "learningObjective": "Lembrar a ineficácia das regras contra a carne.",
@@ -1241,24 +1241,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Sombra como salvação"
+        "text": "Lei como sombra"
       },
       {
         "id": "b",
-        "text": "Cristo como sombra"
+        "text": "Sombra como salvação"
       },
       {
         "id": "c",
-        "text": "Lei como sombra"
+        "text": "Cristo como sombra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "São apenas sombras das coisas que estavam por vir",
     "feedbackCorrect": "Nos dois textos, o ritual aponta como sombra para a realidade.",
     "feedbackWrong": {
-      "a": "A sombra não salva; aponta para Cristo.",
-      "b": "Cristo é o corpo, não a sombra."
+      "b": "A sombra não salva; aponta para Cristo.",
+      "c": "Cristo é o corpo, não a sombra."
     },
     "hint": "Compare o uso de \"sombra\" nos dois trechos.",
     "learningObjective": "Relacionar sombra ritual em Colossenses e Hebreus.",
@@ -1357,29 +1357,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Têm aparência, mas sem valor contra a carne; Cristo é a realidade"
-      },
-      {
-        "id": "b",
-        "text": "São o caminho superior para vencer o pecado"
-      },
-      {
-        "id": "c",
         "text": "Tornam o culto aos anjos necessário"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Substituem Cristo como centro da vida cristã"
+      },
+      {
+        "id": "c",
+        "text": "Aparência sem valor; Cristo é a realidade"
+      },
+      {
+        "id": "d",
+        "text": "São o caminho superior para vencer o pecado"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "não têm valor algum contra a satisfação da carne",
     "feedbackCorrect": "Aparência sem poder; a realidade e o crescimento estão em Cristo.",
     "feedbackWrong": {
-      "b": "O texto nega valor contra a carne.",
-      "c": "Culto aos anjos é rejeitado.",
-      "d": "Paulo combate justamente essa substituição."
+      "a": "Culto aos anjos é rejeitado.",
+      "b": "Paulo combate justamente essa substituição.",
+      "d": "O texto nega valor contra a carne."
     },
     "hint": "Una sombra, cabeça e o \"porém\" final.",
     "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -1425,7 +1425,7 @@
     "feedbackWrong": {
       "default": "Comece pela morte com Cristo; o crescimento fecha."
     },
-    "hint": "Siga: morte → liberdade → crescimento.",
+    "hint": "Morrer com Cristo solta das regras e liga à cabeça.",
     "learningObjective": "Ver o encadeamento da liberdade em Cristo.",
     "evidence": [
       "Colossenses 2:19–20"
@@ -1447,24 +1447,24 @@
     "options": [
       {
         "id": "a",
-        "text": "homens"
+        "text": "Anjos"
       },
       {
         "id": "b",
-        "text": "Cristo"
+        "text": "Homens"
       },
       {
         "id": "c",
-        "text": "anjos"
+        "text": "Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas o corpo é de Cristo",
     "feedbackCorrect": "A realidade por trás das sombras é Cristo.",
     "feedbackWrong": {
-      "a": "Preceitos de homens perecem; o corpo é de Cristo.",
-      "c": "Anjos não são o corpo; Cristo é."
+      "a": "Anjos não são o corpo; Cristo é.",
+      "b": "Preceitos de homens perecem; o corpo é de Cristo."
     },
     "hint": "Veja o fim do contraste.",
     "learningObjective": "Lembrar o termo que carrega a realidade.",
@@ -1495,24 +1495,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Culto aos anjos"
-      },
-      {
-        "id": "b",
         "text": "Ordenanças do mundo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Crescimento da cabeça"
+      },
+      {
+        "id": "c",
+        "text": "Culto aos anjos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "cresce o crescimento que é de Deus",
     "feedbackCorrect": "Nos dois textos, o corpo cresce a partir de Cristo, a cabeça.",
     "feedbackWrong": {
-      "a": "Culto aos anjos é o erro criticado.",
-      "b": "Ordenanças são rejeitadas, não o elo."
+      "a": "Ordenanças são rejeitadas, não o elo.",
+      "c": "Culto aos anjos é o erro criticado."
     },
     "hint": "Compare cabeça e crescimento nos dois trechos.",
     "learningObjective": "Ligar o crescimento em Colossenses e Efésios.",
@@ -1571,23 +1571,23 @@
     "options": [
       {
         "id": "a",
-        "text": "vínculo da perfeição"
+        "text": "revesti-vos"
       },
       {
         "id": "b",
-        "text": "revesti-vos"
+        "text": "vínculo da perfeição"
       },
       {
         "id": "c",
         "text": "Acima de tudo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "amor que é o vínculo da perfeição",
     "feedbackCorrect": "O amor é o vínculo da perfeição.",
     "feedbackWrong": {
-      "b": "\"Revesti-vos\" é o verbo; a definição vem depois.",
+      "a": "\"Revesti-vos\" é o verbo; a definição vem depois.",
       "c": "\"Acima de tudo\" marca a prioridade, não o que o amor é."
     },
     "hint": "Procure a explicação depois de \"amor\".",
@@ -1611,28 +1611,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Assim como a paz romana ordena"
+        "text": "Assim como a lei de Moisés exige"
       },
       {
         "id": "b",
-        "text": "Assim como o Senhor vos perdoou"
+        "text": "Assim como a paz romana ordena"
       },
       {
         "id": "c",
-        "text": "Assim como a lei de Moisés exige"
+        "text": "Assim como o Senhor vos perdoou"
       },
       {
         "id": "d",
         "text": "Assim como o ofensor pedir primeiro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assim como o Senhor vos perdoou, assim também perdoai-vos",
     "feedbackCorrect": "O perdão mútuo espelha o perdão do Senhor.",
     "feedbackWrong": {
-      "a": "Não há menção à paz romana.",
-      "c": "O modelo é o Senhor, não a lei.",
+      "a": "O modelo é o Senhor, não a lei.",
+      "b": "Não há menção à paz romana.",
       "d": "O texto não condiciona ao pedido do ofensor."
     },
     "hint": "Leia a comparação no fim do versículo.",
@@ -1701,7 +1701,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ira"
+        "text": "paz"
       },
       {
         "id": "b",
@@ -1709,16 +1709,16 @@
       },
       {
         "id": "c",
-        "text": "paz"
+        "text": "ira"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "que a paz de Cristo reine em seus corações",
     "feedbackCorrect": "É a paz de Cristo que deve reinar nos corações.",
     "feedbackWrong": {
-      "a": "O texto fala de paz, não de ira.",
-      "b": "A palavra é paz, não lei."
+      "b": "A palavra é paz, não lei.",
+      "c": "O texto fala de paz, não de ira."
     },
     "hint": "Veja o que deve reinar nos corações.",
     "learningObjective": "Lembrar a paz de Cristo no corpo.",
@@ -1824,7 +1824,7 @@
     "options": [
       {
         "id": "a",
-        "text": "assim como"
+        "text": "uns aos outros"
       },
       {
         "id": "b",
@@ -1832,16 +1832,16 @@
       },
       {
         "id": "c",
-        "text": "uns aos outros"
+        "text": "assim como"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assim como o Senhor vos perdoou",
     "feedbackCorrect": "\"Assim como\" liga o perdão deles ao do Senhor.",
     "feedbackWrong": {
-      "b": "\"Queixa\" é o conflito; o modelo é \"assim como\".",
-      "c": "Descreve o alvo mútuo, não o modelo."
+      "a": "Descreve o alvo mútuo, não o modelo.",
+      "b": "\"Queixa\" é o conflito; o modelo é \"assim como\"."
     },
     "hint": "Procure a comparação no fim.",
     "learningObjective": "Reconhecer o marcador de relação.",
@@ -1864,7 +1864,7 @@
     "options": [
       {
         "id": "a",
-        "text": "As virtudes servem para merecer a eleição"
+        "text": "A eleição cancela humildade e mansidão"
       },
       {
         "id": "b",
@@ -1872,7 +1872,7 @@
       },
       {
         "id": "c",
-        "text": "A eleição cancela humildade e mansidão"
+        "text": "As virtudes servem para merecer a eleição"
       },
       {
         "id": "d",
@@ -1884,8 +1884,8 @@
     "evidenceSpan": "Revesti-vos, portanto, como eleitos de Deus",
     "feedbackCorrect": "O \"portanto\" e o \"como eleitos\" pedem vestes coerentes com o chamado.",
     "feedbackWrong": {
-      "a": "A eleição é o ponto de partida, não o prêmio das virtudes.",
-      "c": "Humildade e mansidão estão na lista.",
+      "a": "Humildade e mansidão estão na lista.",
+      "c": "A eleição é o ponto de partida, não o prêmio das virtudes.",
       "d": "O texto manda revestir-se, não dispensar."
     },
     "hint": "Una \"portanto\" e \"como eleitos\".",
@@ -1954,24 +1954,24 @@
     "options": [
       {
         "id": "a",
-        "text": "portanto"
-      },
-      {
-        "id": "b",
         "text": "jamais"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "apenas"
+      },
+      {
+        "id": "c",
+        "text": "portanto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Revesti-vos, portanto, como eleitos de Deus",
     "feedbackCorrect": "\"Portanto\" liga a identidade eleita à conduta.",
     "feedbackWrong": {
-      "b": "Não é \"jamais\"; a palavra é portanto.",
-      "c": "Não é \"apenas\"; a palavra é portanto."
+      "a": "Não é \"jamais\"; a palavra é portanto.",
+      "b": "Não é \"apenas\"; a palavra é portanto."
     },
     "hint": "Procure a palavra entre vírgulas.",
     "learningObjective": "Lembrar o marcador que liga eleição e vestes.",
@@ -2002,7 +2002,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Guardar a queixa"
+        "text": "Perdoar só uma vez"
       },
       {
         "id": "b",
@@ -2010,7 +2010,7 @@
       },
       {
         "id": "c",
-        "text": "Perdoar só uma vez"
+        "text": "Guardar a queixa"
       }
     ],
     "correctOptionId": "b",
@@ -2018,8 +2018,8 @@
     "evidenceSpan": "assim como o Senhor vos perdoou",
     "feedbackCorrect": "Nos dois textos, o perdão mútuo espelha o de Cristo.",
     "feedbackWrong": {
-      "a": "O texto manda perdoar a queixa, não guardá-la.",
-      "c": "O modelo é o perdão do Senhor, sem esse limite."
+      "a": "O modelo é o perdão do Senhor, sem esse limite.",
+      "c": "O texto manda perdoar a queixa, não guardá-la."
     },
     "hint": "Compare o modelo do perdão nos dois trechos.",
     "learningObjective": "Relacionar o perdão em Colossenses e Efésios.",
@@ -2082,20 +2082,20 @@
       },
       {
         "id": "b",
-        "text": "salmos"
+        "text": "palavra de Cristo"
       },
       {
         "id": "c",
-        "text": "palavra de Cristo"
+        "text": "salmos"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Que a palavra de Cristo habite ricamente em vós",
     "feedbackCorrect": "É a palavra de Cristo que deve habitar ricamente.",
     "feedbackWrong": {
       "a": "Gratidão acompanha o cântico; o sujeito é a palavra.",
-      "b": "Salmos são forma de louvor; o que habita é a palavra."
+      "c": "Salmos são forma de louvor; o que habita é a palavra."
     },
     "hint": "Procure o sujeito de \"habite\".",
     "learningObjective": "Sustentar a centralidade da palavra de Cristo.",
@@ -2118,7 +2118,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O nome de Jesus vale só para cultos, não para ações"
+        "text": "Eleitos não precisam revestir-se de nada"
       },
       {
         "id": "b",
@@ -2126,11 +2126,11 @@
       },
       {
         "id": "c",
-        "text": "Eleitos não precisam revestir-se de nada"
+        "text": "Virtudes dispensam perdão e gratidão"
       },
       {
         "id": "d",
-        "text": "Virtudes dispensam perdão e gratidão"
+        "text": "O nome de Jesus vale só para cultos, não para ações"
       }
     ],
     "correctOptionId": "b",
@@ -2138,9 +2138,9 @@
     "evidenceSpan": "revesti-vos de amor que é o vínculo da perfeição",
     "feedbackCorrect": "O parágrafo une vestes, amor, paz, palavra e nome de Jesus.",
     "feedbackWrong": {
-      "a": "Tudo em palavras ou ações é em nome de Jesus.",
-      "c": "O texto manda revestir-se justamente como eleitos.",
-      "d": "Perdão e gratidão estão explícitos."
+      "a": "O texto manda revestir-se justamente como eleitos.",
+      "c": "Perdão e gratidão estão explícitos.",
+      "d": "Tudo em palavras ou ações é em nome de Jesus."
     },
     "hint": "Una amor, paz e o \"tudo\" do versículo 17.",
     "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -2186,7 +2186,7 @@
     "feedbackWrong": {
       "default": "Comece pelo Senhor; o amor fecha por cima."
     },
-    "hint": "Siga: Senhor → mútuo → amor.",
+    "hint": "O perdão de cima se reparte e vira vínculo.",
     "learningObjective": "Ver o encadeamento do perdão ao amor.",
     "evidence": [
       "Colossenses 3:13–14"
@@ -2372,11 +2372,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Andar com sabedoria e aproveitar oportunidades"
+        "text": "Evitar qualquer conversa com eles"
       },
       {
         "id": "b",
-        "text": "Evitar qualquer conversa com eles"
+        "text": "Andar com sabedoria e aproveitar oportunidades"
       },
       {
         "id": "c",
@@ -2387,12 +2387,12 @@
         "text": "Julgá-los por comida e sábados"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Andem com sabedoria em relação aos que estão fora; aproveitem as oportunidades",
     "feedbackCorrect": "Sabedoria e aproveitamento do tempo diante dos de fora.",
     "feedbackWrong": {
-      "b": "O texto manda aproveitar oportunidades, não sumir.",
+      "a": "O texto manda aproveitar oportunidades, não sumir.",
       "c": "Não há essa exigência no versículo.",
       "d": "Isso é o erro combatido no capítulo 2."
     },
@@ -2466,11 +2466,11 @@
       },
       {
         "id": "b",
-        "text": "mel"
+        "text": "vinho"
       },
       {
         "id": "c",
-        "text": "vinho"
+        "text": "mel"
       }
     ],
     "correctOptionId": "a",
@@ -2478,8 +2478,8 @@
     "evidenceSpan": "temperada com sal",
     "feedbackCorrect": "A palavra agradável é temperada com sal.",
     "feedbackWrong": {
-      "b": "O texto diz sal, não mel.",
-      "c": "A palavra é sal."
+      "b": "A palavra é sal.",
+      "c": "O texto diz sal, não mel."
     },
     "hint": "Veja o tempero da palavra.",
     "learningObjective": "Lembrar o tempero da palavra.",
@@ -2514,11 +2514,11 @@
       },
       {
         "id": "b",
-        "text": "Deixar de vigiar"
+        "text": "Orar só em crise"
       },
       {
         "id": "c",
-        "text": "Orar só em crise"
+        "text": "Deixar de vigiar"
       }
     ],
     "correctOptionId": "a",
@@ -2526,8 +2526,8 @@
     "evidenceSpan": "Perseverem na oração, vigiando com gratidão",
     "feedbackCorrect": "Perseverar, vigiar e agradecer formam a oração pedida.",
     "feedbackWrong": {
-      "b": "O texto manda vigiar.",
-      "c": "O verbo é perseverar, não orar só na crise."
+      "b": "O verbo é perseverar, não orar só na crise.",
+      "c": "O texto manda vigiar."
     },
     "hint": "Una os três verbos/ideias do versículo.",
     "learningObjective": "Ligar o versículo à oração perseverante.",
@@ -2589,20 +2589,20 @@
       },
       {
         "id": "b",
-        "text": "para que"
+        "text": "também"
       },
       {
         "id": "c",
-        "text": "também"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que Deus nos abra uma porta",
     "feedbackCorrect": "\"Para que\" introduz o alvo da oração.",
     "feedbackWrong": {
       "a": "Descreve a situação de Paulo, não o marcador.",
-      "c": "\"Também\" só amplia o pedido; o propósito é \"para que\"."
+      "b": "\"Também\" só amplia o pedido; o propósito é \"para que\"."
     },
     "hint": "Procure a expressão de finalidade.",
     "learningObjective": "Reconhecer o marcador de propósito.",
@@ -2625,28 +2625,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Basta falar duro para calar os de fora"
+        "text": "Só se responde dentro da igreja"
       },
       {
         "id": "b",
-        "text": "Palavra agradável e com sal prepara a resposta certa"
+        "text": "Basta falar duro para calar os de fora"
       },
       {
         "id": "c",
-        "text": "Só se responde dentro da igreja"
+        "text": "Palavra com sal prepara a resposta certa"
       },
       {
         "id": "d",
         "text": "Não é preciso saber responder a ninguém"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para saberdes como deveis responder a cada um",
     "feedbackCorrect": "O tempero da palavra visa saber responder a cada um.",
     "feedbackWrong": {
-      "a": "O texto pede palavra agradável, temperada.",
-      "c": "A relação é com os de fora e com cada um.",
+      "a": "A relação é com os de fora e com cada um.",
+      "b": "O texto pede palavra agradável, temperada.",
       "d": "O propósito é saber responder."
     },
     "hint": "Leia a finalidade no fim do versículo.",
@@ -2693,7 +2693,7 @@
     "feedbackWrong": {
       "default": "Comece pela oração; a sabedoria com os de fora vem depois."
     },
-    "hint": "Siga: orar → porta → sabedoria.",
+    "hint": "A gratidão pede caminho para falar com quem está fora.",
     "learningObjective": "Compreender o movimento do fechamento.",
     "evidence": [
       "Colossenses 4:2–3"
@@ -2734,7 +2734,7 @@
       "a": "Não é riquezas; é oportunidades.",
       "c": "A palavra é oportunidades."
     },
-    "hint": "Veja o fim do versículo.",
+    "hint": "A sabedoria com quem está fora pede esse uso.",
     "learningObjective": "Lembrar o que aproveitar com os de fora.",
     "evidence": [
       "Colossenses 4:5"
@@ -2763,24 +2763,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Perder o tempo"
+        "text": "Fugir dos de fora"
       },
       {
         "id": "b",
-        "text": "Remir o tempo"
+        "text": "Perder o tempo"
       },
       {
         "id": "c",
-        "text": "Fugir dos de fora"
+        "text": "Remir o tempo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "aproveitem as oportunidades",
     "feedbackCorrect": "Nos dois textos, a sabedoria aproveita/remi o tempo.",
     "feedbackWrong": {
-      "a": "O chamado é aproveitar, não perder.",
-      "c": "Há relação sábia com os de fora, não fuga."
+      "a": "Há relação sábia com os de fora, não fuga.",
+      "b": "O chamado é aproveitar, não perder."
     },
     "hint": "Compare sabedoria e tempo/oportunidade.",
     "learningObjective": "Relacionar remir o tempo em Paulo.",
@@ -2839,23 +2839,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Orando também"
+        "text": "mistério de Cristo"
       },
       {
         "id": "b",
-        "text": "mistério de Cristo"
+        "text": "Orando também"
       },
       {
         "id": "c",
         "text": "uma porta"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "falar do mistério de Cristo",
     "feedbackCorrect": "O conteúdo da porta aberta é o mistério de Cristo.",
     "feedbackWrong": {
-      "a": "É o início do pedido, não o conteúdo.",
+      "b": "É o início do pedido, não o conteúdo.",
       "c": "A porta é o meio; o conteúdo é o mistério."
     },
     "hint": "Procure o que ele quer falar.",
@@ -2879,19 +2879,19 @@
     "options": [
       {
         "id": "a",
-        "text": "Depende só de Tíquico, sem oração"
-      },
-      {
-        "id": "b",
         "text": "Anuncia sem clareza e sem tempero"
       },
       {
+        "id": "b",
+        "text": "Só ora em silêncio e evita os de fora"
+      },
+      {
         "id": "c",
-        "text": "Ora, pede porta à palavra e fala com sabedoria aos de fora"
+        "text": "Ora, pede porta e fala com sabedoria fora"
       },
       {
         "id": "d",
-        "text": "Só ora em silêncio e evita os de fora"
+        "text": "Depende só de Tíquico, sem oração"
       }
     ],
     "correctOptionId": "c",
@@ -2899,9 +2899,9 @@
     "evidenceSpan": "Andem com sabedoria em relação aos que estão fora",
     "feedbackCorrect": "Oração, palavra e sabedoria pública formam o fechamento.",
     "feedbackWrong": {
-      "a": "Tíquico informa; a oração continua central.",
-      "b": "Paulo pede clareza e palavra temperada.",
-      "d": "Há aproveitar oportunidades e responder."
+      "a": "Paulo pede clareza e palavra temperada.",
+      "b": "Há aproveitar oportunidades e responder.",
+      "d": "Tíquico informa; a oração continua central."
     },
     "hint": "Una oração, porta e sabedoria com os de fora.",
     "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -2947,7 +2947,7 @@
     "feedbackWrong": {
       "default": "Comece pela oração; a clareza é o alvo."
     },
-    "hint": "Siga: orar → porta → clareza.",
+    "hint": "O pedido da igreja visa o mistério dito com clareza.",
     "learningObjective": "Ver o encadeamento da intercessão à palavra.",
     "evidence": [
       "Colossenses 4:3–4"
@@ -2969,24 +2969,24 @@
     "options": [
       {
         "id": "a",
-        "text": "império"
-      },
-      {
-        "id": "b",
         "text": "mistério"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "templo"
+      },
+      {
+        "id": "c",
+        "text": "império"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "falar do mistério de Cristo",
     "feedbackCorrect": "O termo que carrega a mensagem é mistério de Cristo.",
     "feedbackWrong": {
-      "a": "A palavra é mistério.",
-      "c": "Não é templo; é mistério."
+      "b": "Não é templo; é mistério.",
+      "c": "A palavra é mistério."
     },
     "hint": "Veja o objeto de \"falar\".",
     "learningObjective": "Lembrar o termo teológico da mensagem.",
@@ -3017,24 +3017,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Calar a palavra"
-      },
-      {
-        "id": "b",
         "text": "Orar pela palavra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Orar só por si"
+      },
+      {
+        "id": "c",
+        "text": "Calar a palavra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Orando também por nós, para que Deus nos abra uma porta",
     "feedbackCorrect": "Nos dois textos, Paulo pede oração para anunciar a palavra.",
     "feedbackWrong": {
-      "a": "O pedido é porta e fala, não silêncio.",
-      "c": "Ele pede oração por nós, pela missão."
+      "b": "Ele pede oração por nós, pela missão.",
+      "c": "O pedido é porta e fala, não silêncio."
     },
     "hint": "Compare o pedido de oração pela proclamação.",
     "learningObjective": "Ligar a intercessão pela palavra em Paulo.",
@@ -3093,11 +3093,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sem culpa"
+        "text": "santos"
       },
       {
         "id": "b",
-        "text": "santos"
+        "text": "sem culpa"
       },
       {
         "id": "c",
@@ -3109,8 +3109,8 @@
     "evidenceSpan": "por meio da sua morte",
     "feedbackCorrect": "A morte de Cristo é o meio.",
     "feedbackWrong": {
-      "a": "Sem culpa é o alvo.",
-      "b": "Santos é o alvo."
+      "a": "Santos é o alvo.",
+      "b": "Sem culpa é o alvo."
     },
     "hint": "Procure \"por meio\".",
     "learningObjective": "Identificar o meio.",
@@ -3223,24 +3223,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ordenança"
+        "text": "esperança"
       },
       {
         "id": "b",
-        "text": "sombra"
+        "text": "ordenança"
       },
       {
         "id": "c",
-        "text": "esperança"
+        "text": "sombra"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Cristo em vocês, a esperança da glória",
     "feedbackCorrect": "O mistério é Cristo em vocês, a esperança da glória.",
     "feedbackWrong": {
-      "a": "Ordenança é rejeitada.",
-      "b": "Sombra é do cap. 2."
+      "b": "Ordenança é rejeitada.",
+      "c": "Sombra é do cap. 2."
     },
     "hint": "Veja a definição do mistério.",
     "learningObjective": "Lembrar a esperança da glória.",
@@ -3275,20 +3275,20 @@
       },
       {
         "id": "b",
-        "text": "De inimigos a reconciliados"
+        "text": "Inimizade permanente"
       },
       {
         "id": "c",
-        "text": "Inimizade permanente"
+        "text": "Hostis outrora, agora em paz"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "agora os reconciliou",
     "feedbackCorrect": "A virada é a reconciliação.",
     "feedbackWrong": {
       "a": "A reconciliação é de Deus.",
-      "c": "O agora muda o passado."
+      "b": "O agora muda o passado."
     },
     "hint": "Compare outrora e agora.",
     "learningObjective": "Ligar à reconciliação.",
@@ -3311,23 +3311,23 @@
     "options": [
       {
         "id": "a",
-        "text": "sábados"
+        "text": "julgue"
       },
       {
         "id": "b",
-        "text": "julgue"
+        "text": "sábados"
       },
       {
         "id": "c",
         "text": "comeis"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "ninguém vos julgue",
     "feedbackCorrect": "Ninguém vos julgue por rituais.",
     "feedbackWrong": {
-      "a": "Sábados são o tema do juízo.",
+      "b": "Sábados são o tema do juízo.",
       "c": "Comida é o tema do juízo."
     },
     "hint": "Procure o verbo principal.",
@@ -3430,7 +3430,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vir"
+        "text": "apenas"
       },
       {
         "id": "b",
@@ -3438,7 +3438,7 @@
       },
       {
         "id": "c",
-        "text": "apenas"
+        "text": "vir"
       }
     ],
     "correctOptionId": "b",
@@ -3446,10 +3446,10 @@
     "evidenceSpan": "mas o corpo é de Cristo",
     "feedbackCorrect": "Mas introduz a realidade.",
     "feedbackWrong": {
-      "a": "Vir aponta o futuro.",
-      "c": "Apenas reduz as sombras."
+      "a": "Apenas reduz as sombras.",
+      "c": "Vir aponta o futuro."
     },
-    "hint": "Procure a conjunção.",
+    "hint": "As sombras cedem lugar ao corpo de Cristo.",
     "learningObjective": "Reconhecer o marcador.",
     "evidence": [
       "Colossenses 2:17"
@@ -3470,29 +3470,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cancela a cabeça Cristo"
-      },
-      {
-        "id": "b",
         "text": "Torna sujeição a ordenanças incoerente"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Obriga culto aos anjos"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Exige mais listas de não toques"
+      },
+      {
+        "id": "d",
+        "text": "Cancela a cabeça Cristo"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "se vocês morreram com Cristo em relação aos rudimentos do mundo, por que",
     "feedbackCorrect": "A morte com Cristo questiona as ordenanças.",
     "feedbackWrong": {
-      "a": "É preciso reter a cabeça.",
-      "c": "Anjos são rejeitados.",
-      "d": "Não toques é o erro."
+      "b": "Anjos são rejeitados.",
+      "c": "Não toques é o erro.",
+      "d": "É preciso reter a cabeça."
     },
     "hint": "Una se morreram e por que.",
     "learningObjective": "Relacionar morte e liberdade.",
@@ -3564,20 +3564,20 @@
       },
       {
         "id": "b",
-        "text": "ordenanças"
+        "text": "esperanças"
       },
       {
         "id": "c",
-        "text": "esperanças"
+        "text": "ordenanças"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "vos sujeitais a ordenanças",
     "feedbackCorrect": "A pergunta desafia a sujeição a ordenanças.",
     "feedbackWrong": {
       "a": "Mistério é revelado, não ordenança.",
-      "c": "Não é esperanças."
+      "b": "Não é esperanças."
     },
     "hint": "Veja o fim da pergunta.",
     "learningObjective": "Lembrar ordenanças.",
@@ -3612,20 +3612,20 @@
       },
       {
         "id": "b",
-        "text": "Lei como sombra"
+        "text": "Sombra como salvação"
       },
       {
         "id": "c",
-        "text": "Sombra como salvação"
+        "text": "Lei como sombra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "São apenas sombras das coisas que estavam por vir",
     "feedbackCorrect": "Ritual aponta; Cristo é a realidade.",
     "feedbackWrong": {
       "a": "Cristo é o corpo.",
-      "c": "Sombra não salva."
+      "b": "Sombra não salva."
     },
     "hint": "Compare sombra.",
     "learningObjective": "Relacionar sombra ritual.",
@@ -3712,7 +3712,7 @@
     "feedbackWrong": {
       "default": "Comece pelo juízo."
     },
-    "hint": "Siga juízo → sombra → cabeça.",
+    "hint": "Rito sem corpo não nutre quem se prende à cabeça.",
     "learningObjective": "Compreender o movimento.",
     "evidence": [
       "Colossenses 2:16–17"
@@ -3772,11 +3772,11 @@
       },
       {
         "id": "b",
-        "text": "ligamentos"
+        "text": "juntas"
       },
       {
         "id": "c",
-        "text": "juntas"
+        "text": "ligamentos"
       }
     ],
     "correctOptionId": "a",
@@ -3784,8 +3784,8 @@
     "evidenceSpan": "E não retendo a cabeça",
     "feedbackCorrect": "A cabeça é Cristo.",
     "feedbackWrong": {
-      "b": "Ligamentos vinculam.",
-      "c": "Juntas ligam."
+      "b": "Juntas ligam.",
+      "c": "Ligamentos vinculam."
     },
     "hint": "Procure o que não retêm.",
     "learningObjective": "Sustentar Cristo-cabeça.",
@@ -3812,25 +3812,25 @@
       },
       {
         "id": "b",
-        "text": "Cristo basta; regras têm aparência sem poder"
-      },
-      {
-        "id": "c",
         "text": "Gentios ficam fora do mistério"
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "Regras vencem a carne melhor que Cristo"
+      },
+      {
+        "id": "d",
+        "text": "Cristo basta; regras têm aparência sem poder"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "não têm valor algum contra a satisfação da carne",
     "feedbackCorrect": "Cristo reconcilia e basta; regras não vencem a carne.",
     "feedbackWrong": {
       "a": "Ninguém julgue.",
-      "c": "Mistério inclui gentios.",
-      "d": "O texto nega valor."
+      "b": "Mistério inclui gentios.",
+      "c": "O texto nega valor."
     },
     "hint": "Una reconciliação e crítica às regras.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -3947,23 +3947,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Reconciliados pela morte"
+        "text": "Salvos sem Cristo"
       },
       {
         "id": "b",
-        "text": "Salvos sem Cristo"
+        "text": "Reconciliados pela morte"
       },
       {
         "id": "c",
         "text": "Inimizade eterna"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "por meio da sua morte",
     "feedbackCorrect": "Inimigos reconciliados pela morte.",
     "feedbackWrong": {
-      "b": "É em Cristo.",
+      "a": "É em Cristo.",
       "c": "Há reconciliação."
     },
     "hint": "Compare a morte reconciliadora.",
@@ -3988,24 +3988,24 @@
     "options": [
       {
         "id": "a",
-        "text": "seus santos"
+        "text": "os gentios"
       },
       {
         "id": "b",
-        "text": "Cristo em vocês"
+        "text": "seus santos"
       },
       {
         "id": "c",
-        "text": "os gentios"
+        "text": "Cristo em vocês"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que é Cristo em vocês, a esperança da glória",
     "feedbackCorrect": "O mistério é Cristo em vocês.",
     "feedbackWrong": {
-      "a": "Santos recebem.",
-      "c": "Gentios são o âmbito."
+      "a": "Gentios são o âmbito.",
+      "b": "Santos recebem."
     },
     "hint": "Procure \"que é\".",
     "learningObjective": "Sustentar a definição.",
@@ -4051,7 +4051,7 @@
     "feedbackWrong": {
       "default": "Comece pelas sombras."
     },
-    "hint": "Siga sombra → Cristo → liberdade.",
+    "hint": "O que era sombra encontra corpo e as regras caem.",
     "learningObjective": "Ver o fio da liberdade.",
     "evidence": [
       "Colossenses 2:17",
@@ -4087,7 +4087,7 @@
     "feedbackWrong": {
       "true": "Releia: acima de tudo."
     },
-    "hint": "Olhe o começo do versículo.",
+    "hint": "É o vínculo da perfeição, posto por cima do restante.",
     "learningObjective": "Observar o lugar do amor.",
     "evidence": [
       "Colossenses 3:14"
@@ -4112,20 +4112,20 @@
       },
       {
         "id": "b",
-        "text": "vínculo da perfeição"
+        "text": "Acima de tudo"
       },
       {
         "id": "c",
-        "text": "Acima de tudo"
+        "text": "vínculo da perfeição"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "amor que é o vínculo da perfeição",
     "feedbackCorrect": "O amor é o vínculo da perfeição.",
     "feedbackWrong": {
       "a": "É o verbo.",
-      "c": "Marca prioridade."
+      "b": "Marca prioridade."
     },
     "hint": "Procure a definição.",
     "learningObjective": "Identificar o vínculo.",
@@ -4148,7 +4148,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Andar com sabedoria e aproveitar oportunidades"
+        "text": "Evitar qualquer contato"
       },
       {
         "id": "b",
@@ -4160,17 +4160,17 @@
       },
       {
         "id": "d",
-        "text": "Evitar qualquer contato"
+        "text": "Sabedoria e oportunidades"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Andem com sabedoria em relação aos que estão fora; aproveitem as oportunidades",
     "feedbackCorrect": "Sabedoria e oportunidades.",
     "feedbackWrong": {
+      "a": "Há aproveitar.",
       "b": "Erro do cap. 2.",
-      "c": "Não está no texto.",
-      "d": "Há aproveitar."
+      "c": "Não está no texto."
     },
     "hint": "Leia as duas ordens.",
     "learningObjective": "Observar a postura pública.",
@@ -4286,24 +4286,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Só regras bastam"
-      },
-      {
-        "id": "b",
         "text": "Amor une em perfeição"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Amor é opcional"
+      },
+      {
+        "id": "c",
+        "text": "Só regras bastam"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "amor que é o vínculo da perfeição",
     "feedbackCorrect": "O amor une.",
     "feedbackWrong": {
-      "a": "Regras não são o vínculo.",
-      "c": "Está acima de tudo."
+      "b": "Está acima de tudo.",
+      "c": "Regras não são o vínculo."
     },
     "hint": "Veja a definição.",
     "learningObjective": "Ligar ao amor.",
@@ -4326,24 +4326,24 @@
     "options": [
       {
         "id": "a",
-        "text": "uma porta"
-      },
-      {
-        "id": "b",
         "text": "algemado"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mistério"
+      },
+      {
+        "id": "c",
+        "text": "uma porta"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que Deus nos abra uma porta para a palavra",
     "feedbackCorrect": "Porta para a palavra.",
     "feedbackWrong": {
-      "b": "Situação de Paulo.",
-      "c": "Conteúdo."
+      "a": "Situação de Paulo.",
+      "b": "Conteúdo."
     },
     "hint": "Procure o que abrir.",
     "learningObjective": "Identificar a porta.",
@@ -4445,7 +4445,7 @@
     "options": [
       {
         "id": "a",
-        "text": "queixa"
+        "text": "assim como"
       },
       {
         "id": "b",
@@ -4453,16 +4453,16 @@
       },
       {
         "id": "c",
-        "text": "assim como"
+        "text": "queixa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "assim como o Senhor vos perdoou",
     "feedbackCorrect": "Modelo do Senhor.",
     "feedbackWrong": {
-      "a": "É o conflito.",
-      "b": "É o início."
+      "b": "É o início.",
+      "c": "É o conflito."
     },
     "hint": "Procure a comparação.",
     "learningObjective": "Reconhecer o marcador.",
@@ -4489,11 +4489,11 @@
       },
       {
         "id": "b",
-        "text": "Oram só por conforto pessoal"
+        "text": "Oram para fechar a missão"
       },
       {
         "id": "c",
-        "text": "Oram para fechar a missão"
+        "text": "Oram só por conforto pessoal"
       },
       {
         "id": "d",
@@ -4505,8 +4505,8 @@
     "evidenceSpan": "para que Deus nos abra uma porta para a palavra",
     "feedbackCorrect": "Propósito: porta para a palavra.",
     "feedbackWrong": {
-      "b": "Há porta para a palavra.",
-      "c": "É para falar.",
+      "b": "É para falar.",
+      "c": "Há porta para a palavra.",
       "d": "Tíquico é enviado."
     },
     "hint": "Veja o para que.",
@@ -4553,7 +4553,7 @@
     "feedbackWrong": {
       "default": "Comece pelo amor."
     },
-    "hint": "Siga amor → paz → oração.",
+    "hint": "O vínculo perfeito e a paz no coração sustentam a súplica.",
     "learningObjective": "Compreender o arco.",
     "evidence": [
       "Colossenses 3:14",
@@ -4576,7 +4576,7 @@
     "options": [
       {
         "id": "a",
-        "text": "jamais"
+        "text": "apenas"
       },
       {
         "id": "b",
@@ -4584,7 +4584,7 @@
       },
       {
         "id": "c",
-        "text": "apenas"
+        "text": "jamais"
       }
     ],
     "correctOptionId": "b",
@@ -4592,8 +4592,8 @@
     "evidenceSpan": "Revesti-vos, portanto, como eleitos de Deus",
     "feedbackCorrect": "Portanto liga identidade e vestes.",
     "feedbackWrong": {
-      "a": "Não é jamais.",
-      "c": "Não é apenas."
+      "a": "Não é apenas.",
+      "c": "Não é jamais."
     },
     "hint": "Palavra entre vírgulas.",
     "learningObjective": "Lembrar o marcador.",
@@ -4624,7 +4624,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Perdoar como Cristo"
+        "text": "Guardar a queixa"
       },
       {
         "id": "b",
@@ -4632,16 +4632,16 @@
       },
       {
         "id": "c",
-        "text": "Guardar a queixa"
+        "text": "Perdoar como Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "assim como o Senhor vos perdoou",
     "feedbackCorrect": "Perdão no modelo de Cristo.",
     "feedbackWrong": {
-      "b": "Há modelo.",
-      "c": "O texto manda perdoar."
+      "a": "O texto manda perdoar.",
+      "b": "Há modelo."
     },
     "hint": "Compare o modelo.",
     "learningObjective": "Relacionar perdão.",
@@ -4669,11 +4669,11 @@
       },
       {
         "id": "b",
-        "text": "agradável"
+        "text": "responder"
       },
       {
         "id": "c",
-        "text": "responder"
+        "text": "agradável"
       }
     ],
     "correctOptionId": "a",
@@ -4681,8 +4681,8 @@
     "evidenceSpan": "temperada com sal",
     "feedbackCorrect": "Temperada com sal.",
     "feedbackWrong": {
-      "b": "É o tom geral.",
-      "c": "É o propósito."
+      "b": "É o propósito.",
+      "c": "É o tom geral."
     },
     "hint": "Procure o tempero.",
     "learningObjective": "Reconhecer o sal.",
@@ -4728,7 +4728,7 @@
     "feedbackWrong": {
       "default": "Comece pela oração."
     },
-    "hint": "Siga orar → porta → fora.",
+    "hint": "Quem persevera grato pede caminho e fala fora.",
     "learningObjective": "Compreender o fechamento.",
     "evidence": [
       "Colossenses 4:2–3"
@@ -4784,23 +4784,23 @@
     "options": [
       {
         "id": "a",
-        "text": "salmos"
+        "text": "palavra de Cristo"
       },
       {
         "id": "b",
-        "text": "palavra de Cristo"
+        "text": "salmos"
       },
       {
         "id": "c",
         "text": "gratidão"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Que a palavra de Cristo habite ricamente em vós",
     "feedbackCorrect": "A palavra de Cristo habita.",
     "feedbackWrong": {
-      "a": "Forma de louvor.",
+      "b": "Forma de louvor.",
       "c": "Acompanha o cântico."
     },
     "hint": "Sujeito de habite.",
@@ -4824,29 +4824,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorar os de fora"
+        "text": "Virtudes sem perdão nem oração"
       },
       {
         "id": "b",
-        "text": "Amar, orar e falar com sabedoria em nome de Jesus"
-      },
-      {
-        "id": "c",
         "text": "Só regras externas bastam"
       },
       {
+        "id": "c",
+        "text": "Ignorar os de fora"
+      },
+      {
         "id": "d",
-        "text": "Virtudes sem perdão nem oração"
+        "text": "Amar, orar e falar com sabedoria"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "Acima de tudo, revesti-vos de amor",
     "feedbackCorrect": "Amor, oração e sabedoria pública.",
     "feedbackWrong": {
-      "a": "Há sabedoria com os de fora.",
-      "c": "Há palavra e nome de Jesus.",
-      "d": "Há perdão e oração."
+      "a": "Há perdão e oração.",
+      "b": "Há palavra e nome de Jesus.",
+      "c": "Há sabedoria com os de fora."
     },
     "hint": "Una amor e oração.",
     "learningObjective": "Escolher a leitura.",
@@ -4892,7 +4892,7 @@
     "feedbackWrong": {
       "default": "Comece pelo amor."
     },
-    "hint": "Siga amor → palavra → oração.",
+    "hint": "O vínculo perfeito faz a palavra habitar e virar súplica.",
     "learningObjective": "Ver o encadeamento.",
     "evidence": [
       "Colossenses 3:14",
@@ -4916,24 +4916,24 @@
     "options": [
       {
         "id": "a",
-        "text": "fim"
-      },
-      {
-        "id": "b",
         "text": "vínculo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "peso"
+      },
+      {
+        "id": "c",
+        "text": "fim"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "amor que é o vínculo da perfeição",
     "feedbackCorrect": "Vínculo da perfeição.",
     "feedbackWrong": {
-      "a": "É vínculo.",
-      "c": "Não é peso."
+      "b": "Não é peso.",
+      "c": "É vínculo."
     },
     "hint": "Definição do amor.",
     "learningObjective": "Lembrar o termo.",
@@ -4964,24 +4964,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Fugir dos de fora"
-      },
-      {
-        "id": "b",
         "text": "Remir o tempo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Perder o tempo"
+      },
+      {
+        "id": "c",
+        "text": "Fugir dos de fora"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "aproveitem as oportunidades",
     "feedbackCorrect": "Sabedoria remindo o tempo.",
     "feedbackWrong": {
-      "a": "Há relação sábia.",
-      "c": "É aproveitar."
+      "b": "É aproveitar.",
+      "c": "Há relação sábia."
     },
     "hint": "Compare tempo/oportunidade.",
     "learningObjective": "Ligar remir o tempo.",
@@ -5005,24 +5005,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Orando também"
-      },
-      {
-        "id": "b",
         "text": "mistério de Cristo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "uma porta"
+      },
+      {
+        "id": "c",
+        "text": "Orando também"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "falar do mistério de Cristo",
     "feedbackCorrect": "Mistério de Cristo.",
     "feedbackWrong": {
-      "a": "É o pedido.",
-      "c": "É o meio."
+      "b": "É o meio.",
+      "c": "É o pedido."
     },
     "hint": "O que ele quer falar.",
     "learningObjective": "Sustentar o conteúdo.",
@@ -5068,7 +5068,7 @@
     "feedbackWrong": {
       "default": "Comece pelo Senhor."
     },
-    "hint": "Siga Senhor → igreja → missão.",
+    "hint": "O perdão de cima se reparte em fala com os de fora.",
     "learningObjective": "Ver o fio completo.",
     "evidence": [
       "Colossenses 3:13",

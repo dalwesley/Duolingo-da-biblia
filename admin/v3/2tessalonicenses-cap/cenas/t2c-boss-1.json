@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "trabalhar"
+          "text": "estávamos"
         },
         {
           "id": "b",
-          "text": "ordenamos"
+          "text": "trabalhar"
         },
         {
           "id": "c",
-          "text": "estávamos"
+          "text": "ordenamos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se alguém não quiser trabalhar, também não coma",
       "feedbackCorrect": "A condição é trabalhar.",
       "feedbackWrong": {
-        "b": "Ordenamos é o verbo apostólico.",
-        "c": "Estávamos marca o tempo passado."
+        "a": "Estávamos marca o tempo passado.",
+        "c": "Ordenamos é o verbo apostólico."
       },
-      "hint": "Toque a condição.",
+      "hint": "Quem não quer fica sem o pão.",
       "learningObjective": "Rever a regra",
       "evidence": [
         "2 Tessalonicenses 3:10"
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Para a mentira"
+          "text": "Para o ócio"
         },
         {
           "id": "b",
-          "text": "Para a salvação"
-        },
-        {
-          "id": "c",
           "text": "Para a iniquidade"
         },
         {
+          "id": "c",
+          "text": "Para a salvação"
+        },
+        {
           "id": "d",
-          "text": "Para o ócio"
+          "text": "Para a mentira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a salvação, pela santificação do Espírito e fé na verdade",
       "feedbackCorrect": "A escolha é para a salvação.",
       "feedbackWrong": {
-        "a": "Mentira é o contrário.",
-        "c": "Iniquidade é o mistério oposto.",
-        "d": "Há chamado ativo."
+        "a": "Há chamado ativo.",
+        "b": "Iniquidade é o mistério oposto.",
+        "d": "Mentira é o contrário."
       },
-      "hint": "Qual o alvo?",
+      "hint": "O Espírito santifica e a fé abraça a verdade.",
       "learningObjective": "Rever a escolha",
       "evidence": [
         "2 Tessalonicenses 2:13"
@@ -335,23 +335,23 @@
       "options": [
         {
           "id": "a",
-          "text": "peso"
+          "text": "alívio"
         },
         {
           "id": "b",
-          "text": "alívio"
+          "text": "peso"
         },
         {
           "id": "c",
           "text": "engano"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "daremos alívio juntamente conosco",
       "feedbackCorrect": "O dom é alívio.",
       "feedbackWrong": {
-        "a": "Peso é da carta 3.",
+        "b": "Peso é da carta 3.",
         "c": "Engano é da carta 2."
       },
       "hint": "Toque o descanso.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ímpio sem fim"
+          "text": "Ímpio destruído na vinda"
         },
         {
           "id": "b",
-          "text": "Vinda sem juízo"
+          "text": "Ímpio sem fim"
         },
         {
           "id": "c",
-          "text": "Ímpio destruído na vinda"
+          "text": "Vinda sem juízo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "destruirá pelo esplendor de sua vinda",
       "feedbackCorrect": "O Senhor destruirá o ímpio na vinda.",
       "feedbackWrong": {
-        "a": "Há destruição anunciada.",
-        "b": "A vinda traz juízo."
+        "b": "Há destruição anunciada.",
+        "c": "A vinda traz juízo."
       },
       "hint": "Ligue ímpio e vinda.",
       "learningObjective": "Ligar juízo e vinda",
@@ -423,24 +423,24 @@
       "options": [
         {
           "id": "a",
-          "text": "igrejas"
+          "text": "tribulações"
         },
         {
           "id": "b",
-          "text": "constância"
+          "text": "igrejas"
         },
         {
           "id": "c",
-          "text": "tribulações"
+          "text": "constância"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à vista da sua constância e fé",
       "feedbackCorrect": "Veem-se constância e fé.",
       "feedbackWrong": {
-        "a": "Igrejas são o lugar do louvor.",
-        "c": "Tribulações são o contexto."
+        "a": "Tribulações são o contexto.",
+        "b": "Igrejas são o lugar do louvor."
       },
       "hint": "Toque a firmeza observada.",
       "learningObjective": "Rever o alívio",
@@ -542,11 +542,11 @@
       "options": [
         {
           "id": "a",
-          "text": "noite"
+          "text": "pão"
         },
         {
           "id": "b",
-          "text": "pão"
+          "text": "noite"
         },
         {
           "id": "c",
@@ -558,8 +558,8 @@
       "evidenceSpan": "para não sermos um peso",
       "feedbackCorrect": "Evitaram ser um peso.",
       "feedbackWrong": {
-        "a": "Noite marca o trabalho.",
-        "b": "Pão é o alimento."
+        "a": "Pão é o alimento.",
+        "b": "Noite marca o trabalho."
       },
       "hint": "Toque o evitável.",
       "learningObjective": "Rever o motivo",
@@ -582,31 +582,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração para serem dignos da vocação"
+          "text": "Glória só humana"
         },
         {
           "id": "b",
-          "text": "Vocação sem oração"
-        },
-        {
-          "id": "c",
           "text": "Fim da obra da fé"
         },
         {
+          "id": "c",
+          "text": "Orar por vocação digna"
+        },
+        {
           "id": "d",
-          "text": "Glória só humana"
+          "text": "Vocação sem oração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os torne dignos da sua vocação",
       "feedbackCorrect": "Oram para dignidade da vocação.",
       "feedbackWrong": {
-        "b": "A oração é contínua.",
-        "c": "Pedem cumprimento da obra.",
-        "d": "A glória é do Senhor."
+        "a": "A glória é do Senhor.",
+        "b": "Pedem cumprimento da obra.",
+        "d": "A oração é contínua."
       },
-      "hint": "O que a oração pede?",
+      "hint": "O nome de Jesus deve brilhar entre eles.",
       "learningObjective": "Relacionar oração e vocação",
       "evidence": [
         "2 Tessalonicenses 1:11"
@@ -672,24 +672,24 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
-        },
-        {
-          "id": "b",
           "text": "desordem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mentira"
+        },
+        {
+          "id": "c",
+          "text": "salvação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a salvação, pela santificação do Espírito",
       "feedbackCorrect": "A escolha é para salvação.",
       "feedbackWrong": {
-        "b": "Desordem é da carta 3.",
-        "c": "Mentira é o contrário."
+        "a": "Desordem é da carta 3.",
+        "b": "Mentira é o contrário."
       },
       "hint": "Toque o alvo.",
       "learningObjective": "Completar a salvação",
@@ -720,7 +720,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Bem sem fé"
+          "text": "Desistir do bem"
         },
         {
           "id": "b",
@@ -728,7 +728,7 @@
         },
         {
           "id": "c",
-          "text": "Desistir do bem"
+          "text": "Bem sem fé"
         }
       ],
       "correctOptionId": "b",
@@ -736,8 +736,8 @@
       "evidenceSpan": "não se fatigueis de fazer o bem",
       "feedbackCorrect": "Ambos pedem perseverança no bem.",
       "feedbackWrong": {
-        "a": "Há perseverança.",
-        "c": "A ordem é não se fatigar."
+        "a": "A ordem é não se fatigar.",
+        "c": "Há perseverança."
       },
       "hint": "Nomeie a ponte.",
       "learningObjective": "Ligar o bem",
@@ -760,26 +760,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sinais"
+          "text": "Satanás"
         },
         {
           "id": "b",
-          "text": "Satanás"
+          "text": "sinais"
         },
         {
           "id": "c",
           "text": "mentira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "segundo a eficácia de Satanás",
       "feedbackCorrect": "A eficácia é de Satanás.",
       "feedbackWrong": {
-        "a": "Sinais acompanham a mentira.",
+        "b": "Sinais acompanham a mentira.",
         "c": "Mentira descreve os prodígios."
       },
-      "hint": "Toque a origem.",
+      "hint": "Sinais e prodígios vestem a mentira.",
       "learningObjective": "Rever o engano",
       "evidence": [
         "2 Tessalonicenses 2:9"
@@ -823,7 +823,7 @@
       "feedbackWrong": {
         "default": "Comece pela escolha."
       },
-      "hint": "Siga escolha, chamado e glória.",
+      "hint": "A fé na verdade segue o anúncio rumo à glória.",
       "learningObjective": "Ordenar o chamado",
       "evidence": [
         "2 Tessalonicenses 2:13–14"
@@ -879,11 +879,11 @@
       "options": [
         {
           "id": "a",
-          "text": "chamou"
+          "text": "glória"
         },
         {
           "id": "b",
-          "text": "glória"
+          "text": "chamou"
         },
         {
           "id": "c",
@@ -895,10 +895,10 @@
       "evidenceSpan": "por meio do nosso evangelho",
       "feedbackCorrect": "O meio é o evangelho.",
       "feedbackWrong": {
-        "a": "Chamou é o verbo.",
-        "b": "Glória é o alvo."
+        "a": "Glória é o alvo.",
+        "b": "Chamou é o verbo."
       },
-      "hint": "Toque o meio.",
+      "hint": "A glória do Senhor Jesus é o destino.",
       "learningObjective": "Tocar o evangelho",
       "evidence": [
         "2 Tessalonicenses 2:14"
@@ -919,11 +919,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Firmeza verdadeira se traduz em trabalho e bem"
+          "text": "Vocação anula a ordem prática"
         },
         {
           "id": "b",
-          "text": "Verdade dispensa trabalho"
+          "text": "Firmeza vira trabalho e bem"
         },
         {
           "id": "c",
@@ -931,19 +931,19 @@
         },
         {
           "id": "d",
-          "text": "Vocação anula a ordem prática"
+          "text": "Verdade dispensa trabalho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "trabalhando tranquilamente, comam o seu próprio pão",
       "feedbackCorrect": "A firmeza inclui trabalho ordenado e perseverança no bem.",
       "feedbackWrong": {
-        "b": "A carta exige trabalho.",
+        "a": "Vocação e prática andam juntas.",
         "c": "O Senhor vence o ímpio.",
-        "d": "Vocação e prática andam juntas."
+        "d": "A carta exige trabalho."
       },
-      "hint": "Como a firmeza se manifesta?",
+      "hint": "O pão próprio e o bem sem cansaço mostram o caminho.",
       "learningObjective": "Interpretar a etapa",
       "evidence": [
         "2 Tessalonicenses 3:12"
@@ -1013,20 +1013,20 @@
         },
         {
           "id": "b",
-          "text": "mentira"
+          "text": "vocação"
         },
         {
           "id": "c",
-          "text": "vocação"
+          "text": "mentira"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dignos da sua vocação",
       "feedbackCorrect": "O pedido é dignidade da vocação.",
       "feedbackWrong": {
         "a": "Desordem é condenada.",
-        "b": "Mentira é rejeitada."
+        "c": "Mentira é rejeitada."
       },
       "hint": "Toque o chamado.",
       "learningObjective": "Completar a vocação",
@@ -1057,23 +1057,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Verdade que liberta"
+          "text": "Fé na mentira"
         },
         {
           "id": "b",
-          "text": "Fé na mentira"
+          "text": "Verdade que liberta"
         },
         {
           "id": "c",
           "text": "Verdade opcional"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fé na verdade",
       "feedbackCorrect": "Ambos exaltam a verdade que salva.",
       "feedbackWrong": {
-        "b": "A fé é na verdade.",
+        "a": "A fé é na verdade.",
         "c": "A verdade é essencial."
       },
       "hint": "Nomeie a ponte.",
@@ -1101,22 +1101,22 @@
         },
         {
           "id": "b",
-          "text": "ímpio"
+          "text": "esplendor"
         },
         {
           "id": "c",
-          "text": "esplendor"
+          "text": "ímpio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "será revelado o ímpio",
       "feedbackCorrect": "Será revelado o ímpio.",
       "feedbackWrong": {
         "a": "Sopro é o meio da destruição.",
-        "c": "Esplendor marca a vinda."
+        "b": "Esplendor marca a vinda."
       },
-      "hint": "Toque o revelado.",
+      "hint": "O sopro da boca e o esplendor da vinda o destroem.",
       "learningObjective": "Rever a vocação",
       "evidence": [
         "2 Tessalonicenses 2:8"

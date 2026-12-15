@@ -261,31 +261,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele muda de nome"
-        },
-        {
-          "id": "b",
-          "text": "Ele se torna amigo"
-        },
-        {
-          "id": "c",
           "text": "Ele foge"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ele se aproxima mais"
+        },
+        {
+          "id": "c",
+          "text": "Ele muda de nome"
+        },
+        {
+          "id": "d",
+          "text": "Ele se torna amigo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "resistam ao diabo, e ele fugirá de vós",
       "feedbackCorrect": "Ao resistir, o diabo foge.",
       "feedbackWrong": {
-        "a": "O versículo não fala de mudar de nome.",
-        "b": "Não há amizade: o texto fala de resistência e fuga.",
-        "d": "O texto diz que ele foge, não que se aproxima."
+        "b": "O texto diz que ele foge, não que se aproxima.",
+        "c": "O versículo não fala de mudar de nome.",
+        "d": "Não há amizade: o texto fala de resistência e fuga."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a reação de quem é enfrentado.",
       "learningObjective": "Observar o resultado de resistir ao diabo.",
       "evidence": [
         "Tiago 4:7"
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Meus irmãos\"; as provações fecham o versículo."
       },
-      "hint": "O versículo abre com o chamado aos irmãos.",
+      "hint": "Siga o apelo rumo ao que se atravessa.",
       "learningObjective": "Seguir a ordem de Tiago 1:2.",
       "evidence": [
         "Tiago 1:2"
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sabedoria"
+          "text": "riqueza"
         },
         {
           "id": "b",
-          "text": "honra"
+          "text": "sabedoria"
         },
         {
           "id": "c",
-          "text": "riqueza"
+          "text": "honra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "carece de sabedoria, peça-a a Deus",
       "feedbackCorrect": "Quem carece de sabedoria deve pedi-la a Deus.",
       "feedbackWrong": {
-        "b": "O pedido do versículo não é por honra.",
-        "c": "O pedido do versículo não é por riqueza."
+        "a": "O pedido do versículo não é por riqueza.",
+        "c": "O pedido do versículo não é por honra."
       },
       "hint": "Pense no que falta a quem não sabe atravessar a prova.",
       "learningObjective": "Lembrar o que pedir a Deus em 1:5.",
@@ -399,23 +399,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Paciência até a vinda"
+          "text": "Pressa sem firmeza"
         },
         {
           "id": "b",
-          "text": "Pressa sem firmeza"
+          "text": "Paciência até a vinda"
         },
         {
           "id": "c",
           "text": "Fuga de toda espera"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sejam pacientes até a vinda do Senhor",
       "feedbackCorrect": "Tiago chama à paciência até a vinda do Senhor.",
       "feedbackWrong": {
-        "b": "O lavrador e a vinda pedem paciência, não pressa.",
+        "a": "O lavrador e a vinda pedem paciência, não pressa.",
         "c": "O texto manda esperar, não fugir da espera."
       },
       "hint": "Veja até quando os irmãos devem ser pacientes.",
@@ -439,24 +439,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tribunais"
-        },
-        {
-          "id": "b",
           "text": "ricos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pobre"
+        },
+        {
+          "id": "c",
+          "text": "tribunais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vós menosprezastes o pobre",
       "feedbackCorrect": "Eles menosprezaram o pobre.",
       "feedbackWrong": {
-        "a": "Tribunais são para onde os ricos arrastam, não quem foi menosprezado.",
-        "b": "Os ricos oprimem; não são quem foi menosprezado."
+        "a": "Os ricos oprimem; não são quem foi menosprezado.",
+        "c": "Tribunais são para onde os ricos arrastam, não quem foi menosprezado."
       },
       "hint": "Procure quem foi menosprezado no começo do versículo.",
       "learningObjective": "Identificar quem foi menosprezado na reunião.",
@@ -502,7 +502,7 @@
       "feedbackWrong": {
         "default": "Comece pela origem; \"animal e demoníaca\" fecha o versículo."
       },
-      "hint": "O versículo abre negando a origem.",
+      "hint": "Siga a procedência negada rumo à natureza dela.",
       "learningObjective": "Seguir a ordem que descreve a sabedoria terrena.",
       "evidence": [
         "Tiago 3:15"
@@ -558,24 +558,24 @@
       "options": [
         {
           "id": "a",
-          "text": "onda"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "onda"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Peça-a, porém, com fé",
       "feedbackCorrect": "O \"porém\" marca o contraste: Deus dá, mas o pedido exige fé.",
       "feedbackWrong": {
-        "a": "\"Onda\" é a imagem de quem duvida, não o marcador.",
-        "b": "\"Pois\" introduz a razão da advertência, não o contraste."
+        "b": "\"Onda\" é a imagem de quem duvida, não o marcador.",
+        "c": "\"Pois\" introduz a razão da advertência, não o contraste."
       },
       "hint": "Procure a palavra logo após \"Peça-a\".",
       "learningObjective": "Reconhecer o marcador de contraste no pedido.",
@@ -598,7 +598,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Queixem só em silêncio, sem risco"
+          "text": "O juiz está longe e não ouve queixas"
         },
         {
           "id": "b",
@@ -610,7 +610,7 @@
         },
         {
           "id": "d",
-          "text": "O juiz está longe e não ouve queixas"
+          "text": "Queixem só em silêncio, sem risco"
         }
       ],
       "correctOptionId": "c",
@@ -618,9 +618,9 @@
       "evidenceSpan": "não se queixem uns dos outros, para que não sejam julgados",
       "feedbackCorrect": "A finalidade é clara: não queixar para não ser julgado.",
       "feedbackWrong": {
-        "a": "Não há queixa segura: o risco é ser julgado.",
+        "a": "O juiz está às portas, não longe.",
         "b": "O texto proíbe a queixa, não a incentiva.",
-        "d": "O juiz está às portas, não longe."
+        "d": "Não há queixa segura: o risco é ser julgado."
       },
       "hint": "Leia a finalidade depois de \"para que\".",
       "learningObjective": "Relacionar a queixa entre irmãos ao risco de julgamento.",
@@ -694,20 +694,20 @@
         },
         {
           "id": "b",
-          "text": "gera"
+          "text": "atrasa"
         },
         {
           "id": "c",
-          "text": "atrasa"
+          "text": "gera"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "gera perseverança",
       "feedbackCorrect": "O verbo mostra o resultado: a fé confirmada gera perseverança.",
       "feedbackWrong": {
         "a": "O texto não diz que a fé impede o fruto.",
-        "c": "O texto não fala de atraso; fala de produção."
+        "b": "O texto não fala de atraso; fala de produção."
       },
       "hint": "É o verbo entre a fé confirmada e a perseverança.",
       "learningObjective": "Lembrar o verbo que marca o resultado da prova.",
@@ -779,26 +779,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Entretanto"
+          "text": "oprimem"
         },
         {
           "id": "b",
-          "text": "oprimem"
+          "text": "Entretanto"
         },
         {
           "id": "c",
           "text": "tribunais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Entretanto, vós menosprezastes o pobre",
       "feedbackCorrect": "\"Entretanto\" marca a virada: Deus escolheu os pobres, mas eles os menosprezaram.",
       "feedbackWrong": {
-        "b": "\"Oprimem\" descreve a ação dos ricos, não a virada do argumento.",
+        "a": "\"Oprimem\" descreve a ação dos ricos, não a virada do argumento.",
         "c": "\"Tribunais\" é o destino, não o marcador da virada."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note a frase que acusa o menosprezo.",
       "learningObjective": "Reconhecer o marcador que introduz o contraste em 2:6.",
       "evidence": [
         "Tiago 2:6"
@@ -842,7 +842,7 @@
       "feedbackWrong": {
         "default": "Comece pela sujeição; a paciência até a vinda fecha o arco."
       },
-      "hint": "Siga a ordem de Tiago 4 e depois 5.",
+      "hint": "Siga a postura curvada e a espera que ela sustenta.",
       "learningObjective": "Compreender o movimento da humildade à paciência.",
       "evidence": [
         "Tiago 4:7–10",
@@ -899,23 +899,23 @@
       "options": [
         {
           "id": "a",
-          "text": "carece"
+          "text": "livremente"
         },
         {
           "id": "b",
-          "text": "livremente"
+          "text": "carece"
         },
         {
           "id": "c",
           "text": "algum"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a todos concede livremente e não censura",
       "feedbackCorrect": "\"Livremente\" sustenta a dádiva generosa, sem censura.",
       "feedbackWrong": {
-        "a": "\"Carece\" descreve a falta, não o jeito de Deus dar.",
+        "b": "\"Carece\" descreve a falta, não o jeito de Deus dar.",
         "c": "\"Algum\" só introduz a condição, não a generosidade."
       },
       "hint": "Procure como Deus concede a todos.",
@@ -943,7 +943,7 @@
         },
         {
           "id": "b",
-          "text": "Preferir o rico na reunião é só organização"
+          "text": "A sabedoria se prova só por eloquência"
         },
         {
           "id": "c",
@@ -951,7 +951,7 @@
         },
         {
           "id": "d",
-          "text": "A sabedoria se prova só por eloquência"
+          "text": "Preferir o rico na reunião é só organização"
         }
       ],
       "correctOptionId": "a",
@@ -959,9 +959,9 @@
       "evidenceSpan": "Amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "A lei real e a rejeição da acepção mostram fé que se vê nas relações.",
       "feedbackWrong": {
-        "b": "A acepção de pessoas é chamada de pecado.",
+        "b": "A sabedoria do alto se mostra em mansidão e paz.",
         "c": "Tiago liga fé a amor concreto, não a discurso só.",
-        "d": "A sabedoria do alto se mostra em mansidão e paz."
+        "d": "A acepção de pessoas é chamada de pecado."
       },
       "hint": "Compare cada opção com a lei real e a acepção.",
       "learningObjective": "Escolher a leitura que o arco de Tiago sustenta.",
@@ -1035,11 +1035,11 @@
         },
         {
           "id": "b",
-          "text": "inveja"
+          "text": "soberba"
         },
         {
           "id": "c",
-          "text": "soberba"
+          "text": "inveja"
         }
       ],
       "correctOptionId": "a",
@@ -1047,8 +1047,8 @@
       "evidenceSpan": "a mansidão que é fruto da sabedoria",
       "feedbackCorrect": "A mansidão é o fruto da sabedoria mostrado em boas ações.",
       "feedbackWrong": {
-        "b": "Inveja aparece na sabedoria terrena, não no fruto do alto.",
-        "c": "Soberba não é fruto da sabedoria do alto."
+        "b": "Soberba não é fruto da sabedoria do alto.",
+        "c": "Inveja aparece na sabedoria terrena, não no fruto do alto."
       },
       "hint": "É o que o sábio deve mostrar por meio das ações.",
       "learningObjective": "Lembrar o termo que carrega o fruto da sabedoria.",
@@ -1079,7 +1079,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Humilhar-se traz exaltação"
+          "text": "Deus exalta os soberbos"
         },
         {
           "id": "b",
@@ -1087,16 +1087,16 @@
         },
         {
           "id": "c",
-          "text": "Deus exalta os soberbos"
+          "text": "Humilhar-se traz exaltação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Humilhem-se na presença do Senhor, e ele os exaltará",
       "feedbackCorrect": "Nos dois textos, a humildade perante Deus leva à exaltação.",
       "feedbackWrong": {
-        "b": "Os dois textos exaltam a humildade, não o orgulho.",
-        "c": "Deus exalta os humildes, não os soberbos."
+        "a": "Deus exalta os humildes, não os soberbos.",
+        "b": "Os dois textos exaltam a humildade, não o orgulho."
       },
       "hint": "Compare o que Deus faz a quem se humilha.",
       "learningObjective": "Ligar a humildade de Tiago à de Pedro.",
@@ -1124,11 +1124,11 @@
         },
         {
           "id": "b",
-          "text": "Humilhem-se"
+          "text": "presença"
         },
         {
           "id": "c",
-          "text": "presença"
+          "text": "Humilhem-se"
         }
       ],
       "correctOptionId": "a",
@@ -1136,8 +1136,8 @@
       "evidenceSpan": "e ele os exaltará",
       "feedbackCorrect": "A promessa é: o Senhor exaltará quem se humilha.",
       "feedbackWrong": {
-        "b": "\"Humilhem-se\" é o chamado, não a promessa.",
-        "c": "\"Presença\" é o lugar da humilhação, não a promessa."
+        "b": "\"Presença\" é o lugar da humilhação, não a promessa.",
+        "c": "\"Humilhem-se\" é o chamado, não a promessa."
       },
       "hint": "Procure o verbo que fecha o versículo.",
       "learningObjective": "Sustentar com o texto a promessa da exaltação.",

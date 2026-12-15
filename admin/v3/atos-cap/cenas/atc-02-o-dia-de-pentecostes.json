@@ -179,7 +179,7 @@
       "feedbackWrong": {
         "true": "Releia Atos 2:1: todos estavam reunidos no mesmo lugar."
       },
-      "hint": "Olhe onde estavam no dia de Pentecostes.",
+      "hint": "Note a chegada da festa e o recinto compartilhado.",
       "learningObjective": "Observar que o grupo estava reunido.",
       "evidence": [
         "Atos 2:1"
@@ -204,11 +204,11 @@
         },
         {
           "id": "b",
-          "text": "a casa"
+          "text": "de repente"
         },
         {
           "id": "c",
-          "text": "de repente"
+          "text": "a casa"
         }
       ],
       "correctOptionId": "a",
@@ -216,8 +216,8 @@
       "evidenceSpan": "veio do céu um som",
       "feedbackCorrect": "O som veio do céu e encheu toda a casa onde estavam.",
       "feedbackWrong": {
-        "b": "A casa é o lugar enchido, não a origem do som.",
-        "c": "\"De repente\" marca o tempo, não a origem."
+        "b": "\"De repente\" marca o tempo, não a origem.",
+        "c": "A casa é o lugar enchido, não a origem do som."
       },
       "hint": "Procure a origem do som.",
       "learningObjective": "Identificar a origem celestial do sinal.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugiram da casa com medo do vento"
+          "text": "Ficaram em silêncio absoluto o dia todo"
         },
         {
           "id": "b",
-          "text": "Ficaram cheios do Espírito Santo e falaram outras línguas"
+          "text": "Fugiram da casa com medo do vento"
         },
         {
           "id": "c",
-          "text": "Pediram que o som parasse imediatamente"
+          "text": "Ficaram cheios e falaram outras línguas"
         },
         {
           "id": "d",
-          "text": "Ficaram em silêncio absoluto o dia todo"
+          "text": "Pediram que o som parasse imediatamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todos ficaram cheios do Espírito Santo",
       "feedbackCorrect": "Cheios do Espírito, começaram a falar conforme o Espírito concedia.",
       "feedbackWrong": {
-        "a": "Não há fuga; há enchimento e fala em outras línguas.",
-        "c": "O texto não registra esse pedido; registra o enchimento.",
-        "d": "Pelo contrário: começaram a falar em outras línguas."
+        "a": "Pelo contrário: começaram a falar em outras línguas.",
+        "b": "Não há fuga; há enchimento e fala em outras línguas.",
+        "d": "O texto não registra esse pedido; registra o enchimento."
       },
       "hint": "Leia o que fizeram depois de ficar cheios.",
       "learningObjective": "Observar o efeito imediato do Espírito.",
@@ -308,7 +308,7 @@
       "feedbackWrong": {
         "default": "Comece pelo aparecimento das línguas; o pousar vem por último."
       },
-      "hint": "O versículo começa com \"E apareceram-lhes\".",
+      "hint": "Siga as línguas de fogo que se distribuem e pousam em cada um.",
       "learningObjective": "Reconhecer a sequência do sinal de fogo.",
       "evidence": [
         "Atos 2:3"
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sábado"
-        },
-        {
-          "id": "b",
           "text": "Pentecostes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Páscoa"
+        },
+        {
+          "id": "c",
+          "text": "Sábado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Quando chegou o dia de Pentecostes",
       "feedbackCorrect": "É o dia de Pentecostes: o momento em que o Espírito desce sobre o grupo.",
       "feedbackWrong": {
-        "a": "O texto nomeia Pentecostes, não o sábado.",
-        "c": "A Páscoa já passou na narrativa; aqui é Pentecostes."
+        "b": "A Páscoa já passou na narrativa; aqui é Pentecostes.",
+        "c": "O texto nomeia Pentecostes, não o Sábado."
       },
       "hint": "É o nome da festa no começo do versículo.",
       "learningObjective": "Lembrar o dia em que o Espírito veio.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém entendeu nada"
-        },
-        {
-          "id": "b",
           "text": "Só galileus compreenderam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cada um ouviu na língua"
+        },
+        {
+          "id": "c",
+          "text": "Ninguém entendeu nada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cada um os ouvia falar em sua própria língua",
       "feedbackCorrect": "A perplexidade nasce disso: cada um ouve na própria língua.",
       "feedbackWrong": {
-        "a": "O texto diz que ouviam, não que ninguém entendeu.",
-        "b": "A multidão vinha de muitas nações; cada um ouvia."
+        "a": "A multidão vinha de muitas nações; cada um ouvia.",
+        "c": "O texto diz que ouviam, não que ninguém entendeu."
       },
       "hint": "Veja o que cada um ouvia.",
       "learningObjective": "Ligar o milagre ao alcance das nações.",
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "quando"
+          "text": "multidão"
         },
         {
           "id": "b",
@@ -461,16 +461,16 @@
         },
         {
           "id": "c",
-          "text": "multidão"
+          "text": "quando"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quando aquela voz foi ouvida",
       "feedbackCorrect": "\"Quando\" liga a voz ouvida à reunião perplexada da multidão.",
       "feedbackWrong": {
-        "b": "\"Língua\" é o que ouvem, não o marcador do momento.",
-        "c": "\"Multidão\" é quem se reúne; o marcador temporal vem antes."
+        "a": "\"Multidão\" é quem se reúne; o marcador temporal vem antes.",
+        "b": "\"Língua\" é o que ouvem, não o marcador do momento."
       },
       "hint": "Procure a palavra que introduz a causa da reunião.",
       "learningObjective": "Reconhecer o marcador temporal da cena.",
@@ -493,11 +493,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A multidão ignora o que está acontecendo"
+          "text": "Todos concluem que nada de novo ocorreu"
         },
         {
           "id": "b",
-          "text": "Todos concluem que nada de novo ocorreu"
+          "text": "Surpresa porque galileus falam língua alheia"
         },
         {
           "id": "c",
@@ -505,17 +505,17 @@
         },
         {
           "id": "d",
-          "text": "A surpresa cresce porque galileus falam línguas maternas alheias"
+          "text": "A multidão ignora o que está acontecendo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os ouvimos falar, cada um em nossa própria língua materna",
       "feedbackCorrect": "O contraste é explícito: galileus falando, e cada um ouvindo na própria língua.",
       "feedbackWrong": {
-        "a": "Estão atônitos e perguntam o que isso quer dizer.",
-        "b": "A admiração mostra que algo novo e estranho ocorreu.",
-        "c": "O texto registra pergunta, não pedido para calar."
+        "a": "A admiração mostra que algo novo e estranho ocorreu.",
+        "c": "O texto registra pergunta, não pedido para calar.",
+        "d": "Estão atônitos e perguntam o que isso quer dizer."
       },
       "hint": "Una a origem dos falantes ao que os ouvintes ouvem.",
       "learningObjective": "Relacionar a identidade dos falantes ao milagre.",
@@ -587,20 +587,20 @@
         },
         {
           "id": "b",
-          "text": "começaram"
+          "text": "dormiram"
         },
         {
           "id": "c",
-          "text": "dormiram"
+          "text": "começaram"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e começaram a falar em outras línguas",
       "feedbackCorrect": "\"Começaram\" marca o resultado: cheios, passam a falar.",
       "feedbackWrong": {
         "a": "Não há fuga; há início da fala em outras línguas.",
-        "c": "O texto fala de começar a falar, não de dormir."
+        "b": "O texto fala de começar a falar, não de dormir."
       },
       "hint": "Olhe o que fazem logo depois de ficar cheios.",
       "learningObjective": "Ver o resultado do enchimento no verbo da ação.",
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "o Espírito"
+          "text": "outras línguas"
         },
         {
           "id": "b",
@@ -715,18 +715,18 @@
         },
         {
           "id": "c",
-          "text": "outras línguas"
+          "text": "o Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "conforme o Espírito lhes concedia que falassem",
       "feedbackCorrect": "Não é técnica humana: o Espírito concede o que falam.",
       "feedbackWrong": {
-        "b": "\"Todos\" são os que falam; quem concede está no fim.",
-        "c": "\"Outras línguas\" é o meio; quem concede é o Espírito."
+        "a": "\"Outras línguas\" é o meio; quem concede é o Espírito.",
+        "b": "\"Todos\" são os que falam; quem concede está no fim."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Note quem concedia que falassem.",
       "learningObjective": "Sustentar que o Espírito concede a fala.",
       "evidence": [
         "Atos 2:4"
@@ -747,28 +747,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito vem ao grupo e as nações ouvem na própria língua"
+          "text": "Apenas os líderes receberam o Espírito Santo"
         },
         {
           "id": "b",
-          "text": "A multidão ouviu um jargão sem sentido"
+          "text": "O Espírito vem ao grupo e as nações ouvem na própria língua"
         },
         {
           "id": "c",
-          "text": "Apenas os líderes receberam o Espírito Santo"
+          "text": "A multidão ouviu um jargão sem sentido"
         },
         {
           "id": "d",
           "text": "Só metáforas: nada de concreto aconteceu na casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos ficaram cheios do Espírito Santo",
       "feedbackCorrect": "Sinais reais, todos cheios, e cada um ouvindo na própria língua.",
       "feedbackWrong": {
-        "b": "Ouvem na própria língua materna, não um jargão vazio.",
-        "c": "\"Todos\" e \"cada um\" mostram o alcance do dom.",
+        "a": "\"Todos\" e \"cada um\" mostram o alcance do dom.",
+        "c": "Ouvem na própria língua materna, não um jargão vazio.",
         "d": "Som, fogo e casa cheia são narrados como eventos."
       },
       "hint": "Compare cada opção com o que o texto narra.",
@@ -839,7 +839,7 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulho"
+          "text": "Vinho Novo"
         },
         {
           "id": "b",
@@ -847,7 +847,7 @@
         },
         {
           "id": "c",
-          "text": "medo"
+          "text": "Fogo Celeste"
         }
       ],
       "correctOptionId": "b",
@@ -855,8 +855,8 @@
       "evidenceSpan": "cheios do Espírito Santo",
       "feedbackCorrect": "O termo central da cena: ficaram cheios do Espírito Santo.",
       "feedbackWrong": {
-        "a": "Não é orgulho: é enchimento do Espírito Santo.",
-        "c": "O texto não fala de medo; fala do Espírito Santo."
+        "a": "Não é \"Vinho Novo\". O versículo diz \"Espírito Santo\": cheios do Espírito Santo.",
+        "c": "Não é \"Fogo Celeste\". O versículo diz \"Espírito Santo\": cheios do Espírito Santo."
       },
       "hint": "É o nome de quem os encheu.",
       "learningObjective": "Lembrar o termo teológico central da cena.",
@@ -891,11 +891,11 @@
         },
         {
           "id": "b",
-          "text": "O Espírito permanece mudo"
+          "text": "Homens guiam o Espírito"
         },
         {
           "id": "c",
-          "text": "Homens guiam o Espírito"
+          "text": "O Espírito permanece mudo"
         }
       ],
       "correctOptionId": "a",
@@ -903,8 +903,8 @@
       "evidenceSpan": "conforme o Espírito lhes concedia que falassem",
       "feedbackCorrect": "Nos dois textos o Espírito age: concede a fala e guia à verdade.",
       "feedbackWrong": {
-        "b": "João e Atos mostram o Espírito ativo, não mudo.",
-        "c": "É o Espírito quem concede e guia, não o contrário."
+        "b": "É o Espírito quem concede e guia, não o contrário.",
+        "c": "João e Atos mostram o Espírito ativo, não mudo."
       },
       "hint": "Veja quem age e conduz nos dois textos.",
       "learningObjective": "Ligar o Pentecostes à obra do Espírito da verdade.",

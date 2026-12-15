@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "angústia"
+          "text": "você"
         },
         {
           "id": "c",
-          "text": "você"
+          "text": "angústia"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "sua força é pequena",
       "feedbackCorrect": "O que é pequena é a força.",
       "feedbackWrong": {
-        "b": "A angústia é o dia da prova.",
-        "c": "Você é o sujeito, não o predicado."
+        "b": "Você é o sujeito, não o predicado.",
+        "c": "A angústia é o dia da prova."
       },
       "hint": "Palavras finais do versículo.",
       "learningObjective": "Identificar o que a crise revela.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Livrar os levados à morte"
-        },
-        {
-          "id": "b",
-          "text": "Alegrar-se com a queda do inimigo"
-        },
-        {
-          "id": "c",
           "text": "Invejar os perversos"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Livrar os levados à morte"
+        },
+        {
+          "id": "c",
           "text": "Destruir a morada do justo"
+        },
+        {
+          "id": "d",
+          "text": "Alegrar-se com a queda do inimigo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Livre os que estão sendo levados à morte",
       "feedbackCorrect": "O mandato é livrar e salvar os que vão à morte.",
       "feedbackWrong": {
-        "b": "24:17 proíbe essa alegria.",
-        "c": "24:19 manda não ter inveja.",
-        "d": "24:15 proíbe destruir o lar do justo."
+        "a": "24:19 manda não ter inveja.",
+        "c": "24:15 proíbe destruir o lar do justo.",
+        "d": "24:17 proíbe essa alegria."
       },
       "hint": "Verbo de comando no início.",
       "learningObjective": "Observar o dever de resgate.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "desistirá"
+          "text": "fugirá"
         },
         {
           "id": "c",
-          "text": "fugirá"
+          "text": "desistirá"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "e se levantará",
       "feedbackCorrect": "O justo se levantará.",
       "feedbackWrong": {
-        "b": "Não desiste; levanta-se.",
-        "c": "Não foge; levanta-se."
+        "b": "Não foge; levanta-se.",
+        "c": "Não desiste; levanta-se."
       },
       "hint": "Verbo após sete vezes.",
       "learningObjective": "Lembrar a recuperação do justo.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Força sem prova"
+          "text": "Angústia irrelevante"
         },
         {
           "id": "b",
@@ -391,7 +391,7 @@
         },
         {
           "id": "c",
-          "text": "Angústia irrelevante"
+          "text": "Força sem prova"
         }
       ],
       "correctOptionId": "b",
@@ -399,8 +399,8 @@
       "evidenceSpan": "sua força é pequena",
       "feedbackCorrect": "A fraqueza na crise liga o verso à prova da força.",
       "feedbackWrong": {
-        "a": "A prova acontece na angústia.",
-        "c": "A angústia é o dia decisivo."
+        "a": "A angústia é o dia decisivo.",
+        "c": "A prova acontece na angústia."
       },
       "hint": "Pense no que a crise mostra.",
       "learningObjective": "Ligar 24:10 à prova da força.",
@@ -499,29 +499,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Contraste: o justo se levanta; os perversos caem"
+          "text": "O justo nunca cai"
         },
         {
           "id": "b",
-          "text": "Igualdade total entre justo e perverso"
-        },
-        {
-          "id": "c",
           "text": "Só o perverso se levanta sete vezes"
         },
         {
+          "id": "c",
+          "text": "Igualdade total entre justo e perverso"
+        },
+        {
           "id": "d",
-          "text": "O justo nunca cai"
+          "text": "Contraste: o justo se levanta; os perversos caem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "o justo cairá sete vezes e se levantará",
       "feedbackCorrect": "O \"mas\" opõe levantar-se à derrubada dos perversos.",
       "feedbackWrong": {
-        "b": "Há contraste claro.",
-        "c": "Quem se levanta é o justo.",
-        "d": "Ele cai, mas se levanta."
+        "a": "Ele cai, mas se levanta.",
+        "b": "Quem se levanta é o justo.",
+        "c": "Há contraste claro."
       },
       "hint": "Leia o mas no meio do verso.",
       "learningObjective": "Relacionar queda e levantamento.",
@@ -642,11 +642,11 @@
         },
         {
           "id": "b",
-          "text": "Nunca haverá queda"
+          "text": "Só o ímpio se ergue"
         },
         {
           "id": "c",
-          "text": "Só o ímpio se ergue"
+          "text": "Nunca haverá queda"
         }
       ],
       "correctOptionId": "a",
@@ -654,8 +654,8 @@
       "evidenceSpan": "e se levantará",
       "feedbackCorrect": "Nos dois textos há queda seguida de levantamento.",
       "feedbackWrong": {
-        "b": "Há queda, depois levantamento.",
-        "c": "Quem se ergue é o justo."
+        "b": "Quem se ergue é o justo.",
+        "c": "Há queda, depois levantamento."
       },
       "hint": "Compare queda e recuperação.",
       "learningObjective": "Cruzar o justo que se levanta.",
@@ -714,7 +714,7 @@
       "options": [
         {
           "id": "a",
-          "text": "se levantará"
+          "text": "perversos"
         },
         {
           "id": "b",
@@ -722,16 +722,16 @@
         },
         {
           "id": "c",
-          "text": "perversos"
+          "text": "se levantará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e se levantará",
       "feedbackCorrect": "O justo se levantará após cair.",
       "feedbackWrong": {
-        "b": "Sete vezes descreve a queda.",
-        "c": "Os perversos são derrubados."
+        "a": "Os perversos são derrubados.",
+        "b": "Sete vezes descreve a queda."
       },
       "hint": "Verbo de recuperação no verso.",
       "learningObjective": "Sustentar a leitura do justo que se ergue.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Força verdadeira age no resgate, não na desculpa"
-        },
-        {
-          "id": "b",
-          "text": "Fraqueza na crise não importa"
-        },
-        {
-          "id": "c",
           "text": "Ignorar o fraco é neutro perante Deus"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Força verdadeira age no resgate, não na desculpa"
+        },
+        {
+          "id": "c",
           "text": "Só o mel importa neste capítulo"
+        },
+        {
+          "id": "d",
+          "text": "Fraqueza na crise não importa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Livre os que estão sendo levados à morte",
       "feedbackCorrect": "A força se prova livrando; a desculpa não engana quem pesa os corações.",
       "feedbackWrong": {
-        "b": "24:10 liga fraqueza a força pequena.",
-        "c": "24:12 mostra prestação de contas.",
-        "d": "O mel ilustra a sabedoria, não anula o dever."
+        "a": "24:12 mostra prestação de contas.",
+        "c": "O mel ilustra a sabedoria, não anula o dever.",
+        "d": "24:10 liga fraqueza a força pequena."
       },
       "hint": "Una angústia, resgate e prestação de contas.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -847,24 +847,24 @@
       "options": [
         {
           "id": "a",
-          "text": "frustrada"
-        },
-        {
-          "id": "b",
           "text": "alegre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "oculta"
+        },
+        {
+          "id": "c",
+          "text": "frustrada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a sua esperança não será frustrada",
       "feedbackCorrect": "A esperança não será frustrada.",
       "feedbackWrong": {
-        "b": "O texto nega frustração, não fala alegre.",
-        "c": "Não diz oculta; diz não frustrada."
+        "a": "O texto nega frustração, não fala alegre.",
+        "b": "Não diz oculta; diz não frustrada."
       },
       "hint": "Última palavra do anúncio.",
       "learningObjective": "Lembrar o termo da esperança.",
@@ -895,24 +895,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Levai as cargas"
+          "text": "Alegre-se na queda"
         },
         {
           "id": "b",
-          "text": "Ignore o fraco"
+          "text": "Levai as cargas"
         },
         {
           "id": "c",
-          "text": "Alegre-se na queda"
+          "text": "Ignore o fraco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Livre os que estão sendo levados à morte",
       "feedbackCorrect": "Os dois textos chamam a carregar o outro em risco.",
       "feedbackWrong": {
-        "b": "Há mandato de livrar.",
-        "c": "A alegria na queda é proibida."
+        "a": "A alegria na queda é proibida.",
+        "c": "Há mandato de livrar."
       },
       "hint": "Compare o cuidado com o outro.",
       "learningObjective": "Ligar o resgate ao levar cargas.",

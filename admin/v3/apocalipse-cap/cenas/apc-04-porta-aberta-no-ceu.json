@@ -199,24 +199,24 @@
       "options": [
         {
           "id": "a",
-          "text": "novilho"
+          "text": "leão"
         },
         {
           "id": "b",
-          "text": "águia"
+          "text": "novilho"
         },
         {
           "id": "c",
-          "text": "leão"
+          "text": "águia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o primeiro ser vivente era semelhante a um leão",
       "feedbackCorrect": "O primeiro ser vivente era semelhante a um leão.",
       "feedbackWrong": {
-        "a": "O novilho é o segundo ser vivente, não o primeiro.",
-        "b": "A águia em pleno voo é o quarto ser vivente."
+        "b": "O novilho é o segundo ser vivente, não o primeiro.",
+        "c": "A águia em pleno voo é o quarto ser vivente."
       },
       "hint": "Leia o que vem logo depois de \"o primeiro ser vivente\".",
       "learningObjective": "Identificar a aparência do primeiro ser vivente.",
@@ -239,31 +239,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Doze lâmpadas de ouro"
-        },
-        {
-          "id": "b",
-          "text": "Um mar de fogo"
-        },
-        {
-          "id": "c",
           "text": "Sete tochas de fogo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Quatro fogueiras no altar"
+        },
+        {
+          "id": "c",
+          "text": "Um mar de fogo"
+        },
+        {
+          "id": "d",
+          "text": "Doze lâmpadas de ouro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "diante do trono ardiam sete tochas de fogo",
       "feedbackCorrect": "Sete tochas de fogo ardiam diante do trono.",
       "feedbackWrong": {
-        "a": "O número e o objeto não batem: o texto fala de sete tochas.",
-        "b": "O mar diante do trono é de vidro, não de fogo; o que ardia eram tochas.",
-        "d": "Altar e fogueiras não aparecem neste versículo."
+        "b": "Altar e fogueiras não aparecem neste versículo.",
+        "c": "O mar diante do trono é de vidro, não de fogo; o que ardia eram tochas.",
+        "d": "O número e o objeto não batem: o texto fala de sete tochas."
       },
-      "hint": "Procure o que \"ardia\" diante do trono.",
+      "hint": "Clarões e estrondo saem dali; as chamas são dos Espíritos.",
       "learningObjective": "Observar o que arde diante do trono.",
       "evidence": [
         "Apocalipse 4:5"
@@ -307,7 +307,7 @@
       "feedbackWrong": {
         "default": "Comece com \"Imediatamente\"; quem está sentado vem por último."
       },
-      "hint": "O versículo começa com \"Imediatamente\".",
+      "hint": "Observe o arrebatamento em espírito e o trono ocupado.",
       "learningObjective": "Reconhecer a sequência de Apocalipse 4:2.",
       "evidence": [
         "Apocalipse 4:2"
@@ -329,26 +329,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fogo"
+          "text": "vidro"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "fogo"
         },
         {
           "id": "c",
-          "text": "vidro"
+          "text": "ouro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um mar de vidro, semelhante ao cristal",
       "feedbackCorrect": "O mar diante do trono é de vidro, semelhante ao cristal.",
       "feedbackWrong": {
-        "a": "O fogo são as tochas de 4:5; o mar é descrito como cristal.",
-        "b": "O ouro são as coroas dos anciãos; o mar parece cristal."
+        "b": "O fogo são as tochas de 4:5; o mar é descrito como cristal.",
+        "c": "O ouro são as coroas dos anciãos; o mar parece cristal."
       },
-      "hint": "Veja o que vem depois de \"um mar de\".",
+      "hint": "Note a matéria do mar que está diante do trono.",
       "learningObjective": "Lembrar o mar diante do trono.",
       "evidence": [
         "Apocalipse 4:6"
@@ -377,7 +377,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Uma ordem de voltar à Ásia"
+          "text": "Céu aberto e convite a subir"
         },
         {
           "id": "b",
@@ -385,16 +385,16 @@
         },
         {
           "id": "c",
-          "text": "Céu aberto e convite a subir"
+          "text": "Uma ordem de voltar à Ásia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vi uma porta aberta no céu",
       "feedbackCorrect": "Uma porta aberta no céu e uma voz chamando João a subir.",
       "feedbackWrong": {
-        "a": "A voz não manda voltar: manda subir para ver o que deve acontecer.",
-        "b": "A porta está aberta, e João é convidado a entrar."
+        "b": "A porta está aberta, e João é convidado a entrar.",
+        "c": "A voz não manda voltar: manda subir para ver o que deve acontecer."
       },
       "hint": "Leia o que João vê e o que a voz lhe diz.",
       "learningObjective": "Ligar a porta aberta ao convite de subir.",
@@ -452,24 +452,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estava sentado"
-        },
-        {
-          "id": "b",
           "text": "fui arrebatado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "eis que"
+        },
+        {
+          "id": "c",
+          "text": "estava sentado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Imediatamente, fui arrebatado em espírito",
       "feedbackCorrect": "João é arrebatado em espírito e, de imediato, vê o trono.",
       "feedbackWrong": {
-        "a": "\"Estava sentado\" descreve quem está no trono, não o que leva João até lá.",
-        "c": "\"Eis que\" chama a atenção para o que ele vê, não para como chegou."
+        "b": "\"Eis que\" chama a atenção para o que ele vê, não para como chegou.",
+        "c": "\"Estava sentado\" descreve quem está no trono, não o que leva João até lá."
       },
       "hint": "Procure o que acontece com João logo depois de \"Imediatamente\".",
       "learningObjective": "Reconhecer a ação que muda a cena.",
@@ -492,29 +492,29 @@
       "options": [
         {
           "id": "a",
-          "text": "João recusa e fica na porta"
+          "text": "A voz some e nada acontece"
         },
         {
           "id": "b",
-          "text": "O trono aparece antes de a porta se abrir"
-        },
-        {
-          "id": "c",
           "text": "João atende ao chamado e logo vê o trono no céu"
         },
         {
+          "id": "c",
+          "text": "João recusa e fica na porta"
+        },
+        {
           "id": "d",
-          "text": "A voz some e nada acontece"
+          "text": "O trono aparece antes de a porta se abrir"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Imediatamente, fui arrebatado em espírito",
       "feedbackCorrect": "O chamado de 4:1 se cumpre logo em 4:2: João é levado e vê o trono.",
       "feedbackWrong": {
-        "a": "João não recusa: \"Imediatamente, fui arrebatado em espírito\".",
-        "b": "A porta aberta vem antes; o trono aparece depois.",
-        "d": "A voz fala, e a cena avança em seguida."
+        "a": "A voz fala, e a cena avança em seguida.",
+        "c": "João não recusa: \"Imediatamente, fui arrebatado em espírito\".",
+        "d": "A porta aberta vem antes; o trono aparece depois."
       },
       "hint": "Compare o que a voz pede em 4:1 e o que João diz em 4:2.",
       "learningObjective": "Relacionar o chamado com a visão do trono.",
@@ -560,7 +560,7 @@
       "feedbackWrong": {
         "default": "O louvor é o ponto de chegada: antes vêm as formas e as asas."
       },
-      "hint": "A proclamação de santidade fecha a cena.",
+      "hint": "Observe o que os seres são junto do que eles dizem sem cessar.",
       "learningObjective": "Compreender o movimento da aparência ao louvor.",
       "evidence": [
         "Apocalipse 4:7–8"
@@ -582,23 +582,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pedindo"
+          "text": "proclamando"
         },
         {
           "id": "b",
-          "text": "proclamando"
+          "text": "pedindo"
         },
         {
           "id": "c",
           "text": "esperando"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não descansavam nem de dia nem de noite, proclamando",
       "feedbackCorrect": "Dia e noite, sem descanso, eles proclamam a santidade do Senhor Deus.",
       "feedbackWrong": {
-        "a": "Eles não pedem: afirmam quem o Senhor Deus é.",
+        "b": "Eles não pedem: afirmam quem o Senhor Deus é.",
         "c": "Eles não esperam em silêncio: proclamam sem parar."
       },
       "hint": "Veja a palavra que vem logo depois de \"nem de noite\".",
@@ -634,20 +634,20 @@
         },
         {
           "id": "b",
-          "text": "Quatro seres com vários rostos"
+          "text": "Quatro rios do Éden"
         },
         {
           "id": "c",
-          "text": "Quatro rios do Éden"
+          "text": "Quatro seres com vários rostos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o primeiro ser vivente era semelhante a um leão",
       "feedbackCorrect": "Os dois textos descrevem quatro seres com rostos de homem, leão e águia.",
       "feedbackWrong": {
         "a": "Nenhum dos textos fala de cavaleiros; fala de seres com rostos.",
-        "c": "Rios do Éden não aparecem em nenhum dos dois."
+        "b": "Rios do Éden não aparecem em nenhum dos dois."
       },
       "hint": "Compare os rostos descritos nos dois trechos.",
       "learningObjective": "Relacionar os seres viventes de Apocalipse aos de Ezequiel.",
@@ -685,7 +685,7 @@
       "feedbackWrong": {
         "true": "O texto não fala de desordem: relâmpagos e trovões saem do trono onde alguém reina."
       },
-      "hint": "Veja de onde saem os relâmpagos, as vozes e os trovões.",
+      "hint": "Note as tochas dos Espíritos no meio das descargas.",
       "learningObjective": "Interpretar os sinais do trono como presença de quem reina.",
       "evidence": [
         "Apocalipse 4:5"
@@ -706,24 +706,24 @@
       "options": [
         {
           "id": "a",
-          "text": "arco-íris"
-        },
-        {
-          "id": "b",
           "text": "pedra de jaspe"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esmeralda"
+        },
+        {
+          "id": "c",
+          "text": "arco-íris"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aquele que estava sentado era semelhante a uma pedra de jaspe e sárdio",
       "feedbackCorrect": "João usa imagens de pedras preciosas, não de um rosto, para descrever Aquele que reina.",
       "feedbackWrong": {
-        "a": "O arco-íris está ao redor do trono, não descreve Aquele que está sentado.",
-        "c": "A esmeralda descreve o arco-íris ao redor do trono."
+        "b": "A esmeralda descreve o arco-íris ao redor do trono.",
+        "c": "O arco-íris está ao redor do trono, não descreve Aquele que está sentado."
       },
       "hint": "Procure a imagem ligada a quem está sentado, não ao que está ao redor.",
       "learningObjective": "Sustentar com o texto como Aquele que reina é descrito.",
@@ -746,29 +746,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O céu mostra uma terra sem governo, entregue ao acaso"
-        },
-        {
-          "id": "b",
-          "text": "João sobe por mérito próprio e vê o trono"
-        },
-        {
-          "id": "c",
           "text": "O céu aberto revela quem governa: há um trono e alguém assentado"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O céu mostra uma terra sem governo, entregue ao acaso"
+        },
+        {
+          "id": "c",
           "text": "A visão é só um lugar imaginado, sem relação com o que virá"
+        },
+        {
+          "id": "d",
+          "text": "João sobe por mérito próprio e vê o trono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vi um trono posto no céu, e alguém estava sentado sobre o trono",
       "feedbackCorrect": "O que João vê primeiro é um trono ocupado: o céu revela quem governa.",
       "feedbackWrong": {
-        "a": "O texto mostra um trono e alguém sentado: há governo.",
-        "b": "A voz o chama, e ele é arrebatado em espírito; não sobe por mérito.",
-        "d": "A voz promete mostrar o que deve acontecer depois destas coisas."
+        "b": "O texto mostra um trono e alguém sentado: há governo.",
+        "c": "A voz promete mostrar o que deve acontecer depois destas coisas.",
+        "d": "A voz o chama, e ele é arrebatado em espírito; não sobe por mérito."
       },
       "hint": "Compare cada opção com o que João vê no versículo 2.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a visão.",
@@ -886,7 +886,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Condenação de um rei"
+          "text": "Construção de um templo"
         },
         {
           "id": "b",
@@ -894,7 +894,7 @@
         },
         {
           "id": "c",
-          "text": "Construção de um templo"
+          "text": "Condenação de um rei"
         }
       ],
       "correctOptionId": "b",
@@ -902,8 +902,8 @@
       "evidenceSpan": "Santo, Santo, Santo é o Senhor Deus",
       "feedbackCorrect": "O mesmo canto de santidade ecoa em Isaías e diante do trono em Apocalipse.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois textos trata da condenação de um rei.",
-        "c": "A ponte não é a construção de um templo, e sim o canto de santidade."
+        "a": "A ponte não é a construção de um templo, e sim o canto de santidade.",
+        "c": "Nenhum dos dois textos trata da condenação de um rei."
       },
       "hint": "Compare o canto dos seres nos dois trechos.",
       "learningObjective": "Ligar o canto de Apocalipse à visão de Isaías.",

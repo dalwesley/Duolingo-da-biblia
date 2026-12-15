@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "leviatã"
-        },
-        {
-          "id": "b",
           "text": "anzol"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "corda"
+        },
+        {
+          "id": "c",
+          "text": "leviatã"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "capturar o leviatã",
       "feedbackCorrect": "A criatura é o leviatã.",
       "feedbackWrong": {
-        "b": "Anzol é o instrumento da pergunta.",
-        "c": "Corda aparece na segunda pergunta."
+        "a": "Anzol é o instrumento da pergunta.",
+        "b": "Corda aparece na segunda pergunta."
       },
       "hint": "Veja o objeto de capturar.",
       "learningObjective": "Identificar a criatura.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "É de Jó"
+          "text": "É do leviatã"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "É do leviatã"
+          "text": "É de Jó"
         }
       ],
       "correctOptionId": "a",
@@ -265,11 +265,11 @@
       "evidenceSpan": "o que está debaixo de todos os céus é meu",
       "feedbackCorrect": "Deus declara: é meu.",
       "feedbackWrong": {
-        "b": "O texto não atribui a Jó.",
+        "b": "O leviatã é criatura, não dono dos céus.",
         "c": "Comerciantes aparecem em 41:6.",
-        "d": "O leviatã é criatura, não dono dos céus."
+        "d": "O texto não atribui a Jó."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare na declaração de posse no fecho da pergunta.",
       "learningObjective": "Observar o domínio de Deus.",
       "evidence": [
         "Jó 41:11"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "acordo"
+          "text": "arpões"
         },
         {
           "id": "b",
-          "text": "anzol"
+          "text": "acordo"
         },
         {
           "id": "c",
-          "text": "arpões"
+          "text": "anzol"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Fará ele um acordo contigo?",
       "feedbackCorrect": "A palavra da pergunta é acordo.",
       "feedbackWrong": {
-        "b": "Anzol está em 41:1.",
-        "c": "Arpões estão em 41:7."
+        "a": "Arpões estão em 41:7.",
+        "c": "Anzol está em 41:1."
       },
       "hint": "Veja o objeto da primeira pergunta.",
       "learningObjective": "Lembrar o pacto impossível.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "audacioso"
         },
         {
           "id": "b",
-          "text": "Nenhum"
+          "text": "pois"
         },
         {
           "id": "c",
-          "text": "audacioso"
+          "text": "Nenhum"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quem, pois, é aquele",
       "feedbackCorrect": "Pois liga a impossibilidade de despertar o leviatã ao desafio diante de Deus.",
       "feedbackWrong": {
-        "b": "Nenhum abre a frase sobre o leviatã.",
-        "c": "Audacioso descreve quem não há."
+        "a": "Audacioso descreve quem não há.",
+        "c": "Nenhum abre a frase sobre o leviatã."
       },
       "hint": "Procure a palavra entre vírgulas.",
       "learningObjective": "Reconhecer o marcador.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Leva do indomável à conclusão: quem se ergue diante de Deus?"
-        },
-        {
-          "id": "b",
-          "text": "Nega que o leviatã seja difícil de capturar"
-        },
-        {
-          "id": "c",
           "text": "Afirma que Jó já fez acordo com o leviatã"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Diz que Deus deve retribuir o que Jó deu"
+        },
+        {
+          "id": "c",
+          "text": "Liga o indomável a quem se ergue ante Deus"
+        },
+        {
+          "id": "d",
+          "text": "Nega que o leviatã seja difícil de capturar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem, pois, é aquele que pode se erguer diante de mim?",
       "feedbackCorrect": "Do anzol ao trono: a criatura aponta para Deus.",
       "feedbackWrong": {
-        "b": "As perguntas mostram a impossibilidade.",
-        "c": "41:4 pergunta se fará acordo.",
-        "d": "41:11 nega que alguém tenha dado primeiro."
+        "a": "41:4 pergunta se fará acordo.",
+        "b": "41:11 nega que alguém tenha dado primeiro.",
+        "d": "As perguntas mostram a impossibilidade."
       },
       "hint": "Leia o salto de 41:10.",
       "learningObjective": "Relacionar criatura e Criador.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela captura; o domínio fecha."
       },
-      "hint": "Pense: captura → peleja → domínio.",
+      "hint": "Siga as perguntas impossíveis e a quem elas acabam apontando.",
       "learningObjective": "Compreender a estrutura.",
       "evidence": [
         "Jó 41:1–11"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "meu"
+          "text": "nosso"
         },
         {
           "id": "b",
-          "text": "teu"
+          "text": "meu"
         },
         {
           "id": "c",
-          "text": "nosso"
+          "text": "teu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o que está debaixo de todos os céus é meu",
       "feedbackCorrect": "A palavra do domínio é meu.",
       "feedbackWrong": {
-        "b": "O texto não diz teu.",
-        "c": "O texto não diz nosso."
+        "a": "O texto não diz nosso.",
+        "c": "O texto não diz teu."
       },
       "hint": "Veja o fim da frase.",
       "learningObjective": "Lembrar a declaração de domínio.",
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "Lista de tributos"
+          "text": "Construção de muros"
         },
         {
           "id": "c",
-          "text": "Construção de muros"
+          "text": "Lista de tributos"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "Quem primeiro me deu algo",
       "feedbackCorrect": "Nos dois textos, ninguém coloca Deus em dívida.",
       "feedbackWrong": {
-        "b": "Não há lista de tributos.",
-        "c": "Não se fala de muros."
+        "b": "Não se fala de muros.",
+        "c": "Não há lista de tributos."
       },
       "hint": "Compare a pergunta sobre dar primeiro.",
       "learningObjective": "Relacionar Jó a Romanos.",
@@ -731,7 +731,7 @@
         "b": "Isso é a pergunta sobre dívida.",
         "c": "Isso completa a pergunta, não a declaração."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare na declaração de posse que fecha a pergunta.",
       "learningObjective": "Sustentar a leitura do domínio.",
       "evidence": [
         "Jó 41:11"
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Se não dominamos a criação, não chamamos Deus a depor"
+          "text": "Qualquer audacioso desperta o leviatã"
         },
         {
           "id": "b",
-          "text": "Jó domestica o leviatã e julga a Deus"
-        },
-        {
-          "id": "c",
           "text": "Deus deve retribuir o que o homem deu primeiro"
         },
         {
+          "id": "c",
+          "text": "Jó domestica o leviatã e julga a Deus"
+        },
+        {
           "id": "d",
-          "text": "Qualquer audacioso desperta o leviatã"
+          "text": "Se não dominamos a criação, não chamamos Deus a depor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "quem, pois, é aquele que pode se erguer diante de mim?",
       "feedbackCorrect": "Do indomável ao domínio de Deus: essa é a leitura.",
       "feedbackWrong": {
-        "b": "As perguntas esperam o não.",
-        "c": "41:11 nega essa dívida.",
-        "d": "41:10 diz que nenhum há tão audacioso."
+        "a": "41:10 diz que nenhum há tão audacioso.",
+        "b": "41:11 nega essa dívida.",
+        "c": "As perguntas esperam o não."
       },
       "hint": "Una 41:1 e 41:10–11.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece por Jó; o Salmo fecha."
       },
-      "hint": "Siga: domínio → Romanos → Salmo.",
+      "hint": "Siga a mesma confissão de posse em vozes de épocas distintas.",
       "learningObjective": "Ver o fio do domínio.",
       "evidence": [
         "Jó 41:11",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "anzol"
+          "text": "cavalo"
         },
         {
           "id": "b",
-          "text": "cavalo"
+          "text": "anzol"
         },
         {
           "id": "c",
           "text": "águia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com anzol, capturar o leviatã",
       "feedbackCorrect": "O instrumento da pergunta é anzol.",
       "feedbackWrong": {
-        "b": "Cavalo está em outra cena.",
+        "a": "Cavalo está em outra cena.",
         "c": "Águia está em outra cena."
       },
       "hint": "Veja o instrumento da primeira pergunta.",
@@ -896,11 +896,11 @@
         },
         {
           "id": "b",
-          "text": "Lista de portas"
+          "text": "Cântico sem palavras"
         },
         {
           "id": "c",
-          "text": "Cântico sem palavras"
+          "text": "Lista de portas"
         }
       ],
       "correctOptionId": "a",
@@ -908,8 +908,8 @@
       "evidenceSpan": "o que está debaixo de todos os céus é meu",
       "feedbackCorrect": "Nos dois textos, tudo pertence a Deus.",
       "feedbackWrong": {
-        "b": "Não há lista de portas.",
-        "c": "Não se fala de cântico sem palavras."
+        "b": "Não se fala de cântico sem palavras.",
+        "c": "Não há lista de portas."
       },
       "hint": "Compare a declaração de domínio.",
       "learningObjective": "Ligar Jó ao Salmo.",

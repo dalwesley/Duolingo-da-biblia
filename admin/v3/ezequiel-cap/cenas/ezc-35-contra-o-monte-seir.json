@@ -195,24 +195,24 @@
       "options": [
         {
           "id": "a",
-          "text": "monte Seir"
+          "text": "minha mão"
         },
         {
           "id": "b",
-          "text": "desolação"
+          "text": "monte Seir"
         },
         {
           "id": "c",
-          "text": "minha mão"
+          "text": "desolação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que estou contra ti, ó monte Seir",
       "feedbackCorrect": "O alvo é o monte Seir.",
       "feedbackWrong": {
-        "b": "É o resultado.",
-        "c": "É o instrumento."
+        "a": "É o instrumento.",
+        "c": "É o resultado."
       },
       "hint": "Procure o vocativo.",
       "learningObjective": "Identificar o alvo.",
@@ -235,7 +235,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Desolação perpétua"
+          "text": "Porto seguro"
         },
         {
           "id": "b",
@@ -247,19 +247,19 @@
         },
         {
           "id": "d",
-          "text": "Porto seguro"
+          "text": "Desolação perpétua"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Farei de você uma desolação perpétua",
       "feedbackCorrect": "A desolação é perpétua.",
       "feedbackWrong": {
+        "a": "Não é porto.",
         "b": "Não é jardim.",
-        "c": "Não é capital.",
-        "d": "Não é porto."
+        "c": "Não é capital."
       },
-      "hint": "Leia o início do versículo.",
+      "hint": "Note o estado sem fim em que a terra será deixada.",
       "learningObjective": "Reconhecer o juízo.",
       "evidence": [
         "Ezequiel 35:9"
@@ -325,26 +325,26 @@
       "options": [
         {
           "id": "a",
-          "text": "inimizade"
-        },
-        {
-          "id": "b",
           "text": "aliança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "festa"
+        },
+        {
+          "id": "c",
+          "text": "inimizade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porquanto manténs inimizade perpétua",
       "feedbackCorrect": "A palavra é inimizade.",
       "feedbackWrong": {
-        "b": "Não é aliança.",
-        "c": "Não é festa."
+        "a": "Não é aliança.",
+        "b": "Não é festa."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note o que se mantém sem prazo e entrega Israel à espada.",
       "learningObjective": "Lembrar o termo.",
       "evidence": [
         "Ezequiel 35:5"
@@ -373,24 +373,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Inimizade e espada"
+          "text": "Rosto favorável"
         },
         {
           "id": "b",
-          "text": "Cidades floridas"
+          "text": "Inimizade e espada"
         },
         {
           "id": "c",
-          "text": "Rosto favorável"
+          "text": "Cidades floridas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porquanto manténs inimizade perpétua e entregaste os filhos de Israel à violência da espada",
       "feedbackCorrect": "A causa resume a cena.",
       "feedbackWrong": {
-        "b": "As cidades ficam desertas.",
-        "c": "O rosto está contra."
+        "a": "O rosto está contra.",
+        "c": "As cidades ficam desertas."
       },
       "hint": "Compare a causa.",
       "learningObjective": "Ligar ao contexto.",
@@ -467,7 +467,7 @@
         "b": "É o instrumento.",
         "c": "É o tempo."
       },
-      "hint": "Procure a abertura.",
+      "hint": "Note a palavra inicial que explica a entrega à espada.",
       "learningObjective": "Tocar o marcador.",
       "evidence": [
         "Ezequiel 35:5"
@@ -488,7 +488,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A inimizade e o sangue trazem a perseguição do sangue"
+          "text": "O sangue é esquecido no juízo"
         },
         {
           "id": "b",
@@ -496,20 +496,20 @@
         },
         {
           "id": "c",
-          "text": "O sangue é esquecido no juízo"
+          "text": "Inimizade gera perseguição de sangue"
         },
         {
           "id": "d",
           "text": "Seir é recompensado por ajudar Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porquanto manténs inimizade perpétua",
       "feedbackCorrect": "Causa → resultado do sangue.",
       "feedbackWrong": {
+        "a": "O sangue persegue.",
         "b": "Não há aliança.",
-        "c": "O sangue persegue.",
         "d": "Ele entregou Israel."
       },
       "hint": "Una causa e resultado.",
@@ -571,35 +571,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Ezequiel 35:6, o ___ te perseguirá.",
-      "prompt": "Em Ezequiel 35:6, o ___ te perseguirá.",
-      "cue": "Em Ezequiel 35:6, o ___ te perseguirá.",
+      "question": "Em Ezequiel 35:6, visto que não ___ o sangue.",
+      "prompt": "Em Ezequiel 35:6, visto que não ___ o sangue.",
+      "cue": "Em Ezequiel 35:6, visto que não ___ o sangue.",
       "verseRef": "Ezequiel 35:6",
       "passageText": "Por isso, vivo eu, diz o SENHOR Deus, que te farei sangrar, e o sangue te perseguirá; porque, visto que não aborreceste o sangue, o sangue te perseguirá.",
-      "template": "Por isso, vivo eu, diz o SENHOR Deus, que te farei sangrar, e o ___ te perseguirá; porque, visto que não aborreceste o sangue, o sangue te perseguirá.",
+      "template": "Por isso, vivo eu, diz o SENHOR Deus, que te farei sangrar, e o sangue te perseguirá; porque, visto que não ___ o sangue, o sangue te perseguirá.",
       "options": [
         {
           "id": "a",
-          "text": "sangue"
+          "text": "aborreceste"
         },
         {
           "id": "b",
-          "text": "trigo"
+          "text": "colheste"
         },
         {
           "id": "c",
-          "text": "vento"
+          "text": "plantaste"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "o sangue te perseguirá",
-      "feedbackCorrect": "A palavra é sangue.",
+      "feedbackCorrect": "A palavra é aborreceste.",
       "feedbackWrong": {
-        "b": "Não é trigo.",
-        "c": "Não é vento."
+        "b": "Não é colheste.",
+        "c": "Não é plantaste."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Note o que Seir não fez diante do sangue.",
       "learningObjective": "Lembrar o termo.",
       "evidence": [
         "Ezequiel 35:6"
@@ -631,11 +631,11 @@
         },
         {
           "id": "b",
-          "text": "Cidades desertas"
+          "text": "Mão estendida"
         },
         {
           "id": "c",
-          "text": "Mão estendida"
+          "text": "Cidades desertas"
         }
       ],
       "correctOptionId": "a",
@@ -643,8 +643,8 @@
       "evidenceSpan": "entregaste os filhos de Israel à violência da espada",
       "feedbackCorrect": "Nos dois, Edom/Seir fere Jacó.",
       "feedbackWrong": {
-        "b": "É o resultado local.",
-        "c": "É o gesto do juízo."
+        "b": "É o gesto do juízo.",
+        "c": "É o resultado local."
       },
       "hint": "Compare a violência.",
       "learningObjective": "Relacionar a Obadias.",
@@ -702,24 +702,24 @@
       "options": [
         {
           "id": "a",
-          "text": "desolação perpétua"
+          "text": "o Senhor"
         },
         {
           "id": "b",
-          "text": "suas cidades"
+          "text": "desolação perpétua"
         },
         {
           "id": "c",
-          "text": "o Senhor"
+          "text": "suas cidades"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Farei de você uma desolação perpétua",
       "feedbackCorrect": "A desolação é perpétua.",
       "feedbackWrong": {
-        "b": "É o objeto.",
-        "c": "É quem fala."
+        "a": "É quem fala.",
+        "c": "É o objeto."
       },
       "hint": "Procure a duração.",
       "learningObjective": "Tocar a duração.",
@@ -742,19 +742,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Inimizade e sangue trazem desolação perpétua"
+          "text": "A inimizade traz desolação"
         },
         {
           "id": "b",
-          "text": "Seir é inocente na calamidade"
-        },
-        {
-          "id": "c",
           "text": "A inimizade foi passageira"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O sangue não volta contra Seir"
+        },
+        {
+          "id": "d",
+          "text": "Seir é inocente na calamidade"
         }
       ],
       "correctOptionId": "a",
@@ -762,9 +762,9 @@
       "evidenceSpan": "Porquanto manténs inimizade perpétua",
       "feedbackCorrect": "Causa → sangue → desolação.",
       "feedbackWrong": {
-        "b": "Ele entregou Israel.",
-        "c": "É perpétua.",
-        "d": "O sangue persegue."
+        "b": "É perpétua.",
+        "c": "O sangue persegue.",
+        "d": "Ele entregou Israel."
       },
       "hint": "Una causa e juízo.",
       "learningObjective": "Escolher a interpretação.",
@@ -834,7 +834,7 @@
       "options": [
         {
           "id": "a",
-          "text": "desolação"
+          "text": "trono"
         },
         {
           "id": "b",
@@ -842,18 +842,18 @@
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "desolação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "te tornarei em desolação e espanto",
       "feedbackCorrect": "A palavra é desolação.",
       "feedbackWrong": {
-        "b": "Não é vinha.",
-        "c": "Não é trono."
+        "a": "Não é trono.",
+        "b": "Não é vinha."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note em que o monte será transformado, junto com o espanto.",
       "learningObjective": "Lembrar o termo.",
       "evidence": [
         "Ezequiel 35:3"

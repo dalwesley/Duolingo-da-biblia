@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Regar a vinha"
+          "text": "Construir o muro"
         },
         {
           "id": "b",
-          "text": "Comprar a casa"
+          "text": "Regar a vinha"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Construir o muro"
+          "text": "Comprar a casa"
         }
       ],
       "correctOptionId": "c",
@@ -265,9 +265,9 @@
       "evidenceSpan": "As muitas águas não poderiam apagar esse amor",
       "feedbackCorrect": "As águas não apagam esse amor.",
       "feedbackWrong": {
-        "a": "O tema é apagar o amor.",
-        "b": "Bens da casa são desprezados como preço.",
-        "d": "Muro aparece depois."
+        "a": "Muro aparece depois.",
+        "b": "O tema é apagar o amor.",
+        "d": "Bens da casa são desprezados como preço."
       },
       "hint": "Leia o verbo após águas.",
       "learningObjective": "Reconhecer o amor inapagável.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por Sou um muro; confiança fecha."
       },
-      "hint": "Siga muro → torres → confiança.",
+      "hint": "Note o muro e as torres na confiança do amado.",
       "learningObjective": "Seguir a ordem da declaração.",
       "evidence": [
         "Cantares 8:10"
@@ -382,24 +382,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Guarda e ainda deseja"
-        },
-        {
-          "id": "b",
           "text": "Fecha-se sem pedido"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vende a vinha inteira"
+        },
+        {
+          "id": "c",
+          "text": "Guarda e ainda deseja"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vem depressa, meu amado",
       "feedbackCorrect": "Muro e vinha convivem com o Vem depressa.",
       "feedbackWrong": {
-        "b": "Há pedido de voz e vinda.",
-        "c": "A vinha está ao seu dispor."
+        "a": "Há pedido de voz e vinda.",
+        "b": "A vinha está ao seu dispor."
       },
       "hint": "Una muro e Vem.",
       "learningObjective": "Ligar o contexto à maturidade desejante.",
@@ -501,7 +501,7 @@
         },
         {
           "id": "b",
-          "text": "Saber de si e guardar não apaga o desejo da presença"
+          "text": "Saber de si não apaga o desejo"
         },
         {
           "id": "c",
@@ -565,7 +565,7 @@
       "feedbackWrong": {
         "default": "Comece pelas águas; o Vem fecha."
       },
-      "hint": "Siga amor → muro → vem.",
+      "hint": "Repare no amor firme e no muro que ainda pede a voz.",
       "learningObjective": "Ordenar a estrutura da cena.",
       "evidence": [
         "Cantares 8:7–14"
@@ -587,11 +587,11 @@
       "options": [
         {
           "id": "a",
-          "text": "guardas"
+          "text": "rainhas"
         },
         {
           "id": "b",
-          "text": "rainhas"
+          "text": "guardas"
         },
         {
           "id": "c",
@@ -603,10 +603,10 @@
       "evidenceSpan": "confiança do meu amado",
       "feedbackCorrect": "Digna da confiança do amado.",
       "feedbackWrong": {
-        "a": "Guardas não estão neste versículo.",
-        "b": "Rainhas não estão neste versículo."
+        "a": "Rainhas não estão neste versículo.",
+        "b": "Guardas não estão neste versículo."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Note a quem pertence a confiança junto das torres.",
       "learningObjective": "Lembrar a confiança do amado.",
       "evidence": [
         "Cantares 8:10"
@@ -639,20 +639,20 @@
         },
         {
           "id": "b",
-          "text": "Nada separa do amor"
+          "text": "O amor se compra fácil"
         },
         {
           "id": "c",
-          "text": "O amor se compra fácil"
+          "text": "Nada separa do amor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não poderiam apagar esse amor",
       "feedbackCorrect": "Os dois textos afirmam um amor que não se apaga.",
       "feedbackWrong": {
         "a": "As águas não apagam.",
-        "c": "Bens seriam desprezados."
+        "b": "Bens seriam desprezados."
       },
       "hint": "Compare a inapagabilidade.",
       "learningObjective": "Ligar o amor a Romanos 8.",
@@ -690,7 +690,7 @@
       "feedbackWrong": {
         "true": "O texto termina com desejo da presença."
       },
-      "hint": "Veja 8:13–14.",
+      "hint": "Repare no pedido da voz e na vinda ainda desejada.",
       "learningObjective": "Rejeitar a leitura sem desejo.",
       "evidence": [
         "Cantares 8:13–14"
@@ -730,7 +730,7 @@
         "b": "Rios falam de afogar.",
         "c": "Águas falam de apagar, não de comprar."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note como o texto trata quem tenta comprar o amor.",
       "learningObjective": "Sustentar que o amor não se compra.",
       "evidence": [
         "Cantares 8:7"
@@ -751,29 +751,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sabe de si, guarda o precioso e ainda deseja a presença"
-        },
-        {
-          "id": "b",
-          "text": "Deixa as águas apagarem o amor"
-        },
-        {
-          "id": "c",
           "text": "Vende a vinha e cala a voz"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Sabe de si e ainda deseja a presença"
+        },
+        {
+          "id": "c",
           "text": "Fecha-se e nunca mais pede vem"
+        },
+        {
+          "id": "d",
+          "text": "Deixa as águas apagarem o amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Sou um muro",
       "feedbackCorrect": "Muro, vinha e Vem sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "As águas não apagam.",
-        "c": "A vinha está ao dispor.",
-        "d": "Há Vem depressa."
+        "a": "A vinha está ao dispor.",
+        "c": "Há Vem depressa.",
+        "d": "As águas não apagam."
       },
       "hint": "Una muro, vinha e Vem.",
       "learningObjective": "Escolher a interpretação da maturidade.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece pelo amor; o Vem fecha."
       },
-      "hint": "Siga amor → muro → vem.",
+      "hint": "Note o amor que não se compra e o muro que ainda chama.",
       "learningObjective": "Ver o encadeamento da cena.",
       "evidence": [
         "Cantares 8:7–14"
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cedro"
-        },
-        {
-          "id": "b",
           "text": "ouro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "prata"
+        },
+        {
+          "id": "c",
+          "text": "cedro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma torre de prata",
       "feedbackCorrect": "Sobre o muro, construiriam uma torre de prata.",
       "feedbackWrong": {
-        "a": "\"Cedro\" aparece nas tábuas da porta, não na torre do muro.",
-        "b": "\"Ouro\" não é o material nomeado em 8:9."
+        "a": "\"Ouro\" não é o material nomeado em 8:9.",
+        "c": "\"Cedro\" aparece nas tábuas da porta, não na torre do muro."
       },
       "hint": "Veja o material da torre sobre o muro.",
       "learningObjective": "Lembrar a torre de prata.",
@@ -893,20 +893,20 @@
         },
         {
           "id": "b",
-          "text": "Espírito e noiva dizem vem"
+          "text": "O desejo se apaga no fim"
         },
         {
           "id": "c",
-          "text": "O desejo se apaga no fim"
+          "text": "Espírito e noiva dizem vem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Vem depressa, meu amado",
       "feedbackCorrect": "Nos dois textos a voz amada diz vem.",
       "feedbackWrong": {
         "a": "Há pedido explícito.",
-        "c": "O desejo permanece."
+        "b": "O desejo permanece."
       },
       "hint": "Compare o vem nos dois textos.",
       "learningObjective": "Ligar o vem a Apocalipse 22.",

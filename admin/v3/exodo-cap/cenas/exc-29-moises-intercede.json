@@ -197,11 +197,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés"
+          "text": "visto"
         },
         {
           "id": "b",
-          "text": "visto"
+          "text": "Moisés"
         },
         {
           "id": "c",
@@ -213,10 +213,10 @@
       "evidenceSpan": "um povo de dura cerviz",
       "feedbackCorrect": "O povo é chamado de dura cerviz.",
       "feedbackWrong": {
-        "a": "Moisés ouve; a descrição é dura cerviz.",
-        "b": "Visto introduz; a descrição é dura cerviz."
+        "a": "Visto introduz; a descrição é dura cerviz.",
+        "b": "Moisés ouve; a descrição é dura cerviz."
       },
-      "hint": "A frase é \"povo de ___ ___\".",
+      "hint": "Repare no juízo do Senhor sobre o caráter desse povo.",
       "learningObjective": "Identificar a descrição do povo.",
       "evidence": [
         "Êxodo 32:9"
@@ -241,24 +241,24 @@
         },
         {
           "id": "b",
-          "text": "Se arrependeu do mal anunciado ao povo"
+          "text": "Fez de Moisés rei do Egito"
         },
         {
           "id": "c",
-          "text": "Fez de Moisés rei do Egito"
+          "text": "Se arrependeu do mal anunciado ao povo"
         },
         {
           "id": "d",
           "text": "Ignorou a súplica de Moisés"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor se arrependeu do mal",
       "feedbackCorrect": "O Senhor se arrependeu do mal que havia afirmado.",
       "feedbackWrong": {
         "a": "Ele se arrependeu do mal.",
-        "c": "Não há esse reinado.",
+        "b": "Não há esse reinado.",
         "d": "A súplica é seguida do arrependimento."
       },
       "hint": "Leia o verbo principal do versículo.",
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "calou"
+          "text": "fugiu"
         },
         {
           "id": "b",
-          "text": "suplicou"
+          "text": "calou"
         },
         {
           "id": "c",
-          "text": "fugiu"
+          "text": "suplicou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Moisés, então, suplicou ao Senhor",
       "feedbackCorrect": "Moisés suplicou ao Senhor, seu Deus.",
       "feedbackWrong": {
-        "a": "Ele falou em súplica.",
-        "c": "Ele não fugiu; suplicou."
+        "a": "Ele não fugiu; suplicou.",
+        "b": "Ele falou em súplica."
       },
       "hint": "O verbo depois de \"Moisés, então\".",
       "learningObjective": "Lembrar a ação de Moisés.",
@@ -375,23 +375,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Intercessão muda o anúncio"
+          "text": "Oração sem efeito"
         },
         {
           "id": "b",
-          "text": "Oração sem efeito"
+          "text": "Intercessão muda o anúncio"
         },
         {
           "id": "c",
           "text": "Bezerro aprovado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor se arrependeu do mal",
       "feedbackCorrect": "Após a intercessão, o Senhor se arrepende do mal.",
       "feedbackWrong": {
-        "b": "O texto mostra efeito da súplica.",
+        "a": "O texto mostra efeito da súplica.",
         "c": "O bezerro é corrupção, não aprovação."
       },
       "hint": "Compare a súplica e o resultado.",
@@ -451,24 +451,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mal"
-        },
-        {
-          "id": "b",
           "text": "Então"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "povo"
+        },
+        {
+          "id": "c",
+          "text": "mal"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, o Senhor se arrependeu",
       "feedbackCorrect": "\"Então\" introduz o resultado da intercessão.",
       "feedbackWrong": {
-        "a": "Mal é o objeto; o marcador é Então.",
-        "c": "Povo recebe; o marcador é Então."
+        "b": "Povo recebe; o marcador é Então.",
+        "c": "Mal é o objeto; o marcador é Então."
       },
       "hint": "A primeira palavra do versículo.",
       "learningObjective": "Tocar o marcador de resultado.",
@@ -491,29 +491,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés nega que haja terra prometida"
+          "text": "Pede que Deus lembre o juramento aos pais"
         },
         {
           "id": "b",
-          "text": "Moisés pede que Deus se lembre do juramento aos patriarcas"
-        },
-        {
-          "id": "c",
           "text": "Moisés pede que Deus esqueça Abraão"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Moisés troca Israel por outra nação sem orar"
+        },
+        {
+          "id": "d",
+          "text": "Moisés nega que haja terra prometida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Lembra-te de Abraão, de Isaque e de Israel",
       "feedbackCorrect": "A intercessão se apoia no juramento aos patriarcas.",
       "feedbackWrong": {
-        "a": "Ele cita a terra prometida.",
-        "c": "Ele pede lembrança, não esquecimento.",
-        "d": "Ele intercede, não troca sem orar."
+        "b": "Ele pede lembrança, não esquecimento.",
+        "c": "Ele intercede, não troca sem orar.",
+        "d": "Ele cita a terra prometida."
       },
       "hint": "Veja o verbo \"Lembra-te\".",
       "learningObjective": "Relacionar súplica e promessa.",
@@ -581,24 +581,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esquece"
-        },
-        {
-          "id": "b",
           "text": "Lembra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Castiga"
+        },
+        {
+          "id": "c",
+          "text": "Esquece"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Lembra-te de Abraão",
       "feedbackCorrect": "Moisés pede: Lembra-te de Abraão.",
       "feedbackWrong": {
-        "a": "Não é Esquece.",
-        "c": "O verbo é Lembra."
+        "b": "O verbo é Lembra.",
+        "c": "Não é Esquece."
       },
       "hint": "O primeiro verbo do versículo.",
       "learningObjective": "Lembrar o apelo da promessa.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Moisés intercede e desvia"
+          "text": "Bezerro é abençoado"
         },
         {
           "id": "b",
-          "text": "Israel vence o Egito"
+          "text": "Moisés intercede e desvia"
         },
         {
           "id": "c",
-          "text": "Bezerro é abençoado"
+          "text": "Israel vence o Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor se arrependeu do mal",
       "feedbackCorrect": "O salmo resume: Moisés intercedeu e desviou a indignação.",
       "feedbackWrong": {
-        "b": "O elo é a intercessão.",
-        "c": "O bezerro não é abençoado."
+        "a": "O bezerro não é abençoado.",
+        "c": "O elo é a intercessão."
       },
       "hint": "O que Moisés faz diante da ira?",
       "learningObjective": "Relacionar Êxodo e o salmo.",
@@ -725,7 +725,7 @@
         "a": "Povo é quem recebe; o verbo é arrependeu.",
         "b": "Afirmado é o anúncio anterior."
       },
-      "hint": "O que o Senhor fez?",
+      "hint": "Repare na reação do Senhor ao mal que havia afirmado.",
       "learningObjective": "Sustentar a resposta divina no texto.",
       "evidence": [
         "Êxodo 32:14"
@@ -746,11 +746,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele intercede pelo povo apelando à promessa"
+          "text": "Ele celebra o bezerro com o povo"
         },
         {
           "id": "b",
-          "text": "Ele celebra o bezerro com o povo"
+          "text": "Ele intercede pelo povo apelando à promessa"
         },
         {
           "id": "c",
@@ -761,12 +761,12 @@
           "text": "Ele aceita destruir Israel sem orar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Moisés, então, suplicou ao Senhor",
       "feedbackCorrect": "A cena mostra intercessão fiel, não omissão.",
       "feedbackWrong": {
-        "b": "Ele não celebra o bezerro aqui.",
+        "a": "Ele não celebra o bezerro aqui.",
         "c": "Ele reconhece a crise e ora.",
         "d": "Ele ora contra a destruição."
       },
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece pela súplica; o salmo vem por último."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "A súplica lembra a promessa; Deus recua, e o salmo guarda essa prece.",
       "learningObjective": "Ver o fio da intercessão na Escritura.",
       "evidence": [
         "Êxodo 32:11",
@@ -843,20 +843,20 @@
         },
         {
           "id": "b",
-          "text": "bezerro"
+          "text": "templo"
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "bezerro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fizeram para si um bezerro de fundição",
       "feedbackCorrect": "Fizeram um bezerro de fundição.",
       "feedbackWrong": {
         "a": "O objeto nomeado é bezerro.",
-        "c": "Não é templo neste versículo."
+        "b": "Não é templo neste versículo."
       },
       "hint": "O ídolo de fundição.",
       "learningObjective": "Lembrar o termo da idolatria.",

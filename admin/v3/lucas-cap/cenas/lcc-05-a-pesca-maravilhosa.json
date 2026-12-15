@@ -249,11 +249,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ir para o largo e lançar as redes para pescar"
+          "text": "Afastar o barco só um pouco da praia"
         },
         {
           "id": "b",
-          "text": "Afastar o barco só um pouco da praia"
+          "text": "Continuar na praia lavando as redes"
         },
         {
           "id": "c",
@@ -261,17 +261,17 @@
         },
         {
           "id": "d",
-          "text": "Continuar na praia lavando as redes"
+          "text": "Ir para o largo e lançar as redes para pescar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Vá para o largo e lance suas redes para pescar",
       "feedbackCorrect": "Jesus manda Simão ir para o largo e lançar as redes para pescar.",
       "feedbackWrong": {
-        "b": "Afastar um pouco da praia foi o pedido para ensinar. A ordem seguinte é ir para o largo.",
-        "c": "Quem ensinava do barco era Jesus. A ordem a Simão é ir pescar.",
-        "d": "Lavar as redes é a cena anterior. A ordem agora é lançar as redes no largo."
+        "a": "Afastar um pouco da praia foi o pedido para ensinar. A ordem seguinte é ir para o largo.",
+        "b": "Lavar as redes é a cena anterior. A ordem agora é lançar as redes no largo.",
+        "c": "Quem ensinava do barco era Jesus. A ordem a Simão é ir pescar."
       },
       "hint": "Leia a ordem que Jesus dá a Simão no fim do ensino.",
       "learningObjective": "Identificar a ordem de Jesus para Simão lançar as redes no largo.",
@@ -343,11 +343,11 @@
         },
         {
           "id": "b",
-          "text": "força"
+          "text": "sorte"
         },
         {
           "id": "c",
-          "text": "sorte"
+          "text": "força"
         }
       ],
       "correctOptionId": "a",
@@ -355,8 +355,8 @@
       "evidenceSpan": "sob tua palavra lançarei a rede",
       "feedbackCorrect": "Simão lança a rede sob a palavra de Jesus, depois da noite sem peixe.",
       "feedbackWrong": {
-        "b": "A noite de esforço ficou vazia. Simão apoia o lançar na palavra.",
-        "c": "Sorte não entra na fala. A base que Simão nomeia é a palavra."
+        "b": "Sorte não entra na fala. A base que Simão nomeia é a palavra.",
+        "c": "A noite de esforço ficou vazia. Simão apoia o lançar na palavra."
       },
       "hint": "Olhe o termo que vem logo depois de sob tua.",
       "learningObjective": "Lembrar a base concreta sobre a qual Simão lança a rede.",
@@ -387,24 +387,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cansaço que impede o passo"
+          "text": "Obediência à palavra dita"
         },
         {
           "id": "b",
-          "text": "Confiança na noite longa"
+          "text": "Cansaço que impede o passo"
         },
         {
           "id": "c",
-          "text": "Obediência à palavra dita"
+          "text": "Confiança na noite longa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sob tua palavra lançarei a rede",
       "feedbackCorrect": "A noite ficou vazia. Simão lança a rede sob a palavra de Jesus.",
       "feedbackWrong": {
-        "a": "O cansaço da noite fica no relato. Ele ainda assim lança a rede.",
-        "b": "A noite é o relato do que falhou. O lançar se apoia na palavra."
+        "b": "O cansaço da noite fica no relato. Ele ainda assim lança a rede.",
+        "c": "A noite é o relato do que falhou. O lançar se apoia na palavra."
       },
       "hint": "Veja em nome de que Simão decide lançar a rede.",
       "learningObjective": "Ligar a fala de Simão ao fato de ele agir pela palavra de Jesus.",
@@ -462,7 +462,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mestre"
+          "text": "mas"
         },
         {
           "id": "b",
@@ -470,16 +470,16 @@
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "Mestre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nada apanhamos, mas, sob tua palavra",
       "feedbackCorrect": "Mas vira a fala: a noite foi vazia, e ele lançará a rede.",
       "feedbackWrong": {
-        "a": "Mestre é o tratamento que abre a fala.",
-        "b": "Nada descreve o resultado da noite de trabalho."
+        "b": "Nada descreve o resultado da noite de trabalho.",
+        "c": "Mestre é o tratamento que abre a fala."
       },
       "hint": "Procure o termo breve que muda a direção da fala.",
       "learningObjective": "Reconhecer o marcador de contraste na resposta de Simão.",
@@ -506,25 +506,25 @@
         },
         {
           "id": "b",
-          "text": "O outro barco é quem traz os peixes"
+          "text": "Fazer o que foi pedido resulta na grande pesca"
         },
         {
           "id": "c",
-          "text": "Os peixes já enchiam a rede antes do gesto"
+          "text": "O outro barco é quem traz os peixes"
         },
         {
           "id": "d",
-          "text": "Fazer o que foi pedido resulta na grande pesca"
+          "text": "Os peixes já enchiam a rede antes do gesto"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ao fazerem isso, apanharam uma grande quantidade de peixes",
       "feedbackCorrect": "Ao fazerem isso, a rede se enche. O gesto pedido produz a grande pesca.",
       "feedbackWrong": {
         "a": "As redes se rompem pela quantidade apanhada.",
-        "b": "Os companheiros entram depois, para ajudar com a pesca já feita.",
-        "c": "O texto coloca a quantidade depois do gesto de lançar."
+        "c": "Os companheiros entram depois, para ajudar com a pesca já feita.",
+        "d": "O texto coloca a quantidade depois do gesto de lançar."
       },
       "hint": "Leia o que acontece logo depois de fazerem isso.",
       "learningObjective": "Relacionar o lançar da rede com a grande quantidade de peixes.",
@@ -642,23 +642,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Chamado para pescar gente"
+          "text": "Ensino só na beira"
         },
         {
           "id": "b",
-          "text": "Ensino só na beira"
+          "text": "Chamado para pescar gente"
         },
         {
           "id": "c",
           "text": "Sociedade com Zebedeu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você será pescador de homens",
       "feedbackCorrect": "Nos dois textos Jesus chama pescadores para reunir pessoas.",
       "feedbackWrong": {
-        "b": "O ensino na beira abre Lucas 5. O elo entre os textos é o novo ofício.",
+        "a": "O ensino na beira abre Lucas 5. O elo entre os textos é o novo ofício.",
         "c": "Tiago e João aparecem como sócios. O elo é o chamado para pescar gente."
       },
       "hint": "Compare o ofício que Jesus anuncia nos dois textos.",
@@ -718,23 +718,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pescador de homens"
+          "text": "filhos de Zebedeu"
         },
         {
           "id": "b",
-          "text": "filhos de Zebedeu"
+          "text": "pescador de homens"
         },
         {
           "id": "c",
           "text": "Não temas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você será pescador de homens",
       "feedbackCorrect": "Jesus define o novo ofício na frase pescador de homens.",
       "feedbackWrong": {
-        "b": "Tiago e João, filhos de Zebedeu, são os sócios ali presentes.",
+        "a": "Tiago e João, filhos de Zebedeu, são os sócios ali presentes.",
         "c": "Não temas afasta o medo. O ofício vem na frase seguinte."
       },
       "hint": "Olhe o que Jesus diz que Simão será daqui para frente.",
@@ -758,29 +758,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele sente só medo, sem se ver pecador"
-        },
-        {
-          "id": "b",
-          "text": "Ele se reconhece pecador ao ver o que Jesus fez"
-        },
-        {
-          "id": "c",
           "text": "Ele recusa o chamado e manda Jesus embora"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A pesca grande premia o esforço da noite"
+        },
+        {
+          "id": "c",
+          "text": "Ele se reconhece pecador ao ver o que Jesus fez"
+        },
+        {
+          "id": "d",
+          "text": "Ele sente só medo, sem se ver pecador"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois sou pecador",
       "feedbackCorrect": "Ao ver a pesca, Pedro se prostra e declara que é pecador.",
       "feedbackWrong": {
-        "a": "A frase de Pedro afirma que ele é pecador.",
-        "c": "A fala confessa pecado. O pedido de afastamento nasce dessa confissão.",
-        "d": "Simão diz que a noite não deu nada. A quantidade vem sob a palavra."
+        "a": "A fala confessa pecado. O pedido de afastamento nasce dessa confissão.",
+        "b": "Simão diz que a noite não deu nada. A quantidade vem sob a palavra.",
+        "d": "A frase de Pedro afirma que ele é pecador."
       },
       "hint": "Compare cada leitura com a frase final de Pedro.",
       "learningObjective": "Escolher a leitura da reação de Pedro que o versículo sustenta.",
@@ -850,7 +850,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mestre"
+          "text": "pecador"
         },
         {
           "id": "b",
@@ -858,16 +858,16 @@
         },
         {
           "id": "c",
-          "text": "pecador"
+          "text": "mestre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois sou pecador",
       "feedbackCorrect": "Simão se descreve com o termo pecador, aos pés de Jesus.",
       "feedbackWrong": {
-        "a": "Mestre é o nome que Simão dá a Jesus na fala anterior.",
-        "b": "O termo com que Simão se descreve nessa fala é pecador."
+        "b": "O termo com que Simão se descreve nessa fala é pecador.",
+        "c": "Mestre é o nome que Simão dá a Jesus na fala anterior."
       },
       "hint": "Leia como Simão se nomeia na fala.",
       "learningObjective": "Lembrar o termo com que Simão se descreve diante de Jesus.",
@@ -902,20 +902,20 @@
         },
         {
           "id": "b",
-          "text": "A palavra enche a rede"
+          "text": "A noite vazia basta"
         },
         {
           "id": "c",
-          "text": "A noite vazia basta"
+          "text": "A palavra enche a rede"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "apanharam uma grande quantidade de peixes",
       "feedbackCorrect": "Nos dois relatos, a palavra de Jesus enche a rede.",
       "feedbackWrong": {
         "a": "Lavar as redes abre a cena. O elo é a rede que se enche.",
-        "c": "A noite sem peixe é o contraste. A rede se enche quando Jesus fala."
+        "b": "A noite sem peixe é o contraste. A rede se enche quando Jesus fala."
       },
       "hint": "Compare o que ocorre quando a rede é lançada por uma ordem.",
       "learningObjective": "Ligar a pesca de Lucas 5:6 à pesca pela palavra em João 21:6.",

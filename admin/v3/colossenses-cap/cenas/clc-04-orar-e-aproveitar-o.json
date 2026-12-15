@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Andar com sabedoria e aproveitar oportunidades"
+          "text": "Evitar qualquer conversa com eles"
         },
         {
           "id": "b",
-          "text": "Evitar qualquer conversa com eles"
+          "text": "Andar com sabedoria e aproveitar oportunidades"
         },
         {
           "id": "c",
@@ -260,12 +260,12 @@
           "text": "Julgá-los por comida e sábados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Andem com sabedoria em relação aos que estão fora; aproveitem as oportunidades",
       "feedbackCorrect": "Sabedoria e aproveitamento do tempo diante dos de fora.",
       "feedbackWrong": {
-        "b": "O texto manda aproveitar oportunidades, não sumir.",
+        "a": "O texto manda aproveitar oportunidades, não sumir.",
         "c": "Não há essa exigência no versículo.",
         "d": "Isso é o erro combatido no capítulo 2."
       },
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "mel"
+          "text": "vinho"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "mel"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "temperada com sal",
       "feedbackCorrect": "A palavra agradável é temperada com sal.",
       "feedbackWrong": {
-        "b": "O texto diz sal, não mel.",
-        "c": "A palavra é sal."
+        "b": "A palavra é sal.",
+        "c": "O texto diz sal, não mel."
       },
       "hint": "Veja o tempero da palavra.",
       "learningObjective": "Lembrar o tempero da palavra.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Deixar de vigiar"
+          "text": "Orar só em crise"
         },
         {
           "id": "c",
-          "text": "Orar só em crise"
+          "text": "Deixar de vigiar"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Perseverem na oração, vigiando com gratidão",
       "feedbackCorrect": "Perseverar, vigiar e agradecer formam a oração pedida.",
       "feedbackWrong": {
-        "b": "O texto manda vigiar.",
-        "c": "O verbo é perseverar, não orar só na crise."
+        "b": "O verbo é perseverar, não orar só na crise.",
+        "c": "O texto manda vigiar."
       },
       "hint": "Una os três verbos/ideias do versículo.",
       "learningObjective": "Ligar o versículo à oração perseverante.",
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "para que"
+          "text": "também"
         },
         {
           "id": "c",
-          "text": "também"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que Deus nos abra uma porta",
       "feedbackCorrect": "\"Para que\" introduz o alvo da oração.",
       "feedbackWrong": {
         "a": "Descreve a situação de Paulo, não o marcador.",
-        "c": "\"Também\" só amplia o pedido; o propósito é \"para que\"."
+        "b": "\"Também\" só amplia o pedido; o propósito é \"para que\"."
       },
       "hint": "Procure a expressão de finalidade.",
       "learningObjective": "Reconhecer o marcador de propósito.",
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Basta falar duro para calar os de fora"
+          "text": "Só se responde dentro da igreja"
         },
         {
           "id": "b",
-          "text": "Palavra agradável e com sal prepara a resposta certa"
+          "text": "Basta falar duro para calar os de fora"
         },
         {
           "id": "c",
-          "text": "Só se responde dentro da igreja"
+          "text": "Palavra com sal prepara a resposta certa"
         },
         {
           "id": "d",
           "text": "Não é preciso saber responder a ninguém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para saberdes como deveis responder a cada um",
       "feedbackCorrect": "O tempero da palavra visa saber responder a cada um.",
       "feedbackWrong": {
-        "a": "O texto pede palavra agradável, temperada.",
-        "c": "A relação é com os de fora e com cada um.",
+        "a": "A relação é com os de fora e com cada um.",
+        "b": "O texto pede palavra agradável, temperada.",
         "d": "O propósito é saber responder."
       },
       "hint": "Leia a finalidade no fim do versículo.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela oração; a sabedoria com os de fora vem depois."
       },
-      "hint": "Siga: orar → porta → sabedoria.",
+      "hint": "A gratidão pede caminho para falar com quem está fora.",
       "learningObjective": "Compreender o movimento do fechamento.",
       "evidence": [
         "Colossenses 4:2–3"
@@ -607,7 +607,7 @@
         "a": "Não é riquezas; é oportunidades.",
         "c": "A palavra é oportunidades."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "A sabedoria com quem está fora pede esse uso.",
       "learningObjective": "Lembrar o que aproveitar com os de fora.",
       "evidence": [
         "Colossenses 4:5"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Perder o tempo"
+          "text": "Fugir dos de fora"
         },
         {
           "id": "b",
-          "text": "Remir o tempo"
+          "text": "Perder o tempo"
         },
         {
           "id": "c",
-          "text": "Fugir dos de fora"
+          "text": "Remir o tempo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "aproveitem as oportunidades",
       "feedbackCorrect": "Nos dois textos, a sabedoria aproveita/remi o tempo.",
       "feedbackWrong": {
-        "a": "O chamado é aproveitar, não perder.",
-        "c": "Há relação sábia com os de fora, não fuga."
+        "a": "Há relação sábia com os de fora, não fuga.",
+        "b": "O chamado é aproveitar, não perder."
       },
       "hint": "Compare sabedoria e tempo/oportunidade.",
       "learningObjective": "Relacionar remir o tempo em Paulo.",
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Orando também"
+          "text": "mistério de Cristo"
         },
         {
           "id": "b",
-          "text": "mistério de Cristo"
+          "text": "Orando também"
         },
         {
           "id": "c",
           "text": "uma porta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "falar do mistério de Cristo",
       "feedbackCorrect": "O conteúdo da porta aberta é o mistério de Cristo.",
       "feedbackWrong": {
-        "a": "É o início do pedido, não o conteúdo.",
+        "b": "É o início do pedido, não o conteúdo.",
         "c": "A porta é o meio; o conteúdo é o mistério."
       },
       "hint": "Procure o que ele quer falar.",
@@ -752,19 +752,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Depende só de Tíquico, sem oração"
-        },
-        {
-          "id": "b",
           "text": "Anuncia sem clareza e sem tempero"
         },
         {
+          "id": "b",
+          "text": "Só ora em silêncio e evita os de fora"
+        },
+        {
           "id": "c",
-          "text": "Ora, pede porta à palavra e fala com sabedoria aos de fora"
+          "text": "Ora, pede porta e fala com sabedoria fora"
         },
         {
           "id": "d",
-          "text": "Só ora em silêncio e evita os de fora"
+          "text": "Depende só de Tíquico, sem oração"
         }
       ],
       "correctOptionId": "c",
@@ -772,9 +772,9 @@
       "evidenceSpan": "Andem com sabedoria em relação aos que estão fora",
       "feedbackCorrect": "Oração, palavra e sabedoria pública formam o fechamento.",
       "feedbackWrong": {
-        "a": "Tíquico informa; a oração continua central.",
-        "b": "Paulo pede clareza e palavra temperada.",
-        "d": "Há aproveitar oportunidades e responder."
+        "a": "Paulo pede clareza e palavra temperada.",
+        "b": "Há aproveitar oportunidades e responder.",
+        "d": "Tíquico informa; a oração continua central."
       },
       "hint": "Una oração, porta e sabedoria com os de fora.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pela oração; a clareza é o alvo."
       },
-      "hint": "Siga: orar → porta → clareza.",
+      "hint": "O pedido da igreja visa o mistério dito com clareza.",
       "learningObjective": "Ver o encadeamento da intercessão à palavra.",
       "evidence": [
         "Colossenses 4:3–4"
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "império"
-        },
-        {
-          "id": "b",
           "text": "mistério"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "templo"
+        },
+        {
+          "id": "c",
+          "text": "império"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "falar do mistério de Cristo",
       "feedbackCorrect": "O termo que carrega a mensagem é mistério de Cristo.",
       "feedbackWrong": {
-        "a": "A palavra é mistério.",
-        "c": "Não é templo; é mistério."
+        "b": "Não é templo; é mistério.",
+        "c": "A palavra é mistério."
       },
       "hint": "Veja o objeto de \"falar\".",
       "learningObjective": "Lembrar o termo teológico da mensagem.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Calar a palavra"
-        },
-        {
-          "id": "b",
           "text": "Orar pela palavra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Orar só por si"
+        },
+        {
+          "id": "c",
+          "text": "Calar a palavra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Orando também por nós, para que Deus nos abra uma porta",
       "feedbackCorrect": "Nos dois textos, Paulo pede oração para anunciar a palavra.",
       "feedbackWrong": {
-        "a": "O pedido é porta e fala, não silêncio.",
-        "c": "Ele pede oração por nós, pela missão."
+        "b": "Ele pede oração por nós, pela missão.",
+        "c": "O pedido é porta e fala, não silêncio."
       },
       "hint": "Compare o pedido de oração pela proclamação.",
       "learningObjective": "Ligar a intercessão pela palavra em Paulo.",

@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "nas praças"
+          "text": "A sabedoria"
         },
         {
           "id": "b",
-          "text": "A sabedoria"
+          "text": "nas praças"
         },
         {
           "id": "c",
           "text": "alta voz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "A sabedoria clama",
       "feedbackCorrect": "Quem clama é a sabedoria: ela é o sujeito do versículo.",
       "feedbackWrong": {
-        "a": "\"Nas praças\" diz onde ela levanta a voz, não quem clama.",
+        "b": "\"Nas praças\" diz onde ela levanta a voz, não quem clama.",
         "c": "\"Alta voz\" descreve o modo, não quem fala."
       },
       "hint": "Procure o sujeito do verbo clamar.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que fujam das praças"
-        },
-        {
-          "id": "b",
           "text": "Que se voltem para a repreensão dela"
         },
         {
+          "id": "b",
+          "text": "Que fujam das praças"
+        },
+        {
           "id": "c",
-          "text": "Que calem a voz nas ruas"
+          "text": "Que desprezem o conhecimento"
         },
         {
           "id": "d",
-          "text": "Que desprezem o conhecimento"
+          "text": "Que calem a voz nas ruas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Voltai-vos para a minha repreensão",
       "feedbackCorrect": "O convite é claro: voltar-se para a repreensão dela.",
       "feedbackWrong": {
-        "a": "Ela chama nas praças; não manda fugir delas.",
-        "c": "Quem clama é ela; o pedido é voltar-se.",
-        "d": "Ela acusa quem aborrece o conhecimento, não manda desprezá-lo."
+        "b": "Ela chama nas praças; não manda fugir delas.",
+        "c": "Ela acusa quem aborrece o conhecimento, não manda desprezá-lo.",
+        "d": "Quem clama é ela; o pedido é voltar-se."
       },
       "hint": "Leia o primeiro pedido do versículo.",
       "learningObjective": "Observar o convite central da sabedoria.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ansioso"
-        },
-        {
-          "id": "b",
           "text": "seguro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sozinho"
+        },
+        {
+          "id": "c",
+          "text": "ansioso"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "habitará seguro",
       "feedbackCorrect": "Quem ouve habitará seguro, tranquilo e sem temor do mal.",
       "feedbackWrong": {
-        "a": "O texto fala de segurança, não de ansiedade.",
-        "c": "Não diz sozinho; diz seguro e tranquilo."
+        "b": "Não diz sozinho; diz seguro e tranquilo.",
+        "c": "O texto fala de segurança, não de ansiedade."
       },
       "hint": "Palavra que descreve como ele habitará.",
       "learningObjective": "Lembrar o resultado de ouvir a sabedoria.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Chamado público claro"
+          "text": "Silêncio nas praças"
         },
         {
           "id": "c",
-          "text": "Silêncio nas praças"
+          "text": "Chamado público claro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "clama em alta voz nas ruas",
       "feedbackCorrect": "Clamar nas ruas liga o texto ao chamado público e aberto.",
       "feedbackWrong": {
         "a": "O texto a põe nas ruas, não no segredo.",
-        "c": "Ela levanta a voz; não há silêncio."
+        "b": "Ela levanta a voz; não há silêncio."
       },
       "hint": "Pense no lugar onde ela fala.",
       "learningObjective": "Ligar o versículo ao chamado público da cena.",
@@ -477,7 +477,7 @@
         "b": "\"Recusastes\" é o fato; a marca da causa está no início.",
         "c": "\"Mão\" descreve o gesto, não a razão."
       },
-      "hint": "Procure a palavra que abre o versículo.",
+      "hint": "Olhe o que explica o clamor recusado.",
       "learningObjective": "Reconhecer o marcador de causa em 1:24.",
       "evidence": [
         "Provérbios 1:24"
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o resultado de viver dos próprios conselhos"
+          "text": "Diz que o fruto vem sem ligação com as obras"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Diz que o fruto vem sem ligação com as obras"
+          "text": "Afirma que a sabedoria colhe no lugar deles"
         },
         {
           "id": "d",
-          "text": "Afirma que a sabedoria colhe no lugar deles"
+          "text": "Mostra o resultado de viver dos próprios conselhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "colherão o fruto de suas obras",
       "feedbackCorrect": "A colheita fecha o arco: rejeitar o conselho leva a fartar-se dos próprios conselhos.",
       "feedbackWrong": {
+        "a": "O texto liga o fruto às obras deles.",
         "b": "1:28 já mostrou que o clamor tardio não encontra resposta.",
-        "c": "O texto liga o fruto às obras deles.",
-        "d": "Quem colhe são eles, não a sabedoria."
+        "c": "Quem colhe são eles, não a sabedoria."
       },
       "hint": "Leia o que eles colhem e de onde vem.",
       "learningObjective": "Relacionar a recusa ao resultado em 1:31.",
@@ -589,24 +589,24 @@
       "options": [
         {
           "id": "a",
-          "text": "colherão"
+          "text": "fugirão"
         },
         {
           "id": "b",
-          "text": "pedirão"
+          "text": "colherão"
         },
         {
           "id": "c",
-          "text": "fugirão"
+          "text": "pedirão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "colherão o fruto de suas obras",
       "feedbackCorrect": "\"Colherão\" carrega o resultado: o fruto das obras volta sobre eles.",
       "feedbackWrong": {
-        "b": "Pedir tarde aparece em 1:28; aqui o verbo é de colheita.",
-        "c": "Não há fuga; há colheita do próprio caminho."
+        "a": "Não há fuga; há colheita do próprio caminho.",
+        "c": "Pedir tarde aparece em 1:28; aqui o verbo é de colheita."
       },
       "hint": "É o verbo ligado a \"fruto\".",
       "learningObjective": "Lembrar o verbo que marca o resultado.",
@@ -637,23 +637,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir e praticar"
+          "text": "Riqueza sem esforço"
         },
         {
           "id": "b",
-          "text": "Riqueza sem esforço"
+          "text": "Ouvir e praticar"
         },
         {
           "id": "c",
           "text": "Silêncio sem resposta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o que me ouvir habitará seguro",
       "feedbackCorrect": "Nos dois textos, ouvir de verdade leva a segurança.",
       "feedbackWrong": {
-        "b": "Nenhum dos dois promete riqueza fácil.",
+        "a": "Nenhum dos dois promete riqueza fácil.",
         "c": "Aqui há quem ouve e habita seguro."
       },
       "hint": "Compare o que acontece com quem ouve.",
@@ -713,24 +713,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rejeitaram"
+          "text": "conhecimento"
         },
         {
           "id": "b",
-          "text": "temor do Senhor"
+          "text": "rejeitaram"
         },
         {
           "id": "c",
-          "text": "conhecimento"
+          "text": "temor do Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não optaram pelo temor do Senhor",
       "feedbackCorrect": "Eles não optaram pelo temor do Senhor: essa é a escolha recusada.",
       "feedbackWrong": {
-        "a": "\"Rejeitaram\" diz o que fizeram com o conhecimento, não a opção deixada de lado.",
-        "c": "O conhecimento foi rejeitado; a opção não feita é o temor do Senhor."
+        "a": "O conhecimento foi rejeitado; a opção não feita é o temor do Senhor.",
+        "b": "\"Rejeitaram\" diz o que fizeram com o conhecimento, não a opção deixada de lado."
       },
       "hint": "Procure o que eles não escolheram.",
       "learningObjective": "Sustentar com o texto a escolha recusada.",
@@ -757,11 +757,11 @@
         },
         {
           "id": "b",
-          "text": "A sabedoria responde sempre, mesmo depois da ruína"
+          "text": "O fruto amargo vem sem relação com as obras"
         },
         {
           "id": "c",
-          "text": "O fruto amargo vem sem relação com as obras"
+          "text": "A sabedoria responde sempre, mesmo depois da ruína"
         },
         {
           "id": "d",
@@ -773,8 +773,8 @@
       "evidenceSpan": "não optaram pelo temor do Senhor",
       "feedbackCorrect": "Recusa do conhecimento e do temor desemboca na colheita das próprias obras.",
       "feedbackWrong": {
-        "b": "1:28 diz que ela não responderá.",
-        "c": "1:31 liga o fruto às obras deles.",
+        "b": "1:31 liga o fruto às obras deles.",
+        "c": "1:28 diz que ela não responderá.",
         "d": "Quem fica seguro é quem ouve, não o escarnecedor."
       },
       "hint": "Una o que eles não escolheram ao que colhem.",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor inicia a sabedoria"
+          "text": "Riqueza sem temor"
         },
         {
           "id": "b",
-          "text": "Riqueza sem temor"
+          "text": "Temor inicia a sabedoria"
         },
         {
           "id": "c",
           "text": "Silêncio sem escolha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "temor do Senhor",
       "feedbackCorrect": "Quem não opta pelo temor rejeita o início da sabedoria.",
       "feedbackWrong": {
-        "b": "Os dois textos falam de temor, não de riqueza.",
+        "a": "Os dois textos falam de temor, não de riqueza.",
         "c": "Há escolha clara: optar ou não pelo temor."
       },
       "hint": "Compare o papel do temor do Senhor.",

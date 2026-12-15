@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vomitou Jonas na terra"
+          "text": "Ficou em silêncio sem agir"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Engoliu também os marinheiros"
+          "text": "Vomitou Jonas na terra"
         },
         {
           "id": "d",
-          "text": "Ficou em silêncio sem agir"
+          "text": "Engoliu também os marinheiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele vomitou a Jonas na terra",
       "feedbackCorrect": "O Senhor fala, e o peixe vomita Jonas na terra.",
       "feedbackWrong": {
+        "a": "O peixe obedece: vomita Jonas.",
         "b": "O texto diz que Jonas foi vomitado na terra, não a Társis.",
-        "c": "Só Jonas é mencionado saindo do peixe.",
-        "d": "O peixe obedece: vomita Jonas."
+        "d": "Só Jonas é mencionado saindo do peixe."
       },
       "hint": "Leia a ação do peixe no fim do versículo.",
       "learningObjective": "Observar a saída de Jonas do peixe.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "peixe"
+          "text": "PEIXE"
         },
         {
           "id": "c",
-          "text": "Jonas"
+          "text": "JONAS"
         }
       ],
       "correctOptionId": "a",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor não ouve"
-        },
-        {
-          "id": "b",
           "text": "Clamor encontra resposta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A angústia não tem saída"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor não ouve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "clamei ao Senhor, e ele me respondeu",
       "feedbackCorrect": "Jonas clama e afirma: o Senhor respondeu e ouviu a voz.",
       "feedbackWrong": {
-        "a": "O texto diz que ele respondeu e ouviu.",
-        "c": "Há saída: o Senhor ouve o clamor."
+        "b": "Há saída: o Senhor ouve o clamor.",
+        "c": "O texto diz que ele respondeu e ouviu."
       },
       "hint": "Veja o que acontece depois do clamor.",
       "learningObjective": "Ligar Jonas 2:2 ao clamor que é ouvido.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "lançado"
-        },
-        {
-          "id": "b",
           "text": "contudo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "templo"
+        },
+        {
+          "id": "c",
+          "text": "lançado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "contudo, ainda verei o teu santo templo",
       "feedbackCorrect": "\"Contudo\" marca a virada: da perda aparente à esperança do templo.",
       "feedbackWrong": {
-        "a": "\"Lançado\" descreve a queda; o contraste vem depois.",
-        "c": "\"Templo\" é a esperança; a palavra de contraste vem antes."
+        "b": "\"Templo\" é a esperança; a palavra de contraste vem antes.",
+        "c": "\"Lançado\" descreve a queda; o contraste vem depois."
       },
       "hint": "Procure a palavra que liga a queda à esperança.",
       "learningObjective": "Reconhecer o marcador de contraste em Jonas 2:4.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando a alma desfalecia, ele se lembrou do Senhor"
+          "text": "Ele se lembrou dos ídolos vãos, não do Senhor"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Ele só orou depois de já estar em terra firme"
+          "text": "Quando a alma desfalecia, ele se lembrou do Senhor"
         },
         {
           "id": "d",
-          "text": "Ele se lembrou dos ídolos vãos, não do Senhor"
+          "text": "Ele só orou depois de já estar em terra firme"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu me lembrei do Senhor; e a minha oração subiu a Ti",
       "feedbackCorrect": "No desfalecimento, a memória do Senhor levanta a oração ao templo.",
       "feedbackWrong": {
+        "a": "Os ídolos aparecem em 2:8; aqui ele se lembra do Senhor.",
         "b": "Ele se lembra e ora; não abandona a oração.",
-        "c": "A oração sobe ainda no peixe, ao santo templo.",
-        "d": "Os ídolos aparecem em 2:8; aqui ele se lembra do Senhor."
+        "d": "A oração sobe ainda no peixe, ao santo templo."
       },
       "hint": "Veja o que Jonas faz quando a alma desfalecia.",
       "learningObjective": "Relacionar o desfalecimento à lembrança do Senhor.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esqueci"
+          "text": "calei"
         },
         {
           "id": "b",
@@ -596,7 +596,7 @@
         },
         {
           "id": "c",
-          "text": "calei"
+          "text": "esqueci"
         }
       ],
       "correctOptionId": "b",
@@ -604,8 +604,8 @@
       "evidenceSpan": "eu me lembrei do Senhor",
       "feedbackCorrect": "No desfalecimento, ele se lembrou do Senhor e a oração subiu.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: ele se lembrou.",
-        "c": "Ele não se cala: a oração sobe ao templo."
+        "a": "Ele não se cala: a oração sobe ao templo.",
+        "c": "O texto diz o contrário: ele se lembrou."
       },
       "hint": "Veja o verbo ligado ao Senhor no meio do versículo.",
       "learningObjective": "Compreender a lembrança do Senhor na angústia.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Clamar na angústia"
-        },
-        {
-          "id": "b",
           "text": "Silêncio diante de Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fuga sem oração"
+        },
+        {
+          "id": "c",
+          "text": "Clamar na angústia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Na minha angústia, clamei ao Senhor",
       "feedbackCorrect": "Nos dois textos, o clamor na angústia chega ao Senhor.",
       "feedbackWrong": {
-        "b": "Ambos falam de clamor, não de silêncio.",
-        "c": "Jonas e o salmista clamam; não fogem sem orar."
+        "a": "Ambos falam de clamor, não de silêncio.",
+        "b": "Jonas e o salmista clamam; não fogem sem orar."
       },
       "hint": "Compare o começo das duas orações.",
       "learningObjective": "Relacionar o clamor de Jonas ao clamor dos Salmos.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Na angústia ele clama, e a salvação vem do Senhor"
+          "text": "A angústia prova que o Senhor não ouve"
         },
         {
           "id": "b",
-          "text": "A angústia prova que o Senhor não ouve"
+          "text": "Na angústia ele clama, e a salvação vem do Senhor"
         },
         {
           "id": "c",
@@ -767,12 +767,12 @@
           "text": "No peixe ele abandona a esperança do templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "clamei ao Senhor, e ele me respondeu",
       "feedbackCorrect": "O clamor é ouvido, e Jonas confessa: a salvação é do Senhor.",
       "feedbackWrong": {
-        "b": "2:2 diz que o Senhor respondeu e ouviu.",
+        "a": "2:2 diz que o Senhor respondeu e ouviu.",
         "c": "2:9–10 apontam o Senhor, não o esforço de Jonas.",
         "d": "2:4 e 2:7 ainda falam do santo templo."
       },
@@ -849,20 +849,20 @@
         },
         {
           "id": "b",
-          "text": "angústia"
+          "text": "vitória"
         },
         {
           "id": "c",
-          "text": "vitória"
+          "text": "angústia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Na minha angústia, clamei ao Senhor",
       "feedbackCorrect": "O termo carrega a cena: o clamor nasce na angústia.",
       "feedbackWrong": {
         "a": "Não é alegria: ele clama na angústia.",
-        "c": "Ainda não há vitória; há angústia e clamor."
+        "b": "Ainda não há vitória; há angústia e clamor."
       },
       "hint": "É a palavra que abre a oração de Jonas.",
       "learningObjective": "Lembrar o termo que carrega o sentido da oração.",
@@ -893,24 +893,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jonas e o Filho do Homem"
+          "text": "Fuga sem retorno"
         },
         {
           "id": "b",
-          "text": "Negação da ressurreição"
+          "text": "Jonas e o Filho do Homem"
         },
         {
           "id": "c",
-          "text": "Fuga sem retorno"
+          "text": "Negação da ressurreição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "do ventre do peixe",
       "feedbackCorrect": "Jesus liga o peixe de Jonas aos três dias do Filho do Homem.",
       "feedbackWrong": {
-        "b": "Mateus aponta para a morte e a ressurreição, não as nega.",
-        "c": "Jonas sai do peixe; o sinal aponta para a volta à vida."
+        "a": "Jonas sai do peixe; o sinal aponta para a volta à vida.",
+        "c": "Mateus aponta para a morte e a ressurreição, não as nega."
       },
       "hint": "Veja o que Jesus compara ao ventre do peixe.",
       "learningObjective": "Ligar a oração no peixe ao sinal que Jesus aponta.",

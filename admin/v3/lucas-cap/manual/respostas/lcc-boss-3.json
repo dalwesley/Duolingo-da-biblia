@@ -2,11 +2,21 @@
   "study": {
     "passageRef": "Lucas 10:33–37",
     "passages": [
-      { "ref": "Lucas 10:33–37" },
-      { "ref": "Lucas 11:8–12" },
-      { "ref": "Lucas 12:16–21" },
-      { "ref": "Lucas 13:12–17" },
-      { "ref": "Lucas 14:16–21" }
+      {
+        "ref": "Lucas 10:33–37"
+      },
+      {
+        "ref": "Lucas 11:8–12"
+      },
+      {
+        "ref": "Lucas 12:16–21"
+      },
+      {
+        "ref": "Lucas 13:12–17"
+      },
+      {
+        "ref": "Lucas 14:16–21"
+      }
     ],
     "context": "No caminho para Jerusalém, Jesus conta o ferido na descida, a oração à meia-noite, o rico e seus celeiros, a mulher na sinagoga e a grande ceia.",
     "keyword": "misericórdia",
@@ -102,9 +112,18 @@
       }
     ],
     "crossRefs": [
-      { "ref": "Mateus 5:7", "bridge": "A bênção da misericórdia" },
-      { "ref": "Mateus 7:7", "bridge": "Pedir, buscar e bater" },
-      { "ref": "Mateus 12:12", "bridge": "Fazer o bem no sábado" }
+      {
+        "ref": "Mateus 5:7",
+        "bridge": "A bênção da misericórdia"
+      },
+      {
+        "ref": "Mateus 7:7",
+        "bridge": "Pedir, buscar e bater"
+      },
+      {
+        "ref": "Mateus 12:12",
+        "bridge": "Fazer o bem no sábado"
+      }
     ],
     "misreadings": [
       {
@@ -135,9 +154,11 @@
       "feedbackWrong": {
         "false": "Releia Lucas 14:16: o homem preparou uma grande ceia e convidou muitas pessoas."
       },
-      "hint": "Leia o que o homem fez ao preparar a ceia.",
+      "hint": "Na hora marcada, um servo sai para chamar os convidados.",
       "learningObjective": "Observar o convite inicial da grande ceia.",
-      "evidence": ["Lucas 14:16"]
+      "evidence": [
+        "Lucas 14:16"
+      ]
     },
     {
       "difficulty": "semente",
@@ -145,9 +166,18 @@
       "question": "Em Lucas 10:33, toque quem chegou perto do ferido e teve compaixão.",
       "verseRef": "Lucas 10:33",
       "options": [
-        { "id": "a", "text": "viajava" },
-        { "id": "b", "text": "samaritano" },
-        { "id": "c", "text": "chegou" }
+        {
+          "id": "a",
+          "text": "viajava"
+        },
+        {
+          "id": "b",
+          "text": "samaritano"
+        },
+        {
+          "id": "c",
+          "text": "chegou"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "um certo samaritano, que viajava, chegou perto dele e, ao vê-lo, teve compaixão",
@@ -158,7 +188,9 @@
       },
       "hint": "Procure o viajante nomeado no começo do versículo.",
       "learningObjective": "Identificar quem se aproxima do homem ferido.",
-      "evidence": ["Lucas 10:33"]
+      "evidence": [
+        "Lucas 10:33"
+      ]
     },
     {
       "difficulty": "semente",
@@ -166,10 +198,22 @@
       "question": "Segundo Lucas 12:20, o que Deus anuncia ao homem rico?",
       "verseRef": "Lucas 12:20",
       "options": [
-        { "id": "a", "text": "Os celeiros maiores já estão prontos" },
-        { "id": "b", "text": "Nesta noite pedirão a alma dele" },
-        { "id": "c", "text": "Ele viverá muitos anos em descanso" },
-        { "id": "d", "text": "Deus recebe a colheita guardada" }
+        {
+          "id": "a",
+          "text": "Os celeiros maiores já estão prontos"
+        },
+        {
+          "id": "b",
+          "text": "Nesta noite pedirão a alma dele"
+        },
+        {
+          "id": "c",
+          "text": "Ele viverá muitos anos em descanso"
+        },
+        {
+          "id": "d",
+          "text": "Deus recebe a colheita guardada"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "nesta noite te pedirão a tua alma",
@@ -181,7 +225,9 @@
       },
       "hint": "Leia a fala de Deus depois de chamar o homem de insensato.",
       "learningObjective": "Observar o anúncio de Deus ao rico naquela noite.",
-      "evidence": ["Lucas 12:20"]
+      "evidence": [
+        "Lucas 12:20"
+      ]
     },
     {
       "difficulty": "semente",
@@ -189,11 +235,24 @@
       "question": "Monte Lucas 10:34 na ordem do texto.",
       "verseRef": "Lucas 10:34",
       "options": [
-        { "id": "a", "text": "E, aproximando-se, tratou de suas feridas" },
-        { "id": "b", "text": "aplicando azeite e vinho" },
-        { "id": "c", "text": "onde cuidou dele" }
+        {
+          "id": "a",
+          "text": "E, aproximando-se, tratou de suas feridas"
+        },
+        {
+          "id": "b",
+          "text": "aplicando azeite e vinho"
+        },
+        {
+          "id": "c",
+          "text": "onde cuidou dele"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "tratou de suas feridas, aplicando azeite e vinho",
       "feedbackCorrect": "Ele se aproxima, trata as feridas com azeite e vinho, e cuida na hospedaria.",
       "feedbackWrong": {
@@ -201,7 +260,9 @@
       },
       "hint": "O versículo começa quando ele se aproxima.",
       "learningObjective": "Reconhecer a sequência do cuidado em Lucas 10:34.",
-      "evidence": ["Lucas 10:34"]
+      "evidence": [
+        "Lucas 10:34"
+      ]
     },
     {
       "difficulty": "semente",
@@ -209,35 +270,57 @@
       "question": "Em Lucas 10:37, o que o mestre diz que aquele homem mostrou?",
       "verseRef": "Lucas 10:37",
       "options": [
-        { "id": "a", "text": "compaixão" },
-        { "id": "b", "text": "misericórdia" },
-        { "id": "c", "text": "bondade" }
+        {
+          "id": "a",
+          "text": "bondade"
+        },
+        {
+          "id": "b",
+          "text": "rigor"
+        },
+        {
+          "id": "c",
+          "text": "misericórdia"
+        }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "Aquele que mostrou misericórdia para com ele",
       "feedbackCorrect": "O mestre responde com misericórdia, e Jesus manda agir da mesma maneira.",
       "feedbackWrong": {
-        "a": "Compaixão aparece no samaritano; a resposta do mestre usa outra palavra.",
-        "c": "Bondade caberia na frase, mas o texto diz que ele mostrou misericórdia."
+        "a": "Bondade caberia na frase, mas o texto diz que ele mostrou misericórdia.",
+        "b": "Rigor é o oposto do que o samaritano mostrou."
       },
       "hint": "Leia a resposta do mestre, antes da ordem de Jesus.",
       "learningObjective": "Lembrar a palavra com que o mestre descreve o cuidado feito.",
-      "evidence": ["Lucas 10:37"]
+      "evidence": [
+        "Lucas 10:37"
+      ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
       "question": "O que Lucas 13:13 comunica que se liga a este contexto?",
       "verseRef": "Lucas 13:13",
-      "passageA": { "ref": "Lucas 13:13" },
+      "passageA": {
+        "ref": "Lucas 13:13"
+      },
       "passageB": {
         "ref": "Contexto",
         "text": "Jesus impõe as mãos, e a mulher se endireita na hora e louva a Deus."
       },
       "options": [
-        { "id": "a", "text": "Repreensão do chefe" },
-        { "id": "b", "text": "Espera até o outro dia" },
-        { "id": "c", "text": "Cura imediata e louvor" }
+        {
+          "id": "a",
+          "text": "Repreensão do chefe"
+        },
+        {
+          "id": "b",
+          "text": "Espera até o outro dia"
+        },
+        {
+          "id": "c",
+          "text": "Cura imediata e louvor"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "imediatamente se endireitou e glorificou a Deus",
@@ -248,7 +331,9 @@
       },
       "hint": "Veja o que acontece com o corpo dela e com a boca dela.",
       "learningObjective": "Ligar a cura da mulher ao louvor que ela oferece a Deus.",
-      "evidence": ["Lucas 13:13"]
+      "evidence": [
+        "Lucas 13:13"
+      ]
     },
     {
       "difficulty": "semente",
@@ -256,9 +341,18 @@
       "question": "Em Lucas 11:9, toque o que Jesus manda fazer para que a porta se abra.",
       "verseRef": "Lucas 11:9",
       "options": [
-        { "id": "a", "text": "Peçam" },
-        { "id": "b", "text": "busquem" },
-        { "id": "c", "text": "batam" }
+        {
+          "id": "a",
+          "text": "Peçam"
+        },
+        {
+          "id": "b",
+          "text": "busquem"
+        },
+        {
+          "id": "c",
+          "text": "batam"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "batam, e a porta se abrirá",
@@ -269,7 +363,9 @@
       },
       "hint": "Olhe o verbo que vem logo antes da porta.",
       "learningObjective": "Observar qual pedido Jesus liga à porta aberta.",
-      "evidence": ["Lucas 11:9"]
+      "evidence": [
+        "Lucas 11:9"
+      ]
     },
     {
       "difficulty": "semente",
@@ -277,11 +373,24 @@
       "question": "Monte Lucas 14:17 na ordem do texto.",
       "verseRef": "Lucas 14:17",
       "options": [
-        { "id": "a", "text": "À hora da ceia" },
-        { "id": "b", "text": "enviou seu servo" },
-        { "id": "c", "text": "tudo já está preparado" }
+        {
+          "id": "a",
+          "text": "À hora da ceia"
+        },
+        {
+          "id": "b",
+          "text": "enviou seu servo"
+        },
+        {
+          "id": "c",
+          "text": "tudo já está preparado"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "enviou seu servo para chamar os convidados",
       "feedbackCorrect": "Na hora da ceia, o homem envia o servo porque tudo já está preparado.",
       "feedbackWrong": {
@@ -289,7 +398,9 @@
       },
       "hint": "O versículo começa marcando a hora.",
       "learningObjective": "Reconhecer a ordem do chamado na hora da ceia.",
-      "evidence": ["Lucas 14:17"]
+      "evidence": [
+        "Lucas 14:17"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -304,7 +415,9 @@
       },
       "hint": "Observe a palavra que separa os tesouros da relação com Deus.",
       "learningObjective": "Compreender o contraste entre ajuntar para si e ser rico para com Deus.",
-      "evidence": ["Lucas 12:21"]
+      "evidence": [
+        "Lucas 12:21"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -312,9 +425,18 @@
       "question": "Em Lucas 10:33, toque a palavra que marca a virada depois do sacerdote e do levita.",
       "verseRef": "Lucas 10:33",
       "options": [
-        { "id": "a", "text": "Mas" },
-        { "id": "b", "text": "perto" },
-        { "id": "c", "text": "viajava" }
+        {
+          "id": "a",
+          "text": "Mas"
+        },
+        {
+          "id": "b",
+          "text": "perto"
+        },
+        {
+          "id": "c",
+          "text": "viajava"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Mas um certo samaritano",
@@ -325,7 +447,9 @@
       },
       "hint": "Olhe a primeira palavra do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste na chegada do samaritano.",
-      "evidence": ["Lucas 10:33"]
+      "evidence": [
+        "Lucas 10:33"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -333,10 +457,22 @@
       "question": "Que relação Lucas 13:15–16 estabelece entre o animal e a mulher?",
       "verseRef": "Lucas 13:15–16",
       "options": [
-        { "id": "a", "text": "O sábado permite água ao boi e nega a cura" },
-        { "id": "b", "text": "O chefe acerta ao impedir o cuidado no sábado" },
-        { "id": "c", "text": "Se soltam o boi, cabe libertar a mulher" },
-        { "id": "d", "text": "Ela deve esperar os seis dias de trabalho" }
+        {
+          "id": "a",
+          "text": "O sábado permite água ao boi e nega a cura"
+        },
+        {
+          "id": "b",
+          "text": "O chefe acerta ao impedir o cuidado no sábado"
+        },
+        {
+          "id": "c",
+          "text": "Se soltam o boi, cabe libertar a mulher"
+        },
+        {
+          "id": "d",
+          "text": "Ela deve esperar os seis dias de trabalho"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "não era justo libertar no dia de sábado",
@@ -348,7 +484,9 @@
       },
       "hint": "Compare o que fazem com o boi e o que Jesus pergunta sobre a mulher.",
       "learningObjective": "Relacionar o cuidado com o animal e a libertação da mulher no sábado.",
-      "evidence": ["Lucas 13:15–16"]
+      "evidence": [
+        "Lucas 13:15–16"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -356,11 +494,24 @@
       "question": "Ordene o cuidado com o ferido, a mulher e quem está nas ruas.",
       "verseRef": "Lucas 10:33–34",
       "options": [
-        { "id": "a", "text": "O samaritano cuida do ferido na estrada" },
-        { "id": "b", "text": "Jesus liberta a mulher encurvada" },
-        { "id": "c", "text": "O dono manda buscar gente nas ruas" }
+        {
+          "id": "a",
+          "text": "O samaritano cuida do ferido na estrada"
+        },
+        {
+          "id": "b",
+          "text": "Jesus liberta a mulher encurvada"
+        },
+        {
+          "id": "c",
+          "text": "O dono manda buscar gente nas ruas"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "tratou de suas feridas",
       "feedbackCorrect": "O cuidado sai da estrada, liberta na sinagoga e abre a ceia nas ruas.",
       "feedbackWrong": {
@@ -368,7 +519,11 @@
       },
       "hint": "Comece por quem cuida do ferido no caminho.",
       "learningObjective": "Compreender a sequência do cuidado nas cenas desta etapa.",
-      "evidence": ["Lucas 10:33–34", "Lucas 13:12–13", "Lucas 14:21"]
+      "evidence": [
+        "Lucas 10:33–34",
+        "Lucas 13:12–13",
+        "Lucas 14:21"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -376,9 +531,18 @@
       "question": "Em Lucas 11:8, o que faz o amigo se levantar, se a amizade não bastar?",
       "verseRef": "Lucas 11:8",
       "options": [
-        { "id": "a", "text": "amizade" },
-        { "id": "b", "text": "pressa" },
-        { "id": "c", "text": "importunação" }
+        {
+          "id": "a",
+          "text": "amizade"
+        },
+        {
+          "id": "b",
+          "text": "pressa"
+        },
+        {
+          "id": "c",
+          "text": "importunação"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "por causa da importunação",
@@ -389,19 +553,34 @@
       },
       "hint": "Olhe o motivo que vem depois de todavia.",
       "learningObjective": "Compreender o motivo que leva o amigo a se levantar.",
-      "evidence": ["Lucas 11:8"]
+      "evidence": [
+        "Lucas 11:8"
+      ]
     },
     {
       "difficulty": "caminhada",
       "type": "connect",
       "question": "O que liga Lucas 11:9 a Mateus 7:7?",
       "verseRef": "Lucas 11:9",
-      "passageA": { "ref": "Lucas 11:9" },
-      "passageB": { "ref": "Mateus 7:7" },
+      "passageA": {
+        "ref": "Lucas 11:9"
+      },
+      "passageB": {
+        "ref": "Mateus 7:7"
+      },
       "options": [
-        { "id": "a", "text": "Jejuar sem ser ouvido" },
-        { "id": "b", "text": "Pedir, buscar e bater" },
-        { "id": "c", "text": "Ajuntar bens no celeiro" }
+        {
+          "id": "a",
+          "text": "Jejuar sem ser ouvido"
+        },
+        {
+          "id": "b",
+          "text": "Pedir, buscar e bater"
+        },
+        {
+          "id": "c",
+          "text": "Ajuntar bens no celeiro"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Peçam, e será-lhes dado",
@@ -412,7 +591,10 @@
       },
       "hint": "Compare os três verbos de Lucas com os de Mateus.",
       "learningObjective": "Relacionar o convite à oração em Lucas e em Mateus.",
-      "evidence": ["Lucas 11:9", "Mateus 7:7"]
+      "evidence": [
+        "Lucas 11:9",
+        "Mateus 7:7"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -420,9 +602,18 @@
       "question": "Em Lucas 13:13, toque o que acontece com o corpo da mulher após as mãos de Jesus.",
       "verseRef": "Lucas 13:13",
       "options": [
-        { "id": "a", "text": "as mãos" },
-        { "id": "b", "text": "se endireitou" },
-        { "id": "c", "text": "a Deus" }
+        {
+          "id": "a",
+          "text": "as mãos"
+        },
+        {
+          "id": "b",
+          "text": "se endireitou"
+        },
+        {
+          "id": "c",
+          "text": "a Deus"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "imediatamente se endireitou",
@@ -433,7 +624,9 @@
       },
       "hint": "Procure o verbo logo depois de imediatamente.",
       "learningObjective": "Identificar o efeito imediato do gesto de Jesus na mulher.",
-      "evidence": ["Lucas 13:13"]
+      "evidence": [
+        "Lucas 13:13"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -441,11 +634,24 @@
       "question": "Ordene o que a ceia faz depois que o servo volta.",
       "verseRef": "Lucas 14:21–22",
       "options": [
-        { "id": "a", "text": "O servo conta as desculpas ao dono" },
-        { "id": "b", "text": "O dono, irado, manda sair às ruas" },
-        { "id": "c", "text": "O servo avisa que ainda há espaço" }
+        {
+          "id": "a",
+          "text": "O servo conta as desculpas ao dono"
+        },
+        {
+          "id": "b",
+          "text": "O dono, irado, manda sair às ruas"
+        },
+        {
+          "id": "c",
+          "text": "O servo avisa que ainda há espaço"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "Saia depressa para as ruas e becos da cidade",
       "feedbackCorrect": "As desculpas irritam o dono, ele manda buscar nas ruas, e ainda sobra lugar.",
       "feedbackWrong": {
@@ -453,7 +659,9 @@
       },
       "hint": "Comece pelo que o servo conta ao voltar.",
       "learningObjective": "Compreender os movimentos da ceia depois das desculpas.",
-      "evidence": ["Lucas 14:21–22"]
+      "evidence": [
+        "Lucas 14:21–22"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -468,7 +676,9 @@
       },
       "hint": "Leia a ordem de Jesus no fim do versículo.",
       "learningObjective": "Interpretar a parábola como ordem de misericórdia, não só como definição.",
-      "evidence": ["Lucas 10:37"]
+      "evidence": [
+        "Lucas 10:37"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -476,9 +686,18 @@
       "question": "Em Lucas 12:21, toque para quem o homem acumula os tesouros.",
       "verseRef": "Lucas 12:21",
       "options": [
-        { "id": "a", "text": "Assim" },
-        { "id": "b", "text": "com Deus" },
-        { "id": "c", "text": "para si" }
+        {
+          "id": "a",
+          "text": "Assim"
+        },
+        {
+          "id": "b",
+          "text": "com Deus"
+        },
+        {
+          "id": "c",
+          "text": "para si"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "acumula tesouros para si",
@@ -489,7 +708,9 @@
       },
       "hint": "Veja o destino do que ele acumula, antes do contraste.",
       "learningObjective": "Sustentar com o texto para quem o rico ajunta os tesouros.",
-      "evidence": ["Lucas 12:21"]
+      "evidence": [
+        "Lucas 12:21"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -497,10 +718,22 @@
       "question": "Que leitura Lucas 11:11–12 sustenta sobre o pai diante do pedido do filho?",
       "verseRef": "Lucas 11:11–12",
       "options": [
-        { "id": "a", "text": "O pai não troca o pedido por algo que fere" },
-        { "id": "b", "text": "O pai entrega pedra quando o filho pede pão" },
-        { "id": "c", "text": "O pai só responde depois da meia-noite" },
-        { "id": "d", "text": "O filho precisa merecer o pão antes" }
+        {
+          "id": "a",
+          "text": "O pai não troca o pedido por algo que fere"
+        },
+        {
+          "id": "b",
+          "text": "O pai entrega pedra quando o filho pede pão"
+        },
+        {
+          "id": "c",
+          "text": "O pai só responde depois da meia-noite"
+        },
+        {
+          "id": "d",
+          "text": "O filho precisa merecer o pão antes"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Qual de vocês, pais",
@@ -512,7 +745,9 @@
       },
       "hint": "Note que Jesus pergunta, em vez de descrever o que o pai entrega.",
       "learningObjective": "Escolher a leitura que as perguntas sobre o pai sustentam.",
-      "evidence": ["Lucas 11:11–12"]
+      "evidence": [
+        "Lucas 11:11–12"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -520,11 +755,24 @@
       "question": "Qual sequência mostra o argumento que fecha a parábola?",
       "verseRef": "Lucas 10:36–37",
       "options": [
-        { "id": "a", "text": "Alguém trata as feridas na estrada" },
-        { "id": "b", "text": "O mestre nomeia o gesto como misericórdia" },
-        { "id": "c", "text": "Jesus manda repetir esse cuidado" }
+        {
+          "id": "a",
+          "text": "Alguém trata as feridas na estrada"
+        },
+        {
+          "id": "b",
+          "text": "O mestre nomeia o gesto como misericórdia"
+        },
+        {
+          "id": "c",
+          "text": "Jesus manda repetir esse cuidado"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "mostrou misericórdia para com ele",
       "feedbackCorrect": "O gesto na estrada ganha nome, e Jesus manda o ouvinte repetir.",
       "feedbackWrong": {
@@ -532,7 +780,10 @@
       },
       "hint": "Comece pelo gesto com o ferido, antes do nome e da ordem.",
       "learningObjective": "Interpretar a parábola como gesto, nome e ordem de repetir.",
-      "evidence": ["Lucas 10:34", "Lucas 10:36–37"]
+      "evidence": [
+        "Lucas 10:34",
+        "Lucas 10:36–37"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -540,32 +791,56 @@
       "question": "Em Lucas 12:21, o que o insensato acumula para si?",
       "verseRef": "Lucas 12:21",
       "options": [
-        { "id": "a", "text": "frutos" },
-        { "id": "b", "text": "tesouros" },
-        { "id": "c", "text": "bens" }
+        {
+          "id": "a",
+          "text": "tesouros"
+        },
+        {
+          "id": "b",
+          "text": "frutos"
+        },
+        {
+          "id": "c",
+          "text": "amigos"
+        }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "a",
       "evidenceSpan": "acumula tesouros para si",
       "feedbackCorrect": "O insensato acumula tesouros para si e não é rico para com Deus.",
       "feedbackWrong": {
-        "a": "Frutos são a colheita que ele quer guardar; aqui o nome é outro.",
-        "c": "Bens aparecem no discurso do rico; este versículo fala de tesouros."
+        "b": "Frutos são a colheita que ele quer guardar; aqui o nome é outro.",
+        "c": "Amigos não: o insensato acumula tesouros para si."
       },
       "hint": "Leia o objeto do verbo acumula, antes do contraste.",
       "learningObjective": "Lembrar o termo que mostra o que o insensato ajunta só para si.",
-      "evidence": ["Lucas 12:21"]
+      "evidence": [
+        "Lucas 12:21"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
       "question": "O que liga Lucas 13:16 a Mateus 12:12?",
       "verseRef": "Lucas 13:16",
-      "passageA": { "ref": "Lucas 13:16" },
-      "passageB": { "ref": "Mateus 12:12" },
+      "passageA": {
+        "ref": "Lucas 13:16"
+      },
+      "passageB": {
+        "ref": "Mateus 12:12"
+      },
       "options": [
-        { "id": "a", "text": "Esperar os seis dias" },
-        { "id": "b", "text": "Soltar o boi na manjedoura" },
-        { "id": "c", "text": "Fazer o bem no sábado" }
+        {
+          "id": "a",
+          "text": "Esperar os seis dias"
+        },
+        {
+          "id": "b",
+          "text": "Soltar o boi na manjedoura"
+        },
+        {
+          "id": "c",
+          "text": "Fazer o bem no sábado"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "libertar no dia de sábado",
@@ -576,7 +851,10 @@
       },
       "hint": "Veja o que Mateus declara lícito aos sábados.",
       "learningObjective": "Ligar a libertação no sábado em Lucas ao bem lícito em Mateus.",
-      "evidence": ["Lucas 13:16", "Mateus 12:12"]
+      "evidence": [
+        "Lucas 13:16",
+        "Mateus 12:12"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -584,9 +862,18 @@
       "question": "Em Lucas 14:21, toque os primeiros que o dono manda trazer das ruas.",
       "verseRef": "Lucas 14:21",
       "options": [
-        { "id": "a", "text": "os pobres" },
-        { "id": "b", "text": "os cegos" },
-        { "id": "c", "text": "os coxos" }
+        {
+          "id": "a",
+          "text": "os pobres"
+        },
+        {
+          "id": "b",
+          "text": "os cegos"
+        },
+        {
+          "id": "c",
+          "text": "os coxos"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "os pobres, os aleijados, os cegos e os coxos",
@@ -597,7 +884,9 @@
       },
       "hint": "Olhe o começo da lista, logo depois de traga para aqui.",
       "learningObjective": "Identificar por quem começa o novo convite do dono da casa.",
-      "evidence": ["Lucas 14:21"]
+      "evidence": [
+        "Lucas 14:21"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -605,11 +894,24 @@
       "question": "Qual sequência revela o argumento da ceia?",
       "verseRef": "Lucas 14:21–22",
       "options": [
-        { "id": "a", "text": "Os convidados recusam com desculpas" },
-        { "id": "b", "text": "O dono irado manda buscar nas ruas" },
-        { "id": "c", "text": "O servo diz que ainda há lugar" }
+        {
+          "id": "a",
+          "text": "Os convidados recusam com desculpas"
+        },
+        {
+          "id": "b",
+          "text": "O dono irado manda buscar nas ruas"
+        },
+        {
+          "id": "c",
+          "text": "O servo diz que ainda há lugar"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "ainda há espaço",
       "feedbackCorrect": "As desculpas não esvaziam a ceia: o dono busca nas ruas, e ainda há lugar.",
       "feedbackWrong": {
@@ -617,7 +919,10 @@
       },
       "hint": "Comece por quem recusou o convite.",
       "learningObjective": "Interpretar a ceia como convite que alcança quem estava de fora.",
-      "evidence": ["Lucas 14:18", "Lucas 14:21–22"]
+      "evidence": [
+        "Lucas 14:18",
+        "Lucas 14:21–22"
+      ]
     }
   ]
 }

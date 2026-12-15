@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouviu a voz de um homem"
-        },
-        {
-          "id": "b",
-          "text": "Ignorou Josué"
-        },
-        {
-          "id": "c",
           "text": "Deixou Israel só"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Ouviu um homem"
+        },
+        {
+          "id": "c",
           "text": "Parou só a chuva"
+        },
+        {
+          "id": "d",
+          "text": "Ignorou Josué"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tendo o Senhor ouvido a voz de um homem",
       "feedbackCorrect": "O Senhor ouviu a voz de um homem.",
       "feedbackWrong": {
-        "b": "Ele ouviu, não ignorou.",
-        "c": "Estava lutando por Israel.",
-        "d": "O foco é a voz ouvida."
+        "a": "Estava lutando por Israel.",
+        "c": "O foco é a voz ouvida.",
+        "d": "Ele ouviu, não ignorou."
       },
       "hint": "Leia a razão do dia singular.",
       "learningObjective": "Reconhecer que o Senhor ouviu.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sol."
       },
-      "hint": "Qual astro é citado primeiro?",
+      "hint": "Veja o sol em Gibeão e a lua no vale sob a mesma ordem.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 10:12"
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Josué 10:13, complete: E o sol se ___.",
-      "prompt": "Em Josué 10:13, complete: E o sol se ___.",
-      "cue": "Em Josué 10:13, complete: E o sol se ___.",
+      "question": "Em Josué 10:13, complete: e a lua ___.",
+      "prompt": "Em Josué 10:13, complete: e a lua ___.",
+      "cue": "Em Josué 10:13, complete: e a lua ___.",
       "verseRef": "Josué 10:13",
       "passageText": "E o sol se deteve e a lua parou até que o povo se vingou de seus inimigos. Não está isto escrito no Livro dos Justos? O sol, pois, se deteve no meio do céu e não se apressou a pôr-se, quase um dia inteiro.",
-      "template": "E o sol se ___ e a lua parou até que o povo se vingou de seus inimigos. Não está isto escrito no Livro dos Justos? O sol, pois, se deteve no meio do céu e não se apressou a pôr-se, quase um dia inteiro.",
+      "template": "E o sol se deteve e a lua ___ até que o povo se vingou de seus inimigos. Não está isto escrito no Livro dos Justos? O sol, pois, se deteve no meio do céu e não se apressou a pôr-se, quase um dia inteiro.",
       "options": [
         {
           "id": "a",
-          "text": "deteve"
+          "text": "caiu"
         },
         {
           "id": "b",
-          "text": "escondeu"
+          "text": "correu"
         },
         {
           "id": "c",
-          "text": "partiu"
+          "text": "parou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E o sol se deteve",
-      "feedbackCorrect": "O sol se deteve.",
+      "feedbackCorrect": "A lua parou.",
       "feedbackWrong": {
-        "b": "Não se escondeu.",
-        "c": "O verbo é deteve."
+        "a": "A lua não caiu.",
+        "b": "A lua não correu."
       },
-      "hint": "Veja o verbo do sol.",
+      "hint": "Note o verbo da lua.",
       "learningObjective": "Lembrar que o sol se deteve.",
       "evidence": [
         "Josué 10:13"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor ouve e luta"
+          "text": "Sol ignora Josué"
         },
         {
           "id": "b",
-          "text": "Israel luta sozinho"
+          "text": "Senhor ouve e luta"
         },
         {
           "id": "c",
-          "text": "Sol ignora Josué"
+          "text": "Israel luta sozinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor estava lutando por Israel",
       "feedbackCorrect": "O dia único marca a luta do Senhor.",
       "feedbackWrong": {
-        "b": "Ele luta por Israel.",
-        "c": "O sol obedece."
+        "a": "O sol obedece.",
+        "c": "Ele luta por Israel."
       },
       "hint": "Veja o porque final.",
       "learningObjective": "Ligar o pedido à luta do Senhor.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "true": "O texto diz o contrário."
       },
-      "hint": "Compare pedras e espada.",
+      "hint": "A chuva vem do céu na descida de Bete-Horom.",
       "learningObjective": "Ver o resultado das pedras.",
       "evidence": [
         "Josué 10:11"
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "mãos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Josué"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois os entreguei em suas mãos",
       "feedbackCorrect": "Pois introduz a entrega.",
       "feedbackWrong": {
-        "b": "Mãos é o destino da entrega.",
-        "c": "Josué recebe a ordem; a marca é pois."
+        "a": "Mãos é o destino da entrega.",
+        "b": "Josué recebe a ordem; a marca é pois."
       },
       "hint": "Procure a conjunção após Não os tema.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -498,11 +498,11 @@
         },
         {
           "id": "b",
-          "text": "O dia é único por acaso climático"
+          "text": "O dia é único só pela espada"
         },
         {
           "id": "c",
-          "text": "O dia é único só pela espada"
+          "text": "O dia é único por acaso climático"
         },
         {
           "id": "d",
@@ -514,8 +514,8 @@
       "evidenceSpan": "porque o Senhor estava lutando por Israel",
       "feedbackCorrect": "O porque liga singularidade e luta divina.",
       "feedbackWrong": {
-        "b": "Não é acaso.",
-        "c": "Há mais que espada.",
+        "b": "Há mais que espada.",
+        "c": "Não é acaso.",
         "d": "Houve voz ouvida."
       },
       "hint": "Leia o porque.",
@@ -585,7 +585,7 @@
       "options": [
         {
           "id": "a",
-          "text": "lutando"
+          "text": "calado"
         },
         {
           "id": "b",
@@ -593,16 +593,16 @@
         },
         {
           "id": "c",
-          "text": "calado"
+          "text": "lutando"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor estava lutando por Israel",
       "feedbackCorrect": "Estava lutando.",
       "feedbackWrong": {
-        "b": "Não dormindo.",
-        "c": "O verbo é lutando."
+        "a": "O verbo é lutando.",
+        "b": "Não dormindo."
       },
       "hint": "Veja o verbo depois de estava.",
       "learningObjective": "Lembrar a ação do Senhor.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor luta por vós"
+          "text": "Sol sem qualquer ordem"
         },
         {
           "id": "b",
-          "text": "Povo luta sem Deus"
+          "text": "Senhor luta por vós"
         },
         {
           "id": "c",
-          "text": "Sol sem qualquer ordem"
+          "text": "Povo luta sem Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor estava lutando por Israel",
       "feedbackCorrect": "Nos dois textos o Senhor luta.",
       "feedbackWrong": {
-        "b": "O elo é a luta divina.",
-        "c": "Há ordem e luta."
+        "a": "Há ordem e luta.",
+        "c": "O elo é a luta divina."
       },
       "hint": "Quem luta pelo povo?",
       "learningObjective": "Ligar a luta do Senhor ao Êxodo.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "voz"
-        },
-        {
-          "id": "b",
           "text": "antes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "depois"
+        },
+        {
+          "id": "c",
+          "text": "voz"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tendo o Senhor ouvido a voz de um homem",
       "feedbackCorrect": "A voz ouvida marca o dia.",
       "feedbackWrong": {
-        "b": "Antes situa o tempo.",
-        "c": "Depois situa o tempo."
+        "a": "Antes situa o tempo.",
+        "b": "Depois situa o tempo."
       },
       "hint": "Veja o que o Senhor fez.",
       "learningObjective": "Tocar o que sustenta o dia único.",
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor entrega, luta e ouve Josué"
-        },
-        {
-          "id": "b",
-          "text": "A vitória é só estratégia noturna"
-        },
-        {
-          "id": "c",
           "text": "As pedras são coincidência"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O sol não tem relação com a oração"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor entrega, luta e ouve Josué"
+        },
+        {
+          "id": "d",
+          "text": "A vitória é só estratégia noturna"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque o Senhor estava lutando por Israel",
       "feedbackCorrect": "Promessa, pedras e sol.",
       "feedbackWrong": {
-        "b": "Há mais que estratégia.",
-        "c": "O Senhor lança pedras.",
-        "d": "Josué fala e o sol para."
+        "a": "O Senhor lança pedras.",
+        "b": "Josué fala e o sol para.",
+        "d": "Há mais que estratégia."
       },
       "hint": "Una entrega e voz ouvida.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa."
       },
-      "hint": "O que o Senhor diz primeiro?",
+      "hint": "A entrega nas mãos inclui pedras do céu e o sol detido à voz de Josué.",
       "learningObjective": "Encadear promessa e milagre",
       "evidence": [
         "Josué 10:8",
@@ -840,24 +840,24 @@
       "options": [
         {
           "id": "a",
-          "text": "detém-te"
+          "text": "corre"
         },
         {
           "id": "b",
-          "text": "esconde-te"
+          "text": "detém-te"
         },
         {
           "id": "c",
-          "text": "corre"
+          "text": "esconde-te"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Sol, detém-te em Gibeão",
       "feedbackCorrect": "A ordem é detém-te.",
       "feedbackWrong": {
-        "b": "Não é esconde-te.",
-        "c": "O verbo é detém-te."
+        "a": "O verbo é detém-te.",
+        "c": "Não é esconde-te."
       },
       "hint": "Veja o imperativo ao sol.",
       "learningObjective": "Lembrar o termo detém-te.",
@@ -892,11 +892,11 @@
         },
         {
           "id": "b",
-          "text": "Espada sem milagre"
+          "text": "Chuva sem pedras"
         },
         {
           "id": "c",
-          "text": "Chuva sem pedras"
+          "text": "Espada sem milagre"
         }
       ],
       "correctOptionId": "a",
@@ -904,8 +904,8 @@
       "evidenceSpan": "E o sol se deteve e a lua parou",
       "feedbackCorrect": "Nos dois textos sol e lua param.",
       "feedbackWrong": {
-        "b": "O elo são os astros.",
-        "c": "Há milagre cósmico."
+        "b": "Há milagre cósmico.",
+        "c": "O elo são os astros."
       },
       "hint": "Compare sol e lua.",
       "learningObjective": "Ligar o milagre a Habacuque.",

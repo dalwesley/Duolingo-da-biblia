@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "insensato"
+          "text": "vaidade"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "vaidade"
+          "text": "insensato"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sábio ou insensato",
       "feedbackCorrect": "O herdeiro pode ser sábio ou insensato: ninguém sabe.",
       "feedbackWrong": {
-        "b": "Esforço é o que o Pregador fez; a dúvida é sobre o herdeiro.",
-        "c": "Vaidade fecha a frase; a alternativa a sábio é outra."
+        "a": "Vaidade fecha a frase; a alternativa a sábio é outra.",
+        "b": "Esforço é o que o Pregador fez; a dúvida é sobre o herdeiro."
       },
       "hint": "Veja a alternativa depois de \"sábio ou\".",
       "learningObjective": "Identificar a incerteza sobre o herdeiro.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não descansa"
-        },
-        {
-          "id": "b",
           "text": "Fica em paz total"
         },
         {
+          "id": "b",
+          "text": "Recebe logo o herdeiro"
+        },
+        {
           "id": "c",
-          "text": "Esquece todo o trabalho"
+          "text": "Não descansa"
         },
         {
           "id": "d",
-          "text": "Recebe logo o herdeiro"
+          "text": "Esquece todo o trabalho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "até à noite o seu coração não descansa",
       "feedbackCorrect": "Até à noite o coração não descansa.",
       "feedbackWrong": {
-        "b": "O texto diz o contrário: não descansa.",
-        "c": "O trabalho continua a pesar no coração.",
-        "d": "O versículo fala do coração, não da herança."
+        "a": "O texto diz o contrário: não descansa.",
+        "b": "O versículo fala do coração, não da herança.",
+        "d": "O trabalho continua a pesar no coração."
       },
       "hint": "Leia o que o coração faz à noite.",
       "learningObjective": "Reconhecer o cansaço noturno do trabalhador.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descansa"
-        },
-        {
-          "id": "b",
           "text": "trabalha"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pensa"
+        },
+        {
+          "id": "c",
+          "text": "descansa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seu coração não descansa",
       "feedbackCorrect": "O coração não descansa até à noite.",
       "feedbackWrong": {
-        "b": "O trabalho é penoso; o verbo do coração é outro.",
-        "c": "O texto não diz que ele não pensa."
+        "a": "O trabalho é penoso; o verbo do coração é outro.",
+        "b": "O texto não diz que ele não pensa."
       },
       "hint": "Veja o verbo negado no fim da frase sobre o coração.",
       "learningObjective": "Lembrar a palavra do cansaço noturno.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "no entanto"
+          "text": "grande mal"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "grande mal"
+          "text": "no entanto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "no entanto, deixará seu ganho",
       "feedbackCorrect": "\"No entanto\" vira o sentido: o ganho foge de quem se esforçou.",
       "feedbackWrong": {
-        "b": "Sabedoria descreve o trabalho; o contraste é outra expressão.",
-        "c": "Isso avalia o fato; o marcador do contraste vem antes."
+        "a": "Isso avalia o fato; o marcador do contraste vem antes.",
+        "b": "Sabedoria descreve o trabalho; o contraste é outra expressão."
       },
       "hint": "Ache a expressão entre vírgulas no meio do versículo.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -498,31 +498,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Aborreceu o trabalho porque o deixaria a outro"
+          "text": "Aborreceu o trabalho porque era sempre prazer puro"
         },
         {
           "id": "b",
-          "text": "Aborreceu o trabalho porque Deus o proibiu"
-        },
-        {
-          "id": "c",
           "text": "Aborreceu o trabalho porque já não havia herdeiro"
         },
         {
+          "id": "c",
+          "text": "Aborreceu o trabalho porque o deixaria a outro"
+        },
+        {
           "id": "d",
-          "text": "Aborreceu o trabalho porque era sempre prazer puro"
+          "text": "Aborreceu o trabalho porque Deus o proibiu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois teria que deixá-lo àquele que viria depois de mim",
       "feedbackCorrect": "O \"pois\" dá a causa: deixar o fruto a quem virá depois.",
       "feedbackWrong": {
-        "b": "O versículo não fala de proibição divina aqui.",
-        "c": "Há quem virá depois; o problema é a incerteza.",
-        "d": "Ele aborrece, não celebra prazer puro."
+        "a": "Ele aborrece, não celebra prazer puro.",
+        "b": "Há quem virá depois; o problema é a incerteza.",
+        "d": "O versículo não fala de proibição divina aqui."
       },
-      "hint": "Leia o que vem depois de \"pois\".",
+      "hint": "Note a quem ficará o trabalho que aborrece.",
       "learningObjective": "Ligar o aborrecimento à causa da herança.",
       "evidence": [
         "Eclesiastes 2:18"
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo aborrecer a herança; o dom de Deus vem por último."
       },
-      "hint": "Siga angústia → desânimo → dom.",
+      "hint": "Note o dom que responde ao coração aborrecido pela herança.",
       "learningObjective": "Ordenar a estrutura do argumento sobre o trabalho.",
       "evidence": [
         "Eclesiastes 2:18–26"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
           "text": "mas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois teria que deixá-lo àquele que viria depois de mim",
       "feedbackCorrect": "\"Pois\" carrega a causa: deixar o trabalho a outro.",
       "feedbackWrong": {
-        "b": "O versículo não usa \"mas\" neste ponto.",
-        "c": "Não é condição: é causa com \"pois\"."
+        "a": "O versículo não usa \"mas\" neste ponto.",
+        "b": "Não é condição: é causa com \"pois\"."
       },
       "hint": "Veja a palavra antes de \"teria que deixá-lo\".",
       "learningObjective": "Lembrar o marcador de causa.",
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "Deus proíbe todo prazer"
+          "text": "O prazer nasce só do acaso"
         },
         {
           "id": "c",
-          "text": "O prazer nasce só do acaso"
+          "text": "Deus proíbe todo prazer"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "isso vem da mão de Deus",
       "feedbackCorrect": "Os dois textos ligam o desfrutar ao dom de Deus.",
       "feedbackWrong": {
-        "b": "Ambos afirmam o dom para desfrutar.",
-        "c": "A origem é a mão de Deus, não o acaso."
+        "b": "A origem é a mão de Deus, não o acaso.",
+        "c": "Ambos afirmam o dom para desfrutar."
       },
       "hint": "Compare a origem do prazer nos dois textos.",
       "learningObjective": "Ligar o desfrutar à generosidade de Deus.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mão de Deus"
+          "text": "sua alma"
         },
         {
           "id": "b",
@@ -720,18 +720,18 @@
         },
         {
           "id": "c",
-          "text": "sua alma"
+          "text": "mão de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "isso vem da mão de Deus",
       "feedbackCorrect": "A origem está na mão de Deus.",
       "feedbackWrong": {
-        "b": "Isso abre o conselho; a origem está no fim.",
-        "c": "A alma desfruta; a origem é a mão de Deus."
+        "a": "A alma desfruta; a origem é a mão de Deus.",
+        "b": "Isso abre o conselho; a origem está no fim."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare na origem do desfrutar do trabalho.",
       "learningObjective": "Sustentar com o texto a origem divina do prazer.",
       "evidence": [
         "Eclesiastes 2:24"
@@ -760,11 +760,11 @@
         },
         {
           "id": "c",
-          "text": "O herdeiro garante sempre a mesma sabedoria"
+          "text": "Alegria nunca vem da mão de Deus"
         },
         {
           "id": "d",
-          "text": "Alegria nunca vem da mão de Deus"
+          "text": "O herdeiro garante sempre a mesma sabedoria"
         }
       ],
       "correctOptionId": "a",
@@ -773,8 +773,8 @@
       "feedbackCorrect": "A angústia da herança encontra resposta no dom de Deus.",
       "feedbackWrong": {
         "b": "2:24 afirma o desfrutar como bem.",
-        "c": "2:19 deixa o herdeiro em aberto.",
-        "d": "2:24–26 ligam o prazer a Deus."
+        "c": "2:24–26 ligam o prazer a Deus.",
+        "d": "2:19 deixa o herdeiro em aberto."
       },
       "hint": "Una a angústia inicial ao dom final.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -820,7 +820,7 @@
       "feedbackWrong": {
         "default": "Comece pela herança; o dom de Deus fecha o arco."
       },
-      "hint": "Siga herança → cansaço → dom.",
+      "hint": "Observe a alegria dada ao coração cansado pelo fruto.",
       "learningObjective": "Ver o encadeamento da angústia ao dom.",
       "evidence": [
         "Eclesiastes 2:18–26"
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo dom bom vem de Deus"
-        },
-        {
-          "id": "b",
           "text": "Os dons nascem só do esforço"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus nunca concede alegria"
+        },
+        {
+          "id": "c",
+          "text": "Todo dom bom vem de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus dá sabedoria, conhecimento e alegria",
       "feedbackCorrect": "Os dois textos afirmam que o dom bom vem de Deus.",
       "feedbackWrong": {
-        "b": "Ambos apontam para Deus como doador.",
-        "c": "Eclesiastes diz que Deus dá alegria."
+        "a": "Ambos apontam para Deus como doador.",
+        "b": "Eclesiastes diz que Deus dá alegria."
       },
       "hint": "Compare quem concede o dom nos dois textos.",
       "learningObjective": "Ligar os dons de Eclesiastes ao Pai das luzes.",

@@ -172,7 +172,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ventre"
+          "text": "pés"
         },
         {
           "id": "b",
@@ -180,16 +180,16 @@
         },
         {
           "id": "c",
-          "text": "pés"
+          "text": "ventre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seja o que anda sobre o ventre",
       "feedbackCorrect": "O verso lista quem anda sobre o ventre, sobre quatro patas e com muitos pés.",
       "feedbackWrong": {
-        "b": "\"Patas\" são de outro grupo do verso.",
-        "c": "\"Pés\" são do que tem muitos."
+        "a": "\"Pés\" são do que tem muitos.",
+        "b": "\"Patas\" são de outro grupo do verso."
       },
       "hint": "Pense na cobra.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (11:42).",
@@ -212,29 +212,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Da terra do Egito"
-        },
-        {
-          "id": "b",
-          "text": "Da cidade de Ur"
-        },
-        {
-          "id": "c",
           "text": "Do deserto de Sinai"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Da terra de Canaã"
+        },
+        {
+          "id": "c",
+          "text": "Da cidade de Ur"
+        },
+        {
+          "id": "d",
+          "text": "Da terra do Egito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "que vos tirei da terra do Egito",
       "feedbackCorrect": "A saída do Egito sustenta o chamado à santidade.",
       "feedbackWrong": {
-        "b": "Ur é de Abraão.",
-        "c": "Eles estão no deserto agora.",
-        "d": "Canaã é para onde vão."
+        "a": "Eles estão no deserto agora.",
+        "b": "Canaã é para onde vão.",
+        "c": "Ur é de Abraão."
       },
       "hint": "Veja a terra da escravidão.",
       "learningObjective": "Escolher a leitura que o texto sustenta (11:45).",
@@ -302,24 +302,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mãos"
-        },
-        {
-          "id": "b",
           "text": "tendas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "almas"
+        },
+        {
+          "id": "c",
+          "text": "mãos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não tornem suas almas abomináveis",
       "feedbackCorrect": "O que se come atinge a pessoa inteira.",
       "feedbackWrong": {
-        "a": "O verso não fala das mãos.",
-        "b": "As tendas não são citadas."
+        "a": "As tendas não são citadas.",
+        "c": "O verso não fala das mãos."
       },
       "hint": "Veja que a contaminação vai além do prato.",
       "learningObjective": "Lembrar a palavra exata do versículo (11:43).",
@@ -350,24 +350,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O motivo das regras é a santidade de Deus"
-        },
-        {
-          "id": "b",
           "text": "As regras eram só para a saúde do povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "As regras valiam só para os sacerdotes"
+        },
+        {
+          "id": "c",
+          "text": "O motivo das regras é a santidade de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois eu sou santo",
       "feedbackCorrect": "A lista termina mostrando o porquê: Deus é santo.",
       "feedbackWrong": {
-        "b": "O verso dá um motivo: Deus é santo.",
-        "c": "A lei é para todo o povo."
+        "a": "O verso dá um motivo: Deus é santo.",
+        "b": "A lei é para todo o povo."
       },
       "hint": "Veja o que Deus diz de si mesmo ao dar a ordem.",
       "learningObjective": "Ligar o versículo ao seu contexto (11:44).",
@@ -425,24 +425,24 @@
       "options": [
         {
           "id": "a",
-          "text": "contaminareis"
+          "text": "arrastam"
         },
         {
           "id": "b",
-          "text": "consagrareis"
+          "text": "contaminareis"
         },
         {
           "id": "c",
-          "text": "arrastam"
+          "text": "consagrareis"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "vós vos consagrareis",
       "feedbackCorrect": "Consagrar-se é separar-se para Deus.",
       "feedbackWrong": {
-        "a": "\"Contaminareis\" é o que não devem fazer.",
-        "c": "\"Arrastam\" fala das criaturas."
+        "a": "\"Arrastam\" fala das criaturas.",
+        "b": "\"Contaminareis\" é o que não devem fazer."
       },
       "hint": "Veja o verbo que vem antes de \"sereis santos\".",
       "learningObjective": "Localizar no versículo o que a pergunta pede (11:44).",
@@ -465,28 +465,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque o povo pertence ao Deus santo"
-        },
-        {
-          "id": "b",
           "text": "Porque esses animais eram caros demais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porque o Egito comia esses animais"
+        },
+        {
+          "id": "c",
+          "text": "Porque o povo pertence ao Deus santo"
         },
         {
           "id": "d",
           "text": "Porque os sacerdotes queriam a carne"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois eu sou santo",
       "feedbackCorrect": "A pureza do povo reflete o seu Deus.",
       "feedbackWrong": {
-        "b": "O texto não fala de preço.",
-        "c": "O Egito não é citado aqui.",
+        "a": "O texto não fala de preço.",
+        "b": "O Egito não é citado aqui.",
         "d": "Os sacerdotes não pedem a carne."
       },
       "hint": "Veja quem Deus diz que é.",
@@ -555,24 +555,24 @@
       "options": [
         {
           "id": "a",
-          "text": "seis"
+          "text": "duas"
         },
         {
           "id": "b",
-          "text": "quatro"
+          "text": "seis"
         },
         {
           "id": "c",
-          "text": "duas"
+          "text": "quatro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o que se move sobre quatro patas",
       "feedbackCorrect": "O verso cita quem se move sobre quatro patas.",
       "feedbackWrong": {
-        "a": "Seis não aparece no verso.",
-        "c": "Duas não aparece no verso."
+        "a": "Duas não aparece no verso.",
+        "b": "Seis não aparece no verso."
       },
       "hint": "Veja os três modos de rastejar do verso.",
       "learningObjective": "Lembrar a palavra exata do versículo (11:42).",
@@ -603,24 +603,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Santidade só no passado"
-        },
-        {
-          "id": "b",
           "text": "Santidade sem relação com Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Santidade como a de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Santidade só no passado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sereis santos, pois eu sou santo",
       "feedbackCorrect": "Pedro cita Levítico para chamar os cristãos à santidade.",
       "feedbackWrong": {
-        "a": "Pedro aplica a ordem aos cristãos.",
-        "b": "Pedro dá o motivo: Deus é santo."
+        "a": "Pedro dá o motivo: Deus é santo.",
+        "c": "Pedro aplica a ordem aos cristãos."
       },
       "hint": "Veja o motivo que Pedro repete.",
       "learningObjective": "Ligar o versículo ao seu contexto (11:44).",
@@ -679,7 +679,7 @@
       "options": [
         {
           "id": "a",
-          "text": "distinção"
+          "text": "consumidos"
         },
         {
           "id": "b",
@@ -687,16 +687,16 @@
         },
         {
           "id": "c",
-          "text": "consumidos"
+          "text": "distinção"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fazer a distinção",
       "feedbackCorrect": "A lei ensina a separar.",
       "feedbackWrong": {
-        "b": "Animais são o assunto.",
-        "c": "\"Consumidos\" fala do que se come."
+        "a": "\"Consumidos\" fala do que se come.",
+        "b": "Animais são o assunto."
       },
       "hint": "Veja o substantivo que nomeia a separação.",
       "learningObjective": "Localizar no versículo o que a pergunta pede (11:47).",
@@ -719,7 +719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela é o preço para ser tirado do Egito"
+          "text": "Ela responde ao Deus que salvou o povo"
         },
         {
           "id": "b",
@@ -727,21 +727,21 @@
         },
         {
           "id": "c",
-          "text": "Ela responde ao Deus que salvou o povo"
+          "text": "Ela vale enquanto o povo está no deserto"
         },
         {
           "id": "d",
-          "text": "Ela vale enquanto o povo está no deserto"
+          "text": "Ela é o preço para ser tirado do Egito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que vos tirei da terra do Egito",
       "feedbackCorrect": "Primeiro a salvação, depois o chamado.",
       "feedbackWrong": {
-        "a": "A saída do Egito já aconteceu.",
         "b": "O chamado é a todo o povo.",
-        "d": "O texto não põe prazo."
+        "c": "O texto não põe prazo.",
+        "d": "A saída do Egito já aconteceu."
       },
       "hint": "Veja o que Deus já fez pelo povo.",
       "learningObjective": "Escolher a leitura que o texto sustenta (11:45).",
@@ -787,7 +787,7 @@
       "feedbackWrong": {
         "default": "O chamado vem como resposta ao que Deus fez."
       },
-      "hint": "Pense no que vem antes do \"portanto\".",
+      "hint": "Considere: a santidade cabe porque ele os tirou do Egito.",
       "learningObjective": "Reconhecer a sequência do texto (11:44–45).",
       "evidence": [
         "Levítico 11:44–45"
@@ -809,7 +809,7 @@
       "options": [
         {
           "id": "a",
-          "text": "águas"
+          "text": "cavernas"
         },
         {
           "id": "b",
@@ -817,16 +817,16 @@
         },
         {
           "id": "c",
-          "text": "cavernas"
+          "text": "águas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "toda alma vivente que se move nas águas",
       "feedbackCorrect": "A lei abrange terra, céu e águas.",
       "feedbackWrong": {
-        "b": "Árvores não são citadas.",
-        "c": "O verso não fala de cavernas."
+        "a": "O verso não fala de cavernas.",
+        "b": "Árvores não são citadas."
       },
       "hint": "Veja o lugar dos peixes.",
       "learningObjective": "Lembrar a palavra exata do versículo (11:46).",
@@ -861,11 +861,11 @@
         },
         {
           "id": "b",
-          "text": "Vida igual à de todos"
+          "text": "Santidade só exterior"
         },
         {
           "id": "c",
-          "text": "Santidade só exterior"
+          "text": "Vida igual à de todos"
         }
       ],
       "correctOptionId": "a",
@@ -873,8 +873,8 @@
       "evidenceSpan": "não contaminareis as vossas almas",
       "feedbackCorrect": "Paulo pede uma vida diferente, transformada por dentro.",
       "feedbackWrong": {
-        "b": "Paulo diz não vos conformeis.",
-        "c": "Paulo fala de renovar a mente."
+        "b": "Paulo fala de renovar a mente.",
+        "c": "Paulo diz não vos conformeis."
       },
       "hint": "Veja o que Paulo pede que se renove.",
       "learningObjective": "Ligar o versículo ao seu contexto (11:44).",

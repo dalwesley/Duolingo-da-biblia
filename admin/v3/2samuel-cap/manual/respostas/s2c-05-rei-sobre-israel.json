@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 5:1–10",
     "passages": [
       {
-        "ref": "2 Samuel 5:1–10"
+        "ref": "2 Samuel 5:1–10",
+        "text": "Então, todas as tribos de Israel vieram a Davi, em Hebrom, e disseram “Aqui estamos, somos teus ossos e tua carne.” E também, no tempo em que Saul ainda era rei sobre nós, eras tu quem saía e entrava diante de Israel; e o Senhor te disse: Tu apascentarás o meu povo de Israel e serás chefe sobre Israel. Assim, todos os anciãos de Israel se reuniram com o rei em Hebrom, e o rei Davi fez com eles uma aliança em Hebrom, perante o SENHOR, e ungiram Davi rei sobre Israel. Davi tinha trinta anos quando começou a reinar; e reinou durante quarenta anos. Em Hebrom, reinou sobre Judá durante sete anos e seis meses; e em Jerusalém, reinou por trinta e três anos sobre todo Israel e Judá. O rei partiu com seus homens para Jerusalém, contra os jebuseus que habitavam naquela terra. E disseram a Davi: \"Você não entrará aqui; os cegos e os coxos o repelirão como quem diz: \"Davi não entrará neste lugar.\"\" Entretanto, Davi capturou a fortaleza de Sião; esta é a Cidade de Davi. E Davi disse naquele dia: \"Todo aquele que estiver disposto a ferir os jebuseus e subir pelo canal subterrâneo, ferindo os cegos e os coxos, a quem a alma de Davi aborrece, será chefe e capitão.\" Por isso se diz: \"Nem cego nem coxo entrará nesta casa.\" Assim, Davi habitou na fortaleza e a chamou de Cidade de Davi; e foi edificando ao redor, desde Milo até o interior. E Davi ia se fortalecendo em poder cada vez mais, pois o Senhor, Deus dos Exércitos, era com ele."
       }
     ],
     "context": "As tribos vêm a Hebrom, ungem Davi sobre Israel e ele toma Sião. O texto fecha: o Senhor dos Exércitos era com ele.",
@@ -106,7 +107,8 @@
       },
       {
         "ref": "Salmos 78:70–71",
-        "bridge": "De pastor a rei"
+        "bridge": "De pastor a rei",
+        "text": "Escolheu também a Davi, seu servo, e o retirou dos campos das ovelhas. E o retirou do cuidado das ovelhas e suas crias, para apascentar a Jacó, seu povo, e a Israel, sua herança."
       },
       {
         "ref": "1 Crônicas 11:4–9",
@@ -156,25 +158,25 @@
       "options": [
         {
           "id": "a",
-          "text": "fortaleza"
-        },
-        {
-          "id": "b",
           "text": "capturou"
         },
         {
+          "id": "b",
+          "text": "fortaleza"
+        },
+        {
           "id": "c",
-          "text": "Sião"
+          "text": "Entretanto"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "capturou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "fortaleza",
+      "feedbackCorrect": "Isso: \"fortaleza\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"capturou\" está no versículo, mas não responde à pergunta.",
+        "c": "\"Entretanto\" está no versículo, mas não responde à pergunta."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache o que Davi toma, antes do nome Sião.",
       "learningObjective": "Identificar a fortaleza.",
       "evidence": [
         "2 Samuel 5:7"
@@ -188,7 +190,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Tu apascentarás o meu povo de Israel"
+          "text": "Apascentarás o povo de Israel"
         },
         {
           "id": "b",
@@ -246,7 +248,7 @@
       "feedbackWrong": {
         "default": "Comece pelos anciãos."
       },
-      "hint": "O que fecha o verso?",
+      "hint": "Israel inteiro vai até Davi, não Davi até Israel.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "2 Samuel 5:3"
@@ -290,7 +292,8 @@
       "question": "O que 2 Samuel 5:10 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 5:10",
       "passageA": {
-        "ref": "2 Samuel 5:10"
+        "ref": "2 Samuel 5:10",
+        "text": "E Davi ia se fortalecendo em poder cada vez mais, pois o Senhor, Deus dos Exércitos, era com ele."
       },
       "passageB": {
         "ref": "Contexto",
@@ -299,7 +302,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor dos Exércitos com ele"
+          "text": "Abandono em Sião"
         },
         {
           "id": "b",
@@ -307,17 +310,17 @@
         },
         {
           "id": "c",
-          "text": "Abandono em Sião"
+          "text": "Senhor dos Exércitos com ele"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "pois o Senhor, Deus dos Exércitos, era com ele",
       "feedbackCorrect": "Presença que fortalece.",
       "feedbackWrong": {
-        "b": "Há causa divina.",
-        "c": "Há presença."
+        "a": "Há presença.",
+        "b": "Há causa divina."
       },
-      "hint": "Por que ele se fortalece?",
+      "hint": "Veja de onde vem a força de Davi.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 5:10"
@@ -348,25 +351,25 @@
       "options": [
         {
           "id": "a",
-          "text": "poder"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "fortalecendo"
+          "text": "poder"
         },
         {
           "id": "c",
           "text": "cada"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "fortalecendo",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "evidenceSpan": "pois",
+      "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que explica por que Davi cresce.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Samuel 5:10"
@@ -380,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Desafio dos jebuseus; entretanto Davi captura Sião"
+          "text": "Os jebuseus desafiam e Davi toma Sião"
         },
         {
           "id": "b",
@@ -438,7 +441,7 @@
       "feedbackWrong": {
         "default": "Comece pelas tribos."
       },
-      "hint": "O que fecha o trecho?",
+      "hint": "Veja o que a chegada do povo muda no reinado.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 5:1",
@@ -483,10 +486,12 @@
       "question": "O que liga 2 Samuel 5:2 a Salmos 78:70–71?",
       "verseRef": "2 Samuel 5:2",
       "passageA": {
-        "ref": "2 Samuel 5:2"
+        "ref": "2 Samuel 5:2",
+        "text": "E também, no tempo em que Saul ainda era rei sobre nós, eras tu quem saía e entrava diante de Israel; e o Senhor te disse: Tu apascentarás o meu povo de Israel e serás chefe sobre Israel."
       },
       "passageB": {
-        "ref": "Salmos 78:70–71"
+        "ref": "Salmos 78:70–71",
+        "text": "Escolheu também a Davi, seu servo, e o retirou dos campos das ovelhas. E o retirou do cuidado das ovelhas e suas crias, para apascentar a Jacó, seu povo, e a Israel, sua herança."
       },
       "options": [
         {
@@ -541,25 +546,25 @@
       "options": [
         {
           "id": "a",
-          "text": "cada"
+          "text": "poder"
         },
         {
           "id": "b",
-          "text": "poder"
+          "text": "cada"
         },
         {
           "id": "c",
           "text": "Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "poder",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "evidenceSpan": "Senhor",
+      "feedbackCorrect": "Isso: \"Senhor\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"poder\" está no versículo, mas não responde à pergunta.",
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja quem estava com Davi.",
       "learningObjective": "Tocar Exércitos.",
       "evidence": [
         "2 Samuel 5:10"
@@ -573,7 +578,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor estabelece Davi; a força não é só dele"
+          "text": "O Senhor estabelece Davi, não só a força"
         },
         {
           "id": "b",
@@ -640,30 +645,30 @@
     {
       "difficulty": "profundezas",
       "type": "complete",
-      "question": "Em 2 Samuel 5:7, complete: esta é a Cidade de ___.",
+      "question": "Em 2 Samuel 5:7, complete: capturou a fortaleza de ___.",
       "verseRef": "2 Samuel 5:7",
       "options": [
         {
           "id": "a",
-          "text": "Davi"
+          "text": "Sião"
         },
         {
           "id": "b",
-          "text": "Saul"
+          "text": "Hebrom"
         },
         {
           "id": "c",
-          "text": "Joabe"
+          "text": "Gate"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "esta é a Cidade de Davi",
       "feedbackCorrect": "Davi.",
       "feedbackWrong": {
-        "b": "Não é Saul.",
-        "c": "Não é Joabe."
+        "b": "O versículo não traz “Hebrom” nesta lacuna.",
+        "c": "O versículo não traz “Gate” nesta lacuna."
       },
-      "hint": "Veja o novo nome.",
+      "hint": "Veja o nome da fortaleza antes de virar cidade do rei.",
       "learningObjective": "Lembrar Davi.",
       "evidence": [
         "2 Samuel 5:7"
@@ -675,7 +680,8 @@
       "question": "O que liga 2 Samuel 5:2 a 1 Samuel 16:11–13?",
       "verseRef": "2 Samuel 5:2",
       "passageA": {
-        "ref": "2 Samuel 5:2"
+        "ref": "2 Samuel 5:2",
+        "text": "E também, no tempo em que Saul ainda era rei sobre nós, eras tu quem saía e entrava diante de Israel; e o Senhor te disse: Tu apascentarás o meu povo de Israel e serás chefe sobre Israel."
       },
       "passageB": {
         "ref": "1 Samuel 16:11–13"

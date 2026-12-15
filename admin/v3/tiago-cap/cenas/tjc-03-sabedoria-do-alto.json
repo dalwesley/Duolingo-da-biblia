@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "entendido"
-        },
-        {
-          "id": "b",
           "text": "mansidão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ações"
+        },
+        {
+          "id": "c",
+          "text": "entendido"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a mansidão que é fruto da sabedoria",
       "feedbackCorrect": "O sábio mostra a mansidão por meio de suas boas ações.",
       "feedbackWrong": {
-        "a": "Entendido descreve o sábio, e não o que ele deve mostrar.",
-        "c": "As ações são o meio de mostrar, e não o que é mostrado."
+        "b": "As ações são o meio de mostrar, e não o que é mostrado.",
+        "c": "Entendido descreve o sábio, e não o que ele deve mostrar."
       },
       "hint": "Procure o que o versículo chama de fruto da sabedoria.",
       "learningObjective": "Identificar o que o sábio mostra pelas ações.",
@@ -245,25 +245,25 @@
         },
         {
           "id": "b",
-          "text": "Da experiência dos pobres"
+          "text": "Da tradição dos antigos"
         },
         {
           "id": "c",
-          "text": "Do alto"
+          "text": "Da experiência dos pobres"
         },
         {
           "id": "d",
-          "text": "Da tradição dos antigos"
+          "text": "Do alto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Essa sabedoria não vem do alto",
       "feedbackCorrect": "O texto diz que essa sabedoria não vem do alto.",
       "feedbackWrong": {
         "a": "Os mestres da lei não aparecem no versículo.",
-        "b": "A experiência dos pobres não é citada; o texto fala de origem.",
-        "d": "O versículo não fala de tradição dos antigos, mas de uma origem que não é do alto."
+        "b": "O versículo não fala de tradição dos antigos, mas de uma origem que não é do alto.",
+        "c": "A experiência dos pobres não é citada; o texto fala de origem."
       },
       "hint": "Veja a negação logo no começo do versículo.",
       "learningObjective": "Reconhecer de onde essa sabedoria não vem.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela inveja e pelo espírito faccioso; os efeitos vêm depois."
       },
-      "hint": "O versículo abre com a causa e termina com os efeitos.",
+      "hint": "Siga o que se instala rumo ao que se espalha.",
       "learningObjective": "Seguir a ordem do texto sobre inveja e confusão.",
       "evidence": [
         "Tiago 3:16"
@@ -331,11 +331,11 @@
       "options": [
         {
           "id": "a",
-          "text": "rica"
+          "text": "veloz"
         },
         {
           "id": "b",
-          "text": "veloz"
+          "text": "rica"
         },
         {
           "id": "c",
@@ -347,8 +347,8 @@
       "evidenceSpan": "A sabedoria que vem do alto é, primeiramente, pura",
       "feedbackCorrect": "A primeira marca da sabedoria do alto é a pureza.",
       "feedbackWrong": {
-        "a": "Riqueza não é traço da sabedoria do alto no versículo.",
-        "b": "Velocidade não aparece na lista de traços do versículo."
+        "a": "Velocidade não aparece na lista de traços do versículo.",
+        "b": "Riqueza não é traço da sabedoria do alto no versículo."
       },
       "hint": "Veja a primeira característica da lista.",
       "learningObjective": "Lembrar a primeira marca da sabedoria do alto.",
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "inveja"
-        },
-        {
-          "id": "b",
           "text": "Mas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "verdade"
+        },
+        {
+          "id": "c",
+          "text": "inveja"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas, se vocês têm inveja amarga",
       "feedbackCorrect": "O \"Mas\" vira o argumento: da mansidão para a inveja e as contendas.",
       "feedbackWrong": {
-        "a": "A inveja é o que o contraste revela, e não a palavra que o marca.",
-        "c": "A verdade aparece no fim, e não na virada do argumento."
+        "b": "A verdade aparece no fim, e não na virada do argumento.",
+        "c": "A inveja é o que o contraste revela, e não a palavra que o marca."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note a virada nas contendas do coração.",
       "learningObjective": "Tocar o marcador de contraste entre mansidão e inveja.",
       "evidence": [
         "Tiago 3:14"
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A confusão é que dá origem à inveja"
+          "text": "A inveja só prejudica quem a sente"
         },
         {
           "id": "b",
@@ -502,11 +502,11 @@
         },
         {
           "id": "c",
-          "text": "A inveja só prejudica quem a sente"
+          "text": "A confusão é que dá origem à inveja"
         },
         {
           "id": "d",
-          "text": "A inveja e o espírito faccioso produzem desordem e maldade"
+          "text": "Inveja e facção geram desordem e maldade"
         }
       ],
       "correctOptionId": "d",
@@ -514,9 +514,9 @@
       "evidenceSpan": "onde há inveja e sentimento faccioso, ali há confusão",
       "feedbackCorrect": "A inveja e o sentimento faccioso são a causa da confusão e das coisas más.",
       "feedbackWrong": {
-        "a": "A ordem é inversa: a inveja vem antes e produz a confusão.",
+        "a": "O texto fala de confusão e coisas más ao redor, e não só de quem inveja.",
         "b": "O texto mostra o oposto: onde há inveja, há confusão.",
-        "c": "O texto fala de confusão e coisas más ao redor, e não só de quem inveja."
+        "c": "A ordem é inversa: a inveja vem antes e produz a confusão."
       },
       "hint": "Veja o que existe \"ali\", onde há inveja.",
       "learningObjective": "Relacionar a inveja aos seus efeitos na comunidade.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Siga a ordem do texto: primeiro a pureza; o fruto da justiça fecha."
       },
-      "hint": "Os marcadores primeiramente e depois mostram a ordem.",
+      "hint": "Siga a raiz limpa rumo ao que a concórdia produz.",
       "learningObjective": "Ordenar os traços da sabedoria do alto até o seu fruto.",
       "evidence": [
         "Tiago 3:17–18"
@@ -584,24 +584,24 @@
       "options": [
         {
           "id": "a",
-          "text": "semeado"
-        },
-        {
-          "id": "b",
           "text": "vendido"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "colhido"
+        },
+        {
+          "id": "c",
+          "text": "semeado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O fruto da justiça é semeado em paz",
       "feedbackCorrect": "O fruto da justiça é semeado em paz: a paz é o solo onde ele nasce.",
       "feedbackWrong": {
-        "b": "Vender não aparece: o fruto da justiça é semeado.",
-        "c": "A colheita viria depois; o versículo fala do começo, o plantio."
+        "a": "Vender não aparece: o fruto da justiça é semeado.",
+        "b": "A colheita viria depois; o versículo fala do começo, o plantio."
       },
       "hint": "Pense no verbo que descreve o começo de uma plantação.",
       "learningObjective": "Lembrar a ação que liga a paz ao fruto da justiça.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz como fuga da justiça"
+          "text": "Bênção para quem promove a paz"
         },
         {
           "id": "b",
-          "text": "Paz só para os fortes"
+          "text": "Paz como fuga da justiça"
         },
         {
           "id": "c",
-          "text": "Bênção para quem promove a paz"
+          "text": "Paz só para os fortes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para os que promovem a paz",
       "feedbackCorrect": "Tiago e Jesus ligam a paz a uma recompensa para quem a promove.",
       "feedbackWrong": {
-        "a": "Em Tiago, a paz é o solo da justiça, e não fuga dela.",
-        "b": "Nenhum dos textos limita a paz aos fortes; falam de quem a promove."
+        "b": "Em Tiago, a paz é o solo da justiça, e não fuga dela.",
+        "c": "Nenhum dos textos limita a paz aos fortes; falam de quem a promove."
       },
       "hint": "Compare o que os dois textos dizem de quem promove a paz.",
       "learningObjective": "Ligar o fruto da paz em Tiago à bem-aventurança de Jesus.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tratável"
+          "text": "imparcial"
         },
         {
           "id": "b",
-          "text": "imparcial"
+          "text": "tratável"
         },
         {
           "id": "c",
           "text": "indulgente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "imparcial e sem fingimento",
       "feedbackCorrect": "Imparcial diz que a sabedoria do alto não separa as pessoas por aparência.",
       "feedbackWrong": {
-        "a": "Tratável diz que ela é aberta à correção, e não que não faz favoritismo.",
+        "b": "Tratável diz que ela é aberta à correção, e não que não faz favoritismo.",
         "c": "Indulgente fala de benignidade, e não de ausência de favoritismo."
       },
       "hint": "Procure a palavra que descreve quem não toma partido.",
@@ -748,19 +748,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Inveja e espírito faccioso mostram uma sabedoria que não é de Deus"
+          "text": "Inveja e facção: sabedoria que não é de Deus"
         },
         {
           "id": "b",
-          "text": "Toda sabedoria vem do alto, mesmo com contendas"
-        },
-        {
-          "id": "c",
           "text": "A inveja é sinal de zelo por uma boa causa"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A confusão é só falta de organização"
+        },
+        {
+          "id": "d",
+          "text": "Toda sabedoria vem do alto, mesmo com contendas"
         }
       ],
       "correctOptionId": "a",
@@ -768,9 +768,9 @@
       "evidenceSpan": "Essa sabedoria não vem do alto; antes, é terrena, animal e demoníaca",
       "feedbackCorrect": "O texto diz que essa sabedoria não vem do alto e que seu fruto é a confusão.",
       "feedbackWrong": {
-        "b": "Tiago diz expressamente que essa sabedoria não vem do alto.",
-        "c": "O versículo liga a inveja à confusão e ao mal, e não ao zelo.",
-        "d": "O texto liga a confusão à inveja e ao espírito faccioso."
+        "b": "O versículo liga a inveja à confusão e ao mal, e não ao zelo.",
+        "c": "O texto liga a confusão à inveja e ao espírito faccioso.",
+        "d": "Tiago diz expressamente que essa sabedoria não vem do alto."
       },
       "hint": "Ligue a origem da sabedoria ao seu fruto.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a falsa sabedoria.",

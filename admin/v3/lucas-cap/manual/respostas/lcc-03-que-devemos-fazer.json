@@ -2,8 +2,12 @@
   "study": {
     "passageRef": "Lucas 3:10–14",
     "passages": [
-      { "ref": "Lucas 3:10–14" },
-      { "ref": "Lucas 3:7–9" }
+      {
+        "ref": "Lucas 3:10–14"
+      },
+      {
+        "ref": "Lucas 3:7–9"
+      }
     ],
     "context": "João Batista fala às multidões que saíam para o batismo. Ele anuncia a ira que se aproxima e pede fruto, não apenas o nome de Abraão. Multidão, publicanos e soldados passam a perguntar o que devem fazer.",
     "keyword": "frutos",
@@ -95,9 +99,18 @@
       }
     ],
     "crossRefs": [
-      { "ref": "Isaías 58:7", "bridge": "Repartir pão e roupa" },
-      { "ref": "Lucas 19:8", "bridge": "Restituir o cobro indevido" },
-      { "ref": "Mateus 3:8", "bridge": "Mesmo apelo ao fruto" }
+      {
+        "ref": "Isaías 58:7",
+        "bridge": "Repartir pão e roupa"
+      },
+      {
+        "ref": "Lucas 19:8",
+        "bridge": "Restituir o cobro indevido"
+      },
+      {
+        "ref": "Mateus 3:8",
+        "bridge": "Mesmo apelo ao fruto"
+      }
     ],
     "misreadings": [
       {
@@ -130,7 +143,9 @@
       },
       "hint": "Veja quem chega e o que essa gente pergunta a João.",
       "learningObjective": "Reconhecer que os publicanos vieram ao batismo e perguntaram o que fazer.",
-      "evidence": ["Lucas 3:12"]
+      "evidence": [
+        "Lucas 3:12"
+      ]
     },
     {
       "difficulty": "semente",
@@ -138,9 +153,18 @@
       "question": "Em Lucas 3:11, toque o item que está em dobro.",
       "verseRef": "Lucas 3:11",
       "options": [
-        { "id": "a", "text": "alimento" },
-        { "id": "b", "text": "duas túnicas" },
-        { "id": "c", "text": "faça o mesmo" }
+        {
+          "id": "a",
+          "text": "alimento"
+        },
+        {
+          "id": "b",
+          "text": "duas túnicas"
+        },
+        {
+          "id": "c",
+          "text": "faça o mesmo"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "duas túnicas",
@@ -151,7 +175,9 @@
       },
       "hint": "Olhe o objeto citado no começo do versículo.",
       "learningObjective": "Identificar o item em dobro que deve ser repartido.",
-      "evidence": ["Lucas 3:11"]
+      "evidence": [
+        "Lucas 3:11"
+      ]
     },
     {
       "difficulty": "semente",
@@ -159,10 +185,22 @@
       "question": "Segundo Lucas 3:13, o que João disse aos publicanos?",
       "verseRef": "Lucas 3:13",
       "options": [
-        { "id": "a", "text": "Não exigir além do que já estava marcado" },
-        { "id": "b", "text": "Devolver quatro vezes o que tinham cobrado" },
-        { "id": "c", "text": "Deixar o ofício e seguir João no deserto" },
-        { "id": "d", "text": "Cobrar um pouco mais e repartir com os pobres" }
+        {
+          "id": "a",
+          "text": "Não exigir além do que já estava marcado"
+        },
+        {
+          "id": "b",
+          "text": "Devolver quatro vezes o que tinham cobrado"
+        },
+        {
+          "id": "c",
+          "text": "Deixar o ofício e seguir João no deserto"
+        },
+        {
+          "id": "d",
+          "text": "Cobrar um pouco mais e repartir com os pobres"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Não exijam além do que foi estabelecido.",
@@ -174,7 +212,9 @@
       },
       "hint": "Leia a frase curta que João diz aos publicanos.",
       "learningObjective": "Reconhecer o limite que João põe ao cobro dos publicanos.",
-      "evidence": ["Lucas 3:13"]
+      "evidence": [
+        "Lucas 3:13"
+      ]
     },
     {
       "difficulty": "semente",
@@ -182,11 +222,24 @@
       "question": "Monte Lucas 3:9 na ordem do texto.",
       "verseRef": "Lucas 3:9",
       "options": [
-        { "id": "a", "text": "Já está colocado o machado à raiz das árvores" },
-        { "id": "b", "text": "toda árvore, pois, que não produz bom fruto" },
-        { "id": "c", "text": "será cortada e lançada ao fogo" }
+        {
+          "id": "a",
+          "text": "Já está colocado o machado à raiz das árvores"
+        },
+        {
+          "id": "b",
+          "text": "toda árvore, pois, que não produz bom fruto"
+        },
+        {
+          "id": "c",
+          "text": "será cortada e lançada ao fogo"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "Já está colocado o machado à raiz das árvores",
       "feedbackCorrect": "O versículo vai do machado na raiz ao fruto e, no fim, ao corte no fogo.",
       "feedbackWrong": {
@@ -194,7 +247,9 @@
       },
       "hint": "A primeira frase fala do machado. O fogo vem no fim.",
       "learningObjective": "Reconhecer a sequência do aviso sobre o machado e o fruto.",
-      "evidence": ["Lucas 3:9"]
+      "evidence": [
+        "Lucas 3:9"
+      ]
     },
     {
       "difficulty": "semente",
@@ -202,35 +257,57 @@
       "question": "Em Lucas 3:14, com o que os soldados devem contentar-se?",
       "verseRef": "Lucas 3:14",
       "options": [
-        { "id": "a", "text": "ordenado" },
-        { "id": "b", "text": "soldo" },
-        { "id": "c", "text": "salário" }
+        {
+          "id": "a",
+          "text": "salário"
+        },
+        {
+          "id": "b",
+          "text": "elogio"
+        },
+        {
+          "id": "c",
+          "text": "saque"
+        }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "contentai-vos com o salário de vocês",
       "feedbackCorrect": "João não tira a paga. Manda os soldados viverem do salário, sem abuso.",
       "feedbackWrong": {
-        "a": "Ordenado é ideia próxima, mas o versículo nomeia o salário.",
-        "b": "Soldo é sinônimo, mas a palavra do texto é salário."
+        "b": "Elogio não é o que João manda aceitar.",
+        "c": "Saque é justamente o que João proíbe."
       },
       "hint": "Olhe com o que eles devem contentar-se, no fim da fala.",
       "learningObjective": "Lembrar com o que os soldados devem contentar-se.",
-      "evidence": ["Lucas 3:14"]
+      "evidence": [
+        "Lucas 3:14"
+      ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
       "question": "O que Lucas 3:8 comunica que se liga a este contexto?",
       "verseRef": "Lucas 3:8",
-      "passageA": { "ref": "Lucas 3:8" },
+      "passageA": {
+        "ref": "Lucas 3:8"
+      },
       "passageB": {
         "ref": "Contexto",
         "text": "Ter Abraão por pai não substitui o fruto que João exige."
       },
       "options": [
-        { "id": "a", "text": "Ira sem qualquer aviso" },
-        { "id": "b", "text": "Fruto acima da origem" },
-        { "id": "c", "text": "Pedras no lugar do povo" }
+        {
+          "id": "a",
+          "text": "Ira sem qualquer aviso"
+        },
+        {
+          "id": "b",
+          "text": "Fruto acima da origem"
+        },
+        {
+          "id": "c",
+          "text": "Pedras no lugar do povo"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Produzam frutos dignos de arrependimento",
@@ -241,7 +318,9 @@
       },
       "hint": "Compare o pedido de fruto com a frase sobre Abraão.",
       "learningObjective": "Ligar Lucas 3:8 ao fato de que a origem não substitui o fruto.",
-      "evidence": ["Lucas 3:8"]
+      "evidence": [
+        "Lucas 3:8"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -256,7 +335,9 @@
       },
       "hint": "Repare no contraste que fecha a resposta aos soldados.",
       "learningObjective": "Compreender que o contraste não pede saída do ofício.",
-      "evidence": ["Lucas 3:14"]
+      "evidence": [
+        "Lucas 3:14"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -264,9 +345,18 @@
       "question": "Em Lucas 3:10, toque a palavra que liga o alerta à pergunta da multidão.",
       "verseRef": "Lucas 3:10",
       "options": [
-        { "id": "a", "text": "multidão" },
-        { "id": "b", "text": "fazer" },
-        { "id": "c", "text": "então" }
+        {
+          "id": "a",
+          "text": "multidão"
+        },
+        {
+          "id": "b",
+          "text": "fazer"
+        },
+        {
+          "id": "c",
+          "text": "então"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "então",
@@ -277,7 +367,9 @@
       },
       "hint": "Procure a palavra curta entre vírgulas, dentro da pergunta.",
       "learningObjective": "Reconhecer a palavra que liga o alerta à pergunta.",
-      "evidence": ["Lucas 3:10"]
+      "evidence": [
+        "Lucas 3:10"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -285,10 +377,22 @@
       "question": "Que relação a pergunta de Lucas 3:10 tem com o aviso de João?",
       "verseRef": "Lucas 3:9–10",
       "options": [
-        { "id": "a", "text": "A pergunta segue o aviso e pede um passo concreto" },
-        { "id": "b", "text": "A multidão recusa o aviso e pede outro batismo" },
-        { "id": "c", "text": "A pergunta troca o fruto por regra de sacerdotes" },
-        { "id": "d", "text": "A fala encerra a cena antes de qualquer resposta" }
+        {
+          "id": "a",
+          "text": "A pergunta segue o aviso e pede um passo concreto"
+        },
+        {
+          "id": "b",
+          "text": "A multidão recusa o aviso e pede outro batismo"
+        },
+        {
+          "id": "c",
+          "text": "A pergunta troca o fruto por regra de sacerdotes"
+        },
+        {
+          "id": "d",
+          "text": "A fala encerra a cena antes de qualquer resposta"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "O que devemos, então, fazer?",
@@ -300,7 +404,9 @@
       },
       "hint": "Observe a palavra que une o aviso à pergunta da multidão.",
       "learningObjective": "Relacionar a pergunta da multidão ao aviso anterior.",
-      "evidence": ["Lucas 3:9–10"]
+      "evidence": [
+        "Lucas 3:9–10"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -308,11 +414,24 @@
       "question": "Em que ordem se movem os três blocos desta cena?",
       "verseRef": "Lucas 3:7–8",
       "options": [
-        { "id": "a", "text": "João exige fruto e alerta sobre o corte" },
-        { "id": "b", "text": "A multidão aprende a repartir o que tem" },
-        { "id": "c", "text": "Publicanos e soldados recebem limites justos" }
+        {
+          "id": "a",
+          "text": "João exige fruto e alerta sobre o corte"
+        },
+        {
+          "id": "b",
+          "text": "A multidão aprende a repartir o que tem"
+        },
+        {
+          "id": "c",
+          "text": "Publicanos e soldados recebem limites justos"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "Produzam frutos dignos de arrependimento",
       "feedbackCorrect": "Primeiro o alerta do fruto, depois o repartir, e então os limites do ofício.",
       "feedbackWrong": {
@@ -320,7 +439,11 @@
       },
       "hint": "O machado e o fruto vêm antes das respostas práticas.",
       "learningObjective": "Compreender os três movimentos da cena, do alerta ao limite.",
-      "evidence": ["Lucas 3:7–9", "Lucas 3:10–11", "Lucas 3:12–14"]
+      "evidence": [
+        "Lucas 3:7–9",
+        "Lucas 3:10–11",
+        "Lucas 3:12–14"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -328,9 +451,18 @@
       "question": "Em Lucas 3:13, que palavra marca o limite do cobro?",
       "verseRef": "Lucas 3:13",
       "options": [
-        { "id": "a", "text": "estabelecido" },
-        { "id": "b", "text": "devido" },
-        { "id": "c", "text": "cobrado" }
+        {
+          "id": "a",
+          "text": "estabelecido"
+        },
+        {
+          "id": "b",
+          "text": "devido"
+        },
+        {
+          "id": "c",
+          "text": "cobrado"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Não exijam além do que foi estabelecido.",
@@ -341,19 +473,34 @@
       },
       "hint": "Leia o limite no fim da frase dita aos publicanos.",
       "learningObjective": "Lembrar a palavra que marca o teto do cobro.",
-      "evidence": ["Lucas 3:13"]
+      "evidence": [
+        "Lucas 3:13"
+      ]
     },
     {
       "difficulty": "caminhada",
       "type": "connect",
       "question": "O que liga Lucas 3:11 a Isaías 58:7?",
       "verseRef": "Lucas 3:11",
-      "passageA": { "ref": "Lucas 3:11" },
-      "passageB": { "ref": "Isaías 58:7" },
+      "passageA": {
+        "ref": "Lucas 3:11"
+      },
+      "passageB": {
+        "ref": "Isaías 58:7"
+      },
       "options": [
-        { "id": "a", "text": "Ameaça de corte imediato" },
-        { "id": "b", "text": "Orgulho da descendência" },
-        { "id": "c", "text": "Repartir pão e roupa" }
+        {
+          "id": "a",
+          "text": "Ameaça de corte imediato"
+        },
+        {
+          "id": "b",
+          "text": "Orgulho da descendência"
+        },
+        {
+          "id": "c",
+          "text": "Repartir pão e roupa"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "compartilhe com quem não tem",
@@ -364,7 +511,10 @@
       },
       "hint": "Compare o que cada texto manda fazer com comida e roupa.",
       "learningObjective": "Relacionar o repartir de Lucas 3:11 ao apelo de Isaías 58.",
-      "evidence": ["Lucas 3:11", "Isaías 58:7"]
+      "evidence": [
+        "Lucas 3:11",
+        "Isaías 58:7"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -379,7 +529,9 @@
       },
       "hint": "Veja a frase que João manda não começar a dizer.",
       "learningObjective": "Interpretar que a origem em Abraão não dispensa o fruto.",
-      "evidence": ["Lucas 3:8"]
+      "evidence": [
+        "Lucas 3:8"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -387,9 +539,18 @@
       "question": "Em Lucas 3:9, toque o que falta na árvore que será cortada.",
       "verseRef": "Lucas 3:9",
       "options": [
-        { "id": "a", "text": "bom fruto" },
-        { "id": "b", "text": "o machado" },
-        { "id": "c", "text": "ao fogo" }
+        {
+          "id": "a",
+          "text": "bom fruto"
+        },
+        {
+          "id": "b",
+          "text": "o machado"
+        },
+        {
+          "id": "c",
+          "text": "ao fogo"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "não produz bom fruto",
@@ -400,7 +561,9 @@
       },
       "hint": "Veja o que a árvore deixa de produzir antes do corte.",
       "learningObjective": "Localizar o critério que define a árvore cortada.",
-      "evidence": ["Lucas 3:9"]
+      "evidence": [
+        "Lucas 3:9"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -408,10 +571,22 @@
       "question": "Que leitura Lucas 3:11 sustenta sobre o arrependimento?",
       "verseRef": "Lucas 3:11",
       "options": [
-        { "id": "a", "text": "Basta a boa intenção, sem mexer no que se possui" },
-        { "id": "b", "text": "A ordem vale só para a túnica e esquece o alimento" },
-        { "id": "c", "text": "O fruto pedido é repartir o extra com quem não tem" },
-        { "id": "d", "text": "João manda ficar sem nada, não só repartir o extra" }
+        {
+          "id": "a",
+          "text": "Basta a boa intenção, sem mexer no que se possui"
+        },
+        {
+          "id": "b",
+          "text": "A ordem vale só para a túnica e esquece o alimento"
+        },
+        {
+          "id": "c",
+          "text": "O fruto pedido é repartir o extra com quem não tem"
+        },
+        {
+          "id": "d",
+          "text": "João manda ficar sem nada, não só repartir o extra"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "compartilhe com quem não tem",
@@ -423,7 +598,9 @@
       },
       "hint": "Veja o que João manda fazer com o que sobra.",
       "learningObjective": "Escolher a leitura em que o arrependimento reparte o extra.",
-      "evidence": ["Lucas 3:11"]
+      "evidence": [
+        "Lucas 3:11"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -431,19 +608,36 @@
       "question": "Qual encadeamento o texto constrói do alerta até a resposta?",
       "verseRef": "Lucas 3:10",
       "options": [
-        { "id": "a", "text": "O nome de Abraão não dispensa o fruto" },
-        { "id": "b", "text": "Os grupos perguntam como viver isso" },
-        { "id": "c", "text": "A resposta cabe no trato diário" }
+        {
+          "id": "a",
+          "text": "O nome de Abraão não dispensa o fruto"
+        },
+        {
+          "id": "b",
+          "text": "Os grupos perguntam como viver isso"
+        },
+        {
+          "id": "c",
+          "text": "A resposta cabe no trato diário"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "O que devemos, então, fazer?",
       "feedbackCorrect": "Sem o nome no lugar do fruto, a pergunta nasce, e a resposta cai no trato.",
       "feedbackWrong": {
         "default": "Comece pela origem que não basta. A pergunta vem no meio. O trato fecha."
       },
-      "hint": "A frase sobre Abraão vem antes das respostas práticas.",
+      "hint": "O fruto exigido a quem cita Abraão cabe no trato.",
       "learningObjective": "Ordenar a lógica do alerta, da pergunta e do trato.",
-      "evidence": ["Lucas 3:8", "Lucas 3:10", "Lucas 3:11"]
+      "evidence": [
+        "Lucas 3:8",
+        "Lucas 3:10",
+        "Lucas 3:11"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -451,9 +645,18 @@
       "question": "Em Lucas 3:8, os frutos devem ser dignos de quê?",
       "verseRef": "Lucas 3:8",
       "options": [
-        { "id": "a", "text": "conversão" },
-        { "id": "b", "text": "arrependimento" },
-        { "id": "c", "text": "obediência" }
+        {
+          "id": "a",
+          "text": "conversão"
+        },
+        {
+          "id": "b",
+          "text": "arrependimento"
+        },
+        {
+          "id": "c",
+          "text": "obediência"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "frutos dignos de arrependimento",
@@ -464,19 +667,34 @@
       },
       "hint": "Olhe de que os frutos devem ser dignos, logo no início.",
       "learningObjective": "Lembrar o termo que nomeia a virada pedida por João.",
-      "evidence": ["Lucas 3:8"]
+      "evidence": [
+        "Lucas 3:8"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
       "question": "O que liga Lucas 3:13 a Lucas 19:8?",
       "verseRef": "Lucas 3:13",
-      "passageA": { "ref": "Lucas 3:13" },
-      "passageB": { "ref": "Lucas 19:8" },
+      "passageA": {
+        "ref": "Lucas 3:13"
+      },
+      "passageB": {
+        "ref": "Lucas 19:8"
+      },
       "options": [
-        { "id": "a", "text": "Restituir o cobro indevido" },
-        { "id": "b", "text": "Soldado contente no posto" },
-        { "id": "c", "text": "Filhos tirados das pedras" }
+        {
+          "id": "a",
+          "text": "Restituir o cobro indevido"
+        },
+        {
+          "id": "b",
+          "text": "Soldado contente no posto"
+        },
+        {
+          "id": "c",
+          "text": "Filhos tirados das pedras"
+        }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Não exijam além do que foi estabelecido.",
@@ -487,7 +705,10 @@
       },
       "hint": "Veja o que Zaqueu decide sobre o que tinha defraudado.",
       "learningObjective": "Ligar o limite do cobro à restituição narrada em Lucas 19.",
-      "evidence": ["Lucas 3:13", "Lucas 19:8"]
+      "evidence": [
+        "Lucas 3:13",
+        "Lucas 19:8"
+      ]
     }
   ]
 }

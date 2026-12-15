@@ -221,7 +221,7 @@
       "options": [
         {
           "id": "a",
-          "text": "alguns homens"
+          "text": "quatro pessoas"
         },
         {
           "id": "b",
@@ -229,16 +229,16 @@
         },
         {
           "id": "c",
-          "text": "quatro pessoas"
+          "text": "alguns homens"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um paralítico que era carregado por quatro pessoas",
       "feedbackCorrect": "O texto informa que quatro pessoas carregavam o paralítico até Jesus.",
       "feedbackWrong": {
-        "a": "O versículo menciona alguns homens, mas especifica quantas pessoas carregavam o paralítico.",
-        "b": "O paralítico era quem estava sendo carregado, não a quantidade de pessoas que o levavam."
+        "b": "O paralítico era quem estava sendo carregado, não a quantidade de pessoas que o levavam.",
+        "c": "O versículo menciona alguns homens, mas especifica quantas pessoas carregavam o paralítico."
       },
       "hint": "Procure o detalhe que informa quantas pessoas o carregavam.",
       "learningObjective": "Observar um detalhe concreto do encontro do paralítico com Jesus.",
@@ -261,29 +261,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Foi restaurada como a outra"
-        },
-        {
-          "id": "b",
-          "text": "Foi escondida pelos presentes"
-        },
-        {
-          "id": "c",
           "text": "Permaneceu ressequida"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Foi examinada pelos fariseus"
+        },
+        {
+          "id": "c",
+          "text": "Foi escondida pelos presentes"
+        },
+        {
+          "id": "d",
+          "text": "Foi restaurada como a outra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "sua mão foi restaurada, perfeitamente como a outra",
       "feedbackCorrect": "A mão foi completamente restaurada, conforme o relato de Marcos.",
       "feedbackWrong": {
-        "b": "O homem estendeu a mão diante dos presentes; ela não foi escondida.",
-        "c": "O texto relata uma restauração, não a permanência da condição anterior.",
-        "d": "O texto não descreve um exame dos fariseus, mas a restauração realizada por Jesus."
+        "a": "O texto relata uma restauração, não a permanência da condição anterior.",
+        "b": "O texto não descreve um exame dos fariseus, mas a restauração realizada por Jesus.",
+        "c": "O homem estendeu a mão diante dos presentes; ela não foi escondida."
       },
       "hint": "Observe o resultado da ação do homem no fim do versículo.",
       "learningObjective": "Reconhecer o resultado explícito da cura realizada por Jesus.",
@@ -355,20 +355,20 @@
         },
         {
           "id": "b",
-          "text": "acompanhar"
+          "text": "purificar"
         },
         {
           "id": "c",
-          "text": "purificar"
+          "text": "acompanhar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Se quiseres, podes purificar-me.",
       "feedbackCorrect": "O pedido do leproso é por purificação, e Jesus responde com compaixão.",
       "feedbackWrong": {
         "a": "O homem não pede para ser conhecido, mas para ser purificado.",
-        "b": "O pedido não é para acompanhar Jesus, mas para receber purificação."
+        "c": "O pedido não é para acompanhar Jesus, mas para receber purificação."
       },
       "hint": "Lembre-se do pedido que o homem faz a Jesus.",
       "learningObjective": "Recordar o pedido apresentado pelo leproso.",
@@ -399,24 +399,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A força da multidão"
-        },
-        {
-          "id": "b",
           "text": "A importância da reputação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A fé diante do medo"
+        },
+        {
+          "id": "c",
+          "text": "A força da multidão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não temas, crê somente.",
       "feedbackCorrect": "Jesus chama Jairo a confiar nele mesmo diante de uma notícia que parece definitiva.",
       "feedbackWrong": {
-        "a": "A multidão está presente, mas a orientação de Jesus se dirige à fé de Jairo.",
-        "b": "O texto não trata da reputação de Jairo, mas de sua resposta diante do medo."
+        "a": "O texto não trata da reputação de Jairo, mas de sua resposta diante do medo.",
+        "c": "A multidão está presente, mas a orientação de Jesus se dirige à fé de Jairo."
       },
       "hint": "Observe a orientação que Jesus dá a Jairo diante da notícia.",
       "learningObjective": "Relacionar a palavra de Jesus à situação de medo enfrentada por Jairo.",
@@ -558,24 +558,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em silêncio"
-        },
-        {
-          "id": "b",
           "text": "tirar-lhe a vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fazer o bem"
+        },
+        {
+          "id": "c",
+          "text": "em silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "É permitido, no sábado, fazer o bem ou fazer o mal?",
       "feedbackCorrect": "Jesus coloca fazer o bem diante de fazer o mal e questiona o uso do sábado.",
       "feedbackWrong": {
-        "a": "O silêncio é a reação dos presentes, não a ação que Jesus contrapõe ao mal.",
-        "b": "Tirar a vida aparece na pergunta seguinte, em contraste com salvar uma vida."
+        "a": "Tirar a vida aparece na pergunta seguinte, em contraste com salvar uma vida.",
+        "c": "O silêncio é a reação dos presentes, não a ação que Jesus contrapõe ao mal."
       },
       "hint": "Leia a primeira pergunta que Jesus faz aos presentes.",
       "learningObjective": "Identificar a ação que estrutura o contraste apresentado por Jesus.",
@@ -602,25 +602,25 @@
         },
         {
           "id": "b",
-          "text": "A alegria inicial garante permanência em qualquer situação"
-        },
-        {
-          "id": "c",
           "text": "A falta de raiz torna passageira uma recepção inicialmente alegre"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A perseguição faz a Palavra criar raízes mais profundas"
+        },
+        {
+          "id": "d",
+          "text": "A alegria inicial garante permanência em qualquer situação"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "estes, ouvindo a palavra, a recebem logo com alegria. Mas não possuem raiz em si mesmos; são, antes, de pouca duração.",
       "feedbackCorrect": "A alegria está presente, mas a falta de raiz impede a permanência diante das dificuldades.",
       "feedbackWrong": {
         "a": "A Palavra é recebida antes da chegada da angústia ou perseguição.",
-        "b": "O texto mostra que a alegria inicial não basta quando não há raiz.",
-        "d": "A perseguição leva essas pessoas a tropeçar, não a criar raízes."
+        "c": "A perseguição leva essas pessoas a tropeçar, não a criar raízes.",
+        "d": "O texto mostra que a alegria inicial não basta quando não há raiz."
       },
       "hint": "Compare a recepção alegre com a explicação que vem em seguida.",
       "learningObjective": "Relacionar a recepção inicial da Palavra à necessidade de raízes profundas.",
@@ -688,24 +688,24 @@
       "options": [
         {
           "id": "a",
-          "text": "multiplicam"
-        },
-        {
-          "id": "b",
           "text": "sustentam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "sufocam"
+        },
+        {
+          "id": "c",
+          "text": "multiplicam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as ambições por outras coisas, entrando, sufocam a palavra",
       "feedbackCorrect": "Essas preocupações ocupam o coração e impedem que a Palavra produza fruto.",
       "feedbackWrong": {
-        "a": "O resultado descrito é a Palavra sufocada e infrutífera, não multiplicada.",
-        "b": "O versículo apresenta essas preocupações como obstáculos, não como sustento da Palavra."
+        "a": "O versículo apresenta essas preocupações como obstáculos, não como sustento da Palavra.",
+        "c": "O resultado descrito é a Palavra sufocada e infrutífera, não multiplicada."
       },
       "hint": "Observe o efeito dessas preocupações sobre a Palavra.",
       "learningObjective": "Compreender como as preocupações e ambições afetam a frutificação da Palavra.",
@@ -736,7 +736,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A alegria sem compromisso"
+          "text": "A riqueza como sinal de fé"
         },
         {
           "id": "b",
@@ -744,7 +744,7 @@
         },
         {
           "id": "c",
-          "text": "A riqueza como sinal de fé"
+          "text": "A alegria sem compromisso"
         }
       ],
       "correctOptionId": "b",
@@ -752,8 +752,8 @@
       "evidenceSpan": "Mas não possuem raiz em si mesmos; são, antes, de pouca duração.",
       "feedbackCorrect": "Lucas destaca a perseverança de quem ouve a Palavra e a conserva, em contraste com a falta de raiz.",
       "feedbackWrong": {
-        "a": "Os textos não apresentam a alegria isolada como suficiente; destacam a necessidade de permanência.",
-        "c": "A riqueza não é sinal de fé; em Marcos, a ilusão das riquezas sufoca a Palavra."
+        "a": "A riqueza não é sinal de fé; em Marcos, a ilusão das riquezas sufoca a Palavra.",
+        "c": "Os textos não apresentam a alegria isolada como suficiente; destacam a necessidade de permanência."
       },
       "hint": "Compare o que acontece com quem recebe a Palavra e continua firme.",
       "learningObjective": "Relacionar a necessidade de perseverança na recepção da Palavra em Marcos e Lucas.",
@@ -777,24 +777,24 @@
       "options": [
         {
           "id": "a",
-          "text": "voltou-se"
-        },
-        {
-          "id": "b",
           "text": "vestes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "percebendo"
+        },
+        {
+          "id": "c",
+          "text": "voltou-se"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "voltou-se para a multidão e perguntou: Quem me tocou nas vestes?",
       "feedbackCorrect": "Depois de perceber a saída de poder, Jesus se volta para a multidão e faz uma pergunta.",
       "feedbackWrong": {
-        "b": "\"Vestes\" é o que foi tocado, não a ação de Jesus.",
-        "c": "Perceber que saíra poder é o que antecede a ação seguinte de Jesus."
+        "a": "\"Vestes\" é o que foi tocado, não a ação de Jesus.",
+        "b": "Perceber que saíra poder é o que antecede a ação seguinte de Jesus."
       },
       "hint": "Observe o que Jesus faz antes de perguntar à multidão.",
       "learningObjective": "Reconhecer a sequência de ações de Jesus após a cura da mulher.",
@@ -900,11 +900,11 @@
         },
         {
           "id": "b",
-          "text": "olhando ao redor"
+          "text": "sua mão"
         },
         {
           "id": "c",
-          "text": "sua mão"
+          "text": "olhando ao redor"
         }
       ],
       "correctOptionId": "a",
@@ -912,8 +912,8 @@
       "evidenceSpan": "com indignação e compaixão pela dureza de coração deles",
       "feedbackCorrect": "Jesus reage à dureza de coração com indignação e compaixão, não com indiferença.",
       "feedbackWrong": {
-        "b": "Olhar ao redor descreve o gesto de Jesus, mas não nomeia sua reação interior.",
-        "c": "A mão é o foco da restauração, não a expressão da reação de Jesus à dureza."
+        "b": "A mão é o foco da restauração, não a expressão da reação de Jesus à dureza.",
+        "c": "Olhar ao redor descreve o gesto de Jesus, mas não nomeia sua reação interior."
       },
       "hint": "Procure as palavras que descrevem a reação de Jesus.",
       "learningObjective": "Identificar como Jesus reage à dureza de coração diante do sofrimento.",
@@ -936,29 +936,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A necessidade física é a única que importa no encontro"
-        },
-        {
-          "id": "b",
           "text": "A fé dos homens torna desnecessária a ação de Jesus"
         },
         {
+          "id": "b",
+          "text": "Os escribas compreendem e aprovam a declaração de Jesus"
+        },
+        {
           "id": "c",
-          "text": "Jesus trata primeiro a necessidade espiritual e revela sua autoridade"
+          "text": "A necessidade física é a única que importa no encontro"
         },
         {
           "id": "d",
-          "text": "Os escribas compreendem e aprovam a declaração de Jesus"
+          "text": "Jesus trata primeiro a necessidade espiritual e revela sua autoridade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Filho, estão perdoados os teus pecados.",
       "feedbackCorrect": "Jesus declara o perdão dos pecados e, assim, revela uma autoridade que vai além da cura física.",
       "feedbackWrong": {
-        "a": "Jesus começa tratando dos pecados, não apenas da condição física do paralítico.",
-        "b": "A fé dos homens é percebida por Jesus, mas é Jesus quem declara o perdão.",
-        "d": "Os escribas estão ali e meditam em seus corações; o texto não diz que aprovam Jesus."
+        "a": "A fé dos homens é percebida por Jesus, mas é Jesus quem declara o perdão.",
+        "b": "Os escribas estão ali e meditam em seus corações; o texto não diz que aprovam Jesus.",
+        "c": "Jesus começa tratando dos pecados, não apenas da condição física do paralítico."
       },
       "hint": "Observe o que Jesus declara antes de qualquer cura física.",
       "learningObjective": "Interpretar a autoridade de Jesus a partir de sua declaração ao paralítico.",
@@ -1004,7 +1004,7 @@
       "feedbackWrong": {
         "default": "Comece com a semeadura; depois considere a recepção e, por fim, o teste das dificuldades."
       },
-      "hint": "Siga a lógica do ensino: origem, recepção e reação diante da dificuldade.",
+      "hint": "O que é lançado encontra acolhida frágil, e a pressão mostra a falta de raiz.",
       "learningObjective": "Interpretar o encadeamento entre a semeadura da Palavra, sua recepção e a perseverança.",
       "evidence": [
         "Marcos 4:14–17"
@@ -1026,23 +1026,23 @@
       "options": [
         {
           "id": "a",
-          "text": "espera"
+          "text": "crê"
         },
         {
           "id": "b",
-          "text": "crê"
+          "text": "espera"
         },
         {
           "id": "c",
           "text": "ora"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não temas, crê somente.",
       "feedbackCorrect": "Jesus chama Jairo a confiar nele diante da notícia da morte de sua filha.",
       "feedbackWrong": {
-        "a": "Jesus não manda só esperar: ele chama Jairo a crer.",
+        "b": "Jesus não manda só esperar: ele chama Jairo a crer.",
         "c": "O versículo não fala de orar, mas de crer diante da notícia."
       },
       "hint": "Lembre-se do contraste que Jesus apresenta diante do medo.",
@@ -1074,24 +1074,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O poder da multidão"
+          "text": "A fé diante da morte"
         },
         {
           "id": "b",
-          "text": "A reputação do chefe"
+          "text": "O poder da multidão"
         },
         {
           "id": "c",
-          "text": "A fé diante da morte"
+          "text": "A reputação do chefe"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não temas, crê somente.",
       "feedbackCorrect": "Lucas registra a mesma orientação de Jesus: diante da notícia da morte, Jairo é chamado a crer.",
       "feedbackWrong": {
-        "a": "A multidão não é o centro da orientação; Jesus fala diretamente a Jairo.",
-        "b": "A ligação entre os textos é a fé diante da morte, não a posição social de Jairo."
+        "b": "A multidão não é o centro da orientação; Jesus fala diretamente a Jairo.",
+        "c": "A ligação entre os textos é a fé diante da morte, não a posição social de Jairo."
       },
       "hint": "Compare a orientação de Jesus nos dois relatos.",
       "learningObjective": "Relacionar o chamado de Jesus à fé diante da morte nos relatos de Marcos e Lucas.",
@@ -1119,20 +1119,20 @@
         },
         {
           "id": "b",
-          "text": "ao sacerdote"
+          "text": "a ninguém"
         },
         {
           "id": "c",
-          "text": "a ninguém"
+          "text": "ao sacerdote"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "apresente-se ao sacerdote",
       "feedbackCorrect": "Jesus orienta o homem a se apresentar ao sacerdote e cumprir o que Moisés determinou.",
       "feedbackWrong": {
         "a": "O povo aparece como destinatário do testemunho, mas a apresentação é ao sacerdote.",
-        "c": "Jesus diz para não contar a ninguém, mas também dá uma orientação específica sobre quem deve examiná-lo."
+        "b": "Jesus diz para não contar a ninguém, mas também dá uma orientação específica sobre quem deve examiná-lo."
       },
       "hint": "Observe a orientação que vem depois de Jesus dizer para não contar a ninguém.",
       "learningObjective": "Interpretar a orientação de Jesus sobre a apresentação do homem purificado.",

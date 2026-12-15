@@ -201,26 +201,26 @@
       "options": [
         {
           "id": "a",
-          "text": "ímpio"
-        },
-        {
-          "id": "b",
           "text": "sopro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esplendor"
+        },
+        {
+          "id": "c",
+          "text": "ímpio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "será revelado o ímpio",
       "feedbackCorrect": "Então será revelado o ímpio.",
       "feedbackWrong": {
-        "b": "Sopro é o meio da destruição.",
-        "c": "Esplendor marca a vinda do Senhor."
+        "a": "Sopro é o meio da destruição.",
+        "b": "Esplendor marca a vinda do Senhor."
       },
-      "hint": "Toque o revelado.",
+      "hint": "O sopro da boca e o esplendor da vinda o destroem.",
       "learningObjective": "Localizar o ímpio",
       "evidence": [
         "2 Tessalonicenses 2:8"
@@ -241,31 +241,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Acolheram demais a verdade"
-        },
-        {
-          "id": "b",
           "text": "Falta de sinais"
         },
         {
+          "id": "b",
+          "text": "Excesso de santificação"
+        },
+        {
           "id": "c",
-          "text": "Não acolheram o amor da verdade"
+          "text": "Acolheram demais a verdade"
         },
         {
           "id": "d",
-          "text": "Excesso de santificação"
+          "text": "Não acolheram o amor da verdade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "porque não acolheram o amor da verdade para serem salvos",
       "feedbackCorrect": "Perecem por não acolher o amor da verdade.",
       "feedbackWrong": {
-        "a": "O problema é a falta de acolhida.",
-        "b": "Sinais da mentira enganam.",
-        "d": "A santificação é da salvação."
+        "a": "Sinais da mentira enganam.",
+        "b": "A santificação é da salvação.",
+        "c": "O problema é a falta de acolhida."
       },
-      "hint": "O que faltou acolher?",
+      "hint": "O engano de injustiça acha quem recusa o amor.",
       "learningObjective": "Ver o amor da verdade",
       "evidence": [
         "2 Tessalonicenses 2:10"
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "iniquidade"
+          "text": "salvação"
         },
         {
           "id": "b",
-          "text": "salvação"
+          "text": "iniquidade"
         },
         {
           "id": "c",
           "text": "glória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o mistério da iniquidade já está em ação",
       "feedbackCorrect": "É o mistério da iniquidade.",
       "feedbackWrong": {
-        "b": "Salvação vem depois, nos vv.13–14.",
+        "a": "Salvação vem depois, nos vv.13–14.",
         "c": "Glória é o alvo do chamado."
       },
       "hint": "Toque o mistério.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Escolha para salvação"
+          "text": "Escolha para a mentira"
         },
         {
           "id": "b",
-          "text": "Salvação sem Espírito"
+          "text": "Escolha para salvação"
         },
         {
           "id": "c",
-          "text": "Escolha para a mentira"
+          "text": "Salvação sem Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus os escolheu desde o princípio para a salvação",
       "feedbackCorrect": "Deus escolheu para salvação pela santificação e fé.",
       "feedbackWrong": {
-        "b": "Há santificação do Espírito.",
-        "c": "A escolha é para salvação."
+        "a": "A escolha é para salvação.",
+        "c": "Há santificação do Espírito."
       },
       "hint": "Ligue escolha e salvação.",
       "learningObjective": "Ligar escolha e salvação",
@@ -454,11 +454,11 @@
       "options": [
         {
           "id": "a",
-          "text": "mentira"
+          "text": "sinais"
         },
         {
           "id": "b",
-          "text": "sinais"
+          "text": "mentira"
         },
         {
           "id": "c",
@@ -470,8 +470,8 @@
       "evidenceSpan": "segundo a eficácia de Satanás",
       "feedbackCorrect": "A vinda é segundo a eficácia de Satanás.",
       "feedbackWrong": {
-        "a": "Mentira descreve os prodígios.",
-        "b": "Sinais acompanham a mentira."
+        "a": "Sinais acompanham a mentira.",
+        "b": "Mentira descreve os prodígios."
       },
       "hint": "Toque a origem do poder.",
       "learningObjective": "Ver a eficácia de Satanás",
@@ -494,31 +494,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Chamados para a mentira"
-        },
-        {
-          "id": "b",
           "text": "Sem santificação"
         },
         {
+          "id": "b",
+          "text": "Escolhidos para a glória"
+        },
+        {
           "id": "c",
-          "text": "Escolhidos e chamados para a glória na verdade"
+          "text": "Sem evangelho"
         },
         {
           "id": "d",
-          "text": "Sem evangelho"
+          "text": "Chamados para a mentira"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fé na verdade",
       "feedbackCorrect": "A escolha e o chamado firmam na verdade e na glória.",
       "feedbackWrong": {
-        "a": "O chamado é pelo evangelho.",
-        "b": "Há santificação do Espírito.",
-        "d": "O evangelho é o meio."
+        "a": "Há santificação do Espírito.",
+        "c": "O evangelho é o meio.",
+        "d": "O chamado é pelo evangelho."
       },
-      "hint": "O que sustenta a firmeza?",
+      "hint": "A santificação do Espírito acompanha a fé.",
       "learningObjective": "Relacionar escolha e firmeza",
       "evidence": [
         "2 Tessalonicenses 2:13–14"
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
+          "text": "mentira"
         },
         {
           "id": "b",
@@ -592,16 +592,16 @@
         },
         {
           "id": "c",
-          "text": "mentira"
+          "text": "salvação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a salvação, pela santificação do Espírito",
       "feedbackCorrect": "A escolha é para a salvação.",
       "feedbackWrong": {
-        "b": "Iniquidade é o mistério contrário.",
-        "c": "Mentira é o que os perdidos creem."
+        "a": "Mentira é o que os perdidos creem.",
+        "b": "Iniquidade é o mistério contrário."
       },
       "hint": "Toque o alvo da escolha.",
       "learningObjective": "Completar a salvação",
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Santificação do Espírito"
+          "text": "Espírito da mentira"
         },
         {
           "id": "b",
@@ -640,16 +640,16 @@
         },
         {
           "id": "c",
-          "text": "Espírito da mentira"
+          "text": "Santificação do Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pela santificação do Espírito e fé na verdade",
       "feedbackCorrect": "Ambos ligam eleição e santificação do Espírito.",
       "feedbackWrong": {
-        "b": "Há fé na verdade.",
-        "c": "É o Espírito que santifica."
+        "a": "É o Espírito que santifica.",
+        "b": "Há fé na verdade."
       },
       "hint": "Nomeie a ponte.",
       "learningObjective": "Ligar santificação",
@@ -707,26 +707,26 @@
       "options": [
         {
           "id": "a",
-          "text": "evangelho"
-        },
-        {
-          "id": "b",
           "text": "chamou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "glória"
+        },
+        {
+          "id": "c",
+          "text": "evangelho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por meio do nosso evangelho",
       "feedbackCorrect": "O chamado é por meio do evangelho.",
       "feedbackWrong": {
-        "b": "Chamou é o verbo, não o meio.",
-        "c": "Glória é o alvo."
+        "a": "Chamou é o verbo, não o meio.",
+        "b": "Glória é o alvo."
       },
-      "hint": "Toque o meio.",
+      "hint": "A glória do Senhor Jesus é o destino.",
       "learningObjective": "Tocar o evangelho",
       "evidence": [
         "2 Tessalonicenses 2:14"
@@ -747,31 +747,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Iniquidade é só futura"
-        },
-        {
-          "id": "b",
           "text": "Chamado sem glória"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sinais bastam para salvar"
         },
         {
+          "id": "c",
+          "text": "Acolher a verdade guarda"
+        },
+        {
           "id": "d",
-          "text": "A verdade acolhida guarda; a rejeitada entrega ao engano"
+          "text": "Iniquidade é só futura"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não acolheram o amor da verdade",
       "feedbackCorrect": "Acolher a verdade salva; rejeitá-la entrega ao erro.",
       "feedbackWrong": {
-        "a": "O mistério já está em ação.",
-        "b": "O chamado visa a glória.",
-        "c": "Sinais podem ser da mentira."
+        "a": "O chamado visa a glória.",
+        "b": "Sinais podem ser da mentira.",
+        "d": "O mistério já está em ação."
       },
-      "hint": "O que decide o destino?",
+      "hint": "Sinais da mentira cercam quem recusa ser salvo.",
       "learningObjective": "Interpretar verdade e engano",
       "evidence": [
         "2 Tessalonicenses 2:10"
@@ -837,23 +837,23 @@
       "options": [
         {
           "id": "a",
-          "text": "glória"
+          "text": "iniquidade"
         },
         {
           "id": "b",
-          "text": "iniquidade"
+          "text": "glória"
         },
         {
           "id": "c",
           "text": "mentira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "alcanceis a glória de nosso Senhor Jesus Cristo",
       "feedbackCorrect": "O alvo do chamado é a glória.",
       "feedbackWrong": {
-        "b": "Iniquidade é o mistério oposto.",
+        "a": "Iniquidade é o mistério oposto.",
         "c": "Mentira é o contrário."
       },
       "hint": "Toque o alvo.",
@@ -885,24 +885,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fé na mentira"
-        },
-        {
-          "id": "b",
           "text": "Verdade que liberta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Verdade opcional"
+        },
+        {
+          "id": "c",
+          "text": "Fé na mentira"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fé na verdade",
       "feedbackCorrect": "Ambos exaltam a verdade que salva e liberta.",
       "feedbackWrong": {
-        "a": "A fé é na verdade.",
-        "c": "A verdade é essencial."
+        "b": "A verdade é essencial.",
+        "c": "A fé é na verdade."
       },
       "hint": "Nomeie a ponte.",
       "learningObjective": "Ligar verdade e liberdade",

@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "a vista"
+          "text": "Saulo"
         },
         {
           "id": "b",
-          "text": "ao meu lado"
+          "text": "a vista"
         },
         {
           "id": "c",
-          "text": "Saulo"
+          "text": "ao meu lado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Saulo, irmão, recebe novamente a vista",
       "feedbackCorrect": "Ananias chama Paulo pelo nome antigo: Saulo, irmão.",
       "feedbackWrong": {
-        "a": "\"A vista\" é o que Paulo recebe de volta; o nome vem no início da fala.",
-        "b": "\"Ao meu lado\" diz onde Ananias se coloca, e não o nome que ele usa."
+        "b": "\"A vista\" é o que Paulo recebe de volta; o nome vem no início da fala.",
+        "c": "\"Ao meu lado\" diz onde Ananias se coloca, e não o nome que ele usa."
       },
       "hint": "Veja a primeira palavra da fala de Ananias.",
       "learningObjective": "Observar como Ananias chama Paulo.",
@@ -253,7 +253,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Para ficar em Ptolemaida com os irmãos"
+          "text": "Para voltar a Cesareia com os discípulos"
         },
         {
           "id": "b",
@@ -261,7 +261,7 @@
         },
         {
           "id": "c",
-          "text": "Para voltar a Cesareia com os discípulos"
+          "text": "Para ficar em Ptolemaida com os irmãos"
         },
         {
           "id": "d",
@@ -273,8 +273,8 @@
       "evidenceSpan": "Estou preparado não apenas para ser preso, mas também para morrer em Jerusalém",
       "feedbackCorrect": "Paulo diz que está pronto para a prisão e até para a morte por causa de Jesus.",
       "feedbackWrong": {
-        "a": "Ptolemaida é só uma parada da viagem (21:7), não o que Paulo diz aqui.",
-        "c": "Cesareia ficou para trás; Paulo fala do que o espera em Jerusalém.",
+        "a": "Cesareia ficou para trás; Paulo fala do que o espera em Jerusalém.",
+        "c": "Ptolemaida é só uma parada da viagem (21:7), não o que Paulo diz aqui.",
         "d": "Paulo não pensa em fuga: ele aceita subir mesmo sabendo da prisão."
       },
       "hint": "Leia o que Paulo diz estar pronto para enfrentar.",
@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "discípulo"
+          "text": "testemunha"
         },
         {
           "id": "b",
@@ -351,16 +351,16 @@
         },
         {
           "id": "c",
-          "text": "testemunha"
+          "text": "discípulo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tu serás testemunha dele diante de todos os homens",
       "feedbackCorrect": "Paulo será testemunha de tudo o que viu e ouviu, diante de todos os homens.",
       "feedbackWrong": {
-        "a": "O texto não o chama de discípulo aqui; ele diz o que Paulo fará diante de todos.",
-        "b": "O versículo não fala em profeta; fala em contar o que viu e ouviu."
+        "b": "O versículo não fala em profeta; fala em contar o que viu e ouviu.",
+        "c": "O texto não o chama de discípulo aqui; ele diz o que Paulo fará diante de todos."
       },
       "hint": "Pense no papel de quem conta o que viu e ouviu.",
       "learningObjective": "Lembrar o papel que Ananias anuncia a Paulo.",
@@ -391,23 +391,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor ao lado de Paulo"
+          "text": "Fariseus vencem o conselho"
         },
         {
           "id": "b",
-          "text": "Fariseus vencem o conselho"
+          "text": "Senhor ao lado de Paulo"
         },
         {
           "id": "c",
           "text": "Paulo é solto pelo comandante"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor, pondo-se ao lado dele, disse",
       "feedbackCorrect": "O Senhor se aproxima de Paulo na noite difícil e fala com ele.",
       "feedbackWrong": {
-        "b": "O texto não diz que algum grupo venceu o conselho.",
+        "a": "O texto não diz que algum grupo venceu o conselho.",
         "c": "O comandante o retirou da disputa, mas Paulo continua preso."
       },
       "hint": "Veja quem se aproxima de Paulo na noite seguinte.",
@@ -551,23 +551,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "enquanto"
         },
         {
           "id": "b",
-          "text": "enquanto"
+          "text": "Porque"
         },
         {
           "id": "c",
           "text": "existência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque os saduceus afirmam",
       "feedbackCorrect": "\"Porque\" abre a explicação: fariseus e saduceus discordam sobre ressurreição e anjos.",
       "feedbackWrong": {
-        "b": "\"Enquanto\" marca o contraste entre os grupos, e não a causa.",
+        "a": "\"Enquanto\" marca o contraste entre os grupos, e não a causa.",
         "c": "\"Existência\" é o conteúdo da crença dos fariseus, e não a palavra que explica."
       },
       "hint": "Procure a palavra que abre a explicação.",
@@ -591,29 +591,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A disputa termina quando Paulo se cala"
-        },
-        {
-          "id": "b",
           "text": "O comandante teme pela vida de Paulo e o retira"
         },
         {
+          "id": "b",
+          "text": "A disputa termina quando Paulo se cala"
+        },
+        {
           "id": "c",
-          "text": "Paulo pede para ser levado à fortaleza"
+          "text": "Os fariseus pedem que o comandante prenda Paulo"
         },
         {
           "id": "d",
-          "text": "Os fariseus pedem que o comandante prenda Paulo"
+          "text": "Paulo pede para ser levado à fortaleza"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temendo que Paulo fosse agredido por eles",
       "feedbackCorrect": "A disputa cresce, e o comandante, com medo de que agridam Paulo, o retira.",
       "feedbackWrong": {
-        "a": "O texto fala de intensa disputa; não diz que Paulo se calou.",
-        "c": "Quem manda levar Paulo é o comandante, e não o próprio Paulo.",
-        "d": "Os escribas fariseus dizem que não acham mal em Paulo; quem age é o comandante."
+        "b": "O texto fala de intensa disputa; não diz que Paulo se calou.",
+        "c": "Os escribas fariseus dizem que não acham mal em Paulo; quem age é o comandante.",
+        "d": "Quem manda levar Paulo é o comandante, e não o próprio Paulo."
       },
       "hint": "Leia o motivo ligado ao temor do comandante.",
       "learningObjective": "Compreender a relação entre a disputa e a retirada de Paulo.",
@@ -684,7 +684,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "pois"
         },
         {
           "id": "b",
@@ -692,16 +692,16 @@
         },
         {
           "id": "c",
-          "text": "pois"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Paulo, porém, respondeu",
       "feedbackCorrect": "\"Porém\" vira a conversa: os irmãos pedem que ele desista, mas Paulo se mantém firme.",
       "feedbackWrong": {
-        "b": "\"Então\" marcaria sequência, e não contraste com o pedido.",
-        "c": "\"Pois\" daria uma razão, mas Paulo está respondendo ao pedido."
+        "a": "\"Pois\" daria uma razão, mas Paulo está respondendo ao pedido.",
+        "b": "\"Então\" marcaria sequência, e não contraste com o pedido."
       },
       "hint": "Procure a palavra que mostra que Paulo pensa diferente.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na resposta de Paulo.",
@@ -773,24 +773,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o retirou"
-        },
-        {
-          "id": "b",
           "text": "fortaleza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "intensa disputa"
+        },
+        {
+          "id": "c",
+          "text": "o retirou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mandou descer os soldados e o retirou de lá",
       "feedbackCorrect": "A ação do comandante muda a cena: Paulo sai do tumulto.",
       "feedbackWrong": {
-        "b": "A fortaleza é o destino de Paulo, e não o gesto que o tira de lá.",
-        "c": "A disputa é o motivo da ação, e não a ação do comandante."
+        "a": "A fortaleza é o destino de Paulo, e não o gesto que o tira de lá.",
+        "b": "A disputa é o motivo da ação, e não a ação do comandante."
       },
       "hint": "Procure o verbo que fala de tirá-lo dali.",
       "learningObjective": "Reconhecer a ação que muda a cena no conselho.",
@@ -836,7 +836,7 @@
       "feedbackWrong": {
         "default": "Comece pela subida para adorar; as negações vêm em seguida."
       },
-      "hint": "Siga a ordem em que Paulo fala: subida, templo, cidade.",
+      "hint": "Note o motivo da subida que puxa as duas negações seguintes.",
       "learningObjective": "Compreender os passos da defesa de Paulo.",
       "evidence": [
         "Atos 24:11",
@@ -933,7 +933,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperar em silêncio até que os outros o procurem"
+          "text": "Provar aos outros que nunca precisou de perdão"
         },
         {
           "id": "b",
@@ -941,11 +941,11 @@
         },
         {
           "id": "c",
-          "text": "Testemunhar só aos que já seguiam o caminho"
+          "text": "Esperar em silêncio até que os outros o procurem"
         },
         {
           "id": "d",
-          "text": "Provar aos outros que nunca precisou de perdão"
+          "text": "Testemunhar só aos que já seguiam o caminho"
         }
       ],
       "correctOptionId": "b",
@@ -953,9 +953,9 @@
       "evidenceSpan": "tu serás testemunha dele diante de todos os homens",
       "feedbackCorrect": "Paulo é chamado a testemunhar do que viu e ouviu, e a invocar o nome do Senhor.",
       "feedbackWrong": {
-        "a": "Ananias pergunta por que ele se detém: o chamado é para agir.",
-        "c": "Paulo será testemunha diante de todos os homens, e não de um grupo só.",
-        "d": "Ananias manda lavar os pecados invocando o nome do Senhor."
+        "a": "Ananias manda lavar os pecados invocando o nome do Senhor.",
+        "c": "Ananias pergunta por que ele se detém: o chamado é para agir.",
+        "d": "Paulo será testemunha diante de todos os homens, e não de um grupo só."
       },
       "hint": "Pese o que Ananias manda fazer e diante de quem.",
       "learningObjective": "Escolher a leitura sustentada pelo chamado de Ananias.",
@@ -1074,7 +1074,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Testemunhas até os confins"
+          "text": "Retorno de Paulo à Galileia"
         },
         {
           "id": "b",
@@ -1082,16 +1082,16 @@
         },
         {
           "id": "c",
-          "text": "Retorno de Paulo à Galileia"
+          "text": "Testemunhas até os confins"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tu serás testemunha dele diante de todos os homens",
       "feedbackCorrect": "Jesus promete testemunhas até os confins; Paulo é chamado para essa tarefa.",
       "feedbackWrong": {
-        "b": "Os dois textos falam de testemunhar, e não de calar.",
-        "c": "Nenhum dos dois fala de voltar à Galileia."
+        "a": "Nenhum dos dois fala de voltar à Galileia.",
+        "b": "Os dois textos falam de testemunhar, e não de calar."
       },
       "hint": "Compare a tarefa dada nos dois textos.",
       "learningObjective": "Ligar o chamado de Paulo à promessa de Jesus aos discípulos.",
@@ -1115,24 +1115,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mortos"
+          "text": "esperança"
         },
         {
           "id": "b",
-          "text": "injustos"
+          "text": "mortos"
         },
         {
           "id": "c",
-          "text": "esperança"
+          "text": "injustos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tanto dos justos como dos injustos",
       "feedbackCorrect": "A ressurreição alcança os dois grupos: justos e injustos.",
       "feedbackWrong": {
-        "a": "\"Mortos\" nomeia o tema; o alcance extra está na última palavra.",
-        "c": "\"Esperança\" é o que Paulo tem em Deus, e não quem será ressuscitado."
+        "a": "\"Esperança\" é o que Paulo tem em Deus, e não quem será ressuscitado.",
+        "b": "\"Mortos\" nomeia o tema; o alcance extra está na última palavra."
       },
       "hint": "Olhe o final do versículo.",
       "learningObjective": "Sustentar com o texto o alcance da ressurreição.",
@@ -1178,7 +1178,7 @@
       "feedbackWrong": {
         "default": "Comece pela esperança de Paulo; \"Por isso\" liga o esforço e a consciência."
       },
-      "hint": "Siga a lógica: esperança, esforço, consciência.",
+      "hint": "Note o por isso que puxa a esperança para o esforço da consciência.",
       "learningObjective": "Ver como a esperança de Paulo sustenta a sua conduta.",
       "evidence": [
         "Atos 24:15",

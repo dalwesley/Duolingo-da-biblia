@@ -255,23 +255,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ouvirei"
-        },
-        {
-          "id": "b",
           "text": "ignorarei"
         },
         {
+          "id": "b",
+          "text": "ouvirei"
+        },
+        {
           "id": "c",
-          "text": "adiaré"
+          "text": "adiarei"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "eu certamente ouvirei o clamor deles",
       "feedbackCorrect": "Ele certamente ouvirá o clamor.",
       "feedbackWrong": {
-        "b": "Ele não ignora.",
-        "c": "O verbo é ouvir."
+        "a": "Ele não ignora.",
+        "c": "O Senhor não adia: ele ouvirá."
       },
       "hint": "Veja o verbo após certamente.",
       "learningObjective": "Lembrar que Deus ouve.",
@@ -434,7 +434,7 @@
       "feedbackWrong": {
         "default": "Comece pelo forasteiro."
       },
-      "hint": "Siga forasteiro, viúva e veste.",
+      "hint": "Observe o cuidado com quem vive sem amparo.",
       "learningObjective": "Compreender o movimento da lei.",
       "evidence": [
         "Êxodo 22:21",
@@ -629,7 +629,7 @@
       "feedbackWrong": {
         "default": "Comece por Êxodo; depois Levítico e Tiago."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "A lembrança do Egito sustenta o cuidado que a fé pratica.",
       "learningObjective": "Ver o cuidado ecoar na Escritura.",
       "evidence": [
         "Êxodo 22:21",

@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Hino ao Arco"
+          "text": "ensinassem"
         },
         {
           "id": "b",
@@ -209,18 +209,18 @@
         },
         {
           "id": "c",
-          "text": "ensinassem"
+          "text": "Hino ao Arco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Hino ao Arco",
       "feedbackCorrect": "Isso: \"Hino ao Arco\" é o que o versículo diz.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Essa opção não é o trecho pedido.",
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Procure o título de um cântico.",
       "learningObjective": "Identificar o Hino ao Arco.",
       "evidence": [
         "2 Samuel 1:18"
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Em Jerusalém"
-        },
-        {
-          "id": "b",
-          "text": "Nas ruas de Ascalom"
-        },
-        {
-          "id": "c",
           "text": "Em Hebrom"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Em Betel"
+        },
+        {
+          "id": "c",
+          "text": "Ruas de Ascalom"
+        },
+        {
+          "id": "d",
+          "text": "Em Jerusalém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nem o publiqueis nas ruas de Ascalom",
       "feedbackCorrect": "Gate e Ascalom ficam de fora.",
       "feedbackWrong": {
-        "a": "Não é Jerusalém.",
-        "c": "Não é Hebrom.",
-        "d": "Não é Betel."
+        "a": "Não é Hebrom.",
+        "b": "Não é Betel.",
+        "d": "Não é Jerusalém."
       },
       "hint": "Leia as cidades nomeadas.",
       "learningObjective": "Notar o silêncio ante os filisteus.",
@@ -398,7 +398,7 @@
         "a": "Há canção.",
         "b": "Há pranto."
       },
-      "hint": "O que Davi faz?",
+      "hint": "Veja por quem Davi pranteia.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 1:17"
@@ -473,7 +473,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache onde começa o motivo do silêncio.",
       "learningObjective": "Tocar o propósito.",
       "evidence": [
         "2 Samuel 1:20"
@@ -494,31 +494,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem orvalho nem chuva, pois o escudo foi profanado"
+          "text": "Chuva abundante como bênção"
         },
         {
           "id": "b",
-          "text": "Ofertas dobradas nos campos"
-        },
-        {
-          "id": "c",
           "text": "Ungir de novo o escudo de Saul"
         },
         {
+          "id": "c",
+          "text": "Ofertas dobradas nos campos"
+        },
+        {
           "id": "d",
-          "text": "Chuva abundante como bênção"
+          "text": "Sem orvalho nem chuva"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "pois ali foi profanado o escudo dos valentes",
       "feedbackCorrect": "Causa: o escudo profanado.",
       "feedbackWrong": {
-        "b": "Pede sem campos de ofertas.",
-        "c": "Jamais será ungido.",
-        "d": "Pede ausência de chuva."
+        "a": "Pede ausência de chuva.",
+        "b": "Jamais será ungido.",
+        "c": "Pede sem campos de ofertas."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note o que deve faltar sobre os montes.",
       "learningObjective": "Compreender a causa em Gilboa.",
       "evidence": [
         "2 Samuel 1:21"
@@ -728,7 +728,7 @@
         "a": "Essa opção não é o trecho pedido.",
         "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja como Davi compara esse amor ao das mulheres.",
       "learningObjective": "Tocar o amor.",
       "evidence": [
         "2 Samuel 1:26"
@@ -753,25 +753,25 @@
         },
         {
           "id": "b",
-          "text": "Davi esconde a dor por Jônatas"
-        },
-        {
-          "id": "c",
           "text": "Davi só celebra a queda do rival"
         },
         {
+          "id": "c",
+          "text": "Davi honra inimigo e amigo no pranto"
+        },
+        {
           "id": "d",
-          "text": "Davi honra inimigo e amigo no mesmo pranto"
+          "text": "Davi esconde a dor por Jônatas"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Davi fez uma lamentação por Saul e por Jônatas",
       "feedbackCorrect": "Inimigo e amigo no lamento.",
       "feedbackWrong": {
         "a": "Pede silêncio em Gate.",
-        "b": "Há angústia explícita.",
-        "c": "Há lamento, não festa."
+        "b": "Há lamento, não festa.",
+        "d": "Há angústia explícita."
       },
       "hint": "Una os dois nomes.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela morte."
       },
-      "hint": "O que vem antes do cântico?",
+      "hint": "O Hino ao Arco une o rei e o amigo.",
       "learningObjective": "Encadear a dignidade do pranto.",
       "evidence": [
         "2 Samuel 1:17",

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sábios"
-        },
-        {
-          "id": "b",
           "text": "firmamento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "estrelas"
+        },
+        {
+          "id": "c",
+          "text": "sábios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os sábios resplandecerão como o fulgor do firmamento",
       "feedbackCorrect": "Os sábios resplandecerão.",
       "feedbackWrong": {
-        "b": "\"Firmamento\" é a comparação do fulgor.",
-        "c": "\"Estrelas\" é a comparação dos que conduzem à justiça."
+        "a": "\"Firmamento\" é a comparação do fulgor.",
+        "b": "\"Estrelas\" é a comparação dos que conduzem à justiça."
       },
       "hint": "Procure o sujeito do resplandecer.",
       "learningObjective": "Identificar quem resplandece.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O rei da Pérsia"
+          "text": "Miguel"
         },
         {
           "id": "b",
-          "text": "Nabucodonosor"
+          "text": "O rei da Pérsia"
         },
         {
           "id": "c",
-          "text": "O homem de linho só"
+          "text": "Nabucodonosor"
         },
         {
           "id": "d",
-          "text": "Miguel"
+          "text": "O homem de linho só"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se levantará Miguel, o grande príncipe",
       "feedbackCorrect": "Miguel, o grande príncipe, se levantará.",
       "feedbackWrong": {
-        "a": "Não é o defensor aqui.",
-        "b": "Não aparece em 12:1.",
-        "c": "O linho aparece depois."
+        "b": "Não é o defensor aqui.",
+        "c": "Não aparece em 12:1.",
+        "d": "O linho aparece depois."
       },
       "hint": "Veja quem se levanta.",
       "learningObjective": "Observar o defensor do povo.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "quebra"
+          "text": "sela"
         },
         {
           "id": "b",
-          "text": "vende"
+          "text": "quebra"
         },
         {
           "id": "c",
-          "text": "sela"
+          "text": "vende"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sela este livro até o tempo do fim",
       "feedbackCorrect": "Ele deve selar o livro até o tempo do fim.",
       "feedbackWrong": {
-        "a": "Não quebra.",
-        "b": "Não vende."
+        "b": "Não quebra.",
+        "c": "Não vende."
       },
       "hint": "É o verbo junto de \"este livro\".",
       "learningObjective": "Lembrar a ação sobre o livro.",
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "porém"
+          "text": "angústia"
         },
         {
           "id": "c",
-          "text": "angústia"
+          "text": "porém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porém, naquele tempo, o teu povo será salvo",
       "feedbackCorrect": "\"Porém\" marca a virada para a salvação.",
       "feedbackWrong": {
         "a": "\"Nação\" descreve a comparação.",
-        "c": "\"Angústia\" é o que antecede o contraste."
+        "b": "\"Angústia\" é o que antecede o contraste."
       },
       "hint": "Procure o contraste perto da salvação.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ressurreição distinta e sábios que brilham"
+          "text": "Só há um destino para todos"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Sábios desaparecem na angústia"
+          "text": "Ressurreição distinta; sábios brilham"
         },
         {
           "id": "d",
-          "text": "Só há um destino para todos"
+          "text": "Sábios desaparecem na angústia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os sábios resplandecerão como o fulgor do firmamento",
       "feedbackCorrect": "Há ressurreição com destinos distintos; os sábios resplandecem e conduzem à justiça.",
       "feedbackWrong": {
+        "a": "Há vida e vergonha.",
         "b": "12:2 afirma ressurreição.",
-        "c": "Eles resplandecem.",
-        "d": "Há vida e vergonha."
+        "d": "Eles resplandecem."
       },
       "hint": "Compare 12:2 e 12:3.",
       "learningObjective": "Relacionar ressurreição e resplendor.",
@@ -579,35 +579,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Daniel 12:10, que palavra marca o contraste com os ímpios?",
-      "prompt": "Em Daniel 12:10, que palavra marca o contraste com os ímpios?",
-      "cue": "Em Daniel 12:10, que palavra marca o contraste com os ímpios?",
+      "question": "Em Daniel 12:10, complete o que acompanha a purificação na prova.",
+      "prompt": "Em Daniel 12:10, complete o que acompanha a purificação na prova.",
+      "cue": "Em Daniel 12:10, complete o que acompanha a purificação na prova.",
       "verseRef": "Daniel 12:10",
       "passageText": "Muitos serão purificados, embranquecidos e provados; mas os ímpios agirão de maneira ímpia e obstinada; e nenhum deles compreenderá, mas os sábios compreenderão.",
-      "template": "Muitos serão purificados, embranquecidos e provados; ___ os ímpios agirão de maneira ímpia e obstinada; e nenhum deles compreenderá, mas os sábios compreenderão.",
+      "template": "Muitos serão purificados, ___ e provados; mas os ímpios agirão de maneira ímpia e obstinada; e nenhum deles compreenderá, mas os sábios compreenderão.",
       "options": [
         {
           "id": "a",
-          "text": "sempre"
+          "text": "embranquecidos"
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "rejeitados"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "escondidos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nenhum deles compreenderá, mas os sábios compreenderão",
-      "feedbackCorrect": "\"Mas\" marca: ímpios não; sábios sim.",
+      "feedbackCorrect": "Muitos serão purificados, embranquecidos e provados.",
       "feedbackWrong": {
-        "a": "Não é \"sempre\".",
-        "c": "Não é \"nunca\"."
+        "b": "Não é rejeitados em 12:10.",
+        "c": "Não é escondidos em 12:10."
       },
-      "hint": "É o contraste antes dos sábios.",
+      "hint": "São três ações sobre os muitos.",
       "learningObjective": "Lembrar o marcador de contraste.",
       "evidence": [
         "Daniel 12:10"
@@ -636,11 +636,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só juízo sem vida"
+          "text": "Sono sem despertar"
         },
         {
           "id": "b",
-          "text": "Sono sem despertar"
+          "text": "Só juízo sem vida"
         },
         {
           "id": "c",
@@ -652,8 +652,8 @@
       "evidenceSpan": "uns para a vida eterna, e outros para vergonha e horror eterno",
       "feedbackCorrect": "Nos dois textos, há ressurreição para vida ou juízo.",
       "feedbackWrong": {
-        "a": "Há também vida eterna.",
-        "b": "Há ressurreição explícita."
+        "a": "Há ressurreição explícita.",
+        "b": "Há também vida eterna."
       },
       "hint": "Compare os destinos.",
       "learningObjective": "Relacionar a ressurreição em Daniel e João.",
@@ -691,7 +691,7 @@
       "feedbackWrong": {
         "true": "Releia o fim de 12:10."
       },
-      "hint": "Compare ímpios e sábios.",
+      "hint": "Nenhum deles entende o que os outros alcançam.",
       "learningObjective": "Interpretar a compreensão no fim.",
       "evidence": [
         "Daniel 12:10"
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tempo do fim"
+          "text": "ímpios agirão"
         },
         {
           "id": "b",
@@ -720,7 +720,7 @@
         },
         {
           "id": "c",
-          "text": "ímpios agirão"
+          "text": "tempo do fim"
         }
       ],
       "correctOptionId": "b",
@@ -728,8 +728,8 @@
       "evidenceSpan": "mas os sábios compreenderão",
       "feedbackCorrect": "Os sábios compreenderão.",
       "feedbackWrong": {
-        "a": "É o horizonte, não quem compreende.",
-        "c": "Ímpios não compreendem."
+        "a": "Ímpios não compreendem.",
+        "c": "É o horizonte, não quem compreende."
       },
       "hint": "Procure quem compreende no fim.",
       "learningObjective": "Sustentar a compreensão dos sábios.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Miguel abandona o povo"
+          "text": "Sábios brilham e compreendem"
         },
         {
           "id": "b",
-          "text": "Sábios resplandecem e compreendem no fim"
-        },
-        {
-          "id": "c",
           "text": "O livro nunca é selado"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Não há juízo nem ressurreição"
+        },
+        {
+          "id": "d",
+          "text": "Miguel abandona o povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Os sábios resplandecerão como o fulgor do firmamento",
       "feedbackCorrect": "Há angústia e salvação, ressurreição, e sábios que compreendem e brilham.",
       "feedbackWrong": {
-        "a": "Miguel defende o povo.",
-        "c": "12:4 e 12:9 selam.",
-        "d": "12:2 afirma ressurreição."
+        "b": "12:4 e 12:9 selam.",
+        "c": "12:2 afirma ressurreição.",
+        "d": "Miguel defende o povo."
       },
       "hint": "Compare cada opção com 12:1–10.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -848,11 +848,11 @@
         },
         {
           "id": "b",
-          "text": "desaparecerão"
+          "text": "esquecerão"
         },
         {
           "id": "c",
-          "text": "esquecerão"
+          "text": "desaparecerão"
         }
       ],
       "correctOptionId": "a",
@@ -860,8 +860,8 @@
       "evidenceSpan": "ressuscitarão, uns para a vida eterna",
       "feedbackCorrect": "Eles ressuscitarão.",
       "feedbackWrong": {
-        "b": "Não desaparecerão.",
-        "c": "Não esquecerão."
+        "b": "Não esquecerão.",
+        "c": "Não desaparecerão."
       },
       "hint": "É o verbo central do versículo.",
       "learningObjective": "Lembrar o termo da ressurreição.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Justos que brilham"
+          "text": "Ímpios que brilham"
         },
         {
           "id": "b",
-          "text": "Livro sem esperança"
+          "text": "Justos que brilham"
         },
         {
           "id": "c",
-          "text": "Ímpios que brilham"
+          "text": "Livro sem esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "aqueles que conduzem muitos à justiça brilharão como as estrelas",
       "feedbackCorrect": "Nos dois textos, os justos/sábios brilham.",
       "feedbackWrong": {
-        "b": "Há esperança de resplendor.",
-        "c": "São justos/sábios."
+        "a": "São justos/sábios.",
+        "c": "Há esperança de resplendor."
       },
       "hint": "Compare o brilho dos justos.",
       "learningObjective": "Ligar o resplendor em Daniel e Mateus.",

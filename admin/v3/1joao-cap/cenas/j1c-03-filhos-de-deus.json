@@ -201,26 +201,26 @@
       "options": [
         {
           "id": "a",
-          "text": "amor"
+          "text": "Pai"
         },
         {
           "id": "b",
-          "text": "mundo"
+          "text": "amor"
         },
         {
           "id": "c",
-          "text": "Pai"
+          "text": "mundo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que grande amor o Pai nos concedeu",
       "feedbackCorrect": "O Pai concedeu grande amor.",
       "feedbackWrong": {
-        "b": "Mundo não nos conhece.",
-        "c": "O Pai é quem concede, não o que é concedido."
+        "a": "Pecado é removido no v.5.",
+        "c": "Mundo não nos conhece."
       },
-      "hint": "Veja o que o Pai concedeu.",
+      "hint": "O mundo não conhece quem recebeu esse dom.",
       "learningObjective": "Identificar o dom do Pai.",
       "evidence": [
         "1 João 3:1"
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Purifica a si mesmo, assim como Ele é puro"
+          "text": "Espera sem qualquer mudança"
         },
         {
           "id": "b",
-          "text": "Continua no pecado sem cuidado"
+          "text": "Purifica-se como Ele é puro"
         },
         {
           "id": "c",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Espera sem qualquer mudança"
+          "text": "Continua no pecado sem cuidado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "purifica a si mesmo, assim como Ele é puro",
       "feedbackCorrect": "A esperança produz purificação.",
       "feedbackWrong": {
-        "b": "Permanecer não convive com pecar.",
+        "a": "A esperança purifica.",
         "c": "Já somos filhos.",
-        "d": "A esperança purifica."
+        "d": "Permanecer não convive com pecar."
       },
       "hint": "Leia o verbo principal.",
       "learningObjective": "Reconhecer o efeito da esperança.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "semelhantes"
-        },
-        {
-          "id": "b",
           "text": "estranhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ímpios"
+        },
+        {
+          "id": "c",
+          "text": "semelhantes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seremos semelhantes a Ele",
       "feedbackCorrect": "Quando Ele se manifestar, seremos semelhantes a Ele.",
       "feedbackWrong": {
-        "b": "O mundo é que não nos conhece.",
-        "c": "Ímpios não é o alvo."
+        "a": "O mundo é que não nos conhece.",
+        "b": "Ímpios não é o alvo."
       },
       "hint": "É o adjetivo depois de seremos.",
       "learningObjective": "Lembrar o termo da esperança.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Somos filhos de Deus"
+          "text": "O mundo nos conhece bem"
         },
         {
           "id": "b",
-          "text": "O mundo nos conhece bem"
+          "text": "Somos filhos de Deus"
         },
         {
           "id": "c",
           "text": "Permanecer no pecado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "de fato, somos filhos de Deus",
       "feedbackCorrect": "No contexto, a base é a identidade de filhos.",
       "feedbackWrong": {
-        "b": "O mundo não nos conhece.",
+        "a": "O mundo não nos conhece.",
         "c": "Permanecer nele corta o pecado."
       },
       "hint": "Veja a afirmação de fato.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele remove pecados; quem permanece nele não peca"
-        },
-        {
-          "id": "b",
-          "text": "Ele remove pecados para que continuemos neles"
-        },
-        {
-          "id": "c",
           "text": "Permanecer nele é indiferente ao pecado"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "NEle há pecado misturado"
+        },
+        {
+          "id": "c",
+          "text": "Ele remove pecados; quem permanece nele não peca"
+        },
+        {
+          "id": "d",
+          "text": "Ele remove pecados para que continuemos neles"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Aquele que permanece n'Ele não peca",
       "feedbackCorrect": "A manifestação para remover pecados sustenta a permanência sem pecar.",
       "feedbackWrong": {
-        "b": "O propósito é remover.",
-        "c": "Permanecer e pecar se excluem.",
-        "d": "NEle não há pecado."
+        "a": "Permanecer e pecar se excluem.",
+        "b": "NEle não há pecado.",
+        "d": "O propósito é remover."
       },
       "hint": "Una o v.5 ao v.6.",
       "learningObjective": "Compreender remoção e permanência.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "remover"
-        },
-        {
-          "id": "b",
           "text": "aumentar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ignorar"
+        },
+        {
+          "id": "c",
+          "text": "remover"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para remover nossos pecados",
       "feedbackCorrect": "O propósito é remover nossos pecados.",
       "feedbackWrong": {
-        "b": "Remover é o verbo.",
-        "c": "Ele age contra o pecado."
+        "a": "Remover é o verbo.",
+        "b": "Ele age contra o pecado."
       },
       "hint": "É o verbo depois de para.",
       "learningObjective": "Lembrar o propósito da manifestação.",
@@ -709,7 +709,7 @@
       "options": [
         {
           "id": "a",
-          "text": "não peca"
+          "text": "aquele que peca"
         },
         {
           "id": "b",
@@ -717,16 +717,16 @@
         },
         {
           "id": "c",
-          "text": "aquele que peca"
+          "text": "não peca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Aquele que permanece n'Ele não peca",
       "feedbackCorrect": "Quem permanece não peca.",
       "feedbackWrong": {
-        "b": "Não o viu descreve quem peca.",
-        "c": "Não o conheceu também descreve quem peca."
+        "a": "Não o conheceu também descreve quem peca.",
+        "b": "Não o viu descreve quem peca."
       },
       "hint": "Veja o predicado de quem permanece.",
       "learningObjective": "Sustentar a permanência.",
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos agora, esperança que purifica, permanência longe do pecado"
-        },
-        {
-          "id": "b",
           "text": "Filhos só no futuro, sem purificação"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Permanecer nele permite pecar sem tensão"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Nele há pecado"
+        },
+        {
+          "id": "d",
+          "text": "Filhos agora, puros e longe do pecado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Aquele que permanece n'Ele não peca",
       "feedbackCorrect": "Filiação, esperança e permanência formam o padrão.",
       "feedbackWrong": {
-        "b": "Agora somos filhos.",
-        "c": "Permanecer corta o pecar.",
-        "d": "NEle não há pecado."
+        "a": "Agora somos filhos.",
+        "b": "Permanecer corta o pecar.",
+        "c": "NEle não há pecado."
       },
       "hint": "Una o agora ao permanece.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -832,36 +832,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 1 João 3:6, complete: Aquele que permanece n'Ele não ___.",
-      "prompt": "Em 1 João 3:6, complete: Aquele que permanece n'Ele não ___.",
-      "cue": "Em 1 João 3:6, complete: Aquele que permanece n'Ele não ___.",
+      "question": "Em 1 João 3:6, o que quem peca não fez, além de ver?",
+      "prompt": "Em 1 João 3:6, o que quem peca não fez, além de ver?",
+      "cue": "Em 1 João 3:6, o que quem peca não fez, além de ver?",
       "verseRef": "1 João 3:6",
       "passageText": "Aquele que permanece n'Ele não peca; aquele que peca não o viu nem o conheceu.",
-      "template": "Aquele que permanece n'Ele não ___; aquele que peca não o viu nem o conheceu.",
+      "template": "Aquele que permanece n'Ele não peca; aquele que peca não o viu nem o ___.",
       "options": [
         {
           "id": "a",
-          "text": "peca"
+          "text": "amou"
         },
         {
           "id": "b",
-          "text": "espera"
+          "text": "serviu"
         },
         {
           "id": "c",
-          "text": "purifica"
+          "text": "conheceu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "não peca",
-      "feedbackCorrect": "Permanecer e pecar se excluem no texto.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "não o viu nem o conheceu",
+      "feedbackCorrect": "Quem peca não o viu nem o conheceu.",
       "feedbackWrong": {
-        "b": "A esperança é positiva no v.3.",
-        "c": "Purificar é o efeito da esperança."
+        "a": "Amou não é o verbo que falta a quem peca.",
+        "b": "Serviu não é o que o texto nega."
       },
-      "hint": "É o verbo depois de não.",
-      "learningObjective": "Lembrar o verbo da permanência.",
+      "hint": "Permanecer nele está no lado oposto.",
+      "learningObjective": "Lembrar o que falta a quem peca.",
       "evidence": [
         "1 João 3:6"
       ]
@@ -889,23 +889,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Semelhança futura com Cristo"
+          "text": "Continuar no pecado"
         },
         {
           "id": "b",
-          "text": "Continuar no pecado"
+          "text": "Semelhança futura com Cristo"
         },
         {
           "id": "c",
           "text": "Negar a filiação"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "seremos semelhantes a Ele",
       "feedbackCorrect": "Ambos apontam transformação à semelhança de Cristo.",
       "feedbackWrong": {
-        "b": "Pecado é removido.",
+        "a": "Pecado é removido.",
         "c": "A filiação é afirmada."
       },
       "hint": "Compare a semelhança futura.",

@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "Bom Mestre"
+          "text": "alguém"
         },
         {
           "id": "c",
-          "text": "alguém"
+          "text": "Bom Mestre"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "alcançar a vida eterna",
       "feedbackCorrect": "O fim da pergunta nomeia o alvo: a vida eterna.",
       "feedbackWrong": {
-        "b": "Bom Mestre é como ele chama Jesus, não o alvo do pedido.",
-        "c": "Alguém diz quem chegou, não o que essa pessoa quer alcançar."
+        "b": "Alguém diz quem chegou, não o que essa pessoa quer alcançar.",
+        "c": "Bom Mestre é como ele chama Jesus, não o alvo do pedido."
       },
       "hint": "Olhe o alvo nomeado no fim da pergunta.",
       "learningObjective": "Identificar o que a pessoa quer alcançar ao perguntar a Jesus.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Entregar a metade dos bens no templo"
+          "text": "Multiplicar os bens antes de dar qualquer parte"
         },
         {
           "id": "b",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Multiplicar os bens antes de dar qualquer parte"
+          "text": "Entregar a metade dos bens no templo"
         }
       ],
       "correctOptionId": "c",
@@ -265,9 +265,9 @@
       "evidenceSpan": "vá, venda os seus bens, dê aos pobres",
       "feedbackCorrect": "Jesus pede que ele venda, dê aos pobres e, então, o siga.",
       "feedbackWrong": {
-        "a": "Jesus não fala em metade nem em templo. Fala em vender e dar aos pobres.",
+        "a": "O texto não fala em multiplicar. O pedido é vender e dar.",
         "b": "Seguir vem junto com vender e dar, não sem soltar os bens.",
-        "d": "O texto não fala em multiplicar. O pedido é vender e dar."
+        "d": "Jesus não fala em metade nem em templo. Fala em vender e dar aos pobres."
       },
       "hint": "Leia o pedido que vem após ser perfeito.",
       "learningObjective": "Identificar o pedido concreto de Jesus ao jovem.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mandamentos"
+          "text": "preceitos"
         },
         {
           "id": "b",
-          "text": "rituais"
+          "text": "mandamentos"
         },
         {
           "id": "c",
-          "text": "preceitos"
+          "text": "rituais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "guarde os mandamentos",
       "feedbackCorrect": "Para entrar na vida, Jesus manda guardar os mandamentos.",
       "feedbackWrong": {
-        "b": "O texto não fala em rituais. O que ele manda guardar tem outro nome.",
-        "c": "A palavra do texto não é preceitos. Jesus nomeia outra coisa."
+        "a": "A palavra do texto não é preceitos. Jesus nomeia outra coisa.",
+        "c": "O texto não fala em rituais. O que ele manda guardar tem outro nome."
       },
       "hint": "Olhe o que Jesus manda guardar no fim da resposta.",
       "learningObjective": "Lembrar o que Jesus manda guardar para entrar na vida.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tristeza garante a entrada"
-        },
-        {
-          "id": "b",
           "text": "Riqueza abre o Reino"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Salvação possível para Deus"
+        },
+        {
+          "id": "c",
+          "text": "Tristeza garante a entrada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para Deus tudo é possível",
       "feedbackCorrect": "Diante da pergunta sobre quem pode ser salvo, Jesus aponta para Deus.",
       "feedbackWrong": {
-        "a": "A tristeza do jovem não responde à pergunta. A resposta está em Deus.",
-        "b": "O versículo não abre o Reino pela riqueza. Aponta para Deus."
+        "a": "O versículo não abre o Reino pela riqueza. Aponta para Deus.",
+        "c": "A tristeza do jovem não responde à pergunta. A resposta está em Deus."
       },
       "hint": "Compare a frase final de Jesus com a pergunta dos discípulos.",
       "learningObjective": "Ligar a palavra de Jesus à pergunta sobre quem pode ser salvo.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
           "text": "mas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "olhar"
+        },
+        {
+          "id": "c",
+          "text": "disse"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "impossível, mas para Deus",
       "feedbackCorrect": "Essa palavra curta vira a frase, do limite humano para o poder de Deus.",
       "feedbackWrong": {
-        "a": "Disse só introduz a fala. O contraste vem mais adiante.",
-        "c": "Olhar descreve o gesto de Jesus, não o contraste da frase."
+        "b": "Olhar descreve o gesto de Jesus, não o contraste da frase.",
+        "c": "Disse só introduz a fala. O contraste vem mais adiante."
       },
       "hint": "Procure a palavra curta que vira o sentido da frase.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na frase de Jesus.",
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "As posses que ele tinha explicam a tristeza da saída"
+          "text": "Os discípulos o impediram de continuar no caminho"
         },
         {
           "id": "b",
-          "text": "Ele saiu triste por ter falhado nos mandamentos"
+          "text": "As posses que ele tinha explicam a tristeza da saída"
         },
         {
           "id": "c",
-          "text": "Os discípulos o impediram de continuar no caminho"
+          "text": "Ele saiu triste por ter falhado nos mandamentos"
         },
         {
           "id": "d",
           "text": "Jesus recusou o pedido e o mandou embora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "afastou-se triste, por ter muitas posses",
       "feedbackCorrect": "O próprio versículo dá a causa: ele tinha muitas posses.",
       "feedbackWrong": {
-        "b": "Ele disse que observava os mandamentos. A causa citada é outra.",
-        "c": "Os discípulos entram só depois, na conversa seguinte.",
+        "a": "Os discípulos entram só depois, na conversa seguinte.",
+        "c": "Ele disse que observava os mandamentos. A causa citada é outra.",
         "d": "Jesus não o expulsa. O jovem se afasta ao ouvir o pedido."
       },
       "hint": "Leia o motivo que o versículo dá logo após a tristeza.",
@@ -590,23 +590,23 @@
       "options": [
         {
           "id": "a",
-          "text": "depois"
+          "text": "então"
         },
         {
           "id": "b",
-          "text": "então"
+          "text": "depois"
         },
         {
           "id": "c",
           "text": "agora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "depois venha e siga-me",
       "feedbackCorrect": "Essa palavra liga a venda e a doação ao passo de ir e seguir Jesus.",
       "feedbackWrong": {
-        "b": "Então caberia na frase, mas o texto usa outra palavra nesse ponto.",
+        "a": "Então caberia na frase, mas o texto usa outra palavra nesse ponto.",
         "c": "Agora não está nesse convite. O texto marca um passo seguinte."
       },
       "hint": "Ela fica entre a promessa do céu e o convite para ir.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Esmola substitui o seguir"
-        },
-        {
-          "id": "b",
           "text": "Guardar bens na terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Vender para ter tesouro"
+        },
+        {
+          "id": "c",
+          "text": "Esmola substitui o seguir"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "venda os seus bens, dê aos pobres e terá um tesouro no céu",
       "feedbackCorrect": "Os dois textos juntam vender os bens e ter tesouro no céu.",
       "feedbackWrong": {
-        "a": "Lucas fala em esmola, mas não troca o seguir por ela.",
-        "b": "Os dois textos apontam o tesouro para o céu, não para guardar na terra."
+        "a": "Os dois textos apontam o tesouro para o céu, não para guardar na terra.",
+        "c": "Lucas fala em esmola, mas não troca o seguir por ela."
       },
       "hint": "Compare o que os dois textos fazem com os bens.",
       "learningObjective": "Relacionar o pedido de Jesus ao ensinamento de Lucas sobre os bens.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
           "text": "olhar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "impossível"
+        },
+        {
+          "id": "c",
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para os homens, isso é impossível",
       "feedbackCorrect": "Para os homens, Jesus diz que isso é impossível.",
       "feedbackWrong": {
-        "a": "Deus é quem pode, não o que isso é para os homens.",
-        "b": "Olhar é o gesto de Jesus, não o que ele diz que isso é."
+        "a": "Olhar é o gesto de Jesus, não o que ele diz que isso é.",
+        "c": "Deus é quem pode, não o que isso é para os homens."
       },
       "hint": "A palavra vem na frase que começa pelos homens.",
       "learningObjective": "Localizar como Jesus descreve o limite humano.",
@@ -754,11 +754,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus pode o que os homens não conseguem"
+          "text": "A saída triste veio da falha nos mandamentos"
         },
         {
           "id": "b",
-          "text": "A saída triste veio da falha nos mandamentos"
+          "text": "Os mandamentos já bastam para a perfeição"
         },
         {
           "id": "c",
@@ -766,17 +766,17 @@
         },
         {
           "id": "d",
-          "text": "Os mandamentos já bastam para a perfeição"
+          "text": "Deus pode o que os homens não conseguem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "para Deus tudo é possível",
       "feedbackCorrect": "Os discípulos perguntam quem pode ser salvo. Jesus responde que Deus pode.",
       "feedbackWrong": {
-        "b": "A tristeza está ligada às posses, não a uma falha nos mandamentos.",
-        "c": "Jesus não decreta exclusão. Aponta o que Deus pode.",
-        "d": "O jovem já os guardava, e Jesus ainda pediu outro passo."
+        "a": "A tristeza está ligada às posses, não a uma falha nos mandamentos.",
+        "b": "O jovem já os guardava, e Jesus ainda pediu outro passo.",
+        "c": "Jesus não decreta exclusão. Aponta o que Deus pode."
       },
       "hint": "Ouça a pergunta dos discípulos e a resposta de Jesus.",
       "learningObjective": "Escolher a leitura que o diálogo sustenta sobre a salvação.",
@@ -850,20 +850,20 @@
         },
         {
           "id": "b",
-          "text": "tesouro"
+          "text": "prêmio"
         },
         {
           "id": "c",
-          "text": "prêmio"
+          "text": "tesouro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "terá um tesouro no céu",
       "feedbackCorrect": "Jesus promete um tesouro no céu a quem vender e der aos pobres.",
       "feedbackWrong": {
         "a": "Reino aparece na fala seguinte. Aqui a promessa no céu tem outro nome.",
-        "c": "O texto não fala em prêmio. A promessa tem outro nome."
+        "b": "O texto não fala em prêmio. A promessa tem outro nome."
       },
       "hint": "Leia a promessa que fica entre os pobres e o céu.",
       "learningObjective": "Lembrar o termo que nomeia a promessa de Jesus no céu.",

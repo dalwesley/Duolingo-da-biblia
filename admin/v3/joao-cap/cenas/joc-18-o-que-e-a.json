@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pretório"
+          "text": "Jesus"
         },
         {
           "id": "b",
-          "text": "Jesus"
+          "text": "pretório"
         },
         {
           "id": "c",
           "text": "judeus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "chamou Jesus",
       "feedbackCorrect": "Pilatos entra no pretório e chama Jesus para a pergunta.",
       "feedbackWrong": {
-        "a": "O pretório é o lugar onde ele entra, não quem foi chamado.",
+        "b": "O pretório é o lugar onde ele entra, não quem foi chamado.",
         "c": "Judeus está na pergunta. Quem foi chamado vem antes dela."
       },
       "hint": "Procure o nome de quem foi chamado.",
@@ -245,27 +245,27 @@
         },
         {
           "id": "b",
-          "text": "Os soldados romanos do pretório"
-        },
-        {
-          "id": "c",
           "text": "Os discípulos que estavam com ele"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "A nação dele e os principais sacerdotes"
+        },
+        {
+          "id": "d",
+          "text": "Os soldados romanos do pretório"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os principais sacerdotes são os que te entregaram a mim",
       "feedbackCorrect": "Pilatos aponta a nação de Jesus e os principais sacerdotes.",
       "feedbackWrong": {
         "a": "Judas o entregou antes, mas aqui Pilatos nomeia a nação e os sacerdotes.",
-        "b": "O pretório é o lugar. Quem entrega é a nação e os sacerdotes.",
-        "c": "Os discípulos não são citados. Quem entrega é a nação e os sacerdotes."
+        "b": "Os discípulos não são citados. Quem entrega é a nação e os sacerdotes.",
+        "d": "O pretório é o lugar. Quem entrega é a nação e os sacerdotes."
       },
-      "hint": "Leia quem Pilatos diz que o entregou.",
+      "hint": "A fala começa com uma recusa de identidade e aponta dois grupos.",
       "learningObjective": "Observar quem Pilatos diz que entregou Jesus.",
       "evidence": [
         "João 18:35"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "chefe"
+          "text": "rei"
         },
         {
           "id": "b",
@@ -339,18 +339,18 @@
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "chefe"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Você é o rei dos judeus?",
       "feedbackCorrect": "A pergunta de Pilatos é se Jesus é o rei dos judeus.",
       "feedbackWrong": {
-        "a": "Chefe não está na pergunta. O título que aparece é outro.",
-        "b": "Guia não aparece. A pergunta traz um título de governo."
+        "b": "Guia não aparece. A pergunta traz um título de governo.",
+        "c": "Chefe não está na pergunta. O título que aparece é outro."
       },
-      "hint": "É o título na pergunta de Pilatos.",
+      "hint": "A pergunta dentro do pretório usa um título de governo.",
       "learningObjective": "Lembrar o título da pergunta de Pilatos.",
       "evidence": [
         "João 18:33"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O reino não é daqui"
-        },
-        {
-          "id": "b",
           "text": "Jesus nega ser rei"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os ministros já lutaram"
+        },
+        {
+          "id": "c",
+          "text": "O reino não é daqui"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "meu reino não é daqui",
       "feedbackCorrect": "Diante da pergunta sobre ser rei, Jesus situa o reino fora daqui.",
       "feedbackWrong": {
-        "b": "Jesus não recusa o título. Ele diz que o reino não é daqui.",
-        "c": "A luta não aconteceu. O que ele afirma é que o reino não é daqui."
+        "a": "Jesus não recusa o título. Ele diz que o reino não é daqui.",
+        "b": "A luta não aconteceu. O que ele afirma é que o reino não é daqui."
       },
       "hint": "Veja de onde Jesus diz que vem o reino.",
       "learningObjective": "Ligar a fala sobre o reino à pergunta de Pilatos.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ministros"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "mundo"
+          "text": "ministros"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "mundo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas agora",
       "feedbackCorrect": "Mas vira a frase: a hipótese fica para trás, e o reino não é daqui.",
       "feedbackWrong": {
-        "a": "Ministros são os da hipótese. A virada abre a última frase.",
-        "b": "Mundo diz o âmbito do reino. A virada é a palavra curta da última frase."
+        "b": "Ministros são os da hipótese. A virada abre a última frase.",
+        "c": "Mundo diz o âmbito do reino. A virada é a palavra curta da última frase."
       },
       "hint": "Procure a palavra curta que abre a última frase.",
       "learningObjective": "Reconhecer o marcador de contraste na fala de Jesus.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O alvo da vinda é ser livrado por outros"
-        },
-        {
-          "id": "b",
           "text": "O alvo da vinda é responder a Pilatos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O alvo da vinda é testemunhar a verdade"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O alvo da vinda é ocupar um trono daqui"
+        },
+        {
+          "id": "d",
+          "text": "O alvo da vinda é ser livrado por outros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a fim de dar testemunho da verdade",
       "feedbackCorrect": "Jesus nasceu e veio ao mundo a fim de dar testemunho da verdade.",
       "feedbackWrong": {
-        "a": "Outros não são o motivo da vinda. O alvo declarado é a verdade.",
-        "b": "Pilatos pergunta, mas o propósito declarado é o testemunho da verdade.",
-        "d": "O texto não fala de trono daqui. A vinda é para testemunhar a verdade."
+        "a": "Pilatos pergunta, mas o propósito declarado é o testemunho da verdade.",
+        "c": "O texto não fala de trono daqui. A vinda é para testemunhar a verdade.",
+        "d": "Outros não são o motivo da vinda. O alvo declarado é a verdade."
       },
       "hint": "Olhe o a fim de na resposta de Jesus.",
       "learningObjective": "Compreender o propósito da vinda de Jesus em João 18:37.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "reuniriam"
+          "text": "apressariam"
         },
         {
           "id": "b",
@@ -592,7 +592,7 @@
         },
         {
           "id": "c",
-          "text": "apressariam"
+          "text": "reuniriam"
         }
       ],
       "correctOptionId": "b",
@@ -600,8 +600,8 @@
       "evidenceSpan": "meus ministros se empenhariam",
       "feedbackCorrect": "Eles se empenhariam, no condicional, para que Jesus não fosse entregue.",
       "feedbackWrong": {
-        "a": "Reunir não aparece. O verbo mostra o empenho contra a entrega.",
-        "c": "Apressar não está no texto. O verbo é o esforço para impedir a entrega."
+        "a": "Apressar não está no texto. O verbo é o esforço para impedir a entrega.",
+        "c": "Reunir não aparece. O verbo mostra o empenho contra a entrega."
       },
       "hint": "É o verbo logo depois de ministros se.",
       "learningObjective": "Lembrar o verbo que o texto põe no condicional.",
@@ -632,23 +632,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem é dele ouve"
+          "text": "Reino imposto pela força"
         },
         {
           "id": "b",
-          "text": "Reino imposto pela força"
+          "text": "Quem é dele ouve"
         },
         {
           "id": "c",
           "text": "Pilatos explica a verdade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ouve a minha voz",
       "feedbackCorrect": "Nos dois textos, quem é de Jesus ouve a voz dele.",
       "feedbackWrong": {
-        "b": "Nenhum dos dois fala de reino imposto pela força. Os dois falam de ouvir.",
+        "a": "Nenhum dos dois fala de reino imposto pela força. Os dois falam de ouvir.",
         "c": "Pilatos não explica a verdade aqui. A ponte é ouvir a voz."
       },
       "hint": "Compare o que os dois textos dizem sobre ouvir.",
@@ -712,20 +712,20 @@
         },
         {
           "id": "b",
-          "text": "testemunho da verdade"
+          "text": "minha voz"
         },
         {
           "id": "c",
-          "text": "minha voz"
+          "text": "testemunho da verdade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dar testemunho da verdade",
       "feedbackCorrect": "Ele veio dar testemunho da verdade. É isso que a frase aponta.",
       "feedbackWrong": {
         "a": "Tu és rei é a pergunta de Pilatos, não o que Jesus veio dar.",
-        "c": "Minha voz é o que se ouve. O que ele veio dar está no a fim de."
+        "b": "Minha voz é o que se ouve. O que ele veio dar está no a fim de."
       },
       "hint": "Olhe o que completa o verbo dar.",
       "learningObjective": "Sustentar com o texto para que Jesus diz ter vindo.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O reinado dele é um trono de poder terreno"
-        },
-        {
-          "id": "b",
           "text": "O reinado dele existe para testemunhar a verdade"
         },
         {
+          "id": "b",
+          "text": "O reinado dele é um trono de poder terreno"
+        },
+        {
           "id": "c",
-          "text": "Só ouve a voz dele quem já sabe tudo"
+          "text": "Ele recusa o título e não se diz rei"
         },
         {
           "id": "d",
-          "text": "Ele recusa o título e não se diz rei"
+          "text": "Só ouve a voz dele quem já sabe tudo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Para isso nasci e para isso vim ao mundo",
       "feedbackCorrect": "Ele não recusa ser rei: nasceu para dar testemunho da verdade.",
       "feedbackWrong": {
-        "a": "O texto não descreve um trono daqui. O reinado testemunha a verdade.",
-        "c": "Não há essa condição. Todo o que é da verdade ouve a voz dele.",
-        "d": "Tu dizes que eu sou rei não é recusa. Ele explica para que nasceu."
+        "b": "O texto não descreve um trono daqui. O reinado testemunha a verdade.",
+        "c": "Tu dizes que eu sou rei não é recusa. Ele explica para que nasceu.",
+        "d": "Não há essa condição. Todo o que é da verdade ouve a voz dele."
       },
       "hint": "Ligue o sou rei ao propósito que vem em seguida.",
       "learningObjective": "Escolher a leitura do reinado que o texto sustenta.",
@@ -838,11 +838,11 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "culpa"
         },
         {
           "id": "b",
-          "text": "culpa"
+          "text": "justiça"
         },
         {
           "id": "c",
@@ -854,8 +854,8 @@
       "evidenceSpan": "O que é a verdade?",
       "feedbackCorrect": "É a palavra que Jesus veio testemunhar e que Pilatos pergunta ao sair.",
       "feedbackWrong": {
-        "a": "Justiça não é a pergunta. Pilatos usa a palavra do testemunho de Jesus.",
-        "b": "Culpa não está na pergunta. A palavra é a do testemunho que Jesus veio dar."
+        "a": "Culpa não está na pergunta. A palavra é a do testemunho que Jesus veio dar.",
+        "b": "Justiça não é a pergunta. Pilatos usa a palavra do testemunho de Jesus."
       },
       "hint": "É a palavra da pergunta curta de Pilatos.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -890,11 +890,11 @@
         },
         {
           "id": "b",
-          "text": "Pilatos fecha a questão"
+          "text": "Um rei só terreno"
         },
         {
           "id": "c",
-          "text": "Um rei só terreno"
+          "text": "Pilatos fecha a questão"
         }
       ],
       "correctOptionId": "a",
@@ -902,8 +902,8 @@
       "evidenceSpan": "dar testemunho da verdade",
       "feedbackCorrect": "Ele veio testemunhar a verdade, e João 14 diz que ele é a verdade.",
       "feedbackWrong": {
-        "b": "Pilatos não resolve a pergunta. A ligação é quem é a verdade.",
-        "c": "O reino não é um trono terreno. A ponte entre os textos é a verdade."
+        "b": "O reino não é um trono terreno. A ponte entre os textos é a verdade.",
+        "c": "Pilatos não resolve a pergunta. A ligação é quem é a verdade."
       },
       "hint": "Compare o tema que os dois textos nomeiam.",
       "learningObjective": "Ligar o testemunho da verdade em João 18 a Jesus como a verdade.",

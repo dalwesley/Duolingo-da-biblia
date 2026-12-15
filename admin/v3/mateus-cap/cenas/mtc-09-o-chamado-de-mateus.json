@@ -245,28 +245,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Em jejum, com os discípulos de João"
-        },
-        {
-          "id": "b",
           "text": "Em casa, à mesa, com os discípulos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A caminho, após a cura do paralítico"
+        },
+        {
+          "id": "c",
+          "text": "Em jejum, com os discípulos de João"
         },
         {
           "id": "d",
           "text": "Sentado na coletoria, no ofício"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Jesus estava em casa, à mesa",
       "feedbackCorrect": "O versículo o situa em casa, à mesa, quando os publicanos chegam.",
       "feedbackWrong": {
-        "a": "O jejum aparece depois, na pergunta dos discípulos de João.",
-        "c": "A cura do paralítico já ficou para trás; aqui Jesus está em casa.",
+        "b": "A cura do paralítico já ficou para trás; aqui Jesus está em casa.",
+        "c": "O jejum aparece depois, na pergunta dos discípulos de João.",
         "d": "Quem está sentado na coletoria é Mateus, no versículo anterior."
       },
       "hint": "Leia onde Jesus estava antes de dizer quem chegou.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sentou"
-        },
-        {
-          "id": "b",
           "text": "calou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "levantou"
+        },
+        {
+          "id": "c",
+          "text": "sentou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele se levantou e o seguiu.",
       "feedbackCorrect": "Ao ouvir o chamado, a primeira reação dele é levantar-se.",
       "feedbackWrong": {
-        "a": "Ele não permanece sentado; o texto diz que se levantou.",
-        "b": "O versículo não fala de silêncio; ele se levanta na hora."
+        "a": "O versículo não fala de silêncio; ele se levanta na hora.",
+        "c": "Ele não permanece sentado; o texto diz que se levantou."
       },
       "hint": "Veja o verbo logo depois de Ele se.",
       "learningObjective": "Lembrar a primeira reação de Mateus ao chamado de Jesus.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jejum na presença do noivo"
-        },
-        {
-          "id": "b",
           "text": "Chamado que deixa a coletoria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cura diante da multidão"
+        },
+        {
+          "id": "c",
+          "text": "Jejum na presença do noivo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "disse-lhe: Segue-me! Ele se levantou e o seguiu.",
       "feedbackCorrect": "Jesus chama o homem da coletoria, e ele se levanta e vai com ele.",
       "feedbackWrong": {
-        "a": "O jejum aparece depois, quando os discípulos de João perguntam.",
-        "c": "A cura diante da multidão é a cena anterior, não este chamado."
+        "b": "A cura diante da multidão é a cena anterior, não este chamado.",
+        "c": "O jejum aparece depois, quando os discípulos de João perguntam."
       },
       "hint": "Veja o convite de Jesus e o que muda no homem.",
       "learningObjective": "Ligar o chamado de Mateus 9:9 ao homem que deixa a coletoria.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ouvindo"
+          "text": "médico"
         },
         {
           "id": "b",
@@ -466,7 +466,7 @@
         },
         {
           "id": "c",
-          "text": "médico"
+          "text": "ouvindo"
         }
       ],
       "correctOptionId": "b",
@@ -474,8 +474,8 @@
       "evidenceSpan": "Jesus, porém,",
       "feedbackCorrect": "Porém marca a virada: ele ouviu a queixa e responde em outro tom.",
       "feedbackWrong": {
-        "a": "Ouvindo diz que ele escutou; o contraste está na palavra anterior.",
-        "c": "Médico está dentro da frase; não é a palavra que marca o contraste."
+        "a": "Médico está dentro da frase; não é a palavra que marca o contraste.",
+        "c": "Ouvindo diz que ele escutou; o contraste está na palavra anterior."
       },
       "hint": "Olhe o que liga o nome de Jesus ao fato de ele ouvir.",
       "learningObjective": "Reconhecer a palavra que marca o contraste na resposta de Jesus.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Permanecer só com quem já é justo"
-        },
-        {
-          "id": "b",
-          "text": "Chamar pecadores para que se arrependam"
-        },
-        {
-          "id": "c",
           "text": "A autoridade usada na cura do paralítico"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O jejum que os discípulos deveriam guardar"
+        },
+        {
+          "id": "c",
+          "text": "Chamar pecadores para que se arrependam"
+        },
+        {
+          "id": "d",
+          "text": "Permanecer só com quem já é justo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois não vim chamar os justos, mas sim os pecadores ao arrependimento",
       "feedbackCorrect": "O pois explica a misericórdia: ele veio chamar pecadores ao arrependimento.",
       "feedbackWrong": {
-        "a": "Ele diz o contrário: não veio chamar os justos, e sim os pecadores.",
-        "c": "A cura vem antes; o pois deste versículo fala do chamado.",
-        "d": "O jejum é a pergunta seguinte, feita por outros discípulos."
+        "a": "A cura vem antes; o pois deste versículo fala do chamado.",
+        "b": "O jejum é a pergunta seguinte, feita por outros discípulos.",
+        "d": "Ele diz o contrário: não veio chamar os justos, e sim os pecadores."
       },
       "hint": "Leia o que vem depois de pois, no fim do versículo.",
       "learningObjective": "Compreender a razão que Jesus dá para preferir a misericórdia.",
@@ -590,23 +590,23 @@
       "options": [
         {
           "id": "a",
-          "text": "deixou"
+          "text": "seguiu"
         },
         {
           "id": "b",
-          "text": "seguiu"
+          "text": "deixou"
         },
         {
           "id": "c",
           "text": "chamou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ele se levantou e o seguiu.",
       "feedbackCorrect": "Depois de se levantar, ele segue Jesus; o chamado produz esse passo.",
       "feedbackWrong": {
-        "a": "Ele não deixa Jesus; o texto diz que o seguiu.",
+        "b": "Ele não deixa Jesus; o texto diz que o seguiu.",
         "c": "Quem chama é Jesus; o homem, depois de levantar, o segue."
       },
       "hint": "Olhe o último verbo do versículo.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "os doentes"
+          "text": "Os sãos"
         },
         {
           "id": "c",
-          "text": "Os sãos"
+          "text": "os doentes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas sim os doentes",
       "feedbackCorrect": "Jesus reserva o médico a quem está doente, não a quem se diz são.",
       "feedbackWrong": {
         "a": "Médico é a imagem; quem precisa dele é o outro grupo da frase.",
-        "c": "Os sãos são quem não precisa; o médico é para os doentes."
+        "b": "Os sãos são quem não precisa; o médico é para os doentes."
       },
       "hint": "A frase opõe dois grupos; toque o que precisa de ajuda.",
       "learningObjective": "Localizar no texto quem Jesus diz que precisa de médico.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus só se senta com quem já é justo"
+          "text": "Jesus os chama, por misericórdia, ao arrependimento"
         },
         {
           "id": "b",
-          "text": "Comer com eles aprova o pecado da mesa"
-        },
-        {
-          "id": "c",
           "text": "Misericórdia aqui cancela todo sacrifício"
         },
         {
+          "id": "c",
+          "text": "Comer com eles aprova o pecado da mesa"
+        },
+        {
           "id": "d",
-          "text": "Jesus os chama, por misericórdia, ao arrependimento"
+          "text": "Jesus só se senta com quem já é justo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não vim chamar os justos, mas sim os pecadores ao arrependimento",
       "feedbackCorrect": "A mesa não aprova o pecado: Jesus chama pecadores ao arrependimento.",
       "feedbackWrong": {
-        "a": "Ele chama Mateus, um cobrador, e se senta com pecadores.",
-        "b": "O texto une a mesa ao arrependimento, não a um aval do pecado.",
-        "c": "A frase corrige a prioridade dos fariseus; não acaba com todo culto."
+        "b": "A frase corrige a prioridade dos fariseus; não acaba com todo culto.",
+        "c": "O texto une a mesa ao arrependimento, não a um aval do pecado.",
+        "d": "Ele chama Mateus, um cobrador, e se senta com pecadores."
       },
       "hint": "Compare cada leitura com o fim da resposta de Jesus.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a mesa com os pecadores.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O noivo exige tristeza já"
-        },
-        {
-          "id": "b",
           "text": "Sacrifício no lugar da mesa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Veio para os pecadores"
+        },
+        {
+          "id": "c",
+          "text": "O noivo exige tristeza já"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não vim chamar os justos, mas sim os pecadores",
       "feedbackCorrect": "Tanto Mateus quanto Paulo afirmam que Jesus veio para os pecadores.",
       "feedbackWrong": {
-        "a": "A imagem do noivo responde à pergunta sobre o jejum, não a este vínculo.",
-        "b": "O sacrifício liga esta cena a Oséias; aqui o vínculo é o chamado."
+        "a": "O sacrifício liga esta cena a Oséias; aqui o vínculo é o chamado.",
+        "c": "A imagem do noivo responde à pergunta sobre o jejum, não a este vínculo."
       },
       "hint": "Veja para quem Jesus diz que veio e a frase de Paulo.",
       "learningObjective": "Ligar o chamado de Mateus 9:13 à missão de Jesus pelos pecadores.",

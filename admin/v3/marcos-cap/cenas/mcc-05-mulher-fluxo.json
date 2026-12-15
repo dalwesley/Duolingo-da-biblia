@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "a veste"
+          "text": "a fama"
         },
         {
           "id": "c",
-          "text": "a fama"
+          "text": "a veste"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tocou-lhe a veste.",
       "feedbackCorrect": "O texto identifica a veste de Jesus como aquilo que ela tocou.",
       "feedbackWrong": {
         "a": "A multidão estava ao redor, mas não foi o que ela tocou.",
-        "c": "A fama de Jesus foi o que ela ouviu, não aquilo que tocou."
+        "b": "A fama de Jesus foi o que ela ouviu, não aquilo que tocou."
       },
       "hint": "Procure o objeto que aparece depois do verbo tocar.",
       "learningObjective": "Identificar o objeto tocado pela mulher.",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Gastado tudo o que possuía tentando obter benefício."
+          "text": "Recebido ajuda suficiente para recuperar sua saúde."
         },
         {
           "id": "d",
-          "text": "Recebido ajuda suficiente para recuperar sua saúde."
+          "text": "Gastado tudo o que possuía tentando obter benefício."
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "esgotando tudo o que possuía, sem conseguir obter qualquer benefício",
       "feedbackCorrect": "Ela havia esgotado seus recursos sem conseguir melhora; sua situação continuava difícil.",
       "feedbackWrong": {
         "a": "Marcos relata que ela sofreu nas mãos de diversos médicos.",
         "b": "O texto afirma que ela não conseguiu obter qualquer benefício.",
-        "d": "O versículo diz que ela ia piorando, não que havia se recuperado."
+        "c": "O versículo diz que ela ia piorando, não que havia se recuperado."
       },
       "hint": "Observe o que aconteceu com os recursos que ela possuía.",
       "learningObjective": "Reconhecer o histórico de tentativas frustradas de tratamento.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cessou"
+          "text": "aumentou"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "aumentou"
+          "text": "cessou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "imediatamente a hemorragia cessou",
       "feedbackCorrect": "A hemorragia cessou imediatamente, e a mulher percebeu que estava curada.",
       "feedbackWrong": {
-        "b": "O versículo afirma que a hemorragia deixou de acontecer.",
-        "c": "O texto descreve a cura, não o agravamento da enfermidade."
+        "a": "O texto descreve a cura, não o agravamento da enfermidade.",
+        "b": "O versículo afirma que a hemorragia deixou de acontecer."
       },
       "hint": "Observe o verbo que descreve o resultado do toque.",
       "learningObjective": "Lembrar o resultado imediato do toque da mulher na veste de Jesus.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
-        },
-        {
-          "id": "b",
           "text": "apenas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "curada"
+        },
+        {
+          "id": "c",
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque dizia: Se eu apenas tocar nas suas vestes, ficarei curada.",
       "feedbackCorrect": "A palavra introduz a razão que a mulher expressava para se aproximar e tocar a veste.",
       "feedbackWrong": {
-        "b": "Essa palavra faz parte da expectativa da mulher, mas não introduz sua razão.",
-        "c": "Essa palavra expressa o resultado esperado, não a ligação entre as ideias."
+        "a": "Essa palavra faz parte da expectativa da mulher, mas não introduz sua razão.",
+        "b": "Essa palavra expressa o resultado esperado, não a ligação entre as ideias."
       },
       "hint": "Procure a palavra que inicia a explicação da confiança dela.",
       "learningObjective": "Reconhecer o marcador que introduz a razão da atitude da mulher.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus pergunta antes que a mulher perceba qualquer mudança."
-        },
-        {
-          "id": "b",
-          "text": "A multidão informa a Jesus quem recebeu a cura."
-        },
-        {
-          "id": "c",
           "text": "A mulher toca novamente a veste depois da pergunta."
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Jesus pergunta antes que a mulher perceba qualquer mudança."
+        },
+        {
+          "id": "c",
           "text": "A cura acontece, e Jesus percebe que dele saiu poder."
+        },
+        {
+          "id": "d",
+          "text": "A multidão informa a Jesus quem recebeu a cura."
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E imediatamente Jesus, percebendo que de Si mesmo saíra poder, voltou-se para a multidão e perguntou",
       "feedbackCorrect": "Jesus percebe a saída de poder e então pergunta quem o tocou.",
       "feedbackWrong": {
-        "a": "A mulher já havia percebido a cura antes de Jesus fazer a pergunta.",
-        "b": "Os discípulos mencionam a multidão, mas não identificam quem tocou Jesus.",
-        "c": "O texto não relata um segundo toque depois da pergunta."
+        "a": "O texto não relata um segundo toque depois da pergunta.",
+        "b": "A mulher já havia percebido a cura antes de Jesus fazer a pergunta.",
+        "d": "Os discípulos mencionam a multidão, mas não identificam quem tocou Jesus."
       },
       "hint": "Relacione o que acontece com a mulher ao que Jesus percebe.",
       "learningObjective": "Compreender a ligação entre a cura e a reação de Jesus.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A multidão que impede a aproximação"
-        },
-        {
-          "id": "b",
           "text": "Fé e despedida em paz"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Tratamento por médicos"
+        },
+        {
+          "id": "c",
+          "text": "A multidão que impede a aproximação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Filha, a tua fé te salvou; vai em paz",
       "feedbackCorrect": "Os dois relatos registram Jesus relacionando a fé da mulher à cura e à paz.",
       "feedbackWrong": {
-        "a": "A multidão faz parte da cena, mas não é a ponte entre as despedidas.",
-        "c": "Os textos não tratam do tratamento médico como ponto central dessa fala."
+        "b": "Os textos não tratam do tratamento médico como ponto central dessa fala.",
+        "c": "A multidão faz parte da cena, mas não é a ponte entre as despedidas."
       },
       "hint": "Compare as palavras finais de Jesus nos dois relatos.",
       "learningObjective": "Relacionar os relatos paralelos da cura e da despedida da mulher.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus queria apenas descobrir quem havia causado tumulto na multidão."
-        },
-        {
-          "id": "b",
-          "text": "Jesus transforma a cura em um encontro pessoal com a mulher."
-        },
-        {
-          "id": "c",
           "text": "Jesus precisava que os discípulos identificassem quem tinha sido curado."
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Jesus queria mostrar que a veste tinha poder independente da fé."
+        },
+        {
+          "id": "c",
+          "text": "Jesus transforma a cura em um encontro pessoal com a mulher."
+        },
+        {
+          "id": "d",
+          "text": "Jesus queria apenas descobrir quem havia causado tumulto na multidão."
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, a mulher, cônscia do que lhe havia acontecido, atemorizada e tremendo, aproximou-se, prostrou-se diante dele e declarou-lhe toda a verdade.",
       "feedbackCorrect": "Jesus não encerra a cena na cura: a mulher se apresenta, e ele fala diretamente com ela.",
       "feedbackWrong": {
-        "a": "O texto não apresenta a pergunta como simples reação ao tumulto.",
-        "c": "Os discípulos não identificam a mulher; ela própria se apresenta.",
-        "d": "Jesus destaca a fé da mulher, não um poder independente da veste."
+        "a": "Os discípulos não identificam a mulher; ela própria se apresenta.",
+        "b": "Jesus destaca a fé da mulher, não um poder independente da veste.",
+        "d": "O texto não apresenta a pergunta como simples reação ao tumulto."
       },
       "hint": "Observe o que acontece depois da pergunta e como Jesus encerra a cena.",
       "learningObjective": "Interpretar a busca de Jesus como parte de um encontro pessoal com a mulher.",
@@ -842,7 +842,7 @@
       "options": [
         {
           "id": "a",
-          "text": "temor"
+          "text": "silêncio"
         },
         {
           "id": "b",
@@ -850,7 +850,7 @@
         },
         {
           "id": "c",
-          "text": "silêncio"
+          "text": "temor"
         }
       ],
       "correctOptionId": "b",
@@ -858,8 +858,8 @@
       "evidenceSpan": "vai em paz e fica livre do teu mal.",
       "feedbackCorrect": "Jesus encerra o encontro desejando paz à mulher e declarando sua libertação do mal.",
       "feedbackWrong": {
-        "a": "O temor aparece na reação da mulher, mas não é o destino anunciado por Jesus.",
-        "c": "O texto não a despede em silêncio; Jesus fala diretamente com ela."
+        "a": "O texto não a despede em silêncio; Jesus fala diretamente com ela.",
+        "c": "O temor aparece na reação da mulher, mas não é o destino anunciado por Jesus."
       },
       "hint": "Observe a expressão que vem depois do reconhecimento da fé.",
       "learningObjective": "Lembrar a palavra que expressa a despedida de Jesus.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Aproximar-se com confiança"
+          "text": "Evitar qualquer exposição"
         },
         {
           "id": "b",
-          "text": "Confiar nos recursos humanos"
+          "text": "Aproximar-se com confiança"
         },
         {
           "id": "c",
-          "text": "Evitar qualquer exposição"
+          "text": "Confiar nos recursos humanos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Filha, a tua fé te salvou",
       "feedbackCorrect": "A mulher se aproxima de Jesus pela fé; Hebreus convida a chegar com confiança ao trono da graça.",
       "feedbackWrong": {
-        "b": "A mulher já havia esgotado seus recursos sem obter benefício.",
-        "c": "Ela deixa de se esconder e se apresenta diante de Jesus."
+        "a": "Ela deixa de se esconder e se apresenta diante de Jesus.",
+        "c": "A mulher já havia esgotado seus recursos sem obter benefício."
       },
       "hint": "Pense na atitude da mulher diante de Jesus e no convite de Hebreus.",
       "learningObjective": "Relacionar a aproximação confiante da mulher ao convite bíblico para buscar a graça de Deus.",

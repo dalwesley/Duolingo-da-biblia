@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "celeiros"
+          "text": "trigo"
         },
         {
           "id": "b",
@@ -209,7 +209,7 @@
         },
         {
           "id": "c",
-          "text": "trigo"
+          "text": "celeiros"
         }
       ],
       "correctOptionId": "b",
@@ -217,8 +217,8 @@
       "evidenceSpan": "avareza contra os necessitados",
       "feedbackCorrect": "Têm avareza contra os necessitados e buscam destruir os miseráveis.",
       "feedbackWrong": {
-        "a": "Celeiros aparecem em 8:5; a avareza é contra pessoas.",
-        "c": "Trigo é a mercadoria; a avareza é contra os necessitados."
+        "a": "Trigo é a mercadoria; a avareza é contra os necessitados.",
+        "c": "Celeiros aparecem em 8:5; a avareza é contra pessoas."
       },
       "hint": "Procure o objeto da avareza.",
       "learningObjective": "Identificar os oprimidos.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aprovará as balanças enganadoras"
+          "text": "Cancelará o sábado para sempre"
         },
         {
           "id": "b",
@@ -249,7 +249,7 @@
         },
         {
           "id": "c",
-          "text": "Cancelará o sábado para sempre"
+          "text": "Aprovará as balanças enganadoras"
         },
         {
           "id": "d",
@@ -261,9 +261,9 @@
       "evidenceSpan": "Não me esquecerei de nenhuma de suas obras, para sempre",
       "feedbackCorrect": "Jurou pela glória de Jacó: não esquecerá nenhuma obra.",
       "feedbackWrong": {
-        "a": "As balanças são denunciadas, não aprovadas.",
+        "a": "O sábado é desprezado por eles, não cancelado por Deus.",
         "b": "O texto diz \"para sempre\".",
-        "c": "O sábado é desprezado por eles, não cancelado por Deus."
+        "c": "As balanças são denunciadas, não aprovadas."
       },
       "hint": "Leia o conteúdo do juramento.",
       "learningObjective": "Observar o juramento do Senhor.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "chuva"
+          "text": "fome"
         },
         {
           "id": "b",
-          "text": "festa"
+          "text": "chuva"
         },
         {
           "id": "c",
-          "text": "fome"
+          "text": "festa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "enviarei fome sobre a terra",
       "feedbackCorrect": "Enviará fome: de ouvir as palavras do Senhor.",
       "feedbackWrong": {
-        "a": "\"Chuva\" não é o anúncio deste versículo.",
-        "b": "As festas viram luto em 8:10."
+        "b": "\"Chuva\" não é o anúncio deste versículo.",
+        "c": "As festas viram luto em 8:10."
       },
       "hint": "É o substantivo depois de \"enviarei\".",
       "learningObjective": "Lembrar a palavra central do juízo.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Abundância de pão e água"
+          "text": "Fome de ouvir a palavra"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Fome de ouvir a palavra"
+          "text": "Abundância de pão e água"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas de ouvir as palavras do Senhor",
       "feedbackCorrect": "A opressão leva a dias sem a palavra que desprezaram.",
       "feedbackWrong": {
-        "a": "O texto nega fome de pão e sede de água.",
-        "b": "8:12 diz que não a encontrarão."
+        "b": "8:12 diz que não a encontrarão.",
+        "c": "O texto nega fome de pão e sede de água."
       },
       "hint": "Ligue a fome à palavra.",
       "learningObjective": "Ligar fome e palavra.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A opressão leva a dias sem achar a palavra"
+          "text": "O Senhor esquecerá as obras injustas"
         },
         {
           "id": "b",
-          "text": "A fome é só de pão e água"
+          "text": "A opressão leva a dias sem achar a palavra"
         },
         {
           "id": "c",
-          "text": "Oprimir necessitados fica fora do oráculo"
+          "text": "A fome é só de pão e água"
         },
         {
           "id": "d",
-          "text": "O Senhor esquecerá as obras injustas"
+          "text": "Oprimir necessitados fica fora do oráculo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas não a encontrarão",
       "feedbackCorrect": "Quem oprime e despreza o santo tempo perde o acesso à palavra.",
       "feedbackWrong": {
-        "b": "8:11 nega pão e água como o foco.",
-        "c": "8:4–6 abre com a opressão.",
-        "d": "8:7 jura não esquecer."
+        "a": "8:7 jura não esquecer.",
+        "c": "8:11 nega pão e água como o foco.",
+        "d": "8:4–6 abre com a opressão."
       },
       "hint": "Una a acusação ao anúncio de 8:11–12.",
       "learningObjective": "Relacionar injustiça e privação da palavra.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecerei"
+          "text": "aprovarei"
         },
         {
           "id": "b",
@@ -592,16 +592,16 @@
         },
         {
           "id": "c",
-          "text": "aprovarei"
+          "text": "esquecerei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não me esquecerei de nenhuma de suas obras",
       "feedbackCorrect": "Ele não se esquecerá: o juramento prende a memória à injustiça.",
       "feedbackWrong": {
-        "b": "O sujeito é o Senhor na primeira pessoa.",
-        "c": "Ele não aprova; jura lembrar."
+        "a": "Ele não aprova; jura lembrar.",
+        "b": "O sujeito é o Senhor na primeira pessoa."
       },
       "hint": "É o verbo depois de \"Não me\".",
       "learningObjective": "Lembrar a ação do juramento.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só pão basta para viver"
-        },
-        {
-          "id": "b",
           "text": "Palavra sem nenhuma urgência"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Viver da palavra de Deus"
+        },
+        {
+          "id": "c",
+          "text": "Só pão basta para viver"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas de ouvir as palavras do Senhor",
       "feedbackCorrect": "Nos dois textos, a vida depende de ouvir a palavra, não só de pão.",
       "feedbackWrong": {
-        "a": "Os textos colocam a palavra acima do pão.",
-        "b": "A fome mostra a urgência da palavra."
+        "a": "A fome mostra a urgência da palavra.",
+        "c": "Os textos colocam a palavra acima do pão."
       },
       "hint": "Compare pão e palavra.",
       "learningObjective": "Relacionar a fome da palavra à lição do maná.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "norte"
-        },
-        {
-          "id": "b",
           "text": "encontrarão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mar"
+        },
+        {
+          "id": "c",
+          "text": "norte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas não a encontrarão",
       "feedbackCorrect": "Percorrerão por toda parte, mas não a encontrarão.",
       "feedbackWrong": {
-        "a": "\"Norte\" marca a direção da busca, não o resultado.",
-        "c": "\"Mar\" situa a busca; o resultado é não encontrar."
+        "b": "\"Mar\" situa a busca; o resultado é não encontrar.",
+        "c": "\"Norte\" marca a direção da busca, não o resultado."
       },
       "hint": "Procure o verbo depois de \"mas não a\".",
       "learningObjective": "Sustentar a privação da palavra com o texto.",
@@ -748,28 +748,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor esquecerá as obras injustas"
+          "text": "A fome anunciada é só falta de pão"
         },
         {
           "id": "b",
-          "text": "Virão dias de fome de ouvir a palavra"
+          "text": "O Senhor esquecerá as obras injustas"
         },
         {
           "id": "c",
-          "text": "A fome anunciada é só falta de pão"
+          "text": "Virão dias de fome de ouvir a palavra"
         },
         {
           "id": "d",
           "text": "Oprimir necessitados não entra no oráculo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas de ouvir as palavras do Senhor",
       "feedbackCorrect": "Virão dias de fome de ouvir a palavra que desprezaram.",
       "feedbackWrong": {
-        "a": "8:7 jura não esquecer.",
-        "c": "8:11 nega pão e água como o foco.",
+        "a": "8:11 nega pão e água como o foco.",
+        "b": "8:7 jura não esquecer.",
         "d": "8:4 abre com a avareza."
       },
       "hint": "Una opressão, juramento e fome.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Siga: Amós 8, Deuteronômio 8 e Mateus 4."
       },
-      "hint": "Parta de Amós e avance.",
+      "hint": "Note a fome de ouvir Deus, que vale mais do que o pão.",
       "learningObjective": "Ver o fio da palavra que sustenta.",
       "evidence": [
         "Amós 8:11",
@@ -840,23 +840,23 @@
       "options": [
         {
           "id": "a",
-          "text": "palavras"
+          "text": "sandálias"
         },
         {
           "id": "b",
-          "text": "sandálias"
+          "text": "palavras"
         },
         {
           "id": "c",
           "text": "balanças"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas de ouvir as palavras do Senhor",
       "feedbackCorrect": "Fome de ouvir as palavras — a palavra do Senhor.",
       "feedbackWrong": {
-        "b": "Sandálias marcam a compra dos pobres.",
+        "a": "Sandálias marcam a compra dos pobres.",
         "c": "Balanças são a injustiça; a fome é da palavra."
       },
       "hint": "É o substantivo no fim do contraste.",
@@ -892,20 +892,20 @@
         },
         {
           "id": "b",
-          "text": "Viver pela palavra"
+          "text": "Só pão basta para viver"
         },
         {
           "id": "c",
-          "text": "Só pão basta para viver"
+          "text": "Viver pela palavra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não de pão, nem sede de água, mas de ouvir as palavras do Senhor",
       "feedbackCorrect": "Jesus ecoa: o homem vive da palavra, não só de pão.",
       "feedbackWrong": {
         "a": "A fome mostra o valor da palavra.",
-        "c": "Os textos colocam a palavra acima do pão."
+        "b": "Os textos colocam a palavra acima do pão."
       },
       "hint": "Compare pão e palavra nos dois textos.",
       "learningObjective": "Ligar a fome de Amós à tentação de Jesus.",

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Getsêmani"
-        },
-        {
-          "id": "b",
           "text": "discípulos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "orar"
+        },
+        {
+          "id": "c",
+          "text": "Getsêmani"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um lugar chamado Getsêmani",
       "feedbackCorrect": "O texto nomeia Getsêmani como o lugar aonde foram.",
       "feedbackWrong": {
-        "b": "Essa palavra identifica quem acompanhava Jesus, não o lugar.",
-        "c": "Orar é o que Jesus vai fazer, não o nome do lugar."
+        "a": "Essa palavra identifica quem acompanhava Jesus, não o lugar.",
+        "b": "Orar é o que Jesus vai fazer, não o nome do lugar."
       },
       "hint": "Procure o nome próprio que aparece no começo do versículo.",
       "learningObjective": "Localizar o lugar em que acontece a oração de Jesus.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperassem naquele lugar"
-        },
-        {
-          "id": "b",
-          "text": "Preparassem um lugar para dormir"
-        },
-        {
-          "id": "c",
           "text": "Voltassem para Jerusalém"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Chamassem os outros discípulos"
+        },
+        {
+          "id": "c",
+          "text": "Esperassem naquele lugar"
+        },
+        {
+          "id": "d",
+          "text": "Preparassem um lugar para dormir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Assentai-vos aqui, enquanto eu vou orar",
       "feedbackCorrect": "Jesus pediu que os discípulos permanecessem ali enquanto ele se afastava para orar.",
       "feedbackWrong": {
-        "b": "A orientação foi esperar, não preparar um lugar para dormir.",
-        "c": "O texto não menciona um retorno a Jerusalém nesse momento.",
-        "d": "Jesus não pede que chamem outros discípulos."
+        "a": "O texto não menciona um retorno a Jerusalém nesse momento.",
+        "b": "Jesus não pede que chamem outros discípulos.",
+        "d": "A orientação foi esperar, não preparar um lugar para dormir."
       },
       "hint": "Observe a instrução dada antes de Jesus se afastar.",
       "learningObjective": "Reconhecer a orientação inicial de Jesus aos discípulos no Getsêmani.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tiago"
-        },
-        {
-          "id": "b",
           "text": "André"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Filipe"
+        },
+        {
+          "id": "c",
+          "text": "Tiago"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pedro, Tiago e João",
       "feedbackCorrect": "Marcos cita Pedro, Tiago e João entre os que acompanharam Jesus.",
       "feedbackWrong": {
-        "b": "André não é citado nesse grupo no versículo.",
-        "c": "Filipe não é citado entre os três discípulos levados por Jesus."
+        "a": "André não é citado nesse grupo no versículo.",
+        "b": "Filipe não é citado entre os três discípulos levados por Jesus."
       },
       "hint": "Confira os três nomes apresentados juntos no versículo.",
       "learningObjective": "Recordar os nomes dos três discípulos que acompanharam Jesus.",
@@ -502,11 +502,11 @@
         },
         {
           "id": "b",
-          "text": "Jesus pede que os discípulos decidam se ele deve aceitar o cálice"
+          "text": "Jesus abandona a oração e decide enfrentar a hora sem o Pai"
         },
         {
           "id": "c",
-          "text": "Jesus abandona a oração e decide enfrentar a hora sem o Pai"
+          "text": "Jesus pede que os discípulos decidam se ele deve aceitar o cálice"
         },
         {
           "id": "d",
@@ -518,8 +518,8 @@
       "evidenceSpan": "orou para que, se fosse possível, lhe fosse poupada aquela hora",
       "feedbackCorrect": "O segundo versículo desenvolve a oração: Jesus pede, mas se submete ao Pai.",
       "feedbackWrong": {
-        "b": "Jesus dirige sua oração ao Pai, não aos discípulos.",
-        "c": "Jesus continua falando com o Pai e expressa sua entrega à vontade dele.",
+        "b": "Jesus continua falando com o Pai e expressa sua entrega à vontade dele.",
+        "c": "Jesus dirige sua oração ao Pai, não aos discípulos.",
         "d": "O texto mostra a angústia e o pedido de Jesus."
       },
       "hint": "Compare o pedido do versículo 35 com a oração do versículo seguinte.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "A orientação aos discípulos acontece depois que Jesus retorna e os encontra dormindo."
       },
-      "hint": "A exortação vem depois do retorno de Jesus.",
+      "hint": "O sono de Pedro revela a carne fraca.",
       "learningObjective": "Compreender a sequência entre a oração de Jesus e sua orientação aos discípulos.",
       "evidence": [
         "Marcos 14:35–38"
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tristeza"
+          "text": "tentação"
         },
         {
           "id": "b",
-          "text": "tentação"
+          "text": "tristeza"
         },
         {
           "id": "c",
           "text": "angústia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que não entrem em tentação",
       "feedbackCorrect": "A vigilância e a oração são apresentadas como resposta diante da tentação.",
       "feedbackWrong": {
-        "a": "A tristeza é mencionada por Jesus no versículo 34, mas não completa esta orientação.",
+        "b": "A tristeza é mencionada por Jesus no versículo 34, mas não completa esta orientação.",
         "c": "A angústia descreve o estado de Jesus, não o perigo citado nessa ordem."
       },
       "hint": "Observe qual perigo Jesus quer que os discípulos evitem.",
@@ -636,11 +636,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A chegada ao Getsêmani"
+          "text": "O sono dos discípulos"
         },
         {
           "id": "b",
-          "text": "O sono dos discípulos"
+          "text": "A chegada ao Getsêmani"
         },
         {
           "id": "c",
@@ -652,8 +652,8 @@
       "evidenceSpan": "não seja o que eu quero, mas o que Tu queres",
       "feedbackCorrect": "Os dois textos mostram Jesus submetendo-se à vontade do Pai em obediência.",
       "feedbackWrong": {
-        "a": "A chegada ao Getsêmani não é o assunto compartilhado pelos dois textos.",
-        "b": "O sono dos discípulos é parte da cena, mas não é o tema de Filipenses 2:8."
+        "a": "O sono dos discípulos é parte da cena, mas não é o tema de Filipenses 2:8.",
+        "b": "A chegada ao Getsêmani não é o assunto compartilhado pelos dois textos."
       },
       "hint": "Compare a entrega de Jesus no Getsêmani com sua obediência até a morte.",
       "learningObjective": "Relacionar a submissão de Jesus no Getsêmani à sua obediência até a morte.",
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "carne é fraca"
+          "text": "Vigiem e orem"
         },
         {
           "id": "b",
-          "text": "Vigiem e orem"
+          "text": "carne é fraca"
         },
         {
           "id": "c",
           "text": "o espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o espírito, na verdade, está pronto, mas a carne é fraca",
       "feedbackCorrect": "Jesus reconhece a disposição do espírito e, ao mesmo tempo, a fraqueza humana.",
       "feedbackWrong": {
-        "b": "Essa é a orientação de Jesus, mas não expressa diretamente a fragilidade humana.",
+        "a": "Essa é a orientação de Jesus, mas não expressa diretamente a fragilidade humana.",
         "c": "O espírito é descrito como pronto; a fragilidade aparece na outra parte da frase."
       },
       "hint": "Leia a segunda parte da frase que começa com o contraste.",
@@ -846,20 +846,20 @@
         },
         {
           "id": "b",
-          "text": "espírito"
+          "text": "carne"
         },
         {
           "id": "c",
-          "text": "carne"
+          "text": "espírito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas a carne é fraca",
       "feedbackCorrect": "Jesus contrasta o espírito pronto com a fragilidade da carne.",
       "feedbackWrong": {
         "a": "A oração é a prática recomendada por Jesus, não o termo que descreve a fragilidade.",
-        "b": "O espírito é descrito como pronto, não como fraco."
+        "c": "O espírito é descrito como pronto, não como fraco."
       },
       "hint": "Observe o termo que aparece depois da palavra \"mas\".",
       "learningObjective": "Lembrar o termo usado por Jesus para expressar a fragilidade humana.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Oração em meio ao sofrimento"
+          "text": "A vigilância dos discípulos"
         },
         {
           "id": "b",
-          "text": "A chegada do traidor"
+          "text": "Oração em meio ao sofrimento"
         },
         {
           "id": "c",
-          "text": "A vigilância dos discípulos"
+          "text": "A chegada do traidor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e orou para que, se fosse possível, lhe fosse poupada aquela hora",
       "feedbackCorrect": "Os textos relacionam a oração de Jesus ao sofrimento que ele enfrentou.",
       "feedbackWrong": {
-        "b": "A chegada do traidor aparece depois e não é o tema compartilhado pelos textos.",
-        "c": "A vigilância dos discípulos é uma orientação da cena, mas não é a ponte com Hebreus."
+        "a": "A vigilância dos discípulos é uma orientação da cena, mas não é a ponte com Hebreus.",
+        "c": "A chegada do traidor aparece depois e não é o tema compartilhado pelos textos."
       },
       "hint": "Compare a oração de Jesus no Getsêmani com a descrição de sua oração em Hebreus.",
       "learningObjective": "Relacionar a oração de Jesus no Getsêmani ao testemunho de Hebreus sobre seu sofrimento.",

@@ -203,11 +203,11 @@
         },
         {
           "id": "b",
-          "text": "voz"
+          "text": "livro"
         },
         {
           "id": "c",
-          "text": "livro"
+          "text": "voz"
         }
       ],
       "correctOptionId": "a",
@@ -215,8 +215,8 @@
       "evidenceSpan": "as bênçãos e as maldições",
       "feedbackCorrect": "Leu bênçãos e maldições.",
       "feedbackWrong": {
-        "b": "Voz é o modo; o conteúdo inclui maldições.",
-        "c": "Livro é a fonte; o conteúdo inclui maldições."
+        "b": "Livro é a fonte; o conteúdo inclui maldições.",
+        "c": "Voz é o modo; o conteúdo inclui maldições."
       },
       "hint": "Veja o segundo item lido.",
       "learningObjective": "Identificar bênçãos e maldições.",
@@ -239,28 +239,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Mulheres, meninos e estrangeiros"
-        },
-        {
-          "id": "b",
           "text": "Só os príncipes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Apenas os levitas"
+        },
+        {
+          "id": "c",
+          "text": "Mulheres, meninos"
         },
         {
           "id": "d",
           "text": "Somente Josué"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "incluindo as mulheres, os meninos e os estrangeiros",
       "feedbackCorrect": "Toda a congregação ouviu.",
       "feedbackWrong": {
-        "b": "Não foram só os príncipes.",
-        "c": "Não foram só os levitas.",
+        "a": "Não foram só os príncipes.",
+        "b": "Não foram só os levitas.",
         "d": "A leitura foi pública."
       },
       "hint": "Leia quem está incluído.",
@@ -307,7 +307,7 @@
       "feedbackWrong": {
         "default": "Comece por edificou."
       },
-      "hint": "Quem age primeiro?",
+      "hint": "Josué levanta um altar ao Senhor no monte Ebal.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 8:30"
@@ -377,23 +377,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Leitura de bênção e maldição"
+          "text": "Silêncio total sem lei"
         },
         {
           "id": "b",
-          "text": "Silêncio total sem lei"
+          "text": "Leitura de bênção e maldição"
         },
         {
           "id": "c",
           "text": "Altar só para reis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as bênçãos e as maldições",
       "feedbackCorrect": "A reunião ouve a lei completa.",
       "feedbackWrong": {
-        "b": "Há leitura em voz alta.",
+        "a": "Há leitura em voz alta.",
         "c": "Toda a congregação ouve."
       },
       "hint": "Veja o que foi lido.",
@@ -456,11 +456,11 @@
         },
         {
           "id": "b",
-          "text": "ferro"
+          "text": "altar"
         },
         {
           "id": "c",
-          "text": "altar"
+          "text": "ferro"
         }
       ],
       "correctOptionId": "a",
@@ -468,10 +468,10 @@
       "evidenceSpan": "Como Moisés, servo do Senhor, ordenou",
       "feedbackCorrect": "Como introduz a conformidade.",
       "feedbackWrong": {
-        "b": "Ferro é o que não se manejou.",
-        "c": "Altar é o objeto; a marca é Como."
+        "b": "Altar é o objeto; a marca é Como.",
+        "c": "Ferro é o que não se manejou."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "Repare no vínculo com o que Moisés deixou escrito.",
       "learningObjective": "Tocar o marcador de conformidade.",
       "evidence": [
         "Josué 8:31"
@@ -492,7 +492,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Metade em Gerizim e metade em Ebal"
+          "text": "A arca ficou fora da cena"
         },
         {
           "id": "b",
@@ -504,17 +504,17 @@
         },
         {
           "id": "d",
-          "text": "A arca ficou fora da cena"
+          "text": "Metade: Gerizim e Ebal"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "metade deles em frente do monte Gerizim, e a outra metade em frente do monte Ebal",
       "feedbackCorrect": "A divisão segue a ordem de Moisés.",
       "feedbackWrong": {
+        "a": "A arca está no centro.",
         "b": "Há duas metades.",
-        "c": "Nativos e estrangeiros estão juntos.",
-        "d": "A arca está no centro."
+        "c": "Nativos e estrangeiros estão juntos."
       },
       "hint": "Compare Gerizim e Ebal.",
       "learningObjective": "Compreender a disposição do povo.",
@@ -560,7 +560,7 @@
       "feedbackWrong": {
         "default": "Comece pelo altar."
       },
-      "hint": "O que Josué faz primeiro?",
+      "hint": "O altar no Ebal carrega a lei em pedras e a leitura ao povo.",
       "learningObjective": "Ordenar a sequência da cena",
       "evidence": [
         "Josué 8:30",
@@ -634,11 +634,11 @@
         },
         {
           "id": "b",
-          "text": "Altar em Gilgal só"
+          "text": "Leitura sem altar"
         },
         {
           "id": "c",
-          "text": "Leitura sem altar"
+          "text": "Altar em Gilgal só"
         }
       ],
       "correctOptionId": "a",
@@ -646,8 +646,8 @@
       "evidenceSpan": "edificou um altar ao Senhor, Deus de Israel, no monte Ebal",
       "feedbackCorrect": "O altar cumpre a ordem de Moisés.",
       "feedbackWrong": {
-        "b": "O lugar é Ebal.",
-        "c": "Há altar e leitura."
+        "b": "Há altar e leitura.",
+        "c": "O lugar é Ebal."
       },
       "hint": "Onde Moisés mandou edificar?",
       "learningObjective": "Ligar o altar à ordem de Deuteronômio.",
@@ -706,24 +706,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estrangeiros"
-        },
-        {
-          "id": "b",
           "text": "palavra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Josué"
+        },
+        {
+          "id": "c",
+          "text": "estrangeiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os estrangeiros que se encontravam entre eles",
       "feedbackCorrect": "Estrangeiros também ouvem.",
       "feedbackWrong": {
-        "b": "Palavra é o conteúdo.",
-        "c": "Josué é o leitor; a inclusão são os estrangeiros."
+        "a": "Palavra é o conteúdo.",
+        "b": "Josué é o leitor; a inclusão são os estrangeiros."
       },
       "hint": "Veja quem está no fim da lista.",
       "learningObjective": "Tocar o que sustenta a inclusão.",
@@ -746,29 +746,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo o povo ouve a lei: bênção e maldição"
-        },
-        {
-          "id": "b",
           "text": "A lei fica só escrita, sem leitura"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Só a bênção importa no Ebal"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Estrangeiros ficam de fora"
+        },
+        {
+          "id": "d",
+          "text": "Todo o povo ouve a lei: bênção e maldição"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "as bênçãos e as maldições",
       "feedbackCorrect": "Altar, escrita e leitura pública.",
       "feedbackWrong": {
-        "b": "Há leitura em voz alta.",
-        "c": "Há bênçãos e maldições.",
-        "d": "Estrangeiros estão incluídos."
+        "a": "Há leitura em voz alta.",
+        "b": "Há bênçãos e maldições.",
+        "c": "Estrangeiros estão incluídos."
       },
       "hint": "Una altar e audiência plena.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece pela cópia em pedras."
       },
-      "hint": "O que vem antes da leitura?",
+      "hint": "A lei nas pedras reúne o povo em Gerizim e Ebal para ouvir.",
       "learningObjective": "Encadear escrita e audição",
       "evidence": [
         "Josué 8:32",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "altar"
+          "text": "trono"
         },
         {
           "id": "b",
-          "text": "muro"
+          "text": "altar"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "muro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "edificou um altar ao Senhor",
       "feedbackCorrect": "O termo é altar.",
       "feedbackWrong": {
-        "b": "Não é muro.",
-        "c": "A palavra é altar."
+        "a": "A palavra é altar.",
+        "c": "Não é muro."
       },
       "hint": "Veja o objeto de edificou.",
       "learningObjective": "Lembrar o termo altar.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Leitura pública da lei"
-        },
-        {
-          "id": "b",
           "text": "Silêncio sem Escritura"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lei só para reis"
+        },
+        {
+          "id": "c",
+          "text": "Leitura pública da lei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi lida por Josué perante toda a congregação",
       "feedbackCorrect": "Nos dois textos a lei é lida ao povo.",
       "feedbackWrong": {
-        "b": "Há leitura pública.",
-        "c": "A audiência é ampla."
+        "a": "Há leitura pública.",
+        "b": "A audiência é ampla."
       },
       "hint": "Compare quem ouve a lei.",
       "learningObjective": "Ligar as leituras públicas.",

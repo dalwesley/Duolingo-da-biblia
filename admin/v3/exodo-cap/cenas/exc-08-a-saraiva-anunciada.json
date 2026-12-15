@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "Releia Êxodo 9:20: ele recolheu servos e gado."
       },
-      "hint": "O que o temeroso fez?",
+      "hint": "Observe o abrigo dado a servos e gado.",
       "learningObjective": "Observar o temor que age.",
       "evidence": [
         "Êxodo 9:20"
@@ -196,11 +196,11 @@
       "options": [
         {
           "id": "a",
-          "text": "amanhã"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "Egito"
+          "text": "amanhã"
         },
         {
           "id": "c",
@@ -212,8 +212,8 @@
       "evidenceSpan": "chuva de granizo muito intensa",
       "feedbackCorrect": "Cairá uma chuva de granizo muito intensa.",
       "feedbackWrong": {
-        "a": "Amanhã é quando; o que cai é granizo.",
-        "b": "Egito é onde cai; o que cai é granizo."
+        "a": "Egito é onde cai; o que cai é granizo.",
+        "b": "Amanhã é quando; o que cai é granizo."
       },
       "hint": "Tipo de chuva no versículo.",
       "learningObjective": "Identificar a praga anunciada.",
@@ -236,29 +236,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deixou servos e gado no campo"
-        },
-        {
-          "id": "b",
-          "text": "Libertou Israel"
-        },
-        {
-          "id": "c",
           "text": "Pediu perdão a Moisés"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Construiu um altar"
+        },
+        {
+          "id": "c",
+          "text": "Deixou-os no campo"
+        },
+        {
+          "id": "d",
+          "text": "Libertou Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "deixou seus servos e seu gado no campo",
       "feedbackCorrect": "Ignorar a palavra deixa tudo exposto.",
       "feedbackWrong": {
-        "b": "Não libertou Israel.",
-        "c": "Não há pedido de perdão aqui.",
-        "d": "Não fala de altar."
+        "a": "Não há pedido de perdão aqui.",
+        "b": "Não fala de altar.",
+        "d": "Não libertou Israel."
       },
       "hint": "Onde ficaram servos e gado?",
       "learningObjective": "Observar o contraste da negligência.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece por quem temia."
       },
-      "hint": "O versículo começa com \"Aquele\".",
+      "hint": "Note o temor e o abrigo que ele gera.",
       "learningObjective": "Reconhecer a sequência do temor.",
       "evidence": [
         "Êxodo 9:20"
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "poder"
+          "text": "tesouro"
         },
         {
           "id": "b",
-          "text": "tesouro"
+          "text": "poder"
         },
         {
           "id": "c",
           "text": "silêncio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mostrar o meu poder",
       "feedbackCorrect": "Foi levantado para mostrar o poder e anunciar o nome.",
       "feedbackWrong": {
-        "b": "Não é tesouro.",
+        "a": "Não é tesouro.",
         "c": "Não é silêncio."
       },
       "hint": "Mostrar o meu ___.",
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém se moveu"
+          "text": "Temor age e protege"
         },
         {
           "id": "b",
-          "text": "Aviso era só ameaça vazia"
+          "text": "Ninguém se moveu"
         },
         {
           "id": "c",
-          "text": "Temor age e protege"
+          "text": "Aviso era só ameaça vazia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temia a palavra do Senhor",
       "feedbackCorrect": "Quem temeu a palavra recolheu e protegeu.",
       "feedbackWrong": {
-        "a": "Alguns oficiais agiram.",
-        "b": "Havia aviso concreto e ação possível."
+        "b": "Alguns oficiais agiram.",
+        "c": "Havia aviso concreto e ação possível."
       },
       "hint": "Compare aviso e reação.",
       "learningObjective": "Ligar aviso e temor prático.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "gado"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "campo"
+          "text": "gado"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "campo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas aquele que não prestou atenção",
       "feedbackCorrect": "\"Mas\" opõe negligência ao temor do verso anterior.",
       "feedbackWrong": {
-        "a": "Gado é o objeto deixado.",
-        "b": "Campo é o lugar; o marcador é Mas."
+        "b": "Gado é o objeto deixado.",
+        "c": "Campo é o lugar; o marcador é Mas."
       },
-      "hint": "Primeira palavra do versículo.",
+      "hint": "Observe a oposição que abre este versículo.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Êxodo 9:21"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os dois grupos agem do mesmo modo"
+          "text": "Temer recolhe e ignorar deixa"
         },
         {
           "id": "b",
-          "text": "Negligência é premiada por Faraó"
+          "text": "Só o temor importa, sem ação"
         },
         {
           "id": "c",
-          "text": "Temer leva a recolher; ignorar deixa no campo"
+          "text": "Os dois grupos agem do mesmo modo"
         },
         {
           "id": "d",
-          "text": "Só o temor importa, sem ação"
+          "text": "Negligência é premiada por Faraó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "deixou seus servos e seu gado no campo",
       "feedbackCorrect": "O contraste é prático: refúgio versus campo.",
       "feedbackWrong": {
-        "a": "Há duas reações opostas.",
-        "b": "O texto não premia a negligência.",
-        "d": "O temor age."
+        "b": "O temor age.",
+        "c": "Há duas reações opostas.",
+        "d": "O texto não premia a negligência."
       },
       "hint": "Compare os dois versículos.",
       "learningObjective": "Relacionar temor e ação.",
@@ -581,7 +581,7 @@
       "options": [
         {
           "id": "a",
-          "text": "palavra"
+          "text": "fome"
         },
         {
           "id": "b",
@@ -589,16 +589,16 @@
         },
         {
           "id": "c",
-          "text": "fome"
+          "text": "palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "temia a palavra do Senhor",
       "feedbackCorrect": "Ele temia a palavra do Senhor e agiu.",
       "feedbackWrong": {
-        "b": "Não é ouro.",
-        "c": "Não é fome neste verso."
+        "a": "Não é fome neste verso.",
+        "b": "Não é ouro."
       },
       "hint": "Temia a ___ do Senhor.",
       "learningObjective": "Lembrar o objeto do temor.",
@@ -629,24 +629,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lei alimentar"
+          "text": "Faraó levantado"
         },
         {
           "id": "b",
-          "text": "Templo de Salomão"
+          "text": "Lei alimentar"
         },
         {
           "id": "c",
-          "text": "Faraó levantado"
+          "text": "Templo de Salomão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para isso te levantei",
       "feedbackCorrect": "Paulo cita este propósito sobre Faraó.",
       "feedbackWrong": {
-        "a": "Não é o tema.",
-        "b": "Não é o templo."
+        "b": "Não é o tema.",
+        "c": "Não é o templo."
       },
       "hint": "O mesmo \"te levantei\".",
       "learningObjective": "Relacionar Êxodo e Romanos.",
@@ -710,20 +710,20 @@
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "morrerão"
         },
         {
           "id": "c",
-          "text": "morrerão"
+          "text": "casa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a chuva de pedras cairá sobre eles e morrerão",
       "feedbackCorrect": "Ficar no campo sob o granizo é mortal.",
       "feedbackWrong": {
         "a": "Envia é a ordem de recolher.",
-        "b": "Casa é o refúgio seguro."
+        "c": "Casa é o refúgio seguro."
       },
       "hint": "Resultado no fim do aviso.",
       "learningObjective": "Sustentar a gravidade do aviso.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece por Noé; depois Êxodo."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "Note o temor que leva a agir e continua sendo louvado.",
       "learningObjective": "Ver temor que age na Escritura.",
       "evidence": [
         "Hebreus 11:7",
@@ -891,20 +891,20 @@
         },
         {
           "id": "b",
-          "text": "Lista de pragas"
+          "text": "Temor que age"
         },
         {
           "id": "c",
-          "text": "Temor que age"
+          "text": "Lista de pragas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "temia a palavra do Senhor",
       "feedbackCorrect": "Nos dois, temer a palavra leva a preparar refúgio.",
       "feedbackWrong": {
         "a": "Não é o templo.",
-        "b": "Não é lista de pragas."
+        "c": "Não é lista de pragas."
       },
       "hint": "Temor e ação juntos.",
       "learningObjective": "Ligar temor no Egito e em Noé.",

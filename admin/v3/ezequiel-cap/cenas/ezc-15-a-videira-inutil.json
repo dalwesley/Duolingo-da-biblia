@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "sarmento da videira"
+          "text": "Filho do homem"
         },
         {
           "id": "b",
-          "text": "Filho do homem"
+          "text": "sarmento da videira"
         },
         {
           "id": "c",
           "text": "troncos da floresta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o que tem o sarmento da videira mais do que qualquer outro sarmento",
       "feedbackCorrect": "A pergunta parte do sarmento da videira.",
       "feedbackWrong": {
-        "b": "É o vocativo do profeta, não a madeira.",
+        "a": "É o vocativo do profeta, não a madeira.",
         "c": "São o contraste, não o objeto da pergunta."
       },
       "hint": "Procure o objeto da primeira pergunta do Senhor.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Entregá-los como o sarmento ao fogo"
-        },
-        {
-          "id": "b",
           "text": "Torná-los madeira útil para obra"
         },
         {
+          "id": "b",
+          "text": "Poupar só as extremidades"
+        },
+        {
           "id": "c",
-          "text": "Plantá-los de novo no bosque"
+          "text": "Entregá-los como o sarmento ao fogo"
         },
         {
           "id": "d",
-          "text": "Poupar só as extremidades"
+          "text": "Plantá-los de novo no bosque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim entregarei os habitantes de Jerusalém",
       "feedbackCorrect": "A comparação fecha com a entrega dos habitantes.",
       "feedbackWrong": {
-        "b": "O sarmento não serve para obra.",
-        "c": "Não há novo plantio neste versículo.",
-        "d": "O destino é o fogo, não a poupança."
+        "a": "O sarmento não serve para obra.",
+        "b": "O destino é o fogo, não a poupança.",
+        "d": "Não há novo plantio neste versículo."
       },
       "hint": "Leia o fim da comparação com o sarmento.",
       "learningObjective": "Reconhecer o destino de Jerusalém.",
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 15:4, o entregam ao ___, para ser consumido.",
-      "prompt": "Em Ezequiel 15:4, o entregam ao ___, para ser consumido.",
-      "cue": "Em Ezequiel 15:4, o entregam ao ___, para ser consumido.",
+      "question": "Em Ezequiel 15:4, serviria, acaso, para alguma ___?",
+      "prompt": "Em Ezequiel 15:4, serviria, acaso, para alguma ___?",
+      "cue": "Em Ezequiel 15:4, serviria, acaso, para alguma ___?",
       "verseRef": "Ezequiel 15:4",
       "passageText": "Eis que o entregam ao fogo, para ser consumido; se tanto as suas extremidades são consumidas pelo fogo, quanto o meio dele também fica queimado, serviria, acaso, para alguma obra?",
-      "template": "Eis que o entregam ao ___, para ser consumido; se tanto as suas extremidades são consumidas pelo fogo, quanto o meio dele também fica queimado, serviria, acaso, para alguma obra?",
+      "template": "Eis que o entregam ao fogo, para ser consumido; se tanto as suas extremidades são consumidas pelo fogo, quanto o meio dele também fica queimado, serviria, acaso, para alguma ___?",
       "options": [
         {
           "id": "a",
-          "text": "fogo"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "campo"
+          "text": "mesa"
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "obra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o entregam ao fogo, para ser consumido",
-      "feedbackCorrect": "O destino do sarmento é o fogo.",
+      "feedbackCorrect": "A pergunta é se serviria para alguma obra.",
       "feedbackWrong": {
-        "b": "Não é campo: é fogo.",
-        "c": "Não é templo: é fogo."
+        "a": "Não é \"casa\". O versículo diz \"obra\": o entregam ao fogo, para ser consumido.",
+        "b": "Não é \"mesa\". O versículo diz \"obra\": o entregam ao fogo, para ser consumido."
       },
-      "hint": "Veja o substantivo depois de ao.",
+      "hint": "Repare na pergunta final sobre a serventia.",
       "learningObjective": "Lembrar o destino do sarmento.",
       "evidence": [
         "Ezequiel 15:4"
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém como sarmento"
+          "text": "Muro sem fenda"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Muro sem fenda"
+          "text": "Jerusalém como sarmento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim entregarei os habitantes de Jerusalém",
       "feedbackCorrect": "A comparação une sarmento e Jerusalém.",
       "feedbackWrong": {
-        "b": "O texto aponta juízo, não paz.",
-        "c": "Não é o tema desta cena."
+        "a": "Não é o tema desta cena.",
+        "b": "O texto aponta juízo, não paz."
       },
       "hint": "Compare o sarmento com os habitantes.",
       "learningObjective": "Ligar a comparação ao contexto.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "porquanto"
+          "text": "Senhor Deus"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "Senhor Deus"
+          "text": "porquanto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porquanto cometeram graves transgressões",
       "feedbackCorrect": "Porquanto introduz a causa das transgressões.",
       "feedbackWrong": {
-        "b": "É o resultado, não o marcador.",
-        "c": "É quem fala, não a causa."
+        "a": "É quem fala, não a causa.",
+        "b": "É o resultado, não o marcador."
       },
       "hint": "Procure a palavra que liga desolação e transgressões.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Inutilidade do sarmento prepara o juízo sobre Jerusalém"
+          "text": "O fogo só queima as extremidades"
         },
         {
           "id": "b",
-          "text": "O sarmento inútil vira madeira nobre"
-        },
-        {
-          "id": "c",
           "text": "Jerusalém é poupada por ser videira"
         },
         {
+          "id": "c",
+          "text": "Inutilidade e juízo em Jerusalém"
+        },
+        {
           "id": "d",
-          "text": "O fogo só queima as extremidades"
+          "text": "O sarmento inútil vira madeira nobre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim entregarei os habitantes de Jerusalém",
       "feedbackCorrect": "A inutilidade leva à comparação de juízo.",
       "feedbackWrong": {
-        "b": "O texto não valoriza o sarmento.",
-        "c": "A comparação é de entrega ao fogo.",
-        "d": "O destino é o consumo pelo fogo."
+        "a": "O destino é o consumo pelo fogo.",
+        "b": "A comparação é de entrega ao fogo.",
+        "d": "O texto não valoriza o sarmento."
       },
       "hint": "Una a inutilidade à comparação.",
       "learningObjective": "Relacionar inutilidade e juízo.",
@@ -563,7 +563,7 @@
       "feedbackWrong": {
         "default": "Comece na pergunta; feche na desolação."
       },
-      "hint": "Pense em pergunta, fogo e comparação.",
+      "hint": "Siga a imagem vegetal e o juízo que ela aplica à cidade.",
       "learningObjective": "Ordenar os movimentos da cena.",
       "evidence": [
         "Ezequiel 15:1",
@@ -592,24 +592,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
-        },
-        {
-          "id": "b",
           "text": "Nínive"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Egito"
+        },
+        {
+          "id": "c",
+          "text": "Jerusalém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "assim entregarei os habitantes de Jerusalém",
       "feedbackCorrect": "O alvo da comparação é Jerusalém.",
       "feedbackWrong": {
-        "b": "Não é Nínive: é Jerusalém.",
-        "c": "Não é Egito: é Jerusalém."
+        "a": "Não é Nínive: é Jerusalém.",
+        "b": "Não é Egito: é Jerusalém."
       },
       "hint": "Veja o nome depois de habitantes de.",
       "learningObjective": "Lembrar o alvo do juízo.",
@@ -640,7 +640,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ramo seco ao fogo"
+          "text": "Espada no santuário"
         },
         {
           "id": "b",
@@ -648,16 +648,16 @@
         },
         {
           "id": "c",
-          "text": "Espada no santuário"
+          "text": "Ramo seco ao fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "entreguei ao fogo para que seja consumido",
       "feedbackCorrect": "Os dois ligam o ramo inútil ao fogo.",
       "feedbackWrong": {
-        "b": "Não é o elo.",
-        "c": "É de outra cena."
+        "a": "É de outra cena.",
+        "b": "Não é o elo."
       },
       "hint": "Compare o destino do ramo nos dois textos.",
       "learningObjective": "Relacionar o sarmento ao ramo em João.",
@@ -715,24 +715,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Porei minha face"
-        },
-        {
-          "id": "b",
           "text": "outro fogo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "o Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Porei minha face"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porei minha face contra eles",
       "feedbackCorrect": "Porei minha face marca o juízo pessoal.",
       "feedbackWrong": {
-        "b": "É consequência, não a ação inicial.",
-        "c": "É o reconhecimento final."
+        "a": "É consequência, não a ação inicial.",
+        "b": "É o reconhecimento final."
       },
       "hint": "Procure a primeira ação do versículo.",
       "learningObjective": "Tocar o trecho do juízo.",
@@ -755,29 +755,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém inútil como sarmento será entregue ao juízo"
+          "text": "Só as extremidades do povo serão julgadas"
         },
         {
           "id": "b",
-          "text": "A videira sempre garante proteção sem fruto"
+          "text": "Jerusalém inútil como sarmento será entregue ao juízo"
         },
         {
           "id": "c",
-          "text": "O fogo é só imagem sem destino real"
+          "text": "A videira sempre garante proteção sem fruto"
         },
         {
           "id": "d",
-          "text": "Só as extremidades do povo serão julgadas"
+          "text": "O fogo é só imagem sem destino real"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "assim entregarei os habitantes de Jerusalém",
       "feedbackCorrect": "A comparação une inutilidade e juízo.",
       "feedbackWrong": {
-        "b": "O sarmento não serve para obra.",
-        "c": "Deus entrega os habitantes como o sarmento.",
-        "d": "O destino alcança os habitantes."
+        "a": "O destino alcança os habitantes.",
+        "c": "O sarmento não serve para obra.",
+        "d": "Deus entrega os habitantes como o sarmento."
       },
       "hint": "Una a inutilidade à comparação final.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -823,7 +823,7 @@
       "feedbackWrong": {
         "default": "Comece na inutilidade; feche em Jerusalém."
       },
-      "hint": "Pense em valor, fogo e comparação.",
+      "hint": "A imagem da vide vira sentença sobre gente.",
       "learningObjective": "Encadear a lógica da videira inútil.",
       "evidence": [
         "Ezequiel 15:1",
@@ -852,24 +852,24 @@
       "options": [
         {
           "id": "a",
-          "text": "desolação"
+          "text": "fortaleza"
         },
         {
           "id": "b",
-          "text": "vinha"
+          "text": "desolação"
         },
         {
           "id": "c",
-          "text": "fortaleza"
+          "text": "vinha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Farei da terra uma desolação",
       "feedbackCorrect": "O termo do juízo é desolação.",
       "feedbackWrong": {
-        "b": "Não é vinha: é desolação.",
-        "c": "Não é fortaleza: é desolação."
+        "a": "Não é fortaleza: é desolação.",
+        "c": "Não é vinha: é desolação."
       },
       "hint": "Veja o substantivo depois de uma.",
       "learningObjective": "Lembrar o termo do juízo final.",

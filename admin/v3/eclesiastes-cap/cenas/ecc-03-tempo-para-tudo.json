@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "prantear"
+          "text": "chorar"
         },
         {
           "id": "b",
-          "text": "rir"
+          "text": "prantear"
         },
         {
           "id": "c",
-          "text": "chorar"
+          "text": "rir"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Tempo de chorar e tempo de rir",
       "feedbackCorrect": "O versículo opõe o tempo de chorar ao tempo de rir.",
       "feedbackWrong": {
-        "a": "\"Prantear\" é um sinônimo de chorar, e não o seu oposto.",
-        "c": "\"Chorar\" é o próprio termo do par; o oposto vem depois."
+        "a": "\"Chorar\" é o próprio termo do par; o oposto vem depois.",
+        "b": "\"Prantear\" é um sinônimo de chorar, e não o seu oposto."
       },
       "hint": "Procure o que vem logo depois de \"chorar e tempo de\".",
       "learningObjective": "Identificar o par do tempo de chorar.",
@@ -269,7 +269,7 @@
         "b": "O versículo afirma que há tempo, sem falar de regra escondida.",
         "c": "O tempo é designado; o texto não diz que cada um o escolhe."
       },
-      "hint": "Leia o começo do versículo.",
+      "hint": "Olhe o par de tempos que abre o capítulo.",
       "learningObjective": "Observar o que o versículo afirma sobre o tempo.",
       "evidence": [
         "Eclesiastes 3:1"
@@ -335,11 +335,11 @@
       "options": [
         {
           "id": "a",
-          "text": "dúvida"
+          "text": "festa"
         },
         {
           "id": "b",
-          "text": "festa"
+          "text": "dúvida"
         },
         {
           "id": "c",
@@ -351,8 +351,8 @@
       "evidenceSpan": "tempo de estar em silêncio e tempo de falar",
       "feedbackCorrect": "O versículo coloca o silêncio como par do tempo de falar.",
       "feedbackWrong": {
-        "a": "Dúvida não é o par de falar neste versículo.",
-        "b": "Festa não aparece aqui; o par de falar é outro."
+        "a": "Festa não aparece aqui; o par de falar é outro.",
+        "b": "Dúvida não é o par de falar neste versículo."
       },
       "hint": "Pense no oposto de falar.",
       "learningObjective": "Lembrar o par do tempo de falar.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tudo acontece ao acaso"
-        },
-        {
-          "id": "b",
           "text": "O tempo só traz perdas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cada coisa tem sua hora"
+        },
+        {
+          "id": "c",
+          "text": "Tudo acontece ao acaso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para tudo há um tempo designado",
       "feedbackCorrect": "O versículo abre afirmando que tudo tem seu tempo designado.",
       "feedbackWrong": {
-        "a": "O texto fala de tempo designado, e não de acaso.",
-        "b": "O texto lista ganhos e perdas, e não só perdas."
+        "a": "O texto lista ganhos e perdas, e não só perdas.",
+        "c": "O texto fala de tempo designado, e não de acaso."
       },
       "hint": "Veja como o versículo começa: para tudo...",
       "learningObjective": "Ligar o versículo ao ritmo da vida.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "falar"
         },
         {
           "id": "c",
-          "text": "falar"
+          "text": "silêncio"
         }
       ],
       "correctOptionId": "a",
@@ -474,8 +474,8 @@
       "evidenceSpan": "Tempo de rasgar e tempo de costurar",
       "feedbackCorrect": "Rasgar e costurar formam o par: um desfaz, o outro refaz.",
       "feedbackWrong": {
-        "b": "\"Silêncio\" faz par com falar, e não com rasgar.",
-        "c": "\"Falar\" faz par com o silêncio, na segunda metade do versículo."
+        "b": "\"Falar\" faz par com o silêncio, na segunda metade do versículo.",
+        "c": "\"Silêncio\" faz par com falar, e não com rasgar."
       },
       "hint": "Olhe a primeira metade do versículo, antes do ponto e vírgula.",
       "learningObjective": "Tocar a ação oposta no par.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "b",
-          "text": "A lista contradiz a frase geral"
+          "text": "A lista mostra que só os bons momentos são designados"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "A lista mostra que só os bons momentos são designados"
+          "text": "A lista contradiz a frase geral"
         }
       ],
       "correctOptionId": "c",
@@ -519,8 +519,8 @@
       "feedbackCorrect": "O versículo 1 afirma o princípio, e os pares seguintes mostram exemplos dele.",
       "feedbackWrong": {
         "a": "O texto não trata o tempo como inimigo; apenas o descreve.",
-        "b": "Os pares exemplificam a frase geral, e não a contradizem.",
-        "d": "Os exemplos incluem tempos difíceis, também designados."
+        "b": "Os exemplos incluem tempos difíceis, também designados.",
+        "d": "Os pares exemplificam a frase geral, e não a contradizem."
       },
       "hint": "Pense no que a lista faz em relação à primeira frase.",
       "learningObjective": "Relacionar o princípio geral com os exemplos.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "O princípio geral abre o trecho; os exemplos vêm depois."
       },
-      "hint": "Siga o texto: princípio e depois exemplos.",
+      "hint": "Tudo tem seu tempo, inclusive a hora de nascer e a de plantar.",
       "learningObjective": "Compreender o movimento do geral ao particular.",
       "evidence": [
         "Eclesiastes 3:1–2"
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "perdoar"
-        },
-        {
-          "id": "b",
           "text": "aborrecer"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esperar"
+        },
+        {
+          "id": "c",
+          "text": "perdoar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Tempo de amar e tempo de aborrecer",
       "feedbackCorrect": "O texto opõe o tempo de amar ao tempo de aborrecer.",
       "feedbackWrong": {
-        "a": "Perdoar não é o oposto de amar no versículo.",
-        "c": "Esperar não aparece neste par de tempos."
+        "b": "Esperar não aparece neste par de tempos.",
+        "c": "Perdoar não é o oposto de amar no versículo."
       },
       "hint": "Pense no contrário de amar.",
       "learningObjective": "Lembrar a palavra que fecha o par.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Chorar é falta de fé"
-        },
-        {
-          "id": "b",
           "text": "Choro e alegria têm seu lugar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A alegria deve ser evitada"
+        },
+        {
+          "id": "c",
+          "text": "Chorar é falta de fé"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Tempo de chorar e tempo de rir",
       "feedbackCorrect": "Nos dois textos, chorar e se alegrar são parte da vida, cada um a seu tempo.",
       "feedbackWrong": {
-        "a": "Nenhum dos textos trata o choro como falta de fé.",
-        "c": "Os dois textos reconhecem a alegria, e não a evitam."
+        "b": "Os dois textos reconhecem a alegria, e não a evitam.",
+        "c": "Nenhum dos textos trata o choro como falta de fé."
       },
       "hint": "Compare o que os dois textos dizem sobre choro e alegria.",
       "learningObjective": "Ligar o par choro e riso ao ensino de Paulo.",
@@ -712,11 +712,11 @@
       "options": [
         {
           "id": "a",
-          "text": "abraçar"
+          "text": "ajuntar pedras"
         },
         {
           "id": "b",
-          "text": "ajuntar pedras"
+          "text": "abraçar"
         },
         {
           "id": "c",
@@ -728,8 +728,8 @@
       "evidenceSpan": "tempo de afastar-se do abraço",
       "feedbackCorrect": "Até o abraço tem seu fim: há tempo de abraçar e tempo de se afastar dele.",
       "feedbackWrong": {
-        "a": "\"Abraçar\" é o começo da proximidade, e não o seu fim.",
-        "b": "As pedras falam de outro par de tempos do versículo."
+        "a": "As pedras falam de outro par de tempos do versículo.",
+        "b": "\"Abraçar\" é o começo da proximidade, e não o seu fim."
       },
       "hint": "Procure o gesto que desfaz o abraço.",
       "learningObjective": "Sustentar com o texto uma leitura sobre as estações.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O tempo é uma força cega que ninguém compreende"
+          "text": "O homem deve acelerar cada fase para não perdê-la"
         },
         {
           "id": "b",
@@ -760,7 +760,7 @@
         },
         {
           "id": "c",
-          "text": "O homem deve acelerar cada fase para não perdê-la"
+          "text": "O tempo é uma força cega que ninguém compreende"
         },
         {
           "id": "d",
@@ -772,8 +772,8 @@
       "evidenceSpan": "Para tudo há um tempo designado",
       "feedbackCorrect": "Há tempo para tudo, inclusive para nascer e morrer: a sabedoria é reconhecer a estação.",
       "feedbackWrong": {
-        "a": "O texto não fala de força cega, mas de tempo designado.",
-        "c": "O texto não manda acelerar nada: fala de momento apropriado.",
+        "a": "O texto não manda acelerar nada: fala de momento apropriado.",
+        "c": "O texto não fala de força cega, mas de tempo designado.",
         "d": "O versículo 2 inclui morrer e arrancar: todos têm tempo."
       },
       "hint": "Compare cada opção com a ideia de tempo designado.",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pecado"
+          "text": "propósito"
         },
         {
           "id": "b",
-          "text": "propósito"
+          "text": "pecado"
         },
         {
           "id": "c",
           "text": "castigo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para cada propósito debaixo do céu há um momento apropriado",
       "feedbackCorrect": "Cada propósito tem seu momento apropriado: o tempo serve ao que Deus quer fazer.",
       "feedbackWrong": {
-        "a": "Pecado não é o termo do versículo; ele fala da razão de ser das coisas.",
+        "b": "Pecado não é o termo do versículo; ele fala da razão de ser das coisas.",
         "c": "Castigo não aparece: o texto fala de propósito e de hora certa."
       },
       "hint": "Veja a palavra que vem depois de \"para cada\".",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O tempo é controlado pelo acaso"
-        },
-        {
-          "id": "b",
           "text": "Cada um decide seu tempo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nossos tempos estão com Deus"
+        },
+        {
+          "id": "c",
+          "text": "O tempo é controlado pelo acaso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Para tudo há um tempo designado",
       "feedbackCorrect": "O salmista entrega seus tempos a Deus, como o Pregador reconhece o tempo designado.",
       "feedbackWrong": {
-        "a": "Nenhum dos textos atribui o tempo ao acaso.",
-        "b": "Nos dois textos, o tempo não é escolhido por quem vive."
+        "a": "Nos dois textos, o tempo não é escolhido por quem vive.",
+        "c": "Nenhum dos textos atribui o tempo ao acaso."
       },
       "hint": "Compare em mãos de quem estão os tempos.",
       "learningObjective": "Ligar o tempo designado ao salmo que o confia a Deus.",

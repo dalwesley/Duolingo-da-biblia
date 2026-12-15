@@ -221,11 +221,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Cafarnaum"
+          "text": "por ajuda"
         },
         {
           "id": "b",
-          "text": "por ajuda"
+          "text": "Cafarnaum"
         },
         {
           "id": "c",
@@ -237,8 +237,8 @@
       "evidenceSpan": "um centurião se apresentou a ele",
       "feedbackCorrect": "Quem se apresenta, ao Jesus entrar em Cafarnaum, é o centurião.",
       "feedbackWrong": {
-        "a": "Cafarnaum é a cidade em que Jesus entrou, não quem chegou.",
-        "b": "Pedir ajuda é o motivo da vinda, não a pessoa que se apresentou."
+        "a": "Pedir ajuda é o motivo da vinda, não a pessoa que se apresentou.",
+        "b": "Cafarnaum é a cidade em que Jesus entrou, não quem chegou."
       },
       "hint": "Veja quem se apresenta assim que Jesus entra.",
       "learningObjective": "Identificar quem procura Jesus ao entrar em Cafarnaum.",
@@ -261,7 +261,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele as sustenta, mesmo sem elas semearem"
+          "text": "Ele as deixa buscar o alimento sozinhas"
         },
         {
           "id": "b",
@@ -269,21 +269,21 @@
         },
         {
           "id": "c",
-          "text": "Ele cobra delas semeadura e colheita"
+          "text": "Ele as sustenta, mesmo sem elas semearem"
         },
         {
           "id": "d",
-          "text": "Ele as deixa buscar o alimento sozinhas"
+          "text": "Ele cobra delas semeadura e colheita"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seu Pai celestial as sustenta",
       "feedbackCorrect": "As aves não semeiam nem ajuntam, e mesmo assim o Pai as sustenta.",
       "feedbackWrong": {
+        "a": "O texto não as deixa sozinhas: o Pai celestial as sustenta.",
         "b": "A glória de Salomão entra na comparação das vestes, mais adiante.",
-        "c": "Elas não semeiam nem colhem. Quem age por elas é o Pai.",
-        "d": "O texto não as deixa sozinhas: o Pai celestial as sustenta."
+        "d": "Elas não semeiam nem colhem. Quem age por elas é o Pai."
       },
       "hint": "Veja o que o Pai faz pelas aves no fim da frase.",
       "learningObjective": "Observar o cuidado do Pai com as aves do céu.",
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
-        },
-        {
-          "id": "b",
           "text": "rocha"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "areia"
+        },
+        {
+          "id": "c",
+          "text": "terra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "edificou sua casa sobre a rocha",
       "feedbackCorrect": "O prudente edifica sobre a rocha, porque ouve e pratica a palavra.",
       "feedbackWrong": {
-        "a": "O texto não fala em terra. O fundamento nomeado aqui é outro.",
-        "c": "A areia é o chão do insensato, no versículo seguinte."
+        "b": "A areia é o chão do insensato, no versículo seguinte.",
+        "c": "O texto não fala em terra. O fundamento nomeado aqui é outro."
       },
       "hint": "Veja o fundamento no fim do versículo.",
       "learningObjective": "Lembrar o fundamento da casa de quem ouve e pratica.",
@@ -399,23 +399,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A chuva só aos justos"
+          "text": "O cuidado igual do Pai"
         },
         {
           "id": "b",
-          "text": "O cuidado igual do Pai"
+          "text": "A chuva só aos justos"
         },
         {
           "id": "c",
           "text": "O sol só aos bons"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "faz nascer o seu sol sobre maus e bons",
       "feedbackCorrect": "O sol nasce sobre maus e bons, e a chuva cai sobre justos e injustos.",
       "feedbackWrong": {
-        "a": "A chuva cai sobre justos e injustos, não só sobre os justos.",
+        "b": "A chuva cai sobre justos e injustos, não só sobre os justos.",
         "c": "O sol nasce sobre maus e bons, não só sobre os bons."
       },
       "hint": "Veja sobre quem o Pai faz nascer o sol.",
@@ -439,7 +439,7 @@
       "options": [
         {
           "id": "a",
-          "text": "homem insensato"
+          "text": "minhas palavras"
         },
         {
           "id": "b",
@@ -447,7 +447,7 @@
         },
         {
           "id": "c",
-          "text": "minhas palavras"
+          "text": "homem insensato"
         }
       ],
       "correctOptionId": "b",
@@ -455,8 +455,8 @@
       "evidenceSpan": "edificou sua casa sobre a areia",
       "feedbackCorrect": "Quem ouve e não pratica edifica a casa sobre a areia.",
       "feedbackWrong": {
-        "a": "Homem insensato é quem constrói. O lugar da casa é outro.",
-        "c": "As palavras são o que ele ouve. O chão da casa vem no fim."
+        "a": "As palavras são o que ele ouve. O chão da casa vem no fim.",
+        "c": "Homem insensato é quem constrói. O lugar da casa é outro."
       },
       "hint": "Olhe o fim da comparação, depois de sobre.",
       "learningObjective": "Observar o lugar em que o insensato edifica a casa.",
@@ -558,23 +558,23 @@
       "options": [
         {
           "id": "a",
-          "text": "as aves"
+          "text": "contudo"
         },
         {
           "id": "b",
-          "text": "contudo"
+          "text": "as aves"
         },
         {
           "id": "c",
           "text": "não semeiam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "contudo, o seu Pai celestial as sustenta",
       "feedbackCorrect": "Contudo marca o contraste: sem celeiro, e ainda assim o Pai sustenta.",
       "feedbackWrong": {
-        "a": "As aves são o exemplo. A palavra que vira o sentido fica no meio.",
+        "b": "As aves são o exemplo. A palavra que vira o sentido fica no meio.",
         "c": "Não semeiam descreve as aves. A ligação com o Pai vem depois."
       },
       "hint": "Procure a palavra entre os celeiros e o Pai.",
@@ -602,25 +602,25 @@
         },
         {
           "id": "b",
-          "text": "Quem não pratica já cumpriu o que ouviu"
-        },
-        {
-          "id": "c",
           "text": "Quem não pratica recebe mais firmeza"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Quem não pratica fica com a casa na areia"
+        },
+        {
+          "id": "d",
+          "text": "Quem não pratica já cumpriu o que ouviu"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não as pratica será comparado a um homem insensato",
       "feedbackCorrect": "Ouvir sem praticar é a figura do insensato, com a casa na areia.",
       "feedbackWrong": {
         "a": "A comparação não poupa quem não pratica. A casa dele está na areia.",
-        "b": "Ouvir sem praticar não cumpre a palavra. É a figura do insensato.",
-        "c": "O texto não promete mais firmeza a quem deixa de praticar."
+        "b": "O texto não promete mais firmeza a quem deixa de praticar.",
+        "d": "Ouvir sem praticar não cumpre a palavra. É a figura do insensato."
       },
       "hint": "Veja a quem o versículo compara quem não pratica.",
       "learningObjective": "Relacionar ouvir sem praticar com a casa edificada na areia.",
@@ -666,7 +666,7 @@
       "feedbackWrong": {
         "default": "O amor abre o bloco. O cuidado fica no meio. A prática fecha."
       },
-      "hint": "Siga os capítulos: amor, cuidado, prática.",
+      "hint": "O pedido ao discípulo se apoia no Pai e se prova quando a casa é testada.",
       "learningObjective": "Compreender a ordem do amor, do cuidado e da prática.",
       "evidence": [
         "Mateus 5:44",
@@ -690,11 +690,11 @@
       "options": [
         {
           "id": "a",
-          "text": "alegres"
+          "text": "ocupados"
         },
         {
           "id": "b",
-          "text": "ocupados"
+          "text": "alegres"
         },
         {
           "id": "c",
@@ -706,8 +706,8 @@
       "evidenceSpan": "por que vocês estão ansiosos",
       "feedbackCorrect": "A pergunta sobre a roupa chama essa preocupação de ansiosos.",
       "feedbackWrong": {
-        "a": "O texto não fala em alegria. A palavra da pergunta é outra.",
-        "b": "Não é ocupação. Jesus pergunta por que estão ansiosos com a roupa."
+        "a": "Não é ocupação. Jesus pergunta por que estão ansiosos com a roupa.",
+        "b": "O texto não fala em alegria. A palavra da pergunta é outra."
       },
       "hint": "Leia a pergunta de Jesus sobre a roupa.",
       "learningObjective": "Lembrar a palavra que nomeia a preocupação com a roupa.",
@@ -779,24 +779,24 @@
       "options": [
         {
           "id": "a",
-          "text": "minha casa"
-        },
-        {
-          "id": "b",
           "text": "uma palavra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "meu rapaz"
+        },
+        {
+          "id": "c",
+          "text": "minha casa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "apenas manda uma palavra, e o meu rapaz será curado",
       "feedbackCorrect": "Ele não pede a visita. Diz que basta mandar uma palavra.",
       "feedbackWrong": {
-        "a": "A casa é onde ele se diz indigno de receber Jesus, não o pedido.",
-        "c": "O rapaz é quem será curado. O que basta é o que Jesus manda."
+        "b": "O rapaz é quem será curado. O que basta é o que Jesus manda.",
+        "c": "A casa é onde ele se diz indigno de receber Jesus, não o pedido."
       },
       "hint": "Leia o pedido que vem depois de apenas.",
       "learningObjective": "Reconhecer o que, na fala do centurião, basta para a cura.",
@@ -899,7 +899,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sacrifícios"
+          "text": "os justos"
         },
         {
           "id": "b",
@@ -907,7 +907,7 @@
         },
         {
           "id": "c",
-          "text": "os justos"
+          "text": "sacrifícios"
         }
       ],
       "correctOptionId": "b",
@@ -915,8 +915,8 @@
       "evidenceSpan": "Quero misericórdia e não sacrifícios",
       "feedbackCorrect": "Jesus diz querer misericórdia, e não sacrifícios.",
       "feedbackWrong": {
-        "a": "Sacrifícios é o que ele recusa, não o que ele diz querer.",
-        "c": "Os justos entram na frase seguinte, sobre quem ele não veio chamar."
+        "a": "Os justos entram na frase seguinte, sobre quem ele não veio chamar.",
+        "c": "Sacrifícios é o que ele recusa, não o que ele diz querer."
       },
       "hint": "Leia o verbo Quero e a palavra logo depois.",
       "learningObjective": "Localizar o que Jesus diz querer no lugar dos sacrifícios.",
@@ -939,29 +939,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sol e chuva ficam só com os justos"
-        },
-        {
-          "id": "b",
           "text": "Aproxima os discípulos do jeito do Pai"
         },
         {
+          "id": "b",
+          "text": "Sol e chuva ficam só com os justos"
+        },
+        {
           "id": "c",
-          "text": "Saudar os irmãos já marca a diferença"
+          "text": "Só vale quando o outro ama de volta"
         },
         {
           "id": "d",
-          "text": "Só vale quando o outro ama de volta"
+          "text": "Saudar os irmãos já marca a diferença"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Para que vocês se tornem filhos do seu Pai",
       "feedbackCorrect": "Amar o inimigo existe para os discípulos se tornarem filhos do Pai.",
       "feedbackWrong": {
-        "a": "O Pai faz o sol nascer sobre maus e bons, e a chuva sobre justos e injustos.",
-        "c": "Saudar só os irmãos é o que Jesus pergunta se faz alguma diferença.",
-        "d": "Se o amor depende de troca, fica igual ao dos publicanos, sem recompensa."
+        "b": "O Pai faz o sol nascer sobre maus e bons, e a chuva sobre justos e injustos.",
+        "c": "Se o amor depende de troca, fica igual ao dos publicanos, sem recompensa.",
+        "d": "Saudar só os irmãos é o que Jesus pergunta se faz alguma diferença."
       },
       "hint": "Leia o para que, logo depois da ordem de amar.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre amar os inimigos.",
@@ -1031,24 +1031,24 @@
       "options": [
         {
           "id": "a",
-          "text": "amigos"
+          "text": "irmãos"
         },
         {
           "id": "b",
-          "text": "inimigos"
+          "text": "amigos"
         },
         {
           "id": "c",
-          "text": "irmãos"
+          "text": "inimigos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Amem os seus inimigos",
       "feedbackCorrect": "A ordem começa pelos inimigos, e segue em oração e em bem.",
       "feedbackWrong": {
-        "a": "O texto não diz amigos. O grupo nomeado na ordem é outro.",
-        "c": "Irmãos aparecem na saudação, mais adiante. Aqui a ordem é outra."
+        "a": "Irmãos aparecem na saudação, mais adiante. Aqui a ordem é outra.",
+        "b": "O texto não diz amigos. O grupo nomeado na ordem é outro."
       },
       "hint": "Leia o primeiro grupo a quem a ordem se dirige.",
       "learningObjective": "Lembrar a quem se dirige a ordem de amar em Mateus 5:44.",
@@ -1079,7 +1079,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A casa na areia"
+          "text": "A cura do criado"
         },
         {
           "id": "b",
@@ -1087,7 +1087,7 @@
         },
         {
           "id": "c",
-          "text": "A cura do criado"
+          "text": "A casa na areia"
         }
       ],
       "correctOptionId": "b",
@@ -1095,8 +1095,8 @@
       "evidenceSpan": "Quero misericórdia e não sacrifícios",
       "feedbackCorrect": "Jesus retoma Oséias: o que Deus deseja é misericórdia, não sacrifício.",
       "feedbackWrong": {
-        "a": "A areia é a casa de quem não pratica. Oséias fala de outra coisa.",
-        "c": "A cura do criado é a cena do centurião. Aqui a ponte é outra."
+        "a": "A cura do criado é a cena do centurião. Aqui a ponte é outra.",
+        "c": "A areia é a casa de quem não pratica. Oséias fala de outra coisa."
       },
       "hint": "Compare o que os dois textos preferem ao rito.",
       "learningObjective": "Ligar o que Jesus diz querer em Mateus 9:13 à frase de Oséias.",

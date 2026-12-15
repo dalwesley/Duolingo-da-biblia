@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "SENHOR"
-        },
-        {
-          "id": "b",
           "text": "hoje"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Mas"
+        },
+        {
+          "id": "c",
+          "text": "SENHOR"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "apegai-vos ao SENHOR",
       "feedbackCorrect": "Ao Senhor.",
       "feedbackWrong": {
-        "b": "Hoje marca o tempo.",
-        "c": "Mas introduz a ordem."
+        "a": "Hoje marca o tempo.",
+        "b": "Mas introduz a ordem."
       },
       "hint": "Veja o objeto de apegai-vos.",
       "learningObjective": "Identificar a quem se apegar.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque o Senhor luta por vocês"
+          "text": "Porque Moisés ainda lidera"
         },
         {
           "id": "b",
@@ -249,21 +249,21 @@
         },
         {
           "id": "c",
-          "text": "Porque as nações fugiram sozinhas"
+          "text": "Porque o Senhor luta por vocês"
         },
         {
           "id": "d",
-          "text": "Porque Moisés ainda lidera"
+          "text": "Porque as nações fugiram sozinhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois é o Senhor o Deus de vocês, quem luta por vocês",
       "feedbackCorrect": "O Senhor luta.",
       "feedbackWrong": {
+        "a": "Moisés já morreu.",
         "b": "Não é o número.",
-        "c": "O Senhor luta.",
-        "d": "Moisés já morreu."
+        "d": "O Senhor luta."
       },
       "hint": "Leia o pois.",
       "learningObjective": "Reconhecer quem luta.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Mas."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Note o apego ao Senhor e o modo como o povo já vive.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 23:8"
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "apegai-vos"
-        },
-        {
-          "id": "b",
           "text": "afastai-vos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "misturai-vos"
+        },
+        {
+          "id": "c",
+          "text": "apegai-vos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas apegai-vos ao SENHOR",
       "feedbackCorrect": "Apegai-vos.",
       "feedbackWrong": {
-        "b": "Não é afastai-vos.",
-        "c": "O verbo é apegai-vos."
+        "a": "Não é afastai-vos.",
+        "b": "O verbo é apegai-vos."
       },
       "hint": "Veja o imperativo.",
       "learningObjective": "Lembrar apegar-se.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Apegar-se ao Senhor"
+          "text": "Misturar-se aos deuses"
         },
         {
           "id": "b",
-          "text": "Misturar-se aos deuses"
+          "text": "Apegar-se ao Senhor"
         },
         {
           "id": "c",
           "text": "Abandonar a lei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas apegai-vos ao SENHOR, vosso Deus",
       "feedbackCorrect": "A ordem central é apegar-se.",
       "feedbackWrong": {
-        "b": "Não misturar.",
+        "a": "Não misturar.",
         "c": "Há ordem de guardar a lei."
       },
       "hint": "Veja o Mas.",
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "hoje"
         },
         {
           "id": "b",
-          "text": "hoje"
+          "text": "Mas"
         },
         {
           "id": "c",
           "text": "Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas apegai-vos ao SENHOR",
       "feedbackCorrect": "Mas introduz o apego.",
       "feedbackWrong": {
-        "b": "Hoje é o prazo.",
+        "a": "Hoje é o prazo.",
         "c": "Deus é o objeto."
       },
       "hint": "Olhe a primeira palavra.",
@@ -498,15 +498,15 @@
         },
         {
           "id": "b",
-          "text": "Porque ele luta, podem misturar-se"
-        },
-        {
-          "id": "c",
           "text": "A luta cancela a lei"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O amor substitui qualquer esforço"
+        },
+        {
+          "id": "d",
+          "text": "Porque ele luta, podem misturar-se"
         }
       ],
       "correctOptionId": "a",
@@ -514,9 +514,9 @@
       "evidenceSpan": "Portanto, esforcem-se para guardar suas almas a fim de amarem ao Senhor",
       "feedbackCorrect": "O Portanto liga luta e amor.",
       "feedbackWrong": {
-        "b": "Não autoriza misturar.",
-        "c": "A lei permanece.",
-        "d": "Há esforço para amar."
+        "b": "A lei permanece.",
+        "c": "Há esforço para amar.",
+        "d": "Não autoriza misturar."
       },
       "hint": "Leia o Portanto.",
       "learningObjective": "Compreender luta e amor.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela convocação."
       },
-      "hint": "O que Josué faz primeiro?",
+      "hint": "Josué velho convoca Israel a guardar a lei e a amar o Senhor.",
       "learningObjective": "Ordenar a sequência da cena",
       "evidence": [
         "Josué 23:1",
@@ -585,23 +585,23 @@
       "options": [
         {
           "id": "a",
-          "text": "amarem"
+          "text": "temerem"
         },
         {
           "id": "b",
-          "text": "temerem"
+          "text": "amarem"
         },
         {
           "id": "c",
           "text": "esquecem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a fim de amarem ao Senhor",
       "feedbackCorrect": "Amarem.",
       "feedbackWrong": {
-        "b": "O verbo é amarem.",
+        "a": "O verbo é amarem.",
         "c": "Não é esquecem."
       },
       "hint": "Veja o infinitivo do propósito.",
@@ -713,11 +713,11 @@
         },
         {
           "id": "b",
-          "text": "almas"
+          "text": "Deus"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "almas"
         }
       ],
       "correctOptionId": "a",
@@ -725,10 +725,10 @@
       "evidenceSpan": "Portanto, esforcem-se para guardar suas almas",
       "feedbackCorrect": "Portanto introduz a conclusão: amar o Senhor.",
       "feedbackWrong": {
-        "b": "Almas é o que guardar; a conclusão é Portanto.",
-        "c": "Deus é o objeto do amor; a marca é Portanto."
+        "b": "Deus é o objeto do amor; a marca é Portanto.",
+        "c": "Almas é o que guardar; a conclusão é Portanto."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "Repare na conclusão que pede amor ao Senhor.",
       "learningObjective": "Tocar o marcador da conclusão.",
       "evidence": [
         "Josué 23:11"
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Apeguem-se ao Senhor e amem-no: ele lutou por vocês"
-        },
-        {
-          "id": "b",
-          "text": "Misturem-se aos povos com liberdade"
-        },
-        {
-          "id": "c",
           "text": "A lei de Moisés ficou opcional"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A vitória dispensa o amor a Deus"
+        },
+        {
+          "id": "c",
+          "text": "Misturem-se aos povos com liberdade"
+        },
+        {
+          "id": "d",
+          "text": "Apego e amor ao que lutou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Mas apegai-vos ao SENHOR, vosso Deus",
       "feedbackCorrect": "Apego, lei e amor.",
       "feedbackWrong": {
-        "b": "Há proibição de misturar.",
-        "c": "Há ordem de cumprir a lei.",
-        "d": "O Portanto pede amor."
+        "a": "Há ordem de cumprir a lei.",
+        "b": "O Portanto pede amor.",
+        "c": "Há proibição de misturar."
       },
       "hint": "Una apego e luta.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela lei."
       },
-      "hint": "O que vem antes do apego?",
+      "hint": "A lei de Moisés pede separação dos povos e amor ao Senhor.",
       "learningObjective": "Encadear lei e amor",
       "evidence": [
         "Josué 23:6",
@@ -840,24 +840,24 @@
       "options": [
         {
           "id": "a",
-          "text": "luta"
-        },
-        {
-          "id": "b",
           "text": "corre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "dorme"
+        },
+        {
+          "id": "c",
+          "text": "luta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quem luta por vocês",
       "feedbackCorrect": "Luta.",
       "feedbackWrong": {
-        "b": "Não é corre.",
-        "c": "O verbo é luta."
+        "a": "Não é corre.",
+        "b": "O verbo é luta."
       },
       "hint": "Veja o verbo do Senhor.",
       "learningObjective": "Lembrar que ele luta.",
@@ -888,24 +888,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar o Senhor"
+          "text": "Esquecer a lei"
         },
         {
           "id": "b",
-          "text": "Temer só os povos"
+          "text": "Amar o Senhor"
         },
         {
           "id": "c",
-          "text": "Esquecer a lei"
+          "text": "Temer só os povos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a fim de amarem ao Senhor, seu Deus",
       "feedbackCorrect": "Nos dois textos o centro é amar o Senhor.",
       "feedbackWrong": {
-        "b": "O elo é o amor.",
-        "c": "Não é esquecer."
+        "a": "Não é esquecer.",
+        "c": "O elo é o amor."
       },
       "hint": "Compare o chamado ao amor.",
       "learningObjective": "Ligar a Deuteronômio 6.",

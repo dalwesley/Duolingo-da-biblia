@@ -3,7 +3,8 @@
     "passageRef": "2 Samuel 7:8–16",
     "passages": [
       {
-        "ref": "2 Samuel 7:8–16"
+        "ref": "2 Samuel 7:8–16",
+        "text": "Agora, portanto, dirás ao meu servo Davi: Assim diz o Senhor dos Exércitos: Eu te tirei da malhada, de trás das ovelhas, para que fosses príncipe sobre o meu povo, sobre Israel. E estive com você por onde quer que andasse, destruí os seus inimigos diante de você, e fiz grande o seu nome, como o nome dos grandes que há na terra. E prepararei um lugar para o meu povo, para Israel, e o plantarei, para que habite em seu próprio lugar. Não será mais perturbado, e jamais os filhos da perversidade o afligirão como antes. Desde o dia em que estabeleci juízes sobre o meu povo Israel, a você dei descanso de todos os seus inimigos; o Senhor também lhe faz saber que lhe dará uma casa. Quando os seus dias se cumprirem e você descansar com seus pais, então farei surgir depois de você a sua descendência que sairá de você, e estabelecerei o seu reino. Ele edificará uma casa para o meu nome, e eu estabelecerei o trono do seu reino para sempre. Eu serei seu pai, e ele será meu filho; se ele transgredir, eu o castigarei com varas de homens e com açoites de filhos de homens. Minha misericórdia, porém, não se apartará dele; como a retirei de Saul, que tirei de diante de você. Mas a sua casa e o seu reino serão firmados para sempre diante de você; seu trono será estabelecido para sempre."
       }
     ],
     "context": "O Senhor fala a Davi pela palavra do profeta: tira-o das ovelhas, promete casa, descendência e trono para sempre.",
@@ -102,15 +103,18 @@
     "crossRefs": [
       {
         "ref": "Salmos 89:3–4",
-        "bridge": "Pacto com Davi"
+        "bridge": "Pacto com Davi",
+        "text": "Fiz aliança com o meu escolhido: jurei ao meu servo Davi. Estabelecerei a tua descendência para sempre e firmarei o teu trono de geração em geração."
       },
       {
         "ref": "Lucas 1:32–33",
-        "bridge": "Trono de Davi para sempre"
+        "bridge": "Trono de Davi para sempre",
+        "text": "Este será grande e será chamado Filho do Altíssimo; e Deus, o Senhor, lhe concederá o trono de Davi, seu pai. E reinará eternamente sobre a casa de Jacó, e o seu reino não conhecerá fim."
       },
       {
         "ref": "Hebreus 1:5",
-        "bridge": "Eu serei seu pai"
+        "bridge": "Eu serei seu pai",
+        "text": "Pois a qual dos anjos Deus alguma vez disse: Tu és meu Filho, hoje eu te gerei? E ainda: Eu serei para ele um Pai, e ele será para mim um Filho?"
       }
     ],
     "misreadings": [
@@ -156,25 +160,25 @@
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "nome"
         },
         {
           "id": "b",
-          "text": "edificará"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "nome"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "edificará",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "evidenceSpan": "trono",
+      "feedbackCorrect": "Isso: \"trono\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja o que o Senhor promete firmar para o reino.",
       "learningObjective": "Identificar ovelhas.",
       "evidence": [
         "2 Samuel 7:13"
@@ -290,7 +294,8 @@
       "question": "O que 2 Samuel 7:16 comunica que se liga a este contexto?",
       "verseRef": "2 Samuel 7:16",
       "passageA": {
-        "ref": "2 Samuel 7:16"
+        "ref": "2 Samuel 7:16",
+        "text": "Mas a sua casa e o seu reino serão firmados para sempre diante de você; seu trono será estabelecido para sempre."
       },
       "passageB": {
         "ref": "Contexto",
@@ -299,25 +304,25 @@
       "options": [
         {
           "id": "a",
-          "text": "Reino firmado para sempre"
+          "text": "Casa sem promessa"
         },
         {
           "id": "b",
-          "text": "Trono só temporário"
+          "text": "Reino firmado para sempre"
         },
         {
           "id": "c",
-          "text": "Casa sem promessa"
+          "text": "Trono só temporário"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "evidenceSpan": "seu trono será estabelecido para sempre",
       "feedbackCorrect": "Para sempre.",
       "feedbackWrong": {
-        "b": "Há eternidade.",
-        "c": "Há promessa."
+        "a": "Há promessa.",
+        "c": "Há eternidade."
       },
-      "hint": "Por quanto tempo?",
+      "hint": "Veja a duração da casa prometida.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "2 Samuel 7:16"
@@ -334,7 +339,7 @@
       "feedbackWrong": {
         "false": "O trecho está no versículo."
       },
-      "hint": "Compare com o palco.",
+      "hint": "Veja o que Deus diz que não vai retirar.",
       "learningObjective": "Ver a misericórdia firme.",
       "evidence": [
         "2 Samuel 7:15"
@@ -348,11 +353,11 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "Minha"
         },
         {
           "id": "b",
-          "text": "Minha"
+          "text": "porém"
         },
         {
           "id": "c",
@@ -360,13 +365,13 @@
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "Minha",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "porém",
+      "feedbackCorrect": "Isso: \"porém\" é o que o versículo diz.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
+        "a": "\"Minha\" está no versículo, mas não responde à pergunta.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Ache a palavra que opõe Davi a Saul na misericórdia.",
       "learningObjective": "Tocar o porém.",
       "evidence": [
         "2 Samuel 7:15"
@@ -380,7 +385,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Tirou das ovelhas para que fosse príncipe"
+          "text": "Tirou das ovelhas para ser príncipe"
         },
         {
           "id": "b",
@@ -438,7 +443,7 @@
       "feedbackWrong": {
         "default": "Comece pelas ovelhas."
       },
-      "hint": "O que fecha a promessa?",
+      "hint": "Veja o que o passado de pastor provoca na promessa.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "2 Samuel 7:8",
@@ -483,10 +488,12 @@
       "question": "O que liga 2 Samuel 7:16 a Salmos 89:3–4?",
       "verseRef": "2 Samuel 7:16",
       "passageA": {
-        "ref": "2 Samuel 7:16"
+        "ref": "2 Samuel 7:16",
+        "text": "Mas a sua casa e o seu reino serão firmados para sempre diante de você; seu trono será estabelecido para sempre."
       },
       "passageB": {
-        "ref": "Salmos 89:3–4"
+        "ref": "Salmos 89:3–4",
+        "text": "Fiz aliança com o meu escolhido: jurei ao meu servo Davi. Estabelecerei a tua descendência para sempre e firmarei o teu trono de geração em geração."
       },
       "options": [
         {
@@ -541,25 +548,25 @@
       "options": [
         {
           "id": "a",
-          "text": "reino"
+          "text": "serão"
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "para sempre"
         },
         {
           "id": "c",
-          "text": "serão"
+          "text": "reino"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "casa",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "para sempre",
+      "feedbackCorrect": "Isso: \"para sempre\" é o que o versículo diz.",
       "feedbackWrong": {
         "a": "Essa opção não é o trecho pedido.",
         "c": "Essa opção não é o trecho pedido."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Veja a expressão que aparece duas vezes no verso.",
       "learningObjective": "Tocar sempre.",
       "evidence": [
         "2 Samuel 7:16"
@@ -573,7 +580,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus firma a casa de Davi com fidelidade que não se retira como de Saul"
+          "text": "Deus firma a casa de Davi e não retira a fidelidade"
         },
         {
           "id": "b",
@@ -675,31 +682,33 @@
       "question": "O que liga 2 Samuel 7:13 a Lucas 1:32–33?",
       "verseRef": "2 Samuel 7:13",
       "passageA": {
-        "ref": "2 Samuel 7:13"
+        "ref": "2 Samuel 7:13",
+        "text": "Ele edificará uma casa para o meu nome, e eu estabelecerei o trono do seu reino para sempre."
       },
       "passageB": {
-        "ref": "Lucas 1:32–33"
+        "ref": "Lucas 1:32–33",
+        "text": "Este será grande e será chamado Filho do Altíssimo; e Deus, o Senhor, lhe concederá o trono de Davi, seu pai. E reinará eternamente sobre a casa de Jacó, e o seu reino não conhecerá fim."
       },
       "options": [
         {
           "id": "a",
-          "text": "Trono de Davi para sempre"
-        },
-        {
-          "id": "b",
           "text": "Fim do trono de Davi"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Templo sem rei"
+        },
+        {
+          "id": "c",
+          "text": "Trono de Davi para sempre"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "estabelecerei o trono do seu reino para sempre",
       "feedbackCorrect": "O NT ecoa o trono eterno.",
       "feedbackWrong": {
-        "b": "Há continuidade.",
-        "c": "Há trono."
+        "a": "Há continuidade.",
+        "b": "Há trono."
       },
       "hint": "Compare o trono.",
       "learningObjective": "Ligar a Lucas.",

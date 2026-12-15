@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "orvalho"
-        },
-        {
-          "id": "b",
           "text": "Abre-me"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "noite"
+        },
+        {
+          "id": "c",
+          "text": "orvalho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Abre-me, minha irmã, querida minha",
       "feedbackCorrect": "O pedido é Abre-me.",
       "feedbackWrong": {
-        "a": "Orvalho descreve a cabeça.",
-        "c": "Noite fecha a descrição."
+        "b": "Noite fecha a descrição.",
+        "c": "Orvalho descreve a cabeça."
       },
       "hint": "Ouça o que a voz pede.",
       "learningObjective": "Identificar o pedido de abertura.",
@@ -253,29 +253,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os escudos"
+          "text": "O meu amor"
         },
         {
           "id": "b",
-          "text": "Os guardas"
+          "text": "Os escudos"
         },
         {
           "id": "c",
-          "text": "A liteira"
+          "text": "Os guardas"
         },
         {
           "id": "d",
-          "text": "O meu amor"
+          "text": "A liteira"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ali te darei o meu amor",
       "feedbackCorrect": "Ela dará o seu amor.",
       "feedbackWrong": {
-        "a": "Escudos estão em 4:4.",
-        "b": "Guardas estão em 5:7.",
-        "c": "Liteira está no bloco anterior."
+        "b": "Escudos estão em 4:4.",
+        "c": "Guardas estão em 5:7.",
+        "d": "Liteira está no bloco anterior."
       },
       "hint": "Leia o fim de 7:12.",
       "learningObjective": "Reconhecer a oferta do amor.",
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "Comece por Mas uma; a mãe fecha."
       },
-      "hint": "Siga pomba → imaculada → única.",
+      "hint": "Note a exclusividade da pomba entre as outras.",
       "learningObjective": "Seguir a ordem da escolha.",
       "evidence": [
         "Cantares 6:9"
@@ -391,24 +391,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Escolha de uma só"
+          "text": "Igualdade de todas"
         },
         {
           "id": "b",
-          "text": "Recusa de nomear"
+          "text": "Escolha de uma só"
         },
         {
           "id": "c",
-          "text": "Igualdade de todas"
+          "text": "Recusa de nomear"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas uma é a minha pomba",
       "feedbackCorrect": "O \"Mas uma\" marca a escolha.",
       "feedbackWrong": {
-        "b": "Há nomeação clara.",
-        "c": "Há contraste com a multidão."
+        "a": "Há contraste com a multidão.",
+        "c": "Há nomeação clara."
       },
       "hint": "Veja a palavra Mas.",
       "learningObjective": "Ligar o contexto à escolha.",
@@ -431,7 +431,7 @@
       "options": [
         {
           "id": "a",
-          "text": "montes"
+          "text": "Vem depressa"
         },
         {
           "id": "b",
@@ -439,16 +439,16 @@
         },
         {
           "id": "c",
-          "text": "Vem depressa"
+          "text": "montes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vem depressa, meu amado",
       "feedbackCorrect": "O pedido final é Vem depressa.",
       "feedbackWrong": {
-        "a": "Montes são o cenário.",
-        "b": "Cervo é a comparação."
+        "b": "Cervo é a comparação.",
+        "c": "Montes são o cenário."
       },
       "hint": "Ouça as primeiras palavras.",
       "learningObjective": "Tocar o vem final.",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece por Abri; a busca fecha."
       },
-      "hint": "Siga abrir → retirar → buscar.",
+      "hint": "Note a porta e a busca que não acha o amado.",
       "learningObjective": "Ordenar abertura e procura.",
       "evidence": [
         "Cantares 5:6"
@@ -550,7 +550,7 @@
       "options": [
         {
           "id": "a",
-          "text": "falou"
+          "text": "Abri"
         },
         {
           "id": "b",
@@ -558,7 +558,7 @@
         },
         {
           "id": "c",
-          "text": "Abri"
+          "text": "falou"
         }
       ],
       "correctOptionId": "b",
@@ -566,8 +566,8 @@
       "evidenceSpan": "Busquei-o, mas não o encontrei",
       "feedbackCorrect": "A procura está em Busquei-o.",
       "feedbackWrong": {
-        "a": "Ele falou; ela buscou.",
-        "c": "Abrir vem antes."
+        "a": "Abrir vem antes.",
+        "c": "Ele falou; ela buscou."
       },
       "hint": "Ache o verbo da busca.",
       "learningObjective": "Tocar o verbo da procura.",
@@ -590,29 +590,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A saudade dele encontra resposta no convite dela"
+          "text": "A saudade anula qualquer encontro"
         },
         {
           "id": "b",
-          "text": "Não há convite no texto"
-        },
-        {
-          "id": "c",
           "text": "Ela recusa sair ao campo"
         },
         {
+          "id": "c",
+          "text": "A saudade dele responde no convite"
+        },
+        {
           "id": "d",
-          "text": "A saudade anula qualquer encontro"
+          "text": "Não há convite no texto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele tem saudades de mim",
       "feedbackCorrect": "Saudade e Vem se respondem.",
       "feedbackWrong": {
-        "b": "Há Vem e saiamos.",
-        "c": "Ela propõe o campo.",
-        "d": "Há convite ao encontro."
+        "a": "Há convite ao encontro.",
+        "b": "Ela propõe o campo.",
+        "d": "Há Vem e saiamos."
       },
       "hint": "Ligue 7:10 a 7:11.",
       "learningObjective": "Relacionar saudade e convite.",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pela procura; o vem fecha."
       },
-      "hint": "Siga buscar → escolher → permanecer.",
+      "hint": "Repare na procura e na única dentro do amor firme.",
       "learningObjective": "Ordenar a estrutura do bloco.",
       "evidence": [
         "Cantares 5:6",
@@ -686,20 +686,20 @@
         },
         {
           "id": "b",
-          "text": "saudades"
+          "text": "ódio"
         },
         {
           "id": "c",
-          "text": "ódio"
+          "text": "saudades"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele tem saudades de mim",
       "feedbackCorrect": "Ele tem saudades dela.",
       "feedbackWrong": {
         "a": "O texto diz saudades.",
-        "c": "O texto diz saudades."
+        "b": "O texto diz saudades."
       },
       "hint": "Veja a segunda metade.",
       "learningObjective": "Lembrar as saudades.",
@@ -730,7 +730,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fugir da voz"
+          "text": "Eis que estou à porta"
         },
         {
           "id": "b",
@@ -738,16 +738,16 @@
         },
         {
           "id": "c",
-          "text": "Eis que estou à porta"
+          "text": "Fugir da voz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eis a voz do meu amado batendo",
       "feedbackCorrect": "Nos dois textos alguém bate e pede abertura.",
       "feedbackWrong": {
-        "a": "Há pedido de abertura.",
-        "b": "A voz chama."
+        "b": "A voz chama.",
+        "c": "Há pedido de abertura."
       },
       "hint": "Compare a porta e o pedido.",
       "learningObjective": "Ligar a batida à porta.",
@@ -771,7 +771,7 @@
       "options": [
         {
           "id": "a",
-          "text": "apagar esse amor"
+          "text": "rios"
         },
         {
           "id": "b",
@@ -779,16 +779,16 @@
         },
         {
           "id": "c",
-          "text": "rios"
+          "text": "apagar esse amor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não poderiam apagar esse amor",
       "feedbackCorrect": "As águas não apagam esse amor.",
       "feedbackWrong": {
-        "b": "Bens tentam comprar.",
-        "c": "Rios falam de afogar."
+        "a": "Rios falam de afogar.",
+        "b": "Bens tentam comprar."
       },
       "hint": "Veja o verbo após poderiam.",
       "learningObjective": "Tocar o amor inapagável.",
@@ -834,7 +834,7 @@
       "feedbackWrong": {
         "default": "Comece pelo muro; o vem fecha."
       },
-      "hint": "Siga muro → vinha → vem.",
+      "hint": "Note o muro e a vinha no pedido da vinda.",
       "learningObjective": "Ordenar maturidade e desejo.",
       "evidence": [
         "Cantares 8:10–14"
@@ -869,7 +869,7 @@
       "feedbackWrong": {
         "true": "O texto termina com desejo da presença."
       },
-      "hint": "Veja 8:13–14.",
+      "hint": "Observe o pedido da voz junto da vinda pedida.",
       "learningObjective": "Rejeitar a leitura sem desejo.",
       "evidence": [
         "Cantares 8:13–14"
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "donzelas"
+          "text": "Mas uma"
         },
         {
           "id": "b",
-          "text": "louvaram"
+          "text": "donzelas"
         },
         {
           "id": "c",
-          "text": "Mas uma"
+          "text": "louvaram"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas uma é a minha pomba",
       "feedbackCorrect": "\"Mas uma\" marca o contraste.",
       "feedbackWrong": {
-        "a": "Donzelas a veem depois.",
-        "b": "O louvor é o resultado."
+        "b": "Donzelas a veem depois.",
+        "c": "O louvor é o resultado."
       },
       "hint": "Comece pelas primeiras palavras.",
       "learningObjective": "Tocar o marcador do contraste.",
@@ -930,15 +930,15 @@
       "options": [
         {
           "id": "a",
-          "text": "A maturidade apaga o desejo da presença"
+          "text": "O amor nunca precisa buscar"
         },
         {
           "id": "b",
-          "text": "O amor trata todos os vínculos como iguais"
+          "text": "A maturidade apaga o desejo da presença"
         },
         {
           "id": "c",
-          "text": "O amor nunca precisa buscar"
+          "text": "O amor trata todos os vínculos como iguais"
         },
         {
           "id": "d",
@@ -950,9 +950,9 @@
       "evidenceSpan": "Mas uma é a minha pomba, a minha imaculada",
       "feedbackCorrect": "Procura, escolha e vem sustentam essa leitura.",
       "feedbackWrong": {
-        "a": "Há Vem depressa.",
-        "b": "Há escolha de uma.",
-        "c": "Há busca em 5:6."
+        "a": "Há busca em 5:6.",
+        "b": "Há Vem depressa.",
+        "c": "Há escolha de uma."
       },
       "hint": "Una buscar, escolher e permanecer.",
       "learningObjective": "Escolher a interpretação do bloco.",
@@ -998,7 +998,7 @@
       "feedbackWrong": {
         "default": "Comece pela hesitação; a procura fecha."
       },
-      "hint": "Siga hesitar → comover → buscar.",
+      "hint": "Repare na hesitação e no coração dentro da procura.",
       "learningObjective": "Ver o encadeamento da procura.",
       "evidence": [
         "Cantares 5:3–6"
@@ -1020,24 +1020,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecimento"
+          "text": "abandono"
         },
         {
           "id": "b",
-          "text": "dispor"
+          "text": "esquecimento"
         },
         {
           "id": "c",
-          "text": "abandono"
+          "text": "dispor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A minha vinha está ao meu dispor",
       "feedbackCorrect": "A vinha está ao seu dispor.",
       "feedbackWrong": {
         "a": "O texto diz dispor.",
-        "c": "O texto diz dispor."
+        "b": "O texto diz dispor."
       },
       "hint": "Veja o fim da primeira frase.",
       "learningObjective": "Lembrar a vinha ao dispor.",
@@ -1072,11 +1072,11 @@
         },
         {
           "id": "b",
-          "text": "O amor se compra fácil"
+          "text": "Águas apagam tudo"
         },
         {
           "id": "c",
-          "text": "Águas apagam tudo"
+          "text": "O amor se compra fácil"
         }
       ],
       "correctOptionId": "a",
@@ -1084,8 +1084,8 @@
       "evidenceSpan": "não poderiam apagar esse amor",
       "feedbackCorrect": "Os dois textos afirmam um amor que não se apaga.",
       "feedbackWrong": {
-        "b": "Bens seriam desprezados.",
-        "c": "As águas não apagam."
+        "b": "As águas não apagam.",
+        "c": "Bens seriam desprezados."
       },
       "hint": "Compare a inapagabilidade.",
       "learningObjective": "Ligar o amor a Romanos 8.",
@@ -1128,7 +1128,7 @@
         "b": "Romeiras são o que se verifica.",
         "c": "Vides são o que florescem."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Note a dádiva prometida no meio das vinhas.",
       "learningObjective": "Tocar a promessa do amor.",
       "evidence": [
         "Cantares 7:12"

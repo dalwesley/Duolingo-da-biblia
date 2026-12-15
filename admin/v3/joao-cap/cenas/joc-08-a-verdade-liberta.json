@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Que nunca foram escravos de ninguém"
-        },
-        {
-          "id": "b",
           "text": "Que o Filho já os libertou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Que a verdade já fez a obra"
+        },
+        {
+          "id": "c",
+          "text": "Que nunca foram escravos de ninguém"
         },
         {
           "id": "d",
           "text": "Que já viviam na casa para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "jamais fomos escravos de alguém",
       "feedbackCorrect": "Eles afirmam que jamais foram escravos de alguém.",
       "feedbackWrong": {
-        "b": "O Filho entra depois. Aqui eles falam da própria história.",
-        "c": "A verdade é a fala de Jesus. A resposta deles é outra.",
+        "a": "O Filho entra depois. Aqui eles falam da própria história.",
+        "b": "A verdade é a fala de Jesus. A resposta deles é outra.",
         "d": "A casa aparece mais adiante. Aqui eles negam ter sido escravos."
       },
       "hint": "Leia o que eles dizem logo depois de Abraão.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "livre"
-        },
-        {
-          "id": "b",
           "text": "escravo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "senhor"
+        },
+        {
+          "id": "c",
+          "text": "livre"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "é escravo do pecado",
       "feedbackCorrect": "Quem comete pecado não está solto: é escravo do pecado.",
       "feedbackWrong": {
-        "a": "Livre é o que serão se o Filho libertar. Aqui a palavra é outra.",
-        "c": "Quem peca não é senhor: é escravo."
+        "b": "Quem peca não é senhor: é escravo.",
+        "c": "Livre é o que serão se o Filho libertar. Aqui a palavra é outra."
       },
       "hint": "Veja o que ele é, logo após o verbo ser.",
       "learningObjective": "Lembrar a condição de quem comete pecado.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "A casa prende o Filho"
+          "text": "O Filho é quem liberta"
         },
         {
           "id": "c",
-          "text": "O Filho é quem liberta"
+          "text": "A casa prende o Filho"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Filho vos libertar",
       "feedbackCorrect": "Eles se dizem livres por Abraão; o versículo aponta o Filho.",
       "feedbackWrong": {
         "a": "A descendência é a confiança deles. O versículo aponta outro.",
-        "b": "A casa distingue servo e Filho. Quem liberta aqui é o Filho."
+        "c": "A casa distingue servo e Filho. Quem liberta aqui é o Filho."
       },
       "hint": "Veja quem pratica a ação de libertar no versículo.",
       "learningObjective": "Ligar João 8:36 à confiança deles na descendência de Abraão.",
@@ -498,24 +498,24 @@
         },
         {
           "id": "b",
-          "text": "Quem o Filho liberta fica livre de fato"
+          "text": "Ser livre acontece antes de ele agir"
         },
         {
           "id": "c",
-          "text": "Ser livre acontece antes de ele agir"
+          "text": "Quem o Filho liberta fica livre de fato"
         },
         {
           "id": "d",
           "text": "A descendência torna o Filho desnecessário"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Filho vos libertar, de fato sereis livres",
       "feedbackCorrect": "O fruto é este: se o Filho liberta, a pessoa fica livre de fato.",
       "feedbackWrong": {
         "a": "O servo não recebe esse lugar. Quem liberta é o Filho.",
-        "c": "A liberdade de fato vem depois da ação do Filho, não antes.",
+        "b": "A liberdade de fato vem depois da ação do Filho, não antes.",
         "d": "A descendência é a objeção deles, não a fonte da liberdade."
       },
       "hint": "Veja a condição e o que ela produz no fim da frase.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "libertará"
-        },
-        {
-          "id": "b",
           "text": "prenderá"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esconderá"
+        },
+        {
+          "id": "c",
+          "text": "libertará"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a verdade vos libertará",
       "feedbackCorrect": "O verbo do fim cumpre a frase: a verdade vos libertará.",
       "feedbackWrong": {
-        "b": "Prender inverteria a frase. O verbo do fim é outro.",
-        "c": "Esconder caberia na gramática. O texto usa outro verbo."
+        "a": "Prender inverteria a frase. O verbo do fim é outro.",
+        "b": "Esconder caberia na gramática. O texto usa outro verbo."
       },
       "hint": "Olhe o verbo no fim da frase.",
       "learningObjective": "Compreender o verbo que diz o que a verdade faz.",
@@ -638,20 +638,20 @@
         },
         {
           "id": "b",
-          "text": "A palavra é a verdade"
+          "text": "O servo é a verdade"
         },
         {
           "id": "c",
-          "text": "O servo é a verdade"
+          "text": "A palavra é a verdade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "na minha palavra",
       "feedbackCorrect": "João 17:17 chama a palavra de verdade, a mesma de que Jesus fala.",
       "feedbackWrong": {
         "a": "Abraão é a origem que eles citam, não o que o outro texto nomeia.",
-        "c": "O servo entra no contraste da casa. A ponte aqui é a palavra."
+        "b": "O servo entra no contraste da casa. A ponte aqui é a palavra."
       },
       "hint": "Veja o que o outro texto afirma sobre a palavra.",
       "learningObjective": "Relacionar a palavra de Jesus em João 8:31 com João 17:17.",
@@ -710,11 +710,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Em verdade"
+          "text": "eu vos digo"
         },
         {
           "id": "b",
-          "text": "eu vos digo"
+          "text": "Em verdade"
         },
         {
           "id": "c",
@@ -726,8 +726,8 @@
       "evidenceSpan": "é escravo do pecado",
       "feedbackCorrect": "A condição nomeada no fim é ser escravo do pecado.",
       "feedbackWrong": {
-        "a": "Em verdade abre o juramento. A condição vem no fim.",
-        "b": "Eu vos digo apresenta a fala. A condição é o que ela afirma."
+        "a": "Eu vos digo apresenta a fala. A condição é o que ela afirma.",
+        "b": "Em verdade abre o juramento. A condição vem no fim."
       },
       "hint": "A condição aparece no fim do versículo.",
       "learningObjective": "Sustentar com o texto a condição de quem comete pecado.",
@@ -750,28 +750,28 @@
       "options": [
         {
           "id": "a",
-          "text": "O Filho permanece e liberta de fato"
-        },
-        {
-          "id": "b",
           "text": "Os dois permanecem do mesmo modo na casa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A liberdade de fato dispensa o Filho"
+        },
+        {
+          "id": "c",
+          "text": "O Filho permanece e liberta de fato"
         },
         {
           "id": "d",
           "text": "O Filho sai para o servo ficar na casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Filho permanece para sempre",
       "feedbackCorrect": "O Filho permanece e, se libertar, a pessoa fica livre de fato.",
       "feedbackWrong": {
-        "b": "O texto opõe os dois: o servo não permanece; o Filho permanece.",
-        "c": "A liberdade de fato está presa ao Filho, não dispensa ele.",
+        "a": "O texto opõe os dois: o servo não permanece; o Filho permanece.",
+        "b": "A liberdade de fato está presa ao Filho, não dispensa ele.",
         "d": "Quem não fica é o servo. O Filho permanece e é quem liberta."
       },
       "hint": "Compare o lugar de cada um e quem pratica o libertar.",
@@ -833,35 +833,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em João 8:32, o que eles conhecerão?",
-      "prompt": "Em João 8:32, o que eles conhecerão?",
-      "cue": "Em João 8:32, o que eles conhecerão?",
+      "question": "Em João 8:32, que verbo abre o que eles farão com a verdade?",
+      "prompt": "Em João 8:32, que verbo abre o que eles farão com a verdade?",
+      "cue": "Em João 8:32, que verbo abre o que eles farão com a verdade?",
       "verseRef": "João 8:32",
       "passageText": "E conhecereis a verdade, e a verdade vos libertará.",
-      "template": "E conhecereis a ___, e a verdade vos libertará.",
+      "template": "E ___ a verdade, e a verdade vos libertará.",
       "options": [
         {
           "id": "a",
-          "text": "palavra"
+          "text": "escondereis"
         },
         {
           "id": "b",
-          "text": "vida"
+          "text": "negareis"
         },
         {
           "id": "c",
-          "text": "verdade"
+          "text": "conhecereis"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "conhecereis a verdade",
-      "feedbackCorrect": "O que se conhece tem nome: a verdade, e é ela que liberta.",
+      "feedbackCorrect": "O verbo é conhecereis: é o que eles farão com a verdade.",
       "feedbackWrong": {
-        "a": "A palavra é onde se permanece. O que se conhece tem outro nome.",
-        "b": "Vida caberia na gramática. A frase repete outra palavra."
+        "a": "Escondereis é o inverso. O texto usa outro verbo.",
+        "b": "Negareis caberia na frase, mas não é o verbo escrito."
       },
-      "hint": "É o substantivo que a frase repete.",
+      "hint": "O verbo da abertura é o que eles farão com o substantivo repetido.",
       "learningObjective": "Lembrar o termo que nomeia o que se conhece e liberta.",
       "evidence": [
         "João 8:32"
@@ -894,11 +894,11 @@
         },
         {
           "id": "b",
-          "text": "Abraão encerra o jugo"
+          "text": "A casa é o jugo"
         },
         {
           "id": "c",
-          "text": "A casa é o jugo"
+          "text": "Abraão encerra o jugo"
         }
       ],
       "correctOptionId": "a",
@@ -906,8 +906,8 @@
       "evidenceSpan": "o Filho vos libertar",
       "feedbackCorrect": "Nos dois textos, Cristo liberta, e a escravidão fica para trás.",
       "feedbackWrong": {
-        "b": "Abraão é a objeção deles. Gálatas aponta Cristo, não a descendência.",
-        "c": "A casa distingue servo e Filho. O jugo de Gálatas é outro."
+        "b": "A casa distingue servo e Filho. O jugo de Gálatas é outro.",
+        "c": "Abraão é a objeção deles. Gálatas aponta Cristo, não a descendência."
       },
       "hint": "Compare o agente da liberdade e o jugo no outro texto.",
       "learningObjective": "Ligar a liberdade pelo Filho ao que Gálatas 5:1 diz de Cristo.",

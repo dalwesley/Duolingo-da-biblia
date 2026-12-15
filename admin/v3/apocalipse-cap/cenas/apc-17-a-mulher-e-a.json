@@ -180,7 +180,7 @@
       "feedbackWrong": {
         "false": "O versículo fala do julgamento da grande meretriz sobre muitas águas."
       },
-      "hint": "Olhe o que o anjo diz que mostrará.",
+      "hint": "Quem chama traz uma das sete taças e convida a vir.",
       "learningObjective": "Observar o objeto do anúncio do anjo.",
       "evidence": [
         "Apocalipse 17:1"
@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Grande Babilônia"
-        },
-        {
-          "id": "b",
           "text": "ouro"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pérolas"
+        },
+        {
+          "id": "c",
+          "text": "Grande Babilônia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mistério: A Grande Babilônia",
       "feedbackCorrect": "O nome escrito é Mistério: A Grande Babilônia.",
       "feedbackWrong": {
-        "b": "Ouro faz parte da vestimenta; o nome está na fronte.",
-        "c": "Pérolas adornam; o nome está na fronte."
+        "a": "Ouro faz parte da vestimenta; o nome está na fronte.",
+        "b": "Pérolas adornam; o nome está na fronte."
       },
       "hint": "Procure o que estava escrito na fronte.",
       "learningObjective": "Identificar o nome na fronte.",
@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Com o sangue dos santos e das testemunhas de Jesus"
+          "text": "Com o vinho puro dos anjos"
         },
         {
           "id": "b",
-          "text": "Com água limpa do santuário"
+          "text": "Sangue dos santos e testemunhas"
         },
         {
           "id": "c",
@@ -253,17 +253,17 @@
         },
         {
           "id": "d",
-          "text": "Com o vinho puro dos anjos"
+          "text": "Com água limpa do santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "embriagada com o sangue dos santos e com o sangue das testemunhas de Jesus",
       "feedbackCorrect": "O texto diz sangue dos santos e das testemunhas de Jesus.",
       "feedbackWrong": {
-        "b": "Não há água limpa aqui; o texto fala de sangue.",
+        "a": "O vinho citado antes é de devassidão; aqui a embriaguez é de sangue.",
         "c": "Harpas não aparecem nesta cena.",
-        "d": "O vinho citado antes é de devassidão; aqui a embriaguez é de sangue."
+        "d": "Não há água limpa aqui; o texto fala de sangue."
       },
       "hint": "Leia o conteúdo da embriaguez.",
       "learningObjective": "Observar com o que a mulher estava embriagada.",
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "escarlate"
-        },
-        {
-          "id": "b",
           "text": "verde"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "azul"
+        },
+        {
+          "id": "c",
+          "text": "escarlate"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "besta escarlate",
       "feedbackCorrect": "A besta é escarlate.",
       "feedbackWrong": {
-        "b": "Verde não aparece.",
-        "c": "Azul não aparece."
+        "a": "Verde não aparece.",
+        "b": "Azul não aparece."
       },
-      "hint": "Veja a cor da besta.",
+      "hint": "No deserto, blasfêmias e dez chifres cobrem o animal.",
       "learningObjective": "Lembrar a cor da besta.",
       "evidence": [
         "Apocalipse 17:3"
@@ -383,11 +383,11 @@
         },
         {
           "id": "b",
-          "text": "A mulher é o Cordeiro"
+          "text": "O deserto a santifica"
         },
         {
           "id": "c",
-          "text": "O deserto a santifica"
+          "text": "A mulher é o Cordeiro"
         }
       ],
       "correctOptionId": "a",
@@ -395,8 +395,8 @@
       "evidenceSpan": "Mistério: A Grande Babilônia",
       "feedbackCorrect": "O nome escrito identifica a Grande Babilônia.",
       "feedbackWrong": {
-        "b": "Ela está embriagada com o sangue das testemunhas de Jesus.",
-        "c": "O deserto é o lugar da visão, não uma santificação."
+        "b": "O deserto é o lugar da visão, não uma santificação.",
+        "c": "Ela está embriagada com o sangue das testemunhas de Jesus."
       },
       "hint": "Leia o que estava escrito na fronte.",
       "learningObjective": "Ligar 17:5 ao nome da mulher.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "true": "O texto diz que se embriagaram com o vinho de sua devassidão."
       },
-      "hint": "Leia o que embriaga os habitantes.",
+      "hint": "Os reis se prostituem; a bebida é a devassidão dela.",
       "learningObjective": "Compreender a relação com o vinho da meretriz.",
       "evidence": [
         "Apocalipse 17:2"
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O luxo cobre uma embriaguez com sangue dos santos"
+          "text": "A púrpura indica serviço ao Cordeiro"
         },
         {
           "id": "b",
@@ -502,21 +502,21 @@
         },
         {
           "id": "c",
-          "text": "A púrpura indica serviço ao Cordeiro"
+          "text": "O cálice está vazio de abominações"
         },
         {
           "id": "d",
-          "text": "O cálice está vazio de abominações"
+          "text": "O luxo cobre uma embriaguez com sangue dos santos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "embriagada com o sangue dos santos",
       "feedbackCorrect": "Vestida de luxo, ela está embriagada com o sangue dos santos.",
       "feedbackWrong": {
+        "a": "A púrpura descreve a meretriz, não o serviço ao Cordeiro.",
         "b": "O sangue das testemunhas mostra o contrário.",
-        "c": "A púrpura descreve a meretriz, não o serviço ao Cordeiro.",
-        "d": "O cálice transborda de abominações."
+        "c": "O cálice transborda de abominações."
       },
       "hint": "Compare a vestimenta com o conteúdo da embriaguez.",
       "learningObjective": "Relacionar luxo e sangue na visão.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Caiu a grande Babilônia"
+          "text": "O mar de vidro"
         },
         {
           "id": "b",
-          "text": "As harpas de Deus"
+          "text": "Caiu a grande Babilônia"
         },
         {
           "id": "c",
-          "text": "O mar de vidro"
+          "text": "As harpas de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A Grande Babilônia",
       "feedbackCorrect": "Em 14:8 cai a grande Babilônia; em 17:5 o nome aparece na fronte.",
       "feedbackWrong": {
-        "b": "Harpas estão em 15; a ponte é Babilônia.",
-        "c": "Mar de vidro está em 15; a ponte é Babilônia."
+        "a": "Mar de vidro está em 15; a ponte é Babilônia.",
+        "c": "Harpas estão em 15; a ponte é Babilônia."
       },
       "hint": "Compare o nome Babilônia nos dois textos.",
       "learningObjective": "Ligar o nome de 17:5 à queda de 14:8.",
@@ -707,7 +707,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sangue das testemunhas"
+          "text": "a mulher"
         },
         {
           "id": "b",
@@ -715,16 +715,16 @@
         },
         {
           "id": "c",
-          "text": "a mulher"
+          "text": "sangue das testemunhas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sangue das testemunhas de Jesus",
       "feedbackCorrect": "A leitura sustentável está no sangue das testemunhas de Jesus.",
       "feedbackWrong": {
-        "b": "Espanto é a reação de João.",
-        "c": "Vi que a mulher introduz a frase; o conteúdo está no sangue."
+        "a": "Vi que a mulher introduz a frase; o conteúdo está no sangue.",
+        "b": "Espanto é a reação de João."
       },
       "hint": "Procure o objeto da embriaguez.",
       "learningObjective": "Tocar o trecho que revela a violência.",
@@ -815,7 +815,7 @@
       "feedbackWrong": {
         "default": "Comece pelo anúncio do juízo."
       },
-      "hint": "O anjo fala antes de João ver o sangue.",
+      "hint": "O juízo da meretriz mostra o luxo de Babilônia e o sangue dos santos.",
       "learningObjective": "Encadear anúncio, nome e sangue.",
       "evidence": [
         "Apocalipse 17:1–6"
@@ -837,7 +837,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Babilônia"
+          "text": "Samaria"
         },
         {
           "id": "b",
@@ -845,16 +845,16 @@
         },
         {
           "id": "c",
-          "text": "Samaria"
+          "text": "Babilônia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "A Grande Babilônia",
       "feedbackCorrect": "O nome é a Grande Babilônia.",
       "feedbackWrong": {
-        "b": "Jerusalém não está neste nome.",
-        "c": "Samaria não está neste nome."
+        "a": "Samaria não está neste nome.",
+        "b": "Jerusalém não está neste nome."
       },
       "hint": "Veja o nome na fronte.",
       "learningObjective": "Lembrar o termo teológico do nome.",
@@ -885,7 +885,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Reis e mercadores com ela"
+          "text": "Sete taças ainda fechadas"
         },
         {
           "id": "b",
@@ -893,16 +893,16 @@
         },
         {
           "id": "c",
-          "text": "Sete taças ainda fechadas"
+          "text": "Reis e mercadores com ela"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os reis da terra se prostituíram",
       "feedbackCorrect": "Os dois textos ligam reis da terra à relação com Babilônia.",
       "feedbackWrong": {
-        "b": "O cálice transborda; a ponte é a relação dos reis.",
-        "c": "As taças já estão em curso; a ponte são os reis."
+        "a": "As taças já estão em curso; a ponte são os reis.",
+        "b": "O cálice transborda; a ponte é a relação dos reis."
       },
       "hint": "Compare o papel dos reis da terra.",
       "learningObjective": "Ligar 17:2 à participação dos reis em 18:3.",

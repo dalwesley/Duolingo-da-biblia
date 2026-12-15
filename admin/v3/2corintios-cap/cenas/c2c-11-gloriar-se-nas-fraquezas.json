@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia 11:30: gloriar-me-ei na minha fraqueza."
       },
-      "hint": "Veja o objeto de \"gloriar-me-ei\".",
+      "hint": "Note o tema em que Paulo aceita se gloriar.",
       "learningObjective": "Observar a glória na fraqueza.",
       "evidence": [
         "2 Coríntios 11:30"
@@ -209,22 +209,22 @@
         },
         {
           "id": "b",
-          "text": "externas"
+          "text": "preocupação"
         },
         {
           "id": "c",
-          "text": "preocupação"
+          "text": "externas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a preocupação com todas as igrejas",
       "feedbackCorrect": "O peso diário é a preocupação com todas as igrejas.",
       "feedbackWrong": {
         "a": "Circunstâncias externas são o outro lado; o peso diário é a preocupação.",
-        "b": "\"Externas\" descreve as circunstâncias, não o peso diário."
+        "c": "\"Externas\" descreve as circunstâncias, não o peso diário."
       },
-      "hint": "Veja o que vem depois de \"há o que pesa\".",
+      "hint": "Repare no fardo diário de Paulo com as igrejas.",
       "learningObjective": "Identificar o peso diário das igrejas.",
       "evidence": [
         "2 Coríntios 11:28"
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pelas varas; o naufrágio vem depois do apedrejamento."
       },
-      "hint": "O versículo abre com \"Três vezes fui fustigado\".",
+      "hint": "Note os sofrimentos do corpo que Paulo reúne neste relato.",
       "learningObjective": "Seguir a lista de 11:25.",
       "evidence": [
         "2 Coríntios 11:25"
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "fraqueza"
-        },
-        {
-          "id": "b",
           "text": "riqueza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fama"
+        },
+        {
+          "id": "c",
+          "text": "fraqueza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à minha fraqueza",
       "feedbackCorrect": "O objeto da glória é a fraqueza.",
       "feedbackWrong": {
-        "b": "O texto aponta fraqueza, não riqueza.",
-        "c": "O texto aponta fraqueza, não fama."
+        "a": "O texto aponta fraqueza, não riqueza.",
+        "b": "O texto aponta fraqueza, não fama."
       },
-      "hint": "É a última palavra do versículo.",
+      "hint": "Repare no assunto que Paulo escolhe para a glória.",
       "learningObjective": "Lembrar o objeto da glória de Paulo.",
       "evidence": [
         "2 Coríntios 11:30"
@@ -383,11 +383,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Mais luxo e descanso"
+          "text": "Menos perigo de morte"
         },
         {
           "id": "b",
-          "text": "Menos perigo de morte"
+          "text": "Mais luxo e descanso"
         },
         {
           "id": "c",
@@ -399,8 +399,8 @@
       "evidenceSpan": "em trabalhos, muito mais; em açoites",
       "feedbackCorrect": "Ele afirma ser ainda mais em trabalhos e açoites.",
       "feedbackWrong": {
-        "a": "A lista é de trabalhos e sofrimentos.",
-        "b": "Ele fala de perigos de morte muitas vezes."
+        "a": "Ele fala de perigos de morte muitas vezes.",
+        "b": "A lista é de trabalhos e sofrimentos."
       },
       "hint": "Compare \"muito mais\" com a lista.",
       "learningObjective": "Ligar o ministério à lista de sofrimentos.",
@@ -477,7 +477,7 @@
         "b": "\"Igrejas\" é o objeto da preocupação.",
         "c": "\"Diariamente\" diz a frequência, não o acréscimo."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Repare na palavra que soma um peso ao sofrimento de fora.",
       "learningObjective": "Reconhecer o marcador de acréscimo.",
       "evidence": [
         "2 Coríntios 11:28"
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A lista leva à solidariedade e à glória na fraqueza"
+          "text": "Paulo se distancia de quem enfraquece"
         },
         {
           "id": "b",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Paulo se distancia de quem enfraquece"
+          "text": "A lista leva à solidariedade e à glória na fraqueza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "gloriar-me-ei no que diz respeito à minha fraqueza",
       "feedbackCorrect": "Depois da lista, ele se une aos fracos e se gloria na fraqueza.",
       "feedbackWrong": {
+        "a": "11:29 mostra solidariedade com quem enfraquece.",
         "b": "Ele se gloria na fraqueza.",
-        "c": "O fechamento aponta fraqueza, não ostentação.",
-        "d": "11:29 mostra solidariedade com quem enfraquece."
+        "c": "O fechamento aponta fraqueza, não ostentação."
       },
       "hint": "Una 11:29 com 11:30.",
       "learningObjective": "Relacionar sofrimento, solidariedade e glória.",
@@ -590,7 +590,7 @@
       "options": [
         {
           "id": "a",
-          "text": "desprezo"
+          "text": "enfraqueço"
         },
         {
           "id": "b",
@@ -598,16 +598,16 @@
         },
         {
           "id": "c",
-          "text": "enfraqueço"
+          "text": "desprezo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "que eu também não enfraqueço",
       "feedbackCorrect": "Ele se identifica: também enfraquece.",
       "feedbackWrong": {
-        "a": "O verbo do texto é enfraqueço.",
-        "b": "O verbo do texto é enfraqueço."
+        "b": "O verbo do texto é enfraqueço.",
+        "c": "O verbo do texto é enfraqueço."
       },
       "hint": "Complete a pergunta retórica do versículo.",
       "learningObjective": "Lembrar a solidariedade no enfraquecer.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Deus escolhe o fraco"
+          "text": "Deus exalta só o forte"
         },
         {
           "id": "c",
-          "text": "Deus exalta só o forte"
+          "text": "Deus escolhe o fraco"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "gloriar-me-ei no que diz respeito à minha fraqueza",
       "feedbackCorrect": "Nos dois textos, a fraqueza entra no plano de Deus, não a ostentação.",
       "feedbackWrong": {
         "a": "Paulo se gloria justamente na fraqueza.",
-        "c": "1 Coríntios diz que Deus escolhe as coisas fracas."
+        "b": "1 Coríntios diz que Deus escolhe as coisas fracas."
       },
       "hint": "Compare fraqueza e escolha de Deus.",
       "learningObjective": "Relacionar glória na fraqueza e escolha de Deus.",
@@ -718,22 +718,22 @@
         },
         {
           "id": "b",
-          "text": "necessário"
+          "text": "minha fraqueza"
         },
         {
           "id": "c",
-          "text": "minha fraqueza"
+          "text": "necessário"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "à minha fraqueza",
       "feedbackCorrect": "O objeto explícito é a fraqueza.",
       "feedbackWrong": {
         "a": "\"Gloriar\" é o verbo; o objeto é a fraqueza.",
-        "b": "\"Necessário\" introduz a condição, não o objeto."
+        "c": "\"Necessário\" introduz a condição, não o objeto."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Repare no assunto que Paulo toma para a sua glória.",
       "learningObjective": "Sustentar a glória na fraqueza.",
       "evidence": [
         "2 Coríntios 11:30"
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O servo se gloria no que mostra fraqueza, não prestígio"
+          "text": "Só títulos comprovam quem é ministro de Cristo"
         },
         {
           "id": "b",
-          "text": "O peso das igrejas não faz parte do ministério"
-        },
-        {
-          "id": "c",
           "text": "O servo deve esconder qualquer sofrimento"
         },
         {
+          "id": "c",
+          "text": "O servo se gloria no que mostra fraqueza, não prestígio"
+        },
+        {
           "id": "d",
-          "text": "Só títulos comprovam quem é ministro de Cristo"
+          "text": "O peso das igrejas não faz parte do ministério"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "gloriar-me-ei no que diz respeito à minha fraqueza",
       "feedbackCorrect": "A lista e o fechamento apontam fraqueza, não prestígio.",
       "feedbackWrong": {
-        "b": "11:28 inclui a preocupação com as igrejas.",
-        "c": "Paulo lista o sofrimento abertamente.",
-        "d": "Ele responde com sofrimentos, não com títulos."
+        "a": "Ele responde com sofrimentos, não com títulos.",
+        "b": "Paulo lista o sofrimento abertamente.",
+        "d": "11:28 inclui a preocupação com as igrejas."
       },
       "hint": "Leia o fechamento à luz da lista.",
       "learningObjective": "Escolher a leitura sustentável da glória.",
@@ -846,11 +846,11 @@
       "options": [
         {
           "id": "a",
-          "text": "banquete"
+          "text": "descanso"
         },
         {
           "id": "b",
-          "text": "descanso"
+          "text": "banquete"
         },
         {
           "id": "c",
@@ -862,8 +862,8 @@
       "evidenceSpan": "três vezes sofri naufrágio",
       "feedbackCorrect": "O texto registra três naufrágios.",
       "feedbackWrong": {
-        "a": "O texto fala de naufrágio, não de banquete.",
-        "b": "O texto fala de naufrágio, não de descanso."
+        "a": "O texto fala de naufrágio, não de descanso.",
+        "b": "O texto fala de naufrágio, não de banquete."
       },
       "hint": "Veja o que veio depois do apedrejamento.",
       "learningObjective": "Lembrar o termo do naufrágio na lista.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fortes sem qualquer custo"
-        },
-        {
-          "id": "b",
           "text": "Glória só em riqueza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fracos por causa de Cristo"
+        },
+        {
+          "id": "c",
+          "text": "Fortes sem qualquer custo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "gloriar-me-ei no que diz respeito à minha fraqueza",
       "feedbackCorrect": "Nos dois textos, Paulo se coloca do lado dos fracos por Cristo.",
       "feedbackWrong": {
-        "a": "1 Coríntios 4:10 fala de fracos e desprezíveis.",
-        "b": "A glória aqui é na fraqueza."
+        "a": "A glória aqui é na fraqueza.",
+        "c": "1 Coríntios 4:10 fala de fracos e desprezíveis."
       },
       "hint": "Compare fraqueza e ministério.",
       "learningObjective": "Ligar a lista de sofrimentos à identidade fraca.",

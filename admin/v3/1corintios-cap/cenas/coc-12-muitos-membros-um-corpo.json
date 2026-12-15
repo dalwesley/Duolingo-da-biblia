@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os líderes da igreja"
+          "text": "Cada membro escolheu sozinho"
         },
         {
           "id": "b",
-          "text": "Deus, como lhe aprouve"
+          "text": "Só os líderes da igreja"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Cada membro escolheu sozinho"
+          "text": "Deus, como lhe aprouve"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Deus dispôs os membros colocando cada um deles no corpo, como lhe aprouve",
       "feedbackCorrect": "Deus coloca cada membro onde lhe agrada.",
       "feedbackWrong": {
-        "a": "Não há líderes aqui; Deus dispôs.",
-        "c": "Não é acaso: Deus dispôs como lhe aprouve.",
-        "d": "O sujeito é Deus, não a escolha isolada do membro."
+        "a": "O sujeito é Deus, não a escolha isolada do membro.",
+        "b": "Não há líderes aqui; Deus dispôs.",
+        "c": "Não é acaso: Deus dispôs como lhe aprouve."
       },
       "hint": "Leia o sujeito do verbo \"dispôs\".",
       "learningObjective": "Observar que Deus dispõe os membros.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Assim\"; o \"mas\" introduz o corpo único."
       },
-      "hint": "O versículo começa com \"Assim\".",
+      "hint": "Note a conclusão que junta membros num corpo.",
       "learningObjective": "Reconhecer a sequência de 12:20.",
       "evidence": [
         "1 Coríntios 12:20"
@@ -335,26 +335,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Cristo"
+          "text": "Moisés"
         },
         {
           "id": "b",
-          "text": "Pedro"
+          "text": "Cristo"
         },
         {
           "id": "c",
-          "text": "Moisés"
+          "text": "Pedro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "assim também é Cristo",
       "feedbackCorrect": "O corpo uno com muitos membros ilustra Cristo.",
       "feedbackWrong": {
-        "b": "A comparação é com Cristo.",
-        "c": "O texto fecha com Cristo, não Moisés."
+        "a": "O texto fecha com Cristo, não Moisés.",
+        "c": "A comparação é com Cristo."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "O segundo assim nomeia a pessoa.",
       "learningObjective": "Lembrar a comparação com Cristo.",
       "evidence": [
         "1 Coríntios 12:12"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a mão importa"
+          "text": "Pé ainda faz parte"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Pé ainda faz parte"
+          "text": "Só a mão importa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nem por isso deixa de fazer parte do corpo",
       "feedbackCorrect": "O pé que não é mão continua parte do corpo.",
       "feedbackWrong": {
-        "a": "O argumento defende o pé, não só a mão.",
-        "b": "Paulo não manda o pé virar mão; afirma que ele já é do corpo."
+        "b": "Paulo não manda o pé virar mão; afirma que ele já é do corpo.",
+        "c": "O argumento defende o pé, não só a mão."
       },
       "hint": "Veja a conclusão depois da fala do pé.",
       "learningObjective": "Ligar a imagem do pé à pertinência no corpo.",
@@ -462,20 +462,20 @@
         },
         {
           "id": "b",
-          "text": "Pois"
+          "text": "mas"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "Pois"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não é um único membro, mas sim muitos",
       "feedbackCorrect": "\"Mas\" vira a página: não um só; sim muitos.",
       "feedbackWrong": {
         "a": "\"Corpo\" é o sujeito; o contraste está em \"mas\".",
-        "b": "\"Pois\" abre a frase; o contraste é \"mas\"."
+        "c": "\"Pois\" abre a frase; o contraste é \"mas\"."
       },
       "hint": "Procure a conjunção antes de \"sim muitos\".",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Todo o corpo deveria ser só olho"
+          "text": "Deus deixa cada um escolher o lugar"
         },
         {
           "id": "b",
@@ -506,11 +506,11 @@
         },
         {
           "id": "c",
-          "text": "Sem diversidade não haveria corpo; Deus dispõe cada um"
+          "text": "Sem diversidade não há corpo; Deus dispõe"
         },
         {
           "id": "d",
-          "text": "Deus deixa cada um escolher o lugar"
+          "text": "Todo o corpo deveria ser só olho"
         }
       ],
       "correctOptionId": "c",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Deus dispôs os membros colocando cada um deles no corpo",
       "feedbackCorrect": "As perguntas de 12:17–19 mostram a necessidade da diversidade; Deus a ordena.",
       "feedbackWrong": {
-        "a": "12:17 pergunta: se todo fosse olho, onde estaria o ouvido?",
+        "a": "12:18: Deus dispôs como lhe aprouve.",
         "b": "12:19: se todos fossem um só membro, onde estaria o corpo?",
-        "d": "12:18: Deus dispôs como lhe aprouve."
+        "d": "12:17 pergunta: se todo fosse olho, onde estaria o ouvido?"
       },
       "hint": "Ligue as perguntas retóricas a quem dispõe.",
       "learningObjective": "Relacionar diversidade e soberania de Deus.",
@@ -594,11 +594,11 @@
         },
         {
           "id": "b",
-          "text": "vários"
+          "text": "nenhum"
         },
         {
           "id": "c",
-          "text": "nenhum"
+          "text": "vários"
         }
       ],
       "correctOptionId": "a",
@@ -606,8 +606,8 @@
       "evidenceSpan": "há muitos membros, mas um único corpo",
       "feedbackCorrect": "Muitos membros, um único corpo: diversidade com unidade.",
       "feedbackWrong": {
-        "b": "O texto diz \"um único corpo\", não vários.",
-        "c": "Há um único corpo, não nenhum."
+        "b": "Há um único corpo, não nenhum.",
+        "c": "O texto diz \"um único corpo\", não vários."
       },
       "hint": "Olhe o adjetivo antes de \"corpo\".",
       "learningObjective": "Notar a unidade do corpo após a diversidade.",
@@ -638,23 +638,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Corpo sem diversidade"
+          "text": "Muitos, um corpo em Cristo"
         },
         {
           "id": "b",
-          "text": "Muitos, um corpo em Cristo"
+          "text": "Corpo sem diversidade"
         },
         {
           "id": "c",
           "text": "Membros sem Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "assim também é Cristo",
       "feedbackCorrect": "Nos dois textos, muitos membros formam um corpo em Cristo.",
       "feedbackWrong": {
-        "a": "Ambos afirmam muitos membros, não uniformidade.",
+        "b": "Ambos afirmam muitos membros, não uniformidade.",
         "c": "A unidade é em Cristo."
       },
       "hint": "Compare a imagem do corpo nos dois trechos.",
@@ -714,26 +714,26 @@
       "options": [
         {
           "id": "a",
-          "text": "como lhe aprouve"
+          "text": "Mas agora"
         },
         {
           "id": "b",
-          "text": "os membros"
+          "text": "como lhe aprouve"
         },
         {
           "id": "c",
-          "text": "Mas agora"
+          "text": "os membros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como lhe aprouve",
       "feedbackCorrect": "O lugar de cada um vem do prazer de Deus, não da rivalidade.",
       "feedbackWrong": {
-        "b": "\"Os membros\" são o objeto; o critério é \"como lhe aprouve\".",
-        "c": "\"Mas agora\" introduz; o critério fecha o versículo."
+        "a": "\"Mas agora\" introduz; o critério fecha o versículo.",
+        "c": "\"Os membros\" são o objeto; o critério é \"como lhe aprouve\"."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Note o critério do prazer de Deus ao colocar cada membro.",
       "learningObjective": "Sustentar que Deus dispõe segundo o seu agrado.",
       "evidence": [
         "1 Coríntios 12:18"
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cada um escolhe sozinho o próprio lugar"
-        },
-        {
-          "id": "b",
           "text": "Só os dons visíveis pertencem de verdade"
         },
         {
+          "id": "b",
+          "text": "Cada um escolhe sozinho o próprio lugar"
+        },
+        {
           "id": "c",
-          "text": "Muitos membros, um corpo; Deus dispõe cada um"
+          "text": "Unidade exige que todos sejam iguais"
         },
         {
           "id": "d",
-          "text": "Unidade exige que todos sejam iguais"
+          "text": "Muitos membros, um corpo; Deus dispõe cada um"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "há muitos membros, mas um único corpo",
       "feedbackCorrect": "Diversidade e unidade: Deus colocou cada membro onde quis.",
       "feedbackWrong": {
-        "a": "Deus dispôs como lhe aprouve.",
-        "b": "Pé e orelha continuam do corpo.",
-        "d": "Se todos fossem um só membro, onde estaria o corpo?"
+        "a": "Pé e orelha continuam do corpo.",
+        "b": "Deus dispôs como lhe aprouve.",
+        "c": "Se todos fossem um só membro, onde estaria o corpo?"
       },
       "hint": "Una 12:18 e 12:20.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -850,20 +850,20 @@
         },
         {
           "id": "b",
-          "text": "dispôs"
+          "text": "misturou"
         },
         {
           "id": "c",
-          "text": "misturou"
+          "text": "dispôs"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus dispôs os membros",
       "feedbackCorrect": "Deus dispôs: colocou cada um no corpo como lhe aprouve.",
       "feedbackWrong": {
         "a": "Ele não ignorou; dispôs.",
-        "c": "O verbo do texto é \"dispôs\"."
+        "b": "O verbo do texto é \"dispôs\"."
       },
       "hint": "É o verbo cujo sujeito é Deus.",
       "learningObjective": "Lembrar o termo que carrega a soberania da cena.",
@@ -894,11 +894,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Corpos sem unidade"
+          "text": "Vários espíritos rivais"
         },
         {
           "id": "b",
-          "text": "Vários espíritos rivais"
+          "text": "Corpos sem unidade"
         },
         {
           "id": "c",
@@ -910,8 +910,8 @@
       "evidenceSpan": "em um só Espírito, todos nós fomos batizados em um corpo",
       "feedbackCorrect": "Nos dois textos, um Espírito forma um corpo.",
       "feedbackWrong": {
-        "a": "A ênfase é a unidade do corpo.",
-        "b": "Paulo insiste em um só Espírito."
+        "a": "Paulo insiste em um só Espírito.",
+        "b": "A ênfase é a unidade do corpo."
       },
       "hint": "Compare \"um\" em corpo e Espírito.",
       "learningObjective": "Ligar batismo no Espírito à unidade do corpo.",

@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "é meu"
-        },
-        {
-          "id": "b",
           "text": "pastoreia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lírios"
+        },
+        {
+          "id": "c",
+          "text": "é meu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Eu sou do meu amado, e meu amado é meu",
       "feedbackCorrect": "A mútua pertença fecha o versículo.",
       "feedbackWrong": {
-        "b": "Pastoreia descreve a ação; a pertença é outra.",
-        "c": "Lírios são o lugar do pastoreio."
+        "a": "Pastoreia descreve a ação; a pertença é outra.",
+        "b": "Lírios são o lugar do pastoreio."
       },
       "hint": "Olhe a reciprocidade no meio do versículo.",
       "learningObjective": "Identificar a mútua pertença.",
@@ -240,29 +240,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ao seu jardim"
-        },
-        {
-          "id": "b",
           "text": "Ao deserto"
         },
         {
+          "id": "b",
+          "text": "Ao seu jardim"
+        },
+        {
           "id": "c",
-          "text": "À sala do banquete"
+          "text": "À torre de Davi"
         },
         {
           "id": "d",
-          "text": "À torre de Davi"
+          "text": "À sala do banquete"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Meu amado desceu ao seu jardim",
       "feedbackCorrect": "Ele desceu ao jardim.",
       "feedbackWrong": {
-        "b": "Deserto aparece em outros capítulos.",
-        "c": "Banquete está em 2:4.",
-        "d": "Torre está em 4:4."
+        "a": "Deserto aparece em outros capítulos.",
+        "c": "Torre está em 4:4.",
+        "d": "Banquete está em 2:4."
       },
       "hint": "Leia o destino do amado.",
       "learningObjective": "Reconhecer o jardim.",
@@ -308,7 +308,7 @@
       "feedbackWrong": {
         "default": "Comece por Mas uma; a mãe fecha."
       },
-      "hint": "Siga pomba → imaculada → única.",
+      "hint": "Note a exclusividade da amada entre as outras.",
       "learningObjective": "Seguir a ordem da escolha.",
       "evidence": [
         "Cantares 6:9"
@@ -334,20 +334,20 @@
         },
         {
           "id": "b",
-          "text": "Sessenta"
+          "text": "Oitenta"
         },
         {
           "id": "c",
-          "text": "Oitenta"
+          "text": "Sessenta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Sessenta são as rainhas",
       "feedbackCorrect": "Sessenta são as rainhas.",
       "feedbackWrong": {
         "a": "O texto diz sessenta.",
-        "c": "Oitenta são as concubinas."
+        "b": "Oitenta são as concubinas."
       },
       "hint": "Veja o número das rainhas.",
       "learningObjective": "Lembrar o número das rainhas.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Escolha de uma só"
-        },
-        {
-          "id": "b",
           "text": "Igualdade de todas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Recusa de qualquer nome"
+        },
+        {
+          "id": "c",
+          "text": "Escolha de uma só"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas uma é a minha pomba",
       "feedbackCorrect": "O \"Mas uma\" marca a escolha exclusiva.",
       "feedbackWrong": {
-        "b": "Há contraste com a multidão.",
-        "c": "Há nomeação clara."
+        "a": "Há contraste com a multidão.",
+        "b": "Há nomeação clara."
       },
       "hint": "Veja a palavra Mas.",
       "learningObjective": "Ligar o contexto à escolha.",
@@ -453,24 +453,24 @@
       "options": [
         {
           "id": "a",
-          "text": "donzelas"
-        },
-        {
-          "id": "b",
           "text": "Mas uma"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "louvaram"
+        },
+        {
+          "id": "c",
+          "text": "donzelas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas uma é a minha pomba",
       "feedbackCorrect": "\"Mas uma\" marca o contraste.",
       "feedbackWrong": {
-        "a": "Donzelas a veem depois.",
-        "c": "O louvor é o resultado."
+        "b": "O louvor é o resultado.",
+        "c": "Donzelas a veem depois."
       },
       "hint": "Comece pelas primeiras palavras.",
       "learningObjective": "Tocar o marcador do contraste.",
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "As filhas já encontraram o amado"
+          "text": "Ela não sabe responder nada"
         },
         {
           "id": "b",
-          "text": "Perguntam o caminho; ela sabe o jardim e a pertença"
+          "text": "As filhas já encontraram o amado"
         },
         {
           "id": "c",
-          "text": "Ele sumiu sem destino no texto"
+          "text": "Perguntam o rumo; ela sabe o jardim"
         },
         {
           "id": "d",
-          "text": "Ela não sabe responder nada"
+          "text": "Ele sumiu sem destino no texto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Meu amado desceu ao seu jardim",
       "feedbackCorrect": "A pergunta de 6:1 recebe o jardim e a mútua pertença.",
       "feedbackWrong": {
-        "a": "Elas se oferecem a buscar.",
-        "c": "Há jardim e lírios.",
-        "d": "Ela responde em 6:2–3."
+        "a": "Ela responde em 6:2–3.",
+        "b": "Elas se oferecem a buscar.",
+        "d": "Há jardim e lírios."
       },
       "hint": "Ligue 6:1 a 6:2–3.",
       "learningObjective": "Relacionar pergunta e resposta.",
@@ -561,7 +561,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta; a escolha fecha."
       },
-      "hint": "Siga perguntar → saber → escolher.",
+      "hint": "Repare na pergunta das filhas e na única escolhida.",
       "learningObjective": "Ordenar a estrutura da cena.",
       "evidence": [
         "Cantares 6:1–9"
@@ -587,11 +587,11 @@
         },
         {
           "id": "b",
-          "text": "Gileade"
+          "text": "En-Gedi"
         },
         {
           "id": "c",
-          "text": "En-Gedi"
+          "text": "Gileade"
         }
       ],
       "correctOptionId": "a",
@@ -599,8 +599,8 @@
       "evidenceSpan": "Formosa és, querida minha, como Tirza",
       "feedbackCorrect": "Formosa como Tirza.",
       "feedbackWrong": {
-        "b": "Gileade aparece nos cabelos.",
-        "c": "En-Gedi está em outro capítulo."
+        "b": "En-Gedi está em outro capítulo.",
+        "c": "Gileade aparece nos cabelos."
       },
       "hint": "Veja a primeira comparação.",
       "learningObjective": "Lembrar a comparação com Tirza.",
@@ -630,24 +630,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Multidão sem escolha"
-        },
-        {
-          "id": "b",
           "text": "Uma noiva amada e limpa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Recusa de qualquer louvor"
+        },
+        {
+          "id": "c",
+          "text": "Multidão sem escolha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a minha imaculada",
       "feedbackCorrect": "Os dois textos falam de uma amada limpa/imaculada.",
       "feedbackWrong": {
-        "a": "Há escolha de uma.",
-        "c": "Há louvor das rainhas."
+        "b": "Há louvor das rainhas.",
+        "c": "Há escolha de uma."
       },
       "hint": "Compare imaculada e sem mancha.",
       "learningObjective": "Ligar a escolha a Efésios 5.",
@@ -706,7 +706,7 @@
       "options": [
         {
           "id": "a",
-          "text": "a única"
+          "text": "as rainhas"
         },
         {
           "id": "b",
@@ -714,16 +714,16 @@
         },
         {
           "id": "c",
-          "text": "as rainhas"
+          "text": "a única"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a única de sua mãe",
       "feedbackCorrect": "A singularidade está em \"a única de sua mãe\".",
       "feedbackWrong": {
-        "b": "Concubinas são a multidão.",
-        "c": "Rainhas são a multidão."
+        "a": "Rainhas são a multidão.",
+        "b": "Concubinas são a multidão."
       },
       "hint": "Veja como ela é descrita entre as muitas.",
       "learningObjective": "Sustentar a singularidade com o texto.",
@@ -746,19 +746,19 @@
       "options": [
         {
           "id": "a",
-          "text": "A multidão apaga o nome da amada"
+          "text": "Ela não sabe onde está o amado"
         },
         {
           "id": "b",
-          "text": "O amor evita qualquer escolha"
+          "text": "A multidão apaga o nome da amada"
         },
         {
           "id": "c",
-          "text": "Entre muitas, o amor da aliança escolhe uma e a chama perfeita"
+          "text": "Entre muitas, o amor escolhe uma só"
         },
         {
           "id": "d",
-          "text": "Ela não sabe onde está o amado"
+          "text": "O amor evita qualquer escolha"
         }
       ],
       "correctOptionId": "c",
@@ -766,9 +766,9 @@
       "evidenceSpan": "Mas uma é a minha pomba, a minha imaculada",
       "feedbackCorrect": "A multidão e o \"Mas uma\" sustentam essa leitura.",
       "feedbackWrong": {
-        "a": "Há nomeação e louvor.",
-        "b": "Há escolha explícita.",
-        "d": "Ela responde com o jardim."
+        "a": "Ela responde com o jardim.",
+        "b": "Há nomeação e louvor.",
+        "d": "Há escolha explícita."
       },
       "hint": "Una 6:8 ao Mas de 6:9.",
       "learningObjective": "Escolher a interpretação da escolha.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece pela pergunta; a escolha fecha."
       },
-      "hint": "Siga perguntar → pertencer → escolher.",
+      "hint": "Repare na pertença do jardim e na única entre muitas.",
       "learningObjective": "Ver o encadeamento da cena.",
       "evidence": [
         "Cantares 6:1–9"
@@ -884,23 +884,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Chamada pelo nome novo"
+          "text": "Esquecida sem nome"
         },
         {
           "id": "b",
-          "text": "Esquecida sem nome"
+          "text": "Chamada pelo nome novo"
         },
         {
           "id": "c",
           "text": "Misturada na multidão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a minha pomba, a minha imaculada",
       "feedbackCorrect": "Os dois textos nomeiam a amada com títulos de escolha.",
       "feedbackWrong": {
-        "b": "Há nomeação clara.",
+        "a": "Há nomeação clara.",
         "c": "Há singularidade."
       },
       "hint": "Compare a nomeação nos dois textos.",

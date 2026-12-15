@@ -197,7 +197,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nazaré"
+          "text": "sábado"
         },
         {
           "id": "b",
@@ -205,16 +205,16 @@
         },
         {
           "id": "c",
-          "text": "sábado"
+          "text": "Nazaré"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Nazaré, onde fora criado",
       "feedbackCorrect": "Nazaré é a cidade onde Jesus fora criado, antes da sinagoga.",
       "feedbackWrong": {
-        "b": "A sinagoga é o lugar da leitura, não onde ele fora criado.",
-        "c": "Sábado marca o dia da reunião, não o lugar onde ele cresceu."
+        "a": "Sábado marca o dia da reunião, não o lugar onde ele cresceu.",
+        "b": "A sinagoga é o lugar da leitura, não onde ele fora criado."
       },
       "hint": "A cidade é nomeada no início do versículo.",
       "learningObjective": "Identificar a cidade onde Jesus foi criado.",
@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pediu outro rolo para uma segunda leitura"
+          "text": "Continuou de pé até o povo deixar a sinagoga"
         },
         {
           "id": "b",
@@ -245,11 +245,11 @@
         },
         {
           "id": "c",
-          "text": "Continuou de pé até o povo deixar a sinagoga"
+          "text": "Deixou o livro aberto diante do assistente"
         },
         {
           "id": "d",
-          "text": "Deixou o livro aberto diante do assistente"
+          "text": "Pediu outro rolo para uma segunda leitura"
         }
       ],
       "correctOptionId": "b",
@@ -257,9 +257,9 @@
       "evidenceSpan": "devolveu-o ao assistente e sentou-se",
       "feedbackCorrect": "Ao fechar o livro, ele o devolve ao assistente e senta-se.",
       "feedbackWrong": {
-        "a": "Não há segundo rolo. Ele devolve o livro que acabou de ler.",
-        "c": "Ele não fica de pé. Depois de fechar o livro, senta-se.",
-        "d": "O livro não fica aberto. Ele o devolve ao assistente."
+        "a": "Ele não fica de pé. Depois de fechar o livro, senta-se.",
+        "c": "O livro não fica aberto. Ele o devolve ao assistente.",
+        "d": "Não há segundo rolo. Ele devolve o livro que acabou de ler."
       },
       "hint": "Leia o gesto que vem logo depois de fechar o livro.",
       "learningObjective": "Observar o que Jesus faz ao encerrar a leitura.",
@@ -327,24 +327,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ezequiel"
-        },
-        {
-          "id": "b",
           "text": "Isaías"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Jeremias"
+        },
+        {
+          "id": "c",
+          "text": "Ezequiel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o livro do profeta Isaías",
       "feedbackCorrect": "O livro entregue na sinagoga é o do profeta Isaías.",
       "feedbackWrong": {
-        "a": "Ezequiel não aparece. O livro é do profeta Isaías.",
-        "c": "O versículo nomeia Isaías, não Jeremias."
+        "b": "O versículo nomeia Isaías, não Jeremias.",
+        "c": "Ezequiel não aparece. O livro é do profeta Isaías."
       },
       "hint": "O nome vem logo depois da palavra profeta.",
       "learningObjective": "Lembrar qual profeta foi lido na sinagoga de Nazaré.",
@@ -375,11 +375,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedido de outro livro"
+          "text": "Promessa deixada ao futuro"
         },
         {
           "id": "b",
-          "text": "Promessa deixada ao futuro"
+          "text": "Pedido de outro livro"
         },
         {
           "id": "c",
@@ -391,8 +391,8 @@
       "evidenceSpan": "se cumpriu diante de vocês",
       "feedbackCorrect": "A Escritura se cumpriu diante de quem acabou de ouvir a leitura.",
       "feedbackWrong": {
-        "a": "Ele não pede outro livro. Fala do que se cumpriu diante dos ouvintes.",
-        "b": "Não é promessa adiada. O cumprimento ocorre diante de quem ouviu."
+        "a": "Não é promessa adiada. O cumprimento ocorre diante de quem ouviu.",
+        "b": "Ele não pede outro livro. Fala do que se cumpriu diante dos ouvintes."
       },
       "hint": "Ligue a frase final a quem acabou de escutar.",
       "learningObjective": "Ligar a declaração final aos ouvintes que acabaram de escutar a leitura.",
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "false": "A unção não está solta. Ela explica por que o Espírito está sobre ele."
       },
-      "hint": "Veja o que explica a presença do Espírito no versículo.",
+      "hint": "O porque liga a unção aos pobres, e segue libertação aos cativos.",
       "learningObjective": "Compreender que a unção explica a presença do Espírito na missão.",
       "evidence": [
         "Lucas 4:18"
@@ -450,24 +450,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pobres"
+          "text": "cegos"
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "pobres"
         },
         {
           "id": "c",
-          "text": "cegos"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque me ungiu",
       "feedbackCorrect": "Porque liga o Espírito à unção, como causa da missão.",
       "feedbackWrong": {
-        "a": "Pobres nomeia os destinatários, não o elo entre Espírito e unção.",
-        "c": "Cegos entra na lista da missão, sem marcar a causa da unção."
+        "a": "Cegos entra na lista da missão, sem marcar a causa da unção.",
+        "b": "Pobres nomeia os destinatários, não o elo entre Espírito e unção."
       },
       "hint": "Busque a palavra curta que une o Espírito à unção.",
       "learningObjective": "Reconhecer o marcador de causa entre o Espírito e a unção.",
@@ -490,28 +490,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Os pobres ficam de fora da missão anunciada"
-        },
-        {
-          "id": "b",
           "text": "A unção existe para anunciar boas-novas aos pobres"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Os pobres ungem Jesus antes da leitura"
+        },
+        {
+          "id": "c",
+          "text": "Os pobres ficam de fora da missão anunciada"
         },
         {
           "id": "d",
           "text": "A unção afasta Jesus do convívio com os pobres"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "me ungiu para evangelizar os pobres",
       "feedbackCorrect": "A unção tem alvo claro: anunciar boas-novas aos pobres.",
       "feedbackWrong": {
-        "a": "Os pobres estão dentro da missão, não fora do anúncio.",
-        "c": "Quem é ungido não são os pobres. A unção o envia até eles.",
+        "b": "Quem é ungido não são os pobres. A unção o envia até eles.",
+        "c": "Os pobres estão dentro da missão, não fora do anúncio.",
         "d": "A unção não o afasta dos pobres. Ela o envia a evangelizá-los."
       },
       "hint": "Observe para quem a unção direciona o anúncio.",
@@ -582,11 +582,11 @@
       "options": [
         {
           "id": "a",
-          "text": "esconder"
+          "text": "adiar"
         },
         {
           "id": "b",
-          "text": "adiar"
+          "text": "esconder"
         },
         {
           "id": "c",
@@ -598,8 +598,8 @@
       "evidenceSpan": "anunciar o ano aceitável do Senhor",
       "feedbackCorrect": "Anunciar apresenta o ano aceitável do Senhor como parte da missão.",
       "feedbackWrong": {
-        "a": "Esconder contraria a cena. O ano aceitável é dito em voz alta.",
-        "b": "Adiar não está no texto. O ano aceitável é trazido à leitura."
+        "a": "Adiar não está no texto. O ano aceitável é trazido à leitura.",
+        "b": "Esconder contraria a cena. O ano aceitável é dito em voz alta."
       },
       "hint": "Olhe o último verbo da leitura, antes do ano.",
       "learningObjective": "Reconhecer o verbo que traz o ano aceitável do Senhor ao anúncio.",
@@ -630,24 +630,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio após a leitura"
-        },
-        {
-          "id": "b",
           "text": "Outro livro profético"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ano aceitável do Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Silêncio após a leitura"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "anunciar o ano aceitável do Senhor",
       "feedbackCorrect": "Isaías e Lucas anunciam o mesmo ano aceitável do Senhor.",
       "feedbackWrong": {
-        "a": "O silêncio não liga os textos. O elo é o ano aceitável anunciado.",
-        "b": "O elo não é um profeta diferente. Os dois falam do ano aceitável."
+        "a": "O elo não é um profeta diferente. Os dois falam do ano aceitável.",
+        "c": "O silêncio não liga os textos. O elo é o ano aceitável anunciado."
       },
       "hint": "Compare o fecho da leitura com o que o profeta proclama.",
       "learningObjective": "Relacionar o anúncio de Lucas 4:19 ao ano aceitável em Isaías.",
@@ -746,11 +746,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus só lê Isaías, sem aplicar a Escritura à sua missão"
+          "text": "O envio aos cativos fica para um tempo distante de Nazaré"
         },
         {
           "id": "b",
-          "text": "O envio aos cativos fica para um tempo distante de Nazaré"
+          "text": "A unção envia boas-novas aos pobres e libertação aos cativos"
         },
         {
           "id": "c",
@@ -758,17 +758,17 @@
         },
         {
           "id": "d",
-          "text": "A unção envia boas-novas aos pobres e libertação aos cativos"
+          "text": "Jesus só lê Isaías, sem aplicar a Escritura à sua missão"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enviou-me para proclamar libertação aos cativos",
       "feedbackCorrect": "A unção envia boas-novas aos pobres e libertação aos cativos.",
       "feedbackWrong": {
-        "a": "Ele não fica na citação. O envio aos pobres e aos cativos integra a unção.",
-        "b": "O texto não joga a libertação para um tempo distante. O envio já está na unção.",
-        "c": "A unção não para na fala. O texto inclui libertação aos cativos."
+        "a": "O texto não joga a libertação para um tempo distante. O envio já está na unção.",
+        "c": "A unção não para na fala. O texto inclui libertação aos cativos.",
+        "d": "Ele não fica na citação. O envio aos pobres e aos cativos integra a unção."
       },
       "hint": "Veja a quem o ungido é enviado no próprio versículo.",
       "learningObjective": "Escolher a leitura da missão que o texto da unção sustenta.",
@@ -838,24 +838,24 @@
       "options": [
         {
           "id": "a",
-          "text": "repetiu"
-        },
-        {
-          "id": "b",
           "text": "encerrou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cumpriu"
+        },
+        {
+          "id": "c",
+          "text": "repetiu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esta Escritura se cumpriu",
       "feedbackCorrect": "Cumpriu diz o sentido da cena: a Escritura se realiza ali, naquele dia.",
       "feedbackWrong": {
-        "a": "Repetir não é o verbo. Ele fala do que a Escritura fez diante deles.",
-        "b": "Encerrar não cabe. Ele afirma que a Escritura se realizou ali."
+        "a": "Encerrar não cabe. Ele afirma que a Escritura se realizou ali.",
+        "c": "Repetir não é o verbo. Ele fala do que a Escritura fez diante deles."
       },
       "hint": "Observe o verbo colocado entre Escritura e os ouvintes.",
       "learningObjective": "Lembrar o termo que afirma a realização da Escritura naquele dia.",
@@ -886,23 +886,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Cura feita por sacerdote"
+          "text": "Ungido com o Espírito"
         },
         {
           "id": "b",
-          "text": "Ungido com o Espírito"
+          "text": "Cura feita por sacerdote"
         },
         {
           "id": "c",
           "text": "Missão adiada em Nazaré"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque me ungiu",
       "feedbackCorrect": "Atos afirma que Deus ungiu Jesus de Nazaré com o Espírito Santo.",
       "feedbackWrong": {
-        "a": "Nenhum texto põe a missão nas mãos de um sacerdote. O elo é a unção.",
+        "b": "Nenhum texto põe a missão nas mãos de um sacerdote. O elo é a unção.",
         "c": "A missão não aparece adiada. Atos mostra Jesus ungido e em ação."
       },
       "hint": "Veja em Atos o que Deus fez com Jesus de Nazaré.",

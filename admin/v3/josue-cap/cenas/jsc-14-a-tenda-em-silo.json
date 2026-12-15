@@ -220,7 +220,7 @@
         "b": "Tenda é o que armaram.",
         "c": "Terra estava sujeita."
       },
-      "hint": "Veja o lugar da reunião.",
+      "hint": "A congregação arma a morada, com o chão já dominado.",
       "learningObjective": "Identificar Siló.",
       "evidence": [
         "Josué 18:1"
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Serem remissos em possuir a terra"
+          "text": "Remissos em possuir"
         },
         {
           "id": "b",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pela fala de Josué."
       },
-      "hint": "Quem fala primeiro?",
+      "hint": "Josué cobra a demora de Israel em possuir a terra.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 18:3"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Exortar a possuir a terra"
-        },
-        {
-          "id": "b",
           "text": "Elogiar a demora"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Cancelar as sortes"
+        },
+        {
+          "id": "c",
+          "text": "Exortar a possuir a terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "serão remissos em ir possuir a terra",
       "feedbackCorrect": "Josué confronta a demora.",
       "feedbackWrong": {
-        "b": "Não elogia.",
-        "c": "Há ordem de mapear."
+        "a": "Não elogia.",
+        "b": "Há ordem de mapear."
       },
       "hint": "Veja a pergunta.",
       "learningObjective": "Ligar a tenda à repreensão.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
-        },
-        {
-          "id": "b",
           "text": "sete"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Senhor"
+        },
+        {
+          "id": "c",
+          "text": "para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que eu lance as sortes",
       "feedbackCorrect": "Para que introduz o propósito.",
       "feedbackWrong": {
-        "b": "Sete é o número das partes.",
-        "c": "Senhor é perante quem se lança."
+        "a": "Sete é o número das partes.",
+        "b": "Senhor é perante quem se lança."
       },
       "hint": "Procure a finalidade.",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não têm parte; o sacerdócio é a porção"
-        },
-        {
-          "id": "b",
           "text": "Recebem sete partes iguais"
         },
         {
+          "id": "b",
+          "text": "Herdam o lado oriental"
+        },
+        {
           "id": "c",
-          "text": "Ficam sem qualquer porção divina"
+          "text": "Não têm parte; o sacerdócio é a porção"
         },
         {
           "id": "d",
-          "text": "Herdam o lado oriental"
+          "text": "Ficam sem qualquer porção divina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os levitas não têm parte entre vocês, pois o sacerdócio do Senhor é a sua porção",
       "feedbackCorrect": "O Pois explica a ausência de parte territorial.",
       "feedbackWrong": {
-        "b": "Não recebem as sete partes.",
-        "c": "Têm o sacerdócio.",
-        "d": "O oriente já foi a Gad e Rúben."
+        "a": "Não recebem as sete partes.",
+        "b": "O oriente já foi a Gad e Rúben.",
+        "d": "Têm o sacerdócio."
       },
       "hint": "Leia o Pois.",
       "learningObjective": "Compreender a porção dos levitas.",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "remissos"
+          "text": "firmes"
         },
         {
           "id": "b",
-          "text": "rápidos"
+          "text": "remissos"
         },
         {
           "id": "c",
-          "text": "firmes"
+          "text": "rápidos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "serão remissos em ir possuir a terra",
       "feedbackCorrect": "Remissos.",
       "feedbackWrong": {
-        "b": "Não é rápidos.",
-        "c": "A palavra é remissos."
+        "a": "A palavra é remissos.",
+        "c": "Não é rápidos."
       },
       "hint": "Veja o adjetivo da demora.",
       "learningObjective": "Lembrar remissos.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Terra por sortes"
+          "text": "Terra sem Senhor"
         },
         {
           "id": "b",
-          "text": "Terra por compra"
+          "text": "Terra por sortes"
         },
         {
           "id": "c",
-          "text": "Terra sem Senhor"
+          "text": "Terra por compra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lance as sortes perante o Senhor",
       "feedbackCorrect": "Nos dois textos a terra se reparte por sortes.",
       "feedbackWrong": {
-        "b": "O elo são as sortes.",
-        "c": "É perante o Senhor."
+        "a": "É perante o Senhor.",
+        "c": "O elo são as sortes."
       },
       "hint": "Compare o método de partilha.",
       "learningObjective": "Ligar as sortes a Números.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "possuir"
-        },
-        {
-          "id": "b",
           "text": "remissos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "terra"
+        },
+        {
+          "id": "c",
+          "text": "possuir"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ir possuir a terra",
       "feedbackCorrect": "Possuir é o verbo da cobrança.",
       "feedbackWrong": {
-        "b": "Remissos descreve a demora; o verbo da cobrança é possuir.",
-        "c": "Terra é o objeto; o verbo é possuir."
+        "a": "Remissos descreve a demora; o verbo da cobrança é possuir.",
+        "b": "Terra é o objeto; o verbo é possuir."
       },
       "hint": "Veja o infinitivo da ordem.",
       "learningObjective": "Tocar o que sustenta a posse.",
@@ -749,15 +749,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Josué manda mapear e lançar sortes diante do Senhor"
+          "text": "Mapear e sortes perante o Senhor"
         },
         {
           "id": "b",
-          "text": "As sete tribos já concluíram a posse"
+          "text": "A tenda torna desnecessário mapear"
         },
         {
           "id": "c",
-          "text": "A tenda torna desnecessário mapear"
+          "text": "As sete tribos já concluíram a posse"
         },
         {
           "id": "d",
@@ -769,8 +769,8 @@
       "evidenceSpan": "Josué lançou as sortes em Siló, perante o SENHOR",
       "feedbackCorrect": "Tenda, mapa e sortes.",
       "feedbackWrong": {
-        "b": "Ainda há sete sem herança.",
-        "c": "Há ordem de mapear.",
+        "b": "Há ordem de mapear.",
+        "c": "Ainda há sete sem herança.",
         "d": "É perante o Senhor."
       },
       "hint": "Una Siló e sortes.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela cobrança."
       },
-      "hint": "O que Josué pergunta primeiro?",
+      "hint": "A demora em possuir leva ao mapa das tribos e às sortes perante o Senhor.",
       "learningObjective": "Encadear cobrança e sortes",
       "evidence": [
         "Josué 18:3",
@@ -888,7 +888,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Siló e a casa do Senhor"
+          "text": "Tenda abandonada"
         },
         {
           "id": "b",
@@ -896,16 +896,16 @@
         },
         {
           "id": "c",
-          "text": "Tenda abandonada"
+          "text": "Siló e a casa do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Josué lançou as sortes em Siló, perante o SENHOR",
       "feedbackCorrect": "Siló continua lugar da presença.",
       "feedbackWrong": {
-        "b": "O elo é Siló.",
-        "c": "Há presença do Senhor."
+        "a": "Há presença do Senhor.",
+        "b": "O elo é Siló."
       },
       "hint": "Pense no lugar sagrado.",
       "learningObjective": "Ligar Siló a Samuel.",

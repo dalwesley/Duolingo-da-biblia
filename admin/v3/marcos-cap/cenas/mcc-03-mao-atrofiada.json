@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para o meio"
+          "text": "Levanta-te"
         },
         {
           "id": "b",
@@ -209,7 +209,7 @@
         },
         {
           "id": "c",
-          "text": "Levanta-te"
+          "text": "para o meio"
         }
       ],
       "correctOptionId": "b",
@@ -217,8 +217,8 @@
       "evidenceSpan": "disse ao homem da mão ressequida",
       "feedbackCorrect": "Jesus dirige o chamado ao homem cuja mão estava ressequida.",
       "feedbackWrong": {
-        "a": "\"Para o meio\" indica o destino do chamado, não quem foi chamado.",
-        "c": "\"Levanta-te\" é o que Jesus diz, não a quem ele chama."
+        "a": "\"Levanta-te\" é o que Jesus diz, não a quem ele chama.",
+        "c": "\"Para o meio\" indica o destino do chamado, não quem foi chamado."
       },
       "hint": "Observe a quem Jesus dirige suas palavras.",
       "learningObjective": "Reconhecer quem Jesus chama para o centro da cena.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para pedir que ele curasse outros enfermos"
-        },
-        {
-          "id": "b",
-          "text": "Para aprender como ele ensinava na sinagoga"
-        },
-        {
-          "id": "c",
           "text": "Para convidá-lo a sair da sinagoga"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Para pedir que ele curasse outros enfermos"
+        },
+        {
+          "id": "c",
           "text": "Para encontrar motivo para acusá-lo"
+        },
+        {
+          "id": "d",
+          "text": "Para aprender como ele ensinava na sinagoga"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a fim de poderem acusá-Lo",
       "feedbackCorrect": "O texto revela que eles observavam Jesus com intenção de acusá-lo.",
       "feedbackWrong": {
-        "a": "Eles não fazem um pedido de cura; observam para acusar Jesus.",
-        "b": "O versículo não apresenta interesse em aprender, mas em encontrar motivo para acusação.",
-        "c": "A intenção descrita é acusá-lo, não convidá-lo a sair."
+        "a": "A intenção descrita é acusá-lo, não convidá-lo a sair.",
+        "b": "Eles não fazem um pedido de cura; observam para acusar Jesus.",
+        "d": "O versículo não apresenta interesse em aprender, mas em encontrar motivo para acusação."
       },
       "hint": "Leia a finalidade da observação no fim do versículo.",
       "learningObjective": "Identificar a intenção dos que observavam Jesus.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "certo"
-        },
-        {
-          "id": "b",
           "text": "justo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mal"
+        },
+        {
+          "id": "c",
+          "text": "certo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fazer o bem ou fazer o mal",
       "feedbackCorrect": "Jesus apresenta o contraste entre fazer o bem e fazer o mal.",
       "feedbackWrong": {
-        "a": "A pergunta não contrapõe bem e certo, mas bem e mal.",
-        "b": "O contraste apresentado por Jesus é entre o bem e o mal."
+        "a": "O contraste apresentado por Jesus é entre o bem e o mal.",
+        "c": "A pergunta não contrapõe bem e certo, mas bem e mal."
       },
       "hint": "Lembre qual é o oposto usado por Jesus na pergunta.",
       "learningObjective": "Recordar o contraste presente na pergunta de Jesus.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sábado"
+          "text": "Mas"
         },
         {
           "id": "b",
-          "text": "perguntou"
+          "text": "sábado"
         },
         {
           "id": "c",
-          "text": "Mas"
+          "text": "perguntou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Mas eles, por sua vez, permaneceram em silêncio",
       "feedbackCorrect": "O \"Mas\" contrasta a pergunta de Jesus com o silêncio dos presentes.",
       "feedbackWrong": {
-        "a": "\"Sábado\" indica o contexto da pergunta, não a reação dos presentes.",
-        "b": "\"Perguntou\" descreve a ação de Jesus, não introduz o contraste."
+        "b": "\"Sábado\" indica o contexto da pergunta, não a reação dos presentes.",
+        "c": "\"Perguntou\" descreve a ação de Jesus, não introduz o contraste."
       },
       "hint": "Procure a palavra que vem logo depois da pergunta de Jesus.",
       "learningObjective": "Identificar o marcador de contraste entre a pergunta e a reação.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A pergunta é seguida pelo silêncio dos presentes"
-        },
-        {
-          "id": "b",
           "text": "A pergunta leva os presentes a pedir que Jesus espere"
         },
         {
+          "id": "b",
+          "text": "A pergunta encerra a discussão porque todos concordam"
+        },
+        {
           "id": "c",
-          "text": "A pergunta recebe uma resposta que defende a cura no sábado"
+          "text": "A pergunta é seguida pelo silêncio dos presentes"
         },
         {
           "id": "d",
-          "text": "A pergunta encerra a discussão porque todos concordam"
+          "text": "A pergunta recebe uma resposta que defende a cura no sábado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas eles, por sua vez, permaneceram em silêncio",
       "feedbackCorrect": "O contraste está entre a pergunta direta de Jesus e a ausência de resposta.",
       "feedbackWrong": {
-        "b": "Ninguém pede que Jesus espere; os presentes permanecem em silêncio.",
-        "c": "O texto não registra defesa da cura; registra silêncio.",
-        "d": "O silêncio não é apresentado como concordância, e a oposição continua."
+        "a": "Ninguém pede que Jesus espere; os presentes permanecem em silêncio.",
+        "b": "O silêncio não é apresentado como concordância, e a oposição continua.",
+        "d": "O texto não registra defesa da cura; registra silêncio."
       },
       "hint": "Observe o que acontece imediatamente depois da pergunta.",
       "learningObjective": "Compreender o contraste entre a pergunta de Jesus e a reação dos presentes.",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "compaixão"
+          "text": "alegria"
         },
         {
           "id": "b",
@@ -594,16 +594,16 @@
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "compaixão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "com indignação e compaixão pela dureza de coração deles",
       "feedbackCorrect": "O olhar de Jesus reúne indignação diante da dureza e compaixão pelas pessoas.",
       "feedbackWrong": {
-        "b": "Jesus não é descrito como surpreso; o versículo destaca sua indignação e compaixão.",
-        "c": "O texto não descreve alegria, mas indignação e compaixão."
+        "a": "O texto não descreve alegria, mas indignação e compaixão.",
+        "b": "Jesus não é descrito como surpreso; o versículo destaca sua indignação e compaixão."
       },
       "hint": "Leia quais sentimentos acompanham o olhar de Jesus.",
       "learningObjective": "Reconhecer a atitude de Jesus diante da dureza de coração.",
@@ -634,23 +634,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Acusar quem procura curar"
+          "text": "Fazer o bem no sábado"
         },
         {
           "id": "b",
-          "text": "Fazer o bem no sábado"
+          "text": "Acusar quem procura curar"
         },
         {
           "id": "c",
           "text": "Evitar toda ação no sábado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "É permitido, no sábado, fazer o bem ou fazer o mal?",
       "feedbackCorrect": "Os dois relatos tratam da legitimidade de fazer o bem no sábado.",
       "feedbackWrong": {
-        "a": "A ponte entre os textos é a prática do bem, não a acusação.",
+        "b": "A ponte entre os textos é a prática do bem, não a acusação.",
         "c": "Jesus questiona justamente a ideia de que o sábado impeça uma ação de cuidado."
       },
       "hint": "Compare o que Jesus ensina sobre agir no sábado.",
@@ -710,7 +710,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Estenda"
+          "text": "indignação"
         },
         {
           "id": "b",
@@ -718,7 +718,7 @@
         },
         {
           "id": "c",
-          "text": "indignação"
+          "text": "Estenda"
         }
       ],
       "correctOptionId": "b",
@@ -726,10 +726,10 @@
       "evidenceSpan": "sua mão foi restaurada, perfeitamente como a outra",
       "feedbackCorrect": "\"Como a outra\": a mão volta inteira; Jesus restaura por completo.",
       "feedbackWrong": {
-        "a": "\"Estenda\" é a ordem; a restauração completa aparece no fim do versículo.",
-        "c": "A indignação é a reação de Jesus à dureza deles, não o resultado da cura."
+        "a": "A indignação é a reação de Jesus à dureza deles, não o resultado da cura.",
+        "c": "\"Estenda\" é a ordem; a restauração completa aparece no fim do versículo."
       },
-      "hint": "Procure o fim do versículo.",
+      "hint": "A comparação com a outra mão mostra o quanto voltou.",
       "learningObjective": "Ver no texto que a restauração feita por Jesus é completa.",
       "evidence": [
         "Marcos 3:5"
@@ -754,25 +754,25 @@
         },
         {
           "id": "b",
-          "text": "O silêncio dos presentes demonstra que eles concordaram com Jesus"
+          "text": "Jesus ensina que qualquer regra pode ser descartada por conveniência"
         },
         {
           "id": "c",
-          "text": "A prática religiosa perde o sentido quando impede o bem e a misericórdia"
+          "text": "O silêncio dos presentes demonstra que eles concordaram com Jesus"
         },
         {
           "id": "d",
-          "text": "Jesus ensina que qualquer regra pode ser descartada por conveniência"
+          "text": "A prática religiosa perde o sentido quando impede o bem e a misericórdia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "É permitido, no sábado, fazer o bem ou fazer o mal?",
       "feedbackCorrect": "Jesus confronta uma observância que se torna instrumento de dureza diante da necessidade humana.",
       "feedbackWrong": {
         "a": "Jesus restaura a mão sem esperar aprovação dos observadores.",
-        "b": "O texto registra silêncio, não concordância.",
-        "d": "A cena não ensina desprezo por toda regra, mas confronta a recusa em fazer o bem."
+        "b": "A cena não ensina desprezo por toda regra, mas confronta a recusa em fazer o bem.",
+        "c": "O texto registra silêncio, não concordância."
       },
       "hint": "Relacione a pergunta de Jesus com a restauração realizada em seguida.",
       "learningObjective": "Interpretar a prioridade do bem e da misericórdia diante da dureza religiosa.",
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dureza"
-        },
-        {
-          "id": "b",
           "text": "fraqueza"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pureza"
+        },
+        {
+          "id": "c",
+          "text": "dureza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pela dureza de coração deles",
       "feedbackCorrect": "Jesus identifica no coração endurecido a resistência diante do bem que poderia ser feito.",
       "feedbackWrong": {
-        "b": "O texto não fala de fraqueza, mas de dureza de coração.",
-        "c": "Pureza seria o oposto: o texto fala da dureza de coração deles."
+        "a": "O texto não fala de fraqueza, mas de dureza de coração.",
+        "b": "Pureza seria o oposto: o texto fala da dureza de coração deles."
       },
       "hint": "Observe como o versículo descreve o interior dos presentes.",
       "learningObjective": "Reconhecer a expressão que nomeia a resistência interior dos observadores.",
@@ -889,24 +889,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A aparência acima do coração"
-        },
-        {
-          "id": "b",
           "text": "O silêncio como sinal de fé"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Misericórdia acima do ritual"
+        },
+        {
+          "id": "c",
+          "text": "A aparência acima do coração"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com indignação e compaixão pela dureza de coração deles",
       "feedbackCorrect": "A compaixão de Jesus expressa o valor da misericórdia que Oséias destaca.",
       "feedbackWrong": {
-        "a": "Os dois textos não exaltam a aparência, mas apontam para a importância da misericórdia.",
-        "b": "O silêncio dos presentes não é apresentado como sinal de fé."
+        "a": "O silêncio dos presentes não é apresentado como sinal de fé.",
+        "c": "Os dois textos não exaltam a aparência, mas apontam para a importância da misericórdia."
       },
       "hint": "Compare a atitude de Jesus com aquilo que Deus valoriza em Oséias.",
       "learningObjective": "Relacionar a compaixão demonstrada por Jesus ao chamado profético à misericórdia.",

@@ -217,7 +217,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus Cristo"
+          "text": "mundo"
         },
         {
           "id": "b",
@@ -225,16 +225,16 @@
         },
         {
           "id": "c",
-          "text": "mundo"
+          "text": "Jesus Cristo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus Cristo, o Justo",
       "feedbackCorrect": "O Advogado é Jesus Cristo.",
       "feedbackWrong": {
-        "b": "Filhinhos é o vocativo.",
-        "c": "Mundo aparece no v.2."
+        "a": "Mundo aparece no v.2.",
+        "b": "Filhinhos é o vocativo."
       },
       "hint": "Veja o nome do Advogado.",
       "learningObjective": "Identificar o Advogado.",
@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A nossa fé"
-        },
-        {
-          "id": "b",
-          "text": "Andar nas trevas"
-        },
-        {
-          "id": "c",
           "text": "Negar a carne de Jesus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Mandamentos pesados"
+        },
+        {
+          "id": "c",
+          "text": "A nossa fé"
+        },
+        {
+          "id": "d",
+          "text": "Andar nas trevas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
       "feedbackCorrect": "A fé é a vitória.",
       "feedbackWrong": {
-        "b": "Trevas quebram a comunhão.",
-        "c": "Confessar a carne é de Deus.",
-        "d": "Não são pesados."
+        "a": "Confessar a carne é de Deus.",
+        "b": "Não são pesados.",
+        "d": "Trevas quebram a comunhão."
       },
       "hint": "Leia depois dos dois-pontos.",
       "learningObjective": "Reconhecer a vitória.",
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "carne"
+          "text": "erro"
         },
         {
           "id": "b",
@@ -355,16 +355,16 @@
         },
         {
           "id": "c",
-          "text": "erro"
+          "text": "carne"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Jesus Cristo veio em carne",
       "feedbackCorrect": "A confissão é veio em carne.",
       "feedbackWrong": {
-        "b": "Treva é excluída de Deus.",
-        "c": "Erro é o espírito oposto."
+        "a": "Erro é o espírito oposto.",
+        "b": "Treva é excluída de Deus."
       },
       "hint": "Veja o fim da confissão.",
       "learningObjective": "Lembrar a confissão.",
@@ -399,11 +399,11 @@
         },
         {
           "id": "b",
-          "text": "Negar o Advogado"
+          "text": "Crer em qualquer espírito"
         },
         {
           "id": "c",
-          "text": "Crer em qualquer espírito"
+          "text": "Negar o Advogado"
         }
       ],
       "correctOptionId": "a",
@@ -411,8 +411,8 @@
       "evidenceSpan": "andarmos na luz, assim como Ele está na luz",
       "feedbackCorrect": "No arco da carta, andar na luz abre a comunhão verdadeira.",
       "feedbackWrong": {
-        "b": "Há Advogado.",
-        "c": "Devem provar os espíritos."
+        "b": "Devem provar os espíritos.",
+        "c": "Há Advogado."
       },
       "hint": "Veja a condição Se, porém.",
       "learningObjective": "Ligar o contexto à luz.",
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece com maior é."
       },
-      "hint": "A comparação fecha o versículo.",
+      "hint": "Repare nos filhinhos que já venceram os profetas falsos.",
       "learningObjective": "Seguir a ordem da comparação.",
       "evidence": [
         "1 João 4:4"
@@ -533,7 +533,7 @@
       "feedbackWrong": {
         "true": "O veredito é mentiroso."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Quem diz e não guarda recebe outro nome.",
       "learningObjective": "Ver a relação dizer-guardar.",
       "evidence": [
         "1 João 2:4"
@@ -554,24 +554,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
           "text": "sangue"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pecado"
+        },
+        {
+          "id": "c",
+          "text": "porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Se, porém, andarmos na luz",
       "feedbackCorrect": "Porém vira para a luz.",
       "feedbackWrong": {
-        "b": "Sangue é o meio da purificação.",
-        "c": "Pecado é o que é purificado."
+        "a": "Sangue é o meio da purificação.",
+        "b": "Pecado é o que é purificado."
       },
       "hint": "Procure a partícula depois de Se.",
       "learningObjective": "Tocar o contraste.",
@@ -594,19 +594,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Confessar Jesus em carne é de Deus; negar é do anticristo"
+          "text": "Confessar a carne é de Deus"
         },
         {
           "id": "b",
-          "text": "Negar a carne ainda é de Deus"
-        },
-        {
-          "id": "c",
           "text": "Confessar e negar são iguais"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Não é preciso provar espíritos"
+        },
+        {
+          "id": "d",
+          "text": "Negar a carne ainda é de Deus"
         }
       ],
       "correctOptionId": "a",
@@ -614,9 +614,9 @@
       "evidenceSpan": "todo espírito que confessa que Jesus Cristo veio em carne é de Deus",
       "feedbackCorrect": "O critério divide Deus e anticristo.",
       "feedbackWrong": {
-        "b": "Não confessar não é de Deus.",
-        "c": "Há contraste.",
-        "d": "Devem provar."
+        "b": "Há contraste.",
+        "c": "Devem provar.",
+        "d": "Não confessar não é de Deus."
       },
       "hint": "Compare os vv.2–3.",
       "learningObjective": "Compreender o critério.",
@@ -738,11 +738,11 @@
         },
         {
           "id": "b",
-          "text": "Andar nas trevas"
+          "text": "Negar a carne"
         },
         {
           "id": "c",
-          "text": "Negar a carne"
+          "text": "Andar nas trevas"
         }
       ],
       "correctOptionId": "a",
@@ -750,8 +750,8 @@
       "evidenceSpan": "deve andar assim como ele andou",
       "feedbackCorrect": "Permanecer/amar se prova em andar/obedecer.",
       "feedbackWrong": {
-        "b": "Trevas são mentira.",
-        "c": "A carne deve ser confessada."
+        "b": "A carne deve ser confessada.",
+        "c": "Trevas são mentira."
       },
       "hint": "Compare o dever prático.",
       "learningObjective": "Ligar obediência.",
@@ -778,11 +778,11 @@
         },
         {
           "id": "b",
-          "text": "fé"
+          "text": "mundo"
         },
         {
           "id": "c",
-          "text": "mundo"
+          "text": "fé"
         }
       ],
       "correctOptionId": "a",
@@ -790,8 +790,8 @@
       "evidenceSpan": "Porque todo aquele que é nascido de Deus vence o mundo",
       "feedbackCorrect": "Porque abre a causa.",
       "feedbackWrong": {
-        "b": "Fé é a vitória nomeada.",
-        "c": "Mundo é o que se vence."
+        "b": "Mundo é o que se vence.",
+        "c": "Fé é a vitória nomeada."
       },
       "hint": "É a primeira palavra.",
       "learningObjective": "Tocar o marcador.",
@@ -935,29 +935,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Comunhão na luz, obediência, filiação, discernimento e fé vencedora"
+          "text": "Vitória sem fé no Filho"
         },
         {
           "id": "b",
-          "text": "Palavras bastam sem andar na luz"
+          "text": "Luz, obediência, filhos e fé"
         },
         {
           "id": "c",
-          "text": "Negar a carne ainda é de Deus"
+          "text": "Palavras bastam sem andar na luz"
         },
         {
           "id": "d",
-          "text": "Vitória sem fé no Filho"
+          "text": "Negar a carne ainda é de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esta é a vitória que vence o mundo: a nossa fé",
       "feedbackCorrect": "Luz, Advogado, filhos, prova e fé formam o fio.",
       "feedbackWrong": {
-        "b": "Andar nas trevas é mentir.",
-        "c": "Negar marca o anticristo.",
-        "d": "A fé é a vitória."
+        "a": "A fé é a vitória.",
+        "c": "Andar nas trevas é mentir.",
+        "d": "Negar marca o anticristo."
       },
       "hint": "Una luz, Advogado e fé.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -1027,7 +1027,7 @@
       "options": [
         {
           "id": "a",
-          "text": "andar"
+          "text": "mentir"
         },
         {
           "id": "b",
@@ -1035,16 +1035,16 @@
         },
         {
           "id": "c",
-          "text": "mentir"
+          "text": "andar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "também deve andar assim como ele andou",
       "feedbackCorrect": "O verbo do dever é andar.",
       "feedbackWrong": {
-        "b": "Negar a carne é erro.",
-        "c": "Mentir descreve a falsa confissão."
+        "a": "Mentir descreve a falsa confissão.",
+        "b": "Negar a carne é erro."
       },
       "hint": "É o verbo depois de deve.",
       "learningObjective": "Lembrar o verbo do permanecer.",
@@ -1075,24 +1075,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vitória sobre o mundo"
+          "text": "Negar o Advogado"
         },
         {
           "id": "b",
-          "text": "Andar nas trevas"
+          "text": "Vitória sobre o mundo"
         },
         {
           "id": "c",
-          "text": "Negar o Advogado"
+          "text": "Andar nas trevas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vence o mundo",
       "feedbackCorrect": "Ambos celebram vitória sobre o mundo em Cristo/fé.",
       "feedbackWrong": {
-        "b": "Trevas são rejeitadas.",
-        "c": "Há Advogado."
+        "a": "Há Advogado.",
+        "c": "Trevas são rejeitadas."
       },
       "hint": "Compare a vitória.",
       "learningObjective": "Ligar a vitória.",
@@ -1119,11 +1119,11 @@
         },
         {
           "id": "b",
-          "text": "Filhinhos"
+          "text": "mundo"
         },
         {
           "id": "c",
-          "text": "mundo"
+          "text": "Filhinhos"
         }
       ],
       "correctOptionId": "a",
@@ -1131,8 +1131,8 @@
       "evidenceSpan": "este é o espírito do anticristo",
       "feedbackCorrect": "É o espírito do anticristo.",
       "feedbackWrong": {
-        "b": "Filhinhos é vocativo no v.4.",
-        "c": "Mundo é onde já está."
+        "b": "Mundo é onde já está.",
+        "c": "Filhinhos é vocativo no v.4."
       },
       "hint": "Veja o que este é.",
       "learningObjective": "Sustentar a identidade.",

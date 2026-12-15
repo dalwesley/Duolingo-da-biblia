@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "profunda tristeza"
+          "text": "perdoá-lo"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "perdoá-lo"
+          "text": "profunda tristeza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não seja consumido pela profunda tristeza",
       "feedbackCorrect": "A profunda tristeza é o perigo que o perdão e o conforto evitam.",
       "feedbackWrong": {
-        "b": "Confortá-lo é o remédio para a tristeza, não o perigo.",
-        "c": "Perdoá-lo é o que a igreja deve fazer, não o que o consumiria."
+        "a": "Perdoá-lo é o que a igreja deve fazer, não o que o consumiria.",
+        "b": "Confortá-lo é o remédio para a tristeza, não o perigo."
       },
       "hint": "Veja o que a última frase do versículo quer evitar.",
       "learningObjective": "Identificar o perigo que Paulo quer evitar.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque a falta foi pequena"
-        },
-        {
-          "id": "b",
           "text": "Para que a igreja não precise repreendê-lo"
         },
         {
+          "id": "b",
+          "text": "Porque a falta foi pequena"
+        },
+        {
           "id": "c",
-          "text": "Por amor à igreja, diante de Cristo"
+          "text": "Para mostrar a sua autoridade de apóstolo"
         },
         {
           "id": "d",
-          "text": "Para mostrar a sua autoridade de apóstolo"
+          "text": "Por amor à igreja, diante de Cristo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "foi por amor a vocês, na presença de Cristo",
       "feedbackCorrect": "Paulo perdoa por amor aos coríntios e diante de Cristo.",
       "feedbackWrong": {
-        "a": "O versículo não mede a falta: fala de amor e de Cristo.",
-        "b": "A reprimenda já foi imposta; o perdão é por amor.",
-        "d": "O motivo dito é o amor pelos irmãos, não a autoridade."
+        "a": "A reprimenda já foi imposta; o perdão é por amor.",
+        "b": "O versículo não mede a falta: fala de amor e de Cristo.",
+        "c": "O motivo dito é o amor pelos irmãos, não a autoridade."
       },
       "hint": "Leia o motivo dado depois de \"foi por\".",
       "learningObjective": "Reconhecer o motivo do perdão de Paulo.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo que a igreja deve fazer; o motivo fecha."
       },
-      "hint": "O pedido vem antes do motivo.",
+      "hint": "O perdão e o conforto impedem que a tristeza consuma o irmão.",
       "learningObjective": "Seguir a ordem do pedido de Paulo.",
       "evidence": [
         "2 Coríntios 2:7"
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "suficiente"
+          "text": "excessiva"
         },
         {
           "id": "b",
-          "text": "excessiva"
+          "text": "suficiente"
         },
         {
           "id": "c",
           "text": "necessária"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a reprimenda imposta pela maioria é suficiente",
       "feedbackCorrect": "A reprimenda da maioria é suficiente para esse indivíduo.",
       "feedbackWrong": {
-        "b": "O texto diz que a reprimenda basta, não que passou do ponto.",
+        "a": "O texto diz que a reprimenda basta, não que passou do ponto.",
         "c": "Paulo não fala em necessidade, e sim em suficiência."
       },
       "hint": "Pense em quanto a reprimenda já fez.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Perdoar fecha a porta a Satanás"
+          "text": "Perdoar mostra fraqueza do líder"
         },
         {
           "id": "b",
-          "text": "Perdoar enfraquece a disciplina"
+          "text": "Perdoar fecha a porta a Satanás"
         },
         {
           "id": "c",
-          "text": "Perdoar mostra fraqueza do líder"
+          "text": "Perdoar enfraquece a disciplina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que não sejamos derrotados por Satanás",
       "feedbackCorrect": "O perdão é também defesa contra a derrota que Satanás busca.",
       "feedbackWrong": {
-        "b": "O versículo liga o perdão a não ser derrotado por Satanás.",
-        "c": "Paulo perdoa por amor e para não ser derrotado, não por fraqueza."
+        "a": "Paulo perdoa por amor e para não ser derrotado, não por fraqueza.",
+        "c": "O versículo liga o perdão a não ser derrotado por Satanás."
       },
       "hint": "Veja o que o final do versículo quer evitar.",
       "learningObjective": "Ligar o perdão à proteção da igreja.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rogo"
-        },
-        {
-          "id": "b",
           "text": "Por isso"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "seu amor"
+        },
+        {
+          "id": "c",
+          "text": "rogo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por isso, rogo que fortaleçam",
       "feedbackCorrect": "Por isso mostra que o pedido decorre do que Paulo acabou de dizer.",
       "feedbackWrong": {
-        "a": "Rogo é o verbo do pedido, não a expressão que liga ao que veio antes.",
-        "c": "Seu amor é o que deve ser fortalecido, não o elo com a frase anterior."
+        "b": "Seu amor é o que deve ser fortalecido, não o elo com a frase anterior.",
+        "c": "Rogo é o verbo do pedido, não a expressão que liga ao que veio antes."
       },
       "hint": "Procure as palavras que abrem o versículo.",
       "learningObjective": "Identificar a expressão que marca a consequência.",
@@ -498,25 +498,25 @@
         },
         {
           "id": "b",
-          "text": "Perdoar protege a igreja de ser derrotada por Satanás"
+          "text": "Perdoar é indiferente à ação de Satanás"
         },
         {
           "id": "c",
-          "text": "Satanás só age onde há perdão fácil demais"
+          "text": "Perdoar protege a igreja de ser derrotada por Satanás"
         },
         {
           "id": "d",
-          "text": "Perdoar é indiferente à ação de Satanás"
+          "text": "Satanás só age onde há perdão fácil demais"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que não sejamos derrotados por Satanás",
       "feedbackCorrect": "Perdoar é parte da defesa da igreja contra Satanás.",
       "feedbackWrong": {
         "a": "O versículo diz o contrário: perdoa-se para não ser derrotado por Satanás.",
-        "c": "O texto liga a derrota à falta de perdão, não ao perdão.",
-        "d": "Paulo liga o perdão diretamente a não ser derrotado por ele."
+        "b": "Paulo liga o perdão diretamente a não ser derrotado por ele.",
+        "d": "O texto liga a derrota à falta de perdão, não ao perdão."
       },
       "hint": "Veja o \"para que\" que fecha o versículo.",
       "learningObjective": "Compreender a razão espiritual do perdão.",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pela tristeza; o cuidado com Satanás fecha."
       },
-      "hint": "Pense: dor, perdão, proteção.",
+      "hint": "Pense no perdão que guarda a igreja da dor compartilhada.",
       "learningObjective": "Ordenar os movimentos do trecho.",
       "evidence": [
         "2 Coríntios 2:5",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fortaleçam"
-        },
-        {
-          "id": "b",
           "text": "escondam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "reduzam"
+        },
+        {
+          "id": "c",
+          "text": "fortaleçam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fortaleçam para com ele o seu amor",
       "feedbackCorrect": "Paulo pede que a igreja fortaleça o amor por ele.",
       "feedbackWrong": {
-        "b": "O pedido é fortalecer o amor, não escondê-lo.",
-        "c": "Paulo pede o oposto: que o amor seja fortalecido."
+        "a": "O pedido é fortalecer o amor, não escondê-lo.",
+        "b": "Paulo pede o oposto: que o amor seja fortalecido."
       },
       "hint": "Veja o verbo do pedido de Paulo.",
       "learningObjective": "Lembrar o verbo que expressa a ação pedida.",
@@ -750,29 +750,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A tristeza prolongada prova o arrependimento"
+          "text": "A disciplina cumpre o papel e termina em perdão e consolo"
         },
         {
           "id": "b",
-          "text": "O perdão torna a disciplina inútil desde o início"
+          "text": "Quanto mais longa a reprimenda, melhor"
         },
         {
           "id": "c",
-          "text": "A disciplina cumpre o seu papel e deve terminar em perdão e consolo"
+          "text": "A tristeza prolongada prova o arrependimento"
         },
         {
           "id": "d",
-          "text": "Quanto mais longa a reprimenda, melhor"
+          "text": "O perdão torna a disciplina inútil desde o início"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a reprimenda imposta pela maioria é suficiente",
       "feedbackCorrect": "A reprimenda basta e deve dar lugar ao perdão e ao conforto.",
       "feedbackWrong": {
-        "a": "O texto teme a tristeza profunda e manda confortar.",
-        "b": "A reprimenda teve o seu papel; o perdão vem depois dela.",
-        "d": "Paulo diz que a da maioria já basta e que a tristeza excessiva consome."
+        "b": "Paulo diz que a da maioria já basta e que a tristeza excessiva consome.",
+        "c": "O texto teme a tristeza profunda e manda confortar.",
+        "d": "A reprimenda teve o seu papel; o perdão vem depois dela."
       },
       "hint": "Una o versículo 6 ao pedido do versículo 7.",
       "learningObjective": "Escolher a leitura que une disciplina e perdão.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece pela reprimenda; o resultado final vem por último."
       },
-      "hint": "Siga: correção, perdão, proteção.",
+      "hint": "Siga a correção que o perdão completa diante de Satanás.",
       "learningObjective": "Encadear o argumento até a proteção da igreja.",
       "evidence": [
         "2 Coríntios 2:6",
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ignoramos"
+          "text": "tememos"
         },
         {
           "id": "b",
-          "text": "aprovamos"
+          "text": "ignoramos"
         },
         {
           "id": "c",
-          "text": "tememos"
+          "text": "aprovamos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pois não ignoramos os seus desígnios",
       "feedbackCorrect": "Paulo diz que não ignoram os desígnios de Satanás.",
       "feedbackWrong": {
-        "b": "Paulo não aprova os desígnios de Satanás; ele os conhece.",
-        "c": "O versículo fala de conhecer, não de temer."
+        "a": "O versículo fala de conhecer, não de temer.",
+        "c": "Paulo não aprova os desígnios de Satanás; ele os conhece."
       },
       "hint": "Veja o verbo que fala de conhecimento.",
       "learningObjective": "Lembrar o termo que afirma a vigilância.",
@@ -890,7 +890,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ignorar o inimigo para vencê-lo"
+          "text": "Confiar só na própria força"
         },
         {
           "id": "b",
@@ -898,7 +898,7 @@
         },
         {
           "id": "c",
-          "text": "Confiar só na própria força"
+          "text": "Ignorar o inimigo para vencê-lo"
         }
       ],
       "correctOptionId": "b",
@@ -906,8 +906,8 @@
       "evidenceSpan": "Pois não ignoramos os seus desígnios",
       "feedbackCorrect": "Os dois textos mandam estar atentos ao adversário.",
       "feedbackWrong": {
-        "a": "Os dois textos pedem vigilância, não indiferença.",
-        "c": "Nenhum dos textos manda confiar em si mesmo."
+        "a": "Nenhum dos textos manda confiar em si mesmo.",
+        "c": "Os dois textos pedem vigilância, não indiferença."
       },
       "hint": "Compare a postura pedida diante do inimigo.",
       "learningObjective": "Ligar o conhecimento dos desígnios à vigilância.",

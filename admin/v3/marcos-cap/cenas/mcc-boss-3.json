@@ -221,7 +221,7 @@
       "options": [
         {
           "id": "a",
-          "text": "jumentinho"
+          "text": "aldeia"
         },
         {
           "id": "b",
@@ -229,16 +229,16 @@
         },
         {
           "id": "c",
-          "text": "aldeia"
+          "text": "jumentinho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "encontrareis preso um jumentinho",
       "feedbackCorrect": "Jesus orienta os discípulos a encontrar e trazer o jumentinho.",
       "feedbackWrong": {
-        "b": "\"Ninguém\" diz que o jumentinho nunca foi montado; o animal é o jumentinho.",
-        "c": "A aldeia é o lugar aonde os discípulos deveriam ir, não o que trariam."
+        "a": "A aldeia é o lugar aonde os discípulos deveriam ir, não o que trariam.",
+        "b": "\"Ninguém\" diz que o jumentinho nunca foi montado; o animal é o jumentinho."
       },
       "hint": "Procure o nome do animal mencionado na instrução.",
       "learningObjective": "Localizar no texto o animal escolhido para a entrada em Jerusalém.",
@@ -329,7 +329,7 @@
       "feedbackWrong": {
         "default": "A instrução começa com a chegada à aldeia, passa pelo encontro e termina com a ação."
       },
-      "hint": "Siga a ordem das instruções dadas por Jesus.",
+      "hint": "A chegada à aldeia encontra o animal; o laço se desfaz para a volta.",
       "learningObjective": "Reconhecer a sequência da orientação de Jesus aos discípulos.",
       "evidence": [
         "Marcos 11:2"
@@ -355,20 +355,20 @@
         },
         {
           "id": "b",
-          "text": "mestre"
+          "text": "próximo"
         },
         {
           "id": "c",
-          "text": "próximo"
+          "text": "mestre"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "O segundo mandamento apresentado por Jesus direciona o amor também ao próximo.",
       "feedbackWrong": {
         "a": "O termo usado neste mandamento é mais amplo do que essa relação específica.",
-        "b": "O versículo não limita o mandamento à relação com um mestre."
+        "c": "O versículo não limita o mandamento à relação com um mestre."
       },
       "hint": "Leia a quem Jesus direciona o segundo mandamento.",
       "learningObjective": "Lembrar o destinatário do amor ordenado no segundo mandamento.",
@@ -403,20 +403,20 @@
         },
         {
           "id": "b",
-          "text": "Jesus entra em Jerusalém"
+          "text": "O véu do templo se rasga"
         },
         {
           "id": "c",
-          "text": "O véu do templo se rasga"
+          "text": "Jesus entra em Jerusalém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o véu do templo rasgou-se em duas partes",
       "feedbackCorrect": "O texto registra o rasgar do véu do templo durante os acontecimentos da cruz.",
       "feedbackWrong": {
         "a": "O versículo descreve um acontecimento no templo, não uma ordem aos discípulos.",
-        "b": "A entrada em Jerusalém pertence a outro momento da narrativa."
+        "c": "A entrada em Jerusalém pertence a outro momento da narrativa."
       },
       "hint": "Observe o que acontece no templo nesse momento.",
       "learningObjective": "Identificar o acontecimento registrado no templo durante a morte de Jesus.",
@@ -439,7 +439,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jesus"
+          "text": "expirou"
         },
         {
           "id": "b",
@@ -447,7 +447,7 @@
         },
         {
           "id": "c",
-          "text": "expirou"
+          "text": "Jesus"
         }
       ],
       "correctOptionId": "b",
@@ -455,8 +455,8 @@
       "evidenceSpan": "soltando um grande brado",
       "feedbackCorrect": "Marcos registra que Jesus soltou um grande brado antes de expirar.",
       "feedbackWrong": {
-        "a": "Jesus é quem solta o brado; procure o que ele soltou.",
-        "c": "\"Expirou\" é o que acontece depois do brado."
+        "a": "\"Expirou\" é o que acontece depois do brado.",
+        "c": "Jesus é quem solta o brado; procure o que ele soltou."
       },
       "hint": "Procure a expressão que descreve o brado de Jesus.",
       "learningObjective": "Observar como Marcos descreve o momento da morte de Jesus.",
@@ -558,7 +558,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Passarão"
+          "text": "porém"
         },
         {
           "id": "b",
@@ -566,16 +566,16 @@
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "Passarão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porém as minhas palavras não passarão",
       "feedbackCorrect": "A palavra introduz o contraste entre o que passa e o que permanece.",
       "feedbackWrong": {
-        "a": "Essa palavra descreve o que acontecerá com o céu e a terra.",
-        "b": "O termo identifica aquilo que permanece, mas não marca o contraste."
+        "b": "O termo identifica aquilo que permanece, mas não marca o contraste.",
+        "c": "Essa palavra descreve o que acontecerá com o céu e a terra."
       },
       "hint": "Procure a palavra que muda a direção da afirmação.",
       "learningObjective": "Identificar o marcador de contraste em uma afirmação de Jesus.",
@@ -598,29 +598,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O amor a Deus torna desnecessário amar o próximo"
-        },
-        {
-          "id": "b",
-          "text": "O amor ao próximo substitui o amor a Deus"
-        },
-        {
-          "id": "c",
           "text": "O amor ao próximo acompanha o amor a Deus"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O amor a Deus torna desnecessário amar o próximo"
+        },
+        {
+          "id": "c",
           "text": "Os dois mandamentos tratam apenas de práticas religiosas"
+        },
+        {
+          "id": "d",
+          "text": "O amor ao próximo substitui o amor a Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E o segundo é semelhante a este",
       "feedbackCorrect": "Jesus apresenta o amor ao próximo como semelhante e ligado ao amor a Deus.",
       "feedbackWrong": {
-        "a": "O próprio Jesus inclui o amor ao próximo entre os mandamentos centrais.",
-        "b": "Jesus não substitui o primeiro mandamento; apresenta um segundo semelhante a ele.",
-        "d": "Os mandamentos tratam do amor a Deus e ao próximo, não apenas de ritos."
+        "b": "O próprio Jesus inclui o amor ao próximo entre os mandamentos centrais.",
+        "c": "Os mandamentos tratam do amor a Deus e ao próximo, não apenas de ritos.",
+        "d": "Jesus não substitui o primeiro mandamento; apresenta um segundo semelhante a ele."
       },
       "hint": "Observe como Jesus introduz o segundo mandamento em relação ao primeiro.",
       "learningObjective": "Compreender a relação entre o amor a Deus e o amor ao próximo.",
@@ -688,24 +688,24 @@
       "options": [
         {
           "id": "a",
-          "text": "reino"
-        },
-        {
-          "id": "b",
           "text": "momento"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "caminho"
+        },
+        {
+          "id": "c",
+          "text": "reino"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vocês não sabem quando será o momento",
       "feedbackCorrect": "A incerteza sobre o momento é a razão apresentada para permanecerem alertas.",
       "feedbackWrong": {
-        "a": "O termo usado por Jesus nesse trecho é relacionado ao tempo.",
-        "c": "O versículo fala de quando o acontecimento ocorrerá, não de um caminho."
+        "b": "O versículo fala de quando o acontecimento ocorrerá, não de um caminho.",
+        "c": "O termo usado por Jesus nesse trecho é relacionado ao tempo."
       },
       "hint": "Leia o final da orientação de Jesus.",
       "learningObjective": "Identificar a razão temporal apresentada para a vigilância.",
@@ -736,24 +736,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A entrada do Rei em Jerusalém"
+          "text": "Amor total a Deus"
         },
         {
           "id": "b",
-          "text": "A vigilância diante da hora"
+          "text": "A entrada do Rei em Jerusalém"
         },
         {
           "id": "c",
-          "text": "Amor total a Deus"
+          "text": "A vigilância diante da hora"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Amarás o Senhor, teu Deus, com todo o teu coração",
       "feedbackCorrect": "Jesus retoma o chamado de Deuteronômio para amar a Deus com todo o ser.",
       "feedbackWrong": {
-        "a": "A entrada em Jerusalém não é o tema compartilhado pelos dois textos.",
-        "b": "A vigilância aparece em outro ensino de Marcos, não nesse mandamento."
+        "b": "A entrada em Jerusalém não é o tema compartilhado pelos dois textos.",
+        "c": "A vigilância aparece em outro ensino de Marcos, não nesse mandamento."
       },
       "hint": "Compare o mandamento citado por Jesus com o texto da Lei.",
       "learningObjective": "Relacionar o ensino de Jesus ao mandamento apresentado em Deuteronômio.",
@@ -777,24 +777,24 @@
       "options": [
         {
           "id": "a",
-          "text": "será o momento"
-        },
-        {
-          "id": "b",
           "text": "vocês não sabem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fiquem alertas"
+        },
+        {
+          "id": "c",
+          "text": "será o momento"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Fiquem alertas, vigiem e orem",
       "feedbackCorrect": "A orientação começa com um chamado à atenção e continua com vigiar e orar.",
       "feedbackWrong": {
-        "a": "Essa expressão explica a incerteza sobre o momento, não inicia a orientação.",
-        "b": "Essa frase apresenta a razão para a vigilância, não a ordem inicial."
+        "a": "Essa frase apresenta a razão para a vigilância, não a ordem inicial.",
+        "c": "Essa expressão explica a incerteza sobre o momento, não inicia a orientação."
       },
       "hint": "Procure o começo da sequência de orientações.",
       "learningObjective": "Identificar a ação que inicia o chamado de Jesus à vigilância.",
@@ -896,23 +896,23 @@
       "options": [
         {
           "id": "a",
-          "text": "em duas partes"
+          "text": "de cima"
         },
         {
           "id": "b",
-          "text": "de cima"
+          "text": "em duas partes"
         },
         {
           "id": "c",
           "text": "do templo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "de cima para baixo",
       "feedbackCorrect": "O relato destaca a direção do rasgo: de cima para baixo.",
       "feedbackWrong": {
-        "a": "Essa expressão informa em quantas partes o véu se rasgou.",
+        "b": "Essa expressão informa em quantas partes o véu se rasgou.",
         "c": "Essa expressão identifica o véu, mas não sua direção de rasgo."
       },
       "hint": "Procure as últimas palavras do versículo.",
@@ -936,29 +936,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A missão se limita aos discípulos que estavam à mesa"
+          "text": "A proclamação deve alcançar todos os povos e lugares"
         },
         {
           "id": "b",
-          "text": "O evangelho deve ser anunciado apenas a quem já crê"
-        },
-        {
-          "id": "c",
           "text": "A ordem se restringe à cidade onde Jesus apareceu"
         },
         {
+          "id": "c",
+          "text": "O evangelho deve ser anunciado apenas a quem já crê"
+        },
+        {
           "id": "d",
-          "text": "A proclamação deve alcançar todos os povos e lugares"
+          "text": "A missão se limita aos discípulos que estavam à mesa"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ide por todo o mundo e proclamai o evangelho a toda criatura",
       "feedbackCorrect": "A ordem de Jesus amplia a missão para todo o mundo e toda criatura.",
       "feedbackWrong": {
-        "a": "Os onze recebem a ordem, mas o alcance dela não fica restrito ao grupo.",
-        "b": "A proclamação é dirigida a toda criatura, não apenas a quem já crê.",
-        "c": "Jesus menciona todo o mundo, não apenas o lugar onde apareceu."
+        "b": "Jesus menciona todo o mundo, não apenas o lugar onde apareceu.",
+        "c": "A proclamação é dirigida a toda criatura, não apenas a quem já crê.",
+        "d": "Os onze recebem a ordem, mas o alcance dela não fica restrito ao grupo."
       },
       "hint": "Considere a amplitude das palavras usadas por Jesus.",
       "learningObjective": "Interpretar a abrangência do chamado missionário de Jesus.",
@@ -1026,24 +1026,24 @@
       "options": [
         {
           "id": "a",
-          "text": "proclamai"
-        },
-        {
-          "id": "b",
           "text": "guardem"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "escrevam"
+        },
+        {
+          "id": "c",
+          "text": "proclamai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "proclamai o evangelho a toda criatura",
       "feedbackCorrect": "Jesus ordena que o evangelho seja anunciado, não mantido em segredo.",
       "feedbackWrong": {
-        "b": "A ordem não é guardar a mensagem, mas levá-la a toda criatura.",
-        "c": "O verbo usado por Jesus indica anunciar o evangelho."
+        "a": "A ordem não é guardar a mensagem, mas levá-la a toda criatura.",
+        "b": "O verbo usado por Jesus indica anunciar o evangelho."
       },
       "hint": "Observe o verbo que expressa a missão dos discípulos.",
       "learningObjective": "Lembrar a ação central da ordem missionária de Jesus.",
@@ -1074,7 +1074,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A oração no Getsêmani"
+          "text": "A proclamação do evangelho"
         },
         {
           "id": "b",
@@ -1082,16 +1082,16 @@
         },
         {
           "id": "c",
-          "text": "A proclamação do evangelho"
+          "text": "A oração no Getsêmani"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "proclamai o evangelho a toda criatura",
       "feedbackCorrect": "Marcos registra o envio; Paulo destaca a necessidade de mensageiros para que outros ouçam.",
       "feedbackWrong": {
-        "a": "A oração de Jesus no Getsêmani não é o tema de Romanos 10:14–15.",
-        "b": "A entrada em Jerusalém não é o assunto compartilhado pelos textos."
+        "b": "A entrada em Jerusalém não é o assunto compartilhado pelos textos.",
+        "c": "A oração de Jesus no Getsêmani não é o tema de Romanos 10:14–15."
       },
       "hint": "Compare o envio de Jesus com a necessidade de mensageiros em Romanos.",
       "learningObjective": "Relacionar o envio dos discípulos à necessidade de anunciar o evangelho.",
@@ -1115,24 +1115,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Tu queres"
-        },
-        {
-          "id": "b",
           "text": "afasta de mim"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tudo é possível"
+        },
+        {
+          "id": "c",
+          "text": "Tu queres"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não seja o que eu quero, mas o que Tu queres",
       "feedbackCorrect": "Jesus conclui seu pedido submetendo sua vontade à vontade do Pai.",
       "feedbackWrong": {
-        "b": "Esse trecho expressa o pedido de Jesus, não sua submissão.",
-        "c": "Essa expressão reconhece o poder do Pai, mas não apresenta a entrega final."
+        "a": "Esse trecho expressa o pedido de Jesus, não sua submissão.",
+        "b": "Essa expressão reconhece o poder do Pai, mas não apresenta a entrega final."
       },
       "hint": "Observe como Jesus conclui a oração depois de apresentar seu pedido.",
       "learningObjective": "Identificar no texto a expressão que revela a submissão de Jesus ao Pai.",

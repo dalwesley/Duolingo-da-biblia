@@ -225,24 +225,24 @@
       "options": [
         {
           "id": "a",
-          "text": "se aproxima"
-        },
-        {
-          "id": "b",
           "text": "pão da vida"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "jamais terá"
+        },
+        {
+          "id": "c",
+          "text": "se aproxima"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu sou o pão da vida",
       "feedbackCorrect": "Jesus se nomeia assim: ele é o pão da vida para quem vem e crê.",
       "feedbackWrong": {
-        "a": "\"Se aproxima\" diz o que a pessoa faz, não o que Jesus diz que é.",
-        "c": "\"Jamais terá\" fala da sede de quem crê; não é o nome que ele usa."
+        "b": "\"Jamais terá\" fala da sede de quem crê; não é o nome que ele usa.",
+        "c": "\"Se aproxima\" diz o que a pessoa faz, não o que Jesus diz que é."
       },
       "hint": "Toque o nome que Jesus dá a si no começo da fala.",
       "learningObjective": "Observar o nome com que Jesus se apresenta em João 6:35.",
@@ -265,11 +265,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Da chuva que cai sobre a cidade"
+          "text": "Do interior de quem crê em Jesus"
         },
         {
           "id": "b",
-          "text": "Do poço de onde o povo bebia"
+          "text": "Da chuva que cai sobre a cidade"
         },
         {
           "id": "c",
@@ -277,19 +277,19 @@
         },
         {
           "id": "d",
-          "text": "Do interior de quem crê em Jesus"
+          "text": "Do poço de onde o povo bebia"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "do seu interior brotarão rios de água viva",
       "feedbackCorrect": "A água viva brota do interior de quem crê, não de um lugar de fora.",
       "feedbackWrong": {
-        "a": "O texto não fala de chuva. A água brota de quem crê em Jesus.",
-        "b": "Não há poço neste versículo. A fonte é o interior de quem crê.",
-        "c": "A festa é o cenário; o texto diz que a água brota do interior."
+        "b": "O texto não fala de chuva. A água brota de quem crê em Jesus.",
+        "c": "A festa é o cenário; o texto diz que a água brota do interior.",
+        "d": "Não há poço neste versículo. A fonte é o interior de quem crê."
       },
-      "hint": "Leia de onde o versículo diz que os rios brotam.",
+      "hint": "A frase apoia a imagem numa citação da Escritura.",
       "learningObjective": "Observar de onde brotam os rios de água viva.",
       "evidence": [
         "João 7:38"
@@ -355,24 +355,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Siloé"
-        },
-        {
-          "id": "b",
           "text": "Jordão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Betesda"
+        },
+        {
+          "id": "c",
+          "text": "Siloé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "lava-te no tanque de Siloé",
       "feedbackCorrect": "Jesus manda lavar-se no tanque de Siloé. Ele foi, lavou-se e voltou a ver.",
       "feedbackWrong": {
-        "b": "O Jordão não aparece nesta ordem. O tanque nomeado é Siloé.",
-        "c": "Betesda é outro tanque. Aqui o nome dito por Jesus é Siloé."
+        "a": "O Jordão não aparece nesta ordem. O tanque nomeado é Siloé.",
+        "b": "Betesda é outro tanque. Aqui o nome dito por Jesus é Siloé."
       },
       "hint": "Leia o nome do tanque na ordem de Jesus.",
       "learningObjective": "Lembrar o tanque em que Jesus manda o cego lavar-se.",
@@ -403,23 +403,23 @@
       "options": [
         {
           "id": "a",
-          "text": "As ovelhas protegem o Pastor"
+          "text": "A vida dada pelas ovelhas"
         },
         {
           "id": "b",
-          "text": "A vida dada pelas ovelhas"
+          "text": "As ovelhas protegem o Pastor"
         },
         {
           "id": "c",
           "text": "O Pastor foge do lobo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "entrega a sua vida pelas ovelhas",
       "feedbackCorrect": "O versículo liga o Pastor às ovelhas por uma vida que ele entrega.",
       "feedbackWrong": {
-        "a": "As ovelhas não protegem o Pastor. Ele é quem entrega a vida por elas.",
+        "b": "As ovelhas não protegem o Pastor. Ele é quem entrega a vida por elas.",
         "c": "Quem foge é o mercenário, no versículo seguinte. Aqui o Pastor entrega a vida."
       },
       "hint": "Veja o que o versículo diz que o Pastor faz.",
@@ -562,7 +562,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "lobo"
         },
         {
           "id": "b",
@@ -570,16 +570,16 @@
         },
         {
           "id": "c",
-          "text": "lobo"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Mas o mercenário",
       "feedbackCorrect": "\"Mas\" vira a cena: depois do Pastor que entrega a vida, entra quem foge.",
       "feedbackWrong": {
-        "b": "\"Mercenário\" é a pessoa do contraste, não a palavra que o abre.",
-        "c": "\"Lobo\" é o perigo que chega, não a virada em relação ao Pastor."
+        "a": "\"Lobo\" é o perigo que chega, não a virada em relação ao Pastor.",
+        "b": "\"Mercenário\" é a pessoa do contraste, não a palavra que o abre."
       },
       "hint": "A primeira palavra do versículo marca a virada.",
       "learningObjective": "Reconhecer a palavra que contrapõe o mercenário ao Pastor.",
@@ -602,29 +602,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele foge porque não se importa com elas"
+          "text": "Ele foge porque o Pastor mandou sair"
         },
         {
           "id": "b",
-          "text": "Ele foge porque as ovelhas o rejeitam"
-        },
-        {
-          "id": "c",
           "text": "Ele foge porque já entregou a vida"
         },
         {
+          "id": "c",
+          "text": "Ele foge porque as ovelhas o rejeitam"
+        },
+        {
           "id": "d",
-          "text": "Ele foge porque o Pastor mandou sair"
+          "text": "Ele foge porque não se importa com elas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não se preocupa com as ovelhas",
       "feedbackCorrect": "Ele foge porque é mercenário e não se preocupa com as ovelhas.",
       "feedbackWrong": {
-        "b": "O texto não diz que as ovelhas o rejeitam. O problema é o cuidado que falta.",
-        "c": "Quem entrega a vida é o Pastor. O mercenário foge justamente por não fazer isso.",
-        "d": "O Pastor não manda o mercenário sair. Ele foge por conta própria."
+        "a": "O Pastor não manda o mercenário sair. Ele foge por conta própria.",
+        "b": "Quem entrega a vida é o Pastor. O mercenário foge justamente por não fazer isso.",
+        "c": "O texto não diz que as ovelhas o rejeitam. O problema é o cuidado que falta."
       },
       "hint": "Veja o que o versículo diz sobre o cuidado dele.",
       "learningObjective": "Relacionar a fuga do mercenário à falta de cuidado com as ovelhas.",
@@ -692,26 +692,26 @@
       "options": [
         {
           "id": "a",
-          "text": "enviado"
+          "text": "glorificado"
         },
         {
           "id": "b",
-          "text": "glorificado"
+          "text": "enviado"
         },
         {
           "id": "c",
           "text": "condenado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ainda não havia sido glorificado",
       "feedbackCorrect": "O Espírito ainda não fora dado porque Jesus ainda não havia sido glorificado.",
       "feedbackWrong": {
-        "a": "O texto não diz que ele ainda não fora enviado. O que faltava era ser glorificado.",
+        "b": "O texto não diz que ele ainda não fora enviado. O que faltava era ser glorificado.",
         "c": "Não é condenação. O versículo fala do que ainda não tinha acontecido: ser glorificado."
       },
-      "hint": "Veja o que ainda não tinha acontecido com Jesus.",
+      "hint": "A causa do Espírito ainda não dado está na última oração.",
       "learningObjective": "Compreender por que o Espírito ainda não tinha sido dado.",
       "evidence": [
         "João 7:39"
@@ -740,24 +740,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O dia de trabalho acabou"
-        },
-        {
-          "id": "b",
           "text": "Jesus é a luz"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A cegueira é um castigo"
+        },
+        {
+          "id": "c",
+          "text": "O dia de trabalho acabou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sou a luz do mundo",
       "feedbackCorrect": "Nos dois lugares Jesus diz o mesmo de si: ele é a luz do mundo.",
       "feedbackWrong": {
-        "a": "João 9:4 ainda chama a trabalhar enquanto é dia. O elo é a luz.",
-        "c": "João 9:3 recusa essa leitura. O elo dos dois versículos é o que Jesus diz ser."
+        "b": "João 9:3 recusa essa leitura. O elo dos dois versículos é o que Jesus diz ser.",
+        "c": "João 9:4 ainda chama a trabalhar enquanto é dia. O elo é a luz."
       },
       "hint": "Compare o que os dois textos dizem de Jesus.",
       "learningObjective": "Relacionar a luz em João 9:5 com o que Jesus já dissera.",
@@ -781,24 +781,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para"
-        },
-        {
-          "id": "b",
           "text": "desci"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "enviou"
+        },
+        {
+          "id": "c",
+          "text": "para"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não para fazer a minha própria vontade",
       "feedbackCorrect": "\"Para\" introduz o objetivo: não a vontade dele, mas a de quem o enviou.",
       "feedbackWrong": {
-        "b": "\"Desci\" é o que ele fez, não a palavra que diz com que fim.",
-        "c": "\"Enviou\" diz quem o mandou, não o objetivo da descida."
+        "a": "\"Desci\" é o que ele fez, não a palavra que diz com que fim.",
+        "b": "\"Enviou\" diz quem o mandou, não o objetivo da descida."
       },
       "hint": "Olhe a palavra curta antes do que ele veio fazer.",
       "learningObjective": "Reconhecer a palavra que marca o propósito da descida de Jesus.",
@@ -900,24 +900,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém"
+          "text": "mandamento"
         },
         {
           "id": "b",
-          "text": "espontaneamente"
+          "text": "Ninguém"
         },
         {
           "id": "c",
-          "text": "mandamento"
+          "text": "espontaneamente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu espontaneamente a dou de mim mesmo",
       "feedbackCorrect": "Ninguém toma a vida dele. Ele a dá espontaneamente, por decisão própria.",
       "feedbackWrong": {
-        "a": "\"Ninguém\" diz que a vida não lhe é tomada; o modo da entrega é outra palavra.",
-        "c": "\"Mandamento\" é o que ele recebeu do Pai, não o modo livre da entrega."
+        "a": "\"Mandamento\" é o que ele recebeu do Pai, não o modo livre da entrega.",
+        "b": "\"Ninguém\" diz que a vida não lhe é tomada; o modo da entrega é outra palavra."
       },
       "hint": "Procure a palavra que diz o modo da entrega.",
       "learningObjective": "Sustentar com o texto que Jesus entrega a vida por decisão própria.",
@@ -940,28 +940,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Livre é apenas não ter um dono humano"
-        },
-        {
-          "id": "b",
           "text": "Só fica livre quem o Filho liberta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A família de Abraão já torna a pessoa livre"
+        },
+        {
+          "id": "c",
+          "text": "Livre é apenas não ter um dono humano"
         },
         {
           "id": "d",
           "text": "Ninguém foi escravo, então já é livre"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Se, pois, o Filho vos libertar, de fato sereis livres",
       "feedbackCorrect": "A liberdade de fato depende do Filho. Se ele liberta, a pessoa fica livre.",
       "feedbackWrong": {
-        "a": "O texto não reduz a liberdade à ausência de um dono. Livre é quem o Filho liberta.",
-        "c": "Eles apelam a Abraão, mas Jesus não apoia essa garantia. Quem liberta é o Filho.",
+        "b": "Eles apelam a Abraão, mas Jesus não apoia essa garantia. Quem liberta é o Filho.",
+        "c": "O texto não reduz a liberdade à ausência de um dono. Livre é quem o Filho liberta.",
         "d": "Eles dizem que nunca foram escravos. Jesus fala de outra escravidão e de outro libertador."
       },
       "hint": "Veja de quem depende o \"de fato sereis livres\".",
@@ -1083,20 +1083,20 @@
         },
         {
           "id": "b",
-          "text": "Ver o Filho sem crer"
+          "text": "Vida eterna de quem crê"
         },
         {
           "id": "c",
-          "text": "Vida eterna de quem crê"
+          "text": "Ver o Filho sem crer"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tenha a vida eterna",
       "feedbackCorrect": "Nos dois textos, quem crê recebe a vida eterna, e a morte não tem a última palavra.",
       "feedbackWrong": {
         "a": "João 5:24 diz que quem crê não entra em juízo. O elo é a vida, não a condenação.",
-        "b": "João 6:40 junta ver e crer. Ver sem crer não é o que os dois textos ligam."
+        "c": "João 6:40 junta ver e crer. Ver sem crer não é o que os dois textos ligam."
       },
       "hint": "Compare o que os dois textos prometem a quem crê.",
       "learningObjective": "Ligar a vida eterna de João 6:40 ao que Jesus já dissera.",
@@ -1120,24 +1120,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o Filho"
+          "text": "livres"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "o Filho"
         },
         {
           "id": "c",
-          "text": "livres"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Filho vos libertar",
       "feedbackCorrect": "A liberdade de fato tem um autor: se o Filho libertar, serão livres.",
       "feedbackWrong": {
-        "b": "\"Pois\" só liga a frase. Quem liberta é outra palavra.",
-        "c": "\"Livres\" é o resultado, não quem realiza a libertação."
+        "a": "\"Livres\" é o resultado, não quem realiza a libertação.",
+        "c": "\"Pois\" só liga a frase. Quem liberta é outra palavra."
       },
       "hint": "Veja o sujeito do verbo que liberta.",
       "learningObjective": "Sustentar com o texto que a liberdade de fato vem do Filho.",

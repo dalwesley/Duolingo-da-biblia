@@ -217,24 +217,24 @@
       "options": [
         {
           "id": "a",
-          "text": "melhor óleo"
-        },
-        {
-          "id": "b",
           "text": "ruína de José"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vinho"
+        },
+        {
+          "id": "c",
+          "text": "melhor óleo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não se afligem com a ruína de José",
       "feedbackCorrect": "Não se afligem com a ruína de José.",
       "feedbackWrong": {
-        "a": "O óleo é o luxo; a indiferença é por José.",
-        "c": "O vinho marca o banquete, não a dor ignorada."
+        "b": "O vinho marca o banquete, não a dor ignorada.",
+        "c": "O óleo é o luxo; a indiferença é por José."
       },
       "hint": "Procure o nome no fim do versículo.",
       "learningObjective": "Identificar a indiferença por José.",
@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Um prumo"
-        },
-        {
-          "id": "b",
           "text": "Um celeiro aberto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Uma festa"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Uma cama de marfim"
+        },
+        {
+          "id": "d",
+          "text": "Um prumo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "colocarei o prumo no meio do meu povo de Israel",
       "feedbackCorrect": "Colocará o prumo e jamais passará por ele.",
       "feedbackWrong": {
-        "b": "Celeiros aparecem no capítulo 8.",
-        "c": "Festas não são o objeto desta visão.",
-        "d": "Camas de marfim aparecem no capítulo 6."
+        "a": "Celeiros aparecem no capítulo 8.",
+        "b": "Festas não são o objeto desta visão.",
+        "c": "Camas de marfim aparecem no capítulo 6."
       },
       "hint": "Veja a resposta de Amós e a decisão do Senhor.",
       "learningObjective": "Observar a visão do prumo.",
@@ -347,11 +347,11 @@
       "options": [
         {
           "id": "a",
-          "text": "prumo"
+          "text": "fortaleza"
         },
         {
           "id": "b",
-          "text": "fortaleza"
+          "text": "prumo"
         },
         {
           "id": "c",
@@ -363,8 +363,8 @@
       "evidenceSpan": "levantarei a tenda caída de Davi",
       "feedbackCorrect": "Levantará a tenda caída de Davi.",
       "feedbackWrong": {
-        "a": "O prumo é da visão do capítulo 7.",
-        "b": "Não é uma fortaleza; é a tenda de Davi."
+        "a": "Não é uma fortaleza; é a tenda de Davi.",
+        "b": "O prumo é da visão do capítulo 7."
       },
       "hint": "É o objeto de \"levantarei\".",
       "learningObjective": "Lembrar a promessa da tenda.",
@@ -399,11 +399,11 @@
         },
         {
           "id": "b",
-          "text": "Vida sem buscar o Senhor"
+          "text": "Betel como fonte de vida"
         },
         {
           "id": "c",
-          "text": "Betel como fonte de vida"
+          "text": "Vida sem buscar o Senhor"
         }
       ],
       "correctOptionId": "a",
@@ -411,8 +411,8 @@
       "evidenceSpan": "Busquem-me e terão vida",
       "feedbackCorrect": "Buscar o Senhor é o caminho da vida nesta etapa.",
       "feedbackWrong": {
-        "b": "A vida está ligada a buscá-lo.",
-        "c": "5:5 proíbe buscar Betel."
+        "b": "5:5 proíbe buscar Betel.",
+        "c": "A vida está ligada a buscá-lo."
       },
       "hint": "Ligue o convite à vida prometida.",
       "learningObjective": "Ligar busca e vida.",
@@ -554,26 +554,26 @@
       "options": [
         {
           "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
           "text": "Então"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Senhor"
+        },
+        {
+          "id": "c",
+          "text": "disse"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, o Senhor se arrependeu disso",
       "feedbackCorrect": "\"Então\" introduz o arrependimento do Senhor.",
       "feedbackWrong": {
-        "a": "\"Disse\" fecha a frase.",
-        "c": "\"Senhor\" é quem se arrepende, não o marcador."
+        "b": "\"Senhor\" é quem se arrepende, não o marcador.",
+        "c": "\"Disse\" fecha a frase."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Olhe a palavra que une o clamor de Amós ao recuo do Senhor.",
       "learningObjective": "Reconhecer o marcador de sequência.",
       "evidence": [
         "Amós 7:3"
@@ -594,29 +594,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A vida não depende de buscar o bem"
-        },
-        {
-          "id": "b",
-          "text": "Bastava ir a Betel para achar vida"
-        },
-        {
-          "id": "c",
           "text": "Buscar o Senhor é buscar o bem para viver"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O mal pode ser buscado sem consequência"
+        },
+        {
+          "id": "c",
+          "text": "Bastava ir a Betel para achar vida"
+        },
+        {
+          "id": "d",
+          "text": "A vida não depende de buscar o bem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Busquem o bem e não o mal, para que vivam",
       "feedbackCorrect": "Buscar o Senhor se traduz em buscar o bem para viver.",
       "feedbackWrong": {
-        "a": "5:14 liga o bem à vida.",
-        "b": "5:5 proíbe Betel.",
-        "d": "O chamado é a odiar o mal."
+        "b": "O chamado é a odiar o mal.",
+        "c": "5:5 proíbe Betel.",
+        "d": "5:14 liga o bem à vida."
       },
       "hint": "Una 5:4 e 5:14.",
       "learningObjective": "Relacionar busca do Senhor e busca do bem.",
@@ -684,7 +684,7 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "por acaso"
         },
         {
           "id": "b",
@@ -692,16 +692,16 @@
         },
         {
           "id": "c",
-          "text": "por acaso"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que vivam",
       "feedbackCorrect": "\"Para que\" introduz o propósito: viver.",
       "feedbackWrong": {
-        "b": "\"Sem que\" não é o texto.",
-        "c": "\"Por acaso\" não marca propósito."
+        "a": "\"Por acaso\" não marca propósito.",
+        "b": "\"Sem que\" não é o texto."
       },
       "hint": "São as duas palavras antes de \"vivam\".",
       "learningObjective": "Lembrar o marcador de propósito.",
@@ -736,20 +736,20 @@
         },
         {
           "id": "b",
-          "text": "Buscar o Senhor enquanto há tempo"
+          "text": "Vida sem retorno a Deus"
         },
         {
           "id": "c",
-          "text": "Vida sem retorno a Deus"
+          "text": "Buscar o Senhor enquanto há tempo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Busquem-me e terão vida",
       "feedbackCorrect": "Nos dois textos, buscar o Senhor enquanto há tempo traz vida.",
       "feedbackWrong": {
         "a": "Amós proíbe esses santuários.",
-        "c": "Os textos ligam busca e vida."
+        "b": "Os textos ligam busca e vida."
       },
       "hint": "Compare o chamado a buscar o Senhor.",
       "learningObjective": "Relacionar o convite de Amós a Isaías.",
@@ -773,11 +773,11 @@
       "options": [
         {
           "id": "a",
-          "text": "taças"
+          "text": "óleo"
         },
         {
           "id": "b",
-          "text": "óleo"
+          "text": "taças"
         },
         {
           "id": "c",
@@ -789,10 +789,10 @@
       "evidenceSpan": "mas não se afligem com a ruína de José",
       "feedbackCorrect": "\"Mas\" introduz a indiferença pela ruína.",
       "feedbackWrong": {
-        "a": "\"Taças\" fazem parte do banquete.",
-        "b": "\"Óleo\" descreve o luxo, não o contraste."
+        "a": "\"Óleo\" descreve o luxo, não o contraste.",
+        "b": "\"Taças\" fazem parte do banquete."
       },
-      "hint": "É a palavra curta antes de \"não se afligem\".",
+      "hint": "Olhe o que opõe as taças de vinho à dor da casa de José.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Amós 6:6"
@@ -836,7 +836,7 @@
       "feedbackWrong": {
         "default": "Pedido primeiro; \"não acontecerá\" fecha."
       },
-      "hint": "A intercessão vem antes do arrependimento.",
+      "hint": "Amós pede perdão por Jacó, e o Senhor suspende o juízo.",
       "learningObjective": "Compreender causa e resultado da intercessão.",
       "evidence": [
         "Amós 7:2–3"
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "palavras"
+          "text": "pão"
         },
         {
           "id": "c",
-          "text": "pão"
+          "text": "palavras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas de ouvir as palavras do Senhor",
       "feedbackCorrect": "A fome é de ouvir as palavras do Senhor.",
       "feedbackWrong": {
         "a": "\"Água\" também é negada.",
-        "c": "\"Pão\" é o que a fome não é."
+        "b": "\"Pão\" é o que a fome não é."
       },
       "hint": "Procure o substantivo no fim do contraste.",
       "learningObjective": "Sustentar a fome da palavra com o texto.",
@@ -932,11 +932,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A fome anunciada é só falta de pão"
+          "text": "A tenda de Davi permanece caída"
         },
         {
           "id": "b",
-          "text": "Buscar o Senhor é amar o bem; no fim, ele restaura"
+          "text": "Buscar o Senhor é amar o bem; ele restaura"
         },
         {
           "id": "c",
@@ -944,7 +944,7 @@
         },
         {
           "id": "d",
-          "text": "A tenda de Davi permanece caída"
+          "text": "A fome anunciada é só falta de pão"
         }
       ],
       "correctOptionId": "b",
@@ -952,9 +952,9 @@
       "evidenceSpan": "Busquem-me e terão vida",
       "feedbackCorrect": "Buscar o Senhor é amar o bem; no fim, ele restaura.",
       "feedbackWrong": {
-        "a": "8:11 fala de ouvir a palavra.",
+        "a": "9:11 promete levantá-la.",
         "c": "5:5 proíbe Betel.",
-        "d": "9:11 promete levantá-la."
+        "d": "8:11 fala de ouvir a palavra."
       },
       "hint": "Una convite, juízo e restauração.",
       "learningObjective": "Escolher a interpretação da etapa.",
@@ -1000,7 +1000,7 @@
       "feedbackWrong": {
         "default": "Siga: Amós 5, Isaías 55 e Atos 15."
       },
-      "hint": "Parta de Amós e avance.",
+      "hint": "Siga o convite a buscar o Senhor rumo à vida e à tenda restaurada.",
       "learningObjective": "Ver o fio da etapa na Bíblia.",
       "evidence": [
         "Amós 5:4",
@@ -1015,36 +1015,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Amós 7:8, o que o Senhor colocará no meio do seu povo?",
-      "prompt": "Em Amós 7:8, o que o Senhor colocará no meio do seu povo?",
-      "cue": "Em Amós 7:8, o que o Senhor colocará no meio do seu povo?",
+      "question": "Em Amós 7:8, que verbo diz a ação do Senhor com o prumo?",
+      "prompt": "Em Amós 7:8, que verbo diz a ação do Senhor com o prumo?",
+      "cue": "Em Amós 7:8, que verbo diz a ação do Senhor com o prumo?",
       "verseRef": "Amós 7:8",
       "passageText": "E o Senhor me perguntou: O que você vê, Amós? Eu respondi: Um prumo. Então o Senhor disse: Eis que colocarei o prumo no meio do meu povo de Israel, e jamais passarei por ele.",
-      "template": "E o Senhor me perguntou: O que você vê, Amós? Eu respondi: Um ___. Então o Senhor disse: Eis que colocarei o prumo no meio do meu povo de Israel, e jamais passarei por ele.",
+      "template": "E o Senhor me perguntou: O que você vê, Amós? Eu respondi: Um prumo. Então o Senhor disse: Eis que ___ o prumo no meio do meu povo de Israel, e jamais passarei por ele.",
       "options": [
         {
           "id": "a",
-          "text": "trono"
+          "text": "esconderei"
         },
         {
           "id": "b",
-          "text": "altar"
+          "text": "retirarei"
         },
         {
           "id": "c",
-          "text": "prumo"
+          "text": "colocarei"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "colocarei o prumo no meio do meu povo de Israel",
-      "feedbackCorrect": "O prumo marca o juízo que não se detém mais.",
+      "feedbackCorrect": "Colocarei: o Senhor põe o prumo no meio do povo.",
       "feedbackWrong": {
-        "a": "O trono da violência aparece no capítulo 6.",
-        "b": "Não é um altar; é o prumo."
+        "a": "Esconder não cabe; o Senhor diz colocarei.",
+        "b": "Retirar inverte o gesto; o texto diz colocarei."
       },
-      "hint": "É o objeto que Amós viu.",
-      "learningObjective": "Lembrar o termo do juízo medido.",
+      "hint": "Note o verbo com que o Senhor age sobre o prumo.",
+      "learningObjective": "Reconhecer o verbo com que o Senhor aplica o prumo.",
       "evidence": [
         "Amós 7:8"
       ]
@@ -1076,11 +1076,11 @@
         },
         {
           "id": "b",
-          "text": "Tenda caída sem cumprimento"
+          "text": "Promessa só para Edom"
         },
         {
           "id": "c",
-          "text": "Promessa só para Edom"
+          "text": "Tenda caída sem cumprimento"
         }
       ],
       "correctOptionId": "a",
@@ -1088,8 +1088,8 @@
       "evidenceSpan": "levantarei a tenda caída de Davi",
       "feedbackCorrect": "Tiago cita Amós: a tenda de Davi se levanta para as nações.",
       "feedbackWrong": {
-        "b": "Atos trata como cumprimento em curso.",
-        "c": "A promessa alcança as nações."
+        "b": "A promessa alcança as nações.",
+        "c": "Atos trata como cumprimento em curso."
       },
       "hint": "Veja como o NT lê esta promessa.",
       "learningObjective": "Ligar a tenda de Davi à leitura de Atos.",
@@ -1113,24 +1113,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
           "text": "arrancados"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "terra"
+        },
+        {
+          "id": "c",
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não serão mais arrancados dela",
       "feedbackCorrect": "Plantados na terra, não serão mais arrancados.",
       "feedbackWrong": {
-        "a": "\"Deus\" fala; o verbo da segurança é outro.",
-        "c": "\"Terra\" é o lugar; a segurança está em não serem arrancados."
+        "b": "\"Terra\" é o lugar; a segurança está em não serem arrancados.",
+        "c": "\"Deus\" fala; o verbo da segurança é outro."
       },
       "hint": "Procure o verbo depois de \"não serão mais\".",
       "learningObjective": "Sustentar a segurança na terra.",

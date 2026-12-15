@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Alimentos que os discípulos foram comprar"
+          "text": "Um poço novo, maior que o de Jacó"
         },
         {
           "id": "b",
-          "text": "Água viva, se ela reconhecesse o dom"
-        },
-        {
-          "id": "c",
           "text": "Água tirada com um balde do poço"
         },
         {
+          "id": "c",
+          "text": "Água viva, se ela reconhecesse o dom"
+        },
+        {
           "id": "d",
-          "text": "Um poço novo, maior que o de Jacó"
+          "text": "Alimentos que os discípulos foram comprar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ele te daria água viva",
       "feedbackCorrect": "Jesus afirma que daria água viva a quem conhecesse o dom.",
       "feedbackWrong": {
-        "a": "Os alimentos explicam a ausência dos discípulos, não o dom.",
-        "c": "Tirar água do poço é a cena dela. Jesus fala de outra água.",
-        "d": "Jesus não promete outro poço. Ele fala em dar água viva."
+        "a": "Jesus não promete outro poço. Ele fala em dar água viva.",
+        "b": "Tirar água do poço é a cena dela. Jesus fala de outra água.",
+        "d": "Os alimentos explicam a ausência dos discípulos, não o dom."
       },
       "hint": "Leia o que ele daria se ela lhe pedisse.",
       "learningObjective": "Identificar o dom que Jesus diz que daria à mulher.",
@@ -331,23 +331,23 @@
       "options": [
         {
           "id": "a",
-          "text": "raso"
+          "text": "profundo"
         },
         {
           "id": "b",
-          "text": "profundo"
+          "text": "raso"
         },
         {
           "id": "c",
           "text": "seco"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o poço é profundo",
       "feedbackCorrect": "Ela chama o poço de profundo ao perguntar de onde viria a água.",
       "feedbackWrong": {
-        "a": "Raso não está no texto. Ela diz que o poço é profundo.",
+        "b": "Raso não está no texto. Ela diz que o poço é profundo.",
         "c": "Seco não aparece. A fala aponta um poço profundo."
       },
       "hint": "Veja o adjetivo logo depois de poço é.",
@@ -383,20 +383,20 @@
         },
         {
           "id": "b",
-          "text": "Poço mais fundo"
+          "text": "Dom ainda desconhecido"
         },
         {
           "id": "c",
-          "text": "Dom ainda desconhecido"
+          "text": "Poço mais fundo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o dom de Deus",
       "feedbackCorrect": "Jesus fala do dom de Deus, que a mulher ainda não conhece.",
       "feedbackWrong": {
         "a": "Os alimentos explicam a saída dos discípulos, não este dom.",
-        "b": "O poço fundo é a objeção dela, não o dom anunciado."
+        "c": "O poço fundo é a objeção dela, não o dom anunciado."
       },
       "hint": "Veja o que ela precisaria conhecer antes de pedir.",
       "learningObjective": "Ligar o anúncio de Jesus ao dom que a mulher ainda ignora.",
@@ -498,7 +498,7 @@
         },
         {
           "id": "b",
-          "text": "Repete o mesmo alívio para as duas bebidas"
+          "text": "Atribui a Jacó a fonte da vida eterna"
         },
         {
           "id": "c",
@@ -506,7 +506,7 @@
         },
         {
           "id": "d",
-          "text": "Atribui a Jacó a fonte da vida eterna"
+          "text": "Repete o mesmo alívio para as duas bebidas"
         }
       ],
       "correctOptionId": "a",
@@ -514,9 +514,9 @@
       "evidenceSpan": "Mas aquele que beber da água que eu lhe der",
       "feedbackCorrect": "O versículo 14 contrapõe a sede que volta à água que permanece.",
       "feedbackWrong": {
-        "b": "O texto não iguala as duas águas. Uma deixa sede; a outra, não.",
+        "b": "Jacó deu o poço. A fonte vem da água que Jesus promete.",
         "c": "A ida à cidade está no versículo 8, fora deste contraste.",
-        "d": "Jacó deu o poço. A fonte vem da água que Jesus promete."
+        "d": "O texto não iguala as duas águas. Uma deixa sede; a outra, não."
       },
       "hint": "Observe a primeira palavra do versículo 14.",
       "learningObjective": "Relacionar a água do poço com a água que Jesus promete.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nunca"
-        },
-        {
-          "id": "b",
           "text": "sempre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "logo"
+        },
+        {
+          "id": "c",
+          "text": "nunca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "nunca mais terá sede",
       "feedbackCorrect": "Quem bebe a água que Jesus dá nunca mais terá sede.",
       "feedbackWrong": {
-        "b": "Sempre inverteria a promessa. O texto fala de sede que não volta.",
-        "c": "Logo indicaria espera curta. A promessa nega nova sede."
+        "a": "Sempre inverteria a promessa. O texto fala de sede que não volta.",
+        "b": "Logo indicaria espera curta. A promessa nega nova sede."
       },
       "hint": "Olhe o advérbio colocado antes de mais terá sede.",
       "learningObjective": "Compreender o alcance da água que Jesus promete sobre a sede.",
@@ -638,11 +638,11 @@
         },
         {
           "id": "b",
-          "text": "Ausência dos discípulos"
+          "text": "Superioridade sobre Jacó"
         },
         {
           "id": "c",
-          "text": "Superioridade sobre Jacó"
+          "text": "Ausência dos discípulos"
         }
       ],
       "correctOptionId": "a",
@@ -650,8 +650,8 @@
       "evidenceSpan": "ele te daria água viva",
       "feedbackCorrect": "Isaías chama os sedentos às águas. Jesus oferece água viva.",
       "feedbackWrong": {
-        "b": "A ausência dos discípulos explica o encontro, não o elo.",
-        "c": "A comparação com Jacó está no versículo 12, não neste elo."
+        "b": "A comparação com Jacó está no versículo 12, não neste elo.",
+        "c": "A ausência dos discípulos explica o encontro, não o elo."
       },
       "hint": "Compare o que Jesus oferece com o chamado de Isaías.",
       "learningObjective": "Relacionar a água viva ao convite de Isaías a quem tem sede.",
@@ -710,7 +710,7 @@
       "options": [
         {
           "id": "a",
-          "text": "uma fonte"
+          "text": "pelo contrário"
         },
         {
           "id": "b",
@@ -718,16 +718,16 @@
         },
         {
           "id": "c",
-          "text": "pelo contrário"
+          "text": "uma fonte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "será nele uma fonte",
       "feedbackCorrect": "A água que ele dá será nele uma fonte, não apenas um gole.",
       "feedbackWrong": {
-        "b": "Terá sede diz o que acaba, não o que a água passa a ser.",
-        "c": "Pelo contrário marca a virada, não o que surge na pessoa."
+        "a": "Pelo contrário marca a virada, não o que surge na pessoa.",
+        "b": "Terá sede diz o que acaba, não o que a água passa a ser."
       },
       "hint": "Procure a imagem que jorra para a vida eterna.",
       "learningObjective": "Localizar no texto o que a água de Jesus se torna.",
@@ -750,7 +750,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A mulher já compreende a vida eterna com clareza"
+          "text": "Água viva significa a água funda do poço antigo"
         },
         {
           "id": "b",
@@ -758,11 +758,11 @@
         },
         {
           "id": "c",
-          "text": "O diálogo fica só no pedido de água do poço"
+          "text": "A mulher já compreende a vida eterna com clareza"
         },
         {
           "id": "d",
-          "text": "Água viva significa a água funda do poço antigo"
+          "text": "O diálogo fica só no pedido de água do poço"
         }
       ],
       "correctOptionId": "b",
@@ -770,9 +770,9 @@
       "evidenceSpan": "será nele uma fonte a jorrar para a vida eterna",
       "feedbackCorrect": "Jesus promete fonte que sacia. O pedido dela ainda mira o poço.",
       "feedbackWrong": {
-        "a": "Ela pede para não voltar ao poço, sem falar em vida eterna.",
-        "c": "Jesus deixa o pedido inicial e fala de água que vira fonte.",
-        "d": "Ele separa esta água, que deixa sede, da água que ele dá."
+        "a": "Ele separa esta água, que deixa sede, da água que ele dá.",
+        "c": "Ela pede para não voltar ao poço, sem falar em vida eterna.",
+        "d": "Jesus deixa o pedido inicial e fala de água que vira fonte."
       },
       "hint": "Compare a promessa de Jesus com o que a mulher pede.",
       "learningObjective": "Distinguir a promessa de Jesus da compreensão da mulher.",
@@ -841,23 +841,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fonte"
+          "text": "corrente"
         },
         {
           "id": "b",
-          "text": "corrente"
+          "text": "fonte"
         },
         {
           "id": "c",
           "text": "muralha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma fonte a jorrar",
       "feedbackCorrect": "A água se torna nele uma fonte que jorra para a vida eterna.",
       "feedbackWrong": {
-        "b": "Corrente não está na frase. O texto fala em fonte a jorrar.",
+        "a": "Corrente não está na frase. O texto fala em fonte a jorrar.",
         "c": "Muralha não aparece; a água vira fonte."
       },
       "hint": "É a imagem que fica em quem bebe e jorra sem parar.",
@@ -889,23 +889,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Rios no interior"
+          "text": "Gado junto ao poço"
         },
         {
           "id": "b",
-          "text": "Gado junto ao poço"
+          "text": "Rios no interior"
         },
         {
           "id": "c",
           "text": "Bebida pedida no poço"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será nele uma fonte a jorrar",
       "feedbackCorrect": "Nos dois textos a água viva brota dentro de quem a recebe.",
       "feedbackWrong": {
-        "b": "O gado bebeu do poço de Jacó. Não é o elo com João 7.",
+        "a": "O gado bebeu do poço de Jacó. Não é o elo com João 7.",
         "c": "O pedido de bebida abre a cena. O elo está na água interior."
       },
       "hint": "Veja em João 7 de onde a água passa a brotar.",

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "pensa"
-        },
-        {
-          "id": "b",
           "text": "cuidado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "caia"
+        },
+        {
+          "id": "c",
+          "text": "pensa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "tenha cuidado para que não caia",
       "feedbackCorrect": "O alerta é claro: cuidado para não cair.",
       "feedbackWrong": {
-        "a": "\"Pensa\" descreve a autoconfiança; o risco é cair.",
-        "b": "\"Cuidado\" é o meio; o que se evita é cair."
+        "a": "\"Cuidado\" é o meio; o que se evita é cair.",
+        "c": "\"Pensa\" descreve a autoconfiança; o risco é cair."
       },
       "hint": "Procure o verbo no fim do aviso.",
       "learningObjective": "Identificar o risco de cair.",
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Só ajuda anjos, não pessoas"
+          "text": "Afasta-se até o crente cair"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Afasta-se até o crente cair"
+          "text": "Só ajuda anjos, não pessoas"
         }
       ],
       "correctOptionId": "c",
@@ -266,8 +266,8 @@
       "feedbackCorrect": "Deus é fiel: com a tentação, proverá o livramento.",
       "feedbackWrong": {
         "a": "O texto fala de livramento juntamente com a tentação.",
-        "b": "O aviso é a \"vós\": pessoas tentadas de modo humano.",
-        "d": "Deus é fiel; não se afasta deixando o crente sozinho."
+        "b": "Deus é fiel; não se afasta deixando o crente sozinho.",
+        "d": "O aviso é a \"vós\": pessoas tentadas de modo humano."
       },
       "hint": "Leia o que se diz de Deus no meio do versículo.",
       "learningObjective": "Observar a fidelidade de Deus na tentação.",
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Coríntios 10:21, o que não se pode beber junto com o cálice do Senhor?",
-      "prompt": "Em 1 Coríntios 10:21, o que não se pode beber junto com o cálice do Senhor?",
-      "cue": "Em 1 Coríntios 10:21, o que não se pode beber junto com o cálice do Senhor?",
+      "question": "Em 1 Coríntios 10:21, o que não se pode ser nas duas mesas?",
+      "prompt": "Em 1 Coríntios 10:21, o que não se pode ser nas duas mesas?",
+      "cue": "Em 1 Coríntios 10:21, o que não se pode ser nas duas mesas?",
       "verseRef": "1 Coríntios 10:21",
       "passageText": "Vocês não podem beber o cálice do Senhor e o cálice dos demônios; não podem ser participantes da mesa do Senhor e da mesa dos demônios.",
-      "template": "Vocês não podem beber o cálice do Senhor e o cálice dos ___; não podem ser participantes da mesa do Senhor e da mesa dos demônios.",
+      "template": "Vocês não podem beber o cálice do Senhor e o cálice dos demônios; não podem ser ___ da mesa do Senhor e da mesa dos demônios.",
       "options": [
         {
           "id": "a",
-          "text": "água"
+          "text": "donos"
         },
         {
           "id": "b",
-          "text": "demônios"
+          "text": "participantes"
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "herdeiros"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "o cálice do Senhor e o cálice dos demônios",
-      "feedbackCorrect": "Não dá para beber o cálice do Senhor e o dos demônios.",
+      "feedbackCorrect": "O texto nega ser participantes das duas mesas.",
       "feedbackWrong": {
-        "a": "O texto opõe Senhor e demônios, não água.",
-        "c": "Não é sobre tipo de bebida; é sobre a mesa dos demônios."
+        "a": "Donos não é a palavra do texto.",
+        "c": "Herdeiros não está neste versículo."
       },
-      "hint": "Olhe o segundo cálice do versículo.",
+      "hint": "Note o que o texto nega além dos dois cálices.",
       "learningObjective": "Lembrar a incompatibilidade das duas mesas.",
       "evidence": [
         "1 Coríntios 10:21"
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Comunhão do sangue de Cristo"
+          "text": "Cálice sem significado"
         },
         {
           "id": "c",
-          "text": "Cálice sem significado"
+          "text": "Comunhão do sangue de Cristo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a comunhão do sangue de Cristo",
       "feedbackCorrect": "O cálice da bênção é comunhão do sangue de Cristo.",
       "feedbackWrong": {
         "a": "Todos participam do único pão (10:17).",
-        "c": "Paulo trata o cálice como comunhão real com Cristo."
+        "b": "Paulo trata o cálice como comunhão real com Cristo."
       },
       "hint": "Veja o que o cálice é chamado de ser.",
       "learningObjective": "Ligar o cálice à comunhão com Cristo.",
@@ -459,26 +459,26 @@
       "options": [
         {
           "id": "a",
-          "text": "idolatria"
+          "text": "Portanto"
         },
         {
           "id": "b",
-          "text": "Portanto"
+          "text": "idolatria"
         },
         {
           "id": "c",
           "text": "amados"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Portanto, meus amados, fujam da idolatria",
       "feedbackCorrect": "\"Portanto\" amarra a fuga ao cuidado e à fidelidade de Deus.",
       "feedbackWrong": {
-        "a": "\"Idolatria\" é o objeto da fuga, não o conector.",
+        "b": "\"Idolatria\" é o objeto da fuga, não o conector.",
         "c": "\"Amados\" é o tom; a ligação lógica é \"Portanto\"."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Note o elo entre a fuga e o alerta anterior.",
       "learningObjective": "Reconhecer o marcador de resultado.",
       "evidence": [
         "1 Coríntios 10:14"
@@ -499,28 +499,28 @@
       "options": [
         {
           "id": "a",
-          "text": "As duas mesas podem ser frequentadas no mesmo dia"
+          "text": "O ídolo anula a comunhão do cálice"
         },
         {
           "id": "b",
-          "text": "Quem comunga com Cristo não partilha a mesa dos demônios"
+          "text": "As duas mesas podem ser frequentadas no mesmo dia"
         },
         {
           "id": "c",
-          "text": "O ídolo anula a comunhão do cálice"
+          "text": "Quem comunga com Cristo não partilha a mesa dos demônios"
         },
         {
           "id": "d",
           "text": "Sacrificar aos demônios é o mesmo que ao Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não podem ser participantes da mesa do Senhor e da mesa dos demônios",
       "feedbackCorrect": "A comunhão com Cristo exclui participar da mesa dos demônios.",
       "feedbackWrong": {
-        "a": "Paulo diz que não podem ser participantes das duas mesas.",
-        "c": "O problema não é o ídolo anular Cristo; é a incompatibilidade das mesas.",
+        "a": "O problema não é o ídolo anular Cristo; é a incompatibilidade das mesas.",
+        "b": "Paulo diz que não podem ser participantes das duas mesas.",
         "d": "Sacrificam aos demônios e não a Deus."
       },
       "hint": "Compare comunhão com Cristo e participação com demônios.",
@@ -591,23 +591,23 @@
       "options": [
         {
           "id": "a",
-          "text": "gentios"
+          "text": "apóstolos"
         },
         {
           "id": "b",
-          "text": "apóstolos"
+          "text": "gentios"
         },
         {
           "id": "c",
           "text": "anjos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "as coisas que os gentios sacrificam, são sacrificadas aos demônios e não a Deus",
       "feedbackCorrect": "São os gentios que sacrificam; o destino é demônios, não Deus.",
       "feedbackWrong": {
-        "b": "O texto fala dos gentios, não dos apóstolos.",
+        "a": "O texto fala dos gentios, não dos apóstolos.",
         "c": "Não são anjos; o sujeito é os gentios."
       },
       "hint": "Olhe quem realiza o sacrifício no versículo.",
@@ -639,7 +639,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacrificar aos demônios"
+          "text": "Culto neutro aos gentios"
         },
         {
           "id": "b",
@@ -647,16 +647,16 @@
         },
         {
           "id": "c",
-          "text": "Culto neutro aos gentios"
+          "text": "Sacrificar aos demônios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "são sacrificadas aos demônios e não a Deus",
       "feedbackCorrect": "Paulo ecoa a Escritura: sacrificar a ídolos é sacrificar a demônios.",
       "feedbackWrong": {
-        "b": "Os dois textos tratam o culto idólatra como participação perigosa.",
-        "c": "Não há neutralidade: é demônios, e não a Deus."
+        "a": "Não há neutralidade: é demônios, e não a Deus.",
+        "b": "Os dois textos tratam o culto idólatra como participação perigosa."
       },
       "hint": "Compare o destino dos sacrifícios.",
       "learningObjective": "Relacionar Paulo e Deuteronômio sobre demônios.",
@@ -715,24 +715,24 @@
       "options": [
         {
           "id": "a",
-          "text": "único pão"
+          "text": "embora"
         },
         {
           "id": "b",
-          "text": "um só corpo"
+          "text": "único pão"
         },
         {
           "id": "c",
-          "text": "embora"
+          "text": "um só corpo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "somos apenas um só pão e um só corpo",
       "feedbackCorrect": "Muitos participam do único pão e formam um só corpo.",
       "feedbackWrong": {
-        "a": "\"Único pão\" é o meio da unidade; toque o que os muitos se tornam.",
-        "c": "\"Embora\" concede a multiplicidade; a unidade está em \"um só corpo\"."
+        "a": "\"Embora\" concede a multiplicidade; a unidade está em \"um só corpo\".",
+        "b": "\"Único pão\" é o meio da unidade; toque o que os muitos se tornam."
       },
       "hint": "Procure o que os muitos se tornam.",
       "learningObjective": "Sustentar a unidade pelo único pão.",
@@ -755,7 +755,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A mesa do templo é indiferente para todos"
+          "text": "Quem está firme pode brincar com ídolos"
         },
         {
           "id": "b",
@@ -763,7 +763,7 @@
         },
         {
           "id": "c",
-          "text": "Quem está firme pode brincar com ídolos"
+          "text": "A mesa do templo é indiferente para todos"
         },
         {
           "id": "d",
@@ -775,9 +775,9 @@
       "evidenceSpan": "fujam da idolatria",
       "feedbackCorrect": "Alerta, fidelidade de Deus, fuga e exclusividade da mesa: um só caminho.",
       "feedbackWrong": {
-        "a": "Sacrifícios vão aos demônios; as mesas não se misturam.",
+        "a": "Quem pensa estar em pé deve cuidar para não cair.",
         "b": "Deus é fiel e proverá o livramento.",
-        "c": "Quem pensa estar em pé deve cuidar para não cair."
+        "c": "Sacrifícios vão aos demônios; as mesas não se misturam."
       },
       "hint": "Una 10:14 e 10:21.",
       "learningObjective": "Escolher a interpretação sustentável do trecho.",

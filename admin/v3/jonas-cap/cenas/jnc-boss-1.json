@@ -217,23 +217,23 @@
       "options": [
         {
           "id": "a",
-          "text": "o Senhor"
+          "text": "o mar"
         },
         {
           "id": "b",
-          "text": "o mar"
+          "text": "o Senhor"
         },
         {
           "id": "c",
           "text": "a terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Sou hebreu e temo o Senhor",
       "feedbackCorrect": "Jonas confessa: teme o Senhor, o Deus do céu.",
       "feedbackWrong": {
-        "b": "O mar é obra de Deus; Jonas diz temer o Senhor.",
+        "a": "O mar é obra de Deus; Jonas diz temer o Senhor.",
         "c": "A terra também é obra; o temor declarado é ao Senhor."
       },
       "hint": "Leia o objeto do verbo \"temo\".",
@@ -257,28 +257,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Proclamaram jejum e se vestiram de panos de saco"
-        },
-        {
-          "id": "b",
           "text": "Expulsaram Jonas da cidade"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ignoraram a mensagem e seguiram festas"
+        },
+        {
+          "id": "c",
+          "text": "Proclamaram jejum e se vestiram de panos de saco"
         },
         {
           "id": "d",
           "text": "Pediram mais quarenta dias de prazo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Os habitantes de Nínive creram em Deus, proclamaram um jejum e se vestiram de panos de saco",
       "feedbackCorrect": "Creram, jejuaram e se vestiram de saco, do maior ao menor.",
       "feedbackWrong": {
-        "b": "O texto não fala de expulsão; fala de fé e jejum.",
-        "c": "Há resposta coletiva de fé, não de festa.",
+        "a": "O texto não fala de expulsão; fala de fé e jejum.",
+        "b": "Há resposta coletiva de fé, não de festa.",
         "d": "A mensagem é de quarenta dias; a resposta é jejum."
       },
       "hint": "Veja o que segue a fé em Deus.",
@@ -347,26 +347,26 @@
       "options": [
         {
           "id": "a",
-          "text": "SENHOR"
+          "text": "PEIXE"
         },
         {
           "id": "b",
-          "text": "peixe"
+          "text": "NAVIO"
         },
         {
           "id": "c",
-          "text": "navio"
+          "text": "SENHOR"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ao SENHOR pertence a salvação!",
       "feedbackCorrect": "Do ventre do peixe, Jonas confessa: a salvação é do Senhor.",
       "feedbackWrong": {
-        "b": "O peixe obedece; a salvação pertence ao Senhor.",
-        "c": "O navio não aparece nesta confissão."
+        "a": "O peixe obedece; a salvação pertence ao Senhor.",
+        "b": "O navio não aparece nesta confissão."
       },
-      "hint": "Leia a última frase do versículo.",
+      "hint": "A gratidão e o voto ficam na frase da salvação.",
       "learningObjective": "Lembrar a quem pertence a salvação.",
       "evidence": [
         "Jonas 2:9"
@@ -395,7 +395,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fuga por causa da misericórdia"
+          "text": "Fuga por temor do mar"
         },
         {
           "id": "b",
@@ -403,16 +403,16 @@
         },
         {
           "id": "c",
-          "text": "Fuga por temor do mar"
+          "text": "Fuga por causa da misericórdia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por isso, me antecipei, fugindo para Társis, pois sabia que Tu és Deus clemente, e misericordioso",
       "feedbackCorrect": "Jonas foge porque sabe que Deus é clemente e misericordioso.",
       "feedbackWrong": {
-        "b": "Ele foge justamente porque conhece o caráter de Deus.",
-        "c": "O motivo confessado é a misericórdia, não o mar."
+        "a": "O motivo confessado é a misericórdia, não o mar.",
+        "b": "Ele foge justamente porque conhece o caráter de Deus."
       },
       "hint": "Veja o \"pois sabia\" na oração de Jonas.",
       "learningObjective": "Ligar 4:2 à fuga motivada pela misericórdia.",
@@ -435,7 +435,7 @@
       "options": [
         {
           "id": "a",
-          "text": "uma planta"
+          "text": "desconforto"
         },
         {
           "id": "b",
@@ -443,16 +443,16 @@
         },
         {
           "id": "c",
-          "text": "desconforto"
+          "text": "uma planta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E o Senhor Deus fez surgir uma planta",
       "feedbackCorrect": "Deus faz surgir uma planta para sombra e alívio.",
       "feedbackWrong": {
-        "b": "\"Sombra\" é o efeito da planta, não o que Deus fez surgir.",
-        "c": "\"Desconforto\" é o que a planta alivia, não o que surge."
+        "a": "\"Desconforto\" é o que a planta alivia, não o que surge.",
+        "b": "\"Sombra\" é o efeito da planta, não o que Deus fez surgir."
       },
       "hint": "Leia o objeto de \"fez surgir\".",
       "learningObjective": "Identificar a planta enviada por Deus.",
@@ -594,7 +594,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus se arrepende do mal porque o povo se converte"
+          "text": "A mensagem de quarenta dias é cancelada sem resposta"
         },
         {
           "id": "b",
@@ -602,20 +602,20 @@
         },
         {
           "id": "c",
-          "text": "A mensagem de quarenta dias é cancelada sem resposta"
+          "text": "Deus se arrepende do mal porque o povo se converte"
         },
         {
           "id": "d",
           "text": "Jonas se alegra e celebra a misericórdia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ainda quarenta dias, e Nínive será subvertida",
       "feedbackCorrect": "A ameaça de subversão encontra conversão; Deus não faz o mal anunciado.",
       "feedbackWrong": {
+        "a": "Há resposta coletiva e mudança divina.",
         "b": "3:10 diz que Deus se arrepende e não o faz.",
-        "c": "Há resposta coletiva e mudança divina.",
         "d": "Em 4:1 Jonas se irou, não se alegrou."
       },
       "hint": "Compare o anúncio de 3:4 com o desfecho de 3:10.",
@@ -685,24 +685,24 @@
       "options": [
         {
           "id": "a",
-          "text": "arrependeu"
+          "text": "esqueciu"
         },
         {
           "id": "b",
-          "text": "destruiu"
+          "text": "arrependeu"
         },
         {
           "id": "c",
-          "text": "esqueciu"
+          "text": "destruiu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e Deus se arrependeu do mal que havia dito que lhes faria, e não o fez",
       "feedbackCorrect": "Deus se arrepende do mal anunciado e não o faz.",
       "feedbackWrong": {
-        "b": "O texto diz que ele não fez o mal anunciado.",
-        "c": "Há arrependimento ativo, não esquecimento."
+        "a": "Há arrependimento ativo, não esquecimento.",
+        "c": "O texto diz que ele não fez o mal anunciado."
       },
       "hint": "Veja o que Deus fez após ver as obras deles.",
       "learningObjective": "Lembrar a resposta divina à conversão.",
@@ -737,11 +737,11 @@
         },
         {
           "id": "b",
-          "text": "Deus só de juízo seco"
+          "text": "Deus desconhecido de Jonas"
         },
         {
           "id": "c",
-          "text": "Deus desconhecido de Jonas"
+          "text": "Deus só de juízo seco"
         }
       ],
       "correctOptionId": "a",
@@ -749,8 +749,8 @@
       "evidenceSpan": "Tu és Deus clemente, e misericordioso, tardio em irar-se, e grande em benignidade",
       "feedbackCorrect": "Jonas ecoa a revelação do Sinai: Deus clemente e misericordioso.",
       "feedbackWrong": {
-        "b": "Os dois textos destacam clemência e misericórdia.",
-        "c": "Jonas confessa que já sabia desse caráter."
+        "b": "Jonas confessa que já sabia desse caráter.",
+        "c": "Os dois textos destacam clemência e misericórdia."
       },
       "hint": "Compare os atributos de Deus nos dois textos.",
       "learningObjective": "Relacionar a confissão de Jonas a Êxodo 34:6.",
@@ -774,23 +774,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "Társis"
         },
         {
           "id": "b",
-          "text": "Társis"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "palavra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fugindo para Társis, pois sabia que Tu és Deus clemente",
       "feedbackCorrect": "\"Pois\" liga a fuga ao que Jonas já sabia de Deus.",
       "feedbackWrong": {
-        "b": "\"Társis\" é o destino; a ligação causal vem depois.",
+        "a": "\"Társis\" é o destino; a ligação causal vem depois.",
         "c": "\"Palavra\" abre a oração; não marca a causa da fuga."
       },
       "hint": "Procure a palavra antes de \"sabia\".",
@@ -837,7 +837,7 @@
       "feedbackWrong": {
         "default": "Comece pela resposta de Nínive; a planta fecha."
       },
-      "hint": "A ira de Jonas vem depois da misericórdia de Deus.",
+      "hint": "A cidade poupada deixa o profeta zangado com a planta.",
       "learningObjective": "Relacionar Nínive, misericórdia e a planta.",
       "evidence": [
         "Jonas 3:10"
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "compaixão"
+          "text": "noite"
         },
         {
           "id": "b",
-          "text": "trabalho"
+          "text": "compaixão"
         },
         {
           "id": "c",
-          "text": "noite"
+          "text": "trabalho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Você teve compaixão da planta",
       "feedbackCorrect": "\"Compaixão\" é o ponto: Jonas a teve pela planta; Deus a tem pela cidade.",
       "feedbackWrong": {
-        "b": "\"Trabalho\" descreve o custo da planta, não a lição central.",
-        "c": "\"Noite\" marca o tempo da planta, não a lição."
+        "a": "\"Noite\" marca o tempo da planta, não a lição.",
+        "c": "\"Trabalho\" descreve o custo da planta, não a lição central."
       },
       "hint": "Procure o que Jonas teve em relação à planta.",
       "learningObjective": "Sustentar com o texto a lição da compaixão.",
@@ -934,7 +934,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus é misericordioso e ensina Jonas a ter compaixão"
+          "text": "Nínive se salva sem qualquer arrependimento"
         },
         {
           "id": "b",
@@ -942,20 +942,20 @@
         },
         {
           "id": "c",
-          "text": "Nínive se salva sem qualquer arrependimento"
+          "text": "Deus é misericordioso e ensina Jonas a ter compaixão"
         },
         {
           "id": "d",
           "text": "A planta não ensina nada sobre a cidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Tu és Deus clemente, e misericordioso",
       "feedbackCorrect": "Do mar a Nínive e à planta, a misericórdia é maior que a fuga de Jonas.",
       "feedbackWrong": {
+        "a": "3:5–10 mostram fé, jejum e conversão.",
         "b": "4:2 mostra que ele foge porque conhece Deus.",
-        "c": "3:5–10 mostram fé, jejum e conversão.",
         "d": "4:10 liga a planta à compaixão pela cidade."
       },
       "hint": "Una 4:2, 3:10 e 4:10.",
@@ -1026,23 +1026,23 @@
       "options": [
         {
           "id": "a",
-          "text": "misericordioso"
+          "text": "distante"
         },
         {
           "id": "b",
-          "text": "distante"
+          "text": "misericordioso"
         },
         {
           "id": "c",
           "text": "injusto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Tu és Deus clemente, e misericordioso",
       "feedbackCorrect": "Jonas confessa: Deus é clemente e misericordioso.",
       "feedbackWrong": {
-        "b": "O texto não chama Deus de distante.",
+        "a": "O texto não chama Deus de distante.",
         "c": "Jonas afirma misericórdia, não injustiça."
       },
       "hint": "Veja o segundo atributo após \"clemente\".",
@@ -1074,23 +1074,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Nínive se arrependeu"
+          "text": "Nínive ignorou a mensagem"
         },
         {
           "id": "b",
-          "text": "Nínive ignorou a mensagem"
+          "text": "Nínive se arrependeu"
         },
         {
           "id": "c",
           "text": "Só Jonas se arrependeu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Os habitantes de Nínive creram em Deus",
       "feedbackCorrect": "Jesus aponta Nínive como povo que se arrependeu diante da pregação.",
       "feedbackWrong": {
-        "b": "Os dois textos afirmam resposta de arrependimento.",
+        "a": "Os dois textos afirmam resposta de arrependimento.",
         "c": "O foco é a cidade que creu e se arrependeu."
       },
       "hint": "Compare a resposta de Nínive nos dois textos.",
@@ -1115,26 +1115,26 @@
       "options": [
         {
           "id": "a",
-          "text": "salvação"
+          "text": "gratidão"
         },
         {
           "id": "b",
-          "text": "sacrifício"
+          "text": "salvação"
         },
         {
           "id": "c",
-          "text": "gratidão"
+          "text": "sacrifício"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ao SENHOR pertence a salvação!",
       "feedbackCorrect": "\"Salvação\" é o que pertence ao Senhor, não ao esforço de Jonas.",
       "feedbackWrong": {
-        "b": "\"Sacrifício\" é a oferta de Jonas; a salvação é do Senhor.",
-        "c": "\"Gratidão\" descreve o tipo de sacrifício, não a origem da salvação."
+        "a": "\"Gratidão\" descreve o tipo de sacrifício, não a origem da salvação.",
+        "c": "\"Sacrifício\" é a oferta de Jonas; a salvação é do Senhor."
       },
-      "hint": "Leia a última frase do versículo.",
+      "hint": "O voto prometido termina nomeando o dono do resgate.",
       "learningObjective": "Sustentar com o texto a origem da salvação.",
       "evidence": [
         "Jonas 2:9"
@@ -1178,7 +1178,7 @@
       "feedbackWrong": {
         "default": "Comece pela fuga; a misericórdia fecha."
       },
-      "hint": "Siga o arco: fuga, salvação, misericórdia.",
+      "hint": "A tempestade confessada cabe na pena pela cidade.",
       "learningObjective": "Encadear as respostas da etapa.",
       "evidence": [
         "Jonas 3:10"

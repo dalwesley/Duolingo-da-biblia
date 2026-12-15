@@ -196,23 +196,23 @@
       "options": [
         {
           "id": "a",
-          "text": "retrocedam"
+          "text": "junto ao mar"
         },
         {
           "id": "b",
-          "text": "junto ao mar"
+          "text": "retrocedam"
         },
         {
           "id": "c",
           "text": "filhos de Israel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "acampareis junto ao mar",
       "feedbackCorrect": "A ordem é acampar junto ao mar.",
       "feedbackWrong": {
-        "a": "\"Retrocedam\" é a ordem de voltar, não o lugar.",
+        "b": "\"Retrocedam\" é a ordem de voltar, não o lugar.",
         "c": "Os filhos de Israel são quem acampa, não o lugar."
       },
       "hint": "Fim da ordem.",
@@ -236,19 +236,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Nenhum carro"
+          "text": "Dez carros apenas"
         },
         {
           "id": "b",
-          "text": "Seiscentos carros de guerra escolhidos"
+          "text": "Seiscentos carros"
         },
         {
           "id": "c",
-          "text": "Dois mil navios"
+          "text": "Nenhum carro"
         },
         {
           "id": "d",
-          "text": "Dez carros apenas"
+          "text": "Dois mil navios"
         }
       ],
       "correctOptionId": "b",
@@ -256,9 +256,9 @@
       "evidenceSpan": "tomou seiscentos carros de guerra escolhidos",
       "feedbackCorrect": "Seiscentos escolhidos, além de todos os do Egito.",
       "feedbackWrong": {
-        "a": "Há muitos carros.",
-        "c": "Não são navios.",
-        "d": "São seiscentos."
+        "a": "São seiscentos.",
+        "c": "Há muitos carros.",
+        "d": "Não são navios."
       },
       "hint": "Número no versículo.",
       "learningObjective": "Observar a força da perseguição.",
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Revise a ordem do texto."
       },
-      "hint": "O clamor vem por último.",
+      "hint": "Os egípcios atrás explicam o clamor.",
       "learningObjective": "Reconhecer a sequência do medo.",
       "evidence": [
         "Êxodo 14:10"
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "jardins"
+          "text": "sepulcros"
         },
         {
           "id": "b",
-          "text": "sepulcros"
+          "text": "jardins"
         },
         {
           "id": "c",
           "text": "palácios"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não havia sepulcros no Egito",
       "feedbackCorrect": "A queixa amarga fala de sepulcros no Egito.",
       "feedbackWrong": {
-        "a": "Não é jardins.",
+        "b": "Não é jardins.",
         "c": "Não é palácios."
       },
       "hint": "Palavra da queixa.",
@@ -378,20 +378,20 @@
         },
         {
           "id": "b",
-          "text": "Medo gera clamor"
+          "text": "Faraó já desistiu"
         },
         {
           "id": "c",
-          "text": "Faraó já desistiu"
+          "text": "Medo gera clamor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "temeram muito e os filhos de Israel clamaram",
       "feedbackCorrect": "Presos, eles temem e clamam.",
       "feedbackWrong": {
         "a": "Ainda não há vitória.",
-        "c": "Ele está atrás deles."
+        "b": "Ele está atrás deles."
       },
       "hint": "Reação ao ver os egípcios.",
       "learningObjective": "Ligar cerco e medo.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "false": "Releia o fim de 14:4."
       },
-      "hint": "O que os egípcios saberão?",
+      "hint": "Repare no fruto do coração endurecido de Faraó.",
       "learningObjective": "Compreender o propósito do endurecimento.",
       "evidence": [
         "Êxodo 14:4"
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "porém"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "Faraó"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "Faraó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém os filhos de Israel saíram de forma destemida",
       "feedbackCorrect": "\"Porém\" contrapõe perseguição e saída destemida.",
       "feedbackWrong": {
-        "b": "Faraó persegue.",
-        "c": "Egito é a origem."
+        "a": "Egito é a origem.",
+        "c": "Faraó persegue."
       },
       "hint": "Marcador antes de \"os filhos\".",
       "learningObjective": "Reconhecer o contraste.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Celebravam a coluna de fogo"
-        },
-        {
-          "id": "b",
-          "text": "Preferiam servir aos egípcios a morrer no deserto"
-        },
-        {
-          "id": "c",
           "text": "Pediam voltar para construir o templo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Celebravam a coluna de fogo"
+        },
+        {
+          "id": "c",
           "text": "Queriam atacar Faraó na hora"
+        },
+        {
+          "id": "d",
+          "text": "Servir no Egito antes que morrer"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "melhor nos seria servir aos egípcios do que morrer no deserto",
       "feedbackCorrect": "O medo prefere a escravidão à morte aparente.",
       "feedbackWrong": {
-        "a": "Não celebram aqui.",
-        "c": "Não.",
-        "d": "Não pedem ataque."
+        "a": "Não.",
+        "b": "Não celebram aqui.",
+        "c": "Não pedem ataque."
       },
       "hint": "Compare servir e morrer.",
       "learningObjective": "Relacionar medo e queixa.",
@@ -557,7 +557,7 @@
       "feedbackWrong": {
         "default": "Revise a ordem do texto."
       },
-      "hint": "O clamor fecha o movimento.",
+      "hint": "Siga a pressão que cresce e o que o povo faz.",
       "learningObjective": "Compreender o movimento.",
       "evidence": [
         "Êxodo 14:2",
@@ -599,7 +599,7 @@
         "b": "Não é rio.",
         "c": "Não é templo."
       },
-      "hint": "Quem os encerrou segundo Faraó?",
+      "hint": "Olhe o que, segundo Faraó, cerca Israel.",
       "learningObjective": "Lembrar a leitura de Faraó.",
       "evidence": [
         "Êxodo 14:3"
@@ -683,7 +683,7 @@
       "feedbackWrong": {
         "true": "Releia 14:10–12: temeram e preferiam o Egito."
       },
-      "hint": "Como o povo reagiu?",
+      "hint": "Repare nos olhos levantados e no grito que segue.",
       "learningObjective": "Corrigir leitura triunfalista.",
       "evidence": [
         "Êxodo 14:10"
@@ -744,7 +744,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Faraó age fora de qualquer plano divino"
+          "text": "Israel chegou ali por acidente"
         },
         {
           "id": "b",
@@ -752,11 +752,11 @@
         },
         {
           "id": "c",
-          "text": "Deus ordena o acampamento e será glorificado na perseguição"
+          "text": "Deus ordena o aperto para glória"
         },
         {
           "id": "d",
-          "text": "Israel chegou ali por acidente"
+          "text": "Faraó age fora de qualquer plano divino"
         }
       ],
       "correctOptionId": "c",
@@ -764,9 +764,9 @@
       "evidenceSpan": "serei glorificado em Faraó",
       "feedbackCorrect": "Ordem divina, endurecimento e glória anunciada.",
       "feedbackWrong": {
-        "a": "O Senhor endurece o coração.",
+        "a": "Deus mandou acampar.",
         "b": "Eles temeram.",
-        "d": "Deus mandou acampar."
+        "d": "O Senhor endurece o coração."
       },
       "hint": "Una 14:2 e 14:4.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -813,7 +813,7 @@
       "feedbackWrong": {
         "default": "Revise a ordem do texto."
       },
-      "hint": "Ordem da história bíblica.",
+      "hint": "Siga o aperto vivido e as leituras que o retomam.",
       "learningObjective": "Ver o fio do mar.",
       "evidence": [
         "Êxodo 14:10",
@@ -837,24 +837,24 @@
       "options": [
         {
           "id": "a",
-          "text": "clamaram"
+          "text": "fugiram"
         },
         {
           "id": "b",
-          "text": "calaram"
+          "text": "clamaram"
         },
         {
           "id": "c",
-          "text": "fugiram"
+          "text": "calaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "clamaram ao Senhor",
       "feedbackCorrect": "Temeram e clamaram ao Senhor.",
       "feedbackWrong": {
-        "b": "Eles clamaram.",
-        "c": "O verbo é clamaram."
+        "a": "O verbo é clamaram.",
+        "c": "Eles clamaram."
       },
       "hint": "Verbo final do versículo.",
       "learningObjective": "Lembrar a reação de fé inicial.",
@@ -885,7 +885,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lista de reis"
+          "text": "Construção do templo"
         },
         {
           "id": "b",
@@ -893,7 +893,7 @@
         },
         {
           "id": "c",
-          "text": "Construção do templo"
+          "text": "Lista de reis"
         }
       ],
       "correctOptionId": "b",

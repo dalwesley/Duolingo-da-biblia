@@ -195,7 +195,7 @@
       "options": [
         {
           "id": "a",
-          "text": "não Deus"
+          "text": "coração dos mares"
         },
         {
           "id": "b",
@@ -203,16 +203,16 @@
         },
         {
           "id": "c",
-          "text": "coração dos mares"
+          "text": "não Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sendo você homem e não Deus",
       "feedbackCorrect": "Ele é homem e não Deus.",
       "feedbackWrong": {
-        "b": "É a pretensão.",
-        "c": "É o lugar da pretensão."
+        "a": "É o lugar da pretensão.",
+        "b": "É a pretensão."
       },
       "hint": "Procure a frase que nega a divindade.",
       "learningObjective": "Identificar a realidade.",
@@ -235,31 +235,31 @@
       "options": [
         {
           "id": "a",
-          "text": "O coração se elevou"
-        },
-        {
-          "id": "b",
           "text": "Ele se humilhou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Devolveu o ouro"
+        },
+        {
+          "id": "c",
+          "text": "O coração se elevou"
         },
         {
           "id": "d",
           "text": "Abandonou o comércio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa delas, o seu coração se elevou",
       "feedbackCorrect": "As riquezas elevam o coração.",
       "feedbackWrong": {
-        "b": "Não há humilhação.",
-        "c": "Não há devolução.",
+        "a": "Não há humilhação.",
+        "b": "Não há devolução.",
         "d": "O comércio aumentou as riquezas."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Repare no efeito das riquezas sobre o coração.",
       "learningObjective": "Reconhecer o efeito das riquezas.",
       "evidence": [
         "Ezequiel 28:5"
@@ -316,33 +316,33 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Ezequiel 28:2, sendo você ___ e não Deus.",
-      "prompt": "Em Ezequiel 28:2, sendo você ___ e não Deus.",
-      "cue": "Em Ezequiel 28:2, sendo você ___ e não Deus.",
+      "question": "Em Ezequiel 28:2, diga ao ___ de Tiro.",
+      "prompt": "Em Ezequiel 28:2, diga ao ___ de Tiro.",
+      "cue": "Em Ezequiel 28:2, diga ao ___ de Tiro.",
       "verseRef": "Ezequiel 28:2",
       "passageText": "Filho do homem, diga ao príncipe de Tiro: Assim diz o SENHOR Deus: Visto que se elevou o seu coração, e você diz: \"Eu sou Deus, estou sentado no trono de Deus, no coração dos mares\", sendo você homem e não Deus, e considera o seu coração como se fosse o coração de Deus.",
-      "template": "Filho do ___, diga ao príncipe de Tiro: Assim diz o SENHOR Deus: Visto que se elevou o seu coração, e você diz: \"Eu sou Deus, estou sentado no trono de Deus, no coração dos mares\", sendo você homem e não Deus, e considera o seu coração como se fosse o coração de Deus.",
+      "template": "Filho do homem, diga ao ___ de Tiro: Assim diz o SENHOR Deus: Visto que se elevou o seu coração, e você diz: \"Eu sou Deus, estou sentado no trono de Deus, no coração dos mares\", sendo você homem e não Deus, e considera o seu coração como se fosse o coração de Deus.",
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "anjo"
+          "text": "profeta"
         },
         {
           "id": "c",
-          "text": "rei"
+          "text": "príncipe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sendo você homem e não Deus",
-      "feedbackCorrect": "A palavra é homem.",
+      "feedbackCorrect": "A palavra é príncipe.",
       "feedbackWrong": {
-        "b": "Não é anjo.",
-        "c": "O contraste é homem, não rei."
+        "a": "Não é sacerdote.",
+        "b": "Não é profeta."
       },
       "hint": "Veja o substantivo da correção.",
       "learningObjective": "Lembrar a identidade.",
@@ -448,24 +448,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Visto que"
-        },
-        {
-          "id": "b",
           "text": "Eu sou Deus"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "coração dos mares"
+        },
+        {
+          "id": "c",
+          "text": "Visto que"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Visto que se elevou o seu coração",
       "feedbackCorrect": "\"Visto que\" introduz a causa.",
       "feedbackWrong": {
-        "b": "É a frase citada.",
-        "c": "É o lugar da pretensão."
+        "a": "É a frase citada.",
+        "b": "É o lugar da pretensão."
       },
       "hint": "Procure a abertura da acusação.",
       "learningObjective": "Tocar o marcador.",
@@ -488,29 +488,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Quem se diz Deus confrontará a morte como homem"
-        },
-        {
-          "id": "b",
           "text": "Ele será confirmado como Deus"
         },
         {
+          "id": "b",
+          "text": "Os estrangeiros o coroam"
+        },
+        {
           "id": "c",
-          "text": "O trono o protege para sempre"
+          "text": "O falso deus morre como homem"
         },
         {
           "id": "d",
-          "text": "Os estrangeiros o coroam"
+          "text": "O trono o protege para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sendo você homem e não Deus",
       "feedbackCorrect": "A pretensão encontra a morte humana.",
       "feedbackWrong": {
-        "b": "O texto nega a divindade.",
-        "c": "Estrangeiros o ferem.",
-        "d": "Eles desembainham espadas."
+        "a": "O texto nega a divindade.",
+        "b": "Eles desembainham espadas.",
+        "d": "Estrangeiros o ferem."
       },
       "hint": "Una pretensão e morte.",
       "learningObjective": "Relacionar orgulho e juízo.",
@@ -599,7 +599,7 @@
         "b": "Não são anjos.",
         "c": "Não são pastores."
       },
-      "hint": "Veja o substantivo.",
+      "hint": "Note quem o texto traz de fora, com espadas na mão.",
       "learningObjective": "Lembrar o instrumento.",
       "evidence": [
         "Ezequiel 28:7"
@@ -628,24 +628,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Elevação até o céu"
+          "text": "Curral de Amom"
         },
         {
           "id": "b",
-          "text": "Redes no mar"
+          "text": "Elevação até o céu"
         },
         {
           "id": "c",
-          "text": "Curral de Amom"
+          "text": "Redes no mar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eu sou Deus, estou sentado no trono de Deus",
       "feedbackCorrect": "Nos dois, a criatura se eleva até Deus.",
       "feedbackWrong": {
-        "b": "As redes estão em Ezequiel 26.",
-        "c": "Amom está noutra cena."
+        "a": "Amom está noutra cena.",
+        "c": "As redes estão em Ezequiel 26."
       },
       "hint": "Compare a elevação.",
       "learningObjective": "Relacionar a Isaías 14.",
@@ -707,11 +707,11 @@
         },
         {
           "id": "b",
-          "text": "Sou Deus"
+          "text": "te fere"
         },
         {
           "id": "c",
-          "text": "te fere"
+          "text": "Sou Deus"
         }
       ],
       "correctOptionId": "a",
@@ -719,8 +719,8 @@
       "evidenceSpan": "Pois não passas de homem e não és Deus",
       "feedbackCorrect": "\"Não és Deus\" sustenta a correção.",
       "feedbackWrong": {
-        "b": "É a pergunta vã.",
-        "c": "É o agente do juízo."
+        "b": "É o agente do juízo.",
+        "c": "É a pergunta vã."
       },
       "hint": "Procure a correção.",
       "learningObjective": "Tocar a negação.",
@@ -743,11 +743,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Orgulho que se faz Deus encontra morte humana"
+          "text": "Estrangeiros o adoram como Deus"
         },
         {
           "id": "b",
-          "text": "O príncipe é Deus verdadeiro no mar"
+          "text": "Orgulho que se faz Deus encontra morte humana"
         },
         {
           "id": "c",
@@ -755,17 +755,17 @@
         },
         {
           "id": "d",
-          "text": "Estrangeiros o adoram como Deus"
+          "text": "O príncipe é Deus verdadeiro no mar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "sendo você homem e não Deus",
       "feedbackCorrect": "Pretensão divina → juízo → morte como homem.",
       "feedbackWrong": {
-        "b": "O texto nega.",
+        "a": "Eles o ferem.",
         "c": "A cova o espera.",
-        "d": "Eles o ferem."
+        "d": "O texto nega."
       },
       "hint": "Una orgulho e morte.",
       "learningObjective": "Escolher a interpretação.",
@@ -835,24 +835,24 @@
       "options": [
         {
           "id": "a",
-          "text": "coração"
-        },
-        {
-          "id": "b",
           "text": "navio"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "templo"
+        },
+        {
+          "id": "c",
+          "text": "coração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o seu coração se elevou",
       "feedbackCorrect": "O termo é coração.",
       "feedbackWrong": {
-        "b": "Não é navio.",
-        "c": "Não é templo."
+        "a": "Não é navio.",
+        "b": "Não é templo."
       },
       "hint": "Veja o que se elevou.",
       "learningObjective": "Lembrar o termo.",
@@ -882,23 +882,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Homem que se faz deus"
+          "text": "Cedros do Líbano"
         },
         {
           "id": "b",
-          "text": "Cedros do Líbano"
+          "text": "Homem que se faz deus"
         },
         {
           "id": "c",
           "text": "Zombaria de Amom"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "você diz: \"Eu sou Deus",
       "feedbackCorrect": "Nos dois, um homem recebe glória divina e cai.",
       "feedbackWrong": {
-        "b": "Os cedros estão no lamento.",
+        "a": "Os cedros estão no lamento.",
         "c": "Amom está noutra cena."
       },
       "hint": "Compare a pretensão.",

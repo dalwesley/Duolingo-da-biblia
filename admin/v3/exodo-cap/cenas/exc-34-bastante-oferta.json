@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "Releia: cada manhã ofertas voluntárias."
       },
-      "hint": "Quando o povo trazia?",
+      "hint": "Repare na hora do dia em que as ofertas chegavam.",
       "learningObjective": "Observar a generosidade diária.",
       "evidence": [
         "Êxodo 36:3"
@@ -196,11 +196,11 @@
       "options": [
         {
           "id": "a",
-          "text": "serviço"
+          "text": "Moisés"
         },
         {
           "id": "b",
-          "text": "Moisés"
+          "text": "serviço"
         },
         {
           "id": "c",
@@ -212,10 +212,10 @@
       "evidenceSpan": "muito mais do que é necessário",
       "feedbackCorrect": "Trazem muito mais do que o necessário.",
       "feedbackWrong": {
-        "a": "Serviço é o destino; a quantidade é muito mais.",
-        "b": "Moisés ouve; a quantidade é muito mais."
+        "a": "Moisés ouve; a quantidade é muito mais.",
+        "b": "Serviço é o destino; a quantidade é muito mais."
       },
-      "hint": "A frase é \"traz ___ ___ do que é necessário\".",
+      "hint": "Observe a comparação entre o que chega e o que a obra pede.",
       "learningObjective": "Identificar o excesso.",
       "evidence": [
         "Êxodo 36:5"
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Suficiente e ainda sobejava"
+          "text": "Guardado no Egito"
         },
         {
           "id": "b",
@@ -244,21 +244,21 @@
         },
         {
           "id": "c",
-          "text": "Guardado no Egito"
+          "text": "Só para a porta da tenda"
         },
         {
           "id": "d",
-          "text": "Só para a porta da tenda"
+          "text": "Suficiente e ainda sobejava"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "era suficiente para toda a obra a ser realizada e ainda sobejava",
       "feedbackCorrect": "Bastava para toda a obra e ainda sobrava.",
       "feedbackWrong": {
+        "a": "Estava com eles.",
         "b": "Era suficiente.",
-        "c": "Estava com eles.",
-        "d": "Para toda a obra."
+        "c": "Para toda a obra."
       },
       "hint": "Leia suficiente e sobejava.",
       "learningObjective": "Observar a suficiência.",
@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sumia"
+          "text": "faltava"
         },
         {
           "id": "b",
@@ -334,7 +334,7 @@
         },
         {
           "id": "c",
-          "text": "faltava"
+          "text": "sumia"
         }
       ],
       "correctOptionId": "b",
@@ -342,8 +342,8 @@
       "evidenceSpan": "e ainda sobejava",
       "feedbackCorrect": "Ainda sobejava.",
       "feedbackWrong": {
-        "a": "O verbo é sobejava.",
-        "c": "Não faltava."
+        "a": "Não faltava.",
+        "c": "O verbo é sobejava."
       },
       "hint": "A última palavra do versículo.",
       "learningObjective": "Lembrar que sobejava.",
@@ -374,7 +374,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Generosidade que sobra"
+          "text": "Recusa de ofertar"
         },
         {
           "id": "b",
@@ -382,16 +382,16 @@
         },
         {
           "id": "c",
-          "text": "Recusa de ofertar"
+          "text": "Generosidade que sobra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "muito mais do que é necessário",
       "feedbackCorrect": "Trazem demais; a generosidade sobra.",
       "feedbackWrong": {
-        "b": "Há abundância, não escassez.",
-        "c": "Há oferta em excesso."
+        "a": "Há oferta em excesso.",
+        "b": "Há abundância, não escassez."
       },
       "hint": "Compare o excesso e a ordem de parar.",
       "learningObjective": "Ligar excesso e parada.",
@@ -449,24 +449,24 @@
       "options": [
         {
           "id": "a",
-          "text": "material"
-        },
-        {
-          "id": "b",
           "text": "obra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Porque"
+        },
+        {
+          "id": "c",
+          "text": "material"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque o material que possuíam era suficiente",
       "feedbackCorrect": "\"Porque\" introduz a suficiência como motivo.",
       "feedbackWrong": {
-        "a": "Material é o sujeito; o marcador é Porque.",
-        "b": "Obra é o destino."
+        "a": "Obra é o destino.",
+        "c": "Material é o sujeito; o marcador é Porque."
       },
       "hint": "A primeira palavra do versículo.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ao ver o excesso, ele manda parar de trazer"
+          "text": "Ele devolve tudo ao Egito"
         },
         {
           "id": "b",
-          "text": "Ele pede o dobro do que já havia"
-        },
-        {
-          "id": "c",
           "text": "Ele ignora o aviso dos artífices"
         },
         {
+          "id": "c",
+          "text": "No excesso, ele manda parar"
+        },
+        {
           "id": "d",
-          "text": "Ele devolve tudo ao Egito"
+          "text": "Ele pede o dobro do que já havia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o povo foi impedido de trazer mais",
       "feedbackCorrect": "O excesso leva à proclamação de parar.",
       "feedbackWrong": {
-        "b": "Ele para o fluxo.",
-        "c": "Ele age após o aviso.",
-        "d": "Não devolve ao Egito."
+        "a": "Não devolve ao Egito.",
+        "b": "Ele age após o aviso.",
+        "d": "Ele para o fluxo."
       },
       "hint": "O que Moisés ordena após o aviso?",
       "learningObjective": "Relacionar excesso e parada.",
@@ -632,20 +632,20 @@
         },
         {
           "id": "b",
-          "text": "Recusa de contribuir"
+          "text": "Generosidade segundo o que se tem"
         },
         {
           "id": "c",
-          "text": "Generosidade segundo o que se tem"
+          "text": "Recusa de contribuir"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "muito mais do que é necessário",
       "feedbackCorrect": "A generosidade abundante ilustra a boa vontade.",
       "feedbackWrong": {
         "a": "Há abundância.",
-        "b": "Há contribuição em excesso."
+        "c": "Há contribuição em excesso."
       },
       "hint": "O que o povo traz?",
       "learningObjective": "Relacionar generosidade nos textos.",
@@ -705,7 +705,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "suficiente"
         },
         {
           "id": "b",
@@ -713,18 +713,18 @@
         },
         {
           "id": "c",
-          "text": "suficiente"
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "era suficiente para toda a obra",
       "feedbackCorrect": "O material era suficiente.",
       "feedbackWrong": {
-        "a": "Porque introduz o motivo.",
-        "b": "Possuíam é o verbo de ter."
+        "b": "Possuíam é o verbo de ter.",
+        "c": "Porque introduz o motivo."
       },
-      "hint": "Era ___ para toda a obra.",
+      "hint": "Observe como o texto avalia o material diante da obra.",
       "learningObjective": "Sustentar a leitura da suficiência.",
       "evidence": [
         "Êxodo 36:7"
@@ -745,7 +745,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nunca há material bastante"
+          "text": "Os artífices trabalham sem dom de Deus"
         },
         {
           "id": "b",
@@ -753,11 +753,11 @@
         },
         {
           "id": "c",
-          "text": "A obra depende só de coerção"
+          "text": "Nunca há material bastante"
         },
         {
           "id": "d",
-          "text": "Os artífices trabalham sem dom de Deus"
+          "text": "A obra depende só de coerção"
         }
       ],
       "correctOptionId": "b",
@@ -765,9 +765,9 @@
       "evidenceSpan": "ainda sobejava",
       "feedbackCorrect": "Sabedoria concedida e oferta que sobeja.",
       "feedbackWrong": {
-        "a": "Era suficiente e sobejava.",
-        "c": "Há oferta voluntária.",
-        "d": "Havia sabedoria concedida."
+        "a": "Havia sabedoria concedida.",
+        "c": "Era suficiente e sobejava.",
+        "d": "Há oferta voluntária."
       },
       "hint": "Una sabedoria e sobejava.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -842,11 +842,11 @@
         },
         {
           "id": "b",
-          "text": "proibido"
+          "text": "secreto"
         },
         {
           "id": "c",
-          "text": "secreto"
+          "text": "proibido"
         }
       ],
       "correctOptionId": "a",
@@ -854,10 +854,10 @@
       "evidenceSpan": "mais do que é necessário",
       "feedbackCorrect": "Mais do que é necessário.",
       "feedbackWrong": {
-        "b": "Não é proibido.",
-        "c": "O termo é necessário."
+        "b": "O termo é necessário.",
+        "c": "Não é proibido."
       },
-      "hint": "Mais do que é ___.",
+      "hint": "Note o ponto de comparação da quantidade trazida.",
       "learningObjective": "Lembrar o termo do excesso.",
       "evidence": [
         "Êxodo 36:5"
@@ -886,24 +886,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Falta no santuário"
+          "text": "Oferta suficiente e abundante"
         },
         {
           "id": "b",
-          "text": "Parada sem motivo"
+          "text": "Falta no santuário"
         },
         {
           "id": "c",
-          "text": "Oferta suficiente e abundante"
+          "text": "Parada sem motivo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "era suficiente",
       "feedbackCorrect": "Suficiência e abundância unem os textos.",
       "feedbackWrong": {
-        "a": "Há suficiência.",
-        "b": "O motivo é a suficiência."
+        "b": "Há suficiência.",
+        "c": "O motivo é a suficiência."
       },
       "hint": "O que o material era?",
       "learningObjective": "Ligar suficiência nos textos.",

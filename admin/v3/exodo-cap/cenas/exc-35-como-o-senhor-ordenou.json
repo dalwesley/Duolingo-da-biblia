@@ -196,26 +196,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Moisés"
         },
         {
           "id": "b",
-          "text": "Moisés"
+          "text": "Senhor"
         },
         {
           "id": "c",
           "text": "obra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Viu, pois, Moisés toda a obra",
       "feedbackCorrect": "Moisés viu toda a obra.",
       "feedbackWrong": {
-        "a": "O Senhor ordenou; quem viu é Moisés.",
+        "b": "O Senhor ordenou; quem viu é Moisés.",
         "c": "Obra é o que foi visto."
       },
-      "hint": "Quem é o sujeito de \"Viu\"?",
+      "hint": "Note quem vê a obra e depois abençoa.",
       "learningObjective": "Identificar quem inspeciona.",
       "evidence": [
         "Êxodo 39:43"
@@ -240,27 +240,27 @@
         },
         {
           "id": "b",
-          "text": "Só o bezerro de ouro"
+          "text": "As armas do Egito"
         },
         {
           "id": "c",
-          "text": "O tabernáculo, a tenda e os utensílios"
+          "text": "Só o bezerro de ouro"
         },
         {
           "id": "d",
-          "text": "As armas do Egito"
+          "text": "Tabernáculo e tenda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "trouxeram a Moisés o tabernáculo, a tenda e todos os seus utensílios",
       "feedbackCorrect": "Trouxeram o tabernáculo e os utensílios.",
       "feedbackWrong": {
         "a": "Trouxeram a obra.",
-        "b": "Não é o bezerro.",
-        "d": "Não são armas."
+        "b": "Não são armas.",
+        "c": "Não é o bezerro."
       },
-      "hint": "O que foi trazido a Moisés?",
+      "hint": "Repare nos objetos da habitação levados a Moisés.",
       "learningObjective": "Observar a entrega da obra.",
       "evidence": [
         "Êxodo 39:33"
@@ -326,23 +326,23 @@
       "options": [
         {
           "id": "a",
-          "text": "festa"
+          "text": "obra"
         },
         {
           "id": "b",
-          "text": "obra"
+          "text": "festa"
         },
         {
           "id": "c",
           "text": "guerra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "foi concluída toda a obra",
       "feedbackCorrect": "Foi concluída toda a obra do tabernáculo.",
       "feedbackWrong": {
-        "a": "O termo é obra.",
+        "b": "O termo é obra.",
         "c": "Não é guerra."
       },
       "hint": "Concluída toda a ___.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Ordem ignorada"
+          "text": "Obra rejeitada"
         },
         {
           "id": "c",
-          "text": "Obra rejeitada"
+          "text": "Ordem ignorada"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "Moisés os abençoou",
       "feedbackCorrect": "Ver a obediência leva à bênção.",
       "feedbackWrong": {
-        "b": "Fizeram conforme a ordem.",
-        "c": "Há bênção, não rejeição."
+        "b": "Há bênção, não rejeição.",
+        "c": "Fizeram conforme a ordem."
       },
       "hint": "Compare a ordem e a bênção.",
       "learningObjective": "Ligar obediência e bênção.",
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "Releia: assim como o SENHOR havia ordenado."
       },
-      "hint": "Veja a expressão \"assim como\".",
+      "hint": "Note se a obra seguiu a ordem recebida.",
       "learningObjective": "Compreender a conformidade.",
       "evidence": [
         "Êxodo 39:42"
@@ -449,11 +449,11 @@
       "options": [
         {
           "id": "a",
-          "text": "obra"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "obra"
         },
         {
           "id": "c",
@@ -465,8 +465,8 @@
       "evidenceSpan": "Então, Moisés os abençoou",
       "feedbackCorrect": "\"Então\" introduz a bênção.",
       "feedbackWrong": {
-        "a": "Obra é o que ele viu.",
-        "b": "Senhor é quem ordenou."
+        "a": "Senhor é quem ordenou.",
+        "b": "Obra é o que ele viu."
       },
       "hint": "A palavra antes de Moisés os abençoou.",
       "learningObjective": "Tocar o marcador de resultado.",
@@ -493,25 +493,25 @@
         },
         {
           "id": "b",
-          "text": "A bênção substituiu a obediência"
+          "text": "Fizeram conforme a ordem; Moisés os abençoou"
         },
         {
           "id": "c",
-          "text": "Moisés abençoou antes de ver a obra"
+          "text": "A bênção substituiu a obediência"
         },
         {
           "id": "d",
-          "text": "Fizeram conforme a ordem; Moisés os abençoou"
+          "text": "Moisés abençoou antes de ver a obra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "conforme o Senhor havia ordenado, assim o fizeram",
       "feedbackCorrect": "Obediência vista precede a bênção.",
       "feedbackWrong": {
         "a": "Fizeram conforme a ordem.",
-        "b": "A bênção segue a obediência.",
-        "c": "Ele viu e então abençoou."
+        "c": "A bênção segue a obediência.",
+        "d": "Ele viu e então abençoou."
       },
       "hint": "Una \"conforme\" e \"abençoou\".",
       "learningObjective": "Relacionar ordem e bênção.",
@@ -579,24 +579,24 @@
       "options": [
         {
           "id": "a",
-          "text": "expulsou"
-        },
-        {
-          "id": "b",
           "text": "esqueceu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "abençoou"
+        },
+        {
+          "id": "c",
+          "text": "expulsou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Moisés os abençoou",
       "feedbackCorrect": "Moisés os abençoou.",
       "feedbackWrong": {
-        "a": "Não expulsou.",
-        "b": "O verbo é abençoou."
+        "a": "O verbo é abençoou.",
+        "c": "Não expulsou."
       },
       "hint": "A última ação do versículo.",
       "learningObjective": "Lembrar a bênção.",
@@ -627,23 +627,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fazer conforme o ordenado"
+          "text": "Inventar o próprio modelo"
         },
         {
           "id": "b",
-          "text": "Inventar o próprio modelo"
+          "text": "Fazer conforme o ordenado"
         },
         {
           "id": "c",
           "text": "Abandonar a obra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "conforme o que o Senhor tinha ordenado",
       "feedbackCorrect": "Hebreus ecoa fazer conforme o modelo/ordem.",
       "feedbackWrong": {
-        "b": "O texto é conformidade.",
+        "a": "O texto é conformidade.",
         "c": "A obra foi concluída."
       },
       "hint": "Como fizeram a obra?",
@@ -743,29 +743,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A bênção dispensa a obediência"
+          "text": "Obedecer a ordem traz a bênção"
         },
         {
           "id": "b",
-          "text": "Terminar de qualquer jeito basta"
+          "text": "Moisés não precisa inspecionar"
         },
         {
           "id": "c",
-          "text": "Concluir como o Senhor ordenou traz bênção"
+          "text": "A bênção dispensa a obediência"
         },
         {
           "id": "d",
-          "text": "Moisés não precisa inspecionar"
+          "text": "Terminar de qualquer jeito basta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Moisés os abençoou",
       "feedbackCorrect": "Conformidade vista e bênção dada.",
       "feedbackWrong": {
-        "a": "A bênção segue a obediência.",
-        "b": "É conforme a ordem.",
-        "d": "Ele viu toda a obra."
+        "b": "Ele viu toda a obra.",
+        "c": "A bênção segue a obediência.",
+        "d": "É conforme a ordem."
       },
       "hint": "Una conclusão, ordem e bênção.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -812,7 +812,7 @@
       "feedbackWrong": {
         "default": "Comece pela obra; Hebreus vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "A obra feita como foi ordenada recebe bênção; Hebreus lembra o modelo.",
       "learningObjective": "Ver o fio da obediência.",
       "evidence": [
         "Êxodo 39:32",
@@ -836,7 +836,7 @@
       "options": [
         {
           "id": "a",
-          "text": "negado"
+          "text": "esquecido"
         },
         {
           "id": "b",
@@ -844,7 +844,7 @@
         },
         {
           "id": "c",
-          "text": "esquecido"
+          "text": "negado"
         }
       ],
       "correctOptionId": "b",
@@ -852,8 +852,8 @@
       "evidenceSpan": "o Senhor tinha ordenado",
       "feedbackCorrect": "Conforme o que o Senhor tinha ordenado.",
       "feedbackWrong": {
-        "a": "O verbo é ordenado.",
-        "c": "Não esquecido."
+        "a": "Não esquecido.",
+        "c": "O verbo é ordenado."
       },
       "hint": "Tinha ___.",
       "learningObjective": "Lembrar o termo da ordem.",
@@ -884,26 +884,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Obra concluída conforme a missão"
-        },
-        {
-          "id": "b",
           "text": "Obra abandonada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Ordem recusada"
+        },
+        {
+          "id": "c",
+          "text": "Obra concluída conforme a missão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "foi concluída toda a obra",
       "feedbackCorrect": "Concluir a obra dada ecoa nos dois textos.",
       "feedbackWrong": {
-        "b": "A obra foi concluída.",
-        "c": "Houve obediência."
+        "a": "A obra foi concluída.",
+        "b": "Houve obediência."
       },
-      "hint": "O que foi concluído?",
+      "hint": "Compare o desfecho da tarefa nos dois textos.",
       "learningObjective": "Ligar obra concluída nos textos.",
       "evidence": [
         "Êxodo 39:32",

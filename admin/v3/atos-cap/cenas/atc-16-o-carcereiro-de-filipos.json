@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhores"
-        },
-        {
-          "id": "b",
           "text": "salvo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fora"
+        },
+        {
+          "id": "c",
+          "text": "Senhores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o que devo fazer para ser salvo",
       "feedbackCorrect": "A pergunta é clara: o que fazer para ser salvo.",
       "feedbackWrong": {
-        "a": "\"Senhores\" é o tratamento; a busca é ser salvo.",
-        "c": "\"Fora\" descreve onde os trouxe; a pergunta é sobre ser salvo."
+        "b": "\"Fora\" descreve onde os trouxe; a pergunta é sobre ser salvo.",
+        "c": "\"Senhores\" é o tratamento; a busca é ser salvo."
       },
       "hint": "É a última palavra da pergunta.",
       "learningObjective": "Identificar o pedido do carcereiro.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Fechou as portas com mais força"
-        },
-        {
-          "id": "b",
           "text": "Abriu as portas e soltou as cadeias"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Apagou todas as luzes da cidade"
+        },
+        {
+          "id": "c",
+          "text": "Fechou as portas com mais força"
         },
         {
           "id": "d",
           "text": "Matou os guardas na hora"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todas as portas se abriram e as cadeias de todos se soltaram",
       "feedbackCorrect": "O terremoto abriu todas as portas e soltou as cadeias.",
       "feedbackWrong": {
-        "a": "As portas se abriram, não se fecharam.",
-        "c": "O texto fala da prisão, não das luzes da cidade.",
+        "b": "O texto fala da prisão, não das luzes da cidade.",
+        "c": "As portas se abriram, não se fecharam.",
         "d": "O texto não fala de mortes; fala de portas e cadeias."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Pense no que o abalo fez na prisão.",
       "learningObjective": "Observar o efeito do terremoto.",
       "evidence": [
         "Atos 16:26"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o preso se salva"
-        },
-        {
-          "id": "b",
           "text": "Crer salva a casa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Fugir resolve a vida"
+        },
+        {
+          "id": "c",
+          "text": "Só o preso se salva"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "você será salvo, você e sua família",
       "feedbackCorrect": "O convite alcança o carcereiro e a família pela fé.",
       "feedbackWrong": {
-        "a": "O texto inclui a família no mesmo convite.",
-        "c": "Ninguém foge: a resposta é crer no Senhor Jesus."
+        "b": "Ninguém foge: a resposta é crer no Senhor Jesus.",
+        "c": "O texto inclui a família no mesmo convite."
       },
       "hint": "Veja até onde vai o \"você será salvo\".",
       "learningObjective": "Ligar o versículo ao alcance da salvação.",
@@ -462,11 +462,11 @@
         },
         {
           "id": "b",
-          "text": "todos"
+          "text": "bradou"
         },
         {
           "id": "c",
-          "text": "bradou"
+          "text": "todos"
         }
       ],
       "correctOptionId": "a",
@@ -474,10 +474,10 @@
       "evidenceSpan": "Mas Paulo bradou em alta voz",
       "feedbackCorrect": "\"Mas\" vira a cena: em vez da morte, o brado que salva.",
       "feedbackWrong": {
-        "b": "\"Todos\" prova que ninguém fugiu; a virada começa em \"Mas\".",
-        "c": "\"Bradou\" é a ação; o marcador do contraste é \"Mas\"."
+        "b": "\"Bradou\" é a ação; o marcador do contraste é \"Mas\".",
+        "c": "\"Todos\" prova que ninguém fugiu; a virada começa em \"Mas\"."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Note o contraste que impede o suicídio.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Atos 16:28"
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O carcereiro celebra antes de perguntar nada"
+          "text": "A liberdade aberta não vira fuga: Paulo impede o desespero"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "A liberdade aberta não vira fuga: Paulo impede o desespero"
+          "text": "O carcereiro celebra antes de perguntar nada"
         },
         {
           "id": "d",
           "text": "As cadeias se soltam, e todos fogem em silêncio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não te faças nenhum mal, que todos aqui estamos",
       "feedbackCorrect": "Portas abertas, mas ninguém foge: Paulo cuida do carcereiro.",
       "feedbackWrong": {
-        "a": "Primeiro vem o desespero e a pergunta; a alegria vem depois.",
         "b": "Paulo permanece e brada que todos estão ali.",
+        "c": "Primeiro vem o desespero e a pergunta; a alegria vem depois.",
         "d": "O texto diz que todos estão ali, sem fuga."
       },
       "hint": "Junte portas abertas com o brado de Paulo.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "terremoto"
+          "text": "banquete"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "banquete"
+          "text": "terremoto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sobreveio um grande terremoto",
       "feedbackCorrect": "De repente veio um grande terremoto que abriu a prisão.",
       "feedbackWrong": {
-        "b": "Não foi silêncio: foi um grande terremoto.",
-        "c": "O banquete vem depois, na casa; aqui é o terremoto."
+        "a": "O banquete vem depois, na casa; aqui é o terremoto.",
+        "b": "Não foi silêncio: foi um grande terremoto."
       },
       "hint": "É o que abalou os alicerces.",
       "learningObjective": "Lembrar a ação que muda a cena.",
@@ -636,23 +636,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Salvos pelo jugo da lei"
+          "text": "Salvos pela graça de Jesus"
         },
         {
           "id": "b",
-          "text": "Salvos pela graça de Jesus"
+          "text": "Salvos pelo jugo da lei"
         },
         {
           "id": "c",
           "text": "Salvos sem o Senhor Jesus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Creia no Senhor Jesus e você será salvo",
       "feedbackCorrect": "No concílio, graça; em Filipos, crer no Senhor Jesus: o mesmo Salvador.",
       "feedbackWrong": {
-        "a": "Os dois textos apontam para Jesus, não para o jugo.",
+        "b": "Os dois textos apontam para Jesus, não para o jugo.",
         "c": "Em ambos o Senhor Jesus está no centro."
       },
       "hint": "Nos dois, a salvação passa pelo Senhor Jesus.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Creia"
-        },
-        {
-          "id": "b",
           "text": "você"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "família"
+        },
+        {
+          "id": "c",
+          "text": "Creia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Creia no Senhor Jesus e você será salvo",
       "feedbackCorrect": "\"Creia\" é o convite: a salvação começa na fé no Senhor Jesus.",
       "feedbackWrong": {
-        "b": "\"Você\" recebe a promessa; o verbo do convite é \"Creia\".",
-        "c": "A família é alcançada; o convite começa em \"Creia\"."
+        "a": "\"Você\" recebe a promessa; o verbo do convite é \"Creia\".",
+        "b": "A família é alcançada; o convite começa em \"Creia\"."
       },
       "hint": "É a primeira palavra da resposta.",
       "learningObjective": "Tocar o termo que sustenta a leitura.",
@@ -752,11 +752,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé no Senhor Jesus salva e muda a casa inteira"
+          "text": "O carcereiro crê sem ouvir a palavra de Deus"
         },
         {
           "id": "b",
-          "text": "O carcereiro crê sem ouvir a palavra de Deus"
+          "text": "A salvação é só do carcereiro, sem a família"
         },
         {
           "id": "c",
@@ -764,17 +764,17 @@
         },
         {
           "id": "d",
-          "text": "A salvação é só do carcereiro, sem a família"
+          "text": "A fé no Senhor Jesus salva e muda a casa inteira"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "com todos os seus, manifestou grande alegria por terem crido em Deus",
       "feedbackCorrect": "Crê, ouve a palavra, é batizado com a casa e se alegra.",
       "feedbackWrong": {
-        "b": "Atos 16:32 diz que falaram a palavra de Deus a ele e à casa.",
-        "c": "Paulo brada que todos estão ali.",
-        "d": "O texto inclui a família no convite e no batismo."
+        "a": "Atos 16:32 diz que falaram a palavra de Deus a ele e à casa.",
+        "b": "O texto inclui a família no convite e no batismo.",
+        "c": "Paulo brada que todos estão ali."
       },
       "hint": "Siga da pergunta até a alegria da casa.",
       "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -844,7 +844,7 @@
       "options": [
         {
           "id": "a",
-          "text": "César"
+          "text": "Jesus"
         },
         {
           "id": "b",
@@ -852,16 +852,16 @@
         },
         {
           "id": "c",
-          "text": "Jesus"
+          "text": "César"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Creia no Senhor Jesus e você será salvo",
       "feedbackCorrect": "O convite aponta para o Senhor Jesus: nele está a salvação.",
       "feedbackWrong": {
-        "a": "Não é César: o texto diz Senhor Jesus.",
-        "b": "Não é Herodes: o texto diz Senhor Jesus."
+        "b": "Não é Herodes: o texto diz Senhor Jesus.",
+        "c": "Não é César: o texto diz Senhor Jesus."
       },
       "hint": "É o nome que segue \"Senhor\" no convite.",
       "learningObjective": "Lembrar o nome que carrega a salvação.",
@@ -892,23 +892,23 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor abre o coração"
+          "text": "A lei fecha o coração"
         },
         {
           "id": "b",
-          "text": "A lei fecha o coração"
+          "text": "O Senhor abre o coração"
         },
         {
           "id": "c",
           "text": "Ninguém em Filipos crê"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Creia no Senhor Jesus e você será salvo",
       "feedbackCorrect": "Lídia e o carcereiro: o Senhor abre o coração e a fé salva.",
       "feedbackWrong": {
-        "b": "Nos dois casos o Senhor age para que haja fé.",
+        "a": "Nos dois casos o Senhor age para que haja fé.",
         "c": "Lídia e o carcereiro creem em Filipos."
       },
       "hint": "Pense em quem age no coração para haver fé.",

@@ -49,24 +49,24 @@
     "options": [
       {
         "id": "a",
-        "text": "principal"
-      },
-      {
-        "id": "b",
         "text": "aceitação"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "mundo"
+      },
+      {
+        "id": "c",
+        "text": "principal"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "dos quais eu sou o principal",
     "feedbackCorrect": "Principal.",
     "feedbackWrong": {
-      "b": "Da palavra.",
-      "c": "Onde veio."
+      "a": "Da palavra.",
+      "b": "Onde veio."
     },
     "hint": "Procure eu sou.",
     "learningObjective": "Identificar.",
@@ -89,29 +89,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Glória humana"
+        "text": "Ignorar o passado"
       },
       {
         "id": "b",
-        "text": "Condenação sem graça"
-      },
-      {
-        "id": "c",
         "text": "Misericórdia"
       },
       {
+        "id": "c",
+        "text": "Condenação sem graça"
+      },
+      {
         "id": "d",
-        "text": "Ignorar o passado"
+        "text": "Glória humana"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porém obtive misericórdia",
     "feedbackCorrect": "Misericórdia.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Há misericórdia.",
-      "d": "Há confissão."
+      "a": "Há confissão.",
+      "c": "Há misericórdia.",
+      "d": "Não."
     },
     "hint": "Leia o porém.",
     "learningObjective": "Observar.",
@@ -157,7 +157,7 @@
     "feedbackWrong": {
       "default": "Comece pela palavra fiel."
     },
-    "hint": "Comece.",
+    "hint": "Note a palavra fiel que alcança o principal.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 1:15"
@@ -179,23 +179,23 @@
     "options": [
       {
         "id": "a",
-        "text": "graça"
+        "text": "ira"
       },
       {
         "id": "b",
-        "text": "dúvida"
+        "text": "graça"
       },
       {
         "id": "c",
-        "text": "ira"
+        "text": "dúvida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a graça de nosso Senhor transbordou",
     "feedbackCorrect": "Graça.",
     "feedbackWrong": {
-      "b": "Não.",
+      "a": "Não.",
       "c": "Não."
     },
     "hint": "O sujeito.",
@@ -227,24 +227,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Salvar só justos"
+        "text": "Sem misericórdia"
       },
       {
         "id": "b",
-        "text": "Salvar pecadores"
+        "text": "Salvar só justos"
       },
       {
         "id": "c",
-        "text": "Sem misericórdia"
+        "text": "Salvar pecadores"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para salvar os pecadores",
     "feedbackCorrect": "Salvação.",
     "feedbackWrong": {
-      "a": "É pecadores.",
-      "c": "Há misericórdia."
+      "a": "Há misericórdia.",
+      "b": "É pecadores."
     },
     "hint": "O propósito.",
     "learningObjective": "Ligar.",
@@ -342,29 +342,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Cancela o evangelho"
+        "text": "Sem propósito"
       },
       {
         "id": "b",
-        "text": "Exclui outros pecadores"
+        "text": "Cancela o evangelho"
       },
       {
         "id": "c",
-        "text": "Serve de modelo da longanimidade de Cristo"
+        "text": "Exclui outros pecadores"
       },
       {
         "id": "d",
-        "text": "Sem propósito"
+        "text": "Modelo da longanimidade"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "servindo de modelo para aqueles que hão de crer",
     "feedbackCorrect": "Modelo.",
     "feedbackWrong": {
-      "a": "Há modelo.",
-      "b": "Para os que crerão.",
-      "d": "Há para que."
+      "a": "Há para que.",
+      "b": "Há modelo.",
+      "c": "Para os que crerão."
     },
     "hint": "Veja o para que.",
     "learningObjective": "Relacionar.",
@@ -410,7 +410,7 @@
     "feedbackWrong": {
       "default": "Comece pelo passado."
     },
-    "hint": "Siga.",
+    "hint": "Pense no hostil que a misericórdia faz modelo.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 1:13–15"
@@ -436,20 +436,20 @@
       },
       {
         "id": "b",
-        "text": "misericórdia"
+        "text": "glória"
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "misericórdia"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "porém obtive misericórdia",
     "feedbackCorrect": "Apesar do passado, Paulo obteve misericórdia.",
     "feedbackWrong": {
       "a": "O texto fala de misericórdia, não condenação.",
-      "c": "Glória não é o que ele diz ter obtido aqui."
+      "b": "Glória não é o que ele diz ter obtido aqui."
     },
     "hint": "Toque o que Paulo recebeu.",
     "learningObjective": "Lembrar.",
@@ -480,26 +480,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Salvar o perdido"
+        "text": "Sem pecadores"
       },
       {
         "id": "b",
-        "text": "Sem pecadores"
+        "text": "Salvar o perdido"
       },
       {
         "id": "c",
         "text": "Condenar só"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para salvar os pecadores",
     "feedbackCorrect": "Salvação.",
     "feedbackWrong": {
-      "b": "Há pecadores.",
+      "a": "Há pecadores.",
       "c": "É salvar."
     },
-    "hint": "Compare.",
+    "hint": "Compare o motivo da vinda nos dois textos.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 1:15",
@@ -596,7 +596,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo salva pecadores; a graça faz do pior um modelo"
+        "text": "Salva o pior como modelo"
       },
       {
         "id": "b",
@@ -604,11 +604,11 @@
       },
       {
         "id": "c",
-        "text": "Só quase justos são salvos"
+        "text": "Misericórdia sem passado"
       },
       {
         "id": "d",
-        "text": "Misericórdia sem passado"
+        "text": "Só quase justos são salvos"
       }
     ],
     "correctOptionId": "a",
@@ -617,10 +617,10 @@
     "feedbackCorrect": "Graça aos pecadores.",
     "feedbackWrong": {
       "b": "Há 1:17.",
-      "c": "É pecadores.",
-      "d": "Há passado."
+      "c": "Há passado.",
+      "d": "É pecadores."
     },
-    "hint": "Una.",
+    "hint": "Note o principal entre os pecadores salvos.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 1:15"
@@ -664,7 +664,7 @@
     "feedbackWrong": {
       "default": "Comece por Cristo."
     },
-    "hint": "Siga.",
+    "hint": "Pense no pecador que a misericórdia torna modelo.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 1:15",
@@ -691,11 +691,11 @@
       },
       {
         "id": "b",
-        "text": "templo"
+        "text": "trono"
       },
       {
         "id": "c",
-        "text": "trono"
+        "text": "templo"
       }
     ],
     "correctOptionId": "a",
@@ -703,8 +703,8 @@
     "evidenceSpan": "Cristo Jesus veio ao mundo para salvar os pecadores",
     "feedbackCorrect": "A palavra fiel diz que Cristo veio ao mundo para salvar pecadores.",
     "feedbackWrong": {
-      "b": "O texto não fala de templo.",
-      "c": "O destino da vinda aqui é o mundo."
+      "b": "O destino da vinda aqui é o mundo.",
+      "c": "O texto não fala de templo."
     },
     "hint": "Toque o destino da vinda.",
     "learningObjective": "Lembrar.",
@@ -735,26 +735,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem fé"
-      },
-      {
-        "id": "b",
         "text": "Graça que transborda"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Graça que some"
+      },
+      {
+        "id": "c",
+        "text": "Sem fé"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "a graça de nosso Senhor transbordou",
     "feedbackCorrect": "Graça abundante.",
     "feedbackWrong": {
-      "a": "Há fé e amor.",
-      "c": "Transbordou."
+      "b": "Transbordou.",
+      "c": "Há fé e amor."
     },
-    "hint": "Compare.",
+    "hint": "Compare o volume da graça nos dois textos.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 1:14",
@@ -811,23 +811,23 @@
     "options": [
       {
         "id": "a",
-        "text": "homens"
+        "text": "Cristo Jesus"
       },
       {
         "id": "b",
-        "text": "Cristo Jesus"
+        "text": "homens"
       },
       {
         "id": "c",
         "text": "Deus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Mediador entre Deus e os homens, Cristo Jesus",
     "feedbackCorrect": "Cristo Jesus.",
     "feedbackWrong": {
-      "a": "São o lado humano.",
+      "b": "São o lado humano.",
       "c": "É uma das partes."
     },
     "hint": "O nome.",
@@ -851,29 +851,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Que a oração cesse"
-      },
-      {
-        "id": "b",
         "text": "Que ninguém seja salvo"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Que só autoridades creiam"
       },
       {
+        "id": "c",
+        "text": "Salvos e à verdade"
+      },
+      {
         "id": "d",
-        "text": "Que todos sejam salvos e conheçam a verdade"
+        "text": "Que a oração cesse"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "que todos os homens sejam salvos e cheguem ao pleno conhecimento da verdade",
     "feedbackCorrect": "Todos salvos.",
     "feedbackWrong": {
-      "a": "Há oração.",
-      "b": "Há anseio.",
-      "c": "É todos."
+      "a": "Há anseio.",
+      "b": "É todos.",
+      "d": "Há oração."
     },
     "hint": "Leia o anseio.",
     "learningObjective": "Observar.",
@@ -919,7 +919,7 @@
     "feedbackWrong": {
       "default": "Comece por Porquanto."
     },
-    "hint": "Comece.",
+    "hint": "Repare no único Deus ligado ao Mediador.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 2:5"
@@ -989,7 +989,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Orar por todos"
+        "text": "Orar por ninguém"
       },
       {
         "id": "b",
@@ -997,16 +997,16 @@
       },
       {
         "id": "c",
-        "text": "Orar por ninguém"
+        "text": "Orar por todos"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "por todos os homens",
     "feedbackCorrect": "Por todos.",
     "feedbackWrong": {
-      "b": "Há súplicas.",
-      "c": "É por todos."
+      "a": "É por todos.",
+      "b": "Há súplicas."
     },
     "hint": "O alcance.",
     "learningObjective": "Ligar.",
@@ -1064,7 +1064,7 @@
     "options": [
       {
         "id": "a",
-        "text": "destaque"
+        "text": "para que tenhamos"
       },
       {
         "id": "b",
@@ -1072,16 +1072,16 @@
       },
       {
         "id": "c",
-        "text": "para que tenhamos"
+        "text": "destaque"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para que tenhamos uma vida tranquila e serena",
     "feedbackCorrect": "Para que.",
     "feedbackWrong": {
-      "a": "Posição.",
-      "b": "Alvo."
+      "b": "Alvo.",
+      "c": "Posição."
     },
     "hint": "A finalidade.",
     "learningObjective": "Reconhecer.",
@@ -1104,29 +1104,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Orar por todos porque Deus quer salvá-los"
-      },
-      {
-        "id": "b",
         "text": "Deus não quer salvação"
       },
       {
+        "id": "b",
+        "text": "Orar só por si"
+      },
+      {
         "id": "c",
-        "text": "Sem mediador"
+        "text": "Ore porque Deus salva"
       },
       {
         "id": "d",
-        "text": "Orar só por si"
+        "text": "Sem mediador"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele anseia que todos os homens sejam salvos",
     "feedbackCorrect": "Oração e desejo divino.",
     "feedbackWrong": {
-      "b": "Há anseio.",
-      "c": "Há mediador.",
-      "d": "É por todos."
+      "a": "Há anseio.",
+      "b": "É por todos.",
+      "d": "Há mediador."
     },
     "hint": "Una oração e anseio.",
     "learningObjective": "Relacionar.",
@@ -1172,7 +1172,7 @@
     "feedbackWrong": {
       "default": "Comece pela oração."
     },
-    "hint": "Siga.",
+    "hint": "Pense no resgate que pede oração pelas autoridades.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 2:1",
@@ -1262,7 +1262,7 @@
       "b": "Há resgate.",
       "c": "É um só."
     },
-    "hint": "Compare.",
+    "hint": "Compare quem fica entre Deus e os homens.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 2:5",
@@ -1319,24 +1319,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ira"
+        "text": "mãos santas"
       },
       {
         "id": "b",
-        "text": "lugares"
+        "text": "ira"
       },
       {
         "id": "c",
-        "text": "mãos santas"
+        "text": "lugares"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "levantando mãos santas",
     "feedbackCorrect": "Mãos santas.",
     "feedbackWrong": {
-      "a": "Sem ira.",
-      "b": "Onde."
+      "b": "Sem ira.",
+      "c": "Onde."
     },
     "hint": "O que levantam.",
     "learningObjective": "Sustentar.",
@@ -1359,11 +1359,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Orações com ira"
+        "text": "Oração, mediador e resgate"
       },
       {
         "id": "b",
-        "text": "Orar por todos porque há um mediador e resgate"
+        "text": "Salvação só de poucos sem oração"
       },
       {
         "id": "c",
@@ -1371,19 +1371,19 @@
       },
       {
         "id": "d",
-        "text": "Salvação só de poucos sem oração"
+        "text": "Orações com ira"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "um só Mediador entre Deus e os homens, Cristo Jesus",
     "feedbackCorrect": "Oração e mediação.",
     "feedbackWrong": {
-      "a": "Sem ira.",
+      "b": "Há anseio e oração.",
       "c": "É um só.",
-      "d": "Há anseio e oração."
+      "d": "Sem ira."
     },
-    "hint": "Una.",
+    "hint": "Note o mediador que motiva a oração.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 2:5"
@@ -1427,7 +1427,7 @@
     "feedbackWrong": {
       "default": "Comece pelo desejo."
     },
-    "hint": "Siga.",
+    "hint": "Note o anseio de Deus e as mãos levantadas.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 2:4",
@@ -1451,24 +1451,24 @@
     "options": [
       {
         "id": "a",
-        "text": "império"
+        "text": "Mediador"
       },
       {
         "id": "b",
-        "text": "templo"
+        "text": "Sacerdote"
       },
       {
         "id": "c",
-        "text": "Mediador"
+        "text": "Profeta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "um só Mediador",
     "feedbackCorrect": "Mediador.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "b": "Não é \"Sacerdote\". O versículo diz \"Mediador\": um só Mediador.",
+      "c": "Não é \"Profeta\". O versículo diz \"Mediador\": um só Mediador."
     },
     "hint": "O termo.",
     "learningObjective": "Lembrar.",
@@ -1503,22 +1503,22 @@
       },
       {
         "id": "b",
-        "text": "Resgate por muitos"
+        "text": "Resgate cancelado"
       },
       {
         "id": "c",
-        "text": "Resgate cancelado"
+        "text": "Resgate por muitos"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Ele se entregou como resgate por todos",
     "feedbackCorrect": "Resgate.",
     "feedbackWrong": {
       "a": "Há entrega.",
-      "c": "Há resgate."
+      "b": "Há resgate."
     },
-    "hint": "Compare.",
+    "hint": "Compare a entrega da vida nos dois textos.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 2:6",
@@ -1615,29 +1615,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Sejam primeiramente testados"
-      },
-      {
-        "id": "b",
         "text": "Evitem qualquer teste"
       },
       {
+        "id": "b",
+        "text": "Sejam primeiramente testados"
+      },
+      {
         "id": "c",
-        "text": "Busquem lucro desonesto"
+        "text": "Ignorem a consciência"
       },
       {
         "id": "d",
-        "text": "Ignorem a consciência"
+        "text": "Busquem lucro desonesto"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "sejam primeiramente testados",
     "feedbackCorrect": "Testados.",
     "feedbackWrong": {
-      "b": "Há teste.",
-      "c": "Proibido.",
-      "d": "Há consciência limpa."
+      "a": "Há teste.",
+      "c": "Há consciência limpa.",
+      "d": "Proibido."
     },
     "hint": "Leia o antes.",
     "learningObjective": "Observar.",
@@ -1683,7 +1683,7 @@
     "feedbackWrong": {
       "default": "Comece pela casa."
     },
-    "hint": "Comece.",
+    "hint": "Note a casa que sustenta a verdade.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 3:15"
@@ -1753,7 +1753,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só prédio"
+        "text": "Coluna da verdade"
       },
       {
         "id": "b",
@@ -1761,16 +1761,16 @@
       },
       {
         "id": "c",
-        "text": "Coluna da verdade"
+        "text": "Só prédio"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "coluna e sustentáculo da verdade",
     "feedbackCorrect": "Coluna.",
     "feedbackWrong": {
-      "a": "É a igreja.",
-      "b": "Há verdade."
+      "b": "Há verdade.",
+      "c": "É a igreja."
     },
     "hint": "A definição.",
     "learningObjective": "Ligar.",
@@ -1828,7 +1828,7 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "vivo"
       },
       {
         "id": "b",
@@ -1836,16 +1836,16 @@
       },
       {
         "id": "c",
-        "text": "vivo"
+        "text": "para que"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "para que entendas como deves agir",
     "feedbackCorrect": "Para que.",
     "feedbackWrong": {
-      "b": "Objeto.",
-      "c": "Qualidade."
+      "a": "Qualidade.",
+      "b": "Objeto."
     },
     "hint": "Finalidade.",
     "learningObjective": "Reconhecer.",
@@ -1868,7 +1868,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A igreja sustenta a verdade cujo centro é o mistério da piedade"
+        "text": "Sustenta o mistério"
       },
       {
         "id": "b",
@@ -1876,11 +1876,11 @@
       },
       {
         "id": "c",
-        "text": "Piedade só humana"
+        "text": "A verdade ignora Cristo"
       },
       {
         "id": "d",
-        "text": "A verdade ignora Cristo"
+        "text": "Piedade só humana"
       }
     ],
     "correctOptionId": "a",
@@ -1889,10 +1889,10 @@
     "feedbackCorrect": "Coluna e mistério.",
     "feedbackWrong": {
       "b": "Há mistério.",
-      "c": "Há hino.",
-      "d": "Há Cristo."
+      "c": "Há Cristo.",
+      "d": "Há hino."
     },
-    "hint": "Una.",
+    "hint": "Note a coluna e o mistério da piedade.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 3:15–16"
@@ -1936,7 +1936,7 @@
     "feedbackWrong": {
       "default": "Comece pelos diáconos."
     },
-    "hint": "Siga.",
+    "hint": "Note o serviço da casa e o mistério da piedade.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 3:8",
@@ -1960,7 +1960,7 @@
     "options": [
       {
         "id": "a",
-        "text": "contra"
+        "text": "sem"
       },
       {
         "id": "b",
@@ -1968,7 +1968,7 @@
       },
       {
         "id": "c",
-        "text": "sem"
+        "text": "contra"
       }
     ],
     "correctOptionId": "b",
@@ -2007,11 +2007,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem igreja"
+        "text": "Coluna falsa"
       },
       {
         "id": "b",
-        "text": "Coluna falsa"
+        "text": "Sem igreja"
       },
       {
         "id": "c",
@@ -2023,10 +2023,10 @@
     "evidenceSpan": "a casa de Deus, que é a igreja do Deus vivo",
     "feedbackCorrect": "Casa.",
     "feedbackWrong": {
-      "a": "Há igreja.",
-      "b": "Há verdade."
+      "a": "Há verdade.",
+      "b": "Há igreja."
     },
-    "hint": "Compare.",
+    "hint": "Compare onde o povo de Deus habita.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 3:15",
@@ -2087,20 +2087,20 @@
       },
       {
         "id": "b",
-        "text": "manifestado"
+        "text": "piedade"
       },
       {
         "id": "c",
-        "text": "piedade"
+        "text": "manifestado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "manifestado na carne",
     "feedbackCorrect": "Manifestado.",
     "feedbackWrong": {
       "a": "Adjetivo.",
-      "c": "Tema."
+      "b": "Tema."
     },
     "hint": "O primeiro.",
     "learningObjective": "Sustentar.",
@@ -2123,7 +2123,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Igreja que guarda a verdade centrada em Cristo"
+        "text": "Verdade em Cristo"
       },
       {
         "id": "b",
@@ -2131,11 +2131,11 @@
       },
       {
         "id": "c",
-        "text": "Diáconos sem caráter"
+        "text": "Piedade sem Cristo"
       },
       {
         "id": "d",
-        "text": "Piedade sem Cristo"
+        "text": "Diáconos sem caráter"
       }
     ],
     "correctOptionId": "a",
@@ -2144,10 +2144,10 @@
     "feedbackCorrect": "Verdade em Cristo.",
     "feedbackWrong": {
       "b": "Há coluna.",
-      "c": "Há caráter.",
-      "d": "Há mistério."
+      "c": "Há mistério.",
+      "d": "Há caráter."
     },
-    "hint": "Una.",
+    "hint": "Note quem é o centro da coluna.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 3:15"
@@ -2213,7 +2213,7 @@
     "options": [
       {
         "id": "a",
-        "text": "dúvida"
+        "text": "piedade"
       },
       {
         "id": "b",
@@ -2221,16 +2221,16 @@
       },
       {
         "id": "c",
-        "text": "piedade"
+        "text": "dúvida"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mistério da piedade",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "b": "Não.",
+      "c": "Não."
     },
     "hint": "O termo.",
     "learningObjective": "Lembrar.",
@@ -2261,26 +2261,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem encarnação"
+        "text": "Manifestado na carne"
       },
       {
         "id": "b",
-        "text": "Manifestado na carne"
+        "text": "Sem encarnação"
       },
       {
         "id": "c",
         "text": "Glória negada"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "manifestado na carne",
     "feedbackCorrect": "Carne.",
     "feedbackWrong": {
-      "a": "Há manifesto.",
+      "b": "Há manifesto.",
       "c": "Há glória."
     },
-    "hint": "Compare.",
+    "hint": "Compare como o Verbo aparece entre nós.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 3:16",
@@ -2337,7 +2337,7 @@
     "options": [
       {
         "id": "a",
-        "text": "histórias"
+        "text": "fábulas"
       },
       {
         "id": "b",
@@ -2345,7 +2345,7 @@
       },
       {
         "id": "c",
-        "text": "fábulas"
+        "text": "histórias"
       }
     ],
     "correctOptionId": "b",
@@ -2377,29 +2377,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Tudo o que Deus criou é bom"
+        "text": "Alimentos são sempre maus"
       },
       {
         "id": "b",
-        "text": "Casamento é proibido por Deus"
-      },
-      {
-        "id": "c",
         "text": "Nada é bom"
       },
       {
+        "id": "c",
+        "text": "Tudo o que Deus criou é bom"
+      },
+      {
         "id": "d",
-        "text": "Alimentos são sempre maus"
+        "text": "Casamento é proibido por Deus"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "tudo o que Deus criou é bom",
     "feedbackCorrect": "Criação boa.",
     "feedbackWrong": {
-      "b": "Proibição é falsa.",
-      "c": "É bom.",
-      "d": "Com graças."
+      "a": "Com graças.",
+      "b": "É bom.",
+      "d": "Proibição é falsa."
     },
     "hint": "Leia.",
     "learningObjective": "Observar.",
@@ -2445,7 +2445,7 @@
     "feedbackWrong": {
       "default": "Comece pelo exercício físico."
     },
-    "hint": "Comece.",
+    "hint": "Note o pouco valor do físico diante da piedade.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 4:8"
@@ -2467,24 +2467,24 @@
     "options": [
       {
         "id": "a",
-        "text": "morto"
+        "text": "vivo"
       },
       {
         "id": "b",
-        "text": "distante"
+        "text": "morto"
       },
       {
         "id": "c",
-        "text": "vivo"
+        "text": "distante"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "esperança no Deus vivo",
     "feedbackCorrect": "Vivo.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "b": "Não.",
+      "c": "Não."
     },
     "hint": "Qual Deus.",
     "learningObjective": "Lembrar.",
@@ -2590,24 +2590,24 @@
     "options": [
       {
         "id": "a",
-        "text": "vida"
+        "text": "pouco"
       },
       {
         "id": "b",
-        "text": "mas"
+        "text": "vida"
       },
       {
         "id": "c",
-        "text": "pouco"
+        "text": "mas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "mas a piedade é proveitosa",
     "feedbackCorrect": "Mas.",
     "feedbackWrong": {
-      "a": "Da promessa.",
-      "c": "Do físico."
+      "a": "Do físico.",
+      "b": "Da promessa."
     },
     "hint": "A conjunção.",
     "learningObjective": "Reconhecer.",
@@ -2630,19 +2630,19 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorar a piedade"
-      },
-      {
-        "id": "b",
-        "text": "Rejeitar fábulas e exercitar a piedade proveitosa"
-      },
-      {
-        "id": "c",
         "text": "Só treinar o corpo"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Exercite a piedade"
+      },
+      {
+        "id": "c",
         "text": "Abraçar fábulas"
+      },
+      {
+        "id": "d",
+        "text": "Ignorar a piedade"
       }
     ],
     "correctOptionId": "b",
@@ -2650,11 +2650,11 @@
     "evidenceSpan": "exercita-te pessoalmente na piedade",
     "feedbackCorrect": "Fábulas fora; piedade dentro.",
     "feedbackWrong": {
-      "a": "Há exercício.",
-      "c": "Pouco valor.",
-      "d": "Rejeita."
+      "a": "Pouco valor.",
+      "c": "Rejeita.",
+      "d": "Há exercício."
     },
-    "hint": "Una.",
+    "hint": "Note as fábulas e o treino da piedade.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 4:7–8"
@@ -2698,7 +2698,7 @@
     "feedbackWrong": {
       "default": "Comece pelo alerta."
     },
-    "hint": "Siga.",
+    "hint": "Pense no alerta que pede criação boa e piedade.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 4:1",
@@ -2722,7 +2722,7 @@
     "options": [
       {
         "id": "a",
-        "text": "inútil"
+        "text": "proveitosa"
       },
       {
         "id": "b",
@@ -2730,16 +2730,16 @@
       },
       {
         "id": "c",
-        "text": "proveitosa"
+        "text": "inútil"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "mas a piedade é proveitosa em todas as coisas",
     "feedbackCorrect": "A piedade é proveitosa em todas as coisas.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário.",
-      "b": "O contraste com o exercício físico mostra o valor da piedade."
+      "b": "O contraste com o exercício físico mostra o valor da piedade.",
+      "c": "O texto diz o contrário."
     },
     "hint": "Toque o adjetivo da piedade.",
     "learningObjective": "Lembrar.",
@@ -2774,22 +2774,22 @@
       },
       {
         "id": "b",
-        "text": "Piedade inútil"
+        "text": "Piedade proveitosa"
       },
       {
         "id": "c",
-        "text": "Piedade proveitosa"
+        "text": "Piedade inútil"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "a piedade é proveitosa em todas as coisas",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
       "a": "Há contentamento depois.",
-      "b": "É proveitosa."
+      "c": "É proveitosa."
     },
-    "hint": "Compare.",
+    "hint": "Compare o valor da piedade nos dois versos.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 4:8",
@@ -2886,11 +2886,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem esperança"
+        "text": "Fábulas bastam"
       },
       {
         "id": "b",
-        "text": "Fábulas bastam"
+        "text": "Sem esperança"
       },
       {
         "id": "c",
@@ -2898,7 +2898,7 @@
       },
       {
         "id": "d",
-        "text": "Piedade com promessa supera regras falsas e o mero físico"
+        "text": "Piedade com vida prometida"
       }
     ],
     "correctOptionId": "d",
@@ -2906,11 +2906,11 @@
     "evidenceSpan": "traz a promessa da vida que agora é e da que há de ser",
     "feedbackCorrect": "Piedade promissora.",
     "feedbackWrong": {
-      "a": "Há esperança.",
-      "b": "Rejeitar.",
+      "a": "Rejeitar.",
+      "b": "Há esperança.",
       "c": "É falso."
     },
-    "hint": "Una.",
+    "hint": "Note a promessa que a piedade carrega.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 4:8"
@@ -2954,7 +2954,7 @@
     "feedbackWrong": {
       "default": "Comece pelas fábulas."
     },
-    "hint": "Siga.",
+    "hint": "Pense no treino longe das fábulas, firme no Deus vivo.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 4:7",
@@ -2981,20 +2981,20 @@
       },
       {
         "id": "b",
-        "text": "promessa"
+        "text": "dúvida"
       },
       {
         "id": "c",
-        "text": "dúvida"
+        "text": "promessa"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "traz a promessa da vida",
     "feedbackCorrect": "Promessa.",
     "feedbackWrong": {
       "a": "Não.",
-      "c": "Não."
+      "b": "Não."
     },
     "hint": "O que traz.",
     "learningObjective": "Lembrar.",
@@ -3025,7 +3025,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem graças"
+        "text": "Criação má"
       },
       {
         "id": "b",
@@ -3033,7 +3033,7 @@
       },
       {
         "id": "c",
-        "text": "Criação má"
+        "text": "Sem graças"
       }
     ],
     "correctOptionId": "b",
@@ -3041,10 +3041,10 @@
     "evidenceSpan": "tudo o que Deus criou é bom",
     "feedbackCorrect": "Criação boa.",
     "feedbackWrong": {
-      "a": "Há graças.",
-      "c": "É bom."
+      "a": "É bom.",
+      "c": "Há graças."
     },
-    "hint": "Compare.",
+    "hint": "Compare o juízo de Deus sobre o que criou.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 4:4",
@@ -3101,11 +3101,11 @@
     "options": [
       {
         "id": "a",
-        "text": "infiel"
+        "text": "casa"
       },
       {
         "id": "b",
-        "text": "casa"
+        "text": "infiel"
       },
       {
         "id": "c",
@@ -3117,8 +3117,8 @@
     "evidenceSpan": "negou a fé",
     "feedbackCorrect": "A fé.",
     "feedbackWrong": {
-      "a": "Comparação.",
-      "b": "Quem cuidar."
+      "a": "Quem cuidar.",
+      "b": "Comparação."
     },
     "hint": "O objeto.",
     "learningObjective": "Identificar.",
@@ -3141,29 +3141,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorá-las"
-      },
-      {
-        "id": "b",
-        "text": "Negar-lhes oração"
-      },
-      {
-        "id": "c",
         "text": "Honrá-las"
       },
       {
-        "id": "d",
+        "id": "b",
         "text": "Repreendê-las com severidade"
+      },
+      {
+        "id": "c",
+        "text": "Ignorá-las"
+      },
+      {
+        "id": "d",
+        "text": "Negar-lhes oração"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Honre as viúvas que de fato são viúvas",
     "feedbackCorrect": "Honrar.",
     "feedbackWrong": {
-      "a": "Há honra.",
-      "b": "Há oração.",
-      "d": "É com idosos."
+      "b": "É com idosos.",
+      "c": "Há honra.",
+      "d": "Há oração."
     },
     "hint": "Leia.",
     "learningObjective": "Observar.",
@@ -3209,7 +3209,7 @@
     "feedbackWrong": {
       "default": "Comece pela proibição."
     },
-    "hint": "Comece.",
+    "hint": "Note a severidade trocada por exortação familiar.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 5:1"
@@ -3235,20 +3235,20 @@
       },
       {
         "id": "b",
-        "text": "piedade"
+        "text": "ódio"
       },
       {
         "id": "c",
-        "text": "ódio"
+        "text": "piedade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "exercer piedade para com a própria casa",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
       "a": "Não.",
-      "c": "Não."
+      "b": "Não."
     },
     "hint": "O exercício.",
     "learningObjective": "Lembrar.",
@@ -3354,24 +3354,24 @@
     "options": [
       {
         "id": "a",
-        "text": "primeiro"
+        "text": "netos"
       },
       {
         "id": "b",
-        "text": "pois"
+        "text": "primeiro"
       },
       {
         "id": "c",
-        "text": "netos"
+        "text": "pois"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "pois isto é aceitável diante de Deus",
     "feedbackCorrect": "Pois.",
     "feedbackWrong": {
-      "a": "Ordem.",
-      "c": "Quem."
+      "a": "Quem.",
+      "b": "Ordem."
     },
     "hint": "A ligação.",
     "learningObjective": "Reconhecer.",
@@ -3394,7 +3394,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Piedade doméstica; falhar nela é negar a fé"
+        "text": "Severidade com idosos"
       },
       {
         "id": "b",
@@ -3402,23 +3402,23 @@
       },
       {
         "id": "c",
-        "text": "Severidade com idosos"
+        "text": "Só cuidar de estranhos"
       },
       {
         "id": "d",
-        "text": "Só cuidar de estranhos"
+        "text": "Falhar em casa nega fé"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "negou a fé e é pior do que um infiel",
     "feedbackCorrect": "Casa e fé.",
     "feedbackWrong": {
+      "a": "Há exortação.",
       "b": "Há ligação.",
-      "c": "Há exortação.",
-      "d": "Há própria casa."
+      "c": "Há própria casa."
     },
-    "hint": "Una.",
+    "hint": "Note quem nega a fé ao largar a casa.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 5:4–8"
@@ -3462,7 +3462,7 @@
     "feedbackWrong": {
       "default": "Comece pelo trato."
     },
-    "hint": "Siga.",
+    "hint": "Repare no respeito que inclui viúvas e a casa.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 5:1",
@@ -3538,22 +3538,22 @@
       },
       {
         "id": "b",
-        "text": "Cuidar de viúvas"
+        "text": "Sem religião"
       },
       {
         "id": "c",
-        "text": "Sem religião"
+        "text": "Cuidar de viúvas"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Honre as viúvas que de fato são viúvas",
     "feedbackCorrect": "Viúvas.",
     "feedbackWrong": {
       "a": "Há honra.",
-      "c": "Há piedade."
+      "b": "Há piedade."
     },
-    "hint": "Compare.",
+    "hint": "Compare o trato com viúvas nos dois textos.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 5:3",
@@ -3614,20 +3614,20 @@
       },
       {
         "id": "b",
-        "text": "especialmente"
+        "text": "infiel"
       },
       {
         "id": "c",
-        "text": "infiel"
+        "text": "especialmente"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "é pior do que um infiel",
     "feedbackCorrect": "Quem não cuida dos seus é pior do que um infiel.",
     "feedbackWrong": {
       "a": "Cuida é o verbo omitido, não o veredito.",
-      "b": "Especialmente marca a prioridade da casa."
+      "c": "Especialmente marca a prioridade da casa."
     },
     "hint": "Toque a comparação final.",
     "learningObjective": "Sustentar.",
@@ -3650,15 +3650,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Fé dispensa a família"
-      },
-      {
-        "id": "b",
         "text": "Ignorar viúvas"
       },
       {
+        "id": "b",
+        "text": "Fé dispensa a família"
+      },
+      {
         "id": "c",
-        "text": "Fé se prova no cuidado respeitoso da casa e das viúvas"
+        "text": "A fé se prova em casa"
       },
       {
         "id": "d",
@@ -3670,11 +3670,11 @@
     "evidenceSpan": "negou a fé e é pior do que um infiel",
     "feedbackCorrect": "Cuidado e fé.",
     "feedbackWrong": {
-      "a": "Nega.",
-      "b": "Há honra.",
+      "a": "Há honra.",
+      "b": "Nega.",
       "d": "Há exortação."
     },
-    "hint": "Una.",
+    "hint": "Note a fé de quem cuida da própria casa.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 5:8"
@@ -3718,7 +3718,7 @@
     "feedbackWrong": {
       "default": "Comece pelo trato."
     },
-    "hint": "Siga.",
+    "hint": "Pense no respeito doméstico e no risco de negar a fé.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 5:1",
@@ -3742,7 +3742,7 @@
     "options": [
       {
         "id": "a",
-        "text": "lei"
+        "text": "fé"
       },
       {
         "id": "b",
@@ -3750,16 +3750,16 @@
       },
       {
         "id": "c",
-        "text": "fé"
+        "text": "lei"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "negou a fé",
     "feedbackCorrect": "Fé.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Quem cuidar."
+      "b": "Quem cuidar.",
+      "c": "Não."
     },
     "hint": "O termo.",
     "learningObjective": "Lembrar.",
@@ -3790,26 +3790,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Honrar a família"
-      },
-      {
-        "id": "b",
         "text": "Abandonar pais"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sem cuidado"
+      },
+      {
+        "id": "c",
+        "text": "Honrar a família"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "especialmente dos que pertencem à sua própria casa",
     "feedbackCorrect": "Casa.",
     "feedbackWrong": {
-      "b": "Há cuidar.",
-      "c": "Há cuidado."
+      "a": "Há cuidar.",
+      "b": "Há cuidado."
     },
-    "hint": "Compare.",
+    "hint": "Compare o dever para com os da casa.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 5:8",
@@ -3866,24 +3866,24 @@
     "options": [
       {
         "id": "a",
-        "text": "amor ao dinheiro"
-      },
-      {
-        "id": "b",
         "text": "justiça"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "fé"
+      },
+      {
+        "id": "c",
+        "text": "amor ao dinheiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "o amor ao dinheiro é a raiz de todos os males",
     "feedbackCorrect": "Amor ao dinheiro.",
     "feedbackWrong": {
-      "b": "Perseguir.",
-      "c": "Desviam dela."
+      "a": "Perseguir.",
+      "b": "Desviam dela."
     },
     "hint": "A raiz.",
     "learningObjective": "Identificar.",
@@ -3906,28 +3906,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Lutar o bom combate da fé"
+        "text": "Abandonar a vida eterna"
       },
       {
         "id": "b",
-        "text": "Fugir da justiça"
+        "text": "Lutar o bom combate da fé"
       },
       {
         "id": "c",
-        "text": "Abandonar a vida eterna"
+        "text": "Fugir da justiça"
       },
       {
         "id": "d",
         "text": "Amar o dinheiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Luta o bom combate da fé",
     "feedbackCorrect": "Boa luta.",
     "feedbackWrong": {
-      "b": "Perseguir.",
-      "c": "Aproveitar.",
+      "a": "Aproveitar.",
+      "c": "Perseguir.",
       "d": "Fugir."
     },
     "hint": "Leia.",
@@ -3974,7 +3974,7 @@
     "feedbackWrong": {
       "default": "Comece pelo ganho."
     },
-    "hint": "Comece.",
+    "hint": "Note o ganho da piedade diante do que se leva.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 6:6–7"
@@ -3996,23 +3996,23 @@
     "options": [
       {
         "id": "a",
-        "text": "justiça"
+        "text": "ganância"
       },
       {
         "id": "b",
-        "text": "ganância"
+        "text": "justiça"
       },
       {
         "id": "c",
         "text": "ruína"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "persegue a justiça",
     "feedbackCorrect": "Justiça.",
     "feedbackWrong": {
-      "b": "Fugir.",
+      "a": "Fugir.",
       "c": "Do desejo."
     },
     "hint": "O que perseguir.",
@@ -4044,7 +4044,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só enriquecer"
+        "text": "Piedade com contentamento"
       },
       {
         "id": "b",
@@ -4052,16 +4052,16 @@
       },
       {
         "id": "c",
-        "text": "Piedade com contentamento"
+        "text": "Só enriquecer"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Ganho.",
     "feedbackWrong": {
-      "a": "É o contraste.",
-      "b": "Há ganho."
+      "b": "Há ganho.",
+      "c": "É o contraste."
     },
     "hint": "A definição.",
     "learningObjective": "Ligar.",
@@ -4119,23 +4119,23 @@
     "options": [
       {
         "id": "a",
-        "text": "tu"
+        "text": "antes"
       },
       {
         "id": "b",
-        "text": "antes"
+        "text": "tu"
       },
       {
         "id": "c",
         "text": "foge"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "antes, persegue a justiça",
     "feedbackCorrect": "Antes.",
     "feedbackWrong": {
-      "a": "Vocativo.",
+      "b": "Vocativo.",
       "c": "Ação."
     },
     "hint": "O contraste.",
@@ -4159,11 +4159,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Da fé à ruína desejada"
+        "text": "Fuja do perigo à justiça"
       },
       {
         "id": "b",
-        "text": "Do perigo de enriquecer à fuga e à justiça"
+        "text": "Da fé à ruína desejada"
       },
       {
         "id": "c",
@@ -4174,16 +4174,16 @@
         "text": "Da luta ao amor ao dinheiro"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "foge dessas coisas; antes, persegue a justiça",
     "feedbackCorrect": "Fuga e perseguição.",
     "feedbackWrong": {
-      "a": "Há luta.",
+      "b": "Há luta.",
       "c": "Há fuga.",
       "d": "Há fuga do dinheiro."
     },
-    "hint": "Una.",
+    "hint": "Note o perigo e a fuga para a justiça.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 6:9–11"
@@ -4227,7 +4227,7 @@
     "feedbackWrong": {
       "default": "Comece pelo ganho."
     },
-    "hint": "Siga.",
+    "hint": "Pense no contentamento e na luta contra o enriquecer.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 6:6",
@@ -4251,7 +4251,7 @@
     "options": [
       {
         "id": "a",
-        "text": "persegue"
+        "text": "foge"
       },
       {
         "id": "b",
@@ -4259,16 +4259,16 @@
       },
       {
         "id": "c",
-        "text": "foge"
+        "text": "persegue"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "antes, persegue a justiça",
     "feedbackCorrect": "Depois de fugir, o homem de Deus persegue a justiça.",
     "feedbackWrong": {
-      "b": "O texto manda perseguir, não esquecer.",
-      "c": "Foge é o primeiro verbo; o complemento é outro."
+      "a": "Foge é o primeiro verbo; o complemento é outro.",
+      "b": "O texto manda perseguir, não esquecer."
     },
     "hint": "Toque o verbo positivo após o contraste.",
     "learningObjective": "Lembrar.",
@@ -4318,7 +4318,7 @@
       "b": "É o oposto.",
       "c": "Há piedade."
     },
-    "hint": "Compare.",
+    "hint": "Compare o que basta nos dois textos.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 6:6",
@@ -4375,24 +4375,24 @@
     "options": [
       {
         "id": "a",
-        "text": "chamado"
-      },
-      {
-        "id": "b",
         "text": "vida eterna"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "combate"
+      },
+      {
+        "id": "c",
+        "text": "chamado"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "Aproveita a vida eterna",
     "feedbackCorrect": "Vida eterna.",
     "feedbackWrong": {
-      "a": "Chamado marca o propósito da vida eterna.",
-      "c": "Combate é a luta da fé, não o que se aproveita."
+      "b": "Combate é a luta da fé, não o que se aproveita.",
+      "c": "Chamado marca o propósito da vida eterna."
     },
     "hint": "O objeto.",
     "learningObjective": "Sustentar.",
@@ -4415,15 +4415,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Buscar enriquecer como ganho máximo"
+        "text": "Sem confissão"
       },
       {
         "id": "b",
-        "text": "Abandonar a justiça"
+        "text": "Buscar enriquecer como ganho máximo"
       },
       {
         "id": "c",
-        "text": "Sem confissão"
+        "text": "Abandonar a justiça"
       },
       {
         "id": "d",
@@ -4435,11 +4435,11 @@
     "evidenceSpan": "foge dessas coisas; antes, persegue a justiça",
     "feedbackCorrect": "Fuga e luta.",
     "feedbackWrong": {
-      "a": "É o perigo.",
-      "b": "Há perseguir.",
-      "c": "Há confissão."
+      "a": "Há confissão.",
+      "b": "É o perigo.",
+      "c": "Há perseguir."
     },
-    "hint": "Una.",
+    "hint": "Note a fuga e a boa luta do homem de Deus.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 6:11"
@@ -4483,7 +4483,7 @@
     "feedbackWrong": {
       "default": "Comece pelo ganho."
     },
-    "hint": "Siga.",
+    "hint": "Pense no ganho da piedade e na luta contra o dinheiro.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 6:6",
@@ -4507,23 +4507,23 @@
     "options": [
       {
         "id": "a",
-        "text": "ódio"
-      },
-      {
-        "id": "b",
         "text": "contentamento"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "orgulho"
+      },
+      {
+        "id": "c",
+        "text": "ódio"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
-      "a": "Não.",
+      "b": "Não.",
       "c": "Não."
     },
     "hint": "O parceiro.",
@@ -4559,11 +4559,11 @@
       },
       {
         "id": "b",
-        "text": "Sem fé"
+        "text": "Luta abandonada"
       },
       {
         "id": "c",
-        "text": "Luta abandonada"
+        "text": "Sem fé"
       }
     ],
     "correctOptionId": "a",
@@ -4571,10 +4571,10 @@
     "evidenceSpan": "Luta o bom combate da fé",
     "feedbackCorrect": "Boa luta.",
     "feedbackWrong": {
-      "b": "Há fé.",
-      "c": "Há luta."
+      "b": "Há luta.",
+      "c": "Há fé."
     },
-    "hint": "Compare.",
+    "hint": "Compare o combate nos dois textos.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 6:12",
@@ -4635,20 +4635,20 @@
       },
       {
         "id": "b",
-        "text": "Cristo Jesus"
+        "text": "homens"
       },
       {
         "id": "c",
-        "text": "homens"
+        "text": "Cristo Jesus"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Mediador entre Deus e os homens, Cristo Jesus",
     "feedbackCorrect": "Cristo.",
     "feedbackWrong": {
       "a": "Uma parte.",
-      "c": "Lado humano."
+      "b": "Lado humano."
     },
     "hint": "O nome.",
     "learningObjective": "Identificar.",
@@ -4671,29 +4671,29 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem Deus vivo"
-      },
-      {
-        "id": "b",
-        "text": "Coluna e sustentáculo da verdade"
-      },
-      {
-        "id": "c",
         "text": "Sem casa"
       },
       {
-        "id": "d",
+        "id": "b",
+        "text": "Sem Deus vivo"
+      },
+      {
+        "id": "c",
         "text": "Prédio sem verdade"
+      },
+      {
+        "id": "d",
+        "text": "Coluna da verdade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "coluna e sustentáculo da verdade",
     "feedbackCorrect": "Coluna.",
     "feedbackWrong": {
-      "a": "Há Deus vivo.",
-      "c": "Há casa.",
-      "d": "Há verdade."
+      "a": "Há casa.",
+      "b": "Há Deus vivo.",
+      "c": "Há verdade."
     },
     "hint": "Leia.",
     "learningObjective": "Observar.",
@@ -4739,7 +4739,7 @@
     "feedbackWrong": {
       "default": "Comece pela palavra."
     },
-    "hint": "Comece.",
+    "hint": "Repare na palavra fiel e no principal pecador.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 1:15"
@@ -4761,7 +4761,7 @@
     "options": [
       {
         "id": "a",
-        "text": "acusador"
+        "text": "juiz"
       },
       {
         "id": "b",
@@ -4769,7 +4769,7 @@
       },
       {
         "id": "c",
-        "text": "juiz"
+        "text": "acusador"
       }
     ],
     "correctOptionId": "b",
@@ -4853,20 +4853,20 @@
       },
       {
         "id": "b",
-        "text": "mistério da piedade"
+        "text": "dúvida"
       },
       {
         "id": "c",
-        "text": "dúvida"
+        "text": "mistério da piedade"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "grande é o mistério da piedade",
     "feedbackCorrect": "Mistério.",
     "feedbackWrong": {
       "a": "Carne é o modo da manifestação, não o que é grande.",
-      "c": "A dúvida é negada; o grande é outro."
+      "b": "A dúvida é negada; o grande é outro."
     },
     "hint": "O que é grande.",
     "learningObjective": "Identificar.",
@@ -4912,7 +4912,7 @@
     "feedbackWrong": {
       "default": "Comece por Porquanto."
     },
-    "hint": "Comece.",
+    "hint": "Note o único Deus e o homem Mediador.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 2:5"
@@ -4972,20 +4972,20 @@
       },
       {
         "id": "b",
-        "text": "ignorância"
+        "text": "porém"
       },
       {
         "id": "c",
-        "text": "porém"
+        "text": "ignorância"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "porém obtive misericórdia",
     "feedbackCorrect": "Porém.",
     "feedbackWrong": {
       "a": "Passado.",
-      "b": "Motivo."
+      "c": "Motivo."
     },
     "hint": "O contraste.",
     "learningObjective": "Reconhecer.",
@@ -5008,11 +5008,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem mediador"
+        "text": "Tudo unido"
       },
       {
         "id": "b",
-        "text": "Salvos pela graça, oram por todos e guardam a verdade"
+        "text": "Sem mediador"
       },
       {
         "id": "c",
@@ -5023,16 +5023,16 @@
         "text": "Sem oração"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "súplicas, orações, intercessões e ações de graças por todos os homens",
     "feedbackCorrect": "Graça e missão.",
     "feedbackWrong": {
-      "a": "Há mediador.",
+      "b": "Há mediador.",
       "c": "Há igreja.",
       "d": "Há oração."
     },
-    "hint": "Una.",
+    "hint": "Note o laço que une graça e oração à verdade.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 2:1"
@@ -5076,7 +5076,7 @@
     "feedbackWrong": {
       "default": "Comece pela graça."
     },
-    "hint": "Siga.",
+    "hint": "Note a graça ao pecador dentro da casa da verdade.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 1:15",
@@ -5100,24 +5100,24 @@
     "options": [
       {
         "id": "a",
-        "text": "sem"
-      },
-      {
-        "id": "b",
         "text": "contra"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "para"
+      },
+      {
+        "id": "c",
+        "text": "sem"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que tenhamos uma vida tranquila e serena",
     "feedbackCorrect": "Para.",
     "feedbackWrong": {
       "a": "Não.",
-      "b": "Não."
+      "c": "Não."
     },
     "hint": "Finalidade.",
     "learningObjective": "Lembrar.",
@@ -5148,26 +5148,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo mediador"
+        "text": "Muitos mediadores"
       },
       {
         "id": "b",
-        "text": "Muitos mediadores"
+        "text": "Cristo mediador"
       },
       {
         "id": "c",
         "text": "Sem Cristo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "um só Mediador entre Deus e os homens, Cristo Jesus",
     "feedbackCorrect": "Mediador.",
     "feedbackWrong": {
-      "b": "É um só.",
+      "a": "É um só.",
       "c": "Há Cristo."
     },
-    "hint": "Compare.",
+    "hint": "Compare quem se põe entre Deus e a humanidade.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 2:5",
@@ -5189,24 +5189,24 @@
     "options": [
       {
         "id": "a",
-        "text": "para que"
+        "text": "vivo"
       },
       {
         "id": "b",
-        "text": "casa"
+        "text": "para que"
       },
       {
         "id": "c",
-        "text": "vivo"
+        "text": "casa"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "para que entendas como deves agir",
     "feedbackCorrect": "Para que.",
     "feedbackWrong": {
-      "b": "Objeto.",
-      "c": "Qualidade."
+      "a": "Qualidade.",
+      "c": "Objeto."
     },
     "hint": "Finalidade.",
     "learningObjective": "Reconhecer.",
@@ -5252,7 +5252,7 @@
     "feedbackWrong": {
       "default": "Comece pelos diáconos."
     },
-    "hint": "Siga.",
+    "hint": "Olhe o caráter a serviço da coluna e do mistério.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 3:8",
@@ -5310,23 +5310,23 @@
     "options": [
       {
         "id": "a",
-        "text": "manifestado"
+        "text": "grande"
       },
       {
         "id": "b",
-        "text": "grande"
+        "text": "manifestado"
       },
       {
         "id": "c",
         "text": "piedade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "manifestado na carne",
     "feedbackCorrect": "Manifestado.",
     "feedbackWrong": {
-      "b": "Adjetivo.",
+      "a": "Adjetivo.",
       "c": "Tema."
     },
     "hint": "O primeiro.",
@@ -5350,7 +5350,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem coluna"
+        "text": "A graça ora e guarda"
       },
       {
         "id": "b",
@@ -5358,23 +5358,23 @@
       },
       {
         "id": "c",
-        "text": "Sem pecadores salvos"
+        "text": "Sem coluna"
       },
       {
         "id": "d",
-        "text": "Igreja da graça que ora e guarda a verdade em Cristo"
+        "text": "Sem pecadores salvos"
       }
     ],
-    "correctOptionId": "d",
-    "correctAnswer": "d",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "para salvar os pecadores",
     "feedbackCorrect": "Graça e verdade.",
     "feedbackWrong": {
-      "a": "Há coluna.",
       "b": "Um só.",
-      "c": "Há salvação."
+      "c": "Há coluna.",
+      "d": "Há salvação."
     },
-    "hint": "Una.",
+    "hint": "Repare na graça que sustenta a oração da igreja.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 1:15"
@@ -5418,7 +5418,7 @@
     "feedbackWrong": {
       "default": "Comece por Cristo."
     },
-    "hint": "Siga.",
+    "hint": "Note a salvação dos pecadores e o mistério da piedade.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 1:15",
@@ -5442,23 +5442,23 @@
     "options": [
       {
         "id": "a",
-        "text": "principal"
+        "text": "anjo"
       },
       {
         "id": "b",
-        "text": "justo"
+        "text": "principal"
       },
       {
         "id": "c",
-        "text": "anjo"
+        "text": "justo"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "eu sou o principal",
     "feedbackCorrect": "Principal.",
     "feedbackWrong": {
-      "b": "Não.",
+      "a": "Não.",
       "c": "Não."
     },
     "hint": "A posição.",
@@ -5490,26 +5490,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem encarnação"
+        "text": "Manifestado na carne"
       },
       {
         "id": "b",
-        "text": "Glória negada"
+        "text": "Sem encarnação"
       },
       {
         "id": "c",
-        "text": "Manifestado na carne"
+        "text": "Glória negada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
     "evidenceSpan": "manifestado na carne",
     "feedbackCorrect": "Carne.",
     "feedbackWrong": {
-      "a": "Há manifesto.",
-      "b": "Há glória."
+      "b": "Há manifesto.",
+      "c": "Há glória."
     },
-    "hint": "Compare.",
+    "hint": "Compare a carne em que o Verbo aparece.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 3:16",
@@ -5535,11 +5535,11 @@
       },
       {
         "id": "b",
-        "text": "lugares"
+        "text": "ira"
       },
       {
         "id": "c",
-        "text": "ira"
+        "text": "lugares"
       }
     ],
     "correctOptionId": "a",
@@ -5547,8 +5547,8 @@
     "evidenceSpan": "levantando mãos santas",
     "feedbackCorrect": "Mãos santas.",
     "feedbackWrong": {
-      "b": "Onde.",
-      "c": "Sem ira."
+      "b": "Sem ira.",
+      "c": "Onde."
     },
     "hint": "O que.",
     "learningObjective": "Sustentar.",
@@ -5594,7 +5594,7 @@
     "feedbackWrong": {
       "default": "Comece pela graça."
     },
-    "hint": "Siga.",
+    "hint": "Pense no elo da graça abundante com a coluna.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 1:14",
@@ -5656,20 +5656,20 @@
       },
       {
         "id": "b",
-        "text": "casa"
+        "text": "a fé"
       },
       {
         "id": "c",
-        "text": "a fé"
+        "text": "casa"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "negou a fé",
     "feedbackCorrect": "A fé.",
     "feedbackWrong": {
       "a": "Comparação.",
-      "b": "Quem cuidar."
+      "c": "Quem cuidar."
     },
     "hint": "O objeto.",
     "learningObjective": "Identificar.",
@@ -5692,28 +5692,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Piedade unida ao contentamento"
-      },
-      {
-        "id": "b",
         "text": "Só enriquecer"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Abandonar a fé"
+      },
+      {
+        "id": "c",
+        "text": "Piedade contente"
       },
       {
         "id": "d",
         "text": "Amor ao dinheiro"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
-      "b": "É o contraste.",
-      "c": "Há luta.",
+      "a": "É o contraste.",
+      "b": "Há luta.",
       "d": "É a raiz."
     },
     "hint": "Leia.",
@@ -5760,7 +5760,7 @@
     "feedbackWrong": {
       "default": "Comece pelo físico."
     },
-    "hint": "Comece.",
+    "hint": "Repare no pouco valor do corpo diante da piedade.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 4:8"
@@ -5782,24 +5782,24 @@
     "options": [
       {
         "id": "a",
-        "text": "ruína"
+        "text": "ganância"
       },
       {
         "id": "b",
-        "text": "fé"
+        "text": "ruína"
       },
       {
         "id": "c",
-        "text": "ganância"
+        "text": "fé"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "bom combate da fé",
     "feedbackCorrect": "Fé.",
     "feedbackWrong": {
-      "a": "Perigo.",
-      "c": "Fugir."
+      "a": "Fugir.",
+      "b": "Perigo."
     },
     "hint": "O combate.",
     "learningObjective": "Lembrar.",
@@ -5830,23 +5830,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Piedade com contentamento"
+        "text": "Só enriquecer"
       },
       {
         "id": "b",
-        "text": "Só enriquecer"
+        "text": "Piedade com contentamento"
       },
       {
         "id": "c",
         "text": "Sem ganho"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Ganho.",
     "feedbackWrong": {
-      "b": "Contraste.",
+      "a": "Contraste.",
       "c": "Há ganho."
     },
     "hint": "A definição.",
@@ -5870,24 +5870,24 @@
     "options": [
       {
         "id": "a",
-        "text": "piedade"
-      },
-      {
-        "id": "b",
         "text": "fábulas"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "histórias"
+      },
+      {
+        "id": "c",
+        "text": "piedade"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "exercita-te pessoalmente na piedade",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
-      "b": "Rejeitar.",
-      "c": "Rejeitar."
+      "a": "Rejeitar.",
+      "b": "Rejeitar."
     },
     "hint": "O objeto.",
     "learningObjective": "Identificar.",
@@ -5933,7 +5933,7 @@
     "feedbackWrong": {
       "default": "Comece pela proibição."
     },
-    "hint": "Comece.",
+    "hint": "Olhe a severidade e a exortação como a família.",
     "learningObjective": "Reconhecer.",
     "evidence": [
       "1 Timóteo 5:1"
@@ -5989,7 +5989,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pouco"
+        "text": "vida"
       },
       {
         "id": "b",
@@ -5997,7 +5997,7 @@
       },
       {
         "id": "c",
-        "text": "vida"
+        "text": "pouco"
       }
     ],
     "correctOptionId": "b",
@@ -6005,8 +6005,8 @@
     "evidenceSpan": "mas a piedade é proveitosa",
     "feedbackCorrect": "Mas.",
     "feedbackWrong": {
-      "a": "Do físico.",
-      "c": "Da promessa."
+      "a": "Da promessa.",
+      "c": "Do físico."
     },
     "hint": "A conjunção.",
     "learningObjective": "Reconhecer.",
@@ -6029,7 +6029,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Piedade se prova no cuidado da casa e no contentamento"
+        "text": "Contentamento é enriquecer"
       },
       {
         "id": "b",
@@ -6037,23 +6037,23 @@
       },
       {
         "id": "c",
-        "text": "Contentamento é enriquecer"
+        "text": "Piedade dispensa a casa"
       },
       {
         "id": "d",
-        "text": "Piedade dispensa a casa"
+        "text": "Casa piedosa e contente"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "negou a fé e é pior do que um infiel",
     "feedbackCorrect": "Cuidado e fé.",
     "feedbackWrong": {
+      "a": "Há contentamento.",
       "b": "Há luta.",
-      "c": "Há contentamento.",
-      "d": "Há cuidar."
+      "c": "Há cuidar."
     },
-    "hint": "Una.",
+    "hint": "Repare em quem descuida dos seus e fica pior que infiel.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 5:8"
@@ -6097,7 +6097,7 @@
     "feedbackWrong": {
       "default": "Comece pela piedade."
     },
-    "hint": "Siga.",
+    "hint": "Repare na piedade que cuida e luta com contentamento.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 4:7",
@@ -6121,7 +6121,7 @@
     "options": [
       {
         "id": "a",
-        "text": "talvez"
+        "text": "nunca"
       },
       {
         "id": "b",
@@ -6129,7 +6129,7 @@
       },
       {
         "id": "c",
-        "text": "nunca"
+        "text": "talvez"
       }
     ],
     "correctOptionId": "b",
@@ -6169,26 +6169,26 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem piedade"
+        "text": "Avareza"
       },
       {
         "id": "b",
-        "text": "Contentamento"
+        "text": "Sem piedade"
       },
       {
         "id": "c",
-        "text": "Avareza"
+        "text": "Contentamento"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
-      "a": "Há piedade.",
-      "c": "Oposto."
+      "a": "Oposto.",
+      "b": "Há piedade."
     },
-    "hint": "Compare.",
+    "hint": "Compare o que dispensa a avareza nos dois.",
     "learningObjective": "Relacionar.",
     "evidence": [
       "1 Timóteo 6:6",
@@ -6210,24 +6210,24 @@
     "options": [
       {
         "id": "a",
-        "text": "primeiro"
-      },
-      {
-        "id": "b",
         "text": "netos"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "pois"
+      },
+      {
+        "id": "c",
+        "text": "primeiro"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "pois isto é aceitável diante de Deus",
     "feedbackCorrect": "Pois.",
     "feedbackWrong": {
-      "a": "Ordem.",
-      "b": "Quem."
+      "a": "Quem.",
+      "c": "Ordem."
     },
     "hint": "A ligação.",
     "learningObjective": "Reconhecer.",
@@ -6273,7 +6273,7 @@
     "feedbackWrong": {
       "default": "Comece pelo ganho."
     },
-    "hint": "Siga.",
+    "hint": "Siga o contentamento e a luta frente ao enriquecer.",
     "learningObjective": "Compreender.",
     "evidence": [
       "1 Timóteo 6:6",
@@ -6310,7 +6310,7 @@
     "feedbackWrong": {
       "true": "Releia a raiz."
     },
-    "hint": "Veja o amor ao dinheiro.",
+    "hint": "Repare na raiz dos males e nas muitas dores.",
     "learningObjective": "Interpretar.",
     "evidence": [
       "1 Timóteo 6:10"
@@ -6335,20 +6335,20 @@
       },
       {
         "id": "b",
-        "text": "vida eterna"
+        "text": "chamado"
       },
       {
         "id": "c",
-        "text": "chamado"
+        "text": "vida eterna"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "Aproveita a vida eterna",
     "feedbackCorrect": "Vida eterna.",
     "feedbackWrong": {
       "a": "Combate é a luta da fé, não o que se aproveita.",
-      "c": "Chamado marca o propósito da vida eterna."
+      "b": "Chamado marca o propósito da vida eterna."
     },
     "hint": "O objeto.",
     "learningObjective": "Sustentar.",
@@ -6375,27 +6375,27 @@
       },
       {
         "id": "b",
-        "text": "Fábulas como centro"
+        "text": "Abandonar a família"
       },
       {
         "id": "c",
-        "text": "Piedade, cuidado da casa e luta contra o amor ao dinheiro"
+        "text": "Fábulas como centro"
       },
       {
         "id": "d",
-        "text": "Abandonar a família"
+        "text": "Piedade, casa, luta"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "d",
+    "correctAnswer": "d",
     "evidenceSpan": "a piedade é proveitosa em todas as coisas",
     "feedbackCorrect": "Piedade integral.",
     "feedbackWrong": {
       "a": "É o perigo.",
-      "b": "Rejeitar.",
-      "d": "Há cuidar."
+      "b": "Há cuidar.",
+      "c": "Rejeitar."
     },
-    "hint": "Una.",
+    "hint": "Note a piedade que cuida e combate o ouro.",
     "learningObjective": "Escolher.",
     "evidence": [
       "1 Timóteo 4:8"
@@ -6439,7 +6439,7 @@
     "feedbackWrong": {
       "default": "Comece pela piedade."
     },
-    "hint": "Siga.",
+    "hint": "Note o treino que sustenta a casa com contentamento.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 4:8",
@@ -6463,11 +6463,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ódio"
+        "text": "orgulho"
       },
       {
         "id": "b",
-        "text": "orgulho"
+        "text": "ódio"
       },
       {
         "id": "c",
@@ -6515,22 +6515,22 @@
       },
       {
         "id": "b",
-        "text": "Luta abandonada"
+        "text": "Boa luta da fé"
       },
       {
         "id": "c",
-        "text": "Boa luta da fé"
+        "text": "Luta abandonada"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Luta o bom combate da fé",
     "feedbackCorrect": "Boa luta.",
     "feedbackWrong": {
       "a": "Há fé.",
-      "b": "Há luta."
+      "c": "Há luta."
     },
-    "hint": "Compare.",
+    "hint": "Compare o combate que cada texto afirma.",
     "learningObjective": "Ligar.",
     "evidence": [
       "1 Timóteo 6:12",
@@ -6552,11 +6552,11 @@
     "options": [
       {
         "id": "a",
-        "text": "fiéis"
+        "text": "esperança"
       },
       {
         "id": "b",
-        "text": "esperança"
+        "text": "fiéis"
       },
       {
         "id": "c",
@@ -6568,8 +6568,8 @@
     "evidenceSpan": "esperança no Deus vivo",
     "feedbackCorrect": "Deus vivo.",
     "feedbackWrong": {
-      "a": "Fiéis são o grupo especial, não o objeto da esperança.",
-      "b": "Esperança é o que se colocou; o alvo é outra pessoa."
+      "a": "Esperança é o que se colocou; o alvo é outra pessoa.",
+      "b": "Fiéis são o grupo especial, não o objeto da esperança."
     },
     "hint": "Em quem.",
     "learningObjective": "Sustentar.",
@@ -6615,7 +6615,7 @@
     "feedbackWrong": {
       "default": "Comece pela piedade."
     },
-    "hint": "Siga.",
+    "hint": "Siga o treino e o combate contra o amor ao dinheiro.",
     "learningObjective": "Ver.",
     "evidence": [
       "1 Timóteo 4:7",

@@ -195,26 +195,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pai"
+          "text": "terra"
         },
         {
           "id": "b",
-          "text": "terra"
+          "text": "pai"
         },
         {
           "id": "c",
           "text": "mãe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Honra teu pai e tua mãe",
       "feedbackCorrect": "O verso começa: Honra teu pai e tua mãe.",
       "feedbackWrong": {
-        "b": "A terra é a promessa; quem se honra é pai.",
+        "a": "A terra é a promessa; quem se honra é pai.",
         "c": "A mãe vem junto; o primeiro citado é pai."
       },
-      "hint": "Veja o primeiro honrado.",
+      "hint": "A mãe entra no preceito; o fruto são dias longos na terra.",
       "learningObjective": "Identificar pai e mãe.",
       "evidence": [
         "Êxodo 20:12"
@@ -235,7 +235,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lembrá-lo no sábado"
+          "text": "Ensiná-lo aos filhos"
         },
         {
           "id": "b",
@@ -247,7 +247,7 @@
         },
         {
           "id": "d",
-          "text": "Ensiná-lo aos filhos"
+          "text": "Lembrá-lo no sábado"
         }
       ],
       "correctOptionId": "c",
@@ -255,9 +255,9 @@
       "evidenceSpan": "Não tomarás o nome do Senhor, teu Deus, em vão",
       "feedbackCorrect": "É proibido tomar o nome do Senhor em vão.",
       "feedbackWrong": {
-        "a": "O sábado é outro mandamento.",
+        "a": "Ensinar não é tomado como vão aqui.",
         "b": "Louvor não é o alvo da proibição.",
-        "d": "Ensinar não é tomado como vão aqui."
+        "d": "O sábado é outro mandamento."
       },
       "hint": "Leia a proibição sobre o nome.",
       "learningObjective": "Observar o uso do nome.",
@@ -373,24 +373,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto a Faraó"
+          "text": "Volta ao Egito"
         },
         {
           "id": "b",
-          "text": "Descanso santificado"
+          "text": "Culto a Faraó"
         },
         {
           "id": "c",
-          "text": "Volta ao Egito"
+          "text": "Descanso santificado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Lembre-se do dia de sábado, para santificá-lo",
       "feedbackCorrect": "O sábado santificado é parte das palavras do Sinai.",
       "feedbackWrong": {
-        "a": "O Senhor, não Faraó, é o centro.",
-        "c": "O texto não manda voltar."
+        "a": "O texto não manda voltar.",
+        "b": "O Senhor, não Faraó, é o centro."
       },
       "hint": "Compare a palavra com o momento.",
       "learningObjective": "Ligar sábado e aliança.",
@@ -448,24 +448,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
+          "text": "Deus"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "nome"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em vão, pois o Senhor não considerará inocente",
       "feedbackCorrect": "\"Pois\" introduz a consequência divina.",
       "feedbackWrong": {
-        "a": "\"nome\" é o objeto; o marcador é pois.",
-        "c": "\"Deus\" acompanha; a causa é pois."
+        "a": "\"Deus\" acompanha; a causa é pois.",
+        "b": "\"nome\" é o objeto; o marcador é pois."
       },
       "hint": "Procure a palavra após \"em vão\".",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -492,7 +492,7 @@
         },
         {
           "id": "b",
-          "text": "Porque o Senhor fez tudo em seis dias e descansou"
+          "text": "Porque o Criador fez e descansou"
         },
         {
           "id": "c",
@@ -584,20 +584,20 @@
         },
         {
           "id": "b",
-          "text": "contra"
+          "text": "para"
         },
         {
           "id": "c",
-          "text": "para"
+          "text": "contra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para que se prolonguem os teus dias",
       "feedbackCorrect": "\"Para que\" liga honra e dias prolongados.",
       "feedbackWrong": {
         "a": "O marcador é para.",
-        "b": "Não é contra; é para que."
+        "c": "Não é contra; é para que."
       },
       "hint": "Veja a palavra antes de \"que se prolonguem\".",
       "learningObjective": "Lembrar o marcador de propósito.",
@@ -753,21 +753,21 @@
         },
         {
           "id": "c",
-          "text": "Cobiçar o próximo é permitido"
+          "text": "Guarda o nome e o próximo"
         },
         {
           "id": "d",
-          "text": "Guarda o nome de Deus e o amor concreto ao próximo"
+          "text": "Cobiçar o próximo é permitido"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não tomarás o nome do Senhor, teu Deus, em vão",
       "feedbackCorrect": "Nome santo e próximo protegido andam juntos.",
       "feedbackWrong": {
         "a": "20:11 liga o sábado à criação.",
         "b": "Há mandamentos éticos claros.",
-        "c": "Cobiçar é proibido."
+        "d": "Cobiçar é proibido."
       },
       "hint": "Una nome, sábado e próximo.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Sinai; depois Jesus e Paulo."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Lembre a honra aos pais que textos posteriores retomam.",
       "learningObjective": "Ver a lei ecoar no NT.",
       "evidence": [
         "Êxodo 20:12",
@@ -842,20 +842,20 @@
         },
         {
           "id": "b",
-          "text": "sábado"
+          "text": "guerra"
         },
         {
           "id": "c",
-          "text": "guerra"
+          "text": "sábado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "dia de sábado, para santificá-lo",
       "feedbackCorrect": "O dia a santificar é o sábado.",
       "feedbackWrong": {
         "a": "O termo é sábado.",
-        "c": "Não é guerra."
+        "b": "Não é guerra."
       },
       "hint": "Veja o nome do dia.",
       "learningObjective": "Lembrar o termo do descanso.",
@@ -886,7 +886,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Maná no deserto"
+          "text": "Mandamentos resumidos"
         },
         {
           "id": "b",
@@ -894,16 +894,16 @@
         },
         {
           "id": "c",
-          "text": "Mandamentos resumidos"
+          "text": "Maná no deserto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não matarás",
       "feedbackCorrect": "Paulo resume esses mandamentos no amor ao próximo.",
       "feedbackWrong": {
-        "a": "O elo é a lei moral.",
-        "b": "A coluna não é o tema."
+        "b": "A coluna não é o tema.",
+        "c": "O elo é a lei moral."
       },
       "hint": "Compare a lista de proibições.",
       "learningObjective": "Ligar Sinai a Romanos.",

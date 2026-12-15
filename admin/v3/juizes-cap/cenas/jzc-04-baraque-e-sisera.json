@@ -176,7 +176,7 @@
       "feedbackWrong": {
         "false": "O texto nomeia o Senhor."
       },
-      "hint": "Veja o sujeito.",
+      "hint": "Note quem enfrenta Sísera na frente de Baraque.",
       "learningObjective": "Observar a derrota.",
       "evidence": [
         "Juízes 4:15"
@@ -197,24 +197,24 @@
       "options": [
         {
           "id": "a",
-          "text": "estaca"
-        },
-        {
-          "id": "b",
           "text": "martelo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fonte"
+        },
+        {
+          "id": "c",
+          "text": "estaca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tomou uma estaca da tenda",
       "feedbackCorrect": "Estaca.",
       "feedbackWrong": {
-        "b": "Martelo é a ferramenta.",
-        "c": "Fonte é o alvo."
+        "a": "Martelo é a ferramenta.",
+        "b": "Fonte é o alvo."
       },
       "hint": "Veja o que Jael tomou.",
       "learningObjective": "Identificar a estaca.",
@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Novecentos carros de ferro"
+          "text": "Mil cavalos"
         },
         {
           "id": "b",
@@ -245,20 +245,20 @@
         },
         {
           "id": "c",
-          "text": "Mil cavalos"
+          "text": "Novecentos"
         },
         {
           "id": "d",
           "text": "Nenhum carro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "novecentos carros de ferro",
       "feedbackCorrect": "Novecentos.",
       "feedbackWrong": {
+        "a": "Não são cavalos.",
         "b": "Não são dez.",
-        "c": "Não são cavalos.",
         "d": "Há carros."
       },
       "hint": "Leia o número.",
@@ -327,7 +327,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jael"
+          "text": "Baraque"
         },
         {
           "id": "b",
@@ -335,16 +335,16 @@
         },
         {
           "id": "c",
-          "text": "Baraque"
+          "text": "Jael"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para a tenda de Jael",
       "feedbackCorrect": "Jael.",
       "feedbackWrong": {
-        "b": "Débora está no campo.",
-        "c": "Baraque persegue."
+        "a": "Baraque persegue.",
+        "b": "Débora está no campo."
       },
       "hint": "Veja o destino.",
       "learningObjective": "Lembrar Jael.",
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "true": "O pois aponta paz."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note o acordo que ligava Hazor à família do queneu.",
       "learningObjective": "Ver a causa da fuga.",
       "evidence": [
         "Juízes 4:17"
@@ -450,26 +450,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Porém"
-        },
-        {
-          "id": "b",
           "text": "tenda"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "queneu"
+        },
+        {
+          "id": "c",
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porém, Sísera fugiu a pé",
       "feedbackCorrect": "Porém.",
       "feedbackWrong": {
-        "b": "Tenda é o destino.",
-        "c": "Queneu descreve Héber."
+        "a": "Tenda é o destino.",
+        "b": "Queneu descreve Héber."
       },
-      "hint": "Olhe o início.",
+      "hint": "Repare na virada quando Sísera busca a tenda a pé.",
       "learningObjective": "Tocar o contraste.",
       "evidence": [
         "Juízes 4:17"
@@ -490,11 +490,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Prepare-se pois o Senhor entregou Sísera"
+          "text": "Entrega antes da descida"
         },
         {
           "id": "b",
-          "text": "Espere pois nada acontece"
+          "text": "Calem pois Débora erra"
         },
         {
           "id": "c",
@@ -502,7 +502,7 @@
         },
         {
           "id": "d",
-          "text": "Calem pois Débora erra"
+          "text": "Espere pois nada acontece"
         }
       ],
       "correctOptionId": "a",
@@ -510,11 +510,11 @@
       "evidenceSpan": "Prepare-se, pois este é o dia em que o Senhor entregou",
       "feedbackCorrect": "Causa do preparo.",
       "feedbackWrong": {
-        "b": "Há ação.",
+        "b": "Há Débora.",
         "c": "Há entrega.",
-        "d": "Há Débora."
+        "d": "Há ação."
       },
-      "hint": "Leia o pois.",
+      "hint": "Note por que Débora manda Baraque se aprontar naquele dia.",
       "learningObjective": "Compreender a causa.",
       "evidence": [
         "Juízes 4:14"
@@ -600,7 +600,7 @@
         "b": "Não são carros.",
         "c": "Não são portas."
       },
-      "hint": "Veja o fim.",
+      "hint": "Note onde Débora diz que Sísera já foi colocado.",
       "learningObjective": "Lembrar mãos.",
       "evidence": [
         "Juízes 4:14"
@@ -629,26 +629,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor luta por vós"
-        },
-        {
-          "id": "b",
           "text": "Povo luta só"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Carros vencem sempre"
+        },
+        {
+          "id": "c",
+          "text": "Senhor luta por vós"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor derrotou a Sísera",
       "feedbackCorrect": "Luta divina.",
       "feedbackWrong": {
-        "b": "Não luta só.",
-        "c": "Carros caem."
+        "a": "Não luta só.",
+        "b": "Carros caem."
       },
-      "hint": "Quem derrota?",
+      "hint": "Note quem derruba os carros na frente de Baraque.",
       "learningObjective": "Ligar ao Êxodo.",
       "evidence": [
         "Juízes 4:15",
@@ -709,11 +709,11 @@
         },
         {
           "id": "b",
-          "text": "Jabim"
+          "text": "Canaã"
         },
         {
           "id": "c",
-          "text": "Canaã"
+          "text": "Jabim"
         }
       ],
       "correctOptionId": "a",
@@ -721,10 +721,10 @@
       "evidenceSpan": "Deus humilhou a Jabim, rei de Canaã",
       "feedbackCorrect": "Humilhou.",
       "feedbackWrong": {
-        "b": "Jabim é o rei.",
-        "c": "Canaã é o reinado."
+        "b": "Canaã é o reinado.",
+        "c": "Jabim é o rei."
       },
-      "hint": "Veja o verbo.",
+      "hint": "Note o que Deus faz com Jabim diante de Israel.",
       "learningObjective": "Tocar humilhou.",
       "evidence": [
         "Juízes 4:23"
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor derrota; Jael completa o que Baraque persegue"
+          "text": "Sísera vence na tenda"
         },
         {
           "id": "b",
-          "text": "Só carros decidem"
-        },
-        {
-          "id": "c",
           "text": "Débora falha"
         },
         {
+          "id": "c",
+          "text": "Deus, Baraque e Jael"
+        },
+        {
           "id": "d",
-          "text": "Sísera vence na tenda"
+          "text": "Só carros decidem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor derrotou a Sísera",
       "feedbackCorrect": "Derrota divina e conclusão.",
       "feedbackWrong": {
-        "b": "Carros caem.",
-        "c": "Débora guia.",
-        "d": "Sísera morre."
+        "a": "Sísera morre.",
+        "b": "Débora guia.",
+        "d": "Carros caem."
       },
       "hint": "Una os três agentes.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,7 +836,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pé"
+          "text": "barco"
         },
         {
           "id": "b",
@@ -844,16 +844,16 @@
         },
         {
           "id": "c",
-          "text": "barco"
+          "text": "pé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "fugiu a pé",
       "feedbackCorrect": "Pé.",
       "feedbackWrong": {
-        "b": "Não é cavalo.",
-        "c": "Não é barco."
+        "a": "Não é barco.",
+        "b": "Não é cavalo."
       },
       "hint": "Veja o modo.",
       "learningObjective": "Lembrar a pé.",
@@ -884,24 +884,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Não confiar em carros"
+          "text": "Adorar o ferro"
         },
         {
           "id": "b",
-          "text": "Confiar nos carros"
+          "text": "Não confiar em carros"
         },
         {
           "id": "c",
-          "text": "Adorar o ferro"
+          "text": "Confiar nos carros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "novecentos carros de ferro",
       "feedbackCorrect": "Carros não salvam.",
       "feedbackWrong": {
-        "b": "Não confiar.",
-        "c": "Não adorar."
+        "a": "Não adorar.",
+        "c": "Não confiar."
       },
       "hint": "Compare os carros.",
       "learningObjective": "Ligar ao Salmo.",

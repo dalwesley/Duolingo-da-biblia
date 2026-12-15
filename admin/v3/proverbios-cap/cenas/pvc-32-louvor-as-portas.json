@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "teme ao SENHOR"
+          "text": "formosura"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "formosura"
+          "text": "teme ao SENHOR"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a mulher que teme ao SENHOR, essa será louvada",
       "feedbackCorrect": "Quem teme ao SENHOR será louvada.",
       "feedbackWrong": {
-        "b": "Graça é enganosa.",
-        "c": "Formosura é vã."
+        "a": "Formosura é vã.",
+        "b": "Graça é enganosa."
       },
       "hint": "Cláusula após mas.",
       "learningObjective": "Identificar quem é louvada.",
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Suas obras"
+          "text": "Apenas a graça"
         },
         {
           "id": "b",
@@ -253,20 +253,20 @@
         },
         {
           "id": "c",
-          "text": "Apenas a graça"
+          "text": "Suas obras"
         },
         {
           "id": "d",
           "text": "Somente o silêncio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suas obras a louvem em público",
       "feedbackCorrect": "As obras a louvem em público.",
       "feedbackWrong": {
+        "a": "Graça é enganosa.",
         "b": "Formosura é vã em 31:30.",
-        "c": "Graça é enganosa.",
         "d": "Há louvor público das obras."
       },
       "hint": "Sujeito do louvor público.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Formosura é final"
-        },
-        {
-          "id": "b",
           "text": "Temor permanece e louva"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Graça basta"
+        },
+        {
+          "id": "c",
+          "text": "Formosura é final"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a mulher que teme ao SENHOR, essa será louvada",
       "feedbackCorrect": "O temor liga o verso ao louvor que permanece.",
       "feedbackWrong": {
-        "a": "Formosura é vã.",
-        "c": "Graça é enganosa."
+        "b": "Graça é enganosa.",
+        "c": "Formosura é vã."
       },
       "hint": "Pense no que permanece.",
       "learningObjective": "Ligar 31:30 ao temor.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
           "text": "graça"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "formosura"
+        },
+        {
+          "id": "c",
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas a mulher que teme ao SENHOR",
       "feedbackCorrect": "\"Mas\" introduz o contraste.",
       "feedbackWrong": {
-        "b": "Graça é chamada enganosa.",
-        "c": "Formosura é chamada vã."
+        "a": "Graça é chamada enganosa.",
+        "b": "Formosura é chamada vã."
       },
       "hint": "Marcador antes de quem é louvada.",
       "learningObjective": "Reconhecer o marcador de contraste.",
@@ -498,19 +498,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor e obras, não aparência, sustentam o louvor"
+          "text": "Temor e obras sustentam o louvor"
         },
         {
           "id": "b",
-          "text": "Só a graça basta"
-        },
-        {
-          "id": "c",
           "text": "Formosura garante o louvor público"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Obras devem ficar ocultas"
+        },
+        {
+          "id": "d",
+          "text": "Só a graça basta"
         }
       ],
       "correctOptionId": "a",
@@ -518,9 +518,9 @@
       "evidenceSpan": "suas obras a louvem em público",
       "feedbackCorrect": "Temor louvado e obras públicas fecham o retrato.",
       "feedbackWrong": {
-        "b": "Graça é enganosa.",
-        "c": "Formosura é vã.",
-        "d": "31:31 pede louvor público."
+        "b": "Formosura é vã.",
+        "c": "31:31 pede louvor público.",
+        "d": "Graça é enganosa."
       },
       "hint": "Una o mas às obras.",
       "learningObjective": "Relacionar temor e obras.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor inicia a sabedoria"
-        },
-        {
-          "id": "b",
           "text": "Formosura é o início"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Preguiça edifica"
+        },
+        {
+          "id": "c",
+          "text": "Temor inicia a sabedoria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a mulher que teme ao SENHOR",
       "feedbackCorrect": "Os dois textos põem o temor no centro da sabedoria.",
       "feedbackWrong": {
-        "b": "Formosura é vã.",
-        "c": "Preguiça é recusada."
+        "a": "Formosura é vã.",
+        "b": "Preguiça é recusada."
       },
       "hint": "Compare o papel do temor.",
       "learningObjective": "Cruzar o temor do Senhor.",
@@ -714,24 +714,24 @@
       "options": [
         {
           "id": "a",
-          "text": "em público"
-        },
-        {
-          "id": "b",
           "text": "fruto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mãos"
+        },
+        {
+          "id": "c",
+          "text": "em público"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "suas obras a louvem em público",
       "feedbackCorrect": "As obras a louvam em público.",
       "feedbackWrong": {
-        "b": "Fruto das mãos é o que se dá a ela.",
-        "c": "Mãos produzem o fruto."
+        "a": "Fruto das mãos é o que se dá a ela.",
+        "b": "Mãos produzem o fruto."
       },
       "hint": "Local do louvor.",
       "learningObjective": "Sustentar o louvor público.",
@@ -754,11 +754,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor do Senhor e obras públicas são o belo que permanece"
+          "text": "Formosura é o louvor final"
         },
         {
           "id": "b",
-          "text": "Formosura é o louvor final"
+          "text": "Temor e obras públicas ficam"
         },
         {
           "id": "c",
@@ -769,12 +769,12 @@
           "text": "Preguiça é louvada nas portas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a mulher que teme ao SENHOR, essa será louvada",
       "feedbackCorrect": "Temor e obras fecham o retrato contra a aparência. ",
       "feedbackWrong": {
-        "b": "Formosura é vã.",
+        "a": "Formosura é vã.",
         "c": "Graça é enganosa.",
         "d": "Ela não come o pão da preguiça."
       },
@@ -851,11 +851,11 @@
         },
         {
           "id": "b",
-          "text": "graça"
+          "text": "formosura"
         },
         {
           "id": "c",
-          "text": "formosura"
+          "text": "graça"
         }
       ],
       "correctOptionId": "a",
@@ -863,8 +863,8 @@
       "evidenceSpan": "suas obras a louvem",
       "feedbackCorrect": "O termo é obras.",
       "feedbackWrong": {
-        "b": "Graça é enganosa.",
-        "c": "Formosura é vã."
+        "b": "Formosura é vã.",
+        "c": "Graça é enganosa."
       },
       "hint": "Sujeito do louvor.",
       "learningObjective": "Lembrar o termo das obras.",
@@ -895,23 +895,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Obras que glorificam o Pai"
+          "text": "Formosura pública"
         },
         {
           "id": "b",
-          "text": "Formosura pública"
+          "text": "Obras que glorificam o Pai"
         },
         {
           "id": "c",
           "text": "Graça enganosa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "suas obras a louvem em público",
       "feedbackCorrect": "Os dois textos põem as obras à vista para glória.",
       "feedbackWrong": {
-        "b": "Formosura é vã.",
+        "a": "Formosura é vã.",
         "c": "Graça é enganosa."
       },
       "hint": "Compare o papel das obras.",

@@ -205,20 +205,20 @@
         },
         {
           "id": "b",
-          "text": "um espírito"
+          "text": "diante de mim"
         },
         {
           "id": "c",
-          "text": "diante de mim"
+          "text": "um espírito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um espírito passou diante de mim",
       "feedbackCorrect": "Quem passa diante de Elifaz é um espírito, e isso o faz arrepiar.",
       "feedbackWrong": {
         "a": "Os cabelos são o que arrepia, não quem passa.",
-        "c": "\"Diante de mim\" diz onde, não quem."
+        "b": "\"Diante de mim\" diz onde, não quem."
       },
       "hint": "Procure o sujeito do verbo passar.",
       "learningObjective": "Identificar quem aparece na visão de Elifaz.",
@@ -245,25 +245,25 @@
         },
         {
           "id": "b",
-          "text": "Escrita num rolo que ele leu"
-        },
-        {
-          "id": "c",
           "text": "Sussurrada em segredo"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Dita por Jó numa noite de febre"
+        },
+        {
+          "id": "d",
+          "text": "Escrita num rolo que ele leu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Uma palavra me foi sussurrada em segredo",
       "feedbackCorrect": "O texto diz que a palavra lhe foi sussurrada em segredo, e seus ouvidos captaram o murmúrio.",
       "feedbackWrong": {
         "a": "Nada foi dito em público: a palavra veio em segredo.",
-        "b": "Não há rolo nem escrita; Elifaz fala de algo ouvido.",
-        "d": "Quem fala é uma voz da visão, não Jó."
+        "c": "Quem fala é uma voz da visão, não Jó.",
+        "d": "Não há rolo nem escrita; Elifaz fala de algo ouvido."
       },
       "hint": "Leia como ele diz que a palavra foi dada.",
       "learningObjective": "Observar como Elifaz diz ter recebido a palavra.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "joelhos"
+          "text": "ossos"
         },
         {
           "id": "b",
-          "text": "braços"
+          "text": "joelhos"
         },
         {
           "id": "c",
-          "text": "ossos"
+          "text": "braços"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos os meus ossos estremeceram",
       "feedbackCorrect": "O texto diz que todos os seus ossos estremeceram, de tanto espanto.",
       "feedbackWrong": {
-        "a": "Os joelhos não aparecem neste versículo.",
-        "b": "Os braços não são citados; o tremor tomou os ossos."
+        "b": "Os joelhos não aparecem neste versículo.",
+        "c": "Os braços não são citados; o tremor tomou os ossos."
       },
       "hint": "Fim do versículo, depois do espanto e do tremor.",
       "learningObjective": "Lembrar o efeito físico da visão sobre Elifaz.",
@@ -379,11 +379,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Dor sem causa alguma"
+          "text": "Elogio à paciência de Jó"
         },
         {
           "id": "b",
-          "text": "Elogio à paciência de Jó"
+          "text": "Dor sem causa alguma"
         },
         {
           "id": "c",
@@ -395,8 +395,8 @@
       "evidenceSpan": "acaso já pereceu algum inocente?",
       "feedbackCorrect": "A pergunta de Elifaz sugere que quem perece só pode ser culpado.",
       "feedbackWrong": {
-        "a": "Elifaz faz o oposto: busca uma causa para a dor.",
-        "b": "Não há elogio aqui; há uma acusação indireta."
+        "a": "Não há elogio aqui; há uma acusação indireta.",
+        "b": "Elifaz faz o oposto: busca uma causa para a dor."
       },
       "hint": "Pense no que a pergunta dá a entender sobre Jó.",
       "learningObjective": "Ligar o versículo à regra que Elifaz defende.",
@@ -455,23 +455,23 @@
       "options": [
         {
           "id": "a",
-          "text": "filhotes"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "filhotes"
         },
         {
           "id": "c",
           "text": "dispersos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Perde-se o leão, pois não há presa",
       "feedbackCorrect": "\"Pois\" liga o leão perdido à falta de presa: é a razão da queda.",
       "feedbackWrong": {
-        "a": "\"Filhotes\" é quem fica disperso, não a razão da perda.",
+        "b": "\"Filhotes\" é quem fica disperso, não a razão da perda.",
         "c": "\"Dispersos\" descreve o resultado para os filhotes, não a razão."
       },
       "hint": "Procure a palavra curta que antecede \"não há presa\".",
@@ -495,29 +495,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostrar que até o forte e violento cai quando lhe falta presa"
+          "text": "Provar que os animais fortes nunca perecem"
         },
         {
           "id": "b",
-          "text": "Dizer que Jó é um leão ferido pelos próprios erros"
-        },
-        {
-          "id": "c",
           "text": "Contar uma caçada que Elifaz presenciou"
         },
         {
+          "id": "c",
+          "text": "Dizer que Jó é um leão ferido pelos próprios erros"
+        },
+        {
           "id": "d",
-          "text": "Provar que os animais fortes nunca perecem"
+          "text": "Mostrar que até o forte e violento cai quando lhe falta presa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Perde-se o leão, pois não há presa",
       "feedbackCorrect": "O leão forte se perde sem presa: ilustra a queda dos que lavram o mal.",
       "feedbackWrong": {
-        "b": "O texto não compara Jó a um leão.",
-        "c": "Não é um relato de caçada, é uma imagem do argumento.",
-        "d": "A imagem diz o contrário: o leão se perde."
+        "a": "A imagem diz o contrário: o leão se perde.",
+        "b": "Não é um relato de caçada, é uma imagem do argumento.",
+        "c": "O texto não compara Jó a um leão."
       },
       "hint": "Pense no que vem logo antes, em 4:8–9.",
       "learningObjective": "Compreender a imagem do leão dentro do argumento de Elifaz.",
@@ -587,23 +587,23 @@
       "options": [
         {
           "id": "a",
-          "text": "herdam"
+          "text": "colhem"
         },
         {
           "id": "b",
-          "text": "colhem"
+          "text": "herdam"
         },
         {
           "id": "c",
           "text": "perdem"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "isso mesmo eles colhem",
       "feedbackCorrect": "\"Colhem\" fecha a regra: o que se semeia é o que se colhe.",
       "feedbackWrong": {
-        "a": "\"Herdam\" não está no versículo; a imagem é de lavoura.",
+        "b": "\"Herdam\" não está no versículo; a imagem é de lavoura.",
         "c": "\"Perdem\" não aparece; o verbo vem da colheita."
       },
       "hint": "É o verbo que responde a \"semeiam\".",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Pedir e receber"
+          "text": "Cair e levantar"
         },
         {
           "id": "b",
-          "text": "Semear e colher"
+          "text": "Pedir e receber"
         },
         {
           "id": "c",
-          "text": "Cair e levantar"
+          "text": "Semear e colher"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "semeiam o mal, isso mesmo eles colhem",
       "feedbackCorrect": "Os dois textos usam a imagem da lavoura: o que se semeia, se colhe.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois fala de pedir e receber.",
-        "c": "A imagem comum é a lavoura, não queda e levantar."
+        "a": "A imagem comum é a lavoura, não queda e levantar.",
+        "b": "Nenhum dos dois fala de pedir e receber."
       },
       "hint": "Compare a imagem agrícola nos dois textos.",
       "learningObjective": "Cruzar a lei da colheita em Jó e em Gálatas.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Parou"
-        },
-        {
-          "id": "b",
           "text": "não consegui discernir"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "uma voz"
+        },
+        {
+          "id": "c",
+          "text": "Parou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não consegui discernir sua aparência",
       "feedbackCorrect": "Elifaz admite que não discerniu a aparência: a visão é incerta.",
       "feedbackWrong": {
-        "a": "\"Parou\" diz o que o vulto fez, não que Elifaz não o reconheceu.",
-        "c": "A voz é o que ele ouviu, não o que ele deixou de ver."
+        "b": "A voz é o que ele ouviu, não o que ele deixou de ver.",
+        "c": "\"Parou\" diz o que o vulto fez, não que Elifaz não o reconheceu."
       },
       "hint": "Procure o que ele diz que não conseguiu fazer.",
       "learningObjective": "Sustentar com o texto que a visão de Elifaz é incerta.",
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele generaliza o que observou e a aplica a Jó como acusação"
+          "text": "Viu um padrão e o usa para acusar Jó"
         },
         {
           "id": "b",

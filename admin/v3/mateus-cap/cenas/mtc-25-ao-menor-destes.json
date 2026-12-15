@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o Rei"
+          "text": "do mundo"
         },
         {
           "id": "b",
-          "text": "meu Pai"
+          "text": "o Rei"
         },
         {
           "id": "c",
-          "text": "do mundo"
+          "text": "meu Pai"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Rei dirá aos que estiverem à sua direita",
       "feedbackCorrect": "Quem fala aos da direita é o Rei. O Pai aparece na bênção.",
       "feedbackWrong": {
-        "b": "Meu Pai diz de quem vem a bênção, não quem toma a palavra.",
-        "c": "Do mundo marca a época da preparação, não quem fala."
+        "a": "Do mundo marca a época da preparação, não quem fala.",
+        "c": "Meu Pai diz de quem vem a bênção, não quem toma a palavra."
       },
       "hint": "Ache o sujeito do verbo dirá.",
       "learningObjective": "Identificar quem se dirige aos que estão à direita.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando o Rei os pôs à sua direita"
+          "text": "Quando viram forasteiro, nu, enfermo ou preso"
         },
         {
           "id": "b",
-          "text": "Quando o reino foi preparado para eles"
+          "text": "Quando o Rei os pôs à sua direita"
         },
         {
           "id": "c",
-          "text": "Quando viram o forasteiro, o nu, o enfermo ou o preso"
+          "text": "Quando deixaram de alimentar o faminto"
         },
         {
           "id": "d",
-          "text": "Quando deixaram de alimentar o faminto"
+          "text": "Quando o reino foi preparado para eles"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quando te vimos como forasteiro e te hospedamos",
       "feedbackCorrect": "Eles perguntam quando hospedaram o forasteiro, vestiram o nu e visitaram o enfermo ou preso.",
       "feedbackWrong": {
-        "a": "A direita aparece no convite do Rei, não na pergunta dos justos.",
-        "b": "A preparação do reino está no convite, não nessa pergunta.",
-        "d": "A pergunta não fala de recusa. Eles perguntam quando fizeram o cuidado."
+        "b": "A direita aparece no convite do Rei, não na pergunta dos justos.",
+        "c": "A pergunta não fala de recusa. Eles perguntam quando fizeram o cuidado.",
+        "d": "A preparação do reino está no convite, não nessa pergunta."
       },
       "hint": "Leia as perguntas sobre forasteiro, nudez, doença e prisão.",
       "learningObjective": "Reconhecer o que os justos perguntam sobre forasteiro, nudez, doença e prisão.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "servos"
+          "text": "anjos"
         },
         {
           "id": "c",
-          "text": "anjos"
+          "text": "servos"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "os justos lhe perguntarão",
       "feedbackCorrect": "São os justos que perguntam quando viram o Senhor nessas condições.",
       "feedbackWrong": {
-        "b": "Quem toma a palavra são os justos, não um grupo chamado servos.",
-        "c": "O texto não fala de anjos. Quem pergunta são os justos."
+        "b": "O texto não fala de anjos. Quem pergunta são os justos.",
+        "c": "Quem toma a palavra são os justos, não um grupo chamado servos."
       },
       "hint": "Veja quem toma a palavra no início do versículo.",
       "learningObjective": "Lembrar quem faz a pergunta ao Senhor em Mateus 25:37.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "O Rei no irmão pequenino"
+          "text": "O reino sem nenhum cuidado"
         },
         {
           "id": "c",
-          "text": "O reino sem nenhum cuidado"
+          "text": "O Rei no irmão pequenino"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a mim o fizestes",
       "feedbackCorrect": "O Rei diz que o feito ao pequenino irmão foi feito a ele.",
       "feedbackWrong": {
         "a": "O texto fala de um gesto feito, não de pena no lugar da ação.",
-        "c": "O versículo não afasta o cuidado. Ele liga o gesto ao Rei."
+        "b": "O versículo não afasta o cuidado. Ele liga o gesto ao Rei."
       },
       "hint": "Veja a quem o Rei diz que o gesto foi feito.",
       "learningObjective": "Ligar Mateus 25:40 ao fato de que o cuidado ao pequenino chega ao Rei.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Recusaram ajuda a quem tinha fome e sede"
+          "text": "Já sabiam que cada gesto alcançava o Rei"
         },
         {
           "id": "b",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "Já sabiam que cada gesto alcançava o Rei"
+          "text": "Recusaram ajuda a quem tinha fome e sede"
         }
       ],
       "correctOptionId": "c",
@@ -518,9 +518,9 @@
       "evidenceSpan": "quando te vimos com fome",
       "feedbackCorrect": "A pergunta quando te vimos mostra serviço feito sem reconhecer o Rei.",
       "feedbackWrong": {
-        "a": "O texto não fala de recusa. Eles perguntam quando fizeram o cuidado.",
+        "a": "Se já soubessem, não perguntariam quando viram o Senhor assim.",
         "b": "A pergunta é de surpresa, não um pedido para adiar o reino.",
-        "d": "Se já soubessem, não perguntariam quando viram o Senhor assim."
+        "d": "O texto não fala de recusa. Eles perguntam quando fizeram o cuidado."
       },
       "hint": "Repare que a pergunta insiste em quando te vimos.",
       "learningObjective": "Relacionar a pergunta dos justos ao serviço feito sem reconhecimento.",
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Parta do convite aos da direita e deixe o pequenino para o fim."
       },
-      "hint": "O convite abre. O pequenino fecha a cena.",
+      "hint": "O convite se explica pelo cuidado concreto, e esse cuidado alcança quem convida.",
       "learningObjective": "Compreender o movimento do convite ao gesto que alcança o Rei.",
       "evidence": [
         "Mateus 25:34",
@@ -581,35 +581,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Mateus 25:40, que verbo nomeia o gesto feito ao pequenino irmão?",
-      "prompt": "Em Mateus 25:40, que verbo nomeia o gesto feito ao pequenino irmão?",
-      "cue": "Em Mateus 25:40, que verbo nomeia o gesto feito ao pequenino irmão?",
+      "question": "Em Mateus 25:40, que substantivo o Rei usa para quem recebe o gesto?",
+      "prompt": "Em Mateus 25:40, que substantivo o Rei usa para quem recebe o gesto?",
+      "cue": "Em Mateus 25:40, que substantivo o Rei usa para quem recebe o gesto?",
       "verseRef": "Mateus 25:40",
       "passageText": "E o Rei, respondendo, lhes dirá: Em verdade vos afirmo que, sempre que o fizestes a um destes meus pequeninos irmãos, a mim o fizestes.",
-      "template": "E o Rei, respondendo, lhes dirá: Em verdade vos afirmo que, sempre que o ___ a um destes meus pequeninos irmãos, a mim o fizestes.",
+      "template": "E o Rei, respondendo, lhes dirá: Em verdade vos afirmo que, sempre que o fizestes a um destes meus pequeninos ___, a mim o fizestes.",
       "options": [
         {
           "id": "a",
-          "text": "recusastes"
+          "text": "inimigos"
         },
         {
           "id": "b",
-          "text": "fizestes"
+          "text": "irmãos"
         },
         {
           "id": "c",
-          "text": "negastes"
+          "text": "servos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
       "evidenceSpan": "o fizestes a um destes meus pequeninos irmãos",
-      "feedbackCorrect": "Fizestes nomeia o gesto feito ao pequenino irmão, e o Rei o recebe.",
+      "feedbackCorrect": "O substantivo é irmãos: o gesto chega a esses pequeninos.",
       "feedbackWrong": {
-        "a": "Não houve recusa. O Rei fala do gesto que eles fizeram.",
-        "c": "O texto não diz que negaram. O verbo é o do gesto realizado."
+        "a": "Inimigos caberiam na frase, mas o laço do texto é outro.",
+        "c": "Servos caberiam na frase, mas o texto nomeia outro grupo."
       },
-      "hint": "Observe o verbo da ação feita ao irmão.",
+      "hint": "O nome cola no adjetivo de tamanho, na fala de quem responde.",
       "learningObjective": "Lembrar o verbo que carrega o gesto feito ao pequenino irmão.",
       "evidence": [
         "Mateus 25:40"
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Reino preparado antes"
-        },
-        {
-          "id": "b",
           "text": "Fome, abrigo e roupa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Pergunta dos justos"
+        },
+        {
+          "id": "c",
+          "text": "Reino preparado antes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "tive fome, e me destes de comer",
       "feedbackCorrect": "Isaías pede pão, casa e roupa. O Rei cita fome, hospedagem e nudez.",
       "feedbackWrong": {
-        "a": "O reino preparado não aparece em Isaías 58:7. O elo são os gestos de cuidado.",
-        "c": "A pergunta dos justos não está em Isaías. Os dois textos falam de cuidado concreto."
+        "b": "A pergunta dos justos não está em Isaías. Os dois textos falam de cuidado concreto.",
+        "c": "O reino preparado não aparece em Isaías 58:7. O elo são os gestos de cuidado."
       },
       "hint": "Compare as necessidades citadas nos dois textos.",
       "learningObjective": "Relacionar a lista de cuidados do Rei ao chamado de Isaías 58:7.",
@@ -693,7 +693,7 @@
       "feedbackWrong": {
         "true": "A frase desde a fundação do mundo situa a preparação antes das ações."
       },
-      "hint": "Olhe desde quando o texto diz que o reino foi preparado.",
+      "hint": "A preparação é datada na fundação do mundo, não nas ações.",
       "learningObjective": "Interpretar a preparação do reino como anterior às ações de cuidado.",
       "evidence": [
         "Mateus 25:34"
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "vos afirmo"
+          "text": "a mim"
         },
         {
           "id": "c",
-          "text": "a mim"
+          "text": "vos afirmo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a mim o fizestes",
       "feedbackCorrect": "No fim, o Rei diz que o cuidado feito ao irmão foi feito a ele.",
       "feedbackWrong": {
         "a": "Lhes dirá aponta os justos que ouvem, não o Rei como quem recebe.",
-        "b": "Vos afirmo é a fórmula da declaração, não o ponto em que o Rei se inclui."
+        "c": "Vos afirmo é a fórmula da declaração, não o ponto em que o Rei se inclui."
       },
       "hint": "Procure onde o Rei fala de si, no fim da frase.",
       "learningObjective": "Localizar o trecho em que o cuidado ao irmão alcança o próprio Rei.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O reino surgiu só depois dessas ações"
-        },
-        {
-          "id": "b",
-          "text": "Pena basta, sem comida, roupa ou visita"
-        },
-        {
-          "id": "c",
           "text": "Os justos calculavam que serviam o Rei"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "O reino surgiu só depois dessas ações"
+        },
+        {
+          "id": "c",
           "text": "O cuidado ao pequenino irmão alcança o Rei"
+        },
+        {
+          "id": "d",
+          "text": "Pena basta, sem comida, roupa ou visita"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a mim o fizestes",
       "feedbackCorrect": "O Rei afirma que o feito ao pequenino irmão foi feito a ele.",
       "feedbackWrong": {
-        "a": "O reino já estava preparado desde a fundação do mundo.",
-        "b": "O Rei lista comida, bebida, roupa e visita, não pena no lugar do gesto.",
-        "c": "A pergunta quando te vimos mostra surpresa, não um cálculo prévio."
+        "a": "A pergunta quando te vimos mostra surpresa, não um cálculo prévio.",
+        "b": "O reino já estava preparado desde a fundação do mundo.",
+        "d": "O Rei lista comida, bebida, roupa e visita, não pena no lugar do gesto."
       },
       "hint": "Compare cada leitura com o que o Rei responde no fim.",
       "learningObjective": "Escolher a leitura em que o cuidado ao pequenino alcança o Rei.",
@@ -822,7 +822,7 @@
       "feedbackWrong": {
         "default": "Comece pela preparação do reino e deixe o pequenino para o fim."
       },
-      "hint": "A preparação do reino vem antes do gesto ao pequenino.",
+      "hint": "Quem deu de comer sem saber achava o Rei no pequenino.",
       "learningObjective": "Ordenar a lógica que vai do reino preparado ao cuidado que alcança o Rei.",
       "evidence": [
         "Mateus 25:34",
@@ -850,20 +850,20 @@
         },
         {
           "id": "b",
-          "text": "poderosos"
+          "text": "pequeninos"
         },
         {
           "id": "c",
-          "text": "pequeninos"
+          "text": "poderosos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "meus pequeninos irmãos",
       "feedbackCorrect": "Pequeninos é o termo do Rei para os irmãos em quem o cuidado foi feito.",
       "feedbackWrong": {
         "a": "O texto não diz distantes. Ele qualifica esses irmãos de outro modo.",
-        "b": "O Rei não os chama de poderosos. A palavra do texto é outra."
+        "c": "O Rei não os chama de poderosos. A palavra do texto é outra."
       },
       "hint": "Olhe a palavra entre meus e irmãos.",
       "learningObjective": "Lembrar o termo com que o Rei nomeia os irmãos do cuidado.",
@@ -898,20 +898,20 @@
         },
         {
           "id": "b",
-          "text": "O cuidado chega ao Senhor"
+          "text": "O reino pago pelas obras"
         },
         {
           "id": "c",
-          "text": "O reino pago pelas obras"
+          "text": "O cuidado chega ao Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a mim o fizestes",
       "feedbackCorrect": "Nos dois textos, o cuidado ao necessitado chega ao Senhor.",
       "feedbackWrong": {
         "a": "Nenhum dos textos reduz o cuidado a obrigação vazia.",
-        "c": "O reino já estava preparado. O elo é o cuidado que chega ao Senhor."
+        "b": "O reino já estava preparado. O elo é o cuidado que chega ao Senhor."
       },
       "hint": "Veja a quem a bondade ao pobre é dirigida.",
       "learningObjective": "Ligar o gesto ao pequenino irmão ao cuidado que alcança o Senhor.",

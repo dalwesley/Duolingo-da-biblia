@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Aliança consigo"
-        },
-        {
-          "id": "b",
           "text": "Guerra imediata"
         },
         {
+          "id": "b",
+          "text": "Aliança consigo"
+        },
+        {
           "id": "c",
-          "text": "Volta a Jericó"
+          "text": "Pão fresco de Israel"
         },
         {
           "id": "d",
-          "text": "Pão fresco de Israel"
+          "text": "Volta a Jericó"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "façam, pois, agora, aliança conosco",
       "feedbackCorrect": "Pedem aliança.",
       "feedbackWrong": {
-        "b": "Não pedem guerra.",
-        "c": "Não pedem volta a Jericó.",
-        "d": "Eles trazem pão mofado."
+        "a": "Não pedem guerra.",
+        "c": "Eles trazem pão mofado.",
+        "d": "Não pedem volta a Jericó."
       },
       "hint": "Leia o pedido final.",
       "learningObjective": "Reconhecer o pedido de aliança.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelos israelitas."
       },
-      "hint": "Quem age primeiro?",
+      "hint": "Os israelitas tomam a provisão sem consultar o Senhor.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 9:14"
@@ -335,11 +335,11 @@
         },
         {
           "id": "b",
-          "text": "pressa"
+          "text": "temor"
         },
         {
           "id": "c",
-          "text": "temor"
+          "text": "pressa"
         }
       ],
       "correctOptionId": "a",
@@ -347,8 +347,8 @@
       "evidenceSpan": "Eles agiram com astúcia",
       "feedbackCorrect": "Agiram com astúcia.",
       "feedbackWrong": {
-        "b": "Não é pressa.",
-        "c": "A palavra é astúcia."
+        "b": "A palavra é astúcia.",
+        "c": "Não é pressa."
       },
       "hint": "Veja o modo da ação.",
       "learningObjective": "Lembrar a palavra astúcia.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Decisão sem consultar"
-        },
-        {
-          "id": "b",
           "text": "Consulta cuidadosa ao Senhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Recusa total de aliança"
+        },
+        {
+          "id": "c",
+          "text": "Decisão sem consultar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não pediram conselho ao SENHOR",
       "feedbackCorrect": "Israel decide pela aparência.",
       "feedbackWrong": {
-        "b": "Não consultaram.",
-        "c": "Houve aliança."
+        "a": "Não consultaram.",
+        "b": "Houve aliança."
       },
       "hint": "Veja o que faltou.",
       "learningObjective": "Ligar o engaño à omissão.",
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "por causa"
-        },
-        {
-          "id": "b",
           "text": "terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fama"
+        },
+        {
+          "id": "c",
+          "text": "por causa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa do nome do SENHOR",
       "feedbackCorrect": "Por causa introduz o motivo.",
       "feedbackWrong": {
-        "b": "Terra descreve a distância.",
-        "c": "Fama é o que ouviram; a marca é por causa."
+        "a": "Terra descreve a distância.",
+        "b": "Fama é o que ouviram; a marca é por causa."
       },
-      "hint": "Procure a expressão do motivo.",
+      "hint": "Eles citam o nome do Senhor e o Egito.",
       "learningObjective": "Tocar o marcador de causa.",
       "evidence": [
         "Josué 9:9"
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem consulta, firmam paz e juramento"
+          "text": "Sem consulta, recusam qualquer pacto"
         },
         {
           "id": "b",
-          "text": "Sem consulta, recusam qualquer pacto"
+          "text": "Só Josué jura, sem príncipes"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Só Josué jura, sem príncipes"
+          "text": "Sem consulta, firmam paz e juramento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "fez uma aliança com eles, garantindo-lhes a vida",
       "feedbackCorrect": "A omissão precede o pacto.",
       "feedbackWrong": {
-        "b": "Houve aliança.",
-        "c": "Não consultaram depois.",
-        "d": "Os príncipes também juraram."
+        "a": "Houve aliança.",
+        "b": "Os príncipes também juraram.",
+        "c": "Não consultaram depois."
       },
       "hint": "Leia 9:14 e 9:15 juntos.",
       "learningObjective": "Compreender o resultado da omissão.",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "aliança"
+          "text": "muralha"
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "aliança"
         },
         {
           "id": "c",
-          "text": "muralha"
+          "text": "guerra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "fez uma aliança com eles",
       "feedbackCorrect": "Fez aliança.",
       "feedbackWrong": {
-        "b": "Não é guerra.",
-        "c": "A palavra é aliança."
+        "a": "A palavra é aliança.",
+        "c": "Não é guerra."
       },
       "hint": "Veja o objeto de fez.",
       "learningObjective": "Lembrar o termo aliança.",
@@ -637,11 +637,11 @@
         },
         {
           "id": "b",
-          "text": "Confiar só nos olhos"
+          "text": "Jurar sem paz"
         },
         {
           "id": "c",
-          "text": "Jurar sem paz"
+          "text": "Confiar só nos olhos"
         }
       ],
       "correctOptionId": "a",
@@ -649,8 +649,8 @@
       "evidenceSpan": "não pediram conselho ao SENHOR",
       "feedbackCorrect": "O contraste é consultar versus omitir.",
       "feedbackWrong": {
-        "b": "O elo é a consulta.",
-        "c": "O tema é conselho ao Senhor."
+        "b": "O tema é conselho ao Senhor.",
+        "c": "O elo é a consulta."
       },
       "hint": "Pense no que faltou em Gilgal.",
       "learningObjective": "Ligar a omissão à consulta devida.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não pediram"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "provisão"
+          "text": "não pediram"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "provisão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não pediram conselho ao SENHOR",
       "feedbackCorrect": "Não pediram marca a falha.",
       "feedbackWrong": {
-        "b": "Provisão é o que examinaram.",
-        "c": "Então só situa o tempo."
+        "a": "Então só situa o tempo.",
+        "c": "Provisão é o que examinaram."
       },
       "hint": "Veja a negação central.",
       "learningObjective": "Tocar o que sustenta a falha.",
@@ -753,15 +753,15 @@
         },
         {
           "id": "b",
-          "text": "Astúcia alheia não tem efeito"
+          "text": "O juramento podia ser ignorado na hora"
         },
         {
           "id": "c",
-          "text": "Consulta ao Senhor foi completa"
+          "text": "Astúcia alheia não tem efeito"
         },
         {
           "id": "d",
-          "text": "O juramento podia ser ignorado na hora"
+          "text": "Consulta ao Senhor foi completa"
         }
       ],
       "correctOptionId": "a",
@@ -769,9 +769,9 @@
       "evidenceSpan": "não pediram conselho ao SENHOR",
       "feedbackCorrect": "Astúcia encontra omissão e gera juramento.",
       "feedbackWrong": {
-        "b": "A astúcia engana.",
-        "c": "Não consultaram.",
-        "d": "O juramento foi prestado."
+        "b": "O juramento foi prestado.",
+        "c": "A astúcia engana.",
+        "d": "Não consultaram."
       },
       "hint": "Una astúcia e omissão.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece pela astúcia."
       },
-      "hint": "O que inicia o engaño?",
+      "hint": "Compare a provisão envelhecida com o juramento feito sem o Senhor.",
       "learningObjective": "Encadear engaño e pacto",
       "evidence": [
         "Josué 9:4",
@@ -840,7 +840,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pediram"
+          "text": "ouviram"
         },
         {
           "id": "b",
@@ -848,16 +848,16 @@
         },
         {
           "id": "c",
-          "text": "ouviram"
+          "text": "pediram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não pediram conselho ao SENHOR",
       "feedbackCorrect": "Não pediram conselho.",
       "feedbackWrong": {
-        "b": "O verbo é pediram, não deram.",
-        "c": "O verbo é pediram."
+        "a": "O verbo é pediram.",
+        "b": "O verbo é pediram, não deram."
       },
       "hint": "Veja o verbo negado.",
       "learningObjective": "Lembrar o verbo da omissão.",
@@ -888,7 +888,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Juramento a Gibeão permanece"
+          "text": "Gibeão sem qualquer pacto"
         },
         {
           "id": "b",
@@ -896,16 +896,16 @@
         },
         {
           "id": "c",
-          "text": "Gibeão sem qualquer pacto"
+          "text": "Juramento a Gibeão permanece"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os príncipes da congregação prestaram-lhes juramento",
       "feedbackCorrect": "O juramento ecoa gerações depois.",
       "feedbackWrong": {
-        "b": "O pacto permanece.",
-        "c": "Houve juramento."
+        "a": "Houve juramento.",
+        "b": "O pacto permanece."
       },
       "hint": "Pense na duração do juramento.",
       "learningObjective": "Ligar o juramento ao relato de Samuel.",

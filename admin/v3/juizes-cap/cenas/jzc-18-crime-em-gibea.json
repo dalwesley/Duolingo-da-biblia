@@ -197,24 +197,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Belial"
-        },
-        {
-          "id": "b",
           "text": "porta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "velho"
+        },
+        {
+          "id": "c",
+          "text": "Belial"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "filhos de Belial, cercaram a casa",
       "feedbackCorrect": "Belial.",
       "feedbackWrong": {
-        "b": "Porta é onde batem.",
-        "c": "Velho é o senhor."
+        "a": "Porta é onde batem.",
+        "b": "Velho é o senhor."
       },
       "hint": "Veja quem cerca.",
       "learningObjective": "Identificar Belial.",
@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Doze"
+          "text": "Sete"
         },
         {
           "id": "b",
@@ -245,20 +245,20 @@
         },
         {
           "id": "c",
-          "text": "Sete"
+          "text": "Doze"
         },
         {
           "id": "d",
           "text": "Uma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em doze partes",
       "feedbackCorrect": "Doze.",
       "feedbackWrong": {
+        "a": "Não são sete.",
         "b": "Não são três.",
-        "c": "Não são sete.",
         "d": "Não é uma."
       },
       "hint": "Leia o número.",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Não."
       },
-      "hint": "O que não façais?",
+      "hint": "Siga a recusa do mal; a proteção puxa a loucura.",
       "learningObjective": "Seguir a ordem.",
       "evidence": [
         "Juízes 19:23"
@@ -327,26 +327,26 @@
       "options": [
         {
           "id": "a",
-          "text": "loucura"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "festa"
+          "text": "loucura"
         },
         {
           "id": "c",
-          "text": "paz"
+          "text": "festa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não façais tal loucura",
       "feedbackCorrect": "Loucura.",
       "feedbackWrong": {
-        "b": "Não é festa.",
-        "c": "Não é paz."
+        "a": "Não é paz.",
+        "c": "Não é festa."
       },
-      "hint": "Veja o objeto.",
+      "hint": "Note o nome do ato barrado.",
       "learningObjective": "Lembrar loucura.",
       "evidence": [
         "Juízes 19:23"
@@ -375,26 +375,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Recusa e violência"
+          "text": "Obediência plena"
         },
         {
           "id": "b",
-          "text": "Obediência plena"
+          "text": "Recusa e violência"
         },
         {
           "id": "c",
           "text": "Sem noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não quiseram ouvi-lo",
       "feedbackCorrect": "Recusa.",
       "feedbackWrong": {
-        "b": "Não obedecem.",
+        "a": "Não obedecem.",
         "c": "Há noite."
       },
-      "hint": "O que não quiseram?",
+      "hint": "Note quem não quis ouvir naquela noite.",
       "learningObjective": "Ligar recusa e crime.",
       "evidence": [
         "Juízes 19:25"
@@ -429,7 +429,7 @@
       "feedbackWrong": {
         "false": "O porém protege só o homem."
       },
-      "hint": "Leia o porém.",
+      "hint": "Note o porém que poupa o hóspede.",
       "learningObjective": "Ver o contraste.",
       "evidence": [
         "Juízes 19:24"
@@ -494,7 +494,7 @@
         },
         {
           "id": "b",
-          "text": "Façais mal visto que é estrangeiro"
+          "text": "Belial obedece"
         },
         {
           "id": "c",
@@ -502,7 +502,7 @@
         },
         {
           "id": "d",
-          "text": "Belial obedece"
+          "text": "Façais mal visto que é estrangeiro"
         }
       ],
       "correctOptionId": "a",
@@ -510,9 +510,9 @@
       "evidenceSpan": "visto que o homem está sob minha proteção",
       "feedbackCorrect": "Causa do pedido.",
       "feedbackWrong": {
-        "b": "Há proteção.",
+        "b": "Belial não obedece.",
         "c": "Há casa.",
-        "d": "Belial não obedece."
+        "d": "Há proteção."
       },
       "hint": "Leia o visto que.",
       "learningObjective": "Compreender a causa.",
@@ -585,11 +585,11 @@
         },
         {
           "id": "b",
-          "text": "vinte"
+          "text": "cinco"
         },
         {
           "id": "c",
-          "text": "cinco"
+          "text": "vinte"
         }
       ],
       "correctOptionId": "a",
@@ -597,8 +597,8 @@
       "evidenceSpan": "em doze partes",
       "feedbackCorrect": "Doze.",
       "feedbackWrong": {
-        "b": "Não são vinte.",
-        "c": "Não são cinco."
+        "b": "Não são cinco.",
+        "c": "Não são vinte."
       },
       "hint": "Veja o número.",
       "learningObjective": "Lembrar doze.",
@@ -705,23 +705,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Egito"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "Egito"
         },
         {
           "id": "c",
           "text": "corações"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "subiram da terra do Egito",
       "feedbackCorrect": "Egito.",
       "feedbackWrong": {
-        "b": "Israel é o povo.",
+        "a": "Israel é o povo.",
         "c": "Corações devem refletir."
       },
       "hint": "Veja desde quando.",
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O horror exige reflexão e resposta"
-        },
-        {
-          "id": "b",
-          "text": "Ignore e siga"
-        },
-        {
-          "id": "c",
           "text": "Só Gibeá importa"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Horror exige reflexão"
+        },
+        {
+          "id": "c",
           "text": "Sem corte não há mensagem"
+        },
+        {
+          "id": "d",
+          "text": "Ignore e siga"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Considerem isso em seus corações, reflitam e comentem",
       "feedbackCorrect": "Chamado a refletir.",
       "feedbackWrong": {
-        "b": "Há reflexão.",
-        "c": "Há Israel.",
-        "d": "Há mensagem."
+        "a": "Há Israel.",
+        "c": "Há mensagem.",
+        "d": "Há reflexão."
       },
       "hint": "Una horror e considerem.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -836,24 +836,24 @@
       "options": [
         {
           "id": "a",
-          "text": "limiar"
+          "text": "altar"
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "limiar"
         },
         {
           "id": "c",
-          "text": "altar"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com as mãos sobre o limiar",
       "feedbackCorrect": "Limiar.",
       "feedbackWrong": {
-        "b": "Não é trono.",
-        "c": "Não é altar."
+        "a": "Não é altar.",
+        "c": "Não é trono."
       },
       "hint": "Veja o lugar.",
       "learningObjective": "Lembrar limiar.",

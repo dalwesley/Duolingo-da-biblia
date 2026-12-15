@@ -188,7 +188,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouviu a voz de um homem"
+          "text": "Ouviu um homem"
         },
         {
           "id": "b",
@@ -246,7 +246,7 @@
       "feedbackWrong": {
         "default": "Comece pelo sol."
       },
-      "hint": "Qual astro é citado primeiro?",
+      "hint": "Veja o sol em Gibeão e a lua no vale sob a mesma ordem.",
       "learningObjective": "Seguir a ordem do versículo.",
       "evidence": [
         "Josué 10:12"
@@ -255,30 +255,30 @@
     {
       "difficulty": "semente",
       "type": "complete",
-      "question": "Em Josué 10:13, complete: E o sol se ___.",
+      "question": "Em Josué 10:13, complete: e a lua ___.",
       "verseRef": "Josué 10:13",
       "options": [
         {
           "id": "a",
-          "text": "deteve"
+          "text": "parou"
         },
         {
           "id": "b",
-          "text": "escondeu"
+          "text": "correu"
         },
         {
           "id": "c",
-          "text": "partiu"
+          "text": "caiu"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "E o sol se deteve",
-      "feedbackCorrect": "O sol se deteve.",
+      "feedbackCorrect": "A lua parou.",
       "feedbackWrong": {
-        "b": "Não se escondeu.",
-        "c": "O verbo é deteve."
+        "b": "A lua não correu.",
+        "c": "A lua não caiu."
       },
-      "hint": "Veja o verbo do sol.",
+      "hint": "Note o verbo da lua.",
       "learningObjective": "Lembrar que o sol se deteve.",
       "evidence": [
         "Josué 10:13"
@@ -334,7 +334,7 @@
       "feedbackWrong": {
         "true": "O texto diz o contrário."
       },
-      "hint": "Compare pedras e espada.",
+      "hint": "A chuva vem do céu na descida de Bete-Horom.",
       "learningObjective": "Ver o resultado das pedras.",
       "evidence": [
         "Josué 10:11"
@@ -631,7 +631,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa."
       },
-      "hint": "O que o Senhor diz primeiro?",
+      "hint": "A entrega nas mãos inclui pedras do céu e o sol detido à voz de Josué.",
       "learningObjective": "Encadear promessa e milagre",
       "evidence": [
         "Josué 10:8",

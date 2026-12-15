@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "batismo"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "batismo"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Um só Senhor",
       "feedbackCorrect": "Um só Senhor.",
       "feedbackWrong": {
-        "b": "Fé é única.",
-        "c": "Batismo também."
+        "a": "Batismo também.",
+        "b": "Fé é única."
       },
       "hint": "Veja o primeiro um só.",
       "learningObjective": "Identificar o Senhor.",
@@ -245,11 +245,11 @@
         },
         {
           "id": "b",
-          "text": "Sem humildade"
+          "text": "Fora do amor"
         },
         {
           "id": "c",
-          "text": "Fora do amor"
+          "text": "Sem humildade"
         },
         {
           "id": "d",
@@ -262,8 +262,8 @@
       "feedbackCorrect": "Andar digno do chamado.",
       "feedbackWrong": {
         "a": "Ele é prisioneiro no Senhor.",
-        "b": "Há humildade em 4:2.",
-        "c": "Há amor em 4:2."
+        "b": "Há amor em 4:2.",
+        "c": "Há humildade em 4:2."
       },
       "hint": "Leia o mando.",
       "learningObjective": "Ver o andar digno.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelo corpo."
       },
-      "hint": "Siga 4:4–5.",
+      "hint": "Note a vocação única que costura o que é um só.",
       "learningObjective": "Seguir a ordem dos uns.",
       "evidence": [
         "Efésios 4:4–5"
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "lei"
         },
         {
           "id": "b",
-          "text": "lei"
+          "text": "paz"
         },
         {
           "id": "c",
           "text": "carne"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "vínculo da paz",
       "feedbackCorrect": "Paz é o vínculo.",
       "feedbackWrong": {
-        "b": "Lei não aparece.",
+        "a": "Lei não aparece.",
         "c": "Carne não aparece."
       },
-      "hint": "Veja o complemento de vínculo da.",
+      "hint": "Veja o esforço diligente que guarda isto.",
       "learningObjective": "Lembrar a palavra paz.",
       "evidence": [
         "Efésios 4:3"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem esforço"
+          "text": "Preservar a unidade do Espírito"
         },
         {
           "id": "b",
-          "text": "Muitos Senhores"
+          "text": "Sem esforço"
         },
         {
           "id": "c",
-          "text": "Preservar a unidade do Espírito"
+          "text": "Muitos Senhores"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "preservar a unidade do Espírito no vínculo da paz",
       "feedbackCorrect": "A unidade no Espírito responde ao chamado.",
       "feedbackWrong": {
-        "a": "Há esforço diligente.",
-        "b": "Há um só Senhor."
+        "b": "Há esforço diligente.",
+        "c": "Há um só Senhor."
       },
       "hint": "Ligue unidade e chamado.",
       "learningObjective": "Ligar o contexto à unidade.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Entretanto"
+          "text": "medida"
         },
         {
           "id": "b",
-          "text": "graça"
+          "text": "Entretanto"
         },
         {
           "id": "c",
-          "text": "medida"
+          "text": "graça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Entretanto, a graça foi concedida",
       "feedbackCorrect": "Entretanto marca a virada para a graça a cada um.",
       "feedbackWrong": {
-        "b": "Graça é o dom.",
-        "c": "Medida qualifica o dom."
+        "a": "Medida qualifica o dom.",
+        "c": "Graça é o dom."
       },
       "hint": "Procure a conjunção inicial.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Vocação anula o esforço"
+          "text": "Unidade dispensa o andar"
         },
         {
           "id": "b",
-          "text": "Andar digno inclui esforçar-se pela unidade no amor"
+          "text": "Andar digno guarda a unidade"
         },
         {
           "id": "c",
@@ -506,7 +506,7 @@
         },
         {
           "id": "d",
-          "text": "Unidade dispensa o andar"
+          "text": "Vocação anula o esforço"
         }
       ],
       "correctOptionId": "b",
@@ -514,9 +514,9 @@
       "evidenceSpan": "preservar a unidade do Espírito no vínculo da paz",
       "feedbackCorrect": "Andar digno e unidade caminham juntos.",
       "feedbackWrong": {
-        "a": "Vocação pede esforço.",
+        "a": "Unidade pede esforço.",
         "c": "Amor e paz juntos.",
-        "d": "Unidade pede esforço."
+        "d": "Vocação pede esforço."
       },
       "hint": "Una 4:1 e 4:3.",
       "learningObjective": "Relacionar andar e unidade.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "inimizade"
+          "text": "parede"
         },
         {
           "id": "b",
@@ -592,7 +592,7 @@
         },
         {
           "id": "c",
-          "text": "parede"
+          "text": "inimizade"
         }
       ],
       "correctOptionId": "b",
@@ -600,10 +600,10 @@
       "evidenceSpan": "digna da vocação",
       "feedbackCorrect": "Vocação é o chamado.",
       "feedbackWrong": {
-        "a": "Inimizade é de outro capítulo.",
-        "c": "Parede também."
+        "a": "Parede também.",
+        "c": "Inimizade é de outro capítulo."
       },
-      "hint": "Veja o complemento de digna da.",
+      "hint": "Note o prisioneiro que pede este andar.",
       "learningObjective": "Lembrar a palavra vocação.",
       "evidence": [
         "Efésios 4:1"
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um corpo e um Espírito"
+          "text": "Sem batismo"
         },
         {
           "id": "b",
@@ -640,16 +640,16 @@
         },
         {
           "id": "c",
-          "text": "Sem batismo"
+          "text": "Um corpo e um Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Há um só corpo e um só Espírito",
       "feedbackCorrect": "Ambos afirmam um corpo e um Espírito.",
       "feedbackWrong": {
-        "b": "Há um só Senhor.",
-        "c": "Há um batismo."
+        "a": "Há um batismo.",
+        "b": "Há um só Senhor."
       },
       "hint": "Compare corpo e Espírito.",
       "learningObjective": "Ligar o um corpo e um Espírito.",
@@ -707,23 +707,23 @@
       "options": [
         {
           "id": "a",
-          "text": "paz"
+          "text": "Esforcem-se"
         },
         {
           "id": "b",
-          "text": "Esforcem-se"
+          "text": "paz"
         },
         {
           "id": "c",
           "text": "vínculo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Esforcem-se diligentemente para preservar",
       "feedbackCorrect": "Esforcem-se sustenta o esforço.",
       "feedbackWrong": {
-        "a": "Paz qualifica o vínculo.",
+        "b": "Paz qualifica o vínculo.",
         "c": "Vínculo é o meio."
       },
       "hint": "Veja o verbo inicial.",
@@ -747,29 +747,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Unidade sem esforço"
+          "text": "Guarda a unidade do um só"
         },
         {
           "id": "b",
-          "text": "Muitas fés na igreja"
-        },
-        {
-          "id": "c",
           "text": "Graça sem medida do dom"
         },
         {
+          "id": "c",
+          "text": "Muitas fés na igreja"
+        },
+        {
           "id": "d",
-          "text": "Andar digno preserva a unidade do um só Senhor"
+          "text": "Unidade sem esforço"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Um só Senhor, uma única fé, um único batismo",
       "feedbackCorrect": "Andar, unidade e um só Senhor.",
       "feedbackWrong": {
-        "a": "Há esforço.",
-        "b": "Uma fé.",
-        "c": "Há medida do dom."
+        "b": "Há medida do dom.",
+        "c": "Uma fé.",
+        "d": "Há esforço."
       },
       "hint": "Una andar e um só.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -837,23 +837,23 @@
       "options": [
         {
           "id": "a",
-          "text": "inimizade"
+          "text": "unidade"
         },
         {
           "id": "b",
-          "text": "unidade"
+          "text": "inimizade"
         },
         {
           "id": "c",
           "text": "parede"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "unidade do Espírito",
       "feedbackCorrect": "Unidade é o que preservar.",
       "feedbackWrong": {
-        "a": "Inimizade é de outro trecho.",
+        "b": "Inimizade é de outro trecho.",
         "c": "Parede também."
       },
       "hint": "Veja o objeto de preservar.",

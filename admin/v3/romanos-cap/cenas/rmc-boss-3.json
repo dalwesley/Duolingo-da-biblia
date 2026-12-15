@@ -213,24 +213,24 @@
       "options": [
         {
           "id": "a",
-          "text": "os mortos"
+          "text": "seu coração"
         },
         {
           "id": "b",
-          "text": "Jesus é Senhor"
+          "text": "os mortos"
         },
         {
           "id": "c",
-          "text": "seu coração"
+          "text": "Jesus é Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "confessar com a sua boca que Jesus é Senhor",
       "feedbackCorrect": "A confissão nomeia Jesus como Senhor.",
       "feedbackWrong": {
-        "a": "A ressurreição é objeto da fé.",
-        "c": "O coração é onde se crê."
+        "a": "O coração é onde se crê.",
+        "b": "A ressurreição é objeto da fé."
       },
       "hint": "Leia o conteúdo da confissão.",
       "learningObjective": "Identificar a confissão salvadora.",
@@ -257,15 +257,15 @@
         },
         {
           "id": "b",
-          "text": "Os ramos quebrados sustentam tudo"
+          "text": "O enxerto sustenta a raiz"
         },
         {
           "id": "c",
-          "text": "Ninguém sustenta ninguém"
+          "text": "Os ramos quebrados sustentam tudo"
         },
         {
           "id": "d",
-          "text": "O enxerto sustenta a raiz"
+          "text": "Ninguém sustenta ninguém"
         }
       ],
       "correctOptionId": "a",
@@ -273,9 +273,9 @@
       "evidenceSpan": "a raiz que sustenta você",
       "feedbackCorrect": "O enxerto depende da raiz; soberba não cabe.",
       "feedbackWrong": {
-        "b": "Os quebrados não sustentam.",
-        "c": "Há sustentação: a da raiz.",
-        "d": "O texto diz o contrário."
+        "b": "O texto diz o contrário.",
+        "c": "Os quebrados não sustentam.",
+        "d": "Há sustentação: a da raiz."
       },
       "hint": "Veja quem sustenta você.",
       "learningObjective": "Observar a relação raiz e enxerto.",
@@ -334,35 +334,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Romanos 10:17, a fé vem pelo ___.",
-      "prompt": "Em Romanos 10:17, a fé vem pelo ___.",
-      "cue": "Em Romanos 10:17, a fé vem pelo ___.",
+      "question": "Em Romanos 10:17, o ouvir se apoia em quê de Cristo?",
+      "prompt": "Em Romanos 10:17, o ouvir se apoia em quê de Cristo?",
+      "cue": "Em Romanos 10:17, o ouvir se apoia em quê de Cristo?",
       "verseRef": "Romanos 10:17",
       "passageText": "Então, a fé vem pelo ouvir, e o ouvir pela palavra de Cristo.",
-      "template": "Então, a fé vem pelo ___, e o ouvir pela palavra de Cristo.",
+      "template": "Então, a fé vem pelo ouvir, e o ouvir pela ___ de Cristo.",
       "options": [
         {
           "id": "a",
-          "text": "mérito"
+          "text": "palavra"
         },
         {
           "id": "b",
-          "text": "silêncio"
+          "text": "lei"
         },
         {
           "id": "c",
-          "text": "ouvir"
+          "text": "glória"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a fé vem pelo ouvir",
-      "feedbackCorrect": "A fé chega pelo ouvir a palavra.",
+      "feedbackCorrect": "O ouvir se apoia na palavra de Cristo.",
       "feedbackWrong": {
-        "a": "Não é mérito.",
-        "b": "Não é silêncio."
+        "b": "Não é lei; é outra palavra.",
+        "c": "Não é glória; é outra palavra."
       },
-      "hint": "Veja o meio da fé.",
+      "hint": "A fé chega por esse mesmo caminho.",
       "learningObjective": "Lembrar de onde vem a fé.",
       "evidence": [
         "Romanos 10:17"
@@ -391,23 +391,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A promessa foi anulada"
+          "text": "Filhos da promessa contam"
         },
         {
           "id": "b",
-          "text": "Filhos da promessa contam"
+          "text": "A promessa foi anulada"
         },
         {
           "id": "c",
           "text": "Filhos da carne bastam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os filhos da promessa são considerados como descendência",
       "feedbackCorrect": "Quem conta são os filhos da promessa.",
       "feedbackWrong": {
-        "a": "A promessa define a descendência.",
+        "b": "A promessa define a descendência.",
         "c": "O texto nega que a carne baste."
       },
       "hint": "Compare carne e promessa.",
@@ -431,23 +431,23 @@
       "options": [
         {
           "id": "a",
-          "text": "alegram"
+          "text": "chorai"
         },
         {
           "id": "b",
-          "text": "chorai"
+          "text": "alegram"
         },
         {
           "id": "c",
           "text": "Alegrai-vos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "chorai com os que choram",
       "feedbackCorrect": "O amor entra também na dor.",
       "feedbackWrong": {
-        "a": "\"Alegram\" descreve os outros.",
+        "b": "\"Alegram\" descreve os outros.",
         "c": "Isso é com os que se alegram."
       },
       "hint": "Veja a segunda ação do versículo.",
@@ -494,7 +494,7 @@
       "feedbackWrong": {
         "default": "Comece por \"todo aquele\"; a salvação fecha."
       },
-      "hint": "O versículo começa com \"Porque\".",
+      "hint": "Paulo cita Joel: a promessa não escolhe povo.",
       "learningObjective": "Reconhecer a sequência de 10:13.",
       "evidence": [
         "Romanos 10:13"
@@ -550,24 +550,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "mas"
+          "text": "Deus"
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "mas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas os filhos da promessa",
       "feedbackCorrect": "\"Mas\" vira a definição da descendência.",
       "feedbackWrong": {
-        "a": "\"Deus\" não marca o contraste.",
-        "c": "\"Filhos\" aparece nos dois lados."
+        "a": "\"Filhos\" aparece nos dois lados.",
+        "b": "\"Deus\" não marca o contraste."
       },
       "hint": "Procure a conjunção entre as frases.",
       "learningObjective": "Reconhecer o contraste em 9:8.",
@@ -594,24 +594,24 @@
         },
         {
           "id": "b",
-          "text": "Só a boca importa"
+          "text": "Coração crê; a boca confessa"
         },
         {
           "id": "c",
-          "text": "Coração crê para justiça; boca confessa para salvação"
+          "text": "Só a boca importa"
         },
         {
           "id": "d",
           "text": "Só o coração importa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "com o coração que se crê para a justiça e com a boca que se faz confissão para a salvação",
       "feedbackCorrect": "Fé e confissão caminham juntas.",
       "feedbackWrong": {
         "a": "O texto une os dois.",
-        "b": "O coração também crê.",
+        "c": "O coração também crê.",
         "d": "A boca confessa."
       },
       "hint": "Veja o papel de cada um.",
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pela palavra fiel; o amor fecha."
       },
-      "hint": "Siga 9 → 10 → 12.",
+      "hint": "Note como a palavra fiel se liga à confissão que salva e ao amor sem máscara.",
       "learningObjective": "Compreender o movimento da etapa.",
       "evidence": [
         "Romanos 9:6",
@@ -682,7 +682,7 @@
       "options": [
         {
           "id": "a",
-          "text": "sorte"
+          "text": "fé"
         },
         {
           "id": "b",
@@ -690,16 +690,16 @@
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "sorte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "está firme pela fé",
       "feedbackCorrect": "A firmeza é pela fé.",
       "feedbackWrong": {
-        "a": "Não é sorte.",
-        "b": "Não é força própria."
+        "b": "Não é força própria.",
+        "c": "Não é sorte."
       },
       "hint": "Veja o meio da firmeza.",
       "learningObjective": "Lembrar o meio da firmeza.",
@@ -730,24 +730,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Invocar o nome do Senhor"
-        },
-        {
-          "id": "b",
           "text": "Proibição de invocar"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Salvação só de Israel"
+        },
+        {
+          "id": "c",
+          "text": "Invocar o nome do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "todo aquele que invocar o nome do Senhor será salvo",
       "feedbackCorrect": "A mesma promessa: invocar e ser salvo.",
       "feedbackWrong": {
-        "b": "Os textos convidam a invocar.",
-        "c": "Todo aquele amplia o alcance."
+        "a": "Os textos convidam a invocar.",
+        "b": "Todo aquele amplia o alcance."
       },
       "hint": "Compare a frase sobre invocar.",
       "learningObjective": "Relacionar Romanos 10 e Joel.",
@@ -775,20 +775,20 @@
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "fé"
         },
         {
           "id": "c",
-          "text": "fé"
+          "text": "Então"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Então, a fé vem pelo ouvir",
       "feedbackCorrect": "\"Então\" resume a cadeia.",
       "feedbackWrong": {
         "a": "\"Cristo\" é a fonte da palavra.",
-        "c": "\"Fé\" é o resultado."
+        "b": "\"Fé\" é o resultado."
       },
       "hint": "Procure a primeira palavra.",
       "learningObjective": "Reconhecer a conclusão em 10:17.",
@@ -834,7 +834,7 @@
       "feedbackWrong": {
         "default": "Comece pela bênção; a empatia fecha."
       },
-      "hint": "Siga 12:14 e depois 12:15.",
+      "hint": "Abençoar quem persegue inclui a alegria e o choro do outro.",
       "learningObjective": "Compreender o avanço do amor.",
       "evidence": [
         "Romanos 12:14–15"
@@ -891,7 +891,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ninguém"
+          "text": "mal pelo mal"
         },
         {
           "id": "b",
@@ -899,7 +899,7 @@
         },
         {
           "id": "c",
-          "text": "mal pelo mal"
+          "text": "ninguém"
         }
       ],
       "correctOptionId": "b",
@@ -907,8 +907,8 @@
       "evidenceSpan": "esforcem-se para praticar o bem diante de todos os homens",
       "feedbackCorrect": "Há esforço ativo pelo bem.",
       "feedbackWrong": {
-        "a": "Está na proibição da retribuição.",
-        "c": "É o que se rejeita."
+        "a": "É o que se rejeita.",
+        "c": "Está na proibição da retribuição."
       },
       "hint": "Procure o verbo de esforço.",
       "learningObjective": "Sustentar o esforço pelo bem.",
@@ -931,7 +931,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O enxerto pode desprezar os ramos"
+          "text": "O amor pode retribuir o mal"
         },
         {
           "id": "b",
@@ -939,11 +939,11 @@
         },
         {
           "id": "c",
-          "text": "O amor pode retribuir o mal"
+          "text": "O enxerto pode desprezar os ramos"
         },
         {
           "id": "d",
-          "text": "Fé humilde e amor concreto fluem da misericórdia de Deus"
+          "text": "Fé e amor nascem da misericórdia"
         }
       ],
       "correctOptionId": "d",
@@ -951,9 +951,9 @@
       "evidenceSpan": "O amor seja sem hipocrisia",
       "feedbackCorrect": "Da promessa ao amor sem máscara: a misericórdia molda a vida.",
       "feedbackWrong": {
-        "a": "11:18–20 proíbe a soberba.",
+        "a": "12:17 proíbe retribuir o mal.",
         "b": "9:6 nega a falha.",
-        "c": "12:17 proíbe retribuir o mal."
+        "c": "11:18–20 proíbe a soberba."
       },
       "hint": "Una fé, humildade e amor.",
       "learningObjective": "Escolher a leitura da etapa.",
@@ -999,7 +999,7 @@
       "feedbackWrong": {
         "default": "Comece pela palavra e a confissão; o amor fecha."
       },
-      "hint": "Siga 9–10 → 11 → 12.",
+      "hint": "Note como a palavra fiel e a fé humilde se ligam ao amor que busca a paz.",
       "learningObjective": "Ver o encadeamento da etapa.",
       "evidence": [
         "Romanos 9:6",
@@ -1027,11 +1027,11 @@
         },
         {
           "id": "b",
-          "text": "alegria"
+          "text": "honra"
         },
         {
           "id": "c",
-          "text": "honra"
+          "text": "alegria"
         }
       ],
       "correctOptionId": "a",
@@ -1039,8 +1039,8 @@
       "evidenceSpan": "O amor seja sem hipocrisia",
       "feedbackCorrect": "O termo carrega a autenticidade do amor.",
       "feedbackWrong": {
-        "b": "A alegria aparece depois.",
-        "c": "A honra está em 12:10."
+        "b": "A honra está em 12:10.",
+        "c": "A alegria aparece depois."
       },
       "hint": "Veja o que o amor não pode ter.",
       "learningObjective": "Lembrar o termo da autenticidade.",
@@ -1071,24 +1071,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Filhos da promessa"
-        },
-        {
-          "id": "b",
           "text": "Filhos só da carne"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Promessa sem herdeiros"
+        },
+        {
+          "id": "c",
+          "text": "Filhos da promessa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os filhos da promessa são considerados como descendência",
       "feedbackCorrect": "A mesma categoria: filhos da promessa.",
       "feedbackWrong": {
-        "b": "Os textos apontam a promessa.",
-        "c": "Há herdeiros da promessa."
+        "a": "Os textos apontam a promessa.",
+        "b": "Há herdeiros da promessa."
       },
       "hint": "Compare a expressão.",
       "learningObjective": "Ligar a descendência pela promessa.",
@@ -1112,11 +1112,11 @@
       "options": [
         {
           "id": "a",
-          "text": "os que caíram"
+          "text": "portanto"
         },
         {
           "id": "b",
-          "text": "portanto"
+          "text": "os que caíram"
         },
         {
           "id": "c",
@@ -1128,8 +1128,8 @@
       "evidenceSpan": "a bondade e a severidade de Deus",
       "feedbackCorrect": "Bondade e severidade aparecem juntas no texto.",
       "feedbackWrong": {
-        "a": "Descreve o alvo da severidade.",
-        "b": "\"Portanto\" liga o argumento."
+        "a": "\"Portanto\" liga o argumento.",
+        "b": "Descreve o alvo da severidade."
       },
       "hint": "Procure o par de substantivos.",
       "learningObjective": "Sustentar bondade e severidade.",
@@ -1175,7 +1175,7 @@
       "feedbackWrong": {
         "default": "Comece pela confissão; o amor fecha."
       },
-      "hint": "Siga 10 → 11 → 12.",
+      "hint": "Note como confessar Jesus pede humildade na oliveira e amor que busca a paz.",
       "learningObjective": "Ver o fio da misericórdia na etapa.",
       "evidence": [
         "Romanos 10:9",

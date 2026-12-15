@@ -196,7 +196,7 @@
       "feedbackWrong": {
         "true": "Releia Atos 2:1: todos estavam reunidos no mesmo lugar."
       },
-      "hint": "Olhe onde estavam no Pentecostes.",
+      "hint": "A festa chega e há um único recinto.",
       "learningObjective": "Relembrar a reunião no Pentecostes.",
       "evidence": [
         "Atos 2:1"
@@ -221,11 +221,11 @@
         },
         {
           "id": "b",
-          "text": "mulheres"
+          "text": "irmãos"
         },
         {
           "id": "c",
-          "text": "irmãos"
+          "text": "mulheres"
         }
       ],
       "correctOptionId": "a",
@@ -233,8 +233,8 @@
       "evidenceSpan": "perseveravam unânimes em oração e súplicas",
       "feedbackCorrect": "Perseveravam unânimes em oração e súplicas.",
       "feedbackWrong": {
-        "b": "As mulheres participam; o ato unânime é a oração.",
-        "c": "Os irmãos estão presentes; o ato é orar."
+        "b": "Os irmãos estão presentes; o ato é orar.",
+        "c": "As mulheres participam; o ato unânime é a oração."
       },
       "hint": "Procure em que perseveravam.",
       "learningObjective": "Relembrar a oração conjunta.",
@@ -257,29 +257,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Companhia de João"
-        },
-        {
-          "id": "b",
-          "text": "Vontade de ajudar"
-        },
-        {
-          "id": "c",
           "text": "Prata nem ouro"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Companhia de João"
+        },
+        {
+          "id": "c",
           "text": "O nome de Jesus"
+        },
+        {
+          "id": "d",
+          "text": "Vontade de ajudar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não tenho nem prata nem ouro",
       "feedbackCorrect": "Sem prata nem ouro, ele dá o nome de Jesus.",
       "feedbackWrong": {
-        "a": "João está com ele na cena.",
-        "b": "Ele oferece o que possui: levanta-te e anda.",
-        "d": "Ele dá justamente o nome de Jesus."
+        "b": "João está com ele na cena.",
+        "c": "Ele dá justamente o nome de Jesus.",
+        "d": "Ele oferece o que possui: levanta-te e anda."
       },
       "hint": "Olhe a primeira frase da resposta de Pedro.",
       "learningObjective": "Relembrar o contraste da cura.",
@@ -325,7 +325,7 @@
       "feedbackWrong": {
         "default": "Comece pela negação da salvação em outro; o \"salvos\" fecha."
       },
-      "hint": "O versículo começa com \"E não há salvação\".",
+      "hint": "Note o pois que puxa a falta de outro nome para o ser salvo.",
       "learningObjective": "Reconhecer a sequência de Atos 4:12.",
       "evidence": [
         "Atos 4:12"
@@ -347,24 +347,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "Moisés"
         },
         {
           "id": "b",
-          "text": "Roma"
+          "text": "César"
         },
         {
           "id": "c",
-          "text": "povo"
+          "text": "Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "obedecer a Deus do que aos homens",
       "feedbackCorrect": "A prioridade é Deus, acima das ordens humanas.",
       "feedbackWrong": {
-        "b": "O texto não coloca Roma acima; coloca Deus.",
-        "c": "Não é o povo: é Deus."
+        "a": "Não é \"Moisés\". O versículo diz \"Deus\": obedecer a Deus do que aos homens.",
+        "b": "Não é \"César\". O versículo diz \"Deus\": obedecer a Deus do que aos homens."
       },
       "hint": "Compare com \"aos homens\" no fim da frase.",
       "learningObjective": "Relembrar a prioridade da obediência.",
@@ -395,24 +395,24 @@
       "options": [
         {
           "id": "a",
-          "text": "O Espírito enche e fala"
+          "text": "O Espírito deixa mudos"
         },
         {
           "id": "b",
-          "text": "Só um discípulo recebe"
+          "text": "O Espírito enche e fala"
         },
         {
           "id": "c",
-          "text": "O Espírito deixa mudos"
+          "text": "Só um discípulo recebe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos ficaram cheios do Espírito Santo",
       "feedbackCorrect": "Todos cheios: o Espírito concede a fala que inicia a missão.",
       "feedbackWrong": {
-        "b": "O texto diz que todos ficaram cheios.",
-        "c": "Começaram a falar, não ficaram mudos."
+        "a": "Começaram a falar, não ficaram mudos.",
+        "c": "O texto diz que todos ficaram cheios."
       },
       "hint": "Veja o que todos receberam e fizeram.",
       "learningObjective": "Ligar Pentecostes ao testemunho da etapa.",
@@ -439,22 +439,22 @@
         },
         {
           "id": "b",
-          "text": "sem instrução"
+          "text": "estado com Jesus"
         },
         {
           "id": "c",
-          "text": "estado com Jesus"
+          "text": "sem instrução"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "reconheceram que tinham estado com Jesus",
       "feedbackCorrect": "A marca da ousadia: tinham estado com Jesus.",
       "feedbackWrong": {
         "a": "A admiração vem antes; o reconhecimento é ter estado com Jesus.",
-        "b": "\"Sem instrução\" descreve a formação, não o reconhecimento final."
+        "c": "\"Sem instrução\" descreve a formação, não o reconhecimento final."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Note o que eles reconheceram depois da admiração.",
       "learningObjective": "Relembrar a origem da ousadia.",
       "evidence": [
         "Atos 4:13"
@@ -498,7 +498,7 @@
       "feedbackWrong": {
         "default": "Comece pelo som do céu; a casa cheia fecha o versículo."
       },
-      "hint": "O versículo começa com \"E, de repente\".",
+      "hint": "Note a comparação que leva o som do céu a tomar a casa.",
       "learningObjective": "Reconhecer a sequência do sinal do vento.",
       "evidence": [
         "Atos 2:2"
@@ -554,24 +554,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Contudo"
-        },
-        {
-          "id": "b",
           "text": "Jerusalém"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "doutrina"
+        },
+        {
+          "id": "c",
+          "text": "Contudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Contudo, já enchestes Jerusalém de vossa doutrina",
       "feedbackCorrect": "\"Contudo\" marca: proibidos, ainda assim a doutrina se espalhou.",
       "feedbackWrong": {
-        "b": "Jerusalém é o lugar enchido, não o marcador.",
-        "c": "\"Doutrina\" é o conteúdo; o contraste está em \"Contudo\"."
+        "a": "Jerusalém é o lugar enchido, não o marcador.",
+        "b": "\"Doutrina\" é o conteúdo; o contraste está em \"Contudo\"."
       },
       "hint": "Procure a palavra que introduz o contraste.",
       "learningObjective": "Reconhecer o marcador na acusação.",
@@ -594,11 +594,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A fala concedida pelo Espírito alcança cada língua na multidão"
+          "text": "A multidão ignora completamente o que ouve"
         },
         {
           "id": "b",
-          "text": "A multidão ignora completamente o que ouve"
+          "text": "Só os galileus entendem as outras línguas"
         },
         {
           "id": "c",
@@ -606,17 +606,17 @@
         },
         {
           "id": "d",
-          "text": "Só os galileus entendem as outras línguas"
+          "text": "A fala do Espírito chega a cada língua"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "cada um os ouvia falar em sua própria língua",
       "feedbackCorrect": "Cheios, falam; a multidão ouve na própria língua.",
       "feedbackWrong": {
-        "b": "Ficam perplexos justamente porque ouvem.",
-        "c": "O efeito é audição pública, não silêncio.",
-        "d": "Cada um da multidão ouve na própria língua."
+        "a": "Ficam perplexos justamente porque ouvem.",
+        "b": "Cada um da multidão ouve na própria língua.",
+        "c": "O efeito é audição pública, não silêncio."
       },
       "hint": "Una o falar de 2:4 ao ouvir de 2:6.",
       "learningObjective": "Relacionar enchimento e alcance das nações.",
@@ -690,20 +690,20 @@
         },
         {
           "id": "b",
-          "text": "nunca"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "nunca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Pedro, porém, respondeu",
       "feedbackCorrect": "\"Porém\" vira a expectativa da esmola para o nome de Jesus.",
       "feedbackWrong": {
         "a": "Não é acréscimo; é contraste com \"porém\".",
-        "b": "O texto usa \"porém\", não \"nunca\"."
+        "c": "O texto usa \"porém\", não \"nunca\"."
       },
       "hint": "É a palavra logo após \"Pedro\".",
       "learningObjective": "Perceber o marcador de contraste na cura.",
@@ -734,23 +734,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Espírito só para reis"
+          "text": "Espírito derramado"
         },
         {
           "id": "b",
-          "text": "Espírito derramado"
+          "text": "Espírito só para reis"
         },
         {
           "id": "c",
           "text": "Espírito ausente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todos ficaram cheios do Espírito Santo",
       "feedbackCorrect": "Joel anuncia o derramar; Atos mostra todos cheios.",
       "feedbackWrong": {
-        "a": "Joel fala de toda a carne; Atos mostra todos cheios.",
+        "b": "Joel fala de toda a carne; Atos mostra todos cheios.",
         "c": "Os dois textos afirmam a ação do Espírito."
       },
       "hint": "Compare a amplitude do dom.",
@@ -775,24 +775,24 @@
       "options": [
         {
           "id": "a",
-          "text": "outras"
-        },
-        {
-          "id": "b",
           "text": "começaram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cheios"
+        },
+        {
+          "id": "c",
+          "text": "outras"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e começaram a falar em outras línguas",
       "feedbackCorrect": "\"Começaram\" liga o enchimento ao falar concedido.",
       "feedbackWrong": {
-        "a": "\"Outras\" descreve as línguas, não o início.",
-        "c": "\"Cheios\" é a condição; o início da ação é \"começaram\"."
+        "b": "\"Cheios\" é a condição; o início da ação é \"começaram\".",
+        "c": "\"Outras\" descreve as línguas, não o início."
       },
       "hint": "Procure o verbo logo após o enchimento.",
       "learningObjective": "Reconhecer o marcador de resultado no Pentecostes.",
@@ -896,24 +896,24 @@
       "options": [
         {
           "id": "a",
-          "text": "nenhum outro"
+          "text": "aos homens"
         },
         {
           "id": "b",
-          "text": "debaixo do céu"
+          "text": "nenhum outro"
         },
         {
           "id": "c",
-          "text": "aos homens"
+          "text": "debaixo do céu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não há salvação em nenhum outro",
       "feedbackCorrect": "\"Nenhum outro\" fecha: só o nome de Jesus salva.",
       "feedbackWrong": {
-        "b": "Marca o alcance; a exclusão está em \"nenhum outro\".",
-        "c": "Diz a quem o nome foi dado, não a exclusão."
+        "a": "Diz a quem o nome foi dado, não a exclusão.",
+        "c": "Marca o alcance; a exclusão está em \"nenhum outro\"."
       },
       "hint": "Procure a expressão que nega alternativas.",
       "learningObjective": "Sustentar a exclusividade da salvação.",
@@ -944,21 +944,21 @@
         },
         {
           "id": "c",
-          "text": "Calar no Sinédrio é sempre a fidelidade"
+          "text": "O Espírito gera quem ora, cura e obedece"
         },
         {
           "id": "d",
-          "text": "O Espírito faz testemunhas que oram, curam e obedecem a Deus"
+          "text": "Calar no Sinédrio é sempre a fidelidade"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não há salvação em nenhum outro",
       "feedbackCorrect": "Oração, Espírito, nome exclusivo e obediência formam o quadro.",
       "feedbackWrong": {
         "a": "Atos 4:12 nega salvação em outro nome.",
         "b": "Atos 1:14 e 2:4 mostram oração e enchimento.",
-        "c": "Atos 5:29 prioriza obedecer a Deus."
+        "d": "Atos 5:29 prioriza obedecer a Deus."
       },
       "hint": "Una oração, Pentecostes, nome e Sinédrio.",
       "learningObjective": "Escolher a leitura do arco da etapa.",
@@ -1028,24 +1028,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dúvida"
+          "text": "timidez"
         },
         {
           "id": "b",
-          "text": "ousadia"
+          "text": "dúvida"
         },
         {
           "id": "c",
-          "text": "timidez"
+          "text": "ousadia"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ao verem a ousadia de Pedro e João",
       "feedbackCorrect": "\"Ousadia\" resume a coragem de quem esteve com Jesus.",
       "feedbackWrong": {
-        "a": "Não é dúvida: é ousadia reconhecida.",
-        "c": "O texto destaca ousadia, não timidez."
+        "a": "O texto destaca ousadia, não timidez.",
+        "b": "Não é dúvida: é ousadia reconhecida."
       },
       "hint": "É o que as autoridades viram neles.",
       "learningObjective": "Lembrar o termo da coragem da etapa.",
@@ -1076,24 +1076,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só Jesus salva"
-        },
-        {
-          "id": "b",
           "text": "O nome é indiferente"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Muitos caminhos bastam"
+        },
+        {
+          "id": "c",
+          "text": "Só Jesus salva"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não há salvação em nenhum outro",
       "feedbackCorrect": "Jesus é o caminho; Atos ecoa: nenhum outro nome salva.",
       "feedbackWrong": {
-        "b": "O nome de Jesus é decisivo em ambos.",
-        "c": "Os dois textos afirmam exclusividade."
+        "a": "O nome de Jesus é decisivo em ambos.",
+        "b": "Os dois textos afirmam exclusividade."
       },
       "hint": "Compare a exclusividade nos dois textos.",
       "learningObjective": "Ligar o único nome ao caminho de Jesus.",
@@ -1117,26 +1117,26 @@
       "options": [
         {
           "id": "a",
-          "text": "que lhe obedecem"
+          "text": "desses fatos"
         },
         {
           "id": "b",
-          "text": "nós somos"
+          "text": "que lhe obedecem"
         },
         {
           "id": "c",
-          "text": "desses fatos"
+          "text": "nós somos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que Deus concedeu àqueles que lhe obedecem",
       "feedbackCorrect": "O Espírito é concedido aos que obedecem a Deus.",
       "feedbackWrong": {
-        "b": "Introduz as testemunhas humanas.",
-        "c": "São o conteúdo do testemunho, não os receptores."
+        "a": "São o conteúdo do testemunho, não os receptores.",
+        "c": "Introduz as testemunhas humanas."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Note a quem Deus concede o Espírito Santo.",
       "learningObjective": "Sustentar obediência e dom do Espírito.",
       "evidence": [
         "Atos 5:32"

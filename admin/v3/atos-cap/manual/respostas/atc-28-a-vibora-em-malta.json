@@ -1,12 +1,20 @@
 {
   "study": {
     "passageRef": "Atos 28:1–6",
-    "passages": [{ "ref": "Atos 28:1–6" }],
+    "passages": [
+      {
+        "ref": "Atos 28:1–6"
+      }
+    ],
     "context": "Depois da tempestade, os náufragos chegam a uma ilha. Paulo ainda é prisioneiro a caminho de Roma, e os moradores do lugar recebem todos junto a uma fogueira.",
     "keyword": "Guardado",
     "keywordGloss": "Paulo sai ileso da víbora: Deus o guarda para que a viagem até Roma continue.",
     "focusQuestion": "Quando as circunstâncias parecem julgar você, em quem você descansa?",
-    "reflectionPrompts": ["A fogueira acolhedora", "A víbora na mão", "A opinião que muda"],
+    "reflectionPrompts": [
+      "A fogueira acolhedora",
+      "A víbora na mão",
+      "A opinião que muda"
+    ],
     "facts": [
       {
         "text": "A ilha onde os náufragos chegaram se chamava Malta.",
@@ -54,10 +62,22 @@
       }
     ],
     "structure": [
-      { "label": "Náufragos acolhidos na ilha", "evidenceRef": "Atos 28:1–2" },
-      { "label": "A víbora se prende a Paulo", "evidenceRef": "Atos 28:3" },
-      { "label": "Os bárbaros o julgam culpado", "evidenceRef": "Atos 28:4" },
-      { "label": "Paulo ileso e visto como deus", "evidenceRef": "Atos 28:5–6" }
+      {
+        "label": "Náufragos acolhidos na ilha",
+        "evidenceRef": "Atos 28:1–2"
+      },
+      {
+        "label": "A víbora se prende a Paulo",
+        "evidenceRef": "Atos 28:3"
+      },
+      {
+        "label": "Os bárbaros o julgam culpado",
+        "evidenceRef": "Atos 28:4"
+      },
+      {
+        "label": "Paulo ileso e visto como deus",
+        "evidenceRef": "Atos 28:5–6"
+      }
     ],
     "relations": [
       {
@@ -80,9 +100,18 @@
       }
     ],
     "crossRefs": [
-      { "ref": "Salmos 121:7", "bridge": "O Senhor guarda do mal" },
-      { "ref": "Atos 27:24", "bridge": "Guardado até chegar a Roma" },
-      { "ref": "Atos 23:11", "bridge": "Roma prometida a Paulo" }
+      {
+        "ref": "Salmos 121:7",
+        "bridge": "O Senhor guarda do mal"
+      },
+      {
+        "ref": "Atos 27:24",
+        "bridge": "Guardado até chegar a Roma"
+      },
+      {
+        "ref": "Atos 23:11",
+        "bridge": "Roma prometida a Paulo"
+      }
     ],
     "misreadings": [
       {
@@ -115,7 +144,9 @@
       },
       "hint": "Veja como os moradores receberam os náufragos.",
       "learningObjective": "Observar como os moradores de Malta acolheram os náufragos.",
-      "evidence": ["Atos 28:2"]
+      "evidence": [
+        "Atos 28:2"
+      ]
     },
     {
       "difficulty": "semente",
@@ -123,9 +154,18 @@
       "question": "Em Atos 28:3, toque o animal que se prendeu à mão de Paulo.",
       "verseRef": "Atos 28:3",
       "options": [
-        { "id": "a", "text": "gravetos" },
-        { "id": "b", "text": "víbora" },
-        { "id": "c", "text": "calor" }
+        {
+          "id": "a",
+          "text": "gravetos"
+        },
+        {
+          "id": "b",
+          "text": "víbora"
+        },
+        {
+          "id": "c",
+          "text": "calor"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "uma víbora",
@@ -136,7 +176,9 @@
       },
       "hint": "Procure quem se prendeu à mão dele.",
       "learningObjective": "Identificar o que se prendeu à mão de Paulo.",
-      "evidence": ["Atos 28:3"]
+      "evidence": [
+        "Atos 28:3"
+      ]
     },
     {
       "difficulty": "semente",
@@ -144,10 +186,22 @@
       "question": "Segundo Atos 28:2, por que os bárbaros acenderam uma fogueira?",
       "verseRef": "Atos 28:2",
       "options": [
-        { "id": "a", "text": "Para sinalizar a outros navios" },
-        { "id": "b", "text": "Chovia e fazia frio sobre os náufragos" },
-        { "id": "c", "text": "Para afugentar as serpentes da ilha" },
-        { "id": "d", "text": "Para oferecer um sacrifício aos seus deuses" }
+        {
+          "id": "a",
+          "text": "Para sinalizar a outros navios"
+        },
+        {
+          "id": "b",
+          "text": "Chovia e fazia frio sobre os náufragos"
+        },
+        {
+          "id": "c",
+          "text": "Para afugentar as serpentes da ilha"
+        },
+        {
+          "id": "d",
+          "text": "Para oferecer um sacrifício aos seus deuses"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "por causa da chuva que caía e por causa do frio",
@@ -159,7 +213,9 @@
       },
       "hint": "Veja a razão no fim do versículo.",
       "learningObjective": "Observar o motivo da fogueira em Malta.",
-      "evidence": ["Atos 28:2"]
+      "evidence": [
+        "Atos 28:2"
+      ]
     },
     {
       "difficulty": "semente",
@@ -167,11 +223,24 @@
       "question": "Monte Atos 28:3 na ordem do texto.",
       "verseRef": "Atos 28:3",
       "options": [
-        { "id": "a", "text": "E, ao juntar Paulo um feixe de gravetos" },
-        { "id": "b", "text": "e lançá-lo ao fogo" },
-        { "id": "c", "text": "uma víbora, fugindo do calor, prendeu-se à mão dele" }
+        {
+          "id": "a",
+          "text": "E, ao juntar Paulo um feixe de gravetos"
+        },
+        {
+          "id": "b",
+          "text": "e lançá-lo ao fogo"
+        },
+        {
+          "id": "c",
+          "text": "uma víbora, fugindo do calor, prendeu-se à mão dele"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "E, ao juntar Paulo um feixe de gravetos e lançá-lo ao fogo",
       "feedbackCorrect": "Paulo junta os gravetos, lança-os ao fogo e só então a víbora aparece.",
       "feedbackWrong": {
@@ -179,7 +248,9 @@
       },
       "hint": "O versículo começa com o que Paulo faz.",
       "learningObjective": "Reconhecer a sequência de Atos 28:3.",
-      "evidence": ["Atos 28:3"]
+      "evidence": [
+        "Atos 28:3"
+      ]
     },
     {
       "difficulty": "semente",
@@ -187,9 +258,18 @@
       "question": "Em Atos 28:1, os náufragos souberam que a ilha se chamava ___.",
       "verseRef": "Atos 28:1",
       "options": [
-        { "id": "a", "text": "Creta" },
-        { "id": "b", "text": "Malta" },
-        { "id": "c", "text": "Chipre" }
+        {
+          "id": "a",
+          "text": "Creta"
+        },
+        {
+          "id": "b",
+          "text": "Malta"
+        },
+        {
+          "id": "c",
+          "text": "Chipre"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a ilha se chamava Malta",
@@ -200,22 +280,35 @@
       },
       "hint": "Veja o nome da ilha no começo do capítulo.",
       "learningObjective": "Lembrar onde os náufragos chegaram.",
-      "evidence": ["Atos 28:1"]
+      "evidence": [
+        "Atos 28:1"
+      ]
     },
     {
       "difficulty": "semente",
       "type": "connect",
       "question": "O que Atos 28:5 comunica que se liga a este contexto?",
       "verseRef": "Atos 28:5",
-      "passageA": { "ref": "Atos 28:5" },
+      "passageA": {
+        "ref": "Atos 28:5"
+      },
       "passageB": {
         "ref": "Contexto",
         "text": "Os náufragos chegam a uma ilha, e uma víbora se prende à mão de Paulo."
       },
       "options": [
-        { "id": "a", "text": "Paulo morre pelo veneno" },
-        { "id": "b", "text": "Os bárbaros expulsam Paulo" },
-        { "id": "c", "text": "Paulo sai ileso da víbora" }
+        {
+          "id": "a",
+          "text": "Paulo morre pelo veneno"
+        },
+        {
+          "id": "b",
+          "text": "Os bárbaros expulsam Paulo"
+        },
+        {
+          "id": "c",
+          "text": "Paulo sai ileso da víbora"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "não sofreu nenhum mal",
@@ -226,7 +319,9 @@
       },
       "hint": "Veja o que acontece a Paulo depois que sacode a serpente.",
       "learningObjective": "Ligar a víbora na mão de Paulo ao fato de ele não sofrer mal.",
-      "evidence": ["Atos 28:5"]
+      "evidence": [
+        "Atos 28:5"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -241,7 +336,9 @@
       },
       "hint": "Veja a palavra que dá a razão do julgamento.",
       "learningObjective": "Compreender a causa do julgamento dos bárbaros sobre Paulo.",
-      "evidence": ["Atos 28:4"]
+      "evidence": [
+        "Atos 28:4"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -249,9 +346,18 @@
       "question": "Em Atos 28:5, toque a palavra que marca o contraste com o que os bárbaros esperavam.",
       "verseRef": "Atos 28:5",
       "options": [
-        { "id": "a", "text": "fogo" },
-        { "id": "b", "text": "porém" },
-        { "id": "c", "text": "nenhum" }
+        {
+          "id": "a",
+          "text": "fogo"
+        },
+        {
+          "id": "b",
+          "text": "porém"
+        },
+        {
+          "id": "c",
+          "text": "nenhum"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Sacudindo, porém,",
@@ -262,7 +368,9 @@
       },
       "hint": "Procure a palavra curta que vira a expectativa.",
       "learningObjective": "Reconhecer o marcador de contraste em Atos 28:5.",
-      "evidence": ["Atos 28:5"]
+      "evidence": [
+        "Atos 28:5"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -270,10 +378,22 @@
       "question": "Como Atos 28:6 se relaciona com Atos 28:5?",
       "verseRef": "Atos 28:5–6",
       "options": [
-        { "id": "a", "text": "Os bárbaros reforçam a acusação de que Paulo era assassino" },
-        { "id": "b", "text": "Paulo pede aos bárbaros que o chamem de deus" },
-        { "id": "c", "text": "Como Paulo não sofreu mal, os bárbaros mudaram de opinião" },
-        { "id": "d", "text": "Os bárbaros ficam em dúvida e expulsam Paulo da ilha" }
+        {
+          "id": "a",
+          "text": "Os bárbaros reforçam a acusação de que Paulo era assassino"
+        },
+        {
+          "id": "b",
+          "text": "Paulo pede aos bárbaros que o chamem de deus"
+        },
+        {
+          "id": "c",
+          "text": "Como Paulo não sofreu mal, os bárbaros mudaram de opinião"
+        },
+        {
+          "id": "d",
+          "text": "Os bárbaros ficam em dúvida e expulsam Paulo da ilha"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "nenhum mal lhe acontecia, mudaram de opinião",
@@ -285,7 +405,9 @@
       },
       "hint": "Pense no que os bárbaros viram depois de muito esperar.",
       "learningObjective": "Relacionar o fato de Paulo não sofrer mal à mudança dos bárbaros.",
-      "evidence": ["Atos 28:5–6"]
+      "evidence": [
+        "Atos 28:5–6"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -293,11 +415,24 @@
       "question": "Como avança a cena em Atos 28:4–5?",
       "verseRef": "Atos 28:4–5",
       "options": [
-        { "id": "a", "text": "Os bárbaros veem a víbora pendente" },
-        { "id": "b", "text": "Eles dizem que Paulo é um assassino" },
-        { "id": "c", "text": "Paulo sacode a serpente e não sofre mal" }
+        {
+          "id": "a",
+          "text": "Os bárbaros veem a víbora pendente"
+        },
+        {
+          "id": "b",
+          "text": "Eles dizem que Paulo é um assassino"
+        },
+        {
+          "id": "c",
+          "text": "Paulo sacode a serpente e não sofre mal"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "Ao verem a víbora pendente da mão dele",
       "feedbackCorrect": "Primeiro veem a víbora, depois julgam Paulo, e então ele sacode a serpente.",
       "feedbackWrong": {
@@ -305,7 +440,9 @@
       },
       "hint": "A reação de Paulo é o ponto de virada.",
       "learningObjective": "Compreender o movimento do julgamento à reação de Paulo.",
-      "evidence": ["Atos 28:4–5"]
+      "evidence": [
+        "Atos 28:4–5"
+      ]
     },
     {
       "difficulty": "caminhada",
@@ -313,9 +450,18 @@
       "question": "Em Atos 28:5, que ação de Paulo vira a cena diante da víbora?",
       "verseRef": "Atos 28:5",
       "options": [
-        { "id": "a", "text": "Lançando" },
-        { "id": "b", "text": "Esmagando" },
-        { "id": "c", "text": "Sacudindo" }
+        {
+          "id": "a",
+          "text": "Lançando"
+        },
+        {
+          "id": "b",
+          "text": "Esmagando"
+        },
+        {
+          "id": "c",
+          "text": "Sacudindo"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "Sacudindo, porém, a serpente no fogo",
@@ -326,19 +472,34 @@
       },
       "hint": "Veja a ação de Paulo logo no começo do versículo.",
       "learningObjective": "Lembrar a ação de Paulo que muda a cena.",
-      "evidence": ["Atos 28:5"]
+      "evidence": [
+        "Atos 28:5"
+      ]
     },
     {
       "difficulty": "caminhada",
       "type": "connect",
       "question": "O que liga Atos 28:5 a Salmos 121:7?",
       "verseRef": "Atos 28:5",
-      "passageA": { "ref": "Atos 28:5" },
-      "passageB": { "ref": "Salmos 121:7" },
+      "passageA": {
+        "ref": "Atos 28:5"
+      },
+      "passageB": {
+        "ref": "Salmos 121:7"
+      },
       "options": [
-        { "id": "a", "text": "O mal sempre poupa os justos" },
-        { "id": "b", "text": "Paulo vence pela própria força" },
-        { "id": "c", "text": "O Senhor guarda do mal" }
+        {
+          "id": "a",
+          "text": "O mal sempre poupa os justos"
+        },
+        {
+          "id": "b",
+          "text": "Paulo vence pela própria força"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor guarda do mal"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "não sofreu nenhum mal",
@@ -349,7 +510,10 @@
       },
       "hint": "Compare quem guarda do mal no Salmo.",
       "learningObjective": "Ligar a proteção de Paulo à guarda do Senhor cantada nos Salmos.",
-      "evidence": ["Atos 28:5", "Salmos 121:7"]
+      "evidence": [
+        "Atos 28:5",
+        "Salmos 121:7"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -364,7 +528,9 @@
       },
       "hint": "Veja quem passa a dizer isso.",
       "learningObjective": "Distinguir a opinião dos bárbaros do que o texto afirma.",
-      "evidence": ["Atos 28:6"]
+      "evidence": [
+        "Atos 28:6"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -372,9 +538,18 @@
       "question": "Em Atos 28:6, toque o trecho que mostra que o julgamento dos bárbaros depende do que eles veem.",
       "verseRef": "Atos 28:6",
       "options": [
-        { "id": "a", "text": "caísse morto" },
-        { "id": "b", "text": "mudaram de opinião" },
-        { "id": "c", "text": "muito esperar" }
+        {
+          "id": "a",
+          "text": "caísse morto"
+        },
+        {
+          "id": "b",
+          "text": "mudaram de opinião"
+        },
+        {
+          "id": "c",
+          "text": "muito esperar"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "mudaram de opinião",
@@ -385,7 +560,9 @@
       },
       "hint": "Procure o verbo da virada de julgamento.",
       "learningObjective": "Sustentar com o texto que o julgamento dos bárbaros segue as aparências.",
-      "evidence": ["Atos 28:6"]
+      "evidence": [
+        "Atos 28:6"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -393,10 +570,22 @@
       "question": "Que leitura de Atos 28:5–6 o texto sustenta melhor?",
       "verseRef": "Atos 28:5–6",
       "options": [
-        { "id": "a", "text": "A víbora prova que Paulo era culpado, como diziam" },
-        { "id": "b", "text": "Paulo se torna um deus e deixa de depender do Senhor" },
-        { "id": "c", "text": "O julgamento dos bárbaros falha: Paulo é guardado para a missão" },
-        { "id": "d", "text": "Paulo se salva por mero acaso, sem cuidado de Deus" }
+        {
+          "id": "a",
+          "text": "A víbora prova que Paulo era culpado, como diziam"
+        },
+        {
+          "id": "b",
+          "text": "Paulo se torna um deus e deixa de depender do Senhor"
+        },
+        {
+          "id": "c",
+          "text": "O julgamento dos bárbaros falha: Paulo é guardado para a missão"
+        },
+        {
+          "id": "d",
+          "text": "Paulo se salva por mero acaso, sem cuidado de Deus"
+        }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "nenhum mal lhe acontecia, mudaram de opinião",
@@ -408,7 +597,9 @@
       },
       "hint": "Compare cada opção com o que acontece a Paulo no versículo 5.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a guarda de Paulo.",
-      "evidence": ["Atos 28:5–6"]
+      "evidence": [
+        "Atos 28:5–6"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -416,19 +607,36 @@
       "question": "Qual sequência mostra Paulo guardado a caminho de Roma?",
       "verseRef": "Atos 28:5",
       "options": [
-        { "id": "a", "text": "Deus promete a Paulo que ele estará diante de César" },
-        { "id": "b", "text": "Em Malta, a víbora não consegue tirar a vida de Paulo" },
-        { "id": "c", "text": "Paulo chega a Roma e prega o reino de Deus" }
+        {
+          "id": "a",
+          "text": "Deus promete a Paulo que ele estará diante de César"
+        },
+        {
+          "id": "b",
+          "text": "Em Malta, a víbora não consegue tirar a vida de Paulo"
+        },
+        {
+          "id": "c",
+          "text": "Paulo chega a Roma e prega o reino de Deus"
+        }
       ],
-      "correctOrder": ["a", "b", "c"],
+      "correctOrder": [
+        "a",
+        "b",
+        "c"
+      ],
       "evidenceSpan": "não sofreu nenhum mal",
       "feedbackCorrect": "A promessa de Deus, a guarda em Malta e a chegada a Roma formam um só fio.",
       "feedbackWrong": {
         "default": "Siga a promessa (At 27), a guarda em Malta (At 28:5) e a chegada a Roma (At 28:30–31)."
       },
-      "hint": "Siga a ordem: promessa, guarda no caminho, chegada.",
+      "hint": "Note a promessa que o mal não anula e que a chegada cumpre.",
       "learningObjective": "Ver a guarda de Paulo em Malta como parte da promessa até Roma.",
-      "evidence": ["Atos 27:24", "Atos 28:5", "Atos 28:30–31"]
+      "evidence": [
+        "Atos 27:24",
+        "Atos 28:5",
+        "Atos 28:30–31"
+      ]
     },
     {
       "difficulty": "profundezas",
@@ -436,32 +644,56 @@
       "question": "Em Atos 28:4, os bárbaros dizem que a ___ não deixa Paulo viver.",
       "verseRef": "Atos 28:4",
       "options": [
-        { "id": "a", "text": "Sorte" },
-        { "id": "b", "text": "Vingança" },
-        { "id": "c", "text": "Justiça" }
+        {
+          "id": "a",
+          "text": "Justiça"
+        },
+        {
+          "id": "b",
+          "text": "Paz"
+        },
+        {
+          "id": "c",
+          "text": "Sorte"
+        }
       ],
-      "correctOptionId": "c",
+      "correctOptionId": "a",
       "evidenceSpan": "a Justiça não o deixa viver",
       "feedbackCorrect": "Para os bárbaros, a Justiça castiga quem escapou do mar: é a lente do julgamento.",
       "feedbackWrong": {
-        "a": "Não é sorte que eles citam; eles pensam em algo que castiga.",
-        "b": "Vingança não é a palavra do texto; eles falam de outra força."
+        "b": "Paz não é o que os bárbaros imaginam; falam da Justiça.",
+        "c": "Não é sorte que eles citam; eles pensam em algo que castiga."
       },
       "hint": "Veja o nome que eles dão ao poder que pune.",
       "learningObjective": "Lembrar o termo pelo qual os bárbaros interpretam a víbora.",
-      "evidence": ["Atos 28:4"]
+      "evidence": [
+        "Atos 28:4"
+      ]
     },
     {
       "difficulty": "profundezas",
       "type": "connect",
       "question": "O que liga Atos 28:6 a Atos 27:24?",
       "verseRef": "Atos 28:6",
-      "passageA": { "ref": "Atos 28:6" },
-      "passageB": { "ref": "Atos 27:24" },
+      "passageA": {
+        "ref": "Atos 28:6"
+      },
+      "passageB": {
+        "ref": "Atos 27:24"
+      },
       "options": [
-        { "id": "a", "text": "Paulo busca fama entre estrangeiros" },
-        { "id": "b", "text": "Guardado até chegar a Roma" },
-        { "id": "c", "text": "Os bárbaros aceitam o evangelho" }
+        {
+          "id": "a",
+          "text": "Paulo busca fama entre estrangeiros"
+        },
+        {
+          "id": "b",
+          "text": "Guardado até chegar a Roma"
+        },
+        {
+          "id": "c",
+          "text": "Os bárbaros aceitam o evangelho"
+        }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "nenhum mal lhe acontecia",
@@ -472,7 +704,10 @@
       },
       "hint": "Compare o que Deus prometeu a Paulo no navio com o que acontece em Malta.",
       "learningObjective": "Ligar a guarda em Malta à promessa feita a Paulo no navio.",
-      "evidence": ["Atos 28:6", "Atos 27:24"]
+      "evidence": [
+        "Atos 28:6",
+        "Atos 27:24"
+      ]
     }
   ]
 }

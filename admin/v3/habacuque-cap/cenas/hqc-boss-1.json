@@ -260,11 +260,11 @@
         },
         {
           "id": "c",
-          "text": "Ausente da terra"
+          "text": "No curral das ovelhas"
         },
         {
           "id": "d",
-          "text": "No curral das ovelhas"
+          "text": "Ausente da terra"
         }
       ],
       "correctOptionId": "a",
@@ -273,8 +273,8 @@
       "feedbackCorrect": "Ele está em seu santo templo.",
       "feedbackWrong": {
         "b": "O texto aponta o santo templo.",
-        "c": "O Senhor está presente no templo.",
-        "d": "O curral aparece em 3:17, não em 2:20."
+        "c": "O curral aparece em 3:17, não em 2:20.",
+        "d": "O Senhor está presente no templo."
       },
       "hint": "Veja o lugar mencionado no versículo.",
       "learningObjective": "Observar onde o Senhor está.",
@@ -342,23 +342,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ruína"
+          "text": "fortaleza"
         },
         {
           "id": "b",
-          "text": "fortaleza"
+          "text": "ruína"
         },
         {
           "id": "c",
           "text": "dúvida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor Deus é a minha fortaleza",
       "feedbackCorrect": "Ele é a fortaleza do profeta.",
       "feedbackWrong": {
-        "a": "\"Ruína\" não é o que o Senhor é em 3:19.",
+        "b": "\"Ruína\" não é o que o Senhor é em 3:19.",
         "c": "\"Dúvida\" não aparece nessa frase."
       },
       "hint": "É o substantivo de força.",
@@ -390,23 +390,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria apesar da falta"
+          "text": "Festa só com fartura"
         },
         {
           "id": "b",
-          "text": "Festa só com fartura"
+          "text": "Alegria apesar da falta"
         },
         {
           "id": "c",
           "text": "Silêncio sem nenhuma fé"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "eu me alegro no Senhor",
       "feedbackCorrect": "A fé se alegra no Senhor mesmo quando a terra falta.",
       "feedbackWrong": {
-        "b": "O texto alegra-se na falta, não só na fartura.",
+        "a": "O texto alegra-se na falta, não só na fartura.",
         "c": "Há alegria e exultação explícitas."
       },
       "hint": "Ligue 3:17 e 3:18.",
@@ -549,26 +549,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Contudo"
-        },
-        {
-          "id": "b",
           "text": "exulto"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "salvação"
+        },
+        {
+          "id": "c",
+          "text": "Contudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Contudo, eu me alegro no Senhor",
       "feedbackCorrect": "\"Contudo\" marca a virada da fé.",
       "feedbackWrong": {
-        "b": "\"Exulto\" é a ação; Contudo marca a virada.",
-        "c": "\"Salvação\" fecha a frase, não marca a virada."
+        "a": "\"Exulto\" é a ação; Contudo marca a virada.",
+        "b": "\"Salvação\" fecha a frase, não marca a virada."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Exultar no Deus da salvação cabe na escassez.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Habacuque 3:18"
@@ -589,28 +589,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Obra espantosa e fé que ainda se alegra"
+          "text": "A falta prova que Deus não age"
         },
         {
           "id": "b",
-          "text": "Os caldeus cancelam toda confiança"
+          "text": "Obra espantosa e fé que ainda se alegra"
         },
         {
           "id": "c",
-          "text": "A falta prova que Deus não age"
+          "text": "Os caldeus cancelam toda confiança"
         },
         {
           "id": "d",
           "text": "Só há silêncio, nunca alegria"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "suscito os caldeus",
       "feedbackCorrect": "Deus age de modos espantosos; a fé termina alegre nele apesar da falta.",
       "feedbackWrong": {
-        "b": "O livro termina em alegria e fortaleza.",
-        "c": "Deus mesmo anuncia a obra e sustenta a fé.",
+        "a": "Deus mesmo anuncia a obra e sustenta a fé.",
+        "c": "O livro termina em alegria e fortaleza.",
         "d": "3:18 fala de alegria e exultação."
       },
       "hint": "Ligue a obra com os caldeus ao Contudo de 3:18.",
@@ -657,7 +657,7 @@
       "feedbackWrong": {
         "default": "Caldeus primeiro; a alegria fecha."
       },
-      "hint": "Comece pelos caldeus.",
+      "hint": "A obra que espanta cala a terra e ainda cabe na fé da escassez.",
       "learningObjective": "Seguir o arco da queixa à confiança.",
       "evidence": [
         "Habacuque 3:17–19"
@@ -679,24 +679,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escondo"
+          "text": "calarei"
         },
         {
           "id": "b",
-          "text": "alegro"
+          "text": "escondo"
         },
         {
           "id": "c",
-          "text": "calarei"
+          "text": "alegro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu me alegro no Senhor",
       "feedbackCorrect": "Ele se alegra no Senhor.",
       "feedbackWrong": {
-        "a": "\"Escondo\" não é o verbo de 3:18.",
-        "c": "\"Calarei\" é o oposto da alegria."
+        "a": "\"Calarei\" é o oposto da alegria.",
+        "b": "\"Escondo\" não é o verbo de 3:18."
       },
       "hint": "É o verbo logo após \"eu me\".",
       "learningObjective": "Lembrar o verbo da alegria.",
@@ -787,7 +787,7 @@
         "b": "\"Terra\" é quem deve silenciar.",
         "c": "\"Santo\" descreve o templo."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "O templo santo cala a terra inteira.",
       "learningObjective": "Reconhecer o contraste em 2:20.",
       "evidence": [
         "Habacuque 2:20"
@@ -831,7 +831,7 @@
       "feedbackWrong": {
         "default": "Falta primeiro; a fortaleza fecha."
       },
-      "hint": "Comece pela figueira.",
+      "hint": "A figueira sem flor ainda cabe na fortaleza que firma os pés.",
       "learningObjective": "Compreender a lógica de 3:17–19.",
       "evidence": [
         "Habacuque 3:17–19"
@@ -866,7 +866,7 @@
       "feedbackWrong": {
         "true": "Releia 3:17–18: a alegria vem na falta, não depois da colheita."
       },
-      "hint": "Veja se a figueira já floresceu quando ele se alegra.",
+      "hint": "O curral vazio e a oliveira sem fruto ainda cabem na exultação.",
       "learningObjective": "Interpretar a alegria na falta.",
       "evidence": [
         "Habacuque 3:17–18"
@@ -927,7 +927,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A fé pergunta a Deus e termina alegre nele"
+          "text": "A fé se cala e nunca se alegra"
         },
         {
           "id": "b",
@@ -935,21 +935,21 @@
         },
         {
           "id": "c",
-          "text": "A fé ignora o juízo dos caldeus"
+          "text": "A fé pergunta a Deus e termina alegre nele"
         },
         {
           "id": "d",
-          "text": "A fé se cala e nunca se alegra"
+          "text": "A fé ignora o juízo dos caldeus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Contudo, eu me alegro no Senhor",
       "feedbackCorrect": "A fé pergunta, vê juízo espantoso e ainda se alegra no Senhor.",
       "feedbackWrong": {
+        "a": "Há silêncio reverente e também alegria.",
         "b": "3:17–18 alegra-se na falta.",
-        "c": "1:6 enfrenta o juízo dos caldeus.",
-        "d": "Há silêncio reverente e também alegria."
+        "d": "1:6 enfrenta o juízo dos caldeus."
       },
       "hint": "Ligue 1:5–6, 2:20 e 3:18.",
       "learningObjective": "Escolher a interpretação do arco da fé.",
@@ -1019,7 +1019,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecimento"
+          "text": "silêncio"
         },
         {
           "id": "b",
@@ -1027,7 +1027,7 @@
         },
         {
           "id": "c",
-          "text": "silêncio"
+          "text": "esquecimento"
         }
       ],
       "correctOptionId": "b",
@@ -1035,8 +1035,8 @@
       "evidenceSpan": "conhecimento da glória do Senhor",
       "feedbackCorrect": "A terra se encherá do conhecimento da glória.",
       "feedbackWrong": {
-        "a": "\"Esquecimento\" é o oposto.",
-        "c": "\"Silêncio\" está em 2:20, não nesta frase."
+        "a": "\"Silêncio\" está em 2:20, não nesta frase.",
+        "c": "\"Esquecimento\" é o oposto."
       },
       "hint": "É o substantivo do que enche a terra.",
       "learningObjective": "Lembrar o termo da glória anunciada.",
@@ -1066,7 +1066,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Glória do Senhor no templo"
+          "text": "Ídolos falando no santuário"
         },
         {
           "id": "b",
@@ -1074,16 +1074,16 @@
         },
         {
           "id": "c",
-          "text": "Ídolos falando no santuário"
+          "text": "Glória do Senhor no templo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o Senhor está em seu santo templo",
       "feedbackCorrect": "Nos dois textos, o Senhor no templo chama a reverência diante da sua glória.",
       "feedbackWrong": {
-        "b": "Os textos afirmam presença, não vazio.",
-        "c": "Habacuque contrapõe o Senhor vivo aos ídolos."
+        "a": "Habacuque contrapõe o Senhor vivo aos ídolos.",
+        "b": "Os textos afirmam presença, não vazio."
       },
       "hint": "Compare templo e presença santa.",
       "learningObjective": "Ligar o templo de Habacuque ao de Isaías.",
@@ -1111,11 +1111,11 @@
         },
         {
           "id": "b",
-          "text": "currais"
+          "text": "mantimento"
         },
         {
           "id": "c",
-          "text": "mantimento"
+          "text": "currais"
         }
       ],
       "correctOptionId": "a",
@@ -1123,8 +1123,8 @@
       "evidenceSpan": "a figueira não floresça",
       "feedbackCorrect": "A figueira não floresce.",
       "feedbackWrong": {
-        "b": "Os currais aparecem no fim, sem gado.",
-        "c": "Mantimento é o que os campos não produzem."
+        "b": "Mantimento é o que os campos não produzem.",
+        "c": "Os currais aparecem no fim, sem gado."
       },
       "hint": "Procure a primeira planta do versículo.",
       "learningObjective": "Sustentar com o texto a imagem da falta.",

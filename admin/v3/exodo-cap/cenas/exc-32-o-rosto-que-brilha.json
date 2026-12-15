@@ -215,7 +215,7 @@
         "b": "Descer é a ação; o brilho é resplandecia.",
         "c": "Tábuas ele trazia; o verbo do rosto é resplandecia."
       },
-      "hint": "O que a pele do rosto fazia?",
+      "hint": "Observe o efeito na pele após a conversa no monte.",
       "learningObjective": "Identificar o brilho.",
       "evidence": [
         "Êxodo 34:29"
@@ -240,7 +240,7 @@
         },
         {
           "id": "b",
-          "text": "Temeram se aproximar dele"
+          "text": "Correram para abraçá-lo"
         },
         {
           "id": "c",
@@ -248,17 +248,17 @@
         },
         {
           "id": "d",
-          "text": "Correram para abraçá-lo"
+          "text": "Temeram se aproximar dele"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "temeram se aproximar dele",
       "feedbackCorrect": "Temeram se aproximar dele.",
       "feedbackWrong": {
         "a": "Não quebraram as tábuas aqui.",
-        "c": "Reagiram com temor.",
-        "d": "Temeram, não abraçaram."
+        "b": "Temeram, não abraçaram.",
+        "c": "Reagiram com temor."
       },
       "hint": "Leia a reação deles.",
       "learningObjective": "Observar o temor do povo.",
@@ -326,26 +326,26 @@
       "options": [
         {
           "id": "a",
-          "text": "véu"
+          "text": "ouro"
         },
         {
           "id": "b",
-          "text": "cinza"
+          "text": "véu"
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "cinza"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pôs um véu sobre o rosto",
       "feedbackCorrect": "Pôs um véu sobre o rosto.",
       "feedbackWrong": {
-        "b": "O texto diz véu.",
-        "c": "Não é ouro."
+        "a": "Não é ouro.",
+        "c": "O texto diz véu."
       },
-      "hint": "O que cobriu o rosto?",
+      "hint": "Note o que foi posto sobre o rosto ao fim da fala.",
       "learningObjective": "Lembrar o véu.",
       "evidence": [
         "Êxodo 34:33"
@@ -374,24 +374,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Marca de ter falado com Deus"
+          "text": "Povo indiferente"
         },
         {
           "id": "b",
-          "text": "Brilho sem causa"
+          "text": "Marca de ter falado com Deus"
         },
         {
           "id": "c",
-          "text": "Povo indiferente"
+          "text": "Brilho sem causa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por ter Deus falado com ele",
       "feedbackCorrect": "O brilho marca a conversa com Deus.",
       "feedbackWrong": {
-        "b": "Há causa: Deus falou.",
-        "c": "O povo temeu."
+        "a": "O povo temeu.",
+        "c": "Há causa: Deus falou."
       },
       "hint": "Compare o brilho e a causa.",
       "learningObjective": "Ligar presença e brilho.",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pele"
-        },
-        {
-          "id": "b",
           "text": "por"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sinai"
+        },
+        {
+          "id": "c",
+          "text": "pele"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por ter Deus falado com ele",
       "feedbackCorrect": "\"Por\" introduz a causa: Deus falou.",
       "feedbackWrong": {
-        "a": "Pele descreve o lugar do brilho.",
-        "c": "Sinai é o monte."
+        "b": "Sinai é o monte.",
+        "c": "Pele descreve o lugar do brilho."
       },
-      "hint": "Qual palavra precede \"ter Deus falado\"?",
+      "hint": "Note a causa do brilho na fala de Deus com ele.",
       "learningObjective": "Tocar o marcador de causa.",
       "evidence": [
         "Êxodo 34:29"
@@ -493,24 +493,24 @@
         },
         {
           "id": "b",
-          "text": "Nunca mais fala ao povo"
+          "text": "Tira véu com Deus e cobre no povo"
         },
         {
           "id": "c",
-          "text": "Remove o véu perante o Senhor e cobre perante o povo"
+          "text": "Nunca mais fala ao povo"
         },
         {
           "id": "d",
           "text": "Usa o véu também diante do Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "removia o véu até sair",
       "feedbackCorrect": "Perante o Senhor o véu sai; perante o povo volta.",
       "feedbackWrong": {
         "a": "O véu é no rosto.",
-        "b": "Ele informa ao povo.",
+        "c": "Ele informa ao povo.",
         "d": "Ele remove perante o Senhor."
       },
       "hint": "Compare perante o Senhor e perante o povo.",
@@ -580,24 +580,24 @@
       "options": [
         {
           "id": "a",
-          "text": "riram"
-        },
-        {
-          "id": "b",
           "text": "temeram"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "correram"
+        },
+        {
+          "id": "c",
+          "text": "riram"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "temeram se aproximar dele",
       "feedbackCorrect": "Temeram se aproximar dele.",
       "feedbackWrong": {
-        "a": "O verbo é temeram.",
-        "c": "Não correram para perto."
+        "b": "Não correram para perto.",
+        "c": "O verbo é temeram."
       },
       "hint": "A reação ao ver o brilho.",
       "learningObjective": "Lembrar a reação do povo.",
@@ -628,24 +628,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Maná no deserto"
-        },
-        {
-          "id": "b",
           "text": "Glória no rosto de Moisés"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Bezerro no acampamento"
+        },
+        {
+          "id": "c",
+          "text": "Maná no deserto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "rosto resplandecia",
       "feedbackCorrect": "Paulo lembra a glória no rosto de Moisés.",
       "feedbackWrong": {
-        "a": "Não é o maná.",
-        "c": "O elo é o rosto que brilha."
+        "b": "O elo é o rosto que brilha.",
+        "c": "Não é o maná."
       },
       "hint": "O que brilhava no rosto?",
       "learningObjective": "Relacionar Êxodo e 2 Coríntios.",
@@ -709,22 +709,22 @@
         },
         {
           "id": "b",
-          "text": "viam"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "viam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém Moisés cobria de novo o rosto",
       "feedbackCorrect": "\"Porém\" introduz o cobrir de novo com o véu.",
       "feedbackWrong": {
         "a": "Israel é quem vê.",
-        "b": "Viam descreve o povo."
+        "c": "Viam descreve o povo."
       },
-      "hint": "Qual palavra precede \"Moisés cobria\"?",
+      "hint": "Note o contraste ao cobrir o rosto outra vez.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "Êxodo 34:35"
@@ -745,29 +745,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Leva no rosto a marca da conversa com Ele"
-        },
-        {
-          "id": "b",
-          "text": "O brilho vem do jejum sem Deus"
-        },
-        {
-          "id": "c",
           "text": "Deve esconder que falou com Deus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O povo nunca precisa ouvir a ordem"
+        },
+        {
+          "id": "c",
+          "text": "Leva no rosto a marca da conversa com Ele"
+        },
+        {
+          "id": "d",
+          "text": "O brilho vem do jejum sem Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por ter Deus falado com ele",
       "feedbackCorrect": "O brilho marca a conversa; depois ele fala ao povo.",
       "feedbackWrong": {
-        "b": "A causa é Deus ter falado.",
-        "c": "O brilho é visto.",
-        "d": "Ele comunica as ordens."
+        "a": "O brilho é visto.",
+        "b": "Ele comunica as ordens.",
+        "d": "A causa é Deus ter falado."
       },
       "hint": "Veja a causa do resplandecer.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece pelo brilho; Paulo vem por último."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "O rosto que brilha pede véu; Paulo ainda fala dessa glória.",
       "learningObjective": "Ver o fio do brilho na Escritura.",
       "evidence": [
         "Êxodo 34:29",
@@ -838,7 +838,7 @@
       "options": [
         {
           "id": "a",
-          "text": "canção"
+          "text": "aliança"
         },
         {
           "id": "b",
@@ -846,16 +846,16 @@
         },
         {
           "id": "c",
-          "text": "aliança"
+          "text": "canção"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "as palavras da aliança, as dez palavras",
       "feedbackCorrect": "Escreveu as palavras da aliança.",
       "feedbackWrong": {
-        "a": "O termo é aliança.",
-        "b": "Não é guerra."
+        "b": "Não é guerra.",
+        "c": "O termo é aliança."
       },
       "hint": "Palavras da ___, as dez palavras.",
       "learningObjective": "Lembrar o termo da aliança.",
@@ -890,20 +890,20 @@
         },
         {
           "id": "b",
-          "text": "Nuvem no dia"
+          "text": "Véu sobre o rosto"
         },
         {
           "id": "c",
-          "text": "Véu sobre o rosto"
+          "text": "Nuvem no dia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pôs um véu sobre o rosto",
       "feedbackCorrect": "Paulo cita o véu que Moisés punha na face.",
       "feedbackWrong": {
         "a": "O elo é o véu.",
-        "b": "Não é a nuvem aqui."
+        "c": "Não é a nuvem aqui."
       },
       "hint": "O que Moisés punha no rosto?",
       "learningObjective": "Ligar o véu em Êxodo e Paulo.",

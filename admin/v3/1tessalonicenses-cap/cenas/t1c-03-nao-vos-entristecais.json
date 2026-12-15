@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trombeta"
-        },
-        {
-          "id": "b",
           "text": "mortos em Cristo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "arcanjo"
+        },
+        {
+          "id": "c",
+          "text": "trombeta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os mortos em Cristo ressuscitarão primeiro",
       "feedbackCorrect": "Mortos em Cristo primeiro.",
       "feedbackWrong": {
-        "a": "É o sinal.",
-        "c": "É a voz."
+        "b": "É a voz.",
+        "c": "É o sinal."
       },
       "hint": "Procure quem ressuscita.",
       "learningObjective": "Identificar os mortos em Cristo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Vivos são arrebatados para o encontro com o Senhor"
+          "text": "A esperança se encerra"
         },
         {
           "id": "b",
-          "text": "Não há encontro nos ares"
+          "text": "Vivos arrebatados ao encontro"
         },
         {
           "id": "c",
-          "text": "Mortos ficam para trás para sempre"
+          "text": "Não há encontro nos ares"
         },
         {
           "id": "d",
-          "text": "A esperança se encerra"
+          "text": "Mortos ficam para trás para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "seremos arrebatados juntamente com eles, entre nuvens, para o encontro com o Senhor",
       "feedbackCorrect": "Arrebatados juntos.",
       "feedbackWrong": {
-        "b": "Há encontro nos ares.",
-        "c": "Juntamente com eles.",
-        "d": "Há conforto."
+        "a": "Há conforto.",
+        "c": "Há encontro nos ares.",
+        "d": "Juntamente com eles."
       },
       "hint": "Leia o depois.",
       "learningObjective": "Observar o arrebatamento.",
@@ -335,20 +335,20 @@
         },
         {
           "id": "b",
-          "text": "túmulos"
+          "text": "esperança"
         },
         {
           "id": "c",
-          "text": "esperança"
+          "text": "túmulos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que não têm esperança",
       "feedbackCorrect": "Sem esperança.",
       "feedbackWrong": {
         "a": "Há tristeza.",
-        "b": "Não é o termo."
+        "c": "Não é o termo."
       },
       "hint": "Veja o fim.",
       "learningObjective": "Lembrar esperança.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Luto com esperança"
+          "text": "Proibir o choro"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Proibir o choro"
+          "text": "Luto com esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que não se entristeçam como os demais, que não têm esperança",
       "feedbackCorrect": "Esperança no luto.",
       "feedbackWrong": {
-        "b": "Há esperança.",
-        "c": "Regula o modo."
+        "a": "Regula o modo.",
+        "b": "Há esperança."
       },
       "hint": "Compare com os demais.",
       "learningObjective": "Ligar à esperança.",
@@ -454,11 +454,11 @@
       "options": [
         {
           "id": "a",
-          "text": "assim"
+          "text": "dormem"
         },
         {
           "id": "b",
-          "text": "dormem"
+          "text": "assim"
         },
         {
           "id": "c",
@@ -470,8 +470,8 @@
       "evidenceSpan": "Porque, se cremos que Jesus morreu e ressuscitou",
       "feedbackCorrect": "Porque introduz a base.",
       "feedbackWrong": {
-        "a": "Assim liga o resultado.",
-        "b": "São os falecidos."
+        "a": "São os falecidos.",
+        "b": "Assim liga o resultado."
       },
       "hint": "Abertura do versículo.",
       "learningObjective": "Reconhecer o marcador.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "c",
-          "text": "Vivos não precedem; mortos ressuscitam primeiro"
+          "text": "Vivos não passam à frente"
         },
         {
           "id": "d",
@@ -562,7 +562,7 @@
       "feedbackWrong": {
         "default": "Comece pelo luto."
       },
-      "hint": "Siga luto → ressurreição → encontro.",
+      "hint": "A dor dos que dormem não apaga a reunião.",
       "learningObjective": "Compreender o movimento.",
       "evidence": [
         "1 Tessalonicenses 4:13",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio eterno"
-        },
-        {
-          "id": "b",
           "text": "Trombeta e ressurreição"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem transformação"
+        },
+        {
+          "id": "c",
+          "text": "Silêncio eterno"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "com a trombeta de Deus; e os mortos em Cristo ressuscitarão primeiro",
       "feedbackCorrect": "Trombeta e mortos que se levantam.",
       "feedbackWrong": {
-        "a": "Há trombeta.",
-        "c": "Há ressurreição."
+        "b": "Há ressurreição.",
+        "c": "Há trombeta."
       },
       "hint": "Compare trombeta e mortos.",
       "learningObjective": "Relacionar a ressurreição.",
@@ -753,24 +753,24 @@
         },
         {
           "id": "b",
-          "text": "Conforto sem palavras"
+          "text": "Esperança e vida eterna com o Senhor"
         },
         {
           "id": "c",
-          "text": "Esperança de ressurreição e vida eterna com o Senhor"
+          "text": "Conforto sem palavras"
         },
         {
           "id": "d",
           "text": "Luto idêntico ao dos sem esperança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "permaneceremos para sempre com o Senhor",
       "feedbackCorrect": "Esperança até o para sempre.",
       "feedbackWrong": {
         "a": "Sem precedência.",
-        "b": "Há estas palavras.",
+        "c": "Há estas palavras.",
         "d": "Há contraste."
       },
       "hint": "Una esperança e para sempre.",
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece por Jesus."
       },
-      "hint": "Siga Jesus → mortos → para sempre.",
+      "hint": "Quem venceu a morte leva consigo os que dormem.",
       "learningObjective": "Ver o encadeamento.",
       "evidence": [
         "1 Tessalonicenses 4:14",
@@ -831,36 +831,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 1 Tessalonicenses 4:17, permaneceremos para sempre com o ___.",
-      "prompt": "Em 1 Tessalonicenses 4:17, permaneceremos para sempre com o ___.",
-      "cue": "Em 1 Tessalonicenses 4:17, permaneceremos para sempre com o ___.",
+      "question": "Em 1 Tessalonicenses 4:17, complete: com eles, entre ___.",
+      "prompt": "Em 1 Tessalonicenses 4:17, complete: com eles, entre ___.",
+      "cue": "Em 1 Tessalonicenses 4:17, complete: com eles, entre ___.",
       "verseRef": "1 Tessalonicenses 4:17",
       "passageText": "Depois, nós, os que estivermos vivos, seremos arrebatados juntamente com eles, entre nuvens, para o encontro com o Senhor nos ares, e assim, permaneceremos para sempre com o Senhor.",
-      "template": "Depois, nós, os que estivermos vivos, seremos arrebatados juntamente com eles, entre nuvens, para o encontro com o ___ nos ares, e assim, permaneceremos para sempre com o Senhor.",
+      "template": "Depois, nós, os que estivermos vivos, seremos arrebatados juntamente com eles, entre ___, para o encontro com o Senhor nos ares, e assim, permaneceremos para sempre com o Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "nuvens"
         },
         {
           "id": "b",
-          "text": "mundo"
+          "text": "rochas"
         },
         {
           "id": "c",
-          "text": "arcanjo"
+          "text": "vales"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "permaneceremos para sempre com o Senhor",
-      "feedbackCorrect": "Com o Senhor.",
+      "feedbackCorrect": "Nuvens marcam o encontro no alto.",
       "feedbackWrong": {
-        "b": "Não é mundo.",
-        "c": "Não é arcanjo."
+        "b": "O encontro não é em rocha.",
+        "c": "O encontro não é num vale."
       },
-      "hint": "Com quem permanecem.",
-      "learningObjective": "Lembrar o termo.",
+      "hint": "O encontro acontece no alto.",
+      "learningObjective": "Lembrar o cenário do encontro.",
       "evidence": [
         "1 Tessalonicenses 4:17"
       ]

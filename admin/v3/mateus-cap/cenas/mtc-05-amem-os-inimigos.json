@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "foi dito"
-        },
-        {
-          "id": "b",
           "text": "teu inimigo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "teu próximo"
+        },
+        {
+          "id": "c",
+          "text": "foi dito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "odiarás o teu inimigo",
       "feedbackCorrect": "A citação manda odiar o inimigo; o próximo é quem se deve amar.",
       "feedbackWrong": {
-        "a": "Foi dito marca a citação, não o alvo do ódio.",
-        "c": "O próximo é quem a citação manda amar, não odiar."
+        "b": "O próximo é quem a citação manda amar, não odiar.",
+        "c": "Foi dito marca a citação, não o alvo do ódio."
       },
       "hint": "Procure o alvo do verbo odiarás.",
       "learningObjective": "Identificar a quem a palavra ouvida manda odiar.",
@@ -241,28 +241,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Saudar só os próprios irmãos"
+          "text": "Fazer o bem a quem odeia"
         },
         {
           "id": "b",
-          "text": "Amar também o inimigo"
+          "text": "Saudar só os próprios irmãos"
         },
         {
           "id": "c",
-          "text": "Fazer o bem a quem odeia"
+          "text": "Amar também o inimigo"
         },
         {
           "id": "d",
           "text": "Orar por quem persegue você"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se saudarem somente os seus irmãos, que fazem de diferente",
       "feedbackCorrect": "Saudar só os irmãos não é diferença: os publicanos fazem o mesmo.",
       "feedbackWrong": {
-        "b": "Amar o inimigo é o que Jesus pede, além do que os publicanos fazem.",
-        "c": "Fazer o bem a quem odeia é o mandamento, não o hábito dos publicanos.",
+        "a": "Fazer o bem a quem odeia é o mandamento, não o hábito dos publicanos.",
+        "c": "Amar o inimigo é o que Jesus pede, além do que os publicanos fazem.",
         "d": "Orar por quem persegue é ordem de Jesus, não o costume comparado aqui."
       },
       "hint": "Leia a pergunta sobre quem eles saúdam.",
@@ -379,11 +379,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Confirma o ódio ouvido"
+          "text": "Limite entre os amigos"
         },
         {
           "id": "b",
-          "text": "Limite entre os amigos"
+          "text": "Confirma o ódio ouvido"
         },
         {
           "id": "c",
@@ -395,8 +395,8 @@
       "evidenceSpan": "orem por aqueles que os perseguem",
       "feedbackCorrect": "Jesus manda orar por quem persegue: a fala do monte vai além da palavra ouvida.",
       "feedbackWrong": {
-        "a": "O ódio está na palavra que ouviram, não neste pedido de Jesus.",
-        "b": "O versículo não fecha o amor entre amigos; pede oração por quem persegue."
+        "a": "O versículo não fecha o amor entre amigos; pede oração por quem persegue.",
+        "b": "O ódio está na palavra que ouviram, não neste pedido de Jesus."
       },
       "hint": "Compare o pedido do versículo com o alcance da fala no monte.",
       "learningObjective": "Ligar o pedido de oração ao alcance da fala de Jesus no monte.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Retomar a ordem de odiar o inimigo"
-        },
-        {
-          "id": "b",
-          "text": "Que eles se tornem filhos do Pai do céu"
-        },
-        {
-          "id": "c",
           "text": "Guardar a saudação só para os irmãos"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Receber do Pai sol e chuva como pagamento"
+        },
+        {
+          "id": "c",
+          "text": "Retomar a ordem de odiar o inimigo"
+        },
+        {
+          "id": "d",
+          "text": "Que eles se tornem filhos do Pai do céu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Para que vocês se tornem filhos do seu Pai que está nos céus",
       "feedbackCorrect": "O para que aponta o fim: tornarem-se filhos do Pai que está nos céus.",
       "feedbackWrong": {
-        "a": "O propósito não volta ao ódio; a citação antiga fica para trás.",
-        "c": "Saudar só os irmãos é o que Jesus recusa, não o propósito do versículo.",
-        "d": "Sol e chuva mostram como o Pai age, não um pagamento pelo amor."
+        "a": "Saudar só os irmãos é o que Jesus recusa, não o propósito do versículo.",
+        "b": "Sol e chuva mostram como o Pai age, não um pagamento pelo amor.",
+        "c": "O propósito não volta ao ódio; a citação antiga fica para trás."
       },
       "hint": "A primeira oração do versículo diz o fim do mandamento.",
       "learningObjective": "Compreender o propósito de se tornarem filhos do Pai.",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "paguem"
+          "text": "calem"
         },
         {
           "id": "b",
@@ -594,7 +594,7 @@
         },
         {
           "id": "c",
-          "text": "calem"
+          "text": "paguem"
         }
       ],
       "correctOptionId": "b",
@@ -602,8 +602,8 @@
       "evidenceSpan": "orem por aqueles que os perseguem",
       "feedbackCorrect": "O verbo é orar: Jesus pede oração por quem persegue, não silêncio nem troca.",
       "feedbackWrong": {
-        "a": "Não é pagar. O pedido é orar por quem persegue.",
-        "c": "O texto não manda calar; manda orar por aqueles que perseguem."
+        "a": "O texto não manda calar; manda orar por aqueles que perseguem.",
+        "c": "Não é pagar. O pedido é orar por quem persegue."
       },
       "hint": "É o verbo que fica entre amar e praticar o bem.",
       "learningObjective": "Lembrar a ação pedida em favor de quem persegue.",
@@ -634,23 +634,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Saudar só irmãos"
+          "text": "Amar o inimigo"
         },
         {
           "id": "b",
-          "text": "Amar o inimigo"
+          "text": "Saudar só irmãos"
         },
         {
           "id": "c",
           "text": "Ódio ao inimigo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Amem os seus inimigos",
       "feedbackCorrect": "Lucas também manda amar os inimigos e fazer o bem a quem odeia.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois textos limita o gesto aos irmãos.",
+        "b": "Nenhum dos dois textos limita o gesto aos irmãos.",
         "c": "O ódio está na palavra citada antes, não na ordem que Lucas repete."
       },
       "hint": "Compare a ordem que abre os dois trechos.",
@@ -710,24 +710,24 @@
       "options": [
         {
           "id": "a",
-          "text": "maus e bons"
+          "text": "justos e injustos"
         },
         {
           "id": "b",
-          "text": "nos céus"
+          "text": "maus e bons"
         },
         {
           "id": "c",
-          "text": "justos e injustos"
+          "text": "nos céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "faz nascer o seu sol sobre maus e bons",
       "feedbackCorrect": "O sol nasce sobre maus e bons: a bondade do Pai não fica só com os seus.",
       "feedbackWrong": {
-        "b": "Nos céus é onde o Pai está, não quem recebe o sol.",
-        "c": "Justos e injustos recebem a chuva; o sol é sobre maus e bons."
+        "a": "Justos e injustos recebem a chuva; o sol é sobre maus e bons.",
+        "c": "Nos céus é onde o Pai está, não quem recebe o sol."
       },
       "hint": "Veja os dois grupos nomeados logo depois do sol.",
       "learningObjective": "Localizar no texto quem recebe o sol do Pai.",
@@ -754,25 +754,25 @@
         },
         {
           "id": "b",
-          "text": "Perfeição é odiar com a mesma firmeza"
+          "text": "Perfeição é amar só quem retribui"
         },
         {
           "id": "c",
-          "text": "Ser como o Pai que está no céu"
+          "text": "Perfeição é odiar com a mesma firmeza"
         },
         {
           "id": "d",
-          "text": "Perfeição é amar só quem retribui"
+          "text": "Ser como o Pai que está no céu"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "assim como é perfeito o seu Pai",
       "feedbackCorrect": "Ser perfeito, no versículo, é ficar como o Pai que está no céu.",
       "feedbackWrong": {
         "a": "Saudar só os irmãos é o exemplo que não se distingue, não a perfeição.",
-        "b": "O texto não mede perfeição pelo ódio; mede pela semelhança com o Pai.",
-        "d": "Amar só quem retribui é o que Jesus acaba de recusar."
+        "b": "Amar só quem retribui é o que Jesus acaba de recusar.",
+        "c": "O texto não mede perfeição pelo ódio; mede pela semelhança com o Pai."
       },
       "hint": "Veja com quem o versículo compara a perfeição.",
       "learningObjective": "Interpretar a perfeição como semelhança com o Pai.",
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "isentos"
-        },
-        {
-          "id": "b",
           "text": "temidos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "perfeitos"
+        },
+        {
+          "id": "c",
+          "text": "isentos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Sejam perfeitos",
       "feedbackCorrect": "O termo é perfeitos: o padrão é o Pai, não uma distância fria.",
       "feedbackWrong": {
-        "a": "Isentos não cabe. Jesus diz sejam perfeitos, como o Pai é perfeito.",
-        "b": "O texto não diz temidos. O chamado é serem perfeitos como o Pai."
+        "a": "O texto não diz temidos. O chamado é serem perfeitos como o Pai.",
+        "c": "Isentos não cabe. Jesus diz sejam perfeitos, como o Pai é perfeito."
       },
       "hint": "É a primeira palavra depois de Sejam.",
       "learningObjective": "Lembrar o termo que carrega o padrão do Pai em Mateus 5:48.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ódio como medida"
+          "text": "Filhos bondosos como o Pai"
         },
         {
           "id": "b",
-          "text": "Bondade só aos justos"
+          "text": "Ódio como medida"
         },
         {
           "id": "c",
-          "text": "Filhos bondosos como o Pai"
+          "text": "Bondade só aos justos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se tornem filhos do seu Pai que está nos céus",
       "feedbackCorrect": "Os dois chamam de filhos quem se parece com o Deus bondoso aos maus.",
       "feedbackWrong": {
-        "a": "O ódio não é a ponte. Os textos falam de bondade, não de ódio.",
-        "b": "Nenhum dos dois reserva a bondade aos justos; ela alcança os maus."
+        "b": "O ódio não é a ponte. Os textos falam de bondade, não de ódio.",
+        "c": "Nenhum dos dois reserva a bondade aos justos; ela alcança os maus."
       },
       "hint": "Compare o que cada texto diz dos filhos e dos maus.",
       "learningObjective": "Ligar a bondade do Pai em Mateus 5:45 ao que Lucas 6:35–36 diz dos filhos.",

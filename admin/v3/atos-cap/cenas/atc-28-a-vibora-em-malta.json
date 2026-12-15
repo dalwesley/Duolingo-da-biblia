@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "gravetos"
+          "text": "calor"
         },
         {
           "id": "b",
-          "text": "víbora"
+          "text": "gravetos"
         },
         {
           "id": "c",
-          "text": "calor"
+          "text": "víbora"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "uma víbora",
       "feedbackCorrect": "Uma víbora, fugindo do calor, prendeu-se à mão de Paulo.",
       "feedbackWrong": {
-        "a": "Os gravetos é o que Paulo juntava; não é um animal.",
-        "c": "O calor é o que a víbora fugia; não é um animal."
+        "a": "O calor é o que a víbora fugia; não é um animal.",
+        "b": "Os gravetos é o que Paulo juntava; não é um animal."
       },
       "hint": "Procure quem se prendeu à mão dele.",
       "learningObjective": "Identificar o que se prendeu à mão de Paulo.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para oferecer um sacrifício aos seus deuses"
+          "text": "Para sinalizar a outros navios"
         },
         {
           "id": "b",
-          "text": "Chovia e fazia frio sobre os náufragos"
-        },
-        {
-          "id": "c",
           "text": "Para afugentar as serpentes da ilha"
         },
         {
+          "id": "c",
+          "text": "Chovia e fazia frio sobre os náufragos"
+        },
+        {
           "id": "d",
-          "text": "Para sinalizar a outros navios"
+          "text": "Para oferecer um sacrifício aos seus deuses"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por causa da chuva que caía e por causa do frio",
       "feedbackCorrect": "A fogueira acolhe os náufragos da chuva que caía e do frio.",
       "feedbackWrong": {
-        "a": "Não há sacrifício; a fogueira é para acolher os náufragos.",
-        "c": "A víbora só aparece depois, saindo do fogo.",
-        "d": "O texto não fala de sinal a outros navios."
+        "a": "O texto não fala de sinal a outros navios.",
+        "b": "A víbora só aparece depois, saindo do fogo.",
+        "d": "Não há sacrifício; a fogueira é para acolher os náufragos."
       },
       "hint": "Veja a razão no fim do versículo.",
       "learningObjective": "Observar o motivo da fogueira em Malta.",
@@ -331,11 +331,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Creta"
+          "text": "Chipre"
         },
         {
           "id": "b",
-          "text": "Chipre"
+          "text": "Creta"
         },
         {
           "id": "c",
@@ -347,8 +347,8 @@
       "evidenceSpan": "a ilha se chamava Malta",
       "feedbackCorrect": "Depois de escaparem, os náufragos souberam: a ilha era Malta.",
       "feedbackWrong": {
-        "a": "Creta ficou para trás, no começo da tempestade.",
-        "b": "Chipre não é a ilha onde eles chegam nesta cena."
+        "a": "Chipre não é a ilha onde eles chegam nesta cena.",
+        "b": "Creta ficou para trás, no começo da tempestade."
       },
       "hint": "Veja o nome da ilha no começo do capítulo.",
       "learningObjective": "Lembrar onde os náufragos chegaram.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo morre pelo veneno"
+          "text": "Paulo sai ileso da víbora"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Paulo sai ileso da víbora"
+          "text": "Paulo morre pelo veneno"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não sofreu nenhum mal",
       "feedbackCorrect": "Paulo sacode a serpente no fogo e não sofre nenhum mal.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: Paulo não sofreu nenhum mal.",
-        "b": "Nada aqui fala de expulsar Paulo; ele sacode a serpente."
+        "b": "Nada aqui fala de expulsar Paulo; ele sacode a serpente.",
+        "c": "O texto diz o contrário: Paulo não sofreu nenhum mal."
       },
       "hint": "Veja o que acontece a Paulo depois que sacode a serpente.",
       "learningObjective": "Ligar a víbora na mão de Paulo ao fato de ele não sofrer mal.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os bárbaros ficam em dúvida e expulsam Paulo da ilha"
+          "text": "Como Paulo não sofreu mal, os bárbaros mudaram de opinião"
         },
         {
           "id": "b",
-          "text": "Os bárbaros reforçam a acusação de que Paulo era assassino"
+          "text": "Os bárbaros ficam em dúvida e expulsam Paulo da ilha"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Como Paulo não sofreu mal, os bárbaros mudaram de opinião"
+          "text": "Os bárbaros reforçam a acusação de que Paulo era assassino"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nenhum mal lhe acontecia, mudaram de opinião",
       "feedbackCorrect": "Ver que nenhum mal lhe acontecia fez os bárbaros mudarem de opinião.",
       "feedbackWrong": {
-        "a": "O texto não fala de expulsão; fala de mudança de opinião.",
-        "b": "O julgamento deles cai por terra: Paulo não sofre mal algum.",
-        "c": "Quem passa a dizer isso são os bárbaros; Paulo não pede nada."
+        "b": "O texto não fala de expulsão; fala de mudança de opinião.",
+        "c": "Quem passa a dizer isso são os bárbaros; Paulo não pede nada.",
+        "d": "O julgamento deles cai por terra: Paulo não sofre mal algum."
       },
       "hint": "Pense no que os bárbaros viram depois de muito esperar.",
       "learningObjective": "Relacionar o fato de Paulo não sofrer mal à mudança dos bárbaros.",
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo vence pela própria força"
-        },
-        {
-          "id": "b",
           "text": "O mal sempre poupa os justos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O Senhor guarda do mal"
+        },
+        {
+          "id": "c",
+          "text": "Paulo vence pela própria força"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não sofreu nenhum mal",
       "feedbackCorrect": "O Salmo diz que o Senhor guarda do mal; Paulo sai sem sofrer mal algum.",
       "feedbackWrong": {
-        "a": "O Salmo atribui a guarda ao Senhor, não à força de quem é guardado.",
-        "b": "Nenhum dos textos promete que o mal sempre poupa os justos."
+        "a": "Nenhum dos textos promete que o mal sempre poupa os justos.",
+        "c": "O Salmo atribui a guarda ao Senhor, não à força de quem é guardado."
       },
       "hint": "Compare quem guarda do mal no Salmo.",
       "learningObjective": "Ligar a proteção de Paulo à guarda do Senhor cantada nos Salmos.",
@@ -708,23 +708,23 @@
       "options": [
         {
           "id": "a",
-          "text": "caísse morto"
+          "text": "mudaram de opinião"
         },
         {
           "id": "b",
-          "text": "mudaram de opinião"
+          "text": "caísse morto"
         },
         {
           "id": "c",
           "text": "muito esperar"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mudaram de opinião",
       "feedbackCorrect": "Eles julgam pelo que veem: o que viram muda o que passam a dizer.",
       "feedbackWrong": {
-        "a": "Isso é o que esperavam ver, não o que mostra a mudança.",
+        "b": "Isso é o que esperavam ver, não o que mostra a mudança.",
         "c": "A espera é o tempo, mas a mudança vem em outro trecho."
       },
       "hint": "Procure o verbo da virada de julgamento.",
@@ -752,7 +752,7 @@
         },
         {
           "id": "b",
-          "text": "A víbora prova que Paulo era culpado, como diziam"
+          "text": "Paulo se torna um deus e deixa de depender do Senhor"
         },
         {
           "id": "c",
@@ -760,7 +760,7 @@
         },
         {
           "id": "d",
-          "text": "Paulo se torna um deus e deixa de depender do Senhor"
+          "text": "A víbora prova que Paulo era culpado, como diziam"
         }
       ],
       "correctOptionId": "a",
@@ -768,9 +768,9 @@
       "evidenceSpan": "nenhum mal lhe acontecia, mudaram de opinião",
       "feedbackCorrect": "Paulo sai ileso e o julgamento dos bárbaros cai por terra: ele ainda tem Roma pela frente.",
       "feedbackWrong": {
-        "b": "Paulo não sofre mal algum; o julgamento deles cai por terra.",
+        "b": "Quem diz isso são os bárbaros; Paulo nunca se apresenta como deus.",
         "c": "Em Atos 27:24, Deus já prometera Paulo diante de César.",
-        "d": "Quem diz isso são os bárbaros; Paulo nunca se apresenta como deus."
+        "d": "Paulo não sofre mal algum; o julgamento deles cai por terra."
       },
       "hint": "Compare cada opção com o que acontece a Paulo no versículo 5.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre a guarda de Paulo.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Siga a promessa (At 27), a guarda em Malta (At 28:5) e a chegada a Roma (At 28:30–31)."
       },
-      "hint": "Siga a ordem: promessa, guarda no caminho, chegada.",
+      "hint": "Note a promessa que o mal não anula e que a chegada cumpre.",
       "learningObjective": "Ver a guarda de Paulo em Malta como parte da promessa até Roma.",
       "evidence": [
         "Atos 27:24",
@@ -888,7 +888,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os bárbaros aceitam o evangelho"
+          "text": "Paulo busca fama entre estrangeiros"
         },
         {
           "id": "b",
@@ -896,7 +896,7 @@
         },
         {
           "id": "c",
-          "text": "Paulo busca fama entre estrangeiros"
+          "text": "Os bárbaros aceitam o evangelho"
         }
       ],
       "correctOptionId": "b",
@@ -904,8 +904,8 @@
       "evidenceSpan": "nenhum mal lhe acontecia",
       "feedbackCorrect": "A promessa de comparecer diante de César se cumpre passo a passo: Paulo é guardado.",
       "feedbackWrong": {
-        "a": "Nenhum dos textos fala de bárbaros aceitando o evangelho.",
-        "c": "Paulo não busca fama; os bárbaros é que mudam de opinião."
+        "a": "Paulo não busca fama; os bárbaros é que mudam de opinião.",
+        "c": "Nenhum dos textos fala de bárbaros aceitando o evangelho."
       },
       "hint": "Compare o que Deus prometeu a Paulo no navio com o que acontece em Malta.",
       "learningObjective": "Ligar a guarda em Malta à promessa feita a Paulo no navio.",

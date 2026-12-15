@@ -229,24 +229,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lei"
-        },
-        {
-          "id": "b",
           "text": "Mestre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mandamento"
+        },
+        {
+          "id": "c",
+          "text": "Lei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o grande mandamento",
       "feedbackCorrect": "A pergunta pede o grande mandamento. Mestre é o tratamento. Lei é o conjunto.",
       "feedbackWrong": {
-        "a": "Lei nomeia o conjunto de onde sai o mandamento, não o que é chamado de grande.",
-        "b": "Mestre é o tratamento dado a Jesus, não o que a pergunta chama de grande."
+        "a": "Mestre é o tratamento dado a Jesus, não o que a pergunta chama de grande.",
+        "c": "Lei nomeia o conjunto de onde sai o mandamento, não o que é chamado de grande."
       },
       "hint": "Leia o substantivo que vem logo depois de grande.",
       "learningObjective": "Identificar o que o intérprete pergunta a Jesus.",
@@ -269,29 +269,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Puseram mantos sobre os animais e Jesus os montou"
-        },
-        {
-          "id": "b",
           "text": "Espalharam ramos de árvores pela estrada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deixaram a jumenta presa na aldeia"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Soltaram os animais e voltaram sem eles"
+        },
+        {
+          "id": "d",
+          "text": "Puseram mantos sobre os animais e Jesus os montou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "puseram sobre eles os seus mantos e Jesus montou neles",
       "feedbackCorrect": "Eles puseram os mantos sobre a jumenta e o jumentinho, e Jesus montou.",
       "feedbackWrong": {
-        "b": "Ramos na estrada aparecem no versículo seguinte, não nesta ação dos discípulos.",
-        "c": "A jumenta presa está na ordem anterior. Aqui eles já a trouxeram.",
-        "d": "O texto diz que trouxeram os animais e Jesus montou neles."
+        "a": "Ramos na estrada aparecem no versículo seguinte, não nesta ação dos discípulos.",
+        "b": "A jumenta presa está na ordem anterior. Aqui eles já a trouxeram.",
+        "c": "O texto diz que trouxeram os animais e Jesus montou neles."
       },
       "hint": "Leia o que colocaram sobre os animais antes de Jesus montar.",
       "learningObjective": "Observar o que os discípulos fizeram com a jumenta e o jumentinho.",
@@ -359,11 +359,11 @@
       "options": [
         {
           "id": "a",
-          "text": "camelo"
+          "text": "cavalo"
         },
         {
           "id": "b",
-          "text": "cavalo"
+          "text": "camelo"
         },
         {
           "id": "c",
@@ -375,8 +375,8 @@
       "evidenceSpan": "uma jumenta presa e seu jumentinho",
       "feedbackCorrect": "Junto da jumenta presa está o jumentinho, que também deve ser trazido.",
       "feedbackWrong": {
-        "a": "Camelo aparece no alerta de Mateus 23. Aqui o filhote é o jumentinho.",
-        "b": "O texto não fala em cavalo. O filhote citado é o jumentinho."
+        "a": "O texto não fala em cavalo. O filhote citado é o jumentinho.",
+        "b": "Camelo aparece no alerta de Mateus 23. Aqui o filhote é o jumentinho."
       },
       "hint": "Olhe o filhote citado junto da jumenta.",
       "learningObjective": "Lembrar qual cria acompanha a jumenta na ordem de Jesus.",
@@ -566,24 +566,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dízimo"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "hortelã"
+          "text": "dízimo"
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "hortelã"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas negligenciam os preceitos mais importantes",
       "feedbackCorrect": "A palavra mas vira a frase do dízimo para o que foi deixado de lado.",
       "feedbackWrong": {
-        "a": "Dízimo é o que eles praticam. A oposição vem na palavra que introduz a negligência.",
-        "b": "Hortelã é um item do dízimo, não a palavra que marca a oposição."
+        "b": "Dízimo é o que eles praticam. A oposição vem na palavra que introduz a negligência.",
+        "c": "Hortelã é um item do dízimo, não a palavra que marca a oposição."
       },
       "hint": "Procure a palavra curta que muda a direção da frase.",
       "learningObjective": "Reconhecer o marcador de contraste entre o dízimo e a negligência.",
@@ -610,7 +610,7 @@
         },
         {
           "id": "b",
-          "text": "Os dois mandamentos sustentam a Lei e os Profetas"
+          "text": "Os Profetas ficam acima dos dois mandamentos"
         },
         {
           "id": "c",
@@ -618,17 +618,17 @@
         },
         {
           "id": "d",
-          "text": "Os Profetas ficam acima dos dois mandamentos"
+          "text": "Os dois mandamentos sustentam a Lei e os Profetas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Destes dois mandamentos dependem toda a Lei e os Profetas",
       "feedbackCorrect": "Deles depende toda a Lei e os Profetas. Os dois amores sustentam o restante.",
       "feedbackWrong": {
         "a": "O texto não fala em anular. Diz que a Lei e os Profetas dependem desses dois.",
-        "c": "A pergunta veio de um intérprete, porém a resposta alcança toda a Lei e os Profetas.",
-        "d": "Os Profetas não ficam acima. Eles dependem desses dois mandamentos."
+        "b": "Os Profetas não ficam acima. Eles dependem desses dois mandamentos.",
+        "c": "A pergunta veio de um intérprete, porém a resposta alcança toda a Lei e os Profetas."
       },
       "hint": "Veja de que os dois mandamentos são a base no versículo.",
       "learningObjective": "Relacionar os dois mandamentos com a Lei e os Profetas.",
@@ -698,24 +698,24 @@
       "options": [
         {
           "id": "a",
-          "text": "contrário"
+          "text": "oposto"
         },
         {
           "id": "b",
-          "text": "semelhante"
+          "text": "contrário"
         },
         {
           "id": "c",
-          "text": "oposto"
+          "text": "semelhante"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "semelhante ao primeiro",
       "feedbackCorrect": "O amor ao próximo é o segundo e é semelhante ao primeiro, não o seu oposto.",
       "feedbackWrong": {
-        "a": "O texto não opõe os dois. Diz que o segundo é semelhante ao primeiro.",
-        "c": "Oposto inverteria a relação. O versículo diz que o segundo é semelhante ao primeiro."
+        "a": "Oposto inverteria a relação. O versículo diz que o segundo é semelhante ao primeiro.",
+        "b": "O texto não opõe os dois. Diz que o segundo é semelhante ao primeiro."
       },
       "hint": "Leia o adjetivo que compara o segundo ao primeiro.",
       "learningObjective": "Compreender a relação entre o segundo mandamento e o primeiro.",
@@ -746,24 +746,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Amar o Senhor por inteiro"
+          "text": "Vinda sem data marcada"
         },
         {
           "id": "b",
-          "text": "Limpeza só por fora"
+          "text": "Amar o Senhor por inteiro"
         },
         {
           "id": "c",
-          "text": "Vinda sem data marcada"
+          "text": "Limpeza só por fora"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Amarás o Senhor, teu Deus, de todo o teu coração",
       "feedbackCorrect": "Os dois textos pedem amor ao Senhor com a pessoa inteira.",
       "feedbackWrong": {
-        "b": "A limpeza do copo é outro discurso. Aqui os dois textos falam de amor.",
-        "c": "A data da vinda é outro ensino. Aqui a ponte é o amor ao Senhor."
+        "a": "A data da vinda é outro ensino. Aqui a ponte é o amor ao Senhor.",
+        "c": "A limpeza do copo é outro discurso. Aqui os dois textos falam de amor."
       },
       "hint": "Compare o que cada texto pede em relação ao Senhor.",
       "learningObjective": "Relacionar o primeiro mandamento com Deuteronômio 6:5.",
@@ -787,24 +787,24 @@
       "options": [
         {
           "id": "a",
-          "text": "vigilantes"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "vigilantes"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois vocês não sabem em que dia",
       "feedbackCorrect": "A palavra pois dá a razão. Eles vigiam porque não sabem o dia.",
       "feedbackWrong": {
-        "a": "Vigilantes é a ordem. A razão dessa ordem vem na palavra seguinte.",
-        "c": "Senhor nomeia quem virá. Não é a palavra que dá a razão de vigiar."
+        "a": "Senhor nomeia quem virá. Não é a palavra que dá a razão de vigiar.",
+        "b": "Vigilantes é a ordem. A razão dessa ordem vem na palavra seguinte."
       },
       "hint": "Olhe a palavra que liga a ordem ao que eles não sabem.",
       "learningObjective": "Reconhecer o marcador que dá a razão da vigilância.",
@@ -907,24 +907,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fariseu"
+          "text": "interior"
         },
         {
           "id": "b",
-          "text": "exterior"
+          "text": "Fariseu"
         },
         {
           "id": "c",
-          "text": "interior"
+          "text": "exterior"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Limpe primeiro o interior do copo",
       "feedbackCorrect": "A ordem é limpar primeiro o interior. O exterior fica limpo em seguida.",
       "feedbackWrong": {
-        "a": "Fariseu é quem recebe a ordem, não o que deve ser limpo primeiro.",
-        "b": "O exterior é o que fica limpo depois. Jesus manda começar pelo interior."
+        "b": "Fariseu é quem recebe a ordem, não o que deve ser limpo primeiro.",
+        "c": "O exterior é o que fica limpo depois. Jesus manda começar pelo interior."
       },
       "hint": "Veja o que a ordem manda limpar antes do restante.",
       "learningObjective": "Localizar o que sustenta a prioridade do interior.",
@@ -947,7 +947,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Parecer justo aos homens é o que se pede"
+          "text": "Justiça, misericórdia e fé pesam mais, sem deixar o dízimo"
         },
         {
           "id": "b",
@@ -955,21 +955,21 @@
         },
         {
           "id": "c",
-          "text": "O dízimo das ervas já cumpre o essencial da Lei"
+          "text": "Parecer justo aos homens é o que se pede"
         },
         {
           "id": "d",
-          "text": "Justiça, misericórdia e fé pesam mais, sem deixar o dízimo"
+          "text": "O dízimo das ervas já cumpre o essencial da Lei"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "negligenciam os preceitos mais importantes da Lei: a justiça, a misericórdia e a fé",
       "feedbackCorrect": "Eles pagam o dízimo e ainda assim negligenciam justiça, misericórdia e fé.",
       "feedbackWrong": {
-        "a": "Parecer justo é a crítica seguinte. Este versículo cobra o que foi negligenciado.",
         "b": "Limpar só o exterior é outra crítica. Aqui o peso está na justiça e na misericórdia.",
-        "c": "O texto diz que eles negligenciam o mais importante, mesmo pagando o dízimo."
+        "c": "Parecer justo é a crítica seguinte. Este versículo cobra o que foi negligenciado.",
+        "d": "O texto diz que eles negligenciam o mais importante, mesmo pagando o dízimo."
       },
       "hint": "Veja o que Jesus diz que eles negligenciam, mesmo com o dízimo.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o dízimo e a justiça.",
@@ -1039,24 +1039,24 @@
       "options": [
         {
           "id": "a",
-          "text": "guerreiro"
+          "text": "humilde"
         },
         {
           "id": "b",
-          "text": "armado"
+          "text": "guerreiro"
         },
         {
           "id": "c",
-          "text": "humilde"
+          "text": "armado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o seu Rei, humilde, montado em jumento",
       "feedbackCorrect": "O profeta descreve o Rei como humilde, montado em jumento, não como guerreiro.",
       "feedbackWrong": {
-        "a": "O texto não o chama de guerreiro. A palavra é humilde.",
-        "b": "Nada no anúncio o descreve como armado. Ele vem humilde."
+        "b": "O texto não o chama de guerreiro. A palavra é humilde.",
+        "c": "Nada no anúncio o descreve como armado. Ele vem humilde."
       },
       "hint": "Leia o adjetivo colocado logo depois da palavra Rei.",
       "learningObjective": "Lembrar o termo que descreve o Rei anunciado a Sião.",
@@ -1091,11 +1091,11 @@
         },
         {
           "id": "b",
-          "text": "Entrada sobre o jumento"
+          "text": "Dia oculto aos anjos"
         },
         {
           "id": "c",
-          "text": "Dia oculto aos anjos"
+          "text": "Entrada sobre o jumento"
         }
       ],
       "correctOptionId": "a",
@@ -1103,8 +1103,8 @@
       "evidenceSpan": "um destes meus pequeninos irmãos",
       "feedbackCorrect": "Os dois textos ligam um gesto simples ao cuidado com os pequeninos.",
       "feedbackWrong": {
-        "b": "O jumento pertence à entrada em Jerusalém. Aqui o gesto se dirige ao pequeno.",
-        "c": "O dia desconhecido é outro ensino. Aqui os dois textos falam de um gesto ao pequeno."
+        "b": "O dia desconhecido é outro ensino. Aqui os dois textos falam de um gesto ao pequeno.",
+        "c": "O jumento pertence à entrada em Jerusalém. Aqui o gesto se dirige ao pequeno."
       },
       "hint": "Compare a quem se dirige o gesto em cada texto.",
       "learningObjective": "Ligar o cuidado ao pequenino em Mateus 25 com Mateus 10.",
@@ -1128,24 +1128,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ninguém"
-        },
-        {
-          "id": "b",
           "text": "os anjos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "o Pai"
+        },
+        {
+          "id": "c",
+          "text": "ninguém"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "exceto o Pai",
       "feedbackCorrect": "Ninguém sabe, nem os anjos. A única exceção nomeada é o Pai.",
       "feedbackWrong": {
-        "a": "Ninguém abre a regra geral. A exceção vem no fim do versículo.",
-        "b": "Os anjos estão entre os que não sabem. A exceção é outra pessoa."
+        "a": "Os anjos estão entre os que não sabem. A exceção é outra pessoa.",
+        "c": "Ninguém abre a regra geral. A exceção vem no fim do versículo."
       },
       "hint": "A exceção aparece no fim do versículo.",
       "learningObjective": "Sustentar com o texto quem conhece o dia e a hora.",

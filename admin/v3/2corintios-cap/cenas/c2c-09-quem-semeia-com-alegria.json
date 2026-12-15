@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Graças"
+          "text": "Deus"
         },
         {
           "id": "b",
-          "text": "inefável"
+          "text": "Graças"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "inefável"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seu dom inefável",
       "feedbackCorrect": "O dom de Deus é chamado de inefável.",
       "feedbackWrong": {
-        "a": "\"Graças\" abre a ação de agradecer, não descreve o dom.",
-        "c": "\"Deus\" é quem dá; o adjetivo do dom é inefável."
+        "a": "\"Deus\" é quem dá; o adjetivo do dom é inefável.",
+        "b": "\"Graças\" abre a ação de agradecer, não descreve o dom."
       },
-      "hint": "É a última palavra do versículo.",
+      "hint": "A frase é um agradecimento.",
       "learningObjective": "Identificar o dom inefável.",
       "evidence": [
         "2 Coríntios 9:15"
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Ceifará só tristeza"
-        },
-        {
-          "id": "b",
-          "text": "Também ceifará com abundância"
-        },
-        {
-          "id": "c",
           "text": "Ceifará pouco"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Não ceifará nada"
+        },
+        {
+          "id": "c",
+          "text": "Ceifará só tristeza"
+        },
+        {
+          "id": "d",
+          "text": "Ceifará com abundância"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "aquele que semeia com abundância, também ceifará com abundância",
       "feedbackCorrect": "A colheita acompanha a medida da semeadura.",
       "feedbackWrong": {
-        "a": "O contraste é pouco e abundância, não tristeza.",
-        "c": "Ceifar pouco corresponde a semear pouco.",
-        "d": "O texto promete ceifa com abundância."
+        "a": "Ceifar pouco corresponde a semear pouco.",
+        "b": "O texto promete ceifa com abundância.",
+        "c": "O contraste é pouco e abundância, não tristeza."
       },
-      "hint": "Compare as duas metades do versículo.",
+      "hint": "Note o que a semeadura abundante devolve na colheita.",
       "learningObjective": "Observar a proporção semear–ceifar.",
       "evidence": [
         "2 Coríntios 9:6"
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela decisão do coração; a alegria fecha o verso."
       },
-      "hint": "O versículo abre com \"Cada um contribua\".",
+      "hint": "Note a decisão do coração e o amor de Deus por esse dar.",
       "learningObjective": "Seguir a ordem do dar alegre.",
       "evidence": [
         "2 Coríntios 9:7"
@@ -354,7 +354,7 @@
         "a": "O texto fala de multiplicar a semeadura.",
         "b": "O texto fala de multiplicar a semeadura."
       },
-      "hint": "Veja o objeto de \"multiplicará\".",
+      "hint": "Repare no que Deus multiplica para o semeador.",
       "learningObjective": "Lembrar o que Deus multiplica.",
       "evidence": [
         "2 Coríntios 9:10"
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Oferta que gera orgulho"
+          "text": "Oferta sem qualquer fruto"
         },
         {
           "id": "c",
-          "text": "Oferta sem qualquer fruto"
+          "text": "Oferta que gera orgulho"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "resulta em muitas graças a Deus",
       "feedbackCorrect": "O ministério da oferta resulta em muitas graças a Deus.",
       "feedbackWrong": {
-        "b": "O resultado nomeado é graças a Deus.",
-        "c": "O versículo fala de fruto: graças a Deus."
+        "b": "O versículo fala de fruto: graças a Deus.",
+        "c": "O resultado nomeado é graças a Deus."
       },
       "hint": "Veja o resultado do ministério.",
       "learningObjective": "Ligar a oferta às graças a Deus.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "Porque"
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "santos"
         },
         {
           "id": "c",
           "text": "graças"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque este ministério não apenas supre",
       "feedbackCorrect": "\"Porque\" abre a razão: o ministério supre e gera graças.",
       "feedbackWrong": {
-        "a": "\"Santos\" são quem recebe a provisão, não o marcador.",
+        "b": "\"Santos\" são quem recebe a provisão, não o marcador.",
         "c": "\"Graças\" é o fruto; o marcador abre o versículo."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Repare na palavra que dá a razão deste ministério.",
       "learningObjective": "Reconhecer o marcador de causa em 9:12.",
       "evidence": [
         "2 Coríntios 9:12"
@@ -506,23 +506,23 @@
         },
         {
           "id": "c",
-          "text": "A necessidade obriga e isso agrada a Deus"
+          "text": "A decisão do coração exclui tristeza e necessidade"
         },
         {
           "id": "d",
-          "text": "A decisão do coração exclui tristeza e necessidade"
+          "text": "A necessidade obriga e isso agrada a Deus"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "conforme o que tiver decidido em seu coração; não com tristeza nem por necessidade",
       "feedbackCorrect": "A contribuição vem da decisão do coração, sem tristeza nem pressão.",
       "feedbackWrong": {
         "a": "O versículo começa pela decisão do coração.",
         "b": "O texto exclui a tristeza como modo.",
-        "c": "\"Nem por necessidade\" afasta a obrigação."
+        "d": "\"Nem por necessidade\" afasta a obrigação."
       },
-      "hint": "Leia o que vem depois de \"coração\".",
+      "hint": "Tristeza e necessidade ficam de fora; a alegria fica.",
       "learningObjective": "Relacionar decisão do coração e alegria.",
       "evidence": [
         "2 Coríntios 9:7"
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pelo semear; as graças a Deus fecham."
       },
-      "hint": "Siga 9:6–7, depois 9:8–10 e 9:12–13.",
+      "hint": "A medida da semeadura encontra a graça de Deus e as graças da oferta.",
       "learningObjective": "Compreender o avanço da semeadura alegre.",
       "evidence": [
         "2 Coríntios 9:6",
@@ -594,11 +594,11 @@
         },
         {
           "id": "b",
-          "text": "queixas"
+          "text": "dúvidas"
         },
         {
           "id": "c",
-          "text": "dúvidas"
+          "text": "queixas"
         }
       ],
       "correctOptionId": "a",
@@ -606,8 +606,8 @@
       "evidenceSpan": "resulta em muitas graças a Deus",
       "feedbackCorrect": "O fruto nomeado é muitas graças a Deus.",
       "feedbackWrong": {
-        "b": "O texto fala de graças, não de queixas.",
-        "c": "O texto fala de graças, não de dúvidas."
+        "b": "O texto fala de graças, não de dúvidas.",
+        "c": "O texto fala de graças, não de queixas."
       },
       "hint": "Veja o resultado depois de \"resulta em muitas\".",
       "learningObjective": "Lembrar o fruto de graças a Deus.",
@@ -638,24 +638,24 @@
       "options": [
         {
           "id": "a",
-          "text": "A medida do dar volta"
+          "text": "Dar nunca tem volta"
         },
         {
           "id": "b",
-          "text": "Só receber importa"
+          "text": "A medida do dar volta"
         },
         {
           "id": "c",
-          "text": "Dar nunca tem volta"
+          "text": "Só receber importa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "aquele que semeia com abundância, também ceifará com abundância",
       "feedbackCorrect": "Nos dois textos, a medida do dar retorna em abundância.",
       "feedbackWrong": {
-        "b": "O foco é dar e ceifar, não só receber.",
-        "c": "Os dois textos falam de retorno generoso."
+        "a": "Os dois textos falam de retorno generoso.",
+        "c": "O foco é dar e ceifar, não só receber."
       },
       "hint": "Compare medida e retorno.",
       "learningObjective": "Relacionar semeadura e medida em Lucas.",
@@ -714,23 +714,23 @@
       "options": [
         {
           "id": "a",
-          "text": "evangelho de Cristo"
+          "text": "glorificam a Deus"
         },
         {
           "id": "b",
-          "text": "glorificam a Deus"
+          "text": "evangelho de Cristo"
         },
         {
           "id": "c",
           "text": "generosidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "glorificam a Deus pela obediência",
       "feedbackCorrect": "A ministração leva as pessoas a glorificar a Deus.",
       "feedbackWrong": {
-        "a": "O evangelho é o conteúdo da obediência; o ato é glorificar.",
+        "b": "O evangelho é o conteúdo da obediência; o ato é glorificar.",
         "c": "A generosidade é meio; o fim é glorificar a Deus."
       },
       "hint": "Procure o verbo no começo da resposta humana.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Dar com alegria faz a graça transbordar e Deus ser louvado"
+          "text": "Só quem semeia pouco agrada a Deus"
         },
         {
           "id": "b",
-          "text": "Dar com tristeza é o ideal de Deus"
-        },
-        {
-          "id": "c",
           "text": "A oferta não chega a produzir graças a Deus"
         },
         {
+          "id": "c",
+          "text": "Dar com alegria faz a graça transbordar em louvor"
+        },
+        {
           "id": "d",
-          "text": "Só quem semeia pouco agrada a Deus"
+          "text": "Dar com tristeza é o ideal de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Deus ama quem dá com alegria",
       "feedbackCorrect": "Alegria no dar, graça abundante e graças a Deus formam o arco.",
       "feedbackWrong": {
-        "b": "9:7 exclui a tristeza.",
-        "c": "9:12 fala de muitas graças a Deus.",
-        "d": "9:6 valoriza a semeadura abundante."
+        "a": "9:6 valoriza a semeadura abundante.",
+        "b": "9:12 fala de muitas graças a Deus.",
+        "d": "9:7 exclui a tristeza."
       },
       "hint": "Una alegria, graça e graças a Deus.",
       "learningObjective": "Escolher a leitura sustentável da semeadura.",
@@ -850,22 +850,22 @@
         },
         {
           "id": "b",
-          "text": "tristeza"
+          "text": "alegria"
         },
         {
           "id": "c",
-          "text": "alegria"
+          "text": "tristeza"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Deus ama quem dá com alegria",
       "feedbackCorrect": "A palavra que carrega o sentido é alegria.",
       "feedbackWrong": {
         "a": "O texto aponta alegria, não opressão.",
-        "b": "O texto exclui a tristeza."
+        "c": "O texto exclui a tristeza."
       },
-      "hint": "É a última palavra do versículo.",
+      "hint": "Repare no modo de dar que Deus ama neste verso.",
       "learningObjective": "Lembrar o termo teológico do dar alegre.",
       "evidence": [
         "2 Coríntios 9:7"
@@ -898,20 +898,20 @@
         },
         {
           "id": "b",
-          "text": "Quem dá ainda multiplica"
+          "text": "Reter sempre prospera"
         },
         {
           "id": "c",
-          "text": "Reter sempre prospera"
+          "text": "Quem dá ainda multiplica"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "multiplicará a vossa semeadura",
       "feedbackCorrect": "Nos dois textos, a generosidade encontra multiplicação.",
       "feedbackWrong": {
         "a": "Paulo fala de multiplicar a semeadura.",
-        "c": "Provérbios contrapõe quem retém e sofre prejuízo."
+        "b": "Provérbios contrapõe quem retém e sofre prejuízo."
       },
       "hint": "Compare multiplicar e prosperar.",
       "learningObjective": "Ligar a semeadura à sabedoria de Provérbios.",
