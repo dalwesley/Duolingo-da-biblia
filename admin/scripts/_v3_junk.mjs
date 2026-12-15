@@ -17,6 +17,23 @@ const VAGUE_QUESTION = [
   /nega tudo/i,
   /outra palavra central/i,
   /\[(cam|sem|pro)\]/,
+  // Molde de 2 Samuel (revisão de 2026-12-14): pergunta que não diz o que procurar.
+  /quem ou o quê o (texto|relato) destaca/i,
+  /elimina qualquer relação de causa ou sequência/i,
+  /complete a palavra que falta no sentido do verso/i,
+  /toque a palavra que marca a relação no relato/i,
+  /evidencia no fluxo do relato/i,
+  /^Ordene o encadeamento d[oa] (episódio|revisão)\.?( neste trecho)?\s*(\((sem|cam|pro)\))?$/i,
+  /^Segundo [^,]+, o que se destaca\?$/i,
+];
+
+/** Opções do mesmo molde: servem para qualquer cena e não dizem nada do trecho. */
+const VAGUE_OPTION = [
+  /^O relato fala de\b/i,
+  /^O relato apresenta a crise$/i,
+  /^Promessa ou aviso no trecho$/i,
+  /^Há sequência e consequências no relato$/i,
+  /^Registra-se o fato:/i,
 ];
 
 const GENERIC_GLOSS = /^(Palavra que carrega o sentido desta cena|Termo literal do trecho desta cena)\.?$/i;
@@ -95,6 +112,10 @@ export function junkErrors(cena) {
       errs.push(`${where}: pergunta de molde ("${text}"); diga o que procurar no versículo, com palavras desta cena`);
     }
     const opts = (q.options || []).map((o) => String(o.text || ''));
+    const vagueOpt = opts.find((o) => VAGUE_OPTION.some((r) => r.test(o.trim())));
+    if (vagueOpt) {
+      errs.push(`${where}: opção de molde ("${vagueOpt}"); escreva opções com o conteúdo deste trecho`);
+    }
     const verse = q.passageText || '';
     const chopped = ['choice', 'connect'].includes(q.type) || (q.type === 'order' && q.difficulty !== 'semente')
       ? opts.filter((o) => isChopped(o, verse))
@@ -159,9 +180,27 @@ const LIST_HINT =
   /→|:\s*[\p{L}]+,\s*[\p{L}]+|\b(?:n[oa]s?|em|à|ao) [\p{L} ]{2,25}, (?:(?:n[oa]s?|em|à|ao) )?[\p{L} ]{2,25} e (?:n[oa]s?|em|à|ao) [\p{L}]+|[\p{L}]+, [\p{L}]+,? e [\p{L}]+/u;
 const LAST_PIECE =
   /\b(fecha|encerra)m? (o|a) (trecho|cena|fio|movimento|ora[çc][ãa]o|bloco|sequ[êe]ncia|texto|verso|passagem)\b|^(?!.*\babre e fecha\b)[^.?!]{1,45}\b(fecha|encerra)\.?$/iu;
+/** Fórmula que serve para qualquer Ordenar ("Siga quem age e o efeito que essa ação produz"): não aponta nada do caso. */
+const EFFECT_FORMULA = /\be (o|a|seu|sua) (efeito|consequ[êe]ncia|desfecho|resultado)\b|\be (o|a) que (essa|esse|isso|isto)\b/i;
+/** "A falta vem antes da promessa.", "Sarepta vem antes do Carmelo.": dá a ordem de duas peças. */
+const ORDER_WORDS = /\b(antecede|precede|vem antes|vem depois|vem primeiro|vem por [úu]ltimo|vem em seguida)\b/i;
 function orderHintListsPieces(q) {
   const hint = String(q.hint || '');
   return LIST_HINT.test(hint) || LAST_PIECE.test(hint);
+}
+
+/** Dica afirmativa que só reescreve a pergunta ("Note o que o débil na fé come." para "quem é débil na fé come apenas legumes"). */
+const POINTER_WORDS = new Set(['note', 'veja', 'olhe', 'repare', 'pense', 'observe', 'lembre', 'compare', 'siga', 'procure', 'leia', 'ache', 'busque', 'perceba', 'atente', 'considere', 'qual', 'quem', 'onde', 'quando', 'como', 'aonde', 'diz', 'texto', 'versículo', 'verso', 'palavra', 'trecho', 'termo']);
+function hintRestatesQuestion(q) {
+  const hint = String(q.hint || '').trim();
+  if (!hint || hint.endsWith('?')) return false;
+  // "entre o querer e o efetivar", "logo depois de...": aponta um lugar no verso, não reescreve a pergunta.
+  if (/\b(entre|antes|depois|logo|perto|junto|fim|início|começo|abre|fecha)\b/i.test(hint)) return false;
+  const content = (s) => words(s).filter((x) => x.length > 2 && !STOP.has(x) && !POINTER_WORDS.has(x));
+  const hw = content(hint);
+  if (hw.length < 2) return false;
+  const asked = new Set(content(q.question).map((x) => x.slice(0, 5)));
+  return hw.filter((x) => asked.has(x.slice(0, 5))).length / hw.length >= 0.75;
 }
 
 /** Dica em forma de pergunta que não traz nada além da própria pergunta ("Onde ele fica escondido?"). */
@@ -174,7 +213,34 @@ function hintRepeatsQuestion(q) {
   return content(hint).filter((x) => !asked.has(x.slice(0, 5))).length <= 1;
 }
 
+/**
+ * Dica que é uma frase copiada do versículo ("Todos os homens de Israel se
+ * desviaram de Davi."): passa no teste de dica genérica, mas não aponta nada.
+ * Apontar um trecho ("Lembre os oficiais de Hadadezer.") continua valendo; o
+ * que barra é a dica sem verbo de pista que é quase toda o verso.
+ */
+const POINTER = /^(lembre|pense|veja|repare|compare|note|siga|olhe|procure|leia|busque|observe|perceba|atente|considere)\b/i;
+function hintCopiesVerse(q, stage) {
+  if (POINTER.test(String(q.hint || '').trim())) return false;
+  const h = words(q.hint);
+  if (h.length < 4) return false;
+  const v = words(`${q.passageText || ''} ${q.passageA || ''} ${q.passageB || ''} ${stage}`);
+  if (!v.length) return false;
+  const pos = new Map();
+  v.forEach((w, i) => pos.set(w, [...(pos.get(w) || []), i]));
+  let best = 0;
+  for (let i = 0; i < h.length; i++) {
+    for (const j of pos.get(h[i]) || []) {
+      let k = 0;
+      while (i + k < h.length && j + k < v.length && h[i + k] === v[j + k]) k++;
+      if (k > best) best = k;
+    }
+  }
+  return best >= 4 && best >= 0.7 * h.length;
+}
+
 export function qualityErrors(cena) {
+  const stage = String(cena.study?.passageText || '');
   const errs = [];
   const generic = genericHints();
   for (const q of cena.questions || []) {
@@ -186,8 +252,17 @@ export function qualityErrors(cena) {
     if (hintRepeatsQuestion(q)) {
       errs.push(`${where}: a dica só repete a pergunta ("${q.hint}"); aponte algo do versículo que ajude a achar a resposta`);
     }
+    if (hintRestatesQuestion(q)) {
+      errs.push(`${where}: a dica só reescreve a pergunta com outras palavras ("${q.hint}"); traga algo do versículo que a pergunta não diz`);
+    }
     if (q.type === 'order' && orderHintListsPieces(q)) {
       errs.push(`${where}: a dica do Ordenar lista as peças ou diz qual fecha ("${q.hint}"), o que entrega a ordem; aponte a lógica que liga as peças, sem listar nem dizer a primeira ou a última`);
+    }
+    if (q.type === 'order' && ORDER_WORDS.test(String(q.hint || ''))) {
+      errs.push(`${where}: a dica do Ordenar diz o que vem antes ou depois ("${q.hint}"), o que entrega a ordem; diga com palavras deste trecho o que puxa uma peça para a outra, sem dizer qual vem primeiro`);
+    }
+    if (q.type === 'order' && EFFECT_FORMULA.test(String(q.hint || ''))) {
+      errs.push(`${where}: a dica do Ordenar usa a fórmula "X e o efeito/a consequência/o desfecho que ele produz" ou "X e o que essa X faz" ("${q.hint}"), que serve para qualquer sequência; diga com palavras deste trecho o que puxa uma peça para a outra`);
     }
     if (q.type === 'true_false') {
       // "Segundo Gênesis 8:15, então Deus disse a Noé." só repete o palco: não há o que julgar.
@@ -196,6 +271,9 @@ export function qualityErrors(cena) {
       if (said && words(q.passageText).join(' ').includes(said)) {
         errs.push(`${where}: o V/F só copia o versículo ("${q.question}"); afirme algo que exija ler e entender, com resposta clara`);
       }
+    }
+    if (q.hint && hintCopiesVerse(q, stage)) {
+      errs.push(`${where}: a dica é uma frase copiada do versículo ("${q.hint}"); escreva uma pista com suas palavras, que aponte o que procurar`);
     }
     if (generic.has(hintCanon(q.hint))) {
       errs.push(`${where}: dica genérica, que serve para qualquer pergunta ("${q.hint}"); aponte algo deste versículo (uma palavra, uma pessoa, uma ideia), sem entregar a resposta`);
