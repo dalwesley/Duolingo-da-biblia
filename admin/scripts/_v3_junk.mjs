@@ -286,10 +286,22 @@ export function qualityErrors(cena) {
         errs.push(`${where}: a resposta "${ans}" do Completar aparece em outro ponto da frase ou da pergunta; esconda outra palavra ou corte a frase`);
       }
     }
-    if (q.type === 'choice' && opts.length >= 3) {
+    if ((q.type === 'choice' || q.type === 'connect') && opts.length >= 3) {
       const lens = opts.map((o) => ({ id: o.id, n: String(o.text || '').length })).sort((a, b) => b.n - a.n);
-      if (lens[0].id === q.correctOptionId && lens[0].n >= 1.3 * lens[1].n) {
-        errs.push(`${where}: a opção certa da Escolha é bem mais longa que as outras (${lens[0].n} contra ${lens[1].n} caracteres); escreva distratores do mesmo tamanho`);
+      // No Conectar as opções são curtas: 25 contra 19 caracteres não salta aos olhos, então pede também 8 de diferença.
+      const gap = q.type === 'connect' ? lens[0].n - lens[1].n >= 8 : true;
+      if (lens[0].id === q.correctOptionId && lens[0].n >= 1.3 * lens[1].n && gap) {
+        const kind = q.type === 'choice' ? 'da Escolha' : 'do Conectar';
+        errs.push(`${where}: a opção certa ${kind} é bem mais longa que as outras (${lens[0].n} contra ${lens[1].n} caracteres); escreva distratores do mesmo tamanho`);
+      }
+    }
+    if (q.type === 'complete' && opts.length >= 3) {
+      // "Espírito" contra "medo" e "anjo": só a certa com maiúscula entrega a resposta (e o contrário também).
+      const upper = (o) => /^\p{Lu}/u.test(String(o.text || '').trim());
+      const right = opts.find((o) => o.id === q.correctOptionId);
+      const others = opts.filter((o) => o !== right);
+      if (right && others.every((o) => upper(o) !== upper(right))) {
+        errs.push(`${where}: no Completar só a certa ${upper(right) ? 'tem' : 'não tem'} maiúscula ("${right.text}" contra ${others.map((o) => `"${o.text}"`).join(', ')}); escreva os distratores com a mesma forma`);
       }
     }
   }
