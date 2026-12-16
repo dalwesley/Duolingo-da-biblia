@@ -165,7 +165,7 @@
       "options": [
         { "id": "a", "text": "Amigos, irmãos e vizinhos ricos" },
         { "id": "b", "text": "Gente pobre, aleijada, cega e coxa" },
-        { "id": "c", "text": "Somente quem preparou a ceia na casa" },
+        { "id": "c", "text": "Quem cozinhou a ceia dentro da casa" },
         { "id": "d", "text": "Os três que deram desculpas antes" }
       ],
       "correctOptionId": "b",
@@ -173,7 +173,7 @@
       "feedbackCorrect": "Irado, o dono manda trazer pobres, aleijados, cegos e coxos.",
       "feedbackWrong": {
         "a": "Amigos e vizinhos ricos não são o grupo desta ordem.",
-        "c": "O servo é quem sai; ele não é o grupo a ser trazido.",
+        "c": "O servo é quem sai. A ordem traz os pobres, os aleijados, os cegos e os coxos.",
         "d": "Esses três se desculparam; a nova ordem busca outra gente."
       },
       "hint": "Olhe a lista no fim da ordem do dono.",
@@ -414,7 +414,7 @@
       "options": [
         { "id": "a", "text": "A casa se enche com quem foi buscado fora" },
         { "id": "b", "text": "A recusa dos primeiros encerra a ceia" },
-        { "id": "c", "text": "Só os primeiros chamados provam a ceia" },
+        { "id": "c", "text": "Os primeiros chamados é que provam a ceia" },
         { "id": "d", "text": "As desculpas obrigam o dono a esperar" }
       ],
       "correctOptionId": "a",
@@ -422,7 +422,7 @@
       "feedbackCorrect": "A casa se enche com quem foi buscado; os primeiros ficam de fora.",
       "feedbackWrong": {
         "b": "A recusa não encerra a ceia; o dono manda encher a casa.",
-        "c": "O texto diz o contrário: os primeiros não provarão a ceia.",
+        "c": "O texto diz o contrário: os primeiros convidados não provarão a ceia.",
         "d": "O dono não espera; irado, manda buscar outra gente logo."
       },
       "hint": "Compare cada leitura com o fim da ordem e com a declaração.",

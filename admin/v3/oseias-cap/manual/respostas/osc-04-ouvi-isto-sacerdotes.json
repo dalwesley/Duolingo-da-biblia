@@ -182,7 +182,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Ele aceita logo as ofertas deles"
+     "text": "Ele volta enquanto eles buscam"
     },
     {
      "id": "b",
@@ -190,7 +190,7 @@
     },
     {
      "id": "c",
-     "text": "Ele aparece no meio da festa"
+     "text": "Ele os recebe junto com o gado"
     },
     {
      "id": "d",
@@ -201,8 +201,8 @@
    "evidenceSpan": "Ele se afastou deles",
    "feedbackCorrect": "Busca vazia.",
    "feedbackWrong": {
-    "a": "Não aceita.",
-    "c": "Não aparece.",
+    "a": "Ele se afastou; não volta ao encontro da busca.",
+    "c": "Eles levam o gado, mas não o acham; ele se afastou.",
     "d": "Não é isso."
    },
    "hint": "Leia a frase curta sobre o que o Senhor fez.",
@@ -446,11 +446,11 @@
    "options": [
     {
      "id": "a",
-     "text": "alguns"
+     "text": "ambos"
     },
     {
      "id": "b",
-     "text": "poucos"
+     "text": "tantos"
     },
     {
      "id": "c",
@@ -461,8 +461,8 @@
    "evidenceSpan": "castigarei a todos eles",
    "feedbackCorrect": "Juízo amplo.",
    "feedbackWrong": {
-    "a": "Alguns muda o sentido.",
-    "b": "Poucos muda o sentido."
+    "a": "Não é \"ambos\". O versículo diz \"todos\".",
+    "b": "Não é \"tantos\". O versículo diz \"todos\"."
    },
    "hint": "Lembre os sacrifícios inadequados.",
    "learningObjective": "Lembrar a palavra exata do versículo (5:2).",

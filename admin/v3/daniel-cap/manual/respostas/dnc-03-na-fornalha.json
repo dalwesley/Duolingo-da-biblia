@@ -166,16 +166,16 @@
       "learningObjective": "Observar a impotência do fogo.",
       "evidence": ["Daniel 3:27"],
       "options": [
-        { "id": "a", "text": "Cheiro agradável de perfume" },
+        { "id": "a", "text": "Poder sobre os guardas" },
         { "id": "b", "text": "Poder algum" },
-        { "id": "c", "text": "Força para aquecer a cidade" },
-        { "id": "d", "text": "Ordem do rei para apagar" }
+        { "id": "c", "text": "Poder sobre as cordas" },
+        { "id": "d", "text": "Tempo para agir" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "O texto diz que nem cheiro de fogo passou.",
-        "c": "O foco é o corpo deles, não a cidade.",
-        "d": "Não há ordem para apagar; eles saem intactos."
+        "a": "O fogo matou os que lançaram os três; sobre os corpos deles não teve poder.",
+        "c": "Não é \"Poder sobre as cordas\". O versículo diz \"Poder algum\".",
+        "d": "Não é \"Tempo para agir\". O versículo diz \"Poder algum\"."
       }
     },
     {
@@ -207,14 +207,14 @@
       "learningObjective": "Lembrar o enviado do livramento.",
       "evidence": ["Daniel 3:28"],
       "options": [
-        { "id": "a", "text": "exército" },
+        { "id": "a", "text": "servo" },
         { "id": "b", "text": "anjo" },
-        { "id": "c", "text": "vento" }
+        { "id": "c", "text": "filho" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Exército\" não é o enviado em 3:28.",
-        "c": "\"Vento\" não aparece em 3:28."
+        "a": "Os servos são os livrados; o enviado é o anjo.",
+        "c": "Filho não é o enviado neste versículo; Deus enviou o seu anjo."
       }
     },
     {
@@ -289,13 +289,13 @@
       "evidence": ["Daniel 3:24–25"],
       "options": [
         { "id": "a", "text": "Três atados viram quatro soltos sem dano" },
-        { "id": "b", "text": "O rei vê só cinzas dos três" },
+        { "id": "b", "text": "O rei vê os três ainda atados" },
         { "id": "c", "text": "Os três saem antes de entrar no fogo" },
         { "id": "d", "text": "O quarto é um dos executores" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O rei vê homens andando, não cinzas.",
+        "b": "Ele vê quatro homens soltos andando, não os três atados.",
         "c": "Eles caíram dentro da fornalha (3:23).",
         "d": "Os executores morreram nas chamas (3:22)."
       }
@@ -330,13 +330,13 @@
       "evidence": ["Daniel 3:26"],
       "options": [
         { "id": "a", "text": "Altíssimo" },
-        { "id": "b", "text": "Distante" },
-        { "id": "c", "text": "Silencioso" }
+        { "id": "b", "text": "Eterno" },
+        { "id": "c", "text": "Forte" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Distante\" não é o título em 3:26.",
-        "c": "\"Silencioso\" não aparece em 3:26."
+        "b": "O título dito na porta da fornalha é Altíssimo.",
+        "c": "O rei os chama servos do Deus Altíssimo."
       }
     },
     {
@@ -353,13 +353,13 @@
       "passageB": { "ref": "Isaías 43:2" },
       "options": [
         { "id": "a", "text": "Fogo sem consumir" },
-        { "id": "b", "text": "Água sem atravessar" },
-        { "id": "c", "text": "Templo em ruínas" }
+        { "id": "b", "text": "O rio apaga a chama" },
+        { "id": "c", "text": "A chama arde nas vestes" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O foco aqui é o fogo, não a água.",
-        "c": "Nenhum dos textos fala de templo em ruínas neste elo."
+        "b": "Isaías promete passar pelo fogo; o elo é a chama que não arde.",
+        "c": "As vestes não mudaram e a chama não arde em quem passa."
       }
     },
     {
@@ -449,13 +449,13 @@
       "evidence": ["Daniel 3:27"],
       "options": [
         { "id": "a", "text": "poder" },
-        { "id": "b", "text": "perfume" },
-        { "id": "c", "text": "música" }
+        { "id": "b", "text": "calor" },
+        { "id": "c", "text": "fumo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Perfume\" não é o que 3:27 nega.",
-        "c": "\"Música\" não aparece em 3:27."
+        "b": "O fogo estava aceso; o que ele não teve sobre os corpos foi poder.",
+        "c": "O versículo nega poder, cheiro e vestes alteradas, não fala em fumo."
       }
     },
     {
@@ -472,12 +472,12 @@
       "passageB": { "ref": "Salmos 34:7" },
       "options": [
         { "id": "a", "text": "Anjo e livramento" },
-        { "id": "b", "text": "Exílio sem esperança" },
+        { "id": "b", "text": "O anjo acampa contra eles" },
         { "id": "c", "text": "Adoração forçada" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos apontam livramento, não desespero.",
+        "b": "O anjo acampa ao redor de quem teme e os livra.",
         "c": "Daniel 3 celebra a recusa de adorar outro deus."
       }
     }

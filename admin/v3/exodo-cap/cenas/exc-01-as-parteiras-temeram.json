@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Escondê-lo três meses"
+          "text": "Entregá-lo a Faraó"
         },
         {
           "id": "b",
@@ -244,11 +244,11 @@
         },
         {
           "id": "c",
-          "text": "Levá-lo ao templo"
+          "text": "Vendê-lo ao Egito"
         },
         {
           "id": "d",
-          "text": "Entregá-lo a Faraó"
+          "text": "Deixá-lo viver"
         }
       ],
       "correctOptionId": "b",
@@ -256,9 +256,9 @@
       "evidenceSpan": "se for filho, matai-o",
       "feedbackCorrect": "A ordem era clara: se for filho, matai-o.",
       "feedbackWrong": {
-        "a": "Esconder por três meses é de Êxodo 2, não desta ordem.",
-        "c": "O texto não fala de templo.",
-        "d": "A ordem era matar, não entregar."
+        "a": "A ordem era matar, não entregar.",
+        "c": "O rei manda matar o menino, não vendê-lo ao Egito.",
+        "d": "Se for filho, a ordem é matá-lo; viver é o que vale para a filha."
       },
       "hint": "Leia o que fazer se for filho.",
       "learningObjective": "Observar a ordem cruel do rei.",
@@ -330,7 +330,7 @@
         },
         {
           "id": "b",
-          "text": "Povo"
+          "text": "Moisés"
         },
         {
           "id": "c",
@@ -342,7 +342,7 @@
       "evidenceSpan": "Deus cuidou bem das parteiras",
       "feedbackCorrect": "Deus cuidou bem das parteiras; o povo se multiplicou.",
       "feedbackWrong": {
-        "b": "O povo cresceu; quem cuidou das parteiras foi Deus.",
+        "b": "Deus cuidou bem das parteiras; o povo se multiplicou e se fortaleceu.",
         "c": "Faraó as interrogou; quem cuidou foi Deus."
       },
       "hint": "Note quem age sobre as parteiras antes de o povo crescer.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "As parteiras obedeceram"
+          "text": "Cumpriram a ordem do rei"
         },
         {
           "id": "c",
-          "text": "O rei sempre tem razão"
+          "text": "Temor ao rei decide"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "temeram a Deus e não agiram",
       "feedbackCorrect": "Elas temeram a Deus e não cumpriram a ordem injusta.",
       "feedbackWrong": {
-        "b": "Elas não agiram conforme a ordem.",
-        "c": "O texto mostra desobediência justa à ordem do rei."
+        "b": "As parteiras não agiram conforme a ordem; deixaram viver os meninos.",
+        "c": "Elas temeram a Deus e não agiram conforme a ordem do rei."
       },
       "hint": "Compare a ordem do rei com a reação delas.",
       "learningObjective": "Ligar o temor a Deus à desobediência justa.",
@@ -579,7 +579,7 @@
       "options": [
         {
           "id": "a",
-          "text": "egípcios"
+          "text": "anciãos"
         },
         {
           "id": "b",
@@ -587,7 +587,7 @@
         },
         {
           "id": "c",
-          "text": "filhas"
+          "text": "primogênitos"
         }
       ],
       "correctOptionId": "b",
@@ -595,8 +595,8 @@
       "evidenceSpan": "deixaram viver os meninos",
       "feedbackCorrect": "Elas deixaram viver os meninos, contra a ordem do rei.",
       "feedbackWrong": {
-        "a": "O texto fala dos meninos hebreus.",
-        "c": "A ordem era deixar filhas; elas salvaram os meninos."
+        "a": "Não é \"anciãos\". O versículo diz \"meninos\".",
+        "c": "Não é \"primogênitos\". O versículo diz \"meninos\"."
       },
       "hint": "Quem a ordem queria matar?",
       "learningObjective": "Lembrar quem as parteiras salvaram.",
@@ -635,7 +635,7 @@
         },
         {
           "id": "c",
-          "text": "Fugir de toda autoridade"
+          "text": "Concordar com o rei"
         }
       ],
       "correctOptionId": "a",
@@ -644,7 +644,7 @@
       "feedbackCorrect": "Nos dois textos, obedece-se a Deus antes dos homens.",
       "feedbackWrong": {
         "b": "Aqui o temor a Deus supera a ordem do rei.",
-        "c": "Não é rejeitar autoridade; é priorizar a Deus."
+        "c": "Elas temeram a Deus e não seguiram a ordem do rei."
       },
       "hint": "Compare a quem se deve obedecer primeiro.",
       "learningObjective": "Relacionar temor a Deus e obediência prioritária.",
@@ -837,11 +837,11 @@
       "options": [
         {
           "id": "a",
-          "text": "calaram"
+          "text": "honraram"
         },
         {
           "id": "b",
-          "text": "fugiram"
+          "text": "serviram"
         },
         {
           "id": "c",
@@ -853,8 +853,8 @@
       "evidenceSpan": "temeram a Deus",
       "feedbackCorrect": "O verbo-chave é temeram: respeito que muda a ação.",
       "feedbackWrong": {
-        "a": "Elas agiram: deixaram viver.",
-        "b": "O texto não diz que fugiram."
+        "a": "As parteiras temeram a Deus e deixaram viver os meninos.",
+        "b": "O verbo do versículo é temeram: temeram a Deus."
       },
       "hint": "É a palavra que nomeia a cena.",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -885,11 +885,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Fuga imediata do Egito"
+          "text": "Obediência ao decreto"
         },
         {
           "id": "b",
-          "text": "Aliança com Faraó"
+          "text": "Medo do decreto real"
         },
         {
           "id": "c",
@@ -901,8 +901,8 @@
       "evidenceSpan": "temeram a Deus",
       "feedbackCorrect": "Parteiras e pais de Moisés: temor a Deus sob ameaça.",
       "feedbackWrong": {
-        "a": "Hebreus 11:23 fala de esconder o menino, não de fuga ainda.",
-        "b": "Não há aliança com Faraó nesses textos."
+        "a": "Não agiram conforme a ordem do rei do Egito.",
+        "b": "Elas temeram a Deus e não se amedrontaram com o rei."
       },
       "hint": "O que une parteiras e pais de Moisés?",
       "learningObjective": "Ligar temor a Deus sob opressão.",

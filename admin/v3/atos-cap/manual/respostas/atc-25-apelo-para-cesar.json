@@ -395,7 +395,7 @@
       "options": [
         { "id": "a", "text": "Paulo desconfia de Deus e foge sozinho da justiça" },
         { "id": "b", "text": "Paulo usa o direito que tem, e o caminho para Roma se abre" },
-        { "id": "c", "text": "Festo envia Paulo a César sem que ele tenha pedido" },
+        { "id": "c", "text": "Festo decide a ida a César e Paulo a recebe" },
         { "id": "d", "text": "Paulo admite culpa contra a lei, o templo ou César" }
       ],
       "correctOptionId": "b",
@@ -403,7 +403,7 @@
       "feedbackCorrect": "Paulo apela, Festo consulta o conselho e aceita: o apelo abre o caminho a César.",
       "feedbackWrong": {
         "a": "Paulo aceita a pena se culpado; apela por justiça, não por desconfiança.",
-        "c": "O texto mostra o contrário: Paulo apela e só então Festo decide.",
+        "c": "Festo responde ao apelo de Paulo: para César apelou, para César irá.",
         "d": "Paulo diz que as acusações não são verdadeiras e que não se recusa a morrer se for culpado."
       },
       "hint": "Compare cada opção com o apelo e com a resposta de Festo.",
@@ -459,16 +459,16 @@
       "passageA": { "ref": "Atos 25:11" },
       "passageB": { "ref": "Atos 27:24" },
       "options": [
-        { "id": "a", "text": "Paulo foge de César" },
-        { "id": "b", "text": "César liberta Paulo" },
+        { "id": "a", "text": "Deus livra Paulo de César" },
+        { "id": "b", "text": "César vem a Paulo na Judeia" },
         { "id": "c", "text": "Deus conduz Paulo até César" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "apelo para César",
       "feedbackCorrect": "O apelo de Paulo e a palavra de Deus no mar apontam para o mesmo destino: César.",
       "feedbackWrong": {
-        "a": "Nos dois textos, Paulo vai a César; ele não foge dele.",
-        "b": "Nenhum dos textos fala de César libertar Paulo."
+        "a": "O anjo diz que Paulo deve estar diante de César, não ser poupado disso.",
+        "b": "O caminho é Paulo até César, não César até a Judeia."
       },
       "hint": "Veja quem aparece diante de César nos dois textos.",
       "learningObjective": "Ligar o apelo de Paulo à confirmação de Deus sobre César.",

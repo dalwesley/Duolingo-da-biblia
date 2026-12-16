@@ -178,13 +178,13 @@
       "evidence": ["Miqueias 6:2"],
       "options": [
         { "id": "a", "text": "Uma controvérsia" },
-        { "id": "b", "text": "Uma festa sem juízo" },
+        { "id": "b", "text": "Um acordo com o povo" },
         { "id": "c", "text": "Um silêncio total" },
         { "id": "d", "text": "Uma aliança com Moabe" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto fala de controvérsia e juízo.",
+        "b": "O Senhor tem uma controvérsia e entra em juízo com Israel.",
         "c": "Os montes são chamados a ouvir.",
         "d": "Moabe aparece na memória de 6:5, não como aliança."
       }
@@ -247,12 +247,12 @@
       },
       "options": [
         { "id": "a", "text": "Justiça, misericórdia e humildade" },
-        { "id": "b", "text": "Só holocaustos sem ética" },
+        { "id": "b", "text": "Holocaustos no lugar da justiça" },
         { "id": "c", "text": "Silêncio diante da contenda" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "6:7–8 relativiza ofertas sem essas práticas.",
+        "b": "6:8 exige justiça, misericórdia e humildade, não holocaustos no lugar disso.",
         "c": "O Senhor exige resposta prática."
       }
     },
@@ -306,13 +306,13 @@
         { "id": "a", "text": "Ofertas não substituem justiça, misericórdia e humildade" },
         { "id": "b", "text": "Milhares de carneiros cancelam o pedido ético" },
         { "id": "c", "text": "Andar com Deus é opcional se houver azeite" },
-        { "id": "d", "text": "O Senhor só quer holocaustos sem justiça" }
+        { "id": "d", "text": "O Senhor quer holocaustos e dispensa a justiça" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "6:7 questiona milhares de carneiros.",
         "c": "6:8 exige andar humildemente.",
-        "d": "6:8 declara o trio ético."
+        "d": "6:8 pede justiça, misericórdia e andar humilde."
       }
     },
     {
@@ -347,13 +347,13 @@
       "evidence": ["Miqueias 6:5"],
       "options": [
         { "id": "a", "text": "para" },
-        { "id": "b", "text": "nunca" },
-        { "id": "c", "text": "acaso" }
+        { "id": "b", "text": "ainda" },
+        { "id": "c", "text": "antes" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Nunca\" não marca o propósito.",
-        "c": "\"Acaso\" não aparece nesse fim."
+        "b": "Ainda faria concessão; 6:5 diz para que conheças.",
+        "c": "Não é \"antes\". O versículo diz \"para\"."
       }
     },
     {
@@ -370,13 +370,13 @@
       "passageB": { "ref": "Oséias 6:6" },
       "options": [
         { "id": "a", "text": "Misericórdia, não só sacrifício" },
-        { "id": "b", "text": "Só holocaustos bastam" },
-        { "id": "c", "text": "Culto sem nenhuma ética" }
+        { "id": "b", "text": "Deus pede milhares de carneiros" },
+        { "id": "c", "text": "Balaão responde e liga os dois" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos relativizam ofertas isoladas.",
-        "c": "A ética é exigida."
+        "b": "Oseias quer misericórdia e não sacrifício; Miqueias, justiça.",
+        "c": "A ponte é misericórdia, não a resposta de Balaão em 6:5."
       }
     },
     {
@@ -427,13 +427,13 @@
       "evidence": ["Miqueias 6:8"],
       "options": [
         { "id": "a", "text": "Deus exige justiça, misericórdia e andar humilde" },
-        { "id": "b", "text": "Só rituais bastam sem mudança de vida" },
+        { "id": "b", "text": "Os rituais bastam e a vida pode ficar igual" },
         { "id": "c", "text": "O êxodo não importa para a contenda" },
         { "id": "d", "text": "Andar com Deus é opcional" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "6:7–8 relativiza rituais isolados.",
+        "b": "6:8 exige justiça, misericórdia e andar humilde com Deus.",
         "c": "6:4–5 traz a memória do êxodo.",
         "d": "6:8 exige andar humildemente."
       }
@@ -493,12 +493,12 @@
       "passageB": { "ref": "Mateus 23:23" },
       "options": [
         { "id": "a", "text": "Justiça, misericórdia e fé" },
-        { "id": "b", "text": "Só dízimo sem ética" },
+        { "id": "b", "text": "O dízimo cumpre a Lei" },
         { "id": "c", "text": "Culto vazio de misericórdia" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos priorizam o essencial ético.",
+        "b": "Mateus 23:23 põe justiça, misericórdia e fé à frente do dízimo.",
         "c": "Misericórdia é exigida."
       }
     }

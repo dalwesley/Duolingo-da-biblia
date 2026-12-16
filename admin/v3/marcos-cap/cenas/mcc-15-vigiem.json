@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Entrega todas as tarefas somente ao porteiro"
+          "text": "Entrega todas as tarefas ao porteiro da casa"
         },
         {
           "id": "b",
@@ -256,7 +256,7 @@
       "evidenceSpan": "deixou sua casa sob a responsabilidade dos servos, a cada um atribuindo sua tarefa",
       "feedbackCorrect": "O homem confia a casa aos servos e dá uma tarefa a cada um.",
       "feedbackWrong": {
-        "a": "Cada servo recebe uma tarefa; o porteiro também tem uma responsabilidade específica.",
+        "a": "Cada servo recebe a sua tarefa; o porteiro recebe a ordem de vigiar.",
         "b": "O texto diz que a casa fica sob a responsabilidade dos servos.",
         "c": "O texto não entrega aos servos o controle sobre a volta do dono."
       },
@@ -369,7 +369,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Assim como as folhas indicam a proximidade do verão, Jesus ensina seus discípulos a reconhecerem os sinais e permanecerem atentos."
+        "text": "Jesus ensina quatro discípulos no monte das Oliveiras, usando a imagem de uma figueira."
       },
       "options": [
         {
@@ -497,7 +497,7 @@
         },
         {
           "id": "c",
-          "text": "A vigilância começa somente quando o dono chega à casa"
+          "text": "A vigilância começa quando o dono chega à casa"
         },
         {
           "id": "d",
@@ -510,7 +510,7 @@
       "feedbackCorrect": "A parábola apresenta servos com tarefas e um porteiro que deve permanecer atento.",
       "feedbackWrong": {
         "a": "O porteiro tem uma orientação específica, mas a ordem de vigiar é dirigida aos discípulos.",
-        "c": "A responsabilidade dos servos existe durante a ausência do dono.",
+        "c": "A responsabilidade existe durante a ausência do dono, não começa na chegada.",
         "d": "Jesus afirma que os servos não sabem quando será o momento."
       },
       "hint": "Observe o que acontece enquanto o dono está ausente.",
@@ -583,11 +583,11 @@
         },
         {
           "id": "b",
-          "text": "casa"
+          "text": "viagem"
         },
         {
           "id": "c",
-          "text": "viagem"
+          "text": "vigilância"
         }
       ],
       "correctOptionId": "a",
@@ -595,8 +595,8 @@
       "evidenceSpan": "a cada um atribuindo sua tarefa",
       "feedbackCorrect": "Cada servo recebe uma tarefa, mostrando que a espera inclui responsabilidade.",
       "feedbackWrong": {
-        "b": "A casa fica sob a responsabilidade dos servos, mas não é o que o homem atribui a cada um.",
-        "c": "O homem se ausenta do país; a viagem não é distribuída entre os servos."
+        "b": "O homem se ausenta do país; a viagem não é distribuída entre os servos.",
+        "c": "A vigilância é a ordem ao porteiro; a cada servo ele atribui uma tarefa."
       },
       "hint": "Procure o que é distribuído individualmente.",
       "learningObjective": "Identificar o que cada servo recebe na parábola.",
@@ -747,7 +747,7 @@
         },
         {
           "id": "b",
-          "text": "A ordem de vigiar se aplica somente aos anjos e ao Filho"
+          "text": "A ordem de vigiar se aplica aos anjos e ao Filho"
         },
         {
           "id": "c",

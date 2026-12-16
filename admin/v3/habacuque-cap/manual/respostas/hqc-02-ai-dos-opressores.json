@@ -167,13 +167,13 @@
       "evidence": ["Habacuque 2:14"],
       "options": [
         { "id": "a", "text": "Do conhecimento da glória" },
-        { "id": "b", "text": "De ídolos cobertos de ouro" },
+        { "id": "b", "text": "De sangue das cidades tomadas" },
         { "id": "c", "text": "De bens mal adquiridos" },
         { "id": "d", "text": "Do silêncio dos madeiros" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Ídolos aparecem depois; 2:14 fala da glória do Senhor.",
+        "b": "2:14 enche a terra do conhecimento da glória do Senhor.",
         "c": "Bens mal adquiridos são alvo do ai, não o que enche a terra.",
         "d": "O silêncio é diante do Senhor em 2:20, não o conteúdo de 2:14."
       }
@@ -208,13 +208,13 @@
       "evidence": ["Habacuque 2:19"],
       "options": [
         { "id": "a", "text": "fôlego" },
-        { "id": "b", "text": "ouro" },
-        { "id": "c", "text": "prata" }
+        { "id": "b", "text": "calor" },
+        { "id": "c", "text": "valor" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Ouro cobre o exterior; no interior falta outra coisa.",
-        "c": "Prata cobre o exterior; no interior falta outra coisa."
+        "b": "Calor não é o que falta no interior; falta fôlego.",
+        "c": "Não é \"valor\". O versículo diz \"fôlego\"."
       }
     },
     {
@@ -289,13 +289,13 @@
       "evidence": ["Habacuque 2:18–20"],
       "options": [
         { "id": "a", "text": "Ídolos sem fôlego contrastam com o Senhor no templo" },
-        { "id": "b", "text": "Ídolos de ouro igualam a presença do Senhor" },
+        { "id": "b", "text": "Ídolos mudos igualam a presença do Senhor" },
         { "id": "c", "text": "O madeiro ensina melhor que o templo" },
         { "id": "d", "text": "A terra deve gritar aos ídolos mudos" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "2:19 diz que não há fôlego; 2:20 aponta o Senhor.",
+        "b": "2:19 diz que não há fôlego; 2:20 põe o Senhor no templo.",
         "c": "O texto pergunta se o madeiro pode ensinar algo.",
         "d": "2:20 manda silêncio diante do Senhor, não grito aos ídolos."
       }
@@ -330,13 +330,13 @@
       "evidence": ["Habacuque 2:14"],
       "options": [
         { "id": "a", "text": "glória" },
-        { "id": "b", "text": "ganância" },
-        { "id": "c", "text": "nudez" }
+        { "id": "b", "text": "bondade" },
+        { "id": "c", "text": "ira" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Ganância é alvo do ai, não o que enche a terra.",
-        "c": "\"Nudez\" aparece noutro ai; não em 2:14."
+        "b": "Não é \"bondade\". O versículo diz \"glória\".",
+        "c": "Não é \"ira\". O versículo diz \"glória\"."
       }
     },
     {
@@ -408,14 +408,14 @@
       "evidence": ["Habacuque 2:20"],
       "options": [
         { "id": "a", "text": "O Senhor no templo exige silêncio; ídolos e opressão caem" },
-        { "id": "b", "text": "Os ais só atingem nações estrangeiras, nunca a ganância" },
-        { "id": "c", "text": "Ídolos de ouro salvam como o Senhor" },
+        { "id": "b", "text": "Os ais atingem nações de fora e poupam a ganância" },
+        { "id": "c", "text": "Ídolos mudos salvam como o Senhor" },
         { "id": "d", "text": "Diante do Senhor a terra deve negociar em voz alta" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto condena bens mal adquiridos e cidade com sangue.",
-        "c": "Ídolos não falam e não têm fôlego.",
+        "b": "Os ais atingem bens mal adquiridos, ganância e cidade com sangue.",
+        "c": "Ídolos não falam e não têm fôlego; o Senhor está no templo.",
         "d": "2:20 manda silêncio, não negociação ruidosa."
       }
     },
@@ -449,13 +449,13 @@
       "evidence": ["Habacuque 2:20"],
       "options": [
         { "id": "a", "text": "silêncio" },
-        { "id": "b", "text": "festa" },
-        { "id": "c", "text": "guerra" }
+        { "id": "b", "text": "brado" },
+        { "id": "c", "text": "canto" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Festa\" não é o estado pedido em 2:20.",
-        "c": "\"Guerra\" não aparece no mandato de 2:20."
+        "b": "2:20 pede silêncio, não brado.",
+        "c": "2:20 pede silêncio diante do Senhor, não canto."
       }
     },
     {
@@ -473,12 +473,12 @@
       "options": [
         { "id": "a", "text": "Senhor no santo templo" },
         { "id": "b", "text": "Ídolos com fôlego vivo" },
-        { "id": "c", "text": "Terra sem nenhum juízo" }
+        { "id": "c", "text": "Terra livre de todo juízo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Habacuque nega fôlego aos ídolos.",
-        "c": "Os ais mostram juízo; o templo não anula isso."
+        "c": "Os ais mostram juízo; o templo não cancela essa palavra."
       }
     }
   ]

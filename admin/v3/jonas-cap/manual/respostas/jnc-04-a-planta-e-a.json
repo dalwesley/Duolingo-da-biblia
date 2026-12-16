@@ -175,7 +175,7 @@
         { "id": "a", "text": "Um verme que feriu a planta" },
         { "id": "b", "text": "Uma nova planta maior" },
         { "id": "c", "text": "Chuva para refrescar Jonas" },
-        { "id": "d", "text": "Um anjo para consolá-lo" }
+        { "id": "d", "text": "Um vento que regou a planta" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "enviou um verme, que feriu a planta, fazendo-a secar",
@@ -183,7 +183,7 @@
       "feedbackWrong": {
         "b": "Não há nova planta: a existente seca.",
         "c": "Em vez de chuva, vem vento quente em 4:8.",
-        "d": "O texto fala de verme, não de anjo."
+        "d": "O vento vem depois, contra Jonas; quem fere a planta é o verme."
       },
       "hint": "Leia o que feriu a planta.",
       "learningObjective": "Observar o que Deus envia contra a planta.",
@@ -243,14 +243,14 @@
       "options": [
         { "id": "a", "text": "Deus despreza a cidade" },
         { "id": "b", "text": "Compaixão pela grande cidade" },
-        { "id": "c", "text": "Só a planta importa" }
+        { "id": "c", "text": "A planta vale mais que a cidade" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "eu não deveria ter compaixão da grande cidade de Nínive",
       "feedbackCorrect": "A pergunta final aponta a compaixão do Senhor por Nínive.",
       "feedbackWrong": {
         "a": "O Senhor defende ter compaixão da cidade.",
-        "c": "A planta ensina; o alvo é a cidade."
+        "c": "O Senhor pergunta pela compaixão da cidade, não pela planta."
       },
       "hint": "Leia a pergunta que o Senhor faz a Jonas.",
       "learningObjective": "Ligar Jonas 4:11 à compaixão por Nínive.",
@@ -341,7 +341,7 @@
       "question": "Em Jonas 4:6, para que a planta subiu sobre a cabeça de Jonas?",
       "verseRef": "Jonas 4:6",
       "options": [
-        { "id": "a", "text": "ferir" },
+        { "id": "a", "text": "emprestar" },
         { "id": "b", "text": "dar" },
         { "id": "c", "text": "tirar" }
       ],
@@ -349,7 +349,7 @@
       "evidenceSpan": "para lhe dar sombra e aliviar seu desconforto",
       "feedbackCorrect": "A planta sobe para lhe dar sombra e aliviar o desconforto.",
       "feedbackWrong": {
-        "a": "Quem fere a planta depois é o verme, não a finalidade dela.",
+        "a": "Não é \"emprestar\". O versículo diz \"dar\".",
         "c": "O propósito é dar sombra, não tirar."
       },
       "hint": "Veja o infinitivo depois de \"para lhe\".",
@@ -365,16 +365,16 @@
       "passageB": { "ref": "Êxodo 34:6" },
       "options": [
         { "id": "a", "text": "Deus clemente e misericordioso" },
-        { "id": "b", "text": "Deus só castiga sempre" },
-        { "id": "c", "text": "Deus ignora o pecador" }
+        { "id": "b", "text": "Ira eterna liga os dois textos" },
+        { "id": "c", "text": "Jonas elogia o castigo de Deus" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Tu és Deus clemente, e misericordioso, tardio em irar-se",
       "evidence": ["Jonas 4:2", "Êxodo 34:6"],
       "feedbackCorrect": "Jonas ecoa a autoapresentação do Senhor: clemente e misericordioso.",
       "feedbackWrong": {
-        "b": "Os dois textos destacam misericórdia e longanimidade.",
-        "c": "A descrição é de Deus que se compadece, não que ignora."
+        "b": "Jonas 4:2 e Êxodo 34:6 destacam clemência, não ira eterna.",
+        "c": "Jonas confessa um Deus clemente; não elogia o castigo."
       },
       "hint": "Compare os adjetivos usados para o Senhor.",
       "learningObjective": "Relacionar a confissão de Jonas a Êxodo 34:6."
@@ -488,7 +488,7 @@
       "passageB": { "ref": "Mateus 9:13" },
       "options": [
         { "id": "a", "text": "Quero misericórdia" },
-        { "id": "b", "text": "Só juízo sem graça" },
+        { "id": "b", "text": "Quero o sacrifício primeiro" },
         { "id": "c", "text": "Planta maior que pessoas" }
       ],
       "correctOptionId": "a",
@@ -496,7 +496,7 @@
       "evidence": ["Jonas 4:11", "Mateus 9:13"],
       "feedbackCorrect": "Jesus ecoa o coração de Deus: misericórdia, não só rito ou ira.",
       "feedbackWrong": {
-        "b": "Ambos apontam para misericórdia.",
+        "b": "Jesus pede misericórdia, e Jonas 4 defende a compaixão.",
         "c": "Jonas 4 questiona justamente essa proporção invertida."
       },
       "hint": "Compare o que Deus deseja em relação às pessoas.",

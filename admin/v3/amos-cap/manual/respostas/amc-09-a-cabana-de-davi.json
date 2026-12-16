@@ -204,12 +204,12 @@
       "evidence": ["Amós 9:15"],
       "options": [
         { "id": "a", "text": "plantarei" },
-        { "id": "b", "text": "arrancarei" },
+        { "id": "b", "text": "guardarei" },
         { "id": "c", "text": "esquecerei" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto diz que não serão mais arrancados.",
+        "b": "Não é \"guardarei\". O versículo diz \"plantarei\".",
         "c": "Ele planta e firma; não esquece."
       }
     },
@@ -226,17 +226,17 @@
       "passageA": { "ref": "Amós 9:11" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Deus restaura a tenda de Davi e planta o povo na terra."
+        "text": "Amós termina o livro com uma promessa para o futuro."
       },
       "options": [
         { "id": "a", "text": "Restauração da casa de Davi" },
         { "id": "b", "text": "Tenda caída para sempre" },
-        { "id": "c", "text": "Juízo sem nenhuma esperança" }
+        { "id": "c", "text": "A tenda caída encerra a casa" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O Senhor promete levantá-la.",
-        "c": "Há promessa clara de restauração."
+        "c": "Naquele dia o Senhor levanta a tenda caída de Davi."
       }
     },
     {
@@ -285,13 +285,13 @@
       "evidence": ["Amós 9:11"],
       "options": [
         { "id": "a", "text": "Juízo sem extinção total, depois restauração" },
-        { "id": "b", "text": "Jacó é apagado sem remanescente" },
+        { "id": "b", "text": "A casa de Jacó é apagada por inteiro" },
         { "id": "c", "text": "A tenda de Davi permanece caída" },
         { "id": "d", "text": "O povo será arrancado de novo da terra" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "9:8 reserva a casa de Jacó.",
+        "b": "Ele não destruirá de todo a casa de Jacó.",
         "c": "9:11 promete levantá-la.",
         "d": "9:15 diz que não serão mais arrancados."
       }
@@ -326,13 +326,13 @@
       "evidence": ["Amós 9:12"],
       "options": [
         { "id": "a", "text": "Para que" },
-        { "id": "b", "text": "Por acaso" },
-        { "id": "c", "text": "Sem que" }
+        { "id": "b", "text": "Desde que" },
+        { "id": "c", "text": "Ainda que" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Por acaso\" não introduz propósito.",
-        "c": "\"Sem que\" não é o texto."
+        "b": "O propósito de possuírem o restante é introduzido por Para que.",
+        "c": "A expressão do propósito é Para que, não uma concessão."
       }
     },
     {
@@ -350,12 +350,12 @@
       "options": [
         { "id": "a", "text": "Ramo do tronco de Jessé" },
         { "id": "b", "text": "Tenda caída para sempre" },
-        { "id": "c", "text": "Fim sem nenhuma restauração" }
+        { "id": "c", "text": "O tronco de Jessé seca" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Os textos prometem levantamento.",
-        "c": "Há promessa de restauração."
+        "c": "Do tronco de Jessé sai um ramo; Amós levanta a tenda caída de Davi."
       }
     },
     {
@@ -404,13 +404,13 @@
       "evidence": ["Amós 9:11–15"],
       "options": [
         { "id": "a", "text": "Restaura a tenda de Davi e planta o povo" },
-        { "id": "b", "text": "Jacó é apagado sem remanescente" },
+        { "id": "b", "text": "A casa de Jacó é apagada por inteiro" },
         { "id": "c", "text": "A tenda de Davi permanece caída" },
         { "id": "d", "text": "O povo será arrancado de novo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "9:8 reserva a casa de Jacó.",
+        "b": "O Senhor não destruirá de todo a casa de Jacó.",
         "c": "9:11 promete levantá-la.",
         "d": "9:15 nega novo arrancamento."
       }
@@ -468,13 +468,13 @@
       "passageB": { "ref": "Atos 15:16–17" },
       "options": [
         { "id": "a", "text": "Tiago cita a tenda de Davi" },
-        { "id": "b", "text": "Tenda caída sem cumprimento" },
-        { "id": "c", "text": "Promessa só para Edom" }
+        { "id": "b", "text": "A tenda caída espera outro dia" },
+        { "id": "c", "text": "A promessa fica dentro de Edom" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Atos trata como cumprimento em curso.",
-        "c": "A promessa alcança as nações."
+        "b": "Tiago lê a tenda de Davi como palavra que Deus está cumprindo.",
+        "c": "Além do restante de Edom, entram todas as nações chamadas pelo nome do Senhor."
       }
     }
   ]

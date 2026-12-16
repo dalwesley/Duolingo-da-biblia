@@ -97,7 +97,7 @@
       },
       {
         "id": "c",
-        "text": "Condenação sem graça"
+        "text": "Castigo pela blasfêmia"
       },
       {
         "id": "d",
@@ -110,7 +110,7 @@
     "feedbackCorrect": "Misericórdia.",
     "feedbackWrong": {
       "a": "Há confissão.",
-      "c": "Há misericórdia.",
+      "c": "Não é \"Castigo pela blasfêmia\". O versículo diz \"Misericórdia\".",
       "d": "Não."
     },
     "hint": "Leia o porém.",
@@ -187,7 +187,7 @@
       },
       {
         "id": "c",
-        "text": "dúvida"
+        "text": "glória"
       }
     ],
     "correctOptionId": "b",
@@ -196,7 +196,7 @@
     "feedbackCorrect": "Graça.",
     "feedbackWrong": {
       "a": "Não.",
-      "c": "Não."
+      "c": "Não é \"glória\". O versículo diz \"graça\"."
     },
     "hint": "O sujeito.",
     "learningObjective": "Lembrar.",
@@ -222,16 +222,16 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Cristo salva pecadores; Paulo é o modelo."
+      "text": "Paulo escreve a Timóteo, que cuida da igreja em Éfeso."
     },
     "options": [
       {
         "id": "a",
-        "text": "Sem misericórdia"
+        "text": "Salvar os que já creem"
       },
       {
         "id": "b",
-        "text": "Salvar só justos"
+        "text": "Paulo como exceção única"
       },
       {
         "id": "c",
@@ -243,8 +243,8 @@
     "evidenceSpan": "para salvar os pecadores",
     "feedbackCorrect": "Salvação.",
     "feedbackWrong": {
-      "a": "Há misericórdia.",
-      "b": "É pecadores."
+      "a": "1:15 diz que Cristo Jesus veio ao mundo para salvar os pecadores.",
+      "b": "1:16 faz de Paulo, o principal, modelo para os que hão de crer."
     },
     "hint": "O propósito.",
     "learningObjective": "Ligar.",
@@ -342,15 +342,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem propósito"
+        "text": "O modelo impede outros de crer"
       },
       {
         "id": "b",
-        "text": "Cancela o evangelho"
+        "text": "A longanimidade fica no passado"
       },
       {
         "id": "c",
-        "text": "Exclui outros pecadores"
+        "text": "A misericórdia fica em Paulo"
       },
       {
         "id": "d",
@@ -362,9 +362,9 @@
     "evidenceSpan": "servindo de modelo para aqueles que hão de crer",
     "feedbackCorrect": "Modelo.",
     "feedbackWrong": {
-      "a": "Há para que.",
-      "b": "Há modelo.",
-      "c": "Para os que crerão."
+      "a": "1:16 diz que a longanimidade em Paulo serve de modelo aos que hão de crer.",
+      "b": "1:16 dá a razão da misericórdia: Cristo evidenciar toda a sua longanimidade.",
+      "c": "1:16 estende o modelo aos que hão de crer nele para a vida eterna."
     },
     "hint": "Veja o para que.",
     "learningObjective": "Relacionar.",
@@ -480,7 +480,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem pecadores"
+        "text": "O Filho vem buscar justos"
       },
       {
         "id": "b",
@@ -488,7 +488,7 @@
       },
       {
         "id": "c",
-        "text": "Condenar só"
+        "text": "Buscar em vez de salvar"
       }
     ],
     "correctOptionId": "b",
@@ -496,8 +496,8 @@
     "evidenceSpan": "para salvar os pecadores",
     "feedbackCorrect": "Salvação.",
     "feedbackWrong": {
-      "a": "Há pecadores.",
-      "c": "É salvar."
+      "a": "Lucas 19:10 e 1:15 falam de salvar perdidos e pecadores.",
+      "c": "Lucas 19:10 diz que o Filho do Homem veio buscar e salvar os perdidos."
     },
     "hint": "Compare o motivo da vinda nos dois textos.",
     "learningObjective": "Relacionar.",
@@ -600,15 +600,15 @@
       },
       {
         "id": "b",
-        "text": "Sem doxologia ao Rei"
+        "text": "Paulo foi salvo por mérito"
       },
       {
         "id": "c",
-        "text": "Misericórdia sem passado"
+        "text": "A graça vale para os melhores"
       },
       {
         "id": "d",
-        "text": "Só quase justos são salvos"
+        "text": "Quase justos entram na frente"
       }
     ],
     "correctOptionId": "a",
@@ -616,9 +616,9 @@
     "evidenceSpan": "para salvar os pecadores, dos quais eu sou o principal",
     "feedbackCorrect": "Graça aos pecadores.",
     "feedbackWrong": {
-      "b": "Há 1:17.",
-      "c": "Há passado.",
-      "d": "É pecadores."
+      "b": "Não é \"Paulo foi salvo por mérito\". O versículo diz \"Salva o pior como modelo\".",
+      "c": "Não é \"A graça vale para os melhores\". O versículo diz \"Salva o pior como modelo\".",
+      "d": "1:15 diz que Cristo veio salvar os pecadores, e Paulo se diz o principal."
     },
     "hint": "Note o principal entre os pecadores salvos.",
     "learningObjective": "Escolher.",
@@ -739,11 +739,11 @@
       },
       {
         "id": "b",
-        "text": "Graça que some"
+        "text": "Graça medida pela lei"
       },
       {
         "id": "c",
-        "text": "Sem fé"
+        "text": "Pecado maior que a graça"
       }
     ],
     "correctOptionId": "a",
@@ -751,8 +751,8 @@
     "evidenceSpan": "a graça de nosso Senhor transbordou",
     "feedbackCorrect": "Graça abundante.",
     "feedbackWrong": {
-      "b": "Transbordou.",
-      "c": "Há fé e amor."
+      "b": "Não é \"Graça medida pela lei\". O versículo diz \"Graça que transborda\".",
+      "c": "Não é \"Pecado maior que a graça\". O versículo diz \"Graça que transborda\"."
     },
     "hint": "Compare o volume da graça nos dois textos.",
     "learningObjective": "Ligar.",
@@ -851,11 +851,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Que ninguém seja salvo"
+        "text": "Que os reis sejam salvos primeiro"
       },
       {
         "id": "b",
-        "text": "Que só autoridades creiam"
+        "text": "Que todos orem em silêncio"
       },
       {
         "id": "c",
@@ -863,7 +863,7 @@
       },
       {
         "id": "d",
-        "text": "Que a oração cesse"
+        "text": "A verdade fica com poucos"
       }
     ],
     "correctOptionId": "c",
@@ -871,9 +871,9 @@
     "evidenceSpan": "que todos os homens sejam salvos e cheguem ao pleno conhecimento da verdade",
     "feedbackCorrect": "Todos salvos.",
     "feedbackWrong": {
-      "a": "Há anseio.",
-      "b": "É todos.",
-      "d": "Há oração."
+      "a": "Não é \"Que os reis sejam salvos primeiro\". O versículo diz \"Salvos e à verdade\".",
+      "b": "Não é \"Que todos orem em silêncio\". O versículo diz \"Salvos e à verdade\".",
+      "d": "2:4 diz que Deus anseia que todos os homens sejam salvos e cheguem à verdade."
     },
     "hint": "Leia o anseio.",
     "learningObjective": "Observar.",
@@ -941,7 +941,7 @@
     "options": [
       {
         "id": "a",
-        "text": "juiz"
+        "text": "sinal"
       },
       {
         "id": "b",
@@ -949,7 +949,7 @@
       },
       {
         "id": "c",
-        "text": "acusador"
+        "text": "exemplo"
       }
     ],
     "correctOptionId": "b",
@@ -957,8 +957,8 @@
     "evidenceSpan": "como resgate por todos",
     "feedbackCorrect": "Resgate.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "O testemunho de 2:6 acompanha o resgate; a lacuna é resgate.",
+      "c": "2:6 diz que ele se entregou como resgate por todos."
     },
     "hint": "O papel.",
     "learningObjective": "Lembrar.",
@@ -989,11 +989,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Orar por ninguém"
+        "text": "Orar contra as autoridades"
       },
       {
         "id": "b",
-        "text": "Só queixa"
+        "text": "Orar pelos irmãos de fé"
       },
       {
         "id": "c",
@@ -1005,8 +1005,8 @@
     "evidenceSpan": "por todos os homens",
     "feedbackCorrect": "Por todos.",
     "feedbackWrong": {
-      "a": "É por todos.",
-      "b": "Há súplicas."
+      "a": "Não é \"Orar contra as autoridades\". O versículo diz \"Orar por todos\".",
+      "b": "Não é \"Orar pelos irmãos de fé\". O versículo diz \"Orar por todos\"."
     },
     "hint": "O alcance.",
     "learningObjective": "Ligar.",
@@ -1104,11 +1104,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus não quer salvação"
+        "text": "A oração começa em si mesmo"
       },
       {
         "id": "b",
-        "text": "Orar só por si"
+        "text": "Deus quer o rito e não a gente"
       },
       {
         "id": "c",
@@ -1116,7 +1116,7 @@
       },
       {
         "id": "d",
-        "text": "Sem mediador"
+        "text": "Deus quer salvar os que oram"
       }
     ],
     "correctOptionId": "c",
@@ -1124,9 +1124,9 @@
     "evidenceSpan": "Ele anseia que todos os homens sejam salvos",
     "feedbackCorrect": "Oração e desejo divino.",
     "feedbackWrong": {
-      "a": "Há anseio.",
-      "b": "É por todos.",
-      "d": "Há mediador."
+      "a": "2:1 manda orar por todos os homens, e 2:2 inclui as autoridades.",
+      "b": "2:3–4 diz que orar assim é bom, pois Deus anseia que todos sejam salvos.",
+      "d": "Não é \"Deus quer salvar os que oram\". O versículo diz \"Ore porque Deus salva\"."
     },
     "hint": "Una oração e anseio.",
     "learningObjective": "Relacionar.",
@@ -1195,11 +1195,11 @@
     "options": [
       {
         "id": "a",
-        "text": "contra"
+        "text": "até"
       },
       {
         "id": "b",
-        "text": "sem"
+        "text": "desde"
       },
       {
         "id": "c",
@@ -1211,8 +1211,8 @@
     "evidenceSpan": "para que tenhamos uma vida tranquila e serena",
     "feedbackCorrect": "Para.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "a": "O para que de 2:2 aponta o propósito: vida tranquila e serena.",
+      "b": "2:2 ora em favor das autoridades para que tenhamos vida tranquila."
     },
     "hint": "Finalidade.",
     "learningObjective": "Lembrar.",
@@ -1247,7 +1247,7 @@
       },
       {
         "id": "b",
-        "text": "Sem resgate"
+        "text": "Muitos mediadores entre Deus e homens"
       },
       {
         "id": "c",
@@ -1259,7 +1259,7 @@
     "evidenceSpan": "um só Mediador entre Deus e os homens, Cristo Jesus",
     "feedbackCorrect": "Mediador.",
     "feedbackWrong": {
-      "b": "Há resgate.",
+      "b": "Não é \"Muitos mediadores entre Deus e homens\". O versículo diz \"Cristo mediador\".",
       "c": "É um só."
     },
     "hint": "Compare quem fica entre Deus e os homens.",
@@ -1363,7 +1363,7 @@
       },
       {
         "id": "b",
-        "text": "Salvação só de poucos sem oração"
+        "text": "Poucos alcançam a verdade"
       },
       {
         "id": "c",
@@ -1379,7 +1379,7 @@
     "evidenceSpan": "um só Mediador entre Deus e os homens, Cristo Jesus",
     "feedbackCorrect": "Oração e mediação.",
     "feedbackWrong": {
-      "b": "Há anseio e oração.",
+      "b": "2:1–4 une a oração por todos ao anseio de que todos sejam salvos.",
       "c": "É um só.",
       "d": "Sem ira."
     },
@@ -1455,11 +1455,11 @@
       },
       {
         "id": "b",
-        "text": "Sacerdote"
+        "text": "Servo"
       },
       {
         "id": "c",
-        "text": "Profeta"
+        "text": "Arauto"
       }
     ],
     "correctOptionId": "a",
@@ -1467,8 +1467,8 @@
     "evidenceSpan": "um só Mediador",
     "feedbackCorrect": "Mediador.",
     "feedbackWrong": {
-      "b": "Não é \"Sacerdote\". O versículo diz \"Mediador\": um só Mediador.",
-      "c": "Não é \"Profeta\". O versículo diz \"Mediador\": um só Mediador."
+      "b": "2:5 diz que há um só Mediador entre Deus e os homens, Cristo Jesus.",
+      "c": "A palavra da lacuna em 2:5 é Mediador, não outro ofício."
     },
     "hint": "O termo.",
     "learningObjective": "Lembrar.",
@@ -1499,11 +1499,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem entrega"
+        "text": "Ser servido pelos muitos"
       },
       {
         "id": "b",
-        "text": "Resgate cancelado"
+        "text": "Resgate pago pelos homens"
       },
       {
         "id": "c",
@@ -1515,8 +1515,8 @@
     "evidenceSpan": "Ele se entregou como resgate por todos",
     "feedbackCorrect": "Resgate.",
     "feedbackWrong": {
-      "a": "Há entrega.",
-      "b": "Há resgate."
+      "a": "Não é \"Ser servido pelos muitos\". O versículo diz \"Resgate por muitos\".",
+      "b": "Não é \"Resgate pago pelos homens\". O versículo diz \"Resgate por muitos\"."
     },
     "hint": "Compare a entrega da vida nos dois textos.",
     "learningObjective": "Ligar.",
@@ -1757,11 +1757,11 @@
       },
       {
         "id": "b",
-        "text": "Sem verdade"
+        "text": "Casa sem a verdade"
       },
       {
         "id": "c",
-        "text": "Só prédio"
+        "text": "Coluna feita de pedra"
       }
     ],
     "correctOptionId": "a",
@@ -1769,8 +1769,8 @@
     "evidenceSpan": "coluna e sustentáculo da verdade",
     "feedbackCorrect": "Coluna.",
     "feedbackWrong": {
-      "b": "Há verdade.",
-      "c": "É a igreja."
+      "b": "Não é \"Casa sem a verdade\". O versículo diz \"Coluna da verdade\".",
+      "c": "Não é \"Coluna feita de pedra\". O versículo diz \"Coluna da verdade\"."
     },
     "hint": "A definição.",
     "learningObjective": "Ligar.",
@@ -1868,19 +1868,19 @@
     "options": [
       {
         "id": "a",
-        "text": "Sustenta o mistério"
+        "text": "A igreja sustenta o mistério"
       },
       {
         "id": "b",
-        "text": "Sem mistério"
+        "text": "A igreja inventa o mistério"
       },
       {
         "id": "c",
-        "text": "A verdade ignora Cristo"
+        "text": "A coluna aponta para anjos"
       },
       {
         "id": "d",
-        "text": "Piedade só humana"
+        "text": "O hino fala de um homem comum"
       }
     ],
     "correctOptionId": "a",
@@ -1888,9 +1888,9 @@
     "evidenceSpan": "grande é o mistério da piedade",
     "feedbackCorrect": "Coluna e mistério.",
     "feedbackWrong": {
-      "b": "Há mistério.",
-      "c": "Há Cristo.",
-      "d": "Há hino."
+      "b": "Não é \"A igreja inventa o mistério\". O versículo diz \"A igreja sustenta o mistério\".",
+      "c": "3:16 começa em quem foi manifestado na carne; os anjos o viram.",
+      "d": "3:16 canta o mistério da piedade, de manifestado na carne até a glória."
     },
     "hint": "Note a coluna e o mistério da piedade.",
     "learningObjective": "Relacionar.",
@@ -1960,7 +1960,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sem"
+        "text": "sempre"
       },
       {
         "id": "b",
@@ -1968,7 +1968,7 @@
       },
       {
         "id": "c",
-        "text": "contra"
+        "text": "após"
       }
     ],
     "correctOptionId": "b",
@@ -1976,8 +1976,8 @@
     "evidenceSpan": "para que entendas como deves agir",
     "feedbackCorrect": "Para.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "3:15 diz: se eu tardar, para que entendas como deves agir na casa de Deus.",
+      "c": "O para que explica o motivo da instrução, se Paulo tardar."
     },
     "hint": "Finalidade.",
     "learningObjective": "Lembrar.",
@@ -2007,11 +2007,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Coluna falsa"
+        "text": "Estrangeiros na casa"
       },
       {
         "id": "b",
-        "text": "Sem igreja"
+        "text": "Templo feito por mãos"
       },
       {
         "id": "c",
@@ -2023,8 +2023,8 @@
     "evidenceSpan": "a casa de Deus, que é a igreja do Deus vivo",
     "feedbackCorrect": "Casa.",
     "feedbackWrong": {
-      "a": "Há verdade.",
-      "b": "Há igreja."
+      "a": "Não é \"Estrangeiros na casa\". O versículo diz \"Casa de Deus\".",
+      "b": "Não é \"Templo feito por mãos\". O versículo diz \"Casa de Deus\"."
     },
     "hint": "Compare onde o povo de Deus habita.",
     "learningObjective": "Relacionar.",
@@ -2127,15 +2127,15 @@
       },
       {
         "id": "b",
-        "text": "Igreja sem verdade"
+        "text": "Cristo não veio em carne"
       },
       {
         "id": "c",
-        "text": "Piedade sem Cristo"
+        "text": "O teste dos diáconos é lucro"
       },
       {
         "id": "d",
-        "text": "Diáconos sem caráter"
+        "text": "A igreja sustenta a si mesma"
       }
     ],
     "correctOptionId": "a",
@@ -2143,9 +2143,9 @@
     "evidenceSpan": "coluna e sustentáculo da verdade",
     "feedbackCorrect": "Verdade em Cristo.",
     "feedbackWrong": {
-      "b": "Há coluna.",
-      "c": "Há mistério.",
-      "d": "Há caráter."
+      "b": "Não é \"Cristo não veio em carne\". O versículo diz \"Verdade em Cristo\".",
+      "c": "3:8–10 pede diácono não ganancioso, primeiramente testado.",
+      "d": "Não é \"A igreja sustenta a si mesma\". O versículo diz \"Verdade em Cristo\"."
     },
     "hint": "Note quem é o centro da coluna.",
     "learningObjective": "Escolher.",
@@ -2217,11 +2217,11 @@
       },
       {
         "id": "b",
-        "text": "ganância"
+        "text": "verdade"
       },
       {
         "id": "c",
-        "text": "dúvida"
+        "text": "ganância"
       }
     ],
     "correctOptionId": "a",
@@ -2229,7 +2229,7 @@
     "evidenceSpan": "mistério da piedade",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
-      "b": "Não.",
+      "b": "Sem dúvida é o modo da frase; 3:16 diz que grande é o mistério da piedade.",
       "c": "Não."
     },
     "hint": "O termo.",
@@ -2265,11 +2265,11 @@
       },
       {
         "id": "b",
-        "text": "Sem encarnação"
+        "text": "Verbo com aparência de carne"
       },
       {
         "id": "c",
-        "text": "Glória negada"
+        "text": "Glória que ninguém viu"
       }
     ],
     "correctOptionId": "a",
@@ -2277,8 +2277,8 @@
     "evidenceSpan": "manifestado na carne",
     "feedbackCorrect": "Carne.",
     "feedbackWrong": {
-      "b": "Há manifesto.",
-      "c": "Há glória."
+      "b": "Não é \"Verbo com aparência de carne\". O versículo diz \"Manifestado na carne\".",
+      "c": "Não é \"Glória que ninguém viu\". O versículo diz \"Manifestado na carne\"."
     },
     "hint": "Compare como o Verbo aparece entre nós.",
     "learningObjective": "Ligar.",
@@ -2377,11 +2377,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Alimentos são sempre maus"
+        "text": "A criação pede recusa"
       },
       {
         "id": "b",
-        "text": "Nada é bom"
+        "text": "Casamento é proibido por Deus"
       },
       {
         "id": "c",
@@ -2389,7 +2389,7 @@
       },
       {
         "id": "d",
-        "text": "Casamento é proibido por Deus"
+        "text": "Alimentos são sempre maus"
       }
     ],
     "correctOptionId": "c",
@@ -2397,9 +2397,9 @@
     "evidenceSpan": "tudo o que Deus criou é bom",
     "feedbackCorrect": "Criação boa.",
     "feedbackWrong": {
-      "a": "Com graças.",
-      "b": "É bom.",
-      "d": "Proibição é falsa."
+      "a": "4:4 diz que tudo o que Deus criou é bom, se recebido com ações de graças.",
+      "b": "Proibição é falsa.",
+      "d": "Com graças."
     },
     "hint": "Leia.",
     "learningObjective": "Observar.",
@@ -2471,11 +2471,11 @@
       },
       {
         "id": "b",
-        "text": "morto"
+        "text": "firme"
       },
       {
         "id": "c",
-        "text": "distante"
+        "text": "alheio"
       }
     ],
     "correctOptionId": "a",
@@ -2483,8 +2483,8 @@
     "evidenceSpan": "esperança no Deus vivo",
     "feedbackCorrect": "Vivo.",
     "feedbackWrong": {
-      "b": "Não.",
-      "c": "Não."
+      "b": "4:10 põe a esperança no Deus vivo, Salvador de todos, especialmente dos fiéis.",
+      "c": "O texto chama Deus de vivo, não de alheio aos homens."
     },
     "hint": "Qual Deus.",
     "learningObjective": "Lembrar.",
@@ -2515,11 +2515,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o corpo importa"
+        "text": "Piedade sem proveito"
       },
       {
         "id": "b",
-        "text": "Sem promessa"
+        "text": "Exercício físico vale mais"
       },
       {
         "id": "c",
@@ -2531,8 +2531,8 @@
     "evidenceSpan": "a piedade é proveitosa em todas as coisas",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
-      "a": "Pouco valor.",
-      "b": "Há promessa."
+      "a": "Não é \"Piedade sem proveito\". O versículo diz \"Piedade proveitosa\".",
+      "b": "Não é \"Exercício físico vale mais\". O versículo diz \"Piedade proveitosa\"."
     },
     "hint": "O contraste.",
     "learningObjective": "Ligar.",
@@ -2630,7 +2630,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só treinar o corpo"
+        "text": "O treino ocupa o lugar da piedade"
       },
       {
         "id": "b",
@@ -2650,7 +2650,7 @@
     "evidenceSpan": "exercita-te pessoalmente na piedade",
     "feedbackCorrect": "Fábulas fora; piedade dentro.",
     "feedbackWrong": {
-      "a": "Pouco valor.",
+      "a": "4:8 dá pouco valor ao exercício físico e chama a piedade de proveitosa.",
       "c": "Rejeita.",
       "d": "Há exercício."
     },
@@ -2726,11 +2726,11 @@
       },
       {
         "id": "b",
-        "text": "opcional"
+        "text": "difícil"
       },
       {
         "id": "c",
-        "text": "inútil"
+        "text": "breve"
       }
     ],
     "correctOptionId": "a",
@@ -2738,8 +2738,8 @@
     "evidenceSpan": "mas a piedade é proveitosa em todas as coisas",
     "feedbackCorrect": "A piedade é proveitosa em todas as coisas.",
     "feedbackWrong": {
-      "b": "O contraste com o exercício físico mostra o valor da piedade.",
-      "c": "O texto diz o contrário."
+      "b": "Não é \"difícil\". O versículo diz \"proveitosa\".",
+      "c": "4:8 contrapõe o pouco valor do exercício à piedade proveitosa em tudo."
     },
     "hint": "Toque o adjetivo da piedade.",
     "learningObjective": "Lembrar.",
@@ -2770,7 +2770,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só riqueza"
+        "text": "O ganho mede a piedade"
       },
       {
         "id": "b",
@@ -2778,7 +2778,7 @@
       },
       {
         "id": "c",
-        "text": "Piedade inútil"
+        "text": "Exercício físico vale mais"
       }
     ],
     "correctOptionId": "b",
@@ -2786,8 +2786,8 @@
     "evidenceSpan": "a piedade é proveitosa em todas as coisas",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
-      "a": "Há contentamento depois.",
-      "c": "É proveitosa."
+      "a": "6:6 põe o grande ganho na piedade com contentamento.",
+      "c": "Não é \"Exercício físico vale mais\". O versículo diz \"Piedade proveitosa\"."
     },
     "hint": "Compare o valor da piedade nos dois versos.",
     "learningObjective": "Relacionar.",
@@ -2886,15 +2886,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Fábulas bastam"
+        "text": "A esperança fica no passado"
       },
       {
         "id": "b",
-        "text": "Sem esperança"
+        "text": "Proibir casamento é o centro"
       },
       {
         "id": "c",
-        "text": "Proibir casamento é o centro"
+        "text": "Fábulas bastam"
       },
       {
         "id": "d",
@@ -2906,9 +2906,9 @@
     "evidenceSpan": "traz a promessa da vida que agora é e da que há de ser",
     "feedbackCorrect": "Piedade promissora.",
     "feedbackWrong": {
-      "a": "Rejeitar.",
-      "b": "Há esperança.",
-      "c": "É falso."
+      "a": "4:10 põe a esperança no Deus vivo; 4:8 traz a promessa da vida.",
+      "b": "É falso.",
+      "c": "Rejeitar."
     },
     "hint": "Note a promessa que a piedade carrega.",
     "learningObjective": "Escolher.",
@@ -2977,11 +2977,11 @@
     "options": [
       {
         "id": "a",
-        "text": "perda"
+        "text": "notícia"
       },
       {
         "id": "b",
-        "text": "dúvida"
+        "text": "alvo"
       },
       {
         "id": "c",
@@ -2993,8 +2993,8 @@
     "evidenceSpan": "traz a promessa da vida",
     "feedbackCorrect": "Promessa.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "a": "4:8 diz que a piedade traz a promessa da vida presente e da futura.",
+      "b": "O que a piedade traz em 4:8 é a promessa da vida, não um alvo solto."
     },
     "hint": "O que traz.",
     "learningObjective": "Lembrar.",
@@ -3025,7 +3025,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Criação má"
+        "text": "Alimento proibido por Deus"
       },
       {
         "id": "b",
@@ -3033,7 +3033,7 @@
       },
       {
         "id": "c",
-        "text": "Sem graças"
+        "text": "Criação manchada desde o início"
       }
     ],
     "correctOptionId": "b",
@@ -3041,8 +3041,8 @@
     "evidenceSpan": "tudo o que Deus criou é bom",
     "feedbackCorrect": "Criação boa.",
     "feedbackWrong": {
-      "a": "É bom.",
-      "c": "Há graças."
+      "a": "Não é \"Alimento proibido por Deus\". O versículo diz \"Criação boa\".",
+      "c": "Não é \"Criação manchada desde o início\". O versículo diz \"Criação boa\"."
     },
     "hint": "Compare o juízo de Deus sobre o que criou.",
     "learningObjective": "Ligar.",
@@ -3231,11 +3231,11 @@
     "options": [
       {
         "id": "a",
-        "text": "fuga"
+        "text": "autoridade"
       },
       {
         "id": "b",
-        "text": "ódio"
+        "text": "severidade"
       },
       {
         "id": "c",
@@ -3247,8 +3247,8 @@
     "evidenceSpan": "exercer piedade para com a própria casa",
     "feedbackCorrect": "Piedade.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "a": "Não é \"autoridade\". O versículo diz \"piedade\".",
+      "b": "Não é \"severidade\". O versículo diz \"piedade\"."
     },
     "hint": "O exercício.",
     "learningObjective": "Lembrar.",
@@ -3279,11 +3279,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fé sem cuidado"
+        "text": "Fé que dispensa a família"
       },
       {
         "id": "b",
-        "text": "Abandonar a casa"
+        "text": "Cuidar dos de fora primeiro"
       },
       {
         "id": "c",
@@ -3295,8 +3295,8 @@
     "evidenceSpan": "negou a fé e é pior do que um infiel",
     "feedbackCorrect": "Cuidado e fé.",
     "feedbackWrong": {
-      "a": "Há ligação.",
-      "b": "Há cuidar."
+      "a": "Não é \"Fé que dispensa a família\". O versículo diz \"Cuidar ou negar a fé\".",
+      "b": "Não é \"Cuidar dos de fora primeiro\". O versículo diz \"Cuidar ou negar a fé\"."
     },
     "hint": "O resultado.",
     "learningObjective": "Ligar.",
@@ -3394,7 +3394,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Severidade com idosos"
+        "text": "O cuidado começa nos estranhos"
       },
       {
         "id": "b",
@@ -3402,7 +3402,7 @@
       },
       {
         "id": "c",
-        "text": "Só cuidar de estranhos"
+        "text": "Severidade com idosos"
       },
       {
         "id": "d",
@@ -3414,9 +3414,9 @@
     "evidenceSpan": "negou a fé e é pior do que um infiel",
     "feedbackCorrect": "Casa e fé.",
     "feedbackWrong": {
-      "a": "Há exortação.",
+      "a": "5:8 fala da própria casa; quem não cuida dos seus negou a fé.",
       "b": "Há ligação.",
-      "c": "Há própria casa."
+      "c": "Há exortação."
     },
     "hint": "Note quem nega a fé ao largar a casa.",
     "learningObjective": "Relacionar.",
@@ -3486,7 +3486,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ainda"
+        "text": "embora"
       },
       {
         "id": "b",
@@ -3502,7 +3502,7 @@
     "evidenceSpan": "mas exorte-os como a pais",
     "feedbackCorrect": "Mas.",
     "feedbackWrong": {
-      "a": "Não.",
+      "a": "5:1 contrapõe a severidade com os mais velhos à exortação como a pais.",
       "b": "Não."
     },
     "hint": "Contraste.",
@@ -3534,11 +3534,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ignorar viúvas"
+        "text": "Cuidar de quem tem família"
       },
       {
         "id": "b",
-        "text": "Sem religião"
+        "text": "Viúvas sustentadas pelo templo"
       },
       {
         "id": "c",
@@ -3550,8 +3550,8 @@
     "evidenceSpan": "Honre as viúvas que de fato são viúvas",
     "feedbackCorrect": "Viúvas.",
     "feedbackWrong": {
-      "a": "Há honra.",
-      "b": "Há piedade."
+      "a": "Não é \"Cuidar de quem tem família\". O versículo diz \"Cuidar de viúvas\".",
+      "b": "Não é \"Viúvas sustentadas pelo templo\". O versículo diz \"Cuidar de viúvas\"."
     },
     "hint": "Compare o trato com viúvas nos dois textos.",
     "learningObjective": "Relacionar.",
@@ -3746,11 +3746,11 @@
       },
       {
         "id": "b",
-        "text": "casa"
+        "text": "mansidão"
       },
       {
         "id": "c",
-        "text": "lei"
+        "text": "obediência"
       }
     ],
     "correctOptionId": "a",
@@ -3758,8 +3758,8 @@
     "evidenceSpan": "negou a fé",
     "feedbackCorrect": "Fé.",
     "feedbackWrong": {
-      "b": "Quem cuidar.",
-      "c": "Não."
+      "b": "5:8 chama de negação da fé o não cuidar dos seus e da própria casa.",
+      "c": "5:4 fala em piedade na própria casa; 5:8 diz que não cuidar é negar a fé."
     },
     "hint": "O termo.",
     "learningObjective": "Lembrar.",
@@ -3790,11 +3790,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Abandonar pais"
+        "text": "Honrar com palavras, sem sustento"
       },
       {
         "id": "b",
-        "text": "Sem cuidado"
+        "text": "Os pais honram os filhos"
       },
       {
         "id": "c",
@@ -3806,8 +3806,8 @@
     "evidenceSpan": "especialmente dos que pertencem à sua própria casa",
     "feedbackCorrect": "Casa.",
     "feedbackWrong": {
-      "a": "Há cuidar.",
-      "b": "Há cuidado."
+      "a": "Não é \"Honrar com palavras, sem sustento\". O versículo diz \"Honrar a família\".",
+      "b": "Efésios 6:2 manda honrar pai e mãe; 5:8 manda cuidar dos seus."
     },
     "hint": "Compare o dever para com os da casa.",
     "learningObjective": "Ligar.",
@@ -4004,7 +4004,7 @@
       },
       {
         "id": "c",
-        "text": "ruína"
+        "text": "humildade"
       }
     ],
     "correctOptionId": "b",
@@ -4013,7 +4013,7 @@
     "feedbackCorrect": "Justiça.",
     "feedbackWrong": {
       "a": "Fugir.",
-      "c": "Do desejo."
+      "c": "Não é \"humildade\". O versículo diz \"justiça\"."
     },
     "hint": "O que perseguir.",
     "learningObjective": "Lembrar.",
@@ -4048,11 +4048,11 @@
       },
       {
         "id": "b",
-        "text": "Sem ganho"
+        "text": "Ganho que pede mais bens"
       },
       {
         "id": "c",
-        "text": "Só enriquecer"
+        "text": "Riqueza unida à piedade"
       }
     ],
     "correctOptionId": "a",
@@ -4060,8 +4060,8 @@
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Ganho.",
     "feedbackWrong": {
-      "b": "Há ganho.",
-      "c": "É o contraste."
+      "b": "6:6 põe o grande ganho na piedade unida ao contentamento.",
+      "c": "6:5 trata a piedade como lucro; 6:6 a une ao contentamento."
     },
     "hint": "A definição.",
     "learningObjective": "Ligar.",
@@ -4251,7 +4251,7 @@
     "options": [
       {
         "id": "a",
-        "text": "foge"
+        "text": "rejeita"
       },
       {
         "id": "b",
@@ -4267,7 +4267,7 @@
     "evidenceSpan": "antes, persegue a justiça",
     "feedbackCorrect": "Depois de fugir, o homem de Deus persegue a justiça.",
     "feedbackWrong": {
-      "a": "Foge é o primeiro verbo; o complemento é outro.",
+      "a": "6:11 começa com foge dessas coisas; o verbo da lacuna é persegue a justiça.",
       "b": "O texto manda perseguir, não esquecer."
     },
     "hint": "Toque o verbo positivo após o contraste.",
@@ -4307,7 +4307,7 @@
       },
       {
         "id": "c",
-        "text": "Sem piedade"
+        "text": "Ter mais traz contentamento"
       }
     ],
     "correctOptionId": "a",
@@ -4316,7 +4316,7 @@
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
       "b": "É o oposto.",
-      "c": "Há piedade."
+      "c": "Não é \"Ter mais traz contentamento\". O versículo diz \"Contentamento\"."
     },
     "hint": "Compare o que basta nos dois textos.",
     "learningObjective": "Relacionar.",
@@ -4415,7 +4415,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem confissão"
+        "text": "O dinheiro é a raiz da piedade"
       },
       {
         "id": "b",
@@ -4435,7 +4435,7 @@
     "evidenceSpan": "foge dessas coisas; antes, persegue a justiça",
     "feedbackCorrect": "Fuga e luta.",
     "feedbackWrong": {
-      "a": "Há confissão.",
+      "a": "Não é \"O dinheiro é a raiz da piedade\". O versículo diz \"Fugir do amor ao dinheiro e lutar a boa luta\".",
       "b": "É o perigo.",
       "c": "Há perseguir."
     },
@@ -4511,11 +4511,11 @@
       },
       {
         "id": "b",
-        "text": "orgulho"
+        "text": "dinheiro"
       },
       {
         "id": "c",
-        "text": "ódio"
+        "text": "acúmulo"
       }
     ],
     "correctOptionId": "a",
@@ -4523,8 +4523,8 @@
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
-      "b": "Não.",
-      "c": "Não."
+      "b": "6:10 chama o amor ao dinheiro de raiz de males; 6:6 une piedade e contentamento.",
+      "c": "O grande ganho de 6:6 é a piedade com contentamento, não acumular."
     },
     "hint": "O parceiro.",
     "learningObjective": "Lembrar.",
@@ -4559,11 +4559,11 @@
       },
       {
         "id": "b",
-        "text": "Luta abandonada"
+        "text": "Fé guardada sem luta"
       },
       {
         "id": "c",
-        "text": "Sem fé"
+        "text": "Luta pelo prêmio terreno"
       }
     ],
     "correctOptionId": "a",
@@ -4571,8 +4571,8 @@
     "evidenceSpan": "Luta o bom combate da fé",
     "feedbackCorrect": "Boa luta.",
     "feedbackWrong": {
-      "b": "Há luta.",
-      "c": "Há fé."
+      "b": "Não é \"Fé guardada sem luta\". O versículo diz \"Boa luta da fé\".",
+      "c": "Não é \"Luta pelo prêmio terreno\". O versículo diz \"Boa luta da fé\"."
     },
     "hint": "Compare o combate nos dois textos.",
     "learningObjective": "Ligar.",
@@ -4671,15 +4671,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem casa"
+        "text": "Escola de filósofos"
       },
       {
         "id": "b",
-        "text": "Sem Deus vivo"
+        "text": "Templo de pedra"
       },
       {
         "id": "c",
-        "text": "Prédio sem verdade"
+        "text": "Casa do sumo sacerdote"
       },
       {
         "id": "d",
@@ -4691,9 +4691,9 @@
     "evidenceSpan": "coluna e sustentáculo da verdade",
     "feedbackCorrect": "Coluna.",
     "feedbackWrong": {
-      "a": "Há casa.",
-      "b": "Há Deus vivo.",
-      "c": "Há verdade."
+      "a": "Não é \"Escola de filósofos\". O versículo diz \"Coluna da verdade\".",
+      "b": "Não é \"Templo de pedra\". O versículo diz \"Coluna da verdade\".",
+      "c": "Não é \"Casa do sumo sacerdote\". O versículo diz \"Coluna da verdade\"."
     },
     "hint": "Leia.",
     "learningObjective": "Observar.",
@@ -4761,7 +4761,7 @@
     "options": [
       {
         "id": "a",
-        "text": "juiz"
+        "text": "ofício"
       },
       {
         "id": "b",
@@ -4769,7 +4769,7 @@
       },
       {
         "id": "c",
-        "text": "acusador"
+        "text": "marco"
       }
     ],
     "correctOptionId": "b",
@@ -4777,8 +4777,8 @@
     "evidenceSpan": "como resgate por todos",
     "feedbackCorrect": "Resgate.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "2:6 diz que ele se entregou como resgate por todos.",
+      "c": "A lacuna de 2:6 é resgate, o que ele se entregou para ser por todos."
     },
     "hint": "O papel.",
     "learningObjective": "Lembrar.",
@@ -4804,16 +4804,16 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "A igreja vive da graça que salva pecadores."
+      "text": "Paulo resume o evangelho numa só frase para o seu jovem colaborador."
     },
     "options": [
       {
         "id": "a",
-        "text": "Salvar só justos"
+        "text": "Julgar os pecadores"
       },
       {
         "id": "b",
-        "text": "Sem graça"
+        "text": "Salvar os justos"
       },
       {
         "id": "c",
@@ -4825,8 +4825,8 @@
     "evidenceSpan": "para salvar os pecadores",
     "feedbackCorrect": "Salvação.",
     "feedbackWrong": {
-      "a": "É pecadores.",
-      "b": "Há graça."
+      "a": "Não é \"Julgar os pecadores\". O versículo diz \"Salvar pecadores\".",
+      "b": "Não é \"Salvar os justos\". O versículo diz \"Salvar pecadores\"."
     },
     "hint": "O propósito.",
     "learningObjective": "Ligar.",
@@ -5012,15 +5012,15 @@
       },
       {
         "id": "b",
-        "text": "Sem mediador"
+        "text": "A verdade fica fora da igreja"
       },
       {
         "id": "c",
-        "text": "Sem igreja"
+        "text": "A graça vem pela lei"
       },
       {
         "id": "d",
-        "text": "Sem oração"
+        "text": "Há muitos mediadores"
       }
     ],
     "correctOptionId": "a",
@@ -5028,9 +5028,9 @@
     "evidenceSpan": "súplicas, orações, intercessões e ações de graças por todos os homens",
     "feedbackCorrect": "Graça e missão.",
     "feedbackWrong": {
-      "b": "Há mediador.",
-      "c": "Há igreja.",
-      "d": "Há oração."
+      "b": "Não é \"A verdade fica fora da igreja\". O versículo diz \"Tudo unido\".",
+      "c": "Não é \"A graça vem pela lei\". O versículo diz \"Tudo unido\".",
+      "d": "Não é \"Há muitos mediadores\". O versículo diz \"Tudo unido\"."
     },
     "hint": "Note o laço que une graça e oração à verdade.",
     "learningObjective": "Relacionar.",
@@ -5100,7 +5100,7 @@
     "options": [
       {
         "id": "a",
-        "text": "contra"
+        "text": "já"
       },
       {
         "id": "b",
@@ -5108,7 +5108,7 @@
       },
       {
         "id": "c",
-        "text": "sem"
+        "text": "posto"
       }
     ],
     "correctOptionId": "b",
@@ -5116,8 +5116,8 @@
     "evidenceSpan": "para que tenhamos uma vida tranquila e serena",
     "feedbackCorrect": "Para.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "2:2 ora pelas autoridades para que tenhamos uma vida tranquila.",
+      "c": "O para que de 2:2 dá o propósito: vida tranquila e serena, com piedade."
     },
     "hint": "Finalidade.",
     "learningObjective": "Lembrar.",
@@ -5156,7 +5156,7 @@
       },
       {
         "id": "c",
-        "text": "Sem Cristo"
+        "text": "Muitos mediadores entre Deus e homens"
       }
     ],
     "correctOptionId": "b",
@@ -5165,7 +5165,7 @@
     "feedbackCorrect": "Mediador.",
     "feedbackWrong": {
       "a": "É um só.",
-      "c": "Há Cristo."
+      "c": "Não é \"Muitos mediadores entre Deus e homens\". O versículo diz \"Cristo mediador\"."
     },
     "hint": "Compare quem se põe entre Deus e a humanidade.",
     "learningObjective": "Relacionar.",
@@ -5354,15 +5354,15 @@
       },
       {
         "id": "b",
-        "text": "Muitos mediadores"
+        "text": "A igreja sustenta a si mesma"
       },
       {
         "id": "c",
-        "text": "Sem coluna"
+        "text": "Muitos mediadores"
       },
       {
         "id": "d",
-        "text": "Sem pecadores salvos"
+        "text": "O pior pecador fica sem perdão"
       }
     ],
     "correctOptionId": "a",
@@ -5370,9 +5370,9 @@
     "evidenceSpan": "para salvar os pecadores",
     "feedbackCorrect": "Graça e verdade.",
     "feedbackWrong": {
-      "b": "Um só.",
-      "c": "Há coluna.",
-      "d": "Há salvação."
+      "b": "Não é \"A igreja sustenta a si mesma\". O versículo diz \"A graça ora e guarda\".",
+      "c": "Um só.",
+      "d": "Não é \"O pior pecador fica sem perdão\". O versículo diz \"A graça ora e guarda\"."
     },
     "hint": "Repare na graça que sustenta a oração da igreja.",
     "learningObjective": "Escolher.",
@@ -5442,7 +5442,7 @@
     "options": [
       {
         "id": "a",
-        "text": "anjo"
+        "text": "blasfemo"
       },
       {
         "id": "b",
@@ -5450,7 +5450,7 @@
       },
       {
         "id": "c",
-        "text": "justo"
+        "text": "modelo"
       }
     ],
     "correctOptionId": "b",
@@ -5458,8 +5458,8 @@
     "evidenceSpan": "eu sou o principal",
     "feedbackCorrect": "Principal.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "1:13 lembra que ele foi blasfemo; 1:15 diz: dos quais eu sou o principal.",
+      "c": "O modelo está em 1:16; 1:15 diz que ele é o principal dos pecadores."
     },
     "hint": "A posição.",
     "learningObjective": "Lembrar.",
@@ -5494,11 +5494,11 @@
       },
       {
         "id": "b",
-        "text": "Sem encarnação"
+        "text": "Verbo com aparência de carne"
       },
       {
         "id": "c",
-        "text": "Glória negada"
+        "text": "Glória que ninguém viu"
       }
     ],
     "correctOptionId": "a",
@@ -5506,8 +5506,8 @@
     "evidenceSpan": "manifestado na carne",
     "feedbackCorrect": "Carne.",
     "feedbackWrong": {
-      "b": "Há manifesto.",
-      "c": "Há glória."
+      "b": "Não é \"Verbo com aparência de carne\". O versículo diz \"Manifestado na carne\".",
+      "c": "Não é \"Glória que ninguém viu\". O versículo diz \"Manifestado na carne\"."
     },
     "hint": "Compare a carne em que o Verbo aparece.",
     "learningObjective": "Ligar.",
@@ -5692,11 +5692,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só enriquecer"
+        "text": "Riqueza com piedade"
       },
       {
         "id": "b",
-        "text": "Abandonar a fé"
+        "text": "Amor ao dinheiro"
       },
       {
         "id": "c",
@@ -5704,7 +5704,7 @@
       },
       {
         "id": "d",
-        "text": "Amor ao dinheiro"
+        "text": "O lucro mede a piedade"
       }
     ],
     "correctOptionId": "c",
@@ -5712,9 +5712,9 @@
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
-      "a": "É o contraste.",
-      "b": "Há luta.",
-      "d": "É a raiz."
+      "a": "Não é \"Riqueza com piedade\". O versículo diz \"Piedade contente\".",
+      "b": "É a raiz.",
+      "d": "6:9–10 mostram o perigo de querer enriquecer; 6:6 põe o ganho na piedade."
     },
     "hint": "Leia.",
     "learningObjective": "Observar.",
@@ -5825,12 +5825,12 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "O verdadeiro ganho é piedade com contentamento."
+      "text": "Paulo instrui Timóteo sobre o que realmente importa na vida cristã."
     },
     "options": [
       {
         "id": "a",
-        "text": "Só enriquecer"
+        "text": "Piedade como meio de lucro"
       },
       {
         "id": "b",
@@ -5838,7 +5838,7 @@
       },
       {
         "id": "c",
-        "text": "Sem ganho"
+        "text": "Contentamento que enriquece"
       }
     ],
     "correctOptionId": "b",
@@ -5846,8 +5846,8 @@
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Ganho.",
     "feedbackWrong": {
-      "a": "Contraste.",
-      "c": "Há ganho."
+      "a": "6:5 trata a piedade como meio de lucro; 6:6 a une ao contentamento.",
+      "c": "6:6 não faz do contentamento um caminho para enriquecer."
     },
     "hint": "A definição.",
     "learningObjective": "Ligar.",
@@ -6033,7 +6033,7 @@
       },
       {
         "id": "b",
-        "text": "Sem luta da fé"
+        "text": "Piedade serve de lucro"
       },
       {
         "id": "c",
@@ -6050,7 +6050,7 @@
     "feedbackCorrect": "Cuidado e fé.",
     "feedbackWrong": {
       "a": "Há contentamento.",
-      "b": "Há luta.",
+      "b": "Não é \"Piedade serve de lucro\". O versículo diz \"Casa piedosa e contente\".",
       "c": "Há cuidar."
     },
     "hint": "Repare em quem descuida dos seus e fica pior que infiel.",
@@ -6121,7 +6121,7 @@
     "options": [
       {
         "id": "a",
-        "text": "nunca"
+        "text": "depois"
       },
       {
         "id": "b",
@@ -6129,7 +6129,7 @@
       },
       {
         "id": "c",
-        "text": "talvez"
+        "text": "junto"
       }
     ],
     "correctOptionId": "b",
@@ -6137,8 +6137,8 @@
     "evidenceSpan": "antes, persegue a justiça",
     "feedbackCorrect": "Antes.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "6:11 diz: foge dessas coisas; antes, persegue a justiça e a piedade.",
+      "c": "O antes de 6:11 marca a virada do fugir para o perseguir."
     },
     "hint": "Contraste.",
     "learningObjective": "Lembrar.",
@@ -6169,11 +6169,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Avareza"
+        "text": "Lucro rápido"
       },
       {
         "id": "b",
-        "text": "Sem piedade"
+        "text": "Ter mais traz contentamento"
       },
       {
         "id": "c",
@@ -6185,8 +6185,8 @@
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
-      "a": "Oposto.",
-      "b": "Há piedade."
+      "a": "Não é \"Lucro rápido\". O versículo diz \"Contentamento\".",
+      "b": "Não é \"Ter mais traz contentamento\". O versículo diz \"Contentamento\"."
     },
     "hint": "Compare o que dispensa a avareza nos dois.",
     "learningObjective": "Relacionar.",
@@ -6371,7 +6371,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só enriquecer"
+        "text": "O acúmulo é o grande ganho"
       },
       {
         "id": "b",
@@ -6391,7 +6391,7 @@
     "evidenceSpan": "a piedade é proveitosa em todas as coisas",
     "feedbackCorrect": "Piedade integral.",
     "feedbackWrong": {
-      "a": "É o perigo.",
+      "a": "6:6 diz que o grande ganho é a piedade unida ao contentamento.",
       "b": "Há cuidar.",
       "c": "Rejeitar."
     },
@@ -6463,11 +6463,11 @@
     "options": [
       {
         "id": "a",
-        "text": "orgulho"
+        "text": "lucro"
       },
       {
         "id": "b",
-        "text": "ódio"
+        "text": "favor"
       },
       {
         "id": "c",
@@ -6479,8 +6479,8 @@
     "evidenceSpan": "piedade unida ao contentamento",
     "feedbackCorrect": "Contentamento.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "a": "6:6 une a piedade ao contentamento; o lucro é o engano de 6:5.",
+      "b": "O ganho de 6:6 está na piedade com contentamento, não num favor."
     },
     "hint": "O parceiro.",
     "learningObjective": "Lembrar.",
@@ -6511,7 +6511,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sem fé"
+        "text": "Luta pelo prêmio terreno"
       },
       {
         "id": "b",
@@ -6519,7 +6519,7 @@
       },
       {
         "id": "c",
-        "text": "Luta abandonada"
+        "text": "Fé guardada sem luta"
       }
     ],
     "correctOptionId": "b",
@@ -6527,8 +6527,8 @@
     "evidenceSpan": "Luta o bom combate da fé",
     "feedbackCorrect": "Boa luta.",
     "feedbackWrong": {
-      "a": "Há fé.",
-      "c": "Há luta."
+      "a": "Não é \"Luta pelo prêmio terreno\". O versículo diz \"Boa luta da fé\".",
+      "c": "Não é \"Fé guardada sem luta\". O versículo diz \"Boa luta da fé\"."
     },
     "hint": "Compare o combate que cada texto afirma.",
     "learningObjective": "Ligar.",

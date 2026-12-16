@@ -327,7 +327,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cidade"
+          "text": "família"
         },
         {
           "id": "b",
@@ -335,7 +335,7 @@
         },
         {
           "id": "c",
-          "text": "arca"
+          "text": "cidade"
         }
       ],
       "correctOptionId": "b",
@@ -343,8 +343,8 @@
       "evidenceSpan": "que hoje falta uma tribo",
       "feedbackCorrect": "Tribo.",
       "feedbackWrong": {
-        "a": "Não é cidade.",
-        "c": "Não é arca."
+        "a": "O lamento é que falta uma tribo em Israel.",
+        "c": "Não é cidade."
       },
       "hint": "Note o que hoje está em falta.",
       "learningObjective": "Lembrar tribo.",
@@ -370,16 +370,16 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Israel se compadece de Benjamim após o juramento."
+        "text": "Depois da guerra contra Benjamim, o povo se reúne em Betel e chora."
       },
       "options": [
         {
           "id": "a",
-          "text": "Sem lamento"
+          "text": "O juramento já foi anulado"
         },
         {
           "id": "b",
-          "text": "Ódio sem fim"
+          "text": "A tribo permanece inteira"
         },
         {
           "id": "c",
@@ -391,8 +391,8 @@
       "evidenceSpan": "se compadeceram de seu irmão Benjamim",
       "feedbackCorrect": "Compadecimento.",
       "feedbackWrong": {
-        "a": "Há lamento.",
-        "b": "Há compadecimento."
+        "a": "O juramento ainda os impede de dar as filhas.",
+        "b": "Eles dizem que uma tribo foi eliminada."
       },
       "hint": "Note o lamento pelo irmão eliminado.",
       "learningObjective": "Ligar lamento e compadecimento.",
@@ -589,7 +589,7 @@
         },
         {
           "id": "c",
-          "text": "templo"
+          "text": "decreto"
         }
       ],
       "correctOptionId": "a",
@@ -598,7 +598,7 @@
       "feedbackCorrect": "Juramento.",
       "feedbackWrong": {
         "b": "Não é banquete.",
-        "c": "Não é templo."
+        "c": "Em Mispá fizeram um juramento, não um decreto."
       },
       "hint": "Note o que fizeram em Mispá.",
       "learningObjective": "Lembrar juramento.",

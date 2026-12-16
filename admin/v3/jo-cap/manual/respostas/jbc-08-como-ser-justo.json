@@ -84,13 +84,13 @@
    "options": [
     { "id": "a", "text": "Nem uma de mil" },
     { "id": "b", "text": "Todas as mil" },
-    { "id": "c", "text": "Apenas as fáceis" },
+    { "id": "c", "text": "Umas vinte respostas" },
     { "id": "d", "text": "As que os amigos ensinam" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "não conseguirá responder a uma de mil coisas",
    "feedbackCorrect": "O descompasso é total: nem uma de mil.",
-   "feedbackWrong": { "b": "O texto diz o contrário.", "c": "Não há distinção de fáceis.", "d": "Não há amigos neste versículo." },
+   "feedbackWrong": { "b": "O texto diz o contrário.", "c": "Jó 9:3 diz que quem discute com Deus não responde a uma de mil coisas.", "d": "Não há amigos neste versículo." },
    "hint": "Note quão pouco se consegue responder.",
    "learningObjective": "Registrar o limite de quem discute com Deus.",
    "evidence": ["Jó 9:3"]
@@ -120,13 +120,13 @@
    "verseRef": "Jó 9:4",
    "options": [
     { "id": "a", "text": "poder" },
-    { "id": "b", "text": "medo" },
-    { "id": "c", "text": "ouro" }
+    { "id": "b", "text": "bondade" },
+    { "id": "c", "text": "ira" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "sábio de coração e grande em poder",
    "feedbackCorrect": "Sabedoria e poder andam juntos na descrição.",
-   "feedbackWrong": { "b": "Não há medo neste atributo.", "c": "O texto fala de poder, não de ouro." },
+   "feedbackWrong": { "b": "Não é \"bondade\". O versículo diz \"poder\".", "c": "Jó 9:4 diz que ele é sábio de coração e grande em poder." },
    "hint": "Fim da primeira frase.",
    "learningObjective": "Lembrar o atributo do poder.",
    "evidence": ["Jó 9:4"]
@@ -140,13 +140,13 @@
    "passageB": { "ref": "Contexto", "text": "Diante do Santo, não há tribunal humano que empate com Deus." },
    "options": [
     { "id": "a", "text": "Justiça humana limitada" },
-    { "id": "b", "text": "Vitória fácil no tribunal" },
+    { "id": "b", "text": "Justiça que vence a Deus" },
     { "id": "c", "text": "Deus como réu" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "como pode o homem ser justo diante de Deus?",
    "feedbackCorrect": "A pergunta já admite o limite humano.",
-   "feedbackWrong": { "b": "Não há vitória fácil neste versículo.", "c": "Jó não coloca Deus no banco dos réus aqui." },
+   "feedbackWrong": { "b": "Não é \"Justiça que vence a Deus\". O versículo diz \"Justiça humana limitada\".", "c": "Jó não coloca Deus no banco dos réus aqui." },
    "hint": "Pense no que a pergunta admite.",
    "learningObjective": "Ligar o versículo ao insight da cena.",
    "evidence": ["Jó 9:2"]
@@ -190,13 +190,13 @@
    "options": [
     { "id": "a", "text": "Deus age; o homem não detém nem vê" },
     { "id": "b", "text": "O homem controla quando Deus passa" },
-    { "id": "c", "text": "Deus só age se o homem o enxergar" },
+    { "id": "c", "text": "Deus age quando o homem o enxerga" },
     { "id": "d", "text": "Jó vê Deus claramente a cada passo" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "Quem poderá impedi-lo?",
    "feedbackCorrect": "Passa sem ser visto; arrebata sem ser impedido.",
-   "feedbackWrong": { "b": "Ninguém impede Deus.", "c": "Ele age mesmo sem ser percebido.", "d": "Jó diz que não o vê." },
+   "feedbackWrong": { "b": "Ninguém impede Deus.", "c": "Jó 9:11 diz que Deus passa e Jó não o vê, e ainda assim ele arrebata a presa.", "d": "Jó diz que não o vê." },
    "hint": "Una 9:11 com a pergunta de 9:12.",
    "learningObjective": "Compreender a relação presença × impotência humana.",
    "evidence": ["Jó 9:11", "Jó 9:12"]
@@ -226,13 +226,13 @@
    "verseRef": "Jó 9:10",
    "options": [
     { "id": "a", "text": "maravilhas" },
-    { "id": "b", "text": "falhas" },
-    { "id": "c", "text": "acaso" }
+    { "id": "b", "text": "riquezas" },
+    { "id": "c", "text": "bênçãos" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "maravilhas que são incontáveis",
    "feedbackCorrect": "\"Maravilhas\" carrega a ação incompreensível de Deus.",
-   "feedbackWrong": { "b": "Não há falhas neste versículo.", "c": "O texto fala de maravilhas, não de acaso." },
+   "feedbackWrong": { "b": "Não é \"riquezas\". O versículo diz \"maravilhas\".", "c": "Não é \"bênçãos\". O versículo diz \"maravilhas\"." },
    "hint": "Segunda metade do versículo.",
    "learningObjective": "Lembrar a palavra que carrega as obras.",
    "evidence": ["Jó 9:10"]
@@ -296,13 +296,13 @@
    "options": [
     { "id": "a", "text": "Diante de Deus não há tribunal humano que empate" },
     { "id": "b", "text": "O homem vence Deus se estudar bastante" },
-    { "id": "c", "text": "Deus só existe quando Jó o enxerga" },
+    { "id": "c", "text": "Deus existe quando Jó o enxerga" },
     { "id": "d", "text": "Discutir com Deus é fácil e seguro" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "Quem se opôs a Ele e encontrou paz?",
    "feedbackCorrect": "Pergunta, poder e passagem apontam para o descompasso.",
-   "feedbackWrong": { "b": "Nem uma de mil respostas.", "c": "Deus passa mesmo sem ser visto.", "d": "Quem se opõe não encontra paz." },
+   "feedbackWrong": { "b": "Nem uma de mil respostas.", "c": "Jó 9:11 afirma que Deus passa diante dele, e ele não o vê nem o percebe.", "d": "Quem se opõe não encontra paz." },
    "hint": "Una 9:2–4 com 9:12.",
    "learningObjective": "Escolher a interpretação sustentável.",
    "evidence": ["Jó 9:2", "Jó 9:4", "Jó 9:12"]
@@ -332,13 +332,13 @@
    "verseRef": "Jó 9:4",
    "options": [
     { "id": "a", "text": "coração" },
-    { "id": "b", "text": "ouro" },
-    { "id": "c", "text": "medo" }
+    { "id": "b", "text": "braço" },
+    { "id": "c", "text": "conselho" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "Ele é sábio de coração e grande em poder",
    "feedbackCorrect": "\"Coração\" carrega a sabedoria profunda de Deus.",
-   "feedbackWrong": { "b": "Não há ouro neste atributo.", "c": "O texto fala de coração, não de medo." },
+   "feedbackWrong": { "b": "Jó 9:4 chama Deus de sábio de coração, e grande em poder.", "c": "Não é \"conselho\". O versículo diz \"coração\"." },
    "hint": "Depois de \"sábio de\".",
    "learningObjective": "Lembrar o termo que carrega a sabedoria divina.",
    "evidence": ["Jó 9:4"]

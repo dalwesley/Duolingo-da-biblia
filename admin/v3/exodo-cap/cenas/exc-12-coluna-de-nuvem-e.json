@@ -326,7 +326,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "tocha"
         },
         {
           "id": "b",
@@ -334,7 +334,7 @@
         },
         {
           "id": "c",
-          "text": "exército"
+          "text": "sombra"
         }
       ],
       "correctOptionId": "b",
@@ -342,8 +342,8 @@
       "evidenceSpan": "Nunca se afastou do povo a nuvem durante o dia",
       "feedbackCorrect": "A nuvem permanece de dia; o fogo, de noite.",
       "feedbackWrong": {
-        "a": "Não é templo.",
-        "c": "Não é exército."
+        "a": "Nunca se afastou do povo a nuvem durante o dia.",
+        "c": "A nuvem não se afastou de dia; a coluna de fogo acompanhava de noite."
       },
       "hint": "Olhe o que permanece enquanto é dia.",
       "learningObjective": "Lembrar a constância da presença.",
@@ -585,11 +585,11 @@
         },
         {
           "id": "b",
-          "text": "lua"
+          "text": "brasas"
         },
         {
           "id": "c",
-          "text": "tochas"
+          "text": "lua"
         }
       ],
       "correctOptionId": "a",
@@ -597,8 +597,8 @@
       "evidenceSpan": "coluna de fogo, para iluminá-los",
       "feedbackCorrect": "À noite, coluna de fogo.",
       "feedbackWrong": {
-        "b": "O texto diz fogo.",
-        "c": "Não são tochas humanas."
+        "b": "À noite, a coluna de fogo é que iluminava o caminho.",
+        "c": "O texto diz fogo."
       },
       "hint": "Coluna de ___.",
       "learningObjective": "Lembrar a luz noturna.",
@@ -633,11 +633,11 @@
         },
         {
           "id": "b",
-          "text": "Construção do muro"
+          "text": "Guia apenas durante o dia"
         },
         {
           "id": "c",
-          "text": "Lista de inimigos"
+          "text": "Luz sem mostrar o caminho"
         }
       ],
       "correctOptionId": "a",
@@ -645,8 +645,8 @@
       "evidenceSpan": "para guiá-los pelo caminho",
       "feedbackCorrect": "Neemias lembra a mesma guia.",
       "feedbackWrong": {
-        "b": "Não é o tema deste elo.",
-        "c": "Não."
+        "b": "A nuvem guia de dia e a coluna de fogo ilumina à noite.",
+        "c": "A nuvem guia pelo caminho; o fogo alumia a marcha."
       },
       "hint": "Como Deus guiava?",
       "learningObjective": "Relacionar Êxodo e Neemias.",
@@ -842,11 +842,11 @@
         },
         {
           "id": "b",
-          "text": "monte"
+          "text": "vale"
         },
         {
           "id": "c",
-          "text": "mar"
+          "text": "atalho"
         }
       ],
       "correctOptionId": "a",
@@ -854,8 +854,8 @@
       "evidenceSpan": "em uma coluna de nuvem",
       "feedbackCorrect": "A nuvem de dia guia pelo caminho.",
       "feedbackWrong": {
-        "b": "O verso não fala de monte aqui.",
-        "c": "A nuvem guia pelo caminho, não pelo mar."
+        "b": "O texto diz: para guiá-los pelo caminho.",
+        "c": "A nuvem os guia pelo caminho, de dia e de noite."
       },
       "hint": "Repare no rumo da guia enquanto é dia.",
       "learningObjective": "Lembrar o termo teológico.",
@@ -886,11 +886,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Construção do altar"
+          "text": "Só Moisés na nuvem"
         },
         {
           "id": "b",
-          "text": "Lista de reis"
+          "text": "Todos fora da nuvem"
         },
         {
           "id": "c",
@@ -902,8 +902,8 @@
       "evidenceSpan": "coluna de nuvem",
       "feedbackCorrect": "Paulo lembra os pais sob a nuvem.",
       "feedbackWrong": {
-        "a": "Não.",
-        "b": "Não."
+        "a": "A nuvem ia à frente de todo o povo, não só de Moisés.",
+        "b": "Os pais estiveram todos sob a nuvem no caminho."
       },
       "hint": "Imagem comum.",
       "learningObjective": "Ligar Êxodo e Paulo.",

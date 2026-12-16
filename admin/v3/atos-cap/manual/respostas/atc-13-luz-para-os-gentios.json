@@ -150,16 +150,16 @@
       "options": [
         { "id": "a", "text": "Alegria" },
         { "id": "b", "text": "Inveja" },
-        { "id": "c", "text": "Sono" },
-        { "id": "d", "text": "Fome" }
+        { "id": "c", "text": "Ira" },
+        { "id": "d", "text": "Dúvida" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "tomaram-se de inveja",
       "feedbackCorrect": "A oposição nasce da inveja diante das multidões.",
       "feedbackWrong": {
         "a": "O texto fala de inveja, não de alegria.",
-        "c": "O texto fala de inveja, não de sono.",
-        "d": "O texto fala de inveja, não de fome."
+        "c": "O que tomou os judeus foi inveja, não ira.",
+        "d": "Ao verem as multidões, os judeus se encheram de inveja, não de dúvida."
       },
       "hint": "Eles blasfemam e se opõem à fala de Paulo.",
       "learningObjective": "Observar o motivo da oposição.",
@@ -190,14 +190,14 @@
       "verseRef": "Atos 13:47",
       "options": [
         { "id": "a", "text": "luz" },
-        { "id": "b", "text": "muro" },
+        { "id": "b", "text": "coluna" },
         { "id": "c", "text": "sombra" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "luz para os gentios",
       "feedbackCorrect": "A missão é ser luz, até os confins da terra.",
       "feedbackWrong": {
-        "b": "O texto fala de luz, não de muro.",
+        "b": "O Senhor os constitui luz para os gentios, não coluna.",
         "c": "O texto fala de luz, não de sombra."
       },
       "hint": "Note o que eles foram feitos para os gentios.",
@@ -210,18 +210,18 @@
       "question": "O que Atos 13:46 comunica que se liga a este contexto?",
       "verseRef": "Atos 13:46",
       "passageA": { "ref": "Atos 13:46" },
-      "passageB": { "ref": "Contexto", "text": "Rejeitada a palavra, Paulo e Barnabé se voltam para os gentios." },
+      "passageB": { "ref": "Contexto", "text": "Em Antioquia da Pisídia, muitos judeus se opõem ao que Paulo e Barnabé dizem." },
       "options": [
         { "id": "a", "text": "Eles abandonam a missão" },
         { "id": "b", "text": "A missão se volta aos gentios" },
-        { "id": "c", "text": "Só Israel ouvirá para sempre" }
+        { "id": "c", "text": "A palavra fica com Israel" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "eis que nos volvemos para os gentios",
       "feedbackCorrect": "A rejeição abre a virada missionária.",
       "feedbackWrong": {
         "a": "Eles não param: mudam o destino do anúncio.",
-        "c": "Eles se voltam explicitamente aos gentios."
+        "c": "Rejeitada a palavra, eles se voltam para os gentios."
       },
       "hint": "Leia a decisão no fim do versículo.",
       "learningObjective": "Ligar Atos 13:46 à virada aos gentios.",
@@ -269,7 +269,7 @@
       "options": [
         { "id": "a", "text": "Fundamenta a virada com a ordem do Senhor" },
         { "id": "b", "text": "Cancela a missão aos gentios" },
-        { "id": "c", "text": "Manda Paulo voltar só a Jerusalém" },
+        { "id": "c", "text": "Manda recolher a missão a Israel" },
         { "id": "d", "text": "Explica que a salvação não tem alcance" }
       ],
       "correctOptionId": "a",
@@ -277,7 +277,7 @@
       "feedbackCorrect": "A virada não é capricho: o Senhor os constituiu luz para os gentios.",
       "feedbackWrong": {
         "b": "13:47 confirma a missão aos gentios.",
-        "c": "O alcance é até os confins da terra.",
+        "c": "A citação fundamenta a virada para os gentios, até os confins.",
         "d": "O texto fala de salvação até os confins."
       },
       "hint": "Veja o \"Porque\" que abre 13:47.",
@@ -309,15 +309,15 @@
       "verseRef": "Atos 13:47",
       "options": [
         { "id": "a", "text": "salvação" },
-        { "id": "b", "text": "ruína" },
-        { "id": "c", "text": "silêncio" }
+        { "id": "b", "text": "força" },
+        { "id": "c", "text": "bênção" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a fim de que sejas salvação até os confins da terra",
       "feedbackCorrect": "O propósito da luz é salvação até os confins.",
       "feedbackWrong": {
-        "b": "O texto fala de salvação, não de ruína.",
-        "c": "O texto fala de salvação, não de silêncio."
+        "b": "Não é \"força\". O versículo diz \"salvação\".",
+        "c": "Não é \"bênção\". O versículo diz \"salvação\"."
       },
       "hint": "Note para que serve essa luz diante dos gentios.",
       "learningObjective": "Lembrar o propósito da missão.",
@@ -332,14 +332,14 @@
       "passageB": { "ref": "Isaías 49:6" },
       "options": [
         { "id": "a", "text": "Luz para os gentios" },
-        { "id": "b", "text": "Fechamento só a Israel" },
+        { "id": "b", "text": "Porta fechada aos gentios" },
         { "id": "c", "text": "Fim de toda missão" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "luz para os gentios",
       "feedbackCorrect": "Paulo cita o encargo: luz e salvação até os confins.",
       "feedbackWrong": {
-        "b": "Os dois textos abrem aos gentios.",
+        "b": "Os dois textos põem a luz e a salvação diante dos gentios.",
         "c": "Os dois textos impulsam a missão, não a encerram."
       },
       "hint": "Compare a imagem da luz nos dois textos.",
@@ -389,7 +389,7 @@
         { "id": "a", "text": "Salvação aos gentios até os confins" },
         { "id": "b", "text": "A oposição encerra toda a pregação" },
         { "id": "c", "text": "Os gentios rejeitam e se entristecem" },
-        { "id": "d", "text": "A palavra fica só dentro da cidade" }
+        { "id": "d", "text": "A palavra para no muro da cidade" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "luz para os gentios, a fim de que sejas salvação até os confins da terra",
@@ -397,7 +397,7 @@
       "feedbackWrong": {
         "b": "Eles falam ousadamente e a palavra se espalha.",
         "c": "Os gentios se regozijam e creem.",
-        "d": "A palavra é divulgada por toda a região."
+        "d": "O Senhor os constitui luz até os confins da terra."
       },
       "hint": "Una 13:47 com a reação de 13:48–49.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -428,15 +428,15 @@
       "verseRef": "Atos 13:46",
       "options": [
         { "id": "a", "text": "gentios" },
-        { "id": "b", "text": "soldados" },
-        { "id": "c", "text": "comerciantes" }
+        { "id": "b", "text": "samaritanos" },
+        { "id": "c", "text": "fariseus" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nos volvemos para os gentios",
       "feedbackCorrect": "O termo carrega a virada da missão.",
       "feedbackWrong": {
-        "b": "O texto diz gentios, não soldados.",
-        "c": "O texto diz gentios, não comerciantes."
+        "b": "A virada é para os gentios, não para os samaritanos.",
+        "c": "Eles se voltam aos gentios, não aos fariseus."
       },
       "hint": "É a última palavra da decisão deles.",
       "learningObjective": "Lembrar o termo teológico da cena.",

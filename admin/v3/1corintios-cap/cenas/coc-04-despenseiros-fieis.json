@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "medo"
+          "text": "testemunho"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "culto"
+          "text": "conselho"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "não julguem nada antes do tempo",
       "feedbackCorrect": "O texto manda não julgar nada antes do tempo, até que venha o Senhor.",
       "feedbackWrong": {
-        "a": "Medo não completa o versículo.",
-        "c": "Culto não está nesta frase."
+        "a": "Não é \"testemunho\". O versículo diz \"tempo\".",
+        "c": "Não é \"conselho\". O versículo diz \"tempo\"."
       },
       "hint": "Veja o substantivo depois de antes do.",
       "learningObjective": "Lembrar o limite temporal do juízo humano.",
@@ -498,15 +498,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Receber autoriza gloriar-se sem gratidão"
-        },
-        {
-          "id": "b",
           "text": "Distinção prova mérito independente de Deus"
         },
         {
+          "id": "b",
+          "text": "A jactância cabe porque o dom já era próprio"
+        },
+        {
           "id": "c",
-          "text": "Só o que não se recebeu pode ser motivo de glória"
+          "text": "Receber de Deus autoriza gloriar-se como mérito"
         },
         {
           "id": "d",
@@ -518,9 +518,9 @@
       "evidenceSpan": "se o recebeste, por que te glorificas, como se não o tivesse recebido?",
       "feedbackCorrect": "O contraste como se corta a glória em cima do que veio de Deus.",
       "feedbackWrong": {
-        "a": "A pergunta de Paulo desafia exatamente essa glória.",
-        "b": "Quem te distingue? aponta para fora do mérito próprio.",
-        "c": "O texto pergunta o que tens que não tenha recebido."
+        "a": "Quem te distingue? aponta para fora do mérito próprio.",
+        "b": "Se o dom foi recebido, não era próprio.",
+        "c": "O texto questiona essa glória; receber não a autoriza."
       },
       "hint": "Leia as três perguntas do versículo.",
       "learningObjective": "Relacionar o receber com o fim da jactância.",
@@ -588,11 +588,11 @@
       "options": [
         {
           "id": "a",
-          "text": "antes"
+          "text": "exceto"
         },
         {
           "id": "b",
-          "text": "nunca"
+          "text": "mesmo"
         },
         {
           "id": "c",
@@ -604,8 +604,8 @@
       "evidenceSpan": "como se não o tivesse recebido",
       "feedbackCorrect": "Como se marca a glória falsa: tratar o recebido como se não fosse dado.",
       "feedbackWrong": {
-        "a": "Antes não está nessa frase.",
-        "b": "Nunca não completa o contraste do texto."
+        "a": "Não é exceto se; o contraste é como se não o tivesse recebido.",
+        "b": "A ponte do texto é como se, não mesmo se."
       },
       "hint": "Veja as duas palavras antes de se não.",
       "learningObjective": "Lembrar a marca do contraste na jactância.",
@@ -841,11 +841,11 @@
       "options": [
         {
           "id": "a",
-          "text": "rico"
+          "text": "justo"
         },
         {
           "id": "b",
-          "text": "famoso"
+          "text": "culpado"
         },
         {
           "id": "c",
@@ -857,8 +857,8 @@
       "evidenceSpan": "seja encontrado fiel",
       "feedbackCorrect": "O termo do critério é fiel.",
       "feedbackWrong": {
-        "a": "Rico não é o critério aqui.",
-        "b": "Famoso não está no texto."
+        "a": "O que se exige é ser encontrado fiel, não justo por si.",
+        "b": "Não se pede culpado; pede-se que seja encontrado fiel."
       },
       "hint": "Veja a última palavra do versículo.",
       "learningObjective": "Lembrar o termo teológico da fidelidade exigida.",

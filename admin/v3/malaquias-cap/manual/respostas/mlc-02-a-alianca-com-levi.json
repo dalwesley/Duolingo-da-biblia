@@ -207,15 +207,15 @@
       "verseRef": "Malaquias 2:6",
       "options": [
         { "id": "a", "text": "verdadeira" },
-        { "id": "b", "text": "injustiça" },
-        { "id": "c", "text": "iniquidade" }
+        { "id": "b", "text": "falsa" },
+        { "id": "c", "text": "alheia" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A verdadeira instrução estava em sua boca",
       "feedbackCorrect": "A verdadeira instrução estava na boca dele; a injustiça não se encontrou nos lábios.",
       "feedbackWrong": {
-        "b": "A injustiça não se encontrou nos lábios; o que estava na boca era a instrução verdadeira.",
-        "c": "Ele afastou muitos da iniquidade; não a tinha na boca."
+        "b": "A boca de Levi tinha instrução verdadeira, não falsa.",
+        "c": "Ele afastou muitos da iniquidade; a instrução na boca era verdadeira."
       },
       "hint": "Leia a primeira frase do versículo.",
       "learningObjective": "Lembrar o que caracterizava a boca de Levi.",
@@ -229,10 +229,10 @@
       "passageA": { "ref": "Malaquias 2:7" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O sacerdote deve guardar e transmitir o conhecimento do Senhor."
+        "text": "O Senhor continua a falar aos sacerdotes de Judá, no livro de Malaquias."
       },
       "options": [
-        { "id": "a", "text": "Sacerdócio só ritual" },
+        { "id": "a", "text": "Sacerdócio de rito vazio" },
         { "id": "b", "text": "Lábios guardam conhecimento" },
         { "id": "c", "text": "Povo ensina o sacerdote" }
       ],
@@ -240,7 +240,7 @@
       "evidenceSpan": "os lábios do sacerdote devem guardar o conhecimento",
       "feedbackCorrect": "Os lábios guardam o conhecimento; da boca se busca a instrução.",
       "feedbackWrong": {
-        "a": "O texto enfatiza conhecimento e instrução, não só ritual.",
+        "a": "Malaquias 2:7 põe o conhecimento nos lábios do sacerdote.",
         "c": "É da boca do sacerdote que se busca a instrução."
       },
       "hint": "Veja o que os lábios devem fazer.",
@@ -332,16 +332,16 @@
       "question": "Em Malaquias 2:9, que expressão introduz o resultado do desvio?",
       "verseRef": "Malaquias 2:9",
       "options": [
-        { "id": "a", "text": "talvez" },
-        { "id": "b", "text": "porém" },
+        { "id": "a", "text": "já" },
+        { "id": "b", "text": "cedo" },
         { "id": "c", "text": "também" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "Por isso, também eu os fiz desprezíveis",
       "feedbackCorrect": "\"Também\" marca a resposta do Senhor: ele os fez desprezíveis.",
       "feedbackWrong": {
-        "a": "Não há dúvida no texto; o Senhor age.",
-        "b": "O marcador aqui é \"Por isso, também\", não \"porém\"."
+        "a": "O marcador do juízo é \"também\", não \"já\".",
+        "b": "O texto diz \"Por isso, também\", não \"cedo\"."
       },
       "hint": "Veja a palavra depois de \"Por isso,\" no início.",
       "learningObjective": "Compreender o marcador do julgamento.",
@@ -356,7 +356,7 @@
       "passageB": { "ref": "Deuteronômio 33:10" },
       "options": [
         { "id": "a", "text": "Ensinar os juízos" },
-        { "id": "b", "text": "Guardar só o templo" },
+        { "id": "b", "text": "Guardar o prédio do templo" },
         { "id": "c", "text": "Silêncio dos lábios" }
       ],
       "correctOptionId": "a",
@@ -364,7 +364,7 @@
       "evidence": ["Malaquias 2:7", "Deuteronômio 33:10"],
       "feedbackCorrect": "Nos dois textos, Levi ensina: juízos, conhecimento e instrução.",
       "feedbackWrong": {
-        "b": "O foco é ensinar, não só cuidar do prédio.",
+        "b": "Deuteronômio 33:10 e Malaquias 2:7 mandam ensinar os juízos.",
         "c": "Os lábios devem guardar e transmitir, não calar."
       },
       "hint": "Compare a tarefa de ensinar em cada texto.",
@@ -413,16 +413,16 @@
       "verseRef": "Malaquias 2:8–9",
       "options": [
         { "id": "a", "text": "Sem fidelidade do mensageiro, o povo tropeça" },
-        { "id": "b", "text": "O ensino é opcional; só o ritual importa" },
-        { "id": "c", "text": "O povo tropeça sem ligação com os sacerdotes" },
+        { "id": "b", "text": "O ritual basta e o ensino pode faltar" },
+        { "id": "c", "text": "O povo tropeça por um acaso do caminho" },
         { "id": "d", "text": "Parcialidade na lei honra a aliança de Levi" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "fizeram muitos tropeçarem; violaram a aliança de Levi",
       "feedbackCorrect": "Instrução torta e aliança violada fazem o povo cair.",
       "feedbackWrong": {
-        "b": "O texto centra conhecimento e instrução nos lábios.",
-        "c": "O tropeço vem \"por causa de sua instrução\".",
+        "b": "Malaquias 2:7–8 trata a instrução como dever, não como extra.",
+        "c": "Malaquias 2:8 diz que o tropeço vem da instrução dos sacerdotes.",
         "d": "A parcialidade é motivo de desprezo, não de honra."
       },
       "hint": "Una o ideal de 2:7 ao resultado de 2:8–9.",
@@ -455,16 +455,16 @@
       "question": "Em Malaquias 2:8, que palavra nomeia o pacto que os sacerdotes violaram?",
       "verseRef": "Malaquias 2:8",
       "options": [
-        { "id": "a", "text": "templo" },
+        { "id": "a", "text": "casa" },
         { "id": "b", "text": "aliança" },
-        { "id": "c", "text": "nação" }
+        { "id": "c", "text": "herança" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "violaram a aliança de Levi",
       "feedbackCorrect": "Violaram a aliança de Levi: o pacto de vida e paz foi quebrado.",
       "feedbackWrong": {
-        "a": "Não há \"templo\" neste versículo; a palavra é aliança.",
-        "c": "O texto não fala de nação aqui; fala da aliança de Levi."
+        "a": "Malaquias 2:8 diz que violaram a aliança de Levi, não a casa.",
+        "c": "O que foi violado foi a aliança de Levi, não uma herança."
       },
       "hint": "Veja o que foi violado no fim do versículo.",
       "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
@@ -479,16 +479,16 @@
       "passageB": { "ref": "Oséias 4:6" },
       "options": [
         { "id": "a", "text": "Povo sem conhecimento" },
-        { "id": "b", "text": "Prosperidade sem ensino" },
-        { "id": "c", "text": "Aliança sem responsabilidade" }
+        { "id": "b", "text": "Riqueza no lugar do ensino" },
+        { "id": "c", "text": "Aliança que não cobra nada" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "por causa de sua instrução, fizeram muitos tropeçarem",
       "evidence": ["Malaquias 2:8", "Oséias 4:6"],
       "feedbackCorrect": "Nos dois textos, falta ou distorção do conhecimento destrói o povo.",
       "feedbackWrong": {
-        "b": "O tema é conhecimento e instrução, não prosperidade.",
-        "c": "A aliança violaada traz juízo, não isenção."
+        "b": "Oséias 4:6 e Malaquias 2:8 tratam de conhecimento, não de riqueza.",
+        "c": "Violar a aliança de Levi traz desprezo, não isenção."
       },
       "hint": "Compare o efeito da falta de conhecimento fiel.",
       "learningObjective": "Ligar o tropeço em Malaquias à ruína em Oséias."

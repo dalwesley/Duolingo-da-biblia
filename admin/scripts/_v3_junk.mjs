@@ -285,6 +285,15 @@ export function qualityErrors(cena) {
       if (ans && re.test(visible)) {
         errs.push(`${where}: a resposta "${ans}" do Completar aparece em outro ponto da frase ou da pergunta; esconda outra palavra ou corte a frase`);
       }
+      // A certa nunca aparece fora da lacuna (regra acima), então uma errada que aparece se descarta sem ler.
+      for (const o of opts) {
+        if (o.id === q.correctOptionId) continue;
+        const w = String(o.text || '').toLowerCase().trim();
+        const reW = new RegExp(`(?<!\\p{L})${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'u');
+        if (w && reW.test(visible)) {
+          errs.push(`${where}: a opção errada "${o.text}" do Completar já aparece na frase ou na pergunta; como a certa nunca aparece fora da lacuna, ela se descarta sem ler; troque por outra palavra que não esteja no texto`);
+        }
+      }
     }
     if ((q.type === 'choice' || q.type === 'connect') && opts.length >= 3) {
       const lens = opts.map((o) => ({ id: o.id, n: String(o.text || '').length })).sort((a, b) => b.n - a.n);

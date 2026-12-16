@@ -343,7 +343,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mar"
+          "text": "olival"
         },
         {
           "id": "b",
@@ -359,7 +359,7 @@
       "evidenceSpan": "subam ao bosque",
       "feedbackCorrect": "Bosque.",
       "feedbackWrong": {
-        "a": "A palavra é bosque.",
+        "a": "Josué manda subir ao bosque, não ao olival.",
         "b": "Não é vale."
       },
       "hint": "Veja o destino.",
@@ -1021,7 +1021,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fugiu"
+          "text": "voltou"
         },
         {
           "id": "b",
@@ -1029,7 +1029,7 @@
         },
         {
           "id": "c",
-          "text": "explodiu"
+          "text": "fugiu"
         }
       ],
       "correctOptionId": "b",
@@ -1037,8 +1037,8 @@
       "evidenceSpan": "a terra repousou da guerra",
       "feedbackCorrect": "Repousou.",
       "feedbackWrong": {
-        "a": "O verbo é repousou.",
-        "c": "Não explodiu."
+        "a": "O verbo é repousou: a terra repousou da guerra.",
+        "c": "O verbo é repousou."
       },
       "hint": "Veja o verbo.",
       "learningObjective": "Lembrar repouso.",
@@ -1077,7 +1077,7 @@
         },
         {
           "id": "c",
-          "text": "Adorar o ferro"
+          "text": "Buscar carros iguais"
         }
       ],
       "correctOptionId": "b",
@@ -1086,7 +1086,7 @@
       "feedbackCorrect": "Carros não cancelam.",
       "feedbackWrong": {
         "a": "Não temer.",
-        "c": "Há expulsão."
+        "c": "O elo é não temer os carros, ainda que sejam fortes."
       },
       "hint": "Compare carros.",
       "learningObjective": "Ligar a Deuteronômio.",

@@ -89,15 +89,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Que a terra estava seca e vazia"
-      },
-      {
-        "id": "b",
         "text": "Que a terra ficava longe demais"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Que a terra já tinha outro dono"
+      },
+      {
+        "id": "c",
+        "text": "Que as cidades eram fracas e baixas"
       },
       {
         "id": "d",
@@ -109,9 +109,9 @@
     "evidenceSpan": "É boa a terra",
     "feedbackCorrect": "O relato dos espias foi bom.",
     "feedbackWrong": {
-      "a": "O verso não fala de seca.",
-      "b": "A distância não aparece.",
-      "c": "Eles não falam de dono."
+      "a": "A distância não aparece.",
+      "b": "Eles não falam de dono.",
+      "c": "O relato diz que a terra que o Senhor dá é boa; cidades fracas não são o que eles contam."
     },
     "hint": "Veja o que eles traziam nas mãos ao falar.",
     "learningObjective": "Escolher a leitura que o texto sustenta (1:25).",
@@ -179,11 +179,11 @@
     "options": [
       {
         "id": "a",
-        "text": "oraram"
+        "text": "temeram"
       },
       {
         "id": "b",
-        "text": "cantaram"
+        "text": "recusaram"
       },
       {
         "id": "c",
@@ -195,8 +195,8 @@
     "evidenceSpan": "vocês murmuraram em suas tendas",
     "feedbackCorrect": "A queixa foi feita escondida, nas tendas.",
     "feedbackWrong": {
-      "a": "Oração não combina com \"O SENHOR nos odeia\".",
-      "b": "Ninguém canta acusando Deus de ódio."
+      "a": "Nas tendas eles murmuraram que o Senhor os odiava; o verso não fala de temor.",
+      "b": "Recusar subir é o verso anterior; aqui eles murmuraram nas tendas contra o Senhor."
     },
     "hint": "Veja o que o povo diz de Deus logo a seguir na fala.",
     "learningObjective": "Lembrar a palavra exata do versículo (1:27).",
@@ -342,11 +342,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Disse que saiu para buscar comida"
+        "text": "Disse que Moisés agiu sem ordem de Deus"
       },
       {
         "id": "b",
-        "text": "Disse que Moisés agiu sem ordem de Deus"
+        "text": "Disse que Deus o tirou para o livrar"
       },
       {
         "id": "c",
@@ -362,8 +362,8 @@
     "evidenceSpan": "nos tirou da terra do Egito para nos entregar",
     "feedbackCorrect": "O medo torceu a lembrança do êxodo.",
     "feedbackWrong": {
-      "a": "Comida não é citada.",
-      "b": "O povo culpa o Senhor, não Moisés.",
+      "a": "O povo culpa o Senhor, não Moisés.",
+      "b": "Eles disseram que o Senhor os tirou do Egito para os entregar aos amorreus e destruir.",
       "d": "O verso diz que o Senhor os tirou."
     },
     "hint": "Veja o motivo que o povo atribui ao Senhor.",
@@ -436,11 +436,11 @@
       },
       {
         "id": "b",
-        "text": "alegraram"
+        "text": "pesaram"
       },
       {
         "id": "c",
-        "text": "firmaram"
+        "text": "viraram"
       }
     ],
     "correctOptionId": "a",
@@ -448,8 +448,8 @@
     "evidenceSpan": "desanimaram nosso coração",
     "feedbackCorrect": "O relato dos gigantes tirou a coragem.",
     "feedbackWrong": {
-      "b": "Quem fala de gigantes não alegra.",
-      "c": "Firmar o coração é o contrário do efeito."
+      "b": "Os irmãos desanimaram o coração, dizendo que o povo era maior e as cidades, fortificadas.",
+      "c": "O verso diz que desanimaram o coração, não que o viraram com outra notícia."
     },
     "hint": "Veja o efeito do relato dos anaquins no povo.",
     "learningObjective": "Lembrar a palavra exata do versículo (1:28).",
@@ -686,7 +686,7 @@
     "options": [
       {
         "id": "a",
-        "text": "atentos"
+        "text": "alheios"
       },
       {
         "id": "b",
@@ -694,7 +694,7 @@
       },
       {
         "id": "c",
-        "text": "fiéis"
+        "text": "surdos"
       }
     ],
     "correctOptionId": "b",
@@ -702,8 +702,8 @@
     "evidenceSpan": "foram rebeldes à ordem",
     "feedbackCorrect": "A recusa é desobediência.",
     "feedbackWrong": {
-      "a": "\"Atentos\" não combina com a recusa.",
-      "c": "\"Fiéis\" contradiz o \"não quiseram subir\"."
+      "a": "O verso os chama rebeldes à ordem do Senhor, não alheios a ela.",
+      "c": "Não quiseram subir e foram rebeldes à ordem do Senhor; não foram apenas surdos."
     },
     "hint": "Pense no contraste com o relato bom dos espias.",
     "learningObjective": "Lembrar a palavra exata do versículo (1:26).",
@@ -734,11 +734,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Os espias mentiram sobre os frutos"
+        "text": "Os frutos é que assustaram"
       },
       {
         "id": "b",
-        "text": "Os anaquins pediram paz"
+        "text": "O povo se viu gigante"
       },
       {
         "id": "c",
@@ -750,8 +750,8 @@
     "evidenceSpan": "Este povo é maior e mais alto",
     "feedbackCorrect": "Em Números se viram como gafanhotos.",
     "feedbackWrong": {
-      "a": "Os frutos eram reais.",
-      "b": "Os anaquins não pedem paz."
+      "a": "Os frutos eram o lado bom; o que desanima é o povo maior e as cidades fortificadas.",
+      "b": "O povo se vê pequeno: os anaquins são mais altos, e as cidades, fortificadas até os céus."
     },
     "hint": "Veja como os espias se descrevem em Números.",
     "learningObjective": "Ligar o versículo ao seu contexto (1:28).",
@@ -940,7 +940,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pesou"
+        "text": "custou"
       },
       {
         "id": "b",
@@ -956,7 +956,7 @@
     "evidenceSpan": "coisa nenhuma te faltou",
     "feedbackCorrect": "Deus supriu tudo no deserto.",
     "feedbackWrong": {
-      "a": "\"Pesou\" não fala de provisão.",
+      "a": "Quarenta anos o Senhor esteve contigo, e coisa nenhuma te faltou.",
       "c": "\"Sobrou\" não combina com o cuidado diário de Deus."
     },
     "hint": "Veja o que o Senhor sabe sobre a caminhada no deserto.",
@@ -1107,11 +1107,11 @@
       },
       {
         "id": "b",
-        "text": "Os espias acharam ouro em Seir"
+        "text": "Moisés trouxe riquezas do Egito"
       },
       {
         "id": "c",
-        "text": "Moisés trouxe riquezas do Egito"
+        "text": "Esaú deu de graça o pão e a água"
       },
       {
         "id": "d",
@@ -1124,8 +1124,8 @@
     "feedbackCorrect": "A bênção de Deus pagava a compra.",
     "feedbackWrong": {
       "a": "O verso não fala de troca por gado.",
-      "b": "Os espias não estão neste verso.",
-      "c": "O verso dá a bênção como motivo."
+      "b": "O verso dá a bênção como motivo.",
+      "c": "Nada faltou porque o Senhor abençoou a obra das mãos, não porque Esaú deu de graça."
     },
     "hint": "Pense no trabalho das mãos que Deus abençoou.",
     "learningObjective": "Escolher a leitura que o texto sustenta (2:7).",
@@ -1701,7 +1701,7 @@
     "options": [
       {
         "id": "a",
-        "text": "chora"
+        "text": "fala"
       },
       {
         "id": "b",
@@ -1709,7 +1709,7 @@
       },
       {
         "id": "c",
-        "text": "ora"
+        "text": "julga"
       }
     ],
     "correctOptionId": "b",
@@ -1717,8 +1717,8 @@
     "evidenceSpan": "é quem luta por vocês",
     "feedbackCorrect": "Deus é o guerreiro de Israel.",
     "feedbackWrong": {
-      "a": "\"Chora\" não dá coragem.",
-      "c": "\"Ora\" não explica por que não temer os reis."
+      "a": "Não temam os reis: o Senhor, o Deus de vocês, é quem luta por vocês.",
+      "c": "O verso não diz que ele julga ou chora; ele luta por vocês."
     },
     "hint": "Veja por que Josué não devia temer os reis.",
     "learningObjective": "Lembrar a palavra exata do versículo (3:22).",
@@ -1864,11 +1864,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Porque o gado era impuro para a guerra"
+        "text": "Porque as cidades já estavam cheias"
       },
       {
         "id": "b",
-        "text": "Porque o Jordão estava cheio demais"
+        "text": "Porque o gado era impuro para a guerra"
       },
       {
         "id": "c",
@@ -1884,8 +1884,8 @@
     "evidenceSpan": "vocês têm um grande número de animais",
     "feedbackCorrect": "O rebanho grande ficava protegido.",
     "feedbackWrong": {
-      "a": "O verso não fala de impureza.",
-      "b": "O Jordão não aparece no verso.",
+      "a": "Mulheres, filhos e gado ficam nas cidades porque o rebanho é muito grande.",
+      "b": "O verso não fala de impureza.",
       "c": "Os inimigos não são citados."
     },
     "hint": "Veja o comentário que Moisés põe entre parênteses.",
@@ -1954,11 +1954,11 @@
     "options": [
       {
         "id": "a",
-        "text": "batalha"
+        "text": "família"
       },
       {
         "id": "b",
-        "text": "prisão"
+        "text": "tenda"
       },
       {
         "id": "c",
@@ -1970,8 +1970,8 @@
     "evidenceSpan": "cada um voltará à sua possessão",
     "feedbackCorrect": "Cada tribo volta à terra que recebeu.",
     "feedbackWrong": {
-      "a": "Ninguém volta a uma batalha para descansar.",
-      "b": "Prisão não é o que Moisés deu."
+      "a": "Cada um volta à sua possessão, a terra que o Senhor já tinha dado.",
+      "b": "O retorno é à possessão já dada, não a uma tenda do caminho."
     },
     "hint": "Veja o que Moisés já tinha entregado às tribos.",
     "learningObjective": "Lembrar a palavra exata do versículo (3:20).",
@@ -2208,7 +2208,7 @@
     "options": [
       {
         "id": "a",
-        "text": "morrer"
+        "text": "ficar"
       },
       {
         "id": "b",
@@ -2224,7 +2224,7 @@
     "evidenceSpan": "me deixes passar",
     "feedbackCorrect": "Moisés pede para atravessar o Jordão.",
     "feedbackWrong": {
-      "a": "Morrer não leva a ver a terra.",
+      "a": "Não é \"ficar\". O versículo diz \"passar\".",
       "c": "Descansar não leva além do Jordão."
     },
     "hint": "Veja o que Moisés quer ver além do Jordão.",
@@ -2462,7 +2462,7 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "rei"
       },
       {
         "id": "b",
@@ -2470,7 +2470,7 @@
       },
       {
         "id": "c",
-        "text": "fim"
+        "text": "ídolo"
       }
     ],
     "correctOptionId": "b",
@@ -2478,8 +2478,8 @@
     "evidenceSpan": "não há outro além dele",
     "feedbackCorrect": "O Senhor é o único Deus.",
     "feedbackWrong": {
-      "a": "\"Medo\" não faz sentido depois de \"o Senhor é Deus\".",
-      "c": "\"Fim\" muda o assunto do verso."
+      "a": "Foi mostrado que o Senhor é Deus e não há outro além dele.",
+      "c": "O verso nega outro deus além do Senhor; não fala de ídolo nesse ponto."
     },
     "hint": "Pense no que Israel devia saber depois das provas.",
     "learningObjective": "Lembrar a palavra exata do versículo (4:35).",
@@ -3480,11 +3480,11 @@
       },
       {
         "id": "b",
-        "text": "inimigos"
+        "text": "reis"
       },
       {
         "id": "c",
-        "text": "amigos"
+        "text": "altares"
       }
     ],
     "correctOptionId": "a",
@@ -3492,8 +3492,8 @@
     "evidenceSpan": "outros deuses",
     "feedbackCorrect": "Só o Senhor deve ser adorado.",
     "feedbackWrong": {
-      "b": "Inimigos não é o que Israel \"teria\" diante de Deus.",
-      "c": "Amigos não disputam o culto."
+      "b": "Não é \"reis\". O versículo diz \"deuses\".",
+      "c": "O mandamento é não ter outros deuses diante do Senhor, não outros altares."
     },
     "hint": "Veja quem se apresenta em 5:6 como teu Deus.",
     "learningObjective": "Lembrar a palavra exata do versículo (5:7).",
@@ -4241,11 +4241,11 @@
       },
       {
         "id": "b",
-        "text": "inimigos"
+        "text": "caminhos"
       },
       {
         "id": "c",
-        "text": "tesouros"
+        "text": "votos"
       }
     ],
     "correctOptionId": "a",
@@ -4253,8 +4253,8 @@
     "evidenceSpan": "guardareis os mandamentos",
     "feedbackCorrect": "Guardar é obedecer com cuidado.",
     "feedbackWrong": {
-      "b": "Não se guardam inimigos com zelo.",
-      "c": "Tesouros não são \"ordenados\"."
+      "b": "Guardareis com zelo os mandamentos, os testemunhos e os estatutos do Senhor.",
+      "c": "O que se guarda são os mandamentos que ele ordenou, não votos."
     },
     "hint": "Veja o que vem junto de testemunhos e estatutos.",
     "learningObjective": "Lembrar a palavra exata do versículo (6:17).",
@@ -4745,7 +4745,7 @@
     "options": [
       {
         "id": "a",
-        "text": "tesouros"
+        "text": "votos"
       },
       {
         "id": "b",
@@ -4753,7 +4753,7 @@
       },
       {
         "id": "c",
-        "text": "inimigos"
+        "text": "festas"
       }
     ],
     "correctOptionId": "b",
@@ -4761,8 +4761,8 @@
     "evidenceSpan": "os estatutos e os juízos",
     "feedbackCorrect": "Mandamentos, estatutos e juízos formam a lei.",
     "feedbackWrong": {
-      "a": "Tesouros não se \"cumprem\".",
-      "c": "Inimigos não se guardam como lei."
+      "a": "O que hoje se manda cumprir são os mandamentos, os estatutos e os juízos.",
+      "c": "O verso fecha a lista com os juízos, não com as festas."
     },
     "hint": "Veja a lista de três coisas que Moisés manda cumprir.",
     "learningObjective": "Lembrar a palavra exata do versículo (7:11).",
@@ -4908,7 +4908,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Por medo do poder de Faraó"
+        "text": "Porque Faraó já os tinha soltado"
       },
       {
         "id": "b",
@@ -4928,7 +4928,7 @@
     "evidenceSpan": "para guardar o juramento",
     "feedbackCorrect": "Amor e fidelidade movem Deus.",
     "feedbackWrong": {
-      "a": "Deus não teme Faraó.",
+      "a": "O Senhor os amava e, para guardar o juramento aos pais, os resgatou do poder de Faraó.",
       "b": "O pedido do povo não é o motivo.",
       "c": "O verso não diz isso."
     },
@@ -5252,7 +5252,7 @@
     "options": [
       {
         "id": "a",
-        "text": "maior"
+        "text": "pior"
       },
       {
         "id": "b",
@@ -5268,7 +5268,7 @@
     "evidenceSpan": "o menor de todos os povos",
     "feedbackCorrect": "A escolha não foi por tamanho.",
     "feedbackWrong": {
-      "a": "\"Maior\" contradiz o \"na verdade\".",
+      "a": "Não é \"pior\". O versículo diz \"menor\".",
       "b": "\"Primeiro\" não responde a \"mais numerosos\"."
     },
     "hint": "Veja o que o verso nega sobre o número de Israel.",
@@ -5416,11 +5416,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Arroz, milho e café"
+        "text": "Lentilha, fava e centeio"
       },
       {
         "id": "b",
-        "text": "Sal, peixe e vinagre"
+        "text": "Melão, cominho e noz"
       },
       {
         "id": "c",
@@ -5428,7 +5428,7 @@
       },
       {
         "id": "d",
-        "text": "Algodão, linho e lã"
+        "text": "Cebola, alho e pepino"
       }
     ],
     "correctOptionId": "c",
@@ -5436,9 +5436,9 @@
     "evidenceSpan": "Terra de trigo e cevada",
     "feedbackCorrect": "A terra era rica em grãos e azeite.",
     "feedbackWrong": {
-      "a": "Arroz e café não aparecem.",
-      "b": "Sal e peixe não estão na lista.",
-      "d": "Algodão e lã não são citados."
+      "a": "O verso lista trigo e cevada, não lentilha, fava nem centeio.",
+      "b": "Melão, cominho e noz não estão na lista da boa terra neste verso.",
+      "d": "A terra é de trigo, cevada, vinhas, figos, romãs, azeite e mel, não as hortas do Egito."
     },
     "hint": "Veja os grãos e frutos da lista.",
     "learningObjective": "Escolher a leitura que o texto sustenta (8:8).",
@@ -5669,11 +5669,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Prata, comprada de Edom"
+        "text": "Ouro, lavado nos rios"
       },
       {
         "id": "b",
-        "text": "Sal, tirado do mar"
+        "text": "Prata, comprada de Edom"
       },
       {
         "id": "c",
@@ -5681,7 +5681,7 @@
       },
       {
         "id": "d",
-        "text": "Ouro, lavado nos rios"
+        "text": "Estanho, tirado do monte"
       }
     ],
     "correctOptionId": "c",
@@ -5689,9 +5689,9 @@
     "evidenceSpan": "dos seus montes cavarás cobre",
     "feedbackCorrect": "Os montes guardavam cobre.",
     "feedbackWrong": {
-      "a": "Prata não é citada.",
-      "b": "Sal não está no verso.",
-      "d": "Ouro não aparece."
+      "a": "Ouro não aparece.",
+      "b": "Prata não é citada.",
+      "d": "As pedras são ferro, e dos montes se cava cobre; estanho não entra no verso."
     },
     "hint": "Veja o metal ligado aos montes.",
     "learningObjective": "Escolher a leitura que o texto sustenta (8:9).",
@@ -5815,7 +5815,7 @@
       },
       {
         "id": "c",
-        "text": "Jesus recusa o maná"
+        "text": "Jesus aceita o pão oferecido"
       }
     ],
     "correctOptionId": "a",
@@ -5824,7 +5824,7 @@
     "feedbackCorrect": "Jesus cita o verso no deserto.",
     "feedbackWrong": {
       "b": "Jesus recusa fazer o pão.",
-      "c": "O maná não está em Mateus 4."
+      "c": "Jesus não faz pão da pedra; o homem vive de tudo o que sai da boca do Senhor."
     },
     "hint": "Veja o que Jesus responde no deserto.",
     "learningObjective": "Ligar o versículo ao seu contexto (8:3).",
@@ -6069,7 +6069,7 @@
       },
       {
         "id": "c",
-        "text": "O maná ainda cai hoje"
+        "text": "O maná era pão da vida"
       }
     ],
     "correctOptionId": "b",
@@ -6078,7 +6078,7 @@
     "feedbackCorrect": "Jesus se apresenta como pão da vida.",
     "feedbackWrong": {
       "a": "O pão comum não basta.",
-      "c": "O maná parou."
+      "c": "O maná sustentou no deserto, mas a vida vem do que procede da boca do Senhor."
     },
     "hint": "Veja como Jesus se chama em João 6.",
     "learningObjective": "Ligar o versículo ao seu contexto (8:3).",
@@ -6528,7 +6528,7 @@
       },
       {
         "id": "c",
-        "text": "barro"
+        "text": "madeira"
       }
     ],
     "correctOptionId": "a",
@@ -6537,7 +6537,7 @@
     "feedbackCorrect": "As tábuas eram duras e duráveis.",
     "feedbackWrong": {
       "b": "O ouro foi usado no bezerro.",
-      "c": "Barro não aparece."
+      "c": "As duas tábuas da aliança são de pedra; a madeira é da arca, feita depois."
     },
     "hint": "Lembre o material das tábuas lavradas no monte.",
     "learningObjective": "Lembrar a palavra exata do versículo (9:11).",
@@ -7036,7 +7036,7 @@
       },
       {
         "id": "c",
-        "text": "caverna"
+        "text": "casa"
       }
     ],
     "correctOptionId": "a",
@@ -7045,7 +7045,7 @@
     "feedbackCorrect": "A palavra fica guardada.",
     "feedbackWrong": {
       "b": "A tenda não é o que Moisés fez aqui.",
-      "c": "Caverna não aparece."
+      "c": "Moisés desceu e colocou as tábuas na arca que fez; ali elas permanecem."
     },
     "hint": "Veja o que Moisés tinha feito de acácia.",
     "learningObjective": "Lembrar a palavra exata do versículo (10:5).",
@@ -7703,7 +7703,7 @@
       },
       {
         "id": "b",
-        "text": "O rio Jordão"
+        "text": "O rio do Egito"
       },
       {
         "id": "c",
@@ -7711,7 +7711,7 @@
       },
       {
         "id": "d",
-        "text": "O rio Nilo"
+        "text": "O rio Jordão"
       }
     ],
     "correctOptionId": "c",
@@ -7720,8 +7720,8 @@
     "feedbackCorrect": "O Eufrates é o limite.",
     "feedbackWrong": {
       "a": "Arnom é de 3:16.",
-      "b": "O Jordão não é citado aqui.",
-      "d": "O Nilo não aparece."
+      "b": "O rio nomeado na extensão da terra é o Eufrates, até o mar ocidental.",
+      "d": "O Jordão não é citado aqui."
     },
     "hint": "Veja o rio nomeado no verso.",
     "learningObjective": "Escolher a leitura que o texto sustenta (11:24).",
@@ -7789,7 +7789,7 @@
     "options": [
       {
         "id": "a",
-        "text": "porões"
+        "text": "muros"
       },
       {
         "id": "b",
@@ -7805,7 +7805,7 @@
     "evidenceSpan": "nos umbrais de sua casa",
     "feedbackCorrect": "A palavra fica na entrada.",
     "feedbackWrong": {
-      "a": "Porões escondem.",
+      "a": "As palavras vão nos umbrais da casa e nas portas, à vista de quem entra.",
       "b": "Telhados não são vistos na entrada."
     },
     "hint": "Veja o que fica junto das portas da casa.",
@@ -8348,11 +8348,11 @@
       },
       {
         "id": "b",
-        "text": "Moisés entra na terra"
+        "text": "O rio Eufrates fica de fora"
       },
       {
         "id": "c",
-        "text": "Josué perde a terra"
+        "text": "A terra acaba no rio Jordão"
       }
     ],
     "correctOptionId": "a",
@@ -8360,8 +8360,8 @@
     "evidenceSpan": "Todo lugar que a planta dos pés",
     "feedbackCorrect": "Deus repete a promessa a Josué.",
     "feedbackWrong": {
-      "b": "Moisés não entra.",
-      "c": "Josué conquista."
+      "b": "A extensão vai desde o deserto e o Líbano até o rio Eufrates e o mar ocidental.",
+      "c": "Todo lugar que a planta do pé pisar é de vocês, do deserto ao Eufrates."
     },
     "hint": "Veja o que Deus diz a Josué.",
     "learningObjective": "Ligar o versículo ao seu contexto (11:24).",
@@ -8460,7 +8460,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouro, prata e incenso"
+        "text": "Pão, queijo e mel"
       },
       {
         "id": "b",
@@ -8468,11 +8468,11 @@
       },
       {
         "id": "c",
-        "text": "Imagens, colunas e postes"
+        "text": "Ouro, prata e incenso"
       },
       {
         "id": "d",
-        "text": "Armas, carros e escudos"
+        "text": "Imagens, colunas e postes"
       }
     ],
     "correctOptionId": "b",
@@ -8480,9 +8480,9 @@
     "evidenceSpan": "os seus holocaustos, os seus sacrifícios, os seus dízimos",
     "feedbackCorrect": "As ofertas vão ao lugar de Deus.",
     "feedbackWrong": {
-      "a": "O verso não lista ouro.",
-      "c": "Imagens são destruídas.",
-      "d": "Armas não são ofertas."
+      "a": "Ali se levam holocaustos, sacrifícios, dízimos, votos e os primogênitos do rebanho.",
+      "c": "O verso não lista ouro.",
+      "d": "Imagens são destruídas."
     },
     "hint": "Veja a lista de ofertas do verso.",
     "learningObjective": "Escolher a leitura que o texto sustenta (12:6).",
@@ -9057,7 +9057,7 @@
     "options": [
       {
         "id": "a",
-        "text": "proibir"
+        "text": "visitar"
       },
       {
         "id": "b",
@@ -9065,7 +9065,7 @@
       },
       {
         "id": "c",
-        "text": "esquecer"
+        "text": "abençoar"
       }
     ],
     "correctOptionId": "b",
@@ -9073,8 +9073,8 @@
     "evidenceSpan": "o Senhor, seu Deus, escolher",
     "feedbackCorrect": "Deus decide o lugar.",
     "feedbackWrong": {
-      "a": "Um lugar proibido não recebe o nome.",
-      "c": "Ninguém busca um lugar esquecido."
+      "a": "Não é \"visitar\". O versículo diz \"escolher\".",
+      "c": "Não é \"abençoar\". O versículo diz \"escolher\"."
     },
     "hint": "Pense em quem decide onde o nome habita.",
     "learningObjective": "Lembrar a palavra exata do versículo (12:5).",
@@ -9109,7 +9109,7 @@
       },
       {
         "id": "b",
-        "text": "Jesus proíbe toda adoração"
+        "text": "Jesus exige altar de animal"
       },
       {
         "id": "c",
@@ -9122,7 +9122,7 @@
     "feedbackCorrect": "Jesus aponta para adorar em espírito e verdade.",
     "feedbackWrong": {
       "a": "Jesus não volta aos outeiros.",
-      "b": "Jesus chama a adorar."
+      "b": "Jesus fala de adoradores em espírito e em verdade, não de um altar de animal."
     },
     "hint": "Veja o que Jesus diz à samaritana.",
     "learningObjective": "Ligar o versículo ao seu contexto (12:5).",
@@ -9822,11 +9822,11 @@
       },
       {
         "id": "b",
-        "text": "dentro"
+        "text": "fora"
       },
       {
         "id": "c",
-        "text": "alto"
+        "text": "dentro"
       }
     ],
     "correctOptionId": "a",
@@ -9834,8 +9834,8 @@
     "evidenceSpan": "perto ou longe",
     "feedbackCorrect": "Os deuses podem vir de qualquer canto.",
     "feedbackWrong": {
-      "b": "\"Dentro\" não fala de distância.",
-      "c": "\"Alto\" quebra o par."
+      "b": "Não é \"fora\". O versículo diz \"longe\".",
+      "c": "\"Dentro\" não fala de distância."
     },
     "hint": "Pense em povos de todos os cantos.",
     "learningObjective": "Lembrar a palavra exata do versículo (13:7).",
@@ -10072,7 +10072,7 @@
     "options": [
       {
         "id": "a",
-        "text": "queimarás"
+        "text": "medirás"
       },
       {
         "id": "b",
@@ -10088,7 +10088,7 @@
     "evidenceSpan": "os armazenarás na tua cidade",
     "feedbackCorrect": "O dízimo fica guardado para os pobres.",
     "feedbackWrong": {
-      "a": "Queimar não alimenta ninguém.",
+      "a": "No fim de três anos recolhes o dízimo e o armazenas na tua cidade.",
       "b": "Vender tira dos pobres."
     },
     "hint": "Veja quem vem buscar esse dízimo em 14:29.",
@@ -10329,11 +10329,11 @@
       },
       {
         "id": "b",
-        "text": "ouvirás"
+        "text": "cobrarás"
       },
       {
         "id": "c",
-        "text": "venderás"
+        "text": "enviarás"
       }
     ],
     "correctOptionId": "a",
@@ -10341,8 +10341,8 @@
     "evidenceSpan": "não desampararás o levita",
     "feedbackCorrect": "O levita deve ser cuidado.",
     "feedbackWrong": {
-      "b": "Ouvir não explica o motivo da herança.",
-      "c": "Vender um levita não cabe."
+      "b": "O cuidado com o levita é não o desamparar, não uma cobrança.",
+      "c": "Não desampararás o levita: ele não tem parte nem herança contigo."
     },
     "hint": "Pense em quem não tem herança própria.",
     "learningObjective": "Lembrar a palavra exata do versículo (14:27).",
@@ -10373,11 +10373,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O órfão cuida de si"
+        "text": "O dízimo inteiro fica ao levita"
       },
       {
         "id": "b",
-        "text": "A fé ignora a viúva"
+        "text": "A viúva sustenta a cidade toda"
       },
       {
         "id": "c",
@@ -10389,8 +10389,8 @@
     "evidenceSpan": "o órfão e a viúva",
     "feedbackCorrect": "Tiago chama de religião pura.",
     "feedbackWrong": {
-      "a": "Eles precisam de cuidado.",
-      "b": "A fé visita."
+      "a": "Com o levita vêm o estrangeiro, o órfão e a viúva, e comem até se fartar.",
+      "b": "A viúva come e se farta do que foi guardado; ela não sustenta a cidade."
     },
     "hint": "Veja o que Tiago chama de religião pura.",
     "learningObjective": "Ligar o versículo ao seu contexto (14:29).",
@@ -10889,7 +10889,7 @@
       },
       {
         "id": "c",
-        "text": "Os pobres sumirão sozinhos"
+        "text": "O necessitado sai da terra para achar seu pão"
       }
     ],
     "correctOptionId": "a",
@@ -10898,7 +10898,7 @@
     "feedbackCorrect": "A bênção não apaga o dever.",
     "feedbackWrong": {
       "b": "O verso manda abrir a mão.",
-      "c": "Eles não somem."
+      "c": "Nunca deixará de haver pobres; por isso abrirás a mão ao pobre na tua terra."
     },
     "hint": "Veja o que nunca deixa de haver no país.",
     "learningObjective": "Ligar o versículo ao seu contexto (15:11).",
@@ -11262,7 +11262,7 @@
       },
       {
         "id": "d",
-        "text": "O pobre não pode clamar a Deus"
+        "text": "O clamor do pobre espera a remissão"
       }
     ],
     "correctOptionId": "b",
@@ -11272,7 +11272,7 @@
     "feedbackWrong": {
       "a": "O cálculo é vil.",
       "c": "O coração não pode ser maligno.",
-      "d": "Ele pode clamar."
+      "d": "Se fechares a mão, isso será pecado, e o pobre clamará ao Senhor contra ti."
     },
     "hint": "Ligue o pensamento vil ao modo de dar.",
     "learningObjective": "Escolher a leitura que o texto sustenta (15:9–10).",
@@ -11344,11 +11344,11 @@
       },
       {
         "id": "b",
-        "text": "cobrarás"
+        "text": "dedicarás"
       },
       {
         "id": "c",
-        "text": "negarás"
+        "text": "emprestarás"
       }
     ],
     "correctOptionId": "a",
@@ -11356,8 +11356,8 @@
     "evidenceSpan": "Generosamente lhe fornecerás",
     "feedbackCorrect": "Dar do que se recebeu.",
     "feedbackWrong": {
-      "b": "Cobrar não combina com \"Generosamente\".",
-      "c": "Negar contradiz \"lhe darás\"."
+      "b": "Não é \"dedicarás\". O versículo diz \"fornecerás\".",
+      "c": "Não é \"emprestarás\". O versículo diz \"fornecerás\"."
     },
     "hint": "Pense no que se dá a partir da bênção recebida.",
     "learningObjective": "Lembrar a palavra exata do versículo (15:14).",
@@ -11396,7 +11396,7 @@
       },
       {
         "id": "c",
-        "text": "Os pobres não importam a Jesus"
+        "text": "Jesus encerra a fome naquela ceia"
       }
     ],
     "correctOptionId": "b",
@@ -11405,7 +11405,7 @@
     "feedbackCorrect": "Jesus repete que sempre haverá pobres.",
     "feedbackWrong": {
       "a": "Jesus não promete isso aqui.",
-      "c": "Ele os cita com cuidado."
+      "c": "Jesus diz que os pobres sempre estarão perto; a ceia não encerra a pobreza."
     },
     "hint": "Veja o que Jesus diz em Betânia.",
     "learningObjective": "Ligar o versículo ao seu contexto (15:11).",
@@ -11594,7 +11594,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ladrões"
+        "text": "príncipes"
       },
       {
         "id": "b",
@@ -11602,7 +11602,7 @@
       },
       {
         "id": "c",
-        "text": "cantores"
+        "text": "anciãos"
       }
     ],
     "correctOptionId": "b",
@@ -11610,8 +11610,8 @@
     "evidenceSpan": "Juízes e oficiais",
     "feedbackCorrect": "Juízes e oficiais cuidam da justiça.",
     "feedbackWrong": {
-      "a": "Ladrões não são constituídos.",
-      "c": "Cantores não julgam."
+      "a": "Ao lado dos juízes o verso põe oficiais, não príncipes.",
+      "c": "Constituirás juízes e oficiais em todas as cidades, para julgar com justiça reta."
     },
     "hint": "Pense em quem cuida da ordem nas cidades.",
     "learningObjective": "Lembrar a palavra exata do versículo (16:18).",
@@ -11642,7 +11642,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A festa pede jejum de sete dias"
+        "text": "Sete dias de festa compram a bênção de Deus"
       },
       {
         "id": "b",
@@ -11650,7 +11650,7 @@
       },
       {
         "id": "c",
-        "text": "A colheita dispensa a festa"
+        "text": "A festa pede jejum de sete dias"
       }
     ],
     "correctOptionId": "b",
@@ -11658,8 +11658,8 @@
     "evidenceSpan": "te abençoará em toda a tua colheita",
     "feedbackCorrect": "A colheita vira louvor.",
     "feedbackWrong": {
-      "a": "Não é jejum.",
-      "c": "A festa é ordenada."
+      "a": "A festa não compra a bênção: o Senhor abençoa a colheita, e assim te alegras.",
+      "c": "Não é jejum."
     },
     "hint": "Veja o \"porque\" da festa.",
     "learningObjective": "Ligar o versículo ao seu contexto (16:15).",
@@ -12149,7 +12149,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Jesus proíbe a festa"
+        "text": "Jesus fica em casa na festa"
       },
       {
         "id": "b",
@@ -12165,7 +12165,7 @@
     "evidenceSpan": "a festa dos Tabernáculos",
     "feedbackCorrect": "João cita a mesma festa.",
     "feedbackWrong": {
-      "a": "Jesus vai à festa.",
+      "a": "A festa é sete dias ao Senhor; Jesus também sobe a essa festa.",
       "b": "Ela segue em Israel."
     },
     "hint": "Veja que festa estava perto em João 7.",
@@ -12269,7 +12269,7 @@
       },
       {
         "id": "b",
-        "text": "Uma carta aos reis vizinhos"
+        "text": "Uma cópia das leis do Egito"
       },
       {
         "id": "c",
@@ -12277,7 +12277,7 @@
       },
       {
         "id": "d",
-        "text": "O nome dos seus soldados"
+        "text": "Um rol dos cavalos do rei"
       }
     ],
     "correctOptionId": "a",
@@ -12285,9 +12285,9 @@
     "evidenceSpan": "uma cópia desta lei",
     "feedbackCorrect": "O rei começa pela lei.",
     "feedbackWrong": {
-      "b": "Não há carta.",
+      "b": "Ele escreverá para si uma cópia desta lei, num livro, diante dos sacerdotes.",
       "c": "Tesouro não é citado.",
-      "d": "Soldados não aparecem."
+      "d": "O que ele escreve é uma cópia desta lei, não a lista dos seus cavalos."
     },
     "hint": "Veja o que fica diante dos sacerdotes levitas.",
     "learningObjective": "Escolher a leitura que o texto sustenta (17:18).",
@@ -12355,11 +12355,11 @@
     "options": [
       {
         "id": "a",
-        "text": "venderá"
+        "text": "selará"
       },
       {
         "id": "b",
-        "text": "dormirá"
+        "text": "escreverá"
       },
       {
         "id": "c",
@@ -12371,8 +12371,8 @@
     "evidenceSpan": "nele, lerá todos os dias",
     "feedbackCorrect": "O rei lê a lei todo dia.",
     "feedbackWrong": {
-      "a": "Vender a lei contradiz \"o terá consigo\".",
-      "b": "Dormir não ensina a temer."
+      "a": "A cópia fica com ele para ser lida, não selada e deixada de lado.",
+      "b": "Escrever a cópia é o verso anterior; neste, ele a lerá todos os dias da sua vida."
     },
     "hint": "Veja o que o rei faz com a cópia da lei.",
     "learningObjective": "Lembrar a palavra exata do versículo (17:19).",
@@ -13627,7 +13627,7 @@
       },
       {
         "id": "b",
-        "text": "deixarás"
+        "text": "ajudarás"
       },
       {
         "id": "c",
@@ -13640,7 +13640,7 @@
     "feedbackCorrect": "O perigo é aprender com os vizinhos.",
     "feedbackWrong": {
       "a": "Ensinar é outro sentido.",
-      "b": "\"Deixarás\" não fecha a frase."
+      "b": "Não é \"ajudarás\". O versículo diz \"aprenderás\"."
     },
     "hint": "Pense no perigo de imitar os vizinhos.",
     "learningObjective": "Lembrar a palavra exata do versículo (18:9).",
@@ -13675,11 +13675,11 @@
       },
       {
         "id": "b",
-        "text": "Perfeição vem da magia"
+        "text": "Jesus muda a regra de Moisés"
       },
       {
         "id": "c",
-        "text": "Jesus libera a adivinhação"
+        "text": "A perfeição é só dos sacerdotes"
       }
     ],
     "correctOptionId": "a",
@@ -13687,8 +13687,8 @@
     "evidenceSpan": "Você será perfeito",
     "feedbackCorrect": "Jesus repete o chamado.",
     "feedbackWrong": {
-      "b": "Vem de Deus.",
-      "c": "Jesus não libera."
+      "b": "Sereis perfeitos com o Senhor; Jesus chama a essa perfeição, não à adivinhação.",
+      "c": "O verso chama o povo inteiro a ser perfeito diante do Senhor, teu Deus."
     },
     "hint": "Veja o chamado de Jesus no sermão do monte.",
     "learningObjective": "Ligar o versículo ao seu contexto (18:13).",
@@ -13877,7 +13877,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecia"
+        "text": "mandava"
       },
       {
         "id": "b",
@@ -13893,7 +13893,7 @@
     "evidenceSpan": "o que ele planejava fazer",
     "feedbackCorrect": "A pena espelha a intenção.",
     "feedbackWrong": {
-      "a": "Ninguém é punido pelo que esqueceu.",
+      "a": "Não é \"mandava\". O versículo diz \"planejava\".",
       "c": "Recusar não é crime."
     },
     "hint": "Pense no mal que a testemunha falsa queria causar.",
@@ -14548,15 +14548,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem não tinha casa própria"
+        "text": "Quem já lutou em outra guerra"
       },
       {
         "id": "b",
-        "text": "Quem perdeu a sua espada"
+        "text": "Quem não tinha casa própria"
       },
       {
         "id": "c",
-        "text": "Quem já lutou em outra guerra"
+        "text": "Quem já desfrutou a sua vinha"
       },
       {
         "id": "d",
@@ -14568,9 +14568,9 @@
     "evidenceSpan": "plantou uma vinha e ainda não desfrutou",
     "feedbackCorrect": "Deus cuida do fruto do trabalho.",
     "feedbackWrong": {
-      "a": "O verso fala de vinha.",
-      "b": "Espada não é citada.",
-      "c": "Guerras passadas não contam."
+      "a": "Guerras passadas não contam.",
+      "b": "O verso fala de vinha.",
+      "c": "Volta quem plantou vinha e ainda não a desfrutou, para que outro não a desfrute."
     },
     "hint": "Veja o que o homem plantou.",
     "learningObjective": "Escolher a leitura que o texto sustenta (20:6).",
@@ -14638,11 +14638,11 @@
     "options": [
       {
         "id": "a",
-        "text": "olhar"
+        "text": "falar"
       },
       {
         "id": "b",
-        "text": "pedir"
+        "text": "julgar"
       },
       {
         "id": "c",
@@ -14654,8 +14654,8 @@
     "evidenceSpan": "para lutar por vocês",
     "feedbackCorrect": "Deus é o guerreiro.",
     "feedbackWrong": {
-      "a": "\"Olhar\" não é agir.",
-      "b": "\"Pedir\" não salva dos inimigos."
+      "a": "O Senhor vai com vocês para lutar contra os inimigos, a fim de salvá-los.",
+      "b": "Ele não vai para julgar: vai para lutar por vocês e salvá-los."
     },
     "hint": "Pense no papel de Deus na batalha.",
     "learningObjective": "Lembrar a palavra exata do versículo (20:4).",
@@ -14686,11 +14686,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O medroso é punido pelos oficiais"
+        "text": "O coração tímido deve ficar e animar irmãos"
       },
       {
         "id": "b",
-        "text": "O medroso vai na frente da tropa"
+        "text": "O medroso é punido pelos oficiais"
       },
       {
         "id": "c",
@@ -14702,8 +14702,8 @@
     "evidenceSpan": "para que o coração de seus irmãos não se derreta",
     "feedbackCorrect": "O medo contagia.",
     "feedbackWrong": {
-      "a": "Não há punição.",
-      "b": "Ele volta."
+      "a": "O medroso volta para casa, para que o coração dos irmãos não se derreta como o dele.",
+      "b": "Não há punição."
     },
     "hint": "Veja o que os oficiais dizem ao medroso.",
     "learningObjective": "Ligar o versículo ao seu contexto (20:8).",
@@ -14891,7 +14891,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cantores"
+        "text": "príncipes"
       },
       {
         "id": "b",
@@ -14899,7 +14899,7 @@
       },
       {
         "id": "c",
-        "text": "cozinheiros"
+        "text": "sacerdotes"
       }
     ],
     "correctOptionId": "b",
@@ -14907,8 +14907,8 @@
     "evidenceSpan": "os capitães dos exércitos",
     "feedbackCorrect": "Os chefes vão à frente.",
     "feedbackWrong": {
-      "a": "Cantores não comandam.",
-      "c": "Cozinheiros não vão à frente."
+      "a": "Os oficiais designam capitães dos exércitos à frente do povo, não príncipes.",
+      "c": "Os oficiais constituem capitães dos exércitos à frente do povo."
     },
     "hint": "Pense em quem lidera a tropa depois da triagem.",
     "learningObjective": "Lembrar a palavra exata do versículo (20:9).",
@@ -15145,7 +15145,7 @@
     "options": [
       {
         "id": "a",
-        "text": "firme"
+        "text": "duro"
       },
       {
         "id": "b",
@@ -15153,7 +15153,7 @@
       },
       {
         "id": "c",
-        "text": "alegre"
+        "text": "altivo"
       }
     ],
     "correctOptionId": "b",
@@ -15161,8 +15161,8 @@
     "evidenceSpan": "de coração tímido",
     "feedbackCorrect": "O medroso volta.",
     "feedbackWrong": {
-      "a": "O firme fica.",
-      "c": "O alegre não é mandado de volta."
+      "a": "Não é coração duro: é o tímido, que deve regressar à sua casa.",
+      "c": "O homem medroso e de coração tímido volta, para o coração dos irmãos não derreter."
     },
     "hint": "Pense no perigo que esse homem traz aos irmãos.",
     "learningObjective": "Lembrar a palavra exata do versículo (20:8).",
@@ -15313,15 +15313,15 @@
       },
       {
         "id": "b",
-        "text": "Era estrangeiro sem família"
+        "text": "Obedecia só depois da correção"
       },
       {
         "id": "c",
-        "text": "Era doente e não podia andar"
+        "text": "Era estrangeiro sem família"
       },
       {
         "id": "d",
-        "text": "Era pobre e sem herança"
+        "text": "Ouvia o pai, mas não a mãe"
       }
     ],
     "correctOptionId": "a",
@@ -15329,9 +15329,9 @@
     "evidenceSpan": "não obedece à voz de seu pai",
     "feedbackCorrect": "A rebeldia é contra os pais.",
     "feedbackWrong": {
-      "b": "Ele tem pais.",
-      "c": "Não é doença.",
-      "d": "Pobreza não aparece."
+      "b": "Mesmo após ser corrigido, ele não dá ouvidos à voz do pai nem da mãe.",
+      "c": "Ele tem pais.",
+      "d": "O filho contumaz não obedece à voz de seu pai nem à voz de sua mãe."
     },
     "hint": "Veja o que o filho não fazia.",
     "learningObjective": "Escolher a leitura que o texto sustenta (21:18).",
@@ -15403,11 +15403,11 @@
       },
       {
         "id": "b",
-        "text": "venderás"
+        "text": "queimarás"
       },
       {
         "id": "c",
-        "text": "deixarás"
+        "text": "levarás"
       }
     ],
     "correctOptionId": "a",
@@ -15415,8 +15415,8 @@
     "evidenceSpan": "o enterrarás no mesmo dia",
     "feedbackCorrect": "O corpo não fica exposto.",
     "feedbackWrong": {
-      "b": "Vender não cabe.",
-      "c": "Deixar contradiz \"não permanecerá\"."
+      "b": "O corpo não fica no madeiro de noite; tu o enterrarás no mesmo dia.",
+      "c": "Não é \"levarás\". O versículo diz \"enterrarás\"."
     },
     "hint": "Pense no que se faz antes de cair a noite.",
     "learningObjective": "Lembrar a palavra exata do versículo (21:23).",
@@ -15447,11 +15447,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele mudou depois da correção"
+        "text": "A voz da mãe ficava fora dessa correção"
       },
       {
         "id": "b",
-        "text": "Os pais nunca o corrigiram"
+        "text": "Ele mudou depois da correção"
       },
       {
         "id": "c",
@@ -15463,8 +15463,8 @@
     "evidenceSpan": "mesmo após ser corrigido",
     "feedbackCorrect": "A correção foi recusada.",
     "feedbackWrong": {
-      "a": "Ele não mudou.",
-      "b": "Houve correção."
+      "a": "Ele não ouvia o pai nem a mãe, mesmo depois de já ter sido corrigido.",
+      "b": "Ele não mudou."
     },
     "hint": "Veja o que o filho fazia depois de corrigido.",
     "learningObjective": "Ligar o versículo ao seu contexto (21:18).",
@@ -15570,11 +15570,11 @@
       },
       {
         "id": "c",
-        "text": "Para que a cidade fique mais rica"
+        "text": "Para que a pena fique só em casa"
       },
       {
         "id": "d",
-        "text": "Para que o filho mude de cidade"
+        "text": "Para que os pais escapem da pena"
       }
     ],
     "correctOptionId": "b",
@@ -15583,8 +15583,8 @@
     "feedbackCorrect": "A pena ensina o povo.",
     "feedbackWrong": {
       "a": "Herança não é citada.",
-      "c": "Riqueza não.",
-      "d": "Ele não muda de cidade."
+      "c": "A pena é diante de todos, para que todo Israel ouça e tema.",
+      "d": "A cidade o apedreja para que todo Israel ouça e tema, não para poupar os pais."
     },
     "hint": "Veja o efeito sobre o povo todo.",
     "learningObjective": "Escolher a leitura que o texto sustenta (21:21).",
@@ -15910,7 +15910,7 @@
       },
       {
         "id": "b",
-        "text": "órfão"
+        "text": "preguiçoso"
       },
       {
         "id": "c",
@@ -15922,7 +15922,7 @@
     "evidenceSpan": "contumaz e rebelde",
     "feedbackCorrect": "O filho resiste aos pais.",
     "feedbackWrong": {
-      "b": "Órfão não tem pais.",
+      "b": "Não é \"preguiçoso\". O versículo diz \"rebelde\".",
       "c": "Doença não é desobediência."
     },
     "hint": "Lembre o temperamento que enfrenta a casa.",
@@ -16327,7 +16327,7 @@
       },
       {
         "id": "b",
-        "text": "Para guardar o grão no telhado"
+        "text": "Para impedir a subida ao telhado"
       },
       {
         "id": "c",
@@ -16335,7 +16335,7 @@
       },
       {
         "id": "d",
-        "text": "Para enfeitar a casa nova"
+        "text": "Para guardar o grão no telhado"
       }
     ],
     "correctOptionId": "a",
@@ -16343,9 +16343,9 @@
     "evidenceSpan": "para que não ponhas culpa de sangue",
     "feedbackCorrect": "A casa protege a vida.",
     "feedbackWrong": {
-      "b": "Grão não é citado.",
+      "b": "O parapeito é para não pores culpa de sangue se alguém cair do telhado.",
       "c": "Não é marca.",
-      "d": "Não é enfeite."
+      "d": "Grão não é citado."
     },
     "hint": "Veja o \"para que\" da mureta.",
     "learningObjective": "Escolher a leitura que o texto sustenta (22:8).",
@@ -16413,7 +16413,7 @@
     "options": [
       {
         "id": "a",
-        "text": "casará"
+        "text": "juntará"
       },
       {
         "id": "b",
@@ -16421,7 +16421,7 @@
       },
       {
         "id": "c",
-        "text": "vestirá"
+        "text": "oporá"
       }
     ],
     "correctOptionId": "b",
@@ -16429,8 +16429,8 @@
     "evidenceSpan": "não se furtará a eles",
     "feedbackCorrect": "Não se ignora o perdido.",
     "feedbackWrong": {
-      "a": "Casar não cabe.",
-      "c": "Vestir não cabe com animais."
+      "a": "Não é \"juntará\". O versículo diz \"furtará\".",
+      "c": "Não é \"oporá\". O versículo diz \"furtará\"."
     },
     "hint": "Pense em quem vira as costas ao que achou.",
     "learningObjective": "Lembrar a palavra exata do versículo (22:1).",
@@ -16461,7 +16461,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Animais não importam a Jesus"
+        "text": "Jesus espera o dono chegar"
       },
       {
         "id": "b",
@@ -16477,7 +16477,7 @@
     "evidenceSpan": "ajudarás a levantá-lo",
     "feedbackCorrect": "Jesus lembra que se tira o boi caído.",
     "feedbackWrong": {
-      "a": "Ele cita o boi.",
+      "a": "O verso manda ajudar a levantar o animal do irmão; não se espera o dono.",
       "b": "Ele aprova a ajuda."
     },
     "hint": "Veja o exemplo de Jesus sobre o boi no poço.",
@@ -16577,7 +16577,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus não liga para os animais"
+        "text": "Os filhotes ficam com a mãe"
       },
       {
         "id": "b",
@@ -16597,7 +16597,7 @@
     "evidenceSpan": "Deixarás a mãe ir livremente",
     "feedbackCorrect": "O cuidado chega à criação.",
     "feedbackWrong": {
-      "a": "Ele liga.",
+      "a": "Deixarás a mãe ir livremente e tomarás os filhotes para ti.",
       "c": "A mãe é poupada.",
       "d": "Há limite."
     },
@@ -16723,7 +16723,7 @@
       },
       {
         "id": "c",
-        "text": "O próximo cuida de si"
+        "text": "O amor fica na própria família"
       }
     ],
     "correctOptionId": "b",
@@ -16732,7 +16732,7 @@
     "feedbackCorrect": "Jesus resume a lei no amor ao próximo.",
     "feedbackWrong": {
       "a": "É preciso devolver.",
-      "c": "O amor cuida."
+      "c": "O boi ou a ovelha perdidos voltam ao irmão; o amor não fica só em casa."
     },
     "hint": "Veja o segundo mandamento citado por Jesus.",
     "learningObjective": "Ligar o versículo ao seu contexto (22:1).",
@@ -16839,11 +16839,11 @@
       },
       {
         "id": "c",
-        "text": "As mãos"
+        "text": "A enxada"
       },
       {
         "id": "d",
-        "text": "O carro"
+        "text": "As mãos"
       }
     ],
     "correctOptionId": "b",
@@ -16852,8 +16852,8 @@
     "feedbackCorrect": "Colher à mão, não ceifar.",
     "feedbackWrong": {
       "a": "O cesto é da vinha.",
-      "c": "As mãos podem.",
-      "d": "Carro não aparece."
+      "c": "Com as mãos colherás as espigas; na seara do próximo não usarás a foice.",
+      "d": "As mãos podem."
     },
     "hint": "Veja a ferramenta proibida.",
     "learningObjective": "Escolher a leitura que o texto sustenta (23:25).",
@@ -16969,7 +16969,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o irmão pagava juros"
+        "text": "No comércio, o irmão também paga juros"
       },
       {
         "id": "b",
@@ -16985,7 +16985,7 @@
     "evidenceSpan": "Ao estrangeiro emprestarás com juros",
     "feedbackCorrect": "O irmão é protegido.",
     "feedbackWrong": {
-      "a": "É o contrário.",
+      "a": "Ao estrangeiro emprestarás com juros; a teu irmão, não, para o Senhor te abençoar.",
       "b": "O estrangeiro podia pagar."
     },
     "hint": "Veja a diferença entre irmão e estrangeiro.",
@@ -17432,11 +17432,11 @@
       },
       {
         "id": "b",
-        "text": "perdoará"
+        "text": "receberá"
       },
       {
         "id": "c",
-        "text": "esquecerá"
+        "text": "afastará"
       }
     ],
     "correctOptionId": "a",
@@ -17444,8 +17444,8 @@
     "evidenceSpan": "certamente o requererá",
     "feedbackCorrect": "Deus cobra o voto.",
     "feedbackWrong": {
-      "b": "\"Perdoará\" contradiz o pecado.",
-      "c": "Deus não esquece."
+      "b": "Não é \"receberá\". O versículo diz \"requererá\".",
+      "c": "Não é \"afastará\". O versículo diz \"requererá\"."
     },
     "hint": "Pense no que Deus faz com a promessa adiada.",
     "learningObjective": "Lembrar a palavra exata do versículo (23:21).",
@@ -17845,7 +17845,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Para que a capa seque ao sol"
+        "text": "Para que o credor a use de noite"
       },
       {
         "id": "b",
@@ -17865,7 +17865,7 @@
     "evidenceSpan": "para que ele durma com ela",
     "feedbackCorrect": "A noite pede a capa.",
     "feedbackWrong": {
-      "a": "Secar não é o motivo.",
+      "a": "A capa volta para o pobre dormir com ela e te abençoar; não fica com o credor.",
       "c": "Juiz não aparece.",
       "d": "O credor não é o foco."
     },
@@ -17991,7 +17991,7 @@
       },
       {
         "id": "c",
-        "text": "Deus não ouve o trabalhador"
+        "text": "O clamor fica só na terra"
       }
     ],
     "correctOptionId": "a",
@@ -18000,7 +18000,7 @@
     "feedbackCorrect": "Tiago diz que o salário retido clama.",
     "feedbackWrong": {
       "b": "Não é quando quiser.",
-      "c": "Deus ouve."
+      "c": "O salário do pobre, retido, clama ao Senhor; não fica só na terra."
     },
     "hint": "Veja o que Tiago diz do salário retido.",
     "learningObjective": "Ligar o versículo ao seu contexto (24:15).",
@@ -18361,11 +18361,11 @@
       },
       {
         "id": "c",
-        "text": "Os sacerdotes junto da arca"
+        "text": "Os valentes no meio do povo"
       },
       {
         "id": "d",
-        "text": "Os pastores com os rebanhos"
+        "text": "Os que carregavam a arca"
       }
     ],
     "correctOptionId": "b",
@@ -18374,8 +18374,8 @@
     "feedbackCorrect": "Ele feriu os mais frágeis.",
     "feedbackWrong": {
       "a": "Não os capitães.",
-      "c": "Sacerdotes não aparecem.",
-      "d": "Pastores não aparecem."
+      "c": "O golpe foi nos fracos da retaguarda, não nos valentes do meio.",
+      "d": "Amaleque feriu os fracos que vinham atrás, quando estavas cansado e fatigado."
     },
     "hint": "Veja quem seguia atrás do povo.",
     "learningObjective": "Escolher a leitura que o texto sustenta (25:18).",
@@ -19118,15 +19118,15 @@
       },
       {
         "id": "b",
-        "text": "Uma terra fria e sem rios"
+        "text": "Uma terra regada pelo Nilo"
       },
       {
         "id": "c",
-        "text": "Uma terra de areia e de sal"
+        "text": "Uma terra que o povo edificou"
       },
       {
         "id": "d",
-        "text": "Uma terra cercada de muros"
+        "text": "Uma terra de areia e de sal"
       }
     ],
     "correctOptionId": "a",
@@ -19134,9 +19134,9 @@
     "evidenceSpan": "uma terra que mana leite e mel",
     "feedbackCorrect": "A terra é farta.",
     "feedbackWrong": {
-      "b": "Não é fria.",
-      "c": "Não é areia.",
-      "d": "Muros não são citados."
+      "b": "A confissão diz que ele nos trouxe a uma terra que mana leite e mel.",
+      "c": "Ele nos trouxe e nos deu esta terra, que mana leite e mel; não foi o povo que a edificou.",
+      "d": "Não é areia."
     },
     "hint": "Veja a imagem de fartura do verso.",
     "learningObjective": "Escolher a leitura que o texto sustenta (26:9).",
@@ -19208,11 +19208,11 @@
       },
       {
         "id": "b",
-        "text": "calou"
+        "text": "buscou"
       },
       {
         "id": "c",
-        "text": "cobrou"
+        "text": "calou"
       }
     ],
     "correctOptionId": "a",
@@ -19220,8 +19220,8 @@
     "evidenceSpan": "o Senhor ouviu nossa voz",
     "feedbackCorrect": "Deus responde ao clamor.",
     "feedbackWrong": {
-      "b": "\"Calou\" contradiz \"atentando\".",
-      "c": "\"Cobrou\" não cabe."
+      "b": "Não é \"buscou\". O versículo diz \"ouviu\".",
+      "c": "\"Calou\" contradiz \"atentando\"."
     },
     "hint": "Pense na resposta de Deus ao clamor.",
     "learningObjective": "Lembrar a palavra exata do versículo (26:7).",
@@ -19759,7 +19759,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus ignora o clamor"
+        "text": "O clamor parou no Egito"
       },
       {
         "id": "b",
@@ -19775,7 +19775,7 @@
     "evidenceSpan": "o Senhor ouviu nossa voz",
     "feedbackCorrect": "Na sarça, Deus diz que viu a aflição.",
     "feedbackWrong": {
-      "a": "Ele ouve.",
+      "a": "Clamamos ao Senhor, e ele ouviu a nossa voz e viu a nossa aflição.",
       "b": "Deus é quem ouve."
     },
     "hint": "Veja o que Deus diz a Moisés na sarça.",
@@ -19965,11 +19965,11 @@
     "options": [
       {
         "id": "a",
-        "text": "escondida"
+        "text": "pequena"
       },
       {
         "id": "b",
-        "text": "apagada"
+        "text": "escondida"
       },
       {
         "id": "c",
@@ -19981,8 +19981,8 @@
     "evidenceSpan": "de maneira bem distinta",
     "feedbackCorrect": "A lei fica legível.",
     "feedbackWrong": {
-      "a": "Escondida contradiz o propósito.",
-      "b": "Apagada também."
+      "a": "Não é \"pequena\". O versículo diz \"distinta\".",
+      "b": "Escondida contradiz o propósito."
     },
     "hint": "Pense em quem vai ler as pedras.",
     "learningObjective": "Lembrar a palavra exata do versículo (27:8).",
@@ -20472,7 +20472,7 @@
     "options": [
       {
         "id": "a",
-        "text": "inimigos"
+        "text": "príncipes"
       },
       {
         "id": "b",
@@ -20480,7 +20480,7 @@
       },
       {
         "id": "c",
-        "text": "escravos"
+        "text": "oficiais"
       }
     ],
     "correctOptionId": "b",
@@ -20488,8 +20488,8 @@
     "evidenceSpan": "Moisés e os anciãos",
     "feedbackCorrect": "Os líderes ordenam juntos.",
     "feedbackWrong": {
-      "a": "Inimigos não ordenam.",
-      "c": "Escravos não lideram."
+      "a": "Moisés e os anciãos de Israel ordenaram ao povo que guardasse os mandamentos.",
+      "c": "Quem ordena com Moisés, neste verso, são os anciãos de Israel."
     },
     "hint": "Pense em quem lidera com Moisés.",
     "learningObjective": "Lembrar a palavra exata do versículo (27:1).",
@@ -20528,7 +20528,7 @@
       },
       {
         "id": "c",
-        "text": "Josué esquece a ordem"
+        "text": "Josué escreve só parte da lei"
       }
     ],
     "correctOptionId": "a",
@@ -20537,7 +20537,7 @@
     "feedbackCorrect": "Josué escreve a lei no Ebal.",
     "feedbackWrong": {
       "b": "Quem escreve é Josué.",
-      "c": "Ele cumpre."
+      "c": "Nas pedras se escrevem todas as palavras desta lei, de maneira bem distinta."
     },
     "hint": "Veja o que Josué faz no Ebal.",
     "learningObjective": "Ligar o versículo ao seu contexto (27:8).",
@@ -21035,7 +21035,7 @@
       },
       {
         "id": "c",
-        "text": "Os outros não veem nada"
+        "text": "As boas obras humilham as nações"
       }
     ],
     "correctOptionId": "a",
@@ -21044,7 +21044,7 @@
     "feedbackCorrect": "Jesus diz que os outros veem e glorificam.",
     "feedbackWrong": {
       "b": "A luz aparece.",
-      "c": "Eles veem."
+      "c": "Os povos verão que és chamado pelo nome do Senhor e terão temor de ti."
     },
     "hint": "Veja o que Jesus diz da luz.",
     "learningObjective": "Ligar o versículo ao seu contexto (28:10).",
@@ -21233,7 +21233,7 @@
     "options": [
       {
         "id": "a",
-        "text": "cantarão"
+        "text": "tremerão"
       },
       {
         "id": "b",
@@ -21241,7 +21241,7 @@
       },
       {
         "id": "c",
-        "text": "comerão"
+        "text": "voltarão"
       }
     ],
     "correctOptionId": "b",
@@ -21249,8 +21249,8 @@
     "evidenceSpan": "fugirão da sua presença",
     "feedbackCorrect": "Os inimigos se dispersam.",
     "feedbackWrong": {
-      "a": "Cantar não cabe.",
-      "c": "Comer não cabe."
+      "a": "Não é \"tremerão\". O versículo diz \"fugirão\".",
+      "c": "Não é \"voltarão\". O versículo diz \"fugirão\"."
     },
     "hint": "Compare a dispersão em várias rotas para longe.",
     "learningObjective": "Lembrar a palavra exata do versículo (28:7).",
@@ -22248,11 +22248,11 @@
     "options": [
       {
         "id": "a",
-        "text": "esquecerá"
+        "text": "guiará"
       },
       {
         "id": "b",
-        "text": "venderá"
+        "text": "honrará"
       },
       {
         "id": "c",
@@ -22264,8 +22264,8 @@
     "evidenceSpan": "te multiplicará",
     "feedbackCorrect": "O povo cresce de novo.",
     "feedbackWrong": {
-      "a": "Esquecer contradiz \"te fará bem\".",
-      "b": "Vender não cabe."
+      "a": "Não é \"guiará\". O versículo diz \"multiplicará\".",
+      "b": "Não é \"honrará\". O versículo diz \"multiplicará\"."
     },
     "hint": "Pense no povo que cresce de novo na terra.",
     "learningObjective": "Lembrar a palavra exata do versículo (30:5).",
@@ -22759,7 +22759,7 @@
       },
       {
         "id": "b",
-        "text": "inimigos"
+        "text": "sacrifícios"
       },
       {
         "id": "c",
@@ -22772,7 +22772,7 @@
     "feedbackCorrect": "A volta vira obediência.",
     "feedbackWrong": {
       "a": "Desejos não se ordenam.",
-      "b": "Inimigos não se cumprem."
+      "b": "Não é \"sacrifícios\". O versículo diz \"mandamentos\"."
     },
     "hint": "Pense no que Deus ordena hoje.",
     "learningObjective": "Lembrar a palavra exata do versículo (30:8).",
@@ -23009,7 +23009,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vender"
+        "text": "procurar"
       },
       {
         "id": "b",
@@ -23025,7 +23025,7 @@
     "evidenceSpan": "aprendam a temer",
     "feedbackCorrect": "Os filhos aprendem reverência.",
     "feedbackWrong": {
-      "a": "Vender não cabe.",
+      "a": "Não é \"procurar\". O versículo diz \"temer\".",
       "c": "Esquecer contradiz \"aprendam\"."
     },
     "hint": "Pense no que 31:12 já pedia aos pais.",
@@ -23262,7 +23262,7 @@
     "options": [
       {
         "id": "a",
-        "text": "purificará"
+        "text": "dispersará"
       },
       {
         "id": "b",
@@ -23278,7 +23278,7 @@
     "evidenceSpan": "se prostituirá",
     "feedbackCorrect": "A idolatria é traição.",
     "feedbackWrong": {
-      "a": "Purificar também.",
+      "a": "Não é \"dispersará\". O versículo diz \"prostituirá\".",
       "b": "Arrepender contradiz \"me abandonará\"."
     },
     "hint": "Pense na traição à aliança no mesmo verso.",
@@ -24277,11 +24277,11 @@
     "options": [
       {
         "id": "a",
-        "text": "flores"
+        "text": "ventos"
       },
       {
         "id": "b",
-        "text": "festas"
+        "text": "espinhos"
       },
       {
         "id": "c",
@@ -24293,8 +24293,8 @@
     "evidenceSpan": "povoado de uivos",
     "feedbackCorrect": "O deserto era hostil.",
     "feedbackWrong": {
-      "a": "Flores contradizem \"deserta\".",
-      "b": "Festas também."
+      "a": "O ermo é povoado de uivos; o verso não fala de ventos.",
+      "b": "Ele o achou numa terra deserta, num ermo solitário povoado de uivos."
     },
     "hint": "Pense no som de um lugar ermo.",
     "learningObjective": "Lembrar a palavra exata do versículo (32:10).",
@@ -25539,11 +25539,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Até os anaquins pedirem a paz"
+        "text": "Até o fim dos quarenta anos no deserto"
       },
       {
         "id": "b",
-        "text": "Até o fim dos quarenta anos no deserto"
+        "text": "Até o Egito pedir paz a Israel"
       },
       {
         "id": "c",
@@ -25559,8 +25559,8 @@
     "evidenceSpan": "Até que o Senhor dê descanso a seus irmãos",
     "feedbackCorrect": "O descanso dos irmãos marca o fim.",
     "feedbackWrong": {
-      "a": "Os anaquins não aparecem.",
-      "b": "O deserto já tinha passado.",
+      "a": "O deserto já tinha passado.",
+      "b": "Eles seguem armados até o Senhor dar descanso aos irmãos, como já deu a vocês.",
       "c": "Moisés não é a condição."
     },
     "hint": "Veja o que os irmãos precisavam receber primeiro.",
@@ -27236,7 +27236,7 @@
       },
       {
         "id": "c",
-        "text": "Apenas no rio Eufrates"
+        "text": "Nas cidades e junto às portas"
       },
       {
         "id": "d",
@@ -27250,7 +27250,7 @@
     "feedbackWrong": {
       "a": "O verso fala de lugares abertos.",
       "b": "Esse é o lugar de Israel.",
-      "c": "O Eufrates não é citado."
+      "c": "As nações serviam os deuses nas montanhas, nos outeiros e sob toda árvore frondosa."
     },
     "hint": "Veja os lugares altos e as árvores.",
     "learningObjective": "Escolher a leitura que o texto sustenta (12:2).",
@@ -28249,7 +28249,7 @@
       },
       {
         "id": "c",
-        "text": "Fugiria delas para o deserto vazio"
+        "text": "Pagaria tributo a todas elas"
       },
       {
         "id": "d",
@@ -28262,7 +28262,7 @@
     "feedbackCorrect": "A bênção dá liberdade.",
     "feedbackWrong": {
       "a": "Israel não tomaria empréstimo.",
-      "c": "Fugir não é citado.",
+      "c": "Emprestarás a muitas nações e as dominarás; elas não te dominarão.",
       "d": "Não seria dominado."
     },
     "hint": "Veja o que Israel faria com as nações.",
@@ -28331,11 +28331,11 @@
     "options": [
       {
         "id": "a",
-        "text": "rebanhos"
+        "text": "caminhos"
       },
       {
         "id": "b",
-        "text": "tesouros"
+        "text": "votos"
       },
       {
         "id": "c",
@@ -28347,8 +28347,8 @@
     "evidenceSpan": "guardai os Seus mandamentos",
     "feedbackCorrect": "Obedecer é ouvir a voz.",
     "feedbackWrong": {
-      "a": "Rebanhos não são de Deus aqui.",
-      "b": "Tesouros não se guardam \"ouvindo\"."
+      "a": "Seguireis o Senhor, o temereis e guardareis os seus mandamentos.",
+      "b": "O que se guarda, ouvindo a voz dele, são os mandamentos, não votos."
     },
     "hint": "Perceba o que se cumpre no temor e na adoração.",
     "learningObjective": "Lembrar a palavra exata do versículo (13:4).",
@@ -28383,11 +28383,11 @@
       },
       {
         "id": "b",
-        "text": "Deus não liga para os pobres"
+        "text": "A bênção abundante deixa o pobre como está"
       },
       {
         "id": "c",
-        "text": "Os pobres são culpa de Deus"
+        "text": "O irmão pobre fica fora da herança"
       }
     ],
     "correctOptionId": "a",
@@ -28395,8 +28395,8 @@
     "evidenceSpan": "não haverá pobres entre ti",
     "feedbackCorrect": "Deus quer um povo sem miséria.",
     "feedbackWrong": {
-      "b": "Ele cuida deles.",
-      "c": "Deus abençoa."
+      "b": "Não haverá pobres entre ti, pois o Senhor te abençoará na terra da herança.",
+      "c": "A bênção é na terra que ele te dá por herança, para que a possuas."
     },
     "hint": "Veja o que a bênção traria.",
     "learningObjective": "Ligar o versículo ao seu contexto (15:4).",
@@ -29014,7 +29014,7 @@
       },
       {
         "id": "c",
-        "text": "defende"
+        "text": "esconde"
       }
     ],
     "correctOptionId": "a",
@@ -29023,7 +29023,7 @@
     "feedbackCorrect": "O suborno destrói a justiça.",
     "feedbackWrong": {
       "b": "Proteger é o contrário.",
-      "c": "Defender também."
+      "c": "Não é \"esconde\". O versículo diz \"subverte\"."
     },
     "hint": "Pense no estrago do suborno no julgamento.",
     "learningObjective": "Lembrar a palavra exata do versículo (16:19).",
@@ -29344,11 +29344,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ferida"
+        "text": "depressa"
       },
       {
         "id": "b",
-        "text": "presa"
+        "text": "longe"
       },
       {
         "id": "c",
@@ -29360,8 +29360,8 @@
     "evidenceSpan": "a mãe ir livremente",
     "feedbackCorrect": "A mãe é poupada.",
     "feedbackWrong": {
-      "a": "\"Ferida\" não é cuidado.",
-      "b": "\"Presa\" contradiz \"Deixarás\"."
+      "a": "Deixarás a mãe ir livremente e tomarás os filhotes para ti.",
+      "b": "O cuidado é soltar a mãe livremente, não mandá-la para longe."
     },
     "hint": "Pense no que se faz com a ave que choca.",
     "learningObjective": "Lembrar a palavra exata do versículo (22:7).",
@@ -29392,7 +29392,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A pena vai para o irmão"
+        "text": "A testemunha paga só parte do dano"
       },
       {
         "id": "b",
@@ -29400,7 +29400,7 @@
       },
       {
         "id": "c",
-        "text": "A pena é perdoada"
+        "text": "A pena vai para o irmão"
       }
     ],
     "correctOptionId": "b",
@@ -29408,8 +29408,8 @@
     "evidenceSpan": "vida por vida",
     "feedbackCorrect": "A medida é igual.",
     "feedbackWrong": {
-      "a": "O irmão é protegido.",
-      "c": "Não há perdão aqui."
+      "a": "O olho não terá compaixão: vida por vida, olho por olho, a medida inteira.",
+      "c": "O irmão é protegido."
     },
     "hint": "Veja a medida da pena.",
     "learningObjective": "Ligar o versículo ao seu contexto (19:21).",
@@ -29685,11 +29685,11 @@
       },
       {
         "id": "b",
-        "text": "cantem"
+        "text": "fujam"
       },
       {
         "id": "c",
-        "text": "durmam"
+        "text": "lembrem"
       }
     ],
     "correctOptionId": "a",
@@ -29697,8 +29697,8 @@
     "evidenceSpan": "o ouçam, e temam",
     "feedbackCorrect": "A pena gera temor.",
     "feedbackWrong": {
-      "b": "Cantar não impede o mal.",
-      "c": "Dormir também não."
+      "b": "O verso não manda fugir: ouvem, temem e não tornam a fazer o mal.",
+      "c": "Os que restarem hão de ouvir e temer, para nunca mais cometer esse mal."
     },
     "hint": "Pense no que a notícia da pena causa no povo.",
     "learningObjective": "Lembrar a palavra exata do versículo (19:20).",
@@ -30067,7 +30067,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cristo foge da cruz"
+        "text": "O madeiro não tem maldição"
       },
       {
         "id": "b",
@@ -30075,7 +30075,7 @@
       },
       {
         "id": "c",
-        "text": "O madeiro não tem maldição"
+        "text": "Só o réu carrega essa maldição"
       }
     ],
     "correctOptionId": "b",
@@ -30083,8 +30083,8 @@
     "evidenceSpan": "maldito de Deus",
     "feedbackCorrect": "Paulo aplica o verso à cruz.",
     "feedbackWrong": {
-      "a": "Ele foi à cruz.",
-      "c": "Há maldição."
+      "a": "Há maldição.",
+      "c": "O que é pendurado no madeiro é maldito de Deus; Cristo leva essa maldição."
     },
     "hint": "Veja o que Paulo diz de Cristo.",
     "learningObjective": "Ligar o versículo ao seu contexto (21:23).",
@@ -30267,15 +30267,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Dois cestos para as uvas"
+        "text": "Dois pesos de ouro iguais"
       },
       {
         "id": "b",
-        "text": "Duas portas na mesma casa"
+        "text": "Uma medida de efa justa"
       },
       {
         "id": "c",
-        "text": "Dois pesos de ouro iguais"
+        "text": "Dois siclos de peso igual"
       },
       {
         "id": "d",
@@ -30287,9 +30287,9 @@
     "evidenceSpan": "duas sortes de efa",
     "feedbackCorrect": "Uma só medida.",
     "feedbackWrong": {
-      "a": "Cestos não.",
-      "b": "Portas não.",
-      "c": "Ouro não é citado."
+      "a": "Ouro não é citado.",
+      "b": "O que não terás em casa são duas efas, uma grande e uma pequena.",
+      "c": "O verso fala de duas sortes de efa, não de dois siclos iguais."
     },
     "hint": "Veja a medida proibida em dobro.",
     "learningObjective": "Escolher a leitura que o texto sustenta (25:14).",
@@ -30357,11 +30357,11 @@
     "options": [
       {
         "id": "a",
-        "text": "bronze"
+        "text": "tábuas"
       },
       {
         "id": "b",
-        "text": "ouro"
+        "text": "traves"
       },
       {
         "id": "c",
@@ -30373,8 +30373,8 @@
     "evidenceSpan": "um altar de pedras",
     "feedbackCorrect": "O altar é simples.",
     "feedbackWrong": {
-      "a": "Bronze também não.",
-      "b": "Ouro não aparece."
+      "a": "Não é \"tábuas\". O versículo diz \"pedras\".",
+      "b": "Não é \"traves\". O versículo diz \"pedras\"."
     },
     "hint": "Veja o que se levantou no Ebal em 27:4.",
     "learningObjective": "Lembrar a palavra exata do versículo (27:5).",
@@ -30405,7 +30405,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel dominou os egípcios"
+        "text": "A grandeza deles nasceu de um bom trato"
       },
       {
         "id": "b",
@@ -30413,7 +30413,7 @@
       },
       {
         "id": "c",
-        "text": "O Egito os tratou como irmãos"
+        "text": "Ser nação grande os livrou da dura servidão"
       }
     ],
     "correctOptionId": "b",
@@ -30421,8 +30421,8 @@
     "evidenceSpan": "nos impuseram uma dura servidão",
     "feedbackCorrect": "A grandeza virou escravidão.",
     "feedbackWrong": {
-      "a": "É o contrário.",
-      "c": "Não foram irmãos."
+      "a": "Eram muitos, mas os egípcios os oprimiram com dura servidão.",
+      "c": "Os egípcios maltrataram, oprimiram e impuseram uma dura servidão."
     },
     "hint": "Veja o que os egípcios fizeram.",
     "learningObjective": "Ligar o versículo ao seu contexto (26:6).",

@@ -206,16 +206,16 @@
       "question": "Em Lucas 22:44, o suor de Jesus se tornou gotas de quê?",
       "verseRef": "Lucas 22:44",
       "options": [
-        { "id": "a", "text": "água" },
-        { "id": "b", "text": "lágrimas" },
+        { "id": "a", "text": "vinho" },
+        { "id": "b", "text": "óleo" },
         { "id": "c", "text": "sangue" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "como gotas de sangue",
       "feedbackCorrect": "Na agonia, o suor se tornou como gotas de sangue sobre a terra.",
       "feedbackWrong": {
-        "a": "O versículo não fala em água. O suor virou como gotas de sangue.",
-        "b": "Lágrimas não aparecem aqui. O texto fala em gotas de sangue."
+        "a": "O suor não vira vinho. O texto diz gotas de sangue.",
+        "b": "Óleo não entra nesta cena. O suor se tornou como gotas de sangue."
       },
       "hint": "Veja no que o suor se transformou.",
       "learningObjective": "Lembrar a imagem concreta do suor de Jesus na agonia.",
@@ -290,7 +290,7 @@
       "verseRef": "Lucas 22:40",
       "options": [
         { "id": "a", "text": "A oração visa impedir a queda na tentação" },
-        { "id": "b", "text": "A oração começa somente após a queda" },
+        { "id": "b", "text": "A oração começa depois que a queda acontece" },
         { "id": "c", "text": "O sono funciona como fuga da tentação" },
         { "id": "d", "text": "O anjo ora no lugar dos discípulos" }
       ],
@@ -298,7 +298,7 @@
       "evidenceSpan": "Orem para que não caiam em tentação",
       "feedbackCorrect": "Jesus liga a oração a um fim. Não cair em tentação.",
       "feedbackWrong": {
-        "b": "O texto não põe a oração depois da queda. Ela existe para evitá-la.",
+        "b": "Jesus pede oração para não cair em tentação. A oração vem antes da queda.",
         "c": "O sono não é a saída. Jesus pede oração contra a tentação.",
         "d": "O anjo conforta Jesus. A oração pedida é a dos discípulos."
       },
@@ -456,14 +456,14 @@
       "verseRef": "Lucas 22:44",
       "options": [
         { "id": "a", "text": "agonia" },
-        { "id": "b", "text": "silêncio" },
+        { "id": "b", "text": "dúvida" },
         { "id": "c", "text": "paz" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "em agonia, orava mais intensamente",
       "feedbackCorrect": "Agonia é o nome do sofrimento em que a oração fica mais intensa.",
       "feedbackWrong": {
-        "b": "O texto não descreve silêncio. Nomeia a agonia de Jesus.",
+        "b": "O texto não chama o momento de dúvida. Jesus orava em agonia.",
         "c": "Não é paz. O versículo chama esse momento de agonia."
       },
       "hint": "Leia a condição de Jesus logo antes de orava.",

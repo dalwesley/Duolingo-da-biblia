@@ -233,14 +233,14 @@
       },
       "options": [
         { "id": "a", "text": "Distância por causa da lepra" },
-        { "id": "b", "text": "Festa de entrada na aldeia" },
+        { "id": "b", "text": "Eles entram no meio do povo" },
         { "id": "c", "text": "Pedido de guia na viagem" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "pararam à distância",
       "feedbackCorrect": "Eles param à distância, como fazia quem vivia afastado por causa da lepra.",
       "feedbackWrong": {
-        "b": "Não há festa. O encontro começa com os leprosos parados longe.",
+        "b": "Eles não entram no meio do povo. Os dez param à distância.",
         "c": "O versículo não pede um guia. Mostra a distância em que eles param."
       },
       "hint": "Veja onde os leprosos se colocam diante de Jesus.",
@@ -291,7 +291,7 @@
       "options": [
         { "id": "a", "text": "Dos dez curados, só o estrangeiro volta para dar glória" },
         { "id": "b", "text": "Os nove voltam primeiro e o samaritano fica longe" },
-        { "id": "c", "text": "Jesus cura só o estrangeiro e deixa os nove doentes" },
+        { "id": "c", "text": "Jesus cura o estrangeiro e deixa os nove doentes" },
         { "id": "d", "text": "O samaritano se recusa a ir até os sacerdotes" }
       ],
       "correctOptionId": "a",
@@ -299,7 +299,7 @@
       "feedbackCorrect": "Jesus contrapõe os dez curados aos nove ausentes. Só o estrangeiro voltou.",
       "feedbackWrong": {
         "b": "Os nove não voltam. A pergunta de Jesus é justamente onde eles estão.",
-        "c": "Os dez foram purificados. O contraste é sobre quem voltou, não sobre quem sarou.",
+        "c": "Os dez foram purificados no caminho. Jesus pergunta onde estão os nove.",
         "d": "Nada diz que ele recusou a ordem. Ele foi purificado no caminho e voltou."
       },
       "hint": "Ouça a pergunta de Jesus sobre os nove e o estrangeiro.",
@@ -332,16 +332,16 @@
       "question": "Em Lucas 17:15, o que o homem dava a Deus em alta voz?",
       "verseRef": "Lucas 17:15",
       "options": [
-        { "id": "a", "text": "ofertas" },
+        { "id": "a", "text": "queixas" },
         { "id": "b", "text": "glória" },
-        { "id": "c", "text": "graças" }
+        { "id": "c", "text": "paz" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "dando glória a Deus",
       "feedbackCorrect": "Ele retorna dando glória a Deus em alta voz, ao perceber a cura.",
       "feedbackWrong": {
-        "a": "Ele não traz ofertas: dá glória a Deus em alta voz.",
-        "c": "Graças não é a palavra do versículo. Ele dá outra coisa a Deus em alta voz."
+        "a": "Não é \"queixas\". O versículo diz \"glória\".",
+        "c": "Paz não é o que ele dá em alta voz. O texto diz glória."
       },
       "hint": "Olhe o que ele oferece a Deus logo depois de retornar.",
       "learningObjective": "Identificar o que o retorno entrega a Deus.",

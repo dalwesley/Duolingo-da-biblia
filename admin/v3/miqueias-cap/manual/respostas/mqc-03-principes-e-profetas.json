@@ -183,13 +183,13 @@
       "options": [
         { "id": "a", "text": "O que é justo" },
         { "id": "b", "text": "Como silenciar o povo" },
-        { "id": "c", "text": "Como enriquecer sem limite" },
+        { "id": "c", "text": "Como calar o que é justo" },
         { "id": "d", "text": "Como esconder a face de Deus" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O texto fala de justiça, não de silêncio.",
-        "c": "O texto não manda enriquecer sem limite.",
+        "c": "O texto pergunta se não lhes cabe saber o que é justo.",
         "d": "Esconder a face é ação do Senhor em 3:4."
       }
     },
@@ -224,13 +224,13 @@
       "learningObjective": "Lembrar o juízo sobre os falsos profetas.",
       "evidence": ["Miqueias 3:6"],
       "options": [
-        { "id": "a", "text": "festa" },
+        { "id": "a", "text": "tristeza" },
         { "id": "b", "text": "noite" },
         { "id": "c", "text": "luz" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Festa\" não aparece em 3:6.",
+        "a": "Não é \"tristeza\". O versículo diz \"noite\".",
         "c": "O texto fala de noite e escuridão, não de luz."
       }
     },
@@ -247,7 +247,7 @@
       "passageA": { "ref": "Miqueias 3:8" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Diante de líderes e profetas corruptos, Miquéias declara a transgressão pelo Espírito."
+        "text": "Miqueias fala aos líderes de Israel que odeiam o bem."
       },
       "options": [
         { "id": "a", "text": "Espírito para declarar transgressão" },
@@ -308,13 +308,13 @@
       "evidence": ["Miqueias 3:4–5"],
       "options": [
         { "id": "a", "text": "O mal fecha o ouvido de Deus enquanto vendem paz" },
-        { "id": "b", "text": "O Senhor sempre ouve quem clama, sem condição" },
+        { "id": "b", "text": "O Senhor ouve quem clama mesmo depois do mal" },
         { "id": "c", "text": "Os profetas certos cobram comida para anunciar guerra" },
         { "id": "d", "text": "Não há ligação entre obras e resposta divina" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "3:4 diz que não os ouvirá.",
+        "b": "3:4 diz que o Senhor não os ouvirá, porque fizeram o mal.",
         "c": "Quem cobra comida em 3:5 são os falsos.",
         "d": "3:4 liga o mal nas obras ao silêncio de Deus."
       }
@@ -351,13 +351,13 @@
       "evidence": ["Miqueias 3:6"],
       "options": [
         { "id": "a", "text": "Portanto" },
-        { "id": "b", "text": "Talvez" },
-        { "id": "c", "text": "Nunca" }
+        { "id": "b", "text": "Porque" },
+        { "id": "c", "text": "Contudo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Talvez\" não abre 3:6.",
-        "c": "\"Nunca\" não aparece em 3:6."
+        "b": "Não é \"Porque\". O versículo diz \"Portanto\".",
+        "c": "Não é \"Contudo\". O versículo diz \"Portanto\"."
       }
     },
     {
@@ -374,12 +374,12 @@
       "passageB": { "ref": "Jeremias 6:14" },
       "options": [
         { "id": "a", "text": "Paz falsa ao povo" },
-        { "id": "b", "text": "Cura completa sem juízo" },
+        { "id": "b", "text": "Cura que apaga a ferida" },
         { "id": "c", "text": "Silêncio total dos profetas" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos denunciam paz enganosa, não cura completa.",
+        "b": "Os dois denunciam paz anunciada quando a ferida continua.",
         "c": "Eles falam; o problema é o conteúdo."
       }
     },
@@ -433,13 +433,13 @@
         { "id": "a", "text": "O Espírito enche para declarar a transgressão" },
         { "id": "b", "text": "Odiar o bem não traz consequência alguma" },
         { "id": "c", "text": "Paz comprada com comida é sinal de verdade" },
-        { "id": "d", "text": "Miquéias fala só por raiva pessoal" }
+        { "id": "d", "text": "Miquéias fala movido por raiva pessoal" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "3:4 mostra o Senhor escondendo a face.",
         "c": "3:5 denuncia essa paz.",
-        "d": "3:8 aponta o Espírito do SENHOR."
+        "d": "3:8 aponta o Espírito do Senhor, não uma raiva pessoal."
       }
     },
     {
@@ -475,12 +475,12 @@
       "options": [
         { "id": "a", "text": "esconder" },
         { "id": "b", "text": "declarar" },
-        { "id": "c", "text": "vender" }
+        { "id": "c", "text": "cobrar" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Esconder\" é o oposto da missão em 3:8.",
-        "c": "\"Vender\" descreve os falsos, não Miquéias."
+        "c": "Não é \"cobrar\". O versículo diz \"declarar\"."
       }
     },
     {

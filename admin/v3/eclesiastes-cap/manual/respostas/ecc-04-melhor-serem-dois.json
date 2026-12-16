@@ -134,7 +134,7 @@
       "verseRef": "Eclesiastes 4:10",
       "options": [
         { "id": "a", "text": "O outro o levanta" },
-        { "id": "b", "text": "Os dois caem juntos sem ajuda" },
+        { "id": "b", "text": "Um derruba o outro na queda" },
         { "id": "c", "text": "Ninguém pode se levantar" },
         { "id": "d", "text": "O solitário fica mais rico" }
       ],
@@ -142,7 +142,7 @@
       "evidenceSpan": "se um cair, o outro o levanta",
       "feedbackCorrect": "Se um cair, o outro o levanta.",
       "feedbackWrong": {
-        "b": "O texto mostra o contrário: um levanta o outro.",
+        "b": "4:10 diz que, se um cair, o outro o levanta.",
         "c": "Há quem ajude quando há companhia.",
         "d": "O versículo fala de queda e ajuda, não de riqueza."
       },
@@ -258,7 +258,7 @@
         { "id": "a", "text": "São melhores dois porque a recompensa do trabalho melhora" },
         { "id": "b", "text": "São melhores dois porque o trabalho desaparece" },
         { "id": "c", "text": "São melhores dois porque a solidão enriquece" },
-        { "id": "d", "text": "São melhores dois porque ninguém nunca cai" }
+        { "id": "d", "text": "São melhores dois porque a queda acaba" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "pois têm melhor recompensa pelo seu trabalho",
@@ -266,7 +266,7 @@
       "feedbackWrong": {
         "b": "O trabalho continua; a recompensa é que melhora.",
         "c": "A solidão é o problema da cena, não a solução.",
-        "d": "4:10 admite a queda; a ajuda é o ponto."
+        "d": "4:10 admite a queda; o ganho é haver quem levante."
       },
       "hint": "Note a causa ligada à recompensa do trabalho.",
       "learningObjective": "Ligar a vantagem dos dois à recompensa.",

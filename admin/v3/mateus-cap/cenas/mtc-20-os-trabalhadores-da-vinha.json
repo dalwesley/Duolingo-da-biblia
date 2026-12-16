@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Tempo nenhum, só a espera"
+          "text": "Tempo nenhum, na espera"
         },
         {
           "id": "b",
@@ -261,7 +261,7 @@
       "evidenceSpan": "trabalharam apenas uma hora",
       "feedbackCorrect": "A queixa diz que os últimos trabalharam apenas uma hora.",
       "feedbackWrong": {
-        "a": "Eles trabalharam. A queixa fala de uma hora, não de tempo nenhum.",
+        "a": "Eles trabalharam. A queixa fala de uma hora, não de espera vazia.",
         "b": "O dia inteiro, com fadiga e calor, é o que os primeiros dizem de si.",
         "d": "O texto não iguala o tempo. Os últimos trabalharam uma hora."
       },
@@ -335,11 +335,11 @@
         },
         {
           "id": "b",
-          "text": "calar"
+          "text": "lutar"
         },
         {
           "id": "c",
-          "text": "agradecer"
+          "text": "conspirar"
         }
       ],
       "correctOptionId": "a",
@@ -347,8 +347,8 @@
       "evidenceSpan": "começaram a murmurar contra o dono da casa",
       "feedbackCorrect": "Ao receber o denário, eles começaram a murmurar contra o dono.",
       "feedbackWrong": {
-        "b": "Eles não se calaram. O texto diz que começaram a murmurar.",
-        "c": "Não há gratidão no versículo. Eles começaram a murmurar."
+        "b": "Não é \"lutar\". O versículo diz \"murmurar\".",
+        "c": "Não é \"conspirar\". O versículo diz \"murmurar\"."
       },
       "hint": "É o verbo da reação logo depois de receber o salário.",
       "learningObjective": "Lembrar o verbo que descreve a reação dos primeiros.",
@@ -383,7 +383,7 @@
         },
         {
           "id": "b",
-          "text": "Os últimos ficam sem paga"
+          "text": "Os últimos ficam de fora"
         },
         {
           "id": "c",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os últimos receberam o salário"
+          "text": "Os primeiros nada receberam no fim"
         },
         {
           "id": "b",
@@ -514,7 +514,7 @@
       "evidenceSpan": "pensaram que receberiam mais; porém, também cada um deles recebeu um denário",
       "feedbackCorrect": "Eles pensaram em receber mais, porém cada um recebeu um denário.",
       "feedbackWrong": {
-        "a": "Os primeiros também receberam. O texto diz cada um deles.",
+        "a": "Os primeiros receberam. O texto diz que cada um deles recebeu um denário.",
         "b": "Ninguém recebeu o dobro. Cada um dos primeiros recebeu um denário.",
         "d": "O pagamento acontece ao anoitecer, não fica para outro dia."
       },
@@ -586,11 +586,11 @@
       "options": [
         {
           "id": "a",
-          "text": "comparou"
+          "text": "juntou"
         },
         {
           "id": "b",
-          "text": "juntou"
+          "text": "preferiu"
         },
         {
           "id": "c",
@@ -602,8 +602,8 @@
       "evidenceSpan": "você os igualou a nós",
       "feedbackCorrect": "A queixa é esta: o dono igualou quem trabalhou uma hora aos primeiros.",
       "feedbackWrong": {
-        "a": "O verbo da queixa não é comparar. Eles dizem que ele os igualou.",
-        "b": "O texto não diz que ele os juntou. Diz que os igualou."
+        "a": "O texto não diz que ele os juntou. Diz que os igualou.",
+        "b": "Não é \"preferiu\". O versículo diz \"igualou\"."
       },
       "hint": "Observe o verbo entre os últimos e o grupo dos primeiros.",
       "learningObjective": "Identificar o verbo que carrega a queixa de igualdade.",
@@ -754,7 +754,7 @@
         },
         {
           "id": "b",
-          "text": "O último ficou sem pagamento algum"
+          "text": "O último ficou fora do pagamento"
         },
         {
           "id": "c",

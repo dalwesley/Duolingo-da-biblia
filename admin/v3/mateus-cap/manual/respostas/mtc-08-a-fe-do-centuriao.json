@@ -229,7 +229,7 @@
       "passageA": { "ref": "Mateus 8:9" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Quem tem autoridade fala, e a ordem dada se cumpre."
+        "text": "Em Cafarnaum, um centurião romano se aproxima de Jesus com um pedido."
       },
       "options": [
         { "id": "a", "text": "Autoridade que se cumpre" },
@@ -292,7 +292,7 @@
         { "id": "a", "text": "Justifica a confiança com a vida de comando que ele tem" },
         { "id": "b", "text": "Desfaz o pedido e põe fim ao encontro" },
         { "id": "c", "text": "Passa a cura para os soldados que o servem" },
-        { "id": "d", "text": "Admite que suas ordens quase nunca se cumprem" }
+        { "id": "d", "text": "Admite que as ordens dele quase sempre falham" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "sou um homem sujeito à autoridade",
@@ -300,7 +300,7 @@
       "feedbackWrong": {
         "b": "A fala não cancela o pedido. Ela diz por que ele confia.",
         "c": "Os soldados ilustram a obediência. Não são enviados para curar.",
-        "d": "O texto mostra o contrário: ele manda, e eles fazem."
+        "d": "O texto mostra o contrário: ele manda, e o soldado faz."
       },
       "hint": "Pense no que a comparação acrescenta ao pedido anterior.",
       "learningObjective": "Relacionar a comparação com soldados ao pedido que ele fez.",
@@ -333,7 +333,7 @@
       "verseRef": "Mateus 8:9",
       "options": [
         { "id": "a", "text": "lei" },
-        { "id": "b", "text": "ordem" },
+        { "id": "b", "text": "tradição" },
         { "id": "c", "text": "autoridade" }
       ],
       "correctOptionId": "c",
@@ -341,7 +341,7 @@
       "feedbackCorrect": "Ele está sujeito à autoridade, e é isso que explica a confiança numa ordem.",
       "feedbackWrong": {
         "a": "O texto não fala em lei. Ele nomeia outra coisa a que está sujeito.",
-        "b": "Ordens aparecem em seguida. A palavra do versículo é outra."
+        "b": "O texto não fala em tradição. Ele nomeia outra coisa a que está sujeito."
       },
       "hint": "Veja o termo que vem depois de sujeito à.",
       "learningObjective": "Lembrar o termo com que ele explica a própria confiança.",
@@ -412,7 +412,7 @@
       "question": "Que leitura Mateus 8:10–11 sustenta sobre quem se assenta no Reino?",
       "verseRef": "Mateus 8:10–11",
       "options": [
-        { "id": "a", "text": "Jesus reserva a mesa só a quem é de Israel" },
+        { "id": "a", "text": "Jesus reserva a mesa a quem é de Israel" },
         { "id": "b", "text": "A admiração de Jesus é uma recusa do pedido" },
         { "id": "c", "text": "Os patriarcas ficam de fora do Reino dos Céus" },
         { "id": "d", "text": "Gente de longe se assenta com os patriarcas" }
@@ -421,7 +421,7 @@
       "evidenceSpan": "muitos virão do Oriente e do Ocidente",
       "feedbackCorrect": "Jesus aponta muitos que virão de longe se assentar com os patriarcas.",
       "feedbackWrong": {
-        "a": "O texto abre a mesa a muitos que vêm de longe, não só a Israel.",
+        "a": "O texto abre a mesa a muitos que vêm de longe.",
         "b": "A admiração não é recusa. Em seguida ele fala de gente à mesa.",
         "c": "Abraão, Isaque e Jacó estão à mesa, não fora dela."
       },

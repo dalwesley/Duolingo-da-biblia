@@ -176,7 +176,7 @@
       "verseRef": "João 2:1",
       "options": [
         { "id": "a", "text": "Em Caná da Galiléia" },
-        { "id": "b", "text": "Em Jerusalém, na festa" },
+        { "id": "b", "text": "Em Jerusalém, no templo" },
         { "id": "c", "text": "Junto ao tanque de Betesda" },
         { "id": "d", "text": "No poço deixado por Jacó" }
       ],
@@ -184,7 +184,7 @@
       "evidenceSpan": "houve um casamento em Caná da Galiléia",
       "feedbackCorrect": "O casamento foi em Caná da Galiléia, e a mãe de Jesus estava ali.",
       "feedbackWrong": {
-        "b": "Jerusalém e a festa aparecem em João 5, não neste casamento.",
+        "b": "Jerusalém e o templo são outra cena; o casamento é em Caná.",
         "c": "Betesda é o tanque de João 5, não o lugar do casamento.",
         "d": "O poço de Jacó aparece em João 4, na conversa com a samaritana."
       },
@@ -241,10 +241,10 @@
       "passageA": { "ref": "João 4:14" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Jesus oferece uma água que acaba com a sede e se torna fonte em quem bebe."
+        "text": "À beira do poço de Sicar, Jesus conversa com uma mulher samaritana."
       },
       "options": [
-        { "id": "a", "text": "Vinho servido na festa" },
+        { "id": "a", "text": "Sede que volta depois" },
         { "id": "b", "text": "Cura junto ao tanque" },
         { "id": "c", "text": "Água que mata a sede" }
       ],
@@ -252,7 +252,7 @@
       "evidenceSpan": "nunca mais terá sede",
       "feedbackCorrect": "A água que Jesus dá acaba com a sede e se torna fonte em quem bebe.",
       "feedbackWrong": {
-        "a": "O vinho é o problema de Caná, não o dom descrito neste versículo.",
+        "a": "A água que Jesus dá não deixa a sede voltar.",
         "b": "O tanque de Betesda é outra cena. Aqui Jesus fala da água que ele dá."
       },
       "hint": "Compare o versículo com o fato ao lado.",
@@ -344,7 +344,7 @@
       "options": [
         { "id": "a", "text": "Ela orienta os serventes a obedecer a Jesus" },
         { "id": "b", "text": "Ela pede vinho novo aos serventes" },
-        { "id": "c", "text": "Ela encerra a festa naquele momento" },
+        { "id": "c", "text": "Ela encerra o casamento naquele momento" },
         { "id": "d", "text": "Ela manda Jesus embora de Caná" }
       ],
       "correctOptionId": "a",
@@ -352,7 +352,7 @@
       "feedbackCorrect": "A mãe aponta os serventes para a palavra de Jesus: obedeçam ao que ele disser.",
       "feedbackWrong": {
         "b": "Ela não pede vinho aos serventes. Ela os manda obedecer a Jesus.",
-        "c": "Nada no versículo encerra a festa. A ordem é obedecer.",
+        "c": "Nada no versículo encerra o casamento. A ordem é obedecer.",
         "d": "Ela não manda Jesus embora. Ela conduz os serventes à obediência."
       },
       "hint": "Leia a ordem que a mãe dá aos serventes.",
@@ -574,14 +574,14 @@
       "options": [
         { "id": "a", "text": "Sede que o poço resolve" },
         { "id": "b", "text": "Água viva no interior" },
-        { "id": "c", "text": "Festa sem vinho em Caná" }
+        { "id": "c", "text": "Água que aumenta a sede" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "será nele uma fonte a jorrar para a vida eterna",
       "feedbackCorrect": "Nos dois textos, a água que Jesus dá brota no interior de quem crê.",
       "feedbackWrong": {
         "a": "O poço não resolve a sede para sempre, como Jesus acaba de dizer.",
-        "c": "Caná é outra cena. Aqui a ponte é a água que fica na pessoa."
+        "c": "A água que Jesus dá não aumenta a sede. Ela fica na pessoa."
       },
       "hint": "Leia o convite de Jesus no grande dia da festa.",
       "learningObjective": "Ligar a fonte de João 4:14 aos rios de água viva em João 7.",

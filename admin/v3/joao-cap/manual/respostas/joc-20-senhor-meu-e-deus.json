@@ -397,9 +397,9 @@
       "verseRef": "João 20:28–29",
       "options": [
         { "id": "a", "text": "Senhor e Deus, e bênção a quem crê sem ver" },
-        { "id": "b", "text": "Tomé reconhece Jesus só como mestre humano" },
-        { "id": "c", "text": "A bênção fica só com quem viu as feridas" },
-        { "id": "d", "text": "Tomé só crê porque tocou as feridas" }
+        { "id": "b", "text": "Tomé reconhece Jesus como mestre humano" },
+        { "id": "c", "text": "A bênção fica com quem viu as feridas" },
+        { "id": "d", "text": "Tomé crê porque tocou as feridas" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Meu Senhor e meu Deus",
@@ -441,14 +441,14 @@
       "verseRef": "João 20:27",
       "options": [
         { "id": "a", "text": "crente" },
-        { "id": "b", "text": "firme" },
+        { "id": "b", "text": "justo" },
         { "id": "c", "text": "calado" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "não seja incrédulo, mas crente",
       "feedbackCorrect": "Jesus não pede só firmeza: a palavra do texto é crente.",
       "feedbackWrong": {
-        "b": "Firme também caberia; o texto escolhe outra palavra.",
+        "b": "Justo caberia na gramática; o texto pede fé, não um título moral.",
         "c": "Jesus não pede silêncio: pede que Tomé creia."
       },
       "hint": "Olhe a última palavra do pedido de Jesus.",
@@ -463,7 +463,7 @@
       "passageA": { "ref": "João 20:29" },
       "passageB": { "ref": "João 20:31" },
       "options": [
-        { "id": "a", "text": "Só vale quem esteve lá" },
+        { "id": "a", "text": "Vale quem esteve na sala" },
         { "id": "b", "text": "Sinais escritos por Tomé" },
         { "id": "c", "text": "Escrito para gerar fé" }
       ],

@@ -171,7 +171,7 @@
         { "id": "a", "text": "Se desejava ser curado" },
         { "id": "b", "text": "Se conseguia entrar sozinho" },
         { "id": "c", "text": "Se aquele dia era sábado" },
-        { "id": "d", "text": "Se pretendia ir à festa" }
+        { "id": "d", "text": "Se queria descer ao tanque" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Você deseja ser curado?",
@@ -179,7 +179,7 @@
       "feedbackWrong": {
         "b": "A pergunta não é se ele entraria sozinho no tanque.",
         "c": "O sábado só aparece depois da cura, não na pergunta.",
-        "d": "A festa abre a cena; a pergunta de Jesus é sobre a cura."
+        "d": "A pergunta de Jesus é sobre a cura, não sobre descer ao tanque."
       },
       "hint": "Leia a fala de Jesus no fim do versículo.",
       "learningObjective": "Identificar a pergunta que Jesus faz ao homem enfermo.",
@@ -238,14 +238,14 @@
       },
       "options": [
         { "id": "a", "text": "Enfermidade de muitos anos" },
-        { "id": "b", "text": "Festa dos judeus" },
+        { "id": "b", "text": "Espera junto aos outros" },
         { "id": "c", "text": "Cinco pavilhões do tanque" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "enfermo havia trinta e oito anos",
       "feedbackCorrect": "O versículo apresenta um homem enfermo havia trinta e oito anos.",
       "feedbackWrong": {
-        "b": "A festa abre a cena; este versículo fala do tempo da doença.",
+        "b": "A espera com os outros está no entorno; este versículo conta os anos.",
         "c": "Os pavilhões descrevem o tanque; aqui o foco são os anos."
       },
       "hint": "Veja há quanto tempo o homem está doente.",
@@ -297,7 +297,7 @@
         { "id": "a", "text": "A ordem substitui a espera pela água." },
         { "id": "b", "text": "Alguém deveria colocá-lo no tanque agora." },
         { "id": "c", "text": "Convém aguardar outra agitação das águas." },
-        { "id": "d", "text": "O relato apenas confirma a desvantagem dele." }
+        { "id": "d", "text": "O relato confirma a desvantagem e para ali." }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Levanta-te, toma a tua cama e anda",
@@ -362,14 +362,14 @@
       "options": [
         { "id": "a", "text": "Ordem de tomar a cama" },
         { "id": "b", "text": "Espera pelo anjo do tanque" },
-        { "id": "c", "text": "Festa dos judeus em Jerusalém" }
+        { "id": "c", "text": "A cama fica onde estava" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "toma a tua cama e anda",
       "feedbackCorrect": "Nos dois textos Jesus manda levantar e tomar a cama.",
       "feedbackWrong": {
         "b": "O anjo pertence à espera em Betesda, não ao outro relato.",
-        "c": "A festa situa João 5; o elo com Marcos é a ordem."
+        "c": "A ordem é tomar a cama, não deixá-la no lugar."
       },
       "hint": "Compare o que Jesus manda fazer com a cama.",
       "learningObjective": "Relacionar a ordem de João 5:8 com a ordem em Marcos 2:11.",

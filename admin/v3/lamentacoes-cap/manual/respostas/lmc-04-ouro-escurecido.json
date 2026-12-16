@@ -174,15 +174,15 @@
       "options": [
         { "id": "a", "text": "Ninguém há que lhes dê" },
         { "id": "b", "text": "Recebem iguarias nas ruas" },
-        { "id": "c", "text": "O templo distribui comida" },
-        { "id": "d", "text": "Os vizinhos os alimentam logo" }
+        { "id": "c", "text": "A sede lhes entrega o pão" },
+        { "id": "d", "text": "As mães lhes dão do seu pão" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "os meninos pedem pão, e ninguém há que lhes dê",
       "feedbackCorrect": "Pedem pão, e ninguém lhes dá.",
       "feedbackWrong": {
         "b": "4:5 diz que quem comia iguarias agora definha.",
-        "c": "O texto não fala de distribuição no templo.",
+        "c": "A sede gruda a língua; o pão ninguém dá.",
         "d": "O texto diz que ninguém há que lhes dê."
       },
       "hint": "Repare na língua grudada pela sede.",
@@ -299,17 +299,17 @@
       "verseRef": "Lamentações 4:1–2",
       "options": [
         { "id": "a", "text": "O escurecimento aponta para maldade maior que a de Sodoma" },
-        { "id": "b", "text": "A glória caiu sem qualquer relação com pecado" },
+        { "id": "b", "text": "A maldade de Sodoma é que escurece o ouro de Sião" },
         { "id": "c", "text": "Sodoma foi pior e Sião ficou inocente" },
-        { "id": "d", "text": "O ouro escureceu por causa de chuva apenas" }
+        { "id": "d", "text": "As pedras do santuário foram postas para enfeitar" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A maldade da filha do meu povo é maior do que o pecado de Sodoma",
       "feedbackCorrect": "A ruína do ouro caminha com a maldade confessada em 4:6.",
       "feedbackWrong": {
-        "b": "4:6 liga a ruína à maldade do povo.",
+        "b": "A maldade da filha do povo é maior que a de Sodoma.",
         "c": "O texto diz que a maldade é maior que a de Sodoma.",
-        "d": "A imagem é moral e histórica, não climática."
+        "d": "As pedras estão espalhadas pelas esquinas de todas as ruas."
       },
       "hint": "Ligue 4:1–2 ao juízo de 4:6.",
       "learningObjective": "Relacionar glória perdida e maldade.",
@@ -464,16 +464,16 @@
       "question": "Em Lamentações 4:11, o Senhor derramou o quê da sua ira?",
       "verseRef": "Lamentações 4:11",
       "options": [
-        { "id": "a", "text": "perfume" },
+        { "id": "a", "text": "pranto" },
         { "id": "b", "text": "fervor" },
-        { "id": "c", "text": "óleo" }
+        { "id": "c", "text": "enxofre" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "derramou o fervor da sua ira",
       "feedbackCorrect": "Derramou o fervor da sua ira.",
       "feedbackWrong": {
-        "a": "O texto fala de fervor da ira, não de perfume.",
-        "c": "\"Óleo\" não aparece em 4:11."
+        "a": "O que ele derrama é o fervor da ira, não pranto.",
+        "c": "O fogo é aceso em Sião; o que se derrama é o fervor da ira."
       },
       "hint": "Veja o objeto de \"derramou\".",
       "learningObjective": "Lembrar o termo que carrega a ira cumprida.",
@@ -488,7 +488,7 @@
       "passageB": { "ref": "Ezequiel 5:10" },
       "options": [
         { "id": "a", "text": "Horror da fome em Jerusalém" },
-        { "id": "b", "text": "Festa sem qualquer juízo" },
+        { "id": "b", "text": "Pais poupam os filhos na fome" },
         { "id": "c", "text": "Restauração imediata total" }
       ],
       "correctOptionId": "a",
@@ -496,7 +496,7 @@
       "evidence": ["Lamentações 4:11", "Ezequiel 5:10"],
       "feedbackCorrect": "Nos dois textos, Jerusalém sofre o horror do juízo.",
       "feedbackWrong": {
-        "b": "Há juízo, não festa.",
+        "b": "Ezequiel diz que os pais devorarão os filhos no juízo.",
         "c": "O foco é o cumprimento da ira, não restauração imediata."
       },
       "hint": "Compare o juízo sobre a cidade.",

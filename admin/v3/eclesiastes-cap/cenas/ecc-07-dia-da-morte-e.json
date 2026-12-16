@@ -377,12 +377,12 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Pregador ensina a aprender na casa do luto, onde se vê o fim de todos."
+        "text": "O Pregador compara situações do cotidiano para ensinar a viver com sabedoria."
       },
       "options": [
         {
           "id": "a",
-          "text": "Banquete que esconde a morte"
+          "text": "Naquela não se vê o fim"
         },
         {
           "id": "b",
@@ -390,7 +390,7 @@
         },
         {
           "id": "c",
-          "text": "Alegria sem qualquer limite"
+          "text": "Banquete que esconde a morte"
         }
       ],
       "correctOptionId": "b",
@@ -398,8 +398,8 @@
       "evidenceSpan": "pois naquela se vê o fim de todos os homens",
       "feedbackCorrect": "O contexto do aprendizado aparece no luto que mostra o fim.",
       "feedbackWrong": {
-        "a": "O banquete é o contraste, não a escola do fim.",
-        "c": "O texto aponta o luto, não a alegria sem freio."
+        "a": "7:2 diz que na casa do luto se vê o fim de todos os homens.",
+        "c": "O banquete é o contraste, não a escola do fim."
       },
       "hint": "Veja o que se vê na casa do luto.",
       "learningObjective": "Ligar o contexto ao ensino do luto.",
@@ -497,15 +497,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus fez só a prosperidade, nunca a adversidade"
-        },
-        {
-          "id": "b",
           "text": "Deus fez os dois dias para o homem controlar o amanhã"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Deus fez os dias para eliminar toda reflexão"
+        },
+        {
+          "id": "c",
+          "text": "Deus fez a prosperidade e riscou a adversidade"
         },
         {
           "id": "d",
@@ -517,9 +517,9 @@
       "evidenceSpan": "para que o homem nada descubra do que há de vir depois dele",
       "feedbackCorrect": "O propósito: o homem não descobre o que virá.",
       "feedbackWrong": {
-        "a": "Deus fez tanto um quanto o outro.",
-        "b": "O texto nega o controle do futuro.",
-        "c": "No dia duro ele manda refletir."
+        "a": "O texto nega o controle do futuro.",
+        "b": "No dia duro ele manda refletir.",
+        "c": "7:14 diz que Deus fez tanto um dia quanto o outro."
       },
       "hint": "Leia o fim depois de \"para que\".",
       "learningObjective": "Ligar os dois dias ao limite do conhecimento.",
@@ -591,7 +591,7 @@
         },
         {
           "id": "b",
-          "text": "mesmo se"
+          "text": "enquanto"
         },
         {
           "id": "c",
@@ -604,7 +604,7 @@
       "feedbackCorrect": "\"Para que\" carrega o propósito: o homem não descobre o futuro.",
       "feedbackWrong": {
         "a": "O texto não usa \"ainda que\" aqui.",
-        "b": "O texto não usa \"mesmo se\"."
+        "b": "Não é \"enquanto\". O versículo diz \"para que\"."
       },
       "hint": "Veja a expressão antes de \"o homem nada descubra\".",
       "learningObjective": "Lembrar o marcador de propósito.",
@@ -755,7 +755,7 @@
         },
         {
           "id": "b",
-          "text": "Só a prosperidade vem de Deus"
+          "text": "O sábio descobre com certeza o que virá"
         },
         {
           "id": "c",
@@ -763,7 +763,7 @@
         },
         {
           "id": "d",
-          "text": "O sábio descobre com certeza o que virá"
+          "text": "O dia bom dispensa a adversidade"
         }
       ],
       "correctOptionId": "c",
@@ -772,8 +772,8 @@
       "feedbackCorrect": "Aproveitar, refletir e reconhecer o limite sustentam essa leitura.",
       "feedbackWrong": {
         "a": "No dia bom ele manda aproveitar.",
-        "b": "Deus fez tanto um quanto o outro.",
-        "d": "O homem nada descobre do que virá."
+        "b": "O homem nada descobre do que virá.",
+        "d": "7:14 diz que Deus fez tanto o dia bom quanto o da adversidade."
       },
       "hint": "Una aproveitar, refletir e o limite do futuro.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -843,7 +843,7 @@
       "options": [
         {
           "id": "a",
-          "text": "unguento"
+          "text": "festa"
         },
         {
           "id": "b",
@@ -851,7 +851,7 @@
         },
         {
           "id": "c",
-          "text": "banquete"
+          "text": "colheita"
         }
       ],
       "correctOptionId": "b",
@@ -859,8 +859,8 @@
       "evidenceSpan": "no dia da adversidade, reflita",
       "feedbackCorrect": "Adversidade é o dia da reflexão.",
       "feedbackWrong": {
-        "a": "Unguento está em 7:1.",
-        "c": "Banquete aparece em 7:2 como contraste."
+        "a": "Não é \"festa\". O versículo diz \"adversidade\".",
+        "c": "Não é \"colheita\". O versículo diz \"adversidade\"."
       },
       "hint": "Veja o dia oposto à prosperidade.",
       "learningObjective": "Lembrar o termo do dia de reflexão.",
@@ -891,11 +891,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o dia bom importa"
+          "text": "O futuro está sob nosso controle"
         },
         {
           "id": "b",
-          "text": "O futuro está sob nosso controle"
+          "text": "Deus deixa a adversidade de fora"
         },
         {
           "id": "c",
@@ -907,8 +907,8 @@
       "evidenceSpan": "Deus fez tanto um quanto o outro",
       "feedbackCorrect": "Os dois textos afirmam a ação de Deus além do dia fácil.",
       "feedbackWrong": {
-        "a": "Deus fez também a adversidade.",
-        "b": "Eclesiastes nega descobrir o que virá."
+        "a": "Eclesiastes nega descobrir o que virá.",
+        "b": "7:14 diz que Deus fez o dia bom e o dia da adversidade."
       },
       "hint": "Compare Deus fazendo os dois dias com Deus em todas as coisas.",
       "learningObjective": "Ligar os dois dias à ação de Deus em tudo.",

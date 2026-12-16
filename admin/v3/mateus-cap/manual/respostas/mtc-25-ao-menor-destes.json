@@ -238,10 +238,10 @@
       "passageA": { "ref": "Mateus 25:40" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Rei recebe como feito a ele o cuidado feito a um irmão pequenino."
+        "text": "Jesus conta aos discípulos sobre o juízo final, no monte das Oliveiras."
       },
       "options": [
-        { "id": "a", "text": "O reino sem nenhum cuidado" },
+        { "id": "a", "text": "O reino longe do cuidado" },
         { "id": "b", "text": "O Rei no irmão pequenino" },
         { "id": "c", "text": "Pena no lugar do gesto" }
       ],
@@ -423,8 +423,8 @@
       "options": [
         { "id": "a", "text": "O cuidado ao pequenino irmão alcança o Rei" },
         { "id": "b", "text": "Os justos calculavam que serviam o Rei" },
-        { "id": "c", "text": "O reino surgiu só depois dessas ações" },
-        { "id": "d", "text": "Pena basta, sem comida, roupa ou visita" }
+        { "id": "c", "text": "O reino surgiu depois dessas ações" },
+        { "id": "d", "text": "Pena basta no lugar da comida e da visita" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a mim o fizestes",
@@ -432,7 +432,7 @@
       "feedbackWrong": {
         "b": "A pergunta quando te vimos mostra surpresa, não um cálculo prévio.",
         "c": "O reino já estava preparado desde a fundação do mundo.",
-        "d": "O Rei lista comida, bebida, roupa e visita, não pena no lugar do gesto."
+        "d": "O Rei lista comida, bebida, roupa e visita, não a pena no lugar do gesto."
       },
       "hint": "Compare cada leitura com o que o Rei responde no fim.",
       "learningObjective": "Escolher a leitura em que o cuidado ao pequenino alcança o Rei.",
@@ -488,7 +488,7 @@
       "passageB": { "ref": "Provérbios 19:17" },
       "options": [
         { "id": "a", "text": "O reino pago pelas obras" },
-        { "id": "b", "text": "Visita só por obrigação" },
+        { "id": "b", "text": "Visita por mera obrigação" },
         { "id": "c", "text": "O cuidado chega ao Senhor" }
       ],
       "correctOptionId": "c",
@@ -496,7 +496,7 @@
       "feedbackCorrect": "Nos dois textos, o cuidado ao necessitado chega ao Senhor.",
       "feedbackWrong": {
         "a": "O reino já estava preparado. O elo é o cuidado que chega ao Senhor.",
-        "b": "Nenhum dos textos reduz o cuidado a obrigação vazia."
+        "b": "Nenhum dos textos reduz o cuidado a uma obrigação vazia."
       },
       "hint": "Veja a quem a bondade ao pobre é dirigida.",
       "learningObjective": "Ligar o gesto ao pequenino irmão ao cuidado que alcança o Senhor.",

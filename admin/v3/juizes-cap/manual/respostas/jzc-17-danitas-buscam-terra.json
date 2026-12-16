@@ -455,7 +455,7 @@
         },
         {
           "id": "b",
-          "text": "fria"
+          "text": "seca"
         },
         {
           "id": "c",
@@ -465,7 +465,7 @@
       "correctOptionId": "a",
       "evidenceSpan": "ela é muito boa",
       "feedbackWrong": {
-        "b": "Não é fria.",
+        "b": "Os espias dizem que a terra é muito boa.",
         "c": "Não é pobre."
       },
       "evidence": [
@@ -646,18 +646,18 @@
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "herdeiro"
         },
         {
           "id": "c",
-          "text": "juiz"
+          "text": "escravo"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "eu sou seu sacerdote",
       "feedbackWrong": {
-        "b": "Não é rei.",
-        "c": "Não é juiz."
+        "b": "Ele diz: eu sou seu sacerdote.",
+        "c": "Ele foi assalariado como sacerdote, não como escravo."
       },
       "evidence": [
         "Juízes 18:4"

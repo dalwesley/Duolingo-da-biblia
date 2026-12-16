@@ -169,13 +169,13 @@
         { "id": "a", "text": "Do deserto de Edom" },
         { "id": "b", "text": "Da casa do Senhor" },
         { "id": "c", "text": "Do Egito desolado" },
-        { "id": "d", "text": "Das estrelas que brilham" }
+        { "id": "d", "text": "Dos montes de Judá" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "Edom vira deserto; não é a origem da fonte.",
         "c": "O Egito se torna desolação, não fonte.",
-        "d": "As estrelas deixam de brilhar; não são a fonte."
+        "d": "Os montes destilam mosto; a fonte sai da casa do Senhor."
       }
     },
     {
@@ -208,12 +208,12 @@
       "evidence": ["Joel 3:20"],
       "options": [
         { "id": "a", "text": "habitada" },
-        { "id": "b", "text": "apagada" },
+        { "id": "b", "text": "cercada" },
         { "id": "c", "text": "esquecida" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Apagada\" contradiz a promessa de 3:20.",
+        "b": "O texto diz habitada, não cercada.",
         "c": "\"Esquecida\" não aparece em 3:20."
       }
     },
@@ -234,13 +234,13 @@
       },
       "options": [
         { "id": "a", "text": "Senhor como refúgio" },
-        { "id": "b", "text": "Povo sem nenhum abrigo" },
-        { "id": "c", "text": "Sião abandonada para sempre" }
+        { "id": "b", "text": "O povo abriga o Senhor" },
+        { "id": "c", "text": "A terra treme e o povo cai" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto afirma que o Senhor será o refúgio.",
-        "c": "O Senhor habita em Sião; não a abandona."
+        "b": "O Senhor é o refúgio do povo, não o contrário.",
+        "c": "A terra treme, mas o Senhor é refúgio do povo."
       }
     },
     {
@@ -288,16 +288,16 @@
       "learningObjective": "Relacionar juízo sobre as nações e permanência de Judá.",
       "evidence": ["Joel 3:19–20"],
       "options": [
-        { "id": "a", "text": "Nações vizinhos desolam; Judá permanece habitada" },
+        { "id": "a", "text": "Nações vizinhas desolam; Judá permanece habitada" },
         { "id": "b", "text": "Judá e Egito compartilham a mesma desolação" },
         { "id": "c", "text": "Edom é restaurado e Judá some" },
-        { "id": "d", "text": "Não há diferença entre os destinos" }
+        { "id": "d", "text": "Judá derramou o sangue de Edom" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O \"porém\" separa Judá da desolação de Egito e Edom.",
         "c": "Edom vira deserto; Judá é habitada.",
-        "d": "O texto marca contraste claro com \"porém\"."
+        "d": "Edom e Egito derramaram sangue inocente em Judá."
       }
     },
     {
@@ -330,13 +330,13 @@
       "evidence": ["Joel 3:14"],
       "options": [
         { "id": "a", "text": "Porque" },
-        { "id": "b", "text": "Embora" },
-        { "id": "c", "text": "Depois" }
+        { "id": "b", "text": "Quando" },
+        { "id": "c", "text": "Contudo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Embora\" não aparece em 3:14.",
-        "c": "\"Depois\" não introduz a razão no versículo."
+        "b": "Quando marca tempo; o versículo dá a razão com Porque.",
+        "c": "Contudo marcaria contraste; aqui a razão é Porque."
       }
     },
     {
@@ -353,13 +353,13 @@
       "passageB": { "ref": "Salmos 46:1" },
       "options": [
         { "id": "a", "text": "Deus é refúgio e força" },
-        { "id": "b", "text": "Deus abandona o povo" },
-        { "id": "c", "text": "Só muros humanos protegem" }
+        { "id": "b", "text": "O povo é refúgio de Deus" },
+        { "id": "c", "text": "A voz é o abrigo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos afirmam refúgio, não abandono.",
-        "c": "O abrigo é o Senhor, não só muros."
+        "b": "Deus é o refúgio do povo, não o contrário.",
+        "c": "A voz sai de Jerusalém; o refúgio é o Senhor."
       }
     },
     {
@@ -409,13 +409,13 @@
       "options": [
         { "id": "a", "text": "O Senhor abriga o povo e restaura Judá para sempre" },
         { "id": "b", "text": "Judá e Egito terão o mesmo destino de desolação" },
-        { "id": "c", "text": "O vale da Decisão é só geografia sem juízo" },
+        { "id": "c", "text": "As multidões julgam o Senhor no vale" },
         { "id": "d", "text": "O Senhor ruge e abandona Sião de vez" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O \"porém\" separa Judá da desolação.",
-        "c": "O Dia se aproxima no vale; há juízo e restauração.",
+        "c": "O Dia do Senhor se aproxima no vale; ele é quem age.",
         "d": "O Senhor habita em Sião e é refúgio."
       }
     },
@@ -449,13 +449,13 @@
       "evidence": ["Joel 3:16"],
       "options": [
         { "id": "a", "text": "refúgio" },
-        { "id": "b", "text": "deserto" },
-        { "id": "c", "text": "exílio" }
+        { "id": "b", "text": "juiz" },
+        { "id": "c", "text": "pastor" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Deserto\" descreve Edom, não o abrigo do povo.",
-        "c": "\"Exílio\" não aparece em 3:16."
+        "b": "Não é \"juiz\". O versículo diz \"refúgio\".",
+        "c": "Não é \"pastor\". O versículo diz \"refúgio\"."
       }
     },
     {
@@ -472,13 +472,13 @@
       "passageB": { "ref": "Zacarias 14:8" },
       "options": [
         { "id": "a", "text": "Águas vivas de Jerusalém" },
-        { "id": "b", "text": "Seca eterna sem fonte" },
-        { "id": "c", "text": "Rio que some no Egito" }
+        { "id": "b", "text": "Águas que saem de Edom" },
+        { "id": "c", "text": "Águas que secam no verão" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos afirmam águas que saem, não seca eterna.",
-        "c": "A origem é a casa/Jerusalém, não o Egito."
+        "b": "A fonte sai da casa do Senhor; Edom vira deserto.",
+        "c": "Zacarias diz que as águas correm no verão e no inverno."
       }
     }
   ]

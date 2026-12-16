@@ -204,14 +204,14 @@
       "verseRef": "Lucas 16:19",
       "options": [
         { "id": "a", "text": "linho" },
-        { "id": "b", "text": "ouro" },
+        { "id": "b", "text": "algodão" },
         { "id": "c", "text": "veludo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "de linho finíssimo",
       "feedbackCorrect": "Com a púrpura, o rico se vestia de linho finíssimo.",
       "feedbackWrong": {
-        "b": "Ouro não está no versículo; o tecido citado é outro.",
+        "b": "Algodão não está no versículo. Junto da púrpura, ele se veste de linho.",
         "c": "Veludo não está no versículo; o tecido citado é outro."
       },
       "hint": "Veja o tecido nomeado logo depois da púrpura.",
@@ -226,7 +226,7 @@
       "passageA": { "ref": "Lucas 16:19" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Um rico vive em festa todos os dias, vestido com luxo."
+        "text": "Jesus conta uma parábola aos fariseus que amavam o dinheiro."
       },
       "options": [
         { "id": "a", "text": "Festa diária do rico" },
@@ -330,14 +330,14 @@
       "verseRef": "Lucas 16:26",
       "options": [
         { "id": "a", "text": "abismo" },
-        { "id": "b", "text": "caminho" },
+        { "id": "b", "text": "rio" },
         { "id": "c", "text": "muro" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "um grande abismo",
       "feedbackCorrect": "Entre os dois lados está estabelecido um grande abismo.",
       "feedbackWrong": {
-        "b": "Não é caminho. O texto fala de um grande abismo.",
+        "b": "Não é \"rio\". O versículo diz \"abismo\".",
         "c": "Não é muro. O texto fala de um grande abismo."
       },
       "hint": "Veja o substantivo que vem depois de grande.",
@@ -453,14 +453,14 @@
       "verseRef": "Lucas 16:29",
       "options": [
         { "id": "a", "text": "ouçam" },
-        { "id": "b", "text": "sigam" },
+        { "id": "b", "text": "leiam" },
         { "id": "c", "text": "temam" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "que os ouçam",
       "feedbackCorrect": "Abraão não pede outro sinal. Ele manda que os ouçam.",
       "feedbackWrong": {
-        "b": "Seguir não é o verbo da frase. Abraão diz que os ouçam.",
+        "b": "Ler não é o verbo de Abraão. Ele diz que ouçam Moisés e os Profetas.",
         "c": "Temer não aparece. O verbo de Abraão é ouçam."
       },
       "hint": "Veja o verbo no fim da resposta de Abraão.",

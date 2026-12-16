@@ -230,12 +230,12 @@
       "passageA": { "ref": "Mateus 21:5" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Um profeta já tinha anunciado um rei que chegaria montado em jumento."
+        "text": "Jesus chega perto de Jerusalém, em Betfagé, no monte das Oliveiras."
       },
       "options": [
-        { "id": "a", "text": "Cidade já sem dúvida" },
+        { "id": "a", "text": "Cidade já estava convencida" },
         { "id": "b", "text": "Rei anunciado em jumento" },
-        { "id": "c", "text": "Discípulos sem ordem alguma" }
+        { "id": "c", "text": "Discípulos livres de ordem" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o seu Rei, humilde, montado em jumento",
@@ -293,7 +293,7 @@
         { "id": "a", "text": "Cumprir o que o profeta tinha anunciado" },
         { "id": "b", "text": "Impressionar a cidade com um rei guerreiro" },
         { "id": "c", "text": "Evitar que Jesus entrasse em Jerusalém" },
-        { "id": "d", "text": "Deixar a chegada sem qualquer testemunha" }
+        { "id": "d", "text": "Deixar a chegada oculta de todos" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "para se cumprir o que foi anunciado pelo profeta",
@@ -480,7 +480,7 @@
       "passageB": { "ref": "Zacarias 9:9" },
       "options": [
         { "id": "a", "text": "Entrada com exército" },
-        { "id": "b", "text": "Cidade sem pergunta" },
+        { "id": "b", "text": "Cidade já convencida" },
         { "id": "c", "text": "Rei humilde anunciado" }
       ],
       "correctOptionId": "c",
@@ -488,7 +488,7 @@
       "feedbackCorrect": "Os dois textos anunciam o Rei humilde montado em jumento.",
       "feedbackWrong": {
         "a": "Nenhum dos textos descreve exército. Os dois falam de um rei humilde.",
-        "b": "A cidade faz pergunta em Mateus. A ponte é o Rei humilde do anúncio."
+        "b": "A cidade pergunta quem é este. A ponte é o Rei humilde do anúncio."
       },
       "hint": "Compare a descrição do Rei nos dois textos.",
       "learningObjective": "Ligar o anúncio de Mateus 21:5 ao rei humilde de Zacarias 9:9.",

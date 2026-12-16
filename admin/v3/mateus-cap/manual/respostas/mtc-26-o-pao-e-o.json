@@ -229,16 +229,16 @@
         "text": "Jesus toma o cálice na mesa e fala do próprio sangue."
       },
       "options": [
-        { "id": "a", "text": "Fuga ao monte" },
+        { "id": "a", "text": "Sangue da antiga aliança" },
         { "id": "b", "text": "Sangue da nova aliança" },
-        { "id": "c", "text": "Mão no prato" }
+        { "id": "c", "text": "Derramado em favor de um" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o sangue da nova aliança",
       "feedbackCorrect": "Na mesa, o cálice é nomeado: sangue da nova aliança.",
       "feedbackWrong": {
-        "a": "O monte vem depois do hino. O versículo fala do sangue.",
-        "c": "A mão no prato é a traição. Aqui Jesus fala do cálice."
+        "a": "O texto fala da nova aliança, não da antiga.",
+        "c": "O sangue é em favor de muitos, não de uma pessoa."
       },
       "hint": "Compare o cálice com o fato apresentado ao lado.",
       "learningObjective": "Ligar Mateus 26:28 ao fato de Jesus falar do próprio sangue na mesa.",
@@ -286,9 +286,9 @@
       "question": "Qual finalidade Mateus 26:28 atribui ao sangue derramado?",
       "verseRef": "Mateus 26:28",
       "options": [
-        { "id": "a", "text": "Guardar o cálice só para os doze" },
+        { "id": "a", "text": "Guardar o cálice para os doze" },
         { "id": "b", "text": "Remissão dos pecados em favor de muitos" },
-        { "id": "c", "text": "Pôr fim à ceia sem mencionar perdão" },
+        { "id": "c", "text": "Pôr fim à ceia e calar o perdão" },
         { "id": "d", "text": "Preparar o hino antes da saída" }
       ],
       "correctOptionId": "b",
@@ -409,16 +409,16 @@
       "question": "Que leitura Mateus 26:28 sustenta sobre o cálice?",
       "verseRef": "Mateus 26:28",
       "options": [
-        { "id": "a", "text": "Despedida da ceia, sem corpo e sem sangue" },
+        { "id": "a", "text": "Despedida da ceia, fora do corpo e do sangue" },
         { "id": "b", "text": "Sangue válido somente para os doze" },
         { "id": "c", "text": "Sangue da nova aliança, com perdão para muitos" },
-        { "id": "d", "text": "Derramamento sem nenhum fim de perdão" }
+        { "id": "d", "text": "Derramamento alheio ao perdão" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "o sangue da nova aliança, derramado em favor de muitos, para a remissão de pecados",
       "feedbackCorrect": "O cálice é o sangue da nova aliança, derramado em favor de muitos para perdão.",
       "feedbackWrong": {
-        "a": "Jesus nomeia corpo e sangue. A ceia não fica só numa despedida.",
+        "a": "Jesus nomeia corpo e sangue. A ceia não fica numa despedida.",
         "b": "O alcance não para nos doze: o sangue é em favor de muitos.",
         "d": "O versículo declara um fim: a remissão dos pecados."
       },
@@ -475,8 +475,8 @@
       "passageA": { "ref": "Mateus 26:26" },
       "passageB": { "ref": "1 Coríntios 11:23–24" },
       "options": [
-        { "id": "a", "text": "Ceia sem entrega" },
-        { "id": "b", "text": "Só memória da noite" },
+        { "id": "a", "text": "Ceia de mera despedida" },
+        { "id": "b", "text": "Vinho comum na mesa" },
         { "id": "c", "text": "Pão dado como corpo" }
       ],
       "correctOptionId": "c",
@@ -484,7 +484,7 @@
       "feedbackCorrect": "Nos dois textos, Jesus toma o pão e diz que ele é o seu corpo, dado.",
       "feedbackWrong": {
         "a": "Os dois textos falam de entrega: o pão é o corpo.",
-        "b": "A memória aparece em Paulo. O elo com Mateus é o pão como corpo."
+        "b": "O vinho é o cálice seguinte. O elo aqui é o pão como corpo."
       },
       "hint": "Veja o que os dois textos dizem do pão partido.",
       "learningObjective": "Ligar o pão de Mateus 26:26 à palavra de Jesus repetida por Paulo.",

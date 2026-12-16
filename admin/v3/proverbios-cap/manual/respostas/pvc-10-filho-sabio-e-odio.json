@@ -216,15 +216,15 @@
       "verseRef": "Provérbios 10:2",
       "options": [
         { "id": "a", "text": "justiça" },
-        { "id": "b", "text": "impiedade" },
-        { "id": "c", "text": "tesouros" }
+        { "id": "b", "text": "força" },
+        { "id": "c", "text": "avareza" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a justiça livra da morte",
       "feedbackCorrect": "A justiça livra da morte; os tesouros da impiedade de nada valem.",
       "feedbackWrong": {
-        "b": "A impiedade não livra; a justiça livra.",
-        "c": "Os tesouros da impiedade de nada valem."
+        "b": "Não é \"força\". O versículo diz \"justiça\".",
+        "c": "10:3 rechaça a avareza; quem livra da morte é a justiça."
       },
       "hint": "Sujeito do verbo livra.",
       "learningObjective": "Lembrar o que livra da morte.",
@@ -245,14 +245,14 @@
       },
       "options": [
         { "id": "a", "text": "Boca como fonte de vida" },
-        { "id": "b", "text": "Boca sem consequência" },
+        { "id": "b", "text": "Boca que esconde a vida" },
         { "id": "c", "text": "Silêncio como violência" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A boca do justo é manancial de vida",
       "feedbackCorrect": "Manancial de vida liga a boca justa ao caminho da cena.",
       "feedbackWrong": {
-        "b": "A boca tem efeito claro: vida ou violência.",
+        "b": "10:11 diz que a boca do justo é manancial de vida; a perversa esconde a violência.",
         "c": "O contraste é violência na boca dos perversos."
       },
       "hint": "Veja a imagem da boca do justo.",
@@ -302,16 +302,16 @@
       "verseRef": "Provérbios 10:11",
       "options": [
         { "id": "a", "text": "A boca justa dá vida; a perversa esconde violência" },
-        { "id": "b", "text": "A boca nunca revela o coração" },
-        { "id": "c", "text": "Só a violência dos justos importa" },
+        { "id": "b", "text": "A boca perversa é manancial de vida" },
+        { "id": "c", "text": "A boca justa esconde a violência" },
         { "id": "d", "text": "Manancial e violência são a mesma coisa" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A boca do justo é manancial de vida",
       "feedbackCorrect": "O contraste une fala e caminho: vida ou violência.",
       "feedbackWrong": {
-        "b": "O texto liga boca a vida ou violência.",
-        "c": "Violência está na boca dos perversos.",
+        "b": "10:11 reserva o manancial de vida à boca do justo.",
+        "c": "Quem esconde a violência é a boca dos perversos.",
         "d": "São polos opostos no versículo."
       },
       "hint": "Repare na boca do justo e na dos perversos.",
@@ -345,15 +345,15 @@
       "verseRef": "Provérbios 10:12",
       "options": [
         { "id": "a", "text": "cobre" },
-        { "id": "b", "text": "provoca" },
-        { "id": "c", "text": "esconde" }
+        { "id": "b", "text": "multiplica" },
+        { "id": "c", "text": "revela" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o amor cobre todas as transgressões",
       "feedbackCorrect": "\"Cobre\" carrega a ação do amor sobre as transgressões.",
       "feedbackWrong": {
-        "b": "Quem provoca é o ódio.",
-        "c": "Esconder violência é da boca dos perversos."
+        "b": "Multiplicar não é o que o amor faz; 10:12 diz que o amor cobre as transgressões.",
+        "c": "O amor cobre todas as transgressões; não as revela."
       },
       "hint": "Verbo ligado ao amor.",
       "learningObjective": "Lembrar a ação do amor.",
@@ -369,14 +369,14 @@
       "options": [
         { "id": "a", "text": "Amor cobre pecados" },
         { "id": "b", "text": "Ódio como virtude" },
-        { "id": "c", "text": "Contendas sem causa" }
+        { "id": "c", "text": "Amor provoca contendas" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o amor cobre todas as transgressões",
       "feedbackCorrect": "Nos dois textos, o amor cobre faltas.",
       "feedbackWrong": {
         "b": "O ódio provoca contendas, não é virtude.",
-        "c": "Há causa clara: o ódio."
+        "c": "10:12 diz que o ódio provoca contendas; o amor é quem cobre."
       },
       "hint": "Compare o que o amor faz.",
       "learningObjective": "Cruzar o amor que cobre.",
@@ -425,17 +425,17 @@
       "verseRef": "Provérbios 10:11–12",
       "options": [
         { "id": "a", "text": "Fala e afeto: vida ou violência" },
-        { "id": "b", "text": "A boca nunca importa para o caminho" },
+        { "id": "b", "text": "A violência é manancial de vida" },
         { "id": "c", "text": "O ódio é neutro e não gera conflito" },
-        { "id": "d", "text": "Só a riqueza decide o destino" }
+        { "id": "d", "text": "O ódio cobre todas as transgressões" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A boca do justo é manancial de vida",
       "feedbackCorrect": "Boca e amor/ódio mostram vida ou violência.",
       "feedbackWrong": {
-        "b": "10:11 põe a boca no centro.",
+        "b": "10:11 põe o manancial de vida na boca do justo, e a violência na dos perversos.",
         "c": "10:12 diz que o ódio provoca contendas.",
-        "d": "10:2 já relativizou tesouros da impiedade."
+        "d": "10:12 diz que o amor cobre; o ódio provoca contendas."
       },
       "hint": "Una boca, ódio e amor.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -491,15 +491,15 @@
       "passageB": { "ref": "Mateus 12:34" },
       "options": [
         { "id": "a", "text": "Boca fala do coração" },
-        { "id": "b", "text": "Silêncio sem juízo" },
-        { "id": "c", "text": "Riqueza sem palavras" }
+        { "id": "b", "text": "O coração cala a boca" },
+        { "id": "c", "text": "Violência fala pelo justo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A boca do justo é manancial de vida",
       "feedbackCorrect": "Nos dois textos, a boca revela o que há por dentro.",
       "feedbackWrong": {
-        "b": "Há fala reveladora, não silêncio neutro.",
-        "c": "O tema é a boca, não a riqueza."
+        "b": "Mateus 12:34 diz que a boca fala daquilo que há no coração.",
+        "c": "10:11 põe a violência na boca dos perversos, não na fala do justo."
       },
       "hint": "Compare o papel da boca.",
       "learningObjective": "Ligar boca justa e coração.",

@@ -584,11 +584,11 @@
         },
         {
           "id": "b",
-          "text": "pobre"
+          "text": "seca"
         },
         {
           "id": "c",
-          "text": "fria"
+          "text": "pobre"
         }
       ],
       "correctOptionId": "a",
@@ -596,8 +596,8 @@
       "evidenceSpan": "ela é muito boa",
       "feedbackCorrect": "Boa.",
       "feedbackWrong": {
-        "b": "Não é pobre.",
-        "c": "Não é fria."
+        "b": "Os espias dizem que a terra é muito boa.",
+        "c": "Não é pobre."
       },
       "hint": "Veja o julgamento da terra.",
       "learningObjective": "Lembrar boa.",
@@ -833,11 +833,11 @@
       "options": [
         {
           "id": "a",
-          "text": "rei"
+          "text": "herdeiro"
         },
         {
           "id": "b",
-          "text": "juiz"
+          "text": "escravo"
         },
         {
           "id": "c",
@@ -849,8 +849,8 @@
       "evidenceSpan": "eu sou seu sacerdote",
       "feedbackCorrect": "Sacerdote.",
       "feedbackWrong": {
-        "a": "Não é rei.",
-        "b": "Não é juiz."
+        "a": "Ele diz: eu sou seu sacerdote.",
+        "b": "Ele foi assalariado como sacerdote, não como escravo."
       },
       "hint": "Veja o ofício.",
       "learningObjective": "Lembrar sacerdote.",

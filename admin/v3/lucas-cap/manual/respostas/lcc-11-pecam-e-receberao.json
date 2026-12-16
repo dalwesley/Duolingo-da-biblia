@@ -225,7 +225,7 @@
       "passageA": { "ref": "Lucas 11:6" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Um amigo chegou de viagem e não há nada em casa para oferecer."
+        "text": "Jesus ensina os discípulos sobre oração e conta uma parábola passada à meia-noite."
       },
       "options": [
         { "id": "a", "text": "Nada para oferecer" },
@@ -288,7 +288,7 @@
         { "id": "a", "text": "Pais maus superam o Pai na hora de dar" },
         { "id": "b", "text": "Pais maus dão o bom; o Pai dá o Espírito" },
         { "id": "c", "text": "O Pai pode dar pedra ou cobra num pedido ruim" },
-        { "id": "d", "text": "O Pai dorme e só atende quem insiste muito" }
+        { "id": "d", "text": "O Pai dorme na cama e atende por cansaço" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "quanto mais o Pai celestial dará o Espírito Santo",
@@ -296,7 +296,7 @@
       "feedbackWrong": {
         "a": "O argumento não diminui o Pai. Ele dá além do que pais maus sabem dar.",
         "c": "Pedra e cobra são o que um pai não dá. O Pai dá o Espírito Santo.",
-        "d": "Quem está na cama é o amigo da parábola, não o Pai celestial."
+        "d": "O Pai celestial dá o Espírito Santo. Quem está na cama é o amigo da parábola."
       },
       "hint": "Observe a comparação que começa em quanto mais.",
       "learningObjective": "Compreender a comparação entre pais humanos e o Pai celestial.",
@@ -329,14 +329,14 @@
       "verseRef": "Lucas 11:8",
       "options": [
         { "id": "a", "text": "importunação" },
-        { "id": "b", "text": "amizade" },
+        { "id": "b", "text": "ameaça" },
         { "id": "c", "text": "viagem" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "por causa da importunação",
       "feedbackCorrect": "Ele se levanta por causa da importunação, não por ser amigo.",
       "feedbackWrong": {
-        "b": "A amizade é o motivo que o texto diz não bastar para ele se levantar.",
+        "b": "Não é \"ameaça\". O versículo diz \"importunação\".",
         "c": "A viagem explica a visita, não o motivo de ele sair da cama."
       },
       "hint": "Olhe o motivo citado logo depois de todavia.",
@@ -409,17 +409,17 @@
       "verseRef": "Lucas 11:7–8",
       "options": [
         { "id": "a", "text": "A recusa inicial cede quando a insistência continua" },
-        { "id": "b", "text": "Deus é o vizinho e só atende depois de cansar" },
-        { "id": "c", "text": "A porta fechada encerra o pedido sem mudança" },
-        { "id": "d", "text": "Os filhos na cama anulam o pedido feito" }
+        { "id": "b", "text": "Ele se levanta porque aquele homem é seu amigo" },
+        { "id": "c", "text": "A porta fechada é a última palavra do homem" },
+        { "id": "d", "text": "A cama dos filhos é o que decide a recusa" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "levantará, todavia, por causa da importunação, e lhe dará tudo o que necessitar",
       "feedbackCorrect": "Ele recusa de início, mas a importunação o faz dar o que falta.",
       "feedbackWrong": {
-        "b": "O vizinho é o caso menor. Jesus não diz que o Pai age por cansaço.",
-        "c": "A recusa não é a última palavra. Ele se levanta e dá o necessário.",
-        "d": "Os filhos explicam a desculpa inicial, não o fim da história."
+        "b": "Lucas 11:8 diz que ele não se levanta por ser amigo, e sim pela importunação.",
+        "c": "A porta fechada é a desculpa. Ele se levanta e dá tudo o que falta.",
+        "d": "Os filhos na cama explicam a desculpa. A importunação é o que o levanta."
       },
       "hint": "Compare a desculpa do versículo 7 com o desfecho do 8.",
       "learningObjective": "Distinguir a recusa inicial do desfecho causado pela importunação.",

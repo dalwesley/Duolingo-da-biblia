@@ -374,12 +374,12 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O desejo dentro da aliança é convite mútuo, não posse brusca."
+        "text": "A amada fala ao amado numa cena de primavera."
       },
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem desejo"
+          "text": "O campo recusa o convite"
         },
         {
           "id": "b",
@@ -387,7 +387,7 @@
         },
         {
           "id": "c",
-          "text": "Posse sem palavras"
+          "text": "Ele toma e ela se cala"
         }
       ],
       "correctOptionId": "b",
@@ -395,8 +395,8 @@
       "evidenceSpan": "Vem, ó meu amado, saiamos ao campo",
       "feedbackCorrect": "O \"Vem\" e o \"te darei\" mostram convite, não posse brusca.",
       "feedbackWrong": {
-        "a": "Há desejo explícito.",
-        "c": "Há palavras claras de convite."
+        "a": "Ela propõe o campo e as vinhas.",
+        "c": "Ela é quem convida: vem, saiamos."
       },
       "hint": "Veja o tom do Vem.",
       "learningObjective": "Ligar o contexto ao convite.",
@@ -588,7 +588,7 @@
         },
         {
           "id": "b",
-          "text": "escondi"
+          "text": "vendi"
         },
         {
           "id": "c",
@@ -600,7 +600,7 @@
       "evidenceSpan": "eu os reservei, ó meu amado",
       "feedbackCorrect": "Ela os reservou para o amado.",
       "feedbackWrong": {
-        "b": "O texto diz reservei.",
+        "b": "Ela diz que os reservou para o amado.",
         "c": "O texto diz reservei."
       },
       "hint": "Veja o verbo final.",
@@ -631,7 +631,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem oferta"
+          "text": "O marido retém o corpo"
         },
         {
           "id": "b",
@@ -647,7 +647,7 @@
       "evidenceSpan": "ali te darei o meu amor",
       "feedbackCorrect": "Os dois textos falam de entrega mútua.",
       "feedbackWrong": {
-        "a": "Há oferta explícita.",
+        "a": "Em 1 Coríntios 7 o corpo é do outro, nos dois lados.",
         "c": "Há mútua voz e oferta."
       },
       "hint": "Compare a mútua entrega.",
@@ -751,15 +751,15 @@
         },
         {
           "id": "b",
-          "text": "O desejo maduro deve ser silenciado"
-        },
-        {
-          "id": "c",
           "text": "Não há oferta de amor no texto"
         },
         {
+          "id": "c",
+          "text": "A voz dela cala a saudade dele"
+        },
+        {
           "id": "d",
-          "text": "Só uma voz pode falar de desejo"
+          "text": "O desejo maduro deve ser silenciado"
         }
       ],
       "correctOptionId": "a",
@@ -767,9 +767,9 @@
       "evidenceSpan": "ali te darei o meu amor",
       "feedbackCorrect": "Elogio, saudade e convite sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "Há desejo celebrado.",
-        "c": "Há te darei o meu amor.",
-        "d": "Há voz dele e dela."
+        "b": "Há te darei o meu amor.",
+        "c": "Ela diz que ele tem saudades e ainda o convida.",
+        "d": "Há desejo celebrado."
       },
       "hint": "Una elogio, saudade e Vem.",
       "learningObjective": "Escolher a interpretação do convite.",
@@ -841,7 +841,7 @@
         },
         {
           "id": "b",
-          "text": "palácio"
+          "text": "jardim"
         },
         {
           "id": "c",
@@ -853,7 +853,7 @@
       "evidenceSpan": "saiamos ao campo",
       "feedbackCorrect": "O destino é o campo.",
       "feedbackWrong": {
-        "b": "O texto diz campo.",
+        "b": "O convite é ao campo; o jardim está em outro capítulo.",
         "c": "O texto diz campo."
       },
       "hint": "Veja o destino do saiamos.",

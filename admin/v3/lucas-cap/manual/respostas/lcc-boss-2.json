@@ -176,7 +176,7 @@
       "verseRef": "Lucas 7:48",
       "options": [
         { "id": "a", "text": "Que os pecados dela já receberam perdão" },
-        { "id": "b", "text": "Que a dívida dela continua sem saída" },
+        { "id": "b", "text": "Que a dívida dela continua em aberto" },
         { "id": "c", "text": "Que o perfume encerra o assunto sozinho" },
         { "id": "d", "text": "Que ela deve repetir o gesto amanhã" }
       ],
@@ -184,7 +184,7 @@
       "evidenceSpan": "Os teus pecados estão perdoados",
       "feedbackCorrect": "Jesus fala à mulher e anuncia que os pecados dela estão perdoados.",
       "feedbackWrong": {
-        "b": "A fala não deixa a dívida aberta: ele anuncia perdão.",
+        "b": "A fala não deixa a dívida aberta. Ele anuncia que os pecados estão perdoados.",
         "c": "O perfume aparece antes; nesta fala o assunto são os pecados.",
         "d": "Jesus não marca outro gesto para amanhã; ele anuncia perdão."
       },
@@ -241,7 +241,7 @@
       "passageA": { "ref": "Lucas 5:5" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Depois de uma noite sem peixe, Simão lança a rede sob a palavra de Jesus."
+        "text": "Jesus ensinou a multidão do barco de Simão e depois lhe dá uma ordem."
       },
       "options": [
         { "id": "a", "text": "A noite farta já bastava" },
@@ -345,7 +345,7 @@
         { "id": "a", "text": "A noite farta já garantia o lançar da rede" },
         { "id": "b", "text": "A rede fica guardada até outra ocasião" },
         { "id": "c", "text": "A noite falhou, mas a rede desce sob a palavra" },
-        { "id": "d", "text": "Os sócios decidem o rumo sem ouvir ninguém" }
+        { "id": "d", "text": "Os sócios decidem o rumo entre eles" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "nada apanhamos, mas, sob tua palavra lançarei a rede",
@@ -353,7 +353,7 @@
       "feedbackWrong": {
         "a": "Ele diz que trabalharam a noite toda e nada apanharam.",
         "b": "A rede não fica guardada: ele afirma que vai lançá-la.",
-        "d": "Quem decide o lançar é Simão, sob a palavra que recebeu."
+        "d": "Simão diz que lançará a rede sob a palavra. Os sócios não decidem o rumo."
       },
       "hint": "Veja o que a noite rendeu e o que ele decide mesmo assim.",
       "learningObjective": "Relacionar a noite vazia com o lançar da rede sob a palavra.",

@@ -296,8 +296,8 @@
       "options": [
         { "id": "a", "text": "O melhor vinho ficou para o fim, fora do costume" },
         { "id": "b", "text": "O vinho inferior foi servido logo no início" },
-        { "id": "c", "text": "O noivo seguiu o costume sem nenhuma mudança" },
-        { "id": "d", "text": "O mestre-sala trocou o vinho por água na festa" }
+        { "id": "c", "text": "O noivo manteve o costume do início ao fim" },
+        { "id": "d", "text": "O mestre-sala provou água no lugar do vinho" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "mas você guardou o melhor vinho até agora",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "b": "No costume, o inferior vem depois, não no começo da festa.",
         "c": "O texto mostra mudança: o melhor foi guardado até agora.",
-        "d": "O mestre-sala prova vinho, não água no lugar do vinho."
+        "d": "O mestre-sala prova o vinho que já era vinho, não água no lugar dele."
       },
       "hint": "Compare o costume descrito com a frase final do versículo.",
       "learningObjective": "Relacionar o costume das festas com o vinho deste casamento.",
@@ -484,7 +484,7 @@
       "passageB": { "ref": "João 1:14" },
       "options": [
         { "id": "a", "text": "Verbo ainda distante" },
-        { "id": "b", "text": "Graça só prometida" },
+        { "id": "b", "text": "Graça deixada de fora" },
         { "id": "c", "text": "Glória já vista" }
       ],
       "correctOptionId": "c",
@@ -492,7 +492,7 @@
       "feedbackCorrect": "João 1 já fala da glória vista; em Caná ela se manifesta.",
       "feedbackWrong": {
         "a": "O Verbo habitou entre nós; o texto não o põe distante.",
-        "b": "A graça e a verdade acompanham a glória, não ficam só na promessa."
+        "b": "A graça acompanha a glória nesse versículo; ela não fica de fora."
       },
       "hint": "Veja o que o prólogo diz que foi contemplado.",
       "learningObjective": "Ligar a glória manifestada em Caná à glória já anunciada em João 1.",

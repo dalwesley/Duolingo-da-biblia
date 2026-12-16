@@ -174,16 +174,16 @@
       "options": [
         { "id": "a", "text": "Esquadrinhar os caminhos e voltar ao Senhor" },
         { "id": "b", "text": "Ignorar a culpa e seguir em silêncio" },
-        { "id": "c", "text": "Culpar só os inimigos pela ruína" },
-        { "id": "d", "text": "Esperar sem examinar o próprio coração" }
+        { "id": "c", "text": "Esquadrinhar o caminho do inimigo" },
+        { "id": "d", "text": "Provar os caminhos e ficar neles" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Esquadrinhemos nossos caminhos e os provemos, voltemos ao Senhor",
       "feedbackCorrect": "O chamado é examinar e voltar ao Senhor.",
       "feedbackWrong": {
         "b": "O texto manda examinar e voltar.",
-        "c": "O foco é o próprio caminho, não só o inimigo.",
-        "d": "Há exame e retorno, não espera passiva."
+        "c": "O chamado é esquadrinhar os próprios caminhos e voltar.",
+        "d": "O texto manda prová-los e voltar ao Senhor."
       },
       "hint": "Leia os dois verbos de exame e o de retorno.",
       "learningObjective": "Observar o chamado ao retorno.",
@@ -217,14 +217,14 @@
       "options": [
         { "id": "a", "text": "sempre" },
         { "id": "b", "text": "hoje" },
-        { "id": "c", "text": "nunca" }
+        { "id": "c", "text": "amanhã" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o Senhor não rejeitará para sempre",
       "feedbackCorrect": "A negação é clara: não rejeitará para sempre.",
       "feedbackWrong": {
         "b": "O texto diz \"para sempre\", não \"para hoje\".",
-        "c": "\"Nunca\" inverteria o sentido do versículo."
+        "c": "Não é \"amanhã\". O versículo diz \"sempre\"."
       },
       "hint": "Veja a última palavra do versículo.",
       "learningObjective": "Lembrar o alcance da esperança.",
@@ -242,15 +242,15 @@
       },
       "options": [
         { "id": "a", "text": "Esperança após a disciplina" },
-        { "id": "b", "text": "Rejeição sem fim algum" },
-        { "id": "c", "text": "Ausência total de Deus" }
+        { "id": "b", "text": "Rejeição que se cumpre já" },
+        { "id": "c", "text": "O povo rejeita o Senhor" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o Senhor não rejeitará para sempre",
       "feedbackCorrect": "A disciplina não apaga a esperança no Senhor.",
       "feedbackWrong": {
-        "b": "O texto nega rejeição definitiva.",
-        "c": "Há Senhor presente que não rejeita para sempre."
+        "b": "O Senhor não rejeitará para sempre.",
+        "c": "Quem não rejeita para sempre é o Senhor."
       },
       "hint": "Veja o que o Senhor não fará.",
       "learningObjective": "Ligar 3:31 à esperança no lamento.",
@@ -299,17 +299,17 @@
       "verseRef": "Lamentações 3:31–32",
       "options": [
         { "id": "a", "text": "Entristece, mas se compadece" },
-        { "id": "b", "text": "Rejeita para sempre sem qualquer compaixão" },
-        { "id": "c", "text": "Aflige de bom grado e sem medida" },
-        { "id": "d", "text": "Nunca disciplina; só consola" }
+        { "id": "b", "text": "Entristece e retém a compaixão" },
+        { "id": "c", "text": "Aflige de bom grado os filhos" },
+        { "id": "d", "text": "Consola e não chega a entristecer" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "usará de compaixão, conforme a grandeza das suas misericórdias",
       "feedbackCorrect": "Há disciplina, mas também compaixão segundo as misericórdias.",
       "feedbackWrong": {
-        "b": "3:31 nega rejeição definitiva.",
-        "c": "3:33 nega afligir de bom grado.",
-        "d": "Há entristecer; não é só consolo."
+        "b": "Se entristecer, usará de compaixão segundo as misericórdias.",
+        "c": "3:33 diz que não aflige de bom grado.",
+        "d": "O texto admite que ele entristece, e então se compadece."
       },
       "hint": "Leia o movimento de 3:31–33.",
       "learningObjective": "Relacionar disciplina e misericórdia.",
@@ -365,16 +365,16 @@
       "passageB": { "ref": "Salmos 103:8–10" },
       "options": [
         { "id": "a", "text": "Misericórdia e não rejeição" },
-        { "id": "b", "text": "Ira sem qualquer limite" },
-        { "id": "c", "text": "Ausência de compaixão" }
+        { "id": "b", "text": "Ira que permanece para sempre" },
+        { "id": "c", "text": "Trato conforme os pecados" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "conforme a grandeza das suas misericórdias",
       "evidence": ["Lamentações 3:32", "Salmos 103:8–10"],
       "feedbackCorrect": "Nos dois textos, a misericórdia marca o trato de Deus.",
       "feedbackWrong": {
-        "b": "Ambos destacam misericórdia, não ira sem limite.",
-        "c": "Há compaixão e misericórdias."
+        "b": "O salmo diz que ele não permanecerá irado para sempre.",
+        "c": "O salmo diz que ele não trata conforme os pecados."
       },
       "hint": "Compare misericórdia e trato do Senhor.",
       "learningObjective": "Relacionar misericórdias em Lm e no Salmo."
@@ -422,17 +422,17 @@
       "verseRef": "Lamentações 3:31–32",
       "options": [
         { "id": "a", "text": "O Senhor disciplina e se compadece; chama a voltar" },
-        { "id": "b", "text": "A disciplina é rejeição sem fim e sem misericórdia" },
+        { "id": "b", "text": "Examinar os caminhos e permanecer" },
         { "id": "c", "text": "Não há necessidade de examinar os caminhos" },
-        { "id": "d", "text": "Deus se agrada de afligir sem compaixão" }
+        { "id": "d", "text": "Deus se agrada de afligir os filhos" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "usará de compaixão, conforme a grandeza das suas misericórdias",
       "feedbackCorrect": "Há esperança, compaixão e chamado ao retorno.",
       "feedbackWrong": {
-        "b": "3:31 nega rejeição definitiva.",
+        "b": "3:40 manda prová-los e voltar ao Senhor.",
         "c": "3:40 manda esquadrinhar e voltar.",
-        "d": "3:33 nega afligir de bom grado."
+        "d": "3:33 diz que não aflige nem entristece de bom grado."
       },
       "hint": "Una 3:31–33 com 3:40.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -488,16 +488,16 @@
       "passageB": { "ref": "Isaías 55:7" },
       "options": [
         { "id": "a", "text": "Voltar e achar misericórdia" },
-        { "id": "b", "text": "Fugir sem retorno" },
-        { "id": "c", "text": "Endurecer o coração" }
+        { "id": "b", "text": "O iníquo fica em seu caminho" },
+        { "id": "c", "text": "O Senhor castiga quem volta" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "voltemos ao Senhor",
       "evidence": ["Lamentações 3:40", "Isaías 55:7"],
       "feedbackCorrect": "Nos dois textos, voltar ao Senhor encontra misericórdia.",
       "feedbackWrong": {
-        "b": "Ambos chamam a voltar, não a fugir.",
-        "c": "O chamado é retorno, não endurecimento."
+        "b": "Isaías manda o perverso abandonar o caminho e voltar.",
+        "c": "Quem volta acha compaixão; Deus é rico em perdoar."
       },
       "hint": "Compare o movimento de retorno.",
       "learningObjective": "Ligar o retorno de Lm ao de Isaías."

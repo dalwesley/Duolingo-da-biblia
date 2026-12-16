@@ -335,11 +335,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ouro"
+          "text": "vinho"
         },
         {
           "id": "b",
-          "text": "medo"
+          "text": "cuidado"
         },
         {
           "id": "c",
@@ -351,8 +351,8 @@
       "evidenceSpan": "o seu estandarte sobre mim é o amor",
       "feedbackCorrect": "O estandarte é o amor.",
       "feedbackWrong": {
-        "a": "Não é ouro: é amor.",
-        "b": "O texto não coloca medo no estandarte."
+        "a": "O estandarte sobre ela é o amor, não o vinho.",
+        "b": "Não é \"cuidado\". O versículo diz \"amor\"."
       },
       "hint": "Veja a última palavra do versículo.",
       "learningObjective": "Lembrar a palavra-chave do estandarte.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "O inverno nunca acaba"
+          "text": "A chuva volta com o chamado"
         },
         {
           "id": "c",
-          "text": "A chuva apenas começa"
+          "text": "A chuva traz o inverno de volta"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "o inverno já se foi",
       "feedbackCorrect": "O contexto do tempo certo aparece assim: o inverno já se foi.",
       "feedbackWrong": {
-        "b": "O texto diz que o inverno já se foi.",
-        "c": "A chuva cessou e desapareceu."
+        "b": "A chuva cessou e desapareceu.",
+        "c": "A chuva cessou e o inverno já se foi."
       },
       "hint": "Veja o que já se foi no versículo.",
       "learningObjective": "Ligar o contexto do chamado ao fim do inverno.",
@@ -498,11 +498,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ele chama para trazer de volta a chuva"
+          "text": "Ele chama apesar do inverno continuar"
         },
         {
           "id": "b",
-          "text": "Ele chama apesar do inverno continuar"
+          "text": "A estação chama e ele se cala"
         },
         {
           "id": "c",
@@ -510,7 +510,7 @@
         },
         {
           "id": "d",
-          "text": "Ele chama sem qualquer motivo no texto"
+          "text": "Ele chama para trazer de volta a chuva"
         }
       ],
       "correctOptionId": "c",
@@ -518,9 +518,9 @@
       "evidenceSpan": "Pois eis que o inverno já se foi",
       "feedbackCorrect": "O \"Pois\" liga o convite ao fim do inverno.",
       "feedbackWrong": {
-        "a": "A chuva cessou; não volta pelo chamado.",
-        "b": "O texto diz que o inverno já se foi.",
-        "d": "Há motivo explícito: a mudança de estação."
+        "a": "O texto diz que o inverno já se foi.",
+        "b": "É o amado quem chama, porque o inverno passou.",
+        "d": "A chuva cessou; não volta pelo chamado."
       },
       "hint": "Leia o \"Pois\" que abre o versículo 11.",
       "learningObjective": "Relacionar o chamado ao fim do inverno.",
@@ -596,7 +596,7 @@
         },
         {
           "id": "c",
-          "text": "Se"
+          "text": "Ora"
         }
       ],
       "correctOptionId": "b",
@@ -605,7 +605,7 @@
       "feedbackCorrect": "\"Pois\" liga o convite à razão: o inverno passou.",
       "feedbackWrong": {
         "a": "O versículo não abre com contraste \"Mas\".",
-        "c": "Não é condição \"Se\": é razão \"Pois\"."
+        "c": "Ora não é a razão; o versículo abre com Pois."
       },
       "hint": "Note a palavra que explica o inverno passado.",
       "learningObjective": "Lembrar o marcador de causa do chamado.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O amado chama sem palavras e sem convite"
+          "text": "A amada chama e o amado se esconde"
         },
         {
           "id": "b",
@@ -760,7 +760,7 @@
         },
         {
           "id": "c",
-          "text": "O inverno prova que o encontro nunca chega"
+          "text": "O inverno ainda segura o encontro"
         },
         {
           "id": "d",
@@ -772,9 +772,9 @@
       "evidenceSpan": "o inverno já se foi",
       "feedbackCorrect": "A conjura protege o tempo; o chamado vem quando o inverno passa.",
       "feedbackWrong": {
-        "a": "2:10 traz palavras claras de convite.",
+        "a": "É o amado quem fala: levanta-te e vem.",
         "b": "2:7 proíbe despertar antes da hora.",
-        "c": "2:11–12 mostram o inverno passado e a terra em flor."
+        "c": "O inverno já se foi; a terra floresce."
       },
       "hint": "Una a conjura de 2:7 com o \"Pois\" de 2:11.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -891,7 +891,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A voz que chama para fora"
+          "text": "A voz do amado que chama"
         },
         {
           "id": "b",
@@ -899,7 +899,7 @@
         },
         {
           "id": "c",
-          "text": "A ordem de nunca se levantar"
+          "text": "A ordem é ficar deitada"
         }
       ],
       "correctOptionId": "a",

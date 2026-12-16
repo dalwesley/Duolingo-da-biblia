@@ -175,15 +175,15 @@
       "verseRef": "Eclesiastes 10:18",
       "options": [
         { "id": "a", "text": "goteja" },
-        { "id": "b", "text": "canta" },
-        { "id": "c", "text": "brilha" }
+        { "id": "b", "text": "desaba" },
+        { "id": "c", "text": "apodrece" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a casa goteja",
       "feedbackCorrect": "Pela frouxidão das mãos a casa goteja.",
       "feedbackWrong": {
-        "b": "O texto não diz que a casa canta.",
-        "c": "O texto diz que a casa goteja."
+        "b": "Não é \"desaba\". O versículo diz \"goteja\".",
+        "c": "Não é \"apodrece\". O versículo diz \"goteja\"."
       },
       "hint": "Veja o verbo no fim do versículo.",
       "learningObjective": "Lembrar a palavra do gotejar da casa.",
@@ -201,15 +201,15 @@
       },
       "options": [
         { "id": "a", "text": "Fala que favorece ou devora" },
-        { "id": "b", "text": "Silêncio total sem risco" },
-        { "id": "c", "text": "Palavra sem qualquer peso" }
+        { "id": "b", "text": "Os lábios do sábio o devoram" },
+        { "id": "c", "text": "As palavras do tolo são favoráveis" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "As palavras do sábio são favoráveis, mas os lábios do tolo o devoram",
       "feedbackCorrect": "O contexto da língua aparece no contraste favorecer/devorar.",
       "feedbackWrong": {
-        "b": "O texto fala do poder da palavra, não do silêncio total.",
-        "c": "A palavra aqui tem peso claro."
+        "b": "10:12 diz que os lábios do tolo é que o devoram; as do sábio favorecem.",
+        "c": "10:12 diz que as palavras do sábio são favoráveis, não as do tolo."
       },
       "hint": "Note o contraste entre o que ajuda e o que consome.",
       "learningObjective": "Ligar o contexto ao poder da fala.",
@@ -257,7 +257,7 @@
       "options": [
         { "id": "a", "text": "Não amaldiçoe no íntimo porque a voz pode voar" },
         { "id": "b", "text": "Amaldiçoe à vontade porque ninguém ouve" },
-        { "id": "c", "text": "Fale mal do rei só em pensamento público" },
+        { "id": "c", "text": "Fale mal do rei no pensamento" },
         { "id": "d", "text": "As aves protegem toda palavra ociosa" }
       ],
       "correctOptionId": "a",
@@ -265,7 +265,7 @@
       "feedbackCorrect": "O \"pois\" dá a causa do cuidado: a voz pode ser levada.",
       "feedbackWrong": {
         "b": "O texto manda não amaldiçoar.",
-        "c": "Até o pensamento é advertido.",
+        "c": "10:20 diz para não amaldiçoar o rei nem mesmo em pensamento.",
         "d": "As aves levam a voz; não protegem a ociosidade."
       },
       "hint": "Note o risco de a voz sair do íntimo.",
@@ -320,15 +320,15 @@
       "passageB": { "ref": "Provérbios 18:21" },
       "options": [
         { "id": "a", "text": "Morte e vida na língua" },
-        { "id": "b", "text": "A língua nunca tem peso" },
-        { "id": "c", "text": "Só o silêncio destrói" }
+        { "id": "b", "text": "A língua do tolo dá vida" },
+        { "id": "c", "text": "As palavras do sábio o devoram" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "os lábios do tolo o devoram",
       "feedbackCorrect": "Os dois textos afirmam o poder de vida e morte na língua.",
       "feedbackWrong": {
-        "b": "Ambos mostram peso real na fala.",
-        "c": "Aqui a fala destrutiva é o problema."
+        "b": "10:12 diz que os lábios do tolo o devoram; 18:21 põe morte e vida na língua.",
+        "c": "10:12 diz que as palavras do sábio são favoráveis; quem devora é o tolo."
       },
       "hint": "Compare o poder da boca nos dois textos.",
       "learningObjective": "Ligar os lábios que devoram à língua de Provérbios.",
@@ -376,7 +376,7 @@
       "options": [
         { "id": "a", "text": "A língua revela o coração: cuide do que fala" },
         { "id": "b", "text": "Falar como tolo é inofensivo" },
-        { "id": "c", "text": "O íntimo nunca alcança consequência" },
+        { "id": "c", "text": "A voz do pensamento permanece no íntimo" },
         { "id": "d", "text": "A preguiça não afeta a casa" }
       ],
       "correctOptionId": "a",
@@ -384,7 +384,7 @@
       "feedbackCorrect": "Favor, ruína e a voz que voa pedem cuidado na fala.",
       "feedbackWrong": {
         "b": "Os lábios do tolo o devoram.",
-        "c": "10:20 adverte o íntimo.",
+        "c": "10:20 diz que as aves do céu poderiam levar a voz do pensamento.",
         "d": "10:18 mostra a casa gotejando."
       },
       "hint": "Una 10:12 com 10:20.",
@@ -416,15 +416,15 @@
       "verseRef": "Eclesiastes 10:12",
       "options": [
         { "id": "a", "text": "lábios" },
-        { "id": "b", "text": "telhado" },
-        { "id": "c", "text": "dinheiro" }
+        { "id": "b", "text": "braços" },
+        { "id": "c", "text": "olhos" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "os lábios do tolo o devoram",
       "feedbackCorrect": "Lábios é o termo da boca que o devora.",
       "feedbackWrong": {
-        "b": "Telhado está em 10:18.",
-        "c": "Dinheiro está em 10:19."
+        "b": "Não é \"braços\". O versículo diz \"lábios\".",
+        "c": "Não é \"olhos\". O versículo diz \"lábios\"."
       },
       "hint": "Veja o sujeito de \"devoram\".",
       "learningObjective": "Lembrar o termo da boca destrutiva.",
@@ -439,15 +439,15 @@
       "passageB": { "ref": "Tiago 3:5–6" },
       "options": [
         { "id": "a", "text": "A língua como fogo" },
-        { "id": "b", "text": "A língua sem qualquer risco" },
-        { "id": "c", "text": "Só as mãos destroem" }
+        { "id": "b", "text": "A língua que o fogo poupa" },
+        { "id": "c", "text": "O fogo está nas mãos" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "os lábios do tolo o devoram",
       "feedbackCorrect": "Os dois textos mostram o poder destrutivo da língua.",
       "feedbackWrong": {
-        "b": "Ambos afirmam risco real.",
-        "c": "O foco aqui é a boca."
+        "b": "Tiago 3:6 diz que a língua é fogo; 10:12 mostra lábios que devoram.",
+        "c": "Tiago 3:6 e 10:12 põem o dano na língua, não nas mãos."
       },
       "hint": "Compare o poder destrutivo da fala.",
       "learningObjective": "Ligar os lábios que devoram à língua de Tiago.",

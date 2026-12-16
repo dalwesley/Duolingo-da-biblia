@@ -207,14 +207,14 @@
       "verseRef": "2 Coríntios 12:14",
       "options": [
         { "id": "a", "text": "fardo" },
-        { "id": "b", "text": "pai" },
+        { "id": "b", "text": "credor" },
         { "id": "c", "text": "irmão" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "não serei um fardo",
       "feedbackCorrect": "Ele não será um fardo na terceira visita.",
       "feedbackWrong": {
-        "b": "A imagem do pai vem depois; aqui ele nega ser fardo.",
+        "b": "Ele diz que não será um fardo, não um credor.",
         "c": "O texto diz fardo."
       },
       "hint": "Veja o que ele nega ser ao chegar.",
@@ -232,7 +232,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Paulo teme achar pecado sem arrependimento na visita."
+        "text": "Paulo se prepara para a sua terceira visita a Corinto."
       },
       "options": [
         { "id": "a", "text": "Temor do pecado sem arrependimento" },
@@ -293,7 +293,7 @@
       "verseRef": "2 Coríntios 12:19",
       "options": [
         { "id": "a", "text": "A fala visa edificar, como o gasto pelas almas" },
-        { "id": "b", "text": "A fala serve só para se justificar diante deles" },
+        { "id": "b", "text": "A fala existe para se justificar diante deles" },
         { "id": "c", "text": "A edificação exclui qualquer gasto pessoal" },
         { "id": "d", "text": "Tudo é dito para obter bens da igreja" }
       ],
@@ -301,7 +301,7 @@
       "evidenceSpan": "tudo isso, amados, é para a edificação de vocês",
       "feedbackCorrect": "Buscar pessoas e falar para edificação andam juntos.",
       "feedbackWrong": {
-        "b": "Ele pergunta se ainda pensam que se justifica diante deles.",
+        "b": "Ele nega que ainda esteja se justificando; fala para edificar.",
         "c": "12:15 mostra o gasto pelas almas.",
         "d": "12:14 nega buscar os bens."
       },
@@ -360,14 +360,14 @@
       "options": [
         { "id": "a", "text": "Dar também a própria vida" },
         { "id": "b", "text": "Guardar a vida para si" },
-        { "id": "c", "text": "Amar só quando amado" }
+        { "id": "c", "text": "Amar quando for amado de volta" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "me gastarei e ainda me deixarei gastar",
       "feedbackCorrect": "Nos dois textos, Paulo oferece mais que palavras: a própria vida.",
       "feedbackWrong": {
         "b": "Ele se gasta e se deixa gastar.",
-        "c": "12:15 prevê ser menos amado."
+        "c": "Ele se gasta pelas almas ainda que seja menos amado."
       },
       "hint": "Compare gastar-se e oferecer a vida.",
       "learningObjective": "Relacionar o gasto pelas almas em Paulo.",
@@ -459,15 +459,15 @@
       "verseRef": "2 Coríntios 12:14",
       "options": [
         { "id": "a", "text": "mesmos" },
-        { "id": "b", "text": "bens" },
-        { "id": "c", "text": "títulos" }
+        { "id": "b", "text": "juntos" },
+        { "id": "c", "text": "separados" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "mas a vocês mesmos",
       "feedbackCorrect": "O termo que carrega o alvo é \"mesmos\": as pessoas.",
       "feedbackWrong": {
-        "b": "Ele nega buscar os bens.",
-        "c": "O texto não fala de títulos."
+        "b": "Ele busca a vocês mesmos, não a vocês juntos no lugar disso.",
+        "c": "Não é \"separados\". O versículo diz \"mesmos\"."
       },
       "hint": "Complete \"a vocês ___\" no contraste.",
       "learningObjective": "Lembrar o alvo pessoal da busca.",
@@ -482,14 +482,14 @@
       "passageB": { "ref": "Filipenses 2:4" },
       "options": [
         { "id": "a", "text": "Cuidar do que é dos outros" },
-        { "id": "b", "text": "Buscar só o próprio lucro" },
+        { "id": "b", "text": "Buscar o lucro da visita" },
         { "id": "c", "text": "Ignorar as pessoas" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "os pais para os filhos",
       "feedbackCorrect": "Nos dois textos, o olhar sai de si e cuida do outro.",
       "feedbackWrong": {
-        "b": "Paulo recusa buscar os bens.",
+        "b": "Ele não busca os bens deles, mas a eles mesmos.",
         "c": "O alvo são as pessoas."
       },
       "hint": "Compare cuidado com o outro.",

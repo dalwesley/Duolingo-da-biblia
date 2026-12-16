@@ -207,7 +207,7 @@
       "question": "Em João 21:13, o que Jesus pegou e ofereceu, como fez com o peixe?",
       "verseRef": "João 21:13",
       "options": [
-        { "id": "a", "text": "peixe" },
+        { "id": "a", "text": "mel" },
         { "id": "b", "text": "pão" },
         { "id": "c", "text": "vinho" }
       ],
@@ -215,7 +215,7 @@
       "evidenceSpan": "pegou o pão",
       "feedbackCorrect": "Ele pegou o pão e o ofereceu, da mesma forma que fez com o peixe.",
       "feedbackWrong": {
-        "a": "O peixe é a comparação; o que ele pegou e ofereceu nesta frase é o pão.",
+        "a": "Mel caberia na frase, mas o texto diz que ele pegou o pão.",
         "c": "Vinho caberia na frase, mas o texto diz que ele pegou o pão."
       },
       "hint": "Veja o alimento que ele pega antes de oferecer.",
@@ -230,7 +230,7 @@
       "passageA": { "ref": "João 21:15" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O rebanho continua sendo de Jesus, e Pedro é chamado a cuidar."
+        "text": "Na praia do mar de Tiberíades, Jesus ressuscitado aparece aos discípulos depois de uma pesca."
       },
       "options": [
         { "id": "a", "text": "Pedro fica dono do rebanho" },
@@ -293,7 +293,7 @@
         { "id": "a", "text": "Outro o levará para onde ele não quer" },
         { "id": "b", "text": "Na velhice ele anda para onde quiser" },
         { "id": "c", "text": "Desde jovem outro já o conduzia" },
-        { "id": "d", "text": "O anúncio fala só de quem o veste" }
+        { "id": "d", "text": "O anúncio fala de quem o veste" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "te levará para onde não desejas",
@@ -333,16 +333,16 @@
       "question": "Em João 21:19, que palavra liga o anúncio da morte ao chamado seguinte?",
       "verseRef": "João 21:19",
       "options": [
-        { "id": "a", "text": "ao" },
-        { "id": "b", "text": "sem" },
+        { "id": "a", "text": "por" },
+        { "id": "b", "text": "para" },
         { "id": "c", "text": "após" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "após dizer isso",
       "feedbackCorrect": "Após liga os dois passos: dito o anúncio da morte, Jesus chama a seguir.",
       "feedbackWrong": {
-        "a": "Ao marcaria o instante da fala; o texto usa a palavra do passo seguinte.",
-        "b": "Sem inverteria o sentido; Jesus fala e, em seguida, chama a seguir."
+        "a": "Não é \"por\". O versículo diz \"após\".",
+        "b": "Para mudaria o sentido; Jesus fala e, em seguida, chama a seguir."
       },
       "hint": "A palavra fica entre a vírgula e o verbo dizer.",
       "learningObjective": "Lembrar a palavra que liga o anúncio da morte ao chamado.",
@@ -415,7 +415,7 @@
       "options": [
         { "id": "a", "text": "A pergunta humilha Pedro e lhe fecha o serviço" },
         { "id": "b", "text": "A pergunta abre o cuidado das ovelhas de Jesus" },
-        { "id": "c", "text": "A pergunta entrega a Pedro um rebanho só dele" },
+        { "id": "c", "text": "A pergunta entrega a Pedro um rebanho dele" },
         { "id": "d", "text": "A tristeza de Pedro anula a resposta de amor" }
       ],
       "correctOptionId": "b",

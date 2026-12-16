@@ -611,7 +611,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Maria oferece a oferta dos pobres"
+          "text": "Maria não vai ao templo"
         },
         {
           "id": "b",
@@ -619,16 +619,16 @@
         },
         {
           "id": "c",
-          "text": "Maria não vai ao templo"
+          "text": "Maria e a oferta dos pobres"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "duas rolas ou dois pombinhos",
       "feedbackCorrect": "Maria e José oferecem duas rolas: a família de Jesus era pobre.",
       "feedbackWrong": {
-        "b": "Lucas fala de rolas ou pombinhos.",
-        "c": "Lucas diz que foram ao templo."
+        "a": "Lucas diz que foram ao templo.",
+        "b": "Lucas fala de rolas ou pombinhos."
       },
       "hint": "Veja o que Maria levou ao templo.",
       "learningObjective": "Ligar o versículo ao seu contexto (12:8).",

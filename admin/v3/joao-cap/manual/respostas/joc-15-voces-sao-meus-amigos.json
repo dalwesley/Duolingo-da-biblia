@@ -162,7 +162,7 @@
       "question": "Segundo João 15:13, em que consiste o maior amor?",
       "verseRef": "João 15:13",
       "options": [
-        { "id": "a", "text": "Falar de amor sem abrir mão de nada" },
+        { "id": "a", "text": "Falar de amor e guardar a própria vida" },
         { "id": "b", "text": "Dar a vida em favor dos amigos" },
         { "id": "c", "text": "Receber de volta tudo o que se deu" },
         { "id": "d", "text": "Deixar que outros tomem a iniciativa" }
@@ -226,7 +226,7 @@
       "question": "O que João 15:16 comunica que se liga a este contexto?",
       "verseRef": "João 15:16",
       "passageA": { "ref": "João 15:16" },
-      "passageB": { "ref": "Contexto", "text": "Quem escolhe os discípulos é Jesus, não eles." },
+      "passageB": { "ref": "Contexto", "text": "Jesus fala aos discípulos sobre os ramos e sobre o que os une a ele." },
       "options": [
         { "id": "a", "text": "Eles escolhem primeiro" },
         { "id": "b", "text": "Jesus é quem escolhe" },
@@ -351,7 +351,7 @@
       "passageA": { "ref": "João 15:12" },
       "passageB": { "ref": "João 13:34" },
       "options": [
-        { "id": "a", "text": "Servir sem conhecer nada" },
+        { "id": "a", "text": "Servir e continuar ignorante" },
         { "id": "b", "text": "Pedir tudo em seu nome" },
         { "id": "c", "text": "Amar como Jesus amou" }
       ],
@@ -359,7 +359,7 @@
       "evidenceSpan": "assim como eu os amei",
       "feedbackCorrect": "Nos dois textos, Jesus manda amar do jeito que ele amou.",
       "feedbackWrong": {
-        "a": "Esse par não fala de servo sem conhecimento; fala da ordem de amar.",
+        "a": "Esse par não fala de servo ignorante; fala da ordem de amar.",
         "b": "Pedir ao Pai está em outro versículo; aqui a ponte é o amor."
       },
       "hint": "Compare a ordem que os dois textos deixam.",
@@ -408,10 +408,10 @@
       "question": "Que leitura João 15:14–15 sustenta sobre a amizade?",
       "verseRef": "João 15:14–15",
       "options": [
-        { "id": "a", "text": "Amigo de nome, sem fazer o que ele manda" },
+        { "id": "a", "text": "Amigo de nome, mesmo contra o que ele manda" },
         { "id": "b", "text": "Servo e amigo como títulos ao mesmo tempo" },
         { "id": "c", "text": "O amigo faz o que ele manda e conhece o Pai" },
-        { "id": "d", "text": "O amigo segue sem saber o que vem do Pai" }
+        { "id": "d", "text": "O amigo segue e ignora o que vem do Pai" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "Vocês são meus amigos, se fizerem o que eu mando",
@@ -419,7 +419,7 @@
       "feedbackWrong": {
         "a": "O texto não dispensa a ordem: são amigos se fizerem o que ele manda.",
         "b": "Ele já não os chama de servos; o título que fica é o de amigo.",
-        "d": "Quem fica sem saber é o servo; ao amigo ele tornou tudo conhecido."
+        "d": "Quem fica ignorante é o servo; ao amigo ele tornou tudo conhecido."
       },
       "hint": "Compare cada leitura com o se do 14 e com o fim do 15.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre servo e amigo.",
@@ -475,7 +475,7 @@
       "passageB": { "ref": "1 João 3:16" },
       "options": [
         { "id": "a", "text": "Dar a vida por amor" },
-        { "id": "b", "text": "Um rito sem entrega" },
+        { "id": "b", "text": "Um rito no lugar da vida" },
         { "id": "c", "text": "Fruto que não permanece" }
       ],
       "correctOptionId": "a",

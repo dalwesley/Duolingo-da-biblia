@@ -207,13 +207,13 @@
       "evidence": ["Habacuque 3:19"],
       "options": [
         { "id": "a", "text": "fortaleza" },
-        { "id": "b", "text": "figueira" },
-        { "id": "c", "text": "malhada" }
+        { "id": "b", "text": "canção" },
+        { "id": "c", "text": "esperança" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "A figueira pode falhar; não é o título de 3:19.",
-        "c": "\"Malhada\" aparece na falta de 3:17, não como título do Senhor."
+        "b": "Não é \"canção\". O versículo diz \"fortaleza\".",
+        "c": "Não é \"esperança\". O versículo diz \"fortaleza\"."
       }
     },
     {
@@ -229,17 +229,17 @@
       "passageA": { "ref": "Habacuque 3:18" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Figueira, videira e rebanho podem faltar; a fé ainda se alegra."
+        "text": "Habacuque conclui o seu livro com uma oração em forma de cântico."
       },
       "options": [
         { "id": "a", "text": "Alegria apesar da falta" },
-        { "id": "b", "text": "Alegria só com colheita" },
-        { "id": "c", "text": "Fé sem nenhum tremor" }
+        { "id": "b", "text": "Alegria presa à colheita" },
+        { "id": "c", "text": "Fé que não chega a tremer" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "3:17–18 mostra alegria sem colheita.",
-        "c": "3:16 descreve tremor antes da alegria."
+        "b": "3:17 descreve a falta; 3:18 se alegra no Senhor mesmo assim.",
+        "c": "3:16 descreve tremor e espera antes da alegria de 3:18."
       }
     },
     {
@@ -288,13 +288,13 @@
       "evidence": ["Habacuque 3:16–18"],
       "options": [
         { "id": "a", "text": "Treme e espera, mas ainda se alegra no Senhor" },
-        { "id": "b", "text": "Só se alegra porque nada faltou nos campos" },
+        { "id": "b", "text": "Se alegra porque nada faltou nos campos" },
         { "id": "c", "text": "O tremor cancela qualquer alegria possível" },
         { "id": "d", "text": "A alegria vem do gado que enche os currais" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "3:17 descreve falta; a alegria vem depois do \"Contudo\".",
+        "b": "3:17 descreve a falta; a alegria vem depois do Contudo.",
         "c": "3:18 declara alegria depois do tremor.",
         "d": "O gado pode faltar; a alegria é no Senhor."
       }
@@ -328,13 +328,13 @@
       "learningObjective": "Lembrar o verbo que marca o tremor.",
       "evidence": ["Habacuque 3:16"],
       "options": [
-        { "id": "a", "text": "cantou" },
+        { "id": "a", "text": "enfureceu" },
         { "id": "b", "text": "agitou" },
         { "id": "c", "text": "descansou" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Cantou\" não descreve o íntimo em 3:16.",
+        "a": "Não é \"enfureceu\". O versículo diz \"agitou\".",
         "c": "\"Descansou\" não aparece; o texto fala de agitação."
       }
     },
@@ -352,13 +352,13 @@
       "passageB": { "ref": "Filipenses 4:4" },
       "options": [
         { "id": "a", "text": "Alegria no Senhor sempre" },
-        { "id": "b", "text": "Alegria só na colheita" },
-        { "id": "c", "text": "Silêncio sem nenhuma fé" }
+        { "id": "b", "text": "Alegria presa à colheita" },
+        { "id": "c", "text": "Silêncio no lugar da alegria" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Habacuque se alegra na falta; Paulo manda alegrar-se sempre.",
-        "c": "Os textos falam de alegria, não de fé vazia."
+        "b": "Habacuque se alegra na falta; Paulo manda alegrar-se no Senhor.",
+        "c": "Os dois textos falam de alegria no Senhor, não de silêncio no lugar dela."
       }
     },
     {
@@ -407,13 +407,13 @@
       "evidence": ["Habacuque 3:17–18"],
       "options": [
         { "id": "a", "text": "A fé se alegra no Senhor mesmo na falta" },
-        { "id": "b", "text": "A alegria só vale se a figueira florescer" },
+        { "id": "b", "text": "A alegria vale se a figueira florescer" },
         { "id": "c", "text": "O profeta não treme nem espera angústia" },
         { "id": "d", "text": "A fortaleza é o gado nos currais" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "3:17–18 mostra alegria na falta.",
+        "b": "3:17 diz que a figueira não floresce, e mesmo assim há alegria.",
         "c": "3:16 descreve tremor e espera.",
         "d": "3:19 chama o Senhor de fortaleza."
       }
@@ -449,12 +449,12 @@
       "options": [
         { "id": "a", "text": "leopardos" },
         { "id": "b", "text": "corças" },
-        { "id": "c", "text": "águas" }
+        { "id": "c", "text": "cavalos" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Leopardos\" não aparecem em 3:19.",
-        "c": "\"Águas\" estão em 3:15; a comparação dos pés é outra."
+        "c": "Não é \"cavalos\". O versículo diz \"corças\"."
       }
     },
     {

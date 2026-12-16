@@ -240,11 +240,11 @@
       "options": [
         {
           "id": "a",
-          "text": "No campo de batalha"
+          "text": "Na porta da cidade"
         },
         {
           "id": "b",
-          "text": "No templo"
+          "text": "No campo de batalha"
         },
         {
           "id": "c",
@@ -252,7 +252,7 @@
         },
         {
           "id": "d",
-          "text": "Na porta da cidade"
+          "text": "Na cidade de Ziglag"
         }
       ],
       "correctOptionId": "c",
@@ -260,9 +260,9 @@
       "evidenceSpan": "mataram um homem justo em sua própria casa, no seu leito",
       "feedbackCorrect": "No leito.",
       "feedbackWrong": {
-        "a": "Não foi em batalha.",
-        "b": "Não foi no templo.",
-        "d": "Não foi na porta."
+        "a": "Não foi na porta.",
+        "b": "Não foi em batalha.",
+        "d": "Ziglag é onde caiu o mensageiro; o justo morreu em casa, no leito."
       },
       "hint": "Leia o lugar.",
       "learningObjective": "Reconhecer o crime.",
@@ -588,11 +588,11 @@
         },
         {
           "id": "b",
-          "text": "fiéis"
+          "text": "justos"
         },
         {
           "id": "c",
-          "text": "justos"
+          "text": "valentes"
         }
       ],
       "correctOptionId": "a",
@@ -600,8 +600,8 @@
       "evidenceSpan": "a homens ímpios",
       "feedbackCorrect": "Ímpios.",
       "feedbackWrong": {
-        "b": "Não é fiéis.",
-        "c": "Não é justos."
+        "b": "Não é justos.",
+        "c": "Não é \"valentes\". O versículo diz \"ímpios\"."
       },
       "hint": "Como chama os assassinos?",
       "learningObjective": "Lembrar ímpios.",

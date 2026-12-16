@@ -89,11 +89,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Em Hebrom"
+        "text": "Livro dos Justos"
       },
       {
         "id": "b",
-        "text": "Em Betel"
+        "text": "Altos de Israel"
       },
       {
         "id": "c",
@@ -101,7 +101,7 @@
       },
       {
         "id": "d",
-        "text": "Em Jerusalém"
+        "text": "Montes de Gilboa"
       }
     ],
     "correctOptionId": "c",
@@ -109,9 +109,9 @@
     "evidenceSpan": "nem o publiqueis nas ruas de Ascalom",
     "feedbackCorrect": "Gate e Ascalom ficam de fora.",
     "feedbackWrong": {
-      "a": "Não é Hebrom.",
-      "b": "Não é Betel.",
-      "d": "Não é Jerusalém."
+      "a": "O Livro dos Justos guarda o hino; a praça vedada é Ascalom.",
+      "b": "Os altos são o lugar da queda, não o da publicação.",
+      "d": "Gilboa é onde caíram, não onde ele veda a notícia."
     },
     "hint": "Leia as cidades nomeadas.",
     "learningObjective": "Notar o silêncio ante os filisteus.",
@@ -222,7 +222,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Davi responde à morte de Saul e Jônatas com cântico de dor."
+      "text": "Davi está em Ziclague, depois de saber do resultado da batalha de Gilboa."
     },
     "options": [
       {
@@ -481,7 +481,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Pacto só político"
+        "text": "Luto que rompe a aliança"
       },
       {
         "id": "b",
@@ -489,7 +489,7 @@
       },
       {
         "id": "c",
-        "text": "Ódio entre os dois"
+        "text": "Aliança feita contra Saul"
       }
     ],
     "correctOptionId": "b",
@@ -497,8 +497,8 @@
     "evidenceSpan": "Seu amor era excepcional",
     "feedbackCorrect": "O amor já vinha da aliança.",
     "feedbackWrong": {
-      "a": "Há amor excepcional.",
-      "c": "Há amor."
+      "a": "O luto não rompe o vínculo; Davi ainda chama esse amor de excepcional.",
+      "c": "A aliança nasce do amor de Jônatas, não de um plano contra Saul."
     },
     "hint": "Compare o vínculo.",
     "learningObjective": "Ligar ao pacto com Jônatas.",
@@ -688,11 +688,11 @@
     "options": [
       {
         "id": "a",
-        "text": "festa"
+        "text": "oração"
       },
       {
         "id": "b",
-        "text": "aliança"
+        "text": "oferta"
       },
       {
         "id": "c",
@@ -704,8 +704,8 @@
     "evidenceSpan": "Davi fez uma lamentação",
     "feedbackCorrect": "Lamentação.",
     "feedbackWrong": {
-      "a": "Não é festa.",
-      "b": "Não é aliança."
+      "a": "Não é \"oração\". O versículo diz \"lamentação\".",
+      "b": "Não é \"oferta\". O versículo diz \"lamentação\"."
     },
     "hint": "Veja o gênero do cântico.",
     "learningObjective": "Lembrar lamentação.",
@@ -740,7 +740,7 @@
       },
       {
         "id": "b",
-        "text": "Coroação em Ascalom"
+        "text": "Fuga sem morte em Gilboa"
       },
       {
         "id": "c",
@@ -753,7 +753,7 @@
     "feedbackCorrect": "O lamento ecoa a queda na peleja.",
     "feedbackWrong": {
       "a": "Há queda, não vitória.",
-      "b": "Não há coroação."
+      "b": "Houve mortes em Gilboa: Israel caiu e os filhos de Saul morreram."
     },
     "hint": "Compare a peleja.",
     "learningObjective": "Ligar ao relato da morte.",
@@ -852,7 +852,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Os filisteus"
+        "text": "Os homens de Israel"
       },
       {
         "id": "b",
@@ -872,7 +872,7 @@
     "evidenceSpan": "vieram os homens de Judá e ungiram ali Davi",
     "feedbackCorrect": "Judá unge Davi.",
     "feedbackWrong": {
-      "a": "Não são filisteus.",
+      "a": "Em 2:4 quem unge Davi é Judá, não Israel inteiro.",
       "b": "Jabes sepultou Saul.",
       "c": "Não são os filhos."
     },
@@ -946,11 +946,11 @@
       },
       {
         "id": "b",
-        "text": "Malditos"
+        "text": "Chamados"
       },
       {
         "id": "c",
-        "text": "Silenciosos"
+        "text": "Lembrados"
       }
     ],
     "correctOptionId": "a",
@@ -958,8 +958,8 @@
     "evidenceSpan": "Benditos sejais vós, do Senhor",
     "feedbackCorrect": "Benditos.",
     "feedbackWrong": {
-      "b": "Não é malditos.",
-      "c": "Não é silenciosos."
+      "b": "Não é \"Chamados\". O versículo diz \"Benditos\".",
+      "c": "Não é \"Lembrados\". O versículo diz \"Benditos\"."
     },
     "hint": "Veja a bênção.",
     "learningObjective": "Lembrar Benditos.",
@@ -1204,7 +1204,7 @@
       },
       {
         "id": "c",
-        "text": "surdo"
+        "text": "severo"
       }
     ],
     "correctOptionId": "a",
@@ -1213,7 +1213,7 @@
     "feedbackCorrect": "Misericordioso.",
     "feedbackWrong": {
       "b": "Não é distante.",
-      "c": "Não é surdo."
+      "c": "A bênção pede um Senhor misericordioso, não severo."
     },
     "hint": "Veja o pedido.",
     "learningObjective": "Lembrar misericordioso.",
@@ -2211,7 +2211,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rei"
+        "text": "traidor"
       },
       {
         "id": "b",
@@ -2227,7 +2227,7 @@
     "evidenceSpan": "morrer como um vilão",
     "feedbackCorrect": "Vilão.",
     "feedbackWrong": {
-      "a": "Não é rei.",
+      "a": "Davi, pranteando, pergunta se Abner tinha de morrer como um vilão.",
       "c": "Não é herói."
     },
     "hint": "Veja a pergunta do lamento.",
@@ -2375,11 +2375,11 @@
     "options": [
       {
         "id": "a",
-        "text": "No campo de batalha"
+        "text": "Na porta da cidade"
       },
       {
         "id": "b",
-        "text": "No templo"
+        "text": "No campo de batalha"
       },
       {
         "id": "c",
@@ -2387,7 +2387,7 @@
       },
       {
         "id": "d",
-        "text": "Na porta da cidade"
+        "text": "Na cidade de Ziglag"
       }
     ],
     "correctOptionId": "c",
@@ -2395,9 +2395,9 @@
     "evidenceSpan": "mataram um homem justo em sua própria casa, no seu leito",
     "feedbackCorrect": "No leito.",
     "feedbackWrong": {
-      "a": "Não foi em batalha.",
-      "b": "Não foi no templo.",
-      "d": "Não foi na porta."
+      "a": "Não foi na porta.",
+      "b": "Não foi em batalha.",
+      "d": "Ziglag é onde caiu o mensageiro; o justo morreu em casa, no leito."
     },
     "hint": "Leia o lugar.",
     "learningObjective": "Reconhecer o crime.",
@@ -2723,11 +2723,11 @@
       },
       {
         "id": "b",
-        "text": "fiéis"
+        "text": "justos"
       },
       {
         "id": "c",
-        "text": "justos"
+        "text": "valentes"
       }
     ],
     "correctOptionId": "a",
@@ -2735,8 +2735,8 @@
     "evidenceSpan": "a homens ímpios",
     "feedbackCorrect": "Ímpios.",
     "feedbackWrong": {
-      "b": "Não é fiéis.",
-      "c": "Não é justos."
+      "b": "Não é justos.",
+      "c": "Não é \"valentes\". O versículo diz \"ímpios\"."
     },
     "hint": "Como chama os assassinos?",
     "learningObjective": "Lembrar ímpios.",
@@ -3230,7 +3230,7 @@
       },
       {
         "id": "b",
-        "text": "abandonarás"
+        "text": "contarás"
       },
       {
         "id": "c",
@@ -3242,7 +3242,7 @@
     "evidenceSpan": "Tu apascentarás o meu povo de Israel",
     "feedbackCorrect": "Apascentarás.",
     "feedbackWrong": {
-      "b": "Não é abandonarás.",
+      "b": "Não é \"contarás\". O versículo diz \"apascentarás\".",
       "c": "Não é dispersarás."
     },
     "hint": "Veja o verbo do Senhor.",
@@ -3274,11 +3274,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Abandono em Sião"
+        "text": "Hebrom explica o seu poder"
       },
       {
         "id": "b",
-        "text": "Força só humana"
+        "text": "Sião fecha a porta ao ungido"
       },
       {
         "id": "c",
@@ -3290,8 +3290,8 @@
     "evidenceSpan": "pois o Senhor, Deus dos Exércitos, era com ele",
     "feedbackCorrect": "Presença que fortalece.",
     "feedbackWrong": {
-      "a": "Há presença.",
-      "b": "Há causa divina."
+      "a": "Hebrom é a cidade; a causa do poder é o Senhor com ele.",
+      "b": "Sião não fica fechada; quem o fortalece é o Senhor dos Exércitos."
     },
     "hint": "Veja de onde vem a força de Davi.",
     "learningObjective": "Ligar verso e contexto.",
@@ -3480,7 +3480,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Porém"
+        "text": "Portanto"
       },
       {
         "id": "b",
@@ -3496,7 +3496,7 @@
     "evidenceSpan": "Entretanto, Davi capturou a fortaleza de Sião",
     "feedbackCorrect": "Entretanto.",
     "feedbackWrong": {
-      "a": "Não é Porém.",
+      "a": "O texto marca contraste, entretanto, e não consequência.",
       "c": "Não é Então."
     },
     "hint": "Veja o contraste.",
@@ -3987,11 +3987,11 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "reverência"
       },
       {
         "id": "b",
-        "text": "desprezo"
+        "text": "medo"
       },
       {
         "id": "c",
@@ -4003,8 +4003,8 @@
     "evidenceSpan": "com júbilo",
     "feedbackCorrect": "Júbilo.",
     "feedbackWrong": {
-      "a": "Não é medo.",
-      "b": "Não é desprezo."
+      "a": "Não é \"reverência\". O versículo diz \"júbilo\".",
+      "b": "Não é medo."
     },
     "hint": "Veja o tom.",
     "learningObjective": "Lembrar júbilo.",
@@ -4245,7 +4245,7 @@
       },
       {
         "id": "b",
-        "text": "escudo"
+        "text": "cinto"
       },
       {
         "id": "c",
@@ -4258,7 +4258,7 @@
     "feedbackCorrect": "Éfode.",
     "feedbackWrong": {
       "a": "Não é manto.",
-      "b": "Não é escudo."
+      "b": "Ele está cingido de um éfode de linho, não de um cinto."
     },
     "hint": "Veja a vestimenta.",
     "learningObjective": "Lembrar éfode.",
@@ -4499,11 +4499,11 @@
       },
       {
         "id": "b",
-        "text": "porta"
+        "text": "casa"
       },
       {
         "id": "c",
-        "text": "janela"
+        "text": "câmara"
       }
     ],
     "correctOptionId": "a",
@@ -4511,8 +4511,8 @@
     "evidenceSpan": "na tenda que Davi havia preparado",
     "feedbackCorrect": "Tenda.",
     "feedbackWrong": {
-      "b": "Não é porta.",
-      "c": "Não é janela."
+      "b": "A arca sai da casa de Obede-Edom; o lugar dela é a tenda.",
+      "c": "Não é \"câmara\". O versículo diz \"tenda\"."
     },
     "hint": "Veja o abrigo onde a arca é colocada.",
     "learningObjective": "Lembrar tenda.",
@@ -4659,7 +4659,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Um novo Saul"
+        "text": "Descanso na terra"
       },
       {
         "id": "b",
@@ -4667,11 +4667,11 @@
       },
       {
         "id": "c",
-        "text": "Um templo pagão"
+        "text": "Um novo Saul"
       },
       {
         "id": "d",
-        "text": "Só inimigos"
+        "text": "A casa de cedro"
       }
     ],
     "correctOptionId": "b",
@@ -4679,9 +4679,9 @@
     "evidenceSpan": "farei surgir depois de você a sua descendência",
     "feedbackCorrect": "Descendência.",
     "feedbackWrong": {
-      "a": "Não é Saul.",
-      "c": "Há casa para o nome.",
-      "d": "Há reino."
+      "a": "O descanso é dado a Davi em vida; depois dele surge a descendência.",
+      "c": "Não é Saul.",
+      "d": "A casa de cedro é a morada de Davi; depois dele surge a descendência."
     },
     "hint": "Leia o que surge.",
     "learningObjective": "Reconhecer a descendência.",
@@ -4749,11 +4749,11 @@
     "options": [
       {
         "id": "a",
-        "text": "fuga"
+        "text": "herança"
       },
       {
         "id": "b",
-        "text": "derrota"
+        "text": "coroa"
       },
       {
         "id": "c",
@@ -4765,8 +4765,8 @@
     "evidenceSpan": "a sua descendência",
     "feedbackCorrect": "Descendência.",
     "feedbackWrong": {
-      "a": "Não é fuga.",
-      "b": "Não é derrota."
+      "a": "Não é \"herança\". O versículo diz \"descendência\".",
+      "b": "O que Deus faz surgir é a descendência, não uma coroa."
     },
     "hint": "Veja o que surge.",
     "learningObjective": "Lembrar descendência.",
@@ -5011,7 +5011,7 @@
       },
       {
         "id": "c",
-        "text": "após"
+        "text": "antes"
       }
     ],
     "correctOptionId": "b",
@@ -5020,7 +5020,7 @@
     "feedbackCorrect": "Para.",
     "feedbackWrong": {
       "a": "Não é sem.",
-      "c": "Não é após."
+      "c": "A frase é para que ele fosse príncipe, não antes disso."
     },
     "hint": "Veja o propósito.",
     "learningObjective": "Lembrar para.",
@@ -5257,7 +5257,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ira"
+        "text": "rejeição"
       },
       {
         "id": "b",
@@ -5265,7 +5265,7 @@
       },
       {
         "id": "c",
-        "text": "ausência"
+        "text": "ira"
       }
     ],
     "correctOptionId": "b",
@@ -5273,8 +5273,8 @@
     "evidenceSpan": "Minha misericórdia, porém, não se apartará",
     "feedbackCorrect": "Misericórdia.",
     "feedbackWrong": {
-      "a": "Não é ira.",
-      "c": "Não é ausência."
+      "a": "O que não se aparta é a misericórdia, não a rejeição.",
+      "c": "Não é ira."
     },
     "hint": "Veja o que não se aparta.",
     "learningObjective": "Lembrar misericórdia.",
@@ -5429,11 +5429,11 @@
       },
       {
         "id": "c",
-        "text": "Maquir"
+        "text": "Saul"
       },
       {
         "id": "d",
-        "text": "Joabe"
+        "text": "Maquir"
       }
     ],
     "correctOptionId": "b",
@@ -5442,8 +5442,8 @@
     "feedbackCorrect": "Por amor a Jônatas.",
     "feedbackWrong": {
       "a": "Ziba é o servo.",
-      "c": "Maquir hospeda.",
-      "d": "Não é Joabe."
+      "c": "O bem é à casa de Saul, mas o amor que o move é o de Jônatas.",
+      "d": "Maquir hospeda."
     },
     "hint": "Veja o motivo.",
     "learningObjective": "Reconhecer Jônatas.",
@@ -5765,7 +5765,7 @@
     "options": [
       {
         "id": "a",
-        "text": "após"
+        "text": "antes"
       },
       {
         "id": "b",
@@ -5781,7 +5781,7 @@
     "evidenceSpan": "para que eu possa fazer um benefício",
     "feedbackCorrect": "Para.",
     "feedbackWrong": {
-      "a": "Não é após.",
+      "a": "A frase abre o propósito, para que ele faça o bem, não antes.",
       "c": "Não é sem."
     },
     "hint": "Veja o propósito.",
@@ -6019,11 +6019,11 @@
     "options": [
       {
         "id": "a",
-        "text": "fuga"
+        "text": "ira"
       },
       {
         "id": "b",
-        "text": "ira"
+        "text": "justiça"
       },
       {
         "id": "c",
@@ -6035,8 +6035,8 @@
     "evidenceSpan": "demonstrar a bondade de Deus",
     "feedbackCorrect": "Bondade.",
     "feedbackWrong": {
-      "a": "Não é fuga.",
-      "b": "Não é ira."
+      "a": "Não é ira.",
+      "b": "O que Davi quer demonstrar é a bondade de Deus, não a justiça."
     },
     "hint": "Veja o que demonstra.",
     "learningObjective": "Lembrar bondade.",
@@ -6183,11 +6183,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só de dentro do acampamento"
+        "text": "Do alto dos montes"
       },
       {
         "id": "b",
-        "text": "Só do céu"
+        "text": "Só de dentro do acampamento"
       },
       {
         "id": "c",
@@ -6195,7 +6195,7 @@
       },
       {
         "id": "d",
-        "text": "Só de Jerusalém"
+        "text": "Do lado do rio Jordão"
       }
     ],
     "correctOptionId": "c",
@@ -6203,9 +6203,9 @@
     "evidenceSpan": "tanto pela frente quanto pela retaguarda",
     "feedbackCorrect": "Frente e retaguarda.",
     "feedbackWrong": {
-      "a": "Há duas frentes.",
-      "b": "Há cerco humano.",
-      "d": "Há sírios e Amom."
+      "a": "Não é \"Do alto dos montes\". O versículo diz \"Pela frente e pela retaguarda\".",
+      "b": "Há duas frentes.",
+      "d": "Não é \"Do lado do rio Jordão\". O versículo diz \"Pela frente e pela retaguarda\"."
     },
     "hint": "Leia a dupla ameaça.",
     "learningObjective": "Reconhecer o cerco.",
@@ -6527,11 +6527,11 @@
     "options": [
       {
         "id": "a",
-        "text": "apertar"
+        "text": "custar"
       },
       {
         "id": "b",
-        "text": "omitir"
+        "text": "doer"
       },
       {
         "id": "c",
@@ -6543,8 +6543,8 @@
     "evidenceSpan": "o que lhe aprouver",
     "feedbackCorrect": "Aprouver.",
     "feedbackWrong": {
-      "a": "Não é apertar.",
-      "b": "Não é omitir."
+      "a": "Não é o custo; Joabe entrega o fim ao que aprouver ao Senhor.",
+      "b": "Não é o que lhe doer; o texto diz o que lhe aprouver."
     },
     "hint": "Veja o desfecho.",
     "learningObjective": "Lembrar aprouver.",
@@ -6785,11 +6785,11 @@
       },
       {
         "id": "b",
-        "text": "paz"
+        "text": "esquerda"
       },
       {
         "id": "c",
-        "text": "festa"
+        "text": "direita"
       }
     ],
     "correctOptionId": "a",
@@ -6797,8 +6797,8 @@
     "evidenceSpan": "pela retaguarda",
     "feedbackCorrect": "Retaguarda.",
     "feedbackWrong": {
-      "b": "Não é paz.",
-      "c": "Não é festa."
+      "b": "Não é o flanco esquerdo; a outra linha é a retaguarda.",
+      "c": "O texto opõe frente e retaguarda, não o lado direito."
     },
     "hint": "Veja a outra frente.",
     "learningObjective": "Lembrar retaguarda.",
@@ -7796,7 +7796,7 @@
     "options": [
       {
         "id": "a",
-        "text": "fortuna"
+        "text": "cabrita"
       },
       {
         "id": "b",
@@ -7804,7 +7804,7 @@
       },
       {
         "id": "c",
-        "text": "horta"
+        "text": "novilha"
       }
     ],
     "correctOptionId": "b",
@@ -7812,8 +7812,8 @@
     "evidenceSpan": "uma pequena cordeirinha que havia comprado e criado",
     "feedbackCorrect": "O único bem comprado e criado era a pequena cordeirinha.",
     "feedbackWrong": {
-      "a": "O texto diz que ele não possuía nada, exceto o animal pequeno.",
-      "c": "Não há horta; o que ele criou dormia em seus braços."
+      "a": "Não é \"cabrita\". O versículo diz \"cordeirinha\".",
+      "c": "O pobre comprou e criou uma cordeirinha, não uma novilha."
     },
     "hint": "Olhe o único bem nomeado na casa do pobre.",
     "learningObjective": "Lembrar o que o pobre tinha comprado e criado.",
@@ -8049,11 +8049,11 @@
     "options": [
       {
         "id": "a",
-        "text": "esqueceste"
+        "text": "corrompeste"
       },
       {
         "id": "b",
-        "text": "guardaste"
+        "text": "esqueceste"
       },
       {
         "id": "c",
@@ -8065,8 +8065,8 @@
     "evidenceSpan": "desprezaste a palavra do SENHOR",
     "feedbackCorrect": "A pergunta do Senhor é por que Davi desprezou a palavra dele.",
     "feedbackWrong": {
-      "a": "O verbo não é esquecer; é tratar a palavra como nada.",
-      "b": "Guardar a palavra seria o contrário do que a pergunta acusa."
+      "a": "Não é \"corrompeste\". O versículo diz \"desprezaste\".",
+      "b": "O verbo não é esquecer; é tratar a palavra como nada."
     },
     "hint": "Olhe o verbo que abre a pergunta do Senhor.",
     "learningObjective": "Compreender o verbo que liga o mal de Davi à palavra do Senhor.",
@@ -8818,7 +8818,7 @@
       },
       {
         "id": "c",
-        "text": "desistindo"
+        "text": "conversando"
       }
     ],
     "correctOptionId": "a",
@@ -8827,7 +8827,7 @@
     "feedbackCorrect": "Foi insistindo que Absalão conseguiu a licença para Amnom ir.",
     "feedbackWrong": {
       "b": "O texto não fala em choro; fala no gesto que muda a resposta do rei.",
-      "c": "Se ele desistisse, o rei não precisaria ceder."
+      "c": "Não é \"conversando\". O versículo diz \"insistindo\"."
     },
     "hint": "Repare no gesto de Absalão que muda a resposta do rei.",
     "learningObjective": "Compreender o gesto que faz o rei permitir a ida de Amnom.",
@@ -9064,11 +9064,11 @@
     "options": [
       {
         "id": "a",
-        "text": "cuidado"
+        "text": "esquecido"
       },
       {
         "id": "b",
-        "text": "esquecido"
+        "text": "zombado"
       },
       {
         "id": "c",
@@ -9080,8 +9080,8 @@
     "evidenceSpan": "por ter abusado de sua irmã Tamar",
     "feedbackCorrect": "O ódio tem um motivo nomeado: Amnom abusou de Tamar.",
     "feedbackWrong": {
-      "a": "Cuidar da irmã seria o oposto do que o versículo acusa.",
-      "b": "O texto não diz que ele a esqueceu; diz o mal que ele fez."
+      "a": "O texto não diz que ele a esqueceu; diz o mal que ele fez.",
+      "b": "Não é \"zombado\". O versículo diz \"abusado\"."
     },
     "hint": "Leia o motivo do ódio, no fim da frase.",
     "learningObjective": "Lembrar o termo que nomeia o mal de Amnom contra Tamar.",
@@ -9228,7 +9228,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Quarenta anos"
+        "text": "Sete dias"
       },
       {
         "id": "b",
@@ -9240,7 +9240,7 @@
       },
       {
         "id": "d",
-        "text": "Sete dias"
+        "text": "Três anos"
       }
     ],
     "correctOptionId": "c",
@@ -9248,9 +9248,9 @@
     "evidenceSpan": "dois anos completos em Jerusalém",
     "feedbackCorrect": "Dois anos.",
     "feedbackWrong": {
-      "a": "Não é quarenta.",
+      "a": "Não é sete dias.",
       "b": "Não é três meses.",
-      "d": "Não é sete dias."
+      "d": "Três anos foi o exílio em Gesur; sem ver o rei foram dois."
     },
     "hint": "Leia o tempo.",
     "learningObjective": "Reconhecer os dois anos.",
@@ -9322,7 +9322,7 @@
       },
       {
         "id": "b",
-        "text": "servo"
+        "text": "culpado"
       },
       {
         "id": "c",
@@ -9334,7 +9334,7 @@
     "evidenceSpan": "o jovem Absalão",
     "feedbackCorrect": "Jovem.",
     "feedbackWrong": {
-      "b": "Não é servo.",
+      "b": "O rei manda buscar o jovem Absalão, não o chama de culpado.",
       "c": "Não é velho."
     },
     "hint": "Veja como o rei chama Absalão nesse pedido.",
@@ -10341,7 +10341,7 @@
       },
       {
         "id": "c",
-        "text": "pressa"
+        "text": "paz"
       }
     ],
     "correctOptionId": "a",
@@ -10350,7 +10350,7 @@
     "feedbackCorrect": "Na despedida, Davi deseja a Itai misericórdia e fidelidade.",
     "feedbackWrong": {
       "b": "O texto não deseja vitória; deseja misericórdia e fidelidade.",
-      "c": "A pressa é da saída do rei, não a bênção dita a Itai."
+      "c": "Não é \"paz\". O versículo diz \"misericórdia\"."
     },
     "hint": "Leia a bênção com que Davi despede o geteu.",
     "learningObjective": "Lembrar a primeira palavra da bênção de Davi a Itai.",
@@ -11352,11 +11352,11 @@
       },
       {
         "id": "b",
-        "text": "esconda"
+        "text": "cubra"
       },
       {
         "id": "c",
-        "text": "ameace"
+        "text": "console"
       }
     ],
     "correctOptionId": "a",
@@ -11364,8 +11364,8 @@
     "evidenceSpan": "me recompense com o bem",
     "feedbackCorrect": "Recompense é o verbo do bem que Davi espera no lugar da maldição.",
     "feedbackWrong": {
-      "b": "Esconder não cabe. Ele espera um bem no lugar da ofensa.",
-      "c": "Ameaça inverteria o sentido. O verbo é de retribuição com o bem."
+      "b": "Não é \"cubra\". O versículo diz \"recompense\".",
+      "c": "Não é \"console\". O versículo diz \"recompense\"."
     },
     "hint": "Procure o verbo que vem depois do olhar e antes do bem.",
     "learningObjective": "Lembrar o verbo que carrega a esperança de Davi.",
@@ -12616,7 +12616,7 @@
     "options": [
       {
         "id": "a",
-        "text": "harpa"
+        "text": "flauta"
       },
       {
         "id": "b",
@@ -12624,7 +12624,7 @@
       },
       {
         "id": "c",
-        "text": "porta"
+        "text": "harpa"
       }
     ],
     "correctOptionId": "b",
@@ -12632,8 +12632,8 @@
     "evidenceSpan": "Joabe tocou a trombeta",
     "feedbackCorrect": "Joabe tocou a trombeta, e o povo cessou de perseguir Israel.",
     "feedbackWrong": {
-      "a": "Não é instrumento de festa. O sinal que faz o povo parar é outro.",
-      "c": "Porta não cabe no gesto. Ele faz soar um sinal de guerra."
+      "a": "O sinal que faz o povo parar é a trombeta, não uma flauta.",
+      "c": "Não é instrumento de festa. O sinal que faz o povo parar é outro."
     },
     "hint": "Procure o que Joabe faz soar para frear o povo.",
     "learningObjective": "Lembrar o sinal com que Joabe interrompe a perseguição.",
@@ -13885,11 +13885,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sino"
+        "text": "harpa"
       },
       {
         "id": "b",
-        "text": "harpa"
+        "text": "flauta"
       },
       {
         "id": "c",
@@ -13901,8 +13901,8 @@
     "evidenceSpan": "que tocou a trombeta",
     "feedbackCorrect": "Seba toca a trombeta e, com ela, proclama a ruptura.",
     "feedbackWrong": {
-      "a": "Não é um sino. O instrumento do chamado é outro.",
-      "b": "O texto não fala de harpa. O som que convoca é outro."
+      "a": "O texto não fala de harpa. O som que convoca é outro.",
+      "b": "O som que convoca Israel é a trombeta, não uma flauta."
     },
     "hint": "Leia o instrumento que soa antes da proclamação.",
     "learningObjective": "Lembrar o instrumento com que Seba convoca Israel.",
@@ -14146,7 +14146,7 @@
       },
       {
         "id": "c",
-        "text": "apressou"
+        "text": "cumpriu"
       }
     ],
     "correctOptionId": "b",
@@ -14155,7 +14155,7 @@
     "feedbackCorrect": "Amasa não chega no prazo. Ele se demora além do tempo marcado.",
     "feedbackWrong": {
       "a": "Não houve adiantamento. O texto mostra atraso em relação ao prazo.",
-      "c": "A pressa seria o contrário. O verbo do versículo é de atraso."
+      "c": "Ele não cumpriu o prazo; o texto diz que se demorou além do tempo."
     },
     "hint": "Olhe o verbo que fica antes de mais.",
     "learningObjective": "Compreender que o atraso de Amasa muda o rumo da perseguição.",
@@ -14398,11 +14398,11 @@
       },
       {
         "id": "b",
-        "text": "taça"
+        "text": "vara"
       },
       {
         "id": "c",
-        "text": "carta"
+        "text": "lança"
       }
     ],
     "correctOptionId": "a",
@@ -14410,8 +14410,8 @@
     "evidenceSpan": "da espada que estava na mão",
     "feedbackCorrect": "Amasa não se desvia da espada que está na mão de Joabe.",
     "feedbackWrong": {
-      "b": "Não é uma taça. O objeto na mão é a arma do golpe.",
-      "c": "Não há carta na mão. O que Amasa não desvia é a arma."
+      "b": "Não é \"vara\". O versículo diz \"espada\".",
+      "c": "Não é \"lança\". O versículo diz \"espada\"."
     },
     "hint": "Lembre o objeto nomeado na mão que fere.",
     "learningObjective": "Lembrar a arma que o beijo de Joabe esconde.",
@@ -14648,11 +14648,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sangue"
+        "text": "uva"
       },
       {
         "id": "b",
-        "text": "prata"
+        "text": "azeitona"
       },
       {
         "id": "c",
@@ -14664,8 +14664,8 @@
     "evidenceSpan": "colheita da cevada",
     "feedbackCorrect": "Os sete morrem no início da colheita da cevada.",
     "feedbackWrong": {
-      "a": "Sangue é a culpa de Saul, não o que se colhia naqueles dias.",
-      "b": "Prata aparece na recusa do resgate, não no fim deste versículo."
+      "a": "Não é \"uva\". O versículo diz \"cevada\".",
+      "b": "Não é \"azeitona\". O versículo diz \"cevada\"."
     },
     "hint": "Note a última palavra do versículo.",
     "learningObjective": "Lembrar a colheita nomeada na morte dos sete.",
@@ -15165,7 +15165,7 @@
       },
       {
         "id": "c",
-        "text": "banquete"
+        "text": "amor"
       }
     ],
     "correctOptionId": "a",
@@ -15174,7 +15174,7 @@
     "feedbackCorrect": "O juramento entre Davi e Jônatas é a razão de poupar o filho.",
     "feedbackWrong": {
       "b": "Temor não é a palavra. O texto fala de um compromisso diante do Senhor.",
-      "c": "Não há banquete neste versículo. O vínculo citado é outro."
+      "c": "Não é \"amor\". O versículo diz \"juramento\"."
     },
     "hint": "Lembre o que está escrito logo antes de ao Senhor.",
     "learningObjective": "Lembrar o termo que protege o filho de Jônatas.",
@@ -15668,11 +15668,11 @@
       },
       {
         "id": "b",
-        "text": "livraram"
+        "text": "alcançaram"
       },
       {
         "id": "c",
-        "text": "salvaram"
+        "text": "arrastaram"
       }
     ],
     "correctOptionId": "a",
@@ -15680,8 +15680,8 @@
     "evidenceSpan": "As ondas da morte me cercaram",
     "feedbackCorrect": "As ondas da morte cercam Davi. O livramento vem de outro lugar.",
     "feedbackWrong": {
-      "b": "Quem livra é o Senhor, não as ondas. Elas apertam.",
-      "c": "As ondas não salvam. O verbo delas é de cerco."
+      "b": "Não é \"alcançaram\". O versículo diz \"cercaram\".",
+      "c": "Não é \"arrastaram\". O versículo diz \"cercaram\"."
     },
     "hint": "Note o verbo da primeira frase, antes das torrentes.",
     "learningObjective": "Compreender a ação das ondas sobre Davi.",
@@ -15920,11 +15920,11 @@
     "options": [
       {
         "id": "a",
-        "text": "temor"
+        "text": "juiz"
       },
       {
         "id": "b",
-        "text": "inimigo"
+        "text": "cântico"
       },
       {
         "id": "c",
@@ -15936,8 +15936,8 @@
     "evidenceSpan": "meu baluarte e meu refúgio",
     "feedbackCorrect": "Davi chama Deus de baluarte e, ao lado, de refúgio.",
     "feedbackWrong": {
-      "a": "Temor não está neste versículo. O par do refúgio é outro nome.",
-      "b": "Inimigo é de quem ele é salvo, não um título ao lado do refúgio."
+      "a": "Não é \"juiz\". O versículo diz \"baluarte\".",
+      "b": "Não é \"cântico\". O versículo diz \"baluarte\"."
     },
     "hint": "Lembre o termo que aparece logo antes do refúgio repetido.",
     "learningObjective": "Lembrar o título de proteção que Davi põe junto do refúgio.",
@@ -16683,7 +16683,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pressa"
+        "text": "poder"
       },
       {
         "id": "b",
@@ -16699,7 +16699,7 @@
     "evidenceSpan": "reinando no temor de Deus",
     "feedbackCorrect": "O justo governa reinando no temor de Deus.",
     "feedbackWrong": {
-      "a": "Pressa não cabe. O governo justo tem outra marca diante de Deus.",
+      "a": "Não é \"poder\". O versículo diz \"temor\".",
       "c": "Orgulho não é o modo do reino. O texto fala de outro caminho."
     },
     "hint": "Lembre a palavra que fica entre reinar e Deus.",
@@ -16937,11 +16937,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sábia"
+        "text": "ousada"
       },
       {
         "id": "b",
-        "text": "justa"
+        "text": "orgulhosa"
       },
       {
         "id": "c",
@@ -16953,8 +16953,8 @@
     "evidenceSpan": "agi de forma muito louca",
     "feedbackCorrect": "Davi não ameniza o censo: diz que agiu de forma muito louca.",
     "feedbackWrong": {
-      "a": "Davi não se chama de sábio; confessa que agiu como louco.",
-      "b": "Ele não chama o ato de justo; pede perdão pela iniquidade."
+      "a": "Não é \"ousada\". O versículo diz \"louca\".",
+      "b": "Não é \"orgulhosa\". O versículo diz \"louca\"."
     },
     "hint": "Leia o adjetivo no fim da confissão de Davi.",
     "learningObjective": "Lembrar como Davi descreve o próprio censo.",
@@ -17242,11 +17242,11 @@
       },
       {
         "id": "b",
-        "text": "Ira que nunca se acalma"
+        "text": "A peste apaga toda a compaixão"
       },
       {
         "id": "c",
-        "text": "Mãos humanas mais seguras"
+        "text": "Os três prazos decidem a escolha"
       }
     ],
     "correctOptionId": "a",
@@ -17254,8 +17254,8 @@
     "evidenceSpan": "muitas são as suas misericórdias",
     "feedbackCorrect": "Davi aposta nas misericórdias, e o salmo descreve o Senhor assim.",
     "feedbackWrong": {
-      "b": "O salmo chama o Senhor de longânimo; a ira não é a última palavra.",
-      "c": "Davi recusa as mãos dos homens; o salmo fala do caráter do Senhor."
+      "b": "A peste não apaga a compaixão; o salmo chama o Senhor de longânimo.",
+      "c": "Ele não escolhe pelo prazo; cai nas mãos do Senhor pela misericórdia."
     },
     "hint": "Compare o motivo da escolha com o que o salmo diz do Senhor.",
     "learningObjective": "Relacionar a escolha de Davi com o caráter misericordioso do Senhor.",
@@ -17614,7 +17614,7 @@
       },
       {
         "id": "b",
-        "text": "Ascalom"
+        "text": "Gate"
       },
       {
         "id": "c",
@@ -17622,7 +17622,7 @@
       },
       {
         "id": "d",
-        "text": "Gate"
+        "text": "Jerusalém"
       }
     ],
     "correctOptionId": "c",
@@ -17631,8 +17631,8 @@
     "feedbackCorrect": "Hebrom.",
     "feedbackWrong": {
       "a": "Não é Ziglag.",
-      "b": "Não é Ascalom.",
-      "d": "Não é Gate."
+      "b": "Não é Gate.",
+      "d": "O Senhor manda subir a Hebrom, não a Jerusalém."
     },
     "hint": "Veja a resposta.",
     "learningObjective": "Reconhecer Hebrom.",
@@ -17700,11 +17700,11 @@
     "options": [
       {
         "id": "a",
-        "text": "aliança"
+        "text": "oferta"
       },
       {
         "id": "b",
-        "text": "festa"
+        "text": "oração"
       },
       {
         "id": "c",
@@ -17716,8 +17716,8 @@
     "evidenceSpan": "Davi fez uma lamentação",
     "feedbackCorrect": "Lamentação.",
     "feedbackWrong": {
-      "a": "Não é aliança.",
-      "b": "Não é festa."
+      "a": "Não é \"oferta\". O versículo diz \"lamentação\".",
+      "b": "Não é \"oração\". O versículo diz \"lamentação\"."
     },
     "hint": "Veja o gênero.",
     "learningObjective": "Lembrar lamentação.",
@@ -17959,7 +17959,7 @@
       },
       {
         "id": "d",
-        "text": "Fuga de Hebrom"
+        "text": "Ziglag rende prêmio ao mensageiro"
       }
     ],
     "correctOptionId": "a",
@@ -17969,7 +17969,7 @@
     "feedbackWrong": {
       "b": "Há condenação.",
       "c": "Há Porém.",
-      "d": "Há juízo."
+      "d": "Em Ziglag Davi matou quem esperava prêmio; aqui também há juízo."
     },
     "hint": "Leia o Porém.",
     "learningObjective": "Compreender o contraste.",
@@ -18042,7 +18042,7 @@
       },
       {
         "id": "b",
-        "text": "surdo"
+        "text": "severo"
       },
       {
         "id": "c",
@@ -18054,7 +18054,7 @@
     "evidenceSpan": "o Senhor seja misericordioso e fiel convosco",
     "feedbackCorrect": "Misericordioso.",
     "feedbackWrong": {
-      "b": "Não é surdo.",
+      "b": "A bênção pede um Senhor misericordioso, não severo.",
       "c": "Não é distante."
     },
     "hint": "Veja o pedido.",
@@ -18376,7 +18376,7 @@
     "options": [
       {
         "id": "a",
-        "text": "janela"
+        "text": "muralha"
       },
       {
         "id": "b",
@@ -18384,7 +18384,7 @@
       },
       {
         "id": "c",
-        "text": "planície"
+        "text": "torre"
       }
     ],
     "correctOptionId": "b",
@@ -18392,8 +18392,8 @@
     "evidenceSpan": "Davi capturou a fortaleza de Sião",
     "feedbackCorrect": "Fortaleza.",
     "feedbackWrong": {
-      "a": "Não é janela.",
-      "c": "Não é planície."
+      "a": "Não é \"muralha\". O versículo diz \"fortaleza\".",
+      "c": "O que Davi captura é a fortaleza de Sião, não uma torre."
     },
     "hint": "Veja o que Davi toma em Sião.",
     "learningObjective": "Lembrar fortaleza.",
@@ -18718,11 +18718,11 @@
       },
       {
         "id": "b",
-        "text": "medo"
+        "text": "reverência"
       },
       {
         "id": "c",
-        "text": "luto"
+        "text": "medo"
       }
     ],
     "correctOptionId": "a",
@@ -18730,8 +18730,8 @@
     "evidenceSpan": "subiram a arca do Senhor com júbilo",
     "feedbackCorrect": "A subida da arca é com júbilo, ao som das trombetas.",
     "feedbackWrong": {
-      "b": "O texto não fala de medo; o cortejo sobe em festa.",
-      "c": "Não há luto nesta subida; o clima é de festa com o povo."
+      "b": "Não é \"reverência\". O versículo diz \"júbilo\".",
+      "c": "O texto não fala de medo; o cortejo sobe em festa."
     },
     "hint": "Leia o clima da subida, junto com o som que acompanha.",
     "learningObjective": "Lembrar o ânimo da subida da arca.",
@@ -18766,11 +18766,11 @@
       },
       {
         "id": "b",
-        "text": "Só o forte come à mesa real"
+        "text": "Mefibosete volta sem pão a Lo-Debar"
       },
       {
         "id": "c",
-        "text": "O rei cobra a dívida da casa"
+        "text": "Davi toma o trono que restava a Saul"
       }
     ],
     "correctOptionId": "a",
@@ -18778,8 +18778,8 @@
     "evidenceSpan": "serei bondoso contigo",
     "feedbackCorrect": "Davi promete bondade, as terras e o pão à mesa, por Jônatas.",
     "feedbackWrong": {
-      "b": "Quem come à mesa é o aleijado, não quem chega forte.",
-      "c": "Ele não cobra dívida; restaura terras e oferece lugar à mesa."
+      "b": "Ele não volta a Lo-Debar; Davi garante que comerá pão à sua mesa.",
+      "c": "Ele não toma trono; restaura as terras de Saul e o põe à mesa."
     },
     "hint": "Veja o que o rei promete a quem chegou sem poder retribuir.",
     "learningObjective": "Ligar a promessa de Davi à condição de Mefibosete.",
@@ -19051,11 +19051,11 @@
     "options": [
       {
         "id": "a",
-        "text": "amigos"
+        "text": "carros"
       },
       {
         "id": "b",
-        "text": "irmãos"
+        "text": "ídolos"
       },
       {
         "id": "c",
@@ -19067,8 +19067,8 @@
     "evidenceSpan": "destruí os seus inimigos diante de você",
     "feedbackCorrect": "O Senhor esteve com Davi e destruiu os inimigos diante dele.",
     "feedbackWrong": {
-      "a": "O texto não fala de amigos; fala de quem se opunha a Davi.",
-      "b": "Não são irmãos; são os adversários que caíram diante dele."
+      "a": "Não é \"carros\". O versículo diz \"inimigos\".",
+      "b": "Não é \"ídolos\". O versículo diz \"inimigos\"."
     },
     "hint": "Leia quem caiu diante dele enquanto o nome crescia.",
     "learningObjective": "Compreender a proteção do Senhor no caminho de Davi.",
@@ -19643,11 +19643,11 @@
       },
       {
         "id": "b",
-        "text": "Tu és Absalão"
+        "text": "Tu és inocente"
       },
       {
         "id": "c",
-        "text": "Tu és inocente"
+        "text": "Tu és o viajante"
       },
       {
         "id": "d",
@@ -19659,8 +19659,8 @@
     "evidenceSpan": "Tu és o homem",
     "feedbackCorrect": "Confronto.",
     "feedbackWrong": {
-      "b": "Há Davi.",
-      "c": "Há acusação.",
+      "b": "Há acusação.",
+      "c": "O viajante só comeu o prato; Natã diz que o homem é Davi.",
       "d": "Há rei."
     },
     "hint": "Leia a frase.",
@@ -19733,7 +19733,7 @@
       },
       {
         "id": "b",
-        "text": "ausente"
+        "text": "doente"
       },
       {
         "id": "c",
@@ -19745,7 +19745,7 @@
     "evidenceSpan": "Estou grávida",
     "feedbackCorrect": "Grávida.",
     "feedbackWrong": {
-      "b": "Não é ausente.",
+      "b": "O recado não fala de doença; ela diz que está grávida.",
       "c": "Não é livre."
     },
     "hint": "Veja o recado.",
@@ -19988,7 +19988,7 @@
       },
       {
         "id": "d",
-        "text": "Espada como bênção"
+        "text": "A casa fica livre da espada"
       }
     ],
     "correctOptionId": "b",
@@ -19998,7 +19998,7 @@
     "feedbackWrong": {
       "a": "Há mulher tomada.",
       "c": "Há anúncio.",
-      "d": "Há juízo."
+      "d": "A espada não sai da casa; ela permanece porque Davi desprezou."
     },
     "hint": "Leia o porque.",
     "learningObjective": "Compreender a causa.",
@@ -20067,7 +20067,7 @@
     "options": [
       {
         "id": "a",
-        "text": "riso"
+        "text": "zelo"
       },
       {
         "id": "b",
@@ -20083,7 +20083,7 @@
     "evidenceSpan": "o homem é digno de morte",
     "feedbackCorrect": "Homem.",
     "feedbackWrong": {
-      "a": "O versículo não traz “riso” nesta lacuna.",
+      "a": "Não é \"zelo\". O versículo diz \"furor\".",
       "b": "O versículo não traz “medo” nesta lacuna."
     },
     "hint": "Veja o que se acende em Davi contra o homem da parábola.",
@@ -20323,7 +20323,7 @@
       },
       {
         "id": "c",
-        "text": "Absalão cura tudo"
+        "text": "A culpa fica somente em Urias"
       },
       {
         "id": "d",
@@ -20337,7 +20337,7 @@
     "feedbackWrong": {
       "a": "Há confronto.",
       "b": "Há espada.",
-      "c": "Há ódio."
+      "c": "A culpa não fica em Urias; a espada vem sobre a casa de Davi."
     },
     "hint": "Una os fios.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -20742,7 +20742,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Valor"
+        "text": "Rapina"
       },
       {
         "id": "b",
@@ -20750,7 +20750,7 @@
       },
       {
         "id": "c",
-        "text": "Bem"
+        "text": "Engano"
       }
     ],
     "correctOptionId": "b",
@@ -20758,8 +20758,8 @@
     "evidenceSpan": "homem de Belial",
     "feedbackCorrect": "Simei chama Davi de homem de sangue e de homem de Belial.",
     "feedbackWrong": {
-      "a": "O insulto não é de honra; a frase o chama de perverso.",
-      "c": "Não há elogio aqui; o grito é de rejeição."
+      "a": "Não é \"Rapina\". O versículo diz \"Belial\".",
+      "c": "Não é \"Engano\". O versículo diz \"Belial\"."
     },
     "hint": "Leia o segundo título que ele grita, depois do homem de sangue.",
     "learningObjective": "Lembrar o insulto de Simei contra Davi.",
@@ -21761,11 +21761,11 @@
       },
       {
         "id": "b",
-        "text": "harpa"
+        "text": "flauta"
       },
       {
         "id": "c",
-        "text": "lira"
+        "text": "harpa"
       }
     ],
     "correctOptionId": "a",
@@ -21773,8 +21773,8 @@
     "evidenceSpan": "que tocou a trombeta e proclamou",
     "feedbackCorrect": "Seba toca a trombeta e então proclama que Israel não tem parte com Davi.",
     "feedbackWrong": {
-      "b": "Não é instrumento de canto; é o sinal que reúne o povo para a ruptura.",
-      "c": "A lira não aparece; o texto cita o sinal da proclamação."
+      "b": "A flauta não aparece; o sinal da ruptura é a trombeta.",
+      "c": "Não é instrumento de canto; é o sinal que reúne o povo para a ruptura."
     },
     "hint": "Leia o sinal que ele faz soar antes do grito de ruptura.",
     "learningObjective": "Lembrar o sinal com que Seba convoca Israel.",
@@ -22094,11 +22094,11 @@
     "options": [
       {
         "id": "a",
-        "text": "pressa"
+        "text": "casa"
       },
       {
         "id": "b",
-        "text": "vitória"
+        "text": "pressa"
       },
       {
         "id": "c",
@@ -22110,8 +22110,8 @@
     "evidenceSpan": "Na minha angústia, invoquei o Senhor",
     "feedbackCorrect": "É na angústia que ele invoca, e do templo a voz é ouvida.",
     "feedbackWrong": {
-      "a": "Não é pressa; é o aperto em que a voz sobe ao templo.",
-      "b": "A frase não começa na vitória; começa no aperto do clamor."
+      "a": "Não é \"casa\". O versículo diz \"angústia\".",
+      "b": "Não é pressa; é o aperto em que a voz sobe ao templo."
     },
     "hint": "Leia a situação nomeada no começo do versículo.",
     "learningObjective": "Compreender de que lugar Davi invoca e é ouvido.",

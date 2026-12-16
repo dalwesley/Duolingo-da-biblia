@@ -175,7 +175,7 @@
         { "id": "a", "text": "Que Nínive está destruída" },
         { "id": "b", "text": "Que Nínive ainda reina em paz" },
         { "id": "c", "text": "Que todos terão compaixão dela" },
-        { "id": "d", "text": "Que suas muralhas nunca caem" }
+        { "id": "d", "text": "Que suas muralhas ainda a protegem" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Nínive está destruída! Quem terá compaixão dela?",
@@ -183,7 +183,7 @@
       "feedbackWrong": {
         "b": "O texto anuncia destruição, não reinado em paz.",
         "c": "A pergunta é: quem terá compaixão dela?",
-        "d": "O trecho fala de destruição, não de muralhas intactas."
+        "d": "Quem a vê dirá que Nínive está destruída."
       },
       "hint": "Veja a frase que os observadores pronunciam.",
       "learningObjective": "Observar a reação diante de Nínive destruída.",
@@ -215,7 +215,7 @@
       "question": "Em Naum 3:10, para onde No-Amon foi levada?",
       "verseRef": "Naum 3:10",
       "options": [
-        { "id": "a", "text": "vitória" },
+        { "id": "a", "text": "deserto" },
         { "id": "b", "text": "exílio" },
         { "id": "c", "text": "trono" }
       ],
@@ -223,7 +223,7 @@
       "evidenceSpan": "No entanto, foi levada ao exílio",
       "feedbackCorrect": "Apesar da força, foi levada ao exílio.",
       "feedbackWrong": {
-        "a": "O texto não fala de vitória; fala de exílio.",
+        "a": "Não é \"deserto\". O versículo diz \"exílio\".",
         "c": "Não há trono no fim; há exílio e grilhões."
       },
       "hint": "É o destino depois de \"foi levada ao\".",
@@ -300,7 +300,7 @@
       "options": [
         { "id": "a", "text": "Como No-Amon caiu, Nínive também buscará refúgio" },
         { "id": "b", "text": "Nínive é isenta porque é melhor que No-Amon" },
-        { "id": "c", "text": "No-Amon caiu, mas Nínive nunca cairá" },
+        { "id": "c", "text": "No-Amon caiu, mas Nínive permanece de pé" },
         { "id": "d", "text": "As duas cidades são salvas pelas águas" }
       ],
       "correctOptionId": "a",
@@ -308,7 +308,7 @@
       "feedbackCorrect": "O \"também\" aplica a Nínive o destino que já alcançou No-Amon.",
       "feedbackWrong": {
         "b": "A pergunta de 3:8 desafia a ideia de ser melhor.",
-        "c": "3:11 aplica o mesmo destino a Nínive.",
+        "c": "3:11 diz que Nínive também ficará embriagada e buscará refúgio.",
         "d": "As águas não salvaram No-Amon do exílio."
       },
       "hint": "Veja a palavra \"também\" em 3:11.",
@@ -464,16 +464,16 @@
       "question": "Em Naum 3:12, que palavra nomeia as defesas comparadas a figueiras?",
       "verseRef": "Naum 3:12",
       "options": [
-        { "id": "a", "text": "exércitos" },
+        { "id": "a", "text": "cidades" },
         { "id": "b", "text": "fortalezas" },
-        { "id": "c", "text": "tesouros" }
+        { "id": "c", "text": "colheitas" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Todas as suas fortalezas serão como figueiras com figos precoces",
       "feedbackCorrect": "As fortalezas, símbolo de segurança, caem como figos maduros cedo.",
       "feedbackWrong": {
-        "a": "O texto fala de fortalezas, não de exércitos aqui.",
-        "c": "Tesouros aparecem em outro capítulo; aqui são as fortalezas."
+        "a": "Não é \"cidades\". O versículo diz \"fortalezas\".",
+        "c": "Não é \"colheitas\". O versículo diz \"fortalezas\"."
       },
       "hint": "É o substantivo sujeito da comparação.",
       "learningObjective": "Lembrar o termo que carrega a fragilidade das defesas.",
@@ -488,14 +488,14 @@
       "passageB": { "ref": "Habacuque 2:8" },
       "options": [
         { "id": "a", "text": "Quem despoja será despojado" },
-        { "id": "b", "text": "A violência fica sem resposta" },
+        { "id": "b", "text": "A violência fica impune" },
         { "id": "c", "text": "A opressora é exaltada para sempre" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Eis que estou contra você, diz o SENHOR dos Exércitos",
       "feedbackCorrect": "A cidade que oprimiu encontra o Senhor contra si: o despojo volta.",
       "feedbackWrong": {
-        "b": "Os dois textos mostram juízo, não silêncio.",
+        "b": "Naum confronta a cidade, e Habacuque diz que quem despojou será despojado.",
         "c": "O destino é humilhação, não exaltação eterna."
       },
       "hint": "Compare o destino de quem pratica violência.",

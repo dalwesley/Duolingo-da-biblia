@@ -217,7 +217,7 @@
       "passageA": { "ref": "João 11:22" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Lázaro já morreu, e Marta ainda confia no que Jesus pedir a Deus."
+        "text": "Marta sai ao encontro de Jesus, quatro dias depois do sepultamento de Lázaro."
       },
       "options": [
         { "id": "a", "text": "A morte é o fim" },
@@ -280,7 +280,7 @@
         { "id": "a", "text": "Ela segue confiando, mesmo após a queixa" },
         { "id": "b", "text": "Ela anula a frase sobre a morte do irmão" },
         { "id": "c", "text": "Ela diz que Deus já negou o pedido" },
-        { "id": "d", "text": "Ela passa a falar só do último dia" }
+        { "id": "d", "text": "Ela muda o assunto para o último dia" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Deus te concederá",
@@ -343,7 +343,7 @@
       "passageA": { "ref": "João 11:25" },
       "passageB": { "ref": "João 5:21" },
       "options": [
-        { "id": "a", "text": "Só o Pai ressuscita" },
+        { "id": "a", "text": "O Pai retém a vida" },
         { "id": "b", "text": "O Filho dá vida" },
         { "id": "c", "text": "A morte encerra tudo" }
       ],
@@ -351,7 +351,7 @@
       "evidenceSpan": "Eu sou a ressurreição e a vida",
       "feedbackCorrect": "Nos dois textos, o Filho dá vida, e a morte não fica com a última palavra.",
       "feedbackWrong": {
-        "a": "João 5:21 também atribui ao Filho o dar vida, não só ao Pai.",
+        "a": "João 5:21 também atribui ao Filho o dar vida, e não a retém no Pai.",
         "c": "Os dois textos falam de vida para além da morte, não do fim dela."
       },
       "hint": "Veja o que o Filho faz, e não só o Pai.",
@@ -401,8 +401,8 @@
       "verseRef": "João 11:25–26",
       "options": [
         { "id": "a", "text": "Quem crê vive, mesmo passando pela morte" },
-        { "id": "b", "text": "Quem crê nunca chega a morrer" },
-        { "id": "c", "text": "A vida prometida só começa no último dia" },
+        { "id": "b", "text": "Quem crê escapa da própria morte" },
+        { "id": "c", "text": "A vida prometida começa no último dia" },
         { "id": "d", "text": "A promessa não depende de crer nele" }
       ],
       "correctOptionId": "a",
@@ -467,7 +467,7 @@
       "passageB": { "ref": "João 20:31" },
       "options": [
         { "id": "a", "text": "Jesus é o Cristo" },
-        { "id": "b", "text": "Deus apenas o atende" },
+        { "id": "b", "text": "Deus o atende na hora" },
         { "id": "c", "text": "A fé fica para depois" }
       ],
       "correctOptionId": "a",

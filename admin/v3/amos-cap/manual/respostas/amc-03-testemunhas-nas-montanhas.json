@@ -199,12 +199,12 @@
       "evidence": ["Amós 3:10"],
       "options": [
         { "id": "a", "text": "violência" },
-        { "id": "b", "text": "justiça" },
+        { "id": "b", "text": "riqueza" },
         { "id": "c", "text": "paz" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto diz que não sabem fazer o justo.",
+        "b": "Não é \"riqueza\". O versículo diz \"violência\".",
         "c": "\"Paz\" não é o que armazenam."
       }
     },
@@ -225,12 +225,12 @@
       },
       "options": [
         { "id": "a", "text": "Violência chama juízo" },
-        { "id": "b", "text": "Palácios sem consequência" },
+        { "id": "b", "text": "Os palácios guardam o que é justo" },
         { "id": "c", "text": "Luxo sempre protegido" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "3:11 anuncia saque dos palácios.",
+        "b": "Nos palácios se amontoa violência e devastação, e o inimigo os saqueia.",
         "c": "As casas de marfim perecerão."
       }
     },
@@ -280,14 +280,14 @@
       "evidence": ["Amós 3:9–11"],
       "options": [
         { "id": "a", "text": "A opressão interna traz inimigo e saque" },
-        { "id": "b", "text": "A opressão fica sem testemunha nem juízo" },
-        { "id": "c", "text": "Só Betel é julgado; os palácios ficam" },
+        { "id": "b", "text": "As nações testemunham e absolvem" },
+        { "id": "c", "text": "Betel cai e os palácios permanecem" },
         { "id": "d", "text": "As nações não devem olhar Samaria" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "As nações são convocadas e o inimigo vem.",
-        "c": "3:15 destrói também as casas de luxo.",
+        "b": "Asdode e o Egito são chamados a ver; depois vem o inimigo.",
+        "c": "O altar de Betel é visitado e as casas de inverno e de verão também caem.",
         "d": "3:9 manda Asdode e Egito verem."
       }
     },
@@ -321,13 +321,13 @@
       "evidence": ["Amós 3:11"],
       "options": [
         { "id": "a", "text": "fortalezas" },
-        { "id": "b", "text": "nuvens" },
-        { "id": "c", "text": "rios" }
+        { "id": "b", "text": "cercas" },
+        { "id": "c", "text": "estátuas" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Nuvens\" não aparece em 3:11.",
-        "c": "\"Rios\" não é o que se derruba aqui."
+        "b": "Não é \"cercas\". O versículo diz \"fortalezas\".",
+        "c": "Não é \"estátuas\". O versículo diz \"fortalezas\"."
       }
     },
     {
@@ -344,12 +344,12 @@
       "passageB": { "ref": "Isaías 5:8–9" },
       "options": [
         { "id": "a", "text": "Casas grandes vazias" },
-        { "id": "b", "text": "Luxo sem nenhum juízo" },
+        { "id": "b", "text": "As casas grandes ficam cheias" },
         { "id": "c", "text": "Palácios eternamente firmes" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos anunciam juízo sobre o luxo injusto.",
+        "b": "As casas grandes e belas ficarão desertas; o Senhor o jurou.",
         "c": "As casas serão destruídas."
       }
     },
@@ -400,13 +400,13 @@
       "options": [
         { "id": "a", "text": "Violência acumulada traz o Senhor contra as fortalezas" },
         { "id": "b", "text": "Violência nos palácios não tem consequência" },
-        { "id": "c", "text": "Só o culto importa; casas ficam de fora" },
+        { "id": "c", "text": "O culto cai e as casas ficam de pé" },
         { "id": "d", "text": "As nações não devem ver Samaria" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Há inimigo, saque e destruição.",
-        "c": "3:15 julga também as casas.",
+        "c": "Além do altar, caem as casas de inverno, de verão e de marfim.",
         "d": "3:9 convoca testemunhas."
       }
     },
@@ -440,13 +440,13 @@
       "evidence": ["Amós 3:10"],
       "options": [
         { "id": "a", "text": "devastação" },
-        { "id": "b", "text": "barro" },
-        { "id": "c", "text": "palha" }
+        { "id": "b", "text": "rapina" },
+        { "id": "c", "text": "opressão" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Barro\" não aparece em 3:10.",
-        "c": "\"Palha\" não é o que se armazena."
+        "b": "Não é \"rapina\". O versículo diz \"devastação\".",
+        "c": "Não é \"opressão\". O versículo diz \"devastação\"."
       }
     },
     {
@@ -463,12 +463,12 @@
       "passageB": { "ref": "Miqueias 3:9–12" },
       "options": [
         { "id": "a", "text": "Sião edificada com sangue" },
-        { "id": "b", "text": "Violência sem juízo algum" },
+        { "id": "b", "text": "Sião edificada fica de pé" },
         { "id": "c", "text": "Palácios sempre seguros" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos anunciam juízo.",
+        "b": "Sião é edificada com sangue, e o juízo a reduz a campo lavrado.",
         "c": "Fortalezas e casas caem."
       }
     }

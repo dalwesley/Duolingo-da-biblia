@@ -171,7 +171,7 @@
         { "id": "a", "text": "Uma hora só, como diz a queixa" },
         { "id": "b", "text": "O dia todo, sob fadiga e calor" },
         { "id": "c", "text": "O mesmo tempo dos primeiros" },
-        { "id": "d", "text": "Tempo nenhum, só a espera" }
+        { "id": "d", "text": "Tempo nenhum, na espera" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "trabalharam apenas uma hora",
@@ -179,7 +179,7 @@
       "feedbackWrong": {
         "b": "O dia inteiro, com fadiga e calor, é o que os primeiros dizem de si.",
         "c": "O texto não iguala o tempo. Os últimos trabalharam uma hora.",
-        "d": "Eles trabalharam. A queixa fala de uma hora, não de tempo nenhum."
+        "d": "Eles trabalharam. A queixa fala de uma hora, não de espera vazia."
       },
       "hint": "Leia o tempo que a queixa atribui aos últimos.",
       "learningObjective": "Observar por quanto tempo os últimos trabalharam, segundo a queixa.",
@@ -211,16 +211,16 @@
       "question": "Em Mateus 20:11, o que os primeiros começaram a fazer contra o dono da casa?",
       "verseRef": "Mateus 20:11",
       "options": [
-        { "id": "a", "text": "agradecer" },
+        { "id": "a", "text": "lutar" },
         { "id": "b", "text": "murmurar" },
-        { "id": "c", "text": "calar" }
+        { "id": "c", "text": "conspirar" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "começaram a murmurar contra o dono da casa",
       "feedbackCorrect": "Ao receber o denário, eles começaram a murmurar contra o dono.",
       "feedbackWrong": {
-        "a": "Não há gratidão no versículo. Eles começaram a murmurar.",
-        "c": "Eles não se calaram. O texto diz que começaram a murmurar."
+        "a": "Não é \"lutar\". O versículo diz \"murmurar\".",
+        "c": "Não é \"conspirar\". O versículo diz \"murmurar\"."
       },
       "hint": "É o verbo da reação logo depois de receber o salário.",
       "learningObjective": "Lembrar o verbo que descreve a reação dos primeiros.",
@@ -239,7 +239,7 @@
       "options": [
         { "id": "a", "text": "Horas definem o salário" },
         { "id": "b", "text": "Bondade acima das horas" },
-        { "id": "c", "text": "Os últimos ficam sem paga" }
+        { "id": "c", "text": "Os últimos ficam de fora" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "porque eu sou bom",
@@ -297,7 +297,7 @@
         { "id": "a", "text": "Eles receberam o dobro do combinado" },
         { "id": "b", "text": "A espera de receber mais não se cumpriu" },
         { "id": "c", "text": "O pagamento ficou para outro dia" },
-        { "id": "d", "text": "Só os últimos receberam o salário" }
+        { "id": "d", "text": "Os primeiros nada receberam no fim" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "pensaram que receberiam mais; porém, também cada um deles recebeu um denário",
@@ -305,7 +305,7 @@
       "feedbackWrong": {
         "a": "Ninguém recebeu o dobro. Cada um dos primeiros recebeu um denário.",
         "c": "O pagamento acontece ao anoitecer, não fica para outro dia.",
-        "d": "Os primeiros também receberam. O texto diz cada um deles."
+        "d": "Os primeiros receberam. O texto diz que cada um deles recebeu um denário."
       },
       "hint": "Compare o que eles pensaram com o que de fato receberam.",
       "learningObjective": "Relacionar a expectativa dos primeiros com o denário que receberam.",
@@ -337,7 +337,7 @@
       "question": "Em Mateus 20:12, o que o dono fez com os últimos em relação aos primeiros?",
       "verseRef": "Mateus 20:12",
       "options": [
-        { "id": "a", "text": "comparou" },
+        { "id": "a", "text": "preferiu" },
         { "id": "b", "text": "igualou" },
         { "id": "c", "text": "juntou" }
       ],
@@ -345,7 +345,7 @@
       "evidenceSpan": "você os igualou a nós",
       "feedbackCorrect": "A queixa é esta: o dono igualou quem trabalhou uma hora aos primeiros.",
       "feedbackWrong": {
-        "a": "O verbo da queixa não é comparar. Eles dizem que ele os igualou.",
+        "a": "Não é \"preferiu\". O versículo diz \"igualou\".",
         "c": "O texto não diz que ele os juntou. Diz que os igualou."
       },
       "hint": "Observe o verbo entre os últimos e o grupo dos primeiros.",
@@ -420,7 +420,7 @@
         { "id": "a", "text": "Ele quer dar o mesmo porque é bom" },
         { "id": "b", "text": "Ele pagou menos do que o combinado" },
         { "id": "c", "text": "Igualar o salário foi injustiça" },
-        { "id": "d", "text": "O último ficou sem pagamento algum" }
+        { "id": "d", "text": "O último ficou fora do pagamento" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "pois eu quero dar a este último tanto quanto a ti",

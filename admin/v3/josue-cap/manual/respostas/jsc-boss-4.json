@@ -306,7 +306,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Após o descanso, Josué exorta Israel a permanecer fiel."
+        "text": "Josué, já velho, convoca os líderes de Israel para falar com eles."
       },
       "options": [
         {
@@ -536,19 +536,19 @@
         },
         {
           "id": "b",
-          "text": "esquecer"
+          "text": "copiar"
         },
         {
           "id": "c",
-          "text": "queimar"
+          "text": "ensinar"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "guardar e cumprir tudo o que está escrito",
       "feedbackCorrect": "Cumprir.",
       "feedbackWrong": {
-        "b": "Não é esquecer.",
-        "c": "Não é queimar."
+        "b": "Não é \"copiar\". O versículo diz \"cumprir\".",
+        "c": "O versículo completa com cumprir o que está no livro da lei."
       },
       "hint": "Veja o segundo verbo.",
       "learningObjective": "Lembrar cumprir.",
@@ -574,19 +574,19 @@
         },
         {
           "id": "b",
-          "text": "Altar de Peor"
+          "text": "Refúgio só para israelitas"
         },
         {
           "id": "c",
-          "text": "Sortes em Siló"
+          "text": "Entrega o réu ao vingador"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Separem para vocês as cidades de refúgio",
       "feedbackCorrect": "Mesmo mandato.",
       "feedbackWrong": {
-        "b": "Não é Peor.",
-        "c": "Não é Siló."
+        "b": "As cidades de refúgio valem para Israel e para o estrangeiro.",
+        "c": "A cidade não entrega o homicida involuntário ao vingador do sangue."
       },
       "hint": "Compare o mandato.",
       "learningObjective": "Ligar a Números.",

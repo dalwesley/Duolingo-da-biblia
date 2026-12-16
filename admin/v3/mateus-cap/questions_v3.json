@@ -222,7 +222,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "A lista parte de Abraão, atravessa as gerações e chega ao rei Davi."
+      "text": "O evangelista Mateus abre o primeiro livro do Novo Testamento."
     },
     "options": [
       {
@@ -231,11 +231,11 @@
       },
       {
         "id": "b",
-        "text": "Um rei sem antepassados"
+        "text": "O título ignora os pais"
       },
       {
         "id": "c",
-        "text": "Só o filho de Salomão"
+        "text": "Filho direto de Salomão"
       }
     ],
     "correctOptionId": "a",
@@ -243,7 +243,7 @@
     "evidenceSpan": "filho de Davi e filho de Abraão",
     "feedbackCorrect": "Jesus é filho de Davi e de Abraão, os dois extremos da lista.",
     "feedbackWrong": {
-      "b": "O título nomeia dois pais; Jesus não surge sem família.",
+      "b": "O título nomeia dois pais; Jesus não surge fora da família.",
       "c": "Salomão vem depois; o título liga Jesus a Davi e a Abraão."
     },
     "hint": "Veja os dois pais nomeados no título.",
@@ -438,7 +438,7 @@
       },
       {
         "id": "b",
-        "text": "Jessé"
+        "text": "Boaz"
       },
       {
         "id": "c",
@@ -450,7 +450,7 @@
     "evidenceSpan": "da mulher de Urias",
     "feedbackCorrect": "O texto liga Salomão à mulher de Urias.",
     "feedbackWrong": {
-      "b": "Jessé é pai de Davi, não o nome no fim do versículo.",
+      "b": "Boaz está com Rute, antes deste versículo; o nome no fim é outro.",
       "c": "Obede vem antes de Jessé; o último nome é outro."
     },
     "hint": "Leia o último nome do versículo.",
@@ -602,7 +602,7 @@
       },
       {
         "id": "b",
-        "text": "A lista omite as mulheres e guarda só os pais."
+        "text": "A lista omite as mulheres e cita os patriarcas."
       },
       {
         "id": "c",
@@ -619,7 +619,7 @@
     "feedbackCorrect": "O trecho nomeia Raabe, Rute e a mulher de Urias na família do rei.",
     "feedbackWrong": {
       "a": "Rute está com Obede, e Raabe com Boaz, não com Davi nem Salomão.",
-      "b": "Esses nomes estão na lista; o texto não os deixa de fora.",
+      "b": "Tamar, Raabe, Rute e a mulher de Urias estão na própria lista.",
       "c": "Quem gera Davi é Jessé; a mulher de Urias é ligada a Salomão."
     },
     "hint": "Confira quais mulheres o trecho nomeia.",
@@ -690,7 +690,7 @@
     "options": [
       {
         "id": "a",
-        "text": "promessa"
+        "text": "profecia"
       },
       {
         "id": "b",
@@ -698,7 +698,7 @@
       },
       {
         "id": "c",
-        "text": "história"
+        "text": "memória"
       }
     ],
     "correctOptionId": "b",
@@ -706,8 +706,8 @@
     "evidenceSpan": "Livro da genealogia de Jesus Cristo",
     "feedbackCorrect": "A primeira linha chama essa lista de genealogia de Jesus Cristo.",
     "feedbackWrong": {
-      "a": "A palavra do versículo não é promessa.",
-      "c": "História caberia na frase, mas não é a palavra escrita."
+      "a": "Não é \"profecia\". O versículo diz \"genealogia\".",
+      "c": "A palavra do versículo não é memória."
     },
     "hint": "Leia a palavra que dá nome ao livro.",
     "learningObjective": "Lembrar o termo com que Mateus nomeia a lista de Jesus.",
@@ -742,7 +742,7 @@
       },
       {
         "id": "b",
-        "text": "Várias famílias sem ligação"
+        "text": "Várias famílias paralelas"
       },
       {
         "id": "c",
@@ -754,7 +754,7 @@
     "evidenceSpan": "Jesus Cristo, que é filho de Davi e filho de Abraão",
     "feedbackCorrect": "Gálatas diz que a descendência de Abraão é Cristo, a quem Mateus apresenta.",
     "feedbackWrong": {
-      "b": "Gálatas fala de uma só descendência, que é Cristo.",
+      "b": "Gálatas fala de uma descendência, que é Cristo.",
       "c": "Jesus é filho de Davi e de Abraão; um não apaga o outro."
     },
     "hint": "Veja quem Gálatas põe na linha de Abraão.",
@@ -987,7 +987,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Estrangeiros viram a estrela no Oriente e vieram adorar o rei que nasceu."
+      "text": "Sábios de terras do oriente chegam a Jerusalém, no tempo do rei Herodes."
     },
     "options": [
       {
@@ -1119,7 +1119,7 @@
       },
       {
         "id": "d",
-        "text": "Herodes se alegra e a cidade entra em festa"
+        "text": "Herodes se alegra e a cidade fica em paz"
       }
     ],
     "correctOptionId": "a",
@@ -1129,7 +1129,7 @@
     "feedbackWrong": {
       "b": "Os sacerdotes são consultados depois; aqui há alarme, não acalmo.",
       "c": "Quem se alarma é Herodes, não os magos; eles continuam a busca.",
-      "d": "O texto não fala em alegria nem em festa; fala em alarme e agitação."
+      "d": "O texto não fala em alegria nem em paz; fala em alarme e agitação."
     },
     "hint": "Leia a reação de Herodes e a da cidade.",
     "learningObjective": "Relacionar a notícia dos magos com a reação de Herodes e de Jerusalém.",
@@ -1624,7 +1624,7 @@
       },
       {
         "id": "b",
-        "text": "Apenas fariseus e saduceus"
+        "text": "O povo da Galileia inteira"
       },
       {
         "id": "c",
@@ -1632,7 +1632,7 @@
       },
       {
         "id": "d",
-        "text": "Apenas a circunvizinhança do Jordão"
+        "text": "Fariseus e saduceus do templo"
       }
     ],
     "correctOptionId": "a",
@@ -1640,9 +1640,9 @@
     "evidenceSpan": "as pessoas de Jerusalém, de toda a Judéia e de toda a circunvizinhança do Jordão",
     "feedbackCorrect": "Iam até ele pessoas de Jerusalém, de toda a Judéia e da região do Jordão.",
     "feedbackWrong": {
-      "b": "Fariseus e saduceus aparecem depois, não como o grupo de Mateus 3:5.",
+      "b": "A Galileia não entra aqui; iam os de Jerusalém, da Judéia e do Jordão.",
       "c": "Jerusalém é só uma parte; o texto também inclui a Judéia e o Jordão.",
-      "d": "A região do Jordão é uma parte; Jerusalém e a Judéia também iam."
+      "d": "Fariseus e saduceus aparecem depois, não como o grupo de Mateus 3:5."
     },
     "hint": "Leia de quais lugares as pessoas saíam até ele.",
     "learningObjective": "Reconhecer a procedência de quem ia até João.",
@@ -1718,7 +1718,7 @@
       },
       {
         "id": "c",
-        "text": "palácio"
+        "text": "monte"
       }
     ],
     "correctOptionId": "b",
@@ -1727,7 +1727,7 @@
     "feedbackCorrect": "A voz do profeta clama no deserto, onde João prepara o caminho.",
     "feedbackWrong": {
       "a": "A citação não situa a voz no templo; o lugar nomeado é outro.",
-      "c": "Não há palácio na fala do profeta; a voz clama fora da cidade."
+      "c": "A citação não situa a voz no monte; o lugar nomeado é outro."
     },
     "hint": "Olhe o lugar nomeado na fala atribuída a Isaías.",
     "learningObjective": "Lembrar o lugar de onde a voz chama, segundo o profeta.",
@@ -1758,7 +1758,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Chamado só para saduceus"
+        "text": "Chamado fechado nos saduceus"
       },
       {
         "id": "b",
@@ -1766,7 +1766,7 @@
       },
       {
         "id": "c",
-        "text": "Roupa de pelos de camelo"
+        "text": "O reino já chegou e passou"
       }
     ],
     "correctOptionId": "b",
@@ -1774,8 +1774,8 @@
     "evidenceSpan": "pois o reino dos céus está perto",
     "feedbackCorrect": "O versículo pede arrependimento porque o reino dos céus está perto.",
     "feedbackWrong": {
-      "a": "O chamado não se limita aos saduceus; a razão é o reino perto.",
-      "c": "A roupa de João vem depois e não é o que este versículo comunica."
+      "a": "O chamado não se fecha nos saduceus; a razão é o reino perto.",
+      "c": "O reino está perto; o versículo não diz que ele já passou."
     },
     "hint": "Veja a razão que o versículo dá para o chamado.",
     "learningObjective": "Ligar o chamado de Mateus 3:2 à proximidade do reino.",
@@ -1881,7 +1881,7 @@
       },
       {
         "id": "c",
-        "text": "João é o mais poderoso e o outro só anuncia a sua vinda."
+        "text": "João é o mais poderoso e o outro anuncia a sua vinda."
       },
       {
         "id": "d",
@@ -1895,7 +1895,7 @@
     "feedbackWrong": {
       "a": "O fogo não anula o arrependimento; João batiza com água para isso.",
       "b": "O texto não iguala os dois: o que vem após João é mais poderoso.",
-      "c": "É o inverso: João se diz indigno até de levar as sandálias dele."
+      "c": "É o inverso: quem vem depois é mais poderoso, e João se diz indigno."
     },
     "hint": "Compare quem batiza e quem João diz ser mais poderoso.",
     "learningObjective": "Compreender o contraste entre o batismo de João e o de quem vem depois.",
@@ -1965,11 +1965,11 @@
     "options": [
       {
         "id": "a",
-        "text": "atos"
+        "text": "ritos"
       },
       {
         "id": "b",
-        "text": "ritos"
+        "text": "sacrifícios"
       },
       {
         "id": "c",
@@ -1981,8 +1981,8 @@
     "evidenceSpan": "frutos que sejam dignos de arrependimento",
     "feedbackCorrect": "João pede frutos, uma vida à altura do arrependimento que ele anuncia.",
     "feedbackWrong": {
-      "a": "Atos não é a palavra; o versículo nomeia o que se deve produzir.",
-      "b": "O texto não pede ritos; pede algo que seja digno de arrependimento."
+      "a": "O texto não pede ritos; pede algo que seja digno de arrependimento.",
+      "b": "Não é \"sacrifícios\". O versículo diz \"frutos\"."
     },
     "hint": "Veja o objeto do verbo que abre o versículo.",
     "learningObjective": "Lembrar o que João exige como sinal do arrependimento.",
@@ -2137,7 +2137,7 @@
       },
       {
         "id": "c",
-        "text": "Ser filho de Abraão já basta, mesmo sem mudar de vida."
+        "text": "Ser filho de Abraão já basta para entrar na vida."
       },
       {
         "id": "d",
@@ -2150,7 +2150,7 @@
     "feedbackCorrect": "O texto pede fruto e não aceita a família de Abraão como garantia.",
     "feedbackWrong": {
       "a": "O texto afirma o oposto: destas pedras Deus pode suscitar filhos.",
-      "c": "João recusa essa segurança e exige fruto digno de arrependimento.",
+      "c": "João recusa essa segurança e pede fruto digno de arrependimento.",
       "d": "João manda não começar a dizer isso; não é um elogio à família."
     },
     "hint": "Compare o pedido de fruto com a frase que ele proíbe.",
@@ -2518,7 +2518,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Homens que viviam da pesca recebem um chamado voltado a pessoas."
+      "text": "Jesus caminha junto ao mar da Galileia, onde dois irmãos lançam a rede."
     },
     "options": [
       {
@@ -2642,7 +2642,7 @@
       },
       {
         "id": "b",
-        "text": "Eles encerram a pesca e só então decidem seguir"
+        "text": "Eles encerram a pesca e depois decidem seguir"
       },
       {
         "id": "c",
@@ -2658,7 +2658,7 @@
     "evidenceSpan": "eles deixaram imediatamente as redes e o seguiram",
     "feedbackCorrect": "O chamado produz efeito na hora: eles deixam as redes e seguem Jesus.",
     "feedbackWrong": {
-      "b": "O texto não fala em terminar a pesca; a saída é imediata.",
+      "b": "Não há intervalo para terminar a pesca; a saída é imediata.",
       "c": "Eles não voltam às redes; deixam as redes e seguem.",
       "d": "Quem segue é a dupla; o pai não vai com eles neste versículo."
     },
@@ -2898,7 +2898,7 @@
       },
       {
         "id": "b",
-        "text": "Só quem já lidera recebe esse tipo de chamado"
+        "text": "Quem já lidera recebe esse tipo de chamado"
       },
       {
         "id": "c",
@@ -2915,7 +2915,7 @@
     "feedbackCorrect": "Jesus anuncia outra tarefa, e eles deixam as redes para segui-lo na hora.",
     "feedbackWrong": {
       "a": "Não há acordo para terminar o serviço; eles deixam as redes na hora.",
-      "b": "O texto não escolhe líderes prontos; o convite é para pescadores de homens.",
+      "b": "O convite não escolhe líderes prontos; é para pescadores de homens.",
       "c": "Eles não continuam no mar: deixam as redes e seguem Jesus."
     },
     "hint": "Compare cada leitura com o convite e com a saída.",
@@ -3034,7 +3034,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ensino só em Jerusalém"
+        "text": "Ensino restrito a Jerusalém"
       },
       {
         "id": "b",
@@ -3050,7 +3050,7 @@
     "evidenceSpan": "eu vos farei pescadores de homens",
     "feedbackCorrect": "Marcos registra o mesmo convite: vir após Jesus e ser pescador de homens.",
     "feedbackWrong": {
-      "a": "Nenhum dos dois textos limita o ensino a Jerusalém.",
+      "a": "Nenhum dos dois textos prende o ensino a Jerusalém.",
       "b": "As multidões vêm depois; o elo é a frase do chamado, não o tamanho do grupo."
     },
     "hint": "Veja a promessa que Jesus faz nos dois textos.",
@@ -3403,7 +3403,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Guardar a saudação só para os irmãos"
+        "text": "Guardar a saudação para os irmãos"
       },
       {
         "id": "b",
@@ -3423,7 +3423,7 @@
     "evidenceSpan": "Para que vocês se tornem filhos do seu Pai que está nos céus",
     "feedbackCorrect": "O para que aponta o fim: tornarem-se filhos do Pai que está nos céus.",
     "feedbackWrong": {
-      "a": "Saudar só os irmãos é o que Jesus recusa, não o propósito do versículo.",
+      "a": "Saudar os irmãos é o que Jesus recusa, não o propósito do versículo.",
       "b": "Sol e chuva mostram como o Pai age, não um pagamento pelo amor.",
       "c": "O propósito não volta ao ódio; a citação antiga fica para trás."
     },
@@ -3495,7 +3495,7 @@
     "options": [
       {
         "id": "a",
-        "text": "calem"
+        "text": "lutem"
       },
       {
         "id": "b",
@@ -3511,7 +3511,7 @@
     "evidenceSpan": "orem por aqueles que os perseguem",
     "feedbackCorrect": "O verbo é orar: Jesus pede oração por quem persegue, não silêncio nem troca.",
     "feedbackWrong": {
-      "a": "O texto não manda calar; manda orar por aqueles que perseguem.",
+      "a": "Não é \"lutem\". O versículo diz \"orem\".",
       "c": "Não é pagar. O pedido é orar por quem persegue."
     },
     "hint": "É o verbo que fica entre amar e praticar o bem.",
@@ -3547,7 +3547,7 @@
       },
       {
         "id": "b",
-        "text": "Saudar só irmãos"
+        "text": "Saudar os próprios irmãos"
       },
       {
         "id": "c",
@@ -3559,7 +3559,7 @@
     "evidenceSpan": "Amem os seus inimigos",
     "feedbackCorrect": "Lucas também manda amar os inimigos e fazer o bem a quem odeia.",
     "feedbackWrong": {
-      "b": "Nenhum dos dois textos limita o gesto aos irmãos.",
+      "b": "Nenhum dos dois textos reserva a saudação aos irmãos.",
       "c": "O ódio está na palavra citada antes, não na ordem que Lucas repete."
     },
     "hint": "Compare a ordem que abre os dois trechos.",
@@ -3659,11 +3659,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Perfeição é saudar apenas os irmãos"
+        "text": "Perfeição é saudar os irmãos"
       },
       {
         "id": "b",
-        "text": "Perfeição é amar só quem retribui"
+        "text": "Perfeição é amar quem retribui"
       },
       {
         "id": "c",
@@ -3679,8 +3679,8 @@
     "evidenceSpan": "assim como é perfeito o seu Pai",
     "feedbackCorrect": "Ser perfeito, no versículo, é ficar como o Pai que está no céu.",
     "feedbackWrong": {
-      "a": "Saudar só os irmãos é o exemplo que não se distingue, não a perfeição.",
-      "b": "Amar só quem retribui é o que Jesus acaba de recusar.",
+      "a": "Saudar os irmãos é o exemplo que não se distingue da prática comum.",
+      "b": "Amar quem já retribui é o que Jesus acaba de recusar.",
       "c": "O texto não mede perfeição pelo ódio; mede pela semelhança com o Pai."
     },
     "hint": "Veja com quem o versículo compara a perfeição.",
@@ -3807,7 +3807,7 @@
       },
       {
         "id": "c",
-        "text": "Bondade só aos justos"
+        "text": "Bondade restrita aos justos"
       }
     ],
     "correctOptionId": "a",
@@ -3816,7 +3816,7 @@
     "feedbackCorrect": "Os dois chamam de filhos quem se parece com o Deus bondoso aos maus.",
     "feedbackWrong": {
       "b": "O ódio não é a ponte. Os textos falam de bondade, não de ódio.",
-      "c": "Nenhum dos dois reserva a bondade aos justos; ela alcança os maus."
+      "c": "Os dois estendem a bondade aos maus, não a reservam aos justos."
     },
     "hint": "Compare o que cada texto diz dos filhos e dos maus.",
     "learningObjective": "Ligar a bondade do Pai em Mateus 5:45 ao que Lucas 6:35–36 diz dos filhos.",
@@ -4009,7 +4009,7 @@
       },
       {
         "id": "b",
-        "text": "fogo"
+        "text": "rio"
       },
       {
         "id": "c",
@@ -4022,7 +4022,7 @@
     "feedbackCorrect": "A erva que hoje existe amanhã é lançada no forno, diz o texto.",
     "feedbackWrong": {
       "a": "Celeiro é das aves; a erva do campo é lançada no forno.",
-      "b": "A imagem não é o fogo solto; o texto diz que a erva é lançada no forno."
+      "b": "Não é \"rio\". O versículo diz \"forno\"."
     },
     "hint": "Veja o lugar nomeado depois de lançada.",
     "learningObjective": "Lembrar para onde a erva do campo é lançada.",
@@ -4048,7 +4048,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Jesus fala a quem se preocupa com comida, bebida e roupa, e lembra que o Pai já conhece essa necessidade."
+      "text": "No Sermão do Monte, Jesus ensina sobre a vida cotidiana."
     },
     "options": [
       {
@@ -4172,11 +4172,11 @@
       },
       {
         "id": "b",
-        "text": "As pessoas devem viver sem roupa, como a erva"
+        "text": "As pessoas valem menos que a erva do campo"
       },
       {
         "id": "c",
-        "text": "A erva vale mais, porque dura só um dia"
+        "text": "A erva vale mais, porque dura um dia"
       },
       {
         "id": "d",
@@ -4188,7 +4188,7 @@
     "evidenceSpan": "quanto mais a vocês, homens de pequena fé",
     "feedbackCorrect": "A comparação sobe da erva às pessoas: o cuidado de Deus é maior.",
     "feedbackWrong": {
-      "b": "Jesus não pede vida sem roupa; ele compara o cuidado de Deus.",
+      "b": "Jesus não põe as pessoas abaixo da erva; o cuidado delas é maior.",
       "c": "A erva é o exemplo menor: hoje existe e amanhã vai para o forno.",
       "d": "A erva não fica: amanhã ela é lançada no forno."
     },
@@ -4424,7 +4424,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Viver sem peso, porque o amanhã não traz mal"
+        "text": "Viver leve, porque o amanhã não traz mal"
       },
       {
         "id": "b",
@@ -4432,7 +4432,7 @@
       },
       {
         "id": "c",
-        "text": "Receber todo desejo, e não só comida e roupa"
+        "text": "Receber todo desejo, além de comida e roupa"
       },
       {
         "id": "d",
@@ -4444,7 +4444,7 @@
     "evidenceSpan": "em primeiro lugar, o reino de Deus e a sua justiça",
     "feedbackCorrect": "O reino vem primeiro, e o amanhã fica com as preocupações dele.",
     "feedbackWrong": {
-      "a": "Jesus diz que o amanhã trará suas próprias preocupações.",
+      "a": "Jesus diz que o amanhã trará as próprias preocupações.",
       "b": "As aves ilustram o cuidado do Pai; não há ordem de parar de trabalhar.",
       "c": "O acrescentado é comida, bebida e roupa, não qualquer desejo."
     },
@@ -4567,7 +4567,7 @@
       },
       {
         "id": "b",
-        "text": "Preocupação sem o Pai"
+        "text": "Preocupação longe do Pai"
       },
       {
         "id": "c",
@@ -4579,7 +4579,7 @@
     "evidenceSpan": "o seu Pai celeste sabe que vocês necessitam de todas essas coisas",
     "feedbackCorrect": "O Pai que já sabe, em Mateus, combina com o Deus que se importa, em Pedro.",
     "feedbackWrong": {
-      "b": "Os dois textos aproximam a pessoa do cuidado, não a afastam do Pai.",
+      "b": "Os dois textos aproximam a pessoa do cuidado do Pai.",
       "c": "Nenhum dos dois diz que o amanhã fica livre de mal."
     },
     "hint": "Leia em Pedro o motivo para lançar a preocupação.",
@@ -4777,7 +4777,7 @@
       },
       {
         "id": "c",
-        "text": "sábio"
+        "text": "valente"
       }
     ],
     "correctOptionId": "a",
@@ -4786,7 +4786,7 @@
     "feedbackCorrect": "Quem ouve e não pratica é comparado a um homem insensato.",
     "feedbackWrong": {
       "b": "Prudente é quem ouve e pratica, não quem deixa de praticar.",
-      "c": "O texto não chama esse homem de sábio; chama de insensato."
+      "c": "O texto não chama esse homem de valente; chama de insensato."
     },
     "hint": "Veja o adjetivo ligado a homem nesse versículo.",
     "learningObjective": "Lembrar como o texto chama quem ouve e não pratica.",
@@ -4821,7 +4821,7 @@
       },
       {
         "id": "b",
-        "text": "Os escribas se admiram"
+        "text": "O vento derruba a casa"
       },
       {
         "id": "c",
@@ -4833,7 +4833,7 @@
     "evidenceSpan": "ela não caiu, porque estava edificada sobre a rocha",
     "feedbackCorrect": "Na mesma tempestade, a casa sobre a rocha não caiu.",
     "feedbackWrong": {
-      "b": "Os escribas surgem no fim do capítulo, não nessa comparação.",
+      "b": "O vento investiu contra a casa, mas ela não caiu.",
       "c": "A chuva, os rios e os ventos investiram contra aquela casa."
     },
     "hint": "Veja o que o versículo diz que aconteceu com a casa.",
@@ -5024,7 +5024,7 @@
     "options": [
       {
         "id": "a",
-        "text": "glória"
+        "text": "altura"
       },
       {
         "id": "b",
@@ -5032,7 +5032,7 @@
       },
       {
         "id": "c",
-        "text": "queda"
+        "text": "largura"
       }
     ],
     "correctOptionId": "b",
@@ -5040,8 +5040,8 @@
     "evidenceSpan": "sendo grande a sua ruína",
     "feedbackCorrect": "O texto chama o fim dessa casa de ruína, e diz que ela foi grande.",
     "feedbackWrong": {
-      "a": "Não é glória: o versículo nomeia uma ruína grande.",
-      "c": "Queda se aproxima, mas a palavra do texto é ruína."
+      "a": "Não é \"altura\". O versículo diz \"ruína\".",
+      "c": "Não é \"largura\". O versículo diz \"ruína\"."
     },
     "hint": "Chuva, rios e ventos batem nela, e a queda é grande.",
     "learningObjective": "Lembrar a palavra que nomeia o resultado de ouvir sem praticar.",
@@ -5196,7 +5196,7 @@
       },
       {
         "id": "c",
-        "text": "O prudente é quem constrói sem ter ouvido Jesus"
+        "text": "O prudente é quem constrói antes de ouvir Jesus"
       },
       {
         "id": "d",
@@ -5209,7 +5209,7 @@
     "feedbackCorrect": "O texto une o fazer ao chão da casa: quem vive as palavras edifica na rocha.",
     "feedbackWrong": {
       "a": "A chuva, os rios e os ventos investiram contra a casa da rocha.",
-      "c": "O prudente é quem ouve as palavras de Jesus e as pratica.",
+      "c": "O prudente ouve as palavras de Jesus e as pratica.",
       "d": "Quem só ouve, sem praticar, é o insensato, não o prudente."
     },
     "hint": "Una o que o homem faz com as palavras ao chão da casa.",
@@ -5278,11 +5278,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ação"
+        "text": "dúvida"
       },
       {
         "id": "b",
-        "text": "dúvida"
+        "text": "teoria"
       },
       {
         "id": "c",
@@ -5294,8 +5294,8 @@
     "evidenceSpan": "as coloca em prática",
     "feedbackCorrect": "Colocar em prática é o sentido da cena: ouvir e fazer o que Jesus disse.",
     "feedbackWrong": {
-      "a": "O versículo não diz ação; diz que ele coloca as palavras em prática.",
-      "b": "Não é dúvida: a palavra que o prudente vive é prática."
+      "a": "Não é dúvida: a palavra que o prudente vive é prática.",
+      "b": "O versículo não diz teoria; diz que ele coloca as palavras em prática."
     },
     "hint": "Veja o que ele faz com as palavras, além de ouvi-las.",
     "learningObjective": "Lembrar o termo que carrega o sentido de ouvir e fazer.",
@@ -5575,7 +5575,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Quem tem autoridade fala, e a ordem dada se cumpre."
+      "text": "Em Cafarnaum, um centurião romano se aproxima de Jesus com um pedido."
     },
     "options": [
       {
@@ -5695,7 +5695,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Admite que suas ordens quase nunca se cumprem"
+        "text": "Admite que as ordens dele quase sempre falham"
       },
       {
         "id": "b",
@@ -5715,7 +5715,7 @@
     "evidenceSpan": "sou um homem sujeito à autoridade",
     "feedbackCorrect": "A comparação com as ordens que ele dá explica a confiança do pedido.",
     "feedbackWrong": {
-      "a": "O texto mostra o contrário: ele manda, e eles fazem.",
+      "a": "O texto mostra o contrário: ele manda, e o soldado faz.",
       "c": "A fala não cancela o pedido. Ela diz por que ele confia.",
       "d": "Os soldados ilustram a obediência. Não são enviados para curar."
     },
@@ -5795,7 +5795,7 @@
       },
       {
         "id": "c",
-        "text": "ordem"
+        "text": "tradição"
       }
     ],
     "correctOptionId": "a",
@@ -5804,7 +5804,7 @@
     "feedbackCorrect": "Ele está sujeito à autoridade, e é isso que explica a confiança numa ordem.",
     "feedbackWrong": {
       "b": "O texto não fala em lei. Ele nomeia outra coisa a que está sujeito.",
-      "c": "Ordens aparecem em seguida. A palavra do versículo é outra."
+      "c": "O texto não fala em tradição. Ele nomeia outra coisa a que está sujeito."
     },
     "hint": "Veja o termo que vem depois de sujeito à.",
     "learningObjective": "Lembrar o termo com que ele explica a própria confiança.",
@@ -5959,7 +5959,7 @@
       },
       {
         "id": "c",
-        "text": "Jesus reserva a mesa só a quem é de Israel"
+        "text": "Jesus reserva a mesa a quem é de Israel"
       },
       {
         "id": "d",
@@ -5972,7 +5972,7 @@
     "feedbackCorrect": "Jesus aponta muitos que virão de longe se assentar com os patriarcas.",
     "feedbackWrong": {
       "a": "A admiração não é recusa. Em seguida ele fala de gente à mesa.",
-      "c": "O texto abre a mesa a muitos que vêm de longe, não só a Israel.",
+      "c": "O texto abre a mesa a muitos que vêm de longe.",
       "d": "Abraão, Isaque e Jacó estão à mesa, não fora dela."
     },
     "hint": "Leia quem Jesus diz que virá se sentar à mesa.",
@@ -6340,7 +6340,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Jesus chama um cobrador sentado na coletoria, e ele deixa o posto para ir com Jesus."
+      "text": "Jesus caminha perto do mar da Galileia, em meio ao seu ministério."
     },
     "options": [
       {
@@ -6472,7 +6472,7 @@
       },
       {
         "id": "d",
-        "text": "Permanecer só com quem já é justo"
+        "text": "Permanecer com quem já é justo"
       }
     ],
     "correctOptionId": "c",
@@ -6482,7 +6482,7 @@
     "feedbackWrong": {
       "a": "A cura vem antes; o pois deste versículo fala do chamado.",
       "b": "O jejum é a pergunta seguinte, feita por outros discípulos.",
-      "d": "Ele diz o contrário: não veio chamar os justos, e sim os pecadores."
+      "d": "Ele diz o contrário: veio chamar os pecadores, não os justos."
     },
     "hint": "Leia o que vem depois de pois, no fim do versículo.",
     "learningObjective": "Compreender a razão que Jesus dá para preferir a misericórdia.",
@@ -6728,7 +6728,7 @@
       },
       {
         "id": "d",
-        "text": "Jesus só se senta com quem já é justo"
+        "text": "Jesus se senta com quem já é justo"
       }
     ],
     "correctOptionId": "a",
@@ -7062,7 +7062,7 @@
     "options": [
       {
         "id": "a",
-        "text": "deserto"
+        "text": "céu"
       },
       {
         "id": "b",
@@ -7070,7 +7070,7 @@
       },
       {
         "id": "c",
-        "text": "céu"
+        "text": "cárcere"
       }
     ],
     "correctOptionId": "b",
@@ -7078,8 +7078,8 @@
     "evidenceSpan": "não podem matar a alma",
     "feedbackCorrect": "O lugar é o inferno: ali podem perecer alma e corpo.",
     "feedbackWrong": {
-      "a": "Deserto não aparece. O lugar da perda é outro.",
-      "c": "Céu não é o lugar escrito. O texto nomeia outro."
+      "a": "Céu não é o lugar escrito. O texto nomeia outro.",
+      "c": "Cárcere não é o lugar escrito. O texto nomeia outro."
     },
     "hint": "O lugar nomeado fica na segunda advertência, com a perda dos dois.",
     "learningObjective": "Lembrar o que quem mata o corpo não pode destruir.",
@@ -7229,11 +7229,11 @@
       },
       {
         "id": "b",
-        "text": "Um grupo que destrói apenas a alma"
+        "text": "Um grupo que destrói a alma inteira"
       },
       {
         "id": "c",
-        "text": "Os pardais que caem sem o Pai saber"
+        "text": "Os pardais que caem longe do Pai"
       },
       {
         "id": "d",
@@ -7245,8 +7245,8 @@
     "evidenceSpan": "aquele que pode fazer perecer no inferno tanto a alma como o corpo",
     "feedbackCorrect": "O mas separa quem mata o corpo de quem pode fazer perecer alma e corpo.",
     "feedbackWrong": {
-      "b": "Quem mata o corpo não mata a alma; o texto não fala de um grupo assim.",
-      "c": "Os pardais vêm no versículo seguinte e não são o contraste desta frase.",
+      "b": "Quem mata o corpo não alcança a alma; não há um grupo assim aqui.",
+      "c": "Os pardais vêm no versículo seguinte; não são o contraste desta frase.",
       "d": "O segredo está em Mateus 10:27; aqui o contraste é sobre quem temer."
     },
     "hint": "Olhe quem a frase manda temer depois de falar de quem mata o corpo.",
@@ -7737,11 +7737,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Qualquer pessoa, sem o Filho"
+        "text": "Quem decide largar o jugo de Jesus"
       },
       {
         "id": "b",
-        "text": "Os sábios, por já serem instruídos"
+        "text": "Qualquer pessoa, fora do Filho"
       },
       {
         "id": "c",
@@ -7749,7 +7749,7 @@
       },
       {
         "id": "d",
-        "text": "Apenas quem larga o jugo de Jesus"
+        "text": "Os sábios, por já serem instruídos"
       }
     ],
     "correctOptionId": "c",
@@ -7757,9 +7757,9 @@
     "evidenceSpan": "ninguém conhece o Pai, a não ser o Filho e aquele a quem o Filho quiser revelar",
     "feedbackCorrect": "Ninguém conhece o Pai, a não ser o Filho e aquele a quem ele quiser revelar.",
     "feedbackWrong": {
-      "a": "O texto nega o acesso geral: sem o Filho, ninguém conhece o Pai.",
-      "b": "Aos sábios o Pai ocultou estas coisas; conhecer o Pai passa pelo Filho.",
-      "d": "O jugo vem no convite seguinte; aqui o assunto é quem conhece o Pai."
+      "a": "O jugo vem no convite seguinte; aqui o assunto é quem conhece o Pai.",
+      "b": "O texto nega o acesso geral: o Filho é quem revela o Pai.",
+      "d": "Aos sábios o Pai ocultou estas coisas; conhecer o Pai passa pelo Filho."
     },
     "hint": "Leia a frase que começa com ninguém conhece o Pai.",
     "learningObjective": "Identificar quem o texto diz que conhece o Pai.",
@@ -7870,7 +7870,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Jesus dirige o convite a quem está cansado e sobrecarregado, com promessa de alívio."
+      "text": "Jesus fala às multidões depois de repreender cidades que não se arrependeram."
     },
     "options": [
       {
@@ -7883,7 +7883,7 @@
       },
       {
         "id": "c",
-        "text": "Revelação só aos instruídos"
+        "text": "Revelação aos instruídos"
       }
     ],
     "correctOptionId": "a",
@@ -7892,7 +7892,7 @@
     "feedbackCorrect": "O convite e o contexto se encontram na promessa de alívio aos cansados.",
     "feedbackWrong": {
       "b": "Ele não acrescenta peso: diz que vai aliviar quem vier.",
-      "c": "A revelação aos pequeninos está no louvor; aqui Jesus chama os cansados."
+      "c": "Aos instruídos o Pai ocultou; aqui Jesus chama os cansados."
     },
     "hint": "Olhe a promessa no fim do convite.",
     "learningObjective": "Ligar o convite de Jesus ao alívio prometido a quem está cansado.",
@@ -8246,7 +8246,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O convite fica só com os sábios"
+        "text": "O convite fica com os sábios"
       },
       {
         "id": "b",
@@ -8338,11 +8338,11 @@
     "options": [
       {
         "id": "a",
-        "text": "peso"
+        "text": "ensino"
       },
       {
         "id": "b",
-        "text": "fardo"
+        "text": "caminho"
       },
       {
         "id": "c",
@@ -8354,8 +8354,8 @@
     "evidenceSpan": "o meu jugo é suave",
     "feedbackCorrect": "Suave é o jugo de Jesus; o fardo, no mesmo versículo, é leve.",
     "feedbackWrong": {
-      "a": "O texto não chama o peso de suave; nomeia outra coisa com essa palavra.",
-      "b": "O fardo é leve; suave é a palavra usada para a outra coisa."
+      "a": "Suave não qualifica o ensino neste versículo; a palavra é outra.",
+      "b": "O versículo não chama o caminho de suave; nomeia outra coisa."
     },
     "hint": "Olhe a primeira coisa que Jesus chama de sua nessa frase.",
     "learningObjective": "Lembrar o termo com que Jesus descreve o que pede que tomem.",
@@ -8648,7 +8648,7 @@
       },
       {
         "id": "c",
-        "text": "Laço só de sangue"
+        "text": "Laço fechado no sangue"
       }
     ],
     "correctOptionId": "b",
@@ -8657,7 +8657,7 @@
     "feedbackCorrect": "Os parentes estavam fora; a família aqui nasce da vontade do Pai.",
     "feedbackWrong": {
       "a": "A casa vazia é outra parte; este verso fala de família.",
-      "c": "O sangue ficou de fora; o versículo aponta outro critério."
+      "c": "O nascimento não é o critério; o versículo aponta a vontade do Pai."
     },
     "hint": "Relacione quem estava fora com o critério do verso.",
     "learningObjective": "Ligar Mateus 12:50 ao fato de a família de sangue estar fora.",
@@ -8895,7 +8895,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Chamar sem obedecer"
+        "text": "Chamar e não obedecer"
       },
       {
         "id": "b",
@@ -8911,7 +8911,7 @@
     "evidenceSpan": "faz a vontade de meu Pai celeste",
     "feedbackCorrect": "Os dois textos unem a mesma exigência: fazer a vontade do Pai.",
     "feedbackWrong": {
-      "a": "O elo não é o chamado vazio; é quem pratica a vontade.",
+      "a": "O elo não é o chamado vazio; é quem pratica a vontade do Pai.",
       "c": "Mateus 7:21 não fala da casa; fala da vontade do Pai."
     },
     "hint": "Compare o que os dois textos pedem diante do Pai.",
@@ -9011,15 +9011,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o sangue define quem é irmão"
+        "text": "O sangue define quem é irmão"
       },
       {
         "id": "b",
-        "text": "Jesus recusa a mãe que o procura"
+        "text": "Morar em Nazaré define a família"
       },
       {
         "id": "c",
-        "text": "Estar perto no momento do gesto"
+        "text": "Jesus recusa a mãe que o procura"
       },
       {
         "id": "d",
@@ -9031,9 +9031,9 @@
     "evidenceSpan": "todo aquele que faz a vontade de meu Pai celeste",
     "feedbackCorrect": "O critério da família é fazer a vontade do Pai celeste.",
     "feedbackWrong": {
-      "a": "O sangue não fecha a lista; o texto abre para quem faz a vontade.",
-      "b": "Não há recusa da mãe; há um critério para ser mãe e irmão.",
-      "c": "O gesto aponta gente, mas o critério escrito é a vontade do Pai."
+      "a": "O nascimento não fecha a lista; o texto abre para quem faz a vontade.",
+      "b": "Não é \"Morar em Nazaré define a família\". O versículo diz \"A vontade do Pai define a família\".",
+      "c": "Não há recusa da mãe; há um critério para ser mãe e irmão."
     },
     "hint": "Veja o critério que vem antes de irmão, irmã e mãe.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a família de Jesus.",
@@ -9111,7 +9111,7 @@
       },
       {
         "id": "c",
-        "text": "palavra"
+        "text": "ordem"
       }
     ],
     "correctOptionId": "b",
@@ -9120,7 +9120,7 @@
     "feedbackCorrect": "Vontade é o termo que diz quem é irmão, irmã e mãe.",
     "feedbackWrong": {
       "a": "O texto não fala em obra; fala no que o Pai quer.",
-      "c": "Aqui o termo não é palavra; é o que se faz diante do Pai."
+      "c": "O texto não fala em ordem; fala no que o Pai quer."
     },
     "hint": "É o que a pessoa faz em relação ao Pai celeste.",
     "learningObjective": "Lembrar o termo que carrega o critério da família de Jesus.",
@@ -9151,7 +9151,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Casa varrida sem perigo"
+        "text": "Casa varrida e protegida"
       },
       {
         "id": "b",
@@ -9780,7 +9780,7 @@
       },
       {
         "id": "b",
-        "text": "Vender tudo é perda triste, sem alegria"
+        "text": "Vender tudo é perda triste e amarga"
       },
       {
         "id": "c",
@@ -9797,7 +9797,7 @@
     "feedbackCorrect": "A alegria e a venda de tudo mostram um bem que vale mais que o resto.",
     "feedbackWrong": {
       "a": "A cena é imagem de valor. Não descreve um pagamento em moedas a Deus.",
-      "b": "O homem vai transbordante de alegria. A venda não é perda sem ânimo.",
+      "b": "O homem vai transbordante de alegria. A venda não é perda amarga.",
       "d": "O foco é a alegria e o valor, não uma aula de fraude."
     },
     "hint": "Compare cada leitura com o ânimo e a venda no versículo.",
@@ -10425,7 +10425,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedro anda sem nenhum medo"
+        "text": "Pedro anda com pleno ânimo"
       },
       {
         "id": "b",
@@ -10441,7 +10441,7 @@
     "evidenceSpan": "Sou eu",
     "feedbackCorrect": "Nos dois textos, Jesus diz Sou eu a quem está aterrado.",
     "feedbackWrong": {
-      "a": "Andar sem medo não é a ponte. Os dois textos falam do susto e da voz de Jesus.",
+      "a": "Ânimo pleno não é a ponte. Os dois textos falam do susto e da voz de Jesus.",
       "b": "O vento que cessa é outro momento. Aqui a ponte é a voz de Jesus."
     },
     "hint": "Compare a frase com que Jesus responde ao susto.",
@@ -10545,7 +10545,7 @@
       },
       {
         "id": "b",
-        "text": "A mão de Jesus só vem depois da repreensão"
+        "text": "A mão de Jesus vem depois da repreensão"
       },
       {
         "id": "c",
@@ -10689,7 +10689,7 @@
       },
       {
         "id": "c",
-        "text": "Repreensão sem nenhum socorro"
+        "text": "Repreensão no lugar do socorro"
       }
     ],
     "correctOptionId": "b",
@@ -10698,7 +10698,7 @@
     "feedbackCorrect": "O salmo e o relato mostram mão estendida que livra das águas.",
     "feedbackWrong": {
       "a": "Quem clama não é vencido pelas águas. A mão livra.",
-      "c": "Jesus não fica só na repreensão. Ele estende a mão e segura."
+      "c": "Jesus não fica na repreensão. Ele estende a mão e segura."
     },
     "hint": "Compare o gesto de livramento nas duas passagens.",
     "learningObjective": "Ligar a mão de Jesus ao livramento das águas no salmo.",
@@ -10930,7 +10930,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Jesus atende o pedido da mulher e a filha fica sã."
+      "text": "Perto de Tiro e Sidom, uma mulher cananeia segue Jesus gritando."
     },
     "options": [
       {
@@ -11142,7 +11142,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Porém"
+        "text": "Mas"
       },
       {
         "id": "b",
@@ -11150,7 +11150,7 @@
       },
       {
         "id": "c",
-        "text": "Mas"
+        "text": "Antes"
       }
     ],
     "correctOptionId": "b",
@@ -11158,8 +11158,8 @@
     "evidenceSpan": "Então, Jesus respondeu",
     "feedbackCorrect": "Então abre o desfecho: Jesus responde e a filha fica sã.",
     "feedbackWrong": {
-      "a": "Porém também contrastaria; a palavra do texto é Então.",
-      "c": "Mas marcaria oposição; o versículo começa com Então."
+      "a": "Mas marcaria oposição; o versículo começa com Então.",
+      "c": "Antes marcaria outro tempo; a palavra do texto é Então."
     },
     "hint": "Veja a primeira palavra do versículo.",
     "learningObjective": "Reconhecer a palavra que introduz o resultado do diálogo.",
@@ -11402,7 +11402,7 @@
       },
       {
         "id": "b",
-        "text": "sobras"
+        "text": "fatias"
       },
       {
         "id": "c",
@@ -11415,7 +11415,7 @@
     "feedbackCorrect": "A palavra dela é migalhas, o que cai da mesa dos donos.",
     "feedbackWrong": {
       "a": "O texto não fala em cascas; fala nas migalhas da mesa.",
-      "b": "Sobras é ideia próxima; o texto diz migalhas."
+      "b": "O texto não fala em fatias; fala nas migalhas da mesa."
     },
     "hint": "Olhe o que cai da mesa dos donos.",
     "learningObjective": "Lembrar a imagem com que a mulher insiste no pedido.",
@@ -11819,7 +11819,7 @@
       },
       {
         "id": "b",
-        "text": "Encerra o assunto sem outra pergunta"
+        "text": "Encerra o assunto na opinião do povo"
       },
       {
         "id": "c",
@@ -11836,7 +11836,7 @@
     "feedbackCorrect": "Com essa pergunta, Jesus deixa o povo e pede a fala dos discípulos.",
     "feedbackWrong": {
       "a": "O povo citou profetas; Jesus não trata isso como acerto.",
-      "b": "A frase é uma pergunta nova, dirigida aos discípulos.",
+      "b": "A frase abre uma pergunta nova, dirigida aos discípulos.",
       "d": "Ele não muda de pessoa; pergunta quem ele mesmo é."
     },
     "hint": "Observe para quem a nova pergunta se volta.",
@@ -12071,7 +12071,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Pedro descobriu isso só com carne e sangue"
+        "text": "Pedro descobriu isso com carne e sangue"
       },
       {
         "id": "b",
@@ -12091,7 +12091,7 @@
     "evidenceSpan": "não foi revelado por carne e sangue, mas pelo meu Pai",
     "feedbackCorrect": "Pedro confessa o Cristo, e Jesus atribui essa resposta ao Pai.",
     "feedbackWrong": {
-      "a": "Jesus nega a origem em carne e sangue.",
+      "a": "Jesus nega que a origem tenha sido carne e sangue.",
       "b": "A multidão não fez essa confissão; o Pai a revelou.",
       "d": "O povo falou de profetas, não do Cristo."
     },
@@ -12460,12 +12460,12 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Uma nuvem luminosa envolve o grupo no alto monte."
+      "text": "Jesus leva Pedro, Tiago e João a um monte alto, onde ele é transfigurado."
     },
     "options": [
       {
         "id": "a",
-        "text": "Elias apaga a luz"
+        "text": "A voz vem de Elias"
       },
       {
         "id": "b",
@@ -12481,7 +12481,7 @@
     "evidenceSpan": "uma nuvem luminosa os envolveu",
     "feedbackCorrect": "A nuvem luminosa chega e envolve o grupo, como o contexto situa.",
     "feedbackWrong": {
-      "a": "Elias não apaga luz alguma; a nuvem é que envolve o grupo.",
+      "a": "A voz não é de Elias. Ela vem da nuvem e fala do Filho.",
       "c": "As tendas são proposta de Pedro; o laço aqui é a nuvem."
     },
     "hint": "Compare o que envolve o grupo nos dois textos.",
@@ -12672,7 +12672,7 @@
     "options": [
       {
         "id": "a",
-        "text": "salvo"
+        "text": "perante"
       },
       {
         "id": "b",
@@ -12688,7 +12688,7 @@
     "evidenceSpan": "a ninguém viram exceto a Jesus",
     "feedbackCorrect": "A palavra restringe a visão: ninguém mais, só Jesus.",
     "feedbackWrong": {
-      "a": "Salvo não é a palavra do versículo; ele diz exceto.",
+      "a": "Perante mudaria o lugar da visão. A palavra exclui qualquer outro ao lado.",
       "b": "Junto sugeriria companhia; o texto exclui qualquer outro ao lado."
     },
     "hint": "Fica entre ninguém e o nome de Jesus.",
@@ -13092,7 +13092,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Que o conservo fosse solto sem pagamento"
+        "text": "Que o conservo fosse solto da prisão"
       },
       {
         "id": "b",
@@ -13605,7 +13605,7 @@
       },
       {
         "id": "b",
-        "text": "O rei só perdoou pela promessa de pagar tudo"
+        "text": "O rei perdoou pela promessa de pagar tudo"
       },
       {
         "id": "c",
@@ -13740,7 +13740,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Perdão só até sete"
+        "text": "Perdão contado até sete"
       },
       {
         "id": "b",
@@ -13756,7 +13756,7 @@
     "evidenceSpan": "encontrou um dos conservos que lhe devia cem denários",
     "feedbackCorrect": "O rei lembra a compaixão que faltou com o conservo.",
     "feedbackWrong": {
-      "a": "Sete vezes é a conta de Pedro. O rei fala do conservo.",
+      "a": "Sete vezes é a conta de Pedro. Aqui o rei fala do conservo.",
       "b": "A venda ocorreu antes do perdão. A ponte é o conservo."
     },
     "hint": "Leia a pergunta do rei sobre o outro servo.",
@@ -13860,7 +13860,7 @@
       },
       {
         "id": "b",
-        "text": "Permanecer com os bens e só observar de longe"
+        "text": "Permanecer com os bens e observar de longe"
       },
       {
         "id": "c",
@@ -13877,7 +13877,7 @@
     "feedbackCorrect": "Jesus pede que ele venda, dê aos pobres e, então, o siga.",
     "feedbackWrong": {
       "a": "O texto não fala em multiplicar. O pedido é vender e dar.",
-      "b": "Seguir vem junto com vender e dar, não sem soltar os bens.",
+      "b": "Seguir vem junto com vender e dar, não em observação distante.",
       "d": "Jesus não fala em metade nem em templo. Fala em vender e dar aos pobres."
     },
     "hint": "Leia o pedido que vem após ser perfeito.",
@@ -13946,7 +13946,7 @@
     "options": [
       {
         "id": "a",
-        "text": "preceitos"
+        "text": "costumes"
       },
       {
         "id": "b",
@@ -13962,7 +13962,7 @@
     "evidenceSpan": "guarde os mandamentos",
     "feedbackCorrect": "Para entrar na vida, Jesus manda guardar os mandamentos.",
     "feedbackWrong": {
-      "a": "A palavra do texto não é preceitos. Jesus nomeia outra coisa.",
+      "a": "O texto não fala em costumes. Jesus nomeia outra coisa.",
       "c": "O texto não fala em rituais. O que ele manda guardar tem outro nome."
     },
     "hint": "Olhe o que Jesus manda guardar no fim da resposta.",
@@ -14201,7 +14201,7 @@
     "options": [
       {
         "id": "a",
-        "text": "então"
+        "text": "antes"
       },
       {
         "id": "b",
@@ -14217,7 +14217,7 @@
     "evidenceSpan": "depois venha e siga-me",
     "feedbackCorrect": "Essa palavra liga a venda e a doação ao passo de ir e seguir Jesus.",
     "feedbackWrong": {
-      "a": "Então caberia na frase, mas o texto usa outra palavra nesse ponto.",
+      "a": "Antes inverteria a ordem. O texto marca um passo seguinte.",
       "c": "Agora não está nesse convite. O texto marca um passo seguinte."
     },
     "hint": "Ela fica entre a promessa do céu e o convite para ir.",
@@ -14461,7 +14461,7 @@
       },
       {
         "id": "b",
-        "text": "prêmio"
+        "text": "cetro"
       },
       {
         "id": "c",
@@ -14474,7 +14474,7 @@
     "feedbackCorrect": "Jesus promete um tesouro no céu a quem vender e der aos pobres.",
     "feedbackWrong": {
       "a": "Reino aparece na fala seguinte. Aqui a promessa no céu tem outro nome.",
-      "b": "O texto não fala em prêmio. A promessa tem outro nome."
+      "b": "O texto não fala em cetro. A promessa tem outro nome."
     },
     "hint": "Leia a promessa que fica entre os pobres e o céu.",
     "learningObjective": "Lembrar o termo que nomeia a promessa de Jesus no céu.",
@@ -14505,11 +14505,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Rico entra sem ajuda"
+        "text": "O rico entra por mérito próprio"
       },
       {
         "id": "b",
-        "text": "Homem vence a agulha"
+        "text": "O camelo atravessa a agulha"
       },
       {
         "id": "c",
@@ -14521,8 +14521,8 @@
     "evidenceSpan": "para Deus tudo é possível",
     "feedbackCorrect": "Os dois textos dizem a mesma coisa: Deus pode o que os homens não podem.",
     "feedbackWrong": {
-      "a": "Nenhum dos dois textos diz que o rico entra por conta própria.",
-      "b": "A agulha é imagem de dificuldade. A ponte é o que Deus pode."
+      "a": "Nenhum dos dois textos diz que o rico entra por mérito próprio.",
+      "b": "A agulha mostra o que o homem não vence. A ponte é o que Deus pode."
     },
     "hint": "Compare o que os dois textos dizem sobre Deus.",
     "learningObjective": "Ligar a palavra de Mateus à mesma palavra registrada em Lucas.",
@@ -14621,7 +14621,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Tempo nenhum, só a espera"
+        "text": "Tempo nenhum, na espera"
       },
       {
         "id": "b",
@@ -14641,7 +14641,7 @@
     "evidenceSpan": "trabalharam apenas uma hora",
     "feedbackCorrect": "A queixa diz que os últimos trabalharam apenas uma hora.",
     "feedbackWrong": {
-      "a": "Eles trabalharam. A queixa fala de uma hora, não de tempo nenhum.",
+      "a": "Eles trabalharam. A queixa fala de uma hora, não de espera vazia.",
       "b": "O dia inteiro, com fadiga e calor, é o que os primeiros dizem de si.",
       "d": "O texto não iguala o tempo. Os últimos trabalharam uma hora."
     },
@@ -14715,11 +14715,11 @@
       },
       {
         "id": "b",
-        "text": "calar"
+        "text": "lutar"
       },
       {
         "id": "c",
-        "text": "agradecer"
+        "text": "conspirar"
       }
     ],
     "correctOptionId": "a",
@@ -14727,8 +14727,8 @@
     "evidenceSpan": "começaram a murmurar contra o dono da casa",
     "feedbackCorrect": "Ao receber o denário, eles começaram a murmurar contra o dono.",
     "feedbackWrong": {
-      "b": "Eles não se calaram. O texto diz que começaram a murmurar.",
-      "c": "Não há gratidão no versículo. Eles começaram a murmurar."
+      "b": "Não é \"lutar\". O versículo diz \"murmurar\".",
+      "c": "Não é \"conspirar\". O versículo diz \"murmurar\"."
     },
     "hint": "É o verbo da reação logo depois de receber o salário.",
     "learningObjective": "Lembrar o verbo que descreve a reação dos primeiros.",
@@ -14763,7 +14763,7 @@
       },
       {
         "id": "b",
-        "text": "Os últimos ficam sem paga"
+        "text": "Os últimos ficam de fora"
       },
       {
         "id": "c",
@@ -14874,7 +14874,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só os últimos receberam o salário"
+        "text": "Os primeiros nada receberam no fim"
       },
       {
         "id": "b",
@@ -14894,7 +14894,7 @@
     "evidenceSpan": "pensaram que receberiam mais; porém, também cada um deles recebeu um denário",
     "feedbackCorrect": "Eles pensaram em receber mais, porém cada um recebeu um denário.",
     "feedbackWrong": {
-      "a": "Os primeiros também receberam. O texto diz cada um deles.",
+      "a": "Os primeiros receberam. O texto diz que cada um deles recebeu um denário.",
       "b": "Ninguém recebeu o dobro. Cada um dos primeiros recebeu um denário.",
       "d": "O pagamento acontece ao anoitecer, não fica para outro dia."
     },
@@ -14966,11 +14966,11 @@
     "options": [
       {
         "id": "a",
-        "text": "comparou"
+        "text": "juntou"
       },
       {
         "id": "b",
-        "text": "juntou"
+        "text": "preferiu"
       },
       {
         "id": "c",
@@ -14982,8 +14982,8 @@
     "evidenceSpan": "você os igualou a nós",
     "feedbackCorrect": "A queixa é esta: o dono igualou quem trabalhou uma hora aos primeiros.",
     "feedbackWrong": {
-      "a": "O verbo da queixa não é comparar. Eles dizem que ele os igualou.",
-      "b": "O texto não diz que ele os juntou. Diz que os igualou."
+      "a": "O texto não diz que ele os juntou. Diz que os igualou.",
+      "b": "Não é \"preferiu\". O versículo diz \"igualou\"."
     },
     "hint": "Observe o verbo entre os últimos e o grupo dos primeiros.",
     "learningObjective": "Identificar o verbo que carrega a queixa de igualdade.",
@@ -15134,7 +15134,7 @@
       },
       {
         "id": "b",
-        "text": "O último ficou sem pagamento algum"
+        "text": "O último ficou fora do pagamento"
       },
       {
         "id": "c",
@@ -15519,12 +15519,12 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Um profeta já tinha anunciado um rei que chegaria montado em jumento."
+      "text": "Jesus chega perto de Jerusalém, em Betfagé, no monte das Oliveiras."
     },
     "options": [
       {
         "id": "a",
-        "text": "Discípulos sem ordem alguma"
+        "text": "Discípulos livres de ordem"
       },
       {
         "id": "b",
@@ -15532,7 +15532,7 @@
       },
       {
         "id": "c",
-        "text": "Cidade já sem dúvida"
+        "text": "Cidade já estava convencida"
       }
     ],
     "correctOptionId": "b",
@@ -15643,7 +15643,7 @@
       },
       {
         "id": "b",
-        "text": "Deixar a chegada sem qualquer testemunha"
+        "text": "Deixar a chegada oculta de todos"
       },
       {
         "id": "c",
@@ -16039,7 +16039,7 @@
       },
       {
         "id": "b",
-        "text": "Cidade sem pergunta"
+        "text": "Cidade já convencida"
       },
       {
         "id": "c",
@@ -16051,7 +16051,7 @@
     "evidenceSpan": "o seu Rei, humilde, montado em jumento",
     "feedbackCorrect": "Os dois textos anunciam o Rei humilde montado em jumento.",
     "feedbackWrong": {
-      "b": "A cidade faz pergunta em Mateus. A ponte é o Rei humilde do anúncio.",
+      "b": "A cidade pergunta quem é este. A ponte é o Rei humilde do anúncio.",
       "c": "Nenhum dos textos descreve exército. Os dois falam de um rei humilde."
     },
     "hint": "Compare a descrição do Rei nos dois textos.",
@@ -16249,7 +16249,7 @@
       },
       {
         "id": "c",
-        "text": "entendimento"
+        "text": "pensamento"
       }
     ],
     "correctOptionId": "a",
@@ -16258,7 +16258,7 @@
     "feedbackCorrect": "Jesus nomeia o coração antes da alma e do entendimento.",
     "feedbackWrong": {
       "b": "O texto não fala em corpo. A primeira parte é o coração.",
-      "c": "Entendimento vem no fim. A primeira parte é o coração."
+      "c": "Pensamento não abre o versículo; a primeira parte é o coração."
     },
     "hint": "Veja a primeira das três partes nomeadas.",
     "learningObjective": "Lembrar a primeira parte com que Jesus manda amar o Senhor.",
@@ -16284,7 +16284,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Um intérprete da Lei faz a pergunta para experimentar Jesus."
+      "text": "Em Jerusalém, os fariseus se reúnem depois de ver Jesus calar os saduceus."
     },
     "options": [
       {
@@ -16544,7 +16544,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cumprir só o sábado"
+        "text": "Cumprir o sábado da Lei"
       },
       {
         "id": "b",
@@ -16668,11 +16668,11 @@
       },
       {
         "id": "c",
-        "text": "Só o primeiro mandamento importa para a Lei"
+        "text": "Os dois mandamentos anulam a Lei e os Profetas"
       },
       {
         "id": "d",
-        "text": "Os dois mandamentos anulam a Lei e os Profetas"
+        "text": "O segundo mandamento fica fora da Lei"
       }
     ],
     "correctOptionId": "a",
@@ -16681,8 +16681,8 @@
     "feedbackCorrect": "A Lei e os Profetas dependem dos dois amores. Eles não os anulam.",
     "feedbackWrong": {
       "b": "O próximo é o segundo, semelhante ao primeiro, não um substituto.",
-      "c": "A Lei depende dos dois mandamentos, não só do primeiro.",
-      "d": "O texto não anula a Lei. Diz que ela depende desses dois."
+      "c": "O texto não anula a Lei. Diz que ela depende desses dois.",
+      "d": "A Lei depende dos dois mandamentos; o segundo não fica de fora."
     },
     "hint": "Leia de que os dois mandamentos são a base.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a Lei e os dois amores.",
@@ -16804,11 +16804,11 @@
       },
       {
         "id": "b",
-        "text": "Amor só no culto"
+        "text": "Amor fechado no culto"
       },
       {
         "id": "c",
-        "text": "Só regras sem amor"
+        "text": "Regras no lugar do amor"
       }
     ],
     "correctOptionId": "a",
@@ -16816,8 +16816,8 @@
     "evidenceSpan": "Destes dois mandamentos dependem toda a Lei e os Profetas.",
     "feedbackCorrect": "João mantém juntos o amor a Deus e o amor ao irmão.",
     "feedbackWrong": {
-      "b": "O amor não fica só no culto. Alcança a Deus e ao irmão.",
-      "c": "Os dois textos falam de amor, não de regras sem amor."
+      "b": "O amor não fica no culto. Alcança a Deus e ao irmão.",
+      "c": "Os dois textos falam de amor, não de regras no lugar dele."
     },
     "hint": "Veja a quem mais João manda amar.",
     "learningObjective": "Ligar os dois mandamentos ao amor a Deus e ao irmão.",
@@ -17014,7 +17014,7 @@
       },
       {
         "id": "c",
-        "text": "tributo"
+        "text": "sacrifício"
       }
     ],
     "correctOptionId": "a",
@@ -17023,7 +17023,7 @@
     "feedbackCorrect": "Eles dão o dízimo dessas ervas, e ainda assim negligenciam o mais importante.",
     "feedbackWrong": {
       "b": "O texto não fala em fruto. O que eles dão dessas ervas é o dízimo.",
-      "c": "O texto não fala em tributo. O que eles dão dessas ervas é o dízimo."
+      "c": "O texto não fala em sacrifício. O que eles dão dessas ervas é o dízimo."
     },
     "hint": "É o nome do que eles entregam das três ervas.",
     "learningObjective": "Lembrar o que eles entregam da hortelã, do endro e do cominho.",
@@ -17054,11 +17054,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Coar o mosquito"
+        "text": "Interior tão belo quanto fora"
       },
       {
         "id": "b",
-        "text": "Dízimo das ervas"
+        "text": "Ossos expostos do lado de fora"
       },
       {
         "id": "c",
@@ -17070,8 +17070,8 @@
     "evidenceSpan": "por fora, parecem realmente bonitos",
     "feedbackCorrect": "A imagem liga a beleza de fora à imundícia que o sepulcro esconde.",
     "feedbackWrong": {
-      "a": "O mosquito é outra imagem. Aqui Jesus fala do sepulcro caiado.",
-      "b": "O dízimo está em outro versículo. Aqui a imagem é o sepulcro."
+      "a": "Por dentro não está belo. O sepulcro esconde ossos e imundícia.",
+      "b": "Os ossos ficam por dentro, não expostos do lado de fora."
     },
     "hint": "Compare a imagem do sepulcro com o fato ao lado.",
     "learningObjective": "Ligar a imagem do sepulcro caiado ao contraste entre fora e dentro.",
@@ -17309,7 +17309,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Dízimo da hortelã"
+        "text": "Oferta no lugar da fé"
       },
       {
         "id": "b",
@@ -17317,7 +17317,7 @@
       },
       {
         "id": "c",
-        "text": "Andar com humildade"
+        "text": "Dízimo da hortelã"
       }
     ],
     "correctOptionId": "b",
@@ -17325,8 +17325,8 @@
     "evidenceSpan": "a justiça, a misericórdia e a fé",
     "feedbackCorrect": "Os dois textos põem justiça e misericórdia no centro do que Deus pede.",
     "feedbackWrong": {
-      "a": "Miqueias não fala de dízimo de hortelã. Fala do que o Senhor exige.",
-      "c": "Humildade está em Miqueias. O elo com Jesus é justiça e misericórdia."
+      "a": "A oferta não substitui a fé. O elo é justiça e misericórdia.",
+      "c": "Miqueias não fala de dízimo de hortelã. Fala do que o Senhor exige."
     },
     "hint": "Compare os preceitos que Jesus destaca com o que Miqueias pede.",
     "learningObjective": "Relacionar os preceitos de Mateus 23:23 ao que Miqueias diz que o Senhor exige.",
@@ -17520,11 +17520,11 @@
       },
       {
         "id": "b",
-        "text": "exterior"
+        "text": "meio"
       },
       {
         "id": "c",
-        "text": "fundo"
+        "text": "pé"
       }
     ],
     "correctOptionId": "a",
@@ -17532,8 +17532,8 @@
     "evidenceSpan": "Limpe primeiro o interior do copo",
     "feedbackCorrect": "Interior é o lado que Jesus manda limpar antes, para o outro ficar limpo.",
     "feedbackWrong": {
-      "b": "O exterior fica limpo depois. Jesus nomeia primeiro o outro lado.",
-      "c": "O texto não fala em fundo. Nomeia o lado que deve ser limpo antes."
+      "b": "O versículo não manda limpar o meio antes; o lado nomeado é outro.",
+      "c": "Não é \"pé\". O versículo diz \"interior\"."
     },
     "hint": "É o lado do copo que Jesus cita antes do outro.",
     "learningObjective": "Lembrar o termo que carrega a prioridade da limpeza.",
@@ -17564,7 +17564,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Homem observa o exterior"
+        "text": "Estatura decide a escolha"
       },
       {
         "id": "b",
@@ -17572,7 +17572,7 @@
       },
       {
         "id": "c",
-        "text": "Estatura decide a escolha"
+        "text": "Aparência basta ao Senhor"
       }
     ],
     "correctOptionId": "b",
@@ -17580,8 +17580,8 @@
     "evidenceSpan": "exteriormente aparentam ser justos",
     "feedbackCorrect": "Os dois textos voltam o olhar para dentro: o Senhor contempla o coração.",
     "feedbackWrong": {
-      "a": "O homem vê o exterior. A ponte é o Senhor contemplar o coração.",
-      "c": "A estatura é o critério que o Senhor recusa, não o elo com Mateus."
+      "a": "A estatura é o critério que o Senhor recusa, não o elo com Mateus.",
+      "c": "O Senhor não se contenta com a aparência. A ponte é o que ele vê por dentro."
     },
     "hint": "Olhe para quem contempla o íntimo, não para a estatura.",
     "learningObjective": "Ligar a aparência diante dos homens ao olhar do Senhor para o coração.",
@@ -17933,7 +17933,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Apenas repete Noé e não traz ordem nova"
+        "text": "Convida a deixar o dia e seguir a rotina"
       },
       {
         "id": "b",
@@ -17941,7 +17941,7 @@
       },
       {
         "id": "c",
-        "text": "Convida a deixar o dia e seguir a rotina"
+        "text": "Repete Noé e não traz ordem nova"
       },
       {
         "id": "d",
@@ -17953,8 +17953,8 @@
     "evidenceSpan": "fiquem vigilantes, pois vocês não sabem",
     "feedbackCorrect": "O portanto une as duas partes: não sabem o dia, por isso a ordem é vigiar.",
     "feedbackWrong": {
-      "a": "A comparação com Noé ficou para trás. Aqui a frase traz uma ordem.",
-      "c": "A rotina sem percepção é o perigo da comparação, não a ordem deste versículo.",
+      "a": "A rotina sem percepção é o perigo da comparação, não a ordem deste versículo.",
+      "c": "A comparação com Noé ficou para trás. Aqui a frase traz uma ordem.",
       "d": "O versículo não revela data. Diz que vocês não sabem em que dia."
     },
     "hint": "Ligue a ordem do início ao motivo que vem em seguida.",
@@ -18189,7 +18189,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O ladrão acusa Jesus de invadir casas"
+        "text": "A vigília fica com quem já viu o ladrão"
       },
       {
         "id": "b",
@@ -18197,11 +18197,11 @@
       },
       {
         "id": "c",
-        "text": "Sem a data, só resta esperar parado"
+        "text": "Na falta da data, resta esperar parado"
       },
       {
         "id": "d",
-        "text": "Vigiar cabe só a quem já sabe a hora"
+        "text": "O ladrão acusa Jesus de invadir casas"
       }
     ],
     "correctOptionId": "b",
@@ -18209,9 +18209,9 @@
     "evidenceSpan": "fiquem vigilantes, pois vocês não sabem",
     "feedbackCorrect": "Não saber o dia leva a vigiar. O ladrão ilustra a hora, sem acusar Jesus.",
     "feedbackWrong": {
-      "a": "O ladrão ilustra a hora desconhecida. Não é acusação contra Jesus.",
+      "a": "A ordem nasce de não saber o dia. O caso não é quem já viu o ladrão.",
       "c": "O portanto manda vigiar. Esperar parado contraria a ordem.",
-      "d": "A ordem nasce de não saber o dia, não de já conhecer a hora."
+      "d": "O ladrão ilustra a hora desconhecida. Não é acusação contra Jesus."
     },
     "hint": "Compare a ordem de vigiar com o exemplo de quem não sabe a hora.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre vigilância e a hora.",
@@ -18578,7 +18578,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "O Rei recebe como feito a ele o cuidado feito a um irmão pequenino."
+      "text": "Jesus conta aos discípulos sobre o juízo final, no monte das Oliveiras."
     },
     "options": [
       {
@@ -18587,7 +18587,7 @@
       },
       {
         "id": "b",
-        "text": "O reino sem nenhum cuidado"
+        "text": "O reino longe do cuidado"
       },
       {
         "id": "c",
@@ -18958,7 +18958,7 @@
       },
       {
         "id": "b",
-        "text": "O reino surgiu só depois dessas ações"
+        "text": "O reino surgiu depois dessas ações"
       },
       {
         "id": "c",
@@ -18966,7 +18966,7 @@
       },
       {
         "id": "d",
-        "text": "Pena basta, sem comida, roupa ou visita"
+        "text": "Pena basta no lugar da comida e da visita"
       }
     ],
     "correctOptionId": "c",
@@ -18976,7 +18976,7 @@
     "feedbackWrong": {
       "a": "A pergunta quando te vimos mostra surpresa, não um cálculo prévio.",
       "b": "O reino já estava preparado desde a fundação do mundo.",
-      "d": "O Rei lista comida, bebida, roupa e visita, não pena no lugar do gesto."
+      "d": "O Rei lista comida, bebida, roupa e visita, não a pena no lugar do gesto."
     },
     "hint": "Compare cada leitura com o que o Rei responde no fim.",
     "learningObjective": "Escolher a leitura em que o cuidado ao pequenino alcança o Rei.",
@@ -19094,7 +19094,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Visita só por obrigação"
+        "text": "Visita por mera obrigação"
       },
       {
         "id": "b",
@@ -19110,7 +19110,7 @@
     "evidenceSpan": "a mim o fizestes",
     "feedbackCorrect": "Nos dois textos, o cuidado ao necessitado chega ao Senhor.",
     "feedbackWrong": {
-      "a": "Nenhum dos textos reduz o cuidado a obrigação vazia.",
+      "a": "Nenhum dos textos reduz o cuidado a uma obrigação vazia.",
       "b": "O reino já estava preparado. O elo é o cuidado que chega ao Senhor."
     },
     "hint": "Veja a quem a bondade ao pobre é dirigida.",
@@ -19348,11 +19348,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga ao monte"
+        "text": "Derramado em favor de um"
       },
       {
         "id": "b",
-        "text": "Mão no prato"
+        "text": "Sangue da antiga aliança"
       },
       {
         "id": "c",
@@ -19364,8 +19364,8 @@
     "evidenceSpan": "o sangue da nova aliança",
     "feedbackCorrect": "Na mesa, o cálice é nomeado: sangue da nova aliança.",
     "feedbackWrong": {
-      "a": "O monte vem depois do hino. O versículo fala do sangue.",
-      "b": "A mão no prato é a traição. Aqui Jesus fala do cálice."
+      "a": "O sangue é em favor de muitos, não de uma pessoa.",
+      "b": "O texto fala da nova aliança, não da antiga."
     },
     "hint": "Compare o cálice com o fato apresentado ao lado.",
     "learningObjective": "Ligar Mateus 26:28 ao fato de Jesus falar do próprio sangue na mesa.",
@@ -19467,7 +19467,7 @@
       },
       {
         "id": "b",
-        "text": "Pôr fim à ceia sem mencionar perdão"
+        "text": "Pôr fim à ceia e calar o perdão"
       },
       {
         "id": "c",
@@ -19475,7 +19475,7 @@
       },
       {
         "id": "d",
-        "text": "Guardar o cálice só para os doze"
+        "text": "Guardar o cálice para os doze"
       }
     ],
     "correctOptionId": "c",
@@ -19719,7 +19719,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Derramamento sem nenhum fim de perdão"
+        "text": "Derramamento alheio ao perdão"
       },
       {
         "id": "b",
@@ -19727,7 +19727,7 @@
       },
       {
         "id": "c",
-        "text": "Despedida da ceia, sem corpo e sem sangue"
+        "text": "Despedida da ceia, fora do corpo e do sangue"
       },
       {
         "id": "d",
@@ -19741,7 +19741,7 @@
     "feedbackWrong": {
       "a": "O versículo declara um fim: a remissão dos pecados.",
       "b": "O alcance não para nos doze: o sangue é em favor de muitos.",
-      "c": "Jesus nomeia corpo e sangue. A ceia não fica só numa despedida."
+      "c": "Jesus nomeia corpo e sangue. A ceia não fica numa despedida."
     },
     "hint": "Una o nome do cálice ao fecho do versículo.",
     "learningObjective": "Escolher a leitura do cálice que Mateus 26:28 sustenta.",
@@ -19857,11 +19857,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só memória da noite"
+        "text": "Vinho comum na mesa"
       },
       {
         "id": "b",
-        "text": "Ceia sem entrega"
+        "text": "Ceia de mera despedida"
       },
       {
         "id": "c",
@@ -19873,7 +19873,7 @@
     "evidenceSpan": "isto é o meu corpo",
     "feedbackCorrect": "Nos dois textos, Jesus toma o pão e diz que ele é o seu corpo, dado.",
     "feedbackWrong": {
-      "a": "A memória aparece em Paulo. O elo com Mateus é o pão como corpo.",
+      "a": "O vinho é o cálice seguinte. O elo aqui é o pão como corpo.",
       "b": "Os dois textos falam de entrega: o pão é o corpo."
     },
     "hint": "Veja o que os dois textos dizem do pão partido.",
@@ -20111,7 +20111,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Elias vem salvá-lo"
+        "text": "O último grito chama por Elias"
       },
       {
         "id": "b",
@@ -20119,7 +20119,7 @@
       },
       {
         "id": "c",
-        "text": "Trevas cobrem o véu"
+        "text": "O véu do templo rasga no grito"
       }
     ],
     "correctOptionId": "b",
@@ -20127,8 +20127,8 @@
     "evidenceSpan": "entregou o espírito",
     "feedbackCorrect": "Jesus não é salvo por Elias. Ele mesmo entrega o espírito.",
     "feedbackWrong": {
-      "a": "Os outros querem ver se Elias vem, mas o texto não diz que ele vem.",
-      "c": "As trevas estão na cena, mas não rompem o véu neste versículo."
+      "a": "Esse grito entrega o espírito. Quem fala de Elias são os outros, antes.",
+      "c": "O véu se rasga no versículo seguinte. Aqui Jesus entrega o espírito."
     },
     "hint": "Veja a ação de Jesus no fim do versículo.",
     "learningObjective": "Ligar a entrega do espírito ao fato de que Elias não salva Jesus.",
@@ -20318,7 +20318,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rompeu"
+        "text": "firmou"
       },
       {
         "id": "b",
@@ -20326,7 +20326,7 @@
       },
       {
         "id": "c",
-        "text": "partiu"
+        "text": "fechou"
       }
     ],
     "correctOptionId": "b",
@@ -20334,8 +20334,8 @@
     "evidenceSpan": "o véu do santuário se rasgou",
     "feedbackCorrect": "O véu do santuário se rasga em duas partes, de alto a baixo.",
     "feedbackWrong": {
-      "a": "Rompeu não aparece. O verbo do véu vem logo antes das duas partes.",
-      "c": "Partiu não aparece no versículo. O verbo do véu é outro."
+      "a": "Firmou não está no versículo. O véu não se firmou; o verbo é outro.",
+      "c": "Fechou inverteria o que o véu fez. O verbo do texto é outro."
     },
     "hint": "Observe o verbo do véu antes das duas partes.",
     "learningObjective": "Lembrar o verbo que descreve o que ocorre ao véu.",
@@ -20574,7 +20574,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sopro"
+        "text": "corpo"
       },
       {
         "id": "b",
@@ -20582,7 +20582,7 @@
       },
       {
         "id": "c",
-        "text": "corpo"
+        "text": "clamor"
       }
     ],
     "correctOptionId": "b",
@@ -20590,8 +20590,8 @@
     "evidenceSpan": "entregou o espírito",
     "feedbackCorrect": "Jesus entrega o espírito com um grito de grande voz.",
     "feedbackWrong": {
-      "a": "Sopro não está na frase. Veja o substantivo depois de entregou o.",
-      "c": "O versículo não diz que Jesus entregou o corpo. A palavra é outra."
+      "a": "O versículo não diz que Jesus entregou o corpo. A palavra é outra.",
+      "c": "Clamor não está na frase. Veja o substantivo depois de entregou o."
     },
     "hint": "A palavra fica no fim, depois do verbo entregar.",
     "learningObjective": "Lembrar o termo que nomeia o que Jesus entrega na morte.",
@@ -20871,7 +20871,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Jesus já não está no sepulcro, e o anjo mostra o lugar onde ele estava."
+      "text": "No primeiro dia da semana, Maria Madalena e a outra Maria vão ao túmulo cedo."
     },
     "options": [
       {
@@ -21636,7 +21636,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Chamados à beira do mar, eles deixam as redes na hora e vão com Jesus."
+      "text": "Pedro e André estão trabalhando como pescadores quando Jesus lhes fala."
     },
     "options": [
       {
@@ -22180,7 +22180,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Os magos vieram só para avisar o palácio"
+        "text": "Os magos vieram para avisar Herodes"
       },
       {
         "id": "b",
@@ -22200,7 +22200,7 @@
     "evidenceSpan": "alarmou-se, e toda a Jerusalém também ficou agitada",
     "feedbackCorrect": "Os magos vieram adorar. Herodes, ao ouvir, se alarma, e a cidade se agita.",
     "feedbackWrong": {
-      "a": "Eles declaram que vieram adorar, não que vieram só avisar o palácio.",
+      "a": "Eles declaram que vieram adorar, não que vieram avisar Herodes.",
       "b": "O júbilo é a reação dos magos à estrela. Herodes se alarmou.",
       "c": "Não há combinação. A notícia alarma Herodes e agita a cidade."
     },
@@ -22664,11 +22664,11 @@
       },
       {
         "id": "b",
-        "text": "A chuva só aos justos"
+        "text": "A chuva negada aos injustos"
       },
       {
         "id": "c",
-        "text": "O sol só aos bons"
+        "text": "O sol recusado aos maus"
       }
     ],
     "correctOptionId": "a",
@@ -22676,8 +22676,8 @@
     "evidenceSpan": "faz nascer o seu sol sobre maus e bons",
     "feedbackCorrect": "O sol nasce sobre maus e bons, e a chuva cai sobre justos e injustos.",
     "feedbackWrong": {
-      "b": "A chuva cai sobre justos e injustos, não só sobre os justos.",
-      "c": "O sol nasce sobre maus e bons, não só sobre os bons."
+      "b": "A chuva cai sobre justos e injustos, não é negada aos injustos.",
+      "c": "O sol nasce sobre maus e bons, não se recusa aos maus."
     },
     "hint": "Veja sobre quem o Pai faz nascer o sol.",
     "learningObjective": "Ligar Mateus 5:45 ao cuidado do Pai com todos.",
@@ -23204,11 +23204,11 @@
       },
       {
         "id": "b",
-        "text": "Sol e chuva ficam só com os justos"
+        "text": "Vale quando o outro ama de volta"
       },
       {
         "id": "c",
-        "text": "Só vale quando o outro ama de volta"
+        "text": "Sol e chuva ficam com os justos"
       },
       {
         "id": "d",
@@ -23220,8 +23220,8 @@
     "evidenceSpan": "Para que vocês se tornem filhos do seu Pai",
     "feedbackCorrect": "Amar o inimigo existe para os discípulos se tornarem filhos do Pai.",
     "feedbackWrong": {
-      "b": "O Pai faz o sol nascer sobre maus e bons, e a chuva sobre justos e injustos.",
-      "c": "Se o amor depende de troca, fica igual ao dos publicanos, sem recompensa.",
+      "b": "Se o amor depende de troca, fica igual ao dos publicanos.",
+      "c": "O Pai faz o sol nascer sobre maus e bons, e a chuva sobre justos e injustos.",
       "d": "Saudar só os irmãos é o que Jesus pergunta se faz alguma diferença."
     },
     "hint": "Leia o para que, logo depois da ordem de amar.",
@@ -23340,7 +23340,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A cura do criado"
+        "text": "Sacrifício acima da misericórdia"
       },
       {
         "id": "b",
@@ -23348,7 +23348,7 @@
       },
       {
         "id": "c",
-        "text": "A casa na areia"
+        "text": "Chamado reservado aos justos"
       }
     ],
     "correctOptionId": "b",
@@ -23356,8 +23356,8 @@
     "evidenceSpan": "Quero misericórdia e não sacrifícios",
     "feedbackCorrect": "Jesus retoma Oséias: o que Deus deseja é misericórdia, não sacrifício.",
     "feedbackWrong": {
-      "a": "A cura do criado é a cena do centurião. Aqui a ponte é outra.",
-      "c": "A areia é a casa de quem não pratica. Oséias fala de outra coisa."
+      "a": "Os dois textos põem a misericórdia acima do sacrifício, não o contrário.",
+      "c": "Jesus não reserva o chamado aos justos. Ele chama os pecadores."
     },
     "hint": "Compare o que os dois textos preferem ao rito.",
     "learningObjective": "Ligar o que Jesus diz querer em Mateus 9:13 à frase de Oséias.",
@@ -23674,7 +23674,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Quem faz a vontade do Pai celeste entra na família de Jesus."
+      "text": "Jesus ensina numa casa quando sua mãe e seus irmãos chegam do lado de fora."
     },
     "options": [
       {
@@ -23683,7 +23683,7 @@
       },
       {
         "id": "b",
-        "text": "Parentesco apenas de sangue"
+        "text": "Parentesco vindo do sangue"
       },
       {
         "id": "c",
@@ -24316,11 +24316,11 @@
       },
       {
         "id": "b",
-        "text": "armadilha"
+        "text": "caminho"
       },
       {
         "id": "c",
-        "text": "dívida"
+        "text": "poço"
       }
     ],
     "correctOptionId": "a",
@@ -24328,8 +24328,8 @@
     "evidenceSpan": "semelhante a um tesouro oculto no campo",
     "feedbackCorrect": "O reino dos céus é comparado a um tesouro oculto no campo.",
     "feedbackWrong": {
-      "b": "Não há armadilha no versículo. O que está oculto é outro.",
-      "c": "O texto não fala em dívida. A comparação é outro nome."
+      "b": "Não é \"caminho\". O versículo diz \"tesouro\".",
+      "c": "Não é \"poço\". O versículo diz \"tesouro\"."
     },
     "hint": "Veja a comparação logo no início.",
     "learningObjective": "Lembrar a imagem com que Jesus compara o reino dos céus.",
@@ -24360,7 +24360,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Valor acima dos pardais"
+        "text": "Jugo pesado sobre a alma"
       },
       {
         "id": "b",
@@ -24368,7 +24368,7 @@
       },
       {
         "id": "c",
-        "text": "Família só de sangue"
+        "text": "Caminho novo, longe do antigo"
       }
     ],
     "correctOptionId": "b",
@@ -24376,8 +24376,8 @@
     "evidenceSpan": "descanso para a alma de vocês",
     "feedbackCorrect": "Jeremias já falava de descanso para a alma. Jesus oferece esse descanso.",
     "feedbackWrong": {
-      "a": "O valor acima dos pardais é Mateus 10, não o elo com Jeremias.",
-      "c": "A família de sangue não é o tema destes dois textos."
+      "a": "Não é \"Jugo pesado sobre a alma\". O versículo diz \"Descanso para a alma\".",
+      "c": "Não é \"Caminho novo, longe do antigo\". O versículo diz \"Descanso para a alma\"."
     },
     "hint": "Compare o convite de Jesus com a promessa do profeta.",
     "learningObjective": "Ligar o descanso prometido por Jesus à palavra de Jeremias.",
@@ -24656,11 +24656,11 @@
       },
       {
         "id": "b",
-        "text": "salário"
+        "text": "trono"
       },
       {
         "id": "c",
-        "text": "prêmio"
+        "text": "salário"
       }
     ],
     "correctOptionId": "a",
@@ -24668,8 +24668,8 @@
     "evidenceSpan": "terá um tesouro no céu",
     "feedbackCorrect": "Jesus liga a venda dos bens a um tesouro no céu.",
     "feedbackWrong": {
-      "b": "Salário aparece na vinha. Aqui Jesus fala de outro bem no céu.",
-      "c": "O texto não fala em prêmio. O que fica no céu tem outro nome."
+      "b": "O texto não fala em trono. O que fica no céu tem outro nome.",
+      "c": "Salário aparece na vinha. Aqui Jesus fala de outro bem no céu."
     },
     "hint": "Olhe o que Jesus promete no céu, depois da venda.",
     "learningObjective": "Lembrar o que Jesus associa ao céu no chamado ao jovem.",
@@ -24695,7 +24695,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Os primeiros pensaram que receberiam mais, porém cada um recebeu um denário."
+      "text": "Ao fim do dia, o dono da vinha manda pagar os trabalhadores."
     },
     "options": [
       {
@@ -25252,7 +25252,7 @@
       },
       {
         "id": "d",
-        "text": "Ela nasceu só do raciocínio de Pedro"
+        "text": "Ela nasceu do raciocínio de Pedro"
       }
     ],
     "correctOptionId": "c",
@@ -25262,7 +25262,7 @@
     "feedbackWrong": {
       "a": "As tendas surgem no monte, no capítulo seguinte, não nesta fala.",
       "b": "O povo citou Batista, Elias e profetas. Pedro confessa outra coisa.",
-      "d": "Jesus nega essa leitura. Não foi carne e sangue, foi o Pai."
+      "d": "Jesus nega essa leitura. A origem foi o Pai, não carne e sangue."
     },
     "hint": "Veja a causa que Jesus dá para a bem-aventurança.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a origem da confissão.",
@@ -25590,7 +25590,7 @@
       },
       {
         "id": "c",
-        "text": "Soltaram os animais e voltaram sem eles"
+        "text": "Soltaram os animais e voltaram à aldeia"
       },
       {
         "id": "d",
@@ -26011,7 +26011,7 @@
     "options": [
       {
         "id": "a",
-        "text": "oposto"
+        "text": "posterior"
       },
       {
         "id": "b",
@@ -26027,7 +26027,7 @@
     "evidenceSpan": "semelhante ao primeiro",
     "feedbackCorrect": "O amor ao próximo é o segundo e é semelhante ao primeiro, não o seu oposto.",
     "feedbackWrong": {
-      "a": "Oposto inverteria a relação. O versículo diz que o segundo é semelhante ao primeiro.",
+      "a": "Posterior mudaria a ordem. O versículo diz que o segundo é semelhante ao primeiro.",
       "b": "O texto não opõe os dois. Diz que o segundo é semelhante ao primeiro."
     },
     "hint": "Leia o adjetivo que compara o segundo ao primeiro.",
@@ -26059,7 +26059,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Vinda sem data marcada"
+        "text": "Oferta no lugar do amor"
       },
       {
         "id": "b",
@@ -26067,7 +26067,7 @@
       },
       {
         "id": "c",
-        "text": "Limpeza só por fora"
+        "text": "Amar o Senhor pela metade"
       }
     ],
     "correctOptionId": "b",
@@ -26075,8 +26075,8 @@
     "evidenceSpan": "Amarás o Senhor, teu Deus, de todo o teu coração",
     "feedbackCorrect": "Os dois textos pedem amor ao Senhor com a pessoa inteira.",
     "feedbackWrong": {
-      "a": "A data da vinda é outro ensino. Aqui a ponte é o amor ao Senhor.",
-      "c": "A limpeza do copo é outro discurso. Aqui os dois textos falam de amor."
+      "a": "A oferta não entra nestes dois textos. Os dois pedem amor ao Senhor.",
+      "c": "O amor pedido não é pela metade. Os dois textos pedem o Senhor por inteiro."
     },
     "hint": "Compare o que cada texto pede em relação ao Senhor.",
     "learningObjective": "Relacionar o primeiro mandamento com Deuteronômio 6:5.",
@@ -26735,7 +26735,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Na ceia, Jesus entrega seu sangue como sangue da nova aliança, em favor de muitos."
+      "text": "Na noite da Páscoa, Jesus está à mesa com os doze em Jerusalém."
     },
     "options": [
       {
@@ -27279,7 +27279,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Zombaria sem temor de verdade"
+        "text": "Zombaria disfarçada de confissão"
       },
       {
         "id": "b",
@@ -27299,7 +27299,7 @@
     "evidenceSpan": "Verdadeiramente, este era o Filho de Deus",
     "feedbackCorrect": "O temor e a frase final mostram confissão, não zombaria.",
     "feedbackWrong": {
-      "a": "O texto fala em grande temor. A frase não soa como zombaria.",
+      "a": "O texto fala em grande temor. A frase reconhece o Filho de Deus.",
       "b": "Quem fala de Elias são outros, antes. Aqui a fala é outra.",
       "c": "Nada aqui diz que o corpo foi levado. Eles falam de quem Jesus era."
     },
@@ -27423,11 +27423,11 @@
       },
       {
         "id": "b",
-        "text": "Corpo retirado na noite"
+        "text": "As mulheres tiraram o corpo dele"
       },
       {
         "id": "c",
-        "text": "Temor apenas dos guardas"
+        "text": "Jesus segue deitado no sepulcro"
       }
     ],
     "correctOptionId": "a",
@@ -27435,8 +27435,8 @@
     "evidenceSpan": "pois já ressuscitou",
     "feedbackCorrect": "Lucas traz o mesmo anúncio: ele não está ali, mas ressuscitou.",
     "feedbackWrong": {
-      "b": "Nenhum dos dois fala em corpo levado. Os dois anunciam a ressurreição.",
-      "c": "O temor dos guardas é outra cena. A ponte é o anúncio do sepulcro."
+      "b": "Nenhum dos dois diz que as mulheres tiraram o corpo.",
+      "c": "Os dois textos dizem que ele não está ali, pois ressuscitou."
     },
     "hint": "Compare o anúncio feito junto ao sepulcro.",
     "learningObjective": "Ligar o anúncio do sepulcro vazio em Mateus e em Lucas.",

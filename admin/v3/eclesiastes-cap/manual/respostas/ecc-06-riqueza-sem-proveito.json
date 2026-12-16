@@ -260,7 +260,7 @@
       "options": [
         { "id": "a", "text": "Alimenta a boca, mas o apetite não se farta" },
         { "id": "b", "text": "O trabalho acaba com todo desejo" },
-        { "id": "c", "text": "O apetite se satisfaz só com riqueza" },
+        { "id": "c", "text": "O apetite farta a boca do homem" },
         { "id": "d", "text": "A boca não precisa de trabalho algum" }
       ],
       "correctOptionId": "a",
@@ -268,7 +268,7 @@
       "feedbackCorrect": "O contraste: trabalho para a boca, apetite sem satisfação.",
       "feedbackWrong": {
         "b": "O texto diz que o apetite nunca se satisfaz.",
-        "c": "A satisfação não vem automática da riqueza.",
+        "c": "6:7 diz que o trabalho vai à boca e o apetite não se farta.",
         "d": "O trabalho é para a boca."
       },
       "hint": "Note o apetite que o trabalho da boca não farta.",
@@ -299,16 +299,16 @@
       "question": "Em Eclesiastes 6:7, que expressão marca o contraste com o trabalho da boca?",
       "verseRef": "Eclesiastes 6:7",
       "options": [
-        { "id": "a", "text": "entretanto" },
-        { "id": "b", "text": "embora" },
+        { "id": "a", "text": "portanto" },
+        { "id": "b", "text": "ainda" },
         { "id": "c", "text": "no entanto" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "no entanto, nunca se satisfaz o seu apetite",
       "feedbackCorrect": "\"No entanto\" carrega o contraste: o apetite não se farta.",
       "feedbackWrong": {
-        "a": "O texto usa \"no entanto\", e não \"entretanto\".",
-        "b": "O texto não usa \"embora\" neste ponto."
+        "a": "Não é \"portanto\". O versículo diz \"no entanto\".",
+        "b": "Não é \"ainda\". O versículo diz \"no entanto\"."
       },
       "hint": "Veja a expressão antes de \"nunca se satisfaz\".",
       "learningObjective": "Lembrar o marcador de contraste do apetite.",
@@ -323,15 +323,15 @@
       "passageB": { "ref": "1 Timóteo 6:6–8" },
       "options": [
         { "id": "a", "text": "Contentamento com o suficiente" },
-        { "id": "b", "text": "Vaguear sem qualquer freio" },
-        { "id": "c", "text": "Acumular sem jamais olhar" }
+        { "id": "b", "text": "O vaguear da alma vale mais" },
+        { "id": "c", "text": "Acumular bens farta o apetite" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Melhor é a vista dos olhos do que o vaguear da alma",
       "feedbackCorrect": "Os dois textos valorizam contentar-se com o que se tem.",
       "feedbackWrong": {
-        "b": "Eclesiastes prefere a vista ao vaguear.",
-        "c": "O ponto é receber o que os olhos veem."
+        "b": "6:9 diz que a vista dos olhos é melhor que o vaguear da alma.",
+        "c": "6:7 diz que o apetite não se satisfaz, embora o trabalho vá à boca."
       },
       "hint": "Compare a vista dos olhos com o contentamento.",
       "learningObjective": "Ligar a vista dos olhos ao contentamento.",
@@ -380,7 +380,7 @@
         { "id": "a", "text": "Ter sem saborear é vaidade; o desejo não se farta" },
         { "id": "b", "text": "Mais trabalho sempre satisfaz o apetite" },
         { "id": "c", "text": "Vaguear da alma é melhor que a vista" },
-        { "id": "d", "text": "Riqueza sem usufruto ainda é plena alegria" }
+        { "id": "d", "text": "Ter bens e não usufruir alegra" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nunca se satisfaz o seu apetite",
@@ -388,7 +388,7 @@
       "feedbackWrong": {
         "b": "6:7 diz que o apetite nunca se satisfaz.",
         "c": "6:9 prefere a vista dos olhos.",
-        "d": "6:2 chama isso de aflição."
+        "d": "6:2 chama de grave aflição ter bens e não poder desfrutar."
       },
       "hint": "Una 6:2, 6:7 e 6:9.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -419,15 +419,15 @@
       "verseRef": "Eclesiastes 6:2",
       "options": [
         { "id": "a", "text": "usufruir" },
-        { "id": "b", "text": "acumular" },
-        { "id": "c", "text": "vender" }
+        { "id": "b", "text": "repartir" },
+        { "id": "c", "text": "cuidar" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o poder para usufruir disso",
       "feedbackCorrect": "Usufruir é o termo do poder de saborear o que se tem.",
       "feedbackWrong": {
-        "b": "Ele já acumula; falta usufruir.",
-        "c": "O texto não fala de vender."
+        "b": "Não é \"repartir\". O versículo diz \"usufruir\".",
+        "c": "Não é \"cuidar\". O versículo diz \"usufruir\"."
       },
       "hint": "Repare no verbo do poder que Deus recusa.",
       "learningObjective": "Lembrar o termo central do saborear.",

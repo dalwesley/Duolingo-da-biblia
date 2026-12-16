@@ -281,7 +281,7 @@
         },
         {
           "id": "b",
-          "text": "Passam a culpa aos amigos"
+          "text": "Deixam a ferida aberta"
         },
         {
           "id": "c",
@@ -289,7 +289,7 @@
         },
         {
           "id": "d",
-          "text": "Só castigam sem alívio"
+          "text": "Ferem de novo"
         }
       ],
       "correctOptionId": "c",
@@ -298,8 +298,8 @@
       "feedbackCorrect": "Elifaz diz que Deus fere e também cura.",
       "feedbackWrong": {
         "a": "O texto fala de curar.",
-        "b": "Não há transferência de culpa aqui.",
-        "d": "Há enfaixar e curar."
+        "b": "Não é \"Deixam a ferida aberta\". O versículo diz \"Curam\".",
+        "d": "Não é \"Ferem de novo\". O versículo diz \"Curam\"."
       },
       "hint": "Repare na ação das mãos depois da ferida.",
       "learningObjective": "Observar ferida e cura em Elifaz.",
@@ -410,7 +410,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Jó confia em Deus mesmo sob ameaça de morte."
+        "text": "Jó fala aos amigos do seu desejo de defender o seu caso diante do Todo-Poderoso."
       },
       "options": [
         {
@@ -423,7 +423,7 @@
         },
         {
           "id": "c",
-          "text": "Fé só com respostas"
+          "text": "Fé quando Deus explica"
         }
       ],
       "correctOptionId": "a",
@@ -432,7 +432,7 @@
       "feedbackCorrect": "A Travessia fecha o ciclo com a confiança de Jó.",
       "feedbackWrong": {
         "b": "Ele espera e defende os caminhos.",
-        "c": "Ele espera sem todas as respostas."
+        "c": "Jó 13:15 espera nele ainda que o mate, e ainda assim defende os seus caminhos."
       },
       "hint": "Veja o que permanece diante da morte.",
       "learningObjective": "Ligar o versículo à confiança de Jó.",
@@ -614,15 +614,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a defesa importa; a esperança some"
-        },
-        {
-          "id": "b",
           "text": "Jó desiste de Deus e dos caminhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Esperar em Deus exclui qualquer defesa"
+        },
+        {
+          "id": "c",
+          "text": "A defesa importa, e a esperança se apaga"
         },
         {
           "id": "d",
@@ -634,9 +634,9 @@
       "evidenceSpan": "porém, defenderei os meus caminhos diante dele",
       "feedbackCorrect": "O \"porém\" une confiança e defesa no mesmo fôlego.",
       "feedbackWrong": {
-        "a": "A esperança vem primeiro.",
-        "b": "Ele espera nele.",
-        "c": "Ele defende depois de esperar."
+        "a": "Ele espera nele.",
+        "b": "Ele defende depois de esperar.",
+        "c": "Jó 13:15 junta as duas coisas: ainda que me mate, esperarei nele, e defenderei os caminhos."
       },
       "hint": "Veja o que segue \"esperarei nele\".",
       "learningObjective": "Compreender esperança e defesa juntas.",
@@ -955,11 +955,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os amigos nunca erram ao explicar a dor"
+          "text": "Jó abandona toda esperança em Deus"
         },
         {
           "id": "b",
-          "text": "Só a tradição dos pais basta sem diálogo com Deus"
+          "text": "Os amigos acertam ao explicar a dor"
         },
         {
           "id": "c",
@@ -967,7 +967,7 @@
         },
         {
           "id": "d",
-          "text": "Jó abandona toda esperança em Deus"
+          "text": "A tradição dos pais basta, e o diálogo com Deus sobra"
         }
       ],
       "correctOptionId": "c",
@@ -975,9 +975,9 @@
       "evidenceSpan": "acaso já pereceu algum inocente?",
       "feedbackCorrect": "Da regra de Elifaz à esperança de Jó: acompanhar a dor é outra coisa.",
       "feedbackWrong": {
-        "a": "O Senhor depois corrige os amigos.",
-        "b": "Jó quer falar com Deus.",
-        "d": "Em 13:15 ele espera nele."
+        "a": "Em 13:15 ele espera nele.",
+        "b": "Jó 13:15 espera em Deus e defende os caminhos; a explicação dos amigos não fecha a causa.",
+        "d": "Jó 13:15 espera em Deus e leva a causa diante dele, não para na tradição dos pais."
       },
       "hint": "Compare a acusação com 13:15.",
       "learningObjective": "Escolher a leitura da Travessia.",
@@ -1048,7 +1048,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ouro"
+          "text": "pedra"
         },
         {
           "id": "b",
@@ -1064,8 +1064,8 @@
       "evidenceSpan": "me formaste como barro",
       "feedbackCorrect": "Barro: a mesma mão que forma agora parece destruir.",
       "feedbackWrong": {
-        "a": "Não é ouro.",
-        "b": "Não é ferro."
+        "a": "Jó 10:9 compara a formação ao barro.",
+        "b": "Jó 10:9 diz: lembra-te de que me formaste como barro."
       },
       "hint": "Matéria do oleiro.",
       "learningObjective": "Lembrar a imagem do barro.",
@@ -1096,11 +1096,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Louvor sem Deus"
+          "text": "Louvor ao ídolo da casa"
         },
         {
           "id": "b",
-          "text": "Fé só com fartura"
+          "text": "Fé quando a mesa está cheia"
         },
         {
           "id": "c",
@@ -1112,8 +1112,8 @@
       "evidenceSpan": "ainda assim esperarei nele",
       "feedbackCorrect": "Confiança sem alívio visível: Jó e Habacuque.",
       "feedbackWrong": {
-        "a": "O louvor é a Deus.",
-        "b": "Os dois falam de fé na falta."
+        "a": "Habacuque 3:18 exulta no Deus da salvação, e Jó 13:15 espera nele.",
+        "b": "Habacuque 3:17–18 se alegra no Senhor quando a colheita falta; Jó 13:15 espera nele."
       },
       "hint": "Compare a confiança sem circunstância.",
       "learningObjective": "Ligar Jó a Habacuque.",

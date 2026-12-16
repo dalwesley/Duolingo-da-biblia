@@ -370,7 +370,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "A lista parte de Abraão, atravessa as gerações e chega ao rei Davi."
+        "text": "O evangelista Mateus abre o primeiro livro do Novo Testamento."
       },
       "options": [
         {
@@ -379,11 +379,11 @@
         },
         {
           "id": "b",
-          "text": "Um rei sem antepassados"
+          "text": "O título ignora os pais"
         },
         {
           "id": "c",
-          "text": "Só o filho de Salomão"
+          "text": "Filho direto de Salomão"
         }
       ],
       "correctOptionId": "a",
@@ -391,7 +391,7 @@
       "evidenceSpan": "filho de Davi e filho de Abraão",
       "feedbackCorrect": "Jesus é filho de Davi e de Abraão, os dois extremos da lista.",
       "feedbackWrong": {
-        "b": "O título nomeia dois pais; Jesus não surge sem família.",
+        "b": "O título nomeia dois pais; Jesus não surge fora da família.",
         "c": "Salomão vem depois; o título liga Jesus a Davi e a Abraão."
       },
       "hint": "Veja os dois pais nomeados no título.",
@@ -586,7 +586,7 @@
         },
         {
           "id": "b",
-          "text": "Jessé"
+          "text": "Boaz"
         },
         {
           "id": "c",
@@ -598,7 +598,7 @@
       "evidenceSpan": "da mulher de Urias",
       "feedbackCorrect": "O texto liga Salomão à mulher de Urias.",
       "feedbackWrong": {
-        "b": "Jessé é pai de Davi, não o nome no fim do versículo.",
+        "b": "Boaz está com Rute, antes deste versículo; o nome no fim é outro.",
         "c": "Obede vem antes de Jessé; o último nome é outro."
       },
       "hint": "Leia o último nome do versículo.",
@@ -750,7 +750,7 @@
         },
         {
           "id": "b",
-          "text": "A lista omite as mulheres e guarda só os pais."
+          "text": "A lista omite as mulheres e cita os patriarcas."
         },
         {
           "id": "c",
@@ -767,7 +767,7 @@
       "feedbackCorrect": "O trecho nomeia Raabe, Rute e a mulher de Urias na família do rei.",
       "feedbackWrong": {
         "a": "Rute está com Obede, e Raabe com Boaz, não com Davi nem Salomão.",
-        "b": "Esses nomes estão na lista; o texto não os deixa de fora.",
+        "b": "Tamar, Raabe, Rute e a mulher de Urias estão na própria lista.",
         "c": "Quem gera Davi é Jessé; a mulher de Urias é ligada a Salomão."
       },
       "hint": "Confira quais mulheres o trecho nomeia.",
@@ -838,7 +838,7 @@
       "options": [
         {
           "id": "a",
-          "text": "promessa"
+          "text": "profecia"
         },
         {
           "id": "b",
@@ -846,7 +846,7 @@
         },
         {
           "id": "c",
-          "text": "história"
+          "text": "memória"
         }
       ],
       "correctOptionId": "b",
@@ -854,8 +854,8 @@
       "evidenceSpan": "Livro da genealogia de Jesus Cristo",
       "feedbackCorrect": "A primeira linha chama essa lista de genealogia de Jesus Cristo.",
       "feedbackWrong": {
-        "a": "A palavra do versículo não é promessa.",
-        "c": "História caberia na frase, mas não é a palavra escrita."
+        "a": "Não é \"profecia\". O versículo diz \"genealogia\".",
+        "c": "A palavra do versículo não é memória."
       },
       "hint": "Leia a palavra que dá nome ao livro.",
       "learningObjective": "Lembrar o termo com que Mateus nomeia a lista de Jesus.",
@@ -890,7 +890,7 @@
         },
         {
           "id": "b",
-          "text": "Várias famílias sem ligação"
+          "text": "Várias famílias paralelas"
         },
         {
           "id": "c",
@@ -902,7 +902,7 @@
       "evidenceSpan": "Jesus Cristo, que é filho de Davi e filho de Abraão",
       "feedbackCorrect": "Gálatas diz que a descendência de Abraão é Cristo, a quem Mateus apresenta.",
       "feedbackWrong": {
-        "b": "Gálatas fala de uma só descendência, que é Cristo.",
+        "b": "Gálatas fala de uma descendência, que é Cristo.",
         "c": "Jesus é filho de Davi e de Abraão; um não apaga o outro."
       },
       "hint": "Veja quem Gálatas põe na linha de Abraão.",

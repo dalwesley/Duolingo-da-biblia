@@ -180,16 +180,16 @@
       "options": [
         { "id": "a", "text": "Da rivalidade na igreja" },
         { "id": "b", "text": "De Deus, o dom de cada um" },
-        { "id": "c", "text": "Só do estado civil romano" },
-        { "id": "d", "text": "Do acaso, sem doador" }
+        { "id": "c", "text": "Do registro civil da cidade" },
+        { "id": "d", "text": "De um impulso, e de ninguém" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "cada um tem de Deus o seu próprio dom",
       "feedbackCorrect": "Casamento e celibato são dons que vêm de Deus.",
       "feedbackWrong": {
         "a": "O texto aponta Deus, não a rivalidade.",
-        "c": "Não é o estado romano; é dom de Deus.",
-        "d": "Há doador: de Deus."
+        "c": "O dom vem de Deus, não do registro da cidade.",
+        "d": "Há doador: cada um tem de Deus o seu dom."
       },
       "hint": "Leia de quem cada um tem o dom.",
       "learningObjective": "Observar que o dom vem de Deus.",
@@ -223,14 +223,14 @@
       "options": [
         { "id": "a", "text": "favor" },
         { "id": "b", "text": "preço" },
-        { "id": "c", "text": "acaso" }
+        { "id": "c", "text": "trabalho" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "fostes comprados por preço",
       "feedbackCorrect": "Comprados por preço: o corpo e o espírito são de Deus.",
       "feedbackWrong": {
         "a": "O texto diz comprados por preço.",
-        "c": "Não é acaso; há preço de compra."
+        "c": "Foram comprados por preço, não por trabalho."
       },
       "hint": "Olhe a palavra depois de \"por\".",
       "learningObjective": "Lembrar a compra por preço.",
@@ -249,14 +249,14 @@
       "options": [
         { "id": "a", "text": "Cordeiro pascal oferecido" },
         { "id": "b", "text": "Fermento que deve ficar" },
-        { "id": "c", "text": "Massa sem Cristo" }
+        { "id": "c", "text": "Massa à espera de outro" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Cristo, nosso Cordeiro pascal, foi oferecido em sacrifício por nós",
       "feedbackCorrect": "A nova massa existe porque o Cordeiro foi oferecido.",
       "feedbackWrong": {
         "b": "O chamado é eliminar o velho fermento.",
-        "c": "A razão da nova massa é Cristo oferecido."
+        "c": "A nova massa se apoia em Cristo, o Cordeiro oferecido."
       },
       "hint": "Veja quem é o Cordeiro pascal.",
       "learningObjective": "Ligar a páscoa a Cristo.",
@@ -388,7 +388,7 @@
       "question": "Em 1 Coríntios 8:1, que palavra marca o contraste entre saber e amor?",
       "verseRef": "1 Coríntios 8:1",
       "options": [
-        { "id": "a", "text": "e" },
+        { "id": "a", "text": "nem" },
         { "id": "b", "text": "mas" },
         { "id": "c", "text": "ou" }
       ],
@@ -396,7 +396,7 @@
       "evidenceSpan": "O saber incha, mas o amor edifica",
       "feedbackCorrect": "\"Mas\" opõe inchamento e edificação.",
       "feedbackWrong": {
-        "a": "O conector de contraste é \"mas\".",
+        "a": "O contraste é mas, não nem.",
         "c": "Não é alternativa com \"ou\"; é \"mas\"."
       },
       "hint": "Procure a conjunção entre \"incha\" e \"o amor\".",
@@ -413,14 +413,14 @@
       "options": [
         { "id": "a", "text": "Tirar o fermento" },
         { "id": "b", "text": "Guardar o velho fermento" },
-        { "id": "c", "text": "Páscoa sem Cordeiro" }
+        { "id": "c", "text": "Páscoa de pão levedado" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "eliminem o velho fermento",
       "feedbackCorrect": "Paulo relê a páscoa: tirar fermento porque o Cordeiro foi oferecido.",
       "feedbackWrong": {
         "b": "Os dois textos mandam remover o fermento.",
-        "c": "Há Cordeiro: Cristo foi oferecido."
+        "c": "Os dois textos mandam tirar o fermento; Cristo é o Cordeiro."
       },
       "hint": "Compare a ordem sobre o fermento.",
       "learningObjective": "Relacionar páscoa e pureza da igreja.",
@@ -511,7 +511,7 @@
       "options": [
         { "id": "a", "text": "Serve à pureza, ao templo do corpo e ao fraco" },
         { "id": "b", "text": "Autoriza tolerar o fermento na massa" },
-        { "id": "c", "text": "Torna o corpo propriedade só minha" },
+        { "id": "c", "text": "Torna o corpo herança já quitada" },
         { "id": "d", "text": "Permite ignorar a consciência fraca" }
       ],
       "correctOptionId": "a",
@@ -519,7 +519,7 @@
       "feedbackCorrect": "Liberdade sem amor e sem pureza deixa de ser cristã.",
       "feedbackWrong": {
         "b": "5:6–7 manda eliminar o fermento.",
-        "c": "6:19–20: não sois de vós mesmos.",
+        "c": "Não sois de vós mesmos: fostes comprados por preço.",
         "d": "8:9: a liberdade não pode ser tropeço."
       },
       "hint": "Una caps. 5, 6 e 8.",
@@ -576,7 +576,7 @@
       "passageB": { "ref": "Romanos 12:1" },
       "options": [
         { "id": "a", "text": "Corpo como culto" },
-        { "id": "b", "text": "Corpo sem valor" },
+        { "id": "b", "text": "Corpo de pouco peso" },
         { "id": "c", "text": "Espírito ausente" }
       ],
       "correctOptionId": "a",

@@ -220,14 +220,14 @@
       "options": [
         { "id": "a", "text": "pedras" },
         { "id": "b", "text": "moedas" },
-        { "id": "c", "text": "pães" }
+        { "id": "c", "text": "roupas" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "duas pequenas moedas",
       "feedbackCorrect": "Ela lança ali duas pequenas moedas, e Jesus observa o gesto.",
       "feedbackWrong": {
         "a": "O versículo fala em moedas lançadas ali, não em pedras.",
-        "c": "O pão aparece em Emaús; neste versículo ela lança moedas."
+        "c": "Roupas não são o que ela lança. O versículo fala em duas pequenas moedas."
       },
       "hint": "Veja o que vem depois de duas pequenas.",
       "learningObjective": "Lembrar o que a viúva lançou no gazofilácio.",
@@ -345,7 +345,7 @@
         { "id": "a", "text": "Os dois grupos deram a mesma quantia" },
         { "id": "b", "text": "Ela deu tudo e eles deram da sobra" },
         { "id": "c", "text": "Ela deu menos por causa das moedas" },
-        { "id": "d", "text": "A oferta dela ficou sem valor" }
+        { "id": "d", "text": "A oferta dela perdeu o valor" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "deram como oferta do que lhes sobrava",
@@ -353,7 +353,7 @@
       "feedbackWrong": {
         "a": "As ofertas não ficam iguais: um lado deu da sobra, ela deu tudo.",
         "c": "O tamanho das moedas não é a medida; ela deu o sustento inteiro.",
-        "d": "A oferta dela não perde valor; Jesus a coloca acima das outras."
+        "d": "A oferta dela não perde valor. Jesus a coloca acima das outras."
       },
       "hint": "Compare a origem da oferta dela com a dos outros.",
       "learningObjective": "Relacionar a oferta da viúva com a oferta feita da sobra.",
@@ -572,7 +572,7 @@
       "passageA": { "ref": "Lucas 24:34" },
       "passageB": { "ref": "Atos 2:32" },
       "options": [
-        { "id": "a", "text": "Testemunho só de Simão" },
+        { "id": "a", "text": "Testemunho vindo de Simão" },
         { "id": "b", "text": "Jesus ressuscitado" },
         { "id": "c", "text": "Mesa ainda posta" }
       ],
@@ -580,7 +580,7 @@
       "evidenceSpan": "o Senhor ressuscitou",
       "feedbackCorrect": "Lucas anuncia que o Senhor ressuscitou; Pedro diz que Deus ressuscitou Jesus.",
       "feedbackWrong": {
-        "a": "Simão é um dos que viram; Atos fala de testemunhas do mesmo fato.",
+        "a": "Simão é um dos que viram. Atos fala de testemunhas da ressurreição.",
         "c": "A mesa é o lugar do reconhecimento; a ponte é a ressurreição anunciada."
       },
       "hint": "Compare o que os dois textos anunciam sobre Jesus.",

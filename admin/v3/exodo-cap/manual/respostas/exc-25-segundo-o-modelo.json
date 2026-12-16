@@ -170,16 +170,16 @@
       "options": [
         {"id": "a", "text": "Une o átrio ao acampamento"},
         {"id": "b", "text": "Separa os lugares santos"},
-        {"id": "c", "text": "Cobre o altar de bronze"},
-        {"id": "d", "text": "Substitui as tábuas da lei"}
+        {"id": "c", "text": "Cobre a mesa dos pães"},
+        {"id": "d", "text": "Esconde o candelabro"}
       ],
       "correctOptionId": "b",
       "evidenceSpan": "esse véu fará separação entre o Santo Lugar e o Santo dos Santos",
       "feedbackCorrect": "O véu separa o Santo Lugar do Santo dos Santos.",
       "feedbackWrong": {
         "a": "O texto fala da separação dos lugares santos.",
-        "c": "Não é o altar de bronze.",
-        "d": "Não substitui as tábuas."
+        "c": "O véu separa o Santo Lugar do Santo dos Santos.",
+        "d": "A arca vai para dentro do véu; o véu faz a separação."
       },
       "hint": "Leia o que o véu fará.",
       "learningObjective": "Observar a função do véu.",
@@ -355,15 +355,15 @@
       "passageB": {"ref": "Hebreus 8:5"},
       "options": [
         {"id": "a", "text": "Fazer conforme o modelo"},
-        {"id": "b", "text": "Quebrar as tábuas"},
-        {"id": "c", "text": "Recusar o monte"}
+        {"id": "b", "text": "Modelo copiado do Egito"},
+        {"id": "c", "text": "Obra sem ver o modelo"}
       ],
       "correctOptionId": "a",
       "evidenceSpan": "de acordo com o modelo",
       "feedbackCorrect": "Hebreus cita a ordem de fazer conforme o modelo do monte.",
       "feedbackWrong": {
-        "b": "O elo é o modelo, não as tábuas quebradas.",
-        "c": "O modelo foi mostrado no monte."
+        "b": "A ordem é levantar o tabernáculo conforme o modelo do monte.",
+        "c": "O modelo lhe foi mostrado no monte, e a obra segue esse modelo."
       },
       "hint": "Que ordem Hebreus lembra a Moisés?",
       "learningObjective": "Relacionar Êxodo e Hebreus no modelo.",
@@ -474,15 +474,15 @@
       "passageB": {"ref": "Hebreus 9:3"},
       "options": [
         {"id": "a", "text": "Véu e Santo dos Santos"},
-        {"id": "b", "text": "Altar no átrio"},
-        {"id": "c", "text": "Maná no deserto"}
+        {"id": "b", "text": "Véu que une os santos"},
+        {"id": "c", "text": "Arca deixada fora do véu"}
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Santo dos Santos",
       "feedbackCorrect": "Hebreus retoma o segundo véu e o Santo dos Santos.",
       "feedbackWrong": {
-        "b": "O elo é o véu e o Santo dos Santos.",
-        "c": "Maná não é o tema destes textos."
+        "b": "O véu separa o Santo Lugar do Santo dos Santos.",
+        "c": "A arca do Testemunho é trazida para dentro do véu."
       },
       "hint": "Que espaço Hebreus menciona após o véu?",
       "learningObjective": "Ligar o véu de Êxodo a Hebreus.",

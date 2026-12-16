@@ -169,16 +169,16 @@
       "options": [
         { "id": "a", "text": "Ele foge" },
         { "id": "b", "text": "Ele se aproxima mais" },
-        { "id": "c", "text": "Ele se torna amigo" },
-        { "id": "d", "text": "Ele muda de nome" }
+        { "id": "c", "text": "Ele ocupa o lugar de juiz" },
+        { "id": "d", "text": "Ele recebe a sujeição" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "resistam ao diabo, e ele fugirá de vós",
       "feedbackCorrect": "Ao resistir, o diabo foge.",
       "feedbackWrong": {
         "b": "O texto diz que ele foge, não que se aproxima.",
-        "c": "Não há amizade: o texto fala de resistência e fuga.",
-        "d": "O versículo não fala de mudar de nome."
+        "c": "O versículo fala de um único Juiz; ao diabo se resiste, e ele foge.",
+        "d": "A sujeição é a Deus; ao diabo se resiste, e ele foge."
       },
       "hint": "Note a reação de quem é enfrentado.",
       "learningObjective": "Observar o resultado de resistir ao diabo.",
@@ -210,7 +210,7 @@
       "question": "Em Tiago 1:5, o que quem carece deve pedir a Deus?",
       "verseRef": "Tiago 1:5",
       "options": [
-        { "id": "a", "text": "riqueza" },
+        { "id": "a", "text": "vitória" },
         { "id": "b", "text": "sabedoria" },
         { "id": "c", "text": "honra" }
       ],
@@ -218,7 +218,7 @@
       "evidenceSpan": "carece de sabedoria, peça-a a Deus",
       "feedbackCorrect": "Quem carece de sabedoria deve pedi-la a Deus.",
       "feedbackWrong": {
-        "a": "O pedido do versículo não é por riqueza.",
+        "a": "O pedido do versículo não é por vitória.",
         "c": "O pedido do versículo não é por honra."
       },
       "hint": "Pense no que falta a quem não sabe atravessar a prova.",
@@ -233,19 +233,19 @@
       "passageA": { "ref": "Tiago 5:7" },
       "passageB": {
         "ref": "Contexto",
-        "text": "A Travessia revisa prova, acepção, sabedoria, humildade e a espera paciente até a vinda."
+        "text": "Tiago escreve às doze tribos da dispersão e usa uma imagem do campo."
       },
       "options": [
         { "id": "a", "text": "Paciência até a vinda" },
         { "id": "b", "text": "Fuga de toda espera" },
-        { "id": "c", "text": "Pressa sem firmeza" }
+        { "id": "c", "text": "Colheita antes da chuva" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "sejam pacientes até a vinda do Senhor",
       "feedbackCorrect": "Tiago chama à paciência até a vinda do Senhor.",
       "feedbackWrong": {
         "b": "O texto manda esperar, não fugir da espera.",
-        "c": "O lavrador e a vinda pedem paciência, não pressa."
+        "c": "O lavrador espera as chuvas; a vinda pede a mesma espera."
       },
       "hint": "Veja até quando os irmãos devem ser pacientes.",
       "learningObjective": "Ligar o contexto da Travessia à paciência até a vinda.",
@@ -336,7 +336,7 @@
       "options": [
         { "id": "a", "text": "Não queixem para não serem julgados" },
         { "id": "b", "text": "Queixem para acelerar o julgamento" },
-        { "id": "c", "text": "Queixem só em silêncio, sem risco" },
+        { "id": "c", "text": "A queixa entre irmãos escapa do juiz" },
         { "id": "d", "text": "O juiz está longe e não ouve queixas" }
       ],
       "correctOptionId": "a",
@@ -344,7 +344,7 @@
       "feedbackCorrect": "A finalidade é clara: não queixar para não ser julgado.",
       "feedbackWrong": {
         "b": "O texto proíbe a queixa, não a incentiva.",
-        "c": "Não há queixa segura: o risco é ser julgado.",
+        "c": "O juiz está às portas; a queixa não escapa.",
         "d": "O juiz está às portas, não longe."
       },
       "hint": "Leia a finalidade depois de \"para que\".",
@@ -402,14 +402,14 @@
       "options": [
         { "id": "a", "text": "Tribulação produz perseverança" },
         { "id": "b", "text": "A prova apaga a esperança" },
-        { "id": "c", "text": "Só o fácil fortalece a fé" }
+        { "id": "c", "text": "A calmaria produz perseverança" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "gera perseverança",
       "feedbackCorrect": "Nos dois textos, a tribulação ou prova produz perseverança.",
       "feedbackWrong": {
         "b": "Nos dois textos, a prova fortalece, não apaga a esperança.",
-        "c": "Os dois textos tratam da prova, não do que é fácil."
+        "c": "Os dois textos ligam a perseverança à prova, não à calmaria."
       },
       "hint": "Compare o que a tribulação ou prova produz.",
       "learningObjective": "Relacionar a perseverança em Tiago e em Romanos.",
@@ -499,17 +499,17 @@
       "verseRef": "Tiago 2:8–9",
       "options": [
         { "id": "a", "text": "A fé se mostra no caráter e nas relações" },
-        { "id": "b", "text": "A fé basta como discurso, sem amor" },
-        { "id": "c", "text": "Preferir o rico na reunião é só organização" },
-        { "id": "d", "text": "A sabedoria se prova só por eloquência" }
+        { "id": "b", "text": "A fé se prova no discurso bonito" },
+        { "id": "c", "text": "Preferir o rico organiza a reunião" },
+        { "id": "d", "text": "A sabedoria se prova na eloquência" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Amarás o teu próximo como a ti mesmo",
       "feedbackCorrect": "A lei real e a rejeição da acepção mostram fé que se vê nas relações.",
       "feedbackWrong": {
-        "b": "Tiago liga fé a amor concreto, não a discurso só.",
-        "c": "A acepção de pessoas é chamada de pecado.",
-        "d": "A sabedoria do alto se mostra em mansidão e paz."
+        "b": "Tiago liga a fé ao amor concreto, não ao discurso.",
+        "c": "A acepção de pessoas é chamada de pecado, não de ordem da reunião.",
+        "d": "A sabedoria do alto se mostra em mansidão e em paz."
       },
       "hint": "Compare cada opção com a lei real e a acepção.",
       "learningObjective": "Escolher a leitura que o arco de Tiago sustenta.",
@@ -541,16 +541,16 @@
       "question": "Em Tiago 3:13, que fruto da sabedoria se mostra nas boas ações?",
       "verseRef": "Tiago 3:13",
       "options": [
-        { "id": "a", "text": "soberba" },
+        { "id": "a", "text": "paciência" },
         { "id": "b", "text": "mansidão" },
-        { "id": "c", "text": "inveja" }
+        { "id": "c", "text": "fé" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a mansidão que é fruto da sabedoria",
       "feedbackCorrect": "A mansidão é o fruto da sabedoria mostrado em boas ações.",
       "feedbackWrong": {
-        "a": "Soberba não é fruto da sabedoria do alto.",
-        "c": "Inveja aparece na sabedoria terrena, não no fruto do alto."
+        "a": "Não é \"paciência\". O versículo diz \"mansidão\".",
+        "c": "Não é \"fé\". O versículo diz \"mansidão\"."
       },
       "hint": "É o que o sábio deve mostrar por meio das ações.",
       "learningObjective": "Lembrar o termo que carrega o fruto da sabedoria.",

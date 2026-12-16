@@ -210,23 +210,23 @@
         },
         {
           "id": "b",
-          "text": "A queixada"
+          "text": "Uma trança só"
         },
         {
           "id": "c",
-          "text": "O voto de Jefté"
+          "text": "A barba dele"
         },
         {
           "id": "d",
-          "text": "O lagar"
+          "text": "Metade da cabeça"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "raspou as sete tranças de sua cabeça",
       "feedbackWrong": {
-        "b": "Queixada é noutro ciclo.",
-        "c": "Voto é de Jefté.",
-        "d": "Lagar é de Gideão."
+        "b": "Ela raspa as sete tranças, não uma só.",
+        "c": "O verso não fala de barba; são as tranças.",
+        "d": "Não é metade: são as sete tranças da cabeça."
       },
       "evidence": [
         "Juízes 16:19"
@@ -477,7 +477,7 @@
         },
         {
           "id": "d",
-          "text": "Voto pago; Jefté canta"
+          "text": "Raspa as tranças; a força fica"
         }
       ],
       "correctOptionId": "a",
@@ -485,7 +485,7 @@
       "feedbackWrong": {
         "b": "Há revelação.",
         "c": "Há revelação.",
-        "d": "Outro ciclo."
+        "d": "Ao ser rapado, a força se afasta dele."
       },
       "evidence": [
         "Juízes 16:17"
@@ -542,18 +542,18 @@
         },
         {
           "id": "b",
-          "text": "coroa"
+          "text": "mão"
         },
         {
           "id": "c",
-          "text": "água"
+          "text": "agulha"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Nunca passou uma lâmina sobre a minha cabeça",
       "feedbackWrong": {
-        "b": "Não é coroa.",
-        "c": "Não é água."
+        "b": "Não é \"mão\". O versículo diz \"lâmina\".",
+        "c": "Sansão fala de lâmina, não de agulha."
       },
       "evidence": [
         "Juízes 16:17"
@@ -801,18 +801,18 @@
         },
         {
           "id": "b",
-          "text": "água"
+          "text": "tesoura"
         },
         {
           "id": "c",
-          "text": "sombra"
+          "text": "espada"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "não passará navalha",
       "feedbackWrong": {
-        "b": "Não é água.",
-        "c": "Não é sombra."
+        "b": "Sobre a cabeça do menino não passará navalha.",
+        "c": "O instrumento vedado é a navalha."
       },
       "evidence": [
         "Juízes 13:5"

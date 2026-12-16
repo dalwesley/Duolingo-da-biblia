@@ -222,15 +222,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Que a terra estava seca e vazia"
-        },
-        {
-          "id": "b",
           "text": "Que a terra ficava longe demais"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Que a terra já tinha outro dono"
+        },
+        {
+          "id": "c",
+          "text": "Que as cidades eram fracas e baixas"
         },
         {
           "id": "d",
@@ -242,9 +242,9 @@
       "evidenceSpan": "É boa a terra",
       "feedbackCorrect": "O relato dos espias foi bom.",
       "feedbackWrong": {
-        "a": "O verso não fala de seca.",
-        "b": "A distância não aparece.",
-        "c": "Eles não falam de dono."
+        "a": "A distância não aparece.",
+        "b": "Eles não falam de dono.",
+        "c": "O relato diz que a terra que o Senhor dá é boa; cidades fracas não são o que eles contam."
       },
       "hint": "Veja o que eles traziam nas mãos ao falar.",
       "learningObjective": "Escolher a leitura que o texto sustenta (1:25).",
@@ -312,11 +312,11 @@
       "options": [
         {
           "id": "a",
-          "text": "oraram"
+          "text": "temeram"
         },
         {
           "id": "b",
-          "text": "cantaram"
+          "text": "recusaram"
         },
         {
           "id": "c",
@@ -328,8 +328,8 @@
       "evidenceSpan": "vocês murmuraram em suas tendas",
       "feedbackCorrect": "A queixa foi feita escondida, nas tendas.",
       "feedbackWrong": {
-        "a": "Oração não combina com \"O SENHOR nos odeia\".",
-        "b": "Ninguém canta acusando Deus de ódio."
+        "a": "Nas tendas eles murmuraram que o Senhor os odiava; o verso não fala de temor.",
+        "b": "Recusar subir é o verso anterior; aqui eles murmuraram nas tendas contra o Senhor."
       },
       "hint": "Veja o que o povo diz de Deus logo a seguir na fala.",
       "learningObjective": "Lembrar a palavra exata do versículo (1:27).",
@@ -475,11 +475,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Disse que saiu para buscar comida"
+          "text": "Disse que Moisés agiu sem ordem de Deus"
         },
         {
           "id": "b",
-          "text": "Disse que Moisés agiu sem ordem de Deus"
+          "text": "Disse que Deus o tirou para o livrar"
         },
         {
           "id": "c",
@@ -495,8 +495,8 @@
       "evidenceSpan": "nos tirou da terra do Egito para nos entregar",
       "feedbackCorrect": "O medo torceu a lembrança do êxodo.",
       "feedbackWrong": {
-        "a": "Comida não é citada.",
-        "b": "O povo culpa o Senhor, não Moisés.",
+        "a": "O povo culpa o Senhor, não Moisés.",
+        "b": "Eles disseram que o Senhor os tirou do Egito para os entregar aos amorreus e destruir.",
         "d": "O verso diz que o Senhor os tirou."
       },
       "hint": "Veja o motivo que o povo atribui ao Senhor.",
@@ -569,11 +569,11 @@
         },
         {
           "id": "b",
-          "text": "alegraram"
+          "text": "pesaram"
         },
         {
           "id": "c",
-          "text": "firmaram"
+          "text": "viraram"
         }
       ],
       "correctOptionId": "a",
@@ -581,8 +581,8 @@
       "evidenceSpan": "desanimaram nosso coração",
       "feedbackCorrect": "O relato dos gigantes tirou a coragem.",
       "feedbackWrong": {
-        "b": "Quem fala de gigantes não alegra.",
-        "c": "Firmar o coração é o contrário do efeito."
+        "b": "Os irmãos desanimaram o coração, dizendo que o povo era maior e as cidades, fortificadas.",
+        "c": "O verso diz que desanimaram o coração, não que o viraram com outra notícia."
       },
       "hint": "Veja o efeito do relato dos anaquins no povo.",
       "learningObjective": "Lembrar a palavra exata do versículo (1:28).",
@@ -819,7 +819,7 @@
       "options": [
         {
           "id": "a",
-          "text": "atentos"
+          "text": "alheios"
         },
         {
           "id": "b",
@@ -827,7 +827,7 @@
         },
         {
           "id": "c",
-          "text": "fiéis"
+          "text": "surdos"
         }
       ],
       "correctOptionId": "b",
@@ -835,8 +835,8 @@
       "evidenceSpan": "foram rebeldes à ordem",
       "feedbackCorrect": "A recusa é desobediência.",
       "feedbackWrong": {
-        "a": "\"Atentos\" não combina com a recusa.",
-        "c": "\"Fiéis\" contradiz o \"não quiseram subir\"."
+        "a": "O verso os chama rebeldes à ordem do Senhor, não alheios a ela.",
+        "c": "Não quiseram subir e foram rebeldes à ordem do Senhor; não foram apenas surdos."
       },
       "hint": "Pense no contraste com o relato bom dos espias.",
       "learningObjective": "Lembrar a palavra exata do versículo (1:26).",
@@ -867,11 +867,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os espias mentiram sobre os frutos"
+          "text": "Os frutos é que assustaram"
         },
         {
           "id": "b",
-          "text": "Os anaquins pediram paz"
+          "text": "O povo se viu gigante"
         },
         {
           "id": "c",
@@ -883,8 +883,8 @@
       "evidenceSpan": "Este povo é maior e mais alto",
       "feedbackCorrect": "Em Números se viram como gafanhotos.",
       "feedbackWrong": {
-        "a": "Os frutos eram reais.",
-        "b": "Os anaquins não pedem paz."
+        "a": "Os frutos eram o lado bom; o que desanima é o povo maior e as cidades fortificadas.",
+        "b": "O povo se vê pequeno: os anaquins são mais altos, e as cidades, fortificadas até os céus."
       },
       "hint": "Veja como os espias se descrevem em Números.",
       "learningObjective": "Ligar o versículo ao seu contexto (1:28).",

@@ -237,15 +237,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Era de Timna"
-        },
-        {
-          "id": "b",
           "text": "Era filisteia"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Tinha muitos filhos"
+        },
+        {
+          "id": "c",
+          "text": "Vivia sem Manoá"
         },
         {
           "id": "d",
@@ -257,9 +257,9 @@
       "evidenceSpan": "sua mulher era estéril e não tinha filhos",
       "feedbackCorrect": "Estéril.",
       "feedbackWrong": {
-        "a": "Não é Timna.",
-        "b": "Não é filisteia.",
-        "c": "Não tinha filhos."
+        "a": "Não é filisteia.",
+        "b": "Não tinha filhos.",
+        "c": "Manoá é o marido; o verso a diz estéril."
       },
       "hint": "Leia a condição.",
       "learningObjective": "Reconhecer a esterilidade.",
@@ -581,11 +581,11 @@
       "options": [
         {
           "id": "a",
-          "text": "fria"
+          "text": "pura"
         },
         {
           "id": "b",
-          "text": "doce"
+          "text": "fraca"
         },
         {
           "id": "c",
@@ -597,8 +597,8 @@
       "evidenceSpan": "não bebas vinho nem bebida forte",
       "feedbackCorrect": "Forte.",
       "feedbackWrong": {
-        "a": "Não é fria.",
-        "b": "Não é doce."
+        "a": "O verso não chama essa bebida de pura.",
+        "b": "A bebida proibida é a forte, não a fraca."
       },
       "hint": "Veja o complemento.",
       "learningObjective": "Lembrar forte.",
@@ -629,7 +629,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Reinado de Dã"
+          "text": "Reino sem voto"
         },
         {
           "id": "b",
@@ -637,7 +637,7 @@
         },
         {
           "id": "c",
-          "text": "Culto a Dagom"
+          "text": "Reinado de Dã"
         }
       ],
       "correctOptionId": "b",
@@ -645,8 +645,8 @@
       "evidenceSpan": "o menino será nazireu consagrado a Deus",
       "feedbackCorrect": "Nazireado.",
       "feedbackWrong": {
-        "a": "Não é reinado.",
-        "c": "Não é Dagom."
+        "a": "A ponte é o voto de nazireu, não um reinado.",
+        "c": "Não é reinado."
       },
       "hint": "Compare o nazireu.",
       "learningObjective": "Ligar a Números.",

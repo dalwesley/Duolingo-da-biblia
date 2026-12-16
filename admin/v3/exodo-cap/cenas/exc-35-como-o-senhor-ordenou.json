@@ -236,15 +236,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Nada da obra"
+          "text": "As vestes de uso diário"
         },
         {
           "id": "b",
-          "text": "As armas do Egito"
+          "text": "A nuvem do deserto"
         },
         {
           "id": "c",
-          "text": "Só o bezerro de ouro"
+          "text": "O ouro deixado no monte"
         },
         {
           "id": "d",
@@ -256,9 +256,9 @@
       "evidenceSpan": "trouxeram a Moisés o tabernáculo, a tenda e todos os seus utensílios",
       "feedbackCorrect": "Trouxeram o tabernáculo e os utensílios.",
       "feedbackWrong": {
-        "a": "Trouxeram a obra.",
-        "b": "Não são armas.",
-        "c": "Não é o bezerro."
+        "a": "Trouxeram o tabernáculo, a tenda e os seus utensílios.",
+        "b": "O que levaram a Moisés foi o tabernáculo, a tenda e os utensílios.",
+        "c": "Trouxeram o tabernáculo, a tenda e todos os seus utensílios."
       },
       "hint": "Repare nos objetos da habitação levados a Moisés.",
       "learningObjective": "Observar a entrega da obra.",
@@ -378,11 +378,11 @@
         },
         {
           "id": "b",
-          "text": "Obra rejeitada"
+          "text": "Bênção antes de inspecionar"
         },
         {
           "id": "c",
-          "text": "Ordem ignorada"
+          "text": "Obra igual ao modelo do Egito"
         }
       ],
       "correctOptionId": "a",
@@ -390,8 +390,8 @@
       "evidenceSpan": "Moisés os abençoou",
       "feedbackCorrect": "Ver a obediência leva à bênção.",
       "feedbackWrong": {
-        "b": "Há bênção, não rejeição.",
-        "c": "Fizeram conforme a ordem."
+        "b": "Ele viu a obra conforme a ordem e então os abençoou.",
+        "c": "Fizeram conforme o Senhor havia ordenado, e ele abençoou."
       },
       "hint": "Compare a ordem e a bênção.",
       "learningObjective": "Ligar obediência e bênção.",
@@ -884,11 +884,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Obra abandonada"
+          "text": "Glória sem terminar a obra"
         },
         {
           "id": "b",
-          "text": "Ordem recusada"
+          "text": "Obra pela metade do caminho"
         },
         {
           "id": "c",
@@ -900,8 +900,8 @@
       "evidenceSpan": "foi concluída toda a obra",
       "feedbackCorrect": "Concluir a obra dada ecoa nos dois textos.",
       "feedbackWrong": {
-        "a": "A obra foi concluída.",
-        "b": "Houve obediência."
+        "a": "Concluíram a obra que o Senhor tinha ordenado.",
+        "b": "Toda a obra foi concluída, conforme o Senhor ordenara."
       },
       "hint": "Compare o desfecho da tarefa nos dois textos.",
       "learningObjective": "Ligar obra concluída nos textos.",

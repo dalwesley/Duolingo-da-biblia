@@ -207,14 +207,14 @@
       "options": [
         { "id": "a", "text": "medo" },
         { "id": "b", "text": "alívio" },
-        { "id": "c", "text": "júri" }
+        { "id": "c", "text": "peso" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "trouxeram alívio ao meu espírito e ao de vocês",
       "feedbackCorrect": "O serviço deles trouxe alívio ao espírito de Paulo e ao dos coríntios.",
       "feedbackWrong": {
         "a": "O texto fala de alívio, não de medo.",
-        "c": "Não há \"júri\" no versículo; a palavra é alívio."
+        "c": "Eles trouxeram alívio ao espírito, não peso."
       },
       "hint": "Olhe o que eles trouxeram no começo do versículo.",
       "learningObjective": "Lembrar o efeito da vinda dos cooperadores.",
@@ -232,15 +232,15 @@
       },
       "options": [
         { "id": "a", "text": "Vigilância e firmeza na fé" },
-        { "id": "b", "text": "Descanso sem compromisso" },
-        { "id": "c", "text": "Firmeza sem vigilância" }
+        { "id": "b", "text": "Descanso longe do serviço" },
+        { "id": "c", "text": "Firmeza que dispensa vigília" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Estejam vigilantes, permaneçam firmes na fé",
       "feedbackCorrect": "Paulo une vigilância e firmeza no mesmo chamado final.",
       "feedbackWrong": {
-        "b": "O texto manda vigiar e fortalecer-se, não descansar sem compromisso.",
-        "c": "As duas ordens vêm juntas: vigilantes e firmes."
+        "b": "O texto manda vigiar, ficar firme e fortalecer-se.",
+        "c": "As ordens vêm juntas: vigilantes e firmes."
       },
       "hint": "Veja as duas primeiras ordens do versículo.",
       "learningObjective": "Ligar 16:13 ao chamado final à firmeza.",
@@ -290,16 +290,16 @@
       "options": [
         { "id": "a", "text": "Quem se consagra ao serviço merece sujeição e cooperação" },
         { "id": "b", "text": "Primícias da Acaia não precisam de reconhecimento" },
-        { "id": "c", "text": "Só Estéfanas importa; os outros cooperadores não" },
-        { "id": "d", "text": "Sujeição é pedida apenas a líderes famosos de fora" }
+        { "id": "c", "text": "Estéfanas basta; os outros cooperadores ficam de fora" },
+        { "id": "d", "text": "A sujeição vale para famosos vindos de longe" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "vos sujeiteis a esses tais, como também a todos os que cooperam",
       "feedbackCorrect": "Depois de apresentar o serviço da família, Paulo pede sujeição a eles e aos que cooperam.",
       "feedbackWrong": {
         "b": "O texto pede sujeição e, em 16:18, reconhecimento.",
-        "c": "16:16 amplia: também a todos os que cooperam.",
-        "d": "Os nomes são da própria rede de Corinto e Acaia."
+        "c": "O texto amplia a sujeição a todos os que cooperam.",
+        "d": "Os nomes são da rede de Corinto e da Acaia."
       },
       "hint": "Veja a quem Paulo pede sujeição depois de citar Estéfanas.",
       "learningObjective": "Relacionar serviço consagrado e sujeição aos cooperadores.",
@@ -356,14 +356,14 @@
       "options": [
         { "id": "a", "text": "Reconhecer quem trabalha" },
         { "id": "b", "text": "Ignorar o serviço alheio" },
-        { "id": "c", "text": "Honrar só visitantes ricos" }
+        { "id": "c", "text": "Honrar quem traz presentes" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Reconheçam, portanto, homens como estes",
       "feedbackCorrect": "Nos dois textos, Paulo pede que a igreja reconheça quem trabalha e serve.",
       "feedbackWrong": {
         "b": "Ambos mandam reconhecer, não ignorar.",
-        "c": "O critério é o serviço, não a riqueza."
+        "c": "Não é \"Honrar quem traz presentes\". O versículo diz \"Reconhecer quem trabalha\"."
       },
       "hint": "Compare o verbo de reconhecimento nas duas cartas.",
       "learningObjective": "Relacionar o reconhecimento dos servos em Paulo.",
@@ -413,7 +413,7 @@
       "options": [
         { "id": "a", "text": "Firmeza com amor e honra a quem coopera" },
         { "id": "b", "text": "Firmeza na fé dispensa o amor nos atos" },
-        { "id": "c", "text": "Só líderes famosos merecem reconhecimento" },
+        { "id": "c", "text": "O reconhecimento cabe aos nomes mais conhecidos" },
         { "id": "d", "text": "Reconhecer servos é opcional na igreja" }
       ],
       "correctOptionId": "a",
@@ -421,7 +421,7 @@
       "feedbackCorrect": "Vigilância, amor e reconhecimento dos cooperadores formam o fechamento da carta.",
       "feedbackWrong": {
         "b": "16:14 manda que todos os atos sejam com amor.",
-        "c": "16:16 inclui todos os que cooperam e trabalham.",
+        "c": "O texto inclui todos os que cooperam e trabalham.",
         "d": "16:18 ordena: reconheçam homens como estes."
       },
       "hint": "Una 16:13–14 com 16:16–18.",
@@ -478,14 +478,14 @@
       "passageB": { "ref": "Efésios 6:10" },
       "options": [
         { "id": "a", "text": "Fortalecer-se no Senhor" },
-        { "id": "b", "text": "Confiar só na própria força" },
+        { "id": "b", "text": "Força que nasce do próprio braço" },
         { "id": "c", "text": "Abandonar a vigilância" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "comportem-se com bravura e fortaleçam-se",
       "feedbackCorrect": "Os dois textos chamam a fortalecer-se: em Corinto e no Senhor.",
       "feedbackWrong": {
-        "b": "Efésios aponta o Senhor; Corinto manda fortalecer-se na vigília.",
+        "b": "A ordem é fortalecer-se, e Efésios aponta o Senhor.",
         "c": "16:13 começa pedindo vigilância, não abandono."
       },
       "hint": "Compare o verbo de fortalecimento nos dois trechos.",

@@ -114,11 +114,11 @@
       "type": "complete",
       "question": "Em Colossenses 4:6, a palavra deve ser temperada com ___.",
       "verseRef": "Colossenses 4:6",
-      "options": [{"id": "a", "text": "sal"}, {"id": "b", "text": "mel"}, {"id": "c", "text": "vinho"}],
+      "options": [{"id": "a", "text": "sal"}, {"id": "b", "text": "mel"}, {"id": "c", "text": "azeite"}],
       "correctOptionId": "a",
       "evidenceSpan": "temperada com sal",
       "feedbackCorrect": "A palavra agradável é temperada com sal.",
-      "feedbackWrong": {"b": "O texto diz sal, não mel.", "c": "A palavra é sal."},
+      "feedbackWrong": {"b": "O texto diz sal, não mel.", "c": "Colossenses 4:6 tempera a palavra com sal, não com azeite."},
       "hint": "Veja o tempero da palavra.",
       "learningObjective": "Lembrar o tempero da palavra.",
       "evidence": ["Colossenses 4:6"]
@@ -129,16 +129,16 @@
       "question": "O que Colossenses 4:2 comunica que se liga a este contexto?",
       "verseRef": "Colossenses 4:2",
       "passageA": {"ref": "Colossenses 4:2"},
-      "passageB": {"ref": "Contexto", "text": "A vida nova persevera em oração vigilante e grata."},
+      "passageB": {"ref": "Contexto", "text": "Paulo encerra a carta aos colossenses com orientações para a vida da igreja."},
       "options": [
         {"id": "a", "text": "Orar com vigilância grata"},
-        {"id": "b", "text": "Orar só em crise"},
-        {"id": "c", "text": "Deixar de vigiar"}
+        {"id": "b", "text": "Oração que esquece a gratidão"},
+        {"id": "c", "text": "Vigiar depois de desistir"}
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Perseverem na oração, vigiando com gratidão",
       "feedbackCorrect": "Perseverar, vigiar e agradecer formam a oração pedida.",
-      "feedbackWrong": {"b": "O verbo é perseverar, não orar só na crise.", "c": "O texto manda vigiar."},
+      "feedbackWrong": {"b": "Colossenses 4:2 manda perseverar na oração, vigiando com gratidão.", "c": "O versículo manda perseverar vigiando, não vigiar depois de ter desistido."},
       "hint": "Una os três verbos/ideias do versículo.",
       "learningObjective": "Ligar o versículo à oração perseverante.",
       "evidence": ["Colossenses 4:2"]
@@ -179,12 +179,12 @@
         {"id": "a", "text": "Palavra com sal prepara a resposta certa"},
         {"id": "b", "text": "Basta falar duro para calar os de fora"},
         {"id": "c", "text": "Não é preciso saber responder a ninguém"},
-        {"id": "d", "text": "Só se responde dentro da igreja"}
+        {"id": "d", "text": "A resposta fica dentro da igreja"}
       ],
       "correctOptionId": "a",
       "evidenceSpan": "para saberdes como deveis responder a cada um",
       "feedbackCorrect": "O tempero da palavra visa saber responder a cada um.",
-      "feedbackWrong": {"b": "O texto pede palavra agradável, temperada.", "c": "O propósito é saber responder.", "d": "A relação é com os de fora e com cada um."},
+      "feedbackWrong": {"b": "O texto pede palavra agradável, temperada.", "c": "O propósito é saber responder.", "d": "Colossenses 4:5–6 liga a palavra aos de fora e o saber responder a cada um."},
       "hint": "Leia a finalidade no fim do versículo.",
       "learningObjective": "Relacionar tom da palavra e resposta.",
       "evidence": ["Colossenses 4:6"]
@@ -275,14 +275,14 @@
       "verseRef": "Colossenses 4:5–6",
       "options": [
         {"id": "a", "text": "Ora, pede porta e fala com sabedoria fora"},
-        {"id": "b", "text": "Só ora em silêncio e evita os de fora"},
-        {"id": "c", "text": "Anuncia sem clareza e sem tempero"},
-        {"id": "d", "text": "Depende só de Tíquico, sem oração"}
+        {"id": "b", "text": "Ora calado e foge dos de fora"},
+        {"id": "c", "text": "Anuncia com pressa e amargor"},
+        {"id": "d", "text": "Deixa a missão nas mãos de Tíquico"}
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Andem com sabedoria em relação aos que estão fora",
       "feedbackCorrect": "Oração, palavra e sabedoria pública formam o fechamento.",
-      "feedbackWrong": {"b": "Há aproveitar oportunidades e responder.", "c": "Paulo pede clareza e palavra temperada.", "d": "Tíquico informa; a oração continua central."},
+      "feedbackWrong": {"b": "Colossenses 4:5 manda andar com sabedoria para com os de fora e aproveitar as oportunidades.", "c": "Colossenses 4:4 e 4:6 pedem manifestar o mistério e palavra agradável, temperada com sal.", "d": "Tíquico informa a igreja; Colossenses 4:2–3 mantém a oração pela porta da palavra."},
       "hint": "Una oração, porta e sabedoria com os de fora.",
       "learningObjective": "Escolher a leitura que o texto sustenta.",
       "evidence": ["Colossenses 4:5–6"]
@@ -329,13 +329,13 @@
       "options": [
         {"id": "a", "text": "Orar pela palavra"},
         {"id": "b", "text": "Calar a palavra"},
-        {"id": "c", "text": "Orar só por si"}
+        {"id": "c", "text": "Oração fechada em si mesmo"}
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Orando também por nós, para que Deus nos abra uma porta",
       "evidence": ["Colossenses 4:3", "Efésios 6:18–19"],
       "feedbackCorrect": "Nos dois textos, Paulo pede oração para anunciar a palavra.",
-      "feedbackWrong": {"b": "O pedido é porta e fala, não silêncio.", "c": "Ele pede oração por nós, pela missão."},
+      "feedbackWrong": {"b": "O pedido é porta e fala, não silêncio.", "c": "Colossenses 4:3 pede oração por nós, para que Deus abra porta à palavra."},
       "hint": "Compare o pedido de oração pela proclamação.",
       "learningObjective": "Ligar a intercessão pela palavra em Paulo."
     }

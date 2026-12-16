@@ -243,17 +243,17 @@
       "passageA": { "ref": "Miqueias 7:7" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Sem justo nem confiança humana, Miquéias escolhe esperar o Deus da salvação."
+        "text": "Miqueias, diante da corrupção que vê ao redor, fala em primeira pessoa."
       },
       "options": [
         { "id": "a", "text": "Esperar o Deus da salvação" },
-        { "id": "b", "text": "Confiar só no suborno" },
-        { "id": "c", "text": "Desistir de qualquer olhar" }
+        { "id": "b", "text": "Confiar no suborno do juiz" },
+        { "id": "c", "text": "Confiar no amigo mais próximo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O suborno é denunciado em 7:3.",
-        "c": "O texto mostra olhar e esperar."
+        "b": "7:3 denuncia o juiz que aceita suborno; 7:7 espera no Senhor.",
+        "c": "Não é \"Confiar no amigo mais próximo\". O versículo diz \"Esperar o Deus da salvação\"."
       }
     },
     {
@@ -347,13 +347,13 @@
       "evidence": ["Miqueias 7:6"],
       "options": [
         { "id": "a", "text": "Porque" },
-        { "id": "b", "text": "Talvez" },
-        { "id": "c", "text": "Nunca" }
+        { "id": "b", "text": "Hoje" },
+        { "id": "c", "text": "Quando" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Talvez\" não abre 7:6.",
-        "c": "\"Nunca\" não é a primeira palavra."
+        "b": "Não é \"Hoje\". O versículo diz \"Porque\".",
+        "c": "Quando não abre 7:6; a razão começa com Porque."
       }
     },
     {
@@ -370,12 +370,12 @@
       "passageB": { "ref": "Salmos 42:5" },
       "options": [
         { "id": "a", "text": "Esperar em Deus" },
-        { "id": "b", "text": "Confiar só no amigo" },
+        { "id": "b", "text": "Confiar no amigo da casa" },
         { "id": "c", "text": "Desistir da oração" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "7:5 manda não confiar no amigo.",
+        "b": "7:5 manda não confiar no amigo nem no companheiro.",
         "c": "Os textos apontam espera, não desistência."
       }
     },

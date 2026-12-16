@@ -164,7 +164,7 @@
    "options": [
     { "id": "a", "text": "No meio das cinzas" },
     { "id": "b", "text": "No trono da cidade" },
-    { "id": "c", "text": "Dentro do templo" },
+    { "id": "c", "text": "Na porta da cidade" },
     { "id": "d", "text": "À mesa com os amigos" }
    ],
    "correctOptionId": "a",
@@ -172,7 +172,7 @@
    "feedbackCorrect": "O texto o coloca no meio das cinzas com um caco.",
    "feedbackWrong": {
     "b": "Não há trono aqui: há cinzas e um caco.",
-    "c": "O versículo não menciona templo.",
+    "c": "Jó 2:8 o mostra sentado no meio das cinzas, raspando-se com um caco.",
     "d": "Os amigos ainda não aparecem nesta cena."
    },
    "hint": "Veja o lugar onde ele se senta.",
@@ -229,15 +229,15 @@
    "passageB": { "ref": "Contexto", "text": "Mesmo doente e pressionado, Jó não peca falando contra Deus." },
    "options": [
     { "id": "a", "text": "Fidelidade na boca" },
-    { "id": "b", "text": "Fuga da doença" },
-    { "id": "c", "text": "Vitória fácil" }
+    { "id": "b", "text": "Ele cede à mulher" },
+    { "id": "c", "text": "Maldição contra Deus" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "Jó não pecou com seus lábios",
    "feedbackCorrect": "O narrador destaca a fidelidade dos lábios sob a dor.",
    "feedbackWrong": {
-    "b": "Jó não foge: permanece e responde.",
-    "c": "Não há vitória fácil; há fidelidade sob pressão."
+    "b": "Jó 2:10 chama a fala dela de insensata e permanece na resposta.",
+    "c": "Jó 2:10 diz que, em tudo isso, ele não pecou com os lábios."
    },
    "hint": "Pense no que o narrador conclui sobre Jó.",
    "learningObjective": "Ligar o versículo ao fato da fidelidade verbal.",
@@ -286,7 +286,7 @@
    "verseRef": "Jó 2:6–7",
    "options": [
     { "id": "a", "text": "Satanás fere depois da permissão limitada do Senhor" },
-    { "id": "b", "text": "Satanás age sem nenhuma palavra do Senhor" },
+    { "id": "b", "text": "A ferida de Satanás vem antes da fala do Senhor" },
     { "id": "c", "text": "O Senhor fere Jó com as próprias mãos" },
     { "id": "d", "text": "Jó foge antes que Satanás saia" }
    ],
@@ -294,7 +294,7 @@
    "evidenceSpan": "Eis que ele está em tuas mãos, mas preserva a sua vida",
    "feedbackCorrect": "Há permissão com limite; então Satanás sai e fere.",
    "feedbackWrong": {
-    "b": "Há diálogo e limite explícito antes da ferida.",
+    "b": "Jó 2:6 traz a fala do Senhor e o limite; em 2:7 Satanás sai e fere.",
     "c": "Quem fere é Satanás, sob o limite do Senhor.",
     "d": "O texto não mostra fuga de Jó nesse ponto."
    },
@@ -329,15 +329,15 @@
    "verseRef": "Jó 2:7",
    "options": [
     { "id": "a", "text": "Então" },
-    { "id": "b", "text": "Nunca" },
-    { "id": "c", "text": "Talvez" }
+    { "id": "b", "text": "Antes" },
+    { "id": "c", "text": "Porém" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "Então, Satanás saiu da presença do Senhor",
    "feedbackCorrect": "\"Então\" marca o resultado: após a permissão, ele sai e fere.",
    "feedbackWrong": {
-    "b": "Não há \"Nunca\": o texto abre com \"Então\".",
-    "c": "O marcador da sequência é \"Então\"."
+    "b": "Jó 2:7 abre com Então: Satanás sai da presença do Senhor e fere Jó.",
+    "c": "Não é \"Porém\". O versículo diz \"Então\"."
    },
    "hint": "Pense em como o narrador passa da licença à ação.",
    "learningObjective": "Lembrar o marcador de sequência/resultado.",
@@ -352,15 +352,15 @@
    "passageB": { "ref": "Tiago 5:11" },
    "options": [
     { "id": "a", "text": "Paciência sob prova" },
-    { "id": "b", "text": "Riqueza restaurada" },
-    { "id": "c", "text": "Silêncio absoluto" }
+    { "id": "b", "text": "Jó amaldiçoa a Deus" },
+    { "id": "c", "text": "A mulher o convence" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "Jó não pecou com seus lábios",
    "feedbackCorrect": "Tiago aponta a perseverança de Jó; aqui ela aparece nos lábios.",
    "feedbackWrong": {
-    "b": "A restauração vem depois; aqui ainda é a prova.",
-    "c": "Jó fala; o ponto é não pecar ao falar."
+    "b": "Jó 2:10 diz que ele não pecou com os lábios; Tiago 5:11 lembra a paciência.",
+    "c": "Em Jó 2:10 ele responde à mulher e não cede ao pedido de maldição."
    },
    "hint": "Pense no que Tiago celebra em Jó.",
    "learningObjective": "Ligar a fidelidade de Jó ao testemunho de Tiago.",
@@ -453,14 +453,14 @@
    "options": [
     { "id": "a", "text": "lábios" },
     { "id": "b", "text": "amigos" },
-    { "id": "c", "text": "templo" }
+    { "id": "c", "text": "olhos" }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "não pecou com seus lábios",
    "feedbackCorrect": "O termo teológico da cena está na boca: os lábios.",
    "feedbackWrong": {
     "b": "Amigos ainda não entram nesta conclusão.",
-    "c": "Não há templo no fechamento do versículo."
+    "c": "Não é \"olhos\". O versículo diz \"lábios\"."
    },
    "hint": "Última palavra da conclusão do narrador.",
    "learningObjective": "Lembrar o termo que carrega a fidelidade.",

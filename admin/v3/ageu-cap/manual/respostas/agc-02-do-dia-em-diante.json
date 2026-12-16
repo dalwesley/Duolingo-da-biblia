@@ -230,17 +230,17 @@
       "passageA": { "ref": "Ageu 2:18" },
       "passageB": {
         "ref": "Contexto",
-        "text": "A bênção anunciada começa no dia em que o alicerce do templo é posto."
+        "text": "Ageu fala ao povo que voltou do exílio, num dia marcado no calendário."
       },
       "options": [
         { "id": "a", "text": "Marco do alicerce do templo" },
-        { "id": "b", "text": "Fim de toda a lei" },
-        { "id": "c", "text": "Volta imediata ao Egito" }
+        { "id": "b", "text": "Marco do conforto das casas" },
+        { "id": "c", "text": "Marco do fim da bênção" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto não anuncia o fim da lei.",
-        "c": "O texto não fala de volta ao Egito."
+        "b": "O dia marcado é o da fundação do templo, não o das casas.",
+        "c": "Desse dia em diante o Senhor anuncia bênção, não o fim dela."
       }
     },
     {
@@ -291,13 +291,13 @@
         { "id": "a", "text": "O povo e suas ofertas estão imundos perante o Senhor" },
         { "id": "b", "text": "O povo já santificou tudo o que toca" },
         { "id": "c", "text": "As ofertas do povo limpam a nação inteira" },
-        { "id": "d", "text": "Só os sacerdotes estão imundos, não o povo" }
+        { "id": "d", "text": "Os sacerdotes estão imundos, não o povo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O texto diz que a obra e as ofertas são imundas.",
         "c": "O texto não diz que as ofertas limpam a nação.",
-        "d": "O Senhor aplica a palavra a este povo e esta nação."
+        "d": "O Senhor aplica a palavra a este povo e a esta nação."
       }
     },
     {
@@ -354,12 +354,12 @@
       "options": [
         { "id": "a", "text": "Bênção após obediência" },
         { "id": "b", "text": "Fim de toda prometida" },
-        { "id": "c", "text": "Castigo sem aviso prévio" }
+        { "id": "c", "text": "Castigo que chega de surpresa" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Os textos anunciam bênção, não fim das promessas.",
-        "c": "Os textos ligam bênção à resposta do povo, não castigo surpresa."
+        "c": "Ageu e Malaquias ligam a bênção à resposta do povo."
       }
     },
     {
@@ -409,14 +409,14 @@
       "options": [
         { "id": "a", "text": "Santo de empréstimo não limpa; bênção segue a obra retomada" },
         { "id": "b", "text": "Qualquer toque no santo já santifica o povo inteiro" },
-        { "id": "c", "text": "A bênção vem sem relação com o templo" },
-        { "id": "d", "text": "Só o passado de escassez importa, não o dia do alicerce" }
+        { "id": "c", "text": "A bênção vem à parte da obra do templo" },
+        { "id": "d", "text": "O passado de escassez importa mais que o alicerce" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Os sacerdotes dizem que o santo na orla não santifica o tocado.",
-        "c": "A bênção está ligada ao dia da fundação do templo.",
-        "d": "O Senhor manda considerar justamente o dia do alicerce."
+        "c": "A bênção está ligada ao dia em que se fundou o templo.",
+        "d": "O Senhor manda considerar o dia em que se fundou o templo."
       }
     },
     {
@@ -450,12 +450,12 @@
       "options": [
         { "id": "a", "text": "puro" },
         { "id": "b", "text": "imundo" },
-        { "id": "c", "text": "doce" }
+        { "id": "c", "text": "novo" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Puro\" é o oposto do diagnóstico em 2:14.",
-        "c": "\"Doce\" não aparece no diagnóstico das ofertas."
+        "c": "Novo não é o diagnóstico; as ofertas são imundas."
       }
     },
     {

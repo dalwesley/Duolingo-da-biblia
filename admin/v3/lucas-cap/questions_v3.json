@@ -89,15 +89,15 @@
     "options": [
       {
         "id": "a",
-        "text": "O anjo é quem dará à luz o menino"
+        "text": "José é quem dará o nome de Jesus"
       },
       {
         "id": "b",
-        "text": "Ela já é mãe de um menino chamado Jesus"
+        "text": "Ela dará à luz um filho chamado João"
       },
       {
         "id": "c",
-        "text": "José escolherá o nome sem ouvir o anjo"
+        "text": "Ela já é mãe de um menino chamado Jesus"
       },
       {
         "id": "d",
@@ -109,9 +109,9 @@
     "evidenceSpan": "você conceberá e dará à luz um filho, a quem dará o nome de Jesus",
     "feedbackCorrect": "O anjo anuncia a concepção e diz que o filho receberá o nome de Jesus.",
     "feedbackWrong": {
-      "a": "Quem dará à luz é Maria; o anjo anuncia, não gera o menino.",
-      "b": "O anúncio é sobre o que vai acontecer, não sobre um filho que ela já tem.",
-      "c": "O texto diz que ela dará o nome de Jesus, não que José o fará à parte."
+      "a": "O anjo diz que ela dará o nome de Jesus. José não entra nesta fala.",
+      "b": "O anjo diz que ela dará à luz um filho e o chamará Jesus.",
+      "c": "O anúncio é sobre o que vai acontecer, não sobre um filho que ela já tem."
     },
     "hint": "Leia o que ela fará e que nome dará ao filho.",
     "learningObjective": "Identificar o anúncio do filho e do nome de Jesus.",
@@ -222,12 +222,12 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "A saudação que Maria não esperava se explica pela graça que ela achou diante de Deus."
+      "text": "O anjo Gabriel visita uma jovem de Nazaré, noiva de José."
     },
     "options": [
       {
         "id": "a",
-        "text": "Medo sem motivo"
+        "text": "Castigo na saudação"
       },
       {
         "id": "b",
@@ -243,7 +243,7 @@
     "evidenceSpan": "você achou graça diante de Deus",
     "feedbackCorrect": "O anjo explica a saudação: Maria achou graça diante de Deus.",
     "feedbackWrong": {
-      "a": "Ele manda não temer e dá um motivo: a graça, não um medo solto.",
+      "a": "O anjo manda não temer e dá o motivo: ela achou graça diante de Deus.",
       "b": "A visita vem da parte de Deus; a saudação não é um engano."
     },
     "hint": "Veja o motivo que o anjo dá para ela não temer.",
@@ -442,7 +442,7 @@
       },
       {
         "id": "c",
-        "text": "repousará"
+        "text": "voltará"
       }
     ],
     "correctOptionId": "b",
@@ -451,7 +451,7 @@
     "feedbackCorrect": "O anjo responde ao como: o Espírito Santo descerá sobre Maria.",
     "feedbackWrong": {
       "a": "O Espírito não se afasta: ele desce sobre Maria.",
-      "c": "O texto não diz que ele repousará; diz que descerá sobre Maria."
+      "c": "Não é \"voltará\". O versículo diz \"descerá\"."
     },
     "hint": "Veja o verbo ligado ao Espírito Santo no versículo.",
     "learningObjective": "Lembrar a ação do Espírito Santo na resposta do anjo.",
@@ -694,7 +694,7 @@
       },
       {
         "id": "b",
-        "text": "barreiras"
+        "text": "castigos"
       },
       {
         "id": "c",
@@ -707,7 +707,7 @@
     "feedbackCorrect": "O anjo fecha o sinal de Isabel: para Deus não haverá impossíveis.",
     "feedbackWrong": {
       "a": "O texto não fala em obstáculos: diz que não haverá impossíveis.",
-      "b": "Não é barreira que o anjo nega, e sim que haja impossíveis para Deus."
+      "b": "O anjo não fala em castigos. Diz que não haverá impossíveis nas promessas."
     },
     "hint": "Leia o que o anjo exclui diante das promessas de Deus.",
     "learningObjective": "Lembrar o termo com que o anjo fala do poder de Deus.",
@@ -738,7 +738,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sinal só para Isabel"
+        "text": "Promessa feita a Isabel"
       },
       {
         "id": "b",
@@ -754,7 +754,7 @@
     "evidenceSpan": "O Espírito Santo descerá sobre você",
     "feedbackCorrect": "Mateus confirma o anjo: o que é gerado em Maria é do Espírito Santo.",
     "feedbackWrong": {
-      "a": "Isabel é o sinal em Lucas 1:36; a ponte aqui é o Espírito Santo.",
+      "a": "Isabel é o sinal em Lucas 1:36. A ponte destes textos é o Espírito Santo.",
       "c": "Os dois textos afastam a ideia de que o filho vem de José."
     },
     "hint": "Veja a origem que Mateus dá ao que há em Maria.",
@@ -992,11 +992,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Volta sem falar com eles"
+        "text": "Sumiço entre os viajantes"
       },
       {
         "id": "b",
-        "text": "Sumiço entre os viajantes"
+        "text": "Silêncio diante dos pais"
       },
       {
         "id": "c",
@@ -1008,8 +1008,8 @@
     "evidenceSpan": "estar na casa de meu Pai",
     "feedbackCorrect": "A fala dele e o contexto dizem o mesmo: o lugar dele é a casa do Pai.",
     "feedbackWrong": {
-      "a": "Ele responde aos pais. O vínculo é a casa, não o silêncio.",
-      "b": "O sumiço é o que os pais temeram. Jesus fala de outro lugar."
+      "a": "O sumiço é o que os pais temeram. Jesus fala de outro lugar.",
+      "b": "Ele responde aos pais. O vínculo é estar na casa do Pai."
     },
     "hint": "Veja o lugar que a resposta de Jesus nomeia.",
     "learningObjective": "Ligar a fala de Jesus ao fato de que a casa do Pai é o lugar dele.",
@@ -1757,7 +1757,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ira sem qualquer aviso"
+        "text": "Ira no lugar do fruto"
       },
       {
         "id": "b",
@@ -1773,7 +1773,7 @@
     "evidenceSpan": "Produzam frutos dignos de arrependimento",
     "feedbackCorrect": "João pede fruto e barra a frase sobre ter Abraão por pai.",
     "feedbackWrong": {
-      "a": "A ira é o alerta. O vínculo aqui é o fruto diante da origem.",
+      "a": "A ira é o alerta de outro verso. Aqui o pedido é o fruto, não a origem.",
       "c": "As pedras mostram que Deus não depende da origem. O pedido segue sendo o fruto."
     },
     "hint": "Compare o pedido de fruto com a frase sobre Abraão.",
@@ -1968,7 +1968,7 @@
       },
       {
         "id": "b",
-        "text": "devido"
+        "text": "inventado"
       },
       {
         "id": "c",
@@ -1981,7 +1981,7 @@
     "feedbackCorrect": "O teto do cobro é o que já foi estabelecido, não um valor inventado ali.",
     "feedbackWrong": {
       "a": "João não diz cobrado. Ele aponta o que já foi estabelecido.",
-      "b": "Devido se aproxima, mas a palavra do versículo é estabelecido."
+      "b": "Inventado não é a palavra. João aponta o que já foi estabelecido."
     },
     "hint": "Leia o limite no fim da frase dita aos publicanos.",
     "learningObjective": "Lembrar a palavra que marca o teto do cobro.",
@@ -2128,11 +2128,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A ordem vale só para a túnica e esquece o alimento"
+        "text": "A ordem para na túnica e o alimento fica de fora"
       },
       {
         "id": "b",
-        "text": "Basta a boa intenção, sem mexer no que se possui"
+        "text": "Basta querer o bem e guardar as duas túnicas"
       },
       {
         "id": "c",
@@ -2140,7 +2140,7 @@
       },
       {
         "id": "d",
-        "text": "João manda ficar sem nada, não só repartir o extra"
+        "text": "João manda entregar a casa e sair do ofício"
       }
     ],
     "correctOptionId": "c",
@@ -2148,9 +2148,9 @@
     "evidenceSpan": "compartilhe com quem não tem",
     "feedbackCorrect": "O fruto aqui é gesto: repartir com quem não tem, e fazer o mesmo com o alimento.",
     "feedbackWrong": {
-      "a": "O alimento entra na mesma ordem. A frase seguinte manda fazer o mesmo.",
-      "b": "João não para na intenção. Ele pede um gesto com túnica e alimento.",
-      "d": "O texto não manda ficar sem nada. Manda repartir quando se tem a mais."
+      "a": "O alimento entra na mesma ordem. Quem tem comida deve fazer o mesmo.",
+      "b": "João não para na intenção. Ele pede partilhar túnica e alimento.",
+      "d": "O texto não manda abandonar a casa. Manda repartir quando se tem a mais."
     },
     "hint": "Veja o que João manda fazer com o que sobra.",
     "learningObjective": "Escolher a leitura em que o arrependimento reparte o extra.",
@@ -2220,7 +2220,7 @@
     "options": [
       {
         "id": "a",
-        "text": "obediência"
+        "text": "temor"
       },
       {
         "id": "b",
@@ -2228,7 +2228,7 @@
       },
       {
         "id": "c",
-        "text": "conversão"
+        "text": "sacrifício"
       }
     ],
     "correctOptionId": "b",
@@ -2236,8 +2236,8 @@
     "evidenceSpan": "frutos dignos de arrependimento",
     "feedbackCorrect": "O termo da cena é arrependimento: o fruto tem de ser digno dele.",
     "feedbackWrong": {
-      "a": "Obediência é próxima, mas a palavra do texto é arrependimento.",
-      "c": "Conversão é próxima, mas o versículo nomeia o arrependimento."
+      "a": "Temor não é a palavra. João pede frutos dignos de arrependimento.",
+      "c": "O versículo não pede sacrifício. Os frutos devem ser dignos de arrependimento."
     },
     "hint": "Olhe de que os frutos devem ser dignos, logo no início.",
     "learningObjective": "Lembrar o termo que nomeia a virada pedida por João.",
@@ -2901,11 +2901,11 @@
       },
       {
         "id": "c",
-        "text": "A unção fica na leitura, sem missão aos pobres e aos cativos"
+        "text": "A unção serve para cobrar dos cativos o que devem"
       },
       {
         "id": "d",
-        "text": "Jesus só lê Isaías, sem aplicar a Escritura à sua missão"
+        "text": "A unção vem da plateia para Jesus na leitura"
       }
     ],
     "correctOptionId": "b",
@@ -2914,8 +2914,8 @@
     "feedbackCorrect": "A unção envia boas-novas aos pobres e libertação aos cativos.",
     "feedbackWrong": {
       "a": "O texto não joga a libertação para um tempo distante. O envio já está na unção.",
-      "c": "A unção não para na fala. O texto inclui libertação aos cativos.",
-      "d": "Ele não fica na citação. O envio aos pobres e aos cativos integra a unção."
+      "c": "A unção não cobra dívida. Ela envia a proclamar libertação aos cativos.",
+      "d": "Quem é ungido é ele, pelo Espírito. A unção o envia aos pobres e aos cativos."
     },
     "hint": "Veja a quem o ungido é enviado no próprio versículo.",
     "learningObjective": "Escolher a leitura da missão que o texto da unção sustenta.",
@@ -3149,15 +3149,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Afastar o barco só um pouco da praia"
-      },
-      {
-        "id": "b",
         "text": "Continuar na praia lavando as redes"
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Ensinar a multidão no lugar de Jesus"
+      },
+      {
+        "id": "c",
+        "text": "Manter o barco parado na beira da praia"
       },
       {
         "id": "d",
@@ -3169,9 +3169,9 @@
     "evidenceSpan": "Vá para o largo e lance suas redes para pescar",
     "feedbackCorrect": "Jesus manda Simão ir para o largo e lançar as redes para pescar.",
     "feedbackWrong": {
-      "a": "Afastar um pouco da praia foi o pedido para ensinar. A ordem seguinte é ir para o largo.",
-      "b": "Lavar as redes é a cena anterior. A ordem agora é lançar as redes no largo.",
-      "c": "Quem ensinava do barco era Jesus. A ordem a Simão é ir pescar."
+      "a": "Lavar as redes é a cena anterior. A ordem agora é lançar as redes no largo.",
+      "b": "Quem ensinava do barco era Jesus. A ordem a Simão é ir pescar.",
+      "c": "Ficar na beira foi o pedido para ensinar. Agora a ordem é ir para o largo."
     },
     "hint": "Leia a ordem que Jesus dá a Simão no fim do ensino.",
     "learningObjective": "Identificar a ordem de Jesus para Simão lançar as redes no largo.",
@@ -3542,7 +3542,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ensino só na beira"
+        "text": "Ensino parado na beira"
       },
       {
         "id": "b",
@@ -3558,7 +3558,7 @@
     "evidenceSpan": "você será pescador de homens",
     "feedbackCorrect": "Nos dois textos Jesus chama pescadores para reunir pessoas.",
     "feedbackWrong": {
-      "a": "O ensino na beira abre Lucas 5. O elo entre os textos é o novo ofício.",
+      "a": "O ensino na beira abre Lucas 5. O elo entre os textos é pescar gente.",
       "c": "Tiago e João aparecem como sócios. O elo é o chamado para pescar gente."
     },
     "hint": "Compare o ofício que Jesus anuncia nos dois textos.",
@@ -3670,7 +3670,7 @@
       },
       {
         "id": "d",
-        "text": "Ele sente só medo, sem se ver pecador"
+        "text": "Ele sente pavor e não se declara pecador"
       }
     ],
     "correctOptionId": "c",
@@ -3680,7 +3680,7 @@
     "feedbackWrong": {
       "a": "A fala confessa pecado. O pedido de afastamento nasce dessa confissão.",
       "b": "Simão diz que a noite não deu nada. A quantidade vem sob a palavra.",
-      "d": "A frase de Pedro afirma que ele é pecador."
+      "d": "A frase de Pedro afirma que ele é pecador, aos pés de Jesus."
     },
     "hint": "Compare cada leitura com a frase final de Pedro.",
     "learningObjective": "Escolher a leitura da reação de Pedro que o versículo sustenta.",
@@ -4515,11 +4515,11 @@
     "options": [
       {
         "id": "a",
-        "text": "cisco"
+        "text": "falha"
       },
       {
         "id": "b",
-        "text": "falha"
+        "text": "lágrima"
       },
       {
         "id": "c",
@@ -4531,8 +4531,8 @@
     "evidenceSpan": "não percebe a trave que está no seu próprio olho",
     "feedbackCorrect": "A trave é a falta grande no próprio olho, fácil de deixar passar.",
     "feedbackWrong": {
-      "a": "O cisco é o que se observa no irmão; no próprio olho há outra coisa.",
-      "b": "O versículo dá nome ao que passa despercebido: é a trave."
+      "a": "O versículo dá nome ao que passa despercebido: é a trave.",
+      "b": "Não é \"lágrima\". O versículo diz \"trave\"."
     },
     "hint": "É o objeto grande, citado depois do contraste.",
     "learningObjective": "Lembrar o termo que nomeia a falta ignorada no próprio olho.",
@@ -4567,7 +4567,7 @@
       },
       {
         "id": "b",
-        "text": "Julgar sem olhar a si"
+        "text": "Julgar o irmão primeiro"
       },
       {
         "id": "c",
@@ -4579,7 +4579,7 @@
     "evidenceSpan": "tire primeiro a trave do seu olho",
     "feedbackCorrect": "Os dois textos pedem ajuda ao irmão com o olhar voltado para si.",
     "feedbackWrong": {
-      "b": "Lucas não separa o juízo do exame; a falta própria vem primeiro.",
+      "b": "A falta própria vem primeiro. A ajuda ao irmão começa por aí.",
       "c": "A queda no barranco é Lucas 6:39 e não forma esta ponte."
     },
     "hint": "Veja o cuidado consigo em quem vai corrigir o outro.",
@@ -4769,11 +4769,11 @@
     "options": [
       {
         "id": "a",
-        "text": "óleo"
+        "text": "vinho"
       },
       {
         "id": "b",
-        "text": "água"
+        "text": "incenso"
       },
       {
         "id": "c",
@@ -4785,8 +4785,8 @@
     "evidenceSpan": "ungiu os meus pés com bálsamo",
     "feedbackCorrect": "Os pés foram ungidos com bálsamo; o óleo é o que faltou na cabeça.",
     "feedbackWrong": {
-      "a": "O óleo está na falta de Simão, na cabeça, não nos pés.",
-      "b": "Água pertence a outro versículo; aqui o que unge é o bálsamo."
+      "a": "Vinho não unge os pés neste versículo. Ela usa bálsamo.",
+      "b": "O texto não fala em incenso. O que ela põe nos pés é bálsamo."
     },
     "hint": "Veja o que foi posto nos pés, não o que faltou na cabeça.",
     "learningObjective": "Lembrar com o que a mulher ungiu os pés de Jesus.",
@@ -4812,7 +4812,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "O tamanho do amor acompanha o tamanho do perdão recebido."
+      "text": "Jesus está à mesa na casa de Simão, um fariseu, quando uma mulher entra."
     },
     "options": [
       {
@@ -4944,7 +4944,7 @@
       },
       {
         "id": "d",
-        "text": "Ela apenas repete o que Simão já fez"
+        "text": "Ela copia o cuidado que Simão já ofereceu"
       }
     ],
     "correctOptionId": "c",
@@ -4954,7 +4954,7 @@
     "feedbackWrong": {
       "a": "Simão é quem deixou de oferecer o cuidado, não quem superou.",
       "b": "Jesus não iguala os dois; mostra falta nele e cuidado nela.",
-      "d": "Ela não repete Simão; faz o que ele deixou de fazer."
+      "d": "Ela não copia Simão. Faz o que ele deixou de fazer."
     },
     "hint": "Repare na virada no meio do versículo.",
     "learningObjective": "Relacionar a recusa de Simão ao cuidado da mulher.",
@@ -5284,11 +5284,11 @@
       },
       {
         "id": "b",
-        "text": "casa"
+        "text": "lei"
       },
       {
         "id": "c",
-        "text": "paz"
+        "text": "oferta"
       }
     ],
     "correctOptionId": "a",
@@ -5296,8 +5296,8 @@
     "evidenceSpan": "A tua fé te salvou",
     "feedbackCorrect": "Jesus atribui a salvação à fé; a paz é só a despedida.",
     "feedbackWrong": {
-      "b": "A casa é o lugar da cena; Jesus não diz que ela salvou.",
-      "c": "A paz vem depois, no envio; não é o que a salvou."
+      "b": "A lei não é o que a salvou. Jesus diz que a fé dela a salvou.",
+      "c": "Não é \"oferta\". O versículo diz \"fé\"."
     },
     "hint": "Distinga o que salva do que vem na despedida.",
     "learningObjective": "Lembrar o termo a que Jesus atribui a salvação da mulher.",
@@ -5332,7 +5332,7 @@
       },
       {
         "id": "b",
-        "text": "Partida sem salvação"
+        "text": "Partida antes do perdão"
       },
       {
         "id": "c",
@@ -5345,7 +5345,7 @@
     "feedbackCorrect": "Nos dois textos aparece a pergunta sobre quem perdoa pecados.",
     "feedbackWrong": {
       "a": "O versículo não elogia a recepção; pergunta sobre o perdão.",
-      "b": "A partida em paz está no versículo seguinte, não nesta pergunta."
+      "b": "A partida em paz está no versículo seguinte. Aqui perguntam quem perdoa pecados."
     },
     "hint": "Compare a pergunta da mesa com a dos escribas.",
     "learningObjective": "Ligar a pergunta de Lucas 7:49 à cena em que Jesus perdoa pecados.",
@@ -5965,7 +5965,7 @@
       },
       {
         "id": "d",
-        "text": "O temor dos discípulos é só pânico sem admiração"
+        "text": "O temor dos discípulos fica em pânico vazio"
       }
     ],
     "correctOptionId": "a",
@@ -5975,7 +5975,7 @@
     "feedbackWrong": {
       "b": "A calmaria não chega sozinha. Ela segue a repreensão de Jesus.",
       "c": "A fé é pergunta depois da calmaria, não a causa do cessar.",
-      "d": "O texto não deixa o temor sozinho: fala em temor e admiração."
+      "d": "O relato junta temor e admiração. O pânico não fica vazio."
     },
     "hint": "Siga a ordem do relato e o par de sentimentos.",
     "learningObjective": "Distinguir a leitura que o texto sustenta sobre calmaria e temor.",
@@ -6341,7 +6341,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "No caminho, um homem oferece seguir Jesus para onde ele for."
+      "text": "Jesus, a caminho de Jerusalém, passa por um povoado que não o recebeu."
     },
     "options": [
       {
@@ -6721,7 +6721,7 @@
       },
       {
         "id": "b",
-        "text": "O arado só descreve o serviço no campo"
+        "text": "Despedir-se primeiro deixa a pessoa apta"
       },
       {
         "id": "c",
@@ -6729,7 +6729,7 @@
       },
       {
         "id": "d",
-        "text": "Despedir-se primeiro deixa a pessoa apta"
+        "text": "Despedir-se da família abre o Reino"
       }
     ],
     "correctOptionId": "c",
@@ -6738,8 +6738,8 @@
     "feedbackCorrect": "Jesus liga o olhar para trás à perda da aptidão para o Reino.",
     "feedbackWrong": {
       "a": "O texto não abre exceção para intenção. Ninguém nessa condição é apto.",
-      "b": "A imagem responde a um pedido de despedida, não a uma aula de lavoura.",
-      "d": "Despedir-se primeiro é o pedido recusado, não o que torna alguém apto."
+      "b": "Despedir-se primeiro é o pedido recusado, não o que torna alguém apto.",
+      "d": "Não é \"Despedir-se da família abre o Reino\". O versículo diz \"Olhar para trás tira a aptidão para o Reino\"."
     },
     "hint": "Compare o pedido de despedida com a imagem que Jesus usa.",
     "learningObjective": "Escolher a leitura que o diálogo sustenta sobre olhar para trás.",
@@ -6976,11 +6976,11 @@
       },
       {
         "id": "b",
-        "text": "Pediu que o sacerdote pagasse a conta"
+        "text": "Partiu e deixou a conta com o ferido"
       },
       {
         "id": "c",
-        "text": "Seguiu viagem sem deixar pagamento"
+        "text": "Pediu que o sacerdote pagasse a conta"
       },
       {
         "id": "d",
@@ -6992,8 +6992,8 @@
     "evidenceSpan": "tomou dois denários, entregou-os ao hospedeiro",
     "feedbackCorrect": "No dia seguinte ele entrega dois denários ao hospedeiro.",
     "feedbackWrong": {
-      "b": "Quem recebe o valor é o hospedeiro, não o sacerdote.",
-      "c": "Ele não sai sem pagar: entrega dois denários antes de partir.",
+      "b": "Ele não deixa a conta com o ferido. Entrega dois denários ao hospedeiro.",
+      "c": "Quem recebe o valor é o hospedeiro, não o sacerdote.",
       "d": "Ele não devolve o ferido à estrada; deixa recursos com o hospedeiro."
     },
     "hint": "Veja o que ele entrega ao hospedeiro antes de partir.",
@@ -7062,7 +7062,7 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "dúvida"
       },
       {
         "id": "b",
@@ -7078,7 +7078,7 @@
     "evidenceSpan": "teve compaixão",
     "feedbackCorrect": "Ao ver o ferido, o samaritano teve compaixão e não passou adiante.",
     "feedbackWrong": {
-      "a": "O versículo não fala em medo; nomeia compaixão ao vê-lo.",
+      "a": "O versículo não fala em dúvida. Ao vê-lo, o samaritano teve compaixão.",
       "b": "Não é pressa: o texto diz que ele teve compaixão."
     },
     "hint": "Observe o sentimento logo depois de ele ver o ferido.",
@@ -7110,7 +7110,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Origem do viajante"
+        "text": "Quem ficou longe foi o próximo"
       },
       {
         "id": "b",
@@ -7118,7 +7118,7 @@
       },
       {
         "id": "c",
-        "text": "Distância do ferido"
+        "text": "A origem decide quem é próximo"
       }
     ],
     "correctOptionId": "b",
@@ -7126,8 +7126,8 @@
     "evidenceSpan": "Aquele que mostrou misericórdia",
     "feedbackCorrect": "A resposta liga o próximo a quem mostrou misericórdia e agiu.",
     "feedbackWrong": {
-      "a": "A origem do viajante não define quem foi o próximo.",
-      "c": "Distância é o gesto de quem passou de largo, não o da resposta."
+      "a": "Quem passou de largo não é a resposta. O próximo é quem mostrou misericórdia.",
+      "c": "A resposta não usa a origem. Aponta quem mostrou misericórdia e agiu."
     },
     "hint": "Ligue a resposta do versículo à pergunta do mestre.",
     "learningObjective": "Ligar a resposta de Lucas 10:37 à pergunta sobre quem é o próximo.",
@@ -7621,7 +7621,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Rito longe do ferido"
+        "text": "Pena que não trata a ferida"
       },
       {
         "id": "b",
@@ -7629,7 +7629,7 @@
       },
       {
         "id": "c",
-        "text": "Sentimento sem gesto algum"
+        "text": "Rito longe do ferido"
       }
     ],
     "correctOptionId": "b",
@@ -7637,8 +7637,8 @@
     "evidenceSpan": "tratou de suas feridas",
     "feedbackCorrect": "João pede amor em ações; o samaritano trata, leva e cuida.",
     "feedbackWrong": {
-      "a": "O vínculo não é um rito distante; é o cuidado feito de perto.",
-      "c": "Ele não fica no sentimento: trata as feridas e segue no cuidado."
+      "a": "Ele não fica na pena. Trata as feridas e segue no cuidado.",
+      "c": "O vínculo não é um rito distante; é o cuidado feito de perto."
     },
     "hint": "Veja se o bem fica na intenção ou chega ao gesto.",
     "learningObjective": "Ligar o cuidado concreto do samaritano ao amor em ações.",
@@ -7870,7 +7870,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Um amigo chegou de viagem e não há nada em casa para oferecer."
+      "text": "Jesus ensina os discípulos sobre oração e conta uma parábola passada à meia-noite."
     },
     "options": [
       {
@@ -7998,7 +7998,7 @@
       },
       {
         "id": "c",
-        "text": "O Pai dorme e só atende quem insiste muito"
+        "text": "O Pai dorme na cama e atende por cansaço"
       },
       {
         "id": "d",
@@ -8011,7 +8011,7 @@
     "feedbackCorrect": "O quanto mais sobe dos pais humanos ao Pai, que dá o Espírito Santo.",
     "feedbackWrong": {
       "a": "O argumento não diminui o Pai. Ele dá além do que pais maus sabem dar.",
-      "c": "Quem está na cama é o amigo da parábola, não o Pai celestial.",
+      "c": "O Pai celestial dá o Espírito Santo. Quem está na cama é o amigo da parábola.",
       "d": "Pedra e cobra são o que um pai não dá. O Pai dá o Espírito Santo."
     },
     "hint": "Observe a comparação que começa em quanto mais.",
@@ -8086,7 +8086,7 @@
       },
       {
         "id": "b",
-        "text": "amizade"
+        "text": "ameaça"
       },
       {
         "id": "c",
@@ -8099,7 +8099,7 @@
     "feedbackCorrect": "Ele se levanta por causa da importunação, não por ser amigo.",
     "feedbackWrong": {
       "a": "A viagem explica a visita, não o motivo de ele sair da cama.",
-      "b": "A amizade é o motivo que o texto diz não bastar para ele se levantar."
+      "b": "Não é \"ameaça\". O versículo diz \"importunação\"."
     },
     "hint": "Olhe o motivo citado logo depois de todavia.",
     "learningObjective": "Lembrar o motivo que leva o homem a dar o que falta.",
@@ -8250,15 +8250,15 @@
       },
       {
         "id": "b",
-        "text": "Deus é o vizinho e só atende depois de cansar"
+        "text": "A porta fechada é a última palavra do homem"
       },
       {
         "id": "c",
-        "text": "Os filhos na cama anulam o pedido feito"
+        "text": "Ele se levanta porque aquele homem é seu amigo"
       },
       {
         "id": "d",
-        "text": "A porta fechada encerra o pedido sem mudança"
+        "text": "A cama dos filhos é o que decide a recusa"
       }
     ],
     "correctOptionId": "a",
@@ -8266,9 +8266,9 @@
     "evidenceSpan": "levantará, todavia, por causa da importunação, e lhe dará tudo o que necessitar",
     "feedbackCorrect": "Ele recusa de início, mas a importunação o faz dar o que falta.",
     "feedbackWrong": {
-      "b": "O vizinho é o caso menor. Jesus não diz que o Pai age por cansaço.",
-      "c": "Os filhos explicam a desculpa inicial, não o fim da história.",
-      "d": "A recusa não é a última palavra. Ele se levanta e dá o necessário."
+      "b": "A porta fechada é a desculpa. Ele se levanta e dá tudo o que falta.",
+      "c": "Lucas 11:8 diz que ele não se levanta por ser amigo, e sim pela importunação.",
+      "d": "Os filhos na cama explicam a desculpa. A importunação é o que o levanta."
     },
     "hint": "Compare a desculpa do versículo 7 com o desfecho do 8.",
     "learningObjective": "Distinguir a recusa inicial do desfecho causado pela importunação.",
@@ -8510,11 +8510,11 @@
       },
       {
         "id": "c",
-        "text": "Poucos dias sem celeiro"
+        "text": "Até a venda dos bens"
       },
       {
         "id": "d",
-        "text": "Só até vender tudo"
+        "text": "Poucos dias e a casa vazia"
       }
     ],
     "correctOptionId": "a",
@@ -8523,8 +8523,8 @@
     "feedbackCorrect": "Ele fala à alma em muitos bens por muitos anos e manda que ela descanse.",
     "feedbackWrong": {
       "b": "Não há viagem. O plano é depósito, descanso, comida, bebida e festa.",
-      "c": "Não há prazo curto. Ele conta com muitos anos e convida a alma ao descanso.",
-      "d": "Ele não fala em vender. Quer guardar os bens e descansar por muitos anos."
+      "c": "O plano é guardar os bens por muitos anos. Vender não entra na fala.",
+      "d": "Ele fala em muitos anos de descanso, não em poucos dias de casa vazia."
     },
     "hint": "Ouça o prazo que ele anuncia à própria alma.",
     "learningObjective": "Observar o prazo e o descanso que o rico anuncia à sua alma.",
@@ -8600,7 +8600,7 @@
       },
       {
         "id": "c",
-        "text": "celeiros"
+        "text": "animais"
       }
     ],
     "correctOptionId": "b",
@@ -8609,7 +8609,7 @@
     "feedbackCorrect": "A pergunta dele é onde guardar os frutos da colheita abundante.",
     "feedbackWrong": {
       "a": "O rico não fala de amigos; quer guardar os frutos.",
-      "c": "Celeiros entram no plano seguinte. Aqui falta lugar para os frutos."
+      "c": "Não é \"animais\". O versículo diz \"frutos\"."
     },
     "hint": "Olhe o último substantivo da pergunta dele.",
     "learningObjective": "Lembrar o que o rico diz não ter onde guardar.",
@@ -9023,7 +9023,7 @@
       },
       {
         "id": "d",
-        "text": "Qualquer plano futuro sempre erra"
+        "text": "Guardar por muitos anos agrada a Deus"
       }
     ],
     "correctOptionId": "c",
@@ -9033,7 +9033,7 @@
     "feedbackWrong": {
       "a": "Ser rico para com Deus não é ter mais bens que os outros.",
       "b": "A colheita não é o problema. O nome vem depois, sobre o plano só para si.",
-      "d": "O texto não proíbe todo plano. Confronta a certeza de muitos anos só para si."
+      "d": "O texto não elogia o plano de muitos anos. Confronta quem acumula para si."
     },
     "hint": "Compare cada leitura com a última frase da parábola.",
     "learningObjective": "Escolher a leitura que o fechamento da parábola sustenta.",
@@ -9151,7 +9151,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Colheita sem dono"
+        "text": "Colheita já perdida"
       },
       {
         "id": "b",
@@ -9167,7 +9167,7 @@
     "evidenceSpan": "acumula tesouros para si",
     "feedbackCorrect": "Os dois textos tratam de ajuntar tesouro para si, não de outra medida de vida.",
     "feedbackWrong": {
-      "a": "Nenhum dos dois textos gira em torno de uma colheita sem dono.",
+      "a": "Nenhum dos dois textos gira em torno de uma colheita perdida. O elo é o tesouro para si.",
       "c": "Os anos não estão garantidos. O elo é o tesouro ajuntado para si."
     },
     "hint": "Veja para quem os dois textos dizem que o tesouro é ajuntado.",
@@ -9409,7 +9409,7 @@
       },
       {
         "id": "b",
-        "text": "Festa da multidão"
+        "text": "Alegria da multidão"
       },
       {
         "id": "c",
@@ -9421,7 +9421,7 @@
     "evidenceSpan": "você está livre da sua doença",
     "feedbackCorrect": "Jesus declara a mulher livre da doença que a prendia havia anos.",
     "feedbackWrong": {
-      "b": "A alegria do povo fecha a cena; o elo é a doença.",
+      "b": "A alegria do povo fecha a cena. Aqui Jesus fala da doença.",
       "c": "A indignação do chefe vem depois; aqui Jesus fala da doença."
     },
     "hint": "Relacione a frase de Jesus com o sofrimento ao lado.",
@@ -9613,7 +9613,7 @@
     "options": [
       {
         "id": "a",
-        "text": "lentamente"
+        "text": "devagar"
       },
       {
         "id": "b",
@@ -9621,7 +9621,7 @@
       },
       {
         "id": "c",
-        "text": "devagar"
+        "text": "depois"
       }
     ],
     "correctOptionId": "b",
@@ -9629,8 +9629,8 @@
     "evidenceSpan": "imediatamente se endireitou",
     "feedbackCorrect": "O endireitar não espera: acontece na hora em que as mãos a tocam.",
     "feedbackWrong": {
-      "a": "O texto não descreve um processo lento; o efeito é na hora.",
-      "c": "Não há demora no relato; o endireitar vem junto das mãos."
+      "a": "Não há demora no relato; o endireitar vem junto das mãos.",
+      "c": "Não foi depois. Ela se endireitou imediatamente, ao receber as mãos."
     },
     "hint": "Veja o advérbio logo depois das mãos de Jesus.",
     "learningObjective": "Compreender que o endireitar é resultado imediato das mãos de Jesus.",
@@ -9877,7 +9877,7 @@
       },
       {
         "id": "c",
-        "text": "salva"
+        "text": "presa"
       }
     ],
     "correctOptionId": "b",
@@ -9886,7 +9886,7 @@
     "feedbackCorrect": "A palavra de Jesus não adia: ele a declara livre da doença.",
     "feedbackWrong": {
       "a": "Jesus não a acusa: declara-a livre.",
-      "c": "Salva também caberia, mas o texto diz outra coisa."
+      "c": "Jesus não a declara presa. Ele diz que ela está livre da doença."
     },
     "hint": "Ouça a declaração de Jesus à mulher.",
     "learningObjective": "Lembrar o termo com que Jesus declara o fim da doença.",
@@ -10045,7 +10045,7 @@
       },
       {
         "id": "d",
-        "text": "Somente quem preparou a ceia na casa"
+        "text": "Quem cozinhou a ceia dentro da casa"
       }
     ],
     "correctOptionId": "a",
@@ -10055,7 +10055,7 @@
     "feedbackWrong": {
       "b": "Esses três se desculparam; a nova ordem busca outra gente.",
       "c": "Amigos e vizinhos ricos não são o grupo desta ordem.",
-      "d": "O servo é quem sai; ele não é o grupo a ser trazido."
+      "d": "O servo é quem sai. A ordem traz os pobres, os aleijados, os cegos e os coxos."
     },
     "hint": "Olhe a lista no fim da ordem do dono.",
     "learningObjective": "Reconhecer quem o dono manda trazer depois das desculpas.",
@@ -10546,7 +10546,7 @@
       },
       {
         "id": "b",
-        "text": "Só os primeiros chamados provam a ceia"
+        "text": "Os primeiros chamados é que provam a ceia"
       },
       {
         "id": "c",
@@ -10562,7 +10562,7 @@
     "evidenceSpan": "para que a minha casa se encha",
     "feedbackCorrect": "A casa se enche com quem foi buscado; os primeiros ficam de fora.",
     "feedbackWrong": {
-      "b": "O texto diz o contrário: os primeiros não provarão a ceia.",
+      "b": "O texto diz o contrário: os primeiros convidados não provarão a ceia.",
       "c": "O dono não espera; irado, manda buscar outra gente logo.",
       "d": "A recusa não encerra a ceia; o dono manda encher a casa."
     },
@@ -11191,7 +11191,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Silêncio sem arrependimento"
+        "text": "Silêncio depois da volta"
       },
       {
         "id": "b",
@@ -11207,7 +11207,7 @@
     "evidenceSpan": "E começaram a se alegrar",
     "feedbackCorrect": "Os dois textos ligam júbilo a quem se arrepende e volta.",
     "feedbackWrong": {
-      "a": "Não há silêncio; Lucas 15:10 fala em júbilo pelo arrependido.",
+      "a": "Não há silêncio. Lucas 15:10 fala em júbilo por quem se arrepende.",
       "c": "Nenhum dos textos cobra os bens; os dois falam de alegria."
     },
     "hint": "Compare o motivo da alegria nos dois trechos.",
@@ -11315,7 +11315,7 @@
       },
       {
         "id": "c",
-        "text": "A roupa só vem após pagar a dívida"
+        "text": "A roupa espera o pagamento da dívida"
       },
       {
         "id": "d",
@@ -11328,7 +11328,7 @@
     "feedbackCorrect": "A ordem é a melhor roupa, sinal de honra, não de posto de servo.",
     "feedbackWrong": {
       "a": "O pai não confirma o posto de servo; manda vestir a melhor roupa.",
-      "c": "Não há condição de pagamento; a ordem da roupa é imediata.",
+      "c": "Não há condição de pagamento. A ordem da melhor roupa é imediata.",
       "d": "Nada o manda de volta aos porcos; a ordem é vestir e honrar."
     },
     "hint": "Leia a primeira ordem que o pai dá aos servos.",
@@ -11455,7 +11455,7 @@
       },
       {
         "id": "c",
-        "text": "Festa apenas para justos"
+        "text": "Festa reservada aos justos"
       }
     ],
     "correctOptionId": "b",
@@ -11464,7 +11464,7 @@
     "feedbackCorrect": "Lucas 19:10 diz a mesma busca: buscar e salvar os perdidos.",
     "feedbackWrong": {
       "a": "Não se trata de devolver herança; trata de achar o perdido.",
-      "c": "A festa não é só para justos; o pai festeja o filho que se perdeu."
+      "c": "A festa não fica com os justos. O pai festeja o filho que se tinha perdido."
     },
     "hint": "Veja o que o Filho do Homem veio fazer.",
     "learningObjective": "Ligar o filho encontrado à missão de buscar os perdidos.",
@@ -11661,7 +11661,7 @@
       },
       {
         "id": "c",
-        "text": "ouro"
+        "text": "algodão"
       }
     ],
     "correctOptionId": "b",
@@ -11670,7 +11670,7 @@
     "feedbackCorrect": "Com a púrpura, o rico se vestia de linho finíssimo.",
     "feedbackWrong": {
       "a": "Veludo não está no versículo; o tecido citado é outro.",
-      "c": "Ouro não está no versículo; o tecido citado é outro."
+      "c": "Algodão não está no versículo. Junto da púrpura, ele se veste de linho."
     },
     "hint": "Veja o tecido nomeado logo depois da púrpura.",
     "learningObjective": "Lembrar o tecido fino com que o rico se vestia.",
@@ -11696,7 +11696,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Um rico vive em festa todos os dias, vestido com luxo."
+      "text": "Jesus conta uma parábola aos fariseus que amavam o dinheiro."
     },
     "options": [
       {
@@ -11908,7 +11908,7 @@
     "options": [
       {
         "id": "a",
-        "text": "caminho"
+        "text": "muro"
       },
       {
         "id": "b",
@@ -11916,7 +11916,7 @@
       },
       {
         "id": "c",
-        "text": "muro"
+        "text": "rio"
       }
     ],
     "correctOptionId": "b",
@@ -11924,8 +11924,8 @@
     "evidenceSpan": "um grande abismo",
     "feedbackCorrect": "Entre os dois lados está estabelecido um grande abismo.",
     "feedbackWrong": {
-      "a": "Não é caminho. O texto fala de um grande abismo.",
-      "c": "Não é muro. O texto fala de um grande abismo."
+      "a": "Não é muro. O texto fala de um grande abismo.",
+      "c": "Não é \"rio\". O versículo diz \"abismo\"."
     },
     "hint": "Veja o substantivo que vem depois de grande.",
     "learningObjective": "Lembrar o que separa os dois lados depois da morte.",
@@ -12171,7 +12171,7 @@
       },
       {
         "id": "c",
-        "text": "sigam"
+        "text": "leiam"
       }
     ],
     "correctOptionId": "a",
@@ -12180,7 +12180,7 @@
     "feedbackCorrect": "Abraão não pede outro sinal. Ele manda que os ouçam.",
     "feedbackWrong": {
       "b": "Temer não aparece. O verbo de Abraão é ouçam.",
-      "c": "Seguir não é o verbo da frase. Abraão diz que os ouçam."
+      "c": "Ler não é o verbo de Abraão. Ele diz que ouçam Moisés e os Profetas."
     },
     "hint": "Veja o verbo no fim da resposta de Abraão.",
     "learningObjective": "Lembrar o verbo com que Abraão fecha o caminho dos irmãos.",
@@ -12469,7 +12469,7 @@
       },
       {
         "id": "b",
-        "text": "Festa de entrada na aldeia"
+        "text": "Eles entram no meio do povo"
       },
       {
         "id": "c",
@@ -12481,7 +12481,7 @@
     "evidenceSpan": "pararam à distância",
     "feedbackCorrect": "Eles param à distância, como fazia quem vivia afastado por causa da lepra.",
     "feedbackWrong": {
-      "b": "Não há festa. O encontro começa com os leprosos parados longe.",
+      "b": "Eles não entram no meio do povo. Os dez param à distância.",
       "c": "O versículo não pede um guia. Mostra a distância em que eles param."
     },
     "hint": "Veja onde os leprosos se colocam diante de Jesus.",
@@ -12592,7 +12592,7 @@
       },
       {
         "id": "d",
-        "text": "Jesus cura só o estrangeiro e deixa os nove doentes"
+        "text": "Jesus cura o estrangeiro e deixa os nove doentes"
       }
     ],
     "correctOptionId": "b",
@@ -12602,7 +12602,7 @@
     "feedbackWrong": {
       "a": "Nada diz que ele recusou a ordem. Ele foi purificado no caminho e voltou.",
       "c": "Os nove não voltam. A pergunta de Jesus é justamente onde eles estão.",
-      "d": "Os dez foram purificados. O contraste é sobre quem voltou, não sobre quem sarou."
+      "d": "Os dez foram purificados no caminho. Jesus pergunta onde estão os nove."
     },
     "hint": "Ouça a pergunta de Jesus sobre os nove e o estrangeiro.",
     "learningObjective": "Relacionar os dez curados com o único que volta para dar glória.",
@@ -12672,7 +12672,7 @@
     "options": [
       {
         "id": "a",
-        "text": "ofertas"
+        "text": "queixas"
       },
       {
         "id": "b",
@@ -12680,7 +12680,7 @@
       },
       {
         "id": "c",
-        "text": "graças"
+        "text": "paz"
       }
     ],
     "correctOptionId": "b",
@@ -12688,8 +12688,8 @@
     "evidenceSpan": "dando glória a Deus",
     "feedbackCorrect": "Ele retorna dando glória a Deus em alta voz, ao perceber a cura.",
     "feedbackWrong": {
-      "a": "Ele não traz ofertas: dá glória a Deus em alta voz.",
-      "c": "Graças não é a palavra do versículo. Ele dá outra coisa a Deus em alta voz."
+      "a": "Não é \"queixas\". O versículo diz \"glória\".",
+      "c": "Paz não é o que ele dá em alta voz. O texto diz glória."
     },
     "hint": "Olhe o que ele oferece a Deus logo depois de retornar.",
     "learningObjective": "Identificar o que o retorno entrega a Deus.",
@@ -13096,7 +13096,7 @@
       },
       {
         "id": "b",
-        "text": "Pedir perdão sem erguer os olhos ao céu"
+        "text": "Pedir perdão de olhos baixos ao chão"
       },
       {
         "id": "c",
@@ -13113,7 +13113,7 @@
     "feedbackCorrect": "Ele apresenta jejum duas vezes por semana e dízimo de tudo o que ganha.",
     "feedbackWrong": {
       "a": "O desfecho sobre descer justificado só aparece em Lucas 18:14.",
-      "b": "Esse pedido, sem erguer os olhos, é do publicano em Lucas 18:13.",
+      "b": "Esse pedido, de olhos baixos, é do publicano em Lucas 18:13.",
       "c": "Bater no peito e se chamar pecador é o gesto do publicano."
     },
     "hint": "Leia o que ele diz sobre jejum e dízimo.",
@@ -13225,7 +13225,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Diante de Deus, só quem se humilha desce justificado para casa."
+      "text": "Jesus conta uma parábola a alguns que confiavam em si mesmos e desprezavam os outros."
     },
     "options": [
       {
@@ -13349,7 +13349,7 @@
       },
       {
         "id": "b",
-        "text": "Ambos descem aceitos só por orar no templo"
+        "text": "Mostra o publicano copiando essa oração"
       },
       {
         "id": "c",
@@ -13357,7 +13357,7 @@
       },
       {
         "id": "d",
-        "text": "Mostra o publicano copiando essa oração"
+        "text": "Os dois descem aceitos por orar no templo"
       }
     ],
     "correctOptionId": "a",
@@ -13365,9 +13365,9 @@
     "evidenceSpan": "O publicano, porém, de pé, à distância",
     "feedbackCorrect": "O porém marca outra postura: ele pede perdão, sem se comparar.",
     "feedbackWrong": {
-      "b": "O desfecho ainda não está aqui, e não trata os dois como iguais.",
+      "b": "Ele não copia o fariseu: pede que Deus seja propício a ele.",
       "c": "O agradecimento por não ser como os outros fica na oração anterior.",
-      "d": "Ele não copia o fariseu: pede que Deus seja propício a ele."
+      "d": "O desfecho ainda não está aqui, e Jesus não trata os dois como iguais."
     },
     "hint": "Observe o que a palavra porém faz entre as orações.",
     "learningObjective": "Relacionar a súplica do publicano com a oração do fariseu.",
@@ -13441,11 +13441,11 @@
       },
       {
         "id": "b",
-        "text": "exaltado"
+        "text": "esquecido"
       },
       {
         "id": "c",
-        "text": "justificado"
+        "text": "premiado"
       }
     ],
     "correctOptionId": "a",
@@ -13453,8 +13453,8 @@
     "evidenceSpan": "todo o que se exalta a si mesmo será humilhado",
     "feedbackCorrect": "Quem se exalta será humilhado. A exaltação fica com quem se humilha.",
     "feedbackWrong": {
-      "b": "Exaltado é o destino de quem se humilha, não de quem se exalta.",
-      "c": "Justificado descreve o publicano ao descer, não o fim de quem se exalta."
+      "b": "Esquecido não é o fim de quem se exalta. O texto diz que será humilhado.",
+      "c": "Premiado não é o destino de quem se exalta. Esse fim é ser humilhado."
     },
     "hint": "Leia o resultado anunciado para quem se exalta.",
     "learningObjective": "Compreender o resultado anunciado para quem se exalta.",
@@ -13601,7 +13601,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ambos descem aceitos só por orar no templo"
+        "text": "Bater no peito basta como rito de perdão"
       },
       {
         "id": "b",
@@ -13609,11 +13609,11 @@
       },
       {
         "id": "c",
-        "text": "Jejum e dízimo tornam qualquer oração inútil"
+        "text": "O templo aceita as duas orações do mesmo modo"
       },
       {
         "id": "d",
-        "text": "Bater no peito basta como rito de perdão"
+        "text": "Jejum e dízimo tornam qualquer oração inútil"
       }
     ],
     "correctOptionId": "b",
@@ -13621,9 +13621,9 @@
     "evidenceSpan": "este desceu justificado para sua casa, e não aquele",
     "feedbackCorrect": "O publicano se reconhece pecador e se humilha, e é ele quem desce justificado.",
     "feedbackWrong": {
-      "a": "Jesus diz que este desceu justificado, e não aquele.",
-      "c": "O texto não condena jejum nem dízimo. O problema é confiar em si.",
-      "d": "O gesto acompanha o pedido. Jesus não o trata como rito suficiente."
+      "a": "O gesto acompanha o pedido. Jesus não o trata como rito suficiente.",
+      "c": "Jesus separa os dois: este desceu justificado para casa, e não aquele.",
+      "d": "O texto não condena jejum nem dízimo. O problema é confiar em si."
     },
     "hint": "Compare cada leitura com o desfecho do versículo.",
     "learningObjective": "Escolher a leitura que o desfecho da parábola sustenta.",
@@ -13947,11 +13947,11 @@
     "options": [
       {
         "id": "a",
-        "text": "figueira"
+        "text": "oliveira"
       },
       {
         "id": "b",
-        "text": "oliveira"
+        "text": "palmeira"
       },
       {
         "id": "c",
@@ -13963,8 +13963,8 @@
     "evidenceSpan": "subiu em uma sicômoro",
     "feedbackCorrect": "A árvore do caminho é a sicômoro.",
     "feedbackWrong": {
-      "a": "Figueira não aparece. A árvore citada é outra.",
-      "b": "Oliveira não aparece. A árvore citada é outra."
+      "a": "Oliveira não aparece. A árvore citada é outra.",
+      "b": "Não é \"palmeira\". O versículo diz \"sicômoro\"."
     },
     "hint": "Veja o nome da árvore no meio do versículo.",
     "learningObjective": "Lembrar a árvore em que Zaqueu subiu para ver Jesus.",
@@ -13999,11 +13999,11 @@
       },
       {
         "id": "b",
-        "text": "Festa exclusiva de ricos"
+        "text": "Cobrança justa de impostos"
       },
       {
         "id": "c",
-        "text": "Cobrança justa de impostos"
+        "text": "Castigo para o pecador"
       }
     ],
     "correctOptionId": "a",
@@ -14011,8 +14011,8 @@
     "evidenceSpan": "veio buscar e salvar os perdidos",
     "feedbackCorrect": "Entrar na casa do pecador mostra a busca de quem se perdeu.",
     "feedbackWrong": {
-      "b": "O texto não descreve festa. Descreve busca e salvação.",
-      "c": "O ofício de Zaqueu não é o elo com a frase sobre os perdidos."
+      "b": "O ofício de Zaqueu não é o elo com a frase sobre os perdidos.",
+      "c": "O texto não anuncia castigo. O Filho do Homem veio buscar e salvar os perdidos."
     },
     "hint": "Ligue a frase final à casa em que Jesus entrou.",
     "learningObjective": "Ligar a missão do Filho do Homem à entrada na casa de Zaqueu.",
@@ -14206,7 +14206,7 @@
       },
       {
         "id": "b",
-        "text": "aplaudiam"
+        "text": "calavam"
       },
       {
         "id": "c",
@@ -14219,7 +14219,7 @@
     "feedbackCorrect": "Ao ver a cena, todos murmuravam.",
     "feedbackWrong": {
       "a": "O versículo não fala em festa. A reação é outra.",
-      "b": "Não há aplauso. A reação da multidão é outra."
+      "b": "Eles não se calam. Ao ver a hospedagem, todos murmuravam."
     },
     "hint": "Veja o verbo logo depois que todos veem a cena.",
     "learningObjective": "Identificar a reação da multidão à hospedagem de Jesus.",
@@ -14250,11 +14250,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Festa só entre amigos"
+        "text": "Cuidado com as noventa e nove"
       },
       {
         "id": "b",
-        "text": "Cuidado só com as noventa"
+        "text": "Alegria fechada entre amigos"
       },
       {
         "id": "c",
@@ -14266,8 +14266,8 @@
     "evidenceSpan": "veio buscar e salvar os perdidos",
     "feedbackCorrect": "Os dois textos mostram alguém indo atrás do que se perdeu.",
     "feedbackWrong": {
-      "a": "Amigos entram na festa depois. O elo é a busca.",
-      "b": "As noventa e nove ficam. A ação é ir atrás da que se perdeu."
+      "a": "A busca é da que se perdeu. As noventa e nove não são o alvo.",
+      "b": "Amigos entram na alegria depois. O elo é a busca do que se perdeu."
     },
     "hint": "Compare o movimento de procurar nos dois textos.",
     "learningObjective": "Relacionar a missão de Lucas 19:10 à busca da ovelha perdida.",
@@ -14755,7 +14755,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Por trás do elogio havia um plano para entregar Jesus ao governador."
+      "text": "Em Jerusalém, os principais sacerdotes e escribas observam Jesus no templo."
     },
     "options": [
       {
@@ -14967,11 +14967,11 @@
     "options": [
       {
         "id": "a",
-        "text": "inocência"
+        "text": "mentira"
       },
       {
         "id": "b",
-        "text": "mentira"
+        "text": "vingança"
       },
       {
         "id": "c",
@@ -14983,8 +14983,8 @@
     "evidenceSpan": "percebendo a astúcia que eles tramavam",
     "feedbackCorrect": "O texto chama de astúcia o plano escondido na pergunta.",
     "feedbackWrong": {
-      "a": "Não havia inocência na trama; Jesus percebe a astúcia.",
-      "b": "Mentira não nomeia a trama aqui. O versículo usa outra palavra."
+      "a": "Mentira não nomeia a trama aqui. O versículo usa outra palavra.",
+      "b": "Não é \"vingança\". O versículo diz \"astúcia\"."
     },
     "hint": "É o nome que o versículo dá ao plano escondido.",
     "learningObjective": "Lembrar a palavra que nomeia o plano percebido por Jesus.",
@@ -15139,7 +15139,7 @@
       },
       {
         "id": "c",
-        "text": "Jesus manda negar o tributo para ficar só com Deus"
+        "text": "Jesus manda negar o tributo e guardar tudo a Deus"
       },
       {
         "id": "d",
@@ -15152,7 +15152,7 @@
     "feedbackCorrect": "A resposta sustentável reparte: César fica com o dele, Deus com o dele.",
     "feedbackWrong": {
       "b": "O que pertence a Deus não vai para César. A frase o reserva.",
-      "c": "Jesus não nega o tributo. César recebe o que é de César.",
+      "c": "César recebe o que é de César, e Deus o que é de Deus. O tributo permanece.",
       "d": "A moeda identifica o dono do tributo. Ela não vira culto."
     },
     "hint": "Compare cada leitura com a frase inteira de Jesus.",
@@ -15230,7 +15230,7 @@
       },
       {
         "id": "c",
-        "text": "marca"
+        "text": "borda"
       }
     ],
     "correctOptionId": "b",
@@ -15239,7 +15239,7 @@
     "feedbackCorrect": "Efígie é a imagem na moeda, e por ela eles reconhecem César.",
     "feedbackWrong": {
       "a": "A moeda tem efígie e inscrição, não assinatura.",
-      "c": "Marca não é o termo usado. Jesus pergunta pela efígie."
+      "c": "Borda não é o termo. Jesus pergunta de quem é a efígie."
     },
     "hint": "Jesus cita duas coisas gravadas na moeda.",
     "learningObjective": "Lembrar o termo que mostra de quem é a moeda.",
@@ -15639,7 +15639,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Os dois grupos entregaram apenas a sobra"
+        "text": "Os dois grupos entregaram o que sobrava"
       },
       {
         "id": "b",
@@ -15659,7 +15659,7 @@
     "evidenceSpan": "deram como oferta do que lhes sobrava",
     "feedbackCorrect": "O contraste é a origem: excedente dos outros, sustento da viúva.",
     "feedbackWrong": {
-      "a": "Só os outros deram do que sobrava; ela deu o que tinha para viver.",
+      "a": "Os outros deram do que sobrava. Ela deu o que tinha para viver.",
       "b": "A leitura inverte o texto: a sobra é deles, o sustento é dela.",
       "d": "Jesus não iguala o custo; a viúva entrega o que possuía."
     },
@@ -15899,11 +15899,11 @@
       },
       {
         "id": "b",
-        "text": "Ele elogia só a pobreza, sem olhar o que ela deu"
+        "text": "Ele elogia a pobreza e ignora o que ela deu"
       },
       {
         "id": "c",
-        "text": "Jesus recusa a oferta dos ricos e aceita só a dela"
+        "text": "Jesus recusa a oferta dos ricos e fica com a dela"
       },
       {
         "id": "d",
@@ -15916,8 +15916,8 @@
     "feedbackCorrect": "O texto mede a oferta pelo sustento entregue, não por uma soma maior.",
     "feedbackWrong": {
       "a": "Duas moedas não superam as outras em valor; ela deu o que tinha.",
-      "b": "O elogio não para na pobreza: ela deu tudo o que possuía.",
-      "c": "Jesus não anula a oferta dos ricos; diz que a viúva deu mais."
+      "b": "Jesus não para na pobreza. Ela deu tudo o que possuía, o seu sustento.",
+      "c": "Jesus não anula a oferta dos ricos. Diz que a viúva deu mais."
     },
     "hint": "Separe o que ela entregou da simples condição de ser pobre.",
     "learningObjective": "Escolher a leitura que o texto sustenta sobre a oferta da viúva.",
@@ -16239,7 +16239,7 @@
     "options": [
       {
         "id": "a",
-        "text": "lágrimas"
+        "text": "vinho"
       },
       {
         "id": "b",
@@ -16247,7 +16247,7 @@
       },
       {
         "id": "c",
-        "text": "água"
+        "text": "óleo"
       }
     ],
     "correctOptionId": "b",
@@ -16255,8 +16255,8 @@
     "evidenceSpan": "como gotas de sangue",
     "feedbackCorrect": "Na agonia, o suor se tornou como gotas de sangue sobre a terra.",
     "feedbackWrong": {
-      "a": "Lágrimas não aparecem aqui. O texto fala em gotas de sangue.",
-      "c": "O versículo não fala em água. O suor virou como gotas de sangue."
+      "a": "O suor não vira vinho. O texto diz gotas de sangue.",
+      "c": "Óleo não entra nesta cena. O suor se tornou como gotas de sangue."
     },
     "hint": "Veja no que o suor se transformou.",
     "learningObjective": "Lembrar a imagem concreta do suor de Jesus na agonia.",
@@ -16414,7 +16414,7 @@
       },
       {
         "id": "d",
-        "text": "A oração começa somente após a queda"
+        "text": "A oração começa depois que a queda acontece"
       }
     ],
     "correctOptionId": "b",
@@ -16424,7 +16424,7 @@
     "feedbackWrong": {
       "a": "O anjo conforta Jesus. A oração pedida é a dos discípulos.",
       "c": "O sono não é a saída. Jesus pede oração contra a tentação.",
-      "d": "O texto não põe a oração depois da queda. Ela existe para evitá-la."
+      "d": "Jesus pede oração para não cair em tentação. A oração vem antes da queda."
     },
     "hint": "Veja com que fim Jesus pede a oração.",
     "learningObjective": "Compreender o propósito do pedido de oração aos discípulos.",
@@ -16749,7 +16749,7 @@
     "options": [
       {
         "id": "a",
-        "text": "paz"
+        "text": "dúvida"
       },
       {
         "id": "b",
@@ -16757,7 +16757,7 @@
       },
       {
         "id": "c",
-        "text": "silêncio"
+        "text": "paz"
       }
     ],
     "correctOptionId": "b",
@@ -16765,8 +16765,8 @@
     "evidenceSpan": "em agonia, orava mais intensamente",
     "feedbackCorrect": "Agonia é o nome do sofrimento em que a oração fica mais intensa.",
     "feedbackWrong": {
-      "a": "Não é paz. O versículo chama esse momento de agonia.",
-      "c": "O texto não descreve silêncio. Nomeia a agonia de Jesus."
+      "a": "O texto não chama o momento de dúvida. Jesus orava em agonia.",
+      "c": "Não é paz. O versículo chama esse momento de agonia."
     },
     "hint": "Leia a condição de Jesus logo antes de orava.",
     "learningObjective": "Lembrar o termo que nomeia o sofrimento da oração de Jesus.",
@@ -17003,7 +17003,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Reino"
+        "text": "Sepulcro"
       },
       {
         "id": "b",
@@ -17019,7 +17019,7 @@
     "evidenceSpan": "hoje estarás comigo no Paraíso",
     "feedbackCorrect": "Jesus nomeia o Paraíso como o lugar onde ele estará naquele dia.",
     "feedbackWrong": {
-      "a": "Reino é o horizonte do pedido. A resposta nomeia outro lugar.",
+      "a": "Não é \"Sepulcro\". O versículo diz \"Paraíso\".",
       "b": "O Templo aparece depois, quando o véu se rasga. Não é este lugar."
     },
     "hint": "Olhe a última palavra da resposta de Jesus.",
@@ -17046,7 +17046,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Quem pede a Jesus na cruz recebe uma promessa para o mesmo dia."
+      "text": "Jesus está na cruz, entre dois criminosos, no Calvário."
     },
     "options": [
       {
@@ -17430,7 +17430,7 @@
       },
       {
         "id": "c",
-        "text": "O pedido apenas repete a zombaria"
+        "text": "O pedido repete a zombaria dos soldados"
       },
       {
         "id": "d",
@@ -17443,7 +17443,7 @@
     "feedbackCorrect": "Jesus marca companhia com ele naquele dia, no lugar que nomeia.",
     "feedbackWrong": {
       "a": "A resposta segue o pedido de quem confessou, não o insulto.",
-      "c": "Chamar Jesus de Senhor e pedir memória não é a zombaria dos soldados.",
+      "c": "O pedido é memória no reino. Isso não repete a zombaria dos soldados.",
       "d": "Hoje fecha o prazo. A promessa não fica sem data."
     },
     "hint": "Ouça o tempo que Jesus põe na própria resposta.",
@@ -17518,7 +17518,7 @@
       },
       {
         "id": "b",
-        "text": "paraíso"
+        "text": "juízo"
       },
       {
         "id": "c",
@@ -17530,7 +17530,7 @@
     "evidenceSpan": "quando vieres no teu reino",
     "feedbackCorrect": "O pedido olha para o reino. É ali que ele pede para ser lembrado.",
     "feedbackWrong": {
-      "b": "O paraíso é a resposta de Jesus, não a palavra do pedido.",
+      "b": "Não é \"juízo\". O versículo diz \"reino\".",
       "c": "O templo não entra neste pedido. A palavra final é outra."
     },
     "hint": "A última palavra do pedido nomeia esse lugar.",
@@ -17811,7 +17811,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "O caminhante é reconhecido quando o pão é partido à mesa."
+      "text": "Os dois discípulos voltam de Emaús a Jerusalém na mesma hora."
     },
     "options": [
       {
@@ -17943,7 +17943,7 @@
       },
       {
         "id": "d",
-        "text": "O fato só se confirma em Jerusalém"
+        "text": "O reconhecimento espera a volta a Jerusalém"
       }
     ],
     "correctOptionId": "b",
@@ -17953,7 +17953,7 @@
     "feedbackWrong": {
       "a": "O ardor é memória do caminho. Não se apaga nesse instante.",
       "c": "O texto não o deixa sentado à vista. Ele some em seguida.",
-      "d": "O reconhecimento é à mesa, antes da volta a Jerusalém."
+      "d": "Os olhos se abrem à mesa. A volta a Jerusalém vem depois."
     },
     "hint": "Leia a frase que vem depois de eles o reconhecerem.",
     "learningObjective": "Relacionar o reconhecimento ao desaparecimento da vista deles.",
@@ -18187,7 +18187,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O ardor do coração nasce só depois desse reconhecimento"
+        "text": "O ardor do coração nasce depois desse reconhecimento"
       },
       {
         "id": "b",
@@ -18207,7 +18207,7 @@
     "evidenceSpan": "tomou o pão, abençoou-o, partiu-o e lhes deu",
     "feedbackCorrect": "Quem toma, abençoa, parte e dá é ele. Nesse gesto os olhos se abrem.",
     "feedbackWrong": {
-      "a": "O ardor já vinha do caminho. Não nasce depois do reconhecimento.",
+      "a": "O coração ardia no caminho, enquanto ele expunha as Escrituras.",
       "c": "Os olhos só se abrem à mesa. Antes, ainda não o reconheciam.",
       "d": "Ao reconhecê-lo, ele desaparece. A visão não permanece."
     },
@@ -18447,7 +18447,7 @@
       },
       {
         "id": "b",
-        "text": "No palácio, diante das autoridades"
+        "text": "Na sinagoga, de pé diante do povo"
       },
       {
         "id": "c",
@@ -18464,7 +18464,7 @@
     "feedbackCorrect": "Três dias depois, eles o acham no templo, entre os doutores.",
     "feedbackWrong": {
       "a": "Nazaré é a cidade de origem, não o lugar deste encontro.",
-      "b": "O texto fala do templo e dos doutores, não de um palácio.",
+      "b": "O encontro é no templo, sentado no meio dos doutores.",
       "c": "A busca entre parentes acontece na viagem, antes do retorno a Jerusalém."
     },
     "hint": "Veja o lugar citado depois dos três dias.",
@@ -18585,11 +18585,11 @@
       },
       {
         "id": "b",
-        "text": "O livro permanece fechado"
+        "text": "A promessa fica para outro dia"
       },
       {
         "id": "c",
-        "text": "A festa segue sem leitura"
+        "text": "A Escritura espera outro profeta"
       }
     ],
     "correctOptionId": "a",
@@ -18597,8 +18597,8 @@
     "evidenceSpan": "esta Escritura se cumpriu diante de vocês",
     "feedbackCorrect": "Jesus não deixa a leitura no passado: diz que ela se cumpre naquele dia.",
     "feedbackWrong": {
-      "b": "Jesus abre o livro, lê e depois declara o cumprimento.",
-      "c": "A cena é uma leitura na sinagoga, não a festa da Páscoa."
+      "b": "Ele não adia a palavra. Diz que esta Escritura se cumpriu diante de quem ouviu.",
+      "c": "Não é \"A Escritura espera outro profeta\". O versículo diz \"A Escritura se cumpre hoje\"."
     },
     "hint": "Veja o que Jesus diz logo depois da leitura.",
     "learningObjective": "Ligar Lucas 4:21 ao cumprimento anunciado na sinagoga.",
@@ -18784,11 +18784,11 @@
       },
       {
         "id": "b",
-        "text": "João manda esperar o machado sem agir agora"
+        "text": "João manda esperar o machado e adiar o passo"
       },
       {
         "id": "c",
-        "text": "João troca a pergunta por um ritual secreto"
+        "text": "João responde com um rito dentro do templo"
       },
       {
         "id": "d",
@@ -18801,8 +18801,8 @@
     "feedbackCorrect": "A pergunta pede um caminho; João responde com partilha de roupa e comida.",
     "feedbackWrong": {
       "a": "A ordem é repartir com quem não tem, não guardar para si.",
-      "b": "O machado aparece antes; aqui a resposta é uma ação de partilha.",
-      "c": "Não há ritual secreto: João fala de túnicas e de alimento."
+      "b": "O machado aparece antes. Aqui a resposta é partilhar túnica e alimento.",
+      "c": "Não há rito no templo. João fala de túnicas e de alimento."
     },
     "hint": "Veja o que João manda fazer com a túnica e o alimento.",
     "learningObjective": "Relacionar a pergunta da multidão com a partilha pedida por João.",
@@ -18876,7 +18876,7 @@
       },
       {
         "id": "b",
-        "text": "todavia"
+        "text": "quando"
       },
       {
         "id": "c",
@@ -18889,7 +18889,7 @@
     "feedbackCorrect": "Portanto une a vinda do Espírito ao título do menino: Filho de Deus.",
     "feedbackWrong": {
       "a": "Contudo marcaria oposição; o texto apresenta uma consequência.",
-      "b": "Todavia também oporia as partes; aqui uma leva à outra."
+      "b": "Quando marcaria tempo. O texto usa portanto: uma coisa leva à outra."
     },
     "hint": "Veja a palavra entre a sombra do Altíssimo e o título do menino.",
     "learningObjective": "Reconhecer a palavra que liga o Espírito ao título do menino.",
@@ -19212,7 +19212,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vingança"
+        "text": "orgulho"
       },
       {
         "id": "b",
@@ -19220,7 +19220,7 @@
       },
       {
         "id": "c",
-        "text": "vaidade"
+        "text": "jejum"
       }
     ],
     "correctOptionId": "b",
@@ -19228,8 +19228,8 @@
     "evidenceSpan": "frutos dignos de arrependimento",
     "feedbackCorrect": "Os frutos que João pede são dignos de arrependimento: a vida mostra a mudança.",
     "feedbackWrong": {
-      "a": "Vingança não é o termo; João pede fruto que mostre mudança de caminho.",
-      "c": "Vaidade não cabe no pedido; João fala de uma mudança real."
+      "a": "Orgulho não é o pedido. João pede frutos dignos de arrependimento.",
+      "c": "Jejum não nomeia o fruto. O texto fala em arrependimento."
     },
     "hint": "Leia a palavra que vem logo após dignos de.",
     "learningObjective": "Lembrar o termo que dá sentido aos frutos pedidos por João.",
@@ -19470,7 +19470,7 @@
       },
       {
         "id": "c",
-        "text": "Que a dívida dela continua sem saída"
+        "text": "Que a dívida dela continua em aberto"
       },
       {
         "id": "d",
@@ -19484,7 +19484,7 @@
     "feedbackWrong": {
       "a": "Jesus não marca outro gesto para amanhã; ele anuncia perdão.",
       "b": "O perfume aparece antes; nesta fala o assunto são os pecados.",
-      "c": "A fala não deixa a dívida aberta: ele anuncia perdão."
+      "c": "A fala não deixa a dívida aberta. Ele anuncia que os pecados estão perdoados."
     },
     "hint": "Leia a frase que Jesus dirige a ela.",
     "learningObjective": "Observar o que Jesus declara à mulher sobre os pecados dela.",
@@ -19595,7 +19595,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Depois de uma noite sem peixe, Simão lança a rede sob a palavra de Jesus."
+      "text": "Jesus ensinou a multidão do barco de Simão e depois lhe dá uma ordem."
     },
     "options": [
       {
@@ -19799,7 +19799,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Os sócios decidem o rumo sem ouvir ninguém"
+        "text": "Os sócios decidem o rumo entre eles"
       },
       {
         "id": "b",
@@ -19819,7 +19819,7 @@
     "evidenceSpan": "nada apanhamos, mas, sob tua palavra lançarei a rede",
     "feedbackCorrect": "A noite não rendeu peixe, mas a rede desce sob a palavra de Jesus.",
     "feedbackWrong": {
-      "a": "Quem decide o lançar é Simão, sob a palavra que recebeu.",
+      "a": "Simão diz que lançará a rede sob a palavra. Os sócios não decidem o rumo.",
       "b": "A rede não fica guardada: ele afirma que vai lançá-la.",
       "c": "Ele diz que trabalharam a noite toda e nada apanharam."
     },
@@ -20571,7 +20571,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rigor"
+        "text": "fúria"
       },
       {
         "id": "b",
@@ -20579,7 +20579,7 @@
       },
       {
         "id": "c",
-        "text": "bondade"
+        "text": "dureza"
       }
     ],
     "correctOptionId": "b",
@@ -20587,8 +20587,8 @@
     "evidenceSpan": "Aquele que mostrou misericórdia para com ele",
     "feedbackCorrect": "O mestre responde com misericórdia, e Jesus manda agir da mesma maneira.",
     "feedbackWrong": {
-      "a": "Rigor é o oposto do que o samaritano mostrou.",
-      "c": "Bondade caberia na frase, mas o texto diz que ele mostrou misericórdia."
+      "a": "Fúria não é o cuidado nomeado. O texto fala em misericórdia.",
+      "c": "O mestre não diz dureza. Ele diz que aquele homem mostrou misericórdia."
     },
     "hint": "Leia a resposta do mestre, antes da ordem de Jesus.",
     "learningObjective": "Lembrar a palavra com que o mestre descreve o cuidado feito.",
@@ -20914,11 +20914,11 @@
       },
       {
         "id": "b",
-        "text": "pressa"
+        "text": "promessa"
       },
       {
         "id": "c",
-        "text": "amizade"
+        "text": "pressa"
       }
     ],
     "correctOptionId": "a",
@@ -20926,8 +20926,8 @@
     "evidenceSpan": "por causa da importunação",
     "feedbackCorrect": "A amizade pode não bastar; ele se levanta por causa da importunação.",
     "feedbackWrong": {
-      "b": "Não é pressa: o motivo nomeado vem depois de todavia.",
-      "c": "O texto admite que a amizade pode não bastar; outro motivo o levanta."
+      "b": "A promessa não o levanta. Se a amizade não basta, ele se levanta pela importunação.",
+      "c": "Não é pressa: o motivo nomeado vem depois de todavia."
     },
     "hint": "Olhe o motivo que vem depois de todavia.",
     "learningObjective": "Compreender o motivo que leva o amigo a se levantar.",
@@ -20966,7 +20966,7 @@
       },
       {
         "id": "c",
-        "text": "Jejuar sem ser ouvido"
+        "text": "Jejuar para ser ouvido"
       }
     ],
     "correctOptionId": "a",
@@ -20975,7 +20975,7 @@
     "feedbackCorrect": "Mateus repete o mesmo convite: pedir, buscar e bater, com a porta que se abre.",
     "feedbackWrong": {
       "b": "Celeiro é a parábola do rico; aqui o assunto é a oração que recebe.",
-      "c": "Nenhum dos dois textos fala de jejum; os dois falam de pedir e receber."
+      "c": "Nenhum dos dois textos fala de jejum. Os dois falam de pedir e receber."
     },
     "hint": "Compare os três verbos de Lucas com os de Mateus.",
     "learningObjective": "Relacionar o convite à oração em Lucas e em Mateus.",
@@ -21166,7 +21166,7 @@
       },
       {
         "id": "c",
-        "text": "O pai só responde depois da meia-noite"
+        "text": "O pai responde depois da meia-noite"
       },
       {
         "id": "d",
@@ -21179,7 +21179,7 @@
     "feedbackCorrect": "São perguntas que esperam um não: nenhum pai troca o pedido por algo que fere.",
     "feedbackWrong": {
       "b": "O texto não cobra mérito do filho; pergunta se um pai daria algo que fere.",
-      "c": "A meia-noite é a outra parábola; aqui Jesus fala de pais e do que pedem.",
+      "c": "A meia-noite é a outra parábola. Aqui Jesus fala de pais e do que pedem.",
       "d": "A frase é pergunta, não um relato de pai que entrega pedra no lugar do pão."
     },
     "hint": "Note que Jesus pergunta, em vez de descrever o que o pai entrega.",
@@ -22608,7 +22608,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pedras"
+        "text": "roupas"
       },
       {
         "id": "b",
@@ -22616,7 +22616,7 @@
       },
       {
         "id": "c",
-        "text": "pães"
+        "text": "pedras"
       }
     ],
     "correctOptionId": "b",
@@ -22624,8 +22624,8 @@
     "evidenceSpan": "duas pequenas moedas",
     "feedbackCorrect": "Ela lança ali duas pequenas moedas, e Jesus observa o gesto.",
     "feedbackWrong": {
-      "a": "O versículo fala em moedas lançadas ali, não em pedras.",
-      "c": "O pão aparece em Emaús; neste versículo ela lança moedas."
+      "a": "Roupas não são o que ela lança. O versículo fala em duas pequenas moedas.",
+      "c": "O versículo fala em moedas lançadas ali, não em pedras."
     },
     "hint": "Veja o que vem depois de duas pequenas.",
     "learningObjective": "Lembrar o que a viúva lançou no gazofilácio.",
@@ -22855,7 +22855,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A oferta dela ficou sem valor"
+        "text": "A oferta dela perdeu o valor"
       },
       {
         "id": "b",
@@ -22875,7 +22875,7 @@
     "evidenceSpan": "deram como oferta do que lhes sobrava",
     "feedbackCorrect": "Os outros deram da sobra; ela, da pobreza, deu tudo o que possuía.",
     "feedbackWrong": {
-      "a": "A oferta dela não perde valor; Jesus a coloca acima das outras.",
+      "a": "A oferta dela não perde valor. Jesus a coloca acima das outras.",
       "b": "O tamanho das moedas não é a medida; ela deu o sustento inteiro.",
       "c": "As ofertas não ficam iguais: um lado deu da sobra, ela deu tudo."
     },
@@ -23336,7 +23336,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Testemunho só de Simão"
+        "text": "Testemunho vindo de Simão"
       },
       {
         "id": "b",
@@ -23352,7 +23352,7 @@
     "evidenceSpan": "o Senhor ressuscitou",
     "feedbackCorrect": "Lucas anuncia que o Senhor ressuscitou; Pedro diz que Deus ressuscitou Jesus.",
     "feedbackWrong": {
-      "a": "Simão é um dos que viram; Atos fala de testemunhas do mesmo fato.",
+      "a": "Simão é um dos que viram. Atos fala de testemunhas da ressurreição.",
       "c": "A mesa é o lugar do reconhecimento; a ponte é a ressurreição anunciada."
     },
     "hint": "Compare o que os dois textos anunciam sobre Jesus.",

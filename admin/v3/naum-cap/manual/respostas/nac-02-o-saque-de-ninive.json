@@ -173,17 +173,17 @@
       "verseRef": "Naum 2:9",
       "options": [
         { "id": "a", "text": "A prata e o ouro" },
-        { "id": "b", "text": "Só as videiras de Jacó" },
-        { "id": "c", "text": "Apenas os carros das praças" },
-        { "id": "d", "text": "Somente as muralhas do rio" }
+        { "id": "b", "text": "As videiras destruídas de Jacó" },
+        { "id": "c", "text": "Os carros que sobem as ruas" },
+        { "id": "d", "text": "As comportas abertas do rio" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Saqueiem a prata, saqueiem o ouro",
       "feedbackCorrect": "O texto manda saquear prata e ouro: os tesouros não se acabam.",
       "feedbackWrong": {
-        "b": "As videiras aparecem em 2:2 como o que os saqueadores destruíram.",
-        "c": "Os carros descrevem o ataque; o saque é de prata e ouro.",
-        "d": "O rio abre comportas; o saque é dos tesouros."
+        "b": "2:2 fala das videiras de Jacó destruídas; o saque de 2:9 é prata e ouro.",
+        "c": "Os carros descrevem o ataque; 2:9 manda saquear prata e ouro.",
+        "d": "As comportas do rio se abrem; o saque pedido é de tesouros."
       },
       "hint": "Leia os dois objetos do verbo saquear.",
       "learningObjective": "Observar o que é saqueado em Nínive.",
@@ -215,16 +215,16 @@
       "question": "Em Naum 2:10, que palavra abre a descrição do estado final da cidade?",
       "verseRef": "Naum 2:10",
       "options": [
-        { "id": "a", "text": "Cheia" },
+        { "id": "a", "text": "Calada" },
         { "id": "b", "text": "Vazia" },
-        { "id": "c", "text": "Segura" }
+        { "id": "c", "text": "Cercada" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Vazia desolada e exaurida ficará",
       "feedbackCorrect": "A cidade temida fica vazia, desolada e exaurida.",
       "feedbackWrong": {
-        "a": "O texto não diz cheia; começa com vazia.",
-        "c": "Segura é o oposto do pânico descrito no versículo."
+        "a": "Não é \"Calada\". O versículo diz \"Vazia\".",
+        "c": "Não é \"Cercada\". O versículo diz \"Vazia\"."
       },
       "hint": "O coração derretido e os joelhos em tremor pintam a cidade.",
       "learningObjective": "Lembrar o estado final de Nínive.",
@@ -238,7 +238,7 @@
       "passageA": { "ref": "Naum 2:2" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Enquanto Nínive cai, o Senhor restaura a glória do seu povo."
+        "text": "Naum anuncia a queda de Nínive, capital da Assíria."
       },
       "options": [
         { "id": "a", "text": "Restauração da glória de Jacó" },
@@ -300,7 +300,7 @@
       "options": [
         { "id": "a", "text": "Era como tanque de águas; agora fogem e ninguém volta" },
         { "id": "b", "text": "Sempre foi vazia e agora se enche de forças" },
-        { "id": "c", "text": "Nunca teve águas e por isso não tem defesa" },
+        { "id": "c", "text": "Era seca desde o início e por isso cai" },
         { "id": "d", "text": "Continua cheia e ninguém consegue sair" }
       ],
       "correctOptionId": "a",
@@ -308,7 +308,7 @@
       "feedbackCorrect": "O contraste é claro: abundância antiga, fuga presente.",
       "feedbackWrong": {
         "b": "O texto diz o contrário: era cheia e agora fogem.",
-        "c": "O texto compara a cidade a um tanque de águas.",
+        "c": "O texto a compara a um tanque de águas; agora é que fogem.",
         "d": "Agora fogem; ninguém se volta ao chamado."
       },
       "hint": "Compare \"tem sido\" com \"agora\".",
@@ -366,14 +366,14 @@
       "options": [
         { "id": "a", "text": "Nínive feita desolação" },
         { "id": "b", "text": "Nínive eternamente segura" },
-        { "id": "c", "text": "Nínive sem qualquer juízo" }
+        { "id": "c", "text": "Nínive saqueia Jacó de novo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Vazia desolada e exaurida ficará",
       "feedbackCorrect": "Os dois textos apontam Nínive desolada pelo juízo do Senhor.",
       "feedbackWrong": {
         "b": "Ambos anunciam ruína, não segurança eterna.",
-        "c": "Sofonias e Naum anunciam juízo sobre a cidade."
+        "c": "Sofonias e Naum anunciam a desolação de Nínive, não um novo saque de Jacó."
       },
       "hint": "Compare o destino de Nínive nos dois textos.",
       "learningObjective": "Relacionar Naum e Sofonias sobre Nínive.",
@@ -422,17 +422,17 @@
       "verseRef": "Naum 2:10",
       "options": [
         { "id": "a", "text": "A cidade temida é esvaziada; o juízo do Senhor não falha" },
-        { "id": "b", "text": "Os valentes garantem que Nínive nunca cai" },
+        { "id": "b", "text": "Os valentes seguram Nínive de pé" },
         { "id": "c", "text": "O Senhor restaura Nínive em vez de Jacó" },
-        { "id": "d", "text": "O saque é só imagem; a cidade continua cheia" }
+        { "id": "d", "text": "O saque fica na figura e a cidade ainda segue cheia" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Vazia desolada e exaurida ficará",
       "feedbackCorrect": "Do alerta à ruína, o texto mostra Nínive esvaziada de fato.",
       "feedbackWrong": {
-        "b": "Os valentes tropeçam e acham o inimigo preparado.",
+        "b": "Os valentes tropeçam no caminho e acham o inimigo preparado.",
         "c": "2:2 fala da restauração de Jacó, não de Nínive.",
-        "d": "2:9–10 descreve saque real e cidade vazia."
+        "d": "2:9–10 descreve saque real e cidade vazia, não uma figura."
       },
       "hint": "Ligue o começo do ataque ao fim vazio.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o juízo.",

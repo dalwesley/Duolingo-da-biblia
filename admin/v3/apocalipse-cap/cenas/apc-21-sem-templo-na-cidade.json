@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os reis, sem o Livro"
+          "text": "Qualquer um que pratique mentira"
         },
         {
           "id": "b",
-          "text": "Qualquer um que pratique mentira"
+          "text": "Os que contaminam o culto"
         },
         {
           "id": "c",
@@ -253,7 +253,7 @@
         },
         {
           "id": "d",
-          "text": "Os que contaminam o culto"
+          "text": "Entram os reis pelo título"
         }
       ],
       "correctOptionId": "c",
@@ -261,9 +261,9 @@
       "evidenceSpan": "unicamente aqueles cujos nomes estão escritos no Livro da Vida do Cordeiro",
       "feedbackCorrect": "Só entram os do Livro da Vida do Cordeiro.",
       "feedbackWrong": {
-        "a": "Reis trazem glória, mas a entrada é pelo Livro.",
-        "b": "Mentira é excluída.",
-        "d": "Contaminação é excluída."
+        "a": "Mentira é excluída.",
+        "b": "Contaminação é excluída.",
+        "d": "Reis trazem glória, mas entra quem está escrito no Livro da Vida do Cordeiro."
       },
       "hint": "Leia a restrição final.",
       "learningObjective": "Observar quem entra na cidade.",
@@ -331,11 +331,11 @@
       "options": [
         {
           "id": "a",
-          "text": "esconde"
+          "text": "cerca"
         },
         {
           "id": "b",
-          "text": "apaga"
+          "text": "adorna"
         },
         {
           "id": "c",
@@ -347,8 +347,8 @@
       "evidenceSpan": "a glória de Deus a resplandece",
       "feedbackCorrect": "A glória de Deus a resplandece.",
       "feedbackWrong": {
-        "a": "Esconde não aparece.",
-        "b": "Apaga não aparece."
+        "a": "Não é \"cerca\". O versículo diz \"resplandece\".",
+        "b": "Não é \"adorna\". O versículo diz \"resplandece\"."
       },
       "hint": "Veja o verbo da glória.",
       "learningObjective": "Lembrar o que a glória faz na cidade.",
@@ -374,7 +374,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "A cidade não precisa de sol: a glória de Deus a ilumina, e a lâmpada é o Cordeiro."
+        "text": "João descreve a nova Jerusalém, com seus muros e portas de pérola."
       },
       "options": [
         {
@@ -506,7 +506,7 @@
         },
         {
           "id": "d",
-          "text": "Abrem só uma hora por mês"
+          "text": "Abrem uma hora por mês"
         }
       ],
       "correctOptionId": "c",
@@ -516,7 +516,7 @@
       "feedbackWrong": {
         "a": "A cidade não necessita do sol.",
         "b": "Não haverá noite.",
-        "d": "O texto não limita a uma hora."
+        "d": "As portas não se fecharão de dia, porque ali não haverá noite."
       },
       "hint": "Leia a razão depois de porque.",
       "learningObjective": "Relacionar portas e ausência de noite.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "luz"
+          "text": "fome"
         },
         {
           "id": "b",
@@ -592,7 +592,7 @@
         },
         {
           "id": "c",
-          "text": "porta"
+          "text": "luz"
         }
       ],
       "correctOptionId": "b",
@@ -600,8 +600,8 @@
       "evidenceSpan": "não haverá noite",
       "feedbackCorrect": "A razão é a ausência de noite.",
       "feedbackWrong": {
-        "a": "Luz há; o que não haverá é noite.",
-        "c": "Porta é o sujeito."
+        "a": "O que não haverá é noite; por isso as portas não se fecham de dia.",
+        "c": "Luz há; o que não haverá é noite."
       },
       "hint": "Veja o que não haverá.",
       "learningObjective": "Lembrar a palavra da razão das portas.",
@@ -837,7 +837,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Dragão"
+          "text": "Altar"
         },
         {
           "id": "b",
@@ -853,7 +853,7 @@
       "evidenceSpan": "e o Cordeiro",
       "feedbackCorrect": "O templo é o Senhor e o Cordeiro.",
       "feedbackWrong": {
-        "a": "O dragão não é templo.",
+        "a": "Não é \"Altar\". O versículo diz \"Cordeiro\".",
         "c": "O sol não é necessário."
       },
       "hint": "Veja quem completa o templo.",

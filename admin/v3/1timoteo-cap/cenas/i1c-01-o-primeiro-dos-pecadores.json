@@ -249,7 +249,7 @@
         },
         {
           "id": "c",
-          "text": "Condenação sem graça"
+          "text": "Castigo pela blasfêmia"
         },
         {
           "id": "d",
@@ -262,7 +262,7 @@
       "feedbackCorrect": "Misericórdia.",
       "feedbackWrong": {
         "a": "Há confissão.",
-        "c": "Há misericórdia.",
+        "c": "Não é \"Castigo pela blasfêmia\". O versículo diz \"Misericórdia\".",
         "d": "Não."
       },
       "hint": "Leia o porém.",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "dúvida"
+          "text": "glória"
         }
       ],
       "correctOptionId": "b",
@@ -348,7 +348,7 @@
       "feedbackCorrect": "Graça.",
       "feedbackWrong": {
         "a": "Não.",
-        "c": "Não."
+        "c": "Não é \"glória\". O versículo diz \"graça\"."
       },
       "hint": "O sujeito.",
       "learningObjective": "Lembrar.",
@@ -374,16 +374,16 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Cristo salva pecadores; Paulo é o modelo."
+        "text": "Paulo escreve a Timóteo, que cuida da igreja em Éfeso."
       },
       "options": [
         {
           "id": "a",
-          "text": "Sem misericórdia"
+          "text": "Salvar os que já creem"
         },
         {
           "id": "b",
-          "text": "Salvar só justos"
+          "text": "Paulo como exceção única"
         },
         {
           "id": "c",
@@ -395,8 +395,8 @@
       "evidenceSpan": "para salvar os pecadores",
       "feedbackCorrect": "Salvação.",
       "feedbackWrong": {
-        "a": "Há misericórdia.",
-        "b": "É pecadores."
+        "a": "1:15 diz que Cristo Jesus veio ao mundo para salvar os pecadores.",
+        "b": "1:16 faz de Paulo, o principal, modelo para os que hão de crer."
       },
       "hint": "O propósito.",
       "learningObjective": "Ligar.",
@@ -494,15 +494,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem propósito"
+          "text": "O modelo impede outros de crer"
         },
         {
           "id": "b",
-          "text": "Cancela o evangelho"
+          "text": "A longanimidade fica no passado"
         },
         {
           "id": "c",
-          "text": "Exclui outros pecadores"
+          "text": "A misericórdia fica em Paulo"
         },
         {
           "id": "d",
@@ -514,9 +514,9 @@
       "evidenceSpan": "servindo de modelo para aqueles que hão de crer",
       "feedbackCorrect": "Modelo.",
       "feedbackWrong": {
-        "a": "Há para que.",
-        "b": "Há modelo.",
-        "c": "Para os que crerão."
+        "a": "1:16 diz que a longanimidade em Paulo serve de modelo aos que hão de crer.",
+        "b": "1:16 dá a razão da misericórdia: Cristo evidenciar toda a sua longanimidade.",
+        "c": "1:16 estende o modelo aos que hão de crer nele para a vida eterna."
       },
       "hint": "Veja o para que.",
       "learningObjective": "Relacionar.",
@@ -632,7 +632,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem pecadores"
+          "text": "O Filho vem buscar justos"
         },
         {
           "id": "b",
@@ -640,7 +640,7 @@
         },
         {
           "id": "c",
-          "text": "Condenar só"
+          "text": "Buscar em vez de salvar"
         }
       ],
       "correctOptionId": "b",
@@ -648,8 +648,8 @@
       "evidenceSpan": "para salvar os pecadores",
       "feedbackCorrect": "Salvação.",
       "feedbackWrong": {
-        "a": "Há pecadores.",
-        "c": "É salvar."
+        "a": "Lucas 19:10 e 1:15 falam de salvar perdidos e pecadores.",
+        "c": "Lucas 19:10 diz que o Filho do Homem veio buscar e salvar os perdidos."
       },
       "hint": "Compare o motivo da vinda nos dois textos.",
       "learningObjective": "Relacionar.",
@@ -752,15 +752,15 @@
         },
         {
           "id": "b",
-          "text": "Sem doxologia ao Rei"
+          "text": "Paulo foi salvo por mérito"
         },
         {
           "id": "c",
-          "text": "Misericórdia sem passado"
+          "text": "A graça vale para os melhores"
         },
         {
           "id": "d",
-          "text": "Só quase justos são salvos"
+          "text": "Quase justos entram na frente"
         }
       ],
       "correctOptionId": "a",
@@ -768,9 +768,9 @@
       "evidenceSpan": "para salvar os pecadores, dos quais eu sou o principal",
       "feedbackCorrect": "Graça aos pecadores.",
       "feedbackWrong": {
-        "b": "Há 1:17.",
-        "c": "Há passado.",
-        "d": "É pecadores."
+        "b": "Não é \"Paulo foi salvo por mérito\". O versículo diz \"Salva o pior como modelo\".",
+        "c": "Não é \"A graça vale para os melhores\". O versículo diz \"Salva o pior como modelo\".",
+        "d": "1:15 diz que Cristo veio salvar os pecadores, e Paulo se diz o principal."
       },
       "hint": "Note o principal entre os pecadores salvos.",
       "learningObjective": "Escolher.",
@@ -891,11 +891,11 @@
         },
         {
           "id": "b",
-          "text": "Graça que some"
+          "text": "Graça medida pela lei"
         },
         {
           "id": "c",
-          "text": "Sem fé"
+          "text": "Pecado maior que a graça"
         }
       ],
       "correctOptionId": "a",
@@ -903,8 +903,8 @@
       "evidenceSpan": "a graça de nosso Senhor transbordou",
       "feedbackCorrect": "Graça abundante.",
       "feedbackWrong": {
-        "b": "Transbordou.",
-        "c": "Há fé e amor."
+        "b": "Não é \"Graça medida pela lei\". O versículo diz \"Graça que transborda\".",
+        "c": "Não é \"Pecado maior que a graça\". O versículo diz \"Graça que transborda\"."
       },
       "hint": "Compare o volume da graça nos dois textos.",
       "learningObjective": "Ligar.",

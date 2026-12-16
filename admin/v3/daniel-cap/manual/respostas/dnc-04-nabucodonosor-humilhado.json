@@ -168,14 +168,14 @@
       "options": [
         { "id": "a", "text": "Iguarias da mesa real" },
         { "id": "b", "text": "Erva como os bois" },
-        { "id": "c", "text": "Pão do templo" },
-        { "id": "d", "text": "Frutos do jardim" }
+        { "id": "c", "text": "Orvalho como os bois" },
+        { "id": "d", "text": "Erva como as aves" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "O texto o põe entre os animais, não na mesa real.",
-        "c": "Não há pão do templo neste versículo.",
-        "d": "O texto fala de erva, como os bois."
+        "c": "O orvalho molha o corpo; a comida é erva, como os bois.",
+        "d": "As aves comparam unhas e cabelos; ele come erva como os bois."
       }
     },
     {
@@ -209,12 +209,12 @@
       "options": [
         { "id": "a", "text": "elogiar" },
         { "id": "b", "text": "humilhar" },
-        { "id": "c", "text": "coroar" }
+        { "id": "c", "text": "elevar" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "O texto não fala de elogiar soberbos.",
-        "c": "O texto fala de humilhar, não de coroar."
+        "c": "O versículo diz que ele tem poder para humilhar, não para elevar."
       }
     },
     {
@@ -290,13 +290,13 @@
       "options": [
         { "id": "a", "text": "A jactância é interrompida pela voz do céu" },
         { "id": "b", "text": "O céu elogia a força do rei" },
-        { "id": "c", "text": "A sentença só viria muitos anos depois" },
+        { "id": "c", "text": "A sentença esperou o fim do passeio" },
         { "id": "d", "text": "O rei cala e nada acontece" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "A voz anuncia perda do reino, não elogio.",
-        "c": "4:33: naquela mesma hora cumpriu-se.",
+        "c": "Ainda com a palavra na boca, a voz anuncia que o reino passou.",
         "d": "A voz fala enquanto a palavra ainda está na boca."
       }
     },
@@ -409,13 +409,13 @@
       "options": [
         { "id": "a", "text": "Deus pode humilhar quem se conduz com soberba" },
         { "id": "b", "text": "A soberba do rei foi aprovada como virtude" },
-        { "id": "c", "text": "O domínio humano é absoluto e sem limite" },
+        { "id": "c", "text": "O rei reparte o domínio com o Altíssimo" },
         { "id": "d", "text": "O Altíssimo não age no reino dos homens" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "4:37 condena a soberba.",
-        "c": "4:32: o Altíssimo dá o reino a quem quiser.",
+        "c": "O Altíssimo tem o domínio e o dá a quem ele quiser.",
         "d": "O texto afirma o domínio do Altíssimo."
       }
     },

@@ -179,13 +179,13 @@
       "evidence": ["Miqueias 7:7"],
       "options": [
         { "id": "a", "text": "Olhará e esperará no Senhor" },
-        { "id": "b", "text": "Confiará só no suborno" },
+        { "id": "b", "text": "Confiará no suborno do juiz" },
         { "id": "c", "text": "Desistirá de qualquer espera" },
         { "id": "d", "text": "Calará o Deus da salvação" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O suborno é denunciado em 7:3.",
+        "b": "7:3 denuncia o suborno; 7:7 olha para o Senhor.",
         "c": "O texto mostra espera ativa.",
         "d": "Ele afirma que Deus o ouvirá."
       }
@@ -244,17 +244,17 @@
       "passageA": { "ref": "Miqueias 5:7" },
       "passageB": {
         "ref": "Contexto",
-        "text": "A etapa une dependência do Senhor, o que ele exige e a espera fiel."
+        "text": "Miqueias anuncia o que Deus fará em Belém Efrata, de onde virá o governante."
       },
       "options": [
         { "id": "a", "text": "Dependência só do Senhor" },
         { "id": "b", "text": "Confiança nas fortalezas" },
-        { "id": "c", "text": "Fé só em ofertas" }
+        { "id": "c", "text": "Fé posta nas ofertas" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "As fortalezas são deitadas abaixo.",
-        "c": "6:8 exige prática, não só ritual."
+        "c": "6:8 pede justiça, misericórdia e humildade, não ofertas no lugar disso."
       }
     },
     {
@@ -348,13 +348,13 @@
         { "id": "a", "text": "Depender do Senhor e praticar o que ele pede" },
         { "id": "b", "text": "Depender do homem e ignorar a justiça" },
         { "id": "c", "text": "Guardar fortalezas e esquecer a misericórdia" },
-        { "id": "d", "text": "Trocar humildade por só holocaustos" }
+        { "id": "d", "text": "Trocar a humildade por holocaustos" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "5:7 nega depender do homem.",
         "c": "5:11 corta fortalezas; 6:8 pede misericórdia.",
-        "d": "6:8 exige andar humildemente."
+        "d": "6:8 exige andar humildemente, junto com justiça e misericórdia."
       }
     },
     {
@@ -389,12 +389,12 @@
       "evidence": ["Miqueias 5:7"],
       "options": [
         { "id": "a", "text": "nem" },
-        { "id": "b", "text": "logo" },
+        { "id": "b", "text": "mas" },
         { "id": "c", "text": "quase" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Logo\" não marca essa negação.",
+        "b": "Não é \"mas\". O versículo diz \"nem\".",
         "c": "\"Quase\" não aparece em 5:7."
       }
     },
@@ -412,13 +412,13 @@
       "passageB": { "ref": "Oséias 6:6" },
       "options": [
         { "id": "a", "text": "Misericórdia, não só sacrifício" },
-        { "id": "b", "text": "Só holocaustos bastam" },
-        { "id": "c", "text": "Culto sem nenhuma ética" }
+        { "id": "b", "text": "Andar humilde cancela a justiça" },
+        { "id": "c", "text": "Sacrifício ensina o caminho bom" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos relativizam ofertas isoladas.",
-        "c": "A ética é exigida."
+        "b": "Miqueias pede justiça e humildade juntas; Oseias, misericórdia.",
+        "c": "Oseias põe o conhecimento de Deus acima dos holocaustos."
       }
     },
     {
@@ -511,13 +511,13 @@
       "options": [
         { "id": "a", "text": "Depender do Senhor, praticar o pedido e esperar nele" },
         { "id": "b", "text": "Confiar em fortalezas e esquecer a misericórdia" },
-        { "id": "c", "text": "Trocar a espera por só suborno e ofertas" },
+        { "id": "c", "text": "Trocar a espera fiel por suborno e ofertas" },
         { "id": "d", "text": "Andar com Deus é opcional nesta etapa" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "5:11 e 6:8 apontam o contrário.",
-        "c": "7:3 e 6:7–8 rejeitam essa troca.",
+        "c": "7:3 denuncia o suborno, e 6:8 não troca a espera por ofertas.",
         "d": "6:8 exige andar humildemente."
       }
     },
@@ -552,14 +552,14 @@
       "learningObjective": "Lembrar o termo da espera fiel.",
       "evidence": ["Miqueias 7:7"],
       "options": [
-        { "id": "a", "text": "fugirei" },
+        { "id": "a", "text": "clamarei" },
         { "id": "b", "text": "esperarei" },
-        { "id": "c", "text": "esquecerei" }
+        { "id": "c", "text": "viverei" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Fugirei\" não é a resposta de 7:7.",
-        "c": "\"Esquecerei\" não aparece no versículo."
+        "a": "Não é \"clamarei\". O versículo diz \"esperarei\".",
+        "c": "Não é \"viverei\". O versículo diz \"esperarei\"."
       }
     },
     {
@@ -576,12 +576,12 @@
       "passageB": { "ref": "Salmos 42:5" },
       "options": [
         { "id": "a", "text": "Esperar em Deus" },
-        { "id": "b", "text": "Confiar só no amigo" },
+        { "id": "b", "text": "Confiar no amigo da casa" },
         { "id": "c", "text": "Desistir da oração" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "7:5 desaconselha essa confiança.",
+        "b": "7:5 manda não confiar no amigo.",
         "c": "Os textos apontam espera."
       }
     },

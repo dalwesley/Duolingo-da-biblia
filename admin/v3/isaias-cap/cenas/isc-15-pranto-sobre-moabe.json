@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vestes de festa"
+          "text": "Roupas de gala"
         },
         {
           "id": "b",
@@ -261,7 +261,7 @@
       "evidenceSpan": "Cingiram-se de pano de saco nas suas ruas",
       "feedbackCorrect": "O luto público usa pano de saco nas ruas.",
       "feedbackWrong": {
-        "a": "Há uivo e choro, não festa.",
+        "a": "Há uivo e choro; o traje é pano de saco, não roupa de gala.",
         "b": "O texto fala de saco.",
         "c": "Há calvas, não coroas."
       },
@@ -383,11 +383,11 @@
         },
         {
           "id": "b",
-          "text": "Alegria sem pranto"
+          "text": "Alegria na subida de Luíte"
         },
         {
           "id": "c",
-          "text": "Fuga sem choro"
+          "text": "Fuga em silêncio até Zoar"
         }
       ],
       "correctOptionId": "a",
@@ -395,8 +395,8 @@
       "evidenceSpan": "Meu coração clama por Moabe",
       "feedbackCorrect": "No juízo, o coração do profeta ainda clama por Moabe.",
       "feedbackWrong": {
-        "b": "Há pranto e uivo.",
-        "c": "Vão chorando pela subida."
+        "b": "Na subida de Luíte eles vão chorando; o coração clama por Moabe.",
+        "c": "Os fugitivos vão chorando, e em Horonaim se ouve grito de desespero."
       },
       "hint": "Compare o clamor com a ruína anunciada.",
       "learningObjective": "Ligar o juízo à compaixão.",
@@ -498,7 +498,7 @@
         },
         {
           "id": "b",
-          "text": "Só a terra chora; ninguém foge de Moabe"
+          "text": "Há júbilo na subida de Luíte"
         },
         {
           "id": "c",
@@ -506,7 +506,7 @@
         },
         {
           "id": "d",
-          "text": "Há júbilo e festa na subida de Luíte"
+          "text": "A terra chora e ninguém foge de Moabe"
         }
       ],
       "correctOptionId": "a",
@@ -514,9 +514,9 @@
       "evidenceSpan": "vão chorando pela subida de Luíte",
       "feedbackCorrect": "Choro na fuga e desolação das águas formam o quadro.",
       "feedbackWrong": {
-        "b": "Há fugitivos.",
+        "b": "Na subida de Luíte eles vão chorando, não em júbilo.",
         "c": "O pasto secou.",
-        "d": "Há grito de desespero."
+        "d": "Há fugitivos chorando rumo a Zoar e águas que viram desolação."
       },
       "hint": "Una a fuga do v.5 à desolação do v.6.",
       "learningObjective": "Relacionar fuga e desolação.",
@@ -586,7 +586,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pois"
+          "text": "Porém"
         },
         {
           "id": "b",
@@ -594,7 +594,7 @@
         },
         {
           "id": "c",
-          "text": "Assim"
+          "text": "Antes"
         }
       ],
       "correctOptionId": "b",
@@ -602,8 +602,8 @@
       "evidenceSpan": "Portanto, o que pouparam e o que ganharam levaram",
       "feedbackCorrect": "\"Portanto\" introduz a consequência da desolação.",
       "feedbackWrong": {
-        "a": "\"Pois\" aparece no v.9.",
-        "c": "\"Assim\" abre o v.4."
+        "a": "Porém marcaria contraste; levar o que pouparam é consequência, com portanto.",
+        "c": "Antes inverteria o tempo; o marcador da consequência é portanto."
       },
       "hint": "Conclui o luto: levam o que juntaram para longe.",
       "learningObjective": "Lembrar o marcador de consequência.",
@@ -634,7 +634,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Festa em Moabe"
+          "text": "Júbilo nas ruas de Moabe"
         },
         {
           "id": "b",
@@ -650,7 +650,7 @@
       "evidenceSpan": "Meu coração clama por Moabe",
       "feedbackCorrect": "Os dois profetas clamam por Moabe sob juízo.",
       "feedbackWrong": {
-        "a": "Há pranto, não festa.",
+        "a": "O coração clama e os fugitivos vão chorando; não há júbilo.",
         "c": "Nimrim está em desolação."
       },
       "hint": "Compare o clamor nos dois textos.",
@@ -754,15 +754,15 @@
         },
         {
           "id": "b",
-          "text": "O profeta zomba sem pesar"
+          "text": "Moabe cai e ninguém levanta pranto"
         },
         {
           "id": "c",
-          "text": "Só há fuga alegre sem luto"
+          "text": "O profeta zomba da queda"
         },
         {
           "id": "d",
-          "text": "Moabe cai sem nenhum sinal de pranto"
+          "text": "A fuga segue alegre e cantando"
         }
       ],
       "correctOptionId": "a",
@@ -770,9 +770,9 @@
       "evidenceSpan": "Meu coração clama por Moabe",
       "feedbackCorrect": "A ruína noturna convive com a compaixão do profeta.",
       "feedbackWrong": {
-        "b": "O coração clama.",
-        "c": "Vão chorando.",
-        "d": "Há calvas, saco e uivo."
+        "b": "O pranto cerca Moabe, e o coração do profeta clama.",
+        "c": "O coração do profeta clama por Moabe; não é zombaria.",
+        "d": "Os fugitivos vão chorando, e o caminho ouve grito de desespero."
       },
       "hint": "Una a queda do v.1 ao clamor do v.5.",
       "learningObjective": "Escolher a leitura do tom.",
@@ -851,7 +851,7 @@
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "fugitivos"
         }
       ],
       "correctOptionId": "b",
@@ -860,7 +860,7 @@
       "feedbackCorrect": "O pranto cerca toda a extensão de Moabe.",
       "feedbackWrong": {
         "a": "Não fala de altares aqui.",
-        "c": "Não há trono neste versículo."
+        "c": "Os fugitivos choram no v.5; o pranto cerca os limites."
       },
       "hint": "Observe o clamor que alcança Eglaim e Beer-Elim.",
       "learningObjective": "Lembrar o alcance do pranto.",

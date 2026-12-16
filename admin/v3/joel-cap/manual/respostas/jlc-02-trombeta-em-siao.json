@@ -168,14 +168,14 @@
       "options": [
         { "id": "a", "text": "Como o jardim do Éden" },
         { "id": "b", "text": "Um deserto assolado" },
-        { "id": "c", "text": "Cheia de águas e mosto" },
-        { "id": "d", "text": "Coberta de cereais novos" }
+        { "id": "c", "text": "Como a alva nos montes" },
+        { "id": "d", "text": "Fogo que vai adiante" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "O jardim do Éden descreve o que está diante, não atrás.",
-        "c": "O trecho não fala de águas e mosto atrás do avanço.",
-        "d": "Atrás fica desolação, não colheita nova."
+        "c": "A alva descreve o povo em 2:2, não a terra atrás.",
+        "d": "O fogo devorador vai diante; atrás a terra é deserto."
       }
     },
     {
@@ -208,13 +208,13 @@
       "evidence": ["Joel 2:2"],
       "options": [
         { "id": "a", "text": "trevas" },
-        { "id": "b", "text": "flores" },
-        { "id": "c", "text": "vinhos" }
+        { "id": "b", "text": "chamas" },
+        { "id": "c", "text": "hostes" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Flores\" não descreve o dia em 2:2.",
-        "c": "\"Vinhos\" não aparece em 2:2."
+        "b": "A chama está em 2:3; o dia é de densas trevas.",
+        "c": "O povo vem depois; o dia é de densas trevas."
       }
     },
     {
@@ -234,13 +234,13 @@
       },
       "options": [
         { "id": "a", "text": "Alerta do Dia próximo" },
-        { "id": "b", "text": "Festa sem temor algum" },
-        { "id": "c", "text": "Silêncio no monte santo" }
+        { "id": "b", "text": "Clamor baixo no monte" },
+        { "id": "c", "text": "A terra toca a trombeta" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto manda tremer, não festejar sem temor.",
-        "c": "Há trombeta e clamor em alta voz, não silêncio."
+        "b": "O texto manda clamar em alta voz.",
+        "c": "A trombeta é em Sião; os habitantes é que tremem."
       }
     },
     {
@@ -291,13 +291,13 @@
         { "id": "a", "text": "A trombeta alerta porque o avanço nada deixa escapar" },
         { "id": "b", "text": "A trombeta celebra a terra mais fértil depois" },
         { "id": "c", "text": "O avanço é fraco e fácil de ignorar" },
-        { "id": "d", "text": "Só as nuvens mudam; a terra fica igual" }
+        { "id": "d", "text": "O povo grande passa e a terra segue igual" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Atrás fica deserto, não fertilidade.",
         "c": "É um povo grande e poderoso; os povos tremem.",
-        "d": "A terra muda de Éden a deserto."
+        "d": "Atrás dele a terra fica deserto; nada lhe escapa."
       }
     },
     {
@@ -330,13 +330,13 @@
       "evidence": ["Joel 2:1"],
       "options": [
         { "id": "a", "text": "pois" },
-        { "id": "b", "text": "nunca" },
-        { "id": "c", "text": "quase" }
+        { "id": "b", "text": "quando" },
+        { "id": "c", "text": "mas" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Nunca\" não é o marcador em 2:1.",
-        "c": "\"Quase\" não aparece em 2:1."
+        "b": "O marcador é pois: o tremor tem razão, não é só tempo.",
+        "c": "Não é \"mas\". O versículo diz \"pois\"."
       }
     },
     {
@@ -353,13 +353,13 @@
       "passageB": { "ref": "Amós 5:18–20" },
       "options": [
         { "id": "a", "text": "Dia do Senhor e trevas" },
-        { "id": "b", "text": "Dia só de luz plena" },
-        { "id": "c", "text": "Dia sem juízo algum" }
+        { "id": "b", "text": "Dia de luz e claridade" },
+        { "id": "c", "text": "Dia que o povo deseja" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos falam de escuridão e trevas.",
-        "c": "O Dia traz juízo, não ausência dele."
+        "b": "Amós diz que o Dia será trevas, e não luz.",
+        "c": "Amós ai de quem deseja esse Dia; o elo é a treva."
       }
     },
     {
@@ -409,13 +409,13 @@
       "options": [
         { "id": "a", "text": "O Dia próximo exige tremor e não pode ser ignorado" },
         { "id": "b", "text": "O Dia ainda está longe e pode ser adiado" },
-        { "id": "c", "text": "A trombeta é só festa sem juízo" },
+        { "id": "c", "text": "A trombeta anuncia colheita no deserto" },
         { "id": "d", "text": "O avanço melhora a terra atrás de si" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O texto diz que o Dia já está próximo.",
-        "c": "Há tremor e trevas, não só festa.",
+        "c": "Atrás do avanço fica deserto; a trombeta é alerta.",
         "d": "Atrás fica deserto assolado."
       }
     },
@@ -449,13 +449,13 @@
       "evidence": ["Joel 2:3"],
       "options": [
         { "id": "a", "text": "deserto" },
-        { "id": "b", "text": "colheita" },
-        { "id": "c", "text": "aliança" }
+        { "id": "b", "text": "campo" },
+        { "id": "c", "text": "povo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Colheita\" não descreve o que fica atrás em 2:3.",
-        "c": "\"Aliança\" não aparece em 2:3."
+        "b": "O jardim fica diante; atrás fica deserto assolado.",
+        "c": "O povo é quem avança; o que fica atrás é deserto."
       }
     },
     {
@@ -472,13 +472,13 @@
       "passageB": { "ref": "Sofonias 1:14–15" },
       "options": [
         { "id": "a", "text": "Dia grande e terrível" },
-        { "id": "b", "text": "Dia sem proximidade" },
-        { "id": "c", "text": "Dia só de colheita" }
+        { "id": "b", "text": "Dia ainda bem distante" },
+        { "id": "c", "text": "Dia doce ao poderoso" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos afirmam proximidade do Dia.",
-        "c": "O tom é de juízo e trevas, não só colheita."
+        "b": "Os dois textos dizem que o Dia está próximo.",
+        "c": "Sofonias diz que o dia é amargo e até o poderoso clama."
       }
     }
   ]

@@ -166,7 +166,7 @@
         { "id": "a", "text": "Dois discípulos o acompanhavam" },
         { "id": "b", "text": "Simão Pedro já caminhava junto" },
         { "id": "c", "text": "Uma multidão vinha do templo" },
-        { "id": "d", "text": "Jesus estava ali sem companhia" }
+        { "id": "d", "text": "Jesus já estava ao lado de João" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "acompanhado de dois dos seus discípulos",
@@ -174,7 +174,7 @@
       "feedbackWrong": {
         "b": "Simão ainda não está na cena; o texto fala de dois discípulos de João.",
         "c": "Não há multidão neste versículo; João está com dois discípulos.",
-        "d": "Jesus passa no versículo seguinte; aqui João está com dois discípulos."
+        "d": "Jesus ainda não entrou na cena; aqui João está com dois discípulos."
       },
       "hint": "Veja com quem João está no fim do versículo.",
       "learningObjective": "Observar quem estava com João quando Jesus passou.",
@@ -229,7 +229,7 @@
       "passageA": { "ref": "João 1:41" },
       "passageB": {
         "ref": "Contexto",
-        "text": "André acha primeiro o irmão e lhe diz que encontraram o Messias."
+        "text": "André, que seguia João Batista, passou o dia com Jesus."
       },
       "options": [
         { "id": "a", "text": "Convite para ver a casa" },
@@ -289,7 +289,7 @@
       "question": "O que João 1:37 mostra sobre os dois discípulos?",
       "verseRef": "João 1:37",
       "options": [
-        { "id": "a", "text": "Eles seguem sem ter ouvido João" },
+        { "id": "a", "text": "Eles seguem antes de ouvir João" },
         { "id": "b", "text": "Ouvir João os faz seguir Jesus" },
         { "id": "c", "text": "Eles ficam parados ao lado de João" },
         { "id": "d", "text": "Eles vão chamar Simão antes de ir" }
@@ -298,7 +298,7 @@
       "evidenceSpan": "ouvindo-o dizer isso, seguiram a Jesus",
       "feedbackCorrect": "O texto une as duas ações: ao ouvir João, eles seguem Jesus.",
       "feedbackWrong": {
-        "a": "O seguir não vem solto; a frase diz que eles ouviram e então foram.",
+        "a": "O seguir não vem antes; a frase diz que eles ouviram e então foram.",
         "c": "Eles não permanecem com João; o versículo diz que seguiram Jesus.",
         "d": "Simão só aparece depois; aqui os dois seguem Jesus."
       },
@@ -414,7 +414,7 @@
       "options": [
         { "id": "a", "text": "André esconde a descoberta do irmão" },
         { "id": "b", "text": "André anuncia o Messias e leva Simão" },
-        { "id": "c", "text": "Jesus manda Simão embora sem o receber" },
+        { "id": "c", "text": "Jesus despede Simão em vez de o nomear" },
         { "id": "d", "text": "Cefas era o nome que Simão já tinha" }
       ],
       "correctOptionId": "b",

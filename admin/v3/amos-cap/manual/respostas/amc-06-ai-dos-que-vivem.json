@@ -204,13 +204,13 @@
       "evidence": ["Amós 6:8"],
       "options": [
         { "id": "a", "text": "soberba" },
-        { "id": "b", "text": "humildade" },
-        { "id": "c", "text": "misericórdia" }
+        { "id": "b", "text": "ganância" },
+        { "id": "c", "text": "idolatria" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto acusa soberba, não humildade.",
-        "c": "\"Misericórdia\" não é o que ele abomina."
+        "b": "Não é \"ganância\". O versículo diz \"soberba\".",
+        "c": "Não é \"idolatria\". O versículo diz \"soberba\"."
       }
     },
     {
@@ -230,12 +230,12 @@
       },
       "options": [
         { "id": "a", "text": "Luxo sem dor por José" },
-        { "id": "b", "text": "Festa que cura a ruína" },
+        { "id": "b", "text": "O vinho consola a ruína" },
         { "id": "c", "text": "Óleo que traz arrependimento" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "A festa ignora a ruína; não a cura.",
+        "b": "O vinho está nas taças; eles não se afligem com a ruína.",
         "c": "O óleo marca luxo, não arrependimento."
       }
     },
@@ -287,13 +287,13 @@
         { "id": "a", "text": "A indiferença pela ruína leva ao cativeiro" },
         { "id": "b", "text": "O luxo garante proteção eterna" },
         { "id": "c", "text": "O cativeiro premia quem se aflige" },
-        { "id": "d", "text": "As festas continuam sem interrupção" }
+        { "id": "d", "text": "As festas seguem depois do cativeiro" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "6:7 anuncia cativeiro, não proteção.",
         "c": "Quem não se aflige é levado primeiro.",
-        "d": "As festas dos desenfreados cessarão."
+        "d": "Eles irão cativos entre os primeiros, e as festas cessarão."
       }
     },
     {
@@ -326,13 +326,13 @@
       "evidence": ["Amós 6:7"],
       "options": [
         { "id": "a", "text": "Portanto" },
-        { "id": "b", "text": "Talvez" },
-        { "id": "c", "text": "Nunca" }
+        { "id": "b", "text": "Depois" },
+        { "id": "c", "text": "Aliás" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Talvez\" não abre o juízo.",
-        "c": "\"Nunca\" contradiz o anúncio."
+        "b": "Depois não introduz o resultado; o cativeiro abre com Portanto.",
+        "c": "Aliás não introduz o resultado; a palavra é Portanto."
       }
     },
     {
@@ -404,14 +404,14 @@
       "evidence": ["Amós 6:6–8"],
       "options": [
         { "id": "a", "text": "Conforto sem dor por José atrai o juízo" },
-        { "id": "b", "text": "O luxo em si é louvado sem crítica" },
-        { "id": "c", "text": "O dia mau está longe e sem risco" },
+        { "id": "b", "text": "O marfim prova cuidado com José" },
+        { "id": "c", "text": "Quem afasta o dia mau é poupado" },
         { "id": "d", "text": "O Senhor aprova a soberba de Jacó" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O luxo é ligado à indiferença e ao cativeiro.",
-        "c": "6:3 denuncia quem pensa isso.",
+        "b": "As camas de marfim estão com quem não se aflige pela ruína de José.",
+        "c": "Ai de quem afasta o dia mau; o cativeiro começa por esses.",
         "d": "6:8 abomina a soberba."
       }
     },
@@ -469,12 +469,12 @@
       "options": [
         { "id": "a", "text": "Luxo cego à miséria" },
         { "id": "b", "text": "Pobreza como única virtude" },
-        { "id": "c", "text": "Festas que salvam o povo" }
+        { "id": "c", "text": "O rico divide o seu pão" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O problema é a indiferença, não a riqueza sozinha.",
-        "c": "As festas ignoram a ruína."
+        "c": "O rico de Lucas não reparte a mesa; Lázaro quer as migalhas."
       }
     }
   ]

@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "rei"
+          "text": "espada"
         },
         {
           "id": "b",
@@ -339,7 +339,7 @@
         },
         {
           "id": "c",
-          "text": "soldado"
+          "text": "trombeta"
         }
       ],
       "correctOptionId": "b",
@@ -347,8 +347,8 @@
       "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
       "feedbackCorrect": "A palavra é atalaia.",
       "feedbackWrong": {
-        "a": "Não é rei.",
-        "c": "Não é soldado."
+        "a": "A espada se aproxima; o constituído sobre a casa é o atalaia.",
+        "c": "A trombeta é o alerta; quem é constituído é o atalaia."
       },
       "hint": "Veja o ofício dado.",
       "learningObjective": "Lembrar o ofício.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cedro no Líbano"
+          "text": "Espada que poupa a terra"
         },
         {
           "id": "b",
@@ -387,7 +387,7 @@
         },
         {
           "id": "c",
-          "text": "Rede sobre Faraó"
+          "text": "Povo que toca a trombeta"
         }
       ],
       "correctOptionId": "b",
@@ -395,8 +395,8 @@
       "evidenceSpan": "deve tocar a trombeta para alertar o povo",
       "feedbackCorrect": "A trombeta resume o dever da cena.",
       "feedbackWrong": {
-        "a": "O cedro está em Ezequiel 31.",
-        "c": "A rede está em Ezequiel 32."
+        "a": "A espada se aproxima; não poupa a terra.",
+        "c": "O atalaia toca a trombeta, não o povo."
       },
       "hint": "Compare o dever.",
       "learningObjective": "Ligar ao contexto.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Calar livra o atalaia e condena só o povo"
+          "text": "Calar livra o atalaia e condena o povo"
         },
         {
           "id": "b",
@@ -506,7 +506,7 @@
         },
         {
           "id": "d",
-          "text": "O sangue nunca cai sobre o atalaia"
+          "text": "O sangue fica longe do atalaia"
         }
       ],
       "correctOptionId": "b",
@@ -514,9 +514,9 @@
       "evidenceSpan": "do sangue dele exigirei conta do atalaia",
       "feedbackCorrect": "Aviso salva; silêncio responsabiliza.",
       "feedbackWrong": {
-        "a": "O atalaia responde pelo sangue.",
+        "a": "Do sangue se exige conta do atalaia.",
         "c": "Deve tocar a trombeta.",
-        "d": "O texto exige conta."
+        "d": "O texto exige do atalaia o sangue de quem não foi alertado."
       },
       "hint": "Compare aviso e silêncio.",
       "learningObjective": "Relacionar aviso e culpa.",
@@ -591,11 +591,11 @@
         },
         {
           "id": "b",
-          "text": "trombeta"
+          "text": "espada"
         },
         {
           "id": "c",
-          "text": "espada"
+          "text": "casa"
         }
       ],
       "correctOptionId": "a",
@@ -603,8 +603,8 @@
       "evidenceSpan": "aquele que se dá por avisado salvará a sua vida",
       "feedbackCorrect": "A palavra é vida.",
       "feedbackWrong": {
-        "b": "Não é trombeta.",
-        "c": "Não é espada."
+        "b": "Não é espada.",
+        "c": "Quem se dá por avisado salva a vida; o sangue recai sobre quem ignora a trombeta."
       },
       "hint": "Veja o que é salvo.",
       "learningObjective": "Lembrar o resultado do aviso.",
@@ -639,11 +639,11 @@
         },
         {
           "id": "b",
-          "text": "Monte Seir desolado"
+          "text": "Povo constituído atalaia"
         },
         {
           "id": "c",
-          "text": "Cedro e formosura"
+          "text": "Boca que guarda o aviso"
         }
       ],
       "correctOptionId": "a",
@@ -651,8 +651,8 @@
       "evidenceSpan": "eu te constituí como atalaia sobre a casa de Israel",
       "feedbackCorrect": "Nos dois, Ezequiel é atalaia responsável.",
       "feedbackWrong": {
-        "b": "Seir está em Ezequiel 35.",
-        "c": "O cedro está em Ezequiel 31."
+        "b": "O Senhor constitui o filho do homem, não o povo.",
+        "c": "Ele ouve e avisa da parte do Senhor; não guarda calado."
       },
       "hint": "Compare o ofício.",
       "learningObjective": "Relacionar a Ezequiel 3.",
@@ -754,15 +754,15 @@
         },
         {
           "id": "b",
-          "text": "Calar é seguro se o povo não quiser ouvir"
+          "text": "A trombeta é opcional para o atalaia"
         },
         {
           "id": "c",
-          "text": "Só a conversão do ímpio livra o atalaia"
+          "text": "Calar é seguro se o povo não quiser ouvir"
         },
         {
           "id": "d",
-          "text": "A trombeta é opcional para o atalaia"
+          "text": "A conversão do ímpio é que livra o atalaia"
         }
       ],
       "correctOptionId": "a",
@@ -770,9 +770,9 @@
       "evidenceSpan": "do sangue dele exigirei conta do atalaia",
       "feedbackCorrect": "Fidelidade no aviso; culpa no silêncio.",
       "feedbackWrong": {
-        "b": "O sangue é exigido do atalaia.",
-        "c": "Advertir já livra a alma.",
-        "d": "Deve tocar a trombeta."
+        "b": "Deve tocar a trombeta.",
+        "c": "O sangue é exigido do atalaia.",
+        "d": "Advertir já livra a alma, mesmo se o ímpio não se converter."
       },
       "hint": "Una aviso e responsabilidade.",
       "learningObjective": "Escolher a interpretação.",
@@ -843,11 +843,11 @@
       "options": [
         {
           "id": "a",
-          "text": "pão"
+          "text": "som"
         },
         {
           "id": "b",
-          "text": "ouro"
+          "text": "nome"
         },
         {
           "id": "c",
@@ -859,8 +859,8 @@
       "evidenceSpan": "do sangue dele exigirei conta do atalaia",
       "feedbackCorrect": "A palavra é sangue.",
       "feedbackWrong": {
-        "a": "Não é pão.",
-        "b": "Não é ouro."
+        "a": "O som da trombeta alerta; o que se exige é o sangue.",
+        "b": "A espada leva uma vida; a conta exigida do atalaia é do sangue."
       },
       "hint": "Veja o que é exigido.",
       "learningObjective": "Lembrar o termo.",
@@ -891,7 +891,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Cedro no jardim"
+          "text": "Aviso que condena a alma"
         },
         {
           "id": "b",
@@ -899,7 +899,7 @@
         },
         {
           "id": "c",
-          "text": "Coração de pedra"
+          "text": "Ímpio que livra a alma"
         }
       ],
       "correctOptionId": "b",
@@ -907,8 +907,8 @@
       "evidenceSpan": "mas você terá livrado a sua alma",
       "feedbackCorrect": "Nos dois, avisar livra da culpa do sangue.",
       "feedbackWrong": {
-        "a": "O cedro está em Ezequiel 31.",
-        "c": "O coração novo está em Ezequiel 36."
+        "a": "O aviso livra a alma de quem fala, não a condena.",
+        "c": "O ímpio que não se converte morre; a alma livrada é a de quem avisa."
       },
       "hint": "Compare o livramento.",
       "learningObjective": "Ligar a Atos.",

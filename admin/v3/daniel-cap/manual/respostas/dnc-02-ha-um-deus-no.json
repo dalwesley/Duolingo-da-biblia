@@ -209,12 +209,12 @@
       "options": [
         { "id": "a", "text": "esconde" },
         { "id": "b", "text": "revela" },
-        { "id": "c", "text": "vende" }
+        { "id": "c", "text": "inventa" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "O texto diz que Ele revela, não esconde.",
-        "c": "\"Vende\" não aparece; Deus revela."
+        "c": "Deus revela o mistério; não o inventa nem o vende."
       }
     },
     {
@@ -230,7 +230,7 @@
       "passageA": { "ref": "Daniel 2:28" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Os sábios da Babilônia não podem revelar o sonho; Daniel aponta para Deus."
+        "text": "Nabucodonosor está inquieto por um sonho, e os sábios da Babilônia falharam."
       },
       "options": [
         { "id": "a", "text": "Deus revela o inacessível" },
@@ -448,14 +448,14 @@
       "learningObjective": "Lembrar o termo-chave do louvor.",
       "evidence": ["Daniel 2:20"],
       "options": [
-        { "id": "a", "text": "riqueza" },
+        { "id": "a", "text": "glória" },
         { "id": "b", "text": "sabedoria" },
-        { "id": "c", "text": "coroa" }
+        { "id": "c", "text": "justiça" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Riqueza\" não é o par com poder em 2:20.",
-        "c": "\"Coroa\" não aparece em 2:20."
+        "a": "Glória não é o par do poder neste versículo; dele são a sabedoria e o poder.",
+        "c": "O versículo nomeia sabedoria e poder, não justiça."
       }
     },
     {

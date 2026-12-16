@@ -89,7 +89,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Escondê-lo três meses"
+        "text": "Entregá-lo a Faraó"
       },
       {
         "id": "b",
@@ -97,11 +97,11 @@
       },
       {
         "id": "c",
-        "text": "Levá-lo ao templo"
+        "text": "Vendê-lo ao Egito"
       },
       {
         "id": "d",
-        "text": "Entregá-lo a Faraó"
+        "text": "Deixá-lo viver"
       }
     ],
     "correctOptionId": "b",
@@ -109,9 +109,9 @@
     "evidenceSpan": "se for filho, matai-o",
     "feedbackCorrect": "A ordem era clara: se for filho, matai-o.",
     "feedbackWrong": {
-      "a": "Esconder por três meses é de Êxodo 2, não desta ordem.",
-      "c": "O texto não fala de templo.",
-      "d": "A ordem era matar, não entregar."
+      "a": "A ordem era matar, não entregar.",
+      "c": "O rei manda matar o menino, não vendê-lo ao Egito.",
+      "d": "Se for filho, a ordem é matá-lo; viver é o que vale para a filha."
     },
     "hint": "Leia o que fazer se for filho.",
     "learningObjective": "Observar a ordem cruel do rei.",
@@ -183,7 +183,7 @@
       },
       {
         "id": "b",
-        "text": "Povo"
+        "text": "Moisés"
       },
       {
         "id": "c",
@@ -195,7 +195,7 @@
     "evidenceSpan": "Deus cuidou bem das parteiras",
     "feedbackCorrect": "Deus cuidou bem das parteiras; o povo se multiplicou.",
     "feedbackWrong": {
-      "b": "O povo cresceu; quem cuidou das parteiras foi Deus.",
+      "b": "Deus cuidou bem das parteiras; o povo se multiplicou e se fortaleceu.",
       "c": "Faraó as interrogou; quem cuidou foi Deus."
     },
     "hint": "Note quem age sobre as parteiras antes de o povo crescer.",
@@ -231,11 +231,11 @@
       },
       {
         "id": "b",
-        "text": "As parteiras obedeceram"
+        "text": "Cumpriram a ordem do rei"
       },
       {
         "id": "c",
-        "text": "O rei sempre tem razão"
+        "text": "Temor ao rei decide"
       }
     ],
     "correctOptionId": "a",
@@ -243,8 +243,8 @@
     "evidenceSpan": "temeram a Deus e não agiram",
     "feedbackCorrect": "Elas temeram a Deus e não cumpriram a ordem injusta.",
     "feedbackWrong": {
-      "b": "Elas não agiram conforme a ordem.",
-      "c": "O texto mostra desobediência justa à ordem do rei."
+      "b": "As parteiras não agiram conforme a ordem; deixaram viver os meninos.",
+      "c": "Elas temeram a Deus e não agiram conforme a ordem do rei."
     },
     "hint": "Compare a ordem do rei com a reação delas.",
     "learningObjective": "Ligar o temor a Deus à desobediência justa.",
@@ -432,7 +432,7 @@
     "options": [
       {
         "id": "a",
-        "text": "egípcios"
+        "text": "anciãos"
       },
       {
         "id": "b",
@@ -440,7 +440,7 @@
       },
       {
         "id": "c",
-        "text": "filhas"
+        "text": "primogênitos"
       }
     ],
     "correctOptionId": "b",
@@ -448,8 +448,8 @@
     "evidenceSpan": "deixaram viver os meninos",
     "feedbackCorrect": "Elas deixaram viver os meninos, contra a ordem do rei.",
     "feedbackWrong": {
-      "a": "O texto fala dos meninos hebreus.",
-      "c": "A ordem era deixar filhas; elas salvaram os meninos."
+      "a": "Não é \"anciãos\". O versículo diz \"meninos\".",
+      "c": "Não é \"primogênitos\". O versículo diz \"meninos\"."
     },
     "hint": "Quem a ordem queria matar?",
     "learningObjective": "Lembrar quem as parteiras salvaram.",
@@ -488,7 +488,7 @@
       },
       {
         "id": "c",
-        "text": "Fugir de toda autoridade"
+        "text": "Concordar com o rei"
       }
     ],
     "correctOptionId": "a",
@@ -497,7 +497,7 @@
     "feedbackCorrect": "Nos dois textos, obedece-se a Deus antes dos homens.",
     "feedbackWrong": {
       "b": "Aqui o temor a Deus supera a ordem do rei.",
-      "c": "Não é rejeitar autoridade; é priorizar a Deus."
+      "c": "Elas temeram a Deus e não seguiram a ordem do rei."
     },
     "hint": "Compare a quem se deve obedecer primeiro.",
     "learningObjective": "Relacionar temor a Deus e obediência prioritária.",
@@ -690,11 +690,11 @@
     "options": [
       {
         "id": "a",
-        "text": "calaram"
+        "text": "honraram"
       },
       {
         "id": "b",
-        "text": "fugiram"
+        "text": "serviram"
       },
       {
         "id": "c",
@@ -706,8 +706,8 @@
     "evidenceSpan": "temeram a Deus",
     "feedbackCorrect": "O verbo-chave é temeram: respeito que muda a ação.",
     "feedbackWrong": {
-      "a": "Elas agiram: deixaram viver.",
-      "b": "O texto não diz que fugiram."
+      "a": "As parteiras temeram a Deus e deixaram viver os meninos.",
+      "b": "O verbo do versículo é temeram: temeram a Deus."
     },
     "hint": "É a palavra que nomeia a cena.",
     "learningObjective": "Lembrar o termo teológico da cena.",
@@ -738,11 +738,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga imediata do Egito"
+        "text": "Obediência ao decreto"
       },
       {
         "id": "b",
-        "text": "Aliança com Faraó"
+        "text": "Medo do decreto real"
       },
       {
         "id": "c",
@@ -754,8 +754,8 @@
     "evidenceSpan": "temeram a Deus",
     "feedbackCorrect": "Parteiras e pais de Moisés: temor a Deus sob ameaça.",
     "feedbackWrong": {
-      "a": "Hebreus 11:23 fala de esconder o menino, não de fuga ainda.",
-      "b": "Não há aliança com Faraó nesses textos."
+      "a": "Não agiram conforme a ordem do rei do Egito.",
+      "b": "Elas temeram a Deus e não se amedrontaram com o rei."
     },
     "hint": "O que une parteiras e pais de Moisés?",
     "learningObjective": "Ligar temor a Deus sob opressão.",
@@ -952,7 +952,7 @@
       },
       {
         "id": "c",
-        "text": "José"
+        "text": "Levi"
       }
     ],
     "correctOptionId": "a",
@@ -961,7 +961,7 @@
     "feedbackCorrect": "Ela o nomeou Moisés: porque das águas o tirei.",
     "feedbackWrong": {
       "b": "Arão é o irmão; o nome aqui é Moisés.",
-      "c": "José não é o nome deste menino."
+      "c": "A filha de Faraó o nomeou Moisés, porque das águas o tirou."
     },
     "hint": "O nome explica tirar das águas.",
     "learningObjective": "Lembrar o nome Moisés.",
@@ -1000,7 +1000,7 @@
       },
       {
         "id": "c",
-        "text": "Menino foge sozinho do Egito"
+        "text": "Mãe esconde o filho em casa"
       }
     ],
     "correctOptionId": "b",
@@ -1009,7 +1009,7 @@
     "feedbackCorrect": "Ela põe o menino no cesto no rio, sob a ameaça do decreto.",
     "feedbackWrong": {
       "a": "Ela não o entrega a Faraó; o põe no rio.",
-      "c": "É um bebê no cesto, não uma fuga."
+      "c": "Ela já não podia escondê-lo e o pôs no cesto no rio."
     },
     "hint": "O que ela faz quando não pode mais esconder?",
     "learningObjective": "Ligar o cesto à ameaça do Nilo.",
@@ -1111,15 +1111,15 @@
       },
       {
         "id": "b",
-        "text": "Por isso ela o deixa com a irmã"
-      },
-      {
-        "id": "c",
         "text": "Por isso ela o entrega a Faraó"
       },
       {
+        "id": "c",
+        "text": "Por isso ela o esconde mais tempo"
+      },
+      {
         "id": "d",
-        "text": "Por isso ela foge com ele ao deserto"
+        "text": "Por isso ela o deixa com a irmã"
       }
     ],
     "correctOptionId": "a",
@@ -1127,9 +1127,9 @@
     "evidenceSpan": "Não podendo mais escondê-lo, tomou um cesto",
     "feedbackCorrect": "Não podendo esconder, ela prepara o cesto e o larga no rio.",
     "feedbackWrong": {
-      "b": "A irmã observa; quem age é a mãe com o cesto.",
-      "c": "Ela não o entrega a Faraó neste versículo.",
-      "d": "Não há fuga ao deserto aqui."
+      "b": "Ela não o entrega a Faraó neste versículo.",
+      "c": "Não podendo mais escondê-lo, ela o põe no cesto no rio.",
+      "d": "A irmã observa; quem age é a mãe com o cesto."
     },
     "hint": "Leia o começo de Êxodo 2:3.",
     "learningObjective": "Relacionar limite do esconder e ação no rio.",
@@ -1245,7 +1245,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Aliança com Faraó"
+        "text": "Medo do decreto do rei"
       },
       {
         "id": "b",
@@ -1253,7 +1253,7 @@
       },
       {
         "id": "c",
-        "text": "Fuga imediata do Egito"
+        "text": "Soltura do menino no rio"
       }
     ],
     "correctOptionId": "b",
@@ -1261,8 +1261,8 @@
     "evidenceSpan": "escondeu-o por três meses",
     "feedbackCorrect": "Hebreus lê o esconder como ato de fé dos pais.",
     "feedbackWrong": {
-      "a": "Não há aliança com Faraó nesses textos.",
-      "c": "Ainda não há êxodo; há esconder o menino."
+      "a": "Ela o escondeu por três meses, porque o viu formoso.",
+      "c": "O versículo diz que ela o escondeu, não que o largou."
     },
     "hint": "O que os pais fizeram por três meses?",
     "learningObjective": "Relacionar o esconder e a fé.",
@@ -1457,11 +1457,11 @@
       },
       {
         "id": "b",
-        "text": "entregou"
+        "text": "amou"
       },
       {
         "id": "c",
-        "text": "vendeu"
+        "text": "chamou"
       }
     ],
     "correctOptionId": "a",
@@ -1469,8 +1469,8 @@
     "evidenceSpan": "escondeu-o por três meses",
     "feedbackCorrect": "Vendo que era formoso, escondeu-o por três meses.",
     "feedbackWrong": {
-      "b": "Ela escondeu; não entregou ainda.",
-      "c": "O texto não diz que vendeu."
+      "b": "Vendo que era formoso, ela o escondeu por três meses.",
+      "c": "Neste versículo ela o escondeu; o nome vem depois."
     },
     "hint": "O verbo depois de ver que era formoso.",
     "learningObjective": "Lembrar a ação inicial de preservação.",
@@ -1505,11 +1505,11 @@
       },
       {
         "id": "b",
-        "text": "Pragas sobre o Nilo"
+        "text": "Pais ocultam o menino"
       },
       {
         "id": "c",
-        "text": "Moisés rejeita o Egito"
+        "text": "Faraó cria o menino"
       }
     ],
     "correctOptionId": "a",
@@ -1517,8 +1517,8 @@
     "evidenceSpan": "o adotou e o nomeou Moisés",
     "feedbackCorrect": "Atos retoma a adoção pela filha de Faraó.",
     "feedbackWrong": {
-      "b": "As pragas vêm depois na história.",
-      "c": "Ainda é a adoção, não a rejeição adulta."
+      "b": "A filha de Faraó o adotou e o nomeou Moisés.",
+      "c": "Quem o adotou e criou foi a filha de Faraó."
     },
     "hint": "O que a filha de Faraó faz com o menino?",
     "learningObjective": "Ligar a adoção em Êxodo e Atos.",
@@ -1711,11 +1711,11 @@
       },
       {
         "id": "b",
-        "text": "exércitos"
+        "text": "aflições"
       },
       {
         "id": "c",
-        "text": "palavras"
+        "text": "ameaças"
       }
     ],
     "correctOptionId": "a",
@@ -1723,8 +1723,8 @@
     "evidenceSpan": "com todas as minhas maravilhas",
     "feedbackCorrect": "Ele ferirá o Egito com todas as suas maravilhas.",
     "feedbackWrong": {
-      "b": "O texto fala de maravilhas, não de exércitos aqui.",
-      "c": "São maravilhas no meio do Egito."
+      "b": "Deus ferirá o Egito com todas as suas maravilhas.",
+      "c": "São maravilhas no meio do Egito, não ameaças."
     },
     "hint": "O que Deus fará no meio do Egito?",
     "learningObjective": "Lembrar as maravilhas.",
@@ -1750,7 +1750,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Moisés deve dizer aos israelitas quem o envia."
+      "text": "Diante da sarça que arde, Moisés quer saber o nome de Deus para dizer ao povo."
     },
     "options": [
       {
@@ -1960,11 +1960,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Talvez"
+        "text": "Porém"
       },
       {
         "id": "b",
-        "text": "Nunca"
+        "text": "Agora"
       },
       {
         "id": "c",
@@ -1976,8 +1976,8 @@
     "evidenceSpan": "Portanto, estenderei minha mão",
     "feedbackCorrect": "\"Portanto\" mostra o resultado: Deus age.",
     "feedbackWrong": {
-      "a": "Não há dúvida; há consequência.",
-      "b": "A palavra do texto é Portanto."
+      "a": "Não é \"Porém\". O versículo diz \"Portanto\".",
+      "b": "Não é \"Agora\". O versículo diz \"Portanto\"."
     },
     "hint": "Note o termo que abre a ação da mão estendida.",
     "learningObjective": "Lembrar o marcador de resultado.",
@@ -2008,7 +2008,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Templo de Jerusalém"
+        "text": "Nome válido só agora"
       },
       {
         "id": "b",
@@ -2016,7 +2016,7 @@
       },
       {
         "id": "c",
-        "text": "Anjos no monte Sinai"
+        "text": "Deus apenas dos mortos"
       }
     ],
     "correctOptionId": "b",
@@ -2024,8 +2024,8 @@
     "evidenceSpan": "o Deus de Abraão, o Deus de Isaque",
     "feedbackCorrect": "Jesus cita o Deus de Abraão como Deus de vivos.",
     "feedbackWrong": {
-      "a": "O tema é o Deus dos pais, não o templo.",
-      "c": "Mateus 22:32 fala dos patriarcas, não de anjos."
+      "a": "Este é o meu nome eternamente, de geração em geração.",
+      "c": "Ele é o Deus de Abraão, de Isaque e de Jacó."
     },
     "hint": "Quais nomes de pais aparecem nos dois?",
     "learningObjective": "Relacionar o Deus dos pais no NT.",
@@ -2268,11 +2268,11 @@
       },
       {
         "id": "b",
-        "text": "Construção do tabernáculo"
+        "text": "Deus esquece a aflição"
       },
       {
         "id": "c",
-        "text": "Queda de Jericó"
+        "text": "Moisés recusa o envio"
       }
     ],
     "correctOptionId": "a",
@@ -2280,8 +2280,8 @@
     "evidenceSpan": "me enviou a vocês",
     "feedbackCorrect": "Atos retoma o Deus dos pais que envia Moisés.",
     "feedbackWrong": {
-      "b": "Ainda não é o tabernáculo neste elo.",
-      "c": "Jericó é outra história."
+      "b": "O Senhor envia Moisés; ele não esquece o seu povo.",
+      "c": "O Deus dos pais envia Moisés aos filhos de Israel."
     },
     "hint": "O que Deus faz com Moisés nos dois textos?",
     "learningObjective": "Ligar o envio em Êxodo e Atos.",
@@ -2380,7 +2380,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Sumiu"
+        "text": "Ficou branco"
       },
       {
         "id": "b",
@@ -2388,11 +2388,11 @@
       },
       {
         "id": "c",
-        "text": "Virou fogo"
+        "text": "Não mudou"
       },
       {
         "id": "d",
-        "text": "Virou pão"
+        "text": "Virou sangue"
       }
     ],
     "correctOptionId": "b",
@@ -2400,9 +2400,9 @@
     "evidenceSpan": "se transformou em uma serpente",
     "feedbackCorrect": "Lançado ao chão, virou serpente.",
     "feedbackWrong": {
-      "a": "Não sumiu.",
-      "c": "Não virou fogo.",
-      "d": "Não virou pão."
+      "a": "A mão é que ficou branca; o bordão virou serpente.",
+      "c": "Ele lançou o bordão, e ele se transformou em serpente.",
+      "d": "O bordão lançado ao chão virou uma serpente."
     },
     "hint": "Resultado de lançar ao chão.",
     "learningObjective": "Observar o primeiro sinal.",
@@ -2470,7 +2470,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vermelha"
+        "text": "fria"
       },
       {
         "id": "b",
@@ -2478,7 +2478,7 @@
       },
       {
         "id": "c",
-        "text": "negra"
+        "text": "fina"
       }
     ],
     "correctOptionId": "b",
@@ -2486,8 +2486,8 @@
     "evidenceSpan": "branca como a neve",
     "feedbackCorrect": "Branca como a neve.",
     "feedbackWrong": {
-      "a": "Branca, não vermelha.",
-      "c": "O texto diz branca."
+      "a": "Não é \"fria\". O versículo diz \"branca\".",
+      "c": "Não é \"fina\". O versículo diz \"branca\"."
     },
     "hint": "Compare com a neve.",
     "learningObjective": "Lembrar o detalhe do sinal.",
@@ -2728,11 +2728,11 @@
       },
       {
         "id": "b",
-        "text": "calar"
+        "text": "digam"
       },
       {
         "id": "c",
-        "text": "fugir"
+        "text": "vejam"
       }
     ],
     "correctOptionId": "a",
@@ -2740,8 +2740,8 @@
     "evidenceSpan": "Para que creiam",
     "feedbackCorrect": "Para que creiam que o Senhor apareceu.",
     "feedbackWrong": {
-      "b": "Não é calar.",
-      "c": "O verbo é creiam."
+      "b": "Não é \"digam\". O versículo diz \"creiam\".",
+      "c": "Não é \"vejam\". O versículo diz \"creiam\"."
     },
     "hint": "Verbo após \"Para que\".",
     "learningObjective": "Lembrar o verbo do propósito.",
@@ -2772,7 +2772,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Lei no Sinai"
+        "text": "Milagres sem crer"
       },
       {
         "id": "b",
@@ -2780,7 +2780,7 @@
       },
       {
         "id": "c",
-        "text": "Templo de Jerusalém"
+        "text": "Provas só para ver"
       }
     ],
     "correctOptionId": "b",
@@ -2788,8 +2788,8 @@
     "evidenceSpan": "Para que creiam",
     "feedbackCorrect": "Nos dois, sinais apontam para a fé.",
     "feedbackWrong": {
-      "a": "Não é o tema deste elo.",
-      "c": "João fala de sinais para crer."
+      "a": "Para que creiam que o Senhor apareceu a ti.",
+      "c": "Os sinais querem que creiam, não só que olhem."
     },
     "hint": "Objetivo comum dos sinais?",
     "learningObjective": "Relacionar sinais e fé.",
@@ -2985,11 +2985,11 @@
       },
       {
         "id": "b",
-        "text": "fogo"
+        "text": "lepra"
       },
       {
         "id": "c",
-        "text": "pão"
+        "text": "pedra"
       }
     ],
     "correctOptionId": "a",
@@ -2997,8 +2997,8 @@
     "evidenceSpan": "se transformou em uma serpente",
     "feedbackCorrect": "O bordão se transformou em uma serpente.",
     "feedbackWrong": {
-      "b": "Não virou fogo.",
-      "c": "Não virou pão."
+      "b": "O bordão se transformou em uma serpente.",
+      "c": "Ele lançou o bordão ao chão, e virou serpente."
     },
     "hint": "O que Moisés viu no chão?",
     "learningObjective": "Lembrar o termo do sinal.",
@@ -3029,7 +3029,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Queda de Jericó"
+        "text": "Sinais feitos só por homens"
       },
       {
         "id": "b",
@@ -3037,7 +3037,7 @@
       },
       {
         "id": "c",
-        "text": "Construção do tabernáculo"
+        "text": "Milagre sem testemunho"
       }
     ],
     "correctOptionId": "b",
@@ -3045,8 +3045,8 @@
     "evidenceSpan": "Para que creiam",
     "feedbackCorrect": "Hebreus ecoa: Deus confirma com sinais.",
     "feedbackWrong": {
-      "a": "Outra história.",
-      "c": "Não é o tema deste elo."
+      "a": "Deus testemunha com sinais para que o povo creia.",
+      "c": "Os sinais mostram que o Senhor apareceu a Moisés."
     },
     "hint": "Como Deus confirma a mensagem?",
     "learningObjective": "Ligar sinais em Êxodo e Hebreus.",
@@ -3145,11 +3145,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ouro e prata"
+        "text": "Barro ao povo"
       },
       {
         "id": "b",
-        "text": "Vestuário novo"
+        "text": "Tijolos ao povo"
       },
       {
         "id": "c",
@@ -3157,7 +3157,7 @@
       },
       {
         "id": "d",
-        "text": "Água do rio"
+        "text": "Água para o barro"
       }
     ],
     "correctOptionId": "c",
@@ -3165,9 +3165,9 @@
     "evidenceSpan": "não devem mais fornecer palha ao povo",
     "feedbackCorrect": "A ordem é: não forneçam mais palha; o povo ajunte.",
     "feedbackWrong": {
-      "a": "Ouro e prata não aparecem aqui.",
-      "b": "Não há ordem sobre vestuário.",
-      "d": "O texto fala de palha, não de água."
+      "a": "O que deixa de ser dado é a palha para fazer tijolos.",
+      "b": "Deixam de fornecer palha; o povo mesmo a ajunta para os tijolos.",
+      "d": "A ordem corta a palha, não a água do barro."
     },
     "hint": "O que faltará para fazer tijolos?",
     "learningObjective": "Observar o agravamento da carga.",
@@ -3537,11 +3537,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção de pirâmides"
+        "text": "Pedido de sete dias"
       },
       {
         "id": "b",
-        "text": "Coroação de Faraó"
+        "text": "Sacrifício dentro do Egito"
       },
       {
         "id": "c",
@@ -3553,8 +3553,8 @@
     "evidenceSpan": "caminho de três dias no deserto",
     "feedbackCorrect": "Nos dois textos, o pedido é caminho de três dias.",
     "feedbackWrong": {
-      "a": "Não é o tema deste elo.",
-      "b": "Não há coroação nesses versos."
+      "a": "Os dois textos pedem caminho de três dias no deserto.",
+      "b": "Eles pedem três dias no deserto para sacrificar ao Senhor."
     },
     "hint": "Compare o prazo do caminho.",
     "learningObjective": "Relacionar o pedido anunciado e cumprido.",
@@ -3799,11 +3799,11 @@
       },
       {
         "id": "b",
-        "text": "Construção do tabernáculo"
+        "text": "Deus ignora o gemido"
       },
       {
         "id": "c",
-        "text": "Queda de Jericó"
+        "text": "Israel já está livre"
       }
     ],
     "correctOptionId": "a",
@@ -3811,8 +3811,8 @@
     "evidenceSpan": "não deixarei Israel ir",
     "feedbackCorrect": "A rejeição de Faraó é a opressão que Deus ouve.",
     "feedbackWrong": {
-      "b": "Não é o tema deste elo.",
-      "c": "Outra história."
+      "b": "Faraó recusa o Senhor; Deus, porém, ouve a aflição.",
+      "c": "Faraó diz que não conhece o Senhor e não deixa Israel ir."
     },
     "hint": "O que Deus faz diante da opressão?",
     "learningObjective": "Ligar a recusa de Faraó ao clamor ouvido.",
@@ -3911,11 +3911,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Os tesouros do Egito"
+        "text": "Os deuses do Egito"
       },
       {
         "id": "b",
-        "text": "As pirâmides"
+        "text": "A carga dos tijolos"
       },
       {
         "id": "c",
@@ -3931,8 +3931,8 @@
     "evidenceSpan": "lembrei-me da minha aliança",
     "feedbackCorrect": "Ouviu os gemidos e lembrou-se da aliança.",
     "feedbackWrong": {
-      "a": "Não fala de tesouros.",
-      "b": "Pirâmides não aparecem.",
+      "a": "O que ele lembrou foi a aliança, não os deuses do Egito.",
+      "b": "Ele ouviu os gemidos e lembrou-se da sua aliança.",
       "d": "Não é o nome de Faraó."
     },
     "hint": "Observe o pacto citado depois dos gemidos.",
@@ -4001,11 +4001,11 @@
     "options": [
       {
         "id": "a",
-        "text": "exército"
+        "text": "rebanho"
       },
       {
         "id": "b",
-        "text": "mercado"
+        "text": "reino"
       },
       {
         "id": "c",
@@ -4017,8 +4017,8 @@
     "evidenceSpan": "Eu vos tomarei por meu povo",
     "feedbackCorrect": "Ele toma Israel por seu povo e será o seu Deus.",
     "feedbackWrong": {
-      "a": "O termo é povo, não exército.",
-      "b": "Não é mercado."
+      "a": "Deus diz que tomará Israel por seu povo.",
+      "b": "Ele os toma por povo e será o seu Deus."
     },
     "hint": "Meu ___ no versículo.",
     "learningObjective": "Lembrar a relação povo–Deus.",
@@ -4255,7 +4255,7 @@
     "options": [
       {
         "id": "a",
-        "text": "coroa"
+        "text": "casa"
       },
       {
         "id": "b",
@@ -4263,7 +4263,7 @@
       },
       {
         "id": "c",
-        "text": "pirâmide"
+        "text": "palavra"
       }
     ],
     "correctOptionId": "b",
@@ -4271,8 +4271,8 @@
     "evidenceSpan": "lembrei-me da minha aliança",
     "feedbackCorrect": "Os gemidos despertam a memória da aliança.",
     "feedbackWrong": {
-      "a": "Não é coroa.",
-      "c": "Não é pirâmide."
+      "a": "Ele se lembrou da aliança feita com os pais.",
+      "c": "Ao ouvir os gemidos, ele se lembrou da sua aliança."
     },
     "hint": "Minha ___ no fim do verso.",
     "learningObjective": "Lembrar a palavra da relação.",
@@ -4307,11 +4307,11 @@
       },
       {
         "id": "b",
-        "text": "Lei no Sinai"
+        "text": "Aliança só com Moisés"
       },
       {
         "id": "c",
-        "text": "Queda de Jericó"
+        "text": "Povo sem o seu Deus"
       }
     ],
     "correctOptionId": "a",
@@ -4319,8 +4319,8 @@
     "evidenceSpan": "Eu vos tomarei por meu povo",
     "feedbackCorrect": "Nos dois, Deus toma um povo para si.",
     "feedbackWrong": {
-      "b": "Sinai ainda não é o tema deste elo.",
-      "c": "Outra história."
+      "b": "A aliança alcança o povo, de geração em geração.",
+      "c": "Deus toma Israel por povo e será o seu Deus."
     },
     "hint": "Povo e Deus juntos.",
     "learningObjective": "Relacionar aliança patriarcal e êxodo.",
@@ -4560,11 +4560,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Lista de pragas"
+        "text": "Saída sem ser povo"
       },
       {
         "id": "b",
-        "text": "Construção de barcos"
+        "text": "Ídolos no santuário"
       },
       {
         "id": "c",
@@ -4576,8 +4576,8 @@
     "evidenceSpan": "serei o vosso Deus",
     "feedbackCorrect": "Paulo ecoa a fórmula da aliança do Êxodo.",
     "feedbackWrong": {
-      "a": "Não é lista de pragas.",
-      "b": "Não é o tema."
+      "a": "Ele os toma por povo ao tirá-los das cargas do Egito.",
+      "b": "Ele diz: serei o vosso Deus, e eles serão o meu povo."
     },
     "hint": "A fórmula povo–Deus.",
     "learningObjective": "Ligar Êxodo e a igreja.",
@@ -4680,7 +4680,7 @@
       },
       {
         "id": "b",
-        "text": "Afogá-la no Nilo"
+        "text": "Enchê-la de moscas"
       },
       {
         "id": "c",
@@ -4688,7 +4688,7 @@
       },
       {
         "id": "d",
-        "text": "Queimá-la com fogo"
+        "text": "Misturá-la ao Egito"
       }
     ],
     "correctOptionId": "a",
@@ -4696,9 +4696,9 @@
     "evidenceSpan": "separarei a terra de Gósen",
     "feedbackCorrect": "Gósen é separada; nela não haverá enxames.",
     "feedbackWrong": {
-      "b": "Não fala de afogar.",
+      "b": "Deus separa Gósen para que nela não haja moscas.",
       "c": "Não a entrega a Faraó.",
-      "d": "Não fala de fogo."
+      "d": "Deus separa Gósen, onde habita o seu povo."
     },
     "hint": "Verbo principal do versículo.",
     "learningObjective": "Observar a proteção de Gósen.",
@@ -5028,7 +5028,7 @@
       },
       {
         "id": "c",
-        "text": "voz"
+        "text": "rede"
       }
     ],
     "correctOptionId": "a",
@@ -5037,7 +5037,7 @@
     "feedbackCorrect": "Arão estendeu a mão com a vara.",
     "feedbackWrong": {
       "b": "Não é a capa que vai com a vara.",
-      "c": "Arão não estende a voz; estende o que segura a vara."
+      "c": "Não é \"rede\". O versículo diz \"mão\"."
     },
     "hint": "Note a parte do corpo que segura a vara.",
     "learningObjective": "Lembrar o gesto de Arão.",
@@ -5072,11 +5072,11 @@
       },
       {
         "id": "b",
-        "text": "Lista de reis"
+        "text": "Poder igual ao de Deus"
       },
       {
         "id": "c",
-        "text": "Lei cerimonial"
+        "text": "Dedo só dos magos"
       }
     ],
     "correctOptionId": "a",
@@ -5084,8 +5084,8 @@
     "evidenceSpan": "dedo de Deus",
     "feedbackCorrect": "Nos dois, o dedo de Deus marca ação divina.",
     "feedbackWrong": {
-      "b": "Não há lista de reis.",
-      "c": "Não é o tema deste elo."
+      "b": "Eles não repetiram a praga; confessam o dedo de Deus.",
+      "c": "Os magos dizem a Faraó: isto é o dedo de Deus."
     },
     "hint": "A mesma imagem nos dois textos.",
     "learningObjective": "Relacionar Êxodo e o evangelho.",
@@ -5278,7 +5278,7 @@
     "options": [
       {
         "id": "a",
-        "text": "sono"
+        "text": "olhar"
       },
       {
         "id": "b",
@@ -5286,7 +5286,7 @@
       },
       {
         "id": "c",
-        "text": "vento"
+        "text": "sopro"
       }
     ],
     "correctOptionId": "b",
@@ -5294,8 +5294,8 @@
     "evidenceSpan": "Isto é o dedo de Deus",
     "feedbackCorrect": "O termo-chave da confissão é dedo.",
     "feedbackWrong": {
-      "a": "Não é sono.",
-      "c": "Não é vento."
+      "a": "Os magos dizem que isto é o dedo de Deus.",
+      "c": "O texto diz dedo de Deus, não outro sinal."
     },
     "hint": "Isto é o ___ de Deus.",
     "learningObjective": "Lembrar o termo teológico da cena.",
@@ -5326,7 +5326,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Censo de Israel"
+        "text": "Moscas iguais nos dois"
       },
       {
         "id": "b",
@@ -5334,7 +5334,7 @@
       },
       {
         "id": "c",
-        "text": "Construção do altar"
+        "text": "Praga sem distinção"
       }
     ],
     "correctOptionId": "b",
@@ -5342,8 +5342,8 @@
     "evidenceSpan": "farei distinção",
     "feedbackCorrect": "Nos dois sinais, o Senhor distingue o seu.",
     "feedbackWrong": {
-      "a": "Não há censo aqui.",
-      "c": "Não é o tema."
+      "a": "Ele separa o povo para que a praga não caia igual.",
+      "c": "Deus faz distinção entre o seu povo e o do Egito."
     },
     "hint": "A mesma ação de separar.",
     "learningObjective": "Ligar distinção em pragas seguidas.",
@@ -5442,11 +5442,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pediu perdão a Moisés"
+        "text": "Recolheu servos e gado"
       },
       {
         "id": "b",
-        "text": "Construiu um altar"
+        "text": "Levou-os ao deserto"
       },
       {
         "id": "c",
@@ -5462,8 +5462,8 @@
     "evidenceSpan": "deixou seus servos e seu gado no campo",
     "feedbackCorrect": "Ignorar a palavra deixa tudo exposto.",
     "feedbackWrong": {
-      "a": "Não há pedido de perdão aqui.",
-      "b": "Não fala de altar.",
+      "a": "Quem não deu ouvidos deixou servos e gado no campo.",
+      "b": "Ele deixou os servos e o gado no campo.",
       "d": "Não libertou Israel."
     },
     "hint": "Onde ficaram servos e gado?",
@@ -5532,7 +5532,7 @@
     "options": [
       {
         "id": "a",
-        "text": "tesouro"
+        "text": "juízo"
       },
       {
         "id": "b",
@@ -5540,7 +5540,7 @@
       },
       {
         "id": "c",
-        "text": "silêncio"
+        "text": "braço"
       }
     ],
     "correctOptionId": "b",
@@ -5548,8 +5548,8 @@
     "evidenceSpan": "mostrar o meu poder",
     "feedbackCorrect": "Foi levantado para mostrar o poder e anunciar o nome.",
     "feedbackWrong": {
-      "a": "Não é tesouro.",
-      "c": "Não é silêncio."
+      "a": "O fim declarado é mostrar o poder e anunciar o nome.",
+      "c": "Deus o levantou para mostrar o seu poder."
     },
     "hint": "Mostrar o meu ___.",
     "learningObjective": "Lembrar o propósito declarado.",
@@ -5839,11 +5839,11 @@
       },
       {
         "id": "b",
-        "text": "Lei alimentar"
+        "text": "Nome só no Egito"
       },
       {
         "id": "c",
-        "text": "Templo de Salomão"
+        "text": "Poder só sobre Israel"
       }
     ],
     "correctOptionId": "a",
@@ -5851,8 +5851,8 @@
     "evidenceSpan": "para isso te levantei",
     "feedbackCorrect": "Paulo cita este propósito sobre Faraó.",
     "feedbackWrong": {
-      "b": "Não é o tema.",
-      "c": "Não é o templo."
+      "b": "Deus levantou Faraó para que o nome seja anunciado em toda a terra.",
+      "c": "O poder é mostrado em Faraó, e o nome vai a toda a terra."
     },
     "hint": "O mesmo \"te levantei\".",
     "learningObjective": "Relacionar Êxodo e Romanos.",
@@ -6045,7 +6045,7 @@
     "options": [
       {
         "id": "a",
-        "text": "montes"
+        "text": "cavernas"
       },
       {
         "id": "b",
@@ -6053,7 +6053,7 @@
       },
       {
         "id": "c",
-        "text": "rios"
+        "text": "cidades"
       }
     ],
     "correctOptionId": "b",
@@ -6061,8 +6061,8 @@
     "evidenceSpan": "refúgio em suas casas",
     "feedbackCorrect": "O refúgio prático é em casa.",
     "feedbackWrong": {
-      "a": "Não é nos montes.",
-      "c": "Não é nos rios."
+      "a": "Não é \"cavernas\". O versículo diz \"casas\".",
+      "c": "Não é \"cidades\". O versículo diz \"casas\"."
     },
     "hint": "Em suas ___.",
     "learningObjective": "Lembrar o lugar do refúgio.",
@@ -6093,7 +6093,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do templo"
+        "text": "Aviso sem refúgio"
       },
       {
         "id": "b",
@@ -6101,7 +6101,7 @@
       },
       {
         "id": "c",
-        "text": "Lista de pragas"
+        "text": "Temor que não age"
       }
     ],
     "correctOptionId": "b",
@@ -6109,8 +6109,8 @@
     "evidenceSpan": "temia a palavra do Senhor",
     "feedbackCorrect": "Nos dois, temer a palavra leva a preparar refúgio.",
     "feedbackWrong": {
-      "a": "Não é o templo.",
-      "c": "Não é lista de pragas."
+      "a": "O temor à palavra levou servos e gado a buscar refúgio.",
+      "c": "Quem temeu a palavra recolheu servos e gado para casa."
     },
     "hint": "Temor e ação juntos.",
     "learningObjective": "Ligar temor no Egito e em Noé.",
@@ -6213,7 +6213,7 @@
       },
       {
         "id": "b",
-        "text": "Os utensílios do templo"
+        "text": "As crianças"
       },
       {
         "id": "c",
@@ -6221,7 +6221,7 @@
       },
       {
         "id": "d",
-        "text": "As crianças"
+        "text": "A mulher e os filhos"
       }
     ],
     "correctOptionId": "a",
@@ -6229,9 +6229,9 @@
     "evidenceSpan": "permaneçam somente os vossos rebanhos e o vosso gado",
     "feedbackCorrect": "Ele libera o povo, mas retém os animais.",
     "feedbackWrong": {
-      "b": "Não fala de utensílios.",
+      "b": "As crianças iriam.",
       "c": "Não é só Moisés.",
-      "d": "As crianças iriam."
+      "d": "Faraó quer que fiquem os rebanhos; as crianças irão convosco."
     },
     "hint": "O que \"permaneçam somente\".",
     "learningObjective": "Observar a barganha de Faraó.",
@@ -6303,11 +6303,11 @@
       },
       {
         "id": "b",
-        "text": "rede"
+        "text": "porta"
       },
       {
         "id": "c",
-        "text": "porta"
+        "text": "pele"
       }
     ],
     "correctOptionId": "a",
@@ -6315,8 +6315,8 @@
     "evidenceSpan": "nem uma unha ficará para trás",
     "feedbackCorrect": "Nem uma unha do gado fica.",
     "feedbackWrong": {
-      "b": "Não fala de rede.",
-      "c": "Não fala de porta."
+      "b": "Não fala de porta.",
+      "c": "Nem uma unha ficará para trás; o gado vai junto."
     },
     "hint": "Nem uma ___.",
     "learningObjective": "Lembrar a totalidade da saída.",
@@ -6347,7 +6347,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Israel também fica às escuras"
+        "text": "Luz só na casa de Faraó"
       },
       {
         "id": "b",
@@ -6355,7 +6355,7 @@
       },
       {
         "id": "c",
-        "text": "Faraó acende tochas"
+        "text": "Israel também fica às escuras"
       }
     ],
     "correctOptionId": "b",
@@ -6363,8 +6363,8 @@
     "evidenceSpan": "tinham luz em suas habitações",
     "feedbackCorrect": "A distinção aparece como luz nas casas.",
     "feedbackWrong": {
-      "a": "O texto diz o contrário.",
-      "c": "Não fala de tochas de Faraó."
+      "a": "Todos os filhos de Israel tinham luz em suas habitações.",
+      "c": "O texto diz o contrário."
     },
     "hint": "O fim do versículo.",
     "learningObjective": "Ligar trevas e distinção.",
@@ -6466,7 +6466,7 @@
       },
       {
         "id": "b",
-        "text": "O gado fica para os magos"
+        "text": "Moisés deixa a metade"
       },
       {
         "id": "c",
@@ -6483,7 +6483,7 @@
     "feedbackCorrect": "A saída é total: gado incluso.",
     "feedbackWrong": {
       "a": "Nada fica para trás.",
-      "b": "Não fala de magos.",
+      "b": "O gado irá conosco; nem uma unha ficará para trás.",
       "d": "Não há meio-termo."
     },
     "hint": "Leia \"nem uma unha\".",
@@ -6557,11 +6557,11 @@
       },
       {
         "id": "b",
-        "text": "vender"
+        "text": "medir"
       },
       {
         "id": "c",
-        "text": "beber"
+        "text": "guardar"
       }
     ],
     "correctOptionId": "a",
@@ -6569,8 +6569,8 @@
     "evidenceSpan": "trevas que se podem tocar",
     "feedbackCorrect": "São trevas que se podem tocar.",
     "feedbackWrong": {
-      "b": "Não diz vender.",
-      "c": "Não diz beber."
+      "b": "Eram trevas que se podem tocar.",
+      "c": "O versículo diz trevas que se podem tocar."
     },
     "hint": "Última palavra da frase.",
     "learningObjective": "Lembrar a densidade das trevas.",
@@ -6605,11 +6605,11 @@
       },
       {
         "id": "b",
-        "text": "Medidas do altar"
+        "text": "Trevas iguais nos dois"
       },
       {
         "id": "c",
-        "text": "Lista de reis"
+        "text": "Luz só para Faraó"
       }
     ],
     "correctOptionId": "a",
@@ -6617,8 +6617,8 @@
     "evidenceSpan": "tinham luz em suas habitações",
     "feedbackCorrect": "Nos dois, o Senhor distingue Israel do Egito.",
     "feedbackWrong": {
-      "b": "Não fala de altar.",
-      "c": "Não há lista de reis."
+      "b": "Israel tinha luz nas casas; o Egito ficou nas trevas.",
+      "c": "Todos os filhos de Israel tinham luz em suas habitações."
     },
     "hint": "O que muda entre Egito e Israel?",
     "learningObjective": "Relacionar distinção nas pragas.",
@@ -6858,11 +6858,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Altar de bronze"
+        "text": "Noite sem nenhuma luz"
       },
       {
         "id": "b",
-        "text": "Censo das tribos"
+        "text": "Trevas vencem a luz"
       },
       {
         "id": "c",
@@ -6874,8 +6874,8 @@
     "evidenceSpan": "tinham luz em suas habitações",
     "feedbackCorrect": "Luz presente onde há trevas une os textos.",
     "feedbackWrong": {
-      "a": "Não é altar.",
-      "b": "Não é censo."
+      "a": "Havia luz nas casas de Israel no meio das trevas.",
+      "b": "Os filhos de Israel tinham luz em suas habitações."
     },
     "hint": "O contraste luz/trevas.",
     "learningObjective": "Ligar Êxodo ao evangelho.",
@@ -7326,7 +7326,7 @@
       },
       {
         "id": "c",
-        "text": "festa"
+        "text": "descanso"
       }
     ],
     "correctOptionId": "a",
@@ -7335,7 +7335,7 @@
     "feedbackCorrect": "Haverá um grande clamor.",
     "feedbackWrong": {
       "b": "Silêncio é em Israel.",
-      "c": "Não é festa."
+      "c": "Haverá um grande clamor em toda a terra do Egito."
     },
     "hint": "Grande ___.",
     "learningObjective": "Lembrar a reação do Egito.",
@@ -7366,7 +7366,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do véu"
+        "text": "Israel é que clama"
       },
       {
         "id": "b",
@@ -7374,7 +7374,7 @@
       },
       {
         "id": "c",
-        "text": "Lista de reis"
+        "text": "Sofrimento igual nos dois"
       }
     ],
     "correctOptionId": "b",
@@ -7382,8 +7382,8 @@
     "evidenceSpan": "fez distinção",
     "feedbackCorrect": "Nos dois, o Senhor distingue o seu povo.",
     "feedbackWrong": {
-      "a": "Não é o véu.",
-      "c": "Não há lista."
+      "a": "O clamor é no Egito; em Israel nem um cão rosnará.",
+      "c": "O Senhor fez distinção entre os egípcios e os israelitas."
     },
     "hint": "Mesma ação divina.",
     "learningObjective": "Relacionar distinção nas pragas.",
@@ -7575,11 +7575,11 @@
     "options": [
       {
         "id": "a",
-        "text": "voará"
+        "text": "dormirá"
       },
       {
         "id": "b",
-        "text": "nadará"
+        "text": "comerá"
       },
       {
         "id": "c",
@@ -7591,8 +7591,8 @@
     "evidenceSpan": "nem mesmo um cão rosnará",
     "feedbackCorrect": "Nem um cão rosnará contra Israel.",
     "feedbackWrong": {
-      "a": "Não diz voará.",
-      "b": "Não diz nadará."
+      "a": "Entre os filhos de Israel, nem um cão rosnará.",
+      "b": "O versículo diz que nem um cão rosnará."
     },
     "hint": "Verbo depois de \"cão\".",
     "learningObjective": "Lembrar a imagem do silêncio.",
@@ -7623,11 +7623,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Tábuas da lei"
+        "text": "Só o filho de Faraó"
       },
       {
         "id": "b",
-        "text": "Maná no deserto"
+        "text": "Gado de Israel morre"
       },
       {
         "id": "c",
@@ -7639,8 +7639,8 @@
     "evidenceSpan": "todo primogênito na terra do Egito morrerá",
     "feedbackCorrect": "O anúncio se cumpre na noite da Páscoa.",
     "feedbackWrong": {
-      "a": "Não são as tábuas.",
-      "b": "Não é maná."
+      "a": "Desde o primogênito de Faraó até o da serva e dos animais.",
+      "b": "Morrerá todo primogênito na terra do Egito, também dos animais."
     },
     "hint": "O que foi anunciado e cai.",
     "learningObjective": "Ligar anúncio e cumprimento.",
@@ -7739,15 +7739,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Um bezerro de ouro"
+        "text": "Um novilho do altar"
       },
       {
         "id": "b",
-        "text": "Os magos do Egito"
+        "text": "Um carneiro qualquer"
       },
       {
         "id": "c",
-        "text": "Os carros de Faraó"
+        "text": "O pão da saída"
       },
       {
         "id": "d",
@@ -7759,9 +7759,9 @@
     "evidenceSpan": "imolem a Páscoa",
     "feedbackCorrect": "Tomem cordeiros e imolem a Páscoa.",
     "feedbackWrong": {
-      "a": "Não há bezerro aqui.",
-      "b": "Não.",
-      "c": "Não."
+      "a": "Moisés manda imolar a Páscoa.",
+      "b": "A ordem é imolar a Páscoa.",
+      "c": "O que se imola é a Páscoa, não o pão."
     },
     "hint": "Fim da ordem de Moisés.",
     "learningObjective": "Observar a ordem da Páscoa.",
@@ -7829,11 +7829,11 @@
     "options": [
       {
         "id": "a",
-        "text": "cesto"
+        "text": "talo"
       },
       {
         "id": "b",
-        "text": "cálice"
+        "text": "pano"
       },
       {
         "id": "c",
@@ -7845,8 +7845,8 @@
     "evidenceSpan": "marque a verga da porta e suas ombreiras com o sangue",
     "feedbackCorrect": "O que se toma é um ramo de hissopo.",
     "feedbackWrong": {
-      "a": "Não é um cesto: é algo que se molha no sangue.",
-      "b": "Não é um cálice: é algo de hissopo."
+      "a": "Toma-se um ramo de hissopo e molha-se no sangue da bacia.",
+      "b": "O que se molha na bacia é um ramo de hissopo."
     },
     "hint": "Note o que se toma junto do hissopo.",
     "learningObjective": "Lembrar o sinal na porta.",
@@ -8131,7 +8131,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Lei no Sinai"
+        "text": "Fé sem a aspersão"
       },
       {
         "id": "b",
@@ -8139,7 +8139,7 @@
       },
       {
         "id": "c",
-        "text": "Queda de Jericó"
+        "text": "Sangue só no altar"
       }
     ],
     "correctOptionId": "b",
@@ -8147,8 +8147,8 @@
     "evidenceSpan": "quando vir o sangue",
     "feedbackCorrect": "Hebreus lê a Páscoa como ato de fé.",
     "feedbackWrong": {
-      "a": "Não é o tema.",
-      "c": "Outra história."
+      "a": "Pela fé houve a Páscoa e a aspersão do sangue.",
+      "c": "O sangue na porta faz o Senhor passar por aquela casa."
     },
     "hint": "Como Hebreus lembra este rito?",
     "learningObjective": "Relacionar Páscoa e fé.",
@@ -8344,11 +8344,11 @@
       },
       {
         "id": "b",
-        "text": "Dízimo"
+        "text": "Prece"
       },
       {
         "id": "c",
-        "text": "Jejum"
+        "text": "Voto"
       }
     ],
     "correctOptionId": "a",
@@ -8356,8 +8356,8 @@
     "evidenceSpan": "Este é o sacrifício da Páscoa",
     "feedbackCorrect": "O rito se chama sacrifício da Páscoa ao SENHOR.",
     "feedbackWrong": {
-      "b": "Não é Dízimo.",
-      "c": "Não é Jejum."
+      "b": "O nome desse sacrifício é a Páscoa ao Senhor.",
+      "c": "O sacrifício que se explica aos filhos é a Páscoa."
     },
     "hint": "Nome do sacrifício.",
     "learningObjective": "Lembrar o termo da cena.",
@@ -8388,11 +8388,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Lista de pragas"
+        "text": "Sangue só de animais"
       },
       {
         "id": "b",
-        "text": "Construção do templo"
+        "text": "Casa sem sangue na porta"
       },
       {
         "id": "c",
@@ -8404,8 +8404,8 @@
     "evidenceSpan": "quando vir o sangue",
     "feedbackCorrect": "Pedro ecoa o valor do sangue que livra.",
     "feedbackWrong": {
-      "a": "Não é lista.",
-      "b": "Não é o tema."
+      "a": "O sangue na porta protege a casa quando o Senhor passa.",
+      "b": "Quando vê o sangue na porta, o Senhor passa por aquela casa."
     },
     "hint": "O que une os dois textos?",
     "learningObjective": "Ligar sangue no Êxodo e em Pedro.",
@@ -8594,7 +8594,7 @@
     "options": [
       {
         "id": "a",
-        "text": "templo"
+        "text": "tocha"
       },
       {
         "id": "b",
@@ -8602,7 +8602,7 @@
       },
       {
         "id": "c",
-        "text": "exército"
+        "text": "sombra"
       }
     ],
     "correctOptionId": "b",
@@ -8610,8 +8610,8 @@
     "evidenceSpan": "Nunca se afastou do povo a nuvem durante o dia",
     "feedbackCorrect": "A nuvem permanece de dia; o fogo, de noite.",
     "feedbackWrong": {
-      "a": "Não é templo.",
-      "c": "Não é exército."
+      "a": "Nunca se afastou do povo a nuvem durante o dia.",
+      "c": "A nuvem não se afastou de dia; a coluna de fogo acompanhava de noite."
     },
     "hint": "Olhe o que permanece enquanto é dia.",
     "learningObjective": "Lembrar a constância da presença.",
@@ -8853,11 +8853,11 @@
       },
       {
         "id": "b",
-        "text": "lua"
+        "text": "brasas"
       },
       {
         "id": "c",
-        "text": "tochas"
+        "text": "lua"
       }
     ],
     "correctOptionId": "a",
@@ -8865,8 +8865,8 @@
     "evidenceSpan": "coluna de fogo, para iluminá-los",
     "feedbackCorrect": "À noite, coluna de fogo.",
     "feedbackWrong": {
-      "b": "O texto diz fogo.",
-      "c": "Não são tochas humanas."
+      "b": "À noite, a coluna de fogo é que iluminava o caminho.",
+      "c": "O texto diz fogo."
     },
     "hint": "Coluna de ___.",
     "learningObjective": "Lembrar a luz noturna.",
@@ -8901,11 +8901,11 @@
       },
       {
         "id": "b",
-        "text": "Construção do muro"
+        "text": "Guia apenas durante o dia"
       },
       {
         "id": "c",
-        "text": "Lista de inimigos"
+        "text": "Luz sem mostrar o caminho"
       }
     ],
     "correctOptionId": "a",
@@ -8913,8 +8913,8 @@
     "evidenceSpan": "para guiá-los pelo caminho",
     "feedbackCorrect": "Neemias lembra a mesma guia.",
     "feedbackWrong": {
-      "b": "Não é o tema deste elo.",
-      "c": "Não."
+      "b": "A nuvem guia de dia e a coluna de fogo ilumina à noite.",
+      "c": "A nuvem guia pelo caminho; o fogo alumia a marcha."
     },
     "hint": "Como Deus guiava?",
     "learningObjective": "Relacionar Êxodo e Neemias.",
@@ -9110,11 +9110,11 @@
       },
       {
         "id": "b",
-        "text": "monte"
+        "text": "vale"
       },
       {
         "id": "c",
-        "text": "mar"
+        "text": "atalho"
       }
     ],
     "correctOptionId": "a",
@@ -9122,8 +9122,8 @@
     "evidenceSpan": "em uma coluna de nuvem",
     "feedbackCorrect": "A nuvem de dia guia pelo caminho.",
     "feedbackWrong": {
-      "b": "O verso não fala de monte aqui.",
-      "c": "A nuvem guia pelo caminho, não pelo mar."
+      "b": "O texto diz: para guiá-los pelo caminho.",
+      "c": "A nuvem os guia pelo caminho, de dia e de noite."
     },
     "hint": "Repare no rumo da guia enquanto é dia.",
     "learningObjective": "Lembrar o termo teológico.",
@@ -9154,11 +9154,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do altar"
+        "text": "Só Moisés na nuvem"
       },
       {
         "id": "b",
-        "text": "Lista de reis"
+        "text": "Todos fora da nuvem"
       },
       {
         "id": "c",
@@ -9170,8 +9170,8 @@
     "evidenceSpan": "coluna de nuvem",
     "feedbackCorrect": "Paulo lembra os pais sob a nuvem.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "a": "A nuvem ia à frente de todo o povo, não só de Moisés.",
+      "b": "Os pais estiveram todos sob a nuvem no caminho."
     },
     "hint": "Imagem comum.",
     "learningObjective": "Ligar Êxodo e Paulo.",
@@ -9270,7 +9270,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Dez carros apenas"
+        "text": "Cem carros só"
       },
       {
         "id": "b",
@@ -9278,11 +9278,11 @@
       },
       {
         "id": "c",
-        "text": "Nenhum carro"
+        "text": "Mil carros de guerra"
       },
       {
         "id": "d",
-        "text": "Dois mil navios"
+        "text": "Dez carros apenas"
       }
     ],
     "correctOptionId": "b",
@@ -9290,9 +9290,9 @@
     "evidenceSpan": "tomou seiscentos carros de guerra escolhidos",
     "feedbackCorrect": "Seiscentos escolhidos, além de todos os do Egito.",
     "feedbackWrong": {
-      "a": "São seiscentos.",
-      "c": "Há muitos carros.",
-      "d": "Não são navios."
+      "a": "Eram seiscentos carros escolhidos, com capitães sobre eles.",
+      "c": "Foram seiscentos carros escolhidos, e ainda todos os do Egito.",
+      "d": "São seiscentos."
     },
     "hint": "Número no versículo.",
     "learningObjective": "Observar a força da perseguição.",
@@ -9364,11 +9364,11 @@
       },
       {
         "id": "b",
-        "text": "jardins"
+        "text": "casas"
       },
       {
         "id": "c",
-        "text": "palácios"
+        "text": "poços"
       }
     ],
     "correctOptionId": "a",
@@ -9376,8 +9376,8 @@
     "evidenceSpan": "não havia sepulcros no Egito",
     "feedbackCorrect": "A queixa amarga fala de sepulcros no Egito.",
     "feedbackWrong": {
-      "b": "Não é jardins.",
-      "c": "Não é palácios."
+      "b": "Eles perguntam se não havia sepulcros no Egito.",
+      "c": "A queixa fala de sepulcros, não de poços."
     },
     "hint": "Palavra da queixa.",
     "learningObjective": "Lembrar a frase do medo.",
@@ -9523,11 +9523,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pediam voltar para construir o templo"
+        "text": "Pediam armas para lutar"
       },
       {
         "id": "b",
-        "text": "Celebravam a coluna de fogo"
+        "text": "Cantavam já a vitória"
       },
       {
         "id": "c",
@@ -9543,8 +9543,8 @@
     "evidenceSpan": "melhor nos seria servir aos egípcios do que morrer no deserto",
     "feedbackCorrect": "O medo prefere a escravidão à morte aparente.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não celebram aqui.",
+      "a": "Eles preferem servir aos egípcios a morrer no deserto.",
+      "b": "Ainda temem; dizem que melhor seria servir no Egito.",
       "c": "Não pedem ataque."
     },
     "hint": "Compare servir e morrer.",
@@ -9618,11 +9618,11 @@
       },
       {
         "id": "b",
-        "text": "rio"
+        "text": "areia"
       },
       {
         "id": "c",
-        "text": "templo"
+        "text": "vale"
       }
     ],
     "correctOptionId": "a",
@@ -9630,8 +9630,8 @@
     "evidenceSpan": "o deserto os encerrou",
     "feedbackCorrect": "Na leitura de Faraó, o deserto os encerrou.",
     "feedbackWrong": {
-      "b": "Não é rio.",
-      "c": "Não é templo."
+      "b": "O que os encerra, na fala de Faraó, é o deserto.",
+      "c": "Faraó dirá: o deserto os encerrou."
     },
     "hint": "Olhe o que, segundo Faraó, cerca Israel.",
     "learningObjective": "Lembrar a leitura de Faraó.",
@@ -9666,11 +9666,11 @@
       },
       {
         "id": "b",
-        "text": "Lista de pragas"
+        "text": "Medo sem nenhum clamor"
       },
       {
         "id": "c",
-        "text": "Construção do altar"
+        "text": "Faraó já tinha ido"
       }
     ],
     "correctOptionId": "a",
@@ -9678,8 +9678,8 @@
     "evidenceSpan": "temeram muito",
     "feedbackCorrect": "O clamor do medo encontra o \"não temais\".",
     "feedbackWrong": {
-      "b": "Não.",
-      "c": "Não."
+      "b": "Eles temeram muito e clamaram ao Senhor.",
+      "c": "Os egípcios vinham atrás; Moisés diz: não temais."
     },
     "hint": "Medo e resposta.",
     "learningObjective": "Relacionar medo e promessa.",
@@ -9919,7 +9919,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do templo"
+        "text": "Egito atravessa ileso"
       },
       {
         "id": "b",
@@ -9927,7 +9927,7 @@
       },
       {
         "id": "c",
-        "text": "Lista de reis"
+        "text": "Mar que ninguém cruza"
       }
     ],
     "correctOptionId": "b",
@@ -9935,8 +9935,8 @@
     "evidenceSpan": "temeram muito",
     "feedbackCorrect": "Hebreus olha o outro lado: passaram pela fé.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "Pela fé atravessaram o mar; os egípcios foram tragados.",
+      "c": "Israel atravessou o mar; os egípcios foram tragados."
     },
     "hint": "Medo aqui, fé ali.",
     "learningObjective": "Ligar crise e testemunho.",
@@ -10039,11 +10039,11 @@
       },
       {
         "id": "b",
-        "text": "As tabuas da lei"
+        "text": "As águas sobre Israel"
       },
       {
         "id": "c",
-        "text": "O bordão de Moisés"
+        "text": "Os cavalos de Israel"
       },
       {
         "id": "d",
@@ -10056,8 +10056,8 @@
     "feedbackCorrect": "O cântico diz: lançou no mar os carros de Faraó e seu exército.",
     "feedbackWrong": {
       "a": "O texto fala dos carros de Faraó, não das tendas.",
-      "b": "As tábuas vêm depois; aqui é o exército no mar.",
-      "c": "O bordão não é o tema deste versículo."
+      "b": "As águas cobriram o exército de Faraó, não o povo.",
+      "c": "Lançou no mar os carros de Faraó e o seu exército."
     },
     "hint": "Leia o objeto do verbo \"lançou\".",
     "learningObjective": "Observar a derrota do exército no mar.",
@@ -10378,11 +10378,11 @@
     "options": [
       {
         "id": "a",
-        "text": "jamais"
+        "text": "entretanto"
       },
       {
         "id": "b",
-        "text": "entretanto"
+        "text": "agora"
       },
       {
         "id": "c",
@@ -10394,8 +10394,8 @@
     "evidenceSpan": "portanto, eu o louvarei",
     "feedbackCorrect": "\"Portanto\" carrega a relação: Deus meu → eu o louvo.",
     "feedbackWrong": {
-      "a": "\"jamais\" não aparece neste elo.",
-      "b": "O texto usa \"portanto\", não \"entretanto\"."
+      "a": "O texto usa \"portanto\", não \"entretanto\".",
+      "b": "Não é \"agora\". O versículo diz \"portanto\"."
     },
     "hint": "Repare no elo entre o Deus confessado e o louvor.",
     "learningObjective": "Lembrar o marcador de resultado.",
@@ -10426,11 +10426,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Aliança com Faraó"
+        "text": "Deus só do cantor"
       },
       {
         "id": "b",
-        "text": "Temor do Egito"
+        "text": "Força que não salva"
       },
       {
         "id": "c",
@@ -10442,8 +10442,8 @@
     "evidenceSpan": "O Senhor é a minha força e o meu cântico",
     "feedbackCorrect": "Nos dois textos, o Senhor é força e salvação.",
     "feedbackWrong": {
-      "a": "Não há aliança com Faraó nesses textos.",
-      "b": "O elo é o louvor à força do Senhor."
+      "a": "Ele é o Deus do cantor e também o Deus de seu pai.",
+      "b": "O Senhor é a força e o cântico; ele foi a salvação."
     },
     "hint": "Compare o motivo do cântico nos dois textos.",
     "learningObjective": "Relacionar o cântico ao Salmo.",
@@ -10686,11 +10686,11 @@
       },
       {
         "id": "b",
-        "text": "Construção do bezerro"
+        "text": "Hino sem o triunfo"
       },
       {
         "id": "c",
-        "text": "Queixa no deserto"
+        "text": "Louvor ao cavaleiro"
       }
     ],
     "correctOptionId": "a",
@@ -10698,8 +10698,8 @@
     "evidenceSpan": "entoaram este cântico ao Senhor",
     "feedbackCorrect": "Apocalipse retoma o cântico de Moisés e do Cordeiro.",
     "feedbackWrong": {
-      "b": "O bezerro não aparece nestes textos.",
-      "c": "O elo é o cântico, não a murmuração."
+      "b": "Cantarei ao Senhor, porque triunfou gloriosamente.",
+      "c": "O Senhor lançou no mar o cavalo e o seu cavaleiro."
     },
     "hint": "Que cântico o Apocalipse nomeia?",
     "learningObjective": "Ligar o cântico do mar ao Apocalipse.",
@@ -10810,7 +10810,7 @@
       },
       {
         "id": "d",
-        "text": "Nada, só esperar chuva"
+        "text": "Dois gômeres por pessoa"
       }
     ],
     "correctOptionId": "c",
@@ -10820,7 +10820,7 @@
     "feedbackWrong": {
       "a": "O texto diz um gômer, não dez.",
       "b": "A medida é por pessoa, não por comparação.",
-      "d": "Eles deveriam colher."
+      "d": "A medida é um gômer por pessoa, segundo as famílias."
     },
     "hint": "Leia a medida por pessoa.",
     "learningObjective": "Observar a regra do gômer.",
@@ -10892,11 +10892,11 @@
       },
       {
         "id": "b",
-        "text": "siclos"
+        "text": "efa"
       },
       {
         "id": "c",
-        "text": "talentos"
+        "text": "seá"
       }
     ],
     "correctOptionId": "a",
@@ -10904,8 +10904,8 @@
     "evidenceSpan": "um gômer por pessoa",
     "feedbackCorrect": "A medida é um gômer por pessoa.",
     "feedbackWrong": {
-      "b": "O texto fala de gômer.",
-      "c": "Não são talentos."
+      "b": "A medida nomeada é um gômer por pessoa.",
+      "c": "A instrução é um gômer por pessoa, não outra medida."
     },
     "hint": "Veja a unidade da instrução.",
     "learningObjective": "Lembrar a medida do pão.",
@@ -10936,11 +10936,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do bezerro"
+        "text": "Carne no lugar do pão"
       },
       {
         "id": "b",
-        "text": "Volta imediata ao Egito"
+        "text": "Pão guardado para vender"
       },
       {
         "id": "c",
@@ -10952,8 +10952,8 @@
     "evidenceSpan": "Este é o pão que o Senhor vos dá",
     "feedbackCorrect": "O pão é a resposta do Senhor no deserto.",
     "feedbackWrong": {
-      "a": "O bezerro não está nesta cena.",
-      "b": "O texto fala de pão, não de retorno."
+      "a": "Moisés diz: este é o pão que o Senhor vos dá.",
+      "b": "Este é o pão que o Senhor dá para o alimento, não para venda."
     },
     "hint": "Compare a necessidade e o dom.",
     "learningObjective": "Ligar o pão ao cuidado de Deus.",
@@ -11051,11 +11051,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Ao vender o maná, enriquecerão"
+        "text": "Ao jejuar, esquecerão o nome do Senhor"
       },
       {
         "id": "b",
-        "text": "Ao jejuar, esquecerão o nome do Senhor"
+        "text": "Ao guardar o de amanhã, sobra"
       },
       {
         "id": "c",
@@ -11071,8 +11071,8 @@
     "evidenceSpan": "e saberão que eu sou o Senhor, seu Deus",
     "feedbackCorrect": "O alimento leva a saber que Ele é o Senhor.",
     "feedbackWrong": {
-      "a": "Não há venda do maná neste verso.",
-      "b": "O texto liga provisão a conhecimento, não jejum.",
+      "a": "O texto liga provisão a conhecimento, não jejum.",
+      "b": "Quem colheu muito não teve sobra; cada um come o bastante.",
       "c": "O alvo é conhecer o Senhor, não Faraó."
     },
     "hint": "Veja a cláusula \"e saberão\".",
@@ -11143,7 +11143,7 @@
     "options": [
       {
         "id": "a",
-        "text": "faltava"
+        "text": "escondia"
       },
       {
         "id": "b",
@@ -11151,7 +11151,7 @@
       },
       {
         "id": "c",
-        "text": "escondia"
+        "text": "bastava"
       }
     ],
     "correctOptionId": "b",
@@ -11159,8 +11159,8 @@
     "evidenceSpan": "não sobejava para quem havia colhido muito",
     "feedbackCorrect": "Não sobejava: a sobra não ficou.",
     "feedbackWrong": {
-      "a": "\"faltava\" é do que colheu pouco.",
-      "c": "O texto não usa esconder."
+      "a": "O texto não usa esconder.",
+      "c": "Não é \"bastava\". O versículo diz \"sobejava\"."
     },
     "hint": "Mediram com o gômer; cada um ficou só com o que podia comer.",
     "learningObjective": "Lembrar o verbo do contraste.",
@@ -11195,11 +11195,11 @@
       },
       {
         "id": "b",
-        "text": "Imposto ao Egito"
+        "text": "Falta a quem colhe pouco"
       },
       {
         "id": "c",
-        "text": "Jejum obrigatório"
+        "text": "Sobra para quem junta"
       }
     ],
     "correctOptionId": "a",
@@ -11207,8 +11207,8 @@
     "evidenceSpan": "não sobejava para quem havia colhido muito, nem faltava",
     "feedbackCorrect": "Paulo cita a mesma lógica do maná.",
     "feedbackWrong": {
-      "b": "O elo é a partilha justa.",
-      "c": "Não é jejum; é provisão medida."
+      "b": "A quem havia colhido pouco não faltava.",
+      "c": "Não sobejava a quem colheu muito, nem faltava a quem colheu pouco."
     },
     "hint": "Compare a frase sobre muito e pouco.",
     "learningObjective": "Relacionar maná e partilha.",
@@ -11448,11 +11448,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sangue na porta"
+        "text": "Pão assado no Egito"
       },
       {
         "id": "b",
-        "text": "Água da rocha"
+        "text": "Carne sem o pão"
       },
       {
         "id": "c",
@@ -11464,8 +11464,8 @@
     "evidenceSpan": "Este é o pão que o Senhor vos dá",
     "feedbackCorrect": "João retoma o pão do céu dado no deserto.",
     "feedbackWrong": {
-      "a": "A páscoa não é o tema deste elo.",
-      "b": "Aqui o elo é o pão, não a água."
+      "a": "É o pão que o Senhor dá no deserto, para alimento.",
+      "b": "Moisés diz: este é o pão que o Senhor vos dá."
     },
     "hint": "Que alimento o texto e João nomeiam?",
     "learningObjective": "Ligar o maná a João.",
@@ -11568,11 +11568,11 @@
       },
       {
         "id": "b",
-        "text": "Coroá-lo rei"
+        "text": "Erguer uma cidade"
       },
       {
         "id": "c",
-        "text": "Construir um altar"
+        "text": "Apedrejar Arão"
       },
       {
         "id": "d",
@@ -11585,8 +11585,8 @@
     "feedbackCorrect": "Moisés clama: em breve irão me apedrejar.",
     "feedbackWrong": {
       "a": "O temor é ser apedrejado.",
-      "b": "O medo é apedrejamento, não coroação.",
-      "c": "Não é altar neste verso."
+      "b": "Ele clamou: em breve irão me apedrejar.",
+      "c": "Moisés temeu que em breve o apedrejassem a ele."
     },
     "hint": "Leia o temor no clamor.",
     "learningObjective": "Observar o medo de Moisés.",
@@ -11654,7 +11654,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Gósen"
+        "text": "Horebe"
       },
       {
         "id": "b",
@@ -11662,7 +11662,7 @@
       },
       {
         "id": "c",
-        "text": "Sinai"
+        "text": "Refidim"
       }
     ],
     "correctOptionId": "b",
@@ -11670,8 +11670,8 @@
     "evidenceSpan": "Meribá e Massá",
     "feedbackCorrect": "Meribá nomeia a contenda do povo.",
     "feedbackWrong": {
-      "a": "Gósen não aparece neste verso.",
-      "c": "Sinai não é o nome aqui."
+      "a": "Horebe é a rocha; o nome da contenda é Meribá.",
+      "c": "O nome da contenda é Meribá."
     },
     "hint": "Veja o primeiro nome do lugar.",
     "learningObjective": "Lembrar o nome Meribá.",
@@ -11702,7 +11702,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Vitória no mar"
+        "text": "Sede sem resposta"
       },
       {
         "id": "b",
@@ -11710,7 +11710,7 @@
       },
       {
         "id": "c",
-        "text": "Lei no monte"
+        "text": "Água já no acampamento"
       }
     ],
     "correctOptionId": "b",
@@ -11718,8 +11718,8 @@
     "evidenceSpan": "dela sairá água, e o povo beberá",
     "feedbackCorrect": "A rocha responde à sede do povo.",
     "feedbackWrong": {
-      "a": "Aqui o tema é água, não o mar.",
-      "c": "A lei no Sinai vem depois."
+      "a": "O Senhor está sobre a rocha, e dela sai água.",
+      "c": "A água sai da rocha em Horebe, quando Moisés a fere."
     },
     "hint": "Compare a falta e o dom.",
     "learningObjective": "Ligar a rocha à sede.",
@@ -11909,7 +11909,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Éden"
+        "text": "Refidim"
       },
       {
         "id": "b",
@@ -11917,7 +11917,7 @@
       },
       {
         "id": "c",
-        "text": "Canaã"
+        "text": "Horebe"
       }
     ],
     "correctOptionId": "b",
@@ -11925,8 +11925,8 @@
     "evidenceSpan": "Meribá e Massá",
     "feedbackCorrect": "Massá marca a tentação ao Senhor.",
     "feedbackWrong": {
-      "a": "Éden não aparece neste verso.",
-      "c": "Canaã não é o nome aqui."
+      "a": "Não é \"Refidim\". O versículo diz \"Massá\".",
+      "c": "O nome da tentação é Massá."
     },
     "hint": "Veja o segundo nome do lugar.",
     "learningObjective": "Lembrar Massá.",
@@ -11961,11 +11961,11 @@
       },
       {
         "id": "b",
-        "text": "Ungir um rei"
+        "text": "Tentar sem ter visto"
       },
       {
         "id": "c",
-        "text": "Construir o tabernáculo"
+        "text": "Endurecer em Meribá"
       }
     ],
     "correctOptionId": "a",
@@ -11973,8 +11973,8 @@
     "evidenceSpan": "Meribá e Massá",
     "feedbackCorrect": "O Salmo lembra Meribá e a tentação no deserto.",
     "feedbackWrong": {
-      "b": "Não há unção real nestes textos.",
-      "c": "O elo é Meribá, não o tabernáculo."
+      "b": "Tentaram o Senhor apesar de terem visto as obras dele.",
+      "c": "O salmo pede que não endureçam o coração como em Meribá."
     },
     "hint": "Que lugar o Salmo nomeia?",
     "learningObjective": "Relacionar Meribá ao Salmo.",
@@ -12171,11 +12171,11 @@
       },
       {
         "id": "b",
-        "text": "esconderá"
+        "text": "cobrirá"
       },
       {
         "id": "c",
-        "text": "venderá"
+        "text": "secará"
       }
     ],
     "correctOptionId": "a",
@@ -12183,8 +12183,8 @@
     "evidenceSpan": "você a ferirá e dela sairá água",
     "feedbackCorrect": "O Senhor manda: você a ferirá.",
     "feedbackWrong": {
-      "b": "A ordem é ferir.",
-      "c": "Não é venda."
+      "b": "A ordem é: você a ferirá, e dela sairá água.",
+      "c": "Moisés deve ferir a rocha, e o povo beberá."
     },
     "hint": "Veja o verbo da ordem.",
     "learningObjective": "Lembrar o verbo da provisão.",
@@ -12215,11 +12215,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Sangue e hissopo"
+        "text": "Sede que permanece"
       },
       {
         "id": "b",
-        "text": "Maná e codorniz"
+        "text": "Rocha sem água"
       },
       {
         "id": "c",
@@ -12231,8 +12231,8 @@
     "evidenceSpan": "sobre a rocha em Horeb",
     "feedbackCorrect": "Paulo lê a rocha espiritual como Cristo.",
     "feedbackWrong": {
-      "a": "A páscoa não é o tema aqui.",
-      "b": "O elo é a rocha, não o maná."
+      "a": "O povo bebe da água que sai da rocha.",
+      "b": "Ele fere a rocha em Horebe e dela sai água."
     },
     "hint": "Que pedra Paulo nomeia?",
     "learningObjective": "Ligar a rocha a Cristo.",
@@ -12425,7 +12425,7 @@
       },
       {
         "id": "b",
-        "text": "leve"
+        "text": "longa"
       },
       {
         "id": "c",
@@ -12437,7 +12437,7 @@
     "evidenceSpan": "demasiadamente pesada para você",
     "feedbackCorrect": "A tarefa é demasiadamente pesada.",
     "feedbackWrong": {
-      "b": "O texto diz pesada, não leve.",
+      "b": "Não é \"longa\". O versículo diz \"pesada\".",
       "c": "Não chama a tarefa de inútil."
     },
     "hint": "Veja o adjetivo da tarefa.",
@@ -12464,7 +12464,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Moisés julga sozinho o dia inteiro e Jetro intervém."
+      "text": "Jetro visita Moisés no deserto e o observa julgando o povo de manhã até a tarde."
     },
     "options": [
       {
@@ -12935,11 +12935,11 @@
     "options": [
       {
         "id": "a",
-        "text": "condenarei"
+        "text": "visitarei"
       },
       {
         "id": "b",
-        "text": "abandonarei"
+        "text": "acompanharei"
       },
       {
         "id": "c",
@@ -12951,8 +12951,8 @@
     "evidenceSpan": "eu te aconselharei",
     "feedbackCorrect": "Jetro diz: eu te aconselharei.",
     "feedbackWrong": {
-      "a": "O verbo é aconselhar.",
-      "b": "Ele aconselha, não abandona."
+      "a": "Não é \"visitarei\". O versículo diz \"aconselharei\".",
+      "b": "Não é \"acompanharei\". O versículo diz \"aconselharei\"."
     },
     "hint": "Veja o que Jetro promete fazer.",
     "learningObjective": "Lembrar o termo do conselho.",
@@ -12983,11 +12983,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga do monte"
+        "text": "Juiz que aceita suborno"
       },
       {
         "id": "b",
-        "text": "Bezerro de ouro"
+        "text": "Carga só sobre Moisés"
       },
       {
         "id": "c",
@@ -12999,8 +12999,8 @@
     "evidenceSpan": "coloca-os como líderes sobre o povo",
     "feedbackCorrect": "Os dois textos pedem juízes justos sobre o povo.",
     "feedbackWrong": {
-      "a": "O elo é julgamento justo.",
-      "b": "O bezerro não está neste elo."
+      "a": "Procure homens de verdade, que aborreçam a avareza.",
+      "b": "Os juízes julgam o simples e aliviam a carga de Moisés."
     },
     "hint": "Compare a função dos juízes.",
     "learningObjective": "Ligar Jetro a Deuteronômio.",
@@ -13099,7 +13099,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Ficaria mudo um dia"
+        "text": "Ficaria imundo até a tarde"
       },
       {
         "id": "b",
@@ -13107,11 +13107,11 @@
       },
       {
         "id": "c",
-        "text": "Receberia ouro"
+        "text": "Seria expulso do arraial"
       },
       {
         "id": "d",
-        "text": "Virou sacerdote"
+        "text": "Subiria ileso"
       }
     ],
     "correctOptionId": "b",
@@ -13119,9 +13119,9 @@
     "evidenceSpan": "todo aquele que tocar o monte certamente morrerá",
     "feedbackCorrect": "Tocar o monte traz morte certa.",
     "feedbackWrong": {
-      "a": "A pena é morrer.",
-      "c": "Não há recompensa; há morte.",
-      "d": "O texto não fala de sacerdócio aqui."
+      "a": "Não é \"Ficaria imundo até a tarde\". O versículo diz \"Certamente morreria\".",
+      "c": "Não é \"Seria expulso do arraial\". O versículo diz \"Certamente morreria\".",
+      "d": "Todo aquele que tocar o monte certamente morrerá."
     },
     "hint": "Leia a consequência de tocar.",
     "learningObjective": "Observar o limite sagrado.",
@@ -13232,12 +13232,12 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Antes da descida no Sinai, o povo precisa se preparar."
+      "text": "Israel chega ao monte Sinai no terceiro mês depois de sair do Egito."
     },
     "options": [
       {
         "id": "a",
-        "text": "Fuga imediata do monte"
+        "text": "Povo sobe sem se purificar"
       },
       {
         "id": "b",
@@ -13245,7 +13245,7 @@
       },
       {
         "id": "c",
-        "text": "Culto a ídolos"
+        "text": "Fuga imediata do monte"
       }
     ],
     "correctOptionId": "b",
@@ -13253,8 +13253,8 @@
     "evidenceSpan": "purifique-os hoje e amanhã",
     "feedbackCorrect": "Purificar e lavar é o preparo para o encontro.",
     "feedbackWrong": {
-      "a": "O texto prepara, não manda fugir.",
-      "c": "Não há culto a ídolos aqui."
+      "a": "O Senhor manda purificar o povo e lavar as vestes.",
+      "c": "O texto prepara, não manda fugir."
     },
     "hint": "Compare a ordem com o momento.",
     "learningObjective": "Ligar preparo e encontro.",
@@ -13444,7 +13444,7 @@
     "options": [
       {
         "id": "a",
-        "text": "talvez"
+        "text": "raramente"
       },
       {
         "id": "b",
@@ -13460,7 +13460,7 @@
     "evidenceSpan": "certamente morrerá",
     "feedbackCorrect": "A pena é certa: certamente morrerá.",
     "feedbackWrong": {
-      "a": "Não há talvez; há certeza.",
+      "a": "Não é \"raramente\". O versículo diz \"certamente\".",
       "c": "O texto usa certamente."
     },
     "hint": "Veja o advérbio antes de morrerá.",
@@ -13496,11 +13496,11 @@
       },
       {
         "id": "b",
-        "text": "Sangue na porta"
+        "text": "Trombeta sem tremor"
       },
       {
         "id": "c",
-        "text": "Maná no deserto"
+        "text": "Subida livre ao monte"
       }
     ],
     "correctOptionId": "a",
@@ -13508,8 +13508,8 @@
     "evidenceSpan": "forte som de trombeta",
     "feedbackCorrect": "Hebreus retoma o Sinai: fogo, trombeta e temor.",
     "feedbackWrong": {
-      "b": "A páscoa não é o tema aqui.",
-      "c": "O elo é a teofania, não o maná."
+      "b": "O som da trombeta fez todo o povo do acampamento estremecer.",
+      "c": "Havia trovões, fogo e trombeta; o povo tremeu."
     },
     "hint": "Compare trombeta e voz no monte.",
     "learningObjective": "Relacionar Sinai e Hebreus.",
@@ -13700,11 +13700,11 @@
     "options": [
       {
         "id": "a",
-        "text": "esqueça-os"
+        "text": "espalhe-os"
       },
       {
         "id": "b",
-        "text": "espalhe-os"
+        "text": "ensine-os"
       },
       {
         "id": "c",
@@ -13716,8 +13716,8 @@
     "evidenceSpan": "purifique-os hoje e amanhã",
     "feedbackCorrect": "A ordem-chave é purifique-os.",
     "feedbackWrong": {
-      "a": "Não é esquecer; é purificar.",
-      "b": "O verbo é purificar."
+      "a": "O verbo é purificar.",
+      "b": "Não é \"ensine-os\". O versículo diz \"purifique-os\"."
     },
     "hint": "Veja o primeiro imperativo ao povo.",
     "learningObjective": "Lembrar o termo do preparo.",
@@ -13748,7 +13748,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Pão do céu"
+        "text": "Fogo sem a presença"
       },
       {
         "id": "b",
@@ -13756,7 +13756,7 @@
       },
       {
         "id": "c",
-        "text": "Alegria no Egito"
+        "text": "Festa no acampamento"
       }
     ],
     "correctOptionId": "b",
@@ -13764,8 +13764,8 @@
     "evidenceSpan": "todo o monte tremia grandemente",
     "feedbackCorrect": "Hebreus lembra o temor diante do Sinai.",
     "feedbackWrong": {
-      "a": "O maná não é o tema deste elo.",
-      "c": "O elo é temor, não alegria no Egito."
+      "a": "O Senhor desceu sobre o monte em fogo, e o monte tremia.",
+      "c": "O monte Sinai fumegava, porque o Senhor desceu em fogo."
     },
     "hint": "Compare tremor e temor.",
     "learningObjective": "Ligar Sinai a Hebreus.",
@@ -13954,7 +13954,7 @@
     "options": [
       {
         "id": "a",
-        "text": "orarás"
+        "text": "matarás"
       },
       {
         "id": "b",
@@ -13962,7 +13962,7 @@
       },
       {
         "id": "c",
-        "text": "cantarás"
+        "text": "cobiçarás"
       }
     ],
     "correctOptionId": "b",
@@ -13970,8 +13970,8 @@
     "evidenceSpan": "Não roubarás",
     "feedbackCorrect": "A ordem é: Não roubarás.",
     "feedbackWrong": {
-      "a": "Não é sobre orar.",
-      "c": "O verbo proibido é roubar."
+      "a": "O versículo de 20:15 é: Não roubarás.",
+      "c": "Êxodo 20:15 diz: Não roubarás."
     },
     "hint": "Veja o verbo do mandamento.",
     "learningObjective": "Lembrar a proibição de roubar.",
@@ -14002,11 +14002,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Volta ao Egito"
+        "text": "Trabalho nos sete dias"
       },
       {
         "id": "b",
-        "text": "Culto a Faraó"
+        "text": "Sábado só para Moisés"
       },
       {
         "id": "c",
@@ -14018,8 +14018,8 @@
     "evidenceSpan": "Lembre-se do dia de sábado, para santificá-lo",
     "feedbackCorrect": "O sábado santificado é parte das palavras do Sinai.",
     "feedbackWrong": {
-      "a": "O texto não manda voltar.",
-      "b": "O Senhor, não Faraó, é o centro."
+      "a": "O sábado é para santificar, não para trabalhar nele.",
+      "b": "Lembre-se do dia de sábado, para santificá-lo."
     },
     "hint": "Compare a palavra com o momento.",
     "learningObjective": "Ligar sábado e aliança.",
@@ -14217,7 +14217,7 @@
       },
       {
         "id": "c",
-        "text": "contra"
+        "text": "até"
       }
     ],
     "correctOptionId": "b",
@@ -14226,7 +14226,7 @@
     "feedbackCorrect": "\"Para que\" liga honra e dias prolongados.",
     "feedbackWrong": {
       "a": "O marcador é para.",
-      "c": "Não é contra; é para que."
+      "c": "Não é \"até\". O versículo diz \"para\"."
     },
     "hint": "Veja a palavra antes de \"que se prolonguem\".",
     "learningObjective": "Lembrar o marcador de propósito.",
@@ -14257,11 +14257,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do templo"
+        "text": "Dias curtos na terra"
       },
       {
         "id": "b",
-        "text": "Jejum no deserto"
+        "text": "Honra sem a promessa"
       },
       {
         "id": "c",
@@ -14273,8 +14273,8 @@
     "evidenceSpan": "Honra teu pai e tua mãe, para que se prolonguem",
     "feedbackCorrect": "Paulo cita a honra com promessa de dias.",
     "feedbackWrong": {
-      "a": "Não é sobre o templo.",
-      "b": "O elo é honra familiar."
+      "a": "A promessa é vida longa na terra que o Senhor dá.",
+      "b": "Honra pai e mãe, para que se prolonguem os teus dias."
     },
     "hint": "Compare honra e dias longos.",
     "learningObjective": "Relacionar Êxodo e Efésios.",
@@ -14467,11 +14467,11 @@
     "options": [
       {
         "id": "a",
-        "text": "colheita"
+        "text": "lua"
       },
       {
         "id": "b",
-        "text": "guerra"
+        "text": "páscoa"
       },
       {
         "id": "c",
@@ -14483,8 +14483,8 @@
     "evidenceSpan": "dia de sábado, para santificá-lo",
     "feedbackCorrect": "O dia a santificar é o sábado.",
     "feedbackWrong": {
-      "a": "O termo é sábado.",
-      "b": "Não é guerra."
+      "a": "O versículo diz: lembre-se do dia de sábado.",
+      "b": "O dia a santificar é o sábado."
     },
     "hint": "Veja o nome do dia.",
     "learningObjective": "Lembrar o termo do descanso.",
@@ -14519,11 +14519,11 @@
       },
       {
         "id": "b",
-        "text": "Coluna de fogo"
+        "text": "Amar só a si mesmo"
       },
       {
         "id": "c",
-        "text": "Maná no deserto"
+        "text": "Culto sem o próximo"
       }
     ],
     "correctOptionId": "a",
@@ -14531,8 +14531,8 @@
     "evidenceSpan": "Não matarás",
     "feedbackCorrect": "Paulo resume esses mandamentos no amor ao próximo.",
     "feedbackWrong": {
-      "b": "A coluna não é o tema.",
-      "c": "O elo é a lei moral."
+      "b": "Tudo se resume em amar o próximo como a si mesmo.",
+      "c": "Há mandamentos sobre o próximo, e o resumo é amá-lo."
     },
     "hint": "Compare a lista de proibições.",
     "learningObjective": "Ligar Sinai a Romanos.",
@@ -14631,11 +14631,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Cola um anel de ouro"
+        "text": "Cobre com véu"
       },
       {
         "id": "b",
-        "text": "Lava com óleo"
+        "text": "Marca o braço"
       },
       {
         "id": "c",
@@ -14643,7 +14643,7 @@
       },
       {
         "id": "d",
-        "text": "Corta o cabelo"
+        "text": "Fura com um prego"
       }
     ],
     "correctOptionId": "c",
@@ -14651,9 +14651,9 @@
     "evidenceSpan": "lhe furará a orelha com uma sovela",
     "feedbackCorrect": "Fura a orelha com uma sovela.",
     "feedbackWrong": {
-      "a": "Não há anel no texto.",
-      "b": "O instrumento é a sovela.",
-      "d": "A ação é furar a orelha."
+      "a": "Ele fura a orelha com uma sovela, e o servo fica.",
+      "b": "A marca é na orelha, com uma sovela, à porta.",
+      "d": "O senhor fura a orelha do escravo com uma sovela."
     },
     "hint": "Leia o gesto na porta.",
     "learningObjective": "Observar o sinal do servo permanente.",
@@ -14725,11 +14725,11 @@
       },
       {
         "id": "b",
-        "text": "martelo"
+        "text": "prego"
       },
       {
         "id": "c",
-        "text": "espada"
+        "text": "agulha"
       }
     ],
     "correctOptionId": "a",
@@ -14737,8 +14737,8 @@
     "evidenceSpan": "furará a orelha com uma sovela",
     "feedbackCorrect": "O instrumento é uma sovela.",
     "feedbackWrong": {
-      "b": "O texto diz sovela.",
-      "c": "Não é espada."
+      "b": "O instrumento do texto é uma sovela.",
+      "c": "A orelha é furada com uma sovela."
     },
     "hint": "Veja o instrumento nomeado.",
     "learningObjective": "Lembrar a sovela.",
@@ -14764,7 +14764,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Os estatutos limitam a servidão e abrem caminho à liberdade."
+      "text": "Deus dá a Moisés leis sobre a vida social de Israel, logo depois dos Dez Mandamentos."
     },
     "options": [
       {
@@ -14773,11 +14773,11 @@
       },
       {
         "id": "b",
-        "text": "Escravidão eterna"
+        "text": "Livre mediante resgate"
       },
       {
         "id": "c",
-        "text": "Sem lei alguma"
+        "text": "Livre no terceiro ano"
       }
     ],
     "correctOptionId": "a",
@@ -14785,8 +14785,8 @@
     "evidenceSpan": "no sétimo ano, ele sairá livre",
     "feedbackCorrect": "O sétimo ano marca limite e liberdade.",
     "feedbackWrong": {
-      "b": "O texto abre saída livre.",
-      "c": "Há estatutos claros."
+      "b": "No sétimo ano ele sai livre, sem custo algum.",
+      "c": "Ele serve seis anos e sai livre no sétimo, sem custo."
     },
     "hint": "Compare anos e saída.",
     "learningObjective": "Ligar estatuto e dignidade.",
@@ -15025,7 +15025,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Bezerro de ouro"
+        "text": "Liberdade no sexto ano"
       },
       {
         "id": "b",
@@ -15033,7 +15033,7 @@
       },
       {
         "id": "c",
-        "text": "Pragas no Egito"
+        "text": "Servidão sem o sétimo"
       }
     ],
     "correctOptionId": "b",
@@ -15041,8 +15041,8 @@
     "evidenceSpan": "no sétimo ano, ele sairá livre",
     "feedbackCorrect": "Os dois textos mandam soltar no sétimo ano.",
     "feedbackWrong": {
-      "a": "O elo é a liberdade.",
-      "c": "As pragas não são o tema."
+      "a": "Ele serve seis anos e sai livre no sétimo.",
+      "c": "No sétimo ano o hebreu sai livre, sem custo."
     },
     "hint": "Compare o sétimo ano.",
     "learningObjective": "Relacionar Êxodo e Deuteronômio.",
@@ -15146,7 +15146,7 @@
       },
       {
         "id": "b",
-        "text": "Ninguém jamais sai livre"
+        "text": "A saída é no terceiro ano"
       },
       {
         "id": "c",
@@ -15163,7 +15163,7 @@
     "feedbackCorrect": "Anos limitados e proteções mostram dignidade.",
     "feedbackWrong": {
       "a": "O sinal segue a declaração voluntária.",
-      "b": "O sétimo ano traz liberdade.",
+      "b": "O hebreu serve seis anos e sai livre no sétimo, sem custo.",
       "d": "Há regras claras de proteção."
     },
     "hint": "Una liberdade e proteção.",
@@ -15238,11 +15238,11 @@
       },
       {
         "id": "b",
-        "text": "impostos"
+        "text": "sentenças"
       },
       {
         "id": "c",
-        "text": "canções"
+        "text": "mandamentos"
       }
     ],
     "correctOptionId": "a",
@@ -15250,8 +15250,8 @@
     "evidenceSpan": "Estes são os estatutos que você lhes proporá",
     "feedbackCorrect": "O termo é estatutos.",
     "feedbackWrong": {
-      "b": "O texto fala de estatutos.",
-      "c": "Não são canções."
+      "b": "Estes são os estatutos que você lhes proporá.",
+      "c": "O versículo diz: estes são os estatutos."
     },
     "hint": "Veja o sujeito da frase de abertura.",
     "learningObjective": "Lembrar o termo da lei civil.",
@@ -15286,11 +15286,11 @@
       },
       {
         "id": "b",
-        "text": "Construir o templo"
+        "text": "Servir sem sair livre"
       },
       {
         "id": "c",
-        "text": "Ungir um rei"
+        "text": "Soltar no ano terceiro"
       }
     ],
     "correctOptionId": "a",
@@ -15298,8 +15298,8 @@
     "evidenceSpan": "ele sairá livre sem custo algum",
     "feedbackCorrect": "Jeremias cobra a mesma soltura do hebreu.",
     "feedbackWrong": {
-      "b": "O elo é a liberdade do servo.",
-      "c": "Não é sobre unção real."
+      "b": "Depois de seis anos, o hebreu sai livre.",
+      "c": "O prazo é seis anos de serviço e saída no sétimo."
     },
     "hint": "Compare a soltura no sétimo.",
     "learningObjective": "Ligar estatuto e profetas.",
@@ -15402,15 +15402,15 @@
       },
       {
         "id": "b",
-        "text": "Depois de um mês"
+        "text": "Depois de sete dias"
       },
       {
         "id": "c",
-        "text": "Nunca"
+        "text": "No dia seguinte"
       },
       {
         "id": "d",
-        "text": "No ano do jubileu"
+        "text": "Depois de um mês"
       }
     ],
     "correctOptionId": "a",
@@ -15418,9 +15418,9 @@
     "evidenceSpan": "deverá restituí-la antes do pôr do sol",
     "feedbackCorrect": "A veste volta antes do pôr do sol.",
     "feedbackWrong": {
-      "b": "O prazo é o pôr do sol.",
-      "c": "Há restituição obrigatória.",
-      "d": "Não é jubileu neste verso."
+      "b": "A veste tomada em penhor volta antes do pôr do sol.",
+      "c": "Deverá restituí-la antes do pôr do sol.",
+      "d": "O prazo é o pôr do sol."
     },
     "hint": "Leia o prazo da restituição.",
     "learningObjective": "Observar o cuidado com a veste.",
@@ -15792,7 +15792,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Dízimo do templo"
+        "text": "Culto sem o órfão"
       },
       {
         "id": "b",
@@ -15800,7 +15800,7 @@
       },
       {
         "id": "c",
-        "text": "Guerra santa"
+        "text": "Visita sem a viúva"
       }
     ],
     "correctOptionId": "b",
@@ -15808,8 +15808,8 @@
     "evidenceSpan": "A viúva e o órfão não afligirás",
     "feedbackCorrect": "Tiago ecoa o cuidado com órfãos e viúvas.",
     "feedbackWrong": {
-      "a": "Não é sobre dízimo.",
-      "c": "O elo é proteção dos fracos."
+      "a": "A religião que visita é a que alcança órfãos e viúvas.",
+      "c": "Não afligirás a viúva nem o órfão."
     },
     "hint": "Compare quem deve ser cuidado.",
     "learningObjective": "Relacionar lei e Tiago.",
@@ -16053,11 +16053,11 @@
       },
       {
         "id": "b",
-        "text": "Contar o povo"
+        "text": "Oprimir o forasteiro"
       },
       {
         "id": "c",
-        "text": "Construir altares"
+        "text": "Amar só o natural"
       }
     ],
     "correctOptionId": "a",
@@ -16065,8 +16065,8 @@
     "evidenceSpan": "Não afligirás nem oprimirás o forasteiro",
     "feedbackCorrect": "Os dois textos protegem e mandam amar o estrangeiro.",
     "feedbackWrong": {
-      "b": "Não é censo.",
-      "c": "O elo é o estrangeiro."
+      "b": "Não oprimirás o forasteiro; fostes forasteiros no Egito.",
+      "c": "O estrangeiro será amado como o natural da terra."
     },
     "hint": "Compare o tratamento ao forasteiro.",
     "learningObjective": "Ligar Êxodo e Levítico.",
@@ -16165,15 +16165,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Ficar com o animal"
+        "text": "Abater o animal"
       },
       {
         "id": "b",
-        "text": "Ignorar e seguir"
+        "text": "Ficar com o animal"
       },
       {
         "id": "c",
-        "text": "Vender no mercado"
+        "text": "Ignorar e seguir"
       },
       {
         "id": "d",
@@ -16185,9 +16185,9 @@
     "evidenceSpan": "deverás levá-lo de volta a ele",
     "feedbackCorrect": "Deve-se devolver ao inimigo.",
     "feedbackWrong": {
-      "a": "Não é para ficar.",
-      "b": "Há obrigação de devolver.",
-      "c": "O texto manda devolver."
+      "a": "Deverás levar o boi ou o jumento de volta a ele.",
+      "b": "Não é para ficar.",
+      "c": "Há obrigação de devolver."
     },
     "hint": "Leia a ação devida.",
     "learningObjective": "Observar a ajuda ao inimigo.",
@@ -16298,7 +16298,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "A justiça de Deus não se curva à pressão da maioria."
+      "text": "Deus dá a Moisés leis para a vida cotidiana do povo, no monte Sinai."
     },
     "options": [
       {
@@ -16772,11 +16772,11 @@
       },
       {
         "id": "b",
-        "text": "templo"
+        "text": "tradição"
       },
       {
         "id": "c",
-        "text": "deserto"
+        "text": "moda"
       }
     ],
     "correctOptionId": "a",
@@ -16784,8 +16784,8 @@
     "evidenceSpan": "Não seguirás a multidão para praticar o mal",
     "feedbackCorrect": "O termo é multidão.",
     "feedbackWrong": {
-      "b": "Não é templo.",
-      "c": "O termo é multidão."
+      "b": "Não é \"tradição\". O versículo diz \"multidão\".",
+      "c": "Não é \"moda\". O versículo diz \"multidão\"."
     },
     "hint": "Veja a quem não se segue no mal.",
     "learningObjective": "Lembrar o termo da pressão.",
@@ -16816,11 +16816,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do arca"
+        "text": "Favor ao pobre na causa"
       },
       {
         "id": "b",
-        "text": "Festa no Sinai"
+        "text": "Suborno que abre os olhos"
       },
       {
         "id": "c",
@@ -16832,8 +16832,8 @@
     "evidenceSpan": "perverte as palavras dos justos",
     "feedbackCorrect": "Os dois textos condenam torcer o justo.",
     "feedbackWrong": {
-      "a": "Não é sobre a arca.",
-      "b": "O elo é justiça."
+      "a": "Não é \"Favor ao pobre na causa\". O versículo diz \"Justiça distorcida\".",
+      "b": "Não é \"Suborno que abre os olhos\". O versículo diz \"Justiça distorcida\"."
     },
     "hint": "Compare o que perverte o justo.",
     "learningObjective": "Ligar lei e Provérbios.",
@@ -16932,7 +16932,7 @@
     "options": [
       {
         "id": "a",
-        "text": "No Nilo"
+        "text": "Sobre a tenda"
       },
       {
         "id": "b",
@@ -16940,11 +16940,11 @@
       },
       {
         "id": "c",
-        "text": "Nas tendas"
+        "text": "Diante dos anciãos"
       },
       {
         "id": "d",
-        "text": "No deserto de Sin"
+        "text": "Nas bacias"
       }
     ],
     "correctOptionId": "b",
@@ -16952,9 +16952,9 @@
     "evidenceSpan": "a outra metade ele aspergiu sobre o altar",
     "feedbackCorrect": "Metade foi aspergida sobre o altar.",
     "feedbackWrong": {
-      "a": "Não é o Nilo.",
-      "c": "O texto aponta o altar.",
-      "d": "O lugar é o altar."
+      "a": "Não é \"Sobre a tenda\". O versículo diz \"Sobre o altar\".",
+      "c": "Ele aspergiu essa metade do sangue sobre o altar.",
+      "d": "Metade foi posta em bacias; a aspergida foi sobre o altar."
     },
     "hint": "Leia o destino da outra metade.",
     "learningObjective": "Observar o ritual do sangue.",
@@ -17022,11 +17022,11 @@
     "options": [
       {
         "id": "a",
-        "text": "trono"
+        "text": "monte"
       },
       {
         "id": "b",
-        "text": "rio"
+        "text": "chão"
       },
       {
         "id": "c",
@@ -17038,8 +17038,8 @@
     "evidenceSpan": "aspergiu sobre o altar",
     "feedbackCorrect": "Aspergiu sobre o altar.",
     "feedbackWrong": {
-      "a": "Não é trono.",
-      "b": "O texto diz altar."
+      "a": "Não é \"monte\". O versículo diz \"altar\".",
+      "b": "O texto diz que aspergiu sobre o altar."
     },
     "hint": "Veja o objeto da aspersão.",
     "learningObjective": "Lembrar o altar.",
@@ -17070,7 +17070,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga do monte"
+        "text": "Sangue só nas bacias"
       },
       {
         "id": "b",
@@ -17078,7 +17078,7 @@
       },
       {
         "id": "c",
-        "text": "Bezerro de ouro"
+        "text": "Aliança só de palavra"
       }
     ],
     "correctOptionId": "b",
@@ -17086,8 +17086,8 @@
     "evidenceSpan": "Eis aqui o sangue da aliança",
     "feedbackCorrect": "O sangue aspergido sela a aliança.",
     "feedbackWrong": {
-      "a": "O texto sela, não foge.",
-      "c": "O bezerro não está nesta cena."
+      "a": "Ele asperge o sangue e diz: eis o sangue da aliança.",
+      "c": "Há sangue aspergido: eis o sangue da aliança."
     },
     "hint": "Compare o gesto e o nome dado.",
     "learningObjective": "Ligar sangue e pacto.",
@@ -17282,11 +17282,11 @@
       },
       {
         "id": "b",
-        "text": "dormiram"
+        "text": "fugiram"
       },
       {
         "id": "c",
-        "text": "fugiram"
+        "text": "serviram"
       }
     ],
     "correctOptionId": "a",
@@ -17294,8 +17294,8 @@
     "evidenceSpan": "eles viram a Deus e comeram e beberam",
     "feedbackCorrect": "Eles viram a Deus — e comeram e beberam.",
     "feedbackWrong": {
-      "b": "O verbo é viram.",
-      "c": "Não fugiram; viram."
+      "b": "Não fugiram; viram.",
+      "c": "Não é \"serviram\". O versículo diz \"viram\"."
     },
     "hint": "Veja o primeiro verbo após porém.",
     "learningObjective": "Lembrar o verbo da visão.",
@@ -17326,7 +17326,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Coluna de nuvem"
+        "text": "Aliança sem sangue"
       },
       {
         "id": "b",
@@ -17334,7 +17334,7 @@
       },
       {
         "id": "c",
-        "text": "Maná no deserto"
+        "text": "Sangue só no livro"
       }
     ],
     "correctOptionId": "b",
@@ -17342,8 +17342,8 @@
     "evidenceSpan": "Eis aqui o sangue da aliança",
     "feedbackCorrect": "Hebreus retoma o sangue da aliança de Moisés.",
     "feedbackWrong": {
-      "a": "A coluna não é o tema.",
-      "c": "O elo é o sangue."
+      "a": "Eis o sangue da aliança que o Senhor fez convosco.",
+      "c": "Ele asperge o sangue sobre o povo: é o sangue da aliança."
     },
     "hint": "Compare a frase sobre o sangue.",
     "learningObjective": "Relacionar Êxodo e Hebreus.",
@@ -17535,11 +17535,11 @@
     "options": [
       {
         "id": "a",
-        "text": "MOISÉS"
+        "text": "ARÃO"
       },
       {
         "id": "b",
-        "text": "POVO"
+        "text": "JOSUÉ"
       },
       {
         "id": "c",
@@ -17551,8 +17551,8 @@
     "evidenceSpan": "Eis aqui o sangue da aliança",
     "feedbackCorrect": "O SENHOR fez a aliança com o povo.",
     "feedbackWrong": {
-      "a": "Não é \"MOISÉS\". O versículo diz \"SENHOR\": Eis aqui o sangue da aliança.",
-      "b": "Não é \"POVO\". O versículo diz \"SENHOR\": Eis aqui o sangue da aliança."
+      "a": "O sangue é da aliança que o Senhor fez com vocês, conforme estas palavras.",
+      "b": "Moisés anuncia o sangue; quem fez a aliança com vocês foi o Senhor."
     },
     "hint": "Olhe a origem do pacto citado depois do sangue.",
     "learningObjective": "Lembrar o termo teológico.",
@@ -17583,11 +17583,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Pão do céu"
+        "text": "Vinho sem aliança"
       },
       {
         "id": "b",
-        "text": "Água da rocha"
+        "text": "Sangue só de animais"
       },
       {
         "id": "c",
@@ -17599,8 +17599,8 @@
     "evidenceSpan": "Eis aqui o sangue da aliança",
     "feedbackCorrect": "Jesus retoma a linguagem do sangue da aliança.",
     "feedbackWrong": {
-      "a": "O pão não é o tema deste elo.",
-      "b": "O elo é o sangue."
+      "a": "O texto chama isso sangue da aliança, conforme as palavras.",
+      "b": "Moisés diz: eis o sangue da aliança que o Senhor fez."
     },
     "hint": "Compare a frase sobre o sangue.",
     "learningObjective": "Ligar Sinai e a ceia.",
@@ -17699,7 +17699,7 @@
     "options": [
       {
         "id": "a",
-        "text": "À porta do acampamento"
+        "text": "Ao lado da arca"
       },
       {
         "id": "b",
@@ -17707,11 +17707,11 @@
       },
       {
         "id": "c",
-        "text": "Sob a mesa"
+        "text": "Dentro da arca"
       },
       {
         "id": "d",
-        "text": "Sobre o altar de bronze"
+        "text": "Sobre a mesa"
       }
     ],
     "correctOptionId": "b",
@@ -17719,9 +17719,9 @@
     "evidenceSpan": "colocarás o propiciatório sobre a arca",
     "feedbackCorrect": "O propiciatório vai sobre a arca.",
     "feedbackWrong": {
-      "a": "Não é à porta do acampamento.",
-      "c": "O texto diz sobre a arca.",
-      "d": "Não é o altar de bronze."
+      "a": "O lugar do propiciatório é sobre a arca.",
+      "c": "O propiciatório vai sobre a arca; o Testemunho, dentro dela.",
+      "d": "Colocarás o propiciatório sobre a arca."
     },
     "hint": "Dentro dela entra o Testemunho prometido.",
     "learningObjective": "Observar a posição do propiciatório.",
@@ -17841,11 +17841,11 @@
       },
       {
         "id": "b",
-        "text": "Silêncio total de Deus"
+        "text": "Sem fala entre os querubins"
       },
       {
         "id": "c",
-        "text": "Arca sem tampa"
+        "text": "Deus fala fora do propiciatório"
       }
     ],
     "correctOptionId": "a",
@@ -17853,8 +17853,8 @@
     "evidenceSpan": "ali me encontrarei com você",
     "feedbackCorrect": "Ali, do alto do propiciatório, Deus se encontra e fala.",
     "feedbackWrong": {
-      "b": "O texto promete fala, não silêncio.",
-      "c": "Há propiciatório sobre a arca."
+      "b": "Ali ele se encontra e fala tudo o que ordenar a Israel.",
+      "c": "Ele fala do alto do propiciatório, entre os querubins."
     },
     "hint": "Compare o lugar do encontro com a descrição da tampa.",
     "learningObjective": "Ligar o encontro ao propiciatório.",
@@ -18090,7 +18090,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Silêncio na tenda"
+        "text": "Voz vinda de fora da arca"
       },
       {
         "id": "b",
@@ -18098,7 +18098,7 @@
       },
       {
         "id": "c",
-        "text": "Sacrifício no altar externo"
+        "text": "Fala apenas por escrito"
       }
     ],
     "correctOptionId": "b",
@@ -18106,8 +18106,8 @@
     "evidenceSpan": "do alto do propiciatório",
     "feedbackCorrect": "Nos dois textos, Deus fala de cima do propiciatório.",
     "feedbackWrong": {
-      "a": "Há fala, não silêncio.",
-      "c": "O elo é a voz sobre o propiciatório."
+      "a": "A voz fala de cima do propiciatório, entre os querubins.",
+      "c": "Moisés ouve a voz que fala de cima do propiciatório."
     },
     "hint": "De onde Moisés ouve a voz?",
     "learningObjective": "Relacionar a promessa à voz ouvida.",
@@ -18350,11 +18350,11 @@
       },
       {
         "id": "b",
-        "text": "Maná no deserto"
+        "text": "Querubins voltam ao povo"
       },
       {
         "id": "c",
-        "text": "Altar de bronze no átrio"
+        "text": "Glória sem propiciatório"
       }
     ],
     "correctOptionId": "a",
@@ -18362,8 +18362,8 @@
     "evidenceSpan": "entre os dois querubins",
     "feedbackCorrect": "Hebreus ecoa os querubins sobre o propiciatório.",
     "feedbackWrong": {
-      "b": "Maná não é o tema destes textos.",
-      "c": "O elo é querubins e propiciatório."
+      "b": "Os querubins fazem sombra sobre o propiciatório.",
+      "c": "Hebreus põe os querubins da glória sobre o propiciatório."
     },
     "hint": "Quais figuras Hebreus menciona sobre a arca?",
     "learningObjective": "Ligar Êxodo a Hebreus no propiciatório.",
@@ -18470,11 +18470,11 @@
       },
       {
         "id": "c",
-        "text": "Cobre o altar de bronze"
+        "text": "Cobre a mesa dos pães"
       },
       {
         "id": "d",
-        "text": "Substitui as tábuas da lei"
+        "text": "Esconde o candelabro"
       }
     ],
     "correctOptionId": "b",
@@ -18483,8 +18483,8 @@
     "feedbackCorrect": "O véu separa o Santo Lugar do Santo dos Santos.",
     "feedbackWrong": {
       "a": "O texto fala da separação dos lugares santos.",
-      "c": "Não é o altar de bronze.",
-      "d": "Não substitui as tábuas."
+      "c": "O véu separa o Santo Lugar do Santo dos Santos.",
+      "d": "A arca vai para dentro do véu; o véu faz a separação."
     },
     "hint": "Leia o que o véu fará.",
     "learningObjective": "Observar a função do véu.",
@@ -18853,7 +18853,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Recusar o monte"
+        "text": "Obra sem ver o modelo"
       },
       {
         "id": "b",
@@ -18861,7 +18861,7 @@
       },
       {
         "id": "c",
-        "text": "Quebrar as tábuas"
+        "text": "Modelo copiado do Egito"
       }
     ],
     "correctOptionId": "b",
@@ -18869,8 +18869,8 @@
     "evidenceSpan": "de acordo com o modelo",
     "feedbackCorrect": "Hebreus cita a ordem de fazer conforme o modelo do monte.",
     "feedbackWrong": {
-      "a": "O modelo foi mostrado no monte.",
-      "c": "O elo é o modelo, não as tábuas quebradas."
+      "a": "O modelo lhe foi mostrado no monte, e a obra segue esse modelo.",
+      "c": "A ordem é levantar o tabernáculo conforme o modelo do monte."
     },
     "hint": "Que ordem Hebreus lembra a Moisés?",
     "learningObjective": "Relacionar Êxodo e Hebreus no modelo.",
@@ -19110,11 +19110,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Altar no átrio"
+        "text": "Arca deixada fora do véu"
       },
       {
         "id": "b",
-        "text": "Maná no deserto"
+        "text": "Véu que une os santos"
       },
       {
         "id": "c",
@@ -19126,8 +19126,8 @@
     "evidenceSpan": "Santo dos Santos",
     "feedbackCorrect": "Hebreus retoma o segundo véu e o Santo dos Santos.",
     "feedbackWrong": {
-      "a": "O elo é o véu e o Santo dos Santos.",
-      "b": "Maná não é o tema destes textos."
+      "a": "A arca do Testemunho é trazida para dentro do véu.",
+      "b": "O véu separa o Santo Lugar do Santo dos Santos."
     },
     "hint": "Que espaço Hebreus menciona após o véu?",
     "learningObjective": "Ligar o véu de Êxodo a Hebreus.",
@@ -19226,7 +19226,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Para guerra contra o Egito"
+        "text": "Para guardar no baú"
       },
       {
         "id": "b",
@@ -19238,7 +19238,7 @@
       },
       {
         "id": "d",
-        "text": "Para venda no mercado"
+        "text": "Para o trabalho no campo"
       }
     ],
     "correctOptionId": "c",
@@ -19246,9 +19246,9 @@
     "evidenceSpan": "para glória e ornamentação",
     "feedbackCorrect": "As vestes são para glória e ornamentação.",
     "feedbackWrong": {
-      "a": "Não é para guerra.",
+      "a": "As vestes de Arão são para glória e ornamentação.",
       "b": "Não é para esconder.",
-      "d": "Não é para venda."
+      "d": "Não é serviço comum: são vestes para glória e ornamento."
     },
     "hint": "Olhe o que as vestes devem produzir em Arão.",
     "learningObjective": "Observar o propósito das vestes.",
@@ -19316,7 +19316,7 @@
     "options": [
       {
         "id": "a",
-        "text": "pecados"
+        "text": "sinais"
       },
       {
         "id": "b",
@@ -19324,7 +19324,7 @@
       },
       {
         "id": "c",
-        "text": "filhos"
+        "text": "pecados"
       }
     ],
     "correctOptionId": "b",
@@ -19332,8 +19332,8 @@
     "evidenceSpan": "para memória diante do SENHOR",
     "feedbackCorrect": "Arão leva os nomes deles sobre os ombros.",
     "feedbackWrong": {
-      "a": "O verso fala de memória, não de pecados.",
-      "c": "Arão não leva filhos nos ombros; leva o que está gravado nas pedras."
+      "a": "Arão leva os nomes dos filhos de Israel sobre os ombros, para memória.",
+      "c": "O verso fala de memória, não de pecados."
     },
     "hint": "Lembre o que acompanha Arão sobre ambos os ombros.",
     "learningObjective": "Lembrar o propósito das pedras.",
@@ -19826,7 +19826,7 @@
     "options": [
       {
         "id": "a",
-        "text": "soldados"
+        "text": "príncipes"
       },
       {
         "id": "b",
@@ -19834,7 +19834,7 @@
       },
       {
         "id": "c",
-        "text": "reis"
+        "text": "juízes"
       }
     ],
     "correctOptionId": "b",
@@ -19842,8 +19842,8 @@
     "evidenceSpan": "como sacerdotes",
     "feedbackCorrect": "O ofício é o de sacerdotes.",
     "feedbackWrong": {
-      "a": "Não é soldado neste versículo.",
-      "c": "O texto diz sacerdotes."
+      "a": "Eles oficiarão como sacerdotes.",
+      "c": "O texto diz sacerdotes: Arão e os seus filhos."
     },
     "hint": "A frase final: oficiarem como ___.",
     "learningObjective": "Lembrar o termo do ofício.",
@@ -20080,11 +20080,11 @@
     "options": [
       {
         "id": "a",
-        "text": "anualmente"
+        "text": "alegremente"
       },
       {
         "id": "b",
-        "text": "raramente"
+        "text": "silenciosamente"
       },
       {
         "id": "c",
@@ -20096,8 +20096,8 @@
     "evidenceSpan": "todos os dias, continuamente",
     "feedbackCorrect": "A oferta é todos os dias, continuamente.",
     "feedbackWrong": {
-      "a": "Não é só anual.",
-      "b": "O texto diz continuamente."
+      "a": "Não é \"alegremente\". O versículo diz \"continuamente\".",
+      "b": "Não é \"silenciosamente\". O versículo diz \"continuamente\"."
     },
     "hint": "A última palavra do versículo.",
     "learningObjective": "Lembrar o ritmo contínuo.",
@@ -20123,7 +20123,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Cada dia há oferta no altar; Deus quer morar no meio de Israel."
+      "text": "Deus dá a Moisés instruções para consagrar sacerdotes e altar do tabernáculo."
     },
     "options": [
       {
@@ -20337,11 +20337,11 @@
       },
       {
         "id": "b",
-        "text": "longe"
+        "text": "depois"
       },
       {
         "id": "c",
-        "text": "nunca"
+        "text": "longe"
       }
     ],
     "correctOptionId": "a",
@@ -20349,8 +20349,8 @@
     "evidenceSpan": "para falar contigo ali",
     "feedbackCorrect": "O encontro e a fala acontecem ali, à porta da tenda.",
     "feedbackWrong": {
-      "b": "O texto diz ali.",
-      "c": "Ele promete falar ali."
+      "b": "Não é \"depois\". O versículo diz \"ali\".",
+      "c": "O texto diz ali."
     },
     "hint": "A última palavra do versículo.",
     "learningObjective": "Lembrar o lugar do encontro.",
@@ -20381,7 +20381,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Templo vazio para sempre"
+        "text": "Povo sem o seu Deus"
       },
       {
         "id": "b",
@@ -20389,7 +20389,7 @@
       },
       {
         "id": "c",
-        "text": "Fuga do Egito só"
+        "text": "Deus habita só no céu"
       }
     ],
     "correctOptionId": "b",
@@ -20397,8 +20397,8 @@
     "evidenceSpan": "habitarei no meio dos filhos de Israel",
     "feedbackCorrect": "Nos dois textos, Deus habita com o seu povo.",
     "feedbackWrong": {
-      "a": "A promessa é habitação, não vazio.",
-      "c": "O elo é habitar, não só a saída."
+      "a": "Serei o seu Deus, e habitarei no meio deles.",
+      "c": "Ele habitará no meio dos filhos de Israel e será o seu Deus."
     },
     "hint": "O que Deus faz \"no meio\" / \"com\" os homens?",
     "learningObjective": "Relacionar habitação em Êxodo e Apocalipse.",
@@ -20595,11 +20595,11 @@
       },
       {
         "id": "b",
-        "text": "dízimo"
+        "text": "fogo"
       },
       {
         "id": "c",
-        "text": "voto"
+        "text": "tributo"
       }
     ],
     "correctOptionId": "a",
@@ -20607,8 +20607,8 @@
     "evidenceSpan": "Este será o holocausto contínuo",
     "feedbackCorrect": "A oferta diária se chama holocausto contínuo.",
     "feedbackWrong": {
-      "b": "A oferta diária é o holocausto, não o dízimo.",
-      "c": "O termo é holocausto."
+      "b": "Não é \"fogo\". O versículo diz \"holocausto\".",
+      "c": "Não é \"tributo\". O versículo diz \"holocausto\"."
     },
     "hint": "A primeira palavra-chave após \"será o\".",
     "learningObjective": "Lembrar o termo teológico da cena.",
@@ -20643,11 +20643,11 @@
       },
       {
         "id": "b",
-        "text": "Retorno ao Egito"
+        "text": "Deus longe do seu povo"
       },
       {
         "id": "c",
-        "text": "Só lei sem presença"
+        "text": "Habitação só no monte"
       }
     ],
     "correctOptionId": "a",
@@ -20655,8 +20655,8 @@
     "evidenceSpan": "habitarei no meio dos filhos de Israel",
     "feedbackCorrect": "João ecoa a habitação: o Verbo habitou entre nós.",
     "feedbackWrong": {
-      "b": "Não há retorno ao Egito nestes textos.",
-      "c": "O elo é habitação, não ausência."
+      "b": "A promessa é habitar no meio e ser o seu Deus.",
+      "c": "Ele habitará no meio dos filhos de Israel."
     },
     "hint": "Que verbo une Êxodo e João?",
     "learningObjective": "Ligar habitação em Êxodo e João.",
@@ -20763,7 +20763,7 @@
       },
       {
         "id": "c",
-        "text": "Os artífices do Egito"
+        "text": "Os dedos de Moisés"
       },
       {
         "id": "d",
@@ -20777,7 +20777,7 @@
     "feedbackWrong": {
       "a": "Arão não escreveu as tábuas.",
       "b": "Não foram os anciãos.",
-      "c": "Não foram artífices do Egito."
+      "c": "As tábuas de pedra foram escritas pelo dedo de Deus."
     },
     "hint": "Note quem escreve nas pedras ao fim da fala no monte.",
     "learningObjective": "Observar a origem das tábuas.",
@@ -20845,7 +20845,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vento"
+        "text": "braço"
       },
       {
         "id": "b",
@@ -20853,7 +20853,7 @@
       },
       {
         "id": "c",
-        "text": "cetro"
+        "text": "boca"
       }
     ],
     "correctOptionId": "b",
@@ -20861,8 +20861,8 @@
     "evidenceSpan": "escritas pelo dedo de Deus",
     "feedbackCorrect": "Foram escritas pelo dedo de Deus.",
     "feedbackWrong": {
-      "a": "Não é vento.",
-      "c": "O texto diz dedo."
+      "a": "Foram escritas pelo dedo de Deus.",
+      "c": "O texto diz: escritas pelo dedo de Deus."
     },
     "hint": "Lembre quem age na escrita das tábuas de pedra.",
     "learningObjective": "Lembrar quem escreveu as tábuas.",
@@ -21102,7 +21102,7 @@
       },
       {
         "id": "b",
-        "text": "guerra"
+        "text": "memória"
       },
       {
         "id": "c",
@@ -21114,7 +21114,7 @@
     "evidenceSpan": "como uma aliança perpétua",
     "feedbackCorrect": "Celebram o sábado como aliança perpétua.",
     "feedbackWrong": {
-      "b": "Não é guerra.",
+      "b": "Não é \"memória\". O versículo diz \"aliança\".",
       "c": "A palavra do texto é aliança."
     },
     "hint": "Lembre o que permanece nas gerações de Israel.",
@@ -21150,11 +21150,11 @@
       },
       {
         "id": "b",
-        "text": "Dilúvio sobre a terra"
+        "text": "Obra sem o sétimo dia"
       },
       {
         "id": "c",
-        "text": "Construção da torre"
+        "text": "Descanso no sexto dia"
       }
     ],
     "correctOptionId": "a",
@@ -21162,8 +21162,8 @@
     "evidenceSpan": "no sétimo dia descansou",
     "feedbackCorrect": "Os dois textos ligam o sétimo dia ao descanso de Deus.",
     "feedbackWrong": {
-      "b": "O elo é o descanso do sétimo dia.",
-      "c": "Não é a torre."
+      "b": "No sétimo dia o Senhor descansou e tomou alento.",
+      "c": "Em seis dias fez os céus e a terra; no sétimo descansou."
     },
     "hint": "O que Deus fez no sétimo dia?",
     "learningObjective": "Relacionar sábado e criação.",
@@ -21356,7 +21356,7 @@
     "options": [
       {
         "id": "a",
-        "text": "esquece"
+        "text": "ama"
       },
       {
         "id": "b",
@@ -21364,7 +21364,7 @@
       },
       {
         "id": "c",
-        "text": "vende"
+        "text": "guarda"
       }
     ],
     "correctOptionId": "b",
@@ -21372,8 +21372,8 @@
     "evidenceSpan": "que vos santifica",
     "feedbackCorrect": "O Senhor é quem santifica o povo.",
     "feedbackWrong": {
-      "a": "Não esquece; santifica.",
-      "c": "O verbo é santifica."
+      "a": "Não é \"ama\". O versículo diz \"santifica\".",
+      "c": "Não é \"guarda\". O versículo diz \"santifica\"."
     },
     "hint": "O fim do versículo: que vos ___.",
     "learningObjective": "Lembrar o termo da santificação.",
@@ -21408,11 +21408,11 @@
       },
       {
         "id": "b",
-        "text": "Quebrar as tábuas"
+        "text": "Sinal sem santidade"
       },
       {
         "id": "c",
-        "text": "Adorar o bezerro"
+        "text": "Sábado só de Moisés"
       }
     ],
     "correctOptionId": "a",
@@ -21420,8 +21420,8 @@
     "evidenceSpan": "guardareis os meus sábados",
     "feedbackCorrect": "Os dois textos mandam guardar o sábado santificado.",
     "feedbackWrong": {
-      "b": "O elo é guardar o sábado.",
-      "c": "Não é o bezerro nestes textos."
+      "b": "O sábado é sinal de que o Senhor vos santifica.",
+      "c": "Guardareis os meus sábados; é sinal entre mim e vós."
     },
     "hint": "Que ordem os dois textos repetem?",
     "learningObjective": "Ligar o sábado em Êxodo e Deuteronômio.",
@@ -21525,7 +21525,7 @@
       },
       {
         "id": "b",
-        "text": "Fez de Moisés rei do Egito"
+        "text": "Fez de Moisés uma nação"
       },
       {
         "id": "c",
@@ -21542,7 +21542,7 @@
     "feedbackCorrect": "O Senhor se arrependeu do mal que havia afirmado.",
     "feedbackWrong": {
       "a": "Ele se arrependeu do mal.",
-      "b": "Não há esse reinado.",
+      "b": "O Senhor se arrependeu do mal que havia anunciado ao povo.",
       "d": "A súplica é seguida do arrependimento."
     },
     "hint": "Leia o verbo principal do versículo.",
@@ -21611,11 +21611,11 @@
     "options": [
       {
         "id": "a",
-        "text": "fugiu"
+        "text": "respondeu"
       },
       {
         "id": "b",
-        "text": "calou"
+        "text": "fugiu"
       },
       {
         "id": "c",
@@ -21627,8 +21627,8 @@
     "evidenceSpan": "Moisés, então, suplicou ao Senhor",
     "feedbackCorrect": "Moisés suplicou ao Senhor, seu Deus.",
     "feedbackWrong": {
-      "a": "Ele não fugiu; suplicou.",
-      "b": "Ele falou em súplica."
+      "a": "Não é \"respondeu\". O versículo diz \"suplicou\".",
+      "b": "Ele não fugiu; suplicou."
     },
     "hint": "O verbo depois de \"Moisés, então\".",
     "learningObjective": "Lembrar a ação de Moisés.",
@@ -21659,7 +21659,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Oração sem efeito"
+        "text": "Promessa aos pais cancelada"
       },
       {
         "id": "b",
@@ -21667,7 +21667,7 @@
       },
       {
         "id": "c",
-        "text": "Bezerro aprovado"
+        "text": "Deus troca Israel por nação"
       }
     ],
     "correctOptionId": "b",
@@ -21675,8 +21675,8 @@
     "evidenceSpan": "o Senhor se arrependeu do mal",
     "feedbackCorrect": "Após a intercessão, o Senhor se arrepende do mal.",
     "feedbackWrong": {
-      "a": "O texto mostra efeito da súplica.",
-      "c": "O bezerro é corrupção, não aprovação."
+      "a": "O Senhor se arrependeu do mal anunciado ao seu povo.",
+      "c": "Ele se arrependeu do mal; não trocou o povo."
     },
     "hint": "Compare a súplica e o resultado.",
     "learningObjective": "Ligar intercessão e resposta.",
@@ -21869,7 +21869,7 @@
       },
       {
         "id": "b",
-        "text": "Castiga"
+        "text": "Compadece"
       },
       {
         "id": "c",
@@ -21881,7 +21881,7 @@
     "evidenceSpan": "Lembra-te de Abraão",
     "feedbackCorrect": "Moisés pede: Lembra-te de Abraão.",
     "feedbackWrong": {
-      "b": "O verbo é Lembra.",
+      "b": "Não é \"Compadece\". O versículo diz \"Lembra\".",
       "c": "Não é Esquece."
     },
     "hint": "O primeiro verbo do versículo.",
@@ -21913,7 +21913,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Bezerro é abençoado"
+        "text": "Ira segue sem desvio"
       },
       {
         "id": "b",
@@ -21921,7 +21921,7 @@
       },
       {
         "id": "c",
-        "text": "Israel vence o Egito"
+        "text": "Moisés aceita a nação"
       }
     ],
     "correctOptionId": "b",
@@ -21929,8 +21929,8 @@
     "evidenceSpan": "o Senhor se arrependeu do mal",
     "feedbackCorrect": "O salmo resume: Moisés intercedeu e desviou a indignação.",
     "feedbackWrong": {
-      "a": "O bezerro não é abençoado.",
-      "c": "O elo é a intercessão."
+      "a": "O Senhor se arrependeu do mal que faria ao seu povo.",
+      "c": "Moisés intercedeu, e o Senhor se arrependeu do mal."
     },
     "hint": "O que Moisés faz diante da ira?",
     "learningObjective": "Relacionar Êxodo e o salmo.",
@@ -22123,11 +22123,11 @@
     "options": [
       {
         "id": "a",
-        "text": "altar"
+        "text": "mesa"
       },
       {
         "id": "b",
-        "text": "templo"
+        "text": "poste"
       },
       {
         "id": "c",
@@ -22139,8 +22139,8 @@
     "evidenceSpan": "fizeram para si um bezerro de fundição",
     "feedbackCorrect": "Fizeram um bezerro de fundição.",
     "feedbackWrong": {
-      "a": "O objeto nomeado é bezerro.",
-      "b": "Não é templo neste versículo."
+      "a": "O objeto que fizeram para si foi um bezerro de fundição.",
+      "b": "Fizeram para si um bezerro de fundição."
     },
     "hint": "O ídolo de fundição.",
     "learningObjective": "Lembrar o termo da idolatria.",
@@ -22175,11 +22175,11 @@
       },
       {
         "id": "b",
-        "text": "Fuga sem oração"
+        "text": "Oração que não alcança"
       },
       {
         "id": "c",
-        "text": "Silêncio diante do pecado"
+        "text": "Súplica sem efeito"
       }
     ],
     "correctOptionId": "a",
@@ -22187,8 +22187,8 @@
     "evidenceSpan": "Moisés, então, suplicou ao Senhor",
     "feedbackCorrect": "A súplica de Moisés ilustra a oração poderosa do justo.",
     "feedbackWrong": {
-      "b": "Há oração, não fuga.",
-      "c": "Há súplica, não silêncio."
+      "b": "Moisés suplicou ao Senhor, seu Deus.",
+      "c": "A súplica de Moisés foi seguida do arrependimento do Senhor."
     },
     "hint": "Que tipo de oração os textos exaltam?",
     "learningObjective": "Ligar intercessão e súplica eficaz.",
@@ -22377,11 +22377,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ouro"
+        "text": "mão"
       },
       {
         "id": "b",
-        "text": "exército"
+        "text": "glória"
       },
       {
         "id": "c",
@@ -22393,8 +22393,8 @@
     "evidenceSpan": "A minha presença irá contigo",
     "feedbackCorrect": "A presença irá com ele.",
     "feedbackWrong": {
-      "a": "Não é ouro.",
-      "b": "O texto diz presença."
+      "a": "Não é \"mão\". O versículo diz \"presença\".",
+      "b": "Não é \"glória\". O versículo diz \"presença\"."
     },
     "hint": "A minha ___ irá contigo.",
     "learningObjective": "Lembrar a palavra presença.",
@@ -22425,7 +22425,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Volta ao Egito"
+        "text": "Pedido para ver a terra"
       },
       {
         "id": "b",
@@ -22433,7 +22433,7 @@
       },
       {
         "id": "c",
-        "text": "Recusa de orar"
+        "text": "Moisés pede outro guia"
       }
     ],
     "correctOptionId": "b",
@@ -22441,8 +22441,8 @@
     "evidenceSpan": "me mostres a tua glória",
     "feedbackCorrect": "O pedido da glória expressa o desejo da presença.",
     "feedbackWrong": {
-      "a": "Não há volta ao Egito.",
-      "c": "Há pedido, não recusa."
+      "a": "Moisés roga: mostra-me a tua glória.",
+      "c": "Ele pede que o Senhor lhe mostre a sua glória."
     },
     "hint": "Compare o contexto com o pedido.",
     "learningObjective": "Ligar presença e glória.",
@@ -22940,11 +22940,11 @@
       },
       {
         "id": "b",
-        "text": "Negar a encarnação"
+        "text": "Nome que fica oculto"
       },
       {
         "id": "c",
-        "text": "Esconder o nome"
+        "text": "Glória que ninguém vê"
       }
     ],
     "correctOptionId": "a",
@@ -22952,8 +22952,8 @@
     "evidenceSpan": "tua glória",
     "feedbackCorrect": "O pedido de Moisés ecoa na glória vista em Cristo.",
     "feedbackWrong": {
-      "b": "João afirma a glória vista.",
-      "c": "Há revelação, não ocultação do tema."
+      "b": "O pedido é ver a glória, e a glória é vista.",
+      "c": "Moisés pede para ver a glória do Senhor."
     },
     "hint": "Que palavra une os dois textos?",
     "learningObjective": "Ligar glória em Êxodo e João.",
@@ -23052,7 +23052,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Quebrou as novas tábuas"
+        "text": "Falou sem se prostrar"
       },
       {
         "id": "b",
@@ -23064,7 +23064,7 @@
       },
       {
         "id": "d",
-        "text": "Voltou ao Egito"
+        "text": "Ficou em pé calado"
       }
     ],
     "correctOptionId": "b",
@@ -23072,9 +23072,9 @@
     "evidenceSpan": "Moisés inclinou-se até o chão e se prostrou",
     "feedbackCorrect": "Ele se inclinou e se prostrou.",
     "feedbackWrong": {
-      "a": "Não quebrou as tábuas aqui.",
+      "a": "Imediatamente ele se inclinou até o chão e se prostrou.",
       "c": "Ele adorou.",
-      "d": "Não voltou ao Egito."
+      "d": "A reação imediata é inclinar-se e prostrar-se."
     },
     "hint": "Leia a reação imediata.",
     "learningObjective": "Observar a adoração de Moisés.",
@@ -23190,11 +23190,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Rejeição de Moisés"
+        "text": "Deus justo e sem perdão"
       },
       {
         "id": "b",
-        "text": "Silêncio total no monte"
+        "text": "Perdão sem nenhuma justiça"
       },
       {
         "id": "c",
@@ -23206,8 +23206,8 @@
     "evidenceSpan": "compassivo, clemente, longânime",
     "feedbackCorrect": "A proclamação revela o caráter compassivo.",
     "feedbackWrong": {
-      "a": "Moisés é atendido e adora.",
-      "b": "Há proclamação, não silêncio."
+      "a": "O Senhor se proclama compassivo, clemente e misericordioso.",
+      "b": "Ele é grande em misericórdia e também em fidelidade."
     },
     "hint": "Compare a subida e a proclamação.",
     "learningObjective": "Ligar novas tábuas e caráter de Deus.",
@@ -23448,11 +23448,11 @@
       },
       {
         "id": "b",
-        "text": "Deus distante e mudo"
+        "text": "Compassivo apenas com Moisés"
       },
       {
         "id": "c",
-        "text": "Deus só juiz sem graça"
+        "text": "Juiz que não tem clemência"
       }
     ],
     "correctOptionId": "a",
@@ -23460,8 +23460,8 @@
     "evidenceSpan": "compassivo, clemente, longânime",
     "feedbackCorrect": "O salmo ecoa o Deus compassivo de Êxodo 34.",
     "feedbackWrong": {
-      "b": "Há proclamação do caráter.",
-      "c": "Há misericórdia declarada."
+      "b": "O Senhor se proclama compassivo, clemente e misericordioso.",
+      "c": "Ele é grande em misericórdia e fidelidade."
     },
     "hint": "Que adjetivos os textos compartilham?",
     "learningObjective": "Relacionar Êxodo e o salmo.",
@@ -23702,11 +23702,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Tábuas quebradas só"
+        "text": "Ira que não se arrepende"
       },
       {
         "id": "b",
-        "text": "Bezerro de ouro"
+        "text": "Fidelidade só a Moisés"
       },
       {
         "id": "c",
@@ -23718,8 +23718,8 @@
     "evidenceSpan": "compassivo, clemente, longânime",
     "feedbackCorrect": "Joel retoma o Deus compassivo e longânime.",
     "feedbackWrong": {
-      "a": "O elo não é só as tábuas.",
-      "b": "O elo é o caráter de Deus."
+      "a": "Ele é compassivo, clemente e tardio em irar-se.",
+      "b": "Ele é grande em misericórdia e em fidelidade."
     },
     "hint": "Que adjetivos Joel ecoa?",
     "learningObjective": "Ligar Êxodo e Joel no caráter de Deus.",
@@ -23818,7 +23818,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Quebraram as tábuas"
+        "text": "Mandaram que se calasse"
       },
       {
         "id": "b",
@@ -23838,7 +23838,7 @@
     "evidenceSpan": "temeram se aproximar dele",
     "feedbackCorrect": "Temeram se aproximar dele.",
     "feedbackWrong": {
-      "a": "Não quebraram as tábuas aqui.",
+      "a": "Ao verem o rosto resplandecer, temeram se aproximar dele.",
       "b": "Temeram, não abraçaram.",
       "c": "Reagiram com temor."
     },
@@ -23916,7 +23916,7 @@
       },
       {
         "id": "c",
-        "text": "cinza"
+        "text": "manto"
       }
     ],
     "correctOptionId": "b",
@@ -23925,7 +23925,7 @@
     "feedbackCorrect": "Pôs um véu sobre o rosto.",
     "feedbackWrong": {
       "a": "Não é ouro.",
-      "c": "O texto diz véu."
+      "c": "Não é \"manto\". O versículo diz \"véu\"."
     },
     "hint": "Note o que foi posto sobre o rosto ao fim da fala.",
     "learningObjective": "Lembrar o véu.",
@@ -23956,7 +23956,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Povo indiferente"
+        "text": "Rosto coberto desde o monte"
       },
       {
         "id": "b",
@@ -23964,7 +23964,7 @@
       },
       {
         "id": "c",
-        "text": "Brilho sem causa"
+        "text": "Brilho por trazer as tábuas"
       }
     ],
     "correctOptionId": "b",
@@ -23972,8 +23972,8 @@
     "evidenceSpan": "por ter Deus falado com ele",
     "feedbackCorrect": "O brilho marca a conversa com Deus.",
     "feedbackWrong": {
-      "a": "O povo temeu.",
-      "c": "Há causa: Deus falou."
+      "a": "Ele não sabia que o rosto resplandecia; o véu vem depois.",
+      "c": "A pele resplandecia por ter Deus falado com ele."
     },
     "hint": "Compare o brilho e a causa.",
     "learningObjective": "Ligar presença e brilho.",
@@ -24166,11 +24166,11 @@
       },
       {
         "id": "b",
-        "text": "correram"
+        "text": "ousaram"
       },
       {
         "id": "c",
-        "text": "riram"
+        "text": "tentaram"
       }
     ],
     "correctOptionId": "a",
@@ -24178,8 +24178,8 @@
     "evidenceSpan": "temeram se aproximar dele",
     "feedbackCorrect": "Temeram se aproximar dele.",
     "feedbackWrong": {
-      "b": "Não correram para perto.",
-      "c": "O verbo é temeram."
+      "b": "Não é \"ousaram\". O versículo diz \"temeram\".",
+      "c": "Não é \"tentaram\". O versículo diz \"temeram\"."
     },
     "hint": "A reação ao ver o brilho.",
     "learningObjective": "Lembrar a reação do povo.",
@@ -24214,11 +24214,11 @@
       },
       {
         "id": "b",
-        "text": "Bezerro no acampamento"
+        "text": "Tábuas é que resplandecem"
       },
       {
         "id": "c",
-        "text": "Maná no deserto"
+        "text": "Véu posto ainda no monte"
       }
     ],
     "correctOptionId": "a",
@@ -24226,8 +24226,8 @@
     "evidenceSpan": "rosto resplandecia",
     "feedbackCorrect": "Paulo lembra a glória no rosto de Moisés.",
     "feedbackWrong": {
-      "b": "O elo é o rosto que brilha.",
-      "c": "Não é o maná."
+      "b": "A pele do rosto resplandecia, por ter Deus falado com ele.",
+      "c": "Ao descer, o rosto já resplandecia, e ele não sabia."
     },
     "hint": "O que brilhava no rosto?",
     "learningObjective": "Relacionar Êxodo e 2 Coríntios.",
@@ -24468,7 +24468,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Altar de bronze"
+        "text": "Rosto sem nenhum véu"
       },
       {
         "id": "b",
@@ -24476,7 +24476,7 @@
       },
       {
         "id": "c",
-        "text": "Nuvem no dia"
+        "text": "Véu diante do Senhor"
       }
     ],
     "correctOptionId": "b",
@@ -24484,8 +24484,8 @@
     "evidenceSpan": "pôs um véu sobre o rosto",
     "feedbackCorrect": "Paulo cita o véu que Moisés punha na face.",
     "feedbackWrong": {
-      "a": "O elo é o véu.",
-      "c": "Não é a nuvem aqui."
+      "a": "Moisés pôs um véu sobre o rosto depois de falar.",
+      "c": "Ao terminar de falar com eles, pôs um véu sobre o rosto."
     },
     "hint": "O que Moisés punha no rosto?",
     "learningObjective": "Ligar o véu em Êxodo e Paulo.",
@@ -24584,7 +24584,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Para comprar armas no Egito"
+        "text": "Para a tenda de Moisés só"
       },
       {
         "id": "b",
@@ -24592,7 +24592,7 @@
       },
       {
         "id": "c",
-        "text": "Para erguer um bezerro"
+        "text": "Para o altar do Egito"
       },
       {
         "id": "d",
@@ -24604,8 +24604,8 @@
     "evidenceSpan": "para a obra da tenda da congregação",
     "feedbackCorrect": "A oferta era para a obra da tenda e as vestes.",
     "feedbackWrong": {
-      "a": "Não é para armas.",
-      "c": "Não é para bezerro.",
+      "a": "Trouxeram para a obra da tenda da congregação e as vestes.",
+      "c": "A oferta é ao Senhor, para a obra da tenda e as vestes sagradas.",
       "d": "Não é para Moisés enriquecer."
     },
     "hint": "Leia o destino da oferta.",
@@ -24717,16 +24717,16 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Quem tem o coração movido traz oferta para a obra do Senhor."
+      "text": "Israel está aos pés do Sinai, e Moisés fala da construção do tabernáculo."
     },
     "options": [
       {
         "id": "a",
-        "text": "Guardar o ouro"
+        "text": "Joias trazidas só por mulheres"
       },
       {
         "id": "b",
-        "text": "Ofertar sob ameaça"
+        "text": "Oferta para a casa de Moisés"
       },
       {
         "id": "c",
@@ -24738,8 +24738,8 @@
     "evidenceSpan": "com o coração disposto",
     "feedbackCorrect": "Coração disposto e oferta se unem.",
     "feedbackWrong": {
-      "a": "Eles trouxeram, não guardaram.",
-      "b": "É disposição, não ameaça."
+      "a": "Todo homem e mulher de coração disposto trouxe ouro.",
+      "b": "Trouxeram oferta de ouro ao Senhor, de coração disposto."
     },
     "hint": "Compare o contexto e o coração.",
     "learningObjective": "Ligar coração e oferta.",
@@ -25185,11 +25185,11 @@
     "options": [
       {
         "id": "a",
-        "text": "festa"
+        "text": "dívida"
       },
       {
         "id": "b",
-        "text": "guerra"
+        "text": "troca"
       },
       {
         "id": "c",
@@ -25201,8 +25201,8 @@
     "evidenceSpan": "fazia uma oferta de ouro ao Senhor",
     "feedbackCorrect": "Cada um fazia uma oferta de ouro.",
     "feedbackWrong": {
-      "a": "O termo é oferta.",
-      "b": "Não é guerra."
+      "a": "Cada um fazia uma oferta de ouro ao Senhor.",
+      "b": "O texto diz oferta de ouro ao Senhor."
     },
     "hint": "Fivelas, anéis e braceletes saem de um coração disposto.",
     "learningObjective": "Lembrar o termo oferta.",
@@ -25237,11 +25237,11 @@
       },
       {
         "id": "b",
-        "text": "Temor do rei só"
+        "text": "Oferta triste por obrigação"
       },
       {
         "id": "c",
-        "text": "Recusa de trazer"
+        "text": "Dom só para alegrar o rei"
       }
     ],
     "correctOptionId": "a",
@@ -25249,8 +25249,8 @@
     "evidenceSpan": "cujo coração os dispôs",
     "feedbackCorrect": "Nos dois textos, o povo oferta de coração.",
     "feedbackWrong": {
-      "b": "O elo é o coração.",
-      "c": "Há oferta, não recusa."
+      "b": "A oferta foi voluntária, de coração disposto ao Senhor.",
+      "c": "O povo ofertou de coração disposto, não só para alegrar o rei."
     },
     "hint": "O que une os ofertantes?",
     "learningObjective": "Ligar oferta voluntária nos dois textos.",
@@ -25439,7 +25439,7 @@
     "options": [
       {
         "id": "a",
-        "text": "faltava"
+        "text": "aumentava"
       },
       {
         "id": "b",
@@ -25455,7 +25455,7 @@
     "evidenceSpan": "e ainda sobejava",
     "feedbackCorrect": "Ainda sobejava.",
     "feedbackWrong": {
-      "a": "Não faltava.",
+      "a": "Não é \"aumentava\". O versículo diz \"sobejava\".",
       "c": "O verbo é sobejava."
     },
     "hint": "A última palavra do versículo.",
@@ -25487,11 +25487,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Recusa de ofertar"
+        "text": "O excesso é devolvido"
       },
       {
         "id": "b",
-        "text": "Escassez no acampamento"
+        "text": "Moisés guarda para si"
       },
       {
         "id": "c",
@@ -25503,8 +25503,8 @@
     "evidenceSpan": "muito mais do que é necessário",
     "feedbackCorrect": "Trazem demais; a generosidade sobra.",
     "feedbackWrong": {
-      "a": "Há oferta em excesso.",
-      "b": "Há abundância, não escassez."
+      "a": "O povo traz muito mais do que é necessário para a obra.",
+      "b": "O excesso é para a obra que o Senhor ordenou, não para Moisés."
     },
     "hint": "Compare o excesso e a ordem de parar.",
     "learningObjective": "Ligar excesso e parada.",
@@ -25741,7 +25741,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Escassez forçada"
+        "text": "Generosidade sem limite algum"
       },
       {
         "id": "b",
@@ -25749,7 +25749,7 @@
       },
       {
         "id": "c",
-        "text": "Recusa de contribuir"
+        "text": "Medido pelo que não possui"
       }
     ],
     "correctOptionId": "b",
@@ -25757,8 +25757,8 @@
     "evidenceSpan": "muito mais do que é necessário",
     "feedbackCorrect": "A generosidade abundante ilustra a boa vontade.",
     "feedbackWrong": {
-      "a": "Há abundância.",
-      "c": "Há contribuição em excesso."
+      "a": "O povo trouxe muito mais do que a obra pedia.",
+      "c": "Havendo boa vontade, aceita-se conforme o que cada um tem."
     },
     "hint": "O que o povo traz?",
     "learningObjective": "Relacionar generosidade nos textos.",
@@ -26003,11 +26003,11 @@
       },
       {
         "id": "b",
-        "text": "Falta no santuário"
+        "text": "Sacrifício que Deus recusa"
       },
       {
         "id": "c",
-        "text": "Parada sem motivo"
+        "text": "Sobra rejeitada por Moisés"
       }
     ],
     "correctOptionId": "a",
@@ -26015,8 +26015,8 @@
     "evidenceSpan": "era suficiente",
     "feedbackCorrect": "Suficiência e abundância unem os textos.",
     "feedbackWrong": {
-      "b": "Há suficiência.",
-      "c": "O motivo é a suficiência."
+      "b": "Havia suficiência e abundância, oferta aceita diante de Deus.",
+      "c": "O material era suficiente para toda a obra e ainda sobejava."
     },
     "hint": "O que o material era?",
     "learningObjective": "Ligar suficiência nos textos.",
@@ -26115,15 +26115,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Nada da obra"
+        "text": "As vestes de uso diário"
       },
       {
         "id": "b",
-        "text": "As armas do Egito"
+        "text": "A nuvem do deserto"
       },
       {
         "id": "c",
-        "text": "Só o bezerro de ouro"
+        "text": "O ouro deixado no monte"
       },
       {
         "id": "d",
@@ -26135,9 +26135,9 @@
     "evidenceSpan": "trouxeram a Moisés o tabernáculo, a tenda e todos os seus utensílios",
     "feedbackCorrect": "Trouxeram o tabernáculo e os utensílios.",
     "feedbackWrong": {
-      "a": "Trouxeram a obra.",
-      "b": "Não são armas.",
-      "c": "Não é o bezerro."
+      "a": "Trouxeram o tabernáculo, a tenda e os seus utensílios.",
+      "b": "O que levaram a Moisés foi o tabernáculo, a tenda e os utensílios.",
+      "c": "Trouxeram o tabernáculo, a tenda e todos os seus utensílios."
     },
     "hint": "Repare nos objetos da habitação levados a Moisés.",
     "learningObjective": "Observar a entrega da obra.",
@@ -26257,11 +26257,11 @@
       },
       {
         "id": "b",
-        "text": "Obra rejeitada"
+        "text": "Bênção antes de inspecionar"
       },
       {
         "id": "c",
-        "text": "Ordem ignorada"
+        "text": "Obra igual ao modelo do Egito"
       }
     ],
     "correctOptionId": "a",
@@ -26269,8 +26269,8 @@
     "evidenceSpan": "Moisés os abençoou",
     "feedbackCorrect": "Ver a obediência leva à bênção.",
     "feedbackWrong": {
-      "b": "Há bênção, não rejeição.",
-      "c": "Fizeram conforme a ordem."
+      "b": "Ele viu a obra conforme a ordem e então os abençoou.",
+      "c": "Fizeram conforme o Senhor havia ordenado, e ele abençoou."
     },
     "hint": "Compare a ordem e a bênção.",
     "learningObjective": "Ligar obediência e bênção.",
@@ -26763,11 +26763,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Obra abandonada"
+        "text": "Glória sem terminar a obra"
       },
       {
         "id": "b",
-        "text": "Ordem recusada"
+        "text": "Obra pela metade do caminho"
       },
       {
         "id": "c",
@@ -26779,8 +26779,8 @@
     "evidenceSpan": "foi concluída toda a obra",
     "feedbackCorrect": "Concluir a obra dada ecoa nos dois textos.",
     "feedbackWrong": {
-      "a": "A obra foi concluída.",
-      "b": "Houve obediência."
+      "a": "Concluíram a obra que o Senhor tinha ordenado.",
+      "b": "Toda a obra foi concluída, conforme o Senhor ordenara."
     },
     "hint": "Compare o desfecho da tarefa nos dois textos.",
     "learningObjective": "Ligar obra concluída nos textos.",
@@ -26969,7 +26969,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vendeu"
+        "text": "iluminou"
       },
       {
         "id": "b",
@@ -26985,7 +26985,7 @@
     "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
     "feedbackCorrect": "A glória encheu o tabernáculo.",
     "feedbackWrong": {
-      "a": "O verbo é encheu.",
+      "a": "Não é \"iluminou\". O versículo diz \"encheu\".",
       "b": "Não evitou."
     },
     "hint": "Repare na ação da glória em relação ao tabernáculo.",
@@ -27021,11 +27021,11 @@
       },
       {
         "id": "b",
-        "text": "Tenda vazia"
+        "text": "Só Moisés vê a glória"
       },
       {
         "id": "c",
-        "text": "Glória só no Egito"
+        "text": "Habitação só de noite"
       }
     ],
     "correctOptionId": "a",
@@ -27033,8 +27033,8 @@
     "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
     "feedbackCorrect": "A glória que enche mostra habitação real.",
     "feedbackWrong": {
-      "b": "A glória enche, não deixa vazio.",
-      "c": "É no tabernáculo."
+      "b": "A glória do Senhor encheu o tabernáculo, e a nuvem cobriu a tenda.",
+      "c": "A nuvem cobriu a tenda, e a glória encheu o tabernáculo."
     },
     "hint": "Compare obra pronta e glória.",
     "learningObjective": "Ligar obra e habitação.",
@@ -27271,11 +27271,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Altar vazio"
+        "text": "Nuvem que esvazia a casa"
       },
       {
         "id": "b",
-        "text": "Exílio no Egito"
+        "text": "Sacerdotes seguem ministrando"
       },
       {
         "id": "c",
@@ -27287,8 +27287,8 @@
     "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
     "feedbackCorrect": "Nos dois textos a glória enche a casa de Deus.",
     "feedbackWrong": {
-      "a": "Há enchimento, não vazio.",
-      "b": "O elo é a glória que enche."
+      "a": "A glória do Senhor encheu o tabernáculo.",
+      "b": "A glória do Senhor encheu o tabernáculo; a nuvem cobriu a tenda."
     },
     "hint": "O que a glória faz à casa?",
     "learningObjective": "Relacionar glória em Êxodo e Reis.",
@@ -27533,11 +27533,11 @@
       },
       {
         "id": "b",
-        "text": "Glória só no passado"
+        "text": "Deus mora só no céu"
       },
       {
         "id": "c",
-        "text": "Tenda abandonada"
+        "text": "Habitação sem o povo"
       }
     ],
     "correctOptionId": "a",
@@ -27545,8 +27545,8 @@
     "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
     "feedbackCorrect": "A habitação de Deus com o povo une os textos.",
     "feedbackWrong": {
-      "b": "Apocalipse aponta habitação futura.",
-      "c": "Há enchimento, não abandono."
+      "b": "A glória encheu o tabernáculo; Deus habita com o seu povo.",
+      "c": "Ele habita com eles, e eles serão o seu povo."
     },
     "hint": "O que Deus faz com o seu povo?",
     "learningObjective": "Ligar habitação em Êxodo e Apocalipse.",
@@ -28073,11 +28073,11 @@
     "options": [
       {
         "id": "a",
-        "text": "fugir"
+        "text": "vejam"
       },
       {
         "id": "b",
-        "text": "calar"
+        "text": "digam"
       },
       {
         "id": "c",
@@ -28089,8 +28089,8 @@
     "evidenceSpan": "Para que creiam",
     "feedbackCorrect": "Para que creiam que o Senhor apareceu.",
     "feedbackWrong": {
-      "a": "O verbo é creiam.",
-      "b": "Não é calar."
+      "a": "Não é \"vejam\". O versículo diz \"creiam\".",
+      "b": "Não é \"digam\". O versículo diz \"creiam\"."
     },
     "hint": "Verbo após \"Para que\".",
     "learningObjective": "Lembrar o verbo do propósito.",
@@ -28125,11 +28125,11 @@
       },
       {
         "id": "b",
-        "text": "Fuga imediata do Egito"
+        "text": "Obediência ao decreto"
       },
       {
         "id": "c",
-        "text": "Aliança com Faraó"
+        "text": "Medo do decreto real"
       }
     ],
     "correctOptionId": "a",
@@ -28137,8 +28137,8 @@
     "evidenceSpan": "temeram a Deus",
     "feedbackCorrect": "Parteiras e pais de Moisés: temor sob ameaça.",
     "feedbackWrong": {
-      "b": "Ainda não é a fuga.",
-      "c": "Não há aliança com Faraó."
+      "b": "Não agiram conforme a ordem do rei do Egito.",
+      "c": "As parteiras temeram a Deus e deixaram viver os meninos."
     },
     "hint": "O que une os dois textos?",
     "learningObjective": "Relacionar temor sob opressão.",
@@ -28415,7 +28415,7 @@
     "options": [
       {
         "id": "a",
-        "text": "templo"
+        "text": "culto"
       },
       {
         "id": "b",
@@ -28423,7 +28423,7 @@
       },
       {
         "id": "c",
-        "text": "trono"
+        "text": "título"
       }
     ],
     "correctOptionId": "b",
@@ -28431,8 +28431,8 @@
     "evidenceSpan": "este é o meu nome eternamente",
     "feedbackCorrect": "Este é o meu nome eternamente.",
     "feedbackWrong": {
-      "a": "Não é templo.",
-      "c": "Não é trono."
+      "a": "O versículo diz: este é o meu nome eternamente.",
+      "c": "Este é o meu nome eternamente, de geração em geração."
     },
     "hint": "Meu ___ eternamente.",
     "learningObjective": "Lembrar a revelação do nome.",
@@ -28463,7 +28463,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Lei no Sinai"
+        "text": "Sinais sem crer"
       },
       {
         "id": "b",
@@ -28471,7 +28471,7 @@
       },
       {
         "id": "c",
-        "text": "Queda de Jericó"
+        "text": "Ver sem acreditar"
       }
     ],
     "correctOptionId": "b",
@@ -28479,8 +28479,8 @@
     "evidenceSpan": "Para que creiam",
     "feedbackCorrect": "Nos dois, sinais apontam para a fé.",
     "feedbackWrong": {
-      "a": "Não é o tema.",
-      "c": "Outra história."
+      "a": "Para que creiam que o Senhor, Deus dos pais, apareceu a ti.",
+      "c": "Os sinais foram dados para que creiam."
     },
     "hint": "Objetivo comum dos sinais?",
     "learningObjective": "Ligar sinais em Êxodo e João.",
@@ -28759,11 +28759,11 @@
       },
       {
         "id": "b",
-        "text": "palácio"
+        "text": "carro"
       },
       {
         "id": "c",
-        "text": "carro"
+        "text": "altar"
       }
     ],
     "correctOptionId": "a",
@@ -28771,8 +28771,8 @@
     "evidenceSpan": "todo primogênito na terra do Egito morrerá",
     "feedbackCorrect": "O Faraó se assenta em seu trono.",
     "feedbackWrong": {
-      "b": "O verso fala do lugar onde Faraó se assenta como rei.",
-      "c": "Faraó não se assenta no carro aqui."
+      "b": "Faraó não se assenta no carro aqui.",
+      "c": "Faraó, o que se assenta no trono, perde o primogênito."
     },
     "hint": "Repare no que vem depois de em seu.",
     "learningObjective": "Lembrar a última praga.",
@@ -29142,11 +29142,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Lista de reis"
+        "text": "Magos repetem a praga"
       },
       {
         "id": "b",
-        "text": "Lei cerimonial"
+        "text": "Dedo só dos magos"
       },
       {
         "id": "c",
@@ -29158,8 +29158,8 @@
     "evidenceSpan": "dedo de Deus",
     "feedbackCorrect": "A mesma imagem marca a ação divina.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "a": "Eles não conseguiram; confessam o dedo de Deus.",
+      "b": "Os magos dizem a Faraó: isto é o dedo de Deus."
     },
     "hint": "Imagem comum.",
     "learningObjective": "Relacionar Êxodo e Lucas.",
@@ -29436,11 +29436,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sono"
+        "text": "olhar"
       },
       {
         "id": "b",
-        "text": "vento"
+        "text": "sopro"
       },
       {
         "id": "c",
@@ -29452,8 +29452,8 @@
     "evidenceSpan": "Isto é o dedo de Deus",
     "feedbackCorrect": "O termo da confissão é dedo.",
     "feedbackWrong": {
-      "a": "Não.",
-      "b": "Não."
+      "a": "Os magos disseram: isto é o dedo de Deus.",
+      "b": "O sinal, segundo os magos, é o dedo de Deus."
     },
     "hint": "Isto é o ___ de Deus.",
     "learningObjective": "Lembrar o termo teológico.",
@@ -29484,7 +29484,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Construção do altar"
+        "text": "Só o filho de Faraó"
       },
       {
         "id": "b",
@@ -29492,7 +29492,7 @@
       },
       {
         "id": "c",
-        "text": "Censo no deserto"
+        "text": "Gado de Israel morre"
       }
     ],
     "correctOptionId": "b",
@@ -29500,8 +29500,8 @@
     "evidenceSpan": "todo primogênito na terra do Egito morrerá",
     "feedbackCorrect": "O anúncio se cumpre na noite da Páscoa.",
     "feedbackWrong": {
-      "a": "Não.",
-      "c": "Não."
+      "a": "Desde o primogênito de Faraó até o da serva e dos animais.",
+      "c": "Todo primogênito na terra do Egito morrerá, também dos animais."
     },
     "hint": "Anúncio e cumprimento.",
     "learningObjective": "Relacionar anúncio e cumprimento.",
@@ -29694,11 +29694,11 @@
       },
       {
         "id": "c",
-        "text": "Riram do exército"
+        "text": "Seguiram os egípcios"
       },
       {
         "id": "d",
-        "text": "Construiu um altar"
+        "text": "Ergueram um cântico"
       }
     ],
     "correctOptionId": "a",
@@ -29707,8 +29707,8 @@
     "feedbackCorrect": "Temor e clamor marcam a cena.",
     "feedbackWrong": {
       "b": "Não voltam ao trabalho aqui.",
-      "c": "Não há riso.",
-      "d": "O gesto é clamar."
+      "c": "Temeram muito e clamaram ao Senhor.",
+      "d": "Ainda não há cântico; eles temeram e clamaram."
     },
     "hint": "Leia a reação do povo.",
     "learningObjective": "Observar o medo no mar.",
@@ -29776,7 +29776,7 @@
     "options": [
       {
         "id": "a",
-        "text": "exílio"
+        "text": "derrota"
       },
       {
         "id": "b",
@@ -29784,7 +29784,7 @@
       },
       {
         "id": "c",
-        "text": "derrota"
+        "text": "bênção"
       }
     ],
     "correctOptionId": "b",
@@ -29792,8 +29792,8 @@
     "evidenceSpan": "Ele me foi por salvação",
     "feedbackCorrect": "Ele me foi por salvação.",
     "feedbackWrong": {
-      "a": "O termo é salvação.",
-      "c": "Não é derrota."
+      "a": "Não é derrota.",
+      "c": "Ele me foi por salvação."
     },
     "hint": "Veja o que Ele foi por.",
     "learningObjective": "Lembrar a salvação.",
@@ -30116,7 +30116,7 @@
     "options": [
       {
         "id": "a",
-        "text": "talvez"
+        "text": "quando"
       },
       {
         "id": "b",
@@ -30124,7 +30124,7 @@
       },
       {
         "id": "c",
-        "text": "jamais"
+        "text": "mas"
       }
     ],
     "correctOptionId": "b",
@@ -30132,8 +30132,8 @@
     "evidenceSpan": "Cantarei ao Senhor, porque triunfou",
     "feedbackCorrect": "\"Porque\" introduz o triunfo do Senhor.",
     "feedbackWrong": {
-      "a": "O texto usa porque.",
-      "c": "O marcador é porque."
+      "a": "Não é \"quando\". O versículo diz \"porque\".",
+      "c": "Não é \"mas\". O versículo diz \"porque\"."
     },
     "hint": "Veja a palavra antes de triunfou.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -30172,7 +30172,7 @@
       },
       {
         "id": "c",
-        "text": "Bezerro de ouro"
+        "text": "Louvor ao cavaleiro"
       }
     ],
     "correctOptionId": "a",
@@ -30181,7 +30181,7 @@
     "feedbackCorrect": "Apocalipse retoma o cântico de Moisés.",
     "feedbackWrong": {
       "b": "O elo é o cântico.",
-      "c": "O bezerro não está neste elo."
+      "c": "O cântico louva o Senhor, que lançou o cavalo e o cavaleiro."
     },
     "hint": "Que cântico o Apocalipse nomeia?",
     "learningObjective": "Relacionar Êxodo e Apocalipse.",
@@ -30506,11 +30506,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Suborno no juízo"
+        "text": "Medo que paralisa"
       },
       {
         "id": "b",
-        "text": "Construção do bezerro"
+        "text": "Egito passa a seco"
       },
       {
         "id": "c",
@@ -30522,8 +30522,8 @@
     "evidenceSpan": "temeram muito e os filhos de Israel clamaram ao Senhor",
     "feedbackCorrect": "Do clamor no mar à fé que atravessa.",
     "feedbackWrong": {
-      "a": "O elo é o mar.",
-      "b": "O bezerro não é o tema."
+      "a": "Eles temeram, clamaram, e pela fé atravessaram o mar.",
+      "b": "Os egípcios tentaram o mar e foram tragados."
     },
     "hint": "Compare medo, fé e travessia.",
     "learningObjective": "Ligar o mar a Hebreus.",
@@ -30708,7 +30708,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Das cisternas do Egito"
+        "text": "Do cajado de Moisés"
       },
       {
         "id": "b",
@@ -30720,7 +30720,7 @@
       },
       {
         "id": "d",
-        "text": "Do Nilo"
+        "text": "Do poço de Refidim"
       }
     ],
     "correctOptionId": "c",
@@ -30728,9 +30728,9 @@
     "evidenceSpan": "sobre a rocha em Horeb; você a ferirá e dela sairá água",
     "feedbackCorrect": "Água sai da rocha em Horeb.",
     "feedbackWrong": {
-      "a": "Não são cisternas do Egito.",
+      "a": "A água sai da rocha ferida, não do cajado.",
       "b": "O texto aponta a rocha.",
-      "d": "Não é o Nilo."
+      "d": "Em Refidim não havia água; ela sai da rocha em Horebe."
     },
     "hint": "Leia o lugar da água.",
     "learningObjective": "Observar a água da rocha.",
@@ -30798,7 +30798,7 @@
     "options": [
       {
         "id": "a",
-        "text": "siclos"
+        "text": "cesto"
       },
       {
         "id": "b",
@@ -30806,7 +30806,7 @@
       },
       {
         "id": "c",
-        "text": "talentos"
+        "text": "feixe"
       }
     ],
     "correctOptionId": "b",
@@ -30814,8 +30814,8 @@
     "evidenceSpan": "um gômer por pessoa",
     "feedbackCorrect": "A medida é um gômer por pessoa.",
     "feedbackWrong": {
-      "a": "O texto fala de gômer.",
-      "c": "Não são talentos."
+      "a": "Não é \"cesto\". O versículo diz \"gômer\".",
+      "c": "Não é \"feixe\". O versículo diz \"gômer\"."
     },
     "hint": "Veja a unidade da instrução.",
     "learningObjective": "Lembrar o gômer.",
@@ -30841,7 +30841,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "No deserto o Senhor sustenta e no monte Ele fala."
+      "text": "Israel acampa no deserto de Sim, no segundo mês depois de sair do Egito."
     },
     "options": [
       {
@@ -31137,7 +31137,7 @@
     "options": [
       {
         "id": "a",
-        "text": "leve"
+        "text": "longa"
       },
       {
         "id": "b",
@@ -31153,7 +31153,7 @@
     "evidenceSpan": "demasiadamente pesada para você",
     "feedbackCorrect": "A tarefa é demasiadamente pesada.",
     "feedbackWrong": {
-      "a": "Não é leve.",
+      "a": "Não é \"longa\". O versículo diz \"pesada\".",
       "c": "O adjetivo é pesada."
     },
     "hint": "Veja o adjetivo da tarefa.",
@@ -31189,11 +31189,11 @@
       },
       {
         "id": "b",
-        "text": "Suborno no juízo"
+        "text": "Carne no lugar do pão"
       },
       {
         "id": "c",
-        "text": "Bezerro de ouro"
+        "text": "Água no lugar do pão"
       }
     ],
     "correctOptionId": "a",
@@ -31201,8 +31201,8 @@
     "evidenceSpan": "Este é o pão que o Senhor vos dá",
     "feedbackCorrect": "João retoma o pão do céu.",
     "feedbackWrong": {
-      "b": "O elo é o pão.",
-      "c": "O bezerro não é o tema."
+      "b": "O elo é o pão do céu, o alimento que o Senhor dá.",
+      "c": "Este é o pão que o Senhor vos dá para alimento."
     },
     "hint": "Compare o alimento do deserto.",
     "learningObjective": "Relacionar maná e João.",
@@ -31528,7 +31528,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Coluna de nuvem"
+        "text": "Rocha sem água"
       },
       {
         "id": "b",
@@ -31536,7 +31536,7 @@
       },
       {
         "id": "c",
-        "text": "Suborno no juízo"
+        "text": "Sede que permanece"
       }
     ],
     "correctOptionId": "b",
@@ -31544,8 +31544,8 @@
     "evidenceSpan": "sobre a rocha em Horeb",
     "feedbackCorrect": "Paulo liga a rocha do deserto a Cristo.",
     "feedbackWrong": {
-      "a": "A coluna não é o tema.",
-      "c": "O elo é a rocha."
+      "a": "Da rocha ferida sai água, e o povo bebe.",
+      "c": "O povo bebeu da água que saiu da rocha em Horebe."
     },
     "hint": "Compare a rocha e a bebida.",
     "learningObjective": "Ligar a rocha a Paulo.",
@@ -31730,7 +31730,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Os mercadores"
+        "text": "O credor do pobre"
       },
       {
         "id": "b",
@@ -31738,11 +31738,11 @@
       },
       {
         "id": "c",
-        "text": "Só o rei"
+        "text": "Só o órfão"
       },
       {
         "id": "d",
-        "text": "Os soldados"
+        "text": "Só a viúva"
       }
     ],
     "correctOptionId": "b",
@@ -31750,9 +31750,9 @@
     "evidenceSpan": "A viúva e o órfão não afligirás",
     "feedbackCorrect": "Viúva e órfão estão protegidos.",
     "feedbackWrong": {
-      "a": "O alvo são os fracos.",
-      "c": "Não é só o rei.",
-      "d": "O texto fala de viúva e órfão."
+      "a": "A ordem deste versículo protege a viúva e o órfão.",
+      "c": "O versículo une a viúva e o órfão.",
+      "d": "Não afligirás a viúva e o órfão."
     },
     "hint": "Leia quem não afligirás.",
     "learningObjective": "Observar a proteção dos fracos.",
@@ -31863,7 +31863,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "A aliança pede justiça e se sela com sangue."
+      "text": "Ao pé do Sinai, o povo responde com a promessa de obedecer ao que Deus falou."
     },
     "options": [
       {
@@ -31872,11 +31872,11 @@
       },
       {
         "id": "b",
-        "text": "Bezerro de ouro"
+        "text": "Aliança só de palavra"
       },
       {
         "id": "c",
-        "text": "Fuga do monte"
+        "text": "Sangue só nas bacias"
       }
     ],
     "correctOptionId": "a",
@@ -31884,8 +31884,8 @@
     "evidenceSpan": "Eis aqui o sangue da aliança",
     "feedbackCorrect": "O sangue aspergido sela a aliança.",
     "feedbackWrong": {
-      "b": "O bezerro não está nesta cena.",
-      "c": "O texto sela, não foge."
+      "b": "Há sangue: eis o sangue da aliança que o Senhor fez.",
+      "c": "Ele asperge o sangue e diz: eis o sangue da aliança."
     },
     "hint": "Compare o gesto e o nome.",
     "learningObjective": "Ligar sangue e pacto.",
@@ -32208,11 +32208,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Maná no deserto"
+        "text": "Sangue só no livro"
       },
       {
         "id": "b",
-        "text": "Coluna de fogo"
+        "text": "Aliança sem sangue"
       },
       {
         "id": "c",
@@ -32224,8 +32224,8 @@
     "evidenceSpan": "Eis aqui o sangue da aliança",
     "feedbackCorrect": "Hebreus retoma o sangue da aliança.",
     "feedbackWrong": {
-      "a": "O elo é o sangue.",
-      "b": "A coluna não é o tema."
+      "a": "Ele asperge o sangue sobre o povo: sangue da aliança.",
+      "b": "Eis o sangue da aliança que o Senhor fez convosco."
     },
     "hint": "Compare a frase sobre o sangue.",
     "learningObjective": "Relacionar Êxodo e Hebreus.",
@@ -32551,7 +32551,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Água da rocha"
+        "text": "Sangue só de animais"
       },
       {
         "id": "b",
@@ -32559,7 +32559,7 @@
       },
       {
         "id": "c",
-        "text": "Pão do céu"
+        "text": "Vinho sem aliança"
       }
     ],
     "correctOptionId": "b",
@@ -32567,8 +32567,8 @@
     "evidenceSpan": "Eis aqui o sangue da aliança",
     "feedbackCorrect": "Jesus retoma a linguagem do sangue da aliança.",
     "feedbackWrong": {
-      "a": "O elo é o sangue.",
-      "c": "O pão não é o tema deste elo."
+      "a": "Moisés diz: eis o sangue da aliança que o Senhor fez.",
+      "c": "O texto chama isso sangue da aliança."
     },
     "hint": "Compare a frase sobre o sangue.",
     "learningObjective": "Ligar Sinai e a ceia.",
@@ -32753,7 +32753,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Esquecer o povo"
+        "text": "Ser Deus de outro povo"
       },
       {
         "id": "b",
@@ -32761,11 +32761,11 @@
       },
       {
         "id": "c",
-        "text": "Ficar só no Egito"
+        "text": "Visitar e partir logo"
       },
       {
         "id": "d",
-        "text": "Abandonar o acampamento"
+        "text": "Morar só sobre o monte"
       }
     ],
     "correctOptionId": "b",
@@ -32773,9 +32773,9 @@
     "evidenceSpan": "habitarei no meio dos filhos de Israel",
     "feedbackCorrect": "Ele habitará no meio deles.",
     "feedbackWrong": {
-      "a": "Será o seu Deus.",
-      "c": "Não fica no Egito.",
-      "d": "Há habitação."
+      "a": "Ele será o Deus dos filhos de Israel, habitando no meio deles.",
+      "c": "Ele habitará no meio dos filhos de Israel e será o seu Deus.",
+      "d": "A promessa é habitar no meio deles, não só sobre o monte."
     },
     "hint": "Leia a promessa.",
     "learningObjective": "Observar a habitação.",
@@ -32895,11 +32895,11 @@
       },
       {
         "id": "b",
-        "text": "Silêncio eterno"
+        "text": "Habitação sem nenhuma fala"
       },
       {
         "id": "c",
-        "text": "Arca vazia"
+        "text": "Encontro fora do santuário"
       }
     ],
     "correctOptionId": "a",
@@ -32907,8 +32907,8 @@
     "evidenceSpan": "ali me encontrarei com você",
     "feedbackCorrect": "Ali Ele se encontra e fala.",
     "feedbackWrong": {
-      "b": "Há fala.",
-      "c": "Há encontro."
+      "b": "Do alto do propiciatório ele fala o que ordenar a Israel.",
+      "c": "Ali, sobre a arca, ele se encontra e fala."
     },
     "hint": "Compare encontro e habitação.",
     "learningObjective": "Ligar encontro e santuário.",
@@ -33230,7 +33230,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Quebrar as tábuas"
+        "text": "Modelo copiado do Egito"
       },
       {
         "id": "b",
@@ -33238,7 +33238,7 @@
       },
       {
         "id": "c",
-        "text": "Recusar o monte"
+        "text": "Obra sem ver o modelo"
       }
     ],
     "correctOptionId": "b",
@@ -33246,8 +33246,8 @@
     "evidenceSpan": "de acordo com o modelo",
     "feedbackCorrect": "Hebreus cita o modelo do monte.",
     "feedbackWrong": {
-      "a": "O elo é o modelo.",
-      "c": "O modelo foi mostrado no monte."
+      "a": "A ordem é levantar o tabernáculo conforme o modelo do monte.",
+      "c": "O modelo lhe foi mostrado no monte, e a obra segue esse modelo."
     },
     "hint": "Que ordem Hebreus lembra?",
     "learningObjective": "Relacionar modelo.",
@@ -33573,7 +33573,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga do Egito só"
+        "text": "Deus habita só no céu"
       },
       {
         "id": "b",
@@ -33581,7 +33581,7 @@
       },
       {
         "id": "c",
-        "text": "Templo vazio"
+        "text": "Povo sem o seu Deus"
       }
     ],
     "correctOptionId": "b",
@@ -33589,8 +33589,8 @@
     "evidenceSpan": "habitarei no meio dos filhos de Israel",
     "feedbackCorrect": "Habitação une os textos.",
     "feedbackWrong": {
-      "a": "O elo é habitar.",
-      "c": "Há habitação."
+      "a": "Habitarei no meio dos filhos de Israel e serei o seu Deus.",
+      "c": "Ele habita no meio deles e será o seu Deus."
     },
     "hint": "O que Deus faz com o povo?",
     "learningObjective": "Ligar habitação.",
@@ -33868,11 +33868,11 @@
       },
       {
         "id": "b",
-        "text": "fugiu"
+        "text": "respondeu"
       },
       {
         "id": "c",
-        "text": "calou"
+        "text": "fugiu"
       }
     ],
     "correctOptionId": "a",
@@ -33880,8 +33880,8 @@
     "evidenceSpan": "Moisés, então, suplicou ao Senhor",
     "feedbackCorrect": "Moisés suplicou.",
     "feedbackWrong": {
-      "b": "Não fugiu.",
-      "c": "Ele orou."
+      "b": "Não é \"respondeu\". O versículo diz \"suplicou\".",
+      "c": "Não fugiu."
     },
     "hint": "O verbo após Moisés, então.",
     "learningObjective": "Lembrar a súplica.",
@@ -33916,11 +33916,11 @@
       },
       {
         "id": "b",
-        "text": "Bezerro aprovado"
+        "text": "Anúncio do mal permanece"
       },
       {
         "id": "c",
-        "text": "Silêncio de Moisés"
+        "text": "Moisés aceita outra nação"
       }
     ],
     "correctOptionId": "a",
@@ -33928,8 +33928,8 @@
     "evidenceSpan": "o Senhor se arrependeu do mal",
     "feedbackCorrect": "A intercessão encontra misericórdia.",
     "feedbackWrong": {
-      "b": "O bezerro é pecado.",
-      "c": "Há súplica."
+      "b": "O Senhor se arrependeu do mal que faria ao seu povo.",
+      "c": "Ele se arrependeu do mal; Moisés não trocou o povo."
     },
     "hint": "Compare súplica e resposta.",
     "learningObjective": "Ligar intercessão e misericórdia.",
@@ -34252,11 +34252,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Fuga sem oração"
+        "text": "Moisés pede a destruição"
       },
       {
         "id": "b",
-        "text": "Bezerro abençoado"
+        "text": "Indignação segue o curso"
       },
       {
         "id": "c",
@@ -34268,8 +34268,8 @@
     "evidenceSpan": "o Senhor se arrependeu do mal",
     "feedbackCorrect": "O salmo resume a intercessão eficaz.",
     "feedbackWrong": {
-      "a": "Há oração.",
-      "b": "O elo é a intercessão."
+      "a": "A súplica desvia a cólera; o Senhor se arrepende do mal.",
+      "b": "Moisés intercedeu e desviou a indignação."
     },
     "hint": "Compare a oração que muda o mal anunciado.",
     "learningObjective": "Relacionar Êxodo e o salmo.",
@@ -34463,7 +34463,7 @@
       },
       {
         "id": "c",
-        "text": "Celebra o bezerro"
+        "text": "Aceita ser feito nação"
       },
       {
         "id": "d",
@@ -34476,7 +34476,7 @@
     "feedbackCorrect": "Súplica e desejo da glória marcam Moisés.",
     "feedbackWrong": {
       "a": "Ele pede a presença.",
-      "c": "Ele não celebra o bezerro.",
+      "c": "Moisés suplicou pelo povo; não aceitou ser feito outra nação.",
       "d": "Ele ora."
     },
     "hint": "Una súplica e glória.",
@@ -34596,11 +34596,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Maná no deserto"
+        "text": "Véu posto ainda no monte"
       },
       {
         "id": "b",
-        "text": "Bezerro no vale"
+        "text": "Tábuas é que resplandecem"
       },
       {
         "id": "c",
@@ -34612,8 +34612,8 @@
     "evidenceSpan": "rosto resplandecia",
     "feedbackCorrect": "Paulo lembra a glória no rosto.",
     "feedbackWrong": {
-      "a": "Não é o maná.",
-      "b": "O elo é o brilho."
+      "a": "Ao descer, a pele do rosto resplandecia, e ele não sabia.",
+      "b": "A glória estava na pele do rosto, porque Deus falou com ele."
     },
     "hint": "Compare o reflexo no rosto após a conversa no monte.",
     "learningObjective": "Ligar o brilho.",
@@ -34798,11 +34798,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Rejeitou a obra"
+        "text": "Pediu que refizessem"
       },
       {
         "id": "b",
-        "text": "Quebrou o tabernáculo"
+        "text": "Calou sem abençoar"
       },
       {
         "id": "c",
@@ -34810,7 +34810,7 @@
       },
       {
         "id": "d",
-        "text": "Voltou ao Egito"
+        "text": "Rejeitou a obra"
       }
     ],
     "correctOptionId": "c",
@@ -34818,9 +34818,9 @@
     "evidenceSpan": "Moisés os abençoou",
     "feedbackCorrect": "Moisés os abençoou.",
     "feedbackWrong": {
-      "a": "Não rejeitou.",
-      "b": "Não quebrou.",
-      "d": "Não voltou."
+      "a": "Ele viu a obra feita conforme a ordem e os abençoou.",
+      "b": "Então Moisés os abençoou.",
+      "d": "Não rejeitou."
     },
     "hint": "A última ação do versículo.",
     "learningObjective": "Observar a bênção.",
@@ -34940,11 +34940,11 @@
       },
       {
         "id": "b",
-        "text": "Tenda vazia"
+        "text": "Oferta enche o santuário"
       },
       {
         "id": "c",
-        "text": "Obra rejeitada"
+        "text": "Glória fica só no átrio"
       }
     ],
     "correctOptionId": "a",
@@ -34952,8 +34952,8 @@
     "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
     "feedbackCorrect": "A glória enche após a obra.",
     "feedbackWrong": {
-      "b": "A glória enche.",
-      "c": "Há bênção e glória."
+      "b": "A glória do Senhor encheu o tabernáculo.",
+      "c": "A nuvem cobriu a tenda, e a glória encheu o tabernáculo."
     },
     "hint": "Compare obra e glória.",
     "learningObjective": "Ligar obediência e glória.",
@@ -35227,7 +35227,7 @@
     "options": [
       {
         "id": "a",
-        "text": "proibido"
+        "text": "valioso"
       },
       {
         "id": "b",
@@ -35235,7 +35235,7 @@
       },
       {
         "id": "c",
-        "text": "escasso"
+        "text": "pesado"
       }
     ],
     "correctOptionId": "b",
@@ -35243,8 +35243,8 @@
     "evidenceSpan": "era suficiente",
     "feedbackCorrect": "Era suficiente e ainda sobejava.",
     "feedbackWrong": {
-      "a": "O termo é suficiente.",
-      "c": "Não escasso."
+      "a": "Não é \"valioso\". O versículo diz \"suficiente\".",
+      "c": "Não é \"pesado\". O versículo diz \"suficiente\"."
     },
     "hint": "Era ___.",
     "learningObjective": "Lembrar suficiente.",
@@ -35575,7 +35575,7 @@
       },
       {
         "id": "b",
-        "text": "vendeu"
+        "text": "iluminou"
       },
       {
         "id": "c",
@@ -35588,7 +35588,7 @@
     "feedbackCorrect": "Encheu o tabernáculo.",
     "feedbackWrong": {
       "a": "Não evitou.",
-      "b": "O verbo é encheu."
+      "b": "Não é \"iluminou\". O versículo diz \"encheu\"."
     },
     "hint": "Observe o verbo da glória no interior do tabernáculo.",
     "learningObjective": "Lembrar encheu.",
@@ -35623,11 +35623,11 @@
       },
       {
         "id": "b",
-        "text": "Tenda abandonada"
+        "text": "Habitação sem o povo"
       },
       {
         "id": "c",
-        "text": "Glória só no passado"
+        "text": "Deus mora só no céu"
       }
     ],
     "correctOptionId": "a",
@@ -35635,8 +35635,8 @@
     "evidenceSpan": "a glória do SENHOR encheu o tabernáculo",
     "feedbackCorrect": "Habitação de Deus une os textos.",
     "feedbackWrong": {
-      "b": "Há enchimento.",
-      "c": "Apocalipse aponta habitação."
+      "b": "Ele habita com eles, e eles serão o seu povo.",
+      "c": "A glória encheu o tabernáculo; Deus habita com o povo."
     },
     "hint": "O que Deus faz com o povo?",
     "learningObjective": "Ligar habitação.",

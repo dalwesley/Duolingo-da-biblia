@@ -216,15 +216,15 @@
         },
         {
           "id": "b",
-          "text": "Pagava uma multa ao sacerdote"
+          "text": "Trazia de novo um animal são"
         },
         {
           "id": "c",
-          "text": "Devia oferecer dois animais"
+          "text": "Ficava impuro até à tarde"
         },
         {
           "id": "d",
-          "text": "Ficava impuro até à tarde"
+          "text": "Ficava imundo sete dias seguidos"
         }
       ],
       "correctOptionId": "a",
@@ -232,9 +232,9 @@
       "evidenceSpan": "esse homem será cortado do meio do seu povo",
       "feedbackCorrect": "A desobediência era grave.",
       "feedbackWrong": {
-        "b": "Não há multa citada.",
-        "c": "O texto não pede dobro.",
-        "d": "O verso fala de algo bem mais sério."
+        "b": "Quem não traz o animal à tenda é cortado do meio do seu povo.",
+        "c": "O verso fala de algo bem mais sério.",
+        "d": "A esse homem é imputada a culpa do sangue, e ele é cortado do povo."
       },
       "hint": "Veja o que acontece com esse homem.",
       "learningObjective": "Escolher a leitura que o texto sustenta (17:4).",
@@ -465,11 +465,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Para contar quantos animais havia no povo"
+          "text": "Para deixá-los no campo, longe da tenda"
         },
         {
           "id": "b",
-          "text": "Para que o sacerdote venda a carne no campo"
+          "text": "Para o povo comer a carne no campo"
         },
         {
           "id": "c",
@@ -485,8 +485,8 @@
       "evidenceSpan": "e os ofereçam como ofertas pacíficas ao SENHOR",
       "feedbackCorrect": "O que era feito no campo vira culto ao Senhor.",
       "feedbackWrong": {
-        "a": "O texto não fala de contagem.",
-        "b": "Não há venda.",
+        "a": "Eles saem do campo aberto e vão à porta da tenda, ao Senhor.",
+        "b": "A lei manda oferecê-los ao Senhor como ofertas pacíficas, na tenda.",
         "c": "O sangue vai ao altar."
       },
       "hint": "Veja o tipo de oferta citado.",
@@ -857,24 +857,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Adorar em espírito e verdade"
-        },
-        {
-          "id": "b",
           "text": "Adorar só no monte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Adorar sem verdade"
+        },
+        {
+          "id": "c",
+          "text": "Em espírito e em verdade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "à porta da tenda da congregação",
       "feedbackCorrect": "Jesus fala de verdadeiros adoradores em espírito e verdade.",
       "feedbackWrong": {
-        "b": "Jesus vai além do monte.",
-        "c": "Jesus pede verdade."
+        "a": "Jesus vai além do monte.",
+        "b": "Jesus pede verdade."
       },
       "hint": "Veja como Jesus descreve os verdadeiros adoradores.",
       "learningObjective": "Ligar o versículo ao seu contexto (17:5).",

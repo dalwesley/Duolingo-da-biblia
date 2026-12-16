@@ -253,7 +253,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sair de casa ou ver a família"
+          "text": "Tocar o menino recém-nascido"
         },
         {
           "id": "b",
@@ -261,11 +261,11 @@
         },
         {
           "id": "c",
-          "text": "Comer pão ou beber água"
+          "text": "Falar com o sacerdote ou com Moisés"
         },
         {
           "id": "d",
-          "text": "Falar com o sacerdote ou com Moisés"
+          "text": "Sair de casa ou ver a família"
         }
       ],
       "correctOptionId": "b",
@@ -273,9 +273,9 @@
       "evidenceSpan": "não tocará em coisa santa, nem entrará no santuário",
       "feedbackCorrect": "Ela se afastava do santo por um tempo.",
       "feedbackWrong": {
-        "a": "A família não é citada.",
-        "c": "Comida não é o assunto.",
-        "d": "Ela vai ao sacerdote depois."
+        "a": "Ela não toca coisa santa nem entra no santuário até completar os dias.",
+        "c": "Ela vai ao sacerdote depois.",
+        "d": "A família não é citada."
       },
       "hint": "Veja o que era santo no verso.",
       "learningObjective": "Escolher a leitura que o texto sustenta (12:4).",
@@ -1066,15 +1066,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Maria não cumpre a lei"
-        },
-        {
-          "id": "b",
           "text": "Maria traz um cordeiro"
         },
         {
+          "id": "b",
+          "text": "Maria não cumpre a lei"
+        },
+        {
           "id": "c",
-          "text": "Maria traz a oferta dos pobres"
+          "text": "Maria traz a oferta do pobre"
         }
       ],
       "correctOptionId": "c",
@@ -1082,8 +1082,8 @@
       "evidenceSpan": "duas rolas ou dois pombinhos",
       "feedbackCorrect": "Maria oferece duas rolas, como a lei previa para os pobres.",
       "feedbackWrong": {
-        "a": "Lucas diz que cumpriram a lei.",
-        "b": "Lucas cita aves."
+        "a": "Lucas cita aves.",
+        "b": "Lucas diz que cumpriram a lei."
       },
       "hint": "Veja o que Maria ofereceu.",
       "learningObjective": "Ligar o versículo ao seu contexto (12:8).",

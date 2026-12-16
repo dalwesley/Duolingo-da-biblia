@@ -257,16 +257,16 @@
       "options": [
         { "id": "a", "text": "A espada está à cintura por causa dos temores da noite" },
         { "id": "b", "text": "A noite elimina qualquer necessidade de guarda" },
-        { "id": "c", "text": "A espada serve só para enfeite do cortejo" },
-        { "id": "d", "text": "Os valentes dormem sem qualquer cuidado" }
+        { "id": "c", "text": "A noite empunha a espada do cortejo" },
+        { "id": "d", "text": "Os valentes deixam a espada na liteira" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "cada um com a espada à cintura, por causa dos temores da noite",
       "feedbackCorrect": "A guarda armada responde aos temores da noite.",
       "feedbackWrong": {
         "b": "O texto liga a noite justamente à necessidade de guarda.",
-        "c": "Há causa real: temores da noite.",
-        "d": "Eles estão armados e destros na guerra."
+        "c": "A espada está na cintura dos valentes, por causa da noite.",
+        "d": "Cada um traz a espada à cintura."
       },
       "hint": "Note o motivo da espada à cintura dos valentes.",
       "learningObjective": "Relacionar a guarda aos temores da noite.",
@@ -297,15 +297,15 @@
       "verseRef": "Cantares 3:8",
       "options": [
         { "id": "a", "text": "causa" },
-        { "id": "b", "text": "apesar" },
-        { "id": "c", "text": "exceto" }
+        { "id": "b", "text": "meio" },
+        { "id": "c", "text": "ordem" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "por causa dos temores da noite",
       "feedbackCorrect": "A razão entra com \"por causa\".",
       "feedbackWrong": {
-        "b": "O texto não usa \"apesar\".",
-        "c": "O texto não usa \"exceto\"."
+        "b": "Não é \"meio\". O versículo diz \"causa\".",
+        "c": "Não é \"ordem\". O versículo diz \"causa\"."
       },
       "hint": "Complete a expressão \"por ___ dos temores\".",
       "learningObjective": "Lembrar a palavra que carrega a causa.",
@@ -376,7 +376,7 @@
       "options": [
         { "id": "a", "text": "O amor celebrado tem cortejo, testemunhas e alegria" },
         { "id": "b", "text": "O amor verdadeiro evita qualquer olhar público" },
-        { "id": "c", "text": "O desposório é dia de medo sem alegria" },
+        { "id": "c", "text": "O desposório é dia de luto na cidade" },
         { "id": "d", "text": "Não há guarda nem cuidado no caminho" }
       ],
       "correctOptionId": "a",
@@ -416,15 +416,15 @@
       "verseRef": "Cantares 3:11",
       "options": [
         { "id": "a", "text": "desposório" },
-        { "id": "b", "text": "luto" },
-        { "id": "c", "text": "exílio" }
+        { "id": "b", "text": "aniversário" },
+        { "id": "c", "text": "triunfo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "no dia do seu desposório",
       "feedbackCorrect": "O termo é desposório: o dia da união celebrada.",
       "feedbackWrong": {
-        "b": "O texto fala de alegria, não de luto.",
-        "c": "Não é exílio: é desposório."
+        "b": "Não é \"aniversário\". O versículo diz \"desposório\".",
+        "c": "Não é \"triunfo\". O versículo diz \"desposório\"."
       },
       "hint": "Veja o dia ligado à coroa da mãe.",
       "learningObjective": "Lembrar o termo central do dia celebrado.",
@@ -439,15 +439,15 @@
       "passageB": { "ref": "João 2:1–2" },
       "options": [
         { "id": "a", "text": "Bodas celebradas em público" },
-        { "id": "b", "text": "Casamento sem qualquer conviva" },
-        { "id": "c", "text": "União escondida sem festa" }
+        { "id": "b", "text": "Sião fica fora do cortejo" },
+        { "id": "c", "text": "A mãe esconde a coroa" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "no dia do seu desposório, no dia da alegria do seu coração",
       "feedbackCorrect": "Os dois textos mostram união celebrada diante de testemunhas.",
       "feedbackWrong": {
-        "b": "Há filhas de Sião e, em João, convivas.",
-        "c": "Há festa e alegria explícitas."
+        "b": "O texto chama as filhas de Sião a contemplar.",
+        "c": "A mãe põe a coroa no dia da alegria."
       },
       "hint": "Compare o caráter público das bodas.",
       "learningObjective": "Ligar o desposório às bodas de Caná.",

@@ -237,7 +237,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fogo"
+          "text": "Comida"
         },
         {
           "id": "b",
@@ -245,7 +245,7 @@
         },
         {
           "id": "c",
-          "text": "Pedra"
+          "text": "Leão"
         },
         {
           "id": "d",
@@ -257,8 +257,8 @@
       "evidenceSpan": "do forte saiu doçura",
       "feedbackCorrect": "Doçura.",
       "feedbackWrong": {
-        "a": "Não é fogo.",
-        "c": "Não é pedra.",
+        "a": "Comida sai do que come; do forte sai doçura.",
+        "c": "O leão é o forte; dele sai a doçura.",
         "d": "Não é amargura."
       },
       "hint": "Leia o fim.",
@@ -370,7 +370,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Sansão encontra um leão no caminho de Timna."
+        "text": "Sansão desce a Timna para se casar com uma mulher filisteia."
       },
       "options": [
         {
@@ -585,7 +585,7 @@
         },
         {
           "id": "b",
-          "text": "ferro"
+          "text": "vitória"
         },
         {
           "id": "c",
@@ -598,7 +598,7 @@
       "feedbackCorrect": "Doçura.",
       "feedbackWrong": {
         "a": "Não é amargura.",
-        "b": "Não é ferro."
+        "b": "O enigma afirma: do que come saiu comida, e do forte saiu doçura."
       },
       "hint": "Note o que sai do forte no dito de Sansão.",
       "learningObjective": "Lembrar doçura.",
@@ -836,7 +836,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cão"
+          "text": "cabrito"
         },
         {
           "id": "b",
@@ -852,7 +852,7 @@
       "evidenceSpan": "um leão jovem, bramando",
       "feedbackCorrect": "Leão.",
       "feedbackWrong": {
-        "a": "Não é cão.",
+        "a": "O cabrito é a comparação do golpe, não o animal.",
         "c": "Não é cordeiro."
       },
       "hint": "Veja o animal.",

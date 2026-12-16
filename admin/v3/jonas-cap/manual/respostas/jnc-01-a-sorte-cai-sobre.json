@@ -173,16 +173,16 @@
       "verseRef": "Jonas 1:10",
       "options": [
         { "id": "a", "text": "Que ele fugia da presença do Senhor" },
-        { "id": "b", "text": "Que ele era o dono do navio" },
-        { "id": "c", "text": "Que ele nunca havia falado de Deus" },
+        { "id": "b", "text": "Que ele ia cumprir a ordem do Senhor" },
+        { "id": "c", "text": "Que ele buscava a presença do Senhor" },
         { "id": "d", "text": "Que ele vinha de Nínive" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "ele fugia da presença do Senhor",
       "feedbackCorrect": "Eles já sabiam da fuga porque Jonas mesmo havia declarado.",
       "feedbackWrong": {
-        "b": "O texto não diz que Jonas era dono do navio.",
-        "c": "Jonas havia declarado a fuga; eles sabiam por isso.",
+        "b": "Eles sabiam que ele fugia da presença do Senhor, não que a cumpria.",
+        "c": "Ele havia declarado que fugia da presença do Senhor.",
         "d": "O destino da missão era Nínive; aqui o tema é a fuga."
       },
       "hint": "Leia o motivo do grande temor dos homens.",
@@ -243,14 +243,14 @@
       "options": [
         { "id": "a", "text": "Eles ignoram o Senhor" },
         { "id": "b", "text": "Temor e culto ao Senhor" },
-        { "id": "c", "text": "Só Jonas teme a Deus" }
+        { "id": "c", "text": "Jonas oferece os sacrifícios" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "temeram grandemente o Senhor; e ofereceram sacrifícios",
       "feedbackCorrect": "Eles temem o Senhor, oferecem sacrifícios e fazem votos.",
       "feedbackWrong": {
         "a": "O texto diz que temeram e cultuaram o Senhor.",
-        "c": "Aqui quem teme e oferece sacrifícios são os marinheiros."
+        "c": "Quem teme o Senhor e oferece sacrifícios são os marinheiros."
       },
       "hint": "Veja a reação final dos homens após o mar acalmar.",
       "learningObjective": "Ligar Jonas 1:16 ao temor dos marinheiros.",
@@ -341,7 +341,7 @@
       "question": "Em Jonas 1:16, o que os homens fizeram além de temer o Senhor?",
       "verseRef": "Jonas 1:16",
       "options": [
-        { "id": "a", "text": "fugiram" },
+        { "id": "a", "text": "prometeram" },
         { "id": "b", "text": "ofereceram" },
         { "id": "c", "text": "negaram" }
       ],
@@ -349,7 +349,7 @@
       "evidenceSpan": "ofereceram sacrifícios ao Senhor e fizeram votos",
       "feedbackCorrect": "Temeram, ofereceram sacrifícios e fizeram votos ao Senhor.",
       "feedbackWrong": {
-        "a": "Não fogem; permanecem e cultuam o Senhor.",
+        "a": "Não é \"prometeram\". O versículo diz \"ofereceram\".",
         "c": "Não negam; oferecem sacrifícios e votos."
       },
       "hint": "Veja a ação de culto depois do temor.",
@@ -365,16 +365,16 @@
       "passageB": { "ref": "Salmos 107:28–29" },
       "options": [
         { "id": "a", "text": "Clamar e o mar acalma" },
-        { "id": "b", "text": "O mar nunca se acalma" },
-        { "id": "c", "text": "Só remo humano salva" }
+        { "id": "b", "text": "O clamor aumenta a fúria" },
+        { "id": "c", "text": "O remo humano aplaca o mar" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o mar se acalmou de sua fúria",
       "evidence": ["Jonas 1:15", "Salmos 107:28–29"],
       "feedbackCorrect": "Nos dois textos, o Senhor é quem acalma a fúria do mar.",
       "feedbackWrong": {
-        "b": "Em ambos, o mar se acalma diante da ação ligada ao Senhor.",
-        "c": "Em Jonas 1:13 o remo falha; a calmaria vem depois."
+        "b": "Nos dois textos o mar se aquieta; o clamor não aumenta a fúria.",
+        "c": "Em Jonas 1:13 o remo falha; a calmaria vem depois do lançamento."
       },
       "hint": "Compare o que acontece com o mar nos dois trechos.",
       "learningObjective": "Relacionar a calmaria em Jonas e nos Salmos."
@@ -422,7 +422,7 @@
       "verseRef": "Jonas 1:12–16",
       "options": [
         { "id": "a", "text": "A fuga põe outros em risco e leva até pagãos a temer o Senhor" },
-        { "id": "b", "text": "A fuga de Jonas só o afetava e ninguém mais sofria" },
+        { "id": "b", "text": "A fuga de Jonas poupava o navio e a tripulação" },
         { "id": "c", "text": "Os marinheiros permaneceram indiferentes ao Deus de Jonas" },
         { "id": "d", "text": "Jonas nega a culpa e se recusa a ser lançado ao mar" }
       ],
@@ -430,7 +430,7 @@
       "evidenceSpan": "esta grande tempestade vos atingiu por minha causa",
       "feedbackCorrect": "A tempestade atinge os outros por causa dele; no fim, eles temem o Senhor.",
       "feedbackWrong": {
-        "b": "Jonas mesmo diz que a tempestade os atingiu por sua causa.",
+        "b": "Jonas diz que a tempestade os atingiu por sua causa.",
         "c": "Eles clamam, temem e oferecem sacrifícios ao Senhor.",
         "d": "Jonas pede para ser lançado e assume a causa."
       },
@@ -466,14 +466,14 @@
       "options": [
         { "id": "a", "text": "negaram" },
         { "id": "b", "text": "temeram" },
-        { "id": "c", "text": "fugiram" }
+        { "id": "c", "text": "serviram" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "temeram grandemente o Senhor",
       "feedbackCorrect": "O termo carrega o fim da cena: eles temeram grandemente o Senhor.",
       "feedbackWrong": {
         "a": "Não negam: temem e oferecem sacrifícios.",
-        "c": "Não fogem: temeram o Senhor e fizeram votos."
+        "c": "Não é \"serviram\". O versículo diz \"temeram\"."
       },
       "hint": "É o verbo que abre a reação final dos homens.",
       "learningObjective": "Lembrar o termo que carrega o temor ao Senhor.",
@@ -489,7 +489,7 @@
       "options": [
         { "id": "a", "text": "Não há fuga do Senhor" },
         { "id": "b", "text": "Dá para esconder de Deus" },
-        { "id": "c", "text": "O Senhor só está no templo" }
+        { "id": "c", "text": "O Senhor fica longe do mar" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "fugia da presença do Senhor",
@@ -497,7 +497,7 @@
       "feedbackCorrect": "Jonas foge, mas o Salmo lembra: ninguém se esconde do Senhor.",
       "feedbackWrong": {
         "b": "O Salmo pergunta para onde fugir: não há lugar.",
-        "c": "O Senhor está presente até no mar e no abismo."
+        "c": "O salmo diz que não há lugar longe da presença, nem no abismo."
       },
       "hint": "Compare a fuga de Jonas com a pergunta do Salmo.",
       "learningObjective": "Ligar a fuga de Jonas à onipresença do Senhor."

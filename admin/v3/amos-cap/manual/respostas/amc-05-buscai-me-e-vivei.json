@@ -163,15 +163,15 @@
       "evidence": ["Amós 5:15"],
       "options": [
         { "id": "a", "text": "O juízo" },
-        { "id": "b", "text": "Um mercado de trigo" },
+        { "id": "b", "text": "Um tributo de trigo" },
         { "id": "c", "text": "Um altar a Betel" },
-        { "id": "d", "text": "Festas sem juízo" }
+        { "id": "d", "text": "Cânticos no lugar do juízo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto manda juízo, não comércio.",
+        "b": "O tributo de trigo é a opressão denunciada; na porta deve estar o juízo.",
         "c": "Betel é o lugar a não buscar.",
-        "d": "O chamado é ao juízo, não a festas vazias."
+        "d": "O chamado é estabelecer o juízo na porta, não substituí-lo por cântico."
       }
     },
     {
@@ -205,12 +205,12 @@
       "options": [
         { "id": "a", "text": "bem" },
         { "id": "b", "text": "culto" },
-        { "id": "c", "text": "ouro" }
+        { "id": "c", "text": "santuário" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Não é \"culto\". O versículo diz \"bem\": Busquem o bem e não o mal.",
-        "c": "\"Ouro\" não aparece no chamado."
+        "c": "Não é \"santuário\". O versículo diz \"bem\"."
       }
     },
     {
@@ -226,17 +226,17 @@
       "passageA": { "ref": "Amós 5:4" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Senhor convida Israel a buscá-lo para ter vida."
+        "text": "Amós, pastor de Tecoa, leva uma palavra de Deus ao reino do norte."
       },
       "options": [
         { "id": "a", "text": "Busca que traz vida" },
         { "id": "b", "text": "Betel como fonte de vida" },
-        { "id": "c", "text": "Vida sem buscar o Senhor" }
+        { "id": "c", "text": "Betel devolve a vida pedida" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "5:5 proíbe buscar Betel.",
-        "c": "A vida está ligada a buscá-lo."
+        "c": "Amós manda não buscar Betel; a vida está em buscar o Senhor."
       }
     },
     {
@@ -326,13 +326,13 @@
       "evidence": ["Amós 5:11"],
       "options": [
         { "id": "a", "text": "Portanto" },
-        { "id": "b", "text": "Talvez" },
-        { "id": "c", "text": "Nunca" }
+        { "id": "b", "text": "Acaso" },
+        { "id": "c", "text": "Antes" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Talvez\" aparece em 5:15, não aqui.",
-        "c": "\"Nunca\" não abre o versículo."
+        "b": "Acaso não introduz o resultado; a opressão abre com Portanto.",
+        "c": "Antes não introduz o resultado; a palavra é Portanto."
       }
     },
     {
@@ -349,12 +349,12 @@
       "passageB": { "ref": "Miquéias 6:8" },
       "options": [
         { "id": "a", "text": "Fazer juízo e amar a misericórdia" },
-        { "id": "b", "text": "Culto em Betel sem juízo" },
+        { "id": "b", "text": "Betel no lugar do juízo" },
         { "id": "c", "text": "Oprimir pobres com tributo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos pedem juízo, não Betel vazio.",
+        "b": "Os dois textos pedem juízo e misericórdia, não o culto de Betel.",
         "c": "A opressão é o contrário do chamado."
       }
     },
@@ -468,13 +468,13 @@
       "passageB": { "ref": "Isaías 55:6–7" },
       "options": [
         { "id": "a", "text": "Buscar o Senhor enquanto há tempo" },
-        { "id": "b", "text": "Buscar só Betel e Gilgal" },
-        { "id": "c", "text": "Vida sem retorno a Deus" }
+        { "id": "b", "text": "Betel devolve a vida pedida" },
+        { "id": "c", "text": "O iníquo guarda o seu caminho" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Amós proíbe esses santuários.",
-        "c": "Os textos ligam busca e vida."
+        "b": "Amós proíbe buscar Betel e Gilgal; a vida está em buscar o Senhor.",
+        "c": "Isaías manda o iníquo abandonar o caminho e voltar-se para o Senhor."
       }
     }
   ]

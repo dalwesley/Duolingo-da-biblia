@@ -204,12 +204,12 @@
       "evidence": ["Amós 7:1"],
       "options": [
         { "id": "a", "text": "gafanhotos" },
-        { "id": "b", "text": "castelos" },
+        { "id": "b", "text": "serpentes" },
         { "id": "c", "text": "vinhas" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Castelos não aparecem nesta visão.",
+        "b": "Não é \"serpentes\". O versículo diz \"gafanhotos\".",
         "c": "Vinhas não são o que Ele formava."
       }
     },
@@ -226,17 +226,17 @@
       "passageA": { "ref": "Amós 7:8" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Há tempo de intercessão e tempo em que o prumo cai sem passagem."
+        "text": "Amós recebe uma visão e responde a uma pergunta do Senhor."
       },
       "options": [
         { "id": "a", "text": "Prumo sem mais passagem" },
         { "id": "b", "text": "Juízo sempre adiado" },
-        { "id": "c", "text": "Prumo só decorativo" }
+        { "id": "c", "text": "O prumo adia a espada" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "No prumo, ele jamais passará.",
-        "c": "O prumo traz devastação em 7:9."
+        "c": "Com o prumo, os altos de Isaque serão assolados e a casa de Jeroboão cairá à espada."
       }
     },
     {
@@ -285,15 +285,15 @@
       "evidence": ["Amós 7:7–8"],
       "options": [
         { "id": "a", "text": "Intercessão detém duas vezes; o prumo não passa" },
-        { "id": "b", "text": "Todas as visões terminam sem juízo" },
+        { "id": "b", "text": "As três visões terminam em perdão" },
         { "id": "c", "text": "O prumo cancela as duas primeiras visões" },
-        { "id": "d", "text": "Amós nunca intercede em nenhuma visão" }
+        { "id": "d", "text": "Amós intercede também no prumo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O prumo traz juízo sem passagem.",
+        "b": "Nas duas primeiras ele se arrepende; no prumo diz que não tornará a passar.",
         "c": "O prumo é uma nova etapa, não um cancelamento.",
-        "d": "Ele intercede em 7:2 e 7:5."
+        "d": "Ele intercede nos gafanhotos e no fogo; no prumo o Senhor não volta atrás."
       }
     },
     {
@@ -326,13 +326,13 @@
       "evidence": ["Amós 7:2"],
       "options": [
         { "id": "a", "text": "Pois" },
-        { "id": "b", "text": "Nunca" },
-        { "id": "c", "text": "Talvez" }
+        { "id": "b", "text": "Mas" },
+        { "id": "c", "text": "Agora" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Nunca\" não introduz a razão.",
-        "c": "\"Talvez\" não aparece neste pedido."
+        "b": "Mas não introduz a razão; o texto diz Pois ele é tão pequeno.",
+        "c": "Não é \"Agora\". O versículo diz \"Pois\"."
       }
     },
     {
@@ -349,12 +349,12 @@
       "passageB": { "ref": "Êxodo 32:11–14" },
       "options": [
         { "id": "a", "text": "Intercessão que detém o juízo" },
-        { "id": "b", "text": "Juízo sem nenhum pedido" },
+        { "id": "b", "text": "O pedido apressa o juízo" },
         { "id": "c", "text": "Povo grande demais para cair" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Há intercessão clara nos dois textos.",
+        "b": "Nos dois textos a intercessão faz o Senhor recuar do mal anunciado.",
         "c": "Amós insiste que Jacó é pequeno."
       }
     },
@@ -404,14 +404,14 @@
       "evidence": ["Amós 7:8"],
       "options": [
         { "id": "a", "text": "Há tempo de intercessão; o prumo cai" },
-        { "id": "b", "text": "A intercessão nunca muda o anúncio" },
-        { "id": "c", "text": "O prumo é só enfeite sem juízo" },
+        { "id": "b", "text": "O pedido confirma o mal anunciado" },
+        { "id": "c", "text": "O prumo enfeita e poupa os altos" },
         { "id": "d", "text": "Jacó é grande demais para cair" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "7:3 e 7:6 mostram mudança após o pedido.",
-        "c": "7:9 traz devastação e espada.",
+        "b": "Depois do pedido, o Senhor se arrepende do gafanhoto e do fogo.",
+        "c": "O prumo anuncia assolação dos altos e espada sobre a casa de Jeroboão.",
         "d": "Amós diz que Jacó é pequeno."
       }
     },
@@ -468,12 +468,12 @@
       "passageB": { "ref": "Jeremias 18:7–8" },
       "options": [
         { "id": "a", "text": "Deus se arrepende do mal anunciado" },
-        { "id": "b", "text": "Juízo sem nenhuma mudança" },
+        { "id": "b", "text": "O arrependimento do povo é ignorado" },
         { "id": "c", "text": "Povo grande demais para cair" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos mostram mudança possível.",
+        "b": "Se a nação se converte do mal, o Senhor se arrepende do mal que intentava.",
         "c": "Amós insiste na pequenez de Jacó."
       }
     }

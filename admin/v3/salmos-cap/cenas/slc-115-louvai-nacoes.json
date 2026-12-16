@@ -212,7 +212,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Escondida"
+          "text": "Pequena"
         },
         {
           "id": "b",
@@ -220,11 +220,11 @@
         },
         {
           "id": "c",
-          "text": "Curta"
+          "text": "Escondida"
         },
         {
           "id": "d",
-          "text": "Pequena"
+          "text": "Tardia"
         }
       ],
       "correctOptionId": "b",
@@ -232,9 +232,9 @@
       "evidenceSpan": "a sua misericórdia é imensa",
       "feedbackCorrect": "Sem medida.",
       "feedbackWrong": {
-        "a": "Não escondida.",
-        "c": "Não curta.",
-        "d": "Não pequena."
+        "a": "Não pequena.",
+        "c": "Não escondida.",
+        "d": "Em 117:2 a misericórdia é imensa, e a fidelidade dura para sempre."
       },
       "hint": "Pense na fidelidade que perdura.",
       "learningObjective": "Escolher a leitura que o texto sustenta (117:2).",
@@ -302,11 +302,11 @@
       "options": [
         {
           "id": "a",
-          "text": "escassa"
+          "text": "pequena"
         },
         {
           "id": "b",
-          "text": "pequena"
+          "text": "tardia"
         },
         {
           "id": "c",
@@ -318,8 +318,8 @@
       "evidenceSpan": "a sua misericórdia é imensa",
       "feedbackCorrect": "Amor sem medida.",
       "feedbackWrong": {
-        "a": "Escassa inverte o sentido.",
-        "b": "Pequena inverte o sentido."
+        "a": "Pequena inverte o sentido.",
+        "b": "Em 117:2 a misericórdia é imensa para conosco."
       },
       "hint": "Lembre a fidelidade que dura.",
       "learningObjective": "Lembrar a palavra exata do versículo (117:2).",
@@ -354,11 +354,11 @@
         },
         {
           "id": "b",
-          "text": "Os gentios ficam de fora"
+          "text": "As nações calam o nome santo"
         },
         {
           "id": "c",
-          "text": "Só Israel pode louvar"
+          "text": "O louvor fica no pátio de Judá"
         }
       ],
       "correctOptionId": "a",
@@ -366,8 +366,8 @@
       "evidenceSpan": "louvai-o, todos os gentios",
       "feedbackCorrect": "Convite universal.",
       "feedbackWrong": {
-        "b": "Estão dentro.",
-        "c": "Todos podem."
+        "b": "Em 117:1 louvem ao Senhor, vós todas as nações; louvai-o, todos os povos.",
+        "c": "Em 117:1 o convite é a todas as nações e a todos os povos."
       },
       "hint": "Veja quem é chamado além das nações.",
       "learningObjective": "Ligar o versículo ao seu contexto (117:1).",
@@ -469,15 +469,15 @@
         },
         {
           "id": "b",
-          "text": "Só os reis"
+          "text": "Os reis das nações"
         },
         {
           "id": "c",
-          "text": "Só os sacerdotes"
+          "text": "Os sacerdotes de Arão"
         },
         {
           "id": "d",
-          "text": "Só os levitas"
+          "text": "Os levitas do templo"
         }
       ],
       "correctOptionId": "a",
@@ -485,9 +485,9 @@
       "evidenceSpan": "vós todas as nações",
       "feedbackCorrect": "Alcance total.",
       "feedbackWrong": {
-        "b": "Não só reis.",
-        "c": "Não só sacerdotes.",
-        "d": "Não só levitas."
+        "b": "Em 117:1 não é uma classe: são todas as nações.",
+        "c": "Em 117:1 o convite alcança todas as nações e todos os povos.",
+        "d": "Em 117:1 o louvor é pedido a todos os povos."
       },
       "hint": "Pense nas nações e nos gentios.",
       "learningObjective": "Escolher a leitura que o texto sustenta (117:1).",
@@ -555,11 +555,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ausência"
+          "text": "glória"
         },
         {
           "id": "b",
-          "text": "ira"
+          "text": "justiça"
         },
         {
           "id": "c",
@@ -571,8 +571,8 @@
       "evidenceSpan": "e a fidelidade do Senhor",
       "feedbackCorrect": "Lealdade eterna.",
       "feedbackWrong": {
-        "a": "Ausência inverte o sentido.",
-        "b": "Ira muda o sentido."
+        "a": "Em 117:2 o que perdura para sempre, ao lado da misericórdia, é a fidelidade.",
+        "b": "Em 117:2 a misericórdia é imensa, e a fidelidade do Senhor dura para sempre."
       },
       "hint": "Pense no par da misericórdia, o que não acaba.",
       "learningObjective": "Lembrar a palavra exata do versículo (117:2).",
@@ -603,11 +603,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Paulo ignora o salmo"
+          "text": "Paulo reserva o salmo a Israel"
         },
         {
           "id": "b",
-          "text": "Paulo exclui os gentios"
+          "text": "Paulo apaga o nome dos gentios"
         },
         {
           "id": "c",
@@ -619,8 +619,8 @@
       "evidenceSpan": "vós todas as nações",
       "feedbackCorrect": "Paulo usa o salmo.",
       "feedbackWrong": {
-        "a": "Cita.",
-        "b": "Inclui."
+        "a": "Romanos 15:11 cita o salmo para que os gentios louvem ao Senhor.",
+        "b": "Romanos 15:11 chama os gentios a louvar, com este salmo."
       },
       "hint": "Pense na esperança dos gentios em Romanos.",
       "learningObjective": "Ligar o versículo ao seu contexto (117:1).",
@@ -719,7 +719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O louvor é só para Israel"
+          "text": "O louvor cabe à casa de Arão"
         },
         {
           "id": "b",
@@ -727,7 +727,7 @@
         },
         {
           "id": "c",
-          "text": "A misericórdia é só para alguns"
+          "text": "A misericórdia acaba na outra geração"
         },
         {
           "id": "d",
@@ -739,8 +739,8 @@
       "evidenceSpan": "Porque a sua misericórdia é imensa para conosco",
       "feedbackCorrect": "Do povo ao mundo.",
       "feedbackWrong": {
-        "a": "É para todos.",
-        "c": "É imensa.",
+        "a": "Em 117:1 todas as nações e todos os povos são chamados a louvar.",
+        "c": "Em 117:2 a misericórdia é imensa e a fidelidade perdura para sempre.",
         "d": "Têm motivo."
       },
       "hint": "Pense no \"para conosco\" e nas nações.",
@@ -809,11 +809,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ninguém"
+          "text": "longe"
         },
         {
           "id": "b",
-          "text": "poucos"
+          "text": "ninguém"
         },
         {
           "id": "c",
@@ -825,8 +825,8 @@
       "evidenceSpan": "imensa para conosco",
       "feedbackCorrect": "Amor ao povo.",
       "feedbackWrong": {
-        "a": "Ninguém inverte o sentido.",
-        "b": "Poucos muda o sentido."
+        "a": "Em 117:2 a misericórdia é imensa para conosco.",
+        "b": "Ninguém inverte o sentido."
       },
       "hint": "Lembre o povo que recebeu a misericórdia.",
       "learningObjective": "Lembrar a palavra exata do versículo (117:2).",
@@ -857,11 +857,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só Israel no céu"
+          "text": "Vestes negras diante do trono"
         },
         {
           "id": "b",
-          "text": "Ninguém diante do trono"
+          "text": "Uma língua diante do trono"
         },
         {
           "id": "c",
@@ -873,8 +873,8 @@
       "evidenceSpan": "todas as nações",
       "feedbackCorrect": "O fim cumpre o convite.",
       "feedbackWrong": {
-        "a": "Toda nação.",
-        "b": "Uma multidão."
+        "a": "Em Apocalipse 7:9 a multidão traja vestes brancas e segura palmas.",
+        "b": "Apocalipse 7:9 mostra uma multidão de todas as nações, tribos, povos e línguas."
       },
       "hint": "Pense nas vestes brancas e palmas.",
       "learningObjective": "Ligar o versículo ao seu contexto (117:1).",

@@ -247,7 +247,7 @@
         },
         {
           "id": "d",
-          "text": "Surdo apenas por doença"
+          "text": "Surdo por um mal do ouvido"
         }
       ],
       "correctOptionId": "c",
@@ -257,7 +257,7 @@
       "feedbackWrong": {
         "a": "O texto os chama de rebeldes.",
         "b": "Ainda estão diante do sinal; o exílio é anunciado.",
-        "d": "A surdez aqui é rebeldia, não só doença."
+        "d": "A surdez é rebeldia: tem ouvidos para ouvir e não ouve."
       },
       "hint": "Leia a descrição depois de \"povo\".",
       "learningObjective": "Reconhecer o povo rebelde.",
@@ -329,11 +329,11 @@
         },
         {
           "id": "b",
-          "text": "rei"
+          "text": "juiz"
         },
         {
           "id": "c",
-          "text": "muro"
+          "text": "fardo"
         }
       ],
       "correctOptionId": "a",
@@ -341,8 +341,8 @@
       "evidenceSpan": "Eu sou o vosso sinal",
       "feedbackCorrect": "A palavra-chave é \"sinal\".",
       "feedbackWrong": {
-        "b": "Não é rei: é sinal.",
-        "c": "Não é muro: é sinal."
+        "b": "Não é \"juiz\". O versículo diz \"sinal\".",
+        "c": "Os fardos são a bagagem do gesto; o que ele é para eles é o sinal."
       },
       "hint": "Note o que o profeta diz ser diante do povo.",
       "learningObjective": "Lembrar a palavra do sinal.",
@@ -368,12 +368,12 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O gesto da bagagem de emigrante é sinal de que o povo irá ao exílio."
+        "text": "Ezequiel recebe de Deus uma ordem para uma ação diante dos olhos do povo rebelde."
       },
       "options": [
         {
           "id": "a",
-          "text": "Olhos que veem bem"
+          "text": "Cativeiro que não acontece"
         },
         {
           "id": "b",
@@ -381,7 +381,7 @@
         },
         {
           "id": "c",
-          "text": "Paredes sem argamassa"
+          "text": "Olhos que veem bem"
         }
       ],
       "correctOptionId": "b",
@@ -389,8 +389,8 @@
       "evidenceSpan": "Eu sou o vosso sinal. Como eu fiz, assim também lhes será feito",
       "feedbackCorrect": "Ele é o sinal: o que fez acontecerá no exílio.",
       "feedbackWrong": {
-        "a": "O povo vê e não vê.",
-        "c": "Isso é de outra cena."
+        "a": "Como ele fez, assim lhes será feito: irão para o exílio.",
+        "c": "O povo vê e não vê."
       },
       "hint": "Compare a declaração do sinal com o tema da cena.",
       "learningObjective": "Ligar a declaração ao contexto do exílio.",
@@ -488,11 +488,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só os ouvidos importam; os olhos não"
+          "text": "Os ouvidos importam e os olhos ficam de fora"
         },
         {
           "id": "b",
-          "text": "O povo já entende tudo sem precisar de sinal"
+          "text": "O povo já entende e dispensa o sinal"
         },
         {
           "id": "c",
@@ -508,8 +508,8 @@
       "evidenceSpan": "tem olhos para ver e não vê",
       "feedbackCorrect": "Porque não veem, o sinal visível denuncia o destino.",
       "feedbackWrong": {
-        "a": "O texto fala de olhos e ouvidos juntos.",
-        "b": "São rebeldes que não veem.",
+        "a": "O texto fala de olhos e de ouvidos juntos.",
+        "b": "São rebeldes: têm olhos para ver e não veem.",
         "d": "O sinal anuncia o exílio, não o cancela."
       },
       "hint": "Una a cegueira rebelde ao sinal do profeta.",
@@ -588,11 +588,11 @@
       "options": [
         {
           "id": "a",
-          "text": "corre"
+          "text": "lê"
         },
         {
           "id": "b",
-          "text": "canta"
+          "text": "chora"
         },
         {
           "id": "c",
@@ -604,8 +604,8 @@
       "evidenceSpan": "tem olhos para ver e não vê",
       "feedbackCorrect": "A palavra que carrega a relação é \"vê\".",
       "feedbackWrong": {
-        "a": "Não é corre: o contraste é ver/não vê.",
-        "b": "Não é canta: é vê."
+        "a": "Não é \"lê\". O versículo diz \"vê\".",
+        "b": "Não é \"chora\". O versículo diz \"vê\"."
       },
       "hint": "Veja o verbo no fim do contraste dos olhos.",
       "learningObjective": "Lembrar o verbo do contraste.",
@@ -636,7 +636,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Buraco na parede"
+          "text": "Rebeldes que já ouvem"
         },
         {
           "id": "b",
@@ -652,7 +652,7 @@
       "evidenceSpan": "tem ouvidos para ouvir e não ouve",
       "feedbackCorrect": "Nos dois, o povo ouve/vê sem compreender de verdade.",
       "feedbackWrong": {
-        "a": "O buraco é só o gesto desta cena.",
+        "a": "Eles têm ouvidos e não ouvem; o elo é ouvir e não entender.",
         "c": "A bagagem não é o elo com Isaías 6."
       },
       "hint": "Compare a cegueira e a surdez nos dois textos.",
@@ -751,15 +751,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o príncipe é sinal; o povo não"
-        },
-        {
-          "id": "b",
           "text": "O sinal garante paz em Jerusalém"
         },
         {
+          "id": "b",
+          "text": "O príncipe é o sinal e o povo fica de fora"
+        },
+        {
           "id": "c",
-          "text": "A bagagem é só mudança de casa sem juízo"
+          "text": "A bagagem anuncia uma mudança de casa"
         },
         {
           "id": "d",
@@ -771,9 +771,9 @@
       "evidenceSpan": "Como eu fiz, assim também lhes será feito; irão para o exílio",
       "feedbackCorrect": "O sinal une o gesto ao destino do exílio.",
       "feedbackWrong": {
-        "a": "A sentença atinge o príncipe e toda a casa.",
-        "b": "O destino é o cativeiro.",
-        "c": "É sinal de juízo, não mudança comum."
+        "a": "O destino é o cativeiro.",
+        "b": "A sentença atinge o príncipe e toda a casa de Israel.",
+        "c": "É sinal de cativeiro, não uma mudança comum."
       },
       "hint": "Una o sinal ao destino do exílio.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -851,7 +851,7 @@
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "campo"
         },
         {
           "id": "b",
@@ -859,7 +859,7 @@
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "deserto"
         }
       ],
       "correctOptionId": "b",
@@ -867,8 +867,8 @@
       "evidenceSpan": "irão para o exílio, para o cativeiro",
       "feedbackCorrect": "O termo do destino é \"exílio\".",
       "feedbackWrong": {
-        "a": "Não é templo: é exílio.",
-        "c": "Não é trono: é exílio."
+        "a": "Não é \"campo\". O versículo diz \"exílio\".",
+        "c": "O destino deles é o exílio, para o cativeiro."
       },
       "hint": "Veja o destino depois de \"irão para o\".",
       "learningObjective": "Lembrar o termo do destino.",
@@ -898,7 +898,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nuvem no átrio"
+          "text": "Cativeiro que ele evita"
         },
         {
           "id": "b",
@@ -914,7 +914,7 @@
       "evidenceSpan": "Eu sou o vosso sinal",
       "feedbackCorrect": "Nos dois, um gesto do profeta anuncia o juízo sobre o povo.",
       "feedbackWrong": {
-        "a": "A nuvem é de outra cena.",
+        "a": "Eles irão ao cativeiro; o sinal não evita o juízo.",
         "c": "O povo não vê bem."
       },
       "hint": "Compare o uso do sinal/gesto profético.",

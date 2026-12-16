@@ -170,14 +170,14 @@
       "verseRef": "Ezequiel 21:9",
       "options": [
         { "id": "a", "text": "polida" },
-        { "id": "b", "text": "quebrada" },
+        { "id": "b", "text": "pesada" },
         { "id": "c", "text": "escondida" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "está afiada e polida",
       "feedbackCorrect": "O segundo adjetivo é polida.",
       "feedbackWrong": {
-        "b": "Não está quebrada: está polida.",
+        "b": "Não é \"pesada\". O versículo diz \"polida\".",
         "c": "Não está escondida: está polida."
       },
       "hint": "Veja o adjetivo depois de \"afiada e\".",
@@ -192,7 +192,7 @@
       "passageA": { "ref": "Ezequiel 21:9" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Senhor volta o juízo a Jerusalém: a espada sai afiada para matar."
+        "text": "Ezequiel recebe uma mensagem sobre o que virá contra Jerusalém e os amonitas."
       },
       "options": [
         { "id": "a", "text": "Espada afiada" },
@@ -292,15 +292,15 @@
       "verseRef": "Ezequiel 21:6",
       "options": [
         { "id": "a", "text": "quebrantado" },
-        { "id": "b", "text": "alegre" },
-        { "id": "c", "text": "rico" }
+        { "id": "b", "text": "endurecido" },
+        { "id": "c", "text": "inteiro" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Tu, porém, ó filho do homem, suspira",
       "feedbackCorrect": "A palavra é quebrantado.",
       "feedbackWrong": {
-        "b": "O coração da ordem não é alegre.",
-        "c": "O versículo não chama esse coração de rico."
+        "b": "Não é \"endurecido\". O versículo diz \"quebrantado\".",
+        "c": "O coração da ordem está quebrantado, com amargura."
       },
       "hint": "Repare no estado do coração na ordem dada à vista deles.",
       "learningObjective": "Lembrar a ação do profeta.",
@@ -315,15 +315,15 @@
       "passageB": { "ref": "Jeremias 25:29" },
       "options": [
         { "id": "a", "text": "Juízo começa na cidade" },
-        { "id": "b", "text": "Espada só contra o Egito" },
-        { "id": "c", "text": "Suspiro sem novas" }
+        { "id": "b", "text": "Espada voltada contra o Egito" },
+        { "id": "c", "text": "Suspiro que celebra a espada" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Eis que estou contra você; retirarei minha espada da bainha",
       "feedbackCorrect": "Nos dois, o juízo atinge a cidade do povo de Deus.",
       "feedbackWrong": {
-        "b": "Aqui a espada é contra a terra de Israel.",
-        "c": "O suspiro é por causa das novas que vêm."
+        "b": "A espada sai contra a terra de Israel, não contra o Egito.",
+        "c": "O suspiro é de amargura; o elo é o juízo que começa na cidade."
       },
       "hint": "Compare o alvo do juízo.",
       "learningObjective": "Relacionar o juízo de Ezequiel ao de Jeremias.",
@@ -370,7 +370,7 @@
       "verseRef": "Ezequiel 21:3",
       "options": [
         { "id": "a", "text": "O juízo atinge a terra; o profeta suspira" },
-        { "id": "b", "text": "A espada poupa Jerusalém e só ameaça" },
+        { "id": "b", "text": "A espada poupa Jerusalém e fica na ameaça" },
         { "id": "c", "text": "O justo fica intacto enquanto o ímpio cai" },
         { "id": "d", "text": "O Senhor recolhe a espada antes de agir" }
       ],
@@ -378,7 +378,7 @@
       "evidenceSpan": "retirarei minha espada da bainha e eliminarei do meio de você tanto o justo quanto o ímpio",
       "feedbackCorrect": "Espada contra a terra; o profeta suspira à vista deles.",
       "feedbackWrong": {
-        "b": "O rosto e a espada vão contra Jerusalém.",
+        "b": "A espada não fica na ameaça: sai da bainha contra Jerusalém.",
         "c": "Justo e ímpio são eliminados.",
         "d": "Ele diz jamais a recolherei."
       },
@@ -434,15 +434,15 @@
       "passageB": { "ref": "Deuteronômio 32:41" },
       "options": [
         { "id": "a", "text": "Espada reluzente do Senhor" },
-        { "id": "b", "text": "Suspiro do profeta" },
-        { "id": "c", "text": "Cetro de madeira" }
+        { "id": "b", "text": "Cetro que segura a espada" },
+        { "id": "c", "text": "Alegria que cancela o corte" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "pronta para reluzir como um relâmpago",
       "feedbackCorrect": "Nos dois, a espada do Senhor brilha para o juízo.",
       "feedbackWrong": {
-        "b": "O suspiro é de Ezequiel; o elo é a espada.",
-        "c": "O cetro não é o elo com Deuteronômio 32."
+        "b": "O cetro despreza outra madeira; o elo é a espada que reluz.",
+        "c": "O alegremo-nos não cancela a matança; a espada está afiada para ela."
       },
       "hint": "Compare o brilho da espada.",
       "learningObjective": "Ligar a espada afiada à canção de Moisés.",

@@ -235,12 +235,12 @@
       },
       "options": [
         { "id": "a", "text": "Prioridade só no próprio lar" },
-        { "id": "b", "text": "Festa no templo restaurado" },
+        { "id": "b", "text": "Culto no templo já pronto" },
         { "id": "c", "text": "Viagem de volta ao exílio" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto fala de ruínas, não de festa no templo.",
+        "b": "A Casa permanece em ruínas, enquanto cada um corre para a sua.",
         "c": "O texto não fala de volta ao exílio."
       }
     },
@@ -291,13 +291,13 @@
       "options": [
         { "id": "a", "text": "O conforto próprio avança e a Casa fica em ruínas" },
         { "id": "b", "text": "O povo e o templo prosperam juntos" },
-        { "id": "c", "text": "Só o templo tem madeira; as casas não" },
+        { "id": "c", "text": "O templo tem a madeira e as casas ficam nuas" },
         { "id": "d", "text": "O Senhor elogia o luxo das casas do povo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O texto mostra contraste, não prosperidade conjunta.",
-        "c": "O Senhor manda trazer madeira para a Casa, não para as casas.",
+        "c": "1:4 contrapõe casas apaineladas à Casa em ruínas.",
         "d": "O Senhor confronta, não elogia o luxo."
       }
     },
@@ -354,12 +354,12 @@
       "passageB": { "ref": "Mateus 6:33" },
       "options": [
         { "id": "a", "text": "Buscar primeiro o de Deus" },
-        { "id": "b", "text": "Acumular madeira e ouro" },
+        { "id": "b", "text": "Acumular madeira em casa" },
         { "id": "c", "text": "Adiar toda decisão de fé" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Nenhum dos textos ensina acumular madeira e ouro como prioridade.",
+        "b": "Ageu manda trazer madeira para a Casa; Mateus põe o reino em primeiro lugar.",
         "c": "Os textos chamam a agir com a prioridade certa, não a adiar."
       }
     },
@@ -411,13 +411,13 @@
         { "id": "a", "text": "A escassez denuncia o abandono da Casa do Senhor" },
         { "id": "b", "text": "A escassez prova que o Senhor rejeitou Israel para sempre" },
         { "id": "c", "text": "A escassez não tem relação com as escolhas do povo" },
-        { "id": "d", "text": "A escassez vem só de inimigos externos" }
+        { "id": "d", "text": "A escassez vem de inimigos externos" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O Senhor chama a construir e se agradar da Casa, não anuncia rejeição final.",
         "c": "O texto liga a falta às prioridades do povo.",
-        "d": "O texto aponta a casa em ruínas e os céus fechados, não só inimigos."
+        "d": "O texto aponta a Casa em ruínas e os céus fechados."
       }
     },
     {
@@ -449,14 +449,14 @@
       "learningObjective": "Lembrar o termo que carrega o sentido do abandono.",
       "evidence": ["Ageu 1:9"],
       "options": [
-        { "id": "a", "text": "festa" },
+        { "id": "a", "text": "cinzas" },
         { "id": "b", "text": "ruínas" },
-        { "id": "c", "text": "paz" }
+        { "id": "c", "text": "chamas" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Festa\" não descreve a Casa em 1:9.",
-        "c": "\"Paz\" não descreve a Casa em 1:9."
+        "a": "A Casa permanece em ruínas, não em cinzas.",
+        "c": "A Casa permanece em ruínas, não em chamas."
       }
     },
     {

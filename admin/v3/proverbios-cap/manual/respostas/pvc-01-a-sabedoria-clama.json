@@ -263,7 +263,7 @@
    "options": [
     {
      "id": "a",
-     "text": "ansioso"
+     "text": "afastado"
     },
     {
      "id": "b",
@@ -278,7 +278,7 @@
    "evidenceSpan": "habitará seguro",
    "feedbackCorrect": "Quem ouve habitará seguro, tranquilo e sem temor do mal.",
    "feedbackWrong": {
-    "a": "O texto fala de segurança, não de ansiedade.",
+    "a": "Não é \"afastado\". O versículo diz \"seguro\".",
     "c": "Não diz sozinho; diz seguro e tranquilo."
    },
    "hint": "Palavra que descreve como ele habitará.",
@@ -298,12 +298,12 @@
    },
    "passageB": {
     "ref": "Contexto",
-    "text": "A sabedoria não fica escondida: chama em público."
+    "text": "A sabedoria é apresentada como uma mulher que fala, no início de Provérbios."
    },
    "options": [
     {
      "id": "a",
-     "text": "Sabedoria só em segredo"
+     "text": "Os ingênuos é que clamam"
     },
     {
      "id": "b",
@@ -311,15 +311,15 @@
     },
     {
      "id": "c",
-     "text": "Silêncio nas praças"
+     "text": "Ela se cala nas portas"
     }
    ],
    "correctOptionId": "b",
    "evidenceSpan": "clama em alta voz nas ruas",
    "feedbackCorrect": "Clamar nas ruas liga o texto ao chamado público e aberto.",
    "feedbackWrong": {
-    "a": "O texto a põe nas ruas, não no segredo.",
-    "c": "Ela levanta a voz; não há silêncio."
+    "a": "1:20 diz que a sabedoria clama; os ingênuos são os interpelados.",
+    "c": "1:21 diz que ela clama às entradas das portas da cidade."
    },
    "hint": "Pense no lugar onde ela fala.",
    "learningObjective": "Ligar o versículo ao chamado público da cena.",
@@ -392,7 +392,7 @@
     },
     {
      "id": "c",
-     "text": "Diz que o fruto vem sem ligação com as obras"
+     "text": "Diz que o fruto vem do conselho dela"
     },
     {
      "id": "d",
@@ -404,7 +404,7 @@
    "feedbackCorrect": "A colheita fecha o arco: rejeitar o conselho leva a fartar-se dos próprios conselhos.",
    "feedbackWrong": {
     "b": "1:28 já mostrou que o clamor tardio não encontra resposta.",
-    "c": "O texto liga o fruto às obras deles.",
+    "c": "1:31 liga o fruto às obras e aos conselhos deles.",
     "d": "Quem colhe são eles, não a sabedoria."
    },
    "hint": "Leia o que eles colhem e de onde vem.",
@@ -465,7 +465,7 @@
     },
     {
      "id": "c",
-     "text": "fugirão"
+     "text": "semearão"
     }
    ],
    "correctOptionId": "a",
@@ -473,7 +473,7 @@
    "feedbackCorrect": "\"Colherão\" carrega o resultado: o fruto das obras volta sobre eles.",
    "feedbackWrong": {
     "b": "Pedir tarde aparece em 1:28; aqui o verbo é de colheita.",
-    "c": "Não há fuga; há colheita do próprio caminho."
+    "c": "Não é \"semearão\". O versículo diz \"colherão\"."
    },
    "hint": "É o verbo ligado a \"fruto\".",
    "learningObjective": "Lembrar o verbo que marca o resultado.",
@@ -499,19 +499,19 @@
     },
     {
      "id": "b",
-     "text": "Riqueza sem esforço"
+     "text": "Casa fundada na areia"
     },
     {
      "id": "c",
-     "text": "Silêncio sem resposta"
+     "text": "Zombaria que protege a casa"
     }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "o que me ouvir habitará seguro",
    "feedbackCorrect": "Nos dois textos, ouvir de verdade leva a segurança.",
    "feedbackWrong": {
-    "b": "Nenhum dos dois promete riqueza fácil.",
-    "c": "Aqui há quem ouve e habita seguro."
+    "b": "Mateus 7:24 compara quem ouve e pratica à casa na rocha.",
+    "c": "1:33 guarda quem ouve; a zombaria da desgraça não protege."
    },
    "hint": "Compare o que acontece com quem ouve.",
    "learningObjective": "Cruzar o ouvir seguro em Provérbios e em Mateus.",
@@ -585,11 +585,11 @@
     },
     {
      "id": "c",
-     "text": "O fruto amargo vem sem relação com as obras"
+     "text": "O fruto amargo nasce do conselho dela"
     },
     {
      "id": "d",
-     "text": "Só os escarnecedores ouvem e ficam seguros"
+     "text": "Os ingênuos rejeitam o chamado e ficam seguros"
     }
    ],
    "correctOptionId": "a",
@@ -597,8 +597,8 @@
    "feedbackCorrect": "Recusa do conhecimento e do temor desemboca na colheita das próprias obras.",
    "feedbackWrong": {
     "b": "1:28 diz que ela não responderá.",
-    "c": "1:31 liga o fruto às obras deles.",
-    "d": "Quem fica seguro é quem ouve, não o escarnecedor."
+    "c": "1:31 liga o fruto às obras deles, não ao conselho dela.",
+    "d": "1:32 diz que a complacência dos ingênuos os mata."
    },
    "hint": "Una o que eles não escolheram ao que colhem.",
    "learningObjective": "Escolher a leitura que o texto sustenta sobre a rejeição.",
@@ -695,19 +695,19 @@
     },
     {
      "id": "b",
-     "text": "Riqueza sem temor"
+     "text": "A recusa inicia o saber"
     },
     {
      "id": "c",
-     "text": "Silêncio sem escolha"
+     "text": "Escárnio inicia o saber"
     }
    ],
    "correctOptionId": "a",
    "evidenceSpan": "temor do Senhor",
    "feedbackCorrect": "Quem não opta pelo temor rejeita o início da sabedoria.",
    "feedbackWrong": {
-    "b": "Os dois textos falam de temor, não de riqueza.",
-    "c": "Há escolha clara: optar ou não pelo temor."
+    "b": "1:29 e 9:10 põem o temor do Senhor no início da sabedoria.",
+    "c": "O início é o temor do Senhor, não o escárnio."
    },
    "hint": "Compare o papel do temor do Senhor.",
    "learningObjective": "Ligar a rejeição do temor ao início da sabedoria.",

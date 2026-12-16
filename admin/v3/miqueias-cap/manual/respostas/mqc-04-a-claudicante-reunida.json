@@ -183,13 +183,13 @@
       "options": [
         { "id": "a", "text": "Será libertada pelo Senhor" },
         { "id": "b", "text": "Ficará cativa para sempre" },
-        { "id": "c", "text": "Reinará sem nenhuma dor" },
+        { "id": "c", "text": "Reinará já, ainda na cidade" },
         { "id": "d", "text": "Esquecerá o monte Sião" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O texto promete libertação ali.",
-        "c": "Antes há dor e saída da cidade.",
+        "c": "Antes há dor e saída da cidade; a libertação vem em Babilônia.",
         "d": "A promessa é de remissão, não de esquecimento."
       }
     },
@@ -226,12 +226,12 @@
       "options": [
         { "id": "a", "text": "restante" },
         { "id": "b", "text": "exército" },
-        { "id": "c", "text": "mercado" }
+        { "id": "c", "text": "cativo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "\"Exército\" não é a palavra de 4:7.",
-        "c": "\"Mercado\" não aparece em 4:7."
+        "c": "4:7 faz um restante, não um cativo."
       }
     },
     {
@@ -247,7 +247,7 @@
       "passageA": { "ref": "Miqueias 4:7" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Senhor reúne a que coxeia e promete reinado eterno em Sião."
+        "text": "Miqueias fala de um tempo futuro para o monte da casa do Senhor."
       },
       "options": [
         { "id": "a", "text": "Reinado do Senhor em Sião" },
@@ -352,12 +352,12 @@
       "options": [
         { "id": "a", "text": "Logo" },
         { "id": "b", "text": "Mas" },
-        { "id": "c", "text": "Nunca" }
+        { "id": "c", "text": "Quando" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Logo\" não abre 4:12.",
-        "c": "\"Nunca\" não é a primeira palavra."
+        "c": "Quando não abre 4:12; o contraste começa com Mas."
       }
     },
     {
@@ -374,13 +374,13 @@
       "passageB": { "ref": "Sofonias 3:19" },
       "options": [
         { "id": "a", "text": "Senhor reúne a claudicante" },
-        { "id": "b", "text": "Abandono sem restauração" },
-        { "id": "c", "text": "Nações sem nenhum plano" }
+        { "id": "b", "text": "A que coxeia fica dispersa" },
+        { "id": "c", "text": "As nações definem o plano" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos mostram reunião, não abandono final.",
-        "c": "O foco é a ação do Senhor, não a ausência de plano."
+        "b": "Não é \"A que coxeia fica dispersa\". O versículo diz \"Senhor reúne a claudicante\".",
+        "c": "Quem reúne a claudicante é o Senhor, não as nações."
       }
     },
     {

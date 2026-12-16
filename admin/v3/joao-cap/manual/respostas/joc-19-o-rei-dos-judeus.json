@@ -152,15 +152,15 @@
       "verseRef": "João 19:18",
       "options": [
         { "id": "a", "text": "Jesus fica no meio de outros dois" },
-        { "id": "b", "text": "Jesus é crucificado sem ninguém ao lado" },
-        { "id": "c", "text": "Só os dois companheiros são crucificados" },
+        { "id": "b", "text": "Jesus é crucificado com o lugar vazio" },
+        { "id": "c", "text": "Os dois companheiros é que são crucificados" },
         { "id": "d", "text": "Jesus escreve o título e parte" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "e Jesus no meio",
       "feedbackCorrect": "O texto põe Jesus no meio, com um crucificado de cada lado.",
       "feedbackWrong": {
-        "b": "Havia outros dois, um de cada lado. Jesus não estava só.",
+        "b": "Havia outros dois, um de cada lado. Jesus não estava isolado.",
         "c": "Os dois foram crucificados com ele, e Jesus ficou no meio.",
         "d": "Quem escreve o título é Pilatos, em outro versículo."
       },
@@ -398,7 +398,7 @@
       "verseRef": "João 19:21–22",
       "options": [
         { "id": "a", "text": "O título fica e apresenta Jesus como rei" },
-        { "id": "b", "text": "O título é só zombaria que nega o rei" },
+        { "id": "b", "text": "O título é zombaria que nega o rei" },
         { "id": "c", "text": "Os sacerdotes concordam com o título escrito" },
         { "id": "d", "text": "Pilatos altera o título depois do pedido" }
       ],
@@ -441,14 +441,14 @@
       "verseRef": "João 19:19",
       "options": [
         { "id": "a", "text": "título" },
-        { "id": "b", "text": "nome" },
+        { "id": "b", "text": "decreto" },
         { "id": "c", "text": "aviso" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "escreveu um título",
       "feedbackCorrect": "Título é o nome do escrito que Pilatos põe no cimo da cruz.",
       "feedbackWrong": {
-        "b": "O texto não chama o escrito de nome. A palavra usada é título.",
+        "b": "Não é \"decreto\". O versículo diz \"título\".",
         "c": "Não é um aviso solto. Pilatos escreveu um título."
       },
       "hint": "É o substantivo que vem depois de escreveu um.",

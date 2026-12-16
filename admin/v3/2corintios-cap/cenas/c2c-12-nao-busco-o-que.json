@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pai"
+          "text": "irmão"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "irmão"
+          "text": "credor"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "não serei um fardo",
       "feedbackCorrect": "Ele não será um fardo na terceira visita.",
       "feedbackWrong": {
-        "a": "A imagem do pai vem depois; aqui ele nega ser fardo.",
-        "c": "O texto diz fardo."
+        "a": "O texto diz fardo.",
+        "c": "Ele diz que não será um fardo, não um credor."
       },
       "hint": "Veja o que ele nega ser ao chegar.",
       "learningObjective": "Lembrar que Paulo não será fardo.",
@@ -378,7 +378,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Paulo teme achar pecado sem arrependimento na visita."
+        "text": "Paulo se prepara para a sua terceira visita a Corinto."
       },
       "options": [
         {
@@ -506,7 +506,7 @@
         },
         {
           "id": "c",
-          "text": "A fala serve só para se justificar diante deles"
+          "text": "A fala existe para se justificar diante deles"
         },
         {
           "id": "d",
@@ -519,7 +519,7 @@
       "feedbackCorrect": "Buscar pessoas e falar para edificação andam juntos.",
       "feedbackWrong": {
         "b": "12:15 mostra o gasto pelas almas.",
-        "c": "Ele pergunta se ainda pensam que se justifica diante deles.",
+        "c": "Ele nega que ainda esteja se justificando; fala para edificar.",
         "d": "12:14 nega buscar os bens."
       },
       "hint": "Ligue edificação e almas.",
@@ -642,7 +642,7 @@
         },
         {
           "id": "b",
-          "text": "Amar só quando amado"
+          "text": "Amar quando for amado de volta"
         },
         {
           "id": "c",
@@ -655,7 +655,7 @@
       "feedbackCorrect": "Nos dois textos, Paulo oferece mais que palavras: a própria vida.",
       "feedbackWrong": {
         "a": "Ele se gasta e se deixa gastar.",
-        "b": "12:15 prevê ser menos amado."
+        "b": "Ele se gasta pelas almas ainda que seja menos amado."
       },
       "hint": "Compare gastar-se e oferecer a vida.",
       "learningObjective": "Relacionar o gasto pelas almas em Paulo.",
@@ -846,11 +846,11 @@
       "options": [
         {
           "id": "a",
-          "text": "bens"
+          "text": "juntos"
         },
         {
           "id": "b",
-          "text": "títulos"
+          "text": "separados"
         },
         {
           "id": "c",
@@ -862,8 +862,8 @@
       "evidenceSpan": "mas a vocês mesmos",
       "feedbackCorrect": "O termo que carrega o alvo é \"mesmos\": as pessoas.",
       "feedbackWrong": {
-        "a": "Ele nega buscar os bens.",
-        "b": "O texto não fala de títulos."
+        "a": "Ele busca a vocês mesmos, não a vocês juntos no lugar disso.",
+        "b": "Não é \"separados\". O versículo diz \"mesmos\"."
       },
       "hint": "Complete \"a vocês ___\" no contraste.",
       "learningObjective": "Lembrar o alvo pessoal da busca.",
@@ -902,7 +902,7 @@
         },
         {
           "id": "c",
-          "text": "Buscar só o próprio lucro"
+          "text": "Buscar o lucro da visita"
         }
       ],
       "correctOptionId": "b",
@@ -911,7 +911,7 @@
       "feedbackCorrect": "Nos dois textos, o olhar sai de si e cuida do outro.",
       "feedbackWrong": {
         "a": "O alvo são as pessoas.",
-        "c": "Paulo recusa buscar os bens."
+        "c": "Ele não busca os bens deles, mas a eles mesmos."
       },
       "hint": "Compare cuidado com o outro.",
       "learningObjective": "Ligar a imagem dos pais ao cuidado mútuo.",

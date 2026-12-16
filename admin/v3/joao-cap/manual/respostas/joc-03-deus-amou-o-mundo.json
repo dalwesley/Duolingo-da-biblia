@@ -225,19 +225,19 @@
       "passageA": { "ref": "João 3:14" },
       "passageB": {
         "ref": "Contexto",
-        "text": "No deserto, Moisés levantou uma serpente, e quem olhava para ela vivia."
+        "text": "À noite, em Jerusalém, Jesus conversa com Nicodemos, líder dos judeus."
       },
       "options": [
-        { "id": "a", "text": "Condenação do mundo" },
+        { "id": "a", "text": "Moisés foi erguido no deserto" },
         { "id": "b", "text": "Serpente levantada no deserto" },
-        { "id": "c", "text": "Obras feitas em Deus" }
+        { "id": "c", "text": "Olhar a serpente traz a morte" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Moisés levantou a serpente no deserto",
       "feedbackCorrect": "Jesus retoma a serpente que Moisés levantou no deserto.",
       "feedbackWrong": {
-        "a": "A condenação do mundo entra depois; aqui o elo é a serpente.",
-        "c": "Obras em Deus fecham o trecho; o versículo fala da serpente."
+        "a": "Quem é levantado no deserto é a serpente, não Moisés.",
+        "c": "Quem olhava a serpente vivia; o versículo não anuncia morte."
       },
       "hint": "Lembre o episódio do deserto citado no contexto.",
       "learningObjective": "Ligar João 3:14 ao episódio da serpente no deserto.",
@@ -352,14 +352,14 @@
       "passageB": { "ref": "Números 21:8–9" },
       "options": [
         { "id": "a", "text": "Olhar e viver" },
-        { "id": "b", "text": "Condenação sem escape" },
+        { "id": "b", "text": "Morte a quem olha a haste" },
         { "id": "c", "text": "Obras ocultas nas trevas" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "levantou a serpente no deserto",
       "feedbackCorrect": "Números mostra vida para quem olha; Jesus parte dessa cena.",
       "feedbackWrong": {
-        "b": "A condenação não é o elo; quem olhava a serpente vivia.",
+        "b": "Quem olhava a serpente vivia; o elo não é a morte de quem olha.",
         "c": "Obras ocultas são o fim de João 3, não o elo com Números."
       },
       "hint": "Veja o desfecho de quem se voltava à serpente.",
@@ -411,7 +411,7 @@
         { "id": "a", "text": "O amor entrega o Filho para salvar o mundo" },
         { "id": "b", "text": "O Filho é enviado para condenar o mundo" },
         { "id": "c", "text": "Amar o mundo torna crer desnecessário" },
-        { "id": "d", "text": "A vida chega sem o Filho que Deus deu" }
+        { "id": "d", "text": "A vida chega com o mundo já salvo por si" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "deu o seu Filho unigênito",
@@ -419,7 +419,7 @@
       "feedbackWrong": {
         "b": "João 3:17 nega a condenação como finalidade do envio.",
         "c": "O amor tem alvo claro: todo aquele que crê no Filho.",
-        "d": "A vida está ligada ao Filho dado, não a um mundo sem esse dom."
+        "d": "A vida está ligada ao Filho dado, não a um mundo que se salva sozinho."
       },
       "hint": "Junte o gesto do amor com o fim declarado do envio.",
       "learningObjective": "Escolher a leitura que une amor, dom do Filho e salvação.",
@@ -475,7 +475,7 @@
       "passageB": { "ref": "1 João 4:9" },
       "options": [
         { "id": "a", "text": "Serpente que sara o povo" },
-        { "id": "b", "text": "Juízo só no futuro" },
+        { "id": "b", "text": "Juízo adiado ao fim" },
         { "id": "c", "text": "Amor entrega o Filho" }
       ],
       "correctOptionId": "c",

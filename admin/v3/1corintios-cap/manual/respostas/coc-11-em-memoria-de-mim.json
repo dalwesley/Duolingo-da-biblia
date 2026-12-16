@@ -172,17 +172,17 @@
       "question": "Segundo 1 Coríntios 11:26, o que se anuncia ao comer e beber?",
       "verseRef": "1 Coríntios 11:26",
       "options": [
-        { "id": "a", "text": "A riqueza da igreja em Corinto" },
+        { "id": "a", "text": "A vida do Senhor, e não a morte" },
         { "id": "b", "text": "A morte do Senhor, até que Ele venha" },
-        { "id": "c", "text": "A vitória política de Israel" },
+        { "id": "c", "text": "A volta do Senhor já cumprida" },
         { "id": "d", "text": "O fim imediato de toda tentação" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "anunciam a morte do Senhor, até que Ele venha",
       "feedbackCorrect": "A ceia anuncia a morte do Senhor e aponta para a vinda dele.",
       "feedbackWrong": {
-        "a": "O anúncio é a morte do Senhor, não a riqueza local.",
-        "c": "Não há vitória política no versículo.",
+        "a": "O que se anuncia é a morte do Senhor, até que Ele venha.",
+        "c": "O horizonte é até que Ele venha, não uma volta já cumprida.",
         "d": "O horizonte é \"até que Ele venha\", não o fim imediato da tentação."
       },
       "hint": "Leia o verbo \"anunciam\" e o objeto.",
@@ -238,19 +238,19 @@
       "passageA": { "ref": "1 Coríntios 11:25" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O cálice aponta para a nova aliança no sangue de Jesus."
+        "text": "Paulo recorda aos coríntios o que Jesus fez na noite em que foi traído."
       },
       "options": [
         { "id": "a", "text": "Nova aliança no sangue" },
-        { "id": "b", "text": "Cálice sem aliança" },
-        { "id": "c", "text": "Só memória humana" }
+        { "id": "b", "text": "Cálice de outra aliança" },
+        { "id": "c", "text": "Lembrança desligada do sangue" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
       "feedbackCorrect": "Jesus liga o cálice à nova aliança no seu sangue.",
       "feedbackWrong": {
-        "b": "O texto define o cálice como nova aliança.",
-        "c": "Há memória, mas selada na aliança do sangue."
+        "b": "O texto define o cálice como a nova aliança no sangue.",
+        "c": "A memória está selada na aliança do sangue."
       },
       "hint": "Veja como Jesus nomeia o cálice.",
       "learningObjective": "Ligar o cálice à nova aliança.",
@@ -300,15 +300,15 @@
       "options": [
         { "id": "a", "text": "Anunciar a morte pede exame e discernir" },
         { "id": "b", "text": "O anúncio dispensa qualquer exame pessoal" },
-        { "id": "c", "text": "Só líderes precisam discernir o corpo" },
-        { "id": "d", "text": "Juízo só cai sobre quem nunca comeu" }
+        { "id": "c", "text": "O exame fica com quem preside a mesa" },
+        { "id": "d", "text": "O juízo alcança quem se abstém da mesa" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Examine-se, pois, o homem a si mesmo",
       "feedbackCorrect": "Anunciar a morte do Senhor pede exame de si e discernimento do corpo.",
       "feedbackWrong": {
         "b": "11:28 manda examinar-se antes de comer.",
-        "c": "O aviso é a \"todo aquele\" e \"o homem\".",
+        "c": "O aviso é ao homem que come e bebe.",
         "d": "Quem come indignamente come juízo para si."
       },
       "hint": "Ligue anúncio, exame e juízo.",
@@ -366,7 +366,7 @@
       "options": [
         { "id": "a", "text": "Instituição da ceia" },
         { "id": "b", "text": "Ceia inventada depois" },
-        { "id": "c", "text": "Cálice sem sangue" }
+        { "id": "c", "text": "Cálice separado do sangue" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Este cálice é a nova aliança no meu sangue",
@@ -422,17 +422,17 @@
       "verseRef": "1 Coríntios 11:26",
       "options": [
         { "id": "a", "text": "Anuncia a morte do Senhor e pede exame de si" },
-        { "id": "b", "text": "É só refeição social sem anúncio" },
+        { "id": "b", "text": "A ceia é refeição que não anuncia nada" },
         { "id": "c", "text": "Participação automática é sempre segura" },
-        { "id": "d", "text": "Paulo inventou a ceia sem o Senhor" }
+        { "id": "d", "text": "Paulo criou a ceia e a entregou à igreja" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "anunciam a morte do Senhor, até que Ele venha",
       "feedbackCorrect": "Recebida do Senhor, a ceia anuncia a cruz e exige examinar-se.",
       "feedbackWrong": {
-        "b": "11:26 fala em anunciar a morte do Senhor.",
+        "b": "O texto diz que, ao comer e beber, anunciam a morte do Senhor.",
         "c": "11:27–29 avisam sobre responsabilidade e juízo.",
-        "d": "11:23: recebi do Senhor o que também lhes entreguei."
+        "d": "Ele diz: recebi do Senhor o que também vos entreguei."
       },
       "hint": "Compare cada opção com 11:23, 26 e 28.",
       "learningObjective": "Escolher a interpretação sustentável.",
@@ -466,14 +466,14 @@
       "options": [
         { "id": "a", "text": "antiga" },
         { "id": "b", "text": "nova" },
-        { "id": "c", "text": "fraca" }
+        { "id": "c", "text": "secreta" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a nova aliança no meu sangue",
       "feedbackCorrect": "O cálice é a nova aliança no sangue de Cristo.",
       "feedbackWrong": {
         "a": "O texto diz nova aliança, não antiga.",
-        "c": "Não há \"fraca\"; há \"nova\"."
+        "c": "A aliança no sangue é nova, não secreta."
       },
       "hint": "É o adjetivo diante de \"aliança\".",
       "learningObjective": "Lembrar o termo teológico da cena.",
@@ -488,14 +488,14 @@
       "passageB": { "ref": "Hebreus 9:15" },
       "options": [
         { "id": "a", "text": "Nova aliança em Cristo" },
-        { "id": "b", "text": "Aliança sem mediador" },
-        { "id": "c", "text": "Sangue sem promessa" }
+        { "id": "b", "text": "Aliança com outro mediador" },
+        { "id": "c", "text": "Sangue de gesto vazio" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a nova aliança no meu sangue",
       "feedbackCorrect": "O cálice anuncia o que Hebreus explica: Cristo mediador da nova aliança.",
       "feedbackWrong": {
-        "b": "Hebreus fala de mediador; o cálice aponta para o sangue dele.",
+        "b": "Hebreus aponta o mediador; o cálice é o sangue dele.",
         "c": "Há aliança e sangue nos dois textos."
       },
       "hint": "Compare \"nova aliança\" nos dois trechos.",

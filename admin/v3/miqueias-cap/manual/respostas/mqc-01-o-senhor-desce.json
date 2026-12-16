@@ -247,16 +247,16 @@
       "passageA": { "ref": "Miqueias 1:5" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O pecado de Samaria e de Judá provoca a descida do Senhor em juízo."
+        "text": "Miqueias, da cidade de Moresete, profetiza contra Samaria e Jerusalém."
       },
       "options": [
         { "id": "a", "text": "Juízo por causa do pecado" },
-        { "id": "b", "text": "Vitória sem nenhum juízo" },
+        { "id": "b", "text": "Vitória no lugar do juízo" },
         { "id": "c", "text": "Templo abandonado para sempre" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto liga juízo à transgressão, não vitória sem juízo.",
+        "b": "O texto liga o juízo à transgressão, não troca o juízo por vitória.",
         "c": "O Senhor ainda age desde o santo templo."
       }
     },
@@ -309,13 +309,13 @@
       "options": [
         { "id": "a", "text": "A transgressão leva Samaria ao juízo do Senhor" },
         { "id": "b", "text": "Samaria é poupada apesar da transgressão" },
-        { "id": "c", "text": "Só Judá sofre; Samaria fica intacta" },
+        { "id": "c", "text": "Judá sofre o juízo; Samaria fica intacta" },
         { "id": "d", "text": "O pecado não tem nenhuma consequência no texto" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "1:6 anuncia montão de pedras, não isenção.",
-        "c": "1:5–6 trata primeiro de Samaria.",
+        "c": "1:6 faz de Samaria um montão de pedras.",
         "d": "O texto une causa e juízo com clareza."
       }
     },
@@ -352,12 +352,12 @@
       "options": [
         { "id": "a", "text": "jardim" },
         { "id": "b", "text": "montão" },
-        { "id": "c", "text": "palácio" }
+        { "id": "c", "text": "altar" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Jardim\" não descreve Samaria em 1:6.",
-        "c": "\"Palácio\" não aparece no juízo de 1:6."
+        "c": "O juízo de 1:6 faz um montão de pedras, não um altar."
       }
     },
     {
@@ -374,12 +374,12 @@
       "passageB": { "ref": "Isaías 26:21" },
       "options": [
         { "id": "a", "text": "Senhor sai do lugar" },
-        { "id": "b", "text": "Povo sem nenhum juízo" },
+        { "id": "b", "text": "Povo livre de qualquer juízo" },
         { "id": "c", "text": "Templo fechado para sempre" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos anunciam intervenção, não ausência de juízo.",
+        "b": "Os textos anunciam o Senhor saindo para punir, não um povo livre.",
         "c": "O Senhor sai do lugar; o templo não some do relato."
       }
     },
@@ -432,14 +432,14 @@
       "options": [
         { "id": "a", "text": "O pecado faz o Senhor descer em juízo sobre o povo" },
         { "id": "b", "text": "O Senhor permanece distante e não intervém" },
-        { "id": "c", "text": "Só Samaria peca; Judá fica intacta" },
-        { "id": "d", "text": "A ferida é leve e sem alcance real" }
+        { "id": "c", "text": "Samaria peca; Judá permanece intacta" },
+        { "id": "d", "text": "A ferida é leve e para em Samaria" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "1:3 mostra o Senhor saindo e descendo.",
-        "c": "1:5 e 1:9 incluem Judá e Jerusalém.",
-        "d": "1:9 chama a ferida de incurável."
+        "c": "1:5 põe os altos de Judá em Jerusalém, e 1:9 alcança a cidade.",
+        "d": "1:9 chama a ferida de incurável e a leva até Jerusalém."
       }
     },
     {
@@ -473,14 +473,14 @@
       "learningObjective": "Lembrar o termo teológico da culpa de Jacó.",
       "evidence": ["Miqueias 1:5"],
       "options": [
-        { "id": "a", "text": "Samaria" },
+        { "id": "a", "text": "Laquis" },
         { "id": "b", "text": "Jerusalém" },
-        { "id": "c", "text": "Tiro" }
+        { "id": "c", "text": "Hebrom" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "Samaria responde pela culpa de Jacó, não pelos altos.",
-        "c": "Tiro não aparece em 1:5."
+        "a": "Laquis não responde pelos altos de Judá; o texto diz Jerusalém.",
+        "c": "Hebrom não está em 1:5; os altos de Judá são Jerusalém."
       }
     },
     {

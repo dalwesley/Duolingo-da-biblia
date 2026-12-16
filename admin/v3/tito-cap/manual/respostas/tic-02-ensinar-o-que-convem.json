@@ -158,7 +158,7 @@
       "options": [
         { "id": "a", "text": "Padrão de boas obras e doutrina íntegra" },
         { "id": "b", "text": "Exemplo de calúnia e vinho em excesso" },
-        { "id": "c", "text": "Alguém sem seriedade no ensino" },
+        { "id": "c", "text": "Alguém que ensina por ganho próprio" },
         { "id": "d", "text": "Opositor dos senhores" }
       ],
       "correctOptionId": "a",
@@ -166,7 +166,7 @@
       "feedbackCorrect": "Vida e doutrina caminham juntas no padrão de Tito.",
       "feedbackWrong": {
         "b": "Isso é o que se deve evitar (2:3).",
-        "c": "O texto pede seriedade.",
+        "c": "O texto pede integridade, reverência e seriedade.",
         "d": "Servos devem submeter-se (2:9)."
       },
       "hint": "Reverência e seriedade acompanham as obras.",
@@ -200,15 +200,15 @@
       "verseRef": "Tito 2:10",
       "options": [
         { "id": "a", "text": "doutrina" },
-        { "id": "b", "text": "riqueza" },
-        { "id": "c", "text": "fúria" }
+        { "id": "b", "text": "palavra" },
+        { "id": "c", "text": "lei" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "embelezar a doutrina de Deus, nosso Salvador",
       "feedbackCorrect": "A conduta fideliza e embeleza a doutrina.",
       "feedbackWrong": {
-        "b": "Não é riqueza; é doutrina.",
-        "c": "O texto fala de doutrina."
+        "b": "Palavra é o cuidado de 2:5; aqui se embeleza a doutrina.",
+        "c": "A frase nomeia a doutrina de Deus, não a lei."
       },
       "hint": "Não é o que se furta; é o que a fidelidade honra.",
       "learningObjective": "Lembrar a palavra doutrina.",
@@ -226,14 +226,14 @@
       },
       "options": [
         { "id": "a", "text": "Conduta que protege a palavra" },
-        { "id": "b", "text": "Conduta sem efeito na palavra" },
+        { "id": "b", "text": "Conduta que difama a palavra" },
         { "id": "c", "text": "Palavra que difama a si mesma" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "para que a palavra de Deus não seja difamada",
       "feedbackCorrect": "O para que liga hábitos do lar à reputação da palavra.",
       "feedbackWrong": {
-        "b": "Há efeito claro.",
+        "b": "A conduta existe para a palavra não ser difamada.",
         "c": "O risco é a difamação pela conduta."
       },
       "hint": "Veja o propósito final.",
@@ -353,14 +353,14 @@
       "options": [
         { "id": "a", "text": "Ser exemplo" },
         { "id": "b", "text": "Desprezar a juventude" },
-        { "id": "c", "text": "Doutrina sem vida" }
+        { "id": "c", "text": "Idade que impede o exemplo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "seja um padrão de boas obras",
       "feedbackCorrect": "Nos dois textos, o líder deve ser exemplo/padrão.",
       "feedbackWrong": {
         "b": "O chamado é ser exemplo.",
-        "c": "Ambos unem doutrina e vida."
+        "c": "Os dois textos chamam a ser exemplo, e a idade não impede."
       },
       "hint": "Compare padrão e exemplo.",
       "learningObjective": "Relacionar os textos sobre exemplo do líder.",
@@ -412,17 +412,17 @@
           "id": "a",
           "text": "A sã doutrina molda a vida para honrar a palavra"
         },
-        { "id": "b", "text": "A doutrina não precisa de conduta" },
-        { "id": "c", "text": "Só os líderes precisam de integridade" },
-        { "id": "d", "text": "Embelezar a doutrina é opcional" }
+        { "id": "b", "text": "A doutrina fica na fala e a vida segue outro rumo" },
+        { "id": "c", "text": "Os servos ficam de fora do ensino que Tito dá" },
+        { "id": "d", "text": "Embelezar a doutrina fica a gosto de cada grupo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "fale o que é adequado à sã doutrina",
       "feedbackCorrect": "Do falar ao embelezar, a doutrina forma a vida pública.",
       "feedbackWrong": {
-        "b": "Todo o capítulo é conduta.",
-        "c": "Há instrução para vários grupos.",
-        "d": "Há a fim de que embelezar."
+        "b": "Tito 2 liga a sã doutrina à conduta, não a outro rumo.",
+        "c": "Tito 2:9–10 inclui os servos no mesmo ensino.",
+        "d": "Embelezar a doutrina é o fim do texto, não um gosto."
       },
       "hint": "Una doutrina, conduta e reputação.",
       "learningObjective": "Escolher a interpretação que o capítulo sustenta.",
@@ -456,14 +456,14 @@
       "options": [
         { "id": "a", "text": "embelezar" },
         { "id": "b", "text": "esconder" },
-        { "id": "c", "text": "difamar" }
+        { "id": "c", "text": "defender" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "possam embelezar a doutrina de Deus",
       "feedbackCorrect": "O verbo teológico da cena prática é embelezar.",
       "feedbackWrong": {
         "b": "Não é esconder.",
-        "c": "Difamar é o risco de 2:5; aqui é embelezar."
+        "c": "Não é \"defender\". O versículo diz \"embelezar\"."
       },
       "hint": "A fidelidade no serviço honra o Salvador.",
       "learningObjective": "Lembrar o termo embelezar.",
@@ -479,14 +479,14 @@
       "options": [
         { "id": "a", "text": "Boas obras que honram a Deus" },
         { "id": "b", "text": "Obras para se exibir" },
-        { "id": "c", "text": "Conduta sem testemunho" }
+        { "id": "c", "text": "Roubo que adorna a doutrina" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "embelezar a doutrina de Deus, nosso Salvador",
       "feedbackCorrect": "Nos dois textos, a conduta aponta para Deus, não para si.",
       "feedbackWrong": {
         "b": "O alvo é a doutrina/glória de Deus.",
-        "c": "Há testemunho público claro."
+        "c": "O texto opõe o roubo à fidelidade que embeleza."
       },
       "hint": "Compare embelezar e brilhar diante dos homens.",
       "learningObjective": "Ligar os textos sobre obras que honram a Deus.",

@@ -93,11 +93,11 @@
       },
       {
         "id": "b",
-        "text": "Que orasse pela cura do rei doente"
+        "text": "Que o rei subisse até o monte"
       },
       {
         "id": "c",
-        "text": "Que subisse ao palácio para jantar"
+        "text": "Que orasse pela cura do rei doente"
       },
       {
         "id": "d",
@@ -110,8 +110,8 @@
     "feedbackCorrect": "Arrogância.",
     "feedbackWrong": {
       "a": "Não manda fugir.",
-      "b": "Não pede oração.",
-      "c": "Não é convite."
+      "b": "O capitão manda o profeta descer, por ordem do rei.",
+      "c": "Não pede oração."
     },
     "hint": "Pense na ordem do rei.",
     "learningObjective": "Escolher a leitura que o texto sustenta (1:9).",
@@ -432,11 +432,11 @@
     "options": [
       {
         "id": "a",
-        "text": "lado"
+        "text": "rastos"
       },
       {
         "id": "b",
-        "text": "costas"
+        "text": "bruços"
       },
       {
         "id": "c",
@@ -448,8 +448,8 @@
     "evidenceSpan": "de joelhos",
     "feedbackCorrect": "Súplica.",
     "feedbackWrong": {
-      "a": "Lado muda a palavra.",
-      "b": "Costas muda a palavra."
+      "a": "A postura do terceiro capitão é de joelhos.",
+      "b": "Ele se pôs de joelhos diante de Elias e suplicou."
     },
     "hint": "Lembre o terceiro capitão.",
     "learningObjective": "Lembrar a palavra exata do versículo (1:13).",
@@ -480,24 +480,24 @@
     "options": [
       {
         "id": "a",
-        "text": "Deus despreza o humilde"
+        "text": "Deus exalta o capitão altivo"
       },
       {
         "id": "b",
-        "text": "Humildade diante de Deus é exaltada"
+        "text": "O fogo poupa o primeiro capitão"
       },
       {
         "id": "c",
-        "text": "Orgulho é recompensado"
+        "text": "Deus exalta quem se humilha"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
     "evidenceSpan": "valiosas",
     "feedbackCorrect": "Tiago ecoa.",
     "feedbackWrong": {
-      "a": "Ele acolhe.",
-      "c": "Exalta."
+      "a": "O terceiro se ajoelha e pede que a vida seja preciosa.",
+      "b": "O fogo consumiu os dois primeiros; este se ajoelha e pede vida."
     },
     "hint": "Pense em humilhar-se.",
     "learningObjective": "Ligar o versículo ao seu contexto (1:13).",
@@ -686,7 +686,7 @@
     "options": [
       {
         "id": "a",
-        "text": "curta"
+        "text": "leve"
       },
       {
         "id": "b",
@@ -694,7 +694,7 @@
       },
       {
         "id": "c",
-        "text": "pesada"
+        "text": "pequena"
       }
     ],
     "correctOptionId": "b",
@@ -702,8 +702,8 @@
     "evidenceSpan": "seja preciosa",
     "feedbackCorrect": "Súplica.",
     "feedbackWrong": {
-      "a": "Curta muda o sentido.",
-      "c": "Pesada muda o sentido."
+      "a": "Não é \"leve\". O versículo diz \"preciosa\".",
+      "c": "Não é \"pequena\". O versículo diz \"preciosa\"."
     },
     "hint": "Lembre o terceiro capitão.",
     "learningObjective": "Lembrar a palavra exata do versículo (1:14).",
@@ -1245,7 +1245,7 @@
       },
       {
         "id": "b",
-        "text": "Elias nunca mais é citado"
+        "text": "Eliseu aparece com Jesus no monte"
       },
       {
         "id": "c",
@@ -1257,7 +1257,7 @@
     "evidenceSpan": "elevado",
     "feedbackCorrect": "Lucas ecoa.",
     "feedbackWrong": {
-      "b": "Aparece.",
+      "b": "Elias foi elevado ao céu; depois aparece com Jesus no monte.",
       "c": "Foi elevado."
     },
     "hint": "Pense na transfiguração.",
@@ -1357,7 +1357,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Elias recusa o pedido sem nenhuma condição"
+        "text": "Eliseu herda o espírito ao ficar em Gilgal"
       },
       {
         "id": "b",
@@ -1377,7 +1377,7 @@
     "evidenceSpan": "se me vires quando for tomado de ti",
     "feedbackCorrect": "Condição.",
     "feedbackWrong": {
-      "a": "Há condição.",
+      "a": "O pedido se realiza se Eliseu vir Elias ser tomado.",
       "c": "Não é Elias quem decide.",
       "d": "Precisa ver."
     },
@@ -1503,7 +1503,7 @@
       },
       {
         "id": "c",
-        "text": "Primogênito sem herança"
+        "text": "Herança tripla do caçula"
       }
     ],
     "correctOptionId": "b",
@@ -1512,7 +1512,7 @@
     "feedbackCorrect": "Deuteronômio ecoa.",
     "feedbackWrong": {
       "a": "Dobrada.",
-      "c": "Ao primogênito."
+      "c": "Eliseu pede uma porção dobrada do espírito de Elias."
     },
     "hint": "Pense no filho primogênito.",
     "learningObjective": "Ligar o versículo ao seu contexto (2:9).",
@@ -1749,7 +1749,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Retirada sem provisão"
+        "text": "Chuva forte sobre o vale"
       },
       {
         "id": "b",
@@ -1757,7 +1757,7 @@
       },
       {
         "id": "c",
-        "text": "Chuva forte sobre o vale"
+        "text": "Água trazida pelos moabitas"
       }
     ],
     "correctOptionId": "b",
@@ -1766,7 +1766,7 @@
     "feedbackCorrect": "Pela manhã as águas chegam como prometido.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "c": "Pela manhã as águas chegam pelo caminho de Edom."
     },
     "hint": "O que chega pela manhã?",
     "learningObjective": "Ligar o cumprimento à promessa.",
@@ -1955,11 +1955,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ódio"
+        "text": "medo"
       },
       {
         "id": "b",
-        "text": "medo"
+        "text": "carinho"
       },
       {
         "id": "c",
@@ -1972,7 +1972,7 @@
     "feedbackCorrect": "O respeito a Josafá sustenta o atendimento.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções."
+      "b": "Não é \"carinho\". O versículo diz \"respeito\"."
     },
     "hint": "Por causa de que presença ele olharia?",
     "learningObjective": "Lembrar o respeito a Josafá.",
@@ -3023,11 +3023,11 @@
       },
       {
         "id": "b",
-        "text": "Dívida sem pagamento"
+        "text": "A viúva guarda o azeite todo"
       },
       {
         "id": "c",
-        "text": "Riqueza sem trabalho"
+        "text": "O credor perdoa os dois filhos"
       }
     ],
     "correctOptionId": "a",
@@ -3035,8 +3035,8 @@
     "evidenceSpan": "você e seus filhos viverão do que sobrar",
     "feedbackCorrect": "A provisão cobre a dívida e sustenta a vida.",
     "feedbackWrong": {
-      "b": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "b": "Eliseu manda vender o azeite, pagar a dívida e viver do resto.",
+      "c": "O azeite paga a dívida; os filhos vivem do que sobrar."
     },
     "hint": "Compare necessidade e provisão.",
     "learningObjective": "Ligar o milagre ao cuidado de Deus.",
@@ -3225,7 +3225,7 @@
     "options": [
       {
         "id": "a",
-        "text": "rocha"
+        "text": "ovelha"
       },
       {
         "id": "b",
@@ -3233,7 +3233,7 @@
       },
       {
         "id": "c",
-        "text": "árvore"
+        "text": "mulher"
       }
     ],
     "correctOptionId": "b",
@@ -3241,8 +3241,8 @@
     "evidenceSpan": "a carne de uma criança",
     "feedbackCorrect": "Cura.",
     "feedbackWrong": {
-      "a": "Rocha muda a palavra.",
-      "c": "Árvore muda a palavra."
+      "a": "Não é \"ovelha\". O versículo diz \"criança\".",
+      "c": "Não é \"mulher\". O versículo diz \"criança\"."
     },
     "hint": "Lembre os sete mergulhos.",
     "learningObjective": "Lembrar a palavra exata do versículo (5:14).",
@@ -3273,24 +3273,24 @@
     "options": [
       {
         "id": "a",
-        "text": "O poderoso precisa se humilhar"
+        "text": "Eliseu precisa se humilhar"
       },
       {
         "id": "b",
-        "text": "A fama de Naamã o cura"
+        "text": "Naamã precisa se humilhar"
       },
       {
         "id": "c",
-        "text": "Eliseu teme o general"
+        "text": "Os cavalos curam o leproso"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
     "evidenceSpan": "Naamã chegou com seus cavalos e carros",
     "feedbackCorrect": "Humildade.",
     "feedbackWrong": {
-      "b": "Precisa.",
-      "c": "Não teme."
+      "a": "Naamã chega com cavalos e carros e ainda está leproso.",
+      "c": "Naamã para à porta ainda leproso; a cura vem no Jordão."
     },
     "hint": "Veja como Naamã chega.",
     "learningObjective": "Ligar o versículo ao seu contexto (5:9).",
@@ -3986,7 +3986,7 @@
     "options": [
       {
         "id": "a",
-        "text": "feliz"
+        "text": "depressa"
       },
       {
         "id": "b",
@@ -4002,7 +4002,7 @@
     "evidenceSpan": "levantou-se muito cedo",
     "feedbackCorrect": "Manhã.",
     "feedbackWrong": {
-      "a": "Feliz muda a palavra.",
+      "a": "O jovem se levantou muito cedo e viu o cerco.",
       "b": "Tarde muda a palavra."
     },
     "hint": "Lembre o jovem do homem de Deus.",
@@ -4403,7 +4403,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Eliseu queria apenas humilhar os sírios"
+        "text": "Eliseu queria feri-los com a espada"
       },
       {
         "id": "b",
@@ -4423,7 +4423,7 @@
     "evidenceSpan": "não houve mais tropas da Síria na terra de Israel",
     "feedbackCorrect": "Misericórdia.",
     "feedbackWrong": {
-      "a": "Não humilhou.",
+      "a": "Eliseu manda pôr pão e água; as tropas da Síria cessam.",
       "c": "Não matou.",
       "d": "Não houve mais."
     },
@@ -4493,7 +4493,7 @@
     "options": [
       {
         "id": "a",
-        "text": "castigo"
+        "text": "presente"
       },
       {
         "id": "b",
@@ -4501,7 +4501,7 @@
       },
       {
         "id": "c",
-        "text": "presente"
+        "text": "sacrifício"
       }
     ],
     "correctOptionId": "b",
@@ -4509,8 +4509,8 @@
     "evidenceSpan": "um grande banquete",
     "feedbackCorrect": "Misericórdia.",
     "feedbackWrong": {
-      "a": "Castigo muda o sentido.",
-      "c": "Presente muda a palavra."
+      "a": "Presente muda a palavra.",
+      "c": "Não é \"sacrifício\". O versículo diz \"banquete\"."
     },
     "hint": "Lembre o pão e a água.",
     "learningObjective": "Lembrar a palavra exata do versículo (6:23).",
@@ -4751,11 +4751,11 @@
       },
       {
         "id": "b",
-        "text": "nunca"
+        "text": "más"
       },
       {
         "id": "c",
-        "text": "talvez"
+        "text": "tristes"
       }
     ],
     "correctOptionId": "a",
@@ -4763,8 +4763,8 @@
     "evidenceSpan": "este dia é dia de boas novas",
     "feedbackCorrect": "É dia de boas novas — e por isso não podem ficar calados.",
     "feedbackWrong": {
-      "b": "Volte ao texto.",
-      "c": "Volte ao texto."
+      "b": "A palavra do dia é boas, em dia de boas novas.",
+      "c": "Eles dizem que este dia é dia de boas novas."
     },
     "hint": "Leia como eles nomeiam o dia.",
     "learningObjective": "Lembrar o nome do dia.",
@@ -4910,7 +4910,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Eles decidem esconder tudo até o fim do cerco"
+        "text": "Eles anunciam a notícia ao rei de Edom"
       },
       {
         "id": "b",
@@ -4918,11 +4918,11 @@
       },
       {
         "id": "c",
-        "text": "Eles pedem ao rei para ficar com o espólio"
+        "text": "Eles decidem esconder tudo até o fim do cerco"
       },
       {
         "id": "d",
-        "text": "Eles voltam para morrer à porta sem contar"
+        "text": "Eles pedem ao rei para ficar com o espólio"
       }
     ],
     "correctOptionId": "b",
@@ -4930,7 +4930,7 @@
     "evidenceSpan": "este dia é dia de boas novas, e estamos em silêncio",
     "feedbackCorrect": "O contraste é claro: boas novas versus silêncio culpável.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
+      "a": "Eles decidem ir e anunciar à casa do rei.",
       "c": "Volte ao texto e compare as opções.",
       "d": "Volte ao texto e compare as opções."
     },
@@ -5009,7 +5009,7 @@
       },
       {
         "id": "c",
-        "text": "heróis"
+        "text": "ladrões"
       }
     ],
     "correctOptionId": "b",
@@ -5018,7 +5018,7 @@
     "feedbackCorrect": "Urgência.",
     "feedbackWrong": {
       "a": "Traidores muda o sentido.",
-      "c": "Heróis muda o sentido."
+      "c": "Não é \"ladrões\". O versículo diz \"culpados\"."
     },
     "hint": "Lembre o dia de boas novas.",
     "learningObjective": "Lembrar o marcador da decisão.",
@@ -5053,7 +5053,7 @@
       },
       {
         "id": "b",
-        "text": "Fuga sem qualquer notícia"
+        "text": "Pés que anunciam fome em Judá"
       },
       {
         "id": "c",
@@ -5066,7 +5066,7 @@
     "feedbackCorrect": "Nos dois textos, boas novas pedem quem as leve.",
     "feedbackWrong": {
       "a": "Volte ao texto.",
-      "b": "Volte ao texto."
+      "b": "O dia é de boas novas, e eles vão anunciar ao rei."
     },
     "hint": "Compare o ato de anunciar boas novas.",
     "learningObjective": "Relacionar o anúncio dos leprosos a Isaías.",
@@ -5177,7 +5177,7 @@
       },
       {
         "id": "d",
-        "text": "Os leprosos podem calar sem problema"
+        "text": "Os leprosos devem guardar o achado"
       }
     ],
     "correctOptionId": "c",
@@ -5187,7 +5187,7 @@
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
       "b": "Volte ao texto e compare as opções.",
-      "d": "Volte ao texto e compare as opções."
+      "d": "Calar até de manhã os tornaria culpados; eles vão anunciar."
     },
     "hint": "Una a causa da fuga ao dever do anúncio.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -5258,11 +5258,11 @@
     "options": [
       {
         "id": "a",
-        "text": "nunca"
+        "text": "luto"
       },
       {
         "id": "b",
-        "text": "talvez"
+        "text": "perigo"
       },
       {
         "id": "c",
@@ -5274,8 +5274,8 @@
     "evidenceSpan": "estamos em silêncio",
     "feedbackCorrect": "O silêncio diante das boas novas é o que eles condenam.",
     "feedbackWrong": {
-      "a": "Volte ao texto.",
-      "b": "Volte ao texto."
+      "a": "A palavra que denuncia o erro deles é silêncio.",
+      "b": "Eles confessam: estamos em silêncio, e isso não é o certo."
     },
     "hint": "Veja o que eles confessam estar fazendo.",
     "learningObjective": "Lembrar o termo que carrega a leitura da cena.",
@@ -5314,7 +5314,7 @@
       },
       {
         "id": "c",
-        "text": "Notícia só para poucos"
+        "text": "Más novas de grande tristeza"
       }
     ],
     "correctOptionId": "b",
@@ -5323,7 +5323,7 @@
     "feedbackCorrect": "Boas novas pedem anúncio: na porta de Samaria e no campo de Belém.",
     "feedbackWrong": {
       "a": "Volte ao texto.",
-      "c": "Volte ao texto."
+      "c": "Eles chamam este dia de dia de boas novas."
     },
     "hint": "Compare o que se anuncia nos dois trechos.",
     "learningObjective": "Ligar as boas novas ao anúncio do Evangelho.",
@@ -5434,7 +5434,7 @@
       },
       {
         "id": "d",
-        "text": "Que ele nunca chegará a ser rei"
+        "text": "Que ele poupará as cidades de Israel"
       }
     ],
     "correctOptionId": "a",
@@ -5444,7 +5444,7 @@
     "feedbackWrong": {
       "b": "Volte ao texto e compare as opções.",
       "c": "Volte ao texto e compare as opções.",
-      "d": "Volte ao texto e compare as opções."
+      "d": "Eliseu sabe o mal que Hazael fará aos filhos de Israel."
     },
     "hint": "Leia a resposta à pergunta \"Por que chora?\".",
     "learningObjective": "Observar o motivo da lágrima.",
@@ -5774,7 +5774,7 @@
       },
       {
         "id": "c",
-        "text": "Embora"
+        "text": "Ainda"
       }
     ],
     "correctOptionId": "b",
@@ -5783,7 +5783,7 @@
     "feedbackCorrect": "\"Porque\" liga a lágrima ao mal que Hazael fará.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "c": "Não é \"Ainda\". O versículo diz \"Porque\"."
     },
     "hint": "Leia a primeira palavra da resposta de Eliseu.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -5931,15 +5931,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Ele só transmite a mensagem e some da história"
+        "text": "Ele devolve a mensagem e fica servo em Damasco"
       },
       {
         "id": "b",
-        "text": "Eliseu chora de medo pessoal sem motivo"
+        "text": "Eliseu chora a morte já passada de Ben-Hadade"
       },
       {
         "id": "c",
-        "text": "A doença sozinha cumpre tudo sem Hazael"
+        "text": "Ben-Hadade mata Hazael e segue no trono"
       },
       {
         "id": "d",
@@ -5951,9 +5951,9 @@
     "evidenceSpan": "Hazael reinou em seu lugar",
     "feedbackCorrect": "Ele reporta a cura aparente e, no dia seguinte, mata e reina.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "a": "Hazael ouve a palavra e depois reina no lugar de Ben-Hadade.",
+      "b": "Eliseu chora porque sabe o mal que Hazael fará a Israel.",
+      "c": "O Senhor revela a morte do rei, e Hazael reina no lugar dele."
     },
     "hint": "Compare a mensagem de 8:14 com a ação de 8:15.",
     "learningObjective": "Escolher a interpretação sustentada pelo texto.",
@@ -6032,7 +6032,7 @@
       },
       {
         "id": "c",
-        "text": "escondeu"
+        "text": "jurou"
       }
     ],
     "correctOptionId": "b",
@@ -6041,7 +6041,7 @@
     "feedbackCorrect": "O Senhor revela: a morte virá, ainda que a doença não mate.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "c": "Não é \"jurou\". O versículo diz \"revelou\"."
     },
     "hint": "Leia o que o Senhor fez na segunda frase.",
     "learningObjective": "Lembrar o termo que carrega a revelação.",
@@ -6532,11 +6532,11 @@
     "options": [
       {
         "id": "a",
-        "text": "pouparás"
+        "text": "visitarás"
       },
       {
         "id": "b",
-        "text": "honrarás"
+        "text": "cercarás"
       },
       {
         "id": "c",
@@ -6548,8 +6548,8 @@
     "evidenceSpan": "E ferirás a casa de Acabe, teu senhor",
     "feedbackCorrect": "A ordem é ferirás.",
     "feedbackWrong": {
-      "a": "Não é poupar; é juízo.",
-      "b": "Não é honrar; é ferir."
+      "a": "Não é \"visitarás\". O versículo diz \"ferirás\".",
+      "b": "Não é \"cercarás\". O versículo diz \"ferirás\"."
     },
     "hint": "Qual verbo abre a ordem?",
     "learningObjective": "Lembrar o verbo do juízo.",
@@ -6708,7 +6708,7 @@
       },
       {
         "id": "d",
-        "text": "A unção é só política, sem juízo divino"
+        "text": "A unção faz de Jeú aliado da casa de Acabe"
       }
     ],
     "correctOptionId": "c",
@@ -6718,7 +6718,7 @@
     "feedbackWrong": {
       "a": "O texto atribui a fala ao Senhor, Deus de Israel.",
       "b": "O enviado deve fugir, não governar.",
-      "d": "O verso 7 liga a unção ao juízo sobre Acabe."
+      "d": "O Senhor unge Jeú para ferir a casa de Acabe e vingar o sangue."
     },
     "hint": "Una a unção com a ordem seguinte.",
     "learningObjective": "Escolher a leitura que o texto sustenta.",
@@ -7085,7 +7085,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Jeú reúne os de Baal com estratagema para destruí-los."
+      "text": "Jeú, novo rei de Israel, convoca uma grande reunião em Samaria."
     },
     "options": [
       {
@@ -7296,7 +7296,7 @@
     "options": [
       {
         "id": "a",
-        "text": "medo"
+        "text": "pressa"
       },
       {
         "id": "b",
@@ -7312,7 +7312,7 @@
     "evidenceSpan": "Jeú estava fazendo isso com astúcia",
     "feedbackCorrect": "Astúcia carrega a relação da cena.",
     "feedbackWrong": {
-      "a": "Não é medo; é astúcia.",
+      "a": "Jeú fazia isso com astúcia, visando destruir os de Baal.",
       "c": "Não é dúvida; é astúcia."
     },
     "hint": "Como o narrador descreve o plano?",
@@ -7556,11 +7556,11 @@
       },
       {
         "id": "b",
-        "text": "mercados"
+        "text": "cozinhas"
       },
       {
         "id": "c",
-        "text": "palácios"
+        "text": "oficinas"
       }
     ],
     "correctOptionId": "a",
@@ -7568,8 +7568,8 @@
     "evidenceSpan": "a transformaram em latrinas até o dia de hoje",
     "feedbackCorrect": "Latrinas. Humilhação do culto a Baal.",
     "feedbackWrong": {
-      "b": "Não vira mercado.",
-      "c": "Não vira palácio."
+      "b": "Derrubaram a casa de Baal e a transformaram em latrinas.",
+      "c": "A casa de Baal vira latrinas até o dia de hoje."
     },
     "hint": "Em que a casa se torna?",
     "learningObjective": "Lembrar o termo final da destruição.",
@@ -8060,7 +8060,7 @@
     "options": [
       {
         "id": "a",
-        "text": "guerra"
+        "text": "reunião"
       },
       {
         "id": "b",
@@ -8076,7 +8076,7 @@
     "evidenceSpan": "fez com eles uma aliança e os comprometeu na Casa do SENHOR",
     "feedbackCorrect": "Aliança amarra a guarda ao filho do rei.",
     "feedbackWrong": {
-      "a": "O texto diz aliança, não guerra.",
+      "a": "Não é \"reunião\". O versículo diz \"aliança\".",
       "b": "Não é festa; é aliança."
     },
     "hint": "O que Joiada faz com os capitães?",
@@ -8832,7 +8832,7 @@
       },
       {
         "id": "c",
-        "text": "vendido"
+        "text": "notado"
       }
     ],
     "correctOptionId": "b",
@@ -8841,7 +8841,7 @@
     "feedbackCorrect": "Reparado: a palavra do atraso.",
     "feedbackWrong": {
       "a": "O verbo do texto é reparado.",
-      "c": "Não é vendido; é reparado."
+      "c": "Não é \"notado\". O versículo diz \"reparado\"."
     },
     "hint": "O que ainda faltava fazer?",
     "learningObjective": "Lembrar o verbo do atraso.",
@@ -8996,7 +8996,7 @@
       },
       {
         "id": "c",
-        "text": "O dinheiro nunca foi contado em público"
+        "text": "O dinheiro foi contado no palácio de Samaria"
       },
       {
         "id": "d",
@@ -9009,7 +9009,7 @@
     "feedbackCorrect": "Há ordem e cobrança diante do atraso.",
     "feedbackWrong": {
       "b": "Os altos não foram removidos.",
-      "c": "Escrivão e sacerdote contam juntos.",
+      "c": "O escrivão do rei e o sumo sacerdote contam o dinheiro juntos.",
       "d": "O atraso chega ao ano 23."
     },
     "hint": "Una a ordem ao atraso.",
@@ -9080,7 +9080,7 @@
     "options": [
       {
         "id": "a",
-        "text": "arca"
+        "text": "cesta"
       },
       {
         "id": "b",
@@ -9088,7 +9088,7 @@
       },
       {
         "id": "c",
-        "text": "cesta"
+        "text": "jarra"
       }
     ],
     "correctOptionId": "b",
@@ -9096,8 +9096,8 @@
     "evidenceSpan": "tomou uma caixa e fez um buraco na tampa",
     "feedbackCorrect": "Caixa. O termo do depósito das ofertas.",
     "feedbackWrong": {
-      "a": "Não é a arca; é uma caixa.",
-      "c": "O texto diz caixa, não cesta."
+      "a": "O texto diz caixa, não cesta.",
+      "c": "Não é \"jarra\". O versículo diz \"caixa\"."
     },
     "hint": "O que Jeoiada toma?",
     "learningObjective": "Lembrar o termo caixa.",
@@ -9248,7 +9248,7 @@
       },
       {
         "id": "b",
-        "text": "Feriu seis vezes sem parar"
+        "text": "Feriu seis vezes e cessou"
       },
       {
         "id": "c",
@@ -9256,7 +9256,7 @@
       },
       {
         "id": "d",
-        "text": "Atirou só pela janela"
+        "text": "Atirou duas vezes contra o céu"
       }
     ],
     "correctOptionId": "a",
@@ -9264,9 +9264,9 @@
     "evidenceSpan": "ele a feriu três vezes e cessou",
     "feedbackCorrect": "Três golpes e parou.",
     "feedbackWrong": {
-      "b": "Não chegou a seis.",
+      "b": "Ele feriu a terra três vezes e cessou.",
       "c": "Ele tomou as flechas.",
-      "d": "Aqui o alvo é a terra."
+      "d": "Neste verso ele fere a terra três vezes e para."
     },
     "hint": "Conte os golpes no verso.",
     "learningObjective": "Notar os três golpes.",
@@ -9386,11 +9386,11 @@
       },
       {
         "id": "b",
-        "text": "Derrota sem anúncio"
+        "text": "Flecha contra Israel"
       },
       {
         "id": "c",
-        "text": "Silêncio sem flecha"
+        "text": "Flecha da derrota"
       }
     ],
     "correctOptionId": "a",
@@ -9398,8 +9398,8 @@
     "evidenceSpan": "Esta é a flecha da vitória do Senhor",
     "feedbackCorrect": "O verso anuncia a flecha da vitória.",
     "feedbackWrong": {
-      "b": "Há anúncio de vitória.",
-      "c": "Há flecha e tiro."
+      "b": "É a flecha da vitória contra os sírios, em Afeca.",
+      "c": "Eliseu chama o tiro de flecha da vitória do Senhor."
     },
     "hint": "O que Eliseu nomeia após o tiro?",
     "learningObjective": "Ligar verso e contexto.",
@@ -9640,7 +9640,7 @@
       },
       {
         "id": "b",
-        "text": "Festa sem pranto"
+        "text": "Clamor de Jeú ao mestre"
       },
       {
         "id": "c",
@@ -9653,7 +9653,7 @@
     "feedbackCorrect": "O mesmo clamor ecoa ao mestre.",
     "feedbackWrong": {
       "a": "O rei fala e chora.",
-      "b": "Há pranto."
+      "b": "Jeoás chora e diz: Meu pai, o carro de Israel e seus cavaleiros."
     },
     "hint": "Compare as palavras do rei.",
     "learningObjective": "Ligar ao clamor de 2 Reis 2.",
@@ -9757,7 +9757,7 @@
       },
       {
         "id": "b",
-        "text": "Eliseu só queria um gesto simbólico sem efeito"
+        "text": "Eliseu anunciou derrota total em Afeca"
       },
       {
         "id": "c",
@@ -9774,7 +9774,7 @@
     "feedbackCorrect": "Vitória anunciada e alcance limitado.",
     "feedbackWrong": {
       "a": "Ele atirou de menos.",
-      "b": "Há vitória real anunciada.",
+      "b": "Eliseu anuncia a flecha da vitória do Senhor contra os sírios.",
       "d": "O número dos golpes importa."
     },
     "hint": "Una o anúncio ao Porém.",
@@ -9893,7 +9893,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Derrota sem combate"
+        "text": "Seis vitórias cumpridas"
       },
       {
         "id": "b",
@@ -9909,7 +9909,7 @@
     "evidenceSpan": "você ferirá os sírios apenas três vezes",
     "feedbackCorrect": "O limite de três se cumpre.",
     "feedbackWrong": {
-      "a": "Há combate anunciado.",
+      "a": "Eliseu limita a três vezes; o rei fere os sírios três vezes.",
       "c": "O texto limita a três."
     },
     "hint": "Compare o número anunciado.",
@@ -10402,7 +10402,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Lei só para estrangeiros"
+        "text": "Filhos morrem no lugar dos pais"
       },
       {
         "id": "b",
@@ -10418,7 +10418,7 @@
     "evidenceSpan": "Os pais não serão mortos por causa dos filhos, nem os filhos por causa dos pais",
     "feedbackCorrect": "A mesma regra da Lei.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
+      "a": "A Lei diz que cada um morre pelo próprio pecado, não pelo do pai.",
       "c": "Volte ao texto e compare as opções."
     },
     "hint": "Compare pais e filhos.",
@@ -10611,7 +10611,7 @@
     "options": [
       {
         "id": "a",
-        "text": "governava"
+        "text": "orava"
       },
       {
         "id": "b",
@@ -10627,7 +10627,7 @@
     "evidenceSpan": "pois o povo ainda sacrificava e queimava incenso nos altos",
     "feedbackCorrect": "Sacrificava.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
+      "a": "Não é \"orava\". O versículo diz \"sacrificava\".",
       "c": "Volte ao texto e compare as opções."
     },
     "hint": "Atente ao todavia que mantém o culto nos altos.",
@@ -10667,7 +10667,7 @@
       },
       {
         "id": "c",
-        "text": "Rejeição sem retidão"
+        "text": "Joás infiel aos olhos do Senhor"
       }
     ],
     "correctOptionId": "b",
@@ -10676,7 +10676,7 @@
     "feedbackCorrect": "Os dois textos marcam retidão incompleta.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "c": "Amazias fez o reto aos olhos do Senhor, porém não como Davi."
     },
     "hint": "Compare o julgamento.",
     "learningObjective": "Ligar ao paralelo em Crônicas.",
@@ -11036,7 +11036,7 @@
       },
       {
         "id": "c",
-        "text": "Pede socorro sem tocar no templo"
+        "text": "Pede socorro e paga com ouro de Samaria"
       },
       {
         "id": "d",
@@ -11049,7 +11049,7 @@
     "feedbackCorrect": "Pedido e presente saem da Casa.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções.",
+      "c": "Acaz pede livramento e toma prata e ouro da Casa do Senhor.",
       "d": "Volte ao texto e compare as opções."
     },
     "hint": "Una o pedido ao presente.",
@@ -11429,7 +11429,7 @@
       },
       {
         "id": "b",
-        "text": "Confiança só no Senhor"
+        "text": "Ajuda pedida a Rezim"
       },
       {
         "id": "c",
@@ -11441,7 +11441,7 @@
     "evidenceSpan": "Acaz enviou mensageiros a Tiglate-Pileser, rei da Assíria",
     "feedbackCorrect": "Os dois relatos marcam o pedido à Assíria.",
     "feedbackWrong": {
-      "b": "Volte ao texto e compare as opções.",
+      "b": "Acaz manda mensageiros a Tiglate-Pileser, rei da Assíria.",
       "c": "Volte ao texto e compare as opções."
     },
     "hint": "Compare o destinatário do pedido.",
@@ -11798,7 +11798,7 @@
       },
       {
         "id": "b",
-        "text": "A Assíria sobe só para negociar paz"
+        "text": "A Assíria sobe e cerca Samaria um ano"
       },
       {
         "id": "c",
@@ -11815,7 +11815,7 @@
     "feedbackCorrect": "O Porque liga a subida ao cerco.",
     "feedbackWrong": {
       "a": "A Assíria cerca Samaria.",
-      "b": "Há sítio, não só paz.",
+      "b": "O rei da Assíria sobe à terra e sitia Samaria por três anos.",
       "d": "São três anos."
     },
     "hint": "Leia o Porque.",
@@ -11941,7 +11941,7 @@
       },
       {
         "id": "c",
-        "text": "Paz sem deportação"
+        "text": "Aviso de exílio ao Egito"
       }
     ],
     "correctOptionId": "b",
@@ -11950,7 +11950,7 @@
     "feedbackCorrect": "O exílio cumpre o aviso.",
     "feedbackWrong": {
       "a": "Há deportação.",
-      "c": "Há transporte para a Assíria."
+      "c": "O rei da Assíria toma Samaria e transporta Israel para a Assíria."
     },
     "hint": "Compare o destino do povo.",
     "learningObjective": "Ligar ao aviso da Lei.",
@@ -12062,7 +12062,7 @@
       },
       {
         "id": "d",
-        "text": "Samaria cai sem qualquer resistência ou cerco"
+        "text": "Samaria cai depois de um cerco rápido de um mês"
       }
     ],
     "correctOptionId": "c",
@@ -12072,7 +12072,7 @@
     "feedbackWrong": {
       "a": "Há deportação.",
       "b": "Ele vira servo e cai.",
-      "d": "Há cerco de três anos."
+      "d": "A Assíria sitia Samaria por três anos e depois a transporta."
     },
     "hint": "Una cerco e transporte.",
     "learningObjective": "Escolher a leitura sustentável.",
@@ -12444,15 +12444,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Ezequias repete o pai"
+        "text": "Ezequias reedifica os altos"
       },
       {
         "id": "b",
-        "text": "Davi era o pai direto"
+        "text": "Ezequias segue o pai Acaz"
       },
       {
         "id": "c",
-        "text": "Um filho fiel de um pai infiel"
+        "text": "Filho fiel de pai infiel"
       }
     ],
     "correctOptionId": "c",
@@ -12460,8 +12460,8 @@
     "evidenceSpan": "de acordo com tudo o que Davi, seu pai, realizou",
     "feedbackCorrect": "Ruptura.",
     "feedbackWrong": {
-      "a": "Fiel.",
-      "b": "Davi é ancestral."
+      "a": "O verso diz que ele fez o reto, como Davi, seu ancestral.",
+      "b": "Ezequias fez o que era reto, de acordo com Davi."
     },
     "hint": "Veja o modelo de Ezequias.",
     "learningObjective": "Ligar o versículo ao seu contexto (18:3).",
@@ -12903,7 +12903,7 @@
     "options": [
       {
         "id": "a",
-        "text": "riquezas"
+        "text": "lucro"
       },
       {
         "id": "b",
@@ -12911,7 +12911,7 @@
       },
       {
         "id": "c",
-        "text": "glória"
+        "text": "alívio"
       }
     ],
     "correctOptionId": "b",
@@ -12919,8 +12919,8 @@
     "evidenceSpan": "obtinha sucesso",
     "feedbackCorrect": "Bênção.",
     "feedbackWrong": {
-      "a": "Riquezas muda a palavra.",
-      "c": "Glória muda a palavra."
+      "a": "Por onde Ezequias saía, obtinha sucesso.",
+      "c": "O verso diz que ele obtinha sucesso e se rebelou contra a Assíria."
     },
     "hint": "Lembre o Senhor com ele.",
     "learningObjective": "Lembrar a palavra exata do versículo (18:7).",
@@ -13209,11 +13209,11 @@
       },
       {
         "id": "b",
-        "text": "A Assíria nunca venceu"
+        "text": "Jerusalém tinha exército maior"
       },
       {
         "id": "c",
-        "text": "Jerusalém tinha exército maior"
+        "text": "Laquis resiste ao cerco assírio"
       }
     ],
     "correctOptionId": "a",
@@ -13221,8 +13221,8 @@
     "evidenceSpan": "Não entrará nesta cidade",
     "feedbackCorrect": "Proteção.",
     "feedbackWrong": {
-      "b": "Venceu outras.",
-      "c": "Por Deus."
+      "b": "Por Deus.",
+      "c": "O Senhor diz que o rei da Assíria não entrará nesta cidade."
     },
     "hint": "Veja a promessa do Senhor.",
     "learningObjective": "Ligar o versículo ao seu contexto (19:32).",
@@ -13828,11 +13828,11 @@
     "options": [
       {
         "id": "a",
-        "text": "A sombra avançando sozinha"
+        "text": "A oração e as lágrimas de Isaías"
       },
       {
         "id": "b",
-        "text": "O cerco da Assíria na porta"
+        "text": "A sombra avançando sozinha"
       },
       {
         "id": "c",
@@ -13840,7 +13840,7 @@
       },
       {
         "id": "d",
-        "text": "Só o pedido de Isaías"
+        "text": "O cerco da Assíria na porta"
       }
     ],
     "correctOptionId": "c",
@@ -13848,7 +13848,7 @@
     "evidenceSpan": "Eu ouvi a tua oração e vi as tuas lágrimas",
     "feedbackCorrect": "Oração ouvida e lágrimas vistas.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
+      "a": "O Senhor ouviu a oração de Ezequias e viu as lágrimas dele.",
       "b": "Volte ao texto e compare as opções.",
       "d": "Volte ao texto e compare as opções."
     },
@@ -13918,7 +13918,7 @@
     "options": [
       {
         "id": "a",
-        "text": "vinho"
+        "text": "pães"
       },
       {
         "id": "b",
@@ -13926,7 +13926,7 @@
       },
       {
         "id": "c",
-        "text": "azeite"
+        "text": "bolos"
       }
     ],
     "correctOptionId": "b",
@@ -13934,8 +13934,8 @@
     "evidenceSpan": "Tomai uma compressa de figos",
     "feedbackCorrect": "A compressa é de figos.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "a": "Isaías manda tomar uma compressa de figos sobre a ferida.",
+      "c": "A compressa que Isaías pede é de figos, e ele recupera a saúde."
     },
     "hint": "Veja o remédio indicado.",
     "learningObjective": "Lembrar os figos.",
@@ -13961,7 +13961,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Diante da morte anunciada, Ezequias ora ao Senhor."
+      "text": "Ezequias, rei de Judá, recebe uma notícia grave do profeta Isaías."
     },
     "options": [
       {
@@ -13970,7 +13970,7 @@
       },
       {
         "id": "b",
-        "text": "Silêncio sem pedido"
+        "text": "Oração ao deus de Ecrom"
       },
       {
         "id": "c",
@@ -13983,7 +13983,7 @@
     "feedbackCorrect": "A oração liga o verso ao contexto.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções."
+      "b": "Ezequias vira o rosto para a parede e ora ao Senhor."
     },
     "hint": "O que ele faz virado à parede?",
     "learningObjective": "Ligar oração e contexto.",
@@ -14181,7 +14181,7 @@
       },
       {
         "id": "c",
-        "text": "avance"
+        "text": "desça"
       }
     ],
     "correctOptionId": "a",
@@ -14190,7 +14190,7 @@
     "feedbackCorrect": "O pedido é que retroceda.",
     "feedbackWrong": {
       "b": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "c": "Ezequias pede o sinal difícil: que a sombra retroceda dez graus."
     },
     "hint": "Verbo do pedido difícil.",
     "learningObjective": "Lembrar o contraste do sinal.",
@@ -14346,7 +14346,7 @@
       },
       {
         "id": "c",
-        "text": "Ezequias recusou orar e só usou figos"
+        "text": "Ezequias recusou orar e aplicou azeite"
       },
       {
         "id": "d",
@@ -14359,7 +14359,7 @@
     "feedbackCorrect": "Oração respondida, cura e sinal.",
     "feedbackWrong": {
       "b": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções.",
+      "c": "Ezequias ora, o Senhor ouve as lágrimas e Isaías põe figos.",
       "d": "Volte ao texto e compare as opções."
     },
     "hint": "Una ouvir, curar e sinal.",
@@ -14429,11 +14429,11 @@
     "options": [
       {
         "id": "a",
-        "text": "ferida"
+        "text": "luz"
       },
       {
         "id": "b",
-        "text": "cidade"
+        "text": "hora"
       },
       {
         "id": "c",
@@ -14445,8 +14445,8 @@
     "evidenceSpan": "fez retroceder a sombra dez graus",
     "feedbackCorrect": "A sombra é o sinal.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções."
+      "a": "Não é \"luz\". O versículo diz \"sombra\".",
+      "b": "Não é \"hora\". O versículo diz \"sombra\"."
     },
     "hint": "O que se move no relógio?",
     "learningObjective": "Lembrar o termo sombra.",
@@ -14477,11 +14477,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Cura sem qualquer pedido"
+        "text": "Deus ignorou o clamor"
       },
       {
         "id": "b",
-        "text": "Deus ignorou o clamor"
+        "text": "Isaías orou e ficou doente"
       },
       {
         "id": "c",
@@ -14494,7 +14494,7 @@
     "feedbackCorrect": "Nos dois textos, o clamor encontra cura.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções."
+      "b": "O Senhor diz a Ezequias: ouvi a tua oração e te curarei."
     },
     "hint": "Compare clamor e cura.",
     "learningObjective": "Ligar à cura no Salmo.",
@@ -14593,11 +14593,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O que era reto aos olhos, como fez Davi"
+        "text": "Guardou a reforma do pai em Judá"
       },
       {
         "id": "b",
-        "text": "Removeu os altos que o seu pai deixou"
+        "text": "O que era reto aos olhos, como fez Davi"
       },
       {
         "id": "c",
@@ -14605,7 +14605,7 @@
       },
       {
         "id": "d",
-        "text": "Serviu somente ao Senhor em Jerusalém"
+        "text": "Removeu os altos que o seu pai deixou"
       }
     ],
     "correctOptionId": "c",
@@ -14613,7 +14613,7 @@
     "evidenceSpan": "fez o que era mau perante o Senhor",
     "feedbackCorrect": "O juízo é claro: fez o mau.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
+      "a": "Manassés fez o que era mau, como as abominações dos gentios.",
       "b": "Volte ao texto e compare as opções.",
       "d": "Volte ao texto e compare as opções."
     },
@@ -14687,11 +14687,11 @@
       },
       {
         "id": "b",
-        "text": "Davi"
+        "text": "Astarote"
       },
       {
         "id": "c",
-        "text": "Moisés"
+        "text": "Dagom"
       }
     ],
     "correctOptionId": "a",
@@ -14699,8 +14699,8 @@
     "evidenceSpan": "levantou altares a Baal",
     "feedbackCorrect": "Os altares são a Baal.",
     "feedbackWrong": {
-      "b": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "b": "Não é \"Astarote\". O versículo diz \"Baal\".",
+      "c": "Não é \"Dagom\". O versículo diz \"Baal\"."
     },
     "hint": "Nome do ídolo no verso.",
     "learningObjective": "Lembrar Baal.",
@@ -14731,15 +14731,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Expulsa Baal de Judá"
+        "text": "Refaz o que Acabe destruiu"
       },
       {
         "id": "b",
-        "text": "Reconstrói o que Ezequias destruiu"
+        "text": "Refaz o que Ezequias destruiu"
       },
       {
         "id": "c",
-        "text": "Mantém a reforma do pai"
+        "text": "Queima os altos que o pai fez"
       }
     ],
     "correctOptionId": "b",
@@ -14747,8 +14747,8 @@
     "evidenceSpan": "voltou a edificar os altares que Ezequias, seu pai, havia destruído",
     "feedbackCorrect": "A reconstrução liga verso e contexto.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "a": "Manassés reedifica os altares que Ezequias, seu pai, destruíra.",
+      "c": "Ele volta a edificar os altares que Ezequias havia destruído."
     },
     "hint": "O que ele faz com os altares do pai?",
     "learningObjective": "Ligar reversão e contexto.",
@@ -14850,7 +14850,7 @@
       },
       {
         "id": "b",
-        "text": "Só peca fora de Jerusalém"
+        "text": "Peca nos altos e limpa a casa do Senhor"
       },
       {
         "id": "c",
@@ -14867,7 +14867,7 @@
     "feedbackCorrect": "Reconstrói altares e os põe no templo.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções.",
+      "b": "Manassés reedifica altares e constrói altares na casa do Senhor.",
       "c": "Volte ao texto e compare as opções."
     },
     "hint": "Onde ele constrói altares?",
@@ -14946,7 +14946,7 @@
       },
       {
         "id": "c",
-        "text": "Talvez"
+        "text": "Quando"
       }
     ],
     "correctOptionId": "a",
@@ -14955,7 +14955,7 @@
     "feedbackCorrect": "\"Porque\" abre a causa da apostasia.",
     "feedbackWrong": {
       "b": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "c": "O marcador é Porque: ele voltou a edificar os altares."
     },
     "hint": "Palavra que abre o verso.",
     "learningObjective": "Lembrar o marcador de causa.",
@@ -15496,15 +15496,15 @@
     "options": [
       {
         "id": "a",
-        "text": "A reforma leva à Palavra perdida"
+        "text": "A reforma acha a Lei perdida"
       },
       {
         "id": "b",
-        "text": "O livro era lido sempre"
+        "text": "Safã acha o livro no palácio"
       },
       {
         "id": "c",
-        "text": "Josias escreveu o livro"
+        "text": "Josias acha o livro em Betel"
       }
     ],
     "correctOptionId": "a",
@@ -15512,8 +15512,8 @@
     "evidenceSpan": "Achei o Livro da Lei na Casa do SENHOR",
     "feedbackCorrect": "Redescoberta.",
     "feedbackWrong": {
-      "b": "Estava perdido.",
-      "c": "Foi achado."
+      "b": "Hilquias acha o Livro da Lei na Casa do Senhor e o entrega a Safã.",
+      "c": "Quem acha o livro é Hilquias, na Casa do Senhor."
     },
     "hint": "Veja o que Hilquias achou.",
     "learningObjective": "Ligar o versículo ao seu contexto (22:8).",
@@ -15865,7 +15865,7 @@
     "options": [
       {
         "id": "a",
-        "text": "O rei culpa só os sacerdotes pelo livro perdido"
+        "text": "O rei culpa Hilquias por ter achado o livro"
       },
       {
         "id": "b",
@@ -15885,7 +15885,7 @@
     "evidenceSpan": "porque grande é a ira do Senhor",
     "feedbackCorrect": "Arrependimento.",
     "feedbackWrong": {
-      "a": "Não culpa.",
+      "a": "Josias manda consultar o Senhor, pois os pais não deram ouvidos.",
       "b": "É grande.",
       "d": "Não cumpriram."
     },
@@ -16003,7 +16003,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A Palavra é só teoria"
+        "text": "Basta ouvir a Palavra"
       },
       {
         "id": "b",
@@ -16011,7 +16011,7 @@
       },
       {
         "id": "c",
-        "text": "Basta ouvir a Palavra"
+        "text": "Rasguem a Palavra no templo"
       }
     ],
     "correctOptionId": "b",
@@ -16019,8 +16019,8 @@
     "evidenceSpan": "escrito",
     "feedbackCorrect": "Tiago ecoa.",
     "feedbackWrong": {
-      "a": "Fazer.",
-      "c": "Praticar."
+      "a": "Praticar.",
+      "c": "Os pais deviam fazer conforme tudo o que está escrito no livro."
     },
     "hint": "Pense em ouvir e fazer.",
     "learningObjective": "Ligar o versículo ao seu contexto (22:13).",
@@ -16119,7 +16119,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Só o rei e Safã"
+        "text": "Os moradores de Samaria"
       },
       {
         "id": "b",
@@ -16127,11 +16127,11 @@
       },
       {
         "id": "c",
-        "text": "Apenas os anciãos"
+        "text": "Hilquias e os guardas"
       },
       {
         "id": "d",
-        "text": "Somente os sacerdotes"
+        "text": "Os sacerdotes de Betel"
       }
     ],
     "correctOptionId": "b",
@@ -16139,9 +16139,9 @@
     "evidenceSpan": "e todo o povo concordou com esta aliança",
     "feedbackCorrect": "A aliança não fica no rei: todo o povo concorda.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções.",
-      "d": "Volte ao texto e compare as opções."
+      "a": "O rei lê diante de todo o povo, e todo o povo concorda.",
+      "c": "A aliança é do rei com o Senhor, e todo o povo concorda.",
+      "d": "Todo o povo concordou com a aliança perante o Senhor."
     },
     "hint": "Pense em quem estava diante do rei na leitura.",
     "learningObjective": "Observar a adesão do povo à aliança.",
@@ -16213,11 +16213,11 @@
       },
       {
         "id": "b",
-        "text": "ossos"
+        "text": "pedras"
       },
       {
         "id": "c",
-        "text": "pedras"
+        "text": "tábuas"
       }
     ],
     "correctOptionId": "a",
@@ -16225,8 +16225,8 @@
     "evidenceSpan": "levou as cinzas deles para Betel",
     "feedbackCorrect": "Purificação.",
     "feedbackWrong": {
-      "b": "Ossos muda a palavra.",
-      "c": "Pedras muda a palavra."
+      "b": "Pedras muda a palavra.",
+      "c": "Ele queimou os utensílios e levou as cinzas deles para Betel."
     },
     "hint": "Lembre os campos de Cedrom.",
     "learningObjective": "Lembrar o compromisso que o povo confirma.",
@@ -16261,11 +16261,11 @@
       },
       {
         "id": "b",
-        "text": "Reforma só no palácio"
+        "text": "Palavra lida em Betel"
       },
       {
         "id": "c",
-        "text": "Ídolos sem leitura"
+        "text": "O povo lê e o rei se cala"
       }
     ],
     "correctOptionId": "a",
@@ -16273,8 +16273,8 @@
     "evidenceSpan": "leu diante deles todas as palavras do Livro da Aliança",
     "feedbackCorrect": "Antes de limpar os altos, o rei lê o livro em público.",
     "feedbackWrong": {
-      "b": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "b": "A leitura é na Casa do Senhor, do menor até o maior.",
+      "c": "O rei sobe à Casa do Senhor e lê o livro diante de todo o povo."
     },
     "hint": "Veja diante de quem o rei lê.",
     "learningObjective": "Ligar a leitura pública ao início da reforma.",
@@ -16376,7 +16376,7 @@
       },
       {
         "id": "b",
-        "text": "O povo limpa o templo sem ordem do rei"
+        "text": "Hilquias limpa o templo por ordem de Acaz"
       },
       {
         "id": "c",
@@ -16393,7 +16393,7 @@
     "feedbackCorrect": "A palavra e a aliança abrem caminho para a limpeza concreta.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções.",
+      "b": "Depois da aliança, o rei ordena a Hilquias tirar os utensílios de Baal.",
       "d": "Volte ao texto e compare as opções."
     },
     "hint": "Compare a ordem dos versículos.",
@@ -16468,7 +16468,7 @@
       },
       {
         "id": "b",
-        "text": "sem"
+        "text": "desde"
       },
       {
         "id": "c",
@@ -16481,7 +16481,7 @@
     "feedbackCorrect": "A aliança tem direção: para que o sigam.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções."
+      "b": "O rei fez aliança para que seguissem o Senhor."
     },
     "hint": "Qual palavra introduz o propósito?",
     "learningObjective": "Lembrar o marcador de propósito da aliança.",
@@ -16632,7 +16632,7 @@
       },
       {
         "id": "b",
-        "text": "Só o rei faz aliança; o povo não entra"
+        "text": "Safã faz a aliança e o povo recusa"
       },
       {
         "id": "c",
@@ -16649,7 +16649,7 @@
     "feedbackCorrect": "Leitura, aliança e limpeza formam um só movimento.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções.",
+      "b": "O rei faz a aliança e todo o povo concordou com ela.",
       "c": "Volte ao texto e compare as opções."
     },
     "hint": "Junte a leitura de 23:2 com a limpeza de 23:4–8.",
@@ -17230,11 +17230,11 @@
     "options": [
       {
         "id": "a",
-        "text": "sem"
+        "text": "contra"
       },
       {
         "id": "b",
-        "text": "contra"
+        "text": "após"
       },
       {
         "id": "c",
@@ -17247,7 +17247,7 @@
     "feedbackCorrect": "\"Conforme\" liga o saque à palavra já anunciada.",
     "feedbackWrong": {
       "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções."
+      "b": "Os utensílios foram cortados conforme a palavra do Senhor."
     },
     "hint": "Qual palavra liga o ato à palavra do Senhor?",
     "learningObjective": "Lembrar o marcador de cumprimento.",
@@ -17488,7 +17488,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Joaquim"
+        "text": "Jeconias"
       },
       {
         "id": "b",
@@ -17496,7 +17496,7 @@
       },
       {
         "id": "c",
-        "text": "Nabucodonosor"
+        "text": "Jeoaquim"
       }
     ],
     "correctOptionId": "b",
@@ -17504,8 +17504,8 @@
     "evidenceSpan": "mudou seu nome para Zedequias",
     "feedbackCorrect": "O novo nome marca o domínio da Babilônia sobre o trono.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
-      "c": "Volte ao texto e compare as opções."
+      "a": "Matanias foi posto no lugar de Joaquim, e seu nome mudou para Zedequias.",
+      "c": "Não é \"Jeoaquim\". O versículo diz \"Zedequias\"."
     },
     "hint": "Qual nome fecha o versículo?",
     "learningObjective": "Lembrar o nome imposto ao novo rei.",
@@ -17790,11 +17790,11 @@
     "options": [
       {
         "id": "a",
-        "text": "O templo fica intacto"
+        "text": "O palácio de Samaria queima"
       },
       {
         "id": "b",
-        "text": "Só o palácio queima"
+        "text": "O templo fica intacto"
       },
       {
         "id": "c",
@@ -17806,8 +17806,8 @@
     "evidenceSpan": "Queimou a casa do SENHOR e a casa do rei",
     "feedbackCorrect": "A casa do Senhor queima junto com a cidade.",
     "feedbackWrong": {
-      "a": "O texto diz que queimou a casa do Senhor.",
-      "b": "Também a casa do Senhor, não só o palácio."
+      "a": "Queimou a casa do Senhor e a casa do rei, em Jerusalém.",
+      "b": "O texto diz que queimou a casa do Senhor."
     },
     "hint": "Veja o primeiro edifício nomeado.",
     "learningObjective": "Ligar a queima ao fim do templo.",
@@ -17905,15 +17905,15 @@
     "options": [
       {
         "id": "a",
-        "text": "Todos sem exceção vão à Babilônia"
+        "text": "Os pobres são os primeiros a partir"
       },
       {
         "id": "b",
-        "text": "Nebuzaradã deixa os nobres e leva os pobres"
+        "text": "Gedalias leva os pobres à Babilônia"
       },
       {
         "id": "c",
-        "text": "Os pobres são os primeiros a partir"
+        "text": "Nebuzaradã deixa os nobres e leva os pobres"
       },
       {
         "id": "d",
@@ -17925,9 +17925,9 @@
     "evidenceSpan": "deixou alguns dos mais pobres da terra",
     "feedbackCorrect": "\"No entanto\" marca o contraste: alguns pobres ficam.",
     "feedbackWrong": {
-      "a": "O texto deixa alguns dos mais pobres na terra.",
-      "b": "É o inverso: leva a multidão e deixa pobres.",
-      "c": "Os pobres são quem fica, não quem parte primeiro."
+      "a": "Os pobres são quem fica, não quem parte primeiro.",
+      "b": "O chefe da guarda deixa alguns dos mais pobres da terra.",
+      "c": "É o inverso: leva a multidão e deixa pobres."
     },
     "hint": "Leia a abertura de 25:12.",
     "learningObjective": "Relacionar exílio e remanescente pobre.",
@@ -18255,7 +18255,7 @@
     "options": [
       {
         "id": "a",
-        "text": "exército"
+        "text": "também"
       },
       {
         "id": "b",
@@ -18263,7 +18263,7 @@
       },
       {
         "id": "c",
-        "text": "caldeus"
+        "text": "logo"
       }
     ],
     "correctOptionId": "b",
@@ -18271,8 +18271,8 @@
     "evidenceSpan": "todo",
     "feedbackCorrect": "Essa é a palavra que o versículo usa.",
     "feedbackWrong": {
-      "a": "Essa palavra não é a do versículo.",
-      "c": "Essa palavra não é a do versículo."
+      "a": "Não é \"também\". O versículo diz \"todo\".",
+      "c": "Não é \"logo\". O versículo diz \"todo\"."
     },
     "hint": "Veja a palavra que completa o sentido.",
     "learningObjective": "Lembrar a queda dos muros.",
@@ -18303,7 +18303,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cidade mais populosa que nunca"
+        "text": "Cidade alegre após a queda"
       },
       {
         "id": "b",
@@ -18319,7 +18319,7 @@
     "evidenceSpan": "todas as casas de Jerusalém",
     "feedbackCorrect": "A queima prepara o lamento: a cidade fica solitária.",
     "feedbackWrong": {
-      "a": "Lamentações fala de solidão, não de crescimento.",
+      "a": "Nebuzaradã queima a casa do Senhor e as casas de Jerusalém.",
       "c": "O templo queima; não fica mais glorioso."
     },
     "hint": "Pense no estado da cidade depois da destruição.",
@@ -19097,11 +19097,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Só há juízo; não há provisão alguma"
+        "text": "O vale continua seco e o gado passa sede"
       },
       {
         "id": "b",
-        "text": "Eliseu podia abandonar Elias sem prejuízo"
+        "text": "A água chega porque choveu forte em Edom"
       },
       {
         "id": "c",
@@ -19117,8 +19117,8 @@
     "evidenceSpan": "este vale se encherá de tanta água",
     "feedbackCorrect": "Há juízo e há provisão pela palavra dos profetas.",
     "feedbackWrong": {
-      "a": "Volte ao texto e compare as opções.",
-      "b": "Volte ao texto e compare as opções.",
+      "a": "O vale se enche de água, e eles bebem com o gado.",
+      "b": "O Senhor diz que não haverá vento nem chuva, e ainda assim há água.",
       "d": "Volte ao texto e compare as opções."
     },
     "hint": "Una juízo e provisão.",
@@ -19575,7 +19575,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Cura sem qualquer ordem"
+        "text": "Cura pelo orgulho"
       },
       {
         "id": "b",
@@ -19583,7 +19583,7 @@
       },
       {
         "id": "c",
-        "text": "Cura pelo orgulho"
+        "text": "Cura nas águas de Damasco"
       }
     ],
     "correctOptionId": "b",
@@ -19591,8 +19591,8 @@
     "evidenceSpan": "conforme a palavra do homem de Deus; e a sua carne se tornou",
     "feedbackCorrect": "Ele mergulha conforme a palavra e a carne se renova.",
     "feedbackWrong": {
-      "a": "A cura segue a palavra cumprida.",
-      "c": "O orgulho atrasou; a cura veio na obediência."
+      "a": "O orgulho atrasou; a cura veio na obediência.",
+      "c": "Naamã mergulha no Jordão sete vezes, conforme a palavra, e fica curado."
     },
     "hint": "Veja o que acontece depois do mergulho.",
     "learningObjective": "Ligar a cura à obediência.",
@@ -19874,7 +19874,7 @@
       },
       {
         "id": "c",
-        "text": "escondeu"
+        "text": "jurou"
       }
     ],
     "correctOptionId": "b",
@@ -19883,7 +19883,7 @@
     "feedbackCorrect": "O Senhor revelou a Eliseu que o rei morreria.",
     "feedbackWrong": {
       "a": "O texto afirma revelação, não negação.",
-      "c": "Nada é escondido aqui; há revelação."
+      "c": "Não é \"jurou\". O versículo diz \"revelou\"."
     },
     "hint": "Leia o que o Senhor fez na segunda frase.",
     "learningObjective": "Lembrar o verbo da revelação.",
@@ -19918,11 +19918,11 @@
       },
       {
         "id": "b",
-        "text": "Só o medo governa"
+        "text": "Deus abandona os seus"
       },
       {
         "id": "c",
-        "text": "Deus abandona os seus"
+        "text": "Anjo acampa contra Eliseu"
       }
     ],
     "correctOptionId": "a",
@@ -19930,8 +19930,8 @@
     "evidenceSpan": "são mais os que estão conosco",
     "feedbackCorrect": "Nos dois textos, a proteção de Deus cerca quem confia.",
     "feedbackWrong": {
-      "b": "Eliseu manda não temer.",
-      "c": "Os dois afirmam presença protetora."
+      "b": "Os dois afirmam presença protetora.",
+      "c": "Eliseu diz: são mais os que estão conosco do que os que estão com eles."
     },
     "hint": "Compare a proteção ao redor.",
     "learningObjective": "Relacionar Eliseu e o Salmo.",
@@ -20115,11 +20115,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Quem acha um livramento deve guardá-lo em silêncio"
+        "text": "Os carros de fogo são metáfora vazia no monte"
       },
       {
         "id": "b",
-        "text": "A proteção divina com Eliseu é só uma metáfora vazia"
+        "text": "A obra de Eliseu é festa, riqueza e trono em Damasco"
       },
       {
         "id": "c",
@@ -20127,7 +20127,7 @@
       },
       {
         "id": "d",
-        "text": "Só há bênção na obra de Eliseu, nunca lágrima ou juízo"
+        "text": "Quem acha um livramento deve guardá-lo em silêncio"
       }
     ],
     "correctOptionId": "c",
@@ -20135,9 +20135,9 @@
     "evidenceSpan": "Porque sei o mal que você fará aos filhos de Israel",
     "feedbackCorrect": "A etapa une cura, carros de fogo, boas novas e a lágrima do juízo.",
     "feedbackWrong": {
-      "a": "Os leprosos condenam o silêncio.",
-      "b": "O jovem vê carros de fogo reais no monte.",
-      "d": "Eliseu chora o mal de Hazael."
+      "a": "O Senhor abre os olhos do jovem e o monte está cheio de carros de fogo.",
+      "b": "Eliseu chora porque sabe o mal que Hazael fará a Israel.",
+      "d": "Os leprosos condenam o silêncio."
     },
     "hint": "Una Naamã, os carros, os leprosos e Hazael.",
     "learningObjective": "Escolher a leitura do arco da etapa.",
@@ -20256,7 +20256,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Lucas nega a cura"
+        "text": "Jesus cita Geazi"
       },
       {
         "id": "b",
@@ -20264,7 +20264,7 @@
       },
       {
         "id": "c",
-        "text": "Só israelitas são limpos"
+        "text": "Lucas nega a cura"
       }
     ],
     "correctOptionId": "b",
@@ -20272,8 +20272,8 @@
     "evidenceSpan": "ele foi curado",
     "feedbackCorrect": "Jesus lembra a limpeza de Naamã, o sírio.",
     "feedbackWrong": {
-      "a": "Lucas registra a citação, não a negação.",
-      "c": "O ponto de Jesus inclui o sírio limpo."
+      "a": "Naamã mergulha no Jordão e fica curado; Jesus lembra esse sírio.",
+      "c": "Lucas registra a citação, não a negação."
     },
     "hint": "Veja quem Jesus menciona em Nazaré.",
     "learningObjective": "Ligar Naamã à leitura de Jesus.",
@@ -20895,7 +20895,7 @@
       },
       {
         "id": "c",
-        "text": "medo"
+        "text": "pressa"
       }
     ],
     "correctOptionId": "a",
@@ -20904,7 +20904,7 @@
     "feedbackCorrect": "Astúcia marca a intenção.",
     "feedbackWrong": {
       "b": "Não é dúvida.",
-      "c": "Não é medo."
+      "c": "Jeú fazia a convocação com astúcia, para destruir os de Baal."
     },
     "hint": "Como o narrador descreve?",
     "learningObjective": "Lembrar astúcia.",
@@ -21616,11 +21616,11 @@
     "options": [
       {
         "id": "a",
-        "text": "Vitória sem custo"
+        "text": "Trono restaurado"
       },
       {
         "id": "b",
-        "text": "Trono restaurado"
+        "text": "Queda e retorno a Samaria"
       },
       {
         "id": "c",
@@ -21632,8 +21632,8 @@
     "evidenceSpan": "tomou Samaria e transportou Israel para a Assíria",
     "feedbackCorrect": "Queda e exílio fecham o bloco.",
     "feedbackWrong": {
-      "a": "Há perda da terra.",
-      "b": "Há deportação."
+      "a": "Há deportação.",
+      "b": "A Assíria toma Samaria e transporta Israel para longe."
     },
     "hint": "O que acontece a Israel?",
     "learningObjective": "Ligar verso e contexto.",
@@ -21823,11 +21823,11 @@
       },
       {
         "id": "c",
-        "text": "O povo nunca chegou a usar os altos"
+        "text": "O povo queima incenso nos vales de Edom"
       },
       {
         "id": "d",
-        "text": "Ficam sem qualquer causa dada pelo texto"
+        "text": "Ficam porque Amazias os reconstruiu em Edom"
       }
     ],
     "correctOptionId": "a",
@@ -21836,8 +21836,8 @@
     "feedbackCorrect": "O pois explica a permanência.",
     "feedbackWrong": {
       "b": "Não foram removidos.",
-      "c": "O povo sacrificava.",
-      "d": "Há causa: pois."
+      "c": "O povo ainda sacrificava e queimava incenso nos altos.",
+      "d": "Os altos ficam porque o povo ainda sacrificava e queimava incenso neles."
     },
     "hint": "Lembre o motivo de os altos continuarem.",
     "learningObjective": "Compreender a causa dos altos.",
@@ -21954,7 +21954,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Festa pela morte"
+        "text": "Clamor ao carro de Hazael"
       },
       {
         "id": "b",
@@ -21962,7 +21962,7 @@
       },
       {
         "id": "c",
-        "text": "Silêncio sem pranto"
+        "text": "Festa pela morte"
       }
     ],
     "correctOptionId": "b",
@@ -21970,8 +21970,8 @@
     "evidenceSpan": "Meu pai, meu pai! O carro de Israel e seus cavaleiros!",
     "feedbackCorrect": "O mesmo clamor ecoa.",
     "feedbackWrong": {
-      "a": "Há choro.",
-      "c": "Há pranto."
+      "a": "Jeoás chora: Meu pai, o carro de Israel e seus cavaleiros.",
+      "c": "Há choro."
     },
     "hint": "Compare as palavras do rei.",
     "learningObjective": "Ligar ao clamor de 2 Reis 2.",
@@ -22155,7 +22155,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Acaz restaura o culto sem mudança"
+        "text": "Acaz restaura o altar de Jerusalém em Damasco"
       },
       {
         "id": "b",
@@ -22175,7 +22175,7 @@
     "evidenceSpan": "tomou Samaria e transportou Israel para a Assíria",
     "feedbackCorrect": "O bloco fecha no exílio.",
     "feedbackWrong": {
-      "a": "Há altar estrangeiro.",
+      "a": "Acaz vê um altar em Damasco e manda a planta a Urias.",
       "b": "Há deportação.",
       "d": "Eliseu limita a três."
     },
@@ -22302,7 +22302,7 @@
       },
       {
         "id": "c",
-        "text": "Paz sem deportação"
+        "text": "Aviso de exílio ao Egito"
       }
     ],
     "correctOptionId": "b",
@@ -22311,7 +22311,7 @@
     "feedbackCorrect": "O exílio cumpre o aviso.",
     "feedbackWrong": {
       "a": "Há deportação.",
-      "c": "Há transporte."
+      "c": "Samaria é tomada e Israel é levado para a Assíria."
     },
     "hint": "Compare o destino do povo.",
     "learningObjective": "Ligar ao aviso da Lei.",
@@ -22628,7 +22628,7 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "O Senhor defende Jerusalém por amor a si e a Davi."
+      "text": "Senaqueribe, rei da Assíria, cerca Jerusalém, e Isaías leva uma palavra a Ezequias."
     },
     "options": [
       {
@@ -22637,11 +22637,11 @@
       },
       {
         "id": "b",
-        "text": "Queda imediata de Sião"
+        "text": "Defesa por amor a Acaz"
       },
       {
         "id": "c",
-        "text": "Vitória só humana de Judá"
+        "text": "Queda imediata de Sião"
       }
     ],
     "correctOptionId": "a",
@@ -22649,8 +22649,8 @@
     "evidenceSpan": "por amor de mim e por amor do meu servo Davi",
     "feedbackCorrect": "A defesa liga verso e contexto.",
     "feedbackWrong": {
-      "b": "A cidade é defendida.",
-      "c": "O anjo age."
+      "b": "O Senhor defende a cidade por amor de si e do seu servo Davi.",
+      "c": "A cidade é defendida."
     },
     "hint": "O versículo também cita o servo Davi ao lado do próprio nome.",
     "learningObjective": "Ligar defesa e contexto.",
@@ -22837,7 +22837,7 @@
       },
       {
         "id": "b",
-        "text": "Manassés nunca toca nos altares"
+        "text": "Manassés queima os altares do pai"
       },
       {
         "id": "c",
@@ -22854,7 +22854,7 @@
     "feedbackCorrect": "Há reversão explícita da reforma.",
     "feedbackWrong": {
       "a": "Só Ezequias destrói a serpente.",
-      "b": "Ele reconstrói altares.",
+      "b": "Manassés volta a edificar os altares que Ezequias destruíra.",
       "d": "Ele desfaz a reforma."
     },
     "hint": "Compare destruir e edificar.",
@@ -22924,11 +22924,11 @@
     "options": [
       {
         "id": "a",
-        "text": "queimarei"
+        "text": "visitarei"
       },
       {
         "id": "b",
-        "text": "entregarei"
+        "text": "abençoarei"
       },
       {
         "id": "c",
@@ -22940,8 +22940,8 @@
     "evidenceSpan": "Porque eu defenderei esta cidade",
     "feedbackCorrect": "O Senhor promete defender.",
     "feedbackWrong": {
-      "a": "Não é queimar.",
-      "b": "Não é entregar."
+      "a": "Não é \"visitarei\". O versículo diz \"defenderei\".",
+      "b": "Não é \"abençoarei\". O versículo diz \"defenderei\"."
     },
     "hint": "Verbo da proteção.",
     "learningObjective": "Lembrar defenderei.",
@@ -23182,7 +23182,7 @@
       },
       {
         "id": "c",
-        "text": "Manassés apenas mantém toda a reforma feita pelo pai"
+        "text": "Manassés completa a limpeza dos altos do pai"
       },
       {
         "id": "d",
@@ -23195,7 +23195,7 @@
     "feedbackCorrect": "Confiança, livramento e desvio formam o arco.",
     "feedbackWrong": {
       "b": "Há cura e quinze anos.",
-      "c": "Manassés desfaz a reforma.",
+      "c": "Manassés reedifica o que Ezequias destruíra e faz o povo errar.",
       "d": "O anjo impede a tomada."
     },
     "hint": "Una confiança, anjo e Manassés.",
@@ -23647,12 +23647,12 @@
     },
     "passageB": {
       "ref": "Contexto",
-      "text": "Na queda final, a cidade perde também os muros."
+      "text": "O exército babilônio conclui a conquista de Jerusalém, a mando de Nabucodonosor."
     },
     "options": [
       {
         "id": "a",
-        "text": "Só o templo queima"
+        "text": "Os muros ficam intactos"
       },
       {
         "id": "b",
@@ -23660,7 +23660,7 @@
       },
       {
         "id": "c",
-        "text": "Os muros ficam intactos"
+        "text": "Os muros de Samaria caem"
       }
     ],
     "correctOptionId": "b",
@@ -23668,8 +23668,8 @@
     "evidenceSpan": "derrubou os muros ao redor de Jerusalém",
     "feedbackCorrect": "Templo e muros: a defesa da cidade cai.",
     "feedbackWrong": {
-      "a": "Além do templo, os muros caem.",
-      "c": "O texto diz que derrubou os muros."
+      "a": "O texto diz que derrubou os muros.",
+      "c": "O exército derruba os muros ao redor de Jerusalém."
     },
     "hint": "Veja o que o exército derruba.",
     "learningObjective": "Ligar a queda dos muros ao fim da cidade.",
@@ -23859,7 +23859,7 @@
       },
       {
         "id": "c",
-        "text": "O povo limpa o templo sem ordem real"
+        "text": "Hilquias limpa o templo por ordem de Acaz"
       },
       {
         "id": "d",
@@ -23873,7 +23873,7 @@
     "feedbackWrong": {
       "a": "A aliança está em 23:3; a limpeza em 23:4.",
       "b": "O rei manda tirar os utensílios feitos para Baal.",
-      "c": "Quem ordena é o rei."
+      "c": "O rei ordena a Hilquias tirar do templo os utensílios de Baal."
     },
     "hint": "Compare a ordem dos versículos.",
     "learningObjective": "Relacionar aliança e limpeza.",
@@ -23951,7 +23951,7 @@
       },
       {
         "id": "c",
-        "text": "sem"
+        "text": "desde"
       }
     ],
     "correctOptionId": "b",
@@ -23960,7 +23960,7 @@
     "feedbackCorrect": "A aliança tem propósito: para que o sigam.",
     "feedbackWrong": {
       "a": "Não é após: o marcador é para que.",
-      "c": "Não é sem: o texto diz para que."
+      "c": "O rei fez aliança para que seguissem o Senhor de todo o coração."
     },
     "hint": "Qual palavra introduz o propósito?",
     "learningObjective": "Lembrar o propósito da aliança.",

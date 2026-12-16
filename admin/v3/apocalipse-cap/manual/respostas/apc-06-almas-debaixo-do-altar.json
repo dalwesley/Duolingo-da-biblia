@@ -163,18 +163,18 @@
       "question": "Segundo Apocalipse 6:11, o que foi dado a cada um dos mortos?",
       "verseRef": "Apocalipse 6:11",
       "options": [
-        { "id": "a", "text": "Coroas de ouro" },
+        { "id": "a", "text": "A vingança do sangue derramado" },
         { "id": "b", "text": "Vestiduras brancas" },
-        { "id": "c", "text": "Palmas nas mãos" },
-        { "id": "d", "text": "Harpas e taças" }
+        { "id": "c", "text": "O número completo dos irmãos" },
+        { "id": "d", "text": "Um novo tempo de vida na terra" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a cada um deles foram dadas vestiduras brancas",
       "feedbackCorrect": "Cada um recebe vestiduras brancas e é mandado repousar ainda um pouco.",
       "feedbackWrong": {
-        "a": "Coroas de ouro não aparecem neste versículo.",
-        "c": "As palmas só aparecem em outra cena, no capítulo 7.",
-        "d": "Harpas e taças são dos seres viventes e anciãos, em Apocalipse 5."
+        "a": "Eles pedem vingança no versículo anterior; aqui recebem vestiduras brancas.",
+        "c": "O número dos irmãos é o que eles esperam, não o que lhes foi dado.",
+        "d": "Foi-lhes dito que repousassem; o que receberam foram vestiduras brancas."
       },
       "hint": "Veja o que vem logo depois de \"a cada um deles\".",
       "learningObjective": "Observar o que cada um dos mortos recebeu.",
@@ -206,7 +206,7 @@
       "question": "Em Apocalipse 6:9, que palavra descreve o que aqueles mortos sustentavam?",
       "verseRef": "Apocalipse 6:9",
       "options": [
-        { "id": "a", "text": "sacrifício" },
+        { "id": "a", "text": "clamor" },
         { "id": "b", "text": "juramento" },
         { "id": "c", "text": "testemunho" }
       ],
@@ -214,7 +214,7 @@
       "evidenceSpan": "pelo testemunho que sustentavam",
       "feedbackCorrect": "Eles morreram por causa da palavra de Deus e do testemunho que sustentavam.",
       "feedbackWrong": {
-        "a": "O texto não fala de sacrifício deles; fala do que sustentavam.",
+        "a": "O clamor vem no versículo seguinte; aqui eles sustentavam o testemunho.",
         "b": "Não é juramento: o versículo diz o que eles sustentavam até a morte."
       },
       "hint": "Veja o que eles sustentavam, no fim do versículo.",
@@ -334,14 +334,14 @@
       "options": [
         { "id": "a", "text": "reuniram" },
         { "id": "b", "text": "esconderam" },
-        { "id": "c", "text": "aqueceram" }
+        { "id": "c", "text": "dispersaram" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "se esconderam nas cavernas e nas rochas das montanhas",
       "feedbackCorrect": "Todos se esconderam: nenhuma posição social protege do que vem.",
       "feedbackWrong": {
         "a": "Eles não se reuniram nas cavernas para decidir algo; foram se esconder.",
-        "c": "O texto não fala de aquecimento; fala de fuga para as cavernas."
+        "c": "Não é \"dispersaram\". O versículo diz \"esconderam\"."
       },
       "hint": "Procure a ação ligada às cavernas e às rochas.",
       "learningObjective": "Compreender a reação de todos à abertura do sexto selo.",
@@ -355,8 +355,8 @@
       "passageA": { "ref": "Apocalipse 6:16", "text": "Caí sobre nós e escondei-nos da face daquele que se assenta no trono" },
       "passageB": { "ref": "Oseias 10:8" },
       "options": [
-        { "id": "a", "text": "Subir ao monte para adorar" },
-        { "id": "b", "text": "Pedir chuva aos montes" },
+        { "id": "a", "text": "Os montes caem sobre o Cordeiro" },
+        { "id": "b", "text": "Rochas julgam quem está sentado" },
         { "id": "c", "text": "Esconder-se do juízo entre os montes" }
       ],
       "correctOptionId": "c",
@@ -364,8 +364,8 @@
       "evidence": ["Apocalipse 6:16", "Oseias 10:8"],
       "feedbackCorrect": "Nos dois textos, diante do juízo, o povo pede aos montes que o cubram.",
       "feedbackWrong": {
-        "a": "Ninguém sobe ao monte para adorar: os dois textos falam de fugir.",
-        "b": "Os montes não são chamados para dar chuva, e sim para cobrir quem foge do juízo."
+        "a": "Eles pedem que os montes caiam sobre eles, para se esconder do Cordeiro.",
+        "b": "As rochas não julgam; eles pedem esconderijo da face de quem está no trono."
       },
       "hint": "Compare o que as pessoas pedem aos montes nos dois textos.",
       "learningObjective": "Relacionar o pedido aos montes em Apocalipse e em Oseias."
@@ -412,18 +412,18 @@
       "question": "Que leitura Apocalipse 6:16–17 sustenta sobre o Dia da ira?",
       "verseRef": "Apocalipse 6:16–17",
       "options": [
-        { "id": "a", "text": "É só um fenômeno da natureza, sem relação com Deus" },
+        { "id": "a", "text": "O dia se resume ao grande terremoto" },
         { "id": "b", "text": "Os poderosos escapam porque têm riqueza e proteção" },
-        { "id": "c", "text": "Alcança apenas os pobres e os escravos" },
+        { "id": "c", "text": "Os reis ficam de fora do pavor" },
         { "id": "d", "text": "Ninguém escapa, e o medo é diante do trono e do Cordeiro" }
       ],
       "correctOptionId": "d",
       "evidenceSpan": "escondei-nos da face daquele que se assenta no trono e da ira do Cordeiro",
       "feedbackCorrect": "O medo é diante de quem está no trono e do Cordeiro: o Dia da ira é pessoal e universal.",
       "feedbackWrong": {
-        "a": "O pedido é de esconderijo da face de quem está no trono, não de um fenômeno.",
+        "a": "O pedido é esconderijo da face de quem está no trono e da ira do Cordeiro.",
         "b": "Reis, ricos e poderosos também se escondem: o texto os inclui.",
-        "c": "O versículo 15 lista reis, grandes, ricos e poderosos junto com escravos e livres."
+        "c": "Reis, grandes, ricos e poderosos também se escondem, junto com escravos e livres."
       },
       "hint": "Compare cada opção com quem pede esconderijo e de quem se esconde.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre o Dia da ira.",

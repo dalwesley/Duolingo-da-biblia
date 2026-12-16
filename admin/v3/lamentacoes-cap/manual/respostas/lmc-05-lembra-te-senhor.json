@@ -174,7 +174,7 @@
       "options": [
         { "id": "a", "text": "Água por preço e lenha a custo" },
         { "id": "b", "text": "De graça, como nos dias antigos" },
-        { "id": "c", "text": "Só com milagres sem esforço" },
+        { "id": "c", "text": "Água de graça e lenha dada" },
         { "id": "d", "text": "Já não precisam de água nem lenha" }
       ],
       "correctOptionId": "a",
@@ -182,7 +182,7 @@
       "feedbackCorrect": "Até o básico agora custa: água e lenha.",
       "feedbackWrong": {
         "b": "O texto diz por preço e a custo.",
-        "c": "Há preço e custo, não milagre fácil.",
+        "c": "A água se bebe por preço e a lenha vem a custo.",
         "d": "Eles ainda bebem e buscam lenha, com custo."
       },
       "hint": "Leia as duas cláusulas do versículo.",
@@ -242,15 +242,15 @@
       },
       "options": [
         { "id": "a", "text": "Clamor na desonra" },
-        { "id": "b", "text": "Silêncio sem oração" },
-        { "id": "c", "text": "Orgulho sem pedido" }
+        { "id": "b", "text": "O povo pede que Deus esqueça" },
+        { "id": "c", "text": "A desonra pede que Deus se vá" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Lembra-te, Senhor, do que nos tem sucedido",
       "feedbackCorrect": "O clamor abre o canto: ainda há apelo ao Senhor.",
       "feedbackWrong": {
-        "b": "Há clamor explícito, não silêncio.",
-        "c": "Há pedido humilde, não orgulho."
+        "b": "O verbo do clamor é lembra-te, não esquece.",
+        "c": "O pedido é que ele olhe para a desonra."
       },
       "hint": "Veja o primeiro verbo do versículo.",
       "learningObjective": "Ligar 5:1 ao clamor na ruína.",
@@ -342,8 +342,8 @@
       "verseRef": "Lamentações 5:5",
       "options": [
         { "id": "a", "text": "descanso" },
-        { "id": "b", "text": "peso" },
-        { "id": "c", "text": "perseguição" }
+        { "id": "b", "text": "canto" },
+        { "id": "c", "text": "jugo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "estamos exaustos e não temos descanso",
@@ -423,7 +423,7 @@
       "options": [
         { "id": "a", "text": "Na ruína ainda há clamor sincero ao Senhor" },
         { "id": "b", "text": "A ruína prova que orar não faz sentido" },
-        { "id": "c", "text": "Nada se perdeu; só há exagero poético" },
+        { "id": "c", "text": "A herança segue nas mãos do povo" },
         { "id": "d", "text": "O povo já descansa livre sob bons senhores" }
       ],
       "correctOptionId": "a",
@@ -431,7 +431,7 @@
       "feedbackCorrect": "O canto começa e segue com clamor diante da perda real.",
       "feedbackWrong": {
         "b": "O texto modela o clamor, não o abandono da oração.",
-        "c": "5:2–8 descrevem perdas concretas.",
+        "c": "5:2 diz que a herança foi entregue a estranhos.",
         "d": "5:5 e 5:8 negam descanso e liberdade."
       },
       "hint": "Compare cada opção com 5:1 e 5:2.",
@@ -488,7 +488,7 @@
       "passageB": { "ref": "Salmos 79:8–9" },
       "options": [
         { "id": "a", "text": "Clamor na desonra do povo" },
-        { "id": "b", "text": "Silêncio sem qualquer pedido" },
+        { "id": "b", "text": "Pedido para lembrar a culpa" },
         { "id": "c", "text": "Orgulho na vitória militar" }
       ],
       "correctOptionId": "a",
@@ -496,7 +496,7 @@
       "evidence": ["Lamentações 5:1", "Salmos 79:8–9"],
       "feedbackCorrect": "Nos dois textos, o povo clama na desonra.",
       "feedbackWrong": {
-        "b": "Há clamor explícito nos dois.",
+        "b": "O salmo pede que Deus não lembre as iniquidades dos pais.",
         "c": "O tom é de desonra, não de vitória."
       },
       "hint": "Compare o pedido diante da desonra.",

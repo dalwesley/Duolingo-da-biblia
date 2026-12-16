@@ -249,11 +249,11 @@
         },
         {
           "id": "b",
-          "text": "Pediu que o sacerdote pagasse a conta"
+          "text": "Partiu e deixou a conta com o ferido"
         },
         {
           "id": "c",
-          "text": "Seguiu viagem sem deixar pagamento"
+          "text": "Pediu que o sacerdote pagasse a conta"
         },
         {
           "id": "d",
@@ -265,8 +265,8 @@
       "evidenceSpan": "tomou dois denários, entregou-os ao hospedeiro",
       "feedbackCorrect": "No dia seguinte ele entrega dois denários ao hospedeiro.",
       "feedbackWrong": {
-        "b": "Quem recebe o valor é o hospedeiro, não o sacerdote.",
-        "c": "Ele não sai sem pagar: entrega dois denários antes de partir.",
+        "b": "Ele não deixa a conta com o ferido. Entrega dois denários ao hospedeiro.",
+        "c": "Quem recebe o valor é o hospedeiro, não o sacerdote.",
         "d": "Ele não devolve o ferido à estrada; deixa recursos com o hospedeiro."
       },
       "hint": "Veja o que ele entrega ao hospedeiro antes de partir.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "medo"
+          "text": "dúvida"
         },
         {
           "id": "b",
@@ -351,7 +351,7 @@
       "evidenceSpan": "teve compaixão",
       "feedbackCorrect": "Ao ver o ferido, o samaritano teve compaixão e não passou adiante.",
       "feedbackWrong": {
-        "a": "O versículo não fala em medo; nomeia compaixão ao vê-lo.",
+        "a": "O versículo não fala em dúvida. Ao vê-lo, o samaritano teve compaixão.",
         "b": "Não é pressa: o texto diz que ele teve compaixão."
       },
       "hint": "Observe o sentimento logo depois de ele ver o ferido.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Origem do viajante"
+          "text": "Quem ficou longe foi o próximo"
         },
         {
           "id": "b",
@@ -391,7 +391,7 @@
         },
         {
           "id": "c",
-          "text": "Distância do ferido"
+          "text": "A origem decide quem é próximo"
         }
       ],
       "correctOptionId": "b",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Aquele que mostrou misericórdia",
       "feedbackCorrect": "A resposta liga o próximo a quem mostrou misericórdia e agiu.",
       "feedbackWrong": {
-        "a": "A origem do viajante não define quem foi o próximo.",
-        "c": "Distância é o gesto de quem passou de largo, não o da resposta."
+        "a": "Quem passou de largo não é a resposta. O próximo é quem mostrou misericórdia.",
+        "c": "A resposta não usa a origem. Aponta quem mostrou misericórdia e agiu."
       },
       "hint": "Ligue a resposta do versículo à pergunta do mestre.",
       "learningObjective": "Ligar a resposta de Lucas 10:37 à pergunta sobre quem é o próximo.",
@@ -894,7 +894,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Rito longe do ferido"
+          "text": "Pena que não trata a ferida"
         },
         {
           "id": "b",
@@ -902,7 +902,7 @@
         },
         {
           "id": "c",
-          "text": "Sentimento sem gesto algum"
+          "text": "Rito longe do ferido"
         }
       ],
       "correctOptionId": "b",
@@ -910,8 +910,8 @@
       "evidenceSpan": "tratou de suas feridas",
       "feedbackCorrect": "João pede amor em ações; o samaritano trata, leva e cuida.",
       "feedbackWrong": {
-        "a": "O vínculo não é um rito distante; é o cuidado feito de perto.",
-        "c": "Ele não fica no sentimento: trata as feridas e segue no cuidado."
+        "a": "Ele não fica na pena. Trata as feridas e segue no cuidado.",
+        "c": "O vínculo não é um rito distante; é o cuidado feito de perto."
       },
       "hint": "Veja se o bem fica na intenção ou chega ao gesto.",
       "learningObjective": "Ligar o cuidado concreto do samaritano ao amor em ações.",

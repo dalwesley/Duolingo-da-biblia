@@ -164,14 +164,14 @@
       "options": [
         { "id": "a", "text": "Escassez de alimento" },
         { "id": "b", "text": "Chuva abundante em toda parte" },
-        { "id": "c", "text": "Ouro nos palácios" },
-        { "id": "d", "text": "Paz com os vizinhos" }
+        { "id": "c", "text": "Pão sobrando nas cidades" },
+        { "id": "d", "text": "Conversão em todas as cidades" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "4:7 mostra chuva seletiva, não abundância geral.",
-        "c": "O trecho fala de falta de pão, não de ouro.",
-        "d": "Não há anúncio de paz aqui."
+        "c": "4:6 deixa falta de pão, não pão sobrando.",
+        "d": "Eles não se converteram; a conversão não é o que ficou nas cidades."
       }
     },
     {
@@ -204,13 +204,13 @@
       "evidence": ["Amós 4:6"],
       "options": [
         { "id": "a", "text": "escassez" },
-        { "id": "b", "text": "abundância" },
-        { "id": "c", "text": "festa" }
+        { "id": "b", "text": "desperdício" },
+        { "id": "c", "text": "chuva" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Abundância\" contradiz o texto.",
-        "c": "\"Festa\" não aparece em 4:6."
+        "b": "Não é \"desperdício\". O versículo diz \"escassez\".",
+        "c": "A chuva é o que 4:7 retém; 4:6 deixa escassez de alimento."
       }
     },
     {
@@ -350,12 +350,12 @@
       "options": [
         { "id": "a", "text": "Povo que não busca o Senhor" },
         { "id": "b", "text": "Arrependimento imediato total" },
-        { "id": "c", "text": "Escassez sem nenhuma mensagem" }
+        { "id": "c", "text": "A fome chega por acaso" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Os textos afirmam a recusa de buscar.",
-        "c": "A escassez vem como disciplina com chamado."
+        "c": "O Senhor deixou a escassez e ainda assim não se voltaram para ele."
       }
     },
     {
@@ -404,13 +404,13 @@
       "evidence": ["Amós 4:6–8"],
       "options": [
         { "id": "a", "text": "Fome e sede vieram, e mesmo assim não voltaram" },
-        { "id": "b", "text": "A escassez veio por acaso sem Deus" },
+        { "id": "b", "text": "A escassez veio do clima, não do Senhor" },
         { "id": "c", "text": "O culto em Betel prova conversão sincera" },
         { "id": "d", "text": "Oprimir pobres não entra no oráculo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O Senhor diz \"vos deixei\" e \"retenho\".",
+        "b": "O Senhor diz: eu vos deixei com escassez e retive a chuva.",
         "c": "4:4 ironiza o culto transgressor.",
         "d": "4:1 acusa a opressão."
       }
@@ -445,13 +445,13 @@
       "evidence": ["Amós 4:8"],
       "options": [
         { "id": "a", "text": "converteram" },
-        { "id": "b", "text": "viajaram" },
-        { "id": "c", "text": "beberam" }
+        { "id": "b", "text": "aproximaram" },
+        { "id": "c", "text": "submeteram" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Eles vagaram; o problema é não se converterem.",
-        "c": "Buscaram beber e não se saciaram; a falha é a conversão."
+        "b": "Não é \"aproximaram\". O versículo diz \"converteram\".",
+        "c": "Não é \"submeteram\". O versículo diz \"converteram\"."
       }
     },
     {
@@ -469,12 +469,12 @@
       "options": [
         { "id": "a", "text": "Disciplina sem conversão" },
         { "id": "b", "text": "Chuva sempre abundante" },
-        { "id": "c", "text": "Escassez sem propósito" }
+        { "id": "c", "text": "A fome encerra o chamado" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Os textos falam de retenção e falta.",
-        "c": "A escassez visa chamar ao retorno."
+        "c": "A disciplina visa o retorno; mesmo assim eles não se converteram."
       }
     }
   ]

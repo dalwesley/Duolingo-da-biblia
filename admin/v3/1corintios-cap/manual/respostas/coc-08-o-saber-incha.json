@@ -174,7 +174,7 @@
       "options": [
         { "id": "a", "text": "É um deus rival que disputa poder" },
         { "id": "b", "text": "Por si mesmo, não é nada no mundo" },
-        { "id": "c", "text": "Tem valor só no templo de Corinto" },
+        { "id": "c", "text": "Guarda poder no templo pagão" },
         { "id": "d", "text": "Exige sacrifício para não ofender" }
       ],
       "correctOptionId": "b",
@@ -182,7 +182,7 @@
       "feedbackCorrect": "O ídolo, por si mesmo, não é nada; há um só Deus.",
       "feedbackWrong": {
         "a": "Paulo diz que o ídolo não é nada; o contraste é com o Deus único.",
-        "c": "O texto não limita o ídolo a Corinto; diz que não é nada no mundo.",
+        "c": "Paulo diz que o ídolo, por si, não é nada no mundo.",
         "d": "Não há exigência de sacrifício aqui; há afirmação de monoteísmo."
       },
       "hint": "Leia o que \"sabemos\" sobre o ídolo.",
@@ -217,14 +217,14 @@
       "options": [
         { "id": "a", "text": "exemplo" },
         { "id": "b", "text": "tropeço" },
-        { "id": "c", "text": "prêmio" }
+        { "id": "c", "text": "atalho" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "um tropeço para os fracos",
       "feedbackCorrect": "A liberdade sem cuidado vira tropeço: o fraco cai por causa do forte.",
       "feedbackWrong": {
         "a": "O texto não fala em exemplo; fala em tropeço para os fracos.",
-        "c": "Não há prêmio aqui; o risco é a liberdade virar tropeço."
+        "c": "O risco é a liberdade virar tropeço, não atalho."
       },
       "hint": "Olhe o fim do aviso de Paulo.",
       "learningObjective": "Lembrar que a liberdade não pode ser tropeço.",
@@ -241,16 +241,16 @@
         "text": "Nem todos na igreja têm o mesmo conhecimento sobre os ídolos."
       },
       "options": [
-        { "id": "a", "text": "Todos sabem o mesmo" },
+        { "id": "a", "text": "O fraco se fortalece ao comer" },
         { "id": "b", "text": "Consciência fraca se contamina" },
-        { "id": "c", "text": "Ídolo recomenda a Deus" }
+        { "id": "c", "text": "A comida é que se contamina" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a consciência deles, por ser fraca, se contamina",
       "feedbackCorrect": "Nem todos têm o conhecimento; a consciência fraca se contamina ao comer.",
       "feedbackWrong": {
-        "a": "O texto diz o contrário: nem todos têm esse conhecimento.",
-        "c": "O alimento não recomenda a Deus; o risco é contaminar a consciência."
+        "a": "Quem come com consciência fraca se contamina, não se fortalece.",
+        "c": "Quem se contamina é a consciência fraca, não a comida."
       },
       "hint": "Veja o que acontece com a consciência fraca.",
       "learningObjective": "Ligar o versículo ao fato de que o fraco pode se contaminar.",
@@ -300,7 +300,7 @@
       "options": [
         { "id": "a", "text": "Mostra que o saber correto basta para todos" },
         { "id": "b", "text": "Lembra que nem todos têm esse conhecimento" },
-        { "id": "c", "text": "Anula a afirmação de que há um só Deus" },
+        { "id": "c", "text": "Anula a afirmação de que Deus é único" },
         { "id": "d", "text": "Exige que o fraco mude a consciência já" }
       ],
       "correctOptionId": "b",
@@ -308,7 +308,7 @@
       "feedbackCorrect": "O \"sabemos\" é verdadeiro, mas 8:7 lembra: nem todos têm esse conhecimento.",
       "feedbackWrong": {
         "a": "8:7 diz que nem todos têm esse conhecimento.",
-        "c": "8:6 afirma um só Deus; 8:7 não anula isso.",
+        "c": "O capítulo afirma um único Deus; este versículo não anula isso.",
         "d": "Paulo cuida do fraco; não manda forçar a consciência dele."
       },
       "hint": "Compare o \"sabemos\" com \"nem todos têm\".",
@@ -366,14 +366,14 @@
       "options": [
         { "id": "a", "text": "Comida decide a salvação" },
         { "id": "b", "text": "Não destruir o irmão" },
-        { "id": "c", "text": "Liberdade sem limites" }
+        { "id": "c", "text": "Liberdade que ignora o fraco" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "um tropeço para os fracos",
       "feedbackCorrect": "Nos dois textos, a liberdade não pode destruir o irmão pelo alimento.",
       "feedbackWrong": {
         "a": "Em 8:8 o alimento não recomenda a Deus; o risco é o irmão.",
-        "c": "Paulo limita a liberdade pelo cuidado com o fraco."
+        "c": "Paulo limita a liberdade pelo cuidado com o irmão."
       },
       "hint": "Compare o que a liberdade pode fazer ao irmão.",
       "learningObjective": "Relacionar cuidado com o fraco em Paulo.",
@@ -464,7 +464,7 @@
       "question": "Em 1 Coríntios 8:1, que verbo mostra o que o amor faz na igreja?",
       "verseRef": "1 Coríntios 8:1",
       "options": [
-        { "id": "a", "text": "incha" },
+        { "id": "a", "text": "divide" },
         { "id": "b", "text": "edifica" },
         { "id": "c", "text": "julga" }
       ],
@@ -472,7 +472,7 @@
       "evidenceSpan": "mas o amor edifica",
       "feedbackCorrect": "O amor edifica: constrói pessoas, em vez de inchá-las de saber.",
       "feedbackWrong": {
-        "a": "\"Incha\" é o efeito do saber, não do amor.",
+        "a": "O amor edifica; dividir não é o verbo deste versículo.",
         "c": "\"Julga\" aparece em 8:2; o verbo do amor em 8:1 é \"edifica\"."
       },
       "hint": "É o verbo oposto a \"incha\".",

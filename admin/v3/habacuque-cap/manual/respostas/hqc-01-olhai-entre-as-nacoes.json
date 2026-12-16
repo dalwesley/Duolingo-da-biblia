@@ -167,15 +167,15 @@
       "evidence": ["Habacuque 1:9"],
       "options": [
         { "id": "a", "text": "Para praticar a violência" },
-        { "id": "b", "text": "Para edificar o templo" },
-        { "id": "c", "text": "Para plantar figueiras" },
-        { "id": "d", "text": "Para ensinar a Lei" }
+        { "id": "b", "text": "Para soltar os prisioneiros" },
+        { "id": "c", "text": "Para devolver as moradas" },
+        { "id": "d", "text": "Para pedir paz ao povo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto fala de violência, não de edificar o templo.",
-        "c": "Não há plantio de figueiras neste versículo.",
-        "d": "O trecho não fala de ensinar a Lei."
+        "b": "O versículo diz que congregarão os prisioneiros, não que os soltarão.",
+        "c": "Eles vêm para tomar moradas que não lhes pertencem.",
+        "d": "1:9 diz que virão para praticar a violência."
       }
     },
     {
@@ -208,13 +208,13 @@
       "evidence": ["Habacuque 1:12"],
       "options": [
         { "id": "a", "text": "juízo" },
-        { "id": "b", "text": "festa" },
-        { "id": "c", "text": "aliança" }
+        { "id": "b", "text": "favor" },
+        { "id": "c", "text": "louvor" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Festa\" não é a finalidade em 1:12.",
-        "c": "\"Aliança\" não aparece nessa cláusula."
+        "b": "1:12 os estabelece para juízo, não para favor.",
+        "c": "1:12 os funda para juízo, não para louvor."
       }
     },
     {
@@ -234,12 +234,12 @@
       },
       "options": [
         { "id": "a", "text": "Deus suscita juízo estranho" },
-        { "id": "b", "text": "Caldeus agem sem Deus" },
+        { "id": "b", "text": "Caldeus agem por conta própria" },
         { "id": "c", "text": "Profeta já entende tudo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto diz que Deus os suscita.",
+        "b": "O texto diz que o Senhor suscita os caldeus.",
         "c": "O trecho mostra perplexidade, não compreensão plena."
       }
     },
@@ -289,15 +289,15 @@
       "evidence": ["Habacuque 1:5–6"],
       "options": [
         { "id": "a", "text": "Deus suscita os caldeus como juízo que espanta" },
-        { "id": "b", "text": "Os caldeus avançam sem qualquer papel de Deus" },
-        { "id": "c", "text": "A obra grandiosa é só bênção sem juízo" },
-        { "id": "d", "text": "O profeta inventa a nação sem revelação" }
+        { "id": "b", "text": "Os caldeus avançam por iniciativa própria" },
+        { "id": "c", "text": "A obra grandiosa é bênção sobre o povo" },
+        { "id": "d", "text": "O profeta inventa a nação na própria queixa" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O Senhor diz \"suscito os caldeus\".",
-        "c": "O texto fala de juízo e disciplina.",
-        "d": "A obra é declarada por Deus, não inventada."
+        "b": "O Senhor diz: eis que suscito os caldeus.",
+        "c": "A obra suscita os caldeus para juízo e disciplina.",
+        "d": "Deus mesmo declara a obra; o profeta não a inventa."
       }
     },
     {
@@ -330,13 +330,13 @@
       "evidence": ["Habacuque 1:12"],
       "options": [
         { "id": "a", "text": "disciplina" },
-        { "id": "b", "text": "mercado" },
-        { "id": "c", "text": "exílio" }
+        { "id": "b", "text": "aliança" },
+        { "id": "c", "text": "vingança" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Mercado\" não aparece em 1:12.",
-        "c": "\"Exílio\" não é a palavra final dessa frase."
+        "b": "1:12 os funda para disciplina, não para aliança.",
+        "c": "A palavra final é disciplina, não vingança."
       }
     },
     {
@@ -353,12 +353,12 @@
       "passageB": { "ref": "Jeremias 25:8–9" },
       "options": [
         { "id": "a", "text": "Babilônia como instrumento" },
-        { "id": "b", "text": "Nação sem nenhum papel" },
+        { "id": "b", "text": "Nação que age por conta própria" },
         { "id": "c", "text": "Promessa de paz imediata" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Deus suscita e envia a nação.",
+        "b": "Deus suscita os caldeus, e Jeremias envia Nabucodonosor.",
         "c": "O tom é de juízo, não de paz imediata."
       }
     },
@@ -408,7 +408,7 @@
       "evidence": ["Habacuque 1:6"],
       "options": [
         { "id": "a", "text": "Deus age de modos espantosos e o justo pergunta" },
-        { "id": "b", "text": "Os caldeus avançam sem Deus" },
+        { "id": "b", "text": "Os caldeus avançam por conta própria" },
         { "id": "c", "text": "Deus aprova a violência como bem moral" },
         { "id": "d", "text": "O profeta não luta nem pergunta" }
       ],

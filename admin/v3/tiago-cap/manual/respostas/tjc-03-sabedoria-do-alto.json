@@ -163,17 +163,17 @@
       "verseRef": "Tiago 3:15",
       "options": [
         { "id": "a", "text": "Do alto" },
-        { "id": "b", "text": "Da tradição dos antigos" },
-        { "id": "c", "text": "Dos mestres da lei" },
-        { "id": "d", "text": "Da experiência dos pobres" }
+        { "id": "b", "text": "Da terra" },
+        { "id": "c", "text": "Do animal" },
+        { "id": "d", "text": "Do demônio" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Essa sabedoria não vem do alto",
       "feedbackCorrect": "O texto diz que essa sabedoria não vem do alto.",
       "feedbackWrong": {
-        "b": "O versículo não fala de tradição dos antigos, mas de uma origem que não é do alto.",
-        "c": "Os mestres da lei não aparecem no versículo.",
-        "d": "A experiência dos pobres não é citada; o texto fala de origem."
+        "b": "Terrena é o que ela é; a origem negada é o alto.",
+        "c": "Animal é o que o versículo afirma; negado é o alto.",
+        "d": "Demoníaca descreve essa sabedoria; ela é que não vem do alto."
       },
       "hint": "Veja a negação logo no começo do versículo.",
       "learningObjective": "Reconhecer de onde essa sabedoria não vem.",
@@ -206,15 +206,15 @@
       "verseRef": "Tiago 3:17",
       "options": [
         { "id": "a", "text": "pura" },
-        { "id": "b", "text": "rica" },
-        { "id": "c", "text": "veloz" }
+        { "id": "b", "text": "terrena" },
+        { "id": "c", "text": "amarga" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "A sabedoria que vem do alto é, primeiramente, pura",
       "feedbackCorrect": "A primeira marca da sabedoria do alto é a pureza.",
       "feedbackWrong": {
-        "b": "Riqueza não é traço da sabedoria do alto no versículo.",
-        "c": "Velocidade não aparece na lista de traços do versículo."
+        "b": "Terrena é a outra sabedoria, a de 3:15, não a do alto.",
+        "c": "Amarga é a inveja de 3:14; a do alto é, primeiro, pura."
       },
       "hint": "Veja a primeira característica da lista.",
       "learningObjective": "Lembrar a primeira marca da sabedoria do alto.",
@@ -232,14 +232,14 @@
       },
       "options": [
         { "id": "a", "text": "Sabedoria mostrada em boas ações" },
-        { "id": "b", "text": "Sabedoria provada só por palavras" },
+        { "id": "b", "text": "Sabedoria provada no discurso" },
         { "id": "c", "text": "Sabedoria guardada em segredo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Mostre por meio de suas boas ações",
       "feedbackCorrect": "Tiago responde à pergunta mandando mostrar a sabedoria em boas ações.",
       "feedbackWrong": {
-        "b": "Tiago pede ações, e não palavras, como prova da sabedoria.",
+        "b": "Tiago pede boas ações, não o discurso, como prova.",
         "c": "O versículo manda mostrar a sabedoria, e não escondê-la."
       },
       "hint": "Veja o que Tiago manda fazer depois de perguntar quem é sábio.",
@@ -291,7 +291,7 @@
         { "id": "a", "text": "Inveja e facção geram desordem e maldade" },
         { "id": "b", "text": "A inveja ajuda a comunidade a crescer" },
         { "id": "c", "text": "A confusão é que dá origem à inveja" },
-        { "id": "d", "text": "A inveja só prejudica quem a sente" }
+        { "id": "d", "text": "A inveja fica restrita a quem a sente" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "onde há inveja e sentimento faccioso, ali há confusão",
@@ -299,7 +299,7 @@
       "feedbackWrong": {
         "b": "O texto mostra o oposto: onde há inveja, há confusão.",
         "c": "A ordem é inversa: a inveja vem antes e produz a confusão.",
-        "d": "O texto fala de confusão e coisas más ao redor, e não só de quem inveja."
+        "d": "O texto fala de confusão e coisas más ao redor, não de um dano privado."
       },
       "hint": "Veja o que existe \"ali\", onde há inveja.",
       "learningObjective": "Relacionar a inveja aos seus efeitos na comunidade.",
@@ -356,14 +356,14 @@
       "options": [
         { "id": "a", "text": "Bênção para quem promove a paz" },
         { "id": "b", "text": "Paz como fuga da justiça" },
-        { "id": "c", "text": "Paz só para os fortes" }
+        { "id": "c", "text": "Paz guardada para os fortes" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "para os que promovem a paz",
       "feedbackCorrect": "Tiago e Jesus ligam a paz a uma recompensa para quem a promove.",
       "feedbackWrong": {
         "b": "Em Tiago, a paz é o solo da justiça, e não fuga dela.",
-        "c": "Nenhum dos textos limita a paz aos fortes; falam de quem a promove."
+        "c": "Nenhum dos textos reserva a paz aos fortes; falam de quem a promove."
       },
       "hint": "Compare o que os dois textos dizem de quem promove a paz.",
       "learningObjective": "Ligar o fruto da paz em Tiago à bem-aventurança de Jesus.",
@@ -414,7 +414,7 @@
         { "id": "a", "text": "Inveja e facção: sabedoria que não é de Deus" },
         { "id": "b", "text": "A inveja é sinal de zelo por uma boa causa" },
         { "id": "c", "text": "Toda sabedoria vem do alto, mesmo com contendas" },
-        { "id": "d", "text": "A confusão é só falta de organização" }
+        { "id": "d", "text": "A confusão é falha de organização" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Essa sabedoria não vem do alto; antes, é terrena, animal e demoníaca",

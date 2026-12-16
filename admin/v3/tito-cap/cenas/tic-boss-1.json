@@ -355,7 +355,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fúria"
+          "text": "justiça"
         },
         {
           "id": "b",
@@ -363,7 +363,7 @@
         },
         {
           "id": "c",
-          "text": "riqueza"
+          "text": "piedade"
         }
       ],
       "correctOptionId": "b",
@@ -371,8 +371,8 @@
       "evidenceSpan": "embelezar a doutrina de Deus, nosso Salvador",
       "feedbackCorrect": "A conduta embeleza a doutrina.",
       "feedbackWrong": {
-        "a": "É doutrina.",
-        "c": "Não é riqueza."
+        "a": "O que se embeleza é a doutrina, não a justiça.",
+        "c": "O texto nomeia a doutrina de Deus, nosso Salvador."
       },
       "hint": "Não é o que se furta; é o que a fidelidade honra.",
       "learningObjective": "Lembrar doutrina.",
@@ -403,11 +403,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Casas fortalecidas pelo erro"
+          "text": "Ensino que edifica as casas"
         },
         {
           "id": "b",
-          "text": "Ensino sem efeito"
+          "text": "Ganho que cura as casas"
         },
         {
           "id": "c",
@@ -419,8 +419,8 @@
       "evidenceSpan": "ensinando coisas que não devem, por avareza",
       "feedbackCorrect": "O transtorno vem ligado à avareza.",
       "feedbackWrong": {
-        "a": "Há transtorno, não fortalecimento.",
-        "b": "Há efeito: casas transtornadas."
+        "a": "O texto fala de transtorno, não de edificação.",
+        "b": "A avareza transtorna casas, não as cura."
       },
       "hint": "Veja o dano e o motivo.",
       "learningObjective": "Ligar ao dano do falso ensino.",
@@ -602,11 +602,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O fim é espalhar fábulas"
+          "text": "O fim é ganho para Tito"
         },
         {
           "id": "b",
-          "text": "A repreensão não tem finalidade"
+          "text": "A repreensão confirma as fábulas"
         },
         {
           "id": "c",
@@ -614,7 +614,7 @@
         },
         {
           "id": "d",
-          "text": "O rigor existe só para humilhar"
+          "text": "O rigor vale para os de fora"
         }
       ],
       "correctOptionId": "c",
@@ -622,9 +622,9 @@
       "evidenceSpan": "para que estejam sadios na fé",
       "feedbackCorrect": "O para que define o alvo.",
       "feedbackWrong": {
-        "a": "Fábulas devem ser evitadas.",
-        "b": "O texto declara o propósito.",
-        "d": "Há propósito pastoral."
+        "a": "O fim é que estejam sadios na fé, não o ganho.",
+        "b": "O alvo é a fé sadia; as fábulas devem ser evitadas.",
+        "d": "A ordem é repreender os que estão na comunidade."
       },
       "hint": "Olhe o para que.",
       "learningObjective": "Relacionar rigor e saúde da fé.",
@@ -692,7 +692,7 @@
       "options": [
         {
           "id": "a",
-          "text": "orgulhosos"
+          "text": "divididos"
         },
         {
           "id": "b",
@@ -700,7 +700,7 @@
         },
         {
           "id": "c",
-          "text": "indiferentes"
+          "text": "alegres"
         }
       ],
       "correctOptionId": "b",
@@ -708,8 +708,8 @@
       "evidenceSpan": "para que estejam sadios na fé",
       "feedbackCorrect": "Saúde da fé é o alvo.",
       "feedbackWrong": {
-        "a": "Não é orgulho.",
-        "c": "Não é indiferença."
+        "a": "O texto quer fé sadia, não divisão.",
+        "c": "Não é \"alegres\". O versículo diz \"sadios\"."
       },
       "hint": "O testemunho cretense puxa uma correção dura.",
       "learningObjective": "Lembrar sadios.",
@@ -744,11 +744,11 @@
         },
         {
           "id": "b",
-          "text": "Salvação negociada"
+          "text": "Salvos pelas boas obras"
         },
         {
           "id": "c",
-          "text": "Obras que merecem"
+          "text": "Mérito que Deus confere"
         }
       ],
       "correctOptionId": "a",
@@ -756,8 +756,8 @@
       "evidenceSpan": "não por meio das obras de justiça que realizamos",
       "feedbackCorrect": "Nos dois textos, a salvação não vem das obras.",
       "feedbackWrong": {
-        "b": "O elo é graça/misericórdia.",
-        "c": "Ambos negam o mérito."
+        "b": "Não é \"Salvos pelas boas obras\". O versículo diz \"Salvos sem obras\".",
+        "c": "Os dois textos negam o mérito das obras."
       },
       "hint": "Compare a exclusão das obras.",
       "learningObjective": "Relacionar graça sem obras.",
@@ -940,15 +940,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Repreensão sem propósito"
-        },
-        {
-          "id": "b",
           "text": "Obras compram a misericórdia"
         },
         {
+          "id": "b",
+          "text": "A vida segue alheia à doutrina"
+        },
+        {
           "id": "c",
-          "text": "Doutrina sem efeito na vida"
+          "text": "A repreensão perde o para quê"
         },
         {
           "id": "d",
@@ -960,9 +960,9 @@
       "evidenceSpan": "mas segundo a sua misericórdia, ele nos salvou",
       "feedbackCorrect": "Misericórdia, correção e conduta cabem juntos.",
       "feedbackWrong": {
-        "a": "Há para que em 1:13.",
-        "b": "O texto nega as obras como meio.",
-        "c": "Tito 2 liga doutrina e vida."
+        "a": "O texto nega as obras como meio.",
+        "b": "Tito 2 liga a sã doutrina à conduta.",
+        "c": "Tito 1:13 declara o para quê: a fé sadia."
       },
       "hint": "Una 1:13, 2:10 e 3:5.",
       "learningObjective": "Escolher a interpretação do bloco.",
@@ -1038,11 +1038,11 @@
         },
         {
           "id": "b",
-          "text": "indiferença"
+          "text": "vontade"
         },
         {
           "id": "c",
-          "text": "cobrança"
+          "text": "promessa"
         }
       ],
       "correctOptionId": "a",
@@ -1050,8 +1050,8 @@
       "evidenceSpan": "mas segundo a sua misericórdia",
       "feedbackCorrect": "O fundamento é a misericórdia.",
       "feedbackWrong": {
-        "b": "Há amor, não indiferença.",
-        "c": "Não é cobrança."
+        "b": "Não é \"vontade\". O versículo diz \"misericórdia\".",
+        "c": "Não é \"promessa\". O versículo diz \"misericórdia\"."
       },
       "hint": "O lavar e a renovação vêm do Espírito.",
       "learningObjective": "Lembrar misericórdia.",
@@ -1082,11 +1082,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Desprezar a juventude"
+          "text": "Corrigir a mocidade alheia"
         },
         {
           "id": "b",
-          "text": "Doutrina sem vida"
+          "text": "Palavra guardada em casa"
         },
         {
           "id": "c",
@@ -1098,8 +1098,8 @@
       "evidenceSpan": "seja um padrão de boas obras",
       "feedbackCorrect": "Nos dois textos, o líder deve ser exemplo.",
       "feedbackWrong": {
-        "a": "O chamado é ser exemplo.",
-        "b": "Ambos unem doutrina e vida."
+        "a": "O chamado é ser exemplo, não corrigir a idade.",
+        "b": "Os dois textos unem a doutrina à vida à vista."
       },
       "hint": "Compare padrão e exemplo.",
       "learningObjective": "Relacionar exemplo do líder.",

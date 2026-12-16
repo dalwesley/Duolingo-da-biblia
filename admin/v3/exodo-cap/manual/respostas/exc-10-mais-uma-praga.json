@@ -293,14 +293,14 @@
       "options": [
         { "id": "a", "text": "clamor" },
         { "id": "b", "text": "silêncio" },
-        { "id": "c", "text": "festa" }
+        { "id": "c", "text": "descanso" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Haverá um grande clamor",
       "feedbackCorrect": "Haverá um grande clamor.",
       "feedbackWrong": {
         "b": "Silêncio é em Israel.",
-        "c": "Não é festa."
+        "c": "Haverá um grande clamor em toda a terra do Egito."
       },
       "hint": "Grande ___.",
       "learningObjective": "Lembrar a reação do Egito.",
@@ -315,15 +315,15 @@
       "passageB": { "ref": "Êxodo 8:23" },
       "options": [
         { "id": "a", "text": "Distinção do povo" },
-        { "id": "b", "text": "Construção do véu" },
-        { "id": "c", "text": "Lista de reis" }
+        { "id": "b", "text": "Sofrimento igual nos dois" },
+        { "id": "c", "text": "Israel é que clama" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "fez distinção",
       "feedbackCorrect": "Nos dois, o Senhor distingue o seu povo.",
       "feedbackWrong": {
-        "b": "Não é o véu.",
-        "c": "Não há lista."
+        "b": "O Senhor fez distinção entre os egípcios e os israelitas.",
+        "c": "O clamor é no Egito; em Israel nem um cão rosnará."
       },
       "hint": "Mesma ação divina.",
       "learningObjective": "Relacionar distinção nas pragas.",
@@ -411,15 +411,15 @@
       "verseRef": "Êxodo 11:7",
       "options": [
         { "id": "a", "text": "rosnará" },
-        { "id": "b", "text": "voará" },
-        { "id": "c", "text": "nadará" }
+        { "id": "b", "text": "dormirá" },
+        { "id": "c", "text": "comerá" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nem mesmo um cão rosnará",
       "feedbackCorrect": "Nem um cão rosnará contra Israel.",
       "feedbackWrong": {
-        "b": "Não diz voará.",
-        "c": "Não diz nadará."
+        "b": "Entre os filhos de Israel, nem um cão rosnará.",
+        "c": "O versículo diz que nem um cão rosnará."
       },
       "hint": "Verbo depois de \"cão\".",
       "learningObjective": "Lembrar a imagem do silêncio.",
@@ -434,15 +434,15 @@
       "passageB": { "ref": "Êxodo 12:29" },
       "options": [
         { "id": "a", "text": "Primogênitos feridos" },
-        { "id": "b", "text": "Maná no deserto" },
-        { "id": "c", "text": "Tábuas da lei" }
+        { "id": "b", "text": "Gado de Israel morre" },
+        { "id": "c", "text": "Só o filho de Faraó" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "todo primogênito na terra do Egito morrerá",
       "feedbackCorrect": "O anúncio se cumpre na noite da Páscoa.",
       "feedbackWrong": {
-        "b": "Não é maná.",
-        "c": "Não são as tábuas."
+        "b": "Morrerá todo primogênito na terra do Egito, também dos animais.",
+        "c": "Desde o primogênito de Faraó até o da serva e dos animais."
       },
       "hint": "O que foi anunciado e cai.",
       "learningObjective": "Ligar anúncio e cumprimento.",

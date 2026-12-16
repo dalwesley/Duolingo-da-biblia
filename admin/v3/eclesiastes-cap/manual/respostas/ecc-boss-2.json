@@ -209,14 +209,14 @@
       "options": [
         { "id": "a", "text": "Lembrar o Criador cedo" },
         { "id": "b", "text": "Esquecer Deus na juventude" },
-        { "id": "c", "text": "Só agir com vento perfeito" }
+        { "id": "c", "text": "Lembrar o Criador nos dias ruins" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
       "feedbackCorrect": "O fechamento do bloco é lembrar o Criador cedo.",
       "feedbackWrong": {
         "b": "O texto manda lembrar.",
-        "c": "11:4 rejeita esperar o vento."
+        "c": "12:1 manda lembrar o Criador na juventude, antes dos dias ruins."
       },
       "hint": "Veja quando se deve lembrar.",
       "learningObjective": "Ligar o contexto ao lembrar cedo.",
@@ -304,7 +304,7 @@
         { "id": "a", "text": "Embora o pecador prospere, será bem com quem teme" },
         { "id": "b", "text": "Embora o pecador prospere, o temor não importa" },
         { "id": "c", "text": "Embora ninguém peque, todos temem" },
-        { "id": "d", "text": "Embora haja juízo, nunca será bem" }
+        { "id": "d", "text": "O pecador faz o mal porque será bem" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Embora o pecador faça o mal cem vezes",
@@ -312,7 +312,7 @@
       "feedbackWrong": {
         "b": "O texto afirma o bem de quem teme.",
         "c": "O cenário é o pecador que faz o mal.",
-        "d": "Será bem com quem teme."
+        "d": "8:12 diz que, embora o pecador faça o mal, será bem com quem teme."
       },
       "hint": "Ligue \"Embora\" ao bem de quem teme.",
       "learningObjective": "Relacionar concessão e temor.",
@@ -344,14 +344,14 @@
       "options": [
         { "id": "a", "text": "antes" },
         { "id": "b", "text": "depois" },
-        { "id": "c", "text": "nunca" }
+        { "id": "c", "text": "desde" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "antes que cheguem os dias ruins",
       "feedbackCorrect": "\"Antes\" marca o tempo do lembrar.",
       "feedbackWrong": {
         "b": "Não é depois.",
-        "c": "Há um tempo claro: antes."
+        "c": "O prazo marcado é antes que os dias ruins cheguem."
       },
       "hint": "Complete \"___ que cheguem\".",
       "learningObjective": "Lembrar o marcador temporal.",
@@ -460,7 +460,7 @@
       "verseRef": "Eclesiastes 12:1",
       "options": [
         { "id": "a", "text": "No fim, lembrar o Criador é o caminho que resta" },
-        { "id": "b", "text": "Só o vento perfeito importa no fim" },
+        { "id": "b", "text": "O Criador é que deve lembrar o homem" },
         { "id": "c", "text": "O temor a Deus é inútil" },
         { "id": "d", "text": "A juventude dispensa qualquer memória" }
       ],
@@ -468,7 +468,7 @@
       "evidenceSpan": "Lembre-se do seu Criador nos dias da sua juventude",
       "feedbackCorrect": "Luto, temor, ação e o lembrar do Criador fecham o arco.",
       "feedbackWrong": {
-        "b": "11:4 rejeita esperar o vento.",
+        "b": "12:1 diz: lembre-se do seu Criador nos dias da sua juventude.",
         "c": "8:12 afirma o bem de quem teme.",
         "d": "12:1 manda lembrar na juventude."
       },
@@ -502,14 +502,14 @@
       "options": [
         { "id": "a", "text": "semeie" },
         { "id": "b", "text": "espere" },
-        { "id": "c", "text": "retire" }
+        { "id": "c", "text": "recolha" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Pela manhã, semeie sua semente",
       "feedbackCorrect": "Semeie é a ação pedida.",
       "feedbackWrong": {
         "b": "O texto não manda esperar.",
-        "c": "À tarde a ordem é não retirar."
+        "c": "Recolha inverte o gesto da manhã; o texto manda semear a semente."
       },
       "hint": "Note a ação que a manhã pede, distinta da tarde.",
       "learningObjective": "Lembrar o verbo da semeadura.",
@@ -525,14 +525,14 @@
       "options": [
         { "id": "a", "text": "A vida é vapor breve" },
         { "id": "b", "text": "A vida humana é eterna aqui" },
-        { "id": "c", "text": "O fim nunca chega" }
+        { "id": "c", "text": "O homem volta da casa eterna" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o homem vai para sua casa eterna",
       "feedbackCorrect": "Os dois textos apontam a brevidade da vida sob o sol.",
       "feedbackWrong": {
         "b": "Ambos apontam o limite.",
-        "c": "Há casa eterna e vapor."
+        "c": "12:5 diz que o homem vai para sua casa eterna."
       },
       "hint": "Compare a casa eterna com a vida como vapor.",
       "learningObjective": "Ligar o fim ao vapor de Tiago.",

@@ -235,10 +235,10 @@
       "passageA": { "ref": "Mateus 12:50" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Quem faz a vontade do Pai celeste entra na família de Jesus."
+        "text": "Jesus ensina numa casa quando sua mãe e seus irmãos chegam do lado de fora."
       },
       "options": [
-        { "id": "a", "text": "Parentesco apenas de sangue" },
+        { "id": "a", "text": "Parentesco vindo do sangue" },
         { "id": "b", "text": "Repouso em lugar árido" },
         { "id": "c", "text": "Família pela vontade do Pai" }
       ],
@@ -544,15 +544,15 @@
       "verseRef": "Mateus 13:44",
       "options": [
         { "id": "a", "text": "tesouro" },
-        { "id": "b", "text": "dívida" },
-        { "id": "c", "text": "armadilha" }
+        { "id": "b", "text": "caminho" },
+        { "id": "c", "text": "poço" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "semelhante a um tesouro oculto no campo",
       "feedbackCorrect": "O reino dos céus é comparado a um tesouro oculto no campo.",
       "feedbackWrong": {
-        "b": "O texto não fala em dívida. A comparação é outro nome.",
-        "c": "Não há armadilha no versículo. O que está oculto é outro."
+        "b": "Não é \"caminho\". O versículo diz \"tesouro\".",
+        "c": "Não é \"poço\". O versículo diz \"tesouro\"."
       },
       "hint": "Veja a comparação logo no início.",
       "learningObjective": "Lembrar a imagem com que Jesus compara o reino dos céus.",
@@ -566,16 +566,16 @@
       "passageA": { "ref": "Mateus 11:29" },
       "passageB": { "ref": "Jeremias 6:16" },
       "options": [
-        { "id": "a", "text": "Valor acima dos pardais" },
+        { "id": "a", "text": "Caminho novo, longe do antigo" },
         { "id": "b", "text": "Descanso para a alma" },
-        { "id": "c", "text": "Família só de sangue" }
+        { "id": "c", "text": "Jugo pesado sobre a alma" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "descanso para a alma de vocês",
       "feedbackCorrect": "Jeremias já falava de descanso para a alma. Jesus oferece esse descanso.",
       "feedbackWrong": {
-        "a": "O valor acima dos pardais é Mateus 10, não o elo com Jeremias.",
-        "c": "A família de sangue não é o tema destes dois textos."
+        "a": "Não é \"Caminho novo, longe do antigo\". O versículo diz \"Descanso para a alma\".",
+        "c": "Não é \"Jugo pesado sobre a alma\". O versículo diz \"Descanso para a alma\"."
       },
       "hint": "Compare o convite de Jesus com a promessa do profeta.",
       "learningObjective": "Ligar o descanso prometido por Jesus à palavra de Jeremias.",

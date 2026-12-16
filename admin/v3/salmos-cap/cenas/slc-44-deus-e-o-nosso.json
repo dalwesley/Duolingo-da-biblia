@@ -231,15 +231,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Só no templo"
+          "text": "No romper do ano"
         },
         {
           "id": "b",
-          "text": "Só nas festas"
+          "text": "No pátio do templo"
         },
         {
           "id": "c",
-          "text": "Só de manhã"
+          "text": "Nas festas anuais"
         },
         {
           "id": "d",
@@ -251,9 +251,9 @@
       "evidenceSpan": "socorro bem presente nas tribulações",
       "feedbackCorrect": "Deus ajuda no aperto.",
       "feedbackWrong": {
-        "a": "Não só no templo.",
-        "b": "Não só nas festas.",
-        "c": "Não só de manhã."
+        "a": "Não há mês marcado; o socorro está nas tribulações (46:1).",
+        "b": "O verso liga o socorro às tribulações, não a um pátio (46:1).",
+        "c": "O socorro de Deus está presente nas tribulações, não nas festas (46:1)."
       },
       "hint": "Pense nos momentos difíceis.",
       "learningObjective": "Escolher a leitura que o texto sustenta (46:1).",
@@ -369,11 +369,11 @@
       "options": [
         {
           "id": "a",
-          "text": "As nações venceram Deus"
+          "text": "A voz das nações dissolveu os montes"
         },
         {
           "id": "b",
-          "text": "Deus ficou calado"
+          "text": "Os reinos gritaram e a terra ficou firme"
         },
         {
           "id": "c",
@@ -385,8 +385,8 @@
       "evidenceSpan": "Ele faz ouvir a Sua voz, e a terra se dissolve",
       "feedbackCorrect": "A voz de Deus basta.",
       "feedbackWrong": {
-        "a": "Elas não venceram.",
-        "b": "Ele falou."
+        "a": "Quem fala é Deus; a voz dele dissolve a terra, não a das nações (46:6).",
+        "b": "Deus faz ouvir a voz e a terra se dissolve; os reinos se abalam (46:6)."
       },
       "hint": "Veja o que acontece quando Deus fala.",
       "learningObjective": "Ligar o versículo ao seu contexto (46:6).",
@@ -488,15 +488,15 @@
         },
         {
           "id": "b",
-          "text": "Os muros da cidade"
-        },
-        {
-          "id": "c",
           "text": "Os carros dos reis"
         },
         {
+          "id": "c",
+          "text": "O rio da cidade"
+        },
+        {
           "id": "d",
-          "text": "As estrelas do céu"
+          "text": "As lanças quebradas"
         }
       ],
       "correctOptionId": "a",
@@ -504,9 +504,9 @@
       "evidenceSpan": "contemplai as obras do SENHOR",
       "feedbackCorrect": "Olhar o que Deus fez.",
       "feedbackWrong": {
-        "b": "Não são muros.",
-        "c": "Não são carros.",
-        "d": "Não são estrelas."
+        "b": "Não são carros.",
+        "c": "O rio alegra a cidade em 46:4; aqui o olhar é para as obras do Senhor (46:8).",
+        "d": "As lanças aparecem em 46:9; o convite é contemplar as obras do Senhor (46:8)."
       },
       "hint": "Pense no que Deus efetuou na terra.",
       "learningObjective": "Escolher a leitura que o texto sustenta (46:8).",
@@ -574,11 +574,11 @@
       "options": [
         {
           "id": "a",
-          "text": "saudade"
+          "text": "libertador"
         },
         {
           "id": "b",
-          "text": "fraqueza"
+          "text": "escudo"
         },
         {
           "id": "c",
@@ -590,8 +590,8 @@
       "evidenceSpan": "Deus é nosso refúgio e fortaleza",
       "feedbackCorrect": "Deus protege.",
       "feedbackWrong": {
-        "a": "Saudade muda o sentido.",
-        "b": "Fraqueza inverte o sentido."
+        "a": "Não é \"libertador\". O versículo diz \"fortaleza\".",
+        "b": "Não é \"escudo\". O versículo diz \"fortaleza\"."
       },
       "hint": "Pense num muro que protege.",
       "learningObjective": "Lembrar a palavra exata do versículo (46:1).",
@@ -626,7 +626,7 @@
         },
         {
           "id": "b",
-          "text": "Só os anjos estão conosco"
+          "text": "O anjo recebe o nome Emanuel"
         },
         {
           "id": "c",
@@ -639,7 +639,7 @@
       "feedbackCorrect": "Mateus mostra Deus conosco em Jesus.",
       "feedbackWrong": {
         "a": "Ele está perto.",
-        "b": "É Deus mesmo."
+        "b": "Mateus 1:23 explica Emanuel: Deus conosco, não um anjo."
       },
       "hint": "Veja o nome dado ao menino em Mateus 1:23.",
       "learningObjective": "Ligar o versículo ao seu contexto (46:7).",
@@ -746,7 +746,7 @@
         },
         {
           "id": "c",
-          "text": "Deus visita a cidade só à noite"
+          "text": "Deus acode a cidade no entardecer"
         },
         {
           "id": "d",
@@ -759,7 +759,7 @@
       "feedbackCorrect": "A presença dá firmeza.",
       "feedbackWrong": {
         "b": "Não são muros.",
-        "c": "Ele ajuda de manhã.",
+        "c": "Deus está no meio dela e a ajuda desde o romper da manhã (46:5).",
         "d": "O rio alegra."
       },
       "hint": "Pense em quem está no meio dela.",
@@ -832,11 +832,11 @@
         },
         {
           "id": "b",
-          "text": "mercado"
+          "text": "palácio"
         },
         {
           "id": "c",
-          "text": "deserto"
+          "text": "monte"
         }
       ],
       "correctOptionId": "a",
@@ -844,8 +844,8 @@
       "evidenceSpan": "o santuário onde habita o Altíssimo",
       "feedbackCorrect": "A cidade é morada de Deus.",
       "feedbackWrong": {
-        "b": "Mercado muda o sentido.",
-        "c": "Deserto muda o sentido."
+        "b": "O lugar onde habita o Altíssimo é o santuário, não um palácio (46:4).",
+        "c": "Não é \"monte\". O versículo diz \"santuário\"."
       },
       "hint": "Lembre a cidade de Deus citada antes.",
       "learningObjective": "Lembrar a palavra exata do versículo (46:4).",

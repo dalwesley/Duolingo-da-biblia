@@ -166,7 +166,7 @@
         { "id": "a", "text": "Ceifará com abundância" },
         { "id": "b", "text": "Ceifará pouco" },
         { "id": "c", "text": "Não ceifará nada" },
-        { "id": "d", "text": "Ceifará só tristeza" }
+        { "id": "d", "text": "Ceifará com atraso" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "aquele que semeia com abundância, também ceifará com abundância",
@@ -174,7 +174,7 @@
       "feedbackWrong": {
         "b": "Ceifar pouco corresponde a semear pouco.",
         "c": "O texto promete ceifa com abundância.",
-        "d": "O contraste é pouco e abundância, não tristeza."
+        "d": "Quem semeia com abundância ceifa com abundância."
       },
       "hint": "Note o que a semeadura abundante devolve na colheita.",
       "learningObjective": "Observar a proporção semear–ceifar.",
@@ -207,14 +207,14 @@
       "verseRef": "2 Coríntios 9:10",
       "options": [
         { "id": "a", "text": "semeadura" },
-        { "id": "b", "text": "tristeza" },
+        { "id": "b", "text": "riqueza" },
         { "id": "c", "text": "necessidade" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "multiplicará a vossa semeadura",
       "feedbackCorrect": "Ele multiplicará a semeadura e aumentará os frutos.",
       "feedbackWrong": {
-        "b": "O texto fala de multiplicar a semeadura.",
+        "b": "Não é \"riqueza\". O versículo diz \"semeadura\".",
         "c": "O texto fala de multiplicar a semeadura."
       },
       "hint": "Repare no que Deus multiplica para o semeador.",
@@ -237,14 +237,14 @@
       "options": [
         { "id": "a", "text": "Oferta que gera graças" },
         { "id": "b", "text": "Oferta que gera orgulho" },
-        { "id": "c", "text": "Oferta sem qualquer fruto" }
+        { "id": "c", "text": "Oferta que empobrece o santo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "resulta em muitas graças a Deus",
       "feedbackCorrect": "O ministério da oferta resulta em muitas graças a Deus.",
       "feedbackWrong": {
         "b": "O resultado nomeado é graças a Deus.",
-        "c": "O versículo fala de fruto: graças a Deus."
+        "c": "O ministério supre os santos e resulta em muitas graças a Deus."
       },
       "hint": "Veja o resultado do ministério.",
       "learningObjective": "Ligar a oferta às graças a Deus.",
@@ -359,15 +359,15 @@
       "passageB": { "ref": "Lucas 6:38" },
       "options": [
         { "id": "a", "text": "A medida do dar volta" },
-        { "id": "b", "text": "Dar nunca tem volta" },
-        { "id": "c", "text": "Só receber importa" }
+        { "id": "b", "text": "O dar se encerra na mão" },
+        { "id": "c", "text": "Receber é o que conta" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "aquele que semeia com abundância, também ceifará com abundância",
       "feedbackCorrect": "Nos dois textos, a medida do dar retorna em abundância.",
       "feedbackWrong": {
         "b": "Os dois textos falam de retorno generoso.",
-        "c": "O foco é dar e ceifar, não só receber."
+        "c": "O foco é dar e ceifar na mesma medida."
       },
       "hint": "Compare medida e retorno.",
       "learningObjective": "Relacionar semeadura e medida em Lucas.",
@@ -418,7 +418,7 @@
         { "id": "a", "text": "Dar com alegria faz a graça transbordar em louvor" },
         { "id": "b", "text": "Dar com tristeza é o ideal de Deus" },
         { "id": "c", "text": "A oferta não chega a produzir graças a Deus" },
-        { "id": "d", "text": "Só quem semeia pouco agrada a Deus" }
+        { "id": "d", "text": "Quem semeia pouco é quem agrada a Deus" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Deus ama quem dá com alegria",
@@ -426,7 +426,7 @@
       "feedbackWrong": {
         "b": "9:7 exclui a tristeza.",
         "c": "9:12 fala de muitas graças a Deus.",
-        "d": "9:6 valoriza a semeadura abundante."
+        "d": "Quem semeia com abundância também ceifa com abundância."
       },
       "hint": "Una alegria, graça e graças a Deus.",
       "learningObjective": "Escolher a leitura sustentável da semeadura.",
@@ -459,14 +459,14 @@
       "verseRef": "2 Coríntios 9:7",
       "options": [
         { "id": "a", "text": "alegria" },
-        { "id": "b", "text": "tristeza" },
+        { "id": "b", "text": "medo" },
         { "id": "c", "text": "opressão" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Deus ama quem dá com alegria",
       "feedbackCorrect": "A palavra que carrega o sentido é alegria.",
       "feedbackWrong": {
-        "b": "O texto exclui a tristeza.",
+        "b": "Deus ama quem dá com alegria, não com medo.",
         "c": "O texto aponta alegria, não opressão."
       },
       "hint": "Repare no modo de dar que Deus ama neste verso.",
@@ -483,14 +483,14 @@
       "options": [
         { "id": "a", "text": "Quem dá ainda multiplica" },
         { "id": "b", "text": "Reter sempre prospera" },
-        { "id": "c", "text": "Semente nunca cresce" }
+        { "id": "c", "text": "A semente fica no chão" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "multiplicará a vossa semeadura",
       "feedbackCorrect": "Nos dois textos, a generosidade encontra multiplicação.",
       "feedbackWrong": {
         "b": "Provérbios contrapõe quem retém e sofre prejuízo.",
-        "c": "Paulo fala de multiplicar a semeadura."
+        "c": "Deus multiplica a semeadura e os frutos da justiça."
       },
       "hint": "Compare multiplicar e prosperar.",
       "learningObjective": "Ligar a semeadura à sabedoria de Provérbios.",

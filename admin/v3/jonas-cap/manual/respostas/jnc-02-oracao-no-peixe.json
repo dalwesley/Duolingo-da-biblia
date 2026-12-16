@@ -174,16 +174,16 @@
       "options": [
         { "id": "a", "text": "Vomitou Jonas na terra" },
         { "id": "b", "text": "Levou Jonas de volta a Társis" },
-        { "id": "c", "text": "Engoliu também os marinheiros" },
-        { "id": "d", "text": "Ficou em silêncio sem agir" }
+        { "id": "c", "text": "Devolveu Jonas ao convés" },
+        { "id": "d", "text": "Recusou a ordem do Senhor" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "ele vomitou a Jonas na terra",
       "feedbackCorrect": "O Senhor fala, e o peixe vomita Jonas na terra.",
       "feedbackWrong": {
         "b": "O texto diz que Jonas foi vomitado na terra, não a Társis.",
-        "c": "Só Jonas é mencionado saindo do peixe.",
-        "d": "O peixe obedece: vomita Jonas."
+        "c": "O peixe vomita Jonas na terra, não o devolve ao convés.",
+        "d": "O peixe obedece e vomita Jonas na terra."
       },
       "hint": "Leia a ação do peixe no fim do versículo.",
       "learningObjective": "Observar a saída de Jonas do peixe.",
@@ -216,15 +216,15 @@
       "verseRef": "Jonas 2:9",
       "options": [
         { "id": "a", "text": "SENHOR" },
-        { "id": "b", "text": "PEIXE" },
-        { "id": "c", "text": "JONAS" }
+        { "id": "b", "text": "REI" },
+        { "id": "c", "text": "PROFETA" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Ao SENHOR pertence a salvação",
       "feedbackCorrect": "Jonas confessa: a salvação pertence ao Senhor.",
       "feedbackWrong": {
-        "b": "O peixe obedece; a salvação é do Senhor.",
-        "c": "Jonas recebe; quem salva é o Senhor."
+        "b": "Não é \"REI\". O versículo diz \"SENHOR\".",
+        "c": "Não é \"PROFETA\". O versículo diz \"SENHOR\"."
       },
       "hint": "Veja a última frase do versículo.",
       "learningObjective": "Lembrar a quem pertence a salvação.",
@@ -238,7 +238,7 @@
       "passageA": { "ref": "Jonas 2:2" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Na angústia, o clamor de Jonas encontra resposta do Senhor."
+        "text": "Jonas está dentro do grande peixe e ora ao Senhor."
       },
       "options": [
         { "id": "a", "text": "O Senhor não ouve" },
@@ -300,7 +300,7 @@
       "options": [
         { "id": "a", "text": "Quando a alma desfalecia, ele se lembrou do Senhor" },
         { "id": "b", "text": "Quando a alma desfalecia, ele abandonou a oração" },
-        { "id": "c", "text": "Ele só orou depois de já estar em terra firme" },
+        { "id": "c", "text": "Ele orou quando já pisava em terra firme" },
         { "id": "d", "text": "Ele se lembrou dos ídolos vãos, não do Senhor" }
       ],
       "correctOptionId": "a",
@@ -343,14 +343,14 @@
       "options": [
         { "id": "a", "text": "esqueci" },
         { "id": "b", "text": "lembrei" },
-        { "id": "c", "text": "calei" }
+        { "id": "c", "text": "queixei" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "eu me lembrei do Senhor",
       "feedbackCorrect": "No desfalecimento, ele se lembrou do Senhor e a oração subiu.",
       "feedbackWrong": {
         "a": "O texto diz o contrário: ele se lembrou.",
-        "c": "Ele não se cala: a oração sobe ao templo."
+        "c": "Não é \"queixei\". O versículo diz \"lembrei\"."
       },
       "hint": "Veja o verbo ligado ao Senhor no meio do versículo.",
       "learningObjective": "Compreender a lembrança do Senhor na angústia.",
@@ -366,7 +366,7 @@
       "options": [
         { "id": "a", "text": "Clamar na angústia" },
         { "id": "b", "text": "Silêncio diante de Deus" },
-        { "id": "c", "text": "Fuga sem oração" }
+        { "id": "c", "text": "O abismo impede o clamor" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Na minha angústia, clamei ao Senhor",
@@ -374,7 +374,7 @@
       "feedbackCorrect": "Nos dois textos, o clamor na angústia chega ao Senhor.",
       "feedbackWrong": {
         "b": "Ambos falam de clamor, não de silêncio.",
-        "c": "Jonas e o salmista clamam; não fogem sem orar."
+        "c": "Nos dois textos o clamor sai da angústia e é ouvido."
       },
       "hint": "Compare o começo das duas orações.",
       "learningObjective": "Relacionar o clamor de Jonas ao clamor dos Salmos."
@@ -423,7 +423,7 @@
       "options": [
         { "id": "a", "text": "Na angústia ele clama, e a salvação vem do Senhor" },
         { "id": "b", "text": "A angústia prova que o Senhor não ouve" },
-        { "id": "c", "text": "Jonas se salva só pelo próprio esforço" },
+        { "id": "c", "text": "Jonas se salva pelo próprio esforço no mar" },
         { "id": "d", "text": "No peixe ele abandona a esperança do templo" }
       ],
       "correctOptionId": "a",
@@ -431,7 +431,7 @@
       "feedbackCorrect": "O clamor é ouvido, e Jonas confessa: a salvação é do Senhor.",
       "feedbackWrong": {
         "b": "2:2 diz que o Senhor respondeu e ouviu.",
-        "c": "2:9–10 apontam o Senhor, não o esforço de Jonas.",
+        "c": "Jonas 2:9 diz que a salvação pertence ao Senhor.",
         "d": "2:4 e 2:7 ainda falam do santo templo."
       },
       "hint": "Una o clamor de 2:2 com a confissão de 2:9.",
@@ -489,7 +489,7 @@
       "options": [
         { "id": "a", "text": "Jonas e o Filho do Homem" },
         { "id": "b", "text": "Negação da ressurreição" },
-        { "id": "c", "text": "Fuga sem retorno" }
+        { "id": "c", "text": "Jonas permanece no peixe" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "do ventre do peixe",

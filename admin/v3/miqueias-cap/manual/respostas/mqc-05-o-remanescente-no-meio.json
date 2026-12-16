@@ -244,7 +244,7 @@
       "passageA": { "ref": "Miqueias 5:7" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Senhor corta ídolos e fortalezas para o remanescente depender só dele."
+        "text": "Miqueias descreve o futuro do povo de Jacó entre as nações."
       },
       "options": [
         { "id": "a", "text": "Dependência só do Senhor" },
@@ -348,13 +348,13 @@
       "evidence": ["Miqueias 5:6"],
       "options": [
         { "id": "a", "text": "Assim" },
-        { "id": "b", "text": "Talvez" },
-        { "id": "c", "text": "Nunca" }
+        { "id": "b", "text": "Antes" },
+        { "id": "c", "text": "Porém" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Talvez\" não aparece em 5:6.",
-        "c": "\"Nunca\" não introduz o livramento."
+        "b": "Não é \"Antes\". O versículo diz \"Assim\".",
+        "c": "Porém não introduz 5:6; o livramento começa com Assim."
       }
     },
     {
@@ -371,12 +371,12 @@
       "passageB": { "ref": "Oséias 14:3" },
       "options": [
         { "id": "a", "text": "Não confiar em cavalos" },
-        { "id": "b", "text": "Confiança só em carros" },
+        { "id": "b", "text": "Confiança posta nos carros" },
         { "id": "c", "text": "Fortalezas eternas do povo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos cortam ou rejeitam essa confiança.",
+        "b": "Miqueias elimina os carros, e Oseias recusa ir montado em cavalos.",
         "c": "As fortalezas são deitadas abaixo."
       }
     },
@@ -430,13 +430,13 @@
         { "id": "a", "text": "O remanescente depende do Senhor, não de ídolos" },
         { "id": "b", "text": "Cavalos e fortalezas devem ser a base da fé" },
         { "id": "c", "text": "Os ídolos podem ficar ao lado do Senhor" },
-        { "id": "d", "text": "O remanescente deve esperar só pelo homem" }
+        { "id": "d", "text": "O remanescente deve esperar pelo homem" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "5:10–11 cortam cavalos e fortalezas.",
         "c": "5:13 elimina os ídolos.",
-        "d": "5:7 nega depender do homem."
+        "d": "5:7 diz que não esperam pelo homem nem dependem dele."
       }
     },
     {
@@ -472,12 +472,12 @@
       "options": [
         { "id": "a", "text": "império" },
         { "id": "b", "text": "remanescente" },
-        { "id": "c", "text": "mercado" }
+        { "id": "c", "text": "rebanho" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Império\" não nomeia o restante em 5:7.",
-        "c": "\"Mercado\" não aparece no versículo."
+        "c": "5:7 chama o grupo de remanescente, não de rebanho."
       }
     },
     {
@@ -494,12 +494,12 @@
       "passageB": { "ref": "Zacarias 4:6" },
       "options": [
         { "id": "a", "text": "Não por força, pelo Espírito" },
-        { "id": "b", "text": "Vitória só por cavalos" },
+        { "id": "b", "text": "Vitória apoiada em cavalos" },
         { "id": "c", "text": "Confiança nas fortalezas" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos rejeitam essa lógica.",
+        "b": "Zacarias diz que não é por força; Miqueias corta os cavalos.",
         "c": "As fortalezas são cortadas em Miquéias."
       }
     }

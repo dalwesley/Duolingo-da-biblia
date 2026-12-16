@@ -165,16 +165,16 @@
       "options": [
         { "id": "a", "text": "Nada de novo" },
         { "id": "b", "text": "Sempre algo inédito" },
-        { "id": "c", "text": "Só o que os reis inventam" },
-        { "id": "d", "text": "Apenas o que os rios trazem" }
+        { "id": "c", "text": "O que foi feito de outro modo" },
+        { "id": "d", "text": "O que já houve nos séculos" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
       "feedbackCorrect": "O texto conclui: nada há de novo debaixo do sol.",
       "feedbackWrong": {
         "b": "O versículo nega a novidade, e não a afirma.",
-        "c": "O texto não restringe a novidade a reis.",
-        "d": "Os rios ilustram o ciclo; a conclusão é mais ampla."
+        "c": "1:9 diz que o que se fez, isso se repetirá; nada há de novo.",
+        "d": "1:10 diz que isso já existiu nos séculos; por isso nada é novo."
       },
       "hint": "Leia a conclusão depois de \"portanto\".",
       "learningObjective": "Reconhecer a afirmação de que nada é novo debaixo do sol.",
@@ -333,14 +333,14 @@
       "verseRef": "Eclesiastes 1:9",
       "options": [
         { "id": "a", "text": "portanto" },
-        { "id": "b", "text": "embora" },
+        { "id": "b", "text": "ainda" },
         { "id": "c", "text": "jamais" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
       "feedbackCorrect": "\"Portanto\" carrega o resultado: da repetição segue a falta de novidade.",
       "feedbackWrong": {
-        "b": "O texto não usa \"embora\" neste ponto.",
+        "b": "Não é \"ainda\". O versículo diz \"portanto\".",
         "c": "\"Jamais\" não é a palavra que marca a conclusão."
       },
       "hint": "Ache a palavra entre vírgulas antes de \"de novo\".",
@@ -356,14 +356,14 @@
       "passageB": { "ref": "Romanos 8:20" },
       "options": [
         { "id": "a", "text": "Criação sujeita à vaidade" },
-        { "id": "b", "text": "Criação sem qualquer limite" },
+        { "id": "b", "text": "Criação sujeita por si mesma" },
         { "id": "c", "text": "Criação já plenamente nova" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nada há, portanto, de novo debaixo do sol",
       "feedbackCorrect": "Os dois textos falam da criação marcada pela vaidade e pela repetição.",
       "feedbackWrong": {
-        "b": "Os textos apontam limite e sujeição, não liberdade sem freio.",
+        "b": "Romanos 8:20 diz que a criação está sujeita, não por sua própria vontade.",
         "c": "Eclesiastes nega a novidade; Romanos ainda fala de gemido."
       },
       "hint": "Compare o cansaço debaixo do sol com a sujeição da criação.",
@@ -479,14 +479,14 @@
       "passageB": { "ref": "Salmos 90:2" },
       "options": [
         { "id": "a", "text": "Deus permanece além dos ciclos" },
-        { "id": "b", "text": "As gerações nunca esquecem" },
+        { "id": "b", "text": "As gerações guardam a lembrança" },
         { "id": "c", "text": "O tempo humano é eterno" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Não há lembrança das coisas que ocorreram no passado",
       "feedbackCorrect": "As gerações esquecem; o Senhor permanece de eternidade a eternidade.",
       "feedbackWrong": {
-        "b": "Eclesiastes 1:11 diz que não há lembrança.",
+        "b": "1:11 diz que não há lembrança das coisas que ocorreram no passado.",
         "c": "O contraste é o oposto: o tempo humano passa."
       },
       "hint": "Compare a memória curta humana com a permanência de Deus.",

@@ -167,7 +167,7 @@
         { "id": "a", "text": "Não entendem o que Jesus quer dizer" },
         { "id": "b", "text": "Já conhecem a hora da volta dele" },
         { "id": "c", "text": "Já pedem ao Pai em nome de Jesus" },
-        { "id": "d", "text": "Festejam com o mundo a despedida" }
+        { "id": "d", "text": "Celebram com o mundo a despedida" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Não entendemos o que ele quer dizer.",
@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "b": "O texto mostra o contrário: eles não entendem a frase.",
         "c": "Pedir em nome de Jesus vem depois; aqui eles só confessam a dúvida.",
-        "d": "Eles estão confusos, não em festa; a fala é de quem não entendeu."
+        "d": "Eles estão confusos; a fala é de quem não entendeu."
       },
       "hint": "Olhe a frase depois da pergunta deles.",
       "learningObjective": "Reconhecer que os discípulos não entendem a frase de Jesus.",
@@ -233,15 +233,15 @@
         "text": "A tristeza de agora não é o ponto final dos discípulos."
       },
       "options": [
-        { "id": "a", "text": "Tristeza sem saída agora" },
+        { "id": "a", "text": "Tristeza fechada por agora" },
         { "id": "b", "text": "Alegria que ninguém tira" },
-        { "id": "c", "text": "Só um reencontro breve" }
+        { "id": "c", "text": "Um reencontro que passa" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a vossa alegria ninguém poderá tirar",
       "feedbackCorrect": "O versículo termina numa alegria que eles não vão perder.",
       "feedbackWrong": {
-        "a": "O contexto nega uma tristeza sem saída; o versículo abre outra saída.",
+        "a": "O contexto nega uma tristeza fechada; o versículo abre outra saída.",
         "c": "O versículo não reduz a promessa a um encontro que passa logo."
       },
       "hint": "Veja o que o fim do versículo promete.",
@@ -292,7 +292,7 @@
       "options": [
         { "id": "a", "text": "A tristeza de agora cancela qualquer alegria futura" },
         { "id": "b", "text": "A tristeza de agora cede a uma alegria que fica" },
-        { "id": "c", "text": "O reencontro só aprofunda a tristeza do coração" },
+        { "id": "c", "text": "O reencontro aprofunda a tristeza do coração" },
         { "id": "d", "text": "A alegria vem e some se alguém quiser tirá-la" }
       ],
       "correctOptionId": "b",
@@ -333,7 +333,7 @@
       "question": "Em João 16:24, como fica a alegria de quem pede e recebe?",
       "verseRef": "João 16:24",
       "options": [
-        { "id": "a", "text": "pouca" },
+        { "id": "a", "text": "secreta" },
         { "id": "b", "text": "fraca" },
         { "id": "c", "text": "cheia" }
       ],
@@ -341,7 +341,7 @@
       "evidenceSpan": "a alegria de vocês seja cheia",
       "feedbackCorrect": "Eles pedem e recebem para que a alegria deles seja cheia.",
       "feedbackWrong": {
-        "a": "O versículo não diz que a alegria fica pouca; o fim da frase é outro.",
+        "a": "Não é \"secreta\". O versículo diz \"cheia\".",
         "b": "Fraca não é a palavra; olhe como a frase descreve a alegria."
       },
       "hint": "Olhe a última palavra do versículo.",
@@ -356,16 +356,16 @@
       "passageA": { "ref": "João 16:24" },
       "passageB": { "ref": "João 15:11" },
       "options": [
-        { "id": "a", "text": "Tristeza que não passa" },
-        { "id": "b", "text": "Festa só do mundo" },
+        { "id": "a", "text": "Recusa no lugar do pedido feito" },
+        { "id": "b", "text": "A alegria fica retida no Mestre" },
         { "id": "c", "text": "Alegria completa nos discípulos" }
       ],
       "correctOptionId": "c",
       "evidenceSpan": "para que a alegria de vocês seja cheia",
       "feedbackCorrect": "Nos dois textos, Jesus quer a alegria dos discípulos completa.",
       "feedbackWrong": {
-        "a": "Nenhum dos dois trata de uma tristeza que fica para sempre.",
-        "b": "A ponte não é a festa do mundo; os dois falam da alegria deles."
+        "a": "Os dois textos falam de alegria que se completa, não de pedido recusado.",
+        "b": "A alegria não fica retida no Mestre; ela deve estar nos discípulos."
       },
       "hint": "Compare o fim de cada texto.",
       "learningObjective": "Ligar o pedido de João 16:24 à alegria de que João 15:11 fala.",
@@ -413,7 +413,7 @@
       "question": "Que leitura João 16:21–22 sustenta sobre a dor dos discípulos?",
       "verseRef": "João 16:21–22",
       "options": [
-        { "id": "a", "text": "É uma dor de parto que a mulher nunca esquece" },
+        { "id": "a", "text": "É uma dor de parto que a mulher guarda sempre" },
         { "id": "b", "text": "É uma alegria que alguém ainda pode tirar" },
         { "id": "c", "text": "É uma dor que passa e deixa uma alegria firme" },
         { "id": "d", "text": "É uma tristeza atual que não tem virada" }
@@ -458,14 +458,14 @@
       "options": [
         { "id": "a", "text": "luto" },
         { "id": "b", "text": "alegria" },
-        { "id": "c", "text": "pranto" }
+        { "id": "c", "text": "glória" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "se converterá em alegria",
       "feedbackCorrect": "A tristeza se converterá em alegria: é o termo que rege a cena.",
       "feedbackWrong": {
         "a": "Luto seria continuar na dor; o versículo muda o rumo da frase.",
-        "c": "Pranto não é o destino; a frase termina em outra palavra."
+        "c": "Glória não é o destino; a frase termina em outra palavra."
       },
       "hint": "É a última palavra do versículo.",
       "learningObjective": "Lembrar o termo em que a tristeza dos discípulos se converte.",
@@ -481,14 +481,14 @@
       "options": [
         { "id": "a", "text": "A mulher esquece a aflição" },
         { "id": "b", "text": "Alegria ao ver o Senhor" },
-        { "id": "c", "text": "O mundo festeja a ausência" }
+        { "id": "c", "text": "O mundo celebra a ausência" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "o vosso coração se alegrará",
       "feedbackCorrect": "Em João 20:20 eles se alegram ao ver o Senhor, como a promessa dizia.",
       "feedbackWrong": {
         "a": "O parto explica a dor que passa; não é o que liga os dois textos.",
-        "c": "Nenhum dos dois fala da festa do mundo; os dois falam de ver e se alegrar."
+        "c": "Nenhum dos dois fala da alegria do mundo; os dois falam de ver e se alegrar."
       },
       "hint": "Veja a reação dos discípulos quando o encontram.",
       "learningObjective": "Ligar a promessa de ver Jesus de novo à alegria de João 20:20.",

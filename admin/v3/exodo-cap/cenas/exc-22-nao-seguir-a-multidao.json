@@ -236,15 +236,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ficar com o animal"
+          "text": "Abater o animal"
         },
         {
           "id": "b",
-          "text": "Ignorar e seguir"
+          "text": "Ficar com o animal"
         },
         {
           "id": "c",
-          "text": "Vender no mercado"
+          "text": "Ignorar e seguir"
         },
         {
           "id": "d",
@@ -256,9 +256,9 @@
       "evidenceSpan": "deverás levá-lo de volta a ele",
       "feedbackCorrect": "Deve-se devolver ao inimigo.",
       "feedbackWrong": {
-        "a": "Não é para ficar.",
-        "b": "Há obrigação de devolver.",
-        "c": "O texto manda devolver."
+        "a": "Deverás levar o boi ou o jumento de volta a ele.",
+        "b": "Não é para ficar.",
+        "c": "Há obrigação de devolver."
       },
       "hint": "Leia a ação devida.",
       "learningObjective": "Observar a ajuda ao inimigo.",
@@ -369,7 +369,7 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "A justiça de Deus não se curva à pressão da maioria."
+        "text": "Deus dá a Moisés leis para a vida cotidiana do povo, no monte Sinai."
       },
       "options": [
         {
@@ -843,11 +843,11 @@
         },
         {
           "id": "b",
-          "text": "templo"
+          "text": "tradição"
         },
         {
           "id": "c",
-          "text": "deserto"
+          "text": "moda"
         }
       ],
       "correctOptionId": "a",
@@ -855,8 +855,8 @@
       "evidenceSpan": "Não seguirás a multidão para praticar o mal",
       "feedbackCorrect": "O termo é multidão.",
       "feedbackWrong": {
-        "b": "Não é templo.",
-        "c": "O termo é multidão."
+        "b": "Não é \"tradição\". O versículo diz \"multidão\".",
+        "c": "Não é \"moda\". O versículo diz \"multidão\"."
       },
       "hint": "Veja a quem não se segue no mal.",
       "learningObjective": "Lembrar o termo da pressão.",
@@ -887,11 +887,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Construção do arca"
+          "text": "Favor ao pobre na causa"
         },
         {
           "id": "b",
-          "text": "Festa no Sinai"
+          "text": "Suborno que abre os olhos"
         },
         {
           "id": "c",
@@ -903,8 +903,8 @@
       "evidenceSpan": "perverte as palavras dos justos",
       "feedbackCorrect": "Os dois textos condenam torcer o justo.",
       "feedbackWrong": {
-        "a": "Não é sobre a arca.",
-        "b": "O elo é justiça."
+        "a": "Não é \"Favor ao pobre na causa\". O versículo diz \"Justiça distorcida\".",
+        "b": "Não é \"Suborno que abre os olhos\". O versículo diz \"Justiça distorcida\"."
       },
       "hint": "Compare o que perverte o justo.",
       "learningObjective": "Ligar lei e Provérbios.",

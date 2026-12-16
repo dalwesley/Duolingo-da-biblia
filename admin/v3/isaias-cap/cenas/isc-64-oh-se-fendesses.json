@@ -574,7 +574,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pequenas"
+          "text": "ocultas"
         },
         {
           "id": "b",
@@ -582,7 +582,7 @@
         },
         {
           "id": "c",
-          "text": "comuns"
+          "text": "estranhas"
         }
       ],
       "correctOptionId": "b",
@@ -590,8 +590,8 @@
       "evidenceSpan": "coisas maravilhosas",
       "feedbackCorrect": "Feitos antigos.",
       "feedbackWrong": {
-        "a": "Pequenas muda o sentido.",
-        "c": "Comuns muda o sentido."
+        "a": "Não é \"ocultas\". O versículo diz \"maravilhosas\".",
+        "c": "Não é \"estranhas\". O versículo diz \"maravilhosas\"."
       },
       "hint": "Lembre os montes que tremiam.",
       "learningObjective": "Lembrar a palavra exata do versículo (64:3).",

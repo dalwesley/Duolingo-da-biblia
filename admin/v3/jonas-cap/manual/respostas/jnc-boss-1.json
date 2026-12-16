@@ -219,15 +219,15 @@
       "verseRef": "Jonas 2:9",
       "options": [
         { "id": "a", "text": "SENHOR" },
-        { "id": "b", "text": "PEIXE" },
-        { "id": "c", "text": "NAVIO" }
+        { "id": "b", "text": "REI" },
+        { "id": "c", "text": "JUIZ" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Ao SENHOR pertence a salvação!",
       "feedbackCorrect": "Do ventre do peixe, Jonas confessa: a salvação é do Senhor.",
       "feedbackWrong": {
-        "b": "O peixe obedece; a salvação pertence ao Senhor.",
-        "c": "O navio não aparece nesta confissão."
+        "b": "Não é \"REI\". O versículo diz \"SENHOR\".",
+        "c": "Não é \"JUIZ\". O versículo diz \"SENHOR\"."
       },
       "hint": "A gratidão e o voto ficam na frase da salvação.",
       "learningObjective": "Lembrar a quem pertence a salvação.",
@@ -344,7 +344,7 @@
       "options": [
         { "id": "a", "text": "Deus se arrepende do mal porque o povo se converte" },
         { "id": "b", "text": "Deus destrói Nínive apesar do jejum" },
-        { "id": "c", "text": "A mensagem de quarenta dias é cancelada sem resposta" },
+        { "id": "c", "text": "A mensagem de quarenta dias segue ignorada pelo povo" },
         { "id": "d", "text": "Jonas se alegra e celebra a misericórdia" }
       ],
       "correctOptionId": "a",
@@ -352,7 +352,7 @@
       "feedbackCorrect": "A ameaça de subversão encontra conversão; Deus não faz o mal anunciado.",
       "feedbackWrong": {
         "b": "3:10 diz que Deus se arrepende e não o faz.",
-        "c": "Há resposta coletiva e mudança divina.",
+        "c": "Nínive crê, jejua, e Deus se arrepende do mal anunciado.",
         "d": "Em 4:1 Jonas se irou, não se alegrou."
       },
       "hint": "Compare o anúncio de 3:4 com o desfecho de 3:10.",
@@ -386,15 +386,15 @@
       "verseRef": "Jonas 3:10",
       "options": [
         { "id": "a", "text": "arrependeu" },
-        { "id": "b", "text": "destruiu" },
-        { "id": "c", "text": "esqueciu" }
+        { "id": "b", "text": "lembrou" },
+        { "id": "c", "text": "esqueceu" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "e Deus se arrependeu do mal que havia dito que lhes faria, e não o fez",
       "feedbackCorrect": "Deus se arrepende do mal anunciado e não o faz.",
       "feedbackWrong": {
-        "b": "O texto diz que ele não fez o mal anunciado.",
-        "c": "Há arrependimento ativo, não esquecimento."
+        "b": "Não é \"lembrou\". O versículo diz \"arrependeu\".",
+        "c": "Não é \"esqueceu\". O versículo diz \"arrependeu\"."
       },
       "hint": "Veja o que Deus fez após ver as obras deles.",
       "learningObjective": "Lembrar a resposta divina à conversão.",
@@ -409,7 +409,7 @@
       "passageB": { "ref": "Êxodo 34:6" },
       "options": [
         { "id": "a", "text": "Deus clemente e misericordioso" },
-        { "id": "b", "text": "Deus só de juízo seco" },
+        { "id": "b", "text": "Deus pronto a castigar já" },
         { "id": "c", "text": "Deus desconhecido de Jonas" }
       ],
       "correctOptionId": "a",
@@ -417,7 +417,7 @@
       "evidence": ["Jonas 4:2", "Êxodo 34:6"],
       "feedbackCorrect": "Jonas ecoa a revelação do Sinai: Deus clemente e misericordioso.",
       "feedbackWrong": {
-        "b": "Os dois textos destacam clemência e misericórdia.",
+        "b": "Os dois textos destacam clemência e misericórdia, não pressa de castigo.",
         "c": "Jonas confessa que já sabia desse caráter."
       },
       "hint": "Compare os atributos de Deus nos dois textos.",
@@ -508,7 +508,7 @@
       "options": [
         { "id": "a", "text": "Deus é misericordioso e ensina Jonas a ter compaixão" },
         { "id": "b", "text": "Jonas foge porque não conhece o caráter de Deus" },
-        { "id": "c", "text": "Nínive se salva sem qualquer arrependimento" },
+        { "id": "c", "text": "Nínive é poupada enquanto zomba da mensagem" },
         { "id": "d", "text": "A planta não ensina nada sobre a cidade" }
       ],
       "correctOptionId": "a",
@@ -516,7 +516,7 @@
       "feedbackCorrect": "Do mar a Nínive e à planta, a misericórdia é maior que a fuga de Jonas.",
       "feedbackWrong": {
         "b": "4:2 mostra que ele foge porque conhece Deus.",
-        "c": "3:5–10 mostram fé, jejum e conversão.",
+        "c": "Nínive crê, jejua e se converte do mau caminho.",
         "d": "4:10 liga a planta à compaixão pela cidade."
       },
       "hint": "Una 4:2, 3:10 e 4:10.",
@@ -574,7 +574,7 @@
       "options": [
         { "id": "a", "text": "Nínive se arrependeu" },
         { "id": "b", "text": "Nínive ignorou a mensagem" },
-        { "id": "c", "text": "Só Jonas se arrependeu" }
+        { "id": "c", "text": "Jonas condena a cidade" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Os habitantes de Nínive creram em Deus",
@@ -582,7 +582,7 @@
       "feedbackCorrect": "Jesus aponta Nínive como povo que se arrependeu diante da pregação.",
       "feedbackWrong": {
         "b": "Os dois textos afirmam resposta de arrependimento.",
-        "c": "O foco é a cidade que creu e se arrependeu."
+        "c": "Nínive creu e se arrependeu; Lucas a põe como exemplo."
       },
       "hint": "Compare a resposta de Nínive nos dois textos.",
       "learningObjective": "Ligar o arrependimento de Nínive a Lucas 11:32."

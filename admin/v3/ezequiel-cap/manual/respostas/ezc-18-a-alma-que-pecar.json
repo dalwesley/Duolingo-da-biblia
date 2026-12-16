@@ -169,7 +169,7 @@
         { "id": "a", "text": "Esse justo certamente viverá" },
         { "id": "b", "text": "Os filhos pagarão por ele" },
         { "id": "c", "text": "Ele deve repetir o provérbio antigo" },
-        { "id": "d", "text": "Só o pai dele será julgado" }
+        { "id": "d", "text": "O pai é julgado e o filho fica livre" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "esse justo certamente viverá",
@@ -177,7 +177,7 @@
       "feedbackWrong": {
         "b": "O capítulo afirma responsabilidade pessoal.",
         "c": "O provérbio é cancelado.",
-        "d": "Cada alma responde por si."
+        "d": "A alma do pai e a do filho: cada uma responde por si."
       },
       "hint": "Leia a conclusão do retrato do justo.",
       "learningObjective": "Reconhecer o destino do justo.",
@@ -236,15 +236,15 @@
       },
       "options": [
         { "id": "a", "text": "Responsabilidade pessoal" },
-        { "id": "b", "text": "Águia no Líbano" },
-        { "id": "c", "text": "Sarmento no fogo" }
+        { "id": "b", "text": "O filho morre pelo pai" },
+        { "id": "c", "text": "O pai morre pelo filho" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "A alma que peca morre: núcleo da responsabilidade pessoal.",
       "feedbackWrong": {
-        "b": "É de outra cena.",
-        "c": "É de outra cena."
+        "b": "Quem peca, esse morre; o filho não morre no lugar do pai.",
+        "c": "O pai também responde por si; não morre pelo filho."
       },
       "hint": "Una o versículo ao cancelamento do provérbio.",
       "learningObjective": "Ligar o versículo ao contexto.",
@@ -295,7 +295,7 @@
         { "id": "a", "text": "O ditado cede à responsabilidade pessoal" },
         { "id": "b", "text": "Os filhos sempre pagam o que os pais comeram" },
         { "id": "c", "text": "O provérbio continua como regra de juízo" },
-        { "id": "d", "text": "Só o pai responde; o filho fica isento" }
+        { "id": "d", "text": "O pai responde e o filho fica isento" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Os pais comeram uvas verdes",
@@ -303,7 +303,7 @@
       "feedbackWrong": {
         "b": "É exatamente o que Deus rejeita.",
         "c": "Ele manda nunca mais dizê-lo.",
-        "d": "Pai e filho: cada alma é julgada."
+        "d": "Pai e filho: cada alma é julgada pelo que faz."
       },
       "hint": "Una o ditado ao destino da alma que peca.",
       "learningObjective": "Relacionar provérbio e responsabilidade.",
@@ -337,14 +337,14 @@
       "options": [
         { "id": "a", "text": "provérbio" },
         { "id": "b", "text": "estatuto" },
-        { "id": "c", "text": "júbilo" }
+        { "id": "c", "text": "juízo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nunca mais direis este provérbio em Israel",
       "feedbackCorrect": "O que é cancelado é o provérbio.",
       "feedbackWrong": {
         "b": "Não é estatuto: é provérbio.",
-        "c": "Não é júbilo: é provérbio."
+        "c": "O juízo é o que o justo exerce; o que não se dirá mais é o provérbio."
       },
       "hint": "Veja o substantivo depois de este.",
       "learningObjective": "Lembrar o objeto cancelado.",
@@ -359,15 +359,15 @@
       "passageB": { "ref": "Deuteronômio 24:16" },
       "options": [
         { "id": "a", "text": "Filho não morre pelo pai" },
-        { "id": "b", "text": "Águia leva o cedro" },
-        { "id": "c", "text": "Manto cobre a nudez" }
+        { "id": "b", "text": "Pai paga o pecado do filho" },
+        { "id": "c", "text": "Filho herda a morte do pai" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "Os dois afirmam juízo pessoal, não transferência ao filho.",
       "feedbackWrong": {
-        "b": "É de outra cena.",
-        "c": "É de outra cena."
+        "b": "Cada um morre pelo próprio pecado; o pai não paga o do filho.",
+        "c": "O filho não herda a morte; quem peca, esse morre."
       },
       "hint": "Compare quem morre por quem.",
       "learningObjective": "Relacionar juízo pessoal à lei.",
@@ -417,16 +417,16 @@
       "options": [
         { "id": "a", "text": "Cada um responde por si; o justo vive e quem peca morre" },
         { "id": "b", "text": "Os filhos sempre carregam a iniquidade dos pais" },
-        { "id": "c", "text": "Basta ser filho de justo, sem proceder retamente" },
-        { "id": "d", "text": "A justiça é só sentimento, sem obras concretas" }
+        { "id": "c", "text": "Basta ser filho de justo para viver" },
+        { "id": "d", "text": "A justiça fica no sentimento do coração" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "Responsabilidade pessoal e destino conforme o caminho.",
       "feedbackWrong": {
         "b": "O provérbio é cancelado.",
-        "c": "O justo é descrito por ações concretas.",
-        "d": "Há lista de obras no retrato do justo."
+        "c": "O justo vive se andar nos estatutos e proceder retamente.",
+        "d": "O justo é retratado por juízo, justiça e proceder reto."
       },
       "hint": "Una o cancelamento do ditado ao destino da alma.",
       "learningObjective": "Escolher a interpretação sustentada.",
@@ -459,14 +459,14 @@
       "verseRef": "Ezequiel 18:5",
       "options": [
         { "id": "a", "text": "justo" },
-        { "id": "b", "text": "rebelde" },
+        { "id": "b", "text": "sábio" },
         { "id": "c", "text": "estranho" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Se o homem é justo e exerce o juízo e a justiça",
       "feedbackCorrect": "O termo que abre o retrato é justo.",
       "feedbackWrong": {
-        "b": "Não é rebelde: é justo.",
+        "b": "Não é \"sábio\". O versículo diz \"justo\".",
         "c": "Não é estranho: é justo."
       },
       "hint": "Veja o adjetivo depois de o homem é.",
@@ -482,15 +482,15 @@
       "passageB": { "ref": "Jeremias 31:29–30" },
       "options": [
         { "id": "a", "text": "Cada um pela iniquidade" },
-        { "id": "b", "text": "Videira ao fogo" },
-        { "id": "c", "text": "Imagem da inveja" }
+        { "id": "b", "text": "Provérbio que continua valendo" },
+        { "id": "c", "text": "Pai paga a alma do filho" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a alma que pecar, essa morrerá",
       "feedbackCorrect": "Os dois rejeitam o ditado e afirmam responsabilidade pessoal.",
       "feedbackWrong": {
-        "b": "Não é o elo.",
-        "c": "É de outra cena."
+        "b": "Os dois textos citam o provérbio para cancelá-lo.",
+        "c": "Cada alma morre pela própria iniquidade; o elo é esse."
       },
       "hint": "Compare o fim do provérbio das uvas.",
       "learningObjective": "Ligar Ezequiel a Jeremias no mesmo tema.",

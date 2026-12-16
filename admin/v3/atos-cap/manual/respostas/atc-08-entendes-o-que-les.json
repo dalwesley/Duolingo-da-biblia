@@ -151,7 +151,7 @@
       "options": [
         { "id": "a", "text": "Se ele ia a Jerusalém para adorar" },
         { "id": "b", "text": "Se compreendia o que estava lendo" },
-        { "id": "c", "text": "Se queria vender a carruagem" },
+        { "id": "c", "text": "Se o profeta falava de si mesmo" },
         { "id": "d", "text": "Se conhecia o anjo do Senhor" }
       ],
       "correctOptionId": "b",
@@ -159,7 +159,7 @@
       "feedbackCorrect": "Filipe começa pela compreensão: ler não é o mesmo que entender.",
       "feedbackWrong": {
         "a": "O eunuco já tinha ido adorar; a pergunta é sobre a leitura.",
-        "c": "O texto não fala de venda; fala de compreensão.",
+        "c": "Essa é a pergunta do eunuco depois; Filipe pergunta se ele compreende.",
         "d": "Quem fala do anjo é a narrativa; Filipe pergunta sobre a leitura."
       },
       "hint": "Olhe a pergunta no fim do versículo.",
@@ -268,17 +268,17 @@
       "question": "Como Atos 8:35 se relaciona com a dúvida de Atos 8:34?",
       "verseRef": "Atos 8:34–35",
       "options": [
-        { "id": "a", "text": "Filipe muda de assunto e fala de política" },
+        { "id": "a", "text": "Filipe fecha o rolo e fala de Moisés" },
         { "id": "b", "text": "Filipe parte da Escritura e anuncia Jesus" },
-        { "id": "c", "text": "Filipe diz que o trecho fala só de Isaías" },
+        { "id": "c", "text": "Filipe responde que o profeta fala de si" },
         { "id": "d", "text": "Filipe manda o eunuco ler de novo em silêncio" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "começando por aquela Escritura, anunciou-lhe a Jesus",
       "feedbackCorrect": "A dúvida sobre \"de quem fala\" encontra resposta em Jesus.",
       "feedbackWrong": {
-        "a": "Ele começa pela Escritura, não por outro tema.",
-        "c": "O anúncio é Jesus, não uma resposta limitada a Isaías.",
+        "a": "Ele começa por aquela Escritura, a de Isaías, e anuncia Jesus.",
+        "c": "O anúncio, a partir daquela Escritura, é Jesus.",
         "d": "Filipe abre a boca e anuncia; não deixa o eunuco sozinho."
       },
       "hint": "Veja por onde Filipe começa a falar.",
@@ -334,14 +334,14 @@
       "options": [
         { "id": "a", "text": "O cordeiro sem abrir a boca" },
         { "id": "b", "text": "A vitória de um rei guerreiro" },
-        { "id": "c", "text": "A construção do templo" }
+        { "id": "c", "text": "O cordeiro abre a boca" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "como um cordeiro mudo diante do seu tosquiador",
       "feedbackCorrect": "O trecho que o eunuco lia é o do Servo que não abre a boca.",
       "feedbackWrong": {
         "b": "A imagem é de ovelha e cordeiro, não de rei guerreiro.",
-        "c": "Os dois textos falam do Servo sofredor, não do templo."
+        "c": "A imagem, nos dois textos, é o cordeiro que não abre a boca."
       },
       "hint": "Compare a imagem do cordeiro nos dois textos.",
       "learningObjective": "Relacionar Atos 8:32 a Isaías 53.",
@@ -387,18 +387,18 @@
       "question": "Que leitura Atos 8:30–35 sustenta sobre a Escritura e Jesus?",
       "verseRef": "Atos 8:35",
       "options": [
-        { "id": "a", "text": "A Escritura se basta sem ninguém explicar" },
+        { "id": "a", "text": "A leitura fechada já entrega Jesus" },
         { "id": "b", "text": "Jesus é anunciado a partir da Escritura lida" },
-        { "id": "c", "text": "Filipe fala de Jesus sem usar o texto" },
-        { "id": "d", "text": "O trecho de Isaías fala só do próprio profeta" }
+        { "id": "c", "text": "Filipe deixa o rolo e muda de assunto" },
+        { "id": "d", "text": "O trecho fala da corte do rei de Judá" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "começando por aquela Escritura, anunciou-lhe a Jesus",
       "feedbackCorrect": "Filipe parte do texto e leva o eunuco a Jesus.",
       "feedbackWrong": {
-        "a": "O eunuco pede explicação; a leitura sozinha não bastou.",
-        "c": "Ele começa por aquela Escritura, não à parte dela.",
-        "d": "A dúvida do eunuco e o anúncio a Jesus mostram outro sentido."
+        "a": "O eunuco pede quem explique; a leitura fechada não lhe entregou Jesus.",
+        "c": "Ele começa por aquela Escritura e dali anuncia Jesus.",
+        "d": "A dúvida do eunuco e o anúncio mostram que o texto aponta a Jesus."
       },
       "hint": "Compare a dúvida de 8:34 com o que Filipe faz.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -453,14 +453,14 @@
       "options": [
         { "id": "a", "text": "Escritura aponta para Jesus" },
         { "id": "b", "text": "A lei substitui o evangelho" },
-        { "id": "c", "text": "Os profetas falam só do passado" }
+        { "id": "c", "text": "Profetas barram o caminho a Cristo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "começando por aquela Escritura, anunciou-lhe a Jesus",
       "feedbackCorrect": "Nos dois textos, a Escritura é aberta para mostrar Jesus.",
       "feedbackWrong": {
         "b": "Filipe e Jesus usam a Escritura para anunciar, não para substituir.",
-        "c": "Os dois textos mostram a Escritura apontando para Cristo."
+        "c": "Filipe e Jesus usam a Escritura para apontar a Cristo."
       },
       "hint": "Compare por onde cada um começa a explicar.",
       "learningObjective": "Ligar o método de Filipe ao de Jesus.",

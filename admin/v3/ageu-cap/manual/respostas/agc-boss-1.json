@@ -207,14 +207,14 @@
       "learningObjective": "Lembrar a imagem do salário que não segura.",
       "evidence": ["Ageu 1:6"],
       "options": [
-        { "id": "a", "text": "cofre" },
+        { "id": "a", "text": "odre" },
         { "id": "b", "text": "saquitel" },
-        { "id": "c", "text": "templo" }
+        { "id": "c", "text": "cesto" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Cofre\" não aparece em 1:6.",
-        "c": "\"Templo\" não é o recipiente do salário em 1:6."
+        "a": "O salário entra num saquitel furado, não num odre.",
+        "c": "O recipiente é o saquitel furado, não um cesto."
       }
     },
     {
@@ -230,16 +230,16 @@
       "passageA": { "ref": "Ageu 1:9" },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Senhor liga a falta material ao abandono da sua Casa."
+        "text": "O profeta Ageu questiona o povo de Judá sobre a vida que leva desde a volta do exílio."
       },
       "options": [
         { "id": "a", "text": "Escassez por Casa abandonada" },
-        { "id": "b", "text": "Chuva sem nenhuma razão" },
+        { "id": "b", "text": "Céus abertos por acaso" },
         { "id": "c", "text": "Vitória militar imediata" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto dá razão clara: a Casa em ruínas.",
+        "b": "O Senhor explica a falta: a Casa permanece em ruínas.",
         "c": "O versículo não fala de vitória militar."
       }
     },
@@ -330,13 +330,13 @@
         { "id": "a", "text": "Ofertas imundas e coração que não volta" },
         { "id": "b", "text": "O povo já estava puro e fiel" },
         { "id": "c", "text": "As pragas provaram obediência plena" },
-        { "id": "d", "text": "Só os sacerdotes precisavam mudar" }
+        { "id": "d", "text": "Os sacerdotes é que precisavam mudar" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O texto declara o povo e as ofertas imundos.",
         "c": "Em 2:17 ninguém se voltou após as pragas.",
-        "d": "O Senhor fala deste povo e desta nação."
+        "d": "O Senhor fala deste povo e desta nação, não de um grupo à parte."
       }
     },
     {
@@ -370,12 +370,12 @@
       "options": [
         { "id": "a", "text": "logo" },
         { "id": "b", "text": "contudo" },
-        { "id": "c", "text": "nunca" }
+        { "id": "c", "text": "acaso" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Logo\" sugeriria sequência imediata; o texto marca contraste.",
-        "c": "\"Nunca\" não é o marcador usado em 2:17."
+        "c": "Acaso não marca o contraste; 2:17 usa contudo."
       }
     },
     {
@@ -486,15 +486,15 @@
       "evidence": ["Ageu 1:9"],
       "options": [
         { "id": "a", "text": "Priorizar a Casa do Senhor abre caminho à bênção" },
-        { "id": "b", "text": "A Casa pode esperar sem consequência" },
-        { "id": "c", "text": "A bênção vem sem relação com o alicerce" },
-        { "id": "d", "text": "Só o conforto próprio importa ao Senhor" }
+        { "id": "b", "text": "A Casa pode esperar o tempo que o povo quiser" },
+        { "id": "c", "text": "A bênção anunciada fica à parte do alicerce" },
+        { "id": "d", "text": "O conforto da própria casa agrada ao Senhor" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "1:9 liga a escassez ao abandono da Casa.",
-        "c": "2:18–19 liga a bênção ao dia da fundação.",
-        "d": "O Senhor confronta a corrida para a própria casa."
+        "b": "1:9 liga a escassez à Casa que permanece em ruínas.",
+        "c": "2:18–19 liga a bênção ao dia em que se fundou o templo.",
+        "d": "O Senhor confronta quem corre para a própria casa e deixa a sua em ruínas."
       }
     },
     {
@@ -528,12 +528,12 @@
       "options": [
         { "id": "a", "text": "fechou" },
         { "id": "b", "text": "fundou" },
-        { "id": "c", "text": "vendeu" }
+        { "id": "c", "text": "dedicou" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "\"Fechou\" não é o verbo do alicerce em 2:18.",
-        "c": "\"Vendeu\" não aparece no marco do templo."
+        "c": "Não é \"dedicou\". O versículo diz \"fundou\"."
       }
     },
     {
@@ -551,12 +551,12 @@
       "options": [
         { "id": "a", "text": "Primeiro o de Deus" },
         { "id": "b", "text": "Adiar toda a Casa" },
-        { "id": "c", "text": "Confiar só no salário" }
+        { "id": "c", "text": "Confiar no salário furado" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Os textos chamam a priorizar, não a adiar a Casa.",
-        "c": "Ageu mostra o saquitel furado; Mateus aponta outra prioridade."
+        "c": "Ageu 1 mostra o saquitel furado; Mateus pede o reino em primeiro lugar."
       }
     },
     {

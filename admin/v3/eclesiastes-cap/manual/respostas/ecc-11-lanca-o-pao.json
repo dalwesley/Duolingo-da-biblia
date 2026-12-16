@@ -135,7 +135,7 @@
       "options": [
         { "id": "a", "text": "Semeie sua semente" },
         { "id": "b", "text": "Retire a mão e espere" },
-        { "id": "c", "text": "Só observe o vento" },
+        { "id": "c", "text": "Descubra qual semente prospera" },
         { "id": "d", "text": "Contemple as nuvens o dia todo" }
       ],
       "correctOptionId": "a",
@@ -143,7 +143,7 @@
       "feedbackCorrect": "De manhã, semeie sua semente.",
       "feedbackWrong": {
         "b": "À tarde não retire a mão.",
-        "c": "Observar o vento impede a semeadura.",
+        "c": "11:6 manda semear de manhã, pois você não sabe qual prosperará.",
         "d": "Contemplar nuvens impede a colheita."
       },
       "hint": "Leia a primeira ordem do versículo.",
@@ -202,14 +202,14 @@
       "options": [
         { "id": "a", "text": "Observar demais impede semear" },
         { "id": "b", "text": "Esperar o vento garante colheita" },
-        { "id": "c", "text": "Só as nuvens fazem semear" }
+        { "id": "c", "text": "Contemplar as nuvens faz semear" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Quem observa o vento nunca semeará",
       "feedbackCorrect": "O contexto da ação aparece no aviso: observar demais impede semear.",
       "feedbackWrong": {
         "b": "O texto diz o contrário.",
-        "c": "Contemplar nuvens impede colher."
+        "c": "11:4 diz que quem contempla as nuvens nunca colherá."
       },
       "hint": "Veja o resultado de só observar o vento.",
       "learningObjective": "Ligar o contexto à ação sem vento perfeito.",
@@ -375,7 +375,7 @@
       "verseRef": "Eclesiastes 11:4–6",
       "options": [
         { "id": "a", "text": "Aja sem conhecer todo o fruto; não espere o vento perfeito" },
-        { "id": "b", "text": "Só semeie quando entender toda a obra de Deus" },
+        { "id": "b", "text": "Semeie de manhã quando já souber qual semente prospera" },
         { "id": "c", "text": "Observe o vento até ele ficar ideal" },
         { "id": "d", "text": "Retire a mão à tarde e espere" }
       ],
@@ -383,7 +383,7 @@
       "evidenceSpan": "pois você não sabe qual prosperará",
       "feedbackCorrect": "Semeadura sem saber o fruto e sem espera do vento sustentam essa leitura.",
       "feedbackWrong": {
-        "b": "11:5 nega compreensão total.",
+        "b": "11:6 manda semear de manhã e à tarde, porque você não sabe qual prosperará.",
         "c": "11:4 condena essa espera.",
         "d": "11:6 manda não retirar a mão."
       },
@@ -417,14 +417,14 @@
       "options": [
         { "id": "a", "text": "semeie" },
         { "id": "b", "text": "espere" },
-        { "id": "c", "text": "retire" }
+        { "id": "c", "text": "recolha" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Pela manhã, semeie sua semente",
       "feedbackCorrect": "Semeie é o verbo da ação pedida.",
       "feedbackWrong": {
         "b": "O texto não manda esperar.",
-        "c": "À tarde a ordem é não retirar a mão."
+        "c": "Recolha inverte o gesto da manhã; o texto manda semear a semente."
       },
       "hint": "Note a ação pedida no começo do dia.",
       "learningObjective": "Lembrar o termo central da ação.",

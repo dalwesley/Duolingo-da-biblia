@@ -131,7 +131,7 @@
         { "id": "a", "text": "Aos filhos da Assíria" },
         { "id": "b", "text": "Aos príncipes do Egito" },
         { "id": "c", "text": "Aos anciãos de Israel" },
-        { "id": "d", "text": "Aos pilotos de Tiro" }
+        { "id": "d", "text": "Aos amantes do Egito" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "nas mãos dos filhos da Assíria",
@@ -139,7 +139,7 @@
       "feedbackWrong": {
         "b": "O Egito é a origem da prostituição, não o executor aqui.",
         "c": "Não são os anciãos neste versículo.",
-        "d": "Tiro não aparece neste trecho."
+        "d": "O Egito é a origem da prostituição; quem a recebe aqui são os filhos da Assíria."
       },
       "hint": "Leia em cujas mãos ela foi entregue.",
       "learningObjective": "Reconhecer o instrumento do juízo.",
@@ -170,15 +170,15 @@
       "verseRef": "Ezequiel 23:4",
       "options": [
         { "id": "a", "text": "Samaria" },
-        { "id": "b", "text": "Jerusalém" },
-        { "id": "c", "text": "Oolibá" }
+        { "id": "b", "text": "Babilônia" },
+        { "id": "c", "text": "Nínive" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Samaria é Oolá",
       "feedbackCorrect": "A palavra do texto é Samaria.",
       "feedbackWrong": {
-        "b": "Essa cidade corresponde à outra irmã.",
-        "c": "Esse é o nome da irmã, não o da cidade."
+        "b": "A cidade de Oolá é Samaria; Oolibá é Jerusalém.",
+        "c": "Oolibá é o nome da irmã; Oolá corresponde a Samaria."
       },
       "hint": "Repare na cidade igualada à irmã mais velha.",
       "learningObjective": "Lembrar a identidade de Oolá.",
@@ -192,19 +192,19 @@
       "passageA": { "ref": "Ezequiel 23:5" },
       "passageB": {
         "ref": "Contexto",
-        "text": "Samaria, sendo do Senhor, se entrega aos assírios e depois cai por eles."
+        "text": "Ezequiel conta uma alegoria sobre duas irmãs que representam Samaria e Jerusalém."
       },
       "options": [
         { "id": "a", "text": "Entrega aos assírios" },
-        { "id": "b", "text": "Vela do Egito" },
-        { "id": "c", "text": "Pilotos de Tiro" }
+        { "id": "b", "text": "Sendo fiel ao Senhor" },
+        { "id": "c", "text": "Egito no lugar da Assíria" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "se deixou levar por seus amantes, pelos assírios",
       "feedbackCorrect": "O versículo é a entrega que o contexto resume.",
       "feedbackWrong": {
-        "b": "Não há vela neste trecho.",
-        "c": "Tiro não entra nesta cena."
+        "b": "Ela se prostituiu sendo do Senhor; não permaneceu fiel.",
+        "c": "O Egito é a juventude; em 23:5 ela se entrega aos assírios."
       },
       "hint": "Compare a ação de Oolá com o tema.",
       "learningObjective": "Ligar Oolá ao contexto da cena.",
@@ -292,15 +292,15 @@
       "verseRef": "Ezequiel 23:10",
       "options": [
         { "id": "a", "text": "espada" },
-        { "id": "b", "text": "fome" },
-        { "id": "c", "text": "pedra" }
+        { "id": "b", "text": "mão" },
+        { "id": "c", "text": "fome" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "porém a mataram à espada",
       "feedbackCorrect": "O instrumento da morte é a espada.",
       "feedbackWrong": {
-        "b": "Não é fome: é espada.",
-        "c": "Não é pedra: é espada."
+        "b": "As mãos são de quem a recebe; a morte foi à espada.",
+        "c": "A vergonha foi descoberta; a mataram à espada."
       },
       "hint": "Repare no instrumento com que a mataram depois da vergonha.",
       "learningObjective": "Lembrar o modo do juízo.",
@@ -371,7 +371,7 @@
       "options": [
         { "id": "a", "text": "Samaria trai a aliança e cai pelos amantes" },
         { "id": "b", "text": "Oolá é Jerusalém e permanece fiel" },
-        { "id": "c", "text": "Os assírios são só figurativos sem juízo" },
+        { "id": "c", "text": "Os assírios ficam na figura e o juízo não cai" },
         { "id": "d", "text": "O Egito executa a espada final" }
       ],
       "correctOptionId": "a",
@@ -379,7 +379,7 @@
       "feedbackCorrect": "Traição na aliança e juízo pelos assírios.",
       "feedbackWrong": {
         "b": "Oolá é Samaria; ela se prostitui.",
-        "c": "Há morte à espada e juízos executados.",
+        "c": "Há morte à espada e juízos executados sobre ela.",
         "d": "Quem mata aqui são os assírios."
       },
       "hint": "Una identidade, traição e juízo.",
@@ -411,15 +411,15 @@
       "verseRef": "Ezequiel 23:4",
       "options": [
         { "id": "a", "text": "Jerusalém" },
-        { "id": "b", "text": "Samaria" },
-        { "id": "c", "text": "Oolá" }
+        { "id": "b", "text": "Babilônia" },
+        { "id": "c", "text": "Nínive" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Jerusalém é Oolibá",
       "feedbackCorrect": "A palavra do texto é Jerusalém.",
       "feedbackWrong": {
-        "b": "Essa cidade corresponde à mais velha.",
-        "c": "Esse é o nome da mais velha, não o da cidade."
+        "b": "A cidade de Oolibá é Jerusalém; Oolá é Samaria.",
+        "c": "Oolá é o nome da mais velha; Oolibá é Jerusalém."
       },
       "hint": "Repare na cidade igualada à outra irmã.",
       "learningObjective": "Lembrar a identidade de Oolibá.",
@@ -435,14 +435,14 @@
       "options": [
         { "id": "a", "text": "Irmãs adúlteras" },
         { "id": "b", "text": "Espada da Assíria" },
-        { "id": "c", "text": "Vela bordada" }
+        { "id": "c", "text": "Peitos da juventude" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "houve duas mulheres, filhas de uma mesma mãe",
       "feedbackCorrect": "Nos dois, irmãs figuram a infidelidade de Israel e Judá.",
       "feedbackWrong": {
         "b": "A espada é o juízo; o elo é a figura das irmãs.",
-        "c": "Não há vela neste trecho."
+        "c": "Os peitos apertados são a juventude no Egito; o elo são as duas irmãs."
       },
       "hint": "Compare a figura das duas irmãs.",
       "learningObjective": "Ligar as irmãs à figura de Jeremias.",

@@ -261,11 +261,11 @@
         },
         {
           "id": "b",
-          "text": "Profeta de Baal"
+          "text": "Rei de Moabe"
         },
         {
           "id": "c",
-          "text": "Rei de Moabe"
+          "text": "Um homem destro"
         },
         {
           "id": "d",
@@ -277,8 +277,8 @@
       "evidenceSpan": "um homem canhoto",
       "feedbackCorrect": "Canhoto.",
       "feedbackWrong": {
-        "b": "Não é de Baal.",
-        "c": "Não é rei.",
+        "b": "Não é rei.",
+        "c": "Eúde é descrito como um homem canhoto.",
         "d": "Não é filho de Eglom."
       },
       "hint": "Leia a descrição.",
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "vez"
+          "text": "novo"
         },
         {
           "id": "b",
@@ -363,7 +363,7 @@
       "evidenceSpan": "mas não os expulsou de todo",
       "feedbackCorrect": "Todo.",
       "feedbackWrong": {
-        "a": "Não é vez.",
+        "a": "Não é \"novo\". O versículo diz \"todo\".",
         "b": "Não é longe."
       },
       "hint": "Veja o alcance.",
@@ -390,12 +390,12 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Quando o povo se oferece, o cântico bendiz ao Senhor."
+        "text": "Débora e Baraque abrem o seu cântico de vitória."
       },
       "options": [
         {
           "id": "a",
-          "text": "Sem louvor"
+          "text": "Povo se esconde"
         },
         {
           "id": "b",
@@ -403,7 +403,7 @@
         },
         {
           "id": "c",
-          "text": "Povo se esconde"
+          "text": "O povo se recusa"
         }
       ],
       "correctOptionId": "b",
@@ -411,8 +411,8 @@
       "evidenceSpan": "o povo se ofereceu de bom grado",
       "feedbackCorrect": "Oferta do povo.",
       "feedbackWrong": {
-        "a": "Há louvor.",
-        "c": "Há oferta."
+        "a": "Há oferta.",
+        "c": "O povo se ofereceu, e o cântico bendiz."
       },
       "hint": "Note o bom grado depois dos líderes.",
       "learningObjective": "Ligar oferta e cântico.",

@@ -170,13 +170,13 @@
       "evidence": ["Amós 7:8"],
       "options": [
         { "id": "a", "text": "Um prumo" },
-        { "id": "b", "text": "Uma festa" },
+        { "id": "b", "text": "Um fogo" },
         { "id": "c", "text": "Uma cama de marfim" },
         { "id": "d", "text": "Um celeiro aberto" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Festas não são o objeto desta visão.",
+        "b": "O fogo é a visão de 7:4; em 7:8 o Senhor coloca o prumo.",
         "c": "Camas de marfim aparecem no capítulo 6.",
         "d": "Celeiros aparecem no capítulo 8."
       }
@@ -212,12 +212,12 @@
       "options": [
         { "id": "a", "text": "tenda" },
         { "id": "b", "text": "fortaleza" },
-        { "id": "c", "text": "prumo" }
+        { "id": "c", "text": "cidade" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Não é uma fortaleza; é a tenda de Davi.",
-        "c": "O prumo é da visão do capítulo 7."
+        "c": "Não é \"cidade\". O versículo diz \"tenda\"."
       }
     },
     {
@@ -238,12 +238,12 @@
       "options": [
         { "id": "a", "text": "Busca que traz vida" },
         { "id": "b", "text": "Betel como fonte de vida" },
-        { "id": "c", "text": "Vida sem buscar o Senhor" }
+        { "id": "c", "text": "Betel devolve a vida pedida" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "5:5 proíbe buscar Betel.",
-        "c": "A vida está ligada a buscá-lo."
+        "c": "A vida está em buscar o Senhor; Betel é lugar proibido."
       }
     },
     {
@@ -332,13 +332,13 @@
       "options": [
         { "id": "a", "text": "Buscar o Senhor é buscar o bem para viver" },
         { "id": "b", "text": "Bastava ir a Betel para achar vida" },
-        { "id": "c", "text": "O mal pode ser buscado sem consequência" },
+        { "id": "c", "text": "O mal pode ser buscado e ainda dá vida" },
         { "id": "d", "text": "A vida não depende de buscar o bem" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "5:5 proíbe Betel.",
-        "c": "O chamado é a odiar o mal.",
+        "c": "Busquem o bem e não o mal, para que vivam.",
         "d": "5:14 liga o bem à vida."
       }
     },
@@ -372,13 +372,13 @@
       "evidence": ["Amós 5:14"],
       "options": [
         { "id": "a", "text": "para que" },
-        { "id": "b", "text": "por acaso" },
-        { "id": "c", "text": "sem que" }
+        { "id": "b", "text": "desde que" },
+        { "id": "c", "text": "ainda que" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Por acaso\" não marca propósito.",
-        "c": "\"Sem que\" não é o texto."
+        "b": "O propósito de viverem é marcado por para que.",
+        "c": "A expressão do texto é para que vivam, não uma concessão."
       }
     },
     {
@@ -395,13 +395,13 @@
       "passageB": { "ref": "Isaías 55:6–7" },
       "options": [
         { "id": "a", "text": "Buscar o Senhor enquanto há tempo" },
-        { "id": "b", "text": "Buscar só Betel e Gilgal" },
-        { "id": "c", "text": "Vida sem retorno a Deus" }
+        { "id": "b", "text": "Betel devolve a vida pedida" },
+        { "id": "c", "text": "O iníquo guarda o seu caminho" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Amós proíbe esses santuários.",
-        "c": "Os textos ligam busca e vida."
+        "b": "Amós proíbe Betel e Gilgal; Isaías manda buscar o Senhor enquanto há tempo.",
+        "c": "Isaías manda abandonar o caminho e voltar-se para o Senhor."
       }
     },
     {
@@ -490,13 +490,13 @@
       "options": [
         { "id": "a", "text": "Buscar o Senhor é amar o bem; ele restaura" },
         { "id": "b", "text": "Bastava ir a Betel para achar vida" },
-        { "id": "c", "text": "A fome anunciada é só falta de pão" },
+        { "id": "c", "text": "A palavra será achada na busca" },
         { "id": "d", "text": "A tenda de Davi permanece caída" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "5:5 proíbe Betel.",
-        "c": "8:11 fala de ouvir a palavra.",
+        "c": "A fome é de ouvir a palavra; procurarão e não a acharão.",
         "d": "9:11 promete levantá-la."
       }
     },
@@ -553,13 +553,13 @@
       "passageB": { "ref": "Atos 15:16–17" },
       "options": [
         { "id": "a", "text": "Tiago cita a tenda de Davi" },
-        { "id": "b", "text": "Tenda caída sem cumprimento" },
-        { "id": "c", "text": "Promessa só para Edom" }
+        { "id": "b", "text": "A tenda caída espera outro dia" },
+        { "id": "c", "text": "A promessa fica dentro de Edom" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Atos trata como cumprimento em curso.",
-        "c": "A promessa alcança as nações."
+        "b": "Tiago cita a tenda de Davi como cumprimento em curso.",
+        "c": "A promessa alcança o restante de Edom e todas as nações."
       }
     },
     {

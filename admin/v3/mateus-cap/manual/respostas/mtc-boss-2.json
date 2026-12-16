@@ -236,16 +236,16 @@
         "text": "O Pai faz nascer o sol sobre maus e bons e faz chover sobre justos e injustos."
       },
       "options": [
-        { "id": "a", "text": "O sol só aos bons" },
+        { "id": "a", "text": "O sol recusado aos maus" },
         { "id": "b", "text": "O cuidado igual do Pai" },
-        { "id": "c", "text": "A chuva só aos justos" }
+        { "id": "c", "text": "A chuva negada aos injustos" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "faz nascer o seu sol sobre maus e bons",
       "feedbackCorrect": "O sol nasce sobre maus e bons, e a chuva cai sobre justos e injustos.",
       "feedbackWrong": {
-        "a": "O sol nasce sobre maus e bons, não só sobre os bons.",
-        "c": "A chuva cai sobre justos e injustos, não só sobre os justos."
+        "a": "O sol nasce sobre maus e bons, não se recusa aos maus.",
+        "c": "A chuva cai sobre justos e injustos, não é negada aos injustos."
       },
       "hint": "Veja sobre quem o Pai faz nascer o sol.",
       "learningObjective": "Ligar Mateus 5:45 ao cuidado do Pai com todos.",
@@ -498,16 +498,16 @@
       "question": "Que leitura Mateus 5:44–45 sustenta sobre amar inimigos?",
       "verseRef": "Mateus 5:44–45",
       "options": [
-        { "id": "a", "text": "Só vale quando o outro ama de volta" },
+        { "id": "a", "text": "Vale quando o outro ama de volta" },
         { "id": "b", "text": "Aproxima os discípulos do jeito do Pai" },
-        { "id": "c", "text": "Sol e chuva ficam só com os justos" },
+        { "id": "c", "text": "Sol e chuva ficam com os justos" },
         { "id": "d", "text": "Saudar os irmãos já marca a diferença" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "Para que vocês se tornem filhos do seu Pai",
       "feedbackCorrect": "Amar o inimigo existe para os discípulos se tornarem filhos do Pai.",
       "feedbackWrong": {
-        "a": "Se o amor depende de troca, fica igual ao dos publicanos, sem recompensa.",
+        "a": "Se o amor depende de troca, fica igual ao dos publicanos.",
         "c": "O Pai faz o sol nascer sobre maus e bons, e a chuva sobre justos e injustos.",
         "d": "Saudar só os irmãos é o que Jesus pergunta se faz alguma diferença."
       },
@@ -565,15 +565,15 @@
       "passageB": { "ref": "Oséias 6:6" },
       "options": [
         { "id": "a", "text": "Misericórdia e não sacrifício" },
-        { "id": "b", "text": "A cura do criado" },
-        { "id": "c", "text": "A casa na areia" }
+        { "id": "b", "text": "Sacrifício acima da misericórdia" },
+        { "id": "c", "text": "Chamado reservado aos justos" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Quero misericórdia e não sacrifícios",
       "feedbackCorrect": "Jesus retoma Oséias: o que Deus deseja é misericórdia, não sacrifício.",
       "feedbackWrong": {
-        "b": "A cura do criado é a cena do centurião. Aqui a ponte é outra.",
-        "c": "A areia é a casa de quem não pratica. Oséias fala de outra coisa."
+        "b": "Os dois textos põem a misericórdia acima do sacrifício, não o contrário.",
+        "c": "Jesus não reserva o chamado aos justos. Ele chama os pecadores."
       },
       "hint": "Compare o que os dois textos preferem ao rito.",
       "learningObjective": "Ligar o que Jesus diz querer em Mateus 9:13 à frase de Oséias.",

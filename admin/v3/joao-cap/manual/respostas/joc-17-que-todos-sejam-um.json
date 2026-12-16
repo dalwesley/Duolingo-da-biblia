@@ -165,7 +165,7 @@
       "options": [
         { "id": "a", "text": "Que fiquem longe e não vejam a glória" },
         { "id": "b", "text": "Que estejam com ele e vejam a glória" },
-        { "id": "c", "text": "Que esqueçam quem os deu e sigam sós" },
+        { "id": "c", "text": "Que esqueçam quem os deu e se afastem" },
         { "id": "d", "text": "Que a glória fique escondida deles" }
       ],
       "correctOptionId": "b",
@@ -229,7 +229,7 @@
       "passageA": { "ref": "João 17:20" },
       "passageB": { "ref": "Contexto", "text": "A oração de Jesus inclui quem ainda vai crer." },
       "options": [
-        { "id": "a", "text": "Só quem está ali conta" },
+        { "id": "a", "text": "Quem está ali é que conta" },
         { "id": "b", "text": "A oração alcança outros" },
         { "id": "c", "text": "Crer dispensa a palavra" }
       ],
@@ -237,7 +237,7 @@
       "evidenceSpan": "mas também por aqueles que hão de crer em mim",
       "feedbackCorrect": "A oração não fica nos presentes: ela alcança quem ainda vai crer.",
       "feedbackWrong": {
-        "a": "Ele diz que não roga apenas por estes; a fala segue adiante.",
+        "a": "Ele diz que a oração não para nestes; a fala segue adiante.",
         "c": "A palavra é o meio pelo qual crerão; ela não fica de lado."
       },
       "hint": "Veja se a fala fica só com os presentes.",
@@ -289,7 +289,7 @@
         { "id": "a", "text": "A glória recebida existe para os unir" },
         { "id": "b", "text": "A glória recebida serve para os separar" },
         { "id": "c", "text": "A glória toma o lugar do pedido de união" },
-        { "id": "d", "text": "A glória permanece retida só no Pai" }
+        { "id": "d", "text": "A glória permanece retida no Pai" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "para que sejam um",
@@ -331,14 +331,14 @@
       "options": [
         { "id": "a", "text": "duvide" },
         { "id": "b", "text": "creia" },
-        { "id": "c", "text": "saiba" }
+        { "id": "c", "text": "negue" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "para que o mundo creia que Tu me enviaste",
       "feedbackCorrect": "Creia é o verbo do mundo: a unidade existe para esse crer.",
       "feedbackWrong": {
         "a": "Duvidar caberia na frase, mas é o contrário do que o texto diz.",
-        "c": "Saber caberia no lugar, mas o verbo do versículo é creia."
+        "c": "Negar inverteria o verbo; o texto espera outra resposta do mundo."
       },
       "hint": "Olhe o verbo do mundo, antes de que Tu.",
       "learningObjective": "Compreender o verbo que diz o fim da unidade para o mundo.",
@@ -352,7 +352,7 @@
       "passageA": { "ref": "João 17:21" },
       "passageB": { "ref": "João 10:30" },
       "options": [
-        { "id": "a", "text": "Só um acordo de vontades" },
+        { "id": "a", "text": "Um mero acordo de vontades" },
         { "id": "b", "text": "Pai e Filho são um" },
         { "id": "c", "text": "O mundo gera a união" }
       ],
@@ -409,7 +409,7 @@
       "question": "Que leitura João 17:23 sustenta sobre a unidade dos que creem?",
       "verseRef": "João 17:23",
       "options": [
-        { "id": "a", "text": "Unidade só humana, sem o Pai no meio" },
+        { "id": "a", "text": "Unidade humana, com o Pai de fora" },
         { "id": "b", "text": "Unidade para o mundo crer nos discípulos" },
         { "id": "c", "text": "Unidade em Deus, e o mundo conhece o envio" },
         { "id": "d", "text": "Unidade que esconde o amor do Pai" }
@@ -475,8 +475,8 @@
       "passageA": { "ref": "João 17:23" },
       "passageB": { "ref": "João 13:35" },
       "options": [
-        { "id": "a", "text": "Um rito sem testemunho" },
-        { "id": "b", "text": "Glória guardada só adiante" },
+        { "id": "a", "text": "Um rito no lugar do amor" },
+        { "id": "b", "text": "Glória guardada para adiante" },
         { "id": "c", "text": "Outros conhecem pelo amor" }
       ],
       "correctOptionId": "c",

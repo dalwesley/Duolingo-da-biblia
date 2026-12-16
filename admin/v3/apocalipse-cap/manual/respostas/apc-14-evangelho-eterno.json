@@ -208,14 +208,14 @@
       "options": [
         { "id": "a", "text": "eterno" },
         { "id": "b", "text": "breve" },
-        { "id": "c", "text": "oculto" }
+        { "id": "c", "text": "novo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "um evangelho eterno",
       "feedbackCorrect": "O texto chama o anúncio de evangelho eterno.",
       "feedbackWrong": {
         "b": "Breve caberia na frase, mas o texto diz eterno.",
-        "c": "Oculto não aparece; o anjo prega em alta voz depois."
+        "c": "Não é \"novo\". O versículo diz \"eterno\"."
       },
       "hint": "Veja o adjetivo junto de evangelho.",
       "learningObjective": "Lembrar como o texto nomeia o evangelho do anjo.",
@@ -229,7 +229,7 @@
       "passageA": { "ref": "Apocalipse 14:12" },
       "passageB": {
         "ref": "Contexto",
-        "text": "A perseverança dos santos é guardar os mandamentos e manter a fé em Jesus."
+        "text": "A visão de João contrasta os seguidores da besta com os santos que resistem."
       },
       "options": [
         { "id": "a", "text": "Mandamentos e fé em Jesus" },
@@ -291,7 +291,7 @@
       "options": [
         { "id": "a", "text": "Depois do evangelho, vem o anúncio da queda" },
         { "id": "b", "text": "Babilônia cai antes do evangelho eterno" },
-        { "id": "c", "text": "Só um anjo fala em toda a cena" },
+        { "id": "c", "text": "Um único anjo fala na cena" },
         { "id": "d", "text": "O terceiro anjo vem antes do segundo" }
       ],
       "correctOptionId": "a",
@@ -299,7 +299,7 @@
       "feedbackCorrect": "O segundo anjo segue o primeiro e anuncia a queda.",
       "feedbackWrong": {
         "b": "O evangelho vem primeiro; Babilônia é anunciada depois.",
-        "c": "Há mais de um anjo; o texto marca outro anjo e o terceiro.",
+        "c": "O texto marca outro anjo e depois o anúncio seguinte, não um anjo só.",
         "d": "O terceiro vem depois; o segundo já anunciou a queda."
       },
       "hint": "Veja o verbo que liga o segundo anjo ao primeiro.",
@@ -333,14 +333,14 @@
       "verseRef": "Apocalipse 14:8",
       "options": [
         { "id": "a", "text": "seguiu" },
-        { "id": "b", "text": "calou" },
+        { "id": "b", "text": "respondeu" },
         { "id": "c", "text": "fugiu" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "um outro anjo seguiu",
       "feedbackCorrect": "O texto marca a sequência: um outro anjo seguiu.",
       "feedbackWrong": {
-        "b": "Ele não se cala; anuncia a queda de Babilônia.",
+        "b": "Não é \"respondeu\". O versículo diz \"seguiu\".",
         "c": "Fugiu não aparece; o verbo é seguiu."
       },
       "hint": "Veja o verbo que liga este anjo ao anterior.",
@@ -413,17 +413,17 @@
       "verseRef": "Apocalipse 14:6",
       "options": [
         { "id": "a", "text": "O evangelho eterno é anunciado a todos os povos" },
-        { "id": "b", "text": "O evangelho eterno fica só para um povo" },
-        { "id": "c", "text": "O anjo guarda o evangelho sem pregar" },
-        { "id": "d", "text": "A mensagem é só para quem já tem a marca" }
+        { "id": "b", "text": "O evangelho eterno fica com um povo" },
+        { "id": "c", "text": "O anjo retém o evangelho consigo" },
+        { "id": "d", "text": "A mensagem fica reservada a quem tem a marca" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "a cada nação, tribo, língua e povo",
       "feedbackCorrect": "O alcance listado mostra pregação a todos os povos.",
       "feedbackWrong": {
-        "b": "O texto lista cada nação, tribo, língua e povo.",
-        "c": "O anjo traz o evangelho para pregar, não para guardar em silêncio.",
-        "d": "A marca aparece no aviso posterior, não como limite do evangelho."
+        "b": "O anjo prega a cada nação, tribo, língua e povo.",
+        "c": "Ele traz um evangelho eterno para pregar aos que se assentam sobre a terra.",
+        "d": "A marca é outro aviso; o evangelho vai a cada nação, tribo, língua e povo."
       },
       "hint": "Veja a lista de destinatários no fim do versículo.",
       "learningObjective": "Escolher a leitura sustentável sobre o alcance do evangelho.",

@@ -192,7 +192,7 @@
         },
         {
           "id": "c",
-          "text": "Era de Timna"
+          "text": "Vivia sem Manoá"
         },
         {
           "id": "d",
@@ -204,7 +204,7 @@
       "feedbackCorrect": "Estéril.",
       "feedbackWrong": {
         "b": "Não tinha filhos.",
-        "c": "Não é Timna.",
+        "c": "Manoá é o marido; o verso a diz estéril.",
         "d": "Não é filisteia."
       },
       "hint": "Leia a condição.",
@@ -453,19 +453,19 @@
         },
         {
           "id": "b",
-          "text": "doce"
+          "text": "fraca"
         },
         {
           "id": "c",
-          "text": "fria"
+          "text": "pura"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "não bebas vinho nem bebida forte",
       "feedbackCorrect": "Forte.",
       "feedbackWrong": {
-        "b": "Não é doce.",
-        "c": "Não é fria."
+        "b": "A bebida proibida é a forte, não a fraca.",
+        "c": "O verso não chama essa bebida de pura."
       },
       "hint": "Veja o complemento.",
       "learningObjective": "Lembrar forte.",
@@ -495,7 +495,7 @@
         },
         {
           "id": "c",
-          "text": "Culto a Dagom"
+          "text": "Reino sem voto"
         }
       ],
       "correctOptionId": "a",
@@ -503,7 +503,7 @@
       "feedbackCorrect": "Nazireado.",
       "feedbackWrong": {
         "b": "Não é reinado.",
-        "c": "Não é Dagom."
+        "c": "A ponte é o voto de nazireu, não um reinado."
       },
       "hint": "Compare o nazireu.",
       "learningObjective": "Ligar a Números.",

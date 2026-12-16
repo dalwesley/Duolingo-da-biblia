@@ -352,7 +352,7 @@
       "passageA": { "ref": "Lucas 15:24" },
       "passageB": { "ref": "Lucas 15:10" },
       "options": [
-        { "id": "a", "text": "Silêncio sem arrependimento" },
+        { "id": "a", "text": "Silêncio depois da volta" },
         { "id": "b", "text": "Júbilo por quem volta" },
         { "id": "c", "text": "Cobrança dos bens gastos" }
       ],
@@ -360,7 +360,7 @@
       "evidenceSpan": "E começaram a se alegrar",
       "feedbackCorrect": "Os dois textos ligam júbilo a quem se arrepende e volta.",
       "feedbackWrong": {
-        "a": "Não há silêncio; Lucas 15:10 fala em júbilo pelo arrependido.",
+        "a": "Não há silêncio. Lucas 15:10 fala em júbilo por quem se arrepende.",
         "c": "Nenhum dos textos cobra os bens; os dois falam de alegria."
       },
       "hint": "Compare o motivo da alegria nos dois trechos.",
@@ -411,7 +411,7 @@
       "options": [
         { "id": "a", "text": "A melhor roupa devolve a honra de filho" },
         { "id": "b", "text": "O pai aceita o posto de servo pedido" },
-        { "id": "c", "text": "A roupa só vem após pagar a dívida" },
+        { "id": "c", "text": "A roupa espera o pagamento da dívida" },
         { "id": "d", "text": "O pai manda o filho de volta aos porcos" }
       ],
       "correctOptionId": "a",
@@ -419,7 +419,7 @@
       "feedbackCorrect": "A ordem é a melhor roupa, sinal de honra, não de posto de servo.",
       "feedbackWrong": {
         "b": "O pai não confirma o posto de servo; manda vestir a melhor roupa.",
-        "c": "Não há condição de pagamento; a ordem da roupa é imediata.",
+        "c": "Não há condição de pagamento. A ordem da melhor roupa é imediata.",
         "d": "Nada o manda de volta aos porcos; a ordem é vestir e honrar."
       },
       "hint": "Leia a primeira ordem que o pai dá aos servos.",
@@ -475,7 +475,7 @@
       "passageA": { "ref": "Lucas 15:24" },
       "passageB": { "ref": "Lucas 19:10" },
       "options": [
-        { "id": "a", "text": "Festa apenas para justos" },
+        { "id": "a", "text": "Festa reservada aos justos" },
         { "id": "b", "text": "Herança devolvida em dia" },
         { "id": "c", "text": "Buscar e salvar perdidos" }
       ],
@@ -483,7 +483,7 @@
       "evidenceSpan": "tinha-se perdido e foi encontrado",
       "feedbackCorrect": "Lucas 19:10 diz a mesma busca: buscar e salvar os perdidos.",
       "feedbackWrong": {
-        "a": "A festa não é só para justos; o pai festeja o filho que se perdeu.",
+        "a": "A festa não fica com os justos. O pai festeja o filho que se tinha perdido.",
         "b": "Não se trata de devolver herança; trata de achar o perdido."
       },
       "hint": "Veja o que o Filho do Homem veio fazer.",

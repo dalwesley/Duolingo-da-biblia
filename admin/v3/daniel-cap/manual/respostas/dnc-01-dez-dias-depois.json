@@ -168,14 +168,14 @@
       "evidence": ["Daniel 1:15"],
       "options": [
         { "id": "a", "text": "Mais fracos que os outros jovens" },
-        { "id": "b", "text": "Iguais aos magos do reino" },
+        { "id": "b", "text": "Iguais aos que comiam iguarias" },
         { "id": "c", "text": "Mais saudáveis e mais robustos" },
         { "id": "d", "text": "Doentes por falta de carne" }
       ],
       "correctOptionId": "c",
       "feedbackWrong": {
         "a": "O texto diz o contrário: estavam melhores.",
-        "b": "A comparação com magos vem depois, em 1:20.",
+        "b": "O texto os põe mais robustos do que esses jovens, não iguais.",
         "d": "O texto fala de saúde e robustez, não de doença."
       }
     },
@@ -235,13 +235,13 @@
       },
       "options": [
         { "id": "a", "text": "Saber concedido por Deus" },
-        { "id": "b", "text": "Vitória só por dieta" },
-        { "id": "c", "text": "Recusa de servir o rei" }
+        { "id": "b", "text": "Discernimento dado aos quatro" },
+        { "id": "c", "text": "A cultura concede o saber" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto aponta Deus como doador do saber.",
-        "c": "Eles passam a servir diante do rei (1:19)."
+        "b": "O discernimento em visões e sonhos é dado a Daniel, não aos quatro.",
+        "c": "Quem concede conhecimento e sabedoria é Deus, não a cultura."
       }
     },
     {
@@ -291,14 +291,14 @@
       "options": [
         { "id": "a", "text": "O rei inventa sabedoria que Deus não deu" },
         { "id": "b", "text": "O dom de Deus antecede a prova diante do rei" },
-        { "id": "c", "text": "Os magos ensinam os quatro em segredo" },
-        { "id": "d", "text": "Só Nabucodonosor concede o discernimento" }
+        { "id": "c", "text": "Os quatro ensinam os magos do reino" },
+        { "id": "d", "text": "A prova do rei antecede o dom de Deus" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "1:17 atribui o saber a Deus.",
-        "c": "O texto não fala de ensino secreto dos magos.",
-        "d": "Quem concede é Deus, não o rei."
+        "c": "O rei os acha mais sábios que os magos; não são eles quem ensinam.",
+        "d": "1:17 concede o saber antes; 1:20 é a prova diante do rei."
       }
     },
     {
@@ -330,14 +330,14 @@
       "learningObjective": "Lembrar o verbo da concessão divina.",
       "evidence": ["Daniel 1:17"],
       "options": [
-        { "id": "a", "text": "vendeu" },
+        { "id": "a", "text": "negou" },
         { "id": "b", "text": "concedeu" },
-        { "id": "c", "text": "roubou" }
+        { "id": "c", "text": "prometeu" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
-        "a": "\"Vendeu\" não aparece; Deus concede o saber.",
-        "c": "\"Roubou\" não aparece; Deus concede o saber."
+        "a": "Deus lhes concedeu o saber; não o negou.",
+        "c": "O verbo é concedeu: o saber já foi dado, não ficou na promessa."
       }
     },
     {
@@ -354,13 +354,13 @@
       "passageB": { "ref": "Tiago 1:5" },
       "options": [
         { "id": "a", "text": "Sabedoria pedida a Deus" },
-        { "id": "b", "text": "Sabedoria só da corte" },
-        { "id": "c", "text": "Recusa de todo aprendizado" }
+        { "id": "b", "text": "A corte concede o saber" },
+        { "id": "c", "text": "Deus censura quem pede" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos apontam Deus, não a corte, como fonte.",
-        "c": "O saber é concedido e buscado, não recusado."
+        "b": "Os dois textos apontam Deus como quem dá a sabedoria.",
+        "c": "Tiago diz que Deus concede e não censura; Daniel recebe o saber."
       }
     },
     {
@@ -409,14 +409,14 @@
       "evidence": ["Daniel 1:17"],
       "options": [
         { "id": "a", "text": "O sucesso flui do dom de Deus a quem permanece fiel" },
-        { "id": "b", "text": "Só a dieta explica todo o desempenho na corte" },
-        { "id": "c", "text": "Deus se afastou e eles venceram sozinhos" },
+        { "id": "b", "text": "A dieta dos legumes explica o saber na corte" },
+        { "id": "c", "text": "Os quatro concederam sabedoria ao rei" },
         { "id": "d", "text": "O rei inventou a sabedoria deles por favoritismo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "1:17 atribui o saber a Deus.",
-        "c": "O texto mostra Deus ativo concedendo.",
+        "b": "1:17 atribui conhecimento e sabedoria a Deus, não à dieta.",
+        "c": "Deus é quem concede o saber; o rei é quem constata na prova.",
         "d": "O rei constata; quem concede é Deus."
       }
     },
@@ -451,12 +451,12 @@
       "options": [
         { "id": "a", "text": "sabedoria" },
         { "id": "b", "text": "riqueza" },
-        { "id": "c", "text": "coroa" }
+        { "id": "c", "text": "visão" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Riqueza\" não é o que 1:17 destaca.",
-        "c": "\"Coroa\" não aparece em 1:17."
+        "b": "Não é \"riqueza\". O versículo diz \"sabedoria\".",
+        "c": "Visões e sonhos são o discernimento dado a Daniel, não aos quatro."
       }
     },
     {
@@ -473,13 +473,13 @@
       "passageB": { "ref": "Provérbios 2:6" },
       "options": [
         { "id": "a", "text": "Do Senhor vem o saber" },
-        { "id": "b", "text": "Saber nasce do acaso" },
-        { "id": "c", "text": "Magos ensinam a Torah" }
+        { "id": "b", "text": "A boca do rei concede" },
+        { "id": "c", "text": "O discípulo concede ao Senhor" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos atribuem o saber a Deus.",
-        "c": "Nenhum dos textos aponta magos como fonte."
+        "b": "Provérbios diz que o saber sai da boca do Senhor, não do rei.",
+        "c": "Nos dois textos, o Senhor é quem concede o saber."
       }
     }
   ]

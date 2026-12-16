@@ -204,13 +204,13 @@
       "evidence": ["Amós 1:3"],
       "options": [
         { "id": "a", "text": "castigo" },
-        { "id": "b", "text": "banquete" },
-        { "id": "c", "text": "hino" }
+        { "id": "b", "text": "clamor" },
+        { "id": "c", "text": "decreto" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Banquete\" não aparece em 1:3.",
-        "c": "\"Hino\" não aparece em 1:3."
+        "b": "Não é \"clamor\". O versículo diz \"castigo\".",
+        "c": "Não é \"decreto\". O versículo diz \"castigo\"."
       }
     },
     {
@@ -230,12 +230,12 @@
       },
       "options": [
         { "id": "a", "text": "Crueldade chama juízo" },
-        { "id": "b", "text": "Violência sem consequência" },
+        { "id": "b", "text": "A crueldade adia o castigo" },
         { "id": "c", "text": "Castigo sempre sustado" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O texto anuncia castigo, não impunidade.",
+        "b": "Por três transgressões, e por quatro, o Senhor não sustará o castigo.",
         "c": "O Senhor diz que não sustará o castigo."
       }
     },
@@ -285,15 +285,15 @@
       "evidence": ["Amós 1:3–4"],
       "options": [
         { "id": "a", "text": "A crueldade gera o fogo do juízo anunciado" },
-        { "id": "b", "text": "Os crimes ficam sem qualquer resposta" },
-        { "id": "c", "text": "Só Israel é julgado nestes versículos" },
-        { "id": "d", "text": "O fogo é só metáfora sem juízo real" }
+        { "id": "b", "text": "Os crimes ficam para o próximo rei" },
+        { "id": "c", "text": "Israel abre a lista dos réus" },
+        { "id": "d", "text": "O fogo aquece e poupa os muros" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "O Senhor diz que não sustará o castigo.",
-        "c": "Damasco, Gaza e Tiro são julgados aqui.",
-        "d": "O texto anuncia fogo que consome castelos."
+        "b": "O Senhor anuncia fogo contra as fortalezas da nação.",
+        "c": "A lista começa por Damasco, Gaza e Tiro, não por Israel.",
+        "d": "O fogo anunciado consome palácios e fortalezas."
       }
     },
     {
@@ -326,13 +326,13 @@
       "evidence": ["Amós 1:9"],
       "options": [
         { "id": "a", "text": "aliança" },
-        { "id": "b", "text": "colheita" },
-        { "id": "c", "text": "muralha" }
+        { "id": "b", "text": "paz" },
+        { "id": "c", "text": "amizade" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Colheita\" não aparece em 1:9.",
-        "c": "\"Muralha\" não é o que esqueceram."
+        "b": "Não é \"paz\". O versículo diz \"aliança\".",
+        "c": "Não é \"amizade\". O versículo diz \"aliança\"."
       }
     },
     {
@@ -349,12 +349,12 @@
       "passageB": { "ref": "Obadias 1:10–11" },
       "options": [
         { "id": "a", "text": "Violência contra o irmão" },
-        { "id": "b", "text": "Paz eterna sem juízo" },
+        { "id": "b", "text": "A aliança protege o irmão" },
         { "id": "c", "text": "Aliança sempre honrada" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos anunciam juízo, não paz sem conta.",
+        "b": "Tiro esqueceu a aliança fraternal; Obadias condena a violência contra o irmão.",
         "c": "O problema é precisamente a aliança esquecida."
       }
     },
@@ -405,13 +405,13 @@
       "options": [
         { "id": "a", "text": "O Senhor não esquece a crueldade contra indefesos" },
         { "id": "b", "text": "Crueldade contra indefesos não importa a Deus" },
-        { "id": "c", "text": "Só Israel é julgado nestes oráculos" },
+        { "id": "c", "text": "Israel encabeça estes oráculos" },
         { "id": "d", "text": "Quebrar aliança entre irmãos não tem peso" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O castigo vem exatamente por essa crueldade.",
-        "c": "Damasco, Gaza e Tiro são julgados.",
+        "c": "Estes oráculos nomeiam Damasco, Gaza e Tiro.",
         "d": "1:9 cita a aliança esquecida como razão."
       }
     },
@@ -445,13 +445,13 @@
       "evidence": ["Amós 1:3"],
       "options": [
         { "id": "a", "text": "transgressões" },
-        { "id": "b", "text": "colheitas" },
-        { "id": "c", "text": "festas" }
+        { "id": "b", "text": "mentiras" },
+        { "id": "c", "text": "alianças" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Colheitas\" não aparece em 1:3.",
-        "c": "\"Festas\" não é o que o Senhor conta aqui."
+        "b": "Não é \"mentiras\". O versículo diz \"transgressões\".",
+        "c": "A aliança esquecida é o caso de Tiro; em Damasco contam-se transgressões."
       }
     },
     {
@@ -468,12 +468,12 @@
       "passageB": { "ref": "Ezequiel 26:3–4" },
       "options": [
         { "id": "a", "text": "Fogo contra Tiro" },
-        { "id": "b", "text": "Tiro sem nenhum juízo" },
+        { "id": "b", "text": "Tiro resiste ao fogo anunciado" },
         { "id": "c", "text": "Aliança eternamente firme" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos anunciam juízo sobre Tiro.",
+        "b": "Amós manda fogo sobre o muro de Tiro; Ezequiel anuncia nações contra ela.",
         "c": "O foco é juízo, não aliança firme."
       }
     }

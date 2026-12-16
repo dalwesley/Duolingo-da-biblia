@@ -330,7 +330,7 @@
       "options": [
         {
           "id": "a",
-          "text": "viva"
+          "text": "quieta"
         },
         {
           "id": "b",
@@ -338,7 +338,7 @@
         },
         {
           "id": "c",
-          "text": "clara"
+          "text": "livre"
         }
       ],
       "correctOptionId": "b",
@@ -346,8 +346,8 @@
       "evidenceSpan": "a palavra de Deus não está algemada",
       "feedbackCorrect": "Paulo está preso; a palavra, não.",
       "feedbackWrong": {
-        "a": "O contraste do versículo é com algemas.",
-        "c": "A palavra-chave é algemada."
+        "a": "O contraste de 2:9 é com as algemas de Paulo, não com a palavra calada.",
+        "c": "2:9 contrapõe as algemas de Paulo à palavra de Deus, que não está algemada."
       },
       "hint": "Compare com as algemas de Paulo.",
       "learningObjective": "Lembrar que a palavra não está algemada.",
@@ -378,24 +378,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Militar sem objetivo"
+          "text": "Foco em agradar quem o alistou"
         },
         {
           "id": "b",
-          "text": "Negócios sem disciplina"
+          "text": "Foco em agradar a si mesmo"
         },
         {
           "id": "c",
-          "text": "Foco em agradar o recruta"
+          "text": "Foco nos negócios da vida"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois o seu objetivo é agradar àquele que o recrutou",
       "feedbackCorrect": "O objetivo do que milita é agradar quem o chamou à batalha.",
       "feedbackWrong": {
-        "a": "Há objetivo claro: agradar ao recruta.",
-        "b": "O texto nega o envolvimento sem foco."
+        "b": "Não é \"Foco em agradar a si mesmo\". O versículo diz \"Foco em agradar quem o alistou\".",
+        "c": "Não é \"Foco nos negócios da vida\". O versículo diz \"Foco em agradar quem o alistou\"."
       },
       "hint": "Veja o objetivo do soldado.",
       "learningObjective": "Ligar o versículo ao foco do soldado.",
@@ -501,21 +501,21 @@
         },
         {
           "id": "c",
-          "text": "Milita sem qualquer objetivo definido"
+          "text": "Busca prosperar nos negócios da vida"
         },
         {
           "id": "d",
-          "text": "Busca prosperar nos negócios da vida"
+          "text": "A milícia não tem alvo definido"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
       "evidenceSpan": "pois o seu objetivo é agradar àquele que o recrutou para a batalha",
-      "feedbackCorrect": "O pois liga a abstinência ao objetivo de agradar ao recruta.",
+      "feedbackCorrect": "O pois liga a abstinência ao objetivo de agradar a quem o alistou.",
       "feedbackWrong": {
         "b": "O foco é agradar a quem recrutou.",
-        "c": "Há objetivo claro.",
-        "d": "O texto nega esse envolvimento."
+        "c": "O texto nega esse envolvimento.",
+        "d": "2:4 diz que o objetivo de quem milita é agradar quem o recrutou."
       },
       "hint": "Una o que ele não faz ao motivo.",
       "learningObjective": "Relacionar abstinência e propósito.",
@@ -587,11 +587,11 @@
         },
         {
           "id": "b",
-          "text": "inimigos"
+          "text": "ouvintes"
         },
         {
           "id": "c",
-          "text": "juízes"
+          "text": "presos"
         }
       ],
       "correctOptionId": "a",
@@ -599,8 +599,8 @@
       "evidenceSpan": "tudo suporto por amor dos eleitos",
       "feedbackCorrect": "O sofrimento tem destinatário: os eleitos e a salvação deles.",
       "feedbackWrong": {
-        "b": "O texto fala dos eleitos.",
-        "c": "Não são juízes; são os eleitos."
+        "b": "2:10 fala dos eleitos que devem obter a salvação em Cristo Jesus.",
+        "c": "2:10 diz que Paulo tudo suporta por amor dos eleitos, para a salvação deles."
       },
       "hint": "O alvo é a salvação com glória eterna.",
       "learningObjective": "Lembrar a palavra eleitos.",
@@ -631,7 +631,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Evangelho só sem cadeias"
+          "text": "A palavra anda fora da prisão"
         },
         {
           "id": "b",
@@ -647,7 +647,7 @@
       "evidenceSpan": "a palavra de Deus não está algemada",
       "feedbackCorrect": "Nos dois textos, a prisão de Paulo não prende a palavra.",
       "feedbackWrong": {
-        "a": "O elo é a liberdade da palavra na prisão.",
+        "a": "2:9 diz que Paulo sofre algemas, mas a palavra de Deus não está algemada.",
         "b": "Ambos mostram o contrário."
       },
       "hint": "Compare prisão e avanço da palavra.",
@@ -765,7 +765,7 @@
       "correctOptionId": "d",
       "correctAnswer": "d",
       "evidenceSpan": "Participa, portanto, das aflições como um bom soldado",
-      "feedbackCorrect": "Participar das aflições e agradar ao recruta definem a fidelidade.",
+      "feedbackCorrect": "Participar das aflições e agradar a quem o alistou definem a fidelidade.",
       "feedbackWrong": {
         "a": "O texto manda participar das aflições.",
         "b": "O texto nega esse envolvimento.",
@@ -837,11 +837,11 @@
       "options": [
         {
           "id": "a",
-          "text": "juiz"
+          "text": "atleta"
         },
         {
           "id": "b",
-          "text": "mercador"
+          "text": "lavrador"
         },
         {
           "id": "c",
@@ -853,8 +853,8 @@
       "evidenceSpan": "como um bom soldado de Cristo Jesus",
       "feedbackCorrect": "O termo-chave da cena é soldado.",
       "feedbackWrong": {
-        "a": "A imagem é militar.",
-        "b": "A imagem não é comercial."
+        "a": "O atleta entra em 2:5; 2:3 usa a imagem do bom soldado.",
+        "b": "2:6 fala do lavrador; 2:3 chama Timóteo de bom soldado de Cristo Jesus."
       },
       "hint": "Qual imagem Paulo usa?",
       "learningObjective": "Lembrar o termo soldado.",
@@ -889,11 +889,11 @@
         },
         {
           "id": "b",
-          "text": "Corrida sem regras"
+          "text": "A corrida ignora as normas"
         },
         {
           "id": "c",
-          "text": "Coroa sem esforço"
+          "text": "A coroa antecipa o atleta"
         }
       ],
       "correctOptionId": "a",
@@ -901,8 +901,8 @@
       "evidenceSpan": "não é coroado se não o fizer de acordo com as normas",
       "feedbackCorrect": "Nos dois textos, o atleta compete com disciplina rumo à coroa.",
       "feedbackWrong": {
-        "b": "Ambos exigem normas ou domínio.",
-        "c": "A coroa exige competir bem."
+        "b": "2:5 diz que não é coroado quem compete fora das normas.",
+        "c": "1 Coríntios 9:25 mostra o atleta que se disciplina; a coroa vem depois."
       },
       "hint": "Compare as imagens de disciplina e prêmio.",
       "learningObjective": "Ligar as imagens atléticas.",

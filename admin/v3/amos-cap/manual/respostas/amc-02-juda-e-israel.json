@@ -204,13 +204,13 @@
       "evidence": ["Amós 2:4"],
       "options": [
         { "id": "a", "text": "lei" },
-        { "id": "b", "text": "chuva" },
-        { "id": "c", "text": "muralha" }
+        { "id": "b", "text": "voz" },
+        { "id": "c", "text": "aliança" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Chuva\" não aparece em 2:4.",
-        "c": "\"Muralha\" não é o que rejeitaram."
+        "b": "Não é \"voz\". O versículo diz \"lei\".",
+        "c": "Não é \"aliança\". O versículo diz \"lei\"."
       }
     },
     {
@@ -231,12 +231,12 @@
       "options": [
         { "id": "a", "text": "Aliança também responde" },
         { "id": "b", "text": "Israel isento do juízo" },
-        { "id": "c", "text": "Só nações pagãs pagam" }
+        { "id": "c", "text": "Judá fica fora do castigo" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O castigo de Israel não será sustado.",
-        "c": "O capítulo 2 vira contra Judá e Israel."
+        "c": "Depois das nações, o castigo alcança Judá e Israel."
       }
     },
     {
@@ -285,13 +285,13 @@
       "evidence": ["Amós 2:10–12"],
       "options": [
         { "id": "a", "text": "Deus libertou e enviou; o povo calou e corrompeu" },
-        { "id": "b", "text": "Israel nunca recebeu libertação alguma" },
+        { "id": "b", "text": "Israel subiu do Egito por conta própria" },
         { "id": "c", "text": "Os profetas foram sempre bem acolhidos" },
         { "id": "d", "text": "Os nazireus pediram vinho ao Senhor" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "2:10 lembra o êxodo e o deserto.",
+        "b": "O Senhor os fez subir do Egito e os conduziu no deserto.",
         "c": "2:12 manda: Não profetizem.",
         "d": "O povo deu vinho aos nazireus, corrompendo-os."
       }
@@ -326,12 +326,12 @@
       "evidence": ["Amós 2:12"],
       "options": [
         { "id": "a", "text": "nazireus" },
-        { "id": "b", "text": "anjos" },
+        { "id": "b", "text": "levitas" },
         { "id": "c", "text": "reis" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Anjos\" não aparece em 2:12.",
+        "b": "Não é \"levitas\". O versículo diz \"nazireus\".",
         "c": "\"Reis\" não é o objeto dessa frase."
       }
     },
@@ -349,13 +349,13 @@
       "passageB": { "ref": "Deuteronômio 16:19" },
       "options": [
         { "id": "a", "text": "Não torcer o direito" },
-        { "id": "b", "text": "Vender o justo é lícito" },
-        { "id": "c", "text": "Sandálias sem valor moral" }
+        { "id": "b", "text": "Deuteronômio libera o suborno" },
+        { "id": "c", "text": "Sandálias honram o necessitado" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Os textos condenam torcer o direito.",
-        "c": "O preço baixo mostra desprezo pelo necessitado."
+        "b": "Deuteronômio proíbe torcer o direito e aceitar suborno.",
+        "c": "Vender o necessitado por um par de sandálias mostra desprezo, não honra."
       }
     },
     {
@@ -404,13 +404,13 @@
       "evidence": ["Amós 2:6–12"],
       "options": [
         { "id": "a", "text": "O povo da aliança responde por opressão" },
-        { "id": "b", "text": "Só nações pagãs entram no juízo" },
+        { "id": "b", "text": "Judá observa o juízo de fora" },
         { "id": "c", "text": "Vender o justo não tem peso moral" },
         { "id": "d", "text": "Calar profetas não ofende a Deus" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "Judá e Israel são nomeados no castigo.",
+        "b": "O oráculo volta-se contra Judá e contra Israel.",
         "c": "2:6 faz disso a razão do juízo.",
         "d": "2:12 registra o silenciamento como pecado."
       }
@@ -445,13 +445,13 @@
       "evidence": ["Amós 2:6"],
       "options": [
         { "id": "a", "text": "justos" },
-        { "id": "b", "text": "anjos" },
-        { "id": "c", "text": "muros" }
+        { "id": "b", "text": "órfãos" },
+        { "id": "c", "text": "escravos" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
-        "b": "\"Anjos\" não aparece em 2:6.",
-        "c": "\"Muros\" não é quem é vendido."
+        "b": "Não é \"órfãos\". O versículo diz \"justos\".",
+        "c": "Não é \"escravos\". O versículo diz \"justos\"."
       }
     },
     {
@@ -469,12 +469,12 @@
       "options": [
         { "id": "a", "text": "Resistir aos enviados" },
         { "id": "b", "text": "Acolher toda profecia" },
-        { "id": "c", "text": "Silêncio sem culpa" }
+        { "id": "c", "text": "Calar o profeta agrada a Deus" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "Os textos mostram rejeição, não acolhida plena.",
-        "c": "Calar os enviados é tratado como pecado."
+        "c": "Mandaram os nazireus beber vinho e aos profetas disseram: não profetizem."
       }
     }
   ]
