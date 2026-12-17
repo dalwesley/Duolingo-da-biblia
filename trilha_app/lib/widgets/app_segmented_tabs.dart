@@ -83,11 +83,11 @@ class AppSegmentedTabs extends StatelessWidget {
          'AppSegmentedTabs leva de 2 a 4 opções.',
        );
 
-  static const double _height = 52;
+  static const double _height = 44;
   static const double _inset = 4;
 
   /// Largura de uma aba só com ícone no modo compacto.
-  static const double _iconSlot = 52;
+  static const double _iconSlot = 44;
 
   /// Folga lateral de cada aba (4 de cada lado).
   static const double _tabPad = 8;
