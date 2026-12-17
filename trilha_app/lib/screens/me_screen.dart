@@ -319,7 +319,7 @@ class _MeScreenState extends State<MeScreen> {
         ConstancyCard(
           playDates: progress.playDates,
           streak: progress.streak,
-          goal: progress.settings.streakGoal,
+          goal: progress.streakGoalNow,
           // Histórico da sequência é de todos (11/2026).
           showHistory: true,
           onPlusHistory: () => Navigator.of(context).push(

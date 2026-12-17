@@ -30,6 +30,7 @@ import 'bible_reading_plan_service.dart';
 import 'bible_service.dart';
 import 'remote_config_service.dart';
 import '../models/steps_rules.g.dart';
+import '../models/streak_goal.dart';
 
 class AppSettings {
   final bool sound;
@@ -2764,6 +2765,11 @@ class ProgressService extends ChangeNotifier {
   }
 
   /// Congelamento disponível nesta semana.
+  /// Meta de sequência de agora: o compromisso escolhido até ser cumprido,
+  /// depois o próximo marco ([StreakGoal]). É o que a tela mostra.
+  int get streakGoalNow =>
+      StreakGoal.current(base: settings.streakGoal, streak: streak);
+
   bool get hasStreakFreeze {
     _ensureStreakFreezeWeek();
     return streakFreezeAvailable;

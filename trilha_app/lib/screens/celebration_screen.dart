@@ -917,7 +917,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
 
     final ids = <String>[];
     final streak = progress.streak;
-    final goal = progress.settings.streakGoal;
+    final goal = progress.streakGoalNow;
     final streakId = 'streak:$streak';
     if (_streakUp &&
         SetPieceMemory.isStreakMilestone(streak, goal: goal) &&
@@ -1214,7 +1214,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
         hook: _hook!,
         compact: compact,
         streak: progress.streak,
-        goal: progress.settings.streakGoal,
+        goal: progress.streakGoalNow,
         reminderHour: progress.settings.reminderHour,
       );
     }
@@ -1239,7 +1239,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     context.select(
       (ProgressService p) => (
         streak: p.streak,
-        streakGoal: p.settings.streakGoal,
+        streakGoal: p.streakGoalNow,
         repair: p.showStreakRepairOffer,
         today: p.missionsToday,
         dailyGoal: p.settings.dailyGoal,
@@ -1334,7 +1334,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                         streak: progress.streak,
                         streakFrom: _streakUp ? _streakBefore : null,
                         streakUp: _streakUp,
-                        streakGoal: progress.settings.streakGoal,
+                        streakGoal: progress.streakGoalNow,
                         pct: pct,
                         denseStats: true,
                         // A fala dos modos vale até em tela baixa: é rara

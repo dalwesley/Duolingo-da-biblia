@@ -12936,8 +12936,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get setPieceStreakEyebrow => 'Streak';
 
   @override
-  String get setPieceStreakGoalLine =>
-      'Commitment kept. You came back every day.';
+  String get setPieceStreakGoalLine => 'Commitment kept. Now keep walking.';
 
   @override
   String setPieceStreakLine(int count) {

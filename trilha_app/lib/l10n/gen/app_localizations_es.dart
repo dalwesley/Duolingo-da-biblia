@@ -12986,7 +12986,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get setPieceStreakGoalLine =>
-      'Compromiso cumplido. Volviste todos los días.';
+      'Compromiso cumplido. Ahora, a seguir caminando.';
 
   @override
   String setPieceStreakLine(int count) {

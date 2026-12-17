@@ -19877,7 +19877,7 @@ abstract class AppLocalizations {
   /// No description provided for @setPieceStreakGoalLine.
   ///
   /// In pt, this message translates to:
-  /// **'Compromisso cumprido. Você voltou todos os dias.'**
+  /// **'Compromisso cumprido. Agora é seguir caminhando.'**
   String get setPieceStreakGoalLine;
 
   /// No description provided for @setPieceStreakLine.
