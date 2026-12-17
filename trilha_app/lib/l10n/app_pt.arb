@@ -5382,7 +5382,6 @@
     }
   },
   "moderationUnknownName": "Peregrino",
-  "monthCloseAnanEnd": "Um mês novo começou. A Caravana segue, e você com ela.",
   "monthCloseCardCta": "Ver",
   "monthCloseCompanheiro": "Companheiros do mês",
   "monthCloseCompanheiroLine": "{count, plural, =1{1 dia caminhando juntos} other{{count} dias caminhando juntos}}",
@@ -5401,6 +5400,22 @@
       }
     }
   },
+  "monthCloseCoverScenes": "{count, plural, =1{cena caminhada juntos} other{cenas caminhadas juntos}}",
+  "@monthCloseCoverScenes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseCoverTitle": "O caminho de {month}",
+  "@monthCloseCoverTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "monthCloseDesafianteLine": "{count, plural, =1{1 desafio concluído} other{{count} desafios concluídos}}",
   "@monthCloseDesafianteLine": {
     "placeholders": {
@@ -5410,6 +5425,40 @@
     }
   },
   "monthCloseEyebrow": "Caravana",
+  "monthCloseGoalBeyond": "E a Caravana seguiu caminhando: {percent}% da meta.",
+  "@monthCloseGoalBeyond": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseGoalEyebrow": "A meta da Caravana",
+  "monthCloseGoalMet": "Meta batida no dia {day}",
+  "@monthCloseGoalMet": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseGoalMissed": "Chegamos a {percent}% da meta",
+  "@monthCloseGoalMissed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseGoalMissedLine": "Cada cena contou. O próximo mês começa junto.",
+  "monthCloseGoalOf": "de {goal} cenas",
+  "@monthCloseGoalOf": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
   "monthCloseGuardiao": "Guardião de {book}",
   "@monthCloseGuardiao": {
     "placeholders": {
@@ -5427,6 +5476,31 @@
     }
   },
   "monthCloseGuardiaoPlain": "Guardião da Palavra",
+  "monthCloseNextCta": "Caminhar em {month}",
+  "@monthCloseNextCta": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseNextEyebrow": "{month} começou",
+  "@monthCloseNextEyebrow": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseNextGoal": "Nova meta da Caravana: {goal} cenas",
+  "@monthCloseNextGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseNextLine": "Pódio e títulos começam do zero. Todo mundo larga junto.",
   "monthClosePodium": "Pódio",
   "monthClosePodiumMode": "Pódio · {mode}",
   "@monthClosePodiumMode": {
@@ -5436,6 +5510,30 @@
       }
     }
   },
+  "monthClosePodiumYou": "Você",
+  "monthClosePosterCaravan": "{scenes} cenas · {walkers} pessoas",
+  "@monthClosePosterCaravan": {
+    "placeholders": {
+      "scenes": {
+        "type": "int"
+      },
+      "walkers": {
+        "type": "int"
+      }
+    }
+  },
+  "monthClosePosterEyebrow": "Caravana · {month} {year}",
+  "@monthClosePosterEyebrow": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "monthClosePosterWalked": "Eu caminhei",
   "monthCloseShareText": "A Caravana de {month} no STWAY. {url}",
   "@monthCloseShareText": {
     "placeholders": {
@@ -5474,14 +5572,6 @@
     }
   },
   "monthCloseTie": "Empate: todos levam",
-  "monthCloseTitle": "{month} fechou",
-  "@monthCloseTitle": {
-    "placeholders": {
-      "month": {
-        "type": "String"
-      }
-    }
-  },
   "monthCloseUnnamed": "Peregrino",
   "monthCloseWalkers": "{count, plural, =1{1 pessoa caminhou na Caravana} other{{count} pessoas caminharam juntas}}",
   "@monthCloseWalkers": {
@@ -5491,20 +5581,51 @@
       }
     }
   },
-  "monthCloseYouDays": "{count, plural, =1{Você caminhou 1 dia} other{Você caminhou {count} dias}}",
-  "@monthCloseYouDays": {
+  "monthCloseYouDaysShort": "{count, plural, =1{1 dia} other{{count} dias}}",
+  "@monthCloseYouDaysShort": {
     "placeholders": {
       "count": {
         "type": "int"
       }
     }
   },
-  "monthCloseYouEyebrow": "Seu mês",
+  "monthCloseYouEyebrowMonth": "Seu {month}",
+  "@monthCloseYouEyebrowMonth": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseYouNone": "Este mês passou sem cena sua. O próximo começa agora, e a Caravana espera por você.",
+  "monthCloseYouPart": "Suas {mine} estão entre as {total} cenas da Caravana.",
+  "@monthCloseYouPart": {
+    "placeholders": {
+      "mine": {
+        "type": "String"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseYouScenesShort": "{count, plural, =1{1 cena} other{{count} cenas}}",
+  "@monthCloseYouScenesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "monthCloseYouWon": "Você levou",
   "monthTitleCompanheiro": "Companheiro",
+  "monthTitleCompanheiroWhat": "A dupla que mais caminhou junta",
   "monthTitleConstante": "Constante",
+  "monthTitleConstanteWhat": "Quem mais apareceu no caminho",
   "monthTitleDesafiante": "Desafiante",
+  "monthTitleDesafianteWhat": "Quem mais encarou Desafios",
   "monthTitleGuardiao": "Guardião",
+  "monthTitleGuardiaoWhat": "Quem mais leu a Bíblia",
   "monthTitlePodium": "{place}º lugar no pódio",
   "@monthTitlePodium": {
     "placeholders": {

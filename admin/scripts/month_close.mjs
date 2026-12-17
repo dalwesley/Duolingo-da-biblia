@@ -41,6 +41,12 @@ if (res.skipped) {
 const { close } = res;
 const who = (e) => `${e.name || '(sem nome)'}`;
 console.log(`\nCaravana ${month} — ${close.walkers} pessoas caminharam\n`);
+if (close.journey) {
+  const j = close.journey;
+  const hit = j.goalDay ? `batida no dia ${j.goalDay}` : 'não batida';
+  console.log(`Meta: ${j.scenes} de ${j.goal} cenas (${hit})`);
+  console.log(`Por dia: ${j.daily.join(' ')}\n`);
+}
 for (const [mode, list] of Object.entries(close.podium)) {
   console.log(`Pódio ${mode}:`);
   for (const e of list) console.log(`  ${e.place}º ${who(e)} — ${e.steps} passos`);

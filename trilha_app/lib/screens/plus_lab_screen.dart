@@ -756,6 +756,9 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                             _sampleMonthClose(
                               context.read<BackendService>().uid ?? '',
                             ),
+                            preview: true,
+                            mine: (scenes: 23, days: 12),
+                            nextGoal: 380,
                           ),
                         ),
                         button(
@@ -766,6 +769,9 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                               context.read<BackendService>().uid ?? '',
                               byMode: true,
                             ),
+                            preview: true,
+                            mine: (scenes: 23, days: 12),
+                            nextGoal: 380,
                           ),
                         ),
                         button(
@@ -1014,6 +1020,12 @@ MonthClose _sampleMonthClose(String me, {bool byMode = false}) {
   final month = LeagueService.previousMonthKey(LeagueService.monthKey(now));
   return MonthClose.fromMap(month, {
     'walkers': 17,
+    'journey': {
+      'scenes': 346,
+      'goal': 290,
+      'goalDay': 11,
+      'daily': [61, 44, 7, 15, 13, 23, 53, 36, 10, 9, 20, 9, 3, 14, 13, 11, 5],
+    },
     'podium': byMode
         ? {
             'semente': [

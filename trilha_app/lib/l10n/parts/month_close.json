@@ -4,14 +4,6 @@
     "en": "Caravan",
     "es": "Caravana"
   },
-  "monthCloseTitle": {
-    "pt": "{month} fechou",
-    "en": "{month} is closed",
-    "es": "{month} cerró",
-    "placeholders": {
-      "month": "String"
-    }
-  },
   "monthCloseWalkers": {
     "pt": "{count, plural, =1{1 pessoa caminhou na Caravana} other{{count} pessoas caminharam juntas}}",
     "en": "{count, plural, =1{1 person walked in the Caravan} other{{count} people walked together}}",
@@ -101,28 +93,10 @@
     "en": "Pilgrim",
     "es": "Peregrino"
   },
-  "monthCloseYouEyebrow": {
-    "pt": "Seu mês",
-    "en": "Your month",
-    "es": "Tu mes"
-  },
   "monthCloseYouWon": {
     "pt": "Você levou",
     "en": "You earned",
     "es": "Te llevaste"
-  },
-  "monthCloseYouDays": {
-    "pt": "{count, plural, =1{Você caminhou 1 dia} other{Você caminhou {count} dias}}",
-    "en": "{count, plural, =1{You walked 1 day} other{You walked {count} days}}",
-    "es": "{count, plural, =1{Caminaste 1 día} other{Caminaste {count} días}}",
-    "placeholders": {
-      "count": "int"
-    }
-  },
-  "monthCloseAnanEnd": {
-    "pt": "Um mês novo começou. A Caravana segue, e você com ela.",
-    "en": "A new month has begun. The Caravan keeps going, and you with it.",
-    "es": "Comenzó un mes nuevo. La Caravana sigue, y tú con ella."
   },
   "monthCloseShareText": {
     "pt": "A Caravana de {month} no STWAY. {url}",
@@ -196,5 +170,178 @@
     "pt": "Títulos da Caravana",
     "en": "Caravan titles",
     "es": "Títulos de la Caravana"
+  },
+  "monthCloseCoverTitle": {
+    "pt": "O caminho de {month}",
+    "en": "The road of {month}",
+    "es": "El camino de {month}",
+    "placeholders": {
+      "month": "String"
+    }
+  },
+  "monthCloseCoverScenes": {
+    "pt": "{count, plural, =1{cena caminhada juntos} other{cenas caminhadas juntos}}",
+    "en": "{count, plural, =1{scene walked together} other{scenes walked together}}",
+    "es": "{count, plural, =1{escena caminada juntos} other{escenas caminadas juntos}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseGoalEyebrow": {
+    "pt": "A meta da Caravana",
+    "en": "The Caravan goal",
+    "es": "La meta de la Caravana"
+  },
+  "monthCloseGoalOf": {
+    "pt": "de {goal} cenas",
+    "en": "of {goal} scenes",
+    "es": "de {goal} escenas",
+    "placeholders": {
+      "goal": "int"
+    }
+  },
+  "monthCloseGoalMet": {
+    "pt": "Meta batida no dia {day}",
+    "en": "Goal reached on day {day}",
+    "es": "Meta alcanzada el día {day}",
+    "placeholders": {
+      "day": "int"
+    }
+  },
+  "monthCloseGoalBeyond": {
+    "pt": "E a Caravana seguiu caminhando: {percent}% da meta.",
+    "en": "And the Caravan kept walking: {percent}% of the goal.",
+    "es": "Y la Caravana siguió caminando: {percent}% de la meta.",
+    "placeholders": {
+      "percent": "int"
+    }
+  },
+  "monthCloseGoalMissed": {
+    "pt": "Chegamos a {percent}% da meta",
+    "en": "We reached {percent}% of the goal",
+    "es": "Llegamos al {percent}% de la meta",
+    "placeholders": {
+      "percent": "int"
+    }
+  },
+  "monthCloseGoalMissedLine": {
+    "pt": "Cada cena contou. O próximo mês começa junto.",
+    "en": "Every scene counted. Next month starts together.",
+    "es": "Cada escena contó. El próximo mes empieza juntos."
+  },
+  "monthClosePodiumYou": {
+    "pt": "Você",
+    "en": "You",
+    "es": "Tú"
+  },
+  "monthTitleConstanteWhat": {
+    "pt": "Quem mais apareceu no caminho",
+    "en": "Who showed up on the road the most",
+    "es": "Quien más apareció en el camino"
+  },
+  "monthTitleGuardiaoWhat": {
+    "pt": "Quem mais leu a Bíblia",
+    "en": "Who read the Bible the most",
+    "es": "Quien más leyó la Biblia"
+  },
+  "monthTitleCompanheiroWhat": {
+    "pt": "A dupla que mais caminhou junta",
+    "en": "The pair who walked together the most",
+    "es": "La pareja que más caminó junta"
+  },
+  "monthTitleDesafianteWhat": {
+    "pt": "Quem mais encarou Desafios",
+    "en": "Who took on the most Challenges",
+    "es": "Quien más enfrentó Desafíos"
+  },
+  "monthCloseYouEyebrowMonth": {
+    "pt": "Seu {month}",
+    "en": "Your {month}",
+    "es": "Tu {month}",
+    "placeholders": {
+      "month": "String"
+    }
+  },
+  "monthCloseYouDaysShort": {
+    "pt": "{count, plural, =1{1 dia} other{{count} dias}}",
+    "en": "{count, plural, =1{1 day} other{{count} days}}",
+    "es": "{count, plural, =1{1 día} other{{count} días}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseYouScenesShort": {
+    "pt": "{count, plural, =1{1 cena} other{{count} cenas}}",
+    "en": "{count, plural, =1{1 scene} other{{count} scenes}}",
+    "es": "{count, plural, =1{1 escena} other{{count} escenas}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseYouPart": {
+    "pt": "Suas {mine} estão entre as {total} cenas da Caravana.",
+    "en": "Your {mine} are among the Caravan's {total} scenes.",
+    "es": "Tus {mine} están entre las {total} escenas de la Caravana.",
+    "placeholders": {
+      "mine": "String",
+      "total": "int"
+    }
+  },
+  "monthCloseYouNone": {
+    "pt": "Este mês passou sem cena sua. O próximo começa agora, e a Caravana espera por você.",
+    "en": "This month went by without a scene from you. The next one starts now, and the Caravan is waiting for you.",
+    "es": "Este mes pasó sin una escena tuya. El próximo empieza ahora, y la Caravana te espera."
+  },
+  "monthClosePosterEyebrow": {
+    "pt": "Caravana · {month} {year}",
+    "en": "Caravan · {month} {year}",
+    "es": "Caravana · {month} {year}",
+    "placeholders": {
+      "month": "String",
+      "year": "String"
+    }
+  },
+  "monthClosePosterWalked": {
+    "pt": "Eu caminhei",
+    "en": "I walked",
+    "es": "Caminé"
+  },
+  "monthClosePosterCaravan": {
+    "pt": "{scenes} cenas · {walkers} pessoas",
+    "en": "{scenes} scenes · {walkers} people",
+    "es": "{scenes} escenas · {walkers} personas",
+    "placeholders": {
+      "scenes": "int",
+      "walkers": "int"
+    }
+  },
+  "monthCloseNextEyebrow": {
+    "pt": "{month} começou",
+    "en": "{month} has begun",
+    "es": "{month} empezó",
+    "placeholders": {
+      "month": "String"
+    }
+  },
+  "monthCloseNextGoal": {
+    "pt": "Nova meta da Caravana: {goal} cenas",
+    "en": "New Caravan goal: {goal} scenes",
+    "es": "Nueva meta de la Caravana: {goal} escenas",
+    "placeholders": {
+      "goal": "int"
+    }
+  },
+  "monthCloseNextLine": {
+    "pt": "Pódio e títulos começam do zero. Todo mundo larga junto.",
+    "en": "Podium and titles start from zero. Everyone sets out together.",
+    "es": "Podio y títulos empiezan de cero. Todos salen juntos."
+  },
+  "monthCloseNextCta": {
+    "pt": "Caminhar em {month}",
+    "en": "Walk in {month}",
+    "es": "Caminar en {month}",
+    "placeholders": {
+      "month": "String"
+    }
   }
 }

@@ -11552,12 +11552,6 @@ abstract class AppLocalizations {
   /// **'Peregrino'**
   String get moderationUnknownName;
 
-  /// No description provided for @monthCloseAnanEnd.
-  ///
-  /// In pt, this message translates to:
-  /// **'Um mês novo começou. A Caravana segue, e você com ela.'**
-  String get monthCloseAnanEnd;
-
   /// No description provided for @monthCloseCardCta.
   ///
   /// In pt, this message translates to:
@@ -11582,6 +11576,18 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 dia com cena ou Fornalha} other{{count} dias com cena ou Fornalha}}'**
   String monthCloseConstanteLine(int count);
 
+  /// No description provided for @monthCloseCoverScenes.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{cena caminhada juntos} other{cenas caminhadas juntos}}'**
+  String monthCloseCoverScenes(int count);
+
+  /// No description provided for @monthCloseCoverTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'O caminho de {month}'**
+  String monthCloseCoverTitle(String month);
+
   /// No description provided for @monthCloseDesafianteLine.
   ///
   /// In pt, this message translates to:
@@ -11593,6 +11599,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Caravana'**
   String get monthCloseEyebrow;
+
+  /// No description provided for @monthCloseGoalBeyond.
+  ///
+  /// In pt, this message translates to:
+  /// **'E a Caravana seguiu caminhando: {percent}% da meta.'**
+  String monthCloseGoalBeyond(int percent);
+
+  /// No description provided for @monthCloseGoalEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'A meta da Caravana'**
+  String get monthCloseGoalEyebrow;
+
+  /// No description provided for @monthCloseGoalMet.
+  ///
+  /// In pt, this message translates to:
+  /// **'Meta batida no dia {day}'**
+  String monthCloseGoalMet(int day);
+
+  /// No description provided for @monthCloseGoalMissed.
+  ///
+  /// In pt, this message translates to:
+  /// **'Chegamos a {percent}% da meta'**
+  String monthCloseGoalMissed(int percent);
+
+  /// No description provided for @monthCloseGoalMissedLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cada cena contou. O próximo mês começa junto.'**
+  String get monthCloseGoalMissedLine;
+
+  /// No description provided for @monthCloseGoalOf.
+  ///
+  /// In pt, this message translates to:
+  /// **'de {goal} cenas'**
+  String monthCloseGoalOf(int goal);
 
   /// No description provided for @monthCloseGuardiao.
   ///
@@ -11612,6 +11654,30 @@ abstract class AppLocalizations {
   /// **'Guardião da Palavra'**
   String get monthCloseGuardiaoPlain;
 
+  /// No description provided for @monthCloseNextCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Caminhar em {month}'**
+  String monthCloseNextCta(String month);
+
+  /// No description provided for @monthCloseNextEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'{month} começou'**
+  String monthCloseNextEyebrow(String month);
+
+  /// No description provided for @monthCloseNextGoal.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nova meta da Caravana: {goal} cenas'**
+  String monthCloseNextGoal(int goal);
+
+  /// No description provided for @monthCloseNextLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pódio e títulos começam do zero. Todo mundo larga junto.'**
+  String get monthCloseNextLine;
+
   /// No description provided for @monthClosePodium.
   ///
   /// In pt, this message translates to:
@@ -11623,6 +11689,30 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Pódio · {mode}'**
   String monthClosePodiumMode(String mode);
+
+  /// No description provided for @monthClosePodiumYou.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você'**
+  String get monthClosePodiumYou;
+
+  /// No description provided for @monthClosePosterCaravan.
+  ///
+  /// In pt, this message translates to:
+  /// **'{scenes} cenas · {walkers} pessoas'**
+  String monthClosePosterCaravan(int scenes, int walkers);
+
+  /// No description provided for @monthClosePosterEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Caravana · {month} {year}'**
+  String monthClosePosterEyebrow(String month, String year);
+
+  /// No description provided for @monthClosePosterWalked.
+  ///
+  /// In pt, this message translates to:
+  /// **'Eu caminhei'**
+  String get monthClosePosterWalked;
 
   /// No description provided for @monthCloseShareText.
   ///
@@ -11666,12 +11756,6 @@ abstract class AppLocalizations {
   /// **'Empate: todos levam'**
   String get monthCloseTie;
 
-  /// No description provided for @monthCloseTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'{month} fechou'**
-  String monthCloseTitle(String month);
-
   /// No description provided for @monthCloseUnnamed.
   ///
   /// In pt, this message translates to:
@@ -11684,17 +11768,35 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 pessoa caminhou na Caravana} other{{count} pessoas caminharam juntas}}'**
   String monthCloseWalkers(int count);
 
-  /// No description provided for @monthCloseYouDays.
+  /// No description provided for @monthCloseYouDaysShort.
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{Você caminhou 1 dia} other{Você caminhou {count} dias}}'**
-  String monthCloseYouDays(int count);
+  /// **'{count, plural, =1{1 dia} other{{count} dias}}'**
+  String monthCloseYouDaysShort(int count);
 
-  /// No description provided for @monthCloseYouEyebrow.
+  /// No description provided for @monthCloseYouEyebrowMonth.
   ///
   /// In pt, this message translates to:
-  /// **'Seu mês'**
-  String get monthCloseYouEyebrow;
+  /// **'Seu {month}'**
+  String monthCloseYouEyebrowMonth(String month);
+
+  /// No description provided for @monthCloseYouNone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Este mês passou sem cena sua. O próximo começa agora, e a Caravana espera por você.'**
+  String get monthCloseYouNone;
+
+  /// No description provided for @monthCloseYouPart.
+  ///
+  /// In pt, this message translates to:
+  /// **'Suas {mine} estão entre as {total} cenas da Caravana.'**
+  String monthCloseYouPart(String mine, int total);
+
+  /// No description provided for @monthCloseYouScenesShort.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 cena} other{{count} cenas}}'**
+  String monthCloseYouScenesShort(int count);
 
   /// No description provided for @monthCloseYouWon.
   ///
@@ -11708,11 +11810,23 @@ abstract class AppLocalizations {
   /// **'Companheiro'**
   String get monthTitleCompanheiro;
 
+  /// No description provided for @monthTitleCompanheiroWhat.
+  ///
+  /// In pt, this message translates to:
+  /// **'A dupla que mais caminhou junta'**
+  String get monthTitleCompanheiroWhat;
+
   /// No description provided for @monthTitleConstante.
   ///
   /// In pt, this message translates to:
   /// **'Constante'**
   String get monthTitleConstante;
+
+  /// No description provided for @monthTitleConstanteWhat.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem mais apareceu no caminho'**
+  String get monthTitleConstanteWhat;
 
   /// No description provided for @monthTitleDesafiante.
   ///
@@ -11720,11 +11834,23 @@ abstract class AppLocalizations {
   /// **'Desafiante'**
   String get monthTitleDesafiante;
 
+  /// No description provided for @monthTitleDesafianteWhat.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem mais encarou Desafios'**
+  String get monthTitleDesafianteWhat;
+
   /// No description provided for @monthTitleGuardiao.
   ///
   /// In pt, this message translates to:
   /// **'Guardião'**
   String get monthTitleGuardiao;
+
+  /// No description provided for @monthTitleGuardiaoWhat.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem mais leu a Bíblia'**
+  String get monthTitleGuardiaoWhat;
 
   /// No description provided for @monthTitlePodium.
   ///

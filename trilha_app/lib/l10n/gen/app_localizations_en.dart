@@ -7448,10 +7448,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get moderationUnknownName => 'Pilgrim';
 
   @override
-  String get monthCloseAnanEnd =>
-      'A new month has begun. The Caravan keeps going, and you with it.';
-
-  @override
   String get monthCloseCardCta => 'See';
 
   @override
@@ -7480,6 +7476,22 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String monthCloseCoverScenes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'scenes walked together',
+      one: 'scene walked together',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String monthCloseCoverTitle(String month) {
+    return 'The road of $month';
+  }
+
+  @override
   String monthCloseDesafianteLine(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -7492,6 +7504,33 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get monthCloseEyebrow => 'Caravan';
+
+  @override
+  String monthCloseGoalBeyond(int percent) {
+    return 'And the Caravan kept walking: $percent% of the goal.';
+  }
+
+  @override
+  String get monthCloseGoalEyebrow => 'The Caravan goal';
+
+  @override
+  String monthCloseGoalMet(int day) {
+    return 'Goal reached on day $day';
+  }
+
+  @override
+  String monthCloseGoalMissed(int percent) {
+    return 'We reached $percent% of the goal';
+  }
+
+  @override
+  String get monthCloseGoalMissedLine =>
+      'Every scene counted. Next month starts together.';
+
+  @override
+  String monthCloseGoalOf(int goal) {
+    return 'of $goal scenes';
+  }
 
   @override
   String monthCloseGuardiao(String book) {
@@ -7513,12 +7552,47 @@ class AppLocalizationsEn extends AppLocalizations {
   String get monthCloseGuardiaoPlain => 'Keeper of the Word';
 
   @override
+  String monthCloseNextCta(String month) {
+    return 'Walk in $month';
+  }
+
+  @override
+  String monthCloseNextEyebrow(String month) {
+    return '$month has begun';
+  }
+
+  @override
+  String monthCloseNextGoal(int goal) {
+    return 'New Caravan goal: $goal scenes';
+  }
+
+  @override
+  String get monthCloseNextLine =>
+      'Podium and titles start from zero. Everyone sets out together.';
+
+  @override
   String get monthClosePodium => 'Podium';
 
   @override
   String monthClosePodiumMode(String mode) {
     return 'Podium · $mode';
   }
+
+  @override
+  String get monthClosePodiumYou => 'You';
+
+  @override
+  String monthClosePosterCaravan(int scenes, int walkers) {
+    return '$scenes scenes · $walkers people';
+  }
+
+  @override
+  String monthClosePosterEyebrow(String month, String year) {
+    return 'Caravan · $month $year';
+  }
+
+  @override
+  String get monthClosePosterWalked => 'I walked';
 
   @override
   String monthCloseShareText(String month, String url) {
@@ -7557,11 +7631,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get monthCloseTie => 'A tie: everyone takes it';
 
   @override
-  String monthCloseTitle(String month) {
-    return '$month is closed';
-  }
-
-  @override
   String get monthCloseUnnamed => 'Pilgrim';
 
   @override
@@ -7576,18 +7645,40 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String monthCloseYouDays(int count) {
+  String monthCloseYouDaysShort(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You walked $count days',
-      one: 'You walked 1 day',
+      other: '$count days',
+      one: '1 day',
     );
     return '$_temp0';
   }
 
   @override
-  String get monthCloseYouEyebrow => 'Your month';
+  String monthCloseYouEyebrowMonth(String month) {
+    return 'Your $month';
+  }
+
+  @override
+  String get monthCloseYouNone =>
+      'This month went by without a scene from you. The next one starts now, and the Caravan is waiting for you.';
+
+  @override
+  String monthCloseYouPart(String mine, int total) {
+    return 'Your $mine are among the Caravan\'s $total scenes.';
+  }
+
+  @override
+  String monthCloseYouScenesShort(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count scenes',
+      one: '1 scene',
+    );
+    return '$_temp0';
+  }
 
   @override
   String get monthCloseYouWon => 'You earned';
@@ -7596,13 +7687,26 @@ class AppLocalizationsEn extends AppLocalizations {
   String get monthTitleCompanheiro => 'Companion';
 
   @override
+  String get monthTitleCompanheiroWhat =>
+      'The pair who walked together the most';
+
+  @override
   String get monthTitleConstante => 'Steadfast';
+
+  @override
+  String get monthTitleConstanteWhat => 'Who showed up on the road the most';
 
   @override
   String get monthTitleDesafiante => 'Challenger';
 
   @override
+  String get monthTitleDesafianteWhat => 'Who took on the most Challenges';
+
+  @override
   String get monthTitleGuardiao => 'Keeper';
+
+  @override
+  String get monthTitleGuardiaoWhat => 'Who read the Bible the most';
 
   @override
   String monthTitlePodium(int place) {

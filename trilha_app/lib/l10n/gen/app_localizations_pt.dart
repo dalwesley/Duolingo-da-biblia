@@ -7472,10 +7472,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get moderationUnknownName => 'Peregrino';
 
   @override
-  String get monthCloseAnanEnd =>
-      'Um mês novo começou. A Caravana segue, e você com ela.';
-
-  @override
   String get monthCloseCardCta => 'Ver';
 
   @override
@@ -7504,6 +7500,22 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String monthCloseCoverScenes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'cenas caminhadas juntos',
+      one: 'cena caminhada juntos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String monthCloseCoverTitle(String month) {
+    return 'O caminho de $month';
+  }
+
+  @override
   String monthCloseDesafianteLine(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -7516,6 +7528,33 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get monthCloseEyebrow => 'Caravana';
+
+  @override
+  String monthCloseGoalBeyond(int percent) {
+    return 'E a Caravana seguiu caminhando: $percent% da meta.';
+  }
+
+  @override
+  String get monthCloseGoalEyebrow => 'A meta da Caravana';
+
+  @override
+  String monthCloseGoalMet(int day) {
+    return 'Meta batida no dia $day';
+  }
+
+  @override
+  String monthCloseGoalMissed(int percent) {
+    return 'Chegamos a $percent% da meta';
+  }
+
+  @override
+  String get monthCloseGoalMissedLine =>
+      'Cada cena contou. O próximo mês começa junto.';
+
+  @override
+  String monthCloseGoalOf(int goal) {
+    return 'de $goal cenas';
+  }
 
   @override
   String monthCloseGuardiao(String book) {
@@ -7537,12 +7576,47 @@ class AppLocalizationsPt extends AppLocalizations {
   String get monthCloseGuardiaoPlain => 'Guardião da Palavra';
 
   @override
+  String monthCloseNextCta(String month) {
+    return 'Caminhar em $month';
+  }
+
+  @override
+  String monthCloseNextEyebrow(String month) {
+    return '$month começou';
+  }
+
+  @override
+  String monthCloseNextGoal(int goal) {
+    return 'Nova meta da Caravana: $goal cenas';
+  }
+
+  @override
+  String get monthCloseNextLine =>
+      'Pódio e títulos começam do zero. Todo mundo larga junto.';
+
+  @override
   String get monthClosePodium => 'Pódio';
 
   @override
   String monthClosePodiumMode(String mode) {
     return 'Pódio · $mode';
   }
+
+  @override
+  String get monthClosePodiumYou => 'Você';
+
+  @override
+  String monthClosePosterCaravan(int scenes, int walkers) {
+    return '$scenes cenas · $walkers pessoas';
+  }
+
+  @override
+  String monthClosePosterEyebrow(String month, String year) {
+    return 'Caravana · $month $year';
+  }
+
+  @override
+  String get monthClosePosterWalked => 'Eu caminhei';
 
   @override
   String monthCloseShareText(String month, String url) {
@@ -7581,11 +7655,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get monthCloseTie => 'Empate: todos levam';
 
   @override
-  String monthCloseTitle(String month) {
-    return '$month fechou';
-  }
-
-  @override
   String get monthCloseUnnamed => 'Peregrino';
 
   @override
@@ -7600,18 +7669,40 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String monthCloseYouDays(int count) {
+  String monthCloseYouDaysShort(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Você caminhou $count dias',
-      one: 'Você caminhou 1 dia',
+      other: '$count dias',
+      one: '1 dia',
     );
     return '$_temp0';
   }
 
   @override
-  String get monthCloseYouEyebrow => 'Seu mês';
+  String monthCloseYouEyebrowMonth(String month) {
+    return 'Seu $month';
+  }
+
+  @override
+  String get monthCloseYouNone =>
+      'Este mês passou sem cena sua. O próximo começa agora, e a Caravana espera por você.';
+
+  @override
+  String monthCloseYouPart(String mine, int total) {
+    return 'Suas $mine estão entre as $total cenas da Caravana.';
+  }
+
+  @override
+  String monthCloseYouScenesShort(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cenas',
+      one: '1 cena',
+    );
+    return '$_temp0';
+  }
 
   @override
   String get monthCloseYouWon => 'Você levou';
@@ -7620,13 +7711,25 @@ class AppLocalizationsPt extends AppLocalizations {
   String get monthTitleCompanheiro => 'Companheiro';
 
   @override
+  String get monthTitleCompanheiroWhat => 'A dupla que mais caminhou junta';
+
+  @override
   String get monthTitleConstante => 'Constante';
+
+  @override
+  String get monthTitleConstanteWhat => 'Quem mais apareceu no caminho';
 
   @override
   String get monthTitleDesafiante => 'Desafiante';
 
   @override
+  String get monthTitleDesafianteWhat => 'Quem mais encarou Desafios';
+
+  @override
   String get monthTitleGuardiao => 'Guardião';
+
+  @override
+  String get monthTitleGuardiaoWhat => 'Quem mais leu a Bíblia';
 
   @override
   String monthTitlePodium(int place) {

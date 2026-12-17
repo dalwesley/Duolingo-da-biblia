@@ -91,6 +91,44 @@ class MonthTitle {
   }
 }
 
+/// O caminho da Caravana no mês: cenas por dia, meta e o dia em que ela
+/// foi batida. Fechamentos antigos (sem `journey`) vêm vazios.
+class MonthJourney {
+  final int scenes;
+
+  /// Cenas de cada dia; índice 0 = dia 1.
+  final List<int> daily;
+  final int goal;
+
+  /// Dia do mês em que a soma chegou à meta; `null` se não chegou.
+  final int? goalDay;
+
+  const MonthJourney({
+    this.scenes = 0,
+    this.daily = const [],
+    this.goal = 0,
+    this.goalDay,
+  });
+
+  static const empty = MonthJourney();
+
+  bool get isEmpty => scenes == 0 && daily.isEmpty;
+  bool get goalMet => goalDay != null;
+
+  factory MonthJourney.fromMap(Object? raw) {
+    if (raw is! Map) return empty;
+    return MonthJourney(
+      scenes: (raw['scenes'] as num?)?.toInt() ?? 0,
+      daily: [
+        for (final n in (raw['daily'] as List?) ?? const [])
+          n is num ? n.toInt() : 0,
+      ],
+      goal: (raw['goal'] as num?)?.toInt() ?? 0,
+      goalDay: (raw['goalDay'] as num?)?.toInt(),
+    );
+  }
+}
+
 /// Fechamento de um mês da Caravana (`caravanMonths/{YYYY-MM}`).
 class MonthClose {
   final String month;
@@ -100,12 +138,14 @@ class MonthClose {
   /// profundezas). Modo sem ninguém vem vazio.
   final Map<String, List<MonthWinner>> podium;
   final Map<MonthAwardType, MonthTitle> titles;
+  final MonthJourney journey;
 
   const MonthClose({
     required this.month,
     required this.walkers,
     required this.podium,
     required this.titles,
+    this.journey = MonthJourney.empty,
   });
 
   factory MonthClose.fromMap(String month, Map<String, dynamic> data) {
@@ -134,6 +174,7 @@ class MonthClose {
       walkers: (data['walkers'] as num?)?.toInt() ?? 0,
       podium: podium,
       titles: titles,
+      journey: MonthJourney.fromMap(data['journey']),
     );
   }
 
@@ -234,6 +275,24 @@ class MonthCloseService {
       return close;
     } catch (e) {
       debugPrint('Fechamento da Caravana ($month) falhou: $e');
+      return null;
+    }
+  }
+
+  /// Cenas e dias de [uid] na Caravana de [month] (contados pelo
+  /// servidor); null sem rede ou sem a pessoa no mês.
+  Future<({int scenes, int days})?> myMonth(String month, String uid) async {
+    if (uid.isEmpty) return null;
+    try {
+      final snap = await _db.doc('caravanScenes/$month/walkers/$uid').get();
+      final data = snap.data();
+      if (data == null) return null;
+      return (
+        scenes: (data['scenes'] as num?)?.toInt() ?? 0,
+        days: (data['days'] as num?)?.toInt() ?? 0,
+      );
+    } catch (e) {
+      debugPrint('Meu mês na Caravana ($month) falhou: $e');
       return null;
     }
   }

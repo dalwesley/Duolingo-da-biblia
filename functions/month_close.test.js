@@ -178,3 +178,34 @@ test('winnerCopy speaks the app language and names what was won', () => {
   assert.match(M.winnerCopy('2026-12', [{ t: 'guardiao' }], 'en').title, /December/);
   assert.match(M.winnerCopy('2026-12', [{ t: 'guardiao' }], 'xx').title, /dezembro/);
 });
+
+test('sceneGoal: December uses walkers × 12, January on uses last month scenes + 10%', () => {
+  assert.equal(M.sceneGoal('2026-12', { lastMonthWalkers: 24 }), 290);
+  assert.equal(M.sceneGoal('2026-12', { lastMonthWalkers: 0 }), 60);
+  assert.equal(M.sceneGoal('2027-01', { lastMonthScenes: 480 }), 530);
+  assert.equal(M.sceneGoal('2027-01', { lastMonthScenes: 10 }), 60);
+});
+
+test('journey: scenes per day across people, goal day when the sum reaches the goal', () => {
+  const people = new Map([
+    ['a', person('A', {
+      record: {
+        'gn-1@semente': { d: '2027-01-01', s: 10 },
+        'gn-2@semente': { d: '2027-01-03', s: 10 },
+        'fornalha:2027-01-03': { d: '2027-01-03', s: 20 },
+        'gn-3@semente': { d: '2027-01-03', s: 10, x: true },
+        'gn-4@semente': { d: '2026-12-31', s: 10 },
+      },
+    })],
+    ['b', person('B', { completedOn: { 'ex-1': '2027-01-03', 'gn-1': '2027-01-05' } })],
+  ]);
+  const j = M.journeyOf('2027-01', people, 3);
+  assert.equal(j.daily.length, 31);
+  assert.deepEqual(j.daily.slice(0, 5), [1, 0, 2, 0, 1]);
+  assert.equal(j.scenes, 4);
+  assert.equal(j.goal, 3);
+  assert.equal(j.goalDay, 3);
+  assert.equal(M.journeyOf('2027-01', people, 10).goalDay, null);
+  assert.equal(M.journeyOf('2027-02', new Map(), 60).daily.length, 28);
+  assert.deepEqual(M.buildClose('2027-01', { people, goal: 3 }).journey, j);
+});

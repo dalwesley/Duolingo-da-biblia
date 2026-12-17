@@ -37,6 +37,70 @@ const BLOCKED_STATES = new Set(['banned', 'suspended']);
 
 const MONTH_RE = /^\d{4}-\d{2}$/;
 
+// Meta coletiva (igual a LeagueService.monthSceneGoal no app): até 12/2026,
+// pessoas do mês anterior × 12; de 2027-01 em diante, cenas do mês anterior
+// + 10%. Sempre em dezenas, nunca abaixo de 60.
+const GOAL_SCENES_PER_WALKER = 12;
+const GOAL_GROWTH = 0.1;
+const GOAL_BY_SCENES_FROM = '2027-01';
+const GOAL_FLOOR = 60;
+
+/** Meta de cenas da Caravana em [month]. */
+function sceneGoal(month, { lastMonthWalkers = 0, lastMonthScenes = 0 } = {}) {
+  const raw =
+    month < GOAL_BY_SCENES_FROM
+      ? lastMonthWalkers * GOAL_SCENES_PER_WALKER
+      : lastMonthScenes * (1 + GOAL_GROWTH);
+  return Math.max(GOAL_FLOOR, Math.ceil(raw / 10) * 10);
+}
+
+/**
+ * Cenas por dia do mês ({ 'YYYY-MM-DD': n }) de uma pessoa: as do registro
+ * (teto diário da Caravana) e as que só o app marcou (missionCompletedOn),
+ * uma por cena. Fornalha não é cena.
+ */
+function dailyScenes(record, completedOn, month) {
+  const byDay = {};
+  const seen = new Set();
+  for (const [key, e] of Object.entries(record || {})) {
+    if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
+    if (caravan.isFornalhaKey(key)) continue;
+    seen.add(caravan.parseKey(key).slug);
+    byDay[e.d] = Math.min((byDay[e.d] || 0) + 1, caravan.DAILY_SCENE_CAP);
+  }
+  if (completedOn && typeof completedOn === 'object') {
+    for (const [slug, day] of Object.entries(completedOn)) {
+      if (seen.has(slug) || typeof day !== 'string' || !day.startsWith(month)) continue;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
+      byDay[day] = Math.min((byDay[day] || 0) + 1, caravan.DAILY_SCENE_CAP);
+    }
+  }
+  return byDay;
+}
+
+/**
+ * O caminho da Caravana no mês: cenas por dia (índice 0 = dia 1), total,
+ * meta e o dia em que a meta foi batida (null se não foi).
+ */
+function journeyOf(month, people, goal) {
+  const [y, m] = month.split('-').map(Number);
+  const length = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  const daily = new Array(length).fill(0);
+  for (const p of people.values()) {
+    for (const [day, n] of Object.entries(dailyScenes(p.record, p.completedOn, month))) {
+      const i = Number(day.slice(8, 10)) - 1;
+      if (i >= 0 && i < length) daily[i] += n;
+    }
+  }
+  let sum = 0;
+  let goalDay = null;
+  daily.forEach((n, i) => {
+    sum += n;
+    if (goalDay == null && goal > 0 && sum >= goal) goalDay = i + 1;
+  });
+  return { scenes: sum, daily, goal: goal || 0, goalDay };
+}
+
 /** Mês ("YYYY-MM") anterior a [month]. */
 function previousMonth(month) {
   return caravan.previousMonthStart(`${month}-01`).slice(0, 7);
@@ -155,8 +219,9 @@ function pairActiveIn(company, month) {
  * leagueRows: [{ uid, steps }] (placar do app; pódio antes de 2027-01)
  * companies: [{ hostId, guestId, endedAt }]
  * corners: [{ challengerId, opponentId, challengerDoneAt, opponentDoneAt }]
+ * goal: meta coletiva de cenas do mês (sceneGoal)
  */
-function buildClose(month, { people, leagueRows = [], companies = [], corners = [] }) {
+function buildClose(month, { people, leagueRows = [], companies = [], corners = [], goal = 0 }) {
   const nameOf = (uid) => people.get(uid)?.name || null;
   const days = [];
   const reading = [];
@@ -245,7 +310,8 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
   if (desafiante) titles.desafiante = { value: desafiante.value, winners: desafiante.winners.map(withName) };
 
   const walkers = days.filter((e) => e.value > 0).length;
-  return { month, podium, titles, walkers, winnerIds: winnerIdsOf({ podium, titles }) };
+  const journey = journeyOf(month, people, goal);
+  return { month, podium, titles, walkers, journey, winnerIds: winnerIdsOf({ podium, titles }) };
 }
 
 /** Todos os uids premiados (pódio + títulos). */
@@ -336,7 +402,19 @@ async function loadInputs(db, month) {
   const corners = (await db.collection('corners').where('weekStart', '>=', from).get()).docs.map(
     (d) => d.data(),
   );
-  return { people, leagueRows, companies, corners };
+  const goal = await loadGoal(db, month);
+  return { people, leagueRows, companies, corners, goal };
+}
+
+/** Meta coletiva de [month], lida como o app lê (fetchCaravanGoal). */
+async function loadGoal(db, month) {
+  const prev = previousMonth(month);
+  const [players, walkers] = await Promise.all([
+    db.collection(`monthlyLeagues/${prev}/players`).where('xp', '>', 0).count().get(),
+    db.collection(`caravanScenes/${prev}/walkers`).get(),
+  ]);
+  const lastMonthScenes = walkers.docs.reduce((sum, d) => sum + (d.data().scenes || 0), 0);
+  return sceneGoal(month, { lastMonthWalkers: players.data().count || 0, lastMonthScenes });
 }
 
 /**
@@ -406,6 +484,9 @@ module.exports = {
   challengesDone,
   pairActiveIn,
   buildClose,
+  sceneGoal,
+  dailyScenes,
+  journeyOf,
   winnerIdsOf,
   awardsByUid,
   loadInputs,

@@ -94,4 +94,23 @@ void main() {
     expect(MonthAward.fromMap({'m': '2026-12', 't': 'nada'}), isNull);
     expect(MonthAward.fromMap('x'), isNull);
   });
+
+  test('MonthJourney: lê a meta e as cenas por dia; fechamento antigo vem vazio', () {
+    final c = MonthClose.fromMap('2026-12', {
+      'walkers': 17,
+      'journey': {
+        'scenes': 346,
+        'goal': 290,
+        'goalDay': 11,
+        'daily': [61, 44, 'x', 7],
+      },
+    });
+    expect(c.journey.scenes, 346);
+    expect(c.journey.goal, 290);
+    expect(c.journey.goalMet, isTrue);
+    expect(c.journey.daily, [61, 44, 0, 7]);
+    final old = MonthClose.fromMap('2026-11', {'walkers': 3});
+    expect(old.journey.isEmpty, isTrue);
+    expect(old.journey.goalMet, isFalse);
+  });
 }
