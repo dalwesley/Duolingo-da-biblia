@@ -123,6 +123,8 @@ class StreakWeek extends StatelessWidget {
                             size: AppMetrics.iconSm,
                             accent: AppColors.textOnDark,
                             framed: false,
+                            // Branco sobre o azul em qualquer aparência.
+                            rawInk: true,
                           )
                         : Text(
                             narrow.format(day).toUpperCase(),
@@ -131,7 +133,7 @@ class StreakWeek extends StatelessWidget {
                               letterSpacing: 0,
                               weight: FontWeight.w700,
                               color: isToday
-                                  ? AppRoles.presence.withValues(alpha: 0.95)
+                                  ? a.ink(AppRoles.presence)
                                   : a.textFaint,
                             ),
                           ),

@@ -281,8 +281,39 @@ uma por modo, na cor dele; a que falta é contorno). Na volta da cena
 modo e a gema nova estoura; depois a seguinte cresce do recuo com háptico e
 som, e a câmera rola até ela.
 
-No Hoje (lobby): `HomePlayerHeader` é cartão de jogador — sequência, meta
-com barra, gelo, semana em orbs. Lâmpadas não aparecem fora da cena.
+No Hoje (lobby): `HomePlayerHeader` é cartão de jogador — sequência, gelo,
+semana em orbs. A borda dele é neutra e só fica dourada com a meta do dia
+feita: quem chama (ouro) e quem avisa (risco) é o herói. Lâmpadas não aparecem
+fora da cena.
+
+No herói (`HeroContinueCard`), uma linha colada no botão diz o que falta hoje
+("1 de 3 cenas hoje") e o que a cena paga ("até +125 passos"). Meta de mais de
+uma cena ganha um gomo por cena. "Meta" fica para a lista de baixo. Pó e gelo
+ficam na pintura, nunca sobre o texto ou o botão. Com mais de uma trilha, o
+herói é carrossel: um card por trilha, o vizinho aparecendo na borda da tela, os
+pontos embaixo, e o nome da trilha antes do ato. O painel e a emenda com a
+pintura seguem o tema (`artGround`).
+
+Abaixo do herói, "Ainda pelo caminho" (`HomePathList`): um card que segura o
+título e as outras metas do dia, cada uma num card dentro dele, sem linha entre
+eles. Todos os itens (Advento, grupo, leitura, Fornalha, revisar erros…) usam o
+mesmo chão do herói (`artGround`: papel no Claro, azul do card no Médio, quase
+preto no Escuro): pintura à direita sob um véu dessa cor que vem da esquerda,
+ícone num círculo na cor do item, título "2. Advento" (o número segue o dia: o 1
+é a cena do herói), o nome do item, os passos em ouro (sem passos, a legenda) e
+a seta. O que não é meta do dia nem pede atenção (revisar erros, por exemplo)
+vem depois, no mesmo card e na mesma numeração. Feito, a pintura apaga, o ícone
+vira check e o card desce.
+
+Cada meta diária (cena, temporada, grupo, leitura, Fornalha) tem uma lanterna
+no topo, que acende na cor dela, com a conta escrita ao lado ("2 de 5 metas
+feitas hoje"). A leitura não paga passos: a linha não promete nenhum. Sem cena
+no herói (trilha terminada), a primeira meta por fazer é o cartão grande ("A
+seguir"), com botão na cor do item. O movimento só corre com a lista na tela e
+para com "reduzir movimento".
+
+Ouro cheio na Home é só o botão da cena. O aviso de fim do Peregrino+ usa
+botão secundário; só falha de cobrança usa o principal.
 
 No perfil: `JourneyStrip` mostra a jornada (lugar atual, barra até a
 próxima parada; toque abre a folha das paradas).

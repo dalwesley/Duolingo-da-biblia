@@ -207,18 +207,18 @@
     "es": "La racha espera · una escena alcanza"
   },
   "dustHeroRiskFreeze": {
-    "pt": "{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje — o gelo ainda salva 1 dia.}}",
-    "en": "{streak, plural, =0{{countdown} until the streak drops. Do today's scene — freeze still saves 1 day.} =1{{countdown} until the streak drops. Do today's scene — freeze still saves 1 day.} other{{countdown} until the {streak}-day streak drops. Do today's scene — freeze still saves 1 day.}}",
-    "es": "{streak, plural, =0{Faltan {countdown} para que caiga la racha. Haz la escena hoy — el hielo aún salva 1 día.} =1{Faltan {countdown} para que caiga la racha. Haz la escena hoy — el hielo aún salva 1 día.} other{Faltan {countdown} para que caiga la racha de {streak} días. Haz la escena hoy — el hielo aún salva 1 día.}}",
+    "pt": "{streak, plural, =0{Faltam {countdown} para a sequência cair. O\u00a0gelo ainda salva 1\u00a0dia.} =1{Faltam {countdown} para a sequência cair. O\u00a0gelo ainda salva 1\u00a0dia.} other{Faltam {countdown} para a sequência de {streak} dias cair. O\u00a0gelo ainda salva 1\u00a0dia.}}",
+    "en": "{streak, plural, =0{{countdown} until the streak drops. Freeze still saves 1\u00a0day.} =1{{countdown} until the streak drops. Freeze still saves 1\u00a0day.} other{{countdown} until the {streak}-day streak drops. Freeze still saves 1\u00a0day.}}",
+    "es": "{streak, plural, =0{Faltan {countdown} para que caiga la racha. El\u00a0hielo aún salva 1\u00a0día.} =1{Faltan {countdown} para que caiga la racha. El\u00a0hielo aún salva 1\u00a0día.} other{Faltan {countdown} para que caiga la racha de {streak} días. El\u00a0hielo aún salva 1\u00a0día.}}",
     "placeholders": {
       "streak": "int",
       "countdown": "String"
     }
   },
   "dustHeroRiskNoFreeze": {
-    "pt": "{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje.}}",
-    "en": "{streak, plural, =0{{countdown} until the streak drops. Do today's scene.} =1{{countdown} until the streak drops. Do today's scene.} other{{countdown} until the {streak}-day streak drops. Do today's scene.}}",
-    "es": "{streak, plural, =0{Faltan {countdown} para que caiga la racha. Haz la escena hoy.} =1{Faltan {countdown} para que caiga la racha. Haz la escena hoy.} other{Faltan {countdown} para que caiga la racha de {streak} días. Haz la escena hoy.}}",
+    "pt": "{streak, plural, =0{Faltam {countdown} para a sequência cair.} =1{Faltam {countdown} para a sequência cair.} other{Faltam {countdown} para a sequência de {streak} dias cair.}}",
+    "en": "{streak, plural, =0{{countdown} until the streak drops.} =1{{countdown} until the streak drops.} other{{countdown} until the {streak}-day streak drops.}}",
+    "es": "{streak, plural, =0{Faltan {countdown} para que caiga la racha.} =1{Faltan {countdown} para que caiga la racha.} other{Faltan {countdown} para que caiga la racha de {streak} días.}}",
     "placeholders": {
       "streak": "int",
       "countdown": "String"

@@ -337,6 +337,10 @@ class CinematicIcon extends StatelessWidget {
   /// sobrepostos, onde duas camadas embaralham o desenho.
   final bool line;
 
+  /// Pinta com [accent] exato, sem ajustar ao tema: glifo sobre um botão
+  /// colorido, onde o fundo não é o da tela.
+  final bool rawInk;
+
   /// Cantos do selo (padrão: curvatura do app); nulo = círculo.
   final double? radius;
 
@@ -349,6 +353,7 @@ class CinematicIcon extends StatelessWidget {
     this.glowing = false,
     this.animate = false,
     this.line = false,
+    this.rawInk = false,
     this.radius = AppRadii.scene,
   });
 
@@ -377,7 +382,9 @@ class CinematicIcon extends StatelessWidget {
   Widget build(BuildContext context) {
     final color = accent ?? CinematicGlyphResolver.paletteFor(glyph);
     final onDark = Appearance.of(context).onDark;
-    final ink = onDark
+    final ink = rawInk
+        ? color
+        : onDark
         ? AppColors.glyphInk(color)
         : AppColors.glyphInkOnLight(color);
     // Dentro do selo sólido o glifo é sempre branco.

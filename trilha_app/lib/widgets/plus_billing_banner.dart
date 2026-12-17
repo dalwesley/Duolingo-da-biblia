@@ -50,6 +50,10 @@ class _PlusBillingBannerState extends State<PlusBillingBanner> {
     if (mounted) setState(() => _dismissedFor = endedIso);
   }
 
+  void _openPaywall(String source) => Navigator.of(context).push(
+    MaterialPageRoute<void>(builder: (_) => PaywallScreen(source: source)),
+  );
+
   @override
   Widget build(BuildContext context) {
     final sub = context.watch<SubscriptionService>();
@@ -81,8 +85,10 @@ class _PlusBillingBannerState extends State<PlusBillingBanner> {
     return Padding(
       padding: const EdgeInsets.only(top: AppSpace.section),
       child: GlassCard(
-        elevated: true,
-        tint: paying ? AppRoles.risk : AppRoles.reward,
+        elevated: paying,
+        // Só a cobrança é urgente. O fim do plano é recado: sem ouro cheio, que
+        // na Home é da cena do dia.
+        tint: paying ? AppRoles.risk : null,
         padding: AppMetrics.cardPadding,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -120,19 +126,18 @@ class _PlusBillingBannerState extends State<PlusBillingBanner> {
               ],
             ),
             const SizedBox(height: 14),
-            CopperCta(
-              label: paying
-                  ? l10n.plusBillingHomeAction
-                  : l10n.weeklyReviewSeePlus,
-              expanded: true,
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => PaywallScreen(
-                    source: paying ? 'billing_banner' : 'plus_ended_banner',
-                  ),
-                ),
+            if (paying)
+              CopperCta(
+                label: l10n.plusBillingHomeAction,
+                expanded: true,
+                onTap: () => _openPaywall('billing_banner'),
+              )
+            else
+              GhostCta(
+                label: l10n.weeklyReviewSeePlus,
+                expanded: true,
+                onTap: () => _openPaywall('plus_ended_banner'),
               ),
-            ),
             if (endedRecently) ...[
               const SizedBox(height: 6),
               Center(

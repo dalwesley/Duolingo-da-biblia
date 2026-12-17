@@ -106,6 +106,9 @@ class LeagueScreen extends StatefulWidget {
   /// Sobe a cada toque no Desafio da Home: abre Companhia → Desafio.
   final int desafioVisit;
 
+  /// Idas da Home ao grupo: cada uma abre em Grupos.
+  final int gruposVisit;
+
   final VoidCallback? onOpenOwnProfile;
 
   /// Abre uma missão (desafio do canto) e volta para a missão de hoje
@@ -119,6 +122,7 @@ class LeagueScreen extends StatefulWidget {
     this.active = true,
     this.caravanaVisit = 0,
     this.desafioVisit = 0,
+    this.gruposVisit = 0,
     this.onOpenOwnProfile,
     this.onOpenMission,
     this.onGoToday,
@@ -195,6 +199,7 @@ class _LeagueScreenState extends State<LeagueScreen>
     _enter = AnimationController(vsync: this, duration: AppMotion.scene)
       ..forward();
     if (widget.desafioVisit > 0) _showDesafio();
+    if (widget.gruposVisit > 0) _tab = _tabGrupos;
     InviteDeepLinkService.instance.addListener(_onPendingInvite);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _settle().then((_) => _afterSettle());
@@ -209,6 +214,7 @@ class _LeagueScreenState extends State<LeagueScreen>
       _tab = _tabCaravana;
     }
     if (widget.desafioVisit != oldWidget.desafioVisit) _showDesafio();
+    if (widget.gruposVisit != oldWidget.gruposVisit) _tab = _tabGrupos;
     if (widget.active && !oldWidget.active) {
       _consumePendingInvite();
       // Recarrega ranking ao abrir a aba — evita lista vazia se o 1º fetch

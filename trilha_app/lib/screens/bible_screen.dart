@@ -97,7 +97,15 @@ class BibleScreen extends StatefulWidget {
   final Widget Function(Widget searchAction)? topBarBuilder;
   final String? initialBookAbbrev;
 
-  const BibleScreen({super.key, this.topBarBuilder, this.initialBookAbbrev});
+  /// Idas da Home aos planos: cada uma abre em Leitura.
+  final int plansVisit;
+
+  const BibleScreen({
+    super.key,
+    this.topBarBuilder,
+    this.initialBookAbbrev,
+    this.plansVisit = 0,
+  });
 
   @override
   State<BibleScreen> createState() => _BibleScreenState();
@@ -117,7 +125,7 @@ class _BibleScreenState extends State<BibleScreen> with ShellTabFreezeMixin {
   int _searchGen = 0;
 
   /// 0 = livros. 1 = plano e tempo litúrgico.
-  int _pane = 0;
+  late int _pane = widget.plansVisit > 0 ? 1 : 0;
 
   /// Seções fechadas: ot, nt, era:…, letra:…
   final Set<String> _closedSections = {};
@@ -129,6 +137,15 @@ class _BibleScreenState extends State<BibleScreen> with ShellTabFreezeMixin {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) _load();
     });
+  }
+
+  @override
+  void didUpdateWidget(covariant BibleScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.plansVisit != oldWidget.plansVisit) {
+      _pane = 1;
+      _searching = false;
+    }
   }
 
   @override

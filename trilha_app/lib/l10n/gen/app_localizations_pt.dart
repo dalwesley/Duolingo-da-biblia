@@ -1575,6 +1575,7 @@ class AppLocalizationsPt extends AppLocalizations {
       locale: localeName,
       other: '$count dias',
       one: '1 dia',
+      zero: '0 dias',
     );
     return '$_temp0';
   }
@@ -2500,11 +2501,10 @@ class AppLocalizationsPt extends AppLocalizations {
       streak,
       locale: localeName,
       other:
-          'Faltam $countdown para a sequência de $streak dias cair. Faça a cena hoje — o gelo ainda salva 1 dia.',
-      one:
-          'Faltam $countdown para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.',
+          'Faltam $countdown para a sequência de $streak dias cair. O gelo ainda salva 1 dia.',
+      one: 'Faltam $countdown para a sequência cair. O gelo ainda salva 1 dia.',
       zero:
-          'Faltam $countdown para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.',
+          'Faltam $countdown para a sequência cair. O gelo ainda salva 1 dia.',
     );
     return '$_temp0';
   }
@@ -2514,10 +2514,9 @@ class AppLocalizationsPt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       streak,
       locale: localeName,
-      other:
-          'Faltam $countdown para a sequência de $streak dias cair. Faça a cena hoje.',
-      one: 'Faltam $countdown para a sequência cair. Faça a cena hoje.',
-      zero: 'Faltam $countdown para a sequência cair. Faça a cena hoje.',
+      other: 'Faltam $countdown para a sequência de $streak dias cair.',
+      one: 'Faltam $countdown para a sequência cair.',
+      zero: 'Faltam $countdown para a sequência cair.',
     );
     return '$_temp0';
   }
@@ -4380,6 +4379,12 @@ class AppLocalizationsPt extends AppLocalizations {
   String get homeCatalogEmptyTitle => 'As cenas ainda não chegaram';
 
   @override
+  String get homeDayClosedChip => 'Hoje feito';
+
+  @override
+  String get homeDayClosedCta => 'Seguir caminhando';
+
+  @override
   String get homeDefaultName => 'Peregrino';
 
   @override
@@ -4413,15 +4418,35 @@ class AppLocalizationsPt extends AppLocalizations {
   String get homeGreetingMorning => 'Bom dia';
 
   @override
-  String get homeHeroEcho => 'Eco de ontem';
-
-  @override
-  String homeHeroExtraSteps(int count) {
-    return 'até +$count passos · extra de hoje';
+  String homeGroupWalkedToday(int done, int total) {
+    return '$done de $total já caminharam hoje';
   }
 
   @override
+  String get homeGroupWeek => 'Nesta semana';
+
+  @override
+  String get homeGroupYours => 'Seu grupo';
+
+  @override
+  String get homeHeroEcho => 'Eco de ontem';
+
+  @override
+  String get homeHeroExtraLabel => 'Extra de hoje';
+
+  @override
   String get homeHeroFrozenLine => 'O gelo cobriu ontem · sequência preservada';
+
+  @override
+  String homeHeroGoalToday(int done, int goal) {
+    String _temp0 = intl.Intl.pluralLogic(
+      goal,
+      locale: localeName,
+      other: '$done de $goal cenas hoje',
+      one: '$done de 1 cena hoje',
+    );
+    return '$_temp0';
+  }
 
   @override
   String get homeHeroMinutes => '~3 min';
@@ -4434,6 +4459,16 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get homeHeroReady => 'Cena pronta';
+
+  @override
+  String homeHeroSceneOf(int number, int total) {
+    return 'Cena $number de $total';
+  }
+
+  @override
+  String homeHeroSteps(int count) {
+    return 'até +$count passos';
+  }
 
   @override
   String get homeHeroTomorrow => 'Amanhã';
@@ -4483,12 +4518,29 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get homeMoreToday => 'Mais para hoje';
+  String get homeMoreToday => 'Ainda pelo caminho';
 
   @override
   String homeOpenProfile(String name) {
     return 'Abrir perfil de $name';
   }
+
+  @override
+  String get homePathAllDone => 'Tudo feito por hoje';
+
+  @override
+  String homePathLanterns(int done, int total) {
+    return '$done de $total metas feitas hoje';
+  }
+
+  @override
+  String get homePathNext => 'A seguir';
+
+  @override
+  String get homePlanKind => 'Leitura';
+
+  @override
+  String get homePlanPick => 'Escolha um plano no seu ritmo';
 
   @override
   String get homeQuestsExtraCaption => 'Passos extras';

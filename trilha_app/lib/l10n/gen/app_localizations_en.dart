@@ -1574,6 +1574,7 @@ class AppLocalizationsEn extends AppLocalizations {
       locale: localeName,
       other: '$count days',
       one: '1 day',
+      zero: '0 days',
     );
     return '$_temp0';
   }
@@ -2501,11 +2502,9 @@ class AppLocalizationsEn extends AppLocalizations {
       streak,
       locale: localeName,
       other:
-          '$countdown until the $streak-day streak drops. Do today\'s scene — freeze still saves 1 day.',
-      one:
-          '$countdown until the streak drops. Do today\'s scene — freeze still saves 1 day.',
-      zero:
-          '$countdown until the streak drops. Do today\'s scene — freeze still saves 1 day.',
+          '$countdown until the $streak-day streak drops. Freeze still saves 1 day.',
+      one: '$countdown until the streak drops. Freeze still saves 1 day.',
+      zero: '$countdown until the streak drops. Freeze still saves 1 day.',
     );
     return '$_temp0';
   }
@@ -2515,10 +2514,9 @@ class AppLocalizationsEn extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       streak,
       locale: localeName,
-      other:
-          '$countdown until the $streak-day streak drops. Do today\'s scene.',
-      one: '$countdown until the streak drops. Do today\'s scene.',
-      zero: '$countdown until the streak drops. Do today\'s scene.',
+      other: '$countdown until the $streak-day streak drops.',
+      one: '$countdown until the streak drops.',
+      zero: '$countdown until the streak drops.',
     );
     return '$_temp0';
   }
@@ -4378,6 +4376,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeCatalogEmptyTitle => 'The scenes haven\'t arrived yet';
 
   @override
+  String get homeDayClosedChip => 'Today done';
+
+  @override
+  String get homeDayClosedCta => 'Keep walking';
+
+  @override
   String get homeDefaultName => 'Pilgrim';
 
   @override
@@ -4411,15 +4415,35 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeGreetingMorning => 'Good morning';
 
   @override
-  String get homeHeroEcho => 'Echo of yesterday';
-
-  @override
-  String homeHeroExtraSteps(int count) {
-    return 'up to +$count steps · today\'s extra';
+  String homeGroupWalkedToday(int done, int total) {
+    return '$done of $total have walked today';
   }
 
   @override
+  String get homeGroupWeek => 'This week';
+
+  @override
+  String get homeGroupYours => 'Your group';
+
+  @override
+  String get homeHeroEcho => 'Echo of yesterday';
+
+  @override
+  String get homeHeroExtraLabel => 'Today\'s extra';
+
+  @override
   String get homeHeroFrozenLine => 'A freeze covered yesterday · streak kept';
+
+  @override
+  String homeHeroGoalToday(int done, int goal) {
+    String _temp0 = intl.Intl.pluralLogic(
+      goal,
+      locale: localeName,
+      other: '$done of $goal scenes today',
+      one: '$done of 1 scene today',
+    );
+    return '$_temp0';
+  }
 
   @override
   String get homeHeroMinutes => '~3 min';
@@ -4432,6 +4456,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeHeroReady => 'Scene ready';
+
+  @override
+  String homeHeroSceneOf(int number, int total) {
+    return 'Scene $number of $total';
+  }
+
+  @override
+  String homeHeroSteps(int count) {
+    return 'up to +$count steps';
+  }
 
   @override
   String get homeHeroTomorrow => 'Tomorrow';
@@ -4481,12 +4515,29 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get homeMoreToday => 'More for today';
+  String get homeMoreToday => 'Still on the way';
 
   @override
   String homeOpenProfile(String name) {
     return 'Open $name\'s profile';
   }
+
+  @override
+  String get homePathAllDone => 'All done for today';
+
+  @override
+  String homePathLanterns(int done, int total) {
+    return '$done of $total goals done today';
+  }
+
+  @override
+  String get homePathNext => 'Up next';
+
+  @override
+  String get homePlanKind => 'Reading';
+
+  @override
+  String get homePlanPick => 'Pick a plan at your own pace';
 
   @override
   String get homeQuestsExtraCaption => 'Extra steps';

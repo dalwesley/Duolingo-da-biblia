@@ -135,6 +135,15 @@ class AppearanceStyle {
     AppearanceLook.night => AppColors.cardNight,
   };
 
+  /// Chão dos cards com pintura (herói, cards do dia na Home): a pintura se
+  /// desfaz nele. Claro = papel, Médio = azul do card, Escuro = quase preto.
+  /// Um tom acima do card comum, para o card com pintura descolar do de fora.
+  Color get artGround => switch (look) {
+    AppearanceLook.morning => AppColors.cardMorningSoft,
+    AppearanceLook.afternoon => AppColors.cardAfternoonSoft,
+    AppearanceLook.night => const Color(0xFF0A1018),
+  };
+
   Color get cardFillSoft => switch (look) {
     AppearanceLook.morning => AppColors.cardMorningSoft,
     AppearanceLook.afternoon => AppColors.cardAfternoonSoft,

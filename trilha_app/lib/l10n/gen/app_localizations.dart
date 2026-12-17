@@ -2443,7 +2443,7 @@ abstract class AppLocalizations {
   /// No description provided for @commonDays.
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{1 dia} other{{count} dias}}'**
+  /// **'{count, plural, =0{0 dias} =1{1 dia} other{{count} dias}}'**
   String commonDays(int count);
 
   /// No description provided for @commonGotIt.
@@ -3769,13 +3769,13 @@ abstract class AppLocalizations {
   /// No description provided for @dustHeroRiskFreeze.
   ///
   /// In pt, this message translates to:
-  /// **'{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje — o gelo ainda salva 1 dia.}}'**
+  /// **'{streak, plural, =0{Faltam {countdown} para a sequência cair. O gelo ainda salva 1 dia.} =1{Faltam {countdown} para a sequência cair. O gelo ainda salva 1 dia.} other{Faltam {countdown} para a sequência de {streak} dias cair. O gelo ainda salva 1 dia.}}'**
   String dustHeroRiskFreeze(int streak, String countdown);
 
   /// No description provided for @dustHeroRiskNoFreeze.
   ///
   /// In pt, this message translates to:
-  /// **'{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje.}}'**
+  /// **'{streak, plural, =0{Faltam {countdown} para a sequência cair.} =1{Faltam {countdown} para a sequência cair.} other{Faltam {countdown} para a sequência de {streak} dias cair.}}'**
   String dustHeroRiskNoFreeze(int streak, String countdown);
 
   /// No description provided for @dustUiFreeze1.
@@ -6772,6 +6772,18 @@ abstract class AppLocalizations {
   /// **'As cenas ainda não chegaram'**
   String get homeCatalogEmptyTitle;
 
+  /// No description provided for @homeDayClosedChip.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje feito'**
+  String get homeDayClosedChip;
+
+  /// No description provided for @homeDayClosedCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seguir caminhando'**
+  String get homeDayClosedCta;
+
   /// Fallback name when the user has no name.
   ///
   /// In pt, this message translates to:
@@ -6820,23 +6832,47 @@ abstract class AppLocalizations {
   /// **'Bom dia'**
   String get homeGreetingMorning;
 
+  /// No description provided for @homeGroupWalkedToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'{done} de {total} já caminharam hoje'**
+  String homeGroupWalkedToday(int done, int total);
+
+  /// No description provided for @homeGroupWeek.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nesta semana'**
+  String get homeGroupWeek;
+
+  /// No description provided for @homeGroupYours.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu grupo'**
+  String get homeGroupYours;
+
   /// No description provided for @homeHeroEcho.
   ///
   /// In pt, this message translates to:
   /// **'Eco de ontem'**
   String get homeHeroEcho;
 
-  /// No description provided for @homeHeroExtraSteps.
+  /// No description provided for @homeHeroExtraLabel.
   ///
   /// In pt, this message translates to:
-  /// **'até +{count} passos · extra de hoje'**
-  String homeHeroExtraSteps(int count);
+  /// **'Extra de hoje'**
+  String get homeHeroExtraLabel;
 
   /// No description provided for @homeHeroFrozenLine.
   ///
   /// In pt, this message translates to:
   /// **'O gelo cobriu ontem · sequência preservada'**
   String get homeHeroFrozenLine;
+
+  /// No description provided for @homeHeroGoalToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'{goal, plural, =1{{done} de 1 cena hoje} other{{done} de {goal} cenas hoje}}'**
+  String homeHeroGoalToday(int done, int goal);
 
   /// No description provided for @homeHeroMinutes.
   ///
@@ -6861,6 +6897,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Cena pronta'**
   String get homeHeroReady;
+
+  /// No description provided for @homeHeroSceneOf.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cena {number} de {total}'**
+  String homeHeroSceneOf(int number, int total);
+
+  /// No description provided for @homeHeroSteps.
+  ///
+  /// In pt, this message translates to:
+  /// **'até +{count} passos'**
+  String homeHeroSteps(int count);
 
   /// No description provided for @homeHeroTomorrow.
   ///
@@ -6931,7 +6979,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeMoreToday.
   ///
   /// In pt, this message translates to:
-  /// **'Mais para hoje'**
+  /// **'Ainda pelo caminho'**
   String get homeMoreToday;
 
   /// No description provided for @homeOpenProfile.
@@ -6939,6 +6987,36 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Abrir perfil de {name}'**
   String homeOpenProfile(String name);
+
+  /// No description provided for @homePathAllDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tudo feito por hoje'**
+  String get homePathAllDone;
+
+  /// No description provided for @homePathLanterns.
+  ///
+  /// In pt, this message translates to:
+  /// **'{done} de {total} metas feitas hoje'**
+  String homePathLanterns(int done, int total);
+
+  /// No description provided for @homePathNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'A seguir'**
+  String get homePathNext;
+
+  /// No description provided for @homePlanKind.
+  ///
+  /// In pt, this message translates to:
+  /// **'Leitura'**
+  String get homePlanKind;
+
+  /// No description provided for @homePlanPick.
+  ///
+  /// In pt, this message translates to:
+  /// **'Escolha um plano no seu ritmo'**
+  String get homePlanPick;
 
   /// No description provided for @homeQuestsExtraCaption.
   ///

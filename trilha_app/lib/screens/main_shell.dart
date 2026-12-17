@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'home_lab_screen.dart';
 import '../data/season_walk_routes.dart';
 import '../data/trail_repository.dart';
 import '../l10n/app_language.dart';
@@ -86,6 +87,12 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
   /// Cada toque em Juntos no menu pede a aba Caravana de novo.
   int _caravanaVisit = 0;
   int _desafioVisit = 0;
+
+  /// Sobe a cada ida da Home ao grupo: a aba Juntos abre em Grupos.
+  int _gruposVisit = 0;
+
+  /// Sobe a cada ida da Home aos planos: a aba Bíblia abre em Leitura.
+  int _planosVisit = 0;
 
   /// Abas já montadas. A aberta monta na hora; as demais entram uma por vez
   /// depois que a Home assenta — a 1ª abertura não constrói as cinco juntas.
@@ -926,18 +933,34 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
           children: [
             _lazyTab(
               0,
-              () => HomeScreen(
-                repo: _repo,
-                onOpenMission: _openMission,
-                onOpenTrilhas: _goToTrilhas,
-                onOpenProfile: _openProfile,
-                onOpenBible: () => setState(() => _index = 2),
-                onOpenLeague: () => setState(() => _index = 3),
-                onOpenDesafio: () => setState(() {
-                  _desafioVisit++;
-                  _index = 3;
-                }),
-              ),
+              () => HomeLab.active
+                  ? HomeLabScreen(
+                      onOpenLeague: () => setState(() => _index = 3),
+                      onOpenDesafio: () => setState(() {
+                        _desafioVisit++;
+                        _index = 3;
+                      }),
+                    )
+                  : HomeScreen(
+                      repo: _repo,
+                      onOpenMission: _openMission,
+                      onOpenTrilhas: _goToTrilhas,
+                      onOpenProfile: _openProfile,
+                      onOpenBible: () => setState(() => _index = 2),
+                      onOpenLeague: () => setState(() => _index = 3),
+                      onOpenDesafio: () => setState(() {
+                        _desafioVisit++;
+                        _index = 3;
+                      }),
+                      onOpenGroups: () => setState(() {
+                        _gruposVisit++;
+                        _index = 3;
+                      }),
+                      onOpenPlans: () => setState(() {
+                        _planosVisit++;
+                        _index = 2;
+                      }),
+                    ),
             ),
             _lazyTab(
               1,
@@ -951,6 +974,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
               2,
               () => CardTopLightScope(
                 child: BibleScreen(
+                  plansVisit: _planosVisit,
                   topBarBuilder: (search) => _tabTopBar(
                     index: 2,
                     userName: userName,
@@ -969,6 +993,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
                   active: _index == 3,
                   caravanaVisit: _caravanaVisit,
                   desafioVisit: _desafioVisit,
+                  gruposVisit: _gruposVisit,
                   onOpenOwnProfile: _openProfile,
                   onOpenMission: _openMission,
                   onGoToday: () => setState(() => _index = 0),

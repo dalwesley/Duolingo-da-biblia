@@ -1104,7 +1104,7 @@
   "commonCollect": "Coletar",
   "commonComingSoon": "Em breve",
   "commonContinue": "Continuar",
-  "commonDays": "{count, plural, =1{1 dia} other{{count} dias}}",
+  "commonDays": "{count, plural, =0{0 dias} =1{1 dia} other{{count} dias}}",
   "@commonDays": {
     "placeholders": {
       "count": {
@@ -1862,7 +1862,7 @@
   "deleteAccountWrongUser": "Entre com a mesma conta que você quer excluir.",
   "dustHeroGapFreeze": "Que bom te ver de volta. Faça a cena hoje e o gelo cobre ontem.",
   "dustHeroGapNoFreeze": "Que bom te ver de volta. A cena de hoje segue de onde você parou.",
-  "dustHeroRiskFreeze": "{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje — o gelo ainda salva 1 dia.}}",
+  "dustHeroRiskFreeze": "{streak, plural, =0{Faltam {countdown} para a sequência cair. O gelo ainda salva 1 dia.} =1{Faltam {countdown} para a sequência cair. O gelo ainda salva 1 dia.} other{Faltam {countdown} para a sequência de {streak} dias cair. O gelo ainda salva 1 dia.}}",
   "@dustHeroRiskFreeze": {
     "placeholders": {
       "streak": {
@@ -1873,7 +1873,7 @@
       }
     }
   },
-  "dustHeroRiskNoFreeze": "{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje.}}",
+  "dustHeroRiskNoFreeze": "{streak, plural, =0{Faltam {countdown} para a sequência cair.} =1{Faltam {countdown} para a sequência cair.} other{Faltam {countdown} para a sequência de {streak} dias cair.}}",
   "@dustHeroRiskNoFreeze": {
     "placeholders": {
       "streak": {
@@ -3098,6 +3098,8 @@
   "homeCatalogDownloading": "Baixando…",
   "homeCatalogEmptyBody": "As cenas baixam na primeira abertura. Se a conexão falhar, toque para tentar de novo.",
   "homeCatalogEmptyTitle": "As cenas ainda não chegaram",
+  "homeDayClosedChip": "Hoje feito",
+  "homeDayClosedCta": "Seguir caminhando",
   "homeDefaultName": "Peregrino",
   "@homeDefaultName": {
     "description": "Fallback name when the user has no name."
@@ -3116,20 +3118,56 @@
   "homeGreetingAfternoon": "Boa tarde",
   "homeGreetingEvening": "Boa noite",
   "homeGreetingMorning": "Bom dia",
+  "homeGroupWalkedToday": "{done} de {total} já caminharam hoje",
+  "@homeGroupWalkedToday": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeGroupWeek": "Nesta semana",
+  "homeGroupYours": "Seu grupo",
   "homeHeroEcho": "Eco de ontem",
-  "homeHeroExtraSteps": "até +{count} passos · extra de hoje",
-  "@homeHeroExtraSteps": {
+  "homeHeroExtraLabel": "Extra de hoje",
+  "homeHeroFrozenLine": "O gelo cobriu ontem · sequência preservada",
+  "homeHeroGoalToday": "{goal, plural, =1{{done} de 1 cena hoje} other{{done} de {goal} cenas hoje}}",
+  "@homeHeroGoalToday": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "homeHeroMinutes": "~3 min",
+  "homeHeroPlusLine": "Esta trilha segue no Peregrino+",
+  "homeHeroProtect": "Protege a sequência · ~3 min",
+  "homeHeroReady": "Cena pronta",
+  "homeHeroSceneOf": "Cena {number} de {total}",
+  "@homeHeroSceneOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeHeroSteps": "até +{count} passos",
+  "@homeHeroSteps": {
     "placeholders": {
       "count": {
         "type": "int"
       }
     }
   },
-  "homeHeroFrozenLine": "O gelo cobriu ontem · sequência preservada",
-  "homeHeroMinutes": "~3 min",
-  "homeHeroPlusLine": "Esta trilha segue no Peregrino+",
-  "homeHeroProtect": "Protege a sequência · ~3 min",
-  "homeHeroReady": "Cena pronta",
   "homeHeroTomorrow": "Amanhã",
   "homeJuntosNews": "{count, plural, =1{1 novidade} other{{count} novidades}}",
   "@homeJuntosNews": {
@@ -3172,7 +3210,7 @@
       }
     }
   },
-  "homeMoreToday": "Mais para hoje",
+  "homeMoreToday": "Ainda pelo caminho",
   "homeOpenProfile": "Abrir perfil de {name}",
   "@homeOpenProfile": {
     "placeholders": {
@@ -3181,6 +3219,21 @@
       }
     }
   },
+  "homePathAllDone": "Tudo feito por hoje",
+  "homePathLanterns": "{done} de {total} metas feitas hoje",
+  "@homePathLanterns": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homePathNext": "A seguir",
+  "homePlanKind": "Leitura",
+  "homePlanPick": "Escolha um plano no seu ritmo",
   "homeQuestsExtraCaption": "Passos extras",
   "homeReviewMistakesCaption": "{count, plural, =1{1 pergunta para refazer} other{{count} perguntas para refazer}}",
   "@homeReviewMistakesCaption": {

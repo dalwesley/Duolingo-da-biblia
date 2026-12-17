@@ -49,13 +49,15 @@
     "en": "Scene ready",
     "es": "Escena lista"
   },
-  "homeHeroExtraSteps": {
-    "pt": "até +{count} passos · extra de hoje",
-    "en": "up to +{count} steps · today's extra",
-    "es": "hasta +{count} pasos · extra de hoy",
-    "placeholders": {
-      "count": "int"
-    }
+  "homeDayClosedChip": {
+    "pt": "Hoje feito",
+    "en": "Today done",
+    "es": "Hoy hecho"
+  },
+  "homeDayClosedCta": {
+    "pt": "Seguir caminhando",
+    "en": "Keep walking",
+    "es": "Seguir caminando"
   },
   "homeHeroProtect": {
     "pt": "Protege a sequência · ~3 min",
@@ -66,6 +68,37 @@
     "pt": "~3 min",
     "en": "~3 min",
     "es": "~3 min"
+  },
+  "homeHeroSceneOf": {
+    "pt": "Cena {number} de {total}",
+    "en": "Scene {number} of {total}",
+    "es": "Escena {number} de {total}",
+    "placeholders": {
+      "number": "int",
+      "total": "int"
+    }
+  },
+  "homeHeroExtraLabel": {
+    "pt": "Extra de hoje",
+    "en": "Today's extra",
+    "es": "Extra de hoy"
+  },
+  "homeHeroGoalToday": {
+    "pt": "{goal, plural, =1{{done} de 1 cena hoje} other{{done} de {goal} cenas hoje}}",
+    "en": "{goal, plural, =1{{done} of 1 scene today} other{{done} of {goal} scenes today}}",
+    "es": "{goal, plural, =1{{done} de 1 escena hoy} other{{done} de {goal} escenas hoy}}",
+    "placeholders": {
+      "done": "int",
+      "goal": "int"
+    }
+  },
+  "homeHeroSteps": {
+    "pt": "até +{count} passos",
+    "en": "up to +{count} steps",
+    "es": "hasta +{count} pasos",
+    "placeholders": {
+      "count": "int"
+    }
   },
   "homeHeroPlusLine": {
     "pt": "Esta trilha segue no Peregrino+",
@@ -594,9 +627,57 @@
     "es": "Descargando…"
   },
   "homeMoreToday": {
-    "pt": "Mais para hoje",
-    "en": "More for today",
-    "es": "Más para hoy"
+    "pt": "Ainda pelo caminho",
+    "en": "Still on the way",
+    "es": "Aún por el camino"
+  },
+  "homePathNext": {
+    "pt": "A seguir",
+    "en": "Up next",
+    "es": "A continuación"
+  },
+  "homePathAllDone": {
+    "pt": "Tudo feito por hoje",
+    "en": "All done for today",
+    "es": "Todo hecho por hoy"
+  },
+  "homePathLanterns": {
+    "pt": "{done} de {total} metas feitas hoje",
+    "en": "{done} of {total} goals done today",
+    "es": "{done} de {total} metas hechas hoy",
+    "placeholders": {
+      "done": "int",
+      "total": "int"
+    }
+  },
+  "homePlanKind": {
+    "pt": "Leitura",
+    "en": "Reading",
+    "es": "Lectura"
+  },
+  "homePlanPick": {
+    "pt": "Escolha um plano no seu ritmo",
+    "en": "Pick a plan at your own pace",
+    "es": "Elige un plan a tu ritmo"
+  },
+  "homeGroupYours": {
+    "pt": "Seu grupo",
+    "en": "Your group",
+    "es": "Tu grupo"
+  },
+  "homeGroupWeek": {
+    "pt": "Nesta semana",
+    "en": "This week",
+    "es": "Esta semana"
+  },
+  "homeGroupWalkedToday": {
+    "pt": "{done} de {total} já caminharam hoje",
+    "en": "{done} of {total} have walked today",
+    "es": "{done} de {total} ya caminaron hoy",
+    "placeholders": {
+      "done": "int",
+      "total": "int"
+    }
   },
   "questMissionTitle": {
     "pt": "Uma cena",

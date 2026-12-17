@@ -5,7 +5,12 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../data/trail_repository.dart';
 import '../data/season_walk_catalog.dart';
+import '../data/trail_art.dart';
+import '../data/guided_reading_plans.dart';
 import '../l10n/app_language.dart';
+import '../models/bible_reading_plan.dart';
+import '../models/difficulty.dart';
+import '../models/room_plan.dart';
 import '../models/season_walk.dart';
 import '../models/trail.dart';
 import '../widgets/fornalha_sheet.dart';
@@ -14,6 +19,8 @@ import '../utils/boot_clock.dart';
 import '../utils/guest_gate.dart';
 import '../widgets/act_feel.dart';
 import '../services/analytics_service.dart';
+import '../services/bible_reading_plan_service.dart';
+import '../services/bible_service.dart';
 import '../services/backend_service.dart';
 import 'trail_map_screen.dart';
 import '../widgets/one_trail_sheet.dart';
@@ -25,6 +32,7 @@ import '../services/corner_service.dart';
 import '../services/league_service.dart';
 import '../services/progress_service.dart';
 import '../services/remote_config_service.dart';
+import '../services/room_service.dart';
 import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/app_glyphs.dart';
@@ -47,6 +55,8 @@ import '../services/scene_checkpoint_service.dart';
 import '../widgets/daily_chest_sheet.dart';
 import '../widgets/daily_quests_card.dart';
 import '../widgets/hero_continue_card.dart';
+import '../widgets/home_path_light.dart';
+import '../widgets/home_path_list.dart';
 import '../widgets/home_player_header.dart';
 import '../widgets/home_word_card.dart';
 import '../widgets/immersive_background.dart';
@@ -62,10 +72,12 @@ import '../widgets/plus_offer_sheet.dart';
 import '../widgets/home_support_banner.dart';
 import '../widgets/next_step_card.dart';
 import '../widgets/year_review_home_card.dart';
+import 'bible_reading_plan_screen.dart';
 import 'bible_screen.dart';
 import 'memory_screen.dart';
 import 'paywall_screen.dart';
 import 'practice_screen.dart';
+import 'season_walk_screen.dart';
 import 'weekly_review_screen.dart';
 
 /// Home — um único trabalho: a próxima cena.
@@ -79,8 +91,14 @@ class HomeScreen extends StatefulWidget {
   final VoidCallback onOpenTrilhas;
   final VoidCallback? onOpenLeague;
 
-  /// Juntos → Companhia → Desafio (linha do Desafio em "Mais para hoje").
+  /// Juntos → Companhia → Desafio (linha do Desafio em "Ainda pelo caminho").
   final VoidCallback? onOpenDesafio;
+
+  /// Juntos → Grupos.
+  final VoidCallback? onOpenGroups;
+
+  /// Bíblia → Leitura (escolher um plano).
+  final VoidCallback? onOpenPlans;
   final VoidCallback? onOpenProfile;
   final VoidCallback? onOpenBible;
 
@@ -91,6 +109,8 @@ class HomeScreen extends StatefulWidget {
     required this.onOpenTrilhas,
     this.onOpenLeague,
     this.onOpenDesafio,
+    this.onOpenGroups,
+    this.onOpenPlans,
     this.onOpenProfile,
     this.onOpenBible,
   });
@@ -122,6 +142,11 @@ class _HomeScreenState extends State<HomeScreen>
   /// Fornalha para a próxima.
   bool _autoSheetShown = false;
   bool _retryingCatalog = false;
+
+  /// Leitura de hoje no plano, já em texto, e para qual estado do plano ela
+  /// foi calculada.
+  ({String title, int minutes})? _planReading;
+  String? _planReadingKey;
   bool _offlineDialogShown = false;
 
   @override
@@ -386,9 +411,10 @@ class _HomeScreenState extends State<HomeScreen>
     });
   }
 
-  /// Principal / secundária / presente — só quando há mais de uma das
-  /// minhas no carrossel (uma só não precisa de rótulo).
-  Map<String, String> _trailRoles(
+  /// Principal / secundária / presente — os rótulos só quando há mais de
+  /// uma das minhas no carrossel (uma só não precisa de rótulo). [principal]
+  /// vem sempre, para o carrossel abrir nela.
+  ({Map<String, String> labels, String? principal}) _trailRoles(
     ProgressService progress,
     List<Trail> trails,
     List<Trail> shown,
@@ -418,7 +444,10 @@ class _HomeScreenState extends State<HomeScreen>
         roles[t.slug] = l10n.myTrailsSecondary;
       }
     }
-    return roles.length > 1 ? roles : const {};
+    return (
+      labels: roles.length > 1 ? roles : const <String, String>{},
+      principal: principal,
+    );
   }
 
   /// Quem já usava o app ganha Minhas trilhas a partir das trilhas que
@@ -577,7 +606,7 @@ class _HomeScreenState extends State<HomeScreen>
   }
 
   /// O baú do dia chega sozinho (1×/dia) quando fica pronto, sem disputar
-  /// a tela com outra folha; depois espera em "Mais para hoje".
+  /// a tela com outra folha; depois espera em "Ainda pelo caminho".
   void _maybeOfferChest(ProgressService progress) {
     if (_chestOfferPending || !progress.dailyChestAvailable) return;
     if (_fornalhaOfferPending || _autoSheetShown) return;
@@ -604,7 +633,7 @@ class _HomeScreenState extends State<HomeScreen>
   }
 
   /// Lê o resultado de hoje uma vez por dia (aparelho ou servidor) para a
-  /// linha de "Mais para hoje" saber se a Fornalha já foi feita.
+  /// linha de "Ainda pelo caminho" saber se a Fornalha já foi feita.
   /// Entrega que ficou no aparelho (sem internet na hora) é tentada de novo
   /// a cada volta à Home, no máximo a cada [_fornalhaFlushEvery] — sem
   /// esperar o dia seguinte nem a pessoa abrir a Fornalha.
@@ -639,7 +668,7 @@ class _HomeScreenState extends State<HomeScreen>
   }
 
   /// A Fornalha chega sozinha numa folha 1×/dia, enquanto não foi feita,
-  /// sem disputar a tela com outra folha; depois espera em "Mais para hoje".
+  /// sem disputar a tela com outra folha; depois espera em "Ainda pelo caminho".
   void _maybeOfferFornalha(ProgressService progress, {required bool on}) {
     if (!on) return;
     _warmFornalha();
@@ -764,6 +793,21 @@ class _HomeScreenState extends State<HomeScreen>
     }
   }
 
+  /// Só grupo de verdade: formado, aberto e liberado.
+  RoomService? _formedRooms(BuildContext context) {
+    final svc = context.watch<RoomService>();
+    final groupsFlag = context.select(
+      (RemoteConfigService r) => r.groupsEnabled,
+    );
+    final room = svc.activeRoom;
+    return room != null &&
+            !room.isClosed &&
+            svc.isFormed &&
+            svc.groupsOpen(groupsFlag)
+        ? svc
+        : null;
+  }
+
   Widget _reveal(int index, Widget child) {
     // Mesma árvore antes e depois da entrada: devolver o filho sem o
     // wrapper no fim remontava o card inteiro (estado e animações dele).
@@ -786,9 +830,250 @@ class _HomeScreenState extends State<HomeScreen>
     );
   }
 
-  /// Cartões compactos de "Mais para hoje" — cada um abre o card completo
-  /// numa folha (ou leva direto ao destino).
-  List<_MoreTile> _moreToday(
+  /// Passos que a cena [slug] ainda paga no modo da pessoa, por escrito.
+  String? _sceneSteps(
+    ProgressService progress,
+    List<Trail> trails,
+    String slug,
+  ) {
+    for (final trail in trails) {
+      for (final module in trail.modules) {
+        for (final mission in module.missions) {
+          if (mission.slug != slug) continue;
+          return context.l10n.homeHeroSteps(
+            progress.sceneWorth(
+              trail.slug,
+              slug,
+              progress.difficultyForScene(trail.slug, slug) ??
+                  TrailDifficulty.semente.id,
+              travessia: mission.isBoss,
+            ),
+          );
+        }
+      }
+    }
+    return null;
+  }
+
+  /// Máximo da Fornalha de hoje. Domingo conta o multiplicador da semana que
+  /// o aparelho já conhece, com o próprio domingo aceso.
+  int _fornalhaMax(String? uid) {
+    final day = FornalhaService.dayKey();
+    if (FornalhaWeek.weekdayOf(day) != 6) {
+      return FornalhaWeek.weekdayQuestions * FornalhaWeek.stepsPerCorrect;
+    }
+    final monday = FornalhaWeek.mondayOf(day);
+    final heat = FornalhaWeek.heatOf([
+      for (var i = 0; i < 6; i++)
+        FornalhaService.instance
+            .knownResult(FornalhaWeek.addDays(monday, i), uid)
+            ?.grid,
+      '1' * FornalhaWeek.sundayQuestions,
+    ]);
+    return FornalhaWeek.dayStepsOf(
+      '1' * FornalhaWeek.sundayQuestions,
+      sunday: true,
+      heat: heat,
+    );
+  }
+
+  /// O dia de hoje na estação aberta (Advento, Quaresma).
+  HomePathItem? _seasonItem(
+    BuildContext context,
+    ProgressService progress,
+    List<Trail> trails,
+  ) {
+    final l10n = context.l10n;
+    final today = progress.seasonToday;
+    final campaign = SeasonWalkCatalog.current(today);
+    final index = campaign.dayIndexOn(today);
+    final day = index == null ? null : campaign.dayAt(index);
+    if (index == null || day == null) return null;
+    final done = progress.isWalkDateDone(campaign.id, planYmd(today));
+    final advent = campaign.kind == SeasonWalkKind.advent;
+    final dayOf = l10n.walkTogetherDayOf(index, campaign.length);
+    return HomePathItem(
+      id: 'season',
+      daily: true,
+      glow: advent ? PathGlow.stars : PathGlow.motes,
+      glyph: CinematicGlyph.star,
+      kind: advent ? l10n.liturgyAdvent : l10n.liturgyLent,
+      title: day.title,
+      caption: done ? '${l10n.questDone} • $dayOf' : dayOf,
+      steps: _sceneSteps(progress, trails, day.missionSlug),
+      color: LiturgicalCalendar.accentOf(
+        advent ? LiturgicalSeason.advent : LiturgicalSeason.lent,
+      ),
+      art:
+          TrailArt.ofScene(day.trailSlug, day.missionSlug) ??
+          SeasonWalkCatalog.artAsset(campaign.kind),
+      hot: !done,
+      done: done,
+      onTap: () => openSeasonWalk(context),
+    );
+  }
+
+  /// O que o grupo tem para hoje: o dia do propósito, ou o estudo/leitura
+  /// da semana. Nada marcado: sem linha (os rostos ficam no bloco Grupo).
+  HomePathItem? _groupItem(
+    BuildContext context,
+    ProgressService progress,
+    List<Trail> trails,
+    RoomService rooms,
+  ) {
+    final l10n = context.l10n;
+    final plan = rooms.plan;
+    final planDay = plan?.phase() == PlanPhase.active ? plan!.today() : null;
+    final me = rooms.members.where((m) => m.isUser).firstOrNull;
+    String? title;
+    String? scene;
+    var caption = '';
+    var done = false;
+    if (plan != null && planDay != null) {
+      scene = planDay.scene?.slug;
+      title =
+          planDay.reading?.label ?? planDay.scene?.title ?? planDay.question;
+      title ??= plan.title;
+      caption = l10n.walkTogetherDayOf(planDay.n, plan.total);
+      final mine = rooms.myPlan;
+      done =
+          mine != null &&
+          RoomService.dayComplete(plan, planDay, mine, progress);
+    } else if (plan == null) {
+      final study = rooms.currentStudy;
+      final reading = rooms.currentReading;
+      final studied = study == null || (me?.didStudy(study) ?? false);
+      final read =
+          reading == null ||
+          (me?.readingDoneFor(reading) ?? 0) >= reading.chapters;
+      // A leitura primeiro, como no grupo; lida, o estudo toma a linha.
+      final showStudy = study != null && (reading == null || read);
+      title = showStudy ? study.title : reading?.label;
+      scene = showStudy ? study.missionSlug : null;
+      caption = l10n.homeGroupWeek;
+      done = studied && read;
+    }
+    if (title == null || title.trim().isEmpty) return null;
+    final name = rooms.activeRoom?.name ?? '';
+    return HomePathItem(
+      id: 'group',
+      daily: true,
+      glyph: CinematicGlyph.people,
+      kind: l10n.homeGroupYours,
+      title: title.trim(),
+      caption: done
+          ? l10n.questDone
+          : caption.isEmpty
+          ? name
+          : caption,
+      steps: scene == null ? null : _sceneSteps(progress, trails, scene),
+      color: AppColors.cedar,
+      art: _artSalmos,
+      hot: !done,
+      done: done,
+      onTap: () => widget.onOpenGroups?.call(),
+    );
+  }
+
+  static const _artReading = 'assets/art/journey_entenderABiblia.jpg';
+
+  /// Capítulos de hoje no plano. Ler a Bíblia do aparelho é caro: só depois
+  /// que a Home pintou, e só quando o plano ou a leitura mudam.
+  void _warmPlanReading(ProgressService progress) {
+    final plan = progress.bibleReadingPlan;
+    if (!plan.active || plan.doneToday) return;
+    final translation = progress.settings.bibleTranslationId;
+    final key =
+        '${plan.guidedId}|${plan.order.name}|${plan.cursor}|'
+        '${plan.minutesPerDay}|${progress.readBibleChapters.length}|'
+        '$translation';
+    if (_planReadingKey == key) return;
+    _planReadingKey = key;
+    final read = progress.readBibleChapters.toSet();
+    unawaited(() async {
+      try {
+        await HomeScreen.firstPaint.future;
+        await Future<void>.delayed(const Duration(milliseconds: 600));
+        await BibleService.instance.setTranslation(translation);
+        final portion = await BibleReadingPlanService.instance.portionFor(
+          plan: plan,
+          readKeys: read,
+        );
+        if (!mounted || _planReadingKey != key) return;
+        setState(() {
+          _planReading = portion.chapters.isEmpty
+              ? null
+              : (
+                  title: _portionTitle(portion.chapters),
+                  minutes: portion.estimatedMinutes.round().clamp(1, 999),
+                );
+        });
+      } catch (e) {
+        // Sem a Bíblia carregada, a linha segue com o nome do plano.
+        debugPrint('[STWAY:Home] plan reading failed: $e');
+        if (_planReadingKey == key) _planReadingKey = null;
+      }
+    }());
+  }
+
+  /// "João 1–3" no mesmo livro; "Rute 4 – 1 Samuel 2" entre livros.
+  static String _portionTitle(List<PlanChapterRef> chapters) {
+    final first = chapters.first;
+    final last = chapters.last;
+    if (chapters.length == 1) return first.label;
+    return first.bookIndex == last.bookIndex
+        ? '${first.label}–${last.chapter}'
+        : '${first.label} – ${last.label}';
+  }
+
+  /// A leitura de hoje no plano ativo. Plano terminado: sem linha.
+  HomePathItem? _planItem(BuildContext context, ProgressService progress) {
+    final plan = progress.bibleReadingPlan;
+    if (!plan.active) return null;
+    final l10n = context.l10n;
+    final guided = GuidedReadingPlan.byId(plan.guidedId);
+    final done = plan.doneToday;
+    if (guided != null && plan.cursor >= guided.days && !done) return null;
+    final name = guided?.title(l10n) ?? l10n.plansWholeBibleTitle;
+    final locked = plan.lockedToday(
+      plusOpen: context.read<SubscriptionService>().plusFeaturesOpen,
+    );
+    final reading = done ? null : _planReading;
+    return HomePathItem(
+      id: 'plan',
+      daily: true,
+      glyph: CinematicGlyph.book,
+      kind: reading == null ? null : l10n.homePlanKind,
+      title: reading?.title ?? name,
+      caption: done
+          ? l10n.planCardDoneToday
+          : [
+              if (locked)
+                l10n.paywallTitle
+              else ...[
+                if (guided != null)
+                  l10n.guidedPlanDayOf(plan.cursor + 1, guided.days),
+                if (reading != null) l10n.planApproxMinutes(reading.minutes),
+              ],
+              // Antes de a leitura carregar, o nome já está no título.
+              if (reading != null) name else if (guided == null) l10n.planTitle,
+            ].join(' • '),
+      color: AppRoles.presence,
+      art: _artReading,
+      hot: !done && !locked,
+      done: done,
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => const BibleReadingPlanScreen()),
+      ),
+    );
+  }
+
+  static const _artSalmos =
+      'assets/art/scene_salmos-louvor-02-o-senhor-e-o-meu-pas.jpg';
+
+  /// Cartões de "Ainda pelo caminho" — cada um abre o card completo numa
+  /// folha (ou leva direto ao destino).
+  List<HomePathItem> _moreToday(
     BuildContext context, {
     required ProgressService progress,
     required bool goalMet,
@@ -796,6 +1081,7 @@ class _HomeScreenState extends State<HomeScreen>
     required String? missionSlug,
     bool fornalhaOn = false,
     CornerChallenge? corner,
+    RoomService? rooms,
   }) {
     final l10n = context.l10n;
     final a = Appearance.of(context);
@@ -810,7 +1096,6 @@ class _HomeScreenState extends State<HomeScreen>
         : null;
     final juntos = JuntosInbox.pending(context);
     final mistakes = progress.mistakeQuestionIds.length;
-    // Linhas com medida: cada uma mostra quanto falta, não só um rótulo.
     final questsTotal = DailyQuestDefs.all.length;
     final questsDone = goalMet ? DailyQuestsCard.doneCount(progress) : 0;
     final questsAllDone = questsDone >= questsTotal;
@@ -836,41 +1121,45 @@ class _HomeScreenState extends State<HomeScreen>
     final weeklyReview =
         reviewScenes > 0 && !seasonReviewPending && !progress.isReviewDoneToday;
     final desafio = corner == null ? null : _desafioTile(context, corner);
-    // Caminhada sazonal tem card próprio abaixo da missão — não entra aqui.
+    final plan = _planItem(context, progress);
     final tiles = [
+      ?_seasonItem(context, progress, trails),
+      if (rooms != null) ?_groupItem(context, progress, trails, rooms),
+      ?plan,
       // Desafio: só aqui na Home (o card completo abre em folha).
       ?desafio,
-      // Fornalha do dia: acesa (sobe) até entrar; depois mostra o placar.
+      // Fornalha do dia: sobe até entrar; depois mostra o placar.
       if (fornalha)
-        _MoreTile(
+        HomePathItem(
+          id: 'fornalha',
+          daily: true,
+          glow: PathGlow.embers,
           glyph: CinematicGlyph.flame,
-          title: l10n.fornalhaCardTitle,
-          // Feita: a grade do dia vira gomos desenhados (acerto aceso,
-          // erro apagado) e a legenda aponta para amanhã.
+          kind: fornalhaDone == null ? l10n.fornalhaTitle : null,
+          title: fornalhaDone == null
+              ? l10n.fornalhaIntroHeadline
+              : l10n.fornalhaCardTitle,
           caption: fornalhaDone == null
               ? l10n.fornalhaCardBody
-              : l10n.fornalhaRowTomorrow,
+              : '${fornalhaDone.score}/${fornalhaDone.total} • '
+                    '${l10n.fornalhaRowTomorrow}',
+          steps: l10n.homeHeroSteps(_fornalhaMax(backend.uid)),
           // Brasa, não o amarelo de ação: a linha fala a cor da Fornalha.
           color: AppColors.ember,
+          art: 'assets/art/scene_daniel-palacio-02-a-fornalha.jpg',
           hot: fornalhaDone == null,
-          badge: fornalhaDone == null
-              ? null
-              : '${fornalhaDone.score}/${fornalhaDone.total}',
-          marks: fornalhaDone == null
-              ? null
-              : [for (final c in fornalhaDone.grid.split('')) c == '1'],
-          marksLabel: fornalhaDone == null
-              ? null
-              : l10n.fornalhaRowMarks(fornalhaDone.score, fornalhaDone.total),
+          done: fornalhaDone != null,
           onTap: () async {
             await showFornalhaSheet(context, onChallenge: _fornalhaChallenge());
             if (mounted) setState(() {});
           },
         ),
       if (weeklyReview)
-        _MoreTile(
+        HomePathItem(
+          id: 'weekly',
           glyph: CinematicGlyph.scroll,
           title: l10n.weeklyReviewTitle,
+          art: 'assets/art/journey_hermeneutica.jpg',
           caption: l10n.homeWeeklyReviewCaption(reviewScenes),
           color: a.chrome,
           hot: DateTime.now().weekday == DateTime.sunday,
@@ -879,32 +1168,38 @@ class _HomeScreenState extends State<HomeScreen>
           ).push(MaterialPageRoute(builder: (_) => const WeeklyReviewScreen())),
         ),
       if (progress.dailyChestAvailable)
-        _MoreTile(
+        HomePathItem(
+          id: 'chest',
           glyph: CinematicGlyph.gem,
           title: l10n.chestDailyTitle,
+          art: 'assets/art/journey_sabedoria.jpg',
           caption: l10n.chestReadyShort,
           color: AppRoles.presence,
           hot: true,
           onTap: () => showDailyChestSheet(context),
         ),
       if (juntos > 0)
-        _MoreTile(
+        HomePathItem(
+          id: 'juntos',
           glyph: CinematicGlyph.people,
           title: l10n.navTogether,
+          art: 'assets/art/journey_discipulado.jpg',
           caption: l10n.homeJuntosNews(juntos),
           color: a.chrome,
           hot: true,
           onTap: () => widget.onOpenLeague?.call(),
         ),
       if (goalMet)
-        _MoreTile(
+        HomePathItem(
+          id: 'quests',
           glyph: CinematicGlyph.target,
           title: l10n.questDailyTitle,
-          caption: questsAllDone ? l10n.questDone : l10n.homeQuestsExtraCaption,
+          art: 'assets/art/journey_parabolasMilagres.jpg',
+          caption:
+              '$questsDone/$questsTotal • '
+              '${questsAllDone ? l10n.questDone : l10n.homeQuestsExtraCaption}',
           color: questsAllDone ? AppRoles.success : AppRoles.presence,
-          badge: '$questsDone/$questsTotal',
-          meter: questsDone / questsTotal,
-          segments: questsTotal,
+          done: questsAllDone,
           onTap: () => _openCardSheet(
             DailyQuestsCard(
               onQuestTap: (q) {
@@ -917,9 +1212,11 @@ class _HomeScreenState extends State<HomeScreen>
       // A fila de erros é grátis para todo mundo — inclusive assinante.
       // Uma revisão por vez: com a da semana na lista, os erros esperam.
       if (mistakes > 0 && !weeklyReview)
-        _MoreTile(
+        HomePathItem(
+          id: 'mistakes',
           glyph: CinematicGlyph.refresh,
           title: l10n.homeReviewTitle,
+          art: 'assets/art/journey_panorama.jpg',
           caption: l10n.homeReviewMistakesCaption(mistakes),
           color: a.chrome,
           onTap: () => Navigator.of(
@@ -927,23 +1224,40 @@ class _HomeScreenState extends State<HomeScreen>
           ).push(MaterialPageRoute(builder: (_) => const PracticeScreen())),
         ),
       // Estação do calendário cristão: abre a leitura dela. Com a caminhada
-      // da estação aberta, o card da Estação acima já cobre — não repete.
+      // da estação aberta, o dia dela já é a 1ª linha — não repete.
       if (!campaign.contains(now))
-        _MoreTile(
+        HomePathItem(
+          id: 'liturgy',
           glyph: CinematicGlyph.calendar,
           title: liturgy.title,
+          art: 'assets/art/journey_oracao.jpg',
           caption: l10n.homeLiturgyReadCaption(liturgy.focusRef),
           color: LiturgicalCalendar.accentOf(liturgy.season),
           onTap: () => _openBible(liturgy.focusRef),
         ),
+      // Sem plano: o convite fica por último, sem disputar com o dia.
+      if (plan == null && !progress.bibleReadingPlan.active)
+        HomePathItem(
+          id: 'plan',
+          glyph: CinematicGlyph.book,
+          title: l10n.planTitle,
+          art: _artReading,
+          caption: l10n.homePlanPick,
+          color: AppRoles.presence,
+          onTap: () => widget.onOpenPlans?.call(),
+        ),
     ];
-    // O que pede atenção sobe; o resto mantém a ordem acima.
-    return [...tiles.where((t) => t.hot), ...tiles.where((t) => !t.hot)];
+    // O que pede atenção sobe, o feito desce; o resto mantém a ordem acima.
+    return [
+      ...tiles.where((t) => t.hot),
+      ...tiles.where((t) => !t.hot && !t.done),
+      ...tiles.where((t) => t.done),
+    ];
   }
 
-  /// Linha do Desafio em "Mais para hoje": com quem, e de quem é a vez.
+  /// Linha do Desafio em "Ainda pelo caminho": com quem, e de quem é a vez.
   /// Sobe (acesa) quando pede algo de mim: convite chegando ou minha vez.
-  _MoreTile? _desafioTile(BuildContext context, CornerChallenge c) {
+  HomePathItem? _desafioTile(BuildContext context, CornerChallenge c) {
     final uid = context.read<BackendService>().uid ?? '';
     if (uid.isEmpty) return null;
     final them = c.peerName(uid);
@@ -971,17 +1285,16 @@ class _HomeScreenState extends State<HomeScreen>
     // Cor própria do duelo, mesmo na Fornalha: a linha da Fornalha do dia
     // fica logo abaixo e as duas não podem se confundir.
     const tone = AppRoles.duel;
-    return _MoreTile(
+    return HomePathItem(
+      id: 'desafio',
       glyph: AppGlyphs.desafio,
+      kind: c.revenge ? CornerCopy.revenge : null,
       title: context.l10n.cornerChallengeWith(first.isEmpty ? them : first),
       caption: caption,
+      art: 'assets/art/scene_samuel-davi-02-davi-e-golias.jpg',
       color: tone,
       hot: hot,
-      badge: c.revenge ? CornerCopy.revenge : null,
-      onTap: () {
-        ActHaptics.tap();
-        widget.onOpenDesafio?.call();
-      },
+      onTap: () => widget.onOpenDesafio?.call(),
     );
   }
 
@@ -1050,6 +1363,9 @@ class _HomeScreenState extends State<HomeScreen>
           mistakes: p.mistakeQuestionIds.length,
           missionsToday: p.missionsToday,
           walkedToday: p.walkedToday,
+          plan: p.bibleReadingPlan,
+          chaptersRead: p.readBibleChapters.length,
+          seasonDays: p.seasonWalkDays.values.fold(0, (n, d) => n + d.length),
         ),
       );
     }
@@ -1073,7 +1389,7 @@ class _HomeScreenState extends State<HomeScreen>
     // Carrossel do herói: Minhas trilhas (a 1ª é a principal); sem
     // nenhuma, uma sugestão — o mesmo que a folha da aba Trilhas.
     // Sem Plus, uma trilha por vez no herói — não o catálogo inteiro em 0.
-    final heroTrails = plusOpen
+    final openTrails = plusOpen
         ? TrailProgress.plusMyOpenTrails(
             trails,
             progress.completedMissions,
@@ -1096,6 +1412,13 @@ class _HomeScreenState extends State<HomeScreen>
             completedOn: progress.missionCompletedOn,
             borrowed: progress.borrowedMissions,
           );
+    // A principal abre o carrossel; secundárias e presentes vêm depois, na
+    // ordem em que já estavam.
+    final heroRoles = _trailRoles(progress, trails, openTrails);
+    final heroTrails = [
+      ...openTrails.where((t) => t.slug == heroRoles.principal),
+      ...openTrails.where((t) => t.slug != heroRoles.principal),
+    ];
     // Sem Plus, a trilha começada que parou no Plus vira o último card,
     // com cadeado: a vitrine nunca toma o lugar do que dá para andar.
     final plusTeasers = plusOpen || heroTrails.isEmpty
@@ -1116,6 +1439,7 @@ class _HomeScreenState extends State<HomeScreen>
     final goalMet = progress.dailyGoalMet;
 
     if (listen) {
+      _warmPlanReading(progress);
       _maybeSeedTrailChoices(progress, trails);
       _maybeOpenFirstScene(progress, current?.slug);
       _maybeShowPausedScene(progress);
@@ -1148,6 +1472,36 @@ class _HomeScreenState extends State<HomeScreen>
         : listen
         ? context.select((CornerService c) => c.face)
         : context.read<CornerService>().face;
+    final seasonOpen = SeasonWalkCatalog.current(
+      progress.seasonToday,
+    ).contains(progress.seasonToday);
+
+    // "Ainda pelo caminho". Tem entrada própria: o caminho se acende quando
+    // chega à tela.
+    Widget pathList() => Builder(
+      builder: (context) {
+        final tiles = _moreToday(
+          context,
+          progress: progress,
+          goalMet: goalMet,
+          trails: trails,
+          missionSlug: current?.slug,
+          fornalhaOn: fornalhaOn,
+          corner: cornerFace,
+          rooms: _formedRooms(context),
+        );
+        if (tiles.isEmpty) return const SizedBox.shrink();
+        return Padding(
+          padding: const EdgeInsets.only(top: AppSpace.section),
+          child: HomePathList(
+            items: tiles,
+            sceneDone: goalMet,
+            underHero: heroTrails.isNotEmpty,
+          ),
+        );
+      },
+    );
+
     // Fundo = céu do shell. A pintura da trilha vive só no card herói
     // (com gelo/poeira por cima).
     return Stack(
@@ -1203,7 +1557,7 @@ class _HomeScreenState extends State<HomeScreen>
                           trails: [...heroTrails, ...plusTeasers],
                           plusLocked: {for (final t in plusTeasers) t.slug},
                           completed: progress.completedMissions,
-                          roles: _trailRoles(progress, trails, heroTrails),
+                          roles: heroRoles.labels,
                           side: AppSpace.screen + gutter,
                           onOpenMission: widget.onOpenMission,
                           onExploreTrails: widget.onOpenTrilhas,
@@ -1218,6 +1572,8 @@ class _HomeScreenState extends State<HomeScreen>
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
+                      // Colada no herói: o resto do dia, um card por item.
+                      if (heroTrails.isNotEmpty) pathList(),
                       // Seu próximo passo: aprofundar ou reforçar (some
                       // sozinho, com o espaço, quando não há o que sugerir).
                       _reveal(
@@ -1237,10 +1593,12 @@ class _HomeScreenState extends State<HomeScreen>
                           topGap: AppSpace.section,
                         ),
                       ),
-                      // Estação sempre na Home: contagem até a próxima, ou o
-                      // dia da caminhada quando ela está aberta.
-                      const SizedBox(height: AppSpace.section),
-                      _reveal(2, SeasonWalkFeatureCard(trails: trails)),
+                      // Estação fechada: a contagem até a próxima. Aberta, o
+                      // dia dela é uma linha de "Ainda pelo caminho".
+                      if (!seasonOpen) ...[
+                        const SizedBox(height: AppSpace.section),
+                        _reveal(2, SeasonWalkFeatureCard(trails: trails)),
+                      ],
                       // Uma coisa só abaixo da missão: o reparo da sequência, se houver.
                       if (progress.showStreakRepairOffer) ...[
                         const SizedBox(height: AppSpace.section),
@@ -1251,25 +1609,29 @@ class _HomeScreenState extends State<HomeScreen>
                       // (e carrega o próprio espaçamento — dispensar não
                       // deixa buraco na Home).
                       _reveal(2, const PlusBillingBanner()),
-                      // O resto vive em "Mais para hoje" (abre em folha) e na aba
+                      // O resto vive em "Ainda pelo caminho" (abre em folha) e na aba
                       // Juntos — nada some, só deixa de disputar com a missão.
                       Builder(
                         builder: (context) {
-                          final tiles = _moreToday(
-                            context,
-                            progress: progress,
-                            goalMet: goalMet,
-                            trails: trails,
-                            missionSlug: current?.slug,
-                            fornalhaOn: fornalhaOn,
-                            corner: cornerFace,
-                          );
-                          if (tiles.isEmpty) return const SizedBox.shrink();
-                          return Padding(
-                            padding: const EdgeInsets.only(
-                              top: AppSpace.section,
-                            ),
-                            child: _reveal(3, _MoreToday(tiles: tiles)),
+                          final rooms = _formedRooms(context);
+                          return Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              // Sem trilha no herói, a lista vem aqui.
+                              if (heroTrails.isEmpty) pathList(),
+                              if (rooms != null) ...[
+                                const SizedBox(height: AppSpace.section),
+                                _reveal(
+                                  4,
+                                  HomeGroupPulse(
+                                    groupName: rooms.activeRoom!.name,
+                                    members: rooms.members,
+                                    iWalkedToday: progress.walkedToday,
+                                    onTap: () => widget.onOpenGroups?.call(),
+                                  ),
+                                ),
+                              ],
+                            ],
                           );
                         },
                       ),
@@ -1300,11 +1662,11 @@ class _HomeScreenState extends State<HomeScreen>
   }
 }
 
-/// Herói em carrossel: uma página por trilha com próxima cena. A ativa vem
-/// primeiro; ao mudar a ativa (cena feita), o carrossel volta ao começo.
-/// Vai de borda a borda: o card central fica alinhado à coluna do conteúdo
-/// ([side]) e os vizinhos aparecem dos dois lados, cortados pela tela. Gira
-/// sem fim (depois da última vem a primeira), então sempre há vizinho.
+/// Herói em carrossel: uma página por trilha com próxima cena. A principal
+/// vem primeiro, depois secundárias e presentes; ao mudar a primeira (cena
+/// feita), o carrossel volta ao começo. Vai de borda a borda: o card central
+/// fica alinhado à coluna do conteúdo ([side]) e o vizinho aparece cortado
+/// pela tela. Só a pessoa passa os cards; a faixa tem começo e fim.
 class _HeroCarousel extends StatefulWidget {
   final List<Trail> trails;
 
@@ -1345,40 +1707,15 @@ class _HeroCarouselState extends State<_HeroCarousel> {
   /// Espaço entre os cards.
   static const _gap = AppSpace.sm;
 
-  /// O card central entra este tanto além da coluna, para o vizinho
-  /// aparecer com folga dos dois lados.
+  /// O card central entra este tanto além da coluna, para o vizinho aparecer
+  /// com folga na borda da tela: é ele que diz que há mais para o lado.
   static const _peek = 10.0;
 
-  /// Página inicial no meio de uma faixa longa: dá para voltar e avançar
-  /// "sem fim" a partir da ativa.
-  static const _loopBase = 10000;
-
-  /// Passa sozinho a cada [_autoEvery]; depois de um toque ou arrasto,
-  /// espera [_idleAfterTouch] antes de voltar a passar.
-  static const _autoEvery = Duration(seconds: 6);
-  static const _idleAfterTouch = Duration(seconds: 12);
-  static const _autoSlide = Duration(milliseconds: 700);
-
+  // Só a pessoa passa os cards: nada de passar sozinho, e a faixa tem
+  // começo e fim — a principal é a primeira, sem vizinho à esquerda.
   PageController? _controller;
   double _fraction = 1;
   int _page = 0;
-
-  /// Página crua no PageView (sem o módulo): a do centro.
-  int _raw = 0;
-  Timer? _timer;
-  DateTime _lastTouch = DateTime.fromMillisecondsSinceEpoch(0);
-  bool _autoMoving = false;
-
-  /// Lidos no build: aba visível (o shell desliga o TickerMode das abas
-  /// escondidas e sob outra rota) e "reduzir movimento" do sistema.
-  bool _visible = true;
-  bool _reduceMotion = false;
-
-  int get _count => widget.trails.length;
-
-  /// Faixa sem fim só com 3+ trilhas. Com 2, o vizinho dos dois lados seria
-  /// a mesma trilha e pareceria haver 3 cards.
-  bool get _loops => _count > 2;
 
   /// Controller para a largura atual; recriado se a fração mudar (giro da
   /// tela) ou a lista mudar ([didUpdateWidget] o descarta).
@@ -1387,37 +1724,10 @@ class _HeroCarouselState extends State<_HeroCarousel> {
     if (current != null && fraction == _fraction) return current;
     current?.dispose();
     _fraction = fraction;
-    _raw = _loops ? _loopBase * _count + _page : _page;
     return _controller = PageController(
       viewportFraction: fraction,
-      initialPage: _raw,
+      initialPage: _page,
     );
-  }
-
-  @override
-  void initState() {
-    super.initState();
-    _syncTimer();
-  }
-
-  void _syncTimer() {
-    _timer?.cancel();
-    _timer = _count > 1 ? Timer.periodic(_autoEvery, (_) => _advance()) : null;
-  }
-
-  void _advance() {
-    final controller = _controller;
-    if (!mounted || controller == null || !controller.hasClients) return;
-    if (!_visible || _reduceMotion) return;
-    if (WidgetsBinding.instance.lifecycleState != AppLifecycleState.resumed) {
-      return;
-    }
-    if (DateTime.now().difference(_lastTouch) < _idleAfterTouch) return;
-    _autoMoving = true;
-    final next = !_loops && _raw >= _count - 1 ? 0 : _raw + 1;
-    controller
-        .animateToPage(next, duration: _autoSlide, curve: AppMotion.enter)
-        .whenComplete(() => _autoMoving = false);
   }
 
   @override
@@ -1430,13 +1740,11 @@ class _HeroCarouselState extends State<_HeroCarousel> {
       _controller?.dispose();
       _controller = null;
       _page = 0;
-      _syncTimer();
     }
   }
 
   @override
   void dispose() {
-    _timer?.cancel();
     _controller?.dispose();
     super.dispose();
   }
@@ -1444,11 +1752,24 @@ class _HeroCarouselState extends State<_HeroCarousel> {
   Widget _card(Trail trail) {
     final mission = TrailProgress.getCurrentMission(trail, widget.completed);
     final locked = widget.plusLocked.contains(trail.slug);
+    // Ato da cena e a posição dela nele ("A Promessa · Cena 4 de 12").
+    final module = mission == null
+        ? null
+        : trail.modules
+              .where((m) => m.missions.any((x) => x.slug == mission.slug))
+              .firstOrNull;
+    final sceneIndex = module?.missions.indexWhere(
+      (x) => x.slug == mission?.slug,
+    );
     return HeroContinueCard(
       mission: mission,
+      actTitle: trail.modules.length > 1 ? module?.localizedTitle : null,
+      sceneNumber: sceneIndex == null || sceneIndex < 0 ? null : sceneIndex + 1,
+      sceneCount: module?.missions.length,
+      showTrail: widget.trails.length > 1,
       trailTitle: switch (widget.roles[trail.slug]) {
-        final role? => '${trail.localizedTitle} · $role',
-        null => trail.localizedTitle,
+        final role? => '${trail.shortTitle} · $role',
+        null => trail.shortTitle,
       },
       trailSlug: trail.slug,
       trailColor: trail.color,
@@ -1468,6 +1789,51 @@ class _HeroCarouselState extends State<_HeroCarousel> {
     );
   }
 
+  void _onPage(int i) {
+    final trails = widget.trails;
+    setState(() => _page = i);
+    ActHaptics.tick();
+    AnalyticsService.instance.logEvent('home_hero_page', {
+      'trail': trails[i].slug,
+      'index': i,
+      'count': trails.length,
+    });
+  }
+
+  /// Marcador da página: pontos, ou "2 de 9" quando são muitas.
+  Widget _dots(BuildContext context) {
+    final a = Appearance.of(context);
+    final trails = widget.trails;
+    return Semantics(
+      label: context.l10n.homeCarouselPosition(_page + 1, trails.length),
+      excludeSemantics: true,
+      child: trails.length > _maxDots
+          ? Text(
+              context.l10n.homeCarouselPosition(_page + 1, trails.length),
+              style: AppTypography.body(size: 12, color: a.textSecondary),
+            )
+          : Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (var i = 0; i < trails.length; i++)
+                  AnimatedContainer(
+                    duration: AppMotion.quick,
+                    curve: AppMotion.enter,
+                    margin: const EdgeInsets.symmetric(horizontal: 3),
+                    width: i == _page ? 16 : 6,
+                    height: 6,
+                    decoration: BoxDecoration(
+                      color: i == _page
+                          ? a.text
+                          : a.text.withValues(alpha: 0.3),
+                      borderRadius: BorderRadius.circular(3),
+                    ),
+                  ),
+              ],
+            ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final trails = widget.trails;
@@ -1477,9 +1843,6 @@ class _HeroCarouselState extends State<_HeroCarousel> {
         child: _card(trails.single),
       );
     }
-    _visible = TickerMode.valuesOf(context).enabled;
-    _reduceMotion = MediaQuery.disableAnimationsOf(context);
-    final a = Appearance.of(context);
     return Column(
       children: [
         LayoutBuilder(
@@ -1491,63 +1854,20 @@ class _HeroCarouselState extends State<_HeroCarousel> {
             final controller = _controllerFor(fraction);
             return SizedBox(
               height: HeroContinueCard.stageHeight(context),
-              child: Listener(
-                onPointerDown: (_) => _lastTouch = DateTime.now(),
-                child: PageView.builder(
-                  controller: controller,
-                  itemCount: _loops ? null : trails.length,
-                  onPageChanged: (i) {
-                    setState(() {
-                      _raw = i;
-                      _page = i % trails.length;
-                    });
-                    // Só a troca feita pela pessoa vibra e conta.
-                    if (_autoMoving) return;
-                    ActHaptics.tick();
-                    AnalyticsService.instance.logEvent('home_hero_page', {
-                      'trail': trails[_page].slug,
-                      'index': _page,
-                      'count': trails.length,
-                    });
-                  },
-                  itemBuilder: (context, i) => Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: _gap / 2),
-                    child: _card(trails[i % trails.length]),
-                  ),
+              child: PageView.builder(
+                controller: controller,
+                itemCount: trails.length,
+                onPageChanged: _onPage,
+                itemBuilder: (context, i) => Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: _gap / 2),
+                  child: _card(trails[i]),
                 ),
               ),
             );
           },
         ),
         const SizedBox(height: AppSpace.sm),
-        Semantics(
-          label: context.l10n.homeCarouselPosition(_page + 1, trails.length),
-          excludeSemantics: true,
-          child: trails.length > _maxDots
-              ? Text(
-                  context.l10n.homeCarouselPosition(_page + 1, trails.length),
-                  style: AppTypography.body(size: 12, color: a.textSecondary),
-                )
-              : Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    for (var i = 0; i < trails.length; i++)
-                      AnimatedContainer(
-                        duration: AppMotion.quick,
-                        curve: AppMotion.enter,
-                        margin: const EdgeInsets.symmetric(horizontal: 3),
-                        width: i == _page ? 16 : 6,
-                        height: 6,
-                        decoration: BoxDecoration(
-                          color: i == _page
-                              ? a.text
-                              : a.text.withValues(alpha: 0.3),
-                          borderRadius: BorderRadius.circular(3),
-                        ),
-                      ),
-                  ],
-                ),
-        ),
+        _dots(context),
       ],
     );
   }
@@ -1633,412 +1953,6 @@ class _HomeSkeleton extends StatelessWidget {
             child: CloudMascot(face: CloudFace.carregando, size: 112),
           ),
         ),
-      ),
-    );
-  }
-}
-
-class _MoreTile {
-  final CinematicGlyph glyph;
-  final String title;
-  final String caption;
-  final Color color;
-  final bool hot;
-  final VoidCallback onTap;
-
-  /// Contagem à direita (ex.: "2/3", "12").
-  final String? badge;
-
-  /// Barra de progresso 0–1 sob a legenda; null = linha sem medida.
-  final double? meter;
-
-  /// > 1 divide a barra em gomos (tarefas contáveis); 0 = barra contínua.
-  final int segments;
-
-  /// Gomos por item (true aceso, false apagado), ex.: a grade da Fornalha.
-  final List<bool>? marks;
-
-  /// Leitura da grade para o leitor de tela.
-  final String? marksLabel;
-
-  const _MoreTile({
-    required this.glyph,
-    required this.title,
-    required this.caption,
-    required this.color,
-    required this.onTap,
-    this.hot = false,
-    this.badge,
-    this.meter,
-    this.segments = 0,
-    this.marks,
-    this.marksLabel,
-  });
-}
-
-/// "Mais para hoje": um painel só, com linhas — lista de ações, não
-/// mosaico de cartões soltos. O humor da trilha (borda da sequência) fica
-/// no card da missão; aqui o painel é neutro para não disputar.
-/// Mostra até [_visible] linhas; o resto abre em "Ver mais".
-class _MoreToday extends StatefulWidget {
-  final List<_MoreTile> tiles;
-
-  const _MoreToday({required this.tiles});
-
-  @override
-  State<_MoreToday> createState() => _MoreTodayState();
-}
-
-class _MoreTodayState extends State<_MoreToday> {
-  static const _visible = 3;
-  bool _open = false;
-
-  @override
-  Widget build(BuildContext context) {
-    final still = MediaQuery.disableAnimationsOf(context);
-    const radius = AppRadii.xl;
-    final all = widget.tiles;
-    final folds = all.length > _visible;
-    final tiles = folds && !_open ? all.take(_visible).toList() : all;
-    // Título dentro do painel: o rótulo e as linhas são um bloco só.
-    return GlassCard(
-      padding: EdgeInsets.zero,
-      radius: radius,
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(radius),
-        child: AnimatedSize(
-          duration: still ? Duration.zero : AppMotion.quick,
-          curve: AppMotion.enter,
-          alignment: Alignment.topCenter,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(
-                  AppSpace.lg,
-                  AppSpace.lg,
-                  AppSpace.lg,
-                  0,
-                ),
-                child: CardHeader(label: context.l10n.homeMoreToday),
-              ),
-              for (var i = 0; i < tiles.length; i++) ...[
-                if (i > 0)
-                  const ListDivider(
-                    indent: ListDivider.iconIndent,
-                    endIndent: AppSpace.lg,
-                  ),
-                _MoreTileRow(tile: tiles[i]),
-              ],
-              if (folds) ...[
-                const ListDivider(endIndent: AppSpace.lg),
-                _MoreFoldRow(
-                  open: _open,
-                  hidden: all.length - _visible,
-                  onTap: () => setState(() => _open = !_open),
-                ),
-              ],
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Rodapé do painel: abre e fecha as linhas além das primeiras.
-class _MoreFoldRow extends StatelessWidget {
-  final bool open;
-  final int hidden;
-  final VoidCallback onTap;
-
-  const _MoreFoldRow({
-    required this.open,
-    required this.hidden,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final l10n = context.l10n;
-    final still = MediaQuery.disableAnimationsOf(context);
-    return Semantics(
-      button: true,
-      expanded: open,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: () {
-          ActHaptics.tap();
-          onTap();
-        },
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 44),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Text(
-                open ? l10n.homeMoreSeeLess : l10n.homeMoreSeeMore(hidden),
-                style: AppTypography.body(
-                  size: 12,
-                  weight: FontWeight.w700,
-                  color: a.textSecondary,
-                ),
-              ),
-              const SizedBox(width: AppSpace.xs),
-              AnimatedRotation(
-                turns: open ? -0.25 : 0.25,
-                duration: still ? Duration.zero : AppMotion.quick,
-                curve: AppMotion.enter,
-                child: ListChevron(color: a.textSecondary, size: 14),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _MoreTileRow extends StatefulWidget {
-  final _MoreTile tile;
-
-  const _MoreTileRow({required this.tile});
-
-  @override
-  State<_MoreTileRow> createState() => _MoreTileRowState();
-}
-
-class _MoreTileRowState extends State<_MoreTileRow> {
-  bool _pressed = false;
-
-  void _setPressed(bool v) {
-    if (_pressed != v) setState(() => _pressed = v);
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final tile = widget.tile;
-    final tone = a.ink(tile.color);
-    return Semantics(
-      button: true,
-      label: [
-        tile.title,
-        tile.caption,
-        if (tile.marksLabel != null)
-          tile.marksLabel!
-        else if (tile.badge != null)
-          tile.badge!,
-      ].join(', '),
-      excludeSemantics: true,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTapDown: (_) => _setPressed(true),
-        onTapCancel: () => _setPressed(false),
-        onTapUp: (_) => _setPressed(false),
-        onTap: () {
-          ActHaptics.tap();
-          tile.onTap();
-        },
-        child: AnimatedContainer(
-          duration: AppMotion.quick,
-          curve: AppMotion.enter,
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpace.lg,
-            vertical: AppSpace.lg,
-          ),
-          decoration: BoxDecoration(
-            // Toda linha carrega um sopro da própria cor vindo do ícone;
-            // com novidade o brilho dobra. Pressionar clareia a linha.
-            gradient: LinearGradient(
-              colors: [
-                tone.withValues(alpha: tile.hot ? 0.14 : 0.06),
-                tone.withValues(alpha: 0),
-              ],
-              stops: const [0, 0.6],
-            ),
-          ),
-          foregroundDecoration: BoxDecoration(
-            color: _pressed ? a.text.withValues(alpha: 0.06) : null,
-          ),
-          child: Row(
-            children: [
-              _MoreTileBadge(tile: tile, tone: tone),
-              const SizedBox(width: AppSpace.md),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      tile.title,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypography.title(size: 14, color: a.text),
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      tile.caption,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypography.body(
-                        size: 12,
-                        weight: tile.hot ? FontWeight.w700 : FontWeight.w600,
-                        color: tile.hot ? tone : a.textSecondary,
-                      ),
-                    ),
-                    if (tile.marks case final marks? when marks.isNotEmpty) ...[
-                      const SizedBox(height: AppSpace.sm),
-                      _MoreTileMarks(marks: marks, color: tone),
-                    ] else if (tile.meter != null) ...[
-                      const SizedBox(height: AppSpace.sm),
-                      _MoreTileMeter(
-                        value: tile.meter!,
-                        segments: tile.segments,
-                        color: tone,
-                      ),
-                    ],
-                  ],
-                ),
-              ),
-              const SizedBox(width: AppSpace.sm),
-              if (tile.badge != null) ...[
-                CountBadge(tile.badge!, color: tone),
-                const SizedBox(width: AppSpace.sm),
-              ],
-              AnimatedSlide(
-                duration: AppMotion.quick,
-                offset: _pressed ? const Offset(0.15, 0) : Offset.zero,
-                child: ListChevron(color: tile.hot ? tone : a.textFaint),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Medida da linha: barra contínua ou em gomos (um por tarefa), fina para
-/// não disputar com o título.
-class _MoreTileMeter extends StatelessWidget {
-  final double value;
-  final int segments;
-  final Color color;
-
-  const _MoreTileMeter({
-    required this.value,
-    required this.segments,
-    required this.color,
-  });
-
-  static const _height = 4.0;
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    if (segments <= 1) {
-      return AppProgressBar(value: value, color: color, height: _height);
-    }
-    final filled = (value.clamp(0.0, 1.0) * segments).round();
-    return Row(
-      children: [
-        for (var i = 0; i < segments; i++) ...[
-          if (i > 0) const SizedBox(width: 4),
-          Expanded(
-            child: AnimatedContainer(
-              duration: AppMotion.quick,
-              curve: AppMotion.enter,
-              height: _height,
-              decoration: BoxDecoration(
-                color: i < filled ? color : a.progressTrack,
-                borderRadius: BorderRadius.circular(AppRadii.pill),
-              ),
-            ),
-          ),
-        ],
-      ],
-    );
-  }
-}
-
-/// Grade por item (ex.: Fornalha feita): gomos do tamanho da medida, o
-/// acerto aceso com um brilho curto, o erro só o trilho.
-class _MoreTileMarks extends StatelessWidget {
-  final List<bool> marks;
-  final Color color;
-
-  const _MoreTileMarks({required this.marks, required this.color});
-
-  static const _height = 6.0;
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return Row(
-      children: [
-        for (var i = 0; i < marks.length; i++) ...[
-          if (i > 0) const SizedBox(width: 4),
-          Expanded(
-            child: Container(
-              height: _height,
-              decoration: BoxDecoration(
-                color: marks[i] ? null : a.progressTrack,
-                // Aceso: brasa funda embaixo, chama viva em cima.
-                gradient: marks[i]
-                    ? LinearGradient(
-                        begin: Alignment.bottomCenter,
-                        end: Alignment.topCenter,
-                        colors: [
-                          Color.lerp(color, AppColors.emberDeep, 0.5)!,
-                          color,
-                        ],
-                      )
-                    : null,
-                borderRadius: BorderRadius.circular(AppRadii.pill),
-                boxShadow: marks[i]
-                    ? [
-                        BoxShadow(
-                          color: color.withValues(alpha: 0.45),
-                          blurRadius: 6,
-                        ),
-                      ]
-                    : null,
-              ),
-            ),
-          ),
-        ],
-      ],
-    );
-  }
-}
-
-/// Ícone da linha: poço padrão de row ([AppMetrics.leadingIcon]) e, se
-/// houver novidade, um ponto aceso no canto — como selo de notificação.
-class _MoreTileBadge extends StatelessWidget {
-  final _MoreTile tile;
-  final Color tone;
-
-  const _MoreTileBadge({required this.tile, required this.tone});
-
-  @override
-  Widget build(BuildContext context) {
-    const size = AppMetrics.leadingIcon;
-    return SizedBox(
-      width: size,
-      height: size,
-      child: Stack(
-        clipBehavior: Clip.none,
-        children: [
-          CinematicIcon(glyph: tile.glyph, size: size, accent: tile.color),
-          if (tile.hot)
-            Positioned(
-              top: -3,
-              right: -3,
-              child: AlertDot(color: tone, size: 12, glow: true),
-            ),
-        ],
       ),
     );
   }
