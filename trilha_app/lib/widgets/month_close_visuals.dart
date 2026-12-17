@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../services/month_close_service.dart';
 import '../theme/app_theme.dart';
 import 'cinematic_icon.dart';
+import 'user_avatar.dart';
 import 'ui_primitives.dart';
 
 /// Peças do fechamento do mês da Caravana (MonthCloseScreen): a procissão,
@@ -87,12 +88,15 @@ class _ProcessionPainter extends CustomPainter {
       horizon,
       size.width * 0.42,
       Paint()
-        ..shader = RadialGradient(
-          colors: [
-            accent.withValues(alpha: 0.42 * shown),
-            accent.withValues(alpha: 0),
-          ],
-        ).createShader(Rect.fromCircle(center: horizon, radius: size.width * 0.42)),
+        ..shader =
+            RadialGradient(
+              colors: [
+                accent.withValues(alpha: 0.42 * shown),
+                accent.withValues(alpha: 0),
+              ],
+            ).createShader(
+              Rect.fromCircle(center: horizon, radius: size.width * 0.42),
+            ),
     );
 
     // A estrada, desenhada de baixo até onde a abertura chegou.
@@ -143,7 +147,8 @@ class _ProcessionPainter extends CustomPainter {
     }
 
     // Lanternas: cada uma sobe no seu tempo, menor ao longe.
-    final glow = Paint()..maskFilter = const MaskFilter.blur(BlurStyle.normal, 6);
+    final glow = Paint()
+      ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 6);
     final core = Paint();
     for (var i = 0; i < walkers; i++) {
       final seed = math.sin(i * 12.9898) * 43758.5453;
@@ -162,9 +167,11 @@ class _ProcessionPainter extends CustomPainter {
       final at = pos.translate(0, bob);
       glow.color = accent.withValues(alpha: 0.55 * fade);
       canvas.drawCircle(at, r * 2.4, glow);
-      core.color = Color.lerp(accent, Colors.white, 0.55)!.withValues(
-        alpha: fade,
-      );
+      core.color = Color.lerp(
+        accent,
+        Colors.white,
+        0.55,
+      )!.withValues(alpha: fade);
       canvas.drawCircle(at, r, core);
     }
   }
@@ -316,6 +323,9 @@ class PodiumStage extends StatelessWidget {
   final String Function(int steps) stepsLabel;
   final String youLabel;
 
+  /// Marca a coroa do 1º lugar (centro dos raios no slide).
+  final Key? focusKey;
+
   /// Quando cada bloco termina de subir (fração do [beat]): 3º, 2º, 1º.
   static const landAt = {3: 0.26, 2: 0.50, 1: 0.80};
   static const _riseFrom = {3: 0.06, 2: 0.30, 1: 0.56};
@@ -330,6 +340,7 @@ class PodiumStage extends StatelessWidget {
     required this.nameOf,
     required this.stepsLabel,
     required this.youLabel,
+    this.focusKey,
   });
 
   @override
@@ -377,6 +388,7 @@ class PodiumStage extends StatelessWidget {
               children: [
                 if (gold && !empty)
                   Padding(
+                    key: focusKey,
                     padding: const EdgeInsets.only(bottom: 4),
                     child: CinematicIcon(
                       glyph: CinematicGlyph.crown,
@@ -387,6 +399,7 @@ class PodiumStage extends StatelessWidget {
                   ),
                 for (final w in list.take(3))
                   _PodiumName(
+                    winner: w,
                     name: nameOf(w),
                     steps: stepsLabel(w.steps),
                     tone: tone,
@@ -406,56 +419,75 @@ class PodiumStage extends StatelessWidget {
             ),
           ),
         ),
-        Container(
-          height: height,
-          width: double.infinity,
-          decoration: BoxDecoration(
-            borderRadius: const BorderRadius.vertical(
-              top: Radius.circular(AppMetrics.cardRadius),
-            ),
-            gradient: LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: [
-                Color.lerp(AppColors.night, tone, empty ? 0.12 : 0.55)!,
-                Color.lerp(AppColors.night, tone, empty ? 0.04 : 0.18)!,
-              ],
-            ),
-            border: Border(
-              top: BorderSide(
-                color: tone.withValues(alpha: empty ? 0.2 : 0.9),
-                width: 3,
-              ),
-            ),
-            boxShadow: [
-              if (gold && !empty)
-                BoxShadow(
-                  color: AppRoles.reward.withValues(alpha: 0.45 * names),
-                  blurRadius: 40,
-                  spreadRadius: 2,
-                ),
-            ],
+        // A altura final fica reservada desde o início: o layout não muda
+        // enquanto o bloco sobe (o centro dos raios é medido uma vez).
+        SizedBox(
+          height: _heights[place]!,
+          child: Align(
+            alignment: Alignment.bottomCenter,
+            child: _block(place, height, tone, gold, empty, names),
           ),
-          alignment: Alignment.topCenter,
-          padding: const EdgeInsets.only(top: 10),
-          child: height < 40
-              ? null
-              : Text(
-                  '$place',
-                  style: AppTypography.display(
-                    size: gold ? 48 : 36,
-                    exact: true,
-                    color: (gold ? AppRoles.reward : AppColors.textOnDark)
-                        .withValues(alpha: empty ? 0.25 : 0.95),
-                  ),
-                ),
         ),
       ],
     );
   }
+
+  Widget _block(
+    int place,
+    double height,
+    Color tone,
+    bool gold,
+    bool empty,
+    double names,
+  ) => Container(
+    height: height,
+    width: double.infinity,
+    decoration: BoxDecoration(
+      borderRadius: const BorderRadius.vertical(
+        top: Radius.circular(AppMetrics.cardRadius),
+      ),
+      gradient: LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [
+          Color.lerp(AppColors.night, tone, empty ? 0.12 : 0.55)!,
+          Color.lerp(AppColors.night, tone, empty ? 0.04 : 0.18)!,
+        ],
+      ),
+      border: Border(
+        top: BorderSide(
+          color: tone.withValues(alpha: empty ? 0.2 : 0.9),
+          width: 3,
+        ),
+      ),
+      boxShadow: [
+        if (gold && !empty)
+          BoxShadow(
+            color: AppRoles.reward.withValues(alpha: 0.45 * names),
+            blurRadius: 40,
+            spreadRadius: 2,
+          ),
+      ],
+    ),
+    alignment: Alignment.topCenter,
+    padding: const EdgeInsets.only(top: 10),
+    child: height < 40
+        ? null
+        : Text(
+            '$place',
+            style: AppTypography.display(
+              size: gold ? 48 : 36,
+              exact: true,
+              color: (gold ? AppRoles.reward : AppColors.textOnDark).withValues(
+                alpha: empty ? 0.25 : 0.95,
+              ),
+            ),
+          ),
+  );
 }
 
 class _PodiumName extends StatelessWidget {
+  final MonthWinner winner;
   final String name;
   final String steps;
   final Color tone;
@@ -463,6 +495,7 @@ class _PodiumName extends StatelessWidget {
   final String? you;
 
   const _PodiumName({
+    required this.winner,
     required this.name,
     required this.steps,
     required this.tone,
@@ -472,33 +505,18 @@ class _PodiumName extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final initial = name.trim().isEmpty ? '?' : name.trim()[0].toUpperCase();
-    final avatar = big ? 52.0 : 42.0;
+    final avatar = big ? 56.0 : 44.0;
     return Padding(
       padding: const EdgeInsets.only(bottom: 6),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Container(
-            width: avatar,
-            height: avatar,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: Color.lerp(AppColors.night, tone, 0.35),
-              border: Border.all(
-                color: you != null ? AppRoles.reward : tone,
-                width: you != null ? 3 : 2,
-              ),
-            ),
-            alignment: Alignment.center,
-            child: Text(
-              initial,
-              style: AppTypography.display(
-                size: avatar * 0.45,
-                exact: true,
-                color: AppColors.textOnDark,
-              ),
-            ),
+          MonthFace(
+            winner: winner,
+            name: name,
+            size: avatar,
+            ring: you != null ? AppRoles.reward : tone,
+            ringWidth: you != null ? 3 : 2,
           ),
           const SizedBox(height: 4),
           Text(
@@ -531,10 +549,7 @@ class _PodiumName extends StatelessWidget {
               ),
               child: Text(
                 you!,
-                style: AppTypography.label(
-                  size: 11,
-                  color: AppRoles.onReward,
-                ),
+                style: AppTypography.label(size: 11, color: AppRoles.onReward),
               ),
             ),
         ],
@@ -607,10 +622,7 @@ class _SealPainter extends CustomPainter {
       r * 0.72,
       Paint()
         ..shader = RadialGradient(
-          colors: [
-            Color.lerp(AppColors.night, accent, 0.28)!,
-            AppColors.night,
-          ],
+          colors: [Color.lerp(AppColors.night, accent, 0.28)!, AppColors.night],
         ).createShader(Rect.fromCircle(center: c, radius: r * 0.72)),
     );
     canvas.drawCircle(
@@ -665,9 +677,10 @@ class StampIn extends StatelessWidget {
           ? 0.0
           : math.sin(shake * math.pi * 7) * 7 * (1 - shake);
       return SizedBox(
-        width: size * 1.9,
-        height: size * 1.9,
+        width: size * 1.25,
+        height: size * 1.25,
         child: Stack(
+          clipBehavior: Clip.none,
           alignment: Alignment.center,
           children: [
             if (wave > 0 && wave < 1)
@@ -694,4 +707,117 @@ class StampIn extends StatelessWidget {
       );
     },
   );
+}
+
+// ── Rostos ───────────────────────────────────────────────────────────────
+
+/// Rosto de quem levou: a foto do perfil (ou letra/retrato, como a pessoa
+/// escolheu) com um anel no tom do prêmio.
+class MonthFace extends StatelessWidget {
+  final MonthWinner winner;
+  final String name;
+  final double size;
+  final Color ring;
+  final double ringWidth;
+
+  const MonthFace({
+    super.key,
+    required this.winner,
+    required this.name,
+    required this.size,
+    required this.ring,
+    this.ringWidth = 2.5,
+  });
+
+  @override
+  Widget build(BuildContext context) => Container(
+    width: size,
+    height: size,
+    padding: EdgeInsets.all(ringWidth),
+    decoration: BoxDecoration(
+      shape: BoxShape.circle,
+      color: ring,
+      boxShadow: [
+        BoxShadow(color: ring.withValues(alpha: 0.45), blurRadius: 14),
+      ],
+    ),
+    child: UserAvatar(
+      photoUrl: winner.photo,
+      name: name,
+      radius: size / 2 - ringWidth,
+      seed: winner.uid ?? name,
+      style: winner.portrait,
+      borderColor: Colors.transparent,
+    ),
+  );
+}
+
+/// Rostos lado a lado, um pouco sobrepostos (empate, dupla). Mais de
+/// [max]: "+N" no fim.
+class MonthFaces extends StatelessWidget {
+  final List<MonthWinner> winners;
+  final String Function(MonthWinner) nameOf;
+  final String me;
+  final double size;
+  final Color ring;
+  final int max;
+
+  const MonthFaces({
+    super.key,
+    required this.winners,
+    required this.nameOf,
+    required this.me,
+    required this.ring,
+    this.size = 64,
+    this.max = 4,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final shown = winners.take(max).toList();
+    final extra = winners.length - shown.length;
+    final step = size * 0.78;
+    final count = shown.length + (extra > 0 ? 1 : 0);
+    return SizedBox(
+      width: count == 0 ? 0 : size + step * (count - 1),
+      height: size,
+      child: Stack(
+        children: [
+          for (var i = 0; i < shown.length; i++)
+            Positioned(
+              left: step * i,
+              child: MonthFace(
+                winner: shown[i],
+                name: nameOf(shown[i]),
+                size: size,
+                ring: shown[i].uid == me ? AppRoles.reward : ring,
+                ringWidth: shown[i].uid == me ? 3.5 : 2.5,
+              ),
+            ),
+          if (extra > 0)
+            Positioned(
+              left: step * shown.length,
+              child: Container(
+                width: size,
+                height: size,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: Color.lerp(AppColors.night, ring, 0.4),
+                  border: Border.all(color: ring, width: 2.5),
+                ),
+                child: Text(
+                  '+$extra',
+                  style: AppTypography.display(
+                    size: size * 0.32,
+                    exact: true,
+                    color: AppColors.textOnDark,
+                  ),
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
 }

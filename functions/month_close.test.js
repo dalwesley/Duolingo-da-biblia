@@ -209,3 +209,17 @@ test('journey: scenes per day across people, goal day when the sum reaches the g
   assert.equal(M.journeyOf('2027-02', new Map(), 60).daily.length, 28);
   assert.deepEqual(M.buildClose('2027-01', { people, goal: 3 }).journey, j);
 });
+
+test('winners carry their face (photo or portrait style) next to the name', () => {
+  const rec = { 'gn-1@semente': { d: '2027-01-02', s: 30 } };
+  const people = new Map([
+    ['a', { ...person('Ana', { record: rec }), photo: 'https://x/a.jpg' }],
+    ['b', { ...person('Bia', { record: rec }), portrait: 'illustrated' }],
+  ]);
+  const close = M.buildClose('2027-01', { people });
+  const podium = close.podium.semente;
+  assert.equal(podium.find((e) => e.uid === 'a').photo, 'https://x/a.jpg');
+  assert.equal(podium.find((e) => e.uid === 'b').portrait, 'illustrated');
+  assert.equal(podium.find((e) => e.uid === 'b').photo, undefined);
+  assert.equal(close.titles.constante.winners.find((w) => w.uid === 'a').photo, 'https://x/a.jpg');
+});

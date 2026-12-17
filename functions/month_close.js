@@ -215,7 +215,7 @@ function pairActiveIn(company, month) {
 /**
  * Monta o fechamento a partir de dados já lidos. Puro (testável).
  *
- * people: Map uid → { name, record, completedOn, readOn, bibleHidden }
+ * people: Map uid → { name, photo, portrait, record, completedOn, readOn, bibleHidden }
  * leagueRows: [{ uid, steps }] (placar do app; pódio antes de 2027-01)
  * companies: [{ hostId, guestId, endedAt }]
  * corners: [{ challengerId, opponentId, challengerDoneAt, opponentDoneAt }]
@@ -223,6 +223,15 @@ function pairActiveIn(company, month) {
  */
 function buildClose(month, { people, leagueRows = [], companies = [], corners = [], goal = 0 }) {
   const nameOf = (uid) => people.get(uid)?.name || null;
+  // Rosto no fechamento: a foto do perfil ou o estilo de retrato, como
+  // estavam no dia (o app desenha a letra/retrato sem foto).
+  const faceOf = (uid) => {
+    const p = people.get(uid);
+    return {
+      ...(p?.photo ? { photo: p.photo } : {}),
+      ...(p?.portrait ? { portrait: p.portrait } : {}),
+    };
+  };
   const days = [];
   const reading = [];
   const scenesBy = new Map();
@@ -248,7 +257,7 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
       const scenes = caravan.monthScenes(p.record, p.completedOn, month);
       const cap = scenes * MAX_SCENE_STEPS + fornalhaSteps(p.record, month);
       const steps = Math.min(Math.max(0, Math.round(row.steps || 0)), cap);
-      rows.push({ uid: row.uid, name: nameOf(row.uid), steps });
+      rows.push({ uid: row.uid, name: nameOf(row.uid), ...faceOf(row.uid), steps });
     }
     podium = { all: podiumOf(rows) };
   } else {
@@ -258,7 +267,7 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
       const rows = [];
       for (const [uid, t] of totals) {
         if (t.mainMode !== mode) continue;
-        rows.push({ uid, name: nameOf(uid), steps: t.modeSteps[mode] || 0 });
+        rows.push({ uid, name: nameOf(uid), ...faceOf(uid), steps: t.modeSteps[mode] || 0 });
       }
       podium[mode] = podiumOf(rows);
     }
@@ -286,7 +295,7 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
   const done = challengesDone(corners, month);
   const challenges = [...people.keys()].map((uid) => ({ uid, value: done[uid] || 0 }));
 
-  const withName = (e) => ({ uid: e.uid, name: nameOf(e.uid) });
+  const withName = (e) => ({ uid: e.uid, name: nameOf(e.uid), ...faceOf(e.uid) });
   const titles = {};
   const constante = topOf(days);
   if (constante) titles.constante = { value: constante.value, winners: constante.winners.map(withName) };
@@ -386,6 +395,11 @@ async function loadInputs(db, month) {
       completedOn: priv.missionCompletedOn || {},
       readOn: priv.bibleChapterReadOn || {},
       bibleHidden: pub.caravanProfilePrefs?.bible === false,
+      photo: typeof pub.photoUrl === 'string' ? pub.photoUrl.trim() || null : null,
+      portrait:
+        (typeof pub.portraitStyle === 'string' && pub.portraitStyle) ||
+        (typeof pub.settings?.portraitStyle === 'string' && pub.settings.portraitStyle) ||
+        null,
       lang: priv.settings?.language,
       notifications: priv.settings?.notifications !== false,
     });

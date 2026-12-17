@@ -214,7 +214,11 @@ async function detachAuthorship(db, uid) {
  */
 async function scrubMonthCloses(db, uid) {
   const snap = await db.collection('caravanMonths').where('winnerIds', 'array-contains', uid).get();
-  const scrub = (e) => (e && e.uid === uid ? { ...e, uid: null, name: null } : e);
+  const scrub = (e) => {
+    if (!e || e.uid !== uid) return e;
+    const { photo: _photo, portrait: _portrait, ...rest } = e;
+    return { ...rest, uid: null, name: null };
+  };
   for (const doc of snap.docs) {
     const d = doc.data();
     const podium = {};

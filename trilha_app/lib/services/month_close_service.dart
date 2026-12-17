@@ -2,6 +2,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../models/portrait_style.dart';
 import 'league_service.dart';
 
 /// Tipos de prêmio do fechamento do mês (functions/month_close.js).
@@ -20,6 +21,10 @@ class MonthWinner {
   final String? uid;
   final String? name;
 
+  /// Rosto como estava no fechamento: foto do perfil e estilo de retrato.
+  final String? photo;
+  final PortraitStyle portrait;
+
   /// Pódio: lugar (1–3) e passos.
   final int place;
   final int steps;
@@ -32,6 +37,8 @@ class MonthWinner {
   const MonthWinner({
     this.uid,
     this.name,
+    this.photo,
+    this.portrait = PortraitStyle.photo,
     this.place = 0,
     this.steps = 0,
     this.book,
@@ -43,6 +50,11 @@ class MonthWinner {
     return MonthWinner(
       uid: m['uid'] as String?,
       name: (m['name'] as String?)?.trim(),
+      photo: switch (m['photo']) {
+        final String url when url.trim().isNotEmpty => url.trim(),
+        _ => null,
+      },
+      portrait: PortraitStyleX.fromStorage(m['portrait'] as String?),
       place: (m['place'] as num?)?.toInt() ?? 0,
       steps: (m['steps'] as num?)?.toInt() ?? 0,
       book: m['book'] as String?,

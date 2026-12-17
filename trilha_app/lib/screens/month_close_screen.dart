@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -265,6 +266,20 @@ class MonthCloseScreen extends StatefulWidget {
 class _MonthCloseScreenState extends State<MonthCloseScreen>
     with TickerProviderStateMixin {
   final _posterKey = GlobalKey();
+
+  /// O slide inteiro (luz + conteúdo), para compartilhar cada página.
+  final _slideKey = GlobalKey();
+  bool _capturing = false;
+  final _stageKey = GlobalKey();
+  final _focusKeys = <int, GlobalKey>{};
+
+  /// Centro da luz e dos raios: segue o ícone de cada slide (medido depois
+  /// do layout); até medir, um terço da altura.
+  Offset _focus = const Offset(0.5, 0.3);
+  int _shown = 0;
+
+  /// Marca o ponto que vira o centro dos raios no slide atual.
+  GlobalKey get _here => _focusKeys.putIfAbsent(_shown, GlobalKey.new);
   bool _sharing = false;
   int _index = 0;
   int _confettiShot = 0;
@@ -316,6 +331,25 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     _rays.dispose();
     _beat.dispose();
     super.dispose();
+  }
+
+  /// Leva o centro dos raios para o ícone do slide atual.
+  void _measureFocus() {
+    if (!mounted) return;
+    final stage = _stageKey.currentContext?.findRenderObject() as RenderBox?;
+    final mark =
+        _focusKeys[_shown]?.currentContext?.findRenderObject() as RenderBox?;
+    if (stage == null || mark == null) return;
+    if (!stage.hasSize || !mark.hasSize || !mark.attached) return;
+    final c = mark.localToGlobal(
+      mark.size.center(Offset.zero),
+      ancestor: stage,
+    );
+    final f = Offset(
+      (c.dx / stage.size.width).clamp(0.0, 1.0),
+      (c.dy / stage.size.height).clamp(0.0, 1.0),
+    );
+    if ((f - _focus).distance > 0.004) setState(() => _focus = f);
   }
 
   void _onBeat() {
@@ -372,25 +406,37 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     if (mounted) setState(() => _confettiShot++);
   }
 
-  Future<void> _share() async {
+  /// Compartilha a página atual como imagem: o slide inteiro, sem os
+  /// botões e com a marca STWAY; [poster] (última página): só o cartão.
+  Future<void> _share({bool poster = false}) async {
     if (_sharing) return;
-    setState(() => _sharing = true);
+    final page = _pages()[_index.clamp(0, _pages().length - 1)];
+    // A animação termina antes da foto, sem tocar os efeitos de novo.
+    _lastBeat = 1;
+    _beat.stop();
+    _beat.value = 1;
+    setState(() {
+      _sharing = true;
+      _capturing = !poster;
+    });
     final text = context.l10n.monthCloseShareText(
       monthCloseName(context, _c.month),
       AppUpdateService.androidStoreUrl,
     );
     try {
       await WidgetsBinding.instance.endOfFrame;
+      await WidgetsBinding.instance.endOfFrame;
       final boundary =
-          _posterKey.currentContext?.findRenderObject()
+          (poster ? _posterKey : _slideKey).currentContext?.findRenderObject()
               as RenderRepaintBoundary?;
-      final image = await boundary?.toImage(pixelRatio: 3);
+      final image = await boundary?.toImage(pixelRatio: poster ? 3 : 2.5);
       final bytes = await image?.toByteData(format: ui.ImageByteFormat.png);
+      if (mounted && _capturing) setState(() => _capturing = false);
       if (bytes == null) {
         await SharePlus.instance.share(ShareParams(text: text));
       } else {
         final file = File(
-          '${Directory.systemTemp.path}/stway_caravana_${_c.month}.png',
+          '${Directory.systemTemp.path}/stway_caravana_${_c.month}_${page.id}.png',
         );
         await file.writeAsBytes(bytes.buffer.asUint8List());
         await SharePlus.instance.share(
@@ -403,12 +449,18 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
       unawaited(
         AnalyticsService.instance.logEvent('month_close_share', {
           'month': _c.month,
+          'page': page.id,
         }),
       );
     } catch (e) {
       debugPrint('Fechamento do mês: compartilhar falhou: $e');
     } finally {
-      if (mounted) setState(() => _sharing = false);
+      if (mounted) {
+        setState(() {
+          _sharing = false;
+          _capturing = false;
+        });
+      }
     }
   }
 
@@ -433,16 +485,20 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
       if (showGoal)
         _Page(
           'goal',
-          AppRoles.presence,
+          _j.goalMet ? AppRoles.reward : AppRoles.presence,
           _goal,
-          duration: const Duration(milliseconds: 4200),
+          duration: const Duration(milliseconds: 4800),
           cues: [
+            _Cue(StampIn.landAt, ActHaptics.confirm),
             if (_j.goalDay case final day?)
-              _Cue(0.08 + 0.64 * (day - 0.5) / _monthLength, () {
-                ActHaptics.success();
-                SoundService.instance.playCorrect();
-              }),
-            _Cue(0.8, ActHaptics.light),
+              _Cue(
+                _goalFrom + (_goalTo - _goalFrom) * (day - 0.5) / _monthLength,
+                () {
+                  ActHaptics.success();
+                  SoundService.instance.playCorrect();
+                },
+              ),
+            _Cue(0.84, ActHaptics.light),
           ],
         ),
       for (final p in _c.podiums)
@@ -510,121 +566,209 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     final pages = _pages();
     final index = _index.clamp(0, pages.length - 1);
     final page = pages[index];
-    final l10n = context.l10n;
     final next = monthCloseNameInline(context, monthCloseNext(_c.month));
+    _shown = index;
+    WidgetsBinding.instance.addPostFrameCallback((_) => _measureFocus());
     return Scaffold(
       backgroundColor: AppColors.night,
-      body: Stack(
-        fit: StackFit.expand,
-        children: [
-          Positioned.fill(
-            child: RepaintBoundary(
-              child: TweenAnimationBuilder<Color?>(
-                tween: ColorTween(end: page.accent),
-                duration: AppMotion.scene,
-                builder: (_, color, _) => RevealStage(
-                  rays: _rays,
-                  color: color ?? page.accent,
-                  focus: const Offset(0.5, 0.3),
-                ),
-              ),
-            ),
-          ),
-          SafeArea(
-            child: Column(
-              children: [
-                RevealTopBar(
-                  count: pages.length,
-                  index: index,
-                  onClose: () => Navigator.of(context).pop(),
-                ),
-                Expanded(
-                  child: LayoutBuilder(
-                    builder: (context, box) => GestureDetector(
-                      behavior: HitTestBehavior.opaque,
-                      onTapUp: (d) => _tap(
-                        d.localPosition.dx < box.maxWidth / 3 ? -1 : 1,
-                        pages,
-                      ),
-                      child: ContentFrame(
-                        child: AnimatedSwitcher(
-                          duration: AppMotion.standard,
-                          transitionBuilder: (child, anim) =>
-                              FadeTransition(opacity: anim, child: child),
-                          child: KeyedSubtree(
-                            key: ValueKey(index),
-                            child: page.build(context),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-                if (page.last)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(
-                      AppSpace.screen,
-                      0,
-                      AppSpace.screen,
-                      AppSpace.md,
-                    ),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        CopperCta(
-                          label: l10n.commonShare,
-                          trailing: CinematicGlyph.share,
-                          onTap: _sharing ? null : _share,
-                        ),
-                        const SizedBox(height: AppSpace.sm),
-                        TextCta(
-                          label: l10n.monthCloseNextCta(next),
-                          onTap: () => Navigator.of(context).pop(),
-                        ),
-                      ],
-                    ),
-                  )
-                else
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: AppSpace.md),
-                    child: FadeTransition(
-                      opacity: _slice(0.85, 1),
-                      child: Text(
-                        l10n.yearReviewTap,
-                        style: AppTypography.label(
-                          size: 12,
-                          color: AppColors.textOnDark.withValues(alpha: 0.55),
-                        ),
-                      ),
-                    ),
-                  ),
-              ],
-            ),
-          ),
-          if (_confettiShot > 0)
-            Positioned.fill(
-              child: IgnorePointer(
-                child: ConfettiOverlay(
-                  key: ValueKey(_confettiShot),
-                  active: true,
-                  cinematic: true,
-                ),
-              ),
-            ),
-        ],
+      body: RepaintBoundary(
+        key: _slideKey,
+        child: _body(context, pages, index, page, next),
       ),
     );
   }
 
+  Widget _body(
+    BuildContext context,
+    List<_Page> pages,
+    int index,
+    _Page page,
+    String next,
+  ) {
+    final l10n = context.l10n;
+    return Stack(
+      key: _stageKey,
+      fit: StackFit.expand,
+      children: [
+        // Fundo opaco dentro da captura: a luz mistura cores sobre ele (sem
+        // isso a imagem compartilhada sai com o fundo transparente quebrado).
+        const ColoredBox(color: AppColors.night),
+        Positioned.fill(
+          child: RepaintBoundary(
+            child: TweenAnimationBuilder<Color?>(
+              tween: ColorTween(end: page.accent),
+              duration: AppMotion.scene,
+              builder: (_, color, _) => TweenAnimationBuilder<Offset>(
+                tween: Tween(end: _focus),
+                duration: AppMotion.scene,
+                curve: Curves.easeOutCubic,
+                builder: (_, focus, _) => RevealStage(
+                  rays: _rays,
+                  color: color ?? page.accent,
+                  focus: focus,
+                ),
+              ),
+            ),
+          ),
+        ),
+        SafeArea(
+          child: Column(
+            children: [
+              Opacity(
+                opacity: _capturing ? 0 : 1,
+                child: RevealTopBar(
+                  count: pages.length,
+                  index: index,
+                  onClose: () => Navigator.of(context).pop(),
+                  showBack: true,
+                  onBack: index == 0 ? null : () => _tap(-1, pages),
+                ),
+              ),
+              Expanded(
+                child: LayoutBuilder(
+                  builder: (context, box) => GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTapUp: (d) => _tap(
+                      d.localPosition.dx < box.maxWidth / 3 ? -1 : 1,
+                      pages,
+                    ),
+                    child: ContentFrame(
+                      child: AnimatedSwitcher(
+                        duration: AppMotion.standard,
+                        transitionBuilder: (child, anim) =>
+                            FadeTransition(opacity: anim, child: child),
+                        child: KeyedSubtree(
+                          key: ValueKey(index),
+                          child: page.build(context),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+              if (_capturing)
+                const Padding(
+                  padding: EdgeInsets.only(bottom: AppSpace.lg),
+                  child: StwayWordmark(fontSize: 18, letterSpacing: 5),
+                )
+              else if (page.last)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(
+                    AppSpace.screen,
+                    0,
+                    AppSpace.screen,
+                    AppSpace.md,
+                  ),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      CopperCta(
+                        label: l10n.commonShare,
+                        trailing: CinematicGlyph.share,
+                        onTap: _sharing ? null : () => _share(poster: true),
+                      ),
+                      const SizedBox(height: AppSpace.sm),
+                      TextCta(
+                        label: l10n.monthCloseNextCta(next),
+                        onTap: () => Navigator.of(context).pop(),
+                      ),
+                    ],
+                  ),
+                )
+              else
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(
+                    AppSpace.screen,
+                    0,
+                    AppSpace.screen,
+                    AppSpace.md,
+                  ),
+                  child: Row(
+                    children: [
+                      // Guarda o lugar à esquerda: o texto fica no meio.
+                      const SizedBox(width: _RoundAction.size),
+                      Expanded(
+                        child: FadeTransition(
+                          opacity: _slice(0.85, 1),
+                          child: Text(
+                            l10n.yearReviewTap,
+                            textAlign: TextAlign.center,
+                            style: AppTypography.label(
+                              size: 12,
+                              color: AppColors.textOnDark.withValues(
+                                alpha: 0.55,
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                      _RoundAction(
+                        glyph: CinematicGlyph.share,
+                        label: l10n.commonShare,
+                        onTap: _sharing ? null : _share,
+                        accent: true,
+                      ),
+                    ],
+                  ),
+                ),
+            ],
+          ),
+        ),
+        if (_confettiShot > 0 && !_capturing)
+          Positioned.fill(
+            child: IgnorePointer(
+              child: ConfettiOverlay(
+                key: ValueKey(_confettiShot),
+                active: true,
+                cinematic: true,
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+
   // ── Slides ────────────────────────────────────────────────────────────
+  //
+  // Todo slide: o ícone no centro da luz ([_hero] marca o ponto), o Anan
+  // ao lado e um título grande na cor do slide.
 
   String _name(MonthWinner w) => (w.name == null || w.name!.isEmpty)
       ? context.l10n.monthCloseUnnamed
       : w.name!;
 
+  /// O ícone do slide: os raios centram nele.
+  Widget _hero(Widget child) => KeyedSubtree(key: _here, child: child);
+
+  /// O Anan entra com um pulo em [at] do ritmo.
+  Widget _anan(CloudFace face, double size, double at) => ScaleTransition(
+    scale: _slice(at, at + 0.22, Curves.elasticOut),
+    child: CloudMascot(face: face, size: size, react: false),
+  );
+
+  /// [hero] com o Anan sentado à direita, embaixo.
+  Widget _withAnan(
+    Widget hero, {
+    required CloudFace face,
+    required double at,
+    double size = 64,
+  }) => Stack(
+    clipBehavior: Clip.none,
+    alignment: Alignment.center,
+    children: [
+      _hero(hero),
+      Positioned(
+        right: -size * 0.55,
+        bottom: -size * 0.05,
+        child: _anan(face, size, at),
+      ),
+    ],
+  );
+
   Widget _cover(BuildContext context) {
     final l10n = context.l10n;
     final month = monthCloseNameInline(context, _c.month);
+    const height = 230.0;
     return RevealCentered(
       scroll: true,
       children: [
@@ -632,17 +776,33 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
           0.02,
           SectionLabel(l10n.monthCloseEyebrow, color: AppRoles.reward),
         ),
-        const SizedBox(height: AppSpace.sm),
-        _rise(0.08, _Headline(l10n.monthCloseCoverTitle(month), size: 34)),
+        const SizedBox(height: AppSpace.xs),
+        _rise(0.06, _Title(l10n.monthCloseCoverTitle(month))),
         const SizedBox(height: AppSpace.md),
-        CaravanProcession(
-          time: _rays,
-          intro: _slice(0.1, 0.6, Curves.easeInOutCubic),
-          walkers: _c.walkers,
-          accent: AppRoles.reward,
-          height: 220,
+        SizedBox(
+          height: height + 30,
+          child: Stack(
+            clipBehavior: Clip.none,
+            alignment: Alignment.topCenter,
+            children: [
+              CaravanProcession(
+                time: _rays,
+                intro: _slice(0.1, 0.6, Curves.easeInOutCubic),
+                walkers: _c.walkers,
+                accent: AppRoles.reward,
+                height: height,
+              ),
+              // O horizonte, para onde a Caravana vai: centro dos raios.
+              Positioned(
+                top: height * 0.06 - 4,
+                child: _hero(const SizedBox(width: 8, height: 8)),
+              ),
+              // O Anan na largada da estrada; as lanternas saem dele.
+              Positioned(bottom: 0, child: _anan(CloudFace.sucesso, 84, 0.02)),
+            ],
+          ),
         ),
-        const SizedBox(height: AppSpace.md),
+        const SizedBox(height: AppSpace.sm),
         if (_j.scenes > 0) ...[
           _CountUp(value: _j.scenes, anim: _slice(0.4, 0.9)),
           _rise(0.5, _Line(l10n.monthCloseCoverScenes(_j.scenes))),
@@ -657,19 +817,36 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     );
   }
 
+  /// Ritmo do slide da meta: o selo carimba, depois os dias acendem.
+  static const _goalFrom = 0.3;
+  static const _goalTo = 0.8;
+
   Widget _goal(BuildContext context) {
     final l10n = context.l10n;
     final days = _j.daily;
-    final fill = _slice(0.08, 0.72, Curves.linear);
+    final fill = _slice(_goalFrom, _goalTo, Curves.linear);
     final percent = (_j.scenes * 100 / _j.goal).round();
+    final tone = _j.goalMet ? AppRoles.reward : AppRoles.presence;
     return RevealCentered(
       scroll: true,
       children: [
-        _rise(
-          0.0,
-          SectionLabel(l10n.monthCloseGoalEyebrow, color: AppRoles.presence),
+        _withAnan(
+          StampIn(
+            beat: _beat,
+            size: 92,
+            accent: tone,
+            child: MonthSeal(
+              glyph: CinematicGlyph.flag,
+              accent: tone,
+              size: 92,
+            ),
+          ),
+          face: _j.goalMet ? CloudFace.sucesso : CloudFace.feliz,
+          at: StampIn.landAt,
+          size: 56,
         ),
-        const SizedBox(height: AppSpace.md),
+        _rise(0.28, _Title(l10n.monthCloseGoalEyebrow, color: tone)),
+        const SizedBox(height: AppSpace.sm),
         AnimatedBuilder(
           animation: fill,
           builder: (context, _) {
@@ -682,9 +859,9 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
             final reached = sum >= _j.goal;
             return Column(
               children: [
-                _Big('$sum', color: reached ? AppRoles.reward : null),
+                _Big('$sum', size: 64, color: reached ? AppRoles.reward : null),
                 _Line(l10n.monthCloseGoalOf(_j.goal), faint: true),
-                const SizedBox(height: AppSpace.md),
+                const SizedBox(height: AppSpace.sm),
                 _GoalBar(value: sum / _j.goal, reached: reached),
               ],
             );
@@ -697,19 +874,19 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
           progress: fill,
           accent: AppRoles.presence,
           mark: _j.goalDay,
-          maxCell: 34,
+          maxCell: 32,
         ),
         const SizedBox(height: AppSpace.lg),
         if (_j.goalDay case final day?) ...[
-          _rise(0.78, _Headline(l10n.monthCloseGoalMet(day), size: 28)),
+          _rise(0.84, _Headline(l10n.monthCloseGoalMet(day), size: 26)),
           if (percent > 100) ...[
             const SizedBox(height: AppSpace.xs),
-            _rise(0.84, _Line(l10n.monthCloseGoalBeyond(percent))),
+            _rise(0.88, _Line(l10n.monthCloseGoalBeyond(percent))),
           ],
         ] else ...[
-          _rise(0.78, _Headline(l10n.monthCloseGoalMissed(percent), size: 28)),
+          _rise(0.84, _Headline(l10n.monthCloseGoalMissed(percent), size: 26)),
           const SizedBox(height: AppSpace.xs),
-          _rise(0.84, _Line(l10n.monthCloseGoalMissedLine)),
+          _rise(0.88, _Line(l10n.monthCloseGoalMissedLine)),
         ],
       ],
     );
@@ -729,24 +906,39 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
       children: [
         _rise(
           0.0,
-          SectionLabel(
+          SectionLabel(monthCloseName(context, _c.month), color: accent),
+        ),
+        const SizedBox(height: AppSpace.xs),
+        _rise(
+          0.02,
+          _Title(
             mode == null
                 ? l10n.monthClosePodium
                 : l10n.monthClosePodiumMode(mode),
             color: accent,
           ),
         ),
-        const SizedBox(height: AppSpace.xs),
-        _rise(0.02, _Line(monthCloseName(context, _c.month), faint: true)),
         const SizedBox(height: AppSpace.xl),
-        PodiumStage(
-          winners: list,
-          me: _uid,
-          beat: _beat,
-          accent: key == 'all' ? AppRoles.presence : accent,
-          nameOf: _name,
-          stepsLabel: l10n.monthCloseSteps,
-          youLabel: l10n.monthClosePodiumYou,
+        Stack(
+          clipBehavior: Clip.none,
+          children: [
+            PodiumStage(
+              winners: list,
+              me: _uid,
+              beat: _beat,
+              accent: key == 'all' ? AppRoles.presence : accent,
+              nameOf: _name,
+              stepsLabel: l10n.monthCloseSteps,
+              youLabel: l10n.monthClosePodiumYou,
+              focusKey: _here,
+            ),
+            // O Anan aplaude ao pé do pódio quando o 1º lugar sobe.
+            Positioned(
+              left: -6,
+              bottom: -10,
+              child: _anan(CloudFace.sucesso, 58, PodiumStage.landAt[1]!),
+            ),
+          ],
         ),
       ],
     );
@@ -786,36 +978,55 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     final names = t.type == MonthAwardType.companheiro
         ? [for (final p in t.pairs) p.map(_name).join(' + ')]
         : [for (final w in t.winners) _name(w)];
-    final count = _slice(0.55, 0.9);
+    final count = _slice(0.58, 0.9);
     final mine = t.has(_uid);
     return RevealCentered(
       scroll: true,
       children: [
-        StampIn(
-          beat: _beat,
-          size: 128,
-          accent: accent,
-          child: MonthSeal(
-            glyph: monthAwardGlyph(t.type),
+        _withAnan(
+          StampIn(
+            beat: _beat,
+            size: 136,
             accent: accent,
-            size: 128,
+            child: MonthSeal(
+              glyph: monthAwardGlyph(t.type),
+              accent: accent,
+              size: 136,
+            ),
+          ),
+          face: CloudFace.sucesso,
+          at: StampIn.landAt + 0.04,
+          size: 68,
+        ),
+        const SizedBox(height: AppSpace.sm),
+        _rise(0.34, _Title(heading, color: accent, size: 38)),
+        const SizedBox(height: AppSpace.xs),
+        _rise(0.4, _Line(_what(t.type), faint: true)),
+        const SizedBox(height: AppSpace.lg),
+        _rise(
+          0.44,
+          MonthFaces(
+            winners: t.type == MonthAwardType.companheiro
+                ? [for (final p in t.pairs) ...p]
+                : t.winners,
+            nameOf: _name,
+            me: _uid,
+            ring: accent,
+            size: names.length > 2 ? 56 : 72,
           ),
         ),
-        _rise(0.34, SectionLabel(heading, color: accent)),
-        const SizedBox(height: AppSpace.xs),
-        _rise(0.38, _Line(_what(t.type), faint: true)),
-        const SizedBox(height: AppSpace.md),
+        const SizedBox(height: AppSpace.sm),
         for (var i = 0; i < names.length; i++)
           _rise(
-            0.44 + i * 0.05,
+            0.5 + i * 0.05,
             _Headline(
               names[i],
-              size: names.length > 2 ? 26 : 34,
+              size: names.length > 2 ? 26 : 32,
               color: mine ? AppRoles.reward : null,
             ),
           ),
         if (!allHidden) ...[
-          const SizedBox(height: AppSpace.md),
+          const SizedBox(height: AppSpace.sm),
           FadeTransition(
             opacity: count,
             child: AnimatedBuilder(
@@ -832,7 +1043,7 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
         ],
         if (names.length > 1) ...[
           const SizedBox(height: AppSpace.xs),
-          _rise(0.62, _Line(l10n.monthCloseTie, faint: true)),
+          _rise(0.64, _Line(l10n.monthCloseTie, faint: true)),
         ],
       ],
     );
@@ -868,22 +1079,23 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     final days = _dayCount(myDays);
     final scenes = widget.mine?.scenes ?? 0;
     final month = monthCloseNameInline(context, _c.month);
+    final mascot = _hero(
+      ScaleTransition(
+        scale: _slice(0, 0.4, Curves.elasticOut),
+        child: CloudMascot(
+          face: won.isNotEmpty ? CloudFace.sucesso : CloudFace.feliz,
+          size: 120,
+        ),
+      ),
+    );
+    final title = _rise(0.15, _Title(l10n.monthCloseYouEyebrowMonth(month)));
     if (days == 0 && won.isEmpty) {
       return RevealCentered(
         scroll: true,
         children: [
-          ScaleTransition(
-            scale: _slice(0, 0.4, Curves.elasticOut),
-            child: const CloudMascot(face: CloudFace.feliz, size: 130),
-          ),
-          const SizedBox(height: AppSpace.lg),
-          _rise(
-            0.15,
-            SectionLabel(
-              l10n.monthCloseYouEyebrowMonth(month),
-              color: AppRoles.reward,
-            ),
-          ),
+          mascot,
+          const SizedBox(height: AppSpace.md),
+          title,
           const SizedBox(height: AppSpace.md),
           _rise(0.25, _Line(l10n.monthCloseYouNone)),
         ],
@@ -892,34 +1104,30 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     return RevealCentered(
       scroll: true,
       children: [
-        _rise(
-          0.0,
-          SectionLabel(
-            l10n.monthCloseYouEyebrowMonth(month),
-            color: AppRoles.reward,
-          ),
-        ),
+        mascot,
         const SizedBox(height: AppSpace.md),
+        title,
+        const SizedBox(height: AppSpace.sm),
         _rise(
-          0.06,
+          0.2,
           _Headline(
             [
               if (days > 0) l10n.monthCloseYouDaysShort(days),
               if (scenes > 0) l10n.monthCloseYouScenesShort(scenes),
             ].join(' · '),
-            size: 32,
+            size: 28,
           ),
         ),
         const SizedBox(height: AppSpace.lg),
         MonthCalendar(
           month: _c.month,
           values: myDays,
-          progress: _slice(0.1, 0.55, Curves.easeInOut),
+          progress: _slice(0.2, 0.6, Curves.easeInOut),
           accent: AppRoles.reward,
-          maxCell: 26,
+          maxCell: 24,
         ),
         if (scenes > 0 && _j.scenes > 0) ...[
-          const SizedBox(height: AppSpace.lg),
+          const SizedBox(height: AppSpace.md),
           _rise(
             0.5,
             _Line(
@@ -931,7 +1139,7 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
           ),
         ],
         if (won.isNotEmpty) ...[
-          const SizedBox(height: AppSpace.xl),
+          const SizedBox(height: AppSpace.lg),
           _rise(0.56, _Line(l10n.monthCloseYouWon)),
           const SizedBox(height: AppSpace.sm),
           _rise(
@@ -945,7 +1153,7 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
                   _SealTag(
                     type: type,
                     label: monthAwardName(context, type, place: place),
-                    size: 64,
+                    size: 60,
                   ),
               ],
             ),
@@ -962,18 +1170,26 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
     return RevealCentered(
       scroll: true,
       children: [
-        _rise(0.0, RepaintBoundary(key: _posterKey, child: _poster(context))),
-        const SizedBox(height: AppSpace.xl),
         _rise(
-          0.3,
-          SectionLabel(
-            l10n.monthCloseNextEyebrow(nextName),
-            color: AppRoles.reward,
+          0.0,
+          Stack(
+            clipBehavior: Clip.none,
+            children: [
+              _hero(RepaintBoundary(key: _posterKey, child: _poster(context))),
+              // O Anan espia por cima do cartão (fica fora da imagem).
+              Positioned(
+                top: -34,
+                right: -6,
+                child: _anan(CloudFace.feliz, 60, 0.12),
+              ),
+            ],
           ),
         ),
+        const SizedBox(height: AppSpace.xl),
+        _rise(0.3, _Title(l10n.monthCloseNextEyebrow(nextName), size: 30)),
         if (widget.nextGoal case final goal?) ...[
           const SizedBox(height: AppSpace.xs),
-          _rise(0.36, _Headline(l10n.monthCloseNextGoal(goal), size: 24)),
+          _rise(0.36, _Line(l10n.monthCloseNextGoal(goal))),
         ],
         const SizedBox(height: AppSpace.xs),
         _rise(0.42, _Line(l10n.monthCloseNextLine, faint: true)),
@@ -1020,7 +1236,7 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
           if (won.isNotEmpty)
             Wrap(
               alignment: WrapAlignment.center,
-              spacing: AppSpace.md,
+              spacing: 2,
               runSpacing: AppSpace.sm,
               children: [
                 for (final (type, place) in won)
@@ -1028,6 +1244,7 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
                     type: type,
                     label: monthAwardName(context, type, place: place),
                     size: 52,
+                    width: 94,
                   ),
               ],
             )
@@ -1062,16 +1279,86 @@ class _MonthCloseScreenState extends State<MonthCloseScreen>
   }
 }
 
+/// Botão redondo do rodapé (voltar, compartilhar). [accent]: ouro, a ação.
+class _RoundAction extends StatelessWidget {
+  static const size = 52.0;
+
+  final CinematicGlyph glyph;
+  final String label;
+  final VoidCallback? onTap;
+  final bool accent;
+
+  const _RoundAction({
+    required this.glyph,
+    required this.label,
+    required this.onTap,
+    this.accent = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    const ink = AppColors.textOnDark;
+    final fill = accent ? AppRoles.action : ink.withValues(alpha: 0.10);
+    return Semantics(
+      button: true,
+      label: label,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap == null
+            ? null
+            : () {
+                ActHaptics.tap();
+                onTap!();
+              },
+        child: Opacity(
+          opacity: onTap == null ? 0.5 : 1,
+          child: Container(
+            width: size,
+            height: size,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: fill,
+              border: accent
+                  ? null
+                  : Border.all(color: ink.withValues(alpha: 0.28)),
+              boxShadow: [
+                if (accent)
+                  BoxShadow(
+                    color: AppRoles.action.withValues(alpha: 0.45),
+                    blurRadius: 16,
+                  ),
+              ],
+            ),
+            alignment: Alignment.center,
+            child: CinematicIcon(
+              glyph: glyph,
+              size: 22,
+              accent: accent ? AppRoles.onAction : ink,
+              framed: false,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _SealTag extends StatelessWidget {
   final MonthAwardType type;
   final String label;
   final double size;
+  final double? width;
 
-  const _SealTag({required this.type, required this.label, this.size = 64});
+  const _SealTag({
+    required this.type,
+    required this.label,
+    this.size = 64,
+    this.width,
+  });
 
   @override
   Widget build(BuildContext context) => SizedBox(
-    width: size * 1.7,
+    width: width ?? math.max(104, size * 2),
     child: Column(
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -1085,7 +1372,12 @@ class _SealTag extends StatelessWidget {
           label,
           textAlign: TextAlign.center,
           maxLines: 2,
-          style: AppTypography.label(size: 12, color: AppColors.textOnDark),
+          style: AppTypography.body(
+            size: 13,
+            weight: FontWeight.w800,
+            color: AppColors.textOnDark,
+            height: 1.2,
+          ),
         ),
       ],
     ),
@@ -1123,6 +1415,22 @@ class _GoalBar extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Título do slide: grande, na cor do slide.
+class _Title extends StatelessWidget {
+  final String text;
+  final Color color;
+  final double size;
+
+  const _Title(this.text, {this.color = AppRoles.reward, this.size = 34});
+
+  @override
+  Widget build(BuildContext context) => Text(
+    text,
+    textAlign: TextAlign.center,
+    style: AppTypography.display(size: size, color: color, height: 1.1),
+  );
 }
 
 class _Headline extends StatelessWidget {

@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
+import 'cinematic_icon.dart';
 import 'ui_primitives.dart';
 
 // Peças do palco das revelações (semana do grupo, retrospectiva do ano):
@@ -127,25 +128,47 @@ class RevealTopBar extends StatelessWidget {
   final int index;
   final VoidCallback onClose;
 
+  /// Voltar à página anterior (seta à esquerda dos passos). Com
+  /// [showBack] e sem [onBack] (primeira página), a seta some mas guarda o
+  /// lugar, para os passos não pularem.
+  final VoidCallback? onBack;
+  final bool showBack;
+
   const RevealTopBar({
     super.key,
     required this.count,
     required this.index,
     required this.onClose,
+    this.onBack,
+    this.showBack = false,
   });
 
   @override
   Widget build(BuildContext context) {
     const ink = AppColors.textOnDark;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpace.screen,
+      padding: EdgeInsets.fromLTRB(
+        showBack ? AppSpace.sm : AppSpace.screen,
         AppSpace.sm,
         AppSpace.sm,
         0,
       ),
       child: Row(
         children: [
+          if (showBack)
+            Opacity(
+              opacity: onBack == null ? 0 : 1,
+              child: IconButton(
+                tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+                onPressed: onBack,
+                icon: CinematicIcon(
+                  glyph: CinematicGlyph.back,
+                  size: AppMetrics.iconMd,
+                  accent: ink.withValues(alpha: 0.85),
+                  framed: false,
+                ),
+              ),
+            ),
           Expanded(
             child: Row(
               children: [
