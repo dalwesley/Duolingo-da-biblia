@@ -4563,9 +4563,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get homePlanPick => 'Escolha um plano no seu ritmo';
 
   @override
-  String get homeQuestsExtraCaption => 'Passos extras';
-
-  @override
   String homeReviewMistakesCaption(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -6361,16 +6358,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get liturgyPentecostSubtitle => 'O Espírito é derramado';
 
   @override
-  String liturgyQuestSubtitle(String ref) {
-    return 'Leia um capítulo — foco: $ref';
-  }
-
-  @override
-  String liturgyQuestTitle(String season) {
-    return 'Tempo de $season';
-  }
-
-  @override
   String get loginAppleError => 'Falha no login com Apple';
 
   @override
@@ -7117,12 +7104,27 @@ class AppLocalizationsPt extends AppLocalizations {
   String get memoryCard => 'Carta';
 
   @override
+  String get memoryDoneOncePerDay =>
+      'Os passos do Memorizar contam no primeiro baralho do dia.';
+
+  @override
   String memoryDoneSummary(int known, int learning) {
     return '$known firmes · $learning em progresso';
   }
 
   @override
   String get memoryDoneTitle => 'Sessão concluída';
+
+  @override
+  String get memoryEntryDoneToday => 'Feito hoje';
+
+  @override
+  String memoryEntryReward(int steps) {
+    return 'até +$steps';
+  }
+
+  @override
+  String get memoryEntrySubtitle => 'Versículos para guardar no coração';
 
   @override
   String get memoryKnown => 'Já sei';
@@ -7468,6 +7470,168 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get moderationUnknownName => 'Peregrino';
+
+  @override
+  String get monthCloseAnanEnd =>
+      'Um mês novo começou. A Caravana segue, e você com ela.';
+
+  @override
+  String get monthCloseCardCta => 'Ver';
+
+  @override
+  String get monthCloseCompanheiro => 'Companheiros do mês';
+
+  @override
+  String monthCloseCompanheiroLine(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias caminhando juntos',
+      one: '1 dia caminhando juntos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String monthCloseConstanteLine(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias com cena ou Fornalha',
+      one: '1 dia com cena ou Fornalha',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String monthCloseDesafianteLine(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count desafios concluídos',
+      one: '1 desafio concluído',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get monthCloseEyebrow => 'Caravana';
+
+  @override
+  String monthCloseGuardiao(String book) {
+    return 'Guardião de $book';
+  }
+
+  @override
+  String monthCloseGuardiaoLine(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count capítulos lidos',
+      one: '1 capítulo lido',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get monthCloseGuardiaoPlain => 'Guardião da Palavra';
+
+  @override
+  String get monthClosePodium => 'Pódio';
+
+  @override
+  String monthClosePodiumMode(String mode) {
+    return 'Pódio · $mode';
+  }
+
+  @override
+  String monthCloseShareText(String month, String url) {
+    return 'A Caravana de $month no STWAY. $url';
+  }
+
+  @override
+  String get monthCloseSheetBody =>
+      'Veja quem ficou no pódio e quem levou Constante, Guardião, Companheiros e Desafiante.';
+
+  @override
+  String monthCloseSheetBodyWon(String titles) {
+    return 'Você levou: $titles.';
+  }
+
+  @override
+  String get monthCloseSheetCta => 'Ver o fechamento';
+
+  @override
+  String monthCloseSheetTitle(String month) {
+    return 'A Caravana de $month fechou';
+  }
+
+  @override
+  String monthCloseSteps(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count passos',
+      one: '1 passo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get monthCloseTie => 'Empate: todos levam';
+
+  @override
+  String monthCloseTitle(String month) {
+    return '$month fechou';
+  }
+
+  @override
+  String get monthCloseUnnamed => 'Peregrino';
+
+  @override
+  String monthCloseWalkers(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pessoas caminharam juntas',
+      one: '1 pessoa caminhou na Caravana',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String monthCloseYouDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Você caminhou $count dias',
+      one: 'Você caminhou 1 dia',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get monthCloseYouEyebrow => 'Seu mês';
+
+  @override
+  String get monthCloseYouWon => 'Você levou';
+
+  @override
+  String get monthTitleCompanheiro => 'Companheiro';
+
+  @override
+  String get monthTitleConstante => 'Constante';
+
+  @override
+  String get monthTitleDesafiante => 'Desafiante';
+
+  @override
+  String get monthTitleGuardiao => 'Guardião';
+
+  @override
+  String monthTitlePodium(int place) {
+    return '$placeº lugar no pódio';
+  }
 
   @override
   String get morphAbsolute => 'absoluto';
@@ -8210,9 +8374,6 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get notifDailyTitle => 'Do dia';
-
-  @override
   String notifFavoritesBody(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -8307,17 +8468,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get notifPracticeTitle => 'Hora de praticar';
 
   @override
-  String notifQuestsLeftBody(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Ainda faltam $count tarefas do dia.',
-      one: 'Sobrou 1 tarefa. Mais uma e o dia fecha.',
-    );
-    return '$_temp0';
-  }
-
-  @override
   String get notifQuietBody => 'Alguns minutos no texto de hoje.';
 
   @override
@@ -8364,25 +8514,11 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String notifWeeklyLeftBody(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Ainda faltam $count passos semanais. A semana ainda é sua.',
-      one: 'Falta 1 passo semanal. Feche o ciclo com calma.',
-    );
-    return '$_temp0';
-  }
-
-  @override
   String get notifWeeklyReviewBody =>
       'Reveja o “Hoje:” das cenas que você fez.';
 
   @override
   String get notifWeeklyReviewTitle => 'Sua revisão da semana está pronta';
-
-  @override
-  String get notifWeeklyStepsTitle => 'Passos da semana';
 
   @override
   String get nudgeAlreadySubtitle =>
@@ -11373,9 +11509,6 @@ class AppLocalizationsPt extends AppLocalizations {
       'Semana, sequência e marcos, de Semente a Fruto';
 
   @override
-  String get profileSectionQuestsHint => 'Tarefas da semana em andamento';
-
-  @override
   String get profileSectionRanking => 'Ranking e passos';
 
   @override
@@ -11458,6 +11591,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get profileTitle => 'Perfil';
+
+  @override
+  String get profileTitlesHeading => 'Títulos da Caravana';
 
   @override
   String get profileTodayLower => 'hoje';
@@ -11798,23 +11934,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get promiseTrailTrailTitle => 'A Promessa';
 
   @override
-  String get questAccuracySubtitle => 'Termine uma cena com 80% de acertos';
-
-  @override
-  String get questAccuracyTitle => 'Olho firme';
-
-  @override
-  String questCountOf(int done, int total) {
-    return '$done de $total';
-  }
-
-  @override
-  String get questDailySubtitle => 'Passos extras além da cena.';
-
-  @override
-  String get questDailyTitle => 'Tarefas do dia';
-
-  @override
   String get questDone => 'Feito';
 
   @override
@@ -11843,45 +11962,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get questMilestone75Title => 'Quase lá';
-
-  @override
-  String get questMissionSubtitle => 'Complete uma cena';
-
-  @override
-  String get questMissionTitle => 'Uma cena';
-
-  @override
-  String questProgressLine(int value, int target, String subtitle) {
-    return '$value de $target · $subtitle';
-  }
-
-  @override
-  String get questReadSubtitle => 'Leia um capítulo';
-
-  @override
-  String get questReadTitle => 'Na Palavra';
-
-  @override
-  String get questWeeklyDaysSubtitle => 'Caminhe em 4 dias diferentes';
-
-  @override
-  String get questWeeklyDaysTitle => 'Quatro dias';
-
-  @override
-  String get questWeeklyPerfectSubtitle =>
-      'Duas cenas com 100% de acertos na semana';
-
-  @override
-  String get questWeeklyPerfectTitle => 'Duas sem erro';
-
-  @override
-  String get questWeeklyScenesSubtitle => 'Complete 5 cenas nesta semana';
-
-  @override
-  String get questWeeklyScenesTitle => 'Cinco cenas';
-
-  @override
-  String get questWeeklyTitle => 'Tarefas da semana';
 
   @override
   String get realmAntigoTestamento => 'Antigo Testamento';

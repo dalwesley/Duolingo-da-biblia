@@ -1,0 +1,200 @@
+{
+  "monthCloseEyebrow": {
+    "pt": "Caravana",
+    "en": "Caravan",
+    "es": "Caravana"
+  },
+  "monthCloseTitle": {
+    "pt": "{month} fechou",
+    "en": "{month} is closed",
+    "es": "{month} cerró",
+    "placeholders": {
+      "month": "String"
+    }
+  },
+  "monthCloseWalkers": {
+    "pt": "{count, plural, =1{1 pessoa caminhou na Caravana} other{{count} pessoas caminharam juntas}}",
+    "en": "{count, plural, =1{1 person walked in the Caravan} other{{count} people walked together}}",
+    "es": "{count, plural, =1{1 persona caminó en la Caravana} other{{count} personas caminaron juntas}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthClosePodium": {
+    "pt": "Pódio",
+    "en": "Podium",
+    "es": "Podio"
+  },
+  "monthClosePodiumMode": {
+    "pt": "Pódio · {mode}",
+    "en": "Podium · {mode}",
+    "es": "Podio · {mode}",
+    "placeholders": {
+      "mode": "String"
+    }
+  },
+  "monthCloseSteps": {
+    "pt": "{count, plural, =1{1 passo} other{{count} passos}}",
+    "en": "{count, plural, =1{1 step} other{{count} steps}}",
+    "es": "{count, plural, =1{1 paso} other{{count} pasos}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseConstanteLine": {
+    "pt": "{count, plural, =1{1 dia com cena ou Fornalha} other{{count} dias com cena ou Fornalha}}",
+    "en": "{count, plural, =1{1 day with a scene or the Furnace} other{{count} days with a scene or the Furnace}}",
+    "es": "{count, plural, =1{1 día con escena u Horno} other{{count} días con escena u Horno}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseGuardiao": {
+    "pt": "Guardião de {book}",
+    "en": "Keeper of {book}",
+    "es": "Guardián de {book}",
+    "placeholders": {
+      "book": "String"
+    }
+  },
+  "monthCloseGuardiaoPlain": {
+    "pt": "Guardião da Palavra",
+    "en": "Keeper of the Word",
+    "es": "Guardián de la Palabra"
+  },
+  "monthCloseGuardiaoLine": {
+    "pt": "{count, plural, =1{1 capítulo lido} other{{count} capítulos lidos}}",
+    "en": "{count, plural, =1{1 chapter read} other{{count} chapters read}}",
+    "es": "{count, plural, =1{1 capítulo leído} other{{count} capítulos leídos}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseCompanheiro": {
+    "pt": "Companheiros do mês",
+    "en": "Companions of the month",
+    "es": "Compañeros del mes"
+  },
+  "monthCloseCompanheiroLine": {
+    "pt": "{count, plural, =1{1 dia caminhando juntos} other{{count} dias caminhando juntos}}",
+    "en": "{count, plural, =1{1 day walking together} other{{count} days walking together}}",
+    "es": "{count, plural, =1{1 día caminando juntos} other{{count} días caminando juntos}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseDesafianteLine": {
+    "pt": "{count, plural, =1{1 desafio concluído} other{{count} desafios concluídos}}",
+    "en": "{count, plural, =1{1 challenge finished} other{{count} challenges finished}}",
+    "es": "{count, plural, =1{1 desafío completado} other{{count} desafíos completados}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseTie": {
+    "pt": "Empate: todos levam",
+    "en": "A tie: everyone takes it",
+    "es": "Empate: todos se lo llevan"
+  },
+  "monthCloseUnnamed": {
+    "pt": "Peregrino",
+    "en": "Pilgrim",
+    "es": "Peregrino"
+  },
+  "monthCloseYouEyebrow": {
+    "pt": "Seu mês",
+    "en": "Your month",
+    "es": "Tu mes"
+  },
+  "monthCloseYouWon": {
+    "pt": "Você levou",
+    "en": "You earned",
+    "es": "Te llevaste"
+  },
+  "monthCloseYouDays": {
+    "pt": "{count, plural, =1{Você caminhou 1 dia} other{Você caminhou {count} dias}}",
+    "en": "{count, plural, =1{You walked 1 day} other{You walked {count} days}}",
+    "es": "{count, plural, =1{Caminaste 1 día} other{Caminaste {count} días}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "monthCloseAnanEnd": {
+    "pt": "Um mês novo começou. A Caravana segue, e você com ela.",
+    "en": "A new month has begun. The Caravan keeps going, and you with it.",
+    "es": "Comenzó un mes nuevo. La Caravana sigue, y tú con ella."
+  },
+  "monthCloseShareText": {
+    "pt": "A Caravana de {month} no STWAY. {url}",
+    "en": "The {month} Caravan on STWAY. {url}",
+    "es": "La Caravana de {month} en STWAY. {url}",
+    "placeholders": {
+      "month": "String",
+      "url": "String"
+    }
+  },
+  "monthCloseSheetTitle": {
+    "pt": "A Caravana de {month} fechou",
+    "en": "The {month} Caravan closed",
+    "es": "La Caravana de {month} cerró",
+    "placeholders": {
+      "month": "String"
+    }
+  },
+  "monthCloseSheetBody": {
+    "pt": "Veja quem ficou no pódio e quem levou Constante, Guardião, Companheiros e Desafiante.",
+    "en": "See the podium and who earned Steadfast, Keeper, Companions and Challenger.",
+    "es": "Mira el podio y quién se llevó Constante, Guardián, Compañeros y Desafiante."
+  },
+  "monthCloseSheetBodyWon": {
+    "pt": "Você levou: {titles}.",
+    "en": "You earned: {titles}.",
+    "es": "Te llevaste: {titles}.",
+    "placeholders": {
+      "titles": "String"
+    }
+  },
+  "monthCloseSheetCta": {
+    "pt": "Ver o fechamento",
+    "en": "See the close",
+    "es": "Ver el cierre"
+  },
+  "monthCloseCardCta": {
+    "pt": "Ver",
+    "en": "See",
+    "es": "Ver"
+  },
+  "monthTitlePodium": {
+    "pt": "{place}º lugar no pódio",
+    "en": "#{place} on the podium",
+    "es": "{place}º lugar en el podio",
+    "placeholders": {
+      "place": "int"
+    }
+  },
+  "monthTitleConstante": {
+    "pt": "Constante",
+    "en": "Steadfast",
+    "es": "Constante"
+  },
+  "monthTitleGuardiao": {
+    "pt": "Guardião",
+    "en": "Keeper",
+    "es": "Guardián"
+  },
+  "monthTitleCompanheiro": {
+    "pt": "Companheiro",
+    "en": "Companion",
+    "es": "Compañero"
+  },
+  "monthTitleDesafiante": {
+    "pt": "Desafiante",
+    "en": "Challenger",
+    "es": "Desafiante"
+  },
+  "profileTitlesHeading": {
+    "pt": "Títulos da Caravana",
+    "en": "Caravan titles",
+    "es": "Títulos de la Caravana"
+  }
+}

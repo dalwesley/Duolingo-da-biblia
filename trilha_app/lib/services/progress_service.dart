@@ -11,7 +11,6 @@ import '../models/pilgrim_medals.dart';
 import '../models/bible_note.dart';
 import '../models/bible_reading_plan.dart';
 import '../models/caravan_profile_prefs.dart';
-import '../models/daily_quest.dart';
 import '../models/difficulty.dart';
 import '../models/walk_companion.dart';
 import '../models/corner_challenge.dart';
@@ -30,6 +29,7 @@ import 'bible_reading_plan_service.dart';
 import 'bible_service.dart';
 import 'remote_config_service.dart';
 import '../models/steps_rules.g.dart';
+import '../models/trail_milestone.dart';
 import '../models/streak_goal.dart';
 
 class AppSettings {
@@ -174,6 +174,7 @@ class ProgressService extends ChangeNotifier {
   static const _keyPlayDates = 'playDates';
   static const _keyStreakFreeze = 'streakFreezeAvailable';
   static const _keyFreezeWeek = 'streakFreezeWeek';
+  // Tarefas (removidas 12/2026): as chaves ficam só para limpar o aparelho.
   static const _keyQuestDay = 'questDay';
   static const _keyQuestProgress = 'questProgress';
   static const _keyQuestClaimed = 'questClaimed';
@@ -343,12 +344,7 @@ class ProgressService extends ChangeNotifier {
 
   /// Dias em branco recuperados pelo reparo (aparecem com chama na semana).
   List<String> repairedDates = [];
-  String? questDay;
-  Map<String, int> questProgressMap = {};
-  List<String> questClaimed = [];
   String? weeklyWeek;
-  Map<String, int> weeklyProgressMap = {};
-  List<String> weeklyClaimed = [];
   List<String> claimedChests = [];
 
   /// Última reflexão por slug de missão.
@@ -1237,11 +1233,10 @@ class ProgressService extends ChangeNotifier {
   }
 
   /// Laboratório (debug): deixa o baú de hoje pronto de novo — marca a
-  /// missão do dia (sem dar passos) e esquece a abertura de hoje.
+  /// cena de hoje (sem dar passos) e esquece a abertura de hoje.
   Future<void> debugRearmDailyChest() async {
     if (!kDebugMode) return;
-    _ensureQuestDay();
-    if (!isQuestClaimed('mission')) questClaimed = [...questClaimed, 'mission'];
+    lastMissionCompletedDate = _todayKey();
     dailyChestOpenedDay = null;
     await _save();
     notifyListeners();
@@ -1513,27 +1508,6 @@ class ProgressService extends ChangeNotifier {
       }
     }
 
-    Map<String, int> questProgress = {};
-    final qp = prefs.getString(_keyQuestProgress);
-    if (qp != null && qp.isNotEmpty) {
-      try {
-        final decoded = jsonDecode(qp) as Map<String, dynamic>;
-        questProgress = decoded.map((k, v) => MapEntry(k, (v as num).toInt()));
-      } catch (e, st) {
-        quietError(e, st, 'progress:load-quests');
-      }
-    }
-
-    Map<String, int> weeklyProgress = {};
-    final wp = prefs.getString(_keyWeeklyProgress);
-    if (wp != null && wp.isNotEmpty) {
-      try {
-        final decoded = jsonDecode(wp) as Map<String, dynamic>;
-        weeklyProgress = decoded.map((k, v) => MapEntry(k, (v as num).toInt()));
-      } catch (e, st) {
-        quietError(e, st, 'progress:load-weekly');
-      }
-    }
 
     Map<String, int> memScores = {};
     final memRaw = prefs.getString(_keyMemoryScores);
@@ -1577,12 +1551,6 @@ class ProgressService extends ChangeNotifier {
       'monthlyMonth': prefs.getString(_keyMonthlyMonth),
       'streakFreezeAvailable': prefs.getBool(_keyStreakFreeze) ?? true,
       'streakFreezeWeek': prefs.getString(_keyFreezeWeek),
-      'questDay': prefs.getString(_keyQuestDay),
-      'questProgress': questProgress,
-      'questClaimed': prefs.getStringList(_keyQuestClaimed) ?? const <String>[],
-      'weeklyProgress': weeklyProgress,
-      'weeklyClaimed':
-          prefs.getStringList(_keyWeeklyClaimed) ?? const <String>[],
       'claimedChests':
           prefs.getStringList(_keyClaimedChests) ?? const <String>[],
       'readBibleChapters':
@@ -1728,12 +1696,7 @@ class ProgressService extends ChangeNotifier {
     repairedDates = [];
     streakFreezeAvailable = true;
     streakFreezeWeek = null;
-    questDay = null;
-    questProgressMap = {};
-    questClaimed = [];
     weeklyWeek = null;
-    weeklyProgressMap = {};
-    weeklyClaimed = [];
     claimedChests = [];
     dailyChestOpenedDay = null;
     dailyChestPity = 0;
@@ -1831,15 +1794,6 @@ class ProgressService extends ChangeNotifier {
     missionsToday = 0;
   }
 
-  void _ensureQuestDay() {
-    final today = _todayKey();
-    if (questDay != today) {
-      questDay = today;
-      questProgressMap = {};
-      questClaimed = [];
-    }
-  }
-
   void _ensureWeeklyWeek() {
     final week = _weekMondayKey();
     if (weeklyWeek == week) {
@@ -1856,8 +1810,6 @@ class ProgressService extends ChangeNotifier {
       lastWeekScenes = weeklyScenes;
       lastWeekKey = weeklyWeek;
       weeklyWeek = week;
-      weeklyProgressMap = {};
-      weeklyClaimed = [];
       weeklySteps = 0;
       weeklyScenes = 0;
     }
@@ -2182,8 +2134,8 @@ class ProgressService extends ChangeNotifier {
     }
     bibleChapterReadOn = readOn;
     lastBibleReadDate = today;
-    await _bumpQuest('read');
-    await _bumpQuest('seasonal');
+    await _save();
+    notifyListeners();
     if (bookChapters != null &&
         !isBookFinished(bookAbbrev) &&
         allChaptersRead(bookAbbrev, bookChapters)) {
@@ -2351,8 +2303,6 @@ class ProgressService extends ChangeNotifier {
         readBibleChapters = [...readBibleChapters, key];
       }
     }
-    await _bumpQuest('read');
-    await _bumpQuest('seasonal');
     final today = _todayKey();
     lastBibleReadDate = today;
     final already = bibleReadingPlan.lastCompletedDay == today;
@@ -2473,7 +2423,6 @@ class ProgressService extends ChangeNotifier {
     }
     bibleBookmarks = [key, ...bibleBookmarks];
     _editList('bookmarks', key, added: true);
-    await _bumpQuest('bookmark');
     await _save();
     notifyListeners();
     return true;
@@ -2616,7 +2565,6 @@ class ProgressService extends ChangeNotifier {
           if (m != id) m,
       ];
     }
-    await _bumpQuest('memory');
     await _save();
     notifyListeners();
   }
@@ -2626,7 +2574,7 @@ class ProgressService extends ChangeNotifier {
   Timer? _notifyTimer;
   bool _disposed = false;
 
-  /// Junta os vários notify de uma ação (_bumpQuest, _save, o do chamador —
+  /// Junta os vários notify de uma ação (_save, o do chamador —
   /// muitas vezes separados por await) num só, no fim da fila de eventos.
   /// Cada notify reconstrói ~50 widgets que escutam o serviço inteiro.
   @override
@@ -3559,32 +3507,6 @@ class ProgressService extends ChangeNotifier {
     _schedulePersist();
   }
 
-  /// Quests de outro dia não valem hoje: o app aberto atravessa a
-  /// meia-noite (e a nuvem pode trazer um dia velho) sem passar por
-  /// [_ensureQuestDay] até a próxima cena.
-  bool get _questDayIsToday => questDay == _todayKey();
-
-  int questProgress(String id) =>
-      _questDayIsToday ? questProgressMap[id] ?? 0 : 0;
-
-  bool isQuestClaimed(String id) =>
-      _questDayIsToday && questClaimed.contains(id);
-
-  int get questsCompletedToday => DailyQuestDefs.all
-      .where((q) => questProgress(q.id) >= q.target || isQuestClaimed(q.id))
-      .length;
-
-  int weeklyQuestProgress(String id) => weeklyProgressMap[id] ?? 0;
-
-  bool isWeeklyQuestClaimed(String id) => weeklyClaimed.contains(id);
-
-  int get weeklyQuestsCompleted => WeeklyQuestDefs.all
-      .where(
-        (q) =>
-            weeklyQuestProgress(q.id) >= q.target || isWeeklyQuestClaimed(q.id),
-      )
-      .length;
-
   int get daysPlayedThisWeek {
     _ensureWeeklyWeek();
     final now = DateTime.now();
@@ -3607,11 +3529,13 @@ class ProgressService extends ChangeNotifier {
     return true;
   }
 
-  /// Baú do Dia: liberado ao completar a missão de hoje ("Um passo"),
-  /// 1 abertura por dia civil. Cosmético — nunca soma passos/XP, então
-  /// não interfere no ranking nem disputa prestígio com o Cofre de medalhas.
-  bool get dailyChestAvailable =>
-      isQuestClaimed('mission') && dailyChestOpenedDay != _todayKey();
+  /// Baú do Dia: liberado pela cena nova de hoje, 1 abertura por dia
+  /// civil. Cosmético — nunca soma passos/XP, então não interfere no
+  /// ranking nem disputa prestígio com o Cofre de medalhas.
+  bool get dailyChestAvailable {
+    final today = _todayKey();
+    return lastMissionCompletedDate == today && dailyChestOpenedDay != today;
+  }
 
   /// Sorteia e revela a recompensa do dia (piso garantido via pity).
   Future<PilgrimChestReward> openDailyChest() async {
@@ -3625,64 +3549,6 @@ class ProgressService extends ChangeNotifier {
     await _save();
     notifyListeners();
     return result.reward;
-  }
-
-  Future<void> _bumpQuest(String id, {int by = 1}) async {
-    _ensureQuestDay();
-    DailyQuest? q;
-    for (final item in DailyQuestDefs.all) {
-      if (item.id == id) q = item;
-    }
-    if (q == null) return;
-    final next = (questProgressMap[id] ?? 0) + by;
-    questProgressMap = {...questProgressMap, id: next.clamp(0, q.target)};
-    // Recompensa automática ao atingir a meta — sem “coletar”.
-    if ((questProgressMap[id] ?? 0) >= q.target && !isQuestClaimed(id)) {
-      questClaimed = [...questClaimed, id];
-      _gainSteps(q.stepsReward);
-    }
-    await _save();
-    notifyListeners();
-  }
-
-  Future<void> _bumpWeekly(String id, {int by = 1, int? absolute}) async {
-    _ensureWeeklyWeek();
-    DailyQuest? q;
-    for (final item in WeeklyQuestDefs.all) {
-      if (item.id == id) q = item;
-    }
-    if (q == null) return;
-    final current = weeklyProgressMap[id] ?? 0;
-    final next = absolute ?? (current + by);
-    weeklyProgressMap = {...weeklyProgressMap, id: next.clamp(0, q.target)};
-    if ((weeklyProgressMap[id] ?? 0) >= q.target && !isWeeklyQuestClaimed(id)) {
-      weeklyClaimed = [...weeklyClaimed, id];
-      _gainSteps(q.stepsReward);
-    }
-    await _save();
-    notifyListeners();
-  }
-
-  /// Concede passos de missões já concluídas sem claim manual.
-  Future<void> _autoClaimCompletedQuests() async {
-    _ensureQuestDay();
-    _ensureWeeklyWeek();
-    var changed = false;
-    for (final q in DailyQuestDefs.all) {
-      if (isQuestClaimed(q.id)) continue;
-      if (questProgress(q.id) < q.target) continue;
-      questClaimed = [...questClaimed, q.id];
-      _gainSteps(q.stepsReward);
-      changed = true;
-    }
-    for (final q in WeeklyQuestDefs.all) {
-      if (isWeeklyQuestClaimed(q.id)) continue;
-      if (weeklyQuestProgress(q.id) < q.target) continue;
-      weeklyClaimed = [...weeklyClaimed, q.id];
-      _gainSteps(q.stepsReward);
-      changed = true;
-    }
-    if (changed) await _save();
   }
 
   /// Fator da meta na última cena concluída (1, 0,5 ou 0,1): a festa avisa
@@ -3786,7 +3652,6 @@ class ProgressService extends ChangeNotifier {
     var ranked = false;
     var paidBefore = false;
     await _batch(() async {
-      _ensureQuestDay();
       if (slug.startsWith(weeklyReviewSlugPrefix)) {
         final week = slug.substring(weeklyReviewSlugPrefix.length);
         if (!weeklyReviewsDone.contains(week)) {
@@ -3890,11 +3755,14 @@ class ProgressService extends ChangeNotifier {
         _gainSteps(awarded);
       }
 
+      // Meta do dia: só cena nova (ou camada nova) conta. Refeita e
+      // revisões (revisar erros, revisão da semana/da Caminhada) seguram a
+      // sequência, mas não enchem a meta.
       if (!alreadyToday) {
         _recordSession();
-        missionsToday = 1;
+        missionsToday = ranked ? 1 : 0;
       } else {
-        missionsToday = missionsToday + 1;
+        if (ranked) missionsToday = missionsToday + 1;
         if (!playDates.contains(today)) {
           playDates = [...playDates, today];
         }
@@ -3902,17 +3770,9 @@ class ProgressService extends ChangeNotifier {
 
       goalJustReached = !wasGoalMet && missionsToday >= settings.dailyGoal;
 
-      // Revisões não avançam quests — evita farm por replay. Camada nova
-      // de uma cena conta como cena nova.
+      // Revisões não contam como cena feita (estatística, baú do dia).
+      // Camada nova de uma cena conta como cena nova.
       if (!isReplay || deeperLayer) {
-        await _bumpQuest('mission');
-        if (total > 0 && correct / total >= 0.8) await _bumpQuest('accuracy');
-        if (total > 0 && correct >= total) await _bumpQuest('perfect');
-
-        await _bumpWeekly('w_missions');
-        await _bumpWeekly('w_days', absolute: daysPlayedThisWeek);
-        if (total > 0 && correct >= total) await _bumpWeekly('w_perfect');
-
         if (total > 0) {
           lifetimeQuestionsCorrect += correct;
           lifetimeQuestionsAnswered += total;
@@ -4168,11 +4028,6 @@ class ProgressService extends ChangeNotifier {
       'streakRepairMissedDate': streakRepairMissedDate,
       'lastComebackShownDate': lastComebackShownDate,
       'comebackBonusPending': comebackBonusPending,
-      'questDay': questDay,
-      'questProgress': questProgressMap,
-      'questClaimed': questClaimed,
-      'weeklyProgress': weeklyProgressMap,
-      'weeklyClaimed': weeklyClaimed,
       'claimedChests': claimedChests,
       'dailyChestOpenedDay': dailyChestOpenedDay,
       'dailyChestPity': dailyChestPity,
@@ -4733,56 +4588,7 @@ class ProgressService extends ChangeNotifier {
       comebackBonusPending =
           data['comebackBonusPending'] as bool? ?? comebackBonusPending;
 
-      // Quests diárias: só mescla se o dia da nuvem for hoje (senão _ensure zera).
       final today = _todayKey();
-      final cloudQuestDay = data['questDay'] as String?;
-      if (cloudQuestDay == today) {
-        if (questDay != today) {
-          questDay = today;
-          questProgressMap = {};
-          questClaimed = [];
-        }
-        if (data.containsKey('questProgress')) {
-          questProgressMap = _mergeIntMapsMax(
-            questProgressMap,
-            _asIntMap(data['questProgress']),
-          );
-        }
-        if (data.containsKey('questClaimed')) {
-          questClaimed = _unionStringLists(
-            questClaimed,
-            _asStringList(data['questClaimed']),
-          );
-        }
-      } else if (questDay != today && cloudQuestDay != null) {
-        questDay = cloudQuestDay;
-        if (data.containsKey('questProgress')) {
-          questProgressMap = _asIntMap(data['questProgress']);
-        }
-        if (data.containsKey('questClaimed')) {
-          questClaimed = _asStringList(data['questClaimed']);
-        }
-      }
-
-      // Quests da semana seguem a semana escolhida acima.
-      if (weekSide == 0) {
-        if (data.containsKey('weeklyProgress')) {
-          weeklyProgressMap = _mergeIntMapsMax(
-            weeklyProgressMap,
-            _asIntMap(data['weeklyProgress']),
-          );
-        }
-        if (data.containsKey('weeklyClaimed')) {
-          weeklyClaimed = _unionStringLists(
-            weeklyClaimed,
-            _asStringList(data['weeklyClaimed']),
-          );
-        }
-      } else if (weekSide > 0) {
-        weeklyProgressMap = _asIntMap(data['weeklyProgress']);
-        weeklyClaimed = _asStringList(data['weeklyClaimed']);
-      }
-
       if (data.containsKey('claimedChests')) {
         claimedChests = _unionStringLists(
           claimedChests,
@@ -5402,7 +5208,6 @@ class ProgressService extends ChangeNotifier {
 
     _dropOrphanedWalkStats();
     _ensureMissionsDay();
-    _ensureQuestDay();
     _ensureWeeklyWeek();
     _ensureMonthlyMonth();
     // Repara gelo preso (false sem semana), cobre ontem se couber, persiste.
@@ -5415,7 +5220,6 @@ class ProgressService extends ChangeNotifier {
     }
     final repairBefore = streakRepairAvailable;
     _ensureStreakRepairMonth();
-    await _autoClaimCompletedQuests();
     // Fixa a tradução na hora, sem o texto (~4 MB): carregar no boot
     // disputava CPU com o catálogo e segurava a Home. Quem lê aguarda
     // books(); a aba Bíblia aquece depois que a Home pinta.
@@ -5437,7 +5241,6 @@ class ProgressService extends ChangeNotifier {
     if (!_loaded) return;
     final before = (
       missionsToday,
-      questDay,
       weeklyWeek,
       monthlyMonth,
       streakFreezeAvailable,
@@ -5445,7 +5248,6 @@ class ProgressService extends ChangeNotifier {
       streakRepairAvailable,
     );
     _ensureMissionsDay();
-    _ensureQuestDay();
     _ensureWeeklyWeek();
     _ensureMonthlyMonth();
     _ensureStreakFreezeWeek();
@@ -5456,7 +5258,6 @@ class ProgressService extends ChangeNotifier {
     _ensureStreakRepairMonth();
     final after = (
       missionsToday,
-      questDay,
       weeklyWeek,
       monthlyMonth,
       streakFreezeAvailable,
@@ -5499,10 +5300,6 @@ class ProgressService extends ChangeNotifier {
       await prefs.setBool(_keyAnanHelpFound, true);
     }());
   }
-
-  /// Ainda há quest semanal aberta (não reclamada).
-  bool get hasOpenWeeklyQuests =>
-      WeeklyQuestDefs.all.any((q) => !isWeeklyQuestClaimed(q.id));
 
   Future<void> setSyncedCompanionCodes(List<String> codes) async {
     companionCodes = List<String>.from(codes);
@@ -5647,10 +5444,6 @@ class ProgressService extends ChangeNotifier {
     lastFornalhaDay = null;
     bibleBeforeMission = false;
     fornalhaMedal = false;
-    questProgressMap = {};
-    questClaimed = [];
-    weeklyProgressMap = {};
-    weeklyClaimed = [];
     claimedChests = [];
     dailyChestOpenedDay = null;
     dailyChestPity = 0;

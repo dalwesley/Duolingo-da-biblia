@@ -23,7 +23,7 @@
 /**
  * Trava contra o impossível: acima disto no mesmo dia é app adulterado (em
  * nov/2026 o máximo real foi ~12). Não é teto de jogo: a constância tem a
- * coroa do Fiel; o pódio mede o quanto a pessoa caminhou.
+ * coroa do Constante; o pódio mede o quanto a pessoa caminhou.
  */
 const DAILY_SCENE_CAP = 40;
 
@@ -239,7 +239,7 @@ function mainModeOf(modeScenes) {
 /**
  * Passos e dias de [month]: todas as cenas aceitas somam, até a trava de
  * [DAILY_SCENE_CAP] por dia (por ordem de chegada). Os passos saem também por modo
- * (pódio por modo). Dias = dias com cena, juntando o registro e
+ * (pódio por modo). Dias = dias com cena ou Fornalha, juntando o registro e
  * `missionCompletedOn` (builds antigos não gravam o registro).
  */
 function monthTotals(record, completedOn, month) {
@@ -269,11 +269,13 @@ function monthTotals(record, completedOn, month) {
   }
   const mainMode = mainModeOf(modeScenes);
   // Fornalha: soma no total e no pódio da pessoa (o modo principal). Não é
-  // cena e não conta dia para o Fiel (só dias com cena).
+  // cena, mas conta dia para o Constante (decisão 2026-12-17: dias com cena
+  // ou Fornalha; leitura da Bíblia fica para o Guardião).
   for (const e of fornalha) {
     const s = e.s || 0;
     steps += s;
     if (mainMode) modeSteps[mainMode] = (modeSteps[mainMode] || 0) + s;
+    days.add(e.d);
   }
   if (completedOn && typeof completedOn === 'object') {
     for (const day of Object.values(completedOn)) {

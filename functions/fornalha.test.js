@@ -226,7 +226,8 @@ test('ensureDays writes today and tomorrow once, then submit grades once', async
   assert.equal(player.steps, 20);
   assert.equal(db.docs.get('users/u1/server/sceneSteps').scenes['fornalha:2026-12-02'].s, 20);
   const row = db.docs.get('caravanScenes/2026-12/walkers/u1');
-  assert.deepEqual([row.scenes, row.steps, row.days], [0, 20, 0]);
+  // Dia de Fornalha conta para o Constante (2026-12-17).
+  assert.deepEqual([row.scenes, row.steps, row.days], [0, 20, 1]);
 
   // Segunda entrega: devolve a primeira, não regrava.
   const all = {};

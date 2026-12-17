@@ -66,8 +66,24 @@ void main() {
   });
 
   test('goal scales with last month and reveals by milestones', () {
-    expect(LeagueService.monthSceneGoal(0), 60);
-    expect(LeagueService.monthSceneGoal(23), 280);
+    // Até 12/2026: pessoas do mês passado × 12.
+    int old(int walkers) => LeagueService.monthSceneGoal(
+      month: '2026-12',
+      lastMonthWalkers: walkers,
+      lastMonthScenes: 9999,
+    );
+    expect(old(0), 60);
+    expect(old(23), 280);
+    // De 01/2027: cenas do mês passado + 10%, em dezenas, mínimo 60.
+    int next(int scenes) => LeagueService.monthSceneGoal(
+      month: '2027-01',
+      lastMonthWalkers: 999,
+      lastMonthScenes: scenes,
+    );
+    expect(next(480), 530);
+    expect(next(500), 550);
+    expect(next(10), 60);
+    expect(next(0), 60);
     expect(LeagueService.goalReveal(scenes: 10, goal: 100), 0);
     expect(LeagueService.goalReveal(scenes: 30, goal: 100), 0.25);
     expect(LeagueService.goalReveal(scenes: 60, goal: 100), 0.5);

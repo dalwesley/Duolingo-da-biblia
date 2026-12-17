@@ -344,6 +344,19 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Fechamento do mês (functions/month_close.js): pódio e títulos,
+    // gravados uma vez pelo servidor. Todos leem; ninguém grava.
+    match /caravanMonths/{month} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+
+    // Títulos de cada um (perfil): só o servidor grava.
+    match /caravanTitles/{uid} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+
     // Fornalha do dia (functions/fornalha.js): o servidor grava o dia e
     // corrige a entrega (fornalhaSubmit). O app só lê.
     match /fornalha/{day} {

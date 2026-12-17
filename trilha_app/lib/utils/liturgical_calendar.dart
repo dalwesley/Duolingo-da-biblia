@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/l10n_global.dart';
-import '../models/daily_quest.dart';
 import '../theme/app_colors.dart';
 
 /// Estação do calendário cristão ocidental (aproximação gregoriana).
@@ -161,17 +160,4 @@ class LiturgicalCalendar {
     LiturgicalSeason.pentecost => AppColors.coral,
     LiturgicalSeason.ordinary => AppColors.cedar,
   };
-
-  /// Missão extra nos tempos fortes (não no tempo comum).
-  static DailyQuest? seasonalQuestToday([DateTime? date]) {
-    final m = momentFor(date);
-    if (m.season == LiturgicalSeason.ordinary) return null;
-    return DailyQuest(
-      id: 'seasonal',
-      title: L10n.current.liturgyQuestTitle(m.title),
-      subtitle: L10n.current.liturgyQuestSubtitle(m.focusRef),
-      target: 1,
-      stepsReward: 35,
-    );
-  }
 }

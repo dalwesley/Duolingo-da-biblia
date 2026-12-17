@@ -43,6 +43,7 @@ import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
 import '../utils/content_filter.dart';
+import '../widgets/month_close_card.dart';
 import '../widgets/juntos_stage.dart';
 import '../widgets/profile_section.dart';
 import '../widgets/act_feel.dart';
@@ -166,7 +167,7 @@ class _LeagueScreenState extends State<LeagueScreen>
   _window;
 
   /// Meta coletiva do mês: cenas somadas e quem caminhou no mês passado.
-  ({int scenes, int lastMonthWalkers})? _goal;
+  ({int scenes, int goal})? _goal;
 
   static LeagueEntry _entryOf(CloudPlayer p) => LeagueEntry(
     uid: p.uid,
@@ -300,7 +301,7 @@ class _LeagueScreenState extends State<LeagueScreen>
         return false;
       }
       final done = math.max(goal.scenes, mine);
-      if (done < LeagueService.monthSceneGoal(goal.lastMonthWalkers)) {
+      if (done < goal.goal) {
         await prefs.setString(_keyCaravanMissed, prev);
         return false;
       }
@@ -550,7 +551,7 @@ class _LeagueScreenState extends State<LeagueScreen>
         backend.fetchCaravanGoal(),
       ]).timeout(const Duration(seconds: 12));
       final window = loaded[0] as CaravanWindow?;
-      final goal = loaded[1] as ({int scenes, int lastMonthWalkers})?;
+      final goal = loaded[1] as ({int scenes, int goal})?;
       if (window == null) throw Exception('Trecho da Caravana vazio');
 
       if (!mounted) return;
@@ -880,6 +881,8 @@ class _LeagueScreenState extends State<LeagueScreen>
     // A caminhada da estação (Advento) vive na Home, não aqui: a Caravana
     // fica com a etapa do mês e o ranking.
     final children = <Widget>[
+      // Mês que fechou (dia 2 a 15): pódio e títulos, antes de tudo.
+      if (!GuestGate.isGuest(context)) const MonthCloseCard(),
       // A etapa do mês abre a Caravana; o cabeçalho do ranking vem logo
       // depois, colado na lista.
       if (_goal case final goal? when !GuestGate.isGuest(context)) ...[
@@ -887,7 +890,7 @@ class _LeagueScreenState extends State<LeagueScreen>
           1,
           CaravanGoalCard(
             scenes: goal.scenes,
-            goal: LeagueService.monthSceneGoal(goal.lastMonthWalkers),
+            goal: goal.goal,
             myScenes: progress.currentMonthScenes,
           ),
         ),

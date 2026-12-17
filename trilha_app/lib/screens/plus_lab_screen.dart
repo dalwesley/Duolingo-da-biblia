@@ -49,6 +49,9 @@ import 'support_screen.dart';
 import 'weekly_review_screen.dart';
 import 'year_review_screen.dart';
 import '../data/year_review.dart';
+import '../services/backend_service.dart';
+import '../services/month_close_service.dart';
+import 'month_close_screen.dart';
 
 /// Laboratório do Peregrino+ — só em build de desenvolvimento ([kDebugMode]).
 ///
@@ -741,6 +744,40 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                           _toast('Convite de avaliação zerado');
                         }),
                       ]),
+                      section('Fechamento do mês', [
+                        line(
+                          'Exemplo com você no pódio e em dois títulos. '
+                          'O de verdade sai do servidor no dia 2 às 00:05.',
+                        ),
+                        button(
+                          'Abrir fechamento de exemplo',
+                          () => openMonthClose(
+                            context,
+                            _sampleMonthClose(
+                              context.read<BackendService>().uid ?? '',
+                            ),
+                          ),
+                        ),
+                        button(
+                          'Abrir fechamento por modo (janeiro em diante)',
+                          () => openMonthClose(
+                            context,
+                            _sampleMonthClose(
+                              context.read<BackendService>().uid ?? '',
+                              byMode: true,
+                            ),
+                          ),
+                        ),
+                        button(
+                          'Abrir folha do fechamento (exemplo)',
+                          () => showMonthCloseSheet(
+                            context,
+                            _sampleMonthClose(
+                              context.read<BackendService>().uid ?? '',
+                            ),
+                          ),
+                        ),
+                      ]),
                       section('Postais', [
                         line(
                           'Abre a retrospectiva do ano corrente agora, '
@@ -967,4 +1004,68 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
       ),
     );
   }
+}
+
+/// Fechamento de exemplo para o Laboratório: você no pódio, Constante e
+/// Companheiro; os outros nomes são inventados. [byMode] monta o pódio de
+/// janeiro em diante: um por modo, com empate no 3º lugar de Compreensão.
+MonthClose _sampleMonthClose(String me, {bool byMode = false}) {
+  final now = DateTime.now();
+  final month = LeagueService.previousMonthKey(LeagueService.monthKey(now));
+  return MonthClose.fromMap(month, {
+    'walkers': 17,
+    'podium': byMode
+        ? {
+            'semente': [
+              {'uid': 'x5', 'name': 'Lúcia', 'steps': 2140, 'place': 1},
+              {'uid': 'x6', 'name': 'Paulo', 'steps': 1310, 'place': 2},
+            ],
+            'caminhada': [
+              {'uid': me, 'name': 'Você', 'steps': 6020, 'place': 1},
+              {'uid': 'x2', 'name': 'André', 'steps': 4744, 'place': 2},
+              {'uid': 'x7', 'name': 'Sara', 'steps': 3100, 'place': 3},
+              {'uid': 'x8', 'name': 'Tiago', 'steps': 3100, 'place': 3},
+            ],
+            'profundezas': [
+              {'uid': 'x1', 'name': 'Renata', 'steps': 12874, 'place': 1},
+            ],
+          }
+        : {
+            'all': [
+              {'uid': 'x1', 'name': 'Renata', 'steps': 12874, 'place': 1},
+              {'uid': me, 'name': 'Você', 'steps': 8283, 'place': 2},
+              {'uid': 'x2', 'name': 'André', 'steps': 4744, 'place': 3},
+            ],
+          },
+    'titles': {
+      'constante': {
+        'value': 15,
+        'winners': [
+          {'uid': me, 'name': 'Você'},
+          {'uid': 'x2', 'name': 'André'},
+        ],
+      },
+      'guardiao': {
+        'value': 72,
+        'winners': [
+          {'uid': 'x3', 'name': 'Débora', 'book': 'gn'},
+        ],
+      },
+      'companheiro': {
+        'value': 10,
+        'pairs': [
+          [
+            {'uid': me, 'name': 'Você'},
+            {'uid': 'x4', 'name': 'Fábio'},
+          ],
+        ],
+      },
+      'desafiante': {
+        'value': 3,
+        'winners': [
+          {'uid': 'x4', 'name': 'Fábio'},
+        ],
+      },
+    },
+  });
 }

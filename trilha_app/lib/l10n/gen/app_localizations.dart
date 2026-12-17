@@ -7042,12 +7042,6 @@ abstract class AppLocalizations {
   /// **'Escolha um plano no seu ritmo'**
   String get homePlanPick;
 
-  /// No description provided for @homeQuestsExtraCaption.
-  ///
-  /// In pt, this message translates to:
-  /// **'Passos extras'**
-  String get homeQuestsExtraCaption;
-
   /// No description provided for @homeReviewMistakesCaption.
   ///
   /// In pt, this message translates to:
@@ -9933,18 +9927,6 @@ abstract class AppLocalizations {
   /// **'O Espírito é derramado'**
   String get liturgyPentecostSubtitle;
 
-  /// No description provided for @liturgyQuestSubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Leia um capítulo — foco: {ref}'**
-  String liturgyQuestSubtitle(String ref);
-
-  /// Seasonal daily quest title, e.g. 'Tempo de Advento'
-  ///
-  /// In pt, this message translates to:
-  /// **'Tempo de {season}'**
-  String liturgyQuestTitle(String season);
-
   /// No description provided for @loginAppleError.
   ///
   /// In pt, this message translates to:
@@ -10977,6 +10959,12 @@ abstract class AppLocalizations {
   /// **'Carta'**
   String get memoryCard;
 
+  /// No description provided for @memoryDoneOncePerDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Os passos do Memorizar contam no primeiro baralho do dia.'**
+  String get memoryDoneOncePerDay;
+
   /// No description provided for @memoryDoneSummary.
   ///
   /// In pt, this message translates to:
@@ -10988,6 +10976,24 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sessão concluída'**
   String get memoryDoneTitle;
+
+  /// No description provided for @memoryEntryDoneToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Feito hoje'**
+  String get memoryEntryDoneToday;
+
+  /// No description provided for @memoryEntryReward.
+  ///
+  /// In pt, this message translates to:
+  /// **'até +{steps}'**
+  String memoryEntryReward(int steps);
+
+  /// No description provided for @memoryEntrySubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Versículos para guardar no coração'**
+  String get memoryEntrySubtitle;
 
   /// No description provided for @memoryKnown.
   ///
@@ -11545,6 +11551,186 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Peregrino'**
   String get moderationUnknownName;
+
+  /// No description provided for @monthCloseAnanEnd.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um mês novo começou. A Caravana segue, e você com ela.'**
+  String get monthCloseAnanEnd;
+
+  /// No description provided for @monthCloseCardCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver'**
+  String get monthCloseCardCta;
+
+  /// No description provided for @monthCloseCompanheiro.
+  ///
+  /// In pt, this message translates to:
+  /// **'Companheiros do mês'**
+  String get monthCloseCompanheiro;
+
+  /// No description provided for @monthCloseCompanheiroLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia caminhando juntos} other{{count} dias caminhando juntos}}'**
+  String monthCloseCompanheiroLine(int count);
+
+  /// No description provided for @monthCloseConstanteLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia com cena ou Fornalha} other{{count} dias com cena ou Fornalha}}'**
+  String monthCloseConstanteLine(int count);
+
+  /// No description provided for @monthCloseDesafianteLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 desafio concluído} other{{count} desafios concluídos}}'**
+  String monthCloseDesafianteLine(int count);
+
+  /// No description provided for @monthCloseEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Caravana'**
+  String get monthCloseEyebrow;
+
+  /// No description provided for @monthCloseGuardiao.
+  ///
+  /// In pt, this message translates to:
+  /// **'Guardião de {book}'**
+  String monthCloseGuardiao(String book);
+
+  /// No description provided for @monthCloseGuardiaoLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 capítulo lido} other{{count} capítulos lidos}}'**
+  String monthCloseGuardiaoLine(int count);
+
+  /// No description provided for @monthCloseGuardiaoPlain.
+  ///
+  /// In pt, this message translates to:
+  /// **'Guardião da Palavra'**
+  String get monthCloseGuardiaoPlain;
+
+  /// No description provided for @monthClosePodium.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pódio'**
+  String get monthClosePodium;
+
+  /// No description provided for @monthClosePodiumMode.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pódio · {mode}'**
+  String monthClosePodiumMode(String mode);
+
+  /// No description provided for @monthCloseShareText.
+  ///
+  /// In pt, this message translates to:
+  /// **'A Caravana de {month} no STWAY. {url}'**
+  String monthCloseShareText(String month, String url);
+
+  /// No description provided for @monthCloseSheetBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Veja quem ficou no pódio e quem levou Constante, Guardião, Companheiros e Desafiante.'**
+  String get monthCloseSheetBody;
+
+  /// No description provided for @monthCloseSheetBodyWon.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você levou: {titles}.'**
+  String monthCloseSheetBodyWon(String titles);
+
+  /// No description provided for @monthCloseSheetCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver o fechamento'**
+  String get monthCloseSheetCta;
+
+  /// No description provided for @monthCloseSheetTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'A Caravana de {month} fechou'**
+  String monthCloseSheetTitle(String month);
+
+  /// No description provided for @monthCloseSteps.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 passo} other{{count} passos}}'**
+  String monthCloseSteps(int count);
+
+  /// No description provided for @monthCloseTie.
+  ///
+  /// In pt, this message translates to:
+  /// **'Empate: todos levam'**
+  String get monthCloseTie;
+
+  /// No description provided for @monthCloseTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'{month} fechou'**
+  String monthCloseTitle(String month);
+
+  /// No description provided for @monthCloseUnnamed.
+  ///
+  /// In pt, this message translates to:
+  /// **'Peregrino'**
+  String get monthCloseUnnamed;
+
+  /// No description provided for @monthCloseWalkers.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 pessoa caminhou na Caravana} other{{count} pessoas caminharam juntas}}'**
+  String monthCloseWalkers(int count);
+
+  /// No description provided for @monthCloseYouDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Você caminhou 1 dia} other{Você caminhou {count} dias}}'**
+  String monthCloseYouDays(int count);
+
+  /// No description provided for @monthCloseYouEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu mês'**
+  String get monthCloseYouEyebrow;
+
+  /// No description provided for @monthCloseYouWon.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você levou'**
+  String get monthCloseYouWon;
+
+  /// No description provided for @monthTitleCompanheiro.
+  ///
+  /// In pt, this message translates to:
+  /// **'Companheiro'**
+  String get monthTitleCompanheiro;
+
+  /// No description provided for @monthTitleConstante.
+  ///
+  /// In pt, this message translates to:
+  /// **'Constante'**
+  String get monthTitleConstante;
+
+  /// No description provided for @monthTitleDesafiante.
+  ///
+  /// In pt, this message translates to:
+  /// **'Desafiante'**
+  String get monthTitleDesafiante;
+
+  /// No description provided for @monthTitleGuardiao.
+  ///
+  /// In pt, this message translates to:
+  /// **'Guardião'**
+  String get monthTitleGuardiao;
+
+  /// No description provided for @monthTitlePodium.
+  ///
+  /// In pt, this message translates to:
+  /// **'{place}º lugar no pódio'**
+  String monthTitlePodium(int place);
 
   /// No description provided for @morphAbsolute.
   ///
@@ -12866,12 +13052,6 @@ abstract class AppLocalizations {
   /// **'O cordão com {name} arrebentou ontem. Hoje dá para reatar'**
   String notifCordRepairTitle(String name);
 
-  /// No description provided for @notifDailyTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Do dia'**
-  String get notifDailyTitle;
-
   /// No description provided for @notifFavoritesBody.
   ///
   /// In pt, this message translates to:
@@ -12974,12 +13154,6 @@ abstract class AppLocalizations {
   /// **'Hora de praticar'**
   String get notifPracticeTitle;
 
-  /// No description provided for @notifQuestsLeftBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{Sobrou 1 tarefa. Mais uma e o dia fecha.} other{Ainda faltam {count} tarefas do dia.}}'**
-  String notifQuestsLeftBody(int count);
-
   /// No description provided for @notifQuietBody.
   ///
   /// In pt, this message translates to:
@@ -13052,12 +13226,6 @@ abstract class AppLocalizations {
   /// **'{title} começou'**
   String notifWalkStartsTitle(String title);
 
-  /// No description provided for @notifWeeklyLeftBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{Falta 1 passo semanal. Feche o ciclo com calma.} other{Ainda faltam {count} passos semanais. A semana ainda é sua.}}'**
-  String notifWeeklyLeftBody(int count);
-
   /// No description provided for @notifWeeklyReviewBody.
   ///
   /// In pt, this message translates to:
@@ -13069,12 +13237,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sua revisão da semana está pronta'**
   String get notifWeeklyReviewTitle;
-
-  /// No description provided for @notifWeeklyStepsTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Passos da semana'**
-  String get notifWeeklyStepsTitle;
 
   /// No description provided for @nudgeAlreadySubtitle.
   ///
@@ -17354,12 +17516,6 @@ abstract class AppLocalizations {
   /// **'Semana, sequência e marcos, de Semente a Fruto'**
   String get profileSectionPresenceHint;
 
-  /// No description provided for @profileSectionQuestsHint.
-  ///
-  /// In pt, this message translates to:
-  /// **'Tarefas da semana em andamento'**
-  String get profileSectionQuestsHint;
-
   /// No description provided for @profileSectionRanking.
   ///
   /// In pt, this message translates to:
@@ -17479,6 +17635,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Perfil'**
   String get profileTitle;
+
+  /// No description provided for @profileTitlesHeading.
+  ///
+  /// In pt, this message translates to:
+  /// **'Títulos da Caravana'**
+  String get profileTitlesHeading;
 
   /// No description provided for @profileTodayLower.
   ///
@@ -17996,36 +18158,6 @@ abstract class AppLocalizations {
   /// **'A Promessa'**
   String get promiseTrailTrailTitle;
 
-  /// No description provided for @questAccuracySubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Termine uma cena com 80% de acertos'**
-  String get questAccuracySubtitle;
-
-  /// No description provided for @questAccuracyTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Olho firme'**
-  String get questAccuracyTitle;
-
-  /// No description provided for @questCountOf.
-  ///
-  /// In pt, this message translates to:
-  /// **'{done} de {total}'**
-  String questCountOf(int done, int total);
-
-  /// No description provided for @questDailySubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Passos extras além da cena.'**
-  String get questDailySubtitle;
-
-  /// No description provided for @questDailyTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Tarefas do dia'**
-  String get questDailyTitle;
-
   /// No description provided for @questDone.
   ///
   /// In pt, this message translates to:
@@ -18085,78 +18217,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Quase lá'**
   String get questMilestone75Title;
-
-  /// No description provided for @questMissionSubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Complete uma cena'**
-  String get questMissionSubtitle;
-
-  /// No description provided for @questMissionTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Uma cena'**
-  String get questMissionTitle;
-
-  /// No description provided for @questProgressLine.
-  ///
-  /// In pt, this message translates to:
-  /// **'{value} de {target} · {subtitle}'**
-  String questProgressLine(int value, int target, String subtitle);
-
-  /// No description provided for @questReadSubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Leia um capítulo'**
-  String get questReadSubtitle;
-
-  /// No description provided for @questReadTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Na Palavra'**
-  String get questReadTitle;
-
-  /// No description provided for @questWeeklyDaysSubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Caminhe em 4 dias diferentes'**
-  String get questWeeklyDaysSubtitle;
-
-  /// No description provided for @questWeeklyDaysTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Quatro dias'**
-  String get questWeeklyDaysTitle;
-
-  /// No description provided for @questWeeklyPerfectSubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Duas cenas com 100% de acertos na semana'**
-  String get questWeeklyPerfectSubtitle;
-
-  /// No description provided for @questWeeklyPerfectTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Duas sem erro'**
-  String get questWeeklyPerfectTitle;
-
-  /// No description provided for @questWeeklyScenesSubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Complete 5 cenas nesta semana'**
-  String get questWeeklyScenesSubtitle;
-
-  /// No description provided for @questWeeklyScenesTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Cinco cenas'**
-  String get questWeeklyScenesTitle;
-
-  /// No description provided for @questWeeklyTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Tarefas da semana'**
-  String get questWeeklyTitle;
 
   /// No description provided for @realmAntigoTestamento.
   ///

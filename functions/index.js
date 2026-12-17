@@ -1188,6 +1188,56 @@ exports.onProgressScenes = functions.firestore
     );
   });
 
+// ---- Caravana: fechamento do mês (ver month_close.js) -------------------------
+
+const monthClose = require('./month_close');
+
+/**
+ * Dia 2 às 00:05 (Brasília): fecha o mês anterior (pódio + títulos) e avisa
+ * só quem ganhou algo. Já fechado não muda (congelado).
+ */
+exports.settleCaravanMonth = functions
+  .runWith({ timeoutSeconds: 540, memory: '1GB' })
+  .pubsub.schedule('5 0 2 * *')
+  .timeZone('America/Sao_Paulo')
+  .onRun(async () => {
+    const db = getFirestore();
+    const month = monthClose.monthToSettle(Date.now());
+    const res = await monthClose.settleMonth(db, FieldValue, month);
+    if (res.skipped) {
+      logger.info('caravana: mês já fechado', { month });
+      return;
+    }
+    const { close, inputs } = res;
+    logger.info('caravana: mês fechado', {
+      month,
+      walkers: close.walkers,
+      winners: close.winnerIds.length,
+      titles: Object.keys(close.titles),
+    });
+    for (const [uid, awards] of monthClose.awardsByUid(close)) {
+      const person = inputs.people.get(uid);
+      if (!person || !person.notifications) continue;
+      const token = await fcmTokenOf(db, uid);
+      if (!token || typeof token !== 'string') continue;
+      const { title, body } = monthClose.winnerCopy(month, awards, cornerPush.langOf({ settings: { language: person.lang } }));
+      try {
+        await getMessaging().send({
+          token,
+          notification: { title, body },
+          data: { action: 'home', type: 'caravana-mes', month },
+          android: {
+            priority: 'high',
+            notification: { channelId: 'trilha_habits', sound: 'default' },
+          },
+          apns: { payload: { aps: { sound: 'default' } } },
+        });
+      } catch (err) {
+        logger.warn('caravana: falha no push do mês', { uid, error: err.message });
+      }
+    }
+  });
+
 // ---- Fornalha: perguntas do dia (3; 7 no domingo), iguais para todos (ver fornalha.js) -----
 
 const fornalha = require('./fornalha');

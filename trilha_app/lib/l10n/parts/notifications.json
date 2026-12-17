@@ -19,11 +19,6 @@
     "en": "Your scene is waiting",
     "es": "Tu escena te espera"
   },
-  "notifWeeklyStepsTitle": {
-    "pt": "Passos da semana",
-    "en": "Weekly steps",
-    "es": "Pasos de la semana"
-  },
   "notifContinueTitle": {
     "pt": "Continue de onde parou",
     "en": "Continue where you left off",
@@ -49,19 +44,6 @@
     "es": "{left, plural, =1{Falta 1 escena} other{Faltan {left} escenas}} para cerrar la meta de hoy.",
     "placeholders": {
       "left": "int"
-    }
-  },
-  "notifDailyTitle": {
-    "pt": "Do dia",
-    "en": "For today",
-    "es": "Del día"
-  },
-  "notifQuestsLeftBody": {
-    "pt": "{count, plural, =1{Sobrou 1 tarefa. Mais uma e o dia fecha.} other{Ainda faltam {count} tarefas do dia.}}",
-    "en": "{count, plural, =1{1 task left. One more and the day is done.} other{{count} daily tasks still left.}}",
-    "es": "{count, plural, =1{Queda 1 tarea. Una más y el día cierra.} other{Aún faltan {count} tareas del día.}}",
-    "placeholders": {
-      "count": "int"
     }
   },
   "notifPracticeTitle": {
@@ -94,14 +76,6 @@
     "pt": "{count, plural, =1{Você guardou um versículo. Que tal revisá-lo agora?} other{Você tem {count} favoritos. Releia um e treine a memória.}}",
     "en": "{count, plural, =1{You saved a verse. Want to review it now?} other{You have {count} favorites. Reread one and train your memory.}}",
     "es": "{count, plural, =1{Guardaste un versículo. ¿Qué tal revisarlo ahora?} other{Tienes {count} favoritos. Relee uno y entrena la memoria.}}",
-    "placeholders": {
-      "count": "int"
-    }
-  },
-  "notifWeeklyLeftBody": {
-    "pt": "{count, plural, =1{Falta 1 passo semanal. Feche o ciclo com calma.} other{Ainda faltam {count} passos semanais. A semana ainda é sua.}}",
-    "en": "{count, plural, =1{1 weekly step left. Close the cycle calmly.} other{{count} weekly steps still left. The week is still yours.}}",
-    "es": "{count, plural, =1{Falta 1 paso semanal. Cierra el ciclo con calma.} other{Aún faltan {count} pasos semanales. La semana todavía es tuya.}}",
     "placeholders": {
       "count": "int"
     }

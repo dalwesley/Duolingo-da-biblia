@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../models/daily_quest.dart';
+import '../models/trail_milestone.dart';
 import '../services/progress_service.dart';
 import '../services/sound_service.dart';
 import '../theme/app_theme.dart';
@@ -8,7 +8,6 @@ import '../utils/appearance.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
-import 'relic_panel.dart';
 import 'cloud_mascot.dart';
 import 'ui_primitives.dart';
 import '../l10n/app_language.dart';
@@ -213,144 +212,6 @@ class _ChestOpenSheet extends StatelessWidget {
           ),
         ],
       ),
-    );
-  }
-}
-
-/// Missões da semana sem moldura: dentro de "Esta semana" no Perfil.
-class WeeklyQuestsList extends StatelessWidget {
-  /// false quando o quadro já tem título e contagem no cabeçalho.
-  final bool showHeader;
-
-  const WeeklyQuestsList({super.key, this.showHeader = true});
-
-  @override
-  Widget build(BuildContext context) {
-    final progress = context.watch<ProgressService>();
-    final a = Appearance.of(context);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        if (showHeader) ...[
-          Row(
-            children: [
-              Expanded(child: SectionLabel(context.l10n.questWeeklyTitle)),
-              Text(
-                context.l10n.questCountOf(
-                  progress.weeklyQuestsCompleted,
-                  WeeklyQuestDefs.all.length,
-                ),
-                style: AppTypography.label(
-                  size: 10,
-                  letterSpacing: 1.1,
-                  color: a.textFaint,
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: AppSpace.md),
-        ],
-        for (var i = 0; i < WeeklyQuestDefs.all.length; i++) ...[
-          if (i > 0) const SizedBox(height: AppSpace.md),
-          WeeklyQuestRow(
-            quest: WeeklyQuestDefs.all[i],
-            value: progress.weeklyQuestProgress(WeeklyQuestDefs.all[i].id),
-            claimed: progress.isWeeklyQuestClaimed(WeeklyQuestDefs.all[i].id),
-          ),
-        ],
-      ],
-    );
-  }
-}
-
-class WeeklyQuestRow extends StatelessWidget {
-  final DailyQuest quest;
-  final int value;
-  final bool claimed;
-
-  const WeeklyQuestRow({
-    super.key,
-    required this.quest,
-    required this.value,
-    required this.claimed,
-  });
-
-  static const _rewardSlot = 56.0;
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final done = claimed || value >= quest.target;
-    final pct = (value / quest.target).clamp(0.0, 1.0);
-    // Em curso: cenas no tom de Explorar (onde as cenas moram), dias e
-    // acertos na vida (azul). Concluída vira ouro, como a recompensa.
-    final tone = done
-        ? AppRoles.reward
-        : quest.id == 'w_missions'
-        ? AppRoles.navTrails
-        : AppRoles.presence;
-    final bar = tone;
-
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.center,
-      children: [
-        CinematicIcon(
-          glyph: CinematicGlyphResolver.forQuest(quest.id),
-          accent: tone,
-          size: AppMetrics.leadingIcon,
-        ),
-        const SizedBox(width: 12),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                quest.title,
-                style:
-                    AppTypography.title(
-                      size: 14,
-                      color: claimed ? a.textFaint : a.text,
-                    ).copyWith(
-                      decoration: claimed ? TextDecoration.lineThrough : null,
-                    ),
-              ),
-              const SizedBox(height: 2),
-              Text(
-                context.l10n.questProgressLine(
-                  value.clamp(0, quest.target),
-                  quest.target,
-                  quest.subtitle,
-                ),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: AppTypography.body(size: 12, color: a.textFaint),
-              ),
-              const SizedBox(height: 8),
-              RelicProgress(value: pct, accent: bar),
-            ],
-          ),
-        ),
-        const SizedBox(width: 10),
-        SizedBox(
-          width: _rewardSlot,
-          child: Align(
-            alignment: Alignment.centerRight,
-            child: done
-                ? Text(
-                    context.l10n.questDoneLower,
-                    style: AppTypography.label(
-                      size: 10,
-                      letterSpacing: 1.2,
-                      color: AppRoles.reward,
-                    ),
-                  )
-                : FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: StepsReward(steps: quest.stepsReward, solid: false),
-                  ),
-          ),
-        ),
-      ],
     );
   }
 }

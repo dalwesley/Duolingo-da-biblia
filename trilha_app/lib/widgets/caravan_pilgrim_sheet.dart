@@ -30,6 +30,7 @@ import 'room_pilot_cards.dart' show GroupSealsCard;
 import 'cloud_mascot.dart';
 import 'ui_primitives.dart';
 import 'user_moderation_sheet.dart';
+import 'caravan_titles_card.dart';
 
 /// Vitrine social — só para outros peregrinos da caravana.
 /// [rank] 0 = fora do ranking (ex.: aberto da Caminhada sazonal).
@@ -311,8 +312,6 @@ class _VisitorProfileMirror extends StatelessWidget {
         (profile.bibleChaptersRead > 0 ||
             extras.bookmarkCount > 0 ||
             extras.noteCount > 0);
-    final showQuests =
-        _listed(CaravanProfileSection.quests) && extras.questsThisWeek;
     final showGroupSeals =
         _listed(CaravanProfileSection.groupSeals) && extras.groupSealCount > 0;
     final identityVisible =
@@ -466,15 +465,8 @@ class _VisitorProfileMirror extends StatelessWidget {
                 )
               : null,
         ),
-        // Mesma ordem do perfil próprio: tarefas e selos de grupo logo
-        // depois do topo.
-        if (showQuests) ...[
-          const SizedBox(height: AppSpace.section),
-          _veil(
-            CaravanProfileSection.quests,
-            PilgrimQuestsCard(extras: extras),
-          ),
-        ],
+        // Mesma ordem do perfil próprio: selos de grupo logo depois do topo.
+        if (profile.uid case final uid?) CaravanTitlesCard(uid: uid),
         if (showGroupSeals) ...[
           const SizedBox(height: AppSpace.section),
           _veil(

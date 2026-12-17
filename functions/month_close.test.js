@@ -1,0 +1,180 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const M = require('./month_close');
+
+function person(name, { record = {}, completedOn = {}, readOn = {}, bibleHidden = false } = {}) {
+  return { name, record, completedOn, readOn, bibleHidden };
+}
+
+test('monthToSettle closes the previous month in Brasília time', () => {
+  // 2027-01-02 00:05 BRT = 03:05 UTC
+  assert.equal(M.monthToSettle(Date.parse('2027-01-02T03:05:00Z')), '2026-12');
+  assert.equal(M.monthToSettle(Date.parse('2027-03-02T03:05:00Z')), '2027-02');
+  assert.equal(M.previousMonth('2027-01'), '2026-12');
+});
+
+test('topOf: whoever has the most wins, ties all win, zero wins nothing', () => {
+  assert.deepEqual(M.topOf([{ uid: 'a', value: 3 }, { uid: 'b', value: 5 }]), {
+    value: 5,
+    winners: [{ uid: 'b', value: 5 }],
+  });
+  assert.equal(M.topOf([{ uid: 'a', value: 1 }, { uid: 'b', value: 1 }]).winners.length, 2);
+  assert.equal(M.topOf([{ uid: 'a', value: 0 }]), null);
+  assert.equal(M.topOf([]), null);
+});
+
+test('podiumOf: top 3 places, ties share a place', () => {
+  const p = M.podiumOf([
+    { uid: 'a', name: 'A', steps: 100 },
+    { uid: 'b', name: 'B', steps: 300 },
+    { uid: 'c', name: 'C', steps: 300 },
+    { uid: 'd', name: 'D', steps: 50 },
+    { uid: 'e', name: 'E', steps: 0 },
+  ]);
+  assert.deepEqual(
+    p.map((e) => [e.uid, e.place]),
+    [['b', 1], ['c', 1], ['a', 3]],
+  );
+});
+
+test('readingOf counts chapters of the month and the most read book', () => {
+  const r = M.readingOf(
+    { 'gn:1': '2026-12-01', 'gn:2': '2026-12-02', 'jo:3': '2026-12-03', 'sl:1': '2026-11-30' },
+    '2026-12',
+  );
+  assert.deepEqual(r, { chapters: 3, book: 'gn' });
+  assert.deepEqual(M.readingOf(undefined, '2026-12'), { chapters: 0, book: null });
+});
+
+test('challengesDone counts each side that reached the challenge in the month', () => {
+  const count = M.challengesDone(
+    [
+      { challengerId: 'a', opponentId: 'b', challengerDoneAt: '2026-12-05T10:00:00', opponentDoneAt: '2026-12-06T09:00:00' },
+      { challengerId: 'a', opponentId: 'c', challengerDoneAt: '2026-12-20T10:00:00' },
+      { challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-11-29T10:00:00' },
+    ],
+    '2026-12',
+  );
+  assert.deepEqual(count, { a: 2, b: 1 });
+});
+
+test('pairActiveIn: a pair that ended before the month does not count', () => {
+  assert.equal(M.pairActiveIn({}, '2026-12'), true);
+  assert.equal(M.pairActiveIn({ endedAt: '2026-11-20T12:00:00Z' }, '2026-12'), false);
+  assert.equal(M.pairActiveIn({ endedAt: '2026-12-10T12:00:00Z' }, '2026-12'), true);
+});
+
+test('December: podium from the app board, capped by what scenes and Fornalha can pay', () => {
+  const people = new Map([
+    ['a', person('Ana', { completedOn: { s1: '2026-12-01', s2: '2026-12-02' } })],
+    ['b', person('Bia', {
+      completedOn: { s3: '2026-12-01' },
+      record: { 'fornalha:2026-12-03': { d: '2026-12-03', s: 30 } },
+    })],
+  ]);
+  const close = M.buildClose('2026-12', {
+    people,
+    leagueRows: [
+      { uid: 'a', steps: 300 },
+      // 1 cena (teto 400) + Fornalha 30: 99999 vira 430.
+      { uid: 'b', steps: 99999 },
+      { uid: 'ghost', steps: 500 },
+    ],
+  });
+  assert.deepEqual(
+    close.podium.all.map((e) => [e.uid, e.steps, e.place]),
+    [['b', 430, 1], ['a', 300, 2]],
+  );
+});
+
+test('January on: one podium per main mode, from the server record', () => {
+  const people = new Map([
+    ['a', person('Ana', { record: { 'x@semente': { d: '2027-01-02', s: 100 } } })],
+    ['b', person('Bia', { record: { 'y@profundezas': { d: '2027-01-02', s: 250 } } })],
+    ['c', person('Caio', { record: { 'z@profundezas': { d: '2027-01-03', s: 200 } } })],
+  ]);
+  const close = M.buildClose('2027-01', { people });
+  assert.deepEqual(close.podium.semente.map((e) => e.uid), ['a']);
+  assert.deepEqual(close.podium.caminhada, []);
+  assert.deepEqual(close.podium.profundezas.map((e) => [e.uid, e.place]), [['b', 1], ['c', 2]]);
+});
+
+test('titles: Constante counts scene and Fornalha days; Guardião keeps the book and privacy', () => {
+  const people = new Map([
+    ['a', person('Ana', {
+      completedOn: { s1: '2026-12-01' },
+      record: { 'fornalha:2026-12-02': { d: '2026-12-02', s: 20 } },
+    })],
+    ['b', person('Bia', {
+      completedOn: { s2: '2026-12-05' },
+      readOn: { 'gn:1': '2026-12-05', 'gn:2': '2026-12-06' },
+      bibleHidden: true,
+    })],
+  ]);
+  const close = M.buildClose('2026-12', { people });
+  assert.deepEqual(close.titles.constante, { value: 2, winners: [{ uid: 'a', name: 'Ana' }] });
+  assert.deepEqual(close.titles.guardiao, {
+    value: 2,
+    winners: [{ uid: 'b', name: 'Bia', book: 'gn', hidden: true }],
+  });
+  assert.equal(close.walkers, 2);
+});
+
+test('Companheiro: days both did a scene; same pair twice counts once; ended pair out', () => {
+  const people = new Map([
+    ['a', person('Ana', { completedOn: { s1: '2026-12-01', s2: '2026-12-02', s3: '2026-12-03' } })],
+    ['b', person('Bia', { completedOn: { s4: '2026-12-01', s5: '2026-12-03' } })],
+    ['c', person('Caio', { completedOn: { s6: '2026-12-01' } })],
+    ['d', person('Dani', { completedOn: { s7: '2026-12-01' } })],
+  ]);
+  const close = M.buildClose('2026-12', {
+    people,
+    companies: [
+      { hostId: 'a', guestId: 'b' },
+      { hostId: 'b', guestId: 'a' },
+      { hostId: 'c', guestId: 'd', endedAt: '2026-11-01T12:00:00Z' },
+    ],
+  });
+  assert.equal(close.titles.companheiro.value, 2);
+  assert.deepEqual(close.titles.companheiro.pairs, [[{ uid: 'a', name: 'Ana' }, { uid: 'b', name: 'Bia' }]]);
+});
+
+test('no activity: no titles, nobody on the podium', () => {
+  const close = M.buildClose('2026-12', { people: new Map([['a', person('Ana')]]) });
+  assert.deepEqual(close.titles, {});
+  assert.deepEqual(close.podium.all, []);
+  assert.deepEqual(close.winnerIds, []);
+  assert.equal(close.walkers, 0);
+});
+
+test('awardsByUid gives each winner their entries; the pair knows the partner', () => {
+  const people = new Map([
+    ['a', person('Ana', { completedOn: { s1: '2026-12-01' } })],
+    ['b', person('Bia', { completedOn: { s2: '2026-12-01' } })],
+  ]);
+  const close = M.buildClose('2026-12', {
+    people,
+    leagueRows: [{ uid: 'a', steps: 100 }],
+    companies: [{ hostId: 'a', guestId: 'b' }],
+    corners: [{ challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-12-04T08:00:00' }],
+  });
+  const awards = M.awardsByUid(close);
+  assert.deepEqual(close.winnerIds, ['a', 'b']);
+  assert.deepEqual(
+    awards.get('a').map((x) => x.t).sort(),
+    ['companheiro', 'constante', 'podium'],
+  );
+  assert.deepEqual(awards.get('b').map((x) => x.t).sort(), ['companheiro', 'constante', 'desafiante']);
+  assert.equal(awards.get('a').find((x) => x.t === 'companheiro').with, 'b');
+  assert.ok(awards.get('a').every((x) => x.m === '2026-12'));
+});
+
+test('winnerCopy speaks the app language and names what was won', () => {
+  const pt = M.winnerCopy('2026-12', [{ t: 'constante' }, { t: 'podium' }], 'pt');
+  assert.equal(pt.title, 'A Caravana de dezembro fechou');
+  assert.match(pt.body, /Constante · Pódio/);
+  assert.match(M.winnerCopy('2026-12', [{ t: 'guardiao' }], 'en').title, /December/);
+  assert.match(M.winnerCopy('2026-12', [{ t: 'guardiao' }], 'xx').title, /dezembro/);
+});

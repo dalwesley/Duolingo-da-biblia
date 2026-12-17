@@ -480,8 +480,16 @@ class LeagueService extends ChangeNotifier {
   int userRank(List<LeagueEntry> entries) =>
       entries.indexWhere((e) => e.isUser) + 1;
 
-  /// Meta coletiva: cenas por pessoa que caminhou no mês passado.
+  /// Meta coletiva até 12/2026: cenas por pessoa que caminhou no mês
+  /// passado.
   static const goalScenesPerWalker = 12;
+
+  /// Meta coletiva de 01/2027 em diante: as cenas que a Caravana somou no
+  /// mês passado + [goalGrowth]. Mês forte (meta batida cedo, todo mundo
+  /// seguindo depois) puxa a próxima meta para cima; mês fraco a baixa, e
+  /// ela continua ao alcance (decidido em 2026-12-17).
+  static const goalGrowth = 0.10;
+  static const goalByScenesFrom = '2027-01';
 
   /// Meta mínima (caravana pequena ou mês sem histórico).
   static const goalFloor = 60;
@@ -492,9 +500,15 @@ class LeagueService extends ChangeNotifier {
   /// Marcos da meta: cada um revela um pedaço do postal.
   static const goalMilestones = [0.25, 0.5, 1.0];
 
-  /// Meta de cenas do mês, arredondada para dezenas.
-  static int monthSceneGoal(int lastMonthWalkers) {
-    final raw = lastMonthWalkers * goalScenesPerWalker;
+  /// Meta de cenas de [month] ("YYYY-MM"), arredondada para dezenas.
+  static int monthSceneGoal({
+    required String month,
+    required int lastMonthWalkers,
+    required int lastMonthScenes,
+  }) {
+    final raw = month.compareTo(goalByScenesFrom) < 0
+        ? lastMonthWalkers * goalScenesPerWalker
+        : lastMonthScenes * (1 + goalGrowth);
     return math.max(goalFloor, (raw / 10).ceil() * 10);
   }
 

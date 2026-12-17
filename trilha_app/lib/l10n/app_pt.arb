@@ -3255,7 +3255,6 @@
   "homePathNext": "A seguir",
   "homePlanKind": "Leitura",
   "homePlanPick": "Escolha um plano no seu ritmo",
-  "homeQuestsExtraCaption": "Passos extras",
   "homeReviewMistakesCaption": "{count, plural, =1{1 pergunta para refazer} other{{count} perguntas para refazer}}",
   "@homeReviewMistakesCaption": {
     "placeholders": {
@@ -4592,23 +4591,6 @@
   "liturgyOrdinarySubtitle": "Crescimento na Palavra, dia a dia",
   "liturgyPentecost": "Pentecostes",
   "liturgyPentecostSubtitle": "O Espírito é derramado",
-  "liturgyQuestSubtitle": "Leia um capítulo — foco: {ref}",
-  "@liturgyQuestSubtitle": {
-    "placeholders": {
-      "ref": {
-        "type": "String"
-      }
-    }
-  },
-  "liturgyQuestTitle": "Tempo de {season}",
-  "@liturgyQuestTitle": {
-    "description": "Seasonal daily quest title, e.g. 'Tempo de Advento'",
-    "placeholders": {
-      "season": {
-        "type": "String"
-      }
-    }
-  },
   "loginAppleError": "Falha no login com Apple",
   "loginEntering": "Entrando…",
   "loginGoogleError": "Falha no login com Google",
@@ -5075,6 +5057,7 @@
   "medalWordChapters25Title": "Leitor atento",
   "medalWordChapters3Title": "Palavra aberta",
   "memoryCard": "Carta",
+  "memoryDoneOncePerDay": "Os passos do Memorizar contam no primeiro baralho do dia.",
   "memoryDoneSummary": "{known} firmes · {learning} em progresso",
   "@memoryDoneSummary": {
     "placeholders": {
@@ -5087,6 +5070,16 @@
     }
   },
   "memoryDoneTitle": "Sessão concluída",
+  "memoryEntryDoneToday": "Feito hoje",
+  "memoryEntryReward": "até +{steps}",
+  "@memoryEntryReward": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "memoryEntrySubtitle": "Versículos para guardar no coração",
   "memoryKnown": "Já sei",
   "memoryNotYet": "Ainda não",
   "memoryReveal": "Revelar",
@@ -5389,6 +5382,137 @@
     }
   },
   "moderationUnknownName": "Peregrino",
+  "monthCloseAnanEnd": "Um mês novo começou. A Caravana segue, e você com ela.",
+  "monthCloseCardCta": "Ver",
+  "monthCloseCompanheiro": "Companheiros do mês",
+  "monthCloseCompanheiroLine": "{count, plural, =1{1 dia caminhando juntos} other{{count} dias caminhando juntos}}",
+  "@monthCloseCompanheiroLine": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseConstanteLine": "{count, plural, =1{1 dia com cena ou Fornalha} other{{count} dias com cena ou Fornalha}}",
+  "@monthCloseConstanteLine": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseDesafianteLine": "{count, plural, =1{1 desafio concluído} other{{count} desafios concluídos}}",
+  "@monthCloseDesafianteLine": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseEyebrow": "Caravana",
+  "monthCloseGuardiao": "Guardião de {book}",
+  "@monthCloseGuardiao": {
+    "placeholders": {
+      "book": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseGuardiaoLine": "{count, plural, =1{1 capítulo lido} other{{count} capítulos lidos}}",
+  "@monthCloseGuardiaoLine": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseGuardiaoPlain": "Guardião da Palavra",
+  "monthClosePodium": "Pódio",
+  "monthClosePodiumMode": "Pódio · {mode}",
+  "@monthClosePodiumMode": {
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseShareText": "A Caravana de {month} no STWAY. {url}",
+  "@monthCloseShareText": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseSheetBody": "Veja quem ficou no pódio e quem levou Constante, Guardião, Companheiros e Desafiante.",
+  "monthCloseSheetBodyWon": "Você levou: {titles}.",
+  "@monthCloseSheetBodyWon": {
+    "placeholders": {
+      "titles": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseSheetCta": "Ver o fechamento",
+  "monthCloseSheetTitle": "A Caravana de {month} fechou",
+  "@monthCloseSheetTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseSteps": "{count, plural, =1{1 passo} other{{count} passos}}",
+  "@monthCloseSteps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseTie": "Empate: todos levam",
+  "monthCloseTitle": "{month} fechou",
+  "@monthCloseTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "monthCloseUnnamed": "Peregrino",
+  "monthCloseWalkers": "{count, plural, =1{1 pessoa caminhou na Caravana} other{{count} pessoas caminharam juntas}}",
+  "@monthCloseWalkers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseYouDays": "{count, plural, =1{Você caminhou 1 dia} other{Você caminhou {count} dias}}",
+  "@monthCloseYouDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthCloseYouEyebrow": "Seu mês",
+  "monthCloseYouWon": "Você levou",
+  "monthTitleCompanheiro": "Companheiro",
+  "monthTitleConstante": "Constante",
+  "monthTitleDesafiante": "Desafiante",
+  "monthTitleGuardiao": "Guardião",
+  "monthTitlePodium": "{place}º lugar no pódio",
+  "@monthTitlePodium": {
+    "placeholders": {
+      "place": {
+        "type": "int"
+      }
+    }
+  },
   "morphAbsolute": "absoluto",
   "morphAdjective": "adjetivo",
   "morphAdverb": "advérbio",
@@ -5751,7 +5875,6 @@
       }
     }
   },
-  "notifDailyTitle": "Do dia",
   "notifFavoritesBody": "{count, plural, =1{Você guardou um versículo. Que tal revisá-lo agora?} other{Você tem {count} favoritos. Releia um e treine a memória.}}",
   "@notifFavoritesBody": {
     "placeholders": {
@@ -5828,14 +5951,6 @@
     }
   },
   "notifPracticeTitle": "Hora de praticar",
-  "notifQuestsLeftBody": "{count, plural, =1{Sobrou 1 tarefa. Mais uma e o dia fecha.} other{Ainda faltam {count} tarefas do dia.}}",
-  "@notifQuestsLeftBody": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "notifQuietBody": "Alguns minutos no texto de hoje.",
   "notifReadingPlanBody": "Sua porção da Bíblia de hoje está esperando.",
   "notifReadingPlanGuidedBody": "Dia {day} de «{plan}» está esperando.",
@@ -5882,17 +5997,8 @@
       }
     }
   },
-  "notifWeeklyLeftBody": "{count, plural, =1{Falta 1 passo semanal. Feche o ciclo com calma.} other{Ainda faltam {count} passos semanais. A semana ainda é sua.}}",
-  "@notifWeeklyLeftBody": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "notifWeeklyReviewBody": "Reveja o “Hoje:” das cenas que você fez.",
   "notifWeeklyReviewTitle": "Sua revisão da semana está pronta",
-  "notifWeeklyStepsTitle": "Passos da semana",
   "nudgeAlreadySubtitle": "Você já acenou hoje. Mande também no WhatsApp, se quiser.",
   "nudgeCardCta": "Vem retomar comigo no Stway",
   "@nudgeCardCta": {
@@ -8365,7 +8471,6 @@
   "profileSectionMedalsHint": "Medalhas da jornada",
   "profileSectionPresence": "Presença",
   "profileSectionPresenceHint": "Semana, sequência e marcos, de Semente a Fruto",
-  "profileSectionQuestsHint": "Tarefas da semana em andamento",
   "profileSectionRanking": "Ranking e passos",
   "profileSectionRankingHint": "Posição e passos totais",
   "profileSectionStudyHint": "Acerto por profundidade, semanas e gestos",
@@ -8444,6 +8549,7 @@
     }
   },
   "profileTitle": "Perfil",
+  "profileTitlesHeading": "Títulos da Caravana",
   "profileTodayLower": "hoje",
   "profileWeekHistory": "Histórico das semanas",
   "profileWeeksWalkedSemantics": "{walked} dias caminhados nas últimas {weeks} semanas",
@@ -8575,21 +8681,6 @@
   "promiseTrailSynthTitle": "Travessia: a promessa inteira",
   "promiseTrailTrailDescription": "De Abraão a Cristo em 12 cenas: o fio que costura a Bíblia. Cada cena também conta na trilha de origem.",
   "promiseTrailTrailTitle": "A Promessa",
-  "questAccuracySubtitle": "Termine uma cena com 80% de acertos",
-  "questAccuracyTitle": "Olho firme",
-  "questCountOf": "{done} de {total}",
-  "@questCountOf": {
-    "placeholders": {
-      "done": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "questDailySubtitle": "Passos extras além da cena.",
-  "questDailyTitle": "Tarefas do dia",
   "questDone": "Feito",
   "questDoneLower": "feito",
   "questMilestone100Subtitle": "100% — continue caminhando",
@@ -8600,31 +8691,6 @@
   "questMilestone50Title": "Meio do caminho",
   "questMilestone75Subtitle": "75% da trilha",
   "questMilestone75Title": "Quase lá",
-  "questMissionSubtitle": "Complete uma cena",
-  "questMissionTitle": "Uma cena",
-  "questProgressLine": "{value} de {target} · {subtitle}",
-  "@questProgressLine": {
-    "placeholders": {
-      "value": {
-        "type": "int"
-      },
-      "target": {
-        "type": "int"
-      },
-      "subtitle": {
-        "type": "String"
-      }
-    }
-  },
-  "questReadSubtitle": "Leia um capítulo",
-  "questReadTitle": "Na Palavra",
-  "questWeeklyDaysSubtitle": "Caminhe em 4 dias diferentes",
-  "questWeeklyDaysTitle": "Quatro dias",
-  "questWeeklyPerfectSubtitle": "Duas cenas com 100% de acertos na semana",
-  "questWeeklyPerfectTitle": "Duas sem erro",
-  "questWeeklyScenesSubtitle": "Complete 5 cenas nesta semana",
-  "questWeeklyScenesTitle": "Cinco cenas",
-  "questWeeklyTitle": "Tarefas da semana",
   "realmAntigoTestamento": "Antigo Testamento",
   "realmEyebrowAntigoTestamento": "A promessa",
   "realmEyebrowNovoTestamento": "O cumprimento",

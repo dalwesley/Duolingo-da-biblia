@@ -1,6 +1,3 @@
-import 'milestone_chests.dart';
-import '../models/daily_quest.dart';
-import '../models/caravan_profile_extras.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -1881,59 +1878,6 @@ class NaPalavraCard extends StatelessWidget {
         (CinematicGlyph.bookmark, favorites, l10n.profileSavedVerses),
         (CinematicGlyph.pencil, notes, l10n.wordStatNotes),
       ]),
-    );
-  }
-}
-
-/// Tarefas da semana de outra pessoa: só leitura, desta semana.
-class PilgrimQuestsCard extends StatelessWidget {
-  final CaravanProfileExtras extras;
-
-  const PilgrimQuestsCard({super.key, required this.extras});
-
-  @override
-  Widget build(BuildContext context) {
-    final quests = WeeklyQuestDefs.all;
-    bool claimed(String id) => extras.weeklyClaimed.contains(id);
-    int value(String id) => extras.weeklyProgress[id] ?? 0;
-    final done = quests
-        .where((q) => claimed(q.id) || value(q.id) >= q.target)
-        .length;
-    return ProfileSection(
-      accent: AppRoles.lamp,
-      glyph: CinematicGlyph.calendar,
-      title: context.l10n.questWeeklyTitle,
-      trailing: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Text(
-            context.l10n.questCountOf(done, quests.length),
-            style: AppTypography.title(
-              size: 13,
-              weight: FontWeight.w900,
-              color: AppRoles.lamp,
-            ),
-          ),
-          // Só na prévia do próprio perfil (fora dela o olho some).
-          PrivacyEye(
-            sections: const {CaravanProfileSection.quests},
-            label: context.l10n.questWeeklyTitle,
-          ),
-        ],
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          for (var i = 0; i < quests.length; i++) ...[
-            if (i > 0) const SizedBox(height: AppSpace.md),
-            WeeklyQuestRow(
-              quest: quests[i],
-              value: value(quests[i].id),
-              claimed: claimed(quests[i].id),
-            ),
-          ],
-        ],
-      ),
     );
   }
 }

@@ -2936,12 +2936,10 @@ class BackendService extends ChangeNotifier {
     );
   }
 
-  /// Meta coletiva do mês: cenas que a caravana somou e quantas pessoas
-  /// caminharam no mês passado (a meta escala com elas).
+  /// Meta coletiva do mês: cenas que a caravana somou e a meta
+  /// ([LeagueService.monthSceneGoal], a partir do mês passado).
   /// [month] ("YYYY-MM") padrão = o mês corrente.
-  Future<({int scenes, int lastMonthWalkers})?> fetchCaravanGoal({
-    String? month,
-  }) async {
+  Future<({int scenes, int goal})?> fetchCaravanGoal({String? month}) async {
     if (!isActive) return null;
     month ??= LeagueService.monthKey();
     final prevKey = LeagueService.previousMonthKey(month);
@@ -2958,10 +2956,20 @@ class BackendService extends ChangeNotifier {
             .where('xp', isGreaterThan: 0)
             .count()
             .get(),
+        _db
+            .collection('caravanScenes/$prevKey/walkers')
+            .aggregate(sum('scenes'))
+            .get(),
       ]);
+      final walkers = results[1].count ?? 0;
+      final lastScenes = (results[2].getSum('scenes') ?? 0).round();
       return (
         scenes: (results[0].getSum('scenes') ?? 0).round(),
-        lastMonthWalkers: results[1].count ?? 0,
+        goal: LeagueService.monthSceneGoal(
+          month: month,
+          lastMonthWalkers: walkers,
+          lastMonthScenes: lastScenes,
+        ),
       );
     } catch (e) {
       debugPrint('Meta da Caravana falhou: $e');

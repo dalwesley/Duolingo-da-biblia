@@ -1,9 +1,8 @@
 import '../services/progress_service.dart';
-import '../utils/reading_growth.dart';
 import 'caravan_profile_prefs.dart';
 
-/// O que o perfil mostra além da vitrine clássica — Meu estudo, Na Palavra,
-/// tarefas da semana e selos de grupo — para a caravana ver igual.
+/// O que o perfil mostra além da vitrine clássica — Meu estudo, Na Palavra
+/// e selos de grupo — para a caravana ver igual.
 ///
 /// Meu estudo e Na Palavra moram no doc privado (`users/{uid}/private/data`).
 /// Só com o olho aberto o app publica um **resumo** no doc público: números
@@ -20,11 +19,6 @@ class CaravanProfileExtras {
   final int bookmarkCount;
   final int noteCount;
 
-  /// Tarefas da semana: valem só se [weeklyWeek] é a semana atual.
-  final String? weeklyWeek;
-  final Map<String, int> weeklyProgress;
-  final List<String> weeklyClaimed;
-
   final int groupSealCount;
 
   const CaravanProfileExtras({
@@ -34,9 +28,6 @@ class CaravanProfileExtras {
     this.studyWeekTotal = const {},
     this.bookmarkCount = 0,
     this.noteCount = 0,
-    this.weeklyWeek,
-    this.weeklyProgress = const {},
-    this.weeklyClaimed = const [],
     this.groupSealCount = 0,
   });
 
@@ -53,12 +44,6 @@ class CaravanProfileExtras {
 
   bool get hasStudy => studyTotal.values.any((v) => v > 0);
 
-  /// Tarefas desta semana (as de outra semana já venceram).
-  bool get questsThisWeek =>
-      weeklyWeek != null &&
-      weeklyWeek == ReadingGrowth.weekKey(DateTime.now()) &&
-      (weeklyProgress.isNotEmpty || weeklyClaimed.isNotEmpty);
-
   factory CaravanProfileExtras.fromProgress(ProgressService p) =>
       CaravanProfileExtras(
         studyCorrect: Map.of(p.answerCorrect),
@@ -67,9 +52,6 @@ class CaravanProfileExtras {
         studyWeekTotal: recentWeeks(p.weekAnswerTotal),
         bookmarkCount: p.parseBookmarks().length,
         noteCount: p.parseNotes().length,
-        weeklyWeek: p.weeklyWeek,
-        weeklyProgress: Map.of(p.weeklyProgressMap),
-        weeklyClaimed: List.of(p.weeklyClaimed),
         groupSealCount: p.groupSealWeeks.length,
       );
 
@@ -82,12 +64,6 @@ class CaravanProfileExtras {
       studyWeekTotal: _intMap(data['studyWeekTotal']),
       bookmarkCount: word is Map ? _int(word['bookmarks']) : 0,
       noteCount: word is Map ? _int(word['notes']) : 0,
-      weeklyWeek: data['weeklyWeek'] as String?,
-      weeklyProgress: _intMap(data['weeklyProgress']),
-      weeklyClaimed: [
-        if (data['weeklyClaimed'] is List)
-          for (final v in data['weeklyClaimed'] as List) v.toString(),
-      ],
       groupSealCount: data['groupSealWeeks'] is List
           ? (data['groupSealWeeks'] as List).length
           : 0,

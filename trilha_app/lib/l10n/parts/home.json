@@ -170,16 +170,6 @@
     "en": "Ultra rare",
     "es": "Rarísima"
   },
-  "questDailyTitle": {
-    "pt": "Tarefas do dia",
-    "en": "Daily tasks",
-    "es": "Tareas del día"
-  },
-  "questDailySubtitle": {
-    "pt": "Passos extras além da cena.",
-    "en": "Extra steps beyond the scene.",
-    "es": "Pasos extra además de la escena."
-  },
   "questDone": {
     "pt": "Feito",
     "en": "Done",
@@ -403,30 +393,6 @@
     "en": "Locked",
     "es": "Cerrado"
   },
-  "questWeeklyTitle": {
-    "pt": "Tarefas da semana",
-    "en": "Weekly tasks",
-    "es": "Tareas de la semana"
-  },
-  "questCountOf": {
-    "pt": "{done} de {total}",
-    "en": "{done} of {total}",
-    "es": "{done} de {total}",
-    "placeholders": {
-      "done": "int",
-      "total": "int"
-    }
-  },
-  "questProgressLine": {
-    "pt": "{value} de {target} · {subtitle}",
-    "en": "{value} of {target} · {subtitle}",
-    "es": "{value} de {target} · {subtitle}",
-    "placeholders": {
-      "value": "int",
-      "target": "int",
-      "subtitle": "String"
-    }
-  },
   "questDoneLower": {
     "pt": "feito",
     "en": "done",
@@ -601,11 +567,6 @@
       "count": "int"
     }
   },
-  "homeQuestsExtraCaption": {
-    "pt": "Passos extras",
-    "en": "Extra steps",
-    "es": "Pasos extra"
-  },
   "homeReviewTitle": {
     "pt": "Revisar erros",
     "en": "Review mistakes",
@@ -678,66 +639,6 @@
       "done": "int",
       "total": "int"
     }
-  },
-  "questMissionTitle": {
-    "pt": "Uma cena",
-    "en": "One scene",
-    "es": "Una escena"
-  },
-  "questMissionSubtitle": {
-    "pt": "Complete uma cena",
-    "en": "Complete one scene",
-    "es": "Completa una escena"
-  },
-  "questAccuracyTitle": {
-    "pt": "Olho firme",
-    "en": "Steady eye",
-    "es": "Ojo firme"
-  },
-  "questAccuracySubtitle": {
-    "pt": "Termine uma cena com 80% de acertos",
-    "en": "Finish a scene with 80% correct",
-    "es": "Termina una escena con 80% de aciertos"
-  },
-  "questReadTitle": {
-    "pt": "Na Palavra",
-    "en": "In the Word",
-    "es": "En la Palabra"
-  },
-  "questReadSubtitle": {
-    "pt": "Leia um capítulo",
-    "en": "Read one chapter",
-    "es": "Lee un capítulo"
-  },
-  "questWeeklyScenesTitle": {
-    "pt": "Cinco cenas",
-    "en": "Five scenes",
-    "es": "Cinco escenas"
-  },
-  "questWeeklyScenesSubtitle": {
-    "pt": "Complete 5 cenas nesta semana",
-    "en": "Complete 5 scenes this week",
-    "es": "Completa 5 escenas esta semana"
-  },
-  "questWeeklyDaysTitle": {
-    "pt": "Quatro dias",
-    "en": "Four days",
-    "es": "Cuatro días"
-  },
-  "questWeeklyDaysSubtitle": {
-    "pt": "Caminhe em 4 dias diferentes",
-    "en": "Walk on 4 different days",
-    "es": "Camina en 4 días distintos"
-  },
-  "questWeeklyPerfectTitle": {
-    "pt": "Duas sem erro",
-    "en": "Two perfect",
-    "es": "Dos sin error"
-  },
-  "questWeeklyPerfectSubtitle": {
-    "pt": "Duas cenas com 100% de acertos na semana",
-    "en": "Two scenes with 100% correct this week",
-    "es": "Dos escenas con 100% de aciertos en la semana"
   },
   "questMilestone25Title": {
     "pt": "Bom começo",

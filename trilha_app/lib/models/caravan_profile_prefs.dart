@@ -13,7 +13,6 @@ enum CaravanProfileSection {
   // Eram só do dono (11/2026): nascem escondidas, a pessoa abre no olho.
   study,
   word,
-  quests,
   groupSeals,
 }
 
@@ -31,7 +30,6 @@ extension CaravanProfileSectionX on CaravanProfileSection {
       CaravanProfileSection.medals => l10n.profileSectionMedals,
       CaravanProfileSection.study => l10n.profileStudyTitle,
       CaravanProfileSection.word => l10n.profileInTheWord,
-      CaravanProfileSection.quests => l10n.questWeeklyTitle,
       CaravanProfileSection.groupSeals => l10n.profileSectionGroupSeals,
     };
   }
@@ -49,7 +47,6 @@ extension CaravanProfileSectionX on CaravanProfileSection {
       CaravanProfileSection.medals => l10n.profileSectionMedalsHint,
       CaravanProfileSection.study => l10n.profileSectionStudyHint,
       CaravanProfileSection.word => l10n.profileSectionWordHint,
-      CaravanProfileSection.quests => l10n.profileSectionQuestsHint,
       CaravanProfileSection.groupSeals => l10n.profileSectionGroupSealsHint,
     };
   }
@@ -67,7 +64,6 @@ extension CaravanProfileSectionX on CaravanProfileSection {
   bool get optIn => switch (this) {
     CaravanProfileSection.study ||
     CaravanProfileSection.word ||
-    CaravanProfileSection.quests ||
     CaravanProfileSection.groupSeals => true,
     _ => false,
   };

@@ -15,6 +15,7 @@ import '../services/family_service.dart';
 import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
+import '../widgets/caravan_titles_card.dart';
 import '../widgets/family_plan.dart';
 import '../widgets/caravan_pilgrim_sheet.dart';
 import '../utils/layout_utils.dart';
@@ -27,7 +28,6 @@ import '../widgets/fold_header.dart';
 import '../widgets/home_brand_backdrop.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/journey.dart';
-import '../widgets/milestone_chests.dart';
 import '../widgets/pilgrim_identity_card.dart';
 import '../widgets/pilgrim_profile_sections.dart';
 import '../widgets/profile_plus_cards.dart';
@@ -36,7 +36,6 @@ import '../widgets/profile_privacy.dart';
 import '../widgets/portrait_picker_sheet.dart';
 import '../widgets/pilgrim_profile_cover.dart';
 import '../widgets/profile_hero.dart';
-import '../models/daily_quest.dart';
 import '../widgets/profile_section.dart';
 import '../widgets/relic_panel.dart';
 import '../widgets/top_bar.dart';
@@ -332,38 +331,10 @@ class _MeScreenState extends State<MeScreen> {
           freezeUsed: progress.streakFreezeUsedThisWeek,
         ),
       ),
-      // Tarefas da semana: quadro próprio, logo depois da sequência.
-      if (progress.hasOpenWeeklyQuests) ...[
-        const SizedBox(height: AppSpace.section),
-        pad(
-          ProfileSection(
-            accent: AppRoles.lamp,
-            glyph: CinematicGlyph.calendar,
-            title: context.l10n.questWeeklyTitle,
-            trailing: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  context.l10n.questCountOf(
-                    progress.weeklyQuestsCompleted,
-                    WeeklyQuestDefs.all.length,
-                  ),
-                  style: AppTypography.title(
-                    size: 13,
-                    weight: FontWeight.w900,
-                    color: AppRoles.lamp,
-                  ),
-                ),
-                PrivacyEye(
-                  sections: const {CaravanProfileSection.quests},
-                  label: context.l10n.questWeeklyTitle,
-                ),
-              ],
-            ),
-            child: const WeeklyQuestsList(showHeader: false),
-          ),
-        ),
-      ],
+      // Títulos dos fechamentos de mês da Caravana (some sem nenhum).
+      if (context.read<BackendService>().uid case final uid?
+          when !GuestGate.isGuest(context))
+        pad(CaravanTitlesCard(uid: uid)),
       if (progress.groupSealWeeks.isNotEmpty) ...[
         const SizedBox(height: AppSpace.section),
         pad(GroupSealsCard(count: progress.groupSealWeeks.length)),

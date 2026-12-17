@@ -27,6 +27,8 @@ import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
 import 'bible_reader_screen.dart';
 import 'coming_soon_screen.dart';
+import 'memory_screen.dart';
+import '../models/steps_rules.g.dart';
 import 'reading_plans_screen.dart';
 
 export 'bible_reader_screen.dart' show BibleReaderScreen;
@@ -490,7 +492,10 @@ class _BibleLibrary extends StatelessWidget {
             // Atlas em uma linha só; a estante mora em cada testamento.
             GlassCard(
               padding: const EdgeInsets.symmetric(horizontal: AppSpace.lg),
-              child: const _ExploreSoonRow(),
+              child: const Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [_MemoryRow(), ListDivider(), _ExploreSoonRow()],
+              ),
             ),
             const SizedBox(height: AppSpace.md),
             _OrderChips(order: order),
@@ -745,6 +750,86 @@ class _BibleLibrary extends StatelessWidget {
       for (final l in letters)
         ..._group('letra:$l', l, byLetter[l]!, first: l == letters.first),
     ];
+  }
+}
+
+/// Memorizar: cartões de versículos. Mostra quanto rende hoje (o 1º
+/// baralho do dia paga 8 + 4 por carta firme, até 10 cartas).
+class _MemoryRow extends StatelessWidget {
+  const _MemoryRow();
+
+  static const maxSteps =
+      StepsRules.bonusesMemoryDeckBase +
+      StepsRules.bonusesMemoryDeckPerKnown * MemoryScreen.maxDeck;
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final paid = context.select(
+      (ProgressService p) => p.memoryRewardClaimedToday,
+    );
+    return InkWell(
+      onTap: () {
+        ActHaptics.tap();
+        Navigator.of(
+          context,
+        ).push(MaterialPageRoute(builder: (_) => const MemoryScreen()));
+      },
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: AppSpace.md),
+        child: Row(
+          children: [
+            CinematicIcon(
+              glyph: CinematicGlyph.spark,
+              size: AppMetrics.iconSm,
+              accent: a.place,
+              framed: false,
+            ),
+            const SizedBox(width: AppSpace.sm),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    context.l10n.memoryTitle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTypography.body(
+                      size: 14,
+                      weight: FontWeight.w700,
+                      color: a.text,
+                    ),
+                  ),
+                  Text(
+                    context.l10n.memoryEntrySubtitle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTypography.body(
+                      size: 12,
+                      color: a.textSecondary,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: AppSpace.sm),
+            if (paid)
+              Text(
+                context.l10n.memoryEntryDoneToday,
+                style: AppTypography.body(size: 12, color: a.textFaint),
+              )
+            else
+              StepsReward(
+                steps: maxSteps,
+                label: context.l10n.memoryEntryReward(maxSteps),
+                solid: false,
+              ),
+            const SizedBox(width: 2),
+            ListChevron(color: a.textFaint, size: 16),
+          ],
+        ),
+      ),
+    );
   }
 }
 

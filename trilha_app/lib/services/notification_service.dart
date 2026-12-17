@@ -15,7 +15,6 @@ import '../data/trail_repository.dart';
 import '../l10n/l10n_global.dart';
 import '../models/walk_companion.dart';
 import '../models/caravan_pilgrim_profile.dart';
-import '../models/daily_quest.dart';
 import '../models/pilgrim_medals.dart';
 import '../models/room_plan.dart';
 import '../utils/quiet_error.dart';
@@ -546,18 +545,6 @@ class NotificationService {
       );
     }
 
-    final questsLeft =
-        DailyQuestDefs.all.length - progress.questsCompletedToday;
-    if (questsLeft > 0) {
-      hooks.add(
-        _ReminderCopy(
-          title: l.notifDailyTitle,
-          body: l.notifQuestsLeftBody(questsLeft),
-          action: ReminderAction.home,
-          priority: 80,
-        ),
-      );
-    }
 
     // Fornalha do dia ainda não feita (só com conta; a entrega pede login).
     // Entra entre os ganchos do dia, sem push próprio: um aviso a mais por
@@ -602,18 +589,6 @@ class NotificationService {
           body: l.notifFavoritesBody(favs),
           action: ReminderAction.favorites,
           priority: 40,
-        ),
-      );
-    }
-
-    if (progress.weeklyQuestsCompleted < WeeklyQuestDefs.all.length) {
-      final left = WeeklyQuestDefs.all.length - progress.weeklyQuestsCompleted;
-      hooks.add(
-        _ReminderCopy(
-          title: l.notifWeeklyStepsTitle,
-          body: l.notifWeeklyLeftBody(left),
-          action: ReminderAction.weekly,
-          priority: 50,
         ),
       );
     }

@@ -1,0 +1,414 @@
+'use strict';
+
+/**
+ * Fechamento do mês da Caravana (decidido em 2026-12-17).
+ *
+ * No dia 2 às 00:05 (Brasília) o servidor fecha o mês anterior: as 24 h de
+ * folga deixam quem jogou offline sincronizar. Grava uma vez e congela:
+ *
+ * - `caravanMonths/{YYYY-MM}`: pódio (3 primeiros em passos; de janeiro de
+ *   2027 em diante, um pódio por modo) e os títulos do mês.
+ * - `caravanTitles/{uid}`: os títulos de cada pessoa, para o perfil.
+ *
+ * Títulos: quem tem mais leva, sem mínimo (só precisa de 1). Empate: todos
+ * levam. O número vai junto ("Constante · 16 dias").
+ * - Constante: dias com cena ou Fornalha.
+ * - Guardião: capítulos da Bíblia lidos no mês; o livro é o mais lido.
+ * - Companheiro: dupla da Companhia com mais dias em que os dois fizeram
+ *   cena; os dois levam.
+ * - Desafiante: Desafios concluídos no mês (chegou à cena ou jogou o duelo).
+ *
+ * O ranking (pódio) mede só cena e Fornalha. Desafio, Cordão e outros
+ * bônus ficam fora: favorecem quem tem amigos e são contados no aparelho.
+ */
+
+const caravan = require('./caravan');
+
+/** Fonte do pódio muda aqui: antes, só o placar do app tinha passos. */
+const SERVER_PODIUM_FROM = '2027-01';
+
+/** Teto de uma cena: Travessia (8 perguntas) toda de primeira, ×2. */
+const MAX_SCENE_STEPS = caravan.maxSceneStepsV2('profundezas', 8, 8);
+
+const PODIUM_PLACES = 3;
+const MODES = ['semente', 'caminhada', 'profundezas'];
+const TITLES = ['constante', 'guardiao', 'companheiro', 'desafiante'];
+const BLOCKED_STATES = new Set(['banned', 'suspended']);
+
+const MONTH_RE = /^\d{4}-\d{2}$/;
+
+/** Mês ("YYYY-MM") anterior a [month]. */
+function previousMonth(month) {
+  return caravan.previousMonthStart(`${month}-01`).slice(0, 7);
+}
+
+/** Mês a fechar agora: o anterior ao mês de hoje em Brasília. */
+function monthToSettle(nowMs) {
+  return previousMonth(caravan.brDay(nowMs).slice(0, 7));
+}
+
+/**
+ * Quem tem mais. [entries] = [{ uid, value, ...extra }]. Devolve
+ * `{ value, winners }` com todos os empatados no topo, ou null se ninguém
+ * passou de 0.
+ */
+function topOf(entries) {
+  let best = 0;
+  for (const e of entries) if (e.value > best) best = e.value;
+  if (best < 1) return null;
+  return { value: best, winners: entries.filter((e) => e.value === best) };
+}
+
+/**
+ * Pódio: os [PODIUM_PLACES] primeiros lugares por passos. Empate divide o
+ * lugar (dois em 1º, o próximo é 3º).
+ */
+function podiumOf(entries) {
+  const sorted = entries
+    .filter((e) => e.steps > 0)
+    .sort((a, b) => b.steps - a.steps || (a.name || '').localeCompare(b.name || ''));
+  const out = [];
+  let place = 0;
+  let last = null;
+  sorted.forEach((e, i) => {
+    if (e.steps !== last) {
+      place = i + 1;
+      last = e.steps;
+    }
+    if (place <= PODIUM_PLACES) out.push({ ...e, place });
+  });
+  return out;
+}
+
+/** Dias do mês com cena (sem Fornalha): a regra do Cordão. */
+function sceneDays(record, completedOn, month) {
+  const days = new Set();
+  for (const [key, e] of Object.entries(record || {})) {
+    if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
+    if (caravan.isFornalhaKey(key)) continue;
+    days.add(e.d);
+  }
+  for (const d of Object.values(completedOn || {})) {
+    if (typeof d === 'string' && d.startsWith(month)) days.add(d);
+  }
+  return days;
+}
+
+/** Passos da Fornalha no mês (o servidor corrige e grava no registro). */
+function fornalhaSteps(record, month) {
+  let s = 0;
+  for (const [key, e] of Object.entries(record || {})) {
+    if (!caravan.isFornalhaKey(key) || !e || typeof e.d !== 'string') continue;
+    if (e.d.startsWith(month)) s += e.s || 0;
+  }
+  return s;
+}
+
+/**
+ * Capítulos lidos no mês e o livro mais lido. Chave `abrev:capítulo` →
+ * dia da última leitura atenta.
+ */
+function readingOf(readOn, month) {
+  const perBook = {};
+  let chapters = 0;
+  for (const [key, day] of Object.entries(readOn || {})) {
+    if (typeof day !== 'string' || !day.startsWith(month)) continue;
+    const book = String(key).split(':')[0];
+    if (!book) continue;
+    chapters++;
+    perBook[book] = (perBook[book] || 0) + 1;
+  }
+  let book = null;
+  for (const [b, n] of Object.entries(perBook)) {
+    if (book === null || n > perBook[book] || (n === perBook[book] && b < book)) book = b;
+  }
+  return { chapters, book };
+}
+
+/** Desafios que [uid] concluiu no mês (lado dele com `DoneAt` no mês). */
+function challengesDone(corners, month) {
+  const count = {};
+  for (const c of corners) {
+    for (const side of ['challenger', 'opponent']) {
+      const uid = c[`${side}Id`];
+      const done = c[`${side}DoneAt`];
+      const day = typeof done === 'string' ? done.slice(0, 7) : null;
+      if (uid && day === month) count[uid] = (count[uid] || 0) + 1;
+    }
+  }
+  return count;
+}
+
+/** Dupla viva em algum dia do mês (não acabou antes de ele começar). */
+function pairActiveIn(company, month) {
+  const end = company.endedAt;
+  if (!end) return true;
+  const ms = typeof end.toMillis === 'function' ? end.toMillis() : Date.parse(end);
+  if (!Number.isFinite(ms)) return true;
+  return caravan.brDay(ms) >= `${month}-01`;
+}
+
+/**
+ * Monta o fechamento a partir de dados já lidos. Puro (testável).
+ *
+ * people: Map uid → { name, record, completedOn, readOn, bibleHidden }
+ * leagueRows: [{ uid, steps }] (placar do app; pódio antes de 2027-01)
+ * companies: [{ hostId, guestId, endedAt }]
+ * corners: [{ challengerId, opponentId, challengerDoneAt, opponentDoneAt }]
+ */
+function buildClose(month, { people, leagueRows = [], companies = [], corners = [] }) {
+  const nameOf = (uid) => people.get(uid)?.name || null;
+  const days = [];
+  const reading = [];
+  const scenesBy = new Map();
+  const totals = new Map();
+  for (const [uid, p] of people) {
+    const t = caravan.monthTotals(p.record, p.completedOn, month);
+    totals.set(uid, t);
+    days.push({ uid, value: t.days });
+    scenesBy.set(uid, sceneDays(p.record, p.completedOn, month));
+    const r = readingOf(p.readOn, month);
+    reading.push({ uid, value: r.chapters, book: r.book, hidden: p.bibleHidden === true });
+  }
+
+  // Pódio
+  let podium;
+  if (month < SERVER_PODIUM_FROM) {
+    // Dezembro/2026: só 1.0.52+ grava o registro no servidor. Vale o placar
+    // do app, com o teto do que as cenas e a Fornalha do mês podem render.
+    const rows = [];
+    for (const row of leagueRows) {
+      const p = people.get(row.uid);
+      if (!p) continue;
+      const scenes = caravan.monthScenes(p.record, p.completedOn, month);
+      const cap = scenes * MAX_SCENE_STEPS + fornalhaSteps(p.record, month);
+      const steps = Math.min(Math.max(0, Math.round(row.steps || 0)), cap);
+      rows.push({ uid: row.uid, name: nameOf(row.uid), steps });
+    }
+    podium = { all: podiumOf(rows) };
+  } else {
+    // Um pódio por modo: cada pessoa no do seu modo principal.
+    podium = {};
+    for (const mode of MODES) {
+      const rows = [];
+      for (const [uid, t] of totals) {
+        if (t.mainMode !== mode) continue;
+        rows.push({ uid, name: nameOf(uid), steps: t.modeSteps[mode] || 0 });
+      }
+      podium[mode] = podiumOf(rows);
+    }
+  }
+
+  // Companheiro: dias em que os dois fizeram cena.
+  const pairs = [];
+  const seenPairs = new Set();
+  for (const c of companies) {
+    const a = c.hostId;
+    const b = c.guestId;
+    if (!a || !b || a === b || !people.has(a) || !people.has(b)) continue;
+    if (!pairActiveIn(c, month)) continue;
+    // A mesma dupla pode ter refeito a Companhia (código novo): conta uma vez.
+    const key = [a, b].sort().join('|');
+    if (seenPairs.has(key)) continue;
+    seenPairs.add(key);
+    const da = scenesBy.get(a);
+    const db = scenesBy.get(b);
+    let together = 0;
+    for (const d of da) if (db.has(d)) together++;
+    pairs.push({ uid: key, value: together, members: [a, b] });
+  }
+
+  const done = challengesDone(corners, month);
+  const challenges = [...people.keys()].map((uid) => ({ uid, value: done[uid] || 0 }));
+
+  const withName = (e) => ({ uid: e.uid, name: nameOf(e.uid) });
+  const titles = {};
+  const constante = topOf(days);
+  if (constante) titles.constante = { value: constante.value, winners: constante.winners.map(withName) };
+  const guardiao = topOf(reading);
+  if (guardiao) {
+    titles.guardiao = {
+      value: guardiao.value,
+      // Quem escondeu a Bíblia no perfil: o app mostra o título sem número
+      // nem livro.
+      winners: guardiao.winners.map((e) => ({ ...withName(e), book: e.book, hidden: e.hidden })),
+    };
+  }
+  const companheiro = topOf(pairs);
+  if (companheiro) {
+    titles.companheiro = {
+      value: companheiro.value,
+      pairs: companheiro.winners.map((e) => e.members.map((uid) => withName({ uid }))),
+    };
+  }
+  const desafiante = topOf(challenges);
+  if (desafiante) titles.desafiante = { value: desafiante.value, winners: desafiante.winners.map(withName) };
+
+  const walkers = days.filter((e) => e.value > 0).length;
+  return { month, podium, titles, walkers, winnerIds: winnerIdsOf({ podium, titles }) };
+}
+
+/** Todos os uids premiados (pódio + títulos). */
+function winnerIdsOf({ podium, titles }) {
+  const ids = new Set();
+  for (const list of Object.values(podium || {})) for (const e of list) ids.add(e.uid);
+  for (const t of Object.values(titles || {})) {
+    for (const w of t.winners || []) ids.add(w.uid);
+    for (const pair of t.pairs || []) for (const w of pair) ids.add(w.uid);
+  }
+  return [...ids].sort();
+}
+
+/**
+ * O que cada pessoa ganhou: [{ m, t, v, place?, mode?, book?, hidden? }].
+ * `t` = podium | constante | guardiao | companheiro | desafiante.
+ */
+function awardsByUid(close) {
+  const out = new Map();
+  const add = (uid, award) => {
+    if (!out.has(uid)) out.set(uid, []);
+    out.get(uid).push({ m: close.month, ...award });
+  };
+  for (const [mode, list] of Object.entries(close.podium)) {
+    for (const e of list) {
+      add(e.uid, { t: 'podium', v: e.steps, place: e.place, ...(mode === 'all' ? {} : { mode }) });
+    }
+  }
+  const { constante, guardiao, companheiro, desafiante } = close.titles;
+  for (const w of constante?.winners || []) add(w.uid, { t: 'constante', v: constante.value });
+  for (const w of guardiao?.winners || []) {
+    add(w.uid, { t: 'guardiao', v: guardiao.value, book: w.book, hidden: w.hidden === true });
+  }
+  for (const pair of companheiro?.pairs || []) {
+    for (const w of pair) {
+      const partner = pair.find((o) => o.uid !== w.uid);
+      add(w.uid, { t: 'companheiro', v: companheiro.value, with: partner?.uid || null });
+    }
+  }
+  for (const w of desafiante?.winners || []) add(w.uid, { t: 'desafiante', v: desafiante.value });
+  return out;
+}
+
+// ---- Leitura e gravação -----------------------------------------------------
+
+async function getAllDocs(db, refs) {
+  const out = [];
+  for (let i = 0; i < refs.length; i += 200) {
+    const chunk = refs.slice(i, i + 200);
+    if (chunk.length) out.push(...(await db.getAll(...chunk)));
+  }
+  return out;
+}
+
+/** Lê tudo o que o fechamento de [month] precisa. */
+async function loadInputs(db, month) {
+  const users = await db.collection('users').get();
+  const uids = users.docs.map((d) => d.id);
+  const [privs, records, states] = await Promise.all([
+    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/private/data`))),
+    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/sceneSteps`))),
+    getAllDocs(db, uids.map((uid) => db.doc(`moderation/${uid}`))),
+  ]);
+  const people = new Map();
+  users.docs.forEach((doc, i) => {
+    if (BLOCKED_STATES.has(states[i].data()?.state)) return;
+    const pub = doc.data() || {};
+    const priv = privs[i].data() || {};
+    people.set(doc.id, {
+      name: typeof pub.userName === 'string' ? pub.userName.trim() || null : null,
+      record: records[i].data()?.scenes || {},
+      completedOn: priv.missionCompletedOn || {},
+      readOn: priv.bibleChapterReadOn || {},
+      bibleHidden: pub.caravanProfilePrefs?.bible === false,
+      lang: priv.settings?.language,
+      notifications: priv.settings?.notifications !== false,
+    });
+  });
+
+  let leagueRows = [];
+  if (month < SERVER_PODIUM_FROM) {
+    const snap = await db.collection(`monthlyLeagues/${month}/players`).get();
+    leagueRows = snap.docs.map((d) => ({ uid: d.id, steps: d.data().steps ?? d.data().xp ?? 0 }));
+  }
+  const companies = (await db.collection('companies').get()).docs.map((d) => d.data());
+  // Desafio é semanal: basta olhar as semanas que começam perto do mês.
+  const from = caravan.addDays(`${month}-01`, -7);
+  const corners = (await db.collection('corners').where('weekStart', '>=', from).get()).docs.map(
+    (d) => d.data(),
+  );
+  return { people, leagueRows, companies, corners };
+}
+
+/**
+ * Fecha [month]. Já fechado: não mexe (congelado), salvo [force].
+ * [apply] false: só calcula (simulação), nada é gravado.
+ */
+async function settleMonth(db, FieldValue, month, { apply = true, force = false } = {}) {
+  if (!MONTH_RE.test(month)) throw new Error(`mês inválido: ${month}`);
+  const ref = db.doc(`caravanMonths/${month}`);
+  const existing = await ref.get();
+  if (existing.exists && !force) return { skipped: true, close: existing.data() };
+
+  const inputs = await loadInputs(db, month);
+  const close = buildClose(month, inputs);
+  if (!apply) return { skipped: false, close, inputs };
+
+  const batch = db.batch();
+  batch.set(ref, { ...close, settledAt: FieldValue.serverTimestamp() });
+  for (const [uid, awards] of awardsByUid(close)) {
+    const titleRef = db.doc(`caravanTitles/${uid}`);
+    const prev = (await titleRef.get()).data()?.titles || [];
+    // Refazer o mês (force) troca as entradas dele, sem duplicar.
+    const kept = prev.filter((a) => a.m !== month);
+    batch.set(titleRef, { titles: [...kept, ...awards], updatedAt: FieldValue.serverTimestamp() });
+  }
+  await batch.commit();
+  return { skipped: false, close, inputs };
+}
+
+// ---- Push -------------------------------------------------------------------
+
+const MONTH_NAMES = {
+  pt: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+};
+
+const TITLE_NAMES = {
+  pt: { podium: 'Pódio', constante: 'Constante', guardiao: 'Guardião', companheiro: 'Companheiro', desafiante: 'Desafiante' },
+  en: { podium: 'Podium', constante: 'Steadfast', guardiao: 'Keeper', companheiro: 'Companion', desafiante: 'Challenger' },
+  es: { podium: 'Podio', constante: 'Constante', guardiao: 'Guardián', companheiro: 'Compañero', desafiante: 'Desafiante' },
+};
+
+/** Texto do push para quem ganhou algo no mês. */
+function winnerCopy(month, awards, lang) {
+  const l = MONTH_NAMES[lang] ? lang : 'pt';
+  const monthName = MONTH_NAMES[l][Number(month.slice(5, 7)) - 1];
+  const names = [...new Set(awards.map((a) => TITLE_NAMES[l][a.t]))].join(' · ');
+  return {
+    pt: { title: `A Caravana de ${monthName} fechou`, body: `Você ficou com: ${names}. Veja no app.` },
+    en: { title: `The ${monthName} Caravan closed`, body: `You earned: ${names}. See it in the app.` },
+    es: { title: `La Caravana de ${monthName} cerró`, body: `Te quedaste con: ${names}. Míralo en la app.` },
+  }[l];
+}
+
+module.exports = {
+  SERVER_PODIUM_FROM,
+  MAX_SCENE_STEPS,
+  TITLES,
+  previousMonth,
+  monthToSettle,
+  topOf,
+  podiumOf,
+  sceneDays,
+  fornalhaSteps,
+  readingOf,
+  challengesDone,
+  pairActiveIn,
+  buildClose,
+  winnerIdsOf,
+  awardsByUid,
+  loadInputs,
+  settleMonth,
+  winnerCopy,
+};

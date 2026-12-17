@@ -285,6 +285,29 @@
       "learning": "int"
     }
   },
+  "memoryEntrySubtitle": {
+    "pt": "Versículos para guardar no coração",
+    "en": "Verses to keep in your heart",
+    "es": "Versículos para guardar en el corazón"
+  },
+  "memoryEntryReward": {
+    "pt": "até +{steps}",
+    "en": "up to +{steps}",
+    "es": "hasta +{steps}",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "memoryEntryDoneToday": {
+    "pt": "Feito hoje",
+    "en": "Done today",
+    "es": "Hecho hoy"
+  },
+  "memoryDoneOncePerDay": {
+    "pt": "Os passos do Memorizar contam no primeiro baralho do dia.",
+    "en": "Memorize steps count on the first deck of the day.",
+    "es": "Los pasos de Memorizar cuentan en el primer mazo del día."
+  },
   "profileSectionPresence": {
     "pt": "Presença",
     "en": "Presence",
@@ -1177,11 +1200,6 @@
     "pt": "Quantos favoritos e anotações (o texto fica só com você)",
     "en": "How many favorites and notes (the text stays with you)",
     "es": "Cuántos favoritos y notas (el texto queda contigo)"
-  },
-  "profileSectionQuestsHint": {
-    "pt": "Tarefas da semana em andamento",
-    "en": "This week's tasks in progress",
-    "es": "Tareas de la semana en curso"
   },
   "profileSectionGroupSealsHint": {
     "pt": "Selos \"Constante na semana\" dos grupos",

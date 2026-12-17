@@ -31,6 +31,7 @@ import '../models/corner_challenge.dart';
 import '../services/corner_service.dart';
 import '../services/league_service.dart';
 import '../services/progress_service.dart';
+import '../services/month_close_service.dart';
 import '../services/remote_config_service.dart';
 import '../services/room_service.dart';
 import '../services/subscription_service.dart';
@@ -43,7 +44,6 @@ import '../utils/liturgical_calendar.dart';
 import '../utils/plus_access.dart';
 import '../utils/trail_progress.dart';
 import '../utils/tomorrow_hook.dart';
-import '../models/daily_quest.dart';
 import '../widgets/app_sheet.dart';
 import '../widgets/season_walk_feature_card.dart';
 import '../widgets/juntos_inbox.dart';
@@ -53,7 +53,6 @@ import '../widgets/comeback_sheet.dart';
 import '../widgets/paused_scene_sheet.dart';
 import '../services/scene_checkpoint_service.dart';
 import '../widgets/daily_chest_sheet.dart';
-import '../widgets/daily_quests_card.dart';
 import '../widgets/hero_continue_card.dart';
 import '../widgets/home_path_light.dart';
 import '../widgets/home_path_list.dart';
@@ -74,7 +73,7 @@ import '../widgets/next_step_card.dart';
 import '../widgets/year_review_home_card.dart';
 import 'bible_reading_plan_screen.dart';
 import 'bible_screen.dart';
-import 'memory_screen.dart';
+import 'month_close_screen.dart';
 import 'paywall_screen.dart';
 import 'practice_screen.dart';
 import 'season_walk_screen.dart';
@@ -133,6 +132,8 @@ class _HomeScreenState extends State<HomeScreen>
   bool _panoramaMovePending = false;
   bool _chestOfferPending = false;
   bool _fornalhaOfferPending = false;
+  bool _monthCloseChecked = false;
+  bool _monthClosePending = false;
   String? _fornalhaWarmDay;
   String? _fornalhaOfferDay;
   DateTime? _fornalhaFlushAt;
@@ -607,10 +608,43 @@ class _HomeScreenState extends State<HomeScreen>
 
   /// O baú do dia chega sozinho (1×/dia) quando fica pronto, sem disputar
   /// a tela com outra folha; depois espera em "Ainda pelo caminho".
+  /// O mês da Caravana fechou (dia 2 a 15): uma folha, uma vez por mês,
+  /// antes do baú e da Fornalha. O botão abre o resumo em stories.
+  void _maybeOfferMonthClose(ProgressService progress) {
+    if (_monthCloseChecked || _autoSheetShown) return;
+    if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
+    if (progress.postSceneQuiet) return;
+    _monthCloseChecked = true;
+    final month = MonthCloseService.monthToShow();
+    if (month == null) return;
+    final backend = context.read<BackendService>();
+    if (!backend.isActive || GuestGate.isGuest(context)) return;
+    _monthClosePending = true;
+    () async {
+      try {
+        final service = MonthCloseService.instance;
+        if (await service.wasOpened(month)) return;
+        final close = await service.fetch(month);
+        if (close == null || close.isEmpty || !mounted || _autoSheetShown) {
+          return;
+        }
+        final route = ModalRoute.of(context);
+        if (route == null || !route.isCurrent) {
+          _monthCloseChecked = false; // algo por cima: tenta na próxima
+          return;
+        }
+        _autoSheetShown = true;
+        await showMonthCloseSheet(context, close);
+      } finally {
+        _monthClosePending = false;
+      }
+    }();
+  }
+
   void _maybeOfferChest(ProgressService progress) {
     if (_chestOfferPending || !progress.dailyChestAvailable) return;
     if (_fornalhaOfferPending || _autoSheetShown) return;
-    if (_panoramaMovePending) return;
+    if (_panoramaMovePending || _monthClosePending) return;
     if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
     if (progress.postSceneQuiet) return;
     _chestOfferPending = true;
@@ -673,7 +707,9 @@ class _HomeScreenState extends State<HomeScreen>
     if (!on) return;
     _warmFornalha();
     if (_fornalhaOfferPending || _autoSheetShown) return;
-    if (_chestOfferPending || _panoramaMovePending) return;
+    if (_chestOfferPending || _panoramaMovePending || _monthClosePending) {
+      return;
+    }
     final today = FornalhaService.dayKey();
     // Um teste por dia: sem isso, cada build relia o servidor.
     if (_fornalhaOfferDay == today) return;
@@ -754,43 +790,6 @@ class _HomeScreenState extends State<HomeScreen>
         ),
       ),
     );
-  }
-
-  void _openMemory() {
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute(builder: (_) => const MemoryScreen()));
-  }
-
-  /// Quests → ação certa (missão, Bíblia, memorizar).
-  void _onQuestTap(DailyQuest quest, {String? missionSlug}) {
-    switch (quest.id) {
-      case 'mission':
-      case 'accuracy':
-      case 'perfect':
-        if (missionSlug != null) {
-          widget.onOpenMission(missionSlug);
-        } else {
-          widget.onOpenTrilhas();
-        }
-        return;
-      case 'read':
-      case 'bookmark':
-        _openBible();
-        return;
-      case 'seasonal':
-        _openBible(LiturgicalCalendar.momentFor().focusRef);
-        return;
-      case 'memory':
-        _openMemory();
-        return;
-      default:
-        if (missionSlug != null) {
-          widget.onOpenMission(missionSlug);
-        } else {
-          widget.onOpenTrilhas();
-        }
-    }
   }
 
   /// Só grupo de verdade: formado, aberto e liberado.
@@ -1096,9 +1095,6 @@ class _HomeScreenState extends State<HomeScreen>
         : null;
     final juntos = JuntosInbox.pending(context);
     final mistakes = progress.mistakeQuestionIds.length;
-    final questsTotal = DailyQuestDefs.all.length;
-    final questsDone = goalMet ? DailyQuestsCard.doneCount(progress) : 0;
-    final questsAllDone = questsDone >= questsTotal;
     final reviewScenes = progress.weeklyReviewReady
         ? progress
               .missionsCompletedInWeek(progress.weeklyReviewWeekKey())
@@ -1188,26 +1184,6 @@ class _HomeScreenState extends State<HomeScreen>
           color: a.chrome,
           hot: true,
           onTap: () => widget.onOpenLeague?.call(),
-        ),
-      if (goalMet)
-        HomePathItem(
-          id: 'quests',
-          glyph: CinematicGlyph.target,
-          title: l10n.questDailyTitle,
-          art: 'assets/art/journey_parabolasMilagres.jpg',
-          caption:
-              '$questsDone/$questsTotal • '
-              '${questsAllDone ? l10n.questDone : l10n.homeQuestsExtraCaption}',
-          color: questsAllDone ? AppRoles.success : AppRoles.presence,
-          done: questsAllDone,
-          onTap: () => _openCardSheet(
-            DailyQuestsCard(
-              onQuestTap: (q) {
-                Navigator.of(context).pop();
-                _onQuestTap(q, missionSlug: missionSlug);
-              },
-            ),
-          ),
         ),
       // A fila de erros é grátis para todo mundo — inclusive assinante.
       // Uma revisão por vez: com a da semana na lista, os erros esperam.
@@ -1303,31 +1279,6 @@ class _HomeScreenState extends State<HomeScreen>
       context.read<RemoteConfigService>().challengeEnabled
       ? widget.onOpenDesafio
       : null;
-
-  Future<void> _openCardSheet(Widget card) {
-    // O card já é o painel (GlassCard próprio): sem AppSheetPanel, para não
-    // empilhar card dentro de card — só a casca e a alça do design system.
-    return showAppSheet<void>(
-      context,
-      builder: (context) {
-        final bottom = MediaQuery.paddingOf(context).bottom;
-        return Padding(
-          padding: EdgeInsets.fromLTRB(12, 0, 12, 12 + bottom),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              // Alça: mostra que a folha fecha arrastando para baixo.
-              const Padding(
-                padding: EdgeInsets.only(bottom: 10),
-                child: SheetGrabber(),
-              ),
-              Flexible(child: SingleChildScrollView(child: card)),
-            ],
-          ),
-        );
-      },
-    );
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -1454,6 +1405,7 @@ class _HomeScreenState extends State<HomeScreen>
       _maybeOfferPlus(progress);
       _maybeTeachGelo(progress);
       _maybeShowPanoramaMove(progress, trails);
+      _maybeOfferMonthClose(progress);
       _maybeOfferChest(progress);
     }
 

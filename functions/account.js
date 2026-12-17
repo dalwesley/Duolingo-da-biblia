@@ -208,6 +208,33 @@ async function detachAuthorship(db, uid) {
   }
 }
 
+/**
+ * Tira o nome de [uid] dos fechamentos do mês (`caravanMonths`). O lugar
+ * fica, sem nome nem uid: o pódio dos outros não muda.
+ */
+async function scrubMonthCloses(db, uid) {
+  const snap = await db.collection('caravanMonths').where('winnerIds', 'array-contains', uid).get();
+  const scrub = (e) => (e && e.uid === uid ? { ...e, uid: null, name: null } : e);
+  for (const doc of snap.docs) {
+    const d = doc.data();
+    const podium = {};
+    for (const [mode, list] of Object.entries(d.podium || {})) podium[mode] = (list || []).map(scrub);
+    const titles = {};
+    for (const [key, t] of Object.entries(d.titles || {})) {
+      titles[key] = {
+        ...t,
+        ...(t.winners ? { winners: t.winners.map(scrub) } : {}),
+        ...(t.pairs ? { pairs: t.pairs.map((pair) => pair.map(scrub)) } : {}),
+      };
+    }
+    await doc.ref.update({
+      podium,
+      titles,
+      winnerIds: (d.winnerIds || []).filter((id) => id !== uid),
+    });
+  }
+}
+
 async function purgeUserData(db, uid, logger) {
   const steps = [
     // Antes do perfil: o webhook do RevenueCat confere a lápide e não
@@ -221,6 +248,9 @@ async function purgeUserData(db, uid, logger) {
     // Saldo de meses ganhos por convite (referral.js). A marca de quem
     // convidou mora em users/{uid}/server e sai junto com o perfil.
     ['indicações', () => db.doc(`referralRewards/${uid}`).delete()],
+    // Títulos do mês: some o perfil de títulos e o nome nos fechamentos.
+    ['títulos', () => db.doc(`caravanTitles/${uid}`).delete()],
+    ['fechamentos', () => scrubMonthCloses(db, uid)],
     ['placares', async () => deleteRefs(db, await rankingRefs(db, uid))],
     ['grupos', () => leaveRooms(db, uid)],
     ['companhias', () => leaveCompanions(db, uid)],
@@ -245,4 +275,4 @@ async function purgeUserData(db, uid, logger) {
   return failed;
 }
 
-module.exports = { purgeUserData, rankingRefs, deleteRefs };
+module.exports = { purgeUserData, rankingRefs, deleteRefs, scrubMonthCloses };

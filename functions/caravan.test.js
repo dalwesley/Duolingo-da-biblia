@@ -241,7 +241,7 @@ test('syncProgress records server steps with the daily cap', async () => {
   assert.equal(row2.mainMode, 'profundezas');
 });
 
-test('Fornalha steps join the total and the main-mode podium, not scenes', () => {
+test('Fornalha steps join the total and the main-mode podium, and count days', () => {
   const record = {
     'a@caminhada': { d: '2026-12-01', s: 100, at: 1 },
     'fornalha:2026-12-01': { d: '2026-12-01', s: 50, at: 2 },
@@ -251,7 +251,7 @@ test('Fornalha steps join the total and the main-mode podium, not scenes', () =>
   assert.equal(t.steps, 180);
   assert.deepEqual(t.modeSteps, { caminhada: 180 });
   assert.deepEqual(t.modeScenes, { caminhada: 1 });
-  assert.equal(t.days, 1); // Fiel: só dias com cena
+  assert.equal(t.days, 2); // Constante: dias com cena ou Fornalha
 });
 
 test('acceptLog ignores fornalha keys sent by the app', () => {

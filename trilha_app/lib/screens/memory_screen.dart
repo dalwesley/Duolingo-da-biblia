@@ -24,6 +24,9 @@ import '../models/steps_rules.g.dart';
 class MemoryScreen extends StatefulWidget {
   const MemoryScreen({super.key});
 
+  /// Cartas por baralho (o passo do dia cresce com as firmes).
+  static const maxDeck = 10;
+
   @override
   State<MemoryScreen> createState() => _MemoryScreenState();
 }
@@ -38,6 +41,7 @@ class _MemoryScreenState extends State<MemoryScreen>
   bool _loading = true;
   int _known = 0;
   int _learning = 0;
+  int _earned = 0;
   bool _finished = false;
 
   late final AnimationController _pulse;
@@ -113,7 +117,7 @@ class _MemoryScreenState extends State<MemoryScreen>
         ),
       );
       seen.add(id);
-      if (deck.length >= 10) break;
+      if (deck.length >= MemoryScreen.maxDeck) break;
     }
 
     // Se tudo está mastered, oferece revisão do catálogo.
@@ -130,6 +134,7 @@ class _MemoryScreenState extends State<MemoryScreen>
       _finished = false;
       _known = 0;
       _learning = 0;
+      _earned = 0;
     });
     _flip.value = 0;
     _pulse.repeat(reverse: true);
@@ -170,7 +175,7 @@ class _MemoryScreenState extends State<MemoryScreen>
     }
 
     if (_index + 1 >= _deck.length) {
-      await progress.claimMemoryDeckSteps(
+      _earned = await progress.claimMemoryDeckSteps(
         StepsRules.bonusesMemoryDeckBase +
             _known * StepsRules.bonusesMemoryDeckPerKnown,
       );
@@ -230,6 +235,7 @@ class _MemoryScreenState extends State<MemoryScreen>
                         ? _DonePane(
                             known: _known,
                             learning: _learning,
+                            earned: _earned,
                             onAgain: _load,
                             onClose: () => Navigator.pop(context),
                           )
@@ -652,12 +658,14 @@ class _AnswerRow extends StatelessWidget {
 class _DonePane extends StatelessWidget {
   final int known;
   final int learning;
+  final int earned;
   final VoidCallback onAgain;
   final VoidCallback onClose;
 
   const _DonePane({
     required this.known,
     required this.learning,
+    required this.earned,
     required this.onAgain,
     required this.onClose,
   });
@@ -688,6 +696,16 @@ class _DonePane extends StatelessWidget {
             textAlign: TextAlign.center,
             style: AppTypography.body(color: a.textSecondary),
           ),
+          const SizedBox(height: AppSpace.md),
+          // Passos sempre à vista: o que rendeu agora, ou por que não rendeu.
+          if (earned > 0)
+            StepsReward(steps: earned)
+          else
+            Text(
+              context.l10n.memoryDoneOncePerDay,
+              textAlign: TextAlign.center,
+              style: AppTypography.body(size: 13, color: a.textFaint),
+            ),
           const SizedBox(height: AppSpace.xxl),
           CopperCta(
             label: context.l10n.commonTryAgain,
