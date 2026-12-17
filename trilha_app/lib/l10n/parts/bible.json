@@ -761,6 +761,33 @@
     "en": "Original languages, Strong's, concordance and references",
     "es": "Idiomas originales, Strong, concordancia y referencias"
   },
+  "bibleSceneHookChapter": {
+    "description": "Sobrancelha do card no fim do capítulo, quando há uma cena ligada ao trecho.",
+    "pt": "Cena neste capítulo",
+    "en": "Scene in this chapter",
+    "es": "Escena en este capítulo"
+  },
+  "bibleSceneHookPlay": {
+    "description": "Botão do card da cena na Bíblia: abre a cena para jogar.",
+    "pt": "Entrar na cena",
+    "en": "Enter the scene",
+    "es": "Entrar en la escena"
+  },
+  "bibleSceneHookVerse": {
+    "description": "Ação na folha do versículo, quando uma cena cobre aquele versículo.",
+    "pt": "Cena neste trecho",
+    "en": "Scene in this passage",
+    "es": "Escena en este pasaje"
+  },
+  "bibleSceneHookMore": {
+    "description": "Outras cenas ainda abertas no mesmo capítulo, além da que o card mostra.",
+    "pt": "{count, plural, =1{Mais 1 neste capítulo} other{Mais {count} neste capítulo}}",
+    "en": "{count, plural, =1{1 more in this chapter} other{{count} more in this chapter}}",
+    "es": "{count, plural, =1{1 más en este capítulo} other{{count} más en este capítulo}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
   "bibleReaderTextSize": {
     "pt": "Tamanho do texto",
     "en": "Text size",

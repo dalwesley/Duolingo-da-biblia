@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../data/postcard_index.dart';
+import '../data/scene_hook_index.dart';
 import '../l10n/app_language.dart';
 import '../models/bible_note.dart';
 import '../services/bible_service.dart';
@@ -21,6 +22,7 @@ import '../widgets/act_feel.dart';
 import '../widgets/app_sheet.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/bible_note_tag.dart';
+import '../widgets/bible_scene_hook.dart';
 import '../widgets/bible_passage_picker.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/postcard.dart';
@@ -85,12 +87,18 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
   /// Postais da caminhada por (livro, capítulo): selinho no versículo.
   Map<(int, int), List<BiblePostcardMark>> _postcards = const {};
 
-  /// Chrome (topo/dock) em notifier: esconder ao rolar não reconstrói o
+  /// Cenas ainda abertas, por capítulo, a partir do versículo de entrada.
+  SceneHookIndex _hooks = SceneHookIndex.empty;
+
+  /// Chrome (topo) em notifier: esconder ao rolar não reconstrói o
   /// PageView nem os versículos.
   final _chrome = ValueNotifier<bool>(true);
   ProgressService? _progress;
   bool get _chromeVisible => _chrome.value;
   final _scrollProgress = ValueNotifier<double>(0);
+
+  /// O cabeçalho (com o Ouvir) já saiu da tela: o Parar pode ancorar embaixo.
+  final _pastIntro = ValueNotifier<bool>(false);
 
   @override
   void initState() {
@@ -104,6 +112,7 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
     _progress?.commitBibleSpot();
     _pages?.dispose();
     _scrollProgress.dispose();
+    _pastIntro.dispose();
     _chrome.dispose();
     super.dispose();
   }
@@ -146,6 +155,13 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
     });
     _goTo(ref.bookIndex, ref.chapter, animate: false);
     unawaited(_loadPostcards());
+    unawaited(_loadHooks());
+  }
+
+  Future<void> _loadHooks() async {
+    final index = await SceneHookIndex.load();
+    if (!mounted) return;
+    setState(() => _hooks = index);
   }
 
   Future<void> _loadPostcards() async {
@@ -213,6 +229,7 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
     });
     _chrome.value = true;
     _scrollProgress.value = 0;
+    _pastIntro.value = false;
     if (old != null) {
       WidgetsBinding.instance.addPostFrameCallback((_) => old.dispose());
     }
@@ -240,10 +257,9 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
     setState(() => _chapter = page + 1);
     _chrome.value = true;
     _scrollProgress.value = 0;
+    _pastIntro.value = false;
     _onChapterShown();
   }
-
-  ({int bookIndex, int chapter})? get _next => _nextAfter(_chapter);
 
   ({int bookIndex, int chapter})? _nextAfter(int chapter) {
     if (chapter < _book.chapters.length) {
@@ -255,8 +271,8 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
     return null;
   }
 
-  ({int bookIndex, int chapter})? get _previous {
-    if (_chapter > 1) return (bookIndex: _bookIndex, chapter: _chapter - 1);
+  ({int bookIndex, int chapter})? _previousBefore(int chapter) {
+    if (chapter > 1) return (bookIndex: _bookIndex, chapter: chapter - 1);
     if (_bookIndex > 0) {
       final prev = _books![_bookIndex - 1];
       return (bookIndex: _bookIndex - 1, chapter: prev.chapters.length);
@@ -289,6 +305,10 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
     if (m.pixels <= 0 && !_chromeVisible) {
       _chrome.value = true;
     }
+    // O Ouvir do cabeçalho sai de vista por volta daqui; o Parar só então
+    // encosta embaixo, para não haver dois botões com o topo ainda na tela.
+    final past = m.pixels > 260;
+    if (past != _pastIntro.value) _pastIntro.value = past;
     return false;
   }
 
@@ -494,9 +514,14 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
                   highlightStart: showHl ? hl.start : null,
                   highlightEnd: showHl ? hl.end : null,
                   postcards: _postcards[(_bookIndex, chapter)] ?? const [],
+                  hookIndex: _hooks,
                   next: _nextAfter(chapter),
                   onComplete: _completeChapter,
+                  onPrevious: _previousBefore(chapter) == null
+                      ? null
+                      : () => _step(_previousBefore(chapter)),
                   onNext: () => _step(_nextAfter(chapter)),
+                  onListen: () => _toggleListen(book.chapters[chapter - 1]),
                   onListenFrom: _listenFrom,
                   onOpenRef: (bi, c, v) {
                     setState(() {
@@ -585,21 +610,29 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
             left: 0,
             right: 0,
             bottom: 0,
-            child: ValueListenableBuilder<bool>(
-              valueListenable: _chrome,
-              builder: (context, visible, child) => AnimatedSlide(
-                offset: visible ? Offset.zero : const Offset(0, 1.4),
-                duration: chromeDuration,
-                curve: AppMotion.enter,
-                child: child,
-              ),
-              child: _ReaderDock(
-                reading: reading,
-                chapterKey: _chapterKey,
-                onPrevious: _previous == null ? null : () => _step(_previous),
-                onNext: _next == null ? null : () => _step(_next),
-                onListen: () => _toggleListen(verses),
-              ),
+            child: ListenableBuilder(
+              listenable: Listenable.merge([TtsService.instance, _pastIntro]),
+              builder: (context, _) {
+                final tts = TtsService.instance;
+                final playing =
+                    tts.sequenceKey == _chapterKey && tts.isSpeaking;
+                if (!playing || !_pastIntro.value) {
+                  return const SizedBox.shrink();
+                }
+                return Padding(
+                  padding: EdgeInsets.only(
+                    bottom: MediaQuery.paddingOf(context).bottom + AppSpace.md,
+                  ),
+                  child: Center(
+                    child: _ListenChip(
+                      reading: reading,
+                      chapterKey: _chapterKey,
+                      onListen: () => _toggleListen(verses),
+                      floating: true,
+                    ),
+                  ),
+                );
+              },
             ),
           ),
         ],
@@ -635,9 +668,14 @@ class _ChapterPage extends StatefulWidget {
 
   /// Postais deste capítulo, em ordem de versículo.
   final List<BiblePostcardMark> postcards;
+
+  /// Cenas ligadas aos capítulos da Bíblia. O card usa as deste capítulo.
+  final SceneHookIndex hookIndex;
   final ({int bookIndex, int chapter})? next;
   final Future<void> Function() onComplete;
+  final VoidCallback? onPrevious;
   final VoidCallback onNext;
+  final VoidCallback onListen;
   final ValueChanged<int> onListenFrom;
   final void Function(int bookIndex, int chapter, int verse) onOpenRef;
 
@@ -650,9 +688,12 @@ class _ChapterPage extends StatefulWidget {
     required this.highlightStart,
     required this.highlightEnd,
     this.postcards = const [],
+    this.hookIndex = SceneHookIndex.empty,
     required this.next,
     required this.onComplete,
+    required this.onPrevious,
     required this.onNext,
+    required this.onListen,
     required this.onListenFrom,
     required this.onOpenRef,
   });
@@ -751,6 +792,14 @@ class _ChapterPageState extends State<_ChapterPage> {
   Future<void> _openVerse(int verse) async {
     ActHaptics.tap();
     setState(() => _selected = verse);
+    final progress = context.read<ProgressService>();
+    final scene = widget.hookIndex.pickVerse(
+      widget.bookIndex,
+      widget.chapter,
+      verse,
+      done: progress.sceneRevealed,
+      trailSlug: widget.hookIndex.activeTrailSlug(progress),
+    );
     await _showVerseActions(
       context,
       reading: widget.reading,
@@ -759,6 +808,7 @@ class _ChapterPageState extends State<_ChapterPage> {
       chapter: widget.chapter,
       verse: verse,
       text: _verses[verse - 1],
+      scene: scene,
       onListenFrom: () => widget.onListenFrom(verse),
       onOpenRef: widget.onOpenRef,
     );
@@ -858,6 +908,7 @@ class _ChapterPageState extends State<_ChapterPage> {
     required bool highlighted,
     required bool saved,
     required Color? noteColor,
+    required String? noteLabel,
     BiblePostcardMark? postcard,
   }) {
     final number = i + 1;
@@ -870,6 +921,7 @@ class _ChapterPageState extends State<_ChapterPage> {
       _speaking == number,
       saved,
       noteColor,
+      noteLabel,
       _verseKeys[i],
       postcard?.card.slug,
       pin,
@@ -887,6 +939,7 @@ class _ChapterPageState extends State<_ChapterPage> {
       speaking: _speaking == number,
       saved: saved,
       noteColor: noteColor,
+      noteLabel: noteLabel,
       postcard: postcard?.card,
       pin: pin,
       onPostcardTap: postcard == null
@@ -946,21 +999,32 @@ class _ChapterPageState extends State<_ChapterPage> {
       for (final k in bmSig.split('|'))
         if (k.isNotEmpty) int.tryParse(k.split(':').last) ?? -1,
     };
+    // Texto vai codificado: o select compara a string, e a nota pode ter
+    // "=" ou "|".
     final noteSig = context.select((ProgressService p) {
       final prefix = '${_book.abbrev.toLowerCase()}:${widget.chapter}:';
       return [
         for (final e in p.bibleNotes.entries)
-          if (e.key.startsWith(prefix) && e.value.tag != null)
-            '${e.key.split(':').last}=${e.value.tag!.id}',
+          if (e.key.startsWith(prefix) &&
+              !e.value.deleted &&
+              e.value.tag != null)
+            '${e.key.split(':').last}=${e.value.tag!.id}=${Uri.encodeComponent(e.value.text)}',
       ].join('|');
     });
-    final noteColors = <int, Color>{
-      for (final pair in noteSig.split('|'))
-        if (pair.contains('='))
-          int.tryParse(pair.split('=').first) ?? -1:
-              BibleNoteTag.fromId(pair.split('=').last)?.color ??
-              reading.verseNumber,
-    };
+    final notes = <int, ({Color color, String label})>{};
+    for (final pair in noteSig.split('|')) {
+      if (pair.isEmpty) continue;
+      final parts = pair.split('=');
+      if (parts.length < 3) continue;
+      final verse = int.tryParse(parts[0]);
+      final tag = BibleNoteTag.fromId(parts[1]);
+      if (verse == null || tag == null) continue;
+      final text = Uri.decodeComponent(parts.sublist(2).join('=')).trim();
+      notes[verse] = (
+        color: tag.color,
+        label: text.isEmpty ? bibleNoteTagLabel(context, tag) : text,
+      );
+    }
     if (!identical(_wordsFor, verses)) {
       _wordsFor = verses;
       _words = verses.fold<int>(0, (n, v) => n + v.split(' ').length);
@@ -973,45 +1037,74 @@ class _ChapterPageState extends State<_ChapterPage> {
     // +2: cabeçalho (0) e rodapé (último). Versos no meio, sob demanda.
     return ListView.builder(
       controller: _scroll,
-      padding: EdgeInsets.fromLTRB(side, pad.top + 96, side, pad.bottom + 120),
+      padding: EdgeInsets.fromLTRB(side, pad.top + 96, side, pad.bottom + 88),
       itemCount: verses.length + 2,
       itemBuilder: (context, index) {
         if (index == 0) {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              // Capítulo grande (✓ ao lado se já lido); embaixo versículos ·
-              // tempo e a versão aberta — tocar troca.
-              Semantics(
-                label: [
-                  context.l10n.bibleChapterLabel(widget.chapter),
-                  if (alreadyRead) context.l10n.bibleReaderReadTag,
-                ].join(', '),
-                excludeSemantics: true,
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Flexible(
-                      child: Text(
+              // Capítulo grande, com setas para o anterior e o próximo
+              // (✓ ao lado se já lido); embaixo versículos · tempo e a
+              // versão aberta — tocar troca.
+              Row(
+                children: [
+                  _RoundButton(
+                    tooltip: context.l10n.bibleReaderPrevChapter,
+                    reading: reading,
+                    onTap: widget.onPrevious,
+                    child: CinematicIcon(
+                      glyph: CinematicGlyph.back,
+                      size: AppMetrics.iconMd,
+                      accent: reading.ink,
+                      framed: false,
+                    ),
+                  ),
+                  Expanded(
+                    child: Semantics(
+                      label: [
                         context.l10n.bibleChapterLabel(widget.chapter),
-                        textAlign: TextAlign.center,
-                        style: AppTypography.display(
-                          size: 28,
-                          color: reading.ink,
-                        ),
+                        if (alreadyRead) context.l10n.bibleReaderReadTag,
+                      ].join(', '),
+                      excludeSemantics: true,
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Flexible(
+                            child: Text(
+                              context.l10n.bibleChapterLabel(widget.chapter),
+                              textAlign: TextAlign.center,
+                              style: AppTypography.display(
+                                size: 28,
+                                color: reading.ink,
+                              ),
+                            ),
+                          ),
+                          if (alreadyRead) ...[
+                            const SizedBox(width: 8),
+                            const CinematicIcon(
+                              glyph: CinematicGlyph.check,
+                              size: AppMetrics.iconMd,
+                              accent: AppRoles.success,
+                              framed: false,
+                            ),
+                          ],
+                        ],
                       ),
                     ),
-                    if (alreadyRead) ...[
-                      const SizedBox(width: 8),
-                      const CinematicIcon(
-                        glyph: CinematicGlyph.check,
-                        size: AppMetrics.iconMd,
-                        accent: AppRoles.success,
-                        framed: false,
-                      ),
-                    ],
-                  ],
-                ),
+                  ),
+                  _RoundButton(
+                    tooltip: context.l10n.bibleReaderNextChapter,
+                    reading: reading,
+                    onTap: widget.next == null ? null : widget.onNext,
+                    child: CinematicIcon(
+                      glyph: CinematicGlyph.chevron,
+                      size: AppMetrics.iconMd,
+                      accent: reading.ink,
+                      framed: false,
+                    ),
+                  ),
+                ],
               ),
               const SizedBox(height: AppSpace.xs),
               Text(
@@ -1022,6 +1115,21 @@ class _ChapterPageState extends State<_ChapterPage> {
                 textAlign: TextAlign.center,
                 style: reading.metaStyle,
               ),
+              const SizedBox(height: AppSpace.sm),
+              Center(
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    _ListenChip(
+                      reading: reading,
+                      chapterKey: _key,
+                      onListen: widget.onListen,
+                    ),
+                    const SizedBox(width: 8),
+                    _ListenSpeed(reading: reading),
+                  ],
+                ),
+              ),
               const SizedBox(height: 6),
               Center(
                 child: _VersionButton(
@@ -1030,7 +1138,7 @@ class _ChapterPageState extends State<_ChapterPage> {
                 ),
               ),
               // Embaixo da barra o 1º versículo já traz folga (padding 6 +
-              // entrelinha 1.72 ≈ 14): o espaço vai todo em cima, para o vão
+              // meia entrelinha ≈ 11): o espaço vai todo em cima, para o vão
               // ficar igual dos dois lados.
               const SizedBox(height: AppSpace.md + 2),
               _InlineTextSize(reading: reading),
@@ -1045,9 +1153,11 @@ class _ChapterPageState extends State<_ChapterPage> {
               _ChapterEnd(
                 reading: reading,
                 books: widget.books,
+                bookIndex: widget.bookIndex,
                 bookName: _book.name,
                 chapter: widget.chapter,
                 alreadyRead: alreadyRead,
+                hookIndex: widget.hookIndex,
                 next: widget.next,
                 onComplete: widget.onComplete,
                 onNext: widget.onNext,
@@ -1068,7 +1178,8 @@ class _ChapterPageState extends State<_ChapterPage> {
               i + 1 >= widget.highlightStart! &&
               i + 1 <= (widget.highlightEnd ?? widget.highlightStart!),
           saved: saved.contains(i + 1),
-          noteColor: noteColors[i + 1],
+          noteColor: notes[i + 1]?.color,
+          noteLabel: notes[i + 1]?.label,
           postcard: postcard,
         );
       },
@@ -1087,6 +1198,9 @@ class _VerseBlock extends StatelessWidget {
 
   /// Cor do tema da anotação — pinta fundo e fio, por cima do favorito.
   final Color? noteColor;
+
+  /// Texto da nota, ou o nome do tema quando a nota não tem texto.
+  final String? noteLabel;
 
   /// Versículo de uma cena com postal: fio dourado na margem esquerda, fora
   /// do bloco (o sublinhado é só do Strong; a borda do bloco é da anotação e
@@ -1110,6 +1224,7 @@ class _VerseBlock extends StatelessWidget {
     required this.speaking,
     required this.saved,
     required this.noteColor,
+    this.noteLabel,
     this.postcard,
     this.pin = false,
     this.onPostcardTap,
@@ -1122,13 +1237,11 @@ class _VerseBlock extends StatelessWidget {
   Widget build(BuildContext context) {
     final lit = selected || speaking || highlighted;
     final note = noteColor;
+    // A anotação pinta o texto na cor do tema (Promessa, Profecia…).
     final fill = lit
         ? reading.highlightFill
-        : note != null
-        ? note.withValues(alpha: reading.isDay ? 0.16 : 0.24)
-        : saved
-        ? reading.savedFill
         : reading.page.withValues(alpha: 0);
+    final marker = note?.withValues(alpha: reading.isDay ? 0.24 : 0.32);
     final motion = MediaQuery.disableAnimationsOf(context);
 
     final block = GestureDetector(
@@ -1138,36 +1251,56 @@ class _VerseBlock extends StatelessWidget {
       child: AnimatedContainer(
         duration: motion ? Duration.zero : const Duration(milliseconds: 260),
         curve: AppMotion.enter,
-        margin: const EdgeInsets.only(bottom: 2),
+        margin: EdgeInsets.only(
+          bottom: BibleReadingStyle.verseGap(MediaQuery.textScalerOf(context)),
+        ),
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
         decoration: BoxDecoration(
           color: fill,
           borderRadius: BorderRadius.circular(AppRadii.sm),
           border: Border(
             left: BorderSide(
-              width: note != null ? 3 : 2,
-              color:
-                  note ??
-                  (saved
-                      ? reading.verseNumber
-                      : reading.verseNumber.withValues(alpha: 0)),
+              width: 2,
+              color: reading.verseNumber.withValues(alpha: 0),
             ),
           ),
         ),
-        // Lendo em voz alta: só este bloco escuta a palavra falada.
-        child: speaking
-            ? ValueListenableBuilder<({int start, int end})?>(
-                valueListenable: TtsService.instance.wordRange,
-                builder: (context, range, _) =>
-                    _verseText(context, motion, range),
-              )
-            : _verseText(context, motion, null),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: speaking
+                  ? ValueListenableBuilder<({int start, int end})?>(
+                      valueListenable: TtsService.instance.wordRange,
+                      builder: (context, range, _) =>
+                          _verseText(context, motion, range, marker),
+                    )
+                  : _verseText(context, motion, null, marker),
+            ),
+            if (saved) ...[
+              const SizedBox(width: 6),
+              Padding(
+                padding: const EdgeInsets.only(top: 3),
+                child: CinematicIcon(
+                  glyph: CinematicGlyph.bookmark,
+                  size: AppMetrics.iconSm,
+                  accent: reading.ink,
+                  framed: false,
+                ),
+              ),
+            ],
+          ],
+        ),
       ),
     );
 
     return Semantics(
       button: true,
-      label: context.l10n.bibleVerseSemantics(number, text),
+      label: [
+        context.l10n.bibleVerseSemantics(number, text),
+        if (saved) context.l10n.bibleVerseSaved,
+        ?noteLabel,
+      ].join(' '),
       excludeSemantics: true,
       child: postcard == null
           ? block
@@ -1196,6 +1329,7 @@ class _VerseBlock extends StatelessWidget {
     BuildContext context,
     bool motion,
     ({int start, int end})? range,
+    Color? marker,
   ) {
     return _VerseText(
       number: number,
@@ -1208,6 +1342,69 @@ class _VerseBlock extends StatelessWidget {
       range: range,
       links: links,
       onWordTap: onWordTap,
+      marker: marker,
+    );
+  }
+}
+
+/// Número do versículo: selo do tamanho do dígito, canto de peça pequena,
+/// tinta do versículo. Largura fixa de propósito: dentro do WidgetSpan um
+/// maxWidth infinito estica o selo na linha inteira (o 10 virava uma barra).
+class _VerseIndex extends StatelessWidget {
+  final int number;
+  final BibleReadingStyle reading;
+  final bool speaking;
+
+  const _VerseIndex({
+    required this.number,
+    required this.reading,
+    this.speaking = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final verseInk = reading.verseStyle.color ?? reading.ink;
+    final label = '$number';
+    // Mais alto que 2× o raio xs: senão o canto fecha em círculo (1 dígito)
+    // ou pílula (2+). O dígito da Exo 2 senta na base; sobe um pouco.
+    const height = 22.0;
+    final width = switch (label.length) {
+      1 => 22.0,
+      2 => 30.0,
+      _ => 38.0,
+    };
+    return Padding(
+      padding: const EdgeInsets.only(right: 6),
+      child: SizedBox(
+        width: width,
+        height: height,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            color: verseInk.withValues(alpha: speaking ? 0.2 : 0.1),
+            borderRadius: BorderRadius.circular(AppRadii.xs),
+            border: Border.all(color: verseInk, width: 1),
+          ),
+          child: Center(
+            child: Transform.translate(
+              offset: const Offset(0, -0.5),
+              child: Text(
+                label,
+                textAlign: TextAlign.center,
+                textHeightBehavior: const TextHeightBehavior(
+                  applyHeightToFirstAscent: false,
+                  applyHeightToLastDescent: false,
+                ),
+                style: reading.numberStyle.copyWith(
+                  fontSize: 11,
+                  height: 1,
+                  letterSpacing: 0,
+                  color: verseInk,
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
@@ -1225,6 +1422,7 @@ class _VerseText extends StatefulWidget {
   final ({int start, int end})? range;
   final List<VerseWordLink> links;
   final ValueChanged<int>? onWordTap;
+  final Color? marker;
 
   const _VerseText({
     required this.number,
@@ -1237,6 +1435,7 @@ class _VerseText extends StatefulWidget {
     required this.range,
     required this.links,
     required this.onWordTap,
+    required this.marker,
   });
 
   @override
@@ -1265,12 +1464,11 @@ class _VerseTextState extends State<_VerseText> {
     final reading = widget.reading;
     final text = widget.text;
     final tap = widget.onWordTap!;
-    // Sublinhado fino e meio apagado: avisa que dá para tocar sem brigar
-    // com a leitura (grosso e cheio, metade das palavras gritava).
+    // Traço cheio na cor de link: o de 50% sumia no papel escuro.
     final marked = base.copyWith(
       decoration: TextDecoration.underline,
-      decorationColor: reading.linkInk.withValues(alpha: 0.5),
-      decorationThickness: 1.3,
+      decorationColor: reading.linkInk,
+      decorationThickness: 2,
     );
     final out = <InlineSpan>[];
     var cursor = 0;
@@ -1303,7 +1501,8 @@ class _VerseTextState extends State<_VerseText> {
     final text = widget.text;
     final postcard = widget.postcard;
     // O postal marca na margem (ver _VerseBlock): o sublinhado é só do Strong.
-    final base = reading.verseStyle;
+    // [marker] é o marca-texto: pinta a linha do texto, não um card.
+    final base = reading.verseStyle.copyWith(backgroundColor: widget.marker);
     final r = widget.range;
     final valid = r != null && r.start >= 0 && r.end <= text.length;
     // Lendo em voz alta, a marca da palavra falada manda.
@@ -1330,12 +1529,12 @@ class _VerseTextState extends State<_VerseText> {
                 ),
               ),
             ),
-          TextSpan(
-            text: '${widget.number}  ',
-            style: reading.numberStyle.copyWith(
-              fontSize: 12,
-              height: 1,
-              color: widget.speaking ? reading.ink : reading.verseNumber,
+          WidgetSpan(
+            alignment: PlaceholderAlignment.middle,
+            child: _VerseIndex(
+              number: widget.number,
+              reading: reading,
+              speaking: widget.speaking,
             ),
           ),
           if (linked)
@@ -1362,9 +1561,11 @@ class _VerseTextState extends State<_VerseText> {
 class _ChapterEnd extends StatelessWidget {
   final BibleReadingStyle reading;
   final List<BibleBook> books;
+  final int bookIndex;
   final String bookName;
   final int chapter;
   final bool alreadyRead;
+  final SceneHookIndex hookIndex;
   final ({int bookIndex, int chapter})? next;
   final Future<void> Function() onComplete;
   final VoidCallback onNext;
@@ -1372,9 +1573,11 @@ class _ChapterEnd extends StatelessWidget {
   const _ChapterEnd({
     required this.reading,
     required this.books,
+    required this.bookIndex,
     required this.bookName,
     required this.chapter,
     required this.alreadyRead,
+    required this.hookIndex,
     required this.next,
     required this.onComplete,
     required this.onNext,
@@ -1410,6 +1613,12 @@ class _ChapterEnd extends StatelessWidget {
                 expanded: true,
                 onTap: onComplete,
               ),
+        BibleSceneHookCard(
+          reading: reading,
+          index: hookIndex,
+          bookIndex: bookIndex,
+          chapter: chapter,
+        ),
         if (n != null && nextBook != null) ...[
           const SizedBox(height: AppSpace.md),
           Material(
@@ -1517,125 +1726,150 @@ class _RoundButton extends StatelessWidget {
   }
 }
 
-/// Doca flutuante — capítulo anterior, ouvir/parar, próximo.
-class _ReaderDock extends StatelessWidget {
+/// Ouvir / Parar o capítulo. No cabeçalho fica no fluxo da página; com
+/// [floating], ganha sombra para pousar sobre o texto enquanto lê.
+class _ListenChip extends StatelessWidget {
   final BibleReadingStyle reading;
   final String chapterKey;
-  final VoidCallback? onPrevious;
-  final VoidCallback? onNext;
   final VoidCallback onListen;
+  final bool floating;
 
-  const _ReaderDock({
+  const _ListenChip({
     required this.reading,
     required this.chapterKey,
-    required this.onPrevious,
-    required this.onNext,
     required this.onListen,
+    this.floating = false,
   });
 
   @override
   Widget build(BuildContext context) {
-    final bottom = MediaQuery.paddingOf(context).bottom;
-    return Padding(
-      padding: EdgeInsets.only(bottom: bottom + AppSpace.md),
-      child: Center(
-        child: MediaQuery.withClampedTextScaling(
+    return ListenableBuilder(
+      listenable: TtsService.instance,
+      builder: (context, _) {
+        final tts = TtsService.instance;
+        final playing = tts.sequenceKey == chapterKey && tts.isSpeaking;
+        final label = playing
+            ? context.l10n.bibleReaderStop
+            : context.l10n.bibleReaderListen;
+        final ink = playing ? reading.page : reading.ink;
+        return MediaQuery.withClampedTextScaling(
           maxScaleFactor: 1.2,
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
-            decoration: BoxDecoration(
-              color: reading.chrome,
-              borderRadius: BorderRadius.circular(AppRadii.pill),
-              border: Border.all(color: reading.chromeBorder),
-              boxShadow: [
-                BoxShadow(
-                  color: Colors.black.withValues(
-                    alpha: reading.isDay ? 0.12 : 0.4,
+          child: Semantics(
+            button: true,
+            label: label,
+            excludeSemantics: true,
+            child: Material(
+              color: Colors.transparent,
+              elevation: 0,
+              child: InkWell(
+                onTap: onListen,
+                borderRadius: BorderRadius.circular(AppRadii.pill),
+                child: Ink(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppSpace.lg,
+                    vertical: 8,
                   ),
-                  blurRadius: 18,
-                  offset: const Offset(0, 6),
+                  decoration: BoxDecoration(
+                    color: playing ? reading.ink : reading.chrome,
+                    borderRadius: BorderRadius.circular(AppRadii.pill),
+                    border: Border.all(
+                      color: playing ? reading.ink : reading.chromeBorder,
+                    ),
+                    boxShadow: floating
+                        ? [
+                            BoxShadow(
+                              color: Colors.black.withValues(
+                                alpha: reading.isDay ? 0.12 : 0.4,
+                              ),
+                              blurRadius: 18,
+                              offset: const Offset(0, 6),
+                            ),
+                          ]
+                        : null,
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      CinematicIcon(
+                        glyph: playing
+                            ? CinematicGlyph.stop
+                            : CinematicGlyph.echo,
+                        size: AppMetrics.iconMd,
+                        accent: ink,
+                        framed: false,
+                      ),
+                      const SizedBox(width: 8),
+                      Text(
+                        label,
+                        style: AppTypography.title(size: 14, color: ink),
+                      ),
+                    ],
+                  ),
                 ),
-              ],
-            ),
-            child: ListenableBuilder(
-              listenable: TtsService.instance,
-              builder: (context, _) {
-                final tts = TtsService.instance;
-                final playing = tts.sequenceKey == chapterKey || tts.isSpeaking;
-                return Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    _RoundButton(
-                      tooltip: context.l10n.bibleReaderPrevChapter,
-                      reading: reading,
-                      onTap: onPrevious,
-                      child: CinematicIcon(
-                        glyph: CinematicGlyph.back,
-                        size: AppMetrics.iconMd,
-                        accent: reading.ink,
-                        framed: false,
-                      ),
-                    ),
-                    Material(
-                      color: Colors.transparent,
-                      child: InkWell(
-                        onTap: onListen,
-                        borderRadius: BorderRadius.circular(AppRadii.pill),
-                        child: Ink(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: AppSpace.lg,
-                            vertical: 10,
-                          ),
-                          decoration: BoxDecoration(
-                            color: playing
-                                ? reading.ink
-                                : reading.ink.withValues(alpha: 0.08),
-                            borderRadius: BorderRadius.circular(AppRadii.pill),
-                          ),
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              CinematicIcon(
-                                glyph: playing
-                                    ? CinematicGlyph.stop
-                                    : CinematicGlyph.echo,
-                                size: AppMetrics.iconMd,
-                                accent: playing ? reading.page : reading.ink,
-                                framed: false,
-                              ),
-                              const SizedBox(width: 8),
-                              Text(
-                                playing
-                                    ? context.l10n.bibleReaderStop
-                                    : context.l10n.bibleReaderListen,
-                                style: AppTypography.title(
-                                  size: 14,
-                                  color: playing ? reading.page : reading.ink,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ),
-                    _RoundButton(
-                      tooltip: context.l10n.bibleReaderNextChapter,
-                      reading: reading,
-                      onTap: onNext,
-                      child: CinematicIcon(
-                        glyph: CinematicGlyph.chevron,
-                        size: AppMetrics.iconMd,
-                        accent: reading.ink,
-                        framed: false,
-                      ),
-                    ),
-                  ],
-                );
-              },
+              ),
             ),
           ),
-        ),
-      ),
+        );
+      },
+    );
+  }
+}
+
+/// Ritmo do Ouvir. Tocar passa para o próximo: devagar, normal, rápido.
+class _ListenSpeed extends StatelessWidget {
+  final BibleReadingStyle reading;
+
+  const _ListenSpeed({required this.reading});
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: TtsService.instance,
+      builder: (context, _) {
+        final speed = TtsService.instance.speed;
+        final factor = switch (speed) {
+          TtsSpeed.slow => '0.8×',
+          TtsSpeed.normal => '1.0×',
+          TtsSpeed.fast => '1.2×',
+        };
+        final name = switch (speed) {
+          TtsSpeed.slow => context.l10n.ttsSpeedSlow,
+          TtsSpeed.normal => context.l10n.ttsSpeedNormal,
+          TtsSpeed.fast => context.l10n.ttsSpeedFast,
+        };
+        return Semantics(
+          button: true,
+          label: name,
+          excludeSemantics: true,
+          child: Material(
+            color: Colors.transparent,
+            child: InkWell(
+              onTap: () {
+                ActHaptics.tap();
+                final order = TtsSpeed.values;
+                final next = order[(speed.index + 1) % order.length];
+                unawaited(TtsService.instance.setSpeed(next));
+              },
+              borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
+              child: Ink(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 8,
+                ),
+                decoration: BoxDecoration(
+                  color: reading.chipFill,
+                  borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
+                  border: Border.all(color: reading.pageBorder),
+                ),
+                child: Text(
+                  factor,
+                  style: AppTypography.title(size: 14, color: reading.ink),
+                ),
+              ),
+            ),
+          ),
+        );
+      },
     );
   }
 }
@@ -1684,6 +1918,7 @@ Future<void> _showVerseActions(
   required int chapter,
   required int verse,
   required String text,
+  required SceneHook? scene,
   required VoidCallback onListenFrom,
   required void Function(int bookIndex, int chapter, int verse) onOpenRef,
 }) async {
@@ -1721,9 +1956,17 @@ Future<void> _showVerseActions(
                   children: [
                     Text(
                       label,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
                       style: AppTypography.title(size: 14, color: reading.ink),
                     ),
-                    if (detail != null) Text(detail, style: reading.metaStyle),
+                    if (detail != null)
+                      Text(
+                        detail,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: reading.metaStyle,
+                      ),
                   ],
                 ),
               ),
@@ -1890,6 +2133,17 @@ Future<void> _showVerseActions(
               ],
             ),
             const SizedBox(height: AppSpace.md),
+            if (scene case final hook?)
+              BibleSceneHookCard(
+                reading: reading,
+                scene: hook,
+                onOpen: (slug) {
+                  Navigator.pop(ctx);
+                  if (context.mounted) {
+                    Navigator.of(context).pushNamed('/lesson', arguments: slug);
+                  }
+                },
+              ),
             action(
               glyph: CinematicGlyph.echo,
               label: context.l10n.bibleVerseListenFromHere,
@@ -2597,12 +2851,9 @@ class _ReadingPreviewState extends State<_ReadingPreview> {
               key: ValueKey('${t.id}|$text'),
               TextSpan(
                 children: [
-                  TextSpan(
-                    text: '105  ',
-                    style: reading.numberStyle.copyWith(
-                      fontSize: 12,
-                      height: 1,
-                    ),
+                  WidgetSpan(
+                    alignment: PlaceholderAlignment.middle,
+                    child: _VerseIndex(number: 105, reading: reading),
                   ),
                   TextSpan(text: text, style: reading.verseStyle),
                 ],
@@ -2668,19 +2919,69 @@ Future<void> _applyTranslation(
   );
 }
 
+/// Arraste horizontal que vence o PageView do capítulo: aceita no toque,
+/// antes da arena fechar, para o dedo na barra não virar de página.
+class _SliderDrag extends HorizontalDragGestureRecognizer {
+  @override
+  void addAllowedPointer(PointerDownEvent event) {
+    super.addAllowedPointer(event);
+    resolve(GestureDisposition.accepted);
+  }
+}
+
 /// Tamanho do texto no topo do capítulo: A− · barra · A+, compacto.
-class _InlineTextSize extends StatelessWidget {
+class _InlineTextSize extends StatefulWidget {
   final BibleReadingStyle reading;
 
   const _InlineTextSize({required this.reading});
 
   @override
+  State<_InlineTextSize> createState() => _InlineTextSizeState();
+}
+
+class _InlineTextSizeState extends State<_InlineTextSize> {
+  static const _min = 0.85;
+  static const _max = 1.35;
+
+  /// Passo do clique ao cruzar a barra (evita vibrar em todo pixel).
+  int? _tick;
+  bool _dirty = false;
+
+  double _fromDx(double dx, double width) {
+    const knob = _FontScaleTrack.knob;
+    final travel = width - knob;
+    if (travel <= 0) return _min;
+    final t = ((dx - knob / 2) / travel).clamp(0.0, 1.0);
+    final raw = _min + t * (_max - _min);
+    return (raw * 100).round() / 100;
+  }
+
+  void _preview(ProgressService progress, double next) {
+    if ((progress.settings.fontScale - next).abs() < 0.001) return;
+    final step = (next * 20).round();
+    if (_tick != step) {
+      _tick = step;
+      ActHaptics.tick();
+    }
+    _dirty = true;
+    progress.previewFontScale(next);
+  }
+
+  void _commit(ProgressService progress) {
+    _tick = null;
+    if (!_dirty) return;
+    _dirty = false;
+    progress.updateSettings(progress.settings);
+  }
+
+  @override
   Widget build(BuildContext context) {
     final progress = context.read<ProgressService>();
     final scale = context.select((ProgressService p) => p.settings.fontScale);
+    final reading = widget.reading;
 
     Future<void> setScale(double delta) async {
-      final next = (scale + delta).clamp(0.85, 1.35);
+      final next = (scale + delta).clamp(_min, _max);
       if (next == scale) return;
       ActHaptics.tap();
       await progress.updateSettings(
@@ -2718,14 +3019,121 @@ class _InlineTextSize extends StatelessWidget {
       children: [
         button('A−', scale > 0.86, -0.1),
         Expanded(
-          child: AppProgressBar(
-            value: (scale - 0.85) / 0.5,
-            height: 4,
-            color: reading.verseNumber,
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              final width = constraints.maxWidth;
+              return Semantics(
+                slider: true,
+                label: context.l10n.bibleReaderTextSize,
+                value: '${(scale * 100).round()}%',
+                onIncrease: scale < 1.34 ? () => setScale(0.1) : null,
+                onDecrease: scale > 0.86 ? () => setScale(-0.1) : null,
+                child: RawGestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  gestures: {
+                    _SliderDrag:
+                        GestureRecognizerFactoryWithHandlers<_SliderDrag>(
+                          _SliderDrag.new,
+                          (instance) {
+                            instance.dragStartBehavior = DragStartBehavior.down;
+                            instance.onStart = (d) {
+                              _preview(
+                                progress,
+                                _fromDx(d.localPosition.dx, width),
+                              );
+                            };
+                            instance.onUpdate = (d) {
+                              _preview(
+                                progress,
+                                _fromDx(d.localPosition.dx, width),
+                              );
+                            };
+                            instance.onEnd = (_) => _commit(progress);
+                            instance.onCancel = () => _commit(progress);
+                          },
+                        ),
+                  },
+                  child: _FontScaleTrack(
+                    t: ((scale - _min) / (_max - _min)).clamp(0.0, 1.0),
+                    color: reading.verseNumber,
+                    trackColor: Appearance.of(context).progressTrack,
+                  ),
+                ),
+              );
+            },
           ),
         ),
         button('A+', scale < 1.34, 0.1),
       ],
+    );
+  }
+}
+
+/// Trilho do tamanho do texto. O ponto fica visível nas duas pontas
+/// para dar onde segurar.
+class _FontScaleTrack extends StatelessWidget {
+  final double t;
+  final Color color;
+  final Color trackColor;
+
+  const _FontScaleTrack({
+    required this.t,
+    required this.color,
+    required this.trackColor,
+  });
+
+  static const knob = 16.0;
+  static const _track = 4.0;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      height: 36,
+      width: double.infinity,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final w = constraints.maxWidth;
+          final travel = (w - knob).clamp(0.0, w);
+          final left = travel * t.clamp(0.0, 1.0);
+          return Stack(
+            alignment: Alignment.centerLeft,
+            children: [
+              Container(
+                height: _track,
+                decoration: BoxDecoration(
+                  color: trackColor,
+                  borderRadius: BorderRadius.circular(AppRadii.pill),
+                ),
+              ),
+              Container(
+                width: left + knob / 2,
+                height: _track,
+                decoration: BoxDecoration(
+                  color: color,
+                  borderRadius: BorderRadius.circular(AppRadii.pill),
+                ),
+              ),
+              Positioned(
+                left: left,
+                child: Container(
+                  width: knob,
+                  height: knob,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: color,
+                    boxShadow: [
+                      BoxShadow(
+                        color: color.withValues(alpha: 0.7),
+                        blurRadius: 8,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          );
+        },
+      ),
     );
   }
 }

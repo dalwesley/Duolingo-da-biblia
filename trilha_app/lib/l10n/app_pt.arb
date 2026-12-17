@@ -404,6 +404,27 @@
   "bibleReaderTextSize": "Tamanho do texto",
   "bibleReaderUpNext": "A seguir",
   "bibleReaderVersion": "Versão",
+  "bibleSceneHookChapter": "Cena neste capítulo",
+  "@bibleSceneHookChapter": {
+    "description": "Sobrancelha do card no fim do capítulo, quando há uma cena ligada ao trecho."
+  },
+  "bibleSceneHookMore": "{count, plural, =1{Mais 1 neste capítulo} other{Mais {count} neste capítulo}}",
+  "@bibleSceneHookMore": {
+    "description": "Outras cenas ainda abertas no mesmo capítulo, além da que o card mostra.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bibleSceneHookPlay": "Entrar na cena",
+  "@bibleSceneHookPlay": {
+    "description": "Botão do card da cena na Bíblia: abre a cena para jogar."
+  },
+  "bibleSceneHookVerse": "Cena neste trecho",
+  "@bibleSceneHookVerse": {
+    "description": "Ação na folha do versículo, quando uma cena cobre aquele versículo."
+  },
   "bibleSearchBookHit": "Livro",
   "bibleSearchButtonHint": "Buscar livro, versículo ou palavra…",
   "bibleSearchButtonSemantics": "Buscar livro ou versículo",

@@ -534,6 +534,26 @@ class AppLocalizationsEs extends AppLocalizations {
   String get bibleReaderVersion => 'Versión';
 
   @override
+  String get bibleSceneHookChapter => 'Escena en este capítulo';
+
+  @override
+  String bibleSceneHookMore(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count más en este capítulo',
+      one: '1 más en este capítulo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bibleSceneHookPlay => 'Entrar en la escena';
+
+  @override
+  String get bibleSceneHookVerse => 'Escena en este pasaje';
+
+  @override
   String get bibleSearchBookHit => 'Libro';
 
   @override

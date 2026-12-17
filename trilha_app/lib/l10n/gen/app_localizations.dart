@@ -892,6 +892,30 @@ abstract class AppLocalizations {
   /// **'Versão'**
   String get bibleReaderVersion;
 
+  /// Sobrancelha do card no fim do capítulo, quando há uma cena ligada ao trecho.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cena neste capítulo'**
+  String get bibleSceneHookChapter;
+
+  /// Outras cenas ainda abertas no mesmo capítulo, além da que o card mostra.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Mais 1 neste capítulo} other{Mais {count} neste capítulo}}'**
+  String bibleSceneHookMore(int count);
+
+  /// Botão do card da cena na Bíblia: abre a cena para jogar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar na cena'**
+  String get bibleSceneHookPlay;
+
+  /// Ação na folha do versículo, quando uma cena cobre aquele versículo.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cena neste trecho'**
+  String get bibleSceneHookVerse;
+
   /// No description provided for @bibleSearchBookHit.
   ///
   /// In pt, this message translates to:

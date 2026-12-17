@@ -535,8 +535,10 @@ class ProgressService extends ChangeNotifier {
   bool bibleSepia = false;
 
   /// Leitor da Bíblia: palavras ligadas ao original (Strong) ficam marcadas
-  /// e abrem o estudo direto na palavra.
-  bool bibleStrongMarks = true;
+  /// e abrem o estudo direto na palavra. Desligado por padrão: metade das
+  /// palavras sublinhadas cansava a leitura; o Original segue no toque do
+  /// versículo.
+  bool bibleStrongMarks = false;
 
   /// Referências compartilhadas ("Lucas 1:1"), mais recentes primeiro.
   List<String> sharedVerses = [];
@@ -1381,7 +1383,7 @@ class ProgressService extends ChangeNotifier {
     );
     lastBibleSpot = prefs.getString(_keyLastBibleSpot);
     bibleSepia = prefs.getBool(_keyBibleSepia) ?? false;
-    bibleStrongMarks = prefs.getBool(_keyBibleStrongMarks) ?? true;
+    bibleStrongMarks = prefs.getBool(_keyBibleStrongMarks) ?? false;
     await _debugRestoreSeasonToday(prefs);
     // Instalação nova sem preferência salva → Automático (segue o horário).
     if (_freshInstall && prefs.getString(_keyAppearanceMode) == null) {
@@ -5556,6 +5558,15 @@ class ProgressService extends ChangeNotifier {
     if (preferred.isEmpty || isPlaceholderUserName(preferred)) return false;
     await setUserName(preferred);
     return true;
+  }
+
+  /// Escala tipográfica na hora, sem gravar. O arraste persiste no soltar
+  /// com [updateSettings].
+  void previewFontScale(double scale) {
+    final next = scale.clamp(0.85, 1.35);
+    if ((settings.fontScale - next).abs() < 0.0001) return;
+    settings = settings.copyWith(fontScale: next);
+    notifyListeners();
   }
 
   Future<void> updateSettings(AppSettings newSettings) async {

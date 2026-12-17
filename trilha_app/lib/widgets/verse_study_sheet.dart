@@ -1015,8 +1015,14 @@ class _WordRibbon extends StatelessWidget {
       for (final t in tokens)
         if (!isPunctuationStrong(t.strong)) t,
     ];
+    // A lista estica o chip na vertical. Hebraico 22×1,2 + glosa 10×1,2,
+    // vão de 2, padding 18 (o traço de 1,5 já sai desse padding) e a
+    // margem da lista. 2 px sobram para o arredondamento do pixel.
+    final scale = MediaQuery.textScalerOf(context).scale(1);
+    final scaled =
+        (22 * 1.2 + 10 * 1.2) * scale + 2 + 18 + (2 + 8) + 2;
     return SizedBox(
-      height: 76,
+      height: scaled < 76 ? 76 : scaled,
       child: ListView.separated(
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.fromLTRB(16, 2, 16, 8),
@@ -1245,6 +1251,9 @@ class _TokenChip extends StatelessWidget {
     final accent = Appearance.of(context).selected;
     final label = gloss.isEmpty ? token.strong : gloss;
     final a = Appearance.of(context);
+    // O Ink soma a borda ao padding. Tirar a espessura daqui mantém o
+    // miolo igual no chip escolhido (1,5) e nos outros (1).
+    final borderWidth = selected ? 1.5 : 1.0;
 
     return AnimatedOpacity(
       duration: AppMotion.quick,
@@ -1257,7 +1266,12 @@ class _TokenChip extends StatelessWidget {
           child: ConstrainedBox(
             constraints: const BoxConstraints(minWidth: 76),
             child: Ink(
-              padding: const EdgeInsets.fromLTRB(12, 10, 12, 8),
+              padding: EdgeInsets.fromLTRB(
+                12,
+                10 - borderWidth,
+                12,
+                8 - borderWidth,
+              ),
               decoration: BoxDecoration(
                 color: selected
                     ? AppMetrics.accentFill(color: accent, alpha: 0.12)
@@ -1267,7 +1281,7 @@ class _TokenChip extends StatelessWidget {
                   color: selected
                       ? AppMetrics.accentBorder(color: accent, alpha: 0.7)
                       : (inVerse ? a.cardBorder : a.insetBorder),
-                  width: selected ? 1.5 : 1,
+                  width: borderWidth,
                 ),
               ),
               child: Column(
@@ -1301,7 +1315,7 @@ class _TokenChip extends StatelessWidget {
                       color: selected
                           ? accent
                           : (inVerse ? a.textSecondary : a.textFaint),
-                    ),
+                    ).copyWith(height: 1.2),
                   ),
                 ],
               ),

@@ -235,31 +235,9 @@ class BibleContinueHero extends StatelessWidget {
                     : null,
               ),
               const SizedBox(height: AppSpace.xs),
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      reference,
-                      style: AppTypography.display(size: 28, color: a.text),
-                    ),
-                  ),
-                  Container(
-                    width: 40,
-                    height: 40,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: tone.withValues(alpha: 0.18),
-                      border: Border.all(color: tone.withValues(alpha: 0.7)),
-                    ),
-                    alignment: Alignment.center,
-                    child: CinematicIcon(
-                      glyph: CinematicGlyph.chevron,
-                      size: 18,
-                      accent: Colors.white,
-                      framed: false,
-                    ),
-                  ),
-                ],
+              Text(
+                reference,
+                style: AppTypography.display(size: 28, color: a.text),
               ),
               // No plano, o nome dele no lugar do gênero: o capítulo é
               // do plano, não da leitura livre.

@@ -68,7 +68,14 @@ class BibleReadingStyle {
   });
 
   static const baseSize = 21.0;
-  static const lineHeight = 1.72;
+  // Linhas de um versículo mais juntas (1.72 deixava buracos entre elas);
+  // o vão ENTRE versículos fica igual ao de antes via [verseGap].
+  static const lineHeight = 1.45;
+
+  /// Margem embaixo de cada versículo: devolve o que a entrelinha menor
+  /// tirou (1.72 → 1.45 da fonte), para o respiro entre versículos não mudar.
+  static double verseGap(TextScaler scaler) =>
+      2 + scaler.scale(baseSize) * (1.72 - lineHeight);
 
   /// Cormorant é fina: no papel escuro vai meio passo mais cheia (w600)
   /// e num branco quente, que ofusca menos que o branco frio da interface.
