@@ -241,11 +241,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Tempo nenhum, na espera"
+          "text": "O mesmo tempo dos primeiros"
         },
         {
           "id": "b",
-          "text": "O dia todo, sob fadiga e calor"
+          "text": "Meio dia, sob o calor forte"
         },
         {
           "id": "c",
@@ -253,7 +253,7 @@
         },
         {
           "id": "d",
-          "text": "O mesmo tempo dos primeiros"
+          "text": "O dia todo, sob fadiga e calor"
         }
       ],
       "correctOptionId": "c",
@@ -261,9 +261,9 @@
       "evidenceSpan": "trabalharam apenas uma hora",
       "feedbackCorrect": "A queixa diz que os últimos trabalharam apenas uma hora.",
       "feedbackWrong": {
-        "a": "Eles trabalharam. A queixa fala de uma hora, não de espera vazia.",
-        "b": "O dia inteiro, com fadiga e calor, é o que os primeiros dizem de si.",
-        "d": "O texto não iguala o tempo. Os últimos trabalharam uma hora."
+        "a": "O texto não iguala o tempo. Os últimos trabalharam uma hora.",
+        "b": "A queixa de Mateus 20:12 diz que os últimos trabalharam apenas uma hora.",
+        "d": "O dia inteiro, com fadiga e calor, é o que os primeiros dizem de si."
       },
       "hint": "Leia o tempo que a queixa atribui aos últimos.",
       "learningObjective": "Observar por quanto tempo os últimos trabalharam, segundo a queixa.",

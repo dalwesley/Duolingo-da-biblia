@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Julga a favor do rico"
+          "text": "Julga pelo tamanho da oferta"
         },
         {
           "id": "b",
-          "text": "Ignora o pobre e o rico"
+          "text": "Julga a favor do rico"
         },
         {
           "id": "c",
@@ -257,7 +257,7 @@
         },
         {
           "id": "d",
-          "text": "Favorece sempre o rico"
+          "text": "Ignora o pobre e o rico"
         }
       ],
       "correctOptionId": "c",
@@ -265,9 +265,9 @@
       "evidenceSpan": "nem considera o rico mais do que o pobre",
       "feedbackCorrect": "Rico e pobre são obra das mãos dele, sem acepção.",
       "feedbackWrong": {
-        "a": "Jó 34:19 diz que Deus não considera o rico mais do que o pobre.",
-        "b": "Ele não faz acepção, mas não ignora.",
-        "d": "O texto nega favor ao rico."
+        "a": "Jó 34:19 diz que Deus não faz acepção de pessoas, nem do rico sobre o pobre.",
+        "b": "Jó 34:19 diz que Deus não considera o rico mais do que o pobre.",
+        "d": "Ele não faz acepção, mas não ignora."
       },
       "hint": "Leia a comparação entre rico e pobre.",
       "learningObjective": "Observar a imparcialidade de Deus.",

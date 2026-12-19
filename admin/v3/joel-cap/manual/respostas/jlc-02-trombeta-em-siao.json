@@ -169,13 +169,13 @@
         { "id": "a", "text": "Como o jardim do Éden" },
         { "id": "b", "text": "Um deserto assolado" },
         { "id": "c", "text": "Como a alva nos montes" },
-        { "id": "d", "text": "Fogo que vai adiante" }
+        { "id": "d", "text": "Como um campo de trigo maduro" }
       ],
       "correctOptionId": "b",
       "feedbackWrong": {
         "a": "O jardim do Éden descreve o que está diante, não atrás.",
         "c": "A alva descreve o povo em 2:2, não a terra atrás.",
-        "d": "O fogo devorador vai diante; atrás a terra é deserto."
+        "d": "Atrás do avanço a terra fica um deserto assolado, não um campo de trigo."
       }
     },
     {
@@ -235,12 +235,12 @@
       "options": [
         { "id": "a", "text": "Alerta do Dia próximo" },
         { "id": "b", "text": "Clamor baixo no monte" },
-        { "id": "c", "text": "A terra toca a trombeta" }
+        { "id": "c", "text": "Festa de colheita em Sião" }
       ],
       "correctOptionId": "a",
       "feedbackWrong": {
         "b": "O texto manda clamar em alta voz.",
-        "c": "A trombeta é em Sião; os habitantes é que tremem."
+        "c": "A trombeta chama ao tremor e ao alerta, não à festa."
       }
     },
     {

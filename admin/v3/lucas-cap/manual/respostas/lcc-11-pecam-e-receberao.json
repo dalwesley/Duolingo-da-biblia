@@ -162,7 +162,7 @@
         { "id": "a", "text": "Não conhece a pessoa que bate à porta" },
         { "id": "b", "text": "A porta está fechada e os filhos estão na cama" },
         { "id": "c", "text": "Não há pão guardado dentro da casa" },
-        { "id": "d", "text": "Jesus mandou recusar pedido feito de noite" }
+        { "id": "d", "text": "Já tinha dado pão a outros naquela noite" }
       ],
       "correctOptionId": "b",
       "evidenceSpan": "a porta já está fechada, e meus filhos estão comigo na cama",
@@ -170,7 +170,7 @@
       "feedbackWrong": {
         "a": "O texto não fala em desconhecimento. Ele reclama da importunação.",
         "c": "A falta de pão está no pedido de fora, não nesta recusa.",
-        "d": "Jesus não manda recusar. Quem alega isso é o homem de dentro."
+        "d": "Lucas 11:7 traz o homem alegando porta fechada e filhos na cama, não ter dado pão a outros."
       },
       "hint": "Leia os motivos ditos de dentro da casa.",
       "learningObjective": "Identificar a alegação de quem não quer se levantar.",

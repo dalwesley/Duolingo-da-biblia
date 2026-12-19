@@ -465,15 +465,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Para consagrar só a base do altar"
-        },
-        {
-          "id": "b",
           "text": "Para deixar o sangue guardado ali"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Para marcar o lugar do sacerdote"
+        },
+        {
+          "id": "c",
+          "text": "Para purificar o povo reunido no pátio"
         },
         {
           "id": "d",
@@ -485,9 +485,9 @@
       "evidenceSpan": "e purificou o altar",
       "feedbackCorrect": "O próprio altar precisava ser purificado.",
       "feedbackWrong": {
-        "a": "O sangue vai nos chifres e na base, para purificar e consagrar o altar.",
-        "b": "O sangue purifica e consagra o altar; o restante é derramado na base.",
-        "c": "O sangue não marca lugar."
+        "a": "O sangue purifica e consagra o altar; o restante é derramado na base.",
+        "b": "O sangue não marca lugar.",
+        "c": "Levítico 8:15 diz que o sangue purificou e consagrou o altar, não o povo."
       },
       "hint": "Veja os dois verbos que Moisés aplica ao altar.",
       "learningObjective": "Escolher a leitura que o texto sustenta (8:15).",

@@ -166,7 +166,7 @@
         { "id": "a", "text": "O nardo dela exala perfume" },
         { "id": "b", "text": "O rei exala o nardo dela" },
         { "id": "c", "text": "A mesa esconde o perfume" },
-        { "id": "d", "text": "Os caibros perfumam a mesa" }
+        { "id": "d", "text": "O rei perfuma a mesa com nardo" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "o meu nardo exala o seu perfume",
@@ -174,7 +174,7 @@
       "feedbackWrong": {
         "b": "O nardo dela é que exala, enquanto o rei está à mesa.",
         "c": "O nardo exala enquanto o rei está à mesa.",
-        "d": "Os caibros estão em 1:17; aqui o nardo exala."
+        "d": "O texto diz que o nardo é dela e exala perfume enquanto o rei está à mesa."
       },
       "hint": "Veja o que o nardo faz no versículo.",
       "learningObjective": "Reconhecer o perfume no momento da mesa.",

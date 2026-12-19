@@ -152,17 +152,17 @@
       "verseRef": "João 19:18",
       "options": [
         { "id": "a", "text": "Jesus fica no meio de outros dois" },
-        { "id": "b", "text": "Jesus é crucificado com o lugar vazio" },
+        { "id": "b", "text": "Jesus fica ao lado de um só" },
         { "id": "c", "text": "Os dois companheiros é que são crucificados" },
-        { "id": "d", "text": "Jesus escreve o título e parte" }
+        { "id": "d", "text": "Jesus fica atrás dos outros dois" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "e Jesus no meio",
       "feedbackCorrect": "O texto põe Jesus no meio, com um crucificado de cada lado.",
       "feedbackWrong": {
-        "b": "Havia outros dois, um de cada lado. Jesus não estava isolado.",
+        "b": "Jo 19:18 diz que crucificaram dois com ele, um de cada lado, e Jesus no meio.",
         "c": "Os dois foram crucificados com ele, e Jesus ficou no meio.",
-        "d": "Quem escreve o título é Pilatos, em outro versículo."
+        "d": "Jo 19:18 diz que Jesus ficou no meio, um de cada lado."
       },
       "hint": "Leia o fim do versículo, depois dos outros dois.",
       "learningObjective": "Observar que Jesus foi crucificado no meio de outros dois.",
@@ -217,7 +217,7 @@
       "passageA": { "ref": "João 19:19" },
       "passageB": { "ref": "Contexto", "text": "No alto da cruz há um escrito com o nome de Jesus." },
       "options": [
-        { "id": "a", "text": "Jesus escondido na placa" },
+        { "id": "a", "text": "Jesus chamado de profeta" },
         { "id": "b", "text": "Jesus chamado de rei" },
         { "id": "c", "text": "Pedido para mudar a frase" }
       ],
@@ -225,7 +225,7 @@
       "evidenceSpan": "JESUS NAZARENO, O REI DOS JUDEUS",
       "feedbackCorrect": "O escrito no alto da cruz chama Jesus de rei dos judeus.",
       "feedbackWrong": {
-        "a": "O título não esconde Jesus. Ele traz o nome e o título de rei.",
+        "a": "Jo 19:19 diz que o título era Jesus Nazareno, o Rei dos Judeus.",
         "c": "O pedido para mudar a frase vem depois. Aqui o título é escrito."
       },
       "hint": "Leia o que a placa diz depois do nome de Jesus.",
@@ -275,7 +275,7 @@
       "verseRef": "João 19:21",
       "options": [
         { "id": "a", "text": "Que a frase diga só que ele afirmou ser rei" },
-        { "id": "b", "text": "Que o título seja elogiado pelos sacerdotes" },
+        { "id": "b", "text": "Que o título seja escrito em outra língua" },
         { "id": "c", "text": "Que a placa seja retirada da cruz" },
         { "id": "d", "text": "Que Jesus seja solto por causa do título" }
       ],
@@ -283,7 +283,7 @@
       "evidenceSpan": "mas sim que ele afirmou",
       "feedbackCorrect": "Eles não querem rei dos judeus, e sim que ele afirmou ser rei.",
       "feedbackWrong": {
-        "b": "Eles não elogiam o título. Pedem para não escrever rei dos judeus.",
+        "b": "Jo 19:21 mostra os sacerdotes pedindo que a frase diga que ele afirmou ser rei.",
         "c": "Eles não pedem para tirar a placa. Pedem outra frase.",
         "d": "O pedido é sobre o que está escrito, não sobre soltar Jesus."
       },

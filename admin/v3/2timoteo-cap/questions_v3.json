@@ -596,15 +596,15 @@
     "options": [
       {
         "id": "a",
-        "text": "O prisioneiro Paulo deve ser escondido"
-      },
-      {
-        "id": "b",
         "text": "Participar das aflições é opcional e tolo"
       },
       {
+        "id": "b",
+        "text": "Timóteo deve esperar Paulo sair da prisão"
+      },
+      {
         "id": "c",
-        "text": "A covardia é o dom principal de Deus"
+        "text": "O prisioneiro Paulo deve ser escondido"
       },
       {
         "id": "d",
@@ -616,9 +616,9 @@
     "evidenceSpan": "mas de poder, de amor e de moderação",
     "feedbackCorrect": "Poder, amor e moderação sustentam testemunho e participação nas aflições.",
     "feedbackWrong": {
-      "a": "Não se envergonhar de Paulo, o prisioneiro.",
-      "b": "O texto manda participar das aflições.",
-      "c": "Deus não deu covardia."
+      "a": "O texto manda participar das aflições.",
+      "b": "Paulo manda não ter vergonha do testemunho e participar das aflições pelo evangelho.",
+      "c": "Não se envergonhar de Paulo, o prisioneiro."
     },
     "hint": "Una o que Deus deu com o que Timóteo deve fazer.",
     "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -1108,7 +1108,7 @@
       },
       {
         "id": "b",
-        "text": "Recruta outros para assuntos civis"
+        "text": "Foge do combate para agradar a si mesmo"
       },
       {
         "id": "c",
@@ -1124,7 +1124,7 @@
     "evidenceSpan": "pois o seu objetivo é agradar àquele que o recrutou para a batalha",
     "feedbackCorrect": "O pois liga a abstinência ao objetivo de agradar a quem o alistou.",
     "feedbackWrong": {
-      "b": "O foco é agradar a quem recrutou.",
+      "b": "O soldado evita os negócios da vida para agradar a quem o alistou.",
       "c": "O texto nega esse envolvimento.",
       "d": "2:4 diz que o objetivo de quem milita é agradar quem o recrutou."
     },
@@ -1362,7 +1362,7 @@
       },
       {
         "id": "b",
-        "text": "Assuntos da vida são o alvo do milício"
+        "text": "O soldado deve cuidar dos próprios negócios"
       },
       {
         "id": "c",
@@ -1379,7 +1379,7 @@
     "feedbackCorrect": "Participar das aflições e agradar a quem o alistou definem a fidelidade.",
     "feedbackWrong": {
       "a": "O texto manda participar das aflições.",
-      "b": "O texto nega esse envolvimento.",
+      "b": "O soldado não se envolve em negócios da vida, para agradar a quem o alistou.",
       "c": "O objetivo é agradar a quem recrutou."
     },
     "hint": "Una aflições e objetivo do soldado.",
@@ -1500,11 +1500,11 @@
       },
       {
         "id": "b",
-        "text": "A corrida ignora as normas"
+        "text": "Coroa para quem foge da corrida"
       },
       {
         "id": "c",
-        "text": "A coroa antecipa o atleta"
+        "text": "A corrida ignora as normas"
       }
     ],
     "correctOptionId": "a",
@@ -1512,8 +1512,8 @@
     "evidenceSpan": "não é coroado se não o fizer de acordo com as normas",
     "feedbackCorrect": "Nos dois textos, o atleta compete com disciplina rumo à coroa.",
     "feedbackWrong": {
-      "b": "2:5 diz que não é coroado quem compete fora das normas.",
-      "c": "1 Coríntios 9:25 mostra o atleta que se disciplina; a coroa vem depois."
+      "b": "A coroa é de quem compete legitimamente e vence, não de quem foge.",
+      "c": "2:5 diz que não é coroado quem compete fora das normas."
     },
     "hint": "Compare as imagens de disciplina e prêmio.",
     "learningObjective": "Ligar as imagens atléticas.",
@@ -2262,7 +2262,7 @@
       },
       {
         "id": "b",
-        "text": "Palavra que esconde o caminho"
+        "text": "Palavra restrita aos sábios"
       },
       {
         "id": "c",
@@ -2274,7 +2274,7 @@
     "evidenceSpan": "as sagradas letras, que podem tornar-te sábio para a salvação",
     "feedbackCorrect": "Nos dois textos, a palavra de Deus ilumina e guia para a vida.",
     "feedbackWrong": {
-      "b": "Não é \"Palavra que esconde o caminho\". O versículo diz \"Palavra que guia\".",
+      "b": "A Palavra é lâmpada para os pés e luz no caminho de quem a segue.",
       "c": "Não é \"Caminho achado sem a Palavra\". O versículo diz \"Palavra que guia\"."
     },
     "hint": "Compare letras e lâmpada/caminho.",
@@ -2516,7 +2516,7 @@
       },
       {
         "id": "b",
-        "text": "A vinda entrega a coroa"
+        "text": "Coroa pelas obras de Paulo"
       },
       {
         "id": "c",
@@ -2528,7 +2528,7 @@
     "evidenceSpan": "não apenas a mim, mas a todos os que amam a sua vinda",
     "feedbackCorrect": "A promessa se abre a todos que amam a vinda.",
     "feedbackWrong": {
-      "b": "4:8 diz que o Senhor, justo juiz, concederá a coroa naquele dia.",
+      "b": "A coroa é dada pelo juiz justo a todos os que amam a sua vinda.",
       "c": "4:8 reserva a coroa também a todos os que amam a vinda do Senhor."
     },
     "hint": "Veja a quem mais a coroa se destina.",
@@ -2639,7 +2639,7 @@
       },
       {
         "id": "d",
-        "text": "Manda esperar os mestres segundo cobiças"
+        "text": "Manda Timóteo adiar a pregação"
       }
     ],
     "correctOptionId": "a",
@@ -2649,7 +2649,7 @@
     "feedbackWrong": {
       "b": "O texto anuncia o tempo difícil.",
       "c": "O texto diz o contrário.",
-      "d": "Isso é o problema, não a ordem."
+      "d": "Por vir rejeição da sã doutrina, Paulo manda pregar a tempo e fora de tempo."
     },
     "hint": "Repare no Porque.",
     "learningObjective": "Relacionar causa futura e ordem de pregar.",
@@ -2881,7 +2881,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Largar o ministério e seguir inteiro"
+        "text": "Largar o ministério quando o cansaço vier"
       },
       {
         "id": "b",
@@ -2901,7 +2901,7 @@
     "evidenceSpan": "cumpre cabalmente o teu ministério",
     "feedbackCorrect": "Cumprir o ministério e amar a vinda caminham juntos até a coroa.",
     "feedbackWrong": {
-      "a": "4:5 manda cumprir cabalmente o ministério e suportar as aflições.",
+      "a": "Paulo manda cumprir o ministério, e ele mesmo guardou a fé até o fim.",
       "b": "Não é \"Paulo teme o dia do juízo\". O versículo diz \"Fidelidade no ministério olha a coroa do juiz\".",
       "c": "Houve combate, corrida e fé."
     },
@@ -3135,7 +3135,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Evitando qualquer sofrimento"
+        "text": "Como um soldado de si mesmo"
       },
       {
         "id": "b",
@@ -3143,11 +3143,11 @@
       },
       {
         "id": "c",
-        "text": "Soldado livre de ordem"
+        "text": "Evitando qualquer sofrimento"
       },
       {
         "id": "d",
-        "text": "Como mercador da vida"
+        "text": "Como observador das aflições"
       }
     ],
     "correctOptionId": "b",
@@ -3155,9 +3155,9 @@
     "evidenceSpan": "Participa, portanto, das aflições como um bom soldado de Cristo Jesus",
     "feedbackCorrect": "A comparação é o bom soldado.",
     "feedbackWrong": {
-      "a": "O texto manda participar.",
-      "c": "2:3 chama Timóteo a participar das aflições como bom soldado de Cristo.",
-      "d": "A imagem é militar."
+      "a": "Paulo diz que Timóteo participe como bom soldado de Cristo Jesus.",
+      "c": "O texto manda participar.",
+      "d": "Paulo manda participar das aflições do evangelho com Cristo."
     },
     "hint": "Olhe a comparação.",
     "learningObjective": "Registrar a imagem do soldado.",
@@ -4296,7 +4296,7 @@
       },
       {
         "id": "c",
-        "text": "Preparo pela metade do homem"
+        "text": "Preparo para os líderes da igreja"
       }
     ],
     "correctOptionId": "a",
@@ -4305,7 +4305,7 @@
     "feedbackCorrect": "O fim da inspiração é o preparo.",
     "feedbackWrong": {
       "b": "Não é \"Preparo sem a Escritura\". O versículo diz \"Preparo para boa obra\".",
-      "c": "3:17 quer o homem de Deus perfeito e completamente preparado."
+      "c": "A Escritura prepara o homem de Deus para toda boa obra."
     },
     "hint": "Veja para que fica pronto.",
     "learningObjective": "Ligar ao preparo prático.",

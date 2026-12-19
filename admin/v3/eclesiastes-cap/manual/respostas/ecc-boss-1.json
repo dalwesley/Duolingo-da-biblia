@@ -142,16 +142,16 @@
       "options": [
         { "id": "a", "text": "Um tempo designado" },
         { "id": "b", "text": "Um momento deixado ao acaso" },
-        { "id": "c", "text": "Um silêncio eterno" },
-        { "id": "d", "text": "Um herdeiro sempre sábio" }
+        { "id": "c", "text": "Uma recompensa garantida" },
+        { "id": "d", "text": "Um nome lembrado" }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Para tudo há um tempo designado",
       "feedbackCorrect": "Para tudo há um tempo designado.",
       "feedbackWrong": {
         "b": "3:1 diz que para tudo há um tempo designado.",
-        "c": "Não é silêncio eterno.",
-        "d": "O herdeiro incerto está em outro trecho."
+        "c": "Eclesiastes 3:1 diz que há um tempo designado para tudo, não uma recompensa.",
+        "d": "Eclesiastes 3:1 fala de tempo designado para cada propósito."
       },
       "hint": "Note o que há para tudo, não para cada propósito.",
       "learningObjective": "Reconhecer o tempo designado.",
@@ -460,7 +460,7 @@
       "verseRef": "Eclesiastes 5:1",
       "options": [
         { "id": "a", "text": "Há cansaço, e ainda assim dons como escuta e companhia" },
-        { "id": "b", "text": "Cansaço que apaga a escuta" },
+        { "id": "b", "text": "O cansaço prova que não há dom algum" },
         { "id": "c", "text": "Riqueza sempre garante usufruto" },
         { "id": "d", "text": "Na casa de Deus o melhor é multiplicar as palavras" }
       ],
@@ -468,7 +468,7 @@
       "evidenceSpan": "é melhor inclinar-se para ouvir",
       "feedbackCorrect": "Cansaço e dons (ouvir, dois, tempo) convivem no bloco.",
       "feedbackWrong": {
-        "b": "1:8 fala de cansaço; 4:9 e 5:1 ainda trazem companhia e escuta.",
+        "b": "O bloco mostra cansaço, mas também a escuta e a companhia como dons.",
         "c": "6:2 mostra falta de usufruto.",
         "d": "5:1–2 pedem ouvir e que sejam poucas as palavras."
       },
