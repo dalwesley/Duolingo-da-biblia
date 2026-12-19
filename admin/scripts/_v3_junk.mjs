@@ -7,6 +7,7 @@
 import { existsSync, readdirSync } from 'fs';
 import { join } from 'path';
 import { ADMIN_DIR, readJson } from './_v3_paths.mjs';
+import { validateQuestion } from './_bank_validator.mjs';
 
 const VAGUE_QUESTION = [
   /quem ou o quê o versículo destaca/i,
@@ -246,6 +247,12 @@ export function qualityErrors(cena) {
   for (const q of cena.questions || []) {
     const where = `${q.id || q.difficulty + '/' + q.type}`;
     const opts = q.options || [];
+    // Duas regras que o publish (validador do banco) barra: avisar já no conferir.
+    const bank = validateQuestion(q, { passage: stage });
+    for (const e of bank.errors || []) {
+      if (/pedaço de outra/.test(e)) errs.push(`${where}: uma opção é pedaço de outra (${e.split('(').slice(1).join('(').replace(/\)$/, '')}); o publish barra isso. Troque a opção para que nenhuma contenha a outra`);
+      if (/quebrada\/truncada/.test(e)) errs.push(`${where}: opção parece cortada no meio (${e.split('(').slice(1).join('(').replace(/\)$/, '')}); o publish barra isso. Termine a frase de outro jeito (ex.: não acabe em "para", "de", "que")`);
+    }
     if (q.type === 'order' && q.difficulty !== 'semente' && ENDPOINT_HINT.test(q.hint || '')) {
       errs.push(`${where}: a dica do Ordenar diz onde começa e onde termina ("${q.hint}"), o que entrega a ordem de 3 peças; aponte a lógica ou o versículo`);
     }
