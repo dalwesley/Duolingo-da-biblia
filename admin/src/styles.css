@@ -6998,6 +6998,20 @@ html.theme-dark .card:hover { box-shadow: var(--shadow-sm); border-color: rgba(2
 .us-muted { color: var(--muted); font-size: var(--text-sm); }
 .us-filters { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
 .us-filters .ez-chip { padding: 0.3rem 0.7rem; }
+.us-filters { flex-direction: column; gap: var(--space-2); }
+.us-filter-group { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.us-filter-label {
+  min-width: 3.5rem;
+  color: var(--muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+#us-table td { vertical-align: middle; }
+#us-table .us-num, #us-table .us-app { white-space: nowrap; }
+#us-table .us-num { text-align: right; font-variant-numeric: tabular-nums; }
+.us-app { display: inline-flex; align-items: center; gap: 0.4rem; }
 .us-bulk { margin: 0 0 var(--space-3); }
 .us-msg-field { display: flex; flex-direction: column; gap: var(--space-1); margin-bottom: var(--space-3); }
 .us-msg-field small { color: var(--text-muted, inherit); opacity: 0.7; font-weight: normal; }

@@ -29,19 +29,39 @@ const GIFT_CODE = /^[A-Z0-9]{8}$/;
 const OLD_BUILD_MAX = 39;
 const DAY_MS = 24 * 3600 * 1000;
 
-const FILTERS = [
-  { key: 'all', label: 'Todos' },
-  { key: 'plus', label: 'Plus' },
-  { key: 'trial', label: 'Em teste' },
-  { key: 'active7', label: 'Ativos 7 dias' },
-  { key: 'gone', label: 'Sumiu', title: 'Jogou 3 dias ou mais e não aparece há mais de 7' },
-  { key: 'first', label: 'Parou na 1ª cena', title: 'No máximo 1 cena e conta com mais de 1 dia' },
-  { key: 'advent', label: 'No Advento' },
-  { key: 'moderated', label: 'Suspensos', title: 'Suspensa ou inativa' },
-  { key: 'android', label: 'Android' },
-  { key: 'ios', label: 'iOS' },
-  { key: 'outdated', label: 'Versão desatualizada' },
-  { key: 'old', label: `Build ≤ ${OLD_BUILD_MAX}` },
+// Filtros rápidos em grupos. Chip com 0 contas some (a não ser o ativo).
+const FILTER_GROUPS = [
+  {
+    label: 'Uso',
+    items: [
+      { key: 'all', label: 'Todos' },
+      { key: 'active7', label: 'Ativos 7 dias' },
+      { key: 'gone', label: 'Sumiu', title: 'Ativa 3 dias ou mais (cena ou leitura) e não aparece há mais de 7' },
+      { key: 'first', label: 'Parou na 1ª cena', title: 'No máximo 1 cena e conta com mais de 1 dia' },
+      { key: 'bible', label: 'Só Bíblia', title: 'Lê a Bíblia no app e nunca fez cena' },
+      { key: 'advent', label: 'No Advento' },
+      { key: 'fornalha', label: 'Jogou Fornalha', title: 'Jogou a Fornalha ao menos um dia' },
+      { key: 'duel', label: 'Jogou Desafio', title: 'Desafiou ou foi desafiada ao menos uma vez' },
+      { key: 'challenger', label: 'Desafiou alguém', title: 'Começou ao menos um Desafio' },
+    ],
+  },
+  {
+    label: 'Conta',
+    items: [
+      { key: 'plus', label: 'Plus' },
+      { key: 'trial', label: 'Em teste' },
+      { key: 'moderated', label: 'Suspensos', title: 'Suspensa ou inativa' },
+    ],
+  },
+  {
+    label: 'App',
+    items: [
+      { key: 'android', label: 'Android' },
+      { key: 'ios', label: 'iOS' },
+      { key: 'outdated', label: 'Desatualizado', title: 'Build abaixo do mais novo da loja' },
+      { key: 'old', label: `Build ≤ ${OLD_BUILD_MAX}`, title: 'Build antigo: perde cenas emprestadas' },
+    ],
+  },
 ];
 
 const TIMELINE_ICON = {
@@ -90,12 +110,13 @@ const MAIN_FIELDS = [
 const SORT_COLS = [
   { key: 'name', label: 'Nome' },
   { key: 'email', label: 'E-mail' },
-  { key: 'platform', label: 'Aparelho' },
-  { key: 'appVersion', label: 'Versão' },
+  { key: 'appVersion', label: 'App', title: 'Aparelho e versão' },
   { key: 'plus', label: 'Plus' },
-  { key: 'activity', label: 'Atividade' },
-  { key: 'days', label: 'Dias ativos' },
-  { key: 'accuracy', label: 'Acerto' },
+  { key: 'scenes', label: 'Cenas', num: true, title: 'Cenas concluídas' },
+  { key: 'streak', label: 'Sequência', num: true, title: 'Sequência atual de dias com cena' },
+  { key: 'bible', label: 'Bíblia', num: true, title: 'Capítulos da Bíblia lidos no app' },
+  { key: 'days', label: 'Dias', num: true, title: 'Dias ativos: com cena ou com leitura da Bíblia' },
+  { key: 'accuracy', label: 'Acerto', num: true },
   { key: 'social', label: 'Social' },
   { key: 'created', label: 'Criado' },
   { key: 'seen', label: 'Último acesso' },
@@ -173,9 +194,30 @@ function scenesDone(u) {
   return Array.isArray(u.completedMissions) ? u.completedMissions.length : 0;
 }
 
-/** Dias diferentes em que a pessoa jogou (`playDates`, YYYY-MM-DD). */
+/** Capítulos da Bíblia marcados como lidos (`readBibleChapters`, perfil público). */
+function chaptersRead(u) {
+  return Array.isArray(u.readBibleChapters) ? u.readBibleChapters.length : 0;
+}
+
+/** Dias em que a pessoa jogou (`playDates`, YYYY-MM-DD). */
+function playDayKeys(u) {
+  return Array.isArray(u.playDates) ? [...new Set(u.playDates.map(dayKey).filter(Boolean))] : [];
+}
+
+/**
+ * Dias em que leu ao menos um capítulo. Vem do servidor (`funnelPrivate`,
+ * private/data.bibleChapterReadOn) em `u.readDays`; sem ele, só o último dia
+ * de leitura do perfil público.
+ */
+function readDayKeys(u) {
+  if (Array.isArray(u.readDays)) return u.readDays.map(dayKey).filter(Boolean);
+  const last = dayKey(u.lastBibleReadDate);
+  return last && chaptersRead(u) ? [last] : [];
+}
+
+/** Dias diferentes com cena ou leitura da Bíblia. */
 function activeDays(u) {
-  return Array.isArray(u.playDates) ? new Set(u.playDates.map(dayKey).filter(Boolean)).size : 0;
+  return new Set([...playDayKeys(u), ...readDayKeys(u)]).size;
 }
 
 function daysAgo(raw) {
@@ -188,7 +230,7 @@ function daysAgo(raw) {
 function lastSeenKey(u) {
   const seen = dayKey(u.lastSeenDate);
   if (seen) return seen;
-  const days = Array.isArray(u.playDates) ? u.playDates.map(dayKey).filter(Boolean).sort() : [];
+  const days = [...playDayKeys(u), ...readDayKeys(u)].sort();
   return days.at(-1) || dayKey(u.lastPlayedDate);
 }
 
@@ -199,9 +241,16 @@ function accuracy(u) {
   return Math.round(((Number(u.lifetimeQuestionsCorrect) || 0) / total) * 100);
 }
 
+const DASH = '<span class="us-muted">—</span>';
+
 function daysCell(u) {
   const n = activeDays(u);
-  return n ? String(n) : '<span class="us-muted">—</span>';
+  if (!n) return DASH;
+  const play = playDayKeys(u).length;
+  const read = readDayKeys(u).length;
+  const partial = Array.isArray(u.readDays) ? '' : ' (leitura: só o último dia; servidor não respondeu)';
+  const title = `${play} dia${play === 1 ? '' : 's'} com cena · ${read} com leitura${partial}`;
+  return `<span title="${escapeHtml(title)}">${n}</span>`;
 }
 
 function accuracyCell(u) {
@@ -216,9 +265,26 @@ function inAdvent(u) {
   return Array.isArray(u.joinedWalks) && u.joinedWalks.some((w) => String(w).startsWith('advento'));
 }
 
-/** Grupo (`activeRoomCode`), Companhia (`companionCodes`) e Advento. */
+/** Dias de Fornalha e Desafios, vindos do servidor (`funnelSocial`). */
+function fornalhaDays(u) {
+  return Array.isArray(u.fornalhaDays) ? u.fornalhaDays.length : 0;
+}
+
+function duelCount(u) {
+  return Number(u.duels?.n) || 0;
+}
+
+function duelStarted(u) {
+  return Number(u.duels?.started) || 0;
+}
+
+/** Grupo (`activeRoomCode`), Companhia (`companionCodes`), Advento, Fornalha e Desafio. */
 function socialTags(u) {
   const out = [];
+  const fd = fornalhaDays(u);
+  if (fd) out.push([`Fornalha ${fd}`, `Jogou a Fornalha em ${fd} dia(s); último ${u.fornalhaDays[fd - 1]}`]);
+  const dn = duelCount(u);
+  if (dn) out.push([`Desafio ${dn}`, `${dn} Desafio(s); começou ${duelStarted(u)}, foi desafiada em ${dn - duelStarted(u)}`]);
   if (u.activeRoomCode) out.push(['Grupo', `Grupo ${u.activeRoomCode}`]);
   if (Array.isArray(u.companionCodes) && u.companionCodes.length) out.push(['Companhia', `${u.companionCodes.length} código(s) de Companhia`]);
   if (inAdvent(u)) out.push(['Advento', 'Entrou no Advento']);
@@ -253,12 +319,32 @@ function nameCell(u) {
   return `${escapeHtml(displayName(u))}${pill}`;
 }
 
-function activityCell(u) {
+function scenesCell(u) {
   const n = scenesDone(u);
-  const streak = Number(u.streak) || 0;
-  if (!n && !streak) return '<span class="us-muted">nenhuma cena</span>';
-  const last = u.lastMissionSlug ? ` title="Última: ${escapeHtml(u.lastMissionSlug)}"` : '';
-  return `<span${last}>${n} cena${n === 1 ? '' : 's'}${streak ? ` · 🔥${streak}` : ''}</span>`;
+  if (!n) return DASH;
+  const title = u.lastMissionSlug ? ` title="Última cena: ${escapeHtml(u.lastMissionSlug)}"` : '';
+  return `<span${title}>${n}</span>`;
+}
+
+function streakCell(u) {
+  const n = Number(u.streak) || 0;
+  return n ? `🔥 ${n}` : DASH;
+}
+
+function bibleCell(u) {
+  const n = chaptersRead(u);
+  if (!n) return DASH;
+  const last = dayKey(u.lastBibleReadDate);
+  const title = last ? ` title="Última leitura: ${escapeHtml(dayLabel(last))}"` : '';
+  return `<span${title}>${n} cap.</span>`;
+}
+
+/** Aparelho e versão juntos: `Android 1.1.1`. */
+function appCell(u, latestBuild) {
+  const hasPlatform = !!platformKey(u);
+  const hasVersion = !!versionLabel(u);
+  if (!hasPlatform && !hasVersion) return DASH;
+  return `<span class="us-app">${hasPlatform ? platformCell(u) : ''}${hasVersion ? versionCell(u, latestBuild) : ''}</span>`;
 }
 
 function buildOf(u) {
@@ -280,7 +366,11 @@ function rowTags(u, latestBuild) {
   if (activeDays(u) >= 3 && away != null && away > 7) tags.push('gone');
   const age = daysAgo(createdKey(u));
   if (scenesDone(u) <= 1 && age != null && age >= 1) tags.push('first');
+  if (!scenesDone(u) && chaptersRead(u)) tags.push('bible');
   if (inAdvent(u)) tags.push('advent');
+  if (fornalhaDays(u)) tags.push('fornalha');
+  if (duelCount(u)) tags.push('duel');
+  if (duelStarted(u)) tags.push('challenger');
   const mod = modState(u)?.kind;
   if (mod === 'suspended' || mod === 'banned') tags.push('moderated');
   const pk = platformKey(u);
@@ -344,8 +434,12 @@ function sortValue(u, key) {
       const order = { none: 0, stale: 1, manual: 2, trial: 3, canceled: 4, paid: 5 };
       return order[plusState(u).kind] ?? 0;
     }
-    case 'activity':
+    case 'scenes':
       return scenesDone(u);
+    case 'streak':
+      return Number(u.streak) || 0;
+    case 'bible':
+      return chaptersRead(u);
     case 'days':
       return activeDays(u);
     case 'accuracy':
@@ -382,7 +476,8 @@ function sortTh(col, sort) {
   const active = sort.key === col.key;
   const arrow = active ? (sort.dir === 'asc' ? ' ↑' : ' ↓') : '';
   const aria = active ? ` aria-sort="${sort.dir === 'asc' ? 'ascending' : 'descending'}"` : '';
-  return `<th class="sortable${active ? ' is-sorted' : ''}" data-sort="${col.key}"${aria} title="Ordenar por ${escapeHtml(col.label)}">${escapeHtml(col.label)}${arrow}</th>`;
+  const title = `${col.title ? `${col.title}. ` : ''}Ordenar por ${col.label.toLowerCase()}`;
+  return `<th class="sortable${col.num ? ' us-num' : ''}${active ? ' is-sorted' : ''}" data-sort="${col.key}"${aria} title="${escapeHtml(title)}">${escapeHtml(col.label)}${arrow}</th>`;
 }
 
 function rawJson(obj) {
@@ -798,9 +893,15 @@ function usersTable(users, sort, latestBuild, filter) {
   if (!users.length) return '<p class="ez-hint">Nenhuma conta em <code>users</code>.</p>';
   const tagged = users.map((u) => ({ u, tags: rowTags(u, latestBuild) }));
   const count = (k) => (k === 'all' ? users.length : tagged.filter((x) => x.tags.split(' ').includes(k)).length);
+  const chip = (f) => {
+    const n = count(f.key);
+    if (!n && filter !== f.key) return '';
+    return `<button type="button" class="ez-chip${filter === f.key ? ' active' : ''}" data-filter-key="${f.key}"${f.title ? ` title="${escapeHtml(f.title)}"` : ''}>${escapeHtml(f.label)} <small>${n}</small></button>`;
+  };
+  const groups = FILTER_GROUPS.map((g) => ({ ...g, html: g.items.map(chip).join('') })).filter((g) => g.html);
   return `
     <div class="us-filters" role="group" aria-label="Filtros rápidos">
-      ${FILTERS.map((f) => `<button type="button" class="ez-chip${filter === f.key ? ' active' : ''}" data-filter-key="${f.key}"${f.title ? ` title="${escapeHtml(f.title)}"` : ''}>${escapeHtml(f.label)} <small>${count(f.key)}</small></button>`).join('')}
+      ${groups.map((g) => `<div class="us-filter-group"><span class="us-filter-label">${escapeHtml(g.label)}</span>${g.html}</div>`).join('')}
     </div>
     <p class="us-bulk" id="us-bulk" hidden>
       <button type="button" class="btn btn-secondary btn-sm" data-msg-open>Mandar mensagem</button>
@@ -822,12 +923,13 @@ function usersTable(users, sort, latestBuild, filter) {
               <tr class="us-row" tabindex="0" title="Abrir conta" data-abrir="${escapeHtml(u.id)}" data-abrir-name="${escapeHtml(name)}" data-filter="${escapeHtml(hay)}" data-tags="${tags}">
                 <td class="us-name">${nameCell(u)}</td>
                 <td>${email ? escapeHtml(email) : '—'}</td>
-                <td>${platformCell(u)}</td>
-                <td>${versionCell(u, latestBuild)}</td>
+                <td>${appCell(u, latestBuild)}</td>
                 <td>${plusCell(u)}</td>
-                <td>${activityCell(u)}</td>
-                <td>${daysCell(u)}</td>
-                <td>${accuracyCell(u)}</td>
+                <td class="us-num">${scenesCell(u)}</td>
+                <td class="us-num">${streakCell(u)}</td>
+                <td class="us-num">${bibleCell(u)}</td>
+                <td class="us-num">${daysCell(u)}</td>
+                <td class="us-num">${accuracyCell(u)}</td>
                 <td>${socialCell(u)}</td>
                 <td>${escapeHtml(dayLabel(createdKey(u)))}</td>
                 <td>${escapeHtml(dayLabel(u.lastSeenDate))}</td>
@@ -958,7 +1060,7 @@ export async function renderUsersPage(root) {
 
   function segmentLabel() {
     const q = (input?.value || '').trim();
-    const f = FILTERS.find((x) => x.key === filter);
+    const f = FILTER_GROUPS.flatMap((g) => g.items).find((x) => x.key === filter);
     return [filter !== 'all' ? f?.label : '', q ? `busca “${q}”` : ''].filter(Boolean).join(' · ') || 'lista';
   }
 
@@ -1021,7 +1123,7 @@ export async function renderUsersPage(root) {
         const key = th.dataset.sort;
         if (sort.key === key) sort = { key, dir: sort.dir === 'asc' ? 'desc' : 'asc' };
         else {
-          const ascFirst = key === 'name' || key === 'email' || key === 'platform' || key === 'appVersion';
+          const ascFirst = key === 'name' || key === 'email' || key === 'appVersion';
           sort = { key, dir: ascFirst ? 'asc' : 'desc' };
         }
         renderList();
@@ -1034,12 +1136,16 @@ export async function renderUsersPage(root) {
     listEl.innerHTML = '<div class="ez-skeleton">Carregando contas…</div>';
     try {
       // Sem orderBy: users não tem campo `order` — listCollection devolveria [].
-      const [users, reports, release, modStates, modLog] = await Promise.all([
+      const [users, reports, release, modStates, modLog, priv, social] = await Promise.all([
         listDocs(COL.users),
         listDocs(COL.appReports).catch(() => []),
         getAppRelease().catch(() => null),
         listDocs('moderation').catch(() => []),
         listDocs('moderation_log').catch(() => []),
+        // Dias de leitura moram no private/data, que o painel não lê direto.
+        moderateUser({ action: 'funnelPrivate' }).then((r) => r.data).catch((e) => { console.warn(e); return null; }),
+        // Fornalha e Desafio por conta (fornalha/{dia}/players e corners).
+        moderateUser({ action: 'funnelSocial' }).then((r) => r.data).catch((e) => { console.warn(e); return null; }),
       ]);
       const mods = {};
       for (const m of modStates) mods[m.id] = { ...m, warnings: 0 };
@@ -1092,6 +1198,10 @@ export async function renderUsersPage(root) {
           appVersion: u.appVersion || rep?.appVersion || '',
           buildNumber: u.buildNumber || rep?.buildNumber || '',
           mod: mods[u.id] || null,
+          // Servidor antigo (sem readDays) ou falha: readDayKeys cai no perfil público.
+          readDays: priv?.people?.[u.id]?.readDays,
+          fornalhaDays: social?.fornalha?.[u.id] || null,
+          duels: social?.duels?.[u.id] || null,
         };
       });
       renderList();
