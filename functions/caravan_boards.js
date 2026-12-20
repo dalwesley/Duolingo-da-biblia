@@ -1,0 +1,159 @@
+/**
+ * Placares ao vivo da Caravana, um por prêmio do fechamento do mês
+ * (month_close.js), com a mesma conta, para a aba mostrar o que vai valer:
+ *
+ * - Passos e Dias: `caravanScenes/{mês}/walkers/{uid}` (caravan.js).
+ * - Leitura (Guardião): `caravanScenes/{mês}/readers/{uid}` {chapters, book}.
+ * - Desafio (Desafiante): `caravanScenes/{mês}/challengers/{uid}` {done}.
+ * - Companhia (Companheiro): `caravanScenes/{mês}/pairs/{a|b}`
+ *   {members: [a, b], days} — dias em que os dois fizeram cena.
+ *
+ * O fechamento continua recalculando tudo dos dados de origem; estes docs
+ * só mostram o mês correndo. Bíblia escondida no perfil: o app esconde o
+ * número (lê o perfil público na hora).
+ */
+
+const monthClose = require('./month_close');
+
+const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Meses que aparecem nos valores de um mapa chave → "YYYY-MM-DD". */
+function monthsOf(map) {
+  const out = new Set();
+  for (const d of Object.values(map || {})) {
+    if (typeof d === 'string' && DAY_RE.test(d)) out.add(d.slice(0, 7));
+  }
+  return out;
+}
+
+/** Meses cuja leitura mudou entre [before] e [after] (`bibleChapterReadOn`). */
+function changedReadMonths(before, after) {
+  const months = new Set([...monthsOf(before), ...monthsOf(after)]);
+  return [...months]
+    .filter((m) => {
+      const a = monthClose.readingOf(before, m);
+      const b = monthClose.readingOf(after, m);
+      return a.chapters !== b.chapters || a.book !== b.book;
+    })
+    .sort();
+}
+
+/** Chave da dupla: os dois uids em ordem, separados por "|". */
+function pairKey(a, b) {
+  return [a, b].sort().join('|');
+}
+
+/** Dias em comum entre duas listas de dias. */
+function togetherDays(a, b) {
+  const other = new Set(b || []);
+  return (a || []).filter((d) => other.has(d)).length;
+}
+
+/** Meses com Desafio concluído neste doc de esquina. */
+function cornerMonths(corner) {
+  const out = new Set();
+  for (const side of ['challenger', 'opponent']) {
+    const done = corner?.[`${side}DoneAt`];
+    if (typeof done === 'string' && /^\d{4}-\d{2}/.test(done)) out.add(done.slice(0, 7));
+  }
+  return out;
+}
+
+// ---- Gravação ---------------------------------------------------------------
+
+/** Leitura salva: regrava `readers/{uid}` dos meses que mudaram. */
+async function syncReading(db, uid, before, after, FieldValue) {
+  const months = changedReadMonths(before, after);
+  for (const month of months) {
+    const ref = db.doc(`caravanScenes/${month}/readers/${uid}`);
+    const r = monthClose.readingOf(after, month);
+    if (r.chapters > 0) {
+      await ref.set({ chapters: r.chapters, book: r.book, updatedAt: FieldValue.serverTimestamp() });
+    } else {
+      await ref.delete();
+    }
+  }
+  return months;
+}
+
+/**
+ * Cenas do mês mudaram: regrava as duplas de [uid] em [months], cruzando os
+ * dias de cena das linhas dos dois (`walkers.sceneDays`).
+ */
+async function syncPairs(db, uid, months, FieldValue) {
+  if (!months.length) return 0;
+  const [asHost, asGuest] = await Promise.all([
+    db.collection('companies').where('hostId', '==', uid).get(),
+    db.collection('companies').where('guestId', '==', uid).get(),
+  ]);
+  const partners = new Map();
+  for (const doc of [...asHost.docs, ...asGuest.docs]) {
+    const c = doc.data() || {};
+    const other = c.hostId === uid ? c.guestId : c.hostId;
+    if (!other || other === uid) continue;
+    (partners.get(other) || partners.set(other, []).get(other)).push(c);
+  }
+  let written = 0;
+  for (const month of months) {
+    const mine = await db.doc(`caravanScenes/${month}/walkers/${uid}`).get();
+    const myDays = mine.exists ? mine.data().sceneDays || [] : [];
+    for (const [other, companies] of partners) {
+      const ref = db.doc(`caravanScenes/${month}/pairs/${pairKey(uid, other)}`);
+      if (!companies.some((c) => monthClose.pairActiveIn(c, month))) continue;
+      const theirs = await db.doc(`caravanScenes/${month}/walkers/${other}`).get();
+      const days = togetherDays(myDays, theirs.exists ? theirs.data().sceneDays : []);
+      if (days > 0) {
+        await ref.set({
+          members: [uid, other].sort(),
+          days,
+          updatedAt: FieldValue.serverTimestamp(),
+        });
+      } else {
+        await ref.delete();
+      }
+      written++;
+    }
+  }
+  return written;
+}
+
+/** Esquina mudou: recontar os Desafios do mês dos dois participantes. */
+async function syncChallenges(db, before, after, FieldValue) {
+  const months = new Set([...cornerMonths(before), ...cornerMonths(after)]);
+  if (!months.size) return;
+  const uids = new Set(
+    [after, before].flatMap((c) => [c?.challengerId, c?.opponentId]).filter(Boolean),
+  );
+  for (const uid of uids) {
+    const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
+    const corners = snap.docs.map((d) => d.data());
+    for (const month of months) {
+      const done = monthClose.challengesDone(corners, month)[uid] || 0;
+      const ref = db.doc(`caravanScenes/${month}/challengers/${uid}`);
+      if (done > 0) {
+        await ref.set({ done, updatedAt: FieldValue.serverTimestamp() });
+      } else {
+        await ref.delete();
+      }
+    }
+  }
+}
+
+/** Mudou algo que os prêmios do mês contam? (evita trabalho a cada save) */
+function cornerChanged(before, after) {
+  return (
+    before?.challengerDoneAt !== after?.challengerDoneAt ||
+    before?.opponentDoneAt !== after?.opponentDoneAt
+  );
+}
+
+module.exports = {
+  changedReadMonths,
+  pairKey,
+  togetherDays,
+  cornerMonths,
+  cornerChanged,
+  syncReading,
+  syncPairs,
+  syncChallenges,
+};

@@ -1,0 +1,135 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const B = require('./caravan_boards');
+const C = require('./caravan');
+
+/** Firestore de mentira: doc get/set/delete e where '=='/'array-contains'. */
+function fakeDb(seed = {}) {
+  const docs = new Map(Object.entries(seed));
+  const snap = (path) => ({
+    exists: docs.has(path),
+    id: path.split('/').pop(),
+    ref: { path },
+    data: () => docs.get(path),
+  });
+  const doc = (path) => ({
+    path,
+    get: async () => snap(path),
+    set: async (data) => docs.set(path, data),
+    delete: async () => docs.delete(path),
+  });
+  const collection = (path) => {
+    const inside = () =>
+      [...docs.keys()].filter(
+        (p) => p.startsWith(`${path}/`) && !p.slice(path.length + 1).includes('/'),
+      );
+    return {
+      get: async () => ({ docs: inside().map(snap) }),
+      where: (field, op, value) => ({
+        get: async () => ({
+          docs: inside()
+            .filter((p) => {
+              const v = docs.get(p)[field];
+              return op === '==' ? v === value : Array.isArray(v) && v.includes(value);
+            })
+            .map(snap),
+        }),
+      }),
+    };
+  };
+  return { docs, doc, collection };
+}
+const FV = { serverTimestamp: () => 'ts' };
+
+test('sceneDayList joins record and completedOn, skips Fornalha and review', () => {
+  const days = C.sceneDayList(
+    {
+      'a@semente': { d: '2027-01-02', s: 10 },
+      'fornalha:2027-01-03': { d: '2027-01-03', s: 30 },
+      'review:2027-01-04:1': { d: '2027-01-04', c: 2, s: 20 },
+      'b@semente': { d: '2027-01-05', s: 0, x: 'date' },
+    },
+    { c: '2027-01-06', old: '2026-12-31' },
+    '2027-01',
+  );
+  assert.deepEqual(days, ['2027-01-02', '2027-01-06']);
+});
+
+test('changedReadMonths only flags months whose count or book changed', () => {
+  assert.deepEqual(
+    B.changedReadMonths({ 'gn:1': '2027-01-02' }, { 'gn:1': '2027-01-02', 'gn:2': '2027-01-03' }),
+    ['2027-01'],
+  );
+  // Reler move o capítulo de mês: os dois meses mudam.
+  assert.deepEqual(
+    B.changedReadMonths({ 'gn:1': '2026-12-30' }, { 'gn:1': '2027-01-02' }),
+    ['2026-12', '2027-01'],
+  );
+  assert.deepEqual(B.changedReadMonths({ 'gn:1': '2027-01-02' }, { 'gn:1': '2027-01-02' }), []);
+});
+
+test('syncReading writes chapters and book, deletes empty months', async () => {
+  const db = fakeDb({ 'caravanScenes/2026-12/readers/u1': { chapters: 1, book: 'gn' } });
+  await B.syncReading(
+    db,
+    'u1',
+    { 'gn:1': '2026-12-30' },
+    { 'gn:1': '2027-01-02', 'ex:1': '2027-01-02', 'ex:2': '2027-01-03' },
+    FV,
+  );
+  assert.equal(db.docs.has('caravanScenes/2026-12/readers/u1'), false);
+  assert.deepEqual(db.docs.get('caravanScenes/2027-01/readers/u1'), {
+    chapters: 3,
+    book: 'ex',
+    updatedAt: 'ts',
+  });
+});
+
+test('syncPairs counts days both walked, per active company', async () => {
+  const db = fakeDb({
+    'companies/AAA': { hostId: 'u1', guestId: 'u2' },
+    'companies/BBB': { hostId: 'u3', guestId: 'u1', endedAt: '2026-12-20T12:00:00Z' },
+    'caravanScenes/2027-01/walkers/u1': { sceneDays: ['2027-01-01', '2027-01-02', '2027-01-03'] },
+    'caravanScenes/2027-01/walkers/u2': { sceneDays: ['2027-01-02', '2027-01-03'] },
+    'caravanScenes/2027-01/walkers/u3': { sceneDays: ['2027-01-01'] },
+  });
+  await B.syncPairs(db, 'u1', ['2027-01'], FV);
+  assert.deepEqual(db.docs.get('caravanScenes/2027-01/pairs/u1|u2'), {
+    members: ['u1', 'u2'],
+    days: 2,
+    updatedAt: 'ts',
+  });
+  // Dupla que acabou antes do mês não entra.
+  assert.equal(db.docs.has('caravanScenes/2027-01/pairs/u1|u3'), false);
+});
+
+test('syncChallenges counts finished Desafios of both sides in the month', async () => {
+  const done = {
+    challengerId: 'u1',
+    opponentId: 'u2',
+    participantIds: ['u1', 'u2'],
+    challengerDoneAt: '2027-01-05T10:00:00',
+    opponentDoneAt: '2027-01-06T10:00:00',
+  };
+  const db = fakeDb({
+    'corners/c1': done,
+    'corners/c2': {
+      challengerId: 'u1',
+      opponentId: 'u3',
+      participantIds: ['u1', 'u3'],
+      challengerDoneAt: '2027-01-08T10:00:00',
+    },
+  });
+  assert.equal(B.cornerChanged({ ...done, opponentDoneAt: null }, done), true);
+  assert.equal(B.cornerChanged(done, { ...done, status: 'settled' }), false);
+  await B.syncChallenges(db, { ...done, opponentDoneAt: null }, done, FV);
+  assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u1').done, 2);
+  assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u2').done, 1);
+});
+
+test('pairKey is order independent', () => {
+  assert.equal(B.pairKey('b', 'a'), B.pairKey('a', 'b'));
+  assert.equal(B.togetherDays(['1', '2'], ['2', '3']), 1);
+});

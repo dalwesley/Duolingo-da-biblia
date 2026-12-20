@@ -344,6 +344,14 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Placares ao vivo dos prêmios do mês (functions/caravan_boards.js):
+    // readers (Guardião), challengers (Desafiante), pairs (Companheiro).
+    match /caravanScenes/{month}/{board}/{id} {
+      allow read: if isSignedIn()
+        && board in ['readers', 'challengers', 'pairs'];
+      allow write: if false;
+    }
+
     // Fechamento do mês (functions/month_close.js): pódio e títulos,
     // gravados uma vez pelo servidor. Todos leem; ninguém grava.
     match /caravanMonths/{month} {

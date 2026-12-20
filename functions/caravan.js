@@ -18,7 +18,17 @@
  * (o cliente não lê nem grava), e recalcula o teto da cena com a base do
  * conteúdo e o multiplicador do modo: o app não consegue inflar a base, o
  * modo nem a data. Os acertos ainda vêm do app.
+ *
+ * Regras do dia (de 2027-01-01; decisão 2026-12-18): toda cena nova vale
+ * cheio, sem limite de jogo (só a trava contra adulteração,
+ * [DAILY_SCENE_CAP]). O dia com pelo menos uma cena nova rende o prêmio de
+ * constância: 10 × dias seguidos com cena no mês, sem teto, zerando no dia
+ * 1. Revisar erros (`review:` no `sceneLog`) paga os 12 primeiros acertos do
+ * dia. Prêmio e revisão vão para o pódio do modo principal.
  */
+
+/** Números da conta de passos (fonte única, gerada também para o app). */
+const STEPS_RULES = require('./steps_rules.json');
 
 /**
  * Trava contra o impossível: acima disto no mesmo dia é app adulterado (em
@@ -26,6 +36,15 @@
  * coroa do Constante; o pódio mede o quanto a pessoa caminhou.
  */
 const DAILY_SCENE_CAP = 40;
+
+/** Primeiro dia das regras do dia (prêmio de constância, revisão). */
+const DAY_RULES_FROM = '2027-01-01';
+
+/** Cenas que contam no dia: só a trava contra adulteração (toda cena vale
+ * cheio; decisão 2026-12-18 tirou a escala 3 cheias / 3 metade / bloqueio). */
+function dayCap() {
+  return DAILY_SCENE_CAP;
+}
 
 /** Base de passos quando a cena não está no catálogo (igual ao app). */
 const DEFAULT_BASE_STEPS = 50;
@@ -79,7 +98,7 @@ function monthScenes(record, completedOn, month) {
   const perSlug = {};
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
-    if (isFornalhaKey(key)) continue;
+    if (!isSceneKey(key)) continue;
     const { slug } = parseKey(key);
     perSlug[slug] = (perSlug[slug] || 0) + 1;
   }
@@ -140,9 +159,6 @@ function maxSceneSteps(base, multiplier, correct, total) {
   return Math.min(Math.max(Math.round(reward), 10), scaled * 2);
 }
 
-/** Números da conta de passos (fonte única, gerada também para o app). */
-const STEPS_RULES = require('./steps_rules.json');
-
 /** Multiplicador de passos por modo (igual ao app, `SceneScore.modeMultiplier`). */
 const MODE_MULTIPLIERS = STEPS_RULES.modeMultipliers;
 
@@ -188,7 +204,33 @@ function judgeEntry(key, entry, { today, index, nowMs }) {
   // ainda a usam.
   const v2 = maxSceneStepsV2(mode, c, t);
   const cap = e.v === 2 ? v2 : Math.max(maxSceneSteps(base, multiplier, c, t), v2);
-  return { ...out, s: Math.min(s, cap) };
+  // k = teto cheio da cena; o = hora em que a cena terminou no app (ordem
+  // do dia quando várias sobem juntas). O `g` (meta do dia) que builds de
+  // dez/2026 mandam é ignorado: o prêmio de constância só pede uma cena.
+  const extra = { k: cap };
+  if (isInt(e.o, 0, 1e13)) extra.o = e.o;
+  return { ...out, s: Math.min(s, cap), ...extra };
+}
+
+/** Maior multiplicador de modo (teto da revisão, que mistura modos). */
+const MAX_MODE_MULTIPLIER = Math.max(...Object.values(MODE_MULTIPLIERS));
+
+/**
+ * Avalia uma sessão de revisar erros ("review:YYYY-MM-DD:n"): c = acertos
+ * pagos na sessão, s = passos que o app deu. O limite do dia (12 acertos)
+ * é aplicado na soma do mês, juntando as sessões do dia.
+ */
+function judgeReview(entry, { today, nowMs }) {
+  const e = entry && typeof entry === 'object' ? entry : {};
+  const d = typeof e.d === 'string' && DAY_RE.test(e.d) ? e.d : null;
+  const out = { d: d || today, s: 0, c: 0, at: nowMs };
+  if (!d || d < previousMonthStart(today) || d > addDays(today, DAYS_AHEAD)) {
+    return { ...out, x: 'date' };
+  }
+  const { perRight, paidPerDay } = STEPS_RULES.review;
+  if (!isInt(e.c, 0, paidPerDay) || !isInt(e.s, 0, 100000)) return { ...out, x: 'shape' };
+  const cap = Math.round(e.c * perRight * MAX_MODE_MULTIPLIER);
+  return { ...out, c: e.c, s: Math.min(e.s, cap) };
 }
 
 /**
@@ -202,7 +244,9 @@ function acceptLog(record, log, { nowMs, index }) {
   if (log && typeof log === 'object') {
     for (const key of Object.keys(log).sort()) {
       if (key in next || isFornalhaKey(key)) continue;
-      const judged = judgeEntry(key, log[key], { today, index, nowMs });
+      const judged = isReviewKey(key)
+        ? judgeReview(log[key], { today, nowMs })
+        : judgeEntry(key, log[key], { today, index, nowMs });
       next[key] = judged;
       months.add(judged.d.slice(0, 7));
     }
@@ -237,14 +281,17 @@ function mainModeOf(modeScenes) {
 }
 
 /**
- * Passos e dias de [month]: todas as cenas aceitas somam, até a trava de
- * [DAILY_SCENE_CAP] por dia (por ordem de chegada). Os passos saem também por modo
- * (pódio por modo). Dias = dias com cena ou Fornalha, juntando o registro e
- * `missionCompletedOn` (builds antigos não gravam o registro).
+ * Passos e dias de [month]. Cenas: por dia, na ordem em que terminaram, até
+ * [dayCap], todas cheias. Os passos saem também por
+ * modo (pódio por modo). Dias = dias com cena ou Fornalha, juntando o
+ * registro e `missionCompletedOn` (builds antigos não gravam o registro).
+ * Prêmio de constância e revisão de erros (de [DAY_RULES_FROM]) somam no
+ * total e no pódio do modo principal.
  */
 function monthTotals(record, completedOn, month) {
   const byDay = {};
   const fornalha = [];
+  const reviews = {};
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
     if (e.x) continue;
@@ -252,31 +299,58 @@ function monthTotals(record, completedOn, month) {
       fornalha.push(e);
       continue;
     }
-    (byDay[e.d] ||= []).push({ key, at: e.at || 0, s: e.s || 0 });
+    if (isReviewKey(key)) {
+      (reviews[e.d] ||= []).push({ key, at: e.at || 0, c: e.c || 0, s: e.s || 0 });
+      continue;
+    }
+    (byDay[e.d] ||= []).push({
+      key, at: e.at || 0, o: e.o || 0, s: e.s || 0,
+    });
   }
   let steps = 0;
   const modeSteps = {};
   const modeScenes = {};
   const days = new Set(Object.keys(byDay));
-  for (const list of Object.values(byDay)) {
-    list.sort((a, b) => a.at - b.at || (a.key < b.key ? -1 : 1));
-    for (const e of list.slice(0, DAILY_SCENE_CAP)) {
+  const metDays = [];
+  for (const [day, list] of Object.entries(byDay)) {
+    list.sort((a, b) => a.at - b.at || a.o - b.o || (a.key < b.key ? -1 : 1));
+    const counted = list.slice(0, dayCap());
+    counted.forEach((e) => {
+      const s = e.s;
       const mode = modeOf(e.key);
-      steps += e.s;
-      modeSteps[mode] = (modeSteps[mode] || 0) + e.s;
+      steps += s;
+      modeSteps[mode] = (modeSteps[mode] || 0) + s;
       modeScenes[mode] = (modeScenes[mode] || 0) + 1;
-    }
+    });
+    // Dia com cena nova = dia de constância (sem meta a escolher).
+    if (day >= DAY_RULES_FROM && counted.length > 0) metDays.push(day);
   }
   const mainMode = mainModeOf(modeScenes);
+  const toMain = (s) => {
+    steps += s;
+    if (mainMode) modeSteps[mainMode] = (modeSteps[mainMode] || 0) + s;
+  };
   // Fornalha: soma no total e no pódio da pessoa (o modo principal). Não é
   // cena, mas conta dia para o Constante (decisão 2026-12-17: dias com cena
   // ou Fornalha; leitura da Bíblia fica para o Guardião).
   for (const e of fornalha) {
-    const s = e.s || 0;
-    steps += s;
-    if (mainMode) modeSteps[mainMode] = (modeSteps[mainMode] || 0) + s;
+    toMain(e.s || 0);
     days.add(e.d);
   }
+  const prize = constancyPrize(metDays);
+  toMain(prize);
+  let review = 0;
+  for (const [day, list] of Object.entries(reviews)) {
+    if (day < DAY_RULES_FROM) continue;
+    list.sort((a, b) => a.at - b.at || (a.key < b.key ? -1 : 1));
+    let left = STEPS_RULES.review.paidPerDay;
+    for (const e of list) {
+      const take = Math.min(e.c, left);
+      left -= take;
+      if (take > 0) review += Math.round((e.s * take) / e.c);
+    }
+  }
+  toMain(review);
   if (completedOn && typeof completedOn === 'object') {
     for (const day of Object.values(completedOn)) {
       if (typeof day === 'string' && DAY_RE.test(day) && day.startsWith(month)) {
@@ -284,13 +358,57 @@ function monthTotals(record, completedOn, month) {
       }
     }
   }
-  return { steps, days: days.size, modeSteps, modeScenes, mainMode };
+  return { steps, days: days.size, modeSteps, modeScenes, mainMode, prize, review };
+}
+
+/**
+ * Prêmio de constância de um mês: cada dia com cena nova paga 10 × dias
+ * seguidos com cena até ele (dia sem cena zera a conta). Sem teto.
+ */
+function constancyPrize(metDays) {
+  let prize = 0;
+  let run = 0;
+  let prev = null;
+  for (const day of [...metDays].sort()) {
+    run = prev != null && addDays(prev, 1) === day ? run + 1 : 1;
+    prize += STEPS_RULES.constancy.perDay * run;
+    prev = day;
+  }
+  return prize;
 }
 
 /** Entrada da Fornalha no registro: "fornalha:YYYY-MM-DD". */
 const FORNALHA_PREFIX = 'fornalha:';
 function isFornalhaKey(key) {
   return typeof key === 'string' && key.startsWith(FORNALHA_PREFIX);
+}
+
+/** Sessão de revisar erros no registro: "review:YYYY-MM-DD:n". */
+const REVIEW_PREFIX = 'review:';
+function isReviewKey(key) {
+  return typeof key === 'string' && key.startsWith(REVIEW_PREFIX);
+}
+
+/** Entrada que é cena (nem Fornalha nem revisão). */
+function isSceneKey(key) {
+  return !isFornalhaKey(key) && !isReviewKey(key);
+}
+
+/**
+ * Dias de [month] com cena (sem Fornalha nem revisão), em ordem: a regra do
+ * Cordão e do Companheiro do mês. Junta o registro e `missionCompletedOn`.
+ */
+function sceneDayList(record, completedOn, month) {
+  const days = new Set();
+  for (const [key, e] of Object.entries(record || {})) {
+    if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
+    if (!isSceneKey(key)) continue;
+    days.add(e.d);
+  }
+  for (const d of Object.values(completedOn || {})) {
+    if (typeof d === 'string' && DAY_RE.test(d) && d.startsWith(month)) days.add(d);
+  }
+  return [...days].sort();
 }
 
 /** Linha do mês na Caravana (dentro de uma transação). */
@@ -309,6 +427,10 @@ function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue) {
     modeSteps: t.modeSteps,
     modeScenes: t.modeScenes,
     mainMode: t.mainMode,
+    prize: t.prize,
+    review: t.review,
+    // Dias com cena: o filtro Companhia cruza os dias dos dois da dupla.
+    sceneDays: sceneDayList(record, completedOn, month),
     updatedAt: FieldValue.serverTimestamp(),
   });
 }
@@ -408,6 +530,13 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
 
 module.exports = {
   DAILY_SCENE_CAP,
+  DAY_RULES_FROM,
+  dayCap,
+  constancyPrize,
+  judgeReview,
+  REVIEW_PREFIX,
+  isReviewKey,
+  isSceneKey,
   scenesByMonth,
   monthScenes,
   changedMonths,
@@ -427,6 +556,7 @@ module.exports = {
   FORNALHA_PREFIX,
   isFornalhaKey,
   writeMonthRow,
+  sceneDayList,
   stepsFromTrails,
   loadIndex,
   resetIndexCache,

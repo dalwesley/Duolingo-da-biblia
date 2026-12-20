@@ -57,22 +57,22 @@ function sceneGoal(month, { lastMonthWalkers = 0, lastMonthScenes = 0 } = {}) {
 /**
  * Cenas por dia do mês ({ 'YYYY-MM-DD': n }) de uma pessoa: as do registro
  * (teto diário da Caravana) e as que só o app marcou (missionCompletedOn),
- * uma por cena. Fornalha não é cena.
+ * uma por cena. Fornalha e revisão de erros não são cena.
  */
 function dailyScenes(record, completedOn, month) {
   const byDay = {};
   const seen = new Set();
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
-    if (caravan.isFornalhaKey(key)) continue;
+    if (!caravan.isSceneKey(key)) continue;
     seen.add(caravan.parseKey(key).slug);
-    byDay[e.d] = Math.min((byDay[e.d] || 0) + 1, caravan.DAILY_SCENE_CAP);
+    byDay[e.d] = Math.min((byDay[e.d] || 0) + 1, caravan.dayCap(e.d));
   }
   if (completedOn && typeof completedOn === 'object') {
     for (const [slug, day] of Object.entries(completedOn)) {
       if (seen.has(slug) || typeof day !== 'string' || !day.startsWith(month)) continue;
       if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
-      byDay[day] = Math.min((byDay[day] || 0) + 1, caravan.DAILY_SCENE_CAP);
+      byDay[day] = Math.min((byDay[day] || 0) + 1, caravan.dayCap(day));
     }
   }
   return byDay;
@@ -146,16 +146,7 @@ function podiumOf(entries) {
 
 /** Dias do mês com cena (sem Fornalha): a regra do Cordão. */
 function sceneDays(record, completedOn, month) {
-  const days = new Set();
-  for (const [key, e] of Object.entries(record || {})) {
-    if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
-    if (caravan.isFornalhaKey(key)) continue;
-    days.add(e.d);
-  }
-  for (const d of Object.values(completedOn || {})) {
-    if (typeof d === 'string' && d.startsWith(month)) days.add(d);
-  }
-  return days;
+  return new Set(caravan.sceneDayList(record, completedOn, month));
 }
 
 /** Passos da Fornalha no mês (o servidor corrige e grava no registro). */

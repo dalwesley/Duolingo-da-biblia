@@ -47,6 +47,10 @@ async function rankingRefs(db, uid) {
 
   for (const month of await db.collection('caravanScenes').listDocuments()) {
     refs.push(month.collection('walkers').doc(uid));
+    refs.push(month.collection('readers').doc(uid));
+    refs.push(month.collection('challengers').doc(uid));
+    const pairs = await month.collection('pairs').where('members', 'array-contains', uid).get();
+    for (const p of pairs.docs) refs.push(p.ref);
   }
 
   for (const group of await db.collection('leagueGroups').listDocuments()) {

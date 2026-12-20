@@ -1168,7 +1168,8 @@ const caravan = require('./caravan');
 
 /**
  * Progresso salvo: recontar as cenas do mês que mudou (meta coletiva) e os
- * passos das cenas novas do `sceneLog` (base do catálogo, trava de 40/dia).
+ * passos das cenas novas do `sceneLog` (base do catálogo, todas cheias, trava de
+ * 40/dia contra adulteração).
  */
 exports.onProgressScenes = functions.firestore
   .document('users/{uid}/private/{docId}')
@@ -1179,13 +1180,34 @@ exports.onProgressScenes = functions.firestore
     if (!change.after.exists) return;
     const before = change.before.exists ? change.before.data() : {};
     const after = change.after.data();
-    await caravan.syncProgress(
-      getFirestore(),
-      context.params.uid,
-      before,
-      after,
-      FieldValue,
-    );
+    const db = getFirestore();
+    const uid = context.params.uid;
+    const { months } = await caravan.syncProgress(db, uid, before, after, FieldValue);
+    // Placares ao vivo dos prêmios (caravan_boards.js): Companhia e Leitura.
+    try {
+      await caravanBoards.syncPairs(db, uid, months, FieldValue);
+      await caravanBoards.syncReading(
+        db,
+        uid,
+        before.bibleChapterReadOn,
+        after.bibleChapterReadOn,
+        FieldValue,
+      );
+    } catch (err) {
+      logger.error('placar da Caravana (dupla/leitura) falhou', { uid, err });
+    }
+  });
+
+const caravanBoards = require('./caravan_boards');
+
+/** Desafio concluído (ou desfeito): recontar o placar Desafio do mês. */
+exports.onCornerBoards = functions.firestore
+  .document('corners/{id}')
+  .onWrite(async (change) => {
+    const before = change.before.exists ? change.before.data() : null;
+    const after = change.after.exists ? change.after.data() : null;
+    if (!caravanBoards.cornerChanged(before, after)) return;
+    await caravanBoards.syncChallenges(getFirestore(), before, after, FieldValue);
   });
 
 // ---- Caravana: fechamento do mês (ver month_close.js) -------------------------

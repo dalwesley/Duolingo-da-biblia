@@ -13,15 +13,19 @@
     "caminhada": 1.5,
     "profundezas": 2
   },
-  "dailyGoal": {
-    "max": 5,
-    "upToGoal": 1,
-    "upToDoubleGoal": 0.5,
-    "beyond": 0.1
+  "constancy": {
+    "_doc": "Prêmio de constância: na primeira cena nova do dia, perDay × dias seguidos com cena nova no mês (decisão 2026-12-18: sem meta a escolher e sem limite de cenas; toda cena nova vale cheio). Sem teto; zera no dia 1 de cada mês. Conta no ranking (o servidor recalcula do registro de cenas).",
+    "perDay": 10
+  },
+  "review": {
+    "_doc": "Revisar erros: perRight × multiplicador do modo por acerto, só os primeiros paidPerDay acertos do dia pagam. Conta no ranking.",
+    "perRight": 10,
+    "paidPerDay": 12
   },
   "replay": {
     "factor": 0.35,
-    "min": 5
+    "min": 5,
+    "paidPerDay": 3
   },
   "fornalha": {
     "stepsPerCorrect": 10,
@@ -51,7 +55,6 @@
     "repairsPerMonth": 1
   },
   "bonuses": {
-    "comeback": 15,
     "leaguePromotion": 50,
     "memoryDeckBase": 8,
     "memoryDeckPerKnown": 4

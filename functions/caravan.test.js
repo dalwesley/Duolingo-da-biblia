@@ -300,3 +300,113 @@ test('judgeEntry: entrada v2 usa só o teto novo, mesmo com base grande', () => 
   const old = C.judgeEntry('big@semente', { d: '2026-12-02', c: 5, t: 5, s: 9999 }, ctx);
   assert.equal(old.s, 138);
 });
+
+// ---- Regras do dia (de 2027-01-01, decisão 2026-12-18) ----------------------
+
+test('dayCap: only the tamper lock, every day', () => {
+  assert.equal(C.dayCap('2026-12-31'), C.DAILY_SCENE_CAP);
+  assert.equal(C.dayCap('2027-01-01'), C.DAILY_SCENE_CAP);
+  assert.equal(C.dayFactor, undefined);
+});
+
+test('January: every new scene of the day pays full, no half and no block', () => {
+  const record = {};
+  for (let i = 0; i < 8; i++) {
+    record[`s${i}@semente`] = { d: '2027-01-05', s: 100, k: 100, at: 1, o: i };
+  }
+  const t = C.monthTotals(record, {}, '2027-01');
+  assert.equal(t.modeScenes.semente, 8);
+  assert.equal(t.steps - t.prize, 800);
+});
+
+test('season walk day key counts as its own new scene', () => {
+  const nowMs = Date.parse('2027-01-05T15:00:00Z');
+  const index = { steps: {}, multipliers: { semente: 1 } };
+  const log = {
+    'gen-01@semente': { d: '2027-01-05', c: 6, t: 6, s: 100, v: 2, o: 1 },
+    'advento-2026:d02@semente': { d: '2027-01-05', c: 6, t: 6, s: 100, v: 2, o: 2 },
+  };
+  const { record } = C.acceptLog({}, log, { nowMs, index });
+  assert.equal(record['advento-2026:d02@semente'].s, 100);
+  assert.equal(C.monthScenes(record, {}, '2027-01'), 2);
+  const t = C.monthTotals(record, {}, '2027-01');
+  assert.equal(t.modeScenes.semente, 2);
+  assert.equal(t.steps - t.prize, 200);
+});
+
+test('constancy prize: 10 × days in a row with a scene, resets on a miss', () => {
+  assert.equal(C.constancyPrize([]), 0);
+  assert.equal(
+    C.constancyPrize(['2027-01-01', '2027-01-02', '2027-01-03', '2027-01-05']),
+    10 + 20 + 30 + 10,
+  );
+  const month = [];
+  for (let d = 1; d <= 31; d++) month.push(`2027-01-${String(d).padStart(2, '0')}`);
+  assert.equal(C.constancyPrize(month), 10 * (31 * 32) / 2); // sem teto: 4.960
+});
+
+test('constancy prize: one scene makes the day, old goal ignored, month resets', () => {
+  const record = {
+    // dia 30: meta 2 de um build de dez/2026 e uma cena só → conta igual
+    'a@semente': { d: '2027-01-30', s: 100, k: 100, at: 1, g: 2 },
+    // dia 31: sem g → conta
+    'b@semente': { d: '2027-01-31', s: 100, k: 100, at: 2 },
+    // 1º de fevereiro: conta zera no mês novo
+    'c@semente': { d: '2027-02-01', s: 100, k: 100, at: 3, g: 1 },
+  };
+  assert.equal(C.monthTotals(record, {}, '2027-01').prize, 10 + 20);
+  assert.equal(C.monthTotals(record, {}, '2027-02').prize, 10);
+  // Dezembro/2026: sem prêmio.
+  const dec = { 'd@semente': { d: '2026-12-10', s: 100, at: 1, g: 1 } };
+  assert.equal(C.monthTotals(dec, {}, '2026-12').prize, 0);
+});
+
+test('fornalha alone does not keep the constancy run', () => {
+  const record = {
+    'a@semente': { d: '2027-01-01', s: 100, k: 100, at: 1 },
+    'fornalha:2027-01-02': { d: '2027-01-02', s: 30, at: 2 },
+    'b@semente': { d: '2027-01-03', s: 100, k: 100, at: 3 },
+  };
+  const t = C.monthTotals(record, {}, '2027-01');
+  assert.equal(t.prize, 20); // 10 + 10, não 10 + 20
+  assert.equal(t.days, 3); // Fornalha ainda conta dia para o Constante
+});
+
+test('judgeReview caps by paid answers and the hardest mode', () => {
+  const opts = { today: '2027-01-05', nowMs: 1 };
+  assert.deepEqual(
+    C.judgeReview({ d: '2027-01-05', c: 8, s: 1000 }, opts),
+    { d: '2027-01-05', c: 8, s: 160, at: 1 },
+  );
+  assert.equal(C.judgeReview({ d: '2027-01-05', c: 13, s: 10 }, opts).x, 'shape');
+  assert.equal(C.judgeReview({ d: '2020-01-01', c: 1, s: 10 }, opts).x, 'date');
+});
+
+test('review: 12 paid answers a day across sessions, to the main-mode podium', () => {
+  const record = {
+    'a@caminhada': { d: '2027-01-05', s: 150, k: 150, at: 1 },
+    'review:2027-01-05:1': { d: '2027-01-05', c: 8, s: 80, at: 2 },
+    'review:2027-01-05:2': { d: '2027-01-05', c: 8, s: 80, at: 3 },
+    'review:2027-01-06:1': { d: '2027-01-06', c: 2, s: 20, at: 4 },
+  };
+  const t = C.monthTotals(record, {}, '2027-01');
+  assert.equal(t.review, 80 + 40 + 20); // a 2ª sessão só tinha 4 acertos pagos
+  assert.equal(t.modeSteps.caminhada, 150 + 140 + t.prize);
+  assert.equal(t.days, 1); // revisão não é dia de cena
+  assert.equal(C.monthScenes(record, {}, '2027-01'), 1); // nem cena da meta
+});
+
+test('acceptLog sends review keys to judgeReview, keeps k and o, drops g', () => {
+  const nowMs = Date.parse('2027-01-05T15:00:00Z');
+  const index = { steps: {}, multipliers: { semente: 1 } };
+  const log = {
+    'x@semente': { d: '2027-01-05', c: 5, t: 6, s: 120, v: 2, o: 77, g: 5 },
+    'review:2027-01-05:1': { d: '2027-01-05', c: 3, s: 30 },
+  };
+  const { record } = C.acceptLog({}, log, { nowMs, index });
+  const scene = record['x@semente'];
+  assert.equal(scene.k, C.maxSceneStepsV2('semente', 5, 6));
+  assert.equal(scene.o, 77);
+  assert.equal(scene.g, undefined); // meta do dia não existe mais
+  assert.deepEqual(record['review:2027-01-05:1'], { d: '2027-01-05', c: 3, s: 30, at: nowMs });
+});

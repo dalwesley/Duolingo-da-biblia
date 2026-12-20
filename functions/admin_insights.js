@@ -391,13 +391,16 @@ async function timeline(db, auth, uid) {
 
 /**
  * Recortes sociais do Funil: quem está em Companhia (sala de 2), em grupo
- * (sala de 3+), já jogou Desafio, ou entrou por convite. Só uids.
+ * (sala de 3+), já jogou Desafio, ou entrou por convite. Só uids, mais
+ * contagens por conta para o Suporte: Desafios (`duels`) e dias de Fornalha.
  */
 async function funnelSocial(db) {
-  const [members, corners, refs] = await Promise.all([
+  const [members, corners, refs, players] = await Promise.all([
     db.collectionGroup('members').select().get(),
-    db.collection('corners').select('participantIds').get(),
+    db.collection('corners').select('participantIds', 'challengerId').get(),
     db.collectionGroup('server').where('inviterUid', '!=', null).select('inviterUid').get().catch(() => null),
+    // Mesma coleção de nome `players` existe nas ligas: fica só a da Fornalha.
+    db.collectionGroup('players').select().get().catch(() => null),
   ]);
   const rooms = new Map();
   for (const d of members.docs) {
@@ -412,23 +415,42 @@ async function funnelSocial(db) {
     for (const uid of list) (list.length >= 3 ? group : list.length === 2 ? pair : null)?.add(uid);
   }
   const duel = new Set();
-  for (const d of corners.docs) for (const uid of d.get('participantIds') || []) duel.add(uid);
+  // Por conta: quantos Desafios jogou e quantos ela mesma começou.
+  const duels = {};
+  for (const d of corners.docs) {
+    const by = d.get('challengerId');
+    for (const uid of d.get('participantIds') || []) {
+      duel.add(uid);
+      duels[uid] ??= { n: 0, started: 0 };
+      duels[uid].n += 1;
+      if (uid === by) duels[uid].started += 1;
+    }
+  }
+  // Por conta: dias (YYYY-MM-DD) em que jogou a Fornalha.
+  const fornalha = {};
+  for (const d of players?.docs || []) {
+    const dayDoc = d.ref.parent.parent;
+    if (!dayDoc || dayDoc.parent.id !== 'fornalha') continue;
+    (fornalha[d.id] ??= []).push(dayDoc.id);
+  }
+  for (const list of Object.values(fornalha)) list.sort();
   const invited = [];
   for (const d of refs?.docs || []) {
     if (d.id === 'referral' && d.ref.parent.parent) invited.push(d.ref.parent.parent.id);
   }
-  return { pair: [...pair], group: [...group], duel: [...duel], invited, invitedOk: !!refs };
+  return { pair: [...pair], group: [...group], duel: [...duel], duels, fornalha, fornalhaOk: !!players, invited, invitedOk: !!refs };
 }
 
 /**
  * Dados privados que o Funil e a página Conteúdo usam, resumidos: o painel
  * não lê `users/{uid}/private/data` (só o dono lê). Nada pessoal sai daqui:
- * só ajustes, contadores de acerto e dias das cenas.
+ * só ajustes, contadores de acerto, dias das cenas e dias de leitura da Bíblia.
  */
 async function funnelPrivate(db) {
   const snap = await db.collectionGroup('private')
     .select('settings', 'answerCorrect', 'answerTotal', 'trailAnswerCorrect', 'trailAnswerTotal',
-      'domainAnswerCorrect', 'domainAnswerTotal', 'missionCompletedOn', 'companionCodes', 'authProvider', 'bibleReadingPlan', 'sceneExits')
+      'domainAnswerCorrect', 'domainAnswerTotal', 'missionCompletedOn', 'companionCodes', 'authProvider', 'bibleReadingPlan', 'sceneExits',
+      'bibleChapterReadOn')
     .get();
   const people = {};
   const sum = (into, from) => {
@@ -457,6 +479,9 @@ async function funnelPrivate(db) {
       auth: String(d.get('authProvider') || ''),
       readingPlan: d.get('bibleReadingPlan')?.active === true,
       sceneDays: done.sort(),
+      // Dias (YYYY-MM-DD) em que leu ao menos um capítulo; o Suporte soma aos dias de cena.
+      readDays: [...new Set(Object.values(d.get('bibleChapterReadOn') || {})
+        .filter((x) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x)))].sort(),
       acc: total ? correct / total : null,
     };
     sum(byType.correct, d.get('answerCorrect'));
