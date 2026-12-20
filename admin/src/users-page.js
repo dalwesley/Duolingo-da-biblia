@@ -77,6 +77,8 @@ const TIMELINE_ICON = {
   report: '⚑',
   moderation: '🛡️',
   season: '🕯️',
+  fornalha: '🔥',
+  duel: '⚔️',
 };
 
 const PLATFORM_LABEL = {
@@ -719,7 +721,8 @@ function timelineHtml(events) {
   return `<ol class="us-timeline">
     ${events.map((e) => {
       const when = new Date(e.at);
-      const date = Number.isNaN(when.getTime()) ? '' : when.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: '2-digit' });
+      const date = Number.isNaN(when.getTime()) ? '' : when.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: '2-digit' })
+        + (e.timed ? ` ${when.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' })}` : '');
       const link = e.uid ? ` <button type="button" class="us-tl-link" data-tl-uid="${escapeHtml(e.uid)}" title="Abrir esta conta">${escapeHtml(e.uid.slice(0, 6))}…</button>` : '';
       return `<li class="us-tl-${escapeHtml(e.kind)}">
         <time>${escapeHtml(date)}</time>

@@ -384,8 +384,74 @@ async function timeline(db, auth, uid) {
     if (r?.exists) push(r.get('firstAtMs'), 'season', `${id}: prêmio ${r.get('tier')} · ${r.get('months') || 0} mês(es)`);
   }
 
+  await activity(db, uid, push, safe);
+
   events.sort((a, b) => (a.at < b.at ? 1 : a.at > b.at ? -1 : 0));
   return { events };
+}
+
+const MODE_LABEL = { semente: 'Observação', caminhada: 'Compreensão', profundezas: 'Interpretação' };
+/** Meio-dia em Brasília: um dia sem hora fica no meio do dia certo. */
+const dayMs = (ymd) => Date.parse(`${ymd}T15:00:00Z`);
+
+/**
+ * Atividade recente, uma linha por coisa feita: cada cena (registro do
+ * servidor, com hora; o `missionCompletedOn` cobre o que é mais velho),
+ * capítulos lidos por dia, Fornalha e Desafio.
+ */
+async function activity(db, uid, push, safe) {
+  const [record, priv, corners] = await Promise.all([
+    safe(db.doc(`users/${uid}/server/sceneSteps`).get()),
+    safe(db.doc(`users/${uid}/private/data`).get()),
+    safe(db.collection('corners').where('participantIds', 'array-contains', uid).get()),
+  ]);
+
+  const seen = new Set();
+  const scenes = (record?.exists && record.get('scenes')) || {};
+  for (const [key, e] of Object.entries(scenes)) {
+    if (!e || typeof e.d !== 'string') continue;
+    // `o` = hora em que terminou no app; `at` = hora em que o servidor aceitou.
+    const at = Number(e.o) || Number(e.at) || dayMs(e.d);
+    const timed = Boolean(Number(e.o) || Number(e.at));
+    if (key.startsWith('fornalha:')) {
+      push(at, 'fornalha', 'Jogou a Fornalha', { detail: `+${e.s || 0} passos`, timed });
+      continue;
+    }
+    if (key.startsWith('review:')) {
+      push(at, 'scene', 'Revisou erros', { detail: `${e.c || 0} acerto(s) · +${e.s || 0} passos`, timed });
+      continue;
+    }
+    const cut = key.lastIndexOf('@');
+    const slug = cut > 0 ? key.slice(0, cut) : key;
+    const mode = cut > 0 ? key.slice(cut + 1) : '';
+    seen.add(slug);
+    const bits = [slug, MODE_LABEL[mode] || mode, e.x ? `recusada (${e.x})` : `+${e.s || 0} passos`];
+    push(at, 'scene', 'Jogou a cena', { detail: bits.filter(Boolean).join(' · '), timed });
+  }
+
+  const p = priv?.exists ? priv.data() : {};
+  for (const [slug, d] of Object.entries(p.missionCompletedOn || {})) {
+    if (seen.has(slug) || typeof d !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+    push(dayMs(d), 'scene', 'Concluiu a cena', { detail: slug });
+  }
+
+  const readByDay = {};
+  for (const [key, d] of Object.entries(p.bibleChapterReadOn || {})) {
+    if (typeof d !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+    (readByDay[d] ??= []).push(key.replace(':', ' '));
+  }
+  for (const [d, list] of Object.entries(readByDay)) {
+    const shown = list.slice(0, 6).join(', ') + (list.length > 6 ? ` +${list.length - 6}` : '');
+    push(dayMs(d), 'bible', `Leu ${list.length} capítulo(s)`, { detail: shown });
+  }
+
+  for (const c of corners?.docs || []) {
+    const mine = c.get('challengerId') === uid;
+    const other = mine ? c.get('opponentId') : c.get('challengerId');
+    const kind = c.get('kind') === 'fornalha' ? 'Fornalha' : 'Cenas';
+    push(msOf(c.createTime), 'duel', mine ? 'Desafiou alguém' : 'Foi desafiada', { detail: kind, uid: other, timed: true });
+    push(msOf(c.get(mine ? 'challengerDoneAt' : 'opponentDoneAt')), 'duel', 'Jogou o Desafio', { detail: kind, uid: other, timed: true });
+  }
 }
 
 
