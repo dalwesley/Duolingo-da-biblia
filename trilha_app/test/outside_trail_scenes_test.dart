@@ -124,6 +124,19 @@ void main() {
     expect(p.completedMissions, contains('fp-02-humildade'));
   });
 
+  test('migração: grava o espelho local antes de marcar como feita', () async {
+    final p = ProgressService()..bindCacheUid('u1');
+    p.seasonWalkDays = {
+      'advento-2026': ['2026-12-15'],
+    };
+    p.completedMissions = ['fp-02-humildade'];
+    p.missionCompletedOn = {'fp-02-humildade': '2026-12-15'};
+    await p.applyFromCloud({'version': 2});
+    final cache = await p.readLocalCache(forUid: 'u1');
+    expect(cache?['borrowedMissions'], ['fp-02-humildade']);
+    expect(cache?['completedMissions'], isEmpty);
+  });
+
   test('migração: trilha escolhida antes do dia fica como está', () async {
     final p = ProgressService();
     p.seasonWalkDays = {

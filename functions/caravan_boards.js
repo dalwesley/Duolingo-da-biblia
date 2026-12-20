@@ -97,6 +97,20 @@ async function syncPairs(db, uid, months, FieldValue) {
   for (const month of months) {
     const mine = await db.doc(`caravanScenes/${month}/walkers/${uid}`).get();
     const myDays = mine.exists ? mine.data().sceneDays || [] : [];
+    // Linha de dupla que já não existe (Companhia desfeita, parceiro saiu)
+    // ou que não vale no mês: sai do placar, como sai do fechamento.
+    const rows = await db
+      .collection(`caravanScenes/${month}/pairs`)
+      .where('members', 'array-contains', uid)
+      .get();
+    for (const row of rows.docs) {
+      const other = (row.data().members || []).find((m) => m !== uid);
+      const companies = partners.get(other) || [];
+      if (!companies.some((c) => monthClose.pairActiveIn(c, month))) {
+        await row.ref.delete();
+        written++;
+      }
+    }
     for (const [other, companies] of partners) {
       const ref = db.doc(`caravanScenes/${month}/pairs/${pairKey(uid, other)}`);
       if (!companies.some((c) => monthClose.pairActiveIn(c, month))) continue;
@@ -139,6 +153,25 @@ async function syncChallenges(db, before, after, FieldValue) {
   }
 }
 
+/**
+ * Quem recontar quando a Companhia muda: os membros de antes e de depois,
+ * só se a dupla ou o fim mudaram (aceno e passos da semana não contam).
+ */
+function companyMembersChanged(before, after) {
+  const endKey = (e) =>
+    e && typeof e.toMillis === 'function' ? e.toMillis() : String(e ?? '');
+  const same =
+    before?.hostId === after?.hostId &&
+    before?.guestId === after?.guestId &&
+    endKey(before?.endedAt) === endKey(after?.endedAt);
+  if (same) return [];
+  return [
+    ...new Set(
+      [before?.hostId, before?.guestId, after?.hostId, after?.guestId].filter(Boolean),
+    ),
+  ];
+}
+
 /** Mudou algo que os prêmios do mês contam? (evita trabalho a cada save) */
 function cornerChanged(before, after) {
   return (
@@ -153,6 +186,7 @@ module.exports = {
   togetherDays,
   cornerMonths,
   cornerChanged,
+  companyMembersChanged,
   syncReading,
   syncPairs,
   syncChallenges,

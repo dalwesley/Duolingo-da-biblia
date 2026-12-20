@@ -11,7 +11,7 @@ function fakeDb(seed = {}) {
   const snap = (path) => ({
     exists: docs.has(path),
     id: path.split('/').pop(),
-    ref: { path },
+    ref: { path, delete: async () => docs.delete(path) },
     data: () => docs.get(path),
   });
   const doc = (path) => ({
@@ -132,4 +132,29 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
 test('pairKey is order independent', () => {
   assert.equal(B.pairKey('b', 'a'), B.pairKey('a', 'b'));
   assert.equal(B.togetherDays(['1', '2'], ['2', '3']), 1);
+});
+
+test('syncPairs drops the row of a pair that no longer exists', async () => {
+  const db = fakeDb({
+    // u2 saiu: a Companhia ficou só com u1.
+    'companies/AAA': { hostId: 'u1', guestId: null },
+    'caravanScenes/2027-01/walkers/u1': { sceneDays: ['2027-01-02'] },
+    'caravanScenes/2027-01/walkers/u2': { sceneDays: ['2027-01-02'] },
+    'caravanScenes/2027-01/pairs/u1|u2': { members: ['u1', 'u2'], days: 1 },
+  });
+  await B.syncPairs(db, 'u2', ['2027-01'], FV);
+  assert.equal(db.docs.has('caravanScenes/2027-01/pairs/u1|u2'), false);
+});
+
+test('companyMembersChanged: members and end only', () => {
+  const c = { hostId: 'u1', guestId: 'u2', nudgeDay: '2027-01-01' };
+  assert.deepEqual(B.companyMembersChanged(c, { ...c, nudgeDay: '2027-01-02' }), []);
+  assert.deepEqual(B.companyMembersChanged(c, { ...c, guestId: null }).sort(), ['u1', 'u2']);
+  assert.deepEqual(B.companyMembersChanged(c, { ...c, endedAt: 'x' }).sort(), ['u1', 'u2']);
+  assert.deepEqual(B.companyMembersChanged(null, { hostId: 'u1' }), ['u1']);
+  const ts = (ms) => ({ toMillis: () => ms });
+  assert.deepEqual(
+    B.companyMembersChanged({ ...c, endedAt: ts(5) }, { ...c, endedAt: ts(5) }),
+    [],
+  );
 });

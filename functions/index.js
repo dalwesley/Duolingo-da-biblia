@@ -1200,6 +1200,28 @@ exports.onProgressScenes = functions.firestore
 
 const caravanBoards = require('./caravan_boards');
 
+/**
+ * Companhia mudou de membros ou acabou: recontar as duplas do mês corrente
+ * dos dois lados (quem saiu perde a linha; quem entrou ganha).
+ */
+exports.onCompanyBoards = functions.firestore
+  .document('companies/{code}')
+  .onWrite(async (change) => {
+    const before = change.before.exists ? change.before.data() : null;
+    const after = change.after.exists ? change.after.data() : null;
+    const uids = caravanBoards.companyMembersChanged(before, after);
+    if (!uids.length) return;
+    const month = caravan.brDay(Date.now()).slice(0, 7);
+    const db = getFirestore();
+    for (const uid of uids) {
+      try {
+        await caravanBoards.syncPairs(db, uid, [month], FieldValue);
+      } catch (err) {
+        logger.error('placar da Caravana (dupla) falhou', { uid, err });
+      }
+    }
+  });
+
 /** Desafio concluído (ou desfeito): recontar o placar Desafio do mês. */
 exports.onCornerBoards = functions.firestore
   .document('corners/{id}')

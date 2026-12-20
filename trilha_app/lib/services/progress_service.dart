@@ -4644,6 +4644,11 @@ class ProgressService extends ChangeNotifier {
           if (!move.contains(s)) s,
       ];
       debugPrint('walk scenes moved outside: ${move.join(', ')}');
+      // Espelho local antes da marca: sem ele, fechar o app agora traria a
+      // nuvem antiga de volta e a migração, já marcada, não rodaria mais.
+      // Não roda de novo sem a marca: cena jogada depois na trilha sairia
+      // dela outra vez.
+      await persistLocalCache();
     }
     await prefs.setBool(_keyWalkScenesMoved, true);
   }

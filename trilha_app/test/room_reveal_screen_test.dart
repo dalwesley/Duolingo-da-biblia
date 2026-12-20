@@ -86,7 +86,7 @@ void main() {
     expect(find.text('Lucas'), findsOneWidget);
     expect(find.text('Você'), findsOneWidget);
 
-    await tester.tap(find.text('Fiéis na semana'));
+    await tester.tap(find.text('Constantes na semana'));
     await settleBeat(tester);
     expect(find.text('Marta'), findsOneWidget);
 
