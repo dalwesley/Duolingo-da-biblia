@@ -8,15 +8,9 @@
   "crossingChip": {"pt": "Travessia", "en": "Crossing", "es": "Travesía", "description": "Selo da cena-chefe (boss) na celebração"},
   "celebrationStatSteps": {"pt": "Passos", "en": "Steps", "es": "Pasos"},
   "celebrationStatStepsReplay": {"pt": "Refeita · 35%", "en": "Replay · 35%", "es": "Repetida · 35%", "description": "Rótulo do card de passos quando a cena foi refeita (paga 35%)"},
-  "celebrationStatStepsPace": {"pt": "Pós-meta · {pct}%", "en": "Past goal · {pct}%", "es": "Tras meta · {pct}%", "description": "Rótulo do card de passos quando a cena passou da meta do dia", "placeholders": {"pct": "int"}},
-  "celebrationStatDay": {"pt": "Dia", "en": "Day", "es": "Día", "description": "Rótulo sob o número 1 da sequência"},
-  "celebrationStatDays": {"pt": "Dias", "en": "Days", "es": "Días", "description": "Rótulo sob o número de dias da sequência (≠ 1)"},
+  "celebrationStatStreakValue": {"pt": "{days, plural, =1{1 dia} other{{days} dias}}", "en": "{days, plural, =1{1 day} other{{days} days}}", "es": "{days, plural, =1{1 día} other{{days} días}}", "placeholders": {"days": "int"}, "description": "Número do card de sequência na festa da cena, com a palavra dia"},
+  "celebrationStatStreak": {"pt": "Sequência", "en": "Streak", "es": "Racha", "description": "Rótulo sob o número de dias do card de sequência"},
   "celebrationStatAccuracy": {"pt": "Acertos", "en": "Accuracy", "es": "Aciertos"},
-  "celebrationStreakStarted": {"pt": "Sua sequência começou hoje.", "en": "Your streak started today.", "es": "Tu racha empezó hoy."},
-  "celebrationCommitmentDone": {"pt": "Compromisso de {goal} dias cumprido!", "en": "{goal}-day commitment complete!", "es": "¡Compromiso de {goal} días cumplido!", "placeholders": {"goal": "int"}},
-  "celebrationCommitmentLeft": {"pt": "{count, plural, =1{Falta 1 dia para o seu compromisso.} other{Faltam {count} dias para o seu compromisso.}}", "en": "{count, plural, =1{1 day left to your commitment.} other{{count} days left to your commitment.}}", "es": "{count, plural, =1{Falta 1 día para tu compromiso.} other{Faltan {count} días para tu compromiso.}}", "placeholders": {"count": "int"}},
-  "celebrationCommitmentBeyond": {"pt": "Além do compromisso de {goal} dias.", "en": "Past your {goal}-day commitment.", "es": "Más allá del compromiso de {goal} días.", "placeholders": {"goal": "int"}},
-  "celebrationStreakPlusDay": {"pt": "{count, plural, =1{+1 dia · sequência de 1 dia} other{+1 dia · sequência de {count} dias}}", "en": "{count, plural, =1{+1 day · 1-day streak} other{+1 day · {count}-day streak}}", "es": "{count, plural, =1{+1 día · racha de 1 día} other{+1 día · racha de {count} días}}", "placeholders": {"count": "int"}},
   "celebrationTomorrowKicker": {"pt": "Amanhã", "en": "Tomorrow", "es": "Mañana"},
   "celebrationEchoKicker": {"pt": "Hoje você viu", "en": "Today you saw", "es": "Hoy viste"},
   "celebrationModeDone": {"pt": "Modo {mode} concluído", "en": "{mode} mode complete", "es": "Modo {mode} completado", "placeholders": {"mode": "String"}, "description": "mode = Observação / Compreensão / Interpretação"},
@@ -26,12 +20,5 @@
   "celebrationModeReviewCta": {"pt": "Revisar uma cena em {mode}", "en": "Review a scene in {mode}", "es": "Repasa una escena en {mode}", "placeholders": {"mode": "String"}},
   "celebrationModeTryCta": {"pt": "Tentar em {mode}", "en": "Try in {mode}", "es": "Intenta en {mode}", "placeholders": {"mode": "String"}},
   "celebrationModeSwitchCta": {"pt": "Mudar para {mode}", "en": "Switch to {mode}", "es": "Cambia a {mode}", "placeholders": {"mode": "String"}},
-  "celebrationSeeYouTomorrow": {
-    "pt": "Te vejo amanhã às {hour}h",
-    "en": "See you tomorrow at {hour}:00",
-    "es": "Te veo mañana a las {hour}h",
-    "placeholders": {"hour": "int"},
-    "description": "Compromisso emocional pós-cena com o horário do lembrete"
-  }
+  "celebrationSeeYouTomorrow": {"pt": "Te vejo amanhã às {hour}h", "en": "See you tomorrow at {hour}:00", "es": "Te veo mañana a las {hour}h", "placeholders": {"hour": "int"}, "description": "Compromisso emocional pós-cena com o horário do lembrete"}
 }
-

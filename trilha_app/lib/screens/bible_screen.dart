@@ -804,10 +804,7 @@ class _MemoryRow extends StatelessWidget {
                     context.l10n.memoryEntrySubtitle,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: AppTypography.body(
-                      size: 12,
-                      color: a.textSecondary,
-                    ),
+                    style: AppTypography.body(size: 12, color: a.textSecondary),
                   ),
                 ],
               ),

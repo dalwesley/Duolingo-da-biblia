@@ -32,7 +32,10 @@ import '../services/companion_service.dart';
 import '../services/corner_service.dart';
 import '../services/advent_prize_service.dart';
 import '../services/invite_deep_link_service.dart';
+import '../services/caravan_boards_service.dart';
 import '../services/league_service.dart';
+import '../services/month_close_service.dart' show MonthAwardType;
+import 'month_close_screen.dart' show monthAwardAccent, monthAwardGlyph;
 import '../services/remote_config_service.dart';
 import '../services/room_service.dart';
 import '../services/app_update_service.dart';
@@ -57,6 +60,7 @@ import '../widgets/juntos_inbox.dart';
 import '../widgets/juntos_invite_sheet.dart';
 import '../widgets/juntos_intro.dart';
 import '../services/intro_prefs.dart';
+import '../widgets/caravan_award_board.dart';
 import '../widgets/caravan_goal_card.dart';
 import '../widgets/postcard.dart' show SceneArtImage, showPostcardReveal;
 import '../widgets/caravan_pilgrim_sheet.dart';
@@ -110,6 +114,9 @@ class LeagueScreen extends StatefulWidget {
   /// Idas da Home ao grupo: cada uma abre em Grupos.
   final int gruposVisit;
 
+  /// Idas da Home à dupla: cada uma abre em Companhia (a metade da dupla).
+  final int companionVisit;
+
   final VoidCallback? onOpenOwnProfile;
 
   /// Abre uma missão (desafio do canto) e volta para a missão de hoje
@@ -124,6 +131,7 @@ class LeagueScreen extends StatefulWidget {
     this.caravanaVisit = 0,
     this.desafioVisit = 0,
     this.gruposVisit = 0,
+    this.companionVisit = 0,
     this.onOpenOwnProfile,
     this.onOpenMission,
     this.onGoToday,
@@ -150,6 +158,9 @@ class _LeagueScreenState extends State<LeagueScreen>
         if (!moderation.isBlocked(e.uid)) e,
     ];
   }
+
+  /// Filtro da Caravana: qual prêmio do mês o placar mostra.
+  MonthAwardType _awardBoard = MonthAwardType.podium;
 
   static const _tabCompanhia = 0;
   static const _tabCaravana = 1;
@@ -201,6 +212,7 @@ class _LeagueScreenState extends State<LeagueScreen>
       ..forward();
     if (widget.desafioVisit > 0) _showDesafio();
     if (widget.gruposVisit > 0) _tab = _tabGrupos;
+    if (widget.companionVisit > 0) _showCompanion();
     InviteDeepLinkService.instance.addListener(_onPendingInvite);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _settle().then((_) => _afterSettle());
@@ -216,12 +228,19 @@ class _LeagueScreenState extends State<LeagueScreen>
     }
     if (widget.desafioVisit != oldWidget.desafioVisit) _showDesafio();
     if (widget.gruposVisit != oldWidget.gruposVisit) _tab = _tabGrupos;
+    if (widget.companionVisit != oldWidget.companionVisit) _showCompanion();
     if (widget.active && !oldWidget.active) {
       _consumePendingInvite();
       // Recarrega ranking ao abrir a aba — evita lista vazia se o 1º fetch
       // rodou antes do backend estar pronto ou falhou em silêncio.
       _settle().then((_) => _afterSettle());
     }
+  }
+
+  /// Companhia na metade da dupla (veio da Home).
+  void _showCompanion() {
+    _tab = _tabCompanhia;
+    _companhiaPane = 0;
   }
 
   /// Companhia na metade do Desafio (veio da Home).
@@ -946,7 +965,44 @@ class _LeagueScreenState extends State<LeagueScreen>
       return children;
     }
 
-    if (_playersError != null) {
+    // Filtro: um placar por prêmio do fechamento do mês. Passos em
+    // dezembro/2026 segue o placar do app (o pódio de dezembro usa ele).
+    final month = LeagueService.monthKey();
+    final richBoard =
+        _awardBoard == MonthAwardType.podium &&
+        month.compareTo(CaravanBoardsService.serverPodiumFrom) < 0;
+    children.addAll([
+      _reveal(
+        2,
+        _AwardFilter(
+          selected: _awardBoard,
+          onChanged: (t) => setState(() => _awardBoard = t),
+        ),
+      ),
+      const SizedBox(height: AppSpace.md),
+    ]);
+
+    if (!richBoard) {
+      children.add(
+        _reveal(
+          2,
+          CaravanAwardBoard(
+            type: _awardBoard,
+            month: month,
+            uid: backend.uid ?? '',
+            onOpenOwnProfile: widget.onOpenOwnProfile,
+            onInviteCompanion: () => setState(() {
+              _tab = _tabCompanhia;
+              _companhiaPane = 0;
+            }),
+            onChallenge: () => setState(() {
+              _tab = _tabCompanhia;
+              _companhiaPane = 1;
+            }),
+          ),
+        ),
+      );
+    } else if (_playersError != null) {
       children.addAll([
         InlineNotice(
           message: _playersError!,
@@ -957,7 +1013,9 @@ class _LeagueScreenState extends State<LeagueScreen>
       ]);
     }
 
-    if (!overallCompetitive && !_playersLoading) {
+    if (!richBoard) {
+      // O placar do prêmio já está acima.
+    } else if (!overallCompetitive && !_playersLoading) {
       children.addAll([
         _reveal(2, ProfilePanel(accent: AppRoles.navTogether, child: level)),
         const SizedBox(height: AppSpace.md),
@@ -2131,11 +2189,12 @@ class _LeagueScreenState extends State<LeagueScreen>
           missionSlug: scene.slug,
           skipTrailLock: true,
           plusGateDone: season != null,
+          fromGroup: true,
         ),
       ),
     );
     if (!context.mounted) return;
-    if (season != null && progress.isMissionCompleted(scene.slug)) {
+    if (season != null && progress.scenePlayed(scene.slug)) {
       await progress.markWalkDate(season.campaign.id, day.date);
       if (!context.mounted) return;
     }
@@ -2706,8 +2765,11 @@ class _LeagueScreenState extends State<LeagueScreen>
     if (study == null) return;
     await Navigator.of(context).push(
       MaterialPageRoute(
-        builder: (_) =>
-            LessonScreen(missionSlug: study.missionSlug, skipTrailLock: true),
+        builder: (_) => LessonScreen(
+          missionSlug: study.missionSlug,
+          skipTrailLock: true,
+          fromGroup: true,
+        ),
       ),
     );
     if (!context.mounted) return;
@@ -2944,6 +3006,48 @@ class _LeagueScreenState extends State<LeagueScreen>
       body: context.l10n.juntosLeaveRoomBody,
       cancelLabel: context.l10n.commonCancel,
       confirmLabel: context.l10n.juntosLeaveConfirm,
+    );
+  }
+}
+
+/// Chips do placar da Caravana: um por prêmio do fechamento do mês.
+class _AwardFilter extends StatelessWidget {
+  final MonthAwardType selected;
+  final ValueChanged<MonthAwardType> onChanged;
+
+  const _AwardFilter({required this.selected, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final items = [
+      (MonthAwardType.podium, l10n.caravanBoardSteps),
+      (MonthAwardType.constante, l10n.caravanBoardDays),
+      (MonthAwardType.guardiao, l10n.caravanBoardReading),
+      (MonthAwardType.companheiro, l10n.caravanBoardCompanion),
+      (MonthAwardType.desafiante, l10n.caravanBoardChallenge),
+    ];
+    return SingleChildScrollView(
+      scrollDirection: Axis.horizontal,
+      clipBehavior: Clip.none,
+      child: Row(
+        children: [
+          for (final (i, (type, label)) in items.indexed) ...[
+            if (i > 0) const SizedBox(width: AppSpace.sm),
+            CaravanFilterPill(
+              label: label,
+              glyph: monthAwardGlyph(type),
+              selected: type == selected,
+              accent: monthAwardAccent(type),
+              onTap: () {
+                if (type == selected) return;
+                ActHaptics.light();
+                onChanged(type);
+              },
+            ),
+          ],
+        ],
+      ),
     );
   }
 }

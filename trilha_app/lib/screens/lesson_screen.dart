@@ -9,6 +9,7 @@ import '../data/curated_trails.dart';
 import '../data/mission_study.dart';
 import '../l10n/app_language.dart';
 import '../data/question_bank.dart';
+import '../data/season_walk_catalog.dart';
 import '../data/trail_art.dart';
 import '../data/trail_repository.dart';
 import '../models/scene_score.dart';
@@ -110,6 +111,10 @@ class LessonScreen extends StatefulWidget {
   /// para a temporada e não oferece a próxima cena de outra trilha.
   final bool fromSeasonWalk;
 
+  /// Cena aberta pelo grupo (propósito ou estudo da semana): conta no
+  /// grupo, não na trilha de origem ([ProgressService.borrowedMissions]).
+  final bool fromGroup;
+
   const LessonScreen({
     super.key,
     required this.missionSlug,
@@ -122,6 +127,7 @@ class LessonScreen extends StatefulWidget {
     this.startAtInsight = false,
     this.previewPostal = false,
     this.fromSeasonWalk = false,
+    this.fromGroup = false,
   });
 
   @override
@@ -259,6 +265,7 @@ class _LessonScreenState extends State<LessonScreen>
   bool _resumedSkipLock = false;
   bool _resumedPlusGate = false;
   bool _resumedSeasonWalk = false;
+  bool _resumedGroup = false;
 
   /// Volta a uma cena parada no meio. Quem já começou a cena termina a
   /// cena, mesmo que a trilha tenha virado Peregrino+ depois (Panorama).
@@ -268,6 +275,10 @@ class _LessonScreenState extends State<LessonScreen>
   bool get _skipTrailLock => widget.skipTrailLock || _resumedSkipLock;
   bool get _plusGateDone => widget.plusGateDone || _resumedPlusGate;
   bool get _fromSeasonWalk => widget.fromSeasonWalk || _resumedSeasonWalk;
+  bool get _fromGroup => widget.fromGroup || _resumedGroup;
+
+  /// Cena feita fora da própria trilha: conta só onde foi feita.
+  bool get _outsideTrail => _fromSeasonWalk || _fromGroup;
 
   void _saveCheckpoint() {
     if (!_resumable || _exercises.isEmpty || _questionIndex <= 0) return;
@@ -290,6 +301,7 @@ class _LessonScreenState extends State<LessonScreen>
           skipTrailLock: _skipTrailLock,
           plusGateDone: _plusGateDone,
           fromSeasonWalk: _fromSeasonWalk,
+          fromGroup: _fromGroup,
         ),
       ),
     );
@@ -476,6 +488,7 @@ class _LessonScreenState extends State<LessonScreen>
         _resumedSkipLock = parked.skipTrailLock;
         _resumedPlusGate = parked.plusGateDone;
         _resumedSeasonWalk = parked.fromSeasonWalk;
+        _resumedGroup = parked.fromGroup;
         _resumedMidScene = true;
       }
     }
@@ -760,6 +773,7 @@ class _LessonScreenState extends State<LessonScreen>
         bankTrailSlug: mission.bankTrailSlug,
       );
     });
+    if (!mounted) return;
     // Eco usa o título PT canônico (persistência), não o overlay.
     unawaited(freshProgress.clearEchoIfArrived(mission.title));
     if (mission.isBoss) unawaited(_openCrossing(mission));
@@ -1090,11 +1104,24 @@ class _LessonScreenState extends State<LessonScreen>
       slug,
       isReplay: _isReplayRun(progress),
       mode: _modeId,
+      seasonDay: _seasonDay,
     );
   }
 
+  /// Dia da Caminhada desta cena, quando aberta por dentro dela: vale como
+  /// cena nova uma vez por dia da campanha (mesma regra da festa).
+  String? get _seasonDay =>
+      _fromSeasonWalk ? SeasonWalkCatalog.dayKeyFor(widget.missionSlug) : null;
+
   /// Aviso na entrada quando a cena vale menos que cheia.
   String? get _rateNote {
+    if (widget.missionSlug == ProgressService.practiceMistakesSlug) {
+      final progress = context.read<ProgressService>();
+      final left = progress.reviewAnswersLeftToday;
+      return left == 0
+          ? context.l10n.lessonRateReviewDone(StepsRules.reviewPaidPerDay)
+          : context.l10n.lessonRateReview(StepsRules.reviewPerRight, left);
+    }
     final r = _rate;
     if (r >= 1) return null;
     final pct = (r * 100).round();
@@ -1103,6 +1130,7 @@ class _LessonScreenState extends State<LessonScreen>
       _mission!.slug,
       isReplay: _isReplayRun(progress),
       mode: _modeId,
+      seasonDay: _seasonDay,
     );
     // Passos exatos (todas de primeira, lâmpadas acesas, bônus certa),
     // com a regra em % ao lado.
@@ -1110,6 +1138,9 @@ class _LessonScreenState extends State<LessonScreen>
         ? _scoredItemCount
         : SceneScore.sceneQuestions;
     final steps = (SceneScore.maxSteps(questions, _modeId) * r).round();
+    if (replay && progress.replaysLeftToday == 0) {
+      return context.l10n.lessonRateReplayDone(StepsRules.replayPaidPerDay);
+    }
     return replay && r == StepsRules.replayFactor
         ? context.l10n.lessonRateReplay(steps, pct)
         : context.l10n.lessonRateExtra(steps, pct);
@@ -1575,7 +1606,10 @@ class _LessonScreenState extends State<LessonScreen>
       widget.practiceMode ||
       (_baseMission != null &&
           (progress.isSessionReplayMission(_baseMission!.slug) ||
-              progress.isMissionCompleted(_baseMission!.slug)));
+              progress.isMissionCompleted(_baseMission!.slug) ||
+              // Feita fora e aberta de novo fora: refeita. Na trilha, é nova.
+              (_outsideTrail &&
+                  progress.borrowedMissions.contains(_baseMission!.slug))));
 
   /// Postal: só cena de verdade (prática não revela). A referência vem do
   /// estudo; sem ele, a do versículo de entrada — se for referência mesmo.
@@ -1645,6 +1679,7 @@ class _LessonScreenState extends State<LessonScreen>
           postcardRef: widget.practiceMode ? null : postcardRef,
           choosesTrail: _choosesTrail,
           fromSeasonWalk: _fromSeasonWalk,
+          fromGroup: _fromGroup,
           takeaways: SceneTakeaway.fromSession(
             exercises: _exercises,
             results: _results,

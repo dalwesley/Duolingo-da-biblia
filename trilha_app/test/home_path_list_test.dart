@@ -85,7 +85,7 @@ void main() {
     expect(find.text('2. Fornalha'), findsOneWidget);
   });
 
-  testWidgets('lanterns count the scene and the daily goals', (tester) async {
+  testWidgets('lanterns count the scene and the daily paths', (tester) async {
     Widget list({required bool done}) => _app(
       HomePathList(
         sceneDone: true,
@@ -96,7 +96,7 @@ void main() {
       ),
     );
     await tester.pumpWidget(list(done: false));
-    expect(find.text('1 de 2 metas feitas hoje'), findsOneWidget);
+    expect(find.text('1 de 2 caminhos feitos hoje'), findsOneWidget);
     expect(find.text('Tudo feito por hoje'), findsNothing);
     // Feito agora: a última lanterna acende e o clarão corre sem erro.
     await tester.pumpWidget(list(done: true));

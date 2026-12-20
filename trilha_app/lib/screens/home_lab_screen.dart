@@ -204,8 +204,8 @@ class _HomeLabScreenState extends State<HomeLabScreen>
     super.didChangeDependencies();
     if (_opened) return;
     _opened = true;
-    // A meta real já conta a cena de hoje. O palco não reabre nela.
-    if (!context.read<ProgressService>().dailyGoalMet) return;
+    // A cena real de hoje já conta. O palco não reabre nela.
+    if (!context.read<ProgressService>().daySceneDone) return;
     if (_done.contains(_Moment.cena)) return;
     _done.add(_Moment.cena);
     _moment = _nextMoment(_Moment.cena, _done) ?? _Moment.completo;
@@ -251,7 +251,7 @@ class _HomeLabScreenState extends State<HomeLabScreen>
         ),
         const SizedBox(height: 12),
         _DayMeta(
-          goalMet: _goalMet,
+          rhythmMet: _goalMet,
           steps: _stageOf(_moment).steps,
           until: _stageOf(_moment).until,
         ),
@@ -498,12 +498,12 @@ class _SkyAction extends StatelessWidget {
 }
 
 class _DayMeta extends StatelessWidget {
-  final bool goalMet;
+  final bool rhythmMet;
   final int steps;
   final bool until;
 
   const _DayMeta({
-    required this.goalMet,
+    required this.rhythmMet,
     required this.steps,
     required this.until,
   });
@@ -515,7 +515,7 @@ class _DayMeta extends StatelessWidget {
       (ProgressService p) => (
         gelos: p.streakFreezeAvailable ? 1 : 0,
         streak: p.streak,
-        goal: p.settings.dailyGoal < 1 ? 1 : p.settings.dailyGoal,
+        goal: p.rhythm,
         done: p.walkedToday ? p.missionsToday : 0,
       ),
     );
@@ -524,8 +524,8 @@ class _DayMeta extends StatelessWidget {
     final scenesWord = scenesGoal == 1 ? 'cena' : 'cenas';
     final gold = _rewardInk(a);
     // A cena é a meta. Os outros momentos somam passos, sem esse fecho.
-    final stepsLine = until && !goalMet
-        ? '+$steps passos até a meta diária'
+    final stepsLine = until && !rhythmMet
+        ? '+$steps passos até o ritmo do dia'
         : '+$steps passos';
     return GlassCard(
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
@@ -1342,11 +1342,10 @@ class _FlowCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final a = Appearance.of(context);
     final s = _stageOf(moment);
     final accent = _accentOf(moment);
     final resting = moment == _Moment.completo;
-    final nextName = next == null ? null : _momentLabel(next!);
+
     final mode = moment == _Moment.cena ? context.select(_studyMode) : null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

@@ -94,11 +94,10 @@ void main() {
     final sub = SubscriptionService();
     sub.debugSetFakeStore(true);
     expect(sub.familyOnSale, isTrue);
-    expect([for (final p in sub.familyPackages) p.storeProduct.identifier], [
-      'plus_casal_annual',
-      'plus_familia3_annual',
-      'plus_familia4_annual',
-    ]);
+    expect(
+      [for (final p in sub.familyPackages) p.storeProduct.identifier],
+      ['plus_casal_annual', 'plus_familia3_annual', 'plus_familia4_annual'],
+    );
     // Família não aparece entre os planos individuais.
     expect(
       sub.packagesForSale.any(SubscriptionService.isFamilyPackage),

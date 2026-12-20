@@ -28,7 +28,9 @@ void main() {
       correct: 3,
       total: 3,
     );
-    expect(p.steps, awarded);
+    // Primeira cena nova do dia: entra o prêmio de constância.
+    expect(p.steps, awarded + p.lastConstancyPrize);
+    expect(p.lastConstancyPrize, 10);
   });
 
   test('rolloverIfNeeded vira a semana parada de ontem', () async {

@@ -1019,8 +1019,7 @@ class _WordRibbon extends StatelessWidget {
     // vão de 2, padding 18 (o traço de 1,5 já sai desse padding) e a
     // margem da lista. 2 px sobram para o arredondamento do pixel.
     final scale = MediaQuery.textScalerOf(context).scale(1);
-    final scaled =
-        (22 * 1.2 + 10 * 1.2) * scale + 2 + 18 + (2 + 8) + 2;
+    final scaled = (22 * 1.2 + 10 * 1.2) * scale + 2 + 18 + (2 + 8) + 2;
     return SizedBox(
       height: scaled < 76 ? 76 : scaled,
       child: ListView.separated(

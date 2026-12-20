@@ -66,6 +66,8 @@ class _PracticeScreenState extends State<PracticeScreen> {
       if (bq != null) questions.add(bq.toQuestion(shuffleOptions: true));
     }
     if (!mounted) return;
+    // Revisar erros paga +10 × o modo da trilha de cada pergunta.
+    progress.beginMistakeReview(ids);
     setState(() {
       _loading = false;
       _ids = ids;

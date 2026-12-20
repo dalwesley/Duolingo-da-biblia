@@ -1,4 +1,5 @@
 import '../data/question_bank.dart';
+
 /// Trilhas que usam banco de perguntas com 3 níveis de dificuldade.
 const difficultyBankTrails = {
   'genesis-1-11',

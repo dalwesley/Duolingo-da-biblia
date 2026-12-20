@@ -150,6 +150,16 @@ Future<CaravanPilgrimProfile> loadEnrichedVisitorProfile({
 
 /// Selos e medalhas no mesmo cofre — e, no perfil próprio, os postais e o
 /// "Quase lá" de cada gaveta. O baú em si mora em [PilgrimVault].
+/// Selo é de cena vivida: no próprio perfil conta também a feita fora da
+/// trilha (Caminhada, grupo), que não entra nas cenas da trilha.
+List<String> _sealScenes(
+  BuildContext context,
+  CaravanPilgrimProfile profile,
+  bool isOwner,
+) => isOwner
+    ? context.read<ProgressService>().playedMissions
+    : profile.completedMissions;
+
 class PilgrimChest extends StatefulWidget {
   final Widget seals;
   final Widget medals;
@@ -245,7 +255,9 @@ class _PilgrimChestState extends State<PilgrimChest> {
                 {...p.missionCompletedOn.keys, ...p.postcardsOn.keys}.length,
           )
         : profile.completedMissions.length;
-    final sealCount = CharacterSeals.unlocked(profile.completedMissions).length;
+    final sealCount = CharacterSeals.unlocked(
+      _sealScenes(context, profile, widget.isOwner),
+    ).length;
 
     return FutureBuilder<List<Trail>>(
       future: _trails,
@@ -376,7 +388,9 @@ class PilgrimProfileDetailSections extends StatelessWidget {
     }
 
     void addCollections() {
-      final acquiredSeals = CharacterSeals.unlocked(profile.completedMissions);
+      final acquiredSeals = CharacterSeals.unlocked(
+        _sealScenes(context, profile, isOwner),
+      );
       final showSeals =
           _show(CaravanProfileSection.trails) &&
           (isOwner || acquiredSeals.isNotEmpty);
@@ -389,7 +403,7 @@ class PilgrimProfileDetailSections extends StatelessWidget {
               (_visible(CaravanProfileSection.trails) &&
                   _visible(CaravanProfileSection.medals)));
       final seals = CharacterSealsStrip(
-        completed: profile.completedMissions,
+        completed: _sealScenes(context, profile, isOwner),
         acquiredOnly: !isOwner,
         embedded: chest,
       );

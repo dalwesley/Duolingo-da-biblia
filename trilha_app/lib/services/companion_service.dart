@@ -366,7 +366,7 @@ class CompanionService extends ChangeNotifier {
     final joined = await backend.joinCompanion(
       code: rawCode,
       userName: progress.publicUserName,
-      hadMissionsAtJoin: progress.completedMissions.isNotEmpty,
+      hadMissionsAtJoin: progress.playedMissions.isNotEmpty,
     );
     loading = false;
     if (joined == null) {
@@ -398,7 +398,7 @@ class CompanionService extends ChangeNotifier {
       userName: progress.publicUserName,
       weeklySteps: progress.weeklySteps,
       walkedToday: progress.walkedToday,
-      completedFirstMission: progress.completedMissions.isNotEmpty,
+      completedFirstMission: progress.playedMissions.isNotEmpty,
       walkDates: progress.playDates,
     );
     await refresh();

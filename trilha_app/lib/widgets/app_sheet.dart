@@ -30,6 +30,8 @@ Future<T?> showAppSheet<T>(
   return showModalBottomSheet<T>(
     context: context,
     isScrollControlled: true,
+    // Folha alta para abaixo da status bar: a alça fica alcançável.
+    useSafeArea: true,
     backgroundColor: Colors.transparent,
     barrierColor: barrierColor ?? AppColors.scrim,
     isDismissible: isDismissible,
@@ -129,6 +131,11 @@ class AppSheetPanel extends StatelessWidget {
                         child: child,
                       ),
                     )
+                  else if (child is ScrollView ||
+                      child is SingleChildScrollView)
+                    // Quem passa a própria lista ganha altura limitada e
+                    // rola, em vez de estourar a folha.
+                    Flexible(child: child)
                   else
                     child,
                 ],

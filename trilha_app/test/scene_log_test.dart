@@ -22,13 +22,15 @@ void main() {
       total: 10,
       mode: 'caminhada',
     );
-    expect(p.sceneLog['amc-01@caminhada'], {
-      'd': _daysAgo(0),
-      'c': 9,
-      't': 10,
-      's': 227,
-      'v': 2,
-    });
+    final e = p.sceneLog['amc-01@caminhada']!;
+    expect(
+      {
+        for (final k in ['d', 'c', 't', 's', 'v']) k: e[k],
+      },
+      {'d': _daysAgo(0), 'c': 9, 't': 10, 's': 227, 'v': 2},
+    );
+    // Hora do fim: ordem das cenas do dia no servidor.
+    expect(e['o'], isA<int>());
     expect(p.toCloudMap()['sceneLog'], contains('amc-01@caminhada'));
   });
 

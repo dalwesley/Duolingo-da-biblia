@@ -65,11 +65,9 @@ class HomeWidgetService {
     if (Platform.isIOS && !_iosGroupReady) return;
 
     final l = L10n.current;
-    final goal = progress.settings.dailyGoal.clamp(1, 99);
     final walked = progress.walkedToday;
-    final done = walked ? progress.missionsToday : 0;
     final streak = progress.streak;
-    final goalMet = progress.dailyGoalMet;
+    final dayDone = progress.daySceneDone;
     final atRisk =
         progress.isStreakAtRisk ||
         (streak > 0 && !walked && progress.yesterdayWasFrozen);
@@ -77,14 +75,16 @@ class HomeWidgetService {
     final nextTitle = (progress.nextSceneTitle ?? '').trim();
     final todayLabel = nextTitle.isNotEmpty
         ? l.widgetTodayTitle(nextTitle)
-        : l.widgetScenesLeftToday(goal - done);
-    final progressLabel = goalMet
+        : dayDone
+        ? l.widgetDayDone
+        : l.widgetScenesLeftToday(1);
+    final progressLabel = dayDone
         ? (nextTitle.isNotEmpty
               ? l.widgetTomorrowTitle(nextTitle)
-              : l.widgetGoalDone)
+              : l.widgetDayDone)
         : (nextTitle.isNotEmpty
               ? l.widgetTodayTitle(nextTitle)
-              : l.widgetProgressScenes(done, goal));
+              : l.widgetScenesLeftToday(1));
     // O card: o widget nativo conta até [dayEnd] sozinho e, se o app não
     // abrir, vira o dia com os textos `next_*` (garantida → em risco) ou
     // `away_*` (dia perdido). `short` é a linha do selo pequeno.

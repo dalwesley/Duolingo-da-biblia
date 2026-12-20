@@ -15,12 +15,12 @@ abstract final class StepsRules {
     'caminhada': 1.5,
     'profundezas': 2.0,
   };
-  static const dailyGoalMax = 5;
-  static const dailyGoalUpToGoal = 1.0;
-  static const dailyGoalUpToDoubleGoal = 0.5;
-  static const dailyGoalBeyond = 0.1;
+  static const constancyPerDay = 10;
+  static const reviewPerRight = 10;
+  static const reviewPaidPerDay = 12;
   static const replayFactor = 0.35;
   static const replayMin = 5;
+  static const replayPaidPerDay = 3;
   static const fornalhaStepsPerCorrect = 10;
   static const fornalhaSundayStepsPerCorrect = 20;
   static const fornalhaFireStepsPerX = 20;
@@ -41,7 +41,6 @@ abstract final class StepsRules {
   static const companionCordMilestone100 = 300;
   static const companionCordMilestone365 = 1000;
   static const companionCordRepairsPerMonth = 1;
-  static const bonusesComeback = 15;
   static const bonusesLeaguePromotion = 50;
   static const bonusesMemoryDeckBase = 8;
   static const bonusesMemoryDeckPerKnown = 4;

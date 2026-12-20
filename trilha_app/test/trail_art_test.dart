@@ -15,9 +15,8 @@ void main() {
   });
 
   test('every -cap trail in trails.json has a painting on disk', () {
-    final trails = jsonDecode(
-      File('assets/data/trails.json').readAsStringSync(),
-    ) as List;
+    final trails =
+        jsonDecode(File('assets/data/trails.json').readAsStringSync()) as List;
     final cap = trails
         .map((t) => (t as Map)['slug'] as String)
         .where((s) => s.endsWith('-cap'))

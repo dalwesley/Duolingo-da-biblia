@@ -24,10 +24,10 @@
     "en": "Continue where you left off",
     "es": "Continúa donde lo dejaste"
   },
-  "notifTodayGoalTitle": {
-    "pt": "Meta de hoje",
-    "en": "Today's goal",
-    "es": "Meta de hoy"
+  "notifTodaySceneTitle": {
+    "pt": "Cena de hoje",
+    "en": "Today's scene",
+    "es": "Escena de hoy"
   },
   "notifSceneWaitsBody": {
     "pt": "{name}, {title} espera.",
@@ -38,13 +38,10 @@
       "title": "String"
     }
   },
-  "notifGoalLeftBody": {
-    "pt": "{left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para fechar a meta de hoje.",
-    "en": "{left, plural, =1{1 scene left} other{{left} scenes left}} to finish today's goal.",
-    "es": "{left, plural, =1{Falta 1 escena} other{Faltan {left} escenas}} para cerrar la meta de hoy.",
-    "placeholders": {
-      "left": "int"
-    }
+  "notifSceneLeftBody": {
+    "pt": "Falta a cena de hoje para seguir a sequência.",
+    "en": "Today's scene is still waiting to keep your streak.",
+    "es": "Falta la escena de hoy para seguir tu racha."
   },
   "notifPracticeTitle": {
     "pt": "Hora de praticar",
@@ -131,19 +128,10 @@
       "title": "String"
     }
   },
-  "widgetGoalDone": {
-    "pt": "Meta concluída",
-    "en": "Goal complete",
-    "es": "Meta completada"
-  },
-  "widgetProgressScenes": {
-    "pt": "{goal, plural, =1{{done}/1 cena} other{{done}/{goal} cenas}}",
-    "en": "{goal, plural, =1{{done}/1 scene} other{{done}/{goal} scenes}}",
-    "es": "{goal, plural, =1{{done}/1 escena} other{{done}/{goal} escenas}}",
-    "placeholders": {
-      "done": "int",
-      "goal": "int"
-    }
+  "widgetDayDone": {
+    "pt": "Dia garantido",
+    "en": "Day secured",
+    "es": "Día asegurado"
   },
   "widgetScenesLeftToday": {
     "pt": "{count, plural, =1{Falta 1 cena hoje} other{Faltam {count} cenas hoje}}",

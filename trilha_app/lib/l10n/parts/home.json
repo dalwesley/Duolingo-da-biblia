@@ -49,16 +49,6 @@
     "en": "Scene ready",
     "es": "Escena lista"
   },
-  "homeDayClosedChip": {
-    "pt": "Hoje feito",
-    "en": "Today done",
-    "es": "Hoy hecho"
-  },
-  "homeDayClosedCta": {
-    "pt": "Seguir caminhando",
-    "en": "Keep walking",
-    "es": "Seguir caminando"
-  },
   "homeHeroProtect": {
     "pt": "Protege a sequência · ~3 min",
     "en": "Protects your streak · ~3 min",
@@ -78,18 +68,17 @@
       "total": "int"
     }
   },
-  "homeHeroExtraLabel": {
-    "pt": "Extra de hoje",
-    "en": "Today's extra",
-    "es": "Extra de hoy"
+  "homeHeroSceneLeft": {
+    "pt": "Falta a cena de hoje",
+    "en": "Today's scene is waiting",
+    "es": "Falta la escena de hoy"
   },
-  "homeHeroGoalToday": {
-    "pt": "{goal, plural, =1{{done} de 1 cena hoje} other{{done} de {goal} cenas hoje}}",
-    "en": "{goal, plural, =1{{done} of 1 scene today} other{{done} of {goal} scenes today}}",
-    "es": "{goal, plural, =1{{done} de 1 escena hoy} other{{done} de {goal} escenas hoy}}",
+  "homeHeroScenesToday": {
+    "pt": "{count, plural, =1{1 cena hoje} other{{count} cenas hoje}} · dia garantido",
+    "en": "{count, plural, =1{1 scene today} other{{count} scenes today}} · day secured",
+    "es": "{count, plural, =1{1 escena hoy} other{{count} escenas hoy}} · día asegurado",
     "placeholders": {
-      "done": "int",
-      "goal": "int"
+      "count": "int"
     }
   },
   "homeHeroSteps": {
@@ -259,24 +248,6 @@
     "en": "at risk",
     "es": "en riesgo"
   },
-  "homeStatGoal": {
-    "pt": "meta",
-    "en": "goal",
-    "es": "meta"
-  },
-  "homeGoalLeft": {
-    "pt": "{count, plural, =1{Falta 1 cena para a meta de hoje} other{Faltam {count} cenas para a meta de hoje}}",
-    "en": "{count, plural, =1{1 scene left for today's goal} other{{count} scenes left for today's goal}}",
-    "es": "{count, plural, =1{Falta 1 escena para la meta de hoy} other{Faltan {count} escenas para la meta de hoy}}",
-    "placeholders": {
-      "count": "int"
-    }
-  },
-  "homeGoalMet": {
-    "pt": "Meta do dia cumprida",
-    "en": "Daily goal met",
-    "es": "Meta del día cumplida"
-  },
   "homeStatFreezeUsed": {
     "pt": "gelo usado",
     "en": "freeze used",
@@ -298,22 +269,20 @@
     "es": "Tu racha te espera"
   },
   "comebackSubtitleGap": {
-    "pt": "{count, plural, =1{{name}, faz 1 dia sem uma cena. Uma só basta — e você ganha +{bonus} passos de boas-vindas.} other{{name}, faz {count} dias sem uma cena. Uma só basta — e você ganha +{bonus} passos de boas-vindas.}}",
-    "en": "{count, plural, =1{{name}, it's been 1 day without a scene. Just one is enough — and you get +{bonus} welcome-back steps.} other{{name}, it's been {count} days without a scene. Just one is enough — and you get +{bonus} welcome-back steps.}}",
-    "es": "{count, plural, =1{{name}, llevas 1 día sin una escena. Basta con una — y ganas +{bonus} pasos de bienvenida.} other{{name}, llevas {count} días sin una escena. Basta con una — y ganas +{bonus} pasos de bienvenida.}}",
+    "pt": "{count, plural, =1{{name}, faz 1 dia sem uma cena. Uma só basta para retomar o caminho.} other{{name}, faz {count} dias sem uma cena. Uma só basta para retomar o caminho.}}",
+    "en": "{count, plural, =1{{name}, it's been 1 day without a scene. Just one is enough to get back on the path.} other{{name}, it's been {count} days without a scene. Just one is enough to get back on the path.}}",
+    "es": "{count, plural, =1{{name}, llevas 1 día sin una escena. Basta con una para retomar el camino.} other{{name}, llevas {count} días sin una escena. Basta con una para retomar el camino.}}",
     "placeholders": {
       "name": "String",
-      "count": "int",
-      "bonus": "int"
+      "count": "int"
     }
   },
   "comebackSubtitle": {
-    "pt": "{name}, a trilha espera você. Uma cena retoma a sequência e rende +{bonus} passos de boas-vindas.",
-    "en": "{name}, the trail is waiting for you. One scene restarts your streak and earns +{bonus} welcome-back steps.",
-    "es": "{name}, la ruta te espera. Una escena retoma tu racha y te da +{bonus} pasos de bienvenida.",
+    "pt": "{name}, a trilha espera você. Uma cena retoma a sequência.",
+    "en": "{name}, the trail is waiting for you. One scene restarts your streak.",
+    "es": "{name}, la ruta te espera. Una escena retoma tu racha.",
     "placeholders": {
-      "name": "String",
-      "bonus": "int"
+      "name": "String"
     }
   },
   "reminderMorning": {
@@ -559,14 +528,6 @@
     "en": "Ready to open",
     "es": "Listo para abrir"
   },
-  "homeJuntosNews": {
-    "pt": "{count, plural, =1{1 novidade} other{{count} novidades}}",
-    "en": "{count, plural, =1{1 update} other{{count} updates}}",
-    "es": "{count, plural, =1{1 novedad} other{{count} novedades}}",
-    "placeholders": {
-      "count": "int"
-    }
-  },
   "homeReviewTitle": {
     "pt": "Revisar erros",
     "en": "Review mistakes",
@@ -592,6 +553,12 @@
     "en": "Still on the way",
     "es": "Aún por el camino"
   },
+  "homeAlsoToday": {
+    "pt": "Também para hoje",
+    "en": "Also for today",
+    "es": "También para hoy",
+    "description": "Home: segunda lista, o cuidado do dia (leitura, baú, revisões)"
+  },
   "homePathNext": {
     "pt": "A seguir",
     "en": "Up next",
@@ -603,9 +570,9 @@
     "es": "Todo hecho por hoy"
   },
   "homePathLanterns": {
-    "pt": "{done} de {total} metas feitas hoje",
-    "en": "{done} of {total} goals done today",
-    "es": "{done} de {total} metas hechas hoy",
+    "pt": "{done} de {total} caminhos feitos hoje",
+    "en": "{done} of {total} paths done today",
+    "es": "{done} de {total} caminos hechos hoy",
     "placeholders": {
       "done": "int",
       "total": "int"
@@ -620,6 +587,22 @@
     "pt": "Escolha um plano no seu ritmo",
     "en": "Pick a plan at your own pace",
     "es": "Elige un plan a tu ritmo"
+  },
+  "homeCompanionWith": {
+    "pt": "Você e {name}",
+    "en": "You and {name}",
+    "es": "Tú y {name}",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "homeCompanionSteps": {
+    "pt": "+{steps} passos se os dois caminharem hoje",
+    "en": "+{steps} steps if you both walk today",
+    "es": "+{steps} pasos si los dos caminan hoy",
+    "placeholders": {
+      "steps": "int"
+    }
   },
   "homeGroupYours": {
     "pt": "Seu grupo",

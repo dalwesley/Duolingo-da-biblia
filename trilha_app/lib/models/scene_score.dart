@@ -135,16 +135,30 @@ class SceneScore {
     return (raw * _m).round();
   }
 
-  /// Valor das cenas no dia pela meta (o ritmo, 1 a 5): até a meta valem
-  /// tudo, até o dobro metade, depois 10%. [position] = esta cena no dia
-  /// (1 = a primeira).
-  static double goalFactor(int position, int goal) {
-    final g = goal.clamp(1, maxDailyGoal);
-    if (position <= g) return StepsRules.dailyGoalUpToGoal;
-    if (position <= g * 2) return StepsRules.dailyGoalUpToDoubleGoal;
-    return StepsRules.dailyGoalBeyond;
+  /// Toda cena nova vale cheio, sem limite no dia (decisão 2026-12-18).
+  /// Passado o ritmo da pessoa ([rhythmMin]–[rhythmMax] cenas), o app só
+  /// sugere outros caminhos; nada corta o valor.
+  static const rhythmMin = 2;
+  static const rhythmMax = 3;
+
+  /// Dias de jogo olhados para aprender o ritmo.
+  static const rhythmWindowDays = 14;
+
+  /// Ritmo de quem tem [perDay] (cenas novas de cada dia de jogo recente):
+  /// a mediana, entre [rhythmMin] e [rhythmMax]. Sem histórico =
+  /// [rhythmMin]. Mediana para um dia de maratona não puxar a conta.
+  static int rhythmOf(List<int> perDay) {
+    if (perDay.isEmpty) return rhythmMin;
+    final sorted = [...perDay]..sort();
+    final mid = sorted.length ~/ 2;
+    final median = sorted.length.isOdd
+        ? sorted[mid]
+        : ((sorted[mid - 1] + sorted[mid]) / 2).round();
+    return median.clamp(rhythmMin, rhythmMax);
   }
 
-  /// Meta do dia: no máximo 5 cenas.
-  static const maxDailyGoal = StepsRules.dailyGoalMax;
+  /// Prêmio de constância na primeira cena nova do dia: 10 × dias seguidos
+  /// com cena no mês ([run] já conta o dia de hoje). Sem teto.
+  static int constancyPrize(int run) =>
+      run <= 0 ? 0 : run * StepsRules.constancyPerDay;
 }

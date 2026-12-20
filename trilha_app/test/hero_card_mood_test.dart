@@ -94,7 +94,6 @@ void main() {
               mission: mission,
               trailTitle: 'Ansiedade',
               trailSlug: 'ansiedade',
-              goalMet: true,
             ),
           ),
         ),
@@ -105,60 +104,15 @@ void main() {
     expect(find.text('O Senhor é o meu pastor'), findsOneWidget);
     // Sem ato informado, o nome da trilha segura a linha de cima.
     expect(find.text('ANSIEDADE'), findsOneWidget);
-    // Meta cumprida: dia fechado, a cena a mais vira botão secundário.
-    expect(find.text('HOJE FEITO'), findsOneWidget);
-    expect(find.text('Seguir caminhando'), findsOneWidget);
+    // O card é sempre a próxima cena: sem "Hoje feito" nem botão secundário.
+    expect(find.text('HOJE FEITO'), findsNothing);
+    expect(find.text('Falta a cena de hoje'), findsOneWidget);
     // Passos fora do botão, sempre à vista no card.
-    expect(find.text('Extra de hoje'), findsOneWidget);
     expect(find.textContaining('passos'), findsOneWidget);
 
     final card = tester.getSize(find.byType(HeroContinueCard));
     expect(card.height, AppMetrics.heroStageHeight(800));
     expect(card.height, greaterThanOrEqualTo(380));
-  });
-
-  testWidgets('day closed shows tomorrow and its tease', (tester) async {
-    tester.view.physicalSize = const Size(400, 800);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.resetPhysicalSize);
-    addTearDown(tester.view.resetDevicePixelRatio);
-
-    const mission = Mission(
-      slug: 'salmo-23',
-      title: 'O Senhor é o meu pastor',
-      subtitle: '',
-      intro: '',
-      type: 'lesson',
-      questions: [],
-    );
-    final progress = ProgressService()
-      ..nextSceneTitle = 'O Senhor é o meu pastor'
-      ..nextSceneTease = 'Quem guia no vale?';
-
-    await tester.pumpWidget(
-      ChangeNotifierProvider.value(
-        value: progress,
-        child: MaterialApp(
-          locale: const Locale('pt'),
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
-          supportedLocales: AppLocalizations.supportedLocales,
-          theme: AppTheme.dark,
-          home: const Scaffold(
-            body: HeroContinueCard(
-              mission: mission,
-              trailTitle: 'Ansiedade',
-              trailSlug: 'ansiedade',
-              goalMet: true,
-            ),
-          ),
-        ),
-      ),
-    );
-    await tester.pump();
-
-    expect(find.text('AMANHÃ · ANSIEDADE'), findsOneWidget);
-    expect(find.text('Quem guia no vale?'), findsOneWidget);
-    expect(find.text('Seguir caminhando'), findsOneWidget);
   });
 
   testWidgets(
@@ -172,7 +126,6 @@ void main() {
       addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
 
       final progress = ProgressService();
-      progress.settings = progress.settings.copyWith(dailyGoal: 3);
       await tester.pumpWidget(
         ChangeNotifierProvider.value(
           value: progress,
@@ -199,6 +152,7 @@ void main() {
                   sceneNumber: 1,
                   sceneCount: 2,
                   showTrail: true,
+                  role: 'Principal',
                 ),
               ),
             ),
@@ -208,15 +162,33 @@ void main() {
       await tester.pump();
 
       expect(tester.takeException(), isNull);
-      expect(find.text('GÊNESIS 1–11 · A QUEDA'), findsOneWidget);
-      expect(find.text('0 de 3 cenas hoje'), findsOneWidget);
+      // Ato e posição nele numa linha só; o livro fica na referência.
+      expect(find.text('GÊNESIS 1–11 · A QUEDA · CENA 1 DE 2'), findsOneWidget);
+      expect(find.text('Falta a cena de hoje'), findsOneWidget);
+      // Modo num selo sobre a pintura; embaixo só livro, versículos e tempo.
+      expect(find.text('OBSERVAÇÃO'), findsOneWidget);
+      expect(find.text('Gênesis 3.1-13 · ~3\u00A0min'), findsOneWidget);
       // Cada card do carrossel traz a própria borda.
       expect(find.byType(GlassCard), findsOneWidget);
       // O texto não sobe por cima do selo da pintura.
       expect(
-        tester.getTopLeft(find.text('GÊNESIS 1–11 · A QUEDA')).dy,
-        greaterThan(tester.getBottomLeft(find.text('CENA 1 DE 2')).dy),
+        tester.getTopLeft(find.text('GÊNESIS 1–11 · A QUEDA · CENA 1 DE 2')).dy,
+        greaterThan(tester.getBottomLeft(find.text('PRINCIPAL')).dy),
       );
     },
   );
+
+  test('act name drops the chapter span; book trail stays out of the line', () {
+    expect(
+      HeroContinueCard.actName('Criação e queda · cap. 1–5'),
+      'Criação e queda',
+    );
+    expect(HeroContinueCard.actName('Livro I · salmos 1–10'), 'Livro I');
+    expect(
+      HeroContinueCard.actName('Creation and fall · ch. 1–5'),
+      'Creation and fall',
+    );
+    expect(HeroContinueCard.actName('A queda'), 'A queda');
+    expect(HeroContinueCard.actName(null), '');
+  });
 }

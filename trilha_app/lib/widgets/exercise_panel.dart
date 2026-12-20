@@ -1175,10 +1175,17 @@ TextStyle _verseWordStyle({
 );
 
 /// Palavra na lacuna: ouro (seleção clara some no texto do verso); erro no poço.
-TextStyle _filledWordStyle(TextStyle base, _OptState state) {
-  // wrong usa _BlankGap; aqui só picked/correct.
+TextStyle _filledWordStyle(TextStyle base, _OptState state, AppearanceStyle a) {
+  // wrong usa _BlankGap; aqui só picked/correct. No claro, ouro some no
+  // marfim: tinta do verso em negrito com sublinhado de ouro escuro.
+  if (state == _OptState.wrong) return base.copyWith(color: AppRoles.error);
+  if (a.onDark) return base.copyWith(color: AppRoles.action);
   return base.copyWith(
-    color: state == _OptState.wrong ? AppRoles.error : AppRoles.action,
+    color: a.text,
+    fontWeight: FontWeight.w800,
+    decoration: TextDecoration.underline,
+    decorationColor: AppColors.accentDark,
+    decorationThickness: 2,
   );
 }
 
@@ -2368,6 +2375,7 @@ class _BlankGap extends StatelessWidget {
                 size: size,
               ),
               state,
+              Appearance.of(context),
             ),
           ),
         ),
@@ -3029,8 +3037,10 @@ class _VerseChip extends StatelessWidget {
     required this.child,
   });
 
+  // No claro, ouro como texto some no marfim: a escolhida fica com a tinta
+  // do verso sobre marca-texto de ouro (ver build).
   static Color inkOf(_OptState state, AppearanceStyle a) => switch (state) {
-    _OptState.picked => AppRoles.action,
+    _OptState.picked => a.onDark ? AppRoles.action : a.text,
     _OptState.correct => AppRoles.onAction,
     _OptState.wrong => AppColors.textOnDark,
     _OptState.dimmed => a.text.withValues(alpha: 0.38),
@@ -3042,7 +3052,11 @@ class _VerseChip extends StatelessWidget {
     final a = Appearance.of(context);
     final (fill, rim, glow) = switch (state) {
       _OptState.idle => (Colors.transparent, Colors.transparent, null),
-      _OptState.picked => (Colors.transparent, Colors.transparent, null),
+      _OptState.picked => (
+        a.onDark ? Colors.transparent : AppRoles.action.withValues(alpha: 0.30),
+        Colors.transparent,
+        null,
+      ),
       _OptState.correct => (AppRoles.action, AppRoles.action, AppRoles.action),
       _OptState.wrong => (
         AppRoles.error.withValues(alpha: 0.92),
@@ -3055,7 +3069,7 @@ class _VerseChip extends StatelessWidget {
     // erro ficam com a pílula cheia.
     final underline = switch (state) {
       _OptState.idle => accent.withValues(alpha: a.onDark ? 0.75 : 0.8),
-      _OptState.picked => AppRoles.action,
+      _OptState.picked => a.onDark ? AppRoles.action : AppColors.accentDark,
       _ => Colors.transparent,
     };
     return AnimatedContainer(

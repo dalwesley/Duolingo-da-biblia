@@ -55,8 +55,13 @@ void main() {
       MonthAwardType.companheiro,
     });
     expect(close.titlesOf('a').map((t) => t.type), [MonthAwardType.constante]);
-    expect(close.titlesOf('e').map((t) => t.type), [MonthAwardType.companheiro]);
-    expect(close.titles[MonthAwardType.guardiao]!.winners.single.hidden, isTrue);
+    expect(close.titlesOf('e').map((t) => t.type), [
+      MonthAwardType.companheiro,
+    ]);
+    expect(
+      close.titles[MonthAwardType.guardiao]!.winners.single.hidden,
+      isTrue,
+    );
     expect(close.isEmpty, isFalse);
   });
 
@@ -84,33 +89,33 @@ void main() {
       'place': 1,
       'mode': 'profundezas',
     })!;
-    expect([a.month, a.type, a.value, a.place, a.mode], [
-      '2026-12',
-      MonthAwardType.podium,
-      900,
-      1,
-      'profundezas',
-    ]);
+    expect(
+      [a.month, a.type, a.value, a.place, a.mode],
+      ['2026-12', MonthAwardType.podium, 900, 1, 'profundezas'],
+    );
     expect(MonthAward.fromMap({'m': '2026-12', 't': 'nada'}), isNull);
     expect(MonthAward.fromMap('x'), isNull);
   });
 
-  test('MonthJourney: lê a meta e as cenas por dia; fechamento antigo vem vazio', () {
-    final c = MonthClose.fromMap('2026-12', {
-      'walkers': 17,
-      'journey': {
-        'scenes': 346,
-        'goal': 290,
-        'goalDay': 11,
-        'daily': [61, 44, 'x', 7],
-      },
-    });
-    expect(c.journey.scenes, 346);
-    expect(c.journey.goal, 290);
-    expect(c.journey.goalMet, isTrue);
-    expect(c.journey.daily, [61, 44, 0, 7]);
-    final old = MonthClose.fromMap('2026-11', {'walkers': 3});
-    expect(old.journey.isEmpty, isTrue);
-    expect(old.journey.goalMet, isFalse);
-  });
+  test(
+    'MonthJourney: lê a meta e as cenas por dia; fechamento antigo vem vazio',
+    () {
+      final c = MonthClose.fromMap('2026-12', {
+        'walkers': 17,
+        'journey': {
+          'scenes': 346,
+          'goal': 290,
+          'goalDay': 11,
+          'daily': [61, 44, 'x', 7],
+        },
+      });
+      expect(c.journey.scenes, 346);
+      expect(c.journey.goal, 290);
+      expect(c.journey.goalMet, isTrue);
+      expect(c.journey.daily, [61, 44, 0, 7]);
+      final old = MonthClose.fromMap('2026-11', {'walkers': 3});
+      expect(old.journey.isEmpty, isTrue);
+      expect(old.journey.goalMet, isFalse);
+    },
+  );
 }

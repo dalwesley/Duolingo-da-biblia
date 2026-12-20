@@ -6,13 +6,16 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../data/trail_repository.dart';
 import '../data/season_walk_catalog.dart';
 import '../data/trail_art.dart';
+import 'memory_screen.dart';
 import '../data/guided_reading_plans.dart';
 import '../l10n/app_language.dart';
+import '../models/steps_rules.g.dart';
 import '../models/bible_reading_plan.dart';
 import '../models/difficulty.dart';
 import '../models/room_plan.dart';
 import '../models/season_walk.dart';
 import '../models/trail.dart';
+import '../models/walk_companion.dart';
 import '../widgets/fornalha_sheet.dart';
 import '../services/fornalha_service.dart';
 import '../utils/boot_clock.dart';
@@ -26,6 +29,7 @@ import 'trail_map_screen.dart';
 import '../widgets/one_trail_sheet.dart';
 import '../utils/panorama_move.dart';
 import '../services/companion_service.dart';
+import '../services/moderation_service.dart';
 import '../services/content_catalog_service.dart';
 import '../models/corner_challenge.dart';
 import '../services/corner_service.dart';
@@ -46,7 +50,6 @@ import '../utils/trail_progress.dart';
 import '../utils/tomorrow_hook.dart';
 import '../widgets/app_sheet.dart';
 import '../widgets/season_walk_feature_card.dart';
-import '../widgets/juntos_inbox.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/comeback_sheet.dart';
@@ -71,6 +74,7 @@ import '../widgets/plus_offer_sheet.dart';
 import '../widgets/home_support_banner.dart';
 import '../widgets/next_step_card.dart';
 import '../widgets/year_review_home_card.dart';
+import '../widgets/user_avatar.dart';
 import 'bible_reading_plan_screen.dart';
 import 'bible_screen.dart';
 import 'month_close_screen.dart';
@@ -96,6 +100,9 @@ class HomeScreen extends StatefulWidget {
   /// Juntos → Grupos.
   final VoidCallback? onOpenGroups;
 
+  /// Juntos → Companhia (a dupla, linha em "Ainda pelo caminho").
+  final VoidCallback? onOpenCompanion;
+
   /// Bíblia → Leitura (escolher um plano).
   final VoidCallback? onOpenPlans;
   final VoidCallback? onOpenProfile;
@@ -109,6 +116,7 @@ class HomeScreen extends StatefulWidget {
     this.onOpenLeague,
     this.onOpenDesafio,
     this.onOpenGroups,
+    this.onOpenCompanion,
     this.onOpenPlans,
     this.onOpenProfile,
     this.onOpenBible,
@@ -116,6 +124,22 @@ class HomeScreen extends StatefulWidget {
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
+
+  /// Home montada: a festa da cena pede a folha "Outros caminhos" a ela.
+  static _HomeScreenState? _active;
+
+  /// O último build tinha modos de jogo para hoje (Fornalha, grupo,
+  /// Desafio, estação). Sem eles, a festa não oferece "Outros caminhos".
+  static bool _hasGamePaths = false;
+  static bool get hasGamePaths => _active != null && _hasGamePaths;
+
+  /// Abre "Ainda pelo caminho" numa folha sobre a Home (depois de a festa
+  /// voltar para ela).
+  static void showGamePaths() {
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => _active?._showGamePaths(),
+    );
+  }
 }
 
 class _HomeScreenState extends State<HomeScreen>
@@ -150,9 +174,43 @@ class _HomeScreenState extends State<HomeScreen>
   String? _planReadingKey;
   bool _offlineDialogShown = false;
 
+  /// Monta os modos de jogo no contexto de quem pede (a folha).
+  List<HomePathItem> Function(BuildContext)? _gamePaths;
+
+  Future<void> _showGamePaths() async {
+    final build = _gamePaths;
+    if (!mounted || build == null) return;
+    final route = ModalRoute.of(context);
+    if (route == null || !route.isCurrent) return;
+    final progress = context.read<ProgressService>();
+    await showAppSheet<void>(
+      context,
+      builder: (sheet) => AppSheetPanel(
+        child: Builder(
+          builder: (context) {
+            final items = [
+              for (final i in build(context))
+                i.withTap(() {
+                  Navigator.of(sheet).pop();
+                  i.onTap();
+                }),
+            ];
+            if (items.isEmpty) return const SizedBox.shrink();
+            return HomePathList(
+              items: items,
+              sceneDone: progress.daySceneDone,
+              underHero: true,
+            );
+          },
+        ),
+      ),
+    );
+  }
+
   @override
   void initState() {
     super.initState();
+    HomeScreen._active = this;
     _fadeIn = AnimationController(vsync: this, duration: AppMotion.slow)
       ..forward();
     BootClock.mark('home montada');
@@ -161,6 +219,7 @@ class _HomeScreenState extends State<HomeScreen>
 
   @override
   void dispose() {
+    if (HomeScreen._active == this) HomeScreen._active = null;
     _fadeIn.dispose();
     super.dispose();
   }
@@ -369,7 +428,7 @@ class _HomeScreenState extends State<HomeScreen>
         today: DateTime.now(),
         paid: sub.isPeregrinoPlus,
         storeReady: sub.canPurchase,
-        scenesDone: progress.completedMissions.length,
+        scenesDone: progress.playedMissions.length,
         accountAgeDays: progress.accountAgeDays,
         promoUntil: sub.launchPromoDate,
         shown: state.shown,
@@ -967,7 +1026,8 @@ class _HomeScreenState extends State<HomeScreen>
           : caption,
       steps: scene == null ? null : _sceneSteps(progress, trails, scene),
       color: AppColors.cedar,
-      art: _artSalmos,
+      // A pintura da cena do grupo; dia só de leitura fica com a padrão.
+      art: (scene == null ? null : TrailArt.ofScene('', scene)) ?? _artSalmos,
       hot: !done,
       done: done,
       onTap: () => widget.onOpenGroups?.call(),
@@ -1070,16 +1130,25 @@ class _HomeScreenState extends State<HomeScreen>
   static const _artSalmos =
       'assets/art/scene_salmos-louvor-02-o-senhor-e-o-meu-pas.jpg';
 
-  /// Cartões de "Ainda pelo caminho" — cada um abre o card completo numa
-  /// folha (ou leva direto ao destino).
-  List<HomePathItem> _moreToday(
+  /// Os modos de jogo do dia ("Ainda pelo caminho": estação, grupo,
+  /// Desafio, Fornalha) e o cuidado do dia ("Também para hoje": leitura,
+  /// baú, revisões, Memorizar). Decisão 2026-12-18.
+  static const _gameIds = {
+    'season',
+    'group',
+    'companion',
+    'desafio',
+    'fornalha',
+  };
+
+  ({List<HomePathItem> games, List<HomePathItem> care}) _moreToday(
     BuildContext context, {
     required ProgressService progress,
-    required bool goalMet,
     required List<Trail> trails,
     required String? missionSlug,
     bool fornalhaOn = false,
     CornerChallenge? corner,
+    WalkCompanion? companion,
     RoomService? rooms,
   }) {
     final l10n = context.l10n;
@@ -1093,7 +1162,6 @@ class _HomeScreenState extends State<HomeScreen>
             backend.uid,
           )
         : null;
-    final juntos = JuntosInbox.pending(context);
     final mistakes = progress.mistakeQuestionIds.length;
     final reviewScenes = progress.weeklyReviewReady
         ? progress
@@ -1117,11 +1185,16 @@ class _HomeScreenState extends State<HomeScreen>
     final weeklyReview =
         reviewScenes > 0 && !seasonReviewPending && !progress.isReviewDoneToday;
     final desafio = corner == null ? null : _desafioTile(context, corner);
+    final dupla = companion == null
+        ? null
+        : _companionTile(context, companion);
     final plan = _planItem(context, progress);
     final tiles = [
       ?_seasonItem(context, progress, trails),
       if (rooms != null) ?_groupItem(context, progress, trails, rooms),
       ?plan,
+      // Companhia: a dupla do cordão, enquanto houver uma.
+      ?dupla,
       // Desafio: só aqui na Home (o card completo abre em folha).
       ?desafio,
       // Fornalha do dia: sobe até entrar; depois mostra o placar.
@@ -1174,17 +1247,6 @@ class _HomeScreenState extends State<HomeScreen>
           hot: true,
           onTap: () => showDailyChestSheet(context),
         ),
-      if (juntos > 0)
-        HomePathItem(
-          id: 'juntos',
-          glyph: CinematicGlyph.people,
-          title: l10n.navTogether,
-          art: 'assets/art/journey_discipulado.jpg',
-          caption: l10n.homeJuntosNews(juntos),
-          color: a.chrome,
-          hot: true,
-          onTap: () => widget.onOpenLeague?.call(),
-        ),
       // A fila de erros é grátis para todo mundo — inclusive assinante.
       // Uma revisão por vez: com a da semana na lista, os erros esperam.
       if (mistakes > 0 && !weeklyReview)
@@ -1194,14 +1256,41 @@ class _HomeScreenState extends State<HomeScreen>
           title: l10n.homeReviewTitle,
           art: 'assets/art/journey_panorama.jpg',
           caption: l10n.homeReviewMistakesCaption(mistakes),
+          // Revisar erros paga por acerto (12 por dia): o valor aparece.
+          steps: progress.reviewAnswersLeftToday > 0
+              ? l10n.homeHeroSteps(
+                  (mistakes < progress.reviewAnswersLeftToday
+                          ? mistakes
+                          : progress.reviewAnswersLeftToday) *
+                      StepsRules.reviewPerRight,
+                )
+              : null,
           color: a.chrome,
           onTap: () => Navigator.of(
             context,
           ).push(MaterialPageRoute(builder: (_) => const PracticeScreen())),
         ),
-      // Estação do calendário cristão: abre a leitura dela. Com a caminhada
-      // da estação aberta, o dia dela já é a 1ª linha — não repete.
-      if (!campaign.contains(now))
+      // Memorizar: o baralho do dia rende passos (até +48).
+      if (!progress.memoryRewardClaimedToday && !GuestGate.isGuest(context))
+        HomePathItem(
+          id: 'memory',
+          glyph: CinematicGlyph.book,
+          title: l10n.memoryTitle,
+          art: 'assets/art/journey_sabedoria.jpg',
+          caption: l10n.memoryEntrySubtitle,
+          steps: l10n.memoryEntryReward(
+            StepsRules.bonusesMemoryDeckBase +
+                10 * StepsRules.bonusesMemoryDeckPerKnown,
+          ),
+          color: AppRoles.presence,
+          onTap: () => Navigator.of(
+            context,
+          ).push(MaterialPageRoute(builder: (_) => const MemoryScreen())),
+        ),
+      // Sem plano, o lugar da leitura: fora da Caminhada, a leitura da
+      // estação do calendário cristão; com ela aberta (o dia dela já está
+      // nos modos de jogo), o convite para escolher um plano.
+      if (plan == null && !campaign.contains(now))
         HomePathItem(
           id: 'liturgy',
           glyph: CinematicGlyph.calendar,
@@ -1211,8 +1300,9 @@ class _HomeScreenState extends State<HomeScreen>
           color: LiturgicalCalendar.accentOf(liturgy.season),
           onTap: () => _openBible(liturgy.focusRef),
         ),
-      // Sem plano: o convite fica por último, sem disputar com o dia.
-      if (plan == null && !progress.bibleReadingPlan.active)
+      if (plan == null &&
+          !progress.bibleReadingPlan.active &&
+          campaign.contains(now))
         HomePathItem(
           id: 'plan',
           glyph: CinematicGlyph.book,
@@ -1224,11 +1314,15 @@ class _HomeScreenState extends State<HomeScreen>
         ),
     ];
     // O que pede atenção sobe, o feito desce; o resto mantém a ordem acima.
-    return [
-      ...tiles.where((t) => t.hot),
-      ...tiles.where((t) => !t.hot && !t.done),
-      ...tiles.where((t) => t.done),
+    List<HomePathItem> ordered(Iterable<HomePathItem> list) => [
+      ...list.where((t) => t.hot),
+      ...list.where((t) => !t.hot && !t.done),
+      ...list.where((t) => t.done),
     ];
+    return (
+      games: ordered(tiles.where((t) => _gameIds.contains(t.id))),
+      care: ordered(tiles.where((t) => !_gameIds.contains(t.id))),
+    );
   }
 
   /// Linha do Desafio em "Ainda pelo caminho": com quem, e de quem é a vez.
@@ -1268,9 +1362,56 @@ class _HomeScreenState extends State<HomeScreen>
       title: context.l10n.cornerChallengeWith(first.isEmpty ? them : first),
       caption: caption,
       art: 'assets/art/scene_samuel-davi-02-davi-e-golias.jpg',
+      // Os dois retratos no lugar da pintura: o Desafio é entre pessoas.
+      portrait: _DuelFaces(
+        me: (
+          name: context.read<ProgressService>().publicUserName,
+          photo: context.read<BackendService>().userPhotoUrl,
+          seed: uid,
+        ),
+        them: (name: them, photo: c.peerPhoto(uid), seed: c.peerId(uid)),
+        style: context.read<ProgressService>().settings.portraitStyle,
+        tone: tone,
+      ),
       color: tone,
       hot: hot,
       onTap: () => widget.onOpenDesafio?.call(),
+    );
+  }
+
+  /// Linha da Companhia em "Ainda pelo caminho": a dupla e como está o
+  /// cordão hoje. Sobe (acesa) quando o outro já caminhou e falta eu, ou
+  /// quando chegou um aceno. Os dois caminharam: apaga e desce.
+  HomePathItem _companionTile(BuildContext context, WalkCompanion c) {
+    final l10n = context.l10n;
+    final progress = context.read<ProgressService>();
+    final backend = context.read<BackendService>();
+    final done = c.bothWalkedToday;
+    const tone = AppRoles.presence;
+    return HomePathItem(
+      id: 'companion',
+      glyph: CinematicGlyph.link,
+      kind: l10n.juntosTabCompanion,
+      title: l10n.homeCompanionWith(c.partnerFirstName),
+      caption: c.statusLine,
+      art: 'assets/art/scene_samuel-davi-02-davi-e-golias.jpg',
+      // Os dois retratos no lugar da pintura: a Companhia é entre pessoas.
+      portrait: _DuelFaces(
+        me: (
+          name: progress.publicUserName,
+          photo: backend.userPhotoUrl,
+          seed: backend.uid,
+        ),
+        them: (name: c.displayName, photo: null, seed: c.partnerUid ?? c.code),
+        style: progress.settings.portraitStyle,
+        tone: tone,
+      ),
+      // O cordão paga a cada dia que os dois caminham (passos sempre à vista).
+      steps: done ? null : l10n.homeCompanionSteps(c.cordRewardToday()),
+      color: tone,
+      hot: c.waitingOnMe || c.hasIncomingNudge,
+      done: done,
+      onTap: () => widget.onOpenCompanion?.call(),
     );
   }
 
@@ -1302,7 +1443,6 @@ class _HomeScreenState extends State<HomeScreen>
               (e) => Object.hash(e.key, e.value.length),
             ),
           ),
-          goalMet: p.dailyGoalMet,
           atRisk: p.isStreakAtRisk,
           streakRepair: p.showStreakRepairOffer,
           pendingFirst: p.pendingOpenFirstScene,
@@ -1317,6 +1457,9 @@ class _HomeScreenState extends State<HomeScreen>
           plan: p.bibleReadingPlan,
           chaptersRead: p.readBibleChapters.length,
           seasonDays: p.seasonWalkDays.values.fold(0, (n, d) => n + d.length),
+          scenesToday: p.scenesToday,
+          reviewLeft: p.reviewAnswersLeftToday,
+          memoryDone: p.memoryRewardClaimedToday,
         ),
       );
     }
@@ -1387,7 +1530,6 @@ class _HomeScreenState extends State<HomeScreen>
     final current = active != null
         ? TrailProgress.getCurrentMission(active, progress.completedMissions)
         : null;
-    final goalMet = progress.dailyGoalMet;
 
     if (listen) {
       _warmPlanReading(progress);
@@ -1424,32 +1566,81 @@ class _HomeScreenState extends State<HomeScreen>
         : listen
         ? context.select((CornerService c) => c.face)
         : context.read<CornerService>().face;
+    // A dupla da Companhia (uma só; quem foi bloqueado não aparece). Com o
+    // convite ainda aberto não há dupla: fica para a aba Juntos.
+    final companionOn = listen
+        ? context.select((RemoteConfigService r) => r.companionEnabled)
+        : context.read<RemoteConfigService>().companionEnabled;
+    final companions = listen
+        ? context.select((CompanionService c) => c.companions)
+        : context.read<CompanionService>().companions;
+    final companion =
+        !companionOn ||
+            GuestGate.isGuest(context) ||
+            !context.read<BackendService>().isActive
+        ? null
+        : companions
+              .where(
+                (c) =>
+                    !c.awaitingPartner &&
+                    !ModerationService.instance.isBlocked(c.partnerUid),
+              )
+              .firstOrNull;
     final seasonOpen = SeasonWalkCatalog.current(
       progress.seasonToday,
     ).contains(progress.seasonToday);
 
-    // "Ainda pelo caminho". Tem entrada própria: o caminho se acende quando
-    // chega à tela.
+    // "Ainda pelo caminho" (modos de jogo) e "Também para hoje" (cuidado do
+    // dia). Têm entrada própria: o caminho se acende quando chega à tela. O
+    // herói é sempre a cena da trilha.
+    ({List<HomePathItem> games, List<HomePathItem> care}) dayTiles(
+      BuildContext context,
+    ) => _moreToday(
+      context,
+      progress: progress,
+      trails: trails,
+      missionSlug: current?.slug,
+      fornalhaOn: fornalhaOn,
+      corner: cornerFace,
+      companion: companion,
+      rooms: _formedRooms(context),
+    );
+    // A festa da cena abre "Ainda pelo caminho" numa folha ("Outros
+    // caminhos"): ela monta os mesmos cards no próprio contexto.
+    _gamePaths = (context) => dayTiles(context).games;
+
     Widget pathList() => Builder(
       builder: (context) {
-        final tiles = _moreToday(
-          context,
-          progress: progress,
-          goalMet: goalMet,
-          trails: trails,
-          missionSlug: current?.slug,
-          fornalhaOn: fornalhaOn,
-          corner: cornerFace,
-          rooms: _formedRooms(context),
-        );
-        if (tiles.isEmpty) return const SizedBox.shrink();
-        return Padding(
-          padding: const EdgeInsets.only(top: AppSpace.section),
-          child: HomePathList(
-            items: tiles,
-            sceneDone: goalMet,
-            underHero: heroTrails.isNotEmpty,
-          ),
+        final tiles = dayTiles(context);
+        HomeScreen._hasGamePaths = tiles.games.isNotEmpty;
+        if (tiles.games.isEmpty && tiles.care.isEmpty) {
+          return const SizedBox.shrink();
+        }
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (tiles.games.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: AppSpace.section),
+                child: HomePathList(
+                  items: tiles.games,
+                  // A lanterna da cena acende com a cena do dia.
+                  sceneDone: progress.daySceneDone,
+                  underHero: heroTrails.isNotEmpty,
+                ),
+              ),
+            if (tiles.care.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: AppSpace.section),
+                child: HomePathList(
+                  items: tiles.care,
+                  title: context.l10n.homeAlsoToday,
+                  lanterns: false,
+                  underHero: true,
+                  compact: true,
+                ),
+              ),
+          ],
         );
       },
     );
@@ -1479,9 +1670,7 @@ class _HomeScreenState extends State<HomeScreen>
                     0,
                     HomePlayerHeader(
                       onProfileTap: widget.onOpenProfile,
-                      onTapMission: goalMet
-                          ? null
-                          : current != null
+                      onTapMission: current != null
                           ? () => widget.onOpenMission(current.slug)
                           : widget.onOpenTrilhas,
                     ),
@@ -1513,7 +1702,6 @@ class _HomeScreenState extends State<HomeScreen>
                           side: AppSpace.screen + gutter,
                           onOpenMission: widget.onOpenMission,
                           onExploreTrails: widget.onOpenTrilhas,
-                          goalMet: goalMet,
                           atRisk: progress.isStreakAtRisk,
                         ),
                 ),
@@ -1563,30 +1751,8 @@ class _HomeScreenState extends State<HomeScreen>
                       _reveal(2, const PlusBillingBanner()),
                       // O resto vive em "Ainda pelo caminho" (abre em folha) e na aba
                       // Juntos — nada some, só deixa de disputar com a missão.
-                      Builder(
-                        builder: (context) {
-                          final rooms = _formedRooms(context);
-                          return Column(
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            children: [
-                              // Sem trilha no herói, a lista vem aqui.
-                              if (heroTrails.isEmpty) pathList(),
-                              if (rooms != null) ...[
-                                const SizedBox(height: AppSpace.section),
-                                _reveal(
-                                  4,
-                                  HomeGroupPulse(
-                                    groupName: rooms.activeRoom!.name,
-                                    members: rooms.members,
-                                    iWalkedToday: progress.walkedToday,
-                                    onTap: () => widget.onOpenGroups?.call(),
-                                  ),
-                                ),
-                              ],
-                            ],
-                          );
-                        },
-                      ),
+                      // Sem trilha no herói, a lista vem aqui.
+                      if (heroTrails.isEmpty) pathList(),
                       if (current == null) ...[
                         const SizedBox(height: AppSpace.section),
                         _reveal(
@@ -1634,7 +1800,6 @@ class _HeroCarousel extends StatefulWidget {
   final double side;
   final void Function(String missionSlug) onOpenMission;
   final VoidCallback? onExploreTrails;
-  final bool goalMet;
   final bool atRisk;
 
   const _HeroCarousel({
@@ -1645,7 +1810,6 @@ class _HeroCarousel extends StatefulWidget {
     required this.side,
     required this.onOpenMission,
     required this.onExploreTrails,
-    required this.goalMet,
     required this.atRisk,
   });
 
@@ -1719,10 +1883,8 @@ class _HeroCarouselState extends State<_HeroCarousel> {
       sceneNumber: sceneIndex == null || sceneIndex < 0 ? null : sceneIndex + 1,
       sceneCount: module?.missions.length,
       showTrail: widget.trails.length > 1,
-      trailTitle: switch (widget.roles[trail.slug]) {
-        final role? => '${trail.shortTitle} · $role',
-        null => trail.shortTitle,
-      },
+      trailTitle: trail.shortTitle,
+      role: widget.roles[trail.slug],
       trailSlug: trail.slug,
       trailColor: trail.color,
       plusLocked: locked,
@@ -1736,7 +1898,6 @@ class _HeroCarouselState extends State<_HeroCarousel> {
           ? () => widget.onOpenMission(mission.slug)
           : null,
       onExploreTrails: widget.onExploreTrails,
-      goalMet: widget.goalMet,
       atRisk: widget.atRisk,
     );
   }
@@ -1905,6 +2066,45 @@ class _HomeSkeleton extends StatelessWidget {
             child: CloudMascot(face: CloudFace.carregando, size: 112),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Os dois do Desafio, lado a lado e encostados, no lugar da pintura.
+class _DuelFaces extends StatelessWidget {
+  final ({String name, String? photo, String? seed}) me;
+  final ({String name, String? photo, String? seed}) them;
+  final PortraitStyle style;
+  final Color tone;
+
+  const _DuelFaces({
+    required this.me,
+    required this.them,
+    required this.style,
+    required this.tone,
+  });
+
+  static const _radius = 20.0;
+
+  @override
+  Widget build(BuildContext context) {
+    Widget face(({String name, String? photo, String? seed}) p) => UserAvatar(
+      name: p.name,
+      photoUrl: p.photo,
+      seed: p.seed,
+      style: style,
+      radius: _radius,
+      borderColor: tone,
+    );
+    return SizedBox(
+      width: _radius * 3.4,
+      height: _radius * 2,
+      child: Stack(
+        children: [
+          Positioned(left: 0, child: face(me)),
+          Positioned(right: 0, child: face(them)),
+        ],
       ),
     );
   }

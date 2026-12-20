@@ -57,6 +57,8 @@ import '../widgets/reminder_prompt_sheet.dart';
 import '../widgets/scene_takeaways_sheet.dart';
 import '../widgets/share_seal_card.dart';
 import '../widgets/streak_repair_banner.dart';
+import 'home_screen.dart';
+import 'main_shell.dart';
 import '../widgets/ui_primitives.dart';
 import '../widgets/set_piece.dart';
 import '../widgets/user_avatar.dart';
@@ -100,6 +102,12 @@ class CelebrationScreen extends StatefulWidget {
   /// ativa (Ansiedade). A saída volta para a tela da temporada.
   final bool fromSeasonWalk;
 
+  /// Cena aberta pelo grupo: conta no grupo, não na trilha de origem.
+  final bool fromGroup;
+
+  /// Cena feita fora da própria trilha (Caminhada, grupo).
+  bool get outsideTrail => fromSeasonWalk || fromGroup;
+
   const CelebrationScreen({
     super.key,
     required this.missionSlug,
@@ -117,6 +125,7 @@ class CelebrationScreen extends StatefulWidget {
     this.choosesTrail = false,
     this.takeaways = const [],
     this.fromSeasonWalk = false,
+    this.fromGroup = false,
   });
 
   @override
@@ -143,6 +152,10 @@ class _CelebrationScreenState extends State<CelebrationScreen>
   /// Ritmo: a meta do dia fechou agora, ou a cena valeu menos por já ter
   /// passado dela ("amanhã voltam a valer 100%").
   String? _paceLine;
+
+  /// Prêmio de constância pago por esta cena (meta batida agora).
+  int _constancyPrize = 0;
+  int _constancyRun = 0;
   CharacterSeal? _newSeal;
 
   /// Fala do Anan que mostra a escada dos modos a quem foi bem em
@@ -425,6 +438,20 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     }
   }
 
+  /// Depois do ritmo do dia: o principal vira "Outros caminhos" (folha com
+  /// Fornalha, grupo, Desafio e estação sobre a Home), se houver algum.
+  bool _offersOtherPaths(ProgressService progress) =>
+      _hook != null &&
+      !widget.fromSeasonWalk &&
+      progress.rhythmReached &&
+      HomeScreen.hasGamePaths;
+
+  Future<void> _openOtherPaths() async {
+    await _leaveCelebration(toTrailMap: false);
+    MainShell.goToday();
+    HomeScreen.showGamePaths();
+  }
+
   Future<void> _openTomorrow() async {
     if (_leaving) return;
     if (_isGuest) {
@@ -473,6 +500,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
           skipTrailLock: true,
           plusGateDone: true,
           fromSeasonWalk: widget.fromSeasonWalk,
+          fromGroup: widget.fromGroup,
         ),
       ),
     );
@@ -504,6 +532,8 @@ class _CelebrationScreenState extends State<CelebrationScreen>
           missionSlug: widget.missionSlug,
           skipTrailLock: true,
           plusGateDone: true,
+          fromSeasonWalk: widget.fromSeasonWalk,
+          fromGroup: widget.fromGroup,
         ),
       ),
     );
@@ -576,7 +606,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     final progress = context.read<ProgressService>();
     final due = await StoreRatingPace.load(
       now: DateTime.now(),
-      scenesDone: progress.completedMissions.length,
+      scenesDone: progress.playedMissions.length,
       accountAgeDays: progress.accountAgeDays,
       correct: widget.correct,
       total: widget.total,
@@ -605,20 +635,25 @@ class _CelebrationScreenState extends State<CelebrationScreen>
       progress.markPostSceneQuiet();
       final firstSealEncounter =
           !widget.failed &&
-          CharacterSeals.unlocksOn(
-            widget.missionSlug,
-            progress.completedMissions,
-          );
+          CharacterSeals.unlocksOn(widget.missionSlug, progress.playedMissions);
       final sceneMode = progress.difficultyForScene(
         widget.trailSlug,
         widget.missionSlug,
       );
+      // Dia do Advento/Quaresma feito por dentro da Caminhada: vale como
+      // cena nova uma vez por dia da campanha, mesmo já feita na trilha.
+      final seasonDay = widget.fromSeasonWalk && !widget.failed
+          ? SeasonWalkCatalog.dayKeyFor(widget.missionSlug)
+          : null;
       _awardedSteps = progress.sceneAward(
         widget.missionSlug,
         widget.steps,
         isReplay: _noProgress,
         mode: sceneMode,
+        correct: widget.correct,
+        seasonDay: seasonDay,
       );
+      final replaysLeftBefore = progress.replaysLeftToday;
       // Camada nova (outro modo) paga cheio: não é "Refeita · 35%".
       // Trilha zerada e refeita num modo já pago também é refeita.
       _paidAsReplay =
@@ -627,6 +662,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
             widget.missionSlug,
             isReplay: widget.isReplay,
             mode: sceneMode,
+            seasonDay: seasonDay,
           );
       final postcardRef = widget.postcardRef;
       if (!widget.failed &&
@@ -681,34 +717,54 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                       TrailDifficulty.semente.id
                 : null,
             layerDone: !widget.failed,
+            seasonDay: seasonDay,
+            outsideTrail: widget.outsideTrail,
             postcardRef: _newPostcard == null ? null : widget.postcardRef,
             chooseTrail: widget.choosesTrail ? widget.trailSlug : null,
           )
           .then((awarded) async {
-            if (mounted && awarded > 0) {
-              setState(() => _awardedSteps = awarded);
+            if (mounted) setState(() => _awardedSteps = awarded);
+            if (!mounted) return;
+            final l10n = context.l10n;
+            if (widget.missionSlug == ProgressService.practiceMistakesSlug) {
+              setState(() => _stepsLabel = l10n.celebrationStatStepsReview);
+            } else if (_paidAsReplay && replaysLeftBefore == 0) {
+              setState(() {
+                _paidAsReplay = false;
+                _stepsLabel = l10n.celebrationStatStepsReplayDone;
+              });
             }
-            if (mounted && !_noProgress) {
-              final factor = progress.lastSceneGoalFactor;
-              final l10n = context.l10n;
-              if (factor < 1) {
+            // Dia da Caminhada refeito também pode ser a 1ª cena nova do dia.
+            if (!_noProgress || seasonDay != null) {
+              if (progress.lastConstancyPrize > 0) {
+                setState(() {
+                  _constancyPrize = progress.lastConstancyPrize;
+                  _constancyRun = progress.lastConstancyRun;
+                });
+              }
+              // Chegou ao ritmo de hoje: sugere mudar de caminho (a cena
+              // continua valendo cheio; nada fecha), se houver outro.
+              if (progress.rhythmReached &&
+                  !widget.fromSeasonWalk &&
+                  HomeScreen.hasGamePaths) {
                 setState(
-                  () => _stepsLabel = l10n.celebrationStatStepsPace(
-                    (factor * 100).round(),
+                  () => _paceLine = l10n.celebrationRhythmLine(
+                    progress.scenesToday,
                   ),
                 );
               }
-              final line = factor < 1
-                  ? null
-                  : progress.goalJustReached
-                  ? l10n.lessonPaceGoalMet
-                  : null;
-              if (line != null) setState(() => _paceLine = line);
             }
             if (mounted &&
                 !walkedBefore &&
                 progress.streak > (_streakBefore ?? 0)) {
               setState(() => _streakUp = true);
+              // O número do card de sequência sobe com a contagem: o toque e
+              // o som marcam a subida.
+              Future.delayed(const Duration(milliseconds: 700), () {
+                if (!mounted) return;
+                ActHaptics.success();
+                SoundService.instance.playStreak();
+              });
             }
             if (mounted && !widget.failed && !_noProgress) {
               unawaited(_runSetPieces(progress));
@@ -846,9 +902,6 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                 ),
               );
             }
-            if (mounted && progress.goalJustReached) {
-              progress.clearGoalJustReached();
-            }
             // Marca o modo vencido mesmo se a tela já saiu; setState é guardado.
             await _resolveModeSuggestion(progress);
           });
@@ -866,7 +919,8 @@ class _CelebrationScreenState extends State<CelebrationScreen>
       final catalog = await TrailRepository().getTrails();
       final completed = [
         ...progress.completedMissions,
-        if (!progress.completedMissions.contains(widget.missionSlug))
+        if (!widget.outsideTrail &&
+            !progress.completedMissions.contains(widget.missionSlug))
           widget.missionSlug,
       ];
       final hook = TomorrowHook.resolve(
@@ -1242,7 +1296,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
         streakGoal: p.streakGoalNow,
         repair: p.showStreakRepairOffer,
         today: p.missionsToday,
-        dailyGoal: p.settings.dailyGoal,
+        rhythm: p.rhythmReached,
         userName: p.publicUserName,
         steps: p.steps,
       ),
@@ -1325,6 +1379,8 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                         headline: _headline,
                         insight: (_hook?.hasEcho ?? false) ? null : _todayLine,
                         medalLine: _medalLine ?? _paceLine,
+                        constancyPrize: _constancyPrize,
+                        constancyRun: _constancyRun,
                         count: _countProgress,
                         awardedSteps: _awardedSteps,
                         // Cena refeita paga 35%: o card diz, não esconde.
@@ -1333,8 +1389,6 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                             : _stepsLabel,
                         streak: progress.streak,
                         streakFrom: _streakUp ? _streakBefore : null,
-                        streakUp: _streakUp,
-                        streakGoal: progress.streakGoalNow,
                         pct: pct,
                         denseStats: true,
                         // A fala dos modos vale até em tela baixa: é rara
@@ -1483,9 +1537,12 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                                         const StreakRepairCelebrationCard(),
                                         const SizedBox(height: AppSpace.md),
                                       ],
-                                      // Meta do dia ainda aberta (ritmo 2–3):
-                                      // o principal é seguir; "até amanhã"
-                                      // vira secundário.
+                                      // Antes do ritmo do dia (2–3 cenas):
+                                      // o principal é seguir. Depois, o
+                                      // principal é "Outros caminhos"
+                                      // (folha com Fornalha, grupo,
+                                      // Desafio, estação); a próxima cena
+                                      // fica como escolha.
                                       if (widget.failed) ...[
                                         CopperCta(
                                           label: context.l10n.commonTryAgain,
@@ -1500,8 +1557,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                                           ),
                                         ),
                                       ] else if (_hook != null &&
-                                          progress.missionsToday <
-                                              progress.settings.dailyGoal) ...[
+                                          !progress.rhythmReached) ...[
                                         CopperCta(
                                           label: context.l10n.commonNextScene,
                                           onTap: _openTomorrow,
@@ -1519,6 +1575,10 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                                         CopperCta(
                                           label: widget.fromSeasonWalk
                                               ? context.l10n.commonContinue
+                                              : _offersOtherPaths(progress)
+                                              ? context
+                                                    .l10n
+                                                    .celebrationOtherPaths
                                               : !_hookResolved || _hook != null
                                               ? context.l10n.celebrationBackHome
                                               : (EntryTrails.continuesTo
@@ -1532,10 +1592,13 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                                                           .l10n
                                                           .celebrationBackToMap),
                                           trailing: null,
-                                          onTap: () => _leaveCelebration(
-                                            toTrailMap:
-                                                _hookResolved && _hook == null,
-                                          ),
+                                          onTap: _offersOtherPaths(progress)
+                                              ? _openOtherPaths
+                                              : () => _leaveCelebration(
+                                                  toTrailMap:
+                                                      _hookResolved &&
+                                                      _hook == null,
+                                                ),
                                         ),
                                         if (_hook != null) ...[
                                           const SizedBox(height: 10),
@@ -1633,6 +1696,11 @@ class _HeroBeat extends StatelessWidget {
   final String headline;
   final String? insight;
   final String? medalLine;
+
+  /// Prêmio de constância desta cena (0 = não bateu a meta agora) e os dias
+  /// seguidos com meta que ele pagou.
+  final int constancyPrize;
+  final int constancyRun;
   final Animation<double> count;
   final int awardedSteps;
 
@@ -1642,8 +1710,6 @@ class _HeroBeat extends StatelessWidget {
 
   /// Sequência de ontem — quando subiu hoje, o número parte dela.
   final int? streakFrom;
-  final bool streakUp;
-  final int streakGoal;
   final int pct;
   final String? mascot;
 
@@ -1662,16 +1728,16 @@ class _HeroBeat extends StatelessWidget {
     required this.count,
     required this.awardedSteps,
     required this.streak,
-    required this.streakGoal,
     required this.pct,
     this.claimScale,
     this.streakFrom,
-    this.streakUp = false,
     this.denseStats = false,
     this.insight,
     this.medalLine,
     this.mascot,
     this.stepsLabel,
+    this.constancyPrize = 0,
+    this.constancyRun = 0,
   });
 
   /// Os blocos do herói, sem respiro entre eles: a tela de celebração os
@@ -1835,10 +1901,8 @@ class _HeroBeat extends StatelessWidget {
               Expanded(
                 child: _StatCard(
                   glyph: CinematicGlyph.flame,
-                  value: '$streakShown',
-                  label: streakShown == 1
-                      ? context.l10n.celebrationStatDay
-                      : context.l10n.celebrationStatDays,
+                  value: context.l10n.celebrationStatStreakValue(streakShown),
+                  label: context.l10n.celebrationStatStreak,
                   color: AppRoles.streak,
                   dense: denseStats || compact,
                 ),
@@ -1857,7 +1921,23 @@ class _HeroBeat extends StatelessWidget {
           );
         },
       ),
-      if (streakUp) _StreakIgnite(streak: streak, goal: streakGoal),
+      // Primeira cena do dia: o prêmio de constância aparece com o valor,
+      // no tom de recompensa (tudo que dá passos mostra quanto).
+      if (constancyPrize > 0)
+        FadeTransition(
+          opacity: count,
+          child: Center(
+            child: SoftBadge(
+              text: context.l10n.celebrationConstancy(
+                constancyRun,
+                constancyPrize,
+              ),
+              accent: AppGlyphs.stepsColor,
+              // Amarelo sobre amarelo claro não se lê: fundo cheio, tinta escura.
+              solid: true,
+            ),
+          ),
+        ),
     ];
   }
 
@@ -1877,115 +1957,6 @@ class _HeroBeat extends StatelessWidget {
 
 /// A chama acende: "+1 dia", a sequência nova e quanto falta para o
 /// compromisso firmado no onboarding. Entra depois da contagem, com som.
-class _StreakIgnite extends StatefulWidget {
-  final int streak;
-  final int goal;
-
-  const _StreakIgnite({required this.streak, required this.goal});
-
-  @override
-  State<_StreakIgnite> createState() => _StreakIgniteState();
-}
-
-class _StreakIgniteState extends State<_StreakIgnite>
-    with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(
-    vsync: this,
-    duration: AppMotion.scene,
-  );
-
-  @override
-  void initState() {
-    super.initState();
-    Future.delayed(const Duration(milliseconds: 700), () {
-      if (!mounted) return;
-      ActHaptics.success();
-      SoundService.instance.playStreak();
-      _c.forward();
-    });
-  }
-
-  @override
-  void dispose() {
-    _c.dispose();
-    super.dispose();
-  }
-
-  String get _line {
-    final left = widget.goal - widget.streak;
-    final l10n = context.l10n;
-    if (widget.streak == 1) return l10n.celebrationStreakStarted;
-    if (left == 0) return l10n.celebrationCommitmentDone(widget.goal);
-    if (left > 0) return l10n.celebrationCommitmentLeft(left);
-    return l10n.celebrationCommitmentBeyond(widget.goal);
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return AnimatedBuilder(
-      animation: _c,
-      builder: (context, _) {
-        final t = _c.value;
-        final pop = AppMotion.spring.transform(t);
-        final glow = math.sin(t * math.pi);
-        return Opacity(
-          opacity: AppMotion.enter.transform((t * 2).clamp(0.0, 1.0)),
-          child: Transform.scale(
-            scale: 0.7 + 0.3 * pop,
-            child: GlassCard(
-              padding: const EdgeInsets.fromLTRB(14, 12, 16, 12),
-              radius: AppRadii.md,
-              tint: AppRoles.streak,
-              glow: glow,
-              child: Row(
-                children: [
-                  Transform.scale(
-                    scale: 1 + 0.35 * glow,
-                    child: const CinematicIcon(
-                      glyph: CinematicGlyph.flame,
-                      size: AppMetrics.iconLg,
-                      accent: AppRoles.streak,
-                      framed: false,
-                      glowing: true,
-                    ),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          context.l10n.celebrationStreakPlusDay(widget.streak),
-                          style: AppTypography.body(
-                            size: 16,
-                            weight: FontWeight.w800,
-                            color: a.text,
-                          ),
-                        ),
-                        const SizedBox(height: 2),
-                        Text(
-                          _line,
-                          style: AppTypography.body(
-                            size: 13,
-                            weight: FontWeight.w600,
-                            color: a.textSecondary,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        );
-      },
-    );
-  }
-}
-
-/// Estrutura do spoiler no primeiro frame — a tela não troca ao hidratar.
 class _TomorrowBeatSkeleton extends StatelessWidget {
   const _TomorrowBeatSkeleton();
 
@@ -2598,12 +2569,16 @@ class _StatCard extends StatelessWidget {
             framed: false,
           ),
           SizedBox(height: dense ? 2 : AppSpace.xs),
-          Text(
-            value,
-            style: AppTypography.title(
-              size: dense ? 16 : 20,
-              weight: FontWeight.w900,
-              color: _CelebrationPlate.ink,
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              value,
+              maxLines: 1,
+              style: AppTypography.title(
+                size: dense ? 16 : 20,
+                weight: FontWeight.w900,
+                color: _CelebrationPlate.ink,
+              ),
             ),
           ),
           Text(

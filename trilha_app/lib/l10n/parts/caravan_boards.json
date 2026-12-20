@@ -1,0 +1,70 @@
+{
+  "caravanBoardSteps": {"pt": "Passos", "en": "Steps", "es": "Pasos"},
+  "caravanBoardDays": {"pt": "Dias", "en": "Days", "es": "Días"},
+  "caravanBoardReading": {"pt": "Leitura", "en": "Reading", "es": "Lectura"},
+  "caravanBoardCompanion": {"pt": "Companhia", "en": "Company", "es": "Compañía"},
+  "caravanBoardChallenge": {"pt": "Desafio", "en": "Challenge", "es": "Desafío"},
+  "caravanBoardPrizePodium": {
+    "pt": "No fechamento do mês, os 3 primeiros de cada modo sobem ao pódio.",
+    "en": "When the month closes, the top 3 of each mode reach the podium.",
+    "es": "Al cerrar el mes, los 3 primeros de cada modo suben al podio."
+  },
+  "caravanBoardPrizeTitle": {
+    "pt": "No fechamento do mês, quem estiver na frente leva o título {title}.",
+    "en": "When the month closes, whoever is ahead takes the title {title}.",
+    "es": "Al cerrar el mes, quien vaya adelante se lleva el título {title}.",
+    "placeholders": {"title": "String"}
+  },
+  "caravanBoardChapters": {
+    "pt": "{count, plural, =1{1 capítulo} other{{count} capítulos}}",
+    "en": "{count, plural, =1{1 chapter} other{{count} chapters}}",
+    "es": "{count, plural, =1{1 capítulo} other{{count} capítulos}}",
+    "placeholders": {"count": "int"}
+  },
+  "caravanBoardTogether": {
+    "pt": "{count, plural, =1{1 dia juntos} other{{count} dias juntos}}",
+    "en": "{count, plural, =1{1 day together} other{{count} days together}}",
+    "es": "{count, plural, =1{1 día juntos} other{{count} días juntos}}",
+    "placeholders": {"count": "int"}
+  },
+  "caravanBoardChallenges": {
+    "pt": "{count, plural, =1{1 desafio} other{{count} desafios}}",
+    "en": "{count, plural, =1{1 challenge} other{{count} challenges}}",
+    "es": "{count, plural, =1{1 desafío} other{{count} desafíos}}",
+    "placeholders": {"count": "int"}
+  },
+  "caravanBoardBibleHidden": {"pt": "Leitura reservada", "en": "Reading kept private", "es": "Lectura reservada"},
+  "caravanBoardEmpty": {
+    "pt": "Ninguém entrou neste placar ainda. O mês está aberto.",
+    "en": "No one is on this board yet. The month is open.",
+    "es": "Nadie entró en este marcador todavía. El mes está abierto."
+  },
+  "caravanBoardEmptyCompanion": {
+    "pt": "Nenhuma dupla caminhou junta ainda este mês. Chame alguém para a Companhia.",
+    "en": "No pair has walked together yet this month. Invite someone to walk with you.",
+    "es": "Ninguna pareja caminó junta todavía este mes. Invita a alguien a la Compañía."
+  },
+  "caravanBoardEmptyChallenge": {
+    "pt": "Ninguém concluiu um Desafio ainda este mês. Chame alguém.",
+    "en": "No one has finished a Challenge yet this month. Call someone.",
+    "es": "Nadie concluyó un Desafío todavía este mes. Llama a alguien."
+  },
+  "caravanBoardEmptyReading": {
+    "pt": "Ninguém leu um capítulo ainda este mês.",
+    "en": "No one has read a chapter yet this month.",
+    "es": "Nadie leyó un capítulo todavía este mes."
+  },
+  "caravanBoardYouOut": {
+    "pt": "Você ainda não está neste placar.",
+    "en": "You are not on this board yet.",
+    "es": "Todavía no estás en este marcador."
+  },
+  "caravanBoardCompanionCta": {"pt": "Chamar para a Companhia", "en": "Invite to walk together", "es": "Invitar a la Compañía"},
+  "caravanBoardChallengeCta": {"pt": "Desafiar alguém", "en": "Challenge someone", "es": "Desafiar a alguien"},
+  "caravanBoardReadingCta": {"pt": "Abrir a Bíblia", "en": "Open the Bible", "es": "Abrir la Biblia"},
+  "caravanBoardError": {
+    "pt": "Não deu para carregar este placar.",
+    "en": "Couldn't load this board.",
+    "es": "No se pudo cargar este marcador."
+  }
+}

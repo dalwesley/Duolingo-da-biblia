@@ -34,7 +34,7 @@ class HomePlayerHeader extends StatelessWidget {
     final p = context.select(
       (ProgressService p) => (
         streak: p.streak,
-        goalMet: p.dailyGoalMet,
+        dayDone: p.daySceneDone,
         userName: p.userName,
         freezeUsed: p.streakFreezeUsedThisWeek,
         freezeAvailable: p.streakFreezeAvailable,
@@ -45,7 +45,7 @@ class HomePlayerHeader extends StatelessWidget {
       (BackendService b) => (photoUrl: b.userPhotoUrl, uid: b.uid),
     );
     final a = Appearance.of(context);
-    final goalMet = p.goalMet;
+    final dayDone = p.dayDone;
     final l10n = context.l10n;
     // Nome provisório ("Aprendiz") não é nome: a saudação convida a pôr um.
     final noName = ProgressService.isPlaceholderUserName(p.userName);
@@ -53,10 +53,11 @@ class HomePlayerHeader extends StatelessWidget {
         ? l10n.homeDefaultName
         : p.userName.trim().split(' ').first;
     final freezeUsed = p.freezeUsed;
-    final freezeCount = freezeUsed || p.freezeAvailable ? 1 : 0;
-    // Ouro aqui é recompensa: só com a meta do dia feita. Até lá a borda é
+    // Gelo gasto na semana mostra 0: "1" apagado se lia como "tenho 1".
+    final freezeCount = p.freezeAvailable && !freezeUsed ? 1 : 0;
+    // Ouro aqui é recompensa: só com a cena do dia feita. Até lá a borda é
     // neutra — quem chama (ouro) e quem avisa (risco) é o herói, sozinho.
-    final won = goalMet
+    final won = dayDone
         ? AppMetrics.accentBorder(alpha: 0.7, color: AppRoles.reward)
         : null;
 
@@ -64,7 +65,7 @@ class HomePlayerHeader extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 10),
       borderColor: won,
       tint: won,
-      glow: goalMet ? 0.45 : null,
+      glow: dayDone ? 0.45 : null,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [

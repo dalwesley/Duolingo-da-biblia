@@ -38,10 +38,7 @@ void main() {
   test('menos de 40 respostas não libera, mesmo com 100%', () {
     final p = withObservation(39, 39);
     expect(p.observationMastered, isFalse);
-    expect(
-      p.isDifficultyUnlocked(trail, TrailDifficulty.caminhada),
-      isFalse,
-    );
+    expect(p.isDifficultyUnlocked(trail, TrailDifficulty.caminhada), isFalse);
   });
 
   test('abaixo de 90% não libera', () {
@@ -56,20 +53,14 @@ void main() {
     expect(p.isPlacementOffer(trail), isTrue);
     expect(p.isDifficultyUnlocked(trail, TrailDifficulty.caminhada), isTrue);
     // Interpretação continua pedindo Compreensão concluída.
-    expect(
-      p.isDifficultyUnlocked(trail, TrailDifficulty.profundezas),
-      isFalse,
-    );
+    expect(p.isDifficultyUnlocked(trail, TrailDifficulty.profundezas), isFalse);
   });
 
   test('não libera no meio de uma trilha já em Observação', () async {
     final p = withObservation(40, 40);
     await p.setTrailDifficulty(trail, TrailDifficulty.semente.id);
     expect(p.isPlacementOffer(trail), isFalse);
-    expect(
-      p.isDifficultyUnlocked(trail, TrailDifficulty.caminhada),
-      isFalse,
-    );
+    expect(p.isDifficultyUnlocked(trail, TrailDifficulty.caminhada), isFalse);
   });
 
   test('aceitar grava Compreensão, que segue liberada', () async {

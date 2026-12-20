@@ -771,7 +771,7 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
     final seal = CharacterSeals.forTrail(trail.slug);
     if (seal == null) return null;
     if (!mod.missions.any((m) => m.slug == seal.missionSlug)) return null;
-    final unlocked = progress.isMissionCompleted(seal.missionSlug);
+    final unlocked = progress.scenePlayed(seal.missionSlug);
     if (!unlocked) {
       final next = trail.missionSlugs
           .where((s) => !progress.isMissionCompleted(s))

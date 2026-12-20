@@ -20,6 +20,26 @@ void main() {
       expect(c.contains(start.subtract(const Duration(days: 1))), isFalse);
     });
 
+    test('dayKeyFor: only an open day of the current or just-ended walk', () {
+      final start = LiturgicalCalendar.adventStart(2026);
+      final c = SeasonWalkCatalog.advent(start);
+      final day2 = c.days.firstWhere((d) => d.index == 2);
+      final on = day2.dateOn(start);
+      expect(
+        SeasonWalkCatalog.dayKeyFor(day2.missionSlug, on),
+        'advento-2026:d02',
+      );
+      // Antes de o dia abrir, não conta.
+      expect(
+        SeasonWalkCatalog.dayKeyFor(
+          day2.missionSlug,
+          on.subtract(const Duration(days: 1)),
+        ),
+        isNull,
+      );
+      expect(SeasonWalkCatalog.dayKeyFor('not-a-season-scene', on), isNull);
+    });
+
     test('next year gets its own advent id', () {
       final c = SeasonWalkCatalog.current(DateTime(2027, 12, 5));
       expect(c.id, 'advento-2027');

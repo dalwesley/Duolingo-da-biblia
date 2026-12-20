@@ -88,9 +88,6 @@ void main() {
     );
     // Escolhida em ouro.
     expect(filledStyle.color, AppRoles.action);
-    expect(
-      filledStyle.decoration ?? TextDecoration.none,
-      TextDecoration.none,
-    );
+    expect(filledStyle.decoration ?? TextDecoration.none, TextDecoration.none);
   });
 }

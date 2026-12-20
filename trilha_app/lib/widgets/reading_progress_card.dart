@@ -164,7 +164,11 @@ class ReadingProgressCard extends StatelessWidget {
           children: [
             Row(
               children: [
-                const CloudMascot(face: CloudFace.feliz, size: 34, react: false),
+                const CloudMascot(
+                  face: CloudFace.feliz,
+                  size: 34,
+                  react: false,
+                ),
                 const SizedBox(width: 10),
                 Expanded(
                   child: Text(

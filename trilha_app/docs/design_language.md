@@ -282,33 +282,48 @@ modo e a gema nova estoura; depois a seguinte cresce do recuo com háptico e
 som, e a câmera rola até ela.
 
 No Hoje (lobby): `HomePlayerHeader` é cartão de jogador — sequência, gelo,
-semana em orbs. A borda dele é neutra e só fica dourada com a meta do dia
+semana em orbs. A borda dele é neutra e só fica dourada com a cena do dia
 feita: quem chama (ouro) e quem avisa (risco) é o herói. Lâmpadas não aparecem
 fora da cena.
 
-No herói (`HeroContinueCard`), uma linha colada no botão diz o que falta hoje
-("1 de 3 cenas hoje") e o que a cena paga ("até +125 passos"). Meta de mais de
-uma cena ganha um gomo por cena. "Meta" fica para a lista de baixo. Pó e gelo
+No herói (`HeroContinueCard`), uma linha colada no botão diz o dia ("Falta a
+cena de hoje" ou "2 cenas hoje · dia garantido") e o que a cena paga ("até +125
+passos"). Não há meta a escolher nem limite de cenas: toda cena nova vale
+cheio (decisão 2026-12-18). O herói é sempre a cena da trilha, sem "dia fechado".
+Depois do ritmo da pessoa (2–3 cenas por dia, aprendido da mediana dos dias de
+jogo), a festa da cena troca o principal por "Outros caminhos": volta à Home e
+abre "Ainda pelo caminho" numa folha. "Meta" fica só para a Caravana e o
+grupo. Pó e gelo
 ficam na pintura, nunca sobre o texto ou o botão. Com mais de uma trilha, o
 herói é carrossel: um card por trilha, o vizinho aparecendo na borda da tela, os
 pontos embaixo, e o nome da trilha antes do ato. O painel e a emenda com a
 pintura seguem o tema (`artGround`).
 
-Abaixo do herói, "Ainda pelo caminho" (`HomePathList`): um card que segura o
-título e as outras metas do dia, cada uma num card dentro dele, sem linha entre
-eles. Todos os itens (Advento, grupo, leitura, Fornalha, revisar erros…) usam o
+Abaixo do herói, "Ainda pelo caminho" (`HomePathList`): os modos de jogo do
+dia — Advento/Quaresma na temporada, grupo (pintura da cena do grupo),
+Companhia (a dupla do cordão; os dois retratos, passos do cordão, apaga quando
+os dois caminharam), Desafio (os dois retratos no lugar da pintura) e Fornalha
+(pintura do fogo). Cada um aparece enquanto a pessoa está nele. Logo
+depois, fora dele, "Também para hoje" com o cuidado do dia: leitura (plano; sem
+plano, a leitura da estação ou o convite para escolher um), baú, revisar erros,
+revisão da semana e Memorizar, sem lanternas. Esse segundo card é mais simples:
+linhas finas sem pintura e sem número (ícone pequeno, título, legenda numa linha,
+passos em ouro à direita), separadas por um fio. Novidades do Juntos ficam no
+aviso da aba. "Ainda pelo caminho" segura o título e os itens, cada um num card
+dentro dele, sem linha entre eles. Os itens dele (Advento, grupo, Fornalha…) usam o
 mesmo chão do herói (`artGround`: papel no Claro, azul do card no Médio, quase
 preto no Escuro): pintura à direita sob um véu dessa cor que vem da esquerda,
 ícone num círculo na cor do item, título "2. Advento" (o número segue o dia: o 1
 é a cena do herói), o nome do item, os passos em ouro (sem passos, a legenda) e
-a seta. O que não é meta do dia nem pede atenção (revisar erros, por exemplo)
+a seta. O que não é caminho do dia nem pede atenção (revisar erros, por exemplo)
 vem depois, no mesmo card e na mesma numeração. Feito, a pintura apaga, o ícone
 vira check e o card desce.
 
-Cada meta diária (cena, temporada, grupo, leitura, Fornalha) tem uma lanterna
-no topo, que acende na cor dela, com a conta escrita ao lado ("2 de 5 metas
-feitas hoje"). A leitura não paga passos: a linha não promete nenhum. Sem cena
-no herói (trilha terminada), a primeira meta por fazer é o cartão grande ("A
+Cada caminho diário de "Ainda pelo caminho" (cena, temporada, grupo, Fornalha)
+tem uma lanterna no topo, que acende na cor dele, com a conta escrita ao lado
+("2 de 4 caminhos feitos hoje"). A lanterna da cena acende com a primeira cena
+nova do dia. A leitura não paga passos: a linha não promete nenhum. Sem cena
+no herói (trilha terminada), o primeiro caminho por fazer é o cartão grande ("A
 seguir"), com botão na cor do item. O movimento só corre com a lista na tela e
 para com "reduzir movimento".
 

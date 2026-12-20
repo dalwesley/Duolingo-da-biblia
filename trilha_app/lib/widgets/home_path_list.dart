@@ -29,6 +29,9 @@ class HomePathItem {
   /// Pintura do cartão.
   final String art;
 
+  /// No lugar da pintura (ex.: os dois retratos do Desafio).
+  final Widget? portrait;
+
   /// O que flutua na pintura quando este é o próximo do caminho.
   final PathGlow glow;
 
@@ -42,7 +45,7 @@ class HomePathItem {
   /// Feita hoje: apaga e desce.
   final bool done;
 
-  /// Meta que volta todo dia: ganha uma lanterna no topo da lista e um card
+  /// Caminho que volta todo dia: ganha uma lanterna no topo da lista e um card
   /// com pintura.
   final bool daily;
   final VoidCallback onTap;
@@ -56,6 +59,7 @@ class HomePathItem {
     required this.color,
     required this.art,
     required this.onTap,
+    this.portrait,
     this.glow = PathGlow.motes,
     this.steps,
     this.hot = false,
@@ -65,7 +69,25 @@ class HomePathItem {
 
   String get heading => kind == null ? title : '$kind • $title';
 
-  /// Metas do dia e o que pede atenção agora vêm primeiro; o resto é
+  /// O mesmo item com outro toque (ex.: a folha fecha antes de abrir).
+  HomePathItem withTap(VoidCallback tap) => HomePathItem(
+    id: id,
+    glyph: glyph,
+    kind: kind,
+    title: title,
+    caption: caption,
+    color: color,
+    art: art,
+    portrait: portrait,
+    onTap: tap,
+    glow: glow,
+    steps: steps,
+    hot: hot,
+    done: done,
+    daily: daily,
+  );
+
+  /// Caminhos do dia e o que pede atenção agora vêm primeiro; o resto é
   /// convite, depois deles.
   bool get onRail => daily || hot;
 }
@@ -73,7 +95,7 @@ class HomePathItem {
 /// "Ainda pelo caminho": o que sobra para hoje depois da cena do herói.
 /// Um card só segura o título e os itens; dentro dele, cada item é um card.
 /// Os cards são numerados depois da cena do herói, que é o 1. Os convites
-/// sem hora (revisar erros) vêm depois das metas do dia, no mesmo card.
+/// sem hora (revisar erros) vêm depois dos caminhos do dia, no mesmo card.
 /// Mostra até [_HomePathListState._visible]; o resto abre em "Ver mais".
 ///
 /// O movimento só corre com a lista na tela, e para com "reduzir movimento".
@@ -87,11 +109,29 @@ class HomePathList extends StatefulWidget {
   /// grande.
   final bool underHero;
 
+  /// Título do card. Nulo = "Ainda pelo caminho".
+  final String? title;
+
+  /// Lanternas da conta do dia (cena + caminhos diários). A lista do
+  /// cuidado do dia ("Também para hoje") não tem.
+  final bool lanterns;
+
+  /// Número do primeiro card (o 1 é a cena do herói).
+  final int firstNumber;
+
+  /// Linhas finas, sem pintura e sem número: para o cuidado do dia
+  /// (leitura, baú, revisar, memorizar), que não disputa com os modos de jogo.
+  final bool compact;
+
   const HomePathList({
     super.key,
     required this.items,
     this.sceneDone = false,
     this.underHero = false,
+    this.title,
+    this.lanterns = true,
+    this.firstNumber = 2,
+    this.compact = false,
   });
 
   @override
@@ -181,13 +221,12 @@ class _HomePathListState extends State<HomePathList>
         if (i.daily) (id: i.id, done: i.done, color: i.color),
     ];
     // Acesas primeiro: a fileira enche da esquerda para a direita.
-    final daily = [
-      ...goals.where((g) => g.done),
-      ...goals.where((g) => !g.done),
-    ];
+    final daily = widget.lanterns
+        ? [...goals.where((g) => g.done), ...goals.where((g) => !g.done)]
+        : const <({String id, bool done, Color color})>[];
     final lit = daily.where((d) => d.done).length;
     final allLit = lit == daily.length;
-    // Metas do dia e o que pede atenção primeiro; os convites depois. Todos
+    // Caminhos do dia e o que pede atenção primeiro; os convites depois. Todos
     // no mesmo card, numerados em seguida.
     final stops = [
       ...items.where((i) => i.onRail),
@@ -202,7 +241,7 @@ class _HomePathListState extends State<HomePathList>
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  SectionLabel(l10n.homeMoreToday, size: 11),
+                  SectionLabel(widget.title ?? l10n.homeMoreToday, size: 11),
                   // As lanternas ao lado são o desenho desta conta.
                   if (daily.length > 1) ...[
                     const SizedBox(height: 2),
@@ -226,15 +265,17 @@ class _HomePathListState extends State<HomePathList>
             ],
           ],
         ),
-        const SizedBox(height: AppSpace.md),
+        SizedBox(height: widget.compact ? AppSpace.xs : AppSpace.md),
         for (var i = 0; i < stops.length; i++)
           _PathStop(
             key: ValueKey(stops[i].id),
             index: i,
-            number: i + 2,
+            number: i + widget.firstNumber,
             item: stops[i],
             next: i + 1 < stops.length ? stops[i + 1] : null,
+            compact: widget.compact,
             lead:
+                !widget.compact &&
                 !widget.underHero &&
                 i == 0 &&
                 stops[i].onRail &&
@@ -265,6 +306,22 @@ class _HomePathListState extends State<HomePathList>
 /// Vão entre os cards.
 const _cardGap = 10.0;
 
+/// Retratos no lado direito do card, onde ficaria a pintura.
+class _PortraitSide extends StatelessWidget {
+  final Widget child;
+
+  const _PortraitSide({required this.child});
+
+  @override
+  Widget build(BuildContext context) => Align(
+    alignment: Alignment.centerRight,
+    child: Padding(
+      padding: const EdgeInsets.only(right: AppSpace.xl + AppSpace.sm),
+      child: child,
+    ),
+  );
+}
+
 /// Uma parada: o cartão, o clarão de "feito" sobre o selo e o vão até a
 /// próxima.
 class _PathStop extends StatefulWidget {
@@ -278,6 +335,9 @@ class _PathStop extends StatefulWidget {
   /// O próximo do caminho: cartão grande e vivo.
   final bool lead;
 
+  /// Linha fina sem pintura ([_SlimRow]).
+  final bool compact;
+
   final Animation<double> life;
   final Animation<double> enter;
 
@@ -288,6 +348,7 @@ class _PathStop extends StatefulWidget {
     required this.item,
     required this.next,
     required this.lead,
+    this.compact = false,
     required this.life,
     required this.enter,
   });
@@ -331,7 +392,7 @@ class _PathStopState extends State<_PathStop>
     final a = Appearance.of(context);
     final item = widget.item;
     final last = widget.next == null;
-    final gap = last ? 0.0 : _cardGap;
+    final gap = last || widget.compact ? 0.0 : _cardGap;
     final tone = item.done ? a.textFaint : a.ink(item.color);
     final start = math.min(0.12 * widget.index, 0.5);
     final curve = widget.enter.drive(
@@ -343,6 +404,8 @@ class _PathStopState extends State<_PathStop>
       alignment: Alignment.topCenter,
       child: widget.lead
           ? _LeadCard(item: item, tone: tone, life: widget.life)
+          : widget.compact
+          ? _SlimRow(item: item, divider: widget.index > 0)
           : _RowCard(item: item, number: widget.number),
     );
     return Semantics(
@@ -386,9 +449,13 @@ class _PathStopState extends State<_PathStop>
                       child: CustomPaint(
                         painter: PathBurstPainter(
                           burst: _burst,
-                          x: _RowCard.pad + _RowCard.icon / 2,
+                          x: widget.compact
+                              ? _SlimRow.icon / 2
+                              : _RowCard.pad + _RowCard.icon / 2,
                           ringRadius: widget.lead
                               ? AppMetrics.leadingIcon / 2
+                              : widget.compact
+                              ? _SlimRow.icon / 2
                               : _RowCard.icon / 2,
                           // No cartão grande o selo fica no topo.
                           ringTop: widget.lead ? _LeadCard.pad : null,
@@ -459,27 +526,31 @@ class _LeadCard extends StatelessWidget {
               child: Stack(
                 fit: StackFit.expand,
                 children: [
-                  AnimatedBuilder(
-                    animation: life,
-                    builder: (context, child) {
-                      final w = math.sin(life.value * 2 * math.pi);
-                      return Transform.translate(
-                        offset: Offset(w * 5, 0),
-                        child: Transform.scale(
-                          scale: 1.1 + 0.025 * w,
-                          child: child,
-                        ),
-                      );
-                    },
-                    child: Image.asset(
-                      item.art,
-                      fit: BoxFit.cover,
-                      alignment: const Alignment(0.2, -0.2),
-                      // A 1ª tela pode medir zero antes de o sistema responder.
-                      cacheWidth: math.max(1, (width * dpr).round()),
-                      excludeFromSemantics: true,
+                  if (item.portrait case final portrait?)
+                    _PortraitSide(child: portrait)
+                  else
+                    AnimatedBuilder(
+                      animation: life,
+                      builder: (context, child) {
+                        final w = math.sin(life.value * 2 * math.pi);
+                        return Transform.translate(
+                          offset: Offset(w * 5, 0),
+                          child: Transform.scale(
+                            scale: 1.1 + 0.025 * w,
+                            child: child,
+                          ),
+                        );
+                      },
+                      child: Image.asset(
+                        item.art,
+                        fit: BoxFit.cover,
+                        alignment: const Alignment(0.2, -0.2),
+                        // A 1ª tela pode medir zero antes de o sistema
+                        // responder.
+                        cacheWidth: math.max(1, (width * dpr).round()),
+                        excludeFromSemantics: true,
+                      ),
                     ),
-                  ),
                   DecoratedBox(
                     decoration: BoxDecoration(
                       gradient: LinearGradient(
@@ -647,16 +718,18 @@ class _RowCard extends StatelessWidget {
             Positioned.fill(
               child: Opacity(
                 opacity: done ? 0.35 : 1,
-                child: Image.asset(
-                  item.art,
-                  fit: BoxFit.cover,
-                  alignment: const Alignment(0.72, -0.1),
-                  cacheWidth: math.max(
-                    1,
-                    (MediaQuery.sizeOf(context).width * dpr).round(),
-                  ),
-                  excludeFromSemantics: true,
-                ),
+                child: item.portrait != null
+                    ? _PortraitSide(child: item.portrait!)
+                    : Image.asset(
+                        item.art,
+                        fit: BoxFit.cover,
+                        alignment: const Alignment(0.72, -0.1),
+                        cacheWidth: math.max(
+                          1,
+                          (MediaQuery.sizeOf(context).width * dpr).round(),
+                        ),
+                        excludeFromSemantics: true,
+                      ),
               ),
             ),
             Positioned.fill(
@@ -757,6 +830,109 @@ class _RowCard extends StatelessWidget {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Linha do cuidado do dia: sem pintura e sem card próprio. Ícone pequeno na
+/// cor do item, o título, a legenda numa linha, os passos em ouro e a seta. Um
+/// fio separa as linhas. Feita, apaga e o ícone vira check.
+class _SlimRow extends StatelessWidget {
+  final HomePathItem item;
+
+  /// Fio em cima (todas menos a primeira).
+  final bool divider;
+
+  const _SlimRow({required this.item, required this.divider});
+
+  static const icon = 30.0;
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final done = item.done;
+    final tone = done ? a.textFaint : a.ink(item.color);
+    final steps = done ? null : item.steps;
+    final title = item.kind ?? item.title;
+    final detail = item.kind == null ? item.caption : item.title;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        border: divider
+            ? Border(top: BorderSide(color: a.cardBorder))
+            : null,
+      ),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 52),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: AppSpace.sm),
+          child: Row(
+            children: [
+              Container(
+                width: icon,
+                height: icon,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: tone.withValues(alpha: 0.12),
+                ),
+                child: CinematicIcon(
+                  glyph: done ? CinematicGlyph.check : item.glyph,
+                  size: 15,
+                  accent: tone,
+                  framed: false,
+                  rawInk: true,
+                ),
+              ),
+              const SizedBox(width: AppSpace.md),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      title,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: AppTypography.title(
+                        size: 15,
+                        height: 1.15,
+                        color: done ? a.textSecondary : a.text,
+                      ),
+                    ),
+                    if (detail.isNotEmpty) ...[
+                      const SizedBox(height: 1),
+                      Text(
+                        detail,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTypography.body(
+                          size: 12,
+                          weight: FontWeight.w600,
+                          height: 1.2,
+                          color: done ? a.textFaint : a.textSecondary,
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+              if (steps != null) ...[
+                const SizedBox(width: AppSpace.sm),
+                Text(
+                  steps,
+                  style: AppTypography.body(
+                    size: 12,
+                    weight: FontWeight.w800,
+                    color: _goldOf(a),
+                  ),
+                ),
+              ],
+              const SizedBox(width: AppSpace.xs),
+              ListChevron(color: done ? a.textFaint : a.textSecondary),
+            ],
+          ),
         ),
       ),
     );

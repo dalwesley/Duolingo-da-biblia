@@ -158,7 +158,7 @@ class WhatsNew {
     }
     // Sem marca: vem de uma versão sem esta folha (mostra a quem já fez
     // alguma cena) ou acabou de instalar (só anota).
-    final walked = progress.completedMissions.isNotEmpty;
+    final walked = progress.playedMissions.isNotEmpty;
     await prefs.setString(_key, _release);
     if (seen == null && !walked) return;
     if (!context.mounted) return;

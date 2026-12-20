@@ -117,6 +117,24 @@ class SeasonWalkCatalog {
     return null;
   }
 
+  /// Registro do dia da Caminhada que tem a cena [slug] ("advento-2026:d02"),
+  /// na campanha atual ou na que acabou há pouco, só de dia já aberto. Feita
+  /// por dentro da Caminhada, a cena vale como nova uma vez por dia da
+  /// campanha, mesmo já feita na trilha (decisão 2026-12-18). Null = a
+  /// cena não é de nenhum dia aberto.
+  static String? dayKeyFor(String slug, [DateTime? now]) {
+    final day = now == null
+        ? SeasonWalkDebug.today()
+        : DateTime(now.year, now.month, now.day);
+    for (final c in [current(day), ?justEnded(day)]) {
+      for (final d in c.days) {
+        if (d.missionSlug != slug || d.dateOn(c.start).isAfter(day)) continue;
+        return '${c.id}:d${d.index.toString().padLeft(2, '0')}';
+      }
+    }
+    return null;
+  }
+
   static SeasonWalkAccess access({
     required SeasonWalkCampaign campaign,
     required int index,

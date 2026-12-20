@@ -38,6 +38,9 @@ class SceneCheckpoint {
   final bool plusGateDone;
   final bool fromSeasonWalk;
 
+  /// Aberta pelo grupo: conta no grupo, não na trilha de origem.
+  final bool fromGroup;
+
   const SceneCheckpoint({
     required this.missionSlug,
     required this.difficulty,
@@ -55,6 +58,7 @@ class SceneCheckpoint {
     this.skipTrailLock = false,
     this.plusGateDone = false,
     this.fromSeasonWalk = false,
+    this.fromGroup = false,
   });
 
   Map<String, dynamic> toJson() => {
@@ -74,6 +78,7 @@ class SceneCheckpoint {
     if (skipTrailLock) 'o': true,
     if (plusGateDone) 'g': true,
     if (fromSeasonWalk) 'w': true,
+    if (fromGroup) 'k': true,
   };
 
   static SceneCheckpoint? fromJson(Map<String, dynamic> j) {
@@ -100,6 +105,7 @@ class SceneCheckpoint {
         skipTrailLock: j['o'] == true,
         plusGateDone: j['g'] == true,
         fromSeasonWalk: j['w'] == true,
+        fromGroup: j['k'] == true,
       );
     } catch (_) {
       return null;

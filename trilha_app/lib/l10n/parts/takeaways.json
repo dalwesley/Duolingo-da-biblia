@@ -5,9 +5,9 @@
     "es": "Lo que viste en el texto"
   },
   "takeawaysSubtitle": {
-    "pt": "Cada frase vem de uma pergunta que você respondeu. Toque para abrir o versículo.",
-    "en": "Each line comes from a question you answered. Tap to open the verse.",
-    "es": "Cada frase viene de una pregunta que respondiste. Toca para abrir el versículo."
+    "pt": "Toque numa frase para estudar o versículo.",
+    "en": "Tap a line to study the verse.",
+    "es": "Toca una frase para estudiar el versículo."
   },
   "takeawaysReviewLabel": {
     "pt": "Para rever",
@@ -24,5 +24,11 @@
     "pt": "Veja o que rever no texto",
     "en": "See what to review in the text",
     "es": "Mira qué repasar en el texto"
+  },
+  "takeawaysReadChapter": {
+    "pt": "Ler {chapter} inteiro",
+    "en": "Read all of {chapter}",
+    "es": "Leer {chapter} completo",
+    "placeholders": {"chapter": "String"}
   }
 }

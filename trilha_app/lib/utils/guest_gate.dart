@@ -24,7 +24,7 @@ class GuestGate {
 
   /// Já andou como visitante (a 1ª cena está feita).
   static bool walked(ProgressService progress) =>
-      progress.completedMissions.isNotEmpty ||
+      progress.playedMissions.isNotEmpty ||
       (progress.firstLessonDate ?? '').isNotEmpty;
 
   /// Visitante que já fez a 1ª cena: cena nova só com conta. Refazer uma

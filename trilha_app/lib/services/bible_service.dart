@@ -384,38 +384,50 @@ class BibleService {
     return compact.isNotEmpty && _refShape.hasMatch(compact);
   }
 
+  /// Minúsculas e espaços colapsados, acentos mantidos.
+  static String _lower(String s) =>
+      s.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+
+  /// Livro citado em [rawBook] (como veio na referência).
+  ///
+  /// Ordem: exato com acento, exato sem acento, prefixo. Sem acento "Jó" e
+  /// "Jo" (abreviação de João) viram ambos "jo", e "jo" é prefixo de
+  /// "Josué"/"Joshua", que vêm antes no cânon.
+  static int _bookIndexFor(List<BibleBook> list, String rawBook) {
+    final pt = list.length == _ptBookNames.length;
+    for (final key in <String Function(String)>[_lower, _norm]) {
+      final q = key(rawBook);
+      for (var i = 0; i < list.length; i++) {
+        final b = list[i];
+        if (key(b.name) == q ||
+            key(b.abbrev) == q ||
+            key(b.short) == q ||
+            (pt && key(_ptBookNames[i]) == q)) {
+          return i;
+        }
+      }
+    }
+    final q = _norm(rawBook);
+    for (var i = 0; i < list.length; i++) {
+      if (_norm(list[i].name).startsWith(q)) return i;
+    }
+    if (pt) {
+      for (var i = 0; i < _ptBookNames.length; i++) {
+        if (_norm(_ptBookNames[i]).startsWith(q)) return i;
+      }
+    }
+    return -1;
+  }
+
   /// Resolve referências como "Gênesis 1:1–2", "Êxodo 3" ou "Gn 12:1-3".
   /// Em EN/ES também aceita o nome PT: o conteúdo cita livros em português.
   Future<BibleRef?> resolve(String reference, {String? translationId}) async {
     final list = await _booksFor(translationId ?? this.translationId);
-    final compact = _norm(reference);
-
-    final m = _refShape.firstMatch(compact);
+    // Acentos mantidos: "Jó" e "Jo" (João) só se distinguem por eles.
+    final m = _refShape.firstMatch(_lower(reference));
     if (m == null) return null;
 
-    final bookQuery = m.group(1)!.trim();
-    var bookIndex = -1;
-    for (var i = 0; i < list.length; i++) {
-      final name = _norm(list[i].name);
-      final abbrev = _norm(list[i].abbrev);
-      final short = _norm(list[i].short);
-      if (name == bookQuery ||
-          abbrev == bookQuery ||
-          short == bookQuery ||
-          name.startsWith(bookQuery)) {
-        bookIndex = i;
-        break;
-      }
-    }
-    if (bookIndex < 0 && list.length == _ptBookNames.length) {
-      for (var i = 0; i < _ptBookNames.length; i++) {
-        final name = _norm(_ptBookNames[i]);
-        if (name == bookQuery || name.startsWith(bookQuery)) {
-          bookIndex = i;
-          break;
-        }
-      }
-    }
+    final bookIndex = _bookIndexFor(list, m.group(1)!);
     if (bookIndex < 0) return null;
 
     final chapter = int.parse(m.group(2)!);

@@ -7,7 +7,6 @@ import '../cinematic/cinematic_resolver.dart';
 import '../data/trail_art.dart';
 import '../models/difficulty.dart';
 import '../models/trail.dart';
-import '../services/analytics_service.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
@@ -36,7 +35,6 @@ class HeroContinueCard extends StatefulWidget {
   final String trailColor;
   final VoidCallback? onTap;
   final VoidCallback? onExploreTrails;
-  final bool goalMet;
   final bool atRisk;
 
   /// Vitrine do Peregrino+: a próxima cena da trilha pede o Plus. O card
@@ -51,6 +49,10 @@ class HeroContinueCard extends StatefulWidget {
   /// Há mais de uma trilha no carrossel: o nome dela entra antes do ato.
   final bool showTrail;
 
+  /// Papel da trilha no carrossel ("Principal", "Secundária", "Presente"):
+  /// selo sobre a pintura. Nulo com uma trilha só.
+  final String? role;
+
   const HeroContinueCard({
     super.key,
     required this.mission,
@@ -59,13 +61,13 @@ class HeroContinueCard extends StatefulWidget {
     this.trailColor = '#1B3A5C',
     this.onTap,
     this.onExploreTrails,
-    this.goalMet = false,
     this.atRisk = false,
     this.plusLocked = false,
     this.actTitle,
     this.sceneNumber,
     this.sceneCount,
     this.showTrail = false,
+    this.role,
   });
 
   /// Altura estimada do header da Home acima do hero (saudação + pulso +
@@ -92,6 +94,20 @@ class HeroContinueCard extends StatefulWidget {
     final floor = minStageHeight + (textScale - 1) * 300;
     return math.max(math.min(ideal, math.max(minStageHeight, room)), floor);
   }
+
+  /// Ato sem o trecho de capítulos ("Criação e queda · cap. 1–5" →
+  /// "Criação e queda"): a referência da cena já diz onde ela está.
+  static String actName(String? title) => (title ?? '')
+      .trim()
+      .replaceFirst(
+        RegExp(
+          r'\s*·\s*(caps?\.|chs?\.|cap[íi]tulos?|chapters?|salmos|psalms)'
+          r'\s*\d.*$',
+          caseSensitive: false,
+        ),
+        '',
+      )
+      .trim();
 
   @override
   State<HeroContinueCard> createState() => _HeroContinueCardState();
@@ -141,37 +157,6 @@ class _HeroContinueCardState extends State<HeroContinueCard>
     _launching = false;
   }
 
-  /// Botão de "seguir caminhando" (dia fechado): a rajada sai do centro do
-  /// palco, já que o toque não traz posição.
-  void _launchFromCenter() {
-    unawaited(
-      AnalyticsService.instance.logEvent('extra_scene_start', {
-        'trail': widget.trailSlug,
-      }),
-    );
-    final box = _stageKey.currentContext?.findRenderObject() as RenderBox?;
-    final center = box == null
-        ? Offset.zero
-        : box.localToGlobal(box.size.center(Offset.zero));
-    _launch(center);
-  }
-
-  /// Dia em que o card de dia fechado já foi registrado (um evento por dia).
-  static String? _closedLoggedOn;
-
-  void _logDayClosed() {
-    final now = DateTime.now();
-    final day = '${now.year}-${now.month}-${now.day}';
-    if (_closedLoggedOn == day) return;
-    _closedLoggedOn = day;
-    unawaited(AnalyticsService.instance.logEvent('home_day_closed_view'));
-  }
-
-  static String _fold(String? s) => (s ?? '').trim().toLowerCase();
-
-  static bool _sameTitle(String? a, String b) =>
-      _fold(a).isNotEmpty && _fold(a) == _fold(b);
-
   @override
   void didUpdateWidget(covariant HeroContinueCard oldWidget) {
     super.didUpdateWidget(oldWidget);
@@ -215,10 +200,8 @@ class _HeroContinueCardState extends State<HeroContinueCard>
         sceneRevealed: p.sceneRevealed(mission.slug),
         lastPlayedDate: p.lastPlayedDate,
         streakRiskCountdown: p.streakRiskCountdown,
+        riskUrgent: p.isStreakAtRiskUrgent,
         streak: p.streak,
-        nextTitle: p.nextSceneTitle,
-        nextTease: p.nextSceneTease,
-        dailyGoal: p.settings.dailyGoal,
         doneToday: p.walkedToday ? p.missionsToday : 0,
         mode:
             TrailDifficulty.fromId(
@@ -238,19 +221,20 @@ class _HeroContinueCardState extends State<HeroContinueCard>
     final walkedToday = progress.walkedToday;
     final returningAfterGap = progress.returningAfterGap;
     final locked = widget.plusLocked;
+    // Pó e contagem só nas últimas horas do dia (o tique de 1 min vira o
+    // card na hora certa); antes disso, card limpo.
+    final atRisk = widget.atRisk && progress.riskUrgent;
     final mood = locked
         ? HeroCardMood.alive
         : resolveHeroCardMood(
-            atRisk: widget.atRisk,
+            atRisk: atRisk,
             yesterdayFrozen: progress.yesterdayFrozen,
             walkedToday: walkedToday,
             returningAfterGap: returningAfterGap,
           );
-    // Dia fechado: o Anan descansa (o pulso chama para jogar).
-    final dayClosed = !locked && widget.goalMet && mood == HeroCardMood.alive;
-    if (mood == HeroCardMood.alive &&
-        !dayClosed &&
-        !AppMotion.reduced(context)) {
+    // O pulso chama para jogar: o card é sempre a próxima cena (sem meta
+    // nem "dia fechado"; decisão 2026-12-18).
+    if (mood == HeroCardMood.alive && !AppMotion.reduced(context)) {
       if (!_pulseController.isAnimating) {
         _pulseController.repeat(reverse: true);
       }
@@ -258,27 +242,16 @@ class _HeroContinueCardState extends State<HeroContinueCard>
       _pulseController.stop();
       if (mood == HeroCardMood.alive) _pulseController.value = 0.55;
     }
-    final style = HeroCardMoodStyle.of(mood, a, atRisk: widget.atRisk);
+    final style = HeroCardMoodStyle.of(mood, a, atRisk: atRisk);
 
-    // Meta cumprida: o dia fecha. O card mostra "Hoje feito", a cena vira a
-    // de amanhã e a cena a mais fica num botão secundário (só ele abre).
-    final resting = dayClosed;
-    if (resting) _logDayClosed();
     final l10n = context.l10n;
-    // A prévia guardada (lembrete e widget) é da trilha ativa: só entra no
-    // card cuja cena é a mesma.
-    final isTomorrow =
-        resting && _sameTitle(progress.nextTitle, mission.localizedTitle);
-    final tomorrowTease = isTomorrow ? (progress.nextTease ?? '').trim() : '';
     final ctaLabel = locked
         ? l10n.heroEndPlusCta
-        : resting
-        ? l10n.homeDayClosedCta
         : switch (mood) {
             HeroCardMood.frozen => l10n.commonContinue,
             HeroCardMood.dusty => l10n.commonContinue,
             HeroCardMood.alive =>
-              resting || walkedToday
+              walkedToday
                   ? l10n.commonNextScene
                   : progress.lastPlayedDate == null
                   ? l10n.commonStart
@@ -308,58 +281,41 @@ class _HeroContinueCardState extends State<HeroContinueCard>
       HeroCardMood.alive => null,
     };
 
-    // Ato da cena no painel ("A PROMESSA"); a posição nele ("CENA 4 DE 12")
-    // vai num selo no topo da pintura. Sem ato (trilha de um bloco só), o
-    // nome da trilha segura a linha.
-    final act = (widget.actTitle ?? '').trim();
-    final scenePos = resting
-        ? null
-        : widget.sceneNumber != null && widget.sceneCount != null
+    // Linha de cima: onde a cena está na história, dita uma vez só —
+    // ato e posição nele ("CRIAÇÃO E QUEDA · CENA 2 DE 5"). O livro e os
+    // versículos ficam na referência ("Gênesis 2:18–24"): o nome da trilha
+    // só entra quando ela não é o próprio livro (Advento, Gênesis 1–11), e
+    // o "· cap. 1–5" do ato sai. Sem ato, o nome da trilha segura a linha.
+    final ref = (mission.hookRef ?? '').trim();
+    final act = HeroContinueCard.actName(widget.actTitle);
+    final scenePos = widget.sceneNumber != null && widget.sceneCount != null
         ? l10n.homeHeroSceneOf(widget.sceneNumber!, widget.sceneCount!)
         : null;
+    final trailInRef = ref.startsWith('${widget.trailTitle} ');
     final place = act.isEmpty
         ? widget.trailTitle
-        : widget.showTrail
+        : widget.showTrail && !trailInRef
         ? '${widget.trailTitle} · $act'
         : act;
-    // Amanhã já toma o lugar do ato quando a trilha também está na linha.
-    final eyebrow = isTomorrow
-        ? '${l10n.homeHeroTomorrow} · '
-              '${widget.showTrail ? widget.trailTitle : place}'
-        : place;
-    final ref = (mission.hookRef ?? '').trim();
+    final eyebrow = [place, ?scenePos].join(' · ');
 
     final heroHeight = HeroContinueCard.stageHeight(context);
     // Palco baixo (telas ~800dp com header): tudo um pouco mais junto.
     final compact = heroHeight < 400;
     final panel = _panelColor(mood, a);
-    final pressed = _pressed && !resting;
-    // Dia fechado: a cena a mais é escolha, não o chamado do dia — botão
-    // secundário.
-    final cta = resting
-        ? GhostCta(
-            label: ctaLabel,
-            expanded: true,
-            matchCopper: true,
-            onTap: _launchFromCenter,
-          )
-        : _HeroCta(label: ctaLabel);
+    final pressed = _pressed;
+    final cta = _HeroCta(label: ctaLabel);
 
     return Semantics(
-      // Dia fechado: só o botão abre a cena; o card não é botão.
-      button: !resting,
-      label: resting
-          ? '${mission.localizedTitle} · ${widget.trailTitle}'
-          : '$ctaLabel · ${mission.localizedTitle} · ${widget.trailTitle}',
+      button: true,
+      label: '$ctaLabel · ${mission.localizedTitle} · ${widget.trailTitle}',
       child: GestureDetector(
-        onTapDown: resting ? null : (_) => setState(() => _pressed = true),
-        onTapUp: resting
-            ? null
-            : (details) {
-                setState(() => _pressed = false);
-                _launch(details.globalPosition);
-              },
-        onTapCancel: resting ? null : () => setState(() => _pressed = false),
+        onTapDown: (_) => setState(() => _pressed = true),
+        onTapUp: (details) {
+          setState(() => _pressed = false);
+          _launch(details.globalPosition);
+        },
+        onTapCancel: () => setState(() => _pressed = false),
         child: AnimatedScale(
           scale: pressed ? 0.986 : 1.0,
           duration: AppMotion.instant,
@@ -464,40 +420,63 @@ class _HeroContinueCardState extends State<HeroContinueCard>
                                 ),
                               ),
                             ),
-                            // Topo da pintura: posição da cena no ato
-                            // ("Cena 1 de 5") e, na vitrine, o cadeado.
-                            if (locked || resting || scenePos != null)
-                              Positioned(
-                                left: 16,
-                                top: 16,
-                                right: 16,
-                                // Sobre a pintura: selos com a tinta da
-                                // noite em qualquer tema.
-                                child: Appearance(
-                                  style: AppearanceStyle.resolve(
-                                    AppearanceMode.night,
-                                  ),
-                                  mode: AppearanceMode.night,
-                                  child: Wrap(
-                                    spacing: 8,
-                                    runSpacing: 8,
-                                    children: [
-                                      if (resting)
-                                        _Chip(
-                                          l10n.homeDayClosedChip,
-                                          glyph: CinematicGlyph.check,
-                                          accent: AppRoles.reward,
-                                        ),
-                                      if (scenePos != null) _Chip(scenePos),
-                                      if (locked)
-                                        _Chip(
-                                          l10n.paywallTitle,
-                                          glyph: CinematicGlyph.lock,
-                                        ),
+                            // Topo da pintura: dia fechado, modo da cena,
+                            // papel da trilha no carrossel e, na vitrine, o
+                            // cadeado.
+                            Positioned(
+                              left: 16,
+                              top: 16,
+                              right: 16,
+                              // Sobre a pintura: selos com a tinta da
+                              // noite em qualquer tema.
+                              child: Appearance(
+                                style: AppearanceStyle.resolve(
+                                  AppearanceMode.night,
+                                ),
+                                mode: AppearanceMode.night,
+                                // Um selo de cada lado: à esquerda a cena
+                                // (dia fechado, modo), à direita a trilha
+                                // (papel no carrossel, cadeado do Plus).
+                                child: Row(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Expanded(
+                                      child: Wrap(
+                                        spacing: 8,
+                                        runSpacing: 8,
+                                        children: [
+                                          _Chip(
+                                            progress.mode.labelPt,
+                                            dot: DifficultyVisuals.accentFor(
+                                              progress.mode,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                    if (widget.role != null || locked) ...[
+                                      const SizedBox(width: 8),
+                                      // Sem flex: o lado da trilha encosta na
+                                      // borda direita, com a mesma margem do
+                                      // modo à esquerda.
+                                      Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        spacing: 8,
+                                        children: [
+                                          if (widget.role case final role?)
+                                            _Chip(role),
+                                          if (locked)
+                                            _Chip(
+                                              l10n.paywallTitle,
+                                              glyph: CinematicGlyph.lock,
+                                            ),
+                                        ],
+                                      ),
                                     ],
-                                  ),
+                                  ],
                                 ),
                               ),
+                            ),
                           ],
                         ),
                       ),
@@ -505,27 +484,18 @@ class _HeroContinueCardState extends State<HeroContinueCard>
                         compact: compact,
                         eyebrow: eyebrow,
                         title: mission.localizedTitle,
-                        mode: progress.mode,
                         reference: ref,
                         minutes: l10n.homeHeroMinutes,
                         riskLine: riskLine,
                         // No papel claro o aviso desce até ter contraste.
                         riskColor: a.onDark ? style.label : a.ink(style.label),
-                        plusLine: locked
-                            ? l10n.homeHeroPlusLine
-                            : tomorrowTease.isNotEmpty
-                            ? tomorrowTease
-                            : null,
+                        plusLine: locked ? l10n.homeHeroPlusLine : null,
                         // A vitrine do Plus não promete passos.
                         stakes: locked
                             ? null
-                            : _Stakes(
-                                done: progress.doneToday,
-                                goal: progress.dailyGoal,
-                                steps: progress.worth,
-                                extra: resting,
-                              ),
+                            : _Stakes(done: progress.doneToday),
                         cta: cta,
+                        steps: locked ? null : _StepsLine(progress.worth),
                         mascot: RepaintBoundary(
                           // Pulso isolado: sem isso cada frame repinta o
                           // card inteiro.
@@ -659,7 +629,7 @@ class _HeroContinueCardState extends State<HeroContinueCard>
 }
 
 /// CTA do herói: o botão principal do app, na versão grande, só com o verbo.
-/// Os passos ficam no card, logo acima ([_Stakes]).
+/// Os passos ficam no card, logo abaixo ([_StepsLine]).
 class _HeroCta extends StatelessWidget {
   final String label;
 
@@ -684,7 +654,6 @@ class _InfoPanel extends StatelessWidget {
   final bool compact;
   final String eyebrow;
   final String title;
-  final TrailDifficulty mode;
   final String reference;
   final String minutes;
   final String? riskLine;
@@ -692,13 +661,13 @@ class _InfoPanel extends StatelessWidget {
   final String? plusLine;
   final Widget? stakes;
   final Widget cta;
+  final Widget? steps;
   final Widget mascot;
 
   const _InfoPanel({
     required this.compact,
     required this.eyebrow,
     required this.title,
-    required this.mode,
     required this.reference,
     required this.minutes,
     required this.riskLine,
@@ -706,19 +675,20 @@ class _InfoPanel extends StatelessWidget {
     required this.plusLine,
     required this.stakes,
     required this.cta,
+    required this.steps,
     required this.mascot,
   });
 
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    final gap = compact ? 12.0 : 16.0;
-    // No papel claro a cor do modo desce até ter contraste.
-    final modeColor = a.onDark
-        ? DifficultyVisuals.accentFor(mode)
-        : a.ink(DifficultyVisuals.accentFor(mode));
+    // Dois espaços só: [AppSpace.xs] dentro de um grupo (ato, título,
+    // referência; aviso e linha do dia) e [AppSpace.sm] entre grupos e em
+    // volta do botão.
+    const inGroup = SizedBox(height: AppSpace.xs);
+    const between = SizedBox(height: AppSpace.sm);
     final metaStyle = AppTypography.body(
-      size: 12.5,
+      size: 13,
       weight: FontWeight.w700,
       color: a.textSecondary,
     );
@@ -748,7 +718,7 @@ class _InfoPanel extends StatelessWidget {
                   color: a.textSecondary,
                 ),
               ),
-              const SizedBox(height: 6),
+              inGroup,
               Text(
                 title,
                 maxLines: 2,
@@ -760,47 +730,21 @@ class _InfoPanel extends StatelessWidget {
                   color: a.text,
                 ),
               ),
-              SizedBox(height: compact ? 6 : 8),
-              // Corrido, não em colunas: com letra grande quebra em duas
-              // linhas em vez de cortar o tempo.
-              Text.rich(
-                TextSpan(
-                  children: [
-                    WidgetSpan(
-                      alignment: PlaceholderAlignment.middle,
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 1, right: 7),
-                        child: Transform.rotate(
-                          angle: math.pi / 4,
-                          child: Container(
-                            width: 7,
-                            height: 7,
-                            decoration: BoxDecoration(
-                              color: modeColor,
-                              borderRadius: BorderRadius.circular(1.5),
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                    TextSpan(
-                      text: mode.labelPt,
-                      style: TextStyle(color: modeColor),
-                    ),
-                    TextSpan(
-                      text: [
-                        if (reference.isNotEmpty) reference,
-                        // "~3 min" não se separa na quebra.
-                        minutes.replaceAll(' ', '\u00A0'),
-                      ].map((t) => ' · $t').join(),
-                    ),
-                  ],
-                ),
+              inGroup,
+              // Livro e versículos, e o tempo. O modo vai num selo sobre a
+              // pintura. Com letra grande quebra em duas linhas em vez de
+              // cortar o tempo.
+              Text(
+                [
+                  if (reference.isNotEmpty) reference,
+                  // "~3 min" não se separa na quebra.
+                  minutes.replaceAll(' ', '\u00A0'),
+                ].join(' · '),
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: metaStyle,
               ),
-              SizedBox(height: gap),
+              between,
               if (status != null)
                 Text(
                   status,
@@ -814,11 +758,12 @@ class _InfoPanel extends StatelessWidget {
                   ),
                 ),
               if (stakes case final stakes?) ...[
-                if (status != null) const SizedBox(height: AppSpace.sm),
+                if (status != null) inGroup,
                 stakes,
               ],
-              SizedBox(height: compact ? 10 : 12),
+              between,
               cta,
+              if (steps case final steps?) ...[between, steps],
             ],
           ),
         ),
@@ -828,98 +773,61 @@ class _InfoPanel extends StatelessWidget {
   }
 }
 
-/// A linha do dia, colada no botão: à esquerda o que falta hoje ("1 de 3
-/// cenas hoje"), à direita o que a cena paga. Meta de mais de uma cena ganha
-/// um gomo por cena; a de uma só já está dita no texto. Dia fechado: a cena a
-/// mais é "Extra de hoje".
+/// A linha do dia, acima do botão: "Falta a cena de hoje" ou quantas já
+/// foram.
 class _Stakes extends StatelessWidget {
   final int done;
-  final int goal;
-  final int steps;
-  final bool extra;
 
-  const _Stakes({
-    required this.done,
-    required this.goal,
-    required this.steps,
-    required this.extra,
-  });
+  const _Stakes({required this.done});
 
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
     final l10n = context.l10n;
-    final safeGoal = goal < 1 ? 1 : goal;
-    final shown = done.clamp(0, safeGoal);
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.stretch,
+    // Sem meta a escolher: antes da 1ª cena, "falta a cena de hoje";
+    // depois, quantas já foram (o dia está garantido).
+    return Text(
+      done <= 0 ? l10n.homeHeroSceneLeft : l10n.homeHeroScenesToday(done),
+      style: AppTypography.body(
+        size: 13,
+        weight: FontWeight.w700,
+        color: a.text,
+      ),
+    );
+  }
+}
+
+/// O que a cena paga, logo abaixo do botão: o prêmio de quem aperta.
+class _StepsLine extends StatelessWidget {
+  final int steps;
+
+  const _StepsLine(this.steps);
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        // Sem espaço para os dois lado a lado, os passos descem inteiros.
-        Wrap(
-          alignment: WrapAlignment.spaceBetween,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          spacing: AppSpace.md,
-          runSpacing: 2,
-          children: [
-            Text(
-              extra
-                  ? l10n.homeHeroExtraLabel
-                  : l10n.homeHeroGoalToday(shown, safeGoal),
-              style: AppTypography.body(
-                size: 13,
-                weight: FontWeight.w700,
-                color: a.text,
-              ),
-            ),
-            Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                const CinematicIcon(
-                  glyph: CinematicGlyph.sneaker,
-                  size: 15,
-                  accent: AppRoles.reward,
-                  glowing: false,
-                  framed: false,
-                ),
-                const SizedBox(width: 5),
-                Text(
-                  l10n.homeHeroSteps(steps),
-                  style: AppTypography.body(
-                    size: 13,
-                    weight: FontWeight.w800,
-                    // No papel claro o ouro puro some: desce até ter contraste.
-                    color: a.onDark
-                        ? AppRoles.reward
-                        : Color.lerp(AppRoles.reward, Colors.black, 0.45)!,
-                  ),
-                ),
-              ],
-            ),
-          ],
+        const CinematicIcon(
+          glyph: CinematicGlyph.sneaker,
+          size: 15,
+          accent: AppRoles.reward,
+          glowing: false,
+          framed: false,
         ),
-        if (safeGoal > 1 && !extra) ...[
-          const SizedBox(height: 6),
-          Row(
-            spacing: 4,
-            children: [
-              for (var i = 0; i < safeGoal; i++)
-                Expanded(
-                  child: AnimatedContainer(
-                    duration: AppMotion.of(context, AppMotion.slow),
-                    curve: AppMotion.enter,
-                    height: 4,
-                    decoration: BoxDecoration(
-                      color: i < shown
-                          ? AppRoles.presence
-                          : a.text.withValues(alpha: 0.14),
-                      borderRadius: BorderRadius.circular(AppRadii.hair),
-                    ),
-                  ),
-                ),
-            ],
+        const SizedBox(width: 5),
+        Text(
+          context.l10n.homeHeroSteps(steps),
+          style: AppTypography.body(
+            size: 13,
+            weight: FontWeight.w800,
+            // No papel claro o ouro puro some: desce até ter contraste.
+            color: a.onDark
+                ? AppRoles.reward
+                : Color.lerp(AppRoles.reward, Colors.black, 0.45)!,
           ),
-        ],
+        ),
       ],
     );
   }
@@ -929,9 +837,11 @@ class _Stakes extends StatelessWidget {
 class _Chip extends StatelessWidget {
   final String label;
   final CinematicGlyph? glyph;
-  final Color accent;
 
-  const _Chip(this.label, {this.glyph, this.accent = AppRoles.chrome});
+  /// Losango na cor do modo (Observação, Compreensão, Interpretação).
+  final Color? dot;
+
+  const _Chip(this.label, {this.glyph, this.dot});
 
   @override
   Widget build(BuildContext context) {
@@ -950,11 +860,25 @@ class _Chip extends StatelessWidget {
             CinematicIcon(
               glyph: glyph,
               size: AppMetrics.iconSm,
-              accent: accent,
+              accent: AppRoles.chrome,
               glowing: false,
               framed: false,
             ),
             const SizedBox(width: 6),
+          ],
+          if (dot case final dot?) ...[
+            Transform.rotate(
+              angle: math.pi / 4,
+              child: Container(
+                width: 7,
+                height: 7,
+                decoration: BoxDecoration(
+                  color: dot,
+                  borderRadius: BorderRadius.circular(1.5),
+                ),
+              ),
+            ),
+            const SizedBox(width: 7),
           ],
           Flexible(
             child: SectionLabel(label, size: 10, maxLines: 1, color: a.text),

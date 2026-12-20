@@ -58,12 +58,17 @@ void main() {
     expect(s(8, 0, bonus: true).total, 200);
   });
 
-  test('meta do dia: tudo, metade, 10%', () {
-    expect(SceneScore.goalFactor(2, 2), 1);
-    expect(SceneScore.goalFactor(3, 2), 0.5);
-    expect(SceneScore.goalFactor(4, 2), 0.5);
-    expect(SceneScore.goalFactor(5, 2), 0.1);
-    // Meta acima de 5 vale 5.
-    expect(SceneScore.goalFactor(6, 9), 0.5);
+  test('ritmo: mediana dos dias de jogo, entre 2 e 3', () {
+    expect(SceneScore.rhythmOf([]), 2);
+    expect(SceneScore.rhythmOf([1, 1, 2, 1, 1]), 2);
+    expect(SceneScore.rhythmOf([2, 3, 2, 2, 8]), 2);
+    expect(SceneScore.rhythmOf([3, 4, 3, 5, 3]), 3);
+    expect(SceneScore.rhythmOf([10, 12]), 3);
+  });
+
+  test('prêmio de constância: 10 × dias seguidos, sem teto', () {
+    expect(SceneScore.constancyPrize(0), 0);
+    expect(SceneScore.constancyPrize(1), 10);
+    expect(SceneScore.constancyPrize(31), 310);
   });
 }

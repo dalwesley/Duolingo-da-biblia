@@ -359,11 +359,11 @@ class NotificationService {
         first.year == now.year &&
         first.month == now.month &&
         first.day == now.day;
-    // Meta de hoje já feita: o próximo lembrete é o de amanhã.
-    if (progress.dailyGoalMet && firstIsToday) first = _plusDays(first, 1);
-    // Os ganchos falam de hoje (meta, tarefas, Fornalha de hoje); para um
+    // Cena de hoje já feita: o próximo lembrete é o de amanhã.
+    if (progress.daySceneDone && firstIsToday) first = _plusDays(first, 1);
+    // Os ganchos falam de hoje (cena, tarefas, Fornalha de hoje); para um
     // dia que ainda não começou vai só a próxima cena.
-    final forToday = firstIsToday && !progress.dailyGoalMet;
+    final forToday = firstIsToday && !progress.daySceneDone;
     final quiet = _quietCopy(progress);
     final l = L10n.current;
     await _schedule(
@@ -514,8 +514,6 @@ class NotificationService {
     final hooks = <_ReminderCopy>[];
     final l = L10n.current;
     final name = progress.publicUserName.split(' ').first;
-    final goal = progress.settings.dailyGoal;
-    final done = progress.walkedToday ? progress.missionsToday : 0;
     final streak = progress.streak;
     final mistakes = progress.mistakeQuestionIds.length;
     final memoryPending = MemoryVerseCatalog.curated
@@ -528,15 +526,14 @@ class NotificationService {
         FirebaseAuth.instance.currentUser != null &&
         progress.lastFornalhaDay != FornalhaService.dayKey();
 
-    if (!progress.dailyGoalMet) {
-      final left = (goal - done).clamp(1, goal);
+    if (!progress.daySceneDone) {
       final next = (progress.nextSceneTitle ?? '').trim();
       final body = next.isNotEmpty
           ? l.notifSceneWaitsBody(name, next)
-          : l.notifGoalLeftBody(left);
+          : l.notifSceneLeftBody;
       hooks.add(
         _ReminderCopy(
-          title: streak > 0 ? l.notifContinueTitle : l.notifTodayGoalTitle,
+          title: streak > 0 ? l.notifContinueTitle : l.notifTodaySceneTitle,
           // Um aviso por dia: a Fornalha pendente vai junto no da cena.
           body: fornalhaPending ? '$body ${l.notifFornalhaAlso}' : body,
           action: ReminderAction.home,
@@ -544,7 +541,6 @@ class NotificationService {
         ),
       );
     }
-
 
     // Fornalha do dia ainda não feita (só com conta; a entrega pede login).
     // Entra entre os ganchos do dia, sem push próprio: um aviso a mais por

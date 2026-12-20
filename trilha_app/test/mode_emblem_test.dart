@@ -181,10 +181,7 @@ void main() {
     final card = tester.widget<JourneyStationCard>(
       find.byType(JourneyStationCard),
     );
-    expect(
-      card.chrome,
-      DifficultyVisuals.accentFor(TrailDifficulty.caminhada),
-    );
+    expect(card.chrome, DifficultyVisuals.accentFor(TrailDifficulty.caminhada));
     expect(find.text('Compreensão à frente'), findsOneWidget);
   });
 

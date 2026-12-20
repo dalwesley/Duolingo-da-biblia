@@ -20,6 +20,8 @@ import '../utils/content_filter.dart';
 import '../utils/plus_access.dart';
 import '../utils/reading_growth.dart';
 import '../utils/season_walk_debug.dart';
+import '../utils/liturgical_calendar.dart';
+import '../data/season_walk_catalog.dart';
 import '../utils/tomorrow_hook.dart';
 import '../utils/trail_progress.dart';
 import '../models/portrait_style.dart';
@@ -35,9 +37,8 @@ import '../models/streak_goal.dart';
 class AppSettings {
   final bool sound;
   final bool notifications;
-  final int dailyGoal;
 
-  /// Compromisso de sequência (3 / 7 / 14 / 30). A meta diária continua 1 missão.
+  /// Compromisso de sequência (3 / 7 / 14 / 30).
   final int streakGoal;
 
   /// Hora local do lembrete principal (6–22).
@@ -66,7 +67,6 @@ class AppSettings {
   const AppSettings({
     this.sound = true,
     this.notifications = true,
-    this.dailyGoal = 1,
     this.streakGoal = 7,
     this.reminderHour = 10,
     this.appearanceMode = AppearanceMode.automatic,
@@ -85,7 +85,6 @@ class AppSettings {
   AppSettings copyWith({
     bool? sound,
     bool? notifications,
-    int? dailyGoal,
     int? streakGoal,
     int? reminderHour,
     AppearanceMode? appearanceMode,
@@ -102,7 +101,6 @@ class AppSettings {
     return AppSettings(
       sound: sound ?? this.sound,
       notifications: notifications ?? this.notifications,
-      dailyGoal: dailyGoal ?? this.dailyGoal,
       streakGoal: streakGoal ?? this.streakGoal,
       reminderHour: reminderHour ?? this.reminderHour,
       appearanceMode: appearanceMode ?? this.appearanceMode,
@@ -148,7 +146,6 @@ class ProgressService extends ChangeNotifier {
   static const _keyUserName = 'userName';
   static const _keySound = 'sound';
   static const _keyNotifications = 'notifications';
-  static const _keyDailyGoal = 'dailyGoal';
   static const _keyStreakGoal = 'streakGoal';
   static const _keyReminderHour = 'reminderHour';
   static const _keyNextSceneTitle = 'nextSceneTitle';
@@ -232,7 +229,6 @@ class ProgressService extends ChangeNotifier {
 
   static int questionCountForMission({required bool isBoss}) =>
       isBoss ? bossQuestionCount : normalQuestionCount;
-  static const comebackBonusSteps = StepsRules.bonusesComeback;
 
   /// Dias de caminhada guardados: cobre as 12 semanas da lamparina e uma
   /// Quaresma inteira.
@@ -364,6 +360,9 @@ class ProgressService extends ChangeNotifier {
 
   /// Dia (YYYY-MM-DD) em que o treino de memória já rendeu passos (1x/dia).
   String? memoryRewardDay;
+
+  /// Refeitas pagas hoje: "YYYY-MM-DD:n" (35% nas 3 primeiras do dia).
+  String? replayPaidOn;
 
   /// Capítulos lidos na Bíblia ("abbrev:capítulo", ex.: "gn:1").
   List<String> readBibleChapters = [];
@@ -552,10 +551,21 @@ class ProgressService extends ChangeNotifier {
   /// zera a trilha, mas cada cena só conta de novo num modo ainda não feito.
   List<String> rankedScenes = [];
 
-  /// Cenas concluídas por empréstimo: o mesmo banco foi feito em outra cena
-  /// ([completeMission] `alsoComplete`). Contam no progresso, mas não abrem
-  /// a trilha ([TrailProgress.startedTrails]).
+  /// Cenas feitas fora da própria trilha: abertas pela Caminhada ou pelo
+  /// grupo ([completeMission] `outsideTrail`), ou com o mesmo banco feito em
+  /// outra cena (`alsoComplete`). Não entram em [completedMissions]: não
+  /// contam nem abrem a trilha de origem até serem jogadas lá. Contam como
+  /// cena vivida ([playedMissions]: total, selos, dia da Caminhada).
   List<String> borrowedMissions = [];
+
+  /// Toda cena vivida, na trilha ou fora dela: contagens e selos.
+  List<String> get playedMissions => borrowedMissions.isEmpty
+      ? completedMissions
+      : {...completedMissions, ...borrowedMissions}.toList();
+
+  /// Cena vivida em qualquer lugar (na trilha ou fora dela).
+  bool scenePlayed(String slug) =>
+      isMissionCompleted(slug) || borrowedMissions.contains(slug);
 
   /// Medalhas já exibidas na celebração (ids de [PilgrimMedals.defs]).
   List<String> celebratedMedalIds = [];
@@ -826,7 +836,7 @@ class ProgressService extends ChangeNotifier {
   bool sceneRevealed(String slug) =>
       postcardsOn.containsKey(slug) ||
       missionCompletedOn.containsKey(slug) ||
-      completedMissions.contains(slug);
+      scenePlayed(slug);
 
   /// Acerto de primeira por "modo.gesto" (ex.: `semente.tap`).
   Map<String, int> answerCorrect = {};
@@ -901,9 +911,6 @@ class ProgressService extends ChangeNotifier {
   /// Primeira abertura neste aparelho (antes do splash marcar visto).
   /// Garante Aparência = Automático em toda instalação nova.
   bool _freshInstall = false;
-
-  /// True when daily goal was just crossed (UI one-shot).
-  bool goalJustReached = false;
 
   /// Reparo de sequência: 1× por mês civil (após faltar exatamente 1 dia).
   bool streakRepairAvailable = true;
@@ -1396,7 +1403,6 @@ class ProgressService extends ChangeNotifier {
     return AppSettings(
       sound: prefs.getBool(_keySound) ?? true,
       notifications: prefs.getBool(_keyNotifications) ?? true,
-      dailyGoal: prefs.getInt(_keyDailyGoal) ?? 1,
       streakGoal: (prefs.getInt(_keyStreakGoal) ?? 7).clamp(3, 30),
       reminderHour: (prefs.getInt(_keyReminderHour) ?? 10).clamp(6, 22),
       appearanceMode: AppearanceModeX.fromStorage(
@@ -1431,7 +1437,6 @@ class ProgressService extends ChangeNotifier {
     await prefs.setBool(_keyCompanionInviteOffered, companionInviteOffered);
     await prefs.setBool(_keyStrongTeachOffered, strongTeachOffered);
     await prefs.setBool(_keySceneGuideSeen, sceneGuideSeen);
-    await prefs.setInt(_keyDailyGoal, settings.dailyGoal);
     await prefs.setInt(_keyStreakGoal, settings.streakGoal);
     await prefs.setInt(_keyReminderHour, settings.reminderHour);
     await prefs.setString(
@@ -1508,7 +1513,6 @@ class ProgressService extends ChangeNotifier {
       }
     }
 
-
     Map<String, int> memScores = {};
     final memRaw = prefs.getString(_keyMemoryScores);
     if (memRaw != null && memRaw.isNotEmpty) {
@@ -1574,7 +1578,6 @@ class ProgressService extends ChangeNotifier {
       'settings': {
         'sound': prefs.getBool(_keySound) ?? true,
         'notifications': prefs.getBool(_keyNotifications) ?? true,
-        'dailyGoal': prefs.getInt(_keyDailyGoal) ?? 1,
         'appearanceMode': appearance.storageKey,
         'bibleTranslationId':
             prefs.getString(_keyBibleTranslation) ??
@@ -1600,7 +1603,7 @@ class ProgressService extends ChangeNotifier {
       _keyCompleted,
       _keyMissionsToday,
       _keyUserName,
-      // settings (sound/notifications/dailyGoal/appearance/…) ficam no aparelho
+      // settings (sound/notifications/appearance/…) ficam no aparelho
       _keyTrailDifficulty,
       _keyClearedTrailModes,
       _keyUsedQuestions,
@@ -1703,6 +1706,7 @@ class ProgressService extends ChangeNotifier {
     dailyChestCollectedIds = [];
     lastDailyChestRewardId = null;
     memoryRewardDay = null;
+    replayPaidOn = null;
     missionReflections = {};
     readBibleChapters = [];
     bibleChapterReadOn = {};
@@ -1740,7 +1744,6 @@ class ProgressService extends ChangeNotifier {
     monthlyMonth = null;
     monthDayKey = null;
     monthDayStartSteps = 0;
-    goalJustReached = false;
     streakRepairAvailable = true;
     streakRepairMonth = null;
     streakRepairPending = false;
@@ -1774,6 +1777,8 @@ class ProgressService extends ChangeNotifier {
     _pendingGeloTeach = false;
     _dropOrphanedWalkStats();
     final prefs = await SharedPreferences.getInstance();
+    // A próxima conta neste aparelho também passa por esta mudança.
+    await prefs.remove(_keyWalkScenesMoved);
     await prefs.remove(_keyHasSeenOnboarding);
     await prefs.remove(_keyFirstOpenDate);
     await prefs.remove(_keyDesbravador);
@@ -1787,7 +1792,7 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Zera a meta do dia quando o calendário virou e ainda não houve passo hoje.
+  /// Zera as cenas do dia quando o calendário virou e ainda não houve passo hoje.
   void _ensureMissionsDay() {
     if (lastPlayedDate == _todayKey()) return;
     if (missionsToday == 0) return;
@@ -1949,6 +1954,21 @@ class ProgressService extends ChangeNotifier {
     if (scene) weeklyScenes += 1;
   }
 
+  /// Primeiro dia em que o servidor conta prêmio de constância e revisar
+  /// erros no ranking (functions/caravan.js `DAY_RULES_FROM`).
+  static const dayRulesFrom = '2027-01-01';
+
+  /// Prêmio de constância e revisar erros: no ranking só a partir de
+  /// [dayRulesFrom] (antes, só na jornada), para o placar do app bater com
+  /// o do servidor.
+  void _gainDayRuleSteps(int amount) {
+    if (_todayKey().compareTo(dayRulesFrom) >= 0) {
+      _gainSceneSteps(amount, scene: false);
+    } else {
+      _gainSteps(amount);
+    }
+  }
+
   /// Passos de participação (missões, baús, bônus sociais, replay): somam
   /// só na jornada (total), nunca no ranking da Caravana.
   void _gainSteps(int amount) {
@@ -1963,6 +1983,87 @@ class ProgressService extends ChangeNotifier {
   }
 
   bool get memoryRewardClaimedToday => memoryRewardDay == _todayKey();
+
+  /// Prefixo das sessões de revisar erros no `sceneLog` (ver caravan.js):
+  /// "review:YYYY-MM-DD:n" = { d, c (acertos pagos), s }.
+  static const reviewLogPrefix = 'review:';
+
+  /// Cena sintética de "Revisar erros" (PracticeScreen).
+  static const practiceMistakesSlug = 'practice-mistakes';
+
+  /// Multiplicador do modo da revisão em curso: média dos modos das trilhas
+  /// das perguntas (a pergunta não guarda o modo; a trilha guarda).
+  double _reviewMultiplier = 1;
+
+  /// Chamada pela tela de revisar erros com as perguntas da sessão.
+  void beginMistakeReview(Iterable<String> questionIds) {
+    final ids = questionIds.toList();
+    if (ids.isEmpty) {
+      _reviewMultiplier = 1;
+      return;
+    }
+    var sum = 0.0;
+    for (final id in ids) {
+      String? mode;
+      for (final e in trailDifficulties.entries) {
+        if (id.startsWith('${e.key}-')) {
+          mode = e.value;
+          break;
+        }
+      }
+      sum += StepsRules.modeMultipliers[mode] ?? 1;
+    }
+    _reviewMultiplier = sum / ids.length;
+  }
+
+  /// Acertos de revisão já pagos hoje (sessões `review:` do `sceneLog`).
+  int _reviewPaidToday() {
+    final today = _todayKey();
+    var n = 0;
+    for (final e in sceneLog.entries) {
+      if (e.key.startsWith(reviewLogPrefix) && e.value['d'] == today) {
+        n += (e.value['c'] as num?)?.toInt() ?? 0;
+      }
+    }
+    return n;
+  }
+
+  /// Acertos de revisão que ainda pagam hoje.
+  int get reviewAnswersLeftToday =>
+      (StepsRules.reviewPaidPerDay - _reviewPaidToday()).clamp(
+        0,
+        StepsRules.reviewPaidPerDay,
+      );
+
+  /// Passos de uma revisão com [correct] acertos, pelo limite de hoje.
+  int reviewAward(int correct) {
+    final paid = correct.clamp(0, reviewAnswersLeftToday);
+    return (paid * StepsRules.reviewPerRight * _reviewMultiplier).round();
+  }
+
+  /// Máximo que a revisão ainda paga hoje (para "até +N passos").
+  int get reviewMaxToday =>
+      (reviewAnswersLeftToday * StepsRules.reviewPerRight * _reviewMultiplier)
+          .round();
+
+  static int _replayCount(String? v, String today) {
+    if (v == null || !v.startsWith('$today:')) return 0;
+    return int.tryParse(v.substring(today.length + 1)) ?? 0;
+  }
+
+  int _replaysPaidToday() => _replayCount(replayPaidOn, _todayKey());
+
+  void _countReplayPaid() {
+    final today = _todayKey();
+    replayPaidOn = '$today:${_replayCount(replayPaidOn, today) + 1}';
+  }
+
+  /// Refeitas que ainda pagam hoje (35%).
+  int get replaysLeftToday =>
+      (StepsRules.replayPaidPerDay - _replaysPaidToday()).clamp(
+        0,
+        StepsRules.replayPaidPerDay,
+      );
 
   /// Passos do treino de memória — só o primeiro baralho do dia rende.
   /// Retorna os passos concedidos (0 se já rendeu hoje).
@@ -2643,10 +2744,9 @@ class ProgressService extends ChangeNotifier {
       streakRepairMissedDate = null;
     }
 
-    if (comebackBonusPending) {
-      _gainSteps(comebackBonusSteps);
-      comebackBonusPending = false;
-    }
+    // Bônus de volta (+15) saiu em 2026-12-17: pagava por sumir. A
+    // constância agora é paga pelo prêmio de constância.
+    comebackBonusPending = false;
 
     lastPlayedDate = today;
     missionsToday = 0;
@@ -2686,9 +2786,18 @@ class ProgressService extends ChangeNotifier {
     return lastPlayedDate == _todayKey();
   }
 
-  bool get dailyGoalMet {
+  /// O dia está garantido: pelo menos uma cena nova hoje (sequência e
+  /// prêmio de constância).
+  bool get daySceneDone {
     _ensureMissionsDay();
-    return walkedToday && missionsToday >= settings.dailyGoal;
+    return walkedToday && missionsToday >= 1;
+  }
+
+  /// Hoje já chegou ao ritmo da pessoa: a Home e a festa passam a sugerir
+  /// outros caminhos (a cena continua valendo cheio).
+  bool get rhythmReached {
+    _ensureMissionsDay();
+    return walkedToday && missionsToday >= rhythm;
   }
 
   /// Sequência viva, mas ainda sem passo hoje — risco de quebrar à meia-noite.
@@ -2697,6 +2806,15 @@ class ProgressService extends ChangeNotifier {
     if (walkedToday) return false;
     return lastPlayedDate == _yesterdayKey();
   }
+
+  /// Janela do aviso no card da Home: só nas últimas horas do dia.
+  static const streakWarnWindow = Duration(hours: 6);
+
+  /// Risco que o card da Home mostra (pó + contagem). De manhã o card fica
+  /// limpo: o aviso só vem nas últimas [streakWarnWindow] e só com sequência
+  /// de 2+ dias — perder 1 dia não pede alarme.
+  bool get isStreakAtRiskUrgent =>
+      isStreakAtRisk && streak >= 2 && timeUntilStreakBreak <= streakWarnWindow;
 
   /// Tempo restante até a sequência quebrar (meia-noite local).
   Duration get timeUntilStreakBreak {
@@ -2771,12 +2889,9 @@ class ProgressService extends ChangeNotifier {
     return d == null ? null : addCivilDays(d, -(streak < 1 ? 1 : streak));
   }
 
-  /// Marca o retorno como visto e agenda bônus na próxima missão do dia.
+  /// Marca o retorno como visto.
   Future<void> acknowledgeComeback() async {
     lastComebackShownDate = _todayKey();
-    if (isReturningAfterGap && !walkedToday) {
-      comebackBonusPending = true;
-    }
     await _save();
   }
 
@@ -3127,7 +3242,7 @@ class ProgressService extends ChangeNotifier {
   /// Camadas já concluídas nesta cena, na ordem dos modos.
   /// Quanto a cena ainda pode render em [modeId], pela mesma regra de
   /// `completeMission`: camada já feita rende 35% (mín. 5) e não entra no
-  /// ritmo; camada nova vale cheia × o fator da meta do dia.
+  /// ritmo; camada nova vale cheia.
   int sceneWorth(
     String trailSlug,
     String missionSlug,
@@ -3141,20 +3256,72 @@ class ProgressService extends ChangeNotifier {
     if (layersForScene(trailSlug, missionSlug).contains(modeId)) {
       return SceneScore.replay(full);
     }
-    final factor = SceneScore.goalFactor(
-      _paidScenesToday() + 1,
-      settings.dailyGoal,
-    );
-    return factor < 1 ? (full * factor).round().clamp(1, full) : full;
+    return full;
   }
 
-  /// Cenas que pagaram cheio hoje (cena nova ou camada nova). Só elas
-  /// gastam a meta do dia: refeita já rende 35% e não pode empurrar a
-  /// próxima cena nova para "além da meta".
-  int _paidScenesToday() {
+  /// Chave de ranking: "slug@modo" (ou só o slug, sem modo).
+  static String _rankKey(String slug, String? mode) =>
+      mode == null ? slug : '$slug@$mode';
+
+  /// Cenas novas de hoje (cena nova ou camada nova). Refeita não entra.
+  int _paidScenesToday() => _scenesOn(_todayKey());
+
+  /// Cenas novas registradas no dia [day] (sem as sessões de revisão).
+  int _scenesOn(String day) => sceneLog.entries
+      .where((e) => !e.key.startsWith(reviewLogPrefix) && e.value['d'] == day)
+      .length;
+
+  /// Ritmo da pessoa: quantas cenas novas ela costuma fazer num dia (a
+  /// mediana dos últimos [SceneScore.rhythmWindowDays] dias de jogo, sem
+  /// hoje), entre 2 e 3. Ninguém escolhe e a tela não mostra o número: ele
+  /// só diz quando sugerir outros caminhos.
+  int get rhythm {
     final today = _todayKey();
-    return sceneLog.values.where((e) => e['d'] == today).length;
+    final perDay = <String, int>{};
+    for (final e in sceneLog.entries) {
+      if (e.key.startsWith(reviewLogPrefix)) continue;
+      final d = e.value['d'];
+      if (d is! String || d == today) continue;
+      perDay[d] = (perDay[d] ?? 0) + 1;
+    }
+    final days = perDay.keys.toList()..sort();
+    final recent = days.length > SceneScore.rhythmWindowDays
+        ? days.sublist(days.length - SceneScore.rhythmWindowDays)
+        : days;
+    return SceneScore.rhythmOf([for (final d in recent) perDay[d]!]);
   }
+
+  /// Cenas novas feitas hoje.
+  int get scenesToday => _paidScenesToday();
+
+  /// Dias seguidos com cena nova no mês, até hoje (inclusive, se hoje já
+  /// teve). Mesma conta do servidor (caravan.js `constancyPrize`).
+  /// Fornalha, leitura e refeita não entram.
+  int sceneRunDays() {
+    final today = _todayKey();
+    final month = today.substring(0, 7);
+    final days = {
+      for (final e in sceneLog.entries)
+        if (!e.key.startsWith(reviewLogPrefix) && e.value['d'] is String)
+          e.value['d'] as String,
+    };
+    var run = 0;
+    var day = today;
+    while (day.startsWith(month) && days.contains(day)) {
+      run++;
+      day = addCivilDays(
+        DateTime.parse(day),
+        -1,
+      ).toIso8601String().substring(0, 10);
+    }
+    return run;
+  }
+
+  /// Prêmio de constância da última cena (0 se não foi a primeira cena nova
+  /// do dia) e os dias seguidos com cena que ele pagou: a festa mostra os
+  /// dois.
+  int lastConstancyPrize = 0;
+  int lastConstancyRun = 0;
 
   /// Passos que a cena já rendeu em [modeId] (registro do ranking), ou null.
   int? sceneEarned(String missionSlug, String modeId) {
@@ -3551,14 +3718,21 @@ class ProgressService extends ChangeNotifier {
     return result.reward;
   }
 
-  /// Fator da meta na última cena concluída (1, 0,5 ou 0,1): a festa avisa
-  /// quando a cena valeu menos por já ter passado da meta do dia.
-  double lastSceneGoalFactor = 1;
-
   /// Mesma regra de [completeMission]: a cena paga só 35% quando é
   /// refeita e não é uma camada nova escolhida na folha. A lição usa isso
   /// para mostrar os passos já com o desconto desde a primeira pergunta.
-  bool paysReplayRate(String slug, {required bool isReplay, String? mode}) {
+  bool paysReplayRate(
+    String slug, {
+    required bool isReplay,
+    String? mode,
+    String? seasonDay,
+  }) {
+    if (slug == practiceMistakesSlug) return false;
+    // Dia da Caminhada ainda não pago: vale cheio, mesmo cena já feita.
+    if (seasonDay != null &&
+        !rankedScenes.contains(_rankKey(seasonDay, mode))) {
+      return false;
+    }
     // Cena já paga neste modo (trilha zerada e refeita): rende como refeita.
     if (!isReplay) {
       return !completedMissions.contains(slug) &&
@@ -3572,12 +3746,23 @@ class ProgressService extends ChangeNotifier {
   }
 
   /// Fração que a cena vai pagar agora, pela regra de [completeMission]:
-  /// refeita 35%; senão o fator da meta do dia (1, 0,5 ou 0,1).
-  double sceneRate(String slug, {required bool isReplay, String? mode}) {
-    if (paysReplayRate(slug, isReplay: isReplay, mode: mode)) {
+  /// refeita 35%; senão cheia.
+  double sceneRate(
+    String slug, {
+    required bool isReplay,
+    String? mode,
+    String? seasonDay,
+  }) {
+    if (slug == practiceMistakesSlug) return 1;
+    if (paysReplayRate(
+      slug,
+      isReplay: isReplay,
+      mode: mode,
+      seasonDay: seasonDay,
+    )) {
       return StepsRules.replayFactor;
     }
-    return SceneScore.goalFactor(_paidScenesToday() + 1, settings.dailyGoal);
+    return 1;
   }
 
   /// Passos que [completeMission] vai dar por [steps] cheios.
@@ -3586,13 +3771,19 @@ class ProgressService extends ChangeNotifier {
     int steps, {
     required bool isReplay,
     String? mode,
+    int correct = 0,
+    String? seasonDay,
   }) {
-    if (paysReplayRate(slug, isReplay: isReplay, mode: mode)) {
-      return SceneScore.replay(steps);
+    if (slug == practiceMistakesSlug) return reviewAward(correct);
+    if (paysReplayRate(
+      slug,
+      isReplay: isReplay,
+      mode: mode,
+      seasonDay: seasonDay,
+    )) {
+      return replaysLeftToday == 0 ? 0 : SceneScore.replay(steps);
     }
-    final f = SceneScore.goalFactor(_paidScenesToday() + 1, settings.dailyGoal);
-    if (steps <= 0) return 0;
-    return f < 1 ? (steps * f).round().clamp(1, steps) : steps;
+    return steps <= 0 ? 0 : steps;
   }
 
   /// Retorna os passos efetivamente concedidos (já com fator de replay).
@@ -3600,6 +3791,17 @@ class ProgressService extends ChangeNotifier {
   /// [alsoComplete]: cenas com o mesmo banco de perguntas (trilha de entrada
   /// ↔ cena de origem). Ficam concluídas junto, sem passos nem quests — senão
   /// a pessoa reencontra as mesmas perguntas e ganha a cena duas vezes.
+  ///
+  /// [seasonDay]: registro do dia da Caminhada (Advento, Quaresma) quando a
+  /// cena foi feita por dentro dela ([SeasonWalkCatalog.dayKeyFor]). Vale
+  /// como cena nova uma vez por dia da campanha, mesmo já feita na trilha:
+  /// paga cheio, conta no ritmo e no prêmio do dia, e sobe para o servidor
+  /// com a chave do dia ("advento-2026:d02@modo"), que paga uma vez só.
+  ///
+  /// [outsideTrail]: cena aberta fora da própria trilha (Caminhada, grupo).
+  /// Vai para [borrowedMissions], não para [completedMissions]: conta onde
+  /// foi feita, não na trilha de origem. Na Caminhada a chave do dia paga;
+  /// a da cena fica livre para quando ela for feita na trilha.
   Future<int> completeMission(
     String slug,
     int rewardSteps, {
@@ -3611,6 +3813,8 @@ class ProgressService extends ChangeNotifier {
     String? postcardRef,
     String? chooseTrail,
     bool layerDone = false,
+    String? seasonDay,
+    bool outsideTrail = false,
   }) async {
     var awarded = 0;
     // A camada conta mesmo em replay: reler a cena mais fundo é progresso.
@@ -3642,8 +3846,10 @@ class ProgressService extends ChangeNotifier {
         };
       }
     }
-    if (leftMissionSlugs.isNotEmpty) {
-      final clear = {slug, ...alsoComplete};
+    // Só a cena feita na própria trilha volta a contar nela: a de fora e as
+    // ligadas ficam em [borrowedMissions] e não precisam sair da lápide.
+    if (leftMissionSlugs.isNotEmpty && !outsideTrail) {
+      final clear = {slug};
       leftMissionSlugs = [
         for (final s in leftMissionSlugs)
           if (!clear.contains(s)) s,
@@ -3678,21 +3884,28 @@ class ProgressService extends ChangeNotifier {
       }
       final today = _todayKey();
       final alreadyToday = lastPlayedDate == today;
-      final wasGoalMet = missionsToday >= settings.dailyGoal;
+      final hadSceneToday = alreadyToday && _paidScenesToday() > 0;
 
       if (!isReplay) {
-        if (isSessionReplayMission(slug) || completedMissions.contains(slug)) {
-          // Replay de modo selado (sessão) ou passo já limpo: não grava progresso.
+        if (isSessionReplayMission(slug) ||
+            completedMissions.contains(slug) ||
+            (outsideTrail && borrowedMissions.contains(slug))) {
+          // Replay de modo selado (sessão), passo já limpo ou cena de fora
+          // já feita por fora: não grava progresso.
           isReplay = true;
         } else {
+          // Cenas ligadas (mesmo banco) ficam feitas por empréstimo: não
+          // contam na trilha delas até serem jogadas lá.
           final linked = [
             for (final s in alsoComplete)
               if (s != slug && !completedMissions.contains(s)) s,
           ];
-          completedMissions = [...completedMissions, slug, ...linked];
-          // Jogada de verdade deixa de ser empréstimo (ex.: após trocar
-          // de modo, que zera as cenas da trilha).
-          if (linked.isNotEmpty || borrowedMissions.contains(slug)) {
+          final wasBorrowed = borrowedMissions.contains(slug);
+          if (outsideTrail) {
+            borrowedMissions = {...borrowedMissions, slug, ...linked}.toList();
+          } else {
+            completedMissions = [...completedMissions, slug];
+            // Jogada na própria trilha deixa de ser empréstimo.
             borrowedMissions = {
               ...borrowedMissions.where((s) => s != slug),
               ...linked,
@@ -3701,19 +3914,32 @@ class ProgressService extends ChangeNotifier {
           missionCompletedOn = {
             for (final s in [slug, ...linked]) s: today,
             ...missionCompletedOn,
+            // Feita antes fora: na trilha, ela conta a partir de hoje.
+            if (!outsideTrail && wasBorrowed) slug: today,
           };
           if (postcardRef != null && !postcardsOn.containsKey(slug)) {
             postcardsOn = {...postcardsOn, slug: today};
             final ref = postcardRef.trim();
             if (ref.isNotEmpty) postcardRefs = {...postcardRefs, slug: ref};
           }
+          // Mesma cena não paga duas vezes: a ligada fica marcada e rende
+          // como refeita quando for jogada na trilha dela.
+          for (final s in linked) {
+            final key = mode == null ? s : '$s@$mode';
+            if (!rankedScenes.contains(key)) {
+              rankedScenes = [...rankedScenes, key];
+            }
+          }
           final rankKey = mode == null ? slug : '$slug@$mode';
-          if (!rankedScenes.contains(rankKey)) {
+          if (outsideTrail && seasonDay != null) {
+            // Dia da Caminhada: paga pela chave do dia (abaixo). A da cena
+            // fica livre, como quando a trilha vem antes do Advento.
+          } else if (!rankedScenes.contains(rankKey)) {
             rankedScenes = [...rankedScenes, rankKey];
             ranked = true;
           } else {
             // Já pagou neste modo (trilha zerada e refeita): progresso
-            // volta, passos só de refeita e fora da meta do dia.
+            // volta, passos só de refeita e fora do ritmo do dia.
             paidBefore = true;
           }
         }
@@ -3723,41 +3949,78 @@ class ProgressService extends ChangeNotifier {
         rankedScenes = [...rankedScenes, '$slug@$mode'];
         ranked = true;
       }
-      awarded = (isReplay && !deeperLayer) || paidBefore
+      // Dia da Caminhada: a chave do dia paga uma vez. Cena já feita na
+      // trilha vira cena nova por ela; cena nova de qualquer jeito só
+      // guarda a chave (refazer o dia não paga de novo).
+      String? seasonRankKey;
+      if (seasonDay != null) {
+        final key = _rankKey(seasonDay, mode);
+        if (!rankedScenes.contains(key)) {
+          rankedScenes = [...rankedScenes, key];
+          if (!ranked) {
+            ranked = true;
+            seasonRankKey = key;
+          }
+        }
+      }
+      final asReplay =
+          seasonRankKey == null && ((isReplay && !deeperLayer) || paidBefore);
+      final review = slug == practiceMistakesSlug;
+      awarded = review
+          ? reviewAward(correct)
+          : asReplay
           ? SceneScore.replay(rewardSteps)
           : rewardSteps;
-      // Ritmo: até a meta do dia a cena vale tudo; até o dobro, metade;
-      // depois, 10%. Voltar amanhã vale mais que maratonar hoje.
-      if ((!isReplay || deeperLayer) && !paidBefore) {
-        final position = _paidScenesToday() + 1;
-        final factor = SceneScore.goalFactor(position, settings.dailyGoal);
-        if (factor < 1) {
-          if (awarded > 0) {
-            awarded = (awarded * factor).round().clamp(1, awarded);
-          }
-          lastSceneGoalFactor = factor;
-        } else {
-          lastSceneGoalFactor = 1;
+      if (!review && asReplay) {
+        // Refeita: 35% nas [StepsRules.replayPaidPerDay] primeiras do dia.
+        if (_replaysPaidToday() >= StepsRules.replayPaidPerDay) {
+          awarded = 0;
+        } else if (awarded > 0) {
+          _countReplayPaid();
         }
       }
       // Replay e cena refeita num modo já pago rendem só na jornada — o
       // ranking mede cena nova, não repetição.
       if (ranked) {
         _gainSceneSteps(awarded);
-        final rankKey = mode == null ? slug : '$slug@$mode';
+        final rankKey = seasonRankKey ?? _rankKey(slug, mode);
         sceneLog = _pruneSceneLog({
           ...sceneLog,
           // v: 2 = conta nova da cena (functions/caravan.js usa só o teto
           // novo para esta entrada).
-          rankKey: {'d': today, 'c': correct, 't': total, 's': awarded, 'v': 2},
+          // o = hora do fim (ordem do dia no servidor).
+          rankKey: {
+            'd': today,
+            'c': correct,
+            't': total,
+            's': awarded,
+            'v': 2,
+            'o': DateTime.now().millisecondsSinceEpoch,
+          },
         });
+      } else if (review) {
+        // Revisar erros: conta no ranking (12 acertos pagos por dia; o
+        // servidor confere em caravan.js `judgeReview`).
+        final paid = correct.clamp(0, reviewAnswersLeftToday);
+        if (paid > 0) {
+          _gainDayRuleSteps(awarded);
+          final n =
+              sceneLog.keys
+                  .where((k) => k.startsWith('$reviewLogPrefix$today:'))
+                  .length +
+              1;
+          sceneLog = _pruneSceneLog({
+            ...sceneLog,
+            '$reviewLogPrefix$today:$n': {'d': today, 'c': paid, 's': awarded},
+          });
+        }
       } else {
         _gainSteps(awarded);
       }
 
-      // Meta do dia: só cena nova (ou camada nova) conta. Refeita e
+      // Ritmo do dia: só cena nova (ou camada nova) conta. Refeita e
       // revisões (revisar erros, revisão da semana/da Caminhada) seguram a
-      // sequência, mas não enchem a meta.
+      // sequência, mas não contam cena.
       if (!alreadyToday) {
         _recordSession();
         missionsToday = ranked ? 1 : 0;
@@ -3768,7 +4031,14 @@ class ProgressService extends ChangeNotifier {
         }
       }
 
-      goalJustReached = !wasGoalMet && missionsToday >= settings.dailyGoal;
+      // Prêmio de constância: na primeira cena nova do dia, 10 × dias
+      // seguidos com cena no mês (sem teto, zera no dia 1). Conta no ranking.
+      lastConstancyPrize = 0;
+      if (ranked && !hadSceneToday) {
+        lastConstancyRun = sceneRunDays();
+        lastConstancyPrize = SceneScore.constancyPrize(lastConstancyRun);
+        _gainDayRuleSteps(lastConstancyPrize);
+      }
 
       // Revisões não contam como cena feita (estatística, baú do dia).
       // Camada nova de uma cena conta como cena nova.
@@ -3834,10 +4104,6 @@ class ProgressService extends ChangeNotifier {
     };
     await _save();
     notifyListeners();
-  }
-
-  void clearGoalJustReached() {
-    goalJustReached = false;
   }
 
   /// Conta um dia em 1º no ranking geral da caravana (máx. 1 por dia).
@@ -4034,6 +4300,7 @@ class ProgressService extends ChangeNotifier {
       'dailyChestCollectedIds': dailyChestCollectedIds,
       'lastDailyChestRewardId': lastDailyChestRewardId,
       'memoryRewardDay': memoryRewardDay,
+      'replayPaidOn': replayPaidOn,
       'readBibleChapters': readBibleChapters,
       'bibleChapterReadOn': bibleChapterReadOn,
       'groupSealWeeks': groupSealWeeks,
@@ -4120,7 +4387,6 @@ class ProgressService extends ChangeNotifier {
       'settings': {
         'sound': settings.sound,
         'notifications': settings.notifications,
-        'dailyGoal': settings.dailyGoal,
         'streakGoal': settings.streakGoal,
         'reminderHour': settings.reminderHour,
         'appearanceMode': settings.appearanceMode.storageKey,
@@ -4291,6 +4557,8 @@ class ProgressService extends ChangeNotifier {
       answers: trailAnswerTotal.keys.toSet(),
     );
     await _applyFromCloudData(data);
+    await _moveWalkScenesOutside();
+    _splitBorrowed();
     final left = leftMissionSlugs.toSet();
     final leftTrails = trailsLeftAt.keys.toSet();
     if (left.isEmpty && leftTrails.isEmpty) return;
@@ -4322,6 +4590,62 @@ class ProgressService extends ChangeNotifier {
     );
     trailAnswerCorrect = keep(trailAnswerCorrect, leftTrails, before.answers);
     trailAnswerTotal = keep(trailAnswerTotal, leftTrails, before.answers);
+  }
+
+  /// Cena nas duas listas (cliente antigo punha a ligada em ambas; nuvem
+  /// atrasada devolve a cena que saiu da trilha): o empréstimo vale e ela
+  /// sai da trilha. Jogar a cena na trilha a tira do empréstimo.
+  void _splitBorrowed() {
+    if (borrowedMissions.isEmpty) return;
+    final borrowed = borrowedMissions.toSet();
+    if (!completedMissions.any(borrowed.contains)) return;
+    completedMissions = [
+      for (final s in completedMissions)
+        if (!borrowed.contains(s)) s,
+    ];
+  }
+
+  static const _keyWalkScenesMoved = 'walkScenesMovedOutside';
+
+  /// Uma vez por aparelho: cena feita pela Caminhada antes da regra
+  /// "conta só onde foi feita" (2026-12-18) sai da trilha de origem. Vale
+  /// só para dia marcado na Caminhada, cena feita pela 1ª vez a partir
+  /// daquele dia e trilha ainda não escolhida até então.
+  Future<void> _moveWalkScenesOutside() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getBool(_keyWalkScenesMoved) ?? false) return;
+    if (completedMissions.isEmpty) return;
+    final now = DateTime.now();
+    final move = <String>{};
+    for (final year in [now.year - 1, now.year]) {
+      final c = SeasonWalkCatalog.advent(LiturgicalCalendar.adventStart(year));
+      final walked = walkDatesFor(c.id).toSet();
+      if (walked.isEmpty) continue;
+      for (final d in c.days) {
+        final ymd = d.dateOn(c.start).toIso8601String().substring(0, 10);
+        final first = missionCompletedOn[d.missionSlug];
+        if (!walked.contains(ymd) ||
+            first == null ||
+            first.compareTo(ymd) < 0 ||
+            !completedMissions.contains(d.missionSlug)) {
+          continue;
+        }
+        final chosen = trailChosenAt[d.trailSlug];
+        if (chosen != null && chosen.substring(0, 10).compareTo(first) <= 0) {
+          continue;
+        }
+        move.add(d.missionSlug);
+      }
+    }
+    if (move.isNotEmpty) {
+      borrowedMissions = {...borrowedMissions, ...move}.toList();
+      completedMissions = [
+        for (final s in completedMissions)
+          if (!move.contains(s)) s,
+      ];
+      debugPrint('walk scenes moved outside: ${move.join(', ')}');
+    }
+    await prefs.setBool(_keyWalkScenesMoved, true);
   }
 
   Future<void> _applyFromCloudData(Map<String, dynamic> data) async {
@@ -4602,6 +4926,12 @@ class ProgressService extends ChangeNotifier {
         dailyChestOpenedDay = today;
       } else if (dailyChestOpenedDay != today) {
         dailyChestOpenedDay = cloudChestDay ?? dailyChestOpenedDay;
+      }
+      final cloudReplay = data['replayPaidOn'] as String?;
+      if (cloudReplay != null &&
+          _replayCount(cloudReplay, today) >
+              _replayCount(replayPaidOn, today)) {
+        replayPaidOn = cloudReplay;
       }
       final cloudMemoryDay = data['memoryRewardDay'] as String?;
       if (cloudMemoryDay == today) {
@@ -5145,7 +5475,6 @@ class ProgressService extends ChangeNotifier {
         settings = AppSettings(
           sound: s['sound'] as bool? ?? settings.sound,
           notifications: s['notifications'] as bool? ?? settings.notifications,
-          dailyGoal: (s['dailyGoal'] as num?)?.toInt() ?? settings.dailyGoal,
           streakGoal:
               ((s['streakGoal'] as num?)?.toInt() ?? settings.streakGoal).clamp(
                 3,
@@ -5450,6 +5779,7 @@ class ProgressService extends ChangeNotifier {
     dailyChestCollectedIds = [];
     lastDailyChestRewardId = null;
     memoryRewardDay = null;
+    replayPaidOn = null;
     missionReflections = {};
     readBibleChapters = [];
     bibleChapterReadOn = {};

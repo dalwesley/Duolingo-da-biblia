@@ -744,6 +744,14 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                           _toast('Convite de avaliação zerado');
                         }),
                       ]),
+                      section('Ritmo do dia', [
+                        line(
+                          'Ritmo aprendido (mediana de cenas por dia de jogo, '
+                          '2–3): ${context.read<ProgressService>().rhythm}. '
+                          'Ao chegar nele, a festa troca o principal por '
+                          '"Outros caminhos" (folha com os modos de jogo).',
+                        ),
+                      ]),
                       section('Fechamento do mês', [
                         line(
                           'Exemplo com você no pódio e em dois títulos. '

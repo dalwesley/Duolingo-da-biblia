@@ -234,7 +234,7 @@ class _MeScreenState extends State<MeScreen> {
           pilgrim: sub.hasPilgrimBadge,
           pioneer: sub.hasPioneerBadge,
           streak: progress.streak,
-          missions: progress.completedMissions.length,
+          missions: progress.playedMissions.length,
           postcards: {
             ...progress.missionCompletedOn.keys,
             ...progress.postcardsOn.keys,
@@ -290,7 +290,7 @@ class _MeScreenState extends State<MeScreen> {
             editable: true,
             onEditPortrait: () => showPortraitPickerSheet(context),
             steps: progress.steps,
-            missions: progress.completedMissions.length,
+            missions: progress.playedMissions.length,
             accuracyPercent: accuracy,
             accuracyCorrect:
                 profile?.lifetimeQuestionsCorrect ??
@@ -305,12 +305,7 @@ class _MeScreenState extends State<MeScreen> {
         ),
       const SizedBox(height: AppSpace.section),
       // Jornada: lugar atual e barra até a próxima parada (saiu da home).
-      pad(
-        const ProfilePanel(
-          accent: AppRoles.reward,
-          child: JourneyStrip(),
-        ),
-      ),
+      pad(const ProfilePanel(accent: AppRoles.reward, child: JourneyStrip())),
       const SizedBox(height: AppSpace.section),
       // Sequência: pulso, semana, próximo marco e missões (grátis); a
       // tendência de 12 semanas é do Peregrino+.

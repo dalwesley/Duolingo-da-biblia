@@ -1540,6 +1540,126 @@ abstract class AppLocalizations {
   /// **'Chegada'**
   String get caravanArrival;
 
+  /// No description provided for @caravanBoardBibleHidden.
+  ///
+  /// In pt, this message translates to:
+  /// **'Leitura reservada'**
+  String get caravanBoardBibleHidden;
+
+  /// No description provided for @caravanBoardChallenge.
+  ///
+  /// In pt, this message translates to:
+  /// **'Desafio'**
+  String get caravanBoardChallenge;
+
+  /// No description provided for @caravanBoardChallengeCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Desafiar alguém'**
+  String get caravanBoardChallengeCta;
+
+  /// No description provided for @caravanBoardChallenges.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 desafio} other{{count} desafios}}'**
+  String caravanBoardChallenges(int count);
+
+  /// No description provided for @caravanBoardChapters.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 capítulo} other{{count} capítulos}}'**
+  String caravanBoardChapters(int count);
+
+  /// No description provided for @caravanBoardCompanion.
+  ///
+  /// In pt, this message translates to:
+  /// **'Companhia'**
+  String get caravanBoardCompanion;
+
+  /// No description provided for @caravanBoardCompanionCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Chamar para a Companhia'**
+  String get caravanBoardCompanionCta;
+
+  /// No description provided for @caravanBoardDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dias'**
+  String get caravanBoardDays;
+
+  /// No description provided for @caravanBoardEmpty.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ninguém entrou neste placar ainda. O mês está aberto.'**
+  String get caravanBoardEmpty;
+
+  /// No description provided for @caravanBoardEmptyChallenge.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ninguém concluiu um Desafio ainda este mês. Chame alguém.'**
+  String get caravanBoardEmptyChallenge;
+
+  /// No description provided for @caravanBoardEmptyCompanion.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nenhuma dupla caminhou junta ainda este mês. Chame alguém para a Companhia.'**
+  String get caravanBoardEmptyCompanion;
+
+  /// No description provided for @caravanBoardEmptyReading.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ninguém leu um capítulo ainda este mês.'**
+  String get caravanBoardEmptyReading;
+
+  /// No description provided for @caravanBoardError.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não deu para carregar este placar.'**
+  String get caravanBoardError;
+
+  /// No description provided for @caravanBoardPrizePodium.
+  ///
+  /// In pt, this message translates to:
+  /// **'No fechamento do mês, os 3 primeiros de cada modo sobem ao pódio.'**
+  String get caravanBoardPrizePodium;
+
+  /// No description provided for @caravanBoardPrizeTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'No fechamento do mês, quem estiver na frente leva o título {title}.'**
+  String caravanBoardPrizeTitle(String title);
+
+  /// No description provided for @caravanBoardReading.
+  ///
+  /// In pt, this message translates to:
+  /// **'Leitura'**
+  String get caravanBoardReading;
+
+  /// No description provided for @caravanBoardReadingCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Abrir a Bíblia'**
+  String get caravanBoardReadingCta;
+
+  /// No description provided for @caravanBoardSteps.
+  ///
+  /// In pt, this message translates to:
+  /// **'Passos'**
+  String get caravanBoardSteps;
+
+  /// No description provided for @caravanBoardTogether.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia juntos} other{{count} dias juntos}}'**
+  String caravanBoardTogether(int count);
+
+  /// No description provided for @caravanBoardYouOut.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você ainda não está neste placar.'**
+  String get caravanBoardYouOut;
+
   /// No description provided for @caravanClaimedAnan.
   ///
   /// In pt, this message translates to:
@@ -2002,23 +2122,11 @@ abstract class AppLocalizations {
   /// **'Voltar ao mapa'**
   String get celebrationBackToMap;
 
-  /// No description provided for @celebrationCommitmentBeyond.
+  /// Festa da primeira cena nova do dia: prêmio de constância
   ///
   /// In pt, this message translates to:
-  /// **'Além do compromisso de {goal} dias.'**
-  String celebrationCommitmentBeyond(int goal);
-
-  /// No description provided for @celebrationCommitmentDone.
-  ///
-  /// In pt, this message translates to:
-  /// **'Compromisso de {goal} dias cumprido!'**
-  String celebrationCommitmentDone(int goal);
-
-  /// No description provided for @celebrationCommitmentLeft.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{Falta 1 dia para o seu compromisso.} other{Faltam {count} dias para o seu compromisso.}}'**
-  String celebrationCommitmentLeft(int count);
+  /// **'Dia garantido · {days, plural, =1{1º dia com cena no mês} other{{days} dias seguidos no mês}} · +{steps} passos'**
+  String celebrationConstancy(int days, int steps);
 
   /// No description provided for @celebrationEchoKicker.
   ///
@@ -2080,6 +2188,18 @@ abstract class AppLocalizations {
   /// **'Quer tentar as perguntas desta cena em {mode}?'**
   String celebrationModeTryPrompt(String mode);
 
+  /// Festa da cena depois do ritmo: volta à Home, que puxa Fornalha, Desafio...
+  ///
+  /// In pt, this message translates to:
+  /// **'Outros caminhos'**
+  String get celebrationOtherPaths;
+
+  /// Festa da cena, ao chegar ao ritmo do dia (2–3 cenas)
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 cena hoje} other{{count} cenas hoje}}. Que tal mudar de caminho?'**
+  String celebrationRhythmLine(int count);
+
   /// No description provided for @celebrationSceneDoneIn.
   ///
   /// In pt, this message translates to:
@@ -2104,29 +2224,11 @@ abstract class AppLocalizations {
   /// **'Acertos'**
   String get celebrationStatAccuracy;
 
-  /// Rótulo sob o número 1 da sequência
-  ///
-  /// In pt, this message translates to:
-  /// **'Dia'**
-  String get celebrationStatDay;
-
-  /// Rótulo sob o número de dias da sequência (≠ 1)
-  ///
-  /// In pt, this message translates to:
-  /// **'Dias'**
-  String get celebrationStatDays;
-
   /// No description provided for @celebrationStatSteps.
   ///
   /// In pt, this message translates to:
   /// **'Passos'**
   String get celebrationStatSteps;
-
-  /// Rótulo do card de passos quando a cena passou da meta do dia
-  ///
-  /// In pt, this message translates to:
-  /// **'Pós-meta · {pct}%'**
-  String celebrationStatStepsPace(int pct);
 
   /// Rótulo do card de passos quando a cena foi refeita (paga 35%)
   ///
@@ -2134,17 +2236,29 @@ abstract class AppLocalizations {
   /// **'Refeita · 35%'**
   String get celebrationStatStepsReplay;
 
-  /// No description provided for @celebrationStreakPlusDay.
+  /// Rótulo do card de passos: a refeita passou das 3 pagas no dia
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{+1 dia · sequência de 1 dia} other{+1 dia · sequência de {count} dias}}'**
-  String celebrationStreakPlusDay(int count);
+  /// **'Refeitas de hoje já pagaram'**
+  String get celebrationStatStepsReplayDone;
 
-  /// No description provided for @celebrationStreakStarted.
+  /// Rótulo do card de passos depois de revisar erros
   ///
   /// In pt, this message translates to:
-  /// **'Sua sequência começou hoje.'**
-  String get celebrationStreakStarted;
+  /// **'Revisar erros'**
+  String get celebrationStatStepsReview;
+
+  /// Rótulo sob o número de dias do card de sequência
+  ///
+  /// In pt, this message translates to:
+  /// **'Sequência'**
+  String get celebrationStatStreak;
+
+  /// Número do card de sequência na festa da cena, com a palavra dia
+  ///
+  /// In pt, this message translates to:
+  /// **'{days, plural, =1{1 dia} other{{days} dias}}'**
+  String celebrationStatStreakValue(int days);
 
   /// No description provided for @celebrationTomorrowKicker.
   ///
@@ -2371,14 +2485,14 @@ abstract class AppLocalizations {
   /// No description provided for @comebackSubtitle.
   ///
   /// In pt, this message translates to:
-  /// **'{name}, a trilha espera você. Uma cena retoma a sequência e rende +{bonus} passos de boas-vindas.'**
-  String comebackSubtitle(String name, int bonus);
+  /// **'{name}, a trilha espera você. Uma cena retoma a sequência.'**
+  String comebackSubtitle(String name);
 
   /// No description provided for @comebackSubtitleGap.
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{{name}, faz 1 dia sem uma cena. Uma só basta — e você ganha +{bonus} passos de boas-vindas.} other{{name}, faz {count} dias sem uma cena. Uma só basta — e você ganha +{bonus} passos de boas-vindas.}}'**
-  String comebackSubtitleGap(String name, int count, int bonus);
+  /// **'{count, plural, =1{{name}, faz 1 dia sem uma cena. Uma só basta para retomar o caminho.} other{{name}, faz {count} dias sem uma cena. Uma só basta para retomar o caminho.}}'**
+  String comebackSubtitleGap(String name, int count);
 
   /// No description provided for @comebackTitle.
   ///
@@ -6766,6 +6880,12 @@ abstract class AppLocalizations {
   /// **'Pôr seu nome'**
   String get homeAddName;
 
+  /// Home: segunda lista, o cuidado do dia (leitura, baú, revisões)
+  ///
+  /// In pt, this message translates to:
+  /// **'Também para hoje'**
+  String get homeAlsoToday;
+
   /// No description provided for @homeBibleOfflineSubtitle.
   ///
   /// In pt, this message translates to:
@@ -6796,17 +6916,17 @@ abstract class AppLocalizations {
   /// **'As cenas ainda não chegaram'**
   String get homeCatalogEmptyTitle;
 
-  /// No description provided for @homeDayClosedChip.
+  /// No description provided for @homeCompanionSteps.
   ///
   /// In pt, this message translates to:
-  /// **'Hoje feito'**
-  String get homeDayClosedChip;
+  /// **'+{steps} passos se os dois caminharem hoje'**
+  String homeCompanionSteps(int steps);
 
-  /// No description provided for @homeDayClosedCta.
+  /// No description provided for @homeCompanionWith.
   ///
   /// In pt, this message translates to:
-  /// **'Seguir caminhando'**
-  String get homeDayClosedCta;
+  /// **'Você e {name}'**
+  String homeCompanionWith(String name);
 
   /// Fallback name when the user has no name.
   ///
@@ -6825,18 +6945,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'O gelo cobriu ontem'**
   String get homeFreezeSheetTitle;
-
-  /// No description provided for @homeGoalLeft.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{Falta 1 cena para a meta de hoje} other{Faltam {count} cenas para a meta de hoje}}'**
-  String homeGoalLeft(int count);
-
-  /// No description provided for @homeGoalMet.
-  ///
-  /// In pt, this message translates to:
-  /// **'Meta do dia cumprida'**
-  String get homeGoalMet;
 
   /// No description provided for @homeGreetingAfternoon.
   ///
@@ -6880,23 +6988,11 @@ abstract class AppLocalizations {
   /// **'Eco de ontem'**
   String get homeHeroEcho;
 
-  /// No description provided for @homeHeroExtraLabel.
-  ///
-  /// In pt, this message translates to:
-  /// **'Extra de hoje'**
-  String get homeHeroExtraLabel;
-
   /// No description provided for @homeHeroFrozenLine.
   ///
   /// In pt, this message translates to:
   /// **'O gelo cobriu ontem · sequência preservada'**
   String get homeHeroFrozenLine;
-
-  /// No description provided for @homeHeroGoalToday.
-  ///
-  /// In pt, this message translates to:
-  /// **'{goal, plural, =1{{done} de 1 cena hoje} other{{done} de {goal} cenas hoje}}'**
-  String homeHeroGoalToday(int done, int goal);
 
   /// No description provided for @homeHeroMinutes.
   ///
@@ -6922,11 +7018,23 @@ abstract class AppLocalizations {
   /// **'Cena pronta'**
   String get homeHeroReady;
 
+  /// No description provided for @homeHeroSceneLeft.
+  ///
+  /// In pt, this message translates to:
+  /// **'Falta a cena de hoje'**
+  String get homeHeroSceneLeft;
+
   /// No description provided for @homeHeroSceneOf.
   ///
   /// In pt, this message translates to:
   /// **'Cena {number} de {total}'**
   String homeHeroSceneOf(int number, int total);
+
+  /// No description provided for @homeHeroScenesToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 cena hoje} other{{count} cenas hoje}} · dia garantido'**
+  String homeHeroScenesToday(int count);
 
   /// No description provided for @homeHeroSteps.
   ///
@@ -6939,12 +7047,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Amanhã'**
   String get homeHeroTomorrow;
-
-  /// No description provided for @homeJuntosNews.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{1 novidade} other{{count} novidades}}'**
-  String homeJuntosNews(int count);
 
   /// No description provided for @homeLampsHint.
   ///
@@ -7021,7 +7123,7 @@ abstract class AppLocalizations {
   /// No description provided for @homePathLanterns.
   ///
   /// In pt, this message translates to:
-  /// **'{done} de {total} metas feitas hoje'**
+  /// **'{done} de {total} caminhos feitos hoje'**
   String homePathLanterns(int done, int total);
 
   /// No description provided for @homePathNext.
@@ -7077,12 +7179,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'gelo usado'**
   String get homeStatFreezeUsed;
-
-  /// No description provided for @homeStatGoal.
-  ///
-  /// In pt, this message translates to:
-  /// **'meta'**
-  String get homeStatGoal;
 
   /// No description provided for @homeSupportAgainBody.
   ///
@@ -9753,18 +9849,6 @@ abstract class AppLocalizations {
   /// **'Esta cena ainda está bloqueada.'**
   String get lessonLocked;
 
-  /// No description provided for @lessonPaceGoalMet.
-  ///
-  /// In pt, this message translates to:
-  /// **'Meta cumprida! Amanhã suas cenas voltam a valer 100%.'**
-  String get lessonPaceGoalMet;
-
-  /// No description provided for @lessonPaceReduced.
-  ///
-  /// In pt, this message translates to:
-  /// **'Passou da meta: esta cena valeu {pct}%. Amanhã voltam a valer 100%.'**
-  String lessonPaceReduced(int pct);
-
   /// No description provided for @lessonPassageTitle.
   ///
   /// In pt, this message translates to:
@@ -9789,7 +9873,7 @@ abstract class AppLocalizations {
   /// **'Pergunta {current} de {total}'**
   String lessonQuestionProgress(int current, int total);
 
-  /// Entrada da cena depois da meta do dia: quanto ela paga
+  /// Entrada da 4ª à 6ª cena nova do dia: quanto ela paga
   ///
   /// In pt, this message translates to:
   /// **'Cena extra · até {steps} passos ({pct}%)'**
@@ -9800,6 +9884,24 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Cena refeita · até {steps} passos ({pct}%)'**
   String lessonRateReplay(int steps, int pct);
+
+  /// No description provided for @lessonRateReplayDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cena refeita · as {count} refeitas de hoje já pagaram. Amanhã vale de novo.'**
+  String lessonRateReplayDone(int count);
+
+  /// Entrada da revisão de erros: quanto paga e quantos acertos ainda pagam hoje
+  ///
+  /// In pt, this message translates to:
+  /// **'Revisar erros · +{steps} por acerto · {left} pagos hoje'**
+  String lessonRateReview(int steps, int left);
+
+  /// No description provided for @lessonRateReviewDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Revisar erros · os {count} acertos de hoje já pagaram. Amanhã vale de novo.'**
+  String lessonRateReviewDone(int count);
 
   /// No description provided for @lessonResumeToast.
   ///
@@ -13214,12 +13316,6 @@ abstract class AppLocalizations {
   /// **'E tem Fornalha nova.'**
   String get notifFornalhaTomorrowAlso;
 
-  /// No description provided for @notifGoalLeftBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'{left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para fechar a meta de hoje.'**
-  String notifGoalLeftBody(int left);
-
   /// No description provided for @notifLastCallBody.
   ///
   /// In pt, this message translates to:
@@ -13304,6 +13400,12 @@ abstract class AppLocalizations {
   /// **'Hora da leitura'**
   String get notifReadingPlanTitle;
 
+  /// No description provided for @notifSceneLeftBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Falta a cena de hoje para seguir a sequência.'**
+  String get notifSceneLeftBody;
+
   /// No description provided for @notifSceneWaitingTitle.
   ///
   /// In pt, this message translates to:
@@ -13322,11 +13424,11 @@ abstract class AppLocalizations {
   /// **'O Peregrino'**
   String get notifSignature;
 
-  /// No description provided for @notifTodayGoalTitle.
+  /// No description provided for @notifTodaySceneTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Meta de hoje'**
-  String get notifTodayGoalTitle;
+  /// **'Cena de hoje'**
+  String get notifTodaySceneTitle;
 
   /// No description provided for @notifTrialEndingBody.
   ///
@@ -20450,24 +20552,6 @@ abstract class AppLocalizations {
   /// **'Exportar ou restaurar o progresso'**
   String get settingsManualBackupSubtitle;
 
-  /// No description provided for @settingsPaceIntense.
-  ///
-  /// In pt, this message translates to:
-  /// **'Intenso'**
-  String get settingsPaceIntense;
-
-  /// No description provided for @settingsPaceLight.
-  ///
-  /// In pt, this message translates to:
-  /// **'Leve'**
-  String get settingsPaceLight;
-
-  /// No description provided for @settingsPaceSteady.
-  ///
-  /// In pt, this message translates to:
-  /// **'Firme'**
-  String get settingsPaceSteady;
-
   /// No description provided for @settingsPasteBackupFirst.
   ///
   /// In pt, this message translates to:
@@ -20581,18 +20665,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Restaurar da área de transferência'**
   String get settingsRestoreFromClipboard;
-
-  /// No description provided for @settingsRhythmSubtitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Quantas cenas cabem no seu dia.'**
-  String get settingsRhythmSubtitle;
-
-  /// No description provided for @settingsRhythmTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Ritmo diário'**
-  String get settingsRhythmTitle;
 
   /// No description provided for @settingsSampleVerse.
   ///
@@ -21428,6 +21500,12 @@ abstract class AppLocalizations {
   /// **'Apoiador'**
   String get supporterBadge;
 
+  /// No description provided for @takeawaysReadChapter.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler {chapter} inteiro'**
+  String takeawaysReadChapter(String chapter);
+
   /// No description provided for @takeawaysReviewLabel.
   ///
   /// In pt, this message translates to:
@@ -21449,7 +21527,7 @@ abstract class AppLocalizations {
   /// No description provided for @takeawaysSubtitle.
   ///
   /// In pt, this message translates to:
-  /// **'Cada frase vem de uma pergunta que você respondeu. Toque para abrir o versículo.'**
+  /// **'Toque numa frase para estudar o versículo.'**
   String get takeawaysSubtitle;
 
   /// No description provided for @takeawaysTitle.
@@ -22951,23 +23029,17 @@ abstract class AppLocalizations {
   /// **'Volte para a trilha'**
   String get widgetBackToTrail;
 
-  /// No description provided for @widgetGoalDone.
+  /// No description provided for @widgetDayDone.
   ///
   /// In pt, this message translates to:
-  /// **'Meta concluída'**
-  String get widgetGoalDone;
+  /// **'Dia garantido'**
+  String get widgetDayDone;
 
   /// No description provided for @widgetKeepStreak.
   ///
   /// In pt, this message translates to:
   /// **'Mantenha sua sequência'**
   String get widgetKeepStreak;
-
-  /// No description provided for @widgetProgressScenes.
-  ///
-  /// In pt, this message translates to:
-  /// **'{goal, plural, =1{{done}/1 cena} other{{done}/{goal} cenas}}'**
-  String widgetProgressScenes(int done, int goal);
 
   /// No description provided for @widgetScenesLeftToday.
   ///

@@ -21,6 +21,23 @@ void main() {
     expect(BibleService.instance.readerTranslationId, isNot('tb'));
   });
 
+  test('Jó opens Job, not Josué (exact name beats prefix)', () async {
+    for (final id in ['jfaal', 'tb', 'bsb', 'bes']) {
+      final bible = BibleService.instance;
+      Future<int?> book(String ref) async =>
+          (await bible.resolve(ref, translationId: id))?.bookIndex;
+      expect(await book('Jó 1'), 17, reason: '$id Jó');
+      expect(await book('jó 38:4'), 17, reason: '$id jó');
+      expect(await book('Jo 3:16'), 42, reason: '$id Jo = João');
+      expect(await book('João 3:16'), 42, reason: '$id João');
+      expect(await book('Josué 1'), 5, reason: '$id Josué');
+      expect(await book('Joel 2'), 28, reason: '$id Joel');
+      expect(await book('Jonas 1'), 31, reason: '$id Jonas');
+      expect(await book('Judas 1'), 64, reason: '$id Judas');
+      expect(await book('Juízes 1'), 6, reason: '$id Juízes');
+    }
+  });
+
   group('EN/ES', () {
     tearDown(() => L10n.setLocale(const Locale('pt')));
 

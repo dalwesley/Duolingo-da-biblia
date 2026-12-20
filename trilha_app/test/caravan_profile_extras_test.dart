@@ -11,7 +11,9 @@ void main() {
     'weekAnswerCorrect': {'2026-11-23.semente': 4},
     'weekAnswerTotal': {'2026-11-23.semente': 5},
     'bibleBookmarks': ['gn:1:1', 'jo:3:16'],
-    'bibleNotes': {'gn:1:1': {'text': 'privado'}},
+    'bibleNotes': {
+      'gn:1:1': {'text': 'privado'},
+    },
   };
 
   test('study and word stay out of the public doc by default', () {

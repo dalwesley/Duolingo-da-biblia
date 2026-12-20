@@ -62,7 +62,12 @@ void main() {
     expect(AdventPrizeConfig.dayForScene(c, 'c', dec1), isNull);
     expect(AdventPrizeConfig.dayForScene(c, 'z', dec1), isNull);
     expect(
-      AdventPrizeConfig.dayForScene(c, 'a', DateTime(2026, 11, 29), proven: {1}),
+      AdventPrizeConfig.dayForScene(
+        c,
+        'a',
+        DateTime(2026, 11, 29),
+        proven: {1},
+      ),
       1,
     );
   });

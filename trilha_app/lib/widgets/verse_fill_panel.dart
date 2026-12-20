@@ -355,6 +355,7 @@ class _VerseFillPanelState extends State<VerseFillPanel>
                         onClear: _clearSlot,
                         clearRecognizer: _clearRecognizer,
                         cleanWord: _cleanWord,
+                        onDark: Appearance.of(context).onDark,
                       ),
                     ),
                   ),
@@ -511,6 +512,7 @@ class _VerseStage extends StatelessWidget {
   final ValueChanged<int> onClear;
   final TapGestureRecognizer Function(int index) clearRecognizer;
   final String Function(String) cleanWord;
+  final bool onDark;
 
   const _VerseStage({
     required this.words,
@@ -525,6 +527,7 @@ class _VerseStage extends StatelessWidget {
     required this.onClear,
     required this.clearRecognizer,
     required this.cleanWord,
+    this.onDark = true,
   });
 
   InlineSpan _spanFor(int i, TextStyle verseStyle) {
@@ -541,10 +544,32 @@ class _VerseStage extends StatelessWidget {
     final wrong = revealed && filled && !correct;
 
     // Palavra preenchida no mesmo recorte tipográfico; ouro marca a lacuna
-    // (seleção/chrome ≈ texto do verso e some).
+    // (seleção/chrome ≈ texto do verso e some). No claro, ouro como texto
+    // some no marfim: vira marca-texto de ouro com a tinta do verso.
     if (filled && !wrong) {
       final lead = _VerseFillPanelState._leadingPunct(token);
       final trail = _VerseFillPanelState._trailingPunct(token);
+      if (!onDark) {
+        return TextSpan(
+          children: [
+            if (lead.isNotEmpty) TextSpan(text: lead),
+            WidgetSpan(
+              alignment: PlaceholderAlignment.baseline,
+              baseline: TextBaseline.alphabetic,
+              child: GestureDetector(
+                onTap: revealed ? null : () => onClear(i),
+                behavior: HitTestBehavior.opaque,
+                child: _FilledMark(
+                  text: value,
+                  correct: correct,
+                  verseStyle: verseStyle,
+                ),
+              ),
+            ),
+            if (trail.isNotEmpty) TextSpan(text: trail),
+          ],
+        );
+      }
       return TextSpan(
         children: [
           if (lead.isNotEmpty) TextSpan(text: lead),
@@ -785,22 +810,38 @@ class _BlankSlot extends StatelessWidget {
                 .copyWith(color: AppRoles.error, height: 1.2)
                 .copyWith(decoration: TextDecoration.lineThrough),
           ),
-          Text(
-            expected,
-            style: AppTypography.verse(
-              size: fontSize * 0.85,
-              weight: FontWeight.w600,
-              height: 1.15,
-              color: AppRoles.action,
+          if (Appearance.of(context).onDark)
+            Text(
+              expected,
+              style: AppTypography.verse(
+                size: fontSize * 0.85,
+                weight: FontWeight.w600,
+                height: 1.15,
+                color: AppRoles.action,
+              ),
+            )
+          else
+            _FilledMark(
+              text: expected,
+              correct: true,
+              verseStyle: verseStyle.copyWith(
+                fontSize: fontSize * 0.85,
+                height: 1.15,
+              ),
             ),
-          ),
         ],
       );
     } else {
       slot = GestureDetector(
         onTap: revealed ? null : onTap,
         // Ouro na lacuna — seleção clara some no texto do verso.
-        child: Text(value!, style: verseStyle.copyWith(color: AppRoles.action)),
+        child: Appearance.of(context).onDark
+            ? Text(value!, style: verseStyle.copyWith(color: AppRoles.action))
+            : _FilledMark(
+                text: value!,
+                correct: correct,
+                verseStyle: verseStyle,
+              ),
       );
     }
 
@@ -813,6 +854,51 @@ class _BlankSlot extends StatelessWidget {
         return Opacity(opacity: 0.75 + t * 0.25, child: child);
       },
       child: slot,
+    );
+  }
+}
+
+/// Palavra posta na lacuna, no tema claro: ouro como texto mal lê no
+/// marfim, então a tinta fica a do verso (negrito) e o ouro vira marca —
+/// marca-texto enquanto escolhida, pílula cheia no acerto.
+class _FilledMark extends StatelessWidget {
+  final String text;
+  final bool correct;
+  final TextStyle verseStyle;
+
+  const _FilledMark({
+    required this.text,
+    required this.correct,
+    required this.verseStyle,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final size = verseStyle.fontSize ?? 22;
+    return AnimatedContainer(
+      duration: AppMotion.quick,
+      curve: AppMotion.enter,
+      padding: EdgeInsets.symmetric(horizontal: size * 0.22),
+      decoration: BoxDecoration(
+        color: correct
+            ? AppRoles.action
+            : AppRoles.action.withValues(alpha: 0.30),
+        borderRadius: BorderRadius.circular(size * 0.3),
+        border: Border(
+          bottom: BorderSide(
+            color: correct ? Colors.transparent : AppColors.accentDark,
+            width: 2,
+          ),
+        ),
+      ),
+      child: Text(
+        text,
+        style: verseStyle.copyWith(
+          color: correct ? AppRoles.onAction : Appearance.of(context).text,
+          fontWeight: FontWeight.w800,
+          height: 1.2,
+        ),
+      ),
     );
   }
 }

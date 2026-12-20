@@ -41,15 +41,8 @@ class _ComebackSheet extends StatelessWidget {
             eyebrowColor: AppRoles.streak.withValues(alpha: 0.85),
             title: l10n.comebackTitle,
             subtitle: days >= 2
-                ? l10n.comebackSubtitleGap(
-                    name,
-                    days,
-                    ProgressService.comebackBonusSteps,
-                  )
-                : l10n.comebackSubtitle(
-                    name,
-                    ProgressService.comebackBonusSteps,
-                  ),
+                ? l10n.comebackSubtitleGap(name, days)
+                : l10n.comebackSubtitle(name),
             center: true,
           ),
           const SizedBox(height: 20),

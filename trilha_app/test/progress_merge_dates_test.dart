@@ -238,15 +238,23 @@ void main() {
   group('Caravana e conta', () {
     test('sair da trilha e refazer não paga o ranking de novo', () async {
       final p = ProgressService();
+      // Prêmio de constância (10) só entra no ranking de 2027-01-01.
+      final prize =
+          ProgressService.dayRulesFrom.compareTo(
+                DateTime.now().toIso8601String().substring(0, 10),
+              ) <=
+              0
+          ? 10
+          : 0;
       await p.completeMission('cena-1', 50, mode: 'semente');
-      expect(p.currentMonthSteps, 50);
+      expect(p.currentMonthSteps, 50 + prize);
       expect(p.currentWeekScenes, 1);
 
       await p.leaveTrail(trailSlug: 'genesis-1-11', missionSlugs: ['cena-1']);
       expect(p.rankedScenes, contains('cena-1@semente'));
 
       await p.completeMission('cena-1', 50, mode: 'semente');
-      expect(p.currentMonthSteps, 50);
+      expect(p.currentMonthSteps, 50 + prize);
       expect(p.currentWeekScenes, 1);
       expect(p.completedMissions, contains('cena-1'));
     });

@@ -91,6 +91,9 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
   /// Sobe a cada ida da Home ao grupo: a aba Juntos abre em Grupos.
   int _gruposVisit = 0;
 
+  /// Sobe a cada ida da Home à dupla: a aba Juntos abre em Companhia.
+  int _companionVisit = 0;
+
   /// Sobe a cada ida da Home aos planos: a aba Bíblia abre em Leitura.
   int _planosVisit = 0;
 
@@ -956,6 +959,10 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
                         _gruposVisit++;
                         _index = 3;
                       }),
+                      onOpenCompanion: () => setState(() {
+                        _companionVisit++;
+                        _index = 3;
+                      }),
                       onOpenPlans: () => setState(() {
                         _planosVisit++;
                         _index = 2;
@@ -994,6 +1001,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
                   caravanaVisit: _caravanaVisit,
                   desafioVisit: _desafioVisit,
                   gruposVisit: _gruposVisit,
+                  companionVisit: _companionVisit,
                   onOpenOwnProfile: _openProfile,
                   onOpenMission: _openMission,
                   onGoToday: () => setState(() => _index = 0),

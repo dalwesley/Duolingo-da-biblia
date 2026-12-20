@@ -738,6 +738,54 @@
   },
   "caravanAnanStart": "A etapa começou! Cada cena sua acende um pedaço do caminho.",
   "caravanArrival": "Chegada",
+  "caravanBoardBibleHidden": "Leitura reservada",
+  "caravanBoardChallenge": "Desafio",
+  "caravanBoardChallengeCta": "Desafiar alguém",
+  "caravanBoardChallenges": "{count, plural, =1{1 desafio} other{{count} desafios}}",
+  "@caravanBoardChallenges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "caravanBoardChapters": "{count, plural, =1{1 capítulo} other{{count} capítulos}}",
+  "@caravanBoardChapters": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "caravanBoardCompanion": "Companhia",
+  "caravanBoardCompanionCta": "Chamar para a Companhia",
+  "caravanBoardDays": "Dias",
+  "caravanBoardEmpty": "Ninguém entrou neste placar ainda. O mês está aberto.",
+  "caravanBoardEmptyChallenge": "Ninguém concluiu um Desafio ainda este mês. Chame alguém.",
+  "caravanBoardEmptyCompanion": "Nenhuma dupla caminhou junta ainda este mês. Chame alguém para a Companhia.",
+  "caravanBoardEmptyReading": "Ninguém leu um capítulo ainda este mês.",
+  "caravanBoardError": "Não deu para carregar este placar.",
+  "caravanBoardPrizePodium": "No fechamento do mês, os 3 primeiros de cada modo sobem ao pódio.",
+  "caravanBoardPrizeTitle": "No fechamento do mês, quem estiver na frente leva o título {title}.",
+  "@caravanBoardPrizeTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "caravanBoardReading": "Leitura",
+  "caravanBoardReadingCta": "Abrir a Bíblia",
+  "caravanBoardSteps": "Passos",
+  "caravanBoardTogether": "{count, plural, =1{1 dia juntos} other{{count} dias juntos}}",
+  "@caravanBoardTogether": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "caravanBoardYouOut": "Você ainda não está neste placar.",
   "caravanClaimedAnan": "Até aqui nos ajudou o Senhor.",
   "caravanGoalClaim": "Revelar o postal",
   "caravanGoalCount": "{done} de {goal} cenas · {mine, plural, =0{nenhuma sua ainda} =1{1 é sua} other{{mine} são suas}}",
@@ -913,26 +961,14 @@
   "categoryTemasBiblicosTitle": "Temas bíblicos",
   "celebrationBackHome": "Voltar ao início",
   "celebrationBackToMap": "Voltar ao mapa",
-  "celebrationCommitmentBeyond": "Além do compromisso de {goal} dias.",
-  "@celebrationCommitmentBeyond": {
+  "celebrationConstancy": "Dia garantido · {days, plural, =1{1º dia com cena no mês} other{{days} dias seguidos no mês}} · +{steps} passos",
+  "@celebrationConstancy": {
+    "description": "Festa da primeira cena nova do dia: prêmio de constância",
     "placeholders": {
-      "goal": {
+      "days": {
         "type": "int"
-      }
-    }
-  },
-  "celebrationCommitmentDone": "Compromisso de {goal} dias cumprido!",
-  "@celebrationCommitmentDone": {
-    "placeholders": {
-      "goal": {
-        "type": "int"
-      }
-    }
-  },
-  "celebrationCommitmentLeft": "{count, plural, =1{Falta 1 dia para o seu compromisso.} other{Faltam {count} dias para o seu compromisso.}}",
-  "@celebrationCommitmentLeft": {
-    "placeholders": {
-      "count": {
+      },
+      "steps": {
         "type": "int"
       }
     }
@@ -996,6 +1032,19 @@
       }
     }
   },
+  "celebrationOtherPaths": "Outros caminhos",
+  "@celebrationOtherPaths": {
+    "description": "Festa da cena depois do ritmo: volta à Home, que puxa Fornalha, Desafio..."
+  },
+  "celebrationRhythmLine": "{count, plural, =1{1 cena hoje} other{{count} cenas hoje}}. Que tal mudar de caminho?",
+  "@celebrationRhythmLine": {
+    "description": "Festa da cena, ao chegar ao ritmo do dia (2–3 cenas)",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "celebrationSceneDoneIn": "Cena concluída em {mode}",
   "@celebrationSceneDoneIn": {
     "placeholders": {
@@ -1018,37 +1067,32 @@
     }
   },
   "celebrationStatAccuracy": "Acertos",
-  "celebrationStatDay": "Dia",
-  "@celebrationStatDay": {
-    "description": "Rótulo sob o número 1 da sequência"
-  },
-  "celebrationStatDays": "Dias",
-  "@celebrationStatDays": {
-    "description": "Rótulo sob o número de dias da sequência (≠ 1)"
-  },
   "celebrationStatSteps": "Passos",
-  "celebrationStatStepsPace": "Pós-meta · {pct}%",
-  "@celebrationStatStepsPace": {
-    "description": "Rótulo do card de passos quando a cena passou da meta do dia",
-    "placeholders": {
-      "pct": {
-        "type": "int"
-      }
-    }
-  },
   "celebrationStatStepsReplay": "Refeita · 35%",
   "@celebrationStatStepsReplay": {
     "description": "Rótulo do card de passos quando a cena foi refeita (paga 35%)"
   },
-  "celebrationStreakPlusDay": "{count, plural, =1{+1 dia · sequência de 1 dia} other{+1 dia · sequência de {count} dias}}",
-  "@celebrationStreakPlusDay": {
+  "celebrationStatStepsReplayDone": "Refeitas de hoje já pagaram",
+  "@celebrationStatStepsReplayDone": {
+    "description": "Rótulo do card de passos: a refeita passou das 3 pagas no dia"
+  },
+  "celebrationStatStepsReview": "Revisar erros",
+  "@celebrationStatStepsReview": {
+    "description": "Rótulo do card de passos depois de revisar erros"
+  },
+  "celebrationStatStreak": "Sequência",
+  "@celebrationStatStreak": {
+    "description": "Rótulo sob o número de dias do card de sequência"
+  },
+  "celebrationStatStreakValue": "{days, plural, =1{1 dia} other{{days} dias}}",
+  "@celebrationStatStreakValue": {
+    "description": "Número do card de sequência na festa da cena, com a palavra dia",
     "placeholders": {
-      "count": {
+      "days": {
         "type": "int"
       }
     }
   },
-  "celebrationStreakStarted": "Sua sequência começou hoje.",
   "celebrationTomorrowKicker": "Amanhã",
   "challengeSoonBody": "Estamos preparando o desafio: você chama alguém e os dois fazem a mesma cena até domingo. Aguarde: quando abrir, você fica sabendo aqui.",
   "challengeSoonItemCall": "Chame alguém da Caravana",
@@ -1086,27 +1130,21 @@
   "chestVozMessage": "Sua sequência já fala mais alto que qualquer palavra.",
   "chestVozTitle": "Voz da caravana",
   "comebackEyebrow": "O peregrino",
-  "comebackSubtitle": "{name}, a trilha espera você. Uma cena retoma a sequência e rende +{bonus} passos de boas-vindas.",
+  "comebackSubtitle": "{name}, a trilha espera você. Uma cena retoma a sequência.",
   "@comebackSubtitle": {
     "placeholders": {
       "name": {
         "type": "String"
-      },
-      "bonus": {
-        "type": "int"
       }
     }
   },
-  "comebackSubtitleGap": "{count, plural, =1{{name}, faz 1 dia sem uma cena. Uma só basta — e você ganha +{bonus} passos de boas-vindas.} other{{name}, faz {count} dias sem uma cena. Uma só basta — e você ganha +{bonus} passos de boas-vindas.}}",
+  "comebackSubtitleGap": "{count, plural, =1{{name}, faz 1 dia sem uma cena. Uma só basta para retomar o caminho.} other{{name}, faz {count} dias sem uma cena. Uma só basta para retomar o caminho.}}",
   "@comebackSubtitleGap": {
     "placeholders": {
       "name": {
         "type": "String"
       },
       "count": {
-        "type": "int"
-      },
-      "bonus": {
         "type": "int"
       }
     }
@@ -3104,6 +3142,10 @@
   "@homeAddName": {
     "description": "Home greeting: shown instead of a placeholder name; opens the name sheet."
   },
+  "homeAlsoToday": "Também para hoje",
+  "@homeAlsoToday": {
+    "description": "Home: segunda lista, o cuidado do dia (leitura, baú, revisões)"
+  },
   "homeBibleOfflineSubtitle": "Leia sem internet",
   "homeCarouselPosition": "{index} de {total}",
   "@homeCarouselPosition": {
@@ -3119,23 +3161,28 @@
   "homeCatalogDownloading": "Baixando…",
   "homeCatalogEmptyBody": "As cenas baixam na primeira abertura. Se a conexão falhar, toque para tentar de novo.",
   "homeCatalogEmptyTitle": "As cenas ainda não chegaram",
-  "homeDayClosedChip": "Hoje feito",
-  "homeDayClosedCta": "Seguir caminhando",
+  "homeCompanionSteps": "+{steps} passos se os dois caminharem hoje",
+  "@homeCompanionSteps": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "homeCompanionWith": "Você e {name}",
+  "@homeCompanionWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "homeDefaultName": "Peregrino",
   "@homeDefaultName": {
     "description": "Fallback name when the user has no name."
   },
   "homeFreezeSheetBody": "Você perdeu um dia, mas a sequência continua. O gelo salva uma falta por semana — caminhe hoje para seguir.",
   "homeFreezeSheetTitle": "O gelo cobriu ontem",
-  "homeGoalLeft": "{count, plural, =1{Falta 1 cena para a meta de hoje} other{Faltam {count} cenas para a meta de hoje}}",
-  "@homeGoalLeft": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "homeGoalMet": "Meta do dia cumprida",
   "homeGreetingAfternoon": "Boa tarde",
   "homeGreetingEvening": "Boa noite",
   "homeGreetingMorning": "Bom dia",
@@ -3153,23 +3200,12 @@
   "homeGroupWeek": "Nesta semana",
   "homeGroupYours": "Seu grupo",
   "homeHeroEcho": "Eco de ontem",
-  "homeHeroExtraLabel": "Extra de hoje",
   "homeHeroFrozenLine": "O gelo cobriu ontem · sequência preservada",
-  "homeHeroGoalToday": "{goal, plural, =1{{done} de 1 cena hoje} other{{done} de {goal} cenas hoje}}",
-  "@homeHeroGoalToday": {
-    "placeholders": {
-      "done": {
-        "type": "int"
-      },
-      "goal": {
-        "type": "int"
-      }
-    }
-  },
   "homeHeroMinutes": "~3 min",
   "homeHeroPlusLine": "Esta trilha segue no Peregrino+",
   "homeHeroProtect": "Protege a sequência · ~3 min",
   "homeHeroReady": "Cena pronta",
+  "homeHeroSceneLeft": "Falta a cena de hoje",
   "homeHeroSceneOf": "Cena {number} de {total}",
   "@homeHeroSceneOf": {
     "placeholders": {
@@ -3177,6 +3213,14 @@
         "type": "int"
       },
       "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeHeroScenesToday": "{count, plural, =1{1 cena hoje} other{{count} cenas hoje}} · dia garantido",
+  "@homeHeroScenesToday": {
+    "placeholders": {
+      "count": {
         "type": "int"
       }
     }
@@ -3190,14 +3234,6 @@
     }
   },
   "homeHeroTomorrow": "Amanhã",
-  "homeJuntosNews": "{count, plural, =1{1 novidade} other{{count} novidades}}",
-  "@homeJuntosNews": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "homeLampsHint": "Erro apaga uma · zerar encerra",
   "homeLampsSemantics": "{current} de {max} lâmpadas. Cada erro apaga uma.",
   "@homeLampsSemantics": {
@@ -3241,7 +3277,7 @@
     }
   },
   "homePathAllDone": "Tudo feito por hoje",
-  "homePathLanterns": "{done} de {total} metas feitas hoje",
+  "homePathLanterns": "{done} de {total} caminhos feitos hoje",
   "@homePathLanterns": {
     "placeholders": {
       "done": {
@@ -3268,7 +3304,6 @@
   "homeStatAtRisk": "em risco",
   "homeStatFreeze": "gelo",
   "homeStatFreezeUsed": "gelo usado",
-  "homeStatGoal": "meta",
   "homeSupportAgainBody": "Seu selo continua. Um novo apoio ajuda a manter o Stway grátis.",
   "homeSupportAgainCta": "Apoiar de novo",
   "homeSupportAgainTitle": "Volte a apoiar",
@@ -4493,15 +4528,6 @@
   "lessonListenStop": "Parar",
   "lessonLoadError": "Não foi possível carregar as perguntas desta cena. Tente de novo.",
   "lessonLocked": "Esta cena ainda está bloqueada.",
-  "lessonPaceGoalMet": "Meta cumprida! Amanhã suas cenas voltam a valer 100%.",
-  "lessonPaceReduced": "Passou da meta: esta cena valeu {pct}%. Amanhã voltam a valer 100%.",
-  "@lessonPaceReduced": {
-    "placeholders": {
-      "pct": {
-        "type": "int"
-      }
-    }
-  },
   "lessonPassageTitle": "Texto da cena",
   "lessonPlusGrantedBy": "{name} liberou esta cena do Peregrino+ para você.",
   "@lessonPlusGrantedBy": {
@@ -4525,7 +4551,7 @@
   },
   "lessonRateExtra": "Cena extra · até {steps} passos ({pct}%)",
   "@lessonRateExtra": {
-    "description": "Entrada da cena depois da meta do dia: quanto ela paga",
+    "description": "Entrada da 4ª à 6ª cena nova do dia: quanto ela paga",
     "placeholders": {
       "steps": {
         "type": "int"
@@ -4543,6 +4569,34 @@
         "type": "int"
       },
       "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonRateReplayDone": "Cena refeita · as {count} refeitas de hoje já pagaram. Amanhã vale de novo.",
+  "@lessonRateReplayDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonRateReview": "Revisar erros · +{steps} por acerto · {left} pagos hoje",
+  "@lessonRateReview": {
+    "description": "Entrada da revisão de erros: quanto paga e quantos acertos ainda pagam hoje",
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonRateReviewDone": "Revisar erros · os {count} acertos de hoje já pagaram. Amanhã vale de novo.",
+  "@lessonRateReviewDone": {
+    "placeholders": {
+      "count": {
         "type": "int"
       }
     }
@@ -6009,14 +6063,6 @@
   "notifFornalhaBody": "As mesmas perguntas para todo mundo. Cada dia aceso sobe seu multiplicador.",
   "notifFornalhaTitle": "A Fornalha de hoje está acesa",
   "notifFornalhaTomorrowAlso": "E tem Fornalha nova.",
-  "notifGoalLeftBody": "{left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para fechar a meta de hoje.",
-  "@notifGoalLeftBody": {
-    "placeholders": {
-      "left": {
-        "type": "int"
-      }
-    }
-  },
   "notifLastCallBody": "Paramos os lembretes de cena até você voltar. A próxima cena fica no mesmo lugar.",
   "notifLastCallTitle": "O caminho fica aqui",
   "notifMedalNearTitle": "Uma medalha está perto",
@@ -6086,6 +6132,7 @@
     }
   },
   "notifReadingPlanTitle": "Hora da leitura",
+  "notifSceneLeftBody": "Falta a cena de hoje para seguir a sequência.",
   "notifSceneWaitingTitle": "Sua cena te espera",
   "notifSceneWaitsBody": "{name}, {title} espera.",
   "@notifSceneWaitsBody": {
@@ -6099,7 +6146,7 @@
     }
   },
   "notifSignature": "O Peregrino",
-  "notifTodayGoalTitle": "Meta de hoje",
+  "notifTodaySceneTitle": "Cena de hoje",
   "notifTrialEndingBody": "Gerencie sua assinatura Peregrino+ nas configurações se não quiser continuar.",
   "notifTrialEndingTitle": "Seu teste grátis termina amanhã",
   "notifWalkStartsBody": "Dia 1 de {total}: hoje a estação abre para todo mundo.",
@@ -9711,9 +9758,6 @@
   "settingsManifestoSubtitle": "No que cremos e o dízimo do Stway",
   "settingsManualBackup": "Backup manual",
   "settingsManualBackupSubtitle": "Exportar ou restaurar o progresso",
-  "settingsPaceIntense": "Intenso",
-  "settingsPaceLight": "Leve",
-  "settingsPaceSteady": "Firme",
   "settingsPasteBackupFirst": "Cole o backup na área de transferência primeiro.",
   "settingsPlusFreeBadge": "Grátis",
   "settingsPlusLaunchFree": "Grátis no lançamento até {date}",
@@ -9747,8 +9791,6 @@
   "settingsReportProblem": "Relatar um problema",
   "settingsReportProblemSubtitle": "Algo não funcionou? Conte para nós",
   "settingsRestoreFromClipboard": "Restaurar da área de transferência",
-  "settingsRhythmSubtitle": "Quantas cenas cabem no seu dia.",
-  "settingsRhythmTitle": "Ritmo diário",
   "settingsSampleVerse": "No princípio, criou Deus os céus e a terra.",
   "settingsSaveName": "Salvar nome",
   "settingsSavedInCloud": "Salvo na nuvem · {date}",
@@ -10066,6 +10108,14 @@
   "supportThanksTitle": "Obrigado!",
   "supportTitle": "Apoiar o Stway",
   "supporterBadge": "Apoiador",
+  "takeawaysReadChapter": "Ler {chapter} inteiro",
+  "@takeawaysReadChapter": {
+    "placeholders": {
+      "chapter": {
+        "type": "String"
+      }
+    }
+  },
   "takeawaysReviewLabel": "Para rever",
   "takeawaysRow": "{count, plural, =1{Você encontrou 1 coisa no texto} other{Você encontrou {count} coisas no texto}}",
   "@takeawaysRow": {
@@ -10076,7 +10126,7 @@
     }
   },
   "takeawaysRowReviewOnly": "Veja o que rever no texto",
-  "takeawaysSubtitle": "Cada frase vem de uma pergunta que você respondeu. Toque para abrir o versículo.",
+  "takeawaysSubtitle": "Toque numa frase para estudar o versículo.",
   "takeawaysTitle": "O que você viu no texto",
   "todayPostcardSlideHint": "Seu postal",
   "@todayPostcardSlideHint": {
@@ -10862,19 +10912,8 @@
   "whatsNewEyebrow": "Novidades",
   "whatsNewTitle": "Olhe o que chegou no caminho",
   "widgetBackToTrail": "Volte para a trilha",
-  "widgetGoalDone": "Meta concluída",
+  "widgetDayDone": "Dia garantido",
   "widgetKeepStreak": "Mantenha sua sequência",
-  "widgetProgressScenes": "{goal, plural, =1{{done}/1 cena} other{{done}/{goal} cenas}}",
-  "@widgetProgressScenes": {
-    "placeholders": {
-      "done": {
-        "type": "int"
-      },
-      "goal": {
-        "type": "int"
-      }
-    }
-  },
   "widgetScenesLeftToday": "{count, plural, =1{Falta 1 cena hoje} other{Faltam {count} cenas hoje}}",
   "@widgetScenesLeftToday": {
     "placeholders": {
