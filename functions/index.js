@@ -1190,13 +1190,14 @@ exports.onUserNameLock = functions.firestore
   });
 
 /** Suspensão vencida: reativa o login (de hora em hora). */
-exports.liftSuspensions = functions.pubsub
-  .schedule('every 60 minutes')
+exports.liftSuspensions = functions
+  .runWith({ secrets: [revenueCatSecretKey] })
+  .pubsub.schedule('every 60 minutes')
   .onRun(async () => {
     const lifted = await moderation.liftExpired({ db: getFirestore(), auth: getAuth(), logger });
     if (lifted) logger.info('moderação: suspensões encerradas', { lifted });
     // Plus dado no painel que venceu sai do doc (selo, passe, aceno).
-    await moderation.expireManualPlus({ db: getFirestore(), logger });
+    await moderation.expireManualPlus({ db: getFirestore(), logger, revenueCat: referralRc() });
   });
 
 // ---- Etapa do mês da Caravana (ver caravan.js) ----------------------------
@@ -1232,6 +1233,13 @@ exports.onProgressScenes = functions.firestore
       );
     } catch (err) {
       logger.error('placar da Caravana (dupla/leitura) falhou', { uid, err });
+    }
+    // Desafio só conta com a cena no registro: a cena pode subir depois do
+    // `DoneAt` do desafio.
+    try {
+      await caravanBoards.recountChallenges(db, uid, months, FieldValue);
+    } catch (err) {
+      logger.error('placar da Caravana (desafio) falhou', { uid, err });
     }
   });
 

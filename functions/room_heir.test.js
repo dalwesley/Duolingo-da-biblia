@@ -123,6 +123,16 @@ test('handOffRoom: heir becomes owner; empty room closes; not owner does nothing
   assert.equal(await H.handOffRoom(db, db.doc('rooms/NOPE'), 'o'), 'noop');
 });
 
+test('handOffRoom: a closed room still gets a new leader (stays closed)', async () => {
+  const db = fakeDb({
+    'rooms/C1': { ownerId: 'o', ownerName: 'Ola', closedAt: ts(1) },
+    'rooms/C1/members/a': { name: 'Ana', lastWalkDate: '2026-12-01' },
+  });
+  assert.equal(await H.handOffRoom(db, db.doc('rooms/C1'), 'o'), 'handed');
+  assert.equal(db.docs.get('rooms/C1').ownerId, 'a');
+  assert.ok('closedAt' in db.docs.get('rooms/C1'));
+});
+
 test('leaveRooms (account deletion): hands off by heir order, deletes empty room', async () => {
   const db = fakeDb({
     'rooms/R1': { ownerId: 'o', ownerName: 'Ola' },

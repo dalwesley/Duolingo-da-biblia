@@ -22,6 +22,9 @@ function fakeDb(seed = {}) {
     async update(data) {
       docs.set(path, { ...(docs.get(path) || {}), ...data });
     },
+    async delete() {
+      docs.delete(path);
+    },
     collection: (name) => col(`${path}/${name}`),
   });
   const col = (path) => ({
@@ -40,7 +43,10 @@ function fakeDb(seed = {}) {
         .map(([k, v]) => ({ id: k.split('/').pop(), data: () => v }));
       return { docs: ds, size: ds.length, empty: ds.length === 0 };
     },
-    where: () => ({ async get() { return { docs: [], size: 0 }; } }),
+    where: () => {
+      const q = { async get() { return { docs: [], size: 0, empty: true }; }, limit: () => q };
+      return q;
+    },
   });
   return {
     docs,
@@ -187,10 +193,35 @@ test('Plus manual: promocional no RevenueCat, espelho no doc e histórico', asyn
   assert.equal(db.docs.get('users/adm').plusActive, true);
   assert.equal(db.docs.get('users/adm').plusExpiresAt, '2027-01-01T00:00:00.000Z');
 
+  assert.equal(db.docs.get('manualPlusGrants/adm').untilMs, Date.UTC(2027, 0, 1));
+
   await M.moderate(d, admin, { uid: 'adm', action: 'plusOff', reason: 'fim do teste' });
   assert.deepEqual(calls[1], ['revoke', 'adm']);
   assert.equal(db.docs.get('users/adm').plusActive, false);
+  assert.equal(db.docs.has('manualPlusGrants/adm'), false);
   assert.deepEqual(db.log.map((l) => l.action), ['plusOn', 'plusOff']);
+});
+
+test('Plus manual desligado: assinatura da loja e mês de indicação continuam', async () => {
+  const until = Date.now() + 10 * 86_400_000;
+  const db = fakeDb({ ...seed, 'referralRewards/u1': { promoUntilMs: until } });
+  const calls = [];
+  const revenueCat = {
+    async grantDays() { return Date.now() + 30 * 86_400_000; },
+    async grantUntil(uid, end) { calls.push(['until', uid, end]); },
+    async revokePromotional(uid) { calls.push(['revoke', uid]); },
+    async plusInfo() {
+      return { active: true, expiresAt: '2027-02-01T00:00:00.000Z', productId: 'plus_annual', willRenew: true };
+    },
+  };
+  const d = { ...deps(db, fakeAuth()), revenueCat };
+  await M.moderate(d, admin, { uid: 'u1', action: 'plusOn', days: 30, reason: 'cortesia' });
+  await M.moderate(d, admin, { uid: 'u1', action: 'plusOff', reason: 'fim da cortesia' });
+  assert.deepEqual(calls, [['revoke', 'u1'], ['until', 'u1', until]]);
+  const user = db.docs.get('users/u1');
+  assert.equal(user.plusActive, true);
+  assert.equal(user.plusProductId, 'plus_annual');
+  assert.notEqual(user.plusManual, true);
 });
 
 test('Plus manual sem chave do RevenueCat ainda grava o espelho e avisa', async () => {
@@ -235,6 +266,7 @@ test('Plus manual vencido sai do doc; o que ainda vale fica', async () => {
             }),
           }
         : { async add(x) { log.push(x); } },
+    doc: () => ({ async delete() {} }),
   };
   const n = await M.expireManualPlus({ db, logger });
   assert.equal(n, 1);

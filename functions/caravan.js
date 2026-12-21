@@ -83,6 +83,15 @@ const MAX_TOTAL = 10;
  */
 const LATE_DAYS = 2;
 
+/**
+ * Teto do dia para cenas sem registro (`missionCompletedOn`, que o app
+ * escreve sem o servidor conferir): o máximo real em nov/2026 foi ~12.
+ */
+const LEGACY_DAY_CAP = 15;
+
+/** Forma de um slug de cena (ou dia de Caminhada "advento-2026:d02"). */
+const SLUG_RE = /^[a-z0-9][a-z0-9_-]{0,80}(:d\d{2})?$/;
+
 /** Dias máximos de um Advento (do 1º domingo à véspera de Natal). */
 const MAX_ADVENT_DAYS = 28;
 
@@ -137,10 +146,16 @@ function legacyCompleted(record, completedOn, month) {
   const known = recordedSlugs(record);
   const since = recordSince(record);
   const out = [];
-  for (const [slug, day] of Object.entries(completedOn || {})) {
+  const perDay = {};
+  // Ordem fixa: o teto do dia corta sempre as mesmas.
+  const entries = Object.entries(completedOn || {}).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
+  for (const [slug, day] of entries) {
     if (known.has(slug)) continue;
     if (typeof day !== 'string' || !DAY_RE.test(day) || !day.startsWith(month)) continue;
     if (since != null && day >= since) continue;
+    if (!SLUG_RE.test(slug)) continue;
+    if ((perDay[day] || 0) >= LEGACY_DAY_CAP) continue;
+    perDay[day] = (perDay[day] || 0) + 1;
     out.push([slug, day]);
   }
   return out;
@@ -639,6 +654,7 @@ module.exports = {
   writeMonthRow,
   sceneDayList,
   legacyCompleted,
+  LEGACY_DAY_CAP,
   stepsFromTrails,
   loadIndex,
   resetIndexCache,

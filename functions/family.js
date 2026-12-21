@@ -237,31 +237,40 @@ async function mirrorPlus(db, rc, uid, logger) {
   }
 }
 
+/** Plus manual dado no painel (cortesia, Igreja piloto): fim em ms. */
+const MANUAL_GRANTS = 'manualPlusGrants';
+
 /**
- * Depois de revogar: devolve os promocionais que não eram desta família
- * (mês de indicação ainda correndo, Plus de pastor).
+ * Depois de revogar: o RevenueCat tira todos os promocionais de uma vez.
+ * Devolve os que continuam valendo e não são o que está saindo ([skip]:
+ * 'referral' | 'pastor' | 'manual' | 'family'): mês de indicação ainda
+ * correndo, Plus de pastor, Plus manual do painel, vaga numa família ativa.
  */
-async function restoreOtherPromos(db, rc, uid, logger, now = Date.now()) {
+async function restoreOtherPromos(db, rc, uid, logger, now = Date.now(), { skip = ['family'] } = {}) {
   const ends = [];
-  try {
-    const ref = await db.doc(`referralRewards/${uid}`).get();
-    const until = ref.exists ? ref.get('promoUntilMs') : null;
-    if (typeof until === 'number' && until > now) ends.push(until);
-  } catch (_) {
-    /* sem saldo de indicação */
-  }
-  try {
-    const pastor = await db.doc(`pastorGrants/${uid}`).get();
-    const until = pastor.exists ? pastor.get('untilMs') : null;
-    if (typeof until === 'number' && until > now) ends.push(until);
-  } catch (_) {
-    /* sem bolsa pastoral */
-  }
+  const read = async (kind, fn) => {
+    if (skip.includes(kind)) return;
+    try {
+      const until = await fn();
+      if (typeof until === 'number' && until > now) ends.push(until);
+    } catch (_) {
+      /* sem esse promocional */
+    }
+  };
+  await read('referral', async () => (await db.doc(`referralRewards/${uid}`).get()).get('promoUntilMs'));
+  await read('pastor', async () => (await db.doc(`pastorGrants/${uid}`).get()).get('untilMs'));
+  await read('manual', async () => (await db.doc(`${MANUAL_GRANTS}/${uid}`).get()).get('untilMs'));
+  await read('family', async () => {
+    const doc = await familyOfMember(db, uid);
+    const f = doc?.data();
+    if (!f || f.active !== true || f.ownerUid === uid) return null;
+    return typeof f.expiresAtMs === 'number' ? f.expiresAtMs + GRACE_MS : null;
+  });
   for (const end of ends) {
     try {
       await grantUntil(rc, uid, end);
     } catch (e) {
-      logger?.error?.('família: falha ao devolver promocional', { uid, error: e.message });
+      logger?.error?.('plus: falha ao devolver promocional', { uid, error: e.message });
     }
   }
 }
@@ -550,6 +559,8 @@ module.exports = {
   normalizeCode,
   applyFamilyEvent,
   restoreOtherPromos,
+  mirrorPlus,
+  MANUAL_GRANTS,
   handle,
   onAccountDeleted,
 };

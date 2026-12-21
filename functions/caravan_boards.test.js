@@ -76,13 +76,13 @@ test('syncReading writes chapters and book, deletes empty months', async () => {
     db,
     'u1',
     { 'gn:1': '2026-12-30' },
-    { 'gn:1': '2027-01-02', 'ex:1': '2027-01-02', 'ex:2': '2027-01-03' },
+    { 'gn:1': '2027-01-02', 'êx:1': '2027-01-02', 'êx:2': '2027-01-03', 'zz:1': '2027-01-03', 'gn:51': '2027-01-03' },
     FV,
   );
   assert.equal(db.docs.has('caravanScenes/2026-12/readers/u1'), false);
   assert.deepEqual(db.docs.get('caravanScenes/2027-01/readers/u1'), {
     chapters: 3,
-    book: 'ex',
+    book: 'êx',
     updatedAt: 'ts',
   });
 });
@@ -114,6 +114,7 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
     challengerDoneAt: '2027-01-05T10:00:00',
     opponentDoneAt: '2027-01-06T10:00:00',
   };
+  const scene = (d) => ({ d, s: 50, at: Date.parse(`${d}T12:00:00Z`) });
   const db = fakeDb({
     'corners/c1': done,
     'corners/c2': {
@@ -123,11 +124,27 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
       participantIds: ['u1', 'u3'],
       challengerDoneAt: '2027-01-08T10:00:00',
     },
+    // Mesmo par, mesma semana: não soma de novo.
+    'corners/c3': { ...done, opponentDoneAt: null, challengerDoneAt: '2027-01-07T10:00:00' },
+    // Lado sem cena no registro naquele dia: não conta.
+    'corners/c4': {
+      status: 'active',
+      challengerId: 'u1',
+      opponentId: 'u4',
+      participantIds: ['u1', 'u4'],
+      challengerDoneAt: '2027-01-09T10:00:00',
+    },
+    'users/u1/server/sceneSteps': {
+      scenes: { 'a@semente': scene('2027-01-05'), 'b@semente': scene('2027-01-07'), 'c@semente': scene('2027-01-08') },
+    },
+    'users/u2/server/sceneSteps': { scenes: { 'a@semente': scene('2027-01-06') } },
   });
   assert.equal(B.cornerChanged({ ...done, opponentDoneAt: null }, done), true);
   assert.equal(B.cornerChanged(done, { ...done, updatedAt: 'x' }), false);
   // Aceite (status muda) reconta: o lado já jogado passa a valer.
   assert.equal(B.cornerChanged({ ...done, status: 'pending' }, done), true);
+  // Desafio Fornalha conferido reconta.
+  assert.equal(B.cornerChanged(done, { ...done, verifiedAt: 'ts' }), true);
   await B.syncChallenges(db, { ...done, opponentDoneAt: null }, done, FV);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u1').done, 2);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u2').done, 1);

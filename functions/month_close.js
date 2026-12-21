@@ -158,17 +158,44 @@ function fornalhaSteps(record, month) {
   return s;
 }
 
+/** Capítulos por livro (sigla minúscula, igual a `bibleChapterKey` do app). */
+const BIBLE_CHAPTERS = require('./bible_chapters.json');
+
+/**
+ * Trava contra o impossível na leitura: capítulos atentos que contam por
+ * dia (o app exige um tempo mínimo por capítulo; o plano mais rápido pede
+ * ~13 por dia).
+ */
+const READ_DAY_CAP = 40;
+
+const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Livro de uma chave "abrev:capítulo" que existe na Bíblia; null se não. */
+function chapterBook(key) {
+  const m = /^([^:]+):(\d{1,3})$/.exec(String(key));
+  if (!m) return null;
+  const total = BIBLE_CHAPTERS[m[1]];
+  const n = Number(m[2]);
+  return Number.isInteger(total) && n >= 1 && n <= total ? m[1] : null;
+}
+
 /**
  * Capítulos lidos no mês e o livro mais lido. Chave `abrev:capítulo` →
  * dia da última leitura atenta.
  */
 function readingOf(readOn, month) {
   const perBook = {};
+  const perDay = {};
   let chapters = 0;
-  for (const [key, day] of Object.entries(readOn || {})) {
-    if (typeof day !== 'string' || !day.startsWith(month)) continue;
-    const book = String(key).split(':')[0];
+  // Ordem fixa: o teto do dia corta sempre os mesmos capítulos.
+  for (const key of Object.keys(readOn || {}).sort()) {
+    const day = readOn[key];
+    if (typeof day !== 'string' || !DAY_RE.test(day) || !day.startsWith(month)) continue;
+    // Só capítulo que existe ("gn:1".."ap:22"): o mapa é escrito pelo app.
+    const book = chapterBook(key);
     if (!book) continue;
+    if ((perDay[day] || 0) >= READ_DAY_CAP) continue;
+    perDay[day] = (perDay[day] || 0) + 1;
     chapters++;
     perBook[book] = (perBook[book] || 0) + 1;
   }
@@ -194,19 +221,59 @@ function challengeDay(c, done) {
   return day >= start && day <= end ? day : null;
 }
 
-/** Desafios aceitos que [uid] concluiu no mês (lado dele com `DoneAt`). */
-function challengesDone(corners, month) {
-  const count = {};
+/**
+ * Dias de [month] em que a pessoa jogou de verdade, pelo que o servidor
+ * guardou: `scene` = dias com cena (registro, mesmo chegada atrasada, e
+ * builds antigos sem registro); `fornalha` = dias com entrega corrigida.
+ * É o que prova um Desafio: o `DoneAt` do desafio o aparelho escreve.
+ */
+function playedDays(record, completedOn, month) {
+  const scene = new Set();
+  const fornalha = new Set();
+  for (const [key, e] of Object.entries(record || {})) {
+    if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
+    if (caravan.isFornalhaKey(key)) fornalha.add(e.d);
+    else if (caravan.isSceneKey(key)) scene.add(e.d);
+  }
+  for (const [, day] of caravan.legacyCompleted(record, completedOn, month)) scene.add(day);
+  return { scene, fornalha };
+}
+
+/** Segunda-feira ("YYYY-MM-DD") da semana de [day]. */
+function mondayOfDay(day) {
+  const t = Date.parse(`${day}T12:00:00Z`);
+  const back = (new Date(t).getUTCDay() + 6) % 7;
+  return new Date(t - back * 86400000).toISOString().slice(0, 10);
+}
+
+/**
+ * Desafios aceitos que cada pessoa concluiu no mês (lado dela com
+ * `DoneAt`). [playedOf](uid) = [playedDays] dela: o lado só conta se o
+ * servidor viu o jogo naquele dia (cena para Desafio de cenas, Fornalha
+ * corrigida para Desafio Fornalha); sem dados (null), não conta. Com a
+ * mesma pessoa vale 1 Desafio por semana (cenas) e 1 por dia (Fornalha):
+ * vários desafios repetidos com o mesmo par não fazem o Desafiante.
+ */
+function challengesDone(corners, month, playedOf) {
+  const seen = {};
   for (const c of corners) {
     if (!ACCEPTED.has(c.status)) continue;
+    const fornalha = c.kind === 'fornalha';
     for (const side of ['challenger', 'opponent']) {
       const uid = c[`${side}Id`];
+      const other = c[side === 'challenger' ? 'opponentId' : 'challengerId'];
       const done = c[`${side}DoneAt`];
       if (!uid || !done) continue;
       const day = challengeDay(c, done);
-      if (day && day.slice(0, 7) === month) count[uid] = (count[uid] || 0) + 1;
+      if (!day || day.slice(0, 7) !== month) continue;
+      const played = playedOf?.(uid);
+      if (!played || !(fornalha ? played.fornalha : played.scene).has(day)) continue;
+      const key = `${other || ''}|${fornalha ? `f${day}` : `s${mondayOfDay(day)}`}`;
+      (seen[uid] ||= new Set()).add(key);
     }
   }
+  const count = {};
+  for (const [uid, keys] of Object.entries(seen)) count[uid] = keys.size;
   return count;
 }
 
@@ -296,13 +363,15 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
   let podium;
   if (month < SERVER_PODIUM_FROM) {
     // Dezembro/2026: só 1.0.52+ grava o registro no servidor. Vale o placar
-    // do app, com o teto do que as cenas e a Fornalha do mês podem render.
+    // do app, com o teto do que o mês pode render: os passos que o servidor
+    // já conferiu (cenas do registro e Fornalha) e, para cena sem registro
+    // (builds antigos), o teto de uma cena.
     const rows = [];
     for (const row of leagueRows) {
       const p = people.get(row.uid);
       if (!p) continue;
-      const scenes = caravan.monthScenes(p.record, p.completedOn, month);
-      const cap = scenes * MAX_SCENE_STEPS + fornalhaSteps(p.record, month);
+      const legacy = caravan.legacyCompleted(p.record, p.completedOn, month).length;
+      const cap = totals.get(row.uid).steps + legacy * MAX_SCENE_STEPS;
       const steps = Math.min(Math.max(0, Math.round(row.steps || 0)), cap);
       rows.push({ uid: row.uid, name: nameOf(row.uid), ...faceOf(row.uid), steps });
     }
@@ -339,7 +408,14 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
     pairs.push({ uid: key, value: together, members: [a, b] });
   }
 
-  const done = challengesDone(corners, month);
+  const played = new Map();
+  const playedOf = (uid) => {
+    const p = people.get(uid);
+    if (!p) return null;
+    if (!played.has(uid)) played.set(uid, playedDays(p.record, p.completedOn, month));
+    return played.get(uid);
+  };
+  const done = challengesDone(corners, month, playedOf);
   const challenges = [...people.keys()].map((uid) => ({ uid, value: done[uid] || 0 }));
 
   const withName = (e) => ({ uid: e.uid, name: nameOf(e.uid), ...faceOf(e.uid) });
@@ -542,7 +618,11 @@ module.exports = {
   sceneDays,
   fornalhaSteps,
   readingOf,
+  chapterBook,
+  READ_DAY_CAP,
   challengesDone,
+  playedDays,
+  mondayOfDay,
   pairActiveIn,
   pairWindow,
   pairTogetherDays,

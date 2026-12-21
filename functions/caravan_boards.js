@@ -141,6 +141,33 @@ async function syncPairs(db, uid, months, FieldValue) {
   return written;
 }
 
+/**
+ * Regrava `challengers/{uid}` de [months]: Desafios que o servidor viu
+ * jogados (registro de cenas e Fornalha da pessoa), 1 por par e período,
+ * como no fechamento.
+ */
+async function recountChallenges(db, uid, months, FieldValue) {
+  if (!months.length) return;
+  const [snap, record, priv] = await Promise.all([
+    db.collection('corners').where('participantIds', 'array-contains', uid).get(),
+    db.doc(`users/${uid}/server/sceneSteps`).get(),
+    db.doc(`users/${uid}/private/data`).get(),
+  ]);
+  const corners = snap.docs.map((d) => d.data());
+  const scenes = record.exists ? record.data().scenes || {} : {};
+  const completedOn = priv.exists ? priv.data().missionCompletedOn || {} : {};
+  for (const month of months) {
+    const played = monthClose.playedDays(scenes, completedOn, month);
+    const done = monthClose.challengesDone(corners, month, (u) => (u === uid ? played : null))[uid] || 0;
+    const ref = db.doc(`caravanScenes/${month}/challengers/${uid}`);
+    if (done > 0) {
+      await ref.set({ done, updatedAt: FieldValue.serverTimestamp() });
+    } else {
+      await ref.delete();
+    }
+  }
+}
+
 /** Esquina mudou: recontar os Desafios do mês dos dois participantes. */
 async function syncChallenges(db, before, after, FieldValue) {
   const months = new Set([...cornerMonths(before), ...cornerMonths(after)]);
@@ -148,19 +175,7 @@ async function syncChallenges(db, before, after, FieldValue) {
   const uids = new Set(
     [after, before].flatMap((c) => [c?.challengerId, c?.opponentId]).filter(Boolean),
   );
-  for (const uid of uids) {
-    const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
-    const corners = snap.docs.map((d) => d.data());
-    for (const month of months) {
-      const done = monthClose.challengesDone(corners, month)[uid] || 0;
-      const ref = db.doc(`caravanScenes/${month}/challengers/${uid}`);
-      if (done > 0) {
-        await ref.set({ done, updatedAt: FieldValue.serverTimestamp() });
-      } else {
-        await ref.delete();
-      }
-    }
-  }
+  for (const uid of uids) await recountChallenges(db, uid, [...months], FieldValue);
 }
 
 /**
@@ -188,7 +203,9 @@ function cornerChanged(before, after) {
     before?.challengerDoneAt !== after?.challengerDoneAt ||
     before?.opponentDoneAt !== after?.opponentDoneAt ||
     // Aceite depois de quem convidou já ter jogado passa a contar.
-    before?.status !== after?.status
+    before?.status !== after?.status ||
+    // Desafio Fornalha conferido pelo servidor (a entrega já está no registro).
+    (before?.verifiedAt == null) !== (after?.verifiedAt == null)
   );
 }
 
@@ -202,4 +219,5 @@ module.exports = {
   syncReading,
   syncPairs,
   syncChallenges,
+  recountChallenges,
 };

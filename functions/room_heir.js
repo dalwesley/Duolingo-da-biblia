@@ -51,7 +51,7 @@ function pickHeir(docs, excludeUid) {
 }
 
 /**
- * Se [uid] lidera o grupo aberto [roomRef], passa a liderança (ou, sem mais
+ * Se [uid] lidera o grupo [roomRef] (aberto ou encerrado), passa a liderança (ou, sem mais
  * ninguém, encerra com `closedAt` quando [closeEmpty]). Em transação: lê a
  * lista de membros e o grupo juntos, então o novo líder sempre é membro e
  * só fecha se a lista estiver vazia de verdade.
@@ -63,9 +63,12 @@ async function handOffRoom(db, roomRef, uid, { closeEmpty = true } = {}) {
     const room = await tx.get(roomRef);
     if (!room.exists) return 'noop';
     if (room.get('ownerId') !== uid) return 'noop';
-    if (room.get('closedAt') != null) return 'noop';
+    const closed = room.get('closedAt') != null;
     const members = await tx.get(roomRef.collection('members'));
     const heir = pickHeir(members.docs, uid);
+    // Grupo encerrado também troca de líder (continua encerrado): sem isso,
+    // líder que apagou a conta ou foi banido deixa o grupo sem ninguém que
+    // possa reabrir.
     if (heir) {
       tx.update(roomRef, {
         ownerId: heir.id,
@@ -74,6 +77,7 @@ async function handOffRoom(db, roomRef, uid, { closeEmpty = true } = {}) {
       });
       return 'handed';
     }
+    if (closed) return 'noop';
     if (!closeEmpty) return 'empty';
     tx.update(roomRef, {
       closedAt: FieldValue.serverTimestamp(),

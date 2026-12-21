@@ -31,6 +31,7 @@ const { FieldValue, Timestamp } = require('firebase-admin/firestore');
 const { rankingRefs, leaveRooms, leaveCompanions } = require('./account');
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
+const family = require('./family');
 
 const ACTIONS = new Set(['info', 'warn', 'rename', 'removePhoto', 'suspend', 'ban', 'reactivate']);
 const SUSPEND_DAYS = new Set([1, 3, 7, 15, 30]);
@@ -388,10 +389,20 @@ async function setPlus(deps, caller, input, on) {
 
   const details = { days: on ? days : null };
   let endMs = null;
+  const grantRef = db.doc(`${family.MANUAL_GRANTS}/${uid}`);
   if (revenueCat) {
     try {
-      if (on) endMs = await revenueCat.grantDays(uid, days);
-      else await revenueCat.revokePromotional(uid);
+      if (on) {
+        endMs = await revenueCat.grantDays(uid, days);
+      } else {
+        // O RevenueCat revoga todos os promocionais de uma vez: devolve os
+        // outros (indicação, família, pastor) e lê o estado real, que inclui
+        // a assinatura paga pela loja.
+        await grantRef.delete();
+        await revenueCat.revokePromotional(uid);
+        const skip = input?.keepPastor === false ? ['manual', 'pastor'] : ['manual'];
+        await family.restoreOtherPromos(db, revenueCat, uid, logger, Date.now(), { skip });
+      }
       details.revenueCat = true;
     } catch (e) {
       details.revenueCat = false;
@@ -402,21 +413,27 @@ async function setPlus(deps, caller, input, on) {
     details.revenueCatError = 'chave REVENUECAT_SECRET_KEY ausente';
   }
 
-  await db.doc(`users/${uid}`).set(
-    on
-      ? {
-          plusActive: true,
-          plusInTrial: false,
-          plusExpiresAt: new Date(endMs || Date.now() + days * 86_400_000).toISOString(),
-          plusManual: true,
-        }
-      : {
-          plusActive: false,
-          plusExpiresAt: FieldValue.delete(),
-          plusManual: FieldValue.delete(),
-        },
-    { merge: true },
-  );
+  const untilMs = endMs || Date.now() + days * 86_400_000;
+  if (on) {
+    await grantRef.set({ untilMs, by: caller.uid, at: FieldValue.serverTimestamp() });
+    await db.doc(`users/${uid}`).set(
+      {
+        plusActive: true,
+        plusInTrial: false,
+        plusExpiresAt: new Date(untilMs).toISOString(),
+        plusManual: true,
+      },
+      { merge: true },
+    );
+  } else {
+    // Desliga no espelho e, com o RevenueCat, regrava pelo estado real
+    // (assinatura da loja e promocionais devolvidos voltam a valer).
+    await db.doc(`users/${uid}`).set(
+      { plusActive: false, plusManual: FieldValue.delete(), plusExpiresAt: FieldValue.delete() },
+      { merge: true },
+    );
+    if (details.revenueCat) await family.mirrorPlus(db, revenueCat, uid, logger);
+  }
   await db.collection(LOG).add({
     uid,
     action: on ? 'plusOn' : 'plusOff',
@@ -454,7 +471,12 @@ async function setPastor(deps, caller, input, on) {
   if (!uid || uid.length > 128) throw new ModerationError('invalid-argument', 'uid inválido.');
   const ref = db.doc(`pastorGrants/${uid}`);
   if (!on) {
-    const r = await setPlus(deps, caller, { uid, reason: input?.reason || 'Fim da bolsa pastoral' }, false);
+    const r = await setPlus(
+      deps,
+      caller,
+      { uid, reason: input?.reason || 'Fim da bolsa pastoral', keepPastor: false },
+      false,
+    );
     await ref.delete();
     return r;
   }
@@ -570,16 +592,23 @@ async function liftExpired({ db, auth, logger }) {
  * Quem assinou de verdade depois também tem `plusExpiresAt` do webhook:
  * só sai quando a assinatura vence (o webhook também desliga nessa hora).
  */
-async function expireManualPlus({ db, logger }, nowMs = Date.now()) {
+async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.now()) {
   const snap = await db.collection('users').where('plusManual', '==', true).get();
   let expired = 0;
   for (const d of snap.docs) {
     const at = Date.parse(String(d.get('plusExpiresAt') || ''));
     if (Number.isNaN(at) || at > nowMs) continue;
-    await d.ref.update({
-      plusActive: false,
-      plusManual: FieldValue.delete(),
-    });
+    await db.doc(`${family.MANUAL_GRANTS}/${d.id}`).delete();
+    if (revenueCat) {
+      // Pode ter assinatura da loja ou outro promocional: vale o estado real.
+      await d.ref.update({ plusManual: FieldValue.delete() });
+      await family.mirrorPlus(db, revenueCat, d.id, logger);
+    } else {
+      await d.ref.update({
+        plusActive: false,
+        plusManual: FieldValue.delete(),
+      });
+    }
     await db.collection(LOG).add({
       uid: d.id,
       action: 'plusExpired',

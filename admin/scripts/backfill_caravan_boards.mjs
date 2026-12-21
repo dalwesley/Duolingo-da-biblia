@@ -34,6 +34,7 @@ const db = new Firestore({ projectId: PROJECT_ID });
 
 const writes = []; // { ref, data | null }
 const sceneDaysBy = new Map();
+const playedBy = new Map();
 const users = await db.collection('users').listDocuments();
 for (const user of users) {
   const [priv, rec] = await Promise.all([
@@ -61,26 +62,36 @@ for (const user of users) {
     );
   }
   sceneDaysBy.set(user.id, caravan.sceneDayList(record, p.missionCompletedOn, month));
+  playedBy.set(user.id, monthClose.playedDays(record, p.missionCompletedOn, month));
   const r = monthClose.readingOf(p.bibleChapterReadOn, month);
+  const readerRef = db.doc(`caravanScenes/${month}/readers/${user.id}`);
   if (r.chapters > 0) {
     writes.push({
-      ref: db.doc(`caravanScenes/${month}/readers/${user.id}`),
+      ref: readerRef,
       data: { chapters: r.chapters, book: r.book, updatedAt: FieldValue.serverTimestamp() },
     });
+  } else if ((await readerRef.get()).exists) {
+    writes.push({ ref: readerRef, data: null });
   }
 }
 
-const seen = new Set();
+// Dupla: só os dias dentro do período dela (entrada → fim), somando as
+// Companhias da mesma dupla, como o gatilho e o fechamento.
+const byPair = new Map();
 for (const doc of (await db.collection('companies').get()).docs) {
   const c = doc.data();
   const a = c.hostId;
   const b = c.guestId;
   if (!a || !b || a === b || !monthClose.pairActiveIn(c, month)) continue;
   const key = boards.pairKey(a, b);
-  if (seen.has(key)) continue;
-  seen.add(key);
-  const days = boards.togetherDays(sceneDaysBy.get(a), sceneDaysBy.get(b));
+  if (!byPair.has(key)) byPair.set(key, { a, b, companies: [] });
+  byPair.get(key).companies.push(c);
+}
+const pairRows = new Set();
+for (const [key, { a, b, companies }] of byPair) {
+  const days = monthClose.pairTogetherDays(companies, sceneDaysBy.get(a) || [], sceneDaysBy.get(b) || []);
   if (days > 0) {
+    pairRows.add(key);
     writes.push({
       ref: db.doc(`caravanScenes/${month}/pairs/${key}`),
       data: { members: [a, b].sort(), days, updatedAt: FieldValue.serverTimestamp() },
@@ -90,7 +101,11 @@ for (const doc of (await db.collection('companies').get()).docs) {
 
 const from = caravan.addDays(`${month}-01`, -7);
 const corners = (await db.collection('corners').where('weekStart', '>=', from).get()).docs.map((d) => d.data());
-const doneBy = monthClose.challengesDone(corners, month);
+for (const ref of await db.collection(`caravanScenes/${month}/pairs`).listDocuments()) {
+  if (!pairRows.has(ref.id)) writes.push({ ref, data: null });
+}
+
+const doneBy = monthClose.challengesDone(corners, month, (uid) => playedBy.get(uid) || null);
 for (const [uid, done] of Object.entries(doneBy)) {
   writes.push({
     ref: db.doc(`caravanScenes/${month}/challengers/${uid}`),
