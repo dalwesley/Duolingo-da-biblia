@@ -230,6 +230,26 @@ test('foto tirada não volta quando o app regrava a do login; foto nova fica', a
   assert.equal(await M.enforcePhotoLock({ db, logger }, 'u1', { photoUrl: 'a' }, { photoUrl: 'a' }), false);
 });
 
+test('foto tirada em outro tamanho também sai; varredura completa 1 vez por dia', async () => {
+  const old = 'https://lh3.googleusercontent.com/a/ABC=s96-c';
+  const big = 'https://lh3.googleusercontent.com/a/ABC=s400-c';
+  const db = withQueries(fakeDb({
+    ...seed,
+    'users/u1': { userName: 'Ana', photoUrl: big },
+    'moderation/u1': { photoRemoved: true, photoRemovedUrls: [old] },
+    'overallPlayers/u1': { name: 'Ana', photoUrl: big },
+  }));
+  const now = Date.parse('2026-12-22T15:00:00Z');
+  assert.equal(await M.enforcePhotoLock({ db, logger }, 'u1', {}, { photoUrl: big }, now), true);
+  assert.notEqual(db.docs.get('users/u1').photoUrl, big);
+  assert.equal(db.docs.get('moderation/u1').photoStripFullMs, now);
+  // Uma hora depois: só o leve (a marca da varredura não muda).
+  db.docs.set('users/u1', { userName: 'Ana', photoUrl: big });
+  assert.equal(await M.enforcePhotoLock({ db, logger }, 'u1', {}, { photoUrl: big }, now + 3600000), true);
+  assert.notEqual(db.docs.get('users/u1').photoUrl, big);
+  assert.equal(db.docs.get('moderation/u1').photoStripFullMs, now);
+});
+
 test('aviso sem push fica no histórico', async () => {
   const db = fakeDb(seed);
   const r = await M.moderate(deps(db, fakeAuth()), admin, { uid: 'u1', action: 'warn', message: 'Troque seu nome, por favor.', reason: 'nome' });

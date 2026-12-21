@@ -154,6 +154,9 @@ function legacyCompleted(record, completedOn, month) {
     if (!isDay(day) || !day.startsWith(month)) continue;
     if (since != null && day >= since) continue;
     if (!SLUG_RE.test(slug)) continue;
+    // Só cena que existe no catálogo (ou dia de Caminhada): o mapa é
+    // escrito pelo aparelho.
+    if (!catalogKnows(slug)) continue;
     if ((perDay[day] || 0) >= LEGACY_DAY_CAP) continue;
     perDay[day] = (perDay[day] || 0) + 1;
     out.push([slug, day]);
@@ -212,12 +215,22 @@ function monthScenes(record, completedOn, month) {
   return Object.values(perSlug).reduce((a, b) => a + b, 0);
 }
 
+/**
+ * Meses que o placar ao vivo ainda mexe: o anterior, o de agora e (perto
+ * da virada, com a folga do relógio) o seguinte. Data fora disso no mapa
+ * do aparelho (ano 0001, 9999) não faz o servidor gravar linha nenhuma.
+ */
+function liveMonth(month, nowMs = Date.now()) {
+  const today = brDay(nowMs);
+  return month >= previousMonthStart(today).slice(0, 7) && month <= addDays(today, DAYS_AHEAD).slice(0, 7);
+}
+
 /** Meses cuja contagem mudou entre [before] e [after] (para gravar só eles). */
-function changedMonths(before, after) {
+function changedMonths(before, after, nowMs = Date.now()) {
   const a = scenesByMonth(before);
   const b = scenesByMonth(after);
   const months = new Set([...Object.keys(a), ...Object.keys(b)]);
-  return [...months].filter((m) => (a[m] || 0) !== (b[m] || 0)).sort();
+  return [...months].filter((m) => (a[m] || 0) !== (b[m] || 0) && liveMonth(m, nowMs)).sort();
 }
 
 /** Chaves de `sceneLog` que aparecem em [after] e não em [before]. */
@@ -606,6 +619,21 @@ function resetIndexCache() {
   indexCache = null;
 }
 
+/** Só para testes: índice pronto, sem Firestore. */
+function setIndexForTest(index) {
+  indexCache = index ? { multipliers: {}, ...index, loadedAt: Date.now() } : null;
+}
+
+/**
+ * Cena do catálogo (índice já carregado por [loadIndex]) ou dia de
+ * Caminhada. Sem índice carregado ainda, aceita: quem lê o mapa antigo
+ * carrega o índice antes (fechamento, gatilhos, backfill).
+ */
+function catalogKnows(slug) {
+  if (!indexCache) return true;
+  return slug in indexCache.steps || isSeasonDaySlug(slug);
+}
+
 // ---- Gravação ---------------------------------------------------------------
 
 /**
@@ -616,11 +644,13 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
   const sceneMonths = changedMonths(
     before?.missionCompletedOn,
     after?.missionCompletedOn,
+    nowMs,
   );
   const hasNewLog = newLogKeys(before?.sceneLog, after?.sceneLog).length > 0;
   if (sceneMonths.length === 0 && !hasNewLog) return { months: [] };
 
-  let index = hasNewLog ? await loadIndex(db, nowMs) : null;
+  // Sempre: o mapa antigo (`missionCompletedOn`) só conta cena do catálogo.
+  let index = await loadIndex(db, nowMs);
   // Cena publicada há pouco pode não estar no índice em memória: antes de
   // recusar uma cena por slug, recarrega o índice uma vez.
   if (index && newLogKeys(before?.sceneLog, after?.sceneLog).some((k) => (
@@ -650,6 +680,7 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
 
 module.exports = {
   isDay,
+  liveMonth,
   OFF_BOARD_STATES,
   offBoards,
   DAILY_SCENE_CAP,
@@ -685,5 +716,7 @@ module.exports = {
   stepsFromTrails,
   loadIndex,
   resetIndexCache,
+  setIndexForTest,
+  catalogKnows,
   syncProgress,
 };

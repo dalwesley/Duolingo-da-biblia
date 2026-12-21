@@ -465,6 +465,14 @@ exports.onCornerInvite = functions.firestore
     if (!toId || !fromId || toId === fromId) return;
 
     const db = getFirestore();
+    // Convite repetido ou acima do teto do dia: recusado pelo servidor,
+    // sem push.
+    const refused = await cornerPush.inviteGate(db, context.params.id, corner, Date.now());
+    if (refused) {
+      await snap.ref.update({ status: 'declined', serverDeclined: refused });
+      logger.info('convite de desafio recusado pelo servidor', { fromId, reason: refused });
+      return;
+    }
     const blocked = await db.doc(`users/${toId}/blocks/${fromId}`).get();
     if (blocked.exists) {
       logger.info('convite de desafio de bloqueado, sem push', { toId });

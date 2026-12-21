@@ -20,17 +20,20 @@ const caravan = require('./caravan');
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 /** Meses que aparecem nos valores de um mapa chave → "YYYY-MM-DD". */
-function monthsOf(map) {
+function monthsOf(map, nowMs) {
   const out = new Set();
   for (const d of Object.values(map || {})) {
-    if (typeof d === 'string' && DAY_RE.test(d)) out.add(d.slice(0, 7));
+    if (typeof d !== 'string' || !DAY_RE.test(d)) continue;
+    // Só meses que o placar ao vivo ainda mexe (data inventada no mapa do
+    // aparelho não vira linha em mês nenhum).
+    if (caravan.liveMonth(d.slice(0, 7), nowMs)) out.add(d.slice(0, 7));
   }
   return out;
 }
 
 /** Meses cuja leitura mudou entre [before] e [after] (`bibleChapterReadOn`). */
-function changedReadMonths(before, after) {
-  const months = new Set([...monthsOf(before), ...monthsOf(after)]);
+function changedReadMonths(before, after, nowMs = Date.now()) {
+  const months = new Set([...monthsOf(before, nowMs), ...monthsOf(after, nowMs)]);
   return [...months]
     .filter((m) => {
       const a = monthClose.readingOf(before, m);
@@ -52,22 +55,23 @@ function togetherDays(a, b) {
 }
 
 /** Meses com Desafio concluído neste doc de esquina. */
-function cornerMonths(corner) {
+function cornerMonths(corner, nowMs = Date.now()) {
   const out = new Set();
-  for (const side of ['challenger', 'opponent']) {
-    const done = corner?.[`${side}DoneAt`];
-    if (typeof done === 'string' && /^\d{4}-\d{2}/.test(done)) out.add(done.slice(0, 7));
-  }
-  const day = corner?.fornalhaDay;
-  if (typeof day === 'string' && /^\d{4}-\d{2}/.test(day)) out.add(day.slice(0, 7));
+  const add = (v) => {
+    if (typeof v !== 'string' || !/^\d{4}-\d{2}/.test(v)) return;
+    // `DoneAt` é do aparelho: só meses que o placar ao vivo ainda mexe.
+    if (caravan.liveMonth(v.slice(0, 7), nowMs)) out.add(v.slice(0, 7));
+  };
+  for (const side of ['challenger', 'opponent']) add(corner?.[`${side}DoneAt`]);
+  add(corner?.fornalhaDay);
   return out;
 }
 
 // ---- Gravação ---------------------------------------------------------------
 
 /** Leitura salva: regrava `readers/{uid}` dos meses que mudaram. */
-async function syncReading(db, uid, before, after, FieldValue) {
-  const months = changedReadMonths(before, after);
+async function syncReading(db, uid, before, after, FieldValue, nowMs = Date.now()) {
+  const months = changedReadMonths(before, after, nowMs);
   if (!months.length) return months;
   // Banido ou suspenso não volta ao placar (o fechamento também o tira).
   const off = await caravan.offBoards(db, uid);
@@ -164,8 +168,17 @@ async function syncPairs(db, uid, months, FieldValue) {
  */
 async function recountChallenges(db, uid, months, FieldValue) {
   if (!months.length) return;
-  const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
-  const corners = snap.docs.map(monthClose.cornerOf);
+  await caravan.loadIndex(db);
+  const snap = await db
+    .collection('corners')
+    .where('participantIds', 'array-contains', uid)
+    .select(...monthClose.CORNER_FIELDS)
+    .get();
+  // Só os Desafios que podem valer nos meses recontados: convite em série
+  // (aberto, recusado ou de outro mês) não faz ler o registro de ninguém.
+  const corners = snap.docs
+    .map(monthClose.cornerOf)
+    .filter((c) => months.some((m) => monthClose.cornerCanCount(c, m)));
   // Desafio só conta com os dois lados jogados: lê o registro de cada um.
   // Banido ou suspenso fica sem dados (não conta nem faz contar).
   const ids = new Set([uid]);
@@ -174,9 +187,11 @@ async function recountChallenges(db, uid, months, FieldValue) {
   }
   const list = [...ids];
   const [records, privs, states] = await Promise.all([
-    db.getAll(...list.map((id) => db.doc(`users/${id}/server/sceneSteps`))),
-    db.getAll(...list.map((id) => db.doc(`users/${id}/private/data`))),
-    db.getAll(...list.map((id) => db.doc(`moderation/${id}`))),
+    db.getAll(...list.map((id) => db.doc(`users/${id}/server/sceneSteps`)), { fieldMask: ['scenes'] }),
+    db.getAll(...list.map((id) => db.doc(`users/${id}/private/data`)), {
+      fieldMask: ['missionCompletedOn'],
+    }),
+    db.getAll(...list.map((id) => db.doc(`moderation/${id}`)), { fieldMask: ['state'] }),
   ]);
   const people = new Map();
   list.forEach((id, i) => {
@@ -205,8 +220,8 @@ async function recountChallenges(db, uid, months, FieldValue) {
 }
 
 /** Esquina mudou: recontar os Desafios do mês dos dois participantes. */
-async function syncChallenges(db, before, after, FieldValue) {
-  const months = new Set([...cornerMonths(before), ...cornerMonths(after)]);
+async function syncChallenges(db, before, after, FieldValue, nowMs = Date.now()) {
+  const months = new Set([...cornerMonths(before, nowMs), ...cornerMonths(after, nowMs)]);
   if (!months.size) return;
   const uids = new Set(
     [after, before].flatMap((c) => [c?.challengerId, c?.opponentId]).filter(Boolean),

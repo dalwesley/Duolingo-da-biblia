@@ -32,6 +32,8 @@ if (!account?.tokens?.refresh_token) throw new Error('Sem sessão do Firebase CL
 process.env.GOOGLE_APPLICATION_CREDENTIALS = await getCredentialPathAsync(account);
 const db = new Firestore({ projectId: PROJECT_ID });
 
+// Índice do catálogo: o mapa antigo de cenas só conta cena que existe.
+await caravan.loadIndex(db);
 const writes = []; // { ref, data | null }
 const sceneDaysBy = new Map();
 const playedBy = new Map();

@@ -305,16 +305,24 @@ test('loadCorners also finds Fornalha of day 1-2 created the month before', asyn
   const docs = {
     w: { id: 'w', data: () => ({ weekStart: '2026-11-30' }) },
     f: { id: 'f', data: () => ({ weekStart: '2026-11-23', kind: 'fornalha', fornalhaDay: '2026-12-01' }) },
+    // Semana inventada lá na frente: não entra.
+    far: { id: 'far', data: () => ({ weekStart: '2099-01-05' }) },
   };
-  const db = {
-    collection: () => ({
-      where(field, op, value) {
-        const q = { field, op, value, where: (f2, op2, v2) => ({ get: async () => ({ docs: [docs.f] }) }) };
-        q.get = async () => ({ docs: value <= '2026-11-23' ? [docs.w, docs.f] : [docs.w] });
-        return q;
-      },
+  // Consulta com where/select encadeados; filtra os docs pelos where.
+  const query = (filters) => ({
+    where: (f, op, v) => query([...filters, [f, op, v]]),
+    select: () => query(filters),
+    get: async () => ({
+      docs: Object.values(docs).filter((d) =>
+        filters.every(([f, op, v]) => {
+          const x = d.data()[f];
+          if (x == null) return false;
+          return op === '>=' ? x >= v : op === '<=' ? x <= v : x === v;
+        }),
+      ),
     }),
-  };
+  });
+  const db = { collection: () => query([]) };
   const list = await M.loadCorners(db, '2026-12');
   assert.equal(list.length, 2);
 });

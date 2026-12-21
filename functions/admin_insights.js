@@ -95,7 +95,9 @@ async function opsStatus(db) {
 
 /** Roster vivo (antes da foto): mesma regra da foto, com os dados de agora. */
 async function liveRoster(db, cfg) {
-  const companies = (await db.collection('companies').get()).docs.map((d) => {
+  const companies = (
+    await db.collection('companies').select('hostId', 'guestId', 'endedAt', 'guestJoinedAt').get()
+  ).docs.map((d) => {
     const x = d.data() || {};
     return {
       hostId: x.hostId,

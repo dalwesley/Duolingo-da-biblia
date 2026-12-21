@@ -5,6 +5,8 @@ const assert = require('node:assert/strict');
 const B = require('./caravan_boards');
 const C = require('./caravan');
 
+test.beforeEach(() => C.resetIndexCache());
+
 /** Firestore de mentira: doc get/set/delete e where '=='/'array-contains'. */
 function fakeDb(seed = {}) {
   const docs = new Map(Object.entries(seed));
@@ -28,22 +30,33 @@ function fakeDb(seed = {}) {
       );
     return {
       get: async () => ({ docs: inside().map(snap) }),
-      where: (field, op, value) => ({
-        get: async () => ({
-          docs: inside()
-            .filter((p) => {
-              const v = docs.get(p)[field];
-              return op === '==' ? v === value : Array.isArray(v) && v.includes(value);
-            })
-            .map(snap),
-        }),
-      }),
+      where: (field, op, value) => {
+        const q = {
+          // Projeção: o fake devolve o doc inteiro.
+          select: () => q,
+          get: async () => ({
+            docs: inside()
+              .filter((p) => {
+                const v = docs.get(p)[field];
+                return op === '==' ? v === value : Array.isArray(v) && v.includes(value);
+              })
+              .map(snap),
+          }),
+        };
+        return q;
+      },
     };
   };
-  const getAll = async (...refs) => refs.map((r) => snap(r.path));
+  // Último argumento pode ser { fieldMask }: fica de fora.
+  const getAll = async (...refs) => refs.filter((r) => r && r.path).map((r) => snap(r.path));
+  // Índice do catálogo (caravan.loadIndex) já pronto.
+  if (!docs.has('content_meta/catalog')) docs.set('content_meta/catalog', { version: 1 });
+  if (!docs.has('content_meta/scene_steps')) docs.set('content_meta/scene_steps', { version: 1, steps: {} });
   return { docs, doc, collection, getAll };
 }
 const FV = { serverTimestamp: () => 'ts' };
+// "Agora" dos testes: janeiro de 2027 (placar ao vivo mexe em dez e jan).
+const NOW = Date.parse('2027-01-10T12:00:00Z');
 
 test('sceneDayList joins record and completedOn, skips Fornalha and review', () => {
   const days = C.sceneDayList(
@@ -61,15 +74,15 @@ test('sceneDayList joins record and completedOn, skips Fornalha and review', () 
 
 test('changedReadMonths only flags months whose count or book changed', () => {
   assert.deepEqual(
-    B.changedReadMonths({ 'gn:1': '2027-01-02' }, { 'gn:1': '2027-01-02', 'gn:2': '2027-01-03' }),
+    B.changedReadMonths({ 'gn:1': '2027-01-02' }, { 'gn:1': '2027-01-02', 'gn:2': '2027-01-03' }, NOW),
     ['2027-01'],
   );
   // Reler move o capítulo de mês: os dois meses mudam.
   assert.deepEqual(
-    B.changedReadMonths({ 'gn:1': '2026-12-30' }, { 'gn:1': '2027-01-02' }),
+    B.changedReadMonths({ 'gn:1': '2026-12-30' }, { 'gn:1': '2027-01-02' }, NOW),
     ['2026-12', '2027-01'],
   );
-  assert.deepEqual(B.changedReadMonths({ 'gn:1': '2027-01-02' }, { 'gn:1': '2027-01-02' }), []);
+  assert.deepEqual(B.changedReadMonths({ 'gn:1': '2027-01-02' }, { 'gn:1': '2027-01-02' }, NOW), []);
 });
 
 test('syncReading writes chapters and book, deletes empty months', async () => {
@@ -80,6 +93,7 @@ test('syncReading writes chapters and book, deletes empty months', async () => {
     { 'gn:1': '2026-12-30' },
     { 'gn:1': '2027-01-02', 'êx:1': '2027-01-02', 'êx:2': '2027-01-03', 'zz:1': '2027-01-03', 'gn:51': '2027-01-03' },
     FV,
+    NOW,
   );
   assert.equal(db.docs.has('caravanScenes/2026-12/readers/u1'), false);
   assert.deepEqual(db.docs.get('caravanScenes/2027-01/readers/u1'), {
@@ -167,7 +181,7 @@ test('syncChallenges counts Desafios both sides played, in the month', async () 
   assert.equal(B.cornerChanged({ ...done, status: 'pending' }, done), true);
   // Desafio Fornalha conferido reconta.
   assert.equal(B.cornerChanged(done, { ...done, verifiedAt: 'ts' }), true);
-  await B.syncChallenges(db, { ...done, opponentDoneAt: null }, done, FV);
+  await B.syncChallenges(db, { ...done, opponentDoneAt: null }, done, FV, NOW);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u1').done, 2);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u2').done, 1);
 });
@@ -194,11 +208,11 @@ test('banned people stay off the live boards', async () => {
     'caravanScenes/2027-01/walkers/u2': { sceneDays: ['2027-01-05'] },
     'caravanScenes/2027-01/pairs/u1|u2': { members: ['u1', 'u2'], days: 1 },
   });
-  await B.syncChallenges(db, null, corner, FV);
+  await B.syncChallenges(db, null, corner, FV, NOW);
   assert.equal(db.docs.has('caravanScenes/2027-01/challengers/u1'), false);
   // O parceiro de quem foi suspenso também não ganha o Desafio por ele.
   assert.equal(db.docs.has('caravanScenes/2027-01/challengers/u2'), false);
-  await B.syncReading(db, 'u1', {}, { 'gn:1': '2027-01-05', 'gn:2': '2027-01-05' }, FV);
+  await B.syncReading(db, 'u1', {}, { 'gn:1': '2027-01-05', 'gn:2': '2027-01-05' }, FV, NOW);
   assert.equal(db.docs.has('caravanScenes/2027-01/readers/u1'), false);
   await B.syncPairs(db, 'u2', ['2027-01'], FV);
   assert.equal(db.docs.has('caravanScenes/2027-01/pairs/u1|u2'), false);
@@ -255,4 +269,10 @@ test('companyMembersChanged: members and end only', () => {
     B.companyMembersChanged({ ...c, endedAt: ts(5) }, { ...c, endedAt: ts(5) }),
     [],
   );
+});
+
+test('made-up far months never become board rows', () => {
+  assert.deepEqual(B.changedReadMonths({}, { 'gn:1': '0001-12-01', 'gn:2': '9999-01-01', 'gn:3': '2027-01-02' }, NOW), ['2027-01']);
+  assert.deepEqual([...B.cornerMonths({ challengerDoneAt: '9999-01-01T00:00', fornalhaDay: '2026-12-30' }, NOW)], ['2026-12']);
+  assert.deepEqual(C.changedMonths({}, { a: '0001-01-01', b: '2026-11-30', c: '2027-01-02' }, NOW), ['2027-01']);
 });

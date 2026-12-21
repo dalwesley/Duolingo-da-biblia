@@ -4,6 +4,9 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const C = require('./caravan');
 
+// O índice do catálogo fica em memória no módulo: cada teste começa sem.
+test.beforeEach(() => C.resetIndexCache());
+
 test('scenesByMonth counts scenes per month and skips junk', () => {
   assert.deepEqual(
     C.scenesByMonth({
@@ -469,4 +472,15 @@ test('isSeasonDaySlug accepts any Advent year up to 28 days', () => {
     { today: '2026-12-02', index: INDEX, nowMs: NOW }).x, undefined);
   assert.equal(C.judgeEntry('advento-2027:d29@semente', { d: '2026-12-02', c: 5, t: 5, s: 50 },
     { today: '2026-12-02', index: INDEX, nowMs: NOW }).x, 'slug');
+});
+
+test('old builds map: only scenes of the catalog (or Caminhada days) count', () => {
+  C.setIndexForTest({ steps: { real: 50 } });
+  const days = C.legacyCompleted({}, { real: '2026-12-03', fake1: '2026-12-03', fake2: '2026-12-04' }, '2026-12');
+  assert.deepEqual(days, [['real', '2026-12-03']]);
+  assert.equal(C.catalogKnows('real'), true);
+  assert.equal(C.catalogKnows('fake1'), false);
+  C.resetIndexCache();
+  // Sem índice carregado: aceita (quem lê carrega antes).
+  assert.equal(C.catalogKnows('fake1'), true);
 });

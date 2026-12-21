@@ -589,6 +589,8 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
   const privateRef = db.doc(`users/${uid}/private/data`);
   const profile = await publicProfile(db, uid);
   const off = await caravan.offBoards(db, uid);
+  // Linha do mês recontada abaixo: o mapa antigo só conta cena do catálogo.
+  await caravan.loadIndex(db, nowMs);
   // Domingo: a semana da pessoa (segunda a sábado) e o domingo anterior.
   const sunday = weekdayOf(day) === 6;
   const weekRefs = sunday

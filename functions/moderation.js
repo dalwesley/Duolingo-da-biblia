@@ -240,18 +240,71 @@ async function stripPhoto(db, uid) {
 }
 
 /**
- * Foto tirada pela moderação: o app reconstrói a foto do login (Google) e
- * a regrava no próximo save. Se `photoUrl` volta igual a uma foto tirada,
- * o servidor tira de novo de tudo. Foto nova (outra) fica. Devolve true se
- * tirou.
+ * Chave da foto para comparar: a do Google muda só o tamanho no fim
+ * (`=s96-c`, `=s400-c`, `=w100-h100-p`, ou `/s96-c/` no caminho). Tirar a
+ * de 96 px e o app regravar a de 400 px é a mesma foto.
  */
-async function enforcePhotoLock({ db, logger }, uid, before, after) {
+function photoKey(url) {
+  if (typeof url !== 'string') return '';
+  let u = url.trim();
+  if (/googleusercontent\.com/i.test(u)) {
+    u = u.replace(/=[a-z0-9-]+$/i, '').replace(/\/s\d+(-c)?\//i, '/');
+  }
+  return u;
+}
+
+/** Mês de Brasília (AAAA-MM) de [ms] e o anterior. */
+function liveMonths(ms) {
+  const br = new Date(ms - 3 * 3600 * 1000);
+  const y = br.getUTCFullYear();
+  const m = br.getUTCMonth() + 1;
+  const key = (yy, mm) => `${yy}-${String(mm).padStart(2, '0')}`;
+  return [key(y, m), m === 1 ? key(y - 1, 12) : key(y, m - 1)];
+}
+
+/**
+ * Só o que o app regrava num save: perfil, placar geral, placar do mês
+ * (este e o anterior) e o membro do grupo ativo. Barato: roda a cada save.
+ */
+async function stripPhotoLight(db, uid, nowMs) {
+  const del = FieldValue.delete();
+  await db.doc(`users/${uid}`).set({ photoUrl: del }, { merge: true });
+  const refs = [db.doc(`overallPlayers/${uid}`)];
+  for (const m of liveMonths(nowMs)) refs.push(db.doc(`monthlyLeagues/${m}/players/${uid}`));
+  const priv = await db.doc(`users/${uid}/private/data`).get();
+  const room = priv.exists ? priv.get('activeRoomCode') : null;
+  if (typeof room === 'string' && /^[A-Za-z0-9]{4,8}$/.test(room)) {
+    refs.push(db.doc(`rooms/${room}/members/${uid}`));
+  }
+  return updateExisting(db, refs, { photoUrl: del });
+}
+
+/** Varredura completa da foto no máximo uma vez a cada 24 h por pessoa. */
+const FULL_STRIP_GAP_MS = 24 * 3600 * 1000;
+
+/**
+ * Foto tirada pela moderação: o app reconstrói a foto do login (Google) e
+ * a regrava no próximo save. Se `photoUrl` volta igual a uma foto tirada
+ * (mesmo em outro tamanho), o servidor tira de novo: do perfil e do que o
+ * save regravou; de todo o resto no máximo uma vez por dia (a varredura
+ * completa percorre todos os grupos e placares). Foto nova (outra) fica.
+ * Devolve true se tirou.
+ */
+async function enforcePhotoLock({ db, logger }, uid, before, after, nowMs = Date.now()) {
   const url = typeof after?.photoUrl === 'string' ? after.photoUrl.trim() : '';
   if (!url || url === before?.photoUrl) return false;
-  const state = await db.doc(`${STATE}/${uid}`).get();
+  const stateRef = db.doc(`${STATE}/${uid}`);
+  const state = await stateRef.get();
   const removed = state.exists ? state.get('photoRemovedUrls') : null;
-  if (!Array.isArray(removed) || !removed.includes(url)) return false;
-  await stripPhoto(db, uid);
+  const key = photoKey(url);
+  if (!Array.isArray(removed) || !removed.some((r) => photoKey(r) === key)) return false;
+  const last = Number(state.get('photoStripFullMs')) || 0;
+  if (nowMs - last >= FULL_STRIP_GAP_MS) {
+    await stateRef.set({ photoStripFullMs: nowMs }, { merge: true });
+    await stripPhoto(db, uid);
+  } else {
+    await stripPhotoLight(db, uid, nowMs);
+  }
   logger?.info?.('moderação: foto tirada reaplicada', { uid });
   return true;
 }
@@ -871,6 +924,8 @@ module.exports = {
   expireManualPlus,
   enforceNameLock,
   enforcePhotoLock,
+  photoKey,
+  liveMonths,
   ModerationError,
   neutralName,
 };

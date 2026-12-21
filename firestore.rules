@@ -52,6 +52,23 @@ service cloud.firestore {
               'guestWalkDates', 'guestFirstMissionDone'];
     }
 
+    // Campo [key] ausente, nulo ou texto de até [n] caracteres.
+    function shortText(key, n) {
+      return request.resource.data.get(key, null) == null
+        || (request.resource.data[key] is string
+            && request.resource.data[key].size() <= n);
+    }
+
+    // Dias da Companhia (um por dia de caminhada): lista de tamanho finito.
+    function companyListsOk() {
+      return (request.resource.data.get('hostWalkDates', null) == null
+          || (request.resource.data.hostWalkDates is list
+              && request.resource.data.hostWalkDates.size() <= 400))
+        && (request.resource.data.get('guestWalkDates', null) == null
+          || (request.resource.data.guestWalkDates is list
+              && request.resource.data.guestWalkDates.size() <= 400));
+    }
+
     function ymdTime(d) {
       return timestamp.date(
         int(d.split('-')[0]), int(d.split('-')[1]), int(d.split('-')[2]));
@@ -214,6 +231,22 @@ service cloud.firestore {
             || ('steps' in request.resource.data));
     }
 
+    // Nome e foto da linha de placar: os do perfil (users/{uid}), como o
+    // app manda (publicUserName: o provisório vira "Peregrino"/"Pilgrim").
+    // Sem isto, a linha mostrava qualquer nome ou foto, fora da moderação.
+    function rankingIdentityOk() {
+      return userExists()
+        && request.resource.data.get('name', null) is string
+        && (request.resource.data.name == userData().get('userName', '').trim()
+            || ((userData().get('userName', '').trim() == ''
+                 || userData().get('userName', '').trim()
+                      in ['Aprendiz', 'Peregrino', 'Pilgrim', 'Estudante'])
+                && request.resource.data.name in ['Peregrino', 'Pilgrim']))
+        && (request.resource.data.get('photoUrl', null) == null
+            || request.resource.data.photoUrl
+                 == userData().get('photoUrl', '').trim());
+    }
+
     function ownRankingDelete(playerId) {
       return isSignedIn() && request.auth.uid == playerId;
     }
@@ -239,6 +272,25 @@ service cloud.firestore {
 
     function isYearMonth(value) {
       return value is string && value.matches('^[0-9]{4}-[0-9]{2}$');
+    }
+
+    // Mês (AAAA-MM) de até ~13 meses atrás a 1 mês à frente. Mês
+    // inventado vira doc-pai que a exclusão de conta percorre.
+    function recentMonth(month) {
+      return isYearMonth(month)
+        && int(month[5:7]) >= 1 && int(month[5:7]) <= 12
+        && timestamp.date(int(month[0:4]), int(month[5:7]), 1)
+             > request.time - duration.value(400, 'd')
+        && timestamp.date(int(month[0:4]), int(month[5:7]), 1)
+             < request.time + duration.value(32, 'd');
+    }
+
+    // Caminhada coletiva: só o Advento do ano passado, deste ou do próximo
+    // (SeasonWalkCatalog: id `advento-AAAA`).
+    function knownCampaign(campaign) {
+      return campaign.matches('^advento-[0-9]{4}$')
+        && int(campaign[8:12]) >= request.time.year() - 1
+        && int(campaign[8:12]) <= request.time.year() + 1;
     }
 
     // Progresso: qualquer autenticado lê (ranking geral precisa de nome/passos
@@ -352,27 +404,19 @@ service cloud.firestore {
 
     // Liga semanal: qualquer autenticado lê; o dono só grava o próprio
     // placar se ele espelhar users/{uid}.weeklySteps da semana corrente.
+    // Liga semanal antiga: o app (1.0.50+) não grava mais aqui. Escrita
+    // fechada: cada semana inventada virava um doc-pai que a exclusão de
+    // conta percorre (functions/account.js rankingRefs).
     match /leagues/{week}/players/{uid} {
       allow read: if isSignedIn();
       allow delete: if ownRankingDelete(uid);
-      allow create, update: if isYmd(week)
-        && rankingScoreMatches(userWeeklySteps(), uid)
-        && (!userExists()
-            || !('weeklyWeek' in userData())
-            || userData().weeklyWeek == null
-            || userData().weeklyWeek == week);
+      allow create, update: if false;
     }
 
     match /leagues/{week}/tiers/{tier}/players/{uid} {
       allow read: if isSignedIn();
       allow delete: if ownRankingDelete(uid);
-      allow create, update: if isYmd(week)
-        && tier.matches('^[0-4]$')
-        && rankingScoreMatches(userWeeklySteps(), uid)
-        && (!userExists()
-            || !('weeklyWeek' in userData())
-            || userData().weeklyWeek == null
-            || userData().weeklyWeek == week);
+      allow create, update: if false;
     }
 
     // Salas da semana: só a Cloud Function onLeaguePlayerCreate escreve.
@@ -382,21 +426,18 @@ service cloud.firestore {
     }
 
     // Grupo fechado da caravana (célula/paróquia) — mesmo critério da liga semanal.
+    // Fechado como a liga semanal (o app não grava mais).
     match /leagueGroups/{code}/weeks/{week}/players/{uid} {
       allow read: if isSignedIn();
       allow delete: if ownRankingDelete(uid);
-      allow create, update: if isYmd(week)
-        && rankingScoreMatches(userWeeklySteps(), uid)
-        && (!userExists()
-            || !('weeklyWeek' in userData())
-            || userData().weeklyWeek == null
-            || userData().weeklyWeek == week);
+      allow create, update: if false;
     }
 
     match /overallPlayers/{uid} {
       allow read: if isSignedIn();
       allow delete: if ownRankingDelete(uid);
-      allow create, update: if rankingScoreMatches(userTotalSteps(), uid);
+      allow create, update: if rankingScoreMatches(userTotalSteps(), uid)
+        && rankingIdentityOk();
     }
 
     match /monthlyLeagues/{month}/players/{uid} {
@@ -404,7 +445,9 @@ service cloud.firestore {
       allow delete: if ownRankingDelete(uid);
       // weekXp (passos da semana na mesma linha) também vem de users/{uid}.
       allow create, update: if isYearMonth(month)
+        && recentMonth(month)
         && rankingScoreMatches(userMonthlySteps(), uid)
+        && rankingIdentityOk()
         && (!('weekXp' in request.resource.data)
             || scoresEqual(request.resource.data.weekXp, userWeeklySteps()))
         && (!userExists()
@@ -462,11 +505,13 @@ service cloud.firestore {
       allow delete: if isSignedIn() && request.auth.uid == uid;
       allow create, update: if isSignedIn()
         && request.auth.uid == uid
+        && knownCampaign(campaign)
         && request.resource.data.keys().hasOnly(
           ['uid', 'name', 'portraitStyle', 'days', 'lastDay', 'updatedAt'])
         && request.resource.data.uid == uid
         && request.resource.data.name is string
         && request.resource.data.name.size() <= 80
+        && rankingIdentityOk()
         && request.resource.data.days is int
         && request.resource.data.days >= 0
         && request.resource.data.days <= 40
@@ -486,6 +531,7 @@ service cloud.firestore {
         && (resource == null || resource.data.uid == request.auth.uid);
       allow list: if false;
       allow create: if notAnonymous()
+        && knownCampaign(campaign)
         && request.resource.data.keys().hasOnly(['uid', 'day', 'state', 'at'])
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.day is int
@@ -729,6 +775,16 @@ service cloud.firestore {
       // pessoa na dupla sem o aceite dela, nem nasce com dias de Cordão).
       allow create: if isSignedIn()
         && request.resource.data.hostId == request.auth.uid
+        // Só os campos do app, nome curto: doc inchado pesava no
+        // fechamento do mês.
+        && request.resource.data.keys().hasOnly([
+             'hostId', 'hostName', 'guestId', 'guestName', 'sharedDays',
+             'lastSharedDate', 'hostLastWalk', 'guestLastWalk', 'hostLastSeen',
+             'guestLastSeen', 'hostWeeklySteps', 'guestWeeklySteps',
+             'guestFirstMissionDone', 'hostWalkDates', 'createdAt', 'updatedAt'
+           ])
+        && shortText('hostName', 120)
+        && companyListsOk()
         && request.resource.data.get('guestId', null) == null
         && request.resource.data.get('sharedDays', 0) == 0
         // Hora de criar é a do servidor: o período da dupla (Companheiro)
@@ -749,6 +805,9 @@ service cloud.firestore {
         && request.resource.data.get('guestWeeklySteps', 0) == 0
         && request.resource.data.get('guestFirstMissionDone', false) == false;
       allow update: if isSignedIn()
+        && request.resource.data.keys().size() <= 40
+        && shortText('hostName', 120) && shortText('guestName', 120)
+        && companyListsOk()
         && request.resource.data.get('createdAt', null)
           == resource.data.get('createdAt', null)
         // Companhia encerrada não volta: ninguém mexe mais (só o host apaga).
@@ -954,6 +1013,31 @@ service cloud.firestore {
                   .matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
                 && fornalhaDayAhead(request.resource.data.fornalhaDay)))
         && request.resource.data.get('revenge', false) is bool
+        // Só os campos do app (corner_service.dart), textos curtos e a
+        // semana de agora: doc inchado ou de semana inventada pesava no
+        // fechamento do mês e nos placares.
+        && request.resource.data.keys().hasOnly([
+             'challengerId', 'challengerName', 'challengerPhotoUrl',
+             'opponentId', 'opponentName', 'opponentPhotoUrl',
+             'participantIds', 'trailSlug', 'trailTitle', 'missionSlug',
+             'missionTitle', 'moduleTitle', 'mode', 'opponentTrailSlug',
+             'opponentTrailTitle', 'opponentMissionSlug',
+             'opponentMissionTitle', 'opponentModuleTitle', 'weekStart',
+             'status', 'kind', 'fornalhaDay', 'pairKey', 'revenge', 'createdAt'
+           ])
+        && request.resource.data.opponentId.size() <= 128
+        && shortText('challengerName', 120) && shortText('opponentName', 120)
+        && shortText('challengerPhotoUrl', 2048) && shortText('opponentPhotoUrl', 2048)
+        && shortText('trailSlug', 120) && shortText('trailTitle', 200)
+        && shortText('missionSlug', 160) && shortText('missionTitle', 200)
+        && shortText('moduleTitle', 200) && shortText('mode', 40)
+        && shortText('opponentTrailSlug', 120) && shortText('opponentTrailTitle', 200)
+        && shortText('opponentMissionSlug', 160)
+        && shortText('opponentMissionTitle', 200)
+        && shortText('opponentModuleTitle', 200) && shortText('pairKey', 300)
+        && isYmd(request.resource.data.weekStart)
+        && ymdTime(request.resource.data.weekStart) > request.time - duration.value(9, 'd')
+        && ymdTime(request.resource.data.weekStart) < request.time + duration.value(2, 'd')
         // Convite nasce sem placar e sem saída: ninguém escreve o lado do
         // outro na criação.
         && !request.resource.data.keys().hasAny([

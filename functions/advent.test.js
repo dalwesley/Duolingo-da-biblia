@@ -42,16 +42,21 @@ function fakeDb(seed = {}) {
   return {
     store,
     doc,
-    collection: (name) => ({
-      get: async () => {
-        const depth = name.split('/').length + 1;
-        return {
-          docs: [...store.keys()]
-            .filter((k) => k.startsWith(`${name}/`) && k.split('/').length === depth)
-            .map((k) => snap(k)),
-        };
-      },
-    }),
+    collection: (name) => {
+      const query = {
+        // Projeção: o fake devolve o doc inteiro.
+        select: () => query,
+        get: async () => {
+          const depth = name.split('/').length + 1;
+          return {
+            docs: [...store.keys()]
+              .filter((k) => k.startsWith(`${name}/`) && k.split('/').length === depth)
+              .map((k) => snap(k)),
+          };
+        },
+      };
+      return query;
+    },
     batch: () => {
       const ops = [];
       return {

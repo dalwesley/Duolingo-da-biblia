@@ -39,3 +39,39 @@ test('pushAllowed: one invite push per pair every 6 hours', () => {
   assert.equal(pushPairKey('a', 'b'), 'a_b');
   assert.notEqual(pushPairKey('a', 'b'), pushPairKey('b', 'a'));
 });
+
+test('inviteGate refuses a twin invite and past the daily cap', async () => {
+  const P = require('./corner_push');
+  const corners = {
+    old: { challengerId: 'a', opponentId: 'b', status: 'pending', kind: 'scenes', weekStart: '2026-12-21' },
+    lastWeek: { challengerId: 'a', opponentId: 'b', status: 'pending', kind: 'scenes', weekStart: '2026-12-14' },
+  };
+  const logs = new Map();
+  const query = (filters) => ({
+    where: (f, op, v) => query([...filters, [f, v]]),
+    select: () => query(filters),
+    get: async () => ({
+      docs: Object.entries(corners)
+        .filter(([, c]) => filters.every(([f, v]) => c[f] === v))
+        .map(([id, c]) => ({ id, data: () => c })),
+    }),
+  });
+  const db = {
+    collection: () => query([]),
+    doc: (path) => ({ path }),
+    runTransaction: async (fn) =>
+      fn({
+        get: async (ref) => ({ exists: logs.has(ref.path), data: () => logs.get(ref.path) }),
+        set: (ref, data) => logs.set(ref.path, data),
+      }),
+  };
+  const now = Date.parse('2026-12-22T15:00:00Z');
+  const fresh = { challengerId: 'a', opponentId: 'b', kind: 'scenes', weekStart: '2026-12-21' };
+  assert.equal(await P.inviteGate(db, 'new', fresh, now), 'duplicate');
+  // Convite aberto de outra semana não trava a semana nova.
+  const next = { ...fresh, weekStart: '2026-12-28' };
+  for (let i = 0; i < P.DAILY_INVITES; i++) assert.equal(await P.inviteGate(db, `n${i}`, next, now), null);
+  assert.equal(await P.inviteGate(db, 'over', next, now), 'cap');
+  // Dia seguinte (Brasília) zera.
+  assert.equal(await P.inviteGate(db, 'tomorrow', next, now + 86400000), null);
+});

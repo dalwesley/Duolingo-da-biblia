@@ -328,6 +328,22 @@ function challengesDone(corners, month, playedOf) {
   return count;
 }
 
+/**
+ * Desafio [c] pode valer em [month]: aceito e com o dia (Fornalha) ou a
+ * semana (cenas) perto do mês — mesma janela de [loadCorners].
+ */
+function cornerCanCount(c, month) {
+  if (!c || !ACCEPTED.has(c.status)) return false;
+  const day = c.kind === 'fornalha' ? c.fornalhaDay : c.weekStart;
+  // Desafio de cenas antigo sem semana: não dá para filtrar, segue.
+  if (c.kind !== 'fornalha' && day == null) return true;
+  if (typeof day !== 'string') return false;
+  const d = day.slice(0, 10);
+  if (!caravan.isDay(d)) return false;
+  const from = c.kind === 'fornalha' ? `${month}-01` : caravan.addDays(`${month}-01`, -9);
+  return d >= from && d <= `${month}-31`;
+}
+
 /** Desafio lido do Firestore, com a hora de criação do próprio servidor. */
 function cornerOf(doc) {
   const created = doc.createTime;
@@ -576,23 +592,41 @@ function awardsByUid(close) {
 
 // ---- Leitura e gravação -----------------------------------------------------
 
-async function getAllDocs(db, refs) {
+async function getAllDocs(db, refs, fieldMask) {
   const out = [];
   for (let i = 0; i < refs.length; i += 200) {
     const chunk = refs.slice(i, i + 200);
-    if (chunk.length) out.push(...(await db.getAll(...chunk)));
+    if (!chunk.length) continue;
+    out.push(...(await (fieldMask ? db.getAll(...chunk, { fieldMask }) : db.getAll(...chunk))));
   }
   return out;
 }
 
+const COMPANY_FIELDS = ['hostId', 'guestId', 'guestJoinedAt', 'createdAt', 'endedAt'];
+const CORNER_FIELDS = [
+  'status', 'kind', 'fornalhaDay', 'weekStart',
+  'challengerId', 'opponentId', 'challengerDoneAt', 'opponentDoneAt',
+];
+
 /** Lê tudo o que o fechamento de [month] precisa. */
 async function loadInputs(db, month) {
-  const users = await db.collection('users').get();
+  // Índice do catálogo: o mapa antigo de cenas só conta cena que existe.
+  await caravan.loadIndex(db);
+  // Só os campos usados: doc inchado (o dono grava o próprio perfil) não
+  // pesa no fechamento.
+  const users = await db
+    .collection('users')
+    .select('userName', 'photoUrl', 'portraitStyle', 'caravanProfilePrefs.bible', 'settings.portraitStyle')
+    .get();
   const uids = users.docs.map((d) => d.id);
   const [privs, records, states] = await Promise.all([
-    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/private/data`))),
-    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/sceneSteps`))),
-    getAllDocs(db, uids.map((uid) => db.doc(`moderation/${uid}`))),
+    getAllDocs(
+      db,
+      uids.map((uid) => db.doc(`users/${uid}/private/data`)),
+      ['missionCompletedOn', 'bibleChapterReadOn', 'settings.language', 'settings.notifications'],
+    ),
+    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/sceneSteps`)), ['scenes']),
+    getAllDocs(db, uids.map((uid) => db.doc(`moderation/${uid}`)), ['state']),
   ]);
   const people = new Map();
   users.docs.forEach((doc, i) => {
@@ -617,10 +651,18 @@ async function loadInputs(db, month) {
 
   let leagueRows = [];
   if (month < SERVER_PODIUM_FROM) {
-    const snap = await db.collection(`monthlyLeagues/${month}/players`).get();
+    const snap = await db.collection(`monthlyLeagues/${month}/players`).select('steps', 'xp').get();
     leagueRows = snap.docs.map((d) => ({ uid: d.id, steps: d.data().steps ?? d.data().xp ?? 0 }));
   }
-  const companies = (await db.collection('companies').get()).docs.map((d) => d.data());
+  // Só Companhia com parceiro conta (a vazia não forma dupla), e só os
+  // campos do período da dupla.
+  const companies = (
+    await db
+      .collection('companies')
+      .where('guestId', '!=', null)
+      .select(...COMPANY_FIELDS)
+      .get()
+  ).docs.map((d) => d.data());
   const corners = await loadCorners(db, month);
   const goal = await loadGoal(db, month);
   return { people, leagueRows, companies, corners, goal };
@@ -635,10 +677,16 @@ async function loadInputs(db, month) {
 async function loadCorners(db, month) {
   const from = caravan.addDays(`${month}-01`, -9);
   const [byWeek, byDay] = await Promise.all([
-    db.collection('corners').where('weekStart', '>=', from).get(),
+    db
+      .collection('corners')
+      .where('weekStart', '>=', from)
+      .where('weekStart', '<=', `${month}-31`)
+      .select(...CORNER_FIELDS)
+      .get(),
     db.collection('corners')
       .where('fornalhaDay', '>=', `${month}-01`)
       .where('fornalhaDay', '<=', `${month}-31`)
+      .select(...CORNER_FIELDS)
       .get(),
   ]);
   const out = new Map();
@@ -726,7 +774,9 @@ module.exports = {
   challengesDone,
   sideDay,
   cornerOf,
+  cornerCanCount,
   loadCorners,
+  CORNER_FIELDS,
   pairMembers,
   playedDays,
   playedAround,

@@ -73,4 +73,60 @@ function inviteCopy(corner, lang, name) {
   return copy[lang] || copy.pt;
 }
 
-module.exports = { langOf, inviteCopy, cleanName, pushAllowed, pushPairKey, PUSH_GAP_MS };
+/** Convites de Desafio que uma pessoa cria por dia (Brasília). */
+const DAILY_INVITES = 15;
+
+/** Dia de Brasília (UTC−3) de [nowMs]. */
+function brDayOf(nowMs) {
+  return new Date(nowMs - 3 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+/**
+ * Convite [id] recém-criado passa? O app já não deixa repetir, mas a regra
+ * não consegue contar: quem grava direto mandava convites em série.
+ * 'duplicate' = já há convite aberto do mesmo par para a mesma semana
+ * (cenas) ou o mesmo dia (Fornalha); 'cap' = passou de [DAILY_INVITES]
+ * no dia. null = segue. Contagem só do servidor (`cornerInviteLog`).
+ */
+async function inviteGate(db, id, corner, nowMs) {
+  const fromId = corner.challengerId;
+  const toId = corner.opponentId;
+  const kind = corner.kind || 'scenes';
+  const open = await db
+    .collection('corners')
+    .where('challengerId', '==', fromId)
+    .where('opponentId', '==', toId)
+    .where('status', '==', 'pending')
+    .select('kind', 'weekStart', 'fornalhaDay')
+    .get();
+  const twin = open.docs.some((d) => {
+    if (d.id === id) return false;
+    const c = d.data() || {};
+    if ((c.kind || 'scenes') !== kind) return false;
+    return kind === 'fornalha' ? c.fornalhaDay === corner.fornalhaDay : c.weekStart === corner.weekStart;
+  });
+  if (twin) return 'duplicate';
+
+  const day = brDayOf(nowMs);
+  const ref = db.doc(`cornerInviteLog/${fromId}`);
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    const prev = snap.exists ? snap.data() : {};
+    const n = prev.day === day ? Number(prev.n) || 0 : 0;
+    if (n >= DAILY_INVITES) return 'cap';
+    tx.set(ref, { day, n: n + 1 });
+    return null;
+  });
+}
+
+module.exports = {
+  langOf,
+  inviteCopy,
+  cleanName,
+  pushAllowed,
+  pushPairKey,
+  PUSH_GAP_MS,
+  DAILY_INVITES,
+  brDayOf,
+  inviteGate,
+};

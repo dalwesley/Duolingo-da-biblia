@@ -376,7 +376,9 @@ async function takeRosterIfDue(db, cfg, now, logger) {
   const meta = await metaRef(db, cfg.id).get();
   if (meta.exists && meta.get('takenAtMs')) return false;
 
-  const companies = (await db.collection('companies').get()).docs.map((d) => {
+  const companies = (
+    await db.collection('companies').select('hostId', 'guestId', 'endedAt', 'guestJoinedAt').get()
+  ).docs.map((d) => {
     const x = d.data() || {};
     return {
       hostId: x.hostId,

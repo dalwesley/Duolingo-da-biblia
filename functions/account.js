@@ -366,6 +366,8 @@ async function purgeUserData(db, uid, logger) {
     ['títulos', () => db.doc(`caravanTitles/${uid}`).delete()],
     // Detalhes da assinatura (revenuecat.splitPlus) e Plus manual do painel.
     ['plus', () => Promise.all([db.doc(`plusState/${uid}`).delete(), db.doc(`manualPlusGrants/${uid}`).delete()])],
+    // Contagem de convites de Desafio do dia (corner_push.inviteGate).
+    ['convites do dia', () => db.doc(`cornerInviteLog/${uid}`).delete()],
     ['fechamentos', () => scrubMonthCloses(db, uid)],
     ['placares', async () => deleteRefs(db, await rankingRefs(db, uid))],
     ['grupos', () => leaveRooms(db, uid)],
