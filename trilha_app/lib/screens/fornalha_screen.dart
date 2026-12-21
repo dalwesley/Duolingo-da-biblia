@@ -315,10 +315,11 @@ class _FornalhaScreenState extends State<FornalhaScreen>
     if (!mounted) return;
     if (result.refused) {
       // Dia fechado antes da entrega: não conferido, não conta nada.
-    } else if (!result.submitted &&
-        grid.contains(FornalhaService.pendingMark)) {
-      // Resposta sem conferir e sem internet: os passos esperam a correção
-      // (entram quando a entrega subir: Home ou a Fornalha de novo).
+    } else if (!result.submitted) {
+      // Entrega não subiu (sem internet, erro do servidor), mesmo com cada
+      // resposta já conferida: os passos esperam o servidor aceitar
+      // (entram quando a entrega subir: Home ou a Fornalha de novo). Pagar
+      // aqui deixava passos de um dia que o servidor pode recusar.
       await _service.markUnrecorded(_day, uid);
     } else {
       await _recordDay(result);

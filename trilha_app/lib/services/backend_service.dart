@@ -965,6 +965,7 @@ class BackendService extends ChangeNotifier {
     // Registro das cenas novas (passos recontados no servidor).
     'sceneLog',
     'lastFornalhaDay',
+    'fornalhaPaidDays',
     'yearReviewOpenedOn',
   };
 

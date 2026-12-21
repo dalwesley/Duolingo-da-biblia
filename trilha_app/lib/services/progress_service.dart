@@ -892,6 +892,11 @@ class ProgressService extends ChangeNotifier {
 
   /// Último dia (Brasília, YYYY-MM-DD) em que a Fornalha pagou passos.
   String? lastFornalhaDay;
+
+  /// Dias da Fornalha já pagos (os últimos [_fornalhaPaidKeep]): a entrega
+  /// de ontem que sobe depois de hoje já ter pago ainda paga uma vez.
+  List<String> fornalhaPaidDays = [];
+  static const _fornalhaPaidKeep = 14;
   static const fornalhaStepsPerCorrect = cornerFornalhaStepsPerCorrect;
 
   /// Teto de passos de um dia da Fornalha: domingo com tudo certo a 7×
@@ -1769,6 +1774,7 @@ class ProgressService extends ChangeNotifier {
     lastEchoQuestion = null;
     lastBibleReadDate = null;
     lastFornalhaDay = null;
+    fornalhaPaidDays = [];
     bibleBeforeMission = false;
     fornalhaMedal = false;
     desbravador = false;
@@ -2246,16 +2252,39 @@ class ProgressService extends ChangeNotifier {
       await _save();
       notifyListeners();
     }
-    if (lastFornalhaDay != null && day.compareTo(lastFornalhaDay!) <= 0) {
+    if (!fornalhaDayPayable(day, lastFornalhaDay, fornalhaPaidDays)) {
       return 0;
     }
-    lastFornalhaDay = day;
+    if (lastFornalhaDay == null || day.compareTo(lastFornalhaDay!) > 0) {
+      lastFornalhaDay = day;
+    }
+    fornalhaPaidDays = _keepPaidDays({...fornalhaPaidDays, day});
     final steps = daySteps.clamp(0, fornalhaMaxDaySteps);
     if (session) _recordSession();
     if (steps > 0) _gainSceneSteps(steps, scene: false);
     await _save();
     notifyListeners();
     return steps;
+  }
+
+  /// O dia [day] da Fornalha ainda paga? Depois do último pago, sempre;
+  /// antes dele (entrega atrasada), só se a lista [paid] já cobre aquele
+  /// trecho e o dia não está nela. Lista vazia (dados de antes dela): só
+  /// depois do último, como era.
+  @visibleForTesting
+  static bool fornalhaDayPayable(String day, String? last, List<String> paid) {
+    if (paid.contains(day)) return false;
+    if (last == null || day.compareTo(last) > 0) return true;
+    if (paid.isEmpty) return false;
+    final oldest = paid.reduce((a, b) => a.compareTo(b) <= 0 ? a : b);
+    return day.compareTo(oldest) > 0;
+  }
+
+  static List<String> _keepPaidDays(Iterable<String> days) {
+    final list = days.where((d) => d.length == 10).toSet().toList()..sort();
+    return list.length > _fornalhaPaidKeep
+        ? list.sublist(list.length - _fornalhaPaidKeep)
+        : list;
   }
 
   /// Registra a leitura de um capítulo da Bíblia (missão diária "Palavra viva").
@@ -2275,9 +2304,12 @@ class ProgressService extends ChangeNotifier {
       readBibleChapters = [...readBibleChapters, key];
     }
     final today = _todayKey();
-    final readOn = attentive
-        ? {...bibleChapterReadOn, key: today}
-        : {...bibleChapterReadOn};
+    final readOn = {...bibleChapterReadOn};
+    if (attentive && keepsReadDay(readOn[key], today)) {
+      // Leitura de um mês que ainda não fechou fica nele (ver keepsReadDay).
+    } else if (attentive) {
+      readOn[key] = today;
+    }
     if (readOn.length > bibleChapterReadOnCap) {
       final oldest = readOn.entries.toList()
         ..sort((a, b) => a.value.compareTo(b.value));
@@ -2295,6 +2327,27 @@ class ProgressService extends ChangeNotifier {
       return markBookFinished(bookAbbrev);
     }
     return false;
+  }
+
+  /// Releitura no dia 1: o capítulo guarda uma data só, e o mês anterior
+  /// só fecha no dia 2 (Guardião, `month_close.js`). Trocar a data no dia 1
+  /// tiraria o capítulo do mês que está fechando. Do dia 2 em diante a
+  /// releitura passa para o mês novo.
+  @visibleForTesting
+  static bool keepsReadDay(String? previous, String today) {
+    if (previous == null || previous.length < 10 || today.length < 10) {
+      return false;
+    }
+    return today.endsWith('-01') &&
+        previous.substring(0, 7) == _monthBefore(today.substring(0, 7));
+  }
+
+  static String _monthBefore(String month) {
+    final y = int.parse(month.substring(0, 4));
+    final m = int.parse(month.substring(5, 7));
+    return m == 1
+        ? '${y - 1}-12'
+        : '$y-${(m - 1).toString().padLeft(2, '0')}';
   }
 
   /// Guarda onde a leitura parou — a aba Bíblia abre o "Continuar" aqui.
@@ -4469,6 +4522,7 @@ class ProgressService extends ChangeNotifier {
       'lastMissionCompletedDate': lastMissionCompletedDate,
       'lastBibleReadDate': lastBibleReadDate,
       'lastFornalhaDay': lastFornalhaDay,
+      'fornalhaPaidDays': fornalhaPaidDays,
       'bibleBeforeMission': bibleBeforeMission,
       'fornalhaMedal': fornalhaMedal,
       'daysAsCaravanLeader': daysAsCaravanLeader,
@@ -5546,6 +5600,12 @@ class ProgressService extends ChangeNotifier {
           lastFornalhaDay = d;
         }
       }
+      if (data['fornalhaPaidDays'] is List) {
+        fornalhaPaidDays = _keepPaidDays({
+          ...fornalhaPaidDays,
+          ...(data['fornalhaPaidDays'] as List).whereType<String>(),
+        });
+      }
       if (data.containsKey('lastBibleReadDate')) {
         final d = data['lastBibleReadDate'] as String?;
         if (d != null && d.isNotEmpty) {
@@ -5877,6 +5937,7 @@ class ProgressService extends ChangeNotifier {
     lastEchoQuestion = null;
     lastBibleReadDate = null;
     lastFornalhaDay = null;
+    fornalhaPaidDays = [];
     bibleBeforeMission = false;
     fornalhaMedal = false;
     claimedChests = [];
@@ -5963,6 +6024,7 @@ class ProgressService extends ChangeNotifier {
     lastMissionCompletedDate = null;
     lastBibleReadDate = null;
     lastFornalhaDay = null;
+    fornalhaPaidDays = [];
     bibleBeforeMission = false;
     fornalhaMedal = false;
     clearedTrailModes = {};
