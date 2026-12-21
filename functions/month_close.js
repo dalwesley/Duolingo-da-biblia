@@ -168,8 +168,6 @@ const BIBLE_CHAPTERS = require('./bible_chapters.json');
  */
 const READ_DAY_CAP = 40;
 
-const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
-
 /** Livro de uma chave "abrev:capítulo" que existe na Bíblia; null se não. */
 function chapterBook(key) {
   const m = /^([^:]+):(\d{1,3})$/.exec(String(key));
@@ -190,7 +188,7 @@ function readingOf(readOn, month) {
   // Ordem fixa: o teto do dia corta sempre os mesmos capítulos.
   for (const key of Object.keys(readOn || {}).sort()) {
     const day = readOn[key];
-    if (typeof day !== 'string' || !DAY_RE.test(day) || !day.startsWith(month)) continue;
+    if (!caravan.isDay(day) || !day.startsWith(month)) continue;
     // Só capítulo que existe ("gn:1".."ap:22"): o mapa é escrito pelo app.
     const book = chapterBook(key);
     if (!book) continue;
@@ -213,9 +211,12 @@ const ACCEPTED = new Set(['active', 'settled']);
  * dentro da semana do desafio, segunda a domingo (relógio do aparelho fora
  * dela não conta; a segunda seguinte já é outra semana). */
 function challengeDay(c, done) {
-  if (c.kind === 'fornalha') return typeof c.fornalhaDay === 'string' ? c.fornalhaDay : null;
-  const day = typeof done === 'string' ? done.slice(0, 10) : null;
-  const start = typeof c.weekStart === 'string' ? c.weekStart.slice(0, 10) : null;
+  if (c.kind === 'fornalha') return caravan.isDay(c.fornalhaDay) ? c.fornalhaDay : null;
+  // `DoneAt` e `weekStart` o aparelho escreve: só dia que existe.
+  const day = typeof done === 'string' && caravan.isDay(done.slice(0, 10)) ? done.slice(0, 10) : null;
+  const rawStart = typeof c.weekStart === 'string' ? c.weekStart.slice(0, 10) : null;
+  const start = caravan.isDay(rawStart) ? rawStart : null;
+  if (rawStart && !start) return null;
   if (!day || !start) return day && !start ? day : null;
   const end = new Date(Date.parse(`${start}T12:00:00Z`) + 6 * 86400000).toISOString().slice(0, 10);
   return day >= start && day <= end ? day : null;
@@ -231,7 +232,7 @@ function playedDays(record, completedOn, month) {
   const scene = new Set();
   const fornalha = new Set();
   for (const [key, e] of Object.entries(record || {})) {
-    if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
+    if (!e || e.x || !caravan.isDay(e.d) || !e.d.startsWith(month)) continue;
     if (caravan.isFornalhaKey(key)) fornalha.add(e.d);
     else if (caravan.isSceneKey(key)) scene.add(e.d);
   }
@@ -242,6 +243,7 @@ function playedDays(record, completedOn, month) {
 /** Segunda-feira ("YYYY-MM-DD") da semana de [day]. */
 function mondayOfDay(day) {
   const t = Date.parse(`${day}T12:00:00Z`);
+  if (!Number.isFinite(t)) return null;
   const back = (new Date(t).getUTCDay() + 6) % 7;
   return new Date(t - back * 86400000).toISOString().slice(0, 10);
 }
@@ -335,7 +337,9 @@ function pairTogetherDays(companies, daysA, daysB) {
  * corners: [{ challengerId, opponentId, challengerDoneAt, opponentDoneAt }]
  * goal: meta coletiva de cenas do mês (sceneGoal)
  */
-function buildClose(month, { people, leagueRows = [], companies = [], corners = [], goal = 0 }) {
+function buildClose(month, { people: input, leagueRows = [], companies = [], corners = [], goal = 0 }) {
+  // Cópia: quem sai do mês (dado que quebra a conta) não some da entrada.
+  const people = new Map(input);
   const nameOf = (uid) => people.get(uid)?.name || null;
   // Rosto no fechamento: a foto do perfil ou o estilo de retrato, como
   // estavam no dia (o app desenha a letra/retrato sem foto).
@@ -350,13 +354,29 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
   const reading = [];
   const scenesBy = new Map();
   const totals = new Map();
-  for (const [uid, p] of people) {
-    const t = caravan.monthTotals(p.record, p.completedOn, month);
-    totals.set(uid, t);
-    days.push({ uid, value: t.days });
-    scenesBy.set(uid, sceneDays(p.record, p.completedOn, month));
-    const r = readingOf(p.readOn, month);
-    reading.push({ uid, value: r.chapters, book: r.book, hidden: p.bibleHidden === true });
+  const legacyBy = new Map();
+  const playedBy = new Map();
+  // Dado estranho de uma pessoa não derruba o fechamento de todos: ela
+  // fica de fora do mês (e o erro vai para o log).
+  const skipped = [];
+  for (const [uid, p] of input) {
+    try {
+      const t = caravan.monthTotals(p.record, p.completedOn, month);
+      const scenes = sceneDays(p.record, p.completedOn, month);
+      const r = readingOf(p.readOn, month);
+      const legacy = caravan.legacyCompleted(p.record, p.completedOn, month).length;
+      const played = playedDays(p.record, p.completedOn, month);
+      totals.set(uid, t);
+      days.push({ uid, value: t.days });
+      scenesBy.set(uid, scenes);
+      legacyBy.set(uid, legacy);
+      playedBy.set(uid, played);
+      reading.push({ uid, value: r.chapters, book: r.book, hidden: p.bibleHidden === true });
+    } catch (e) {
+      skipped.push(uid);
+      people.delete(uid);
+      console.warn('fechamento: pessoa fora do mês', { uid, error: e && e.message });
+    }
   }
 
   // Pódio
@@ -370,8 +390,7 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
     for (const row of leagueRows) {
       const p = people.get(row.uid);
       if (!p) continue;
-      const legacy = caravan.legacyCompleted(p.record, p.completedOn, month).length;
-      const cap = totals.get(row.uid).steps + legacy * MAX_SCENE_STEPS;
+      const cap = totals.get(row.uid).steps + legacyBy.get(row.uid) * MAX_SCENE_STEPS;
       const steps = Math.min(Math.max(0, Math.round(row.steps || 0)), cap);
       rows.push({ uid: row.uid, name: nameOf(row.uid), ...faceOf(row.uid), steps });
     }
@@ -408,13 +427,7 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
     pairs.push({ uid: key, value: together, members: [a, b] });
   }
 
-  const played = new Map();
-  const playedOf = (uid) => {
-    const p = people.get(uid);
-    if (!p) return null;
-    if (!played.has(uid)) played.set(uid, playedDays(p.record, p.completedOn, month));
-    return played.get(uid);
-  };
+  const playedOf = (uid) => playedBy.get(uid) || null;
   const done = challengesDone(corners, month, playedOf);
   const challenges = [...people.keys()].map((uid) => ({ uid, value: done[uid] || 0 }));
 
@@ -435,7 +448,8 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
   if (companheiro) {
     titles.companheiro = {
       value: companheiro.value,
-      pairs: companheiro.winners.map((e) => e.members.map((uid) => withName({ uid }))),
+        // O Firestore não grava lista dentro de lista: cada dupla é um mapa.
+      pairs: companheiro.winners.map((e) => ({ members: e.members.map((uid) => withName({ uid })) })),
     };
   }
   const desafiante = topOf(challenges);
@@ -443,7 +457,21 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
 
   const walkers = days.filter((e) => e.value > 0).length;
   const journey = journeyOf(month, people, goal);
-  return { month, podium, titles, walkers, journey, winnerIds: winnerIdsOf({ podium, titles }) };
+  return {
+    month,
+    podium,
+    titles,
+    walkers,
+    journey,
+    winnerIds: winnerIdsOf({ podium, titles }),
+    ...(skipped.length ? { skipped } : {}),
+  };
+}
+
+/** As duas pessoas de uma dupla do Companheiro ({members}; lista antiga). */
+function pairMembers(pair) {
+  if (Array.isArray(pair)) return pair;
+  return Array.isArray(pair?.members) ? pair.members : [];
 }
 
 /** Todos os uids premiados (pódio + títulos). */
@@ -452,7 +480,7 @@ function winnerIdsOf({ podium, titles }) {
   for (const list of Object.values(podium || {})) for (const e of list) ids.add(e.uid);
   for (const t of Object.values(titles || {})) {
     for (const w of t.winners || []) ids.add(w.uid);
-    for (const pair of t.pairs || []) for (const w of pair) ids.add(w.uid);
+    for (const pair of t.pairs || []) for (const w of pairMembers(pair)) ids.add(w.uid);
   }
   return [...ids].sort();
 }
@@ -478,8 +506,9 @@ function awardsByUid(close) {
     add(w.uid, { t: 'guardiao', v: guardiao.value, book: w.book, hidden: w.hidden === true });
   }
   for (const pair of companheiro?.pairs || []) {
-    for (const w of pair) {
-      const partner = pair.find((o) => o.uid !== w.uid);
+    const members = pairMembers(pair);
+    for (const w of members) {
+      const partner = members.find((o) => o.uid !== w.uid);
       add(w.uid, { t: 'companheiro', v: companheiro.value, with: partner?.uid || null });
     }
   }
@@ -534,13 +563,29 @@ async function loadInputs(db, month) {
     leagueRows = snap.docs.map((d) => ({ uid: d.id, steps: d.data().steps ?? d.data().xp ?? 0 }));
   }
   const companies = (await db.collection('companies').get()).docs.map((d) => d.data());
-  // Desafio é semanal: basta olhar as semanas que começam perto do mês.
-  const from = caravan.addDays(`${month}-01`, -7);
-  const corners = (await db.collection('corners').where('weekStart', '>=', from).get()).docs.map(
-    (d) => d.data(),
-  );
+  const corners = await loadCorners(db, month);
   const goal = await loadGoal(db, month);
   return { people, leagueRows, companies, corners, goal };
+}
+
+/**
+ * Desafios que podem valer em [month]. Cenas: semanas que começam perto do
+ * mês. Fornalha: pelo dia jogado (`weekStart` é a segunda de quem criou, e
+ * o convite nasce até 3 dias antes: o do dia 1 pode ter a semana de 8 dias
+ * antes do mês).
+ */
+async function loadCorners(db, month) {
+  const from = caravan.addDays(`${month}-01`, -9);
+  const [byWeek, byDay] = await Promise.all([
+    db.collection('corners').where('weekStart', '>=', from).get(),
+    db.collection('corners')
+      .where('fornalhaDay', '>=', `${month}-01`)
+      .where('fornalhaDay', '<=', `${month}-31`)
+      .get(),
+  ]);
+  const out = new Map();
+  for (const d of [...byWeek.docs, ...byDay.docs]) out.set(d.id, d.data());
+  return [...out.values()];
 }
 
 /** Meta coletiva de [month], lida como o app lê (fetchCaravanGoal). */
@@ -621,6 +666,8 @@ module.exports = {
   chapterBook,
   READ_DAY_CAP,
   challengesDone,
+  loadCorners,
+  pairMembers,
   playedDays,
   mondayOfDay,
   pairActiveIn,

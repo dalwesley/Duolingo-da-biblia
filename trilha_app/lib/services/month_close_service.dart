@@ -83,6 +83,12 @@ class MonthTitle {
       winners.any((w) => w.uid == uid) ||
       pairs.any((p) => p.any((w) => w.uid == uid));
 
+  static List<dynamic>? _pairList(Object? p) {
+    if (p is List) return p;
+    if (p is Map && p['members'] is List) return p['members'] as List;
+    return null;
+  }
+
   static MonthTitle? fromMap(MonthAwardType type, Object? raw) {
     if (raw is! Map) return null;
     final winners = [
@@ -91,7 +97,10 @@ class MonthTitle {
     ];
     final pairs = [
       for (final p in (raw['pairs'] as List?) ?? const [])
-        if (p is List) [for (final w in p) MonthWinner.fromMap(w)],
+        // Cada dupla é {members: [...]} (o Firestore não grava lista dentro
+        // de lista); lista solta fica aceita por segurança.
+        if (_pairList(p) case final members?)
+          [for (final w in members) MonthWinner.fromMap(w)],
     ];
     if (winners.isEmpty && pairs.isEmpty) return null;
     return MonthTitle(

@@ -61,7 +61,7 @@ console.log('');
 line('Constante', t.constante, 'dias');
 line('Guardião', t.guardiao, 'capítulos', (w) => ` [${w.book}${w.hidden ? ', Bíblia escondida' : ''}]`);
 console.log(
-  `Companheiro: ${t.companheiro ? `${t.companheiro.pairs.map((p) => p.map(who).join(' + ')).join('; ')} — ${t.companheiro.value} dias juntos` : '(ninguém)'}`,
+  `Companheiro: ${t.companheiro ? `${t.companheiro.pairs.map((p) => monthClose.pairMembers(p).map(who).join(' + ')).join('; ')} — ${t.companheiro.value} dias juntos` : '(ninguém)'}`,
 );
 line('Desafiante', t.desafiante, 'desafios');
 console.log(`\n${APPLY && !res.skipped ? 'Gravado.' : 'Simulação: nada foi gravado.'}`);

@@ -195,7 +195,87 @@ test('Companheiro: days both did a scene; same pair twice counts once; ended pai
     ],
   });
   assert.equal(close.titles.companheiro.value, 2);
-  assert.deepEqual(close.titles.companheiro.pairs, [[{ uid: 'a', name: 'Ana' }, { uid: 'b', name: 'Bia' }]]);
+  assert.deepEqual(close.titles.companheiro.pairs, [
+    { members: [{ uid: 'a', name: 'Ana' }, { uid: 'b', name: 'Bia' }] },
+  ]);
+});
+
+/** O Firestore recusa lista dentro de lista em qualquer ponto do doc. */
+function hasNestedArray(v, inArray = false) {
+  if (Array.isArray(v)) return inArray || v.some((x) => hasNestedArray(x, true));
+  if (v && typeof v === 'object') return Object.values(v).some((x) => hasNestedArray(x, false));
+  return false;
+}
+
+test('the close document has no array inside an array (Firestore refuses it)', () => {
+  const people = new Map([
+    ['a', person('Ana', { completedOn: { s1: '2026-12-01', s2: '2026-12-02' } })],
+    ['b', person('Bia', { completedOn: { s3: '2026-12-01', s4: '2026-12-02' } })],
+    ['c', person('Caio', { completedOn: { s5: '2026-12-01' }, readOn: { 'gn:1': '2026-12-01' } })],
+  ]);
+  const close = M.buildClose('2026-12', {
+    people,
+    leagueRows: [{ uid: 'a', steps: 10 }],
+    companies: [{ hostId: 'a', guestId: 'b' }],
+  });
+  assert.ok(close.titles.companheiro);
+  assert.equal(hasNestedArray(close), false);
+  const awards = M.awardsByUid(close);
+  assert.equal(awards.get('a').find((x) => x.t === 'companheiro').with, 'b');
+  assert.equal(awards.get('b').find((x) => x.t === 'companheiro').with, 'a');
+  for (const list of awards.values()) assert.equal(hasNestedArray(list), false);
+});
+
+test('impossible dates never crash the close and never count', () => {
+  const people = new Map([
+    ['a', person('Ana', {
+      completedOn: { s1: '2026-12-00', s2: '2026-12-32', s3: '2026-12-05' },
+      readOn: { 'gn:1': '2026-12-00', 'gn:2': '2026-12-39' },
+    })],
+    ['b', person('Bia', { completedOn: { s4: '2026-12-05' } })],
+  ]);
+  const corners = [
+    { status: 'active', challengerId: 'a', opponentId: 'b', challengerDoneAt: '2026-12-00T10:00:00Z' },
+    { status: 'active', challengerId: 'b', opponentId: 'a', weekStart: '2026-12-00', challengerDoneAt: '2026-12-05T10:00:00Z' },
+    { status: 'active', kind: 'fornalha', fornalhaDay: '2026-12-32', challengerId: 'a', opponentId: 'b', challengerDoneAt: 'x' },
+  ];
+  const close = M.buildClose('2026-12', { people, corners });
+  assert.equal(close.titles.constante.value, 1);
+  assert.equal(close.titles.guardiao, undefined);
+  assert.equal(close.titles.desafiante, undefined);
+  assert.equal(M.mondayOfDay('2026-12-00'), null);
+});
+
+test('one broken person is left out; everybody else still closes', () => {
+  const broken = person('Ana');
+  Object.defineProperty(broken, 'record', { get() { throw new Error('boom'); } });
+  const people = new Map([
+    ['a', broken],
+    ['b', person('Bia', { completedOn: { s1: '2026-12-01' } })],
+  ]);
+  const close = M.buildClose('2026-12', { people, leagueRows: [{ uid: 'a', steps: 9 }, { uid: 'b', steps: 5 }] });
+  assert.deepEqual(close.skipped, ['a']);
+  assert.deepEqual(close.titles.constante.winners.map((w) => w.uid), ['b']);
+  assert.deepEqual(close.podium.all.map((e) => e.uid), ['b']);
+  assert.equal(people.size, 2);
+});
+
+test('loadCorners also finds Fornalha of day 1-2 created the month before', async () => {
+  const docs = {
+    w: { id: 'w', data: () => ({ weekStart: '2026-11-30' }) },
+    f: { id: 'f', data: () => ({ weekStart: '2026-11-23', kind: 'fornalha', fornalhaDay: '2026-12-01' }) },
+  };
+  const db = {
+    collection: () => ({
+      where(field, op, value) {
+        const q = { field, op, value, where: (f2, op2, v2) => ({ get: async () => ({ docs: [docs.f] }) }) };
+        q.get = async () => ({ docs: value <= '2026-11-23' ? [docs.w, docs.f] : [docs.w] });
+        return q;
+      },
+    }),
+  };
+  const list = await M.loadCorners(db, '2026-12');
+  assert.equal(list.length, 2);
 });
 
 test('no activity: no titles, nobody on the podium', () => {

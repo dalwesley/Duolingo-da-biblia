@@ -151,7 +151,7 @@ function legacyCompleted(record, completedOn, month) {
   const entries = Object.entries(completedOn || {}).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
   for (const [slug, day] of entries) {
     if (known.has(slug)) continue;
-    if (typeof day !== 'string' || !DAY_RE.test(day) || !day.startsWith(month)) continue;
+    if (!isDay(day) || !day.startsWith(month)) continue;
     if (since != null && day >= since) continue;
     if (!SLUG_RE.test(slug)) continue;
     if ((perDay[day] || 0) >= LEGACY_DAY_CAP) continue;
@@ -168,12 +168,23 @@ function legacyDays(record, completedOn, month) {
 
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
+/**
+ * Dia de calendário que existe ("YYYY-MM-DD"). Só o formato não basta:
+ * "2026-12-00" e "2026-12-32" passam no texto, ficam "dentro do mês" na
+ * comparação e quebram a conta de semana (data inválida).
+ */
+function isDay(v) {
+  if (typeof v !== 'string' || !DAY_RE.test(v)) return false;
+  const t = Date.parse(`${v}T12:00:00Z`);
+  return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === v;
+}
+
 /** Cenas por mês ("YYYY-MM" → n) de um mapa slug → "YYYY-MM-DD". */
 function scenesByMonth(completedOn) {
   const out = {};
   if (!completedOn || typeof completedOn !== 'object') return out;
   for (const day of Object.values(completedOn)) {
-    if (typeof day !== 'string' || !DAY_RE.test(day)) continue;
+    if (!isDay(day)) continue;
     const month = day.slice(0, 7);
     out[month] = (out[month] || 0) + 1;
   }
@@ -274,7 +285,7 @@ function isInt(v, min, max) {
  */
 function judgeEntry(key, entry, { today, index, nowMs }) {
   const e = entry && typeof entry === 'object' ? entry : {};
-  const d = typeof e.d === 'string' && DAY_RE.test(e.d) ? e.d : null;
+  const d = isDay(e.d) ? e.d : null;
   const out = { d: d || today, s: 0, at: nowMs };
   if (!d) return { ...out, x: 'date' };
   if (d < previousMonthStart(today) || d > addDays(today, DAYS_AHEAD)) {
@@ -315,7 +326,7 @@ const MAX_MODE_MULTIPLIER = Math.max(...Object.values(MODE_MULTIPLIERS));
  */
 function judgeReview(entry, { today, nowMs }) {
   const e = entry && typeof entry === 'object' ? entry : {};
-  const d = typeof e.d === 'string' && DAY_RE.test(e.d) ? e.d : null;
+  const d = isDay(e.d) ? e.d : null;
   const out = { d: d || today, s: 0, c: 0, at: nowMs };
   if (!d || d < previousMonthStart(today) || d > addDays(today, DAYS_AHEAD)) {
     return { ...out, x: 'date' };
@@ -625,6 +636,7 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
 }
 
 module.exports = {
+  isDay,
   DAILY_SCENE_CAP,
   DAY_RULES_FROM,
   dayCap,

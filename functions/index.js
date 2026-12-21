@@ -1320,47 +1320,63 @@ const monthClose = require('./month_close');
  * Dia 2 às 00:05 (Brasília): fecha o mês anterior (pódio + títulos) e avisa
  * só quem ganhou algo. Já fechado não muda (congelado).
  */
+/**
+ * Fecha o mês anterior e avisa quem ganhou. Mês já fechado não muda nem
+ * avisa de novo: a segunda e a terceira passada (settleCaravanMonthRetry)
+ * só agem se a primeira falhou.
+ */
+async function settleCaravanNow(run) {
+  const db = getFirestore();
+  const month = monthClose.monthToSettle(Date.now());
+  const res = await monthClose.settleMonth(db, FieldValue, month);
+  if (res.skipped) {
+    logger.info('caravana: mês já fechado', { month, run });
+    return;
+  }
+  const { close, inputs } = res;
+  logger.info('caravana: mês fechado', {
+    month,
+    run,
+    walkers: close.walkers,
+    winners: close.winnerIds.length,
+    titles: Object.keys(close.titles),
+    skipped: close.skipped || [],
+  });
+  for (const [uid, awards] of monthClose.awardsByUid(close)) {
+    const person = inputs.people.get(uid);
+    if (!person || !person.notifications) continue;
+    const token = await fcmTokenOf(db, uid);
+    if (!token || typeof token !== 'string') continue;
+    const { title, body } = monthClose.winnerCopy(month, awards, cornerPush.langOf({ settings: { language: person.lang } }));
+    try {
+      await getMessaging().send({
+        token,
+        notification: { title, body },
+        data: { action: 'home', type: 'caravana-mes', month },
+        android: {
+          priority: 'high',
+          notification: { channelId: 'trilha_habits', sound: 'default' },
+        },
+        apns: { payload: { aps: { sound: 'default' } } },
+      });
+    } catch (err) {
+      logger.warn('caravana: falha no push do mês', { uid, error: err.message });
+    }
+  }
+}
+
 exports.settleCaravanMonth = functions
   .runWith({ timeoutSeconds: 540, memory: '1GB' })
   .pubsub.schedule('5 0 2 * *')
   .timeZone('America/Sao_Paulo')
-  .onRun(async () => {
-    const db = getFirestore();
-    const month = monthClose.monthToSettle(Date.now());
-    const res = await monthClose.settleMonth(db, FieldValue, month);
-    if (res.skipped) {
-      logger.info('caravana: mês já fechado', { month });
-      return;
-    }
-    const { close, inputs } = res;
-    logger.info('caravana: mês fechado', {
-      month,
-      walkers: close.walkers,
-      winners: close.winnerIds.length,
-      titles: Object.keys(close.titles),
-    });
-    for (const [uid, awards] of monthClose.awardsByUid(close)) {
-      const person = inputs.people.get(uid);
-      if (!person || !person.notifications) continue;
-      const token = await fcmTokenOf(db, uid);
-      if (!token || typeof token !== 'string') continue;
-      const { title, body } = monthClose.winnerCopy(month, awards, cornerPush.langOf({ settings: { language: person.lang } }));
-      try {
-        await getMessaging().send({
-          token,
-          notification: { title, body },
-          data: { action: 'home', type: 'caravana-mes', month },
-          android: {
-            priority: 'high',
-            notification: { channelId: 'trilha_habits', sound: 'default' },
-          },
-          apns: { payload: { aps: { sound: 'default' } } },
-        });
-      } catch (err) {
-        logger.warn('caravana: falha no push do mês', { uid, error: err.message });
-      }
-    }
-  });
+  .onRun(() => settleCaravanNow('first'));
+
+// Segunda chance: se a passada das 00:05 falhou, fecha às 06:00 ou 12:00.
+exports.settleCaravanMonthRetry = functions
+  .runWith({ timeoutSeconds: 540, memory: '1GB' })
+  .pubsub.schedule('0 6,12 2 * *')
+  .timeZone('America/Sao_Paulo')
+  .onRun(() => settleCaravanNow('retry'));
 
 // ---- Fornalha: perguntas do dia (3; 7 no domingo), iguais para todos (ver fornalha.js) -----
 

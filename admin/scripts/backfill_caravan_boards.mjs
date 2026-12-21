@@ -99,8 +99,8 @@ for (const [key, { a, b, companies }] of byPair) {
   }
 }
 
-const from = caravan.addDays(`${month}-01`, -7);
-const corners = (await db.collection('corners').where('weekStart', '>=', from).get()).docs.map((d) => d.data());
+// Mesma busca do fechamento (inclui a Fornalha do dia 1-2 criada no mês anterior).
+const corners = await monthClose.loadCorners(db, month);
 for (const ref of await db.collection(`caravanScenes/${month}/pairs`).listDocuments()) {
   if (!pairRows.has(ref.id)) writes.push({ ref, data: null });
 }

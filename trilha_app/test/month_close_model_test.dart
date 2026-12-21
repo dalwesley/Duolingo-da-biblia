@@ -36,10 +36,12 @@ void main() {
         'companheiro': {
           'value': 10,
           'pairs': [
-            [
-              {'uid': 'b', 'name': 'Bia'},
-              {'uid': 'e', 'name': 'Edu'},
-            ],
+            {
+              'members': [
+                {'uid': 'b', 'name': 'Bia'},
+                {'uid': 'e', 'name': 'Edu'},
+              ],
+            },
           ],
         },
         'desconhecido': {'value': 1, 'winners': []},
