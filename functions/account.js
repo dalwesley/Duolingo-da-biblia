@@ -9,12 +9,13 @@
  * Fica só a lápide `deletedAccounts/{uid}` (sem dado pessoal), para eventos
  * atrasados de compra não recriarem o perfil.
  *
- * Grupo com outros membros passa a liderança; companhia com parceiro promove
- * o parceiro a anfitrião — os outros não perdem o que construíram.
+ * Grupo com outros membros passa a liderança; companhia com parceiro é
+ * encerrada para os dois, como quando alguém sai pelo app.
  */
 
-const { FieldValue, FieldPath } = require('firebase-admin/firestore');
+const { FieldValue } = require('firebase-admin/firestore');
 const { TOMBSTONES } = require('./revenuecat');
+const { handOffRoom } = require('./room_heir');
 
 const TIERS = ['0', '1', '2', '3', '4'];
 
@@ -63,11 +64,16 @@ async function rankingRefs(db, uid) {
 }
 
 /**
- * Sai de cada grupo; se liderava, passa a liderança ou, sem mais ninguém,
- * apaga o grupo vazio (exclusão de conta). Com `closeEmpty` (banimento) o
- * grupo vazio é só encerrado (closedAt), como no app: nada é apagado.
+ * Sai de cada grupo. Se liderava, passa a liderança antes de sair da lista
+ * (mesma ordem do app: room_heir.js) — o gatilho de saída vê que o líder já
+ * mudou e não faz nada. Sem mais ninguém: na exclusão de conta o grupo vazio
+ * é apagado; com `closeEmpty` (banimento) é só encerrado (closedAt), como no
+ * app: nada é apagado.
+ *
+ * `keepRemoved` (banimento): a marca `removed/{uid}` de quem o líder tirou
+ * fica — sem ela a pessoa voltaria pelo código depois de reativada.
  */
-async function leaveRooms(db, uid, { closeEmpty = false } = {}) {
+async function leaveRooms(db, uid, { closeEmpty = false, keepRemoved = false } = {}) {
   const rooms = await db.collection('rooms').listDocuments();
   for (const room of rooms) {
     const member = room.collection('members').doc(uid);
@@ -75,87 +81,61 @@ async function leaveRooms(db, uid, { closeEmpty = false } = {}) {
     const owns = roomSnap.exists && roomSnap.get('ownerId') === uid;
     if (!memberSnap.exists && !owns) continue;
 
+    if (owns) {
+      const result = await handOffRoom(db, room, uid, { closeEmpty });
+      if (result === 'empty') {
+        await db.recursiveDelete(room);
+        continue;
+      }
+    }
+
     await member.delete();
     await room.collection('nudges').doc(uid).delete();
-    await room.collection('removed').doc(uid).delete();
+    if (!keepRemoved) await room.collection('removed').doc(uid).delete();
     // Respostas às perguntas do propósito (answers/{planId_dia}/by/{uid}).
     const answerDays = await room.collection('answers').listDocuments();
     await Promise.all(
       answerDays.map((day) => day.collection('by').doc(uid).delete()),
     );
-    if (!owns) continue;
-
-    const others = await room
-      .collection('members')
-      .where(FieldPath.documentId(), '!=', uid)
-      .limit(1)
-      .get();
-    if (others.empty && closeEmpty) {
-      if (roomSnap.get('closedAt') == null) {
-        await room.update({
-          closedAt: FieldValue.serverTimestamp(),
-          closedBy: uid,
-          closedByName: roomSnap.get('ownerName') || '',
-          updatedAt: FieldValue.serverTimestamp(),
-        });
-      }
-    } else if (others.empty) {
-      await db.recursiveDelete(room);
-    } else {
-      const heir = others.docs[0];
-      await room.update({
-        ownerId: heir.id,
-        ownerName: heir.get('name') || '',
-        updatedAt: FieldValue.serverTimestamp(),
-      });
-    }
   }
 }
 
-/** Mesma regra de `BackendService.leaveCompanion` no app. */
-async function leaveCompanions(db, uid) {
+/**
+ * Encerra as companhias de [uid] como o app faz ao sair
+ * (`BackendService.leaveCompanion`): `endedAt` + `endedBy`, a dupla acaba
+ * para os dois e o parceiro vê no próximo refresh. Não "reabre" a vaga:
+ * as regras não deixam outra pessoa entrar numa companhia que já teve par
+ * (guestJoinedAt fica) e o Cordão seguiria com os dias da dupla antiga.
+ * Convite aberto (sem parceiro) é apagado.
+ *
+ * `scrubName` (exclusão de conta): tira o nome de quem saiu do doc.
+ */
+async function leaveCompanions(db, uid, { scrubName = false } = {}) {
   const [hosted, guested] = await Promise.all([
     db.collection('companies').where('hostId', '==', uid).get(),
     db.collection('companies').where('guestId', '==', uid).get(),
   ]);
 
-  for (const doc of hosted.docs) {
-    const data = doc.data();
-    if (data.guestId) {
-      await doc.ref.set(
-        {
-          hostId: data.guestId,
-          hostName: data.guestName || null,
-          guestId: null,
-          guestName: null,
-          hostLastWalk: data.guestLastWalk || null,
-          guestLastWalk: null,
-          hostLastSeen: data.guestLastSeen || null,
-          guestLastSeen: null,
-          hostWeeklySteps: data.guestWeeklySteps || 0,
-          guestWeeklySteps: 0,
-          updatedAt: FieldValue.serverTimestamp(),
-        },
-        { merge: true },
-      );
-    } else {
-      await doc.ref.delete();
+  const ended = [];
+  for (const [side, snap] of [['host', hosted], ['guest', guested]]) {
+    for (const doc of snap.docs) {
+      const data = doc.data() || {};
+      if (side === 'host' && !data.guestId && data.endedAt == null) {
+        await doc.ref.delete();
+        continue;
+      }
+      const patch = {};
+      if (data.endedAt == null) {
+        patch.endedAt = FieldValue.serverTimestamp();
+        patch.endedBy = uid;
+        patch.updatedAt = FieldValue.serverTimestamp();
+        ended.push(doc.id);
+      }
+      if (scrubName && data[`${side}Name`] != null) patch[`${side}Name`] = null;
+      if (Object.keys(patch).length) await doc.ref.update(patch);
     }
   }
-
-  for (const doc of guested.docs) {
-    await doc.ref.set(
-      {
-        guestId: null,
-        guestName: null,
-        guestLastWalk: null,
-        guestLastSeen: null,
-        guestWeeklySteps: 0,
-        updatedAt: FieldValue.serverTimestamp(),
-      },
-      { merge: true },
-    );
-  }
+  return ended;
 }
 
 async function participantDocs(db, collection, uid) {
@@ -275,7 +255,7 @@ async function purgeUserData(db, uid, logger) {
     ['fechamentos', () => scrubMonthCloses(db, uid)],
     ['placares', async () => deleteRefs(db, await rankingRefs(db, uid))],
     ['grupos', () => leaveRooms(db, uid)],
-    ['companhias', () => leaveCompanions(db, uid)],
+    ['companhias', () => leaveCompanions(db, uid, { scrubName: true })],
     ['convites', async () => deleteRefs(db, await participantDocs(db, 'roomInvites', uid))],
     ['esquinas', async () => deleteRefs(db, await participantDocs(db, 'corners', uid))],
     ['passes', async () => deleteRefs(db, await trailGiftRefs(db, uid))],
@@ -297,4 +277,11 @@ async function purgeUserData(db, uid, logger) {
   return failed;
 }
 
-module.exports = { purgeUserData, rankingRefs, deleteRefs, scrubMonthCloses, leaveRooms };
+module.exports = {
+  purgeUserData,
+  rankingRefs,
+  deleteRefs,
+  scrubMonthCloses,
+  leaveRooms,
+  leaveCompanions,
+};

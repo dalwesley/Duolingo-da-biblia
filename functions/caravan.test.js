@@ -104,18 +104,21 @@ test('acceptLog keeps the first verdict and prunes old entries', () => {
 });
 
 test('monthTotals sums every accepted scene of the month', () => {
+  const t = (iso, n) => Date.parse(`${iso}T15:00:00Z`) + n;
   const record = {
-    a: { d: '2026-12-01', s: 100, at: 1 },
-    b: { d: '2026-12-01', s: 100, at: 2 },
-    c: { d: '2026-12-01', s: 100, at: 3 },
-    d: { d: '2026-12-01', s: 300, at: 4 },
-    e: { d: '2026-12-02', s: 50, at: 5 },
-    f: { d: '2026-12-02', s: 0, at: 6, x: 'date' },
-    g: { d: '2026-11-30', s: 70, at: 0 },
+    a: { d: '2026-12-01', s: 100, at: t('2026-12-01', 1) },
+    b: { d: '2026-12-01', s: 100, at: t('2026-12-01', 2) },
+    c: { d: '2026-12-01', s: 100, at: t('2026-12-01', 3) },
+    d: { d: '2026-12-01', s: 300, at: t('2026-12-01', 4) },
+    e: { d: '2026-12-02', s: 50, at: t('2026-12-02', 5) },
+    f: { d: '2026-12-02', s: 0, at: t('2026-12-02', 6), x: 'date' },
+    g: { d: '2026-11-30', s: 70, at: t('2026-11-30', 0) },
   };
+  // old2: build antigo, antes do 1º registro (30/11) = vale. old1: depois
+  // do registro, sem entrada (dia da Caminhada ou cena ligada) = não vale.
   const completedOn = { old1: '2026-12-05', old2: '2026-11-03' };
   const dec = C.monthTotals(record, completedOn, '2026-12');
-  assert.deepEqual([dec.steps, dec.days], [650, 3]);
+  assert.deepEqual([dec.steps, dec.days], [650, 2]);
   const nov = C.monthTotals(record, completedOn, '2026-11');
   assert.deepEqual([nov.steps, nov.days], [70, 2]);
 });
@@ -273,9 +276,10 @@ test('monthScenes counts each mode of a scene once, never the first twice', () =
     'gn-4': '2026-12-01',
     'gn-3': '2026-11-02',
   };
-  // gn-1: 2 leituras; gn-2: só missionCompletedOn (registro recusado) = 1;
-  // gn-4: build antigo = 1; gn-3 fora do mês.
-  assert.equal(C.monthScenes(record, completedOn, '2026-12'), 4);
+  // gn-1: 2 leituras; gn-2: registro recusado não volta pelo
+  // missionCompletedOn; gn-4: build antigo (registro sem hora) = 1; gn-3
+  // fora do mês.
+  assert.equal(C.monthScenes(record, completedOn, '2026-12'), 3);
   assert.equal(C.monthScenes(undefined, undefined, '2026-12'), 0);
 });
 
@@ -439,4 +443,30 @@ test('late scene pays steps but makes no day', () => {
   assert.equal(t.days, 3); // 10, 08 e o dia da cena antiga sem registro
   assert.equal(t.prize, 10 + 10);
   assert.deepEqual(C.sceneDayList(record, completedOn, '2027-01'), ['2027-01-03', '2027-01-08', '2027-01-10']);
+});
+
+test('after the first record, completedOn days without an entry do not count', () => {
+  const at = Date.parse('2026-12-10T15:00:00Z');
+  const record = {
+    // Dia da Caminhada: o registro usa a chave do dia, não o slug real.
+    'advento-2026:d05@semente': { d: '2026-12-15', s: 100, at: Date.parse('2026-12-22T15:00:00Z'), late: true },
+    'gn-1@semente': { d: '2026-12-10', s: 100, at },
+  };
+  const completedOn = {
+    'gn-1': '2026-12-10',
+    'fp-05': '2026-12-15', // slug real do dia da Caminhada (relógio voltado)
+    'promessa-04': '2026-12-10', // cena ligada, não jogada
+    'gn-old': '2026-12-03', // build antigo, antes do registro
+  };
+  assert.equal(C.monthScenes(record, completedOn, '2026-12'), 3); // gn-1, d05, gn-old
+  const t = C.monthTotals(record, completedOn, '2026-12');
+  assert.equal(t.days, 2); // 10 e 03; o 15 é atrasado e não volta pelo slug real
+  assert.deepEqual(C.sceneDayList(record, completedOn, '2026-12'), ['2026-12-03', '2026-12-10']);
+});
+
+test('isSeasonDaySlug accepts any Advent year up to 28 days', () => {
+  assert.equal(C.judgeEntry('advento-2027:d03@semente', { d: '2026-12-02', c: 5, t: 5, s: 50 },
+    { today: '2026-12-02', index: INDEX, nowMs: NOW }).x, undefined);
+  assert.equal(C.judgeEntry('advento-2027:d29@semente', { d: '2026-12-02', c: 5, t: 5, s: 50 },
+    { today: '2026-12-02', index: INDEX, nowMs: NOW }).x, 'slug');
 });

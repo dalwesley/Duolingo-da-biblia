@@ -102,6 +102,15 @@ test('suspender desliga o login, grava estado, histórico e fecha a denúncia', 
   assert.equal(db.docs.get('user_reports/r1').status, 'actioned');
 });
 
+test('inativar sai dos grupos e encerra as companhias (estado banned)', async () => {
+  const db = fakeDb({ ...seed });
+  const auth = fakeAuth();
+  await M.moderate(deps(db, auth), admin, { uid: 'u1', action: 'ban', reason: 'spam' });
+  assert.equal(db.docs.get('moderation/u1').state, 'banned');
+  assert.equal(db.log[0].details.rooms, 'left');
+  assert.deepEqual(db.log[0].details.companies, []);
+});
+
 test('prazo de suspensão fora da lista é recusado', async () => {
   const db = fakeDb(seed);
   await assert.rejects(

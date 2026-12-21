@@ -58,13 +58,15 @@ test('challengesDone counts each side that reached the challenge in the month', 
       { status: 'pending', kind: 'fornalha', fornalhaDay: '2026-12-10', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-10T10:00:00' },
       { status: 'declined', kind: 'fornalha', fornalhaDay: '2026-12-11', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-11T10:00:00' },
       // Relógio do aparelho fora da semana do desafio: não conta.
+      // Segunda seguinte (dia 8 da semana) também não.
+      { status: 'settled', weekStart: '2026-12-07', challengerId: 'e', opponentId: 'f', challengerDoneAt: '2026-12-14T00:30:00', opponentDoneAt: '2026-12-13T23:30:00' },
       { status: 'settled', weekStart: '2026-11-02', challengerId: 'c', opponentId: 'd', challengerDoneAt: '2026-12-01T10:00:00' },
       // Fornalha aceita vale no dia combinado, não no relógio.
       { status: 'settled', kind: 'fornalha', fornalhaDay: '2026-12-12', challengerId: 'd', opponentId: 'c', challengerDoneAt: '2027-03-01T10:00:00' },
     ],
     '2026-12',
   );
-  assert.deepEqual(count, { a: 2, b: 1, d: 1 });
+  assert.deepEqual(count, { a: 2, b: 1, d: 1, f: 1 });
 });
 
 test('pairActiveIn: a pair that ended before the month does not count', () => {
@@ -229,4 +231,39 @@ test('winners carry their face (photo or portrait style) next to the name', () =
   assert.equal(podium.find((e) => e.uid === 'b').portrait, 'illustrated');
   assert.equal(podium.find((e) => e.uid === 'b').photo, undefined);
   assert.equal(close.titles.constante.winners.find((w) => w.uid === 'a').photo, 'https://x/a.jpg');
+});
+
+test('pairWindow / pairTogetherDays: only days inside the pair period count', () => {
+  const ts = (iso) => ({ toMillis: () => Date.parse(iso) });
+  // Entrou dia 10 às 10h BRT, saiu dia 20 às 23h BRT (dia 21 em UTC).
+  const c = { guestJoinedAt: ts('2026-12-10T13:00:00Z'), endedAt: ts('2026-12-21T02:00:00Z') };
+  assert.deepEqual(M.pairWindow(c), { from: '2026-12-10', to: '2026-12-20' });
+  // Sem guestJoinedAt: createdAt.
+  assert.equal(M.pairWindow({ createdAt: '2026-12-05T12:00:00Z' }).from, '2026-12-05');
+  assert.deepEqual(M.pairWindow({}), { from: null, to: null });
+
+  const a = ['2026-12-02', '2026-12-10', '2026-12-15', '2026-12-20', '2026-12-21'];
+  const b = new Set(a);
+  assert.equal(M.pairTogetherDays([c], a, b), 3);
+  assert.equal(M.pairTogetherDays([{}], a, b), 5);
+  assert.equal(M.pairTogetherDays([], a, b), 0);
+  // Refez a Companhia: soma os dois períodos.
+  const again = { guestJoinedAt: ts('2026-12-21T12:00:00Z') };
+  assert.equal(M.pairTogetherDays([c, again], a, b), 4);
+});
+
+test('Companheiro counts only the days of the pair period', () => {
+  const ts = (iso) => ({ toMillis: () => Date.parse(iso) });
+  const days = { s1: '2026-12-01', s2: '2026-12-02', s3: '2026-12-03', s4: '2026-12-04' };
+  const people = new Map([
+    ['a', person('Ana', { completedOn: days })],
+    ['b', person('Bia', { completedOn: days })],
+  ]);
+  const close = M.buildClose('2026-12', {
+    people,
+    companies: [
+      { hostId: 'a', guestId: 'b', guestJoinedAt: ts('2026-12-02T12:00:00Z'), endedAt: ts('2026-12-03T12:00:00Z') },
+    ],
+  });
+  assert.equal(close.titles.companheiro.value, 2);
 });

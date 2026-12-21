@@ -9,6 +9,7 @@ const { logger } = require('firebase-functions');
 const { defineSecret } = require('firebase-functions/params');
 const { isAllowed } = require('./content_filter');
 const cornerPush = require('./corner_push');
+const roomHeir = require('./room_heir');
 
 /**
  * Token FCM do peregrino: `users/{uid}/private/data` (app novo) ou
@@ -220,10 +221,25 @@ exports.syncRoomMemberCount = functions.https.onCall(async (data, context) => {
   return { count: await syncRoomMemberCount(db, code) };
 });
 
+/**
+ * Saiu da lista. Se era o líder de um grupo aberto, a liderança passa para
+ * quem caminhou por último (empate: quem entrou antes); sem mais ninguém,
+ * o grupo é encerrado. O app novo passa a liderança antes de sair — aí o
+ * líder já mudou e nada acontece aqui; apps antigos (até 1.1.1) saíam sem
+ * passar e deixavam o grupo sem dono.
+ */
 exports.onRoomMemberDelete = functions.firestore
   .document('rooms/{code}/members/{uid}')
   .onDelete(async (_snap, context) => {
-    await syncRoomMemberCount(getFirestore(), context.params.code);
+    const { code, uid } = context.params;
+    const db = getFirestore();
+    try {
+      const result = await roomHeir.handOffRoom(db, db.doc(`rooms/${code}`), uid, { closeEmpty: true });
+      if (result !== 'noop') logger.info('grupo: líder saiu', { code, uid, result });
+    } catch (e) {
+      logger.error('grupo: não passei a liderança', { code, uid, error: e.message });
+    }
+    await syncRoomMemberCount(db, code);
   });
 
 exports.onRoomMemberCreate = functions.firestore
@@ -435,9 +451,28 @@ exports.onCornerInvite = functions.firestore
       logger.info('convite de desafio sem token FCM', { toId });
       return;
     }
+    // Um push por par a cada 6 h: convite cancelado e refeito em série não
+    // vira spam. Registro só do servidor (`cornerPushLog`, sem regra).
+    const logRef = db.doc(`cornerPushLog/${cornerPush.pushPairKey(fromId, toId)}`);
+    const nowMs = Date.now();
+    const allowed = await db.runTransaction(async (tx) => {
+      const last = await tx.get(logRef);
+      if (!cornerPush.pushAllowed(last.exists ? last.data().lastMs : null, nowMs)) return false;
+      tx.set(logRef, { fromId, toId, lastMs: nowMs, at: FieldValue.serverTimestamp() });
+      return true;
+    });
+    if (!allowed) {
+      logger.info('convite de desafio: push recente para o mesmo par, sem push', { toId });
+      return;
+    }
+    // Nome do perfil de quem chamou, não o campo do doc (que o aparelho
+    // escreve): título do push não vira texto livre.
+    const from = await db.doc(`users/${fromId}`).get();
+    const fromData = from.exists ? from.data() : {};
     const { title, body } = cornerPush.inviteCopy(
       corner,
       cornerPush.langOf(priv.data()),
+      String(fromData.name || fromData.displayName || ''),
     );
     try {
       await getMessaging().send({
@@ -470,7 +505,9 @@ exports.onRoomInvite = functions.firestore
     const after = change.after.exists ? change.after.data() : null;
     if (!after || after.status !== 'pending') return;
     const before = change.before.exists ? change.before.data() : null;
-    if (before && before.status === 'pending') return;
+    // Pendente que continua pendente não chama de novo — a não ser que o
+    // líder tenha assumido o convite de outro membro.
+    if (before && before.status === 'pending' && before.fromUid === after.fromUid) return;
 
     const toId = (after.toUid || '').trim();
     const fromId = (after.fromUid || '').trim();
@@ -1231,7 +1268,7 @@ exports.onCornerBoards = functions.firestore
     // Desafio Fornalha: o placar que vale é o que o servidor corrigiu.
     if (after?.kind === 'fornalha') {
       try {
-        await fornalha.verifyCorner(getFirestore(), change.after.ref, after);
+        await fornalha.verifyCorner(getFirestore(), change.after.ref, after, { FieldValue });
       } catch (err) {
         logger.error('desafio fornalha: conferir placar falhou', { err });
       }
@@ -1303,6 +1340,14 @@ exports.fornalhaTick = functions
   .onRun(async () => {
     const created = await fornalha.ensureDays(getFirestore(), FieldValue, Date.now(), logger);
     if (created.length) logger.info('fornalha: dias gravados', { created });
+    // Desafios Fornalha de dias já fechados: lado sem entrega no servidor
+    // volta a "não jogou" e o desafio ganha verifiedAt (o app paga a aposta).
+    try {
+      const swept = await fornalha.sweepClosedCorners(getFirestore(), FieldValue, Date.now(), logger);
+      if (swept.length) logger.info('desafio fornalha: varredura', { swept });
+    } catch (err) {
+      logger.error('desafio fornalha: varredura falhou', { err });
+    }
   });
 
 /** Entrega da Fornalha: corrige no servidor e grava uma vez por dia. */
@@ -1317,8 +1362,9 @@ exports.fornalhaSubmit = functions.https.onCall(async (data, context) => {
       data || {},
     );
     if (!res.already) {
-      // Desafio Fornalha do dia: troca o placar do aparelho pelo corrigido.
-      await fornalha.verifyCornersOf(getFirestore(), context.auth.uid, data.day)
+      // Desafio Fornalha do dia: troca o placar do aparelho pelo corrigido e
+      // preenche o lado de quem jogou sem internet (não perde por W.O.).
+      await fornalha.verifyCornersOf(getFirestore(), context.auth.uid, data.day, { FieldValue })
         .catch((err) => logger.error('desafio fornalha: conferir após entrega falhou', { err }));
     }
     return res;

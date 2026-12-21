@@ -136,11 +136,28 @@ test('grade compares option ids and order lists', () => {
 
 function fakeDb(seed = {}) {
   const docs = new Map(Object.entries(seed));
-  const snap = (path) => ({ exists: docs.has(path), id: path.split('/').pop(), data: () => docs.get(path) });
-  const doc = (path) => ({
+  const DEL = { __delete: true };
+  const merge = (cur, patch) => {
+    const out = { ...(cur || {}) };
+    for (const [k, v] of Object.entries(patch)) {
+      if (v === DEL) delete out[k];
+      else out[k] = v;
+    }
+    return out;
+  };
+  // eslint-disable-next-line prefer-const
+  let doc;
+  const snap = (path) => ({
+    exists: docs.has(path),
+    id: path.split('/').pop(),
+    ref: doc(path),
+    data: () => docs.get(path),
+    get: (f) => (docs.get(path) || {})[f],
+  });
+  doc = (path) => ({
     path,
     get: async () => snap(path),
-    set: async (data) => docs.set(path, data),
+    set: async (data, opts) => docs.set(path, opts?.merge ? merge(docs.get(path), data) : data),
     update: async (patch) => docs.set(path, { ...(docs.get(path) || {}), ...patch }),
   });
   const list = (path, filters = []) => async () => ({
@@ -170,7 +187,7 @@ function fakeDb(seed = {}) {
     docs,
     doc,
     collection,
-    FieldValue: { serverTimestamp: () => 'ts', increment: inc },
+    FieldValue: { serverTimestamp: () => 'ts', increment: inc, delete: () => DEL },
     runTransaction: async (fn) =>
       fn({
         get: (ref) => ref.get(),
@@ -453,4 +470,119 @@ test('submit with nothing sent still counts the checked answers', async () => {
   await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'b' });
   const r = await F.submit(ctx(db), 'u1', { day: '2026-12-02', answers: {} });
   assert.deepEqual([r.score, r.grid], [1, '100']);
+});
+
+test('submit needs an answer to a question of the day, not any key', async () => {
+  const db = fakeDb(seedHiddenDay());
+  await assert.rejects(
+    F.submit(ctx(db), 'u1', { day: '2026-12-02', answers: { junk: 'a', other: ['x'] } }),
+    (e) => e.reason === 'no_answers',
+  );
+  await assert.rejects(
+    F.submit(ctx(db), 'u1', { day: '2026-12-02', answers: { h1: '', h2: [] } }),
+    (e) => e.reason === 'no_answers',
+  );
+  assert.equal(db.docs.has('fornalha/2026-12-02/players/u1'), false);
+  const r = await F.submit(ctx(db), 'u1', { day: '2026-12-02', answers: { junk: 'a', h2: 'false' } });
+  assert.equal(r.grid, '010');
+});
+
+// ---- Desafio Fornalha: lado sem entrega, preencher, verifiedAt ----------------
+
+const fCorner = (extra = {}) => ({
+  kind: 'fornalha', fornalhaDay: '2026-12-02', status: 'active',
+  challengerId: 'a', opponentId: 'b', participantIds: ['a', 'b'],
+  ...extra,
+});
+
+test('dayClosed: yesterday closes at noon Brasília, today never', () => {
+  assert.equal(F.dayClosed('2026-12-02', NOW), false);
+  assert.equal(F.dayClosed('2026-12-02', Date.parse('2026-12-03T14:00:00Z')), false);
+  assert.equal(F.dayClosed('2026-12-02', Date.parse('2026-12-03T15:00:00Z')), true);
+  assert.equal(F.dayClosed('2026-12-01', NOW), true);
+  assert.equal(F.dayClosed('2026-12-03', NOW), false);
+});
+
+test('cornerFix: closed day resets a side with no server result; fill an empty accepted side', () => {
+  const forged = fCorner({
+    challengerDoneAt: 'x', challengerCorrect: 3, challengerTotal: 3, challengerDaySteps: 30,
+    opponentDoneAt: 'y', opponentCorrect: 1, opponentTotal: 3, opponentDaySteps: 10,
+  });
+  const results = { b: { score: 1, total: 3, steps: 10 } };
+  // Dia aberto: ainda pode chegar (entrega pendente), não mexe.
+  assert.deepEqual(F.cornerFix(forged, results), {});
+  assert.equal(F.cornerFinal(forged, results), false);
+  // Fechado: o lado forjado volta a "não jogou".
+  assert.deepEqual(F.cornerFix(forged, results, { closed: true }), {
+    challengerDoneAt: null, challengerCorrect: null, challengerTotal: null, challengerDaySteps: null,
+  });
+  // Lado vazio com entrega no servidor: preenche e fecha (o outro já chegou).
+  const empty = fCorner({ opponentDoneAt: 'y', opponentCorrect: 1, opponentTotal: 3, opponentDaySteps: 10 });
+  const both = { a: { score: 2, total: 3, steps: 20, at: '2026-12-02T13:00:00.000Z' }, ...results };
+  assert.deepEqual(F.cornerFix(empty, both), {
+    challengerDoneAt: '2026-12-02T13:00:00.000Z',
+    challengerCorrect: 2, challengerTotal: 3, challengerDaySteps: 20,
+    status: 'settled',
+  });
+  // Convite ainda pendente ou lado que saiu: não preenche.
+  assert.deepEqual(F.cornerFix({ ...empty, status: 'pending' }, both), {});
+  assert.deepEqual(F.cornerFix({ ...empty, withdrawnBy: 'a' }, both), {});
+});
+
+test('verifyCorner: matching sides get verifiedAt; forged side reset after the close', async () => {
+  const db = fakeDb({
+    'fornalha/2026-12-02/players/a': { score: 1, total: 3, steps: 10, at: '2026-12-02T12:00:00.000Z' },
+    'fornalha/2026-12-02/players/b': { score: 2, total: 3, steps: 20, at: '2026-12-02T13:00:00.000Z' },
+    'corners/c1': fCorner({
+      challengerDoneAt: 'x', challengerCorrect: 3, challengerTotal: 3, challengerDaySteps: 30,
+      opponentDoneAt: 'y', opponentCorrect: 2, opponentTotal: 3, opponentDaySteps: 20,
+    }),
+    // Só "a" jogou de verdade; "b" escreveu o lado à mão.
+    'corners/c2': fCorner({
+      challengerDoneAt: 'x', challengerCorrect: 1, challengerTotal: 3, challengerDaySteps: 10,
+      opponentDoneAt: 'y', opponentCorrect: 3, opponentTotal: 3, opponentDaySteps: 30,
+      opponentId: 'z', participantIds: ['a', 'z'],
+    }),
+  });
+  const opts = { FieldValue: db.FieldValue, nowMs: NOW };
+  await F.verifyCorner(db, db.doc('corners/c1'), db.docs.get('corners/c1'), opts);
+  const c1 = db.docs.get('corners/c1');
+  assert.deepEqual([c1.challengerCorrect, c1.challengerDaySteps, c1.verifiedAt], [1, 10, 'ts']);
+  // c2 com o dia aberto: z ainda pode entregar, nada de verifiedAt.
+  await F.verifyCorner(db, db.doc('corners/c2'), db.docs.get('corners/c2'), opts);
+  assert.equal(db.docs.get('corners/c2').verifiedAt, undefined);
+  assert.equal(db.docs.get('corners/c2').opponentCorrect, 3);
+  // Varredura depois do meio-dia seguinte: z volta a "não jogou" e fecha.
+  const after = Date.parse('2026-12-03T16:00:00Z');
+  const swept = await F.sweepClosedCorners(db, db.FieldValue, after);
+  assert.deepEqual(swept, ['c2']);
+  const c2 = db.docs.get('corners/c2');
+  assert.equal('opponentDoneAt' in c2, false);
+  assert.equal('opponentCorrect' in c2, false);
+  assert.equal(c2.challengerCorrect, 1);
+  assert.equal(c2.verifiedAt, 'ts');
+  // De novo: já conferido, não mexe.
+  assert.deepEqual(await F.sweepClosedCorners(db, db.FieldValue, after), []);
+});
+
+test('verifyCornersOf after an offline submit fills the empty side (no walkover)', async () => {
+  const db = fakeDb({
+    ...seedHiddenDay(),
+    'fornalha/2026-12-02/players/u2': { score: 1, total: 3, steps: 10, at: '2026-12-02T12:00:00.000Z' },
+    'corners/c3': fCorner({
+      challengerId: 'u1', opponentId: 'u2', participantIds: ['u1', 'u2'],
+      opponentDoneAt: 'y', opponentCorrect: 1, opponentTotal: 3, opponentDaySteps: 10,
+    }),
+  });
+  // Fake: array-contains vira igualdade; filtra pelo campo dia aqui.
+  db.collection = ((orig) => (path) => (path === 'corners'
+    ? { where: () => ({ get: async () => ({ docs: [await db.doc('corners/c3').get()] }) }) }
+    : orig(path)))(db.collection);
+  const at11 = Date.parse('2026-12-03T14:00:00Z');
+  await F.submit(ctx(db, at11), 'u1', { day: '2026-12-02', answers: { h1: 'b', h2: 'false', h3: 'x' } });
+  await F.verifyCornersOf(db, 'u1', '2026-12-02', { FieldValue: db.FieldValue, nowMs: at11 });
+  const c3 = db.docs.get('corners/c3');
+  assert.equal(typeof c3.challengerDoneAt, 'string');
+  assert.deepEqual([c3.challengerCorrect, c3.challengerTotal, c3.challengerDaySteps], [2, 3, 20]);
+  assert.deepEqual([c3.status, c3.verifiedAt], ['settled', 'ts']);
 });

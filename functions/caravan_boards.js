@@ -6,7 +6,8 @@
  * - Leitura (Guardião): `caravanScenes/{mês}/readers/{uid}` {chapters, book}.
  * - Desafio (Desafiante): `caravanScenes/{mês}/challengers/{uid}` {done}.
  * - Companhia (Companheiro): `caravanScenes/{mês}/pairs/{a|b}`
- *   {members: [a, b], days} — dias em que os dois fizeram cena.
+ *   {members: [a, b], days} — dias em que os dois fizeram cena, dentro do
+ *   período da dupla (de quando o par entrou até o fim).
  *
  * O fechamento continua recalculando tudo dos dados de origem; estes docs
  * só mostram o mês correndo. Bíblia escondida no perfil: o app esconde o
@@ -115,9 +116,16 @@ async function syncPairs(db, uid, months, FieldValue) {
     }
     for (const [other, companies] of partners) {
       const ref = db.doc(`caravanScenes/${month}/pairs/${pairKey(uid, other)}`);
-      if (!companies.some((c) => monthClose.pairActiveIn(c, month))) continue;
+      const active = companies.filter((c) => monthClose.pairActiveIn(c, month));
+      if (!active.length) continue;
       const theirs = await db.doc(`caravanScenes/${month}/walkers/${other}`).get();
-      const days = togetherDays(myDays, theirs.exists ? theirs.data().sceneDays : []);
+      // Só os dias dentro do período da dupla (entrada → fim), como no
+      // fechamento do mês.
+      const days = monthClose.pairTogetherDays(
+        active,
+        myDays,
+        theirs.exists ? theirs.data().sceneDays : [],
+      );
       if (days > 0) {
         await ref.set({
           members: [uid, other].sort(),

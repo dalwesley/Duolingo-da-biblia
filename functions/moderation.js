@@ -28,7 +28,7 @@
  */
 
 const { FieldValue, Timestamp } = require('firebase-admin/firestore');
-const { rankingRefs, leaveRooms } = require('./account');
+const { rankingRefs, leaveRooms, leaveCompanions } = require('./account');
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
 
@@ -309,12 +309,22 @@ async function moderate(deps, caller, input) {
       await auth.updateUser(uid, { disabled: true });
       await auth.revokeRefreshTokens(uid);
       // Sai dos grupos: a liderança passa adiante; grupo que ficaria vazio
-      // é encerrado (não apagado). Falha aqui não desfaz o banimento.
+      // é encerrado (não apagado). A marca de quem o líder tirou fica
+      // (`removed/{uid}`), e as rules recusam entrada nova enquanto
+      // `moderation/{uid}.state` for 'banned'. Falha aqui não desfaz o
+      // banimento.
       try {
-        await leaveRooms(db, uid, { closeEmpty: true });
+        await leaveRooms(db, uid, { closeEmpty: true, keepRemoved: true });
         details.rooms = 'left';
       } catch (e) {
         details.roomsError = e.message;
+      }
+      // Companhias acabam para os dois (como sair pelo app): o parceiro
+      // não fica preso a uma dupla com quem não volta.
+      try {
+        details.companies = await leaveCompanions(db, uid);
+      } catch (e) {
+        details.companiesError = e.message;
       }
       state = { state: 'banned', until: null };
       break;

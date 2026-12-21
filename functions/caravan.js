@@ -53,7 +53,8 @@ const DEFAULT_BASE_STEPS = 50;
 /**
  * Data aceita para uma cena nova: do dia 1 do mês anterior até amanhã
  * (fuso adiantado de quem mora fora do Brasil). Cena feita sem internet
- * sobe dias depois e conta no dia em que foi feita. Uma janela curta não
+ * sobe dias depois e paga os passos no dia em que foi feita; com mais de
+ * [LATE_DAYS] dias de atraso, não conta mais como dia (Constante, prêmio). Uma janela curta não
  * barraria fraude (app adulterado inventa cenas com a data que quiser) e
  * só tiraria passos de quem joga offline.
  */
@@ -82,16 +83,22 @@ const MAX_TOTAL = 10;
  */
 const LATE_DAYS = 2;
 
+/** Dias máximos de um Advento (do 1º domingo à véspera de Natal). */
+const MAX_ADVENT_DAYS = 28;
+
 /**
  * Dia de uma Caminhada da estação ("advento-2026:d02"): o app registra a
- * cena com a chave do dia. Só Caminhadas conhecidas e dias dentro delas.
+ * cena com a chave do dia. Caminhadas configuradas (advent.DEFAULTS) ou
+ * qualquer Advento de um ano ("advento-AAAA", até 28 dias): o app gera o id
+ * pelo ano, e um ano novo sem cadastro não pode ser recusado para sempre.
  */
 function isSeasonDaySlug(slug) {
   const m = /^(.+):d(\d{2})$/.exec(slug);
   if (!m) return false;
-  const walk = SEASON_WALKS[m[1]];
   const n = Number(m[2]);
-  return Boolean(walk) && n >= 1 && n <= (walk.days || 0);
+  const walk = SEASON_WALKS[m[1]];
+  if (walk) return n >= 1 && n <= (walk.days || 0);
+  return /^advento-\d{4}$/.test(m[1]) && n >= 1 && n <= MAX_ADVENT_DAYS;
 }
 
 /** Slugs de cena que já têm entrada no registro (qualquer modo). */
@@ -104,18 +111,44 @@ function recordedSlugs(record) {
 }
 
 /**
- * Dias de `missionCompletedOn` (o app escreve) que ainda valem: só de cenas
- * sem entrada no registro do servidor (builds antigos não mandam `sceneLog`).
- * Com entrada, o dia vem do registro, que sabe quando chegou.
+ * Dia (Brasília) em que o servidor recebeu a primeira entrada do `sceneLog`
+ * desta pessoa: dali em diante o app dela já manda o registro de toda cena
+ * que conta. Null: só builds antigos (sem registro).
  */
-function legacyDays(record, completedOn, month) {
+function recordSince(record) {
+  let first = null;
+  for (const [key, e] of Object.entries(record || {})) {
+    if (isFornalhaKey(key) || !e || !Number.isFinite(e.at)) continue;
+    const day = brDay(e.at);
+    if (first == null || day < first) first = day;
+  }
+  return first;
+}
+
+/**
+ * Cenas de `missionCompletedOn` (o app escreve) que ainda valem como cena e
+ * dia: só de slugs sem entrada no registro e de antes de o registro
+ * existir para a pessoa (builds antigos). Depois disso, cena sem entrada é
+ * o slug real de um dia da Caminhada (o registro usa a chave do dia, que já
+ * conta) ou cena ligada que não foi jogada: contá-las dobrava a cena e
+ * deixava o dia do relógio do aparelho passar pela porta dos fundos.
+ */
+function legacyCompleted(record, completedOn, month) {
   const known = recordedSlugs(record);
+  const since = recordSince(record);
   const out = [];
   for (const [slug, day] of Object.entries(completedOn || {})) {
     if (known.has(slug)) continue;
-    if (typeof day === 'string' && DAY_RE.test(day) && day.startsWith(month)) out.push(day);
+    if (typeof day !== 'string' || !DAY_RE.test(day) || !day.startsWith(month)) continue;
+    if (since != null && day >= since) continue;
+    out.push([slug, day]);
   }
   return out;
+}
+
+/** Dias de [legacyCompleted]. */
+function legacyDays(record, completedOn, month) {
+  return legacyCompleted(record, completedOn, month).map(([, day]) => day);
 }
 
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -147,12 +180,8 @@ function monthScenes(record, completedOn, month) {
     const { slug } = parseKey(key);
     perSlug[slug] = (perSlug[slug] || 0) + 1;
   }
-  if (completedOn && typeof completedOn === 'object') {
-    for (const [slug, day] of Object.entries(completedOn)) {
-      if (typeof day !== 'string' || !DAY_RE.test(day)) continue;
-      if (!day.startsWith(month)) continue;
-      perSlug[slug] = Math.max(perSlug[slug] || 0, 1);
-    }
+  for (const [slug] of legacyCompleted(record, completedOn, month)) {
+    perSlug[slug] = Math.max(perSlug[slug] || 0, 1);
   }
   return Object.values(perSlug).reduce((a, b) => a + b, 0);
 }
@@ -609,6 +638,7 @@ module.exports = {
   isFornalhaKey,
   writeMonthRow,
   sceneDayList,
+  legacyCompleted,
   stepsFromTrails,
   loadIndex,
   resetIndexCache,

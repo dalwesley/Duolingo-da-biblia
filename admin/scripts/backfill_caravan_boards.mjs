@@ -90,16 +90,23 @@ for (const doc of (await db.collection('companies').get()).docs) {
 
 const from = caravan.addDays(`${month}-01`, -7);
 const corners = (await db.collection('corners').where('weekStart', '>=', from).get()).docs.map((d) => d.data());
-for (const [uid, done] of Object.entries(monthClose.challengesDone(corners, month))) {
+const doneBy = monthClose.challengesDone(corners, month);
+for (const [uid, done] of Object.entries(doneBy)) {
   writes.push({
     ref: db.doc(`caravanScenes/${month}/challengers/${uid}`),
     data: { done, updatedAt: FieldValue.serverTimestamp() },
   });
 }
+// Quem caiu para 0 com a regra nova (só desafio aceito conta) sai do placar.
+const oldChallengers = await db.collection(`caravanScenes/${month}/challengers`).listDocuments();
+for (const ref of oldChallengers) {
+  if (!(ref.id in doneBy)) writes.push({ ref, data: null });
+}
 
 const count = (kind) => writes.filter((w) => w.ref.path.includes(`/${kind}/`) && w.data).length;
+const removed = writes.filter((w) => w.ref.path.includes('/challengers/') && !w.data).length;
 console.log(
-  `${month}: walkers ${count('walkers')}, readers ${count('readers')}, pairs ${count('pairs')}, challengers ${count('challengers')}`,
+  `${month}: walkers ${count('walkers')}, readers ${count('readers')}, pairs ${count('pairs')}, challengers ${count('challengers')} (apagar ${removed})`,
 );
 if (!APPLY) {
   console.log('Dry-run: nada gravado. Use --apply para gravar.');

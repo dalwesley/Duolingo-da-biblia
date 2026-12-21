@@ -35,6 +35,62 @@ service cloud.firestore {
            <= request.time + duration.value(1, 'd');
     }
 
+    // Companhia: campos de cada lado (cada um grava só os seus).
+    function companyHostKeys() {
+      return ['hostName', 'hostLastWalk', 'hostLastSeen', 'hostWeeklySteps',
+              'hostWalkDates'];
+    }
+
+    function companyGuestKeys() {
+      return ['guestName', 'guestJoinedAt', 'guestHadMissionsAtJoin',
+              'guestLastWalk', 'guestLastSeen', 'guestWeeklySteps',
+              'guestWalkDates', 'guestFirstMissionDone'];
+    }
+
+    function ymdTime(d) {
+      return timestamp.date(
+        int(d.split('-')[0]), int(d.split('-')[1]), int(d.split('-')[2]));
+    }
+
+    // Dias entre dois AAAA-MM-DD já validados (next > prev).
+    function cordGapIs(next, prev, days) {
+      return (ymdTime(next) - ymdTime(prev)).seconds() == days * 86400;
+    }
+
+    function ymOf(d) {
+      return d.split('-')[0] + '-' + d.split('-')[1];
+    }
+
+    // Contagem e dia do Cordão (ver companies/{code}).
+    function cordOk(next, prev, nextDay, prevDay) {
+      return nextDay == prevDay
+        ? next <= prev
+        : (cordDayAdvances(nextDay, prevDay)
+            && request.resource.data.get('guestId', null) != null
+            && request.resource.data.get('hostLastWalk', null) == nextDay
+            && request.resource.data.get('guestLastWalk', null) == nextDay
+            && (next == 1
+                || (next == prev + 1
+                    && prevDay != null
+                    && (cordGapIs(nextDay, prevDay, 1)
+                        || (cordGapIs(nextDay, prevDay, 2)
+                            && prev > 0
+                            && request.resource.data.get('cordRepairMonth', null)
+                                 == ymOf(nextDay)
+                            && resource.data.get('cordRepairMonth', null)
+                                 != ymOf(nextDay))))));
+    }
+
+    // Reatar (uma vez por mês): só junto do dia novo que pulou um dia.
+    function cordRepairOk(next, prev, nextDay, prevDay) {
+      return nextDay != prevDay
+        && prevDay != null
+        && next == prev + 1
+        && cordGapIs(nextDay, prevDay, 2)
+        && request.resource.data.get('cordRepairMonth', null) == ymOf(nextDay)
+        && resource.data.get('cordRepairMonth', null) != ymOf(nextDay);
+    }
+
     function nonNegInt(field) {
       return field is int && field >= 0 && field < 100000000;
     }
@@ -161,6 +217,15 @@ service cloud.firestore {
     // e chamado dele são recusados.
     function blockedBy(owner) {
       return exists(/databases/$(database)/documents/users/$(owner)/blocks/$(request.auth.uid));
+    }
+
+    // Conta inativada pela moderação (functions/moderation.js grava o
+    // estado em moderation/{uid}; o Auth fica desligado, mas o token já
+    // emitido vale até 1 h).
+    function bannedNow() {
+      return exists(/databases/$(database)/documents/moderation/$(request.auth.uid))
+        && get(/databases/$(database)/documents/moderation/$(request.auth.uid))
+             .data.get('state', '') == 'banned';
     }
 
     function isYmd(value) {
@@ -620,11 +685,15 @@ service cloud.firestore {
         // recebe presença (antes o app seguia gravando num grupo sumido).
         // Quem o líder tirou (`removed/{uid}`) não volta sozinho — nem pelo
         // placar que o app grava com o código antigo.
+        // Conta inativada pela moderação (`moderation/{uid}.state`) também
+        // não entra: o token vale até 1 h depois do banimento. Só na entrada
+        // (o get não pesa na presença de quem já está na lista).
         allow create, update: if isSignedIn()
           && request.auth.uid == uid
           && roomOpen()
           && (resource != null
-              || !exists(/databases/$(database)/documents/rooms/$(code)/removed/$(uid)))
+              || (!exists(/databases/$(database)/documents/rooms/$(code)/removed/$(uid))
+                  && !bannedNow()))
           && (!('xp' in request.resource.data) || nonNegNum(request.resource.data.xp))
           && (!('steps' in request.resource.data) || nonNegNum(request.resource.data.steps))
           && (('xp' in request.resource.data) || ('steps' in request.resource.data))
@@ -688,37 +757,60 @@ service cloud.firestore {
                       in companionNudgePresets()
                     || (userExists()
                         && userData().get('plusActive', false) == true))))
-        // Cordão (dias juntos): sobe no máximo 1 por escrita, e só quando o
-        // dia compartilhado avança para um dia real (AAAA-MM-DD, depois do
-        // anterior, no máximo amanhã: o app grava o dia do aparelho). Assim
-        // sobe no máximo 1 por dia de calendário. Baixar sempre pode; manter
-        // a contagem com dia novo só ao recomeçar em 1 (senão o mesmo marco
-        // seria pago de novo). O prêmio em passos sai disto (só na jornada,
-        // fora do ranking).
-        && ((request.resource.data.get('sharedDays', 0)
-                < resource.data.get('sharedDays', 0)
-              || request.resource.data.get('sharedDays', 0) <= 1
-              || request.resource.data.get('lastSharedDate', null)
-                == resource.data.get('lastSharedDate', null))
-            && request.resource.data.get('sharedDays', 0)
-              <= resource.data.get('sharedDays', 0)
-            || (request.resource.data.get('sharedDays', 0)
-                  == resource.data.get('sharedDays', 0) + 1
-                && cordDayAdvances(
-                  request.resource.data.get('lastSharedDate', null),
-                  resource.data.get('lastSharedDate', null))));
+        // Cada lado grava só os próprios campos: o anfitrião não marca o dia
+        // nem os passos do parceiro (e vice-versa); quem entra é o lado
+        // "guest". Aceno sai sempre no nome de quem grava.
+        && (resource.data.hostId == request.auth.uid
+            ? !request.resource.data.diff(resource.data).affectedKeys()
+                .hasAny(companyGuestKeys())
+            : !request.resource.data.diff(resource.data).affectedKeys()
+                .hasAny(companyHostKeys()))
+        && (!request.resource.data.diff(resource.data).affectedKeys()
+              .hasAny(['nudgeFromId'])
+            || request.resource.data.nudgeFromId == request.auth.uid)
+        // Cordão (dias juntos). O dia compartilhado (`lastSharedDate`) só
+        // avança quando os DOIS caminharam nele (hostLastWalk e
+        // guestLastWalk do doc gravado iguais ao dia novo) e com o parceiro
+        // dentro; dia real, depois do anterior, no máximo amanhã (o app
+        // grava o dia do aparelho). Com dia novo a contagem:
+        //   - recomeça em 1; ou
+        //   - sobe 1 se o dia anterior foi ontem; ou
+        //   - sobe 1 com um dia de buraco só se for o reatar do mês
+        //     (`cordRepairMonth` vira o mês do dia novo e ainda não era).
+        // Sem dia novo, só pode baixar ou manter. Assim sobe no máximo 1 por
+        // dia de calendário e o mesmo marco não é pago de novo.
+        && cordOk(
+             request.resource.data.get('sharedDays', 0),
+             resource.data.get('sharedDays', 0),
+             request.resource.data.get('lastSharedDate', null),
+             resource.data.get('lastSharedDate', null))
+        && (!request.resource.data.diff(resource.data).affectedKeys()
+              .hasAny(['cordRepairMonth', 'cordRepairedDay'])
+            || cordRepairOk(
+                 request.resource.data.get('sharedDays', 0),
+                 resource.data.get('sharedDays', 0),
+                 request.resource.data.get('lastSharedDate', null),
+                 resource.data.get('lastSharedDate', null)));
       allow delete: if isSignedIn()
         && resource.data.hostId == request.auth.uid;
     }
 
     // Esquina da Caravana: desafio de cenas (até domingo) ou da Fornalha
     // (o dia combinado). Tipo, dia, par e revanche não mudam depois.
+    // Placar de um lado: só o dono, e só enquanto o desafio corre (convite
+    // aberto — quem convida joga a Fornalha antes do aceite — ou aceito).
+    // Fechado, recusado, conferido pelo servidor (verifiedAt) ou depois de
+    // o dono sair: não muda mais. Vale o status de antes da escrita: a
+    // chegada que fecha (active → settled) grava o lado na mesma escrita.
     function cornerSideOk(side, ownerId) {
-      return request.auth.uid == ownerId
-        || !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny([
              side + 'DoneAt', side + 'Correct', side + 'Total',
              side + 'DaySteps', side + 'Bonus', side + 'Days'
-           ]);
+           ])
+        || (request.auth.uid == ownerId
+            && resource.data.status in ['pending', 'active']
+            && resource.data.get('withdrawnBy', null) != ownerId
+            && !('verifiedAt' in resource.data));
     }
 
     // Passos de um dia de Fornalha: domingo no máximo 6 × 20 + fogo 20 × 7.
@@ -806,7 +898,7 @@ service cloud.firestore {
              'challengerDaySteps', 'challengerBonus', 'challengerDays',
              'opponentDoneAt', 'opponentCorrect', 'opponentTotal',
              'opponentDaySteps', 'opponentBonus', 'opponentDays',
-             'withdrawnBy'
+             'withdrawnBy', 'verifiedAt'
            ]);
       allow update: if isSignedIn()
         && request.auth.uid in resource.data.participantIds
@@ -824,6 +916,9 @@ service cloud.firestore {
           == resource.data.get('pairKey', null)
         && request.resource.data.get('revenge', null)
           == resource.data.get('revenge', null)
+        // Conferido pelo servidor (functions/fornalha.js verifyCorner).
+        && request.resource.data.get('verifiedAt', null)
+          == resource.data.get('verifiedAt', null)
         // Placar de cada lado só pelo dono do lado: o outro não escreve o
         // meu acerto nem os meus passos (a aposta da Fornalha paga disso).
         && cornerSideOk('challenger', resource.data.challengerId)
@@ -915,6 +1010,20 @@ service cloud.firestore {
             && request.resource.data.status in ['pending', 'cancelled']
             && roomInviteShape(request.resource.data))
         );
+      // O líder chama de novo quem outro membro já tinha chamado (o doc é
+      // um por pessoa por grupo): o convite passa a ser dele, pendente.
+      // Sem isso, quem o líder tirou não voltava se outro membro tivesse
+      // convidado antes.
+      allow update: if isSignedIn()
+        && request.auth.uid != resource.data.fromUid
+        && get(/databases/$(database)/documents/rooms/$(resource.data.roomCode)).data.ownerId
+             == request.auth.uid
+        && isMemberOfInvitedRoom(resource.data.roomCode)
+        && request.resource.data.status == 'pending'
+        && roomInviteShape(request.resource.data)
+        && request.resource.data.roomCode == resource.data.roomCode
+        && request.resource.data.toUid == resource.data.toUid
+        && !blockedBy(request.resource.data.toUid);
       allow delete: if false;
     }
 

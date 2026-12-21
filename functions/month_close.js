@@ -68,12 +68,11 @@ function dailyScenes(record, completedOn, month) {
     seen.add(caravan.parseKey(key).slug);
     byDay[e.d] = Math.min((byDay[e.d] || 0) + 1, caravan.dayCap(e.d));
   }
-  if (completedOn && typeof completedOn === 'object') {
-    for (const [slug, day] of Object.entries(completedOn)) {
-      if (seen.has(slug) || typeof day !== 'string' || !day.startsWith(month)) continue;
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
-      byDay[day] = Math.min((byDay[day] || 0) + 1, caravan.dayCap(day));
-    }
+  // Só cenas de antes do registro (builds antigos): depois dele, cena sem
+  // entrada é dia da Caminhada já contado ou cena ligada (caravan.js).
+  for (const [slug, day] of caravan.legacyCompleted(record, completedOn, month)) {
+    if (seen.has(slug)) continue;
+    byDay[day] = Math.min((byDay[day] || 0) + 1, caravan.dayCap(day));
   }
   return byDay;
 }
@@ -184,13 +183,14 @@ function readingOf(readOn, month) {
 const ACCEPTED = new Set(['active', 'settled']);
 
 /** Dia ("YYYY-MM-DD") em que o desafio vale: o da Fornalha ou o do `DoneAt`
- * dentro da semana do desafio (relógio do aparelho fora dela não conta). */
+ * dentro da semana do desafio, segunda a domingo (relógio do aparelho fora
+ * dela não conta; a segunda seguinte já é outra semana). */
 function challengeDay(c, done) {
   if (c.kind === 'fornalha') return typeof c.fornalhaDay === 'string' ? c.fornalhaDay : null;
   const day = typeof done === 'string' ? done.slice(0, 10) : null;
   const start = typeof c.weekStart === 'string' ? c.weekStart.slice(0, 10) : null;
   if (!day || !start) return day && !start ? day : null;
-  const end = new Date(Date.parse(`${start}T12:00:00Z`) + 7 * 86400000).toISOString().slice(0, 10);
+  const end = new Date(Date.parse(`${start}T12:00:00Z`) + 6 * 86400000).toISOString().slice(0, 10);
   return day >= start && day <= end ? day : null;
 }
 
@@ -219,12 +219,52 @@ function pairActiveIn(company, month) {
   return caravan.brDay(ms) >= `${month}-01`;
 }
 
+/** Dia de Brasília de um Timestamp / ISO / millis; null se não der. */
+function brDayOfTime(v) {
+  if (v == null) return null;
+  let ms = null;
+  if (typeof v.toMillis === 'function') ms = v.toMillis();
+  else if (typeof v === 'number') ms = v;
+  else if (typeof v === 'string') ms = Date.parse(v);
+  return Number.isFinite(ms) ? caravan.brDay(ms) : null;
+}
+
+/**
+ * Período da dupla, dias de Brasília inclusive: do dia em que o par entrou
+ * (`guestJoinedAt`; sem ele, `createdAt` da Companhia) ao dia em que acabou
+ * (`endedAt`). null = sem limite daquele lado.
+ */
+function pairWindow(company) {
+  return {
+    from: brDayOfTime(company?.guestJoinedAt) || brDayOfTime(company?.createdAt),
+    to: brDayOfTime(company?.endedAt),
+  };
+}
+
+/**
+ * Dias em que os dois fizeram cena ([daysA] ∩ [daysB]) dentro do período de
+ * alguma das Companhias da dupla ([companies]: a mesma dupla pode ter
+ * refeito a Companhia com outro código). Antes de entrar e depois de sair
+ * não conta.
+ */
+function pairTogetherDays(companies, daysA, daysB) {
+  const windows = (companies || []).map(pairWindow);
+  if (!windows.length) return 0;
+  const other = daysB instanceof Set ? daysB : new Set(daysB || []);
+  let n = 0;
+  for (const d of daysA || []) {
+    if (!other.has(d)) continue;
+    if (windows.some((w) => (!w.from || d >= w.from) && (!w.to || d <= w.to))) n++;
+  }
+  return n;
+}
+
 /**
  * Monta o fechamento a partir de dados já lidos. Puro (testável).
  *
  * people: Map uid → { name, photo, portrait, record, completedOn, readOn, bibleHidden }
  * leagueRows: [{ uid, steps }] (placar do app; pódio antes de 2027-01)
- * companies: [{ hostId, guestId, endedAt }]
+ * companies: [{ hostId, guestId, guestJoinedAt, createdAt, endedAt }]
  * corners: [{ challengerId, opponentId, challengerDoneAt, opponentDoneAt }]
  * goal: meta coletiva de cenas do mês (sceneGoal)
  */
@@ -280,22 +320,22 @@ function buildClose(month, { people, leagueRows = [], companies = [], corners = 
     }
   }
 
-  // Companheiro: dias em que os dois fizeram cena.
+  // Companheiro: dias em que os dois fizeram cena, só dentro do período da
+  // dupla (de quando o par entrou até o fim). A mesma dupla pode ter refeito
+  // a Companhia (código novo): uma linha só, somando os períodos.
   const pairs = [];
-  const seenPairs = new Set();
+  const byPair = new Map();
   for (const c of companies) {
     const a = c.hostId;
     const b = c.guestId;
     if (!a || !b || a === b || !people.has(a) || !people.has(b)) continue;
     if (!pairActiveIn(c, month)) continue;
-    // A mesma dupla pode ter refeito a Companhia (código novo): conta uma vez.
     const key = [a, b].sort().join('|');
-    if (seenPairs.has(key)) continue;
-    seenPairs.add(key);
-    const da = scenesBy.get(a);
-    const db = scenesBy.get(b);
-    let together = 0;
-    for (const d of da) if (db.has(d)) together++;
+    if (!byPair.has(key)) byPair.set(key, { members: [a, b], companies: [] });
+    byPair.get(key).companies.push(c);
+  }
+  for (const [key, { members: [a, b], companies: list }] of byPair) {
+    const together = pairTogetherDays(list, scenesBy.get(a), scenesBy.get(b));
     pairs.push({ uid: key, value: together, members: [a, b] });
   }
 
@@ -504,6 +544,8 @@ module.exports = {
   readingOf,
   challengesDone,
   pairActiveIn,
+  pairWindow,
+  pairTogetherDays,
   buildClose,
   sceneGoal,
   dailyScenes,

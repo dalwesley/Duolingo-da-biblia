@@ -150,6 +150,27 @@ test('syncPairs drops the row of a pair that no longer exists', async () => {
   assert.equal(db.docs.has('caravanScenes/2027-01/pairs/u1|u2'), false);
 });
 
+test('syncPairs counts only days inside the pair period', async () => {
+  const db = fakeDb({
+    // u2 entrou dia 03 (12h BRT) e saiu dia 05: dias 01, 02 e 06 não contam.
+    'companies/AAA': {
+      hostId: 'u1',
+      guestId: 'u2',
+      createdAt: '2027-01-01T12:00:00Z',
+      guestJoinedAt: '2027-01-03T15:00:00Z',
+      endedAt: '2027-01-05T15:00:00Z',
+    },
+    'caravanScenes/2027-01/walkers/u1': {
+      sceneDays: ['2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04', '2027-01-05', '2027-01-06'],
+    },
+    'caravanScenes/2027-01/walkers/u2': {
+      sceneDays: ['2027-01-01', '2027-01-02', '2027-01-03', '2027-01-05', '2027-01-06'],
+    },
+  });
+  await B.syncPairs(db, 'u1', ['2027-01'], FV);
+  assert.equal(db.docs.get('caravanScenes/2027-01/pairs/u1|u2').days, 2);
+});
+
 test('companyMembersChanged: members and end only', () => {
   const c = { hostId: 'u1', guestId: 'u2', nudgeDay: '2027-01-01' };
   assert.deepEqual(B.companyMembersChanged(c, { ...c, nudgeDay: '2027-01-02' }), []);

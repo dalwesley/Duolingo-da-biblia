@@ -9,17 +9,45 @@ function langOf(privateData) {
   return raw === 'en' || raw === 'es' ? raw : 'pt';
 }
 
+/**
+ * Nome limpo para o título do push: sem caracteres de controle nem de
+ * direção de texto, espaços juntados, no máximo 40 caracteres.
+ */
+function cleanName(raw) {
+  return String(raw || '')
+    // eslint-disable-next-line no-control-regex
+    .replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 40);
+}
+
 function firstName(name, lang) {
-  const fallback = { pt: 'Alguém', en: 'Someone', es: 'Alguien' }[lang];
-  return String(name || '').trim().split(/\s+/)[0] || fallback;
+  const fallback = { pt: 'Alguém', en: 'Someone', es: 'Alguien' }[lang] || 'Alguém';
+  return cleanName(name).split(' ')[0] || fallback;
+}
+
+/** No máximo um push de convite por par (quem chama → quem é chamado) a cada 6 h. */
+const PUSH_GAP_MS = 6 * 3600 * 1000;
+
+/** Id do doc `cornerPushLog/{id}` (só o servidor lê e grava). */
+function pushPairKey(fromId, toId) {
+  return `${fromId}_${toId}`;
+}
+
+/** Pode mandar o push agora? [lastMs] = último push desse par (ou nada). */
+function pushAllowed(lastMs, nowMs) {
+  return !(typeof lastMs === 'number' && nowMs - lastMs < PUSH_GAP_MS);
 }
 
 /**
  * @param {object} corner doc de `corners/{id}` (kind, revenge, challengerName)
  * @param {string} lang pt | en | es
+ * @param {string} [name] nome de quem chamou pelo perfil (`users/{uid}`);
+ *   vale no lugar do `challengerName` do doc, que o aparelho escreve.
  */
-function inviteCopy(corner, lang) {
-  const who = firstName(corner?.challengerName, lang);
+function inviteCopy(corner, lang, name) {
+  const who = firstName(name !== undefined ? name : corner?.challengerName, lang);
   const fornalha = corner?.kind === 'fornalha';
   const revenge = corner?.revenge === true;
   const copy = {
@@ -45,4 +73,4 @@ function inviteCopy(corner, lang) {
   return copy[lang] || copy.pt;
 }
 
-module.exports = { langOf, inviteCopy };
+module.exports = { langOf, inviteCopy, cleanName, pushAllowed, pushPairKey, PUSH_GAP_MS };

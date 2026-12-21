@@ -608,8 +608,10 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
     // quem viu a resposta não troca em outro aparelho.
     const checked = attemptsSnap.exists ? attemptsSnap.data().answers || {} : {};
     const answers = { ...sent, ...checked };
-    const answered = Object.values(answers).some((v) => v != null && v !== '' &&
-      !(Array.isArray(v) && v.length === 0));
+    // Só conta resposta de pergunta do dia (chave qualquer não vale jogo).
+    const answered = questions.some((x) => x && typeof x.id === 'string' &&
+      Object.prototype.hasOwnProperty.call(answers, x.id) &&
+      normalizeAnswer(answers[x.id]) !== '');
     // Entrega sem nenhuma resposta não é jogo: não paga nem conta dia.
     if (!answered) {
       throw new FornalhaError('invalid-argument', 'Nenhuma resposta enviada.', 'no_answers');
@@ -751,29 +753,97 @@ async function check({ db, FieldValue, nowMs = Date.now() }, uid, data) {
 // ---- Desafio Fornalha: placar conferido -------------------------------------
 
 /**
+ * O dia [day] fechou de vez: ninguém mais entrega (passou de ontem, ou é
+ * ontem e já deu meio-dia de Brasília). Só então um lado sem entrega no
+ * servidor deixa de poder chegar.
+ */
+function dayClosed(day, nowMs) {
+  return typeof day === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(day) &&
+    day < brDay(nowMs) && !dayOpen(day, nowMs);
+}
+
+const SIDES = ['challenger', 'opponent'];
+const SIDE_FIELDS = ['DoneAt', 'Correct', 'Total', 'DaySteps'];
+
+/** Hora da entrega (`players.at`) em ISO, para o `DoneAt` preenchido. */
+function isoOf(at, nowMs) {
+  if (at && typeof at.toDate === 'function') return at.toDate().toISOString();
+  if (at instanceof Date) return at.toISOString();
+  if (typeof at === 'string' && !Number.isNaN(Date.parse(at))) return new Date(at).toISOString();
+  return new Date(nowMs).toISOString();
+}
+
+/**
  * Placar de um lado do Desafio Fornalha pelo resultado que o servidor
  * corrigiu (`fornalha/{dia}/players/{uid}`), não pelo que o aparelho
- * escreveu. Devolve os campos a regravar no desafio (vazio = já bate, ou o
- * servidor ainda não tem a entrega daquele lado).
+ * escreveu. Devolve os campos a regravar no desafio (vazio = já bate).
+ *
+ * - Lado chegado com placar diferente do servidor: troca pelo corrigido.
+ * - Lado vazio (sem `DoneAt`) com entrega no servidor, desafio aceito
+ *   (active/settled) e sem ter saído: preenche (quem jogou sem internet não
+ *   perde por W.O.). Os dois resolvidos e ainda `active`: fecha (settled).
+ * - Dia fechado ([closed]) e lado chegado sem entrega no servidor: volta a
+ *   "não jogou" (valor null = apagar o campo). Placar escrito à mão no
+ *   aparelho sem jogo de verdade não vale.
  */
-function cornerFix(corner, results) {
+function cornerFix(corner, results, { closed = false, nowMs = Date.now() } = {}) {
   const fix = {};
-  for (const side of ['challenger', 'opponent']) {
+  const accepted = corner?.status === 'active' || corner?.status === 'settled';
+  const resolved = {};
+  for (const side of SIDES) {
     const uid = corner?.[`${side}Id`];
     const r = uid ? results[uid] : null;
-    if (!r || corner[`${side}DoneAt`] == null) continue;
+    const done = corner?.[`${side}DoneAt`] != null;
+    const left = !!uid && corner?.withdrawnBy === uid;
+    resolved[side] = done || left;
+    if (!r) {
+      if (done && closed) {
+        for (const f of SIDE_FIELDS) if (corner[`${side}${f}`] !== undefined) fix[`${side}${f}`] = null;
+        resolved[side] = left;
+      }
+      continue;
+    }
+    if (!done && (!accepted || left)) continue;
     const want = {
       [`${side}Correct`]: r.score || 0,
       [`${side}Total`]: r.total || 0,
       [`${side}DaySteps`]: r.steps || 0,
     };
+    if (!done) {
+      fix[`${side}DoneAt`] = isoOf(r.at, nowMs);
+      resolved[side] = true;
+    }
     for (const [k, v] of Object.entries(want)) if (corner[k] !== v) fix[k] = v;
+  }
+  const filled = SIDES.some((side) => fix[`${side}DoneAt`]);
+  if (filled && corner?.status === 'active' && resolved.challenger && resolved.opponent) {
+    fix.status = 'settled';
   }
   return fix;
 }
 
-/** Regrava o placar do Desafio Fornalha [ref] quando o aparelho escreveu outro. */
-async function verifyCorner(db, ref, corner) {
+/**
+ * Os dois lados já são finais (depois de aplicar [cornerFix]): cada um bate
+ * com a entrega do servidor, saiu, ou o dia fechou (quem não entregou não
+ * chega mais). Aí o desafio ganha `verifiedAt` e o app paga a aposta.
+ */
+function cornerFinal(corner, results, { closed = false } = {}) {
+  if (closed) return true;
+  return SIDES.every((side) => {
+    const uid = corner?.[`${side}Id`];
+    if (!uid) return true;
+    const left = corner?.withdrawnBy === uid;
+    const done = corner?.[`${side}DoneAt`] != null;
+    if (!done) return left;
+    return !!results[uid];
+  });
+}
+
+/**
+ * Regrava o placar do Desafio Fornalha [ref] pelo do servidor ([cornerFix])
+ * e marca `verifiedAt` quando os dois lados ficaram finais.
+ */
+async function verifyCorner(db, ref, corner, { FieldValue, nowMs = Date.now() } = {}) {
   if (corner?.kind !== 'fornalha' || typeof corner.fornalhaDay !== 'string') return {};
   const ids = [corner.challengerId, corner.opponentId].filter(Boolean);
   const snaps = await Promise.all(
@@ -781,24 +851,71 @@ async function verifyCorner(db, ref, corner) {
   );
   const results = {};
   snaps.forEach((snap, i) => { if (snap.exists) results[ids[i]] = snap.data(); });
-  const fix = cornerFix(corner, results);
-  if (Object.keys(fix).length) await ref.set(fix, { merge: true });
-  return fix;
+  const closed = dayClosed(corner.fornalhaDay, nowMs);
+  const fix = cornerFix(corner, results, { closed, nowMs });
+  const after = { ...corner };
+  for (const [k, v] of Object.entries(fix)) {
+    if (v === null) delete after[k];
+    else after[k] = v;
+  }
+  const write = {};
+  for (const [k, v] of Object.entries(fix)) {
+    write[k] = v === null && FieldValue ? FieldValue.delete() : v;
+  }
+  if (corner.verifiedAt == null && FieldValue && cornerFinal(after, results, { closed })) {
+    write.verifiedAt = FieldValue.serverTimestamp();
+  }
+  if (Object.keys(write).length) await ref.set(write, { merge: true });
+  return write;
 }
 
 /** Depois da entrega: confere os Desafios Fornalha daquele dia da pessoa. */
-async function verifyCornersOf(db, uid, day) {
+async function verifyCornersOf(db, uid, day, { FieldValue, nowMs = Date.now() } = {}) {
   // Sem índice composto: poucos desafios por pessoa, filtra aqui.
   const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
   for (const d of snap.docs) {
-    if (d.get('fornalhaDay') === day) await verifyCorner(db, d.ref, d.data());
+    if (d.get('fornalhaDay') === day) await verifyCorner(db, d.ref, d.data(), { FieldValue, nowMs });
   }
+}
+
+/** Quantos dias fechados para trás a varredura confere (deploy atrasado, tick perdido). */
+const SWEEP_DAYS = 3;
+
+/**
+ * Varredura (fornalhaTick): Desafios Fornalha dos últimos dias já fechados
+ * que ainda não têm `verifiedAt`. Lado chegado sem entrega no servidor volta
+ * a "não jogou"; o resto fica final e ganha `verifiedAt`.
+ */
+async function sweepClosedCorners(db, FieldValue, nowMs = Date.now(), logger) {
+  const today = brDay(nowMs);
+  const done = [];
+  for (let i = 1; i <= SWEEP_DAYS; i++) {
+    const day = addDays(today, -i);
+    if (!dayClosed(day, nowMs)) continue;
+    // Igualdade num campo só: índice simples, sem composto.
+    const snap = await db.collection('corners').where('fornalhaDay', '==', day).get();
+    for (const d of snap.docs) {
+      const corner = d.data();
+      if (corner.kind !== 'fornalha' || corner.verifiedAt != null) continue;
+      try {
+        const write = await verifyCorner(db, d.ref, corner, { FieldValue, nowMs });
+        if (Object.keys(write).length) done.push(d.id);
+      } catch (err) {
+        logger?.error?.('desafio fornalha: varredura falhou', { id: d.id, err });
+      }
+    }
+  }
+  return done;
 }
 
 module.exports = {
   cornerFix,
+  cornerFinal,
+  dayClosed,
   verifyCorner,
   verifyCornersOf,
+  sweepClosedCorners,
+  SWEEP_DAYS,
   WEEKDAY_QUESTIONS,
   SUNDAY_QUESTIONS,
   STEPS_PER_CORRECT,
