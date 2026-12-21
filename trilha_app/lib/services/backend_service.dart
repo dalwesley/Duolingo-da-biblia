@@ -944,6 +944,7 @@ class BackendService extends ChangeNotifier {
     'postcardRefs',
     'giftedTrails',
     'borrowedMissions',
+    'trailClaimed',
     'weeklyReviewsDone',
     'memoryScores',
     'bibleBookmarks',

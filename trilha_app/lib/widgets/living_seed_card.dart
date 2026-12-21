@@ -55,7 +55,7 @@ class LivingSeedCard extends StatelessWidget {
     } else {
       final progress = context.watch<ProgressService>();
       growth = SpiritualGrowth.fromSignals(
-        streak: progress.streak,
+        streak: progress.streakNow,
         atRisk: progress.isStreakAtRisk,
         freezeAvailable: progress.streakFreezeAvailable,
         perfectRecent: perfectRecent,

@@ -28,7 +28,7 @@
  */
 
 const { FieldValue, Timestamp } = require('firebase-admin/firestore');
-const { rankingRefs } = require('./account');
+const { rankingRefs, leaveRooms } = require('./account');
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
 
@@ -308,6 +308,14 @@ async function moderate(deps, caller, input) {
     case 'ban': {
       await auth.updateUser(uid, { disabled: true });
       await auth.revokeRefreshTokens(uid);
+      // Sai dos grupos: a liderança passa adiante; grupo que ficaria vazio
+      // é encerrado (não apagado). Falha aqui não desfaz o banimento.
+      try {
+        await leaveRooms(db, uid, { closeEmpty: true });
+        details.rooms = 'left';
+      } catch (e) {
+        details.roomsError = e.message;
+      }
       state = { state: 'banned', until: null };
       break;
     }

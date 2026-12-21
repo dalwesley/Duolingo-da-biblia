@@ -2590,6 +2590,7 @@ class _LeagueScreenState extends State<LeagueScreen>
       alreadyCalled: rooms.nudgedToday.contains(m.uid),
       canViewProfile: other,
       canTransfer: other && iLead,
+      canRemove: other && iLead,
       canModerate: other,
       answers: answers,
       hiddenAnswers: hiddenAnswers,
@@ -2624,6 +2625,8 @@ class _LeagueScreenState extends State<LeagueScreen>
         );
       case RoomSeatAction.transfer:
         await _transferRoomTo(context, m);
+      case RoomSeatAction.remove:
+        await _removeRoomMember(context, m);
       case RoomSeatAction.moderate:
         await showUserModerationSheet(
           context,
@@ -2947,13 +2950,62 @@ class _LeagueScreenState extends State<LeagueScreen>
       if (!go || !context.mounted) return;
       final ok = await _transferRoom(context, others);
       if (!ok || !context.mounted) return;
-      await rooms.leaveRoom(progress: progress);
+      await _leaveAndReport(context, rooms, progress);
       return;
     }
-    final ok = await _confirmLeave(context);
+    // Líder sozinho: sair encerra o grupo (nunca fica um grupo sem dono).
+    final ok = isLeader
+        ? await showAppConfirm(
+            context,
+            danger: true,
+            title: context.l10n.roomLeaveAloneTitle,
+            body: context.l10n.roomLeaveAloneBody,
+            cancelLabel: context.l10n.commonCancel,
+            confirmLabel: context.l10n.juntosLeaveConfirm,
+          )
+        : await _confirmLeave(context);
     if (ok && context.mounted) {
-      await rooms.leaveRoom(progress: progress);
+      await _leaveAndReport(context, rooms, progress);
     }
+  }
+
+  Future<void> _leaveAndReport(
+    BuildContext context,
+    RoomService rooms,
+    ProgressService progress,
+  ) async {
+    final left = await rooms.leaveRoom(progress: progress);
+    if (left || !context.mounted) return;
+    showAppToastFor(
+      context,
+      message: context.l10n.cornerActionFailed,
+      glyph: CinematicGlyph.wrong,
+      tone: AppToastTone.warn,
+    );
+  }
+
+  /// Líder tira alguém do grupo (com confirmação que diz o nome).
+  Future<void> _removeRoomMember(BuildContext context, RoomMember m) async {
+    final first = m.name.trim().split(RegExp(r'\s+')).first;
+    final ok = await showAppConfirm(
+      context,
+      danger: true,
+      title: context.l10n.roomRemoveMemberTitle(first),
+      body: context.l10n.roomRemoveMemberBody(first),
+      cancelLabel: context.l10n.commonCancel,
+      confirmLabel: context.l10n.roomRemoveMemberConfirm,
+    );
+    if (!ok || !context.mounted) return;
+    final done = await context.read<RoomService>().removeMember(m);
+    if (!context.mounted) return;
+    showAppToastFor(
+      context,
+      message: done
+          ? context.l10n.roomRemoveMemberDone(first)
+          : context.l10n.cornerActionFailed,
+      glyph: done ? CinematicGlyph.check : CinematicGlyph.wrong,
+      tone: done ? AppToastTone.accent : AppToastTone.warn,
+    );
   }
 
   Future<void> _showJoinRoom(BuildContext context) async {

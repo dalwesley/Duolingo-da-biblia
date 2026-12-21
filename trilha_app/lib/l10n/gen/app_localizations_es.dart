@@ -12574,6 +12574,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get roomErrorLostGroup => 'No encontramos el grupo en el que estabas.';
 
   @override
+  String get roomErrorRemovedJoin =>
+      'El líder te quitó de este grupo. Para volver, pide una invitación.';
+
+  @override
   String get roomErrorSignInCreate => 'Entra con Google para crear un grupo.';
 
   @override
@@ -12658,6 +12662,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get roomLeaderWeekTitle => 'Seguimiento de la semana';
 
   @override
+  String get roomLeaveAloneBody =>
+      'Solo tú estás en el grupo. Al salir, se cierra. No se borra nada.';
+
+  @override
+  String get roomLeaveAloneTitle => '¿Salir y cerrar el grupo?';
+
+  @override
   String get roomNameHintAmigos => 'Ej.: Círculo de la uni';
 
   @override
@@ -12731,6 +12742,31 @@ class AppLocalizationsEs extends AppLocalizations {
   String roomReadingTooFast(int minutes) {
     return 'Capítulo marcado. Para contar en la lectura del grupo, léelo con calma (unos $minutes min) o escucha el audio, y termínalo otra vez.';
   }
+
+  @override
+  String get roomRemoveMemberAction => 'Quitar del grupo';
+
+  @override
+  String roomRemoveMemberBody(String name) {
+    return '$name sale de la lista y no vuelve con el código. Si quieres a $name de vuelta, envía una invitación.';
+  }
+
+  @override
+  String get roomRemoveMemberConfirm => 'Quitar';
+
+  @override
+  String roomRemoveMemberDone(String name) {
+    return '$name salió del grupo.';
+  }
+
+  @override
+  String roomRemoveMemberTitle(String name) {
+    return '¿Quitar a $name del grupo?';
+  }
+
+  @override
+  String get roomRemovedNotice =>
+      'El líder te quitó del grupo. Puedes crear un grupo o entrar en otro.';
 
   @override
   String get roomReopen => 'Reabrir el grupo';

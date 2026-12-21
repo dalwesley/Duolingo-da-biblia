@@ -16,11 +16,18 @@
  *   (Dn 3:27).
  *
  * - `fornalhaTick` (agendada) grava `fornalha/{YYYY-MM-DD}` de hoje e de
- *   amanhã, se ainda não existirem: o trecho da cena e as perguntas do dia (3; 7 no domingo)
- *   (com a resposta: o app mostra o acerto na hora). Doc já gravado não é
- *   sobrescrito, então dá para trocar um dia à mão antes dele chegar.
- * - `fornalhaSubmit` (chamada pelo app) corrige com a cópia do doc do dia e
- *   grava `fornalha/{dia}/players/{uid}`, uma vez só por pessoa e dia.
+ *   amanhã, se ainda não existirem: o trecho da cena e as perguntas do dia
+ *   (3; 7 no domingo). O gabarito vai para `fornalha/{dia}/key/answers`, que
+ *   só o servidor lê (sem regra = cliente não lê). Enquanto [PUBLIC_KEY] for
+ *   true ele também segue no doc público (o app 1.1.1 corrige no aparelho).
+ *   Doc já gravado não é sobrescrito, então dá para trocar um dia à mão
+ *   antes dele chegar.
+ * - `fornalhaCheck` (app novo, uma por resposta) confere uma pergunta e
+ *   grava a primeira resposta dela em `fornalha/{dia}/attempts/{uid}`: a
+ *   resposta vista não muda mais (outro aparelho, sair e voltar).
+ * - `fornalhaSubmit` (chamada pelo app) corrige com o gabarito do dia (as
+ *   respostas já conferidas valem no lugar das enviadas) e grava
+ *   `fornalha/{dia}/players/{uid}`, uma vez só por pessoa e dia.
  *
  * O dia é o de Brasília. Fila dos trechos em `content_meta/fornalha_pool`
  * (ordem embaralhada fixa, sem repetir trilha em dias seguidos) e os já
@@ -54,6 +61,28 @@ const MODES = ['semente', 'caminhada'];
 
 /** Pool refeito no máximo a cada 7 dias (lê o banco inteiro). */
 const POOL_MAX_AGE_MS = 7 * 24 * 3600 * 1000;
+
+/**
+ * Gabarito no doc público do dia (`fornalha/{dia}`, que todo mundo logado lê).
+ *
+ * true agora: o app 1.1.1 (nas lojas) ainda corrige no aparelho com o
+ * gabarito do doc. O app novo já ignora esses campos e confere cada
+ * resposta com `fornalhaCheck`.
+ *
+ * Virar para false quando `content_meta/app_release.minBuild` passar o
+ * primeiro build com `fornalhaCheck` (todo mundo atualizado). Depois do
+ * deploy, a próxima `fornalhaTick` (de hora em hora) tira o gabarito dos
+ * docs de hoje e de amanhã que já existem; os dias novos nascem sem ele.
+ */
+const PUBLIC_KEY = true;
+
+/** Campos do gabarito: vão para `fornalha/{dia}/key/answers`. */
+const KEY_FIELDS = [
+  'correctOptionId', 'correctOrder', 'correctAnswer', 'feedbackCorrect', 'feedbackWrong',
+];
+
+/** Resposta enviada maior que isso é recusada (ordem de 10 ids cabe folgado). */
+const MAX_ANSWER_LENGTH = 400;
 
 /** Campos da pergunta que vão para o app (o resto é do pipeline). */
 const QUESTION_FIELDS = [
@@ -265,6 +294,40 @@ function slimQuestion(q) {
   return out;
 }
 
+/** Pergunta sem o gabarito (o que o doc público leva sem [PUBLIC_KEY]). */
+function publicQuestion(q) {
+  const out = { ...q };
+  for (const f of KEY_FIELDS) delete out[f];
+  return out;
+}
+
+/** A pergunta traz algum campo do gabarito? */
+function hasKey(q) {
+  return !!q && KEY_FIELDS.some((f) => q[f] !== undefined);
+}
+
+/** Gabarito das perguntas: { id: { correctOptionId, … } } (o que existir). */
+function keyOf(questions) {
+  const out = {};
+  for (const q of questions || []) {
+    if (!q || typeof q.id !== 'string') continue;
+    const k = {};
+    for (const f of KEY_FIELDS) if (q[f] !== undefined) k[f] = q[f];
+    out[q.id] = k;
+  }
+  return out;
+}
+
+/**
+ * Perguntas do dia com o gabarito: o doc público mais
+ * `fornalha/{dia}/key/answers` (que manda quando existe). Dia gravado antes
+ * do doc do gabarito: o próprio doc público traz a resposta.
+ */
+function keyedQuestions(dayData, keyData) {
+  const key = keyData && typeof keyData.questions === 'object' ? keyData.questions : {};
+  return (dayData?.questions || []).map((q) => (q && key[q.id] ? { ...q, ...key[q.id] } : q));
+}
+
 const VF = { true: 'true', verdadeiro: 'true', v: 'true', false: 'false', falso: 'false', f: 'false' };
 
 /**
@@ -380,6 +443,29 @@ function opensAtOf(day) {
  */
 const YESTERDAY_UNTIL_HOUR = 12;
 
+/** Dia ainda aberto para jogar: hoje, ou ontem até meio-dia de Brasília. */
+function dayOpen(day, nowMs) {
+  const today = brDay(nowMs);
+  if (day === today) return true;
+  const brHour = new Date(nowMs - 3 * 3600 * 1000).getUTCHours();
+  return day === addDays(today, -1) && brHour < YESTERDAY_UNTIL_HOUR;
+}
+
+function assertDayOpen(day, nowMs) {
+  if (typeof day !== 'string' || !dayOpen(day, nowMs)) {
+    throw new FornalhaError('failed-precondition', 'Esta Fornalha já fechou.', 'day_closed');
+  }
+}
+
+/** Referências do gabarito e das respostas conferidas (só o servidor). */
+function keyRefOf(db, day) {
+  return db.doc(`fornalha/${day}/key/answers`);
+}
+
+function attemptsRefOf(db, day, uid) {
+  return db.doc(`fornalha/${day}/attempts/${uid}`);
+}
+
 /**
  * Garante os docs de hoje e de amanhã. Pula trecho que não monta (poucas
  * perguntas) e marca como usado.
@@ -394,6 +480,7 @@ async function ensureDays(db, FieldValue, nowMs, logger) {
       // Doc de antes da trava: ganha a hora de abrir (as regras escondem o
       // dia de amanhã, que já traz o gabarito, até a meia-noite de Brasília).
       if (!existing.data()?.opensAt) await ref.set({ opensAt: opensAtOf(day) }, { merge: true });
+      await moveKey(db, FieldValue, ref, existing.data());
       continue;
     }
     const order = await loadPool(db, nowMs, logger);
@@ -412,8 +499,15 @@ async function ensureDays(db, FieldValue, nowMs, logger) {
       logger?.error?.('fornalha: nenhum trecho montou', { day });
       continue;
     }
+    // Gabarito primeiro: o doc público nunca existe sem ele.
+    await keyRefOf(db, day).set({
+      questions: keyOf(doc.questions),
+      createdAt: FieldValue.serverTimestamp(),
+    });
     await ref.set({
       ...doc,
+      questions: PUBLIC_KEY ? doc.questions : doc.questions.map(publicQuestion),
+      keyPublic: PUBLIC_KEY,
       players: 0,
       opensAt: opensAtOf(day),
       createdAt: FieldValue.serverTimestamp(),
@@ -424,6 +518,24 @@ async function ensureDays(db, FieldValue, nowMs, logger) {
     if (left < 30) logger?.warn?.('fornalha: fila acabando', { left });
   }
   return created;
+}
+
+/**
+ * Doc do dia já gravado: garante o gabarito em `key/answers` (dia de antes
+ * dele) e, sem [PUBLIC_KEY], tira o gabarito do doc público.
+ */
+async function moveKey(db, FieldValue, ref, data, publicKey = PUBLIC_KEY) {
+  const questions = Array.isArray(data?.questions) ? data.questions : [];
+  if (!questions.some(hasKey)) return false;
+  const day = ref.path.split('/').pop();
+  const keyRef = keyRefOf(db, day);
+  const keySnap = await keyRef.get();
+  if (!keySnap.exists) {
+    await keyRef.set({ questions: keyOf(questions), createdAt: FieldValue.serverTimestamp() });
+  }
+  if (publicKey) return false;
+  await ref.update({ questions: questions.map(publicQuestion), keyPublic: false });
+  return true;
 }
 
 /** Nome e foto públicos (placar entre conhecidos). */
@@ -443,16 +555,11 @@ async function publicProfile(db, uid) {
  */
 async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
   const day = typeof data?.day === 'string' ? data.day : '';
-  const today = brDay(nowMs);
-  const brHour = new Date(nowMs - 3 * 3600 * 1000).getUTCHours();
-  const yesterdayOpen = day === addDays(today, -1) && brHour < YESTERDAY_UNTIL_HOUR;
-  if (day !== today && !yesterdayOpen) {
-    throw new FornalhaError('failed-precondition', 'Esta Fornalha já fechou.', 'day_closed');
-  }
-  const answers = data?.answers && typeof data.answers === 'object' ? data.answers : {};
-  const answered = Object.values(answers).some((v) => v != null && v !== '' &&
-    !(Array.isArray(v) && v.length === 0));
+  assertDayOpen(day, nowMs);
+  const sent = data?.answers && typeof data.answers === 'object' ? data.answers : {};
   const dayRef = db.doc(`fornalha/${day}`);
+  const keyRef = keyRefOf(db, day);
+  const attemptsRef = attemptsRefOf(db, day, uid);
   const playerRef = db.doc(`fornalha/${day}/players/${uid}`);
   const recordRef = db.doc(`users/${uid}/server/sceneSteps`);
   const privateRef = db.doc(`users/${uid}/private/data`);
@@ -467,9 +574,12 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
     ? db.doc(`fornalha/${addDays(day, -7)}/players/${uid}`)
     : null;
   return db.runTransaction(async (tx) => {
-    const [daySnap, playerSnap, recordSnap, privateSnap, prevSunday, ...week] =
+    const [daySnap, keySnap, attemptsSnap, playerSnap, recordSnap, privateSnap, prevSunday,
+      ...week] =
       await Promise.all([
         tx.get(dayRef),
+        tx.get(keyRef),
+        tx.get(attemptsRef),
         tx.get(playerRef),
         tx.get(recordRef),
         tx.get(privateRef),
@@ -479,7 +589,7 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
     if (!daySnap.exists) {
       throw new FornalhaError('not-found', 'Fornalha do dia não encontrada.', 'no_day');
     }
-    const questions = daySnap.data().questions || [];
+    const questions = keyedQuestions(daySnap.data(), keySnap.exists ? keySnap.data() : null);
     if (playerSnap.exists) {
       const prev = playerSnap.data();
       return {
@@ -494,6 +604,12 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
         correct: grade(questions, {}).correct,
       };
     }
+    // Respostas já conferidas (`fornalhaCheck`) valem no lugar das enviadas:
+    // quem viu a resposta não troca em outro aparelho.
+    const checked = attemptsSnap.exists ? attemptsSnap.data().answers || {} : {};
+    const answers = { ...sent, ...checked };
+    const answered = Object.values(answers).some((v) => v != null && v !== '' &&
+      !(Array.isArray(v) && v.length === 0));
     // Entrega sem nenhuma resposta não é jogo: não paga nem conta dia.
     if (!answered) {
       throw new FornalhaError('invalid-argument', 'Nenhuma resposta enviada.', 'no_answers');
@@ -565,6 +681,69 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
       medal: false,
       ...sundayFields,
       ...result,
+    };
+  });
+}
+
+/**
+ * Confere uma resposta (app novo, logo depois de responder):
+ * { day, questionId, answer } → { correct, expected, answer, first, already,
+ * key }. A primeira resposta de cada pergunta fica gravada em
+ * `fornalha/{dia}/attempts/{uid}` e vale dali em diante: mandar outra depois
+ * devolve a correção da primeira (`answer` = a gravada, `first` = false).
+ * Depois da entrega do dia (`already`), só confere, não grava.
+ */
+async function check({ db, FieldValue, nowMs = Date.now() }, uid, data) {
+  const day = typeof data?.day === 'string' ? data.day : '';
+  assertDayOpen(day, nowMs);
+  const questionId = typeof data?.questionId === 'string' ? data.questionId : '';
+  if (!questionId) {
+    throw new FornalhaError('invalid-argument', 'Pergunta não informada.', 'no_question');
+  }
+  const answer = normalizeAnswer(data?.answer);
+  if (!answer) {
+    throw new FornalhaError('invalid-argument', 'Nenhuma resposta enviada.', 'no_answers');
+  }
+  if (answer.length > MAX_ANSWER_LENGTH) {
+    throw new FornalhaError('invalid-argument', 'Resposta grande demais.', 'bad_answer');
+  }
+  const dayRef = db.doc(`fornalha/${day}`);
+  const keyRef = keyRefOf(db, day);
+  const attemptsRef = attemptsRefOf(db, day, uid);
+  const playerRef = db.doc(`fornalha/${day}/players/${uid}`);
+  return db.runTransaction(async (tx) => {
+    const [daySnap, keySnap, attemptsSnap, playerSnap] = await Promise.all([
+      tx.get(dayRef),
+      tx.get(keyRef),
+      tx.get(attemptsRef),
+      tx.get(playerRef),
+    ]);
+    if (!daySnap.exists) {
+      throw new FornalhaError('not-found', 'Fornalha do dia não encontrada.', 'no_day');
+    }
+    const q = keyedQuestions(daySnap.data(), keySnap.exists ? keySnap.data() : null)
+      .find((x) => x && x.id === questionId);
+    if (!q) {
+      throw new FornalhaError('not-found', 'Pergunta fora da Fornalha do dia.', 'no_question');
+    }
+    const prev = attemptsSnap.exists ? attemptsSnap.data().answers || {} : {};
+    const recorded = Object.prototype.hasOwnProperty.call(prev, questionId);
+    const given = recorded ? normalizeAnswer(prev[questionId]) : answer;
+    const already = playerSnap.exists;
+    if (!recorded && !already) {
+      tx.set(attemptsRef, {
+        answers: { ...prev, [questionId]: answer },
+        updatedAt: FieldValue.serverTimestamp(),
+      });
+    }
+    const want = expectedAnswer(q);
+    return {
+      correct: want !== '' && given === want,
+      expected: want,
+      answer: given,
+      first: !recorded && !already,
+      already,
+      key: keyOf([q])[q.id],
     };
   });
 }
@@ -655,4 +834,12 @@ module.exports = {
   buildDay,
   ensureDays,
   submit,
+  check,
+  PUBLIC_KEY,
+  KEY_FIELDS,
+  publicQuestion,
+  keyOf,
+  keyedQuestions,
+  moveKey,
+  dayOpen,
 };

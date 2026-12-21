@@ -33,7 +33,7 @@ class HomePlayerHeader extends StatelessWidget {
     // Só os campos do cabeçalho: cada resposta notifica o serviço inteiro.
     final p = context.select(
       (ProgressService p) => (
-        streak: p.streak,
+        streak: p.streakNow,
         dayDone: p.daySceneDone,
         userName: p.userName,
         freezeUsed: p.streakFreezeUsedThisWeek,

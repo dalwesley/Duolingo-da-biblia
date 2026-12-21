@@ -233,7 +233,7 @@ class _MeScreenState extends State<MeScreen> {
           supporter: sub.isSupporter,
           pilgrim: sub.hasPilgrimBadge,
           pioneer: sub.hasPioneerBadge,
-          streak: progress.streak,
+          streak: progress.streakNow,
           missions: progress.playedMissions.length,
           postcards: {
             ...progress.missionCompletedOn.keys,
@@ -312,7 +312,7 @@ class _MeScreenState extends State<MeScreen> {
       pad(
         ConstancyCard(
           playDates: progress.playDates,
-          streak: progress.streak,
+          streak: progress.streakNow,
           goal: progress.streakGoalNow,
           // Histórico da sequência é de todos (11/2026).
           showHistory: true,

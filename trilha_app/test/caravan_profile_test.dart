@@ -187,10 +187,25 @@ void main() {
       );
       expect(profile.name, 'Maria');
       expect(profile.steps, 42);
-      expect(profile.streak, 3);
+      // Última caminhada há meses: a sequência gravada não vale mais.
+      expect(profile.streak, 0);
       expect(profile.lastWalkDate, '2026-09-01');
       expect(profile.missionsCompleted, 1);
       expect(profile.photoUrl, 'https://example.com/maria.jpg');
+    });
+
+    test('streak counts only when the last walk was up to 2 days ago', () {
+      String ago(int d) => DateTime.now()
+          .subtract(Duration(days: d))
+          .toIso8601String()
+          .substring(0, 10);
+      int streakWith(String last) => CaravanPilgrimProfile.fromCloudMap(
+        uid: 'u1',
+        data: {'userName': 'Maria', 'streak': 3, 'lastWalkDate': last},
+      ).streak;
+      expect(streakWith(ago(0)), 3);
+      expect(streakWith(ago(2)), 3);
+      expect(streakWith(ago(3)), 0);
     });
 
     test('tolerates Timestamp-like dates and string numbers', () {

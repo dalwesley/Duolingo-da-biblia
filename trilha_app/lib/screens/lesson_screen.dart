@@ -1522,7 +1522,14 @@ class _LessonScreenState extends State<LessonScreen>
   void _goToCelebration({required bool forced}) {
     if (_mission == null) return;
     if (_resumable) {
-      unawaited(SceneCheckpointService.instance.clear(widget.missionSlug));
+      // A parada só sai depois que a celebração grava a cena: fechar o app
+      // no versículo bônus ou no "Hoje" não perde mais a cena inteira (a
+      // volta reabre na última pergunta). Sem lâmpadas, não há o que salvar.
+      if (_outOfLamps) {
+        unawaited(SceneCheckpointService.instance.clear(widget.missionSlug));
+      } else {
+        _saveCheckpoint();
+      }
     }
     // Atos → (micro) → insight → (prática IRL) → saída.
     if (!forced &&

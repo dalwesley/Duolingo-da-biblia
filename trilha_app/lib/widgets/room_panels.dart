@@ -544,7 +544,7 @@ class _DashedFramePainter extends CustomPainter {
 // ───────────────────────── Pessoa do grupo ─────────────────────────
 
 /// O que a pessoa escolheu na folha de alguém do grupo.
-enum RoomSeatAction { wave, profile, transfer, moderate }
+enum RoomSeatAction { wave, profile, transfer, remove, moderate }
 
 /// Recado do aceno no grupo. Só recados prontos (sem texto livre): a
 /// notificação sai da function `onRoomNudge` com o texto de cada um.
@@ -638,6 +638,7 @@ Future<RoomSeatAction?> showRoomSeatSheet(
   required bool alreadyCalled,
   bool canViewProfile = false,
   bool canTransfer = false,
+  bool canRemove = false,
   bool canModerate = false,
 
   /// Respostas da pessoa às perguntas do propósito (dia → texto), só dos
@@ -783,7 +784,7 @@ Future<RoomSeatAction?> showRoomSeatSheet(
                 style: AppTypography.body(size: 13, color: a.textFaint),
               ),
             ],
-            if (canViewProfile || canTransfer || canModerate) ...[
+            if (canViewProfile || canTransfer || canRemove || canModerate) ...[
               const SizedBox(height: AppSpace.md),
               if (canViewProfile)
                 _SeatActionRow(
@@ -796,6 +797,13 @@ Future<RoomSeatAction?> showRoomSeatSheet(
                   label: ctx.l10n.groupSeatMakeLeader(first),
                   glyph: CinematicGlyph.crown,
                   onTap: () => pick(RoomSeatAction.transfer),
+                ),
+              if (canRemove)
+                _SeatActionRow(
+                  label: ctx.l10n.roomRemoveMemberAction,
+                  glyph: CinematicGlyph.close,
+                  faint: true,
+                  onTap: () => pick(RoomSeatAction.remove),
                 ),
               if (canModerate)
                 _SeatActionRow(

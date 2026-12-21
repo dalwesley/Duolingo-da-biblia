@@ -588,17 +588,43 @@ service cloud.firestore {
         allow delete: if false;
       }
 
+      // Quem o líder tirou do grupo: a pessoa (e o líder) leem; só o líder
+      // marca e desmarca (um convite novo dele libera a volta).
+      match /removed/{uid} {
+        allow get: if isSignedIn()
+          && (request.auth.uid == uid
+              || get(/databases/$(database)/documents/rooms/$(code)).data.ownerId == request.auth.uid);
+        allow list: if false;
+        allow create, update: if isSignedIn()
+          && uid != request.auth.uid
+          && get(/databases/$(database)/documents/rooms/$(code)).data.ownerId == request.auth.uid
+          && request.resource.data.keys().hasOnly(['by', 'at'])
+          && request.resource.data.by == request.auth.uid
+          && request.resource.data.at == request.time;
+        allow delete: if isSignedIn()
+          && get(/databases/$(database)/documents/rooms/$(code)).data.ownerId == request.auth.uid;
+      }
+
       match /members/{uid} {
         allow read: if isSignedIn();
-        allow delete: if ownRankingDelete(uid);
+        // Cada um sai sozinho; o líder tira outra pessoa (nunca a si mesmo
+        // por aqui). A contagem é refeita pela function onRoomMemberDelete.
+        allow delete: if ownRankingDelete(uid)
+          || (isSignedIn()
+              && uid != request.auth.uid
+              && get(/databases/$(database)/documents/rooms/$(code)).data.ownerId == request.auth.uid);
         // O placar da célula é o do próprio membro. Não espelha users/{uid}:
         // esse get() recusava a criação do grupo quando o weeklySteps local
         // ainda não era o número gravado no perfil (int vs float, ou 0 na nuvem).
         // Só em grupo ativo: grupo encerrado ou que não existe mais não
         // recebe presença (antes o app seguia gravando num grupo sumido).
+        // Quem o líder tirou (`removed/{uid}`) não volta sozinho — nem pelo
+        // placar que o app grava com o código antigo.
         allow create, update: if isSignedIn()
           && request.auth.uid == uid
           && roomOpen()
+          && (resource != null
+              || !exists(/databases/$(database)/documents/rooms/$(code)/removed/$(uid)))
           && (!('xp' in request.resource.data) || nonNegNum(request.resource.data.xp))
           && (!('steps' in request.resource.data) || nonNegNum(request.resource.data.steps))
           && (('xp' in request.resource.data) || ('steps' in request.resource.data))

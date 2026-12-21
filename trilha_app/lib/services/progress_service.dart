@@ -558,6 +558,12 @@ class ProgressService extends ChangeNotifier {
   /// cena vivida ([playedMissions]: total, selos, dia da Caminhada).
   List<String> borrowedMissions = [];
 
+  /// Cenas que eram empréstimo e depois foram jogadas na própria trilha.
+  /// Lápide do empréstimo: no merge com outro aparelho (que ainda tem a
+  /// cena como emprestada), a cena não volta ao empréstimo nem sai da
+  /// trilha.
+  List<String> trailClaimed = [];
+
   /// Toda cena vivida, na trilha ou fora dela: contagens e selos.
   List<String> get playedMissions => borrowedMissions.isEmpty
       ? completedMissions
@@ -1720,6 +1726,7 @@ class ProgressService extends ChangeNotifier {
     perfectMissions = [];
     rankedScenes = [];
     borrowedMissions = [];
+    trailClaimed = [];
     celebratedMedalIds = [];
     claimedReferralRewards = [];
     claimedCornerRewards = [];
@@ -1865,6 +1872,11 @@ class ProgressService extends ChangeNotifier {
     if (lastPlayedDate == null) return false;
     if (lastPlayedDate == _todayKey()) return false;
     if (!missedExactlyOneDay) return false;
+    // Gelo não encadeia: se o último dia já foi coberto pelo gelo, uma
+    // segunda falta seguida quebra (antes, gelo + gelo + reparo seguravam
+    // três dias sem cena). Sequência de 1 dia não gasta o gelo da semana.
+    if (frozenDates.contains(lastPlayedDate)) return false;
+    if (streak < 2) return false;
 
     final gap = _yesterdayKey();
     streakFreezeAvailable = false;
@@ -2730,6 +2742,8 @@ class ProgressService extends ChangeNotifier {
       }
     } else if (lastPlayedDate != null &&
         missedExactlyOneDay &&
+        // Dia anterior coberto pelo gelo: duas faltas seguidas, sem reparo.
+        !frozenDates.contains(lastPlayedDate) &&
         streak >= minStreakForRepair &&
         streakRepairAvailable) {
       // Sem gelo: oferece reparo 1×/mês em vez de zerar na cara.
@@ -2836,7 +2850,17 @@ class ProgressService extends ChangeNotifier {
   /// Meta de sequência de agora: o compromisso escolhido até ser cumprido,
   /// depois o próximo marco ([StreakGoal]). É o que a tela mostra.
   int get streakGoalNow =>
-      StreakGoal.current(base: settings.streakGoal, streak: streak);
+      StreakGoal.current(base: settings.streakGoal, streak: streakNow);
+
+  /// Sequência que a tela mostra: a gravada só vale se o último dia
+  /// (caminhado ou coberto pelo gelo) foi hoje ou ontem. Quem sumiu vê 0
+  /// até voltar; a gravada fica para a oferta de reparo da volta.
+  int get streakNow {
+    if (streak <= 0) return 0;
+    final last = lastPlayedDate;
+    if (last == _todayKey() || last == _yesterdayKey()) return streak;
+    return 0;
+  }
 
   bool get hasStreakFreeze {
     _ensureStreakFreezeWeek();
@@ -3910,6 +3934,9 @@ class ProgressService extends ChangeNotifier {
               ...borrowedMissions.where((s) => s != slug),
               ...linked,
             }.toList();
+            if (wasBorrowed && !trailClaimed.contains(slug)) {
+              trailClaimed = [...trailClaimed, slug];
+            }
           }
           missionCompletedOn = {
             for (final s in [slug, ...linked]) s: today,
@@ -4314,6 +4341,7 @@ class ProgressService extends ChangeNotifier {
       'perfectMissions': perfectMissions,
       'rankedScenes': rankedScenes,
       'borrowedMissions': borrowedMissions,
+      'trailClaimed': trailClaimed,
       'celebratedMedalIds': celebratedMedalIds,
       'medalCelebrationSeeded': medalCelebrationSeeded,
       'medalVaultCompleteCelebrated': medalVaultCompleteCelebrated,
@@ -4625,6 +4653,7 @@ class ProgressService extends ChangeNotifier {
         final ymd = d.dateOn(c.start).toIso8601String().substring(0, 10);
         final first = missionCompletedOn[d.missionSlug];
         if (!walked.contains(ymd) ||
+            trailClaimed.contains(d.missionSlug) ||
             first == null ||
             first.compareTo(ymd) < 0 ||
             !completedMissions.contains(d.missionSlug)) {
@@ -5023,11 +5052,18 @@ class ProgressService extends ChangeNotifier {
           perfectMissions = {...perfectMissions, ...cloudPerfect}.toList();
         }
       }
+      if (data.containsKey('trailClaimed')) {
+        trailClaimed = {
+          ...trailClaimed,
+          ..._asStringList(data['trailClaimed']),
+        }.toList();
+      }
       if (data.containsKey('borrowedMissions')) {
+        final claimed = trailClaimed.toSet();
         borrowedMissions = {
           ...borrowedMissions,
           ..._asStringList(data['borrowedMissions']),
-        }.toList();
+        }.where((s) => !claimed.contains(s)).toList();
       }
       if (data.containsKey('celebratedMedalIds')) {
         final cloudCelebrated = _asStringList(data['celebratedMedalIds']);
@@ -5797,6 +5833,7 @@ class ProgressService extends ChangeNotifier {
     perfectMissions = [];
     rankedScenes = [];
     borrowedMissions = [];
+    trailClaimed = [];
     celebratedMedalIds = [];
     claimedReferralRewards = [];
     claimedCornerRewards = [];

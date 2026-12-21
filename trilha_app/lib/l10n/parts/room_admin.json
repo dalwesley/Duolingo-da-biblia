@@ -1,0 +1,56 @@
+{
+  "roomRemoveMemberAction": {
+    "pt": "Remover do grupo",
+    "en": "Remove from group",
+    "es": "Quitar del grupo"
+  },
+  "roomRemoveMemberTitle": {
+    "pt": "Remover {name} do grupo?",
+    "en": "Remove {name} from the group?",
+    "es": "¿Quitar a {name} del grupo?",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "roomRemoveMemberBody": {
+    "pt": "{name} sai da lista e não volta pelo código. Se quiser {name} de volta, mande um convite.",
+    "en": "{name} leaves the list and can't come back with the code. To bring {name} back, send an invite.",
+    "es": "{name} sale de la lista y no vuelve con el código. Si quieres a {name} de vuelta, envía una invitación.",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "roomRemoveMemberConfirm": {
+    "pt": "Remover",
+    "en": "Remove",
+    "es": "Quitar"
+  },
+  "roomRemoveMemberDone": {
+    "pt": "{name} saiu do grupo.",
+    "en": "{name} is no longer in the group.",
+    "es": "{name} salió del grupo.",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "roomRemovedNotice": {
+    "pt": "O líder tirou você do grupo. Você pode criar um grupo ou entrar em outro.",
+    "en": "The leader removed you from the group. You can create a group or join another.",
+    "es": "El líder te quitó del grupo. Puedes crear un grupo o entrar en otro."
+  },
+  "roomErrorRemovedJoin": {
+    "pt": "O líder tirou você deste grupo. Para voltar, peça um convite.",
+    "en": "The leader removed you from this group. Ask for an invite to come back.",
+    "es": "El líder te quitó de este grupo. Para volver, pide una invitación."
+  },
+  "roomLeaveAloneTitle": {
+    "pt": "Sair e encerrar o grupo?",
+    "en": "Leave and close the group?",
+    "es": "¿Salir y cerrar el grupo?"
+  },
+  "roomLeaveAloneBody": {
+    "pt": "Só você está no grupo. Ao sair, ele é encerrado. Nada é apagado.",
+    "en": "You're the only one in the group. When you leave, it closes. Nothing is deleted.",
+    "es": "Solo tú estás en el grupo. Al salir, se cierra. No se borra nada."
+  }
+}

@@ -201,7 +201,7 @@ class _HeroContinueCardState extends State<HeroContinueCard>
         lastPlayedDate: p.lastPlayedDate,
         streakRiskCountdown: p.streakRiskCountdown,
         riskUrgent: p.isStreakAtRiskUrgent,
-        streak: p.streak,
+        streak: p.streakNow,
         doneToday: p.walkedToday ? p.missionsToday : 0,
         mode:
             TrailDifficulty.fromId(

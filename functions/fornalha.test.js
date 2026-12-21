@@ -141,6 +141,7 @@ function fakeDb(seed = {}) {
     path,
     get: async () => snap(path),
     set: async (data) => docs.set(path, data),
+    update: async (patch) => docs.set(path, { ...(docs.get(path) || {}), ...patch }),
   });
   const list = (path, filters = []) => async () => ({
     docs: [...docs.keys()]
@@ -331,4 +332,125 @@ test('cornerFix swaps the device score for the graded one, side by side', () => 
   assert.deepEqual(F.cornerFix(corner, { b: results.b }), {});
   // Lado que não chegou: não mexe.
   assert.deepEqual(F.cornerFix({ ...corner, challengerDoneAt: null }, results), {});
+});
+
+// ---- Gabarito fora do doc público + fornalhaCheck ------------------------------
+
+const ctx = (db, nowMs = NOW) => ({ db, FieldValue: db.FieldValue, nowMs });
+
+test('ensureDays writes the key to key/answers; public doc keeps it only while PUBLIC_KEY', async () => {
+  const db = fakeDb(seedBank());
+  await F.ensureDays(db, db.FieldValue, NOW);
+  const day = db.docs.get('fornalha/2026-12-02');
+  const key = db.docs.get('fornalha/2026-12-02/key/answers');
+  assert.equal(Object.keys(key.questions).length, day.questions.length);
+  const first = day.questions[0];
+  assert.equal(key.questions[first.id].correctOptionId, 'a');
+  assert.equal(day.keyPublic, F.PUBLIC_KEY);
+  assert.equal(first.correctOptionId !== undefined, F.PUBLIC_KEY);
+  // Sem PUBLIC_KEY: o doc já gravado perde o gabarito, que fica no key.
+  const ref = db.doc('fornalha/2026-12-02');
+  assert.equal(await F.moveKey(db, db.FieldValue, ref, { questions: day.questions.map((x) => ({ ...x, correctOptionId: 'a' })) }, false), true);
+  const stripped = db.docs.get('fornalha/2026-12-02');
+  assert.equal(stripped.keyPublic, false);
+  for (const qq of stripped.questions) {
+    for (const f of F.KEY_FIELDS) assert.equal(qq[f], undefined);
+  }
+  assert.ok(stripped.questions[0].prompt);
+  // Já sem gabarito: nada a fazer.
+  assert.equal(await F.moveKey(db, db.FieldValue, ref, stripped, false), false);
+});
+
+test('moveKey backfills key/answers for a day written before it', async () => {
+  const db = fakeDb({
+    'fornalha/2026-12-02': { questions: [q('x1', 'choice', 'semente', { correctOptionId: 'c', correctAnswer: 'c' })] },
+  });
+  const ref = db.doc('fornalha/2026-12-02');
+  await F.moveKey(db, db.FieldValue, ref, db.docs.get('fornalha/2026-12-02'), true);
+  assert.equal(db.docs.get('fornalha/2026-12-02/key/answers').questions.x1.correctAnswer, 'c');
+  // Com PUBLIC_KEY o doc público segue igual (app 1.1.1).
+  assert.equal(db.docs.get('fornalha/2026-12-02').questions[0].correctAnswer, 'c');
+});
+
+/** Dia só com o gabarito em key/answers (como fica depois de virar PUBLIC_KEY). */
+function seedHiddenDay() {
+  const questions = [
+    q('h1', 'choice', 'semente', { correctOptionId: 'b', correctAnswer: 'b', feedbackCorrect: 'Isso.' }),
+    q('h2', 'true_false', 'semente', { correctOptionId: 'false', correctAnswer: 'Falso' }),
+    q('h3', 'order', 'profundezas', { correctOrder: ['c', 'a', 'b'], correctAnswer: 'c,a,b' }),
+  ];
+  return {
+    'users/u1': { name: 'Ana' },
+    'fornalha/2026-12-02': { questions: questions.map(F.publicQuestion), players: 0 },
+    'fornalha/2026-12-02/key/answers': { questions: F.keyOf(questions) },
+  };
+}
+
+test('check grades with the hidden key and the first answer wins', async () => {
+  const db = fakeDb(seedHiddenDay());
+  const r1 = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'a' });
+  assert.deepEqual([r1.correct, r1.expected, r1.answer, r1.first], [false, 'b', 'a', true]);
+  assert.equal(r1.key.feedbackCorrect, 'Isso.');
+  // Viu a resposta e manda a certa (outro aparelho): vale a primeira.
+  const r2 = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'b' });
+  assert.deepEqual([r2.correct, r2.answer, r2.first], [false, 'a', false]);
+  assert.deepEqual(db.docs.get('fornalha/2026-12-02/attempts/u1').answers, { h1: 'a' });
+  // Ordem chega como lista; V/F como true/false.
+  const r3 = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h3', answer: ['c', 'a', 'b'] });
+  assert.deepEqual([r3.correct, r3.expected], [true, 'c,a,b']);
+  const r4 = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h2', answer: 'false' });
+  assert.equal(r4.correct, true);
+});
+
+test('check refuses a closed day, a foreign question and an empty answer', async () => {
+  const db = fakeDb(seedHiddenDay());
+  await assert.rejects(
+    F.check(ctx(db), 'u1', { day: '2026-11-30', questionId: 'h1', answer: 'b' }),
+    (e) => e.reason === 'day_closed',
+  );
+  // Amanhã ainda não abriu.
+  await assert.rejects(
+    F.check(ctx(db), 'u1', { day: '2026-12-03', questionId: 'h1', answer: 'b' }),
+    (e) => e.reason === 'day_closed',
+  );
+  await assert.rejects(
+    F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'outra', answer: 'b' }),
+    (e) => e.reason === 'no_question',
+  );
+  await assert.rejects(
+    F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: '' }),
+    (e) => e.reason === 'no_answers',
+  );
+  await assert.rejects(
+    F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'x'.repeat(500) }),
+    (e) => e.reason === 'bad_answer',
+  );
+  // Ontem até meio-dia de Brasília ainda confere (mesma regra da entrega).
+  const at11 = Date.parse('2026-12-03T14:00:00Z');
+  const ok = await F.check(ctx(db, at11), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'b' });
+  assert.equal(ok.correct, true);
+  assert.equal(db.docs.has('fornalha/2026-12-02/attempts/u1'), true);
+});
+
+test('submit grades with the hidden key and checked answers override the sent ones', async () => {
+  const db = fakeDb(seedHiddenDay());
+  await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'a' });
+  // Manda h1 certa (depois de ver a resposta): a conferida (errada) vale.
+  const r = await F.submit(ctx(db), 'u1', {
+    day: '2026-12-02',
+    answers: { h1: 'b', h2: 'false', h3: 'c,a,b' },
+  });
+  assert.deepEqual([r.score, r.grid, r.steps], [2, '011', 20]);
+  assert.equal(r.correct.h1, 'b');
+  // Depois da entrega, check só confere: não grava.
+  const after = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h2', answer: 'true' });
+  assert.deepEqual([after.correct, after.already, after.first], [false, true, false]);
+  assert.deepEqual(db.docs.get('fornalha/2026-12-02/attempts/u1').answers, { h1: 'a' });
+});
+
+test('submit with nothing sent still counts the checked answers', async () => {
+  const db = fakeDb(seedHiddenDay());
+  await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'b' });
+  const r = await F.submit(ctx(db), 'u1', { day: '2026-12-02', answers: {} });
+  assert.deepEqual([r.score, r.grid], [1, '100']);
 });

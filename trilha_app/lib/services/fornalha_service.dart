@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:cloud_functions/cloud_functions.dart';
@@ -7,7 +8,9 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/difficulty.dart';
+import '../models/exercise.dart';
 import '../models/steps_rules.g.dart';
+import 'session_composer.dart';
 
 /// Trecho mostrado antes das perguntas.
 class FornalhaPassage {
@@ -29,6 +32,7 @@ class FornalhaDay {
     required this.questions,
     required this.players,
     this.sunday = false,
+    this.rawQuestions = const {},
   });
 
   final String day;
@@ -46,21 +50,46 @@ class FornalhaDay {
   /// Visual da fornalha mais quente (fogo azul-branco).
   bool get hot => sunday;
 
+  /// Cada pergunta como veio do doc, já sem o gabarito (id → campos). O
+  /// gabarito chega por `fornalhaCheck` e se junta a ela ([FornalhaService.withKey]).
+  final Map<String, Map<String, dynamic>> rawQuestions;
+
+  /// Campos do gabarito (`KEY_FIELDS` em functions/fornalha.js). O doc
+  /// público ainda os traz para o app 1.1.1; este app nunca os lê: confere
+  /// cada resposta no servidor.
+  static const keyFields = [
+    'correctOptionId',
+    'correctOrder',
+    'correctAnswer',
+    'feedbackCorrect',
+    'feedbackWrong',
+  ];
+
+  /// Pergunta do doc sem o gabarito. Vazio de propósito: sem eles o
+  /// [BankQuestion] inventaria "a" como certa e "Correto." como feedback.
+  static Map<String, dynamic> withoutKey(Map<String, dynamic> q) => {
+    for (final e in q.entries)
+      if (!keyFields.contains(e.key)) e.key: e.value,
+    'correctOptionId': '',
+    'feedbackCorrect': '',
+  };
+
   static FornalhaDay? fromDoc(String day, Map<String, dynamic>? d) {
     if (d == null) return null;
     final rawQs = d['questions'];
     if (rawQs is! List) return null;
     final questions = <BankQuestion>[];
+    final raws = <String, Map<String, dynamic>>{};
     for (final q in rawQs) {
       if (q is! Map || q['id'] is! String) continue;
+      final raw = withoutKey({
+        ...Map<String, dynamic>.from(q),
+        'trail': d['trail'],
+        'section': d['section'],
+      });
       try {
-        questions.add(
-          BankQuestion.fromJson({
-            ...Map<String, dynamic>.from(q),
-            'trail': d['trail'],
-            'section': d['section'],
-          }),
-        );
+        questions.add(BankQuestion.fromJson(raw));
+        raws[q['id'] as String] = raw;
       } catch (_) {
         // Pergunta que o app não entende: o dia segue com as outras.
       }
@@ -83,6 +112,40 @@ class FornalhaDay {
       questions: questions,
       players: (d['players'] as num?)?.toInt() ?? 0,
       sunday: d['sunday'] == true || FornalhaService.debugForceHot,
+      rawQuestions: raws,
+    );
+  }
+}
+
+/// Correção de uma resposta pelo servidor (`fornalhaCheck`).
+class FornalhaCheck {
+  const FornalhaCheck({
+    required this.correct,
+    required this.expected,
+    required this.answer,
+    this.key = const {},
+  });
+
+  final bool correct;
+
+  /// Resposta certa no formato do app ("b", "true", "c,a,b").
+  final String expected;
+
+  /// A resposta que vale: a primeira dada a esta pergunta (outro aparelho
+  /// ou antes de sair pode ter respondido outra coisa).
+  final String answer;
+
+  /// Gabarito da pergunta (`correctOptionId`, `feedbackCorrect`, …).
+  final Map<String, dynamic> key;
+
+  static FornalhaCheck? fromMap(Map<String, dynamic> d) {
+    if (d['correct'] is! bool) return null;
+    final key = d['key'];
+    return FornalhaCheck(
+      correct: d['correct'] as bool,
+      expected: (d['expected'] as String?) ?? '',
+      answer: (d['answer'] as String?) ?? '',
+      key: key is Map ? Map<String, dynamic>.from(key) : const {},
     );
   }
 }
@@ -199,6 +262,17 @@ class FornalhaService {
   String _partialKey(String day, String? uid) =>
       '$_partialPrefix${uid ?? 'anon'}.$day';
 
+  String _unrecordedKey(String day, String? uid) =>
+      '$_unrecordedPrefix${uid ?? 'anon'}.$day';
+
+  /// Entregue com resposta ainda sem conferir (sem internet): os passos do
+  /// dia só entram no progresso quando o servidor corrigir.
+  static const _unrecordedPrefix = 'fornalha.unrecorded.';
+
+  /// Grade: resposta guardada sem conferir (sem internet na hora). O
+  /// servidor corrige na entrega.
+  static const pendingMark = '?';
+
   /// Resultado do dia já conhecido nesta sessão, sem ler disco nem rede.
   FornalhaResult? knownResult(String day, String? uid) {
     _scope(uid);
@@ -312,7 +386,148 @@ class FornalhaService {
     return out;
   }
 
-  /// Guarda o resultado corrigido no aparelho e tenta entregar.
+  /// Confere uma resposta no servidor, que grava a primeira de cada
+  /// pergunta. `null` = sem internet ou recusa: a resposta fica guardada e
+  /// a entrega corrige.
+  Future<FornalhaCheck?> check({
+    required String day,
+    required String questionId,
+    required String answer,
+  }) async {
+    try {
+      final res = await FirebaseFunctions.instanceFor(region: 'us-central1')
+          .httpsCallable(
+            'fornalhaCheck',
+            options: HttpsCallableOptions(timeout: const Duration(seconds: 8)),
+          )
+          .call<Map<String, dynamic>>({
+            'day': day,
+            'questionId': questionId,
+            'answer': answer,
+          });
+      return FornalhaCheck.fromMap(Map<String, dynamic>.from(res.data));
+    } on FirebaseFunctionsException catch (e) {
+      debugPrint('fornalha: conferir recusado ${e.code} ${e.details}');
+      return null;
+    } catch (e) {
+      debugPrint('fornalha: conferir pendente: $e');
+      return null;
+    }
+  }
+
+  /// Tipos cujas opções o [SessionComposer] "conserta" a partir da certa
+  /// (texto da certa, distratores fracos, no máximo 3). Sem gabarito não dá:
+  /// a Fornalha mostra as opções do banco como vieram.
+  static const _repairedTypes = {
+    ExerciseType.choice,
+    ExerciseType.textSupported,
+    ExerciseType.bestInterpretation,
+  };
+
+  /// Exercício da pergunta do dia, sem gabarito (nada acende como certo
+  /// antes do servidor corrigir).
+  static Exercise exerciseFor(FornalhaDay day, BankQuestion q, {Random? rng}) {
+    final raw = day.rawQuestions[q.id];
+    if (raw == null || !_repairedTypes.contains(q.type)) {
+      return SessionComposer.fromBankQuestion(q, rng: rng);
+    }
+    // Montado como Conectar (que não mexe nas opções) e devolvido ao tipo
+    // de verdade: mesmo enunciado, embaralho e opções do banco.
+    final plain = SessionComposer.fromBankQuestion(
+      BankQuestion.fromJson({...raw, 'type': 'connect'}),
+      rng: rng,
+    );
+    final tagged = (q.skill ?? '').trim();
+    return _copy(
+      plain,
+      type: q.type,
+      skill: tagged.isNotEmpty ? tagged : 'understand',
+    );
+  }
+
+  /// [shown] com o gabarito que o servidor mandou: o feedback mostra a
+  /// resposta certa e o texto da pergunta (com a tradução EN/ES).
+  static Exercise withKey(Exercise shown, FornalhaDay? day, FornalhaCheck c) {
+    final raw =
+        day?.rawQuestions[shown.id] ??
+        <String, dynamic>{'id': shown.id, 'difficulty': 'semente'};
+    final keyed = BankQuestion.fromJson({...raw, ...c.key}).withOverlay();
+    final order = keyed.correctOrder.isNotEmpty
+        ? keyed.correctOrder
+        : shown.type == ExerciseType.order
+        ? c.expected.split(',').map((s) => s.trim()).toList()
+        : const <String>[];
+    return _copy(
+      shown,
+      correctAnswer: c.expected,
+      correctOrder: order,
+      feedbackCorrect: c.key['feedbackCorrect'] is String
+          ? keyed.feedbackCorrect
+          : '',
+      feedbackWrong: keyed.feedbackWrong,
+    );
+  }
+
+  static Exercise _copy(
+    Exercise e, {
+    ExerciseType? type,
+    String? skill,
+    String? correctAnswer,
+    List<String>? correctOrder,
+    String? feedbackCorrect,
+    Map<String, String>? feedbackWrong,
+  }) => Exercise(
+    id: e.id,
+    type: type ?? e.type,
+    prompt: e.prompt,
+    correctAnswer: correctAnswer ?? e.correctAnswer,
+    skill: skill ?? e.skill,
+    cue: e.cue,
+    reference: e.reference,
+    passageText: e.passageText,
+    options: e.options,
+    feedbackCorrect: feedbackCorrect ?? e.feedbackCorrect,
+    feedbackWrong: feedbackWrong ?? e.feedbackWrong,
+    retryHint: e.retryHint,
+    targets: e.targets,
+    passageA: e.passageA,
+    passageB: e.passageB,
+    beat: e.beat,
+    note: e.note,
+    noteLabel: e.noteLabel,
+    instruction: e.instruction,
+    correctOrder: correctOrder ?? e.correctOrder,
+    template: e.template,
+    correctPairs: e.correctPairs,
+    matchLeft: e.matchLeft,
+    matchRight: e.matchRight,
+    evidenceSpan: e.evidenceSpan,
+  );
+
+  /// Passos do dia ficaram para depois (resposta sem conferir na entrega).
+  Future<void> markUnrecorded(String day, String? uid) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setBool(_unrecordedKey(day, uid), true);
+    } catch (_) {}
+  }
+
+  /// `true` (uma vez) se os passos de [day] ficaram para depois.
+  Future<bool> takeUnrecorded(String day, String? uid) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final key = _unrecordedKey(day, uid);
+      if (prefs.getBool(key) != true) return false;
+      await prefs.remove(key);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// Guarda o resultado no aparelho e tenta entregar. [grid]: o que o
+  /// servidor já conferiu ([pendingMark] = sem conferir, conta como erro
+  /// até a entrega corrigir).
   /// [answers]: id da pergunta → resposta no formato do app.
   Future<FornalhaResult> finish({
     required String day,

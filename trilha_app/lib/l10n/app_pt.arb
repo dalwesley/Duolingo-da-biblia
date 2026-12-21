@@ -9143,6 +9143,7 @@
   "roomErrorInvalidCode": "Código inválido ou grupo não encontrado.",
   "roomErrorLoad": "Não foi possível abrir seu grupo. Confira a internet.",
   "roomErrorLostGroup": "Não achamos o grupo em que você estava.",
+  "roomErrorRemovedJoin": "O líder tirou você deste grupo. Para voltar, peça um convite.",
   "roomErrorSignInCreate": "Entre com Google para criar um grupo.",
   "roomErrorSignInJoin": "Entre com Google para entrar num grupo.",
   "roomFallbackName": "Grupo",
@@ -9186,6 +9187,8 @@
   },
   "roomLeaderWeekScene": "cena",
   "roomLeaderWeekTitle": "Acompanhamento da semana",
+  "roomLeaveAloneBody": "Só você está no grupo. Ao sair, ele é encerrado. Nada é apagado.",
+  "roomLeaveAloneTitle": "Sair e encerrar o grupo?",
   "roomNameHintAmigos": "Ex.: Círculo da facul",
   "roomNameHintCelula": "Ex.: Célula Norte",
   "roomNameHintDiscipulado": "Ex.: Discipulado de quinta",
@@ -9242,6 +9245,33 @@
       }
     }
   },
+  "roomRemoveMemberAction": "Remover do grupo",
+  "roomRemoveMemberBody": "{name} sai da lista e não volta pelo código. Se quiser {name} de volta, mande um convite.",
+  "@roomRemoveMemberBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomRemoveMemberConfirm": "Remover",
+  "roomRemoveMemberDone": "{name} saiu do grupo.",
+  "@roomRemoveMemberDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomRemoveMemberTitle": "Remover {name} do grupo?",
+  "@roomRemoveMemberTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomRemovedNotice": "O líder tirou você do grupo. Você pode criar um grupo ou entrar em outro.",
   "roomReopen": "Reabrir o grupo",
   "roomReopenFailed": "Não deu para reabrir o grupo. Tente de novo.",
   "roomRevealAgain": "Ver a revelação de novo",

@@ -66,7 +66,7 @@ class HomeWidgetService {
 
     final l = L10n.current;
     final walked = progress.walkedToday;
-    final streak = progress.streak;
+    final streak = progress.streakNow;
     final dayDone = progress.daySceneDone;
     final atRisk =
         progress.isStreakAtRisk ||

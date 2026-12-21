@@ -149,4 +149,25 @@ void main() {
     expect(p.completedMissions, ['fp-02-humildade']);
     expect(p.borrowedMissions, isEmpty);
   });
+
+  test('outro aparelho com a cena ainda emprestada não a tira da trilha', () async {
+    // Aparelho B: fez fp-02 pelo grupo e guardou a nuvem nesse estado.
+    final b = ProgressService();
+    await b.completeMission('fp-02', 100, mode: 'semente', outsideTrail: true);
+    final oldCloud = b.toCloudMap();
+
+    // Aparelho A: mesma conta, depois jogou fp-02 na própria trilha.
+    final a = ProgressService();
+    await a.applyFromCloud(oldCloud);
+    await a.completeMission('fp-02', 100, mode: 'semente');
+    expect(a.completedMissions, contains('fp-02'));
+
+    // B recebe a nuvem de A; A recebe de volta a de B (ainda velha).
+    await b.applyFromCloud(a.toCloudMap());
+    await a.applyFromCloud(oldCloud);
+    for (final p in [a, b]) {
+      expect(p.completedMissions, contains('fp-02'));
+      expect(p.borrowedMissions, isNot(contains('fp-02')));
+    }
+  });
 }

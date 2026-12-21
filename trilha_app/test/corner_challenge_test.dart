@@ -526,6 +526,15 @@ void main() {
       },
     );
 
+    test('played before the accept, then cancelled or declined: no walkover', () {
+      final c = duel(day: '2020-01-01', status: CornerStatus.declined, theirs: 3);
+      final host = c.challengerId;
+      expect(c.wasAccepted, isFalse);
+      expect(c.isCancelled, isTrue);
+      expect(CornerResult.settle(c, host), isNull);
+      expect(c.fornalhaStake(host, stepsPerCorrect: 15), isNull);
+    });
+
     test('pair key is the same from both sides', () {
       expect(cornerPairKey('a', 'b'), cornerPairKey('b', 'a'));
     });

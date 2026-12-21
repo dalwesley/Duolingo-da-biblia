@@ -19100,6 +19100,12 @@ abstract class AppLocalizations {
   /// **'Não achamos o grupo em que você estava.'**
   String get roomErrorLostGroup;
 
+  /// No description provided for @roomErrorRemovedJoin.
+  ///
+  /// In pt, this message translates to:
+  /// **'O líder tirou você deste grupo. Para voltar, peça um convite.'**
+  String get roomErrorRemovedJoin;
+
   /// No description provided for @roomErrorSignInCreate.
   ///
   /// In pt, this message translates to:
@@ -19232,6 +19238,18 @@ abstract class AppLocalizations {
   /// **'Acompanhamento da semana'**
   String get roomLeaderWeekTitle;
 
+  /// No description provided for @roomLeaveAloneBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Só você está no grupo. Ao sair, ele é encerrado. Nada é apagado.'**
+  String get roomLeaveAloneBody;
+
+  /// No description provided for @roomLeaveAloneTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sair e encerrar o grupo?'**
+  String get roomLeaveAloneTitle;
+
   /// No description provided for @roomNameHintAmigos.
   ///
   /// In pt, this message translates to:
@@ -19363,6 +19381,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Capítulo marcado. Para contar na leitura do grupo, leia com calma (uns {minutes} min) ou ouça o áudio, e conclua de novo.'**
   String roomReadingTooFast(int minutes);
+
+  /// No description provided for @roomRemoveMemberAction.
+  ///
+  /// In pt, this message translates to:
+  /// **'Remover do grupo'**
+  String get roomRemoveMemberAction;
+
+  /// No description provided for @roomRemoveMemberBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'{name} sai da lista e não volta pelo código. Se quiser {name} de volta, mande um convite.'**
+  String roomRemoveMemberBody(String name);
+
+  /// No description provided for @roomRemoveMemberConfirm.
+  ///
+  /// In pt, this message translates to:
+  /// **'Remover'**
+  String get roomRemoveMemberConfirm;
+
+  /// No description provided for @roomRemoveMemberDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'{name} saiu do grupo.'**
+  String roomRemoveMemberDone(String name);
+
+  /// No description provided for @roomRemoveMemberTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Remover {name} do grupo?'**
+  String roomRemoveMemberTitle(String name);
+
+  /// No description provided for @roomRemovedNotice.
+  ///
+  /// In pt, this message translates to:
+  /// **'O líder tirou você do grupo. Você pode criar um grupo ou entrar em outro.'**
+  String get roomRemovedNotice;
 
   /// No description provided for @roomReopen.
   ///

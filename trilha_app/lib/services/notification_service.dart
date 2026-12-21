@@ -514,7 +514,7 @@ class NotificationService {
     final hooks = <_ReminderCopy>[];
     final l = L10n.current;
     final name = progress.publicUserName.split(' ').first;
-    final streak = progress.streak;
+    final streak = progress.streakNow;
     final mistakes = progress.mistakeQuestionIds.length;
     final memoryPending = MemoryVerseCatalog.curated
         .where((v) => !progress.isMemoryMastered(v.id))

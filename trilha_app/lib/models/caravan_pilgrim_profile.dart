@@ -301,7 +301,7 @@ class CaravanPilgrimProfile {
       uid: uid,
       name: progress.publicUserName,
       steps: progress.steps,
-      streak: progress.streak,
+      streak: progress.streakNow,
       bestStreak: progress.bestStreak,
       lastWalkDate: progress.lastPlayedDate,
       lastSeenDate: DateTime.now().toIso8601String().substring(0, 10),
@@ -367,7 +367,10 @@ class CaravanPilgrimProfile {
       uid: uid,
       name: name,
       steps: _asInt(data['steps']) ?? _asInt(data['xp']) ?? 0,
-      streak: _asInt(data['streak']) ?? 0,
+      streak: _liveStreakOf(
+        _asInt(data['streak']) ?? 0,
+        _asDateKey(data['lastWalkDate']) ?? _asDateKey(data['lastPlayedDate']),
+      ),
       bestStreak: _asInt(data['bestStreak']) ?? 0,
       lastWalkDate:
           _asDateKey(data['lastWalkDate']) ??
@@ -626,6 +629,19 @@ class CaravanPilgrimProfile {
     if (raw is num) return raw.toInt();
     if (raw is String) return int.tryParse(raw.trim());
     return null;
+  }
+
+  /// Sequência de outra pessoa: o número gravado só vale se a última
+  /// caminhada foi há no máximo 2 dias (fuso e gelo de quem vê e de quem é
+  /// visto). Quem parou não segue com "12 dias" para sempre.
+  static int _liveStreakOf(int streak, String? lastWalk) {
+    if (streak <= 0 || lastWalk == null) return 0;
+    final day = DateTime.tryParse(lastWalk);
+    if (day == null) return 0;
+    final now = DateTime.now();
+    final today = DateTime.utc(now.year, now.month, now.day);
+    final gap = today.difference(DateTime.utc(day.year, day.month, day.day)).inDays;
+    return gap <= 2 ? streak : 0;
   }
 
   static String? _asDateKey(dynamic raw) {

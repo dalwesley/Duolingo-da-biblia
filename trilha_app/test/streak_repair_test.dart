@@ -87,4 +87,37 @@ void main() {
       expect(await stale.claimStreakRepair(), isFalse);
     },
   );
+
+  test('streakNow: quem sumiu vê 0; gravada fica para o reparo', () {
+    String key(int daysAgo) => DateTime.now()
+        .subtract(Duration(days: daysAgo))
+        .toIso8601String()
+        .substring(0, 10);
+    final p = ProgressService()
+      ..streak = 12
+      ..lastPlayedDate = key(5);
+    expect(p.streakNow, 0);
+    expect(p.streak, 12);
+    p.lastPlayedDate = key(1);
+    expect(p.streakNow, 12);
+    p.lastPlayedDate = key(0);
+    expect(p.streakNow, 12);
+  });
+
+  test('dia coberto pelo gelo e nova falta: sem reparo, recomeça', () async {
+    SharedPreferences.setMockInitialValues({});
+    String key(int daysAgo) => DateTime.now()
+        .subtract(Duration(days: daysAgo))
+        .toIso8601String()
+        .substring(0, 10);
+    final p = ProgressService()
+      ..streak = 8
+      ..lastPlayedDate = key(2)
+      ..frozenDates = [key(2)]
+      ..streakFreezeAvailable = false
+      ..streakRepairAvailable = true;
+    await p.completeMission('gen-01', 50, mode: 'semente');
+    expect(p.streak, 1);
+    expect(p.showStreakRepairOffer, isFalse);
+  });
 }

@@ -1330,3 +1330,24 @@ exports.fornalhaSubmit = functions.https.onCall(async (data, context) => {
     throw new functions.https.HttpsError('internal', 'Não deu para entregar agora.');
   }
 });
+
+/** Confere uma resposta da Fornalha (app novo): o gabarito fica no servidor
+ * e a primeira resposta de cada pergunta vale (fornalha.js check). */
+exports.fornalhaCheck = functions.https.onCall(async (data, context) => {
+  if (!context.auth) {
+    throw new functions.https.HttpsError('unauthenticated', 'Entre na sua conta.', { reason: 'needs_account' });
+  }
+  try {
+    return await fornalha.check(
+      { db: getFirestore(), FieldValue },
+      context.auth.uid,
+      data || {},
+    );
+  } catch (e) {
+    if (e instanceof fornalha.FornalhaError) {
+      throw new functions.https.HttpsError(e.code, e.message, { reason: e.reason });
+    }
+    logger.error('fornalha: falha ao conferir', e);
+    throw new functions.https.HttpsError('internal', 'Não deu para conferir agora.');
+  }
+});

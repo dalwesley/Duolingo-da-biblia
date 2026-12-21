@@ -15,6 +15,7 @@ import '../models/scene_takeaway.dart';
 import '../models/caravan_pilgrim_profile.dart';
 import '../models/difficulty.dart';
 import '../models/pilgrim_medals.dart';
+import '../services/scene_checkpoint_service.dart';
 import '../services/app_update_service.dart';
 import '../services/analytics_service.dart';
 import '../services/backend_service.dart';
@@ -723,6 +724,9 @@ class _CelebrationScreenState extends State<CelebrationScreen>
             chooseTrail: widget.choosesTrail ? widget.trailSlug : null,
           )
           .then((awarded) async {
+            // Cena gravada: agora a parada pode sair (a cena a mantinha até
+            // aqui para um fechamento do app não perder tudo).
+            unawaited(SceneCheckpointService.instance.clear(widget.missionSlug));
             if (mounted) setState(() => _awardedSteps = awarded);
             if (!mounted) return;
             final l10n = context.l10n;

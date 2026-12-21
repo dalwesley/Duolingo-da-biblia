@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:trilha_app/models/exercise.dart';
 import 'package:trilha_app/services/progress_service.dart';
 import 'package:trilha_app/services/fornalha_service.dart';
 
@@ -118,5 +119,52 @@ void main() {
       FornalhaDay.fromDoc('2026-12-13', {...doc, 'sunday': true})?.sunday,
       isTrue,
     );
+  });
+
+  test('app novo não lê o gabarito do doc; o feedback usa o do servidor', () {
+    final day = FornalhaDay.fromDoc('2026-12-02', {
+      'trail': 'amos-cap',
+      'section': 'amc-01',
+      'questions': [
+        {
+          'id': 'q1',
+          'type': 'choice',
+          'difficulty': 'semente',
+          'question': 'O que o Senhor diz sobre Damasco?',
+          'options': [
+            {'id': 'a', 'text': 'Que vai castigar'},
+            {'id': 'b', 'text': 'Que vai perdoar'},
+            {'id': 'c', 'text': 'Que vai esquecer'},
+            {'id': 'd', 'text': 'Que vai partir'},
+          ],
+          'correctOptionId': 'b',
+          'correctAnswer': 'b',
+          'feedbackCorrect': 'Isso.',
+        },
+      ],
+    })!;
+    final raw = day.rawQuestions['q1']!;
+    expect(raw['correctAnswer'], isNull);
+    expect(raw['correctOptionId'], '');
+    expect(day.questions.single.correctOptionId, '');
+    final ex = FornalhaService.exerciseFor(day, day.questions.single);
+    expect(ex.type, ExerciseType.choice);
+    // Nada acende como certo e nenhuma opção some antes da correção.
+    expect(ex.correctAnswer, '');
+    expect(ex.options.map((o) => o.id).toSet(), {'a', 'b', 'c', 'd'});
+    final keyed = FornalhaService.withKey(
+      ex,
+      day,
+      FornalhaCheck.fromMap({
+        'correct': false,
+        'expected': 'b',
+        'answer': 'a',
+        'key': {'correctOptionId': 'b', 'feedbackCorrect': 'Isso.'},
+      })!,
+    );
+    expect(keyed.correctAnswer, 'b');
+    expect(keyed.feedbackCorrect, 'Isso.');
+    expect(keyed.options.map((o) => o.id), ex.options.map((o) => o.id));
+    expect(keyed.revealText, 'Que vai perdoar');
   });
 }

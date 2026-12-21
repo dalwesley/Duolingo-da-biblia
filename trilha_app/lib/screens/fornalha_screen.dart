@@ -17,7 +17,6 @@ import '../services/invite_deep_link_service.dart';
 import '../services/notification_service.dart';
 import '../services/progress_service.dart';
 import '../services/room_service.dart';
-import '../services/session_composer.dart';
 import '../services/sound_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
@@ -105,6 +104,14 @@ class _FornalhaScreenState extends State<FornalhaScreen>
   bool? _isCorrect;
   bool _showFeedback = false;
   bool _busy = false;
+
+  /// Resposta guardada sem conferir (sem internet): feedback neutro, a
+  /// entrega corrige depois.
+  bool _held = false;
+
+  /// Pergunta já conferida pelo servidor, com o gabarito (só o feedback
+  /// usa; o painel segue sem ele para não mudar de cara no meio).
+  final Map<String, Exercise> _keyed = {};
   final Map<String, String> _answers = {};
   final StringBuffer _grid = StringBuffer();
 
@@ -143,9 +150,17 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       if (!mounted) return;
       final day = await _service.loadDay(_day);
       if (!mounted) return;
+      _fornalha = day;
+      // Entregue com resposta sem conferir: os passos entram agora que o
+      // servidor corrigiu.
+      final graded = sent ?? mine;
+      if (graded.submitted && await _service.takeUnrecorded(_day, uid)) {
+        if (!mounted) return;
+        await _recordDay(graded);
+      }
+      if (!mounted) return;
       setState(() {
-        _fornalha = day;
-        _result = sent ?? mine;
+        _result = graded;
         _phase = _Phase.result;
       });
       return;
@@ -159,11 +174,12 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       setState(() => _phase = _Phase.unavailable);
       return;
     }
-    // Opções embaralhadas igual para quem jogar o mesmo dia.
+    // Opções embaralhadas igual para quem jogar o mesmo dia. Sem gabarito:
+    // cada resposta é conferida no servidor (fornalhaCheck).
     final rng = Random(_day.hashCode);
     final exercises = [
       for (final q in day.questions)
-        SessionComposer.fromBankQuestion(q, rng: rng),
+        FornalhaService.exerciseFor(day, q, rng: rng),
     ];
     // Jogo interrompido (saiu no meio): as respostas dadas valem e o jogo
     // segue da próxima pergunta — sair não dá uma nova tentativa.
@@ -211,35 +227,62 @@ class _FornalhaScreenState extends State<FornalhaScreen>
               ))
           .clamp(0, FornalhaWeek.maxHeat);
 
+  /// Troca a marca da última resposta na grade.
+  void _markLast(String mark) {
+    final g = _grid.toString();
+    _grid
+      ..clear()
+      ..write(g.isEmpty ? '' : g.substring(0, g.length - 1))
+      ..write(mark);
+  }
+
   Future<void> _select(String optionId) async {
     if (_busy || _selected != null) return;
     _busy = true;
     final ex = _exercise;
-    final correct = ex.checkAnswer(optionId);
-    _answers[ex.id] = ex.type == ExerciseType.order
+    final uid = context.read<BackendService>().uid;
+    final answer = ex.type == ExerciseType.order
         ? optionId
         : ex.canonicalizeAnswer(optionId);
-    _grid.write(correct ? '1' : '0');
-    // Na hora, antes do feedback: sair agora não apaga esta resposta.
+    _answers[ex.id] = answer;
+    // Na hora, antes de conferir: sair agora não apaga esta resposta.
+    _grid.write(FornalhaService.pendingMark);
     unawaited(
-      _service.savePartial(
-        _day,
-        context.read<BackendService>().uid,
-        Map.of(_answers),
-        _grid.toString(),
-      ),
+      _service.savePartial(_day, uid, Map.of(_answers), _grid.toString()),
     );
-    if (correct) {
-      SoundService.instance.playCorrect();
-    } else {
-      SoundService.instance.playWrong();
-    }
     setState(() {
       _selected = optionId;
-      _isCorrect = correct;
+      _isCorrect = null;
+      _held = false;
       _showFeedback = false;
     });
-    await Future.delayed(Duration(milliseconds: correct ? 520 : 420));
+    // O servidor confere e grava a primeira resposta desta pergunta.
+    final c = await _service.check(
+      day: _day,
+      questionId: ex.id,
+      answer: answer,
+    );
+    if (!mounted) return;
+    if (c != null) {
+      // Vale a primeira resposta (outro aparelho pode ter respondido antes).
+      if (c.answer.isNotEmpty) _answers[ex.id] = c.answer;
+      _keyed[ex.id] = FornalhaService.withKey(ex, _fornalha, c);
+      _markLast(c.correct ? '1' : '0');
+      unawaited(
+        _service.savePartial(_day, uid, Map.of(_answers), _grid.toString()),
+      );
+      if (c.correct) {
+        SoundService.instance.playCorrect();
+      } else {
+        SoundService.instance.playWrong();
+      }
+    }
+    final correct = c?.correct;
+    setState(() {
+      _isCorrect = correct;
+      _held = c == null;
+    });
+    await Future.delayed(Duration(milliseconds: correct == true ? 520 : 420));
     _busy = false;
     if (mounted) setState(() => _showFeedback = true);
   }
@@ -250,6 +293,7 @@ class _FornalhaScreenState extends State<FornalhaScreen>
         _index++;
         _selected = null;
         _isCorrect = null;
+        _held = false;
         _showFeedback = false;
       });
       return;
@@ -259,13 +303,40 @@ class _FornalhaScreenState extends State<FornalhaScreen>
 
   Future<void> _submitAll() async {
     setState(() => _phase = _Phase.sending);
+    final uid = context.read<BackendService>().uid;
+    final grid = _grid.toString();
     final result = await _service.finish(
       day: _day,
-      uid: context.read<BackendService>().uid,
+      uid: uid,
       answers: Map.of(_answers),
-      grid: _grid.toString(),
+      grid: grid,
     );
     if (!mounted) return;
+    if (!result.submitted && grid.contains(FornalhaService.pendingMark)) {
+      // Resposta sem conferir e sem internet: os passos esperam a correção
+      // (entram quando a entrega subir e a Fornalha abrir de novo).
+      await _service.markUnrecorded(_day, uid);
+    } else {
+      await _recordDay(result);
+    }
+    if (!mounted) return;
+    AnalyticsService.instance.logEvent('fornalha_done', {
+      'day': _day,
+      'score': result.score,
+    });
+    // Entregue: relê o dia para a contagem de quem entrou já incluir a
+    // própria pessoa (o doc foi lido antes de jogar).
+    final fresh = result.submitted ? await _service.loadDay(_day) : null;
+    if (!mounted) return;
+    setState(() {
+      if (fresh != null) _fornalha = fresh;
+      _result = result;
+      _phase = _Phase.result;
+    });
+  }
+
+  /// Passos do dia no progresso e placar do Desafio Fornalha.
+  Future<void> _recordDay(FornalhaResult result) async {
     // Os passos que o servidor deu; sem internet, a mesma conta no aparelho.
     final steps = result.daySteps(
       sunday: _fornalha?.sunday ?? false,
@@ -292,19 +363,6 @@ class _FornalhaScreenState extends State<FornalhaScreen>
             .then((_) => corners.claimFornalhaResults(progress)),
       );
     }
-    AnalyticsService.instance.logEvent('fornalha_done', {
-      'day': _day,
-      'score': result.score,
-    });
-    // Entregue: relê o dia para a contagem de quem entrou já incluir a
-    // própria pessoa (o doc foi lido antes de jogar).
-    final fresh = result.submitted ? await _service.loadDay(_day) : null;
-    if (!mounted) return;
-    setState(() {
-      if (fresh != null) _fornalha = fresh;
-      _result = result;
-      _phase = _Phase.result;
-    });
   }
 
   String _dateLabel(BuildContext context) {
@@ -383,10 +441,21 @@ class _FornalhaScreenState extends State<FornalhaScreen>
                 if (_phase == _Phase.quiz &&
                     _showFeedback &&
                     _selected != null &&
+                    _held)
+                  Positioned.fill(
+                    child: _HeldAnswer(
+                      accent: _accent,
+                      mascot: _esh(size: 96),
+                      onContinue: _continue,
+                    ),
+                  ),
+                if (_phase == _Phase.quiz &&
+                    _showFeedback &&
+                    _selected != null &&
                     _isCorrect != null)
                   Positioned.fill(
                     child: ExerciseFeedbackDialog(
-                      exercise: _exercise,
+                      exercise: _keyed[_exercise.id] ?? _exercise,
                       selected: _selected!,
                       isCorrect: _isCorrect!,
                       isLast: _index >= _exercises.length - 1,
@@ -515,6 +584,53 @@ class _FornalhaScreenState extends State<FornalhaScreen>
         onDone: () => Navigator.pop(context),
       ),
     };
+  }
+}
+
+/// Resposta guardada sem conferir (sem internet): nem certo nem errado. A
+/// entrega corrige quando a conexão voltar.
+class _HeldAnswer extends StatelessWidget {
+  const _HeldAnswer({
+    required this.accent,
+    required this.mascot,
+    required this.onContinue,
+  });
+
+  final Color accent;
+  final Widget mascot;
+  final VoidCallback onContinue;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    return Align(
+      alignment: Alignment.bottomCenter,
+      child: Padding(
+        padding: const EdgeInsets.all(AppSpace.screen),
+        child: GlassCard(
+          tint: accent,
+          padding: const EdgeInsets.all(AppSpace.lg),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              mascot,
+              const SizedBox(height: AppSpace.md),
+              Text(
+                l10n.fornalhaPending,
+                textAlign: TextAlign.center,
+                style: AppTypography.body(size: 15),
+              ),
+              const SizedBox(height: AppSpace.lg),
+              CopperCta(
+                label: l10n.commonContinue,
+                expanded: true,
+                onTap: onContinue,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
   }
 }
 

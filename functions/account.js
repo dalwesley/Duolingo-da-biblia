@@ -62,8 +62,12 @@ async function rankingRefs(db, uid) {
   return refs;
 }
 
-/** Sai de cada grupo; se liderava, passa a liderança ou apaga o grupo vazio. */
-async function leaveRooms(db, uid) {
+/**
+ * Sai de cada grupo; se liderava, passa a liderança ou, sem mais ninguém,
+ * apaga o grupo vazio (exclusão de conta). Com `closeEmpty` (banimento) o
+ * grupo vazio é só encerrado (closedAt), como no app: nada é apagado.
+ */
+async function leaveRooms(db, uid, { closeEmpty = false } = {}) {
   const rooms = await db.collection('rooms').listDocuments();
   for (const room of rooms) {
     const member = room.collection('members').doc(uid);
@@ -73,6 +77,7 @@ async function leaveRooms(db, uid) {
 
     await member.delete();
     await room.collection('nudges').doc(uid).delete();
+    await room.collection('removed').doc(uid).delete();
     // Respostas às perguntas do propósito (answers/{planId_dia}/by/{uid}).
     const answerDays = await room.collection('answers').listDocuments();
     await Promise.all(
@@ -85,7 +90,16 @@ async function leaveRooms(db, uid) {
       .where(FieldPath.documentId(), '!=', uid)
       .limit(1)
       .get();
-    if (others.empty) {
+    if (others.empty && closeEmpty) {
+      if (roomSnap.get('closedAt') == null) {
+        await room.update({
+          closedAt: FieldValue.serverTimestamp(),
+          closedBy: uid,
+          closedByName: roomSnap.get('ownerName') || '',
+          updatedAt: FieldValue.serverTimestamp(),
+        });
+      }
+    } else if (others.empty) {
       await db.recursiveDelete(room);
     } else {
       const heir = others.docs[0];
@@ -283,4 +297,4 @@ async function purgeUserData(db, uid, logger) {
   return failed;
 }
 
-module.exports = { purgeUserData, rankingRefs, deleteRefs, scrubMonthCloses };
+module.exports = { purgeUserData, rankingRefs, deleteRefs, scrubMonthCloses, leaveRooms };

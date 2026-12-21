@@ -815,12 +815,14 @@ class CornerChallenge {
       (status == CornerStatus.declined && !wasAccepted) ||
       (status == CornerStatus.pending && isClosed);
 
-  /// Chegou a valer: alguém fez a cena ou alguém saiu depois do aceite.
+  /// Chegou a valer: aceito, ou alguém chegou depois do aceite. Na
+  /// Fornalha quem convidou joga antes do aceite, então o lado dele chegado
+  /// não prova aceite: cancelar ou ser recusado depois disso não vira W.O.
   bool get wasAccepted =>
       status == CornerStatus.active ||
       status == CornerStatus.settled ||
-      _done(challengerDoneAt) ||
-      _done(opponentDoneAt);
+      _done(opponentDoneAt) ||
+      (!isFornalha && _done(challengerDoneAt));
 
   bool iLeft(String uid) => withdrawnBy == uid;
 
