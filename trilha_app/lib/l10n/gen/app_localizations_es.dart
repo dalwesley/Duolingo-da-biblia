@@ -528,6 +528,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get bibleReaderTextSize => 'Tamaño del texto';
 
   @override
+  String bibleReaderTooFastToast(String book, int chapter, int minutes) {
+    return '$book $chapter marcado. Para contar en la Lectura de la Caravana, quédate unos $minutes min en el capítulo o escucha el audio, y termínalo otra vez.';
+  }
+
+  @override
   String get bibleReaderUpNext => 'A continuación';
 
   @override

@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import '../models/caravan_profile_prefs.dart';
 import '../models/portrait_style.dart';
 import 'month_close_service.dart';
+import 'progress_service.dart';
 
 /// Placar ao vivo de um prêmio do mês, com a mesma conta do fechamento
 /// (functions/caravan_boards.js e month_close.js):
@@ -206,9 +207,19 @@ class CaravanBoardPerson {
             : null) ??
         PortraitStyle.photo;
     final prefs = CaravanProfilePrefs.fromMap(d['caravanProfilePrefs']);
+    // O perfil público grava o nome em `userName` (`name` é legado).
+    // O provisório ("Aprendiz") fica vazio e vira "Peregrino" na tela.
+    var name = '';
+    for (final key in const ['userName', 'name']) {
+      final v = (d[key] as String?)?.trim() ?? '';
+      if (!ProgressService.isPlaceholderUserName(v)) {
+        name = v;
+        break;
+      }
+    }
     return CaravanBoardPerson(
       uid: uid,
-      name: (d['name'] as String?)?.trim() ?? '',
+      name: name,
       photoUrl: photo == null || photo.isEmpty ? null : photo,
       portraitStyle: style,
       bibleHidden: !prefs.isVisible(CaravanProfileSection.bible),

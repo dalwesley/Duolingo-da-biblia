@@ -333,12 +333,27 @@ function streakCell(u) {
   return n ? `🔥 ${n}` : DASH;
 }
 
+/** Mês corrente em Brasília ("YYYY-MM"), o mesmo do placar da Caravana. */
+function brtMonth() {
+  return new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }).slice(0, 7);
+}
+
 function bibleCell(u) {
   const n = chaptersRead(u);
   if (!n) return DASH;
   const last = dayKey(u.lastBibleReadDate);
-  const title = last ? ` title="Última leitura: ${escapeHtml(dayLabel(last))}"` : '';
-  return `<span${title}>${n} cap.</span>`;
+  const tips = [];
+  if (last) tips.push(`Última leitura: ${dayLabel(last)}`);
+  // Placar Leitura do mês: só capítulo com data (ficou o tempo mínimo aberto
+  // ou foi ouvido). Servidor antigo não manda readMonths: mostra só o total.
+  let board = '';
+  if (u.readMonths && typeof u.readMonths === 'object') {
+    const m = Number(u.readMonths[brtMonth()]) || 0;
+    board = ` <span style="color: var(--muted)">· ${m} no placar</span>`;
+    tips.push('Placar Leitura do mês conta só capítulo lido com calma ou ouvido; marcado rápido demais fica de fora.');
+  }
+  const title = tips.length ? ` title="${escapeHtml(tips.join(' — '))}"` : '';
+  return `<span${title}>${n} cap.${board}</span>`;
 }
 
 /** Aparelho e versão juntos: `Android 1.1.1`. */
@@ -1203,6 +1218,7 @@ export async function renderUsersPage(root) {
           mod: mods[u.id] || null,
           // Servidor antigo (sem readDays) ou falha: readDayKeys cai no perfil público.
           readDays: priv?.people?.[u.id]?.readDays,
+          readMonths: priv?.people?.[u.id]?.readMonths,
           fornalhaDays: social?.fornalha?.[u.id] || null,
           duels: social?.duels?.[u.id] || null,
         };

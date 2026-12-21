@@ -420,6 +420,21 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
       );
       return;
     }
+    // Rápido demais fora do grupo: marcou, mas não entra no placar Leitura
+    // da Caravana (só conta capítulo com data, `bibleChapterReadOn`).
+    if (!attentive) {
+      await showAppToastFor(
+        context,
+        message: context.l10n.bibleReaderTooFastToast(
+          book.name,
+          chapter,
+          (ChapterReadCheck.secondsFor(verses) / 60).ceil(),
+        ),
+        glyph: CinematicGlyph.book,
+        tone: AppToastTone.warn,
+      );
+      return;
+    }
     // "Entendi" só fecha: o próximo capítulo fica no card "A seguir".
     await showAppToastFor(
       context,
@@ -991,6 +1006,15 @@ class _ChapterPageState extends State<_ChapterPage> {
                 0
           : p.hasReadBibleChapter(_book.abbrev, widget.chapter),
     );
+    // Fim do capítulo: marcado rápido demais (sem data) deixa concluir de
+    // novo, para entrar no placar Leitura da Caravana.
+    final counted = context.select(
+      (ProgressService p) =>
+          inGroup ||
+          p.bibleChapterReadOn.containsKey(
+            ProgressService.bibleChapterKey(_book.abbrev, widget.chapter),
+          ),
+    );
     final bmSig = context.select((ProgressService p) {
       final prefix = '${_book.abbrev.toLowerCase()}:${widget.chapter}:';
       return p.bibleBookmarks.where((k) => k.startsWith(prefix)).join('|');
@@ -1156,7 +1180,7 @@ class _ChapterPageState extends State<_ChapterPage> {
                 bookIndex: widget.bookIndex,
                 bookName: _book.name,
                 chapter: widget.chapter,
-                alreadyRead: alreadyRead,
+                alreadyRead: alreadyRead && counted,
                 hookIndex: widget.hookIndex,
                 next: widget.next,
                 onComplete: widget.onComplete,

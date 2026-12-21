@@ -880,6 +880,12 @@ abstract class AppLocalizations {
   /// **'Tamanho do texto'**
   String get bibleReaderTextSize;
 
+  /// No description provided for @bibleReaderTooFastToast.
+  ///
+  /// In pt, this message translates to:
+  /// **'{book} {chapter} marcado. Para contar na Leitura da Caravana, fique uns {minutes} min no capítulo ou ouça o áudio, e conclua de novo.'**
+  String bibleReaderTooFastToast(String book, int chapter, int minutes);
+
   /// No description provided for @bibleReaderUpNext.
   ///
   /// In pt, this message translates to:

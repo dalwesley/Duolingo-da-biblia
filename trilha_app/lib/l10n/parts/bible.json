@@ -553,6 +553,16 @@
       "chapter": "int"
     }
   },
+  "bibleReaderTooFastToast": {
+    "pt": "{book} {chapter} marcado. Para contar na Leitura da Caravana, fique uns {minutes} min no capítulo ou ouça o áudio, e conclua de novo.",
+    "en": "{book} {chapter} marked. To count on the Caravan Reading board, stay about {minutes} min in the chapter or listen to the audio, then finish again.",
+    "es": "{book} {chapter} marcado. Para contar en la Lectura de la Caravana, quédate unos {minutes} min en el capítulo o escucha el audio, y termínalo otra vez.",
+    "placeholders": {
+      "book": "String",
+      "chapter": "int",
+      "minutes": "int"
+    }
+  },
   "bibleReaderOpenFailed": {
     "pt": "Não foi possível abrir {reference}.",
     "en": "Couldn't open {reference}.",

@@ -402,6 +402,20 @@
     }
   },
   "bibleReaderTextSize": "Tamanho do texto",
+  "bibleReaderTooFastToast": "{book} {chapter} marcado. Para contar na Leitura da Caravana, fique uns {minutes} min no capítulo ou ouça o áudio, e conclua de novo.",
+  "@bibleReaderTooFastToast": {
+    "placeholders": {
+      "book": {
+        "type": "String"
+      },
+      "chapter": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "bibleReaderUpNext": "A seguir",
   "bibleReaderVersion": "Versão",
   "bibleSceneHookChapter": "Cena neste capítulo",

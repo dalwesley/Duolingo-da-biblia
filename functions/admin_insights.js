@@ -548,6 +548,12 @@ async function funnelPrivate(db) {
       // Dias (YYYY-MM-DD) em que leu ao menos um capítulo; o Suporte soma aos dias de cena.
       readDays: [...new Set(Object.values(d.get('bibleChapterReadOn') || {})
         .filter((x) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x)))].sort(),
+      // Capítulos com data por mês ("YYYY-MM" → n): os que valem no placar
+      // Leitura (marcado rápido demais fica sem data e não conta).
+      readMonths: Object.values(d.get('bibleChapterReadOn') || {}).reduce((m, x) => {
+        if (typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x)) m[x.slice(0, 7)] = (m[x.slice(0, 7)] || 0) + 1;
+        return m;
+      }, {}),
       acc: total ? correct / total : null,
     };
     sum(byType.correct, d.get('answerCorrect'));
