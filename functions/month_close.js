@@ -180,15 +180,31 @@ function readingOf(readOn, month) {
   return { chapters, book };
 }
 
-/** Desafios que [uid] concluiu no mês (lado dele com `DoneAt` no mês). */
+/** Status de desafio que já foi aceito (convite pendente ou recusado não vale). */
+const ACCEPTED = new Set(['active', 'settled']);
+
+/** Dia ("YYYY-MM-DD") em que o desafio vale: o da Fornalha ou o do `DoneAt`
+ * dentro da semana do desafio (relógio do aparelho fora dela não conta). */
+function challengeDay(c, done) {
+  if (c.kind === 'fornalha') return typeof c.fornalhaDay === 'string' ? c.fornalhaDay : null;
+  const day = typeof done === 'string' ? done.slice(0, 10) : null;
+  const start = typeof c.weekStart === 'string' ? c.weekStart.slice(0, 10) : null;
+  if (!day || !start) return day && !start ? day : null;
+  const end = new Date(Date.parse(`${start}T12:00:00Z`) + 7 * 86400000).toISOString().slice(0, 10);
+  return day >= start && day <= end ? day : null;
+}
+
+/** Desafios aceitos que [uid] concluiu no mês (lado dele com `DoneAt`). */
 function challengesDone(corners, month) {
   const count = {};
   for (const c of corners) {
+    if (!ACCEPTED.has(c.status)) continue;
     for (const side of ['challenger', 'opponent']) {
       const uid = c[`${side}Id`];
       const done = c[`${side}DoneAt`];
-      const day = typeof done === 'string' ? done.slice(0, 7) : null;
-      if (uid && day === month) count[uid] = (count[uid] || 0) + 1;
+      if (!uid || !done) continue;
+      const day = challengeDay(c, done);
+      if (day && day.slice(0, 7) === month) count[uid] = (count[uid] || 0) + 1;
     }
   }
   return count;

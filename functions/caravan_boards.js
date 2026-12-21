@@ -56,6 +56,8 @@ function cornerMonths(corner) {
     const done = corner?.[`${side}DoneAt`];
     if (typeof done === 'string' && /^\d{4}-\d{2}/.test(done)) out.add(done.slice(0, 7));
   }
+  const day = corner?.fornalhaDay;
+  if (typeof day === 'string' && /^\d{4}-\d{2}/.test(day)) out.add(day.slice(0, 7));
   return out;
 }
 
@@ -176,7 +178,9 @@ function companyMembersChanged(before, after) {
 function cornerChanged(before, after) {
   return (
     before?.challengerDoneAt !== after?.challengerDoneAt ||
-    before?.opponentDoneAt !== after?.opponentDoneAt
+    before?.opponentDoneAt !== after?.opponentDoneAt ||
+    // Aceite depois de quem convidou já ter jogado passa a contar.
+    before?.status !== after?.status
   );
 }
 

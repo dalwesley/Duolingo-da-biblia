@@ -1228,6 +1228,14 @@ exports.onCornerBoards = functions.firestore
   .onWrite(async (change) => {
     const before = change.before.exists ? change.before.data() : null;
     const after = change.after.exists ? change.after.data() : null;
+    // Desafio Fornalha: o placar que vale é o que o servidor corrigiu.
+    if (after?.kind === 'fornalha') {
+      try {
+        await fornalha.verifyCorner(getFirestore(), change.after.ref, after);
+      } catch (err) {
+        logger.error('desafio fornalha: conferir placar falhou', { err });
+      }
+    }
     if (!caravanBoards.cornerChanged(before, after)) return;
     await caravanBoards.syncChallenges(getFirestore(), before, after, FieldValue);
   });
@@ -1303,11 +1311,17 @@ exports.fornalhaSubmit = functions.https.onCall(async (data, context) => {
     throw new functions.https.HttpsError('unauthenticated', 'Entre na sua conta.', { reason: 'needs_account' });
   }
   try {
-    return await fornalha.submit(
+    const res = await fornalha.submit(
       { db: getFirestore(), FieldValue },
       context.auth.uid,
       data || {},
     );
+    if (!res.already) {
+      // Desafio Fornalha do dia: troca o placar do aparelho pelo corrigido.
+      await fornalha.verifyCornersOf(getFirestore(), context.auth.uid, data.day)
+        .catch((err) => logger.error('desafio fornalha: conferir após entrega falhou', { err }));
+    }
+    return res;
   } catch (e) {
     if (e instanceof fornalha.FornalhaError) {
       throw new functions.https.HttpsError(e.code, e.message, { reason: e.reason });

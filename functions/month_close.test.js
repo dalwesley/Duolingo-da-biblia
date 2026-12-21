@@ -51,13 +51,20 @@ test('readingOf counts chapters of the month and the most read book', () => {
 test('challengesDone counts each side that reached the challenge in the month', () => {
   const count = M.challengesDone(
     [
-      { challengerId: 'a', opponentId: 'b', challengerDoneAt: '2026-12-05T10:00:00', opponentDoneAt: '2026-12-06T09:00:00' },
-      { challengerId: 'a', opponentId: 'c', challengerDoneAt: '2026-12-20T10:00:00' },
-      { challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-11-29T10:00:00' },
+      { status: 'settled', weekStart: '2026-11-30', challengerId: 'a', opponentId: 'b', challengerDoneAt: '2026-12-05T10:00:00', opponentDoneAt: '2026-12-06T09:00:00' },
+      { status: 'active', weekStart: '2026-12-14', challengerId: 'a', opponentId: 'c', challengerDoneAt: '2026-12-20T10:00:00' },
+      { status: 'settled', weekStart: '2026-11-23', challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-11-29T10:00:00' },
+      // Nunca aceito: não conta, mesmo com o lado de quem convidou jogado.
+      { status: 'pending', kind: 'fornalha', fornalhaDay: '2026-12-10', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-10T10:00:00' },
+      { status: 'declined', kind: 'fornalha', fornalhaDay: '2026-12-11', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-11T10:00:00' },
+      // Relógio do aparelho fora da semana do desafio: não conta.
+      { status: 'settled', weekStart: '2026-11-02', challengerId: 'c', opponentId: 'd', challengerDoneAt: '2026-12-01T10:00:00' },
+      // Fornalha aceita vale no dia combinado, não no relógio.
+      { status: 'settled', kind: 'fornalha', fornalhaDay: '2026-12-12', challengerId: 'd', opponentId: 'c', challengerDoneAt: '2027-03-01T10:00:00' },
     ],
     '2026-12',
   );
-  assert.deepEqual(count, { a: 2, b: 1 });
+  assert.deepEqual(count, { a: 2, b: 1, d: 1 });
 });
 
 test('pairActiveIn: a pair that ended before the month does not count', () => {
@@ -158,7 +165,7 @@ test('awardsByUid gives each winner their entries; the pair knows the partner', 
     people,
     leagueRows: [{ uid: 'a', steps: 100 }],
     companies: [{ hostId: 'a', guestId: 'b' }],
-    corners: [{ challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-12-04T08:00:00' }],
+    corners: [{ status: 'settled', challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-12-04T08:00:00' }],
   });
   const awards = M.awardsByUid(close);
   assert.deepEqual(close.winnerIds, ['a', 'b']);

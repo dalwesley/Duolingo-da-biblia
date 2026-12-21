@@ -35,7 +35,7 @@ test('changedMonths lists only months whose count moved', () => {
 // 2026-12-02 15:00 em Brasília.
 const NOW = Date.parse('2026-12-02T18:00:00Z');
 const INDEX = {
-  steps: { 'amc-01': 60, 'rmc-08': 110 },
+  steps: { 'amc-01': 60, 'rmc-08': 110, x: 50, a: 50, b: 50 },
   multipliers: { semente: 1, caminhada: 1.5, profundezas: 2 },
 };
 
@@ -205,7 +205,7 @@ test('syncProgress records server steps with the daily cap', async () => {
     'content_meta/catalog': { version: 7 },
     'content_difficulties/profundezas': { xpMultiplier: 2 },
     'content_trails/amos-cap': {
-      modules: [{ missions: [{ slug: 'amc-01', xpReward: 110 }] }],
+      modules: [{ missions: [{ slug: 'amc-01', xpReward: 110 }, { slug: 'b', xpReward: 110 }] }],
     },
   });
   const after = {
@@ -321,7 +321,7 @@ test('January: every new scene of the day pays full, no half and no block', () =
 
 test('season walk day key counts as its own new scene', () => {
   const nowMs = Date.parse('2027-01-05T15:00:00Z');
-  const index = { steps: {}, multipliers: { semente: 1 } };
+  const index = { steps: { 'gen-01': 50 }, multipliers: { semente: 1 } };
   const log = {
     'gen-01@semente': { d: '2027-01-05', c: 6, t: 6, s: 100, v: 2, o: 1 },
     'advento-2026:d02@semente': { d: '2027-01-05', c: 6, t: 6, s: 100, v: 2, o: 2 },
@@ -398,7 +398,7 @@ test('review: 12 paid answers a day across sessions, to the main-mode podium', (
 
 test('acceptLog sends review keys to judgeReview, keeps k and o, drops g', () => {
   const nowMs = Date.parse('2027-01-05T15:00:00Z');
-  const index = { steps: {}, multipliers: { semente: 1 } };
+  const index = { steps: { x: 50 }, multipliers: { semente: 1 } };
   const log = {
     'x@semente': { d: '2027-01-05', c: 5, t: 6, s: 120, v: 2, o: 77, g: 5 },
     'review:2027-01-05:1': { d: '2027-01-05', c: 3, s: 30 },
@@ -409,4 +409,34 @@ test('acceptLog sends review keys to judgeReview, keeps k and o, drops g', () =>
   assert.equal(scene.o, 77);
   assert.equal(scene.g, undefined); // meta do dia não existe mais
   assert.deepEqual(record['review:2027-01-05:1'], { d: '2027-01-05', c: 3, s: 30, at: nowMs });
+});
+
+test('judgeEntry refuses scenes outside the catalog and too many questions', () => {
+  const ctx = { today: '2026-12-02', index: INDEX, nowMs: NOW };
+  assert.equal(C.judgeEntry('inventada@profundezas', { d: '2026-12-02', c: 5, t: 5, s: 80 }, ctx).x, 'slug');
+  assert.equal(C.judgeEntry('amc-01@semente', { d: '2026-12-02', c: 11, t: 11, s: 80 }, ctx).x, 'shape');
+  // Dia de Caminhada conhecida passa; dia fora dela, não.
+  assert.equal(C.judgeEntry('advento-2026:d02@semente', { d: '2026-12-02', c: 6, t: 6, s: 80 }, ctx).x, undefined);
+  assert.equal(C.judgeEntry('advento-2026:d99@semente', { d: '2026-12-02', c: 6, t: 6, s: 80 }, ctx).x, 'slug');
+  assert.equal(C.judgeEntry('outra-2026:d02@semente', { d: '2026-12-02', c: 6, t: 6, s: 80 }, ctx).x, 'slug');
+});
+
+test('late scene pays steps but makes no day', () => {
+  const nowMs = Date.parse('2027-01-10T15:00:00Z');
+  const index = { steps: { a: 50, b: 50, c: 50 }, multipliers: { semente: 1 } };
+  const log = {
+    'a@semente': { d: '2027-01-10', c: 5, t: 5, s: 100, v: 2, o: 1 },
+    'b@semente': { d: '2027-01-08', c: 5, t: 5, s: 100, v: 2, o: 2 },
+    'c@semente': { d: '2027-01-02', c: 5, t: 5, s: 100, v: 2, o: 3 },
+  };
+  const { record } = C.acceptLog({}, log, { nowMs, index });
+  assert.equal(record['b@semente'].late, undefined);
+  assert.equal(record['c@semente'].late, true);
+  // missionCompletedOn com o mesmo slug não devolve o dia.
+  const completedOn = { c: '2027-01-02', antiga: '2027-01-03' };
+  const t = C.monthTotals(record, completedOn, '2027-01');
+  assert.equal(t.steps - t.prize, 300);
+  assert.equal(t.days, 3); // 10, 08 e o dia da cena antiga sem registro
+  assert.equal(t.prize, 10 + 10);
+  assert.deepEqual(C.sceneDayList(record, completedOn, '2027-01'), ['2027-01-03', '2027-01-08', '2027-01-10']);
 });

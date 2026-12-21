@@ -107,6 +107,7 @@ test('syncPairs counts days both walked, per active company', async () => {
 
 test('syncChallenges counts finished Desafios of both sides in the month', async () => {
   const done = {
+    status: 'settled',
     challengerId: 'u1',
     opponentId: 'u2',
     participantIds: ['u1', 'u2'],
@@ -116,6 +117,7 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
   const db = fakeDb({
     'corners/c1': done,
     'corners/c2': {
+      status: 'active',
       challengerId: 'u1',
       opponentId: 'u3',
       participantIds: ['u1', 'u3'],
@@ -123,7 +125,9 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
     },
   });
   assert.equal(B.cornerChanged({ ...done, opponentDoneAt: null }, done), true);
-  assert.equal(B.cornerChanged(done, { ...done, status: 'settled' }), false);
+  assert.equal(B.cornerChanged(done, { ...done, updatedAt: 'x' }), false);
+  // Aceite (status muda) reconta: o lado já jogado passa a valer.
+  assert.equal(B.cornerChanged({ ...done, status: 'pending' }, done), true);
   await B.syncChallenges(db, { ...done, opponentDoneAt: null }, done, FV);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u1').done, 2);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u2').done, 1);

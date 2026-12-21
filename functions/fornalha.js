@@ -368,6 +368,18 @@ async function buildDay(db, day, key) {
   };
 }
 
+/** Meia-noite de Brasília do [day]: a partir daí o app lê o doc. */
+function opensAtOf(day) {
+  return new Date(`${day}T03:00:00Z`);
+}
+
+/**
+ * Até que hora (Brasília) de hoje ainda entra a entrega de ontem: jogo
+ * terminado perto da meia-noite ou sem internet de madrugada. Depois disso,
+ * ontem fechou (antes dava para jogar o dia perdido inteiro no dia seguinte).
+ */
+const YESTERDAY_UNTIL_HOUR = 12;
+
 /**
  * Garante os docs de hoje e de amanhã. Pula trecho que não monta (poucas
  * perguntas) e marca como usado.
@@ -377,7 +389,13 @@ async function ensureDays(db, FieldValue, nowMs, logger) {
   const created = [];
   for (const day of [today, addDays(today, 1)]) {
     const ref = db.doc(`fornalha/${day}`);
-    if ((await ref.get()).exists) continue;
+    const existing = await ref.get();
+    if (existing.exists) {
+      // Doc de antes da trava: ganha a hora de abrir (as regras escondem o
+      // dia de amanhã, que já traz o gabarito, até a meia-noite de Brasília).
+      if (!existing.data()?.opensAt) await ref.set({ opensAt: opensAtOf(day) }, { merge: true });
+      continue;
+    }
     const order = await loadPool(db, nowMs, logger);
     const stateRef = db.doc('content_meta/fornalha_state');
     const state = (await stateRef.get()).data() || {};
@@ -394,7 +412,12 @@ async function ensureDays(db, FieldValue, nowMs, logger) {
       logger?.error?.('fornalha: nenhum trecho montou', { day });
       continue;
     }
-    await ref.set({ ...doc, players: 0, createdAt: FieldValue.serverTimestamp() });
+    await ref.set({
+      ...doc,
+      players: 0,
+      opensAt: opensAtOf(day),
+      createdAt: FieldValue.serverTimestamp(),
+    });
     await stateRef.set({ used, updatedAt: FieldValue.serverTimestamp() });
     created.push(day);
     const left = order.length - used.length;
@@ -421,9 +444,14 @@ async function publicProfile(db, uid) {
 async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
   const day = typeof data?.day === 'string' ? data.day : '';
   const today = brDay(nowMs);
-  if (day !== today && day !== addDays(today, -1)) {
+  const brHour = new Date(nowMs - 3 * 3600 * 1000).getUTCHours();
+  const yesterdayOpen = day === addDays(today, -1) && brHour < YESTERDAY_UNTIL_HOUR;
+  if (day !== today && !yesterdayOpen) {
     throw new FornalhaError('failed-precondition', 'Esta Fornalha já fechou.', 'day_closed');
   }
+  const answers = data?.answers && typeof data.answers === 'object' ? data.answers : {};
+  const answered = Object.values(answers).some((v) => v != null && v !== '' &&
+    !(Array.isArray(v) && v.length === 0));
   const dayRef = db.doc(`fornalha/${day}`);
   const playerRef = db.doc(`fornalha/${day}/players/${uid}`);
   const recordRef = db.doc(`users/${uid}/server/sceneSteps`);
@@ -466,7 +494,11 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
         correct: grade(questions, {}).correct,
       };
     }
-    const result = grade(questions, data?.answers);
+    // Entrega sem nenhuma resposta não é jogo: não paga nem conta dia.
+    if (!answered) {
+      throw new FornalhaError('invalid-argument', 'Nenhuma resposta enviada.', 'no_answers');
+    }
+    const result = grade(questions, answers);
     // Domingo: a pergunta de fogo vale 20 × o multiplicador da semana
     // (com o próprio domingo); 7× conta para a medalha.
     let sundayFields = {};
@@ -537,7 +569,57 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
   });
 }
 
+// ---- Desafio Fornalha: placar conferido -------------------------------------
+
+/**
+ * Placar de um lado do Desafio Fornalha pelo resultado que o servidor
+ * corrigiu (`fornalha/{dia}/players/{uid}`), não pelo que o aparelho
+ * escreveu. Devolve os campos a regravar no desafio (vazio = já bate, ou o
+ * servidor ainda não tem a entrega daquele lado).
+ */
+function cornerFix(corner, results) {
+  const fix = {};
+  for (const side of ['challenger', 'opponent']) {
+    const uid = corner?.[`${side}Id`];
+    const r = uid ? results[uid] : null;
+    if (!r || corner[`${side}DoneAt`] == null) continue;
+    const want = {
+      [`${side}Correct`]: r.score || 0,
+      [`${side}Total`]: r.total || 0,
+      [`${side}DaySteps`]: r.steps || 0,
+    };
+    for (const [k, v] of Object.entries(want)) if (corner[k] !== v) fix[k] = v;
+  }
+  return fix;
+}
+
+/** Regrava o placar do Desafio Fornalha [ref] quando o aparelho escreveu outro. */
+async function verifyCorner(db, ref, corner) {
+  if (corner?.kind !== 'fornalha' || typeof corner.fornalhaDay !== 'string') return {};
+  const ids = [corner.challengerId, corner.opponentId].filter(Boolean);
+  const snaps = await Promise.all(
+    ids.map((uid) => db.doc(`fornalha/${corner.fornalhaDay}/players/${uid}`).get()),
+  );
+  const results = {};
+  snaps.forEach((snap, i) => { if (snap.exists) results[ids[i]] = snap.data(); });
+  const fix = cornerFix(corner, results);
+  if (Object.keys(fix).length) await ref.set(fix, { merge: true });
+  return fix;
+}
+
+/** Depois da entrega: confere os Desafios Fornalha daquele dia da pessoa. */
+async function verifyCornersOf(db, uid, day) {
+  // Sem índice composto: poucos desafios por pessoa, filtra aqui.
+  const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
+  for (const d of snap.docs) {
+    if (d.get('fornalhaDay') === day) await verifyCorner(db, d.ref, d.data());
+  }
+}
+
 module.exports = {
+  cornerFix,
+  verifyCorner,
+  verifyCornersOf,
   WEEKDAY_QUESTIONS,
   SUNDAY_QUESTIONS,
   STEPS_PER_CORRECT,

@@ -292,3 +292,43 @@ test('Sunday with a missed day and the fire question wrong: half, hot Sundays re
   assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [4, 6, 60, 140, '0111111']);
   assert.deepEqual([r.hotSundays, r.medal], [0, false]);
 });
+
+test('ensureDays stamps opensAt; submit closes yesterday at noon and needs an answer', async () => {
+  const db = fakeDb(seedBank());
+  await F.ensureDays(db, db.FieldValue, NOW);
+  const tomorrow = db.docs.get('fornalha/2026-12-03');
+  assert.equal(tomorrow.opensAt.toISOString(), '2026-12-03T03:00:00.000Z');
+  const day = db.docs.get('fornalha/2026-12-02');
+  const answers = {};
+  day.questions.forEach((x) => { answers[x.id] = 'a'; });
+  await assert.rejects(
+    F.submit({ db, FieldValue: db.FieldValue, nowMs: NOW }, 'u1', { day: '2026-12-02', answers: {} }),
+    (e) => e.reason === 'no_answers',
+  );
+  // 2026-12-03 11:00 Brasília: ontem ainda entra; 13:00 já fechou.
+  const at11 = Date.parse('2026-12-03T14:00:00Z');
+  const at13 = Date.parse('2026-12-03T16:00:00Z');
+  await assert.rejects(
+    F.submit({ db, FieldValue: db.FieldValue, nowMs: at13 }, 'u2', { day: '2026-12-02', answers }),
+    (e) => e.reason === 'day_closed',
+  );
+  const ok = await F.submit({ db, FieldValue: db.FieldValue, nowMs: at11 }, 'u2', { day: '2026-12-02', answers });
+  assert.notEqual(ok.already, true);
+});
+
+test('cornerFix swaps the device score for the graded one, side by side', () => {
+  const corner = {
+    kind: 'fornalha', fornalhaDay: '2026-12-02',
+    challengerId: 'a', opponentId: 'b',
+    challengerDoneAt: 'x', challengerCorrect: 99, challengerTotal: 3, challengerDaySteps: 260,
+    opponentDoneAt: 'y', opponentCorrect: 2, opponentTotal: 3, opponentDaySteps: 20,
+  };
+  const results = { a: { score: 1, total: 3, steps: 10 }, b: { score: 2, total: 3, steps: 20 } };
+  assert.deepEqual(F.cornerFix(corner, results), {
+    challengerCorrect: 1, challengerDaySteps: 10,
+  });
+  // Sem entrega no servidor ainda (offline): não mexe.
+  assert.deepEqual(F.cornerFix(corner, { b: results.b }), {});
+  // Lado que não chegou: não mexe.
+  assert.deepEqual(F.cornerFix({ ...corner, challengerDoneAt: null }, results), {});
+});

@@ -29,6 +29,7 @@
 
 /** Números da conta de passos (fonte única, gerada também para o app). */
 const STEPS_RULES = require('./steps_rules.json');
+const SEASON_WALKS = require('./advent.js').DEFAULTS;
 
 /**
  * Trava contra o impossível: acima disto no mesmo dia é app adulterado (em
@@ -70,8 +71,52 @@ function previousMonthStart(day) {
 /** O registro do servidor esquece cenas mais velhas que isto. */
 const KEEP_DAYS = 100;
 
-/** Perguntas por cena: acima disso o registro é lixo. */
-const MAX_TOTAL = 60;
+/** Perguntas por cena: cena tem 5 ou 6, Travessia 8; acima disso é lixo. */
+const MAX_TOTAL = 10;
+
+/**
+ * Cena que chega ao servidor mais de [LATE_DAYS] dias depois do dia dela
+ * (pela hora do servidor) paga os passos, mas não conta dia: nem Constante,
+ * nem prêmio de constância, nem dia da dupla. Fecha o "voltar a data do
+ * aparelho e preencher os dias que faltaram".
+ */
+const LATE_DAYS = 2;
+
+/**
+ * Dia de uma Caminhada da estação ("advento-2026:d02"): o app registra a
+ * cena com a chave do dia. Só Caminhadas conhecidas e dias dentro delas.
+ */
+function isSeasonDaySlug(slug) {
+  const m = /^(.+):d(\d{2})$/.exec(slug);
+  if (!m) return false;
+  const walk = SEASON_WALKS[m[1]];
+  const n = Number(m[2]);
+  return Boolean(walk) && n >= 1 && n <= (walk.days || 0);
+}
+
+/** Slugs de cena que já têm entrada no registro (qualquer modo). */
+function recordedSlugs(record) {
+  const out = new Set();
+  for (const key of Object.keys(record || {})) {
+    if (isSceneKey(key)) out.add(parseKey(key).slug);
+  }
+  return out;
+}
+
+/**
+ * Dias de `missionCompletedOn` (o app escreve) que ainda valem: só de cenas
+ * sem entrada no registro do servidor (builds antigos não mandam `sceneLog`).
+ * Com entrada, o dia vem do registro, que sabe quando chegou.
+ */
+function legacyDays(record, completedOn, month) {
+  const known = recordedSlugs(record);
+  const out = [];
+  for (const [slug, day] of Object.entries(completedOn || {})) {
+    if (known.has(slug)) continue;
+    if (typeof day === 'string' && DAY_RE.test(day) && day.startsWith(month)) out.push(day);
+  }
+  return out;
+}
 
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -196,6 +241,10 @@ function judgeEntry(key, entry, { today, index, nowMs }) {
     return { ...out, x: 'shape' };
   }
   const { slug, mode } = parseKey(key);
+  // Cena fora do catálogo (nem dia de Caminhada conhecido) não existe:
+  // quem manda isso inventou a cena.
+  if (!(slug in index.steps) && !isSeasonDaySlug(slug)) return { ...out, d, x: 'slug' };
+  if (d < addDays(today, -LATE_DAYS)) out.late = true;
   const base = index.steps[slug] ?? DEFAULT_BASE_STEPS;
   const multiplier = mode == null ? 1 : index.multipliers[mode] ?? 1;
   // Entrada marcada `v: 2` vem da conta nova: só o teto novo. Sem marca
@@ -304,13 +353,13 @@ function monthTotals(record, completedOn, month) {
       continue;
     }
     (byDay[e.d] ||= []).push({
-      key, at: e.at || 0, o: e.o || 0, s: e.s || 0,
+      key, at: e.at || 0, o: e.o || 0, s: e.s || 0, late: e.late === true,
     });
   }
   let steps = 0;
   const modeSteps = {};
   const modeScenes = {};
-  const days = new Set(Object.keys(byDay));
+  const days = new Set();
   const metDays = [];
   for (const [day, list] of Object.entries(byDay)) {
     list.sort((a, b) => a.at - b.at || a.o - b.o || (a.key < b.key ? -1 : 1));
@@ -322,8 +371,11 @@ function monthTotals(record, completedOn, month) {
       modeSteps[mode] = (modeSteps[mode] || 0) + s;
       modeScenes[mode] = (modeScenes[mode] || 0) + 1;
     });
-    // Dia com cena nova = dia de constância (sem meta a escolher).
-    if (day >= DAY_RULES_FROM && counted.length > 0) metDays.push(day);
+    // Dia com cena nova = dia de constância (sem meta a escolher). Cena que
+    // chegou atrasada paga, mas não faz o dia.
+    if (!counted.some((e) => !e.late)) continue;
+    days.add(day);
+    if (day >= DAY_RULES_FROM) metDays.push(day);
   }
   const mainMode = mainModeOf(modeScenes);
   const toMain = (s) => {
@@ -335,7 +387,7 @@ function monthTotals(record, completedOn, month) {
   // ou Fornalha; leitura da Bíblia fica para o Guardião).
   for (const e of fornalha) {
     toMain(e.s || 0);
-    days.add(e.d);
+    if (!e.late) days.add(e.d);
   }
   const prize = constancyPrize(metDays);
   toMain(prize);
@@ -351,13 +403,7 @@ function monthTotals(record, completedOn, month) {
     }
   }
   toMain(review);
-  if (completedOn && typeof completedOn === 'object') {
-    for (const day of Object.values(completedOn)) {
-      if (typeof day === 'string' && DAY_RE.test(day) && day.startsWith(month)) {
-        days.add(day);
-      }
-    }
-  }
+  for (const day of legacyDays(record, completedOn, month)) days.add(day);
   return { steps, days: days.size, modeSteps, modeScenes, mainMode, prize, review };
 }
 
@@ -402,12 +448,10 @@ function sceneDayList(record, completedOn, month) {
   const days = new Set();
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
-    if (!isSceneKey(key)) continue;
+    if (!isSceneKey(key) || e.late) continue;
     days.add(e.d);
   }
-  for (const d of Object.values(completedOn || {})) {
-    if (typeof d === 'string' && DAY_RE.test(d) && d.startsWith(month)) days.add(d);
-  }
+  for (const d of legacyDays(record, completedOn, month)) days.add(d);
   return [...days].sort();
 }
 
@@ -509,7 +553,15 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
   const hasNewLog = newLogKeys(before?.sceneLog, after?.sceneLog).length > 0;
   if (sceneMonths.length === 0 && !hasNewLog) return { months: [] };
 
-  const index = hasNewLog ? await loadIndex(db, nowMs) : null;
+  let index = hasNewLog ? await loadIndex(db, nowMs) : null;
+  // Cena publicada há pouco pode não estar no índice em memória: antes de
+  // recusar uma cena por slug, recarrega o índice uma vez.
+  if (index && newLogKeys(before?.sceneLog, after?.sceneLog).some((k) => (
+    isSceneKey(k) && !(parseKey(k).slug in index.steps) && !isSeasonDaySlug(parseKey(k).slug)
+  ))) {
+    indexCache = null;
+    index = await loadIndex(db, nowMs);
+  }
   const recordRef = db.doc(`users/${uid}/server/sceneSteps`);
   return db.runTransaction(async (tx) => {
     const snap = await tx.get(recordRef);
