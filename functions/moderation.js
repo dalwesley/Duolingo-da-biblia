@@ -28,7 +28,7 @@
  */
 
 const { FieldValue, Timestamp } = require('firebase-admin/firestore');
-const { rankingRefs, leaveRooms, leaveCompanions } = require('./account');
+const { rankingRefs, leaveRooms, leaveCompanions, deleteRefs, liveBoardRefs, closePendingInvites } = require('./account');
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
 const family = require('./family');
@@ -99,6 +99,20 @@ async function applyName(db, uid, name) {
     rooms: await updateExisting(db, await roomMemberRefs(db, uid), { name }),
     companions: await renameInCompanions(db, uid, name),
   };
+}
+
+/**
+ * Sai dos placares ao vivo da Caravana (o fechamento do mês já deixa de
+ * fora quem está suspenso ou inativado). Volta sozinho no próximo jogo
+ * depois de reativado. Falha não desfaz a ação.
+ */
+async function leaveLiveBoards(db, uid, details) {
+  try {
+    await deleteRefs(db, await liveBoardRefs(db, uid));
+    details.boards = 'left';
+  } catch (e) {
+    details.boardsError = e.message;
+  }
 }
 
 /**
@@ -302,6 +316,7 @@ async function moderate(deps, caller, input) {
       await auth.updateUser(uid, { disabled: true });
       await auth.revokeRefreshTokens(uid);
       details.days = days;
+      await leaveLiveBoards(db, uid, details);
       state = { state: 'suspended', until };
       break;
     }
@@ -326,6 +341,12 @@ async function moderate(deps, caller, input) {
         details.companies = await leaveCompanions(db, uid);
       } catch (e) {
         details.companiesError = e.message;
+      }
+      await leaveLiveBoards(db, uid, details);
+      try {
+        details.invites = await closePendingInvites(db, uid);
+      } catch (e) {
+        details.invitesError = e.message;
       }
       state = { state: 'banned', until: null };
       break;

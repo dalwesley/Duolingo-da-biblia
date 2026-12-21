@@ -876,8 +876,21 @@ class RoomService extends ChangeNotifier {
     QueryDocumentSnapshot<Map<String, dynamic>> a,
     QueryDocumentSnapshot<Map<String, dynamic>> b,
   ) {
-    String walk(Map<String, dynamic> d) =>
-        (d['lastWalkDate'] as String?) ?? (d['lastWalk'] as String?) ?? '';
+    // Data gravada pelo aparelho: fora do formato ou depois de amanhã
+    // ("9999-12-31") não vale (igual a functions/room_heir.js).
+    final latest = DateTime.now()
+        .toUtc()
+        .subtract(const Duration(hours: 3))
+        .add(const Duration(days: 1))
+        .toIso8601String()
+        .substring(0, 10);
+    String walk(Map<String, dynamic> d) {
+      final w =
+          (d['lastWalkDate'] as String?) ?? (d['lastWalk'] as String?) ?? '';
+      if (!RegExp(r'^\d{4}-\d{2}-\d{2}$').hasMatch(w)) return '';
+      return w.compareTo(latest) <= 0 ? w : '';
+    }
+
     final byWalk = walk(b.data()).compareTo(walk(a.data()));
     if (byWalk != 0) return byWalk;
     final ja = a.data()['joinedAt'];

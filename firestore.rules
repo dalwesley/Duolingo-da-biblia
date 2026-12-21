@@ -716,8 +716,13 @@ service cloud.firestore {
       allow create: if isSignedIn()
         && request.resource.data.hostId == request.auth.uid
         && request.resource.data.get('guestId', null) == null
-        && request.resource.data.get('sharedDays', 0) == 0;
+        && request.resource.data.get('sharedDays', 0) == 0
+        // Hora de criar é a do servidor: o período da dupla (Companheiro)
+        // começa daqui quando falta guestJoinedAt.
+        && request.resource.data.get('createdAt', null) == request.time;
       allow update: if isSignedIn()
+        && request.resource.data.get('createdAt', null)
+          == resource.data.get('createdAt', null)
         // Companhia encerrada não volta: ninguém mexe mais (só o host apaga).
         && !('endedAt' in resource.data)
         // Parceiro: só muda de vazio para quem está entrando; depois fica.
@@ -725,7 +730,10 @@ service cloud.firestore {
               == resource.data.get('guestId', null)
             || (resource.data.get('guestId', null) == null
                 && request.resource.data.guestId == request.auth.uid
-                && request.auth.uid != resource.data.hostId))
+                && request.auth.uid != resource.data.hostId
+                // Quem entra marca a hora de entrar (app 1.0.48+): o período
+                // da dupla começa aqui, não na criação.
+                && request.resource.data.get('guestJoinedAt', null) == request.time))
         && (resource.data.hostId == request.auth.uid
             || resource.data.guestId == request.auth.uid
             || (resource.data.guestId == null

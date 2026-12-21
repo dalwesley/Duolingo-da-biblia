@@ -201,7 +201,7 @@ async function grantUntil(rc, uid, endMs) {
 async function displayName(db, uid) {
   try {
     const snap = await db.doc(`users/${uid}`).get();
-    const raw = snap.exists ? snap.get('name') || snap.get('displayName') || '' : '';
+    const raw = snap.exists ? snap.get('userName') || snap.get('name') || snap.get('displayName') || '' : '';
     return String(raw).trim().slice(0, 40);
   } catch (_) {
     return '';

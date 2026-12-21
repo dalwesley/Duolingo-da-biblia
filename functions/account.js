@@ -237,7 +237,84 @@ async function scrubMonthCloses(db, uid) {
   }
 }
 
+/**
+ * Fornalha: o resultado de cada dia (`players/{uid}`, com nome e foto que
+ * qualquer conta lê) e as respostas guardadas (`attempts/{uid}`).
+ */
+async function fornalhaRefs(db, uid) {
+  const refs = [];
+  for (const day of await db.collection('fornalha').listDocuments()) {
+    refs.push(day.collection('players').doc(uid));
+    refs.push(day.collection('attempts').doc(uid));
+  }
+  return refs;
+}
+
+/**
+ * Indicação: a linha de quem convidou que mostra esta pessoa
+ * (`referralRewards/{quemConvidou}/people/{uid}`, com o nome). A marca de
+ * quem convidou mora no perfil: ler antes de apagá-lo. O número de
+ * trazidos (medalha) fica.
+ */
+async function inviterPersonRef(db, uid) {
+  const mark = await db.doc(`users/${uid}/server/referral`).get();
+  const inviter = mark.exists ? mark.get('inviterUid') : null;
+  return typeof inviter === 'string' && inviter
+    ? db.doc(`referralRewards/${inviter}/people/${uid}`)
+    : null;
+}
+
+/**
+ * Placares ao vivo da Caravana (mês corrente e anterior) de quem foi
+ * suspenso ou inativado: o fechamento já deixa a pessoa de fora; o placar
+ * ao vivo não pode mostrar quem não vai levar.
+ */
+async function liveBoardRefs(db, uid, nowMs = Date.now()) {
+  const month = new Date(nowMs - 3 * 3600 * 1000).toISOString().slice(0, 7);
+  const [y, m] = month.split('-').map(Number);
+  const prev = m === 1 ? `${y - 1}-12` : `${y}-${String(m - 1).padStart(2, '0')}`;
+  const refs = [];
+  for (const mm of [month, prev]) {
+    const base = db.collection('caravanScenes').doc(mm);
+    refs.push(base.collection('walkers').doc(uid));
+    refs.push(base.collection('readers').doc(uid));
+    refs.push(base.collection('challengers').doc(uid));
+    const pairs = await base.collection('pairs').where('members', 'array-contains', uid).get();
+    for (const p of pairs.docs) refs.push(p.ref);
+  }
+  return refs;
+}
+
+/**
+ * Convites ainda abertos de [uid] (os dele e para ele): desafio pendente
+ * vira recusado; convite de grupo e de companhia pendente é apagado.
+ */
+async function closePendingInvites(db, uid) {
+  let n = 0;
+  for (const doc of (await db.collection('corners').where('participantIds', 'array-contains', uid).get()).docs) {
+    if (doc.get('status') !== 'pending') continue;
+    await doc.ref.update({ status: 'declined', updatedAt: FieldValue.serverTimestamp() });
+    n++;
+  }
+  for (const name of ['roomInvites', 'companionInvites']) {
+    for (const ref of await participantDocs(db, name, uid)) {
+      const snap = await ref.get();
+      if (snap.get('status') !== 'pending') continue;
+      await ref.delete();
+      n++;
+    }
+  }
+  return n;
+}
+
 async function purgeUserData(db, uid, logger) {
+  // Antes de o perfil sumir (a marca de quem convidou mora nele).
+  let personRef = null;
+  try {
+    personRef = await inviterPersonRef(db, uid);
+  } catch (e) {
+    logger.error('conta: falha ao ler quem convidou', { uid, error: e.message });
+  }
   const steps = [
     // Antes do perfil: o webhook do RevenueCat confere a lápide e não
     // recria `users/{uid}` com evento atrasado (ver revenuecat.js).
@@ -249,7 +326,9 @@ async function purgeUserData(db, uid, logger) {
     ['perfil', () => db.recursiveDelete(db.doc(`users/${uid}`))],
     // Saldo de meses ganhos por convite (referral.js). A marca de quem
     // convidou mora em users/{uid}/server e sai junto com o perfil.
-    ['indicações', () => db.doc(`referralRewards/${uid}`).delete()],
+    // Com a lista de quem esta pessoa trouxe (people/*, nomes).
+    ['indicações', () => db.recursiveDelete(db.doc(`referralRewards/${uid}`))],
+    ['indicação recebida', async () => personRef && personRef.delete()],
     // Títulos do mês: some o perfil de títulos e o nome nos fechamentos.
     ['títulos', () => db.doc(`caravanTitles/${uid}`).delete()],
     ['fechamentos', () => scrubMonthCloses(db, uid)],
@@ -257,6 +336,8 @@ async function purgeUserData(db, uid, logger) {
     ['grupos', () => leaveRooms(db, uid)],
     ['companhias', () => leaveCompanions(db, uid, { scrubName: true })],
     ['convites', async () => deleteRefs(db, await participantDocs(db, 'roomInvites', uid))],
+    ['convites de companhia', async () => deleteRefs(db, await participantDocs(db, 'companionInvites', uid))],
+    ['fornalha', async () => deleteRefs(db, await fornalhaRefs(db, uid))],
     ['esquinas', async () => deleteRefs(db, await participantDocs(db, 'corners', uid))],
     ['passes', async () => deleteRefs(db, await trailGiftRefs(db, uid))],
     ['passes recebidos', () => detachReceivedGifts(db, uid)],
@@ -284,4 +365,7 @@ module.exports = {
   scrubMonthCloses,
   leaveRooms,
   leaveCompanions,
+  liveBoardRefs,
+  closePendingInvites,
+  fornalhaRefs,
 };

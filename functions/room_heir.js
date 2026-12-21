@@ -24,9 +24,20 @@ function millisOf(v) {
   return null;
 }
 
-function walkOf(data) {
+/** Amanhã em Brasília (fuso adiantado de quem mora fora). */
+function latestWalkDay(nowMs) {
+  return new Date(nowMs - 3 * 3600 * 1000 + 86400 * 1000).toISOString().slice(0, 10);
+}
+
+/**
+ * Último dia de caminhada que o membro gravou. O aparelho escreve: data
+ * fora do formato ou depois de amanhã ("9999-12-31") não vale, para
+ * ninguém se pôr sempre na frente da herança.
+ */
+function walkOf(data, nowMs = Date.now()) {
   const w = data?.lastWalkDate ?? data?.lastWalk ?? '';
-  return typeof w === 'string' ? w : '';
+  if (typeof w !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(w)) return '';
+  return w <= latestWalkDay(nowMs) ? w : '';
 }
 
 /** Ordem de herança entre dois snapshots de membro (Firestore ou fake). */
@@ -35,8 +46,10 @@ function heirOrder(a, b) {
   const db = (typeof b.data === 'function' ? b.data() : b.data) || {};
   const byWalk = walkOf(db).localeCompare(walkOf(da));
   if (byWalk !== 0) return byWalk;
-  const ja = millisOf(da.joinedAt) ?? millisOf(a.createTime);
-  const jb = millisOf(db.joinedAt) ?? millisOf(b.createTime);
+  // Hora em que o doc nasceu (do servidor) antes do `joinedAt` que o
+  // aparelho escreve.
+  const ja = millisOf(a.createTime) ?? millisOf(da.joinedAt);
+  const jb = millisOf(b.createTime) ?? millisOf(db.joinedAt);
   if (ja != null && jb != null && ja !== jb) return ja - jb;
   if (ja != null && jb == null) return -1;
   if (jb != null && ja == null) return 1;

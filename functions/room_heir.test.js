@@ -98,6 +98,16 @@ test('heirOrder: latest walk first, then earliest join, then createTime, then id
   );
   assert.equal(H.pickHeir([m('x', {}), m('w', {})], 'o').id, 'w');
   assert.equal(H.pickHeir([m('owner', {})], 'owner'), null);
+  // Data do futuro ou fora do formato não fura a fila.
+  assert.equal(
+    H.pickHeir([m('f', { lastWalkDate: '9999-12-31' }), m('g', { lastWalkDate: '2026-12-01' }), m('h', { lastWalkDate: 'zzz' })], 'o').id,
+    'g',
+  );
+  // Doc mais antigo no servidor vence um joinedAt escrito para trás.
+  assert.equal(
+    H.pickHeir([m('p', { joinedAt: ts(1) }, ts(9)), m('q', { joinedAt: ts(8) }, ts(3))], 'o').id,
+    'q',
+  );
 });
 
 test('handOffRoom: heir becomes owner; empty room closes; not owner does nothing', async () => {
