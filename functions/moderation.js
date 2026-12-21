@@ -418,19 +418,31 @@ async function setPlus(deps, caller, input, on) {
   const details = { days: on ? days : null };
   let endMs = null;
   const grantRef = db.doc(`${family.MANUAL_GRANTS}/${uid}`);
-  if (revenueCat) {
+  if (revenueCat && !on) {
+    // O RevenueCat revoga todos os promocionais de uma vez. Se ele não
+    // responder, nada muda (a concessão continua lá): desligar só no
+    // espelho tirava o Plus de quem paga a loja até a próxima renovação.
     try {
-      if (on) {
-        endMs = await revenueCat.grantDays(uid, days);
-      } else {
-        // O RevenueCat revoga todos os promocionais de uma vez: devolve os
-        // outros (indicação, família, pastor) e lê o estado real, que inclui
-        // a assinatura paga pela loja.
-        await grantRef.delete();
-        await revenueCat.revokePromotional(uid);
-        const skip = input?.keepPastor === false ? ['manual', 'pastor'] : ['manual'];
-        await family.restoreOtherPromos(db, revenueCat, uid, logger, Date.now(), { skip });
-      }
+      await revenueCat.revokePromotional(uid);
+    } catch (e) {
+      throw new ModerationError(
+        'failed-precondition',
+        `O RevenueCat não respondeu (${e.message}). Nada mudou: tente de novo.`,
+      );
+    }
+    details.revenueCat = true;
+    await grantRef.delete();
+    // Devolve os outros (indicação, família, pastor); o espelho abaixo lê
+    // o estado real, que inclui a assinatura paga pela loja.
+    try {
+      const skip = input?.keepPastor === false ? ['manual', 'pastor'] : ['manual'];
+      await family.restoreOtherPromos(db, revenueCat, uid, logger, Date.now(), { skip });
+    } catch (e) {
+      details.restoreError = e.message;
+    }
+  } else if (revenueCat) {
+    try {
+      endMs = await revenueCat.grantDays(uid, days);
       details.revenueCat = true;
     } catch (e) {
       details.revenueCat = false;
@@ -458,7 +470,9 @@ async function setPlus(deps, caller, input, on) {
       plusManual: FieldValue.delete(),
       plusExpiresAt: FieldValue.delete(),
     });
-    if (details.revenueCat) await family.mirrorPlus(db, revenueCat, uid, logger);
+    // Espelho falhou: fica marcado (plusRecheck) e a passada de hora em
+    // hora relê o estado real.
+    if (details.revenueCat) details.mirrored = await family.mirrorPlus(db, revenueCat, uid, logger);
   }
   await db.collection(LOG).add({
     uid,
@@ -621,9 +635,12 @@ async function liftExpired({ db, auth, logger }) {
 async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.now()) {
   // Detalhes do Plus moram em plusState (revenuecat.splitPlus); perfis
   // ainda não migrados guardam no público.
-  const [state, legacy] = await Promise.all([
+  const [state, legacy, recheck] = await Promise.all([
     db.collection(PLUS_STATE).where('plusManual', '==', true).get(),
     db.collection('users').where('plusManual', '==', true).get(),
+    revenueCat
+      ? db.collection(PLUS_STATE).where('plusRecheck', '==', true).get()
+      : Promise.resolve({ docs: [] }),
   ]);
   const seen = new Set();
   let expired = 0;
@@ -634,9 +651,11 @@ async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.
     if (Number.isNaN(at) || at > nowMs) continue;
     await db.doc(`${family.MANUAL_GRANTS}/${d.id}`).delete();
     if (revenueCat) {
-      // Pode ter assinatura da loja ou outro promocional: vale o estado real.
+      // Pode ter assinatura da loja ou outro promocional: vale o estado
+      // real. Sem resposta do RevenueCat, `plusManual` fica e a próxima
+      // passada tenta de novo (sem ele, ninguém mais olharia esta conta).
+      if (!(await family.mirrorPlus(db, revenueCat, d.id, logger))) continue;
       await family.writePlusFields(db, d.id, { plusManual: FieldValue.delete() });
-      await family.mirrorPlus(db, revenueCat, d.id, logger);
     } else {
       await family.writePlusFields(db, d.id, { plusActive: false, plusManual: FieldValue.delete() });
     }
@@ -650,7 +669,15 @@ async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.
     });
     expired += 1;
   }
+  // Espelho que falhou antes (desligar no painel, família, vencimento):
+  // relê o estado real.
+  let rechecked = 0;
+  for (const d of recheck.docs) {
+    if (seen.has(d.id)) continue;
+    if (await family.mirrorPlus(db, revenueCat, d.id, logger)) rechecked += 1;
+  }
   if (expired) logger.info('plus manual vencido', { expired });
+  if (rechecked) logger.info('plus reconferido', { rechecked });
   return expired;
 }
 

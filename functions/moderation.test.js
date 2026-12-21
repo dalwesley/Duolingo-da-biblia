@@ -264,6 +264,96 @@ test('Plus manual vencido sai do doc; o que ainda vale fica', async () => {
   assert.deepEqual(db.log.map((l) => l.action), ['plusExpired', 'plusExpired']);
 });
 
+/** where(campo, '==', valor) de verdade em plusState e users (perfis). */
+function withWhere(db) {
+  const col = db.collection;
+  db.collection = (name) =>
+    name === 'plusState' || name === 'users'
+      ? {
+          ...col(name),
+          where: (field, _op, value) => ({
+            async get() {
+              const docs = [...db.docs]
+                .filter(([k, v]) => k.startsWith(`${name}/`) && k.split('/').length === 2 && v[field] === value)
+                .map(([k, v]) => ({ id: k.split('/')[1], get: (f) => v[f] }));
+              return { docs };
+            },
+          }),
+        }
+      : col(name);
+  return db;
+}
+
+test('Plus manual desligado com o RevenueCat fora: nada muda e o painel avisa', async () => {
+  const db = fakeDb(seed);
+  const revenueCat = {
+    async grantDays() { return Date.now() + 30 * 86_400_000; },
+    async revokePromotional() { throw new Error('timeout'); },
+  };
+  const d = { ...deps(db, fakeAuth()), revenueCat };
+  await M.moderate(d, admin, { uid: 'u1', action: 'plusOn', days: 30, reason: 'cortesia' });
+  await assert.rejects(
+    M.moderate(d, admin, { uid: 'u1', action: 'plusOff', reason: 'fim' }),
+    { code: 'failed-precondition' },
+  );
+  assert.equal(db.docs.get('users/u1').plusActive, true);
+  assert.equal(db.docs.get('plusState/u1').plusManual, true);
+  assert.equal(db.docs.has('manualPlusGrants/u1'), true);
+  assert.deepEqual(db.log.map((l) => l.action), ['plusOn']);
+});
+
+test('espelho do Plus que falha fica marcado e a passada de hora em hora corrige', async () => {
+  const db = withWhere(fakeDb(seed));
+  let rcUp = true;
+  const revenueCat = {
+    async grantDays() { return Date.now() + 30 * 86_400_000; },
+    async revokePromotional() {},
+    async plusInfo() {
+      if (!rcUp) throw new Error('timeout');
+      // Assinante da loja: o Plus continua depois da cortesia.
+      return { active: true, expiresAt: '2027-02-01T00:00:00.000Z', productId: 'plus_annual', willRenew: true };
+    },
+  };
+  const d = { ...deps(db, fakeAuth()), revenueCat };
+  await M.moderate(d, admin, { uid: 'u1', action: 'plusOn', days: 30, reason: 'cortesia' });
+  rcUp = false;
+  const { details } = await M.moderate(d, admin, { uid: 'u1', action: 'plusOff', reason: 'fim' });
+  assert.equal(details.mirrored, false);
+  assert.equal(db.docs.get('users/u1').plusActive, false);
+  assert.equal(db.docs.get('plusState/u1').plusRecheck, true);
+  // RevenueCat ainda fora: continua marcado.
+  await M.expireManualPlus({ db, logger, revenueCat });
+  assert.equal(db.docs.get('plusState/u1').plusRecheck, true);
+  rcUp = true;
+  await M.expireManualPlus({ db, logger, revenueCat });
+  assert.equal(db.docs.get('users/u1').plusActive, true);
+  assert.notEqual(db.docs.get('plusState/u1').plusRecheck, true);
+});
+
+test('Plus manual vencido com o RevenueCat fora: fica para a próxima passada', async () => {
+  const past = new Date(Date.now() - 3600_000).toISOString();
+  const db = withWhere(fakeDb({
+    'users/a': { plusActive: true },
+    'plusState/a': { plusManual: true, plusExpiresAt: past },
+  }));
+  let rcUp = false;
+  const revenueCat = {
+    async plusInfo() {
+      if (!rcUp) throw new Error('timeout');
+      return { active: false };
+    },
+  };
+  assert.equal(await M.expireManualPlus({ db, logger, revenueCat }), 0);
+  assert.equal(db.docs.get('plusState/a').plusManual, true);
+  assert.equal(db.docs.get('users/a').plusActive, true);
+  assert.deepEqual(db.log, []);
+  rcUp = true;
+  assert.equal(await M.expireManualPlus({ db, logger, revenueCat }), 1);
+  assert.equal(db.docs.get('users/a').plusActive, false);
+  assert.notEqual(db.docs.get('plusState/a').plusManual, true);
+  assert.deepEqual(db.log.map((l) => l.action), ['plusExpired']);
+});
+
 test('Plus para o grupo inteiro: cada membro atual, com o código no motivo', async () => {
   const db = fakeDb({
     ...seed,

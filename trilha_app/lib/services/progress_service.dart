@@ -2238,6 +2238,16 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Fornalha de hoje jogada: o dia conta na sequência já, antes de a
+  /// entrega subir (os passos esperam o servidor, [recordFornalhaDay]).
+  Future<void> markFornalhaPlayed() async {
+    final before = lastPlayedDate;
+    _recordSession();
+    if (lastPlayedDate == before) return;
+    await _save();
+    notifyListeners();
+  }
+
   ///
   /// [session] false: não marca hoje como dia caminhado (entrega de ontem
   /// que só subiu hoje: o dia de hoje não foi caminhado por ela).

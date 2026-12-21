@@ -216,7 +216,7 @@ async function displayName(db, uid) {
 async function mirrorPlus(db, rc, uid, logger) {
   try {
     const tomb = await db.doc(`${TOMBSTONES}/${uid}`).get();
-    if (tomb.exists) return;
+    if (tomb.exists) return true;
     const info = await rc.plusInfo(uid);
     const fields = info.active
       ? {
@@ -226,16 +226,26 @@ async function mirrorPlus(db, rc, uid, logger) {
           plusInTrial: info.inTrial === true,
           plusWillRenew: info.willRenew === true,
           plusUpdatedAt: FieldValue.serverTimestamp(),
+          plusRecheck: FieldValue.delete(),
         }
       : {
           plusActive: false,
           plusWillRenew: false,
           plusInTrial: false,
           plusUpdatedAt: FieldValue.serverTimestamp(),
+          plusRecheck: FieldValue.delete(),
         };
     await writePlusFields(db, uid, fields);
+    return true;
   } catch (e) {
     logger?.warn?.('família: espelho do Plus falhou', { uid, error: e.message });
+    // Fica marcado para conferir de novo (expireManualPlus, de hora em hora).
+    try {
+      await db.doc(`${PLUS_STATE}/${uid}`).set({ plusRecheck: true }, { merge: true });
+    } catch (_) {
+      // sem marca: o próximo evento da loja corrige
+    }
+    return false;
   }
 }
 

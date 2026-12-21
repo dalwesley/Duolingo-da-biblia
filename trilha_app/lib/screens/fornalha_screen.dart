@@ -305,7 +305,14 @@ class _FornalhaScreenState extends State<FornalhaScreen>
   Future<void> _submitAll() async {
     setState(() => _phase = _Phase.sending);
     final uid = context.read<BackendService>().uid;
+    final progress = context.read<ProgressService>();
     final grid = _grid.toString();
+    // Passos pendentes desde já: sair da tela durante o envio não os perde
+    // (a Home paga quando a entrega estiver no servidor).
+    await _service.markUnrecorded(_day, uid);
+    // Jogou a Fornalha de hoje: o dia conta na sequência agora, mesmo que
+    // a entrega (e os passos) só suba depois.
+    if (_day == FornalhaService.dayKey()) await progress.markFornalhaPlayed();
     final result = await _service.finish(
       day: _day,
       uid: uid,
@@ -315,13 +322,14 @@ class _FornalhaScreenState extends State<FornalhaScreen>
     if (!mounted) return;
     if (result.refused) {
       // Dia fechado antes da entrega: não conferido, não conta nada.
+      await _service.takeUnrecorded(_day, uid);
     } else if (!result.submitted) {
       // Entrega não subiu (sem internet, erro do servidor), mesmo com cada
       // resposta já conferida: os passos esperam o servidor aceitar
-      // (entram quando a entrega subir: Home ou a Fornalha de novo). Pagar
-      // aqui deixava passos de um dia que o servidor pode recusar.
-      await _service.markUnrecorded(_day, uid);
-    } else {
+      // (a marca fica; entram quando a entrega subir: Home ou a Fornalha
+      // de novo). Pagar aqui deixava passos de um dia que o servidor pode
+      // recusar.
+    } else if (await _service.takeUnrecorded(_day, uid)) {
       await _recordDay(result);
     }
     if (!mounted) return;

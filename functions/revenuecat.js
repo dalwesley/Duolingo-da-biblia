@@ -326,6 +326,9 @@ const PRIVATE_PLUS_FIELDS = [
   'plusManual',
   'plusSource',
   'plusUpdatedAt',
+  // Espelho do RevenueCat falhou: a próxima passada de hora em hora
+  // (expireManualPlus) lê o estado real de novo.
+  'plusRecheck',
 ];
 
 /**

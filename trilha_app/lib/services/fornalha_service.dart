@@ -640,7 +640,15 @@ class FornalhaService {
     final toRecord = <String, FornalhaResult>{};
     for (final day in [FornalhaWeek.addDays(today, -1), today]) {
       final local = await _readLocal(day, uid);
-      if (local == null || local.submitted) continue;
+      if (local == null) continue;
+      if (local.submitted) {
+        // Entregue, mas a tela fechou antes de dar os passos (marca ainda
+        // de pé): paga agora. Recusa só tira a marca.
+        if (await takeUnrecorded(day, uid) && !local.refused) {
+          toRecord[day] = local;
+        }
+        continue;
+      }
       final r = await retryPending(day, uid);
       if (r == null || !r.submitted) continue;
       if (r.refused) {

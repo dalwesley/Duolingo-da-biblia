@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:trilha_app/services/progress_service.dart';
 
 void main() {
@@ -44,6 +45,30 @@ void main() {
       expect(ProgressService.keepsReadDay('2027-01-01', '2027-01-01'), isFalse);
       expect(ProgressService.keepsReadDay('2026-10-15', '2026-12-01'), isFalse);
       expect(ProgressService.keepsReadDay(null, '2027-01-01'), isFalse);
+    });
+  });
+
+  group('markFornalhaPlayed', () {
+    setUp(() {
+      TestWidgetsFlutterBinding.ensureInitialized();
+      SharedPreferences.setMockInitialValues({});
+    });
+
+    test('marks today walked before the steps arrive; steps still pay once', () async {
+      final p = ProgressService();
+      final start = p.steps;
+      await p.markFornalhaPlayed();
+      expect(p.lastPlayedDate, isNotNull);
+      expect(p.streak, 1);
+      expect(p.steps, start);
+      // Marcar de novo no mesmo dia não soma.
+      await p.markFornalhaPlayed();
+      expect(p.streak, 1);
+      // A entrega subiu: os passos entram, a sequência continua 1.
+      final paid = await p.recordFornalhaDay('2026-12-21', 30);
+      expect(paid, 30);
+      expect(p.streak, 1);
+      expect(await p.recordFornalhaDay('2026-12-21', 30), 0);
     });
   });
 }
