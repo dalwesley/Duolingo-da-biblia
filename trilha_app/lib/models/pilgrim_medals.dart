@@ -788,7 +788,7 @@ class PilgrimMedals {
       switch (level) {
         0 => _step(
           current: profile.bibleChaptersRead,
-          target: 1,
+          target: 3,
           units: L10n.current.medalUnitChapters,
         ),
         1 => _step(
@@ -810,7 +810,7 @@ class PilgrimMedals {
   ) => switch (level) {
     0 => _step(
       current: profile.perfectMissions.length,
-      target: 1,
+      target: 3,
       units: L10n.current.medalUnitPerfectScenes,
     ),
     1 => _step(
@@ -830,7 +830,7 @@ class PilgrimMedals {
       switch (level) {
         0 => _step(
           current: profile.streak,
-          target: 3,
+          target: 7,
           units: L10n.current.medalUnitStreakDays,
         ),
         1 => _step(
@@ -852,7 +852,7 @@ class PilgrimMedals {
   ) => switch (level) {
     0 => _step(
       current: profile.sharedVerseCount,
-      target: 1,
+      target: 3,
       units: L10n.current.medalUnitSharedVerses,
     ),
     1 => _step(

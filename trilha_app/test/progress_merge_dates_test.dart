@@ -299,11 +299,20 @@ void main() {
       final p = ProgressService()
         ..streak = 5
         ..lastPlayedDate = _ymd(ProgressService.addCivilDays(now, -2))
-        // Gelo já gasto nesta semana: a quebra vira oferta de reparo.
+        // Gelo já gasto na semana do dia que faltou (e nesta): a quebra vira
+        // oferta de reparo. O gelo é da semana do dia em branco, então a
+        // marca vai num dia dessa semana (o domingo dela, nunca o último
+        // dia jogado).
         ..streakFreezeAvailable = false
         ..streakFreezeWeek = _ymd(
           ProgressService.addCivilDays(now, -(now.weekday - 1)),
-        );
+        )
+        ..frozenDates = [
+          _ymd(() {
+            final y = ProgressService.addCivilDays(now, -1);
+            return ProgressService.addCivilDays(y, 7 - y.weekday);
+          }()),
+        ];
       await p.completeMission('cena-1', 50);
 
       expect(p.streakRepairPending, isTrue);

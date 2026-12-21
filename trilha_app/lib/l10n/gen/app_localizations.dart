@@ -5782,6 +5782,18 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 pessoa encarou a fornalha hoje} other{{count} pessoas encararam a fornalha hoje}}'**
   String fornalhaPlayers(int count);
 
+  /// No description provided for @fornalhaRefused.
+  ///
+  /// In pt, this message translates to:
+  /// **'Esta Fornalha fechou antes de o resultado chegar. Ele fica aqui, mas não conta passos nem dia.'**
+  String get fornalhaRefused;
+
+  /// No description provided for @fornalhaRefusedTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não conferido'**
+  String get fornalhaRefusedTitle;
+
   /// No description provided for @fornalhaResultGood.
   ///
   /// In pt, this message translates to:

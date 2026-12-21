@@ -535,6 +535,28 @@ void main() {
       expect(c.fornalhaStake(host, stepsPerCorrect: 15), isNull);
     });
 
+    test('stake waits for the server check (verifiedAt) on new days', () {
+      // Os dois jogaram: fecha no próprio dia, mas sem a conferência do
+      // servidor o placar (escrito pelos aparelhos) não paga.
+      CornerChallenge c({String? verifiedAt}) => _challenge(
+        kind: CornerKind.fornalha,
+        fornalhaDay: '2099-01-01',
+        opponentDoneAt: 'a',
+        opponentCorrect: 3,
+        challengerDoneAt: 'b',
+        challengerCorrect: 2,
+        verifiedAt: verifiedAt,
+      );
+      expect(c().isClosed, isTrue);
+      expect(c().stakeVerified, isFalse);
+      expect(c().fornalhaStake(me, stepsPerCorrect: 15), isNull);
+      final ok = c(verifiedAt: '2099-01-02T15:10:00.000');
+      expect(ok.stakeVerified, isTrue);
+      expect(ok.fornalhaStake(me, stepsPerCorrect: 15), 45);
+      // Desafio de antes da conferência no servidor: segue como era.
+      expect(duel(day: '2020-01-01', mine: 3).stakeVerified, isTrue);
+    });
+
     test('pair key is the same from both sides', () {
       expect(cornerPairKey('a', 'b'), cornerPairKey('b', 'a'));
     });
@@ -587,6 +609,7 @@ CornerChallenge _challenge({
   String? opponentMissionTitle,
   CornerKind kind = CornerKind.scenes,
   String? fornalhaDay,
+  String? verifiedAt,
 }) {
   return CornerChallenge(
     id: id,
@@ -612,5 +635,6 @@ CornerChallenge _challenge({
     withdrawnBy: withdrawnBy,
     kind: kind,
     fornalhaDay: fornalhaDay,
+    verifiedAt: verifiedAt,
   );
 }

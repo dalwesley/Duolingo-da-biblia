@@ -85,6 +85,11 @@ const cornerFornalhaStepsPerCorrect = StepsRules.fornalhaStepsPerCorrect;
 /// Venceu por W.O. na Fornalha (o outro não jogou o dia).
 const cornerFornalhaWalkoverSteps = StepsRules.cornerFornalhaWalkover;
 
+/// Desafios Fornalha deste dia em diante só pagam a aposta depois que o
+/// servidor conferiu os dois lados (`verifiedAt`, functions/fornalha.js
+/// verifyCorner). Os de antes seguem como eram (o servidor não marcava).
+const cornerVerifiedSince = '2026-12-22';
+
 /// Textos do Desafio — duas pessoas no mesmo modo, cada uma na sua cena,
 /// até domingo.
 ///
@@ -647,6 +652,10 @@ class CornerChallenge {
   /// Quem chamou tinha perdido o último desafio com essa pessoa.
   final bool revenge;
 
+  /// Fornalha: o servidor conferiu os dois lados com as entregas do dia
+  /// (ISO; `null` = ainda não). Só o servidor grava.
+  final String? verifiedAt;
+
   const CornerChallenge({
     required this.id,
     required this.challengerId,
@@ -685,6 +694,7 @@ class CornerChallenge {
     this.fornalhaDay,
     this.pairKey,
     this.revenge = false,
+    this.verifiedAt,
   });
 
   CornerChallenge copyWith({
@@ -742,6 +752,7 @@ class CornerChallenge {
       fornalhaDay: fornalhaDay,
       pairKey: pairKey,
       revenge: revenge,
+      verifiedAt: verifiedAt,
     );
   }
 
@@ -935,6 +946,7 @@ class CornerChallenge {
   /// [stepsPerCorrect] = passos por acerto da Fornalha.
   int? fornalhaStake(String uid, {required int stepsPerCorrect}) {
     if (!isFornalha || isCancelled || !isClosed || !iDone(uid)) return null;
+    if (!stakeVerified) return null;
     if (!theyDone(uid)) return cornerFornalhaWalkoverSteps;
     // Domingo vale dobro por acerto (functions/fornalha.js).
     final day = fornalhaDay;
@@ -960,6 +972,15 @@ class CornerChallenge {
       CornerOutcome.onlyThem => -(daySteps ~/ 2),
       _ => null,
     };
+  }
+
+  /// O placar já pode pagar a aposta: o servidor conferiu os dois lados
+  /// (`verifiedAt`), ou é desafio de antes de [cornerVerifiedSince].
+  bool get stakeVerified {
+    if (!isFornalha) return true;
+    if (verifiedAt != null && verifiedAt!.isNotEmpty) return true;
+    final day = fornalhaDay;
+    return day != null && day.compareTo(cornerVerifiedSince) < 0;
   }
 
   /// Ainda dá para sair: convite meu aberto, ou desafio rolando e eu não

@@ -3770,6 +3770,13 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get fornalhaRefused =>
+      'This Furnace closed before your result arrived. It stays here, but it doesn\'t count steps or the day.';
+
+  @override
+  String get fornalhaRefusedTitle => 'Not checked';
+
+  @override
   String get fornalhaResultGood =>
       'You made it out of the furnace. Another one tomorrow.';
 

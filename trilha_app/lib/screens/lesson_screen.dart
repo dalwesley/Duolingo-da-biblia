@@ -706,6 +706,12 @@ class _LessonScreenState extends State<LessonScreen>
     }
     if (saved != null && restored == null) {
       unawaited(SceneCheckpointService.instance.clear(widget.missionSlug));
+      // Parada descartada (outro modo, perguntas mudaram): a cena recomeça
+      // como aberta agora; as marcas de entrada da parada (grupo,
+      // Caminhada) não valem para ela.
+      _resumedGroup = false;
+      _resumedSeasonWalk = false;
+      _resumedMidScene = false;
     }
 
     final hooks = await _resolveHooks(mission, acts: plan.acts);
@@ -1364,7 +1370,14 @@ class _LessonScreenState extends State<LessonScreen>
     final alreadyRight = _results[slot] == true;
     final attempt = _wrongsHere + 1;
     _results.putIfAbsent(slot, () => correct);
-    if (correct && !alreadyRight && (!firstTry || requeued)) _lateRights++;
+    // Acerto depois de errar paga +5 uma vez por pergunta: voltar pela
+    // parada na mesma pergunta (já em [_solved]) não soma de novo.
+    if (correct &&
+        !alreadyRight &&
+        (!firstTry || requeued) &&
+        !_solved.contains(slot)) {
+      _lateRights++;
+    }
     if (correct && !firstTry) _solved.add(slot);
     // A volta no fim acertada pinta também o passo de onde a pergunta saiu.
     if (correct && requeued) {

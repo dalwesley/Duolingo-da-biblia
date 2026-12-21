@@ -684,7 +684,8 @@ class _CelebrationScreenState extends State<CelebrationScreen>
       } else {
         unawaited(_resolveTomorrowHook(progress));
       }
-      _streakBefore = progress.streak;
+      // A tela mostrava a sequência viva (0 depois de um intervalo).
+      _streakBefore = progress.streakNow;
       final walkedBefore = progress.walkedToday;
       // Fanfarra junto da entrada do herói — não espera rede/salvamento.
       Future.delayed(const Duration(milliseconds: 300), () {

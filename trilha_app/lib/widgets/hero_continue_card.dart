@@ -193,7 +193,7 @@ class _HeroContinueCardState extends State<HeroContinueCard>
     final page = a;
     final progress = context.select(
       (ProgressService p) => (
-        hasFreeze: p.hasStreakFreeze,
+        hasFreeze: p.freezeWillCover,
         walkedToday: p.walkedToday,
         returningAfterGap: p.isReturningAfterGap,
         yesterdayFrozen: p.yesterdayWasFrozen,
@@ -272,7 +272,8 @@ class _HeroContinueCardState extends State<HeroContinueCard>
       HeroCardMood.frozen => l10n.homeHeroFrozenLine,
       HeroCardMood.dusty =>
         returningAfterGap
-            ? DustCopy.heroGapLine(hasFreeze: hasFreeze)
+            // Buraco já aberto: o gelo agiria na virada; se não agiu, não cobre.
+            ? DustCopy.heroGapLine(hasFreeze: false)
             : DustCopy.heroRiskLine(
                 countdown: countdown,
                 hasFreeze: hasFreeze,

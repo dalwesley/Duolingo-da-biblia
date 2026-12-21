@@ -3770,6 +3770,13 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get fornalhaRefused =>
+      'Esta Fornalha fechou antes de o resultado chegar. Ele fica aqui, mas não conta passos nem dia.';
+
+  @override
+  String get fornalhaRefusedTitle => 'Não conferido';
+
+  @override
   String get fornalhaResultGood => 'Você saiu da fornalha. Amanhã tem outra.';
 
   @override

@@ -37,7 +37,7 @@ class HomePlayerHeader extends StatelessWidget {
         dayDone: p.daySceneDone,
         userName: p.userName,
         freezeUsed: p.streakFreezeUsedThisWeek,
-        freezeAvailable: p.streakFreezeAvailable,
+        freezeAvailable: p.freezeWillCover,
         portraitStyle: p.settings.portraitStyle,
       ),
     );

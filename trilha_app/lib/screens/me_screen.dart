@@ -322,7 +322,7 @@ class _MeScreenState extends State<MeScreen> {
             ),
           ),
           atRisk: progress.isStreakAtRisk,
-          freezeAvailable: progress.streakFreezeAvailable,
+          freezeAvailable: progress.freezeWillCover,
           freezeUsed: progress.streakFreezeUsedThisWeek,
         ),
       ),

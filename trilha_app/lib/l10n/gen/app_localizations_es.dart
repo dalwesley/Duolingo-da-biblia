@@ -3782,6 +3782,13 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
+  String get fornalhaRefused =>
+      'Este Horno cerró antes de que llegara tu resultado. Queda aquí, pero no cuenta pasos ni el día.';
+
+  @override
+  String get fornalhaRefusedTitle => 'No verificado';
+
+  @override
   String get fornalhaResultGood => 'Saliste del horno. Mañana hay otro.';
 
   @override

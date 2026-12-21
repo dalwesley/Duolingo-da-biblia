@@ -623,7 +623,14 @@ class RoomService extends ChangeNotifier {
       notifyListeners();
       return false;
     }
-    await _dropPrevious(previous, room.code);
+    if (!await _dropPrevious(previous, room.code)) {
+      // Não saiu do grupo anterior (rede): desfaz o novo em vez de ficar
+      // em dois grupos (ou deixar o anterior sem líder).
+      await _undoCreate(room.code);
+      lastError = L10n.current.roomErrorCreate;
+      notifyListeners();
+      return false;
+    }
     activeRoom = room;
     await _persistCode(room.code, progress: progress);
     await refreshMembers();
@@ -672,7 +679,14 @@ class RoomService extends ChangeNotifier {
       return false;
     }
     loading = false;
-    await _dropPrevious(previous, room.code);
+    if (!await _dropPrevious(previous, room.code)) {
+      // Não saiu do grupo anterior (rede): sai do novo de novo em vez de
+      // ficar em dois grupos.
+      await backend.leaveRoom(room.code);
+      lastError = L10n.current.cornerActionFailed;
+      notifyListeners();
+      return false;
+    }
     activeRoom = room;
     await _persistCode(room.code, progress: progress);
     await refreshMembers();
@@ -759,57 +773,98 @@ class RoomService extends ChangeNotifier {
 
   /// Um grupo por pessoa: ao trocar, sai da lista do anterior. Quem
   /// liderava passa a liderança antes (ou encerra, se estava sozinho).
-  Future<void> _dropPrevious(String? previous, String next) async {
-    if (previous == null || previous == next) return;
-    // Sem conseguir passar a liderança (rede), fica na lista antiga: melhor
+  /// false = não passou a liderança ou não saiu da lista (rede): quem
+  /// chama desfaz a entrada no grupo novo.
+  Future<bool> _dropPrevious(String? previous, String next) async {
+    if (previous == null || previous == next) return true;
+    // Sem conseguir passar a liderança, fica na lista antiga: melhor
     // continuar líder lá do que deixar o grupo sem dono.
-    if (!await _handOffLeadership(previous)) return;
-    await backend.leaveRoom(previous);
+    if (!await _handOffLeadership(previous)) return false;
+    return backend.leaveRoom(previous);
+  }
+
+  /// Desfaz um grupo recém-criado: apaga o grupo (as rules deixam o líder
+  /// apagar até 5 minutos depois de criar) e depois sai da lista — nessa
+  /// ordem o servidor não tenta passar a liderança de um grupo sumido.
+  Future<void> _undoCreate(String code) async {
+    try {
+      await FirebaseFirestore.instance.doc('rooms/$code').delete();
+    } catch (e) {
+      debugPrint('Falha ao desfazer o grupo $code: $e');
+    }
+    await backend.leaveRoom(code);
   }
 
   /// O grupo nunca fica sem dono. Antes do líder sair da lista, a liderança
   /// vai para quem caminhou por último (empate: quem entrou antes); se não
   /// há mais ninguém, o grupo é encerrado (closedAt; nada é apagado).
   /// Quem sai não é o líder, ou o grupo já está encerrado: nada a fazer.
+  /// A troca de líder roda numa transação que relê o grupo e o doc do
+  /// herdeiro: quem saiu nesse meio-tempo não vira líder (vai o próximo).
   /// false = não deu para ler ou gravar (rede): quem chama não sai.
   Future<bool> _handOffLeadership(String code, {String? byName}) async {
     final uid = backend.uid;
     if (uid == null || !backend.isActive) return false;
     final db = FirebaseFirestore.instance;
+    final roomRef = db.doc('rooms/$code');
     try {
-      final roomSnap = await db.doc('rooms/$code').get();
-      final data = roomSnap.data();
-      if (data == null ||
-          data['ownerId'] != uid ||
-          data.containsKey('closedAt')) {
+      for (var attempt = 0; attempt < 2; attempt++) {
+        final roomSnap = await roomRef.get();
+        final data = roomSnap.data();
+        if (data == null ||
+            data['ownerId'] != uid ||
+            data.containsKey('closedAt')) {
+          return true;
+        }
+        final snap = await db.collection('rooms/$code/members').get();
+        final others = snap.docs.where((d) => d.id != uid).toList();
+        if (others.isEmpty) {
+          final name =
+              byName ??
+              _progress?.publicUserName ??
+              (data['ownerName'] as String?) ??
+              '';
+          final ok = await backend.closeRoom(code, byName: name);
+          if (ok) unawaited(AnalyticsService.instance.logEvent('group_closed'));
+          return ok;
+        }
+        others.sort(_heirOrder);
+        // null = todos os candidatos saíram: lê a lista de novo.
+        final heir = await db.runTransaction<({String id, String name})?>((
+          tx,
+        ) async {
+          final room = await tx.get(roomRef);
+          final current = room.data();
+          if (current == null ||
+              current['ownerId'] != uid ||
+              current.containsKey('closedAt')) {
+            return (id: '', name: '');
+          }
+          for (final candidate in others) {
+            final member = await tx.get(
+              db.doc('rooms/$code/members/${candidate.id}'),
+            );
+            if (!member.exists) continue;
+            final name = (member.data()?['name'] as String?) ?? '';
+            tx.update(roomRef, {
+              'ownerId': candidate.id,
+              'ownerName': name,
+              'updatedAt': FieldValue.serverTimestamp(),
+            });
+            return (id: candidate.id, name: name);
+          }
+          return null;
+        });
+        if (heir == null) continue;
+        if (heir.id.isNotEmpty && activeRoom?.code == code) {
+          activeRoom = activeRoom!.copyWith(
+            ownerId: heir.id,
+            ownerName: heir.name,
+          );
+        }
         return true;
       }
-      final snap = await db.collection('rooms/$code/members').get();
-      final others = snap.docs.where((d) => d.id != uid).toList();
-      if (others.isEmpty) {
-        final name =
-            byName ??
-            _progress?.publicUserName ??
-            (data['ownerName'] as String?) ??
-            '';
-        final ok = await backend.closeRoom(code, byName: name);
-        if (ok) unawaited(AnalyticsService.instance.logEvent('group_closed'));
-        return ok;
-      }
-      others.sort(_heirOrder);
-      final heir = others.first;
-      final heirName = (heir.data()['name'] as String?) ?? '';
-      final ok = await backend.updateRoom(code, {
-        'ownerId': heir.id,
-        'ownerName': heirName,
-      });
-      if (ok && activeRoom?.code == code) {
-        activeRoom = activeRoom!.copyWith(
-          ownerId: heir.id,
-          ownerName: heirName,
-        );
-      }
-      return ok;
+      return false;
     } catch (e) {
       debugPrint('Falha ao passar a liderança do grupo $code: $e');
       return false;
@@ -1092,16 +1147,6 @@ class RoomService extends ChangeNotifier {
       notifyListeners();
       return false;
     }
-    // Convite do líder libera a volta de quem ele tinha tirado do grupo.
-    if (room.isOwner(backend.uid)) {
-      try {
-        await FirebaseFirestore.instance
-            .doc('rooms/${room.code}/removed/$toUid')
-            .delete();
-      } catch (e) {
-        debugPrint('Falha ao liberar a volta ao grupo: $e');
-      }
-    }
     final ok = await backend.sendRoomInvite(
       code: room.code,
       roomName: room.name,
@@ -1116,6 +1161,21 @@ class RoomService extends ChangeNotifier {
       lastError = L10n.current.cornerSendFailed;
       notifyListeners();
       return false;
+    }
+    // Convite do líder libera a volta de quem ele tinha tirado do grupo —
+    // só depois de o convite sair (senão a pessoa voltava pelo código sem
+    // convite nenhum). Falhou: o convite fica e o líder manda de novo.
+    if (room.isOwner(backend.uid)) {
+      try {
+        await FirebaseFirestore.instance
+            .doc('rooms/${room.code}/removed/$toUid')
+            .delete();
+      } catch (e) {
+        debugPrint('Falha ao liberar a volta ao grupo: $e');
+        lastError = L10n.current.cornerSendFailed;
+        notifyListeners();
+        return false;
+      }
     }
     final invite = RoomInvite(
       id: RoomInvite.docId(room.code, toUid),
@@ -1276,7 +1336,9 @@ class RoomService extends ChangeNotifier {
     final code = activeRoom?.code;
     if (code != null && backend.isActive) {
       if (!await _handOffLeadership(code)) return false;
-      await backend.leaveRoom(code);
+      // Sem sair da lista na nuvem, continua no grupo (senão ficava um
+      // membro fantasma que o app não mostra mais).
+      if (!await backend.leaveRoom(code)) return false;
     }
     activeRoom = null;
     members = const [];

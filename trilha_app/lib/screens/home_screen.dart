@@ -738,9 +738,22 @@ class _HomeScreenState extends State<HomeScreen>
     final last = _fornalhaFlushAt;
     if (last == null || now.difference(last) >= _fornalhaFlushEvery) {
       _fornalhaFlushAt = now;
-      service.flushPending(backend.uid).then((sent) {
+      final uid = backend.uid;
+      service.flushPending(uid).then((flush) async {
+        // Entrega que subiu agora com passos pendentes (resposta sem
+        // conferir na hora): passos e Desafio do dia, como na tela.
+        for (final e in flush.toRecord.entries) {
+          if (!mounted) return;
+          await service.recordArrival(
+            day: e.key,
+            uid: uid,
+            result: e.value,
+            progress: context.read<ProgressService>(),
+            corners: context.read<CornerService>(),
+          );
+        }
         _syncFornalhaMedal();
-        if (sent && mounted) setState(() {});
+        if (flush.sent && mounted) setState(() {});
       });
     }
     final day = FornalhaService.dayKey();

@@ -120,4 +120,43 @@ void main() {
     expect(p.streak, 1);
     expect(p.showStreakRepairOffer, isFalse);
   });
+
+  test('freezeWillCover só promete o gelo quando ele age', () {
+    String key(int daysAgo) => DateTime.now()
+        .subtract(Duration(days: daysAgo))
+        .toIso8601String()
+        .substring(0, 10);
+    final p = ProgressService()
+      ..streak = 1
+      ..lastPlayedDate = key(1)
+      ..streakFreezeAvailable = true;
+    expect(p.freezeWillCover, isFalse); // sequência de 1 dia
+    p.streak = 5;
+    expect(p.freezeWillCover, isTrue);
+    p
+      ..frozenDates = [key(1)]
+      ..playDates = [key(2)];
+    expect(p.freezeWillCover, isFalse); // último dia já foi gelo
+    expect(p.lastWalkedDate, key(2));
+  });
+
+  test('dia jogado em outro aparelho sai do gelo no merge', () async {
+    SharedPreferences.setMockInitialValues({});
+    String key(int daysAgo) => DateTime.now()
+        .subtract(Duration(days: daysAgo))
+        .toIso8601String()
+        .substring(0, 10);
+    final other = ProgressService()
+      ..streak = 6
+      ..lastPlayedDate = key(1)
+      ..playDates = [key(2), key(1)];
+    final stale = ProgressService()
+      ..streak = 5
+      ..lastPlayedDate = key(1)
+      ..playDates = [key(2)]
+      ..frozenDates = [key(1)];
+    await stale.applyFromCloud(other.toCloudMap());
+    expect(stale.frozenDates, isNot(contains(key(1))));
+    expect(stale.playedOnDate(DateTime.now().subtract(const Duration(days: 1))), isTrue);
+  });
 }

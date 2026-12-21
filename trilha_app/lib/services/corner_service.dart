@@ -656,8 +656,10 @@ class CornerService extends ChangeNotifier {
 
   /// Desafios da Fornalha fechados: aplica a aposta na jornada (vitória
   /// dobra, derrota devolve metade, empate e W.O. somam fixo). 1× por
-  /// desafio (a lista de prêmios do progresso guarda o id). Devolve o saldo
-  /// aplicado agora.
+  /// desafio (a lista de prêmios do progresso guarda o id). Só depois que o
+  /// servidor conferiu o placar (`verifiedAt`, [CornerChallenge.stakeVerified]):
+  /// placar escrito à mão no aparelho do outro não paga nem desconta.
+  /// Devolve o saldo aplicado agora.
   Future<int> claimFornalhaResults(ProgressService progress) async {
     final uid = _uid;
     if (uid == null) return 0;
@@ -754,6 +756,7 @@ class CornerService extends ChangeNotifier {
       fornalhaDay: d['fornalhaDay'] as String?,
       pairKey: d['pairKey'] as String?,
       revenge: d['revenge'] == true,
+      verifiedAt: _asStamp(d['verifiedAt']),
     );
   }
 

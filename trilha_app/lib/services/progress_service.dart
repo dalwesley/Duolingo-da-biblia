@@ -1868,7 +1868,6 @@ class ProgressService extends ChangeNotifier {
   /// Não conta como passo caminhado (o orbe da semana fica congelado).
   bool _applyPendingStreakFreeze() {
     _ensureStreakFreezeWeek();
-    if (!streakFreezeAvailable) return false;
     if (lastPlayedDate == null) return false;
     if (lastPlayedDate == _todayKey()) return false;
     if (!missedExactlyOneDay) return false;
@@ -1879,8 +1878,25 @@ class ProgressService extends ChangeNotifier {
     if (streak < 2) return false;
 
     final gap = _yesterdayKey();
-    streakFreezeAvailable = false;
-    streakFreezeWeek = _weekMondayKey();
+    // O gelo é da semana do dia que faltou: a falta de domingo, coberta na
+    // segunda, gasta o gelo da semana que acabou (se ele ainda havia), não o
+    // da semana nova.
+    final gapDay = DateTime.parse(gap);
+    final gapWeek = _weekMondayKey(gapDay);
+    final thisWeek = _weekMondayKey();
+    if (gapWeek == thisWeek) {
+      if (!streakFreezeAvailable) return false;
+      streakFreezeAvailable = false;
+      streakFreezeWeek = thisWeek;
+    } else {
+      final gapSunday = addCivilDays(DateTime.parse(gapWeek), 6)
+          .toIso8601String()
+          .substring(0, 10);
+      final usedThen = frozenDates.any(
+        (d) => d.compareTo(gapWeek) >= 0 && d.compareTo(gapSunday) <= 0,
+      );
+      if (usedThen) return false;
+    }
     if (!frozenDates.contains(gap)) {
       frozenDates = [...frozenDates, gap];
       if (frozenDates.length > 30) {
@@ -1890,6 +1906,26 @@ class ProgressService extends ChangeNotifier {
     // O gelo manteve a sequência até ontem; hoje ainda precisa caminhar.
     lastPlayedDate = gap;
     return true;
+  }
+
+  /// Dia que um aparelho cobriu com gelo antes de sincronizar, mas que
+  /// foi jogado em outro aparelho: sai do gelo (o calendário mostra jogado)
+  /// e, se era o gelo desta semana, ele volta. Roda a cada merge: a união
+  /// das listas entre aparelhos traria o dia de volta, e o [playDates]
+  /// (também unido) o tira de novo; todos chegam ao mesmo estado.
+  void _unfreezePlayedDays() {
+    if (frozenDates.isEmpty || playDates.isEmpty) return;
+    final played = playDates.toSet();
+    if (!frozenDates.any(played.contains)) return;
+    frozenDates = [
+      for (final d in frozenDates)
+        if (!played.contains(d)) d,
+    ];
+    final week = _weekMondayKey();
+    if (!_hasFrozenDateInCurrentWeek() && streakFreezeWeek == week) {
+      streakFreezeAvailable = true;
+      streakFreezeWeek = null;
+    }
   }
 
   /// 1 reparo de sequência por mês civil.
@@ -2196,10 +2232,14 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
+  ///
+  /// [session] false: não marca hoje como dia caminhado (entrega de ontem
+  /// que só subiu hoje: o dia de hoje não foi caminhado por ela).
   Future<int> recordFornalhaDay(
     String day,
     int daySteps, {
     bool medal = false,
+    bool session = true,
   }) async {
     if (medal && !fornalhaMedal) {
       fornalhaMedal = true;
@@ -2211,7 +2251,7 @@ class ProgressService extends ChangeNotifier {
     }
     lastFornalhaDay = day;
     final steps = daySteps.clamp(0, fornalhaMaxDaySteps);
-    _recordSession();
+    if (session) _recordSession();
     if (steps > 0) _gainSceneSteps(steps, scene: false);
     await _save();
     notifyListeners();
@@ -2867,6 +2907,23 @@ class ProgressService extends ChangeNotifier {
     return streakFreezeAvailable;
   }
 
+  /// Último dia em que a pessoa caminhou de fato (o gelo move o
+  /// [lastPlayedDate] para o dia coberto; o público mostra o dia real).
+  String? get lastWalkedDate {
+    final last = lastPlayedDate;
+    if (last != null && !frozenDates.contains(last)) return last;
+    if (playDates.isEmpty) return last;
+    return playDates.reduce((a, b) => a.compareTo(b) >= 0 ? a : b);
+  }
+
+  /// O gelo da semana cobre de fato a próxima falta: há gelo, a sequência
+  /// tem 2 dias ou mais e o último dia não foi ele mesmo coberto pelo gelo
+  /// (gelo não encadeia). A tela só promete o gelo quando isto vale.
+  bool get freezeWillCover =>
+      hasStreakFreeze &&
+      streakNow >= 2 &&
+      !frozenDates.contains(lastPlayedDate);
+
   /// Só é “usado” se consumiu de fato nesta semana (protegeu 1 falta).
   bool get streakFreezeUsedThisWeek {
     _ensureStreakFreezeWeek();
@@ -3443,6 +3500,10 @@ class ProgressService extends ChangeNotifier {
     ];
     borrowedMissions = [
       for (final s in borrowedMissions)
+        if (!drop.contains(s)) s,
+    ];
+    trailClaimed = [
+      for (final s in trailClaimed)
         if (!drop.contains(s)) s,
     ];
     missionReflections = {
@@ -4916,6 +4977,7 @@ class ProgressService extends ChangeNotifier {
           _asStringList(data['frozenDates']),
         );
       }
+      _unfreezePlayedDays();
       if (data.containsKey('repairedDates')) {
         repairedDates = _unionStringLists(
           repairedDates,
@@ -5059,7 +5121,10 @@ class ProgressService extends ChangeNotifier {
         }.toList();
       }
       if (data.containsKey('borrowedMissions')) {
-        final claimed = trailClaimed.toSet();
+        // A lápide só vale enquanto a cena está na trilha: depois de deixar
+        // a trilha, a cena jogada de novo por fora volta a ser empréstimo.
+        final inTrail = completedMissions.toSet();
+        final claimed = trailClaimed.where(inTrail.contains).toSet();
         borrowedMissions = {
           ...borrowedMissions,
           ..._asStringList(data['borrowedMissions']),

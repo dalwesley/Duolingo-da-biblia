@@ -1235,7 +1235,7 @@ class BackendService extends ChangeNotifier {
       _rankingPayload(
         name: progress.publicUserName,
         score: progress.monthlySteps,
-        lastWalkDate: progress.lastPlayedDate,
+        lastWalkDate: progress.lastWalkedDate,
         lastSeenDate: today,
         portraitStyle: portraitStyle,
         // Semana e começo do dia: a Caravana mostra quem subiu hoje e
@@ -1256,7 +1256,7 @@ class BackendService extends ChangeNotifier {
       _rankingPayload(
         name: progress.publicUserName,
         score: progress.steps,
-        lastWalkDate: progress.lastPlayedDate,
+        lastWalkDate: progress.lastWalkedDate,
         lastSeenDate: today,
         portraitStyle: portraitStyle,
       ),
@@ -1286,7 +1286,7 @@ class BackendService extends ChangeNotifier {
         ..._rankingPayload(
           name: progress.publicUserName,
           score: progress.weeklySteps,
-          lastWalkDate: progress.lastPlayedDate,
+          lastWalkDate: progress.lastWalkedDate,
           lastSeenDate: today,
           portraitStyle: portraitStyle,
           extra: {

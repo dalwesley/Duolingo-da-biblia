@@ -10,6 +10,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/difficulty.dart';
 import '../models/exercise.dart';
 import '../models/steps_rules.g.dart';
+import 'corner_service.dart';
+import 'progress_service.dart';
 import 'session_composer.dart';
 
 /// Trecho mostrado antes das perguntas.
@@ -164,6 +166,7 @@ class FornalhaResult {
     this.bonus = 0,
     this.hotSundays = 0,
     this.medal = false,
+    this.refused = false,
   });
 
   final int score;
@@ -174,6 +177,12 @@ class FornalhaResult {
 
   /// `false`: corrigido no aparelho, entrega ao servidor ainda pendente.
   final bool submitted;
+
+  /// O servidor recusou a entrega (dia já fechado, `day_closed`): o
+  /// resultado fica só no aparelho como "não conferido" — não dá passos,
+  /// não conta dia nem entra na semana. Vem com [submitted] true (não
+  /// tenta entregar de novo).
+  final bool refused;
 
   /// Passos do dia que o servidor deu (0 = ainda não sabemos: conta local).
   final int steps;
@@ -219,6 +228,7 @@ class FornalhaResult {
       bonus: (d['bonus'] as num?)?.toInt() ?? 0,
       hotSundays: (d['hotSundays'] as num?)?.toInt() ?? 0,
       medal: d['medal'] == true,
+      refused: d['refused'] == true,
     );
   }
 }
@@ -344,6 +354,8 @@ class FornalhaService {
       if (!_missed.contains(d)) {
         try {
           r = await myResult(d, uid, throwOnError: true);
+          // Entrega recusada (dia fechado): não jogou, para a semana.
+          if (r != null && r.refused) r = null;
         } catch (_) {
           // Falha de leitura não é falta: tenta de novo na próxima vez.
           readOk = false;
@@ -609,26 +621,77 @@ class FornalhaService {
   }
 
   /// Entregas que ficaram no aparelho (hoje e ontem — o servidor ainda
-  /// aceita ontem): a Home tenta ao abrir, sem esperar a tela da Fornalha.
-  /// `true` se alguma entrou agora. Uma tentativa por vez.
-  Future<bool> flushPending(String? uid) {
-    if (uid == null) return Future.value(false);
+  /// aceita ontem até meio-dia): a Home tenta ao abrir, sem esperar a tela
+  /// da Fornalha. Devolve os dias que entraram agora e ainda não deram
+  /// passos ([markUnrecorded], resposta sem conferir na hora) — a Home
+  /// passa cada um por [recordArrival]. Recusa (dia fechado) não entra.
+  /// Uma tentativa por vez.
+  Future<FornalhaFlush> flushPending(String? uid) {
+    if (uid == null) return Future.value(const FornalhaFlush());
     return _flushing ??= _flush(uid).whenComplete(() => _flushing = null);
   }
 
-  Future<bool>? _flushing;
+  Future<FornalhaFlush>? _flushing;
 
-  Future<bool> _flush(String uid) async {
+  Future<FornalhaFlush> _flush(String uid) async {
     _scope(uid);
     final today = dayKey();
     var sent = false;
+    final toRecord = <String, FornalhaResult>{};
     for (final day in [FornalhaWeek.addDays(today, -1), today]) {
       final local = await _readLocal(day, uid);
       if (local == null || local.submitted) continue;
       final r = await retryPending(day, uid);
-      if (r != null && r.submitted) sent = true;
+      if (r == null || !r.submitted) continue;
+      if (r.refused) {
+        // Não conta: só tira a marca de passos pendentes.
+        await takeUnrecorded(day, uid);
+        sent = true;
+        continue;
+      }
+      sent = true;
+      if (await takeUnrecorded(day, uid)) toRecord[day] = r;
     }
-    return sent;
+    return FornalhaFlush(sent: sent, toRecord: toRecord);
+  }
+
+  /// Entrega que subiu depois (sem internet na hora): passos do dia no
+  /// progresso e placar no Desafio Fornalha daquele dia — o mesmo caminho
+  /// da tela ao terminar. Passos uma vez por dia (o progresso guarda o
+  /// último dia); a sequência só quando [day] é hoje (dia de ontem
+  /// entregue hoje não marca hoje como caminhado, e a sequência é contada
+  /// pelo relógio do aparelho: ontem não dá para marcar depois).
+  Future<int> recordArrival({
+    required String day,
+    required String? uid,
+    required FornalhaResult result,
+    required ProgressService progress,
+    required CornerService corners,
+    int? heatBeforeSunday,
+  }) async {
+    if (result.refused) return 0;
+    final sunday = FornalhaWeek.weekdayOf(day) == 6;
+    var heat = heatBeforeSunday ?? 0;
+    if (sunday && heatBeforeSunday == null && result.steps <= 0) {
+      heat = (await weekOf(day, uid)).heatBeforeSunday;
+    }
+    final steps = result.daySteps(sunday: sunday, heatBeforeSunday: heat);
+    final granted = await progress.recordFornalhaDay(
+      day,
+      steps,
+      medal: result.medal,
+      session: day == dayKey(),
+    );
+    // Desafio desse dia: grava os acertos (o servidor também preenche o
+    // lado ao receber a entrega) e paga a aposta do que já fechou.
+    await corners.reportFornalha(
+      day: day,
+      correct: result.score,
+      total: result.total,
+      daySteps: steps,
+    );
+    await corners.claimFornalhaResults(progress);
+    return granted;
   }
 
   Future<FornalhaResult?> _submit(
@@ -657,8 +720,9 @@ class FornalhaService {
       return server;
     } on FirebaseFunctionsException catch (e) {
       debugPrint('fornalha: entrega recusada ${e.code} ${e.details}');
-      // Dia fechado: não adianta tentar de novo.
-      if (e.code == 'failed-precondition') await _markSubmitted(day, uid);
+      // Dia fechado: não adianta tentar de novo, e o resultado não conta
+      // (não ganha passos, dia nem entra na semana).
+      if (e.code == 'failed-precondition') return _markRefused(day, uid);
       return null;
     } catch (e) {
       debugPrint('fornalha: entrega pendente: $e');
@@ -700,22 +764,40 @@ class FornalhaService {
         'bonus': r.bonus,
         'hotSundays': r.hotSundays,
         'medal': r.medal,
+        if (r.refused) 'refused': true,
         'answers': answers,
       }),
     );
   }
 
-  Future<void> _markSubmitted(String day, String? uid) async {
-    final prefs = await SharedPreferences.getInstance();
-    final key = _localKey(day, uid);
-    final raw = prefs.getString(key);
-    if (raw == null) return;
-    final map = Map<String, dynamic>.from(jsonDecode(raw) as Map);
-    map['submitted'] = true;
-    await prefs.setString(key, jsonEncode(map));
-    final r = FornalhaResult.fromMap(map);
-    if (r != null) _known[day] = r;
+  /// Entrega recusada (dia fechado): fica no aparelho como "não
+  /// conferido" e para de tentar.
+  Future<FornalhaResult?> _markRefused(String day, String? uid) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final key = _localKey(day, uid);
+      final raw = prefs.getString(key);
+      if (raw == null) return null;
+      final map = Map<String, dynamic>.from(jsonDecode(raw) as Map);
+      map['submitted'] = true;
+      map['refused'] = true;
+      await prefs.setString(key, jsonEncode(map));
+      final r = FornalhaResult.fromMap(map);
+      if (r != null) _known[day] = r;
+      return r;
+    } catch (_) {
+      return null;
+    }
   }
+}
+
+/// O que [FornalhaService.flushPending] fez: alguma entrega subiu ([sent])
+/// e os dias que ainda precisam dar passos ([toRecord]).
+class FornalhaFlush {
+  const FornalhaFlush({this.sent = false, this.toRecord = const {}});
+
+  final bool sent;
+  final Map<String, FornalhaResult> toRecord;
 }
 
 /// Semana da Fornalha (segunda a domingo, Brasília). Mesma conta do

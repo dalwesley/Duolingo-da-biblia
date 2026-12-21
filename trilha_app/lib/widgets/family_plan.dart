@@ -197,7 +197,8 @@ class _FamilyPlanCardState extends State<FamilyPlanCard> {
           final p = CaravanPilgrimProfile.fromCloudMap(uid: uid, data: data);
           week = _MemberWeek(
             days: p.playDates.toSet(),
-            streak: _liveStreak(p.streak, p.playDates),
+            // fromCloudMap já dá a sequência viva (última caminhada ≤ 2 dias).
+            streak: p.streak,
             hidden: !p.prefs.isVisible(CaravanProfileSection.presence),
             photoUrl: p.photoUrl,
             style: PortraitStyleX.fromStorage(data['portraitStyle'] as String?),
@@ -293,7 +294,7 @@ class _FamilyPlanCardState extends State<FamilyPlanCard> {
     ]);
     final mine = _MemberWeek(
       days: progress.playDates.toSet(),
-      streak: _liveStreak(progress.streak, progress.playDates),
+      streak: _liveStreak(progress.streak, [...progress.playDates, ...progress.frozenDates]),
       photoUrl: backend.userPhotoUrl,
       style: progress.settings.portraitStyle,
     );

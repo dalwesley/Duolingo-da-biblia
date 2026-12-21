@@ -156,7 +156,8 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       final graded = sent ?? mine;
       if (graded.submitted && await _service.takeUnrecorded(_day, uid)) {
         if (!mounted) return;
-        await _recordDay(graded);
+        // Recusada (dia fechado) não conta: só tira a marca.
+        if (!graded.refused) await _recordDay(graded);
       }
       if (!mounted) return;
       setState(() {
@@ -312,9 +313,12 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       grid: grid,
     );
     if (!mounted) return;
-    if (!result.submitted && grid.contains(FornalhaService.pendingMark)) {
+    if (result.refused) {
+      // Dia fechado antes da entrega: não conferido, não conta nada.
+    } else if (!result.submitted &&
+        grid.contains(FornalhaService.pendingMark)) {
       // Resposta sem conferir e sem internet: os passos esperam a correção
-      // (entram quando a entrega subir e a Fornalha abrir de novo).
+      // (entram quando a entrega subir: Home ou a Fornalha de novo).
       await _service.markUnrecorded(_day, uid);
     } else {
       await _recordDay(result);
@@ -346,6 +350,7 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       _day,
       steps,
       medal: result.medal,
+      session: _day == FornalhaService.dayKey(),
     );
     // Desafio na Fornalha deste dia: grava os acertos (o outro vê o placar).
     if (mounted) {
@@ -840,7 +845,11 @@ class _Result extends StatelessWidget {
       sunday: sunday,
       heatBeforeSunday: heatBeforeSunday,
     );
-    final verdict = perfect
+    // Entrega recusada (dia fechado): grade à mostra, sem placar nem passos.
+    final refused = r.refused;
+    final verdict = refused
+        ? l10n.fornalhaRefused
+        : perfect
         ? l10n.fornalhaResultPerfect
         : good
         ? l10n.fornalhaResultGood
@@ -871,7 +880,9 @@ class _Result extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     Text(
-                      l10n.fornalhaScore(r.score, r.total),
+                      refused
+                          ? l10n.fornalhaRefusedTitle
+                          : l10n.fornalhaScore(r.score, r.total),
                       textAlign: TextAlign.center,
                       style: AppTypography.display(
                         size: 28,
@@ -901,7 +912,9 @@ class _Result extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: AppSpace.md),
-              if (!r.submitted)
+              if (refused)
+                const SizedBox.shrink()
+              else if (!r.submitted)
                 Text(
                   l10n.fornalhaPending,
                   textAlign: TextAlign.center,
@@ -913,13 +926,15 @@ class _Result extends StatelessWidget {
                   textAlign: TextAlign.center,
                   style: AppTypography.body(size: 13, color: _ash),
                 ),
-              const SizedBox(height: AppSpace.sm),
-              Text(
-                l10n.fornalhaDoneSteps(steps),
-                textAlign: TextAlign.center,
-                style: AppTypography.title(size: 17, color: AppRoles.lamp),
-              ),
-              if (sunday && r.bonus > 0) ...[
+              if (!refused) ...[
+                const SizedBox(height: AppSpace.sm),
+                Text(
+                  l10n.fornalhaDoneSteps(steps),
+                  textAlign: TextAlign.center,
+                  style: AppTypography.title(size: 17, color: AppRoles.lamp),
+                ),
+              ],
+              if (!refused && sunday && r.bonus > 0) ...[
                 const SizedBox(height: 4),
                 Text(
                   l10n.fornalhaBonus(r.bonus),
