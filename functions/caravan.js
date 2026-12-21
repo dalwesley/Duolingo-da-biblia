@@ -510,12 +510,24 @@ function sceneDayList(record, completedOn, month) {
   return [...days].sort();
 }
 
-/** Linha do mês na Caravana (dentro de uma transação). */
-function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue) {
+/** Estados de moderação que tiram a pessoa dos placares e do fechamento. */
+const OFF_BOARD_STATES = new Set(['banned', 'suspended']);
+
+/** Banido ou suspenso agora (`moderation/{uid}.state`). */
+async function offBoards(db, uid) {
+  const snap = await db.doc(`moderation/${uid}`).get();
+  return snap.exists && OFF_BOARD_STATES.has(snap.get('state'));
+}
+
+/**
+ * Linha do mês na Caravana (dentro de uma transação). [off]: banido ou
+ * suspenso, a linha sai do placar (o registro continua).
+ */
+function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue, { off = false } = {}) {
   const ref = db.doc(`caravanScenes/${month}/walkers/${uid}`);
   const scenes = monthScenes(record, completedOn, month);
   const t = monthTotals(record, completedOn, month);
-  if (scenes === 0 && t.steps === 0) {
+  if (off || (scenes === 0 && t.steps === 0)) {
     tx.delete(ref);
     return;
   }
@@ -618,6 +630,7 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
     index = await loadIndex(db, nowMs);
   }
   const recordRef = db.doc(`users/${uid}/server/sceneSteps`);
+  const off = await offBoards(db, uid);
   return db.runTransaction(async (tx) => {
     const snap = await tx.get(recordRef);
     let record = snap.exists ? snap.data().scenes || {} : {};
@@ -629,7 +642,7 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
       tx.set(recordRef, { scenes: record, updatedAt: FieldValue.serverTimestamp() });
     }
     for (const month of months) {
-      writeMonthRow(tx, db, uid, month, record, after?.missionCompletedOn, FieldValue);
+      writeMonthRow(tx, db, uid, month, record, after?.missionCompletedOn, FieldValue, { off });
     }
     return { months: [...months].sort() };
   });
@@ -637,6 +650,8 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
 
 module.exports = {
   isDay,
+  OFF_BOARD_STATES,
+  offBoards,
   DAILY_SCENE_CAP,
   DAY_RULES_FROM,
   dayCap,

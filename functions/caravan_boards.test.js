@@ -13,6 +13,7 @@ function fakeDb(seed = {}) {
     id: path.split('/').pop(),
     ref: { path, delete: async () => docs.delete(path) },
     data: () => docs.get(path),
+    get: (field) => docs.get(path)?.[field],
   });
   const doc = (path) => ({
     path,
@@ -39,7 +40,8 @@ function fakeDb(seed = {}) {
       }),
     };
   };
-  return { docs, doc, collection };
+  const getAll = async (...refs) => refs.map((r) => snap(r.path));
+  return { docs, doc, collection, getAll };
 }
 const FV = { serverTimestamp: () => 'ts' };
 
@@ -105,7 +107,7 @@ test('syncPairs counts days both walked, per active company', async () => {
   assert.equal(db.docs.has('caravanScenes/2027-01/pairs/u1|u3'), false);
 });
 
-test('syncChallenges counts finished Desafios of both sides in the month', async () => {
+test('syncChallenges counts Desafios both sides played, in the month', async () => {
   const done = {
     status: 'settled',
     challengerId: 'u1',
@@ -117,6 +119,7 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
   const scene = (d) => ({ d, s: 50, at: Date.parse(`${d}T12:00:00Z`) });
   const db = fakeDb({
     'corners/c1': done,
+    // u3 nunca jogou a parte dele: não é Desafio concluído.
     'corners/c2': {
       status: 'active',
       challengerId: 'u1',
@@ -125,19 +128,38 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
       challengerDoneAt: '2027-01-08T10:00:00',
     },
     // Mesmo par, mesma semana: não soma de novo.
-    'corners/c3': { ...done, opponentDoneAt: null, challengerDoneAt: '2027-01-07T10:00:00' },
-    // Lado sem cena no registro naquele dia: não conta.
+    'corners/c3': { ...done, challengerDoneAt: '2027-01-07T10:00:00' },
+    // u5 jogou, mas está banido: não conta.
     'corners/c4': {
       status: 'active',
       challengerId: 'u1',
-      opponentId: 'u4',
-      participantIds: ['u1', 'u4'],
-      challengerDoneAt: '2027-01-09T10:00:00',
+      opponentId: 'u5',
+      participantIds: ['u1', 'u5'],
+      challengerDoneAt: '2027-01-08T10:00:00',
+      opponentDoneAt: '2027-01-08T11:00:00',
+    },
+    // Semana que vira o mês: o lado de u6 é de dezembro.
+    'corners/c5': {
+      status: 'settled',
+      weekStart: '2026-12-28',
+      challengerId: 'u1',
+      opponentId: 'u6',
+      participantIds: ['u1', 'u6'],
+      challengerDoneAt: '2027-01-02T10:00:00',
+      opponentDoneAt: '2026-12-31T10:00:00',
     },
     'users/u1/server/sceneSteps': {
-      scenes: { 'a@semente': scene('2027-01-05'), 'b@semente': scene('2027-01-07'), 'c@semente': scene('2027-01-08') },
+      scenes: {
+        'a@semente': scene('2027-01-05'),
+        'b@semente': scene('2027-01-07'),
+        'c@semente': scene('2027-01-08'),
+        'd@semente': scene('2027-01-02'),
+      },
     },
     'users/u2/server/sceneSteps': { scenes: { 'a@semente': scene('2027-01-06') } },
+    'users/u5/server/sceneSteps': { scenes: { 'a@semente': scene('2027-01-08') } },
+    'moderation/u5': { state: 'banned' },
+    'users/u6/server/sceneSteps': { scenes: { 'a@semente': scene('2026-12-31') } },
   });
   assert.equal(B.cornerChanged({ ...done, opponentDoneAt: null }, done), true);
   assert.equal(B.cornerChanged(done, { ...done, updatedAt: 'x' }), false);
@@ -148,6 +170,40 @@ test('syncChallenges counts finished Desafios of both sides in the month', async
   await B.syncChallenges(db, { ...done, opponentDoneAt: null }, done, FV);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u1').done, 2);
   assert.equal(db.docs.get('caravanScenes/2027-01/challengers/u2').done, 1);
+});
+
+test('banned people stay off the live boards', async () => {
+  const scene = (d) => ({ d, s: 50, at: Date.parse(`${d}T12:00:00Z`) });
+  const corner = {
+    status: 'settled',
+    challengerId: 'u1',
+    opponentId: 'u2',
+    participantIds: ['u1', 'u2'],
+    challengerDoneAt: '2027-01-05T10:00:00',
+    opponentDoneAt: '2027-01-05T11:00:00',
+  };
+  const db = fakeDb({
+    'moderation/u1': { state: 'suspended' },
+    'corners/c1': corner,
+    'users/u1/server/sceneSteps': { scenes: { 'a@semente': scene('2027-01-05') } },
+    'users/u2/server/sceneSteps': { scenes: { 'a@semente': scene('2027-01-05') } },
+    'caravanScenes/2027-01/challengers/u1': { done: 1 },
+    'caravanScenes/2027-01/readers/u1': { chapters: 3 },
+    'companies/AAA': { hostId: 'u1', guestId: 'u2' },
+    'caravanScenes/2027-01/walkers/u1': { sceneDays: ['2027-01-05'] },
+    'caravanScenes/2027-01/walkers/u2': { sceneDays: ['2027-01-05'] },
+    'caravanScenes/2027-01/pairs/u1|u2': { members: ['u1', 'u2'], days: 1 },
+  });
+  await B.syncChallenges(db, null, corner, FV);
+  assert.equal(db.docs.has('caravanScenes/2027-01/challengers/u1'), false);
+  // O parceiro de quem foi suspenso também não ganha o Desafio por ele.
+  assert.equal(db.docs.has('caravanScenes/2027-01/challengers/u2'), false);
+  await B.syncReading(db, 'u1', {}, { 'gn:1': '2027-01-05', 'gn:2': '2027-01-05' }, FV);
+  assert.equal(db.docs.has('caravanScenes/2027-01/readers/u1'), false);
+  await B.syncPairs(db, 'u2', ['2027-01'], FV);
+  assert.equal(db.docs.has('caravanScenes/2027-01/pairs/u1|u2'), false);
+  assert.equal(await C.offBoards(db, 'u1'), true);
+  assert.equal(await C.offBoards(db, 'u2'), false);
 });
 
 test('pairKey is order independent', () => {

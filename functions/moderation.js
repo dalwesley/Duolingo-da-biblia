@@ -317,6 +317,9 @@ async function moderate(deps, caller, input) {
       await auth.updateUser(uid, { disabled: true });
       await auth.revokeRefreshTokens(uid);
       details.days = days;
+      // Estado antes de limpar: os gatilhos dos placares (e as rules) já
+      // o veem e não regravam a pessoa.
+      await stateRef.set({ state: 'suspended', until }, { merge: true });
       await leaveLiveBoards(db, uid, details);
       state = { state: 'suspended', until };
       break;
@@ -325,6 +328,9 @@ async function moderate(deps, caller, input) {
     case 'ban': {
       await auth.updateUser(uid, { disabled: true });
       await auth.revokeRefreshTokens(uid);
+      // Estado antes de tudo: as rules recusam a volta ao grupo e os
+      // gatilhos dos placares não regravam a pessoa enquanto a limpeza roda.
+      await stateRef.set({ state: 'banned', until: null }, { merge: true });
       // Sai dos grupos: a liderança passa adiante; grupo que ficaria vazio
       // é encerrado (não apagado). A marca de quem o líder tirou fica
       // (`removed/{uid}`), e as rules recusam entrada nova enquanto

@@ -33,7 +33,7 @@ const MAX_SCENE_STEPS = caravan.maxSceneStepsV2('profundezas', 8, 8);
 const PODIUM_PLACES = 3;
 const MODES = ['semente', 'caminhada', 'profundezas'];
 const TITLES = ['constante', 'guardiao', 'companheiro', 'desafiante'];
-const BLOCKED_STATES = new Set(['banned', 'suspended']);
+const BLOCKED_STATES = caravan.OFF_BOARD_STATES;
 
 const MONTH_RE = /^\d{4}-\d{2}$/;
 
@@ -240,6 +240,23 @@ function playedDays(record, completedOn, month) {
   return { scene, fornalha };
 }
 
+/**
+ * [playedDays] de [month] e dos meses vizinhos: o Desafio da semana que
+ * vira o mês tem um lado num mês e o outro no seguinte.
+ */
+function playedAround(record, completedOn, month) {
+  const scene = new Set();
+  const fornalha = new Set();
+  const [y, m] = month.split('-').map(Number);
+  const next = m === 12 ? `${y + 1}-01` : `${y}-${String(m + 1).padStart(2, '0')}`;
+  for (const mm of [previousMonth(month), month, next]) {
+    const p = playedDays(record, completedOn, mm);
+    for (const d of p.scene) scene.add(d);
+    for (const d of p.fornalha) fornalha.add(d);
+  }
+  return { scene, fornalha };
+}
+
 /** Segunda-feira ("YYYY-MM-DD") da semana de [day]. */
 function mondayOfDay(day) {
   const t = Date.parse(`${day}T12:00:00Z`);
@@ -249,27 +266,52 @@ function mondayOfDay(day) {
 }
 
 /**
- * Desafios aceitos que cada pessoa concluiu no mês (lado dela com
- * `DoneAt`). [playedOf](uid) = [playedDays] dela: o lado só conta se o
- * servidor viu o jogo naquele dia (cena para Desafio de cenas, Fornalha
- * corrigida para Desafio Fornalha); sem dados (null), não conta. Com a
- * mesma pessoa vale 1 Desafio por semana (cenas) e 1 por dia (Fornalha):
- * vários desafios repetidos com o mesmo par não fazem o Desafiante.
+ * Dia em que [side] concluiu o Desafio [c], se o servidor viu o jogo: dia
+ * válido do `DoneAt` ([challengeDay]), nunca antes de o Desafio existir
+ * (`createdMs`, a hora de criação que o Firestore guarda; o aparelho não
+ * escreve) nem depois da semana dele, e com jogo no registro naquele dia
+ * (cena para Desafio de cenas, Fornalha corrigida para Desafio Fornalha).
+ */
+function sideDay(c, side, playedOf) {
+  const uid = c[`${side}Id`];
+  const done = c[`${side}DoneAt`];
+  if (!uid || !done) return null;
+  const day = challengeDay(c, done);
+  if (!day) return null;
+  const fornalha = c.kind === 'fornalha';
+  if (!fornalha && Number.isFinite(c.createdMs)) {
+    const created = caravan.brDay(c.createdMs);
+    // Um dia de folga para o fuso do aparelho; a semana acaba no domingo.
+    if (day < caravan.addDays(created, -1)) return null;
+    if (day > caravan.addDays(mondayOfDay(created), 7)) return null;
+  }
+  const played = playedOf?.(uid);
+  if (!played || !(fornalha ? played.fornalha : played.scene).has(day)) return null;
+  return day;
+}
+
+/**
+ * Desafios aceitos que cada pessoa concluiu no mês. Concluído = os dois
+ * lados jogaram ([sideDay]): conta nova sem jogo não serve de adversário.
+ * [playedOf](uid) = [playedDays] dela; sem dados (null, banido, conta
+ * apagada), o lado não conta. Com a mesma pessoa vale 1 Desafio por semana
+ * (cenas) e 1 por dia (Fornalha): repetir o par não faz o Desafiante.
  */
 function challengesDone(corners, month, playedOf) {
   const seen = {};
   for (const c of corners) {
     if (!ACCEPTED.has(c.status)) continue;
     const fornalha = c.kind === 'fornalha';
+    const days = {
+      challenger: sideDay(c, 'challenger', playedOf),
+      opponent: sideDay(c, 'opponent', playedOf),
+    };
+    if (!days.challenger || !days.opponent) continue;
     for (const side of ['challenger', 'opponent']) {
       const uid = c[`${side}Id`];
       const other = c[side === 'challenger' ? 'opponentId' : 'challengerId'];
-      const done = c[`${side}DoneAt`];
-      if (!uid || !done) continue;
-      const day = challengeDay(c, done);
-      if (!day || day.slice(0, 7) !== month) continue;
-      const played = playedOf?.(uid);
-      if (!played || !(fornalha ? played.fornalha : played.scene).has(day)) continue;
+      const day = days[side];
+      if (day.slice(0, 7) !== month) continue;
       const key = `${other || ''}|${fornalha ? `f${day}` : `s${mondayOfDay(day)}`}`;
       (seen[uid] ||= new Set()).add(key);
     }
@@ -277,6 +319,15 @@ function challengesDone(corners, month, playedOf) {
   const count = {};
   for (const [uid, keys] of Object.entries(seen)) count[uid] = keys.size;
   return count;
+}
+
+/** Desafio lido do Firestore, com a hora de criação do próprio servidor. */
+function cornerOf(doc) {
+  const created = doc.createTime;
+  return {
+    ...doc.data(),
+    createdMs: created && typeof created.toMillis === 'function' ? created.toMillis() : null,
+  };
 }
 
 /** Dupla viva em algum dia do mês (não acabou antes de ele começar). */
@@ -365,7 +416,7 @@ function buildClose(month, { people: input, leagueRows = [], companies = [], cor
       const scenes = sceneDays(p.record, p.completedOn, month);
       const r = readingOf(p.readOn, month);
       const legacy = caravan.legacyCompleted(p.record, p.completedOn, month).length;
-      const played = playedDays(p.record, p.completedOn, month);
+      const played = playedAround(p.record, p.completedOn, month);
       totals.set(uid, t);
       days.push({ uid, value: t.days });
       scenesBy.set(uid, scenes);
@@ -584,7 +635,7 @@ async function loadCorners(db, month) {
       .get(),
   ]);
   const out = new Map();
-  for (const d of [...byWeek.docs, ...byDay.docs]) out.set(d.id, d.data());
+  for (const d of [...byWeek.docs, ...byDay.docs]) out.set(d.id, cornerOf(d));
   return [...out.values()];
 }
 
@@ -666,9 +717,12 @@ module.exports = {
   chapterBook,
   READ_DAY_CAP,
   challengesDone,
+  sideDay,
+  cornerOf,
   loadCorners,
   pairMembers,
   playedDays,
+  playedAround,
   mondayOfDay,
   pairActiveIn,
   pairWindow,

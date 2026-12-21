@@ -48,23 +48,24 @@ test('readingOf counts chapters of the month and the most read book', () => {
   assert.deepEqual(M.readingOf(undefined, '2026-12'), { chapters: 0, book: null });
 });
 
-test('challengesDone counts each side that reached the challenge in the month', () => {
+test('challengesDone counts a Desafio only when both sides played it in its week', () => {
   const corners = [
     { status: 'settled', weekStart: '2026-11-30', challengerId: 'a', opponentId: 'b', challengerDoneAt: '2026-12-05T10:00:00', opponentDoneAt: '2026-12-06T09:00:00' },
+    // Só um lado jogou: não é Desafio concluído.
     { status: 'active', weekStart: '2026-12-14', challengerId: 'a', opponentId: 'c', challengerDoneAt: '2026-12-20T10:00:00' },
-    { status: 'settled', weekStart: '2026-11-23', challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-11-29T10:00:00' },
-    // Nunca aceito: não conta, mesmo com o lado de quem convidou jogado.
-    { status: 'pending', kind: 'fornalha', fornalhaDay: '2026-12-10', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-10T10:00:00' },
-    { status: 'declined', kind: 'fornalha', fornalhaDay: '2026-12-11', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-11T10:00:00' },
-    // Relógio do aparelho fora da semana do desafio: não conta.
-    // Segunda seguinte (dia 8 da semana) também não.
+    // Semana que vira o mês: vale no mês de cada lado.
+    { status: 'settled', weekStart: '2026-11-23', challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-11-29T10:00:00', opponentDoneAt: '2026-11-30T10:00:00' },
+    { status: 'settled', weekStart: '2026-12-28', challengerId: 'g', opponentId: 'h', challengerDoneAt: '2026-12-31T10:00:00', opponentDoneAt: '2027-01-02T10:00:00' },
+    // Nunca aceito: não conta.
+    { status: 'pending', kind: 'fornalha', fornalhaDay: '2026-12-10', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-10T10:00:00', opponentDoneAt: '2026-12-10T11:00:00' },
+    { status: 'declined', kind: 'fornalha', fornalhaDay: '2026-12-11', challengerId: 'a', opponentId: 'd', challengerDoneAt: '2026-12-11T10:00:00', opponentDoneAt: '2026-12-11T11:00:00' },
+    // Relógio do aparelho fora da semana do desafio: o lado não vale.
     { status: 'settled', weekStart: '2026-12-07', challengerId: 'e', opponentId: 'f', challengerDoneAt: '2026-12-14T00:30:00', opponentDoneAt: '2026-12-13T23:30:00' },
-    { status: 'settled', weekStart: '2026-11-02', challengerId: 'c', opponentId: 'd', challengerDoneAt: '2026-12-01T10:00:00' },
     // Fornalha aceita vale no dia combinado, não no relógio.
-    { status: 'settled', kind: 'fornalha', fornalhaDay: '2026-12-12', challengerId: 'd', opponentId: 'c', challengerDoneAt: '2027-03-01T10:00:00' },
+    { status: 'settled', kind: 'fornalha', fornalhaDay: '2026-12-12', challengerId: 'd', opponentId: 'c', challengerDoneAt: '2027-03-01T10:00:00', opponentDoneAt: 'x' },
   ];
   const all = { scene: { has: () => true }, fornalha: { has: () => true } };
-  assert.deepEqual(M.challengesDone(corners, '2026-12', () => all), { a: 2, b: 1, d: 1, f: 1 });
+  assert.deepEqual(M.challengesDone(corners, '2026-12', () => all), { a: 1, b: 1, c: 1, d: 1, g: 1 });
   // Sem jogo visto pelo servidor (ou sem dados), nada conta.
   const none = { scene: new Set(), fornalha: new Set() };
   assert.deepEqual(M.challengesDone(corners, '2026-12', () => none), {});
@@ -72,8 +73,8 @@ test('challengesDone counts each side that reached the challenge in the month', 
 });
 
 test('challengesDone: one per pair per week (scenes) and per day (Fornalha), only real play', () => {
-  const s = (side, day) => ({ status: 'settled', weekStart: '2026-12-14', challengerId: 'a', opponentId: side, challengerDoneAt: `${day}T10:00:00` });
-  const f = (side, day) => ({ status: 'settled', kind: 'fornalha', fornalhaDay: day, challengerId: 'a', opponentId: side, challengerDoneAt: `${day}T10:00:00` });
+  const s = (side, day) => ({ status: 'settled', weekStart: '2026-12-14', challengerId: 'a', opponentId: side, challengerDoneAt: `${day}T10:00:00`, opponentDoneAt: `${day}T11:00:00` });
+  const f = (side, day) => ({ status: 'settled', kind: 'fornalha', fornalhaDay: day, challengerId: 'a', opponentId: side, challengerDoneAt: `${day}T10:00:00`, opponentDoneAt: `${day}T11:00:00` });
   const corners = [
     s('b', '2026-12-14'), s('b', '2026-12-15'), s('b', '2026-12-16'), // mesmo par, mesma semana
     s('c', '2026-12-15'), // outro par
@@ -86,7 +87,34 @@ test('challengesDone: one per pair per week (scenes) and per day (Fornalha), onl
     scene: new Set(['2026-12-14', '2026-12-15', '2026-12-16']),
     fornalha: new Set(['2026-12-18']),
   };
-  assert.deepEqual(M.challengesDone(corners, '2026-12', (u) => (u === 'a' ? played : null)), { a: 4 });
+  const everyday = { scene: { has: () => true }, fornalha: { has: () => true } };
+  assert.deepEqual(M.challengesDone(corners, '2026-12', (u) => (u === 'a' ? played : everyday)), {
+    a: 4,
+    b: 2,
+    c: 2,
+  });
+});
+
+test('challengesDone: nothing counts before the Desafio existed (server create time)', () => {
+  const all = { scene: { has: () => true }, fornalha: { has: () => true } };
+  const created = Date.parse('2026-12-17T15:00:00Z');
+  const base = { status: 'settled', challengerId: 'a', opponentId: 'b', createdMs: created };
+  const corners = [
+    // weekStart e DoneAt de semanas passadas: o aparelho mentiu.
+    { ...base, weekStart: '2026-12-07', challengerDoneAt: '2026-12-08T10:00:00', opponentDoneAt: '2026-12-08T11:00:00' },
+    { ...base, opponentId: 'c', weekStart: '2026-11-30', challengerDoneAt: '2026-12-01T10:00:00', opponentDoneAt: '2026-12-01T11:00:00' },
+    // Na semana em que nasceu: vale.
+    { ...base, opponentId: 'd', weekStart: '2026-12-14', challengerDoneAt: '2026-12-18T10:00:00', opponentDoneAt: '2026-12-19T11:00:00' },
+    // Depois da semana em que nasceu: não vale.
+    { ...base, opponentId: 'e', weekStart: '2026-12-28', challengerDoneAt: '2026-12-29T10:00:00', opponentDoneAt: '2026-12-29T11:00:00' },
+  ];
+  assert.deepEqual(M.challengesDone(corners, '2026-12', () => all), { a: 1, d: 1 });
+});
+
+test('cornerOf adds the server create time', () => {
+  const c = M.cornerOf({ data: () => ({ status: 'active', createdMs: 1 }), createTime: { toMillis: () => 42 } });
+  assert.deepEqual(c, { status: 'active', createdMs: 42 });
+  assert.equal(M.cornerOf({ data: () => ({}) }).createdMs, null);
 });
 
 test('playedDays: scene days from record and old builds, Fornalha days from the server', () => {
@@ -295,13 +323,13 @@ test('awardsByUid gives each winner their entries; the pair knows the partner', 
     people,
     leagueRows: [{ uid: 'a', steps: 100 }],
     companies: [{ hostId: 'a', guestId: 'b' }],
-    corners: [{ status: 'settled', challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-12-01T08:00:00' }],
+    corners: [{ status: 'settled', challengerId: 'b', opponentId: 'a', challengerDoneAt: '2026-12-01T08:00:00', opponentDoneAt: '2026-12-01T09:00:00' }],
   });
   const awards = M.awardsByUid(close);
   assert.deepEqual(close.winnerIds, ['a', 'b']);
   assert.deepEqual(
     awards.get('a').map((x) => x.t).sort(),
-    ['companheiro', 'constante', 'podium'],
+    ['companheiro', 'constante', 'desafiante', 'podium'],
   );
   assert.deepEqual(awards.get('b').map((x) => x.t).sort(), ['companheiro', 'constante', 'desafiante']);
   assert.equal(awards.get('a').find((x) => x.t === 'companheiro').with, 'b');

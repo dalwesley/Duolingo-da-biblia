@@ -15,6 +15,7 @@
  */
 
 const monthClose = require('./month_close');
+const caravan = require('./caravan');
 
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -67,10 +68,13 @@ function cornerMonths(corner) {
 /** Leitura salva: regrava `readers/{uid}` dos meses que mudaram. */
 async function syncReading(db, uid, before, after, FieldValue) {
   const months = changedReadMonths(before, after);
+  if (!months.length) return months;
+  // Banido ou suspenso não volta ao placar (o fechamento também o tira).
+  const off = await caravan.offBoards(db, uid);
   for (const month of months) {
     const ref = db.doc(`caravanScenes/${month}/readers/${uid}`);
     const r = monthClose.readingOf(after, month);
-    if (r.chapters > 0) {
+    if (!off && r.chapters > 0) {
       await ref.set({ chapters: r.chapters, book: r.book, updatedAt: FieldValue.serverTimestamp() });
     } else {
       await ref.delete();
@@ -96,6 +100,13 @@ async function syncPairs(db, uid, months, FieldValue) {
     if (!other || other === uid) continue;
     (partners.get(other) || partners.set(other, []).get(other)).push(c);
   }
+  // Banido ou suspenso (ele ou o parceiro): a dupla sai do placar.
+  const offs = new Map();
+  const isOff = async (id) => {
+    if (!offs.has(id)) offs.set(id, await caravan.offBoards(db, id));
+    return offs.get(id);
+  };
+  const meOff = await isOff(uid);
   let written = 0;
   for (const month of months) {
     const mine = await db.doc(`caravanScenes/${month}/walkers/${uid}`).get();
@@ -109,7 +120,7 @@ async function syncPairs(db, uid, months, FieldValue) {
     for (const row of rows.docs) {
       const other = (row.data().members || []).find((m) => m !== uid);
       const companies = partners.get(other) || [];
-      if (!companies.some((c) => monthClose.pairActiveIn(c, month))) {
+      if (meOff || !companies.some((c) => monthClose.pairActiveIn(c, month))) {
         await row.ref.delete();
         written++;
       }
@@ -118,6 +129,11 @@ async function syncPairs(db, uid, months, FieldValue) {
       const ref = db.doc(`caravanScenes/${month}/pairs/${pairKey(uid, other)}`);
       const active = companies.filter((c) => monthClose.pairActiveIn(c, month));
       if (!active.length) continue;
+      if (meOff || (await isOff(other))) {
+        await ref.delete();
+        written++;
+        continue;
+      }
       const theirs = await db.doc(`caravanScenes/${month}/walkers/${other}`).get();
       // Só os dias dentro do período da dupla (entrada → fim), como no
       // fechamento do mês.
@@ -148,17 +164,37 @@ async function syncPairs(db, uid, months, FieldValue) {
  */
 async function recountChallenges(db, uid, months, FieldValue) {
   if (!months.length) return;
-  const [snap, record, priv] = await Promise.all([
-    db.collection('corners').where('participantIds', 'array-contains', uid).get(),
-    db.doc(`users/${uid}/server/sceneSteps`).get(),
-    db.doc(`users/${uid}/private/data`).get(),
+  const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
+  const corners = snap.docs.map(monthClose.cornerOf);
+  // Desafio só conta com os dois lados jogados: lê o registro de cada um.
+  // Banido ou suspenso fica sem dados (não conta nem faz contar).
+  const ids = new Set([uid]);
+  for (const c of corners) {
+    for (const id of [c.challengerId, c.opponentId]) if (typeof id === 'string' && id) ids.add(id);
+  }
+  const list = [...ids];
+  const [records, privs, states] = await Promise.all([
+    db.getAll(...list.map((id) => db.doc(`users/${id}/server/sceneSteps`))),
+    db.getAll(...list.map((id) => db.doc(`users/${id}/private/data`))),
+    db.getAll(...list.map((id) => db.doc(`moderation/${id}`))),
   ]);
-  const corners = snap.docs.map((d) => d.data());
-  const scenes = record.exists ? record.data().scenes || {} : {};
-  const completedOn = priv.exists ? priv.data().missionCompletedOn || {} : {};
+  const people = new Map();
+  list.forEach((id, i) => {
+    if (caravan.OFF_BOARD_STATES.has(states[i].exists ? states[i].get('state') : null)) return;
+    people.set(id, {
+      scenes: records[i].exists ? records[i].data().scenes || {} : {},
+      completedOn: privs[i].exists ? privs[i].data().missionCompletedOn || {} : {},
+    });
+  });
   for (const month of months) {
-    const played = monthClose.playedDays(scenes, completedOn, month);
-    const done = monthClose.challengesDone(corners, month, (u) => (u === uid ? played : null))[uid] || 0;
+    const played = new Map();
+    const playedOf = (id) => {
+      const p = people.get(id);
+      if (!p) return null;
+      if (!played.has(id)) played.set(id, monthClose.playedAround(p.scenes, p.completedOn, month));
+      return played.get(id);
+    };
+    const done = people.has(uid) ? monthClose.challengesDone(corners, month, playedOf)[uid] || 0 : 0;
     const ref = db.doc(`caravanScenes/${month}/challengers/${uid}`);
     if (done > 0) {
       await ref.set({ done, updatedAt: FieldValue.serverTimestamp() });

@@ -588,6 +588,7 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
   const recordRef = db.doc(`users/${uid}/server/sceneSteps`);
   const privateRef = db.doc(`users/${uid}/private/data`);
   const profile = await publicProfile(db, uid);
+  const off = await caravan.offBoards(db, uid);
   // Domingo: a semana da pessoa (segunda a sábado) e o domingo anterior.
   const sunday = weekdayOf(day) === 6;
   const weekRefs = sunday
@@ -697,6 +698,7 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
       record,
       privateSnap.exists ? privateSnap.data().missionCompletedOn : null,
       FieldValue,
+      { off },
     );
     return {
       already: false,

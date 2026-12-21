@@ -37,6 +37,13 @@ const sceneDaysBy = new Map();
 const playedBy = new Map();
 const users = await db.collection('users').listDocuments();
 for (const user of users) {
+  // Banido ou suspenso fica fora dos placares (como os gatilhos e o fechamento).
+  if (await caravan.offBoards(db, user.id)) {
+    for (const kind of ['walkers', 'readers', 'challengers']) {
+      writes.push({ ref: db.doc(`caravanScenes/${month}/${kind}/${user.id}`), data: null });
+    }
+    continue;
+  }
   const [priv, rec] = await Promise.all([
     user.collection('private').doc('data').get(),
     user.collection('server').doc('sceneSteps').get(),
@@ -62,7 +69,7 @@ for (const user of users) {
     );
   }
   sceneDaysBy.set(user.id, caravan.sceneDayList(record, p.missionCompletedOn, month));
-  playedBy.set(user.id, monthClose.playedDays(record, p.missionCompletedOn, month));
+  playedBy.set(user.id, monthClose.playedAround(record, p.missionCompletedOn, month));
   const r = monthClose.readingOf(p.bibleChapterReadOn, month);
   const readerRef = db.doc(`caravanScenes/${month}/readers/${user.id}`);
   if (r.chapters > 0) {
