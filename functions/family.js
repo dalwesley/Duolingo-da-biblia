@@ -215,8 +215,11 @@ async function displayName(db, uid) {
  */
 async function mirrorPlus(db, rc, uid, logger) {
   try {
-    const tomb = await db.doc(`${TOMBSTONES}/${uid}`).get();
-    if (tomb.exists) return true;
+    // Conta apagada: nada a espelhar; marca que sobrou sai junto.
+    if (await isTombstoned(db, uid)) {
+      await db.doc(`${PLUS_STATE}/${uid}`).delete();
+      return true;
+    }
     const info = await rc.plusInfo(uid);
     const fields = info.active
       ? {
@@ -240,17 +243,34 @@ async function mirrorPlus(db, rc, uid, logger) {
   } catch (e) {
     logger?.warn?.('família: espelho do Plus falhou', { uid, error: e.message });
     // Fica marcado para conferir de novo (expireManualPlus, de hora em hora).
-    try {
-      await db.doc(`${PLUS_STATE}/${uid}`).set({ plusRecheck: true }, { merge: true });
-    } catch (_) {
-      // sem marca: o próximo evento da loja corrige
-    }
+    await markPlus(db, uid, { plusRecheck: true });
     return false;
+  }
+}
+
+/** Conta apagada (lápide): nada de Plus é gravado para ela. */
+async function isTombstoned(db, uid) {
+  return (await db.doc(`${TOMBSTONES}/${uid}`).get()).exists;
+}
+
+/**
+ * Marca em `plusState/{uid}` o que a passada de hora em hora ainda tem a
+ * fazer (plusRecheck, plusRevokePending, plusRestorePending). Conta
+ * apagada não ganha marca; falha aqui só fica no log.
+ */
+async function markPlus(db, uid, marks) {
+  try {
+    if (await isTombstoned(db, uid)) return;
+    await db.doc(`${PLUS_STATE}/${uid}`).set(marks, { merge: true });
+  } catch (_) {
+    // sem marca: o próximo evento da loja corrige
   }
 }
 
 /** Grava campos de Plus: selo no público, detalhes em `plusState/{uid}`. */
 async function writePlusFields(db, uid, fields) {
+  // Conta apagada: não recria `users/{uid}` (doc vazio de quem saiu).
+  if (await isTombstoned(db, uid)) return;
   const { pub, priv } = splitPlus(fields, FieldValue.delete());
   await db.doc(`users/${uid}`).set(pub, { merge: true });
   if (Object.keys(priv).length) await db.doc(`${PLUS_STATE}/${uid}`).set(priv, { merge: true });
@@ -285,13 +305,18 @@ async function restoreOtherPromos(db, rc, uid, logger, now = Date.now(), { skip 
     if (!f || f.active !== true || f.ownerUid === uid) return null;
     return typeof f.expiresAtMs === 'number' ? f.expiresAtMs + GRACE_MS : null;
   });
+  let failed = 0;
   for (const end of ends) {
     try {
       await grantUntil(rc, uid, end);
     } catch (e) {
+      failed += 1;
       logger?.error?.('plus: falha ao devolver promocional', { uid, error: e.message });
     }
   }
+  // Devolver falhou: a passada de hora em hora tenta de novo.
+  if (failed) await markPlus(db, uid, { plusRestorePending: true });
+  return { restored: ends.length - failed, failed };
 }
 
 /** Tira o Plus da família de um membro (e devolve os outros promocionais). */
@@ -299,13 +324,56 @@ async function revokeMember(db, rc, uid, logger) {
   if (!rc) return false;
   try {
     await rc.revokePromotional(uid);
-    await restoreOtherPromos(db, rc, uid, logger);
-    await mirrorPlus(db, rc, uid, logger);
-    return true;
   } catch (e) {
     logger?.error?.('família: falha ao revogar', { uid, error: e.message });
+    // Sem isso a vaga ficava com Plus até o fim da família (até 1 ano).
+    await markPlus(db, uid, { plusRevokePending: true });
     return false;
   }
+  await restoreOtherPromos(db, rc, uid, logger);
+  await mirrorPlus(db, rc, uid, logger);
+  return true;
+}
+
+/**
+ * Passada de hora em hora: revoga de novo quem saiu da família e o
+ * RevenueCat não respondeu (`plusRevokePending`), devolve promocionais que
+ * falharam (`plusRestorePending`) e relê o estado. No máximo [limit] por
+ * marca a cada passada. Devolve quantos resolveu.
+ */
+async function repairPending(db, rc, logger, { limit = 25 } = {}) {
+  if (!rc) return 0;
+  let fixed = 0;
+  const revoke = await db.collection(PLUS_STATE).where('plusRevokePending', '==', true).limit(limit).get();
+  for (const d of revoke.docs) {
+    const uid = d.id;
+    try {
+      const fam = (await familyOfMember(db, uid))?.data();
+      // Voltou para uma família ativa: o Plus dela vale, nada a revogar.
+      if (!(fam && fam.active === true && fam.ownerUid !== uid)) {
+        await rc.revokePromotional(uid);
+        await restoreOtherPromos(db, rc, uid, logger, Date.now(), { skip: [] });
+      }
+      await d.ref.set({ plusRevokePending: FieldValue.delete() }, { merge: true });
+      await mirrorPlus(db, rc, uid, logger);
+      fixed += 1;
+    } catch (e) {
+      logger?.warn?.('plus: revogar pendente falhou de novo', { uid, error: e.message });
+    }
+  }
+  const restore = await db.collection(PLUS_STATE).where('plusRestorePending', '==', true).limit(limit).get();
+  for (const d of restore.docs) {
+    const uid = d.id;
+    try {
+      await d.ref.set({ plusRestorePending: FieldValue.delete() }, { merge: true });
+      const { failed } = await restoreOtherPromos(db, rc, uid, logger, Date.now(), { skip: [] });
+      await mirrorPlus(db, rc, uid, logger);
+      if (!failed) fixed += 1;
+    } catch (e) {
+      logger?.warn?.('plus: devolver pendente falhou de novo', { uid, error: e.message });
+    }
+  }
+  return fixed;
 }
 
 async function grantMember(db, rc, uid, expiresAtMs, logger) {
@@ -578,9 +646,11 @@ module.exports = {
   normalizeCode,
   applyFamilyEvent,
   restoreOtherPromos,
+  repairPending,
   mirrorPlus,
   writePlusFields,
   MANUAL_GRANTS,
+  FAMILIES,
   handle,
   onAccountDeleted,
 };

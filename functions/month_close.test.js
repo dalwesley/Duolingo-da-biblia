@@ -65,7 +65,9 @@ test('challengesDone counts a Desafio only when both sides played it in its week
     { status: 'settled', kind: 'fornalha', fornalhaDay: '2026-12-12', challengerId: 'd', opponentId: 'c', challengerDoneAt: '2027-03-01T10:00:00', opponentDoneAt: 'x' },
   ];
   const all = { scene: { has: () => true }, fornalha: { has: () => true } };
-  assert.deepEqual(M.challengesDone(corners, '2026-12', () => all), { a: 1, b: 1, c: 1, d: 1, g: 1 });
+  assert.deepEqual(M.challengesDone(corners, '2026-12', () => all), { a: 1, b: 1, c: 1, d: 1 });
+  // Semana que vira o mês: concluído no dia 2, conta em janeiro para os dois.
+  assert.deepEqual(M.challengesDone(corners, '2027-01', () => all), { g: 1, h: 1 });
   // Sem jogo visto pelo servidor (ou sem dados), nada conta.
   const none = { scene: new Set(), fornalha: new Set() };
   assert.deepEqual(M.challengesDone(corners, '2026-12', () => none), {});
@@ -109,6 +111,17 @@ test('challengesDone: nothing counts before the Desafio existed (server create t
     { ...base, opponentId: 'e', weekStart: '2026-12-28', challengerDoneAt: '2026-12-29T10:00:00', opponentDoneAt: '2026-12-29T11:00:00' },
   ];
   assert.deepEqual(M.challengesDone(corners, '2026-12', () => all), { a: 1, d: 1 });
+});
+
+test('challengesDone: a device ahead of Brasilia keeps the week it created the Desafio in', () => {
+  const all = { scene: { has: () => true }, fornalha: { has: () => true } };
+  // Lisboa, segunda 14/12 01:00 = domingo 13/12 22:00 em Brasília.
+  const created = Date.parse('2026-12-14T01:00:00Z');
+  const corner = {
+    status: 'settled', challengerId: 'a', opponentId: 'b', createdMs: created,
+    weekStart: '2026-12-14', challengerDoneAt: '2026-12-16T10:00:00', opponentDoneAt: '2026-12-16T11:00:00',
+  };
+  assert.deepEqual(M.challengesDone([corner], '2026-12', () => all), { a: 1, b: 1 });
 });
 
 test('cornerOf adds the server create time', () => {

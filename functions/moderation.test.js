@@ -173,6 +173,63 @@ test('trocar nome e tirar foto chegam na Fornalha e nos Desafios', async () => {
   assert.equal(db.docs.get('fornalha/2026-12-20/players/abcd123').photoUrl, null);
 });
 
+/** where(campo, '=='|'array-contains', valor) de verdade em qualquer coleção de topo. */
+function withQueries(db) {
+  const col = db.collection;
+  db.collection = (name) => ({
+    ...col(name),
+    where: (field, op, value) => ({
+      async get() {
+        const docs = [...db.docs]
+          .filter(([k, v]) => k.startsWith(`${name}/`) && k.split('/').length === 2)
+          .filter(([, v]) => (op === '==' ? v[field] === value : Array.isArray(v[field]) && v[field].includes(value)))
+          .map(([k, v]) => ({ id: k.split('/')[1], ref: db.doc(k), get: (f) => v[f], data: () => v }));
+        return { docs, size: docs.length, empty: !docs.length };
+      },
+    }),
+  });
+  db.collectionGroup = () => ({ where: () => ({ async get() { return { docs: [] }; } }) });
+  return db;
+}
+
+test('trocar nome chega no grupo que lidera, convites e passes', async () => {
+  const db = withQueries(fakeDb({
+    ...seed,
+    'users/abcd123': { userName: 'Ofensivo' },
+    'rooms/R1': { ownerId: 'abcd123', ownerName: 'Ofensivo' },
+    'rooms/R2': { ownerId: 'x', ownerName: 'Xis' },
+    'roomInvites/i1': { fromUid: 'abcd123', fromName: 'Ofensivo', toUid: 'b', toName: 'Bia' },
+    'trailGifts/g1': { fromUid: 'b', fromName: 'Bia', toUid: 'abcd123', toName: 'Ofensivo' },
+  }));
+  const { details } = await M.moderate(deps(db, fakeAuth()), admin, { uid: 'abcd123', action: 'rename', reason: 'nome ofensivo' });
+  assert.equal(db.docs.get('rooms/R1').ownerName, 'Peregrino ABCD');
+  assert.equal(db.docs.get('rooms/R2').ownerName, 'Xis');
+  assert.equal(db.docs.get('roomInvites/i1').fromName, 'Peregrino ABCD');
+  assert.equal(db.docs.get('roomInvites/i1').toName, 'Bia');
+  assert.equal(db.docs.get('trailGifts/g1').toName, 'Peregrino ABCD');
+  assert.equal(details.elsewhere.roomOwner, 1);
+});
+
+test('foto tirada não volta quando o app regrava a do login; foto nova fica', async () => {
+  const db = withQueries(fakeDb({ ...seed, 'users/u1': { userName: 'Ana', photoUrl: 'https://g/old.jpg' } }));
+  const auth = fakeAuth();
+  auth.getUser = async (uid) => ({ uid, photoURL: 'https://g/old.jpg', providerData: [{ photoURL: 'https://g/old.jpg' }] });
+  await M.moderate(deps(db, auth), admin, { uid: 'u1', action: 'removePhoto', reason: 'foto' });
+  assert.notEqual(db.docs.get('users/u1').photoUrl, 'https://g/old.jpg');
+  const state = db.docs.get('moderation/u1');
+  assert.equal(state.photoRemoved, true);
+  // fakeDb não resolve arrayUnion: grava o valor como veio.
+  db.docs.set('moderation/u1', { ...state, photoRemovedUrls: ['https://g/old.jpg'] });
+  // O app regravou a foto do Google: sai de novo.
+  db.docs.set('users/u1', { userName: 'Ana', photoUrl: 'https://g/old.jpg' });
+  assert.equal(await M.enforcePhotoLock({ db, logger }, 'u1', {}, { photoUrl: 'https://g/old.jpg' }), true);
+  assert.notEqual(db.docs.get('users/u1').photoUrl, 'https://g/old.jpg');
+  // Foto nova (outra): fica.
+  assert.equal(await M.enforcePhotoLock({ db, logger }, 'u1', {}, { photoUrl: 'https://g/new.jpg' }), false);
+  // Sem mudança na foto: nem lê o estado.
+  assert.equal(await M.enforcePhotoLock({ db, logger }, 'u1', { photoUrl: 'a' }, { photoUrl: 'a' }), false);
+});
+
 test('aviso sem push fica no histórico', async () => {
   const db = fakeDb(seed);
   const r = await M.moderate(deps(db, fakeAuth()), admin, { uid: 'u1', action: 'warn', message: 'Troque seu nome, por favor.', reason: 'nome' });
@@ -393,6 +450,19 @@ test('Plus manual vencido com o RevenueCat fora: fica para a próxima passada', 
   assert.equal(db.docs.get('users/a').plusActive, false);
   assert.notEqual(db.docs.get('plusState/a').plusManual, true);
   assert.deepEqual(db.log.map((l) => l.action), ['plusExpired']);
+});
+
+test('Plus manual ainda válido não trava a reconferência dele', async () => {
+  const future = new Date(Date.now() + 300 * 86_400_000).toISOString();
+  const db = withWhere(fakeDb({
+    'users/p': { plusActive: false },
+    'plusState/p': { plusManual: true, plusExpiresAt: future, plusRecheck: true },
+  }));
+  const revenueCat = { async plusInfo() { return { active: true, expiresAt: future, productId: 'promo' }; } };
+  assert.equal(await M.expireManualPlus({ db, logger, revenueCat }), 0);
+  assert.equal(db.docs.get('users/p').plusActive, true);
+  assert.notEqual(db.docs.get('plusState/p').plusRecheck, true);
+  assert.equal(db.docs.get('plusState/p').plusManual, true);
 });
 
 test('Plus para o grupo inteiro: cada membro atual, com o código no motivo', async () => {

@@ -350,3 +350,70 @@ test('membro que compra a própria família sai da família anterior', async () 
   assert.deepEqual(db.store.get('families/outro').memberIds, []);
   assert.equal(db.store.get('families/dono').active, true);
 });
+
+// ---- RevenueCat fora do ar: marcas e a passada de hora em hora ----
+
+test('revogar pendente: a passada tenta até o RevenueCat responder, devolve e limpa', async () => {
+  const db = fakeDb({ 'referralRewards/m1': { promoUntilMs: future } });
+  const rc = fakeRc({ m1: { active: true, expiresAt: new Date(future).toISOString(), productId: 'promo' } });
+  let down = true;
+  const revoke = rc.revokePromotional;
+  rc.revokePromotional = async (uid) => {
+    if (down) throw new Error('timeout');
+    return revoke(uid);
+  };
+  await F.repairPending(db, rc, log); // nada marcado: nada a fazer
+  assert.deepEqual(rc.calls, []);
+  await db.doc('plusState/m1').set({ plusRevokePending: true }, { merge: true });
+  assert.equal(await F.repairPending(db, rc, log), 0);
+  assert.equal(db.store.get('plusState/m1').plusRevokePending, true);
+  down = false;
+  assert.equal(await F.repairPending(db, rc, log), 1);
+  assert.notEqual(db.store.get('plusState/m1').plusRevokePending, true);
+  // Revogou e devolveu o mês de indicação que ainda vale.
+  assert.deepEqual(rc.calls, [['revoke', 'm1'], ['grant', 'm1', future]]);
+  assert.equal(db.store.get('users/m1').plusActive, true);
+});
+
+test('quem voltou para uma família ativa não é revogado pela passada', async () => {
+  const db = fakeDb({
+    'families/dono': { ownerUid: 'dono', active: true, memberIds: ['m1'], members: { m1: {} }, expiresAtMs: future },
+    'plusState/m1': { plusRevokePending: true },
+  });
+  const rc = fakeRc({ m1: { active: true } });
+  assert.equal(await F.repairPending(db, rc, log), 1);
+  assert.deepEqual(rc.calls, []);
+  assert.notEqual(db.store.get('plusState/m1').plusRevokePending, true);
+});
+
+test('devolver promocional que falha marca plusRestorePending e a passada devolve', async () => {
+  const db = fakeDb({ 'pastorGrants/p1': { untilMs: future } });
+  const rc = fakeRc();
+  let down = true;
+  const grant = rc.grantUntil;
+  rc.grantUntil = async (uid, end) => {
+    if (down) throw new Error('timeout');
+    return grant(uid, end);
+  };
+  const r = await F.restoreOtherPromos(db, rc, 'p1', log, Date.now(), { skip: [] });
+  assert.deepEqual(r, { restored: 0, failed: 1 });
+  assert.equal(db.store.get('plusState/p1').plusRestorePending, true);
+  down = false;
+  assert.equal(await F.repairPending(db, rc, log), 1);
+  assert.notEqual(db.store.get('plusState/p1').plusRestorePending, true);
+  assert.deepEqual(rc.calls, [['grant', 'p1', future]]);
+});
+
+test('conta apagada: espelho não recria o perfil e a marca some', async () => {
+  const db = fakeDb({ 'deletedAccounts/z': { deletedAt: 1 }, 'plusState/z': { plusRecheck: true } });
+  const rc = fakeRc({ z: { active: true } });
+  assert.equal(await F.mirrorPlus(db, rc, 'z', log), true);
+  assert.equal(db.store.has('plusState/z'), false);
+  await F.writePlusFields(db, 'z', { plusActive: true });
+  assert.equal(db.store.has('users/z'), false);
+  // Espelho que falha também não marca conta apagada.
+  rc.plusInfo = async () => { throw new Error('down'); };
+  db.store.delete('deletedAccounts/z');
+  assert.equal(await F.mirrorPlus(db, rc, 'z', log), false);
+  assert.equal(db.store.get('plusState/z').plusRecheck, true);
+});

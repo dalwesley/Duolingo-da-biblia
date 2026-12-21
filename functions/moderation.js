@@ -36,6 +36,7 @@ const {
   liveBoardRefs,
   closePendingInvites,
   fornalhaRefs,
+  inviterPersonRef,
 } = require('./account');
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
@@ -120,7 +121,103 @@ async function renameInCorners(db, uid, name) {
   return n;
 }
 
-/** Nome neutro no perfil, placares, grupos, companhias, Fornalha e Desafios. */
+/** Atualiza cada doc de [query] com [patch]; devolve quantos. */
+async function patchQuery(query, patch) {
+  const snap = await query.get();
+  for (const d of snap.docs) await d.ref.update(patch);
+  return snap.docs.length;
+}
+
+/** Respostas da pessoa nas perguntas do propósito dos grupos. */
+async function roomAnswerRefs(db, uid) {
+  const refs = [];
+  for (const room of await db.collection('rooms').listDocuments()) {
+    for (const day of await room.collection('answers').listDocuments()) {
+      refs.push(day.collection('by').doc(uid));
+    }
+  }
+  return refs;
+}
+
+/**
+ * Nome da pessoa onde os outros veem, além de perfil, placares, membros,
+ * companhias, Fornalha e Desafios: grupo que lidera (ou encerrou),
+ * respostas no grupo, convites, passes de trilha, reconhecimentos,
+ * Família e indicação. Cada parte falha sozinha.
+ */
+async function renameElsewhere(db, uid, name) {
+  const out = {};
+  const run = async (label, fn) => {
+    try {
+      out[label] = await fn();
+    } catch (e) {
+      out[`${label}Error`] = e.message;
+    }
+  };
+  await run('roomOwner', () => patchQuery(db.collection('rooms').where('ownerId', '==', uid), { ownerName: name }));
+  await run('roomClosedBy', () => patchQuery(db.collection('rooms').where('closedBy', '==', uid), { closedByName: name }));
+  await run('answers', async () => updateExisting(db, await roomAnswerRefs(db, uid), { name }));
+  for (const col of ['roomInvites', 'companionInvites', 'trailGifts']) {
+    await run(`${col}From`, () => patchQuery(db.collection(col).where('fromUid', '==', uid), { fromName: name }));
+    await run(`${col}To`, () => patchQuery(db.collection(col).where('toUid', '==', uid), { toName: name }));
+  }
+  // Grupo de coleção: sem o índice a consulta falha e só esta parte fica.
+  await run('recognitions', () =>
+    patchQuery(db.collectionGroup('recognitions').where('fromUid', '==', uid), { fromName: name }));
+  await run('familyOwner', async () => updateExisting(db, [db.doc(`${family.FAMILIES}/${uid}`)], { ownerName: name }));
+  await run('familyMember', () =>
+    patchQuery(db.collection(family.FAMILIES).where('memberIds', 'array-contains', uid), {
+      [`members.${uid}.name`]: name,
+    }));
+  await run('referral', async () => {
+    const person = await inviterPersonRef(db, uid);
+    if (!person) return 0;
+    let n = await updateExisting(db, [person], { name });
+    const sum = await person.parent.parent.get();
+    if (sum.exists && sum.get('lastReward')?.uid === uid) {
+      await sum.ref.update({ 'lastReward.name': name });
+      n += 1;
+    }
+    return n;
+  });
+  return out;
+}
+
+/** Foto da pessoa fora do perfil e dos placares (membros, respostas, Desafios, convites, Fornalha). */
+async function removePhotoElsewhere(db, uid) {
+  const out = {};
+  const run = async (label, fn) => {
+    try {
+      out[label] = await fn();
+    } catch (e) {
+      out[`${label}Error`] = e.message;
+    }
+  };
+  const del = FieldValue.delete();
+  await run('rooms', async () => updateExisting(db, await roomMemberRefs(db, uid), { photoUrl: del }));
+  await run('answers', async () => updateExisting(db, await roomAnswerRefs(db, uid), { photoUrl: del }));
+  await run('fornalha', async () => updateExisting(db, await fornalhaPlayerRefs(db, uid), { photoUrl: null }));
+  await run('corners', async () => {
+    const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
+    let n = 0;
+    for (const d of snap.docs) {
+      const patch = {};
+      if (d.get('challengerId') === uid) patch.challengerPhotoUrl = del;
+      if (d.get('opponentId') === uid) patch.opponentPhotoUrl = del;
+      if (!Object.keys(patch).length) continue;
+      await d.ref.update(patch);
+      n += 1;
+    }
+    return n;
+  });
+  for (const col of ['roomInvites', 'companionInvites']) {
+    await run(`${col}From`, () => patchQuery(db.collection(col).where('fromUid', '==', uid), { fromPhotoUrl: del }));
+  }
+  await run('roomInvitesTo', () => patchQuery(db.collection('roomInvites').where('toUid', '==', uid), { toPhotoUrl: del }));
+  return out;
+}
+
+/** Nome neutro no perfil, placares, grupos, companhias, Fornalha, Desafios e o resto que os outros veem. */
 async function applyName(db, uid, name) {
   await db.doc(`users/${uid}`).set({ userName: name }, { merge: true });
   return {
@@ -129,7 +226,34 @@ async function applyName(db, uid, name) {
     companions: await renameInCompanions(db, uid, name),
     fornalha: await updateExisting(db, await fornalhaPlayerRefs(db, uid), { name }),
     corners: await renameInCorners(db, uid, name),
+    elsewhere: await renameElsewhere(db, uid, name),
   };
+}
+
+/** Tira a foto do perfil, dos placares e de todo o resto. */
+async function stripPhoto(db, uid) {
+  await db.doc(`users/${uid}`).set({ photoUrl: FieldValue.delete() }, { merge: true });
+  return {
+    rankings: await updateExisting(db, await rankingRefs(db, uid), { photoUrl: FieldValue.delete() }),
+    elsewhere: await removePhotoElsewhere(db, uid),
+  };
+}
+
+/**
+ * Foto tirada pela moderação: o app reconstrói a foto do login (Google) e
+ * a regrava no próximo save. Se `photoUrl` volta igual a uma foto tirada,
+ * o servidor tira de novo de tudo. Foto nova (outra) fica. Devolve true se
+ * tirou.
+ */
+async function enforcePhotoLock({ db, logger }, uid, before, after) {
+  const url = typeof after?.photoUrl === 'string' ? after.photoUrl.trim() : '';
+  if (!url || url === before?.photoUrl) return false;
+  const state = await db.doc(`${STATE}/${uid}`).get();
+  const removed = state.exists ? state.get('photoRemovedUrls') : null;
+  if (!Array.isArray(removed) || !removed.includes(url)) return false;
+  await stripPhoto(db, uid);
+  logger?.info?.('moderação: foto tirada reaplicada', { uid });
+  return true;
 }
 
 /**
@@ -329,15 +453,30 @@ async function moderate(deps, caller, input) {
     }
 
     case 'removePhoto': {
-      await db.doc(`users/${uid}`).set({ photoUrl: FieldValue.delete() }, { merge: true });
-      details.rankings = await updateExisting(db, await rankingRefs(db, uid), { photoUrl: FieldValue.delete() });
-      details.fornalha = await updateExisting(db, await fornalhaPlayerRefs(db, uid), { photoUrl: null });
+      // Fotos que não podem voltar: a do perfil e a do login (o app
+      // reconstrói a do Google e regrava; enforcePhotoLock tira de novo).
+      const urls = new Set();
+      const profile = await db.doc(`users/${uid}`).get();
+      const current = profile.exists ? profile.get('photoUrl') : null;
+      if (typeof current === 'string' && current.trim()) urls.add(current.trim());
+      try {
+        const user = await auth.getUser(uid);
+        for (const u of [user.photoURL, ...(user.providerData || []).map((p) => p.photoURL)]) {
+          if (typeof u === 'string' && u.trim()) urls.add(u.trim());
+        }
+      } catch (_) {
+        // sem Auth: fica a do perfil
+      }
+      await stateRef.set(
+        { photoRemoved: true, ...(urls.size ? { photoRemovedUrls: FieldValue.arrayUnion(...urls) } : {}) },
+        { merge: true },
+      );
+      Object.assign(details, await stripPhoto(db, uid));
       try {
         await auth.updateUser(uid, { photoURL: null });
       } catch (e) {
         details.authError = e.code || e.message;
       }
-      await stateRef.set({ photoRemoved: true }, { merge: true });
       break;
     }
 
@@ -467,7 +606,10 @@ async function setPlus(deps, caller, input, on) {
     // o estado real, que inclui a assinatura paga pela loja.
     try {
       const skip = input?.keepPastor === false ? ['manual', 'pastor'] : ['manual'];
-      await family.restoreOtherPromos(db, revenueCat, uid, logger, Date.now(), { skip });
+      const { failed } = await family.restoreOtherPromos(db, revenueCat, uid, logger, Date.now(), { skip });
+      // Falhou devolver: marcado (plusRestorePending), a passada de hora em
+      // hora tenta de novo; o painel mostra.
+      if (failed) details.restoreFailed = failed;
     } catch (e) {
       details.restoreError = e.message;
     }
@@ -663,7 +805,7 @@ async function liftExpired({ db, auth, logger }) {
  * Quem assinou de verdade depois também tem `plusExpiresAt` do webhook:
  * só sai quando a assinatura vence (o webhook também desliga nessa hora).
  */
-async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.now()) {
+async function expireManualPlus({ db, logger, revenueCat = null, limit = 25 }, nowMs = Date.now()) {
   // Detalhes do Plus moram em plusState (revenuecat.splitPlus); perfis
   // ainda não migrados guardam no público.
   const [state, legacy, recheck] = await Promise.all([
@@ -673,13 +815,16 @@ async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.
       ? db.collection(PLUS_STATE).where('plusRecheck', '==', true).get()
       : Promise.resolve({ docs: [] }),
   ]);
+  // `seen`: quem já foi tratado nesta passada (vencido). Plus manual ainda
+  // válido não entra: a marca de reconferir dele roda abaixo.
   const seen = new Set();
   let expired = 0;
   for (const d of [...state.docs, ...legacy.docs]) {
     if (seen.has(d.id)) continue;
-    seen.add(d.id);
     const at = Date.parse(String(d.get('plusExpiresAt') || ''));
     if (Number.isNaN(at) || at > nowMs) continue;
+    if (expired >= limit) break;
+    seen.add(d.id);
     await db.doc(`${family.MANUAL_GRANTS}/${d.id}`).delete();
     if (revenueCat) {
       // Pode ter assinatura da loja ou outro promocional: vale o estado
@@ -705,6 +850,7 @@ async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.
   let rechecked = 0;
   for (const d of recheck.docs) {
     if (seen.has(d.id)) continue;
+    if (rechecked >= limit) break;
     if (await family.mirrorPlus(db, revenueCat, d.id, logger)) rechecked += 1;
   }
   if (expired) logger.info('plus manual vencido', { expired });
@@ -724,6 +870,7 @@ module.exports = {
   liftExpired,
   expireManualPlus,
   enforceNameLock,
+  enforcePhotoLock,
   ModerationError,
   neutralName,
 };

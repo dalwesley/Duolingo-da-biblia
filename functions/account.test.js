@@ -109,3 +109,24 @@ test('forgetReferral: the inviter loses the row and the last-reward name of this
   assert.equal(db.docs.get('referralRewards/other').lastReward.name, 'Caio');
   await A.forgetReferral(null, 'x');
 });
+
+test('scrubMonthCloses takes the person out of podium, titles and pairs ({members})', async () => {
+  const db = fakeDb({
+    'caravanMonths/2026-12': {
+      winnerIds: ['u1', 'u2', 'u3'],
+      podium: { all: [{ uid: 'u1', name: 'Ana', photo: 'p.jpg', steps: 10, place: 1 }, { uid: 'u3', name: 'Caio', steps: 5, place: 2 }] },
+      titles: {
+        constante: { value: 3, winners: [{ uid: 'u1', name: 'Ana' }] },
+        companheiro: { value: 2, pairs: [{ members: [{ uid: 'u1', name: 'Ana', photo: 'p.jpg' }, { uid: 'u2', name: 'Bia' }] }] },
+      },
+    },
+  });
+  await A.scrubMonthCloses(db, 'u1');
+  const d = db.docs.get('caravanMonths/2026-12');
+  assert.deepEqual(d.winnerIds, ['u2', 'u3']);
+  assert.deepEqual(d.podium.all[0], { uid: null, name: null, steps: 10, place: 1 });
+  assert.equal(d.podium.all[1].name, 'Caio');
+  assert.deepEqual(d.titles.constante.winners, [{ uid: null, name: null }]);
+  assert.deepEqual(d.titles.companheiro.pairs, [{ members: [{ uid: null, name: null }, { uid: 'u2', name: 'Bia' }] }]);
+  assert.equal(JSON.stringify(d).includes('Ana'), false);
+});

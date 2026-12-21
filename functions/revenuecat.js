@@ -329,6 +329,10 @@ const PRIVATE_PLUS_FIELDS = [
   // Espelho do RevenueCat falhou: a próxima passada de hora em hora
   // (expireManualPlus) lê o estado real de novo.
   'plusRecheck',
+  // Revogar (saiu da família) ou devolver promocional falhou no RevenueCat:
+  // family.repairPending tenta de novo.
+  'plusRevokePending',
+  'plusRestorePending',
 ];
 
 /**

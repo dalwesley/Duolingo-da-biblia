@@ -281,9 +281,11 @@ function sideDay(c, side, playedOf) {
   const fornalha = c.kind === 'fornalha';
   if (!fornalha && Number.isFinite(c.createdMs)) {
     const created = caravan.brDay(c.createdMs);
-    // Um dia de folga para o fuso do aparelho; a semana acaba no domingo.
+    // Um dia de folga para cada lado do fuso do aparelho (o app escreve o
+    // dia local): atrás de Brasília o dia local é o de antes; à frente, a
+    // segunda local pode ser domingo em Brasília (semana do dia seguinte).
     if (day < caravan.addDays(created, -1)) return null;
-    if (day > caravan.addDays(mondayOfDay(created), 7)) return null;
+    if (day > caravan.addDays(mondayOfDay(caravan.addDays(created, 1)), 6)) return null;
   }
   const played = playedOf?.(uid);
   if (!played || !(fornalha ? played.fornalha : played.scene).has(day)) return null;
@@ -307,11 +309,16 @@ function challengesDone(corners, month, playedOf) {
       opponent: sideDay(c, 'opponent', playedOf),
     };
     if (!days.challenger || !days.opponent) continue;
+    // Concluído no dia do segundo lado: vale para os dois no mês desse
+    // dia. Semana que vira o mês (um joga dia 30, o outro dia 2) conta no
+    // mês seguinte para ambos; o fechamento do mês anterior já não via o
+    // Desafio concluído.
+    const doneDay = days.challenger > days.opponent ? days.challenger : days.opponent;
+    if (doneDay.slice(0, 7) !== month) continue;
     for (const side of ['challenger', 'opponent']) {
       const uid = c[`${side}Id`];
       const other = c[side === 'challenger' ? 'opponentId' : 'challengerId'];
       const day = days[side];
-      if (day.slice(0, 7) !== month) continue;
       const key = `${other || ''}|${fornalha ? `f${day}` : `s${mondayOfDay(day)}`}`;
       (seen[uid] ||= new Set()).add(key);
     }

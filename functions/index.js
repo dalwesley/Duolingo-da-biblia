@@ -1205,7 +1205,8 @@ exports.moderateUser = functions
 /**
  * Nome trocado pela moderação: o app antigo regrava o nome de antes no
  * backup; aqui o nome neutro volta para perfil, placares, grupos e
- * companhias. Só lê `moderation/{uid}` quando `userName` mudou.
+ * companhias. Foto tirada que o app regravou sai de novo. Só lê
+ * `moderation/{uid}` quando `userName` ou `photoUrl` mudou.
  */
 exports.onUserNameLock = functions.firestore
   .document('users/{uid}')
@@ -1220,17 +1221,38 @@ exports.onUserNameLock = functions.firestore
     } catch (e) {
       logger.error('moderação: trava de nome falhou', { error: e.message });
     }
+    // Foto tirada pela moderação que o app regravou (a do login).
+    try {
+      await moderation.enforcePhotoLock(
+        { db: getFirestore(), logger },
+        context.params.uid,
+        change.before.data(),
+        change.after.data(),
+      );
+    } catch (e) {
+      logger.error('moderação: trava de foto falhou', { error: e.message });
+    }
   });
 
 /** Suspensão vencida: reativa o login (de hora em hora). */
 exports.liftSuspensions = functions
-  .runWith({ secrets: [revenueCatSecretKey] })
+  // Cada chamada ao RevenueCat espera até 8 s: com ele fora do ar, 60 s
+  // (o padrão) não dava para a fila.
+  .runWith({ secrets: [revenueCatSecretKey], timeoutSeconds: 300 })
   .pubsub.schedule('every 60 minutes')
   .onRun(async () => {
     const lifted = await moderation.liftExpired({ db: getFirestore(), auth: getAuth(), logger });
     if (lifted) logger.info('moderação: suspensões encerradas', { lifted });
+    const revenueCat = referralRc();
     // Plus dado no painel que venceu sai do doc (selo, passe, aceno).
-    await moderation.expireManualPlus({ db: getFirestore(), logger, revenueCat: referralRc() });
+    await moderation.expireManualPlus({ db: getFirestore(), logger, revenueCat });
+    // Revogar/devolver promocional que falhou no RevenueCat.
+    try {
+      const fixed = await family.repairPending(getFirestore(), revenueCat, logger);
+      if (fixed) logger.info('plus: pendências resolvidas', { fixed });
+    } catch (e) {
+      logger.error('plus: pendências falharam', { error: e.message });
+    }
   });
 
 // ---- Etapa do mês da Caravana (ver caravan.js) ----------------------------

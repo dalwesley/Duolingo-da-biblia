@@ -229,7 +229,16 @@ async function scrubMonthCloses(db, uid) {
       titles[key] = {
         ...t,
         ...(t.winners ? { winners: t.winners.map(scrub) } : {}),
-        ...(t.pairs ? { pairs: t.pairs.map((pair) => pair.map(scrub)) } : {}),
+        // Dupla: {members: [...]} (lista antiga, por segurança, também).
+        ...(t.pairs
+          ? {
+              pairs: t.pairs.map((pair) =>
+                Array.isArray(pair)
+                  ? { members: pair.map(scrub) }
+                  : { ...pair, members: (pair?.members || []).map(scrub) },
+              ),
+            }
+          : {}),
       };
     }
     await doc.ref.update({
@@ -385,6 +394,7 @@ async function purgeUserData(db, uid, logger) {
 }
 
 module.exports = {
+  inviterPersonRef,
   purgeUserData,
   rankingRefs,
   deleteRefs,

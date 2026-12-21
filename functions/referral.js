@@ -214,6 +214,8 @@ function revenueCatClient(secretKey, fetchImpl = fetch) {
     async revokePromotional(uid) {
       const url = `${base}${encodeURIComponent(uid)}/entitlements/${ENTITLEMENT_ID}/revoke_promotionals`;
       const res = await fetchImpl(url, { method: 'POST', headers, signal: wait() });
+      // Assinante que o RevenueCat não conhece: não há promocional a tirar.
+      if (res.status === 404) return;
       if (!res.ok) throw new Error(`revenuecat revoke ${res.status}`);
     },
   };

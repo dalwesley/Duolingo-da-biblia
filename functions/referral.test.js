@@ -282,3 +282,11 @@ test('cliente REST: lê entitlement e concede com end_time_ms', async () => {
   assert.equal(post.opts.headers.Authorization, 'Bearer sk_test');
   assert.match(calls[0].url, /subscribers\/u%201$/);
 });
+
+test('cliente REST: revogar quem o RevenueCat não conhece (404) não é erro; 500 é', async () => {
+  let status = 404;
+  const rc = R.revenueCatClient('sk_test', async () => ({ ok: status < 300, status, json: async () => ({}) }));
+  await rc.revokePromotional('u1');
+  status = 500;
+  await assert.rejects(rc.revokePromotional('u1'), /revenuecat revoke 500/);
+});
