@@ -306,6 +306,15 @@ function hasKey(q) {
   return !!q && KEY_FIELDS.some((f) => q[f] !== undefined);
 }
 
+/** JSON com as chaves em ordem (o Firestore não guarda a ordem). */
+function stableJson(v) {
+  if (Array.isArray(v)) return `[${v.map(stableJson).join(',')}]`;
+  if (v && typeof v === 'object') {
+    return `{${Object.keys(v).sort().map((k) => `${JSON.stringify(k)}:${stableJson(v[k])}`).join(',')}}`;
+  }
+  return JSON.stringify(v ?? null);
+}
+
 /** Gabarito das perguntas: { id: { correctOptionId, … } } (o que existir). */
 function keyOf(questions) {
   const out = {};
@@ -473,6 +482,11 @@ function attemptsRefOf(db, day, uid) {
 async function ensureDays(db, FieldValue, nowMs, logger) {
   const today = brDay(nowMs);
   const created = [];
+  // Ontem ainda se joga até o meio-dia: sem [PUBLIC_KEY], o gabarito sai
+  // dele também.
+  const yesterday = db.doc(`fornalha/${addDays(today, -1)}`);
+  const ySnap = await yesterday.get();
+  if (ySnap.exists) await moveKey(db, FieldValue, yesterday, ySnap.data());
   for (const day of [today, addDays(today, 1)]) {
     const ref = db.doc(`fornalha/${day}`);
     const existing = await ref.get();
@@ -530,8 +544,18 @@ async function moveKey(db, FieldValue, ref, data, publicKey = PUBLIC_KEY) {
   const day = ref.path.split('/').pop();
   const keyRef = keyRefOf(db, day);
   const keySnap = await keyRef.get();
-  if (!keySnap.exists) {
-    await keyRef.set({ questions: keyOf(questions), createdAt: FieldValue.serverTimestamp() });
+  // O doc público com gabarito é a fonte: pergunta trocada à mão no
+  // console entra (ou é corrigida) no `key/answers` antes de o gabarito
+  // sair do doc público; sem isso, a pergunta nova ficaria sem resposta.
+  const stored = keySnap.exists ? keySnap.data().questions || {} : {};
+  const fresh = keyOf(questions.filter(hasKey));
+  const changed = Object.entries(fresh).some(([id, k]) => stableJson(stored[id]) !== stableJson(k));
+  if (!keySnap.exists || changed) {
+    await keyRef.set({
+      questions: { ...stored, ...fresh },
+      createdAt: keySnap.exists ? keySnap.data().createdAt || null : FieldValue.serverTimestamp(),
+      updatedAt: FieldValue.serverTimestamp(),
+    });
   }
   if (publicKey) return false;
   await ref.update({ questions: questions.map(publicQuestion), keyPublic: false });
@@ -543,7 +567,7 @@ async function publicProfile(db, uid) {
   const snap = await db.doc(`users/${uid}`).get();
   const d = snap.exists ? snap.data() : {};
   return {
-    name: String(d.name || d.displayName || '').trim().slice(0, 40),
+    name: String(d.userName || d.name || d.displayName || '').trim().slice(0, 40),
     photoUrl: typeof d.photoUrl === 'string' ? d.photoUrl : null,
   };
 }
@@ -732,6 +756,11 @@ async function check({ db, FieldValue, nowMs = Date.now() }, uid, data) {
     const recorded = Object.prototype.hasOwnProperty.call(prev, questionId);
     const given = recorded ? normalizeAnswer(prev[questionId]) : answer;
     const already = playerSnap.exists;
+    // Dia entregue e pergunta sem resposta da pessoa: não vira consulta de
+    // gabarito (entregar com 1 resposta e perguntar o resto).
+    if (already && !recorded) {
+      return { correct: false, expected: '', answer: '', first: false, already: true, key: {} };
+    }
     if (!recorded && !already) {
       tx.set(attemptsRef, {
         answers: { ...prev, [questionId]: answer },

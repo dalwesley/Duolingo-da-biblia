@@ -10,6 +10,7 @@ const { defineSecret } = require('firebase-functions/params');
 const { isAllowed } = require('./content_filter');
 const cornerPush = require('./corner_push');
 const roomHeir = require('./room_heir');
+const pushGate = require('./push_gate');
 
 /**
  * Token FCM do peregrino: `users/{uid}/private/data` (app novo) ou
@@ -69,10 +70,12 @@ exports.onCompanionNudge = functions.firestore
       logger.info('destinatário sem token FCM', { toId });
       return;
     }
+    if (!(await pushGate.allowPush(db, 'aceno', fromId, toId))) {
+      logger.info('aceno: freio de push', { toId });
+      return;
+    }
 
-    const fromName = (after.nudgeFromName || 'Companheiro')
-      .trim()
-      .split(/\s+/)[0];
+    const fromName = await pushGate.senderName(db, fromId);
     // Texto escrito (Peregrino+) passa pelo filtro; barrado vira o padrão.
     const fallback = 'Um aceno na trilha. Vem caminhar.';
     const body = message && isAllowed(message) ? message : fallback;
@@ -126,9 +129,15 @@ exports.onRecognition = functions.firestore
     if (!fromId || fromId === toId) return;
 
     const db = getFirestore();
+    const blocked = await db.doc(`users/${toId}/blocks/${fromId}`).get();
+    if (blocked.exists) return;
     const token = await fcmTokenOf(db, toId);
     if (!token || typeof token !== 'string') {
       logger.info('reconhecimento sem token FCM', { toId });
+      return;
+    }
+    if (!(await pushGate.allowPush(db, 'recognition', fromId, toId))) {
+      logger.info('reconhecimento: freio de push', { toId });
       return;
     }
 
@@ -304,14 +313,27 @@ exports.onRoomNudge = functions.firestore
     if (!fromId || fromId === toId) return;
 
     const db = getFirestore();
+    const blocked = await db.doc(`users/${toId}/blocks/${fromId}`).get();
+    if (blocked.exists) {
+      logger.info('chamado do grupo de bloqueado, sem push', { toId });
+      return;
+    }
+    // Só quem é do grupo chama (a regra já exige; o gatilho confere).
+    const member = await db.doc(`rooms/${context.params.code}/members/${fromId}`).get();
+    if (!member.exists) return;
     const token = await fcmTokenOf(db, toId);
     if (!token || typeof token !== 'string') {
       logger.info('chamado do grupo sem token FCM', { toId });
       return;
     }
+    if (!(await pushGate.allowPush(db, 'roomNudge', fromId, toId))) {
+      logger.info('chamado do grupo: freio de push', { toId });
+      return;
+    }
 
-    const fromName = (after.fromName || 'Alguém').trim().split(/\s+/)[0] || 'Alguém';
-    const roomName = clip(after.roomName || 'seu grupo', 40) || 'seu grupo';
+    const fromName = await pushGate.senderName(db, fromId);
+    const room = await db.doc(`rooms/${context.params.code}`).get();
+    const roomName = pushGate.safeText(room.get('name') || after.roomName, 40, 'seu grupo');
     // Recado pronto escolhido no app (sem texto livre). App antigo não manda
     // `kind`: fica o chamado para estudar.
     const waves = {
@@ -387,9 +409,12 @@ exports.onCompanionInvite = functions.firestore
       logger.info('convite de companhia sem token FCM', { toId });
       return;
     }
+    if (!(await pushGate.allowPush(db, 'companionInvite', fromId, toId))) {
+      logger.info('convite de companhia: freio de push', { toId });
+      return;
+    }
 
-    const fromName =
-      (after.fromName || 'Alguém').trim().split(/\s+/)[0] || 'Alguém';
+    const fromName = await pushGate.senderName(db, fromId);
 
     try {
       await getMessaging().send({
@@ -467,13 +492,8 @@ exports.onCornerInvite = functions.firestore
     }
     // Nome do perfil de quem chamou, não o campo do doc (que o aparelho
     // escreve): título do push não vira texto livre.
-    const from = await db.doc(`users/${fromId}`).get();
-    const fromData = from.exists ? from.data() : {};
-    const { title, body } = cornerPush.inviteCopy(
-      corner,
-      cornerPush.langOf(priv.data()),
-      String(fromData.name || fromData.displayName || ''),
-    );
+    const lang = cornerPush.langOf(priv.data());
+    const { title, body } = cornerPush.inviteCopy(corner, lang, await pushGate.senderName(db, fromId, lang));
     try {
       await getMessaging().send({
         token,
@@ -514,14 +534,24 @@ exports.onRoomInvite = functions.firestore
     if (!toId || !fromId || toId === fromId) return;
 
     const db = getFirestore();
+    const blocked = await db.doc(`users/${toId}/blocks/${fromId}`).get();
+    if (blocked.exists) {
+      logger.info('convite de grupo de bloqueado, sem push', { toId });
+      return;
+    }
     const token = await fcmTokenOf(db, toId);
     if (!token || typeof token !== 'string') {
       logger.info('convite de grupo sem token FCM', { toId });
       return;
     }
+    if (!(await pushGate.allowPush(db, 'roomInvite', fromId, toId))) {
+      logger.info('convite de grupo: freio de push', { toId });
+      return;
+    }
 
-    const fromName = (after.fromName || 'Alguém').trim().split(/\s+/)[0] || 'Alguém';
-    const roomName = clip(after.roomName || 'um grupo', 40) || 'um grupo';
+    const fromName = await pushGate.senderName(db, fromId);
+    const room = after.roomCode ? await db.doc(`rooms/${after.roomCode}`).get() : null;
+    const roomName = pushGate.safeText(room?.get('name') || after.roomName, 40, 'um grupo');
 
     try {
       await getMessaging().send({
@@ -997,13 +1027,10 @@ async function notifyInviteLinkJoined(db, inviterUid, inviteeUid) {
     if (blocked.exists) return;
     const token = await fcmTokenOf(db, inviterUid);
     if (!token || typeof token !== 'string') return;
-    const [invitee, priv] = await Promise.all([
-      db.doc(`users/${inviteeUid}`).get(),
-      db.doc(`users/${inviterUid}/private/data`).get(),
-    ]);
+    if (!(await pushGate.allowPush(db, 'inviteJoin', inviteeUid, inviterUid))) return;
+    const priv = await db.doc(`users/${inviterUid}/private/data`).get();
     const lang = cornerPush.langOf(priv.data());
-    const fallback = { pt: 'Alguém', en: 'Someone', es: 'Alguien' }[lang];
-    const name = String(invitee.get('userName') || '').trim().split(/\s+/)[0] || fallback;
+    const name = await pushGate.senderName(db, inviteeUid, lang);
     const copy = {
       pt: [`${name} entrou pelo seu convite`, 'Se assinar o Peregrino+, você ganha 1 mês.'],
       en: [`${name} joined through your invite`, 'If they subscribe to Peregrino+, you get 1 month.'],

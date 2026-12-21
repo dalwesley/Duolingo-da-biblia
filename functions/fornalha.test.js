@@ -586,3 +586,34 @@ test('verifyCornersOf after an offline submit fills the empty side (no walkover)
   assert.deepEqual([c3.challengerCorrect, c3.challengerTotal, c3.challengerDaySteps], [2, 3, 20]);
   assert.deepEqual([c3.status, c3.verifiedAt], ['settled', 'ts']);
 });
+
+test('check after the day is submitted does not reveal unanswered questions', async () => {
+  const db = fakeDb({
+    ...seedHiddenDay(),
+    'fornalha/2026-12-02/attempts/u1': { answers: { h1: 'a' } },
+    'fornalha/2026-12-02/players/u1': { score: 0, grid: '0', total: 3 },
+  });
+  const answered = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h1', answer: 'b' });
+  assert.deepEqual([answered.correct, answered.expected, answered.already], [false, 'b', true]);
+  const skipped = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h2', answer: 'true' });
+  assert.deepEqual([skipped.expected, skipped.key], ['', {}]);
+  assert.deepEqual(db.docs.get('fornalha/2026-12-02/attempts/u1').answers, { h1: 'a' });
+});
+
+test('moveKey takes a question swapped by hand into key/answers before stripping', async () => {
+  const db = fakeDb({
+    'fornalha/2026-12-02': {
+      questions: [
+        q('x1', 'choice', 'semente', { correctOptionId: 'c', correctAnswer: 'c' }),
+        q('new', 'choice', 'semente', { correctOptionId: 'b', correctAnswer: 'b' }),
+      ],
+    },
+    'fornalha/2026-12-02/key/answers': { questions: { x1: { correctOptionId: 'c', correctAnswer: 'c' }, old: { correctOptionId: 'a' } } },
+  });
+  const ref = db.doc('fornalha/2026-12-02');
+  await F.moveKey(db, db.FieldValue, ref, db.docs.get('fornalha/2026-12-02'), false);
+  const key = db.docs.get('fornalha/2026-12-02/key/answers').questions;
+  assert.equal(key.new.correctAnswer, 'b');
+  assert.equal(key.x1.correctAnswer, 'c');
+  assert.equal(db.docs.get('fornalha/2026-12-02').keyPublic, false);
+});
