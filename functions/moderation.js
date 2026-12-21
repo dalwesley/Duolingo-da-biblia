@@ -28,7 +28,15 @@
  */
 
 const { FieldValue, Timestamp } = require('firebase-admin/firestore');
-const { rankingRefs, leaveRooms, leaveCompanions, deleteRefs, liveBoardRefs, closePendingInvites } = require('./account');
+const {
+  rankingRefs,
+  leaveRooms,
+  leaveCompanions,
+  deleteRefs,
+  liveBoardRefs,
+  closePendingInvites,
+  fornalhaRefs,
+} = require('./account');
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
 const family = require('./family');
@@ -92,13 +100,35 @@ async function renameInCompanions(db, uid, name) {
   return hosted.size + guested.size;
 }
 
-/** Nome neutro no perfil, placares, grupos e companhias. */
+/** Resultados da Fornalha da pessoa (nome e foto aparecem para os outros). */
+async function fornalhaPlayerRefs(db, uid) {
+  return (await fornalhaRefs(db, uid)).filter((r) => r.path.includes('/players/'));
+}
+
+/** Nome da pessoa nos Desafios (o lado dela). */
+async function renameInCorners(db, uid, name) {
+  const snap = await db.collection('corners').where('participantIds', 'array-contains', uid).get();
+  let n = 0;
+  for (const d of snap.docs) {
+    const patch = {};
+    if (d.get('challengerId') === uid) patch.challengerName = name;
+    if (d.get('opponentId') === uid) patch.opponentName = name;
+    if (!Object.keys(patch).length) continue;
+    await d.ref.update(patch);
+    n += 1;
+  }
+  return n;
+}
+
+/** Nome neutro no perfil, placares, grupos, companhias, Fornalha e Desafios. */
 async function applyName(db, uid, name) {
   await db.doc(`users/${uid}`).set({ userName: name }, { merge: true });
   return {
     rankings: await updateExisting(db, await rankingRefs(db, uid), { name }),
     rooms: await updateExisting(db, await roomMemberRefs(db, uid), { name }),
     companions: await renameInCompanions(db, uid, name),
+    fornalha: await updateExisting(db, await fornalhaPlayerRefs(db, uid), { name }),
+    corners: await renameInCorners(db, uid, name),
   };
 }
 
@@ -301,6 +331,7 @@ async function moderate(deps, caller, input) {
     case 'removePhoto': {
       await db.doc(`users/${uid}`).set({ photoUrl: FieldValue.delete() }, { merge: true });
       details.rankings = await updateExisting(db, await rankingRefs(db, uid), { photoUrl: FieldValue.delete() });
+      details.fornalha = await updateExisting(db, await fornalhaPlayerRefs(db, uid), { photoUrl: null });
       try {
         await auth.updateUser(uid, { photoURL: null });
       } catch (e) {
@@ -550,7 +581,7 @@ async function setPastor(deps, caller, input, on) {
     city,
     link,
     churchKey: key,
-    name: String((user.exists && user.get('name')) || '').slice(0, 60),
+    name: String((user.exists && (user.get('userName') || user.get('name'))) || '').slice(0, 60),
     untilMs: now + PASTOR_DAYS * 86_400_000,
     by: caller.uid,
     byEmail: caller.email || null,

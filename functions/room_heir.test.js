@@ -127,7 +127,8 @@ test('handOffRoom: heir becomes owner; empty room closes; not owner does nothing
   assert.equal(await H.handOffRoom(db, db.doc('rooms/R2'), 'o'), 'closed');
   assert.equal(db.docs.get('rooms/R2').closedBy, 'o');
   assert.ok('closedAt' in db.docs.get('rooms/R2'));
-  assert.equal(await H.handOffRoom(db, db.doc('rooms/R2'), 'o', { closeEmpty: false }), 'noop');
+  // Encerrado e vazio na exclusão de conta: some (leaveRooms apaga).
+  assert.equal(await H.handOffRoom(db, db.doc('rooms/R2'), 'o', { closeEmpty: false }), 'empty');
   assert.equal(await H.handOffRoom(db, db.doc('rooms/R3'), 'o'), 'noop');
   assert.equal(await H.handOffRoom(db, db.doc('rooms/R4'), 'o'), 'noop');
   assert.equal(await H.handOffRoom(db, db.doc('rooms/NOPE'), 'o'), 'noop');
@@ -135,12 +136,15 @@ test('handOffRoom: heir becomes owner; empty room closes; not owner does nothing
 
 test('handOffRoom: a closed room still gets a new leader (stays closed)', async () => {
   const db = fakeDb({
-    'rooms/C1': { ownerId: 'o', ownerName: 'Ola', closedAt: ts(1) },
+    'rooms/C1': { ownerId: 'o', ownerName: 'Ola', closedAt: ts(1), closedBy: 'o', closedByName: 'Ola' },
     'rooms/C1/members/a': { name: 'Ana', lastWalkDate: '2026-12-01' },
   });
   assert.equal(await H.handOffRoom(db, db.doc('rooms/C1'), 'o'), 'handed');
   assert.equal(db.docs.get('rooms/C1').ownerId, 'a');
   assert.ok('closedAt' in db.docs.get('rooms/C1'));
+  // Quem encerrou saiu: o nome não fica.
+  assert.notEqual(db.docs.get('rooms/C1').closedByName, 'Ola');
+  assert.notEqual(db.docs.get('rooms/C1').closedBy, 'o');
 });
 
 test('leaveRooms (account deletion): hands off by heir order, deletes empty room', async () => {

@@ -626,7 +626,6 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
         bonus: prev.bonus || 0,
         hotSundays: prev.hotSundays || 0,
         medal: prev.medal === true,
-        correct: grade(questions, {}).correct,
       };
     }
     // Respostas já conferidas (`fornalhaCheck`) valem no lugar das enviadas:
@@ -708,7 +707,10 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
       hotSundays: 0,
       medal: false,
       ...sundayFields,
-      ...result,
+      // Só a nota e a grade: o gabarito inteiro do dia não volta (o app
+      // confere cada resposta em fornalhaCheck).
+      score: result.score,
+      grid: result.grid,
     };
   });
 }

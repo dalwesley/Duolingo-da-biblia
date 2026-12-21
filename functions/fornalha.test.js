@@ -458,7 +458,8 @@ test('submit grades with the hidden key and checked answers override the sent on
     answers: { h1: 'b', h2: 'false', h3: 'c,a,b' },
   });
   assert.deepEqual([r.score, r.grid, r.steps], [2, '011', 20]);
-  assert.equal(r.correct.h1, 'b');
+  // O gabarito do dia não volta na entrega.
+  assert.equal(r.correct, undefined);
   // Depois da entrega, check só confere: não grava.
   const after = await F.check(ctx(db), 'u1', { day: '2026-12-02', questionId: 'h2', answer: 'true' });
   assert.deepEqual([after.correct, after.already, after.first], [false, true, false]);

@@ -558,6 +558,9 @@ service cloud.firestore {
       allow create: if isSignedIn()
         && !('memberCount' in request.resource.data)
         && request.resource.data.ownerId == request.auth.uid
+        // Hora de criar é a do servidor: a janela de desfazer (apagar até 5
+        // min depois) não se estica com data no futuro.
+        && request.resource.data.get('createdAt', null) == request.time
         && (request.resource.data.get('pilot', false) == false
             || get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('groupsPilot', false) == true);
       // Grupo não se apaga pelo app: o líder encerra (closedAt) e pode
@@ -730,7 +733,21 @@ service cloud.firestore {
         && request.resource.data.get('sharedDays', 0) == 0
         // Hora de criar é a do servidor: o período da dupla (Companheiro)
         // começa daqui quando falta guestJoinedAt.
-        && request.resource.data.get('createdAt', null) == request.time;
+        && request.resource.data.get('createdAt', null) == request.time
+        // Lado do parceiro e fim nascem vazios: quem cria não marca entrada,
+        // dias nem fim pelo outro (guestJoinedAt já preenchido trancava o
+        // código para sempre).
+        && !request.resource.data.keys().hasAny([
+             'guestJoinedAt', 'guestHadMissionsAtJoin', 'guestWalkDates',
+             'endedAt', 'endedBy', 'nudgeMessage', 'nudgeFromId',
+             'cordRepairMonth', 'cordRepairedDay'
+           ])
+        && request.resource.data.get('guestName', null) == null
+        && request.resource.data.get('guestLastWalk', null) == null
+        && request.resource.data.get('guestLastSeen', null) == null
+        && request.resource.data.get('lastSharedDate', null) == null
+        && request.resource.data.get('guestWeeklySteps', 0) == 0
+        && request.resource.data.get('guestFirstMissionDone', false) == false;
       allow update: if isSignedIn()
         && request.resource.data.get('createdAt', null)
           == resource.data.get('createdAt', null)
@@ -810,8 +827,12 @@ service cloud.firestore {
                  resource.data.get('sharedDays', 0),
                  request.resource.data.get('lastSharedDate', null),
                  resource.data.get('lastSharedDate', null)));
+      // Só a Companhia ainda sem parceiro (convite desfeito). Com parceiro,
+      // sair é encerrar (endedAt): apagar sumia com o período da dupla
+      // (Companheiro) dos dois.
       allow delete: if isSignedIn()
-        && resource.data.hostId == request.auth.uid;
+        && resource.data.hostId == request.auth.uid
+        && resource.data.get('guestId', null) == null;
     }
 
     // Esquina da Caravana: desafio de cenas (até domingo) ou da Fornalha
@@ -872,7 +893,12 @@ service cloud.firestore {
       return request.resource.data.status == resource.data.status
         || (resource.data.status == 'pending'
             && request.resource.data.status == 'active'
-            && request.auth.uid == resource.data.opponentId)
+            && request.auth.uid == resource.data.opponentId
+            // Desafio Fornalha: aceitar só até o dia acabar (meia-noite de
+            // Brasília). Depois os placares já são conhecidos.
+            && (resource.data.get('kind', 'scenes') != 'fornalha'
+                || request.time < timestamp.value(resource.data.fornalhaDay + 'T03:00:00Z')
+                     + duration.value(1, 'd')))
         || (resource.data.status == 'pending'
             && request.resource.data.status == 'declined')
         || (resource.data.status == 'active'

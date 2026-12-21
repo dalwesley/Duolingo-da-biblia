@@ -32,6 +32,9 @@ const LIMITS = {
   recognition: { gapMs: 1 * HOUR, dayCap: 8 },
   // Alguém entrou pelo link de quem convidou.
   inviteJoin: { gapMs: 0, dayCap: 10 },
+  // Convite de Desafio: o intervalo por par (6 h) fica em cornerPushLog;
+  // aqui só o teto do dia de quem recebe, somando todos que convidam.
+  cornerInvite: { gapMs: 0, dayCap: 8 },
 };
 
 /** "YYYY-MM-DD" em Brasília (UTC−3). */

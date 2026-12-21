@@ -346,7 +346,7 @@ async function rewardInviter(db, rc, inviteeUid, logger, now = Date.now()) {
         earnedTotal: FieldValue.increment(1),
         earnedAtMs: [...earnedAtMs.filter((t) => now - t < YEAR_MS), now],
         banked,
-        lastReward: { name: inviteeName, at: now, kept: d === 'bank' },
+        lastReward: { name: inviteeName, uid: inviteeUid, at: now, kept: d === 'bank' },
         updatedAt: FieldValue.serverTimestamp(),
       },
       { merge: true },

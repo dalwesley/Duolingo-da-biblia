@@ -132,6 +132,47 @@ test('trocar nome usa nome neutro estável', async () => {
   assert.equal(M.neutralName('abcd123'), 'Peregrino ABCD');
 });
 
+test('trocar nome e tirar foto chegam na Fornalha e nos Desafios', async () => {
+  const db = fakeDb({
+    ...seed,
+    'users/abcd123': { userName: 'Ofensivo', photoUrl: 'x.jpg' },
+    'fornalha/2026-12-20/players/abcd123': { name: 'Ofensivo', photoUrl: 'x.jpg', score: 3 },
+    'fornalha/2026-12-21/players/outra': { name: 'Outra' },
+    'corners/c1': { challengerId: 'abcd123', opponentId: 'b', challengerName: 'Ofensivo', opponentName: 'Bia', participantIds: ['abcd123', 'b'] },
+  });
+  const col = db.collection;
+  db.collection = (name) => {
+    const c = col(name);
+    if (name === 'fornalha') {
+      return { ...c, listDocuments: async () => [db.doc('fornalha/2026-12-20'), db.doc('fornalha/2026-12-21')] };
+    }
+    if (name === 'corners') {
+      return {
+        ...c,
+        where: () => ({
+          async get() {
+            const d = db.docs.get('corners/c1');
+            return { docs: [{ id: 'c1', ref: db.doc('corners/c1'), get: (k) => d[k], data: () => d }] };
+          },
+        }),
+      };
+    }
+    return c;
+  };
+  db.batch = () => {
+    const ops = [];
+    return { update: (ref, data) => ops.push([ref, data]), delete() {}, async commit() { for (const [r, d] of ops) await r.update(d); } };
+  };
+  await M.moderate(deps(db, fakeAuth()), admin, { uid: 'abcd123', action: 'rename', reason: 'nome ofensivo' });
+  assert.equal(db.docs.get('fornalha/2026-12-20/players/abcd123').name, 'Peregrino ABCD');
+  assert.equal(db.docs.get('fornalha/2026-12-20/players/abcd123').score, 3);
+  assert.equal(db.docs.has('fornalha/2026-12-21/players/abcd123'), false);
+  assert.equal(db.docs.get('corners/c1').challengerName, 'Peregrino ABCD');
+  assert.equal(db.docs.get('corners/c1').opponentName, 'Bia');
+  await M.moderate(deps(db, fakeAuth()), admin, { uid: 'abcd123', action: 'removePhoto', reason: 'foto' });
+  assert.equal(db.docs.get('fornalha/2026-12-20/players/abcd123').photoUrl, null);
+});
+
 test('aviso sem push fica no histórico', async () => {
   const db = fakeDb(seed);
   const r = await M.moderate(deps(db, fakeAuth()), admin, { uid: 'u1', action: 'warn', message: 'Troque seu nome, por favor.', reason: 'nome' });

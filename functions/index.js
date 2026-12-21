@@ -490,6 +490,10 @@ exports.onCornerInvite = functions.firestore
       logger.info('convite de desafio: push recente para o mesmo par, sem push', { toId });
       return;
     }
+    if (!(await pushGate.allowPush(db, 'cornerInvite', fromId, toId, nowMs))) {
+      logger.info('convite de desafio: teto do dia de quem recebe, sem push', { toId });
+      return;
+    }
     // Nome do perfil de quem chamou, não o campo do doc (que o aparelho
     // escreve): título do push não vira texto livre.
     const lang = cornerPush.langOf(priv.data());
@@ -950,7 +954,9 @@ async function notifyTrailGiftRedeemed(db, gift, code) {
       const title = trail.data()?.title;
       if (typeof title === 'string') trailTitle = title.trim();
     }
-    const name = String(gift.toName || '').trim().split(/\s+/)[0] || 'Alguém';
+    // Nome do perfil de quem recebeu, filtrado (o `toName` do passe é
+    // texto que o aparelho escreve).
+    const name = await pushGate.senderName(db, toUid);
     const body = trailTitle
       ? `Sua assinatura liberou ${trailTitle} inteira para essa pessoa.`
       : 'Sua assinatura liberou uma trilha inteira para essa pessoa.';

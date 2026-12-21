@@ -91,6 +91,9 @@ async function leaveRooms(db, uid, { closeEmpty = false, keepRemoved = false } =
 
     await member.delete();
     await room.collection('nudges').doc(uid).delete();
+    // Chamados que a pessoa mandou (com o nome dela) também saem.
+    const sent = await room.collection('nudges').where('fromId', '==', uid).get();
+    await Promise.all(sent.docs.map((d) => d.ref.delete()));
     if (!keepRemoved) await room.collection('removed').doc(uid).delete();
     // Respostas às perguntas do propósito (answers/{planId_dia}/by/{uid}).
     const answerDays = await room.collection('answers').listDocuments();
@@ -307,6 +310,24 @@ async function closePendingInvites(db, uid) {
   return n;
 }
 
+/**
+ * Tira a pessoa da lista de quem convidou (`people/{uid}`) e do aviso do
+ * último prêmio (`lastReward`, com o nome), quando o prêmio foi por ela.
+ * Prêmio antigo sem uid: vale o nome igual ao da linha dela.
+ */
+async function forgetReferral(personRef, uid) {
+  if (!personRef) return;
+  const sumRef = personRef.parent.parent;
+  const [person, sum] = await Promise.all([personRef.get(), sumRef.get()]);
+  const last = sum.exists ? sum.get('lastReward') : null;
+  const mine =
+    last &&
+    (last.uid === uid ||
+      (!last.uid && person.exists && last.name && last.name === person.get('name')));
+  if (mine) await sumRef.update({ lastReward: FieldValue.delete() });
+  await personRef.delete();
+}
+
 async function purgeUserData(db, uid, logger) {
   // Antes de o perfil sumir (a marca de quem convidou mora nele).
   let personRef = null;
@@ -328,7 +349,10 @@ async function purgeUserData(db, uid, logger) {
     // convidou mora em users/{uid}/server e sai junto com o perfil.
     // Com a lista de quem esta pessoa trouxe (people/*, nomes).
     ['indicações', () => db.recursiveDelete(db.doc(`referralRewards/${uid}`))],
-    ['indicação recebida', async () => personRef && personRef.delete()],
+    ['indicação recebida', () => forgetReferral(personRef, uid)],
+    // Pedido de Plus pastor (nome, igreja, cidade): some, e a igreja pode
+    // pedir de novo por outra pessoa.
+    ['pastor', () => db.doc(`pastorGrants/${uid}`).delete()],
     // Títulos do mês: some o perfil de títulos e o nome nos fechamentos.
     ['títulos', () => db.doc(`caravanTitles/${uid}`).delete()],
     // Detalhes da assinatura (revenuecat.splitPlus) e Plus manual do painel.
@@ -370,4 +394,5 @@ module.exports = {
   liveBoardRefs,
   closePendingInvites,
   fornalhaRefs,
+  forgetReferral,
 };

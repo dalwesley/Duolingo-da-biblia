@@ -17,6 +17,10 @@ function fakeDb(seed = {}) {
     async delete() { docs.delete(path); },
     async update(data) { docs.set(path, { ...(docs.get(path) || {}), ...data }); },
     collection: (name) => col(`${path}/${name}`),
+    get parent() {
+      const parts = path.split('/');
+      return { path: parts.slice(0, -1).join('/'), parent: ref(parts.slice(0, -2).join('/')) };
+    },
   });
   const children = (path) => {
     const ids = new Set();
@@ -83,4 +87,25 @@ test('closePendingInvites: pending Desafio declined, pending invites gone, the r
   assert.equal(db.docs.has('roomInvites/r1'), false);
   assert.equal(db.docs.has('roomInvites/r2'), true);
   assert.equal(db.docs.has('companionInvites/k1'), false);
+});
+
+test('forgetReferral: the inviter loses the row and the last-reward name of this person only', async () => {
+  const db = fakeDb({
+    'referralRewards/inv': { banked: 1, lastReward: { name: 'Ana', uid: 'u1', at: 1 } },
+    'referralRewards/inv/people/u1': { name: 'Ana' },
+    'referralRewards/old': { banked: 1, lastReward: { name: 'Bia', at: 1 } },
+    'referralRewards/old/people/u2': { name: 'Bia' },
+    'referralRewards/other': { banked: 1, lastReward: { name: 'Caio', uid: 'u9', at: 1 } },
+    'referralRewards/other/people/u3': { name: 'Duda' },
+  });
+  await A.forgetReferral(db.doc('referralRewards/inv/people/u1'), 'u1');
+  assert.equal(db.docs.has('referralRewards/inv/people/u1'), false);
+  assert.notEqual(db.docs.get('referralRewards/inv').lastReward?.name, 'Ana');
+  // Prêmio antigo (sem uid): vale o nome igual.
+  await A.forgetReferral(db.doc('referralRewards/old/people/u2'), 'u2');
+  assert.notEqual(db.docs.get('referralRewards/old').lastReward?.name, 'Bia');
+  // Último prêmio de outra pessoa: fica.
+  await A.forgetReferral(db.doc('referralRewards/other/people/u3'), 'u3');
+  assert.equal(db.docs.get('referralRewards/other').lastReward.name, 'Caio');
+  await A.forgetReferral(null, 'x');
 });

@@ -86,11 +86,18 @@ async function handOffRoom(db, roomRef, uid, { closeEmpty = true } = {}) {
       tx.update(roomRef, {
         ownerId: heir.id,
         ownerName: heir.get('name') || '',
+        // Quem encerrou saiu: o nome dele não fica no grupo.
+        ...(room.get('closedBy') === uid
+          ? { closedBy: FieldValue.delete(), closedByName: FieldValue.delete() }
+          : {}),
         updatedAt: FieldValue.serverTimestamp(),
       });
       return 'handed';
     }
-    if (closed) return 'noop';
+    // Encerrado e sem ninguém: na exclusão de conta (!closeEmpty) o grupo
+    // some (não fica o nome do líder num grupo que ninguém mais vê); no
+    // banimento fica como está.
+    if (closed) return closeEmpty ? 'noop' : 'empty';
     if (!closeEmpty) return 'empty';
     tx.update(roomRef, {
       closedAt: FieldValue.serverTimestamp(),
