@@ -141,7 +141,8 @@ class CaravanPilgrimProfile {
   final bool pilgrim;
 
   /// Selo de Pioneiro: assinatura ativa no plano de lançamento
-  /// (`plusProductId` do webhook). Substitui o de Peregrino na tela.
+  /// (`plusPioneer` do servidor; perfil antigo: `plusProductId`).
+  /// Substitui o de Peregrino na tela.
   final bool pioneer;
 
   /// Testou o app antes do lançamento (`desbravador`, só o servidor marca).
@@ -402,7 +403,8 @@ class CaravanPilgrimProfile {
       pilgrim: data['plusActive'] == true,
       pioneer:
           data['plusActive'] == true &&
-          PlusAccess.isPioneerProduct(data['plusProductId'] as String?),
+          (data['plusPioneer'] == true ||
+              PlusAccess.isPioneerProduct(data['plusProductId'] as String?)),
       desbravador: data['desbravador'] == true,
       broughtCount: _asInt(data['broughtCount']) ?? 0,
       coverScene:

@@ -30,6 +30,7 @@
  */
 
 const { FieldValue } = require('firebase-admin/firestore');
+const { splitPlus, PLUS_STATE } = require('./revenuecat');
 
 const ENTITLEMENT_ID = 'peregrino_plus';
 const FAMILIES = 'families';
@@ -208,33 +209,41 @@ async function displayName(db, uid) {
   }
 }
 
-/** Espelho em users/{uid} a partir do RevenueCat (selo, passe, aceno). */
+/**
+ * Espelho a partir do RevenueCat: selo em `users/{uid}`, detalhes em
+ * `plusState/{uid}` (revenuecat.splitPlus).
+ */
 async function mirrorPlus(db, rc, uid, logger) {
   try {
     const tomb = await db.doc(`${TOMBSTONES}/${uid}`).get();
     if (tomb.exists) return;
     const info = await rc.plusInfo(uid);
-    await db.doc(`users/${uid}`).set(
-      info.active
-        ? {
-            plusActive: true,
-            plusExpiresAt: info.expiresAt,
-            plusProductId: info.productId,
-            plusInTrial: info.inTrial === true,
-            plusWillRenew: info.willRenew === true,
-            plusUpdatedAt: FieldValue.serverTimestamp(),
-          }
-        : {
-            plusActive: false,
-            plusWillRenew: false,
-            plusInTrial: false,
-            plusUpdatedAt: FieldValue.serverTimestamp(),
-          },
-      { merge: true },
-    );
+    const fields = info.active
+      ? {
+          plusActive: true,
+          plusExpiresAt: info.expiresAt,
+          plusProductId: info.productId,
+          plusInTrial: info.inTrial === true,
+          plusWillRenew: info.willRenew === true,
+          plusUpdatedAt: FieldValue.serverTimestamp(),
+        }
+      : {
+          plusActive: false,
+          plusWillRenew: false,
+          plusInTrial: false,
+          plusUpdatedAt: FieldValue.serverTimestamp(),
+        };
+    await writePlusFields(db, uid, fields);
   } catch (e) {
     logger?.warn?.('família: espelho do Plus falhou', { uid, error: e.message });
   }
+}
+
+/** Grava campos de Plus: selo no público, detalhes em `plusState/{uid}`. */
+async function writePlusFields(db, uid, fields) {
+  const { pub, priv } = splitPlus(fields, FieldValue.delete());
+  await db.doc(`users/${uid}`).set(pub, { merge: true });
+  if (Object.keys(priv).length) await db.doc(`${PLUS_STATE}/${uid}`).set(priv, { merge: true });
 }
 
 /** Plus manual dado no painel (cortesia, Igreja piloto): fim em ms. */
@@ -560,6 +569,7 @@ module.exports = {
   applyFamilyEvent,
   restoreOtherPromos,
   mirrorPlus,
+  writePlusFields,
   MANUAL_GRANTS,
   handle,
   onAccountDeleted,

@@ -147,20 +147,22 @@ class CaravanBoardsService {
   }
 
   /// Nome, rosto e se a Bíblia está escondida no perfil (`users/{uid}`),
-  /// de 30 em 30 (a regra só deixa listar `users` em consulta curta).
+  /// de 30 em 30, um perfil por vez.
   Future<Map<String, CaravanBoardPerson>> _people(Set<String> uids) async {
     final ids = uids.where((u) => u.isNotEmpty).toList();
     final out = <String, CaravanBoardPerson>{};
     for (var i = 0; i < ids.length; i += 30) {
       final chunk = ids.sublist(i, i + 30 > ids.length ? ids.length : i + 30);
       try {
-        final snap = await _db
-            .collection('users')
-            .where(FieldPath.documentId, whereIn: chunk)
-            .limit(chunk.length)
-            .get();
-        for (final d in snap.docs) {
-          out[d.id] = CaravanBoardPerson.fromUserDoc(d.id, d.data());
+        // Um perfil por vez: listar a coleção `users` vai sair das regras.
+        final snaps = await Future.wait(
+          chunk.map((id) => _db.doc('users/$id').get()),
+        );
+        for (final d in snaps) {
+          final data = d.data();
+          if (data != null) {
+            out[d.id] = CaravanBoardPerson.fromUserDoc(d.id, data);
+          }
         }
       } catch (e) {
         debugPrint('Falha ao ler perfis do placar: $e');

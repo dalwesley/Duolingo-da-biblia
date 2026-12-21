@@ -62,11 +62,17 @@ async function opsStatus(db) {
   let viaWebhook = 0;
   let manual = 0;
   let trial = 0;
-  for (const u of plus.docs) {
-    if (u.get('plusSource') === 'revenuecat') viaWebhook += 1;
+  // Origem e teste moram em plusState (revenuecat.splitPlus); perfil ainda
+  // não migrado guarda no público.
+  const states = plus.docs.length
+    ? await db.getAll(...plus.docs.map((u) => db.doc(`plusState/${u.id}`)))
+    : [];
+  plus.docs.forEach((u, i) => {
+    const s = { ...u.data(), ...(states[i]?.data() || {}) };
+    if (s.plusSource === 'revenuecat') viaWebhook += 1;
     else manual += 1;
-    if (u.get('plusInTrial') === true) trial += 1;
-  }
+    if (s.plusInTrial === true) trial += 1;
+  });
   return {
     webhook: {
       received: d.received || 0,
@@ -270,14 +276,15 @@ async function timeline(db, auth, uid) {
   };
   const safe = (p) => p.catch(() => null);
 
-  const [user, authUser, referral, rewardsSum, rcMark] = await Promise.all([
+  const [user, authUser, referral, rewardsSum, rcMark, plusState] = await Promise.all([
     db.doc(`users/${uid}`).get(),
     safe(auth.getUser(uid)),
     db.doc(`users/${uid}/server/referral`).get(),
     db.doc(`referralRewards/${uid}`).get(),
     db.doc(`users/${uid}/server/revenuecat`).get(),
+    db.doc(`plusState/${uid}`).get(),
   ]);
-  const u = user.exists ? user.data() : {};
+  const u = { ...(user.exists ? user.data() : {}), ...(plusState.exists ? plusState.data() : {}) };
 
   if (authUser) {
     push(msOf(authUser.metadata?.creationTime), 'account', 'Criou a conta', {

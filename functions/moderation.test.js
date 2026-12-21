@@ -191,7 +191,10 @@ test('Plus manual: promocional no RevenueCat, espelho no doc e histórico', asyn
   await M.moderate(d, admin, { uid: 'adm', action: 'plusOn', days: 30, reason: 'teste' });
   assert.deepEqual(calls[0], ['grant', 'adm', 30]);
   assert.equal(db.docs.get('users/adm').plusActive, true);
-  assert.equal(db.docs.get('users/adm').plusExpiresAt, '2027-01-01T00:00:00.000Z');
+  // Detalhes (fim, cortesia) em plusState; no público só o selo.
+  assert.equal(db.docs.get('plusState/adm').plusExpiresAt, '2027-01-01T00:00:00.000Z');
+  assert.equal(db.docs.get('plusState/adm').plusManual, true);
+  assert.notEqual(typeof db.docs.get('users/adm').plusExpiresAt, 'string');
 
   assert.equal(db.docs.get('manualPlusGrants/adm').untilMs, Date.UTC(2027, 0, 1));
 
@@ -220,8 +223,10 @@ test('Plus manual desligado: assinatura da loja e mês de indicação continuam'
   assert.deepEqual(calls, [['revoke', 'u1'], ['until', 'u1', until]]);
   const user = db.docs.get('users/u1');
   assert.equal(user.plusActive, true);
-  assert.equal(user.plusProductId, 'plus_annual');
-  assert.notEqual(user.plusManual, true);
+  assert.equal(user.plusPioneer, false);
+  assert.notEqual(typeof user.plusProductId, 'string');
+  assert.equal(db.docs.get('plusState/u1').plusProductId, 'plus_annual');
+  assert.notEqual(db.docs.get('plusState/u1').plusManual, true);
 });
 
 test('Plus manual sem chave do RevenueCat ainda grava o espelho e avisa', async () => {
@@ -234,45 +239,29 @@ test('Plus manual sem chave do RevenueCat ainda grava o espelho e avisa', async 
 test('Plus manual vencido sai do doc; o que ainda vale fica', async () => {
   const past = new Date(Date.now() - 3600_000).toISOString();
   const future = new Date(Date.now() + 86_400_000).toISOString();
-  const docs = {
-    'users/a': { plusManual: true, plusActive: true, plusExpiresAt: past },
-    'users/b': { plusManual: true, plusActive: true, plusExpiresAt: future },
-  };
-  const log = [];
-  const ref = (path) => ({
-    path,
-    async update(patch) {
-      const cur = { ...docs[path] };
-      for (const [k, v] of Object.entries(patch)) {
-        if (v && v.constructor && v.constructor.name === 'DeleteTransform') delete cur[k];
-        else if (typeof v === 'object' && v !== null && !Array.isArray(v) && String(v).includes('delete')) delete cur[k];
-        else cur[k] = v;
-      }
-      docs[path] = cur;
-    },
+  const db = fakeDb({
+    'users/a': { plusActive: true },
+    'plusState/a': { plusManual: true, plusExpiresAt: past },
+    'users/b': { plusActive: true },
+    'plusState/b': { plusManual: true, plusExpiresAt: future },
+    // Perfil ainda não migrado: detalhes no público.
+    'users/c': { plusActive: true, plusManual: true, plusExpiresAt: past },
   });
-  const db = {
-    collection: (name) =>
-      name === 'users'
-        ? {
-            where: () => ({
-              async get() {
-                return {
-                  docs: Object.entries(docs)
-                    .filter(([, d]) => d.plusManual === true)
-                    .map(([p, d]) => ({ id: p.split('/')[1], ref: ref(p), get: (k) => d[k] })),
-                };
-              },
-            }),
-          }
-        : { async add(x) { log.push(x); } },
-    doc: () => ({ async delete() {} }),
-  };
+  const manual = (prefix) =>
+    [...db.docs]
+      .filter(([k, v]) => k.startsWith(`${prefix}/`) && k.split('/').length === 2 && v.plusManual === true)
+      .map(([k, v]) => ({ id: k.split('/')[1], get: (f) => v[f] }));
+  const col = db.collection;
+  db.collection = (name) =>
+    name === 'plusState' || name === 'users'
+      ? { ...col(name), where: () => ({ async get() { return { docs: manual(name) }; } }) }
+      : col(name);
   const n = await M.expireManualPlus({ db, logger });
-  assert.equal(n, 1);
-  assert.equal(docs['users/a'].plusActive, false);
-  assert.equal(docs['users/b'].plusActive, true);
-  assert.equal(log[0].action, 'plusExpired');
+  assert.equal(n, 2);
+  assert.equal(db.docs.get('users/a').plusActive, false);
+  assert.equal(db.docs.get('users/b').plusActive, true);
+  assert.equal(db.docs.get('users/c').plusActive, false);
+  assert.deepEqual(db.log.map((l) => l.action), ['plusExpired', 'plusExpired']);
 });
 
 test('Plus para o grupo inteiro: cada membro atual, com o código no motivo', async () => {

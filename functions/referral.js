@@ -119,7 +119,7 @@ function rewardDecision({ earnedAtMs, now, inviterHasPlus }) {
   return inviterHasPlus ? 'bank' : 'grant';
 }
 
-/** Plus pago agora pelo doc público (gravado só pelo webhook). */
+/** Plus pago agora: doc público + `plusState` (gravados só pelo servidor). */
 function paidPlusFromProfile(data, now = Date.now()) {
   if (!data || data.plusActive !== true || data.plusInTrial === true) return false;
   const exp = data.plusExpiresAt ? Date.parse(data.plusExpiresAt) : NaN;
@@ -235,9 +235,11 @@ async function attribute(
   if (!inviteeUid || !inviterUid || inviteeUid === inviterUid) return false;
   const ref = attributionRef(db, inviteeUid);
   return db.runTransaction(async (tx) => {
-    const [mark, invitee, tombA, tombB] = await Promise.all([
+    const [mark, invitee, inviteePlus, tombA, tombB] = await Promise.all([
       tx.get(ref),
       tx.get(db.doc(`users/${inviteeUid}`)),
+      // Detalhes do Plus (teste, fim) moram em plusState (revenuecat.js).
+      tx.get(db.doc(`plusState/${inviteeUid}`)),
       tx.get(db.doc(`${TOMBSTONES}/${inviteeUid}`)),
       tx.get(db.doc(`${TOMBSTONES}/${inviterUid}`)),
     ]);
@@ -248,7 +250,9 @@ async function attribute(
       inviterUid,
       via,
       alreadyAttributed: mark.exists,
-      inviteePaidPlus: paidPlusFromProfile(inviteeData),
+      inviteePaidPlus: paidPlusFromProfile(
+        inviteeData ? { ...inviteeData, ...(inviteePlus.exists ? inviteePlus.data() : {}) } : null,
+      ),
     });
     if (!ok) return false;
     // Auth fora do ar na hora: a atribuição vale (mês de Plus), mas sem

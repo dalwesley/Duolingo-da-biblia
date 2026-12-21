@@ -5,6 +5,11 @@ service cloud.firestore {
       return request.auth != null;
     }
 
+    // Campos do Plus que só o servidor grava no perfil público.
+    function serverPlusKeys() {
+      return ['plusPioneer', 'plusManual', 'plusSource', 'plusUpdatedAt'];
+    }
+
     function isAdmin() {
       return isSignedIn()
         && exists(/databases/$(database)/documents/admin_users/$(request.auth.uid))
@@ -298,6 +303,12 @@ service cloud.firestore {
                 || request.resource.data.plusInTrial == false
             : request.resource.data.get('plusInTrial', false)
                 == resource.data.get('plusInTrial', false))
+        // Selo de Pioneiro e o que saiu do público (plusState): só o
+        // servidor grava.
+        && (resource == null
+            ? !request.resource.data.keys().hasAny(serverPlusKeys())
+            : !request.resource.data.diff(resource.data).affectedKeys()
+                .hasAny(serverPlusKeys()))
         // Vaga do Pioneiro: só o webhook marca. O cliente não se conta.
         && (resource == null
             ? !('pioneerCounted' in request.resource.data)
@@ -877,6 +888,13 @@ service cloud.firestore {
             && request.resource.data.withdrawnBy == request.auth.uid);
     }
 
+    // Detalhes da assinatura (plano, fim, teste, renovação, origem,
+    // cortesia): fora do perfil público. Só o servidor grava; só o painel
+    // lê (o app lê o próprio estado na loja/RevenueCat).
+    match /plusState/{uid} {
+      allow read: if isAdmin();
+    }
+
     // Desafio Fornalha só para um dia que ainda não abriu (meia-noite de
     // Brasília = 03:00 UTC), com 5 min de folga para o relógio, e no máximo
     // 3 dias à frente: dia passado tem o placar já conhecido.
@@ -1194,6 +1212,10 @@ service cloud.firestore {
         && userExists()
         && userData().get('plusActive', false) == true
         && userData().get('plusInTrial', false) != true
+        // Detalhes do Plus (teste grátis) moram em plusState (servidor).
+        && !(exists(/databases/$(database)/documents/plusState/$(request.auth.uid))
+            && get(/databases/$(database)/documents/plusState/$(request.auth.uid))
+                .data.get('plusInTrial', false) == true)
         && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)/giftMonths/$(giftMonthNow())).data.code == code;
       allow update: if isSignedIn()
         && !('toUid' in resource.data)

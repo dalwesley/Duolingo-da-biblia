@@ -215,3 +215,32 @@ test('origem do TRANSFER sem doc não vira doc-zumbi', async () => {
   assert.equal(db.docs.get('users/sumiu'), undefined);
   assert.equal(db.docs.get('users/sumiu/server/revenuecat'), undefined);
 });
+
+test('assinatura: detalhes em plusState, no perfil público só o selo', async () => {
+  const db = fakeDb({ 'users/u1': { plusProductId: 'plus_annual', plusInTrial: true } });
+  await RC.applyEvent(db, {
+    type: 'INITIAL_PURCHASE',
+    app_user_id: 'u1',
+    product_id: 'plus_annual',
+    entitlement_ids: ['peregrino_plus'],
+    period_type: 'TRIAL',
+    expiration_at_ms: later,
+    event_timestamp_ms: T0,
+  });
+  const pub = db.docs.get('users/u1');
+  const priv = db.docs.get('plusState/u1');
+  assert.equal(pub.plusActive, true);
+  assert.equal(pub.plusPioneer, false);
+  for (const f of RC.PRIVATE_PLUS_FIELDS) assert.notEqual(typeof pub[f], 'string', f);
+  assert.notEqual(pub.plusInTrial, true);
+  assert.equal(priv.plusProductId, 'plus_annual');
+  assert.equal(priv.plusInTrial, true);
+  assert.equal(typeof priv.plusExpiresAt, 'string');
+});
+
+test('Pioneiro: o id do produto fica no público (selo no app antigo)', () => {
+  const { pub, priv } = RC.splitPlus({ plusActive: true, plusProductId: `${RC.PIONEER_PRODUCT_ID}:lifetime` }, 'DEL');
+  assert.equal(pub.plusPioneer, true);
+  assert.equal(pub.plusProductId, `${RC.PIONEER_PRODUCT_ID}:lifetime`);
+  assert.equal(priv.plusProductId, `${RC.PIONEER_PRODUCT_ID}:lifetime`);
+});

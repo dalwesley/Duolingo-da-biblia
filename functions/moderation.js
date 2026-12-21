@@ -32,6 +32,7 @@ const { rankingRefs, leaveRooms, leaveCompanions, deleteRefs, liveBoardRefs, clo
 const insights = require('./admin_insights');
 const teamMessage = require('./team_message');
 const family = require('./family');
+const { PLUS_STATE } = require('./revenuecat');
 
 const ACTIONS = new Set(['info', 'warn', 'rename', 'removePhoto', 'suspend', 'ban', 'reactivate']);
 const SUSPEND_DAYS = new Set([1, 3, 7, 15, 30]);
@@ -437,22 +438,20 @@ async function setPlus(deps, caller, input, on) {
   const untilMs = endMs || Date.now() + days * 86_400_000;
   if (on) {
     await grantRef.set({ untilMs, by: caller.uid, at: FieldValue.serverTimestamp() });
-    await db.doc(`users/${uid}`).set(
-      {
-        plusActive: true,
-        plusInTrial: false,
-        plusExpiresAt: new Date(untilMs).toISOString(),
-        plusManual: true,
-      },
-      { merge: true },
-    );
+    await family.writePlusFields(db, uid, {
+      plusActive: true,
+      plusInTrial: false,
+      plusExpiresAt: new Date(untilMs).toISOString(),
+      plusManual: true,
+    });
   } else {
     // Desliga no espelho e, com o RevenueCat, regrava pelo estado real
     // (assinatura da loja e promocionais devolvidos voltam a valer).
-    await db.doc(`users/${uid}`).set(
-      { plusActive: false, plusManual: FieldValue.delete(), plusExpiresAt: FieldValue.delete() },
-      { merge: true },
-    );
+    await family.writePlusFields(db, uid, {
+      plusActive: false,
+      plusManual: FieldValue.delete(),
+      plusExpiresAt: FieldValue.delete(),
+    });
     if (details.revenueCat) await family.mirrorPlus(db, revenueCat, uid, logger);
   }
   await db.collection(LOG).add({
@@ -614,21 +613,26 @@ async function liftExpired({ db, auth, logger }) {
  * só sai quando a assinatura vence (o webhook também desliga nessa hora).
  */
 async function expireManualPlus({ db, logger, revenueCat = null }, nowMs = Date.now()) {
-  const snap = await db.collection('users').where('plusManual', '==', true).get();
+  // Detalhes do Plus moram em plusState (revenuecat.splitPlus); perfis
+  // ainda não migrados guardam no público.
+  const [state, legacy] = await Promise.all([
+    db.collection(PLUS_STATE).where('plusManual', '==', true).get(),
+    db.collection('users').where('plusManual', '==', true).get(),
+  ]);
+  const seen = new Set();
   let expired = 0;
-  for (const d of snap.docs) {
+  for (const d of [...state.docs, ...legacy.docs]) {
+    if (seen.has(d.id)) continue;
+    seen.add(d.id);
     const at = Date.parse(String(d.get('plusExpiresAt') || ''));
     if (Number.isNaN(at) || at > nowMs) continue;
     await db.doc(`${family.MANUAL_GRANTS}/${d.id}`).delete();
     if (revenueCat) {
       // Pode ter assinatura da loja ou outro promocional: vale o estado real.
-      await d.ref.update({ plusManual: FieldValue.delete() });
+      await family.writePlusFields(db, d.id, { plusManual: FieldValue.delete() });
       await family.mirrorPlus(db, revenueCat, d.id, logger);
     } else {
-      await d.ref.update({
-        plusActive: false,
-        plusManual: FieldValue.delete(),
-      });
+      await family.writePlusFields(db, d.id, { plusActive: false, plusManual: FieldValue.delete() });
     }
     await db.collection(LOG).add({
       uid: d.id,

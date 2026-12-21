@@ -31,6 +31,7 @@ export const COL = {
   authorSuggestions: 'content_author_suggestions',
   userReports: 'user_reports',
   users: 'users',
+  plusState: 'plusState',
   trailGifts: 'trailGifts',
   stats: 'stats',
 };
@@ -56,6 +57,32 @@ function sortByOrder(items) {
 export async function listDocs(colId) {
   const snap = await getDocs(collection(db, colId));
   return snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+}
+
+/**
+ * Contas com o estado Plus completo: o perfil público (`users`) só tem o
+ * selo; plano, fim, teste, renovação, origem e cortesia moram em
+ * `plusState/{uid}` (functions/revenuecat.js splitPlus), que só o painel lê.
+ */
+export async function listUsersWithPlus() {
+  const [users, states] = await Promise.all([
+    listDocs(COL.users),
+    listDocs(COL.plusState).catch((e) => {
+      console.warn('plusState não leu', e);
+      return [];
+    }),
+  ]);
+  const byId = new Map(states.map((s) => [s.id, s]));
+  return users.map((u) => ({ ...u, ...(byId.get(u.id) || {}), id: u.id }));
+}
+
+/** Uma conta com o estado Plus completo (ver [listUsersWithPlus]). */
+export async function getUserWithPlus(uid) {
+  const [u, plus] = await Promise.all([
+    getDocById(COL.users, uid),
+    getDocById(COL.plusState, uid).catch(() => null),
+  ]);
+  return u ? { ...u, ...(plus || {}), id: u.id } : null;
 }
 
 export async function listCollection(colId, orderField = 'order') {

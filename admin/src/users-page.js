@@ -16,7 +16,7 @@
  */
 import { getFunctions, httpsCallable } from 'firebase/functions';
 import { app } from './firebase.js';
-import { COL, formatDate, getAppRelease, getDocById, listDocs, listWhere } from './db.js';
+import { COL, formatDate, getAppRelease, getDocById, getUserWithPlus, listDocs, listUsersWithPlus, listWhere } from './db.js';
 import { getRole } from './roles.js';
 import { bindModalDismiss, callableErrorText, confirmAction, escapeHtml, showModalElement, showToast } from './ui.js';
 import { openPersonModal, accountTabsHtml } from './person-modal.js';
@@ -557,7 +557,7 @@ async function openSupportModal({ uid, user: known, onOpenFicha } = {}) {
   try {
     let u = known;
     if (!u || u.id !== uid) {
-      u = await getDocById(COL.users, uid);
+      u = await getUserWithPlus(uid);
       if (closed) return;
       if (!u) {
         modal.innerHTML = `
@@ -1155,7 +1155,7 @@ export async function renderUsersPage(root) {
     try {
       // Sem orderBy: users não tem campo `order` — listCollection devolveria [].
       const [users, reports, release, modStates, modLog, priv, social] = await Promise.all([
-        listDocs(COL.users),
+        listUsersWithPlus(),
         listDocs(COL.appReports).catch(() => []),
         getAppRelease().catch(() => null),
         listDocs('moderation').catch(() => []),
@@ -1263,7 +1263,7 @@ export async function renderUsersPage(root) {
 
       const code = q.toUpperCase();
       const [u, g] = await Promise.all([
-        getDocById(COL.users, q).catch(() => null),
+        getUserWithPlus(q).catch(() => null),
         GIFT_CODE.test(code) ? getDocById(COL.trailGifts, code).catch(() => null) : null,
       ]);
       if (u) {

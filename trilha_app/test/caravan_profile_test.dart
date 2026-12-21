@@ -163,6 +163,10 @@ void main() {
         read({'plusActive': true, 'plusProductId': 'plus_annual'}).pioneer,
         isFalse,
       );
+      // Servidor novo: só o selo no público (plano fica em plusState).
+      expect(read({'plusActive': true, 'plusPioneer': true}).pioneer, isTrue);
+      expect(read({'plusActive': true, 'plusPioneer': false}).pioneer, isFalse);
+      expect(read({'plusActive': true}).pilgrim, isTrue);
       expect(
         read({
           'plusActive': false,

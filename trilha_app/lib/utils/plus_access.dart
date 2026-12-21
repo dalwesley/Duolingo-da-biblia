@@ -58,8 +58,9 @@ class PlusAccess {
       blocker != null && trailIsPlus(trail) && trailIsPlus(blocker);
 
   /// Peregrino+ de outra pessoa pelo doc público `users/{uid}`
-  /// (`plusActive` e `plusExpiresAt`, gravados só pelo webhook). Data de
-  /// fim vencida além da graça não conta, mesmo com `plusActive` atrasado.
+  /// (`plusActive`, gravado só pelo servidor). A data de fim saiu do
+  /// público (dez/2026, `plusState`); perfil antigo que ainda a tem: fim
+  /// vencido além da graça não conta, mesmo com `plusActive` atrasado.
   static bool profileHasPlus(
     Map<String, dynamic>? data, {
     required DateTime now,

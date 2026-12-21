@@ -6,7 +6,7 @@
  */
 import { getFunctions, httpsCallable } from 'firebase/functions';
 import { app } from './firebase.js';
-import { COL, listDocs } from './db.js';
+import { COL, listDocs, listUsersWithPlus } from './db.js';
 import { computeFunnel, localKey, WINDOWS } from './funnel-stats.js';
 import { escapeHtml, showToast } from './ui.js';
 
@@ -328,7 +328,7 @@ export async function renderFunnelPage(root) {
   try {
     if (!cache) {
       const [users, trails, soc, pv] = await Promise.all([
-        listDocs(COL.users),
+        listUsersWithPlus(),
         listDocs(COL.trails).catch(() => []),
         moderateUser({ action: 'funnelSocial' }).then((r) => r.data).catch((e) => { console.warn(e); return null; }),
         moderateUser({ action: 'funnelPrivate' }).then((r) => r.data).catch((e) => { console.warn(e); return null; }),

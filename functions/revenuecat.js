@@ -310,6 +310,54 @@ const TOMBSTONES = 'deletedAccounts';
  * Devolve 'stale' (evento velho), 'gone' (conta excluída / doc ausente)
  * ou null quando gravou.
  */
+/**
+ * Detalhes da assinatura (plano, fim, teste, renovação, origem, cortesia):
+ * só em `plusState/{uid}` (servidor e painel). O perfil público
+ * (`users/{uid}`, que qualquer conta lê) guarda só o selo: `plusActive` e
+ * `plusPioneer`. Até o minBuild passar da 1.1.2, o app antigo lê o
+ * Pioneiro por `plusProductId`: fica público só quando é o do Pioneiro.
+ */
+const PLUS_STATE = 'plusState';
+const PRIVATE_PLUS_FIELDS = [
+  'plusProductId',
+  'plusExpiresAt',
+  'plusWillRenew',
+  'plusInTrial',
+  'plusManual',
+  'plusSource',
+  'plusUpdatedAt',
+];
+
+/**
+ * Separa [fields] em { pub, priv }. Campo privado que vem em [fields] sai
+ * do público ([deleteValue], o FieldValue.delete()).
+ */
+function splitPlus(fields, deleteValue) {
+  const pub = {};
+  const priv = {};
+  for (const [k, v] of Object.entries(fields || {})) {
+    if (PRIVATE_PLUS_FIELDS.includes(k)) {
+      priv[k] = v;
+      pub[k] = deleteValue;
+    } else {
+      pub[k] = v;
+    }
+  }
+  if (Object.prototype.hasOwnProperty.call(fields || {}, 'plusProductId')) {
+    const pioneer = typeof fields.plusProductId === 'string' && isPioneerProduct(fields.plusProductId);
+    pub.plusPioneer = pioneer;
+    if (pioneer) pub.plusProductId = fields.plusProductId;
+  }
+  return { pub, priv };
+}
+
+/** Estado Plus completo de [uid]: o público com o privado por cima. */
+async function plusOf(db, uid, publicData) {
+  const pub = publicData === undefined ? (await db.doc(`users/${uid}`).get()).data() || {} : publicData || {};
+  const priv = (await db.doc(`${PLUS_STATE}/${uid}`).get()).data() || {};
+  return { ...pub, ...priv };
+}
+
 async function writePlusState(db, uid, fields, event, { mustExist = false } = {}) {
   const userRef = db.doc(`users/${uid}`);
   const markRef = db.doc(`users/${uid}/server/revenuecat`);
@@ -331,11 +379,12 @@ async function writePlusState(db, uid, fields, event, { mustExist = false } = {}
       const last = mark.exists ? mark.get('lastEventAtMs') : undefined;
       if (at != null && typeof last === 'number' && at < last) return 'stale';
     }
-    tx.set(
-      userRef,
+    const { pub, priv } = splitPlus(
       { ...fields, plusUpdatedAt: FieldValue.serverTimestamp() },
-      { merge: true },
+      FieldValue.delete(),
     );
+    tx.set(userRef, pub, { merge: true });
+    tx.set(db.doc(`${PLUS_STATE}/${uid}`), priv, { merge: true });
     if (at != null) {
       tx.set(markRef, { lastEventAtMs: at, lastEventType: String(event.type || '') });
     }
@@ -521,4 +570,8 @@ module.exports = {
   PIONEER_PRODUCT_ID,
   PIONEER_CAP,
   isPioneerProduct,
+  PLUS_STATE,
+  PRIVATE_PLUS_FIELDS,
+  splitPlus,
+  plusOf,
 };

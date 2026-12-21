@@ -2767,20 +2767,18 @@ class BackendService extends ChangeNotifier {
   }
 
   /// Quem tem Peregrino+ entre [uids] (`users/{uid}.plusActive`, que só o
-  /// webhook grava). Lê só quem aparece na tela, de 30 em 30.
+  /// servidor grava). Lê só quem aparece na tela, um perfil por vez (de 30
+  /// em 30, juntos): listar a coleção `users` vai sair das regras.
   Future<Set<String>> _plusAmong(Iterable<String> uids) async {
     final ids = uids.where((u) => u.isNotEmpty).toSet().toList();
     final out = <String>{};
     for (var i = 0; i < ids.length; i += 30) {
       final chunk = ids.sublist(i, min(i + 30, ids.length));
-      final snap = await _db
-          .collection('users')
-          .where(FieldPath.documentId, whereIn: chunk)
-          // A regra só deixa listar `users` em consulta curta (≤ 30).
-          .limit(chunk.length)
-          .get();
-      for (final d in snap.docs) {
-        if (d.data()['plusActive'] == true) out.add(d.id);
+      final snaps = await Future.wait(
+        chunk.map((id) => _db.doc('users/$id').get()),
+      );
+      for (final d in snaps) {
+        if (d.data()?['plusActive'] == true) out.add(d.id);
       }
     }
     return out;

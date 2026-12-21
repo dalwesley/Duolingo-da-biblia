@@ -331,6 +331,8 @@ async function purgeUserData(db, uid, logger) {
     ['indicação recebida', async () => personRef && personRef.delete()],
     // Títulos do mês: some o perfil de títulos e o nome nos fechamentos.
     ['títulos', () => db.doc(`caravanTitles/${uid}`).delete()],
+    // Detalhes da assinatura (revenuecat.splitPlus) e Plus manual do painel.
+    ['plus', () => Promise.all([db.doc(`plusState/${uid}`).delete(), db.doc(`manualPlusGrants/${uid}`).delete()])],
     ['fechamentos', () => scrubMonthCloses(db, uid)],
     ['placares', async () => deleteRefs(db, await rankingRefs(db, uid))],
     ['grupos', () => leaveRooms(db, uid)],
