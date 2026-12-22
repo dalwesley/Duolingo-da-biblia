@@ -1571,6 +1571,12 @@ class BackendService extends ChangeNotifier {
       // recriaria `users/{uid}` com o espelho local.
       // Só com a resposta do servidor: leitura do cache (offline) dizendo
       // "não existe" apagaria o espelho de uma conta viva.
+      // Excluindo a conta neste aparelho: a tela de configurações já leva
+      // ao login (sem isso, duas idas e dois resets).
+      if (_deleting) {
+        progress.markCloudNotReady();
+        return hydrateFailed;
+      }
       if (await _cloudDocSeenBefore() && await _cloudDocGoneOnServer()) {
         _authLog('hydrate: cloud doc gone for uid=$_uid — account deleted');
         await _dropDeletedAccount(progress);

@@ -23,6 +23,29 @@ Future<void> leaveToLogin(
   BuildContext context, {
   NavigatorState? navigator,
 }) async {
+  // Navegador guardado antes de qualquer await: a ida ao login acontece
+  // mesmo se uma limpeza falhar ou a tela sair do ar no meio (a splash da
+  // conta excluída espera só por isto).
+  final nav = navigator ?? Navigator.of(context, rootNavigator: true);
+  try {
+    await _clearAccountState(context);
+  } finally {
+    if (nav.mounted) {
+      nav.pushAndRemoveUntil(
+        PageRouteBuilder(
+          pageBuilder: (context, animation, secondaryAnimation) =>
+              const LoginScreen(),
+          transitionsBuilder: (context, animation, secondaryAnimation, child) =>
+              FadeTransition(opacity: animation, child: child),
+          transitionDuration: AppMotion.gentle,
+        ),
+        (route) => false,
+      );
+    }
+  }
+}
+
+Future<void> _clearAccountState(BuildContext context) async {
   final progress = context.read<ProgressService>();
   // O reset zera capítulos e dispara a checagem de medalhas.
   // Sem isso, a folha de conquista abre na tela de entrar.
@@ -32,9 +55,11 @@ Future<void> leaveToLogin(
   if (!context.mounted) return;
   await context.read<LeagueService>().resetForLogout();
   // Limpa códigos locais de companhia/sala (evita herdar na próxima conta).
+  // `guest_adopt_uid`: adoção de visitante pendente era desta sessão.
   final prefs = await SharedPreferences.getInstance();
   await prefs.remove('companionCodes');
   await prefs.remove('activeRoomCode');
+  await prefs.remove('guest_adopt_uid');
   if (!context.mounted) return;
   // Grupo, dupla e Desafio abertos na memória eram da conta que saiu: o
   // save da próxima gravaria o membro dela no grupo da anterior.
@@ -48,14 +73,4 @@ Future<void> leaveToLogin(
   if (!context.mounted) return;
   MedalEngagementService.instance.cancelPending();
   ScaffoldMessenger.maybeOf(context)?.clearSnackBars();
-  (navigator ?? Navigator.of(context, rootNavigator: true)).pushAndRemoveUntil(
-    PageRouteBuilder(
-      pageBuilder: (context, animation, secondaryAnimation) =>
-          const LoginScreen(),
-      transitionsBuilder: (context, animation, secondaryAnimation, child) =>
-          FadeTransition(opacity: animation, child: child),
-      transitionDuration: AppMotion.gentle,
-    ),
-    (route) => false,
-  );
 }
