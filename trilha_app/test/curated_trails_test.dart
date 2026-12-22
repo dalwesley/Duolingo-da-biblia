@@ -244,4 +244,16 @@ void _secondTrailTests() {
     expect(PlusAccess.trailInPlus(signs), isTrue);
     expect(TrailProgress.blockingTrail(signs, [signs], const []), isNull);
   });
+
+  test('Gente falha que Deus usou abre o cartão Personagens, no Plus', () {
+    final people = trail(
+      'gente-falha',
+      ['gente-01', 'gente-02'],
+      category: 'personagens',
+      realm: 'antigo-testamento',
+    );
+    expect(people.journey, TrailJourney.personagens);
+    expect(PlusAccess.trailInPlus(people), isTrue);
+    expect(TrailProgress.blockingTrail(people, [people], const []), isNull);
+  });
 }

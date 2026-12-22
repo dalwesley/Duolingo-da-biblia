@@ -1,0 +1,298 @@
+{
+  "slug": "gente-falha",
+  "realm": "antigo-testamento",
+  "category": "personagens",
+  "order": 0,
+  "color": "#8A5A44",
+  "icon": "👣",
+  "title": {
+    "pt": "Gente falha que Deus usou",
+    "en": "Flawed People God Used",
+    "es": "Gente imperfecta que Dios usó"
+  },
+  "description": {
+    "pt": "Jacó, Moisés, Davi, Elias, Jonas, Pedro e Paulo: gente que falhou e que Deus não largou.",
+    "en": "Jacob, Moses, David, Elijah, Jonah, Peter and Paul: people who failed and whom God did not let go.",
+    "es": "Jacob, Moisés, David, Elías, Jonás, Pedro y Pablo: gente que falló y a la que Dios no soltó."
+  },
+  "modules": [
+    {
+      "title": {
+        "pt": "Pais e profetas",
+        "en": "Fathers and prophets",
+        "es": "Padres y profetas"
+      },
+      "icon": "⛺",
+      "scenes": [
+        {
+          "slug": "gente-01",
+          "own": {
+            "type": "lesson",
+            "hookRef": "Gênesis 32:28"
+          },
+          "title": {
+            "pt": "Jacó luta até o amanhecer",
+            "en": "Jacob wrestles until dawn",
+            "es": "Jacob lucha hasta el amanecer"
+          },
+          "intro": {
+            "pt": "Jacó enganou o irmão e o pai. Vinte anos depois, volta para casa com medo e fica sozinho à noite.",
+            "en": "Jacob deceived his brother and his father. Twenty years later he heads home afraid and stays alone at night.",
+            "es": "Jacob engañó a su hermano y a su padre. Veinte años después vuelve a casa con miedo y se queda solo de noche."
+          },
+          "hookNote": {
+            "pt": "Para ser abençoado, Jacó precisa dizer o próprio nome, o nome do enganador. Só então recebe outro.",
+            "en": "To be blessed, Jacob has to say his own name, the name of the deceiver. Only then does he receive another.",
+            "es": "Para ser bendecido, Jacob tiene que decir su propio nombre, el nombre del engañador. Solo entonces recibe otro."
+          },
+          "centralInsight": {
+            "pt": "Deus muda o nome de quem confessa quem é",
+            "en": "God changes the name of the one who confesses who he is",
+            "es": "Dios cambia el nombre de quien confiesa quién es"
+          },
+          "objective": {
+            "pt": "Ver como Deus transforma Jacó depois de uma luta.",
+            "en": "See how God transforms Jacob after a struggle.",
+            "es": "Ver cómo Dios transforma a Jacob después de una lucha."
+          }
+        },
+        {
+          "slug": "gente-02",
+          "from": {
+            "trail": "exodo-cap",
+            "section": "exc-04-sinais-na-mao"
+          },
+          "title": {
+            "pt": "Moisés e as desculpas",
+            "en": "Moses and his excuses",
+            "es": "Moisés y sus excusas"
+          },
+          "intro": {
+            "pt": "Deus chama Moisés, e Moisés só vê o que pode dar errado.",
+            "en": "God calls Moses, and Moses sees only what could go wrong.",
+            "es": "Dios llama a Moisés, y Moisés solo ve lo que puede salir mal."
+          },
+          "hookNote": {
+            "pt": "Moisés tinha matado um homem e fugido (Êx 2:12). Agora diz: e se não crerem em mim? Deus responde com sinais na mão dele.",
+            "en": "Moses had killed a man and fled (Ex 2:12). Now he says: what if they don't believe me? God answers with signs in his own hand.",
+            "es": "Moisés había matado a un hombre y huido (Éx 2:12). Ahora dice: ¿y si no me creen? Dios responde con señales en su propia mano."
+          },
+          "centralInsight": {
+            "pt": "Deus responde ao medo com a presença dele",
+            "en": "God answers fear with his presence",
+            "es": "Dios responde al miedo con su presencia"
+          },
+          "objective": {
+            "pt": "Ver como Deus responde a quem se acha incapaz.",
+            "en": "See how God answers someone who feels unable.",
+            "es": "Ver cómo Dios responde a quien se siente incapaz."
+          }
+        },
+        {
+          "slug": "gente-03",
+          "from": {
+            "trail": "2samuel-cap",
+            "section": "s2c-10-o-olhar-na-cobertura"
+          },
+          "title": {
+            "pt": "Davi no terraço",
+            "en": "David on the rooftop",
+            "es": "David en la azotea"
+          },
+          "intro": {
+            "pt": "O rei segundo o coração de Deus fica em casa quando devia estar na guerra.",
+            "en": "The king after God's own heart stays home when he should be at war.",
+            "es": "El rey conforme al corazón de Dios se queda en casa cuando debía estar en la guerra."
+          },
+          "hookNote": {
+            "pt": "Um olhar vira adultério, e o adultério vira mentira. Mais tarde Davi vai dizer: pequei (2Sm 12:13). Deus não apaga a queda da história do rei.",
+            "en": "A look becomes adultery, and adultery becomes a lie. Later David will say: I have sinned (2 Sam 12:13). God does not erase the fall from the king's story.",
+            "es": "Una mirada se vuelve adulterio, y el adulterio se vuelve mentira. Más tarde David dirá: pequé (2 S 12:13). Dios no borra la caída de la historia del rey."
+          },
+          "centralInsight": {
+            "pt": "Até o melhor cai, e a Bíblia não esconde",
+            "en": "Even the best fall, and the Bible does not hide it",
+            "es": "Hasta el mejor cae, y la Biblia no lo esconde"
+          },
+          "objective": {
+            "pt": "Ver como uma queda começa e como ela se esconde.",
+            "en": "See how a fall begins and how it hides itself.",
+            "es": "Ver cómo empieza una caída y cómo se esconde."
+          }
+        },
+        {
+          "slug": "gente-04",
+          "from": {
+            "trail": "1reis-cap",
+            "section": "r1c-17-voz-suave"
+          },
+          "title": {
+            "pt": "Elias na caverna",
+            "en": "Elijah in the cave",
+            "es": "Elías en la cueva"
+          },
+          "intro": {
+            "pt": "Depois do fogo do céu, Elias foge, pede a morte e se esconde numa caverna.",
+            "en": "After fire from heaven, Elijah runs away, asks to die and hides in a cave.",
+            "es": "Después del fuego del cielo, Elías huye, pide morir y se esconde en una cueva."
+          },
+          "hookNote": {
+            "pt": "O profeta do Carmelo está esgotado e acha que ficou só. Deus não o repreende: passa por ele numa voz suave e lhe dá trabalho de novo.",
+            "en": "The prophet of Carmel is worn out and thinks he is alone. God does not scold him: he passes by in a gentle voice and gives him work again.",
+            "es": "El profeta del Carmelo está agotado y cree que quedó solo. Dios no lo reprende: pasa junto a él en una voz suave y le da trabajo otra vez."
+          },
+          "centralInsight": {
+            "pt": "Deus encontra o profeta cansado com voz suave",
+            "en": "God meets the tired prophet with a gentle voice",
+            "es": "Dios encuentra al profeta cansado con voz suave"
+          },
+          "objective": {
+            "pt": "Ver como Deus cuida de quem chegou ao fim das forças.",
+            "en": "See how God cares for someone at the end of his strength.",
+            "es": "Ver cómo Dios cuida de quien llegó al final de sus fuerzas."
+          }
+        },
+        {
+          "slug": "gente-05",
+          "from": {
+            "trail": "jonas-cap",
+            "section": "jnc-01-a-sorte-cai-sobre"
+          },
+          "title": {
+            "pt": "Jonas foge",
+            "en": "Jonah runs away",
+            "es": "Jonás huye"
+          },
+          "intro": {
+            "pt": "Deus manda Jonas a Nínive, e ele embarca para o lado oposto. A tempestade o encontra.",
+            "en": "God sends Jonah to Nineveh, and he sails the other way. The storm finds him.",
+            "es": "Dios envía a Jonás a Nínive, y él se embarca hacia el lado opuesto. La tormenta lo encuentra."
+          },
+          "hookNote": {
+            "pt": "Jonas foge da presença do Senhor (1:3), mas não há lugar longe dela. Mesmo assim, Deus não troca de profeta.",
+            "en": "Jonah flees from the Lord's presence (1:3), but there is no place far from it. Even so, God does not replace his prophet.",
+            "es": "Jonás huye de la presencia del Señor (1:3), pero no hay lugar lejos de ella. Aun así, Dios no cambia de profeta."
+          },
+          "centralInsight": {
+            "pt": "Ninguém foge para longe demais de Deus",
+            "en": "No one runs too far from God",
+            "es": "Nadie huye demasiado lejos de Dios"
+          },
+          "objective": {
+            "pt": "Ver o que acontece quando alguém foge do chamado de Deus.",
+            "en": "See what happens when someone runs from God's call.",
+            "es": "Ver qué pasa cuando alguien huye del llamado de Dios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Os apóstolos",
+        "en": "The apostles",
+        "es": "Los apóstoles"
+      },
+      "icon": "🐓",
+      "scenes": [
+        {
+          "slug": "gente-06",
+          "own": {
+            "type": "lesson",
+            "hookRef": "Lucas 22:61"
+          },
+          "title": {
+            "pt": "Pedro e o galo",
+            "en": "Peter and the rooster",
+            "es": "Pedro y el gallo"
+          },
+          "intro": {
+            "pt": "Pedro jurou ir com Jesus até a morte. Horas depois, num pátio, junto ao fogo, alguém o reconhece.",
+            "en": "Peter swore he would go with Jesus to death. Hours later, by a fire in a courtyard, someone recognizes him.",
+            "es": "Pedro juró ir con Jesús hasta la muerte. Horas después, en un patio, junto al fuego, alguien lo reconoce."
+          },
+          "hookNote": {
+            "pt": "Três vezes Pedro diz que não conhece Jesus. Então o galo canta, e o Senhor se volta e olha para ele.",
+            "en": "Three times Peter says he does not know Jesus. Then the rooster crows, and the Lord turns and looks at him.",
+            "es": "Tres veces Pedro dice que no conoce a Jesús. Entonces canta el gallo, y el Señor se vuelve y lo mira."
+          },
+          "centralInsight": {
+            "pt": "O olhar de Jesus alcança quem o negou",
+            "en": "Jesus' look reaches the one who denied him",
+            "es": "La mirada de Jesús alcanza a quien lo negó"
+          },
+          "objective": {
+            "pt": "Ver a queda de Pedro e o olhar que o alcança.",
+            "en": "See Peter's fall and the look that reaches him.",
+            "es": "Ver la caída de Pedro y la mirada que lo alcanza."
+          }
+        },
+        {
+          "slug": "gente-07",
+          "from": {
+            "trail": "1timoteo-cap",
+            "section": "i1c-01-o-primeiro-dos-pecadores"
+          },
+          "stepsReward": 70,
+          "title": {
+            "pt": "Paulo, o primeiro dos pecadores",
+            "en": "Paul, the worst of sinners",
+            "es": "Pablo, el primero de los pecadores"
+          },
+          "intro": {
+            "pt": "O homem que perseguia a igreja agora escreve a Timóteo e conta quem ele era.",
+            "en": "The man who persecuted the church now writes to Timothy and tells who he used to be.",
+            "es": "El hombre que perseguía a la iglesia ahora le escribe a Timoteo y cuenta quién era."
+          },
+          "hookNote": {
+            "pt": "Paulo não esconde o passado: blasfemo, perseguidor, violento. Ele conta para mostrar até onde vai a paciência de Cristo.",
+            "en": "Paul does not hide his past: blasphemer, persecutor, violent. He tells it to show how far Christ's patience goes.",
+            "es": "Pablo no esconde su pasado: blasfemo, perseguidor, violento. Lo cuenta para mostrar hasta dónde llega la paciencia de Cristo."
+          },
+          "centralInsight": {
+            "pt": "Se Cristo salvou Paulo, ninguém está longe demais",
+            "en": "If Christ saved Paul, no one is too far gone",
+            "es": "Si Cristo salvó a Pablo, nadie está demasiado lejos"
+          },
+          "objective": {
+            "pt": "Ver por que Paulo conta o próprio passado.",
+            "en": "See why Paul tells his own past.",
+            "es": "Ver por qué Pablo cuenta su propio pasado."
+          }
+        },
+        {
+          "slug": "gente-boss",
+          "own": {
+            "type": "boss",
+            "hookRef": "2 Coríntios 12:9"
+          },
+          "stepsReward": 90,
+          "title": {
+            "pt": "Travessia: a minha graça te basta",
+            "en": "Crossing: my grace is enough for you",
+            "es": "Travesía: bástate mi gracia"
+          },
+          "intro": {
+            "pt": "Sete pessoas, sete quedas, um só Deus que não larga. Hora de ver o que elas têm em comum.",
+            "en": "Seven people, seven falls, one God who does not let go. Time to see what they have in common.",
+            "es": "Siete personas, siete caídas, un solo Dios que no suelta. Es hora de ver qué tienen en común."
+          },
+          "hookNote": {
+            "pt": "Paulo pediu três vezes que Deus tirasse o espinho. A resposta serve para todos desta trilha: a minha graça te basta.",
+            "en": "Paul asked three times for God to remove the thorn. The answer fits everyone in this trail: my grace is enough for you.",
+            "es": "Pablo pidió tres veces que Dios le quitara el aguijón. La respuesta sirve para todos en esta ruta: bástate mi gracia."
+          },
+          "centralInsight": {
+            "pt": "A graça de Deus basta para gente fraca",
+            "en": "God's grace is enough for weak people",
+            "es": "La gracia de Dios basta para gente débil"
+          },
+          "objective": {
+            "pt": "Ligar a fraqueza de cada um à graça que o sustentou.",
+            "en": "Link each person's weakness to the grace that held them up.",
+            "es": "Unir la debilidad de cada uno con la gracia que lo sostuvo."
+          }
+        }
+      ]
+    }
+  ]
+}
