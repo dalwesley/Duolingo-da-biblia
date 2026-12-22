@@ -652,7 +652,7 @@ function siteFormIpKey(ip, day) {
 /**
  * Conta o envio nos tetos, em transação. Devolve null (passa), 'global'
  * ou 'ip'. Contadores em `siteFormRate/{id}` (sem regra = só o servidor),
- * com `expireAt` para a política de TTL do Firestore limpar.
+ * com `expireAt`: a função agendada pruneSiteFormRate apaga os vencidos.
  */
 async function siteFormGate(db, ip, nowMs = Date.now()) {
   const iso = new Date(nowMs).toISOString();
@@ -679,6 +679,16 @@ async function siteFormGate(db, ip, nowMs = Date.now()) {
     return null;
   });
 }
+
+/** Contadores do formulário do site vencidos (`expireAt`), uma vez por dia. */
+exports.pruneSiteFormRate = functions.pubsub
+  .schedule('every 24 hours')
+  .onRun(async () => {
+    const removed = await siteFormRate.pruneSiteFormRate(getFirestore());
+    if (removed) logger.info('formulário do site: contadores apagados', { removed });
+  });
+
+const siteFormRate = require('./site_form_rate');
 
 /**
  * Formulários do site público (lista de espera iOS / tester e fale conosco).
