@@ -28,6 +28,8 @@ import '../services/backend_service.dart';
 import 'trail_map_screen.dart';
 import '../widgets/one_trail_sheet.dart';
 import '../utils/panorama_move.dart';
+import '../utils/new_trails.dart';
+import '../widgets/new_trail_sheet.dart';
 import '../services/companion_service.dart';
 import '../services/moderation_service.dart';
 import '../services/content_catalog_service.dart';
@@ -154,6 +156,11 @@ class _HomeScreenState extends State<HomeScreen>
   bool _geloTeachChecked = false;
   bool _panoramaMoveChecked = false;
   bool _panoramaMovePending = false;
+
+  /// Revisão do catálogo já olhada para "Trilha nova" (catálogo que chega
+  /// depois, no meio da visita, ganha nova olhada).
+  int? _newTrailsCheckedRev;
+  bool _newTrailsPending = false;
   bool _chestOfferPending = false;
   bool _fornalhaOfferPending = false;
   bool _monthCloseChecked = false;
@@ -700,10 +707,73 @@ class _HomeScreenState extends State<HomeScreen>
     }();
   }
 
+  /// Trilha que foi ao ar depois que a pessoa chegou (`announceAt` no
+  /// catálogo, sem versão nova do app): uma folha, uma vez por trilha,
+  /// depois do fechamento do mês e antes do baú e da Fornalha.
+  void _maybeAnnounceNewTrails(ProgressService progress, List<Trail> trails) {
+    final rev = ContentCatalogService.instance.trailsRevision.value;
+    if (_newTrailsCheckedRev == rev || _newTrailsPending) return;
+    if (_autoSheetShown || _panoramaMovePending || _monthClosePending) return;
+    if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
+    if (progress.postSceneQuiet) return;
+    // Conta nova ainda na primeira cena: o aviso espera.
+    final first = progress.firstLessonDate;
+    if (first == null || first.isEmpty) return;
+    _newTrailsCheckedRev = rev;
+    final now = DateTime.now();
+    final since = NewTrails.since(
+      firstOpenAtMs: progress.firstOpenAtMs,
+      firstOpenDate: progress.firstOpenDate,
+      now: now,
+    );
+    _newTrailsPending = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      try {
+        final fresh = NewTrails.pending(
+          trails: trails,
+          now: now,
+          since: since,
+          seen: await NewTrails.loadSeen(),
+          completed: progress.completedMissions,
+        );
+        if (fresh.isEmpty || !mounted || _autoSheetShown) return;
+        final route = ModalRoute.of(context);
+        if (route == null || !route.isCurrent) {
+          _newTrailsCheckedRev = null; // algo por cima: tenta na próxima
+          return;
+        }
+        // Avisadas todas de uma vez: a folha cita as outras.
+        await NewTrails.markSeen(fresh.map((t) => t.slug));
+        if (!mounted) return;
+        _autoSheetShown = true;
+        final sub = context.read<SubscriptionService>();
+        final trail = fresh.first;
+        final open = await showNewTrailSheet(
+          context,
+          trails: fresh,
+          plusChip: !sub.plusFeaturesOpen && PlusAccess.trailIsPlus(trail),
+        );
+        if (!open || !mounted) return;
+        unawaited(ContentCatalogService.instance.ensureTrailBank(trail.slug));
+        await Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder: (_) => TrailMapScreen(slug: trail.slug),
+          ),
+        );
+      } finally {
+        _newTrailsPending = false;
+        // Baú e Fornalha esperaram: nova chance sem aguardar outro build.
+        if (mounted) setState(() {});
+      }
+    });
+  }
+
   void _maybeOfferChest(ProgressService progress) {
     if (_chestOfferPending || !progress.dailyChestAvailable) return;
     if (_fornalhaOfferPending || _autoSheetShown) return;
-    if (_panoramaMovePending || _monthClosePending) return;
+    if (_panoramaMovePending || _monthClosePending || _newTrailsPending) {
+      return;
+    }
     if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
     if (progress.postSceneQuiet) return;
     _chestOfferPending = true;
@@ -779,7 +849,10 @@ class _HomeScreenState extends State<HomeScreen>
     if (!on) return;
     _warmFornalha();
     if (_fornalhaOfferPending || _autoSheetShown) return;
-    if (_chestOfferPending || _panoramaMovePending || _monthClosePending) {
+    if (_chestOfferPending ||
+        _panoramaMovePending ||
+        _monthClosePending ||
+        _newTrailsPending) {
       return;
     }
     final today = FornalhaService.dayKey();
@@ -1198,9 +1271,7 @@ class _HomeScreenState extends State<HomeScreen>
     final weeklyReview =
         reviewScenes > 0 && !seasonReviewPending && !progress.isReviewDoneToday;
     final desafio = corner == null ? null : _desafioTile(context, corner);
-    final dupla = companion == null
-        ? null
-        : _companionTile(context, companion);
+    final dupla = companion == null ? null : _companionTile(context, companion);
     final plan = _planItem(context, progress);
     final tiles = [
       ?_seasonItem(context, progress, trails),
@@ -1561,6 +1632,7 @@ class _HomeScreenState extends State<HomeScreen>
       _maybeTeachGelo(progress);
       _maybeShowPanoramaMove(progress, trails);
       _maybeOfferMonthClose(progress);
+      _maybeAnnounceNewTrails(progress, trails);
       _maybeOfferChest(progress);
     }
 

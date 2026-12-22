@@ -8442,6 +8442,45 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navTrails => 'Explore';
 
   @override
+  String newTrailAlso(int count, String names) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Also new: $names.',
+      one: 'Also new: $names.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String newTrailEyebrow(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count new trails',
+      one: 'New trail',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get newTrailOpen => 'See the trail';
+
+  @override
+  String get newTrailPlusChip => 'Pilgrim+';
+
+  @override
+  String newTrailScenes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count scenes',
+      one: '1 scene',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get nextStepDeepenCta => 'Start';
 
   @override

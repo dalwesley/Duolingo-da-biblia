@@ -13136,6 +13136,36 @@ abstract class AppLocalizations {
   /// **'Explorar'**
   String get navTrails;
 
+  /// No description provided for @newTrailAlso.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Também chegou: {names}.} other{Também chegaram: {names}.}}'**
+  String newTrailAlso(int count, String names);
+
+  /// No description provided for @newTrailEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Trilha nova} other{{count} trilhas novas}}'**
+  String newTrailEyebrow(int count);
+
+  /// No description provided for @newTrailOpen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver a trilha'**
+  String get newTrailOpen;
+
+  /// No description provided for @newTrailPlusChip.
+  ///
+  /// In pt, this message translates to:
+  /// **'Peregrino+'**
+  String get newTrailPlusChip;
+
+  /// No description provided for @newTrailScenes.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 cena} other{{count} cenas}}'**
+  String newTrailScenes(int count);
+
   /// No description provided for @nextStepDeepenCta.
   ///
   /// In pt, this message translates to:

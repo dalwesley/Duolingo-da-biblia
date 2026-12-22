@@ -8465,6 +8465,45 @@ class AppLocalizationsPt extends AppLocalizations {
   String get navTrails => 'Explorar';
 
   @override
+  String newTrailAlso(int count, String names) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Também chegaram: $names.',
+      one: 'Também chegou: $names.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String newTrailEyebrow(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count trilhas novas',
+      one: 'Trilha nova',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get newTrailOpen => 'Ver a trilha';
+
+  @override
+  String get newTrailPlusChip => 'Peregrino+';
+
+  @override
+  String newTrailScenes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cenas',
+      one: '1 cena',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get nextStepDeepenCta => 'Começar';
 
   @override

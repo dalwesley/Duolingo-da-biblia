@@ -224,6 +224,11 @@ class Trail {
   final String? collectionId;
   final List<TrailModule> modules;
 
+  /// Quando a trilha foi ao ar como novidade (`announceAt` no Firestore,
+  /// gravado pelo publish e pelo painel). O app abre a folha "Trilha nova"
+  /// a partir disso, sem depender de versão. Sem data, não é anunciada.
+  final DateTime? announceAt;
+
   const Trail({
     required this.slug,
     required this.title,
@@ -237,6 +242,7 @@ class Trail {
     this.categoryId = 'pentateuco',
     this.collectionId,
     required this.modules,
+    this.announceAt,
   });
 
   List<String> get missionSlugs =>
@@ -290,6 +296,14 @@ class Trail {
             trailSlug: slug,
           ),
       ],
+      announceAt: parseAnnounceAt(json['announceAt']),
     );
   }
+
+  /// `announceAt` vem como texto ISO (publish, painel, cache) ou ms.
+  static DateTime? parseAnnounceAt(Object? raw) => switch (raw) {
+    final String s when s.trim().isNotEmpty => DateTime.tryParse(s.trim()),
+    final int ms when ms > 0 => DateTime.fromMillisecondsSinceEpoch(ms),
+    _ => null,
+  };
 }

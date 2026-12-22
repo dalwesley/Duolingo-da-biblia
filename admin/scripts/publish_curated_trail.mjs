@@ -7,7 +7,11 @@
  *     copia dela `hookRef` e `hookVerse`;
  *   - inglês e espanhol nos overlays do app (trails_{en,es}.json), que só
  *     chegam ao usuário na próxima versão do app;
- *   - sobe `content_meta/catalog.version` para os apps buscarem o catálogo.
+ *   - sobe `content_meta/catalog.version` para os apps buscarem o catálogo;
+ *   - grava `announceAt` (ISO) na primeira publicação: o app abre a folha
+ *     "Trilha nova" para quem já estava no app, sem versão nova. Republicar
+ *     com --force mantém a data; --announce anuncia de novo (agora) e
+ *     --no-announce publica sem anunciar.
  *
  * Uma cena pode ter banco próprio em vez de origem (`own: { type, hookRef }`,
  * ex.: a Travessia): usa admin/v3/<slug>/questions_v3.json, section = slug da
@@ -22,6 +26,7 @@
  *   node scripts/publish_curated_trail.mjs curated/culpa-e-perdao.json           # só mostra
  *   node scripts/publish_curated_trail.mjs curated/culpa-e-perdao.json --apply   # grava
  *   ... --apply --force   # sobrescreve content_trails/<slug> se já existir
+ *   ... --apply --no-announce   # trilha nova sem a folha "Trilha nova"
  */
 import { createRequire } from 'module';
 import { existsSync, readFileSync, writeFileSync } from 'fs';
@@ -35,6 +40,8 @@ const admin = join(__dirname, '..');
 const app = join(admin, '..', 'trilha_app');
 const APPLY = process.argv.includes('--apply');
 const FORCE = process.argv.includes('--force');
+const ANNOUNCE = process.argv.includes('--announce');
+const NO_ANNOUNCE = process.argv.includes('--no-announce');
 const specPath = process.argv.slice(2).find((a) => !a.startsWith('--'));
 if (!specPath) {
   console.error('Uso: node scripts/publish_curated_trail.mjs curated/<slug>.json [--apply] [--force]');
@@ -197,11 +204,23 @@ async function main() {
   }
   const { db, Firestore } = await firestore();
   const ref = db.collection('content_trails').doc(spec.slug);
-  if ((await ref.get()).exists && !FORCE) {
+  const prev = await ref.get();
+  if (prev.exists && !FORCE) {
     throw new Error(`content_trails/${spec.slug} já existe (use --force para sobrescrever)`);
   }
-  await ref.set({ ...pt, updatedAt: Firestore.FieldValue.serverTimestamp() });
-  console.log(`✓ content_trails/${spec.slug}`);
+  // Primeira publicação anuncia; republicar mantém a data que já havia.
+  const kept = prev.exists ? prev.get('announceAt') : undefined;
+  const announceAt = NO_ANNOUNCE
+    ? undefined
+    : ANNOUNCE || !prev.exists
+      ? new Date().toISOString()
+      : kept;
+  await ref.set({
+    ...pt,
+    ...(announceAt ? { announceAt } : {}),
+    updatedAt: Firestore.FieldValue.serverTimestamp(),
+  });
+  console.log(`✓ content_trails/${spec.slug}${announceAt ? ` (announceAt ${announceAt})` : ''}`);
   const version = Date.now();
   await db.collection('content_meta').doc('catalog').set(
     { version, seededAt: Firestore.FieldValue.serverTimestamp(), source: 'publish_curated_trail.mjs' },

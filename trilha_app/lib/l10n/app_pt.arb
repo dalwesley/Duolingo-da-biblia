@@ -5970,6 +5970,35 @@
   },
   "navTogether": "Juntos",
   "navTrails": "Explorar",
+  "newTrailAlso": "{count, plural, =1{Também chegou: {names}.} other{Também chegaram: {names}.}}",
+  "@newTrailAlso": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "newTrailEyebrow": "{count, plural, =1{Trilha nova} other{{count} trilhas novas}}",
+  "@newTrailEyebrow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "newTrailOpen": "Ver a trilha",
+  "newTrailPlusChip": "Peregrino+",
+  "newTrailScenes": "{count, plural, =1{1 cena} other{{count} cenas}}",
+  "@newTrailScenes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "nextStepDeepenCta": "Começar",
   "nextStepDeepenLineCaminhada": "Você foi firme: {percent}% de primeira. Agora as mesmas cenas perguntam por quê.",
   "@nextStepDeepenLineCaminhada": {

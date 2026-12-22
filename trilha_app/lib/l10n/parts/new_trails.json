@@ -1,0 +1,37 @@
+{
+  "newTrailEyebrow": {
+    "pt": "{count, plural, =1{Trilha nova} other{{count} trilhas novas}}",
+    "en": "{count, plural, =1{New trail} other{{count} new trails}}",
+    "es": "{count, plural, =1{Ruta nueva} other{{count} rutas nuevas}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "newTrailScenes": {
+    "pt": "{count, plural, =1{1 cena} other{{count} cenas}}",
+    "en": "{count, plural, =1{1 scene} other{{count} scenes}}",
+    "es": "{count, plural, =1{1 escena} other{{count} escenas}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "newTrailPlusChip": {
+    "pt": "Peregrino+",
+    "en": "Pilgrim+",
+    "es": "Peregrino+"
+  },
+  "newTrailAlso": {
+    "pt": "{count, plural, =1{Também chegou: {names}.} other{Também chegaram: {names}.}}",
+    "en": "{count, plural, =1{Also new: {names}.} other{Also new: {names}.}}",
+    "es": "{count, plural, =1{También llegó: {names}.} other{También llegaron: {names}.}}",
+    "placeholders": {
+      "count": "int",
+      "names": "String"
+    }
+  },
+  "newTrailOpen": {
+    "pt": "Ver a trilha",
+    "en": "See the trail",
+    "es": "Ver la ruta"
+  }
+}

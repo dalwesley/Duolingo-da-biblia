@@ -829,6 +829,11 @@ export async function renderTrailEditor(root, route, navigate) {
 
   async function save() {
     readForm();
+    // Rascunho que vai ao ar: o app abre a folha "Trilha nova" (uma vez,
+    // pela data; sem versão nova do app). Republicar não anuncia de novo.
+    if (!draft.comingSoon && trail.comingSoon && !draft.announceAt) {
+      draft.announceAt = new Date().toISOString();
+    }
     showMore = root.querySelector('details.simple-more:last-of-type')?.open ?? false;
     if (draft.modules?.[0]) {
       draft.modules[0].title = draft.modules[0].title || draft.title || 'Jornada';

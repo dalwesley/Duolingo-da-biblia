@@ -24,7 +24,8 @@ class ContentCatalogService {
   /// Formato do cache em disco. Suba quando o cache passar a guardar campos
   /// novos: aparelho com formato antigo baixa o catálogo de novo, mesmo sem
   /// versão nova no servidor. 2 = cenas com frase "Hoje" e entrada.
-  static const _cacheFormat = 2;
+  /// 3 = trilha com `announceAt` (folha "Trilha nova").
+  static const _cacheFormat = 3;
   static const _prefsFormatKey = 'content_catalog_cache_format';
   static const _fileTrails = 'content_trails.json';
   static const _fileBank = 'content_bank.json';
@@ -563,6 +564,8 @@ class ContentCatalogService {
           data['slug'] ??= d.id;
           data['realm'] ??= data['realmId'];
           data['category'] ??= data['categoryId'];
+          // Timestamp (escrito à mão no console) vira texto ISO.
+          data['announceAt'] = _jsonSafe(data['announceAt']);
           return Trail.fromJson(data);
         }).toList()..sort((a, b) => a.order.compareTo(b.order));
         _trails = list;
@@ -694,6 +697,8 @@ class ContentCatalogService {
                   'realm': t.realmId,
                   'category': t.categoryId,
                   if (t.collectionId != null) 'collection': t.collectionId,
+                  if (t.announceAt != null)
+                    'announceAt': t.announceAt!.toUtc().toIso8601String(),
                   'modules': t.modules
                       .map(
                         (m) => {
