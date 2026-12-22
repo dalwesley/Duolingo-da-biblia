@@ -72,6 +72,12 @@ function previousMonthStart(day) {
 /** O registro do servidor esquece cenas mais velhas que isto. */
 const KEEP_DAYS = 100;
 
+/** Tamanho máximo de uma chave do `sceneLog` ("slug@modo", "review:…"). */
+const MAX_LOG_KEY = 120;
+
+/** Recusadas guardadas por gravação (o resto fica de fora, sem pagar). */
+const MAX_REJECTED_PER_SAVE = 50;
+
 /** Perguntas por cena: cena tem 5 ou 6, Travessia 8; acima disso é lixo. */
 const MAX_TOTAL = 10;
 
@@ -107,7 +113,12 @@ function isSeasonDaySlug(slug) {
   const n = Number(m[2]);
   const walk = has(SEASON_WALKS, m[1]) ? SEASON_WALKS[m[1]] : null;
   if (walk) return n >= 1 && n <= (walk.days || 0);
-  return /^advento-\d{4}$/.test(m[1]) && n >= 1 && n <= MAX_ADVENT_DAYS;
+  if (!/^advento-\d{4}$/.test(m[1]) || n < 1 || n > MAX_ADVENT_DAYS) return false;
+  // Só o Advento deste ano ou do anterior: qualquer ano (1999, 9999) virava
+  // fonte sem fim de cenas "novas".
+  const year = Number(m[1].slice(-4));
+  const now = new Date(Date.now() - 3 * 3600 * 1000).getUTCFullYear();
+  return year >= now - 1 && year <= now;
 }
 
 /** Slugs de cena que já têm entrada no registro (qualquer modo). */
@@ -160,6 +171,55 @@ function legacyCompleted(record, completedOn, month) {
     if ((perDay[day] || 0) >= LEGACY_DAY_CAP) continue;
     perDay[day] = (perDay[day] || 0) + 1;
     out.push([slug, day]);
+  }
+  return out;
+}
+
+/**
+ * Registro do mapa antigo (`missionCompletedOn`, que o dono grava como
+ * quiser): o servidor guarda quando viu cada cena com cada dia, em
+ * `users/{uid}/server/sceneSteps.legacy` = { slug: { d, at, late? } }. Cena
+ * que chega mais de [LATE_DAYS] dias depois do dia marcado fica `late` e não
+ * conta (sem isso, o mês inteiro dava para marcar no último dia). Só cena do
+ * catálogo e dia do mês vivo entram; o resto não ocupa o doc.
+ */
+function acceptLegacy(legacy, before, after, nowMs) {
+  const today = brDay(nowMs);
+  const minDay = previousMonthStart(today);
+  const maxDay = addDays(today, DAYS_AHEAD);
+  const next = { ...(legacy && typeof legacy === 'object' ? legacy : {}) };
+  const b = before && typeof before === 'object' ? before : {};
+  const a = after && typeof after === 'object' ? after : {};
+  for (const slug of new Set([...Object.keys(b), ...Object.keys(a)])) {
+    if (b[slug] === a[slug]) continue;
+    const d = a[slug];
+    if (!isDay(d) || d < minDay || d > maxDay) continue;
+    if (!SLUG_RE.test(slug) || !catalogKnows(slug)) continue;
+    if (has(next, slug) && next[slug]?.d === d) continue;
+    const entry = { d, at: nowMs };
+    if (d < addDays(today, -LATE_DAYS)) entry.late = true;
+    next[slug] = entry;
+  }
+  for (const [slug, e] of Object.entries(next)) {
+    if (!e || !isDay(e.d) || e.d < minDay) delete next[slug];
+  }
+  return next;
+}
+
+/**
+ * Mapa antigo que vale: só cenas que o servidor viu a tempo
+ * ([acceptLegacy]) e que o app ainda marca com o mesmo dia. Doc do servidor
+ * sem `legacy` (antes da semente, scripts/seed_legacy_log.mjs): o mapa do
+ * app, como antes.
+ */
+function trustedCompletedOn(serverDoc, completedOn) {
+  const raw = completedOn && typeof completedOn === 'object' ? completedOn : {};
+  const legacy = serverDoc && typeof serverDoc === 'object' ? serverDoc.legacy : null;
+  if (!legacy || typeof legacy !== 'object') return raw;
+  const out = {};
+  for (const [slug, e] of Object.entries(legacy)) {
+    if (!e || e.late || !isDay(e.d) || !has(raw, slug) || raw[slug] !== e.d) continue;
+    out[slug] = e.d;
   }
   return out;
 }
@@ -378,11 +438,16 @@ function acceptLog(record, log, { nowMs, index }) {
   const next = { ...(record || {}) };
   const months = new Set();
   if (log && typeof log === 'object') {
+    let rejected = 0;
     for (const key of Object.keys(log).sort()) {
       if (key in next || isFornalhaKey(key)) continue;
+      // Chave absurda nem entra: o registro (doc de 1 MiB) não pode ser
+      // inchado por um mapa de lixo até a transação falhar.
+      if (key.length > MAX_LOG_KEY) continue;
       const judged = isReviewKey(key)
         ? judgeReview(log[key], { today, nowMs })
         : judgeEntry(key, log[key], { today, index, nowMs });
+      if (judged.x && ++rejected > MAX_REJECTED_PER_SAVE) continue;
       next[key] = judged;
       if (liveMonth(judged.d.slice(0, 7), nowMs)) months.add(judged.d.slice(0, 7));
     }
@@ -683,15 +748,22 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
   return db.runTransaction(async (tx) => {
     const snap = await tx.get(recordRef);
     let record = snap.exists ? snap.data().scenes || {} : {};
+    const legacy = acceptLegacy(
+      snap.exists ? snap.data().legacy : null,
+      before?.missionCompletedOn,
+      after?.missionCompletedOn,
+      nowMs,
+    );
     const months = new Set(sceneMonths);
     if (hasNewLog) {
       const res = acceptLog(record, after.sceneLog, { nowMs, index });
       record = res.record;
       for (const m of res.months) months.add(m);
-      tx.set(recordRef, { scenes: record, updatedAt: FieldValue.serverTimestamp() });
     }
+    tx.set(recordRef, { scenes: record, legacy, updatedAt: FieldValue.serverTimestamp() });
+    const completedOn = trustedCompletedOn({ legacy }, after?.missionCompletedOn);
     for (const month of months) {
-      writeMonthRow(tx, db, uid, month, record, after?.missionCompletedOn, FieldValue, { off });
+      writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue, { off });
     }
     return { months: [...months].sort() };
   });
@@ -736,6 +808,9 @@ module.exports = {
   sceneDayList,
   legacyCompleted,
   LEGACY_DAY_CAP,
+  acceptLegacy,
+  trustedCompletedOn,
+  isSeasonDaySlug,
   stepsFromTrails,
   loadIndex,
   resetIndexCache,

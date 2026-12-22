@@ -40,6 +40,7 @@ const SUNDAY_QUESTIONS = 7;
 
 /** Multiplicador máximo da semana e passos da pergunta de fogo por 1×. */
 const MAX_HEAT = 7;
+const crypto = require('crypto');
 const STEPS_RULES = require('./steps_rules.json');
 const HEAT_BONUS = STEPS_RULES.fornalha.fireStepsPerX;
 
@@ -415,11 +416,19 @@ async function buildDay(db, day, key) {
       .get(),
     db.doc(`content_mission_studies/${section}`).get(),
   ]);
+  // Id opaco por dia: o id do banco abria `content_bank_questions/{id}`
+  // (leitura pública, com o gabarito) e tirava a graça de esconder a chave.
+  // O id de origem fica só no gabarito (`key/answers.sources`).
+  const sources = {};
   const questions = pickQuestions(
     qs.docs.map((d) => ({ id: d.id, ...d.data() })),
     day,
     plan,
-  ).map((q) => slimQuestion({ ...q }));
+  ).map((q) => {
+    const id = opaqueId();
+    sources[id] = q.id;
+    return slimQuestion({ ...q, id });
+  });
   if (questions.length < need) return null;
   const s = study.exists ? study.data() : {};
   const passages = Array.isArray(s.passages) && s.passages.length
@@ -436,8 +445,14 @@ async function buildDay(db, day, key) {
     passageRef: s.passageRef || passages[0]?.ref || '',
     passages,
     questions,
+    sources,
     sunday: weekdayOf(day) === 6,
   };
+}
+
+/** Id de pergunta sem relação com o banco ("fq-" + 12 hex aleatórios). */
+function opaqueId() {
+  return `fq-${crypto.randomBytes(6).toString('hex')}`;
 }
 
 /** Meia-noite de Brasília do [day]: a partir daí o app lê o doc. */
@@ -514,12 +529,14 @@ async function ensureDays(db, FieldValue, nowMs, logger) {
       continue;
     }
     // Gabarito primeiro: o doc público nunca existe sem ele.
+    const { sources, ...pub } = doc;
     await keyRefOf(db, day).set({
       questions: keyOf(doc.questions),
+      sources: sources || {},
       createdAt: FieldValue.serverTimestamp(),
     });
     await ref.set({
-      ...doc,
+      ...pub,
       questions: PUBLIC_KEY ? doc.questions : doc.questions.map(publicQuestion),
       keyPublic: PUBLIC_KEY,
       players: 0,
@@ -553,6 +570,7 @@ async function moveKey(db, FieldValue, ref, data, publicKey = PUBLIC_KEY) {
   if (!keySnap.exists || changed) {
     await keyRef.set({
       questions: { ...stored, ...fresh },
+      ...(keySnap.exists && keySnap.data().sources ? { sources: keySnap.data().sources } : {}),
       createdAt: keySnap.exists ? keySnap.data().createdAt || null : FieldValue.serverTimestamp(),
       updatedAt: FieldValue.serverTimestamp(),
     });
@@ -690,14 +708,23 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
       ...(recordSnap.exists ? recordSnap.data().scenes || {} : {}),
       [`${caravan.FORNALHA_PREFIX}${day}`]: { d: day, s: steps, at: nowMs },
     };
-    tx.set(recordRef, { scenes: record, updatedAt: FieldValue.serverTimestamp() });
+    // `legacy` (mapa antigo visto pelo servidor) segue junto: set sem merge.
+    const legacy = recordSnap.exists ? recordSnap.data().legacy : undefined;
+    tx.set(recordRef, {
+      scenes: record,
+      ...(legacy ? { legacy } : {}),
+      updatedAt: FieldValue.serverTimestamp(),
+    });
     caravan.writeMonthRow(
       tx,
       db,
       uid,
       day.slice(0, 7),
       record,
-      privateSnap.exists ? privateSnap.data().missionCompletedOn : null,
+      caravan.trustedCompletedOn(
+        { legacy },
+        privateSnap.exists ? privateSnap.data().missionCompletedOn : null,
+      ),
       FieldValue,
       { off },
     );

@@ -417,3 +417,40 @@ test('conta apagada: espelho não recria o perfil e a marca some', async () => {
   assert.equal(await F.mirrorPlus(db, rc, 'z', log), false);
   assert.equal(db.store.get('plusState/z').plusRecheck, true);
 });
+
+// ---- Teste grátis do titular e ids que não são uid ----
+
+test('titular no teste: membros ficam com plusInTrial; conversão tira', async () => {
+  const db = fakeDb({ 'users/dono': { name: 'Ana' }, 'users/m1': { name: 'Bia' } });
+  const promo = { active: true, productId: 'rc_promo_peregrino_plus_custom', expiresAt: null, inTrial: false, willRenew: false };
+  const rc = fakeRc({ m1: promo });
+  assert.equal(F.familyActionFromEvent(purchase({ period_type: 'TRIAL' })).inTrial, true);
+  assert.equal(F.familyActionFromEvent(purchase()).inTrial, false);
+  await F.applyFamilyEvent(db, rc, purchase({ period_type: 'TRIAL' }), log);
+  assert.equal(db.store.get('families/dono').inTrial, true);
+  const code = db.store.get('families/dono').inviteCode;
+  await F.handle({ db, rc, logger: log }, 'm1', { action: 'join', code });
+  assert.equal(db.store.get('plusState/m1').plusInTrial, true);
+  assert.equal(db.store.get('users/m1').plusActive, true);
+
+  // Teste virou pagamento: a renovação regrava o membro sem o teste.
+  await F.applyFamilyEvent(db, rc, purchase({ type: 'RENEWAL', is_trial_conversion: true, period_type: 'NORMAL' }), log);
+  assert.equal(db.store.get('families/dono').inTrial, false);
+  assert.equal(db.store.get('plusState/m1').plusInTrial, false);
+});
+
+test('Plus próprio do membro (não promocional) segue o period_type dele, não o da família', async () => {
+  const db = fakeDb({
+    'families/dono': { ownerUid: 'dono', active: true, inTrial: true, members: { m1: {} }, memberIds: ['m1'] },
+  });
+  const rc = fakeRc({ m1: { active: true, productId: 'plus_annual', inTrial: false, willRenew: true, expiresAt: null } });
+  await F.mirrorPlus(db, rc, 'm1', log);
+  assert.equal(db.store.get('plusState/m1').plusInTrial, false);
+});
+
+test('app_user_id que não é uid ("a/b", vazio, longo) não mexe em família', () => {
+  for (const bad of ['a/b', 'users/x/y', ' ', 'x'.repeat(129), 'ab$c']) {
+    assert.equal(F.familyActionFromEvent(purchase({ app_user_id: bad })), null, bad);
+  }
+  assert.equal(F.familyActionFromEvent(purchase({ app_user_id: 'AbC_09-z' })).uid, 'AbC_09-z');
+});

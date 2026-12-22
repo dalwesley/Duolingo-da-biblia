@@ -16,6 +16,32 @@
  */
 
 const { FieldValue } = require('firebase-admin/firestore');
+const fnLogger = require('firebase-functions/logger');
+
+/**
+ * `app_user_id` vira caminho do Firestore (`users/{uid}`): o app faz
+ * `Purchases.logIn` com o uid do Firebase (28 letras e números), mas o id
+ * vem do aparelho e pode ser qualquer texto ("a/b/c" apontava para outro
+ * doc; "a/b" derrubava o webhook com 500 e o RevenueCat reenviava sem fim).
+ * Só letras, números, _ e -, até 128. Anônimo do RevenueCat
+ * ("$RCAnonymousID:...") não passa (o $). Devolve o uid limpo ou ''.
+ */
+const UID_RE = /^[A-Za-z0-9_-]{1,128}$/;
+function validUid(v) {
+  const s = String(v ?? '').trim();
+  return UID_RE.test(s) ? s : '';
+}
+
+/** Id do evento que não serve como uid (nem anônimo): vale um aviso no log. */
+function badAppUserId(event) {
+  if (!event || typeof event !== 'object') return null;
+  const ids = [event.app_user_id, ...(Array.isArray(event.transferred_to) ? event.transferred_to : [])];
+  for (const raw of ids) {
+    const s = String(raw ?? '').trim();
+    if (s && !s.startsWith('$RCAnonymousID') && !validUid(s)) return s.slice(0, 80);
+  }
+  return null;
+}
 
 const ENTITLEMENT_ID = 'peregrino_plus';
 const SUPPORT_PREFIX = 'apoio';
@@ -65,11 +91,11 @@ function plusStateFromEvent(event, { allowSandbox = false } = {}) {
   }
   const type = String(event.type || '');
   // TRANSFER: quem recebe é o destino — a origem pode ser anônima.
-  let uid = String(event.app_user_id || '').trim();
+  let uid = validUid(event.app_user_id);
   if (type === 'TRANSFER' && Array.isArray(event.transferred_to)) {
-    uid = String(event.transferred_to[0] || '').trim();
+    uid = validUid(event.transferred_to[0]);
   }
-  if (!uid || uid.startsWith('$RCAnonymousID')) return null;
+  if (!uid) return null;
   // Sem a lista de entitlements não dá para saber se o evento é do Plus:
   // ausência não liga nada (antes contava como Plus).
   const entitlements = Array.isArray(event.entitlement_ids)
@@ -122,9 +148,7 @@ function plusStateFromEvent(event, { allowSandbox = false } = {}) {
   // Sem nada a ligar no destino, `fields` é null e só a origem é gravada.
   if (type === 'TRANSFER') {
     const from = Array.isArray(event.transferred_from)
-      ? event.transferred_from
-          .map((u) => String(u || '').trim())
-          .filter((u) => u && !u.startsWith('$RCAnonymousID') && u !== uid)
+      ? event.transferred_from.map(validUid).filter((u) => u && u !== uid)
       : [];
     let fields = null;
     if (product.startsWith(SUPPORT_PREFIX)) {
@@ -250,16 +274,14 @@ function pioneerSlotFromEvent(event) {
   if ((type === 'INITIAL_PURCHASE' || type === 'PRODUCT_CHANGE') && inTrial) {
     return null;
   }
-  let uid = String(event.app_user_id || '').trim();
+  let uid = validUid(event.app_user_id);
   if (type === 'TRANSFER' && Array.isArray(event.transferred_to)) {
-    uid = String(event.transferred_to[0] || '').trim();
+    uid = validUid(event.transferred_to[0]);
   }
-  if (!uid || uid.startsWith('$RCAnonymousID')) return null;
+  if (!uid) return null;
   const from =
     type === 'TRANSFER' && Array.isArray(event.transferred_from)
-      ? event.transferred_from
-          .map((u) => String(u || '').trim())
-          .filter((u) => u && !u.startsWith('$RCAnonymousID') && u !== uid)
+      ? event.transferred_from.map(validUid).filter((u) => u && u !== uid)
       : [];
   return type === 'TRANSFER' && inTrial
     ? { uid, from, inheritOnly: true }
@@ -464,8 +486,7 @@ async function withTransferLookup(state, event, rc) {
     !state ||
     state.fields ||
     String((event && event.type) || '') !== 'TRANSFER' ||
-    !state.uid ||
-    state.uid.startsWith('$RCAnonymousID')
+    !validUid(state.uid)
   ) {
     return state;
   }
@@ -534,7 +555,16 @@ async function withAccountLookup(state, event, rc) {
  * Aplica um evento já conferido. Devolve null se o evento não muda nada;
  * senão o resumo para o log.
  */
-async function applyEvent(db, event, { rc = null, allowSandbox = false } = {}) {
+async function applyEvent(db, event, { rc = null, allowSandbox = false, logger = fnLogger } = {}) {
+  // Id que não é uid: nada é gravado e o webhook responde 200 (ignorado),
+  // sem reenvio. Só o aviso no log.
+  const bad = badAppUserId(event);
+  if (bad) {
+    logger?.warn?.('revenuecat: app_user_id inválido, evento ignorado', {
+      type: event && event.type,
+      appUserId: bad,
+    });
+  }
   let state = plusStateFromEvent(event, { allowSandbox });
   const slot = pioneerSlotFromEvent(event);
   state = await withTransferLookup(state, event, rc);
@@ -577,6 +607,8 @@ module.exports = {
   PIONEER_PRODUCT_ID,
   PIONEER_CAP,
   isPioneerProduct,
+  validUid,
+  badAppUserId,
   PLUS_STATE,
   PRIVATE_PLUS_FIELDS,
   splitPlus,

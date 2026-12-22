@@ -47,7 +47,15 @@ function fakeDb(seed = {}) {
       },
     }),
   });
-  return { docs, doc: ref, collection: col };
+  return {
+    docs,
+    doc: ref,
+    collection: col,
+    batch: () => {
+      const ops = [];
+      return { delete: (r) => ops.push(r), commit: async () => ops.forEach((r) => docs.delete(r.path)) };
+    },
+  };
 }
 
 test('fornalhaRefs: result and answers of every day', async () => {
@@ -129,4 +137,31 @@ test('scrubMonthCloses takes the person out of podium, titles and pairs ({member
   assert.deepEqual(d.titles.constante.winners, [{ uid: null, name: null }]);
   assert.deepEqual(d.titles.companheiro.pairs, [{ members: [{ uid: null, name: null }, { uid: 'u2', name: 'Bia' }] }]);
   assert.equal(JSON.stringify(d).includes('Ana'), false);
+});
+
+test('forgetSeasonWalks: proof, reward, roster and day scenes gone; out of groups and partner pairs', async () => {
+  const C = 'seasonWalks/advento-2026';
+  const db = fakeDb({
+    [`${C}/proof/u1`]: { days: { 1: 1 }, completedAtMs: 1 },
+    [`${C}/rewards/u1`]: { tier: 'pair', grantedMonths: 2 },
+    [`${C}/roster/u1`]: { pairs: ['p'], groups: ['G'] },
+    [`${C}/roster/p`]: { pairs: ['u1'], groups: [] },
+    [`${C}/roster/q`]: { pairs: ['z'], groups: ['G'] },
+    [`${C}/scenes/u1_1`]: { uid: 'u1', day: 1, state: 'done' },
+    [`${C}/scenes/u1_26`]: { uid: 'u1', day: 26, state: 'start' },
+    [`${C}/scenes/q_1`]: { uid: 'q', day: 1, state: 'done' },
+    [`${C}/groups/G`]: { members: ['u1', 'q', 'r'], size: 3 },
+    [`${C}/groups/H`]: { members: ['q', 'r', 's'], size: 3 },
+    [`${C}/proof/q`]: { completedAtMs: 1 },
+  });
+  assert.equal(await A.forgetSeasonWalks(db, 'u1'), 1);
+  for (const p of ['proof/u1', 'rewards/u1', 'roster/u1', 'scenes/u1_1', 'scenes/u1_26']) {
+    assert.equal(db.docs.has(`${C}/${p}`), false, p);
+  }
+  assert.deepEqual(db.docs.get(`${C}/groups/G`), { members: ['q', 'r'], size: 2 });
+  assert.deepEqual(db.docs.get(`${C}/groups/H`).members, ['q', 'r', 's']);
+  assert.deepEqual(db.docs.get(`${C}/roster/p`).pairs, []);
+  assert.deepEqual(db.docs.get(`${C}/roster/q`).pairs, ['z']);
+  assert.equal(db.docs.has(`${C}/scenes/q_1`), true);
+  assert.equal(db.docs.has(`${C}/proof/q`), true);
 });

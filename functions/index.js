@@ -626,6 +626,61 @@ function phoneDigits(value) {
 }
 
 /**
+ * Tetos do formulário do site, além dos 5 por e-mail por dia: no total
+ * (por hora e por dia, contra robô que troca de e-mail) e por IP.
+ */
+const SITE_FORM_LIMITS = { globalHour: 60, globalDay: 300, ipHour: 5, ipDay: 15 };
+
+/**
+ * IP de quem enviou. Pelo Hosting (/api/form) vem em `fastly-client-ip`;
+ * direto na função, o primeiro do `x-forwarded-for`. Dá para forjar
+ * chamando a função direto: o teto por IP é o melhor possível, o total
+ * é a trava de verdade.
+ */
+function siteFormIp(req) {
+  const fastly = clip(req.get('fastly-client-ip') || '', 64);
+  if (fastly) return fastly;
+  const first = String(req.get('x-forwarded-for') || '').split(',')[0];
+  return clip(first, 64) || clip(String(req.ip || ''), 64);
+}
+
+/** IP com hash e o dia (nenhum IP cru fica guardado; dias não se ligam). */
+function siteFormIpKey(ip, day) {
+  return require('crypto').createHash('sha256').update(`stway-site-form|${day}|${ip}`).digest('hex').slice(0, 32);
+}
+
+/**
+ * Conta o envio nos tetos, em transação. Devolve null (passa), 'global'
+ * ou 'ip'. Contadores em `siteFormRate/{id}` (sem regra = só o servidor),
+ * com `expireAt` para a política de TTL do Firestore limpar.
+ */
+async function siteFormGate(db, ip, nowMs = Date.now()) {
+  const iso = new Date(nowMs).toISOString();
+  const hour = iso.slice(0, 13).replace(/[-T]/g, '');
+  const day = iso.slice(0, 10).replace(/-/g, '');
+  const refs = { gh: db.doc(`siteFormRate/g_h_${hour}`), gd: db.doc(`siteFormRate/g_d_${day}`) };
+  if (ip) {
+    const key = siteFormIpKey(ip, day);
+    refs.ih = db.doc(`siteFormRate/ip_h_${hour}_${key}`);
+    refs.id = db.doc(`siteFormRate/ip_d_${day}_${key}`);
+  }
+  const L = SITE_FORM_LIMITS;
+  return db.runTransaction(async (tx) => {
+    const keys = Object.keys(refs);
+    const snaps = await Promise.all(keys.map((k) => tx.get(refs[k])));
+    const n = {};
+    keys.forEach((k, i) => {
+      n[k] = snaps[i].exists ? Number(snaps[i].get('count')) || 0 : 0;
+    });
+    if (n.gh >= L.globalHour || n.gd >= L.globalDay) return 'global';
+    if (refs.ih && (n.ih >= L.ipHour || n.id >= L.ipDay)) return 'ip';
+    const expireAt = new Date(nowMs + 2 * 24 * 3600 * 1000);
+    for (const k of keys) tx.set(refs[k], { count: n[k] + 1, expireAt });
+    return null;
+  });
+}
+
+/**
  * Formulários do site público (lista de espera iOS / tester e fale conosco).
  * Grava em site_inbox. O console do Firestore lê; o cliente não.
  */
@@ -633,14 +688,16 @@ exports.submitSiteForm = functions
   .region('us-central1')
   .https.onRequest(async (req, res) => {
     res.set('Cache-Control', 'no-store');
-    const origin = req.get('origin');
-    if (origin && !SITE_ORIGINS.has(origin)) {
-      res.status(403).json({ ok: false, error: 'Origem não permitida.' });
+    if (req.method !== 'POST') {
+      res.status(405).json({ ok: false, error: 'Use POST.' });
       return;
     }
 
-    if (req.method !== 'POST') {
-      res.status(405).json({ ok: false, error: 'Use POST.' });
+    // O navegador sempre manda Origin no POST (mesmo do próprio site, via
+    // /api/form): sem ela é script, não o formulário.
+    const origin = req.get('origin');
+    if (!origin || !SITE_ORIGINS.has(origin)) {
+      res.status(403).json({ ok: false, error: 'Origem não permitida.' });
       return;
     }
 
@@ -692,6 +749,23 @@ exports.submitSiteForm = functions
 
     const db = getFirestore();
     try {
+      let gate;
+      try {
+        gate = await siteFormGate(db, siteFormIp(req));
+      } catch (e) {
+        // Contador disputado demais (enxurrada): espera, não grava.
+        logger.warn('formulário do site: contador ocupado', { error: e.message });
+        gate = 'busy';
+      }
+      if (gate) {
+        if (gate !== 'busy') logger.warn('formulário do site: teto', { gate });
+        res.status(429).json({
+          ok: false,
+          error: 'Muitas mensagens agora. Tente de novo mais tarde.',
+        });
+        return;
+      }
+
       const prior = await db.collection('site_inbox').where('email', '==', email).limit(10).get();
       const dayAgo = Date.now() - 24 * 60 * 60 * 1000;
       const recent = prior.docs.filter((doc) => {
@@ -1115,7 +1189,10 @@ exports.onAdventSceneDone = functions
         logger,
       );
       if (!out.accepted) {
-        logger.info('advento: cena recusada', { uid, day: after.day, reason: out.reason });
+        // `pending`: sem cena no registro ainda; a varredura confere depois.
+        logger.info(out.pending ? 'advento: cena aguardando registro' : 'advento: cena recusada', {
+          uid, day: after.day, reason: out.reason,
+        });
         return;
       }
       if (out.completed) {
@@ -1291,10 +1368,16 @@ exports.onProgressScenes = functions.firestore
     const after = change.after.data();
     const db = getFirestore();
     const uid = context.params.uid;
-    const { months } = await caravan.syncProgress(db, uid, before, after, FieldValue);
-    // Placares ao vivo dos prêmios (caravan_boards.js): Companhia e Leitura.
+    // Cada parte no seu try: uma falha (registro de cenas grande demais,
+    // disputa com a Fornalha) não pode deixar a leitura sem registro, que o
+    // fechamento usa no Guardião.
+    let months = [];
     try {
-      await caravanBoards.syncPairs(db, uid, months, FieldValue);
+      ({ months } = await caravan.syncProgress(db, uid, before, after, FieldValue));
+    } catch (err) {
+      logger.error('registro de cenas da Caravana falhou', { uid, err });
+    }
+    try {
       await caravanBoards.syncReading(
         db,
         uid,
@@ -1303,7 +1386,13 @@ exports.onProgressScenes = functions.firestore
         FieldValue,
       );
     } catch (err) {
-      logger.error('placar da Caravana (dupla/leitura) falhou', { uid, err });
+      logger.error('placar da Caravana (leitura) falhou', { uid, err });
+    }
+    // Placares ao vivo dos prêmios (caravan_boards.js): Companhia.
+    try {
+      await caravanBoards.syncPairs(db, uid, months, FieldValue);
+    } catch (err) {
+      logger.error('placar da Caravana (dupla) falhou', { uid, err });
     }
     // Desafio só conta com a cena no registro: a cena pode subir depois do
     // `DoneAt` do desafio.

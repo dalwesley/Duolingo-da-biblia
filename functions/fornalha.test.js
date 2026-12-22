@@ -230,6 +230,14 @@ test('ensureDays writes today and tomorrow once, then submit grades once', async
   assert.equal(day.sunday, false);
   assert.equal(day.passageRef, 'Amós 1:3–8');
   assert.equal(day.questions[0].learningObjective, undefined);
+  // Id opaco: não abre o doc do banco (público, com o gabarito).
+  for (const q of day.questions) {
+    assert.match(q.id, /^fq-[0-9a-f]{12}$/);
+    assert.equal(db.docs.has(`content_bank_questions/${q.id}`), false);
+  }
+  const key = db.docs.get('fornalha/2026-12-02/key/answers');
+  assert.equal(Object.keys(key.sources).length, 3);
+  assert.equal(day.sources, undefined);
   assert.deepEqual(await F.ensureDays(db, db.FieldValue, NOW), []);
 
   const answers = {};

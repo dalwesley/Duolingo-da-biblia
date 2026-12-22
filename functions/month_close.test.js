@@ -453,3 +453,17 @@ test('legacyCompleted: capped per day, odd slugs out', () => {
   assert.equal(out.length, C.LEGACY_DAY_CAP);
   assert.ok(out.every(([slug]) => slug !== 'Bad Slug!'));
 });
+
+test('acceptReads: a stale device dropping chapters does not make them late', () => {
+  const day = (d) => Date.parse(`${d}T15:00:00Z`);
+  let log = M.acceptReads({}, {}, { 'gn:1': '2026-12-05' }, day('2026-12-05')).log;
+  // Outro aparelho regrava o mapa sem o capítulo; depois ele volta.
+  log = M.acceptReads(log, { 'gn:1': '2026-12-05' }, {}, day('2026-12-20')).log;
+  assert.deepEqual(M.readMapOf(log, '2026-12'), {});
+  log = M.acceptReads(log, {}, { 'gn:1': '2026-12-05' }, day('2026-12-21')).log;
+  assert.deepEqual(M.readMapOf(log, '2026-12'), { 'gn:1': '2026-12-05' });
+  // Releitura no dia 1º: dezembro continua contando.
+  log = M.acceptReads(log, { 'gn:1': '2026-12-05' }, { 'gn:1': '2027-01-01' }, day('2027-01-01')).log;
+  assert.deepEqual(M.readMapOf(log, '2026-12'), { 'gn:1': '2026-12-05' });
+  assert.deepEqual(M.readMapOf(log, '2027-01'), { 'gn:1': '2027-01-01' });
+});

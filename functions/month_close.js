@@ -221,9 +221,12 @@ function readLogKey(chapter, month) {
 /**
  * Junta ao [log] as mudanças de leitura entre [before] e [after] (mapas
  * capítulo → dia). Capítulo marcado ou com dia novo entra com a hora de
- * agora (primeira vez no mês fica; repetir não muda). Capítulo desmarcado
- * (ou movido de dia) sai do mês antigo. Devolve o log novo (podado: só mês
- * anterior em diante) e os meses que mudaram.
+ * agora (primeira vez no mês fica; repetir não muda). Dia novo no mesmo mês
+ * troca a entrada. Dia novo em outro mês (releitura no dia 1º) não mexe no
+ * mês antigo: cada mês conta a sua leitura. Capítulo desmarcado fica com
+ * `off` (não conta): voltando com o mesmo dia (aparelho desatualizado que
+ * regravou o mapa sem ele), volta a contar sem virar atraso. Devolve o log
+ * novo (podado: só mês anterior em diante) e os meses que mudaram.
  */
 function acceptReads(log, before, after, nowMs) {
   const today = caravan.brDay(nowMs);
@@ -236,17 +239,31 @@ function acceptReads(log, before, after, nowMs) {
   for (const key of new Set([...Object.keys(b), ...Object.keys(a)])) {
     if (b[key] === a[key] || !chapterBook(key)) continue;
     const old = b[key];
+    const raw = a[key];
+    const d = caravan.isDay(raw) && raw >= minDay && raw <= maxDay ? raw : null;
     if (caravan.isDay(old)) {
       const k = readLogKey(key, old.slice(0, 7));
-      if (caravan.has(next, k) && next[k]?.d === old) {
-        delete next[k];
-        months.add(old.slice(0, 7));
+      const e = caravan.has(next, k) ? next[k] : null;
+      if (e && e.d === old && !e.off) {
+        if (!caravan.isDay(raw)) {
+          next[k] = { ...e, off: true };
+          months.add(old.slice(0, 7));
+        } else if (d && d.slice(0, 7) === old.slice(0, 7)) {
+          delete next[k];
+          months.add(old.slice(0, 7));
+        }
       }
     }
-    const d = a[key];
-    if (!caravan.isDay(d) || d < minDay || d > maxDay) continue;
+    if (!d) continue;
     const k = readLogKey(key, d.slice(0, 7));
-    if (caravan.has(next, k)) continue;
+    const cur = caravan.has(next, k) ? next[k] : null;
+    if (cur && !cur.off) continue;
+    if (cur && cur.d === d) {
+      const { off: _off, ...rest } = cur;
+      next[k] = rest;
+      months.add(d.slice(0, 7));
+      continue;
+    }
     const entry = { d, at: nowMs };
     if (d < caravan.addDays(today, -caravan.LATE_DAYS)) entry.late = true;
     next[k] = entry;
@@ -266,7 +283,7 @@ function readMapOf(log, month) {
   for (const [k, e] of Object.entries(log || {})) {
     const at = k.lastIndexOf('|');
     if (at <= 0 || k.slice(at + 1) !== month) continue;
-    if (!e || e.late || !caravan.isDay(e.d)) continue;
+    if (!e || e.late || e.off || !caravan.isDay(e.d)) continue;
     out[k.slice(0, at)] = e.d;
   }
   return out;
@@ -698,7 +715,7 @@ async function loadInputs(db, month) {
       uids.map((uid) => db.doc(`users/${uid}/private/data`)),
       ['missionCompletedOn', 'bibleChapterReadOn', 'settings.language', 'settings.notifications'],
     ),
-    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/sceneSteps`)), ['scenes']),
+    getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/sceneSteps`)), ['scenes', 'legacy']),
     getAllDocs(db, uids.map((uid) => db.doc(`moderation/${uid}`)), ['state']),
     getAllDocs(db, uids.map((uid) => db.doc(`users/${uid}/server/readLog`)), ['chapters']),
   ]);
@@ -710,7 +727,7 @@ async function loadInputs(db, month) {
     people.set(doc.id, {
       name: typeof pub.userName === 'string' ? pub.userName.trim() || null : null,
       record: records[i].data()?.scenes || {},
-      completedOn: priv.missionCompletedOn || {},
+      completedOn: caravan.trustedCompletedOn(records[i].data(), priv.missionCompletedOn || {}),
       // Leitura pelo registro do servidor; sem registro (conta que não
       // mexeu na leitura desde o registro existir), o mapa do app.
       readOn: readLogs[i].exists

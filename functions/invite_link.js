@@ -43,12 +43,16 @@ function cleanCode(raw) {
 }
 
 /**
- * Pode resgatar? Conta criada há pouco e não é o próprio link.
+ * Pode resgatar? Conta criada há pouco, com login de verdade (não
+ * anônima: o app só resgata depois do login; conta anônima em série
+ * inflava "quem você trouxe") e não é o próprio link. O teto de trazidos
+ * por dia fica em referral.attribute.
  * @returns {null|string} motivo da recusa, ou null se pode.
  */
-function claimRefusal({ inviteeUid, inviterUid, createdAtMs, now }) {
+function claimRefusal({ inviteeUid, inviterUid, createdAtMs, now, anonymous = false }) {
   if (!inviterUid) return 'not_found';
   if (inviterUid === inviteeUid) return 'own_link';
+  if (anonymous) return 'anonymous';
   if (!Number.isFinite(createdAtMs) || now - createdAtMs > CLAIM_WINDOW_MS) {
     return 'old_account';
   }
@@ -84,9 +88,12 @@ async function claim({ db, auth, attribute, now = Date.now() }, inviteeUid, rawC
   const link = await db.doc(`inviteLinks/${code}`).get();
   const inviterUid = link.exists ? link.get('uid') : null;
   let createdAtMs = null;
+  let anonymous = false;
   try {
     const user = await auth.getUser(inviteeUid);
     createdAtMs = Date.parse(user.metadata?.creationTime || '');
+    // Conta anônima do Firebase não tem provedor (Google, Apple, e-mail).
+    anonymous = Array.isArray(user.providerData) && user.providerData.length === 0;
   } catch (e) {
     // Falha passageira do Auth não pode virar "conta antiga" (o app apaga
     // o código): devolve erro e o app tenta de novo depois.
@@ -95,7 +102,7 @@ async function claim({ db, auth, attribute, now = Date.now() }, inviteeUid, rawC
     }
     createdAtMs = null;
   }
-  const refusal = claimRefusal({ inviteeUid, inviterUid, createdAtMs, now });
+  const refusal = claimRefusal({ inviteeUid, inviterUid, createdAtMs, now, anonymous });
   if (refusal === 'not_found') {
     throw new InviteLinkError('not-found', 'Este convite não existe.');
   }

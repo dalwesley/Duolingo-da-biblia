@@ -30,7 +30,7 @@
  */
 
 const { FieldValue } = require('firebase-admin/firestore');
-const { splitPlus, PLUS_STATE } = require('./revenuecat');
+const { splitPlus, PLUS_STATE, validUid } = require('./revenuecat');
 
 const ENTITLEMENT_ID = 'peregrino_plus';
 const FAMILIES = 'families';
@@ -70,9 +70,9 @@ function seatsForProduct(id) {
   return FAMILY_PRODUCTS[baseProductId(id)] || 0;
 }
 
+/** Uid que pode virar caminho (revenuecat.validUid); anônimo ou "a/b" vira ''. */
 function cleanUid(v) {
-  const s = String(v || '').trim();
-  return s && !s.startsWith('$RCAnonymousID') ? s : '';
+  return validUid(v);
 }
 
 /**
@@ -103,12 +103,15 @@ function familyActionFromEvent(event, { allowSandbox = false } = {}) {
   const seats = seatsForProduct(product);
   const expiresMs =
     typeof event.expiration_at_ms === 'number' ? event.expiration_at_ms : null;
+  // Titular no teste grátis: os membros também ficam "em teste"
+  // (plusInTrial), com as mesmas travas de quem testa sozinho.
+  const inTrial = String(event.period_type || '') === 'TRIAL';
 
   if (type === 'PRODUCT_CHANGE') {
     const next = String(event.new_product_id || '');
     const nextSeats = seatsForProduct(next);
     if (nextSeats > seats && nextSeats > 0) {
-      return { kind: 'sync', uid, productId: baseProductId(next), seats: nextSeats, expiresMs, upgradeOnly: true };
+      return { kind: 'sync', uid, productId: baseProductId(next), seats: nextSeats, expiresMs, inTrial, upgradeOnly: true };
     }
     return null;
   }
@@ -134,7 +137,7 @@ function familyActionFromEvent(event, { allowSandbox = false } = {}) {
       : null;
   }
   if (expiresMs == null || expiresMs <= Date.now()) return null;
-  return { kind: 'sync', uid, productId: baseProductId(product), seats, expiresMs };
+  return { kind: 'sync', uid, productId: baseProductId(product), seats, expiresMs, inTrial };
 }
 
 /**
@@ -221,12 +224,16 @@ async function mirrorPlus(db, rc, uid, logger) {
       return true;
     }
     const info = await rc.plusInfo(uid);
+    // Plus que vem por promocional (vaga de família) não diz se o titular
+    // está no teste: vale o da família (`inTrial`), para o membro ter as
+    // mesmas travas de teste (firestore.rules: passe de trilha).
+    const trial = info.active && (info.inTrial === true || (await familyTrial(db, uid, info)));
     const fields = info.active
       ? {
           plusActive: true,
           plusExpiresAt: info.expiresAt,
           plusProductId: info.productId,
-          plusInTrial: info.inTrial === true,
+          plusInTrial: trial,
           plusWillRenew: info.willRenew === true,
           plusUpdatedAt: FieldValue.serverTimestamp(),
           plusRecheck: FieldValue.delete(),
@@ -244,6 +251,21 @@ async function mirrorPlus(db, rc, uid, logger) {
     logger?.warn?.('família: espelho do Plus falhou', { uid, error: e.message });
     // Fica marcado para conferir de novo (expireManualPlus, de hora em hora).
     await markPlus(db, uid, { plusRecheck: true });
+    return false;
+  }
+}
+
+/**
+ * O Plus de [uid] é a vaga numa família cujo titular está no teste grátis?
+ * Só quando o Plus ativo é promocional (assinatura própria tem o próprio
+ * `period_type`). Falha na leitura: false (como antes).
+ */
+async function familyTrial(db, uid, info) {
+  if (!String(info?.productId || '').startsWith('rc_promo')) return false;
+  try {
+    const f = (await familyOfMember(db, uid))?.data();
+    return Boolean(f && f.active === true && f.ownerUid !== uid && f.inTrial === true);
+  } catch (_) {
     return false;
   }
 }
@@ -433,6 +455,8 @@ async function applyFamilyEvent(db, rc, event, logger, { allowSandbox = false } 
         seats,
         expiresAtMs,
         active: true,
+        // Titular no teste: membros com plusInTrial (mirrorPlus).
+        inTrial: action.inTrial === true,
         inviteCode: prev.inviteCode || newCode(),
         members,
         memberIds: Object.keys(members),

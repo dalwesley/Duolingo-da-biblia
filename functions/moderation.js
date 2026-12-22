@@ -534,6 +534,13 @@ async function moderate(deps, caller, input) {
     case 'suspend': {
       const days = Number(input.days);
       if (!SUSPEND_DAYS.has(days)) throw new ModerationError('invalid-argument', 'Prazo inválido.');
+      // Banida não vira suspensa: o `until` da suspensão faria a passada
+      // automática (liftExpired) reativar quem foi banido. Para mudar,
+      // reative antes.
+      const current = await stateRef.get();
+      if (current.exists && current.get('state') === 'banned') {
+        throw new ModerationError('failed-precondition', 'Conta banida. Reative antes de suspender.');
+      }
       const until = Timestamp.fromMillis(Date.now() + days * 86_400_000);
       await auth.updateUser(uid, { disabled: true });
       await auth.revokeRefreshTokens(uid);
@@ -820,13 +827,28 @@ async function setRoomPlus(deps, caller, input, on) {
   return { ok: failed.length === 0, room: code, name: room.get('name') || null, members: members.size, done, rcFailed, failed };
 }
 
-/** Suspensões vencidas voltam sozinhas. */
+/** Suspensão ainda vencida neste doc (nunca banimento). */
+function expiredSuspension(data, nowMs) {
+  if (!data || data.state !== 'suspended') return false;
+  const until = data.until;
+  const ms = until && typeof until.toMillis === 'function' ? until.toMillis() : null;
+  return ms != null && ms <= nowMs;
+}
+
+/**
+ * Suspensões vencidas voltam sozinhas. Banimento nunca: o estado é lido de
+ * novo antes de religar o login (a consulta pode estar velha), e a troca
+ * para 'active' só acontece em transação se ainda for a mesma suspensão
+ * vencida. Banida no meio do caminho: o login volta a ser desligado.
+ */
 async function liftExpired({ db, auth, logger }) {
   const now = Timestamp.now();
   const snap = await db.collection(STATE).where('until', '<=', now).get();
   let lifted = 0;
   for (const d of snap.docs) {
     if (d.get('state') !== 'suspended') continue;
+    const fresh = await d.ref.get();
+    if (!expiredSuspension(fresh.exists ? fresh.data() : null, now.toMillis())) continue;
     try {
       await auth.updateUser(d.id, { disabled: false });
     } catch (e) {
@@ -835,7 +857,23 @@ async function liftExpired({ db, auth, logger }) {
         continue;
       }
     }
-    await d.ref.set({ state: 'active', until: null, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
+    const ok = await db.runTransaction(async (tx) => {
+      const cur = await tx.get(d.ref);
+      if (!expiredSuspension(cur.exists ? cur.data() : null, now.toMillis())) return false;
+      tx.set(d.ref, { state: 'active', until: null, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
+      return true;
+    });
+    if (!ok) {
+      // Mudou no meio (banida ou suspensa de novo): o login fica desligado.
+      try {
+        await auth.updateUser(d.id, { disabled: true });
+      } catch (e) {
+        if (e.code !== 'auth/user-not-found') {
+          logger.error('moderação: falha ao desligar de novo', { uid: d.id, error: e.message });
+        }
+      }
+      continue;
+    }
     await db.collection(LOG).add({
       uid: d.id,
       action: 'autoReactivate',

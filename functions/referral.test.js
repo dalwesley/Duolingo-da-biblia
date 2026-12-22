@@ -290,3 +290,65 @@ test('cliente REST: revogar quem o RevenueCat não conhece (404) não é erro; 5
   status = 500;
   await assert.rejects(rc.revokePromotional('u1'), /revenuecat revoke 500/);
 });
+
+// ---- Pioneiro, ids que não são uid, teto de trazidos, moderação ----
+
+test('Pioneiro vitalício (compra única) conta como pagamento, uma vez só', async () => {
+  const base = { app_user_id: 'b', environment: 'PRODUCTION', type: 'NON_RENEWING_PURCHASE' };
+  assert.equal(R.paidUidFromEvent({ ...base, product_id: 'plus_pioneer_lifetime', entitlement_ids: ['peregrino_plus'] }), 'b');
+  // Sem a lista de entitlements: o produto basta.
+  assert.equal(R.paidUidFromEvent({ ...base, product_id: 'plus_pioneer_lifetime' }), 'b');
+  // Outra compra única (apoio) não é pagamento do Plus.
+  assert.equal(R.paidUidFromEvent({ ...base, product_id: 'apoio_10', entitlement_ids: ['peregrino_plus'] }), null);
+  assert.equal(R.paidUidFromEvent({ ...base, product_id: 'plus_pioneer_lifetime', store: 'PROMOTIONAL' }), null);
+
+  const db = fakeDb({ 'users/b/server/referral': { inviterUid: 'a', via: 'link' } });
+  const rc = fakeRc();
+  const paid = R.paidUidFromEvent({ ...base, product_id: 'plus_pioneer_lifetime' });
+  assert.equal(await R.rewardInviter(db, rc, paid, null, NOW), 'grant');
+  // Reenvio do webhook: nada.
+  assert.equal(await R.rewardInviter(db, rc, paid, null, NOW), null);
+  assert.deepEqual(rc.grants, ['a']);
+});
+
+test('app_user_id que não é uid é ignorado (sem caminho inventado)', () => {
+  const base = { entitlement_ids: ['peregrino_plus'], environment: 'PRODUCTION', type: 'INITIAL_PURCHASE' };
+  for (const bad of ['a/b', 'users/x/server/referral', '$RCAnonymousID:1', '', 'x'.repeat(129)]) {
+    assert.equal(R.paidUidFromEvent({ ...base, app_user_id: bad }), null, bad);
+    assert.equal(R.expiredUidFromEvent({ type: 'EXPIRATION', app_user_id: bad }), null, bad);
+  }
+});
+
+test('trazidos: no máximo 5 por dia para quem convidou; o 6º atribui sem contar', async () => {
+  const DAY = 24 * 3600 * 1000;
+  const db = fakeDb();
+  const bring = (n, now) =>
+    R.attribute(db, { inviteeUid: `alt${n}`, inviterUid: 'a', via: 'link', inviteeCreatedAtMs: now - 1000, now });
+  for (let i = 1; i <= R.BROUGHT_PER_DAY; i++) assert.equal(await bring(i, NOW), true);
+  assert.equal(db.store.get('users/a').broughtCount, 5);
+  assert.equal(await bring(6, NOW + 1000), true);
+  assert.equal(db.store.get('users/a').broughtCount, 5);
+  assert.equal(db.store.get('referralRewards/a').broughtCount, 5);
+  const mark = db.store.get('users/alt6/server/referral');
+  assert.equal(mark.inviterUid, 'a');
+  assert.equal(mark.newAccount, false);
+  assert.equal(mark.broughtCapped, true);
+  assert.equal(db.store.has('referralRewards/a/people/alt6'), false);
+  // Mesmo convidado de novo: a primeira atribuição vale, nada soma.
+  assert.equal(await bring(1, NOW + 2000), false);
+  // Dia seguinte (Brasília): volta a contar.
+  assert.equal(await bring(7, NOW + DAY), true);
+  assert.equal(db.store.get('users/a').broughtCount, 6);
+  assert.equal(db.store.get('referralRewards/a').broughtDayCount, 1);
+});
+
+test('banido ou suspenso não recebe o mês guardado', async () => {
+  const db = fakeDb({ 'referralRewards/a': { banked: 1 }, 'moderation/a': { state: 'banned' } });
+  const rc = fakeRc();
+  assert.equal(await R.releaseBanked(db, rc, 'a', null, NOW), false);
+  db.store.set('moderation/a', { state: 'suspended' });
+  assert.equal(await R.releaseAllBanked(db, rc, null, NOW), 0);
+  db.store.set('moderation/a', { state: 'active' });
+  assert.equal(await R.releaseBanked(db, rc, 'a', null, NOW), true);
+  assert.deepEqual(rc.grants, ['a']);
+});

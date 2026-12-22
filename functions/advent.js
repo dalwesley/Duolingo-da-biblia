@@ -19,8 +19,18 @@
  *   - termina pelo menos `minSceneSeconds` depois de abrir;
  *   - duas cenas provadas ficam a pelo menos `minSceneSeconds` uma da outra;
  *   - termina antes do prazo.
+ *   - o servidor recebeu a cena jogada (`users/{uid}/server/sceneSteps`,
+ *     gravado por caravan.syncProgress a partir do `sceneLog` do app): a
+ *     chave do dia ("advento-2026:d05@modo") ou uma cena nova que chegou
+ *     entre o começo e o fim da prova (cada uma sustenta uma prova só).
+ *     Sem isso, os horários sozinhos viravam roteiro (cria, espera 60 s,
+ *     marca "done"). O registro pode chegar depois do "done": a prova fica
+ *     `pending` e a varredura confere de novo até [pendingHours].
  *   Prova recusada: o doc é apagado e a pessoa pode refazer a cena.
  *   Aceita: entra em `seasonWalks/{c}/proof/{uid}` (só o servidor grava).
+ *
+ * Banido ou suspenso (`moderation/{uid}.state`) não recebe meses e não
+ * conta como concluído para a dupla nem para o grupo.
  *
  * Entrega: os meses entram no mesmo saldo do convite que vira assinatura
  * (`referralRewards/{uid}.banked`, ver referral.js) e saem um por vez pelo
@@ -58,8 +68,22 @@ const DEFAULTS = {
     tzOffsetHours: -3,
     // Fuso mais adiantado do mundo (UTC+14): o dia abre lá primeiro.
     earlyHours: 14,
+    // A prova só vale com a cena no registro do servidor (sceneSteps).
+    // `campaigns/{id}.requireRecord = false` desliga sem deploy.
+    requireRecord: true,
+    // Prova sem registro espera tanto antes de ser recusada.
+    pendingHours: 6,
+    // Cena nova (sem a chave do dia) vale se chegou ao servidor até tanto
+    // depois do fim da prova (cena feita sem internet sobe depois).
+    recordGraceMinutes: 180,
   },
 };
+
+/** Estados de moderação que tiram a pessoa do prêmio (igual a caravan.js). */
+const OFF_STATES = new Set(['banned', 'suspended']);
+
+/** Espera, no gatilho, antes de conferir de novo o registro que não chegou. */
+const RECHECK_MS = 8000;
 
 const TIER_ORDER = ['none', 'solo', 'pair', 'group'];
 
@@ -70,6 +94,8 @@ const rosterRef = (db, c, uid) => db.doc(`seasonWalks/${c}/roster/${uid}`);
 const groupRef = (db, c, code) => db.doc(`seasonWalks/${c}/groups/${code}`);
 const metaRef = (db, c) => db.doc(`seasonWalks/${c}/server/roster`);
 const summaryRef = (db, uid) => db.doc(`referralRewards/${uid}`);
+// Registro de cenas do servidor (caravan.js, o cliente não lê nem grava).
+const recordRef = (db, uid) => db.doc(`users/${uid}/server/sceneSteps`);
 
 // ---- Configuração ---------------------------------------------------------
 
@@ -96,6 +122,9 @@ function mergeConfig(id, override) {
     maxPerDay: num(o.maxPerDay, base.maxPerDay),
     tzOffsetHours: num(o.tzOffsetHours, base.tzOffsetHours),
     earlyHours: num(o.earlyHours, base.earlyHours),
+    requireRecord: typeof o.requireRecord === 'boolean' ? o.requireRecord : base.requireRecord,
+    pendingHours: num(o.pendingHours, base.pendingHours),
+    recordGraceMinutes: num(o.recordGraceMinutes, base.recordGraceMinutes),
   };
 }
 
@@ -146,6 +175,134 @@ function proofDecision(cfg, { day, startMs, doneMs, lastDoneMs, provenDays, prov
     if (same.length >= cfg.maxPerDay) return 'cap';
   }
   return null;
+}
+
+/** Chave do dia no registro do servidor ("advento-2026:d05"). */
+function dayKeyOf(cfg, day) {
+  return `${cfg.id}:d${String(day).padStart(2, '0')}`;
+}
+
+/** "slug@modo" → slug. */
+function slugOfKey(key) {
+  const at = key.lastIndexOf('@');
+  return at <= 0 ? key : key.slice(0, at);
+}
+
+const isObj = (v) => v != null && typeof v === 'object' && !Array.isArray(v);
+
+/**
+ * O servidor recebeu uma cena jogada que sustenta a prova do dia `day`?
+ * Devolve a chave usada (para não sustentar duas provas) ou null.
+ *
+ * `scenes`: `sceneSteps.scenes` (chave "slug@modo" → { d, at, x? }).
+ * `legacy`: `sceneSteps.legacy` (mapa antigo, builds sem `sceneLog`:
+ * slug → { d, at, late? }), quando existir.
+ * `used`: chaves que já sustentaram outra prova (`proof.recs`).
+ *
+ * 1. A chave do próprio dia ("advento-2026:d05@modo"), jogada por dentro
+ *    da Caminhada: vale sempre (só este dia a usa).
+ * 2. Senão, uma cena nova qualquer (a do dia jogada pela trilha tem outro
+ *    slug) que chegou ao servidor entre o começo da prova e
+ *    `recordGraceMinutes` depois do fim, ainda não usada. Chave de outro
+ *    dia de Caminhada não vale para este.
+ * Entrada recusada pelo servidor (forma, modo, slug inventado) não vale;
+ * a que só teve a data corrigida (`x: 'date'`) foi jogada e vale.
+ */
+function recordBacking(cfg, { scenes, legacy } = {}, { day, startMs, doneMs, used } = {}) {
+  const dayKey = dayKeyOf(cfg, day);
+  const usedKeys = new Set(isObj(used) ? Object.values(used) : []);
+  const until = doneMs + (cfg.recordGraceMinutes || 0) * 60 * 1000;
+  const inWindow = (at) => typeof at === 'number' && at >= startMs && at <= until;
+  let fallback = null;
+  for (const [key, e] of Object.entries(isObj(scenes) ? scenes : {})) {
+    if (!isObj(e) || (e.x && e.x !== 'date')) continue;
+    if (key.startsWith('fornalha:') || key.startsWith('review:')) continue;
+    const slug = slugOfKey(key);
+    if (slug === dayKey) return key;
+    if (/:d\d{2}$/.test(slug)) continue;
+    if (fallback == null && !usedKeys.has(key) && inWindow(e.at)) fallback = key;
+  }
+  if (fallback != null) return fallback;
+  for (const [slug, e] of Object.entries(isObj(legacy) ? legacy : {})) {
+    const key = `legacy:${slug}`;
+    if (!isObj(e) || e.late || usedKeys.has(key)) continue;
+    if (inWindow(e.at)) return key;
+  }
+  return null;
+}
+
+/**
+ * Julga uma prova candidata contra o doc `proof/{uid}` já lido. Pura.
+ * `cand`: { day, startMs, doneMs }. `record`: { scenes, legacy } do
+ * servidor. Devolve { reason, pending, completed, next }: `next` é o doc
+ * inteiro a gravar (null = nada muda). reason null = aceita; 'record' com
+ * pending = espera o registro (o doc da cena fica).
+ */
+function settleProof(cfg, data, cand, record, nowMs) {
+  const cur = isObj(data) ? data : {};
+  const days = isObj(cur.days) ? cur.days : {};
+  const recs = isObj(cur.recs) ? cur.recs : {};
+  const pendingAll = isObj(cur.pending) ? cur.pending : {};
+  const d = String(cand.day);
+  const hadPending = Object.prototype.hasOwnProperty.call(pendingAll, d);
+  const pending = { ...pendingAll };
+  delete pending[d];
+  const lastDoneMs = typeof cur.lastDoneMs === 'number' ? cur.lastDoneMs : undefined;
+  const reason = proofDecision(cfg, {
+    day: cand.day,
+    startMs: cand.startMs,
+    doneMs: cand.doneMs,
+    lastDoneMs,
+    provenDays: Object.keys(days).map(Number),
+    provenTimes: Object.values(days),
+  });
+  const reject = (why) => ({
+    reason: why,
+    pending: false,
+    completed: false,
+    next: { ...cur, pending, rejects: (typeof cur.rejects === 'number' ? cur.rejects : 0) + 1, lastReject: why },
+  });
+  if (reason === 'dup') {
+    return { reason, pending: false, completed: false, next: hadPending ? { ...cur, pending } : null };
+  }
+  if (reason) return reject(reason);
+  let key = null;
+  if (cfg.requireRecord !== false) {
+    key = recordBacking(cfg, record || {}, { ...cand, used: recs });
+    if (!key) {
+      const prev = pendingAll[d];
+      const since = isObj(prev) && typeof prev.sinceMs === 'number' ? prev.sinceMs : nowMs;
+      if (nowMs - since < (cfg.pendingHours || 0) * HOUR_MS) {
+        return {
+          reason: 'record',
+          pending: true,
+          completed: false,
+          next: {
+            ...cur,
+            pending: { ...pending, [d]: { startMs: cand.startMs, doneMs: cand.doneMs, sinceMs: since } },
+          },
+        };
+      }
+      return reject('record');
+    }
+  }
+  const count = Object.keys(days).length + 1;
+  const done = count >= cfg.days;
+  return {
+    reason: null,
+    pending: false,
+    completed: done && !cur.completedAtMs,
+    next: {
+      ...cur,
+      uid: cur.uid || cand.uid,
+      days: { ...days, [d]: cand.doneMs },
+      ...(key ? { recs: { ...recs, [d]: key } } : {}),
+      pending,
+      count,
+      lastDoneMs: Math.max(cand.doneMs, lastDoneMs || 0),
+      ...(done && !cur.completedAtMs ? { completedAtMs: cand.doneMs } : {}),
+    },
+  };
 }
 
 /**
@@ -234,62 +391,110 @@ function buildRoster(cfg, { companies, rooms }) {
 const msOf = (t) =>
   t == null ? NaN : typeof t === 'number' ? t : typeof t.toMillis === 'function' ? t.toMillis() : NaN;
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Lê o registro de cenas do servidor (dentro da transação). */
+async function readRecord(tx, db, cfg, uid) {
+  if (cfg.requireRecord === false) return {};
+  const snap = await tx.get(recordRef(db, uid));
+  const data = snap.exists ? snap.data() || {} : {};
+  return { scenes: data.scenes, legacy: data.legacy };
+}
+
+/** Recusada (menos repetida e pendente): apaga a cena para a pessoa refazer. */
+async function dropScene(db, cfg, uid, day, ref, logger) {
+  try {
+    await (ref || sceneRef(db, cfg.id, uid, day)).delete();
+  } catch (e) {
+    logger?.warn?.('advento: não apaguei a cena recusada', { uid, day, error: e.message });
+  }
+}
+
 /**
  * Trigger da cena: "start" virou "done". Confere e grava a prova.
- * Devolve { accepted, reason, completed }.
+ * Devolve { accepted, reason, completed, pending }. Sem o registro da cena
+ * ainda (o progresso sobe junto), a prova fica pendente e é conferida de
+ * novo daqui a [recheckMs] (e na varredura).
  */
-async function onSceneDone(db, cfg, { uid, day, startMs, doneMs, ref }, logger) {
+async function onSceneDone(db, cfg, { uid, day, startMs, doneMs, ref }, logger, { recheckMs = RECHECK_MS, nowMs } = {}) {
   const pRef = proofRef(db, cfg.id, uid);
   const result = await db.runTransaction(async (tx) => {
     const proof = await tx.get(pRef);
-    const data = proof.exists ? proof.data() : {};
-    const days = data.days && typeof data.days === 'object' ? data.days : {};
-    const provenDays = Object.keys(days).map(Number);
-    const reason = proofDecision(cfg, {
-      day,
-      startMs,
-      doneMs,
-      lastDoneMs: typeof data.lastDoneMs === 'number' ? data.lastDoneMs : undefined,
-      provenDays,
-      provenTimes: Object.values(days),
-    });
-    if (reason) {
-      if (reason !== 'dup') {
-        tx.set(pRef, { rejects: FieldValue.increment(1), lastReject: reason }, { merge: true });
-      }
-      return { accepted: false, reason, completed: false };
-    }
-    const count = provenDays.length + 1;
-    const completed = count >= cfg.days;
-    tx.set(
-      pRef,
-      {
-        uid,
-        days: { ...days, [String(day)]: doneMs },
-        count,
-        lastDoneMs: Math.max(doneMs, typeof data.lastDoneMs === 'number' ? data.lastDoneMs : 0),
-        ...(completed && !data.completedAtMs ? { completedAtMs: doneMs } : {}),
-        updatedAt: FieldValue.serverTimestamp(),
-      },
-      { merge: true },
+    const record = await readRecord(tx, db, cfg, uid);
+    const out = settleProof(
+      cfg,
+      proof.exists ? proof.data() : {},
+      { uid, day, startMs, doneMs },
+      record,
+      nowMs ?? Date.now(),
     );
-    return { accepted: true, reason: null, completed: completed && !data.completedAtMs };
+    if (out.next) tx.set(pRef, { ...out.next, updatedAt: FieldValue.serverTimestamp() });
+    return { accepted: out.reason == null, reason: out.reason, completed: out.completed, pending: out.pending };
   });
-  // Recusada (menos repetida): apaga a cena para a pessoa poder refazer.
-  if (!result.accepted && result.reason !== 'dup' && ref) {
-    try {
-      await ref.delete();
-    } catch (e) {
-      logger?.warn?.('advento: não apaguei a cena recusada', { uid, day, error: e.message });
-    }
+  if (!result.accepted && !result.pending && result.reason !== 'dup') {
+    await dropScene(db, cfg, uid, day, ref, logger);
+  }
+  if (result.pending && recheckMs > 0) {
+    await sleep(recheckMs);
+    const again = await settlePending(db, cfg, uid, { logger, nowMs: nowMs == null ? undefined : nowMs + recheckMs });
+    if (again.accepted.includes(day)) return { accepted: true, reason: null, completed: again.completed, pending: false };
   }
   return result;
 }
 
+/**
+ * Confere de novo as provas pendentes de `uid` (registro chegou depois).
+ * Aceita as que agora têm registro, recusa as que passaram de
+ * [pendingHours] (e apaga a cena para refazer). Devolve
+ * { accepted: [dias], rejected: [dias], completed }.
+ */
+async function settlePending(db, cfg, uid, { logger, nowMs } = {}) {
+  const pRef = proofRef(db, cfg.id, uid);
+  const now = nowMs ?? Date.now();
+  const out = await db.runTransaction(async (tx) => {
+    const proof = await tx.get(pRef);
+    const res = { accepted: [], rejected: [], completed: false };
+    if (!proof.exists) return res;
+    let data = proof.data() || {};
+    const pending = isObj(data.pending) ? data.pending : {};
+    const items = Object.entries(pending)
+      .filter(([, p]) => isObj(p))
+      .map(([d, p]) => ({ uid, day: Number(d), startMs: p.startMs, doneMs: p.doneMs }))
+      .sort((a, b) => a.doneMs - b.doneMs);
+    if (!items.length) return res;
+    const record = await readRecord(tx, db, cfg, uid);
+    let changed = false;
+    for (const cand of items) {
+      const r = settleProof(cfg, data, cand, record, now);
+      if (r.next) {
+        data = r.next;
+        changed = true;
+      }
+      if (r.reason == null) res.accepted.push(cand.day);
+      else if (!r.pending && r.reason !== 'dup') res.rejected.push(cand.day);
+      if (r.completed) res.completed = true;
+    }
+    if (changed) tx.set(pRef, { ...data, updatedAt: FieldValue.serverTimestamp() });
+    return res;
+  });
+  for (const day of out.rejected) await dropScene(db, cfg, uid, day, null, logger);
+  if (out.accepted.length || out.rejected.length) {
+    logger?.info?.('advento: provas pendentes conferidas', { uid, ...out });
+  }
+  return out;
+}
+
+/** Banido ou suspenso agora (`moderation/{uid}.state`). */
+async function isOff(db, uid) {
+  const snap = await db.doc(`moderation/${uid}`).get();
+  return snap.exists && OFF_STATES.has(snap.get('state'));
+}
+
+/** Concluiu e não está banido nem suspenso (não ganha nem puxa a dupla/grupo). */
 async function isCompleted(db, cfg, uid, cache) {
   if (cache.has(uid)) return cache.get(uid);
   const snap = await proofRef(db, cfg.id, uid).get();
-  const v = Boolean(snap.exists && snap.get('completedAtMs'));
+  const v = Boolean(snap.exists && snap.get('completedAtMs')) && !(await isOff(db, uid));
   cache.set(uid, v);
   return v;
 }
@@ -436,13 +641,27 @@ async function takeRosterIfDue(db, cfg, now, logger) {
   return true;
 }
 
-/** Varredura: todo mundo que concluiu é recalculado (cobre corridas). */
+/**
+ * Varredura: confere as provas pendentes (registro que chegou depois) e
+ * recalcula todo mundo que concluiu (cobre corridas).
+ */
 async function sweep(db, cfg, opts = {}) {
   const snap = await db.collection(`seasonWalks/${cfg.id}/proof`).get();
+  const justDone = new Set();
+  for (const d of snap.docs) {
+    const p = d.get('pending');
+    if (!isObj(p) || !Object.keys(p).length) continue;
+    try {
+      const r = await settlePending(db, cfg, d.id, { logger: opts.logger, nowMs: opts.nowMs });
+      if (r.completed) justDone.add(d.id);
+    } catch (e) {
+      opts.logger?.warn?.('advento: falha ao conferir pendentes', { uid: d.id, error: e.message });
+    }
+  }
   const cache = new Map();
   let delta = 0;
   for (const d of snap.docs) {
-    if (!d.get('completedAtMs')) continue;
+    if (!d.get('completedAtMs') && !justDone.has(d.id)) continue;
     const r = await evaluate(db, cfg, d.id, { ...opts, cache });
     delta += (r && r.delta) || 0;
   }
@@ -457,6 +676,10 @@ module.exports = {
   loadConfig,
   dayUnlockMs,
   proofDecision,
+  recordBacking,
+  settleProof,
+  settlePending,
+  dayKeyOf,
   tierFor,
   monthsFor,
   higherTier,

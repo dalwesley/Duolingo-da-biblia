@@ -31,6 +31,7 @@
  */
 
 const { FieldValue } = require('firebase-admin/firestore');
+const { validUid, PIONEER_PRODUCT_ID } = require('./revenuecat');
 
 const ENTITLEMENT_ID = 'peregrino_plus';
 const TOMBSTONES = 'deletedAccounts';
@@ -40,15 +41,36 @@ const YEARLY_CAP = 12;
 const VIA = new Set(['companhia', 'grupo', 'passe', 'link']);
 /** Conta criada até 7 dias antes de entrar pelo convite = veio pelo convite. */
 const NEW_ACCOUNT_MS = 7 * 24 * 3600 * 1000;
+/**
+ * Trazidos que contam por dia (Brasília) para quem convidou: contas
+ * descartáveis em série não sobem a medalha Convites. Passou disso, a
+ * atribuição vale (mês de Plus se pagar), mas não conta como trazido.
+ */
+const BROUGHT_PER_DAY = 5;
 
 const attributionRef = (db, uid) => db.doc(`users/${uid}/server/referral`);
 const summaryRef = (db, uid) => db.doc(`referralRewards/${uid}`);
 const personRef = (db, inviterUid, inviteeUid) =>
   db.doc(`referralRewards/${inviterUid}/people/${inviteeUid}`);
 
+/**
+ * Uid que pode virar caminho do Firestore (revenuecat.validUid): anônimo do
+ * RevenueCat ou id com "/" vira ''.
+ */
 function cleanUid(v) {
-  const s = String(v || '').trim();
-  return s && !s.startsWith('$RCAnonymousID') ? s : '';
+  return validUid(v);
+}
+
+/** "YYYY-MM-DD" de Brasília. */
+function brDay(ms) {
+  return new Date(ms - 3 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+/** Pode contar mais um trazido hoje? `sum`: `referralRewards/{quemConvidou}`. */
+function broughtCapOk(sum, now) {
+  const today = brDay(now);
+  const n = sum && sum.broughtDay === today && typeof sum.broughtDayCount === 'number' ? sum.broughtDayCount : 0;
+  return n < BROUGHT_PER_DAY;
 }
 
 // ---- Decisões puras ------------------------------------------------------
@@ -67,10 +89,14 @@ function paidUidFromEvent(event, { allowSandbox = false } = {}) {
     : typeof event.entitlement_id === 'string'
       ? [event.entitlement_id]
       : [];
-  if (!ids.includes(ENTITLEMENT_ID)) return null;
+  const pioneerProduct = String(event.product_id || '').split(':')[0] === PIONEER_PRODUCT_ID;
+  if (!ids.includes(ENTITLEMENT_ID) && !pioneerProduct) return null;
   const type = String(event.type || '');
   const inTrial = String(event.period_type || '') === 'TRIAL';
+  // Pioneiro vitalício é compra única (sem teste): a compra é o pagamento.
+  // Uma vez só por convidado: rewardInviter marca `rewardedAt`.
   const paid =
+    (type === 'NON_RENEWING_PURCHASE' && pioneerProduct) ||
     (type === 'INITIAL_PURCHASE' && !inTrial) ||
     (type === 'RENEWAL' && event.is_trial_conversion === true);
   if (!paid) return null;
@@ -237,13 +263,15 @@ async function attribute(
   if (!inviteeUid || !inviterUid || inviteeUid === inviterUid) return false;
   const ref = attributionRef(db, inviteeUid);
   return db.runTransaction(async (tx) => {
-    const [mark, invitee, inviteePlus, tombA, tombB] = await Promise.all([
+    const [mark, invitee, inviteePlus, tombA, tombB, sum] = await Promise.all([
       tx.get(ref),
       tx.get(db.doc(`users/${inviteeUid}`)),
       // Detalhes do Plus (teste, fim) moram em plusState (revenuecat.js).
       tx.get(db.doc(`plusState/${inviteeUid}`)),
       tx.get(db.doc(`${TOMBSTONES}/${inviteeUid}`)),
       tx.get(db.doc(`${TOMBSTONES}/${inviterUid}`)),
+      // Contagem do dia (teto de trazidos).
+      tx.get(summaryRef(db, inviterUid)),
     ]);
     if (tombA.exists || tombB.exists) return false;
     const inviteeData = invitee.exists ? invitee.data() : null;
@@ -259,15 +287,23 @@ async function attribute(
     if (!ok) return false;
     // Auth fora do ar na hora: a atribuição vale (mês de Plus), mas sem
     // `newAccount`; admin/scripts/backfill_brought_people.mjs decide depois.
-    const newAccount = !inviteeAgeUnknown && isNewAccount(inviteeCreatedAtMs, now);
+    // Conta nova além do teto do dia: atribuída, mas não trazida
+    // (`newAccount: false` também deixa o backfill de fora).
+    const fresh = !inviteeAgeUnknown && isNewAccount(inviteeCreatedAtMs, now);
+    const capped = fresh && !broughtCapOk(sum.exists ? sum.data() : null, now);
+    const newAccount = fresh && !capped;
     tx.set(ref, {
       inviterUid,
       via,
       code: String(code || ''),
       ...(inviteeAgeUnknown ? {} : { newAccount }),
+      ...(capped ? { broughtCapped: true } : {}),
       createdAt: FieldValue.serverTimestamp(),
     });
     if (newAccount) {
+      const today = brDay(now);
+      const prev = sum.exists ? sum.data() : null;
+      const dayCount = prev && prev.broughtDay === today && typeof prev.broughtDayCount === 'number' ? prev.broughtDayCount : 0;
       tx.set(personRef(db, inviterUid, inviteeUid), {
         name: firstNameOf(inviteeData),
         via,
@@ -276,7 +312,12 @@ async function attribute(
       });
       tx.set(
         summaryRef(db, inviterUid),
-        { broughtCount: FieldValue.increment(1), updatedAt: FieldValue.serverTimestamp() },
+        {
+          broughtCount: FieldValue.increment(1),
+          broughtDay: today,
+          broughtDayCount: dayCount + 1,
+          updatedAt: FieldValue.serverTimestamp(),
+        },
         { merge: true },
       );
       tx.set(
@@ -368,6 +409,9 @@ async function releaseBanked(db, rc, uid, logger, now = Date.now(), { knownNoPlu
   const sumRef = summaryRef(db, uid);
   const sum = await sumRef.get();
   if (!sum.exists || !(sum.get('banked') > 0)) return false;
+  // Banido ou suspenso: o mês fica guardado (suspenso recebe quando voltar).
+  const mod = await db.doc(`moderation/${uid}`).get();
+  if (mod.exists && ['banned', 'suspended'].includes(mod.get('state'))) return false;
   const promoUntil = sum.get('promoUntilMs');
   if (typeof promoUntil === 'number' && promoUntil > now) return false;
   if (!knownNoPlus) {
@@ -424,6 +468,8 @@ module.exports = {
   YEARLY_CAP,
   MONTH_MS,
   NEW_ACCOUNT_MS,
+  BROUGHT_PER_DAY,
+  broughtCapOk,
   isNewAccount,
   firstNameOf,
   paidUidFromEvent,

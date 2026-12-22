@@ -54,6 +54,8 @@ for (const user of users) {
   if (!priv.exists) continue;
   const p = priv.data();
   const record = rec.exists ? rec.data().scenes || {} : {};
+  // Mapa antigo: só o que o servidor viu a tempo (caravan.acceptLegacy).
+  const completedOn = caravan.trustedCompletedOn(rec.exists ? rec.data() : null, p.missionCompletedOn);
   // Linha walkers: a mesma função da gravação (com sceneDays).
   const row = db.doc(`caravanScenes/${month}/walkers/${user.id}`);
   const existing = await row.get();
@@ -67,12 +69,12 @@ for (const user of users) {
       user.id,
       month,
       record,
-      p.missionCompletedOn,
+      completedOn,
       FieldValue,
     );
   }
-  sceneDaysBy.set(user.id, caravan.sceneDayList(record, p.missionCompletedOn, month));
-  playedBy.set(user.id, monthClose.playedAround(record, p.missionCompletedOn, month));
+  sceneDaysBy.set(user.id, caravan.sceneDayList(record, completedOn, month));
+  playedBy.set(user.id, monthClose.playedAround(record, completedOn, month));
   // Leitura pelo registro do servidor (como o fechamento); sem registro, o mapa.
   const r = readLog.exists
     ? monthClose.readingFromLog(readLog.data().chapters, month)

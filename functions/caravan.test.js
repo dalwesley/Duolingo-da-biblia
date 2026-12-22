@@ -467,11 +467,16 @@ test('after the first record, completedOn days without an entry do not count', (
   assert.deepEqual(C.sceneDayList(record, completedOn, '2026-12'), ['2026-12-03', '2026-12-10']);
 });
 
-test('isSeasonDaySlug accepts any Advent year up to 28 days', () => {
-  assert.equal(C.judgeEntry('advento-2027:d03@semente', { d: '2026-12-02', c: 5, t: 5, s: 50 },
-    { today: '2026-12-02', index: INDEX, nowMs: NOW }).x, undefined);
-  assert.equal(C.judgeEntry('advento-2027:d29@semente', { d: '2026-12-02', c: 5, t: 5, s: 50 },
-    { today: '2026-12-02', index: INDEX, nowMs: NOW }).x, 'slug');
+test('isSeasonDaySlug accepts this or last year Advent, up to 28 days', () => {
+  const y = new Date(Date.now() - 3 * 3600 * 1000).getUTCFullYear();
+  const judge = (slug) => C.judgeEntry(`${slug}@semente`, { d: '2026-12-02', c: 5, t: 5, s: 50 },
+    { today: '2026-12-02', index: INDEX, nowMs: NOW }).x;
+  assert.equal(C.isSeasonDaySlug(`advento-${y}:d03`), true);
+  assert.equal(C.isSeasonDaySlug(`advento-${y - 1}:d03`), true);
+  assert.equal(C.isSeasonDaySlug(`advento-${y}:d29`), false);
+  assert.equal(C.isSeasonDaySlug('advento-1999:d03'), false);
+  assert.equal(C.isSeasonDaySlug('advento-9999:d03'), false);
+  assert.equal(judge('advento-9999:d03'), 'slug');
 });
 
 test('old builds map: only scenes of the catalog (or Caminhada days) count', () => {
@@ -505,4 +510,33 @@ test('made-up mode and out-of-window dates do not make new scenes or far months'
   assert.equal(record['gn-1@caminhada'].d, '2027-01-10');
   assert.equal(record['gn-1@caminhada'].cd, '2099-12-31');
   assert.deepEqual(months, ['2027-01']);
+});
+
+test('acceptLegacy: old map entry marked days late does not count', () => {
+  C.setIndexForTest({ steps: { a: 50, b: 50, c: 50 } });
+  const now = Date.parse('2026-12-31T15:00:00Z');
+  // Último dia do mês: o mês todo "jogado" de uma vez no mapa antigo.
+  const legacy = C.acceptLegacy({}, {}, { a: '2026-12-03', b: '2026-12-30', c: '2026-12-31', junk: '2026-12-31' }, now);
+  assert.equal(legacy.a.late, true);
+  assert.equal(legacy.b.late, undefined);
+  assert.equal(legacy.junk, undefined);
+  const raw = { a: '2026-12-03', b: '2026-12-30', c: '2026-12-31' };
+  assert.deepEqual(C.trustedCompletedOn({ legacy }, raw), { b: '2026-12-30', c: '2026-12-31' });
+  // Mesmo dia de novo não muda a entrada; app que mudou o dia não conta o velho.
+  assert.deepEqual(C.acceptLegacy(legacy, raw, raw, now + 86400000 * 5), legacy);
+  assert.deepEqual(C.trustedCompletedOn({ legacy }, { b: '2026-12-29' }), {});
+  // Sem registro ainda (antes da semente): o mapa do app.
+  assert.deepEqual(C.trustedCompletedOn({}, raw), raw);
+});
+
+test('acceptLog keeps only a few rejected entries per save', () => {
+  C.setIndexForTest({ steps: { real: 50 } });
+  const now = Date.parse('2026-12-20T15:00:00Z');
+  const log = {};
+  for (let i = 0; i < 500; i++) log[`junk${String(i).padStart(4, '0')}`] = { d: '2026-12-20', c: 1, t: 1, s: 10 };
+  log['x'.repeat(300)] = { d: '2026-12-20', c: 1, t: 1, s: 10 };
+  log['real@semente'] = { d: '2026-12-20', c: 1, t: 1, s: 10 };
+  const { record } = C.acceptLog({}, log, { nowMs: now, index: { steps: { real: 50 }, multipliers: {} } });
+  assert.equal(Object.keys(record).length, 51);
+  assert.ok(record['real@semente'] && !record['real@semente'].x);
 });

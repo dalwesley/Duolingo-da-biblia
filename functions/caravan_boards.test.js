@@ -91,7 +91,7 @@ test('changedReadMonths only flags months whose count or book changed', () => {
   assert.deepEqual(B.changedReadMonths({ 'gn:1': '2027-01-02' }, { 'gn:1': '2027-01-02' }, NOW), []);
 });
 
-test('syncReading writes chapters and book, deletes empty months', async () => {
+test('syncReading writes chapters and book; re-read next month keeps last month', async () => {
   const db = fakeDb({
     'caravanScenes/2026-12/readers/u1': { chapters: 1, book: 'gn' },
     'users/u1/server/readLog': { chapters: { 'gn:1|2026-12': { d: '2026-12-30', at: 1 } } },
@@ -104,14 +104,15 @@ test('syncReading writes chapters and book, deletes empty months', async () => {
     FV,
     NOW,
   );
-  assert.equal(db.docs.has('caravanScenes/2026-12/readers/u1'), false);
+  // Releitura em janeiro não tira o capítulo de dezembro (cada mês conta).
+  assert.equal(db.docs.get('caravanScenes/2026-12/readers/u1').chapters, 1);
   assert.deepEqual(db.docs.get('caravanScenes/2027-01/readers/u1'), {
     chapters: 3,
     book: 'êx',
     updatedAt: 'ts',
   });
   const log = db.docs.get('users/u1/server/readLog').chapters;
-  assert.equal('gn:1|2026-12' in log, false);
+  assert.deepEqual(log['gn:1|2026-12'], { d: '2026-12-30', at: 1 });
   assert.deepEqual(log['gn:1|2027-01'], { d: '2027-01-09', at: NOW });
 });
 

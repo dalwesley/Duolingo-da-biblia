@@ -612,3 +612,44 @@ test('pioneerCapAlert: near from 180, over above 200', () => {
   assert.equal(pioneerCapAlert(200), 'near');
   assert.equal(pioneerCapAlert(201), 'over');
 });
+
+test('app_user_id que não é uid não grava e não derruba o webhook', async () => {
+  const base = {
+    type: 'INITIAL_PURCHASE',
+    entitlement_ids: ['peregrino_plus'],
+    product_id: 'plus_annual',
+    expiration_at_ms: future,
+    environment: 'PRODUCTION',
+  };
+  assert.equal(RC.validUid('AbC_09-z'), 'AbC_09-z');
+  assert.equal(RC.validUid('k3JxQ9yZ0pW2mN8vB5tR7cL1dF4a'), 'k3JxQ9yZ0pW2mN8vB5tR7cL1dF4a');
+  for (const bad of ['a/b', 'users/x/server/revenuecat', '$RCAnonymousID:9', '', ' ', 'x'.repeat(129), 'a.b']) {
+    assert.equal(RC.validUid(bad), '', bad);
+    assert.equal(RC.plusStateFromEvent({ ...base, app_user_id: bad }), null, bad);
+  }
+  // Pioneiro com id ruim também não ocupa vaga.
+  assert.equal(
+    RC.pioneerSlotFromEvent({ ...base, type: 'NON_RENEWING_PURCHASE', product_id: 'plus_pioneer_lifetime', app_user_id: 'a/b' }),
+    null,
+  );
+  // Origem de transferência com id ruim fica de fora.
+  const t = RC.plusStateFromEvent({
+    ...base,
+    type: 'TRANSFER',
+    transferred_to: ['dest'],
+    transferred_from: ['x/y', 'orig'],
+  });
+  assert.deepEqual(t.also.map((a) => a.uid), ['orig']);
+  assert.equal(RC.badAppUserId({ app_user_id: 'a/b' }), 'a/b');
+  assert.equal(RC.badAppUserId({ app_user_id: '$RCAnonymousID:9' }), null);
+  assert.equal(RC.badAppUserId({ app_user_id: 'ok' }), null);
+
+  // applyEvent: nada a gravar (o handler responde 200 "ignored"), só o aviso.
+  const warned = [];
+  const db = { doc: () => { throw new Error('não devia tocar no Firestore'); } };
+  const out = await RC.applyEvent(db, { ...base, app_user_id: 'users/x/y' }, {
+    logger: { warn: (...a) => warned.push(a) },
+  });
+  assert.equal(out, null);
+  assert.equal(warned.length, 1);
+});

@@ -211,7 +211,7 @@ async function recountChallenges(db, uid, months, FieldValue) {
   }
   const list = [...ids];
   const [records, privs, states] = await Promise.all([
-    db.getAll(...list.map((id) => db.doc(`users/${id}/server/sceneSteps`)), { fieldMask: ['scenes'] }),
+    db.getAll(...list.map((id) => db.doc(`users/${id}/server/sceneSteps`)), { fieldMask: ['scenes', 'legacy'] }),
     db.getAll(...list.map((id) => db.doc(`users/${id}/private/data`)), {
       fieldMask: ['missionCompletedOn'],
     }),
@@ -222,7 +222,10 @@ async function recountChallenges(db, uid, months, FieldValue) {
     if (caravan.OFF_BOARD_STATES.has(states[i].exists ? states[i].get('state') : null)) return;
     people.set(id, {
       scenes: records[i].exists ? records[i].data().scenes || {} : {},
-      completedOn: privs[i].exists ? privs[i].data().missionCompletedOn || {} : {},
+      completedOn: caravan.trustedCompletedOn(
+        records[i].exists ? records[i].data() : null,
+        privs[i].exists ? privs[i].data().missionCompletedOn || {} : {},
+      ),
     });
   });
   for (const month of months) {

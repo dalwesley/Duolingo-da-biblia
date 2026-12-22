@@ -638,3 +638,77 @@ test('mensagens da equipe de uma conta: entregues e falhas, mais novas primeiro'
   assert.deepEqual(res.messages.map((m) => [m.id, m.status]), [['b', 'failed'], ['a', 'sent']]);
   await assert.rejects(M.moderate(deps(db, fakeAuth()), { uid: 'ed' }, { action: 'teamMessages', uid: 'u1' }), { code: 'permission-denied' });
 });
+
+// ---- Banimento nunca vira suspensão nem volta sozinho ----
+
+const { Timestamp } = require('firebase-admin/firestore');
+
+/** fakeDb com where('until', '<=') de verdade em moderation e transação. */
+function liftDb(seed) {
+  const db = fakeDb(seed);
+  const base = db.collection;
+  db.collection = (name) =>
+    name === 'moderation'
+      ? {
+          ...base(name),
+          where: (_f, _op, value) => ({
+            async get() {
+              const docs = [...db.docs]
+                .filter(([k, v]) => k.startsWith('moderation/') && v.until && v.until.toMillis() <= value.toMillis())
+                .map(([k, v]) => ({ id: k.split('/').pop(), ref: db.doc(k), data: () => v, get: (f) => v[f] }));
+              return { docs, size: docs.length, empty: !docs.length };
+            },
+          }),
+        }
+      : base(name);
+  db.runTransaction = async (fn) => {
+    const writes = [];
+    const out = await fn({ get: (ref) => ref.get(), set: (ref, data, opts) => writes.push([ref, data, opts]) });
+    for (const [ref, data, opts] of writes) await ref.set(data, opts);
+    return out;
+  };
+  return db;
+}
+
+test('suspender quem está banido é recusado (o banimento fica)', async () => {
+  const db = fakeDb({ ...seed, 'moderation/u1': { state: 'banned', until: null } });
+  const auth = fakeAuth();
+  await assert.rejects(
+    M.moderate(deps(db, auth), admin, { uid: 'u1', action: 'suspend', days: 7, reason: 'mais uma' }),
+    { code: 'failed-precondition' },
+  );
+  assert.equal(db.docs.get('moderation/u1').state, 'banned');
+  assert.equal(db.docs.get('moderation/u1').until, null);
+  assert.equal(auth.calls.length, 0);
+});
+
+test('liftExpired reativa suspensão vencida e nunca banimento', async () => {
+  const past = Timestamp.fromMillis(Date.now() - 1000);
+  const future = Timestamp.fromMillis(Date.now() + 86_400_000);
+  const db = liftDb({
+    'moderation/s1': { state: 'suspended', until: past },
+    'moderation/s2': { state: 'suspended', until: future },
+    // Banido com `until` velho (dado antigo): não volta.
+    'moderation/b1': { state: 'banned', until: past },
+  });
+  const auth = fakeAuth();
+  assert.equal(await M.liftExpired({ db, auth, logger }), 1);
+  assert.equal(db.docs.get('moderation/s1').state, 'active');
+  assert.equal(db.docs.get('moderation/s2').state, 'suspended');
+  assert.equal(db.docs.get('moderation/b1').state, 'banned');
+  assert.deepEqual(auth.calls, [['updateUser', 's1', { disabled: false }]]);
+});
+
+test('liftExpired: banida entre a consulta e a troca continua banida e desligada', async () => {
+  const past = Timestamp.fromMillis(Date.now() - 1000);
+  const db = liftDb({ 'moderation/u1': { state: 'suspended', until: past } });
+  const auth = fakeAuth();
+  // O banimento chega enquanto o login é religado.
+  auth.updateUser = async (uid, patch) => {
+    auth.calls.push(['updateUser', uid, patch]);
+    if (patch.disabled === false) db.docs.set('moderation/u1', { state: 'banned', until: null });
+  };
+  assert.equal(await M.liftExpired({ db, auth, logger }), 0);
+  assert.equal(db.docs.get('moderation/u1').state, 'banned');
+  assert.deepEqual(auth.calls.at(-1), ['updateUser', 'u1', { disabled: true }]);
+});

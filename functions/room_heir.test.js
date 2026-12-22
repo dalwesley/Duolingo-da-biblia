@@ -89,39 +89,81 @@ function fakeDb(seed = {}) {
   };
 }
 
-test('heirOrder: latest walk first, then earliest join, then createTime, then id', () => {
+/** Mês de Brasília de agora (linha da Caravana que o servidor lê). */
+const MONTH = new Date(Date.now() - 3 * 3600 * 1000).toISOString().slice(0, 7);
+const PREV = (() => {
+  const [y, m] = MONTH.split('-').map(Number);
+  return m === 1 ? `${y - 1}-12` : `${y}-${String(m - 1).padStart(2, '0')}`;
+})();
+const row = (uid, days, month = MONTH) => ({ [`caravanScenes/${month}/walkers/${uid}`]: { sceneDays: days } });
+
+test('heirOrder: latest server walk first, then earliest join, then createTime, then id', () => {
   const m = (id, data, createTime) => ({ id, data: () => data, createTime });
+  const walks = new Map([
+    ['a', '2026-12-01'],
+    ['b', '2026-12-10'],
+    ['c', '2026-12-10'],
+    ['owner', '2026-12-20'],
+  ]);
   const docs = [
-    m('a', { lastWalkDate: '2026-12-01', joinedAt: ts(1) }),
-    m('b', { lastWalkDate: '2026-12-10', joinedAt: ts(5) }),
-    m('c', { lastWalk: '2026-12-10', joinedAt: ts(2) }),
-    m('owner', { lastWalkDate: '2026-12-20' }),
+    m('a', { joinedAt: ts(1) }),
+    m('b', { joinedAt: ts(5) }),
+    m('c', { joinedAt: ts(2) }),
+    m('owner', {}),
   ];
-  assert.equal(H.pickHeir(docs, 'owner').id, 'c');
+  assert.equal(H.pickHeir(docs, 'owner', { walks }).id, 'c');
   // Sem joinedAt: hora em que o doc nasceu.
-  assert.equal(
-    H.pickHeir([m('x', { lastWalkDate: '2026-12-10' }, ts(9)), m('y', { lastWalkDate: '2026-12-10' }, ts(3))], 'o').id,
-    'y',
-  );
+  assert.equal(H.pickHeir([m('x', {}, ts(9)), m('y', {}, ts(3))], 'o').id, 'y');
   assert.equal(H.pickHeir([m('x', {}), m('w', {})], 'o').id, 'w');
   assert.equal(H.pickHeir([m('owner', {})], 'owner'), null);
-  // Data do futuro ou fora do formato não fura a fila.
+  // `lastWalkDate` que o membro escreve não fura a fila (nem amanhã, nem 9999).
   assert.equal(
-    H.pickHeir([m('f', { lastWalkDate: '9999-12-31' }), m('g', { lastWalkDate: '2026-12-01' }), m('h', { lastWalkDate: 'zzz' })], 'o').id,
-    'g',
+    H.pickHeir(
+      [m('f', { lastWalkDate: '9999-12-31' }, ts(5)), m('g', { lastWalkDate: '2026-12-22' }, ts(4)), m('h', {}, ts(3))],
+      'o',
+    ).id,
+    'h',
   );
   // Doc mais antigo no servidor vence um joinedAt escrito para trás.
-  assert.equal(
-    H.pickHeir([m('p', { joinedAt: ts(1) }, ts(9)), m('q', { joinedAt: ts(8) }, ts(3))], 'o').id,
-    'q',
-  );
+  assert.equal(H.pickHeir([m('p', { joinedAt: ts(1) }, ts(9)), m('q', { joinedAt: ts(8) }, ts(3))], 'o').id, 'q');
+});
+
+test('pickHeir: banned never inherits; suspended only when no one else is left', () => {
+  const m = (id, createTime) => ({ id, data: () => ({}), createTime });
+  const docs = [m('ban', ts(1)), m('sus', ts(2)), m('ok', ts(9))];
+  const states = new Map([
+    ['ban', 'banned'],
+    ['sus', 'suspended'],
+  ]);
+  assert.equal(H.pickHeir(docs, 'o', { states }).id, 'ok');
+  assert.equal(H.pickHeir([docs[0], docs[1]], 'o', { states }).id, 'sus');
+  assert.equal(H.pickHeir([docs[0]], 'o', { states }), null);
+});
+
+test('heirContext: last day from the server month row, previous month as fallback, capped at tomorrow', async () => {
+  const now = Date.parse('2026-12-21T12:00:00Z');
+  const db = fakeDb({
+    'caravanScenes/2026-12/walkers/a': { sceneDays: ['2026-12-02', '2026-12-20'] },
+    'caravanScenes/2026-12/walkers/far': { sceneDays: ['2026-12-03', '2026-12-30'] },
+    'caravanScenes/2026-11/walkers/b': { sceneDays: ['2026-11-28'] },
+    'moderation/b': { state: 'suspended' },
+  });
+  const { states, walks } = await H.heirContext(db, ['a', 'b', 'c', 'far'], now);
+  assert.equal(walks.get('a'), '2026-12-20');
+  assert.equal(walks.get('b'), '2026-11-28');
+  assert.equal(walks.has('c'), false);
+  assert.equal(walks.get('far'), '2026-12-03');
+  assert.equal(states.get('b'), 'suspended');
 });
 
 test('handOffRoom: heir becomes owner; empty room closes; not owner does nothing', async () => {
   const db = fakeDb({
     'rooms/R1': { ownerId: 'o', ownerName: 'Ola' },
-    'rooms/R1/members/a': { name: 'Ana', lastWalkDate: '2026-12-01' },
+    // Ana escreveu "amanhã" no próprio doc; o servidor viu Bia caminhar depois.
+    'rooms/R1/members/a': { name: 'Ana', lastWalkDate: '2099-01-01' },
     'rooms/R1/members/b': { name: 'Bia', lastWalkDate: '2026-12-09' },
+    ...row('a', [`${MONTH}-01`]),
+    ...row('b', [`${MONTH}-02`]),
     'rooms/R2': { ownerId: 'o', ownerName: 'Ola' },
     'rooms/R3': { ownerId: 'z' },
     'rooms/R4': { ownerId: 'o', closedAt: ts(1) },
@@ -160,6 +202,7 @@ test('leaveRooms (account deletion): hands off by heir order, deletes empty room
     'rooms/R1/members/o': { name: 'Ola' },
     'rooms/R1/members/a': { name: 'Ana', lastWalkDate: '2026-12-01' },
     'rooms/R1/members/b': { name: 'Bia', lastWalkDate: '2026-12-09' },
+    ...row('b', [`${PREV}-09`], PREV),
     'rooms/R1/removed/o': { by: 'x' },
     'rooms/R2': { ownerId: 'o' },
     'rooms/R2/members/o': { name: 'Ola' },
@@ -231,4 +274,18 @@ test('leaveRooms (account deletion): answers in a group already left are deleted
   await A.leaveRooms(db, 'o');
   assert.equal(db.docs.has('rooms/R1/answers/p_1/by/o'), false);
   assert.equal(db.docs.has('rooms/R1/answers/p_1/by/z'), true);
+});
+
+test('handOffRoom skips a banned or suspended member', async () => {
+  const db = fakeDb({
+    'rooms/R1': { ownerId: 'o', ownerName: 'Ola' },
+    'rooms/R1/members/a': { name: 'Ana', __createTime: ts(1) },
+    'rooms/R1/members/b': { name: 'Bia', __createTime: ts(2) },
+    'rooms/R1/members/c': { name: 'Cid', __createTime: ts(3) },
+    ...row('a', [`${MONTH}-05`]),
+    'moderation/a': { state: 'banned' },
+    'moderation/b': { state: 'suspended' },
+  });
+  assert.equal(await H.handOffRoom(db, db.doc('rooms/R1'), 'o'), 'handed');
+  assert.equal(db.docs.get('rooms/R1').ownerId, 'c');
 });

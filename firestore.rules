@@ -624,6 +624,10 @@ service cloud.firestore {
         && resource.data.ownerId == request.auth.uid
         && request.resource.data.get('pilot', false)
             == resource.data.get('pilot', false)
+        // Hora de criar não muda: data no futuro reabria a janela de apagar
+        // (5 min) e o líder apagava o grupo de todos.
+        && request.resource.data.get('createdAt', null)
+            == resource.data.get('createdAt', null)
         && (request.resource.data.ownerId == resource.data.ownerId
             || isRoomMember(request.resource.data.ownerId))
         && request.resource.data.get('memberCount', -1)
@@ -824,6 +828,8 @@ service cloud.firestore {
             || (resource.data.get('guestId', null) == null
                 && request.resource.data.guestId == request.auth.uid
                 && request.auth.uid != resource.data.hostId
+                // Bloqueado pelo dono não entra nem com o código.
+                && !blockedBy(resource.data.hostId)
                 // Quem entra marca a hora de entrar (app 1.0.48+): o período
                 // da dupla começa aqui, não na criação.
                 && request.resource.data.get('guestJoinedAt', null) == request.time))
@@ -1022,8 +1028,11 @@ service cloud.firestore {
             // Desafio Fornalha: aceitar só até o dia acabar (meia-noite de
             // Brasília). Depois os placares já são conhecidos.
             && (resource.data.get('kind', 'scenes') != 'fornalha'
-                || request.time < timestamp.value(resource.data.fornalhaDay + 'T03:00:00Z')
-                     + duration.value(1, 'd')))
+                || (request.time < timestamp.value(resource.data.fornalhaDay + 'T03:00:00Z')
+                      + duration.value(1, 'd')
+                    // Quem já jogou o dia viu o placar do desafiante: aceitar
+                    // só depois de ganhar era aposta sem risco.
+                    && !exists(/databases/$(database)/documents/fornalha/$(resource.data.fornalhaDay)/players/$(request.auth.uid)))))
         || (resource.data.status == 'pending'
             && request.resource.data.status == 'declined')
         || (resource.data.status == 'active'
@@ -1333,7 +1342,12 @@ service cloud.firestore {
       allow read: if isSignedIn() && request.auth.uid == uid;
       allow write: if isSignedIn()
         && request.auth.uid == uid
-        && privateGiftedTrailsOk();
+        && privateGiftedTrailsOk()
+        // Registro de cenas do app: o app guarda 70 dias. Mapa gigante só
+        // servia para o servidor falhar ao aceitar.
+        && (!('sceneLog' in request.resource.data)
+            || (request.resource.data.sceneLog is map
+                && request.resource.data.sceneLog.size() <= 3000));
     }
 
     // Passe de trilha (Peregrino+): quem assina libera 1 trilha por mês
@@ -1602,7 +1616,9 @@ service cloud.firestore {
       allow write: if isContentEditor();
     }
     match /content_meta/{id} {
-      allow read: if true;
+      // Fila e sorteio da Fornalha: só o servidor (davam para prever as
+      // perguntas de amanhã).
+      allow read: if !(id in ['fornalha_pool', 'fornalha_state']) || isContentEditor();
       // Trava do 1º admin e aviso de versão do app: só admin. Editor que
       // apagasse a trava criaria um admin novo; o aviso força atualização.
       allow write: if isContentEditor()

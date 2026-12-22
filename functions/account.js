@@ -330,6 +330,47 @@ async function fornalhaRefs(db, uid) {
   return refs;
 }
 
+/** Dias que a cena do Advento pode ter (firestore.rules: day <= 40). */
+const SEASON_MAX_DAYS = 40;
+
+/**
+ * Prêmio do Advento (advent.js), em cada campanha de `seasonWalks`: a prova
+ * (`proof/{uid}`), o prêmio (`rewards/{uid}`), a foto do dia 1
+ * (`roster/{uid}`) e as cenas do dia (`scenes/{uid}_{dia}`) somem; o uid sai
+ * da lista dos grupos da foto (`groups/{código}.members`) e das duplas de
+ * quem estava com ele (`roster/{outro}.pairs`). O `walkers/{uid}` sai com
+ * os placares ([rankingRefs]). Devolve quantas campanhas tinham algo.
+ */
+async function forgetSeasonWalks(db, uid) {
+  let touched = 0;
+  for (const walk of await db.collection('seasonWalks').listDocuments()) {
+    const rosterRef = walk.collection('roster').doc(uid);
+    const roster = await rosterRef.get();
+    const pairs = roster.exists && Array.isArray(roster.get('pairs')) ? roster.get('pairs') : [];
+    for (const other of pairs) {
+      if (typeof other !== 'string' || !other || other === uid) continue;
+      const ref = walk.collection('roster').doc(other);
+      const snap = await ref.get();
+      const list = snap.exists && Array.isArray(snap.get('pairs')) ? snap.get('pairs') : null;
+      if (list && list.includes(uid)) await ref.update({ pairs: list.filter((m) => m !== uid) });
+    }
+    const groups = await walk.collection('groups').where('members', 'array-contains', uid).get();
+    for (const g of groups.docs) {
+      const members = (g.get('members') || []).filter((m) => m !== uid);
+      await g.ref.update({ members, size: members.length });
+    }
+    const refs = [
+      walk.collection('proof').doc(uid),
+      walk.collection('rewards').doc(uid),
+      rosterRef,
+    ];
+    for (let day = 1; day <= SEASON_MAX_DAYS; day++) refs.push(walk.collection('scenes').doc(`${uid}_${day}`));
+    await deleteRefs(db, refs);
+    if (roster.exists || groups.docs.length) touched++;
+  }
+  return touched;
+}
+
 /**
  * Indicação: a linha de quem convidou que mostra esta pessoa
  * (`referralRewards/{quemConvidou}/people/{uid}`, com o nome). A marca de
@@ -443,6 +484,8 @@ async function purgeUserData(db, uid, logger) {
     ['convites', async () => deleteRefs(db, await participantDocs(db, 'roomInvites', uid))],
     ['convites de companhia', async () => deleteRefs(db, await participantDocs(db, 'companionInvites', uid))],
     ['fornalha', async () => deleteRefs(db, await fornalhaRefs(db, uid))],
+    // Prova, prêmio e foto do Advento; sai dos grupos e duplas da foto.
+    ['advento', () => forgetSeasonWalks(db, uid)],
     ['esquinas', async () => deleteRefs(db, await participantDocs(db, 'corners', uid))],
     ['passes', async () => deleteRefs(db, await trailGiftRefs(db, uid))],
     ['passes recebidos', () => detachReceivedGifts(db, uid)],
@@ -477,5 +520,6 @@ module.exports = {
   liveBoardRefs,
   closePendingInvites,
   fornalhaRefs,
+  forgetSeasonWalks,
   forgetReferral,
 };
