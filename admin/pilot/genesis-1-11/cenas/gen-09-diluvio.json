@@ -367,46 +367,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 6:7 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 6:7 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 6:7 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 6:7 a Gênesis 6:6?",
+      "prompt": "Que palavra liga Gênesis 6:7 a Gênesis 6:6?",
+      "cue": "Que palavra liga Gênesis 6:7 a Gênesis 6:6?",
       "verseRef": "Gênesis 6:7",
       "passageText": "Disse o Senhor: Farei desaparecer da face da terra o homem que criei, desde o homem até os animais, os répteis e as aves dos céus; pois me arrependo de tê-los criado.",
       "passageA": {
         "ref": "Gênesis 6:7",
-        "text": "Farei desaparecer da face da terra o homem que criei"
+        "text": "Farei desaparecer da face da terra o homem que criei, desde o homem até os animais, os répteis e as aves dos céus; pois me arrependo de tê-los criado."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O juízo de Deus vem depois de ele ver a maldade que tomou conta da terra."
+        "ref": "Gênesis 6:6",
+        "text": "Então, o Senhor se arrependeu de ter criado o homem na terra, e isso lhe pesou no coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus ignora a violência"
+          "text": "Deus age sem sentir nada"
         },
         {
           "id": "b",
-          "text": "Deus julga a maldade humana"
+          "text": "Deus esquece o que criou"
         },
         {
           "id": "c",
-          "text": "Deus destrói sem motivo"
+          "text": "Deus sente dor diante do mal"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Farei desaparecer da face da terra o homem que criei",
-      "feedbackCorrect": "O anúncio de 6:7 responde ao que Deus viu em 6:5: a maldade que dominava a terra.",
+      "correctOptionId": "c",
+      "evidenceSpan": "pois me arrependo de tê-los criado",
+      "feedbackCorrect": "\"Arrepender\" está nos dois: o juízo vem de um Deus que sofre com o mal.",
       "feedbackWrong": {
-        "a": "Deus não ignora: ele vê a maldade e responde a ela.",
-        "c": "O texto dá o motivo: a maldade do ser humano, vista por Deus em 6:5."
+        "a": "Gênesis 6:6 diz que isso pesou no coração de Deus.",
+        "b": "Deus lembra do que criou; é por isso que sofre."
       },
-      "hint": "Lembre o que o Senhor viu no versículo 5.",
-      "learningObjective": "Ligar o anúncio do juízo à maldade que Deus viu.",
+      "hint": "Veja o que Gênesis 6:6 diz sobre o coração de Deus.",
+      "learningObjective": "Ver que o juízo do dilúvio vem de um Deus que sofre com o mal.",
       "evidence": [
-        "Gênesis 6:7"
+        "Gênesis 6:7",
+        "Gênesis 6:6"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "desaparecer",
+          "aves",
+          "me arrependo"
+        ],
+        "b": [
+          "se arrependeu",
+          "pesou",
+          "coração"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "O versículo anterior mostra a dor de Deus: o mal do homem pesou no coração dele."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-09-diluvio-01",
@@ -627,7 +645,7 @@
       "passageText": "Estas são as gerações de Noé: Noé era um homem justo e íntegro entre os seus contemporâneos; Noé andava com Deus.",
       "passageA": {
         "ref": "Gênesis 6:9",
-        "text": "Noé andava com Deus."
+        "text": "Noé era um homem justo e íntegro entre os seus contemporâneos; Noé andava com Deus."
       },
       "passageB": {
         "ref": "Hebreus 11:7",
@@ -660,7 +678,24 @@
         "Gênesis 6:9",
         "Hebreus 11:7"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "íntegro",
+          "contemporâneos",
+          "andava com Deus"
+        ],
+        "b": [
+          "Pela fé",
+          "arca",
+          "salvação"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Andar com Deus, em Gênesis, é o que Hebreus chama de fé: confiar no que não se vê."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-09-diluvio-01",
@@ -887,7 +922,7 @@
       },
       "passageB": {
         "ref": "Isaías 54:9",
-        "text": "jurei que as águas de Noé não mais inundariam a terra"
+        "text": "jurei que as águas de Noé não mais inundariam a terra; e assim jurei que não mais me irarei contra ti, nem te repreenderei"
       },
       "options": [
         {
@@ -916,7 +951,25 @@
         "Gênesis 9:13",
         "Isaías 54:9–10"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "arco",
+          "nuvens",
+          "aliança"
+        ],
+        "b": [
+          "jurei",
+          "irarei",
+          "repreenderei"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "O arco é o sinal da aliança; Isaías lembra que Deus jurou e cumpre o que prometeu.",
+        "ask": true
+      }
     }
   ]
 }

@@ -367,46 +367,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 11:8 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 11:8 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 11:8 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 11:8 a Salmos 127:1?",
+      "prompt": "Que palavra liga Gênesis 11:8 a Salmos 127:1?",
+      "cue": "Que palavra liga Gênesis 11:8 a Salmos 127:1?",
       "verseRef": "Gênesis 11:8",
       "passageText": "Assim, o Senhor os dispersou dali sobre a face da terra, e cessaram de edificar a cidade.",
       "passageA": {
         "ref": "Gênesis 11:8",
-        "text": "cessaram de edificar a cidade"
+        "text": "Assim, o Senhor os dispersou dali sobre a face da terra, e cessaram de edificar a cidade."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A cidade que o povo começou a construir nunca foi terminada."
+        "ref": "Salmos 127:1",
+        "text": "Se o Senhor não edificar a casa, em vão trabalham os que a edificam"
       },
       "options": [
         {
           "id": "a",
-          "text": "A obra ficou sem terminar"
+          "text": "Construir sem Deus não se sustenta"
         },
         {
           "id": "b",
-          "text": "O povo concluiu a cidade"
+          "text": "Toda construção agrada a Deus"
         },
         {
           "id": "c",
-          "text": "A torre chegou aos céus"
+          "text": "O povo terminou a cidade"
         }
       ],
       "correctOptionId": "a",
       "evidenceSpan": "cessaram de edificar a cidade",
-      "feedbackCorrect": "\"Cessaram de edificar\": o grande projeto parou no meio do caminho.",
+      "feedbackCorrect": "\"Edificar\" está nos dois: obra feita sem o Senhor fica pela metade.",
       "feedbackWrong": {
-        "b": "O povo foi dispersado e parou de edificar; a cidade não foi concluída.",
-        "c": "O texto não diz que a torre chegou aos céus; diz que a obra parou."
+        "b": "O salmo diz o contrário: sem o Senhor, o trabalho é em vão.",
+        "c": "Gênesis 11:8 diz que eles pararam de edificar."
       },
-      "hint": "Veja o que acontece com a construção no fim do versículo.",
-      "learningObjective": "Ligar Gênesis 11:8 ao fim do projeto de Babel.",
+      "hint": "Veja o que acontece com a obra feita sem o Senhor.",
+      "learningObjective": "Ligar a cidade inacabada de Babel ao aviso do salmo.",
       "evidence": [
-        "Gênesis 11:8"
+        "Gênesis 11:8",
+        "Salmos 127:1"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "dispersou",
+          "terra",
+          "edificar"
+        ],
+        "b": [
+          "edificar",
+          "casa",
+          "trabalham"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Babel tentou edificar sem Deus; o salmo avisa: sem o Senhor, edificar é em vão."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-10-babel-01",
@@ -627,11 +645,11 @@
       "passageText": "Por isso, a cidade recebeu o nome de Babel, pois ali o Senhor confundiu a língua de toda a terra e dali o Senhor os dispersou por toda a superfície dela.",
       "passageA": {
         "ref": "Gênesis 11:9",
-        "text": "dali o Senhor os dispersou por toda a superfície dela"
+        "text": "a cidade recebeu o nome de Babel, pois ali o Senhor confundiu a língua de toda a terra e dali o Senhor os dispersou"
       },
       "passageB": {
         "ref": "Lucas 1:51",
-        "text": "dispersou os orgulhosos que alimentavam pensamentos soberbos em seus corações"
+        "text": "Com seu braço, agiu valorosamente; dispersou os orgulhosos que alimentavam pensamentos soberbos em seus corações."
       },
       "options": [
         {
@@ -660,7 +678,24 @@
         "Gênesis 11:9",
         "Lucas 1:51"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "nome",
+          "confundiu",
+          "dispersou"
+        ],
+        "b": [
+          "braço",
+          "dispersou",
+          "corações"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "Em Babel e no cântico de Maria, Deus faz o mesmo: dispersa quem se exalta."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-10-babel-01",
@@ -883,11 +918,11 @@
       "passageText": "Disseram: Venham, edifiquemos uma cidade e uma torre cujo topo chegue até os céus e façamos um nome para nós, para que não sejamos espalhados por toda a terra.",
       "passageA": {
         "ref": "Gênesis 11:4",
-        "text": "façamos um nome para nós"
+        "text": "edifiquemos uma cidade e uma torre cujo topo chegue até os céus e façamos um nome para nós, para que não sejamos espalhados por toda a terra."
       },
       "passageB": {
         "ref": "Gênesis 12:2",
-        "text": "engrandecendo o seu nome"
+        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
       },
       "options": [
         {
@@ -916,7 +951,25 @@
         "Gênesis 11:4",
         "Gênesis 12:2"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "torre",
+          "nome",
+          "espalhados"
+        ],
+        "b": [
+          "grande nação",
+          "abençoarei",
+          "nome"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Babel quis fazer um nome sozinha; a Abrão, é Deus quem promete engrandecer o nome.",
+        "ask": true
+      }
     }
   ]
 }

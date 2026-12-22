@@ -46,6 +46,7 @@ import 'lesson_screen.dart';
 import 'paywall_screen.dart';
 import 'room_reveal_screen.dart';
 import 'support_screen.dart';
+import 'gesture_lab_screen.dart';
 import 'weekly_review_screen.dart';
 import 'year_review_screen.dart';
 import '../data/year_review.dart';
@@ -569,6 +570,17 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                         toggle(
                           'Assinante Pioneiro (simulado, selo próprio)',
                           sub.hasPioneerBadge,
+                      section('Gestos', [
+                        line(
+                          'Cada gesto sozinho, em cada modo: os de hoje com '
+                          'perguntas reais do banco, e a Ponte de palavras e '
+                          'o Ligar pares (Travessia) com exemplos.',
+                        ),
+                        button(
+                          'Abrir laboratório de gestos',
+                          () => _open(const GestureLabScreen()),
+                        ),
+                      ]),
                           (v) => sub.debugSetPlus(v, pioneer: true),
                         ),
                         toggle(

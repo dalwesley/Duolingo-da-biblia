@@ -352,9 +352,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 1:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 1:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 1:1 a João 1:1?",
+      "prompt": "Que palavra liga Gênesis 1:1 a João 1:1?",
+      "cue": "Que palavra liga Gênesis 1:1 a João 1:1?",
       "verseRef": "Gênesis 1:1",
       "passageText": "No princípio, Deus criou os céus e a terra.",
       "passageA": {
@@ -362,36 +362,54 @@
         "text": "No princípio, Deus criou os céus e a terra."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Antes de qualquer coisa existir, já havia Deus."
+        "ref": "João 1:1",
+        "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "A terra sempre existiu"
+          "text": "Os dois contam o fim do mundo"
         },
         {
           "id": "b",
-          "text": "Deus existe antes de tudo"
+          "text": "Os dois falam do começo de tudo"
         },
         {
           "id": "c",
-          "text": "O mundo começa por acaso"
+          "text": "Os dois descrevem um dia comum"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "No princípio, Deus criou",
-      "feedbackCorrect": "\"No princípio, Deus\": ele já está lá quando tudo começa.",
+      "evidenceSpan": "No princípio",
+      "feedbackCorrect": "\"No princípio\" abre os dois textos: antes de tudo existir, Deus já estava lá.",
       "feedbackWrong": {
-        "a": "A terra tem começo; só Deus está antes dele.",
-        "c": "O texto dá um autor ao começo: Deus criou."
+        "a": "Os dois olham para o começo, não para o fim.",
+        "c": "\"No princípio\" vem antes de qualquer dia existir."
       },
-      "hint": "Veja quem já está presente no princípio.",
-      "learningObjective": "Ligar Gênesis 1:1 à ideia de que Deus precede tudo.",
+      "hint": "Compare as primeiras palavras de cada texto.",
+      "learningObjective": "Notar que João abre com as mesmas palavras de Gênesis.",
       "evidence": [
-        "Gênesis 1:1"
+        "Gênesis 1:1",
+        "João 1:1"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "princípio",
+          "criou",
+          "terra"
+        ],
+        "b": [
+          "princípio",
+          "Verbo",
+          "estava"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João abre com as palavras de Gênesis: antes de tudo existir, o Verbo já estava com Deus."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-01-criador-01",
@@ -645,7 +663,24 @@
       },
       "hint": "Compare o verbo que abre os dois trechos.",
       "learningObjective": "Relacionar a criação pela palavra em Gênesis e nos Salmos.",
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "Disse",
+          "Deus",
+          "luz"
+        ],
+        "b": [
+          "falou",
+          "tudo",
+          "se fez"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus diz e a coisa acontece: a palavra dele basta para criar."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-01-criador-01",
@@ -872,7 +907,7 @@
       },
       "passageB": {
         "ref": "João 1:3",
-        "text": "Todas as coisas foram feitas por meio dele, e, sem ele, nada do que foi feito se fez."
+        "text": "Todas as coisas foram feitas por meio dele, e, sem ele, nada"
       },
       "options": [
         {
@@ -901,7 +936,25 @@
       },
       "hint": "Veja o que João diz sobre por meio de quem tudo foi feito.",
       "learningObjective": "Ligar a criação de Gênesis à pessoa de Cristo, como o NT faz.",
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "princípio",
+          "criou",
+          "céus"
+        ],
+        "b": [
+          "feitas",
+          "por meio dele",
+          "sem ele"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Gênesis diz que Deus criou; João mostra que tudo foi feito por meio do Verbo.",
+        "ask": true
+      }
     }
   ]
 }

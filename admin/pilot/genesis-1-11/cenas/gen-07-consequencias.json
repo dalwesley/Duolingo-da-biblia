@@ -363,23 +363,23 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 3:19 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 3:19 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 3:19 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 3:19 a Eclesiastes 3:20?",
+      "prompt": "Que palavra liga Gênesis 3:19 a Eclesiastes 3:20?",
+      "cue": "Que palavra liga Gênesis 3:19 a Eclesiastes 3:20?",
       "verseRef": "Gênesis 3:19",
       "passageText": "No suor do teu rosto comerás o teu pão, até que tornes à terra, pois dela foste formado; porque tu és pó e ao pó tornarás.",
       "passageA": {
         "ref": "Gênesis 3:19",
-        "text": "porque tu és pó e ao pó tornarás"
+        "text": "até que tornes à terra, pois dela foste formado; porque tu és pó e ao pó tornarás."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus formou o homem do pó da terra (Gn 2:7) e avisou que, se comesse da árvore, morreria (Gn 2:17)."
+        "ref": "Eclesiastes 3:20",
+        "text": "Todos vão para o mesmo lugar; todos foram feitos do pó e ao pó voltarão."
       },
       "options": [
         {
           "id": "a",
-          "text": "Pó é só sinal de humildade"
+          "text": "O corpo humano não tem valor"
         },
         {
           "id": "b",
@@ -387,24 +387,40 @@
         },
         {
           "id": "c",
-          "text": "O corpo humano não tem valor"
+          "text": "Pó é só sinal de humildade"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "tu és pó e ao pó tornarás",
-      "feedbackCorrect": "Voltar ao pó é morrer: o aviso de Gênesis 2:17 se cumpre na vida humana.",
+      "evidenceSpan": "porque tu és pó e ao pó tornarás",
+      "feedbackCorrect": "\"Pó\" liga os dois: depois da queda, todo ser humano volta ao pó.",
       "feedbackWrong": {
-        "a": "Não é só humildade: \"ao pó tornarás\" anuncia o fim da vida.",
-        "c": "O texto fala de morte, não de desprezo pelo corpo que Deus formou."
+        "a": "Os textos falam da morte, não de desprezo pelo corpo.",
+        "c": "Aqui o pó fala da morte que chega a todos."
       },
-      "hint": "Compare de onde o homem veio com para onde ele vai.",
-      "learningObjective": "Ligar Gênesis 3:19 ao aviso de morte dado em Gênesis 2:17.",
+      "hint": "Veja para onde o ser humano volta nos dois textos.",
+      "learningObjective": "Ligar a sentença do Éden à morte de todo ser humano.",
       "evidence": [
         "Gênesis 3:19",
-        "Gênesis 2:7",
-        "Gênesis 2:17"
+        "Eclesiastes 3:20"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "terra",
+          "formado",
+          "pó"
+        ],
+        "b": [
+          "mesmo lugar",
+          "pó",
+          "voltarão"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "O Eclesiastes repete a sentença do Éden: viemos do pó e ao pó voltamos."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-07-consequencias-01",
@@ -625,11 +641,11 @@
       "passageText": "E disse ao homem: Visto que você atendeu à voz de sua mulher e comeu da árvore da qual eu lhe ordenei dizendo: Não comerá dela, maldita é a terra por sua causa; com fadigas você obterá dela o sustento todos os dias da sua vida",
       "passageA": {
         "ref": "Gênesis 3:17",
-        "text": "maldita é a terra por sua causa"
+        "text": "maldita é a terra por sua causa; com fadigas você obterá dela o sustento todos os dias da sua vida"
       },
       "passageB": {
         "ref": "Romanos 8:20",
-        "text": "Pois a criação está sujeita à futilidade não por sua própria vontade"
+        "text": "Pois a criação está sujeita à futilidade não por sua própria vontade mas devido àquele que a sujeitou,"
       },
       "options": [
         {
@@ -658,7 +674,24 @@
         "Gênesis 3:17",
         "Romanos 8:20"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "terra",
+          "sustento",
+          "dias"
+        ],
+        "b": [
+          "criação",
+          "vontade",
+          "sujeitou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A terra amaldiçoada em Gênesis é a criação sujeita à futilidade que Paulo descreve."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-07-consequencias-01",
@@ -882,11 +915,11 @@
       "passageText": "Porei inimizade entre ti e a mulher, entre a tua descendência e a dela; o descendente dela te ferirá a cabeça, e tu lhe ferirás o calcanhar.",
       "passageA": {
         "ref": "Gênesis 3:15",
-        "text": "o descendente dela te ferirá a cabeça"
+        "text": "Porei inimizade entre ti e a mulher, entre a tua descendência e a dela; o descendente dela te ferirá a cabeça, e tu lhe ferirás o calcanhar."
       },
       "passageB": {
         "ref": "Romanos 16:20",
-        "text": "o Deus da paz, em breve, esmagará debaixo dos vossos pés a Satanás"
+        "text": "E o Deus da paz, em breve, esmagará debaixo dos vossos pés a Satanás. A graça de nosso Senhor Jesus Cristo esteja convosco."
       },
       "options": [
         {
@@ -915,7 +948,25 @@
         "Gênesis 3:15",
         "Romanos 16:20"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "inimizade",
+          "mulher",
+          "cabeça"
+        ],
+        "b": [
+          "graça",
+          "esmagará",
+          "convosco"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "A promessa do Éden se cumpre: Deus esmagará a cabeça do mal.",
+        "ask": true
+      }
     }
   ]
 }

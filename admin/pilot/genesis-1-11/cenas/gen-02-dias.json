@@ -379,46 +379,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 1:25 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 1:25 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 1:25 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 1:25 a Salmos 145:9?",
+      "prompt": "Que palavra liga Gênesis 1:25 a Salmos 145:9?",
+      "cue": "Que palavra liga Gênesis 1:25 a Salmos 145:9?",
       "verseRef": "Gênesis 1:25",
       "passageText": "E Deus fez os animais selvagens da terra segundo suas espécies, e o gado conforme suas espécies, e todos os répteis da terra conforme suas espécies; e Deus viu que isso era bom.",
       "passageA": {
         "ref": "Gênesis 1:25",
-        "text": "e Deus viu que isso era bom"
+        "text": "e todos os répteis da terra conforme suas espécies; e Deus viu que isso era bom"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Ao longo dos dias, Deus olha para o que fez e dá o seu parecer."
+        "ref": "Salmos 145:9",
+        "text": "O Senhor é bom para todos, e as suas ternuras alcançam todas as suas obras."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus aprova o que fez"
+          "text": "O medo diante dos animais"
         },
         {
           "id": "b",
-          "text": "Deus corrige o que falhou"
+          "text": "A obra que Deus abandonou"
         },
         {
           "id": "c",
-          "text": "Deus deixa a obra de lado"
+          "text": "Deus bom, obra boa"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "evidenceSpan": "e Deus viu que isso era bom",
-      "feedbackCorrect": "\"Deus viu que isso era bom\": o parecer de Deus sobre a obra é de aprovação.",
+      "feedbackCorrect": "\"Bom\" aparece nos dois: Deus é bom, e a obra dele também é.",
       "feedbackWrong": {
-        "b": "Não há correção: o texto diz que era bom.",
-        "c": "Deus olha para a obra; não a abandona."
+        "a": "Nenhum dos textos fala de medo; os dois falam do que é bom.",
+        "b": "Deus olha para a obra e a aprova; não a abandona."
       },
-      "hint": "Veja o que Deus faz no fim do versículo.",
-      "learningObjective": "Ligar o refrão \"era bom\" à aprovação de Deus.",
+      "hint": "Veja o parecer de Deus no fim de Gênesis 1:25.",
+      "learningObjective": "Ver que o \"bom\" de Gênesis ecoa no louvor dos salmos.",
       "evidence": [
-        "Gênesis 1:25"
+        "Gênesis 1:25",
+        "Salmos 145:9"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "répteis",
+          "espécies",
+          "bom"
+        ],
+        "b": [
+          "Senhor",
+          "bom",
+          "ternuras"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "O salmo repete o parecer de Gênesis: o Senhor é bom, e é bom o que ele faz."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-02-dias-01",
@@ -639,11 +657,11 @@
       "passageText": "E Deus chamou a luz de Dia e as trevas de Noite. E houve tarde e manhã, o primeiro dia.",
       "passageA": {
         "ref": "Gênesis 1:5",
-        "text": "E Deus chamou a luz de Dia e as trevas de Noite."
+        "text": "E Deus chamou a luz de Dia e as trevas de Noite. E houve tarde e manhã, o primeiro dia."
       },
       "passageB": {
         "ref": "Salmos 74:16",
-        "text": "Teu é o dia; e tua é a noite"
+        "text": "Teu é o dia; e tua é a noite; a luz e o sol, tu os formaste."
       },
       "options": [
         {
@@ -672,7 +690,24 @@
         "Gênesis 1:5",
         "Salmos 74:16"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "chamou",
+          "tarde",
+          "primeiro"
+        ],
+        "b": [
+          "dia",
+          "sol",
+          "formaste"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem dá nome ao Dia é o dono dele: o salmo diz \"Teu é o dia\"."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-02-dias-01",
@@ -895,11 +930,11 @@
       "passageText": "E Deus disse: \"Que as águas se encham de enxames abundantes de seres vivos, e que as aves voem sobre a face do firmamento dos céus.\"",
       "passageA": {
         "ref": "Gênesis 1:20",
-        "text": "Que as águas se encham de enxames abundantes de seres vivos"
+        "text": "Que as águas se encham de enxames abundantes de seres vivos, e que as aves voem sobre a face do firmamento dos céus."
       },
       "passageB": {
         "ref": "Isaías 45:18",
-        "text": "não a criou para ser um caos, mas para que fosse habitada"
+        "text": "o Deus que formou a terra e a estabeleceu; não a criou para ser um caos, mas para que fosse habitada"
       },
       "options": [
         {
@@ -928,7 +963,25 @@
         "Gênesis 1:20",
         "Isaías 45:18"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "águas",
+          "se encham",
+          "firmamento"
+        ],
+        "b": [
+          "formou",
+          "estabeleceu",
+          "habitada"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Deus enche águas e céus de vida porque fez a terra para ser habitada, não vazia.",
+        "ask": true
+      }
     }
   ]
 }

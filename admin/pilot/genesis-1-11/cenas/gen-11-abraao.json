@@ -363,9 +363,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 12:5 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 12:5 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 12:5 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 12:5 a Gênesis 17:8?",
+      "prompt": "Que palavra liga Gênesis 12:5 a Gênesis 17:8?",
+      "cue": "Que palavra liga Gênesis 12:5 a Gênesis 17:8?",
       "verseRef": "Gênesis 12:5",
       "passageText": "E Abrão levou consigo Sarai, sua esposa, e Ló, filho de seu irmão, e todos os bens que haviam adquirido, assim como as pessoas que lhes acresceram em Harã. Partiram em direção à terra de Canaã e lá chegaram.",
       "passageA": {
@@ -373,36 +373,54 @@
         "text": "Partiram em direção à terra de Canaã e lá chegaram."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "A terra que Deus prometeu mostrar a Abrão tem nome: Canaã."
+        "ref": "Gênesis 17:8",
+        "text": "E eu te darei a ti e à tua descendência a terra onde tens peregrinado, toda a terra de Canaã, em possessão perpétua"
       },
       "options": [
         {
           "id": "a",
-          "text": "Abrão fica em Harã"
-        },
-        {
-          "id": "b",
           "text": "Abrão volta para Ur"
         },
         {
+          "id": "b",
+          "text": "Abrão chega à promessa"
+        },
+        {
           "id": "c",
-          "text": "Abrão chega a Canaã"
+          "text": "Abrão fica em Harã"
         }
       ],
-      "correctOptionId": "c",
-      "evidenceSpan": "Partiram em direção à terra de Canaã e lá chegaram",
-      "feedbackCorrect": "A viagem termina no destino: \"Partiram em direção à terra de Canaã e lá chegaram\".",
+      "correctOptionId": "b",
+      "evidenceSpan": "Partiram em direção à terra de Canaã",
+      "feedbackCorrect": "\"Canaã\" está nos dois: Abrão chega à terra que Deus promete dar a ele.",
       "feedbackWrong": {
-        "a": "Abrão deixa Harã (12:4) e chega a Canaã (12:5).",
-        "b": "Abrão não volta atrás; segue em direção a Canaã."
+        "a": "Gênesis 12:5 diz que eles chegaram a Canaã, não a Ur.",
+        "c": "Eles partiram de Harã e chegaram a Canaã."
       },
-      "hint": "Veja o destino citado no fim do versículo.",
-      "learningObjective": "Ligar a partida de Abrão à chegada em Canaã.",
+      "hint": "Veja o nome da terra nos dois textos.",
+      "learningObjective": "Ligar a chegada de Abrão a Canaã à promessa da terra.",
       "evidence": [
-        "Gênesis 12:5"
+        "Gênesis 12:5",
+        "Gênesis 17:8"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "Partiram",
+          "Canaã",
+          "chegaram"
+        ],
+        "b": [
+          "darei",
+          "Canaã",
+          "perpétua"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "A terra onde Abrão chega é a mesma que Deus promete dar à sua descendência."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-11-abraao-01",
@@ -623,7 +641,7 @@
       "passageText": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara, e Ló o acompanhou. Abrão contava setenta e cinco anos ao deixar Harã.",
       "passageA": {
         "ref": "Gênesis 12:4",
-        "text": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara"
+        "text": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara, e Ló o acompanhou. Abrão contava setenta e cinco anos ao deixar Harã."
       },
       "passageB": {
         "ref": "Hebreus 11:8",
@@ -656,7 +674,24 @@
         "Gênesis 12:4",
         "Hebreus 11:8"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "ordenara",
+          "acompanhou",
+          "setenta e cinco"
+        ],
+        "b": [
+          "obedeceu",
+          "herança",
+          "sem saber"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gênesis diz que Abrão partiu como Deus mandou; Hebreus chama isso de obedecer pela fé."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-11-abraao-01",
@@ -879,11 +914,11 @@
       "passageText": "Abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem; e em você todas as famílias da terra serão benditas.",
       "passageA": {
         "ref": "Gênesis 12:3",
-        "text": "em você todas as famílias da terra serão benditas"
+        "text": "Abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem; e em você todas as famílias da terra serão benditas."
       },
       "passageB": {
         "ref": "Gálatas 3:8",
-        "text": "proclamou primeiro o evangelho a Abraão, dizendo: Em ti, serão abençoados todos os povos"
+        "text": "E a Escritura, prevendo que Deus justificaria os gentios pela fé, proclamou primeiro o evangelho a Abraão"
       },
       "options": [
         {
@@ -912,7 +947,25 @@
         "Gênesis 12:3",
         "Gálatas 3:8"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "Abençoarei",
+          "amaldiçoarei",
+          "famílias da terra"
+        ],
+        "b": [
+          "Escritura",
+          "gentios",
+          "Abraão"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "As famílias da terra prometidas a Abrão são os gentios que o evangelho alcança pela fé.",
+        "ask": true
+      }
     }
   ]
 }

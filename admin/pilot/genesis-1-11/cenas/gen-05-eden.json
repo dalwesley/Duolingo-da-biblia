@@ -367,9 +367,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 2:15 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 2:15 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 2:15 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 2:15 a Gênesis 3:23?",
+      "prompt": "Que palavra liga Gênesis 2:15 a Gênesis 3:23?",
+      "cue": "Que palavra liga Gênesis 2:15 a Gênesis 3:23?",
       "verseRef": "Gênesis 2:15",
       "passageText": "E o Senhor Deus tomou o homem e o colocou no Jardim do Éden para cultivá-lo e mantê-lo",
       "options": [
@@ -379,34 +379,52 @@
         },
         {
           "id": "b",
-          "text": "Trabalho é tarefa dada por Deus"
+          "text": "O homem inventa o próprio ofício"
         },
         {
           "id": "c",
-          "text": "O homem inventa o próprio ofício"
+          "text": "O trabalho segue antes e depois da queda"
         }
       ],
-      "correctOptionId": "b",
+      "correctOptionId": "c",
       "evidenceSpan": "para cultivá-lo e mantê-lo",
       "passageA": {
         "ref": "Gênesis 2:15",
         "text": "E o Senhor Deus tomou o homem e o colocou no Jardim do Éden para cultivá-lo e mantê-lo"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "O trabalho aparece no jardim antes de qualquer desobediência."
+        "ref": "Gênesis 3:23",
+        "text": "O Senhor Deus, por isso, o enviou para fora do Jardim do Éden, a fim de cultivar a terra da qual havia sido tirado"
       },
-      "feedbackCorrect": "Deus mesmo põe o homem no jardim para cultivá-lo: o trabalho vem das mãos dele.",
+      "feedbackCorrect": "\"Cultivar\" está nos dois: dentro do jardim e fora dele, o trabalho vem de Deus.",
       "feedbackWrong": {
-        "a": "O jardim é presente, mas vem com tarefa: cultivar e manter.",
-        "c": "Quem define a tarefa é o Senhor Deus, que coloca o homem no jardim."
+        "a": "Gênesis 2:15 põe o homem no jardim para cultivá-lo.",
+        "b": "Nos dois textos, quem dá a tarefa é o Senhor Deus."
       },
-      "hint": "Veja quem coloca o homem no jardim, e com que finalidade.",
-      "learningObjective": "Ligar Gênesis 2:15 ao trabalho como vocação anterior à queda.",
+      "hint": "Compare a tarefa do homem dentro e fora do jardim.",
+      "learningObjective": "Ver que o trabalho é tarefa de Deus antes e depois da queda.",
       "evidence": [
-        "Gênesis 2:15"
+        "Gênesis 2:15",
+        "Gênesis 3:23"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "colocou",
+          "cultivá-lo",
+          "mantê-lo"
+        ],
+        "b": [
+          "enviou para fora",
+          "cultivar",
+          "tirado"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "Antes e depois da queda, cultivar a terra segue sendo tarefa dada por Deus."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-05-eden-01",
@@ -660,7 +678,24 @@
         "Gênesis 2:15",
         "Colossenses 3:23"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "tomou",
+          "Jardim do Éden",
+          "cultivá-lo"
+        ],
+        "b": [
+          "coração",
+          "façam",
+          "homens"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "Cultivar o jardim já era servir a Deus; Paulo pede o mesmo em todo trabalho."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-05-eden-01",
@@ -905,11 +940,11 @@
       "evidenceSpan": "um rio saía do Éden",
       "passageA": {
         "ref": "Gênesis 2:10",
-        "text": "E um rio saía do Éden para regar o jardim"
+        "text": "E um rio saía do Éden para regar o jardim; depois, se dividia e se repartia em quatro braços."
       },
       "passageB": {
         "ref": "Apocalipse 22:1",
-        "text": "o rio da água da vida, límpido como cristal, que brotava do trono de Deus e do Cordeiro"
+        "text": "E me mostrou o rio da água da vida, límpido como cristal, que brotava do trono de Deus e do Cordeiro."
       },
       "feedbackCorrect": "O rio que regava o Éden reaparece no fim, brotando do trono de Deus.",
       "feedbackWrong": {
@@ -922,7 +957,25 @@
         "Gênesis 2:10",
         "Apocalipse 22:1"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "rio",
+          "regar",
+          "braços"
+        ],
+        "b": [
+          "rio",
+          "cristal",
+          "trono"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O rio que regava o Éden volta no fim, brotando do trono de Deus e do Cordeiro.",
+        "ask": true
+      }
     }
   ]
 }

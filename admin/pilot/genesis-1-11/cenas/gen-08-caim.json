@@ -367,18 +367,18 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 4:9 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 4:9 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 4:9 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 4:9 a Gênesis 4:10?",
+      "prompt": "Que palavra liga Gênesis 4:9 a Gênesis 4:10?",
+      "cue": "Que palavra liga Gênesis 4:9 a Gênesis 4:10?",
       "verseRef": "Gênesis 4:9",
       "passageText": "E o Senhor perguntou a Caim: Onde está Abel, teu irmão? E ele respondeu: Não sei; sou eu o guardião do meu irmão?",
       "passageA": {
         "ref": "Gênesis 4:9",
-        "text": "Onde está Abel, teu irmão?"
+        "text": "E o Senhor perguntou a Caim: Onde está Abel, teu irmão? E ele respondeu: Não sei; sou eu o guardião do meu irmão?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Caim tinha acabado de matar Abel no campo (Gn 4:8)."
+        "ref": "Gênesis 4:10",
+        "text": "E disse Deus: O que fizeste? A voz do sangue do teu irmão clama a mim desde a terra."
       },
       "options": [
         {
@@ -396,18 +396,35 @@
       ],
       "correctOptionId": "a",
       "evidenceSpan": "Onde está Abel, teu irmão?",
-      "feedbackCorrect": "Caim agiu no campo, mas Deus vem logo perguntar: nada fica escondido dele.",
+      "feedbackCorrect": "\"Irmão\" está nos dois: Caim esconde o irmão, mas o sangue dele fala com Deus.",
       "feedbackWrong": {
-        "b": "Deus pergunta para chamar Caim a responder; logo diz que o sangue clama (4:10).",
-        "c": "Abel não fugiu: Caim o matou no campo (4:8)."
+        "b": "Deus pergunta, mas logo mostra que já sabe: o sangue clama.",
+        "c": "Gênesis 4:10 fala do sangue de Abel: ele não fugiu."
       },
-      "hint": "Pense no que Caim tinha acabado de fazer.",
-      "learningObjective": "Ligar a pergunta de Deus ao crime que Caim tentava ocultar.",
+      "hint": "Veja o que Deus responde depois do \"não sei\" de Caim.",
+      "learningObjective": "Ver que o crime de Caim não fica escondido de Deus.",
       "evidence": [
         "Gênesis 4:9",
-        "Gênesis 4:8"
+        "Gênesis 4:10"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "perguntou",
+          "Não sei",
+          "irmão"
+        ],
+        "b": [
+          "fizeste",
+          "sangue",
+          "irmão"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Caim finge não saber do irmão, mas o sangue do irmão clama a Deus."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-08-caim-01",
@@ -628,11 +645,11 @@
       "passageText": "Mas de Caim e sua oferta não se agradou. E Caim se irou sobremaneira, e seu semblante se alterou.",
       "passageA": {
         "ref": "Gênesis 4:5",
-        "text": "E Caim se irou sobremaneira, e seu semblante se alterou."
+        "text": "Mas de Caim e sua oferta não se agradou. E Caim se irou sobremaneira, e seu semblante se alterou."
       },
       "passageB": {
         "ref": "1 João 3:15",
-        "text": "Qualquer que odeia seu irmão é assassino"
+        "text": "Qualquer que odeia seu irmão é assassino; e vocês sabem que nenhum assassino possui a vida eterna permanecendo nele."
       },
       "options": [
         {
@@ -661,7 +678,24 @@
         "Gênesis 4:5",
         "1 João 3:15"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "oferta",
+          "irou",
+          "semblante"
+        ],
+        "b": [
+          "odeia",
+          "sabem",
+          "vida eterna"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "A ira de Caim é o ódio que João descreve: o assassinato começa no coração."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-08-caim-01",
@@ -919,7 +953,25 @@
         "Gênesis 4:4",
         "Hebreus 11:4"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "Senhor",
+          "se agradou",
+          "oferta"
+        ],
+        "b": [
+          "Pela fé",
+          "Abel",
+          "Caim"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Deus se agradou da oferta de Abel; Hebreus diz por quê: ela foi dada pela fé.",
+        "ask": true
+      }
     }
   ]
 }

@@ -6,6 +6,7 @@ import '../l10n/question_overlay.dart';
 import '../models/difficulty.dart';
 import '../models/trail.dart';
 import '../services/progress_service.dart';
+import '../services/remote_config_service.dart';
 import '../utils/answer_phrase.dart';
 import '../utils/palco_verse.dart';
 import '../utils/vf_claim.dart';
@@ -45,7 +46,13 @@ class SessionPlan {
 class SessionComposer {
   SessionComposer._();
 
-  static Exercise fromBankQuestion(BankQuestion bq, {Random? rng}) {
+  /// [newConnect] false: conectar sempre com as ideias (a Fornalha confere
+  /// a resposta no servidor, que só conhece o id da opção).
+  static Exercise fromBankQuestion(
+    BankQuestion bq, {
+    Random? rng,
+    bool newConnect = true,
+  }) {
     bq = bq.withOverlay();
     final type = bq.type;
     final cid = (bq.correctAnswer ?? '').trim().isNotEmpty
@@ -94,9 +101,18 @@ class SessionComposer {
     }
     final cue = type == ExerciseType.trueFalse ? prompt : _actCue(bq, prompt);
 
+    // Conectar novo: ponte de palavras nas cenas, ligar pares na Travessia.
+    // Sem os campos (ou com a chave desligada), as ideias de sempre.
+    final newBridge =
+        newConnect &&
+        type == ExerciseType.connect &&
+        RemoteConfigService.instance.wordBridgeEnabled;
+    final link = newBridge ? WordLink.fromJson(bq.link) : null;
+    final pairSet = newBridge && link == null ? parseLinkPairs(bq.pairs) : null;
+
     return Exercise(
       id: bq.id,
-      type: type,
+      type: pairSet != null ? ExerciseType.match : type,
       skill: _skillFor(bq),
       prompt: type == ExerciseType.tap || type == ExerciseType.findInText
           ? cue
@@ -128,6 +144,10 @@ class SessionComposer {
       beat: bq.beat,
       evidenceSpan: bq.evidenceSpan,
       retryHint: bq.hint,
+      link: link,
+      matchLeft: pairSet?.left ?? const [],
+      matchRight: pairSet?.right ?? const [],
+      correctPairs: pairSet?.correct ?? const {},
     );
   }
 

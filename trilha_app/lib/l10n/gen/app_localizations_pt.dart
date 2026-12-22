@@ -3125,6 +3125,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get exerciseNoteLabel => 'Contexto';
 
   @override
+  String get exercisePairsUndo => 'Toque num par para desfazer';
+
+  @override
   String get exerciseTitleChoose => 'Escolha a resposta';
 
   @override
@@ -3192,6 +3195,12 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get exerciseVerbJudge => 'Julgue';
+
+  @override
+  String get exerciseWordBridgeAsk => 'O que essa ponte mostra?';
+
+  @override
+  String get exerciseWordBridgeCue => 'Toque uma palavra em cada texto';
 
   @override
   String get exerciseZoomLarger => 'Aumentar letra';

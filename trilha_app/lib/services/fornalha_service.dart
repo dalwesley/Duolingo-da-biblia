@@ -463,13 +463,14 @@ class FornalhaService {
   static Exercise exerciseFor(FornalhaDay day, BankQuestion q, {Random? rng}) {
     final raw = day.rawQuestions[q.id];
     if (raw == null || !_repairedTypes.contains(q.type)) {
-      return SessionComposer.fromBankQuestion(q, rng: rng);
+      return SessionComposer.fromBankQuestion(q, rng: rng, newConnect: false);
     }
     // Montado como Conectar (que não mexe nas opções) e devolvido ao tipo
     // de verdade: mesmo enunciado, embaralho e opções do banco.
     final plain = SessionComposer.fromBankQuestion(
       BankQuestion.fromJson({...raw, 'type': 'connect'}),
       rng: rng,
+      newConnect: false,
     );
     final tagged = (q.skill ?? '').trim();
     return _copy(

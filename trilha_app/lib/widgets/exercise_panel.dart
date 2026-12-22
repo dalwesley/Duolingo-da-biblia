@@ -207,6 +207,9 @@ class _ActTile extends StatelessWidget {
   final EdgeInsetsGeometry padding;
   final Widget Function(_Skin skin) builder;
 
+  /// Contorno próprio (cor do par no Ligar pares); nulo = o do estado.
+  final Color? rim;
+
   const _ActTile({
     required this.state,
     required this.accent,
@@ -219,11 +222,15 @@ class _ActTile extends StatelessWidget {
     this.fade = false,
     this.width,
     this.alignment,
+    this.rim,
   });
 
   @override
   Widget build(BuildContext context) {
     final skin = _ActSkin.paint(state, accent, Appearance.of(context));
+    final outline = rim == null
+        ? skin.outline
+        : Border.all(color: rim!, width: 2);
     Widget tile = AnimatedContainer(
       duration: _ActSkin.anim,
       curve: AppMotion.enter,
@@ -238,7 +245,7 @@ class _ActTile extends StatelessWidget {
         skin.fill,
         living: living,
       ),
-      foregroundDecoration: _ActSkin.outlineOf(skin.outline),
+      foregroundDecoration: _ActSkin.outlineOf(outline),
       child: builder(skin),
     );
     if (fade) {
@@ -345,6 +352,17 @@ class _ExercisePanelState extends State<ExercisePanel>
   String? _matchLeft;
   bool _confirming = false;
   final Map<String, String> _pairs = {};
+
+  /// Pares certos que ficaram de uma tentativa errada: não saem do lugar.
+  final Set<String> _lockedPairs = {};
+
+  /// Ponte de palavras: índice tocado em cada trecho.
+  int? _linkA;
+  int? _linkB;
+
+  /// Interpretação: a ponte certa ficou (passo 1 feito); falta escolher o
+  /// que ela mostra.
+  bool _linkDone = false;
   late List<QuestionOption> _shuffledOrderItems;
 
   /// Cor de cada peça do Ordenar, pela posição em que saiu do embaralho:
@@ -378,7 +396,11 @@ class _ExercisePanelState extends State<ExercisePanel>
       _picked = null;
       // Tentar de novo mantém a ordem que a pessoa já montou — só
       // um ato novo embaralha.
-      _resetLocal(keepOrder: !newAct);
+      _resetLocal(
+        keepOrder: !newAct,
+        keepRightPairs: retry && !newAct,
+        previous: newAct ? null : oldWidget.selected,
+      );
       if (newAct) _enter.forward(from: 0);
     }
     if (widget.selected != null && widget.selected != _picked) {
@@ -402,10 +424,37 @@ class _ExercisePanelState extends State<ExercisePanel>
     _ => false,
   };
 
-  void _resetLocal({bool keepOrder = false}) {
+  void _resetLocal({
+    bool keepOrder = false,
+    bool keepRightPairs = false,
+    String? previous,
+  }) {
     _confirming = false;
     _matchLeft = null;
-    _pairs.clear();
+    _linkA = null;
+    _linkB = null;
+    _linkDone = false;
+    // Errou só o passo 2: a ponte certa fica, volta só a escolha.
+    final ex = widget.exercise;
+    if (keepRightPairs && ex.bridgeAsks && previous != null) {
+      final sent = Exercise.splitBridgeAnswer(previous);
+      if (sent.option != null && sent.link == ex.link!.answer) {
+        _linkA = ex.link!.answerA;
+        _linkB = ex.link!.answerB;
+        _linkDone = true;
+      }
+    }
+    if (keepRightPairs && widget.exercise.type == ExerciseType.match) {
+      // Tentar de novo: os pares certos ficam travados, só os errados voltam.
+      final want = widget.exercise.correctPairs;
+      _pairs.removeWhere((l, r) => want[l] != r);
+      _lockedPairs
+        ..clear()
+        ..addAll(_pairs.keys);
+    } else {
+      _pairs.clear();
+      _lockedPairs.clear();
+    }
     if (!keepOrder) {
       final items = List<QuestionOption>.from(widget.exercise.effectiveOptions);
       items.shuffle();
@@ -491,6 +540,33 @@ class _ExercisePanelState extends State<ExercisePanel>
       _submit(_shuffledOrderItems.map((o) => o.id).join(','));
       return;
     }
+    final ex = widget.exercise;
+    if (ex.isWordBridge) {
+      if (_linkA == null || _linkB == null) return;
+      final linked = '$_linkA:$_linkB';
+      if (!ex.bridgeAsks) {
+        _submit(linked);
+        return;
+      }
+      if (!_linkDone) {
+        // Passo 1 certo: a ponte firma aqui mesmo e vem a pergunta. Errado:
+        // conta como erro do gesto inteiro.
+        if (linked != ex.link!.answer) {
+          _submit(linked);
+          return;
+        }
+        ActHaptics.confirm();
+        setState(() {
+          _linkDone = true;
+          _picked = null;
+        });
+        return;
+      }
+      final opt = _picked;
+      if (opt == null) return;
+      _submit('$linked/$opt');
+      return;
+    }
     if (widget.exercise.type == ExerciseType.match) {
       if (_pairs.isEmpty) return;
       final ans = _pairs.entries.map((e) => '${e.key}:${e.value}').join(',');
@@ -518,6 +594,11 @@ class _ExercisePanelState extends State<ExercisePanel>
     final canConfirm = switch (ex.type) {
       ExerciseType.order => !_locked && _shuffledOrderItems.length >= 2,
       ExerciseType.match => !_locked && _pairs.length >= _matchNeed,
+      ExerciseType.connect when ex.isWordBridge =>
+        !_locked &&
+            _linkA != null &&
+            _linkB != null &&
+            (!_linkDone || _picked != null),
       _ => _picked != null && !_locked,
     };
     final options = ex.effectiveOptions;
@@ -553,7 +634,9 @@ class _ExercisePanelState extends State<ExercisePanel>
                   0,
                   0.42,
                   _GestureSeal(
-                    title: ex.displayCue.trim().isNotEmpty
+                    title: _bridgeStep2
+                        ? context.l10n.exerciseWordBridgeAsk
+                        : ex.displayCue.trim().isNotEmpty
                         ? ex.displayCue
                         : ex.instructionTitle,
                     reference: _witnessRef(ex),
@@ -692,6 +775,23 @@ class _ExercisePanelState extends State<ExercisePanel>
       case ExerciseType.complete:
       case ExerciseType.tap when ex.usesCompletePalco:
         return _clozePalco(ex);
+      case ExerciseType.connect when ex.isWordBridge:
+        return _WordBridge(
+          passageA: ex.passageA!,
+          passageB: ex.passageB!,
+          link: ex.link!,
+          accent: widget.accent,
+          lit: _lit,
+          pickedA: _linkPick(0),
+          pickedB: _linkPick(1),
+          stateA: (i) => _linkState(0, i),
+          stateB: (i) => _linkState(1, i),
+          ropeState: _ropeState(),
+          why: widget.isCorrect == true ? ex.link!.why : null,
+          pulse: _pulse,
+          onPickA: _locked || _linkDone ? null : (i) => _pickLink(0, i),
+          onPickB: _locked || _linkDone ? null : (i) => _pickLink(1, i),
+        );
       case ExerciseType.connect:
       case ExerciseType.tap when ex.passageA != null || ex.passageB != null:
         final id = widget.selected ?? _picked;
@@ -736,14 +836,21 @@ class _ExercisePanelState extends State<ExercisePanel>
       case ExerciseType.order:
         return _witnessPalco(ex);
       case ExerciseType.match:
+        // Palco com moldura, como os outros gestos; os pares no meio dele.
         return _Manuscript(
           accent: widget.accent,
           lit: _lit,
-          fill: false,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: _matchBody(ex),
+          framed: true,
+          fill: true,
+          fit: false,
+          child: Center(
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: _matchBody(ex),
+              ),
+            ),
           ),
         );
       default:
@@ -774,6 +881,85 @@ class _ExercisePanelState extends State<ExercisePanel>
       fill: true,
       onClear: _locked ? null : _clearComplete,
     );
+  }
+
+  /// Ponte no passo 2: já ligou certo (aqui ou na resposta enviada).
+  bool get _bridgeStep2 {
+    final ex = widget.exercise;
+    if (!ex.bridgeAsks) return false;
+    if (_linkDone) return true;
+    final sel = widget.selected;
+    return sel != null && Exercise.splitBridgeAnswer(sel).option != null;
+  }
+
+  /// A ligação enviada está certa (mesmo que o passo 2 tenha errado).
+  bool get _linkSentRight {
+    final sel = widget.selected;
+    if (sel == null) return false;
+    return Exercise.splitBridgeAnswer(sel).link == widget.exercise.link!.answer;
+  }
+
+  /// Resposta já dada ("i:j"), ou null.
+  (int, int)? get _linkAnswered {
+    final sel = widget.selected;
+    if (sel == null) return null;
+    final raw = Exercise.splitBridgeAnswer(sel).link;
+    final kv = raw.split(':');
+    if (kv.length != 2) return null;
+    final i = int.tryParse(kv[0]);
+    final j = int.tryParse(kv[1]);
+    return i == null || j == null ? null : (i, j);
+  }
+
+  /// Palavra marcada em cada lado: a resposta enviada ou o toque em curso.
+  int? _linkPick(int side) {
+    final sent = _linkAnswered;
+    if (sent != null) return side == 0 ? sent.$1 : sent.$2;
+    return side == 0 ? _linkA : _linkB;
+  }
+
+  void _pickLink(int side, int i) {
+    if (_locked) return;
+    ActHaptics.tap();
+    setState(() {
+      if (side == 0) {
+        _linkA = _linkA == i ? null : i;
+      } else {
+        _linkB = _linkB == i ? null : i;
+      }
+    });
+  }
+
+  _OptState _linkState(int side, int i) {
+    final link = widget.exercise.link!;
+    final right = side == 0 ? link.answerA : link.answerB;
+    final sent = _linkAnswered;
+    if (_linkDone && widget.selected == null) {
+      return _linkPick(side) == i ? _OptState.correct : _OptState.dimmed;
+    }
+    if (sent != null && widget.isCorrect != null) {
+      final mine = (side == 0 ? sent.$1 : sent.$2) == i;
+      if (widget.isCorrect == true || _linkSentRight) {
+        return mine ? _OptState.correct : _OptState.dimmed;
+      }
+      if (mine) return _OptState.wrong;
+      if (widget.revealCorrect && i == right) return _OptState.correct;
+      return _OptState.idle;
+    }
+    return _linkPick(side) == i ? _OptState.picked : _OptState.idle;
+  }
+
+  /// A corda segue o veredito; antes dele, aparece quando os dois lados
+  /// têm palavra.
+  _OptState _ropeState() {
+    if (_linkPick(0) == null || _linkPick(1) == null) return _OptState.idle;
+    if (widget.selected != null && widget.isCorrect != null) {
+      return widget.isCorrect! || _linkSentRight
+          ? _OptState.correct
+          : _OptState.wrong;
+    }
+    if (_linkDone) return _OptState.correct;
+    return _OptState.picked;
   }
 
   String? _witnessRef(Exercise ex) {
@@ -849,6 +1035,9 @@ class _ExercisePanelState extends State<ExercisePanel>
         }
         return _chipBank(ex.effectiveOptions);
       case ExerciseType.connect:
+        if (ex.isWordBridge) {
+          return _bridgeStep2 ? _optionBank(ex.effectiveOptions) : const [];
+        }
         return _bridgeBank(ex);
       case ExerciseType.order:
         return [_orderList()];
@@ -1035,9 +1224,56 @@ class _ExercisePanelState extends State<ExercisePanel>
     );
   }
 
+  /// Cor de cada par (a do item da esquerda). Fora do ouro e do vermelho,
+  /// que são seleção/acerto e erro.
+  static const _pairInks = [
+    AppColors.cedar,
+    AppColors.orchidBright,
+    AppColors.clay,
+    AppColors.sky,
+  ];
+
   List<Widget> _matchBody(Exercise ex) {
     final left = ex.matchLeft.isNotEmpty ? ex.matchLeft : ex.effectiveOptions;
     final right = _shuffledMatchRight;
+    final resolved = widget.selected != null && widget.isCorrect != null;
+    final want = ex.correctPairs;
+
+    Color inkOf(String leftId) {
+      final i = left.indexWhere((o) => o.id == leftId);
+      return _pairInks[(i < 0 ? 0 : i) % _pairInks.length];
+    }
+
+    String? leftOf(String rightId) {
+      for (final e in _pairs.entries) {
+        if (e.value == rightId) return e.key;
+      }
+      return null;
+    }
+
+    // Depois do veredito (ou travado de uma tentativa anterior), cada par
+    // mostra se está certo; antes, só a cor do par.
+    _OptState pairState(String leftId) {
+      final r = _pairs[leftId];
+      if (r == null) return _OptState.idle;
+      if (resolved || _lockedPairs.contains(leftId)) {
+        return want[leftId] == r ? _OptState.correct : _OptState.wrong;
+      }
+      return _OptState.idle;
+    }
+
+    void undo(String leftId) {
+      if (_locked || _lockedPairs.contains(leftId)) return;
+      ActHaptics.tap();
+      setState(() {
+        _pairs.remove(leftId);
+        _matchLeft = null;
+      });
+    }
+
+    final canUndo =
+        !_locked && _pairs.keys.any((k) => !_lockedPairs.contains(k));
+
     return [
       _MatchStepper(pickingLeft: _matchLeft == null),
       const SizedBox(height: AppSpace.md),
@@ -1052,21 +1288,35 @@ class _ExercisePanelState extends State<ExercisePanel>
                     padding: EdgeInsets.only(
                       bottom: i == left.length - 1 ? 0 : _ActSkin.gap,
                     ),
-                    child: _OptionTile(
-                      text: left[i].text,
-                      state: _pairs.containsKey(left[i].id)
-                          ? _OptState.picked
-                          : (_matchLeft == left[i].id
+                    child: () {
+                      final id = left[i].id;
+                      final paired = _pairs.containsKey(id);
+                      final state = paired
+                          ? pairState(id)
+                          : (_matchLeft == id
                                 ? _OptState.picked
-                                : _OptState.idle),
-                      accent: widget.accent,
-                      onTap: _locked || _pairs.containsKey(left[i].id)
-                          ? null
-                          : () {
-                              ActHaptics.tap();
-                              setState(() => _matchLeft = left[i].id);
-                            },
-                    ),
+                                : _OptState.idle);
+                      return _PairTile(
+                        text: left[i].text,
+                        state: state,
+                        accent: widget.accent,
+                        ink: paired && state == _OptState.idle
+                            ? inkOf(id)
+                            : null,
+                        locked: _lockedPairs.contains(id),
+                        onTap: _locked || _lockedPairs.contains(id)
+                            ? null
+                            : paired
+                            ? () => undo(id)
+                            : () {
+                                ActHaptics.tap();
+                                setState(
+                                  () =>
+                                      _matchLeft = _matchLeft == id ? null : id,
+                                );
+                              },
+                      );
+                    }(),
                   ),
               ],
             ),
@@ -1080,31 +1330,54 @@ class _ExercisePanelState extends State<ExercisePanel>
                     padding: EdgeInsets.only(
                       bottom: i == right.length - 1 ? 0 : _ActSkin.gap,
                     ),
-                    child: _OptionTile(
-                      text: right[i].text,
-                      state: _pairs.containsValue(right[i].id)
-                          ? _OptState.dimmed
-                          : _OptState.idle,
-                      accent: widget.accent,
-                      onTap:
-                          _locked ||
-                              _matchLeft == null ||
-                              _pairs.containsValue(right[i].id)
-                          ? null
-                          : () {
-                              ActHaptics.tap();
-                              setState(() {
-                                _pairs[_matchLeft!] = right[i].id;
-                                _matchLeft = null;
-                              });
-                            },
-                    ),
+                    child: () {
+                      final id = right[i].id;
+                      final owner = leftOf(id);
+                      final state = owner == null
+                          ? _OptState.idle
+                          : pairState(owner);
+                      return _PairTile(
+                        text: right[i].text,
+                        state: state,
+                        accent: widget.accent,
+                        ink: owner != null && state == _OptState.idle
+                            ? inkOf(owner)
+                            : null,
+                        locked: owner != null && _lockedPairs.contains(owner),
+                        onTap: _locked
+                            ? null
+                            : owner != null
+                            ? (_lockedPairs.contains(owner)
+                                  ? null
+                                  : () => undo(owner))
+                            : _matchLeft == null
+                            ? null
+                            : () {
+                                ActHaptics.tap();
+                                setState(() {
+                                  _pairs[_matchLeft!] = id;
+                                  _matchLeft = null;
+                                });
+                              },
+                      );
+                    }(),
                   ),
               ],
             ),
           ),
         ],
       ),
+      if (canUndo) ...[
+        const SizedBox(height: AppSpace.sm),
+        Text(
+          context.l10n.exercisePairsUndo,
+          textAlign: TextAlign.center,
+          style: AppTypography.body(
+            size: 12,
+            color: Appearance.of(context).textFaint,
+          ),
+        ),
+      ],
     ];
   }
 
@@ -1140,19 +1413,25 @@ class _ExercisePanelState extends State<ExercisePanel>
   _OptState _state(String id) {
     final resolved = widget.selected != null && widget.isCorrect != null;
     if (resolved) {
-      if (widget.exercise.type == ExerciseType.order ||
-          widget.exercise.type == ExerciseType.match) {
+      final ex = widget.exercise;
+      if (ex.type == ExerciseType.order || ex.type == ExerciseType.match) {
         return widget.isCorrect == true ? _OptState.correct : _OptState.wrong;
       }
-      final picked = id == widget.selected;
+      // Ponte com passo 2: a opção vem depois da barra ("i:j/b").
+      final chosen = ex.isWordBridge
+          ? Exercise.splitBridgeAnswer(widget.selected!).option
+          : widget.selected;
+      final want = ex.isWordBridge
+          ? ex.correctAnswer
+          : ex.resolvedCorrectAnswer.trim();
+      final picked = id == chosen;
       if (widget.isCorrect == true) {
         return picked ? _OptState.correct : _OptState.dimmed;
       }
       // Erro + retry: não acender a certa. A faixa já explica o quase.
       // Erro que revela: a certa acende para o aluno ver onde estava.
       if (picked) return _OptState.wrong;
-      if (widget.revealCorrect &&
-          id == widget.exercise.resolvedCorrectAnswer.trim()) {
+      if (widget.revealCorrect && id == want) {
         return _OptState.correct;
       }
       return _OptState.idle;
@@ -2553,6 +2832,384 @@ class _BridgePassages extends StatelessWidget {
   }
 }
 
+/// Ponte de palavras: dois trechos com três palavras marcadas em cada um.
+/// A pessoa toca uma em cada; a corda liga as duas de verdade, de palavra a
+/// palavra. No acerto, a tábua diz por que elas se ligam.
+class _WordBridge extends StatefulWidget {
+  final ExercisePassage passageA;
+  final ExercisePassage passageB;
+  final WordLink link;
+  final Color accent;
+  final bool lit;
+  final int? pickedA;
+  final int? pickedB;
+  final _OptState Function(int i) stateA;
+  final _OptState Function(int i) stateB;
+  final _OptState ropeState;
+
+  /// Porquê da ponte — só no acerto do gesto inteiro.
+  final String? why;
+  final AnimationController pulse;
+  final ValueChanged<int>? onPickA;
+  final ValueChanged<int>? onPickB;
+
+  const _WordBridge({
+    required this.passageA,
+    required this.passageB,
+    required this.link,
+    required this.accent,
+    required this.lit,
+    required this.pickedA,
+    required this.pickedB,
+    required this.stateA,
+    required this.stateB,
+    required this.ropeState,
+    required this.pulse,
+    this.why,
+    this.onPickA,
+    this.onPickB,
+  });
+
+  @override
+  State<_WordBridge> createState() => _WordBridgeState();
+}
+
+class _WordBridgeState extends State<_WordBridge> {
+  final _stack = GlobalKey();
+  final _keysA = <int, GlobalKey>{};
+  final _keysB = <int, GlobalKey>{};
+
+  /// Pontas da corda no espaço do palco (embaixo da palavra de A, em cima
+  /// da de B). Medidas depois do quadro.
+  (Offset, Offset)? _ends;
+
+  void _measure() {
+    if (!mounted) return;
+    final a = widget.pickedA;
+    final b = widget.pickedB;
+    (Offset, Offset)? next;
+    if (a != null && b != null) {
+      final stack = _stack.currentContext?.findRenderObject();
+      final ra = _keysA[a]?.currentContext?.findRenderObject();
+      final rb = _keysB[b]?.currentContext?.findRenderObject();
+      if (stack is RenderBox &&
+          ra is RenderBox &&
+          rb is RenderBox &&
+          stack.hasSize &&
+          ra.hasSize &&
+          rb.hasSize) {
+        next = (
+          ra.localToGlobal(ra.size.bottomCenter(Offset.zero), ancestor: stack),
+          rb.localToGlobal(rb.size.topCenter(Offset.zero), ancestor: stack),
+        );
+      }
+    }
+    if (next != _ends) setState(() => _ends = next);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    WidgetsBinding.instance.addPostFrameCallback((_) => _measure());
+    final pa = widget.passageA;
+    final pb = widget.passageB;
+    final size = _verseSizeFor('${pa.text} ${pb.text}');
+    final refs = [
+      pa.ref,
+      pb.ref,
+    ].map((r) => r.trim()).where((r) => r.isNotEmpty).toSet().join(' · ');
+    final ends = _ends;
+    return _Manuscript(
+      accent: widget.accent,
+      reference: refs,
+      framed: true,
+      fill: true,
+      lit: widget.lit,
+      verseSize: size,
+      maxSize: _ActSkin.chipVerseMax,
+      zoom: [pa, pb],
+      child: Stack(
+        key: _stack,
+        children: [
+          // A corda passa por trás das letras: o texto segue legível.
+          if (ends != null)
+            Positioned.fill(
+              child: IgnorePointer(
+                child: TweenAnimationBuilder<double>(
+                  key: ValueKey(ends),
+                  tween: Tween(begin: 0, end: 1),
+                  duration: const Duration(milliseconds: 420),
+                  curve: AppMotion.enter,
+                  builder: (context, t, _) => CustomPaint(
+                    painter: _RopePainter(
+                      from: ends.$1,
+                      to: ends.$2,
+                      progress: t,
+                      color: switch (widget.ropeState) {
+                        _OptState.wrong => AppRoles.error,
+                        _ => AppRoles.action,
+                      },
+                      strong: widget.ropeState == _OptState.correct,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              _stanza(
+                context,
+                pa.text,
+                widget.link.optionsA,
+                size,
+                _keysA,
+                widget.stateA,
+                widget.onPickA,
+              ),
+              const SizedBox(height: 40),
+              _stanza(
+                context,
+                pb.text,
+                widget.link.optionsB,
+                size,
+                _keysB,
+                widget.stateB,
+                widget.onPickB,
+              ),
+              const SizedBox(height: 18),
+              ActShake(
+                active: widget.ropeState == _OptState.wrong,
+                child: _plank(context),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// Tábua embaixo: o convite, depois o par escolhido, e no acerto o porquê.
+  Widget _plank(BuildContext context) {
+    final a = widget.pickedA;
+    final b = widget.pickedB;
+    final link = widget.link;
+    if (a == null && b == null) {
+      return RepaintBoundary(
+        child: FadeTransition(
+          opacity: widget.pulse.drive(
+            CurveTween(
+              curve: AppMotion.move,
+            ).chain(Tween<double>(begin: 0.6, end: 1)),
+          ),
+          child: CustomPaint(
+            painter: _DashedPillPainter(color: widget.accent),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
+              child: Text(
+                context.l10n.exerciseWordBridgeCue,
+                textAlign: TextAlign.center,
+                style: AppTypography.title(
+                  size: 15,
+                  height: 1.2,
+                  color: Appearance.of(context).ink(widget.accent),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+    final state = widget.ropeState;
+    final why = widget.why;
+    final skin = _ActSkin.paint(
+      state == _OptState.idle ? _OptState.picked : state,
+      widget.accent,
+      Appearance.of(context),
+    );
+    return AnimatedContainer(
+      duration: _ActSkin.anim,
+      curve: AppMotion.enter,
+      width: double.infinity,
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+      decoration: BoxDecoration(
+        color: skin.fill,
+        borderRadius: BorderRadius.circular(_ActSkin.radius),
+        border: skin.outline,
+        boxShadow: _ActSkin.lipOf(Appearance.of(context)),
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          _pairLine(
+            a == null ? '…' : link.a[a],
+            b == null ? '…' : link.b[b],
+            skin.text,
+            struck: state == _OptState.wrong,
+          ),
+          if (why != null) ...[
+            const SizedBox(height: 6),
+            Text(
+              why,
+              textAlign: TextAlign.center,
+              style: AppTypography.body(
+                size: 14,
+                height: 1.3,
+                weight: FontWeight.w600,
+                color: skin.text,
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+
+  /// "palavra — elo — palavra" (a fonte não tem a seta dupla).
+  Widget _pairLine(String a, String b, Color ink, {bool struck = false}) {
+    final style = AppTypography.title(size: 16, height: 1.2, color: ink)
+        .copyWith(
+          decoration: struck ? TextDecoration.lineThrough : null,
+          decorationColor: ink,
+        );
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Flexible(
+          child: Text(a, style: style, textAlign: TextAlign.end),
+        ),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 8),
+          child: Icon(Icons.link_rounded, size: 20, color: ink),
+        ),
+        Flexible(child: Text(b, style: style)),
+      ],
+    );
+  }
+
+  Widget _stanza(
+    BuildContext context,
+    String text,
+    List<QuestionOption> options,
+    double size,
+    Map<int, GlobalKey> keys,
+    _OptState Function(int i) stateOf,
+    ValueChanged<int>? onPick,
+  ) {
+    final spans = buildTapSpans(text.trim(), options);
+    final style = _verseWordStyle(
+      color: Appearance.of(context).text,
+      height: 1.6,
+      size: size,
+    );
+    final tails = <int, String>{};
+    final heads = <int, String>{};
+    for (var i = 0; i + 1 < spans.length; i++) {
+      if (spans[i].optionId == null || spans[i + 1].optionId != null) continue;
+      final m = _leadingPunct.firstMatch(spans[i + 1].text);
+      if (m == null) continue;
+      tails[i] = m.group(0)!;
+      heads[i + 1] = spans[i + 1].text.substring(m.end);
+    }
+    int indexOf(String id) => int.parse(id.substring(1));
+    return Text.rich(
+      TextSpan(
+        style: style,
+        children: [
+          for (final (i, span) in spans.indexed)
+            if (span.optionId != null)
+              WidgetSpan(
+                alignment: PlaceholderAlignment.baseline,
+                baseline: TextBaseline.alphabetic,
+                child: () {
+                  final w = indexOf(span.optionId!);
+                  final state = stateOf(w);
+                  return ActShake(
+                    key: ValueKey('link-shake-${span.optionId}'),
+                    active: state == _OptState.wrong,
+                    child: _PressScale(
+                      onTap: onPick == null ? null : () => onPick(w),
+                      child: KeyedSubtree(
+                        key: keys.putIfAbsent(w, GlobalKey.new),
+                        child: _VerseMark(
+                          text: span.text,
+                          tail: tails[i],
+                          size: size,
+                          state: state,
+                          accent: widget.accent,
+                        ),
+                      ),
+                    ),
+                  );
+                }(),
+              )
+            else if ((heads[i] ?? span.text).isNotEmpty)
+              TextSpan(text: heads[i] ?? span.text),
+        ],
+      ),
+      textAlign: TextAlign.center,
+    );
+  }
+}
+
+/// A corda da ponte de palavras: desce da palavra de cima até a de baixo,
+/// desenhada até [progress]. Nós nas duas pontas.
+class _RopePainter extends CustomPainter {
+  final Offset from;
+  final Offset to;
+  final double progress;
+  final Color color;
+  final bool strong;
+
+  const _RopePainter({
+    required this.from,
+    required this.to,
+    required this.progress,
+    required this.color,
+    required this.strong,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final dy = (to.dy - from.dy).abs();
+    final bend = math.max(24.0, dy * 0.55);
+    final path = Path()
+      ..moveTo(from.dx, from.dy)
+      ..cubicTo(from.dx, from.dy + bend, to.dx, to.dy - bend, to.dx, to.dy);
+    final width = strong ? 3.5 : 2.5;
+    final alpha = strong ? 0.95 : 0.7;
+    final paint = Paint()
+      ..color = color.withValues(alpha: alpha)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = width
+      ..strokeCap = StrokeCap.round;
+    if (strong) {
+      canvas.drawPath(
+        path,
+        Paint()
+          ..color = color.withValues(alpha: 0.35)
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = width + 6
+          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 6),
+      );
+    }
+    for (final m in path.computeMetrics()) {
+      canvas.drawPath(m.extractPath(0, m.length * progress), paint);
+    }
+    final knot = Paint()..color = color.withValues(alpha: alpha);
+    canvas.drawCircle(from, width + 1, knot);
+    if (progress >= 1) canvas.drawCircle(to, width + 1, knot);
+  }
+
+  @override
+  bool shouldRepaint(_RopePainter old) =>
+      old.from != from ||
+      old.to != to ||
+      old.progress != progress ||
+      old.color != color ||
+      old.strong != strong;
+}
+
 /// Primeira letra maiúscula: as ideias da ponte vêm do banco em caixa mista.
 String _bridgeLabel(String text) {
   final t = text.trim();
@@ -3360,6 +4017,76 @@ class _OptionTile extends StatelessWidget {
                   ),
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Item do Ligar pares: bolinha na cor do par (vazia sem par), contorno na
+/// mesma cor; cadeado no par certo que ficou de uma tentativa anterior.
+class _PairTile extends StatelessWidget {
+  final String text;
+  final _OptState state;
+  final Color accent;
+  final Color? ink;
+  final bool locked;
+  final VoidCallback? onTap;
+
+  const _PairTile({
+    required this.text,
+    required this.state,
+    required this.accent,
+    this.ink,
+    this.locked = false,
+    this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return _ActTile(
+      state: state,
+      accent: accent,
+      rim: ink,
+      onTap: onTap,
+      width: double.infinity,
+      minHeight: 56,
+      alignment: Alignment.centerLeft,
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
+      builder: (skin) => Row(
+        children: [
+          AnimatedContainer(
+            duration: _ActSkin.anim,
+            width: 10,
+            height: 10,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: ink ?? Colors.transparent,
+              border: Border.all(
+                color: ink ?? skin.text.withValues(alpha: 0.3),
+                width: 1.5,
+              ),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              text,
+              style: AppTypography.title(
+                size: _ActSkin.optionSize(context) - 1,
+                height: 1.25,
+                color: skin.text,
+              ),
+            ),
+          ),
+          if (locked) ...[
+            const SizedBox(width: 6),
+            Icon(
+              Icons.lock_rounded,
+              size: 14,
+              color: skin.text.withValues(alpha: 0.7),
+            ),
+          ],
         ],
       ),
     );

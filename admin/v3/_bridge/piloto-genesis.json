@@ -1,0 +1,1377 @@
+{
+  "trails": [
+    "genesis-1-11"
+  ],
+  "questions": {
+    "genesis-1-11-sem-gen-01-criador-06": {
+      "passageA": {
+        "ref": "Gênesis 1:1",
+        "text": "No princípio, Deus criou os céus e a terra."
+      },
+      "passageB": {
+        "ref": "João 1:1",
+        "text": "No princípio, era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
+      },
+      "link": {
+        "a": [
+          "princípio",
+          "criou",
+          "terra"
+        ],
+        "b": [
+          "princípio",
+          "Verbo",
+          "estava"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "João abre com as palavras de Gênesis: antes de tudo existir, o Verbo já estava com Deus."
+      },
+      "question": "Que palavra liga Gênesis 1:1 a João 1:1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os dois contam o fim do mundo"
+        },
+        {
+          "id": "b",
+          "text": "Os dois falam do começo de tudo"
+        },
+        {
+          "id": "c",
+          "text": "Os dois descrevem um dia comum"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "\"No princípio\" abre os dois textos: antes de tudo existir, Deus já estava lá.",
+      "feedbackWrong": {
+        "a": "Os dois olham para o começo, não para o fim.",
+        "c": "\"No princípio\" vem antes de qualquer dia existir."
+      },
+      "hint": "Compare as primeiras palavras de cada texto.",
+      "learningObjective": "Notar que João abre com as mesmas palavras de Gênesis.",
+      "evidence": [
+        "Gênesis 1:1",
+        "João 1:1"
+      ],
+      "evidenceSpan": "No princípio"
+    },
+    "genesis-1-11-cam-gen-01-criador-06": {
+      "link": {
+        "a": [
+          "Disse",
+          "Deus",
+          "luz"
+        ],
+        "b": [
+          "falou",
+          "tudo",
+          "se fez"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Deus diz e a coisa acontece: a palavra dele basta para criar."
+      }
+    },
+    "genesis-1-11-pro-gen-01-criador-06": {
+      "passageB": {
+        "ref": "João 1:3",
+        "text": "Todas as coisas foram feitas por meio dele, e, sem ele, nada"
+      },
+      "link": {
+        "a": [
+          "princípio",
+          "criou",
+          "céus"
+        ],
+        "b": [
+          "feitas",
+          "por meio dele",
+          "sem ele"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Gênesis diz que Deus criou; João mostra que tudo foi feito por meio do Verbo.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-02-dias-06": {
+      "passageA": {
+        "ref": "Gênesis 1:25",
+        "text": "e todos os répteis da terra conforme suas espécies; e Deus viu que isso era bom"
+      },
+      "passageB": {
+        "ref": "Salmos 145:9",
+        "text": "O Senhor é bom para todos, e as suas ternuras alcançam todas as suas obras."
+      },
+      "link": {
+        "a": [
+          "répteis",
+          "espécies",
+          "bom"
+        ],
+        "b": [
+          "Senhor",
+          "bom",
+          "ternuras"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "O salmo repete o parecer de Gênesis: o Senhor é bom, e é bom o que ele faz."
+      },
+      "question": "Que palavra liga Gênesis 1:25 a Salmos 145:9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O medo diante dos animais"
+        },
+        {
+          "id": "b",
+          "text": "A obra que Deus abandonou"
+        },
+        {
+          "id": "c",
+          "text": "Deus bom, obra boa"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "\"Bom\" aparece nos dois: Deus é bom, e a obra dele também é.",
+      "feedbackWrong": {
+        "a": "Nenhum dos textos fala de medo; os dois falam do que é bom.",
+        "b": "Deus olha para a obra e a aprova; não a abandona."
+      },
+      "hint": "Veja o parecer de Deus no fim de Gênesis 1:25.",
+      "learningObjective": "Ver que o \"bom\" de Gênesis ecoa no louvor dos salmos.",
+      "evidence": [
+        "Gênesis 1:25",
+        "Salmos 145:9"
+      ],
+      "evidenceSpan": "e Deus viu que isso era bom"
+    },
+    "genesis-1-11-cam-gen-02-dias-06": {
+      "passageA": {
+        "ref": "Gênesis 1:5",
+        "text": "E Deus chamou a luz de Dia e as trevas de Noite. E houve tarde e manhã, o primeiro dia."
+      },
+      "passageB": {
+        "ref": "Salmos 74:16",
+        "text": "Teu é o dia; e tua é a noite; a luz e o sol, tu os formaste."
+      },
+      "link": {
+        "a": [
+          "chamou",
+          "tarde",
+          "primeiro"
+        ],
+        "b": [
+          "dia",
+          "sol",
+          "formaste"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Quem dá nome ao Dia é o dono dele: o salmo diz \"Teu é o dia\"."
+      }
+    },
+    "genesis-1-11-pro-gen-02-dias-06": {
+      "passageA": {
+        "ref": "Gênesis 1:20",
+        "text": "Que as águas se encham de enxames abundantes de seres vivos, e que as aves voem sobre a face do firmamento dos céus."
+      },
+      "passageB": {
+        "ref": "Isaías 45:18",
+        "text": "o Deus que formou a terra e a estabeleceu; não a criou para ser um caos, mas para que fosse habitada"
+      },
+      "link": {
+        "a": [
+          "águas",
+          "se encham",
+          "firmamento"
+        ],
+        "b": [
+          "formou",
+          "estabeleceu",
+          "habitada"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Deus enche águas e céus de vida porque fez a terra para ser habitada, não vazia.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-03-imagem-06": {
+      "passageA": {
+        "ref": "Gênesis 1:27",
+        "text": "E Deus criou o homem à sua imagem; à imagem de Deus o criou; homem e mulher os criou."
+      },
+      "passageB": {
+        "ref": "Gênesis 9:6",
+        "text": "Quem derramar o sangue do homem, pelo homem o seu sangue será derramado; porque Deus fez o homem à sua imagem."
+      },
+      "link": {
+        "a": [
+          "criou",
+          "imagem",
+          "mulher"
+        ],
+        "b": [
+          "sangue",
+          "derramado",
+          "imagem"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Depois do dilúvio, Deus ainda protege a vida humana: o homem segue sendo sua imagem."
+      },
+      "question": "Que palavra liga Gênesis 1:27 a Gênesis 9:6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A imagem de Deus continua no homem"
+        },
+        {
+          "id": "b",
+          "text": "O homem é mais um animal"
+        },
+        {
+          "id": "c",
+          "text": "A imagem se perde no dilúvio"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "\"Imagem\" liga os dois: mesmo depois do dilúvio, o homem segue feito à imagem de Deus.",
+      "feedbackWrong": {
+        "b": "Gênesis 9:6 protege a vida humana justamente por ser imagem de Deus.",
+        "c": "Depois do dilúvio, Deus ainda diz que fez o homem à sua imagem."
+      },
+      "hint": "Veja por que Gênesis 9:6 protege a vida humana.",
+      "learningObjective": "Ver que a imagem de Deus no ser humano continua depois da queda e do dilúvio.",
+      "evidence": [
+        "Gênesis 1:27",
+        "Gênesis 9:6"
+      ],
+      "evidenceSpan": "à sua imagem"
+    },
+    "genesis-1-11-cam-gen-03-imagem-06": {
+      "passageA": {
+        "ref": "Gênesis 1:26",
+        "text": "que ele tenha domínio sobre os peixes do mar"
+      },
+      "passageB": {
+        "ref": "Salmos 8:6",
+        "text": "Fazes com que ele exerça domínio sobre as obras das tuas mãos; tudo puseste debaixo dos seus pés"
+      },
+      "link": {
+        "a": [
+          "domínio",
+          "peixes",
+          "mar"
+        ],
+        "b": [
+          "mãos",
+          "debaixo",
+          "pés"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "\"Domínio\" e \"debaixo dos pés\" são a mesma imagem: Deus confia a criação ao ser humano."
+      }
+    },
+    "genesis-1-11-pro-gen-03-imagem-06": {
+      "passageA": {
+        "ref": "Gênesis 1:26",
+        "text": "Façamos o homem à nossa imagem, conforme a nossa semelhança"
+      },
+      "passageB": {
+        "ref": "Tiago 3:9",
+        "text": "Com ela, bendizemos ao Senhor e Pai; e com ela, amaldiçoamos os homens, que foram feitos à semelhança de Deus."
+      },
+      "link": {
+        "a": [
+          "Façamos",
+          "homem",
+          "semelhança"
+        ],
+        "b": [
+          "bendizemos",
+          "amaldiçoamos",
+          "semelhança"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Quem foi feito à semelhança de Deus não pode ser amaldiçoado pela boca que louva a Deus.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-04-descanso-06": {
+      "passageA": {
+        "ref": "Gênesis 2:2",
+        "text": "E, tendo Deus terminado no dia sétimo a sua obra"
+      },
+      "passageB": {
+        "ref": "Êxodo 39:32",
+        "text": "Assim, foi concluída toda a obra do tabernáculo da tenda da congregação"
+      },
+      "link": {
+        "a": [
+          "Deus",
+          "dia sétimo",
+          "obra"
+        ],
+        "b": [
+          "obra",
+          "tabernáculo",
+          "congregação"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Moisés termina a obra do tabernáculo como Deus terminou a obra da criação."
+      },
+      "question": "Que palavra liga Gênesis 2:2 a Êxodo 39:32?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma obra que ficou pela metade"
+        },
+        {
+          "id": "b",
+          "text": "Uma obra levada até o fim"
+        },
+        {
+          "id": "c",
+          "text": "Uma obra feita sem ordem"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "\"Obra\" liga os dois: a criação e o tabernáculo chegam ao fim, completos.",
+      "feedbackWrong": {
+        "a": "Os dois textos dizem que a obra foi terminada.",
+        "c": "As duas obras seguem o que Deus quis, até o fim."
+      },
+      "hint": "Veja o que acontece com a obra nos dois textos.",
+      "learningObjective": "Ligar o fim da criação ao fim da obra do tabernáculo.",
+      "evidence": [
+        "Gênesis 2:2",
+        "Êxodo 39:32"
+      ],
+      "evidenceSpan": "tendo Deus terminado no dia sétimo a sua obra",
+      "verseRef": "Gênesis 2:2",
+      "passageText": "E, tendo Deus terminado no dia sétimo a sua obra, descansou nesse dia de toda a sua obra que fizera"
+    },
+    "genesis-1-11-cam-gen-04-descanso-06": {
+      "passageA": {
+        "ref": "Gênesis 2:3",
+        "text": "E Deus abençoou o sétimo dia e o santificou, pois nele descansou de toda a obra"
+      },
+      "passageB": {
+        "ref": "Êxodo 20:11",
+        "text": "Porque, em seis dias, o Senhor fez os céus, a terra, o mar e tudo o que neles existe; e, no sétimo dia, descansou."
+      },
+      "link": {
+        "a": [
+          "abençoou",
+          "santificou",
+          "obra"
+        ],
+        "b": [
+          "seis dias",
+          "mar",
+          "descansou"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "A obra de Gênesis vira os seis dias de trabalho do mandamento: o descanso vem depois."
+      }
+    },
+    "genesis-1-11-pro-gen-04-descanso-06": {
+      "passageA": {
+        "ref": "Gênesis 2:2",
+        "text": "descansou nesse dia de toda a sua obra que fizera"
+      },
+      "passageB": {
+        "ref": "Hebreus 4:10",
+        "text": "Pois aquele que entrou no descanso de Deus, também ele mesmo descansou de suas obras"
+      },
+      "link": {
+        "a": [
+          "descansou",
+          "dia",
+          "fizera"
+        ],
+        "b": [
+          "entrou",
+          "descanso de Deus",
+          "obras"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "O descanso de Deus no sétimo dia vira convite: quem confia nele entra no mesmo descanso.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-05-eden-06": {
+      "passageA": {
+        "ref": "Gênesis 2:15",
+        "text": "E o Senhor Deus tomou o homem e o colocou no Jardim do Éden para cultivá-lo e mantê-lo"
+      },
+      "passageB": {
+        "ref": "Gênesis 3:23",
+        "text": "O Senhor Deus, por isso, o enviou para fora do Jardim do Éden, a fim de cultivar a terra da qual havia sido tirado"
+      },
+      "link": {
+        "a": [
+          "colocou",
+          "cultivá-lo",
+          "mantê-lo"
+        ],
+        "b": [
+          "enviou para fora",
+          "cultivar",
+          "tirado"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "Antes e depois da queda, cultivar a terra segue sendo tarefa dada por Deus."
+      },
+      "question": "Que palavra liga Gênesis 2:15 a Gênesis 3:23?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O jardim dispensa todo trabalho"
+        },
+        {
+          "id": "b",
+          "text": "O homem inventa o próprio ofício"
+        },
+        {
+          "id": "c",
+          "text": "O trabalho segue antes e depois da queda"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "\"Cultivar\" está nos dois: dentro do jardim e fora dele, o trabalho vem de Deus.",
+      "feedbackWrong": {
+        "a": "Gênesis 2:15 põe o homem no jardim para cultivá-lo.",
+        "b": "Nos dois textos, quem dá a tarefa é o Senhor Deus."
+      },
+      "hint": "Compare a tarefa do homem dentro e fora do jardim.",
+      "learningObjective": "Ver que o trabalho é tarefa de Deus antes e depois da queda.",
+      "evidence": [
+        "Gênesis 2:15",
+        "Gênesis 3:23"
+      ],
+      "evidenceSpan": "para cultivá-lo e mantê-lo"
+    },
+    "genesis-1-11-cam-gen-05-eden-06": {
+      "link": {
+        "a": [
+          "tomou",
+          "Jardim do Éden",
+          "cultivá-lo"
+        ],
+        "b": [
+          "coração",
+          "façam",
+          "homens"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "Cultivar o jardim já era servir a Deus; Paulo pede o mesmo em todo trabalho."
+      }
+    },
+    "genesis-1-11-pro-gen-05-eden-06": {
+      "passageA": {
+        "ref": "Gênesis 2:10",
+        "text": "E um rio saía do Éden para regar o jardim; depois, se dividia e se repartia em quatro braços."
+      },
+      "passageB": {
+        "ref": "Apocalipse 22:1",
+        "text": "E me mostrou o rio da água da vida, límpido como cristal, que brotava do trono de Deus e do Cordeiro."
+      },
+      "link": {
+        "a": [
+          "rio",
+          "regar",
+          "braços"
+        ],
+        "b": [
+          "rio",
+          "cristal",
+          "trono"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O rio que regava o Éden volta no fim, brotando do trono de Deus e do Cordeiro.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-06-queda-06": {
+      "passageA": {
+        "ref": "Gênesis 3:1",
+        "text": "A serpente, porém, era mais astuta que todos os animais do campo que o Senhor Deus havia criado. Então, disse à mulher: É assim que Deus disse: Não comereis de toda a árvore do jardim?"
+      },
+      "passageB": {
+        "ref": "Gênesis 2:16",
+        "text": "E o Senhor Deus ordenou ao homem, dizendo: De toda árvore do jardim comerás livremente,"
+      },
+      "link": {
+        "a": [
+          "serpente",
+          "astuta",
+          "comereis"
+        ],
+        "b": [
+          "ordenou",
+          "comerás",
+          "livremente"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "Deus disse \"comerás\" de toda árvore; a serpente torce para \"não comereis\"."
+      },
+      "question": "Que palavra liga Gênesis 3:1 a Gênesis 2:16?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A serpente torce o que Deus deu"
+        },
+        {
+          "id": "b",
+          "text": "A serpente repete Deus com exatidão"
+        },
+        {
+          "id": "c",
+          "text": "Deus tinha proibido todas as árvores"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "Deus disse \"comerás livremente\"; a serpente fala como se Deus tivesse proibido tudo.",
+      "feedbackWrong": {
+        "b": "Compare: Deus liberou \"toda árvore\"; a serpente pergunta se ele proibiu.",
+        "c": "Gênesis 2:16 libera toda árvore do jardim, menos uma."
+      },
+      "hint": "Compare o que Deus disse com a pergunta da serpente.",
+      "learningObjective": "Notar como a serpente distorce a palavra de Deus.",
+      "evidence": [
+        "Gênesis 3:1",
+        "Gênesis 2:16"
+      ],
+      "evidenceSpan": "Não comereis de toda a árvore do jardim?"
+    },
+    "genesis-1-11-cam-gen-06-queda-06": {
+      "passageA": {
+        "ref": "Gênesis 3:6",
+        "text": "desejável para proporcionar entendimento; tomou do seu fruto, comeu"
+      },
+      "passageB": {
+        "ref": "Tiago 1:15",
+        "text": "Então, a cobiça, ao conceber, dá à luz o pecado; e o pecado, uma vez consumado, produz a morte."
+      },
+      "link": {
+        "a": [
+          "desejável",
+          "entendimento",
+          "tomou"
+        ],
+        "b": [
+          "cobiça",
+          "consumado",
+          "morte"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O desejo de Eva é o primeiro passo que Tiago descreve: a cobiça gera o pecado."
+      }
+    },
+    "genesis-1-11-pro-gen-06-queda-06": {
+      "passageA": {
+        "ref": "Gênesis 3:4",
+        "text": "Então, a serpente disse à mulher: É certo que vocês não morrerão."
+      },
+      "passageB": {
+        "ref": "Mateus 4:4",
+        "text": "Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
+      },
+      "link": {
+        "a": [
+          "serpente",
+          "mulher",
+          "não morrerão"
+        ],
+        "b": [
+          "pão",
+          "viverá",
+          "boca de Deus"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "A serpente promete vida contra a palavra de Deus; Jesus mostra que a vida vem dessa palavra.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-07-consequencias-06": {
+      "passageA": {
+        "ref": "Gênesis 3:19",
+        "text": "até que tornes à terra, pois dela foste formado; porque tu és pó e ao pó tornarás."
+      },
+      "passageB": {
+        "ref": "Eclesiastes 3:20",
+        "text": "Todos vão para o mesmo lugar; todos foram feitos do pó e ao pó voltarão."
+      },
+      "link": {
+        "a": [
+          "terra",
+          "formado",
+          "pó"
+        ],
+        "b": [
+          "mesmo lugar",
+          "pó",
+          "voltarão"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "O Eclesiastes repete a sentença do Éden: viemos do pó e ao pó voltamos."
+      },
+      "question": "Que palavra liga Gênesis 3:19 a Eclesiastes 3:20?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O corpo humano não tem valor"
+        },
+        {
+          "id": "b",
+          "text": "A morte entra na vida humana"
+        },
+        {
+          "id": "c",
+          "text": "Pó é só sinal de humildade"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "\"Pó\" liga os dois: depois da queda, todo ser humano volta ao pó.",
+      "feedbackWrong": {
+        "a": "Os textos falam da morte, não de desprezo pelo corpo.",
+        "c": "Aqui o pó fala da morte que chega a todos."
+      },
+      "hint": "Veja para onde o ser humano volta nos dois textos.",
+      "learningObjective": "Ligar a sentença do Éden à morte de todo ser humano.",
+      "evidence": [
+        "Gênesis 3:19",
+        "Eclesiastes 3:20"
+      ],
+      "evidenceSpan": "porque tu és pó e ao pó tornarás"
+    },
+    "genesis-1-11-cam-gen-07-consequencias-06": {
+      "passageA": {
+        "ref": "Gênesis 3:17",
+        "text": "maldita é a terra por sua causa; com fadigas você obterá dela o sustento todos os dias da sua vida"
+      },
+      "passageB": {
+        "ref": "Romanos 8:20",
+        "text": "Pois a criação está sujeita à futilidade não por sua própria vontade mas devido àquele que a sujeitou,"
+      },
+      "link": {
+        "a": [
+          "terra",
+          "sustento",
+          "dias"
+        ],
+        "b": [
+          "criação",
+          "vontade",
+          "sujeitou"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "A terra amaldiçoada em Gênesis é a criação sujeita à futilidade que Paulo descreve."
+      }
+    },
+    "genesis-1-11-pro-gen-07-consequencias-06": {
+      "passageA": {
+        "ref": "Gênesis 3:15",
+        "text": "Porei inimizade entre ti e a mulher, entre a tua descendência e a dela; o descendente dela te ferirá a cabeça, e tu lhe ferirás o calcanhar."
+      },
+      "passageB": {
+        "ref": "Romanos 16:20",
+        "text": "E o Deus da paz, em breve, esmagará debaixo dos vossos pés a Satanás. A graça de nosso Senhor Jesus Cristo esteja convosco."
+      },
+      "link": {
+        "a": [
+          "inimizade",
+          "mulher",
+          "cabeça"
+        ],
+        "b": [
+          "graça",
+          "esmagará",
+          "convosco"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "A promessa do Éden se cumpre: Deus esmagará a cabeça do mal.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-08-caim-06": {
+      "passageA": {
+        "ref": "Gênesis 4:9",
+        "text": "E o Senhor perguntou a Caim: Onde está Abel, teu irmão? E ele respondeu: Não sei; sou eu o guardião do meu irmão?"
+      },
+      "passageB": {
+        "ref": "Gênesis 4:10",
+        "text": "E disse Deus: O que fizeste? A voz do sangue do teu irmão clama a mim desde a terra."
+      },
+      "link": {
+        "a": [
+          "perguntou",
+          "Não sei",
+          "irmão"
+        ],
+        "b": [
+          "fizeste",
+          "sangue",
+          "irmão"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Caim finge não saber do irmão, mas o sangue do irmão clama a Deus."
+      },
+      "question": "Que palavra liga Gênesis 4:9 a Gênesis 4:10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nada fica escondido de Deus"
+        },
+        {
+          "id": "b",
+          "text": "Deus não sabia onde Abel estava"
+        },
+        {
+          "id": "c",
+          "text": "Abel tinha fugido de Caim"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "\"Irmão\" está nos dois: Caim esconde o irmão, mas o sangue dele fala com Deus.",
+      "feedbackWrong": {
+        "b": "Deus pergunta, mas logo mostra que já sabe: o sangue clama.",
+        "c": "Gênesis 4:10 fala do sangue de Abel: ele não fugiu."
+      },
+      "hint": "Veja o que Deus responde depois do \"não sei\" de Caim.",
+      "learningObjective": "Ver que o crime de Caim não fica escondido de Deus.",
+      "evidence": [
+        "Gênesis 4:9",
+        "Gênesis 4:10"
+      ],
+      "evidenceSpan": "Onde está Abel, teu irmão?"
+    },
+    "genesis-1-11-cam-gen-08-caim-06": {
+      "passageA": {
+        "ref": "Gênesis 4:5",
+        "text": "Mas de Caim e sua oferta não se agradou. E Caim se irou sobremaneira, e seu semblante se alterou."
+      },
+      "passageB": {
+        "ref": "1 João 3:15",
+        "text": "Qualquer que odeia seu irmão é assassino; e vocês sabem que nenhum assassino possui a vida eterna permanecendo nele."
+      },
+      "link": {
+        "a": [
+          "oferta",
+          "irou",
+          "semblante"
+        ],
+        "b": [
+          "odeia",
+          "sabem",
+          "vida eterna"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "A ira de Caim é o ódio que João descreve: o assassinato começa no coração."
+      }
+    },
+    "genesis-1-11-pro-gen-08-caim-06": {
+      "passageA": {
+        "ref": "Gênesis 4:4",
+        "text": "o Senhor se agradou de Abel e de sua oferta"
+      },
+      "passageB": {
+        "ref": "Hebreus 11:4",
+        "text": "Pela fé, Abel ofereceu a Deus um sacrifício mais excelente do que o de Caim"
+      },
+      "link": {
+        "a": [
+          "Senhor",
+          "se agradou",
+          "oferta"
+        ],
+        "b": [
+          "Pela fé",
+          "Abel",
+          "Caim"
+        ],
+        "answer": [
+          1,
+          0
+        ],
+        "why": "Deus se agradou da oferta de Abel; Hebreus diz por quê: ela foi dada pela fé.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-09-diluvio-06": {
+      "passageA": {
+        "ref": "Gênesis 6:7",
+        "text": "Farei desaparecer da face da terra o homem que criei, desde o homem até os animais, os répteis e as aves dos céus; pois me arrependo de tê-los criado."
+      },
+      "passageB": {
+        "ref": "Gênesis 6:6",
+        "text": "Então, o Senhor se arrependeu de ter criado o homem na terra, e isso lhe pesou no coração."
+      },
+      "link": {
+        "a": [
+          "desaparecer",
+          "aves",
+          "me arrependo"
+        ],
+        "b": [
+          "se arrependeu",
+          "pesou",
+          "coração"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "O versículo anterior mostra a dor de Deus: o mal do homem pesou no coração dele."
+      },
+      "question": "Que palavra liga Gênesis 6:7 a Gênesis 6:6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deus age sem sentir nada"
+        },
+        {
+          "id": "b",
+          "text": "Deus esquece o que criou"
+        },
+        {
+          "id": "c",
+          "text": "Deus sente dor diante do mal"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackCorrect": "\"Arrepender\" está nos dois: o juízo vem de um Deus que sofre com o mal.",
+      "feedbackWrong": {
+        "a": "Gênesis 6:6 diz que isso pesou no coração de Deus.",
+        "b": "Deus lembra do que criou; é por isso que sofre."
+      },
+      "hint": "Veja o que Gênesis 6:6 diz sobre o coração de Deus.",
+      "learningObjective": "Ver que o juízo do dilúvio vem de um Deus que sofre com o mal.",
+      "evidence": [
+        "Gênesis 6:7",
+        "Gênesis 6:6"
+      ],
+      "evidenceSpan": "pois me arrependo de tê-los criado"
+    },
+    "genesis-1-11-cam-gen-09-diluvio-06": {
+      "passageA": {
+        "ref": "Gênesis 6:9",
+        "text": "Noé era um homem justo e íntegro entre os seus contemporâneos; Noé andava com Deus."
+      },
+      "passageB": {
+        "ref": "Hebreus 11:7",
+        "text": "Pela fé, Noé, divinamente instruído por Deus sobre acontecimentos que ainda não se viam e sendo temente a Ele, preparou uma arca para a salvação de sua família"
+      },
+      "link": {
+        "a": [
+          "íntegro",
+          "contemporâneos",
+          "andava com Deus"
+        ],
+        "b": [
+          "Pela fé",
+          "arca",
+          "salvação"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Andar com Deus, em Gênesis, é o que Hebreus chama de fé: confiar no que não se vê."
+      }
+    },
+    "genesis-1-11-pro-gen-09-diluvio-06": {
+      "passageB": {
+        "ref": "Isaías 54:9",
+        "text": "jurei que as águas de Noé não mais inundariam a terra; e assim jurei que não mais me irarei contra ti, nem te repreenderei"
+      },
+      "link": {
+        "a": [
+          "arco",
+          "nuvens",
+          "aliança"
+        ],
+        "b": [
+          "jurei",
+          "irarei",
+          "repreenderei"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "O arco é o sinal da aliança; Isaías lembra que Deus jurou e cumpre o que prometeu.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-10-babel-06": {
+      "passageA": {
+        "ref": "Gênesis 11:8",
+        "text": "Assim, o Senhor os dispersou dali sobre a face da terra, e cessaram de edificar a cidade."
+      },
+      "passageB": {
+        "ref": "Salmos 127:1",
+        "text": "Se o Senhor não edificar a casa, em vão trabalham os que a edificam"
+      },
+      "link": {
+        "a": [
+          "dispersou",
+          "terra",
+          "edificar"
+        ],
+        "b": [
+          "edificar",
+          "casa",
+          "trabalham"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Babel tentou edificar sem Deus; o salmo avisa: sem o Senhor, edificar é em vão."
+      },
+      "question": "Que palavra liga Gênesis 11:8 a Salmos 127:1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Construir sem Deus não se sustenta"
+        },
+        {
+          "id": "b",
+          "text": "Toda construção agrada a Deus"
+        },
+        {
+          "id": "c",
+          "text": "O povo terminou a cidade"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackCorrect": "\"Edificar\" está nos dois: obra feita sem o Senhor fica pela metade.",
+      "feedbackWrong": {
+        "b": "O salmo diz o contrário: sem o Senhor, o trabalho é em vão.",
+        "c": "Gênesis 11:8 diz que eles pararam de edificar."
+      },
+      "hint": "Veja o que acontece com a obra feita sem o Senhor.",
+      "learningObjective": "Ligar a cidade inacabada de Babel ao aviso do salmo.",
+      "evidence": [
+        "Gênesis 11:8",
+        "Salmos 127:1"
+      ],
+      "evidenceSpan": "cessaram de edificar a cidade"
+    },
+    "genesis-1-11-cam-gen-10-babel-06": {
+      "passageA": {
+        "ref": "Gênesis 11:9",
+        "text": "a cidade recebeu o nome de Babel, pois ali o Senhor confundiu a língua de toda a terra e dali o Senhor os dispersou"
+      },
+      "passageB": {
+        "ref": "Lucas 1:51",
+        "text": "Com seu braço, agiu valorosamente; dispersou os orgulhosos que alimentavam pensamentos soberbos em seus corações."
+      },
+      "link": {
+        "a": [
+          "nome",
+          "confundiu",
+          "dispersou"
+        ],
+        "b": [
+          "braço",
+          "dispersou",
+          "corações"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "Em Babel e no cântico de Maria, Deus faz o mesmo: dispersa quem se exalta."
+      }
+    },
+    "genesis-1-11-pro-gen-10-babel-06": {
+      "passageA": {
+        "ref": "Gênesis 11:4",
+        "text": "edifiquemos uma cidade e uma torre cujo topo chegue até os céus e façamos um nome para nós, para que não sejamos espalhados por toda a terra."
+      },
+      "passageB": {
+        "ref": "Gênesis 12:2",
+        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
+      },
+      "link": {
+        "a": [
+          "torre",
+          "nome",
+          "espalhados"
+        ],
+        "b": [
+          "grande nação",
+          "abençoarei",
+          "nome"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Babel quis fazer um nome sozinha; a Abrão, é Deus quem promete engrandecer o nome.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-11-abraao-06": {
+      "passageA": {
+        "ref": "Gênesis 12:5",
+        "text": "Partiram em direção à terra de Canaã e lá chegaram."
+      },
+      "passageB": {
+        "ref": "Gênesis 17:8",
+        "text": "E eu te darei a ti e à tua descendência a terra onde tens peregrinado, toda a terra de Canaã, em possessão perpétua"
+      },
+      "link": {
+        "a": [
+          "Partiram",
+          "Canaã",
+          "chegaram"
+        ],
+        "b": [
+          "darei",
+          "Canaã",
+          "perpétua"
+        ],
+        "answer": [
+          1,
+          1
+        ],
+        "why": "A terra onde Abrão chega é a mesma que Deus promete dar à sua descendência."
+      },
+      "question": "Que palavra liga Gênesis 12:5 a Gênesis 17:8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abrão volta para Ur"
+        },
+        {
+          "id": "b",
+          "text": "Abrão chega à promessa"
+        },
+        {
+          "id": "c",
+          "text": "Abrão fica em Harã"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackCorrect": "\"Canaã\" está nos dois: Abrão chega à terra que Deus promete dar a ele.",
+      "feedbackWrong": {
+        "a": "Gênesis 12:5 diz que eles chegaram a Canaã, não a Ur.",
+        "c": "Eles partiram de Harã e chegaram a Canaã."
+      },
+      "hint": "Veja o nome da terra nos dois textos.",
+      "learningObjective": "Ligar a chegada de Abrão a Canaã à promessa da terra.",
+      "evidence": [
+        "Gênesis 12:5",
+        "Gênesis 17:8"
+      ],
+      "evidenceSpan": "Partiram em direção à terra de Canaã"
+    },
+    "genesis-1-11-cam-gen-11-abraao-06": {
+      "passageA": {
+        "ref": "Gênesis 12:4",
+        "text": "Partiu, portanto, Abrão conforme o que o SENHOR lhe ordenara, e Ló o acompanhou. Abrão contava setenta e cinco anos ao deixar Harã."
+      },
+      "link": {
+        "a": [
+          "ordenara",
+          "acompanhou",
+          "setenta e cinco"
+        ],
+        "b": [
+          "obedeceu",
+          "herança",
+          "sem saber"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "Gênesis diz que Abrão partiu como Deus mandou; Hebreus chama isso de obedecer pela fé."
+      }
+    },
+    "genesis-1-11-pro-gen-11-abraao-06": {
+      "passageA": {
+        "ref": "Gênesis 12:3",
+        "text": "Abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem; e em você todas as famílias da terra serão benditas."
+      },
+      "passageB": {
+        "ref": "Gálatas 3:8",
+        "text": "E a Escritura, prevendo que Deus justificaria os gentios pela fé, proclamou primeiro o evangelho a Abraão"
+      },
+      "link": {
+        "a": [
+          "Abençoarei",
+          "amaldiçoarei",
+          "famílias da terra"
+        ],
+        "b": [
+          "Escritura",
+          "gentios",
+          "Abraão"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "As famílias da terra prometidas a Abrão são os gentios que o evangelho alcança pela fé.",
+        "ask": true
+      }
+    },
+    "genesis-1-11-sem-gen-boss-01-06": {
+      "pairs": [
+        {
+          "left": "Primeiro dia",
+          "right": "a luz separada das trevas",
+          "ref": "Gênesis 1:4"
+        },
+        {
+          "left": "Sexto dia",
+          "right": "o ser humano criado",
+          "ref": "Gênesis 1:27"
+        },
+        {
+          "left": "Sétimo dia",
+          "right": "Deus descansa da obra",
+          "ref": "Gênesis 2:2"
+        }
+      ]
+    },
+    "genesis-1-11-cam-gen-boss-01-06": {
+      "pairs": [
+        {
+          "left": "Palavra de Deus",
+          "right": "faz existir o que não havia",
+          "ref": "Gênesis 1:3"
+        },
+        {
+          "left": "Imagem de Deus",
+          "right": "dá dignidade ao ser humano",
+          "ref": "Gênesis 1:27"
+        },
+        {
+          "left": "Sétimo dia",
+          "right": "abençoado e santificado",
+          "ref": "Gênesis 2:3"
+        }
+      ]
+    },
+    "genesis-1-11-pro-gen-boss-01-06": {
+      "pairs": [
+        {
+          "left": "No princípio",
+          "right": "o Verbo já existia",
+          "ref": "João 1:1"
+        },
+        {
+          "left": "Imagem de Deus",
+          "right": "revelada plenamente em Cristo",
+          "ref": "2 Coríntios 4:4"
+        },
+        {
+          "left": "Descanso de Deus",
+          "right": "convite aberto a quem crê",
+          "ref": "Hebreus 4:10"
+        },
+        {
+          "left": "Muito bom",
+          "right": "nada criado é desprezível",
+          "ref": "1 Timóteo 4:4"
+        }
+      ]
+    },
+    "genesis-1-11-sem-gen-boss-02-06": {
+      "pairs": [
+        {
+          "left": "Jardim do Éden",
+          "right": "o homem cultiva e guarda",
+          "ref": "Gênesis 2:15"
+        },
+        {
+          "left": "Serpente",
+          "right": "pergunta o que Deus disse",
+          "ref": "Gênesis 3:1"
+        },
+        {
+          "left": "Folhas de figueira",
+          "right": "cobrem a nudez",
+          "ref": "Gênesis 3:7"
+        }
+      ]
+    },
+    "genesis-1-11-cam-gen-boss-02-06": {
+      "pairs": [
+        {
+          "left": "Adão",
+          "right": "culpa a mulher",
+          "ref": "Gênesis 3:12"
+        },
+        {
+          "left": "Eva",
+          "right": "culpa a serpente",
+          "ref": "Gênesis 3:13"
+        },
+        {
+          "left": "Serpente",
+          "right": "mente sobre a morte",
+          "ref": "Gênesis 3:4"
+        }
+      ]
+    },
+    "genesis-1-11-pro-gen-boss-02-06": {
+      "pairs": [
+        {
+          "left": "Roupas de pele",
+          "right": "Deus mesmo cobre a vergonha",
+          "ref": "Gênesis 3:21"
+        },
+        {
+          "left": "Descendente da mulher",
+          "right": "esmaga a cabeça do mal",
+          "ref": "Gênesis 3:15"
+        },
+        {
+          "left": "Querubins",
+          "right": "guardam o caminho da vida",
+          "ref": "Gênesis 3:24"
+        },
+        {
+          "left": "Onde você está?",
+          "right": "Deus busca quem se esconde",
+          "ref": "Gênesis 3:9"
+        }
+      ]
+    },
+    "genesis-1-11-sem-gen-boss-final-06": {
+      "pairs": [
+        {
+          "left": "Caim",
+          "right": "mata o próprio irmão",
+          "ref": "Gênesis 4:8"
+        },
+        {
+          "left": "Noé",
+          "right": "constrói a arca",
+          "ref": "Gênesis 6:22"
+        },
+        {
+          "left": "Abrão",
+          "right": "sai da sua terra",
+          "ref": "Gênesis 12:4"
+        }
+      ]
+    },
+    "genesis-1-11-cam-gen-boss-final-06": {
+      "pairs": [
+        {
+          "left": "Noé",
+          "right": "anda com Deus",
+          "ref": "Gênesis 6:9"
+        },
+        {
+          "left": "Babel",
+          "right": "quer fama sem Deus",
+          "ref": "Gênesis 11:4"
+        },
+        {
+          "left": "Abrão",
+          "right": "parte sem saber aonde",
+          "ref": "Hebreus 11:8"
+        }
+      ]
+    },
+    "genesis-1-11-pro-gen-boss-final-06": {
+      "pairs": [
+        {
+          "left": "Sangue de Abel",
+          "right": "clama por justiça",
+          "ref": "Gênesis 4:10"
+        },
+        {
+          "left": "Arco nas nuvens",
+          "right": "Deus cumpre o que jura",
+          "ref": "Gênesis 9:13"
+        },
+        {
+          "left": "Torre de Babel",
+          "right": "orgulho que Deus dispersa",
+          "ref": "Gênesis 11:8"
+        },
+        {
+          "left": "Bênção de Abrão",
+          "right": "alcança todas as famílias",
+          "ref": "Gênesis 12:3"
+        }
+      ]
+    }
+  }
+}

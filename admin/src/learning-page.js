@@ -17,6 +17,7 @@ const MODES = [['semente', 'Observação'], ['caminhada', 'Compreensão'], ['pro
 const TYPE_LABEL = {
   choice: 'Múltipla escolha', true_false: 'Verdadeiro ou falso', complete: 'Completar',
   connect: 'Ligar', order: 'Ordenar', find_in_text: 'Achar no texto',
+  link: 'Ponte de palavras', pairs: 'Ligar pares',
 };
 const DOMAIN_LABEL = {
   pentateuco: 'Pentateuco', historicos: 'Históricos', poeticos: 'Poéticos', 'profetas-maiores': 'Profetas maiores',

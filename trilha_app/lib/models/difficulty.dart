@@ -195,6 +195,12 @@ class BankQuestion {
   /// Dica de onde olhar, sem dar a resposta (banco V3, ≤90 chars).
   final String? hint;
 
+  /// Ponte de palavras (conectar novo): `{a, b, answer, why, ask}`, cru.
+  final Map<String, dynamic>? link;
+
+  /// Ligar pares da Travessia: `[{left, right, ref}]`, cru.
+  final List<Map<String, dynamic>>? pairs;
+
   /// Aplica overlay EN/ES (enunciado, feedback, opções interpretativas).
   /// `passageText` / refs / tokens do versículo permanecem no PT base.
   BankQuestion withOverlay() {
@@ -206,6 +212,7 @@ class BankQuestion {
     final fc = ov.field(id, 'feedbackCorrect');
     final fwOv = ov.feedbackWrongFor(id);
     final hintOv = ov.field(id, 'hint');
+    final whyOv = ov.field(id, 'linkWhy');
     final mappedOpts = [
       for (final o in options)
         QuestionOption(id: o.id, text: ov.optionText(id, o.id) ?? o.text),
@@ -245,6 +252,8 @@ class BankQuestion {
       evidence: evidence,
       evidenceSpan: evidenceSpan,
       hint: hintOv ?? hint,
+      link: link == null || whyOv == null ? link : {...link!, 'why': whyOv},
+      pairs: pairs,
     );
   }
 
@@ -277,6 +286,8 @@ class BankQuestion {
     this.evidence = const [],
     this.evidenceSpan,
     this.hint,
+    this.link,
+    this.pairs,
   });
 
   factory BankQuestion.fromJson(Map<String, dynamic> json) {
@@ -359,6 +370,15 @@ class BankQuestion {
           const [],
       evidenceSpan: json['evidenceSpan'] as String?,
       hint: json['hint'] as String?,
+      link: json['link'] is Map
+          ? Map<String, dynamic>.from(json['link'] as Map)
+          : null,
+      pairs: json['pairs'] is List
+          ? [
+              for (final p in (json['pairs'] as List).whereType<Map>())
+                Map<String, dynamic>.from(p),
+            ]
+          : null,
     );
   }
 
@@ -393,6 +413,8 @@ class BankQuestion {
       if (evidence.isNotEmpty) 'evidence': evidence,
       if (evidenceSpan != null) 'evidenceSpan': evidenceSpan,
       if (hint != null) 'hint': hint,
+      if (link != null) 'link': link,
+      if (pairs != null) 'pairs': pairs,
     };
   }
 

@@ -6,6 +6,8 @@
  *   const { validateCenaData } = createV3Validator({ parseRef, passageText, verseCount });
  */
 
+import { checkNewConnect } from './_word_bridge_rules.mjs';
+
 export const V3_SHORT = { semente: 'sem', caminhada: 'cam', profundezas: 'pro' };
 export const V3_SKILL = { semente: 'observe', caminhada: 'understand', profundezas: 'interpret' };
 export const V3_LESSON = ['true_false', 'find_in_text', 'choice', 'order', 'complete', 'connect'];
@@ -246,7 +248,8 @@ export function createV3Validator({ parseRef, passageText, verseCount }) {
         const at = passageText(a.ref);
         if (!at) err(`${where}: passageA ref inválida "${a.ref}"`);
         else if (!norm(at).includes(norm(a.text))) err(`${where}: passageA text fora da JFAAL`);
-        if (mode === 'semente') {
+        // Ponte de palavras: a Observação também ganha um versículo B real.
+        if (mode === 'semente' && !q.link) {
           if (b.ref !== 'Contexto') warn(`${where}: Observação deveria usar passageB "Contexto"`);
           if (!norm(b.text)) err(`${where}: passageB sem texto`);
           else if (correctText && words(correctText) > 1 && norm(b.text).includes(norm(correctText))) {
@@ -258,6 +261,7 @@ export function createV3Validator({ parseRef, passageText, verseCount }) {
           else if (!norm(bt).includes(norm(b.text))) err(`${where}: passageB text fora da JFAAL`);
           if (b.ref === a.ref) err(`${where}: passageB igual a passageA`);
         }
+        checkNewConnect(q, mode, { boss: isBoss(slug), where, err, warn, passageText, verseCount });
         break;
       }
       default:
@@ -311,7 +315,7 @@ export function createV3Validator({ parseRef, passageText, verseCount }) {
             orderPieces.set(k, mode);
           }
         }
-        if (info.gesture === 'connect' && mode !== 'semente') bridgeRefs.push(info.passageB);
+        if (info.gesture === 'connect' && (mode !== 'semente' || q.link)) bridgeRefs.push(info.passageB);
         if (info.gesture === 'true_false') {
           tfCount++;
           if (q.correctOptionId === 'true') trueCount++;
@@ -319,7 +323,7 @@ export function createV3Validator({ parseRef, passageText, verseCount }) {
       });
       for (const [ref, n] of refUse) if (n > 3 && !isBoss(slug)) warn(`${slug} ${mode}: ${ref} usado em ${n} perguntas`);
     }
-    if (bridgeRefs.length === 2 && bridgeRefs[0] === bridgeRefs[1]) err(`${slug}: Conectar repete passageB entre Compreensão e Interpretação`);
+    if (new Set(bridgeRefs).size < bridgeRefs.length) err(`${slug}: Conectar repete passageB entre modos`);
     for (const q of qs) {
       const blob = JSON.stringify(q);
       if (JARGON_UI.test(norm(q.question)) || JARGON_UI.test(norm(q.feedbackCorrect))) warn(`${q.id}: jargão na UI`);

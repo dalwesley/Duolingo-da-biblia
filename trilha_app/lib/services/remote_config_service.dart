@@ -22,6 +22,7 @@ class RemoteConfigService extends ChangeNotifier {
   static const _keyCompanionEnabled = 'companion_enabled';
   static const _keyChallengeEnabled = 'challenge_enabled';
   static const _keyFornalhaEnabled = 'fornalha_enabled';
+  static const _keyWordBridge = 'word_bridge_enabled';
   static const _keyYearReviewFrom = 'year_review_from';
 
   static const _defaults = <String, Object>{
@@ -38,6 +39,9 @@ class RemoteConfigService extends ChangeNotifier {
     _keyChallengeEnabled: true,
     // Liga no painel do Remote Config quando a função estiver no ar.
     _keyFornalhaEnabled: false,
+    // Conectar novo (ponte de palavras / ligar pares). Desligar volta às
+    // ideias de sempre sem release.
+    _keyWordBridge: true,
     _keyYearReviewFrom: '',
   };
 
@@ -158,6 +162,10 @@ class RemoteConfigService extends ChangeNotifier {
     debugChallengeEnabled = value;
     notifyListeners();
   }
+
+  /// Conectar novo: ponte de palavras nas cenas, ligar pares na Travessia,
+  /// quando a pergunta tem `link`/`pairs`.
+  bool get wordBridgeEnabled => _bool(_keyWordBridge);
 
   /// Fornalha (3 perguntas por dia, 7 no domingo; iguais para todos). Desligada: o card
   /// some da Home. [debugFornalhaEnabled] força no laboratório.

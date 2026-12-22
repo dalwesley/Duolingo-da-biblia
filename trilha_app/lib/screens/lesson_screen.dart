@@ -1478,7 +1478,7 @@ class _LessonScreenState extends State<LessonScreen>
       if (mode != null && !widget.practiceMode) {
         progress.recordAnswer(
           mode: mode,
-          type: ex.type.wireId,
+          type: ex.statType,
           correct: correct,
           trailSlug: _trailSlug,
         );
@@ -1502,7 +1502,7 @@ class _LessonScreenState extends State<LessonScreen>
     unawaited(
       AnalyticsService.instance.logExerciseComplete(
         missionSlug: widget.missionSlug,
-        type: ex.type.wireId,
+        type: ex.statType,
         skill: ex.skill,
         index: _questionIndex,
         correct: correct,
@@ -1806,7 +1806,7 @@ class _LessonScreenState extends State<LessonScreen>
     final ex = _exercise;
     AnalyticsService.instance.logExerciseStart(
       missionSlug: widget.missionSlug,
-      type: ex.type.wireId,
+      type: ex.statType,
       skill: ex.skill,
       index: _questionIndex,
     );

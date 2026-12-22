@@ -362,46 +362,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 3:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 3:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 3:1 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 3:1 a Gênesis 2:16?",
+      "prompt": "Que palavra liga Gênesis 3:1 a Gênesis 2:16?",
+      "cue": "Que palavra liga Gênesis 3:1 a Gênesis 2:16?",
       "verseRef": "Gênesis 3:1",
       "passageText": "A serpente, porém, era mais astuta que todos os animais do campo que o Senhor Deus havia criado. Então, disse à mulher: É assim que Deus disse: Não comereis de toda a árvore do jardim?",
       "options": [
         {
           "id": "a",
-          "text": "Repete Deus com exatidão"
+          "text": "A serpente torce o que Deus deu"
         },
         {
           "id": "b",
-          "text": "Confirma que tudo era proibido"
+          "text": "A serpente repete Deus com exatidão"
         },
         {
           "id": "c",
-          "text": "Distorce o que Deus disse"
+          "text": "Deus tinha proibido todas as árvores"
         }
       ],
-      "correctOptionId": "c",
-      "evidenceSpan": "É assim que Deus disse",
+      "correctOptionId": "a",
+      "evidenceSpan": "Não comereis de toda a árvore do jardim?",
       "passageA": {
         "ref": "Gênesis 3:1",
-        "text": "É assim que Deus disse: Não comereis de toda a árvore do jardim?"
+        "text": "A serpente, porém, era mais astuta que todos os animais do campo que o Senhor Deus havia criado. Então, disse à mulher: É assim que Deus disse: Não comereis de toda a árvore do jardim?"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Deus tinha liberado toda árvore do jardim, menos uma."
+        "ref": "Gênesis 2:16",
+        "text": "E o Senhor Deus ordenou ao homem, dizendo: De toda árvore do jardim comerás livremente,"
       },
-      "feedbackCorrect": "Deus deu liberdade ampla e um só limite; a pergunta faz parecer o contrário.",
+      "feedbackCorrect": "Deus disse \"comerás livremente\"; a serpente fala como se Deus tivesse proibido tudo.",
       "feedbackWrong": {
-        "a": "Deus disse \"de toda árvore do jardim comerás\" (2:16); a pergunta inverte isso.",
-        "b": "Nada disso: só uma árvore foi proibida (2:17), e as demais eram livres."
+        "b": "Compare: Deus liberou \"toda árvore\"; a serpente pergunta se ele proibiu.",
+        "c": "Gênesis 2:16 libera toda árvore do jardim, menos uma."
       },
-      "hint": "Compare a pergunta com o que Deus disse em 2:16.",
-      "learningObjective": "Ligar a pergunta da serpente à liberdade que Deus havia dado.",
+      "hint": "Compare o que Deus disse com a pergunta da serpente.",
+      "learningObjective": "Notar como a serpente distorce a palavra de Deus.",
       "evidence": [
-        "Gênesis 3:1"
+        "Gênesis 3:1",
+        "Gênesis 2:16"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "serpente",
+          "astuta",
+          "comereis"
+        ],
+        "b": [
+          "ordenou",
+          "comerás",
+          "livremente"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "Deus disse \"comerás\" de toda árvore; a serpente torce para \"não comereis\"."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-06-queda-01",
@@ -655,7 +673,24 @@
         "Gênesis 3:6",
         "Tiago 1:14–15"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "desejável",
+          "entendimento",
+          "tomou"
+        ],
+        "b": [
+          "cobiça",
+          "consumado",
+          "morte"
+        ],
+        "answer": [
+          0,
+          0
+        ],
+        "why": "O desejo de Eva é o primeiro passo que Tiago descreve: a cobiça gera o pecado."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-06-queda-01",
@@ -894,7 +929,7 @@
       "evidenceSpan": "É certo que vocês não morrerão",
       "passageA": {
         "ref": "Gênesis 3:4",
-        "text": "É certo que vocês não morrerão."
+        "text": "Então, a serpente disse à mulher: É certo que vocês não morrerão."
       },
       "passageB": {
         "ref": "Mateus 4:4",
@@ -911,7 +946,25 @@
         "Gênesis 3:4",
         "Mateus 4:1–4"
       ],
-      "correctAnswer": "a"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "serpente",
+          "mulher",
+          "não morrerão"
+        ],
+        "b": [
+          "pão",
+          "viverá",
+          "boca de Deus"
+        ],
+        "answer": [
+          2,
+          1
+        ],
+        "why": "A serpente promete vida contra a palavra de Deus; Jesus mostra que a vida vem dessa palavra.",
+        "ask": true
+      }
     }
   ]
 }

@@ -3126,6 +3126,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exerciseNoteLabel => 'Context';
 
   @override
+  String get exercisePairsUndo => 'Tap a pair to undo it';
+
+  @override
   String get exerciseTitleChoose => 'Choose the answer';
 
   @override
@@ -3193,6 +3196,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get exerciseVerbJudge => 'Judge';
+
+  @override
+  String get exerciseWordBridgeAsk => 'What does this bridge show?';
+
+  @override
+  String get exerciseWordBridgeCue => 'Tap one word in each passage';
 
   @override
   String get exerciseZoomLarger => 'Larger text';

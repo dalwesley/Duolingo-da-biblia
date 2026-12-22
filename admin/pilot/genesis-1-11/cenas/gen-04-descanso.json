@@ -358,46 +358,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 2:1 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 2:1 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 2:1 comunica que se liga a este contexto?",
-      "verseRef": "Gênesis 2:1",
-      "passageText": "Assim, os céus e a terra e todo o seu exército foram completados.",
+      "question": "Que palavra liga Gênesis 2:2 a Êxodo 39:32?",
+      "prompt": "Que palavra liga Gênesis 2:2 a Êxodo 39:32?",
+      "cue": "Que palavra liga Gênesis 2:2 a Êxodo 39:32?",
+      "verseRef": "Gênesis 2:2",
+      "passageText": "E, tendo Deus terminado no dia sétimo a sua obra, descansou nesse dia de toda a sua obra que fizera",
       "passageA": {
-        "ref": "Gênesis 2:1",
-        "text": "os céus e a terra e todo o seu exército foram completados"
+        "ref": "Gênesis 2:2",
+        "text": "E, tendo Deus terminado no dia sétimo a sua obra"
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Na criação não ficou nada por fazer: o que Deus começou chegou ao fim."
+        "ref": "Êxodo 39:32",
+        "text": "Assim, foi concluída toda a obra do tabernáculo da tenda da congregação"
       },
       "options": [
         {
           "id": "a",
-          "text": "O mundo se completou sozinho"
+          "text": "Uma obra que ficou pela metade"
         },
         {
           "id": "b",
-          "text": "A obra de Deus está completa"
+          "text": "Uma obra levada até o fim"
         },
         {
           "id": "c",
-          "text": "A criação ficou pela metade"
+          "text": "Uma obra feita sem ordem"
         }
       ],
       "correctOptionId": "b",
-      "evidenceSpan": "foram completados",
-      "feedbackCorrect": "\"Foram completados\": Deus leva a obra até o fim, sem deixar nada pela metade.",
+      "evidenceSpan": "tendo Deus terminado no dia sétimo a sua obra",
+      "feedbackCorrect": "\"Obra\" liga os dois: a criação e o tabernáculo chegam ao fim, completos.",
       "feedbackWrong": {
-        "a": "Quem termina a obra é Deus (2:2), não o próprio mundo.",
-        "c": "O texto diz o contrário: tudo foi completado."
+        "a": "Os dois textos dizem que a obra foi terminada.",
+        "c": "As duas obras seguem o que Deus quis, até o fim."
       },
-      "hint": "Veja o que aconteceu com os céus e a terra.",
-      "learningObjective": "Ligar Gênesis 2:1 à ideia de que Deus completa o que começa.",
+      "hint": "Veja o que acontece com a obra nos dois textos.",
+      "learningObjective": "Ligar o fim da criação ao fim da obra do tabernáculo.",
       "evidence": [
-        "Gênesis 2:1"
+        "Gênesis 2:2",
+        "Êxodo 39:32"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "Deus",
+          "dia sétimo",
+          "obra"
+        ],
+        "b": [
+          "obra",
+          "tabernáculo",
+          "congregação"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "Moisés termina a obra do tabernáculo como Deus terminou a obra da criação."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-04-descanso-01",
@@ -618,11 +636,11 @@
       "passageText": "E Deus abençoou o sétimo dia e o santificou, pois nele descansou de toda a obra que, como Criador, havia realizado.",
       "passageA": {
         "ref": "Gênesis 2:3",
-        "text": "E Deus abençoou o sétimo dia e o santificou"
+        "text": "E Deus abençoou o sétimo dia e o santificou, pois nele descansou de toda a obra"
       },
       "passageB": {
         "ref": "Êxodo 20:11",
-        "text": "no sétimo dia, descansou. Por isso, o Senhor abençoou o dia de sábado e o santificou"
+        "text": "Porque, em seis dias, o Senhor fez os céus, a terra, o mar e tudo o que neles existe; e, no sétimo dia, descansou."
       },
       "options": [
         {
@@ -651,7 +669,24 @@
         "Gênesis 2:3",
         "Êxodo 20:11"
       ],
-      "correctAnswer": "c"
+      "correctAnswer": "c",
+      "link": {
+        "a": [
+          "abençoou",
+          "santificou",
+          "obra"
+        ],
+        "b": [
+          "seis dias",
+          "mar",
+          "descansou"
+        ],
+        "answer": [
+          2,
+          0
+        ],
+        "why": "A obra de Gênesis vira os seis dias de trabalho do mandamento: o descanso vem depois."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-04-descanso-01",
@@ -878,7 +913,7 @@
       },
       "passageB": {
         "ref": "Hebreus 4:10",
-        "text": "aquele que entrou no descanso de Deus, também ele mesmo descansou de suas obras"
+        "text": "Pois aquele que entrou no descanso de Deus, também ele mesmo descansou de suas obras"
       },
       "options": [
         {
@@ -907,7 +942,25 @@
         "Gênesis 2:2",
         "Hebreus 4:9–10"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "descansou",
+          "dia",
+          "fizera"
+        ],
+        "b": [
+          "entrou",
+          "descanso de Deus",
+          "obras"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "O descanso de Deus no sétimo dia vira convite: quem confia nele entra no mesmo descanso.",
+        "ask": true
+      }
     }
   ]
 }

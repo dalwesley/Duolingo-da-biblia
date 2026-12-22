@@ -358,46 +358,64 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 1:27 comunica que se liga a este contexto?",
-      "prompt": "O que Gênesis 1:27 comunica que se liga a este contexto?",
-      "cue": "O que Gênesis 1:27 comunica que se liga a este contexto?",
+      "question": "Que palavra liga Gênesis 1:27 a Gênesis 9:6?",
+      "prompt": "Que palavra liga Gênesis 1:27 a Gênesis 9:6?",
+      "cue": "Que palavra liga Gênesis 1:27 a Gênesis 9:6?",
       "verseRef": "Gênesis 1:27",
       "passageText": "E Deus criou o homem à sua imagem; à imagem de Deus o criou; homem e mulher os criou.",
       "passageA": {
         "ref": "Gênesis 1:27",
-        "text": "E Deus criou o homem à sua imagem"
+        "text": "E Deus criou o homem à sua imagem; à imagem de Deus o criou; homem e mulher os criou."
       },
       "passageB": {
-        "ref": "Contexto",
-        "text": "Em todo o capítulo 1, só o ser humano é descrito como feito à imagem de Deus."
+        "ref": "Gênesis 9:6",
+        "text": "Quem derramar o sangue do homem, pelo homem o seu sangue será derramado; porque Deus fez o homem à sua imagem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Um ser igual a Deus"
+          "text": "A imagem de Deus continua no homem"
         },
         {
           "id": "b",
-          "text": "Um lugar único na criação"
+          "text": "O homem é mais um animal"
         },
         {
           "id": "c",
-          "text": "Mais um animal entre outros"
+          "text": "A imagem se perde no dilúvio"
         }
       ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E Deus criou o homem à sua imagem",
-      "feedbackCorrect": "Nenhuma outra criatura recebe essas palavras: o ser humano tem um lugar único.",
+      "correctOptionId": "a",
+      "evidenceSpan": "à sua imagem",
+      "feedbackCorrect": "\"Imagem\" liga os dois: mesmo depois do dilúvio, o homem segue feito à imagem de Deus.",
       "feedbackWrong": {
-        "a": "Imagem não é igualdade: o ser humano reflete Deus, mas continua criatura.",
-        "c": "Os animais vêm \"segundo as suas espécies\"; só o ser humano vem à imagem de Deus."
+        "b": "Gênesis 9:6 protege a vida humana justamente por ser imagem de Deus.",
+        "c": "Depois do dilúvio, Deus ainda diz que fez o homem à sua imagem."
       },
-      "hint": "Compare o ser humano com as outras obras do capítulo.",
-      "learningObjective": "Ligar a imagem de Deus ao lugar único do ser humano na criação.",
+      "hint": "Veja por que Gênesis 9:6 protege a vida humana.",
+      "learningObjective": "Ver que a imagem de Deus no ser humano continua depois da queda e do dilúvio.",
       "evidence": [
-        "Gênesis 1:27"
+        "Gênesis 1:27",
+        "Gênesis 9:6"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "a",
+      "link": {
+        "a": [
+          "criou",
+          "imagem",
+          "mulher"
+        ],
+        "b": [
+          "sangue",
+          "derramado",
+          "imagem"
+        ],
+        "answer": [
+          1,
+          2
+        ],
+        "why": "Depois do dilúvio, Deus ainda protege a vida humana: o homem segue sendo sua imagem."
+      }
     },
     {
       "id": "genesis-1-11-cam-gen-03-imagem-01",
@@ -622,7 +640,7 @@
       },
       "passageB": {
         "ref": "Salmos 8:6",
-        "text": "Fazes com que ele exerça domínio sobre as obras das tuas mãos"
+        "text": "Fazes com que ele exerça domínio sobre as obras das tuas mãos; tudo puseste debaixo dos seus pés"
       },
       "options": [
         {
@@ -651,7 +669,24 @@
         "Gênesis 1:26",
         "Salmos 8:6"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "domínio",
+          "peixes",
+          "mar"
+        ],
+        "b": [
+          "mãos",
+          "debaixo",
+          "pés"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "why": "\"Domínio\" e \"debaixo dos pés\" são a mesma imagem: Deus confia a criação ao ser humano."
+      }
     },
     {
       "id": "genesis-1-11-pro-gen-03-imagem-01",
@@ -874,11 +909,11 @@
       "passageText": "Então Deus disse: Façamos o homem à nossa imagem, conforme a nossa semelhança; e que ele tenha domínio sobre os peixes do mar, sobre as aves do céu, sobre os animais domésticos, sobre toda a terra e sobre todos os répteis que rastejam sobre a terra.",
       "passageA": {
         "ref": "Gênesis 1:26",
-        "text": "conforme a nossa semelhança"
+        "text": "Façamos o homem à nossa imagem, conforme a nossa semelhança"
       },
       "passageB": {
         "ref": "Tiago 3:9",
-        "text": "amaldiçoamos os homens, que foram feitos à semelhança de Deus"
+        "text": "Com ela, bendizemos ao Senhor e Pai; e com ela, amaldiçoamos os homens, que foram feitos à semelhança de Deus."
       },
       "options": [
         {
@@ -907,7 +942,25 @@
         "Gênesis 1:26",
         "Tiago 3:9"
       ],
-      "correctAnswer": "b"
+      "correctAnswer": "b",
+      "link": {
+        "a": [
+          "Façamos",
+          "homem",
+          "semelhança"
+        ],
+        "b": [
+          "bendizemos",
+          "amaldiçoamos",
+          "semelhança"
+        ],
+        "answer": [
+          2,
+          2
+        ],
+        "why": "Quem foi feito à semelhança de Deus não pode ser amaldiçoado pela boca que louva a Deus.",
+        "ask": true
+      }
     }
   ]
 }

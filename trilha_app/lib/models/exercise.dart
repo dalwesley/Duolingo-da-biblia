@@ -33,6 +33,8 @@ enum ExerciseType {
       case 'touch':
         return ExerciseType.tap;
       case 'connect':
+      // Tipos só das métricas (statType): ponte de palavras e ligar pares.
+      case 'link':
         return ExerciseType.connect;
       case 'text_supported':
       case 'textsupported':
@@ -41,6 +43,7 @@ enum ExerciseType {
         return ExerciseType.order;
       case 'match':
       case 'pair':
+      case 'pairs':
         return ExerciseType.match;
       case 'complete':
       case 'fill':
@@ -122,6 +125,121 @@ class ExercisePassage {
   Map<String, dynamic> toJson() => {'ref': ref, 'text': text};
 }
 
+/// Ponte de palavras: três palavras marcadas em cada trecho; a pessoa liga a
+/// de A que ecoa na de B. Resposta no formato "i:j" (índices em [a] e [b]).
+/// No banco o gesto segue `connect` (o app antigo ignora `link` e mostra as
+/// ideias de sempre).
+class WordLink {
+  final List<String> a;
+  final List<String> b;
+  final int answerA;
+  final int answerB;
+
+  /// Por que as duas palavras se ligam — aparece na tábua no acerto.
+  final String? why;
+
+  /// Interpretação: depois da ponte, pergunta o que ela mostra (as opções
+  /// de sempre do exercício). Resposta vira "i:j/opção".
+  final bool ask;
+
+  const WordLink({
+    required this.a,
+    required this.b,
+    required this.answerA,
+    required this.answerB,
+    this.why,
+    this.ask = false,
+  });
+
+  String get answer => '$answerA:$answerB';
+
+  List<QuestionOption> get optionsA => [
+    for (var i = 0; i < a.length; i++) QuestionOption(id: 'a$i', text: a[i]),
+  ];
+
+  List<QuestionOption> get optionsB => [
+    for (var i = 0; i < b.length; i++) QuestionOption(id: 'b$i', text: b[i]),
+  ];
+
+  /// "i:j" → as duas palavras, ou null se fora do intervalo.
+  (String, String)? wordsOf(String raw) {
+    final kv = raw.trim().split(':');
+    if (kv.length != 2) return null;
+    final i = int.tryParse(kv[0]);
+    final j = int.tryParse(kv[1]);
+    if (i == null || j == null) return null;
+    if (i < 0 || i >= a.length || j < 0 || j >= b.length) return null;
+    return (a[i], b[j]);
+  }
+
+  /// Só vale com 2–4 palavras por lado e a resposta dentro delas.
+  static WordLink? fromJson(Object? raw) {
+    if (raw is! Map) return null;
+    List<String> words(Object? v) => v is List
+        ? [
+            for (final w in v)
+              if (w != null && w.toString().trim().isNotEmpty)
+                w.toString().trim(),
+          ]
+        : const [];
+    final a = words(raw['a']);
+    final b = words(raw['b']);
+    final ans = raw['answer'];
+    if (a.length < 2 || a.length > 4 || b.length < 2 || b.length > 4) {
+      return null;
+    }
+    if (ans is! List || ans.length != 2) return null;
+    final i = int.tryParse(ans[0].toString());
+    final j = int.tryParse(ans[1].toString());
+    if (i == null || j == null) return null;
+    if (i < 0 || i >= a.length || j < 0 || j >= b.length) return null;
+    final why = raw['why']?.toString().trim();
+    return WordLink(
+      a: a,
+      b: b,
+      answerA: i,
+      answerB: j,
+      why: why == null || why.isEmpty ? null : why,
+      ask: raw['ask'] == true,
+    );
+  }
+
+  /// Mesma ponte com outro porquê (overlay EN/ES).
+  WordLink withWhy(String? text) => WordLink(
+    a: a,
+    b: b,
+    answerA: answerA,
+    answerB: answerB,
+    why: (text ?? '').trim().isEmpty ? why : text!.trim(),
+    ask: ask,
+  );
+}
+
+/// Pares da Travessia (`pairs: [{left, right}]`): ids l0…/r0…, o certo é
+/// lN→rN. Nulo com menos de dois pares válidos.
+({
+  List<QuestionOption> left,
+  List<QuestionOption> right,
+  Map<String, String> correct,
+})?
+parseLinkPairs(Object? raw) {
+  if (raw is! List) return null;
+  final left = <QuestionOption>[];
+  final right = <QuestionOption>[];
+  final correct = <String, String>{};
+  for (final p in raw.whereType<Map>()) {
+    final l = (p['left'] ?? '').toString().trim();
+    final r = (p['right'] ?? '').toString().trim();
+    if (l.isEmpty || r.isEmpty) continue;
+    final i = left.length;
+    left.add(QuestionOption(id: 'l$i', text: l));
+    right.add(QuestionOption(id: 'r$i', text: r));
+    correct['l$i'] = 'r$i';
+  }
+  if (left.length < 2) return null;
+  return (left: left, right: right, correct: correct);
+}
+
 /// Exercício tipado — um micro-ato da sessão.
 class Exercise {
   final String id;
@@ -164,6 +282,9 @@ class Exercise {
   /// Trecho literal do palco que prova a resposta — acende no feedback.
   final String? evidenceSpan;
 
+  /// Ponte de palavras (conectar novo). Nulo = as ideias de sempre.
+  final WordLink? link;
+
   const Exercise({
     required this.id,
     required this.type,
@@ -190,7 +311,56 @@ class Exercise {
     this.matchLeft = const [],
     this.matchRight = const [],
     this.evidenceSpan,
+    this.link,
   });
+
+  /// Conectar como ponte de palavras (tocar uma palavra em cada trecho).
+  bool get isWordBridge {
+    if (link == null) return false;
+    return _wordBridgeMemo[this] ??= _checkWordBridge();
+  }
+
+  static final _wordBridgeMemo = Expando<bool>('wordBridge');
+
+  /// Só vale se cada palavra marcada aparece no seu trecho (com limite de
+  /// palavra). Senão, as ideias de sempre.
+  bool _checkWordBridge() {
+    final l = link;
+    final pa = passageA;
+    final pb = passageB;
+    if (l == null || pa == null || pb == null) return false;
+    bool all(String text, List<QuestionOption> words) =>
+        buildTapSpans(text.trim(), words)
+            .where((s) => s.optionId != null)
+            .length ==
+        words.length;
+    return all(pa.text, l.optionsA) && all(pb.text, l.optionsB);
+  }
+
+  /// Ponte com passo 2: depois de ligar, escolher o que a ponte mostra.
+  bool get bridgeAsks =>
+      isWordBridge &&
+      link!.ask &&
+      options.length >= 2 &&
+      options.any((o) => o.id == correctAnswer);
+
+  /// Resposta da ponte: "i:j" e, no passo 2, "/opção".
+  static ({String link, String? option}) splitBridgeAnswer(String raw) {
+    final i = raw.indexOf('/');
+    if (i < 0) return (link: raw.trim(), option: null);
+    return (
+      link: raw.substring(0, i).trim(),
+      option: raw.substring(i + 1).trim(),
+    );
+  }
+
+  /// Tipo nas métricas de acerto: a ponte e os pares contam à parte do
+  /// conectar de sempre.
+  String get statType => isWordBridge
+      ? 'link'
+      : type == ExerciseType.match && matchLeft.isNotEmpty
+      ? 'pairs'
+      : type.wireId;
 
   /// Há campo textual/herói além da pergunta (texto-tarefa).
   bool get hasFieldHero {
@@ -357,6 +527,14 @@ class Exercise {
       return null;
     }
 
+    if (isWordBridge) {
+      final w = link!.wordsOf(link!.answer);
+      if (w == null) return null;
+      final pair = '${w.$1} — ${w.$2}';
+      if (!bridgeAsks) return pair;
+      final o = textOf(correctAnswer, options);
+      return o == null ? pair : '$pair\n$o';
+    }
     if (type == ExerciseType.order) {
       final ids = correctOrder.isNotEmpty
           ? correctOrder
@@ -389,6 +567,15 @@ class Exercise {
       return null;
     }
 
+    if (isWordBridge) {
+      final parts = splitBridgeAnswer(raw);
+      final w = link!.wordsOf(parts.link);
+      if (w != null) {
+        final pair = '${w.$1} — ${w.$2}';
+        final o = parts.option == null ? null : textOf(parts.option!, options);
+        return o == null ? pair : '$pair\n$o';
+      }
+    }
     if (type == ExerciseType.order) {
       final ids = raw
           .split(',')
@@ -524,7 +711,7 @@ class Exercise {
   }
 
   factory Exercise.fromJson(Map<String, dynamic> json) {
-    final type = ExerciseType.fromId(json['type'] as String?);
+    var type = ExerciseType.fromId(json['type'] as String?);
     final feedback = json['feedback'];
     String feedbackCorrect = (json['feedbackCorrect'] as String?) ?? '';
     Map<String, String> feedbackWrong = {};
@@ -613,6 +800,20 @@ class Exercise {
       });
     }
 
+    var matchLeft = parseOptions(json['matchLeft'] ?? json['left']);
+    var matchRight = parseOptions(json['matchRight'] ?? json['right']);
+    // Pares da Travessia: no banco o tipo segue `connect` (o app antigo
+    // mostra as ideias); aqui viram o gesto de ligar pares.
+    final pairSet = correctPairs.isEmpty && type == ExerciseType.connect
+        ? parseLinkPairs(json['pairs'])
+        : null;
+    if (pairSet != null) {
+      matchLeft = pairSet.left;
+      matchRight = pairSet.right;
+      correctPairs.addAll(pairSet.correct);
+      type = ExerciseType.match;
+    }
+
     Map<String, dynamic>? asMap(dynamic v) =>
         v is Map ? Map<String, dynamic>.from(v) : null;
 
@@ -644,9 +845,12 @@ class Exercise {
       correctOrder: correctOrder,
       template: json['template'] as String?,
       correctPairs: correctPairs,
-      matchLeft: parseOptions(json['matchLeft'] ?? json['left']),
-      matchRight: parseOptions(json['matchRight'] ?? json['right']),
+      matchLeft: matchLeft,
+      matchRight: matchRight,
       evidenceSpan: json['evidenceSpan'] as String?,
+      link: type == ExerciseType.connect
+          ? WordLink.fromJson(json['link'])
+          : null,
     );
   }
 
@@ -668,6 +872,9 @@ class Exercise {
   }
 
   String get resolvedCorrectAnswer {
+    if (isWordBridge) {
+      return bridgeAsks ? '${link!.answer}/$correctAnswer' : link!.answer;
+    }
     if ((type == ExerciseType.findInText || type == ExerciseType.tap) &&
         options.isEmpty &&
         targets.isNotEmpty) {
@@ -683,6 +890,7 @@ class Exercise {
     if (type.isRevealOnly) return true;
     final raw = answer.trim();
     if (raw.isEmpty) return false;
+    if (isWordBridge) return raw == resolvedCorrectAnswer;
     if (type == ExerciseType.order) {
       final got = raw
           .split(',')
@@ -738,6 +946,15 @@ class Exercise {
   String feedbackFor(String selectedId, {required bool correct}) {
     if (type.isRevealOnly) {
       return prompt.trim().isEmpty ? L10n.current.feedbackFollow : '';
+    }
+    if (isWordBridge && !correct) {
+      // Erro na ponte: pelo passo 2 (opção) ou pela ligação ("link").
+      final opt = splitBridgeAnswer(selectedId).option;
+      final key = opt ?? 'link';
+      final specific = feedbackWrong[key] ?? feedbackWrong['default'];
+      if (specific != null && specific.trim().isNotEmpty) {
+        return specific.trim();
+      }
     }
     if (correct) {
       return feedbackCorrect.trim().isEmpty

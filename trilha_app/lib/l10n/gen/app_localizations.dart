@@ -4756,6 +4756,12 @@ abstract class AppLocalizations {
   /// **'Contexto'**
   String get exerciseNoteLabel;
 
+  /// Ligar pares: dica embaixo dos itens
+  ///
+  /// In pt, this message translates to:
+  /// **'Toque num par para desfazer'**
+  String get exercisePairsUndo;
+
   /// No description provided for @exerciseTitleChoose.
   ///
   /// In pt, this message translates to:
@@ -4893,6 +4899,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Julgue'**
   String get exerciseVerbJudge;
+
+  /// Ponte de palavras, Interpretação: passo 2 depois de ligar
+  ///
+  /// In pt, this message translates to:
+  /// **'O que essa ponte mostra?'**
+  String get exerciseWordBridgeAsk;
+
+  /// Ponte de palavras: convite na tábua vazia
+  ///
+  /// In pt, this message translates to:
+  /// **'Toque uma palavra em cada texto'**
+  String get exerciseWordBridgeCue;
 
   /// No description provided for @exerciseZoomLarger.
   ///
